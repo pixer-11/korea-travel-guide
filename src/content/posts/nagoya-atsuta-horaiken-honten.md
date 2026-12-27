@@ -26,12 +26,11 @@ gallery:
 place:
   id: ChIJJRIRWR96A2AR1pCxwc4H298
   name: Atsuta Hōraiken Honten
-  address: '503 Gōdochō, Atsuta Ward, Nagoya, Aichi 456-0043, Japan'
+  address: 503 Gōdochō, Atsuta Ward, Nagoya, Aichi 456-0043, Japan
   rating: 4.5
   userRatingsTotal: 8036
   priceLevel: 3
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=16130495074951860438&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=16130495074951860438&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 35.120168899999996
   lng: 136.9068979
@@ -51,36 +50,24 @@ place:
       - 19
     venueId: ven_383932483463777843703152413241363952575249524a4a496843
   phone: +81 52-671-8686
-  openingHours:
-    - 'Monday: 11:30 AM – 2:00 PM, 4:30 – 8:30 PM'
-    - 'Tuesday: 11:30 AM – 2:00 PM, 4:30 – 8:30 PM'
-    - 'Wednesday: Closed'
-    - 'Thursday: 11:30 AM – 2:00 PM, 4:30 – 8:30 PM'
-    - 'Friday: 11:30 AM – 2:00 PM, 4:30 – 8:30 PM'
-    - 'Saturday: 11:30 AM – 2:00 PM, 4:30 – 8:30 PM'
-    - 'Sunday: 11:30 AM – 2:00 PM, 4:30 – 8:30 PM'
+  hoursOmitted: Thursday closures vary by week, see the guide
 tags:
   - nagoya
   - local restaurant
-quickAnswer: >-
-  Atsuta Hōraiken Honten, near Atsuta Jingu shrine in Nagoya, is the birthplace
-  of hitsumabushi — grilled, soy-glazed eel served over rice and eaten three
-  ways. Expect a wait (no reservations for lunch at the honten), a bill on the
-  pricier side for the city, and roughly 45–60 minutes for the full meal. Go
-  hungry, go early, and pair the visit with a stroll through Atsuta Jingu.
+quickAnswer: Atsuta Hōraiken Honten, near Atsuta Jingu shrine in Nagoya, is the birthplace of hitsumabushi — grilled, soy-glazed eel served over rice and eaten three ways. Expect a wait (the honten doesn't take reservations for seats alone at lunch or dinner), a bill on the pricier side for the city, and roughly 45–60 minutes for the full meal. Go hungry, go early, and pair the visit with a stroll through Atsuta Jingu.
 faq:
   - q: Do I need a reservation?
-    a: The Atsuta honten typically does not take reservations for lunch, so arrive at or before opening to minimize the wait; dinner may allow reservations depending on the season, so it's worth calling ahead or checking with your accommodation.
+    a: The Atsuta honten doesn't take reservations for seats alone at lunch or dinner, so arrive at or before opening to minimize the wait. You can book banquet courses in advance by phone. It closes on Wednesdays and the second and fourth Thursdays of each month, except on national holidays, when substitute closing days may apply.
   - q: How much does a meal cost?
     a: Plan for a hitsumabushi set with rice, soup, and pickles to sit on the pricier side, given the restaurant's mid-to-upper price level; exact prices vary by portion size and season, so confirm current menu pricing on arrival.
   - q: How do I get there without a car?
     a: The nearest station is Atsuta Jingu Temma-cho on the Meijo subway line, five to seven minutes away on foot. From Nagoya Station, the Meitetsu Nagoya Main Line to Jingu-mae is more direct, but the walk from there takes 10 to 15 minutes.
   - q: How long should I budget for the visit?
-    a: Expect 30–60 minutes of waiting for a table (longer on weekends), plus 45–60 minutes to eat, so budgeting about two hours total, including a walk through nearby Atsuta Jingu, works well.
+    a: Expect 30–60 minutes of waiting for a table (longer on weekends), plus 45–60 minutes to eat. Allow another hour or more for nearby Atsuta Jingu.
   - q: What's the best time of year to visit?
     a: Spring and autumn tend to have shorter waits; midsummer, especially around the day of the ox in late July, is the traditional eel-eating season and the busiest, priciest time to go.
 aiGenerated: true
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-28'
 ---
 ## Why go
 
@@ -96,13 +83,13 @@ If arriving from Nagoya Station, the Meitetsu line is the more direct route (aro
 
 ## What to eat
 
-Order the hitsumabushi, it comes in size tiers (often labeled by portion count or price grade), so choose based on appetite; the eel is butterflied, deboned, grilled over charcoal with a soy-mirin glaze, and layered over rice in a large wooden tub meant for two to three people to share and then divide. The classic ritual: scoop a quarter into your bowl and eat it unadorned to taste the eel and glaze; scoop another quarter and add the condiment tray (scallions, wasabi, nori, sesame); a third quarter gets ochazuke-style dashi poured over it, eaten more like a savory soup; the last quarter is eaten however you preferred the first three.
+Order the hitsumabushi and choose a size based on your appetite. The eel is butterflied, deboned, grilled over charcoal with a soy-mirin glaze and layered over rice in an individual wooden tub. Scoop a quarter into your bowl and eat it plain to taste the eel and glaze. Add condiments from the tray (spring onions, wasabi, nori and sesame) to the second quarter. Pour dashi over the third and eat it like a savoury soup. Enjoy the last quarter whichever of the three ways you liked best.
 
 Portions run on the smaller side individually but the ritual and richness of the glaze make it filling. Given the price level (mid-to-upper range for Nagoya dining), expect a full set with rice, pickles, and often a clear soup to land on the pricier side, though menu prices shift, so confirm current pricing on the menu at the restaurant.
 
 ## When to go
 
-Arrive right at opening or slightly before for lunch, since the honten doesn't typically take reservations for lunch service and lines form quickly, especially on weekends and holidays, waits of 30–60 minutes are common. Dinner can be marginally calmer but still busy. Eel is traditionally associated with summer in Japan, particularly the midsummer day of the ox (doyo no ushi no hi, typically late July), when demand spikes and prices climb; visiting in shoulder seasons (spring or autumn) tends to mean shorter waits. Plan for about 45–60 minutes for the meal itself once seated, plus wait time.
+The honten closes on Wednesdays and the second and fourth Thursdays of each month, except on national holidays, when substitute closing days may apply. On other days it opens from 11:30am to 2pm and from 4:30pm to 8:30pm. Arrive right at opening or slightly before for lunch, since lines form quickly, especially on weekends and holidays, and waits of 30–60 minutes are common. Dinner can be marginally calmer but still busy. Eel is traditionally associated with summer in Japan, particularly the midsummer day of the ox (doyo no ushi no hi, typically late July), when demand spikes and prices climb; visiting in shoulder seasons (spring or autumn) tends to mean shorter waits. Plan for about 45–60 minutes for the meal itself once seated, plus wait time.
 
 ## Nearby & tips
 

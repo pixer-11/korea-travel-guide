@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: berlin-teufelsberg
-srcHash: '6b4bc47a021b'
+srcHash: '2d55c817c4f6'
 title: 'Teufelsberg: guía de viaje de Berlín (4.4★)'
-description: Sobre una colina de escombros en el bosque berlinés de Grunewald se alza Teufelsberg, antigua estación de escucha estadounidense y británica que abre todos los días de 11:00 a 19:00. Con 4.4★ (7,112 reseñas), le contamos qué opinan los visitantes, además de horarios y consejos.
-quickAnswer: En lo alto de una colina de escombros, en pleno bosque de Grunewald (Berlín), se encuentra Teufelsberg, una antigua estación de escucha estadounidense y británica que abre a diario de 11:00 a 19:00. Lo más cómodo es tomar el S-Bahn S3 o S9 hasta Heerstraße y subir después a pie por el bosque durante una media hora. Reserve entre dos y tres horas para la visita, lleve calzado de suela firme y consulte en la web oficial el precio vigente de la entrada.
+description: Sobre una colina de escombros en el bosque berlinés de Grunewald se alza Teufelsberg, antigua estación de escucha estadounidense y británica que abre todos los días desde las 11:00 hasta la puesta de sol. Con 4.4★ (7,112 reseñas), le contamos qué opinan los visitantes, además de horarios y consejos.
+quickAnswer: En lo alto de una colina de escombros, en pleno bosque de Grunewald (Berlín), se encuentra Teufelsberg, una antigua estación de escucha estadounidense y británica que abre a diario desde las 11:00 hasta la puesta de sol. Lo más cómodo es tomar el S-Bahn S3 o S9 hasta Heerstraße y subir después a pie por el bosque durante una media hora. Reserve entre dos y tres horas para la visita, lleve calzado de suela firme y llegue al menos una hora antes de la puesta de sol para poder entrar.
 faq:
   - q: ¿Cómo se llega a Teufelsberg en transporte público?
     a: Tome el S-Bahn S3 o S9 hasta Heerstraße y, desde allí, camine hacia el sur por la Teufelsseechaussee hasta adentrarse en Grunewald. Son unos 30 minutos, casi todos cuesta arriba. Los autobuses M49 y X34, que paran en la Heerstraße, le dejan algo más cerca.
   - q: ¿Cuál es el horario de Teufelsberg?
-    a: Abre todos los días de 11:00 a 19:00. Calcule el tiempo necesario para regresar por el bosque antes de que oscurezca, sobre todo en invierno.
+    a: Abre todos los días desde las 11:00 hasta la puesta de sol, por lo que la hora de cierre varía según la época del año. La última entrada es una hora antes de la puesta de sol. Calcule el tiempo necesario para regresar por el bosque antes de que oscurezca, sobre todo en invierno.
   - q: ¿Cuánto tiempo conviene dedicar a Teufelsberg?
     a: Entre dos y tres horas, contando la caminata de ida y vuelta. Si piensa detenerse también en el Teufelssee o en el Drachenberg, necesitará más tiempo.
   - q: ¿Es Teufelsberg un lugar seguro para niños o personas con movilidad reducida?
@@ -38,7 +38,7 @@ Lo más destacado:
 
 Desde la estación de S-Bahn Heerstraße (S3, S9), diríjase hacia el sur por la Teufelsseechaussee hasta entrar en el bosque. El paseo dura unos 30 minutos y el último tramo es una subida constante por un camino arenoso. Los autobuses M49 y X34 tienen parada en la Heerstraße, más cerca del linde del bosque, lo que acorta algo la caminata.
 
-Organícese en función del horario de apertura: de 11:00 a 19:00 todos los días. Entre la ida, la visita a las torres y la vuelta necesitará de dos a tres horas.
+Organícese en función del horario de apertura, que va desde las 11:00 hasta la puesta de sol todos los días. La última entrada es una hora antes de la puesta de sol. Entre la ida, la visita a las torres y la vuelta necesitará de dos a tres horas.
 
 Lugares cercanos que merece la pena combinar con la visita:
 
@@ -57,4 +57,4 @@ Algunos consejos útiles:
 - **Lleve agua y comida.** Durante la subida por el bosque no hay dónde comprar nada, y la cima está muy expuesta al viento.
 - **Espere su turno en la cúpula.** El eco solo funciona en silencio, por lo que la gente se turna. Deje que cada grupo disfrute de su momento antes de hacer ruido usted.
 - **No toque las obras.** Los murales están comisariados, así que absténgase de añadir sus propias pintadas.
-- **Vigile la hora.** Los caminos del bosque carecen de iluminación. En invierno, cuando anochece pronto, empiece a bajar bastante antes de las 19:00.
+- **Vigile la hora.** Los caminos del bosque carecen de iluminación, así que empiece a bajar bastante antes de la puesta de sol, sobre todo en invierno, cuando anochece pronto.

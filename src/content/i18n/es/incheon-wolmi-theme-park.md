@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: incheon-wolmi-theme-park
-srcHash: '0e2f6a3e0384'
+srcHash: 'cdb83bbdd772'
 title: 'Wolmi Theme Park: guía de viaje de Incheon'
-description: Wolmi Theme Park es un parque de diversiones compacto y con encanto retro en la isla de Wolmido, en el distrito de Jung-gu de Incheon, al que se llega mejor bajándose en la estación de Incheon (Línea 1 del metro de Seúl) y haciendo luego un breve trayecto en taxi o autobús.
-quickAnswer: Wolmi Theme Park es un parque de diversiones compacto y con encanto retro en la isla de Wolmido, en el distrito de Jung-gu de Incheon, al que se llega mejor bajándose en la estación de Incheon (Línea 1 del metro de Seúl) y haciendo luego un breve trayecto en taxi o autobús. Vale la pena dedicarle medio día para disfrutar de sus atracciones retro, el famoso barco pirata disco con vistas al mar, y un paseo al atardecer por la cercana Wolmi Culture Street, antes de cenar marisco en Wolmido o Sinpodong. Es especialmente recomendable para familias con niños pequeños y para quienes buscan una alternativa nostálgica y tranquila a los grandes parques temáticos de Seúl.
+description: Wolmi Theme Park es un parque de diversiones compacto y con encanto retro en la isla de Wolmido, en el distrito de Jemulpo-gu de Incheon, al que se llega mejor bajándose en la estación de Incheon (Línea 1 del metro de Seúl) y haciendo luego un breve trayecto en taxi o autobús.
+quickAnswer: Wolmi Theme Park es un parque de diversiones compacto y con encanto retro en la isla de Wolmido, en el distrito de Jemulpo-gu de Incheon, al que se llega mejor bajándose en la estación de Incheon (Línea 1 del metro de Seúl) y haciendo luego un breve trayecto en taxi o autobús. Vale la pena dedicarle medio día para disfrutar de sus atracciones retro, el famoso barco pirata disco con vistas al mar, y un paseo al atardecer por la cercana Wolmi Culture Street, antes de cenar marisco en Wolmido o Sinpodong. Es especialmente recomendable para familias con niños pequeños y para quienes buscan una alternativa nostálgica y tranquila a los grandes parques temáticos de Seúl.
 faq:
   - q: ¿Cómo llego a Wolmi Theme Park sin auto?
     a: Toma la Línea 1 del metro de Seúl o la línea Suin–Bundang hasta la estación de Incheon y desde allí toma un taxi (unos 5 minutos) o un autobús local hasta Wolmido. También puedes llegar en el Wolmi Sea Train, un pequeño monorraíl que sale junto a la estación todos los días excepto los lunes. A pie se tarda una media hora.
@@ -26,7 +26,7 @@ Con una calificación de 4.0 sobre más de 8,000 reseñas, se trata más de un l
 
 ## Cómo llegar
 
-El parque está ubicado en 81 Wolmimunhwa-ro, Jung-gu, Incheon. La forma más sencilla de llegar es a través de la **Estación de Incheon**, última parada de la **Línea 1 del metro de Seúl** y de la línea Suin–Bundang. Desde City Hall o Dongdaemun, en Seúl, el trayecto en metro dura entre 60 y 70 minutos aproximadamente. A la salida de la estación, se puede tomar un taxi (unos 5 minutos) o el Wolmi Sea Train, un pequeño monorraíl que recorre Wolmido todos los días excepto los lunes. A pie se tarda una media hora.
+El parque está ubicado en 81 Wolmimunhwa-ro, Jemulpo-gu, Incheon. Hasta julio de 2026, el distrito se llamaba Jung-gu. La forma más sencilla de llegar es a través de la **Estación de Incheon**, última parada de la **Línea 1 del metro de Seúl** y de la línea Suin–Bundang. Desde City Hall o Dongdaemun, en Seúl, el trayecto en metro dura entre 60 y 70 minutos aproximadamente. A la salida de la estación, se puede tomar un taxi (unos 5 minutos) o el Wolmi Sea Train, un pequeño monorraíl que recorre Wolmido todos los días excepto los lunes. A pie se tarda una media hora.
 
 También hay autobuses locales que salen de la Estación de Incheon hacia Wolmido, ideales si se prefiere evitar la caminata. Como la isla se encuentra en la desembocadura del antiguo puerto de Incheon, el camino a pie pasa junto a barcos pesqueros, puestos de marisco frente al muelle y vistas hacia el Puente de Incheon, así que conviene calcular tiempo extra incluso si se piensa ir en taxi.
 

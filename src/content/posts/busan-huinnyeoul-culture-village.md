@@ -67,43 +67,28 @@ place:
 tags:
   - busan
   - Huinnyeoul village
-quickAnswer: Huinnyeoul Culture Village is a small seaside neighborhood on Yeongdo Island in Busan, best reached by bus (there's no direct subway) and best explored on foot in 1–1.5 hours. Come for the narrow cliffside alleys, mural-covered walls, and a rocky waterfront walkway with views toward Jeoryeong Bay. Pair it with nearby Jeoryeong Coastal Walk or Bongnae Mountain for a half-day out. Go in late afternoon for softer light on the sea and thinner crowds than Gamcheon Culture Village.
+quickAnswer: Huinnyeoul Culture Village is a small seaside neighborhood on Yeongdo Island in Busan, best reached by bus (there's no direct subway) and best explored on foot in 1–1.5 hours. Come for the narrow cliffside alleys, mural-covered walls, and a rocky waterfront walkway with views toward Jeoryeong Bay. Pair it with the open sections of nearby Jeoryeong Coastal Walk or Bongnae Mountain for a half-day out. Go in late afternoon for softer light on the sea and thinner crowds than Gamcheon Culture Village.
 faq:
   - q: How do I get to Huinnyeoul Culture Village without a car?
-    a: >-
-      Take a local bus from Nampo-dong or Busan Station across Yeongdo Bridge
-      (check current route numbers via a transit app, as there's no direct
-      subway), or take a taxi, which takes about 10–15 minutes from central
-      Busan.
+    a: Take a local bus from Nampo-dong or Busan Station across Yeongdo Bridge (check current route numbers via a transit app, as there's no direct subway), or take a taxi, which takes about 10–15 minutes from central Busan.
   - q: Is there an entrance fee?
-    a: >-
-      The village itself is a free, open neighborhood to walk through; only
-      specific small attractions like the Slate House museum may have a minimal
-      admission, so confirm on arrival.
+    a: The village itself is a free, open neighborhood to walk through; only specific small attractions like the Slate House museum may have a minimal admission, so confirm on arrival.
   - q: How long should I plan to spend there?
-    a: >-
-      Most visitors spend 60–90 minutes walking the alleys and coastal path; add
-      extra time if combining with Jeoryeong Coastal Walk or Bongnae Mountain
-      nearby.
+    a: Most visitors spend 60–90 minutes walking the alleys and coastal path. Add extra time if combining your visit with the open sections of Jeoryeong Coastal Walk or Bongnae Mountain nearby.
   - q: What's the best time of day to visit?
-    a: >-
-      Late afternoon into early evening gives the softest light on the sea and
-      thinner crowds; weekends around midday are the busiest.
+    a: Late afternoon into early evening gives the softest light on the sea and thinner crowds; weekends around midday are the busiest.
   - q: How is it different from Gamcheon Culture Village?
-    a: >-
-      Huinnyeoul is smaller and centered on a dramatic seaside walking path
-      rather than Gamcheon's larger hillside maze of colorful houses, and it
-      tends to draw fewer tour groups.
+    a: Huinnyeoul is smaller and centered on a dramatic seaside walking path rather than Gamcheon's larger hillside maze of colorful houses, and it tends to draw fewer tour groups.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-29'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
 
 Huinnyeoul Culture Village sits tucked into a narrow strip of land on Yeongdo Island, wedged between a rocky shoreline and a steep hillside in Yeongdo-gu. Unlike its more famous cousin Gamcheon Culture Village on the mainland side of Busan, Huinnyeoul (흰여울) is smaller, quieter, and built around a single dramatic asset: a footpath that runs directly along the sea, with the village's low-rise homes stacked above it.
 
-The name roughly translates to "white rapids," a reference to how waves used to crash against the rocks below during storms. The neighborhood was largely built up by refugees during the Korean War, and in the 2010s the district government turned it into an arts village, adding murals, small galleries, and cafés without erasing the working-class character of the original houses.
+The name roughly translates to "white rapids," a reference to how water flowing down from Bongnaesan Mountain resembled falling snow. The neighborhood was largely built up by refugees during the Korean War, and in the 2010s the district government turned it into an arts village, adding murals, small galleries, and cafés without erasing the working-class character of the original houses.
 
 The result (rated 4.4 stars across nearly 9,000 reviews) is one of Busan's most photographed "hidden gem" spots, though it's no longer much of a secret.
 
@@ -125,6 +110,6 @@ Weekday mornings or later afternoons are noticeably quieter than weekend midday,
 
 ## Nearby & tips
 
-Jeoryeong Coastal Walk (Jeoryeong Haean-sanchaek-ro) continues the seaside path further along the coast and is an easy add-on for those who want more sea views without backtracking. Bongnae Mountain, Yeongdo's central peak, offers a longer hike with panoramic views over the harbor for travelers with extra time. Public restrooms and small snack stalls are limited inside the village itself, so it's worth eating beforehand in Nampo-dong or grabbing something at one of the village's few cafés.
+Jeoryeong Coastal Walk (Jeoryeong Haean-sanchaek-ro) continues the seaside path further along the coast, but sections are closed while the slopes above are made safe, so expect barriers and possible backtracking. The work is due to finish at the end of 2028. Bongnae Mountain, Yeongdo's central peak, offers a longer hike with panoramic views over the harbor for travelers with extra time. Public restrooms and small snack stalls are limited inside the village itself, so it's worth eating beforehand in Nampo-dong or grabbing something at one of the village's few cafés.
 
 Confirm current bus routes and any posted opening hours for the Slate House museum before setting out, as these details shift more often than the village's layout.

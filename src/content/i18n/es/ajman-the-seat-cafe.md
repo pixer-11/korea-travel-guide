@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ajman-the-seat-cafe
-srcHash: '916831539e81'
+srcHash: '2a1feb1135a3'
 title: 'The Seat Cafe: guía de viaje de Ajman'
 description: The Seat Cafe es una cafetería moderna y poco conocida en la zona de Al Heliow, en Ajman, que mantiene una sólida valoración de 4.7 sobre 873 reseñas.
 quickAnswer: The Seat Cafe es una cafetería moderna y poco conocida en la zona de Al Heliow, en Ajman, que mantiene una sólida valoración de 4.7 sobre 873 reseñas. Conviene visitarla un día laborable por la mañana o al final de la tarde (después de las 20:00) para conseguir un sitio tranquilo, disfrutar de buen café de especialidad y aprovechar sus fotogénicos interiores. Calcule entre 45 y 90 minutos, lleve efectivo o tarjeta (ambos se aceptan ampliamente en Ajman) y combine la visita con un paseo por el cercano Corniche de Ajman.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuánto tiempo debo reservar para la visita?
     a: Entre 45 y 90 minutos es lo habitual para una parada centrada en el café, aunque puede ser más si se piensa trabajar o disfrutar con calma de algún dulce.
   - q: ¿Cuál es el mejor momento del día para evitar aglomeraciones?
-    a: Las mañanas de días laborables, aproximadamente entre las 9 y las 11, quedan antes de la afluencia del almuerzo; las tardes-noche de jueves a sábado se llenan más, ya que ese es el fin de semana en los Emiratos.
+    a: Los días laborables, entre las 9 y las 11 de la mañana aproximadamente, aún no ha llegado el grueso de los clientes del almuerzo, mientras que de jueves a sábado el local suele llenarse al caer la tarde.
   - q: ¿Aceptan efectivo o tarjeta?
     a: El pago con tarjeta y el móvil sin contacto son la norma en las cafeterías de los Emiratos, aunque es prudente llevar algo de efectivo como respaldo.
   - q: ¿Qué más hay cerca para combinar con esta visita?
@@ -46,7 +46,7 @@ En esos meses puede esperarse más afluencia a mediodía, cuando la gente busca 
 
 ## Cómo visitarlo como un local
 
-Conviene llegar a media mañana entre semana o más tarde por la noche, después de las 20:00; ambas franjas suelen ser más tranquilas que el ajetreo vespertino de jueves a sábado, que es cuando la escena cafetera de Ajman se llena más rápido (el fin de semana en los Emiratos va de viernes a sábado, y el jueves por la tarde funciona como su inicio extraoficial).
+Conviene llegar a media mañana entre semana o más tarde por la noche, después de las 20:00. Ambas franjas suelen ser más tranquilas que las noches de viernes y sábado, cuando las cafeterías de Ajman se llenan más rápido (en los Emiratos el fin de semana comprende el sábado y el domingo, y el viernes se trabaja media jornada).
 
 El pago en las cafeterías de los Emiratos es abrumadoramente electrónico: pagar con tarjeta o móvil sin contacto es lo habitual, y no se espera propina en efectivo, aunque redondear la cuenta o dejar una pequeña propina a través del datáfono se agradece, sin ser obligatorio.
 

@@ -1,69 +1,72 @@
 ---
 lang: es
 slug: puerto-iguazu-devil-s-throat
-srcHash: 'c71f8f5c7182'
+srcHash: '239f7bec431a'
 title: 'Garganta del Diablo: guía de viaje desde Puerto Iguazú (4.9★)'
-description: La Garganta del Diablo es el mayor salto de las Cataratas del Iguazú. Con 4.9★ (662 reseñas), aquí encontrará la opinión de los visitantes, información sobre horarios y consejos prácticos.
-quickAnswer: La Garganta del Diablo es el mayor salto de las Cataratas del Iguazú. Se encuentra dentro del Parque Nacional Iguazú, a unos 18 km de Puerto Iguazú, y se llega a ella en el tren de la selva del parque y recorriendo después una larga pasarela sobre el río. Conviene tomar el primer tren de la mañana, antes de que empiecen a llegar los grupos, e ir preparado para terminar empapado.
+description: La Garganta del Diablo es el mayor salto de las Cataratas del Iguazú. La pasarela que lleva al borde del salto está cerrada desde agosto de 2026. Con 4.9★ (662 reseñas), aquí encontrará la opinión de los visitantes, información sobre horarios y consejos prácticos.
+quickAnswer: La Garganta del Diablo es el mayor salto de las Cataratas del Iguazú, dentro del Parque Nacional Iguazú, a unos 18 km de Puerto Iguazú. La pasarela que lleva al borde del salto está cerrada desde agosto de 2026, cuando se retiró el piso para protegerlo de la crecida, y aún no se ha anunciado una fecha de reapertura. El resto del parque está abierto, así que organice el día en torno a los circuitos Superior e Inferior.
 faq:
   - q: ¿Cómo se llega a la Garganta del Diablo desde Puerto Iguazú?
-    a: Desde la terminal de ómnibus de Puerto Iguazú puede tomar un autobús, o bien un taxi, hasta la entrada del Parque Nacional Iguazú, a unos 18 km. Ya en el parque, suba al Tren de la Selva hasta la Estación Garganta del Diablo. Allí comienza una pasarela de algo más de un kilómetro que cruza el río y lleva hasta el mirador.
+    a: Desde la terminal de ómnibus de Puerto Iguazú puede tomar un autobús, o bien un taxi, hasta la entrada del Parque Nacional Iguazú, a unos 18 km. La pasarela de la Garganta del Diablo está cerrada, así que, una vez en el parque, tome el Tren de la Selva hasta la Estación Cataratas para recorrer los circuitos Superior e Inferior.
   - q: ¿Cuánto tiempo hay que dedicar a la Garganta del Diablo?
-    a: Calcule unas dos horas para el tren de ida, la caminata, la estancia en el mirador y el regreso. La mayoría de los visitantes pasa el día entero en el parque para recorrer también los circuitos Superior e Inferior.
+    a: Mientras la pasarela esté cerrada, no se puede llegar al borde del salto. Los circuitos Superior e Inferior llevan unos 90 minutos cada uno, así que reserve la mayor parte del día para el parque. Cuando reabra la pasarela, la ida y vuelta a la Garganta llevará unas dos horas.
   - q: ¿Me mojaré en la Garganta del Diablo?
-    a: Casi con toda seguridad. El rocío empapa el mirador, sobre todo cuando el río viene crecido. Lleve un poncho o un chubasquero y guarde el móvil en una funda impermeable.
+    a: En el mirador, casi con toda seguridad. El Circuito Inferior también lo acerca lo suficiente a las cataratas como para que le alcance el rocío. Lleve un poncho o un chubasquero y guarde el móvil en una funda impermeable.
   - q: ¿Es mejor ver la Garganta del Diablo desde Argentina o desde Brasil?
-    a: Desde Argentina se ve de cerca, ya que la pasarela termina justo en el borde del salto. El parque brasileño de Foz do Iguaçu, por su parte, ofrece una amplia panorámica de las cataratas. Si dispone de dos días, visite ambos.
+    a: Mientras la pasarela argentina esté cerrada, la vista la tendrá desde Brasil. El parque de Foz do Iguaçu ofrece una amplia panorámica de las cataratas, incluida la Garganta. Su mirador de la Garganta del Diablo también puede cerrar cuando el río viene crecido, como ocurrió en septiembre de 2026, así que compruébelo antes de cruzar. Si dispone de dos días, visite ambos lados.
   - q: ¿Se puede visitar la Garganta del Diablo de noche?
-    a: Algunas noches al mes, el parque organiza paseos guiados de luna llena. Como las fechas siguen el calendario lunar, consulte las próximas convocatorias y cómo reservar en la web oficial del Parque Nacional Iguazú.
+    a: A la propia Garganta del Diablo, no. Los paseos guiados de luna llena del parque recorren los miradores del Circuito Superior unas cinco noches al mes. Las fechas siguen el calendario lunar, así que consulte la web oficial de Iguazú Argentina y reserve con antelación.
 ---
 
 ## Un río que se queda sin suelo
 
-En el último tramo, la pasarela avanza sobre aguas abiertas hasta que, de pronto, el río deja de existir. La Garganta del Diablo es un abismo en forma de U donde el río Iguazú se precipita a la vez por tres de sus lados. La nube de rocío sube tanto que con frecuencia oculta por completo el borde opuesto.
+La Garganta del Diablo es un abismo en forma de U donde el río Iguazú se precipita a la vez por tres de sus lados. La nube de rocío sube tanto que con frecuencia oculta por completo el borde opuesto, y los vencejos se lanzan de lleno a la cortina de agua para llegar a sus nidos en la roca que hay detrás.
 
-Bajo sus pies, la rejilla metálica cruza un río pardo y tranquilo de corriente lenta, salpicado de pequeñas islas boscosas. Precisamente esa calma hace que el borde resulte tan repentino. En el mirador el estruendo no cesa y la bruma lo empapa todo. Los vencejos se lanzan en picado contra la cortina de agua, ya que anidan en la roca que se oculta detrás.
+Hasta agosto de 2026, una pasarela metálica llevaba a los visitantes por encima de un río pardo y tranquilo de corriente lenta y de pequeñas islas boscosas hasta un mirador justo al borde del salto. Entonces el parque retiró el piso y las barandillas de la pasarela para protegerlos de la crecida prevista. El circuito permanece cerrado desde entonces y aún no se ha anunciado una fecha de reapertura.
 
-## Primero el tren, luego la pasarela y al final el rocío
+## Qué puede ver en su lugar
 
-Llegar hasta aquí exige cierta planificación. Desde la terminal de ómnibus de Puerto Iguazú salen autobuses hacia la entrada del parque nacional, situada a unos 18 km. Si prefiere no esperar, puede hacer el mismo trayecto en taxi o en remís.
+El resto del parque está abierto y da de sobra para pasar un día entero.
 
-Ya dentro del parque, el Tren de la Selva, de vía estrecha, va desde la Estación Central hasta la Estación Cataratas y prosigue después hasta la Estación Garganta del Diablo. Desde esta última parada, una pasarela de algo más de un kilómetro atraviesa el curso superior del río y conduce al mirador.
+- **Circuito Superior**: recorre la parte alta de una larga sucesión de saltos. Son unos 3,7 km de ida y vuelta, sin escalones, y se tarda alrededor de 90 minutos.
+- **Circuito Inferior**: desciende por debajo de los saltos para contemplarlos desde abajo, tan cerca que se siente el rocío. Son unos 2,9 km, con algunos tramos de escaleras empinadas, y también se tarda alrededor de 90 minutos.
+- **Tren de la Selva**: es el tren de vía estrecha que va de la Estación Central a la Estación Cataratas, donde comienzan ambos circuitos.
+- **Sendero Macuco**: es un recorrido más largo por la selva, lejos de las mayores aglomeraciones. Por la tarde, el último acceso es más temprano que en los circuitos.
 
-El paseo es llano y sencillo. Para el tren de ida, la caminata, la estancia en el mirador y el regreso, calcule unas dos horas. Como el mirador no tiene ningún techo, acabará con la ropa húmeda lleve lo que lleve.
+Para ver la propia Garganta, cruce a Brasil. El parque nacional de Foz do Iguaçu ofrece una amplia panorámica de las cataratas que incluye la Garganta vista a distancia.
 
 ## Cuándo lucen mejor las cataratas
 
-El caudal varía a lo largo del año. Cuando ha llovido mucho río arriba, la Garganta se convierte en un rugido de aguas pardas y revueltas. En las épocas más secas, en cambio, se distinguen mejor la roca y cada uno de los saltos por separado.
+El caudal varía a lo largo del año. Cuando ha llovido mucho río arriba, las cataratas se convierten en un rugido de aguas pardas y revueltas. En las épocas más secas, en cambio, se distinguen mejor la roca y cada uno de los saltos por separado.
 
-La luz de la mañana suele favorecer la visita, y en los días soleados es habitual ver arcoíris en el rocío. Algunas noches al mes, el parque organiza además paseos guiados de luna llena hasta la Garganta. Sus fechas dependen del calendario lunar, así que consulte la web oficial del Parque Nacional Iguazú antes de organizar su viaje en torno a uno de ellos.
+La luz de la mañana suele favorecer la visita, y en los días soleados es habitual ver arcoíris en el rocío. Unas cinco noches al mes, el parque organiza además paseos guiados de luna llena por el Circuito Superior. Sus fechas dependen del calendario lunar, así que consulte la web oficial antes de organizar su viaje en torno a uno de ellos.
 
-Los horarios de apertura y la frecuencia de los trenes pueden cambiar. Verifique ambos datos en la web oficial antes de viajar.
+El parque abre todos los días del año, incluidos los festivos y los días de lluvia, de 8:00 a 18:00, y desde las 7:00 en plena temporada alta de verano. El último ingreso al parque es a las 16:00 y el acceso a los circuitos se cierra a las 16:45.
 
-## Cómo organizarse en un parque con una sola línea de tren
+## Cómo organizar el día
 
-Para llegar a la Garganta, todo depende de una única línea de tren, y eso es lo que marca el ritmo de la visita.
+Desde la terminal de ómnibus de Puerto Iguazú salen autobuses hacia la entrada del parque nacional, situada a unos 18 km. Si prefiere no esperar, puede hacer el mismo trayecto en taxi o en remís.
 
-- **Vaya primero a la Garganta.** La mayoría de los visitantes empieza por los circuitos más cercanos a la Estación Cataratas. Si toma el primer tren directamente hasta Garganta del Diablo, lo normal es que encuentre el mirador más tranquilo.
-- **Compre las entradas con antelación si puede.** La entrada se abona en el parque, aunque normalmente también es posible adquirirla por internet. El precio vigente figura en la web oficial y en la taquilla. Se aceptan ampliamente tanto pesos argentinos como tarjetas, pero lleve una alternativa por si falla el lector de tarjetas.
-- **No se acerque a los coatíes.** Estos coatíes de cola anillada se muestran muy atrevidos en las estaciones de tren y en las zonas de comida. Muerden y arañan cuando se les da de comer, algo que el parque prohíbe. Mantenga la comida bien guardada.
-- **Haga sus fotos y siga adelante.** El mirador es estrecho, de modo que, una vez tomadas sus fotografías, deje sitio a quienes vienen detrás y emprenda el regreso por la pasarela.
-- **Tenga presente el último tren de vuelta.** Consulte el horario nada más llegar para no tener que regresar caminando junto a las vías.
+- **Elija la fecha y la hora al comprar la entrada.** Las entradas se emiten para el día y la hora de ingreso que elija y, por lo general, no se pueden cambiar después. El precio vigente figura en la web oficial y en la taquilla. Se aceptan ampliamente tanto pesos argentinos como tarjetas, pero lleve una alternativa por si falla el lector de tarjetas.
+- **Tome uno de los primeros trenes.** A medida que avanza la mañana llegan más grupos, así que los circuitos están más tranquilos a primera hora.
+- **No se acerque a los coatíes.** Estos animales de cola anillada se muestran muy atrevidos en las estaciones de tren y en las zonas de comida. Muerden y arañan cuando se les da de comer, algo que el parque prohíbe. Mantenga la comida bien guardada.
+- **No se salga de las pasarelas ni de los senderos señalizados.** Está prohibido acceder a la vía del tren y a la pasarela cerrada.
+- **Tenga presente el último tren de vuelta.** Consulte el horario nada más llegar para no quedarse en el extremo más alejado del parque.
 
-## Qué llevar a la pasarela
+## Qué llevar
 
-En cuestión de segundos quedará empapado, y no hay ningún lugar donde secarse.
+El rocío también le alcanza en el Circuito Inferior y no hay ningún lugar donde secarse.
 
 - Un chubasquero ligero o un poncho
 - Una funda impermeable o una bolsa con cierre para el móvil
 - Un paño para limpiar objetivos, porque la bruma los cubre todos
-- Calzado o sandalias que se agarren bien al metal mojado
+- Calzado que se agarre bien al metal mojado
 - Agua y protección solar para los tramos de pasarela sin sombra
 
-## El resto de las cataratas y la otra orilla
+## Cuando reabra la pasarela
 
-La Garganta es el momento culminante, pero la mayoría de la gente dedica un día entero al parque. El Circuito Superior recorre la parte alta de una larga sucesión de saltos, mientras que el Circuito Inferior desciende por debajo de ellos y permite contemplarlos desde abajo.
+Siga en el Tren de la Selva más allá de la Estación Cataratas hasta la Estación Garganta del Diablo. Desde allí, recorra la pasarela llana de algo más de un kilómetro que cruza el curso superior del río hasta el mirador. Un sendero señalizado desde la Estación Cataratas permite cubrir el mismo trayecto en unos 40 minutos. Vaya allí a primera hora de la mañana, ya que la mayoría de los visitantes empieza por los circuitos más cercanos.
 
-Si dispone de un segundo día, cruce el Puente Tancredo Neves hasta Foz do Iguaçu, en Brasil. Su parque nacional ofrece una amplia panorámica de las cataratas que incluye la Garganta vista a distancia. Antes de ir, compruebe qué requisitos fronterizos se aplican a su nacionalidad.
+Para ver el lado brasileño, cruce el Puente Tancredo Neves hasta Foz do Iguaçu. Antes de ir, compruebe qué requisitos fronterizos se aplican a su nacionalidad y, si el río viene crecido, confirme que el mirador brasileño de la Garganta del Diablo esté abierto.
 
 De vuelta en Puerto Iguazú, en el Hito Tres Fronteras confluyen Argentina, Brasil y Paraguay, separados por los ríos. Es una parada cómoda al atardecer tras un día empapado en las cataratas.

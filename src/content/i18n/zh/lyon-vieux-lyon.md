@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: lyon-vieux-lyon
-srcHash: 'ef3f6f25af6c'
+srcHash: '311868199195'
 title: 里昂旧城(Vieux Lyon)旅行指南
 description: 里昂旧城(Vieux Lyon)是索恩河(Saône)西岸的文艺复兴街区，最适合花半天时间步行游览:穿梭于特拉布传道(traboules,隐秘通道)之间，乘缆车登上富维耶山(Fourvière),最后以一顿布雄(bouchon)晚餐收尾。
 quickAnswer: 里昂旧城(Vieux Lyon)是索恩河(Saône)西岸的文艺复兴街区，最适合花半天时间步行游览:穿梭于特拉布传道(traboules,隐秘通道)之间，乘缆车登上富维耶大教堂(Fourvière basilica),最后以一顿布雄(bouchon)晚餐收尾。建议工作日上午前往以避开人潮，并穿平底鞋。这里的鹅卵石路和台阶会让人吃不消。
@@ -26,11 +26,11 @@ faq:
 
 ## 如何前往
 
-这片街区有自己的地铁站——Vieux Lyon站(D线),出站即可抵达圣让广场(Place Saint-Jean)边缘。你也可以从半岛区(Presqu'île)步行穿过索恩河，经由邦拿巴桥(Pont Bonaparte)或法院人行桥(Passerelle du Palais de Justice)——从贝勒库尔广场(Bellecour)出发只需五分钟。如果你是从富维耶山(Fourvière hill)下来，缆车(从Vieux Lyon地铁站附近的"Fourvière"线出发)能让陡峭的下坡路变得轻松；若步行上山，经由古吉永坡道(Montée du Gourguillon)或玫瑰园小径(Jardin du Rosaire)大约需要20-25分钟。
+这片街区有自己的地铁站——Vieux Lyon站(D线),出站即可抵达圣让广场(Place Saint-Jean)边缘。你也可以从半岛区(Presqu'île)步行穿过索恩河，经由邦拿巴桥(Pont Bonaparte)或法院人行桥(Passerelle du Palais de Justice)——从贝勒库尔广场(Bellecour)出发只需五分钟。如果你从富维耶山(Fourvière hill)下来，请乘缆车到Vieux Lyon地铁站。若步行上山，经由古吉永坡道(Montée du Gourguillon)或玫瑰园小径(Jardin du Rosaire)大约需要20-25分钟。
 
 ## 看什么、玩什么
 
-从**圣让街**(Rue Saint-Jean)开始游览，这是整个街区的主干道，不妨钻进那些没有标记的门洞——里昂著名的*特拉布传道(traboules)*就藏身于此，这些带顶的通道曾让丝绸工人无需暴露在风雨中就能在街巷间搬运货物。许多通道在白天对公众开放(挂有红金色"traboule"标志牌的即为可参观区域);圣让街27号(27 Rue Saint-Jean)通往布夫街(Rue du Boeuf)的那条通道是最受欢迎的拍照地之一，从庭院中就能看到它的螺旋楼梯(*vis*)。
+从整个街区的主干道**圣让街**(Rue Saint-Jean)开始游览，留意那些挂有红金两色的"traboule"标志牌的门洞——里昂著名的*特拉布传道(traboules)*就藏身于此，这些带顶的通道曾让丝绸工人无需暴露在风雨中就能在街巷间搬运货物。许多通道在白天对公众开放，可以进入的通道都挂有红金两色的"traboule"标志牌。从圣让街27号(27 Rue Saint-Jean)通往三玛丽街6号(6 Rue des Trois-Maries)的那条通道是人们最常拍照的地方之一，从庭院中就能看到它的螺旋楼梯。如果你想前往布夫街(Rue du Bœuf)，请从圣让街54号(54 Rue Saint-Jean)进入长通道(Longue Traboule)。
 
 位于街区南端的**圣让洗礼堂大教堂(Cathédrale Saint-Jean-Baptiste)**融合了罗曼式与哥特式风格，内有一座至今仍在报时的14世纪天文钟。从教堂前广场出发,**缆车**(隶属于里昂公共交通网络TCL)可直达**富维耶圣母大教堂(Basilique Notre-Dame de Fourvière)**,其金碧辉煌的内部装饰与山顶露台可俯瞰里昂全城屋顶及罗讷河(Rhône)与索恩河(Saône)的交汇处，是欣赏全景的最佳地点。仅大教堂与观景台部分就建议预留45分钟。
 

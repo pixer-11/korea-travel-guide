@@ -1,21 +1,21 @@
 ---
 lang: es
 slug: seoul-cheonggyecheon
-srcHash: '60ebadb6f5e5'
+srcHash: 'eb6a857b57c7'
 title: 'Cheonggyecheon: Guía de viaje de Seúl'
-description: Cheonggyecheon es el arroyo restaurado y hundido que atraviesa el centro de Seúl desde Gwanghwamun hasta Dongdaemun, un paseo al aire libre y gratuito bordeado de sauces.
-quickAnswer: 'Cheonggyecheon es el arroyo restaurado y hundido que atraviesa el centro de Seúl desde Gwanghwamun hasta Dongdaemun: un paseo al aire libre y gratuito, bordeado de sauces, pasos de piedra y arte público, ideal para un paseo de una hora más que para dedicarle todo el día. Empieza en la Plaza Cheonggye (Cheonggye Plaza, cerca de la estación Gwanghwamun, Línea 5, Salida 5) y camina hacia el este en dirección a Dongdaemun; ve temprano por la mañana o después del anochecer entre semana para evitar las multitudes que se acumulan las tardes de fin de semana.'
+description: Cheonggyecheon es un arroyo restaurado que discurre por debajo del nivel de la calle, atraviesa el centro de Seúl y continúa más allá de Dongdaemun. A sus orillas hay un paseo gratuito al aire libre con sauces, pasos de piedra y arte público, más adecuado para una caminata de una hora que para pasar allí todo el día.
+quickAnswer: Cheonggyecheon es un arroyo restaurado que discurre por debajo del nivel de la calle, atraviesa el centro de Seúl y continúa más allá de Dongdaemun. A sus orillas hay un paseo gratuito al aire libre con sauces, pasos de piedra y arte público, más adecuado para una caminata de una hora que para pasar allí todo el día. Empieza en la Plaza Cheonggye (Cheonggye Plaza, cerca de la estación Gwanghwamun, Línea 5, Salida 5) y camina hacia el este en dirección a Dongdaemun; ve temprano por la mañana o después del anochecer entre semana para evitar las multitudes que se acumulan las tardes de fin de semana.
 faq:
   - q: ¿Cómo llego a Cheonggyecheon?
     a: Camina hasta la Plaza Cheonggye (Cheonggye Plaza), el punto de partida del arroyo, desde la estación Gwanghwamun (Línea 5, Salida 5) o la estación City Hall (Líneas 1/2), ambas a unos 5 minutos a pie. Las estaciones Jonggak y Dongdaemun ofrecen puntos de acceso más adelante en el recorrido.
   - q: ¿Hay que pagar entrada?
     a: 'No: Cheonggyecheon es un paseo público gratuito y abierto, sin puertas ni entradas.'
   - q: ¿Cuánto tiempo debería dedicarle?
-    a: La mayoría de los visitantes camina de 1 a 2 km desde la Plaza Cheonggye hasta el puente Gwangtong o el puente Supyo, unos 30-45 minutos. Recorrer los 11 km completos hasta Dongdaemun lleva más de 3 horas.
+    a: La mayoría de los visitantes camina de 1 a 2 km desde la Plaza Cheonggye hasta el puente Gwangtong o el puente Supyo, unos 30-45 minutos. El tramo restaurado tiene una longitud total de 5,84 km y va desde Taepyeong-ro hasta el puente ferroviario de Sindap, pasando por Dongdaemun.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Las mañanas entre semana antes de las 10:00 o las noches después de cenar son los momentos más calmados. Las tardes de fin de semana, especialmente cerca de la Plaza Cheonggye, reciben la mayor afluencia de gente.
   - q: ¿Qué hay cerca que valga la pena combinar con la visita?
-    a: El mercado Gwangjang (Gwangjang Market) para comida callejera, Insadong para compras tradicionales, y la Dongdaemun Design Plaza en el extremo oriental del arroyo, todos a poca distancia a pie del camino.
+    a: El mercado Gwangjang (Gwangjang Market), donde puedes probar comida callejera, Insadong, para hacer compras tradicionales, y la Dongdaemun Design Plaza, más al este, están a poca distancia a pie del paseo.
 ---
 
 ## Por qué ir
@@ -26,7 +26,7 @@ No es un espacio salvaje —nunca estás a más de unos metros de un puente peat
 
 ## Qué es realmente lo que ves
 
-Cheonggyecheon no es un elemento natural que estés redescubriendo: es un proyecto de ingeniería civil de 2005. Durante décadas el arroyo corrió bajo una autopista; el agua de debajo era, en gran parte, bombeada y no un curso de agua natural, y todo el corredor de 11 km desde Gwanghwamun hasta Dab-dong fue demolido y reconstruido como un parque lineal.
+Cheonggyecheon no es un elemento natural que estés redescubriendo: es un proyecto de ingeniería civil de 2005. Durante décadas el arroyo corrió bajo una autopista. Gran parte del agua que circulaba por debajo se bombeaba, y el tramo de 5,84 km desde Taepyeong-ro hasta el puente ferroviario de Sindap, pasando por Dongdaemun, se restauró como parque lineal.
 
 Saber esto cambia la forma en que interpretas lo que ves: los muros de piedra, las hileras de puentes bajos, cada uno con su propio nombre y diseño, el patrón iluminado con LED de la "Fuente de las Velas" (Candlelight Fountain) cerca del inicio, y el mural de mosaico que representa una procesión real de la era Joseon forman parte de un diseño deliberado y continuo, no de una historia acumulada.
 
@@ -36,11 +36,11 @@ En el primer kilómetro cerca de Gwanghwamun pasarás junto a esculturas, entre 
 
 El punto de acceso más útil es la Plaza Cheonggye (Cheonggye Plaza), en el extremo occidental del arroyo, a la que se llega desde la estación Gwanghwamun (Línea 5, Salida 5) o la estación City Hall (Línea 1 o 2, Salida 4/5), ambas a cinco minutos a pie. Si prefieres unirte a medio camino, tanto la estación Jonggak (Línea 1, Salida 5) como la estación Dongdaemun History & Culture Park (Líneas 2, 4, 5) te dejan a un par de minutos a pie del camino del arroyo.
 
-No hay control de entrada ni tarifa: simplemente bajas por una escalera o rampa desde el nivel de la calle cada vez que ves una.
+No hay control de entrada ni se cobra por entrar. Simplemente bajas por una escalera o una rampa desde el nivel de la calle. Cuando llueve mucho se cierra el camino inferior, así que ten un plan alternativo para los días de lluvia.
 
 ## Cuánto tiempo dedicarle y por dónde caminar
 
-La mayoría de los visitantes no recorre los 11 km completos; una visita satisfactoria consiste en el primer tramo de 1-2 km desde la Plaza Cheonggye hasta el puente Gwangtong o el puente Supyo, aproximadamente, lo que lleva de 30 a 45 minutos a un ritmo tranquilo y cubre el tramo más fotografiado: el muro de la cascada de la plaza, los cruces de piedras escalonadas y las orillas bordeadas de sauces.
+La mayoría de los visitantes no recorre los 5,84 km del tramo restaurado. Para disfrutar de la visita basta con caminar los primeros 1-2 km desde la Plaza Cheonggye hasta las inmediaciones del puente Gwangtong o del puente Supyo. A un ritmo tranquilo se tarda de 30 a 45 minutos y se recorre el tramo más fotografiado, con el muro de la cascada escalonada de la plaza, los pasos de piedra para cruzar el arroyo y las orillas bordeadas de sauces.
 
 Si tienes más tiempo, continuar hasta la Dongdaemun Design Plaza te da un punto final natural, con tiendas y comida callejera cerca.
 
@@ -56,4 +56,4 @@ Trátalo como un corredor para caminar, no como una parada turística: los ofici
 
 No hay nada que comprar ni ninguna entrada que pagar, así que evita cualquier tour o aplicación que cobre una tarifa de entrada. El efectivo y las tarjetas son irrelevantes aquí: solo gastarás dinero en las cafeterías y puestos callejeros a nivel de calle, donde el pago con tarjeta es lo habitual. Dado lo popular que es este tramo, la estrategia más inteligente es el momento del día, no buscar una entrada secreta: ve justo después del amanecer o bien entrada la noche para conseguir fotos sin una multitud de paraguas y grupos turísticos de fondo.
 
-El error más común de los turistas es tratar Cheonggyecheon como una excursión de medio día; en realidad, lo que mejor funciona es un paseo ágil de 30 a 60 minutos combinado con otra cosa cerca —el mercado Gwangjang para comida callejera, Insadong para ir de compras, o la Dongdaemun Design Plaza en el extremo oriental— en lugar de tratarlo como un destino en sí mismo.
+El error más común de los turistas es tratar Cheonggyecheon como una excursión de medio día. En lugar de dedicarle una visita en exclusiva, lo mejor es dar un paseo a buen paso de 30 a 60 minutos y combinarlo con algún lugar cercano, como el mercado Gwangjang para probar comida callejera, Insadong para ir de compras o la Dongdaemun Design Plaza, más al este.

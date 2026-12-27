@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: sheung-wan-hollywood-road-park
-srcHash: 'b6b0ec3e1ccb'
+srcHash: '1f93d19936dd'
 title: 'Hollywood Road Park: guía de viaje de Sheung Wan (4.0★)'
-description: Hollywood Road Park es un pequeño rincón escalonado de calma justo debajo del Templo Man Mo en Sheung Wan, construido alrededor de estanques ornamentales, un pabellón chino de columnas rojas y una tradicional puerta luna. 4.0★ (853 reseñas). Lo que dicen los visitantes, horarios y consejos.
-quickAnswer: Hollywood Road Park es un pequeño rincón escalonado de calma justo debajo del Templo Man Mo (Man Mo Temple) en Sheung Wan, construido alrededor de estanques ornamentales, un pabellón chino de columnas rojas y una tradicional puerta luna. Está abierto las 24 horas, y es más tranquilo entre las 7:00 y las 8:00 —tanto en días de semana como fines de semana— antes de que lleguen los grupos de tai chi y los visitantes del fin de semana a media mañana. Dedícale entre 20 y 30 minutos en tu camino entre el Templo Man Mo y las tiendas de antigüedades de Sheung Wan.
+description: Hollywood Road Park es un pequeño rincón escalonado de calma cerca de Chuk Lin Lane, en Sheung Wan, construido alrededor de estanques ornamentales, un pabellón chino de columnas rojas y una tradicional puerta luna. 4.0★ (853 reseñas). Lo que dicen los visitantes, horarios y consejos.
+quickAnswer: Hollywood Road Park es un pequeño rincón escalonado de calma cerca de Chuk Lin Lane, en Sheung Wan, construido alrededor de estanques ornamentales, un pabellón chino de columnas rojas y una tradicional puerta luna. Está abierto las 24 horas, y es más tranquilo entre las 7:00 y las 8:00 —tanto en días de semana como fines de semana— antes de que lleguen los grupos de tai chi y los visitantes del fin de semana a media mañana. Dedícale entre 20 y 30 minutos en tu camino entre el Templo Man Mo y las tiendas de antigüedades de Sheung Wan.
 faq:
   - q: ¿Cómo llego a Hollywood Road Park?
-    a: Toma el MTR hasta la estación de Sheung Wan (Sheung Wan Station), salida A2, y luego camina cuesta arriba unos 10-15 minutos por Hollywood Road. Está justo al lado del Templo Man Mo (Man Mo Temple).
+    a: Toma el MTR hasta la estación de Sheung Wan (Sheung Wan Station), salida A2, y luego camina cuesta arriba unos 10-15 minutos por Hollywood Road. Está cerca de Chuk Lin Lane.
   - q: ¿Hay que pagar entrada?
     a: No, la entrada es gratuita y el parque está abierto las 24 horas todos los días, así que no hay un horario de cierre fijo que tener en cuenta.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo debería quedarme aquí?
     a: La mayoría de los visitantes pasa entre 20 y 30 minutos, suficiente para recorrer las terrazas, ver la puerta luna y los estanques, y sentarse un rato cerca del pabellón.
   - q: ¿Qué más hay cerca?
-    a: El Templo Man Mo (Man Mo Temple) está justo al lado, y las tiendas de antigüedades de Hollywood Road, Ladder Street y PMQ están todas a 10-15 minutos a pie.
+    a: El Templo Man Mo (Man Mo Temple) está más adelante por Hollywood Road, y tanto las tiendas de antigüedades de esa calle como Ladder Street y PMQ quedan a 10-15 minutos a pie.
 ---
 
 ## Por qué ir
@@ -30,7 +30,7 @@ No es una atracción grandiosa, ni pretende serlo. Ese es precisamente el punto:
 
 El parque está justo sobre Hollywood Road, un nivel por encima de Queen's Road Central. Desde la estación de metro de Sheung Wan (Sheung Wan MTR station, salida A2), es una caminata de unos 10-15 minutos cuesta arriba por los empinados callejones del barrio.
 
-La mayoría de los visitantes lo combina con el Templo Man Mo (Man Mo Temple), justo al lado de la sección superior del parque —su humo de incienso a menudo se filtra por encima del muro—. Viniendo desde Central, también puedes subir por Ladder Street, una de las antiguas calles escalonadas de Hong Kong.
+La mayoría de los visitantes lo combina con el Templo Man Mo (Man Mo Temple), más adelante en la misma calle, en los números 124–130 de Hollywood Road. Viniendo desde Central, también puedes subir por Ladder Street, una de las antiguas calles escalonadas de Hong Kong.
 
 Al ser escalonado, hay que contar con escaleras. Es manejable, pero no es llano, así que tenlo en cuenta si llevas un cochecito o tienes problemas de movilidad.
 
@@ -62,7 +62,7 @@ Hollywood Road Park no es un secreto local: es un punto conocido dentro de la ru
 - Llega entre las **7:00 y las 8:00** para el recorrido más tranquilo, cuando lo usan mayormente residentes haciendo ejercicio en lugar de grupos turísticos.
 - Evita el horario de **10:00 a 18:00 los fines de semana**, cuando visitantes del templo y compradores pasan en masa.
 - No hay nada que comprar ni que pagar: no hay propinas, ni entradas, ni puestos de venta dentro.
-- Trátalo como una pausa de cinco a diez minutos, no como un destino en sí mismo; la mayoría de los locales lo cruzan durante una caminata más larga en lugar de visitarlo de forma independiente.
+- Reserva 20-30 minutos para hacer una pausa durante una caminata más larga, ya que la mayoría de los locales cruzan el parque de paso en lugar de venir expresamente a visitarlo.
 - Mantén la voz baja cerca del pabellón: también funciona como un lugar tranquilo de descanso para los residentes mayores, y ese es el tono que conviene respetar.
 
 El error que cometen los visitantes es tratarlo como una parada para fotos y pasar corriendo. Detente en los estanques, siéntate en un banco unos minutos y deja que el ruido de Hollywood Road se desvanezca detrás de la rocalla. Para eso está, en realidad, el parque.
@@ -71,7 +71,7 @@ El error que cometen los visitantes es tratarlo como una parada para fotos y pas
 
 Combina el parque con un breve recorrido por Sheung Wan en lugar de visitarlo por separado.
 
-- **Templo Man Mo (Man Mo Temple)**: justo al lado, el templo lleno de incienso más evocador de Hong Kong
+- **Templo Man Mo (Man Mo Temple)**: más adelante por Hollywood Road, el templo más evocador de Hong Kong, envuelto en humo de incienso
 - **Tiendas de antigüedades de Hollywood Road**: porcelana, curiosidades y recuerdos de la era de Mao a lo largo de la calle, más abajo
 - **Ladder Street**: la histórica calle escalonada que conecta Sheung Wan con Central
 - **PMQ**: antiguos alojamientos de policías casados convertidos en un espacio de diseño y artesanía, a 10 minutos a pie

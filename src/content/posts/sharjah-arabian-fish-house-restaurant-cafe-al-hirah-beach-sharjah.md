@@ -101,7 +101,7 @@ faq:
       the corniche or a longer visit to Sharjah's waterfront and nearby city
       attractions.
 aiGenerated: true
-updatedDate: '2026-11-18'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
@@ -118,7 +118,7 @@ Public transport options are limited in this part of Sharjah, so a taxi, ride-ha
 
 ## What to eat
 
-The draw here is whole fresh fish — commonly hammour, kingfish (chanad), and shrimp — displayed on ice and sold by weight, then cooked to your preference: grilled, fried, or in a spiced masala-style sauce. Order it "Sayadieh" style if you want the classic Gulf preparation of fish over spiced rice, or ask for it simply grilled with lemon and garlic if you'd rather taste the fish itself.
+The draw here is fresh seafood, commonly whole hammour, kingfish (chanad) and shrimp, displayed on ice and sold by weight, then grilled, fried or cooked in a spiced masala-style sauce. Order it "Sayadieh" style if you want the classic Gulf preparation of fish over spiced rice, or ask for it simply grilled with lemon and garlic if you'd rather taste the fish itself.
 
 Sides typically include a fattoush or tabbouleh salad, garlic sauce, and Arabic bread, and many tables share a mixed platter rather than ordering individually. Because pricing depends on the fish's weight and market rate that day, treat any number you hear in advance as a rough guide. Ask staff to confirm the per-kilo rate before they cook it, which is standard practice at pay-by-weight seafood restaurants throughout the Gulf.
 
@@ -128,10 +128,10 @@ Part of what elevates this beyond a standard seafood grill is the location right
 
 ## When to go
 
-Cooler months (roughly November through March) are the most comfortable for outdoor seaside dining in Sharjah, when evening temperatures make sitting by the water genuinely pleasant rather than a heat-endurance exercise. In summer, an air-conditioned indoor table or a very early or late sitting is the more realistic plan. Evenings around sunset are popular for obvious reasons, so if you want a table without a wait, early lunch (around noon-1pm) or dinner right at opening tends to be calmer.
+Cooler months (roughly November through March) are the most comfortable for outdoor seaside dining in Sharjah, when evening temperatures make sitting by the water genuinely pleasant rather than a heat-endurance exercise. In summer, an air-conditioned indoor table or a very early or late sitting is the more realistic plan. Evenings around sunset are popular for obvious reasons, so if you want a table without a wait, aim for an early lunch (around noon-1pm).
 
 ## How to visit like a local
 
-This is a well-known, heavily reviewed restaurant rather than a hidden find, so the smart move is managing timing rather than seeking secrecy. Weekend evenings (Thursday-Saturday nights, plus Friday afternoon) draw the biggest crowds; a weekday lunch or an early dinner around 6pm is your best shot at walking in without a long wait. Most Gulf seafood-by-weight restaurants don't take detailed reservations for specific fish selections since the catch and pricing vary daily, so calling ahead mainly confirms opening hours rather than securing a table. Walking in remains standard practice.
+This is a well-known, heavily reviewed restaurant rather than a hidden find, so the smart move is managing timing rather than seeking secrecy. Weekend evenings draw the biggest crowds, and Sharjah's weekend runs from Friday to Sunday; a weekday lunch or an early dinner around 6pm is your best shot at walking in without a long wait. Most Gulf seafood-by-weight restaurants don't take detailed reservations for specific fish selections since the catch and pricing vary daily, so calling ahead mainly confirms opening hours rather than securing a table. Walking in remains standard practice.
 
 Cash and card are both typically accepted, and a modest tip (rounding up the bill or leaving 10% for good service) is appreciated though not obligatory, in line with general UAE dining norms. The most common visitor mistake is over-ordering fish by weight without asking the per-kilo price first. Always confirm cost before the fish goes on the grill, and consider sharing a mixed catch platter across the table rather than each person ordering separately, which is both more economical and more in keeping with how the dish is meant to be eaten.

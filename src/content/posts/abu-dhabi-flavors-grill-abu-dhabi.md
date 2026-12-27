@@ -79,7 +79,7 @@ quickAnswer: >-
   the dinner rush, and expect to share tables or wait if you arrive after 8pm.
 faq:
   - q: Do I need a reservation at Flavors Grill Abu Dhabi?
-    a: It's typically a walk-in restaurant rather than one requiring formal bookings, but given its high review volume, arriving right at opening for lunch or dinner improves your chance of quick seating.
+    a: Walk-ins are the norm, but arriving around noon for lunch or 6pm for dinner improves your chances of getting a table quickly.
   - q: How much does a meal cost?
     a: The listed price level is mid-range (roughly level 3 out of 4), suggesting a full platter meal is moderately priced rather than budget or luxury. Confirm current menu prices on the day since these change.
   - q: How do I get to Mina Street / Mina Zayed without a car?
@@ -89,7 +89,7 @@ faq:
   - q: What should I order?
     a: Charcoal-grilled staples like mixed grill platters, shish tawook, lamb chops, and kofta served with garlic sauce, hummus, and flatbread are the core of this style of grill house.
 aiGenerated: true
-updatedDate: '2026-11-21'
+updatedDate: '2026-12-28'
 ---
 ## Why go
 
@@ -109,7 +109,7 @@ With a price level in the mid-range bracket, expect casual-restaurant pricing ra
 
 ## Best time to visit
 
-Lunch (roughly 1–3pm) and early evening before 7pm tend to be calmer than the post-8pm dinner rush, when a restaurant with this much foot traffic is most likely to fill up. Weekends in Abu Dhabi run Friday–Saturday, so Thursday and Friday nights are typically the busiest; a Tuesday or Wednesday visit is a safer bet if you want a table without a wait.
+Lunch (roughly 1–3pm) and early evening before 7pm tend to be calmer than the post-8pm dinner rush, when a restaurant with this much foot traffic is most likely to fill up. The weekend in Abu Dhabi is Saturday and Sunday, with Friday as a half day, so Friday and Saturday nights are typically the busiest; a Tuesday or Wednesday visit is a safer bet if you want a table without a wait.
 
 The cooler months of November through March also make outdoor or open-air seating (if offered) far more comfortable than the summer heat, when much of Abu Dhabi dining shifts toward air-conditioned indoor spaces.
 

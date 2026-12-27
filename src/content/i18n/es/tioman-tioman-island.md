@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: tioman-tioman-island
-srcHash: '08325c22b96e'
+srcHash: 'c8d722031cfa'
 title: 'Isla Tioman: Guía de viaje (4.8★)'
-description: 'La isla Tioman se encuentra frente a la costa este de Malasia, en Pahang, a la que se llega en ferri desde Mersing o Tanjung Gemok, o con un vuelo corto al aeropuerto de Tioman. 4.8★ (1.528 opiniones): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: La isla Tioman se encuentra frente a la costa este de Malasia, en Pahang, a la que se llega en ferri desde Mersing o Tanjung Gemok, o con un vuelo corto al aeropuerto de Tioman. Ven por sus playas respaldadas por selva, el buceo con tubo y submarinismo en arrecifes de coral justo desde la arena, y las cómodas caminatas de un día entre kampungs. Elige entre marzo y octubre, cuando el mar está en calma y la visibilidad para el buceo es mejor.
+description: 'La isla Tioman se encuentra frente a la costa este de Malasia, en Pahang, y se llega a ella en ferri desde Mersing o Tanjung Gemok. 4.8★ (1.528 opiniones): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: La isla Tioman se encuentra frente a la costa este de Malasia, en Pahang, y se llega a ella en ferri desde Mersing o Tanjung Gemok. Ven por sus playas respaldadas por selva, el buceo con tubo y submarinismo en arrecifes de coral justo desde la arena, y las cómodas caminatas de un día entre kampungs. Elige entre marzo y octubre, cuando el mar está en calma y la visibilidad para el buceo es mejor.
 faq:
   - q: ¿Cómo llego a la isla Tioman?
-    a: En ferri desde Mersing o Tanjung Gemok, en la costa este de la Malasia peninsular (entre 1 y 2,5 horas aproximadamente), o volando al aeropuerto de Tioman desde Kuala Lumpur o Singapur cuando hay rutas operando.
+    a: En ferri desde Mersing o Tanjung Gemok, en la costa este de la Malasia peninsular, en una travesía de entre una hora y dos horas y media aproximadamente.
   - q: ¿Cuál es la mejor época del año para visitar?
     a: De marzo a octubre, durante la temporada seca, cuando el mar está en calma y los ferris funcionan con regularidad. Evita de noviembre a febrero, cuando el monzón del noreste trae aguas agitadas y algunos operadores cierran.
   - q: ¿Cuántos días necesito en Tioman?
@@ -26,7 +26,7 @@ Bajo la superficie, los arrecifes de coral bordean gran parte de la costa, por l
 
 ## Cómo llegar
 
-La mayoría de los visitantes llega a Tioman en ferri desde Mersing o Tanjung Gemok, en la costa de Pahang/Johor, un trayecto de aproximadamente una a dos horas y media según el muelle y las condiciones del mar. También hay un pequeño aeropuerto con vuelos ocasionales desde Kuala Lumpur o Singapur, útil si quieres evitar el barco por completo.
+La mayoría de los visitantes llega a Tioman en ferri desde Mersing o Tanjung Gemok, en la costa de Pahang/Johor, un trayecto de aproximadamente una a dos horas y media según el muelle y las condiciones del mar. También hay un pequeño aeropuerto, pero los vuelos regulares se suspendieron en noviembre de 2023, así que cuenta con ir en ferri.
 
 Los ferris dejan a los pasajeros en varios muelles de la isla: Kampung Tekek, Air Batang (ABC), Salang y Genting son los principales. Elige tu muelle según dónde te alojes, ya que las conexiones por carretera entre pueblos son limitadas y los taxis acuáticos o los senderos cortos por la selva cubren los tramos que faltan.
 

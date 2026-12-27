@@ -58,7 +58,7 @@ place:
 tags:
   - san francisco
   - bakery
-quickAnswer: Tartine Bakery, at the corner of Guerrero and 18th in the Mission District, is one of San Francisco's most-visited bakeries. Go right at opening (7:30am) to beat the line, especially on weekends when 9am–5pm gets packed. Come for the morning bun and country loaf, expect to stand and wait, and budget a mid-range tab for pastries and a hot pressed sandwich. It's open daily 7:30am–6pm, with the calmest weekend window being that first hour after opening.
+quickAnswer: Tartine Bakery, at the corner of Guerrero and 18th in the Mission District, is one of San Francisco's most-visited bakeries. Go right at opening (7:30am) to beat the line, especially on weekends when 9am–5pm gets packed. Come for the morning bun and country loaf, expect to stand and wait, and budget a mid-range tab for pastries and a hot pressed sandwich. It's open daily from 7:30am to 6pm except on Thanksgiving and Christmas Day, with the calmest weekend window being that first hour after opening.
 faq:
   - q: What's the best time to visit to avoid crowds?
     a: >-
@@ -86,7 +86,7 @@ faq:
       weekends. Most visitors grab their order to go and eat nearby, such as at
       Dolores Park a few minutes' walk away.
 aiGenerated: true
-updatedDate: '2026-11-15'
+updatedDate: '2026-12-28'
 ---
 ## Why Tartine still pulls a line
 
@@ -112,10 +112,10 @@ Inside, it's compact, a glass pastry case running along one wall, a small huddle
 
 ## When to go
 
-Check current hours before you go, since bakery schedules can shift. The typical foot-traffic data is blunt about the pattern: weekdays stay relatively even from open to close, but on weekends the crowd builds fast after 9am and stays heavy until around 5pm. If you want the bakery closer to how it feels on a quiet Tuesday, aim for that narrow window right at Saturday or Sunday opening, 7:30am to 9am, before the case has been picked over and before the line snakes toward the door.
+Tartine opens daily from 7:30am to 6pm except on Thanksgiving and Christmas Day. The typical foot-traffic data is blunt about the pattern: weekdays stay relatively even from open to close, but on weekends the crowd builds fast after 9am and stays heavy until around 5pm. If you want the bakery closer to how it feels on a quiet Tuesday, aim for that narrow window right at Saturday or Sunday opening, 7:30am to 9am, before the case has been picked over and before the line snakes toward the door.
 
 ## How to visit like a local
 
-Arrive at or just after opening, not because it's charming to watch the ovens start the day, but because by mid-morning on weekends the line can stretch out onto the sidewalk and the best morning buns sell out. Order at the counter, pay by card or tap (cash isn't necessary here), and don't expect table service, find your own seat if one's free, or take your order and walk toward Dolores Park.
+Arrive at or just after opening, not because it's charming to watch the ovens start the day, but because by mid-morning on weekends the line can stretch out onto the sidewalk and the best morning buns sell out. Order at the counter, pay by card or tap (cash isn't necessary here), and don't expect table service. Find your own seat if one's free, or take your order and walk toward Dolores Park.
 
 The etiquette locals follow: know your order before you reach the register, since the person behind you has a bus to catch. The mistake first-timers make is treating this like a sit-down café for a leisurely breakfast. It's really a bakery counter with a few tables attached, best treated as a fast, purposeful stop rather than a long lingering one.

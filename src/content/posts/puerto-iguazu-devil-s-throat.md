@@ -1,6 +1,6 @@
 ---
 title: "Devil's Throat: Puerto Iguazu Travel Guide (4.9★)"
-description: Devil's Throat (Garganta del Diablo) is the largest drop of Iguazú Falls. 4.9★ (662 reviews). What visitors say, hours, and tips.
+description: Devil's Throat (Garganta del Diablo) is the largest drop of Iguazú Falls. The walkway to its rim has been closed since August 2026. 4.9★ (662 reviews). What visitors say, hours, and tips.
 country: "Argentina"
 region: "Puerto Iguazu"
 category: "attraction"
@@ -27,68 +27,72 @@ place:
 tags:
   - "puerto iguazu"
   - "Iguazu Falls and the Devil's Throat"
-quickAnswer: "Devil's Throat (Garganta del Diablo) is the largest drop of Iguazú Falls. It sits inside Iguazú National Park, about 18 km from Puerto Iguazu, and you reach it by the park's jungle train and a long walkway over the river. The best time is the first train of the morning, before the day's groups build up, and you should plan to get wet."
+quickAnswer: Devil's Throat (Garganta del Diablo) is the largest drop of Iguazú Falls, inside Iguazú National Park about 18 km from Puerto Iguazu. The walkway to its rim has been closed since August 2026, when the decking was taken up to protect it from high water, and no reopening date has been announced. The rest of the park is open, so build your day around the Upper and Lower circuits.
 faq:
-  - q: "How do I get from Puerto Iguazu to Devil's Throat?"
-    a: "Take a bus from the Puerto Iguazu bus terminal, or a taxi, to the Iguazú National Park entrance about 18 km away. Inside the park, ride the Tren de la Selva to Estación Garganta del Diablo. From there, walk the walkway of a little over a kilometre across the river to the platform."
-  - q: "How long should I allow for Devil's Throat?"
-    a: "Allow about two hours for the train out, the walk, time on the platform and the ride back. Most visitors spend the whole day in the park so they can also walk the Upper and Lower Trails."
-  - q: "Will I get wet at Devil's Throat?"
-    a: "Almost certainly. The spray soaks the viewing platform, especially when the river is high. Bring a poncho or rain jacket and keep your phone in a waterproof pouch."
-  - q: "Should I see Devil's Throat from Argentina or Brazil?"
-    a: "Argentina gets you up close: the walkway ends right at the rim. The Brazilian park in Foz do Iguaçu shows the falls in a wide panorama. Do both if you have two days."
-  - q: "Can I visit Devil's Throat at night?"
-    a: "The park runs guided full-moon walks on a few nights each month. Dates follow the lunar calendar, so check the official Iguazú National Park site for upcoming dates and booking."
+  - q: How do I get from Puerto Iguazu to Devil's Throat?
+    a: Take a bus from the Puerto Iguazu bus terminal, or a taxi, to the Iguazú National Park entrance about 18 km away. The walkway to Devil's Throat is closed, so inside the park take the Tren de la Selva as far as Estación Cataratas for the Upper and Lower circuits.
+  - q: How long should I allow for Devil's Throat?
+    a: With the walkway closed, there's no visit to the rim itself. The Upper and Lower circuits take about 90 minutes each, so allow most of a day for the park. Once the walkway reopens, the trip out to the Throat and back takes about two hours.
+  - q: Will I get wet at Devil's Throat?
+    a: On the platform, almost certainly. The Lower Circuit also brings you close enough to the falls to get sprayed. Bring a poncho or rain jacket and keep your phone in a waterproof pouch.
+  - q: Should I see Devil's Throat from Argentina or Brazil?
+    a: While the Argentine walkway is closed, Brazil has the view. The park in Foz do Iguaçu shows the falls in a wide panorama, the Throat included. Its own Devil's Throat viewpoint can also shut when the river runs high, as it did in September 2026, so check before you cross. Do both sides if you have two days.
+  - q: Can I visit Devil's Throat at night?
+    a: Not Devil's Throat itself. The park's guided full-moon walks go to the viewpoints of the Upper Circuit, on about five nights a month. Dates follow the lunar calendar, so check the official Iguazú Argentina site and book ahead.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 ## A river that runs out of floor
 
-The walkway carries you over open water for the last stretch, and then the river simply ends. Devil's Throat is a U-shaped chasm where the Iguazú River pours over three sides at once. The spray rises so high that the far rim often disappears into it.
+Devil's Throat is a U-shaped chasm where the Iguazú River pours over three sides at once. The spray rises so high that the far rim often disappears into it, and swifts dart straight into the curtain of water where they nest on the rock behind it.
 
-The metal grating under your feet runs across calm, brown, slow-moving river and small wooded islands. That calm is what makes the edge so abrupt. On the platform the noise is constant, the mist soaks everything, and swifts dart straight into the curtain of water where they nest on the rock behind it.
+Until August 2026 a metal walkway carried visitors over calm, brown, slow-moving river and small wooded islands to a platform right at the edge. The park then took up its decking and railings to protect them from the high water that was forecast. The circuit has been closed ever since, and no reopening date has been announced.
 
-## Train, then walkway, then spray
+## What you can see instead
 
-Getting there takes some planning. From Puerto Iguazu, buses leave the town bus terminal for the national park entrance, roughly 18 km away. Taxis and remises make the same trip if you'd rather not wait.
+Everything else in the park is open, and it easily fills a day.
 
-Inside the park, the narrow-gauge Tren de la Selva (Jungle Train) runs from Estación Central to Estación Cataratas. It then continues to Estación Garganta del Diablo. From that last stop, a walkway of a little over a kilometre takes you across the upper river to the viewing platform.
+- **Circuito Superior (Upper Trail)** walks you along the tops of a long chain of falls. It's about 3.7 km there and back, step-free, and takes around 90 minutes.
+- **Circuito Inferior (Lower Trail)** drops below them for views looking upward, close enough to feel the spray. It's about 2.9 km, with some steep stairs, and also takes around 90 minutes.
+- **Tren de la Selva (Jungle Train)** is the narrow-gauge train from Estación Central to Estación Cataratas, where you pick up both circuits.
+- **Sendero Macuco** is a longer forest trail away from the main crowds. Its last entry is earlier in the afternoon than on the circuits.
 
-The walk is flat and easy. Allow about two hours for the train out, the walk, time on the platform and the ride back. The platform has no shelter, so whatever you're wearing will be damp.
+For the Throat itself, cross into Brazil. The national park in Foz do Iguaçu shows the falls in one wide panorama, including the Throat seen from a distance.
 
 ## When the falls look their best
 
-Water levels change through the year. After heavy rain upriver the Throat turns into a churning brown roar. In drier spells you can pick out more of the rock and the separate streams.
+Water levels change through the year. After heavy rain upriver the falls turn into a churning brown roar. In drier spells you can pick out more of the rock and the separate streams.
 
-Morning light usually helps, and rainbows show up often in the spray when the sun is out. The park also runs guided full-moon walks to the Throat on a few nights a month. Dates depend on the lunar calendar, so check the official Iguazú National Park site before you plan around one.
+Morning light usually helps, and rainbows show up often in the spray when the sun is out. The park also runs guided full-moon walks to the Upper Circuit on about five nights a month. Dates depend on the lunar calendar, so check the official site before you plan around one.
 
-Opening hours and train frequency can change. Confirm both on the official site before you travel.
+The park opens every day of the year, holidays and rainy days included, from 8am to 6pm, and from 7am in the high summer season. Last entry to the park is at 4pm, and the circuits stop admitting visitors at 4:45pm.
 
-## Working the park's single-track logistics
+## Planning the day
 
-Everything at the Throat runs through one train line, and that's what sets the pace of your visit.
+From Puerto Iguazu, buses leave the town bus terminal for the national park entrance, roughly 18 km away. Taxis and remises make the same trip if you'd rather not wait.
 
-- **Head for the Throat first.** Most visitors start on the closer circuits by Estación Cataratas. Taking the earliest train straight to Garganta del Diablo usually means a quieter platform.
-- **Buy tickets ahead if you can.** Entry is paid at the park, and online purchase is usually available. The current price is on the official site and at the gate. Argentine pesos and cards are both widely used, but bring a backup in case a card reader fails.
-- **Leave the coatis alone.** These ringtailed coatis are bold around the train stations and snack areas. They bite and scratch when people feed them, and the park bans feeding. Keep food packed away.
-- **Take your photos and move on.** The platform is narrow, so get your shots and make room for the people behind you. Then head back along the walkway.
-- **Watch for the last return train.** Check the time when you arrive so you don't end up walking the tracks back.
+- **Pick your date and time when you buy.** Tickets are issued for the day and entry time you choose, and you can't normally change them afterwards. The current price is on the official site and at the gate. Argentine pesos and cards are both widely used, but bring a backup in case a card reader fails.
+- **Start with the first trains.** Tour groups build up through the morning, so the early circuits are the quiet ones.
+- **Leave the coatis alone.** These ringtailed animals are bold around the train stations and snack areas. They bite and scratch when people feed them, and the park bans feeding. Keep food packed away.
+- **Stay on the walkways and signed trails.** The rail track and the closed walkway are off limits.
+- **Watch for the last train back.** Check the time when you arrive so you aren't left at the far end of the park.
 
-## What to bring onto the walkway
+## What to bring
 
-You will get soaked in seconds, and there's nowhere to dry off.
+The spray reaches you on the Lower Trail too, and there's nowhere to dry off.
 
 - A light rain jacket or poncho
 - A waterproof pouch or zip bag for your phone
 - A lens cloth, because the mist coats every lens
-- Shoes or sandals that grip on wet metal
+- Shoes that grip on wet metal
 - Water and sun protection for the open stretches of walkway
 
-## The rest of the falls, and the other side
+## When the walkway reopens
 
-The Throat is the climax, but most people spend a full day in the park. The Circuito Superior (Upper Trail) walks you along the tops of a long chain of falls. The Circuito Inferior (Lower Trail) drops below them for views looking upward.
+You'll stay on the Tren de la Selva past Estación Cataratas to Estación Garganta del Diablo, then follow a flat walkway of a little over a kilometre across the upper river to the platform. A signed footpath from Estación Cataratas covers the same ground in about 40 minutes. Go there first in the morning, because most visitors start with the closer circuits.
 
-If you have a second day, cross the Tancredo Neves Bridge into Foz do Iguaçu, Brazil. Its national park shows the falls in one wide panorama, including the Throat seen from a distance. Check border requirements for your nationality before you go.
+To see the Brazilian side, cross the Tancredo Neves Bridge into Foz do Iguaçu. Check border requirements for your nationality before you go, and check that its Devil's Throat viewpoint is open if the river is running high.
 
 Back in Puerto Iguazu, the Hito Tres Fronteras is where Argentina, Brazil and Paraguay meet across the rivers. It's an easy evening stop after a wet day at the falls.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: san-francisco-rich-table
-srcHash: '82b97ffc8d97'
+srcHash: '656b5e1b8a5e'
 title: 'Rich Table: dónde comer en San Francisco'
 description: 'En el límite de Hayes Valley, sobre Gough Street, Rich Table sirve solo cenas y hay que reservar: cocina californiana inventiva (piensa en donuts de porcini y chips de sardina) en un comedor cálido de madera de granero, con vista a la cocina abierta.'
 quickAnswer: 'En el límite de Hayes Valley, sobre Gough Street, Rich Table sirve solo cenas y hay que reservar: cocina californiana inventiva (piensa en donuts de porcini y chips de sardina) en un comedor cálido de madera de granero, con vista a la cocina abierta. Abre todas las noches de 5 a 10 pm; si quieres tener el salón casi para ti solo, ve justo a las 5 pm un día entre semana, y evita el tumulto de 7 a 9 pm los fines de semana. Los precios están en el rango medio-alto, así que conviene reservar con anticipación: este lugar es conocido, no un secreto.'
@@ -13,7 +13,7 @@ faq:
   - q: ¿Qué horario debería evitar los fines de semana?
     a: 'Trata de no llegar entre las 7 y las 9 pm los viernes o sábados: es el tramo de mayor actividad, con las esperas más largas tanto para mesas como para lugares en la barra.'
   - q: ¿Cómo llego a Rich Table sin auto?
-    a: Toma BART o Muni Metro hasta la estación Civic Center y camina unos 12-15 minutos hacia el noroeste por Gough Street, o toma el bus 21-Hayes, que para a menos de una cuadra del restaurante, en 199 Gough St.
+    a: Toma Muni Metro hasta la estación Van Ness, a unos 5 minutos a pie del restaurante, en 199 Gough St. Si viajas en BART, baja en Civic Center y camina unos 12-15 minutos. El bus 6 Hayes/Parnassus también pasa por Hayes Street, a un par de cuadras del restaurante.
   - q: ¿Cuánto debería planear gastar?
     a: Se ubica en el rango de precios medio-alto para la oferta gastronómica de San Francisco. No es el lugar de menú degustación más caro de la ciudad, pero conviene planear una cena completa con platos para compartir, más que una comida casual y económica.
 ---
@@ -28,7 +28,7 @@ Se trata de cocina californiana moderna, juguetona pero sin perder técnica, que
 
 ## Cómo llegar
 
-Rich Table está en 199 Gough St, justo donde Hayes Valley se encuentra con el borde de Western Addition, a pocas cuadras de los tejados ornamentados de Alamo Square y del amplio césped verde de Patricia's Green. Si viajas en BART o Muni Metro, baja en la estación Civic Center y camina hacia el noroeste unos 12-15 minutos por Gough Street, o toma el bus 21-Hayes, que para a menos de una cuadra.
+Rich Table está en 199 Gough St, justo donde Hayes Valley se encuentra con el borde de Western Addition, a pocas cuadras de los tejados ornamentados de Alamo Square y del amplio césped verde de Patricia's Green. Si viajas en Muni Metro, baja en la estación Van Ness, a unos 5 minutos a pie del restaurante. Si viajas en BART, baja en Civic Center y camina unos 12-15 minutos. El bus 6 Hayes/Parnassus pasa por Hayes Street, a un par de cuadras del restaurante.
 
 El estacionamiento en la calle es escaso casi todas las noches en Hayes Valley, así que conviene reservar tiempo extra para dar vueltas buscando lugar, o bien usar un estacionamiento cercano y caminar; de cualquier forma, las boutiques y bares de vino del barrio invitan a un paseo agradable antes de cenar.
 

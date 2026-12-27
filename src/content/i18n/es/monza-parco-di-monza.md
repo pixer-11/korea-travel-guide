@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: monza-parco-di-monza
-srcHash: 'a6ddf5eb5a84'
+srcHash: '87a5de8f3893'
 title: Guía de viaje del Parco di Monza
 description: El Parco di Monza es uno de los parques amurallados más grandes de Europa (unas 700 hectáreas), y rodea la Villa Reale y el Autodromo Nazionale Monza.
 quickAnswer: 'El Parco di Monza es uno de los parques amurallados más grandes de Europa (unas 700 hectáreas), y rodea la Villa Reale y el Autodromo Nazionale Monza. Ve temprano un día laborable por la mañana para evitar las multitudes: las bicicletas, los picnics y las vías públicas del circuito de F1 hacen que sea fácil dedicarle medio día o un día completo. Entra por la Porta Monza o la Porta Vedano y dirígete a los jardines de la Villa Reale o da una vuelta por las carreteras públicas que rodean el circuito.'
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo llego al Parco di Monza desde Milán?
     a: Toma un tren regional desde Milano Centrale o Porta Garibaldi hasta la estación de Monza (unos 15-20 minutos) y luego camina aproximadamente 15-20 minutos hasta las entradas de Porta Monza o Porta Vedano.
   - q: ¿Es gratuita la entrada al parque?
-    a: El acceso general a los terrenos del parque suele ser gratuito, pero el interior de la Villa Reale, la piscina, el campo de golf y los eventos del Autodromo requieren cada uno entradas independientes; confirma los precios y horarios actuales antes de ir.
+    a: El acceso general a los terrenos del parque suele ser gratuito, pero se necesitan entradas independientes para visitar el interior de la Villa Reale, acceder al campo de golf y asistir a los eventos del circuito del Autodromo. Confirma los precios y horarios antes de ir.
   - q: ¿Cuál es el mejor momento para visitarlo y evitar las multitudes?
     a: Las mañanas de días laborables, idealmente antes de las 10:00, son mucho más tranquilas que las tardes de fin de semana, que atraen a un gran número de corredores, ciclistas y familias locales.
   - q: ¿Cuánto tiempo debería planear para la visita?
@@ -22,7 +22,7 @@ Entras por una de las antiguas puertas de ladrillo —la Porta Monza es la más 
 
 Esa mezcla —un diseño de jardín del siglo XVIII cuidadosamente cuidado que convive con un circuito de Fórmula 1 en funcionamiento— es lo que hace que este lugar sea único. El parque fue trazado a principios del siglo XIX bajo Eugène de Beauharnais como terreno de la Villa Reale, una residencia real neoclásica encargada por los Habsburgo. Luego, en 1922, se destinó una parte del bosque del parque para construir un nuevo circuito de carreras, y el Autodromo Nazionale Monza ha acogido el Gran Premio de Italia casi todos los años desde entonces.
 
-Así que encontrarás senderos para caballos, un campo de golf, canchas de tenis, una piscina olímpica al aire libre y gradas para uno de los circuitos más rápidos del calendario de F1, todo dentro del mismo muro perimetral.
+Así que encontrarás senderos para caballos, un campo de golf, canchas de tenis y gradas para uno de los circuitos más rápidos del calendario de F1, todo dentro del mismo muro perimetral. La piscina olímpica al aire libre está cerrada desde el verano de 2019 y aún no se ha anunciado una fecha de reapertura.
 
 ## Cómo llegar
 
@@ -38,7 +38,7 @@ Los amantes del golf conocen el parque por albergar uno de los clubes de golf m�
 
 ## Cuándo ir
 
-Dada la popularidad de este parque —que reúne más de 30.000 reseñas de visitantes y una valoración excepcional de 4,7—, elegir bien el momento importa. Las mañanas de días laborables son notablemente más tranquilas que las tardes de fin de semana, cuando familias, corredores y ciclistas locales confluyen todos a la vez. La primavera y principios de otoño ofrecen el mejor clima para caminar sin el calor del verano, aunque la piscina y el campo de golf tienen su momento álgido, lógicamente, en verano.
+Dada la popularidad de este parque —que reúne más de 30.000 reseñas de visitantes y una valoración excepcional de 4,7—, elegir bien el momento importa. Las mañanas de días laborables son notablemente más tranquilas que las tardes de fin de semana, cuando familias, corredores y ciclistas locales confluyen todos a la vez. La primavera y principios de otoño ofrecen el mejor clima para caminar sin el calor del verano, aunque el campo de golf recibe, como es natural, más visitantes en verano que en cualquier otra época.
 
 Si hay programado un Gran Premio o un evento de carreras históricas, espera que todo el carácter del parque cambie durante ese fin de semana: más aglomeraciones, cierres de carreteras dentro del parque y un ambiente completamente distinto al de un tranquilo paseo un martes cualquiera.
 
@@ -46,6 +46,6 @@ Si hay programado un Gran Premio o un evento de carreras históricas, espera que
 
 Ve temprano; antes de las 10:00 en un día laborable, las avenidas de grava cerca de la Villa Reale están casi vacías, y tendrás los jardines prácticamente para ti antes de que lleguen los grupos escolares y los corredores. Lleva o alquila una bicicleta en lugar de planear recorrer todo el parque a pie; las distancias entre la villa, el campo de golf y el lado del circuito son mayores de lo que parecen en el mapa.
 
-No existe una única entrada para "el parque" en sí: el acceso a los terrenos suele ser gratuito y abierto, pero el interior de la Villa Reale, la piscina, el golf y los eventos del Autodromo tienen cada uno su propio acceso y horarios, así que conviene consultar cada uno por separado en lugar de asumir que una sola entrada lo cubre todo.
+No existe una entrada única para "el parque" en sí. El acceso a los terrenos suele ser libre y gratuito, pero el interior de la Villa Reale, el campo de golf y los eventos del Autodromo tienen sus propias condiciones de acceso y horarios. Consulta directamente los de cada uno sin dar por hecho que una sola entrada lo cubre todo.
 
 Como se trata de un parque muy visitado y conocido, y no de un rincón escondido, la clave está en el momento elegido, no en el secretismo: evita las primeras horas de la tarde de los fines de semana, y si un fin de semana de carrera coincide con tu viaje, decide de antemano si prefieres las multitudes y el ambiente o una visita más tranquila en un día sin eventos.

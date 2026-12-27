@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bohol-philippine-tarsier-sanctuary
-srcHash: '8474f8082c3f'
+srcHash: 'bb1db481f9c5'
 title: 'Santuario de Tarseros Filipinos: Guía de Viaje de Bohol'
 description: El Santuario de Tarseros Filipinos (Philippine Tarsier Sanctuary) en Corella, a unos 20–25 minutos de Tagbilaran City, es el lugar más fiable de Bohol para ver tarseros salvajes de cerca en un bosque protegido y no en una jaula.
 quickAnswer: El Santuario de Tarseros Filipinos (Philippine Tarsier Sanctuary) en Corella, a unos 20–25 minutos de Tagbilaran City, es el lugar más fiable de Bohol para ver tarseros salvajes de cerca en un bosque protegido y no en una jaula. Calcula entre 45 minutos y una hora, ve a primera hora de la mañana, cuando los animales están menos estresados y el bosque está más fresco, y combínalo con el circuito de las Chocolate Hills y el río Loboc, ya que se encuentran en la misma ruta del interior.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuál es el mejor momento del día para ir?
     a: Ve a primera hora de la mañana, poco después de la apertura, antes de que lleguen los grupos turísticos de media mañana, y mientras los tarseros aún están tranquilos y asentados tras la actividad nocturna.
   - q: ¿Puedo tomar fotos de los tarseros?
-    a: Las fotos sin flash están permitidas; se desaconseja totalmente el uso de flash y tocar a los animales, ya que los tarseros son extremadamente sensibles al estrés y pueden morir por un manejo brusco.
+    a: Puedes tomar fotos sin flash, pero está prohibido usar el flash o tocar a los animales, ya que los tarseros son extremadamente sensibles al estrés y pueden morir si se los manipula con brusquedad.
   - q: ¿Con qué más puedo combinar esta visita en un mismo día?
     a: El río Loboc (crucero fluvial) y las Chocolate Hills en Carmen se encuentran en la misma ruta del interior, y la Iglesia de Baclayon funciona bien como parada costera de regreso a Tagbilaran.
 ---
@@ -28,7 +28,7 @@ Los tarseros son de los primates más pequeños del mundo, con un cuerpo apenas 
 
 ## Cómo llegar
 
-El santuario se encuentra en Tarsier Sanctuary Road, en Corella, un pueblo del interior de Bohol situado a unos 14 kilómetros de Tagbilaran City, el principal centro urbano y aeropuerto de la isla. La mayoría de los visitantes llega en furgoneta alquilada, triciclo, o como parada dentro de un tour privado por el interior que también incluye las Chocolate Hills, el río Loboc y la antigua Iglesia de Baclayon, todos ellos situados en el mismo circuito general del interior, lo que facilita organizar un recorrido de medio día.
+El santuario se encuentra en Tarsier Sanctuary Road, en Corella, un pueblo del interior de Bohol situado a unos 14 kilómetros de Tagbilaran City, el principal centro urbano de la isla. Los vuelos aterrizan en el Aeropuerto Internacional de Bohol-Panglao, en la vecina isla de Panglao. La mayoría de los visitantes llega al santuario en furgoneta alquilada o en triciclo, o bien en un tour privado por el campo que recorre las Chocolate Hills y el río Loboc, en el interior, antes de hacer una parada en la Iglesia de Baclayon, en la ruta costera de regreso a Tagbilaran.
 
 No hay tren ni autobús público que deje a los visitantes en la entrada; un habal-habal (mototaxi) o un conductor contratado es la forma más práctica de llegar si no se va en un tour organizado.
 

@@ -61,18 +61,19 @@ tags:
   - "Distillery Historic District"
 quickAnswer: "The Distillery Historic District in Toronto is a car-free grid of Victorian brick warehouses at 55 Mill St, east of downtown. Inside are galleries, boutiques, cafés and restaurants. On weekdays it's calmest from 10am to 11am, and on Thursday and Friday also from 8pm to 9pm. Avoid weekends between 1pm and 9pm, when the lanes are at their busiest."
 faq:
-  - q: "When is the quietest time to visit the Distillery District?"
-    a: "On weekdays it's quietest from 10am to 11am, and on Thursday and Friday also from 8pm to 9pm. On weekends the 10am–11am window is calmest, which on Sunday means turning up at the 11am opening. Avoid weekends from 1pm to 9pm, when it's busiest."
-  - q: "How do I get to the Distillery District by transit?"
-    a: "Take the 504A King streetcar to Distillery Loop on Cherry Street, which is right next to the district. You can also walk about 15 minutes east from St. Lawrence Market."
-  - q: "How long should I spend there?"
-    a: "Allow 1.5–3 hours to walk the lanes, browse the galleries and stop for a coffee. Plan longer if you're having dinner or seeing a Soulpepper show."
-  - q: "Is the Distillery Winter Village ticketed?"
-    a: "Weekend entry during the November–December market is often timed and ticketed. The official Distillery District website lists this season's dates and how entry works."
-  - q: "What's nearby to combine with a visit?"
-    a: "St. Lawrence Market is about 15 minutes' walk west. Corktown Common park and the Canary District are just to the east."
+  - q: When is the quietest time to visit the Distillery District?
+    a: On weekdays it's quietest from 10am to 11am, and on Thursday and Friday also from 8pm to 9pm. On Saturday it's calmest from 10am to 11am, and on Sunday at the 11am opening. Avoid weekends from 1pm to 9pm, when it's busiest.
+  - q: How do I get to the Distillery District by transit?
+    a: Take the 504A King streetcar to Distillery Loop on Cherry Street, which is right next to the district. You can also walk about 15 minutes east from St. Lawrence Market.
+  - q: How long should I spend there?
+    a: Allow 1.5–3 hours to walk the lanes, browse the galleries and stop for a coffee. Plan longer if you're having dinner or seeing a Soulpepper show.
+  - q: Is the Distillery Winter Village ticketed?
+    a: Entry during the November to January market is often timed and ticketed at weekends, and on some weekday evenings too. The official Distillery District website lists this season's dates and how entry works.
+  - q: What's nearby to combine with a visit?
+    a: St. Lawrence Market is about 15 minutes' walk west. Corktown Common park and the Canary District are just to the east.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 ## Brick, iron and whisky ghosts
@@ -90,7 +91,7 @@ The former mash houses and storehouses now hold small businesses rather than sti
 - **Large outdoor sculptures** in the squares, which are free to walk around
 - **Soulpepper Theatre** at the Young Centre for the Performing Arts, Toronto's main repertory company
 
-From mid-November to late December the lanes host the Distillery Winter Village, previously called the Toronto Christmas Market. Expect lights, stalls and a big tree. Weekend entry is often timed and ticketed, so look at the official Distillery District website before you go.
+From mid-November into early January the lanes host the Distillery Winter Village, previously called the Toronto Christmas Market. Expect lights, stalls and a big tree. Entry is often timed and ticketed at weekends and on some weekday evenings, so look at the official Distillery District website before you go.
 
 ## Reaching Mill Street
 

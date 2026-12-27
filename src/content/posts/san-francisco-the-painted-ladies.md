@@ -42,21 +42,21 @@ quickAnswer: >-
   hill and picnic in the park.
 faq:
   - q: How do I get to the Painted Ladies?
-    a: Take the Muni 21-Hayes bus to a stop along Hayes Street near Alamo Square, or walk up from the Lower Haight/Divisadero area in about 15 minutes. Street parking nearby is limited, so transit, rideshare, or walking is easier than driving.
+    a: Take the Muni 6 Hayes/Parnassus bus to Hayes and Steiner, or walk up from the Lower Haight/Divisadero area in about 15 minutes. Street parking nearby is limited, so transit, rideshare, or walking is easier than driving.
   - q: Is there an entrance fee?
-    a: No. The houses are private residences viewed from the public sidewalk and park, so there's no ticket or admission. It's free at any time.
+    a: No. You can view the houses from the public sidewalk and park at any time. Interior tours of the Blue Painted Lady must be booked in advance.
   - q: What's the best time of day to photograph them?
     a: Late afternoon and early evening, when the light rakes across the house facades from the west; mornings can leave the row slightly backlit.
   - q: How long should I plan to spend here?
     a: Most visitors spend 20-30 minutes getting the classic photo and walking the park; allow longer if you want to picnic on the lawn or continue into nearby Hayes Valley.
   - q: Can you go inside the houses?
-    a: No, they are privately owned homes, not museums, so the visit is entirely about the exterior view from Alamo Square.
+    a: The owner of the Blue Painted Lady offers interior tours booked in advance. The other homes are private, so enjoy the exterior view from Alamo Square.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-15'
+updatedDate: '2026-12-28'
 ---
 
-You come up out of the Western Addition on foot, or you climb out of a rideshare on Hayes Street, and for a moment you don't see them, Alamo Square is a green hill dotted with palms and eucalyptus, and the houses are tucked along its eastern edge. Then you crest the slope and there they are: seven Victorian houses in a tidy row on Steiner Street, gables and turrets stacked up in candy-box colors, with the glass towers of the Financial District rising behind them like a set change.
+You come up out of the Western Addition on foot, or you climb out of a rideshare on Hayes Street, and for a moment you don't see them. Alamo Square is a green hill dotted with palms and eucalyptus, and the houses are tucked along its eastern edge. Then you crest the slope and there they are: seven Victorian houses in a tidy row on Steiner Street, gables and turrets stacked up in candy-box colors, with the glass towers of the Financial District rising behind them like a set change.
 
 It's one of the most photographed views in San Francisco, and the reason is obvious the second you see it.
 
@@ -64,15 +64,15 @@ It's one of the most photographed views in San Francisco, and the reason is obvi
 
 These particular seven houses, built in the 1890s in the Queen Anne style, are known as "Postcard Row," and they've been famous for decades as shorthand for San Francisco itself, appearing on postcards, in ads, and most famously as the opening-credits backdrop of the sitcom "Full House." The Painted Ladies name actually applies more broadly to any of the city's colorfully repainted Victorians, but this row is the one everyone means when they say it.
 
-The houses themselves are private residences, you can't go inside, so the entire experience is the view from the park itself.
+The houses themselves are private residences, but the owner of the Blue Painted Lady offers interior tours if you book in advance. The other homes can only be viewed from outside.
 
 ## Getting there
 
-Alamo Square sits in the Western Addition, roughly between the Haight and Japantown. The closest useful transit is the Muni 21-Hayes bus, which stops right along Hayes Street a block or two from the square, or you can walk up from the Lower Haight or Divisadero corridor in about fifteen minutes. There's very little dedicated parking nearby, and street parking around the square fills quickly, so arriving by bus, rideshare, or on foot is usually less hassle than driving. From Union Square or downtown, it's roughly a 15-20 minute drive or a similar bus ride.
+Alamo Square sits in the Western Addition, roughly between the Haight and Japantown. The closest useful transit is the Muni 6 Hayes/Parnassus bus, which stops at Hayes and Steiner, or you can walk up from the Lower Haight or Divisadero corridor in about fifteen minutes. There's very little dedicated parking nearby, and street parking around the square fills quickly, so arriving by bus, rideshare, or on foot is usually less hassle than driving. From Union Square or downtown, it's roughly a 15-20 minute drive or a similar bus ride.
 
 ## What you'll actually see and do
 
-The postcard shot is taken from the sidewalk on Alamo Square's east side, near Steiner and Hayes, looking across the grass at the houses with downtown skyscrapers behind them. Most visitors spend twenty to thirty minutes here: find the classic angle, take photos, maybe walk the perimeter path for a slightly different vantage. The park itself is worth lingering in beyond the photo op.
+For the postcard shot, climb the hill in Alamo Square and look across the grass toward the houses on Steiner Street, with the downtown skyscrapers behind them. Most visitors spend twenty to thirty minutes here: find the classic angle, take photos, maybe walk the perimeter path for a slightly different vantage. The park itself is worth lingering in beyond the photo op.
 
 It's a genuine neighborhood green space with sweeping views west toward the Haight and Twin Peaks, and it's common to see locals picnicking, walking dogs, or doing yoga on the lawn.
 
@@ -80,10 +80,10 @@ If you want a longer outing, the square connects easily to a walking route throu
 
 ## When to go
 
-Because the row faces roughly east, morning light comes from behind the houses and can leave them slightly backlit, while afternoon and early evening light rakes across their facades and tends to make the colors pop, late afternoon is generally considered the most flattering time for photos. The park has no gates and no admission, so it's accessible essentially any time it's light out, though like most city parks it's best visited in daylight hours rather than after dark.
+Because the row faces west toward Alamo Square, morning light comes from behind the houses and can leave them slightly backlit, while afternoon and early evening light rakes across their facades and tends to make the colors pop. Late afternoon is generally considered the most flattering time for photos. The park has no gates and no admission, so it's accessible essentially any time it's light out, though like most city parks it's best visited in daylight hours rather than after dark.
 
 ## How to visit like a local
 
-Come on a weekday morning if you want the sidewalk to yourself; tour buses and larger groups tend to cluster there through the middle of the day and on weekends, especially in summer. There's no ticket, no booking, and no fee, you simply walk up and look, so the only real "etiquette" is respecting that these are someone's actual homes: stay on the public sidewalk and park paths, don't approach the porches or gates, and keep noise down given it's a residential block.
+Come on a weekday morning if you want the sidewalk to yourself; tour buses and larger groups tend to cluster there through the middle of the day and on weekends, especially in summer. You don't need a ticket or booking to enjoy the view from the park. Respect the fact that these are someone's actual homes. Stay on the public sidewalk and park paths, don't approach the porches or gates, and keep noise down given it's a residential block.
 
-The common mistake visitors make is treating this as a quick drive-by stop; because the row is a private residence with no formal entrance or facility, the value is entirely in the view and the park around it, so it's worth the walk up the hill rather than just snapping a photo from the car. Pair it with a stroll into Hayes Valley for coffee or lunch afterward, which turns a fifteen-minute photo stop into a half-day neighborhood visit.
+The common mistake visitors make is treating this as a quick drive-by stop. Even without a tour of the Blue Painted Lady, the view and the park around it are worth the walk up the hill rather than just snapping a photo from the car. Pair it with a stroll into Hayes Valley for coffee or lunch afterward, which turns a fifteen-minute photo stop into a half-day neighborhood visit.

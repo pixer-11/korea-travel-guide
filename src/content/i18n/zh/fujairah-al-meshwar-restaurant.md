@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: fujairah-al-meshwar-restaurant
-srcHash: 'ade55e637cb2'
+srcHash: 'd784e835ce6e'
 title: Al Meshwar餐厅：在富查伊拉吃什么、去哪吃
 description: Al Meshwar是一家生意兴隆、朴实无华的黎巴嫩烤肉餐厅，位于富查伊拉市（Fujairah City）Hamad Bin Abdulla Road上，紧邻富查伊拉城市中心购物中心（Fujairah City Centre mall）——是品尝混合烤肉、沙威玛和开胃小菜的实惠之选。
 quickAnswer: Al Meshwar是一家生意兴隆、朴实无华的黎巴嫩烤肉餐厅，位于富查伊拉市（Fujairah City）Hamad Bin Abdulla Road上，紧邻富查伊拉城市中心购物中心（Fujairah City Centre mall）——无论是混合烤肉、沙威玛还是开胃小菜（mezze），价格都很实惠（价格等级为4级中的2级，评分4.1，评论数超过3600条）。建议选在午餐或晚餐早段前往，以避开晚间高峰人潮，点烤肉和新鲜的开胃小菜。这正是这家店人气长盛不衰的原因。
@@ -34,7 +34,7 @@ Al Meshwar的口碑靠的是最实在的东西：炭烤黎巴嫩肉类、分量�
 
 ## 什么时候去
 
-午餐时段（大约下午1点到3点）和傍晚早些时候（晚上7点前）通常比晚上8点后的高峰期更为清静，8点之后餐厅会挤满下班或做完祈祷后前来的家庭和团体。周末——尤其是周四和周五晚上，按照阿联酋周五至周六的周末模式——人流量最大。如果你打算在富查伊拉待一天，还想安排富查伊拉城堡（Fujairah Fort）、比迪亚清真寺（Al Bidyah Mosque）或海滨长廊（Corniche）的行程，把这顿饭安排在下午中段作为午餐，能让餐厅体验和整体行程都更顺畅。
+午餐时段（大约下午1点到3点）和傍晚早些时候（晚上7点前）通常比晚上8点后的高峰期更为清静，8点之后餐厅会挤满下班或做完祈祷后前来的家庭和团体。周末人流量最大，尤其是周五和周六晚上。如果你打算在富查伊拉待一天，还想安排富查伊拉城堡（Fujairah Fort）、比迪亚清真寺（Al Bidyah Mosque）或海滨长廊（Corniche）的行程，把这顿饭安排在下午中段作为午餐，能让餐厅体验和整体行程都更顺畅。
 
 ## 如何像本地人一样用餐
 

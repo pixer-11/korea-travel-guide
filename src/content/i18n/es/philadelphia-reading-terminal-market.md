@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: philadelphia-reading-terminal-market
-srcHash: '4d809325664a'
+srcHash: 'f4bf36d922d4'
 title: 'Reading Terminal Market: guía de viaje de Filadelfia (4.7★)'
-description: 'Reading Terminal Market es un enorme mercado gastronómico cubierto ubicado en el 1136 de Arch Street, en el centro de Filadelfia, a una cuadra del Ayuntamiento y de Chinatown, abierto todos los días de 8:00 a 18:00. 4.7★ (46,456 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Reading Terminal Market es un enorme mercado gastronómico cubierto ubicado en el 1136 de Arch Street, en el centro de Filadelfia, a una cuadra del Ayuntamiento y de Chinatown, abierto todos los días de 8:00 a 18:00. Para una visita tranquila, conviene ir entre las 8:00 y las 10:00 los días de semana, o entre las 8:00 y las 11:00 los fines de semana. Es mejor evitar los fines de semana desde las 11:00 hasta el cierre, cuando los pasillos se llenan por completo.
+description: 'Reading Terminal Market es un enorme mercado gastronómico cubierto ubicado en el 1136 de Arch Street, en el centro de Filadelfia, a unas tres cuadras del Ayuntamiento y junto a Chinatown, abierto de 8:00 a 18:00. 4.7★ (46,456 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: Reading Terminal Market es un enorme mercado gastronómico cubierto ubicado en el 1136 de Arch Street, en el centro de Filadelfia, a unas tres cuadras del Ayuntamiento y junto a Chinatown, abierto de 8:00 a 18:00. Para una visita tranquila, conviene ir entre las 8:00 y las 10:00 los días de semana, o entre las 8:00 y las 11:00 los fines de semana. Es mejor evitar los fines de semana desde las 11:00 hasta el cierre, cuando los pasillos se llenan por completo.
 faq:
   - q: ¿Cuál es el mejor momento para visitar Reading Terminal Market sin aglomeraciones?
     a: Entre semana, el momento más tranquilo es de 8am a 10am. Los fines de semana, la calma se extiende de 8am a 11am. El horario de mayor afluencia es los fines de semana desde las 11am hasta el cierre, a las 6pm.
   - q: ¿Cuál es el horario de apertura?
-    a: Según su información vigente, el mercado abre todos los días de 8am a 6pm. Algunos puestos de comida holandesa de Pensilvania trabajan con una semana más corta, así que conviene revisar el sitio oficial si se va especialmente por alguno de ellos.
+    a: El mercado abre todos los días de 8am a 6pm, excepto el día de Año Nuevo, el Domingo de Pascua, el Día de los Caídos, el Día de la Independencia, el Día del Trabajo, el Día de Acción de Gracias y el día de Navidad. Algunos puestos de comida holandesa de Pensilvania trabajan con una semana más corta, así que conviene revisar el sitio oficial si se va especialmente por alguno de ellos.
   - q: ¿Cómo se llega en transporte público?
     a: Se puede tomar el tren regional de SEPTA hasta Jefferson Station, que queda justo debajo del mercado. También se puede tomar la línea Market-Frankford hasta la calle 11 o la calle 13, y caminar dos cuadras hacia el norte hasta Arch Street.
   - q: ¿Qué conviene probar en una primera visita?
@@ -46,7 +46,7 @@ Los puestos de comida holandesa de Pensilvania suelen tener una semana laboral m
 
 ## Cómo evitar la avalancha del fin de semana
 
-Aquí el horario marca toda la diferencia. Entre semana, el momento más tranquilo va de 8am a 10am. Los fines de semana, ese tramo de calma se extiende de 8am a 11am. Es el momento ideal para un desayuno en algún mostrador, una dona y un recorrido relajado por las vitrinas de productos frescos y quesos.
+Aquí el horario marca toda la diferencia. El mercado entero cierra siete días festivos al año, entre ellos el Día de Acción de Gracias, Navidad y Año Nuevo. Entre semana, el momento más tranquilo va de 8am a 10am. Los fines de semana, ese tramo de calma se extiende de 8am a 11am. Es el momento ideal para un desayuno en algún mostrador, una dona y un recorrido relajado por las vitrinas de productos frescos y quesos.
 
 Conviene evitar llegar después de las 11am un sábado o domingo. Desde esa hora hasta el cierre, a las 6pm, los pasillos se llenan hombro con hombro, las famosas filas de sándwiches se extienden hasta los pasillos y hay que esperar para conseguir mesa. Si se va un fin de semana, lo más inteligente es almorzar temprano, hacia las 10:30, y terminar antes de que llegue la hora pico.
 

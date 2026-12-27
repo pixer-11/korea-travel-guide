@@ -51,7 +51,7 @@ faq:
   - q: How do I get to Sai Kung Public Pier from central Hong Kong?
     a: Take the MTR to Choi Hung or Hang Hau station, then a green minibus (1A from Choi Hung, 101M from Hang Hau) into Sai Kung town. A taxi from Kowloon takes about 30-40 minutes.
   - q: How much do the boat tours cost?
-    a: Prices are negotiated directly with sampan and speedboat operators at the pier rather than fixed or ticketed, so it's worth comparing a couple of boats before agreeing on a price and trip length.
+    a: You can negotiate private charters directly with sampan and speedboat operators at the pier, so it's worth comparing a couple of boats before agreeing on a trip. Scheduled public ferries have published timetables and fixed fares.
   - q: When is the quietest time to visit?
     a: Weekday late mornings are calmest, before lunch crowds and weekend day-trippers arrive. Weekend afternoons see the heaviest queues for both boats and seafood restaurants.
   - q: How long should I spend at the pier?
@@ -60,7 +60,7 @@ faq:
     a: Yes, tanks along the promenade sell live seafood by weight, which nearby restaurants will cook to order, a standard local practice rather than a tourist gimmick.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-12'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
@@ -91,13 +91,13 @@ Popular options include:
 - Speedboat charters to Hap Mun Bay or Sharp Island's sandbar
 - Ferry connections toward Kau Sai Chau golf course
 
-Prices are negotiated on the spot with individual operators, so it's worth comparing two or three boats before committing. Nothing is metered or fixed, and that's part of the pier's slightly chaotic charm.
+Private charters can be negotiated on the spot with individual operators, so it's worth comparing two or three boats before committing. Public ferries, including those to Kau Sai Chau golf course, run to published timetables. The ferry to Kau Sai Village and High Island runs only at weekends and on public holidays.
 
 Along the promenade, seafood restaurants keep tanks out front, you pick your fish, crab, or shrimp live, and kitchens across the street cook it to order.
 
 ## When to go
 
-The pier never closes, it's open 24 hours every day, but "open" mostly means the physical space, not the tour operators or seafood stalls. Boat touts and most restaurants keep daytime and evening hours, roughly late morning through dinner.
+The pier is open 24 hours every day, but that applies to the physical space, not the tour operators or seafood stalls. Boat touts and most restaurants keep daytime and evening hours, roughly late morning through dinner.
 
 Weekday late mornings, before the lunch crowd and before weekend day-trippers pour in, are noticeably calmer. Weekend afternoons see the heaviest crush of both tourists and locals heading to the islands, with queues for boats and tables alike.
 
@@ -107,13 +107,13 @@ Evenings bring a different rhythm: cooler air, lantern-lit seafood restaurants, 
 
 Sai Kung Public Pier is firmly on the tourist circuit now, so don't expect a quiet secret spot. Plan around the crowds instead of hoping to avoid them entirely.
 
-- Go early-to-mid morning on a weekday for the calmest boat negotiations and clearest photos of the harbor
+- Go late morning on a weekday for the calmest boat negotiations and clear photos of the harbor
 - Avoid Saturday and Sunday afternoons, when both boat queues and restaurant waits stretch longest
-- Bring cash, most sampan and speedboat operators expect payment in Hong Kong dollars, not cards
-- Agree on the price and return time with your boat operator before boarding, since routes and durations aren't fixed
+- Bring cash because most sampan and speedboat operators expect payment in Hong Kong dollars, not cards
+- For private charters, agree on the route and return time with your boat operator before boarding
 - Order seafood by weight at the tanks, then walk it across to a restaurant that will cook it. This is standard practice, not an upsell
 
-The single biggest mistake visitors make is wandering up expecting a formal ticket booth. There isn't one. It's an informal, personality-driven marketplace of independent operators, and a bit of friendly haggling is simply how it works.
+The single biggest mistake visitors make when arranging a private charter is wandering up expecting a formal ticket booth. You deal directly with independent operators, and a bit of friendly haggling is part of the experience.
 
 Pair a pier visit with a wander through Sai Kung's older streets just behind the waterfront, where smaller noodle shops and dai pai dong-style stalls offer a quieter, cheaper meal than the harbor-front seafood houses.
 

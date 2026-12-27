@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: tagaytay-taal-volcano-view
-srcHash: '4747105b9c9c'
+srcHash: '7652fb027c9d'
 title: 'Taal Volcano View: guía de viaje de Tagaytay (4.7★)'
 description: 'En Kaybagal South, junto a la carretera Tagaytay-Nasugbu, el mirador Taal Volcano View ofrece una vista despejada del volcán Taal y de su lago de cráter, lejos de las multitudes que abarrotan los miradores principales de la cresta. 4.7★ (121 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En Kaybagal South, a un lado de la carretera Tagaytay-Nasugbu (Tagaytay-Nasugbu Highway), se encuentra Taal Volcano View, un mirador con vistas despejadas del volcán Taal y de su lago de cráter, sin el gentío de los miradores principales de la cresta. Un grupo reducido pero entusiasta de visitantes le otorga una puntuación de 4.8. Más que un destino en sí mismo, conviene plantearlo como una parada de 20-30 minutos. Le recomendamos ir a primera hora de la mañana, cuando el cielo aún está despejado y las nubes todavía no han cubierto la caldera.
+quickAnswer: En Kaybagal South, a un lado de la carretera Tagaytay-Nasugbu (Tagaytay-Nasugbu Highway), se encuentra Taal Volcano View, un mirador con vistas despejadas del volcán Taal y de su lago de cráter, sin el gentío de los miradores principales de la cresta. Tiene una puntuación de 4.7. Más que un destino en sí mismo, conviene plantearlo como una parada de 20–30 minutos. Le recomendamos ir a primera hora de la mañana, cuando el cielo aún está despejado y las nubes todavía no han cubierto la caldera.
 faq:
   - q: ¿Cuánto tiempo debo reservar para visitar Taal Volcano View?
     a: Bastan 20-30 minutos. Se trata de un mirador junto a la carretera, no de un parque con instalaciones ni entrada de pago.
@@ -38,7 +38,7 @@ Desde Manila, el trayecto en coche dura unas dos horas por la autopista South Lu
 
 No espere un parque con puertas ni taquillas. Es un simple mirador a pie de carretera: se detiene el coche, se camina hasta la barandilla y la caldera entera se despliega ante los ojos.
 
-El Taal figura entre los volcanes activos más pequeños del mundo. Desde este ángulo se distingue el contorno de la isla del Volcán (Volcano Island), que emerge en medio del lago como una tierra dentro de otra tierra. Según la actividad reciente, es posible que el viento traiga un leve olor a azufre. El volcán sigue muy vivo, y las excursiones en barca hasta el cráter se suspenden de vez en cuando por motivos de seguridad.
+El Taal figura entre los volcanes activos más pequeños del mundo. Desde este ángulo se distingue el contorno de la isla del Volcán (Volcano Island), que emerge en medio del lago como una tierra dentro de otra tierra. Según la actividad reciente, es posible que el viento traiga un leve olor a azufre. El volcán sigue muy vivo. Toda la isla del Volcán Taal, incluido el cráter principal, está declarada zona de peligro permanente y está prohibido el acceso a los visitantes.
 
 Si quiere apreciar con detalle el borde del cráter, lleve un teleobjetivo o unos prismáticos. Por lo demás, este paisaje se disfruta más contemplándolo con calma que con una foto apresurada.
 

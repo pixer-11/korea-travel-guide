@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: dresden-dresdner-striezelmarkt
-srcHash: '348c0d16b030'
+srcHash: 'c2dcb92f9a2f'
 title: 'Dresdner Striezelmarkt: guía de viaje de Dresde (4.7★)'
 description: Cada Adviento, el Dresdner Striezelmarkt llena la plaza del Altmarkt, en el casco antiguo de Dresde. Con 4.7★ (4,701 reseñas), reunimos aquí las opiniones de los visitantes, los horarios y algunos consejos prácticos.
-quickAnswer: Todos los años, durante el Adviento, el Dresdner Striezelmarkt ocupa la plaza del Altmarkt, en pleno casco antiguo de Dresde. Documentado por primera vez en 1434, figura entre los mercados navideños más antiguos de Alemania. Es el sitio ideal para comprar el Dresdner Stollen y la artesanía en madera de los Montes Metálicos (Erzgebirge), y también para tomar vino caliente. A la plaza se puede entrar a cualquier hora, pero los puestos solo funcionan en las semanas previas a la Navidad. Antes de ir, conviene consultar en la web oficial de la ciudad las fechas y los horarios de este año.
+quickAnswer: Todos los años, durante el Adviento, el Dresdner Striezelmarkt ocupa la plaza del Altmarkt, en pleno casco antiguo de Dresde. Documentado por primera vez en 1434, figura entre los mercados navideños más antiguos de Alemania. Es el sitio ideal para comprar el Dresdner Stollen y la artesanía en madera de los Montes Metálicos (Erzgebirge), y también para tomar vino caliente. A la plaza se puede entrar a cualquier hora, pero los puestos solo funcionan durante el Adviento. Está previsto que la próxima edición se celebre del 24 de noviembre al 24 de diciembre de 2027, y en la web oficial de la ciudad figuran los horarios de apertura de cada día.
 faq:
   - q: ¿Cuándo se celebra el Dresdner Striezelmarkt?
-    a: Se celebra en Adviento, normalmente desde finales de noviembre hasta Nochebuena. Las fechas exactas y el horario diario cambian cada año y se publican en la web oficial de la ciudad de Dresde.
+    a: Se celebra en Adviento, normalmente desde finales de noviembre hasta Nochebuena. Está previsto que la próxima edición se celebre del 24 de noviembre al 24 de diciembre de 2027. Conviene consultar los horarios de apertura de cada día en la web oficial de la ciudad de Dresde.
   - q: ¿Cómo se llega al Striezelmarkt?
     a: Está en el Altmarkt, en el casco antiguo. Puede tomar el tranvía hasta Altmarkt o Postplatz. Otra opción es ir a pie desde la estación central (Dresden Hauptbahnhof) subiendo hacia el norte por la Prager Straße, un paseo de unos 10–15 minutos.
   - q: ¿Qué conviene comprar o comer allí?

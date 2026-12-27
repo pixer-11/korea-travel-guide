@@ -53,7 +53,7 @@ faq:
     a: Hollywood Road. Tai Kwun, the former Central Police Station, is directly opposite. Antique shops, PMQ and Man Mo Temple are to the west. Lan Kwai Fong and the Central-Mid-Levels Escalator are both a few minutes' walk away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-28'
 ---
 
 ## A staircase built for a hill
@@ -91,7 +91,7 @@ The cross streets are worth as much time as the street itself:
 
 - **Wellington Street**: old-style noodle and congee shops close to the lower half.
 - **Lyndhurst Terrace and Gage Street**: Gage Street's wet market and Lan Fong Yuen, known for Hong Kong milk tea, are a short walk west.
-- **Central-Mid-Levels Escalator**: runs a block or two west and carries you uphill from 10 am to midnight.
+- **Central-Mid-Levels Escalator**: runs a block or two west and carries you uphill from mid-morning to midnight. Before that it runs downhill.
 - **Hollywood Road**: at the top. Cross the road for Tai Kwun, the former Central Police Station compound, or head west past the antique dealers toward Man Mo Temple.
 - **PMQ**: the former Police Married Quarters on Aberdeen Street, now design studios, a few minutes west of the top.
 - **Lan Kwai Fong**: the bar district, just east of the upper section, if you finish in the evening.

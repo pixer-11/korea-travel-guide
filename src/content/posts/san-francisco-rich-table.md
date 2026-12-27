@@ -66,12 +66,12 @@ faq:
   - q: What time should I avoid on weekends?
     a: Try not to arrive between 7pm and 9pm on Friday or Saturday. That's the busiest stretch, with the longest waits for tables and bar seats.
   - q: How do I get to Rich Table without a car?
-    a: Take BART or Muni Metro to Civic Center station and walk about 12-15 minutes northwest up Gough Street, or take the 21-Hayes bus, which stops within a block of the restaurant at 199 Gough St.
+    a: Take Muni Metro to Van Ness station, about a five-minute walk from the restaurant at 199 Gough St. On BART, get off at Civic Center and walk about 12-15 minutes. The 6 Hayes/Parnassus bus also runs along Hayes Street, a couple of blocks away.
   - q: How much should I expect to spend?
     a: It sits in the mid-to-upper price range for San Francisco dining, not the most expensive tasting-menu spot in town, but plan for a full dinner with shared plates rather than a casual, cheap meal.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-15'
+updatedDate: '2026-12-28'
 galleryAddedOn: '2026-12-26'
 ---
 ## Why Rich Table
@@ -84,9 +84,9 @@ This is modern Californian cooking that leans playful without losing technique, 
 
 ## Getting there
 
-Rich Table sits at 199 Gough St, right where Hayes Valley meets the edge of the Western Addition, a few blocks from the ornate gables of Alamo Square and the wide green lawn of Patricia's Green. If you're on BART or Muni Metro, get off at Civic Center station and walk northwest about 12-15 minutes up Gough Street, or hop the 21-Hayes bus, which stops within a block.
+Rich Table sits at 199 Gough St, right where Hayes Valley meets the edge of the Western Addition, a few blocks from the ornate gables of Alamo Square and the wide green lawn of Patricia's Green. On Muni Metro, get off at Van Ness station, about five minutes away on foot. On BART, get off at Civic Center and walk about 12-15 minutes. The 6 Hayes/Parnassus bus runs along Hayes Street, a couple of blocks away.
 
-Street parking in Hayes Valley is tight most evenings, so budget extra time to circle, or use a nearby garage and walk, the neighborhood's boutiques and wine bars make for an easy pre-dinner wander regardless.
+Street parking in Hayes Valley is tight most evenings, so budget extra time to circle or use a nearby garage and walk. The neighborhood's boutiques and wine bars make for an easy pre-dinner wander either way.
 
 ## What to expect at the table
 

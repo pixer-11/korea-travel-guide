@@ -1,6 +1,6 @@
 ---
 title: 'Reading Terminal Market: Philadelphia Travel Guide (4.7★)'
-description: Reading Terminal Market is a huge indoor food market at 1136 Arch Street in Center City Philadelphia, a block from City Hall and Chinatown, open daily 8am to 6pm. 4.7★ (46,456 reviews). What visitors say, hours, and tips.
+description: Reading Terminal Market is a huge indoor food market at 1136 Arch Street in Center City Philadelphia, about three blocks from City Hall and right by Chinatown, open from 8am to 6pm. 4.7★ (46,456 reviews). What visitors say, hours, and tips.
 country: United States
 region: Philadelphia
 category: hidden-gem
@@ -62,39 +62,21 @@ place:
 tags:
   - philadelphia
   - local market
-quickAnswer: >-
-  Reading Terminal Market is a huge indoor food market at 1136 Arch Street in
-  Center City Philadelphia, a block from City Hall and Chinatown, open daily 8am
-  to 6pm. For the calmest visit, come 8am to 10am on weekdays or 8am to 11am on
-  weekends. Avoid weekends from 11am until closing, when the aisles are packed.
+quickAnswer: Reading Terminal Market is a huge indoor food market at 1136 Arch Street in Center City Philadelphia, about three blocks from City Hall and right by Chinatown, open from 8am to 6pm. For the calmest visit, come 8am to 10am on weekdays or 8am to 11am on weekends. Avoid weekends from 11am until closing, when the aisles are packed.
 faq:
   - q: When is the quietest time to visit Reading Terminal Market?
-    a: >-
-      On weekdays it's quietest from 8am to 10am. On weekends it's quietest from
-      8am to 11am. The busiest time is weekends from 11am until the 6pm close.
+    a: On weekdays it's quietest from 8am to 10am. On weekends it's quietest from 8am to 11am. The busiest time is weekends from 11am until the 6pm close.
   - q: What are the opening hours?
-    a: >-
-      According to its current listing, the market is open every day from 8am to
-      6pm. Some Pennsylvania Dutch stalls work a shorter week, so check the
-      official site if you're coming for one of them.
+    a: The market is open from 8am to 6pm daily except on New Year's Day, Easter, Memorial Day, Independence Day, Labor Day, Thanksgiving and Christmas Day. Some Pennsylvania Dutch stalls work a shorter week, so check the official site if you're coming for one of them.
   - q: How do I get there by public transit?
-    a: >-
-      Take SEPTA Regional Rail to Jefferson Station, which is directly below the
-      market. Or take the Market-Frankford Line to 11th Street or 13th Street
-      and walk two blocks north to Arch Street.
+    a: Take SEPTA Regional Rail to Jefferson Station, which is directly below the market. Or take the Market-Frankford Line to 11th Street or 13th Street and walk two blocks north to Arch Street.
   - q: What should I eat on a first visit?
-    a: >-
-      Split several things: a roast pork sandwich with broccoli rabe and sharp
-      provolone from DiNic's, a soft pretzel from Miller's Twist, a doughnut
-      from Beiler's and ice cream from Bassetts.
+    a: 'Split several things: a roast pork sandwich with broccoli rabe and sharp provolone from DiNic''s, a soft pretzel from Miller''s Twist, a doughnut from Beiler''s and ice cream from Bassetts.'
   - q: What is near Reading Terminal Market?
-    a: >-
-      Chinatown is right across Arch Street, and City Hall is about three blocks
-      west. Independence Hall and the Liberty Bell are roughly a ten-minute walk
-      east.
+    a: Chinatown is right across Arch Street, and City Hall is about three blocks west. Independence Hall and the Liberty Bell are roughly a ten-minute walk east.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-30'
+updatedDate: '2026-12-28'
 ---
 ## Lunch under a railroad roof
 
@@ -124,7 +106,7 @@ The Pennsylvania Dutch stalls often keep a shorter week than the rest of the mar
 
 ## Beating the weekend crush
 
-Timing makes the biggest difference here. On weekdays it's calmest from 8am to 10am. On weekends the quiet stretch runs from 8am to 11am. That's the time for a breakfast counter, a doughnut and a relaxed browse of the produce and cheese cases.
+Timing makes the biggest difference here. The whole market closes on seven holidays each year, including Thanksgiving, Christmas Day and New Year's Day. On weekdays it's calmest from 8am to 10am. On weekends the quiet stretch runs from 8am to 11am. That's the time for a breakfast counter, a doughnut and a relaxed browse of the produce and cheese cases.
 
 Try not to show up after 11am on a Saturday or Sunday. From then until the 6pm close, the aisles fill shoulder to shoulder, the famous sandwich queues curl into the walkways and you'll wait for a table. On a weekend, the smartest plan is to eat an early lunch at 10:30 and be done before the rush.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: buenos-aires-plaza-de-mayo
-srcHash: 'ebe60cebc6f2'
+srcHash: 'c6beeb915b7b'
 title: 'Plaza de Mayo: guía de viaje de Buenos Aires (4.6★)'
 description: 'Entre los barrios de Monserrat y San Nicolás se extiende la Plaza de Mayo, la plaza principal de Buenos Aires, con la rosada Casa Rosada a un lado y el blanco Cabildo al otro. 4.6★ (143,637 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Entre los barrios de Monserrat y San Nicolás se extiende la Plaza de Mayo, la plaza principal de Buenos Aires, con la rosada Casa Rosada a un lado y el blanco Cabildo al otro. Para llegar, puede tomar la línea A del Subte hasta Plaza de Mayo, la línea D hasta Catedral o la línea E hasta Bolívar. Con una hora es suficiente. Si viene un jueves por la tarde, podrá ver la ronda de las Madres de Plaza de Mayo.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuándo marchan las Madres de Plaza de Mayo?
     a: Todos los jueves por la tarde dan vueltas alrededor de la Pirámide de Mayo, como vienen haciendo cada semana desde 1977. Obsérvelas con respeto desde el borde de la plaza y no fotografíe rostros de cerca sin pedir permiso.
   - q: ¿Se puede entrar en la Casa Rosada?
-    a: Algunos fines de semana se ofrecen visitas guiadas, que deben reservarse con antelación en el sitio oficial del Gobierno argentino. Lleve el pasaporte, porque se lo pedirán en el control de seguridad.
+    a: En los últimos años, las visitas guiadas al palacio se han reservado exclusivamente a grupos escolares. El Museo Casa Rosada, independiente del palacio, está abierto a todo el público de miércoles a domingo, de 11am a 6pm.
   - q: ¿Cuánto tiempo conviene dedicar a la Plaza de Mayo?
     a: Con una hora aproximadamente se recorren la plaza y la catedral. Necesitará más tiempo si visita el museo del Cabildo o si baja por la Avenida de Mayo hasta el Café Tortoni y el Congreso.
   - q: ¿Qué hay cerca?
@@ -26,7 +26,7 @@ Colóquese junto a la Pirámide de Mayo, que se alza en el centro a modo de obel
 
 ## Lo que tiene alrededor
 
-La plaza es tan pequeña que se atraviesa en un par de minutos, y sus principales monumentos se levantan justo en los bordes:
+La plaza es tan pequeña que se atraviesa en un par de minutos. En la plaza y sus alrededores encontrará estos lugares de interés:
 
 - **Casa Rosada** (este): es el palacio presidencial, pintado de rosa. Desde su balcón, Perón y Evita hablaron a las multitudes. Delante se encuentra la estatua ecuestre de Belgrano.
 - **Cabildo** (oeste): en este antiguo ayuntamiento colonial, encalado y con arcadas, se desarrolló la revolución de 1810. Hoy alberga un museo.
@@ -42,7 +42,7 @@ Como es uno de los lugares más visitados de Buenos Aires, no espere tenerla par
 
 - **Jueves por la tarde:** desde 1977, las Madres de Plaza de Mayo recorren cada semana el perímetro de la pirámide para exigir respuestas sobre los desaparecidos durante la dictadura. Obsérvelas en silencio desde el borde. No se sume a la ronda ni fotografíe rostros de cerca, salvo que alguien lo invite a hacerlo.
 - **Protestas:** las marchas llegan sin previo aviso y a veces la plaza queda dividida en dos por vallas metálicas. Suelen ser pacíficas, pero si hay mucha gente, manténgase del lado de la catedral.
-- **Visitas a la Casa Rosada:** algunos fines de semana se organizan visitas guiadas, que deben reservarse con antelación en el sitio oficial del Gobierno. No olvide el pasaporte.
+- **Visitas a la Casa Rosada:** en los últimos años, las visitas guiadas al palacio se han reservado exclusivamente a grupos escolares. El Museo Casa Rosada, independiente del palacio, abre de miércoles a domingo, de 11am a 6pm.
 - **Normas en la catedral:** se trata de una iglesia en pleno funcionamiento. Cúbrase los hombros, hable en voz baja durante la misa y no traspase el cordón de los Granaderos.
 - **Carteristas:** actúan en los bordes más concurridos, cerca de las salidas del Subte. Lleve el teléfono en un bolsillo delantero.
 

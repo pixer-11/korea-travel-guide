@@ -52,33 +52,18 @@ quickAnswer: >-
   Petco Park fill the streets.
 faq:
   - q: How do I get to the Gaslamp Quarter by public transport?
-    a: >-
-      Take the San Diego Trolley. Gaslamp Quarter station (Green and Silver
-      Lines) is on Harbor Drive at the southern end. Fifth Avenue station (Blue
-      and Orange Lines) on C Street serves the northern end near Broadway.
+    a: Take the San Diego Trolley. Gaslamp Quarter station (Green and Silver Lines) is on Harbor Drive at the southern end. Fifth Avenue station (Blue and Orange Lines) on C Street serves the northern end near Broadway.
   - q: How long should I spend in the Gaslamp Quarter?
-    a: >-
-      About an hour to walk Fifth Avenue and see the architecture. Add time for
-      the William Heath Davis House, or plan most of an evening if you're
-      staying for dinner and drinks.
+    a: About an hour to walk Fifth Avenue and see the architecture. Add time for the Gaslamp Museum at the Davis-Horton House, or plan most of an evening if you're staying for dinner and drinks.
   - q: When is the best time to visit?
-    a: >-
-      Come in the daytime for the architecture and photos, and in the evening
-      for restaurants and bars. Check the Padres and Convention Center schedules
-      first: game nights and Comic-Con in July bring the biggest crowds.
+    a: 'Come in the daytime for the architecture and photos, and in the evening for restaurants and bars. Check the Padres and Convention Center schedules first: game nights and Comic-Con in July bring the biggest crowds.'
   - q: Is the Gaslamp Quarter open all the time?
-    a: >-
-      The streets are public and open around the clock. Shops, bars and museums
-      such as the Davis House each set their own hours, so check each one before
-      you go.
+    a: The streets are public and open around the clock. Shops, bars and museums such as the Gaslamp Museum at the Davis-Horton House each set their own hours, so check each one before you go.
   - q: What is near the Gaslamp Quarter?
-    a: >-
-      Petco Park, the San Diego Convention Center, Horton Plaza Park and East
-      Village are right next to it. The USS Midway Museum and Seaport Village
-      are a short walk away on the waterfront.
+    a: Petco Park, the San Diego Convention Center, Horton Plaza Park and East Village are right next to it. The USS Midway Museum and Seaport Village are a short walk away on the waterfront.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-14'
+updatedDate: '2026-12-28'
 ---
 
 ## Fifth Avenue, brick by brick
@@ -93,7 +78,7 @@ The district went onto the National Register of Historic Places in 1980. The gas
 
 Most visitors only see restaurant patios. Look up at the second storeys instead. That's where the carved cornices, bay windows and painted dates on the facades are.
 
-- **William Heath Davis House** (Fourth Avenue and Island Avenue): downtown's oldest surviving structure, a prefabricated house shipped around Cape Horn in 1850. It's now a museum and the base for walking tours of the district.
+- **Gaslamp Museum at the Davis-Horton House** at 410 Island Avenue occupies downtown's oldest surviving structure, a prefabricated house shipped around Cape Horn in 1850. It's now a museum and the base for walking tours of the district.
 - **Horton Plaza Park** (Broadway and Fourth): the plaza with the restored Broadway Fountain, at the northern edge of the district.
 - **Petco Park**: the Padres' ballpark, a block east of Fifth Avenue's southern end.
 - **Convention Center and waterfront**: south across Harbor Drive. The USS Midway Museum and Seaport Village are a short walk west along the bay.
@@ -108,7 +93,7 @@ Don't drive if you can avoid it. Parking is scarce on Fifth Avenue itself, and g
 - **On foot:** the district is flat and compact. Little Italy is about 20 minutes north, and East Village is right next door.
 - **Rideshare:** use the side streets for pickups. Fifth Avenue gets congested at night.
 
-The streets are public and open around the clock. Shops and museums keep their own hours, so check the Davis House's current schedule before planning a tour around it.
+The streets are public and open around the clock. Shops and museums keep their own hours, so check the Gaslamp Museum's schedule before planning a tour around it.
 
 ## Reading the night on Fifth
 

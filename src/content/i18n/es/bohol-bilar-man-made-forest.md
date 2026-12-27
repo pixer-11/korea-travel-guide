@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: bohol-bilar-man-made-forest
-srcHash: 'fe4df2232035'
+srcHash: 'd33b5a691c63'
 title: 'Bosque Artificial de Bilar: Guía de Viaje de Bohol'
-description: El Bosque Artificial de Bilar (Bilar Man-Made Forest) es un tramo de 2 kilómetros de densos árboles de caoba que bordea la Loay Interior Road entre Bilar y Sevilla, a unos 45-55 minutos en auto o van desde Tagbilaran City, y se combina fácilmente con las Chocolate Hills y el río Loboc en una excursión de un solo día.
-quickAnswer: El Bosque Artificial de Bilar (Bilar Man-Made Forest) es un tramo de 2 kilómetros de densos árboles de caoba que bordea la Loay Interior Road entre Bilar y Sevilla, a unos 45-55 minutos en auto o van desde Tagbilaran City, y se combina fácilmente con las Chocolate Hills y el río Loboc en una excursión de un solo día. Reserva entre 15 y 30 minutos para tomar fotos en los apartaderos junto a la carretera y en el mirador; es más bien una parada de paso para hacer fotos que un destino de senderismo. Ve temprano por la mañana o al final de la tarde, cuando la luz se filtra en ángulo a través del dosel de árboles y los autobuses turísticos todavía no han saturado el arcén.
+description: El Bosque Artificial de Bilar (Bilar Man-Made Forest) es un bosque de caobas que crecen muy juntas a ambos lados de la Loay Interior Road a lo largo de 2 kilómetros entre Bilar y Loboc, a unos 45-55 minutos en auto o van desde Tagbilaran City, y se combina fácilmente con las Chocolate Hills y el río Loboc en una excursión de un solo día.
+quickAnswer: El Bosque Artificial de Bilar (Bilar Man-Made Forest) es un bosque de caobas que crecen muy juntas a ambos lados de la Loay Interior Road a lo largo de 2 kilómetros entre Bilar y Loboc, a unos 45-55 minutos en auto o van desde Tagbilaran City, y se combina fácilmente con las Chocolate Hills y el río Loboc en una excursión de un solo día. Reserva entre 15 y 30 minutos para tomar fotos en los apartaderos junto a la carretera y en el mirador; es más bien una parada de paso para hacer fotos que un destino de senderismo. Ve temprano por la mañana o al final de la tarde, cuando la luz se filtra en ángulo a través del dosel de árboles y los autobuses turísticos todavía no han saturado el arcén.
 faq:
   - q: ¿Cómo llego al Bosque Artificial de Bilar?
-    a: Está en la Loay Interior Road, en Bilar, a unos 45-55 minutos en auto, van o habal-habal desde Tagbilaran City. No hay una ruta directa de jeepney público, así que la mayoría de los visitantes llegan en scooter alquilado, auto privado o un tour rural contratado que también incluye las Chocolate Hills y el río Loboc.
+    a: Está en la Loay Interior Road, entre Loboc y Bilar, a unos 45-55 minutos en auto, van o habal-habal desde Tagbilaran City. No hay una ruta directa de jeepney público, así que la mayoría de los visitantes llegan en scooter alquilado, auto privado o un tour rural contratado que también incluye las Chocolate Hills y el río Loboc.
   - q: ¿Hay tarifa de entrada?
     a: 'No existe una caseta de boletos formal: el bosque es un corredor de carretera pública con un mirador y apartaderos junto a la vía, por lo que normalmente no hay costo de entrada, aunque algunos puestos pequeños venden bocadillos y souvenirs (lleva efectivo).'
   - q: ¿Cuánto tiempo debería quedarme aquí?
@@ -32,7 +32,7 @@ El efecto es menos el de un "bosque" en sentido silvestre y más el de una cated
 
 ## Cómo llegar
 
-El Bosque Artificial de Bilar se encuentra en la Loay Interior Road, en el pueblo de Bilar, en el interior de Bohol, a unos 45 a 55 minutos en auto o habal-habal (mototaxi) desde Tagbilaran City, y aproximadamente 15-20 minutos más allá de la zona del río Loboc si vienes desde la costa. La mayoría de los visitantes llegan como parte de una parada en un tour rural en van o triciclo contratado que también incluye las Chocolate Hills, el Santuario de Tarsiers y Loboc; no hay un jeepney público que te deje convenientemente en el mirador, así que un vehículo privado, un scooter alquilado o un tour organizado son la forma práctica de llegar.
+El Bosque Artificial de Bilar se encuentra en la Loay Interior Road, entre Loboc y Bilar, en el interior de Bohol, a unos 45 a 55 minutos en auto o habal-habal desde Tagbilaran City y a unos 15-20 minutos más allá de la zona del río Loboc si vienes desde la costa. La mayoría de los visitantes llegan como parte de una parada en un tour rural en van o triciclo contratado que también incluye las Chocolate Hills, el Santuario de Tarsiers y Loboc; no hay un jeepney público que te deje convenientemente en el mirador, así que un vehículo privado, un scooter alquilado o un tour organizado son la forma práctica de llegar.
 
 La carretera en sí atraviesa el bosque en línea recta, así que aunque tu itinerario no lo incluya como parada, pasarás por él de camino a las Chocolate Hills o de regreso.
 
@@ -50,7 +50,7 @@ Los fines de semana y los períodos de festivos filipinos traen notablemente má
 
 ## Cómo visitarlo como un local
 
-Trata este lugar como una parada fotográfica de cinco a quince minutos dentro de un itinerario rural más largo, no como un destino independiente; así es como la mayoría de los vehículos que se desplazan entre Loboc y las Chocolate Hills realmente lo usan. Pide a tu conductor o guía turístico que programe la parada temprano por la mañana, antes de que la mayoría de las vans turísticas comiencen su recorrido; esa es la forma práctica de evitar la aglomeración en el mirador.
+Trata este lugar como una parada fotográfica de 15 a 30 minutos dentro de un itinerario rural más largo, no como un destino independiente; así es como la mayoría de los vehículos que se desplazan entre Loboc y las Chocolate Hills realmente lo usan. Pide a tu conductor o guía turístico que programe la parada temprano por la mañana, antes de que la mayoría de las vans turísticas comiencen su recorrido; esa es la forma práctica de evitar la aglomeración en el mirador.
 
 Aquí no hay caseta de boletos formal ni tarifa de entrada fija; es un corredor de carretera pública, así que lleva pesos en efectivo para los puestos de bocadillos en lugar de esperar poder pagar con tarjeta. No te alejes de las zonas de apartadero señalizadas; los árboles están plantados muy juntos y el terreno entre las hileras no está preparado como sendero.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dubai-love-lake
-srcHash: '60df66225a93'
+srcHash: '3e34ff79755a'
 title: 'Love Lake: Guía de viaje de Dubái'
 description: Love Lake es un par de lagos artificiales con forma de corazón en la zona desértica de Al Qudra (Saih Al Salam), parte de la cadena de lagos Al Qudra Lakes de Dubái, ideal para visitar al amanecer o al atardecer, cuando las temperaturas son más frescas y la luz es mejor.
 quickAnswer: 'Love Lake es un par de lagos artificiales con forma de corazón en la zona desértica de Al Qudra (Saih Al Salam), parte de la cadena de lagos Al Qudra Lakes de Dubái, ideal para visitar al amanecer o al atardecer, cuando las temperaturas son más frescas y la luz es mejor. Es un destino al que solo se puede llegar en coche —hay que llevar vehículo propio o ir en taxi/coche de alquiler—, cuenta con una plataforma de observación, senderos para caminar y zonas de pícnic, y la entrada es gratuita. Hay que esperar aglomeraciones: es una atracción muy conocida y fotografiada, no un rincón secreto.'
@@ -40,7 +40,7 @@ Hay zonas con sombra para sentarse y bancos de pícnic repartidos por el lugar, 
 
 El amanecer y la hora previa al atardecer son los dos momentos ideales: bajan las temperaturas, la luz se vuelve dorada y el paisaje desértico de fondo queda mejor en las fotos. Las visitas al mediodía entre aproximadamente mayo y septiembre resultan realmente incómodas, con un calor desértico que supera con regularidad los 40 °C (104 °F) y apenas sombra.
 
-Los meses de invierno (de noviembre a marzo) ofrecen las condiciones más agradables durante todo el día, lo que facilita combinar una visita a última hora de la tarde con una cena de vuelta en la ciudad. Las mañanas entre semana suelen ser más tranquilas que los viernes y sábados, cuando las familias locales lo eligen como plan de fin de semana.
+Los meses de invierno (de noviembre a marzo) ofrecen las condiciones más agradables durante todo el día, lo que facilita combinar una visita a última hora de la tarde con una cena de vuelta en la ciudad. Las mañanas entre semana suelen ser más tranquilas que los sábados y domingos, cuando las familias locales lo eligen como plan de fin de semana.
 
 ## Cómo visitarlo como un local
 

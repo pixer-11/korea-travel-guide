@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lombok-bukit-merese
-srcHash: '3778764c1930'
+srcHash: '87a99c0b3b89'
 title: 'Bukit Merese: Guía de viaje de Lombok'
 description: Bukit Merese es un pequeño promontorio cubierto de hierba a pocos minutos al este de Kuta Lombok, ideal para visitar al atardecer y disfrutar de vistas panorámicas de las dos bahías gemelas de Tanjung Aan.
 quickAnswer: Bukit Merese es un pequeño promontorio cubierto de hierba a pocos minutos al este de Kuta Lombok, ideal para visitar al atardecer y disfrutar de vistas panorámicas de las dos bahías gemelas de Tanjung Aan. Como es uno de los miradores más visitados del sur de Lombok (4.7 estrellas, casi 9,000 reseñas), hay que esperar aglomeraciones de gente y vendedores de scooters/motos en la cima; llega temprano o ve al amanecer si prefieres un ambiente más tranquilo. Calcula entre 45 y 60 minutos, usa calzado con buen agarre para la breve subida, y combina la visita con la playa de Tanjung Aan, justo abajo.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo llego a Bukit Merese sin un tour?
     a: 'Alquila una scooter o contrata un auto/conductor desde Kuta Lombok: son entre 10 y 15 minutos en coche por la Jl. Kuta Lombok. No hay servicio de autobús ni de tren hasta el lugar.'
   - q: ¿Hay tarifa de entrada?
-    a: Por lo general se cobra de manera informal una pequeña contribución local de entrada o estacionamiento en la base, que se paga en efectivo en rupias; los montos pueden variar, así que conviene llevar billetes pequeños y no dar por hecho un precio fijo.
+    a: Se paga en el lugar, así que lleva billetes de rupias de baja denominación. En el estacionamiento al pie de la colina hay personal oficial de ITDC y una máquina que emite una tarjeta de entrada que debes devolver al salir.
   - q: ¿Cuánto tiempo debería quedarme ahí?
     a: La mayoría de los visitantes pasa entre 45 y 60 minutos en total, suficiente para la breve subida, disfrutar de la vista y tomar fotos, sobre todo si también se visita la cercana playa de Tanjung Aan.
   - q: ¿Cuál es el mejor momento para tomar fotos?
@@ -48,6 +48,6 @@ La temporada seca, aproximadamente de abril a octubre, ofrece los cielos despeja
 
 Dado que Bukit Merese es realmente uno de los miradores más visitados de la región, conviene tratarlo como una atracción popular en lugar de un lugar por descubrir, y planificar en función de las multitudes en vez de esperar evitarlas por completo. Llegar entre 30 y 45 minutos antes del atardecer asegura un buen lugar para fotos antes de la hora pico; llegar al amanecer o a media mañana es la forma más confiable de tener la colina casi para uno solo.
 
-Lleva efectivo en pequeñas denominaciones (rupias) para el estacionamiento, los paseos en moto y los snacks de los warungs, ya que el pago con tarjeta no es habitual en este tipo de instalación informal al aire libre. Usa calzado cerrado con buen agarre: la ladera cubierta de hierba puede resbalar y hay poca sombra, así que conviene llevar sombrero y agua incluso para una visita corta.
+Guarda la tarjeta del estacionamiento para devolverla al salir y lleva efectivo en pequeñas denominaciones (rupias) para los paseos en moto y los snacks de los warungs, ya que el pago con tarjeta no es habitual en este tipo de establecimientos informales al aire libre. Usa calzado cerrado con buen agarre: la ladera cubierta de hierba puede resbalar y hay poca sombra, así que conviene llevar sombrero y agua incluso para una visita corta.
 
 Si te ofrecen un paseo en moto hasta la cresta, acuerda el precio antes de partir. El error más común de los visitantes es tratarlo como una parada larga: la mayoría encuentra que 45-60 minutos son suficientes para la subida, las fotos y un descenso tranquilo, tras lo cual conviene aprovechar mejor el tiempo dirigiéndose a la playa de Tanjung Aan para nadar o comer bien, ya que Merese cuenta con instalaciones mínimas y sin sombra real para quedarse más tiempo.

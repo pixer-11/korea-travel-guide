@@ -52,7 +52,7 @@ faq:
   - q: How do I get to Bukit Merese without a tour?
     a: Rent a scooter or hire a car/driver from Kuta Lombok. It's a 10-15 minute drive along Jl. Kuta Lombok. There's no public bus or train service to the site.
   - q: Is there an entrance fee?
-    a: There's typically a small local entry or parking contribution collected informally at the base, paid in cash rupiah; amounts can change, so it's best to bring small bills and not assume a fixed price.
+    a: You pay on site, so bring small rupiah notes. Parking at the base has official ITDC attendants and a machine that issues an entry card, and you hand the card back when you leave.
   - q: How long should I spend there?
     a: Most visitors spend 45-60 minutes total — enough for the short climb, taking in the view, and photos, especially if you're also visiting neighboring Tanjung Aan beach.
   - q: What's the best time to visit for photos?
@@ -61,7 +61,7 @@ faq:
     a: Tanjung Aan beach sits right at the base of the hill for swimming and food stalls, and Kuta Lombok's cafés, surf spots, and Gerupuk's surf breaks are all a short drive away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-14'
+updatedDate: '2026-12-28'
 galleryAddedOn: '2026-11-01'
 ---
 
@@ -73,7 +73,7 @@ With a 4.7 rating from nearly 9,000 reviews, it's firmly on the mainstream Lombo
 
 ## Getting there
 
-Bukit Merese sits just off Jl. Kuta Lombok, a few kilometers east of Kuta Lombok's town center and roughly a 10–15 minute drive from the main strip of guesthouses and cafés. There's no train or public bus network serving this stretch of coast, so most visitors arrive by rented scooter, private car, or a driver hired through their accommodation. A common and inexpensive way to get around South Lombok.
+Bukit Merese sits just off Jl. Kuta Lombok, a few kilometers east of Kuta Lombok's town center and roughly a 10–15 minute drive from the main strip of guesthouses and cafés. There's no train or public bus network serving this stretch of coast, so most visitors arrive by rented scooter, private car, or a driver hired through their accommodation. Renting a scooter is a common and inexpensive way to get around South Lombok.
 
 The hill is directly beside Tanjung Aan beach, so many people combine both in one outing, parking at the base and walking up the grassy slope in a few minutes. Lombok International Airport (Zainuddin Abdul Madjid, LOP) is about 35–40 minutes away by car, making Bukit Merese an easy stop for arriving or departing travelers.
 
@@ -91,6 +91,6 @@ Sunset is the classic time here, when the low sun turns the grass gold and light
 
 Because Bukit Merese is genuinely one of the region's most-visited lookout points, treat it as a popular attraction rather than an undiscovered spot, and plan around the crowds rather than expecting to avoid them entirely. Arriving 30–45 minutes before sunset secures a clear photo spot before the peak rush; arriving at sunrise or mid-morning is the more reliable way to get the hill largely to yourself.
 
-Bring small cash (rupiah) for parking, motorbike rides, and snacks from the warungs, since card payment isn't standard at this kind of open-air, informal setup. Wear closed shoes with grip. The grassy slope gets slippery and there's little shade, so a hat and water are worth carrying even for a short visit. If offered a motorbike ride up the ridge, agree on the price before setting off.
+Keep your parking card to hand back when you leave, and bring small cash (rupiah) for motorbike rides and snacks from the warungs, since card payment isn't standard at this kind of open-air, informal setup. Wear closed shoes with grip. The grassy slope gets slippery and there's little shade, so a hat and water are worth carrying even for a short visit. If offered a motorbike ride up the ridge, agree on the price before setting off.
 
 The most common visitor mistake is treating this as a long stop: most people find 45–60 minutes is enough for the walk up, photos, and a slow walk down, after which the better use of time is heading to Tanjung Aan beach itself for swimming or a proper meal, since Merese has minimal facilities and no real shade for lingering.

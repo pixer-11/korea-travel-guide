@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: chivay-parish-of-our-lady-of-the-assumption
-srcHash: 'f42eabaa8657'
+srcHash: 'f0c5ac0dab74'
 title: 'Parroquia de Nuestra Señora de la Asunción: guía de viaje de Chivay'
 description: La Parroquia de Nuestra Señora de la Asunción es la iglesia principal de la Plaza de Armas de Chivay, localidad situada en la cabecera del Cañón del Colca, en la región peruana de Arequipa.
-quickAnswer: La Parroquia de Nuestra Señora de la Asunción es la iglesia principal de la Plaza de Armas de Chivay, localidad situada en la cabecera del Cañón del Colca, en la región peruana de Arequipa. Bastan 20–30 minutos para recorrerla, idealmente antes o después de la excursión al cañón. Como no se publica un horario fijo de visitas, conviene consultar en la puerta los horarios de misa. El momento en que la iglesia cobra mayor protagonismo en la vida del pueblo es a mediados de agosto, en torno a la fiesta de la Asunción del 15 de agosto.
+quickAnswer: La Parroquia de Nuestra Señora de la Asunción es la iglesia principal de la Plaza de Armas de Chivay, localidad situada en la cabecera del Cañón del Colca, en la región peruana de Arequipa. Bastan 20–30 minutos para recorrerla, idealmente antes o después de la excursión al cañón. Como no se publica un horario fijo de visitas, conviene consultar en la puerta los horarios de misa. La fiesta de la Asunción se celebra el 15 de agosto, pero la mayor celebración del pueblo es la de la Inmaculada Concepción, del 7 al 12 de diciembre.
 faq:
   - q: ¿Dónde se encuentra la Parroquia de Nuestra Señora de la Asunción de Chivay?
     a: Se alza en la Plaza de Armas, la plaza principal de Chivay, localidad situada en la cabecera del Cañón del Colca, en la región de Arequipa. Su plus code es 997X+98C, Chivay, y el mercado y la mayoría de los hoteles quedan a pocas cuadras.
@@ -46,7 +46,7 @@ En el interior encontrará una nave única y alargada que conduce al altar, con 
 
 ## La Asunción a mediados de agosto
 
-La iglesia debe su nombre a una festividad que se celebra el 15 de agosto, fecha de la fiesta propia de la parroquia. En todos los Andes, la fiesta patronal es el punto culminante del calendario religioso de cada pueblo. En lugar de un templo silencioso, cabe esperar procesiones, misas y música en torno a la plaza.
+La iglesia debe su nombre a una festividad que se celebra el 15 de agosto, fecha de la fiesta propia de la parroquia. En Chivay, el punto culminante del calendario religioso es la fiesta de la Inmaculada Concepción, que se celebra del 7 al 12 de diciembre. En lugar de un templo silencioso, cabe esperar procesiones, misas y música en torno a la plaza.
 
 Si viaja a mediados de agosto, pregunte en su hotel qué actividades hay previstas en Chivay esa semana. Como los planes cambian de un año a otro y aquí nada es fijo, infórmese en el lugar al llegar.
 
@@ -60,7 +60,7 @@ Los vecinos de Chivay acuden a esta iglesia todas las semanas, por lo que import
 - **Durante el oficio,** quédese al fondo, no recorra los pasillos y deje las fotos para más tarde.
 - **Pida permiso antes de fotografiar a las personas,** sobre todo a las mujeres con vestimenta tradicional. En Chivay, las mujeres collaguas suelen llevar altos sombreros blancos bordados. Muchas se ganan la vida posando para fotos en la plaza, así que preguntar primero es una cortesía elemental.
 - **Vista con recato:** cúbrase los hombros y quítese el sombrero en el interior. A esta altitud, de todos modos, irá abrigado con varias capas.
-- **Deje algo en el cepillo** si desea colaborar con la parroquia. Lleve a mano monedas en soles para ello y para el mercado de al lado.
+- **Deje algo en el cepillo** si desea colaborar con la parroquia. Lleve a mano monedas en soles para ello y para el mercado que está a unas cuadras.
 
 Un saludo en español («buenos días» antes del mediodía, «buenas tardes» después) es muy bien recibido por quien esté a cargo de la iglesia.
 

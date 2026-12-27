@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: genoa-porta-soprana
-srcHash: '319631cb4bf8'
+srcHash: '557b0bec0a6a'
 title: 'Porta Soprana: Guía de Viaje de Génova (4.6★)'
 description: 'Porta Soprana es la puerta medieval de dos torres que se alza en el límite del casco antiguo de Génova, a cinco minutos cuesta arriba desde la Piazza De Ferrari. 4.6★ (1.324 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Porta Soprana es la puerta medieval de dos torres que se alza en el límite del casco antiguo de Génova, a cinco minutos cuesta arriba desde la Piazza De Ferrari. Permanece abierta todo el día y el paso es gratuito, así que cualquier momento es bueno para visitarla, aunque los fines de semana por la tarde-noche, entre las 17:00 y las 23:00, es cuando se concentra más gente. Basta con dedicarle entre 15 y 20 minutos, a los que conviene sumar una vuelta por la cercana Casa di Colombo y el claustro de Sant'Andrea.
 faq:
   - q: ¿Es gratis visitar Porta Soprana?
-    a: Sí. Se trata de un monumento al aire libre situado en una calle pública, sin taquilla ni control de acceso, abierto las 24 horas todos los días.
+    a: Sí. El arco se encuentra en una calle pública, no tiene taquilla y está abierto las 24 horas todos los días. Ambas torres están cerradas por trabajos de mantenimiento estructural y aún no se ha anunciado la fecha de reapertura.
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: Entre 15 y 20 minutos para la puerta en sí; si además se recorren la cercana Casa di Colombo y el claustro de Sant'Andrea, conviene sumar de 20 a 30 minutos más.
   - q: ¿Cuál es el punto de referencia más cercano para orientarse?
@@ -32,11 +32,11 @@ El lugar merece cinco minutos más de atención hacia los lados, no solo hacia a
 - **Claustro de Sant'Andrea**: un tranquilo claustro del siglo XII con columnas pareadas, escondido cuesta abajo.
 - **Piazza Dante**: la plaza moderna que se extiende más abajo, rodeada de edificios de oficinas de los años treinta que hacen que la puerta medieval parezca aún más fuera de lugar en el tiempo.
 
-Ninguno de estos lugares cobra entrada, y los tres están a apenas dos minutos a pie entre sí.
+Los tres lugares están a dos minutos a pie como máximo unos de otros. La Casa di Colombo se puede ver desde fuera, pero normalmente hace falta una entrada para visitar el interior.
 
 ## Cuándo ir
 
-Porta Soprana no tiene horario de apertura porque es un monumento abierto, no uno con entradas: se puede cruzar el arco a las 7 de la mañana o a medianoche y encontrarlo siempre desbloqueado y sin personal. El tramo de mayor afluencia son las tardes-noches de fin de semana, entre las 17:00 y las 23:00, cuando la zona se llena de gente que va camino de los bares cercanos y las escaleras de Sant'Andrea se convierten en un punto de encuentro informal.
+Se puede cruzar el arco a las 7 de la mañana o a medianoche. La puerta no está cerrada con llave y no hay personal. Ambas torres están cerradas por trabajos de mantenimiento estructural y aún no se ha anunciado la fecha de reapertura. El tramo de mayor afluencia son las tardes-noches de fin de semana, entre las 17:00 y las 23:00, cuando la zona se llena de gente que va camino de los bares cercanos y las escaleras de Sant'Andrea se convierten en un punto de encuentro informal.
 
 Para tener las torres para uno solo y hacer fotos, lo mejor es ir un día entre semana por la mañana, antes de que llegue el público del aperitivo.
 

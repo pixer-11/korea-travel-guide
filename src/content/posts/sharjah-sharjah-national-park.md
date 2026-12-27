@@ -69,7 +69,7 @@ faq:
     a: An hour or two is typical for a walk and playground stop; picnicking families often stay much longer, especially in the evening.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-24'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
@@ -100,7 +100,7 @@ Parking is straightforward on-site, with space enough that even weekend crowds r
 
 Between October and April, the outdoor air in Sharjah is genuinely pleasant, and this is when the park earns its reputation. Mornings are quiet and cool, ideal for a walk before the heat builds.
 
-Summer visits (June–September) are still possible thanks to the shaded pavilions and evening hours running to 10pm, but midday heat makes daytime visits uncomfortable. Evenings, once the sun drops, are when the park truly comes alive year-round, families arrive in numbers, the soccer fields fill, and the lawns fill with picnic groups.
+Summer visits (June–September) are still possible thanks to the shaded pavilions and evening hours running to 10pm, but midday heat makes daytime visits uncomfortable. The park truly comes alive year-round once the sun drops. Families arrive in numbers, the soccer fields fill up and picnic groups spread across the lawns.
 
 The park is open every day from 8am to 10pm, so there's no need to work around a weekly closure.
 
@@ -108,12 +108,12 @@ The park is open every day from 8am to 10pm, so there's no need to work around a
 
 Sharjah National Park is genuinely one of the busiest green spaces in the emirate, so timing matters more than almost anything else here.
 
-- Go on a weekday morning if you want the lawns mostly to yourself, weekends and evenings draw big family crowds
-- Avoid Thursday and Friday evenings, the local equivalent of a Friday-Saturday night out, when the park is at its fullest
+- Go on a weekday morning if you want the lawns mostly to yourself, as weekends and evenings draw big family crowds
+- Avoid Friday and Saturday evenings, when the park is at its fullest. Sharjah's weekend runs from Friday to Sunday
 - Bring your own mat, food, and drinks rather than expecting concessions on-site
-- Cash isn't really needed inside the park itself, since there's nothing to buy. It's for people who arrive prepared
+- Entry is free, but bring cash or a card in case you come across a small on-site vendor. It's for people who arrive prepared
 - Modest dress is appreciated, as with any public park in the UAE, even though there's no formal rule enforced
-- The most common visitor mistake is treating it like a theme park and expecting attractions, come instead for the picnic-and-walk experience it's actually built for
+- The most common visitor mistake is treating it like a theme park and expecting attractions. Come instead for a picnic and a walk
 
 Bring a football or a frisbee if you have kids in tow. It's what the fields are for, and nobody will look twice at an impromptu match spilling onto the grass.
 

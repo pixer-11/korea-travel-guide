@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: ajman-souryana-restaurant-and-cafe
-srcHash: '117b80cf0470'
+srcHash: 'e1e8ce6d7d9d'
 title: 'Souryana Restaurant and Cafe: dónde comer en Ajman'
 description: Souryana Restaurant and Cafe, en Al Nakhil 2, Ajman, es una parrilla siria/levantina que ha acumulado una de las cifras de reseñas más altas (casi 8,000, con una calificación de 4.8) de cualquier restaurante del emirato.
 quickAnswer: Souryana Restaurant and Cafe, en Al Nakhil 2, Ajman, es una parrilla siria/levantina que ha acumulado una de las cifras de reseñas más altas (casi 8,000, con una calificación de 4.8) de cualquier restaurante del emirato. Ve por las parrilladas mixtas, el shawarma y los platos de mezze; espera un salón concurrido la mayoría de las noches, y llega temprano o reserva con antelación los fines de semana para evitar la espera.
 faq:
   - q: ¿Necesito reservar en Souryana?
-    a: No siempre es necesario, pero dada la popularidad del restaurante, es buena idea llamar con antelación o reservar para las cenas de fin de semana (jueves y viernes por la noche), especialmente para grupos grandes.
+    a: No siempre es necesario, pero dada la popularidad del restaurante, es buena idea llamar con antelación o reservar para las cenas de fin de semana (viernes y sábado por la noche), especialmente para grupos grandes.
   - q: ¿Cómo llego a Souryana sin auto?
     a: Ajman no tiene sistema de metro, así que un taxi o una app de transporte como Careem o Uber es la forma más práctica de llegar a Al Nakhil 2 desde cualquier punto del emirato o desde Dubái/Sharjah.
   - q: ¿Cuál es el mejor plato para pedir?

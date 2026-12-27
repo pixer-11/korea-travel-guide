@@ -38,49 +38,27 @@ place:
 tags:
   - cotai
   - hidden gem
-quickAnswer: >-
-  GALAXY MACAU is a large integrated resort in Cotai, Macau, with several hotel
-  brands, a casino, shopping promenades, a spa and the Grand Resort Deck water
-  park under one gold-domed roofline. Give the public areas half a day and catch
-  the Fortune Diamond show in the main lobby. Book a room if you want the wave
-  pool, because the deck is generally reserved for hotel guests.
+quickAnswer: GALAXY MACAU is a large integrated resort in Cotai, Macau, with several hotel brands, a casino, shopping promenades, a spa and the Grand Resort Deck water park under one gold-domed roofline. Give the public areas half a day and catch the Fortune Diamond show in the main lobby. Book a room if you want the wave pool, because the deck is generally reserved for hotel guests. It's closed for yearly maintenance and reopens on 26 March 2027.
 faq:
   - q: Can I use the Galaxy Macau wave pool without staying at the hotel?
-    a: >-
-      Access to the Grand Resort Deck, including the Skytop Wave Pool and lazy
-      river, is generally limited to guests of the resort's hotels. Check your
-      room booking's inclusions or ask the hotel directly before you plan around
-      it.
+    a: The Grand Resort Deck, including the Skytop Wave Pool and lazy river, is closed for maintenance until it reopens on 26 March 2027. Access is generally limited to guests of the resort's hotels. Check your room booking's inclusions or ask the hotel directly before you plan around it.
   - q: How do I get to Galaxy Macau?
-    a: >-
-      The resort runs complimentary shuttle buses from Macau's main entry
-      points, but routes have changed in recent years, so confirm them on
-      Galaxy's official website first. The Taipa line of the Light Rapid Transit
-      also serves Cotai, and taxis queue at the hotel driveways.
+    a: The resort runs complimentary shuttle buses from Macau's main entry points, but routes have changed in recent years, so confirm them on Galaxy's official website first. The Taipa line of the Light Rapid Transit also serves Cotai, and taxis queue at the hotel driveways.
   - q: When is the Fortune Diamond show?
-    a: >-
-      It runs on a set schedule in the Diamond Lobby of Galaxy Hotel and lasts a
-      few minutes. Ask at the concierge or a guest services desk for the current
-      showtimes when you arrive.
+    a: It runs on a set schedule in the Diamond Lobby of Galaxy Hotel and lasts a few minutes. Ask at the concierge or a guest services desk for the current showtimes when you arrive.
   - q: How long should I spend at Galaxy Macau?
-    a: >-
-      Half a day covers the lobbies, the Fortune Diamond show and a snack crawl
-      along Broadway Macau's food street. Hotel guests using the Grand Resort
-      Deck can easily fill one or two full days.
+    a: Half a day covers the lobbies, the Fortune Diamond show and a snack crawl along Broadway Macau's food street. When the Grand Resort Deck is open, hotel guests using it can easily fill one or two full days.
   - q: What else is near Galaxy Macau?
-    a: >-
-      The Venetian Macao, The Parisian and The Londoner are across Estrada do
-      Istmo, and City of Dreams is nearby. Taipa Village, with Rua do Cunha and
-      the Taipa Houses-Museum, is a short taxi ride north.
+    a: The Venetian Macao, The Parisian and The Londoner are across Estrada do Istmo, and City of Dreams is nearby. Taipa Village, with Rua do Cunha and the Taipa Houses-Museum, is a short taxi ride north.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-08'
+updatedDate: '2026-12-28'
 ---
 ## Gold domes on the Cotai strip
 
 Look for the gold domes. Galaxy Macau's towers sit on the western side of the Cotai strip, on reclaimed land between Taipa and Coloane. Their glass is tinted gold and each tower is topped with a crown-like dome, so the complex is easy to pick out from the Venetian's campanile across the road.
 
-The resort opened in 2011 and has kept growing in phases. It is less a single hotel than a cluster of them, linked by indoor promenades and lobbies. Under one roof you'll find Galaxy Hotel, Banyan Tree Macau, Hotel Okura Macau, JW Marriott, The Ritz-Carlton, Raffles at Galaxy Macau, Andaz Macau and Broadway Macau.
+The resort opened in 2011 and has kept growing in phases. It is less a single hotel than a cluster of them, linked by indoor promenades and lobbies. Under one roof you'll find Galaxy Hotel, Banyan Tree Macau, Hotel Okura Macau, JW Marriott, The Ritz-Carlton, Raffles at Galaxy Macau and Andaz Macau. Broadway Macau is across an air-conditioned pedestrian bridge.
 
 It is one of the most-reviewed resorts in Macau and consistently well rated. Nobody would call it a secret. Expect tour groups, families with pool bags, conference crowds and serious gamblers, all sharing the same air-conditioned corridors.
 
@@ -94,7 +72,7 @@ A tip on position: the rails right at the water fill first. Standing a few steps
 
 ## Up on the Grand Resort Deck
 
-The deck is the reason families book here. The Grand Resort Deck is a rooftop-level garden and water park. The Skytop Wave Pool sits beside a stretch of white sand piled on top of the building. Around it you'll find:
+The deck is the reason families book here. The Grand Resort Deck is a rooftop-level garden and water park. It's closed for yearly maintenance from 16 November 2026 to 25 March 2027, but the heated outdoor pool and Jacuzzi stay open. The Skytop Wave Pool sits beside a stretch of white sand piled on top of the building. On the deck you'll find:
 
 - **The Skytop Wave Pool**, with machine-made waves rolling in toward the sand
 - **The Skytop Adventure Rapids**, a long lazy river you float around on a tube
@@ -124,7 +102,7 @@ The Taipa line of the Macau Light Rapid Transit runs through Cotai. Its stops on
 
 Walking along Cotai's roads looks short on a map but feels long in summer heat. Use the indoor links and footbridges where you can.
 
-## Casino floors, shuttles and patacas: how the place works
+## Casino floors, dress and patacas: how the place works
 
 A few rules here are firm.
 
@@ -142,4 +120,4 @@ The rest of Cotai is close by. The Venetian Macao, The Parisian with its half-sc
 
 For contrast, head north to Taipa Village. Its narrow lanes, Rua do Cunha snack shops and pastel Taipa Houses-Museum are a quick taxi ride away. Together they make a good counterweight to an afternoon under the gold domes.
 
-Half a day covers the lobbies, the Diamond show and a Broadway snack crawl. Staying guests with deck access can easily fill two days.
+Half a day covers the lobbies, the Diamond show and a Broadway snack crawl. When the deck is open, staying guests with access can easily fill two days.

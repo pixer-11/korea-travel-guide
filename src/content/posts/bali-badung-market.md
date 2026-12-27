@@ -1,6 +1,6 @@
 ---
 title: 'Badung Market: Bali Travel Guide (4.5★)'
-description: Badung Market (Pasar Badung) in Denpasar is Bali's largest traditional market, open 24 hours every day, spread over several floors along the Badung River in Dauh Puri Kangin. 4.5★ (18,581 reviews). What visitors say, hours, and tips.
+description: Badung Market (Pasar Badung) in Denpasar is Bali's largest traditional market, open 24 hours a day except on Nyepi, spread over several floors along the Badung River in Dauh Puri Kangin. 4.5★ (18,581 reviews). What visitors say, hours, and tips.
 country: Indonesia
 region: Bali
 category: hidden-gem
@@ -65,38 +65,21 @@ place:
 tags:
   - bali
   - local market
-quickAnswer: >-
-  Badung Market (Pasar Badung) in Denpasar is Bali's largest traditional market,
-  open 24 hours every day, spread over several floors along the Badung River in
-  Dauh Puri Kangin. Weekends are quietest between 12pm and 2pm; avoid 4pm to
-  11pm when the evening crowds pack the aisles. Give it 45 minutes to an hour,
-  and combine it with the Kumbasari market and Satria bird market across the
-  river.
+quickAnswer: Badung Market (Pasar Badung) in Denpasar is Bali's largest traditional market, open 24 hours a day except on Nyepi, spread over several floors along the Badung River in Dauh Puri Kangin. Weekends are quietest between 12pm and 2pm; avoid 4pm to 11pm when the evening crowds pack the aisles. Give it 45 minutes to an hour, and combine it with the Kumbasari market and Satria bird market across the river.
 faq:
   - q: What are Badung Market's opening hours?
-    a: >-
-      It runs 24 hours a day, every day of the week, though the produce and
-      dry-goods stalls are most active from early morning through early evening.
+    a: It runs 24 hours a day except on Nyepi, though the produce and dry-goods stalls are most active from early morning through early evening. During Nyepi, visitors must stay inside their accommodation for 24 hours.
   - q: When is Badung Market least crowded?
-    a: >-
-      On weekends, the quiet window is 12pm to 2pm. Avoid weekend afternoons and
-      evenings from 4pm to 11pm, when it's busiest.
+    a: On weekends, the quiet window is 12pm to 2pm. Avoid weekend afternoons and evenings from 4pm to 11pm, when it's busiest.
   - q: How long should I plan to spend there?
-    a: >-
-      Most visitors need 45 minutes to an hour to cover the main floors; longer
-      if you plan to bargain for souvenirs or textiles.
+    a: Most visitors need 45 minutes to an hour to cover the main floors; longer if you plan to bargain for souvenirs or textiles.
   - q: Is bargaining expected at Badung Market?
-    a: >-
-      Yes, prices aren't fixed outside packaged goods. Politely counter-offering
-      is normal, and cash is the only payment method most vendors accept.
+    a: Yes, prices aren't fixed outside packaged goods. Politely counter-offering is normal, and cash is useful, though some traders accept electronic payments through QRIS.
   - q: What else is nearby?
-    a: >-
-      Pasar Kumbasari (textiles and crafts) sits just across the Badung River,
-      and the Satria bird market and Denpasar's old town are within walking
-      distance.
+    a: Pasar Kumbasari (textiles and crafts) sits just across the Badung River, and the Satria bird market and Denpasar's old town are within walking distance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-23'
+updatedDate: '2026-12-28'
 ---
 
 Three or four floors of concrete stalls, fluorescent light, and stacked produce crates: this is Denpasar's main supply market, not a tourist stage set. Traders here sell to other Balinese, which shapes everything from the piled offering baskets to the sacks of rice and dried chilies.
@@ -107,7 +90,7 @@ The ground floor runs to fresh produce: tropical fruit, vegetables, fish, and me
 
 ## When to go
 
-Badung Market is open 24 hours, every day of the week, which is unusual even by Bali market standards. Weekend afternoons between 4pm and 11pm draw the heaviest crowds; skip that window if you dislike shoulder-to-shoulder aisles. Weekend midday, 12pm to 2pm, is the quiet stretch. Early morning (before 7am) is when the freshest produce arrives and vendors are least occupied with weekend shoppers.
+Badung Market is open 24 hours a day except on Nyepi, which is unusual even by Bali market standards. Weekend afternoons and evenings from 4pm to 11pm draw the heaviest crowds, so skip that window if you dislike shoulder-to-shoulder aisles. Weekend midday, 12pm to 2pm, is the quiet stretch. Early morning (before 7am) is when the freshest produce arrives and vendors are least occupied with weekend shoppers.
 
 ## Bargaining and the counter routine
 
@@ -115,7 +98,7 @@ Nothing here has a fixed sticker price outside a few packaged goods, so bargaini
 
 - Ask "berapa?" (how much?) rather than pointing and paying the first number given
 - Expect tourist-facing stalls to quote higher; a polite counter-offer at roughly half is standard opening ground
-- Cash only, small denominations; nobody here runs a card machine
+- Bring cash in small denominations, though some traders also accept QRIS payments
 - Vendors selling fruit and snacks by weight will bag and weigh in front of you, so watch the scale
 - If you're not buying, a smile and "tidak, terima kasih" (no thanks) closes the conversation faster than lingering
 

@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: hong-kong-hong-kong-park
-srcHash: 'e9d1a5e36034'
+srcHash: '50f46d324459'
 title: 'Hong Kong Park: Guía de viaje (4.5★)'
-description: Hong Kong Park es un rincón verde gratuito y siempre abierto en Central, conocido sobre todo por su pajarera, el paseo de la cascada y el invernadero Edward Youde. 4.5★ (2,408 reseñas). Qué dicen los visitantes, horarios y consejos.
-quickAnswer: 'Hong Kong Park es un rincón verde gratuito y siempre abierto en Central, conocido sobre todo por su pajarera, el paseo de la cascada y el invernadero Edward Youde. Si puedes, ve un día entre semana por la mañana: el parque abre de 6am a 11pm todos los días y es más tranquilo por la mañana y por la tarde-noche, mientras que los fines de semana se llena rápido entre las 10am y las 5pm.'
+description: Hong Kong Park es un rincón verde de acceso gratuito en Central, conocido sobre todo por su pajarera, el paseo de la cascada y el invernadero Forsgate. 4.5★ (2,408 reseñas). Qué dicen los visitantes, horarios y consejos.
+quickAnswer: 'Hong Kong Park es un rincón verde de acceso gratuito en Central, conocido sobre todo por su pajarera, el paseo de la cascada y el invernadero Forsgate. Si puedes, ve un día entre semana por la mañana: el parque abre de 6am a 11pm todos los días y es más tranquilo por la mañana y por la tarde-noche, mientras que los fines de semana se llena rápido entre las 10am y las 5pm.'
 faq:
   - q: ¿Cómo llego a Hong Kong Park en MTR?
     a: Toma el MTR hasta la estación de Admiralty (Admiralty Station) y usa la Salida C1, siguiendo las señales a través del centro comercial Pacific Place, o accede directamente desde Cotton Tree Drive.
   - q: ¿Hay que pagar entrada?
     a: No, la entrada a Hong Kong Park es gratuita. Solo algunas instalaciones dentro del parque, como las pistas de squash, pueden tener un costo aparte. Consulta los detalles actuales antes de visitar.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
-    a: Las mañanas y tardes-noche entre semana son las más tranquilas, y aun los fines de semana el parque se mantiene manejable fuera del tramo de 10am a 5pm, que es el más concurrido.
+    a: Las mañanas y tardes-noche entre semana son las más tranquilas, e incluso los fines de semana se puede recorrer el parque con relativa tranquilidad fuera del tramo de 10am a 5pm, que es el más concurrido. La pajarera y el invernadero abren todos los días de 9am a 5pm.
   - q: ¿Cuánto tiempo debo planear para la visita?
-    a: Unas dos horas bastan para recorrer con calma el invernadero, la pajarera y el paseo de la cascada; añade una hora más si quieres explorar el Museo de Utensilios de Té (Museum of Tea Ware).
+    a: Unas dos horas bastan para recorrer con calma el invernadero, la pajarera y el paseo de la cascada. Añade una hora más si quieres explorar el Museo de Utensilios de Té (Museum of Tea Ware). El museo abre de 10am a 6pm y cierra los martes, salvo que sean festivos.
   - q: ¿Qué hay cerca si quiero seguir explorando?
     a: El centro comercial Pacific Place está justo al borde del parque, y hay unos 15 minutos a pie hasta la estación baja del Peak Tram para quienes suben al Victoria Peak.
 ---
@@ -44,7 +44,7 @@ No te pierdas la **Pajarera Edward Youde (Edward Youde Aviary)**, un pasillo cub
 
 Otros rincones que vale la pena buscar:
 
-- El **Museo de Utensilios de Té (Museum of Tea Ware)**, ubicado en la antigua Flagstaff House, un edificio de la época colonial situado dentro del parque
+- El **Museo de Utensilios de Té (Museum of Tea Ware)**, ubicado en la antigua Flagstaff House, un edificio de la época colonial situado dentro del parque, y cerrado la mayoría de los martes
 - Un **parque infantil** y unas **instalaciones de squash y tenis** escondidas en la sección baja
 - El **Vantage Point**, una torre mirador con vista panorámica sobre el dosel arbóreo del parque y el perfil del puerto al fondo
 
@@ -54,7 +54,7 @@ El parque está abierto todos los días, de 6am a 11pm, así que no hay realment
 
 Los patrones de afluencia aquí son constantes más que con picos bruscos. Las mañanas y tardes-noche entre semana se mantienen tranquilas, e incluso los fines de semana el parque sigue siendo manejable fuera del tramo de 10am a 5pm, que es cuando familias, fotógrafos y grupos turísticos convergen todos a la vez en la pajarera y la cascada.
 
-Si quieres tener el invernadero y la pajarera casi para ti solo, procura ir justo después de la apertura o después de las 5pm, cuando la luz que atraviesa el techo del invernadero se vuelve dorada.
+Si quieres tener el invernadero y la pajarera casi para ti solo, procura ir justo después de que abran a las 9am. Ambos cierran todos los días a las 5pm.
 
 ## Cómo visitarlo como un local
 

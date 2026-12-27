@@ -40,7 +40,7 @@ faq:
     a: Yes, Wangsan Beach is just south along a coastal path, making an easy add-on for a half-day trip, especially if you're near the airport anyway.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-07'
+updatedDate: '2026-12-28'
 heroImage:
   url: >-
     https://fastly.4sqi.net/img/general/original/126849511_fblqr63PDJ7rHGrIZnkvUPiRPt4_xvYVIymt7YxaXME.jpg
@@ -60,7 +60,7 @@ The sand here is pale and fine, the shoreline shallow and gently sloping, so the
 
 ## Getting there
 
-Eurwangni sits on Yongyu-dong, on the same island as Incheon International Airport, in Jung-gu district. If you're flying in or out, that's the easiest reference point.
+Eurwangni sits on Yongyu-dong, on the same island as Incheon International Airport, in Yeongjong-gu district (part of Jung-gu until July 2026). If you're flying in or out, that's the easiest reference point.
 
 - From the airport: a taxi takes roughly 20–30 minutes and is the simplest option with luggage.
 - By bus: local buses run from the airport and nearby Yongyu-dong toward the beach; ask at the airport tourist information desk for the current route number.
@@ -74,13 +74,13 @@ The beach itself is the draw, wide enough that even on a busy day you can find o
 
 Pine trees back much of the shore, giving shade for a mat and a cooler if you're picnicking. In warmer months, jet ski and banana boat rentals set up along the water, and simple seafood tents sell grilled shellfish, dried squid, and cold beer right at the sand's edge.
 
-Sunset here is the real reason people linger, the sky over the water turns deep orange as planes silhouette against it, a strange, oddly cinematic view found in few other places.
+Sunset here is the real reason people linger. The sky over the water turns deep orange as planes silhouette against it, a strange, oddly cinematic view found in few other places.
 
 ## When to go
 
 Summer (July–August) is peak season, when the seafood tents are all open and the water is warmest, but also when crowds are heaviest. Spring and early autumn bring milder weather and far more breathing room on the sand.
 
-Weekday mornings are consistently the calmest time to visit, before day-trippers arrive from Seoul and Incheon. Weekend afternoons, especially in summer, draw the biggest crowds, if you want space to actually spread out a towel, avoid that window.
+Weekday mornings are consistently the calmest time to visit, before day-trippers arrive from Seoul and Incheon. Weekend afternoons, especially in summer, draw the biggest crowds. If you want space to spread out a towel, avoid that window.
 
 Winter is quiet and cold, better suited to a brisk walk than a swim, but the plane-watching and sunset views hold up year-round.
 
@@ -95,4 +95,4 @@ Eurwangni still feels under-the-radar next to Korea's headline beaches, and that
 - **The mistake visitors make:** treating it as a quick photo stop. Give it at least an hour or two to actually enjoy the sand, the seafood, and the sunset.
 - **Combine it:** pair with nearby Wangsan Beach or a walk along the coastal path for a fuller half-day out.
 
-There's no formal ticket or booking system, you simply walk onto the sand. That openness, paired with the runway views, is what makes Eurwangni worth the detour before a flight rather than just a beach to tick off.
+There's no formal ticket or booking system. You simply walk onto the sand. That openness, paired with the runway views, is what makes Eurwangni worth the detour before a flight rather than just a beach to tick off.

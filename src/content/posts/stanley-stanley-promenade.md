@@ -86,7 +86,7 @@ faq:
       from Central or Causeway Bay.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-22'
+updatedDate: '2026-12-28'
 ---
 ## Why go
 
@@ -98,7 +98,7 @@ You come here not for a single big sight but for the whole scene: fishing boats 
 
 Stanley sits on the southern side of Hong Kong Island, away from the MTR network, so buses are the way in. From Central, bus 6, 6X, or 260 gets you there in 30–40 minutes depending on traffic.
 
-From Causeway Bay, bus 73 or a green minibus works well. Get off at the Stanley terminus and walk downhill toward the waterfront. You'll see the promenade within five minutes, past the market's narrow lanes.
+From Causeway Bay, a green minibus works well. Bus 73 runs from Cyberport to Stanley Village. Get off at the Stanley terminus and walk downhill toward the waterfront. You'll see the promenade within five minutes, past the market's narrow lanes.
 
 Taxis from Central take about 25 minutes without traffic, longer on weekends.
 
@@ -121,7 +121,7 @@ Because it's open 24 hours, timing is flexible, but the light and crowd levels s
 
 After that, especially into the evening, the promenade fills up fast; expect busier crowds as day-trippers and dinner crowds arrive. If you want photos without people in every frame, aim for 7am to 8am on a weekend.
 
-Sunset is worth planning around too, the bay faces west-southwest, and the light over the water in late afternoon is a different, warmer mood than the flat brightness of midday.
+Sunset is worth planning around too. The bay faces west-southwest, and the late-afternoon light over the water is warmer than the flat brightness of midday.
 
 ## How to visit like a local
 
@@ -133,4 +133,4 @@ There's no ticketing, booking, or queue here. It's a public waterfront, free and
 
 If you want the quiet version of Stanley, come between 7am and 8am on a weekend, get a coffee, and sit facing the water before the day-trip buses unload. Bring your own reusable bottle. There are cafés along the way, but it's a long, warm walk in summer without one.
 
-Pair the visit with Murray House and the market, but budget your time so the promenade isn't just a five-minute pass-through, an hour lets the place breathe.
+Pair the visit with Murray House and the market, but allow an hour for the promenade so it isn't just a five-minute pass-through.

@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: fukuoka-gyukatsu-motomura-fukuoka-parco-branch
-srcHash: 'c3e5cd99411e'
+srcHash: '168774c5c0ff'
 title: 'Gyukatsu Motomura, sucursal Fukuoka Parco: dónde comer'
 description: 'Gyukatsu Motomura es un especialista en chuletas de ternera empanadas y selladas, ubicado en el sótano (B2F) del nuevo edificio de Fukuoka Parco en Tenjin: una comida sentada, rápida y asequible (nivel de precio ¥¥, similar al presupuesto de un almuerzo tipo set) que mantiene calificaciones casi perfectas entre cerca de 15,000 reseñas.'
 quickAnswer: 'Gyukatsu Motomura es un especialista en chuletas de ternera empanadas y selladas, ubicado en el sótano (B2F) del nuevo edificio de Fukuoka Parco en Tenjin: una comida sentada, rápida y asequible (nivel de precio ¥¥, similar al presupuesto de un almuerzo tipo set) que mantiene calificaciones casi perfectas entre cerca de 15,000 reseñas. Pide el set de gyukatsu emblemático con tu propia mini plancha de piedra caliente, cocínalo entre poco hecho y medio, y ten en cuenta que suele haber una breve espera durante las horas pico de almuerzo y cena, ya que el restaurante está dentro de un centro comercial muy concurrido.'
 faq:
   - q: ¿Cómo se llega a Gyukatsu Motomura, sucursal Fukuoka Parco?
-    a: Está en el B2F del nuevo edificio de Fukuoka Parco (Shinkan), en Tenjin, distrito de Chuo. La estación más cercana es Tenjin, en la línea Kūkō del metro de Fukuoka o en la línea Nishitetsu Tenjin Ōmuta, a pocos minutos a pie, en su mayoría a través de pasillos subterráneos; la estación Tenjin Minami (línea Nanakuma) también sirve como alternativa.
+    a: Está en el B2F del nuevo edificio de Fukuoka Parco (Shinkan), en Tenjin, distrito de Chuo. Se puede llegar desde la estación Tenjin de la línea Kūkō del metro de Fukuoka o desde la estación Nishitetsu Fukuoka (Tenjin) de la línea Nishitetsu Tenjin Ōmuta. Son pocos minutos a pie, casi todo el trayecto por pasillos subterráneos. La estación Tenjin Minami de la línea Nanakuma también sirve como alternativa.
   - q: ¿Cuánto cuesta comer aquí?
     a: 'El precio se ubica en un rango moderado (nivel ¥¥): más caro que un puesto de fideos rápido, pero muy por debajo de una cena de lujo, aproximadamente comparable al precio de un set de almuerzo teishoku estándar en el centro de Fukuoka.'
   - q: ¿Qué conviene pedir?
@@ -26,7 +26,7 @@ El atractivo está tanto en el formato como en el sabor. Se recibe una chuleta d
 
 ## Cómo llegar
 
-El restaurante se encuentra en el nivel de sótano (B2F, unidad B202) del nuevo edificio de Fukuoka Parco (Shinkan), en Tenjin, 2-chōme, distrito de Chuo, justo en el corazón del principal distrito comercial de Fukuoka. La estación más cercana es Tenjin, servida tanto por la línea Kūkō (Aeropuerto) del metro de Fukuoka como por la línea Nishitetsu Tenjin Ōmuta, a pocos minutos a pie a través de las galerías comerciales subterráneas y de superficie de Tenjin.
+El restaurante se encuentra en el nivel de sótano (B2F, unidad B202) del nuevo edificio de Fukuoka Parco (Shinkan), en Tenjin, 2-chōme, distrito de Chuo, justo en el corazón del principal distrito comercial de Fukuoka. La estación más cercana es Tenjin, en la línea Kūkō del metro de Fukuoka, a pocos minutos a pie por las galerías comerciales subterráneas y de superficie de Tenjin. Si se viaja en la línea Nishitetsu Tenjin Ōmuta, hay que bajar en la estación Nishitetsu Fukuoka (Tenjin).
 
 La estación Tenjin Minami, en la línea Nanakuma del metro, también queda a una distancia cómoda a pie. Como el nivel de sótano de Parco se conecta con la extensa red de pasillos subterráneos de Tenjin, es posible caminar desde la estación hasta el restaurante casi todo el trayecto bajo techo, algo especialmente útil durante los días calurosos y húmedos del verano en Fukuoka o cuando llueve.
 
@@ -40,7 +40,7 @@ Dado que la chuleta se sirve poco hecha por defecto, conviene resistir la tentac
 
 Se trata de un piso de restaurantes dentro de una tienda departamental, por lo que su ocupación sigue el ritmo del edificio: la hora del almuerzo y la del after-work en la cena. Con un volumen de reseñas tan alto, es habitual que se forme fila en esos momentos, sobre todo los fines de semana. Ir a almorzar temprano justo al abrir, o cenar más tarde, hacia las 5 de la tarde o después de las 8:30 pm, suele acortar la espera.
 
-Como está dentro del piso de restaurantes de una tienda departamental, el horario generalmente sigue el del propio Parco y no el de un restaurante independiente, así que conviene confirmar los horarios vigentes antes de ir, especialmente cerca de los días festivos, cuando el horario del centro comercial puede variar.
+Como está dentro del piso de restaurantes de una tienda departamental, el horario generalmente sigue el del propio Parco y no el de un restaurante independiente, así que conviene confirmar los horarios antes de ir, especialmente cerca de los días festivos, cuando el horario del centro comercial puede variar. Fukuoka Parco cerrará definitivamente el 28 de febrero de 2027 y aún no se ha anunciado una nueva ubicación para el restaurante.
 
 ## Alrededores y consejos
 

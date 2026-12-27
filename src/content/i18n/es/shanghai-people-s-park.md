@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: shanghai-people-s-park
-srcHash: '392c88bc3a35'
+srcHash: '8ac780f7e9fb'
 title: 'People''s Park: guía de viaje de Shanghái (4,4★)'
 description: 'People''s Park es un auténtico remanso verde en pleno centro de People''s Square, encajado entre el Museo de Shanghái, el Centro de Exposiciones de Planificación Urbana de Shanghái y una hilera de rascacielos sobre Nanjing Xi Lu. 4,4★ (938 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: People's Park es un auténtico remanso verde en pleno centro de People's Square, encajado entre el Museo de Shanghái, el Centro de Exposiciones de Planificación Urbana de Shanghái y una hilera de rascacielos sobre Nanjing Xi Lu. Conviene ir a pie desde la estación de People's Square (líneas 1, 2 y 8) y procurar llegar entre las 7:00 y las 9:00, cuando los datos de afluencia muestran el menor tránsito y el parque todavía pertenece al grupo de tai chi y a los paseadores de perros. Calcule entre 45 minutos y una hora para dar una vuelta al estanque, recorrer los senderos arbolados y tomar un café en el café junto al lago Barbarossa.
+quickAnswer: People's Park es un auténtico remanso verde en pleno centro de People's Square, encajado entre el Museo de Shanghái, el Centro de Exposiciones de Planificación Urbana de Shanghái y una hilera de rascacielos sobre Nanjing Xi Lu. Conviene ir a pie desde la estación de People's Square (líneas 1, 2 y 8) y procurar llegar entre las 7:00 y las 9:00, cuando los datos de afluencia muestran el menor tránsito y el parque todavía pertenece al grupo de tai chi y a los paseadores de perros. Calcule entre 45 minutos y una hora para dar una vuelta al estanque y recorrer los senderos arbolados, y otros 30–45 minutos para tomar un café en Barbarossa, la cafetería junto al lago.
 faq:
   - q: ¿Cómo se llega a People's Park?
     a: 'Tome las líneas 1, 2 u 8 del metro hasta la estación de People''s Square: varias salidas dan directamente al parque. También se puede llegar caminando desde el Bund en 15–20 minutos hacia el oeste por Nanjing Road.'
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
-    a: Entre semana, de 7:00 a 8:00, o los fines de semana, de 7:00 a 9:00, según los datos habituales de afluencia. Los fines de semana la afluencia aumenta de forma constante y se mantiene alta desde aproximadamente las 10:00 hasta las 23:00.
+    a: Entre semana, de 7:00 a 8:00, o los fines de semana, de 7:00 a 9:00, según los datos habituales de afluencia. Los fines de semana la afluencia aumenta de forma constante y el parque se mantiene concurrido desde aproximadamente las 10:00 hasta el cierre, a las 22:00.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
     a: Entre 45 minutos y una hora para completar una vuelta al estanque y los senderos arbolados; sume otros 30–45 minutos si se detiene en el café junto al lago Barbarossa.
   - q: ¿Hay tarifa de entrada?
@@ -38,11 +38,11 @@ People's Park se encuentra justo sobre People's Square, y la estación de People
 
 ## Cuándo ir
 
-Los datos de afluencia son reveladores: el parque está más tranquilo entre semana de 7:00 a 8:00, y los fines de semana de 7:00 a 9:00; en esas franjas tempranas los senderos y el estanque quedan prácticamente para uno solo, salvo por los grupos habituales de tai chi. Los fines de semana, la afluencia aumenta de forma constante y se mantiene alta desde aproximadamente las 10:00 hasta las 23:00, así que quien busque la versión tranquila del parque, y no la concurrida, debería llegar antes de que arranque el día. Una hora basta para verlo todo; dos, si se prolonga la parada con un café en Barbarossa.
+Los datos de afluencia son reveladores: el parque está más tranquilo entre semana de 7:00 a 8:00, y los fines de semana de 7:00 a 9:00; en esas franjas tempranas los senderos y el estanque quedan prácticamente para uno solo, salvo por los grupos habituales de tai chi. Los fines de semana, la afluencia aumenta de forma constante y se mantiene alta desde aproximadamente las 10:00 hasta que el parque cierra a las 22:00, así que quien busque la versión tranquila del parque, y no la concurrida, debería llegar antes de que arranque el día. Una hora basta para verlo todo; dos, si se prolonga la parada con un café en Barbarossa.
 
 ## Cómo visitarlo como un local
 
-Evite la avalancha de media mañana y venga mejor a la hora de apertura: quienes usan este parque a diario —los practicantes de tai chi y los paseadores de perros— ya están allí a las 7:00, mucho antes que los grupos turísticos que llegan más tarde. No hay entrada que pagar ni cola de tickets que planificar, así que no hace falta reservar nada: basta con entrar por cualquiera de las puertas que rodean People's Square.
+El parque abre a las 5:00 todo el año, así que evite la avalancha de media mañana y venga a las 7:00, cuando los vecinos que practican tai chi o pasean a sus perros ya están allí y los grupos turísticos aún no han llegado. No hay entrada que pagar ni cola de tickets que planificar, así que no hace falta reservar nada: basta con entrar por cualquiera de las puertas que rodean People's Square.
 
 Tanto el efectivo como el pago móvil (WeChat Pay/Alipay) funcionan sin problema en el café si se para a tomar algo, aunque la tarjeta es menos fiable. Si se pasa por el mercado matrimonial en fin de semana, lo mejor es observar con respeto en lugar de fotografiar de cerca los carteles escritos a mano de desconocidos: es un ritual social real y vigente, no un espectáculo para turistas.
 

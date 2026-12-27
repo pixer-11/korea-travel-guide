@@ -44,13 +44,7 @@ place:
 tags:
   - incheon
   - Chinatown
-quickAnswer: >-
-  Incheon's Chinatown sits right outside Incheon Station (Line 1, Exit 1) and is
-  best treated as a half-day trip: wander the red-lantern-lined slope of
-  Chinatown-ro, eat jajangmyeon (black bean noodles) at one of the old-school
-  Chinese restaurants, then walk up to Jayu (Freedom) Park and down to the Open
-  Port modern history streets and Wangbimarosugil mural alley. Go on a weekday
-  afternoon to avoid tour-group crowds, and budget 3-4 hours including a meal.
+quickAnswer: 'Incheon''s Chinatown sits right outside Incheon Station (Line 1, Exit 1) and is best treated as a half-day trip: wander the red-lantern-lined slope of Chinatown-ro, eat jajangmyeon (black bean noodles) at one of the old-school Chinese restaurants, then walk up to Jayu (Freedom) Park and down to the Open Port modern history streets and Wangbimarosugil mural alley. Go on a weekday afternoon to avoid tour-group crowds, and budget 3-4 hours including a meal, plus extra time for the Open Port history district.'
 faq:
   - q: How do I get to Incheon Chinatown from Seoul?
     a: Take Subway Line 1 to Incheon Station (the last stop) and exit through Exit 1, which leads directly to the Chinatown gate. From central Seoul it takes about 60-75 minutes.
@@ -64,11 +58,11 @@ faq:
     a: Weekday afternoons are quieter than weekends, and spring or autumn make the uphill walk to Jayu Park more comfortable than summer's heat.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-07'
+updatedDate: '2026-12-28'
 ---
 ## Why go
 
-Incheon's Chinatown is the oldest and largest Chinese enclave in Korea, established in the 1880s after the port opened to foreign trade and Qing-dynasty merchants settled here. It's also widely credited as the birthplace of jajangmyeon, the sweet-savory black bean noodle dish now considered Korean comfort food rather than Chinese import. Unlike the polished Chinatowns of other world cities, Incheon's version is small, slightly worn, and genuinely historic rather than built purely for tourists, the streets still follow the original 19th-century foreign concession layout, with Qing, Japanese, and Western-style buildings sitting within a few blocks of each other.
+Incheon's Chinatown is the oldest and largest Chinese enclave in Korea, established in the 1880s after the port opened to foreign trade and Qing-dynasty merchants settled here. It's also widely credited as the birthplace of jajangmyeon, the sweet-savoury black bean noodle dish now considered Korean comfort food rather than a Chinese import. Unlike the polished Chinatowns of other world cities, Incheon's version is small, slightly worn and genuinely historic rather than built purely for tourists. The streets still follow the original 19th-century foreign concession layout, with Qing, Japanese and Western-style buildings sitting within a few blocks of each other.
 
 ## Getting there
 
@@ -78,13 +72,13 @@ There's no need for a taxi once you arrive. The whole district is walkable, thou
 
 ## What to see and eat
 
-Just inside the gate, Chinatown-ro is lined with red lanterns, souvenir shops selling Chinese pastries and sesame candy, and dozens of Chinese restaurants with painted facades. This is the place to eat jajangmyeon, many restaurants here claim decades-old recipes, and it's worth comparing it to the tangsuyuk (sweet and sour pork) served alongside. The Jajangmyeon Museum, housed in a former Chinese restaurant building, traces the dish's history from Chinese laborers' food to a national obsession; it's a small museum that doesn't take long to see.
+Just inside the gate, Chinatown-ro is lined with red lanterns, souvenir shops selling Chinese pastries and sesame candy, and dozens of Chinese restaurants with painted facades. This is the place to eat jajangmyeon. Many restaurants here claim decades-old recipes, and it's worth comparing the noodles with the tangsuyuk (sweet and sour pork) served alongside. The Jajangmyeon Museum, housed in a former Chinese restaurant building, traces the dish's history from Chinese laborers' food to a national obsession; it's a small museum that doesn't take long to see.
 
 Continue uphill and you'll reach Samgukji Mural Street, where alley walls are painted with scenes from the Chinese classic "Romance of the Three Kingdoms." Nearby, Songwol-dong Fairy Tale Village offers a different, whimsical set of murals if you have extra time.
 
 At the top of the hill sits Jayu (Freedom) Park, Korea's first Western-style public park, opened in 1888. It has a statue of General Douglas MacArthur commemorating the 1950 Incheon Landing, and the park's overlook gives a clear view down over the port and the Yellow Sea, a good spot to understand why this location mattered strategically and commercially.
 
-On the other side of Chinatown, walk down into the Incheon Open Port Modern History area (Jung-gu), where former Japanese banks and trading houses from the early 1900s have been preserved, some now serving as small museums covering Incheon's port history and the Joseon-era foreign concessions.
+On the other side of Chinatown, walk down into the Incheon Open Port Modern History area (Jemulpo-gu), where former Japanese banks and trading houses from the early 1900s have been preserved, some now serving as small museums covering Incheon's port history and the Joseon-era foreign concessions.
 
 ## When to go and how long to spend
 
@@ -94,4 +88,4 @@ Weekday afternoons are noticeably quieter than weekends, when domestic tour buse
 
 Combine the visit with nearby Songdo Central Park or the Incheon Art Platform if staying longer in the area, though these require additional transit. Cash is still useful at smaller souvenir stalls, and note that not every restaurant on the main strip takes card for small purchases. Confirm current opening hours for the Jajangmyeon Museum before visiting, as museum hours in Korea often shift seasonally.
 
-Finally, don't expect an English-heavy experience inside every restaurant, menus with pictures are common, which makes ordering jajangmyeon or tangsuyuk easy even without Korean or Chinese.
+Finally, don't expect an English-heavy experience inside every restaurant. Menus with pictures are common, which makes ordering jajangmyeon or tangsuyuk easy even without Korean or Chinese.

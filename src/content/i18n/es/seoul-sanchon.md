@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: seoul-sanchon
-srcHash: 'f1b26314291c'
+srcHash: '6765b4867ca8'
 title: 'Sanchon: dónde comer en Seúl'
 description: Sanchon es un restaurante de comida de templo escondido en un callejón estrecho junto a Insadong-gil, en el centro de Seúl, que sirve un menú fijo sin carne ni ajo/cebolla.
-quickAnswer: 'Sanchon es un restaurante de comida de templo escondido en un callejón estrecho junto a Insadong-gil, en el centro de Seúl, que sirve un menú fijo, sin carne ni ajo/cebolla, inspirado en la cocina monástica budista. Ve con hambre y sin prisas: una comida dura entre 90 minutos y dos horas, con 10-20 platillos pequeños más arroz y sopa. Reserva con antelación si puedes, el código de vestimenta es informal, y combínalo con una tarde paseando por las tiendas de artesanía y té de Insadong.'
+quickAnswer: 'Sanchon es un restaurante de comida de templo escondido en un callejón estrecho junto a Insadong-gil, en el centro de Seúl, que sirve un menú fijo, sin carne ni ajo/cebolla, inspirado en la cocina monástica budista. Ve con hambre y sin prisas: una comida dura entre 90 minutos y dos horas y se sirven desde diez hasta más de veinte platillos pequeños. Reserva con antelación si puedes, el código de vestimenta es informal, y combínalo con una tarde paseando por las tiendas de artesanía y té de Insadong.'
 faq:
   - q: ¿Cómo llego a Sanchon en metro?
     a: Toma la Línea 3 hasta la estación Anguk (Anguk Station), salida 6, y camina unos 5-7 minutos hacia el sur por Insadong-gil; la estación Jonggak (Jonggak Station), en la Línea 1, está a 10 minutos a pie desde el extremo norte de Insadong.
@@ -42,7 +42,7 @@ La música tradicional folclórica coreana, o alguna actuación en vivo ocasiona
 
 Reserva al menos 90 minutos; un menú completo con un ritmo tranquilo puede llegar a durar casi dos horas, así que no es una parada rápida para el almuerzo entre compras. El comienzo de la tarde-noche es el horario clásico, especialmente si el restaurante tiene programada música o alguna actuación para esa sesión, pero un almuerzo a media tarde suele ser más corto y tranquilo.
 
-Se recomienda encarecidamente reservar, en particular los fines de semana, cuando Insadong recibe mucho tráfico peatonal y grupos turísticos. Los precios y los niveles exactos del menú fijo cambian con el tiempo, así que confirma el precio actual del menú y la política de reservas directamente antes de tu visita, en lugar de fiarte de listados antiguos.
+Se recomienda encarecidamente reservar, en particular los fines de semana, cuando las calles de Insadong se llenan de peatones y grupos turísticos. Sanchon abre todos los días de 11:30 a 21:00 y acepta pedidos hasta las 20:00. Los precios y los niveles exactos del menú fijo cambian con el tiempo, así que confirma el precio actual del menú y la política de reservas directamente antes de tu visita, en lugar de fiarte de listados antiguos.
 
 ## Cerca de allí y consejos
 

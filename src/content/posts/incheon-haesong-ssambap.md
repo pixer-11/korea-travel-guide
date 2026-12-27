@@ -1,9 +1,6 @@
 ---
 title: 'Haesong Ssambap: Where to Eat in Incheon'
-description: >-
-  Haesong Ssambap is a large, well-known ssambap (leaf-wrap rice) restaurant in
-  Jung-gu, Incheon, near Incheon International Airport — a practical, satisfying
-  stop before an early flight or right after landing.
+description: Haesong Ssambap is a large, well-known ssambap (leaf-wrap rice) restaurant in Yeongjong-gu, Incheon, near Incheon International Airport, a practical stop before an afternoon or evening flight, or after you land.
 country: South Korea
 region: Incheon
 category: restaurant
@@ -33,14 +30,14 @@ place:
 tags:
   - incheon
   - street food
-quickAnswer: Haesong Ssambap is a large, well-known ssambap (leaf-wrap rice) restaurant in Jung-gu, Incheon, near Incheon International Airport — a practical, satisfying stop before an early flight or right after landing. Expect a spread of banchan, lettuce and perilla leaves, grilled meat or fish, and doenjang-jjigae for a moderate per-person price. Go outside the 12–1pm and 6–7:30pm rush to avoid a wait, and bring an appetite. Portions are meant for sharing.
+quickAnswer: Haesong Ssambap is a large, well-known ssambap (leaf-wrap rice) restaurant in Yeongjong-gu, Incheon, near Incheon International Airport, a practical stop before an afternoon or evening flight, or after you land. Expect a spread of banchan, lettuce and perilla leaves, with stone-pot rice, freshwater snails in soybean paste and spicy stir-fried pork in the signature set. Go outside the 12–1pm and 6–7:30pm rush to avoid a wait, and bring an appetite. Portions are meant for sharing.
 faq:
   - q: How do I get to Haesong Ssambap from Incheon International Airport?
-    a: It's roughly a 10–15 minute taxi ride from either terminal, since it's located on Yeongjong Island in Jung-gu without a direct subway stop nearby. Have the address (177 Gonghangseo-ro, Nambuk-dong, Jung-gu) ready for the driver.
+    a: It's roughly a 10–15 minute taxi ride from either terminal, since it's located on Yeongjong Island in Yeongjong-gu without a direct subway stop nearby. Have the Korean address 인천광역시 영종구 공항서로 177 ready for the driver.
   - q: How much does a meal cost?
     a: It falls in a moderate price bracket for Korean restaurants (price level 2 of 4), typically ordered as a shared set rather than individual dishes. Confirm current menu prices on-site, as they can change.
   - q: How long should I plan to stay?
-    a: A full ssambap meal with banchan and stew usually takes 45–60 minutes, which fits comfortably into a layover if you allow buffer time for airport security and check-in afterward.
+    a: A full ssambap meal with banchan and stone-pot rice usually takes 45–60 minutes, which fits comfortably into a layover if you allow buffer time for airport security and check-in afterward.
   - q: Is it good for a quick meal before a flight?
     a: Yes, but avoid the tightest connection windows. Go during off-peak hours (mid-afternoon) rather than the noon or early-evening rush when it's busiest with travelers and locals alike.
   - q: What's nearby if I have extra time?
@@ -48,26 +45,26 @@ faq:
 aiGenerated: true
 draft: false
 photoless: true
-updatedDate: '2026-12-07'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
 
-Ssambap, literally "wrapped rice", is one of Korea's most communal, vegetable-forward meals: a table fills up with fresh lettuce, perilla leaves, rice, grilled or braised protein, and a small army of banchan (side dishes) that you wrap by hand and eat in a few bites. Haesong Ssambap, in Jung-gu on Incheon's Yeongjong Island, has built a strong local reputation for doing this well at scale, with a 4.0 rating across nearly 3,000 reviews, a sign it handles high turnover without losing consistency.
+Ssambap, literally "wrapped rice", is one of Korea's most communal, vegetable-forward meals: a table fills up with fresh lettuce, perilla leaves, rice, grilled or braised protein, and a small army of banchan (side dishes) that you wrap by hand and eat in a few bites. Haesong Ssambap, in Yeongjong-gu on Incheon's Yeongjong Island, has built a strong local reputation for doing this well at scale, with a 4.0 rating across nearly 3,000 reviews, a sign it handles high turnover without losing consistency.
 
 Its location near Incheon International Airport makes it a genuinely useful address, not just a novelty: it's the kind of place travelers use to eat a real Korean meal in the window before a flight or right after touching down.
 
 ## Getting there
 
-The restaurant sits at 177 Gonghangseo-ro, Nambuk-dong, Jung-gu, Incheon, a short taxi ride from Incheon International Airport (Terminal 1 or Terminal 2). Yeongjong Island's road layout is built around the airport, so most visitors arrive by taxi, rental car, or airport shuttle rather than subway; there is no direct AREX (Airport Railroad Express) stop within easy walking distance, so factor in a 10–15 minute drive from the terminals.
+The restaurant sits at 177 Gonghangseo-ro, Yeongjong-gu, Incheon, a short taxi ride from either terminal at Incheon International Airport. Yeongjong Island's road layout is built around the airport, so most visitors arrive by taxi, rental car, or airport shuttle rather than subway; there is no direct AREX (Airport Railroad Express) stop within easy walking distance, so factor in a 10–15 minute drive from the terminals.
 
-If you're staying at one of the airport hotels (many are a few minutes away by car), ask the front desk to arrange a taxi, since addresses in this area can be tricky for non-Korean-speaking drivers to navigate, having the Korean address or a map pin ready helps.
+If you're staying at one of the airport hotels (many are a few minutes away by car), ask the front desk to arrange a taxi, since addresses in this area can be tricky for non-Korean-speaking drivers to navigate. Having the Korean address or a map pin ready helps.
 
 ## What to see and eat
 
-The signature draw is the ssambap set: steamed rice, a rotating lineup of banchan (often including seasoned vegetables, jeon/pancakes, and pickles), grilled pork belly or fish depending on the set ordered, and a bubbling pot of doenjang-jjigae (fermented soybean stew) to round things out. The fresh lettuce and perilla leaves arrive stacked high. The point is to build your own wrap: a leaf, a spoon of rice, a piece of meat, a dab of ssamjang (fermented chili-soybean paste), and whatever banchan you like, folded up and eaten in one bite.
+The signature ssambap set comes with stone-pot rice, freshwater snails in soybean paste, spicy stir-fried pork and a rotating line-up of banchan, often including seasoned vegetables, pancakes and pickles. The fresh lettuce and perilla leaves arrive stacked high. The point is to build your own wrap: a leaf, a spoon of rice, a piece of meat, a dab of ssamjang (fermented chili-soybean paste), and whatever banchan you like, folded up and eaten in one bite.
 
-Portions are generous and clearly designed for sharing across two or more people, which fits the moderate price level reflected in its rating. Because it's set up for group dining, it's a good option if you're traveling with family or colleagues and want a sit-down meal that doesn't require deep menu Korean to order, set meals ("ssambap jeongsik" or similar) are typically the simplest choice for first-timers.
+Portions are generous and clearly designed for sharing across two or more people, which fits the moderate price level reflected in its rating. Because it's set up for group dining, it's a good option if you're travelling with family or colleagues and want a sit-down meal you can order without knowing much Korean. Set meals ("ssambap jeongsik" or similar) are typically the simplest choice for first-timers.
 
 ## When to go
 
@@ -77,6 +74,6 @@ Meal times cluster tightly around flight schedules here, so the restaurant sees 
 
 Korean diners tend to order shared sets rather than individual plates at ssambap restaurants like this one, so decide with your table on one or two sets to split rather than ordering separately. It's both more economical and how the meal is intended to be eaten. Payment is almost always by card or Korean mobile pay at checkout counters near the entrance; cash works too but isn't necessary, and tipping is not expected or practiced in Korean restaurants generally.
 
-There's typically no reservation system for a casual spot like this, so the practical move is to arrive right at opening or during the off-peak stretch mentioned above rather than trying to book ahead. The most common misstep visitors make is over-ordering meat or side dishes on top of a set meal, the set itself, with its rotating banchan, is usually enough for two people to eat well.
+There's typically no reservation system for a casual spot like this, so the practical move is to arrive right at opening or during the off-peak stretch mentioned above rather than trying to book ahead. The most common misstep visitors make is over-ordering meat or side dishes on top of a set meal. The set itself, with its rotating banchan, is usually enough for two people to eat well.
 
 Refills of rice and some banchan are often free at Korean ssambap restaurants, so ask staff ("banchan deo juseyo", "more side dishes, please") before ordering an entirely new dish.

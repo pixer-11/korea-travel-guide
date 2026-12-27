@@ -55,38 +55,38 @@ faq:
   - q: How do I get to Seoul Forest Park?
     a: Take Line 2 to Ttukseom Station, Exit 8 (10-minute walk south-west), or the Suin–Bundang Line to Seoul Forest Station, Exit 3, which is closer to the main entrance.
   - q: Is there an entrance fee?
-    a: No, the park is free and open 24 hours daily. Some attractions inside, like the butterfly house, may have separate limited hours.
+    a: No, the park is free and open 24 hours daily. The butterfly garden opens only from May to October, Tuesday to Sunday from 10am to 5pm, with last admission at 4:30pm. The insect botanical garden opens Tuesday to Sunday from 10am to 5pm from March to October and from 10am to 4pm from November to February, with last admission 30 minutes before closing.
   - q: When is the best time to visit to avoid crowds?
     a: Weekday mornings are quietest. Weekends and holidays, especially during peak rose bloom (late May-June) or autumn foliage (October), get very busy.
   - q: Can I feed the deer?
     a: There's a designated deer-viewing and feeding area in the Ecological Forest zone; confirm current feeding rules and availability on the official site before visiting.
   - q: How long should I plan to spend there?
-    a: Two to three hours covers the main zones (deer area, butterfly house, rose garden, riverside path) at a relaxed pace.
+    a: Two to three hours covers the deer area, rose garden, riverside path and, when it's open, the butterfly garden at a relaxed pace.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-28'
 ---
 
 ## What Seoul Forest actually is
 
-This is a 120-hectare public park in Seongdong-gu, built on former military and golf-course land along the Jungnangcheon stream near the Han River. Five zones make up the park: Culture and Arts Park, Ecological Forest, Nature Experience Learning Center, Han River Waterside Park, and a wetland zone with an observation deck. The Ecological Forest is where the deer live, roaming a fenced meadow you can view up close along a boardwalk.
+This is a 120-hectare public park in Seongdong-gu, built on former military and golf-course land along the Jungnangcheon stream near the Han River. The park's four zones are Culture and Arts Park, Ecological Forest, Nature Experience Learning Center and a wetland zone with an observation deck. The Ecological Forest is where the deer live, roaming a fenced meadow you can view up close along a boardwalk.
 
-A butterfly and insect house sits nearby, along with a small deer-feeding area (feed sold on-site in past years, but confirm availability before going). The rose garden blooms in a curved bed near the central plaza, peaking in late May and June.
+The butterfly garden and insect botanical garden are nearby, along with a small deer-feeding area where feed was sold in past years. Confirm availability before going. The rose garden blooms in a curved bed near the central plaza, peaking in late May and June.
 
 ## Getting there and getting around
 
-Take Seoul Subway Line 2 to Ttukseom Station, Exit 8, then walk south-west about 10 minutes. The Suin–Bundang Line's Seoul Forest Station, Exit 3, drops you even closer to the main entrance. Bike-share docks (Ttareungyi) sit at multiple park entrances if you'd rather cycle in along the riverside path. The park is open 24 hours daily and entry is free, though individual attractions like the insect house may run shorter hours.
+Take Seoul Subway Line 2 to Ttukseom Station, Exit 8, then walk south-west about 10 minutes. The Suin–Bundang Line's Seoul Forest Station, Exit 3, drops you even closer to the main entrance. Bike-share docks (Ttareungyi) sit at multiple park entrances if you'd rather cycle in along the riverside path. The park is open 24 hours daily and entry is free, though both gardens close on Mondays. The butterfly garden opens only from May to October, from 10am to 5pm, with last admission at 4:30pm. The insect botanical garden opens from 10am to 5pm from March to October and from 10am to 4pm from November to February, with last admission 30 minutes before closing.
 
 Inside, wide paved paths loop through each zone, and a small train-like tram sometimes operates on weekends for a fee. Bring your own bike or rent one nearby if you want to ride the full riverside stretch toward the Han River. Public restrooms and convenience kiosks are scattered near the main plaza and the deer zone.
 
 ## When to go
 
-As one of Seoul's most visited parks, weekends and holiday afternoons draw heavy crowds, especially near the deer enclosure and rose garden in bloom season. Weekday mornings are markedly quieter and the best window for photos without crowds. Spring (April cherry blossoms, late May roses) and autumn (October foliage along the stream) are the two peak visual seasons. Summer evenings bring locals out for picnics on the lawns once the heat breaks after sunset.
+As one of Seoul's most visited parks, Seoul Forest draws heavy crowds on weekends and holiday afternoons, especially near the deer enclosure and rose garden in bloom season. Weekday mornings are markedly quieter and the best window for photos without crowds. Spring (April cherry blossoms, late May roses) and autumn (October foliage along the stream) are the two peak visual seasons. Summer evenings bring locals out for picnics on the lawns once the heat breaks after sunset.
 
 ## Picnic etiquette and getting around like a regular
 
 Seoul Forest runs on the same unspoken rules as most Korean parks: pack out your own trash, since bins are sparse, and lay down a mat rather than sitting directly on the grass in the main lawn areas. Convenience stores just outside the park entrances sell instant picnic kits, mats, and drinks if you didn't bring your own. Cyclists and pedestrians share paths, so keep to the marked lanes near the river stretch.
 
-If you're heading to the deer or butterfly zones on a weekend, arriving right after opening hours reset each day (effectively early morning, since the park never fully closes) beats the midday tour groups and school trips.
+If you're heading to the deer enclosure on a weekend, an early morning visit beats the midday tour groups and school trips. For the butterfly garden, arrive at opening time at 10am from May to October.
 
-Confirm current hours for the insect house, deer-feeding program, and any seasonal exhibits on the official Seoul Forest website before visiting, since these vary by season independent of the park's 24-hour access.
+Check the official Seoul Forest website before visiting for the deer-feeding program and any seasonal exhibits, since their hours vary independently of the park's 24-hour access.

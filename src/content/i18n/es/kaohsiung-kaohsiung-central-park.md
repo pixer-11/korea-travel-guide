@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: kaohsiung-kaohsiung-central-park
-srcHash: '63a3c8bb4005'
+srcHash: 'e2ed42bd913d'
 title: 'Parque Central de Kaohsiung: Guía de viaje'
 description: El Parque Central de Kaohsiung (Kaohsiung Central Park) es un gran parque urbano arbolado en el distrito de Qianjin, construido alrededor de un lago, fuentes y senderos circulares para caminar, al que se llega directamente por la estación Central Park (Línea Roja del metro de Kaohsiung, R9).
 quickAnswer: El Parque Central de Kaohsiung (Kaohsiung Central Park) es un gran parque urbano arbolado en el distrito de Qianjin, construido alrededor de un lago, fuentes y senderos circulares para caminar, al que se llega directamente por la estación Central Park (Línea Roja del metro de Kaohsiung, R9). Calcula entre 45 y 90 minutos para dar una vuelta completa y tomar un café; las primeras horas de la mañana o después de la cena son los momentos más agradables, ya que el calor del mediodía y las tardes-noches de fin de semana atraen a las mayores multitudes.
 faq:
   - q: ¿Cómo llego al Parque Central de Kaohsiung?
-    a: 'Toma la Línea Roja del metro de Kaohsiung hasta la estación Central Park (R9): las salidas dan directamente al parque, así que no hace falta caminar más ni hacer transbordo.'
+    a: Toma la Línea Roja del metro de Kaohsiung hasta la estación Central Park (R9) y usa la salida 1, que da directamente al parque, así que no hace falta caminar más ni hacer transbordo.
   - q: ¿Hay que pagar entrada?
     a: No, es un parque público gratuito con varias entradas abiertas a lo largo de las calles que lo rodean; solo pagas si compras comida o bebida en los puestos o negocios cercanos.
   - q: ¿Cuánto tiempo debería dedicarle?
@@ -26,7 +26,7 @@ Con una calificación de 4.5 estrellas basada en más de 16,000 reseñas, no es 
 
 ## Cómo llegar
 
-La mayor ventaja práctica del parque es que se encuentra justo encima de su propia parada de metro: la estación Central Park (R9), en la Línea Roja del metro de Kaohsiung. Bajas por la escalera mecánica y prácticamente ya estás dentro del recinto: sin transbordos en autobús ni largas caminatas. La dirección corresponde técnicamente a Zhongshan 1st Road, en Rongzhi Village, distrito de Qianjin, y el parque se conecta de forma informal con la trama de calles residenciales de Qianjin, por lo que es fácil combinarlo después con un paseo por los locales y puestos de fideos más antiguos del barrio.
+La mayor ventaja práctica del parque es que se encuentra justo encima de su propia parada de metro: la estación Central Park (R9), en la Línea Roja del metro de Kaohsiung. Toma la salida 1 y prácticamente ya estarás dentro del recinto, sin transbordos en autobús ni largas caminatas. La dirección corresponde técnicamente a Zhongshan 1st Road, en Rongzhi Village, distrito de Qianjin, y el parque se conecta de forma informal con la trama de calles residenciales de Qianjin, por lo que es fácil combinarlo después con un paseo por los locales y puestos de fideos más antiguos del barrio.
 
 Si te alojas cerca de la estación principal de Kaohsiung (Kaohsiung Main Station) o del río Love (Love River), está a un corto y llano paseo a pie o a un par de paradas de metro: es un complemento fácil, no una excursión especial.
 
@@ -44,7 +44,7 @@ Las tardes-noches son el momento más atmosférico para visitarlo, aunque tambi�
 
 ## Cómo visitarlo como un local
 
-Trátalo como un circuito, no como un destino en sí mismo: la mayoría de los locales recorre el sendero perimetral una o dos veces en lugar de cruzar directo, ya que los caminos se curvan intencionadamente siguiendo los bordes del lago. Nadie hace fila ni paga nada para entrar; es un parque público gratuito y abierto, con múltiples entradas sin señalizar a lo largo de sus lados que dan a la calle, así que simplemente elige la puerta más cercana a tu salida de metro en lugar de buscar una entrada "principal".
+Trátalo como un circuito, no como un destino en sí mismo: la mayoría de los locales recorre el sendero perimetral una o dos veces en lugar de cruzar directo, ya que los caminos se curvan intencionadamente siguiendo los bordes del lago. Es un parque público de acceso libre y gratuito, con varias entradas sin señalizar en los lados que dan a la calle. Si vienes en metro, basta con usar la salida 1, sin tener que buscar una entrada "principal".
 
 El pago solo entra en juego si compras en los puestos de aperitivos o en los negocios cercanos, donde tanto el pago móvil (LINE Pay, aplicaciones vinculadas a EasyCard) como el efectivo funcionan sin problema; llevar billetes pequeños ayuda en los puestos más modestos. El error que cometen los visitantes es llegar al mediodía en verano esperando que la sombra baste contra el calor; el verdadero problema es la humedad, así que sigue el ejemplo de los locales y ven en las horas más frescas.
 

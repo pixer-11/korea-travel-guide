@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: fujairah-steki
-srcHash: 'fbf79eb68f2d'
+srcHash: '99932917bdf2'
 title: 'Steki: dónde comer en Fujairah'
 description: 'Steki es un restaurante griego en Al Faseel Road (E99), cerca de Umbrella Beach, en Fujairah, con una calificación de 4.8 sobre unas 600 reseñas: una gran opción para probar musaka, souvlaki y mariscos a la parrilla a precios moderados.'
-quickAnswer: 'Steki es un restaurante griego en Al Faseel Road (E99), cerca de Umbrella Beach, en Fujairah, con una calificación de 4.8 sobre unas 600 reseñas: una gran opción para probar musaka, souvlaki y mariscos a la parrilla a precios moderados. Conviene ir a cenar temprano, alrededor de la puesta de sol, y después dar un paseo por Umbrella Beach para bajar la comida. Como los asientos son limitados, lo mejor es reservar con anticipación o llegar justo a la hora de apertura.'
+quickAnswer: 'Steki es un restaurante griego en Al Faseel Road (E99), cerca de Umbrella Beach, en Fujairah, con una calificación de 4.8 sobre unas 600 reseñas: una gran opción para probar musaka, souvlaki y mariscos a la parrilla a precios moderados. Como los asientos son limitados, conviene reservar con anticipación para cenar temprano, alrededor de la puesta de sol, y después dar un paseo por Umbrella Beach para bajar la comida.'
 faq:
   - q: ¿Cómo llego a Steki sin auto?
     a: El taxi o una aplicación de transporte privado son la opción más confiable, ya que Fujairah no cuenta con metro ni con una red extensa de autobuses. Basta con indicar Al Faseel Road (E99), cerca de Umbrella Beach.
@@ -54,7 +54,7 @@ El Museo de Fujairah es otra parada cercana para conocer más sobre la historia 
 
 ## Cómo visitarlo como un local
 
-Como Steki todavía es un lugar poco conocido y no un destino totalmente descubierto, no hace falta recurrir a las estrategias de fila típicas de los restaurantes de moda en Dubái; aun así, algunos hábitos ayudan a que la visita transcurra sin contratiempos. Si el restaurante ofrece reservas, conviene llamar con anticipación o reservar, ya que los asientos ligados directamente a la ubicación frente a la playa suelen ser limitados y se llenan las noches de fin de semana (jueves y viernes por la noche, el fin de semana del Golfo, son los momentos de mayor afluencia).
+Como Steki todavía es un lugar poco conocido y no un destino totalmente descubierto, no hace falta recurrir a las estrategias de fila típicas de los restaurantes de moda en Dubái; aun así, algunos hábitos ayudan a que la visita transcurra sin contratiempos. Conviene llamar con anticipación o reservar si el restaurante acepta reservas, ya que las mesas junto a la playa suelen ser escasas y se llenan las noches de fin de semana (las de viernes y sábado son las más concurridas).
 
 En los Emiratos Árabes Unidos generalmente se acepta tanto efectivo como tarjeta, y es posible que ya se incluya un cargo por servicio en la cuenta, así que conviene revisarlo antes de dejar propina adicional: una pequeña propina extra en efectivo se agradece, aunque no es obligatoria. El código de vestimenta es informal, pero se trata de una comida sentada propiamente dicha, no de un lugar tipo comida rápida casual, así que ir solo con ropa de playa no resulta apropiado.
 

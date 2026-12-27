@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: wanaka-wanaka-willow-tree
-srcHash: '93fddfb5ff74'
+srcHash: 'a9fbb8fc5445'
 title: 'El sauce de Wānaka (Wānaka Willow Tree): guía de viaje de Wanaka (4,4★)'
 description: 'En las aguas poco profundas de Roys Bay, en Wānaka, se alza el famoso sauce, a un breve paseo llano hacia el oeste por la orilla del lago desde el centro y a pocos minutos del aparcamiento de Mount Aspiring Road. 4,4★ (7,132 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'En las aguas poco profundas de Roys Bay, en Wānaka, se alza el famoso sauce, a un breve paseo llano hacia el oeste por la orilla del lago desde el centro y a pocos minutos del aparcamiento de Mount Aspiring Road. Al tratarse de una orilla abierta, puede visitarse en cualquier momento. El amanecer es la hora clásica por su luz suave y el agua en calma, aunque conviene saber que es una parada fotográfica muy concurrida: habrá gente tanto al alba como durante el resto del día.'
@@ -58,7 +58,7 @@ Si el ángulo principal está lleno, camine un poco por la orilla. Fotografiar e
 
 Ya que está en la orilla del lago, aproveche la mañana. Puede volver hacia el este por Roys Bay hasta las cafeterías de Ardmore Street o seguir hacia el oeste por el sendero de la orilla en busca de vistas más tranquilas sobre el agua.
 
-Más adelante, en Mount Aspiring Road, se encuentra el viñedo Rippon, cuyas cepas descienden en pendiente sobre el lago. Los senderistas que busquen la gran panorámica desde lo alto pueden afrontar el Roys Peak, una subida larga y empinada con todo el lago a sus pies. Si prefiere algo más corto, el Mount Iron, cerca del pueblo, ofrece una vista panorámica en una o dos horas aproximadamente.
+Más adelante, en Mount Aspiring Road, se encuentra el viñedo Rippon, cuyas cepas descienden en pendiente sobre el lago. Los senderistas que busquen la gran panorámica desde lo alto pueden afrontar el Roys Peak, una subida larga y empinada con todo el lago a sus pies. El sendero se cierra todos los años del 1 de octubre al 10 de noviembre por la temporada de partos de las ovejas. Si prefiere algo más corto, el Mount Iron, cerca del pueblo, ofrece una vista panorámica en una o dos horas aproximadamente.
 
 ## Antes de salir
 

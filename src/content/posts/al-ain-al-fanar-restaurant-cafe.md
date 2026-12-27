@@ -88,14 +88,14 @@ faq:
   - q: How much does a meal cost?
     a: It's a mid-range restaurant (price level 2 of 4), so expect moderate prices for generous, shareable portions rather than fine-dining costs. Confirm current menu prices on-site since they can shift.
   - q: What's the best time to visit to avoid crowds?
-    a: Aim for an early lunch around 12:30–1pm on a weekday, or a dinner before 8pm; weekend (Thursday–Saturday) 1–3pm and post-8pm slots are the busiest.
+    a: Aim for an early lunch around 12:30–1pm on a weekday, or a dinner before 8pm; weekend 1–3pm and post-8pm slots are the busiest.
   - q: How long should I plan for a meal here?
     a: Budget 45–75 minutes for a proper sit-down meal, especially since dishes like machboos and harees are cooked and served fresh rather than pre-plated.
   - q: What else can I see near Al Fanar?
     a: Souq Al Zafarana is right there for a stroll, and Al Ain Oasis and Al Jimi Mall are both a short drive away, making it easy to combine with other Al Ain sightseeing.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-21'
+updatedDate: '2026-12-28'
 ---
 ## Why go
 
@@ -107,7 +107,7 @@ It's a comfortably mid-range spot, which means you can eat well without paying f
 
 Al Fanar sits inside Souq Al Zafarana in the Al Jimi district of Al Ain, next to Al Khabisi Wedding Hall, a helpful landmark if you're using GPS or asking a taxi driver, since souq addresses can be sprawling. Al Jimi is on the northern side of Al Ain city, not far from Al Jimi Mall and within a reasonable drive of Al Ain Oasis and the Al Ain National Museum, making it easy to fold into a half-day sightseeing loop.
 
-Al Ain doesn't have a metro system, so the practical options are a taxi/rideshare (most convenient, and fares are affordable by international standards) or a private car, self-driving is common here given wide roads and easy parking around the souq. If you're coming from Abu Dhabi or Dubai, Al Ain is roughly 90 minutes to two hours by road via well-marked highways.
+Al Ain doesn't have a metro system, so the practical options are a taxi, a rideshare or a private car. Driving yourself is common here given the wide roads and easy parking around the souq. If you're coming from Abu Dhabi or Dubai, Al Ain is roughly 90 minutes to two hours by road via well-marked highways.
 
 ## What to eat
 
@@ -117,13 +117,13 @@ Portions here lean generous, so a group of three or four can often share two or 
 
 ## When to go
 
-Given the venue's popularity, timing matters more than usual. Lunch service gets busiest on weekends (Thursday–Saturday in the UAE), so arriving outside the busiest stretch will mean shorter waits. Dinner gets busy after 8pm, particularly during cooler months (November–March) when outdoor and souq foot traffic increases in Al Ain generally.
+Given the venue's popularity, timing matters more than usual. Lunch service gets busiest on weekends (Saturday and Sunday in the UAE), so arriving outside the busiest stretch will mean shorter waits. Dinner gets busy after 8pm from Friday to Sunday, particularly during the cooler months (November–March) when more people are out around the souq.
 
 If your schedule is flexible, a weekday lunch is the calmest window. As with most independently run restaurants, hours can shift around public holidays and Ramadan, so it's worth confirming current opening times before making a special trip.
 
 ## How to visit like a local
 
-Because Al Fanar is a genuinely high-traffic, very-popular restaurant rather than a hidden find, the smart approach is planning around the crowds rather than expecting a quiet corner. Avoid the tightest windows (Thursday–Saturday 1–3pm and after 8pm) if you dislike waiting, and consider calling ahead or arriving right at opening if a table matters to you. Walk-in queues are common at peak times.
+Because Al Fanar is a genuinely high-traffic, very-popular restaurant rather than a hidden find, the smart approach is planning around the crowds rather than expecting a quiet corner. Avoid the busiest periods (Thursday–Saturday 1–3pm and Friday–Sunday after 8pm) if you dislike waiting, and consider calling ahead or arriving right at opening if a table matters to you. Walk-in queues are common at peak times.
 
 Cash and card are both generally accepted at souq-area restaurants in the UAE, though it's sensible to carry some cash as backup for smaller stalls nearby. Tipping isn't obligatory but rounding up or leaving 10% is a common courtesy for good service. Order dishes to share family-style rather than one-per-person. This is how the menu is designed to be eaten, and it stretches value further.
 

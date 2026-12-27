@@ -1,51 +1,56 @@
 ---
 lang: es
 slug: pattaya-the-collective-pattaya
-srcHash: '8a374b62e44f'
+srcHash: '8eaee1e627c9'
 title: 'The Collective: dónde comer en Pattaya'
-description: The Collective Pattaya es el restaurante de todo el día del Holiday Inn Pattaya, en Beach Road, célebre por sus generosos bufés internacionales (mariscos, sushi, currys, estaciones de cocina en vivo) junto a una carta a la carta.
-quickAnswer: The Collective Pattaya es el restaurante de todo el día del Holiday Inn Pattaya, en Beach Road, célebre por sus generosos bufés internacionales (mariscos, sushi, currys, estaciones de cocina en vivo) junto a una carta a la carta. Con una puntuación de 4.8 sobre más de 2,173 reseñas, es una opción segura para familias y grupos que buscan variedad sin alejarse de la franja frente a la playa. Conviene ir a almorzar o a la cena buffet, y reservar con antelación los fines de semana.
+description: The Collective Pattaya es el restaurante de ahumados y parrilla del Holiday Inn en Beach Road, con barbacoa ahumada lentamente, pizza artesanal y pescados y mariscos al estilo tailandés de mediodía a medianoche.
+quickAnswer: The Collective Pattaya es el restaurante de ahumados y parrilla del Holiday Inn en Beach Road. De mediodía a medianoche sirve barbacoa ahumada lentamente, pizza artesanal y pescados y mariscos al estilo tailandés. Con una puntuación de 4.8 en más de 2,173 reseñas, es una apuesta segura para familias y grupos que no se ponen de acuerdo sobre qué cocina elegir. El almuerzo es más tranquilo, por la noche hay música en vivo en la terraza y conviene reservar para cenar los fines de semana.
 faq:
   - q: ¿Dónde está exactamente The Collective Pattaya?
-    a: Está dentro del Holiday Inn Pattaya, en 463/99 Beach Road, Muang Pattaya, Bang Lamung, Chon Buri, en el lado de la playa de Beach Road. Se llega fácilmente en baht bus, en taxi o caminando desde Central Pattaya o Walking Street.
+    a: Está delante del Holiday Inn Pattaya, en 463/99 Beach Road, frente a la playa, al otro lado de la calle. Entra por la planta del vestíbulo de la Bay Tower del hotel. Los baht bus recorren Beach Road y Central Pattaya queda a unos 20 minutos a pie.
   - q: ¿Es necesario ser huésped del hotel para comer allí?
-    a: No, el restaurante está abierto tanto a comensales externos como a huéspedes del Holiday Inn, aunque se recomienda reservar para la cena y los fines de semana de mayor demanda, ya que es un bufé muy popular.
-  - q: ¿Cuánto cuesta el bufé?
-    a: El precio varía según la comida (almuerzo o cena) y la temporada, así que lo mejor es consultar las tarifas vigentes directamente con el Holiday Inn Pattaya antes de la visita, en lugar de guiarse por precios publicados anteriormente.
+    a: No, el restaurante está abierto tanto a comensales externos como a huéspedes del Holiday Inn. Llama con antelación para reservar si vas a cenar, especialmente los fines de semana.
+  - q: ¿Hay bufé?
+    a: Solo en el desayuno. Aquí se sirve el bufé internacional de desayuno del hotel de 5:30 a 10:30 de la mañana entre semana y hasta las 11 de la mañana los fines de semana. En el almuerzo y la cena se pide a la carta.
   - q: ¿Cuál es el mejor momento para ir?
-    a: El almuerzo, justo después de la apertura al mediodía, es más tranquilo y ofrece buena relación calidad-precio; la cena se llena después de las 7 de la tarde, especialmente los fines de semana y feriados, así que conviene llegar temprano o reservar con antelación.
+    a: Si buscas tranquilidad, ve a almorzar poco después del mediodía. La cena se anima después de las 7 de la tarde, especialmente los fines de semana y feriados, y a esa hora también hay música en la terraza, así que llega temprano o reserva con antelación.
   - q: ¿Qué hay cerca para combinar la visita con turismo?
-    a: A poca distancia caminando se encuentran el paseo marítimo principal de Pattaya, la zona comercial de Central Pattaya y el extremo norte de Walking Street, lo que facilita combinar la comida con un paseo al atardecer.
+    a: El paseo marítimo está al otro lado de la calle y los centros comerciales de Central Pattaya quedan a unos 20 minutos a pie hacia el sur. Walking Street está a unos 2,5 km, en el extremo opuesto de la bahía, a un corto trayecto en baht bus.
 ---
 
 ## Por qué ir
 
-The Collective Pattaya está dentro del Holiday Inn Pattaya, justo en Beach Road, y se ha ganado fama de ser uno de los restaurantes de bufé y carta más consistentes de la ciudad. Un promedio de 4.8 sobre más de 2,173 reseñas es un resultado inusualmente sólido para un restaurante de hotel que atiende tanto a huéspedes como a comensales externos.
+The Collective Pattaya está delante del Holiday Inn, en Beach Road, y tiene más aire de restaurante independiente que de comedor de hotel. El corazón del local es el ahumadero.
 
-La mayoría de los grandes bufés tiene dificultades para mantener una calidad pareja, pero este se apoya en estaciones de cocina en vivo (barras de fideos, mariscos a la parrilla, huevos preparados al momento) en lugar de limitarse a las bandejas de vapor, que es justamente lo que suele distinguir a un buen bufé de uno olvidable.
+A su alrededor hay un horno de pizza, una cocina tailandesa, un bar al aire libre y una terraza con vistas a la bahía. Un promedio de 4.8 en más de 2,173 reseñas es una puntuación excepcional para un restaurante de hotel.
 
-Es una opción práctica si te alojas en cualquier punto de Beach Road o Central Pattaya y buscas un solo lugar que cubra comida tailandesa, japonesa, occidental e internacional para una mesa de gustos variados, ya sea con niños, amantes del marisco o comensales exigentes.
+Es una opción práctica si te alojas en cualquier punto de Beach Road y buscas un lugar donde pueda comer todo el grupo, por variados que sean los gustos, incluidos los de los niños y los más exigentes.
 
 ## Cómo llegar
 
-La dirección es 463/99 Beach Road (Beach Rd), Muang Pattaya, Bang Lamung, Chon Buri 20150, dentro del Holiday Inn Pattaya, en el lado de la playa de la calle. Si vienes desde South Pattaya o Central Pattaya, está a poca distancia caminando o a pocos minutos en baht bus (las camionetas songthaew compartidas que recorren Beach Road de arriba abajo por una tarifa local fija).
+La dirección es 463/99 Beach Road, delante del Holiday Inn Pattaya y frente a la playa, al otro lado de la calle. Entra por la planta del vestíbulo de la Bay Tower. Desde Central Pattaya son unos 20 minutos a pie o unos minutos en baht bus, las camionetas compartidas que recorren Beach Road.
 
-Desde Walking Street, calcula unos 10 a 15 minutos caminando hacia el norte por el paseo marítimo. Los taxistas y conductores de Grab conocen bien el Holiday Inn, ya que es un punto de referencia frente a la playa; basta con decirle al conductor "Holiday Inn Pattaya, Beach Road" en lugar del nombre del restaurante, para evitar confusiones. Si llegas desde el aeropuerto de Suvarnabhumi o el de U-Tapao, el trayecto es de aproximadamente 90 minutos o de 30 a 40 minutos respectivamente, así que conviene tenerlo en cuenta al planear el horario de la comida si vienes de excursión por el día.
+Walking Street queda a unos 2,5 km hacia el sur, así que toma un baht bus para evitar caminar con el calor. Los taxistas y conductores de Grab conocen el hotel, así que diles "Holiday Inn Pattaya, Beach Road" en lugar del nombre del restaurante. Desde el aeropuerto de Suvarnabhumi son unos 90 minutos en coche y desde el de U-Tapao, de 30 a 40 minutos.
 
 ## Qué comer
 
-El gran atractivo aquí es el formato bufé: una oferta internacional que suele incluir una estación de mariscos sobre hielo, sushi y sashimi, una estación de cortes, currys y salteados tailandeses, y una mesa de postres con fruta local junto a repostería occidental. Los bufés de almuerzo en restaurantes de hotel como este suelen ser la mejor relación entre esfuerzo y valor: hay de todo, desde congee y dim sum hasta huevos preparados al momento y bollería, lo que se adapta bien a viajeros con horarios distintos.
+Empieza por la barbacoa. En la cocina ahúman la carne con maderas importadas como las de nogal americano, roble y cerezo. El pecho de res australiana se ahúma durante más de 12 horas y las costillas de res durante más de ocho. Ambos se sirven con salsas y guarniciones de la casa.
 
-La cena suele ser la propuesta más elaborada, a menudo organizada en torno a noches temáticas (los bufés de mariscos o al estilo barbacoa son habituales en hoteles de esta categoría), así que si tienes en mente un tema en particular, conviene confirmar con el hotel cuál será el menú de esa noche antes de ir. Además del bufé, normalmente hay disponible una carta a la carta para quienes prefieran pedir platos individuales tailandeses o internacionales en lugar de optar por el bufé completo.
+- **Pizza**: con base de masa madre fermentada en frío durante 72 horas. La masa, la salsa de tomate y el queso vienen de Italia
+- **Pescados y mariscos al estilo tailandés**: el plato que conviene pedir es la lubina local sin espinas
+- **Helado**: de la marca tailandesa Guss Damn Good, para el postre
+- **Cócteles con y sin alcohol**: del bar al aire libre
+
+Si quieres bufé, ven a desayunar. Aquí se sirve el bufé internacional del hotel de 5:30 a 10:30 de la mañana entre semana y hasta las 11 de la mañana los fines de semana.
 
 ## Cuándo ir
 
-El almuerzo, justo después de la apertura al mediodía, es más tranquilo y una buena opción si quieres moverte con espacio entre las estaciones sin hacer fila. El servicio de cena se anima bastante después de las 7 de la tarde, cuando llegan tanto los huéspedes del hotel como los comensales externos, así que llegar justo a la apertura o reservar mesa con antelación es la opción más cómoda los fines de semana y durante los feriados tailandeses y chinos, cuando la ocupación hotelera de Pattaya se dispara.
+La cocina principal funciona de mediodía a medianoche. El almuerzo es más tranquilo y una buena opción si quieres tener más espacio. La cena se anima bastante después de las 7 de la tarde, cuando llegan tanto los huéspedes del hotel como los comensales externos. Los fines de semana y durante los feriados tailandeses y chinos, cuando se llenan los hoteles de Pattaya, lo más cómodo es llegar temprano o reservar mesa.
 
-Como los horarios exactos, los temas del bufé y los precios cambian según la temporada, conviene confirmar el programa y el costo actuales directamente con el Holiday Inn Pattaya antes de ir, sobre todo si estás planeando la visita en torno a una noche temática específica.
+Puedes sentarte en el interior o en la terraza, donde por la noche tocan bandas en vivo y actúan DJ. Si prefieres conversar a escuchar música, pide una mesa dentro.
 
 ## Alrededores y consejos
 
-Estar en Beach Road te deja muy cerca del frente de playa central de Pattaya, la zona comercial de Central Pattaya y el extremo norte de Walking Street, ideal para un paseo después de cenar. Si te alojas en otra zona pero quieres combinar la comida con algo de turismo, puedes sumar un paseo al atardecer por el malecón antes o después de comer; la ubicación del restaurante frente a la playa lo hace muy fácil de encajar en el plan.
+El restaurante está en Beach Road, justo enfrente del paseo marítimo, así que aprovecha para dar un paseo al atardecer antes de cenar. Los centros comerciales de Central Pattaya quedan a unos 20 minutos a pie y, si después quieres seguir hasta Walking Street, llegarás enseguida en baht bus.
 
-Los grupos y las familias deberían reservar con antelación, ya que un bufé con una puntuación de 4.8 y tantas reseñas atrae un flujo constante de comensales, y las mesas grandes son las primeras en llenarse. El código de vestimenta es el informal típico de Pattaya, aunque un estilo "resort-elegante" es una apuesta segura dado el entorno del hotel.
+Los grupos y las familias deberían reservar con antelación, ya que un restaurante con una puntuación de 4.8 y tantas reseñas atrae un flujo constante de comensales, y las mesas grandes son las primeras en llenarse. Basta con la ropa informal típica de Pattaya.

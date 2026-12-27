@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: al-ain-al-fanar-restaurant-cafe
-srcHash: '6b64c640ea70'
+srcHash: '581082531b10'
 title: 'Al Fanar Restaurant & Cafe: dónde comer en Al Ain'
 description: Al Fanar Restaurant & Cafe, en Souq Al Zafarana (Al Jimi, Al Ain), es un restaurante emiratí/del Golfo de larga trayectoria, conocido por su machboos, harees y carnes cocinadas a fuego lento, respaldado por una inusual calificación de 4.8 estrellas basada en más de 8,000 reseñas.
 quickAnswer: Al Fanar Restaurant & Cafe, en Souq Al Zafarana (Al Jimi, Al Ain), es un restaurante emiratí/del Golfo de larga trayectoria, conocido por su machboos, harees y carnes cocinadas a fuego lento, respaldado por una inusual calificación de 4.8 estrellas basada en más de 8,000 reseñas. Es de precio medio, informal y muy popular entre los locales, así que conviene ir a almorzar en horario tranquilo (alrededor de la 1–1:30 p.m.) o cenar antes de las 8 p.m. para evitar la espera. Calcula entre 45 y 75 minutos para una comida completa sentado a la mesa.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuánto cuesta una comida?
     a: Es un restaurante de precio medio (nivel de precio 2 de 4), así que puedes esperar precios moderados por porciones generosas y pensadas para compartir, en lugar de costos de alta cocina; confirma los precios actuales del menú en el propio local, ya que pueden variar.
   - q: ¿Cuál es el mejor momento para visitarlo y evitar las multitudes?
-    a: Procura ir a almorzar temprano, hacia las 12:30–1 p.m. un día entre semana, o a cenar antes de las 8 p.m.; los fines de semana (jueves a sábado) de 1 a 3 p.m. y los horarios posteriores a las 8 p.m. son los más concurridos.
+    a: Procura ir a almorzar temprano, hacia las 12:30–1 p.m. un día entre semana, o a cenar antes de las 8 p.m. Los fines de semana, las horas de mayor afluencia son de 1 a 3 p.m. y después de las 8 p.m.
   - q: ¿Cuánto tiempo debo planear para comer aquí?
     a: Calcula entre 45 y 75 minutos para una comida completa sentado a la mesa, especialmente porque platos como el machboos y el harees se cocinan y se sirven frescos en lugar de venir ya preparados de antemano.
   - q: ¿Qué más puedo ver cerca de Al Fanar?
@@ -38,13 +38,13 @@ Las opciones a la parrilla (tikka de pollo, chuletas de cordero, kebabs) son una
 
 ## Cuándo ir
 
-Dada la popularidad del lugar, el horario importa más de lo habitual. El servicio de almuerzo tiene más afluencia los fines de semana (jueves a sábado en los EAU), así que llegar fuera de las horas de mayor concurrencia implicará menos espera.
+Dada la popularidad del lugar, el horario importa más de lo habitual. El servicio de almuerzo tiene más afluencia los fines de semana (sábado y domingo en los EAU), así que llegar fuera de las horas de mayor concurrencia implicará menos espera.
 
-La cena se llena a partir de las 8 p.m., en particular durante los meses más frescos (de noviembre a marzo), cuando en general aumenta el tránsito peatonal al aire libre y en el zoco en Al Ain. Si tu horario es flexible, un almuerzo entre semana es el momento más tranquilo. Como ocurre con la mayoría de los restaurantes independientes, los horarios pueden variar en días festivos y durante el Ramadán, así que conviene confirmar el horario vigente antes de hacer un viaje especial.
+De viernes a domingo, el restaurante se llena a la hora de la cena a partir de las 8 p.m., especialmente durante los meses más frescos (de noviembre a marzo), cuando hay más gente por los alrededores del zoco. Si tu horario es flexible, un almuerzo entre semana es el momento más tranquilo. Como ocurre con la mayoría de los restaurantes independientes, los horarios pueden variar en días festivos y durante el Ramadán, así que conviene confirmar el horario vigente antes de hacer un viaje especial.
 
 ## Cómo visitarlo como un local
 
-Dado que Al Fanar es un restaurante genuinamente concurrido y muy popular, y no un rincón escondido, lo más inteligente es planear en torno a las multitudes en lugar de esperar encontrar un lugar tranquilo. Evita las franjas horarias más saturadas (jueves a sábado de 1 a 3 p.m. y después de las 8 p.m.) si no te gusta esperar, y considera llamar con antelación o llegar justo a la hora de apertura si tener mesa es importante para ti; las filas para quienes llegan sin reserva son comunes en las horas pico.
+Dado que Al Fanar es un restaurante genuinamente concurrido y muy popular, y no un rincón escondido, lo más inteligente es planear en torno a las multitudes en lugar de esperar encontrar un lugar tranquilo. Evita las horas de mayor afluencia (de jueves a sábado de 1 a 3 p.m. y de viernes a domingo después de las 8 p.m.) si no te gusta esperar, y considera llamar con antelación o llegar justo a la hora de apertura si tener mesa es importante para ti; las filas para quienes llegan sin reserva son comunes en las horas pico.
 
 En los restaurantes de la zona del zoco en los EAU generalmente se acepta tanto efectivo como tarjeta, aunque es sensato llevar algo de efectivo de reserva para los puestos más pequeños cercanos. Dar propina no es obligatorio, pero redondear la cuenta o dejar un 10% es una cortesía habitual por un buen servicio. Pide los platos para compartir al estilo familiar en lugar de uno por persona; así está pensado el menú, y de ese modo el dinero rinde más.
 

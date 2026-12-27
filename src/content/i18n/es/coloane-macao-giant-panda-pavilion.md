@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: coloane-macao-giant-panda-pavilion
-srcHash: '08d866598688'
+srcHash: 'b28f88c2596f'
 title: 'Pabellón del Panda Gigante de Macao: guía de viaje de Coloane (4.5★)'
 description: 'En Coloane, dentro del Parque de Seac Pai Van (Estrada de Seac Pai Van) y a un corto trayecto en autobús al sur de la franja de casinos de Cotai, se encuentra el Pabellón del Panda Gigante de Macao. Valoración de 4.5★ (2,051 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: El Pabellón del Panda Gigante de Macao (Macao Giant Panda Pavilion) se encuentra en Coloane, dentro del Parque de Seac Pai Van (Estrada de Seac Pai Van). Llegar desde la franja de casinos de Cotai supone un corto trayecto en autobús hacia el sur. Abre de martes a domingo, de 10am a 1pm y de 2pm a 5pm, y cierra los lunes. Lo ideal es llegar a las 10am, cuando los pandas suelen estar comiendo y en movimiento; a última hora de la tarde lo más probable es encontrarlos dormidos.
+quickAnswer: El Pabellón del Panda Gigante de Macao (Macao Giant Panda Pavilion) se encuentra en Coloane, dentro del Parque de Seac Pai Van (Estrada de Seac Pai Van). Llegar desde la franja de casinos de Cotai supone un corto trayecto en autobús hacia el sur. Por lo general, abre de martes a domingo, de 10am a 1pm y de 2pm a 5pm. Si el lunes es festivo, abre ese día y cierra al día siguiente. Lo ideal es llegar a las 10am, cuando los pandas suelen estar comiendo y en movimiento; a última hora de la tarde lo más probable es encontrarlos dormidos.
 faq:
   - q: ¿Cuál es el horario del Pabellón del Panda Gigante de Macao?
-    a: Abre de martes a domingo, de 10am a 1pm y de 2pm a 5pm, con una pausa de una hora al mediodía. Los lunes permanece cerrado todo el día.
+    a: Abre de martes a domingo, de 10am a 1pm y de 2pm a 5pm, con una pausa de una hora al mediodía. Cierra los lunes, salvo que el lunes sea festivo, en cuyo caso cierra al día siguiente.
   - q: ¿A qué hora del día están más activos los pandas?
     a: Por lo general, a los pandas se les da de comer por la mañana, que es cuando muestran más actividad. Llegar a la apertura de las 10am es, por tanto, la mejor forma de verlos comer y moverse. Por la tarde suelen pasar largos ratos dormidos.
   - q: ¿Cómo se llega al pabellón?
@@ -32,14 +32,14 @@ Los ejemplares que viven aquí han ido cambiando con los años, de modo que conv
 
 ## El paréntesis de la una
 
-El horario tiene una particularidad. El pabellón abre a las 10am, cierra de 1pm a 2pm y vuelve a abrir hasta las 5pm. Así funciona todos los días de martes a domingo; los lunes cierra la jornada completa.
+El horario tiene una particularidad. El pabellón abre a las 10am, cierra de 1pm a 2pm y vuelve a abrir hasta las 5pm. Este es el horario habitual de martes a domingo. Si el lunes es festivo, el pabellón abre ese día y cierra al día siguiente.
 
 Quien llegue a las 12:45pm dispondrá apenas de unos minutos antes de que el personal desaloje el edificio. Un autobús tomado desde Cotai a media mañana puede dejarle fácilmente con muy poco margen.
 
 - **Mejor momento:** a partir de las 10am. Por lo general, a los pandas se les da de comer por la mañana, y es entonces cuando están más activos.
 - **Pausa del mediodía:** aproveche esa hora para pasear por el Parque de Seac Pai Van o comer en Coloane, y regrese a las 2pm.
 - **Última hora de la tarde:** los pandas pasan buena parte del día durmiendo, y antes de las 5pm es frecuente ver solo un lomo blanco y negro hecho un ovillo.
-- **Lunes:** cerrado, así que organice la visita a Coloane para otro día.
+- **Lunes:** cerrado, salvo que sea festivo, en cuyo caso el cierre se traslada al día siguiente.
 
 ## Cómo llegar al Parque de Seac Pai Van
 

@@ -1,9 +1,6 @@
 ---
 title: 'Taman Mini Indonesia Indah: Jakarta Travel Guide'
-description: >-
-  Taman Mini Indonesia Indah (TMII) is a sprawling culture park in East Jakarta
-  where all 34 Indonesian provinces are represented by full-scale traditional
-  houses, plus museums, gardens, a cable car and an IMAX-style theater.
+description: Taman Mini Indonesia Indah (TMII) is a sprawling culture park in East Jakarta with traditional houses from 33 Indonesian provinces, plus museums, gardens, a cable car and an IMAX-style theater.
 country: Indonesia
 region: Jakarta
 category: attraction
@@ -24,13 +21,10 @@ gallery:
 place:
   id: ChIJYaJ20FDtaS4RDNry7LknMQc
   name: Taman Mini Indonesia Indah
-  address: >-
-    Jl. Taman Mini Indonesia Indah, Ceger, Kec. Cipayung, Kota Jakarta Timur,
-    Daerah Khusus Ibukota Jakarta 13820, Indonesia
+  address: Jl. Taman Mini Indonesia Indah, Ceger, Kec. Cipayung, Kota Jakarta Timur, Daerah Khusus Ibukota Jakarta 13820, Indonesia
   rating: 4.6
   userRatingsTotal: 175459
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=518239111622089228&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=518239111622089228&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: -6.3044926
   lng: 106.88933879999999
@@ -55,60 +49,39 @@ place:
     venueId: ven_63514d6e6b4c3779724e445234536174444630324a61594a496843
   phone: +62 811-8882-0220
   openingHours:
-    - 'Monday: 6:00 AM – 8:00 PM'
-    - 'Tuesday: 6:00 AM – 8:00 PM'
-    - 'Wednesday: 6:00 AM – 8:00 PM'
-    - 'Thursday: 6:00 AM – 8:00 PM'
-    - 'Friday: 6:00 AM – 8:00 PM'
-    - 'Saturday: 6:00 AM – 8:00 PM'
-    - 'Sunday: 6:00 AM – 8:00 PM'
+    - 'Monday: 5:00 AM – 8:00 PM'
+    - 'Tuesday: 5:00 AM – 8:00 PM'
+    - 'Wednesday: 5:00 AM – 8:00 PM'
+    - 'Thursday: 5:00 AM – 8:00 PM'
+    - 'Friday: 5:00 AM – 8:00 PM'
+    - 'Saturday: 5:00 AM – 8:00 PM'
+    - 'Sunday: 5:00 AM – 8:00 PM'
+  hoursSource: https://tamanmini.com/taman_jelajah_indonesia/tiket-jam-buka/
 tags:
   - jakarta
   - top attraction
-quickAnswer: >-
-  Taman Mini Indonesia Indah (TMII) is a sprawling culture park in East Jakarta
-  where all 34 Indonesian provinces are represented by full-scale traditional
-  houses, plus museums, gardens, a cable car and an IMAX-style theater. Budget
-  at least half a day (a full day if you want to ride the cable car and visit
-  two or three museums) and go on a weekday to avoid the crowds that pack the
-  park on weekends and public holidays.
+quickAnswer: Taman Mini Indonesia Indah (TMII) is a sprawling culture park in East Jakarta with traditional houses from 33 Indonesian provinces, plus museums, gardens, a cable car and an IMAX-style theater. Budget at least half a day (a full day if you want to ride the cable car and visit two or three museums) and go on a weekday to avoid the crowds that pack the park on weekends and public holidays.
 faq:
   - q: How do I get to Taman Mini Indonesia Indah without a car?
-    a: >-
-      Take Transjakarta to the TMII terminal/drop-off from hubs like Kampung
-      Rambutan or Cawang (about 45–60 minutes from central Jakarta), or use
-      Gojek/Grab directly to the gate.
+    a: Take Transjakarta to the TMII terminal/drop-off from hubs like Kampung Rambutan or Cawang (about 45–60 minutes from central Jakarta), or use Gojek/Grab directly to the gate.
   - q: How much time should I budget for a visit?
-    a: >-
-      At least 4–5 hours for the provincial pavilions, the lake, and one or two
-      museums; a full day if you also want the cable car, Bird Park, Snow Bay,
-      or an IMAX screening.
+    a: Allow at least 4–5 hours for the provincial pavilions, the lake, and one or two museums, or a full day if you also want the cable car, Bird Park or an IMAX screening.
   - q: Is there an entrance fee?
-    a: >-
-      Yes, the park charges general admission, and individual attractions like
-      the cable car, museums, and Snow Bay have separate fees. Prices change
-      periodically, so check current rates at the entrance or official channels
-      before visiting.
+    a: Yes, and you'll need separate tickets for attractions like the cable car and individual museums. Ticket sales close at 7pm.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Weekday mornings are quietest. Weekends, school holidays, and national
-      holidays like Independence Day in August draw large crowds and heavier
-      traffic on approach roads.
+    a: Weekday mornings are quietest. The main entrance, Gate 3, is open daily from 5am to 8pm, and ticket sales end at 7pm. Weekends, school holidays, and national holidays like Independence Day in August draw large crowds and heavier traffic on approach roads.
   - q: What shouldn't I miss inside the park?
-    a: >-
-      The Anjungan Daerah traditional houses, the Skylift cable car over the
-      archipelago-shaped lake, Museum Indonesia, and the Keong Emas IMAX Theatre
-      are the standout highlights.
+    a: The Anjungan Daerah traditional houses, the Skylift cable car over the archipelago-shaped lake, Museum Indonesia, and the Keong Emas IMAX Theatre are the standout highlights.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
 
 Conceived by Ibu Tien Soeharto and opened in 1975, Taman Mini Indonesia Indah was built as a living map of the archipelago: a single park where visitors can walk from a Sumatran rumah gadang to a Papuan honai hut without leaving East Jakarta. With a 4.6 rating across more than 170,000 reviews, it remains one of the city's most visited attractions, popular with domestic school trips and international travelers alike who want a crash course in Indonesia's ethnic and architectural diversity before or after regional travel.
 
-The scale is genuine, the grounds cover roughly 150 hectares, so this is less a quick photo stop than a destination in its own right.
+The grounds cover roughly 150 hectares, so this is less a quick photo stop than a destination in its own right.
 
 ## Getting there
 
@@ -118,18 +91,18 @@ Driving is straightforward via the Jagorawi Toll Road (Taman Mini/TMII exit), an
 
 ## What to see and do
 
-The heart of the park is the Anjungan Daerah, a circuit of full-scale traditional houses representing each of Indonesia's provinces, staffed at times with regional handicrafts and snacks. Don't miss the artificial lake at the center, shaped like a miniature map of the archipelago, best viewed from the cable car (Skylift) that crosses over it. A good way to get oriented and rest your feet.
+The heart of the park is the Anjungan Daerah, a circuit of traditional houses from 33 Indonesian provinces, sometimes stocked with regional handicrafts and snacks. Don't miss the artificial lake at the center, shaped like a miniature map of the archipelago, best viewed from the cable car (Skylift) that crosses over it. A good way to get oriented and rest your feet.
 
-Museum-hoppers should prioritize the Museum Indonesia (a Balinese-style building with ethnographic displays), the Museum Purna Bhakti Pertiwi, and the Keong Emas IMAX Theatre, which screens Indonesia-themed documentaries in a giant snail-shaped building. Families often gravitate to the Bird Park (Taman Burung), the orchid and cactus gardens, and Snow Bay, a water park with artificial snow that's a favorite cool-down for kids.
+Museum-hoppers should prioritize the Museum Indonesia (a Balinese-style building with ethnographic displays), the Museum Purna Bhakti Pertiwi, and the Keong Emas IMAX Theatre, which screens Indonesia-themed documentaries in a giant snail-shaped building. Families often gravitate to the Bird Park (Taman Burung) and the orchid and cactus gardens. The Snow Bay water park has closed for good.
 
-The Indonesia Museum and the Komodo statue/reptile area also draw steady crowds. Because the park is so spread out, renting a bicycle or hopping on the internal shuttle/train is common practice, walking the whole loop in one visit is tiring.
+The Indonesia Museum and the Komodo statue/reptile area also draw steady crowds. Because the park is so spread out, renting a bicycle or hopping on the internal shuttle or train is common practice. Walking the whole loop in one visit is tiring.
 
 ## When to go and how long to stay
 
-Weekday mornings, arriving close to opening time, offer the most breathing room; weekends, Indonesian school holidays, and national holidays (especially around Independence Day in August) bring heavy crowds and traffic on approach roads. Jakarta's dry season, roughly May to September, makes walking between pavilions more comfortable, though the park operates year-round. Plan for at least 4–5 hours to see the main anjungan houses, the lake area, and one or two museums; a full day lets you add Snow Bay, the Bird Park, and an IMAX screening without rushing.
+Weekday mornings, arriving close to opening time, offer the most breathing room; weekends, Indonesian school holidays, and national holidays (especially around Independence Day in August) bring heavy crowds and traffic on approach roads. Jakarta's dry season, roughly May to September, makes walking between pavilions more comfortable, though the park operates year-round. Plan for at least 4–5 hours to see the main anjungan houses, the lake area, and one or two museums. A full day lets you add the Bird Park and an IMAX screening without rushing.
 
 ## Nearby and practical tips
 
-Food stalls and small restaurants inside the park serve regional Indonesian dishes tied to the provincial pavilions, so this is a reasonable place to sample dishes from islands you may not otherwise visit. Bring cash in small denominations, since individual museums, the cable car, and Snow Bay typically charge separate entry fees on top of the general park admission, confirm current prices at the gate since these are adjusted periodically.
+Food stalls and small restaurants inside the park serve regional Indonesian dishes tied to the provincial pavilions, so this is a reasonable place to sample dishes from islands you may not otherwise visit. Bring cash in small denominations for separate tickets to individual museums and the cable car.
 
 Given the park's size, comfortable footwear and sun protection matter more here than at most single-building attractions. If you're combining sights, TMII pairs naturally with a broader East Jakarta day that might include the nearby Jakarta Islamic Centre or a return via Kampung Rambutan bus terminal.

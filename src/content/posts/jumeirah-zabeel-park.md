@@ -55,10 +55,10 @@ faq:
   - q: How long should I plan for a visit?
     a: Two to three hours covers the Dubai Frame and a loop through the main park zones; add more if you're cycling the full 117 acres.
   - q: When is the best time to avoid crowds?
-    a: Weekday mornings right at the 8am opening, Sunday through Thursday, before the after-work joggers and weekend flea-market crowds arrive.
+    a: Weekday mornings right at the 8am opening, Monday through Thursday, before the after-work joggers and weekend flea-market crowds arrive.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-28'
 ---
 ## What's actually here
 
@@ -70,7 +70,7 @@ Beyond the Frame, expect jogging tracks, a mini-golf course, paddle boats on an 
 
 The Al Kifaf area of the park hosts a flea market on Fridays and Saturdays, a mix of secondhand goods, crafts, and street food stalls. This is when the park is busiest, alongside the extended 11pm closing on Friday through Sunday.
 
-Weekday evenings after work draw dense jogging and family crowds, especially once the worst afternoon heat breaks. If you want the paths and lakefront to yourself, aim for the 8am opening on a Sunday through Thursday.
+Weekday evenings after work draw dense jogging and family crowds, especially once the worst afternoon heat breaks. If you want the paths and lakefront to yourself, aim for the 8am opening from Monday to Thursday.
 
 ## Getting there and getting around
 

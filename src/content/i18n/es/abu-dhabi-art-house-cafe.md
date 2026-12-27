@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: abu-dhabi-art-house-cafe
-srcHash: 'fb116204f728'
+srcHash: 'ad9aa05e41d5'
 title: 'Art House Cafe: guía de viaje de Abu Dabi'
 description: 'Art House Cafe se encuentra dentro de la Etihad Modern Art Gallery, en el barrio de Al Bateen, en Abu Dabi: un local colorido y lleno de plantas, conocido por sus desayunos disponibles todo el día, sus sándwiches y su café de especialidad.'
 quickAnswer: 'Art House Cafe se encuentra dentro de la Etihad Modern Art Gallery, en el barrio de Al Bateen, en Abu Dabi: un local colorido y lleno de plantas, conocido por sus desayunos disponibles todo el día, sus sándwiches y su café de especialidad. Conviene ir un día laborable por la mañana para disfrutar del ambiente de la galería sin esperas, y calcular entre 45 y 90 minutos para comer y recorrer las obras expuestas. Es un sitio popular y concurrido los fines de semana, así que lo mejor es reservar con antelación o llegar temprano.'
 faq:
   - q: ¿Hace falta reservar en Art House Cafe?
-    a: No siempre es obligatorio, pero los fines de semana (viernes y sábado) el local se llena debido a su popularidad y al atractivo de la galería, así que conviene llamar antes o reservar si es posible, sobre todo para los horarios de brunch a media mañana.
+    a: No siempre es obligatorio, pero los fines de semana el local se llena debido a su popularidad y al atractivo de la galería, así que conviene llamar antes o reservar si es posible, sobre todo para el brunch a última hora de la mañana.
   - q: ¿Cómo llegar a Art House Cafe sin coche?
     a: Abu Dabi no cuenta con metro, así que lo más práctico es tomar un taxi o pedir un coche por aplicaciones como Careem o Uber. Desde la zona central de la Corniche, el trayecto hasta la ubicación en Al Bateen/Al Falah Street dura entre 10 y 15 minutos aproximadamente.
   - q: ¿Cuál es el rango de precios y qué se recomienda pedir?
@@ -38,7 +38,7 @@ Las raciones y la presentación apuntan claramente al gusto instagrameable, pero
 
 ## Cuándo ir
 
-Las mañanas entre semana, hacia las 9:00 y las 11:00, suelen ser el momento más tranquilo, antes de que llegue el público del almuerzo y del ajetreo del brunch de fin de semana. Los viernes y sábados son, de forma constante, los días de mayor afluencia, por lo que conseguir mesa puede implicar esperar.
+Las mañanas entre semana, hacia las 9:00 y las 11:00, suelen ser el momento más tranquilo, antes de que llegue el público del almuerzo y del ajetreo del brunch de fin de semana. Los fines de semana son siempre los días de mayor afluencia, por lo que puede que haya que esperar para conseguir mesa.
 
 Los meses más frescos en Abu Dabi, de noviembre a marzo, hacen mucho más agradable cualquier asiento al aire libre o en el patio; en cambio, quien visite la ciudad en verano hará bien en optar por el interior climatizado de la galería y llegar temprano, para evitar el calor del mediodía durante el trayecto desde el coche o el taxi.
 

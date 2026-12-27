@@ -66,7 +66,7 @@ faq:
   - q: How do I get to Springs Preserve from the Strip?
     a: It's about a 10-minute drive or rideshare west of the Strip to 333 S Valley View Blvd, with on-site parking. There's no direct Strip monorail or light-rail connection, so a car, taxi, or rideshare is the practical option.
   - q: What days is Springs Preserve closed?
-    a: It's closed all day Tuesday and Wednesday. It's open 9am–4pm Monday, Thursday, Friday, Saturday, and Sunday, so check that schedule before you plan your visit.
+    a: It's closed on Tuesdays, Wednesdays, Thanksgiving and Christmas Day. The Nevada State Museum also closes on New Year's Day. Opening hours are from 9am to 4pm Thursday to Monday, with last admission to both the Preserve and the Nevada State Museum at 3pm.
   - q: How long should I plan for a visit?
     a: Budget 3–4 hours to properly cover the outdoor trails, botanical gardens, and both museums. If you're short on time, an hour is enough to walk the wetlands trail and gardens alone.
   - q: When is the best time to go to avoid crowds?
@@ -74,7 +74,7 @@ faq:
   - q: Is Springs Preserve good to visit in summer?
     a: The trails are mostly unshaded, so summer afternoons (often over 38°C/100°F) can be tough going. Spring and fall, or an early-morning summer visit right at opening, make for a far more comfortable walk.
 aiGenerated: true
-updatedDate: '2026-12-26'
+updatedDate: '2026-12-28'
 ---
 ## Why go
 
@@ -94,14 +94,14 @@ Indoors, the Nevada State Museum covers natural history and statehood with real 
 
 ## When to go
 
-Springs Preserve keeps a tighter schedule than most Vegas attractions, so check the current hours before you go, since it isn't open every day. Build your visit around those hours first, nothing is worse than driving out only to find the gates shut. On Mondays, Thursdays, and Fridays, arriving right at opening is the single best move: the trails are shaded and cool, the light is soft for photos over the wetlands, and you'll beat the midday crowds through the museum entrances.
+Springs Preserve opens from 9am to 4pm Thursday to Monday, with last admission to both the Preserve and the Nevada State Museum at 3pm. The whole Preserve closes on Thanksgiving and Christmas Day, and the Nevada State Museum also closes on New Year's Day. On Mondays, Thursdays, and Fridays, arriving right at opening is the single best move: the trails are shaded and cool, the light is soft for photos over the wetlands, and you'll beat the midday crowds through the museum entrances.
 
-Because it's outdoors and largely unshaded once the sun climbs, this is also a spring or fall visit if you have the choice, summer afternoons in the low desert regularly push past 38°C (100°F), and the trails offer little relief from it after mid-morning.
+Because it's outdoors and largely unshaded once the sun climbs, visit in spring or fall if you have the choice. Summer afternoons in the low desert regularly push past 38°C (100°F), and the trails offer little relief from the heat after mid-morning.
 
 ## How to visit like a local
 
 This is a popular, well-reviewed attraction rather than a quiet find, so the smartest local move is timing, not secrecy. Arrive as close to opening as you can, especially on a Monday, Thursday, or Friday, since the busy stretch starts at 10am and there's no quiet late-afternoon lull to wait for. Wear real walking shoes (the outdoor loop covers uneven, sun-exposed ground), and bring water even in cooler months, since shade is patchy.
 
-Tickets and any café purchases are handled by card as easily as cash, so there's no need to plan around cash-only spots. Budget the better part of a morning or afternoon: rushing the outdoor trails to "do" the museums too, or vice versa, is the most common visitor mistake here. Pick one focus per visit, or set aside a full 3–4 hours to do both properly.
+The Preserve is cashless, so bring a debit or credit card or use a mobile wallet for tickets and café purchases. Budget the better part of a morning or afternoon: rushing the outdoor trails to "do" the museums too, or vice versa, is the most common visitor mistake here. Pick one focus per visit, or set aside a full 3–4 hours to do both properly.
 
-If you only have an hour, skip straight to the wetlands trail and demonstration gardens, they capture the site's core idea, the improbable water that built Las Vegas, better than anything indoors.
+If you only have an hour, skip straight to the wetlands trail and demonstration gardens. They capture the site's core idea, the improbable water that built Las Vegas, better than anything indoors.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: saadiyat-island-hudayriyat-island
-srcHash: 'fce83a92afa8'
+srcHash: '81a5553217bd'
 title: 'Isla Hudayriyat: Guía de viaje de Abu Dabi (4,7★)'
 description: 'A veinte minutos en coche al sur del centro de Abu Dabi, la isla Hudayriyat es el gran parque de recreo al aire libre de la ciudad, con un circuito asfaltado para bicicleta y running, clubes de playa, deportes acuáticos y cafeterías repartidos por un extenso tramo de costa ganada al mar. 4,7★ (2.580 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: A veinte minutos en coche al sur del centro de Abu Dabi, la isla Hudayriyat es el gran parque de recreo al aire libre de la ciudad, con un circuito asfaltado para bicicleta y running, clubes de playa, deportes acuáticos y cafeterías repartidos por un extenso tramo de costa ganada al mar. Está abierta las 24 horas, así que las mañanas antes de las 8:00 o las horas más frescas del atardecer son ideales para hacer ejercicio, mientras que los clubes de playa mantienen horario diurno. Conviene reservar entre dos y cuatro horas como mínimo, más si se recorre el circuito completo en bicicleta o si se decide quedarse hasta la puesta de sol.
@@ -50,7 +50,7 @@ Hudayriyat nunca cierra —está abierta las 24 horas todos los días de la sema
 
 Los meses más frescos, de noviembre a marzo, son el momento ideal para pasar toda una tarde al aire libre. Incluso en verano, dar unas vueltas al amanecer en el circuito de bicicletas o pasear por la playa tras la puesta de sol resulta realmente agradable.
 
-Las mañanas entre semana son notablemente más tranquilas que los viernes y sábados, cuando familias y grupos deportivos llenan el circuito y las zonas de playa.
+Las mañanas entre semana son notablemente más tranquilas que los sábados y domingos, cuando familias y grupos deportivos llenan el circuito y las zonas de playa.
 
 ## Cómo visitarla como un local
 

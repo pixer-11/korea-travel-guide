@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: york-black-wheat-club
-srcHash: 'ffe8ef7b53e1'
+srcHash: 'a55f9cab6c4a'
 title: 'Black Wheat Club: dónde comer en York (4.9★)'
 description: En el número 52 de Fossgate, una de las calles de York con más restaurantes independientes y a pocos minutos a pie de los Shambles, se encuentra Black Wheat Club, un restaurante de precio medio con 4.9★ (344 reseñas). Opiniones de los visitantes, horarios y consejos.
-quickAnswer: Black Wheat Club es un restaurante de precio medio situado en el 52 de Fossgate, una de las mejores calles de York para comer en locales independientes, a pocos minutos a pie de los Shambles. Abre durante el día todos los días salvo los martes, mientras que las cenas, de 6pm a 11pm, se sirven únicamente de jueves a sábado. Conviene consultar la carta antes de ir y reservar si se quiere mesa un sábado por la noche.
+quickAnswer: Black Wheat Club es un restaurante de precio medio situado en el 52 de Fossgate, una de las mejores calles de York para comer en locales independientes, a pocos minutos a pie de los Shambles. Abre durante el día todos los días salvo los martes y sirve cenas los jueves de 6pm a 11pm y los viernes y sábados de 5pm a 11pm. Conviene consultar la carta antes de ir y reservar si se quiere mesa un sábado por la noche.
 faq:
   - q: ¿Sirve Black Wheat Club cenas todas las noches?
-    a: No. El servicio nocturno, de 6pm a 11pm, solo funciona jueves, viernes y sábado. Lunes, miércoles y domingo abre únicamente de día (de 9am a 3pm), y los martes permanece cerrado todo el día.
+    a: No. El servicio nocturno funciona los jueves de 6pm a 11pm y los viernes y sábados de 5pm a 11pm. El servicio de día es de 8:30am a 3pm todos los días salvo los martes, que cierra, y los sábados, que abre de 8:30am a 4pm. La cocina cierra 30 minutos antes de que termine cada servicio.
   - q: ¿Dónde se encuentra Black Wheat Club en York?
     a: En 52 Fossgate, York YO1 9TF, una calle llena de restaurantes que baja desde Pavement hasta el río Foss. Está a pocos minutos a pie de los Shambles y a unos diez de la catedral de York (York Minster).
   - q: ¿Cómo se llega desde la estación de ferrocarril de York?
     a: 'Andando, en unos 15 a 20 minutos: hay que cruzar el centro en dirección este por el puente de Ouse o el de Lendal y seguir por Pavement. Como el centro es en gran parte peatonal, a quien vaya en coche le conviene usar un aparcamiento de las afueras del casco urbano o el aparcamiento disuasorio (Park & Ride).'
   - q: ¿Hace falta reservar?
-    a: Para las noches de jueves a sábado es aconsejable, puesto que solo se sirven cenas esas tres noches. Durante el día, la forma más sencilla de conseguir mesa sin esperar es llegar a la apertura de las 9am.
+    a: Para las noches de jueves a sábado es aconsejable, puesto que solo se sirven cenas esas tres noches. Durante el día, la forma más sencilla de conseguir mesa sin esperar es llegar a la apertura de las 8:30am.
   - q: ¿Qué hay cerca para completar la visita?
     a: El Merchant Adventurers' Hall está en la propia Fossgate. Los Shambles, el mercado de los Shambles y Clifford's Tower quedan a unos diez minutos a pie como mucho, y Walmgate Bar se alza al final de Walmgate.
 ---
@@ -28,12 +28,13 @@ Quienes descubren Black Wheat Club le otorgan siempre muy buenas valoraciones. A
 
 Todo depende del horario. El servicio de día y el de noche son turnos independientes, y el nocturno solo funciona tres noches por semana.
 
-- **Lunes, miércoles y domingo:** solo de 9am a 3pm
+- **Lunes, miércoles y domingo:** solo de 8:30am a 3pm
 - **Martes:** cerrado todo el día
-- **Jueves y viernes:** de 9am a 3pm y de 6pm a 11pm
-- **Sábado:** de 9am a 4pm y de 6pm a 11pm
+- **Jueves:** de 8:30am a 3pm y de 6pm a 11pm
+- **Viernes:** de 8:30am a 3pm y de 5pm a 11pm
+- **Sábado:** de 8:30am a 4pm y de 5pm a 11pm
 
-Los sábados el servicio de día se prolonga una hora más que el resto de la semana, lo que lo hace ideal para un almuerzo tardío. Para cenar, en cambio, hay que estar en York entre el jueves y el sábado. Quien se presente un lunes o un miércoles por la noche encontrará la puerta cerrada.
+Los sábados el servicio de día se prolonga una hora más que el resto de la semana, lo que lo hace ideal para un almuerzo tardío. La cocina cierra a las 2:30pm para el almuerzo (a las 3:30pm los sábados) y a las 10:30pm para la cena. Para cenar, en cambio, hay que estar en York entre el jueves y el sábado. Quien se presente un lunes o un miércoles por la noche encontrará la puerta cerrada.
 
 ## Cómo llegar al 52 de Fossgate
 
@@ -48,10 +49,10 @@ El centro es pequeño y en gran parte peatonal, de modo que a quien vaya en coch
 
 ## Comer en Fossgate sin sorpresas
 
-Es recomendable reservar para la cena. Como solo se sirve tres noches, las mesas de jueves a sábado son las primeras en agotarse, y los visitantes de fin de semana se disputan los mismos turnos. Durante el día, lo más sensato es llegar a la apertura de las 9am: así se evitan tanto la afluencia del mediodía como los grupos de autocar que se dirigen a la catedral.
+Es recomendable reservar para la cena. Como solo se sirve tres noches, las mesas de jueves a sábado son las primeras en agotarse, y los visitantes de fin de semana se disputan los mismos turnos. Durante el día, conviene llegar a la apertura de las 8:30am porque así se evitan tanto la afluencia del mediodía como los grupos de autocar que se dirigen a la catedral.
 
 En los restaurantes de York se paga habitualmente con tarjeta o sin contacto, y muchos locales no aceptan efectivo. En el servicio de mesa se suele dejar en torno a un diez por ciento de propina. Antes, eso sí, conviene comprobar si la cuenta ya incluye un cargo por servicio, algo que hacen muchos restaurantes del Reino Unido.
 
-Para tomar algo antes de cenar, los bares de Fossgate quedan a pocos pasos. Conviene organizarse en función de la apertura de las 6pm, ya que entre el final del servicio de día y el comienzo del nocturno no se sirve nada.
+Para tomar algo antes de cenar, los bares de Fossgate quedan a pocos pasos. Conviene organizarse en función de la apertura de las 6pm los jueves o de las 5pm los viernes y sábados, ya que entre el final del servicio de día y el comienzo del nocturno no se sirve nada.
 
 Los precios son de nivel medio para York. Lo mejor es consultar la carta para conocer los importes actuales antes de decidirse.

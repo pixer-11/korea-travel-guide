@@ -48,17 +48,17 @@ faq:
   - q: Do I need a guide just to visit headquarters?
     a: No, the lower nature trails around headquarters are open to walk independently. A licensed guide is only compulsory if you're climbing toward the summit.
   - q: What's the best time of day to visit?
-    a: Right at opening, 7am. Cloud typically rolls in by mid-to-late morning and can hide the summit and mist over the trails by afternoon.
+    a: Arrive at 7am for the trails and mountain views. The Botanical Garden opens daily from 9am to 4pm. Cloud typically rolls in by mid-to-late morning and can hide the summit and mist over the trails by afternoon.
   - q: Is Kinabalu Park Headquarters open every day?
     a: Yes, it's open daily from 7am to 5pm, with no listed weekly closure, but confirm current hours before a long trip out, since schedules can shift seasonally.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-12'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
 
-You feel the temperature drop before you see anything. The road climbs out of the lowland heat of Kota Kinabalu, the windows fog slightly, and by the time you step out of the car at park headquarters the air has that damp, cool, pine-and-moss smell of highland forest. This is the administrative and visitor heart of Kinabalu Park, a UNESCO World Heritage Site built around Southeast Asia's highest peak.
+You feel the temperature drop before you see anything. The road climbs out of the lowland heat of Kota Kinabalu, the windows fog slightly, and by the time you step out of the car at park headquarters the air has that damp, cool, pine-and-moss smell of highland forest. This is the administrative and visitor heart of Kinabalu Park, a UNESCO World Heritage Site built around Malaysia's highest peak.
 
 Even if you're not climbing the mountain, headquarters itself is worth the trip. Boardwalk trails loop through montane forest thick with pitcher plants, orchids, and moss-draped trees, and on a clear morning the granite summit looms directly overhead.
 
@@ -74,17 +74,17 @@ The park gate and headquarters area are a short walk or shuttle ride apart, so b
 
 ## What to see and do
 
-Headquarters is where you register, arrange guides, and pick up trail maps. A cluster of short, well-marked nature trails threads through the surrounding forest, each taking 30 minutes to 2 hours round trip.
+Headquarters is where you register, meet your guide, and pick up trail maps. A cluster of short, well-marked nature trails threads through the surrounding forest, each taking 30 minutes to 2 hours round trip.
 
 - **Silau-Silau Trail**: a gentle loop along a forest stream, good for spotting pitcher plants.
 - **Liwagu Trail**: longer and quieter, following the river with mountain views on clear days.
 - **Botanical Garden**: a compact, guided walk-through introduction to Kinabalu's plant diversity, useful if you're short on time.
 
-If you're attempting the summit, this is also where climbing permits, mandatory guides, and mountain guesthouse bookings are arranged, that process should be sorted well in advance, ideally before you even leave Kota Kinabalu, since climber numbers are capped daily.
+If you're attempting the summit, you need a climbing permit, a registered guide and a bed at one of the mountain lodges, all booked through Sabah Parks well in advance, ideally before you even leave Kota Kinabalu, since climber numbers are capped daily.
 
 ## When to go
 
-The park opens at 7am and closes at 5pm every day of the week. Mornings are consistently the best window: cloud tends to roll in by mid-to-late morning, hiding the summit and turning the trails misty rather than scenic.
+The park opens at 7am and closes at 5pm every day of the week. The Botanical Garden opens daily from 9am to 4pm. Mornings are consistently the best window: cloud tends to roll in by mid-to-late morning, hiding the summit and turning the trails misty rather than scenic.
 
 Aim to arrive as close to opening as your transport allows. The dry season, roughly March to August, gives better odds of clear mountain views, though this is rainforest. Expect showers any time of year.
 

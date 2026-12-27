@@ -1,12 +1,12 @@
 ---
 lang: es
 slug: seattle-pike-place-market
-srcHash: 'fdc2d1394960'
+srcHash: 'ba6fd7eeeae2'
 title: 'Pike Place Market: dónde comer en Seattle'
 description: 'Olvídese de las multitudes que van a ver el lanzamiento de pescado y dedique su tiempo a comer por todo Pike Place Market: pruebe un piroshky en Piroshky Piroshky, un cóctel de cangrejo o salmón en las pescaderías de la galería principal, una rosquilla recién hecha en Daily Dozen y termine con una sopa de almejas servida en un cuenco de pan.'
-quickAnswer: 'Olvídese de las multitudes que van a ver el lanzamiento de pescado y dedique su tiempo a comer por todo Pike Place Market: pruebe un piroshky en Piroshky Piroshky, un cóctel de cangrejo o salmón en las pescaderías de la galería principal, una rosquilla recién hecha en Daily Dozen y termine con una sopa de almejas servida en un cuenco de pan. Conviene ir un día laborable por la mañana (entre las 8:30 y las 10:00) para evitar los autobuses turísticos, y reservar de dos a tres horas para comer, curiosear y acercarse al Starbucks original y al Gum Wall, que están cerca.'
+quickAnswer: 'Olvídese de las multitudes que van a ver el lanzamiento de pescado y dedique su tiempo a comer por todo Pike Place Market: pruebe un piroshky en Piroshky Piroshky, un cóctel de cangrejo o salmón en las pescaderías de la galería principal, una rosquilla recién hecha en Daily Dozen y termine con una sopa de almejas servida en un cuenco de pan. Conviene ir un día laborable por la mañana (entre las 8:30 y las 10:00) para evitar los autobuses turísticos, y reservar de dos a tres horas para comer, curiosear y acercarse al histórico Starbucks y al Gum Wall, que están cerca.'
 faq:
-  - q: ¿Cuál es el plato imprescindible en Pike Place Market?
+  - q: ¿Cuáles son los platos imprescindibles en Pike Place Market?
     a: Los dos clásicos más recomendados son un piroshky salado de Piroshky Piroshky y un cóctel de cangrejo de alguno de los puestos de pescaderos; ambos se comen rápido y de pie.
   - q: ¿Cómo se llega a Pike Place Market en transporte público?
     a: Tome el tren ligero Link o un autobús hasta la estación Westlake y camine unos 10 minutos por Pike Street hasta la entrada del mercado, en la esquina de 1st y Pike.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuándo hay menos gente en el mercado?
     a: Las mañanas de días laborables, aproximadamente entre las 8:30 y las 10:00, antes de que lleguen los grupos turísticos y los pasajeros de cruceros; los fines de semana concentran las mayores multitudes, sobre todo el sábado.
   - q: ¿El mercado es solo para turistas o también compran allí los habitantes de Seattle?
-    a: Es un mercado de agricultores y pescaderos en funcionamiento desde 1907, y los vecinos de la ciudad siguen comprando allí a diario productos frescos, flores y pescado, especialmente temprano por la mañana.
+    a: Es un mercado de agricultores y pescaderos en funcionamiento desde 1907, y los vecinos de la ciudad siguen comprando allí productos frescos, flores y pescado, especialmente temprano por la mañana.
 ---
 
 ## Por qué Pike Place Market es un destino gastronómico y no solo un mercado
@@ -37,19 +37,18 @@ Desde allí, el mercado se extiende por la galería principal, los niveles infer
 - **Daily Dozen Doughnuts**, mini rosquillas tipo bizcocho que se fríen al momento y se espolvorean con azúcar canela o azúcar glas; un capricho del mercado que se repite desde hace generaciones.
 - **Pike Place Chowder**, con una fila constante que tiene su razón de ser: el pedido clásico es la sopa de almejas servida en un cuenco de pan de masa madre, y la cola avanza más rápido de lo que parece.
 - **Beecher's Handmade Cheese**, célebre por sus macarrones con queso "World's Best", elaborados con queso propio que se puede ver hacerse a través de los ventanales delanteros, donde trabajan los queseros.
-- **Ellenos Real Greek Yogurt**, un yogur espeso con toppings de compota de fruta, una opción más ligera frente a tanta propuesta frita o cremosa alrededor.
 
 Para llevar fruta o verdura, los puestos de agricultores de la galería principal (sobre todo hacia el extremo norte) venden cerezas y manzanas de Washington, además de flores por ramo, ideales para un picnic en las escalinatas frente al malecón.
 
 ## Cuándo ir y cuánto tiempo quedarse
 
-Las mañanas de días laborables, aproximadamente entre las 8:30 y las 10:00, son el mejor momento, antes de que lleguen los grupos de cruceros y de excursiones a media mañana. Los fines de semana concentran las mayores multitudes, en especial el sábado. Conviene calcular entre dos y tres horas para comer algunas cosas pequeñas, curiosear los puestos de artesanía y las librerías, y salir a ver a los artistas callejeros en los puntos autorizados para actuar, señalados con círculos pintados en el pavimento.
+Las mañanas de días laborables, aproximadamente entre las 8:30 y las 10:00, son el mejor momento, antes de que lleguen los grupos de cruceros y de excursiones a media mañana. Los fines de semana concentran las mayores multitudes, en especial el sábado. El mercado solo cierra el Día de Acción de Gracias y el día de Navidad. Conviene calcular entre dos y tres horas para comer algunas cosas pequeñas, curiosear los puestos de artesanía y las librerías, y salir a ver a los artistas callejeros en los puntos autorizados para actuar, señalados con círculos pintados en el pavimento.
 
 El verano (de junio a septiembre) ofrece la mayor variedad de productos frescos y más horas de luz para disfrutar las vistas frente al mercado, aunque también trae las multitudes más densas; el otoño avanzado y el invierno son más tranquilos y perfectos para disfrutar la sopa de almejas con el frío como aliado.
 
 ## Alrededores y consejos prácticos
 
-El local original de **Starbucks**, de 1971, está justo enfrente de la entrada principal, en Pike Place. Hay que esperar fila, pero más para hacerse una foto que para tomar café. El **Gum Wall** queda a solo una cuadra cuesta abajo, en Post Alley, un desvío rápido de unos cinco minutos. La propia Post Alley tiene bares y restaurantes más tranquilos, ideales si la galería principal resulta agobiante.
+Al **Starbucks** del número 1912 de Pike Place se lo suele llamar el local original, pero el primero abrió en 1971 a media cuadra de allí. Hay que esperar fila, pero más para hacerse una foto que para tomar café. El **Gum Wall** queda a solo una cuadra cuesta abajo, en Post Alley, un desvío rápido de unos cinco minutos. La propia Post Alley tiene bares y restaurantes más tranquilos, ideales si la galería principal resulta agobiante.
 
 La mayoría de los puestos aceptan tanto efectivo como tarjeta, aunque los vendedores más pequeños a veces prefieren efectivo, así que conviene llevar billetes pequeños.
 

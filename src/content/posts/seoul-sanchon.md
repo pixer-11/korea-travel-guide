@@ -24,28 +24,28 @@ gallery:
 place:
   id: ChIJYY2vctGjfDURVRwnLTU_rhM
   name: Sanchon
-  address: '30-13 Insadong-gil, Jongno District, Seoul, South Korea'
+  address: 30-13 Insadong-gil, Jongno District, Seoul, South Korea
   rating: 4
   userRatingsTotal: 755
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=1418140430291639381&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=1418140430291639381&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 37.5737828
   lng: 126.98606240000001
   phone: +82 2-735-0312
-  openingHours:
-    - 'Monday: 11:30 AM – 11:00 PM'
-    - 'Tuesday: 11:30 AM – 11:00 PM'
-    - 'Wednesday: 11:30 AM – 11:00 PM'
-    - 'Thursday: 11:30 AM – 11:00 PM'
-    - 'Friday: 11:30 AM – 11:00 PM'
-    - 'Saturday: 11:30 AM – 11:00 PM'
-    - 'Sunday: 11:30 AM – 11:00 PM'
   priceLevel: 2
+  openingHours:
+    - 'Monday: 11:30 AM – 9:00 PM'
+    - 'Tuesday: 11:30 AM – 9:00 PM'
+    - 'Wednesday: 11:30 AM – 9:00 PM'
+    - 'Thursday: 11:30 AM – 9:00 PM'
+    - 'Friday: 11:30 AM – 9:00 PM'
+    - 'Saturday: 11:30 AM – 9:00 PM'
+    - 'Sunday: 11:30 AM – 9:00 PM'
+  hoursSource: https://sanchon.orwst.com/en
 tags:
   - seoul
   - temple cuisine
-quickAnswer: Sanchon is a temple-food restaurant tucked down a narrow alley off Insadong-gil in central Seoul, serving a fixed-course, no-meat, no-garlic/onion menu inspired by Buddhist monastic cooking. Go hungry and unhurried. A meal runs 90 minutes to two hours with 10-20 small dishes plus rice and soup. Reserve ahead if you can, dress code is casual, and pair it with an afternoon walking Insadong's craft and tea shops.
+quickAnswer: Sanchon is a temple-food restaurant tucked down a narrow alley off Insadong-gil in central Seoul, serving a fixed-course, no-meat, no-garlic/onion menu inspired by Buddhist monastic cooking. Go hungry and unhurried. A meal runs 90 minutes to two hours, with anywhere from ten to over twenty small plates. Reserve ahead if you can. The dress code is casual, and you can pair the meal with an afternoon browsing Insadong's craft and tea shops.
 faq:
   - q: How do I get to Sanchon by subway?
     a: Take Line 3 to Anguk Station, exit 6, then walk about 5-7 minutes south down Insadong-gil; Jonggak Station on Line 1 is a 10-minute walk from the north end of Insadong.
@@ -59,7 +59,7 @@ faq:
     a: Insadong-gil's craft shops and Ssamziegil market are right outside, and Jogyesa Temple is a short walk away, offering context for the Buddhist temple cuisine served at Sanchon.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-17'
+updatedDate: '2026-12-28'
 ---
 
 ## Why Sanchon is worth seeking out
@@ -76,13 +76,13 @@ The restaurant itself sits down a narrower side alley off the main street, in a 
 
 ## What to expect at the table
 
-Sanchon operates on set course menus rather than à la carte ordering, you typically choose a tier (the courses scale up in the number of dishes and elaborateness) and everything arrives sequentially over the course of the meal. Expect anywhere from ten to over twenty small plates: fresh and pickled wild greens, mushroom dishes, tofu prepared multiple ways, rice porridge to start, doenjang-guk or similar soybean-paste soup, and often a dessert of sujeonggwa (cinnamon-persimmon punch) or a rice cake.
+Sanchon offers set menus rather than à la carte ordering. You typically choose a tier, with more dishes and more elaborate cooking at higher tiers, and the dishes arrive one after another. Expect anywhere from ten to over twenty small plates: fresh and pickled wild greens, mushroom dishes, tofu prepared multiple ways, rice porridge to start, doenjang-guk or similar soybean-paste soup, and often a dessert of sujeonggwa (cinnamon-persimmon punch) or a rice cake.
 
 Traditional Korean folk music or occasional live performance has historically been part of the evening seating, adding a ceremonial, slow-dining atmosphere distinct from Insadong's more casual cafés. Because the food is entirely plant-based and free of the "five pungent roots," it also draws vegan and vegetarian travelers who otherwise find Korean menus heavy on meat, fish sauce, or shrimp-based condiments, though it's worth confirming with staff on any dish if you have a strict allergy or dietary need, since preparations can vary.
 
 ## Best time to go and how long to stay
 
-Plan for at least 90 minutes; a full course with unhurried pacing can run close to two hours, so this isn't a quick lunch stop between shopping. Early evening is the classic time, especially if the restaurant has any scheduled music or performance seating for that visit, but a mid-afternoon lunch course is typically shorter and calmer. Reservations are strongly advised, particularly on weekends when Insadong sees heavy foot traffic and tour groups.
+Plan for at least 90 minutes; a full course with unhurried pacing can run close to two hours, so this isn't a quick lunch stop between shopping. Early evening is the classic time, especially if the restaurant has any scheduled music or performance seating for that visit, but a mid-afternoon lunch course is typically shorter and calmer. Reservations are strongly advised, particularly on weekends when Insadong sees heavy foot traffic and tour groups. Sanchon opens daily from 11:30am to 9pm, with last orders at 8pm.
 
 Prices and exact set-menu tiers shift over time, so confirm current course pricing and reservation policy directly before visiting rather than relying on older listings.
 
@@ -90,4 +90,4 @@ Prices and exact set-menu tiers shift over time, so confirm current course prici
 
 Insadong-gil itself rewards a slow wander before or after the meal: Ssamziegil market for design and craft stalls, Jogyesa Temple a short walk northwest for a look at the working Buddhist temple that contextualizes the cuisine you just ate, and dozens of traditional tea houses (jeontong-chatjip) for a post-meal cup of omija tea or citron tea. Because the food is rich in fermented and mountain-vegetable flavors rather than salt or heavy seasoning, it pairs well with a simple walk afterward rather than more food.
 
-Cash and card are generally both accepted, but Sanchon's set-course format means little on-the-fly customization, come ready to eat what's served, in sequence, rather than browsing a menu.
+Cash and card are generally both accepted, but Sanchon's set courses leave little room for changes. Come ready to eat what's served in sequence rather than browse a menu.

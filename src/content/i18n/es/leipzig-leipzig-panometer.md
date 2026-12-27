@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: leipzig-leipzig-panometer
-srcHash: 'b6ee5f604a01'
+srcHash: '552073653428'
 title: 'Panometer de Leipzig: guía de viaje (4.5★)'
 description: El Panometer de Leipzig ocupa un antiguo gasómetro de ladrillo en Richard-Lehmann-Straße 114, en Leipzig-Süd. Con 4.5★ (9,809 reseñas), reunimos aquí opiniones de visitantes, horarios y consejos.
-quickAnswer: En Leipzig-Süd, concretamente en Richard-Lehmann-Straße 114, un antiguo gasómetro de ladrillo alberga el Panometer de Leipzig. En su interior, el artista Yadegar Asisi despliega un panorama de 360 grados sobre todo el muro circular, que se contempla desde una torre mirador situada en el centro. Entre semana reina la calma de 10am a 5pm. Los fines de semana conviene evitar la franja de 11am–4pm y llegar justo a la apertura, a las 10am.
+quickAnswer: En Leipzig-Süd, concretamente en Richard-Lehmann-Straße 114, un antiguo gasómetro de ladrillo alberga el Panometer de Leipzig. En su interior, el artista Yadegar Asisi despliega un panorama de 360 grados sobre todo el muro circular, que se contempla desde una torre mirador situada en el centro. Entre semana reina la calma desde las 10am hasta las 4pm, hora de la última admisión. Los fines de semana conviene evitar la franja de 11am–4pm y llegar justo a la apertura, a las 10am.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Panometer de Leipzig?
-    a: Entre semana hay calma de 10am a 5pm. Los fines de semana, la franja más tranquila es justo al abrir, de 10am–11am, mientras que conviene evitar el tramo de 11am–4pm, el de mayor afluencia.
+    a: Entre semana hay calma desde las 10am hasta las 4pm, hora de la última admisión. El Panometer abre normalmente todos los días de 10am a 5pm, cierra en Nochebuena y abre de 10am a 3pm en Nochevieja. Los fines de semana, la franja más tranquila es justo al abrir, de 10am–11am, mientras que conviene evitar el tramo de 11am–4pm, el de mayor afluencia.
   - q: ¿Cuánto tiempo hay que dedicar al Panometer?
     a: Calcule entre 90 minutos y dos horas. Ese tiempo basta para recorrer la exposición de la planta baja y contemplar desde la torre mirador al menos un ciclo completo de luz, del día a la noche.
   - q: ¿Cómo se llega desde la estación central de Leipzig (Leipzig Hauptbahnhof)?
@@ -35,9 +35,9 @@ La entrada se hace por una exposición que rodea la planta baja. Allí, mediante
 
 ## Cuándo ir y cómo entrar
 
-La afluencia sigue un patrón muy claro. Entre semana hay tranquilidad durante toda la franja de 10am–5pm, de modo que una mañana de martes o miércoles es la opción más cómoda. Los fines de semana, en cambio, el cilindro se llena entre las 11am y las 4pm y las escaleras de la torre se abarrotan. Si solo puede ir en sábado o domingo, llegue justo a la apertura, a las 10am, y disfrutará de un rato casi en solitario.
+La afluencia sigue un patrón muy claro. Entre semana hay tranquilidad desde las 10am hasta las 4pm, hora de la última admisión, de modo que una mañana de martes o miércoles es la opción más cómoda. Los fines de semana, en cambio, el cilindro se llena entre las 11am y las 4pm y las escaleras de la torre se abarrotan. Si solo puede ir en sábado o domingo, llegue justo a la apertura, a las 10am, y disfrutará de un rato casi en solitario.
 
-Los horarios varían según la temporada. Antes de salir, compruébelos en la web oficial junto con el precio actual de las entradas. La mayoría de los visitantes compra la entrada por internet y la muestra en el móvil al llegar. En Alemania el efectivo sigue pesando más que en muchos otros países, así que lleve algunos euros por si acaso.
+El Panometer abre normalmente todos los días de 10am a 5pm, con última admisión a las 4pm. Cierra en Nochebuena y abre de 10am a 3pm en Nochevieja. La mayoría de los visitantes compra la entrada por internet y la muestra en el móvil al llegar. En Alemania el efectivo sigue pesando más que en muchos otros países, así que lleve algunos euros por si acaso.
 
 Conviene respetar ciertas costumbres del lugar. Antes de ocupar un sitio junto a la barandilla, deje que los demás terminen su foto, y baje la voz cuando se atenúen las luces. Como acuden muchas familias con niños, las plataformas inferiores suelen estar concurridas; quien busque silencio lo encontrará en la más alta.
 

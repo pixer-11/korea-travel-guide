@@ -63,7 +63,7 @@ faq:
     a: Plaza Mayor, Puerta del Sol, and the Teatro Real/Ópera area are all within a 5-10 minute walk, making this an easy add-on to a Centro sightseeing route.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-15'
+updatedDate: '2026-12-28'
 ---
 
 You smell it before you see it: hot oil and scorched sugar drifting out of a narrow, glass-roofed passage that most people would walk straight past. Pasadizo de San Ginés is barely wide enough for two people to pass, wedged between Calle Mayor and Calle del Arenal, and at its far end sits a chocolatería that's been frying churros since 1894. The tiled floor, the marble-topped tables, the brass rails on the counter. None of it has been prettied up for Instagram, and it doesn't need to be.
@@ -82,18 +82,18 @@ There's no dedicated sign from the main street. Look for the crowd and the narro
 
 ## What to eat
 
-Order is simple: chocolate con churros, or swap in porras for something with more bite and less oil-soaked give. Some regulars order a "mixto," alternating between both. Portions are built for sharing or for one very committed dessert. Nothing on the short menu strays far from this. It's a one-trick establishment, and the trick is very good.
+Ordering is simple. Go for chocolate con churros, or swap in porras for something with more bite and less oil-soaked give. Some regulars order a "mixto," alternating between both. Portions are built for sharing or for one very committed dessert. Nothing on the short menu strays far from this. It's a one-trick establishment, and the trick is very good.
 
 ## When to go
 
-Because it never closes (this is one of the few Madrid institutions open 24 hours, every day of the week) the timing question isn't about hours, it's about crowds. Being one of the most reviewed food stops in the country, San Ginés rarely has an empty room. Weekend afternoons and early evenings pull the heaviest tourist traffic, with lines spilling into the passage itself.
+San Ginés is open 24 hours every day of the week, so the main thing to consider when planning your visit is the crowds. Being one of the most reviewed food stops in the country, San Ginés rarely has an empty room. Weekend afternoons and early evenings pull the heaviest tourist traffic, with lines spilling into the passage itself.
 
-Locals and clubgoers have long used it as a 2am or 3am stop after a night out, which is oddly one of the more atmospheric times to go, the room fills with a different crowd, loud and unbothered by the hour. Weekday mid-mornings, roughly 10am to noon, tend to be calmer if you'd rather sit than queue.
+Locals and clubgoers have long used it as a 2am or 3am stop after a night out. It's oddly one of the more atmospheric times to go, as the room fills with a different crowd, loud and unbothered by the hour. Weekday mid-mornings, roughly 10am to noon, tend to be calmer if you'd rather sit than queue.
 
 ## How to visit like a local
 
 Skip the idea that this is an undiscovered spot. It isn't, and everyone in Madrid knows it, which is exactly why timing your visit matters more than finding it. If you want a table without a wait, come on a weekday morning before the lunch crowd builds, or after midnight when the queue outside thins even as the room inside stays lively.
 
-Waiters will often seat you first and take your order once you're settled; you don't need to flag anyone down aggressively, just make eye contact and wait a beat. Payment is by card or cash, and it's standard to leave small change rather than a large tip. Order in Spanish if you can ("un chocolate con churros, por favor") though menus and staff are used to English-speaking visitors.
+Order and pay at the counter first, then collect your ticket, find a table and hand the ticket to a waiter. Payment is by card or cash, and it's standard to leave small change rather than a large tip. Order in Spanish if you can ("un chocolate con churros, por favor") though menus and staff are used to English-speaking visitors.
 
 The mistake most first-timers make is treating it like a sit-and-linger café; tables turn quickly here, especially when there's a line, so eat, enjoy, and free up your seat rather than nursing the last inch of chocolate for half an hour. And don't overthink the order. This is a one-dish house, and the dish is the reason it has lasted since 1894.

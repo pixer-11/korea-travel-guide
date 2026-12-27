@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: puerto-iguazu-museo-imagenes-de-la-selva
-srcHash: '36bb07647579'
+srcHash: '7246556abdc2'
 title: 'Museo Imágenes de la Selva: guía de viaje de Puerto Iguazú'
 description: En Puerto Iguazú (Argentina), el Museo Imágenes de la Selva es un museo pequeño y con pocas reseñas, dedicado a la selva misionera que rodea la ciudad.
 quickAnswer: En Puerto Iguazú (Argentina), el Museo Imágenes de la Selva es un museo pequeño y con pocas reseñas, dedicado a la selva misionera que rodea la ciudad. Abre todos los días, de 9am a 5pm. Lo ideal es reservarle una visita breve en una jornada que no vaya a dedicar por completo a las Cataratas del Iguazú.
@@ -22,7 +22,7 @@ faq:
 
 El museo debe su nombre a la selva paranaense, el bosque atlántico de la provincia de Misiones. Esa selva llega hasta las mismas puertas de Puerto Iguazú, aunque la mayoría de los visitantes solo la contempla por la ventanilla del autobús camino de las cataratas.
 
-Son pocos quienes se acercan hasta aquí. El museo apenas ha reunido un número modesto de reseñas, eso sí, muy favorables, así que difícilmente coincidirá con un grupo organizado. Por eso supone un buen contrapunto al Parque Nacional Iguazú, cuyas pasarelas hacia la Garganta del Diablo se llenan a media mañana.
+Son pocos quienes se acercan hasta aquí. El museo apenas ha reunido un número modesto de reseñas, eso sí, muy favorables, así que difícilmente coincidirá con un grupo organizado. Por eso supone un buen contrapunto al Parque Nacional Iguazú, cuyas pasarelas se llenan a media mañana.
 
 Antes de ir, averigüe qué obras de la colección se exponen en este momento. Y, una vez allí, tómese el tiempo necesario para recorrerla con calma.
 

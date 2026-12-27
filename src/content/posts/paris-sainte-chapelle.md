@@ -15,78 +15,49 @@ heroImage:
 place:
   id: ChIJR3122B9u5kcRaCck3PlB9DM
   name: Sainte-Chapelle
-  address: '10 Bd du Palais, 75001 Paris, France'
+  address: 10 Bd du Palais, 75001 Paris, France
   rating: 4.6
   userRatingsTotal: 50767
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=3743689731647743848&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=3743689731647743848&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 48.855374999999995
   lng: 2.3449609
   phone: +33 1 53 40 60 80
-  openingHours:
-    - 'Monday: 9:00 AM – 7:00 PM'
-    - 'Tuesday: 9:00 AM – 7:00 PM'
-    - 'Wednesday: 9:00 AM – 7:00 PM'
-    - 'Thursday: 9:00 AM – 7:00 PM'
-    - 'Friday: 9:00 AM – 7:00 PM'
-    - 'Saturday: 9:00 AM – 7:00 PM'
-    - 'Sunday: 9:00 AM – 7:00 PM'
   busyness:
     updated: 2026-09-09T00:00:00.000Z
     weekdayQuiet:
       - 9
-      - 17
-      - 18
     weekdayBusy:
       - 13
       - 14
     weekendQuiet:
       - 9
       - 10
-      - 18
     weekendBusy:
       - 13
       - 14
       - 15
       - 16
     venueId: ven_4d4439426c50336b63436152636b3575394232323133524a496843
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - paris
   - historic site
-quickAnswer: >-
-  Sainte-Chapelle sits on the Île de la Cité at 10 Bd du Palais, inside the same
-  walled complex as the Palais de Justice, and it's busiest on weekends between
-  1pm and 5pm. Go right at opening (9am) on a sunny weekday for the stained
-  glass to actually glow. Plan on 45 minutes to an hour, and book a timed ticket
-  online since there's no separate "skip the line" gate.
+quickAnswer: Sainte-Chapelle sits on the Île de la Cité at 10 Bd du Palais, inside the same walled complex as the Palais de Justice, and it's busiest on weekends between 1pm and 5pm. Go right at opening (9am) on a sunny weekday for the stained glass to actually glow. It closes at 5pm from October to March and at 7pm from April to September. Plan on 45 minutes to an hour, and book a timed ticket online since there's no separate "skip the line" gate.
 faq:
   - q: How do I get to Sainte-Chapelle?
-    a: >-
-      Take Metro Line 4 to Cité station, a two-minute walk, or RER B/C to
-      Saint-Michel–Notre-Dame, about five minutes away. It's on Île de la Cité
-      at 10 Bd du Palais.
+    a: Take Metro Line 4 to Cité station, a two-minute walk, or RER B/C to Saint-Michel–Notre-Dame, about five minutes away. It's on Île de la Cité at 10 Bd du Palais.
   - q: When is the quietest time to visit?
-    a: >-
-      Crowd patterns show the site is quiet 9am–10am and 5pm–7pm on weekdays and
-      busy 1pm–3pm, but weekends specifically get heavy between 1pm and 5pm. A
-      weekday morning arrival is the safest bet to avoid the worst of it.
+    a: It's quietest from 9am to 10am on weekdays and busy from 1pm to 3pm, while weekends get heavy between 1pm and 5pm. From April to September, 5pm on a weekday is also a quiet time to arrive. A weekday morning arrival is the safest bet to avoid the worst of it. Sainte-Chapelle opens daily from 9am to 5pm from 1 October to 31 March and from 9am to 7pm from 1 April to 30 September, with last admission at 4:30pm and 6:30pm respectively. It closes on 1 January, 1 May and 25 December.
   - q: How much does it cost and do I need to book ahead?
-    a: >-
-      Check current prices on the official site before going, as they change; a
-      combined ticket with the Conciergerie next door is usually available.
-      Booking a timed slot online is strongly recommended over walking up.
+    a: Check current prices on the official site before going, as they change; a combined ticket with the Conciergerie next door is usually available. Booking a timed slot online is strongly recommended over walking up. Groups of eight or more must book in advance.
   - q: How long should I spend there?
-    a: >-
-      Most visitors need 45 minutes to an hour, including the security check at
-      the shared courtyard entrance with the Palais de Justice.
+    a: Most visitors need 45 minutes to an hour, including the security check at the shared courtyard entrance with the Palais de Justice.
   - q: What's nearby if I want to combine the visit?
-    a: >-
-      The Conciergerie is next door in the same complex, and Notre-Dame
-      Cathedral is a short walk east across the island.
+    a: The Conciergerie is next door in the same complex, and Notre-Dame Cathedral is a short walk east across the island.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-28'
+updatedDate: '2026-12-28'
 ---
 ## What you're actually looking at
 
@@ -100,11 +71,13 @@ Sainte-Chapelle shares its courtyard with the Palais de Justice, so there's an a
 
 - Nearest stop: Cité (Line 4), a two-minute walk
 - Also close: Saint-Michel–Notre-Dame (RER B/C), about 5 minutes
-- Open daily 9am–7pm; no early or late slots
-- Weekends run heavy 1pm–5pm; the calmest hours are 9am–10am and 5pm–7pm on quieter weekdays, so a weekday morning arrival is your best bet
+- Open daily from 9am to 5pm from 1 October to 31 March and from 9am to 7pm from 1 April to 30 September, with last admission 30 minutes before closing
+- Closed on 1 January, 1 May and 25 December
+- Weekends run heavy from 1pm to 5pm, so a quiet weekday morning from 9am to 10am is your best bet. From April to September, 5pm is also a calm time to arrive on weekdays
 - Buy timed tickets online in advance; the on-site queue for walk-ups can run 45+ minutes in season
+- Groups of eight or more must book ahead
 
-A combined ticket with the neighboring Conciergerie is usually available and worth it if you're doing both same day.
+A combined ticket with the neighbouring Conciergerie is usually available and worth it if you're visiting both on the same day.
 
 ## When to actually see the glass
 

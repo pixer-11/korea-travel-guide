@@ -53,32 +53,18 @@ quickAnswer: >-
   they sit along the same inland route.
 faq:
   - q: How do I get to the Philippine Tarsier Sanctuary from Tagbilaran?
-    a: >-
-      It's about 14 km inland in Corella, roughly 20–25 minutes by car, van, or
-      habal-habal (motorcycle taxi). There's no direct public bus, so most
-      visitors go by rented vehicle or as part of a private countryside tour.
+    a: It's about 14 km inland in Corella, roughly 20–25 minutes by car, van, or habal-habal (motorcycle taxi). There's no direct public bus, so most visitors go by rented vehicle or as part of a private countryside tour.
   - q: How long should I plan to spend there?
-    a: >-
-      The forest boardwalk loop takes 30–45 minutes at a relaxed pace; with the
-      entrance displays, most visits run under an hour.
+    a: The forest boardwalk loop takes 30–45 minutes at a relaxed pace; with the entrance displays, most visits run under an hour.
   - q: What's the best time of day to visit?
-    a: >-
-      Go early in the morning shortly after opening, before mid-morning tour
-      groups build up, and while the tarsiers are still settled and calm from
-      the night.
+    a: Go early in the morning shortly after opening, before mid-morning tour groups build up, and while the tarsiers are still settled and calm from the night.
   - q: Can I take photos of the tarsiers?
-    a: >-
-      Photos without flash are fine; flash photography and touching the animals
-      are strictly discouraged because tarsiers are extremely stress-sensitive
-      and can die from rough handling.
+    a: Photos without flash are fine, but flash photography and touching the animals aren't allowed because tarsiers are extremely sensitive to stress and can die from rough handling.
   - q: What else can I combine this with in one day?
-    a: >-
-      Loboc River (river cruise) and the Chocolate Hills in Carmen sit along the
-      same inland route, and Baclayon Church works well as a coastal stop on the
-      way back to Tagbilaran.
+    a: Loboc River (river cruise) and the Chocolate Hills in Carmen sit along the same inland route, and Baclayon Church works well as a coastal stop on the way back to Tagbilaran.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-28'
+updatedDate: '2026-12-28'
 ---
 ## Why this sanctuary, and not the roadside stalls
 
@@ -90,7 +76,7 @@ Tarsiers are among the smallest primates on earth, with a body barely bigger tha
 
 ## Getting there
 
-The sanctuary sits on Tarsier Sanctuary Road in Corella, a town in Bohol's interior roughly 14 kilometers from Tagbilaran City, the island's main hub and airport. Most visitors reach it by rented van, tricycle, or as one stop on a private countryside tour that also covers the Chocolate Hills, the Loboc River, and the old Baclayon Church, all of which lie along the same general inland circuit, making it easy to string together a half-day loop.
+The sanctuary sits on Tarsier Sanctuary Road in Corella, a town in Bohol's interior roughly 14 kilometers from Tagbilaran City, the island's main hub. Flights land at Bohol-Panglao International Airport, on neighboring Panglao Island. Most visitors reach the sanctuary by rented van or tricycle, or on a private countryside tour that takes in the Chocolate Hills and Loboc River inland before stopping at Baclayon Church on the coastal route back to Tagbilaran.
 
 There's no train or public bus that drops you at the gate; a habal-habal (motorcycle taxi) or arranged driver is the practical way in if you're not on a tour.
 
@@ -106,7 +92,7 @@ Tarsiers are nocturnal, so daytime visits mean you're watching them sleep, which
 
 ## How to visit like a local
 
-Because this sanctuary draws a heavy volume of tour vans in the mid-morning to early-afternoon window, arriving right at opening is the single best way to avoid clustering behind large groups on the narrow boardwalk. Guides work for tips rather than a fixed fee, so bring small peso bills in cash, card payment isn't the norm here. Speak in a low voice on the trail; tarsiers are acutely sound-sensitive, and loud groups are the main reason sightings sometimes go poorly.
+Because this sanctuary draws a heavy volume of tour vans in the mid-morning to early-afternoon window, arriving right at opening is the single best way to avoid clustering behind large groups on the narrow boardwalk. Guides work for tips rather than a fixed fee, so bring small peso bills. Card payment isn't the norm here. Speak in a low voice on the trail; tarsiers are acutely sound-sensitive, and loud groups are the main reason sightings sometimes go poorly.
 
 Never use flash photography or try to touch a tarsier, even if a guide seems relaxed about it (the animals can die from acute stress, and the sanctuary's rules exist because of past incidents at less careful facilities elsewhere on the island). The most common tourist mistake is confusing this sanctuary with roadside "tarsier viewing" stalls closer to Loboc; if you want the reserve model with genuine forest habitat, confirm you're headed specifically to Corella. Wear closed shoes; the path is dirt and can be uneven or muddy after rain.
 

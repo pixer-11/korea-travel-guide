@@ -24,24 +24,15 @@ gallery:
 place:
   id: ChIJo2QZEG3EyIARuHyQ4XC29RY
   name: Peppermill Restaurant and Fireside Lounge
-  address: '2985 Las Vegas Blvd S, Las Vegas, NV 89109, USA'
+  address: 2985 Las Vegas Blvd S, Las Vegas, NV 89109, USA
   rating: 4.5
   userRatingsTotal: 20852
   priceLevel: 2
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=1654429034065460408&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=1654429034065460408&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 36.1336884
   lng: -115.16328329999999
   phone: +1 702 735-4177
-  openingHours:
-    - 'Monday: 7:00 AM – 2:00 AM'
-    - 'Tuesday: 7:00 AM – 2:00 AM'
-    - 'Wednesday: 7:00 AM – 12:00 AM'
-    - 'Thursday: Open 24 hours'
-    - 'Friday: Open 24 hours'
-    - 'Saturday: Open 24 hours'
-    - 'Sunday: Open 24 hours'
   busyness:
     updated: 2026-07-30T00:00:00.000Z
     weekdayQuiet:
@@ -71,41 +62,50 @@ place:
       - 21
       - 22
     venueId: ven_595239324358345179487552414979453347455a51326f4a496843
+  openingHours:
+    - 'Monday: 7:00 AM – 2:00 AM'
+    - 'Tuesday: 7:00 AM – 2:00 AM'
+    - 'Wednesday: 7:00 AM – 2:00 AM'
+    - 'Thursday: Open 24 hours'
+    - 'Friday: Open 24 hours'
+    - 'Saturday: Open 24 hours'
+    - 'Sunday: Open 24 hours'
+  hoursSource: https://www.peppermilllasvegas.com/
 tags:
   - las vegas
   - local restaurant
-quickAnswer: Peppermill Restaurant and Fireside Lounge, at 2985 Las Vegas Blvd S, is a classic Strip diner-and-lounge combo best known for its fire-pit cocktail lounge and oversized portions. Go right at opening. 7am to 8am is the calmest window every day of the week, since the place is otherwise busy from mid-morning until nearly midnight on weekends. It's open 24 hours Thursday through Sunday, so a 2am booth is also a real option.
+quickAnswer: Peppermill Restaurant and Fireside Lounge, at 2985 Las Vegas Blvd S, is a classic Strip diner-and-lounge combo best known for its fire-pit cocktail lounge and oversized portions. Go at 7am. 7am to 8am is the calmest window every day of the week, since the place is otherwise busy from mid-morning until nearly midnight on weekends. It's open 24 hours Thursday through Sunday, so a 2am booth is also a real option.
 faq:
   - q: What are the quietest hours to visit?
     a: Foot-traffic data shows 7am–8am is the calmest window every day of the week, including weekends. Weekends stay busy from mid-morning until around 11pm, so avoid that stretch if you want a booth without waiting.
   - q: Is Peppermill open late or 24 hours?
-    a: Thursday through Sunday it's open 24 hours. Monday and Tuesday it runs 7am–2am, and Wednesday it closes earlier, at midnight. Check before planning a very late visit early in the week.
+    a: Thursday through Sunday it's open 24 hours. Monday to Wednesday it opens from 7am to 2am, with last seating at 1:15am.
   - q: How do I get to Peppermill without a car?
-    a: It's at 2985 Las Vegas Blvd S, across from the Fashion Show Mall and a short walk from Wynn, Encore, Treasure Island, and Circus Circus. Rideshare is the easiest option if you're coming from farther down the Strip.
+    a: It's at 2985 Las Vegas Blvd S on the east side of the Strip, next to Ross between Wynn and Resorts World, a short walk north from Wynn and Encore. Rideshare is the easiest option if you're coming from farther down the Strip.
   - q: Is it expensive?
     a: It's mid-range for the Strip, not a cheap diner, but well below the price of the resort tasting-menu restaurants nearby. Portions are large enough that sharing a plate is common.
   - q: Do I need a reservation for the Fireside Lounge?
-    a: No, it's walk-in seating. Since it's consistently very popular, going right at opening (7am) or later at night gives you the best shot at a booth by the fire pit without a wait.
+    a: No, it's walk-in seating. Since it's consistently very popular, going at 7am or later at night gives you the best shot at a booth by the fire pit without a wait.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-13'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
 
-You come to the Peppermill for the same reason people have come since the late 1970s: it's the last big free-standing coffee shop on the Strip that still feels like Vegas before the mega-resorts swallowed everything. Step off Las Vegas Boulevard, past the fake palm fronds and neon script sign, and the volume drops, the casino-floor clang gives way to dim lighting, mirrored ceilings, and a sunken cocktail lounge built around a fire pit ringed by water.
+You come to the Peppermill for the same reason people have come since it opened on 26 December 1972. It's the last big free-standing coffee shop on the Strip that still feels like Vegas before the mega-resorts swallowed everything. Step off Las Vegas Boulevard, past the fake palm fronds and neon script sign, and the volume drops. The casino-floor clang gives way to dim lighting, mirrored ceilings, and a sunken cocktail lounge built around a fire pit ringed by water.
 
-It's kitsch, but earnest kitsch, the kind that's been polished by four decades of regulars, bachelorette parties, and night-shift dealers coming off a double.
+It's kitsch, but earnest kitsch, the kind that's been polished by more than five decades of regulars, bachelorette parties, and night-shift dealers coming off a double.
 
 ## Getting there
 
-The address is 2985 Las Vegas Blvd S, roughly across from the Fashion Show Mall and a short walk south of the Wynn and Encore, on the west side of the Strip near Riviera Boulevard. There's no dedicated Strip monorail stop nearby, so most visitors either walk from a Strip hotel (it's about a 10–15 minute walk from Circus Circus or Treasure Island) or take a rideshare, traffic on the Boulevard can make even a short trip slow during peak hours, so budget extra time in the evening.
+The address is 2985 Las Vegas Blvd S on the east side of the Strip, next to Ross between Wynn and Resorts World, a short walk north of Wynn and Encore. There's no dedicated Strip monorail stop nearby, so most visitors either walk from a Strip hotel (it's about a 10–15 minute walk from Circus Circus or Treasure Island) or take a rideshare. Traffic on the Boulevard can make even a short trip slow during peak hours, so budget extra time in the evening.
 
 If you're driving, there's a surface parking lot behind the building, which is more convenient than hunting for Strip garage parking.
 
 ## What to eat (and drink)
 
-This is a diner at its core, so the menu leans into classic American comfort food: the Denver omelet and the corned beef hash are old standbys for breakfast, which is available essentially around the clock. Portions are famously huge, a single order of anything can comfortably feed two, and that generosity is a big part of the restaurant's reputation.
+This is a diner at its core, so the menu leans into classic American comfort food: the Denver omelet and the corned beef hash are old standbys for breakfast, which is available essentially around the clock. Portions are famously huge. A single order of anything can comfortably feed two, and that generosity is a big part of the restaurant's reputation.
 
 But the real draw for a lot of visitors is the Fireside Lounge attached to the dining room: a dark, low-slung cocktail bar with round leather booths, a reflection pool, and a gas fire pit in the center. Order one of the oversized, fruit-garnished specialty cocktails, the kind served in a glass big enough to need two hands, and just sit with it for a while.
 
@@ -113,7 +113,7 @@ It's a mid-range spot by Strip standards: not cheap diner prices, but nowhere ne
 
 ## When to go
 
-The Peppermill keeps unusual hours depending on the day: Monday and Tuesday it runs 7am to 2am, Wednesday it closes earlier at midnight, and from Thursday through Sunday it's open all night, every night. That flexibility is part of its appeal. It's one of the few places on the Strip where a 3am plate of hash browns is genuinely possible, but only from Thursday onward.
+The Peppermill keeps unusual hours depending on the day. Monday to Wednesday it opens from 7am to 2am, with last seating at 1:15am, and Thursday through Sunday it's open 24 hours. That flexibility is part of its appeal. It's one of the few places on the Strip where a 3am plate of hash browns is genuinely possible, but only from Thursday onward.
 
 Typical foot traffic shows the calmest window is consistently 7am–8am, both on weekdays and weekends, before the breakfast rush builds. On weekends, things stay busy from mid-morning all the way through 11pm, so if you want the lounge's fire pit without a wait, an early-morning cocktail (yes, people do this) or a very late-night visit outside that 9am–11pm stretch is your best bet.
 
@@ -123,6 +123,6 @@ Even if you skip the dining room, the Fireside Lounge is worth ducking into on i
 
 ## How to visit like a local
 
-Because this is a very popular, high-traffic stop rather than an under-the-radar find, the smartest move is timing, not secrecy. Aim for that 7am–8am window if you want an actual table without a wait, especially on weekends when the place stays packed into the evening. There's no reservation system for casual visits. It's a walk-in, take-a-seat-at-the-host-stand kind of place, so arriving right at opening or well after midnight (on the nights it runs 24 hours) is how regulars avoid the line.
+Because this is a very popular, high-traffic stop rather than an under-the-radar find, the smartest move is timing, not secrecy. Aim for that 7am–8am window if you want an actual table without a wait, especially on weekends when the place stays packed into the evening. For the restaurant, call after 4pm to reserve a table for the same day or a future date. Call-ahead seating is also available, and walk-ins are welcome, so arriving at 7am or well after midnight on the nights it runs 24 hours is how regulars avoid the line.
 
 Cash and card are both fine, and standard American restaurant tipping, around 18-20% for table service, applies in both the diner and the lounge. The rookie mistake is treating the lounge like a quick photo-op bar: settle into a booth, order one big cocktail, and let it be the slow part of your night rather than a five-minute detour.

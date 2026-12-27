@@ -63,40 +63,24 @@ place:
 tags:
   - new delhi
   - local market
-quickAnswer: >-
-  Janpath Market is an open-air shopping street on Janpath Road in Connaught
-  Place, New Delhi, lined with stalls selling clothing, home accessories,
-  Tibetan and Kashmiri crafts, and souvenirs. It's open daily from 11am to 8pm.
-  The calmest times are 11am–1pm on weekdays and 11am–2pm on weekends, and
-  weekends between 4pm and 8pm are worth avoiding.
+quickAnswer: Janpath Market is an open-air shopping street on Janpath Road in Connaught Place, New Delhi, lined with stalls selling clothing, home accessories, Tibetan and Kashmiri crafts, and souvenirs. It's open from 11am to 8pm, though many of the shops close on Sundays. The calmest times are 11am–1pm on weekdays and 11am–2pm on weekends, and weekends between 4pm and 8pm are worth avoiding.
 faq:
   - q: When is the quietest time to visit Janpath Market?
-    a: >-
-      On weekdays it's calmest from 11am to 1pm, and on weekends from 11am to
-      2pm. Weekends between 4pm and 8pm are the busiest, so avoid them if you
-      can.
+    a: On weekdays it's calmest from 11am to 1pm, and on weekends from 11am to 2pm. Weekends between 4pm and 8pm are the busiest, so avoid them if you can.
   - q: What are Janpath Market's opening hours?
-    a: 'It''s open every day, Monday to Sunday, from 11am to 8pm.'
+    a: It's open from 11am to 8pm. Many of the shops close on Sundays, so come from Monday to Saturday for the full choice.
   - q: Which metro station is closest to Janpath Market?
-    a: >-
-      Janpath Metro Station on the Violet Line is at the southern end of the
-      street. Rajiv Chowk (Yellow and Blue Lines) under Connaught Place is a
-      short walk from the northern end.
+    a: Janpath Metro Station on the Violet Line is at the southern end of the street. Rajiv Chowk (Yellow and Blue Lines) under Connaught Place is a short walk from the northern end.
   - q: Do I need to bargain at Janpath Market?
-    a: >-
-      Yes, at most stalls. To get a sense of fair value before you haggle, check
-      fixed prices at the Central Cottage Industries Emporium on Janpath or the
-      state emporiums on Baba Kharak Singh Marg.
+    a: Yes, at most stalls. To get a sense of fair value before you haggle, check fixed prices at the Central Cottage Industries Emporium on Janpath or the state emporiums on Baba Kharak Singh Marg.
   - q: What else is near Janpath Market?
-    a: >-
-      Connaught Place, Palika Bazaar, Jantar Mantar, Agrasen ki Baoli and
-      Hanuman Mandir are all within walking distance.
+    a: Connaught Place, Palika Bazaar, Jantar Mantar, Agrasen ki Baoli and Hanuman Mandir are all within walking distance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-26'
+updatedDate: '2026-12-28'
 ---
 
-## A pavement shop off the Connaught Place circle
+## A shopping street off the Connaught Place circle
 
 Janpath is a shopping street, not a building. Walk south from the Connaught Place circle and the pavement narrows, with stalls packed along the kerb and small shopfronts behind them. Fabric hangs from awnings, and folded stacks spill onto trestle tables. Vendors call out to anyone who slows down.
 
@@ -130,11 +114,11 @@ Haggling is expected at most stalls, and the first price is where the conversati
 - Keep it friendly. A smile and "thoda kam karo?" ("make it a bit less?") goes further than acting offended.
 - Carry small notes. Many stalls take UPI mobile payments, but a visitor without an Indian bank account will often find cash simpler.
 
-Keep your phone and wallet in a front pocket or a zipped bag, as you would in any crowded Delhi street. Touts may offer to take you to a "government shop" nearby. A polite no, and keep walking.
+Keep your phone and wallet in a front pocket or a zipped bag, as you would in any crowded Delhi street. Touts may offer to take you to a "government shop" nearby. Say a polite no and keep walking.
 
 ## When to go and when to stay away
 
-Timing makes more difference here than anywhere else in Connaught Place. Janpath Market is open every day from 11am to 8pm. It's quietest from 11am to 1pm on weekdays and from 11am to 2pm on weekends. At those times vendors have room to talk, and you can walk the pavement without edging sideways.
+Timing makes more difference here than anywhere else in Connaught Place. Janpath Market is open from 11am to 8pm, though many of the shops close on Sundays. It's quietest from 11am to 1pm on weekdays and from 11am to 2pm on weekends. At those times vendors have room to talk, and you can walk the pavement without edging sideways.
 
 Try not to arrive between 4pm and 8pm at weekends. That's when the crowds peak, the pavement jams and bargaining turns into shouting. Delhi's summer afternoons are harsh on an open street, so from October to March you can browse comfortably for longer.
 

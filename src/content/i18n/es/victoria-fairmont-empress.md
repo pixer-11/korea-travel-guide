@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: victoria-fairmont-empress
-srcHash: '11e3467c7c07'
+srcHash: '39edc8fd5844'
 title: 'Fairmont Empress: guía de viaje de Victoria (4.6★)'
 description: En pleno centro de Victoria, frente al Inner Harbour, el Fairmont Empress (721 Government St) abre a todo el público su vestíbulo, su té de la tarde y su fachada de castillo, sin necesidad de alojarse en él. Con 4.6★ (6,828 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos.
-quickAnswer: 'En el centro de Victoria, frente al Inner Harbour, se alza el Fairmont Empress (721 Government St). No hace falta hospedarse allí para recorrer su vestíbulo público, tomar el té de la tarde o fotografiar su fachada de castillo. Calcule entre una y dos horas: primero, las fotos desde el paseo del puerto; después, una visita al interior y, para terminar, el Royal BC Museum y el Parlamento, ambos a pocos minutos a pie. Como se trata de uno de los monumentos más visitados de la ciudad, conviene reservar el té con mucha antelación.'
+quickAnswer: En el centro de Victoria, frente al Inner Harbour, se alza el Fairmont Empress (721 Government St). No hace falta hospedarse allí para recorrer su vestíbulo público, tomar el té de la tarde o fotografiar su fachada de castillo. Calcule unos 30 minutos para tomar fotos desde el paseo del puerto y visitar el interior, o medio día si incluye también el Royal BC Museum y el Parlamento, ambos a pocos minutos a pie. Como se trata de uno de los monumentos más visitados de la ciudad, conviene reservar el té con mucha antelación.
 faq:
   - q: ¿Puedo visitar el Fairmont Empress sin alojarme en él?
     a: Sí. Quienes no son huéspedes pueden acceder al vestíbulo público, al Lobby Lounge para el té de la tarde, al bar y al restaurante Q at the Empress. En cambio, instalaciones como la piscina y el spa están reservadas principalmente a los huéspedes o requieren reserva previa.
@@ -45,7 +45,7 @@ En el bar, fíjese en la ginebra **Empress 1908 Gin**, de color añil. La destil
 Durante todo el año el Empress recibe grupos organizados y pasajeros de cruceros, de modo que es mejor planificar la visita que presentarse sin más.
 
 - **Reserve el té por internet y con tiempo.** Los fines de semana de verano y de diciembre son los primeros en completarse. Al reservar, la web de Fairmont indica el precio vigente.
-- **Vista de manera informal pero arreglada.** La ropa de playa o deportiva desentona en el salón.
+- **Vista de manera informal pero arreglada.** El té de la tarde tiene un código de vestimenta y pueden denegarle la entrada si lleva ropa de playa o deportiva, camiseta de tirantes, chanclas o prendas con mensajes ofensivos. Las sandalias elegantes sí están permitidas.
 - **Pague con tarjeta.** En Canadá es habitual dejar una propina de entre el 15 y el 20 % por el servicio de mesa.
 - **Guarde silencio en el vestíbulo.** A su alrededor habrá huéspedes registrándose, así que haga sus fotos y siga adelante.
 - **Acuda a primera o a última hora.** Los cruceristas suelen llegar al puerto a partir de media mañana, por lo que las mañanas y las tardes-noches son más tranquilas en los alrededores del hotel.

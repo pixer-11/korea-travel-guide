@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-orleans-riverwalk-outlets
-srcHash: '1fcb4c302a42'
+srcHash: '4f6a7d637697'
 title: 'Riverwalk Outlets: guía de viaje de Nueva Orleans (4,4★)'
 description: 'Riverwalk Outlets es un centro comercial de descuento con techo de cristal que se extiende casi dos kilómetros junto al río Misisipi, a pocos pasos del Ernest N. Morial Convention Center. 4,4★ (9.587 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Riverwalk Outlets es un centro comercial de descuento con techo de cristal que bordea el río Misisipi a lo largo de casi dos kilómetros, a pocos pasos del Ernest N. Morial Convention Center y a un breve paseo (o trayecto en tranvía) del Barrio Francés (French Quarter). Abre todos los días de 10:00 a 19:00 (domingos de 10:00 a 18:00). Calcule entre una y dos horas, más tiempo si quiere disfrutar del paseo junto al río en el exterior.
@@ -32,7 +32,7 @@ La línea de tranvía RTA Riverfront para justo enfrente y conecta con el Barrio
 
 ## Qué hay dentro
 
-La oferta es la habitual en este tipo de centros: Nike, Coach, Michael Kors, Polo Ralph Lauren y un Saks Off 5th como tienda ancla, además de una zona de restauración y algunas tiendas de recuerdos propias de Nueva Orleans. No es un lugar pensado para el diseño, sino para resolver las compras con descuento con aire acondicionado.
+La oferta es la habitual en este tipo de centros, con tiendas outlet como Nike, Coach, Michael Kors, Polo Ralph Lauren y Nordstrom Rack, además de una zona de restauración y algunas tiendas de recuerdos propias de Nueva Orleans. No es un lugar pensado para el diseño, sino para resolver las compras con descuento con aire acondicionado.
 
 El verdadero atractivo está justo al salir por las puertas traseras:
 

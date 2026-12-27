@@ -67,25 +67,25 @@ place:
 tags:
   - marseille
   - Notre-Dame de la Garde
-quickAnswer: Notre-Dame de la Garde is the neo-Byzantine basilica atop Marseille's highest hill (154m), topped by a 9.5m gilded statue of the Virgin Mary. It's free to enter, open daily, and best visited at sunset or early morning for panoramic views over the Vieux-Port and Mediterranean. Plan on 45–90 minutes, and walk or take bus 60 up. The climb is steep.
+quickAnswer: Notre-Dame de la Garde is the neo-Byzantine basilica atop Marseille's highest hill (154m), topped by a 9.5m gilded statue of the Virgin Mary. It's free to enter, open daily from 7am to 6pm, and best visited in the early morning for panoramic views over the Vieux-Port and Mediterranean. Plan on 45–90 minutes, and walk or take bus 60 up. The climb is steep.
 faq:
   - q: Is Notre-Dame de la Garde free to visit?
     a: Yes, entry to both the basilica and the terrace is free, though donation boxes are available for upkeep of the site.
   - q: How do I get to Notre-Dame de la Garde without a car?
     a: Take bus 60 from the Vieux-Port area directly to the entrance, ride the Petit Train de la Bonne Mère, or walk uphill from the Vieux-Port in about 25–35 minutes. It's a steep climb, so wear comfortable shoes.
   - q: How much time should I plan for the visit?
-    a: Budget 45–90 minutes to see the crypt, upper basilica, and circle the terrace for views; add time in summer for crowds.
+    a: Budget 45–90 minutes to see the crypt and upper basilica and to circle the terrace for views. Allow extra time in summer for crowds.
   - q: What's the best time of day to visit?
-    a: Early morning or around sunset offer the best light, clearest views over the Vieux-Port and Calanques, and fewer crowds than midday.
+    a: Early morning from 7am offers the best light, clearest views over the Vieux-Port and Calanques, and fewer crowds than midday. The sanctuary closes at 6pm daily, even in summer.
   - q: Is there a dress code?
-    a: Yes, as an active place of worship, visitors are expected to cover shoulders and knees when entering the basilica.
+    a: Yes, the basilica is an active place of worship, so visitors are expected to cover their shoulders and knees when entering.
 aiGenerated: true
-updatedDate: '2026-12-16'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
 
-Perched on a limestone outcrop 154 meters above the city, Notre-Dame de la Garde is Marseille's most recognizable landmark and its spiritual anchor, locals call it "la Bonne Mère" (the Good Mother). The neo-Byzantine basilica, completed in 1864 under architect Henri-Jacques Espérandieu, is crowned by a 9.5-meter gilded copper statue of the Virgin and Child sculpted by Charles-Auguste Lequesne, visible from ships entering the harbor and from most high points across the city.
+Perched on a limestone outcrop 154 meters above the city, Notre-Dame de la Garde is Marseille's most recognisable landmark and its spiritual anchor. Locals call it "la Bonne Mère" (the Good Mother). The neo-Byzantine basilica, completed in 1864 under architect Henri-Jacques Espérandieu, is crowned by a 9.5-meter gilded copper statue of the Virgin and Child sculpted by Charles-Auguste Lequesne, visible from ships entering the harbor and from most high points across the city.
 
 With a 4.8 rating across more than 50,000 reviews, it's one of the most consistently praised sights in Marseille, and the reason isn't just the church interior. It's the 360-degree terrace views stretching from the Vieux-Port to the Frioul Islands and, on clear days, toward the Calanques.
 
@@ -97,7 +97,7 @@ Alternatively, the little tourist train (Le Petit Train de la Bonne Mère) depar
 
 ## What to see
 
-Inside, the basilica is built in two levels: a Romanesque-inspired crypt in pale stone below, and an ornate upper church covered in polychrome marble, mosaics, and murals depicting ships, sailors, and ex-voto offerings, ships' models and plaques left by mariners and their families give the interior a distinctly maritime devotional character, reflecting the basilica's role as a protector of sailors and fishermen. Look up at the mosaic vaulting and the striped Florentine-style bell tower before heading outside.
+The basilica has two levels, a Romanesque-inspired crypt in pale stone below and an ornate upper church covered in polychrome marble, mosaics and murals depicting ships, sailors and ex-voto offerings. Ships' models and plaques left by mariners and their families give the interior a distinctly maritime devotional character, reflecting the basilica's role as a protector of sailors and fishermen. Look up at the mosaic vaulting and the striped Florentine-style bell tower before heading outside.
 
 The real draw for most visitors is the terrace circling the base of the tower. From here you get an unobstructed panorama over the Vieux-Port, the Palais du Pharo, the Frioul archipelago, Château d'If, and on the clearest days, the jagged outline of the Calanques National Park to the southeast. Bring a wide-angle phone lens or binoculars if you want to pick out landmarks.
 
@@ -105,12 +105,12 @@ Entry to the basilica and terrace is free, though a small donation box supports 
 
 ## When to go
 
-Early morning (before 9:30am) offers the softest light and thinnest crowds, ideal for photos of the golden statue against a blue sky. Sunset is the other prime window, the limestone and golden statue catch warm light, and the view over the harbor as lights come on is one of the best free experiences in Marseille. Midday in July and August brings tour groups and cruise-ship crowds; if visiting then, arrive right at opening.
+Early morning (before 9:30am) offers the softest light and thinnest crowds, ideal for photos of the golden statue against a blue sky. In midwinter sunset is the other prime window, when the limestone and golden statue catch warm light before the 6pm closing. In summer the sun goes down after the sanctuary has shut. Midday in July and August brings tour groups and cruise-ship crowds; if visiting then, arrive right at opening.
 
-The basilica typically stays open into the evening in summer and closes earlier in winter, hours shift seasonally, so it's worth checking the current schedule before heading up, particularly around religious holidays like the Feast of the Assumption (August 15), when the site draws large pilgrimage crowds.
+The sanctuary is open daily from 7am to 6pm throughout the year. Check the service timetable before heading up, as sightseeing in the basilica and crypt is restricted during Mass and other celebrations.
 
 ## Nearby & tips
 
 Combine the visit with a walk down through the Saint-Victor quarter to the ancient Abbaye Saint-Victor, one of France's oldest monastic sites, or continue to the Vieux-Port for lunch. The Jardin du Pharo, overlooking the harbor entrance, makes a pleasant stop on the way back down. Give the visit 45 minutes for the interior and terrace alone, or up to 90 minutes if you're lingering for photos or waiting out midday crowds.
 
-Public restrooms and a small gift kiosk are available near the entrance, but food options are limited on the hill itself, eat before or after in the Vieux-Port or Le Panier neighborhoods.
+Public restrooms and a small gift kiosk are available near the entrance, but food options are limited on the hill itself. Eat before or after your visit in the Vieux-Port or Le Panier neighborhoods.

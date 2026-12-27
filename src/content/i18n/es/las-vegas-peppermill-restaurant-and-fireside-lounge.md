@@ -1,32 +1,32 @@
 ---
 lang: es
 slug: las-vegas-peppermill-restaurant-and-fireside-lounge
-srcHash: '353f5b16fb8d'
+srcHash: '771bf71def09'
 title: 'Peppermill Restaurant and Fireside Lounge: dónde comer en Las Vegas'
 description: Peppermill Restaurant and Fireside Lounge, en el 2985 Las Vegas Blvd S, es un clásico combo de diner y lounge del Strip, conocido sobre todo por su lounge de cócteles con fogata y sus porciones descomunales.
-quickAnswer: 'Peppermill Restaurant and Fireside Lounge, en el 2985 Las Vegas Blvd S, es un clásico combo de diner y lounge del Strip, conocido sobre todo por su lounge de cócteles con fogata y sus porciones descomunales. Ve justo a la apertura: de 7am a 8am es el momento más tranquilo todos los días de la semana, ya que por lo demás el lugar está lleno desde media mañana hasta casi la medianoche los fines de semana. Está abierto 24 horas de jueves a domingo, así que una mesa a las 2am también es una opción real.'
+quickAnswer: Peppermill Restaurant and Fireside Lounge, en el 2985 Las Vegas Blvd S, es un clásico combo de diner y lounge del Strip, conocido sobre todo por su lounge de cócteles con fogata y sus porciones descomunales. Ve a las 7am. De 7am a 8am es el momento más tranquilo todos los días de la semana, ya que por lo demás el lugar está lleno desde media mañana hasta casi la medianoche los fines de semana. Está abierto 24 horas de jueves a domingo, así que una mesa a las 2am también es una opción real.
 faq:
   - q: ¿Cuáles son las horas más tranquilas para visitar?
     a: Los datos de afluencia muestran que de 7am a 8am es el momento más tranquilo todos los días de la semana, incluidos los fines de semana. Los fines de semana el lugar se mantiene ocupado desde media mañana hasta alrededor de las 11pm, así que evita ese tramo si quieres una mesa sin esperar.
   - q: ¿Peppermill está abierto hasta tarde o las 24 horas?
-    a: De jueves a domingo está abierto las 24 horas. Los lunes y martes funciona de 7am a 2am, y los miércoles cierra más temprano, a la medianoche; conviene verificar antes de planear una visita muy tardía a principios de semana.
+    a: De jueves a domingo está abierto las 24 horas. De lunes a miércoles abre de 7am a 2am y la última hora para sentarse a la mesa es la 1:15am.
   - q: ¿Cómo llego a Peppermill sin auto?
-    a: Está en el 2985 Las Vegas Blvd S, frente al Fashion Show Mall y a poca distancia a pie de Wynn, Encore, Treasure Island y Circus Circus. El rideshare es la opción más fácil si vienes desde más abajo en el Strip.
+    a: Está en el 2985 Las Vegas Blvd S, en el lado este del Strip, junto a Ross, entre Wynn y Resorts World, a un corto paseo hacia el norte desde Wynn y Encore. El rideshare es la opción más fácil si vienes desde más abajo en el Strip.
   - q: ¿Es caro?
     a: 'Es de precio medio para el Strip: no es un diner barato, pero está muy por debajo del precio de los restaurantes de menú degustación de los resorts cercanos. Las porciones son tan grandes que es común compartir un plato.'
   - q: ¿Necesito reservación para el Fireside Lounge?
-    a: No, es de asientos por orden de llegada. Como es constantemente muy popular, llegar justo a la apertura (7am) o más tarde por la noche te da la mejor oportunidad de conseguir una mesa junto a la fogata sin esperar.
+    a: No, es de asientos por orden de llegada. Como siempre es muy popular, llegar a las 7am o a última hora de la noche te da la mejor oportunidad de conseguir una mesa junto a la fogata sin esperar.
 ---
 
 ## Por qué ir
 
-Vienes al Peppermill por la misma razón por la que la gente viene desde finales de los años setenta: es la última gran cafetería independiente del Strip que todavía se siente como el Las Vegas de antes de que los mega-resorts se lo tragaran todo. Al bajar de Las Vegas Boulevard, pasando las falsas hojas de palmera y el letrero de neón con letra cursiva, el volumen baja: el estrépito del piso del casino da paso a luces tenues, techos con espejos y un lounge de cócteles hundido, construido alrededor de una fogata rodeada de agua.
+Vienes al Peppermill por la misma razón por la que la gente viene desde que abrió el 26 de diciembre de 1972. Es la última gran cafetería independiente del Strip que aún conserva el ambiente de Las Vegas de antes de que los mega-resorts se lo tragaran todo. Al bajar de Las Vegas Boulevard, pasando las falsas hojas de palmera y el letrero de neón con letra cursiva, el volumen baja: el estrépito del piso del casino da paso a luces tenues, techos con espejos y un lounge de cócteles hundido, construido alrededor de una fogata rodeada de agua.
 
-Es kitsch, pero un kitsch sincero, del tipo que ha sido pulido por cuatro décadas de habituales, despedidas de soltera y croupiers del turno de noche que salen de un doble turno.
+Es kitsch, pero un kitsch sincero, del tipo que han ido puliendo durante más de cinco décadas los clientes habituales, las despedidas de soltera y los croupiers nocturnos que acaban de trabajar dos turnos seguidos.
 
 ## Cómo llegar
 
-La dirección es 2985 Las Vegas Blvd S, más o menos frente al Fashion Show Mall y a poca distancia a pie al sur del Wynn y el Encore, en el lado oeste del Strip, cerca de Riviera Boulevard. No hay ninguna parada del monorriel del Strip cerca, así que la mayoría de los visitantes llegan caminando desde un hotel del Strip (son unos 10-15 minutos a pie desde Circus Circus o Treasure Island) o toman un rideshare; el tráfico en el Boulevard puede hacer lento incluso un trayecto corto en horas pico, así que conviene calcular tiempo extra por la noche.
+La dirección es 2985 Las Vegas Blvd S, en el lado este del Strip, junto a Ross, entre Wynn y Resorts World, a un corto paseo al norte de Wynn y Encore. No hay ninguna parada del monorriel del Strip cerca, así que la mayoría de los visitantes llegan caminando desde un hotel del Strip (son unos 10-15 minutos a pie desde Circus Circus o Treasure Island) o toman un rideshare; el tráfico en el Boulevard puede hacer lento incluso un trayecto corto en horas pico, así que conviene calcular tiempo extra por la noche.
 
 Si vas en auto, hay un estacionamiento en superficie detrás del edificio, que resulta más práctico que buscar sitio en los estacionamientos del Strip.
 
@@ -40,7 +40,7 @@ Es un lugar de precio medio para los estándares del Strip: no son precios de di
 
 ## Cuándo ir
 
-El Peppermill mantiene horarios poco habituales según el día: los lunes y martes funciona de 7am a 2am, los miércoles cierra más temprano, a la medianoche, y de jueves a domingo está abierto toda la noche, todas las noches. Esa flexibilidad es parte de su atractivo: es uno de los pocos lugares del Strip donde un plato de hash browns a las 3am es realmente posible, aunque solo a partir del jueves.
+El Peppermill tiene horarios poco habituales que varían según el día. De lunes a miércoles abre de 7am a 2am y la última hora para sentarse a la mesa es la 1:15am. De jueves a domingo está abierto las 24 horas. Esa flexibilidad es parte de su atractivo: es uno de los pocos lugares del Strip donde un plato de hash browns a las 3am es realmente posible, aunque solo a partir del jueves.
 
 La afluencia típica muestra que el momento más tranquilo es consistentemente de 7am a 8am, tanto en días de semana como en fines de semana, antes de que se intensifique la hora del desayuno. Los fines de semana, el lugar se mantiene ocupado desde media mañana hasta las 11pm, así que si quieres disfrutar de la fogata del lounge sin esperar, tu mejor opción es tomar un cóctel bien temprano por la mañana (sí, hay gente que lo hace) o hacer una visita muy tarde por la noche, fuera de ese tramo de 9am a 11pm.
 
@@ -54,6 +54,6 @@ El servicio aquí tiende a ser atento y de estilo tradicional; los meseros con a
 
 Como se trata de una parada muy popular y de mucho tráfico, más que un hallazgo poco conocido, la jugada más inteligente es el momento en que vas, no la discreción. Apunta a esa franja de 7am a 8am si quieres una mesa real sin esperar, especialmente los fines de semana, cuando el lugar se mantiene lleno hasta la noche.
 
-No hay sistema de reservaciones para visitas informales: es un lugar de llegar y sentarte en el podio de recepción, así que llegar justo a la apertura o bien después de la medianoche (las noches en que funciona 24 horas) es cómo los habituales evitan la fila. Se aceptan tanto efectivo como tarjeta, y aplica la propina estándar de los restaurantes estadounidenses —alrededor de 18-20% por el servicio de mesa— tanto en el diner como en el lounge.
+Para reservar una mesa en el restaurante para ese mismo día o para una fecha posterior, llama después de las 4pm. También puedes llamar antes de llegar para apuntarte en la lista de espera o ir sin reservación. Los habituales evitan la fila llegando a las 7am o bien pasada la medianoche las noches en que funciona las 24 horas. Se aceptan tanto efectivo como tarjeta, y aplica la propina estándar de los restaurantes estadounidenses —alrededor de 18-20% por el servicio de mesa— tanto en el diner como en el lounge.
 
 El error de principiante es tratar el lounge como un bar para una foto rápida: acomódate en una mesa, pide un cóctel grande y deja que sea la parte lenta de tu noche, en lugar de una escapada de cinco minutos.

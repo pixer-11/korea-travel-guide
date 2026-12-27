@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: toronto-the-distillery-historic-district
-srcHash: 'e0e62229c3ac'
+srcHash: '14ac7032478e'
 title: 'Distillery Historic District: guía de viaje de Toronto'
 description: Al este del centro de Toronto, en 55 Mill St, el Distillery Historic District reúne almacenes victorianos de ladrillo en un entramado de calles sin coches. Con 4.6★ (26,898 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En 55 Mill St, al este del centro de Toronto, el Distillery Historic District forma un entramado peatonal de almacenes victorianos de ladrillo. Sus edificios albergan galerías, tiendas, cafeterías y restaurantes. De lunes a viernes, la franja más tranquila va de 10am a 11am, y los jueves y viernes también de 8pm a 9pm. Conviene evitar los fines de semana entre 1pm y 9pm, cuando más gente recorre sus calles.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Distillery District?
-    a: De lunes a viernes, la franja más tranquila es de 10am a 11am, y los jueves y viernes también de 8pm a 9pm. Los fines de semana hay más calma de 10am a 11am; el domingo, eso supone llegar a la apertura de las 11am. Evite los fines de semana de 1pm a 9pm, cuando hay más afluencia.
+    a: De lunes a viernes, la franja más tranquila es de 10am a 11am, y los jueves y viernes también de 8pm a 9pm. Los sábados, la franja más tranquila es de 10am a 11am y los domingos el momento más tranquilo es la apertura de las 11am. Evite los fines de semana de 1pm a 9pm, cuando hay más afluencia.
   - q: ¿Cómo se llega al Distillery District en transporte público?
     a: El tranvía 504A King le deja en Distillery Loop, en Cherry Street, justo al lado del barrio. También puede ir caminando desde el St. Lawrence Market, a unos 15 minutos hacia el este.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Reserve entre 1.5 y 3 horas para recorrer las calles, curiosear en las galerías y tomar un café. Si piensa cenar o ver una función de Soulpepper, necesitará más tiempo.
   - q: ¿Hace falta entrada para el Distillery Winter Village?
-    a: Durante el mercado de noviembre y diciembre, el acceso en fin de semana suele requerir entrada con franja horaria. En la web oficial del Distillery District se publican las fechas de la temporada y el funcionamiento de los accesos.
+    a: Durante el mercado, que se celebra de noviembre a enero, suele hacer falta una entrada con franja horaria los fines de semana y también algunas noches entre semana. En la web oficial del Distillery District se publican las fechas de la temporada y el funcionamiento de los accesos.
   - q: ¿Qué hay cerca para completar la visita?
     a: El St. Lawrence Market queda a unos 15 minutos a pie hacia el oeste. Justo al este se encuentran el parque Corktown Common y el Canary District.
 ---
@@ -33,7 +33,7 @@ Donde antes se maceraba y se almacenaba el grano, ya no quedan alambiques, sino 
 - **Grandes esculturas al aire libre** en las plazas, que pueden contemplarse gratuitamente
 - **Soulpepper Theatre**, la principal compañía de repertorio de Toronto, con sede en el Young Centre for the Performing Arts
 
-Desde mediados de noviembre hasta finales de diciembre, las calles acogen el Distillery Winter Village, antes conocido como Toronto Christmas Market. Luces, puestos y un enorme árbol navideño dan forma a este mercado. Los fines de semana la entrada suele requerir una entrada con franja horaria, así que le recomendamos consultar la web oficial del Distillery District antes de ir.
+Desde mediados de noviembre hasta principios de enero, las calles acogen el Distillery Winter Village, antes conocido como Toronto Christmas Market. Luces, puestos y un enorme árbol navideño dan forma a este mercado. Los fines de semana y algunas noches entre semana suele hacer falta una entrada con franja horaria, así que consulte la web oficial del Distillery District antes de ir.
 
 ## Cómo llegar a Mill Street
 

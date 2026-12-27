@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: hangzhou-xixi-national-wetland-park
-srcHash: 'd0790214ca1c'
+srcHash: '8ed9e08011bd'
 title: 'Parque Nacional Humedal de Xixi: Guía de Viaje de Hangzhou (4.5★)'
 description: El Parque Nacional Humedal de Xixi es una extensa red de canales, estanques bordeados de juncos y antiguos pueblos de pescadores en el extremo occidental de Hangzhou, abierto todos los días de 7:30 a 18:30. 4.5★ (221 reseñas). Opiniones de los visitantes, horarios y consejos.
 quickAnswer: El Parque Nacional Humedal de Xixi es una extensa red de canales, estanques bordeados de juncos y antiguos pueblos de pescadores en el extremo occidental de Hangzhou, abierto todos los días de 7:30 a 18:30. Dedícale medio día o un día completo, idealmente en barca, y ve a primera hora de la mañana para tener las pasarelas casi para ti solo. Es una alternativa más tranquila al Lago del Oeste (West Lake), así que aquí importan más el ritmo y la temporada que evitar las multitudes.
 faq:
   - q: ¿Cómo llego al Parque Nacional Humedal de Xixi desde el centro de Hangzhou?
-    a: En taxi o con una app de transporte hasta la Puerta Principal (Zhengmen) en Tianmushan Road se tarda entre 25 y 40 minutos aproximadamente desde el Lago del Oeste, según el tráfico. Los autobuses locales también circulan por Tianmushan Road, pero confirma la ruta actual con tu hotel antes de salir.
+    a: Desde el Lago del Oeste hasta la entrada de Zhoujiacun, en Tianmushan Road, se tarda aproximadamente entre 25 y 40 minutos en taxi o con una app de transporte, según el tráfico. Si vas en metro, toma la línea 3 hasta Xixi Wetland South para llegar a esta entrada o la línea 19 hasta Xixi Wetland North para llegar a la puerta norte. Los autobuses locales también circulan por Tianmushan Road, pero confirma la ruta actual con tu hotel antes de salir.
   - q: ¿Cuánto tiempo debería dedicarle a Xixi?
     a: Medio día alcanza para ver lo más destacado en barca y por las pasarelas; un día completo te permite añadir el Museo del Humedal, una parada en una casa de té y un recorrido más pausado por Qiushui'an sin prisas.
   - q: ¿Cuál es el horario de apertura?
@@ -28,11 +28,11 @@ Todo el parque cubre alrededor de 11 kilómetros cuadrados, y la mayor parte sol
 
 ## Cómo llegar y orientarse
 
-Xixi se encuentra en el distrito de Xihu (Xihu District), en 天目山路518号 (518 Tianmushan Road), en el extremo occidental de la ciudad, bastante más allá del propio Lago del Oeste. La forma más sencilla de llegar es en taxi o con una app de transporte directamente hasta una de las puertas principales: Zhengmen (Puerta Este/Puerta Principal) es el punto de entrada más habitual y cuenta con las instalaciones para visitantes más grandes.
+Xixi se encuentra en el distrito de Xihu (Xihu District), en 天目山路518号 (518 Tianmushan Road), en el extremo occidental de la ciudad, bastante más allá del propio Lago del Oeste. La forma más sencilla de llegar es ir en taxi o con una app de transporte directamente hasta la entrada de Zhoujiacun, en Tianmushan Road.
 
 Los autobuses públicos circulan por Tianmushan Road y paran cerca de la puerta, si prefieres no pagar un taxi; pide a tu hotel que confirme la ruta actual, ya que los números de las líneas de autobús cambian de vez en cuando.
 
-No hay ninguna estación de metro justo en la entrada, así que calcula entre 25 y 40 minutos desde el centro de Hangzhou según el tráfico. Una vez dentro, el parque es realmente grande: conviene alquilar o tomar una de las barcas internas para cubrir distancias reales, ya que recorrer a pie toda la red en una sola visita no es realista.
+Toma la línea 3 de metro hasta Xixi Wetland South para llegar a la entrada de Zhoujiacun o la línea 19 hasta Xixi Wetland North para llegar a la puerta norte. En coche, calcula entre 25 y 40 minutos desde el centro de Hangzhou, según el tráfico. Una vez dentro, el parque es realmente grande: conviene alquilar o tomar una de las barcas internas para cubrir distancias reales, ya que recorrer a pie toda la red en una sola visita no es realista.
 
 ## Qué ver una vez dentro
 

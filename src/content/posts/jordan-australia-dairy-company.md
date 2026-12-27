@@ -1,6 +1,6 @@
 ---
 title: 'Australia Dairy Company: Where to Eat in Jordan (4.0★)'
-description: Australia Dairy Company in Jordan is a legendary cha chaan teng famous for wobbly steamed egg white omelettes, silky scrambled eggs on toast, and staff who move fast and expect you to too. 4.0★ (6,673 reviews). What visitors say, hours, and tips.
+description: Australia Dairy Company in Jordan is a legendary cha chaan teng famous for wobbly steamed milk custard, silky scrambled eggs on toast, and staff who move fast and expect you to too. 4.0★ (6,673 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Jordan
 category: restaurant
@@ -64,16 +64,10 @@ place:
 tags:
   - jordan
   - street food
-quickAnswer: >-
-  Australia Dairy Company in Jordan is a legendary cha chaan teng famous for
-  wobbly steamed egg white omelettes, silky scrambled eggs on toast, and staff
-  who move fast and expect you to too. It's open 7:30am–10pm daily except
-  Thursdays, always busy, so go right at opening or mid-afternoon to skip the
-  worst of the queue. Expect communal tables, cash-first habits, and a bill that
-  stays firmly budget-friendly.
+quickAnswer: Australia Dairy Company in Jordan is a legendary cha chaan teng famous for wobbly steamed milk custard, silky scrambled eggs on toast, and staff who move fast and expect you to too. It's open 7:30am–10pm daily except Thursdays, always busy, so go right at opening or mid-afternoon to skip the worst of the queue. Expect communal tables, cash-first habits, and a bill that stays firmly budget-friendly.
 faq:
   - q: What's the must-order dish at Australia Dairy Company?
-    a: The steamed egg white omelette over rice is the signature order, alongside scrambled eggs on toast and a pot of Hong Kong-style milk tea.
+    a: Scrambled eggs on toast are the signature savoury order, alongside sweet steamed egg white and milk custard and a pot of Hong Kong-style milk tea.
   - q: What are the opening hours?
     a: It's open 7:30am to 10pm every day except Thursday, when it's closed entirely. Worth checking before you plan your trip around it.
   - q: When is the quietest time to visit?
@@ -84,23 +78,22 @@ faq:
     a: It's budget-friendly by Hong Kong standards — a full meal of eggs, toast, and tea costs relatively little, though cash is the safer payment method.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-09'
+updatedDate: '2026-12-28'
 ---
 
 ## Why everyone queues here
 
 You smell the place before you see the menu. Butter hitting a hot griddle, condensed milk swirled into tea, the clatter of stainless steel plates hitting Formica tables. Australia Dairy Company has been doing this on Parkes Street since the 1960s, and the queue snaking along the pavement most mornings tells you nothing has slowed down.
 
-This is a cha chaan teng in its purest, most stripped-back form. Fluorescent lights, no decor to speak of, a menu that hasn't needed updating in decades. What keeps it running at this pace is consistency, the same steamed egg whites, the same scrambled eggs, done thousands of times a day.
+This is a cha chaan teng in its purest, most stripped-back form. Fluorescent lights, no decor to speak of, a menu that hasn't needed updating in decades. What keeps it running at this pace is consistency, the same steamed milk custard, the same scrambled eggs, done thousands of times a day.
 
 ## What to order
 
-The dish people cross town for is the steamed egg white omelette, a pale, quivering cloud of egg over rice that looks plain and tastes like nothing else in the neighborhood. Pair it with:
+The dish people cross town for is the scrambled eggs on thick white toast, butter melting into the crumb. Pair them with:
 
-- Scrambled eggs on thick white toast, butter melting into the crumb
 - A pot of milk tea, strong enough to cut through the sweetness
 - Macaroni in soup with ham, the classic breakfast-any-time-of-day combo
-- Steamed milk pudding for dessert if you've got room
+- Sweet steamed egg white and milk custard for dessert if you've got room
 
 Portions are generous for the price, and the whole meal lands solidly in budget territory even by Hong Kong cha chaan teng standards.
 
@@ -114,7 +107,7 @@ It's an easy add-on if you're already wandering Temple Street Night Market or th
 
 Check the schedule before you plan around it: open 7:30am to 10pm every day except Thursday, when it's closed entirely. Weekends are consistently busy from 10am through 9pm, so if you're trying to dodge the crowd, aim for a weekday morning right at opening or a slow stretch mid-afternoon.
 
-Breakfast is the classic time to eat here, eggs and toast are built for it, but the kitchen runs the same menu all day, so there's no wrong hour beyond avoiding the peak weekend crush.
+Breakfast is the classic time to eat here because eggs and toast are built for it, but the kitchen runs the same menu all day, so there's no wrong hour beyond avoiding the peak weekend crush.
 
 ## How to visit like a local
 
@@ -124,7 +117,7 @@ A few practical notes:
 
 - Cash is the safest bet. Don't assume card payment will be smooth or fast
 - You'll likely be seated with strangers at a communal table; that's normal, not rude
-- Point at the menu or use short, direct orders, servers are efficient, not chatty
+- Point at the menu or use short, direct orders. Servers are efficient, not chatty
 - Don't expect to modify dishes; the menu is fixed and that's part of the charm
 - Tipping isn't expected here the way it is in Western diners
 
@@ -134,4 +127,4 @@ Because this spot is genuinely one of the most visited cha chaan tengs in Hong K
 
 Once you've eaten, Yau Ma Tei's Jade Market and the Temple Street stalls are both walkable, making this an easy anchor for a half-day loop through the neighborhood. The Tin Hau Temple on Public Square Street is another short stroll away if you want a quieter contrast to the diner's clatter.
 
-Order, eat, move on, that rhythm is exactly what's kept this place running for over half a century.
+Order, eat, move on. That rhythm is exactly what's kept this place running for over half a century.

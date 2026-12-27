@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kota-kinabalu-kinabalu-park-headquarters
-srcHash: 'a7178423d2b4'
+srcHash: '9d5d6c0e9664'
 title: 'Sede del Parque Kinabalu: Guía de viaje de Kota Kinabalu'
 description: 'La sede del Parque Kinabalu se encuentra a 1.563 m de altitud, a unas 2 horas en coche de Kota Kinabalu, y abre todos los días de 7:00 a 17:00. 4,4★ (3.548 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: La sede del Parque Kinabalu se encuentra a 1.563 m de altitud, a unas 2 horas en coche de Kota Kinabalu, y abre todos los días de 7:00 a 17:00. La mayoría de los visitantes llegan atraídos por el aire fresco, los senderos botánicos y el punto de registro para las ascensiones a la cima del monte Kinabalu. Si solo va a recorrer los senderos naturales, calcule entre 2 y 4 horas; si va a subir a la cima, necesitará varios días. Conviene llegar temprano, ya que la montaña suele nublarse a media mañana.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Hace falta un guía solo para visitar la sede?
     a: No. Los senderos naturales más bajos, alrededor de la sede, se pueden recorrer de forma independiente. El guía con licencia solo es obligatorio si se va a ascender hacia la cima.
   - q: ¿Cuál es el mejor momento del día para visitarlo?
-    a: Justo a la apertura, a las 7:00. Las nubes suelen llegar a media o última hora de la mañana y pueden ocultar la cima y cubrir de niebla los senderos por la tarde.
+    a: Para recorrer los senderos y disfrutar de las vistas de la montaña, conviene llegar a las 7:00. El Jardín Botánico abre todos los días de 9:00 a 16:00. Las nubes suelen llegar a media o última hora de la mañana y pueden ocultar la cima y cubrir de niebla los senderos por la tarde.
   - q: ¿La sede del Parque Kinabalu abre todos los días?
     a: Sí, abre a diario de 7:00 a 17:00, sin cierre semanal indicado; de todos modos, conviene confirmar el horario vigente antes de emprender un viaje largo hasta allí, ya que puede variar según la temporada.
 ---
@@ -22,7 +22,7 @@ faq:
 
 Se nota la caída de la temperatura antes incluso de ver nada. La carretera asciende dejando atrás el calor de las tierras bajas de Kota Kinabalu, los cristales del vehículo se empañan levemente y, para cuando se baja del coche en la sede del parque, el aire ya tiene ese olor húmedo y fresco a pino y musgo propio del bosque de montaña.
 
-Este es el corazón administrativo y turístico del Parque Kinabalu, Patrimonio de la Humanidad por la UNESCO y construido en torno al pico más alto del sudeste asiático.
+Este es el corazón administrativo y turístico del Parque Kinabalu, declarado Patrimonio de la Humanidad por la UNESCO y creado en torno al pico más alto de Malasia.
 
 Incluso si no se va a subir a la montaña, la sede en sí misma merece la visita. Senderos de tablones de madera serpentean por un bosque montano repleto de plantas carnívoras, orquídeas y árboles cubiertos de musgo, y en una mañana despejada la cima de granito se alza justo por encima.
 
@@ -38,17 +38,17 @@ Entre la entrada del parque y la zona de la sede hay una corta caminata o un tra
 
 ## Qué ver y hacer
 
-En la sede es donde uno se registra, contrata guías y recoge mapas de senderos. Un conjunto de senderos naturales cortos y bien señalizados atraviesa el bosque circundante, cada uno de entre 30 minutos y 2 horas de ida y vuelta.
+En la sede es donde uno se registra, se reúne con su guía y recoge los mapas de los senderos. Un conjunto de senderos naturales cortos y bien señalizados atraviesa el bosque circundante, cada uno de entre 30 minutos y 2 horas de ida y vuelta.
 
 - **Sendero Silau-Silau**: un circuito suave junto a un arroyo del bosque, ideal para avistar plantas carnívoras.
 - **Sendero Liwagu**: más largo y tranquilo, sigue el curso del río con vistas a la montaña en días despejados.
 - **Jardín Botánico**: un recorrido guiado, compacto, que sirve de introducción a la diversidad vegetal de Kinabalu, útil para quienes disponen de poco tiempo.
 
-Si se va a intentar la ascensión a la cima, aquí también se tramitan los permisos de escalada, los guías obligatorios y las reservas del albergue de montaña. Conviene resolver todo esto con bastante antelación, idealmente antes incluso de salir de Kota Kinabalu, ya que el número diario de escaladores está limitado.
+Para intentar llegar a la cima se necesita un permiso de ascensión, un guía registrado y una cama en uno de los albergues de montaña. Como el número diario de montañistas está limitado, hay que reservarlo todo a través de Sabah Parks con bastante antelación, idealmente antes incluso de salir de Kota Kinabalu.
 
 ## Cuándo ir
 
-El parque abre a las 7:00 y cierra a las 17:00 todos los días de la semana. Las mañanas son sistemáticamente el mejor momento: las nubes suelen llegar a media o última hora de la mañana, ocultando la cima y convirtiendo los senderos en algo brumoso en lugar de panorámico.
+El parque abre a las 7:00 y cierra a las 17:00 todos los días de la semana. El Jardín Botánico abre todos los días de 9:00 a 16:00. Las mañanas son sistemáticamente el mejor momento: las nubes suelen llegar a media o última hora de la mañana, ocultando la cima y convirtiendo los senderos en algo brumoso en lugar de panorámico.
 
 Conviene llegar lo más cerca posible de la hora de apertura, según lo permita el medio de transporte. La temporada seca, aproximadamente de marzo a agosto, ofrece mejores probabilidades de ver la montaña despejada, aunque, al tratarse de selva tropical, hay que estar preparado para lluvias en cualquier época del año.
 

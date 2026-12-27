@@ -76,7 +76,7 @@ faq:
       walk northwest.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-10'
+updatedDate: '2026-12-28'
 ---
 
 Come up the steps from the station and the square opens out flat and grey, paved edge to edge, with the TV tower's concrete shaft standing just west of it. Trams cut across the paving with a warning bell. Berliners call the place "Alex", and most of them are only crossing it on the way somewhere else.
@@ -93,7 +93,7 @@ One more date is worth knowing. On 4 November 1989, hundreds of thousands of peo
 
 ## The tower and the cross on the ball
 
-The Fernsehturm, roughly 365 metres tall, opened in 1969. You can see it from almost everywhere in Berlin. A lift takes you up to the viewing deck and revolving restaurant inside the steel sphere.
+The Fernsehturm, roughly 365 metres tall, opened in 1969. You can see it from almost everywhere in Berlin. A lift takes you up to the viewing deck and revolving restaurant inside the steel sphere. The tower doesn't admit wheelchair users or anyone unable to manage the roughly 900 steps in an emergency without help or mobility aids.
 
 Look at the sphere on a sunny afternoon. Sunlight on its faceted panels throws a bright cross onto the ball, a side effect the officially atheist state never intended. Berliners nicknamed it *Rache des Papstes*, the Pope's revenge.
 
@@ -127,7 +127,7 @@ On foot, Museum Island is about 10â€“15 minutes west along Karl-Liebknecht-StraÃ
 
 Most of what trips visitors up here comes down to transport habits.
 
-- **Validate your ticket.** Berlin's S-Bahn and U-Bahn have no barriers. A paper ticket has to be stamped in the small machines on the platform before you board, and plain-clothes inspectors fine anyone holding an unstamped one. App tickets are valid from purchase.
+- **Validate your ticket.** Berlin's S-Bahn and U-Bahn have no barriers. A paper ticket has to be stamped in the small machines on the platform before you board, and plain-clothes inspectors fine anyone holding an unstamped one. Some app tickets have to be activated before you travel, so check yours.
 - **Mind the tram tracks.** Trams cross the open square, and they're quieter than you'd expect. If you hear a bell, step aside.
 - **Stay out of the red lanes.** On the surrounding pavements, cyclists use marked lanes and won't slow down for you.
 - **Stand right on escalators** in the station so people can walk past on the left.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: segovia-segovia-aqueduct
-srcHash: '5c9aeb006789'
+srcHash: '33301650eff7'
 title: 'Acueducto de Segovia: Guía de viaje (4.9★)'
 description: 'El Acueducto de Segovia se alza justo en la Plaza del Azoguejo, el corazón natural de la ciudad, y es gratuito y de acceso libre las 24 horas. 4.9★ (121.571 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'El Acueducto de Segovia se alza justo en la Plaza del Azoguejo, el corazón natural de la ciudad, y es gratuito y de acceso libre las 24 horas. Ve al amanecer o justo después para ver cómo los bloques de granito brillan en tonos dorados casi sin nadie alrededor. Es un lugar muy visitado, así que si vas al mediodía, espera encontrar aglomeraciones: calcula entre 20 y 30 minutos para verlo, más si subes a disfrutar de las vistas.'
@@ -9,7 +9,7 @@ faq:
   - q: ¿Es gratis visitar el Acueducto de Segovia?
     a: 'Sí. Es un monumento público en una plaza abierta, sin entrada ni horario fijo: puedes acercarte a verlo en cualquier momento, de día o de noche.'
   - q: ¿Cuánto tiempo debería dedicarle al acueducto?
-    a: La mayoría de los visitantes pasa entre 20 y 30 minutos en el mirador principal de la Plaza del Azoguejo. Suma otros 20 minutos si recorres todo su trazado hacia la Calle de Cervantes o subes las escaleras cercanas para disfrutar de una vista elevada.
+    a: La mayoría de los visitantes pasa entre 20 y 30 minutos en el mirador principal de la Plaza del Azoguejo. Suma otros 20 minutos si caminas junto al acueducto hacia la Plaza de Día Sanz o subes las escaleras cercanas para disfrutar de una vista elevada.
   - q: ¿Cuál es el mejor momento para evitar las aglomeraciones?
     a: Por la mañana temprano, idealmente antes de las 9 de la mañana, es cuando hay menos gente. Es un monumento muy popular y la plaza se llena de grupos turísticos desde media mañana hasta el atardecer.
   - q: ¿Cómo llego al acueducto desde Madrid?
@@ -36,7 +36,7 @@ Si ya estás en el centro histórico, simplemente camina: todo en el compacto ca
 
 Empieza en la Plaza del Azoguejo, al pie de los arcos más altos, y mira hacia arriba. Aquí es donde mejor se aprecia la estructura de dos niveles, con los arcos inferiores notablemente más anchos que los superiores.
 
-Después, recorre toda su longitud en dirección a la Calle de Cervantes, observando cómo los arcos van bajando de altura a medida que el terreno se eleva hasta alcanzar el nivel original del acueducto.
+Después, sigue el acueducto por la Calle Fernán García o la Calle Teodosio el Grande en dirección a la Plaza de Día Sanz, observando cómo los arcos van bajando de altura a medida que el terreno se eleva hasta alcanzar el nivel original del acueducto.
 
 - Sube las escaleras de piedra junto al acueducto, cerca de la Calle Teodosio el Grande, para obtener una vista elevada de los arcos
 - Busca el pequeño nicho a media altura en uno de los pilares, que en su día albergó una estatua y una inscripción
@@ -56,7 +56,7 @@ Las noches traen otro ambiente: los arcos se iluminan tras la puesta de sol, y l
 
 Los segovianos ven el acueducto menos como un monumento para fotografiar y más como un punto de referencia por el que pasan de camino a otro sitio: al mercado, al trabajo, a tomar un café a media mañana. Haz lo mismo: no te quedes solo en el típico punto de fotos de la Plaza del Azoguejo.
 
-En su lugar, recorre todo su trazado siguiendo la Calle de Cervantes, mientras los arcos se van reduciendo hasta casi tocar el nivel de la calle. Ahí es donde realmente se aprecia la ingeniería de la obra, lejos de las mayores aglomeraciones.
+En su lugar, camina junto al acueducto por la Calle Fernán García hacia la Plaza de Día Sanz, mientras los arcos se van haciendo más pequeños hasta casi quedar a nivel de la calle. Ahí es donde realmente se aprecia la ingeniería de la obra, lejos de las mayores aglomeraciones.
 
 Al tratarse de una estructura pública, sin entradas y abierta las 24 horas, no hay colas, ni tickets, ni nada que reservar. La única norma de comportamiento real es de sentido común: no te subas a la piedra y ten cuidado en la plaza durante las horas de mayor afluencia turística, cuando se llena de verdad de grupos y guías.
 

@@ -48,7 +48,7 @@ faq:
     a: Walk down Carrer del Bisbe toward Plaça Sant Jaume for more Gothic Quarter architecture, or step into Barcelona Cathedral, whose main entrance faces directly onto the square.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-27'
+updatedDate: '2026-12-28'
 ---
 ## Why Plaça Nova is worth a detour
 
@@ -60,7 +60,7 @@ Stand in the middle and look up. On one side, two round Roman towers flank a str
 
 The square itself is compact, more a widened junction than a plaza, but it's dense with things to notice.
 
-- The Roman aqueduct arches and defensive towers, some of the best-preserved Roman remains in the city
+- The Roman defensive towers and two arches reconstructed in 1958 to mark where the aqueduct entered the Roman city
 - The Cathedral's main façade and bell towers, especially striking in late-afternoon light
 - The Picasso frieze on the Col·legi d'Arquitectes building
 - The start of Carrer del Bisbe, the narrow Gothic lane leading toward Plaça Sant Jaume
@@ -75,7 +75,7 @@ The nearest metro stop is Jaume I on Line 4, about a 5-minute walk through the G
 
 ## When to go
 
-Because it sits right at the Cathedral's front door, Plaça Nova fills up whenever tour groups gather for the façade photo. Early morning, before 10am, is your best window, soft light on the stone, and space to actually see the Roman towers without a sea of raised phones. Sunday mornings can also bring a small antiques market to the square, which is worth timing a visit around if you enjoy browsing.
+Because it sits right at the Cathedral's front door, Plaça Nova fills up whenever tour groups gather for the façade photo. Early morning, before 10am, is your best window, with soft light on the stone and space to see the Roman towers without a sea of raised phones. A small antiques market comes to the square on selected dates, with no market in August. Check the published dates if you enjoy browsing and want to time your visit around it.
 
 Avoid midday in high season if you can. The stone throws off heat, there's little shade, and cruise-ship groups tend to cluster here between late morning and early afternoon.
 

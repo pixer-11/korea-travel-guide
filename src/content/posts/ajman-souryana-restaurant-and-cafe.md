@@ -73,29 +73,17 @@ quickAnswer: >-
   book ahead on weekends to skip the wait.
 faq:
   - q: Do I need a reservation at Souryana?
-    a: >-
-      It's not always required, but given the restaurant's popularity, calling
-      ahead or booking for weekend dinners (Thursday and Friday nights) is a
-      good idea, especially for larger groups.
+    a: It's not always required, but given the restaurant's popularity, calling ahead or booking for weekend dinners (Friday and Saturday nights) is a good idea, especially for larger groups.
   - q: How do I get to Souryana without a car?
-    a: >-
-      Ajman has no metro system, so a taxi or rideshare app like Careem or Uber
-      is the most practical way to reach Al Nakhil 2 from anywhere in the
-      emirate or from Dubai/Sharjah.
+    a: Ajman has no metro system, so a taxi or rideshare app like Careem or Uber is the most practical way to reach Al Nakhil 2 from anywhere in the emirate or from Dubai/Sharjah.
   - q: What's the best dish to order?
-    a: >-
-      The mixed grill platter and shish tawook are standout choices, best shared
-      alongside mezze like hummus, moutabal, and fresh-baked bread.
+    a: The mixed grill platter and shish tawook are standout choices, best shared alongside mezze like hummus, moutabal, and fresh-baked bread.
   - q: How long should I plan for a meal here?
-    a: >-
-      Budget around 60-90 minutes for a full sit-down meal with mezze and
-      grills; a shawarma-only visit can be quicker, around 20-30 minutes.
+    a: Budget around 60-90 minutes for a full sit-down meal with mezze and grills; a shawarma-only visit can be quicker, around 20-30 minutes.
   - q: What else is nearby worth visiting?
-    a: >-
-      The Ajman Corniche, Ajman Museum in the old fort, and City Centre Ajman
-      mall are all a short drive away and easy to combine with a meal.
+    a: The Ajman Corniche, Ajman Museum in the old fort, and City Centre Ajman mall are all a short drive away and easy to combine with a meal.
 aiGenerated: true
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go

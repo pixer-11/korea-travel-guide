@@ -71,31 +71,17 @@ quickAnswer: >-
   the art. It's well-known and busy on weekends, so book ahead or arrive early.
 faq:
   - q: Do I need a reservation at Art House Cafe?
-    a: >-
-      It's not always required, but weekends (Friday–Saturday) get busy given
-      its popularity and gallery setting, so calling ahead or booking if
-      possible is recommended, especially for late-morning brunch slots.
+    a: It's not always required, but weekends get busy given its popularity and gallery setting, so calling ahead or booking if possible is recommended, especially for late-morning brunch slots.
   - q: How do I get to Art House Cafe without a car?
-    a: >-
-      Abu Dhabi has no metro, so use a taxi or ride-hailing app like Careem or
-      Uber. It's roughly a 10–15 minute ride from the central Corniche area to
-      the Al Bateen/Al Falah Street location.
+    a: Abu Dhabi has no metro, so use a taxi or ride-hailing app like Careem or Uber. It's roughly a 10–15 minute ride from the central Corniche area to the Al Bateen/Al Falah Street location.
   - q: What's the price range and what should I order?
-    a: >-
-      It's a mid-range ($$) café. Popular picks include all-day breakfast
-      plates, sandwiches, fresh juices, and specialty coffee or tea.
+    a: It's a mid-range ($$) café. Popular picks include all-day breakfast plates, sandwiches, fresh juices, and specialty coffee or tea.
   - q: How long should I plan to spend there?
-    a: >-
-      Budget 45 minutes for a straightforward meal, or up to 90 minutes if you
-      want to browse the Etihad Modern Art Gallery exhibits woven through the
-      space.
+    a: Budget 45 minutes for a straightforward meal, or up to 90 minutes if you want to browse the Etihad Modern Art Gallery exhibits woven through the space.
   - q: What's nearby if I want to make a half-day of it?
-    a: >-
-      Al Bateen Marina and the western Corniche are a short drive away, and Qasr
-      Al Hosn and the Cultural Foundation are also reachable for a broader
-      arts-and-history outing.
+    a: Al Bateen Marina and the western Corniche are a short drive away, and Qasr Al Hosn and the Cultural Foundation are also reachable for a broader arts-and-history outing.
 aiGenerated: true
-updatedDate: '2026-11-20'
+updatedDate: '2026-12-28'
 draft: false
 ---
 ## Why go
@@ -114,17 +100,17 @@ There's no metro system in Abu Dhabi, so a taxi or ride-hailing app (Careem or U
 
 The draw is the split identity: half art gallery, half café. Etihad Modern Art Gallery showcases contemporary Emirati and regional art, and the cafe threads through and around the exhibition space, so a coffee here doubles as a mini gallery visit. On the menu, expect all-day breakfast plates, a solid sandwich selection, fresh juices, and specialty coffee and tea, moderately priced, reflecting its café-with-ambition positioning rather than a budget grab-and-go spot.
 
-Portions and presentation lean toward the Instagram-friendly, but the food holds up as a genuine brunch destination rather than just a backdrop. Plan for 45 minutes to an hour if you're just eating, or up to 90 minutes if you want to properly explore the gallery walls between courses.
+The portions and presentation are Instagram-friendly, but the food makes the café worth visiting for brunch in its own right. Plan for 45 minutes to an hour if you're just eating, or up to 90 minutes if you want to properly explore the gallery walls between courses.
 
 ## When to go
 
-Weekday mornings (roughly 9–11 a.m.) tend to be the calmest window, before the lunch crowd and before weekend brunch traffic builds. Fridays and Saturdays are consistently the busiest, so a table might mean a wait. Abu Dhabi's cooler months, from November through March, make any outdoor or courtyard seating far more comfortable; if you're visiting in summer, aim for the air-conditioned indoor gallery seating and go earlier to avoid the midday heat during the walk from your car or taxi.
+Weekday mornings (roughly 9–11 a.m.) tend to be the calmest window, before the lunch crowd arrives. Weekends are consistently the busiest, so a table might mean a wait. Abu Dhabi's cooler months, from November through March, make any outdoor or courtyard seating far more comfortable; if you're visiting in summer, aim for the air-conditioned indoor gallery seating and go earlier to avoid the midday heat during the walk from your car or taxi.
 
 ## How to visit like a local
 
 This is a well-known spot on Abu Dhabi's café circuit, not a hidden find, so treat it accordingly: it draws a steady, loyal crowd, and weekend brunch slots fill quickly. If you're set on a Friday or Saturday visit, call ahead or check if reservations are being taken that day, and have a backup plan in mind rather than showing up cold at noon.
 
-Payment is overwhelmingly by card or mobile pay (Apple Pay/Google Pay are widely accepted across Abu Dhabi cafés), though carrying some dirhams in small notes is still sensible for any incidental purchase. Tipping isn't obligatory in the UAE, but rounding up or leaving 10% for table service is common and appreciated. The most common visitor mistake is treating this purely as a quick coffee stop and rushing out, the gallery setting rewards a slower pace, so linger, walk the room, and look at what's on the walls rather than just snapping the seating area and leaving.
+Payment is overwhelmingly by card or mobile pay (Apple Pay/Google Pay are widely accepted across Abu Dhabi cafés), though carrying some dirhams in small notes is still sensible for any incidental purchase. Tipping isn't obligatory in the UAE, but rounding up or leaving 10% for table service is common and appreciated. The most common visitor mistake is treating this purely as a quick coffee stop and rushing out. The gallery setting rewards a slower pace, so linger, walk the room and look at what's on the walls rather than just snapping the seating area and leaving.
 
 Dress is casual but the space is polished, so smart-casual fits the vibe better than beach attire, especially if you're combining the visit with a stop at nearby Al Bateen Marina or the Corniche.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: berlin-alexanderplatz
-srcHash: '56b521a3d0fd'
+srcHash: '4bb4b4aad484'
 title: 'Alexanderplatz: guía de viaje de Berlín (4.3★)'
 description: Junto a la estación de S-Bahn y U-Bahn del mismo nombre (U2, U5, U8 y varias líneas de S-Bahn), Alexanderplatz es la gran plaza abierta del distrito berlinés de Mitte. Con 4.3★ (246,456 reseñas), aquí encontrará lo que opinan los visitantes, los horarios y consejos prácticos.
 quickAnswer: En pleno distrito de Mitte, junto a la estación de S-Bahn y U-Bahn que lleva su nombre (U2, U5, U8 y varias líneas de S-Bahn), se extiende Alexanderplatz, la gran plaza abierta de Berlín. Bastan entre 30 y 60 minutos para ver el Reloj Mundial, la Fuente de la Amistad entre los Pueblos y las fachadas de la época de la RDA. Si reserva una franja horaria para subir a la torre de televisión, necesitará más tiempo. Desde allí, un corto paseo hacia el oeste le lleva a la iglesia de Santa María, al Ayuntamiento Rojo y a la Isla de los Museos.
@@ -32,7 +32,7 @@ Merece la pena recordar otra fecha. El 4 de noviembre de 1989, cientos de miles 
 
 ## La torre y la cruz de la esfera
 
-Inaugurada en 1969, la torre de televisión (Fernsehturm) mide unos 365 metros y se divisa desde casi cualquier punto de Berlín. Un ascensor sube hasta el mirador y el restaurante giratorio, alojados en el interior de la esfera de acero.
+Inaugurada en 1969, la torre de televisión (Fernsehturm) mide unos 365 metros y se divisa desde casi cualquier punto de Berlín. Un ascensor sube hasta el mirador y el restaurante giratorio, alojados en el interior de la esfera de acero. La torre no permite el acceso a personas en silla de ruedas ni a quienes, en caso de emergencia, no puedan bajar los aproximadamente 900 escalones sin ayuda de otra persona ni dispositivos de apoyo a la movilidad.
 
 Fíjese en la esfera una tarde soleada. Al incidir sobre sus paneles facetados, la luz dibuja en ella una cruz brillante, un efecto que el Estado oficialmente ateo jamás buscó. Los berlineses lo bautizaron como «la venganza del Papa» (*Rache des Papstes*).
 
@@ -66,7 +66,7 @@ A pie, la Isla de los Museos queda a unos 10–15 minutos hacia el oeste por Kar
 
 Casi todos los tropiezos de los visitantes tienen que ver con las costumbres del transporte.
 
-- **Valide el billete.** En el S-Bahn y el U-Bahn de Berlín no hay barreras de acceso. Los billetes de papel deben picarse en las pequeñas máquinas del andén antes de subir, y los revisores de paisano multan a quien lleve uno sin validar. Los billetes comprados en la aplicación son válidos desde el momento de la compra.
+- **Valide el billete.** En el S-Bahn y el U-Bahn de Berlín no hay barreras de acceso. Los billetes de papel deben picarse en las pequeñas máquinas del andén antes de subir, y los revisores de paisano multan a quien lleve uno sin validar. Algunos billetes comprados en la aplicación deben activarse antes de viajar, así que compruebe si es el caso del suyo.
 - **Cuidado con las vías del tranvía.** Los tranvías atraviesan la explanada y hacen menos ruido de lo que cabría esperar. Si oye una campana, apártese.
 - **No pise los carriles rojos.** En las aceras de alrededor, los ciclistas circulan por carriles señalizados y no van a frenar por usted.
 - **En las escaleras mecánicas** de la estación, colóquese a la derecha para dejar pasar por la izquierda a quien camina.

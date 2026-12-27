@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: fujairah-friday-market
-srcHash: '61734622dfe1'
+srcHash: '82ab43a6092c'
 title: 'Mercado del Viernes: Guía de viaje de Fujairah (4,3★)'
 description: 'El Mercado del Viernes de Fujairah (también llamado Souq Al Jumʻah) se extiende junto a la carretera de Al Dhaid, en las montañas entre Fujairah y Masafi, y pese a su nombre abre todos los días, aproximadamente de 7:00 a 00:00 la mayoría de las jornadas y hasta la 1:00 de jueves a sábado. 4,3★ (6.275 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Mercado del Viernes de Fujairah (también llamado Souq Al Jumʻah) se extiende junto a la carretera de Al Dhaid, en las montañas entre Fujairah y Masafi, y pese a su nombre abre todos los días, aproximadamente de 7:00 a 00:00 la mayoría de las jornadas y hasta la 1:00 de jueves a sábado. Es una hilera de puestos junto a la carretera repletos de cerámica, alfombras, productos frescos y frutas deshidratadas; conviene recorrerlo en las horas más frescas de la mañana o después del atardecer, y no al mediodía. Hay que contar con aglomeraciones las noches de fin de semana, ya que se trata de una parada muy conocida en la ruta entre Fujairah y Dubái, no de un secreto local tranquilo.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cómo se llega al Mercado del Viernes sin hacer una excursión organizada?
     a: En coche o en taxi, por la carretera que conecta la ciudad de Fujairah con Masafi; los puestos se agrupan a ambos lados de la autopista, y el aparcamiento se hace en arcenes de grava frente a cada tramo.
   - q: ¿Cuál es el mejor momento para visitarlo y evitar las aglomeraciones?
-    a: Es una parada muy popular en la ruta entre Dubái y la costa este, así que las noches de fin de semana, especialmente jueves y viernes, atraen a la mayor cantidad de gente. Una mañana temprano entre semana, poco después de la apertura a las 7:00, resulta más tranquila.
+    a: Es una parada muy popular en la ruta entre Dubái y la costa este, así que las noches de fin de semana, especialmente las de viernes y sábado, atraen a la mayor cantidad de gente. Una mañana temprano entre semana, poco después de la apertura a las 7:00, resulta más tranquila.
   - q: ¿Qué conviene comprar en el Mercado del Viernes?
     a: La cerámica y la terracota son los artículos más representativos, junto con dátiles, limones deshidratados, especias y alfombras. Conviene llevar material de protección o mantas si se transportan piezas de cerámica grandes en coche.
   - q: ¿Se espera regatear aquí?
@@ -50,7 +50,7 @@ En ese mismo tramo también aparecen textiles y alfombras, a menudo tapices de e
 
 El mercado tiene un horario muy amplio: de 7:00 a 00:00 la mayoría de los días, que se extiende hasta la 1:00 las noches de jueves, viernes y sábado. Ese horario nocturno tan tardío tiene su razón de ser, porque este tramo de carretera puede resultar brutalmente caluroso al mediodía durante buena parte del año.
 
-La mañana, poco después de la apertura, es un buen momento para curiosear sin acabar empapado en sudor. El otro momento agradable es el atardecer, cuando el sol se oculta tras las montañas y los puestos se iluminan para recibir al público nocturno. Las noches de fin de semana, sobre todo jueves y viernes, concentran el mayor tráfico, tanto de vehículos como de personas, ya que se trata de una parada muy popular y no de un hallazgo tranquilo; para quienes prefieran una visita más relajada, lo mejor es acudir temprano en la mañana de un día entre semana.
+La mañana, poco después de la apertura, es un buen momento para curiosear sin acabar empapado en sudor. El otro momento agradable es el atardecer, cuando el sol se oculta tras las montañas y los puestos se iluminan para recibir al público nocturno. Las noches de fin de semana, sobre todo las de viernes y sábado, concentran el mayor tráfico, tanto de vehículos como de personas, ya que se trata de una parada muy popular y no de un rincón tranquilo y poco conocido. Para quienes prefieran una visita más relajada, lo mejor es acudir a primera hora de la mañana entre semana.
 
 ## Regatear como si el zoco siguiera siendo un puesto de intercambio
 

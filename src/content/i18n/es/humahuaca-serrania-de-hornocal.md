@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: humahuaca-serrania-de-hornocal
-srcHash: 'e02716365fa0'
+srcHash: '1f17ee93a240'
 title: 'Serranía de Hornocal: guía de viaje desde Humahuaca (4.9★)'
 description: A unos 25 km al este de Humahuaca, en la provincia argentina de Jujuy, se alza la Serranía de Hornocal, una cordillera de piedra caliza con franjas en zigzag a la que se llega por la Ruta Provincial 73, de ripio. Con 4.9★ (1,608 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: A unos 25 km al este de Humahuaca, en la provincia argentina de Jujuy, se alza la Serranía de Hornocal, una cordillera de piedra caliza con franjas en zigzag a la que se accede por la Ruta Provincial 73, de ripio. El mirador se encuentra a unos 4,350 m de altitud. Lo ideal es subir por la tarde, cuando el sol ilumina la ladera, y pasar antes un día en Humahuaca para que la altura afecte menos.
@@ -44,7 +44,7 @@ Al caer la tarde los tonos son más cálidos, pero en cuanto el sol se oculta el
 
 ## Lo que provocan 4,350 metros
 
-El mirador se encuentra a unos 4,350 m, más alto que cualquier cumbre de los Alpes. Basta un paseo corto para quedarse sin aliento, y desde el estacionamiento probablemente querrá bajar un poco por el sendero en busca de un ángulo más bajo.
+El mirador se encuentra a unos 4,350 m, apenas unos cientos de metros por debajo de la cima del Mont Blanc. Basta un paseo corto para quedarse sin aliento, y desde el estacionamiento probablemente querrá bajar un poco por el sendero en busca de un ángulo más bajo.
 
 - **Aclimátese primero.** Pase al menos una noche en Humahuaca, Tilcara o Purmamarca antes de subir.
 - **Hojas de coca.** Se venden en los mercados de toda la Quebrada. Se mascan en un bolo dentro de la mejilla o se toman en infusión como *mate de coca*.

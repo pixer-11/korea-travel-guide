@@ -40,6 +40,7 @@ faq:
     a: "Allow about three hours from Humahuaca: an hour up, an hour or so at the viewpoint and an hour back. Spend the morning in town and leave in the early afternoon."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 ## A mountain folded like a paper fan
@@ -68,7 +69,7 @@ Late afternoon gives the warmest tones, but it also gets cold fast once the sun 
 
 ## What 4,350 metres does to you
 
-The viewpoint sits around 4,350 m, higher than any peak in the Alps. Walking even a short way can leave you breathless, and from the parking area you'll probably want to go further down the path for a lower angle.
+The viewpoint sits around 4,350 m, only a few hundred metres lower than the top of Mont Blanc. Walking even a short way can leave you breathless, and from the parking area you'll probably want to go further down the path for a lower angle.
 
 - **Acclimatise first.** Spend at least a night in Humahuaca, Tilcara or Purmamarca before going up.
 - **Coca leaves.** Sold in markets across the Quebrada. People tuck a wad in their cheek or drink it as *mate de coca*.

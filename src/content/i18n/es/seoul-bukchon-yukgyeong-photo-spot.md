@@ -1,54 +1,55 @@
 ---
 lang: es
 slug: seoul-bukchon-yukgyeong-photo-spot
-srcHash: '515b54dac219'
+srcHash: 'e360777338b4'
 title: 'Bukchon Yukgyeong (punto fotográfico): guía de viaje de Seúl'
-description: 'Bukchon Yukgyeong ("las seis vistas escénicas de Bukchon") es una ruta autoguiada a pie por los empinados callejones de la Aldea Hanok de Bukchon, en el distrito de Jongno, donde la "Vista 6", en las calles de la ladera de Gahoe-dong (31-48 Gahoe-dong), es el punto más fotografiado: un estrecho callejón de piedra enmarcado por tejados curvos de hanok, con la Torre Namsan visible a lo lejos.'
-quickAnswer: 'Bukchon Yukgyeong ("las seis vistas escénicas de Bukchon") es una ruta autoguiada a pie por los empinados callejones de la Aldea Hanok de Bukchon, en el distrito de Jongno, donde la "Vista 6", en las calles de la ladera de Gahoe-dong (31-48 Gahoe-dong), es el punto más fotografiado: un estrecho callejón de piedra enmarcado por tejados curvos de hanok, con la Torre Namsan visible a lo lejos. Ve justo a la apertura, las 10 a. m., o a última hora de la tarde entre semana para fotografiarlo sin multitudes, ya que se trata de un barrio residencial donde realmente vive gente. Calcula entre 1 y 2 horas para recorrer las seis vistas desde la Estación Anguk (Línea 3) hasta la Escuela Primaria Jaedong.'
+description: 'Bukchon Yukgyeong es la Vista 6 de las ocho vistas señalizadas en la Aldea Hanok de Bukchon: un callejón empinado entre los tejados de teja de los hanok, con la Torre N Seoul a lo lejos.'
+quickAnswer: Bukchon Yukgyeong es la Vista 6 de las ocho vistas señalizadas en la Aldea Hanok de Bukchon. Desde lo alto de un callejón empinado, entre dos hileras de tejados de teja de los hanok, ves al fondo la ciudad y la Torre N Seoul. Aquí vive gente y los visitantes solo pueden entrar en estos callejones de 10 a. m. a 5 p. m. Ve a las 10 a. m. entre semana. Desde la Estación Anguk (Línea 3) son entre 10 y 15 minutos a pie cuesta arriba. Calcula entre 1 y 2 horas si quieres ver también las demás vistas.
 faq:
   - q: ¿Cómo se llega a Bukchon Yukgyeong en metro?
     a: Toma la Línea 3 hasta la Estación Anguk, Salida 2, y camina cuesta arriba unos 10-15 minutos hasta Gahoe-dong. La Estación Jongno 3-ga (Líneas 1, 3, 5) es una alternativa cercana.
   - q: ¿Hay que pagar entrada?
-    a: 'No: es un barrio residencial abierto con una ruta a pie señalizada por postes numerados, no una atracción con boletos. Sitios cercanos como el Museo Gahoe o los alquileres de hanbok cobran por separado.'
-  - q: ¿Cuánto se tarda en ver las seis vistas?
-    a: Calcula entre 1 y 2 horas a un ritmo relajado, incluyendo paradas para fotos; añade tiempo extra si alquilas un hanbok o visitas una casa de té en el camino.
+    a: No, es un callejón residencial corriente, no una atracción de pago. Pero si permaneces en los callejones de acceso restringido fuera del horario permitido, de 10 a. m. a 5 p. m., pueden multarte.
+  - q: ¿Cuánto se tarda en ver las ocho vistas?
+    a: Calcula entre 1 y 2 horas a un ritmo relajado, con paradas para hacer fotos. Si solo quieres ver la Vista 6, una vez allí te bastarán unos minutos. Añade tiempo extra si alquilas un hanbok o visitas una casa de té en el camino.
   - q: ¿Cuál es el mejor momento para ir a tomar fotos?
-    a: Justo a la apertura, las 10 a. m., entre semana, para callejones más tranquilos y luz suave, o en octubre-noviembre y abril para el mejor clima; los fines de semana y el mediodía se llenan de gente.
+    a: A las 10 a. m. entre semana, en cuanto se permite el acceso a los visitantes. El mejor tiempo se da en octubre y noviembre y en abril. Los fines de semana y al mediodía hay mucha gente.
   - q: ¿Qué más hay cerca?
     a: Los palacios Changdeokgung y Gyeongbokgung están ambos a 15-20 minutos a pie, y las calles comerciales de Insadong quedan a un corto trayecto en taxi o a pie.
 ---
 
 ## Por qué ir
 
-La Aldea Hanok de Bukchon es uno de los últimos conjuntos intactos de casas tradicionales *hanok* de Seúl, y el "Yukgyeong" (las seis vistas escénicas) es la respuesta no oficial de la ciudad a las rutas fotográficas urbanas famosas en Instagram. A diferencia de un pueblo folclórico construido para turistas, este es un barrio vivo —unos 900 hanok todavía alojan a residentes reales— encajado en las colinas entre los palacios de Gyeongbokgung y Changdeokgung.
+La Aldea Hanok de Bukchon, enclavada en las colinas entre los palacios de Gyeongbokgung y Changdeokgung, es uno de los últimos conjuntos intactos de casas tradicionales *hanok* de Seúl. No es un pueblo folclórico construido para turistas. Aquí vive gente. La ciudad ha seleccionado ocho vistas del barrio, conocidas como Bukchon Palgyeong, y Yukgyeong significa simplemente «sexta vista». Es la que conoces por las postales.
 
-Las seis vistas numeradas te guían entre tejados inclinados de teja, muros de contención de granito y perspectivas de callejones que se alinean perfectamente con la Torre N Seoul en el monte Namsan al fondo. La Vista 6, cerca de la dirección 31-48 Gahoe-dong, es la foto de postal: un callejón de piedra empinado y sinuoso, bordeado a ambos lados por oscuros aleros de teja, casi sin señalización moderna en el encuadre.
+Desde lo alto de un callejón empinado de Gahoe-dong, cerca del número 31-48, miras cuesta abajo y ves, entre dos hileras de aleros de teja oscura, la ciudad y la Torre N Seoul en el monte Namsan. La Vista 5 es el mismo callejón visto desde abajo.
 
 Ha obtenido una calificación de 4.6 en casi 1,300 reseñas, en gran parte de visitantes que buscan justamente esa foto.
 
 ## Cómo llegar
 
-Toma la Línea 3 del metro de Seúl hasta la Estación Anguk y sal por la Salida 2. Desde allí es una caminata cuesta arriba de unos 10 a 15 minutos hasta Gahoe-dong. Como alternativa, la Estación Jongno 3-ga (Líneas 1, 3, 5) implica una caminata un poco más larga, pero evita parte de la subida inicial más empinada. No hay una "entrada" única: el Yukgyeong es una ruta, no un sitio con acceso controlado, así que la mayoría de los visitantes sigue los postes numerados (del 1 al 6) colocados en farolas y muros de piedra a lo largo del pueblo.
+Toma la Línea 3 del metro de Seúl hasta la Estación Anguk y sal por la Salida 2. Desde allí es una caminata cuesta arriba de unos 10 a 15 minutos hasta Gahoe-dong. También puedes ir desde la Estación Jongno 3-ga (Líneas 1, 3, 5), aunque la caminata es más larga. No hay puerta de acceso ni taquilla. Pequeños carteles repartidos por la aldea señalan las ocho vistas, numeradas del 1 al 8.
 
-A veces hay mapas impresos gratuitos disponibles en el Centro de Cultura Tradicional de Bukchon, cerca de la base de la colina; el sitio web de la Organización de Turismo de Seúl también tiene un mapa de la ruta de Bukchon descargable, útil para guardarlo en capturas de pantalla antes de ir, ya que la señal móvil y el GPS pueden ser poco confiables en los estrechos callejones.
+A veces hay mapas impresos gratuitos en el Centro de Cultura Tradicional de Bukchon, cerca de la base de la colina. Recoge uno de camino o guarda un mapa de las ocho vistas antes de salir, porque es fácil desorientarse en los estrechos callejones.
 
 ## Qué ver
 
-- **Vistas 1 a 3**: callejones de menor altitud cerca de Bukchon-ro 11-gil, con composiciones fotográficas más suaves y tejados apilados como escamas de pez.
-- **Vistas 5 y 6**: los tramos más empinados y famosos alrededor de Gahoe-dong, donde el callejón desciende en curva y las siluetas de los tejados se apilan contra el horizonte; la Vista 6, en particular, es la toma que citan la mayoría de los blogs de viajes y cuentas de Instagram.
-- Cerca de allí, la plataforma mirador de **Bukchon Hanok Maeul** ofrece un panorama más amplio, ideal si prefieres una toma elevada en lugar de una a nivel de callejón.
-- A poca distancia a pie, el **Museo Gahoe** y varias pequeñas tiendas de alquiler de hanbok permiten vestirse con ropa tradicional coreana para las fotos, algo habitual en los escalones de la Vista 6.
+- **Vista 6**: el callejón visto cuesta abajo, con la ciudad y la Torre N Seoul entre los tejados. Es la foto que aparece en la mayoría de los blogs de viajes y cuentas de Instagram.
+- **Vistas 4, 5 y 7**: a unos pasos, en la misma manzana, tienes una vista por encima de los tejados, otra del mismo callejón cuesta arriba y otra a lo largo de un callejón más tranquilo.
+- **Vistas 1, 2 y 3**: más abajo, del lado de Changdeokgung. Verás el palacio por encima de su muro, la antigua calle de los talleres artesanales de Wonseo-dong y los callejones de Gahoe-dong 11.
+- **Vista 8**: las escaleras de piedra que bajan a Samcheong-dong, una salida natural al final del recorrido.
+- En varias tiendas pequeñas de alquiler de hanbok de los alrededores puedes vestirte con ropa tradicional coreana para las fotos, algo habitual en los escalones de la Vista 6.
 - En cuanto a comida, la calle comercial principal de **Bukchon-ro** tiene casas de té tradicionales y pequeños cafés instalados en hanok convertidos, ideales para descansar entre una vista y otra.
 
 ## Cuándo ir
 
-La mañana temprano suele ser el mejor momento: luz suave, poco tránsito peatonal y respeto por los residentes que aún duermen. A última hora de la tarde entre semana también funciona, aunque los fines de semana se llenan de grupos turísticos desde media mañana. La primavera (abril) y el otoño (octubre-noviembre) traen la luz más favorecedora y temperaturas cómodas para caminar; en pleno verano hay humedad y los tramos cuesta arriba se vuelven exigentes, mientras que en invierno los callejones pueden estar resbaladizos por el hielo.
+Descarta hacer fotos al amanecer o al anochecer. Los visitantes solo pueden entrar en los callejones de los alrededores de Bukchon-ro 11-gil, incluida la Vista 6, de 10 a. m. a 5 p. m. Ve a las 10 a. m. entre semana, cuando menos gente pasa por allí. Los fines de semana, a media mañana ya se llenan de grupos turísticos. La primavera (abril) y el otoño (octubre-noviembre) traen la luz más favorecedora y temperaturas cómodas para caminar; en pleno verano hay humedad y los tramos cuesta arriba se vuelven exigentes, mientras que en invierno los callejones pueden estar resbaladizos por el hielo.
 
-Calcula entre 1 y 2 horas para recorrer la ruta completa de las seis vistas a un ritmo relajado, con paradas para fotos.
+Calcula entre 1 y 2 horas para recorrer las ocho vistas a un ritmo relajado, con paradas para fotos.
 
 ## Cerca de allí y consejos
 
 - Combina la visita con el **Palacio Changdeokgung** (una breve caminata al este) o el **Palacio Gyeongbokgung** (al oeste), ambos a 15-20 minutos a pie.
-- Habla en voz baja y evita bloquear las entradas de las casas: los carteles por todo Bukchon recuerdan a los visitantes que es una zona residencial, y las quejas de los vecinos por el ruido han llevado en el pasado a restringir los horarios.
+- Habla en voz baja y evita bloquear las entradas de las casas. Los carteles repartidos por todo Bukchon recuerdan a los visitantes que es una zona residencial.
 - Usa calzado con buen agarre; varios callejones, especialmente cerca de la Vista 6, son pendientes empinadas de piedra que se vuelven resbaladizas después de la lluvia.
-- Confirma las restricciones de horario vigentes antes de visitar, ya que algunas secciones han limitado periódicamente el horario turístico (a menudo de 10 a. m. a 5 p. m.) para controlar la afluencia.
+- Sal de los callejones de acceso restringido a más tardar a las 5 p. m. El límite horario protege a los vecinos y se sanciona con multas a quienes lo incumplen.

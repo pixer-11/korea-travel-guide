@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: tainan-anping-old-street
-srcHash: '8f61671ae2e4'
+srcHash: 'eaf7e8b42a28'
 title: 'Calle Vieja de Anping: Guía de viaje de Tainan'
 description: La Calle Vieja de Anping (Anping Old Street) es la calle más antigua de Taiwán, un callejón estrecho repleto de tiendas en el distrito de Anping de Tainan que se remonta a la época colonial holandesa.
-quickAnswer: La Calle Vieja de Anping (Anping Old Street) es la calle más antigua de Taiwán, un callejón estrecho repleto de tiendas en el distrito de Anping de Tainan que se remonta a la época colonial holandesa. Calcula entre 1,5 y 2 horas para recorrer los callejones, ir probando bocados por el camino y combinarla con el cercano Fuerte Zeelandia (Anping Old Fort) y la Casa del Árbol de Anping (Anping Tree House). Es una parada muy popular, así que ve temprano un día laborable por la mañana o después de cenar para evitar las horas de mayor afluencia.
+quickAnswer: La Calle Vieja de Anping (Anping Old Street) es la calle más antigua de Taiwán, un callejón estrecho repleto de tiendas en el distrito de Anping de Tainan que se remonta a la época colonial holandesa. Calcula entre 1,5 y 2 horas para recorrer los callejones e ir probando bocados por el camino, o medio día si también quieres visitar el Fuerte Zeelandia (Anping Old Fort), la Casa del Árbol de Anping (Anping Tree House) y el Templo de Matsu de Anping, todos ellos muy cerca. Es una parada muy popular, así que ve temprano un día laborable por la mañana o después de cenar para evitar las horas de mayor afluencia.
 faq:
   - q: ¿Cuánto tiempo debería dedicar a la Calle Vieja de Anping?
     a: Calcula entre 1,5 y 2 horas solo para la calle y sus callejones; si la combinas con el Fuerte Zeelandia (Anping Old Fort), la Casa del Árbol de Anping y el Templo de Matsu de Anping, todos a poca distancia a pie, resérvate medio día.
   - q: ¿Cómo se llega a la Calle Vieja de Anping desde la estación de tren de Tainan?
-    a: 'No hay conexión ferroviaria directa: toma el autobús urbano de la ruta 2 o el Anping Taijiang Culture Bus (ruta 88), o coge un taxi, que tarda entre 15 y 20 minutos según el tráfico.'
+    a: No hay conexión ferroviaria directa. Toma el autobús urbano de la ruta 2 o el de la ruta 98 (Fucheng Taijiang Line), que circula a diario, o coge un taxi, que tarda entre 15 y 20 minutos según el tráfico.
   - q: ¿Cuándo hay menos gente en la Calle Vieja de Anping?
     a: Llega antes de las 10:00 en un día laborable, o vuelve por la noche después de cenar, una vez que los grupos de excursión de un día se han ido. Las tardes de fin de semana son el momento de mayor afluencia y aglomeración.
   - q: ¿Necesito llevar efectivo?
@@ -34,7 +34,7 @@ Para la mayoría de los visitantes, la comida es el gran protagonista. Busca los
 
 ## Cómo llegar
 
-El distrito de Anping se encuentra al oeste del centro de Tainan, cerca del puerto, y no está conectado directamente por las líneas de tren de Tainan: necesitarás un taxi, una moto o un autobús urbano. Desde la estación de tren de Tainan (Tainan Railway Station), los autobuses de las rutas 2 u 88 (la línea Anping Taijiang Culture Bus) llegan hasta la zona de Anping y paran a poca distancia a pie de la Calle Vieja; un taxi desde la estación tarda aproximadamente entre 15 y 20 minutos según el tráfico.
+El distrito de Anping se encuentra al oeste del centro de Tainan, cerca del puerto, y no está conectado directamente por las líneas de tren de Tainan: necesitarás un taxi, una moto o un autobús urbano. Desde la estación de tren de Tainan (Tainan Railway Station), toma el autobús de la ruta 2 hasta la zona de Anping o el de la ruta 98 (Fucheng Taijiang Line), que circula a diario, hasta Yanping Street o Anping Old Fort, ambas paradas a un corto paseo de la Calle Vieja. Un taxi desde la estación tarda aproximadamente entre 15 y 20 minutos según el tráfico.
 
 Muchos visitantes combinan un día en Tainan con el alquiler de una moto, lo que permite recorrer todo el frente marítimo de Anping en un solo circuito.
 

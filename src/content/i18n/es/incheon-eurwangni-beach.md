@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: incheon-eurwangni-beach
-srcHash: '646d052784e0'
+srcHash: '9fea000fbe8e'
 title: 'Playa Eurwangni: Guía de viaje de Incheon (4,4★)'
 description: 'Cerca del Aeropuerto Internacional de Incheon se extiende una amplia franja de arena clara y suavemente curvada: la playa de Eurwangni, lo bastante cercana para una escapada de medio día durante una escala, y lo bastante tranquila como para sentirse un pueblo costero antes que una playa urbana. 4,4★ (138 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'Cerca del Aeropuerto Internacional de Incheon se extiende una amplia franja de arena clara y suavemente curvada: la playa de Eurwangni, lo bastante cercana para una escapada de medio día durante una escala, y lo bastante tranquila como para sentirse un pueblo costero antes que una playa urbana. Conviene ir en la mañana de un día laborable o bastante antes de la puesta de sol, que es cuando hay menos gente, y llevar efectivo para los puestos de mariscos junto a la orilla. Se llega fácilmente en taxi o autobús desde el aeropuerto en 20-30 minutos, lo que la convierte en una de las playas más convenientes de Corea para un "recién aterrizado, ¿por qué no?".'
@@ -26,7 +26,7 @@ La arena aquí es clara y fina, y la orilla, poco profunda y de pendiente suave,
 
 ## Cómo llegar
 
-Eurwangni se ubica en Yongyu-dong, en la misma isla que el Aeropuerto Internacional de Incheon, dentro del distrito de Jung-gu. Para quienes llegan o salen en avión, ese es el punto de referencia más sencillo.
+Eurwangni se ubica en Yongyu-dong, en la misma isla que el Aeropuerto Internacional de Incheon, dentro del distrito de Yeongjong-gu (la zona formaba parte de Jung-gu hasta julio de 2026). Para quienes llegan o salen en avión, ese es el punto de referencia más sencillo.
 
 - Desde el aeropuerto: un taxi tarda entre 20 y 30 minutos aproximadamente y es la opción más práctica si se viaja con equipaje.
 - En autobús: hay líneas locales que salen del aeropuerto y de la cercana Yongyu-dong hacia la playa; conviene preguntar el número de ruta actual en el mostrador de información turística del aeropuerto.

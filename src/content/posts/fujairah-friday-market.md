@@ -57,32 +57,18 @@ quickAnswer: >-
   well-known stop on the Fujairah–Dubai route, not a quiet local secret.
 faq:
   - q: Is Friday Market in Fujairah only open on Fridays?
-    a: >-
-      No, despite the name it's open every day, roughly 7am to midnight, with
-      slightly later closing (1am) on Thursday, Friday and Saturday nights.
+    a: No, despite the name it's open every day, roughly 7am to midnight, with slightly later closing (1am) on Thursday, Friday and Saturday nights.
   - q: How do I get to Friday Market without a tour?
-    a: >-
-      Drive or take a taxi along the road connecting Fujairah city to Masafi;
-      the stalls line both sides of the highway in clusters, and parking is on
-      gravel shoulders in front of each section.
+    a: Drive or take a taxi along the road connecting Fujairah city to Masafi; the stalls line both sides of the highway in clusters, and parking is on gravel shoulders in front of each section.
   - q: What's the best time to visit to avoid crowds?
-    a: >-
-      It's a very popular stop on the Dubai-to-east-coast route, so weekend
-      evenings (especially Thursday and Friday) draw the biggest crowds. An
-      early weekday morning shortly after the 7am opening is calmer.
+    a: It's a very popular stop on the Dubai-to-east-coast route, so weekend evenings (especially Friday and Saturday) draw the biggest crowds. An early weekday morning shortly after the 7am opening is calmer.
   - q: What should I buy at Friday Market?
-    a: >-
-      Pottery and terracotta are the signature items, alongside dates, dried
-      limes, spices and rugs. Bring padding or blankets if you're transporting
-      large ceramics by car.
+    a: Pottery and terracotta are the signature items, alongside dates, dried limes, spices and rugs. Bring padding or blankets if you're transporting large ceramics by car.
   - q: Is bargaining expected here?
-    a: >-
-      Yes, especially for pottery and carpets. Initial prices are opening
-      offers, cash negotiations move faster than card payments, and buying
-      multiple items from one stall often gets a better combined price.
+    a: Yes, especially for pottery and carpets. Initial prices are opening offers, cash negotiations move faster than card payments, and buying multiple items from one stall often gets a better combined price.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-26'
+updatedDate: '2026-12-28'
 ---
 
 ## What you're actually walking into
@@ -97,7 +83,7 @@ The market sits on the road connecting Fujairah city to Masafi and the Dubai-Sha
 
 - Coming from Dubai or Sharjah, follow signs for Masafi, then continue toward Fujairah; the stalls appear in clusters along both sides of the road.
 - Coming from Fujairah city, it's a straightforward drive inland along the same route, roughly the reverse direction.
-- Parking is informal, pull-offs and gravel shoulders in front of each stall cluster rather than a single lot.
+- Parking is informal, with pull-offs and gravel shoulders in front of each stall cluster rather than a single lot.
 
 Because it stretches along a highway rather than sitting in one contained square, you'll want to pick a cluster of stalls, park, and walk that stretch rather than trying to see the whole market in one pass.
 
@@ -117,7 +103,7 @@ Textiles and rugs turn up in the same stretch, often Persian or Afghan-style car
 
 The market runs long hours: 7am to midnight most days, stretching to 1am Thursday, Friday and Saturday nights. That late-night window matters here because this stretch of road can be brutally hot at midday for most of the year.
 
-Morning, shortly after opening, is workable if you want to browse without sweating through your shirt. The other comfortable window is evening, once the sun drops behind the mountains and the stalls light up for the night crowds. Weekend evenings, especially Thursday and Friday, pull the heaviest traffic, both vehicle and foot, since this is a very popular stop rather than a quiet find; if you want a calmer browse, an early morning visit on a weekday is the better bet.
+Morning, shortly after opening, is workable if you want to browse without sweating through your shirt. The other comfortable window is evening, once the sun drops behind the mountains and the stalls light up for the night crowds. Weekend evenings, especially Friday and Saturday, pull the heaviest traffic, both vehicle and foot, since this is a very popular stop rather than a quiet find; if you want a calmer browse, an early morning visit on a weekday is the better bet.
 
 ## Haggling like it's still a trading post
 

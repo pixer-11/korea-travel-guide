@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sai-kung-sai-kung-public-pier
-srcHash: 'aa0bbebbb796'
+srcHash: 'd3593ebf6489'
 title: 'Muelle Público de Sai Kung: guía de viaje (4.2★)'
 description: En el Muelle Público de Sai Kung, corazón del frente marítimo de la localidad, sampanes y lanchas rápidas llevan a los visitantes a islas y playas cercanas, mientras los viveros de marisco vivo se alinean a lo largo del paseo. Con 4.2★ (9,519 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: El Muelle Público de Sai Kung (Sai Kung Public Pier) es el centro neurálgico del frente marítimo de Sai Kung. Desde aquí, los sampanes y las lanchas rápidas trasladan a los visitantes a islas y playas cercanas, y a lo largo del paseo se suceden los viveros de marisco vivo. Aunque permanece abierto a todas horas, conviene ir a media mañana en un día laborable, antes de que las embarcaciones se llenen con el gentío del fin de semana. Calcule entre 15 y 30 minutos para recorrer el muelle, a lo que habrá que sumar la duración de la excursión en barco o de la cena de marisco.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo se llega al Muelle Público de Sai Kung desde el centro de Hong Kong?
     a: 'Tome el MTR hasta la estación de Choi Hung o la de Hang Hau y, desde allí, un microbús verde hasta el centro de Sai Kung: el 1A si sale de Choi Hung o el 101M si sale de Hang Hau. En taxi desde Kowloon se tarda unos 30-40 minutos.'
   - q: ¿Cuánto cuestan las excursiones en barco?
-    a: 'No hay tarifas fijas ni venta de billetes: el precio se negocia directamente en el muelle con los patrones de sampanes y lanchas rápidas. Por eso conviene comparar un par de embarcaciones antes de acordar el precio y la duración del trayecto.'
+    a: Puede negociar el alquiler privado directamente en el muelle con los patrones de sampanes y lanchas rápidas, así que conviene comparar un par de embarcaciones antes de contratar la excursión. Los transbordadores públicos de línea regular tienen horarios publicados y tarifas fijas.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Las horas más tranquilas son las de media mañana entre semana, antes de que lleguen la multitud del almuerzo y los excursionistas de fin de semana. Las tardes del sábado y el domingo concentran las colas más largas, tanto para los barcos como para los restaurantes de marisco.
   - q: ¿Cuánto tiempo conviene dedicar al muelle?
@@ -46,7 +46,7 @@ Entre las opciones más solicitadas figuran:
 - El alquiler de una lancha rápida para ir a la bahía de Hap Mun (Hap Mun Bay) o al banco de arena de Sharp Island
 - Las conexiones en transbordador con el campo de golf de Kau Sai Chau
 
-El precio se negocia en el momento con cada patrón, así que vale la pena comparar dos o tres embarcaciones antes de decidirse. No hay taxímetros ni tarifas fijas, y en ese ligero desorden reside buena parte del encanto del muelle.
+El alquiler privado se puede negociar en el momento con cada patrón, así que vale la pena comparar dos o tres embarcaciones antes de decidirse. Los transbordadores públicos, incluidos los que van al campo de golf de Kau Sai Chau, siguen los horarios publicados. El transbordador a Kau Sai Village y High Island solo opera los fines de semana y los días festivos.
 
 A lo largo del paseo, los restaurantes de marisco exhiben sus viveros en la entrada. Usted elige allí mismo el pescado, el cangrejo o las gambas vivos, y las cocinas del otro lado de la calle los preparan a su gusto.
 
@@ -62,12 +62,12 @@ Al anochecer, el ritmo cambia: refresca el aire, los restaurantes de marisco se 
 
 El Muelle Público de Sai Kung forma parte ya del circuito turístico habitual, de modo que no espere un rincón secreto y tranquilo. En lugar de aspirar a evitar por completo las multitudes, organice la visita teniéndolas en cuenta.
 
-- Vaya entre primera hora y media mañana en un día laborable: negociará con más calma el paseo en barco y obtendrá las fotos más nítidas del puerto
+- Vaya a última hora de la mañana en un día laborable para negociar el paseo en barco con la mayor tranquilidad posible y sacar fotos nítidas del puerto
 - Evite las tardes de sábado y domingo, cuando las colas para los barcos y las esperas en los restaurantes son más largas
 - Lleve efectivo, ya que la mayoría de los patrones de sampanes y lanchas rápidas cobra en dólares de Hong Kong y no acepta tarjetas
-- Antes de embarcar, acuerde con el patrón el precio y la hora de regreso, puesto que ni las rutas ni la duración están fijadas
+- Si alquila una embarcación para uso privado, acuerde con el patrón la ruta y la hora de regreso antes de embarcar
 - Compre el marisco al peso en los viveros y llévelo después a un restaurante que se lo cocine. Es la práctica habitual, no un recargo encubierto
 
-El error más frecuente entre los visitantes es presentarse esperando encontrar una taquilla oficial. No la hay. Se trata de un mercado informal de operadores independientes, cada uno con su propio carácter, donde regatear un poco con amabilidad forma parte de la costumbre.
+El error más frecuente entre los visitantes que quieren alquilar una embarcación para uso privado es presentarse esperando encontrar una taquilla oficial. El trato es directo con los operadores independientes, y regatear un poco con amabilidad forma parte de la experiencia.
 
 Complete la visita al muelle con un paseo por las calles más antiguas de Sai Kung, justo detrás del frente marítimo. Allí, pequeñas casas de fideos y puestos callejeros al estilo tradicional hongkonés (dai pai dong) ofrecen una comida más tranquila y económica que los restaurantes de marisco del puerto.

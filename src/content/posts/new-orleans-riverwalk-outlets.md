@@ -1,9 +1,6 @@
 ---
 title: 'Riverwalk Outlets: New Orleans Travel Guide (4.4★)'
-description: >-
-  Riverwalk Outlets is a mile-long, glass-covered outlet mall hugging the
-  Mississippi River, steps from the Ernest N. 4.4★ (9,587 reviews). What
-  visitors say, hours, and tips.
+description: Riverwalk Outlets is a mile-long, glass-covered outlet mall hugging the Mississippi River, steps from the Ernest N. Morial Convention Center. 4.4★ (9,587 reviews). What visitors say, hours, and tips.
 country: United States
 region: New Orleans
 category: attraction
@@ -39,12 +36,7 @@ place:
 tags:
   - new orleans
   - waterfront
-quickAnswer: >-
-  Riverwalk Outlets is a mile-long, glass-covered outlet mall hugging the
-  Mississippi River, steps from the Ernest N. Morial Convention Center and an
-  easy walk or streetcar ride from the French Quarter. It's open 10am–7pm daily
-  (10am–6pm Sunday). Budget one to two hours, more if you want to linger on the
-  riverfront boardwalk outside.
+quickAnswer: Riverwalk Outlets is a mile-long, glass-covered outlet mall hugging the Mississippi River, steps from the Ernest N. Morial Convention Center. Morial Convention Center and an easy walk or streetcar ride from the French Quarter. It's open 10am–7pm daily (10am–6pm Sunday). Budget one to two hours, more if you want to linger on the riverfront boardwalk outside.
 faq:
   - q: What are the opening hours?
     a: >-
@@ -73,7 +65,7 @@ faq:
       save deeper local flavor for the French Quarter or Garden District.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-28'
 ---
 ## Why go
 
@@ -89,7 +81,7 @@ The RTA Riverfront streetcar line stops directly outside, connecting to the Quar
 
 ## What's inside
 
-Expect the usual outlet roster: Nike, Coach, Michael Kors, Polo Ralph Lauren, and a Saks Off 5th anchor, alongside a food court and a few New Orleans-specific gift shops. It's not a design destination. It's a place to knock out discounted shopping in air conditioning.
+Expect the usual outlet stores including Nike, Coach, Michael Kors, Polo Ralph Lauren and Nordstrom Rack, alongside a food court and a few New Orleans-specific gift shops. It's not a design destination. It's a place to knock out discounted shopping in air conditioning.
 
 The real draw is what's just outside the back doors:
 

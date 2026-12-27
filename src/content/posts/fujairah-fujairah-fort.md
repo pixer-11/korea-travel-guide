@@ -62,7 +62,7 @@ faq:
     a: Al Bidyah Mosque (about 30 minutes north), the Fujairah Corniche, and the beaches around Al Aqah make good pairings for a fuller day out.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
@@ -89,7 +89,7 @@ The UAE's cooler months, roughly November through March, make climbing the fort'
 
 ## How to visit like a local
 
-Fujairah Fort is well-known and gets a steady stream of visitors, especially on weekends (Friday–Saturday) and around holidays, so if you want the towers to yourself, arrive right at opening on a weekday morning. There's no ticket booth drama here. Entry is straightforward, and payment (where applicable, such as for the adjoining museum) is typically by cash or card; don't expect elaborate signage in English at every turn, so a quick look at the museum's information panels before you climb helps orient you.
+Fujairah Fort is well-known and gets a steady stream of visitors, especially on weekends (Saturday–Sunday) and around holidays, so if you want the towers to yourself, arrive right at opening on a weekday morning. There's no ticket booth drama here. Entry is straightforward, and payment (where applicable, such as for the adjoining museum) is typically by cash or card; don't expect elaborate signage in English at every turn, so a quick look at the museum's information panels before you climb helps orient you.
 
 The etiquette is simple: wear closed shoes, since the stone paths are uneven and can be slippery even without rain, and be mindful that this is a heritage site, not a playground. Avoid climbing on unstabilized sections of wall outside the marked paths. The most common visitor mistake is treating the fort as a five-minute photo stop and skipping the museum and Heritage Village entirely; spending time in both gives the fort's history far more weight than the towers alone can convey.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: al-ain-ethr-al-ain-oasis
-srcHash: '441a76305706'
+srcHash: '36f30e332799'
 title: 'Ethr en el Oasis de Al Ain: Guía de Viaje'
 description: Ethr es una cafetería moderna ubicada dentro del Oasis de Al Ain (Al Ain Oasis), declarado Patrimonio de la Humanidad por la UNESCO, en el Distrito Central, cerca de los senderos peatonales sombreados por palmeras del oasis.
 quickAnswer: Ethr es una cafetería moderna ubicada dentro del Oasis de Al Ain (Al Ain Oasis), declarado Patrimonio de la Humanidad por la UNESCO, en el Distrito Central, cerca de los senderos peatonales sombreados por palmeras del oasis. Ve en las horas más frescas de la mañana (antes de las 10am) para combinar un café de especialidad con un paseo tranquilo por los palmerales irrigados por el sistema falaj, y calcula entre 45 y 90 minutos para el café más una caminata corta. Con una calificación de 4.6 sobre más de 1,200 reseñas, se ha ganado su reputación como una parada genuina y no como un hallazgo oculto, pero aun así se siente tranquilo si eliges bien el horario.
@@ -42,7 +42,7 @@ El recorrido completo del oasis puede tomar entre 30 minutos y más de una hora,
 
 El clima de Al Ain es seco, desértico y genuinamente caluroso durante buena parte del año, así que la ventana más agradable para combinar café con un paseo por el oasis va aproximadamente de octubre a abril, especialmente temprano por la mañana (antes de las 10am) o al final de la tarde hacia el anochecer. El mediodía en verano (junio-septiembre) es extremadamente caluroso para caminar, aunque el dosel de palmeras ofrece sombra real; en esa época conviene planear una pausa de café con aire acondicionado y dejar la caminata para las horas más frescas.
 
-Las mañanas entre semana suelen ser más tranquilas que los viernes y sábados, cuando las familias locales y visitantes usan más los senderos del oasis.
+Las mañanas entre semana suelen ser más tranquilas que los fines de semana, cuando las familias locales y visitantes usan más los senderos del oasis.
 
 ## Cómo visitarlo como un local
 

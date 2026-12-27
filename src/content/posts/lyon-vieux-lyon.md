@@ -62,6 +62,7 @@ faq:
   - q: Is Vieux Lyon walkable or do I need the funicular?
     a: The quarter itself is fully walkable, though hilly and cobbled. The funicular near the Vieux Lyon metro stop is only needed if you're heading up to Fourvière basilica and want to skip the 20-25 minute uphill walk.
 aiGenerated: true
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
@@ -72,11 +73,11 @@ It's a hidden gem less for being unknown, plenty of tour groups pass through, an
 
 ## Getting there
 
-The quarter has its own metro stop, Vieux Lyon (Line D), which drops you right at the edge of Place Saint-Jean. Alternatively, cross the Saône on foot from Presqu'île via the Pont Bonaparte or Passerelle du Palais de Justice, a five-minute walk from Bellecour. If you're coming from Fourvière hill, the funicular (departing near the Vieux Lyon metro station, at the "Fourvière" line) makes the steep climb down painless; the walk up takes about 20–25 minutes via the Montée du Gourguillon or the Jardin du Rosaire path.
+The quarter has its own metro stop, Vieux Lyon (Line D), which drops you right at the edge of Place Saint-Jean. Alternatively, cross the Saône on foot from Presqu'île via the Pont Bonaparte or Passerelle du Palais de Justice, a five-minute walk from Bellecour. If you're coming down from Fourvière hill, take the funicular to the Vieux Lyon metro station. The walk up takes about 20–25 minutes via the Montée du Gourguillon or the Jardin du Rosaire path.
 
 ## What to see and do
 
-Start on **Rue Saint-Jean**, the district's spine, and duck into unmarked doorways. This is where Lyon's famous *traboules* live, covered passageways that let silk workers move goods between streets without exposure to weather. Many are open to the public during daytime hours (a plaque with a red-and-gold "traboule" logo marks accessible ones); the passage at 27 Rue Saint-Jean connecting through to Rue du Boeuf is one of the most photographed, with its spiral staircase (*vis*) visible from the courtyard.
+Start on **Rue Saint-Jean**, the district's spine, and look for doorways marked with a red-and-gold traboule plaque. This is where Lyon's famous *traboules* live, covered passageways that let silk workers move goods between streets without exposure to weather. Many are open to the public during daytime hours, with a red-and-gold "traboule" plaque marking accessible ones. The passage at 27 Rue Saint-Jean connecting through to 6 Rue des Trois-Maries is one of the most photographed, with its spiral staircase visible from the courtyard. For Rue du Bœuf, enter the Longue Traboule at 54 Rue Saint-Jean.
 
 **Cathédrale Saint-Jean-Baptiste**, at the southern end of the quarter, mixes Romanesque and Gothic styles and houses a 14th-century astronomical clock that still chimes. From its forecourt, the **funicular** (part of Lyon's TCL public transit network) climbs to **Basilique Notre-Dame de Fourvière**, whose gilded interior and hilltop terrace give the best panoramic view over Lyon's rooftops and the confluence of the Rhône and Saône. Budget 45 minutes for the basilica and viewpoint alone.
 

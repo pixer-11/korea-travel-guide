@@ -1,6 +1,6 @@
 ---
 title: 'Gyeongdong Market: Seoul Travel Guide (4.1★)'
-description: Gyeongdong Market is a sprawling covered herb-and-produce market in Dongdaemun District, Seoul — Korea's largest traditional herbal medicine market. 4.1★ (11,106 reviews). What visitors say, hours, and tips.
+description: Gyeongdong Market is a sprawling covered herb-and-produce market in Dongdaemun District, Seoul, and Korea's largest traditional herbal medicine market. 4.1★ (11,106 reviews). What visitors say, hours, and tips.
 country: South Korea
 region: Seoul
 category: hidden-gem
@@ -23,23 +23,14 @@ gallery:
 place:
   id: ChIJX70DR6i8fDURPauG09QnN6s
   name: Gyeongdong Market
-  address: '3 Gosanja-ro 36-gil, Dongdaemun District, Seoul, South Korea'
+  address: 3 Gosanja-ro 36-gil, Dongdaemun District, Seoul, South Korea
   rating: 4.1
   userRatingsTotal: 11106
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=12337373499240131389&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=12337373499240131389&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 37.57973
   lng: 127.03853999999998
   phone: +82 2-967-8721
-  openingHours:
-    - 'Monday: 9:00 AM – 6:00 PM'
-    - 'Tuesday: 9:00 AM – 6:00 PM'
-    - 'Wednesday: 9:00 AM – 6:00 PM'
-    - 'Thursday: 9:00 AM – 6:00 PM'
-    - 'Friday: 9:00 AM – 6:00 PM'
-    - 'Saturday: 9:00 AM – 6:00 PM'
-    - 'Sunday: 9:00 AM – 6:00 PM'
   busyness:
     updated: 2026-08-24T00:00:00.000Z
     weekdayQuiet:
@@ -55,29 +46,25 @@ place:
       - 15
       - 16
     venueId: ven_73364e6e513930477561505255446638693652443037584a496843
+  hoursOmitted: The market closes on alternate Sundays, see the guide
 tags:
   - seoul
   - local market
-quickAnswer: >-
-  Gyeongdong Market is a sprawling covered herb-and-produce market in Dongdaemun
-  District, Seoul — Korea's largest traditional herbal medicine market. It's
-  open daily 9am–6pm, and the calmest visit is a weekend morning between 9am and
-  10am, before the 11am–5pm rush sets in. Budget 1–2 hours to wander the alleys,
-  sample roasted grains and ginseng, and grab a bowl of noodles.
+quickAnswer: Gyeongdong Market is a sprawling covered herb-and-produce market in Dongdaemun District, Seoul, and Korea's largest traditional herbal medicine market. It's open from 8am to 6pm except on alternate Sundays, and the calmest visit is a Saturday morning between 9am and 10am, before the rush from 11am to 5pm sets in. Budget 1–2 hours to wander the alleys, sample roasted grains and ginseng, and grab a bowl of noodles.
 faq:
-  - q: Is Gyeongdong Market actually in Goyang?
-    a: No, its address is in Dongdaemun District, Seoul. If you're based in Goyang or Ilsan, budget 40–60 minutes for the subway ride in.
+  - q: Is there really a Starbucks inside Gyeongdong Market?
+    a: Yes. Starbucks Gyeongdong 1960 fills the market's old cinema, built in 1960, and keeps its tiered seating and stage. It gets crowded on weekends, so a weekday is the easier time to find a seat.
   - q: How do I get to Gyeongdong Market by subway?
-    a: Take Seoul Subway Line 1 to Jegi-dong Station; exits lead close to the market's covered lanes.
+    a: Take Seoul Subway Line 1 to Jegi-dong Station. Exit 2 is about 300 m from the market.
   - q: When is the quietest time to visit?
-    a: Weekend mornings between 9am and 10am, right at opening, are calmest. Weekdays stay fairly even throughout the day, 9am to 6pm.
+    a: Saturday mornings between 9am and 10am are calmest. Weekdays stay fairly even from 9am to 6pm. The market opens from 8am to 6pm and closes on alternate Sundays.
   - q: What's the best time to avoid crowds?
-    a: Skip Saturday and Sunday between 11am and 5pm. That's the busiest window, when local shoppers and visitors fill the aisles.
+    a: Skip the stretch between 11am and 5pm on Saturdays, and on Sundays when the market is open. That's the busiest window, when local shoppers and visitors fill the aisles.
   - q: How long should I spend at the market?
     a: One to two hours is enough to wander the herb and produce sections, browse the food alley, and grab a snack or noodle bowl.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-04'
+updatedDate: '2026-12-28'
 ---
 ## Why Gyeongdong Market is worth the trip
 
@@ -87,9 +74,9 @@ It's a working market first, tourist stop second. Vendors weigh out herbs on han
 
 ## Getting there
 
-Gyeongdong Market sits in Dongdaemun District, on the eastern edge of central Seoul. If you're coming in from Ilsan or Goyang, plan for a 40–60 minute subway ride. The nearest stop is Jegi-dong Station on Seoul Subway Line 1, with exits leading almost directly into the market's covered lanes.
+Gyeongdong Market sits in Dongdaemun District, on the eastern edge of central Seoul. The nearest stop is Jegi-dong Station on Seoul Subway Line 1, and Exit 2 is about 300 m from the market.
 
-From Seoul Station, it's a straightforward ride with one possible transfer depending on the line. Taxis work too, but traffic around the market on a Saturday can eat up any time you'd save.
+From Seoul Station, Line 1 takes you there without a change. Taxis work too, but traffic around the market on a Saturday can eat up any time you'd save.
 
 ## What to see and eat
 
@@ -101,22 +88,23 @@ Things to look for:
 - **Roasted grains and nuts** sold by the scoop, great for snacking on the walk
 - **Dried anchovies and seaweed** stacked in open crates
 - **Street food stalls** offering hot snacks near the market's entrances
+- **Starbucks Gyeongdong 1960**, a café in the market's former cinema, where the old tiered seats still face the stage
 
 Don't expect polished signage or English menus everywhere. Half the fun is pointing at what smells good and asking the price with your fingers if the language barrier gets in the way.
 
 ## When to go
 
-The market keeps consistent hours every day, 9am to 6pm, with no weekly closing day listed. That said, timing your visit within those hours matters more than which day you pick.
+The market generally opens from 8am to 6pm and closes on alternate Sundays. Individual shops keep their own hours.
 
-Weekday mornings through afternoons stay relatively even in foot traffic, making any weekday a safe bet. On weekends, arrive right at opening, between 9am and 10am, to see stalls setting up without fighting crowds.
+Weekday mornings through afternoons stay relatively even in foot traffic, making any weekday a safe bet. On Saturdays, arrive between 9am and 10am to see stalls setting up without fighting crowds.
 
-Avoid Saturday or Sunday between 11am and 5pm if you can. That's when the aisles fill shoulder to shoulder with locals doing their weekly shopping and visitors snapping photos.
+If you can, avoid 11am to 5pm on Saturdays, and on Sundays when the market is open. That's when the aisles fill shoulder to shoulder with locals doing their weekly shopping and visitors snapping photos.
 
 ## How to visit like a local
 
-Gyeongdong Market is well and truly on the map now, so don't expect a quiet secret. Expect a crowd, and plan around it instead. The smartest move is going right at opening on a weekend, or really any time on a weekday, since foot traffic there stays steady rather than spiking.
+Gyeongdong Market is well and truly on the map now, so don't expect a quiet secret. Expect a crowd, and plan around it instead. The smartest move is going between 9am and 10am on a Saturday, or really any time on a weekday, since foot traffic there stays steady rather than spiking.
 
-Cash still rules in the herb stalls and food alley, though larger shops increasingly take cards, carry some won just in case. Prices are often marked but treated as a starting point; polite haggling on bulk herb purchases is normal, especially if you're buying more than a small bag.
+Cash still rules in the herb stalls and food alley, though larger shops increasingly take cards. Carry some won just in case. Prices are often marked but treated as a starting point; polite haggling on bulk herb purchases is normal, especially if you're buying more than a small bag.
 
 Don't rush the produce and herb sections just to find the food stalls. Locals shop here for specific ailments and household staples, so vendors expect real questions. Ask what a root or bark is used for and most will happily explain, even through gestures.
 

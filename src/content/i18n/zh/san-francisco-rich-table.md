@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: san-francisco-rich-table
-srcHash: '82b97ffc8d97'
+srcHash: '656b5e1b8a5e'
 title: Rich Table：旧金山美食推荐
 description: Rich Table 位于海斯谷（Hayes Valley）边缘的高夫街（Gough Street），只供应晚餐，是一家值得预订的餐厅，主打充满创意的加州料理（想想牛肝菌甜甜圈和沙丁鱼薯片），温馨的谷仓木装潢餐厅还能望见开放式厨房。
 quickAnswer: Rich Table 位于海斯谷（Hayes Valley）边缘的高夫街（Gough Street），只供应晚餐，是一家值得预订的餐厅，主打充满创意的加州料理（想想牛肝菌甜甜圈和沙丁鱼薯片），温馨的谷仓木装潢餐厅还能望见开放式厨房。餐厅每晚5点到10点营业；如果想独享整个用餐空间，工作日5点开门时前往最合适，同时要避开周末晚上7点到9点的高峰时段。价位中高，且务必提前预订——这里名气不小，并非什么秘密去处。
@@ -13,7 +13,7 @@ faq:
   - q: 周末应该避开哪个时段？
     a: 尽量避免在周五或周六晚上7点到9点之间到达。这是最繁忙的时段，无论是餐桌还是吧台座位，等候时间都会最长。
   - q: 没有车的话如何前往 Rich Table？
-    a: 可以乘坐 BART 或 Muni 地铁到市政中心站（Civic Center station），沿高夫街往西北方向步行约12-15分钟，或者搭乘21路海斯（21-Hayes）公交车，该线路在距离餐厅（199 Gough St）仅一个街区的地方设有站点。
+    a: 乘坐 Muni 地铁到范尼斯站（Van Ness station），步行约5分钟即可到达餐厅（199 Gough St）。如果你乘坐 BART，在市政中心站（Civic Center station）下车后步行约12-15分钟即可。另有6路公交车（6 Hayes/Parnassus）沿海斯街（Hayes Street）行驶，距离餐厅约两个街区。
   - q: 大概需要花多少钱？
     a: 就旧金山的餐饮消费而言，这里属于中高价位——并非城中最贵的品鉴菜单餐厅，但要做好享用一顿有多道分享菜肴的正式晚餐的预算，而不是简单便宜的一餐。
 ---
@@ -26,7 +26,7 @@ faq:
 
 ## 如何前往
 
-Rich Table 位于高夫街 199 号（199 Gough St），正好处在海斯谷与西增区（Western Addition）边缘交界处，距离阿拉莫广场（Alamo Square）华丽的维多利亚式山墙和帕特里夏绿地（Patricia's Green）宽阔的草坪只有几个街区。如果你乘坐 BART 或 Muni 地铁，可在市政中心站（Civic Center station）下车，沿高夫街往西北方向步行约12-15分钟，或者搭乘21路海斯（21-Hayes）公交车，车站距离餐厅仅一个街区。海斯谷大部分晚上街边停车位都很紧张，建议预留额外时间绕圈找车位，或者停在附近的车库步行前往——无论如何，这一带的精品店和酒吧都很适合饭前散步消遣。
+Rich Table 位于高夫街 199 号（199 Gough St），正好处在海斯谷与西增区（Western Addition）边缘交界处，距离阿拉莫广场（Alamo Square）华丽的维多利亚式山墙和帕特里夏绿地（Patricia's Green）宽阔的草坪只有几个街区。如果你乘坐 Muni 地铁，可在范尼斯站（Van Ness station）下车，步行约5分钟即可到达餐厅。乘坐 BART 则在市政中心站（Civic Center station）下车，步行约12-15分钟。6路公交车（6 Hayes/Parnassus）沿海斯街（Hayes Street）行驶，距离餐厅约两个街区。海斯谷大部分晚上街边停车位都很紧张，建议预留额外时间绕圈找车位，或者停在附近的车库步行前往——无论如何，这一带的精品店和酒吧都很适合饭前散步消遣。
 
 ## 用餐体验
 

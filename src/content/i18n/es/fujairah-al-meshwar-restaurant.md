@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: fujairah-al-meshwar-restaurant
-srcHash: 'ade55e637cb2'
+srcHash: 'd784e835ce6e'
 title: 'Restaurante Al Meshwar: dónde comer en Fujairah'
 description: Al Meshwar es un concurrido restaurante libanés de parrilla, sin lujos, ubicado en Hamad Bin Abdulla Road en Fujairah City, cerca del centro comercial Fujairah City Centre. Es una opción segura para probar parrilladas mixtas, shawarma y mezze a precios moderados (nivel de precio 2 de 4, calificación de 4.1 con más de 3,600 reseñas).
 quickAnswer: Al Meshwar es un concurrido restaurante libanés de parrilla, sin lujos, ubicado en Hamad Bin Abdulla Road en Fujairah City, cerca del centro comercial Fujairah City Centre. Es una opción segura para probar parrilladas mixtas, shawarma y mezze a precios moderados (nivel de precio 2 de 4, calificación de 4.1 con más de 3,600 reseñas). Conviene ir a almorzar o cenar temprano para evitar la hora pico de la noche, y lo mejor es concentrarse en las carnes a la parrilla y el mezze fresco, que es justamente lo que mantiene a este lugar siempre lleno.
@@ -38,7 +38,7 @@ Los jugos recién exprimidos y el té o café al estilo libanés completan la co
 
 ## Cuándo ir
 
-El almuerzo (entre la 1 y las 3pm aproximadamente) y las primeras horas de la noche (antes de las 7pm) suelen ser más tranquilos que la avalancha posterior a las 8pm, cuando el restaurante se llena de familias y grupos que salen del trabajo o de rezar. Los fines de semana —sobre todo las noches de jueves y viernes, siguiendo el patrón de fin de semana jueves-viernes de los Emiratos— traen la mayor afluencia de gente.
+El almuerzo (entre la 1 y las 3pm aproximadamente) y las primeras horas de la noche (antes de las 7pm) suelen ser más tranquilos que la avalancha posterior a las 8pm, cuando el restaurante se llena de familias y grupos que salen del trabajo o de rezar. La mayor afluencia se registra los fines de semana, sobre todo las noches de viernes y sábado.
 
 Para quienes visiten Fujairah por un día y quieran incluir el Fuerte de Fujairah, la Mezquita Al Bidyah o el Corniche, conviene ubicar el almuerzo aquí a media tarde para que tanto la comida como el resto del itinerario fluyan sin contratiempos.
 

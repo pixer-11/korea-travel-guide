@@ -58,14 +58,14 @@ faq:
   - q: What are the opening hours?
     a: It's open every day, including weekends, from 9:00 AM to 6:00 PM, so there's flexibility in when you visit.
   - q: How do I get to the Silk factory from Fergana or Tashkent?
-    a: There's no direct train to Margilan, so take a shared taxi or private car from Fergana city (about 12km away) or from Tashkent via the valley road, then a short local taxi to Mustaqillik ko'chasi.
+    a: Take a direct train from Tashkent to Margilan or a shared taxi or private car from Fergana city, about 12km away, then a short local taxi to Mustaqillik ko'chasi.
   - q: Is it worth buying silk here versus in Tashkent?
     a: Yes, buying directly from the workshop in Margilan is generally cheaper than boutique prices in Tashkent, and you can see exactly how the fabric was made.
   - q: When is the best time to visit to avoid crowds?
     a: Weekday mornings are quietest. If you also want to see the bazaar, aim for a Thursday or Sunday when Kumtepa market is running.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-16'
+updatedDate: '2026-12-28'
 ---
 
 ## Why Margilan, and why this factory
@@ -89,13 +89,13 @@ The looms clatter in a steady rhythm as weavers throw the shuttle back and forth
 
 ## The showroom and buying silk
 
-At the end of the tour, most visits pass through a small shop selling scarves, wall hangings, and bolts of atlas and adras cloth woven on-site. Prices are generally lower here than in Tashkent boutiques since you're buying direct from the workshop.
+At the end of the tour, most visitors pass through a small shop selling scarves, wall hangings, and bolts of atlas and adras cloth woven on-site. Prices are generally lower here than in Tashkent boutiques since you're buying direct from the workshop.
 
-Nobody pressures you to buy. It's worth handling the fabric anyway, the difference between machine-loomed and hand-loomed ikat is obvious once someone points out the slightly irregular, hand-tied edges of the pattern.
+Nobody pressures you to buy. It's worth handling the fabric anyway. The difference between machine-loomed and hand-loomed ikat is obvious once someone points out the slightly irregular, hand-tied edges of the pattern.
 
 ## Getting there from Fergana or Tashkent
 
-Margilan sits about 12km from Fergana city and is an easy stop if you're already touring the valley. Most travelers arrive by shared taxi or private car from Fergana, Kokand, or Andijan, since there's no direct rail passenger service into Margilan itself.
+Margilan sits about 12km from Fergana city and is an easy stop if you're already touring the valley. Most travelers arrive by shared taxi or private car from Fergana, Kokand or Andijan. From Tashkent, you can also take a direct train to Margilan.
 
 From central Margilan, a taxi to Mustaqillik ko'chasi takes only a few minutes. Ask your driver for "ipak fabrikasi" (silk factory). It's a locally understood landmark even without a street number.
 

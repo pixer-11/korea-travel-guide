@@ -38,18 +38,19 @@ tags:
   - "local market"
 quickAnswer: "Plaza de Armas de Ollantaytambo is the main square of Ollantaytambo, the Inca-built town at the western end of Peru's Sacred Valley, and it is an open public square you can walk through at any hour. Spend 30–60 minutes here, then walk a few minutes to the Ollantaytambo ruins or about 15 minutes down to the train station for Machu Picchu."
 faq:
-  - q: "How do I get from the Plaza de Armas to Ollantaytambo train station?"
-    a: "Walk downhill for about 15 minutes, or take a mototaxi from the edge of the plaza. PeruRail and Inca Rail trains to Aguas Calientes (for Machu Picchu) leave from there."
-  - q: "Is the plaza open at night?"
-    a: "Yes, it is a public square you can walk through at any hour. Side lanes can be dimly lit, so watch for the open water channels."
-  - q: "How long should I spend at the plaza?"
-    a: "About 30–60 minutes for the square and nearby lanes. Add 2–3 hours if you also visit the Ollantaytambo ruins, a short walk away."
-  - q: "When is the best time to visit?"
-    a: "Early morning and evening tend to be calmer. Machu Picchu trains draw people away at dawn, and day tours from Cusco usually arrive later in the morning."
-  - q: "What is near the plaza?"
-    a: "The Ollantaytambo archaeological site across the Patacancha river, the Pinkuylluna storehouses on the hill above town, and colectivos to Urubamba and Cusco."
+  - q: How do I get from the Plaza de Armas to Ollantaytambo train station?
+    a: Walk downhill for about 15 minutes, or take a mototaxi from the edge of the plaza. PeruRail and Inca Rail trains to Aguas Calientes (for Machu Picchu) leave from there. Both operators ask you to arrive at least 30 minutes before departure, and Inca Rail requires your ticket and ID.
+  - q: Is the plaza open at night?
+    a: Yes, it is a public square you can walk through at any hour. Side lanes can be dimly lit, so watch for the open water channels.
+  - q: How long should I spend at the plaza?
+    a: About 30–60 minutes for the square and nearby lanes. Add 2–3 hours if you also visit the Ollantaytambo ruins, a short walk away.
+  - q: When is the best time to visit?
+    a: Early morning and evening tend to be calmer. Machu Picchu trains draw people away at dawn, and day tours from Cusco usually arrive later in the morning.
+  - q: What is near the plaza?
+    a: The Ollantaytambo archaeological site across the Patacancha river, the Pinkuylluna storehouses on the hill above town, and colectivos to Urubamba and Cusco.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 ## A square set on an Inca street plan
@@ -68,7 +69,7 @@ Most visitors pass through for one of three reasons:
 - **The train:** PeruRail and Inca Rail services to Aguas Calientes, the town below Machu Picchu, leave from the station about 15 minutes' walk downhill.
 - **Transport:** colectivos and mototaxis, the small three-wheeled taxis, gather around the plaza's edges for Urubamba and onward to Cusco.
 
-That makes the plaza a natural meeting point. If you have a gap of an hour before your train, spend it here and on the lanes behind it rather than at the station.
+That makes the plaza a natural meeting point. If you have a gap of an hour before your train, spend a quarter of an hour here and on the lanes behind it, then set off for the station about 45 minutes before departure.
 
 The square is well known and much reviewed, so don't expect it to yourself. It works best as a base for exploring, not a single sight to tick off.
 

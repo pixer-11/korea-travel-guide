@@ -20,41 +20,35 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:584._Dresdner_Striezelmarkt_2018.jpg"
 place:
-  id: "ChIJ7akFnmfPCUcRINQ7wqdQ6ik"
-  name: "Dresdner Striezelmarkt"
-  address: "Altmarkt, 01067 Dresden, Germany"
+  id: ChIJ7akFnmfPCUcRINQ7wqdQ6ik
+  name: Dresdner Striezelmarkt
+  address: Altmarkt, 01067 Dresden, Germany
   rating: 4.7
   userRatingsTotal: 4701
-  googleMapsUrl: "https://maps.google.com/?cid=3020315181553800224&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=3020315181553800224&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 51.049675199999996
   lng: 13.7379815
-  openingHours:
-    - "Monday: Open 24 hours"
-    - "Tuesday: Open 24 hours"
-    - "Wednesday: Open 24 hours"
-    - "Thursday: Open 24 hours"
-    - "Friday: Open 24 hours"
-    - "Saturday: Open 24 hours"
-    - "Sunday: Open 24 hours"
-  phone: '+49 351 491700'
+  phone: +49 351 491700
+  hoursOmitted: The market only opens during Advent, see the guide
 tags:
   - "dresden"
   - "local market"
-quickAnswer: "The Dresdner Striezelmarkt fills the Altmarkt square in Dresden's old town every Advent. It is one of Germany's oldest Christmas markets, first recorded in 1434, and the place to go for Dresdner Stollen, wooden crafts from the Erzgebirge and mulled wine. The square is open all hours, but the stalls only run in the weeks before Christmas, so check this year's dates and times on the official city site before you go."
+quickAnswer: The Dresdner Striezelmarkt fills the Altmarkt square in Dresden's old town every Advent. It is one of Germany's oldest Christmas markets, first recorded in 1434, and the place to go for Dresdner Stollen, wooden crafts from the Erzgebirge and mulled wine. The square is open all hours, but the stalls only run during Advent. The next market is planned for 24 November to 24 December 2027, and the official city website has the daily opening times.
 faq:
-  - q: "When does the Dresdner Striezelmarkt take place?"
-    a: "It runs during Advent, generally from late November until Christmas Eve. Exact dates and daily times change each year and are published on Dresden's official city site."
-  - q: "How do I get to the Striezelmarkt?"
-    a: "It's on the Altmarkt in the old town. Take the tram to Altmarkt or Postplatz, or walk north up Prager Straße from Dresden Hauptbahnhof in about 10–15 minutes."
-  - q: "What should I buy or eat there?"
-    a: "Dresdner Stollen is the signature buy. For souvenirs, look for Erzgebirge woodcraft: smoking men, nutcrackers and Schwibbögen candle arches. There are also Herrnhut stars and the prune-figure Pflaumentoffel. Have Glühwein in the seasonal mug."
-  - q: "How long should I spend at the market?"
-    a: "Allow at least two hours. Add time for the Frauenkirche and the Neumarkt market, a five-minute walk away."
-  - q: "How does the Glühwein mug deposit work?"
-    a: "A deposit (Pfand) is added to your first drink. Return the mug to a participating stall to get it back, or keep it as a souvenir. Prices are posted on each stall."
+  - q: When does the Dresdner Striezelmarkt take place?
+    a: It runs during Advent, generally from late November until Christmas Eve. The next one is planned for 24 November to 24 December 2027. Check Dresden's official city website for daily opening times.
+  - q: How do I get to the Striezelmarkt?
+    a: It's on the Altmarkt in the old town. Take the tram to Altmarkt or Postplatz, or walk north up Prager Straße from Dresden Hauptbahnhof in about 10–15 minutes.
+  - q: What should I buy or eat there?
+    a: 'Dresdner Stollen is the signature buy. For souvenirs, look for Erzgebirge woodcraft: smoking men, nutcrackers and Schwibbögen candle arches. There are also Herrnhut stars and the prune-figure Pflaumentoffel. Have Glühwein in the seasonal mug.'
+  - q: How long should I spend at the market?
+    a: Allow at least two hours. Add time for the Frauenkirche and the Neumarkt market, a five-minute walk away.
+  - q: How does the Glühwein mug deposit work?
+    a: A deposit (Pfand) is added to your first drink. Return the mug to a participating stall to get it back, or keep it as a souvenir. Prices are posted on each stall.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 A wooden pyramid taller than the houses around it turns slowly over the Altmarkt. Carved figures ride each tier, and the whole thing is driven by the rising warmth of candles, in the old Erzgebirge style. Below it, rows of timber huts with pitched roofs fill the square. This is the Dresdner Striezelmarkt, and it has been held here since 1434.
@@ -89,7 +83,7 @@ Glühwein comes in a ceramic mug, and the price includes a deposit (*Pfand*). Ha
 
 Payment is mixed. More stalls take cards every year, but small craft huts and snack stands may still want cash, so carry some euros.
 
-This is no secret. The Striezelmarkt is one of the best-known Christmas markets in Germany, and coach tours plan whole trips around it. Reasoning from how these markets usually work, weekday daytimes are easier than evenings, and Advent weekends are the busiest. Keep your bag in front of you in the tight lanes near the pyramid.
+This is no secret. The Striezelmarkt is one of the best-known Christmas markets in Germany, and coach tours plan whole trips around it. If the usual Christmas market pattern holds, weekdays during the day are quieter than evenings, and Advent weekends are the busiest. Keep your bag in front of you in the tight lanes near the pyramid.
 
 ## Around the square and beyond
 

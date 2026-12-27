@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: barcelona-placa-nova
-srcHash: 'b8e62acaf831'
+srcHash: '7b20b5f3c03b'
 title: 'Plaça Nova: Guía de viaje de Barcelona'
 description: Plaça Nova es la pequeña plaza bordeada de palmeras justo donde las murallas medievales de Barcelona se encuentran con el Barrio Gótico, encajada entre la Catedral y la Carrer del Bisbe.
 quickAnswer: Plaça Nova es la pequeña plaza bordeada de palmeras justo donde las murallas medievales de Barcelona se encuentran con el Barrio Gótico, encajada entre la Catedral y la Carrer del Bisbe. Se puede ver fácilmente en 15-20 minutos, es mejor visitarla a primera hora de la mañana antes de que la Catedral se llene de gente, y merece la pena combinarla con un paseo por la Carrer del Bisbe hasta la Plaça Sant Jaume.
@@ -28,7 +28,7 @@ Colócate en el centro y mira hacia arriba. A un lado, dos torres romanas circul
 
 La plaza en sí es compacta, más un cruce ensanchado que una plaza propiamente dicha, pero está llena de detalles que merece la pena observar.
 
-- Los arcos del acueducto romano y las torres defensivas, algunos de los restos romanos mejor conservados de la ciudad
+- Las torres defensivas romanas y dos arcos reconstruidos en 1958 para señalar el punto por donde el acueducto entraba en la ciudad romana
 - La fachada principal de la Catedral y sus torres campanario, especialmente impresionantes con la luz del atardecer
 - El friso de Picasso en el edificio del Col·legi d'Arquitectes
 - El inicio de la Carrer del Bisbe, el estrecho callejón gótico que conduce hacia la Plaça Sant Jaume
@@ -43,7 +43,7 @@ La parada de metro más cercana es Jaume I, en la Línea 4, a unos 5 minutos a p
 
 ## Cuándo ir
 
-Como está justo a la puerta de la Catedral, Plaça Nova se llena cada vez que los grupos turísticos se reúnen para la foto de la fachada. La mañana temprano, antes de las 10:00, es tu mejor momento: luz suave sobre la piedra y espacio para ver realmente las torres romanas sin un mar de teléfonos en alto. Los domingos por la mañana también puede haber un pequeño mercado de antigüedades en la plaza, algo que vale la pena tener en cuenta si te gusta curiosear.
+Como está justo a la puerta de la Catedral, Plaça Nova se llena cada vez que los grupos turísticos se reúnen para la foto de la fachada. La mañana temprano, antes de las 10:00, es tu mejor momento: luz suave sobre la piedra y espacio para ver realmente las torres romanas sin un mar de teléfonos en alto. En la plaza se celebra un pequeño mercado de antigüedades en fechas concretas, salvo en agosto, cuando no hay mercado. Si te gusta curiosear y quieres hacer coincidir tu visita con el mercado, consulta las fechas publicadas.
 
 Evita el mediodía en temporada alta si puedes. La piedra desprende calor, hay poca sombra y los grupos de cruceros suelen concentrarse aquí entre la media mañana y la primera hora de la tarde.
 

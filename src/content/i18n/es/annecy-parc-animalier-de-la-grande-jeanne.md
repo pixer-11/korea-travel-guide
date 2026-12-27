@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: annecy-parc-animalier-de-la-grande-jeanne
-srcHash: '12347efb4072'
+srcHash: 'f1ed5123b88f'
 title: 'Parc Animalier de la Grande Jeanne: guía de viaje de Annecy'
 description: 'El Parc Animalier de la Grande Jeanne se encuentra en las laderas bajas del Semnoz, unos 4 km por encima de Annecy; la entrada es gratuita, está abierto las 24 horas y no hay taquilla que retrase el acceso. 4,2★ (1.349 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: El Parc Animalier de la Grande Jeanne se encuentra en las laderas bajas del Semnoz, unos 4 km por encima de Annecy. La entrada es gratuita, el parque está abierto las 24 horas y no hay taquilla que ralentice el acceso. Los fines de semana, el momento más tranquilo es entre las 7:00 y las 9:00, mientras que la mayor afluencia se da entre las 11:00 y las 17:00, así que llegar temprano permite evitar las multitudes. Conviene llevar un picnic y calzado cómodo para los caminos de grava, y hay que tener en cuenta que los animales que se ven son especies alpinas salvajes, como marmotas e íbices, y no leones ni elefantes.
+quickAnswer: El Parc Animalier de la Grande Jeanne se encuentra en las laderas bajas del Semnoz, unos 4 km por encima de Annecy. La entrada es gratuita, el parque está abierto las 24 horas y no hay taquilla que ralentice el acceso. Los fines de semana, el momento más tranquilo es entre las 7:00 y las 9:00, mientras que la mayor afluencia se da entre las 11:00 y las 17:00, así que llegar temprano permite evitar las multitudes. Conviene llevar un picnic y calzado cómodo para los caminos de grava, y tener en cuenta que aquí se ven gamos, ciervos comunes y muflones, no leones ni elefantes.
 faq:
   - q: ¿Es gratuita la visita al Parc Animalier de la Grande Jeanne?
     a: Sí, la entrada es gratuita y no hay taquilla ni personal en la puerta; simplemente se aparca y se entra caminando.
@@ -18,11 +18,11 @@ faq:
     a: No, el parque no cuenta con restaurante ni cafetería. Conviene llevar el propio picnic, ya que las terrazas de césped junto a los cercados están pensadas precisamente para eso.
 ---
 
-En la mayoría de los zoológicos hay que hacer cola en una taquilla antes incluso de decidir si merece la pena entrar. Aquí ese paso desaparece por completo: se aparca junto a la Route du Semnoz, se cruza una verja abierta y, sin más trámite, ya se está frente a unos rebecos pastando en una ladera que hace un siglo era terreno de labranza.
+En la mayoría de los zoológicos hay que hacer cola en una taquilla antes incluso de decidir si merece la pena entrar. Aquí ese paso desaparece por completo: se aparca junto a la Route du Semnoz, se camina hasta la valla y ya se ven los gamos pastando en una ladera arbolada.
 
 ## Qué es realmente la Grande Jeanne
 
-No se trata de un zoológico repleto de grandes especies importadas, sino de un parque regional de fauna salvaje instalado en un pasto de montaña, centrado en animales que realmente habitan los Alpes: marmotas, íbices, rebecos, jabalíes, zorros y varias especies de ciervos comparten cercados que siguen la pendiente natural del Semnoz en lugar de recorrer un circuito llano y asfaltado.
+No se trata de un zoológico repleto de grandes especies importadas. Es un pequeño parque de fauna salvaje situado en la ladera, donde viven el gamo, el ciervo común y el muflón, esa oveja salvaje de cuernos en espiral. Los cercados siguen la pendiente natural del Semnoz en lugar de formar un circuito llano y asfaltado.
 
 Los senderos no están pavimentados y en algunos tramos resultan irregulares, y se abren paso entre vallas de madera y grupos de pinos. No hay un gran edificio de entrada ni una tienda de recuerdos que domine el paisaje. El conjunto se parece más a una pequeña explotación alpina en funcionamiento que, de paso, permite pasear por su interior.
 
@@ -38,11 +38,11 @@ Al no haber personal ni verja de control como en una atracción de pago, tampoco
 
 ## Cuándo ir para disfrutar de los animales casi en solitario
 
-Según la previsión, el parque tiene su momento de menor afluencia las mañanas de fin de semana, entre las 7:00 y las 9:00, antes de que lleguen los excursionistas que suben desde Annecy.
+Los fines de semana, el parque está más tranquilo entre las 7:00 y las 9:00, antes de que lleguen los excursionistas que suben en coche desde Annecy.
 
-Los fines de semana, la afluencia aumenta de forma progresiva y alcanza su punto máximo entre las 11:00 y las 17:00, cuando familias y grupos de picnic ocupan las zonas de césped cercanas a los cercados. Si la visita es en sábado o domingo, llegar temprano cambia realmente la experiencia: los animales están más activos con el frescor de la mañana y no hay que compartir la valla con una docena de visitantes intentando fotografiar al mismo íbice.
+Los fines de semana, la afluencia aumenta de forma progresiva y alcanza su punto máximo entre las 11:00 y las 17:00, cuando familias y grupos de picnic ocupan las zonas de césped cercanas a los cercados. Si la visita es en sábado o domingo, llegar temprano cambia realmente la experiencia: los animales están más activos con el frescor de la mañana y no hay que compartir la valla con una docena de visitantes intentando fotografiar al mismo ciervo macho.
 
-Entre semana el patrón no es tan marcado, pero la lógica se mantiene: durante el curso escolar, las mañanas suelen estar más tranquilas que una tarde soleada de fin de semana.
+Entre semana es más fácil evitar las aglomeraciones. Durante el curso escolar, las mañanas suelen ser más tranquilas que una tarde soleada de fin de semana.
 
 ## El ritual del picnic en la ladera
 
@@ -56,7 +56,8 @@ Al estar abierto las 24 horas y sin control en la entrada, el parque tampoco ofr
 
 - Conviene usar calzado adecuado: el terreno es de grava y tierra compactada, con tramos de pendiente considerable.
 - Si se lleva perro, debe ir atado, ya que el ganado y las especies semisalvajes están muy cerca de las vallas.
-- La primavera y el principio del verano son las mejores épocas para ver a las crías más activas, ya que en esos meses suelen verse íbices y ciervos jóvenes en los cercados.
+- Para ver a las crías, conviene venir a finales de primavera o principios de verano.
+- Si hay tiempo, merece la pena dar un paseo. El parque también es el punto de partida del sendero señalizado Circuit des Puisots.
 - Se puede combinar la visita con la subida a la cima del Semnoz, ya que el parque se encuentra en la misma carretera que conduce al mirador del Crêt de Chatillon.
 
 ## Por qué sigue siendo un lugar discreto a pesar de ser conocido
@@ -67,6 +68,6 @@ Esa ausencia forma parte de su atractivo. Funciona más bien como un pequeño pa
 
 ## Antes de subir en coche
 
-Como el parque no tiene un horario fijo más allá de permanecer abierto de forma continua, conviene consultar la señalización actual o la información local si se planea una visita muy temprana o muy tardía, por si hubiera cambios estacionales en el acceso a la propia carretera del Semnoz, que pueden afectar la ruta durante el invierno.
+El parque nunca cierra, pero en invierno la nieve puede afectar a la carretera del Semnoz, así que conviene consultar el estado de la vía si se planea una visita muy temprano o muy tarde.
 
 Conviene ir preparado para un clima de montaña cambiante, incluso si en la localidad de Annecy hace calor y sol, ya que la subida en altitud durante el trayecto es suficiente para que la temperatura baje varios grados.

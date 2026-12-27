@@ -53,49 +53,37 @@ quickAnswer: >-
   plan a visit, since the rest of the week the doors stay shut.
 faq:
   - q: What are the opening hours for Grosse Cloche?
-    a: >-
-      Only Mondays 3:15-3:45pm and 4:00-4:30pm, and Saturdays 10:30-11:45am plus
-      12:00-12:30pm. Closed Tuesday through Sunday except Saturday.
+    a: Only Mondays 3:15–3:45pm and 4:00–4:30pm, and Saturdays 10:30–11:00am, 11:15–11:45am and 12:00–12:30pm. Closed Tuesday through Sunday except Saturday.
   - q: Do I need to book ahead?
-    a: >-
-      There's no formal booking; entry is by short guided slot on the days
-      listed. Arrive a few minutes before the slot starts since space is
-      limited.
+    a: Book ahead through Bordeaux Tourism's tour calendar, as groups are limited to five people. Arrive a few minutes before your slot starts. Children under six cannot enter.
   - q: How long does a visit take?
-    a: >-
-      The guided interior visit runs 15-20 minutes covering the stairwell, bell
-      chamber and former dungeon. The exterior can be viewed anytime from Rue
-      Saint-James.
+    a: The guided interior visit lasts 30 minutes and is in French, covering the stairwell, bell chamber and former dungeon. The exterior can be viewed anytime from Rue Saint-James.
   - q: Where is Grosse Cloche located?
-    a: >-
-      On Rue Saint-James in central Bordeaux, near Place Saint-Pierre and a
-      short walk from the Saint-Michel basilica.
+    a: On Rue Saint-James in central Bordeaux, near Place Saint-Pierre and a short walk from the Saint-Michel basilica.
   - q: Can I hear the bell ring?
-    a: >-
-      Rarely. The 7.75-ton bell is only rung on special occasions, not as part
-      of the regular visit.
+    a: The 7.75-ton bell rings at noon on the first Sunday of each month and on special occasions, not as part of the regular visit.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-20'
+updatedDate: '2026-12-28'
 ---
 Grosse Cloche is a gatehouse, not a church tower, though the bell inside makes people assume otherwise. It straddles Rue Saint-James on two round turrets with pointed slate roofs, all that remains of Bordeaux's medieval city wall. Cars and pedestrians pass directly beneath the arch, which is how most visitors first see it, craning their necks from street level.
 
-The bell itself hangs in the belfry above what was once a holding cell for juvenile prisoners. It's rung only on special occasions, not daily, so don't expect to hear it on an ordinary visit. The dungeon below adds a darker layer to a monument most people photograph for its facade alone.
+The bell itself hangs in the belfry above what was once a holding cell for juvenile prisoners. It rings at noon on the first Sunday of each month and on special occasions, so don't expect to hear it on an ordinary visit. The dungeon below adds a darker layer to a monument most people photograph for its facade alone.
 
 ## Getting inside the gatehouse
 
 Interior access is the catch here. Opening hours are extremely narrow: Mondays 3:15–3:45pm and 4:00–4:30pm, Saturdays 10:30–11:00am, 11:15–11:45am and 12:00–12:30pm. Closed every other day, including Sunday.
 
-Each window is a guided slot, not open browsing, so arrive a few minutes early rather than exactly on time. With a 4.6 rating from thousands of reviews, demand for these short slots is real. Space inside is limited by the narrow medieval stairwell, so groups are kept small by necessity.
+Each window is a guided slot, not open browsing, so arrive a few minutes early rather than exactly on time. With a 4.6 rating from thousands of reviews, demand for these short slots is real. Space inside is limited by the narrow medieval stairwell, so groups are limited to five people. Children under six cannot enter.
 
 ## Beating the crowds at a very popular site
 
-This is one of Bordeaux's most-visited monuments, so the brief opening windows fill fast. There's no way to book ahead informally; showing up early to the specific Monday or Saturday slot is your best strategy. If a slot is full, the facade and gate arch remain viewable anytime, so a repeat visit isn't wasted.
+This is one of Bordeaux's most-visited monuments, so the brief opening windows fill fast. Your best strategy is to reserve a Monday or Saturday slot in advance through Bordeaux Tourism's tour calendar. If a slot is full, the facade and gate arch remain viewable anytime, so a repeat visit isn't wasted.
 
-Since access is guided and time-boxed, don't expect to linger. Fifteen to twenty minutes covers the stairwell, the bell chamber and the former cell. Photograph the exterior first, from across Rue Saint-James, where you get the full twin-turret silhouette against the sky.
+Since access is guided and time-boxed, don't expect to linger. The 30-minute tour in French covers the stairwell, the bell chamber and the former cell. Photograph the exterior first, from across Rue Saint-James, where you get the full twin-turret silhouette against the sky.
 
 ## Where it sits in the old town
 
-Rue Saint-James runs through Bordeaux's historic core, an easy walk from Place Saint-Pierre and the Saint-Michel quarter. The street itself narrows right at the gate, a reminder that this was once a checkpoint into the walled city rather than a monument built for show. Nearby facades are stone-fronted townhouses typical of the neighborhood, so the gate doesn't announce itself with signage, just the sudden turrets overhead.
+Rue Saint-James runs through Bordeaux's historic core, an easy walk from Place Saint-Pierre and the Saint-Michel quarter. The street itself narrows right at the gate, a reminder that this was once a checkpoint into the walled city rather than a monument built for show. The nearby buildings are stone-fronted townhouses typical of the neighborhood, so the gate doesn't announce itself with signage, just the sudden turrets overhead.
 
 Pair a visit with a wander toward the Saint-Michel basilica and its flea market streets, a ten-minute walk south. Because entry hours are so restricted, most itineraries treat Grosse Cloche as a five-minute photo stop and save the guided climb for whichever day matches their schedule. If the bell tower slot matters to you, build your Bordeaux day around the Monday or Saturday times rather than the other way around.

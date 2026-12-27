@@ -63,28 +63,18 @@ quickAnswer: >-
   then fold in the adjacent Casa di Colombo and the Sant'Andrea cloister.
 faq:
   - q: Is Porta Soprana free to visit?
-    a: >-
-      Yes. It's an open-air monument on a public street with no ticket booth,
-      open 24 hours every day.
+    a: Yes. The arch is on a public street with no ticket booth, open 24 hours every day. Both towers are closed for structural maintenance, and no reopening date has been announced.
   - q: How long should I spend there?
-    a: >-
-      15-20 minutes for the gate itself; add 20-30 minutes if you also walk
-      through the adjacent Casa di Colombo site and Sant'Andrea cloister.
+    a: 15-20 minutes for the gate itself; add 20-30 minutes if you also walk through the adjacent Casa di Colombo site and Sant'Andrea cloister.
   - q: What's the nearest landmark for directions?
-    a: >-
-      Piazza De Ferrari, Genoa's central square, is about a 5-minute walk north
-      via Via Dante.
+    a: Piazza De Ferrari, Genoa's central square, is about a 5-minute walk north via Via Dante.
   - q: When is it busiest?
-    a: >-
-      Weekend evenings from 5pm to 11pm, when nearby bars and the steps around
-      Sant'Andrea fill up. Weekday mornings are calmer.
+    a: Weekend evenings from 5pm to 11pm, when nearby bars and the steps around Sant'Andrea fill up. Weekday mornings are calmer.
   - q: Is Casa di Colombo actually Columbus's house?
-    a: >-
-      It's traditionally marked as his childhood home, though historians debate
-      the exact claim; it's still the accepted local landmark next to the gate.
+    a: It's traditionally marked as his childhood home, though historians debate the exact claim; it's still the accepted local landmark next to the gate.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-18'
+updatedDate: '2026-12-28'
 ---
 ## Two towers, one surviving gate
 
@@ -100,11 +90,11 @@ The site rewards five extra minutes of looking sideways, not just up.
 - **Cloister of Sant'Andrea**: a quiet 12th-century cloister with paired columns, tucked just downhill.
 - **Piazza Dante**: the modern square below, ringed by 1930s office blocks that make the medieval gate look even more marooned in time.
 
-None of these charge admission, and all three sit within a two-minute walk of each other.
+All three sit within a two-minute walk of each other. You can see Casa di Colombo from outside, but you'll normally need a ticket to go inside.
 
 ## When to come
 
-Porta Soprana has no gate hours because it's an open monument, not a ticketed one: you can walk through at 7am or midnight and find it unlocked and unstaffed. Weekend evenings between 5pm and 11pm are the busiest stretch, when the area fills with people heading to nearby bars and the Sant'Andrea steps become an informal hangout spot. If you want the towers to yourself for photos, aim for a weekday morning instead, before the aperitivo crowd arrives.
+You can walk through the arch at 7am or midnight and find it unlocked and unstaffed. Both towers are closed for structural maintenance, and no reopening date has been announced. Weekend evenings between 5pm and 11pm are the busiest stretch, when the area fills with people heading to nearby bars and the Sant'Andrea steps become an informal hangout spot. If you want the towers to yourself for photos, aim for a weekday morning instead, before the aperitivo crowd arrives.
 
 There's no ticket booth and no queue system: this is a public street monument, so you simply walk under the arch like any local commuter.
 

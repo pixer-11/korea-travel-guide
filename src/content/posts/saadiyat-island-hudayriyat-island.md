@@ -72,7 +72,7 @@ faq:
       their own separate fees, which are worth confirming on arrival.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-12'
+updatedDate: '2026-12-28'
 ---
 
 ## Why Hudayriyat Island earns a visit
@@ -103,23 +103,23 @@ The water here is shallow and calm close to shore, which makes it comfortable fo
 
 ## When to go
 
-Hudayriyat never closes, it's open 24 hours every day of the week, but the desert sun dictates the real schedule. Midday between roughly May and September is brutally hot; locals shift almost everything to early morning or after dark.
+Hudayriyat is open 24 hours every day of the week, but the desert sun dictates the real schedule. Midday between roughly May and September is brutally hot; locals shift almost everything to early morning or after dark.
 
 Cooler months, from November through March, are the sweet spot for a full afternoon outdoors. Even in summer, sunrise laps on the cycling track or a post-sunset stroll along the beach are genuinely comfortable.
 
-Weekday mornings are noticeably quieter than Friday and Saturday, when families and fitness groups pack the track and beach areas.
+Weekday mornings are noticeably quieter than Saturday and Sunday, when families and fitness groups pack the track and beach areas.
 
 ## How to visit like a local
 
 Hudayriyat is well-known among Abu Dhabi residents as the city's default fitness venue, not a discovery, so plan around the crowds rather than expecting solitude.
 
 - **Time it right**: arrive before 8am for a calm run or ride, or wait until after 5pm when the heat breaks and the light turns gold.
-- **Pay by card or mobile wallet** at cafés and rental kiosks, cash works too, but tap payment is standard across the UAE.
+- **Pay by card or mobile wallet** at cafés and rental kiosks. Cash works too, but tap payment is standard across the UAE.
 - **No tipping obligation** at kiosks, though rounding up for beach club staff is appreciated.
-- **Bring your own bike if you have one**, rental queues can build fast on weekend mornings.
+- **Bring your own bike if you have one**, as rental queues can build fast on weekend mornings.
 - **Book beach club access ahead** for weekends; walk-ins are fine on quieter weekdays.
 - **Skip the midday visit** in summer. The tourist mistake is treating this like a beach day out at noon, when the sand and tarmac radiate serious heat.
-- **Wear proper shoes on the track**, sandals are common but painful after an hour of walking on warm pavement.
+- **Wear proper shoes on the track**. Sandals are common but painful after an hour of walking on warm pavement.
 
 ## Nearby stops to round out the trip
 

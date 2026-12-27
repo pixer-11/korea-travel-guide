@@ -55,6 +55,7 @@ faq:
     a: "Allow 20–30 minutes for photos. If you add the shoreline walk toward Waterfall Creek or a coffee back in town, plan on an hour or more."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 ## A willow with its feet in the lake
@@ -97,7 +98,7 @@ If the main angle is crowded, walk a little way along the shore. Shooting from t
 
 You're already on the lakefront, so make a morning of it. Walk back east along Roys Bay to the town's cafés on Ardmore Street, or keep going west on the shoreline track for quieter views over the water.
 
-Further along Mount Aspiring Road you'll reach Rippon vineyard, with its sloping vines above the lake. Hikers who want the big view from above can tackle Roys Peak, a long, steep climb with the whole lake spread out below. For something shorter, Mount Iron near town gives a panorama in about an hour or two.
+Further along Mount Aspiring Road you'll reach Rippon vineyard, with its sloping vines above the lake. Hikers who want the big view from above can tackle Roys Peak, a long, steep climb with the whole lake spread out below. The track closes for lambing every year from 1 October to 10 November. For something shorter, Mount Iron near town gives a panorama in about an hour or two.
 
 ## Before you set out
 

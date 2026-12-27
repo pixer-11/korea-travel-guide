@@ -65,40 +65,29 @@ quickAnswer: >-
   matters more than which valley you choose.
 faq:
   - q: Where do you actually enter Parc national du Mercantour?
-    a: >-
-      There's no single entrance. You drive to one of several valleys (Vésubie,
-      Tinée, Roya, Ubaye) and start from a trailhead there. The Nice office at
-      23 Rue d'Italie handles maps and information, not entry.
+    a: There's no single entrance. You drive to one of several valleys (Vésubie, Tinée, Roya, Ubaye) and start from a trailhead there. The Nice office at 23 Rue d'Italie handles maps and information, not entry.
   - q: How far is the park from Nice?
-    a: >-
-      The nearest valleys, Vésubie and Tinée, are about 90 minutes by car from
-      Nice. The Roya valley near Tende is closer to two hours.
+    a: The nearest valleys, Vésubie and Tinée, are about 90 minutes by car from Nice. The Roya valley near Tende is closer to two hours.
   - q: When should I visit to avoid crowds?
-    a: >-
-      Weekends see steady traffic from 7am to 8pm, with trailhead parking
-      filling by mid-morning in peak summer. Arrive before 8am or visit on a
-      weekday if possible.
+    a: Weekends see steady traffic from 7am to 8pm, with trailhead parking filling by mid-morning in peak summer. Arrive before 8am or visit on a weekday if possible.
   - q: How long does a typical visit take?
-    a: >-
-      Most day hikes run four to six hours round trip. The Vallée des Merveilles
-      in the Roya valley needs a full day minimum due to the longer approach.
+    a: Most day hikes run four to six hours round trip. The Vallée des Merveilles in the Roya valley needs a full day minimum due to the longer approach.
   - q: Do I need to book anything in advance?
-    a: >-
-      Mountain refuges fill fast in July and August and should be booked ahead,
-      since there's no cell signal on most trails to arrange it last minute.
+    a: Mountain refuges fill fast in July and August and should be booked ahead, since there's no cell signal on most trails to arrange it last minute. Arrange an authorised guided visit if you want to explore beyond the marked trails in the Vallée des Merveilles engraving area.
 aiGenerated: true
-updatedDate: '2026-09-26'
+updatedDate: '2026-12-28'
 ---
 Mercantour is not one gate you walk through. It's a chain of valleys stacked along the Italian border north of Nice, each with its own access road, car parks and rangers' huts. Established in 1979, it covers 67,900 hectares of granite peaks, glacial lakes and gorges, and it's the only French Alpine park that touches the Mediterranean climate zone. That mix is why summer visitors find snowfields above 2,500m and lavender scrub in the same day.
 
-The Nice office at 23 Rue d'Italie is the place to sort logistics before you drive up: current trail closures, refuge bookings, and which valley suits your legs. Vésubie and Tinée valleys are the easiest day-trip bases from Nice, about 90 minutes by car. Roya valley, further east near Tende, gets you to the Vallée des Merveilles, the park's Bronze Age rock-engraving site, but that area requires a longer approach on foot or by guided 4x4 from the Refuge des Merveilles trailhead.
+The Nice office at 23 Rue d'Italie is the place to sort logistics before you drive up: current trail closures, refuge bookings, and which valley suits your legs. Vésubie and Tinée valleys are the easiest day-trip bases from Nice, about 90 minutes by car. Roya valley, further east near Tende, gets you to the Vallée des Merveilles, the park's Bronze Age rock-engraving site. From Lac des Mesches, allow about three hours on foot uphill to the Refuge des Merveilles, where guided visits begin. In the engraving area, stay on marked trails unless you're with an authorised guide.
 
 ## Choosing a valley, not a visit
 
 Don't think of Mercantour as a single destination. Think of it as five or six separate access points, each an hour-plus drive from the last.
 
 - **Vésubie valley**: waterfalls, the village of Saint-Martin-Vésubie, moderate day hikes
-- **Tinée valley**: Lac d'Allos access nearby, alpine meadows, less crowded roads
+- **Tinée valley**: alpine meadows, less crowded roads
+- **Upper Verdon valley**: the way to Lac d'Allos, via Allos. The Laus car park nearest the lake closes from early November until May, so allow for a much longer walk in winter and check mountain conditions
 - **Roya valley**: Vallée des Merveilles engravings, needs a full day minimum
 - **Ubaye valley**: fewer facilities, best for experienced hikers wanting solitude
 

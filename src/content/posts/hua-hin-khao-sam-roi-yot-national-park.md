@@ -46,32 +46,18 @@ quickAnswer: >-
   Daeng can fill four to six hours.
 faq:
   - q: How do you get to Khao Sam Roi Yot from Hua Hin?
-    a: >-
-      It's about an hour's drive south on Highway 4. There's no direct public
-      bus, so most people rent a car, hire a driver, or book a day tour from Hua
-      Hin.
+    a: It's about an hour's drive south on Highway 4. There's no direct public bus, so most people rent a car, hire a driver, or book a day tour from Hua Hin.
   - q: How much time do you need at the park?
-    a: >-
-      Plan a half to full day. The Phraya Nakhon Cave boat ride and climb alone
-      take 2-3 hours round trip; add a beach stop or the Khao Daeng viewpoint
-      for a full day.
+    a: Plan a half to full day. The Phraya Nakhon Cave boat ride and climb alone take 2-3 hours round trip; add a beach stop or the Khao Daeng viewpoint for a full day.
   - q: What's the best time to visit Phraya Nakhon Cave?
-    a: >-
-      Arrive at Bang Pu pier at opening, 8:00 AM, and aim to be inside the cave
-      by 10:30 AM to noon, when sunlight through the collapsed roof best lights
-      the pavilion.
+    a: Arrive at Bang Pu pier at opening, 8:00 AM, and aim to be inside the cave between 10:30 AM and noon, when sunlight through the collapsed roof best lights the pavilion.
   - q: Is the hike to the cave difficult?
-    a: >-
-      It's a steep, uneven 430-meter climb over rock steps, taking 20-30 minutes
-      each way. Sturdy shoes are essential; sandals aren't recommended.
+    a: It's a steep, uneven 430-meter climb over rock steps, taking 20-30 minutes each way. Sturdy shoes are essential; sandals aren't recommended.
   - q: What else is near the park?
-    a: >-
-      Sam Phraya beach for a swim after the hike, and Khao Daeng near the
-      southern entrance for an estuary viewpoint and birdwatching, best November
-      to March.
+    a: Sam Phraya beach for a swim after the hike, and Khao Daeng near the southern entrance for an estuary viewpoint and birdwatching, best November to March.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-20'
+updatedDate: '2026-12-28'
 ---
 
 ## Getting there and getting oriented
@@ -84,9 +70,9 @@ There's no public bus that drops you at the entrance, so most visitors hire a ca
 
 This is the park's signature sight: a limestone cave with a collapsed roof section that lets sunlight pour onto Kuha Karuhas, a small wooden pavilion built for a royal visit in the 1890s. Photos of sunbeams hitting that pavilion roof are what put this park on Instagram.
 
-Reaching it means a boat ride from Bang Pu pier to Laem Sala beach, then a steep, sweaty 430-meter climb over rock steps. Expect 20-30 minutes uphill each way; wear real shoes, not sandals.
+To reach Laem Sala beach, take a boat from Bang Pu pier or walk about 500 meters over Khao Thian. From the beach, it's a steep, sweaty 430-meter climb over rock steps. Allow 20–30 minutes each way and wear sturdy shoes rather than sandals.
 
-The light shaft angles best from roughly 10:30 AM to noon, so aim to summit by then. Arrive at Bang Pu when the park opens at 8:00 AM to beat both the heat and the boat queue.
+The shaft of light falls best on the pavilion from roughly 10:30 AM to noon, so aim to be inside the cave then. Arrive at Bang Pu when the park opens at 8:00 AM to beat both the heat and the boat queue.
 
 ## Beyond the cave: beaches, birds and a coastal lookout
 

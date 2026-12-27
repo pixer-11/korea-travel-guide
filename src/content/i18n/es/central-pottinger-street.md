@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: central-pottinger-street
-srcHash: '015484a69738'
+srcHash: '41b5004ac988'
 title: 'Pottinger Street: guía de viaje por Central'
 description: En el barrio de Central de Hong Kong, la calle Pottinger (Pottinger Street) es famosa por sus empinados escalones de granito, que suben desde Queen's Road Central hasta Hollywood Road. A ambos lados se suceden pequeños puestos de disfraces, artículos para fiestas y mercería.
 quickAnswer: En el barrio de Central de Hong Kong, la calle Pottinger (Pottinger Street) es famosa por sus empinados escalones de granito, que suben desde Queen's Road Central hasta Hollywood Road. A ambos lados se suceden pequeños puestos de disfraces, artículos para fiestas y mercería. Es una vía pública abierta las 24 horas. Partiendo de la estación Central del MTR, su recorrido supone un paseo cómodo de 30 a 45 minutos, y se combina muy bien con Lyndhurst Terrace, Gage Street y la escalera mecánica de Mid-Levels.
@@ -53,7 +53,7 @@ Las calles transversales merecen tanto tiempo como la propia Pottinger:
 
 - **Wellington Street**: cerca de la mitad inferior hay casas de fideos y de congee de estilo tradicional.
 - **Lyndhurst Terrace y Gage Street**: a poca distancia hacia el oeste se encuentran el mercado de productos frescos de Gage Street y Lan Fong Yuen, famoso por su té con leche al estilo de Hong Kong.
-- **Escalera mecánica Central–Mid-Levels**: queda una o dos manzanas al oeste y funciona en sentido ascendente de las 10:00 a medianoche.
+- **Escalera mecánica Central–Mid-Levels**: queda una o dos manzanas al oeste y funciona en sentido ascendente desde media mañana hasta medianoche. Antes de esa hora funciona en sentido descendente.
 - **Hollywood Road**: está en lo alto. Al otro lado de la calle queda Tai Kwun, el antiguo complejo de la Comisaría Central de Policía; hacia el oeste, pasando por delante de los anticuarios, se llega al templo Man Mo.
 - **PMQ**: las antiguas viviendas para policías casados de Aberdeen Street, convertidas hoy en estudios de diseño, quedan a pocos minutos al oeste de la parte alta.
 - **Lan Kwai Fong**: si termina el paseo por la noche, la zona de bares está justo al este del tramo superior.

@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: baguio-tam-awan-village
-srcHash: '204b6c9b49d9'
+srcHash: '0d28e1ea4d36'
 title: 'Tam-awan Village: Guía de viaje de Baguio (4.3★)'
 description: 'Tam-awan Village es un poblado de laderas reconstruido al estilo ifugao-kalinga en el norte de Baguio, con chozas de techo de paja, galerías de arte tipo cueva y miradores sobre crestas de pinos. 4.3★ (2,732 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'Tam-awan Village es un poblado de laderas reconstruido al estilo ifugao-kalinga en el norte de Baguio, con chozas de techo de paja, galerías de arte tipo cueva y miradores sobre crestas de pinos. Calcula entre 1.5 y 2 horas, abierto todos los días de 7am a 8pm. Ve justo a la apertura: los días de semana de 7 a 9am y los fines de semana de 7 a 8am son los momentos más tranquilos, antes de que los autobuses turísticos llenen el estacionamiento desde media mañana hasta la tarde.'
 faq:
   - q: ¿Cuánto tiempo debo reservar para Tam-awan Village?
-    a: Calcula entre 1.5 y 2 horas para recorrer las chozas, las galerías y los miradores; más tiempo si te detienes en Cafe Sabel o participas en un taller de arte.
+    a: Calcula entre 1.5 y 2 horas para recorrer las chozas, las galerías y los miradores, y algo más si participas en un taller de arte.
   - q: ¿Cuál es el momento más tranquilo para visitar?
     a: Entre semana de 7am a 9am, o los fines de semana de 7am a 8am, justo a la apertura, antes de que se acumule la afluencia de fin de semana entre las 9am y las 6pm.
   - q: ¿Cómo llego a Tam-awan Village desde el centro de Baguio?
@@ -32,11 +32,10 @@ Presta atención a:
 
 - Chozas estilo bahay kubo ifugao y kalinga, algunas abiertas para recorrer
 - Un espacio de galería tipo cueva que exhibe obras de artistas de la Cordillera en Baguio
-- Cafe Sabel, ubicado entre las chozas, que sirve café y comidas filipinas sencillas
 - Miradores abiertos con vistas a crestas cubiertas de pinos
 - Una pequeña tienda de arte que vende tallas en madera, tejidos y pinturas de artistas locales
 
-Date entre 90 minutos y dos horas. Más tiempo si te demoras en el café o asistes a un taller de pintura, que el poblado ofrece ocasionalmente a los visitantes.
+Date entre 90 minutos y dos horas. Algo más si asistes a uno de los talleres de pintura que el poblado ofrece ocasionalmente a los visitantes.
 
 ## Cómo llegar
 
@@ -64,4 +63,4 @@ Notas prácticas:
 - Si ese día hay un taller de pintura o tejido en curso, suele valer la pena el tiempo extra y el pequeño costo adicional
 - No te apresures en recorrerlo en 20 minutos; las chozas premian la caminata lenta, ya que los letreros y el contexto son escasos y ayuda imaginar cómo se usaba realmente cada una
 
-Combina la visita con el cercano BenCab Museum, a poca distancia en auto por el mismo camino, para tener una idea más completa del arte y la historia de la Cordillera en un solo viaje.
+Combina la visita con el cercano BenCab Museum, a poca distancia en auto por el mismo camino, para tener una idea más completa del arte y la historia de la Cordillera en un solo viaje. Café Sabel está en el museo y abre de martes a domingo.

@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: marseille-notre-dame-de-la-garde
-srcHash: '80bd29a09a4f'
+srcHash: '0a9efb3ec5d5'
 title: 'Notre-Dame de la Garde: Guía de viaje de Marsella'
 description: Notre-Dame de la Garde es la basílica neobizantina situada en la colina más alta de Marsella (154 m), coronada por una estatua dorada de la Virgen María de 9,5 m.
-quickAnswer: Notre-Dame de la Garde es la basílica neobizantina situada en la colina más alta de Marsella (154 m), coronada por una estatua dorada de la Virgen María de 9,5 m. La entrada es gratuita, abre todos los días, y lo mejor es visitarla al atardecer o a primera hora de la mañana para disfrutar de vistas panorámicas sobre el Vieux-Port y el Mediterráneo. Calcula entre 45 y 90 minutos, y sube caminando o en el autobús 60. La subida es empinada.
+quickAnswer: Notre-Dame de la Garde es la basílica neobizantina situada en la colina más alta de Marsella (154 m), coronada por una estatua dorada de la Virgen María de 9,5 m. La entrada es gratuita y abre todos los días de 7:00h a 18:00h. Lo mejor es visitarla a primera hora de la mañana para disfrutar de vistas panorámicas sobre el Vieux-Port y el Mediterráneo. Calcula entre 45 y 90 minutos, y sube caminando o en el autobús 60. La subida es empinada.
 faq:
   - q: ¿Es gratuita la visita a Notre-Dame de la Garde?
     a: Sí, la entrada tanto a la basílica como a la terraza es gratuita, aunque hay cajas de donativos disponibles para el mantenimiento del lugar.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo debo planear para la visita?
     a: Calcula entre 45 y 90 minutos para ver la cripta, la basílica superior y recorrer la terraza disfrutando de las vistas; suma tiempo extra en verano por las aglomeraciones.
   - q: ¿Cuál es el mejor momento del día para visitarla?
-    a: A primera hora de la mañana o alrededor del atardecer se obtiene la mejor luz, las vistas más despejadas sobre el Vieux-Port y las Calanques, y menos multitudes que al mediodía.
+    a: A primera hora de la mañana, a partir de las 7:00h, encontrarás la mejor luz, las vistas más despejadas sobre el Vieux-Port y las Calanques y menos gente que al mediodía. El santuario cierra todos los días a las 18:00h, incluso en verano.
   - q: ¿Hay algún código de vestimenta?
     a: Sí, al tratarse de un lugar de culto activo, se espera que los visitantes cubran hombros y rodillas al entrar en la basílica.
 ---
@@ -42,9 +42,9 @@ La entrada a la basílica y a la terraza es gratuita, aunque hay una pequeña ca
 
 ## Cuándo ir
 
-Temprano por la mañana (antes de las 9:30h) ofrece la luz más suave y menos aglomeraciones, ideal para fotografiar la estatua dorada contra un cielo azul. El atardecer es la otra franja horaria óptima. La piedra caliza y la estatua dorada capturan una luz cálida, y la vista del puerto encendiéndose con las luces de la ciudad es una de las mejores experiencias gratuitas de Marsella.
+Temprano por la mañana (antes de las 9:30h) ofrece la luz más suave y menos aglomeraciones, ideal para fotografiar la estatua dorada contra un cielo azul. En pleno invierno, el atardecer es el otro momento ideal para la visita, cuando la piedra caliza y la estatua dorada se bañan en una luz cálida antes del cierre a las 18:00h. En verano, el sol se pone después de que haya cerrado el santuario.
 
-El mediodía en julio y agosto atrae a grupos turísticos y pasajeros de cruceros; si visitas en esas fechas, llega justo a la hora de apertura. La basílica suele permanecer abierta hasta bien entrada la tarde en verano y cierra más temprano en invierno: los horarios varían según la temporada, por lo que conviene consultar el horario vigente antes de subir, sobre todo en fechas de fiestas religiosas como la Asunción (15 de agosto), cuando el lugar recibe grandes multitudes de peregrinos.
+El mediodía en julio y agosto atrae a grupos turísticos y pasajeros de cruceros; si visitas en esas fechas, llega justo a la hora de apertura. El santuario abre todos los días del año de 7:00h a 18:00h. Consulta el horario de los oficios antes de subir, ya que las visitas turísticas a la basílica y la cripta están restringidas durante la misa y otras celebraciones.
 
 ## Cerca de allí y consejos
 

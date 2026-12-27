@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mexico-city-coyoacan-market
-srcHash: 'b1529e82f191'
+srcHash: '7ec5fe687aaa'
 title: 'Mercado de Coyoacán: guía de viaje de Ciudad de México (4.5★)'
 description: 'El Mercado de Coyoacán es un mercado cubierto de dos plantas situado en la calle Ignacio Allende, en Coyoacán (Ciudad de México), a unas tres cuadras del Museo Frida Kahlo. 4.5★ (56,210 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Mercado de Coyoacán es un mercado cubierto de dos plantas. Se encuentra en la calle Ignacio Allende, en Coyoacán (Ciudad de México), a unas tres cuadras del Museo Frida Kahlo. Abrió sus puertas en 1921. Su fama se debe sobre todo a los puestos de tostadas, rodeados de otros de frutas y verduras, artesanía y recuerdos. Abre a las 7am. Si quiere asegurarse un banco antes de que llegue la multitud del fin de semana, su mejor opción es ir una mañana entre semana.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Qué se puede comer en el Mercado de Coyoacán?
     a: El gran reclamo son las tostadas, sobre todo las del conocido puesto Tostadas Coyoacán. Entre los ingredientes más populares están la tinga de pollo, la pata, el ceviche, el camarón y el pulpo. También vale la pena probar el agua fresca, las quesadillas y los esquites de los puestos cercanos.
   - q: ¿Cuál es el horario?
-    a: Abre todos los días a las 7am. De jueves a domingo cierra a las 6pm, y los miércoles, a las 5pm. La información sobre lunes y martes no está clara, así que es mejor ir durante el día. Los puestos pequeños suelen recoger antes del cierre oficial.
+    a: La alcaldía indica un horario de 7am a 6pm entre semana. No publica el de fin de semana, así que los sábados y domingos es mejor ir durante el día. Los puestos pequeños suelen recoger antes del cierre oficial.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Para una parada rápida a comer tostadas bastan unos 30 minutos. Si además quiere recorrer los puestos de frutas y verduras, artesanía y recuerdos de ambas plantas, calcule una hora o más.
   - q: ¿Qué más hay cerca del Mercado de Coyoacán?
@@ -65,7 +65,7 @@ En los pasillos de artesanía es normal regatear con cortesía cuando se compran
 
 ## Horario: cómo planificar la visita
 
-El mercado abre todos los días a las 7am. De jueves a domingo cierra a las 6pm. Los miércoles la jornada es más corta y el cierre se adelanta a las 5pm. La información sobre lunes y martes es menos clara, así que conviene dar por hecho un horario diurno y llegar, como muy tarde, a media tarde.
+La alcaldía indica un horario de 7am a 6pm entre semana y no publica el de fin de semana. Los sábados y domingos conviene ir durante el día y llegar, como muy tarde, a media tarde.
 
 Los fines de semana, todo Coyoacán se llena de familias capitalinas y de visitantes. Por eso, si quiere conseguir un banco sin tener que dar vueltas, lo sensato es ir una mañana entre semana. Los puestos de comida tardan un rato en montarse tras la apertura. El final de la mañana es un buen término medio: los mostradores ya están bien surtidos y todavía no ha empezado la avalancha de la hora de comer.
 

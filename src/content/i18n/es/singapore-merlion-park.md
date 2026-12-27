@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore-merlion-park
-srcHash: 'eb58e040e753'
+srcHash: '49713fa8c68d'
 title: 'Merlion Park: Guía de viaje de Singapur (4.6★)'
 description: 'Merlion Park se encuentra justo en el frente de agua de Marina Bay, en Singapur, abierto las 24 horas. La franja más tranquila para ver la estatua del Merlion, de 70 toneladas, sin aglomeraciones es de 7:00 a 9:00 entre semana o de 7:00 a 8:00 los fines de semana. 4.6★ (77.484 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Merlion Park se encuentra justo en el frente de agua de Marina Bay, en Singapur, abierto las 24 horas. La franja más tranquila para ver la estatua del Merlion, de 70 toneladas, sin aglomeraciones es de 7:00 a 9:00 entre semana o de 7:00 a 8:00 los fines de semana. Las tardes y noches de fin de semana (de 11:00 a 23:00) son el tramo más concurrido, así que si quieres espacio despejado para las fotos, ven al amanecer. Ver la estatua y el perfil urbano toma entre 20 y 30 minutos, más tiempo si te quedas para el espectáculo de luces nocturno.
@@ -26,7 +26,7 @@ Merlion Park es pequeño, más un rincón ajardinado junto al agua que un parque
 
 El Merlion se diseñó en 1964 como logotipo de la junta nacional de turismo, no como una criatura de la mitología antigua. El cuerpo de pez remite al nombre original de Singapur, Temasek, que en javanés antiguo significa "ciudad del mar", mientras que la cabeza de león alude a la leyenda de un príncipe que avistó un león en la isla y la bautizó Singapura, "ciudad del león".
 
-Justo detrás de la estatua principal, sobre una plataforma elevada, hay un segundo Merlion más pequeño, vestigio de cuando el emplazamiento original se trasladó para dar paso al puente de Esplanade. La mayoría de los visitantes ni siquiera repara en él, porque todas las cámaras apuntan al grande.
+Justo detrás de la estatua principal, sobre una plataforma elevada, hay un segundo Merlion más pequeño. La estatua principal se trasladó porque el puente de Esplanade, terminado en 1997, impedía verla bien desde la orilla. La mayoría de los visitantes ni siquiera repara en el Merlion más pequeño, porque todas las cámaras apuntan al grande.
 
 ## La lógica de las multitudes
 
@@ -56,7 +56,7 @@ Los singapurenses suelen tratar Merlion Park como un simple paso, no como un des
 Algunas notas prácticas para pasar desapercibido:
 
 - No hay entrada ni puerta de acceso, así que ignora a cualquiera que insinúe lo contrario cerca de la entrada.
-- El parque prácticamente no tiene sombra ni asientos; el calor y la humedad del mediodía en Singapur son intensos, así que visitarlo temprano o por la noche resulta más cómodo, no solo más tranquilo.
+- En el parque hay pocos asientos a la sombra, así que, con el calor y la humedad de Singapur, resulta más cómodo visitarlo temprano o al atardecer. Si quieres encontrar menos gente, ve temprano.
 - Lleva una botella de agua; las tiendas más cercanas están a poca distancia caminando, en One Fullerton o Clarke Quay, no dentro del propio parque.
 - Evita cargar trípodes grandes las tardes de fin de semana; el paseo se estrecha y el personal a veces pide a los grupos que despejen el paso.
 - Si quieres la toma amplia con el Merlion y todo el perfil de Marina Bay Sands, colócate cerca de la baranda de la desembocadura del río en lugar de justo frente a la estatua.

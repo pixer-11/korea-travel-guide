@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: manila-baluarte-de-san-diego
-srcHash: 'de2886c3f5f2'
+srcHash: 'ac4f4c39a567'
 title: 'Baluarte de San Diego: Guía de Viaje de Manila (4.5★)'
-description: 'El Baluarte de San Diego es un fuerte circular en ruinas de piedra, escondido entre las murallas de Intramuros, construido en 1586 y hoy convertido en hogar de una colección de bonsáis dentro de sus antiguos emplazamientos de cañones. 4.5★ (868 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: El Baluarte de San Diego es un fuerte circular en ruinas de piedra, escondido entre las murallas de Intramuros, construido en 1586 y hoy convertido en hogar de una colección de bonsáis dentro de sus antiguos emplazamientos de cañones. Abre todos los días de 8:00 a 17:00, y el momento de menor afluencia es justo a la apertura (de 8:00 a 9:00 entre semana, de 8:00 a 10:00 los fines de semana), mientras que la mayor concurrencia se da entre las 13:00 y las 17:00 los fines de semana. Conviene reservar entre 45 minutos y una hora, y combinar la visita con un paseo por las murallas adyacentes.
+description: 'El Baluarte de San Diego es un bastión restaurado de Intramuros que alberga un fuerte circular de piedra construido entre 1586 y 1587 y una colección de bonsáis en los antiguos emplazamientos de los cañones. 4.5★ (868 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: El Baluarte de San Diego es un bastión restaurado de Intramuros que alberga un fuerte circular de piedra construido entre 1586 y 1587 y una colección de bonsáis en los antiguos emplazamientos de los cañones. Abre todos los días de 8:00 a 17:00, y el momento de menor afluencia es justo a la apertura (de 8:00 a 9:00 entre semana, de 8:00 a 10:00 los fines de semana), mientras que la mayor concurrencia se da entre las 13:00 y las 17:00 los fines de semana. Conviene reservar entre 45 minutos y una hora, y combinar la visita con un paseo por las murallas adyacentes.
 faq:
   - q: ¿Cuánto tiempo debo reservar para visitar el Baluarte de San Diego?
     a: Entre 45 minutos y una hora bastan para recorrer todo el anillo, ver el jardín de bonsáis y subir hasta el mirador superior.
@@ -13,24 +13,24 @@ faq:
   - q: ¿Cómo se llega al Baluarte de San Diego?
     a: Se encuentra en la calle Sta. Lucia, dentro de Intramuros, a poca distancia a pie de la puerta principal de Fort Santiago. Se puede entrar por las puertas de Sta. Lucia o Victoria, o llegar directamente en taxi o con una app de transporte.
   - q: ¿Cuál es el horario de apertura?
-    a: Abre todos los días de 8:00 a 17:00, sin variaciones a lo largo de la semana. Conviene confirmar el horario antes de la visita, ya que puede cambiar.
+    a: Abre todos los días de 8:00 a 17:00, sin variaciones a lo largo de la semana. La última entrada es a las 16:00.
   - q: ¿Qué otros lugares hay cerca?
     a: Fort Santiago, la Catedral de Manila, la Iglesia de San Agustín y Casa Manila están todos a poca distancia a pie, dentro de Intramuros.
 ---
 
 ## Por qué visitarlo
 
-La mayoría de los visitantes de Intramuros se dirigen directamente a Fort Santiago y pasan por alto este otro rincón. El Baluarte de San Diego se encuentra justo al suroeste, un bastión circular hundido que es décadas más antiguo que el fuerte más célebre y que rara vez reúne a más de un puñado de personas paseando por sus murallas.
+La mayoría de los visitantes de Intramuros se dirigen directamente a Fort Santiago y pasan por alto este otro rincón. El Baluarte de San Diego se encuentra justo al suroeste de Fort Santiago. Es un bastión construido después de Fort Santiago y rara vez se ve a más de un puñado de personas paseando por sus murallas.
 
 Ese silencio es precisamente su atractivo. Se desciende por rampas de piedra hasta un anfiteatro cubierto de hierba y rodeado de gruesos muros del siglo XVI, y el ruido del tráfico de Manila desaparece por completo.
 
 ## Qué se puede ver realmente
 
-El fuerte comenzó en 1586 como una torre de vigilancia de madera, que fue reconstruida en piedra tras varios incendios y asedios. Su planta tiene la peculiar forma de un as de picas, cuya punta se distingue con claridad desde la pasarela superior. Los ingenieros españoles lo emplearon para vigilar el acceso desde el río Pásig hacia la ciudad amurallada.
+El fuerte circular de piedra original se construyó entre 1586 y 1587 y más tarde se integró en un baluarte de mayores dimensiones, famoso por su forma de as de picas, cuya punta se distingue con claridad desde la pasarela superior. Los ingenieros españoles construyeron la torre original para proteger el límite sur de Manila, frente a la bahía.
 
-Siglos de terremotos y los bombardeos de la Segunda Guerra Mundial lo dejaron convertido en ruina en lugar de en una reconstrucción, y eso es justamente lo que lo hace interesante: núcleos de ladrillo a la vista, escaleras derruidas, musgo que se abre paso entre las juntas de mortero. Una pequeña colección de bonsáis ocupa hoy parte del recinto original: decenas de árboles enanos moldeados en formas retorcidas, que conviven de manera peculiar con los antiguos emplazamientos de cañones.
+El fuerte circular, que estaba enterrado, sobrevivió a la batalla de Manila y fue excavado en 1979. Para 1992 ya se había completado la restauración del baluarte, pero aún se ven los núcleos de ladrillo al descubierto, las escaleras derruidas y el musgo que se abre paso entre las juntas de mortero. Una pequeña colección de bonsáis ocupa hoy parte del recinto original: decenas de árboles enanos moldeados en formas retorcidas, que conviven de manera peculiar con los antiguos emplazamientos de cañones.
 
-Al subir hasta el nivel más alto se obtiene una vista despejada sobre las murallas de Intramuros hacia la bahía de Manila, uno de los mejores miradores gratuitos de la ciudad antigua.
+Al subir hasta el nivel más alto se obtiene una vista despejada sobre las murallas de Intramuros hacia la bahía de Manila. Es uno de los mejores miradores de la ciudad antigua.
 
 ## Cómo llegar
 
@@ -43,7 +43,7 @@ El Baluarte de San Diego se encuentra en la calle Sta. Lucia, dentro de la ciuda
 
 ## Cuándo ir
 
-Abre todos los días de 8:00 a 17:00, sin excepciones a lo largo de la semana.
+Abre todos los días de 8:00 a 17:00. La última entrada es a las 16:00.
 
 Lo ideal es llegar justo a la apertura. Los momentos de menor afluencia previstos son de 8:00 a 9:00 entre semana y de 8:00 a 10:00 los fines de semana: la humedad es baja, la luz de la mañana suaviza la piedra y es probable que el anfiteatro quede prácticamente vacío.
 
@@ -65,6 +65,6 @@ Para los habitantes de la zona, este lugar no es tanto una foto de lista de dese
 
 ## Lugares cercanos para combinar la visita
 
-Fort Santiago está a cinco minutos a pie y es la siguiente parada natural, junto con la Catedral de Manila y la Iglesia de San Agustín, algo más adentro de la ciudad amurallada. Casa Manila, un museo instalado en una casa restaurada de la época colonial española, se encuentra cerca de San Agustín, ideal para quienes buscan arquitectura interior que contraste con la piedra desnuda de las ruinas del baluarte.
+Fort Santiago está a cinco minutos a pie y es la siguiente parada natural, junto con la Catedral de Manila y la Iglesia de San Agustín, algo más adentro de la ciudad amurallada. Casa Manila, un museo instalado en una casa restaurada de la época colonial española, se encuentra cerca de San Agustín, ideal para quienes buscan arquitectura interior que contraste con la piedra desnuda del baluarte.
 
 Dedique al propio baluarte entre 45 minutos y una hora: tiempo suficiente para recorrer todo el anillo, ver los parterres de bonsáis y subir hasta el mirador orientado hacia la bahía sin tener que apresurarse.

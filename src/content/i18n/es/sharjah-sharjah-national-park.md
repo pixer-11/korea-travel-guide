@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sharjah-sharjah-national-park
-srcHash: '3b401f95899b'
+srcHash: 'a1f431fb688d'
 title: 'Parque Nacional de Sharjah: Guía de viaje (4.4★)'
 description: 'El Parque Nacional de Sharjah es un amplio y cuidado espacio verde situado en Al Dhaid Road (E88), en Al Qarayen, abierto todos los días de 8:00 a 22:00, con céspedes, un parque infantil, campos de fútbol y senderos sombreados. 4.4★ (9.349 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Parque Nacional de Sharjah es un amplio y cuidado espacio verde situado en Al Dhaid Road (E88), en Al Qarayen, abierto todos los días de 8:00 a 22:00, con céspedes, un parque infantil, campos de fútbol y senderos sombreados. Conviene visitarlo en las horas frescas de la mañana o después del atardecer, cuando las familias llenan el césped; si se busca tranquilidad, es mejor evitar las tardes de jueves y viernes. Basta con reservar una hora o dos, aunque la visita puede alargarse si se lleva un pícnic o los niños se entretienen en el parque infantil.
@@ -55,9 +55,9 @@ El parque abre todos los días de 8:00 a 22:00, por lo que no hay que preocupars
 El Parque Nacional de Sharjah es, sin duda, uno de los espacios verdes más concurridos del emirato, así que aquí el momento de la visita importa más que casi cualquier otra cosa.
 
 - Conviene ir un día laborable por la mañana si se quiere tener el césped casi para uno mismo, ya que los fines de semana y las tardes atraen a grandes grupos familiares
-- Es mejor evitar las tardes de jueves y viernes, el equivalente local a una noche de viernes o sábado, cuando el parque está en su momento de mayor afluencia
+- Es mejor evitar las tardes de viernes y sábado, cuando el parque registra su mayor afluencia. En Sharjah el fin de semana va de viernes a domingo
 - Se recomienda llevar manta, comida y bebida propias en lugar de esperar encontrar puestos de venta dentro del recinto
-- Dentro del parque apenas hace falta efectivo, ya que no hay nada que comprar; sirve más bien para quienes llegan preparados con otros fines
+- La entrada es gratuita, pero conviene llevar efectivo o una tarjeta por si se encuentra algún pequeño puesto de venta dentro del parque
 - Se agradece una vestimenta discreta, como en cualquier parque público de los Emiratos Árabes Unidos, aunque no exista una norma formal que lo exija
 - El error más común entre los visitantes es tratarlo como un parque temático y esperar atracciones; lo aconsejable es venir a disfrutar de la experiencia de pícnic y paseo para la que en realidad está pensado
 

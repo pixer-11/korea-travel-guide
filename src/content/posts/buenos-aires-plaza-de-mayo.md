@@ -43,33 +43,18 @@ quickAnswer: >-
   Mothers of Plaza de Mayo walk.
 faq:
   - q: Which Subte station is closest to Plaza de Mayo?
-    a: >-
-      Three lines stop here. Line A's Plaza de Mayo station is on the Avenida de
-      Mayo side, Line D's Catedral station is by the cathedral, and Line E's
-      Bolívar station is by the Cabildo. You pay with a SUBE card.
+    a: Three lines stop here. Line A's Plaza de Mayo station is on the Avenida de Mayo side, Line D's Catedral station is by the cathedral, and Line E's Bolívar station is by the Cabildo. You pay with a SUBE card.
   - q: When do the Mothers of Plaza de Mayo march?
-    a: >-
-      They walk around the Pirámide de Mayo on Thursday afternoons, as they have
-      every week since 1977. Watch respectfully from the edge, and don't
-      photograph faces up close without asking.
+    a: They walk around the Pirámide de Mayo on Thursday afternoons, as they have every week since 1977. Watch respectfully from the edge, and don't photograph faces up close without asking.
   - q: Can I go inside the Casa Rosada?
-    a: >-
-      Guided tours run on some weekends and have to be booked ahead on the
-      official Argentine government site. Bring your passport for the security
-      check.
+    a: In recent years the guided tours of the palace have been only for school groups. The separate Casa Rosada Museum is open to everyone from Wednesday to Sunday, 11am to 6pm.
   - q: How long should I spend at Plaza de Mayo?
-    a: >-
-      About an hour covers the square and the cathedral. Allow more if you visit
-      the Cabildo museum or walk down Avenida de Mayo to Café Tortoni and
-      Congreso.
+    a: About an hour covers the square and the cathedral. Allow more if you visit the Cabildo museum or walk down Avenida de Mayo to Café Tortoni and Congreso.
   - q: What is nearby?
-    a: >-
-      Avenida de Mayo runs west to Congreso and passes Café Tortoni on the way.
-      Calle Defensa leads south to San Telmo, about 15 minutes on foot, and
-      Puerto Madero is just east, behind the Casa Rosada.
+    a: Avenida de Mayo runs west to Congreso and passes Café Tortoni on the way. Calle Defensa leads south to San Telmo, about 15 minutes on foot, and Puerto Madero is just east, behind the Casa Rosada.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-27'
+updatedDate: '2026-12-28'
 ---
 
 ## A square built for shouting
@@ -80,7 +65,7 @@ Stand by the obelisk-like Pirámide de Mayo in the centre and turn slowly. Every
 
 ## What surrounds you
 
-The square is small enough to cross in a couple of minutes. The landmarks sit right on its edges:
+The square is small enough to cross in a couple of minutes. You'll find these landmarks in and around the square:
 
 - **Casa Rosada** (east): the pink presidential palace. Perón and Evita addressed the crowds from its balcony. The Belgrano equestrian statue stands in front of it.
 - **Cabildo** (west): the whitewashed colonial town hall with arcades, where the 1810 revolution played out. It now houses a museum.
@@ -96,7 +81,7 @@ This is one of the most visited spots in Buenos Aires, so don't come expecting i
 
 - **Thursday afternoons:** the Madres de Plaza de Mayo have walked around the pyramid every week since 1977, demanding answers about the people disappeared under the dictatorship. Watch quietly from the edge. Don't join the circle or photograph faces up close unless someone invites you to.
 - **Protests:** marches arrive without warning, and metal barriers sometimes split the square in two. They are usually peaceful. If the crowd is large, keep to the cathedral side.
-- **Casa Rosada tours:** guided visits run on some weekends and must be booked ahead through the official government site. Bring your passport.
+- **Casa Rosada tours:** in recent years guided visits to the palace have been only for school groups. The separate Casa Rosada Museum is open Wednesday to Sunday from 11am to 6pm.
 - **Cathedral etiquette:** it is a working church. Cover your shoulders, keep your voice down during Mass and don't step past the Granaderos' rope.
 - **Pickpockets:** they work the busy edges by the Subte exits. Carry your phone in a front pocket.
 

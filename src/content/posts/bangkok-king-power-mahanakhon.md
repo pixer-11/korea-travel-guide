@@ -65,14 +65,14 @@ faq:
   - q: What is there to do inside?
     a: 'The main attraction is Mahanakhon SkyWalk: an indoor observation floor around the 74th–75th floors, an open-air rooftop deck near the top with a glass floor section, and a rooftop bar for drinks with a view.'
   - q: When is the quietest time to visit?
-    a: The tower is busy on weekdays 12pm–2pm and 5pm–8pm, but weekends between 5pm and 7pm are the peak crush. Go on a weekday, or early/late in the day, for more breathing room at the glass floor and railings.
+    a: The tower is busy on weekdays 12pm–2pm and 5pm–8pm, but weekends between 5pm and 7pm are the peak crush. Go on a weekday, or early or late in the day, for more breathing room at the glass floor and railings. SkyWalk opens daily from 10am to midnight, with last admission at 11pm.
   - q: How long should I spend there?
     a: Plan for 60–90 minutes to comfortably cover the indoor deck, the open-air rooftop, and a drink at the bar without feeling rushed.
   - q: Is it worth going at sunset?
     a: Yes, sunset is the most popular window because you see the city shift from daylight haze to a lit-up night skyline, but it's also when it's most crowded, especially on weekends, so book ahead and expect company at the rail.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-26'
+updatedDate: '2026-12-28'
 ---
 ## Why go
 
@@ -88,15 +88,15 @@ If you're coming from Sathorn or the riverside hotels, it's a short taxi or a pl
 
 ## What to see and do
 
-The main event is Mahanakhon SkyWalk, spread across the top floors. You ride a fast elevator up to the indoor observation floor first, where floor-to-ceiling windows frame the Chao Phraya River snaking through the city and, on a clear day, the sprawl reaching toward Chatuchak and beyond. From there, stairs lead to the open-air rooftop deck near the very top, no glass between you and the wind here, just railings and, underfoot in one section, a reinforced glass floor that lets you look straight down 314 meters to the traffic crawling below.
+The main event is Mahanakhon SkyWalk, spread across the top floors. It's open daily from 10am to midnight, with last admission at 11pm. You ride a fast elevator up to the indoor observation floor first, where floor-to-ceiling windows frame the Chao Phraya River snaking through the city and, on a clear day, the sprawl reaching toward Chatuchak and beyond. From there, stairs lead to the open-air rooftop deck near the very top, no glass between you and the wind here, just railings and, underfoot in one section, a reinforced glass floor that lets you look straight down 310 meters to the traffic crawling below. The Peak viewpoint is 314 meters above ground.
 
-It's a genuine test of nerve; people either drop flat to photograph their shoes through it or refuse to step on it at all. There's also a rooftop bar up here for those who want to linger over a drink as the light changes, and the indoor floor has a small retail and photo area if you want a printed souvenir of the view.
+It's a genuine test of nerve, and some people refuse to step on it at all. You must wear disposable shoe covers and leave phones, cameras and other loose items off the glass. Take photos from outside the glass tray. There's also a rooftop bar up here for those who want to linger over a drink as the light changes, and the indoor floor has a small retail and photo area if you want a printed souvenir of the view.
 
 ## When to go
 
-Sunset is the obvious draw, the deck lets you watch Bangkok flip from hazy daytime gold to a grid of neon and headlights, the river turning from brown to black and catching the reflected light of the bridges. That said, the crowd data backs up what regulars already suspect: this is a busy attraction throughout the day, with the heaviest crush on weekends between 5pm and 7pm, exactly when everyone else has the same sunset idea.
+Sunset is the obvious draw. The deck lets you watch Bangkok flip from hazy daytime gold to a grid of neon and headlights, the river turning from brown to black and catching the reflected light of the bridges. That said, the crowd data backs up what regulars already suspect: this is a busy attraction throughout the day, with the heaviest crush on weekends between 5pm and 7pm, exactly when everyone else has the same sunset idea.
 
-If you want the glass floor to yourself for a few extra seconds and shorter waits at the elevators, aim for a weekday, or come right near opening or later in the evening, after 8pm the deck settles into a calmer, more atmospheric rhythm of city lights rather than a crowd fighting for the same railing spot.
+If you want the glass floor to yourself for a few extra seconds and shorter waits at the lifts, aim for a weekday or come near opening or later in the evening. After 8pm the deck settles down and you can enjoy the city lights without fighting for a spot at the railing.
 
 ## How to visit like a local
 

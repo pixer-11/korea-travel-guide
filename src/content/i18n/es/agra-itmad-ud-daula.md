@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: agra-itmad-ud-daula
-srcHash: 'a62d52129eae'
+srcHash: '62865d0ad512'
 title: 'Itmad-ud-Daula: Guía de viaje de Agra'
 description: Itmad-ud-Daula, el "Baby Taj" de mármol, se encuentra en la orilla este del Yamuna, en Moti Bagh, a unos 20-25 minutos en coche o auto-rickshaw del centro de Agra.
-quickAnswer: Itmad-ud-Daula, el "Baby Taj" de mármol, se encuentra en la orilla este del Yamuna, en Moti Bagh, a unos 20-25 minutos en coche o auto-rickshaw del centro de Agra. Reserva entre 45 y 90 minutos, ve justo a la apertura, al amanecer, para disfrutar de la luz más suave y las multitudes más reducidas, y confirma en la puerta los horarios y precios de entrada vigentes, ya que cambian periódicamente. Es un monumento muy visitado, no un secreto, así que elegir bien el momento de la visita importa más que encontrarlo.
+quickAnswer: Itmad-ud-Daula, el "Baby Taj" de mármol, se encuentra en la orilla este del Yamuna, en Moti Bagh, a unos 20-25 minutos en coche o auto-rickshaw del centro de Agra. Abre todos los días desde el amanecer hasta la puesta de sol. Reserva entre 45 y 90 minutos y ve justo al amanecer, cuando la luz es más suave y hay menos gente. Es un monumento muy visitado, no un secreto, así que elegir bien el momento de la visita importa más que encontrarlo.
 faq:
   - q: ¿Cómo llego a Itmad-ud-Daula desde el centro de Agra?
     a: Se encuentra en la orilla este del Yamuna, en Moti Bagh. Un auto-rickshaw, taxi o coche solicitado por aplicación desde Sadar Bazaar, la estación de Agra Cantonment o la Puerta Este del Taj (Taj East Gate) tarda aproximadamente 20-25 minutos según el tráfico.
   - q: ¿Cuánto tiempo debo destinar a la visita?
     a: La mayoría de los visitantes necesita entre 45 minutos y 1,5 horas para ver el jardín, el trabajo de incrustaciones exterior y la cámara funeraria con celosías de mármol a un ritmo cómodo.
   - q: ¿Cuál es el mejor momento para visitarlo y evitar las multitudes?
-    a: Llega justo a la hora de apertura, a primera hora de la mañana. Los grupos turísticos suelen llegar desde el lado del Taj Mahal más avanzada la mañana, así que la primera hora es sistemáticamente más tranquila.
+    a: Abre todos los días del año desde el amanecer hasta la puesta de sol. Llega justo al amanecer. Los grupos turísticos suelen llegar desde el lado del Taj Mahal más avanzada la mañana, así que la primera hora es sistemáticamente más tranquila.
   - q: ¿Vale la pena visitar Itmad-ud-Daula si ya voy a ver el Taj Mahal?
     a: 'Sí: es el precursor arquitectónico del Taj, conocido por ser pionero en la construcción con mármol blanco y en la técnica de incrustación pietra dura, y su escala más pequeña permite estudiar de cerca la talla en piedra de una manera que las multitudes del Taj rara vez permiten.'
   - q: ¿Qué más hay cerca?
@@ -36,7 +36,7 @@ No hay una línea de metro directa hasta el monumento, así que un rickshaw o un
 
 ## Qué ver una vez dentro
 
-Al atravesar la puerta de entrada de arenisca, el jardín se despliega alrededor de la plataforma central de mármol. Recorre primero el exterior: el trabajo de incrustación varía de un panel a otro, y las torres de las esquinas (chhatris) merecen unos minutos extra para apreciar los detalles de piedra de color que aún se conservan, algunos de los cuales se repiten de cerca en los paneles de zócalo del exterior de la tumba.
+Al atravesar la puerta de entrada de arenisca, el jardín se despliega alrededor de la terraza elevada de arenisca sobre la que se alza la tumba de mármol. Recorre primero el exterior: el trabajo de incrustación varía de un panel a otro, y las torres de las esquinas (chhatris) merecen unos minutos extra para apreciar los detalles de piedra de color que aún se conservan, algunos de los cuales se repiten de cerca en los paneles de zócalo del exterior de la tumba.
 
 Dentro, la cámara funeraria alberga los cenotafios de Mirza Ghiyas Beg y su esposa, tenuemente iluminados a través de las celosías de mármol talladas, con paneles de techo pintados que, aunque desvaídos, todavía muestran motivos florales en oro y ocre. Al ser un recinto compacto, la mayoría de los visitantes lo recorre cómodamente por completo en 45 minutos a una hora y media, incluida una vuelta pausada por los senderos del jardín en el lado que mira al río, desde donde se obtiene una vista despejada hacia la cúpula del Taj Mahal, río abajo.
 
@@ -48,7 +48,7 @@ Los meses más frescos —aproximadamente de octubre a marzo— son los más có
 
 ## Cómo visitarlo como un local
 
-Compra la entrada en la taquilla o a través del sistema oficial de reserva en línea, y no con los intermediarios apostados cerca de la puerta: se trata de un monumento muy conocido, y "guías" no oficiales y vendedores de entradas se congregan alrededor de los sitios más populares de Agra. Lleva algo de efectivo para la entrada y para las tasas de cubrezapatos o taquillas en la puerta, aunque cada vez hay más opciones de pago con tarjeta y UPI; confirma antes de ir los precios de entrada y los horarios de apertura vigentes, ya que ambos se revisan periódicamente.
+Compra la entrada en la taquilla o a través del sistema oficial de reserva en línea, y no con los intermediarios apostados cerca de la puerta: se trata de un monumento muy conocido, y "guías" no oficiales y vendedores de entradas se congregan alrededor de los sitios más populares de Agra. El monumento abre al amanecer y cierra al ponerse el sol todos los días, por lo que las horas exactas varían según la época del año.
 
 Dado que este sitio recibe un tráfico turístico intenso, el mejor truco de local es llegar justo a la apertura y no a media mañana, cuando los autobuses turísticos que vienen del Taj Mahal empiezan a hacer cruzar visitantes al otro lado del río. Vístete con recato y quítate los zapatos o usa los cubrezapatos que se proporcionan donde se indique, mantén la voz baja cerca de la cámara de los cenotafios y evita tocar los paneles de incrustación: el aceite de las manos deteriora la piedra a lo largo de siglos de contacto repetido.
 

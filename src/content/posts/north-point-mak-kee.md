@@ -1,6 +1,6 @@
 ---
 title: 'Mak Kee: Where to Eat in North Point (4.0★)'
-description: Mak Kee is a no-frills noodle counter on Fortress Street in North Point, best known for wonton noodles and shrimp roe noodles in a rich, dark broth. 4.0★ (721 reviews). What visitors say, hours, and tips.
+description: Mak Kee is a takeaway shop on Fort Street in North Point, known for Shanghainese pan-fried pork buns and potstickers fresh off the griddle. 4.0★ (721 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: North Point
 category: restaurant
@@ -17,14 +17,6 @@ place:
   lat: 22.2897932
   lng: 114.19659379999999
   phone: +852 5711 3599
-  openingHours:
-    - 'Monday: 11:00 AM – 9:30 PM'
-    - 'Tuesday: 9:30 AM – 9:30 PM'
-    - 'Wednesday: 11:00 AM – 9:30 PM'
-    - 'Thursday: 11:00 AM – 9:30 PM'
-    - 'Friday: 11:00 AM – 9:30 PM'
-    - 'Saturday: 11:00 AM – 9:30 PM'
-    - 'Sunday: 11:00 AM – 9:30 PM'
   busyness:
     updated: 2026-08-20T00:00:00.000Z
     weekendBusy:
@@ -34,24 +26,25 @@ place:
       - 18
       - 19
     venueId: ven_51704e764a76584b58397352514442424d676a596957674a496843
+  hoursOmitted: Published hours differ, see the guide
 tags:
   - north point
   - street food
-quickAnswer: Mak Kee is a no-frills noodle counter on Fortress Street in North Point, best known for wonton noodles and shrimp roe noodles in a rich, dark broth. It's open daily except that Tuesday hours start earlier at 9:30am; expect it busiest from noon to 8pm on weekends, so an early lunch or mid-afternoon visit is your best bet for a seat.
+quickAnswer: Mak Kee is a small takeaway shop on Fort Street in North Point, known for Shanghainese pan-fried pork buns and potstickers. The original shop at 21-23 has no seats, but the same owners run a sit-down branch close by at number 19. Come between 11am and 8pm from Tuesday to Sunday, right after opening if it's a weekend, and expect to wait 10 to 15 minutes when a fresh batch has just gone on the griddle.
 faq:
   - q: How do I get to Mak Kee?
-    a: Take the MTR to North Point Station (Island Line or Tseung Kwan O Line) and walk a few minutes to Fortress Street, where the shop sits at 21-23.
+    a: Take the MTR Island Line to Fortress Hill or North Point and walk about five minutes to Fort Street, which runs between the two just inland from King's Road. The takeaway shop is on the ground floor of May Ka Mansion, at 21-23.
   - q: What should I order?
-    a: Start with the wonton noodles or shrimp roe noodles — both are the shop's signature dishes. Beef brisket noodles are a good heartier alternative.
+    a: Start with the pan-fried pork buns or the potstickers, the two things the shop is known for. Soup dumplings and a bowl of hot and sour soup are the usual extras.
   - q: When is Mak Kee least crowded?
-    a: Weekends get busy from noon to 8pm, so aim for right after the 11am opening or a late-afternoon visit to avoid the rush.
+    a: Weekends get busy from noon to 8pm, so aim for right after the 11am opening to avoid the rush.
   - q: What are the opening hours?
-    a: Open daily from 11am to 9:30pm, except Tuesdays when it opens earlier at 9:30am. It closes at 9:30pm every night, so it's not a late-supper spot.
+    a: The takeaway shop opens at around 11am and trades into the evening. Published closing times range from 8pm to 10pm, and some give Monday as a day off, so Tuesday to Sunday between 11am and 8pm is the safe window. The sit-down branch at number 19 opens early and serves breakfast.
   - q: How much does a meal cost?
-    a: It's mid-range for a noodle shop — more than a cheap street stall but well below sit-down restaurant prices. Cash is the safest way to pay.
+    a: It's priced like a snack, and you pay by the portion. Buns come in sixes and potstickers in eights, so two people can share one of each. Cash is the safest way to pay.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-27'
+updatedDate: '2026-12-28'
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/3451723_zi8KtB10kC5Yzpv7EkQ9DUY9mL8KybOK8maBSp62ZOE.jpg
   credit: 'Photo: Foursquare user content (Mak Kee (麥記美食))'
@@ -63,41 +56,47 @@ heroImage:
 ---
 ## Why go
 
-Mak Kee isn't chasing anyone's attention, and that's exactly the appeal. This is a working noodle shop on Fortress Street, the kind of place North Point residents duck into between errands, not a destination restaurant dressed up for tourists.
+Mak Kee isn't chasing anyone's attention, and that's exactly the appeal. The family started out selling fish balls from a street cart, moved into this shop on Fort Street in 2001, and the second generation now runs it. Michelin's Hong Kong guide has kept it among its street food picks for years.
 
-The draw is the bowl in front of you: thin egg noodles, springy and yellow, sitting in a broth that tastes faintly of dried shrimp and flatfish. Order the wonton noodles and you get half a dozen shrimp-and-pork dumplings bobbing on top. Order the shrimp roe noodles and you get a dusting of tiny orange roe stirred through, adding a briny crunch that's hard to find outside a handful of old-school Hong Kong shops.
+The draw is the griddle. The pork buns are made with hand-kneaded dough raised with an old-dough starter, then fried from raw in a flat pan, so the base turns crisp while the top stays soft. The potstickers use a dough made with boiling water and go golden on one side. Both are at their best in the first few minutes.
 
 ## Getting there
 
-North Point sits on Hong Kong Island's north shore, served by North Point MTR Station on the Island Line and Tseung Kwan O Line. From the station, it's a short walk inland toward Fortress Street, where the shop occupies part of a building numbered 21-23.
+Fort Street sits just inland from King's Road, roughly halfway between Fortress Hill and North Point MTR stations on the Island Line. It's about a five-minute walk from either.
 
-Look for a modest storefront with stools at a counter rather than a dining room. There's no grand signage to spot from across the street. You're looking for a narrow shopfront with steam on the glass and a queue of two or three people at peak times.
+Look for the ground floor of May Ka Mansion, at 21-23. It's a hole in the wall with a griddle rather than a dining room, so the queue on the sidewalk is the best signpost.
 
 ## What to eat
 
 Keep the order simple; this menu rewards focus rather than exploration.
 
-- **Wonton noodles**, the signature dish, dumplings plump with shrimp and pork
-- **Shrimp roe noodles**, dry-tossed or in soup, roe adds texture and salt
+- **Pan-fried pork buns** (sheng jian bao), crisp underneath and full of hot juice, sold in sixes
+- **Potstickers**, fried until the base is golden, sold in eights
+- **Soup dumplings**, steamed to order
+- **Hot and sour soup**, thick and full of bits, the usual side
+- **Scallion pancakes**, from 3pm until they run out
 
-Portions are sized for a quick meal, not a feast, which is part of why locals treat this as a stop rather than an event. Prices sit in the mid-range for a noodle shop, not cheap-eats territory, but nowhere near what you'd pay at a sit-down restaurant nearby.
+Let the first bun cool for a minute. The filling holds scalding juice, so bite a small hole and sip before you eat the rest.
+
+## Takeaway or a table
+
+The original shop has no seats. If you'd rather sit down, the owners opened a second shop in 2023 at 19 Fort Street, close to the first. It has tables, serves breakfast, and adds noodles to the menu, such as dan dan noodles and wontons in chicken soup.
 
 ## When to go
 
-The shop opens at 11am most days, but Tuesdays it opens earlier, at 9:30am, making it one of the few days you could treat it as a breakfast stop. Every other day, come lunchtime.
+The takeaway shop opens at around 11am. Published closing times range from 8pm to 10pm, and some give Monday as a day off, so come between 11am and 8pm from Tuesday to Sunday and you won't be caught out.
 
-Weekends get busy between noon and 8pm, which covers both the lunch and dinner rush. If you're visiting on a Saturday or Sunday, aim either for the tail end of morning, right after opening, or push your meal later into the afternoon lull before dinner service picks back up.
+Weekends get busy between noon and 8pm, which covers both the lunch and dinner rush. If you're visiting on a Saturday or Sunday, come right after opening.
 
-Closing time is 9:30pm every night of the week, so this isn't a place for a late supper. Plan your visit as lunch or an early dinner instead.
+Either way, treat it as a snack or an early dinner rather than a late supper.
 
 ## How to visit like a local
 
-Treat the counter the way regulars do: sit down, order quickly, eat, and free up the seat.
+This is street food, so order, pay, and step aside.
 
-- **Ordering**: point at the menu board or name the dish you want; staff are used to quick transactions, not lingering conversation.
-- **Payment**: cash is the safest bet at a shop this size, though it's worth having a card as backup; don't assume mobile payment apps are guaranteed.
-- **Seating**: there's no reservation system. You wait, you get a stool, you eat. Groups larger than two or three may need to split up or wait longer.
-- **Timing mistake**: tourists often show up right at the Saturday lunch peak, not realizing the shop is busiest from noon onward on weekends. Shifting even an hour earlier avoids most of the wait.
-- **Pace**: don't expect a leisurely sit-down meal. This is fuel, not theater. Locals eat, pay, and move on within twenty or thirty minutes.
+- **Ordering**: point at the menu board or name the dish you want, and say how many portions.
+- **Payment**: cash is the safest bet at a shop this size, though it's worth having a card as backup.
+- **Waiting**: buns and potstickers are fried in batches that take 10 to 15 minutes. If a batch has just gone on, that's your wait, and what you get is as fresh as it comes.
+- **Eating**: have them straight away. The crisp base softens quickly once the lid is on the box.
 
-North Point itself rewards a bit of wandering afterward, the neighborhood's wet market streets and old cha chaan tengs are worth a walk if you have an extra hour before or after your bowl of noodles.
+North Point itself rewards a bit of wandering afterward. The neighborhood's wet market streets and old cha chaan tengs are worth a walk if you have an extra hour before or after your buns.

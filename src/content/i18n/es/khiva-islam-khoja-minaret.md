@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: khiva-islam-khoja-minaret
-srcHash: '097a75619fdc'
+srcHash: 'b0202d39583b'
 title: 'Minarete de Islam Khoja: guía de viaje de Jiva (4.5★)'
 description: 'Con sus franjas de azulejos turquesa, azul oscuro y crema, el Minarete de Islam Khoja es el monumento más alto y fotogénico de Itchan Kala, la ciudad amurallada de Jiva. 4.5★ (503 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'Dentro de Itchan Kala, el casco antiguo amurallado de Jiva (Khiva), ningún monumento es tan alto ni tan fotogénico como el Minarete de Islam Khoja, revestido de llamativas franjas de azulejos turquesa, azul oscuro y crema. Abre todos los días: de lunes a viernes, de 8:00 a 20:00, y los fines de semana, de 8:00 a 18:00. La visita se completa con el museo de la madrasa contigua. Si acude a primera hora de la mañana o poco antes del cierre, disfrutará de una luz más suave y encontrará mucha menos gente subiendo delante de usted por la estrecha escalera.'
@@ -20,7 +20,7 @@ faq:
 
 Se divisa mucho antes de llegar. Por encima de los tejados de adobe de Itchan Kala se alza una torre esbelta que se va afinando hacia lo alto y cuyos anillos turquesa y cobalto atrapan la luz. En esta llana ciudad oasis de Corasmia (Khorezm), no hay nada más alto en muchos kilómetros a la redonda.
 
-Para lo que es habitual en Jiva, el Minarete de Islam Khoja es una construcción tardía: data de 1910, mientras que la mayoría de los monumentos del casco antiguo le llevan siglos de ventaja. Aun así, se ha convertido en el emblema que todo el mundo fotografía. Con unos 45 metros, es el minarete más alto de Jiva, y sus proporciones resultan insólitamente estilizadas, casi frágiles, recortadas contra el cielo.
+Para lo que es habitual en Jiva, el Minarete de Islam Khoja es una construcción tardía: data de 1910, mientras que la mayoría de los monumentos del casco antiguo le llevan siglos de ventaja. Aun así, se ha convertido en el emblema que todo el mundo fotografía. Con 56,6 metros, es el minarete más alto de Jiva, y sus proporciones resultan insólitamente estilizadas, casi frágiles, recortadas contra el cielo.
 
 ## Por qué merece la pena subir
 
@@ -60,7 +60,7 @@ La última hora de la tarde también es buena opción, especialmente en primaver
 Dentro de la lista de imprescindibles de Jiva, este rincón sigue pasando relativamente desapercibido, de modo que, si elige bien el momento, es fácil tener la galería de la torre para usted solo.
 
 - Llegue hacia las 8:00, cuando abren, o en la última hora antes del cierre: los grupos organizados suelen concentrarse entre media mañana y primera hora de la tarde
-- Lleve un calzado adecuado para subir por estrechos peldaños de piedra, ya que en buena parte del ascenso no hay barandilla
+- Lleve un calzado adecuado para subir escaleras estrechas, ya que en buena parte del ascenso no hay barandilla
 - Pague las entradas en efectivo y en moneda local, porque en las pequeñas taquillas los datáfonos no son fiables
 - No use flash dentro del museo de la madrasa: basta con la luz natural que entra por las ventanas, y el personal le pedirá que no lo haga
 - Antes de subir, levante la vista: si solo se fija en la escalera, es fácil pasar por alto los mocárabes de ladrillo que coronan la entrada

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sydney-darling-harbour
-srcHash: '18519cae072a'
+srcHash: '739c526827e1'
 title: 'Darling Harbour: guía de viaje de Sídney (4.7★)'
 description: Darling Harbour es el recinto portuario situado en el borde occidental del centro financiero de Sídney. Con una valoración de 4.7★ (65,380 reseñas), aquí encontrará qué opinan los visitantes, los horarios y consejos prácticos.
 quickAnswer: Darling Harbour es el recinto portuario que se extiende por el borde occidental del centro financiero (CBD) de Sídney. Desde la estación de Town Hall se llega en unos 10 minutos a pie, y el tren ligero L1 para justo en su lado oeste. Conviene reservar media jornada para recorrer el paseo marítimo y el puente de Pyrmont y visitar alguna de sus grandes atracciones, como el acuario SEA LIFE Sydney o el Museo Marítimo Nacional de Australia. El mejor momento es a última hora de la tarde, cuando anochece y se iluminan las torres de oficinas al otro lado de Cockle Bay.
@@ -18,7 +18,7 @@ faq:
     a: Justo al sur quedan el barrio chino (Chinatown) y Haymarket. Al norte se encuentran Barangaroo y The Rocks. Al mercado de pescado de Sídney (Sydney Fish Market) se llega a pie cruzando el puente de Pyrmont y subiendo por el barrio de Pyrmont.
 ---
 
-Alrededor de Cockle Bay, una estrecha lengua de agua, Darling Harbour despliega sus paseos en forma de herradura. En el extremo norte la cruza un puente de acero remachado que se apoya sobre pilares de piedra. En una orilla se alzan las torres acristaladas del CBD; en la otra queda Pyrmont, donde la amplia cubierta blanca del Museo Marítimo Nacional de Australia se extiende sobre una hilera de buques de guerra amarrados. Dar la vuelta completa lleva menos de una hora, aunque la mayoría de los visitantes se queda bastante más.
+Alrededor de Cockle Bay, una estrecha lengua de agua, Darling Harbour despliega sus paseos en forma de herradura. En el extremo norte la cruza el Pyrmont Bridge, construido en su mayor parte con madera. En una orilla se alzan las torres acristaladas del CBD; en la otra queda Pyrmont, donde la amplia cubierta blanca del Museo Marítimo Nacional de Australia se extiende sobre una hilera de buques de guerra amarrados. Dar la vuelta completa lleva menos de una hora, aunque la mayoría de los visitantes se queda bastante más.
 
 ## De patio de mercancías a paseo marítimo
 
@@ -45,7 +45,7 @@ Ir en coche es la opción menos agradable. Lo más sencillo es llegar a pie o en
 - Los **ferris** llegan hasta Barangaroo Wharf, a un corto paseo junto al agua al norte del puente de Pyrmont.
 - **Desde Circular Quay** se puede caminar atravesando Barangaroo Reserve y siguiendo después el paseo marítimo. Son unos 30 minutos, casi siempre con vistas al agua.
 
-En todos los casos se paga con la tarjeta Opal o con una tarjeta bancaria sin contacto. Recuerde validarla al subir y al bajar en cada trayecto.
+Para viajar en tren, tren ligero o ferri, utilice la tarjeta Opal o una tarjeta bancaria sin contacto. Recuerde validarla al subir y al bajar en cada trayecto.
 
 ## El puerto al caer la noche
 
@@ -55,7 +55,7 @@ La zona es uno de los escenarios principales de Vivid Sydney, el festival de luz
 
 ## Recorrer el paseo como un sidneyense
 
-Casi todo el recinto es espacio público abierto, así que no necesita entrada para disfrutarlo. Otra cosa son las atracciones de pago: SEA LIFE, WILD LIFE Sydney y Madame Tussauds venden sus entradas en sus webs oficiales, donde también figuran los pases combinados. Si compra con antelación, además, se ahorrará la cola en taquilla.
+Casi todo el recinto es espacio público abierto, así que no necesita entrada para disfrutarlo. Otra cosa son las atracciones de pago: SEA LIFE, WILD LIFE Sydney y Madame Tussauds venden sus entradas en sus webs oficiales, donde también figuran los pases combinados. Tanto SEA LIFE como Madame Tussauds funcionan con reserva de hora de entrada, así que elija la suya por internet antes de ir.
 
 Algunas costumbres útiles:
 

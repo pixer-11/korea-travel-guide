@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: new-delhi-janpath-market
-srcHash: '0953b82b4582'
+srcHash: '66001562f32f'
 title: 'Janpath Market: guía de viaje de Nueva Delhi (4,2★)'
 description: 'Janpath Market es una calle comercial al aire libre en Janpath Road, en Connaught Place, Nueva Delhi, con puestos de ropa, artículos para el hogar, artesanía tibetana y de Cachemira, y recuerdos. 4,2★ (74.661 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Janpath Market es una calle comercial al aire libre en Janpath Road, en Connaught Place, Nueva Delhi, con puestos de ropa, artículos para el hogar, artesanía tibetana y de Cachemira, y recuerdos. Abre todos los días de 11:00 a 20:00. Los momentos más tranquilos son de 11:00 a 13:00 entre semana y de 11:00 a 14:00 los fines de semana, y conviene evitar los fines de semana entre las 16:00 y las 20:00.
+quickAnswer: Janpath Market es una calle comercial al aire libre en Janpath Road, en Connaught Place, Nueva Delhi, con puestos de ropa, artículos para el hogar, artesanía tibetana y de Cachemira, y recuerdos. Abre de 11:00 a 20:00, aunque muchas tiendas cierran los domingos. Los momentos más tranquilos son de 11:00 a 13:00 entre semana y de 11:00 a 14:00 los fines de semana, y conviene evitar los fines de semana entre las 16:00 y las 20:00.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Janpath Market?
     a: Entre semana, el momento más tranquilo va de 11:00 a 13:00, y los fines de semana de 11:00 a 14:00. Los fines de semana entre las 16:00 y las 20:00 son los más concurridos, así que conviene evitarlos si es posible.
   - q: ¿Cuál es el horario de Janpath Market?
-    a: Abre todos los días, de lunes a domingo, de 11:00 a 20:00.
+    a: Abre de 11:00 a 20:00. Muchas tiendas cierran los domingos, así que conviene ir de lunes a sábado para disfrutar de toda la oferta.
   - q: ¿Qué estación de metro queda más cerca de Janpath Market?
     a: La estación de metro Janpath, en la Línea Violeta, se encuentra en el extremo sur de la calle. Rajiv Chowk (Líneas Amarilla y Azul), bajo Connaught Place, está a poca distancia a pie del extremo norte.
   - q: ¿Es necesario regatear en Janpath Market?
@@ -56,7 +56,7 @@ Como en cualquier calle concurrida de Delhi, conviene llevar el teléfono y la b
 
 ## Cuándo ir y cuándo evitarlo
 
-Aquí el horario influye más que en cualquier otro rincón de Connaught Place. Janpath Market abre todos los días de 11:00 a 20:00. El momento más tranquilo va de 11:00 a 13:00 entre semana y de 11:00 a 14:00 los fines de semana. En esas franjas los vendedores tienen tiempo para conversar y es posible caminar por la acera sin tener que ir esquivando gente.
+Aquí el horario influye más que en cualquier otro rincón de Connaught Place. Janpath Market abre de 11:00 a 20:00, aunque muchas tiendas cierran los domingos. El momento más tranquilo va de 11:00 a 13:00 entre semana y de 11:00 a 14:00 los fines de semana. En esas franjas los vendedores tienen tiempo para conversar y es posible caminar por la acera sin tener que ir esquivando gente.
 
 Conviene evitar llegar entre las 16:00 y las 20:00 los fines de semana, cuando la afluencia alcanza su punto máximo, la acera se congestiona y el regateo se convierte casi en gritos. Las tardes de verano en Delhi son duras para pasear por una calle al aire libre, así que entre octubre y marzo se puede recorrer el mercado con más comodidad y durante más tiempo.
 

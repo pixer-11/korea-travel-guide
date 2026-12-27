@@ -22,13 +22,10 @@ gallery:
 place:
   id: ChIJCyKw82pwsjURaeSnC8R9EXI
   name: People's Park
-  address: >-
-    231 Nan Jing Xi Lu, People's Square, Huang Pu Qu, Shang Hai Shi, China,
-    200003
+  address: 231 Nan Jing Xi Lu, People's Square, Huang Pu Qu, Shang Hai Shi, China, 200003
   rating: 4.4
   userRatingsTotal: 938
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=8219489075890480233&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=8219489075890480233&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 31.232225999999997
   lng: 121.473219
@@ -46,7 +43,6 @@ place:
       - 15
       - 16
       - 21
-      - 22
     weekendQuiet:
       - 7
       - 8
@@ -60,24 +56,16 @@ place:
       - 16
       - 20
       - 21
-      - 22
     venueId: ven_495845395238436e53656152556a7377703238774b79434a496843
 tags:
   - shanghai
   - hidden gem
-quickAnswer: >-
-  People's Park is a genuinely restful green pocket in the middle of People's
-  Square, wedged between the Shanghai Museum, the Shanghai Urban Planning
-  Exhibition Center, and a wall of skyscrapers on Nanjing Xi Lu. Go on foot from
-  People's Square Station (Lines 1, 2, 8) and aim for 7am–9am, when the
-  crowdData shows the lowest foot traffic and the park still belongs to the tai
-  chi crowd and dog-walkers. Budget 45 minutes to an hour for a loop around the
-  pond, the wooded paths, and a coffee at the Barbarossa lakeside cafe.
+quickAnswer: People's Park is a genuinely restful green pocket in the middle of People's Square, wedged between the Shanghai Museum, the Shanghai Urban Planning Exhibition Center, and a wall of skyscrapers on Nanjing Xi Lu. Go on foot from People's Square Station (Lines 1, 2, 8) and aim for 7am–9am, when foot traffic is at its lowest and the park still belongs to the tai chi crowd and dog-walkers. Budget 45 minutes to an hour for a loop around the pond and the wooded paths, plus another 30–45 minutes for a coffee at the Barbarossa lakeside cafe.
 faq:
   - q: How do I get to People's Park?
     a: Take Metro Lines 1, 2, or 8 to People's Square Station. Several exits open directly onto the park. It's also an easy 15–20 minute walk west from the Bund along Nanjing Road.
   - q: What is the quietest time to visit?
-    a: Weekdays between 7am and 8am, or weekends between 7am and 9am, based on typical foot-traffic data. Weekend crowds build steadily and stay busy from about 10am until 11pm.
+    a: Weekdays between 7am and 8am, or weekends between 7am and 9am, based on typical foot-traffic data. Weekend crowds build steadily and the park stays busy from about 10am until it closes at 10pm.
   - q: How much time should I plan for a visit?
     a: About 45 minutes to an hour for a full loop of the pond and wooded paths; add another 30–45 minutes if you stop at the Barbarossa lakeside cafe.
   - q: Is there an entrance fee?
@@ -86,14 +74,14 @@ faq:
     a: The Shanghai Museum, the Shanghai Urban Planning Exhibition Center, MOCA Shanghai (inside the park's grounds), and the Nanjing Road pedestrian shopping street are all within a few minutes' walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-20'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
 
 Most visitors to Huangpu District come for the Shanghai Museum or the neon canyon of Nanjing Road and never notice the park stitched in between them. That's the appeal. People's Park isn't a monument. It's a working lung for a district otherwise made of glass and concrete, and it earns its 4.4-star reputation among the people who actually use it rather than photograph it. You come here to slow down, not to check a box.
 
-The land itself has a layered history: it sits on part of what was the Shanghai Racecourse under British colonial control before 1949, later split into People's Square and People's Park under the new municipal government. None of that is signposted in an obvious way, but it's worth knowing as you walk the curving paths, this quiet green space was once a horse track ringed by grandstands, now hemmed in by the Shimao International Plaza and the arcing glass roof of the Grand Theatre.
+The land itself has a layered history: it sits on part of what was the Shanghai Racecourse under British colonial control before 1949, later split into People's Square and People's Park under the new municipal government. None of that is signposted in an obvious way, but it's worth knowing as you walk the curving paths. This quiet green space was once a horse track ringed by grandstands and is now hemmed in by the Shimao International Plaza and the arcing glass roof of the Grand Theatre.
 
 ## What you'll find inside
 
@@ -109,10 +97,10 @@ People's Park sits directly on People's Square, and People's Square Station (Lin
 
 ## When to go
 
-The crowd data here is useful: the park is quietest on weekdays between 7am and 8am, and on weekends between 7am and 9am, those early windows are when you'll have the paths and the pond largely to yourself, aside from the regular tai chi groups. On weekends, traffic builds steadily and stays heavy from around 10am all the way to 11pm, so if you want the calm version of the park rather than the busy one, come before the day gets going. An hour is enough to see everything; two if you linger over coffee at Barbarossa.
+The park is quietest on weekdays between 7am and 8am and on weekends between 7am and 9am. Those early windows are when you'll have the paths and the pond largely to yourself, aside from the regular tai chi groups. On weekends, traffic builds steadily and stays heavy from around 10am until the park closes at 10pm, so if you want the calm version of the park rather than the busy one, come before the day gets going. An hour is enough to see everything; two if you linger over coffee at Barbarossa.
 
 ## How to visit like a local
 
-Skip the mid-morning rush and come at opening hour instead, locals who use this park daily are the tai chi practitioners and dog walkers already there at 7am, not the tour groups that arrive later. There's no admission fee and no ticket queue to plan around, so there's no need to book anything; just walk in through any of the gates ringing People's Square.
+The park opens at 5am year-round, so skip the mid-morning rush and come at 7am, when the local tai chi practitioners and dog walkers are already there and the tour groups have yet to arrive. There's no admission fee and no ticket queue to plan around, so there's no need to book anything; just walk in through any of the gates ringing People's Square.
 
 Cash and mobile payment (WeChat Pay/Alipay) both work fine at the cafe if you stop for a drink, though card is less reliable. If you pass the marriage market on a weekend, observe respectfully rather than photographing strangers' handwritten flyers up close. It's a real, functioning social ritual, not a tourist display. The mistake most visitors make is treating the park as a five-minute cut-through between the museum and the metro; give it the full loop instead, out past the pond and into the tree cover, where the traffic noise disappears almost entirely.

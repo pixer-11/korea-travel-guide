@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: las-vegas-springs-preserve
-srcHash: '07b84b248821'
+srcHash: 'd897fcde2023'
 title: 'Springs Preserve: Guía de viaje de Las Vegas'
 description: Springs Preserve es un oasis desértico de 73 hectáreas ubicado en 333 S Valley View Blvd, a unos 10 minutos del Strip, construido alrededor de los manantiales que le dieron su nombre a Las Vegas.
 quickAnswer: Springs Preserve es un oasis desértico de 73 hectáreas ubicado en 333 S Valley View Blvd, a unos 10 minutos del Strip, construido alrededor de los verdaderos manantiales de agua dulce que le dieron su nombre a Las Vegas. Planea entre 3 y 4 horas para recorrer los senderos, los jardines botánicos y los museos, y llega justo a la apertura, a las 9am; el lugar cierra los martes y miércoles, y los senderos y exhibiciones están concurridos durante todo el día los fines de semana. Es un sitio realmente querido y muy visitado, así que más que un lugar por descubrir, es un lugar bien gestionado que conviene visitar en el momento adecuado.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo llego a Springs Preserve desde el Strip?
     a: Está a unos 10 minutos en auto o rideshare al oeste del Strip, en 333 S Valley View Blvd, con estacionamiento en el lugar. No hay conexión directa de monorriel ni tren ligero desde el Strip, así que la opción práctica es ir en auto, taxi o rideshare.
   - q: ¿Qué días cierra Springs Preserve?
-    a: Cierra todo el día los martes y miércoles. Abre de 9am a 4pm los lunes, jueves, viernes, sábado y domingo, así que conviene revisar ese horario antes de planear la visita.
+    a: Cierra los martes y miércoles, el Día de Acción de Gracias y el día de Navidad. El Nevada State Museum también cierra el día de Año Nuevo. Abre de jueves a lunes de 9am a 4pm, y la última entrada tanto al Preserve como al Nevada State Museum es a las 3pm.
   - q: ¿Cuánto tiempo debo planear para la visita?
     a: Calcula entre 3 y 4 horas para recorrer bien los senderos exteriores, los jardines botánicos y ambos museos. Si andas corto de tiempo, una hora es suficiente para caminar solo el sendero de los humedales y los jardines.
   - q: ¿Cuál es el mejor momento para ir y evitar las multitudes?
@@ -42,7 +42,7 @@ Los niños se sienten atraídos por la exhibición interactiva Boomtown 1905 y l
 
 ## Cuándo ir
 
-Springs Preserve mantiene un horario más restringido que la mayoría de las atracciones de Las Vegas, así que verifica el horario actual antes de ir, ya que no abre todos los días. Organiza tu visita en función de ese horario primero; nada es peor que llegar hasta allí y encontrar las puertas cerradas. Los lunes, jueves y viernes, llegar justo a la apertura es la mejor decisión posible: los senderos están con sombra y frescos, la luz es suave para tomar fotos sobre los humedales, y te adelantarás a las multitudes del mediodía en las entradas de los museos.
+Springs Preserve abre de jueves a lunes de 9am a 4pm, y la última entrada tanto al Preserve como al Nevada State Museum es a las 3pm. Todo el recinto cierra el Día de Acción de Gracias y el día de Navidad, y el Nevada State Museum también cierra el día de Año Nuevo. Los lunes, jueves y viernes, llegar justo a la apertura es la mejor decisión posible: los senderos están con sombra y frescos, la luz es suave para tomar fotos sobre los humedales, y te adelantarás a las multitudes del mediodía en las entradas de los museos.
 
 Como es un lugar al aire libre y en gran parte sin sombra una vez que el sol sube, esta es también una visita ideal para primavera u otoño si tienes la posibilidad de elegir; las tardes de verano en el desierto bajo suelen superar los 38 °C (100 °F), y los senderos ofrecen poco alivio del calor después de media mañana.
 
@@ -52,6 +52,6 @@ Esta es una atracción popular y bien valorada, no un hallazgo tranquilo, así q
 
 Usa calzado adecuado para caminar; el circuito exterior recorre terreno irregular y expuesto al sol, y lleva agua incluso en los meses más frescos, ya que la sombra es escasa.
 
-Las entradas y cualquier compra en la cafetería se pueden pagar tanto con tarjeta como en efectivo, así que no es necesario planear en torno a lugares que solo acepten efectivo. Reserva buena parte de una mañana o una tarde: apurar los senderos exteriores para también "hacer" los museos, o viceversa, es el error más común entre los visitantes. Elige un enfoque por visita, o dedica entre 3 y 4 horas completas para hacer ambas cosas con calma.
+El Preserve no acepta efectivo, así que lleva una tarjeta de débito o crédito o usa una billetera digital en el celular para pagar las entradas y las compras en la cafetería. Reserva buena parte de una mañana o una tarde: apurar los senderos exteriores para también "hacer" los museos, o viceversa, es el error más común entre los visitantes. Elige un enfoque por visita, o dedica entre 3 y 4 horas completas para hacer ambas cosas con calma.
 
 Si solo tienes una hora, ve directo al sendero de los humedales y a los jardines de demostración; capturan la idea central del lugar, el improbable papel del agua que construyó Las Vegas, mejor que cualquier cosa en el interior.

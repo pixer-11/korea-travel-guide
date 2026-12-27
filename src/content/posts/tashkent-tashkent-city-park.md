@@ -1,6 +1,6 @@
 ---
 title: 'Tashkent City Park: Travel Guide (4.7★)'
-description: Tashkent City Park is the capital's modern green centerpiece, open daily from 11am to 11pm, best visited at dusk when the fountains and sculptures light up. 4.7★ (3,454 reviews). What visitors say, hours, and tips.
+description: Tashkent City Park is the capital's modern green centerpiece, open daily from 11am to 11pm, best visited at dusk when the sculptures light up. 4.7★ (3,454 reviews). What visitors say, hours, and tips.
 country: Uzbekistan
 region: Tashkent
 category: attraction
@@ -43,54 +43,39 @@ place:
 tags:
   - tashkent
   - park
-quickAnswer: >-
-  Tashkent City Park is the capital's modern green centerpiece, open daily from
-  11am to 11pm, best visited at dusk when the fountains and sculptures light up.
-  It sits in the Shayxontoxur district near the Tashkent City business complex,
-  an easy walk or taxi ride from the center. Give it 1.5–2 hours, longer if you
-  plan to eat at one of the park's eateries.
+quickAnswer: Tashkent City Park is the capital's modern green centerpiece, open daily from 11am to 11pm, best visited at dusk when the sculptures light up. It sits in the Shayxontoxur district near the Tashkent City business complex, an easy walk or taxi ride from the center. Give it 1.5–2 hours, longer if you plan to eat at one of the park's eateries.
 faq:
   - q: What are the opening hours?
-    a: >-
-      Tashkent City Park is open every day of the week from 11:00 AM to 11:00
-      PM, with no weekly closing day.
+    a: Tashkent City Park is open every day of the week from 11:00 AM to 11:00 PM, with no weekly closing day.
   - q: Is there an entrance fee?
-    a: >-
-      Walking through the park is free; you only pay if you eat at one of the
-      on-site restaurants or kiosks.
+    a: Walking through the park is free; you only pay if you eat at one of the on-site restaurants or kiosks.
   - q: What's the best time of day to visit?
-    a: >-
-      Go in the late afternoon and stay past sunset, when the fountains,
-      sculptures, and lighting displays come alive after dark.
+    a: Go in the late afternoon and stay past sunset, when the sculptures and lighting displays come alive after dark. The musical fountain stops running for the autumn and winter season.
   - q: How long should I spend there?
-    a: >-
-      Plan on 1.5–2 hours for a walk and the fountain show, or longer if you
-      settle in for a meal at one of the park's restaurants.
+    a: Plan on 1.5–2 hours for a walk and, in season, the fountain show, or longer if you settle in for a meal at one of the park's restaurants.
   - q: How do I get there from central Tashkent?
-    a: >-
-      A taxi or ride-hailing app like Yandex Go is quickest and cheap from
-      downtown; it's also walkable (about 20–25 minutes) from Amir Timur Square.
+    a: A taxi or ride-hailing app like Yandex Go is quickest and cheap from downtown; it's also walkable (about 20–25 minutes) from Amir Timur Square.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-24'
+updatedDate: '2026-12-28'
 ---
 ## Why go
 
-Tashkent City Park is the newest green lung of a city better known for its Soviet-era boulevards and mosaic-tiled metro stations. It's a landscaped stretch of lawns, walking paths, and modern sculpture set against the glass towers of the Tashkent City business district. By day it's pleasant. By night, when the fountains and light installations switch on, it becomes something else entirely.
+Tashkent City Park is the newest green lung of a city better known for its Soviet-era boulevards and mosaic-tiled metro stations. It's a landscaped stretch of lawns, walking paths, and modern sculpture set against the glass towers of the Tashkent City business district. By day it's pleasant. By night, when the light installations switch on, it becomes something else entirely.
 
-You feel the shift in scale as you enter. Wide paved paths open onto lawns dotted with contemporary art pieces, and the glass facades of the surrounding towers catch the last orange light of evening. It doesn't feel like the rest of Tashkent, it feels deliberately, almost aggressively new.
+You feel the shift in scale as you enter. Wide paved paths open onto lawns dotted with contemporary art pieces, and the glass facades of the surrounding towers catch the last orange light of evening. It doesn't feel like the rest of Tashkent. It feels deliberately, almost aggressively new.
 
 ## Getting there
 
 The park sits in the Shayxontoxur district, close to the city center and the Tashkent City mall and business complex.
 
-- Taxi or ride-hailing apps (Yandex Go is widely used) are the easiest option, fares from central Tashkent run short and cheap.
+- A taxi or ride-hailing app such as Yandex Go is the easiest option. The journey from central Tashkent is short and inexpensive.
 - Several metro stations serve the wider downtown area; ask your hotel for the closest current stop, as new lines have opened in recent years.
 - The park is walkable from Amir Timur Square and the surrounding hotel district if you don't mind a 20–25 minute stroll.
 
 ## What to see and do
 
-The park's real draw is its water and light show. Fountains here are choreographed with music and colored lighting after dark, drawing crowds who sit on benches or the grass just to watch.
+The park's real draw is its seasonal water and light show. The musical fountain is choreographed with music and colored lighting after dark, drawing crowds who sit on benches or the grass just to watch. It stops running for the autumn and winter season.
 
 Scattered through the grounds are modern sculptures, some abstract, some playful, that reward slow wandering rather than a rushed lap. Paths wind past reflecting pools and manicured beds that change with the season.
 
@@ -98,11 +83,11 @@ Food is part of the experience. The park is ringed and dotted with eateries, fro
 
 ## When to go
 
-The park is open every day from 11am to 11pm, so there's no early-morning entry to plan around. Aim to arrive in the late afternoon and stay through sunset. This is when the temperature drops, the light softens, and the fountain and sculpture illuminations begin.
+The park is open every day from 11am to 11pm, so there's no early-morning entry to plan around. Aim to arrive in the late afternoon and stay through sunset. This is when the temperature drops, the light softens, and the sculpture illuminations begin.
 
 Spring and autumn are the most comfortable seasons, since Tashkent summers run brutally hot in the middle of the day. If you're visiting in July or August, evenings are really the only sensible window.
 
-Weekends bring noticeably bigger crowds, especially families out for the fountain shows, so a weekday evening gives you more breathing room on the paths and benches.
+Weekends bring noticeably bigger crowds, especially families out for the seasonal fountain shows, so a weekday evening gives you more breathing room on the paths and benches.
 
 ## How to visit like a local
 
@@ -111,7 +96,7 @@ Tashkent City Park is well-known and well-visited, so the smartest move is timin
 - Cash and card are both commonly accepted at the park's restaurants and kiosks, but carry some small cash for snack vendors.
 - You'll only spend money if you eat or sit down at a restaurant, since the park itself is simply open space to walk through.
 - Dress for walking; the paths are long and mostly uncovered, with limited shade in the afternoon heat.
-- The mistake most visitors make is treating it as a quick daytime photo stop and leaving before dark. The fountains and light displays are the whole point, and they only run in the evening.
+- The mistake most visitors make is treating it as a quick daytime photo stop and leaving before dark. The evening light displays and, in season, the musical fountain are the whole point.
 - Pair a visit with a walk through the adjacent Tashkent City mall complex, which sits right alongside the park and makes for an easy combined outing.
 
 Locals and visitors alike treat the park as an evening destination rather than a daytime errand, so plan your visit around dusk if you want to see it at its best.

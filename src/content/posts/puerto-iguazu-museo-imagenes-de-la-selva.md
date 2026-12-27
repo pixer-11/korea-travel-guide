@@ -54,13 +54,14 @@ faq:
     a: 'Hito Tres Fronteras is a good next stop: it''s the viewpoint where Argentina, Brazil and Paraguay meet. Güirá Oga wildlife rescue centre and La Aripuca are both on Ruta 12, on the way towards the national park.'
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 ## A quieter hour beside the falls
 
 The museum's name means "Images of the Jungle." That jungle is the Selva Paranaense, the Atlantic Forest of Misiones province. It presses right up against Puerto Iguazú, and most visitors only see it through a bus window on the way to the waterfalls.
 
-Not many people come here. The museum has collected only a modest number of reviews, though they rate it highly, so you are unlikely to share it with a tour group. That makes it a useful counterweight to Iguazú National Park, where the walkways to the Garganta del Diablo fill up by mid-morning.
+Not many people come here. The museum has collected only a modest number of reviews, though they rate it highly, so you are unlikely to share it with a tour group. That makes it a useful counterweight to Iguazú National Park, where the walkways fill up by mid-morning.
 
 Check what is currently on show before you go. Then come with time to look properly.
 

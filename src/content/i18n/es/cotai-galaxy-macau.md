@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: cotai-galaxy-macau
-srcHash: '46753b81d531'
+srcHash: '8d6ca5d07a1a'
 title: 'GALAXY MACAU: guía de viaje por Cotai (4.5★)'
 description: Bajo una misma silueta de cúpulas doradas, GALAXY MACAU reúne en Cotai (Macao) varias marcas hoteleras, un casino, galerías comerciales, un spa y el parque acuático Grand Resort Deck. Con 4.5★ (15,112 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos.
-quickAnswer: 'GALAXY MACAU es un gran complejo turístico integrado de Cotai, en Macao, que reúne bajo una misma silueta de cúpulas doradas varias marcas hoteleras, un casino, galerías comerciales, un spa y el parque acuático Grand Resort Deck. Para recorrer las zonas públicas basta con media jornada, y no conviene perderse el espectáculo del Fortune Diamond en el vestíbulo principal. Si le interesa la piscina de olas, reserve habitación: la terraza suele estar reservada a los huéspedes del hotel.'
+quickAnswer: 'GALAXY MACAU es un gran complejo turístico integrado de Cotai, en Macao, que reúne bajo una misma silueta de cúpulas doradas varias marcas hoteleras, un casino, galerías comerciales, un spa y el parque acuático Grand Resort Deck. Para recorrer las zonas públicas basta con media jornada, y no conviene perderse el espectáculo del Fortune Diamond en el vestíbulo principal. Si le interesa la piscina de olas, reserve habitación: la terraza suele estar reservada a los huéspedes del hotel. Está cerrada por las labores anuales de mantenimiento y volverá a abrir el 26 de marzo de 2027.'
 faq:
   - q: ¿Se puede usar la piscina de olas de Galaxy Macau sin alojarse en el hotel?
-    a: Por lo general, el acceso al Grand Resort Deck, incluidos la Skytop Wave Pool y el río lento, está restringido a los huéspedes de los hoteles del complejo. Antes de hacer planes contando con ello, revise qué incluye su reserva o consúltelo directamente con el hotel.
+    a: El Grand Resort Deck, incluidos la Skytop Wave Pool y el río lento, está cerrado por mantenimiento y volverá a abrir el 26 de marzo de 2027. Por lo general, el acceso está restringido a los huéspedes de los hoteles del complejo. Antes de hacer planes contando con ello, revise qué incluye su reserva o consúltelo directamente con el hotel.
   - q: ¿Cómo se llega a Galaxy Macau?
     a: El complejo ofrece autobuses lanzadera gratuitos desde los principales puntos de entrada a Macao, pero como las rutas han cambiado en los últimos años, conviene confirmarlas antes en la web oficial de Galaxy. La línea de Taipa del Metro Ligero (Light Rapid Transit) también da servicio a Cotai, y en los accesos de los hoteles hay colas de taxis.
   - q: ¿A qué hora es el espectáculo del Fortune Diamond?
     a: Se celebra según un horario fijo en el Diamond Lobby de Galaxy Hotel y dura unos pocos minutos. Al llegar, pregunte las sesiones vigentes en conserjería o en un mostrador de atención al huésped.
   - q: ¿Cuánto tiempo conviene dedicar a Galaxy Macau?
-    a: Con media jornada se pueden ver los vestíbulos y el espectáculo del Fortune Diamond, además de recorrer la calle gastronómica de Broadway Macau probando tentempiés. Los huéspedes que usen el Grand Resort Deck llenarán sin problema uno o dos días completos.
+    a: Con media jornada se pueden ver los vestíbulos y el espectáculo del Fortune Diamond, además de recorrer la calle gastronómica de Broadway Macau probando tentempiés. Cuando el Grand Resort Deck está abierto, los huéspedes que lo utilizan pueden llenar sin problema uno o dos días completos.
   - q: ¿Qué más hay cerca de Galaxy Macau?
     a: Al otro lado de la Estrada do Istmo se encuentran The Venetian Macao, The Parisian y The Londoner, y City of Dreams queda muy cerca. Hacia el norte, a un corto trayecto en taxi, está la Vila de Taipa (Taipa Village), con la Rua do Cunha y las Casas-Museo de Taipa (Taipa Houses-Museum).
 ---
@@ -22,7 +22,7 @@ faq:
 
 Para orientarse, basta con buscar las cúpulas doradas. Las torres de Galaxy Macau se alzan en el lado occidental de Cotai, sobre los terrenos ganados al mar entre Taipa y Coloane. Sus cristales tienen un tinte dorado y cada torre remata en una cúpula con forma de corona, de modo que el complejo se distingue sin esfuerzo desde el campanile del Venetian, al otro lado de la calzada.
 
-Inaugurado en 2011, el complejo no ha dejado de crecer por fases. Más que un hotel, es un conjunto de ellos unidos por paseos cubiertos y vestíbulos. Bajo el mismo techo conviven Galaxy Hotel, Banyan Tree Macau, Hotel Okura Macau, JW Marriott, The Ritz-Carlton, Raffles at Galaxy Macau, Andaz Macau y Broadway Macau.
+Inaugurado en 2011, el complejo no ha dejado de crecer por fases. Más que un hotel, es un conjunto de ellos unidos por paseos cubiertos y vestíbulos. Bajo el mismo techo conviven Galaxy Hotel, Banyan Tree Macau, Hotel Okura Macau, JW Marriott, The Ritz-Carlton, Raffles at Galaxy Macau y Andaz Macau. Broadway Macau queda al otro lado de una pasarela peatonal climatizada.
 
 Figura entre los complejos con más reseñas de Macao y sus valoraciones son siempre altas, así que de secreto no tiene nada. Por los mismos pasillos climatizados circulan grupos organizados, familias cargadas con bolsas de piscina, asistentes a congresos y jugadores empedernidos.
 
@@ -36,7 +36,7 @@ Un consejo sobre dónde colocarse: las barandillas junto al agua son lo primero 
 
 ## En lo alto del Grand Resort Deck
 
-Las familias reservan aquí sobre todo por la terraza. El Grand Resort Deck es un jardín con parque acuático situado a la altura de la azotea. Junto a la Skytop Wave Pool se extiende una playa de arena blanca levantada sobre el propio edificio. En torno a ella encontrará:
+Las familias reservan aquí sobre todo por la terraza. El Grand Resort Deck es un jardín con parque acuático situado a la altura de la azotea. Del 16 de noviembre de 2026 al 25 de marzo de 2027 permanece cerrado por las labores anuales de mantenimiento, aunque la piscina exterior climatizada y el jacuzzi siguen abiertos. Junto a la Skytop Wave Pool se extiende una playa de arena blanca levantada sobre el propio edificio. En la terraza encontrará:
 
 - **La Skytop Wave Pool**, cuyas olas artificiales rompen hacia la arena
 - **Los Skytop Adventure Rapids**, un largo río lento que se recorre flotando sobre un flotador
@@ -66,7 +66,7 @@ La línea de Taipa del Metro Ligero de Macao (Light Rapid Transit) atraviesa Cot
 
 Recorrer a pie las calzadas de Cotai parece cosa de nada sobre el mapa, pero con el calor del verano se hace eterno. Siempre que pueda, utilice los pasos interiores y las pasarelas peatonales.
 
-## Casinos, lanzaderas y patacas: cómo funciona el complejo
+## Casinos, vestimenta y patacas: cómo funciona el complejo
 
 Algunas normas son inflexibles.
 
@@ -84,4 +84,4 @@ El resto de Cotai queda muy a mano. Al otro lado de la Estrada do Istmo se encue
 
 Si busca un contraste, diríjase hacia el norte, a la Vila de Taipa (Taipa Village). Sus estrechos callejones, las tiendas de tentempiés de la Rua do Cunha y las Casas-Museo de Taipa (Taipa Houses-Museum), de tonos pastel, quedan a un corto trayecto en taxi. En conjunto, ofrecen un buen contrapunto a una tarde bajo las cúpulas doradas.
 
-Con media jornada hay tiempo para los vestíbulos, el espectáculo del diamante y una ruta de tentempiés por Broadway. Los huéspedes con acceso a la terraza pueden llenar sin problema dos días.
+Con media jornada hay tiempo para los vestíbulos, el espectáculo del diamante y una ruta de tentempiés por Broadway. Cuando la terraza está abierta, los huéspedes con acceso a ella pueden llenar sin problema dos días.

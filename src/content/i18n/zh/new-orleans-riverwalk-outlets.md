@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: new-orleans-riverwalk-outlets
-srcHash: '1fcb4c302a42'
+srcHash: '4f6a7d637697'
 title: 河滨奥莱（Riverwalk Outlets）：新奥尔良旅行指南（4.4★）
 description: 河滨奥莱是一座沿密西西比河而建、长约1.6公里的玻璃顶奥特莱斯购物中心，距欧内斯特·摩利尔会展中心仅几步之遥。4.4★（9,587条评价）。游客怎么说、开放时间及实用建议。
 quickAnswer: 河滨奥莱是一座沿密西西比河延伸约1.6公里的玻璃顶奥特莱斯购物中心，紧挨着欧内斯特·摩利尔会展中心（Ernest N. Morial Convention Center），从法国区（French Quarter）步行或乘坐有轨电车都能轻松抵达。这里每天上午10点开到晚上7点（周日为上午10点到下午6点）。逛一到两个小时足够，若想在外面的滨河步道多待一会儿，可以多留些时间。
@@ -32,7 +32,7 @@ RTA河滨有轨电车线（Riverfront streetcar）直接停在门口，花几美
 
 ## 里面有什么
 
-店铺阵容和其他奥莱大同小异：耐克（Nike）、蔻驰（Coach）、迈克高仕（Michael Kors）、Polo Ralph Lauren，还有一家萨克斯第五大道折扣店（Saks Off 5th）作为主力店，另外还有美食广场和几家新奥尔良特色礼品店。这里算不上什么设计感十足的目的地，更像是一个能吹着空调、痛快扫货的地方。
+店铺阵容和其他奥莱大同小异，有耐克（Nike）、蔻驰（Coach）、迈克高仕（Michael Kors）、Polo Ralph Lauren和Nordstrom Rack等常见的折扣店，另外还有美食广场和几家新奥尔良特色礼品店。这里算不上什么设计感十足的目的地，更像是一个能吹着空调、痛快扫货的地方。
 
 真正的亮点其实在后门外面：
 

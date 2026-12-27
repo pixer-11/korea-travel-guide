@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: edinburgh-royal-mile
-srcHash: 'a194abf0f040'
+srcHash: '9239aa295d38'
 title: 'Royal Mile: guía de viaje de Edimburgo (4.7★)'
 description: 'La Royal Mile es la sucesión de calles que atraviesa el casco antiguo de Edimburgo y desciende desde el castillo hasta el Palacio de Holyroodhouse a lo largo de una milla escocesa, más o menos. 4.7★ (25,613 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La Royal Mile es la sucesión de calles que cruza el casco antiguo (Old Town) de Edimburgo y baja desde el Castillo de Edimburgo (Edinburgh Castle) hasta el Palacio de Holyroodhouse (Palace of Holyroodhouse). Su longitud ronda una milla escocesa. Recorrerla a pie lleva unos 30 minutos, aunque conviene reservarle media jornada si se quiere visitar la Catedral de St Giles (St Giles' Cathedral), asomarse a algunos callejones y llegar hasta el Canongate. Lo ideal es empezar por el extremo del castillo para aprovechar la pendiente y llegar a primera hora de la mañana si se desea disfrutar de las aceras sin aglomeraciones.
@@ -35,7 +35,7 @@ St Giles es el gran referente de la High Street. Su aguja en forma de corona es 
 
 Junto a la catedral, incrustado entre los adoquines, se encuentra el Corazón de Midlothian (Heart of Midlothian), un mosaico en forma de corazón que señala el lugar donde se levantaba la antigua cárcel del Tolbooth. Al otro lado de la calle se yergue la estatua del filósofo David Hume. La gente le frota el dedo del pie para atraer la buena suerte, y el bronce reluciente da fe de cuántos lo hacen.
 
-Por debajo de los City Chambers, The Real Mary King's Close organiza visitas guiadas por unas calles que quedaron sepultadas bajo nuevas construcciones en el siglo XVIII. Algo más abajo, la John Knox House sobresale hacia la High Street.
+Por debajo de los City Chambers, The Real Mary King's Close organiza visitas guiadas por unas calles que quedaron sepultadas bajo nuevas construcciones en el siglo XVIII. No se admite a menores de cinco años y los niños de cinco a quince años deben ir acompañados de un adulto. Algo más abajo, la John Knox House sobresale hacia la High Street.
 
 Una vez cruzado el antiguo límite de la ciudad, a la altura de St Mary's Street, el Canongate se vuelve mucho más tranquilo. La calle termina en Abbey Strand. Detrás del palacio quedan las ruinas de la abadía de Holyrood y, al fondo, se eleva Arthur's Seat.
 
@@ -51,6 +51,6 @@ El pago sin contacto se acepta casi en todas partes, incluida la mayoría de los
 
 ## Cómo llegar y cuánto tiempo dedicarle
 
-La estación de Edinburgh Waverley queda a cinco minutos de la High Street, en una subida empinada por Cockburn Street o por las escaleras de Fleshmarket Close. El tranvía para en Princes Street; desde allí, North Bank Street asciende por The Mound hasta el Lawnmarket.
+Desde la estación de Edinburgh Waverley hay cinco minutos de subida empinada hasta la High Street por Cockburn Street o por las escaleras de Fleshmarket Close. El tranvía para en Princes Street; desde allí, North Bank Street asciende por The Mound hasta el Lawnmarket.
 
 El paseo en sí dura unos 30 minutos. Si se incluyen la catedral, una visita guiada y la comida, hay que calcular entre tres y cuatro horas; con el castillo o el palacio, se convierte en un día completo. Los horarios de St Giles, del castillo y de Holyroodhouse varían según la temporada y las visitas de la familia real, por lo que conviene consultar la web oficial de cada uno antes de ir.

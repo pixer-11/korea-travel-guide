@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: clarke-quay-clarke-quay-jetty
-srcHash: '20d74cb636a2'
+srcHash: '5c3b62cd136e'
 title: 'Clarke Quay Jetty: Guía de viaje'
 description: Clarke Quay Jetty es el pequeño embarcadero en el río Singapur donde los bumboats de Singapore River Cruise recogen y dejan pasajeros junto a la hilera restaurada de almacenes (godowns) de Clarke Quay.
 quickAnswer: Clarke Quay Jetty es el pequeño embarcadero en el río Singapur donde los bumboats de Singapore River Cruise recogen y dejan pasajeros junto a la hilera restaurada de almacenes (godowns) de Clarke Quay. Se recomienda visitarlo a última hora de la tarde, antes del atardecer, cuando se puede tomar el crucero por el río, ver cómo se despeja la multitud del Read Bridge y disfrutar del encendido de las luces del techo del muelle. Calcula entre 20 y 30 minutos si solo visitas el embarcadero, o hasta una hora si esperas para embarcar en un crucero.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo debería pasar en Clarke Quay Jetty?
     a: Calcula entre 20 y 30 minutos si solo vas a verlo y fotografiarlo, o hasta una hora si vas a tomar un crucero por el río, incluyendo el tiempo de embarque.
   - q: ¿Cuál es el mejor momento del día para visitarlo?
-    a: La tarde-noche (entre las 5 y las 6:30 pm) ofrece la mejor luz y un buen equilibrio de actividad sin las multitudes de la vida nocturna en su punto máximo; la mañana temprano es ideal para una vista tranquila y sin gente.
+    a: Al caer la tarde y al comienzo de la noche, aproximadamente entre las 5 pm y las 6:30 pm, la luz es inmejorable y hay un buen ambiente sin las aglomeraciones de las horas punta de la vida nocturna. Los cruceros operan de 11 am a 10 pm de lunes a jueves y de 10 am a 10:30 pm de viernes a domingo.
   - q: ¿Qué más hay cerca para combinar con la visita?
     a: El Read Bridge, la hilera de shophouses de Boat Quay, Fort Canning Park y el centro comercial Central están todos a 10-15 minutos a pie a lo largo del río.
 ---
@@ -38,13 +38,13 @@ Camina unos pasos más para ver los paneles históricos a lo largo del paseo que
 
 ## Cuándo ir
 
-La última hora de la tarde (entre las 5 y las 6:30 pm) es el momento ideal: el calor ha bajado, la luz es buena para fotos y puedes presenciar la transición cuando se encienden las luces decorativas del techo del muelle y del puente al caer la noche. Las mañanas suelen ser más tranquilas si solo quieres tener el embarcadero y el río para ti solo, ya que aún no han llegado ni los bares ni las multitudes de los cruceros.
+La última hora de la tarde (entre las 5 y las 6:30 pm) es el momento ideal: el calor ha bajado, la luz es buena para fotos y puedes presenciar la transición cuando se encienden las luces decorativas del techo del muelle y del puente al caer la noche. Las mañanas son más tranquilas si quieres tener el embarcadero y el río para ti solo. Los cruceros operan de 11 am a 10 pm de lunes a jueves y de 10 am a 10:30 pm de viernes a domingo.
 
 Evita las noches de fin de semana después de las 8 pm si buscas ver el embarcadero con calma; es cuando la vida nocturna del muelle alcanza su punto máximo y el paseo se llena de gente.
 
 ## Cómo visitarlo como un local
 
-Dado que Clarke Quay Jetty sigue siendo relativamente poco conocido como atractivo en sí mismo —la mayoría de la gente lo trata simplemente como un punto de embarque para el crucero y no como una parada—, trátalo como una pausa de cinco minutos en lugar de un destino, y combínalo con un paseo más largo por el río hacia Boat Quay o Robertson Quay para no tener que desandar el camino.
+La mayoría de la gente utiliza Clarke Quay Jetty como punto de embarque para los cruceros. Reserva de 20 a 30 minutos para recorrer los alrededores y tomar fotos, y luego sigue el paseo junto al río hacia Boat Quay o Robertson Quay para no tener que desandar el camino.
 
 Si planeas embarcar en el Singapore River Cruise, compra los boletos con antelación en línea o en el quiosco cercano al embarcadero, en lugar de hacer fila en el lugar.
 

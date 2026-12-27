@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: fujairah-fujairah-fort
-srcHash: 'dfd1ba8ac799'
+srcHash: 'd0083efb7bde'
 title: 'Fuerte de Fujairah: Guía de viaje'
 description: El Fuerte de Fujairah es el fuerte en pie más antiguo de los Emiratos Árabes Unidos, construido entre 1500 y 1550 d. C. sobre un afloramiento rocoso en Al Sharyah, justo al lado del Museo de Fujairah.
 quickAnswer: El Fuerte de Fujairah (Fujairah Fort) es el fuerte en pie más antiguo de los Emiratos Árabes Unidos, construido entre 1500 y 1550 d. C. sobre un afloramiento rocoso en Al Sharyah, justo al lado del Museo de Fujairah. Calcula entre 30 y 45 minutos para recorrer los terrenos y subir hacia las torres; ve a primera hora de la mañana o justo antes de la puesta de sol para evitar el calor y aprovechar la mejor luz para las fotos. Combina bien con el Heritage Village (Aldea del Patrimonio) situado a sus pies y con el museo de al lado, así que reserva medio día para todo el conjunto.
@@ -44,7 +44,7 @@ Las visitas en verano (de junio a septiembre) son posibles, pero la piedra expue
 
 ## Cómo visitarlo como un local
 
-El Fuerte de Fujairah es bien conocido y recibe un flujo constante de visitantes, especialmente los fines de semana (viernes y sábado) y en fechas festivas, así que si quieres tener las torres para ti solo, llega justo a la apertura en una mañana entre semana. Aquí no hay complicaciones con la taquilla. La entrada es sencilla, y el pago (cuando corresponde, como en el caso del museo contiguo) suele hacerse en efectivo o con tarjeta; no esperes una señalización elaborada en inglés en cada rincón, así que echar un vistazo rápido a los paneles informativos del museo antes de subir ayuda a orientarse.
+El Fuerte de Fujairah es bien conocido y recibe un flujo constante de visitantes, especialmente los fines de semana (sábado y domingo) y en torno a los días festivos, así que si quieres tener las torres para ti solo, llega justo a la hora de apertura una mañana entre semana. Aquí no hay complicaciones con la taquilla. La entrada es sencilla, y el pago (cuando corresponde, como en el caso del museo contiguo) suele hacerse en efectivo o con tarjeta; no esperes una señalización elaborada en inglés en cada rincón, así que echar un vistazo rápido a los paneles informativos del museo antes de subir ayuda a orientarse.
 
 La etiqueta es simple: usa calzado cerrado, ya que los caminos de piedra son irregulares y pueden resultar resbaladizos incluso sin lluvia, y ten en cuenta que se trata de un sitio patrimonial, no de un parque infantil. Evita subirte a las secciones de muro no estabilizadas fuera de los senderos marcados. El error más común de los visitantes es tratar el fuerte como una parada fotográfica de cinco minutos y saltarse por completo el museo y el Heritage Village; dedicar tiempo a ambos aporta mucho más peso a la historia del fuerte del que las torres por sí solas pueden transmitir.
 

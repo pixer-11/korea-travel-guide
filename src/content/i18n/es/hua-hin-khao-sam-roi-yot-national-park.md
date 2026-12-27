@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hua-hin-khao-sam-roi-yot-national-park
-srcHash: '4c8c20b8051a'
+srcHash: 'cbbd0307dae3'
 title: 'Parque Nacional Khao Sam Roi Yot: guía de viaje desde Hua Hin (4,6★)'
 description: 'El Parque Nacional Khao Sam Roi Yot se encuentra a una hora al sur de Hua Hin, entre los distritos de Kui Buri y Sam Roi Yot, en la costa de Prachuap Khiri Khan. 4,6★ (4.341 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'El Parque Nacional Khao Sam Roi Yot se encuentra a una hora al sur de Hua Hin, entre los distritos de Kui Buri y Sam Roi Yot, en la costa de Prachuap Khiri Khan. El parque abre todos los días de 8:00 a 16:30; conviene llegar temprano para subir a la cueva de Phraya Nakhon antes de que aprieten el calor del mediodía y el tráfico de embarcaciones en el muelle de Bang Pu. Reserve medio día o una jornada completa: la caminata a la cueva, la playa de Sam Phraya y el mirador calizo de Khao Daeng pueden ocupar entre cuatro y seis horas.'
@@ -28,7 +28,7 @@ Ningún autobús público llega hasta la entrada, así que la mayoría de los vi
 
 Esta es la joya del parque: una cueva caliza cuyo techo, parcialmente derrumbado, deja pasar la luz del sol directamente sobre el Kuha Karuhas, un pequeño pabellón de madera construido para una visita real en la década de 1890. Las fotos de esos rayos de sol cayendo sobre el techo del pabellón son las que popularizaron este parque en Instagram.
 
-Para llegar hay que tomar un barco desde el muelle de Bang Pu hasta la playa de Laem Sala y luego enfrentar una subida empinada y sudorosa de 430 metros sobre escalones de roca. El ascenso toma entre 20 y 30 minutos en cada dirección, por lo que se recomienda llevar calzado adecuado y evitar las sandalias.
+Para llegar a la playa de Laem Sala se puede tomar un barco desde el muelle de Bang Pu o caminar unos 500 metros por encima de Khao Thian. Desde la playa espera una empinada subida de 430 metros por escalones de roca que hace sudar de lo lindo. El ascenso toma entre 20 y 30 minutos en cada dirección, por lo que se recomienda llevar calzado adecuado y evitar las sandalias.
 
 La luz entra con el mejor ángulo entre las 10:30 y el mediodía, así que conviene llegar a la cima dentro de ese margen. Para lograrlo, lo mejor es presentarse en Bang Pu justo cuando abre el parque, a las 8:00, evitando así tanto el calor como las filas para el barco.
 

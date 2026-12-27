@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: ollantaytambo-plaza-de-armas-de-ollantaytambo
-srcHash: '3bae56aeae15'
+srcHash: '681517180fb9'
 title: 'Plaza de Armas de Ollantaytambo: guía de viaje (4.7★)'
 description: 'En el extremo occidental del Valle Sagrado del Perú se alza Ollantaytambo, un pueblo de trazado inca cuya plaza principal es la Plaza de Armas, un espacio público y abierto por el que se puede pasear a cualquier hora. 4.7★ (2,833 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La Plaza de Armas es la plaza principal de Ollantaytambo, el pueblo de trazado inca situado en el extremo occidental del Valle Sagrado del Perú. Al tratarse de un espacio público y abierto, se puede recorrer a cualquier hora. Bastan entre 30–60 minutos para conocerla. Desde allí, las ruinas de Ollantaytambo quedan a pocos minutos a pie, y la estación de tren hacia Machu Picchu, a unos 15 minutos cuesta abajo.
 faq:
   - q: ¿Cómo se llega de la Plaza de Armas a la estación de tren de Ollantaytambo?
-    a: Puede ir a pie cuesta abajo en unos 15 minutos o tomar un mototaxi en el borde de la plaza. De la estación salen los trenes de PeruRail e Inca Rail hacia Aguas Calientes, el punto de acceso a Machu Picchu.
+    a: Puede ir a pie cuesta abajo en unos 15 minutos o tomar un mototaxi en el borde de la plaza. De la estación salen los trenes de PeruRail e Inca Rail hacia Aguas Calientes, el punto de acceso a Machu Picchu. Ambas compañías le piden que llegue al menos 30 minutos antes de la salida, e Inca Rail exige que lleve su billete y un documento de identidad.
   - q: ¿Está abierta la plaza por la noche?
     a: Sí. Al ser una plaza pública, se puede recorrer a cualquier hora. Las callejuelas laterales pueden estar poco iluminadas, así que tenga cuidado con los canales de agua descubiertos.
   - q: ¿Cuánto tiempo conviene dedicar a la plaza?
@@ -34,7 +34,7 @@ La mayoría de los visitantes pasa por aquí por alguno de estos tres motivos:
 - **El tren:** a unos 15 minutos a pie cuesta abajo está la estación, de donde salen los servicios de PeruRail e Inca Rail hacia Aguas Calientes, el pueblo situado al pie de Machu Picchu.
 - **El transporte:** en los bordes de la plaza se concentran los colectivos y los mototaxis (pequeños taxis de tres ruedas) que van a Urubamba y continúan hasta Cusco.
 
-Por todo ello, la plaza resulta un punto de encuentro natural. Si le sobra una hora antes de tomar el tren, es preferible pasarla aquí y en las callejuelas de detrás que en la estación.
+Por todo ello, la plaza resulta un punto de encuentro natural. Si le sobra una hora antes de tomar el tren, dedique un cuarto de hora a recorrer la plaza y las callejuelas de detrás y salga hacia la estación unos 45 minutos antes de la partida del tren.
 
 Como se trata de un lugar muy conocido y con innumerables reseñas, no cuente con tenerlo para usted solo. Más que como una visita que tachar de la lista, funciona mejor como punto de partida para explorar.
 

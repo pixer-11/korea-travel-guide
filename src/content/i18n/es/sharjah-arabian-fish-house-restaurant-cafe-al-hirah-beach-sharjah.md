@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sharjah-arabian-fish-house-restaurant-cafe-al-hirah-beach-sharjah
-srcHash: '6a4b67a1cb44'
+srcHash: '9cf2300b69dd'
 title: 'Arabian Fish House Restaurant & Cafe - Playa de Al Hirah: Dónde comer en Sharjah'
 description: Arabian Fish House, en la playa de Al Hirah (Al Heera), es un restaurante de mariscos informal frente al mar, conocido por su pescado entero a la parrilla vendido por peso, con precios de rango medio.
 quickAnswer: 'Arabian Fish House, en la playa de Al Hirah (Al Heera), es un restaurante de mariscos informal frente al mar, conocido por su pescado entero a la parrilla vendido por peso, con precios de rango medio (nivel de precio 2) y una calificación excepcional de 4.9 basada en casi 8,000 reseñas. Es realmente popular, así que procura ir a cenar temprano (antes de las 7pm) o a almorzar entre semana para evitar las filas, y ve con hambre: las porciones y el entorno junto al mar son el gran atractivo.'
@@ -44,11 +44,11 @@ Parte de lo que eleva este lugar más allá de una parrilla de mariscos común e
 
 Los meses más frescos —de noviembre a marzo aproximadamente— son los más cómodos para comer al aire libre junto al mar en Sharjah, cuando las temperaturas nocturnas hacen que sentarse junto al agua sea realmente placentero y no un ejercicio de resistencia al calor. En verano, lo más realista es optar por una mesa interior con aire acondicionado o por un horario muy temprano o muy tarde.
 
-Las noches al atardecer son populares por razones obvias, así que si quieres una mesa sin esperar, un almuerzo temprano (alrededor del mediodía a la 1pm) o una cena justo a la hora de apertura suelen ser momentos más tranquilos.
+La hora de la puesta de sol es muy popular por razones obvias, así que si quieres conseguir mesa sin esperar, ve a almorzar temprano (entre el mediodía y la 1pm aproximadamente).
 
 ## Cómo visitarlo como un local
 
-Este es un restaurante muy conocido y ampliamente reseñado, no un hallazgo oculto, así que la estrategia inteligente es manejar bien los horarios en lugar de buscar lugares secretos. Las noches de fin de semana (jueves a sábado por la noche, además del viernes por la tarde) atraen a las multitudes más grandes; un almuerzo entre semana o una cena temprana alrededor de las 6pm son tu mejor opción para entrar sin una espera larga.
+Este es un restaurante muy conocido y ampliamente reseñado, no un hallazgo oculto, así que la estrategia inteligente es manejar bien los horarios en lugar de buscar lugares secretos. Las noches de fin de semana son las más concurridas, y en Sharjah el fin de semana va de viernes a domingo. Tu mejor opción para conseguir mesa sin reserva y sin esperar mucho es ir a almorzar entre semana o a cenar temprano, alrededor de las 6pm.
 
 La mayoría de los restaurantes de mariscos por peso del Golfo no aceptan reservaciones detalladas para pescados específicos, ya que la pesca y los precios varían diariamente, así que llamar con anticipación sirve principalmente para confirmar los horarios de apertura y no para asegurar una mesa: llegar sin reserva sigue siendo la práctica habitual. Normalmente se acepta tanto efectivo como tarjeta, y una propina modesta (redondear la cuenta o dejar un 10% por buen servicio) se agradece, aunque no es obligatoria, en línea con las costumbres generales de los EAU en materia de restaurantes.
 

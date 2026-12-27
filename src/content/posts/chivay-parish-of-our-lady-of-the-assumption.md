@@ -28,20 +28,21 @@ place:
 tags:
   - "chivay"
   - "historic site"
-quickAnswer: "The Parish of Our Lady of the Assumption is the main church on the Plaza de Armas in Chivay, the town at the head of the Colca Canyon in Peru's Arequipa region. Give it 20–30 minutes, ideally before or after your canyon tour, and check the door for Mass times, because no fixed visiting hours are published. Mid-August, around the 15 August feast of the Assumption, is when the church plays its biggest part in town life."
+quickAnswer: The Parish of Our Lady of the Assumption is the main church on the Plaza de Armas in Chivay, the town at the head of the Colca Canyon in Peru's Arequipa region. Give it 20–30 minutes, ideally before or after your canyon tour, and check the door for Mass times, because no fixed visiting hours are published. The feast of the Assumption falls on 15 August, but the town's biggest celebration is the Immaculate Conception, from 7 to 12 December.
 faq:
-  - q: "Where is the Parish of Our Lady of the Assumption in Chivay?"
-    a: "It's on the Plaza de Armas, the main square of Chivay, the town at the head of the Colca Canyon in Arequipa region. Its plus code is 997X+98C, Chivay, and it's within a few blocks of the market and most hotels."
-  - q: "When can I go inside?"
-    a: "No visiting hours are published, so check the times posted at the church door or ask at your hotel. If a Mass is on, you're welcome to slip in quietly at the back."
-  - q: "How long should I spend there?"
-    a: "Allow 20–30 minutes. Most visitors fit it into the free afternoon in Chivay on day one of a Colca tour, before the early start to the Cruz del Cóndor the next morning."
-  - q: "Is there a festival at the church?"
-    a: "The parish is named for the Assumption of the Virgin, celebrated on 15 August, which makes mid-August its patronal feast. Programmes change from year to year, so ask locally about processions and Masses that week."
-  - q: "What else is near the church?"
-    a: "The Chivay market is a short walk away. The La Calera hot springs and the Inca bridge are just outside town, and the colonial church in Yanque is the next village down the valley."
+  - q: Where is the Parish of Our Lady of the Assumption in Chivay?
+    a: It's on the Plaza de Armas, the main square of Chivay, the town at the head of the Colca Canyon in Arequipa region. Its plus code is 997X+98C, Chivay, and it's within a few blocks of the market and most hotels.
+  - q: When can I go inside?
+    a: No visiting hours are published, so check the times posted at the church door or ask at your hotel. If a Mass is on, you're welcome to slip in quietly at the back.
+  - q: How long should I spend there?
+    a: Allow 20–30 minutes. Most visitors fit it into the free afternoon in Chivay on day one of a Colca tour, before the early start to the Cruz del Cóndor the next morning.
+  - q: Is there a festival at the church?
+    a: The parish is named for the Assumption of the Virgin, celebrated on 15 August, which makes mid-August its patronal feast. Programmes change from year to year, so ask locally about processions and Masses that week.
+  - q: What else is near the church?
+    a: The Chivay market is a short walk away. The La Calera hot springs and the Inca bridge are just outside town, and Yanque, the next village down the valley, has its own colonial church.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 ## A church at the top of the valley
@@ -72,7 +73,7 @@ Inside, expect a long single nave pointing toward the altar, with wooden pews an
 
 ## The Assumption in mid-August
 
-The church is named for a feast that falls on 15 August, and that date is the parish's own celebration. Across the Andes, a town's patronal feast is the high point of its religious calendar. Expect processions, Masses and music around the plaza rather than a quiet sanctuary.
+The church is named for a feast that falls on 15 August, and that date is the parish's own celebration. In Chivay, the high point of the religious calendar is the feast of the Immaculate Conception, celebrated from 7 to 12 December. Expect processions, Masses and music around the plaza rather than a quiet sanctuary.
 
 If you're travelling in mid-August, ask at your hotel what's planned in Chivay that week. Plans shift from year to year and nothing is fixed here, so check locally once you arrive.
 
@@ -86,7 +87,7 @@ This church is used every week by the people of Chivay, so how you behave matter
 - **During a service,** stay at the back, don't walk the aisles, and save your photos for later.
 - **Ask before photographing people,** especially women in traditional dress. In Chivay, Collagua women often wear tall white embroidered hats. Many of them earn money posing for photos on the plaza, so asking first is basic courtesy.
 - **Dress modestly:** cover your shoulders and take off your hat inside. At this altitude you'll be in layers anyway.
-- **Leave something in the offering box** if you'd like to support the parish. Keep small change in soles handy for that and for the market next door.
+- **Leave something in the offering box** if you'd like to support the parish. Keep small change in soles handy for that and for the market a few blocks away.
 
 A greeting in Spanish ("buenos días" before noon, "buenas tardes" after) goes a long way with whoever is looking after the church.
 

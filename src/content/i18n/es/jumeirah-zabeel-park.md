@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jumeirah-zabeel-park
-srcHash: '4d513f95e859'
+srcHash: 'ad32c3dfc099'
 title: 'Parque Zabeel: Guía de Viaje de Dubái (4.6★)'
 description: 'El parque Zabeel, situado en el distrito Al Kifaf/Al Jafiliya de Dubái (cerca de la estación de metro Max Fashion, antes llamada Al Jafiliya), es un espacio verde de 47 hectáreas famoso por el Dubai Frame y su mercadillo de fin de semana. 4.6★ (42.724 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El parque Zabeel, situado en el distrito Al Kifaf/Al Jafiliya de Dubái (cerca de la estación de metro Max Fashion, antes llamada Al Jafiliya), es un espacio verde de 47 hectáreas famoso por el Dubai Frame y su mercadillo de fin de semana. Abre todos los días de 8:00 a 22:00 (hasta las 23:00 de viernes a domingo) y, dado lo concurrido que suele estar con su calificación de 4.6 estrellas, las mañanas entre semana justo después de la apertura son la mejor opción para evitar aglomeraciones. Reserva entre dos y tres horas si quieres ver el Frame y recorrer el parque.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo debo planear para la visita?
     a: Entre dos y tres horas alcanzan para ver el Dubai Frame y recorrer las zonas principales del parque; si piensas recorrer en bicicleta las 47 hectáreas completas, conviene reservar más tiempo.
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
-    a: Las mañanas entre semana, justo a la apertura de las 8:00, de domingo a jueves, antes de que lleguen los corredores de después del trabajo y el público del mercadillo de fin de semana.
+    a: Las mañanas entre semana, justo a la apertura de las 8:00, de lunes a jueves, antes de que lleguen los corredores de después del trabajo y el público del mercadillo de fin de semana.
 ---
 
 ## Qué hay realmente aquí
@@ -28,7 +28,7 @@ Más allá del Frame, encontrarás pistas para correr, un campo de minigolf, bot
 
 La zona de Al Kifaf, dentro del parque, alberga un mercadillo los viernes y sábados con una mezcla de artículos de segunda mano, artesanías y puestos de comida callejera. Es en estos días cuando el parque registra mayor afluencia, coincidiendo además con el horario extendido hasta las 23:00 de viernes a domingo.
 
-Entre semana, al caer la tarde, se concentran muchos corredores y familias, sobre todo cuando ya ha bajado el calor más fuerte de la jornada. Si buscas tener los senderos y la orilla del lago para ti solo, lo mejor es llegar justo a la apertura, a las 8:00, de domingo a jueves.
+Entre semana, al caer la tarde, se concentran muchos corredores y familias, sobre todo cuando ya ha bajado el calor más fuerte de la jornada. Si buscas tener los senderos y la orilla del lago para ti solo, lo mejor es llegar justo a la apertura, a las 8:00, de lunes a jueves.
 
 ## Cómo llegar y moverse por el parque
 

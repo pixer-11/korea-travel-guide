@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: guangzhou-guangzhou-restaurant
-srcHash: '8611542efca5'
+srcHash: '49d90ceb8842'
 title: 'Restaurante Guangzhou: dónde comer (4,1★)'
 description: 'El Restaurante Guangzhou (广州酒家), en Wen Chang Nan Lu, dentro de la calle peatonal de Shangxiajiu (上下九) en Liwan, es una institución cantonesa conocida por su dim sum clásico y sus platos de banquete tradicionales a precios medios. 4,1★ (250 opiniones): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Restaurante Guangzhou (广州酒家), en Wen Chang Nan Lu, dentro de la calle peatonal de Shangxiajiu (上下九) en Liwan, es una institución cantonesa conocida por su dim sum clásico y sus platos de banquete tradicionales a precios medios. Abre todos los días de 11am a 11pm; ve un día de semana entre las 8pm y las 11pm, o después de las 7pm el fin de semana, si quieres evitar las aglomeraciones, ya que el tramo de 11am a 3pm en fin de semana es el más concurrido. Calcula entre 1 y 1,5 horas para una comida completa, y combina la visita con un paseo por los soportales cercanos.
+quickAnswer: El Restaurante Guangzhou (广州酒家), en Wen Chang Nan Lu, dentro de la calle peatonal de Shangxiajiu (上下九) en Liwan, es una institución cantonesa conocida por su dim sum clásico y sus platos de banquete tradicionales a precios medios. Abre todos los días de 8am a 2:30pm y de 5pm a 9:30pm. Si quieres evitar las aglomeraciones, ve a las 8pm entre semana o a las 7pm los fines de semana, ya que el tramo de 11am a 2:30pm los fines de semana es el más concurrido. Calcula entre 1 y 1,5 horas para una comida completa, y combina la visita con un paseo por los soportales cercanos.
 faq:
   - q: ¿Cómo llego al Restaurante Guangzhou en metro?
     a: Toma la Línea 1 hasta la estación de Huangsha o Changshou Lu, y luego camina unos minutos hasta la calle peatonal de Shangxiajiu (上下九), en el distrito de Liwan, donde el restaurante se encuentra en el número 2 de Wen Chang Nan Lu.
   - q: ¿Cuál es el momento más tranquilo para ir?
-    a: Los tramos más tranquilos son de 8pm a 11pm los días de semana y de 7pm a 11pm los fines de semana. Evita el horario de 11am a 3pm los fines de semana, que es siempre el más concurrido.
+    a: Los tramos más tranquilos son de 8pm a 9:30pm los días de semana y de 7pm a 9:30pm los fines de semana. Evita el horario de 11am a 2:30pm los fines de semana, que es siempre el más concurrido.
   - q: ¿Qué es lo mejor para pedir?
     a: Cerdo asado (char siu), dumplings de camarón y rollitos de arroz para el dim sum si vas temprano; pescado entero al vapor, arroz en cazuela de barro o una sopa cocida a fuego lento si comes más tarde y quieres una comida completa.
   - q: ¿Necesito reservar?
@@ -38,9 +38,9 @@ Las raciones y la presentación son más tradicionales que fotogénicas, y eso f
 
 ## Cuándo ir
 
-El restaurante mantiene un horario diario constante, así que no hay riesgo de llegar y encontrar la puerta cerrada, pero el momento elegido sí influye en la comodidad. Los fines de semana entre las 11am y las 3pm son el punto de mayor afluencia, cuando las mesas se liberan lentamente y los carritos de dim sum (o las hojas de pedido) avanzan a paso de tortuga.
+El restaurante abre todos los días de 8am a 2:30pm y de 5pm a 9:30pm, y cierra entre ambos servicios. La mayor afluencia se da los fines de semana entre las 11am y las 2:30pm, cuando las mesas tardan en quedar libres y los carritos de dim sum o las hojas de pedido avanzan a paso de tortuga.
 
-Si prefieres comer sin tener que pelear por una mesa, procura ir entre las 8pm y las 11pm en un día de semana, o después de las 7pm en fin de semana: ambos momentos son notablemente más tranquilos, y como resultado el servicio también es más atento.
+Si prefieres comer sin tener que pelear por una mesa, procura ir a las 8pm entre semana o a las 7pm el fin de semana.
 
 ## Cómo visitarlo como un local
 

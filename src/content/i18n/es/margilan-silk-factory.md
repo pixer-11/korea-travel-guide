@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: margilan-silk-factory
-srcHash: 'f8f5b1a8289e'
+srcHash: 'cb6dad46d009'
 title: 'Fábrica de seda de Margilán: guía de viaje (4.9★)'
 description: 'En las afueras de Margilán, sobre la calle Mustaqillik ko''chasi, la fábrica de seda es un taller de ikat en plena actividad que abre todos los días de 9:00 a 18:00. Ningún otro lugar del valle de Fergana permite seguir el proceso completo, desde la cocción de los capullos hasta el atado a mano y el tejido en telares de madera. Valoración de 4.9★ (144 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En las afueras de Margilán, sobre la calle Mustaqillik ko'chasi, la fábrica de seda es un taller de ikat en plena actividad que abre todos los días de 9:00 a 18:00. Ningún otro lugar del valle de Fergana permite seguir el proceso completo, desde la cocción de los capullos hasta el atado a mano y el tejido en telares de madera. Como todavía es poco conocida, no es raro que la visita se haga en un grupo reducido o casi en privado. Calcule una hora y, si coincide con un día de mercado, aproveche para recorrer también el bazar de Kumtepa.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el horario de apertura?
     a: Abre todos los días, fines de semana incluidos, de 9:00 a 18:00, de modo que hay margen de sobra para organizar la visita.
   - q: ¿Cómo se llega a la fábrica desde Fergana o Taskent?
-    a: Ningún tren llega directamente a Margilán. Lo habitual es tomar un taxi compartido o un coche privado desde la ciudad de Fergana, situada a unos 12km, o desde Taskent por la carretera del valle. Una vez en Margilán, un breve trayecto en taxi le dejará en Mustaqillik ko'chasi.
+    a: Tome un tren directo de Taskent a Margilán o un taxi compartido o un coche privado desde la ciudad de Fergana, situada a unos 12km. Una vez en Margilán, un breve trayecto en taxi local le dejará en Mustaqillik ko'chasi.
   - q: ¿Compensa comprar la seda aquí en lugar de en Taskent?
     a: Sí. Al comprar directamente en el taller de Margilán se suele pagar menos que en las boutiques de Taskent y, además, se sabe con exactitud cómo se ha elaborado el tejido.
   - q: ¿Cuál es el mejor momento para evitar las aglomeraciones?
@@ -45,7 +45,7 @@ Nadie le presionará para comprar. Aun así, merece la pena tocar los tejidos: e
 
 ## Cómo llegar desde Fergana o Taskent
 
-Margilán se encuentra a unos 12km de la ciudad de Fergana, por lo que es una parada sencilla para quien ya esté recorriendo el valle. Al no existir servicio ferroviario directo de pasajeros hasta la propia Margilán, la mayoría de los viajeros llega en taxi compartido o en coche privado desde Fergana, Kokand o Andiyán.
+Margilán se encuentra a unos 12km de la ciudad de Fergana, por lo que es una parada sencilla para quien ya esté recorriendo el valle. La mayoría de los viajeros llega en taxi compartido o en coche privado desde Fergana, Kokand o Andiyán. Desde Taskent también puede tomar un tren directo a Margilán.
 
 Desde el centro de Margilán, el taxi hasta Mustaqillik ko'chasi tarda apenas unos minutos. Pida al conductor que le lleve a la «ipak fabrikasi» (fábrica de seda): aunque no tenga número, todo el mundo en la ciudad conoce el lugar.
 

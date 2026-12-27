@@ -100,9 +100,9 @@ faq:
       best bet for space.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-29'
+updatedDate: '2026-12-28'
 ---
-You round the corner from Fullerton Road and there it is: a lion's head grafted onto a fish's body, spitting a steady arc of water into Marina Bay, with the toothed skyline of the Central Business District rising behind it. This is the image that stands in for the entire country on postcards, and standing in front of the real thing, cast in solid concrete-fibreglass, it's bigger and stranger than photos suggest.
+You round the corner from Fullerton Road and there it is: a lion's head grafted onto a fish's body, spitting a steady arc of water into Marina Bay, with the toothed skyline of the Central Business District rising behind it. This is the image that stands in for the entire country on postcards. When you stand in front of the real thing, the solid concrete-fibreglass statue looks bigger and stranger than photos suggest.
 
 Merlion Park is small, more a landscaped waterfront pocket than a park in the leafy sense, but its position is the whole point. It sits at the mouth of the Singapore River, facing Marina Bay Sands' three towers and the ArtScience Museum's lotus-shaped roof directly across the water. You're standing at the literal spot where old trading-port Singapore meets the glass-and-steel version.
 
@@ -110,7 +110,7 @@ Merlion Park is small, more a landscaped waterfront pocket than a park in the le
 
 The Merlion was designed in 1964 as a logo for the national tourism board, not as ancient mythology. The fish body nods to Singapore's original name, Temasek, "sea town" in old Javanese, and the lion head to the legend of a prince who spotted a lion on the island and named it Singapura, "lion city".
 
-A smaller second Merlion sits just behind the main statue on a raised platform, a leftover from when the original spot was moved to make way for the Esplanade bridge. Most visitors miss it entirely because every camera is pointed at the big one.
+A smaller second Merlion sits just behind the main statue on a raised platform. The main statue was moved because Esplanade Bridge, completed in 1997, obscured the view of it from the waterfront. Most visitors miss the smaller Merlion entirely because every camera is pointed at the big one.
 
 ## The crowd math
 
@@ -140,7 +140,7 @@ Singaporeans mostly treat Merlion Park as a through-route, not a destination, wa
 Practical notes for blending in:
 
 - There's no entry fee and no gate, so ignore anyone implying otherwise near the entrance.
-- The park has no seating shade to speak of; Singapore's midday heat and humidity are real, so an early or evening visit is more comfortable, not just quieter.
+- There's little shaded seating in the park, so an early or evening visit is more comfortable in Singapore's heat and humidity. Go early if you want fewer crowds.
 - Bring a bottle of water; the nearest shops are a short walk at One Fullerton or Clarke Quay, not inside the park itself.
 - Skip carrying large tripods on weekend afternoons; the promenade gets narrow and staff sometimes ask groups to keep walkways clear.
 - If you want the wide shot with both the Merlion and the full Marina Bay Sands skyline, stand near the river mouth railing rather than directly in front of the statue.

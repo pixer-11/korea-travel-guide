@@ -70,26 +70,17 @@ quickAnswer: >-
   the parking area from mid-morning through the afternoon.
 faq:
   - q: How much time should I set aside for Tam-awan Village?
-    a: >-
-      Plan for 1.5 to 2 hours to walk the huts, galleries, and viewpoints —
-      longer if you stop at Cafe Sabel or catch an art workshop.
+    a: Plan for 1.5 to 2 hours to walk the huts, galleries, and viewpoints, longer if you catch an art workshop.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays between 7am and 9am, or weekends between 7am and 8am — right at
-      opening, before weekend crowds build between 9am and 6pm.
+    a: Weekdays between 7am and 9am, or weekends between 7am and 8am — right at opening, before weekend crowds build between 9am and 6pm.
   - q: How do I get to Tam-awan Village from central Baguio?
-    a: >-
-      Taxi or Grab is easiest, about 15–20 minutes depending on traffic. There's
-      no direct jeepney, so arrange a ride both ways, including the return trip
-      since taxis rarely wait there.
+    a: Taxi or Grab is easiest, about 15–20 minutes depending on traffic. There's no direct jeepney, so arrange a ride both ways, including the return trip since taxis rarely wait there.
   - q: What's nearby that I can combine with this visit?
-    a: >-
-      BenCab Museum is a short drive further along the same road and pairs
-      naturally with Tam-awan for a fuller day on Cordillera art and culture.
+    a: BenCab Museum is a short drive further along the same road and pairs naturally with Tam-awan for a fuller day on Cordillera art and culture.
   - q: Is it open every day?
-    a: 'Yes, Tam-awan Village is open daily from 7:00 AM to 8:00 PM.'
+    a: Yes, Tam-awan Village is open daily from 7:00 AM to 8:00 PM.
 aiGenerated: true
-updatedDate: '2026-11-26'
+updatedDate: '2026-12-28'
 ---
 ## Why go
 
@@ -105,11 +96,10 @@ Look out for:
 
 - Ifugao and Kalinga-style bahay kubo huts, some open to walk through
 - A cave-like gallery space showing work by Baguio's Cordillera artists
-- Cafe Sabel, tucked among the huts, serving coffee and simple Filipino meals
 - Open viewpoints looking out over pine-covered ridges
 - A small art shop selling woodcarvings, weavings, and paintings from local artists
 
-Give yourself 90 minutes to two hours. Longer if you linger at the cafe or catch a painting workshop, which the village occasionally runs for visitors.
+Give yourself 90 minutes to two hours. Longer if you catch a painting workshop, which the village occasionally runs for visitors.
 
 ## Getting there
 
@@ -127,7 +117,7 @@ Rainy season (June–October) turns the paths muddy and views hazy, so the dry m
 
 ## How to visit like a local
 
-Arrive right at opening if you can, 7am to 9am on weekdays, or 7am to 8am on weekends, are the calmest windows before the day's crowds build. This isn't a hidden spot; it's a well-known stop on Baguio itineraries, so timing your visit matters more than trying to avoid the place altogether.
+Arrive right at opening if you can. The calmest windows before the day's crowds build are 7am to 9am on weekdays and 7am to 8am on weekends. This isn't a hidden spot; it's a well-known stop on Baguio itineraries, so timing your visit matters more than trying to avoid the place altogether.
 
 Practical notes:
 
@@ -137,4 +127,4 @@ Practical notes:
 - If a painting or weaving workshop is running that day, it's usually worth the extra time and small added cost
 - Don't rush through in 20 minutes, the huts reward slow walking, since captions and context are sparse and it helps to imagine how each one was actually used
 
-Pair the visit with nearby BenCab Museum, a short drive further along the same road, for a fuller sense of Cordillera art and history in one trip.
+Pair the visit with nearby BenCab Museum, a short drive further along the same road, for a fuller sense of Cordillera art and history in one trip. Café Sabel is at the museum and opens Tuesday to Sunday.

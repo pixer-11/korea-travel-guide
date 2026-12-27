@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: barcelona-gloria-osteria
-srcHash: '0fbbf762a193'
+srcHash: '1479ad8c3736'
 title: Gloria Osteria en Barcelona
 description: Gloria Osteria es el debut en Barcelona de Big Mamma, el grupo de restaurantes franco-italiano conocido por convertir la osteria clásica en un evento vanguardista y lleno de energía.
-quickAnswer: Gloria Osteria es el debut en Barcelona de Big Mamma, el grupo de restaurantes franco-italiano conocido por convertir la osteria clásica en un evento vanguardista y lleno de energía. Abrió con tanta demanda que se llenó por completo en su primera semana, así que conviene reservar online con bastante antelación o intentar entrar sin reserva justo a la hora de apertura por si hay alguna cancelación. Hay que esperar un comedor animado y muy fotogénico, centrado en la comida reconfortante italiana, más que el ambiente tranquilo y clásico de una trattoria de toda la vida.
+quickAnswer: Gloria Osteria es el debut en Barcelona de Big Mamma, el grupo de restaurantes franco-italiano conocido por convertir la osteria clásica en un evento vanguardista y lleno de energía. Abrió con tanta demanda que se llenó por completo en su primera semana, así que conviene reservar online con bastante antelación o intentar entrar sin reserva justo al comenzar el servicio. Hay que esperar un comedor animado y muy fotogénico, centrado en la comida reconfortante italiana, más que el ambiente tranquilo y clásico de una trattoria de toda la vida.
 faq:
   - q: ¿Necesito reserva para ir a Gloria Osteria?
-    a: Sí, se llenó por completo en su primera semana de apertura y sigue siendo una de las mesas más codiciadas de Barcelona, así que conviene reservar online con la mayor antelación posible, sobre todo para cenas de fin de semana.
+    a: No es imprescindible, ya que puedes entrar sin reserva si hay sitio. Pero se llenó por completo en su primera semana de apertura y sigue siendo una de las mesas más codiciadas de Barcelona, así que reserva online con toda la antelación que puedas, sobre todo para las cenas de fin de semana.
   - q: ¿Qué tipo de restaurante es Gloria Osteria?
     a: Es el debut en Barcelona de Big Mamma, un grupo de restaurantes franco-italiano conocido por sus osterias vanguardistas y animadas que sirven comida reconfortante italiana, en lugar de una trattoria tradicional y tranquila.
   - q: ¿Dónde está ubicado Gloria Osteria?
     a: Está en Barcelona, en una zona céntrica y muy transitada de la ciudad, típica de las aperturas de Big Mamma; confirma la dirección exacta y la parada de metro más cercana en la web oficial del restaurante o en una app de mapas antes de ir.
   - q: ¿Puedo entrar directamente sin reserva?
-    a: Es arriesgado dada la demanda, pero llegar justo a la hora de apertura entre semana, o intentar conseguir un sitio en la barra o el mostrador, te da las mejores opciones si no tienes reserva.
+    a: Sí, puedes entrar sin reserva, aunque puede haber pocas mesas libres. Para tener más posibilidades de conseguir mesa, llega justo al comenzar el servicio.
   - q: ¿Qué debería pedir o cuánto debería esperar pagar?
     a: Consulta la carta y los precios de este local en los canales oficiales del restaurante cerca de la fecha de tu visita en lugar de fiarte de listados desactualizados o no oficiales.
 ---
@@ -40,9 +40,9 @@ Evita dar por sentados los platos de la carta, los precios o los horarios exacto
 
 ## Reservas y cuándo ir
 
-Dado que Gloria Osteria se llenó por completo en su primera semana, considera la reserva algo esencial, no opcional, especialmente para las cenas de viernes y sábado. Los restaurantes del grupo Big Mamma en otros lugares suelen abrir las reservas online con varias semanas de antelación, así que pon un recordatorio en el calendario y reserva en cuanto se abra una nueva ventana.
+Dado que Gloria Osteria se llenó por completo en su primera semana, es buena idea reservar, especialmente para las cenas de viernes y sábado, aunque puedes entrar sin reserva si hay sitio. Los restaurantes del grupo Big Mamma en otros lugares suelen abrir las reservas online con varias semanas de antelación, así que pon un recordatorio en el calendario y reserva en cuanto se abra una nueva ventana.
 
-Si tienes flexibilidad, un almuerzo entre semana o una cena temprana en día laborable suele ser tu mejor opción para conseguir mesa sin semanas de planificación previa, y presentarte sin reserva, solo o en pareja, justo a la hora de apertura a veces permite conseguir un sitio en la barra o el mostrador incluso cuando el comedor está completo.
+Si tienes flexibilidad, un almuerzo entre semana o una cena temprana en día laborable suele ser tu mejor opción para conseguir mesa sin tener que planificarlo con semanas de antelación. Si vas sin reserva, el restaurante recomienda llegar al comienzo del servicio.
 
 ## Alrededores y consejos
 

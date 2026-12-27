@@ -52,34 +52,17 @@ quickAnswer: >-
   busy shopping complex.
 faq:
   - q: How do I get to Gyukatsu Motomura Fukuoka Parco Branch?
-    a: >-
-      It's on B2F of Fukuoka Parco's new building (Shinkan) in Tenjin, Chuo
-      Ward. The closest station is Tenjin Station on the Fukuoka City Subway
-      Kūkō Line or Nishitetsu Tenjin Ōmuta Line, a few minutes' walk mostly via
-      underground passages; Tenjin Minami Station (Nanakuma Line) also works.
+    a: It's on B2F of Fukuoka Parco's new building (Shinkan) in Tenjin, Chuo Ward. Use Tenjin Station on the Fukuoka City Subway Kūkō Line or Nishitetsu Fukuoka (Tenjin) Station on the Nishitetsu Tenjin Ōmuta Line. It's a few minutes' walk mostly via underground passages. Tenjin Minami Station on the Nanakuma Line also works.
   - q: How much does a meal cost?
-    a: >-
-      It's priced in the moderate range (price level ¥¥) — more than a quick
-      noodle stand but well below a splurge dinner, roughly comparable to a
-      standard teishoku lunch set price in central Fukuoka.
+    a: It's priced in the moderate range (price level ¥¥) — more than a quick noodle stand but well below a splurge dinner, roughly comparable to a standard teishoku lunch set price in central Fukuoka.
   - q: What should I order?
-    a: >-
-      Start with the classic gyukatsu teishoku (set): breaded, seared beef
-      cutlet with rice, miso soup, cabbage, and dipping sauces, cooked to your
-      preference on the personal tabletop hot stone. Order it rare-to-medium and
-      finish it yourself on the stone.
+    a: 'Start with the classic gyukatsu teishoku (set): breaded, seared beef cutlet with rice, miso soup, cabbage, and dipping sauces, cooked to your preference on the personal tabletop hot stone. Order it rare-to-medium and finish it yourself on the stone.'
   - q: Is there usually a wait?
-    a: >-
-      Given its nearly 15,000 reviews and 4.9 rating, lunch (11:30am–1:30pm) and
-      dinner (6–8pm) peaks often mean a short queue. Going right at opening or
-      after 8:30pm tends to be quieter.
+    a: Given its nearly 15,000 reviews and 4.9 rating, lunch (11:30am–1:30pm) and dinner (6–8pm) peaks often mean a short queue. Going right at opening or after 8:30pm tends to be quieter.
   - q: What else is nearby?
-    a: >-
-      It's inside Fukuoka Parco, steps from Tenjin Underground Shopping Mall
-      (Tenchika) and Iwataya department store; Nakasu's riverside yatai food
-      stalls are a short walk/taxi away for an evening food crawl afterward.
+    a: It's inside Fukuoka Parco, steps from Tenjin Underground Shopping Mall (Tenchika) and Iwataya department store; Nakasu's riverside yatai food stalls are a short walk/taxi away for an evening food crawl afterward.
 aiGenerated: true
-updatedDate: '2026-12-22'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
@@ -90,9 +73,9 @@ The appeal is the format as much as the flavor. You get a thick-cut beef cutlet,
 
 ## Getting there
 
-The restaurant sits in the basement level (B2F, unit B202) of Fukuoka Parco's new building (Shinkan) in Tenjin, 2-chōme, Chuo Ward — right in the heart of Fukuoka's main shopping district. Tenjin Station, served by both the Fukuoka City Subway Kūkō (Airport) Line and the Nishitetsu Tenjin Ōmuta Line, is the closest station, an easy walk of a few minutes through Tenjin's underground and street-level shopping arcades.
+The restaurant sits in the basement level (B2F, unit B202) of Fukuoka Parco's new building (Shinkan) in Tenjin, 2-chōme, Chuo Ward — right in the heart of Fukuoka's main shopping district. Tenjin Station on the Fukuoka City Subway Kūkō Line is the closest station, an easy walk of a few minutes through Tenjin's underground and street-level shopping arcades. For the Nishitetsu Tenjin Ōmuta Line, use Nishitetsu Fukuoka (Tenjin) Station.
 
-Tenjin Minami Station on the subway's Nanakuma Line is also within comfortable walking distance. Because Parco's basement level connects to Tenjin's sprawling underground passages, you can walk from the station to the restaurant largely undercover, which is a genuine advantage on Fukuoka's hot, humid summer days or during rain.
+Tenjin Minami Station on the subway's Nanakuma Line is also within comfortable walking distance. Because Parco's basement level connects to Tenjin's sprawling underground passages, you can walk from the station to the restaurant largely under cover, which is a genuine advantage on Fukuoka's hot, humid summer days or during rain.
 
 ## What to eat
 
@@ -102,7 +85,7 @@ Because the cutlet is served rare by default, resist the urge to over-sear it on
 
 ## When to go
 
-This is a restaurant floor inside a department store, so it fills on the building's rhythm: the lunch break and the after-work dinner run, and a restaurant with this review volume will often have a queue then, particularly on weekends. Aiming for an early lunch just after opening or a later, off-peak dinner around 5pm or after 8:30pm tends to shorten the wait. Since it's inside a department store restaurant floor, hours generally track with Parco's own operating hours rather than standalone restaurant hours. Confirm current opening times before heading over, especially around public holidays when mall hours can shift.
+This is a restaurant floor inside a department store, so it fills on the building's rhythm: the lunch break and the after-work dinner run, and a restaurant with this review volume will often have a queue then, particularly on weekends. An early lunch just after opening, an early dinner around 5pm or a late dinner after 8:30pm tends to shorten the wait. Since it's inside a department store restaurant floor, hours generally track with Parco's own operating hours rather than standalone restaurant hours. Confirm opening times before heading over, especially around public holidays when mall hours can shift. Fukuoka Parco closes for good on 28 February 2027, and no new location for the restaurant has been announced.
 
 ## Nearby & tips
 

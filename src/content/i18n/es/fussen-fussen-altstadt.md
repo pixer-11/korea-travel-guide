@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: fussen-fussen-altstadt
-srcHash: 'b802d5727f27'
+srcHash: '9f1668f035d9'
 title: 'Casco antiguo de Füssen (Altstadt): guía de viaje (4.7★)'
 description: El casco antiguo de Füssen es el pequeño núcleo medieval de esta ciudad del sur de Baviera. Con una valoración de 4.7★ (981 reseñas), reunimos aquí opiniones de visitantes, horarios y consejos.
-quickAnswer: 'El casco antiguo de Füssen (Altstadt) es el pequeño núcleo medieval de esta ciudad del sur de Baviera. Gira en torno a la empedrada Reichenstraße, se extiende a los pies del Hohes Schloss y queda a pocos minutos a pie de la estación de tren. Basta con dedicarle media jornada: el patio pintado del castillo, la abadía de St. Mang y la garganta del Lech caben sin prisas en una mañana o en una tarde, antes o después de visitar Neuschwanstein.'
+quickAnswer: El casco antiguo de Füssen (Altstadt) es el pequeño núcleo medieval de esta ciudad del sur de Baviera. Gira en torno a la empedrada Reichenstraße, se extiende a los pies del Hohes Schloss y queda a pocos minutos a pie de la estación de tren. Dedique media jornada, antes o después de visitar Neuschwanstein, al patio pintado del castillo, la abadía de St. Mang y la garganta del Lech. En invierno, reserve la tarde de un viernes, sábado o domingo para visitar el museo de la abadía.
 faq:
   - q: ¿Cómo se llega al casco antiguo de Füssen desde la estación de tren?
     a: A pie. La estación de Füssen está en el límite del casco antiguo, y la Reichenstraße, su principal calle peatonal, queda a unos pocos minutos andando. Desde Múnich, el tren tarda unas dos horas y a veces exige transbordo en Buchloe.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Está el casco antiguo cerca de Neuschwanstein?
     a: Sí. Neuschwanstein y Hohenschwangau se encuentran a unos cuatro kilómetros al este, y los autobuses regionales a Hohenschwangau salen de la estación de Füssen. Ambas visitas se combinan fácilmente en un mismo día.
   - q: ¿Qué hay para ver, aparte de tiendas?
-    a: Merecen la pena las ventanas pintadas en trampantojo del patio del Hohes Schloss, el museo municipal de Füssen, instalado en la abadía de St. Mang y con su colección de laúdes y violines históricos, las pinturas de la Danza de la Muerte de la capilla de Santa Ana y la garganta del Lechfall, cruzada por la pasarela König-Max-Steg. Los horarios de los museos cambian según la temporada, así que conviene consultar la web oficial.
+    a: Merecen la pena las ventanas pintadas en trampantojo del patio del Hohes Schloss, el museo municipal de Füssen, instalado en la abadía de St. Mang y con su colección de laúdes y violines históricos, las pinturas de la Danza de la Muerte de la capilla de Santa Ana y la garganta del Lechfall, cruzada por la pasarela König-Max-Steg. De noviembre a marzo, el museo municipal suele abrir únicamente de viernes a domingo, de 13:30 a 16:00. Para el resto del año, consulte la web oficial.
 ---
 
 ## Una ciudad que las multitudes de los castillos pasan de largo
@@ -47,11 +47,11 @@ En su interior, el castillo acoge una sede de las Colecciones Estatales de Pintu
 
 ## Laúdes, violines y una danza de la muerte
 
-Bajo el castillo se levanta la antigua abadía benedictina de St. Mang, reconstruida en estilo barroco a comienzos del siglo XVIII. Su iglesia abacial y las dependencias del claustro albergan hoy el Museum der Stadt Füssen, el museo municipal.
+Bajo el castillo se levanta la antigua abadía benedictina de St. Mang, reconstruida en estilo barroco a comienzos del siglo XVIII. Las antiguas dependencias del monasterio albergan el Museum der Stadt Füssen, el museo municipal, y la antigua iglesia abacial es hoy la iglesia parroquial católica.
 
 El museo revela una faceta de la ciudad que la mayoría de los visitantes desconoce. Füssen fue una de las cunas de la construcción de laúdes en Europa y, más tarde, también de violines. Sus talleres abastecían de instrumentos a cortes de todo el continente. Esa historia la cuenta mejor que cualquier placa callejera su colección de instrumentos de cuerda históricos.
 
-No hay que perderse la capilla de Santa Ana. Su *Totentanz*, una danza de la muerte de principios del siglo XVII, muestra a esqueletos que se llevan consigo a personas de toda condición, desde el emperador hasta el mendigo. Es macabra y de factura exquisita, y se recuerda mucho más que otro altar dorado. También aquí los horarios cambian según la temporada, así que es mejor confirmarlos en la web oficial.
+No hay que perderse la capilla de Santa Ana. Su *Totentanz*, una danza de la muerte de principios del siglo XVII, muestra a esqueletos que se llevan consigo a personas de toda condición, desde el emperador hasta el mendigo. Es macabra y de factura exquisita, y se recuerda mucho más que otro altar dorado. De noviembre a marzo suele abrir únicamente de viernes a domingo, de 13:30 a 16:00, así que planifique la visita a la Danza de la Muerte en función de ese horario.
 
 ## Bajando hacia el Lech
 

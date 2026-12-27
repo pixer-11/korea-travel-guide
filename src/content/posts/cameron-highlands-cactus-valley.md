@@ -73,10 +73,10 @@ faq:
   - q: How do I get to Cactus Valley?
     a: It's located in Pekan Lama, on the edge of Brinchang town. Most visitors reach it by rental car, taxi, or as a stop on a Cameron Highlands day tour; parking is roadside and fills up with tour vans by late morning.
   - q: What's nearby to combine with a visit?
-    a: It's easy to pair with other Brinchang-area farms, such as strawberry farms, and Brinchang's night market, since attractions here cluster within a short drive of each other.
+    a: It's easy to pair with other Brinchang-area farms, such as strawberry farms, since attractions here cluster within a short drive of each other. If you're adding the Golden Hills night market, check where it's operating before you go, as a move to Kea Farm has been announced.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-29'
+updatedDate: '2026-12-28'
 ---
 ## Why Cactus Valley is worth the stop
 
@@ -86,7 +86,7 @@ Rows of potted cacti climb the slope in every shape imaginable, barrel, columnar
 
 ## Getting there
 
-Cactus Valley sits in Pekan Lama, on the edge of Brinchang town, easy to reach as part of a highlands loop. Most visitors arrive by rental car, taxi, or as a stop on a organized Cameron Highlands day tour.
+Cactus Valley sits in Pekan Lama, on the edge of Brinchang town, easy to reach as part of a highlands loop. Most visitors arrive by rental car or taxi, or visit as part of an organised Cameron Highlands day tour.
 
 Parking is roadside and can fill up fast once tour vans arrive. If you're staying in Tanah Rata or Brinchang, a short taxi ride gets you there in minutes, worth arranging rather than walking the winding hill roads.
 
@@ -119,7 +119,7 @@ Cactus Valley is well-known and draws steady tour traffic, so don't expect a qui
 - Wear closed shoes with grip; the terraced paths get slick after overnight mist or rain.
 - It's worth carrying some cash, since smaller hillside stalls don't always take cards.
 - If you want to buy a cactus to take home, check your country's plant import rules first; some varieties can't cross borders.
-- Treat it as one stop on a loop with the nearby Big Red Strawberry Farm and Brinchang's night market rather than a half-day destination on its own.
-- Photograph the terraces from the lower path looking up, it captures the layered effect better than shots taken from the top down.
+- Treat it as one stop on a loop with the nearby Big Red Strawberry Farm rather than a half-day destination on its own. Before heading to the Golden Hills night market, check whether it has moved to the Kea Farm bazaar site.
+- Photograph the terraces from the lower path looking up. This captures the layered effect better than shots taken from the top down.
 
 Most visitors pair Cactus Valley with other Brinchang-area farms in a single morning, since the attractions cluster within a few minutes' drive of each other. Keep expectations modest: it's a pleasant, photogenic detour, not an all-day botanical garden, and locals rate it accordingly, reliably decent, rarely described as unmissable.

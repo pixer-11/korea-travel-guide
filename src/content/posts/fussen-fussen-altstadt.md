@@ -37,44 +37,21 @@ place:
 tags:
   - füssen
   - old quarter
-quickAnswer: >-
-  Füssen Altstadt is the compact medieval old town of Füssen in southern
-  Bavaria. It's centred on the cobbled Reichenstraße and set below the Hohes
-  Schloss, a short walk from the train station. Give it half a day: the painted
-  castle courtyard, St. Mang Abbey and the Lech gorge fit easily into a morning
-  or late afternoon around a Neuschwanstein visit.
+quickAnswer: Füssen Altstadt is the compact medieval old town of Füssen in southern Bavaria. It's centred on the cobbled Reichenstraße and set below the Hohes Schloss, a short walk from the train station. Give it half a day for the painted castle courtyard, St. Mang Abbey and the Lech gorge around a Neuschwanstein visit. For the abbey museum in winter, plan on a Friday, Saturday or Sunday afternoon.
 faq:
   - q: How do I get to Füssen Altstadt from the train station?
-    a: >-
-      Walk. Füssen station is at the edge of the old town, and Reichenstraße,
-      the main pedestrian street, is a few minutes away on foot. Trains from
-      Munich take about two hours, sometimes with a change at Buchloe.
+    a: Walk. Füssen station is at the edge of the old town, and Reichenstraße, the main pedestrian street, is a few minutes away on foot. Trains from Munich take about two hours, sometimes with a change at Buchloe.
   - q: How long should I spend in Füssen's old town?
-    a: >-
-      Half a day covers the Altstadt properly: Reichenstraße and its side lanes,
-      the Hohes Schloss courtyard and galleries, St. Mang Abbey's museum, and a
-      walk to the Lechfall. If you skip the museums, an hour or two works as a
-      stop before or after Neuschwanstein.
+    a: 'Half a day covers the Altstadt properly: Reichenstraße and its side lanes, the Hohes Schloss courtyard and galleries, St. Mang Abbey''s museum, and a walk to the Lechfall. If you skip the museums, an hour or two works as a stop before or after Neuschwanstein.'
   - q: What's the best time of day to explore the Altstadt?
-    a: >-
-      Go early in the morning or in the evening. Many day visitors pass through
-      on their way to and from the castle buses, so the lanes are calmest before
-      they arrive and after they leave. Staying overnight gives you both.
+    a: Go early in the morning or in the evening. Many day visitors pass through on their way to and from the castle buses, so the lanes are calmest before they arrive and after they leave. Staying overnight gives you both.
   - q: Is the old town close to Neuschwanstein?
-    a: >-
-      Yes. Neuschwanstein and Hohenschwangau are about four kilometres east, and
-      regional buses to Hohenschwangau leave from Füssen station. The two fit
-      easily into one day.
+    a: Yes. Neuschwanstein and Hohenschwangau are about four kilometres east, and regional buses to Hohenschwangau leave from Füssen station. The two fit easily into one day.
   - q: What is there to see besides shops?
-    a: >-
-      See the trompe-l'oeil painted windows in the Hohes Schloss courtyard, the
-      Füssen town museum in St. Mang Abbey with its historic lutes and violins,
-      the Dance of Death paintings in the St. Anna Chapel, and the Lechfall
-      gorge with the König-Max-Steg footbridge. Museum hours vary by season, so
-      check the official site.
+    a: See the trompe-l'oeil painted windows in the Hohes Schloss courtyard, the Füssen town museum in St. Mang Abbey with its historic lutes and violins, the Dance of Death paintings in the St. Anna Chapel, and the Lechfall gorge with the König-Max-Steg footbridge. From November to March the town museum normally opens only from Friday to Sunday, 1:30pm to 4pm. For the rest of the year, check the official site.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-15'
+updatedDate: '2026-12-28'
 ---
 
 ## A town the castle crowds walk past
@@ -106,11 +83,11 @@ Inside, the castle holds a branch of the Bavarian State Painting Collections and
 
 ## Lutes, violins and a Dance of Death
 
-Below the castle sits the former Benedictine Abbey of St. Mang. It was rebuilt in Baroque style in the early 18th century. Its abbey church and the cloister buildings now house the Museum der Stadt Füssen.
+Below the castle sits the former Benedictine Abbey of St. Mang. It was rebuilt in Baroque style in the early 18th century. The former monastery buildings house the Museum der Stadt Füssen, and the former abbey church is the Catholic parish church.
 
 The museum covers something most visitors don't know about the town. Füssen was one of the cradles of European lute-making, and later of violin-making. Its workshops supplied instruments to courts across the continent. The collection of historic stringed instruments tells that story better than any plaque in the street.
 
-Don't skip the St. Anna Chapel. Its early 17th-century *Totentanz*, the Dance of Death, shows skeletons leading people of every rank away, from emperor to beggar. It's macabre, finely painted and much more memorable than another gilded altar. Opening times here also vary by season, so confirm them on the official site.
+Don't skip the St. Anna Chapel. Its early 17th-century *Totentanz*, the Dance of Death, shows skeletons leading people of every rank away, from emperor to beggar. It's macabre, finely painted and much more memorable than another gilded altar. From November to March it normally opens only from Friday to Sunday, 1:30pm to 4pm, so plan your visit to the Dance of Death around that.
 
 ## Down to the Lech
 

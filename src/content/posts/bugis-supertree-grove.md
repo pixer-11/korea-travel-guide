@@ -37,38 +37,21 @@ place:
 tags:
   - marina bay
   - top attraction
-quickAnswer: >-
-  Supertree Grove sits in Gardens by the Bay, on the Marina Bay waterfront next
-  to Marina Bay Sands. It's open 5am–2am daily, but the reason to go is the free
-  Garden Rhapsody light-and-sound show, nightly at 7:45pm and 8:45pm. Arrive by
-  7pm to claim a spot on the grass before the crowds pack in.
+quickAnswer: Supertree Grove sits in Gardens by the Bay, on the Marina Bay waterfront next to Marina Bay Sands. It's open 5am–2am daily, but the reason to go is the free Garden Rhapsody light-and-sound show, nightly at 7:45pm and 8:45pm. Arrive by 7pm to claim a spot on the grass before the crowds pack in. During Christmas Wonderland, from late November to early January, you need an event ticket to enter the grove in the evening.
 faq:
   - q: How do I get to Supertree Grove from Bugis?
-    a: >-
-      Take the MRT from Bugis station to Bayfront station (two stops via
-      Downtown/Circle Line), then follow the covered walkway into Gardens by the
-      Bay. It's also a 20–25 minute walk along the waterfront if you prefer to
-      stroll.
+    a: Take the MRT from Bugis station to Bayfront station (two stops via Downtown/Circle Line), then follow the covered walkway into Gardens by the Bay. On foot along the waterfront, allow about 40 minutes.
   - q: Is Supertree Grove free to visit?
-    a: >-
-      Yes, walking through the grove and watching the Garden Rhapsody light show
-      are free. Only add-ons like the OCBC Skyway, Flower Dome, and Cloud Forest
-      require separate paid tickets.
+    a: Yes, walking through the grove and watching the Garden Rhapsody light show are free. The exception is Christmas Wonderland, from late November to early January, when the grove is open only to ticket holders in the evening. Add-ons like the OCBC Skyway, Flower Dome, and Cloud Forest always require separate paid tickets.
   - q: What time is the light show?
-    a: >-
-      Garden Rhapsody runs nightly at 7:45pm and 8:45pm. Arrive by 7pm to get a
-      good spot on the lawn before it fills up.
+    a: Garden Rhapsody runs nightly at 7:45pm and 8:45pm. Arrive by 7pm to get a good spot on the lawn before it fills up. If you don't have a ticket during Christmas Wonderland, watch it from the nearby World of Plants instead.
   - q: How long should I spend at Supertree Grove?
-    a: >-
-      Budget 45 minutes to an hour for the grove alone, or two to three hours if
-      you're combining it with the Skyway and conservatories.
+    a: Budget 45 minutes to an hour for the grove alone, or two to three hours if you're combining it with the Skyway and conservatories.
   - q: What's the best time of day to visit?
-    a: >-
-      Late afternoon from around 5pm onward, so you avoid the midday heat and
-      are already settled in before the evening light shows begin.
+    a: Late afternoon from around 5pm onward, so you avoid the midday heat and are already settled in before the evening light shows begin.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-28'
+updatedDate: '2026-12-28'
 ---
 ## Why go
 
@@ -80,19 +63,19 @@ This isn't a quiet corner of Singapore. It's one of the country's most-visited a
 
 ## Getting there from Bugis
 
-The walk from Bugis to Gardens by the Bay takes about 20–25 minutes, tracing the waterfront past the Esplanade and Marina Bay Sands.
+The walk from Bugis to Gardens by the Bay takes about 40 minutes, tracing the waterfront past the Esplanade and Marina Bay Sands.
 
-If you'd rather not walk in the heat, hop on the MRT from Bugis station (East West/Downtown Line) to Bayfront station on the Circle/Downtown Line, two stops, then a short covered walkway leads straight into the gardens.
+If you'd rather not walk in the heat, hop on the MRT at Bugis station and ride two stops to Bayfront station on the Circle/Downtown Line. From there, a short covered walkway leads straight into the gardens.
 
 Taxis and ride-hail apps are cheap and plentiful for the same short hop, especially useful after dark when the light show ends and everyone's heading out at once.
 
 ## What to see and do
 
-The Supertree Grove itself is free to walk through, day or night, since it sits in the outdoor section of Gardens by the Bay. A few things worth building your visit around:
+The Supertree Grove itself is free to walk through, since it sits in the outdoor section of Gardens by the Bay. Only during Christmas Wonderland, from late November to early January, do you need a ticket for the grove in the evening, from 5:30pm to 11pm. A few things worth building your visit around:
 
 - **OCBC Skyway**, a suspended walkway between two Supertrees, roughly 22 metres up, with panoramic views over Marina Bay (small admission fee).
 - **Garden Rhapsody**, the free light-and-sound show, held each evening, projected across the Supertree canopies.
-- **Cloud Forest and Flower Dome**, the two cooled conservatories nearby, ticketed separately, worth combining if you have a couple of hours to spare.
+- **Cloud Forest and Flower Dome**, the two cooled conservatories nearby, ticketed separately, worth combining if you have a couple of hours to spare. Each of them, and the Skyway too, closes for maintenance on about one day a month, so check the garden's calendar before you buy a ticket.
 
 Most visitors spend 45 minutes to an hour at the Grove itself, longer if you add the Skyway or conservatories.
 
@@ -102,13 +85,13 @@ Because this is Singapore's most-photographed attraction, timing matters more th
 
 Late afternoon, from around 5pm, is the sweet spot: temperatures drop, the light softens for photos, and you're already in place well before the evening show. Avoid arriving right before the evening show starts, when the lawn areas fill fast and good sightlines get scarce.
 
-The gardens technically stay open until 2am, so if you miss the shows, a late-night stroll under the lit-up trees is still atmospheric and far less crowded.
+The gardens technically stay open until 2am, so if you miss the shows, a late-night stroll under the trees is still atmospheric and far less crowded.
 
 ## How to visit like a local
 
 Singaporeans who bring visitors here treat the evening light show as the main event, not an afterthought, and they plan around it.
 
-- **Time it right.** Arrive early to stake out a spot on the lawn before the show fills in.
+- **Time it right.** Arrive early to stake out a spot on the lawn before it fills up.
 - **Skip cash entirely.** Any ticketed add-ons (Skyway, conservatories) are paid by card or mobile payment at the kiosks.
 - **Don't queue at the main gate.** Enter from the Bayfront MRT side rather than looping around from Marina Bay Sands; it's a shorter, shadier approach.
 - **Bring a light layer.** The outdoor grove is humid, but sitting still on the lawn after sunset can feel surprisingly breezy.

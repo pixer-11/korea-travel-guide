@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: turin-parco-del-valentino
-srcHash: '12fbbf7fda76'
+srcHash: 'efd727d379c6'
 title: 'Parco del Valentino: guía de viaje de Turín (4,6★)'
 description: 'El Parco del Valentino es el mayor parque ribereño de Turín, abierto las 24 horas junto al Po, y su momento más tranquilo es entre las 7 y las 9 de la mañana, tanto en días de semana como en fin de semana. 4,6★ (49.888 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Parco del Valentino es el mayor parque ribereño de Turín, abierto las 24 horas junto al Po, y su momento más tranquilo es entre las 7 y las 9 de la mañana, tanto en días de semana como en fin de semana. Merece la pena acercarse al Borgo Medievale de estilo medieval, al Castillo del Valentino de estilo neobarroco y al jardín botánico de rocas; conviene evitar las tardes de fin de semana, de mediodía a las 23:00, cuando el parque está abarrotado.
+quickAnswer: El Parco del Valentino es el mayor parque ribereño de Turín, abierto las 24 horas junto al Po, y su momento más tranquilo es entre las 7 y las 9 de la mañana, tanto en días de semana como en fin de semana. Merece la pena acercarse al Castillo del Valentino de estilo neobarroco y al jardín botánico de rocas. Conviene evitar los fines de semana de mediodía a las 23:00, cuando el parque está abarrotado. El Borgo Medievale y su Rocca están cerrados por obras de remodelación.
 faq:
   - q: ¿Cómo se llega al Parco del Valentino desde el centro de Turín?
     a: Se puede caminar unos 15-20 minutos desde la estación de trenes de Porta Nuova, o tomar un tranvía por Corso Vittorio Emanuele II hasta las paradas cercanas a Corso Massimo d'Azeglio.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Tanto en días de semana como en fin de semana, el momento más tranquilo es entre las 7 y las 9 de la mañana. Conviene evitar las tardes de fin de semana, de mediodía a las 23:00, cuando hay más afluencia.
   - q: ¿Hay que pagar entrada?
-    a: El parque en sí es gratuito y está abierto las 24 horas. Algunas secciones del Borgo Medievale pueden tener coste de entrada, así que conviene consultar las tarifas vigentes antes de ir.
+    a: El parque en sí es gratuito y está abierto las 24 horas. El Borgo Medievale y su Rocca están cerrados por obras de remodelación y aún no hay fecha confirmada para su reapertura completa.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
-    a: Se recomienda entre 1,5 y 2 horas para ver el exterior del castillo, el Borgo Medievale, el jardín de rocas y un tramo del paseo junto al río.
+    a: Se recomienda reservar entre 1,5 y 2 horas para ver el exterior del castillo, el jardín de rocas y un tramo del paseo junto al río.
   - q: ¿Qué hay cerca para prolongar la visita?
     a: El malecón de los Murazzi se encuentra justo al norte, siguiendo el río, y es un lugar muy popular para pasear al atardecer; además, la Piazza Vittorio Veneto está en el borde del parque, con cafeterías y vistas al río.
 ---
@@ -24,7 +24,7 @@ Al entrar por Corso Massimo d'Azeglio, el ruido del tráfico desaparece casi de 
 
 El castillo marca el extremo norte del parque: una residencia de ladrillo y piedra de inspiración francesa, construida en el siglo XVII para la familia real de Turín. Hoy alberga la facultad de arquitectura de la universidad, por lo que el interior no se puede visitar libremente, aunque la fachada frente al río y los jardines formales bien merecen el paseo.
 
-Más al sur se encuentra el Borgo Medievale, la reconstrucción completa de una aldea del siglo XV construida para la Exposición General Italiana de 1884. Sus murallas fortificadas, el patio en funcionamiento y la pequeña iglesia le dan un aire más antiguo del que en realidad tiene, ya que apenas cuenta con 140 años.
+Más al sur se encuentra el Borgo Medievale, la reconstrucción completa de una aldea del siglo XV construida para la Exposición General Italiana de 1884. Sus murallas fortificadas, el patio y la pequeña iglesia le dan un aire más antiguo del que en realidad tiene, ya que apenas cuenta con 140 años. La aldea y su Rocca están cerradas por obras de remodelación y aún no hay fecha confirmada para su reapertura completa.
 
 ## El jardín de rocas y los senderos junto al río
 
@@ -32,10 +32,10 @@ Cerca del castillo hay un pequeño jardín de rocas (giardino roccioso) que reú
 
 En varios tramos hay bancos frente al agua, y en los meses más cálidos se ven remeros de clubes de remo y aficionados al paddle surf compartiendo el mismo tramo del río.
 
-- Entre por la Piazza Vittorio Veneto o por Corso Massimo d'Azeglio para llegar al castillo y al Borgo Medievale
+- Entre por las inmediaciones de la Piazza Vittorio Veneto o por Corso Massimo d'Azeglio para llegar al castillo
 - Reserve entre 1,5 y 2 horas para recorrer con calma los terrenos del castillo, el jardín de rocas y el paseo fluvial
 - La estación más cercana es Porta Nuova, desde donde hay unos 15-20 minutos a pie, o puede tomar el tranvía por Corso Vittorio Emanuele II
-- La entrada al parque es gratuita; algunas secciones interiores del Borgo Medievale pueden tener coste aparte, así que conviene confirmar las tarifas vigentes antes de ir
+- El parque está abierto las 24 horas, pero el Borgo Medievale y su Rocca están cerrados al público
 
 ## Cómo visitarlo como un turinés más
 

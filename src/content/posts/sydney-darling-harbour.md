@@ -45,9 +45,10 @@ faq:
     a: "Chinatown and Haymarket are just south. Barangaroo and The Rocks are to the north. The Sydney Fish Market is a walk across Pyrmont Bridge and up through Pyrmont."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
-Cockle Bay is a narrow finger of water, and Darling Harbour wraps around it in a horseshoe of promenades. At the northern end, a riveted steel bridge on stone piers crosses it. On one side stand the glass towers of the CBD. On the other is Pyrmont, where the Australian National Maritime Museum's sweeping white roof sits over a line of moored warships. You can walk the whole loop in under an hour, but most visitors stay much longer.
+Cockle Bay is a narrow finger of water, and Darling Harbour wraps around it in a horseshoe of promenades. At the northern end, Pyrmont Bridge, built largely of timber, crosses it. On one side stand the glass towers of the CBD. On the other is Pyrmont, where the Australian National Maritime Museum's sweeping white roof sits over a line of moored warships. You can walk the whole loop in under an hour, but most visitors stay much longer.
 
 ## From goods yard to waterfront
 
@@ -74,7 +75,7 @@ Driving is the least pleasant way in. The simplest options are on foot or by rai
 - **Ferries** run to Barangaroo Wharf, a short harbourside walk north of Pyrmont Bridge.
 - **From Circular Quay**, walk through Barangaroo Reserve and down the waterfront. It takes about 30 minutes and has water views most of the way.
 
-Every option takes an Opal card or a contactless bank card. Tap on and tap off each time.
+For trains, light rail and ferries, use an Opal card or a contactless bank card. Tap on and tap off each time.
 
 ## Reading the harbour after dark
 
@@ -84,7 +85,7 @@ The precinct is a major site for Vivid Sydney, the light festival held around la
 
 ## Working the waterfront like a Sydneysider
 
-Most of the precinct is open public space, so you don't need a ticket to enjoy it. The paid attractions are another matter. SEA LIFE, WILD LIFE Sydney and Madame Tussauds all sell tickets online through their official sites, and combination passes are listed there. Booking ahead also lets you skip the queue at the door.
+Most of the precinct is open public space, so you don't need a ticket to enjoy it. The paid attractions are another matter. SEA LIFE, WILD LIFE Sydney and Madame Tussauds all sell tickets online through their official sites, and combination passes are listed there. SEA LIFE and Madame Tussauds both work with booked entry times, so choose yours online before you go.
 
 A few habits that help:
 

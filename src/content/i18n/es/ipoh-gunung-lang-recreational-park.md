@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: ipoh-gunung-lang-recreational-park
-srcHash: '13c78e86f53f'
+srcHash: '14424cd2cd47'
 title: 'Parque Recreativo Gunung Lang: Guía de viaje de Ipoh'
-description: El Parque Recreativo Gunung Lang es un lago rodeado de colinas de piedra caliza en Jalan Damai, al norte de Ipoh, ideal para visitar temprano por la mañana (antes de las 9 a.m.) o al final de la tarde.
-quickAnswer: El Parque Recreativo Gunung Lang es un lago rodeado de colinas de piedra caliza en Jalan Damai, al norte de Ipoh, ideal para visitar temprano por la mañana (antes de las 9 a.m.) o al final de la tarde (después de las 5 p.m.), cuando la luz suaviza los acantilados kársticos y baja el calor. Ven a dar un tranquilo paseo en bote de pedales o de remos por el lago en calma, a caminar por el puente colgante y a ver la cascada artificial. Calcula entre 1.5 y 2 horas. Es un parque muy querido y muy visitado (no un hallazgo escondido), así que los fines de semana y días festivos se llena rápido.
+description: El Parque Recreativo Gunung Lang, en Jalan Damai, en el norte de Ipoh, es un parque con un lago rodeado de colinas de piedra caliza. Lo ideal es visitarlo temprano por la mañana (antes de las 9 a.m.) o alrededor de las 3 p.m. para que te dé tiempo a recorrer todo el parque antes de que cierre a las 5 p.m.
+quickAnswer: El Parque Recreativo Gunung Lang, en Jalan Damai, en el norte de Ipoh, es un parque con un lago rodeado de colinas de piedra caliza. Lo ideal es visitarlo temprano por la mañana (antes de las 9 a.m.) o alrededor de las 3 p.m. para que te dé tiempo a recorrer todo el parque antes de que cierre a las 5 p.m. Ven a dar un tranquilo paseo en bote de pedales o de remos por el lago en calma, a caminar por el puente colgante y a ver la cascada artificial. Calcula entre 1.5 y 2 horas. Es un parque muy querido y muy visitado (no un hallazgo escondido), así que los fines de semana y días festivos se llena rápido.
 faq:
   - q: ¿Cómo llego al Parque Recreativo Gunung Lang sin auto?
     a: Toma un Grab (aplicación de transporte) desde el centro de Ipoh o el casco antiguo. Es un trayecto de aproximadamente 10–15 minutos en auto. No hay línea de tren ni de autobús que sirva directamente al parque, así que un taxi o un servicio de transporte compartido es la opción más práctica.
   - q: ¿Cuánto tiempo debo planear para la visita?
-    a: Alrededor de 1.5 a 2 horas alcanza para un paseo en bote, una caminata por el puente colgante y una vuelta pasando por la cascada artificial sin sentirte apurado.
+    a: Con 1.5 a 2 horas tienes tiempo para dar un paseo en bote, cruzar el puente colgante y dar una vuelta por la cascada artificial sin sentirte apurado. Los botes funcionan entre semana de 8 a.m. a 6 p.m., con una pausa los viernes del mediodía a las 3 p.m., y los fines de semana y días festivos de 8:30 a.m. a 6 p.m.
   - q: ¿Cuál es el momento más tranquilo para visitar?
     a: Las mañanas entre semana antes de las 9 a.m. aproximadamente son las más tranquilas, con filas más cortas para el alquiler de botes y tramos vacíos del sendero del lago. Evita los fines de semana y días festivos, cuando el parque está en su momento más concurrido y se forman filas en el muelle de botes.
   - q: ¿Necesito reservar los paseos en bote con anticipación?
@@ -38,7 +38,7 @@ Al otro lado, una cascada artificial cae por una pared rocosa construida; no es 
 
 ## Cuándo ir
 
-Ipoh es cálido y húmedo todo el año, así que la mañana temprana (antes de que el sol suba) o las horas previas al atardecer son las ventanas más cómodas, y también cuando la luz favorece más a los acantilados, dándoles un tono dorado en vez de aplanarlos bajo el resplandor del mediodía. Este es un parque genuinamente popular tanto entre locales como visitantes, no un rincón tranquilo, así que hay que esperar multitudes reales los fines de semana y días festivos, con filas para el alquiler de botes y céspedes repletos. Las mañanas entre semana son tu mejor oportunidad de tener un tramo del sendero para ti solo.
+Ipoh es cálido y húmedo todo el año, así que los momentos más cómodos son a primera hora de la mañana (antes de que el sol suba) o a última hora de la tarde, mientras los botes siguen funcionando. Es también cuando la luz favorece más a los acantilados, dándoles un tono dorado en vez de aplanarlos bajo el resplandor del mediodía. Este es un parque genuinamente popular tanto entre locales como visitantes, no un rincón tranquilo, así que hay que esperar multitudes reales los fines de semana y días festivos, con filas para el alquiler de botes y céspedes repletos. Las mañanas entre semana son tu mejor oportunidad de tener un tramo del sendero para ti solo. Los viernes, los botes dejan de funcionar desde el mediodía hasta las 3 p.m.
 
 ## Cómo visitarlo como un local
 

@@ -1,13 +1,13 @@
 ---
 lang: zh
 slug: ajman-souryana-restaurant-and-cafe
-srcHash: '117b80cf0470'
+srcHash: 'e1e8ce6d7d9d'
 title: Souryana Restaurant and Cafe：阿治曼美食指南
 description: 位于阿治曼(Ajman)艾纳希勒2区(Al Nakhil 2)的Souryana Restaurant and Cafe是一家叙利亚/黎凡特风味烤肉餐厅，评价数量在当地餐厅中名列前茅（评价数近8000条，评分4.8）。
 quickAnswer: 位于阿治曼艾纳希勒2区的Souryana Restaurant and Cafe是一家叙利亚/黎凡特风味烤肉餐厅，评价数量在该酋长国所有餐厅中名列前茅（评价数近8000条，评分高达4.8）。推荐点烤肉拼盘、沙威玛和各式开胃小食（mezze）拼盘，大多数晚上餐厅都相当繁忙，周末最好提早到店或提前订位以避免排队等候。
 faq:
   - q: 在Souryana用餐需要预订吗？
-    a: 并非总是必须，但鉴于餐厅人气很高，提前打电话或为周末晚餐（周四、周五晚上）订位是明智之举，尤其是人数较多的团体。
+    a: 并非总是必须，但鉴于餐厅人气很高，提前打电话或为周末晚餐（周五、周六晚上）订位是明智之举，尤其是人数较多的团体。
   - q: 没有车的话怎么去Souryana？
     a: 阿治曼没有地铁系统，因此无论从阿治曼境内其他地方出发，还是从迪拜/沙迦前往，搭乘出租车或Careem、Uber等打车软件都是最实际的方式，可直达艾纳希勒2区。
   - q: 最值得点的菜是什么？

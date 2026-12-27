@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: bhubaneswar-udayagiri-and-khandagiri-caves
-srcHash: '03138ef8266c'
+srcHash: '113c625a4f4f'
 title: 'Cuevas de Udayagiri y Khandagiri: Guía de viaje de Bhubaneswar'
 description: Udayagiri y Khandagiri son dos colinas gemelas excavadas en roca en el extremo occidental de Bhubaneswar, repletas de cuevas monásticas jainas del siglo I a. C. y coronadas por un templo jainista activo del siglo XVIII.
-quickAnswer: Udayagiri y Khandagiri son dos colinas gemelas excavadas en roca en el extremo occidental de Bhubaneswar, repletas de cuevas monásticas jainas del siglo I a. C. y coronadas por un templo jainista activo del siglo XVIII. Abierto todos los días de 6:30am a 7:30pm, el sitio está tranquilo entre semana de 7am a 10am y de 5pm a 7pm, pero se llena entre las 12pm y las 5pm los fines de semana, así que conviene ir a primera hora o al final de la tarde. Calcula entre 90 minutos y dos horas, concentrándote en Rani Gumpha y Hathi Gumpha en Udayagiri, y luego cruza la carretera hacia el más tranquilo Khandagiri, coronado por un templo.
+quickAnswer: Udayagiri y Khandagiri son dos colinas gemelas excavadas en roca en el extremo occidental de Bhubaneswar, repletas de cuevas monásticas jainas del siglo I a. C. y coronadas por un templo jainista activo del siglo XVIII. Planea tu visita entre las 9am y las 5pm, ya que los horarios publicados no coinciden fuera de esa franja. El momento más tranquilo es entre semana antes de las 10am, y los fines de semana se llena entre las 12pm y las 5pm. Calcula entre 90 minutos y dos horas, concentrándote en Rani Gumpha y Hathi Gumpha en Udayagiri, y luego cruza la carretera hacia el más tranquilo Khandagiri, coronado por un templo.
 faq:
   - q: ¿Cuál es el horario de apertura?
-    a: Todos los días, de 6:30am a 7:30pm, sin día de cierre semanal.
+    a: 'Los horarios publicados varían: la apertura figura a las 8am o a las 9am y el cierre a las 5pm o a las 6pm. Si llegas después de las 9am y terminas la visita a más tardar a las 5pm, estarás dentro del horario en cualquier caso. No hay día de cierre semanal.'
   - q: ¿Cuánto tiempo debería reservar para la visita?
     a: Entre 90 minutos y dos horas para ver las principales cuevas de ambas colinas; añade 30-40 minutos si quieres explorar por completo la cima del templo de Khandagiri.
   - q: ¿Cuándo hay menos gente?
-    a: En días de semana suele estar tranquilo de 7am a 10am y de 5pm a 7pm, y las mañanas de fin de semana antes del mediodía todavía son manejables. Evita los fines de semana entre las 12pm y las 5pm, cuando hay más gente.
+    a: Entre semana, por la mañana antes de las 10am. Los fines de semana todavía se puede visitar con relativa tranquilidad antes del mediodía. Evita los fines de semana entre las 12pm y las 5pm, cuando hay más gente.
   - q: ¿Cómo llego desde el centro de Bhubaneswar?
     a: Es un trayecto de unos 15-20 minutos en autorickshaw, taxi o app de transporte (unos 6-7 km) desde la estación de tren o la zona de Master Canteen; no hay conexión directa de metro o tren hasta el sitio.
   - q: ¿Hay tarifa de entrada?
@@ -40,7 +40,7 @@ Cruza la carretera hacia Khandagiri y el ambiente cambia: menos grupos en autob�
 
 ## Cuándo ir
 
-El sitio abre a primera hora de la mañana y permanece abierto todo el día, y la diferencia entre una visita agradable y una abarrotada depende casi por completo del momento elegido. Las mañanas de entre semana antes de las 10am suelen ser las más tranquilas, e incluso las mañanas de fin de semana se mantienen manejables hasta el mediodía.
+Los horarios publicados varían, con apertura a las 8am o a las 9am y cierre a las 5pm o a las 6pm, así que llega después de las 9am y deja tiempo suficiente para terminar la visita a más tardar a las 5pm. Dentro de esa franja, la diferencia entre una visita agradable y una visita entre multitudes depende casi por completo del momento elegido. Las mañanas de entre semana antes de las 10am suelen ser las más tranquilas, e incluso las mañanas de fin de semana se mantienen manejables hasta el mediodía.
 
 El momento de mayor aglomeración llega entre las 12pm y las 5pm los fines de semana, cuando llegan en masa autobuses de turistas y grupos familiares; conviene planear alrededor de esa franja horaria en lugar de caer dentro de ella.
 

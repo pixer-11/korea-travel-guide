@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: cinque-terre-sentiero-monterosso-vernazza
-srcHash: '50f08a386d58'
+srcHash: 'af4e2887a78a'
 title: 'Sentiero Monterosso - Vernazza: Guía de viaje de Cinque Terre'
 description: 'El tramo Monterosso–Vernazza es el clásico primer segmento del Sentiero Azzurro (Sendero Azul): unos 3,3 km, 1,5–2 horas subiendo y bajando entre viñedos y vistas al mar desde los acantilados. 4,5★ (1.468 reseñas). Lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: 'El tramo Monterosso–Vernazza es el clásico primer segmento del Sentiero Azzurro (Sendero Azul): unos 3,3 km, 1,5–2 horas subiendo y bajando entre viñedos y vistas al mar desde los acantilados. Está abierto las 24 horas y no tiene barrera, pero conviene ir a primera hora de la mañana o después de las 16:00 en días de semana para evitar las aglomeraciones. Suele exigirse un pase de senderismo (Cinque Terre Card) en temporada alta — comprueba las normas vigentes antes de salir.'
+quickAnswer: 'El tramo Monterosso–Vernazza es el clásico primer segmento del Sentiero Azzurro (Sendero Azul): unos 3,3 km, 1,5–2 horas subiendo y bajando entre viñedos y vistas al mar desde los acantilados. No hay barrera de cierre, pero el sendero permanece cerrado mientras haya una alerta meteorológica naranja o roja. Para evitar las aglomeraciones, ve entre semana a primera hora de la mañana o después de las 16:00. Suele exigirse un pase de senderismo (Cinque Terre Card) en temporada alta — comprueba las normas vigentes antes de salir.'
 faq:
   - q: ¿Cuánto dura la caminata de Monterosso a Vernazza?
     a: Entre 1,5 y 2 horas para los aproximadamente 3,3 km del sendero, dependiendo de tu ritmo y de cuántas veces te detengas a contemplar las vistas.
   - q: ¿Necesito una entrada o pase para este sendero?
     a: En temporada alta, algunos tramos del Sentiero Azzurro suelen requerir una Cinque Terre Trekking Card de pago, que se controla en puestos a lo largo de la ruta. Las normas y los precios cambian, así que confirma en la web oficial del parque de Cinque Terre antes de ir.
   - q: ¿Cuándo hay menos gente en el sendero?
-    a: Los días de semana entre las 16:00 y las 17:00 hay notablemente menos gente. Los fines de semana, el sendero permanece concurrido desde media mañana en adelante, así que en ese caso lo mejor es empezar temprano, antes de las 8:00.
+    a: Los días de semana entre las 16:00 y las 17:00 hay notablemente menos gente. Los fines de semana, cuando menos gente hay es entre las 9:00 y las 14:00.
   - q: ¿Es un sendero difícil o apto para niños?
-    a: Es más empinado y pedregoso que otros senderos de Cinque Terre, con tramos estrechos junto al acantilado y escalones de piedra irregulares. Es factible para niños y adultos en buena forma física, pero no es apto para cochecitos ni sandalias tipo chancla.
+    a: Es más empinado y pedregoso que otros senderos de Cinque Terre, con tramos estrechos junto al acantilado y escalones de piedra irregulares. Pueden recorrerlo niños y adultos con una forma física razonable, pero no es apto para cochecitos. Es obligatorio llevar calzado cerrado con suela antideslizante y con dibujo.
   - q: ¿Puedo hacer esta caminata en un solo sentido y volver en tren?
     a: Sí, así es como la hace la mayoría. Los trenes entre Monterosso y Vernazza son frecuentes y tardan unos 4 minutos, lo que facilita hacer la caminata en un solo sentido.
 ---
@@ -44,13 +44,13 @@ Ambos pueblos están en la línea de tren de Cinque Terre, así que la mayoría 
 - La Spezia y Levanto son las principales estaciones de acceso si vienes de fuera de la región.
 - No hay acceso para vehículos a este sendero: es solo para ir a pie.
 
-Empezar en Monterosso y terminar en Vernazza es la dirección más habitual, en parte porque la subida inicial desde Monterosso es más gradual que la que te encontrarías atacando el sendero desde el lado de Vernazza.
+Empezar en Monterosso y terminar en Vernazza es la dirección más habitual, en parte porque la subida inicial desde Monterosso es más gradual que la que te encontrarías atacando el sendero desde el lado de Vernazza. En Monterosso, toma Via Corone, ya que el acceso entre Via Servano y la bajada al paseo marítimo cerca del Hotel Porto Roca está cerrado y no se ha anunciado ninguna fecha de reapertura.
 
 ## Qué llevar y qué evitar
 
 Este es un camino de trabajo, no un paseo pavimentado, y el terreno castiga a quien no va preparado.
 
-- Calzado de senderismo o zapatillas de trekking de verdad. Las chanclas y sandalias son un peligro real en los tramos de grava suelta
+- Es obligatorio llevar calzado cerrado con suela antideslizante y con dibujo. Están prohibidos el calzado abierto y las suelas lisas
 - Al menos un litro de agua por persona; no hay un punto fiable para rellenar botellas a mitad de camino
 - Protección solar, ya que largos tramos no tienen ni pizca de sombra
 - Una mochila pequeña en lugar de algo voluminoso, dado lo estrecho y expuesto de algunos tramos
@@ -59,7 +59,7 @@ Evita maletas con ruedas, tacones o cualquier cosa que no estés dispuesto a car
 
 ## Cuándo ir
 
-El sendero está oficialmente abierto las 24 horas del día, todos los días, sin barrera de cierre. Eso no significa que todas las horas sean agradables.
+No hay barrera de cierre, pero las alertas meteorológicas naranjas y rojas conllevan el cierre automático de toda la red de senderos del parque. Eso no significa que todas las horas sean agradables.
 
 Los fines de semana hay mucho movimiento desde media mañana en adelante, con un flujo constante de excursionistas durante todo el día. Entre semana, en cambio, la afluencia disminuye notablemente a última hora de la tarde: una buena franja si quieres las vistas desde la cresta sin cola en los puntos estrechos.
 

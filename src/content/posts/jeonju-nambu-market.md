@@ -1,6 +1,6 @@
 ---
 title: 'Nambu Market: Jeonju Travel Guide (4.0★)'
-description: Nambu Market sits just south of Jeonju's Hanok Village, by the Pungnammun Gate, and it's open daily 6am–10pm. 4.0★ (6,248 reviews). What visitors say, hours, and tips.
+description: Nambu Market sits just south of Jeonju's Hanok Village, by the Pungnammun Gate, and opens daily at 9:30am. 4.0★ (6,248 reviews). What visitors say, hours, and tips.
 country: South Korea
 region: Jeonju
 category: hidden-gem
@@ -16,23 +16,14 @@ gallery: []
 place:
   id: ChIJu6q8_aEkcDURRoFh3-Iz7OI
   name: Nambu Market
-  address: '19-3 Pungnammun 1-gil, Wansan-gu, Jeonju, Jeonbuk State, South Korea'
+  address: 19-3 Pungnammun 1-gil, Wansan-gu, Jeonju, Jeonbuk State, South Korea
   rating: 4
   userRatingsTotal: 6248
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=16351501396578763078&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=16351501396578763078&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 35.8126868
   lng: 127.1468566
   phone: +82 63-284-1344
-  openingHours:
-    - 'Monday: 6:00 AM – 10:00 PM'
-    - 'Tuesday: 6:00 AM – 10:00 PM'
-    - 'Wednesday: 6:00 AM – 10:00 PM'
-    - 'Thursday: 6:00 AM – 10:00 PM'
-    - 'Friday: 6:00 AM – 10:00 PM'
-    - 'Saturday: 6:00 AM – 10:00 PM'
-    - 'Sunday: 6:00 AM – 10:00 PM'
   busyness:
     updated: 2026-08-09T00:00:00.000Z
     weekdayQuiet:
@@ -45,39 +36,25 @@ place:
       - 20
       - 21
     venueId: ven_494f377a492d3368466f52525544636b45615f387136754a496843
+  hoursOmitted: Shops keep their own hours, see the guide
 tags:
   - jeonju
   - local market
-quickAnswer: >-
-  Nambu Market sits just south of Jeonju's Hanok Village, by the Pungnammun
-  Gate, and it's open daily 6am–10pm. Come for produce and side dishes by day,
-  then stick around for the youth night market (Fri–Sat evenings) when food
-  stalls take over. It's calmest around 9–10pm on weekdays; weekend afternoons
-  from 4pm onward get packed, so plan around that.
+quickAnswer: Nambu Market sits just south of Jeonju's Hanok Village, by the Pungnammun Gate, and opens daily at 9:30am. Come for produce and side dishes by day, then stick around for the youth night market from 5pm to midnight on Fridays and Saturdays, when food stalls take over. It's calmest from 9pm to 10pm Monday to Thursday, though shops set their own hours. Weekend afternoons from 4pm onwards get packed, so plan around that.
 faq:
   - q: How do I get to Nambu Market from Jeonju Hanok Village?
-    a: >-
-      It's about a 5-minute walk south from the Hanok Village, right by
-      Pungnammun Gate. No subway is needed — most visitors just walk over.
+    a: It's about a 5-minute walk south from the Hanok Village, right by Pungnammun Gate. No subway is needed — most visitors just walk over.
   - q: What are the opening hours?
-    a: 'Nambu Market is open daily from 6:00 AM to 10:00 PM, including weekends.'
+    a: The regular market opens daily at 9:30am, though individual shops set their own hours and closing days. The separate morning market runs daily from 4am to 9am along Jeonjucheon Stream.
   - q: When is the night market held?
-    a: >-
-      The youth-run night market with street food and craft stalls typically
-      runs Friday and Saturday evenings, layered on top of the regular daytime
-      market.
+    a: The youth-run night market with street food and craft stalls runs from 5pm to midnight on Fridays and Saturdays, alongside the regular daytime market.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays between 9pm and 10pm are the calmest. Weekend afternoons from 4pm
-      to 10pm are the busiest, so avoid that window if you want space to browse.
+    a: Monday to Thursday between 9pm and 10pm is the calmest stretch, though individual shops set their own hours. Weekend afternoons from 4pm to 10pm are the busiest, so avoid that window if you want space to browse.
   - q: How long should I spend there?
-    a: >-
-      Plan for at least an hour to browse the produce section, try a few food
-      stalls, and walk the craft alleys. If you're visiting during the night
-      market, allow two hours or more.
+    a: Plan for at least an hour to browse the produce section, try a few food stalls, and walk the craft alleys. If you're visiting during the night market, allow two hours or more.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-09'
+updatedDate: '2026-12-28'
 ---
 
 ## Why Nambu Market is worth the walk
@@ -106,15 +83,15 @@ Upstairs and in the adjoining alleys, the Nambu Market Youth Mall has repurposed
 
 ## The night market: a different market after dark
 
-On Friday and Saturday evenings, a separate night market spills through the lanes with street-food stalls, performers, and craft tables lit by string lights and paper lanterns. This is when Nambu Market gets loud, crowded, and genuinely festive, closer to a street festival than a grocery run.
+On Fridays and Saturdays from 5pm to midnight, a separate night market spills through the lanes with street-food stalls, performers, and craft tables lit by string lights and paper lanterns. This is when Nambu Market gets loud, crowded, and genuinely festive, closer to a street festival than a grocery run.
 
-If you're only visiting once, an evening on the market's designated night-market days shows a different personality than the same space at 9am.
+If you're only visiting once, an evening on the market's designated night-market days shows a different personality than the same space at 9:30am.
 
 ## When to go
 
-The market runs 6am to 10pm every day of the week, so there's no wrong hour on paper, but the experience shifts hugely by time.
+The regular market opens daily at 9:30am, though individual shops set their own hours and closing days. For an early start, head to the separate morning market along Jeonjucheon Stream, which runs daily from 4am to 9am.
 
-Weekend afternoons from 4pm onward are the busiest stretch, when both regular shoppers and night-market crowds converge. If you want breathing room, weekdays around 9–10pm are consistently the quietest window, once dinner stalls wind down but before full closing.
+Weekends are busiest from 4pm onwards, with night-market crowds joining regular shoppers on Saturdays from 5pm. If you want breathing room, Monday to Thursday from 9pm to 10pm is consistently the quietest window, once dinner stalls wind down, though some shops may already be closed.
 
 Mornings are best for produce shopping and watching vendors set up; evenings are best for eating.
 
@@ -123,10 +100,10 @@ Mornings are best for produce shopping and watching vendors set up; evenings are
 Nambu Market is firmly on the tourist map now, rated well and reviewed by thousands, so don't expect an undiscovered corner. Expect a busy, functioning market that tourists have layered onto, not replaced.
 
 - **Pay in cash where you can.** Many older stalls still prefer it, though card acceptance has grown; small bills make small purchases painless.
-- **Order by pointing or short phrases**, "kongnamul gukbap hana juseyo" (one bean sprout soup, please) goes a long way.
-- **Skip the 4pm–10pm weekend crush** if you dislike crowds; aim for a weekday evening near closing instead, or a quiet weekday morning for shopping.
-- **Don't just browse the food stalls**, the produce and dry-goods section on the ground floor is where the market's real daily rhythm lives.
-- **Bring an appetite, not a itinerary.** This isn't a fifteen-minute photo stop; grazing your way through takes an hour or more.
+- **Order by pointing or using short phrases.** "Kongnamul gukbap hana juseyo" (one bean sprout soup, please) goes a long way.
+- **Skip the 4pm–10pm weekend crush** if you dislike crowds and aim for an evening from Monday to Thursday instead, or a quiet weekday morning from 9:30am for shopping.
+- **Don't just browse the food stalls.** The produce and dry-goods section on the ground floor is where the market's real daily rhythm lives.
+- **Bring an appetite, not an itinerary.** This isn't a fifteen-minute photo stop. Grazing your way through takes an hour or more.
 
 The mistake most visitors make is treating Nambu Market as only a night-market food stop. Come once during the day and once in the evening if you have the time. They're almost different places.
 

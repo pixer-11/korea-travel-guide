@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jaipur-jal-mahal
-srcHash: '9d35bc7e3253'
+srcHash: 'be2d1f021953'
 title: 'Jal Mahal: Guía de Viaje de Jaipur'
 description: Jal Mahal es el "Palacio del Agua" de piedra arenisca roja que parece flotar en medio del lago Man Sagar (Man Sagar Lake), en la carretera de Jaipur a Amer. Se contempla desde la orilla, ya que el interior está cerrado al público.
 quickAnswer: Jal Mahal es el "Palacio del Agua" de piedra arenisca roja que parece flotar en medio del lago Man Sagar (Man Sagar Lake), en la carretera de Jaipur a Amer. Se contempla desde la orilla, ya que el interior está cerrado al público. Abre todos los días de 6am a 6pm, la visita desde la carretera es gratuita, y se ve mejor al amanecer o al atardecer, cuando el lago refleja el palacio y las colinas de Nahargarh brillan detrás. Calcula entre 30 y 45 minutos, y no esperes poder entrar.
@@ -20,7 +20,7 @@ faq:
 
 ## Qué es lo que realmente estás viendo
 
-Jal Mahal se encuentra varado en el lago Man Sagar (Man Sagar Lake), con cinco pisos de piedra arenisca rojiza y detalles en mármol, de los cuales cuatro están sumergidos bajo el nivel del agua y solo el piso superior, con sus chhatris abovedados, queda por encima de la superficie. Fue construido y reconstruido a lo largo del siglo XVIII, en gran parte por iniciativa del Maharajá Madho Singh I, originalmente como pabellón de caza de patos y retiro de placer para la familia real.
+Jal Mahal se encuentra varado en el lago Man Sagar (Man Sagar Lake), con cinco pisos de piedra arenisca rojiza y detalles en mármol, de los cuales cuatro están sumergidos bajo el nivel del agua y solo el piso superior, con sus chhatris abovedados, queda por encima de la superficie. Los cimientos se pusieron en 1699 y Jai Singh II renovó el palacio en el siglo XVIII. En sus orígenes sirvió de pabellón de caza de patos y lugar de recreo para la familia real.
 
 Los chhatris en cada esquina, las delicadas ventanas caladas jharokha y los arcos de estilo rajput se ven perfectamente desde la orilla, y esa es precisamente la gracia. No hay puente, no hay servicio de botes, no hay taquilla para el interior. Aquí se viene a mirar, no a entrar, y una vez que aceptas eso, la visita cobra mucho más sentido.
 

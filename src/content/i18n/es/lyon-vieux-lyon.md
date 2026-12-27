@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lyon-vieux-lyon
-srcHash: 'ef3f6f25af6c'
+srcHash: '311868199195'
 title: 'Vieux Lyon: Guía de viaje'
 description: 'Vieux Lyon es el barrio renacentista en la orilla oeste del Saona, ideal para recorrer a pie en medio día: pasea por las traboules (pasajes ocultos), sube a la basílica de Fourvière en funicular y termina con una cena en un bouchon.'
 quickAnswer: 'Vieux Lyon es el barrio renacentista en la orilla oeste del Saona, ideal para recorrer a pie en medio día: pasea por las traboules (pasajes ocultos), sube a la basílica de Fourvière en funicular y termina con una cena en un bouchon. Ve un día laborable por la mañana para evitar las multitudes, y usa calzado plano: los adoquines y las escaleras son implacables.'
@@ -26,11 +26,11 @@ Es una joya escondida no tanto por ser desconocida —por aquí pasan bastantes 
 
 ## Cómo llegar
 
-El barrio tiene su propia parada de metro, Vieux Lyon (línea D), que te deja justo en el borde de la Place Saint-Jean. También puedes cruzar el Saona a pie desde Presqu'île por el Pont Bonaparte o la Passerelle du Palais de Justice, un paseo de cinco minutos desde Bellecour. Si vienes de la colina de Fourvière, el funicular (que sale cerca de la estación de metro Vieux Lyon, en la línea "Fourvière") hace que el descenso empinado sea sencillo; subir a pie lleva unos 20-25 minutos por la Montée du Gourguillon o por el camino del Jardin du Rosaire.
+El barrio tiene su propia parada de metro, Vieux Lyon (línea D), que te deja justo en el borde de la Place Saint-Jean. También puedes cruzar el Saona a pie desde Presqu'île por el Pont Bonaparte o la Passerelle du Palais de Justice, un paseo de cinco minutos desde Bellecour. Si bajas de la colina de Fourvière, toma el funicular hasta la estación de metro Vieux Lyon. Subir a pie lleva unos 20-25 minutos por la Montée du Gourguillon o por el camino del Jardin du Rosaire.
 
 ## Qué ver y hacer
 
-Empieza por la **Rue Saint-Jean**, la columna vertebral del barrio, y asómate a puertas sin señalizar: aquí es donde se encuentran las famosas *traboules* de Lyon, pasajes cubiertos que permitían a los trabajadores de la seda mover mercancías entre calles sin exponerse a la intemperie. Muchas están abiertas al público durante el día (una placa con el logo rojo y dorado de "traboule" señala las accesibles); el pasaje del número 27 de la Rue Saint-Jean, que conecta con la Rue du Boeuf, es uno de los más fotografiados, con su escalera de caracol (*vis*) visible desde el patio.
+Empieza por la **Rue Saint-Jean**, la columna vertebral del barrio, y busca las puertas señalizadas con una placa roja y dorada con la palabra "traboule": aquí es donde se encuentran las famosas *traboules* de Lyon, pasajes cubiertos que permitían a los trabajadores de la seda mover mercancías entre calles sin exponerse a la intemperie. Muchas están abiertas al público durante el día y una placa roja y dorada con la palabra "traboule" identifica las accesibles. El pasaje que une el número 27 de la Rue Saint-Jean con el número 6 de la Rue des Trois-Maries es uno de los más fotografiados y desde el patio se ve su escalera de caracol. Para llegar a la Rue du Bœuf, entra en la Longue Traboule por el número 54 de la Rue Saint-Jean.
 
 La **Cathédrale Saint-Jean-Baptiste**, en el extremo sur del barrio, combina estilos románico y gótico y alberga un reloj astronómico del siglo XIV que todavía da las horas. Desde su explanada, el **funicular** (parte de la red de transporte público TCL de Lyon) sube hasta la **Basílica de Notre-Dame de Fourvière**, cuyo interior dorado y terraza en lo alto de la colina ofrecen la mejor vista panorámica de los tejados de Lyon y de la confluencia del Ródano y el Saona. Reserva 45 minutos solo para la basílica y el mirador.
 

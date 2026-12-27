@@ -1,6 +1,6 @@
 ---
 title: 'Ferry Building: San Francisco Travel Guide (4.6★)'
-description: The Ferry Building in San Francisco's Embarcadero waterfront is a restored 1898 transit hall now packed with produce stalls, cheese counters, and prepared-food vendors, open daily 6am–10pm. 4.6★ (38,854 reviews). What visitors say, hours, and tips.
+description: The Ferry Building on San Francisco's Embarcadero waterfront is a restored 1898 transit hall now packed with produce stalls, cheese counters, and prepared-food vendors, open 6am to 10pm. 4.6★ (38,854 reviews). What visitors say, hours, and tips.
 country: United States
 region: San Francisco
 category: hidden-gem
@@ -73,38 +73,21 @@ place:
 tags:
   - san francisco
   - local market
-quickAnswer: >-
-  The Ferry Building in San Francisco's Embarcadero waterfront is a restored
-  1898 transit hall now packed with produce stalls, cheese counters, and
-  prepared-food vendors, open daily 6am–10pm. It's very popular, so aim for the
-  early morning hours before 9am to beat the weekend crush that runs 9am–7pm.
-  Tuesdays and Saturdays add the farmers market on the plaza outside.
+quickAnswer: The Ferry Building on San Francisco's Embarcadero waterfront is a restored 1898 transit hall now packed with produce stalls, cheese counters, and prepared-food vendors, open 6am to 10pm. It's very popular, so aim for the early morning hours before 9am to beat the weekend crush that runs 9am–7pm. Tuesdays, Thursdays, and Saturdays add the farmers market on the plaza outside.
 faq:
   - q: What are the Ferry Building's hours?
-    a: >-
-      It's open daily from 6am to 10pm, though individual vendors inside set
-      their own shorter hours within that window.
+    a: It's open from 6am to 10pm daily except Thanksgiving Day and Christmas Day, though individual vendors inside set their own shorter hours within that window.
   - q: When is the quietest time to visit?
-    a: >-
-      Both weekdays and weekends run calmer from 7am onward; the busiest stretch
-      is weekends between 9am and 7pm, so early morning is your best window.
+    a: Both weekdays and weekends run calmer from 7am onward; the busiest stretch is weekends between 9am and 7pm, so early morning is your best window.
   - q: How do I get there without a car?
-    a: >-
-      Take BART or Muni Metro to Embarcadero station, or hop the F-line historic
-      streetcar, which stops right in front. Ferries also dock at the piers
-      behind the building.
+    a: Take BART or Muni Metro to Embarcadero station, or hop the F-line historic streetcar, which stops right in front. Ferries also dock at the piers behind the building.
   - q: Is the farmers market the same as the indoor food hall?
-    a: >-
-      No. The Ferry Plaza Farmers Market sets up outside on the bay side on
-      Tuesdays, Thursdays, and Saturdays, separate from the year-round indoor
-      vendors.
+    a: No. The Ferry Plaza Farmers Market sets up outside on the Embarcadero in front of the building on Tuesdays, Thursdays, and Saturdays, separate from the year-round indoor vendors. On Saturdays it also extends around to the bay side.
   - q: How much time should I plan for a visit?
-    a: >-
-      A quick walk through takes about 20 minutes; most visitors spend closer to
-      an hour browsing and eating.
+    a: A quick walk through takes about 20 minutes; most visitors spend closer to an hour browsing and eating.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-14'
+updatedDate: '2026-12-28'
 ---
 
 ## Inside the 1898 hall
@@ -121,13 +104,13 @@ Vendors line both sides of the central nave, with a mix of grab-and-go counters 
 - A wine and spirits shop with Bay Area labels
 - Bay-facing tables outside for eating with a view of the water
 
-Open daily 6am to 10pm, though individual vendors keep their own shorter hours inside that window; grab-and-go stalls tend to open earliest, sit-down restaurants later.
+The building is open from 6am to 10pm daily except Thanksgiving Day and Christmas Day, though individual vendors keep their own shorter hours inside that window. Grab-and-go stalls tend to open earliest, sit-down restaurants later.
 
 ## Beating the Saturday crush
 
 This is one of San Francisco's most-visited food halls, not a quiet find, so plan around the rush rather than expecting to avoid it. Crowds build steadily from mid-morning and peak on weekends between 9am and 7pm, especially when the farmers market is running outside. Both weekdays and weekends stay comparatively calmer from 7am onward before that late-morning surge hits. Arrive at opening or after the dinner shift starts if you want room to browse without a shoulder in your back.
 
-Tuesdays, Thursdays, and Saturdays bring the Ferry Plaza Farmers Market to the building's bay side, adding fruit, flower, and produce stands to the open-air plaza. Saturday's market is the largest and draws its own separate crowd on top of the indoor hall's regular traffic.
+Tuesdays, Thursdays, and Saturdays bring the Ferry Plaza Farmers Market to the Embarcadero in front of the building, adding fruit, flower, and produce stands to the open-air plaza. Only Saturday's market extends around to the bay side. Saturday's market is the largest and draws its own separate crowd on top of the indoor hall's regular traffic.
 
 ## Getting there and moving through it
 

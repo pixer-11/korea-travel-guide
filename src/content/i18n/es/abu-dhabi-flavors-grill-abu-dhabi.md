@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: abu-dhabi-flavors-grill-abu-dhabi
-srcHash: '6953f4e8d7b5'
+srcHash: '8c8616d4d268'
 title: 'Flavors Grill: dónde comer en Abu Dabi (4,9★)'
 description: Flavors Grill Abu Dabi es una parrilla concurrida y muy bien valorada (4,9 estrellas, más de 39.000 reseñas) situada en Mina Street, en la zona de Mina Zayed / Free Zone 2, cerca del puerto, conocida por sus carnes a la parrilla de carbón y sus fuentes de grill mixto a precios de gama media (nivel de precio ~3).
 quickAnswer: Flavors Grill Abu Dabi es una parrilla concurrida y muy bien valorada (4,9 estrellas, más de 39.000 reseñas) situada en Mina Street, en la zona de Mina Zayed / Free Zone 2, cerca del puerto, conocida por sus carnes a la parrilla de carbón y sus fuentes de grill mixto a precios de gama media (nivel de precio ~3). Conviene ir un día entre semana, cerca de la hora de apertura o a media tarde, para evitar el ajetreo de la cena; si se llega después de las 20:00, es probable tener que compartir mesa o esperar turno.
 faq:
   - q: ¿Hace falta reservar en Flavors Grill Abu Dabi?
-    a: Suele ser un restaurante al que se entra sin reserva previa más que uno que exija reservas formales, aunque, dado su elevado volumen de reseñas, llegar justo a la hora de apertura, tanto para el almuerzo como para la cena, aumenta las probabilidades de conseguir mesa rápido.
+    a: Lo habitual es ir sin reserva, pero si llegas hacia el mediodía para almorzar o hacia las 6 de la tarde para cenar, tendrás más probabilidades de conseguir mesa rápido.
   - q: ¿Cuánto cuesta comer allí?
     a: El nivel de precio indicado corresponde a la gama media (aproximadamente un 3 sobre 4), lo que sugiere que una comida completa con fuente para compartir tiene un precio moderado, ni económico ni de lujo; conviene confirmar los precios vigentes del menú el mismo día, ya que pueden cambiar.
   - q: ¿Cómo se llega a Mina Street / Mina Zayed sin coche propio?
@@ -38,7 +38,7 @@ Con un nivel de precio situado en la gama media, hay que esperar tarifas propias
 
 ## Mejor momento para ir
 
-El almuerzo (aproximadamente entre las 13:00 y las 15:00) y el inicio de la tarde antes de las 19:00 suelen ser momentos más tranquilos que la avalancha de después de las 20:00, cuando un restaurante con tanta afluencia tiene más probabilidades de llenarse. En Abu Dabi el fin de semana va de viernes a sábado, por lo que las noches de jueves y viernes suelen ser las más concurridas; una visita en martes o miércoles es una apuesta más segura si se quiere mesa sin esperar.
+El almuerzo (aproximadamente entre las 13:00 y las 15:00) y el inicio de la tarde antes de las 19:00 suelen ser momentos más tranquilos que la avalancha de después de las 20:00, cuando un restaurante con tanta afluencia tiene más probabilidades de llenarse. En Abu Dabi el fin de semana comprende el sábado y el domingo, y el viernes se trabaja media jornada, por lo que las noches de viernes y sábado suelen ser las más concurridas. Para conseguir mesa sin esperar, es más seguro ir un martes o un miércoles.
 
 Los meses más frescos, de noviembre a marzo, también hacen que las mesas al aire libre (si el restaurante las ofrece) resulten mucho más agradables que durante el calor del verano, época en la que buena parte de la oferta gastronómica de Abu Dabi se traslada a espacios interiores con aire acondicionado.
 

@@ -1,6 +1,6 @@
 ---
 title: 'Wolmi Theme Park: Incheon Travel Guide'
-description: Wolmi Theme Park is a compact, old-school amusement park on Wolmido Island in Incheon's Jung-gu, best reached via Incheon Station (Seoul Subway Line 1) followed by a short taxi or bus ride.
+description: Wolmi Theme Park is a compact, old-school amusement park on Wolmido Island in Incheon's Jemulpo-gu, best reached via Incheon Station (Seoul Subway Line 1) followed by a short taxi or bus ride.
 region: Incheon
 country: South Korea
 category: attraction
@@ -64,7 +64,7 @@ place:
 tags:
   - incheon
   - Wolmido
-quickAnswer: Wolmi Theme Park is a compact, old-school amusement park on Wolmido Island in Incheon's Jung-gu, best reached via Incheon Station (Seoul Subway Line 1) followed by a short taxi or bus ride. Come for a half-day of retro rides, the famous disco pirate ship overlooking the sea, and a sunset stroll along the adjacent Wolmi Culture Street before seafood at nearby Wolmido or Sinpodong. It's especially good for families with young kids and anyone craving a nostalgic, low-key alternative to Seoul's big theme parks.
+quickAnswer: Wolmi Theme Park is a compact, old-school amusement park on Wolmido Island in Incheon's Jemulpo-gu, best reached via Incheon Station (Seoul Subway Line 1) followed by a short taxi or bus ride. Come for a half-day of retro rides, the famous disco pirate ship overlooking the sea, and a sunset stroll along the adjacent Wolmi Culture Street before seafood at nearby Wolmido or Sinpodong. It's especially good for families with young kids and anyone craving a nostalgic, low-key alternative to Seoul's big theme parks.
 faq:
   - q: How do I get to Wolmi Theme Park without a car?
     a: Take Seoul Subway Line 1 or the Suin–Bundang Line to Incheon Station, then a short taxi ride (around 5 minutes) or a local bus to Wolmido. The Wolmi Sea Train, a small monorail that starts beside the station, goes there too, except on Mondays. On foot it's about half an hour.
@@ -77,18 +77,18 @@ faq:
   - q: What else is nearby worth combining with this visit?
     a: Wolmido's seafood restaurant strip is right next to the park, and Incheon Chinatown and Jayu Park near Incheon Station make an easy add-on since they're all close to the same subway stop.
 aiGenerated: true
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
 
-Wolmi Theme Park sits on Wolmido, a small former island (now connected by causeway) just off the Incheon mainland, and it has a different flavor from Korea's mega parks like Everland or Lotte World. It's smaller, older, and unabashedly retro, think classic Viking ships, a Ferris wheel, bumper cars, and a disco pirate ship that spins riders while blasting K-pop, all with sea views.
+Wolmi Theme Park sits on Wolmido, a small former island (now connected by causeway) just off the Incheon mainland, and it has a different flavor from Korea's mega parks like Everland or Lotte World. It's smaller, older and unabashedly retro. Think classic Viking ships, a Ferris wheel, bumper cars and a disco pirate ship that spins riders while blasting K-pop, all with sea views.
 
-With a 4.0 rating across more than 8,000 reviews, it's a well-loved local spot rather than a polished tourist showcase, and that's part of its charm. It's also genuinely cheap and fast to do, most visitors clear the whole park, boardwalk, and a seafood meal in half a day.
+With a 4.0 rating across more than 8,000 reviews, it's a well-loved local spot rather than a polished tourist showcase, and that's part of its charm. It's also genuinely cheap and fast to do. Most visitors fit the whole park, the boardwalk and a seafood meal into half a day.
 
 ## Getting there
 
-The park is at 81 Wolmimunhwa-ro, Jung-gu, Incheon. The easiest approach is via **Incheon Station**, the last stop on **Seoul Subway Line 1** and on the Suin–Bundang Line. From Seoul this is roughly 60–70 minutes from City Hall or Dongdaemun on the subway. Outside the station, take a taxi (about 5 minutes) or the Wolmi Sea Train, a small monorail that runs around Wolmido every day except Monday. On foot it's about half an hour.
+The park is at 81 Wolmimunhwa-ro, Jemulpo-gu, Incheon. The district was called Jung-gu until July 2026. The easiest approach is via **Incheon Station**, the last stop on **Seoul Subway Line 1** and on the Suin–Bundang Line. From Seoul this is roughly 60–70 minutes from City Hall or Dongdaemun on the subway. Outside the station, take a taxi (about 5 minutes) or the Wolmi Sea Train, a small monorail that runs around Wolmido every day except Monday. On foot it's about half an hour.
 
 Local buses also run from Incheon Station toward Wolmido if you'd rather skip the walk. Because the island sits at the mouth of Incheon's old harbor, the walk itself passes fishing boats, dockside seafood stalls, and views toward Incheon Bridge, so budget extra time even if you plan to taxi.
 
@@ -106,10 +106,10 @@ Just beyond the park gates, Wolmi Culture Street is worth 30–45 minutes on its
 
 Weekday afternoons are noticeably quieter than weekends, when the boardwalk and food stalls draw large local crowds, especially families and school groups. Evening is arguably the best time to visit: many rides are lit up after dusk, the sea breeze is more comfortable than midday heat in summer, and the disco pirate ship experience is more dramatic at night. Spring and autumn offer the most comfortable outdoor conditions; midsummer (July–August) brings humidity and occasional monsoon rain, though the water-play areas make more sense then.
 
-Winter is workable for photos and the promenade but expect some rides to have shorter hours or be seasonally closed, confirm current operating days and hours before visiting, since amusement-ride schedules shift more than typical museum hours.
+Winter is workable for photos and the promenade, but expect some rides to have shorter hours or be seasonally closed. Confirm current operating days and hours before visiting, since amusement-ride schedules shift more than typical museum hours.
 
 ## Nearby & tips
 
 Combine the visit with **Wolmido's seafood restaurant row**, a short walk from the park, known for raw fish (hoe) and grilled shellfish with harbor views. Incheon's historic **Chinatown** and the **Jayu Park** area (with views over the harbor and Incheon's modern history exhibits) are a short taxi or bus ride away and pair naturally with a Wolmido afternoon, since both are near Incheon Station.
 
-Bring small cash or a T-money card for individual ride tickets and street food stalls, and check the tide/weather if you plan to walk the outer breakwater, as sea winds can be strong.
+Bring small notes and coins or a T-money card for individual ride tickets and street food stalls, and check the tide and weather if you plan to walk the outer breakwater, as sea winds can be strong.

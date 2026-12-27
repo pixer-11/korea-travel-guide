@@ -1,6 +1,6 @@
 ---
 title: 'Donghwasa: Daegu Travel Guide (4.4★)'
-description: Donghwasa is a large Buddhist temple complex on the slopes of Palgongsan, in Dong-gu on the northern edge of Daegu, best known for its 30-metre Seokjoyaksayeoraebulsang (stone Buddha statue). 4.4★ (2,435 reviews). What visitors say, hours, and tips.
+description: Donghwasa is a large Buddhist temple complex on the slopes of Palgongsan, in Dong-gu on the northern edge of Daegu, best known for its Medicine Buddha, 33 metres tall including its pedestal. 4.4★ (2,435 reviews). What visitors say, hours, and tips.
 country: South Korea
 region: Daegu
 category: attraction
@@ -23,23 +23,14 @@ gallery:
 place:
   id: ChIJLUJU0brjZTURwYRi_gMCi-U
   name: Donghwasa
-  address: '1 Palgongsan-ro 237-gil, Dong-gu, Daegu, South Korea'
+  address: 1 Palgongsan-ro 237-gil, Dong-gu, Daegu, South Korea
   rating: 4.4
   userRatingsTotal: 2435
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=16540316272624305345&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=16540316272624305345&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 35.9929105
   lng: 128.7039968
   phone: +82 53-980-7900
-  openingHours:
-    - 'Monday: Open 24 hours'
-    - 'Tuesday: Open 24 hours'
-    - 'Wednesday: Open 24 hours'
-    - 'Thursday: Open 24 hours'
-    - 'Friday: Open 24 hours'
-    - 'Saturday: Open 24 hours'
-    - 'Sunday: Open 24 hours'
   busyness:
     updated: 2026-08-25T00:00:00.000Z
     weekendBusy:
@@ -53,43 +44,25 @@ place:
       - 16
       - 17
     venueId: ven_552d69434d675f695259775255545a6a726230554a554c4a496843
+  hoursOmitted: Daylight visiting hours vary through the year, see the guide
 tags:
   - daegu
   - historic site
-quickAnswer: >-
-  Donghwasa is a large Buddhist temple complex on the slopes of Palgongsan, in
-  Dong-gu on the northern edge of Daegu, best known for its 30-metre
-  Seokjoyaksayeoraebulsang (stone Buddha statue). It's open 24 hours every day,
-  but weekends between 9am and 6pm draw the biggest crowds, so aim for a weekday
-  morning if you want the grounds quiet. Plan on two to three hours to see the
-  temple halls, the giant Buddha, and the cable car up Palgongsan.
+quickAnswer: Donghwasa is a large Buddhist temple complex on the slopes of Palgongsan, in Dong-gu on the northern edge of Daegu, best known for its Medicine Buddha, 33 metres tall including its pedestal. Plan your visit between 9am and 5pm daily. Weekends draw the biggest crowds, so aim for a weekday morning from 9am if you want the grounds quiet. Plan on two to three hours to see the temple halls and the giant Buddha, with extra time if you want to ride the cable car up Palgongsan.
 faq:
   - q: How do I get to Donghwasa from downtown Daegu?
-    a: >-
-      Take Metro Line 1 to Ayanggyo Station, then transfer to a city bus heading
-      to Palgongsan/Donghwasa (confirm the current route number at the station).
-      By car or taxi, it's roughly a 30–40 minute drive from central Daegu.
+    a: Take Metro Line 1 to Ayanggyo Station, then transfer to a city bus heading to Palgongsan/Donghwasa (confirm the current route number at the station). By car or taxi, it's roughly a 30–40 minute drive from central Daegu.
   - q: What is the entrance fee for Donghwasa?
-    a: >-
-      Admission fees can change, so check current pricing locally before you go;
-      parking near the entrance is paid separately.
+    a: Admission fees can change, so check current pricing locally before you go; parking near the entrance is paid separately.
   - q: When is Donghwasa least crowded?
-    a: >-
-      Weekends from 9am to 6pm are the busiest stretch, especially during cherry
-      blossom and autumn foliage seasons. A weekday morning is your best bet for
-      a quieter visit.
+    a: Weekends are the busiest, especially during cherry blossom and autumn foliage seasons. A weekday morning from 9am is your best bet for a quieter visit.
   - q: How long should I plan to spend at Donghwasa?
-    a: >-
-      Most visitors spend two to three hours exploring the temple halls and the
-      giant stone Buddha, longer if you add the Palgongsan cable car or a hike
-      toward Gatbawi.
+    a: Most visitors spend two to three hours exploring the temple halls and the giant stone Buddha, longer if you add the Palgongsan cable car or a hike toward Gatbawi.
   - q: Is Donghwasa open at night?
-    a: >-
-      The grounds are technically open 24 hours daily, though most visitors come
-      during daylight hours to see the halls and statues clearly.
+    a: Don't count on overnight access. Visiting hours run from sunrise to sunset, and it's best to plan your sightseeing between 9am and 5pm daily.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-02'
+updatedDate: '2026-12-28'
 ---
 ## Why Donghwasa is worth the trip
 
@@ -106,15 +79,14 @@ Driving is easiest if you're staying centrally, and there's paid parking near th
 The path in leads past a stream and through Bongseoru Pavilion before opening onto the main courtyard, anchored by Daeungjeon Hall. Look for:
 
 - **Daeungjeon Hall**, the main worship hall, with intricate dancheong (traditional multicolored) roof paintings
-- **Tongil Daebulsang**, a large seated stone Buddha, built as a monument to Korean reunification, visible from well below the temple
-- **Yaksayeoraebul statue**, a smaller but revered stone Buddha near the older temple grounds
+- **Tongil Yaksayeoraedaebul**, the seated stone Medicine Buddha built as a monument to Korean reunification, 33 metres tall including its pedestal and visible from well below the temple
 - **Palgongsan cable car**, a short walk from the temple, offering mountain views if you want to extend the visit
 
 The contrast between the weathered, centuries-old stonework and the newer reconstructed halls gives the whole complex a layered feel. You're walking through several eras of Korean Buddhism at once, not a single frozen moment.
 
 ## When to go
 
-Donghwasa is open 24 hours daily, which locals mostly use for early sunrise visits or evening walks rather than round-the-clock access. Weekends between 9am and 6pm are consistently the busiest window, especially in spring cherry blossom season and autumn foliage season, when tour buses arrive in numbers.
+Plan your sightseeing between 9am and 5pm daily, within the temple's daylight visiting hours. Weekends are consistently the busiest, especially in spring cherry blossom season and autumn foliage season, when tour buses arrive in numbers.
 
 If your schedule allows it, a weekday morning is the sweet spot, light traffic on the mountain road, fewer tour groups, and softer morning light on the stone Buddha. Autumn (October–November) is particularly striking here, with the maples around the temple grounds turning color against the grey stonework.
 
@@ -122,13 +94,13 @@ If your schedule allows it, a weekday morning is the sweet spot, light traffic o
 
 Donghwasa is a well-known stop on the Daegu temple circuit, not a hidden find, so the way to enjoy it calmly is timing, not secrecy.
 
-- **Avoid weekend afternoons**, Saturday and Sunday afternoons are when the complex is busiest; a weekday visit or early weekend morning avoids the crush.
+- **Avoid weekend afternoons**, when the complex is busiest. Aim for a weekday or a weekend morning from 9am to avoid the crush.
 - **Dress modestly**, shoulders and knees covered, as this is an active place of worship, not just a sightseeing stop.
 - **Keep your voice low** near the halls, and remove shoes if a sign or attendant indicates it for a particular building.
 - **Bring small cash** for candle or incense offerings, though most visitors simply observe rather than participate.
-- **Combine it with the cable car**, most locals treat Donghwasa and the Palgongsan ropeway as a single half-day outing rather than separate trips.
+- **Combine it with the cable car.** Most locals treat Donghwasa and the Palgongsan ropeway as a single half-day outing rather than separate trips.
 - **Skip the main gate photo queue** by walking a little further into the second courtyard, where the crowds thin out noticeably.
 
 ## Nearby to extend your visit
 
-Palgongsan Provincial Park stretches well beyond the temple, with hiking trails leading toward Gatbawi, another rock-carved Buddha statue perched near a mountain summit, popular with hikers seeking good fortune before exams. If you have a full day, pairing Donghwasa's low-elevation temple grounds with a hike toward Gatbawi gives a good sense of why Palgongsan matters so much to Daegu's identity, both religious and geographic.
+Palgongsan National Park stretches well beyond the temple, with hiking trails leading toward Gatbawi, another rock-carved Buddha statue perched near a mountain summit, popular with hikers seeking good fortune before exams. If you have a full day, pairing Donghwasa's low-elevation temple grounds with a hike toward Gatbawi gives a good sense of why Palgongsan matters so much to Daegu's identity, both religious and geographic.

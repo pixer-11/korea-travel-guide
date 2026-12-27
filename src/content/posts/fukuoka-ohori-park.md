@@ -59,7 +59,7 @@ faq:
     a: Fukuoka Art Museum sits right on the park's edge, and the ruins of Fukuoka Castle in adjoining Maizuru Park are an easy walk away, making all three doable in a single half-day outing.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
@@ -72,17 +72,17 @@ The park's design nods to Hangzhou's West Lake in China, and three small islands
 
 The park sits between Fukuoka Castle ruins (Maizuru Park) and the Fukuoka Art Museum, making it easy to fold into a half-day covering all three. The nearest subway stop is **Ohorikoen Station** on the Fukuoka City Subway Kuko (Airport) Line, a short walk from the lake's edge. The ride from Tenjin is two stops, under 10 minutes. **Tojinmachi Station**, one stop further on the same line, is handier for the western side of the lake.
 
-If you're walking from Tenjin instead, it's roughly 20-25 minutes on foot through the castle ruins area, which is a pleasant way to link the two sites. Driving is possible, there's parking near the park, but subway is simpler given central Fukuoka's one-way streets.
+If you're walking from Tenjin instead, it's roughly 20-25 minutes on foot through the castle ruins area, which is a pleasant way to link the two sites. Driving is possible and there's parking near the park, but the subway is simpler given central Fukuoka's one-way streets.
 
 ## What to see and do
 
 The signature activity is the **lakeside loop path**, a flat, paved circuit of a bit under 2km that's popular with joggers, dog-walkers, and families on bicycles, especially at dawn and dusk. Budget 30-40 minutes for a full lap at a relaxed pace.
 
-**Boat rentals** are the park's other draw, pedal boats and rowboats let you get out onto the water itself rather than just around it, and it's a favorite with kids and couples alike. Boats typically operate during daytime hours in fair weather; expect a modest per-30-minute fee, though confirm current pricing on-site since it can shift seasonally.
+**Boat rentals** are the park's other draw. Pedal boats and rowing boats let you get out onto the water itself and are popular with kids and couples alike. Boats typically operate during daytime hours in fair weather; expect a modest per-30-minute fee, though confirm current pricing on-site since it can shift seasonally.
 
 Don't skip the **Ohori Park Japanese Garden**, a traditional landscape garden with a separate paid admission tucked into one corner of the park. It's compact but well-kept, with a teahouse, koi pond, and raked-gravel details that reward a slow 20-minute walk-through.
 
-For culture, the **Fukuoka Art Museum** sits adjacent to the park's western edge, housing modern and contemporary works alongside pieces by Salvador Dalí and Joan Miró; it's an easy add-on if museums appeal. History-minded visitors can continue on to the **ruins of Fukuoka Castle** in neighboring Maizuru Park, where stone walls and turret foundations remain, plus good elevated views over the lake.
+For culture, the **Fukuoka Art Museum** sits on the south side of the park, housing modern and contemporary works alongside pieces by Salvador Dalí and Joan Miró. It's an easy add-on if museums appeal. History-minded visitors can continue on to the **ruins of Fukuoka Castle** in neighboring Maizuru Park, where stone walls and turret foundations remain, plus good elevated views over the lake.
 
 For food, there's a lakeside **coffee shop/café** right on the water where you can rest with a drink overlooking the boats, a convenient midpoint if you're doing the full loop.
 
@@ -90,7 +90,11 @@ For food, there's a lakeside **coffee shop/café** right on the water where you 
 
 **Spring (late March–early April)** is peak season: the park is one of Fukuoka's better cherry blossom spots, with sakura lining sections of the path and drawing hanami picnickers. **Autumn** brings turning foliage around the lake, also worth the trip. Early morning (before 8am) or early evening near sunset are the most atmospheric times year-round, avoiding both midday heat in summer and the after-work crowds.
 
-The park is free and open-air, so it's accessible any day; only the Japanese Garden and boat rentals have their own hours and possible closures, generally in the early-to-late afternoon window.
+The park is free and open-air, so it's accessible any day, but the Japanese Garden, the art museum and the boats keep their own hours.
+
+- **Japanese Garden:** 9am to 6pm from May to September and 9am to 5pm from October to April, with last admission 15 minutes before closing. Closed on Mondays, or the next day if Monday is a holiday, and from 29 December to 3 January
+- **Fukuoka Art Museum:** closed on Mondays, or the next weekday if Monday is a holiday, and from 28 December to 4 January
+- **Boats:** from 11am on weekdays and 10am on weekends and holidays. Last bookings are at 5:30pm from April to August and about an hour before sunset from September to March
 
 ## Nearby & tips
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: central-central-mid-levels-escalators
-srcHash: 'beaba654d3dd'
+srcHash: '70d16e1091d6'
 title: 'Escaleras Mecánicas Central-Mid-Levels: Guía de Viaje (4.1★)'
 description: 'Las Escaleras Mecánicas Central-Mid-Levels son el sistema de escaleras mecánicas cubiertas al aire libre más largo del mundo: 800 metros de escaleras y pasillos rodantes que suben desde Central, atraviesan Soho y llegan hasta Mid-Levels. 4.1★ (10,737 reseñas). Lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'Las Escaleras Mecánicas Central-Mid-Levels son el sistema de escaleras mecánicas cubiertas al aire libre más largo del mundo: 800 metros de escaleras y pasillos rodantes que suben desde Central, atraviesan Soho y llegan hasta Mid-Levels. Funcionan cuesta abajo de 6 a 10 a. m. y cuesta arriba de 10:20 a. m. a medianoche, son gratuitas y el recorrido completo dura unos 20 minutos. Los fines de semana de 10 a. m. a 8 p. m. concentran la mayor afluencia, así que un paseo temprano por la mañana o por la noche resulta más tranquilo.'
@@ -28,9 +28,9 @@ Hoy en día es turístico, sin duda, pero sigue siendo un recorrido junto a ofic
 
 ## Cómo llegar
 
-Comienza en el extremo de Central, cerca de Jubilee Street y el edificio de Central Market. La estación de MTR más cercana es Central Station, con salidas hacia Queen's Road Central y Des Voeux Road.
+Para subir a partir de las 10:20, comienza en el extremo de Central, cerca de Jubilee Street y del edificio de Central Market. Para bajar antes de las 10:00, comienza en Conduit Road, en Mid-Levels. La estación de MTR más cercana es Central Station, con salidas hacia Queen's Road Central y Des Voeux Road.
 
-Desde allí caminas una breve cuadra cuesta arriba hasta la primera entrada de la escalera mecánica. El sistema atraviesa Soho y Wing Wah Lane antes de terminar cerca de Conduit Road, en Mid-Levels.
+Desde allí caminas una breve cuadra cuesta arriba hasta la primera entrada de la escalera mecánica. El sistema atraviesa Soho por Cochrane Street y Hollywood Road, pasa luego por Robinson Road y termina en Conduit Road, en Mid-Levels.
 
 La señalización es mínima: solo sigue el pasillo cubierto y deja que las escaleras móviles te lleven hacia arriba.
 
@@ -51,7 +51,7 @@ Las escaleras funcionan de 6 a. m. a medianoche todos los días, pero el sentido
 
 Los fines de semana entre las 10 a. m. y las 8 p. m. son el tramo más concurrido, con visitantes aglomerándose en los puntos de fotos y las entradas. Fuera de ese horario y del pico entre semana de 11 a. m. a 3 p. m., el ambiente es notablemente más tranquilo tanto entre semana como los fines de semana.
 
-Si buscas el sistema casi vacío, súbete temprano por la mañana o después de la cena, cuando los letreros de neón sobre Wing Wah Lane ya están encendidos pero las multitudes han disminuido.
+Si quieres encontrar las escaleras casi vacías, súbete temprano por la mañana o después de cenar, cuando las luces de los restaurantes de Soho están encendidas pero ya hay menos gente.
 
 ## Cómo visitarlo como un local
 
@@ -67,4 +67,4 @@ Las noches, ya oscurecido, están infravaloradas: las luces de los restaurantes 
 
 Lleva una capa ligera incluso en verano: los tramos cubiertos canalizan el aire acondicionado de los edificios cercanos y puede sentirse más fresco que en la calle.
 
-El recorrido completo toma unos 20 minutos sin paradas, pero calcula una o dos horas si quieres explorar Soho, el Man Mo Temple o Central Market en el camino. Las personas en silla de ruedas o con cochecitos pueden usarlo cómodamente, ya que está diseñado para el tráfico peatonal diario sin vehículos, no para autobuses turísticos.
+El recorrido completo toma unos 20 minutos sin paradas, pero calcula una o dos horas si quieres explorar Soho, el Man Mo Temple o Central Market en el camino. El sistema consta de escaleras mecánicas con peldaños y escaleras fijas al lado, por lo que no es apto para sillas de ruedas ni cochecitos de bebé. En ese caso, sube en taxi o autobús.

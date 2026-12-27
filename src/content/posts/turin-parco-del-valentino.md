@@ -68,52 +68,36 @@ place:
 tags:
   - turin
   - park
-quickAnswer: >-
-  Parco del Valentino in Turin is the city's largest riverside park, open 24
-  hours daily along the Po, and it's calmest on weekday and weekend mornings
-  between 7am and 9am. Come for the medieval-style Borgo Medievale, the
-  neo-baroque Valentino Castle, and the botanical rock garden; avoid weekend
-  afternoons from noon to 11pm when it's packed.
+quickAnswer: Parco del Valentino in Turin is the city's largest riverside park, open 24 hours daily along the Po, and it's calmest on weekday and weekend mornings between 7am and 9am. Come for the neo-baroque Valentino Castle and the botanical rock garden, and avoid weekend afternoons from noon to 11pm when it's packed. The Borgo Medievale and its Rocca are closed for redevelopment.
 faq:
   - q: How do I get to Parco del Valentino from central Turin?
-    a: >-
-      Walk about 15-20 minutes from Porta Nuova train station, or take a tram
-      along Corso Vittorio Emanuele II to stops near Corso Massimo d'Azeglio.
+    a: Walk about 15-20 minutes from Porta Nuova train station, or take a tram along Corso Vittorio Emanuele II to stops near Corso Massimo d'Azeglio.
   - q: When is the quietest time to visit?
-    a: >-
-      Both weekdays and weekends are calmest between 7am and 9am. Try to avoid
-      weekend afternoons from noon to 11pm, when it's busiest.
+    a: Both weekdays and weekends are calmest between 7am and 9am. Try to avoid weekend afternoons from noon to 11pm, when it's busiest.
   - q: Is there an entrance fee?
-    a: >-
-      The park itself is free and open 24 hours. Some sections of the Borgo
-      Medievale may charge admission, so check current prices before visiting.
+    a: The park itself is free and open 24 hours. The Borgo Medievale and its Rocca are closed for redevelopment, with no confirmed date for full reopening.
   - q: How much time should I set aside?
-    a: >-
-      Plan for 1.5 to 2 hours to see the castle exterior, Borgo Medievale, rock
-      garden, and a stretch of the riverside path.
+    a: Plan for 1.5 to 2 hours to see the castle exterior, rock garden, and a stretch of the riverside path.
   - q: What's nearby if I want to extend the visit?
-    a: >-
-      The Murazzi embankment lies just north along the river, a popular spot for
-      evening walks, and Piazza Vittorio Veneto sits at the park's edge with
-      cafes and river views.
+    a: The Murazzi embankment lies just north along the river, a popular spot for evening walks, and Piazza Vittorio Veneto sits at the park's edge with cafes and river views.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-27'
+updatedDate: '2026-12-28'
 ---
 You enter from Corso Massimo d'Azeglio and the traffic noise drops away almost immediately. Plane trees and horse chestnuts, some over a century old, arch over gravel paths that trace the curve of the Po river. Rowing crews slice past below the embankment; joggers and cyclists share the same wide lanes without much friction.
 
 ## Castello del Valentino and the Borgo Medievale
 
-The castle anchors the park's northern end, a French-inspired brick and stone residence built for Turin's royal family in the 1600s. It now houses the university's architecture faculty, so the interior is off-limits to casual visitors, but the riverfront facade and formal gardens are worth the walk. Further south sits the Borgo Medievale, a full reconstruction of a 15th-century village built for the 1884 General Italian Exhibition. Its fortified walls, working courtyard, and small church make it feel older than it is, though it's barely 140 years old.
+The castle anchors the park's northern end, a French-inspired brick and stone residence built for Turin's royal family in the 1600s. It now houses the university's architecture faculty, so the interior is off-limits to casual visitors, but the riverfront facade and formal gardens are worth the walk. Further south sits the Borgo Medievale, a full reconstruction of a 15th-century village built for the 1884 General Italian Exhibition. Its fortified walls, courtyard, and small church make it feel older than it is, though it's barely 140 years old. The village and its Rocca are closed for redevelopment, with no confirmed date for full reopening.
 
 ## The rock garden and river paths
 
 Near the castle, a small rock garden (giardino roccioso) packs alpine plants and a pond into a tight, shaded pocket, a good five-minute detour off the main paths. The riverside promenade runs the length of the park and connects to the Murazzi embankment further north, popular at dusk. Benches face the water in stretches, and in warmer months you'll see paddle-boarders and rowing club members using the same stretch of river.
 
-- Enter near Piazza Vittorio Veneto or from Corso Massimo d'Azeglio for the castle and Borgo Medievale
+- Enter near Piazza Vittorio Veneto or from Corso Massimo d'Azeglio for the castle
 - Allow 1.5 to 2 hours to cover castle grounds, rock garden, and river path at an easy pace
 - Nearest transit: Porta Nuova train station, then a 15-20 minute walk, or tram lines running along Corso Vittorio Emanuele II
-- Free to enter; the Borgo Medievale's interior sections may charge separately, so confirm current admission before going
+- The park is open 24 hours, but the Borgo Medievale and its Rocca are closed to visitors
 
 ## How to visit like a local
 

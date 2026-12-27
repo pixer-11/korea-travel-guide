@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: incheon-chinatown
-srcHash: '4280fceca4a2'
+srcHash: '0839c861b07c'
 title: El Barrio Chino de Incheon
 description: 'El Barrio Chino de Incheon está justo a la salida de la estación de Incheon (Línea 1, Salida 1) y es ideal para una excursión de medio día: recorre la cuesta de Chinatown-ro bordeada de faroles rojos, come jajangmyeon (fideos con salsa de judía negra) en alguno de los restaurantes chinos de toda la vida, y luego sube al Parque Jayu (de la Libertad) y baja hacia las calles históricas del Puerto Abierto y el callejón de murales de Wangbimarosugil.'
-quickAnswer: 'El Barrio Chino de Incheon está justo a la salida de la estación de Incheon (Línea 1, Salida 1) y es ideal para una excursión de medio día: recorre la cuesta de Chinatown-ro bordeada de faroles rojos, come jajangmyeon (fideos con salsa de judía negra) en alguno de los restaurantes chinos de toda la vida, y luego sube al Parque Jayu (de la Libertad) y baja hacia las calles históricas del Puerto Abierto y el callejón de murales de Wangbimarosugil. Ve un día de semana por la tarde para evitar las aglomeraciones de grupos turísticos, y calcula entre 3 y 4 horas incluyendo la comida.'
+quickAnswer: 'El Barrio Chino de Incheon está justo a la salida de la estación de Incheon (Línea 1, Salida 1) y es ideal para una excursión de medio día: recorre la cuesta de Chinatown-ro bordeada de faroles rojos, come jajangmyeon (fideos con salsa de judía negra) en alguno de los restaurantes chinos de toda la vida, y luego sube al Parque Jayu (de la Libertad) y baja hacia las calles históricas del Puerto Abierto y el callejón de murales de Wangbimarosugil. Ve un día de semana por la tarde para evitar las aglomeraciones de grupos turísticos y calcula entre 3 y 4 horas incluyendo la comida, más un tiempo adicional para recorrer el barrio histórico del Puerto Abierto.'
 faq:
   - q: ¿Cómo llego al Barrio Chino de Incheon desde Seúl?
     a: Toma la Línea 1 de metro hasta la estación de Incheon (la última parada) y sal por la Salida 1, que lleva directamente a la puerta del Barrio Chino. Desde el centro de Seúl el trayecto dura entre 60 y 75 minutos.
@@ -40,7 +40,7 @@ Sigue cuesta arriba y llegarás a la Calle de Murales de Samgukji (Samgukji Mura
 
 En la cima de la colina se encuentra el Parque Jayu (de la Libertad), el primer parque público de estilo occidental de Corea, inaugurado en 1888. Alberga una estatua del general Douglas MacArthur que conmemora el Desembarco de Incheon de 1950, y desde el mirador del parque se ve con claridad el puerto y el Mar Amarillo: un buen lugar para entender por qué este enclave fue tan importante estratégica y comercialmente.
 
-Al otro lado del Barrio Chino, baja hacia la zona histórica del Puerto Abierto de Incheon (Incheon Open Port Modern History, en Jung-gu), donde se conservan antiguos bancos y casas comerciales japonesas de principios del siglo XX, algunos convertidos hoy en pequeños museos sobre la historia portuaria de Incheon y las concesiones extranjeras de la era Joseon.
+Al otro lado del Barrio Chino, baja hacia la zona histórica del Puerto Abierto de Incheon (Incheon Open Port Modern History, en Jemulpo-gu), donde se conservan antiguos bancos y casas comerciales japonesas de principios del siglo XX, algunos convertidos hoy en pequeños museos sobre la historia portuaria de Incheon y las concesiones extranjeras de la era Joseon.
 
 ## Cuándo ir y cuánto tiempo dedicarle
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cameron-highlands-cactus-valley
-srcHash: '4bebcccf2054'
+srcHash: '42507d26c317'
 title: 'Cactus Valley: Guía de viaje de Cameron Highlands (4.0★)'
 description: Cactus Valley es un jardín escalonado en la ladera de una colina en Brinchang, repleto de cactus, fucsias y puestos de fruta, abierto todos los días de 8:00 a 18:00. 4.0★ (1,356 reseñas). Qué dicen los visitantes, horarios y consejos.
 quickAnswer: Cactus Valley es un jardín escalonado en la ladera de una colina en Brinchang, repleto de cactus, fucsias y puestos de fruta, abierto todos los días de 8:00 a 18:00. Ve justo a la apertura (es más tranquilo de 8:00 a 10:00 tanto entre semana como los fines de semana) y evita la avalancha de 11:00 a 17:00 los fines de semana. Calcula una hora, usa calzado con buen agarre para las pendientes y lleva efectivo para los puestos de fruta.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cómo se llega a Cactus Valley?
     a: Se encuentra en Pekan Lama, en las afueras de la ciudad de Brinchang. La mayoría de los visitantes llegan en auto de alquiler, taxi, o como parada en un tour de día por Cameron Highlands; el estacionamiento es en la calle y se llena de furgonetas de tours hacia media mañana.
   - q: ¿Qué hay cerca para combinar con una visita?
-    a: Es fácil combinarlo con otras granjas de la zona de Brinchang, como granjas de fresas, y el mercado nocturno de Brinchang, ya que las atracciones aquí se agrupan a poca distancia en auto unas de otras.
+    a: Es fácil combinarlo con otras granjas de la zona de Brinchang, como las de fresas, ya que las atracciones están a pocos minutos en auto unas de otras. Si quieres incluir el mercado nocturno de Golden Hills, comprueba dónde se celebra antes de ir, ya que se ha anunciado su traslado a Kea Farm.
 ---
 
 ## Por qué vale la pena la parada en Cactus Valley
@@ -59,7 +59,7 @@ Cactus Valley es conocido y atrae un tráfico constante de tours, así que no es
 - Usa calzado cerrado con buen agarre; los senderos escalonados se vuelven resbaladizos después de la neblina o lluvia nocturna.
 - Vale la pena llevar algo de efectivo, ya que los puestos más pequeños de la ladera no siempre aceptan tarjeta.
 - Si quieres comprar un cactus para llevarte a casa, revisa primero las normas de importación de plantas de tu país; algunas variedades no pueden cruzar fronteras.
-- Trátalo como una parada más en un recorrido junto con la cercana Big Red Strawberry Farm y el mercado nocturno de Brinchang, más que como un destino de medio día por sí solo.
+- Trátalo como una parada más en un recorrido que incluya la cercana Big Red Strawberry Farm, más que como un destino de medio día por sí solo. Antes de ir al mercado nocturno de Golden Hills, comprueba si ya se ha trasladado al recinto del bazar de Kea Farm.
 - Fotografía las terrazas desde el sendero inferior mirando hacia arriba — captura mejor el efecto escalonado que las tomas hechas desde arriba hacia abajo.
 
 La mayoría de los visitantes combina Cactus Valley con otras granjas de la zona de Brinchang en una sola mañana, ya que las atracciones se agrupan a pocos minutos en auto unas de otras. Mantén las expectativas modestas: es una parada agradable y fotogénica, no un jardín botánico para todo el día, y los locales lo valoran en consecuencia — consistentemente decente, rara vez descrito como imperdible.

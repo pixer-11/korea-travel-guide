@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: jordan-australia-dairy-company
-srcHash: '63508e179473'
+srcHash: 'e583474e8c2c'
 title: 'Australia Dairy Company: dónde comer en Jordan (4,0★)'
-description: 'Australia Dairy Company, en Jordan, es un legendario cha chaan teng célebre por su tembloroso omelette de claras al vapor, sus sedosos huevos revueltos sobre tostada y un personal que se mueve rápido y espera lo mismo de ti. 4,0★ (6.673 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Australia Dairy Company, en Jordan, es un legendario cha chaan teng célebre por su tembloroso omelette de claras al vapor, sus sedosos huevos revueltos sobre tostada y un personal que se mueve rápido y espera lo mismo de ti. Abre de 7:30 a 22:00 todos los días excepto los jueves, y siempre está lleno, así que conviene ir justo a la apertura o a media tarde para esquivar lo peor de la cola. Hay mesas compartidas, se paga sobre todo en efectivo y la cuenta se mantiene claramente económica.
+description: 'Australia Dairy Company, en Jordan, es un legendario cha chaan teng célebre por su tembloroso pudin de leche al vapor, sus sedosos huevos revueltos sobre tostada y un personal que se mueve rápido y espera lo mismo de ti. 4,0★ (6.673 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: Australia Dairy Company, en Jordan, es un legendario cha chaan teng célebre por su tembloroso pudin de leche al vapor, sus sedosos huevos revueltos sobre tostada y un personal que se mueve rápido y espera lo mismo de ti. Abre de 7:30 a 22:00 todos los días excepto los jueves, y siempre está lleno, así que conviene ir justo a la apertura o a media tarde para esquivar lo peor de la cola. Hay mesas compartidas, se paga sobre todo en efectivo y la cuenta se mantiene claramente económica.
 faq:
   - q: ¿Cuál es el plato imprescindible en Australia Dairy Company?
-    a: El omelette de claras al vapor sobre arroz es el pedido estrella, junto con los huevos revueltos sobre tostada y una tetera de té con leche al estilo de Hong Kong.
+    a: El plato salado estrella son los huevos revueltos sobre tostada, acompañados de un pudin dulce de claras y leche al vapor y una tetera de té con leche al estilo de Hong Kong.
   - q: ¿Cuál es el horario de apertura?
     a: Abre de 7:30 a 22:00 todos los días excepto los jueves, cuando cierra por completo; conviene comprobarlo antes de planear la visita.
   - q: ¿Cuándo conviene ir para evitar el gentío?
@@ -22,16 +22,15 @@ faq:
 
 El olor del local llega antes que la carta. Mantequilla chisporroteando en la plancha, leche condensada removiéndose en el té, el traqueteo de los platos de acero inoxidable sobre las mesas de fórmica. Australia Dairy Company lleva así desde los años sesenta en Parkes Street, y la cola que serpentea por la acera casi todas las mañanas demuestra que el ritmo no ha bajado ni un poco.
 
-Este es un cha chaan teng en su forma más pura y despojada: luces fluorescentes, ninguna decoración digna de mención y una carta que no ha necesitado actualizarse en décadas. Lo que mantiene este ritmo es la constancia: las mismas claras al vapor, los mismos huevos revueltos, repetidos miles de veces al día.
+Este es un cha chaan teng en su forma más pura y despojada: luces fluorescentes, ninguna decoración digna de mención y una carta que no ha necesitado actualizarse en décadas. Lo que mantiene este ritmo es la constancia con la que preparan el mismo pudin de leche al vapor y los mismos huevos revueltos miles de veces al día.
 
 ## Qué pedir
 
-El plato por el que la gente cruza la ciudad es el omelette de claras al vapor, una nube pálida y temblorosa de huevo sobre arroz que parece sencilla pero sabe distinto a todo lo demás del barrio. Para acompañarlo:
+La gente cruza la ciudad por los huevos revueltos sobre una gruesa tostada de pan blanco, con la mantequilla que se derrite y empapa la miga. Puedes acompañarlos con lo siguiente.
 
-- Huevos revueltos sobre tostada de pan blanco grueso, con la mantequilla derritiéndose en la miga
 - Una tetera de té con leche, lo bastante fuerte como para cortar el dulzor
 - Macarrones en caldo con jamón, el clásico combo de desayuno que se pide a cualquier hora
-- Pudin de leche al vapor de postre, si queda hueco
+- Pudin dulce de claras y leche al vapor de postre, si te queda hueco
 
 Las raciones son generosas para el precio, y toda la comida se mantiene claramente económica incluso para los estándares de un cha chaan teng en Hong Kong.
 

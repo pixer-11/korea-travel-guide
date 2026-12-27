@@ -1,9 +1,6 @@
 ---
 title: 'Parc de la Tête d''Or: Lyon Travel Guide'
-description: >-
-  Parc de la Tête d'Or is Lyon's 117-hectare green lung in the 6th
-  arrondissement, free to enter daily from 6:30am to 10:30pm, with a lake,
-  botanical garden, rose garden and free zoo.
+description: Parc de la Tête d'Or is Lyon's 117-hectare green lung in the 6th arrondissement, free to enter daily from 6:30am, with a lake, botanical garden, rose garden and free zoo.
 country: France
 region: Lyon
 category: hidden-gem
@@ -19,36 +16,25 @@ gallery: []
 place:
   id: ChIJRSpfGOvq9EcRPFTYvmRr9Q4
   name: Parc de la Tête d'Or
-  address: 'Boulevard des Belges, 69006 Lyon, France'
+  address: Boulevard des Belges, 69006 Lyon, France
   rating: 4.6
   userRatingsTotal: 61289
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=1077885766267851836&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=1077885766267851836&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 45.775597499999996
   lng: 4.8504688
   phone: +33 4 72 10 30 30
-  openingHours:
-    - 'Monday: 6:30 AM – 10:30 PM'
-    - 'Tuesday: 6:30 AM – 10:30 PM'
-    - 'Wednesday: 6:30 AM – 10:30 PM'
-    - 'Thursday: 6:30 AM – 10:30 PM'
-    - 'Friday: 6:30 AM – 10:30 PM'
-    - 'Saturday: 6:30 AM – 10:30 PM'
-    - 'Sunday: 6:30 AM – 10:30 PM'
   busyness:
     updated: 2026-07-31T00:00:00.000Z
     weekdayQuiet:
       - 7
       - 8
       - 9
-      - 21
     weekdayBusy: []
     weekendQuiet:
       - 7
       - 8
       - 9
-      - 21
     weekendBusy:
       - 13
       - 14
@@ -58,10 +44,11 @@ place:
       - 18
       - 19
     venueId: ven_34513972526d76595446505263453971764f47667053524a496843
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - lyon
   - hidden gem
-quickAnswer: Parc de la Tête d'Or is Lyon's 117-hectare green lung in the 6th arrondissement, free to enter daily from 6:30am to 10:30pm, with a lake, botanical garden, rose garden and free zoo. It's genuinely popular with over 60,000 reviews, so aim for a morning visit. Weekends stay calm from 7am but fill up hard between 1pm and 8pm. Budget two to three hours to loop the lake, wander the rose garden, and see the animals.
+quickAnswer: Parc de la Tête d'Or is Lyon's 117-hectare green lung in the 6th arrondissement, free to enter daily from 6:30am, with a lake, botanical garden, rose garden and free zoo. It closes at 8:30pm from 15 October to 14 April and at 10:30pm from 15 April to 14 October. It's genuinely popular with over 60,000 reviews, so aim for a morning visit. Weekends stay calm from 7am but fill up hard between 1pm and 8pm. Budget two to three hours to loop the lake, wander the rose garden, and see the animals.
 faq:
   - q: Is Parc de la Tête d'Or free to visit?
     a: Yes, entry to the park and its zoo is free. The rowboat rentals and mini-golf inside charge a small fee, but there's no admission ticket for the park itself.
@@ -72,10 +59,10 @@ faq:
   - q: How long should I plan to spend there?
     a: Two to three hours covers a relaxed loop of the lake, rose garden, and zoo. Walking the park end to end without stopping takes about 25 minutes, so budget extra time for the gardens and animals.
   - q: What time does the park open and close?
-    a: It's open every day from 6:30am to 10:30pm, with no variation by day of the week — reliable for an early walk or an evening stroll after dinner.
+    a: The park opens daily at 6:30am and closes at 8:30pm from 15 October to 14 April and at 10:30pm from 15 April to 14 October. Last admission is at 8:15pm in winter and 10:15pm in summer.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-28'
 ---
 ## Why go
 
@@ -91,22 +78,22 @@ Several entrances ring the park (Porte des Enfants du Rhône, Porte du 8 Mai 194
 
 ## What to see and do
 
-Start at the lake, the park's centrepiece, where you can rent a rowboat in the warmer months and watch the resident swans glide past joggers on the shore path. The rose garden (Jardin des Roses) holds around 100,000 rose bushes across hundreds of varieties, and it peaks dramatically in late May and June when the beds are in full bloom.
+Start at the lake, the park's centrepiece, where you can rent a rowboat in the warmer months and watch the resident swans glide past joggers on the shore path. The international rose garden holds around 30,000 rose bushes across 350 varieties, and it peaks dramatically in late May and June when the beds are in full bloom.
 
-The botanical garden, one of the largest in France, has greenhouses worth ducking into for orchids and tropical plants regardless of season. The park's zoo (free to enter, unusual for a European city zoo of this size) houses giraffes, lions, and a large aviary, and it's a genuine draw for families rather than an afterthought bolted onto the greenery.
+The botanical garden, one of the largest in France, has greenhouses worth ducking into for orchids and tropical plants regardless of season. From 15 October to 14 April the garden closes at 5pm and the greenhouses at 4:30pm. From 15 April to 14 October the garden closes at 6pm and the greenhouses at 5:30pm, or 5pm on Sundays and public holidays. The park's free zoo has giraffes and a large aviary, and it's a genuine draw for families rather than an afterthought bolted onto the greenery.
 
-Scattered through the grounds you'll also find a mini-golf course, pony rides for kids, and the 19th-century Grand Ballon railings near the main entrance, an old iron gate that hints at the park's Second Empire origins.
+Scattered through the grounds you'll also find a mini-golf course and the 19th-century Grand Ballon railings near the main entrance, an old iron gate that hints at the park's Second Empire origins.
 
 ## When to go
 
-The park keeps early-morning-to-evening hours daily, so early mornings and evenings both work well if you want the paths closer to empty. Typical foot-traffic data shows both weekdays and weekends stay calm from 7am through into the evening, but weekend afternoons are a different story: crowds build steadily and peak between 1pm and 8pm, when the lawns by the lake fill with picnicking families and the paths around the zoo get genuinely congested.
+The park keeps early-morning-to-evening hours daily, so early mornings and evenings both work well if you want the paths closer to empty. Weekdays stay calm from morning to evening. Weekends are quiet only early in the day: crowds build steadily and peak between 1pm and 8pm, when the lawns by the lake fill with picnicking families and the paths around the zoo get genuinely congested.
 
 If you can, visit on a weekday morning or aim for a weekend arrival before noon. Spring brings the rose garden into bloom, autumn turns the plane trees gold, and even in winter the park stays open and walkable, just quieter and starker.
 
 ## How to visit like a local
 
-This is one of the most-visited green spaces in Lyon, not a quiet corner, so the smart move is timing rather than secrecy. Come early, 7am to 10am has the lake, the rose beds, and the joggers' paths largely to yourself, even on weekends. Entry to the park and zoo is free, and there's no ticket booth or turnstile to plan around, so there's nothing to book in advance.
+This is one of the most-visited green spaces in Lyon, not a quiet corner, so the smart move is timing rather than secrecy. Come early, between 7am and 10am, to have the lake, the rose beds and the joggers' paths largely to yourself, even on weekends. The botanical garden and greenhouses open at 9:30am. Entry to the park and zoo is free, and there's no ticket booth or turnstile to plan around, so there's nothing to book in advance.
 
-Bring your own coffee or pick one up beforehand, since inside the park you'll find only a couple of small kiosks rather than a café strip. Cyclists and runners use the outer loop path, so if you're walking with kids or a pushchair, stick to the inner paths near the lake to avoid weaving traffic. The mistake most first-timers make is treating the park as a quick 20-minute stop between the Presqu'île and Part-Dieu, in reality the rose garden alone deserves a slow half hour, and rushing means missing the zoo entirely.
+Bring your own coffee or pick one up beforehand, since inside the park you'll find only a couple of small kiosks rather than a café strip. Cyclists and runners use the outer loop path, so if you're walking with kids or a pushchair, stick to the inner paths near the lake to avoid weaving traffic. The mistake most first-timers make is treating the park as a quick 20-minute stop between the Presqu'île and Part-Dieu. In reality, the rose garden alone deserves a slow half hour, and rushing means missing the zoo entirely.
 
 Locals treat it as a place to loop rather than transit: pick an entrance, walk the lake, detour into the rose garden, and exit wherever feels right rather than aiming for a fixed route.

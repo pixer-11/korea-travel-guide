@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: fukuoka-ohori-park
-srcHash: 'ff894504bb00'
+srcHash: 'e01124256a35'
 title: 'Parque Ohori: Guía de viaje de Fukuoka'
 description: El parque Ohori (大濠公園) es un gran parque junto al lago en el distrito de Chuo de Fukuoka, construido alrededor de un lago tipo laguna inspirado en el Lago del Oeste de Hangzhou, China.
 quickAnswer: El parque Ohori (大濠公園) es un gran parque junto al lago en el distrito de Chuo de Fukuoka, construido alrededor de un lago tipo laguna inspirado en el Lago del Oeste de Hangzhou, China. Ven a caminar o trotar en un circuito de 1,5-2 km alrededor del agua, a pasear en bote de pedales y a visitar el Jardín Japonés del Parque Ohori o el Museo de Arte de Fukuoka justo al lado. Calcula entre 1,5 y 2 horas, más si te demoras en el café junto al lago.
@@ -40,7 +40,7 @@ El **alquiler de botes** es otro de los grandes atractivos del parque: los botes
 
 No te pierdas el **Jardín Japonés del Parque Ohori**, un jardín paisajístico tradicional con entrada pagada aparte, ubicado en una esquina del parque. Es compacto pero está muy bien cuidado, con una casa de té, un estanque de carpas koi y detalles de grava rastrillada que recompensan un recorrido pausado de unos 20 minutos.
 
-Para los amantes de la cultura, el **Museo de Arte de Fukuoka** se encuentra justo en el borde occidental del parque, con obras modernas y contemporáneas junto a piezas de Salvador Dalí y Joan Miró; es un complemento fácil si te interesan los museos. Los visitantes más aficionados a la historia pueden continuar hacia las **ruinas del Castillo de Fukuoka**, en el vecino Parque Maizuru, donde aún se conservan murallas de piedra y cimientos de torreones, además de buenas vistas elevadas sobre el lago.
+Para los amantes de la cultura, el **Museo de Arte de Fukuoka**, en el lado sur del parque, alberga obras de arte moderno y contemporáneo junto a piezas de Salvador Dalí y Joan Miró. Si te interesan los museos, es fácil incluirlo en tu recorrido. Los visitantes más aficionados a la historia pueden continuar hacia las **ruinas del Castillo de Fukuoka**, en el vecino Parque Maizuru, donde aún se conservan murallas de piedra y cimientos de torreones, además de buenas vistas elevadas sobre el lago.
 
 Para comer, hay una **cafetería** junto al lago, justo sobre el agua, donde puedes descansar con una bebida mientras observas los botes: un punto intermedio conveniente si estás haciendo el circuito completo.
 
@@ -48,7 +48,11 @@ Para comer, hay una **cafetería** junto al lago, justo sobre el agua, donde pue
 
 **La primavera (finales de marzo–principios de abril)** es temporada alta: el parque es uno de los mejores lugares de Fukuoka para ver los cerezos en flor, con sakura bordeando tramos del camino y atrayendo a quienes hacen hanami (picnics bajo los cerezos). **El otoño** trae el cambio de color del follaje alrededor del lago, también digno de una visita. La mañana temprano (antes de las 8 a. m.) o el atardecer son los momentos más atmosféricos durante todo el año, evitando tanto el calor del mediodía en verano como las multitudes después del trabajo.
 
-El parque es gratuito y al aire libre, por lo que es accesible cualquier día; solo el Jardín Japonés y el alquiler de botes tienen su propio horario y posibles cierres, generalmente en la franja de la tarde.
+El parque es gratuito y al aire libre, así que puedes visitarlo cualquier día, pero el Jardín Japonés, el museo de arte y el alquiler de botes tienen sus propios horarios.
+
+- **Jardín Japonés:** de 9 a. m. a 6 p. m. de mayo a septiembre y de 9 a. m. a 5 p. m. de octubre a abril. La última entrada es 15 minutos antes del cierre. Cierra los lunes (o al día siguiente si el lunes es festivo) y del 29 de diciembre al 3 de enero
+- **Museo de Arte de Fukuoka:** cierra los lunes (o el siguiente día hábil si el lunes es festivo) y del 28 de diciembre al 4 de enero
+- **Alquiler de botes:** a partir de las 11 a. m. entre semana y de las 10 a. m. los fines de semana y festivos. Las últimas reservas se aceptan hasta las 5:30 p. m. de abril a agosto y hasta aproximadamente una hora antes del atardecer de septiembre a marzo
 
 ## Cerca de aquí y consejos
 

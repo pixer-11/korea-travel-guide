@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: nagoya-atsuta-horaiken-honten
-srcHash: '738237e0a516'
+srcHash: 'f36e9f1a1d46'
 title: 'Atsuta Hōraiken Honten: dónde comer en Nagoya'
 description: Junto al santuario Atsuta Jingu, en Nagoya, el Atsuta Hōraiken Honten es la cuna del hitsumabushi. El plato consiste en anguila asada y glaseada con soja, servida sobre arroz, que se come de tres maneras distintas.
-quickAnswer: Junto al santuario Atsuta Jingu, en Nagoya, el Atsuta Hōraiken Honten es la cuna del hitsumabushi. El plato consiste en anguila asada y glaseada con soja, servida sobre arroz, que se come de tres maneras distintas. Cuente con hacer cola, porque el local principal no admite reservas para el almuerzo. La cuenta será algo elevada para lo habitual en la ciudad, y la comida completa dura entre 45 y 60 minutos. Lo ideal es llegar con apetito y temprano, y completar la visita con un paseo por el Atsuta Jingu.
+quickAnswer: Junto al santuario Atsuta Jingu, en Nagoya, el Atsuta Hōraiken Honten es la cuna del hitsumabushi. El plato consiste en anguila asada y glaseada con soja, servida sobre arroz, que se come de tres maneras distintas. Cuente con hacer cola, porque el local principal no admite reservas de solo mesa ni para el almuerzo ni para la cena. La cuenta será algo elevada para lo habitual en la ciudad, y la comida completa dura entre 45 y 60 minutos. Lo ideal es llegar con apetito y temprano, y completar la visita con un paseo por el Atsuta Jingu.
 faq:
   - q: ¿Hace falta reservar?
-    a: El honten de Atsuta no suele admitir reservas para el almuerzo, así que llegue a la hora de apertura o antes para esperar lo menos posible. Para la cena, en algunas temporadas se puede reservar. Merece la pena llamar con antelación o consultarlo en su alojamiento.
+    a: El honten de Atsuta no admite reservas de solo mesa ni para el almuerzo ni para la cena, así que llegue a la hora de apertura o antes para esperar lo menos posible. Puede reservar por teléfono con antelación los menús para banquetes. Cierra los miércoles y el segundo y cuarto jueves de cada mes, salvo cuando coinciden con un festivo nacional, en cuyo caso puede cerrar otro día en su lugar.
   - q: ¿Cuánto cuesta una comida?
     a: El restaurante se sitúa en una franja de precios media-alta. Por eso, un menú de hitsumabushi con arroz, sopa y encurtidos le saldrá algo caro. Los precios exactos dependen del tamaño de la ración y de la temporada, así que confirme las tarifas vigentes al llegar.
   - q: ¿Cómo se llega sin coche?
     a: La estación más cercana es Atsuta Jingu Temma-cho, en la línea Meijo del metro, a entre cinco y siete minutos a pie. Desde la estación de Nagoya, la ruta más directa es tomar la línea principal Meitetsu Nagoya hasta Jingu-mae, pero desde allí hay que caminar entre 10 y 15 minutos.
   - q: ¿Cuánto tiempo hay que reservar para la visita?
-    a: Cuente con 30–60 minutos de espera para conseguir mesa, y más los fines de semana. A eso se suman 45–60 minutos para comer. Si incluye un paseo por el cercano Atsuta Jingu, lo ideal es reservar unas dos horas en total.
+    a: Cuente con 30–60 minutos de espera para conseguir mesa, y más los fines de semana. A eso se suman 45–60 minutos para comer. Reserve al menos una hora más para visitar el cercano Atsuta Jingu.
   - q: ¿Cuál es la mejor época del año para ir?
     a: En primavera y otoño las esperas suelen ser más cortas. Pleno verano es la temporada tradicional de la anguila, sobre todo en torno al día del buey, a finales de julio. Es también el momento de más afluencia y de precios más altos.
 ---
@@ -36,7 +36,7 @@ Si sale de la estación de Nagoya, la línea Meitetsu es la opción más directa
 
 ## Qué comer
 
-Lo que hay que pedir es el hitsumabushi. Se sirve en varios tamaños, que suelen indicarse por el número de raciones o por la categoría de precio, así que elija según su apetito. La anguila se abre en mariposa, se le quitan las espinas y se asa sobre carbón con un glaseado de soja y mirin. Después se coloca en capas sobre el arroz, en un gran cuenco de madera pensado para que dos o tres personas lo compartan y se lo repartan.
+Pida el hitsumabushi y elija el tamaño según su apetito. La anguila se abre en mariposa, se le quitan las espinas y se asa sobre carbón con un glaseado de soja y mirin. Después se coloca en capas sobre el arroz, en un cuenco individual de madera.
 
 El ritual clásico es el siguiente. Primero se sirve una cuarta parte en el plato y se come sola, para apreciar el sabor de la anguila y del glaseado. A la segunda cuarta parte se le añaden los condimentos de la bandeja: cebolleta, wasabi, nori y sésamo. Sobre la tercera se vierte dashi al estilo del ochazuke, de modo que se toma casi como una sopa sabrosa. La última se come de la manera que más le haya gustado de las tres anteriores.
 
@@ -44,7 +44,7 @@ Cada ración resulta más bien pequeña. Aun así, entre el ritual y la intensid
 
 ## Cuándo ir
 
-Para almorzar, llegue justo a la hora de apertura o un poco antes. El honten no suele aceptar reservas para el servicio de mediodía y las colas se forman enseguida, sobre todo los fines de semana y festivos. En esas fechas son habituales esperas de 30–60 minutos. Por la noche hay algo menos de gente, aunque sigue habiendo mucha afluencia.
+El honten cierra los miércoles y el segundo y cuarto jueves de cada mes, salvo cuando coinciden con un festivo nacional, en cuyo caso puede cerrar otro día en su lugar. Los demás días abre de 11:30 a 14:00 y de 16:30 a 20:30. Para almorzar, llegue justo a la hora de apertura o un poco antes, ya que las colas se forman enseguida, sobre todo los fines de semana y festivos, y son habituales las esperas de 30–60 minutos. Por la noche hay algo menos de gente, aunque sigue habiendo mucha afluencia.
 
 En Japón, la anguila se asocia tradicionalmente al verano, en especial al día del buey de pleno verano (doyo no ushi no hi), que suele caer a finales de julio. Ese día la demanda se dispara y los precios suben. En temporada media, ya sea primavera u otoño, las esperas suelen ser más cortas. Una vez sentado, reserve unos 45–60 minutos para la comida, sin contar la espera.
 

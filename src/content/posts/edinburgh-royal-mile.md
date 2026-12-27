@@ -70,7 +70,7 @@ faq:
       Bridge.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-30'
+updatedDate: '2026-12-28'
 ---
 
 ## Castle to palace, one long slope
@@ -90,7 +90,7 @@ St Giles' is the anchor of the High Street. Its crown spire is the shape you'll 
 
 In the setts just outside the cathedral is the Heart of Midlothian, a heart-shaped mosaic marking the site of the old Tolbooth jail. Across the street stands the statue of the philosopher David Hume, whose toe people rub for luck. The polished bronze shows how many do.
 
-Below the City Chambers, the Real Mary King's Close runs guided tours through streets that were built over in the 18th century. Farther down, John Knox House juts out into the High Street.
+Below the City Chambers, the Real Mary King's Close runs guided tours through streets that were built over in the 18th century. Children under five aren't admitted, and those aged five to fifteen must be accompanied by an adult. Farther down, John Knox House juts out into the High Street.
 
 Past the old city boundary at St Mary's Street, the Canongate is noticeably quieter. It ends at Abbey Strand, with Holyrood Abbey's ruins behind the palace and Arthur's Seat rising beyond.
 
@@ -106,6 +106,6 @@ Contactless card works almost everywhere, including most small shops. If you wat
 
 ## Getting there and timing
 
-Edinburgh Waverley station is a steep five-minute climb from the High Street, up Cockburn Street or the Fleshmarket Close steps. Trams stop at Princes Street, and from there North Bank Street leads up the Mound to the Lawnmarket.
+The High Street is a steep five-minute climb from Edinburgh Waverley station, up Cockburn Street or the Fleshmarket Close steps. Trams stop at Princes Street, and from there North Bank Street leads up the Mound to the Lawnmarket.
 
 The walk itself takes about 30 minutes. With the cathedral, one tour and lunch, plan three to four hours; add the castle or the palace and it becomes a full day. Opening hours for St Giles', the castle and Holyroodhouse change with the season and royal visits, so check each official site before you go.

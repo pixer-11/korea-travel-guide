@@ -1,26 +1,26 @@
 ---
 lang: es
 slug: santiago-de-compostela-portico-da-gloria
-srcHash: '74e8a98b5ab9'
+srcHash: '14e7ba04fcfd'
 title: 'Pórtico da Gloria: Guía de viaje de Santiago de Compostela'
 description: El Pórtico da Gloria es la entrada de piedra tallada del siglo XII dentro de la catedral de Santiago de Compostela, frente a la Praza do Obradoiro. 4.6★ (1,206 reseñas). Lo que dicen los visitantes, horarios y consejos.
-quickAnswer: El Pórtico da Gloria es la entrada de piedra tallada del siglo XII dentro de la catedral de Santiago de Compostela, frente a la Praza do Obradoiro. Abre todos los días de 9am a 8pm, y el momento más tranquilo para contemplarlo es entre las 9 y las 10am entre semana, o entre las 11am y las 5pm los fines de semana. Dedícale entre 20 y 30 minutos con calma, idealmente con una visita guiada o audioguía, ya que las tallas premian una mirada atenta.
+quickAnswer: El Pórtico da Gloria es la entrada de piedra tallada del siglo XII dentro de la catedral de Santiago de Compostela, frente a la Praza do Obradoiro. Necesitas una entrada con hora asignada o una invitación. Para disfrutar de más tranquilidad, procura elegir el primer turno disponible a partir de las 10am entre semana o una franja entre las 11am y las 5pm los fines de semana. Puedes pasar aquí hasta 25 minutos, idealmente con una visita guiada o audioguía, ya que las tallas merecen una mirada atenta.
 faq:
   - q: ¿Cómo llego al Pórtico da Gloria?
     a: Está dentro de la Catedral de Santiago de Compostela, en la Praza do Obradoiro, en pleno casco histórico — a unos 20–25 minutos a pie desde la estación de tren o autobús, o un breve trayecto en taxi.
   - q: ¿Cuál es el horario de apertura?
-    a: La catedral abre todos los días de 9:00 a 20:00, sin horario reducido ningún día de la semana.
+    a: La catedral abre todos los días de 7:00 a 21:00. El museo abre a diario de 10:00 a 20:00, con última admisión y cierre de taquilla a las 19:30. Para ver el Pórtico necesitas una entrada con hora asignada o una invitación y debes presentarte en la recepción de visitantes de la cripta, en la Praza do Obradoiro, con al menos 15 minutos de antelación.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
-    a: Entre semana, de 9am a 10am es cuando hay más calma. Los fines de semana, la franja de 11am a 5pm suele mantenerse más tranquila que las primeras horas de la mañana.
+    a: Entre semana, procura elegir el primer turno disponible a partir de las 10am. Los fines de semana, la franja de 11am a 5pm suele mantenerse más tranquila que las primeras horas de la mañana.
   - q: ¿Cuánto tiempo debería planear pasar allí?
-    a: Con 20–30 minutos basta para apreciar el Pórtico en sí, pero calcula una hora o más si lo combinas con el museo de la catedral y la cripta.
+    a: Puedes pasar hasta 25 minutos en el Pórtico en sí, pero calcula una hora o más si lo combinas con el museo de la catedral y la cripta.
   - q: ¿Hay que pagar entrada para ver el Pórtico da Gloria?
-    a: Los detalles de acceso y las posibles tarifas pueden cambiar, especialmente por las obras de conservación en curso, así que conviene consultar la información oficial de la catedral o la oficina de turismo en la Praza do Obradoiro antes de ir.
+    a: La entrada ordinaria a la catedral no incluye el Pórtico. Necesitas una entrada con hora asignada o una invitación para la visita sin guía, que se ofrece a diario de 4pm a 5:30pm, salvo en caso de cierre.
 ---
 
 ## Por qué importa el Pórtico da Gloria
 
-Antes incluso de llegar al altar mayor de la catedral, pasas por su verdadera obra maestra. El Pórtico da Gloria es la entrada oeste original, tallada entre 1168 y 1188 por el Maestro Mateo y su taller.
+Para ver la verdadera obra maestra de la catedral necesitas una entrada aparte con hora asignada o una invitación. El Pórtico da Gloria es la entrada oeste original, tallada entre 1168 y 1188 por el Maestro Mateo y su taller.
 
 No es una capilla lateral ni un detalle secundario: es la puerta principal medieval de la Catedral de Santiago, el punto donde siglos de peregrinos pisaron por primera vez su interior. Casi 200 figuras se agolpan en sus tres arcos: profetas, ancianos, ángeles y Cristo en majestad presidiéndolo todo.
 
@@ -36,17 +36,17 @@ En la cara opuesta de esa misma columna, busca la figura arrodillada conocida co
 
 ## Cómo llegar
 
-El Pórtico se encuentra dentro de la Catedral de Santiago de Compostela, en la Praza do Obradoiro, la gran plaza que vertebra el casco antiguo. Si has recorrido algún tramo del Camino de Santiago, esta plaza es la meta, y el Pórtico es lo primero que te recibe al final del trayecto.
+El Pórtico se encuentra dentro de la Catedral de Santiago de Compostela, en la Praza do Obradoiro, la gran plaza que vertebra el casco antiguo. Si has recorrido algún tramo del Camino de Santiago, esta plaza es la meta, y el Pórtico está dentro de la catedral que tienes enfrente.
 
-Todo el centro histórico de Santiago se recorre a pie: la catedral es el eje del que parte todo el casco antiguo. Desde la estación de tren o autobús, son unos 20–25 minutos caminando cuesta arriba, o un breve trayecto en taxi si llegas con la mochila completa.
+Todo el centro histórico de Santiago se recorre a pie: la catedral es el eje del que parte todo el casco antiguo. Desde la estación de tren o autobús, son unos 20–25 minutos caminando cuesta arriba, o un breve trayecto en taxi si llegas con la mochila completa. Antes de la visita, busca dónde dejar tus cosas, ya que no se permite entrar en el Pórtico con mochilas, bolsos, paraguas ni bordones de peregrino.
 
 ## Cuándo ir
 
-La catedral, y el Pórtico dentro de ella, abre todos los días de 9am a 8pm. Este horario se mantiene igual todos los días de la semana, así que no hace falta organizarse en torno a un horario reducido.
+La catedral abre todos los días de 7am a 9pm y el museo de 10am a 8pm, con última admisión y cierre de taquilla del museo a las 7:30pm. Preséntate en la recepción de visitantes de la cripta del Pórtico, en la Praza do Obradoiro, al menos 15 minutos antes de la hora reservada. Durante las celebraciones litúrgicas no se puede acceder al Pórtico en silla de ruedas.
 
-Para contemplar las tallas con la mayor tranquilidad, procura ir entre las 9 y las 10am entre semana, justo después de la apertura. Los fines de semana, la franja entre las 11am y las 5pm suele mantenerse más tranquila que la avalancha de peregrinos de primera hora de la mañana.
+Para contemplar las tallas con la mayor tranquilidad, procura elegir el primer turno disponible entre semana a partir de las 10am. Los fines de semana, la franja entre las 11am y las 5pm suele mantenerse más tranquila que la avalancha de peregrinos de primera hora de la mañana.
 
-Al mediodía pueden llegar grupos de turistas en oleadas, así que si tu horario es flexible, plantéate volver en otro momento en lugar de lidiar con una sola visita abarrotada.
+Al mediodía pueden llegar grupos de turistas en oleadas, así que elige con cuidado tu turno. Puedes pasar hasta 25 minutos en el Pórtico.
 
 ## Cómo visitarlo como un local
 
@@ -56,7 +56,7 @@ Esta es una catedral en activo, no una pieza de museo tras un cristal, así que 
 - Viste con recato: hombros cubiertos y nada de ropa de playa, algo habitual en las catedrales españolas.
 - Evita la vieja costumbre de tocar las tallas; las labores de conservación lo han prohibido en los últimos años.
 - Considera una visita guiada o audioguía: la densidad de figuras se aprecia mucho mejor con contexto, algo que no se obtiene con un vistazo rápido.
-- La fotografía sin flash suele estar permitida, pero conviene revisar la señalización al entrar, ya que las normas pueden cambiar durante las obras de restauración.
+- Dentro del Pórtico está prohibido hacer fotos y grabaciones, incluso sin flash.
 
 Como este rincón sigue siendo relativamente poco conocido en comparación con el altar mayor de la catedral y la Praza do Obradoiro en el exterior, a menudo se pueden disfrutar aquí unos minutos con verdadera calma incluso cuando la plaza de fuera está llena de gente. Si eliges esa franja temprana entre semana, es posible que tengas las tallas casi solo para ti durante un buen rato.
 

@@ -99,7 +99,7 @@ faq:
       and Man Mo Temple a short walk off Hollywood Road.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-30'
+updatedDate: '2026-12-28'
 ---
 ## Why go
 
@@ -111,11 +111,11 @@ It's touristy now, no question, but it's still commuters in suits checking phone
 
 ## Getting there
 
-Start at the Central end, near Jubilee Street and the Central Market building. The nearest MTR stop is Central Station, exits leading toward Queen's Road Central and Des Voeux Road.
+For an uphill ride from 10:20am, start at the Central end near Jubilee Street and the Central Market building. For a downhill ride before 10am, start at Conduit Road in the Mid-Levels. The nearest MTR stop is Central Station, with exits leading toward Queen's Road Central and Des Voeux Road.
 
-From there you walk a short block uphill to the first escalator entrance. The system threads through Soho and Wing Wah Lane before finishing near Conduit Road in the Mid-Levels.
+From there you walk a short block uphill to the first escalator entrance. The system threads through Soho via Cochrane Street and Hollywood Road, then passes Robinson Road before finishing at Conduit Road in the Mid-Levels.
 
-Signage is minimal, just follow the covered walkway and let the moving stairs pull you upward.
+Signage is minimal, so just follow the covered walkway and let the moving stairs pull you upwards.
 
 ## What you'll pass
 
@@ -134,20 +134,20 @@ The escalators run 6am to midnight daily, but direction changes through the day,
 
 Weekends between 10am and 8pm are the busiest stretch, with visitors bunching up at photo spots and entrances. Outside that window and the weekday 11am to 3pm peak, both weekdays and weekends stay noticeably calmer.
 
-If you want the system closer to empty, ride early morning or after dinner, when the neon signs above Wing Wah Lane are lit but the crowds have thinned.
+If you want the system closer to empty, ride early morning or after dinner, when Soho's restaurant lights are on but the crowds have thinned.
 
 ## How to visit like a local
 
-Locals don't "visit" the escalators, they use them to get to work, and that's the mindset to borrow. Stand to the right if you're not walking, let people pass on the left, same etiquette as any escalator in the city.
+Locals don't "visit" the escalators. They use them to get to work, and that's the mindset to borrow. Stand to the right if you're not walking and let people pass on the left, just as you would on any escalator in the city.
 
 There's no fare and no ticket gate; you simply step on. Because it's a working commuter route, avoid blocking entrances for photos during the morning downhill commute before 10am.
 
-The biggest visitor mistake is riding it once, top to bottom, and calling it done. Locals treat it as a spine connecting neighbourhoods, get off at Hollywood Road for the antique shops, or at Elgin Street for a coffee, then rejoin further up.
+The biggest visitor mistake is riding it once, top to bottom, and calling it done. Locals treat it as a spine connecting neighbourhoods. On the uphill ride, get off at Hollywood Road for the antique shops or at Elgin Street for a coffee, then rejoin further up.
 
 Evenings after dark are underrated: Soho's restaurant lights spill onto the walkway and the escalators feel more like a night market crossing than a transit system.
 
 ## Good to know before you go
 
-Bring a light layer even in summer, the covered sections funnel air-conditioning breeze from nearby buildings, and it can feel cooler than the street.
+Bring a light layer even in summer. The covered sections funnel cool air from nearby air-conditioned buildings and can feel cooler than the street.
 
-The full ride takes about 20 minutes without stops, but budget an hour or two if you want to explore Soho, Man Mo Temple, or Central Market along the way. Wheelchair and stroller users can ride comfortably, as it's designed for daily foot and vehicle-free commuter traffic rather than tourist buses.
+The full ride takes about 20 minutes without stops, but budget an hour or two if you want to explore Soho, Man Mo Temple, or Central Market along the way. The system is made up of stepped escalators with stairs alongside, so it doesn't work for wheelchairs or prams. Take a taxi or bus up instead.

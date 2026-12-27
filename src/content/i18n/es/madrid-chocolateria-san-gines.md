@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: madrid-chocolateria-san-gines
-srcHash: '3765473e0790'
+srcHash: '09991e2e6d9f'
 title: 'Chocolatería San Ginés: dónde comer en Madrid (4,3★)'
 description: 'La Chocolatería San Ginés, escondida en un estrecho pasadizo junto a la Calle Mayor cerca de la Puerta del Sol, sirve chocolate caliente espeso y churros recién hechos las 24 horas del día, todos los días. 4,3★ (74.826 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: La Chocolatería San Ginés, escondida en un estrecho pasadizo junto a la Calle Mayor cerca de la Puerta del Sol, sirve chocolate caliente espeso y churros recién hechos las 24 horas del día, todos los días. Es una de las paradas gastronómicas más visitadas del centro de Madrid, así que conviene ir a media mañana entre semana o bien pasada la medianoche (su clásico papel de parada post-fiesta) para evitar las peores aglomeraciones. Cuenta con pasar entre 20 y 30 minutos disfrutando de un plato de churros y una taza de chocolate tan espeso que casi se sostiene la cuchara de pie.
@@ -48,6 +48,6 @@ Desde hace tiempo, los madrileños y los que salen de fiesta la usan como parada
 
 Olvídate de la idea de que es un lugar poco conocido: no lo es, todo Madrid lo sabe, y precisamente por eso el momento de la visita importa más que encontrarlo. Si quieres una mesa sin esperar, ven una mañana de entre semana antes de que llegue el gentío del mediodía, o después de la medianoche, cuando la cola de fuera se reduce aunque el ambiente dentro siga animado.
 
-Los camareros suelen sentarte primero y tomar el pedido una vez que ya estás instalado; no hace falta llamar la atención de forma insistente, basta con hacer contacto visual y esperar un momento. Se paga con tarjeta o en efectivo, y es habitual dejar el cambio pequeño en lugar de una propina grande. Si puedes, pide en español —"un chocolate con churros, por favor"—, aunque la carta y el personal están acostumbrados a visitantes que hablan inglés.
+Primero pide y paga en el mostrador. Después recoge el tique, busca una mesa y entrégale el tique a un camarero. Se paga con tarjeta o en efectivo, y es habitual dejar el cambio pequeño en lugar de una propina grande. Si puedes, pide en español —"un chocolate con churros, por favor"—, aunque la carta y el personal están acostumbrados a visitantes que hablan inglés.
 
 El error que suelen cometer quienes vienen por primera vez es tratarlo como un café para quedarse un buen rato; aquí las mesas rotan rápido, especialmente cuando hay cola, así que come, disfruta y deja libre tu asiento en vez de alargar el último sorbo de chocolate durante media hora. Y no le den demasiadas vueltas al pedido: es una casa de un solo plato, y ese plato es la razón por la que sigue abierta desde 1894.

@@ -32,7 +32,7 @@ place:
 tags:
   - "victoria"
   - "Fairmont Empress and Inner Harbour"
-quickAnswer: "The Fairmont Empress stands at 721 Government St in downtown Victoria, facing the Inner Harbour, and you don't need to be a guest to walk its public lobby, take afternoon tea or photograph the château facade. Plan one to two hours: photos from the harbour causeway, a look inside, then the Royal BC Museum and Parliament Buildings, both a few minutes' walk away. Book afternoon tea well ahead, because this is one of the city's most visited landmarks."
+quickAnswer: The Fairmont Empress stands at 721 Government St in downtown Victoria, facing the Inner Harbour, and you don't need to be a guest to walk its public lobby, take afternoon tea or photograph the château facade. Allow about 30 minutes for photos from the harbour causeway and a look inside, or half a day if you add the Royal BC Museum and Parliament Buildings, both a few minutes' walk away. Book afternoon tea well ahead, because this is one of the city's most visited landmarks.
 faq:
   - q: "Can I visit the Fairmont Empress if I'm not staying there?"
     a: "Yes. The public lobby, the Lobby Lounge for afternoon tea, the bar and Q at the Empress restaurant are all open to non-guests. Facilities like the pool and spa are mainly for guests or by booking."
@@ -46,6 +46,7 @@ faq:
     a: "Right around it are the BC Parliament Buildings, the Royal BC Museum, Thunderbird Park and the Inner Harbour causeway. Government St runs north from the hotel into the downtown shopping streets."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 ## A château on the harbour wall
@@ -75,7 +76,7 @@ Look for the indigo **Empress 1908 Gin** at the bar. Victoria Distillers named i
 The Empress is busy year-round with tour groups and cruise passengers, so treat it as a place to plan for, not a place to drop into.
 
 - **Book tea online, early.** Summer and December weekends fill up first. The current price is listed on the Fairmont website when you book.
-- **Dress smart casual.** Beachwear and athletic gear are out of place in the lounge.
+- **Dress smart casual.** Afternoon tea has a dress code, and you may be turned away in beachwear, athletic wear, a tank top, flip-flops or clothing with offensive wording. Smart sandals are fine.
 - **Pay by card.** It's normal in Canada to add a tip of about 15–20% for table service.
 - **Be quiet in the lobby.** Hotel guests are checking in around you, so take your photos and keep moving.
 - **Go early or late in the day.** Cruise passengers usually reach the harbour from late morning, so mornings and evenings tend to be calmer around the hotel.

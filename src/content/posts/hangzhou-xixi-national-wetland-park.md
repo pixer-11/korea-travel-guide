@@ -45,7 +45,7 @@ quickAnswer: >-
   here.
 faq:
   - q: How do I get to Xixi National Wetland Park from central Hangzhou?
-    a: Taxi or ride-hail to the Main Gate (Zhengmen) on Tianmushan Road takes roughly 25–40 minutes from West Lake depending on traffic. Local buses also run along Tianmushan Road, but confirm the current route with your hotel before heading out.
+    a: Taxi or ride-hail to the Zhoujiacun entrance on Tianmushan Road takes roughly 25–40 minutes from West Lake depending on traffic. By metro, take Line 3 to Xixi Wetland South for this entrance, or Line 19 to Xixi Wetland North for the north gate. Local buses also run along Tianmushan Road, but confirm the current route with your hotel before heading out.
   - q: How long should I spend at Xixi?
     a: A half-day covers the highlights via boat and boardwalk; a full day lets you add the Wetland Museum, a teahouse stop, and a slower loop through Qiushui'an without rushing.
   - q: What are the opening hours?
@@ -56,7 +56,7 @@ faq:
     a: 'Yes, it''s a genuinely different experience: quieter, wilder, and centered on canals and fishing villages rather than lake views, and it remains far less visited than West Lake despite its size and rating.'
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-05'
+updatedDate: '2026-12-28'
 ---
 ## Why Xixi feels different from anywhere else in Hangzhou
 
@@ -66,15 +66,15 @@ The whole park covers around 11 square kilometers, and most of it can only be re
 
 ## Getting there and getting oriented
 
-Xixi sits in Xihu District at 天目山路518号 (518 Tianmushan Road), on the western fringe of the city, well past West Lake itself. The easiest approach is by taxi or ride-hail app directly to one of the main gates, Zhengmen (East Gate/Main Gate) is the most common entry point and has the largest visitor facilities. Public buses run along Tianmushan Road and stop near the gate if you'd rather not pay for a cab; ask your hotel to confirm the current route, since city bus numbers shift occasionally.
+Xixi sits in Xihu District at 天目山路518号 (518 Tianmushan Road), on the western fringe of the city, well past West Lake itself. The easiest approach is by taxi or ride-hail app directly to the Zhoujiacun entrance on Tianmushan Road. Public buses run along Tianmushan Road and stop near the gate if you'd rather not pay for a cab; ask your hotel to confirm the current route, since city bus numbers shift occasionally.
 
-There's no metro station right at the entrance, so budget 25–40 minutes from central Hangzhou depending on traffic. Once inside, the park is genuinely large. Plan on renting or catching one of the internal boats to cover real distance, since walking the whole network in one visit isn't realistic.
+Take Metro Line 3 to Xixi Wetland South for the Zhoujiacun entrance or Line 19 to Xixi Wetland North for the north gate. By car, budget 25–40 minutes from central Hangzhou depending on traffic. Once inside, the park is genuinely large. Plan on renting or catching one of the internal boats to cover real distance, since walking the whole network in one visit isn't realistic.
 
 ## What to see once you're inside
 
 The park is loosely divided into zones, and the boat routes are really the spine of a visit. Hand-poled wooden boats, steered by local boatmen with a single long pole, drift you past stilted fishing huts, arched stone bridges, and the Wetland Museum, which lays out the ecology and history of the area in a way that's worth ten minutes even if you don't read much Chinese.
 
-Look for Hongyuan Pavilion and the Firefly Village area, plus Qiushui'an ("Autumn Water Hut"), a cluster of restored Ming- and Qing-era buildings tied to the wetland's literary history, Xixi has been written about by poets and scholars for nearly a thousand years. Persimmon season (October–November) turns entire lanes of trees orange-red and is one of the most photographed stretches of the year; spring brings egrets nesting and a wash of green over the reed beds.
+Look for Hongyuan Pavilion and the Firefly Village area, plus Qiushui'an ("Autumn Water Hut"), a cluster of restored Ming- and Qing-era buildings tied to the wetland's literary history. Poets and scholars have written about Xixi for nearly a thousand years. Persimmon season (October–November) turns entire lanes of trees orange-red and is one of the most photographed stretches of the year; spring brings egrets nesting and a wash of green over the reed beds.
 
 There's also a botanical garden zone and seasonal festivals (a lotus festival in summer, chrysanthemum displays in autumn) that are worth timing a visit around if you can.
 
