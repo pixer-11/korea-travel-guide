@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: hiroshima-hiroshima-museum-of-art
-srcHash: '4954de51fc8e'
+srcHash: 'afdfaa32b554'
 title: 'Museo de Arte de Hiroshima: guía de viaje (4.4★)'
 description: En pleno Parque Central de Hiroshima, en Motomachi (distrito de Naka), el Museo de Arte de Hiroshima queda a pocos pasos de la parada de tranvía de Kamiyacho y a unos 10 minutos a pie del Parque Conmemorativo de la Paz. Con 4.4★ (2,956 reseñas), le contamos qué opinan los visitantes, cuáles son sus horarios y algunos consejos útiles.
-quickAnswer: 'En pleno Parque Central de Hiroshima, en Motomachi (distrito de Naka), se encuentra el Museo de Arte de Hiroshima (Hiroshima Museum of Art). Llegar es sencillo: está a pocos pasos de la parada de tranvía de Kamiyacho y a unos 10 minutos a pie del Parque Conmemorativo de la Paz. Su colección recorre el arte francés desde el Romanticismo hasta Picasso, pasando por el Impresionismo, y dedica además un espacio a la pintura japonesa moderna. Para verlo bastan entre 1 y 1,5 horas. Si busca salas tranquilas, acuda un día laborable entre las 9am y las 10am o entre las 4pm y las 5pm, y evite los fines de semana de 11am a 4pm.'
+quickAnswer: 'En pleno Parque Central de Hiroshima, en Motomachi (distrito de Naka), se encuentra el Museo de Arte de Hiroshima (Hiroshima Museum of Art). Llegar es sencillo: está a pocos pasos de la parada de tranvía de Kamiyacho y a unos 10 minutos a pie del Parque Conmemorativo de la Paz. Su colección recorre el arte francés desde el Romanticismo hasta Picasso, pasando por el Impresionismo, y dedica además un espacio a la pintura japonesa moderna. Para verlo bastan entre 1 y 1,5 horas. El museo suele cerrar los lunes. Para encontrar las salas lo más tranquilas posible, acuda otro día laborable entre las 9am y las 10am o llegue a las 4pm, y evite los fines de semana de 11am a 4pm.'
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Museo de Arte de Hiroshima?
     a: Entre semana, suele haber menos público de 9am a 10am y de 4pm a 5pm. En fin de semana, conviene evitar la franja de 11am a 4pm, que es cuando acostumbra a haber más gente.
@@ -39,7 +39,7 @@ Otra sección está dedicada a pintores japoneses modernos que trabajaron al ól
 
 Las salas forman un circuito cerrado. Al rodear la planta circular, el propio itinerario lo conduce de una década a la siguiente. Para la colección permanente, la mayoría de los visitantes necesita entre 60 y 90 minutos. Si hay alguna exposición especial, reserve algo más de tiempo.
 
-La reseña editorial destaca el tranquilo patio interior, que bien merece una pausa. Aprovéchelo para descansar entre las salas francesas y la sección japonesa. Tras tantos lienzos, los bancos y el cielo abierto ofrecen un respiro a la vista.
+Merece la pena salir al tranquilo patio interior. Aprovéchelo para descansar entre las salas francesas y la sección japonesa. Tras tantos lienzos, los bancos y el cielo abierto ofrecen un respiro a la vista.
 
 ## Cómo llegar desde el tranvía y el Parque de la Paz
 
@@ -53,9 +53,9 @@ Una advertencia: el **Museo de Arte de la Prefectura de Hiroshima (Hiroshima Pre
 
 ## Cómo planificar la visita para evitar aglomeraciones
 
-Según Google, el museo abre todos los días de 9am a 5pm. Sin embargo, el horario puede variar según la temporada, los cambios de exposición o los días festivos, así que antes de salir conviene consultar en la web oficial el calendario del mes.
+El museo abre de 9am a 5pm, con última entrada a las 4:30pm. Cierra los lunes o, si el lunes es festivo, el siguiente día laborable, aunque abre algunos lunes durante las exposiciones especiales. También cierra en torno a Año Nuevo y durante los cambios de exposición, así que consulte el calendario en la web oficial antes de salir.
 
-La previsión de afluencia habitual de BestTime aconseja ir entre semana. Los momentos más tranquilos suelen ser entre las 9am y las 10am y, de nuevo, entre las 4pm y las 5pm. Procure no acudir en fin de semana entre las 11am y las 4pm, que es cuando las salas suelen estar más concurridas. Si va un día laborable, empiece por el Van Gogh y podrá contemplarlo con menos gente alrededor.
+Es preferible ir entre semana. Los momentos más tranquilos suelen ser entre las 9am y las 10am y, de nuevo, entre las 4pm y las 5pm. Procure no acudir en fin de semana entre las 11am y las 4pm, que es cuando las salas suelen estar más concurridas. Si va un día laborable, empiece por el Van Gogh y podrá contemplarlo con menos gente alrededor.
 
 ## Normas de silencio en las salas
 

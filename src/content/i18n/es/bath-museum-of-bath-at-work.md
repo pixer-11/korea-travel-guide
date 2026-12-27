@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: bath-museum-of-bath-at-work
-srcHash: 'c52f7587a4d3'
+srcHash: 'ad4a2ae79e68'
 title: 'Museo del Trabajo de Bath: guía de viaje (4.6★)'
 description: 'En Julian Road, en la parte alta de Bath y a pocos minutos a pie al norte del Royal Crescent y del Circus, el Museo del Trabajo de Bath ocupa una antigua cancha de tenis real construida en 1777. Valoración de 4.6★ (242 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En Julian Road, en la parte alta de Bath y a pocos minutos a pie al norte del Royal Crescent y del Circus, el Museo del Trabajo de Bath (Museum of Bath at Work) ocupa una antigua cancha de tenis real construida en 1777. En su interior se conservan una fábrica victoriana de refrescos reconstruida, el taller de un ebanista y un automóvil fabricado en la propia ciudad. Según Google, abre todos los días de 10:30am a 5pm. Calcule unos 90 minutos de visita y consulte la web oficial antes de ir.
+quickAnswer: En Julian Road, en la parte alta de Bath y a pocos minutos a pie al norte del Royal Crescent y del Circus, el Museo del Trabajo de Bath (Museum of Bath at Work) ocupa una antigua cancha de tenis real construida en 1777. En su interior se conservan una fábrica victoriana de refrescos reconstruida, el taller de un ebanista y un automóvil fabricado en la propia ciudad. De abril a octubre abre todos los días de 10:30am a 5pm, y en noviembre, febrero y marzo solo los fines de semana. Calcule unos 90 minutos de visita.
 faq:
   - q: ¿Dónde está el Museo del Trabajo de Bath y cómo se llega?
     a: Se encuentra en Julian Road (BA1 2RH), en la parte alta de Bath, al norte del Circus y del Royal Crescent. Desde la estación de Bath Spa hay que atravesar el centro y subir una cuesta durante unos 20 a 25 minutos. Desde el Royal Crescent, en cambio, se llega en pocos minutos.
   - q: ¿Qué horario tiene?
-    a: Según Google, abre todos los días de 10:30am a 5pm. Como los museos independientes pequeños pueden modificar su horario según la temporada, conviene consultar la web oficial antes de ir.
+    a: De abril a octubre abre todos los días de 10:30am a 5pm. En noviembre, febrero y marzo mantiene el mismo horario, pero solo abre los fines de semana. En diciembre y enero permanece cerrado. La última entrada es a las 4pm.
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: Unos 90 minutos. Si quiere leerlo todo en las salas reconstruidas de ingeniería y de refrescos de J.B. Bowler, que constituyen el núcleo de la colección, reserve algo más de tiempo.
   - q: ¿Qué se ve exactamente en su interior?
@@ -50,7 +50,7 @@ Si ya se encuentra en el Royal Crescent o en el Circus, el museo queda a solo un
 
 ## Cómo organizar la tarde
 
-Según Google, el museo abre de 10:30am a 5pm los siete días de la semana. No obstante, los museos independientes más pequeños a veces cambian de horario en invierno, así que conviene confirmarlo en la web del propio museo antes de desplazarse expresamente.
+De abril a octubre el museo abre de 10:30am a 5pm los siete días de la semana. En noviembre, febrero y marzo solo abre los fines de semana, y en diciembre y enero permanece cerrado. La última entrada es a las 4pm.
 
 La mayoría de los visitantes necesita unos 90 minutos, y algo más quien quiera leer todas las cartelas de las salas de Bowler. Para recorrerlo sin prisas antes del cierre, procure no llegar después de las 3:30pm, aproximadamente. La visita encaja sin problema en una mañana o una tarde por la parte alta de la ciudad. Si la combina con el Crescent y el Circus, tendrá media jornada que reúne las elegantes hileras de casas georgianas y los talleres que las abastecían.
 

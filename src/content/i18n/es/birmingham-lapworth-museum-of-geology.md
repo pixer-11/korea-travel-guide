@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: birmingham-lapworth-museum-of-geology
-srcHash: '690566b06d28'
+srcHash: '1e86f9e6c476'
 title: 'Museo de Geología Lapworth: guía de viaje de Birmingham (4.7★)'
 description: En el edificio Aston Webb del campus de Edgbaston de la Universidad de Birmingham, a pocos minutos a pie de la estación University, se encuentra el Museo de Geología Lapworth. Con una valoración de 4.7★ (1,454 reseñas), aquí encontrará las opiniones de los visitantes, el horario y algunos consejos.
-quickAnswer: El Museo de Geología Lapworth (Lapworth Museum of Geology) ocupa parte del edificio Aston Webb, en el campus de Edgbaston de la Universidad de Birmingham, a pocos minutos a pie de la estación de tren University. Entre sus fondos destacan los fósiles silúricos de la caliza de Wenlock de Dudley, además de minerales, gemas y cristales. Para recorrerlo bastan una o dos horas. Abre de lunes a viernes de 10am a 4pm y los fines de semana de 12pm a 5pm. Toda la franja del fin de semana, de 12pm a 5pm, es el momento más tranquilo para visitarlo.
+quickAnswer: El Museo de Geología Lapworth (Lapworth Museum of Geology) ocupa parte del edificio Aston Webb, en el campus de Edgbaston de la Universidad de Birmingham, a pocos minutos a pie de la estación de tren University. Entre sus fondos destacan los fósiles silúricos de la caliza de Wenlock de Dudley, además de minerales, gemas y cristales. Para recorrerlo bastan una o dos horas. Entre semana abre a las 10am y cierra a las 4pm de septiembre a marzo y a las 5pm de abril a agosto. Los fines de semana abre de 12pm a 5pm, y toda esa franja es la más tranquila para visitarlo.
 faq:
   - q: ¿Cómo se llega al Museo de Geología Lapworth?
     a: Desde Birmingham New Street, tome un tren de la línea Cross-City hasta la estación University; el trayecto dura menos de diez minutos. Después, suba a pie por el campus hasta el edificio Aston Webb, en Chancellor's Court, junto a la torre del reloj Old Joe. El código postal es B15 2TT.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Los fines de semana de 12pm a 5pm, es decir, durante todo el horario de apertura del sábado y el domingo.
   - q: ¿Cuál es el horario de apertura?
-    a: De lunes a viernes abre de 10am a 4pm, y los sábados y domingos, de 12pm a 5pm. Abre todos los días, aunque conviene consultar en el sitio web de la universidad los cierres por festivos.
+    a: De lunes a viernes abre de 10am a 4pm de septiembre a marzo y de 10am a 5pm de abril a agosto. Los sábados y domingos abre de 12pm a 5pm todo el año. Cierra por Navidad y Año Nuevo.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Calcule entre 60 y 90 minutos para ver los fósiles, los minerales y los cristales. Las familias que aprovechen las instalaciones interactivas quizá necesiten más tiempo.
   - q: ¿Qué más hay cerca?
@@ -37,7 +37,7 @@ Calcule entre 60 y 90 minutos para la visita. Las familias necesitarán algo má
 
 ## Cuándo ir: entre semana o en fin de semana
 
-El horario cambia el fin de semana. De lunes a viernes, el museo abre de 10am a 4pm. Los sábados y domingos abre y cierra más tarde, de 12pm a 5pm.
+El horario cambia el fin de semana. De lunes a viernes, el museo abre de 10am a 4pm de septiembre a marzo y hasta las 5pm de abril a agosto. Los sábados y domingos abre más tarde, de 12pm a 5pm.
 
 El fin de semana es cuando hay más calma. Las tardes de fin de semana la afluencia suele ser menor que entre semana. Por eso, una tarde de fin de semana es la opción más sencilla para contemplar los fósiles sin prisas. Entre semana, en periodo lectivo, el campus bulle de estudiantes, y llegar a las 10am le permitirá aprovechar al máximo una jornada más corta.
 

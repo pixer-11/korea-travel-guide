@@ -52246,5 +52246,33 @@
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T10:47:20.021Z"
+ },
+ "ko/nikko-nikko-natural-science-museum": {
+  "hash": "60df4adaee9d",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T12:50:48.990Z"
+ },
+ "ja/nikko-nikko-natural-science-museum": {
+  "hash": "9a9e25e2f6eb",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T12:50:48.990Z"
+ },
+ "es/nikko-nikko-natural-science-museum": {
+  "hash": "3b4b6337a52f",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T12:50:48.990Z"
+ },
+ "zh/nikko-nikko-natural-science-museum": {
+  "hash": "fcb776534113",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T12:50:48.990Z"
  }
 }

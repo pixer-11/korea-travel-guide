@@ -24,41 +24,33 @@ gallery:
 place:
   id: ChIJNTFGa6aeREARvI4yqKPaxh0
   name: Stalin Museum
-  address: '32 Stalin Ave, Gori, Georgia'
+  address: 32 Stalin Ave, Gori, Georgia
   rating: 4.1
   userRatingsTotal: 7951
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=2145642668925030076&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=2145642668925030076&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 41.987246
   lng: 44.1136808
   phone: +995 370 27 26 81
-  openingHours:
-    - 'Monday: 10:00 AM – 6:00 PM'
-    - 'Tuesday: 10:00 AM – 6:00 PM'
-    - 'Wednesday: 10:00 AM – 6:00 PM'
-    - 'Thursday: 10:00 AM – 6:00 PM'
-    - 'Friday: 10:00 AM – 6:00 PM'
-    - 'Saturday: 10:00 AM – 6:00 PM'
-    - 'Sunday: 10:00 AM – 6:00 PM'
+  hoursOmitted: closes an hour earlier from November to March
 tags:
   - gori
   - Joseph Stalin Museum
-quickAnswer: The Stalin Museum in Gori, Georgia, sits at 32 Stalin Ave, about an hour west of Tbilisi, and covers the dictator's life through photos, art and memorabilia, plus his birth house and armoured railway carriage outside. Allow 1.5–2 hours. It opens 10am–6pm every day, but hours shift through the year, so check the official listing before you travel.
+quickAnswer: The Stalin Museum in Gori, Georgia, sits at 32 Stalin Ave, about an hour west of Tbilisi, and covers the dictator's life through photos, art and memorabilia, plus his birth house and armoured railway carriage outside. Allow 1.5–2 hours. It opens 10am–6pm every day, and closes an hour earlier from November to March.
 faq:
   - q: How do I get from Tbilisi to the Stalin Museum in Gori?
     a: Take a marshrutka from Didube bus station or a train from Tbilisi Central Station. Either takes about an hour. The museum is at 32 Stalin Ave, walkable from Gori's centre.
   - q: How long should I spend at the Stalin Museum?
     a: Plan on 1.5–2 hours. That covers the guided tour of the main halls, the birth house and Stalin's railway carriage.
   - q: What are the opening hours?
-    a: It opens 10am–6pm every day. Hours can change through the year and on holidays, so check the official listing before you go.
+    a: It opens 10am–6pm every day from April to October and 10am–5pm from November to March. Hours can change on holidays, so check before you go.
   - q: Does the museum cover Stalin's crimes?
     a: Only a little. The main exhibition is largely unchanged since Soviet times. A small room on repression has been added; ask staff to point you to it.
   - q: What else can I see near Gori?
     a: Gori Fortress sits on the hill above town. The cave town of Uplistsikhe is about 10 km east, and most visitors combine the two in one day trip from Tbilisi.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-19'
+updatedDate: '2026-12-27'
 ---
 
 ## A palace built for one man

@@ -1,6 +1,6 @@
 ---
 title: 'Nikko Natural Science Museum: Travel Guide (4.0★)'
-description: Nikko Natural Science Museum sits at Chugushi, on the road along Lake Chuzenji near the Chuzenji-ko/Kegon Falls area, open daily 9am to 5pm. 4.0★ (419 reviews). What visitors say, hours, and tips.
+description: Nikko Natural Science Museum sits at Chugushi, on the road along Lake Chuzenji near the Chuzenji-ko/Kegon Falls area, and closes on Mondays from December to April. 4.0★ (419 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Nikko
 category: attraction
@@ -21,23 +21,16 @@ place:
   lat: 36.7386936
   lng: 139.5000483
   phone: +81 288-55-0880
-  openingHours:
-    - 'Monday: 9:00 AM – 5:00 PM'
-    - 'Tuesday: 9:00 AM – 5:00 PM'
-    - 'Wednesday: 9:00 AM – 5:00 PM'
-    - 'Thursday: 9:00 AM – 5:00 PM'
-    - 'Friday: 9:00 AM – 5:00 PM'
-    - 'Saturday: 9:00 AM – 5:00 PM'
-    - 'Sunday: 9:00 AM – 5:00 PM'
+  hoursOmitted: shorter hours from mid-November to March; closed on Mondays from December to April
 tags:
   - nikko
   - museum
-quickAnswer: Nikko Natural Science Museum sits at Chugushi, on the road along Lake Chuzenji near the Chuzenji-ko/Kegon Falls area, open daily 9am to 5pm. It's a small nature-focused museum on the area's animals, insects and plants, good for a 30-45 minute stop between the falls and the lake. Go on your way between Kegon Falls and Lake Chuzenji rather than as a standalone trip.
+quickAnswer: Nikko Natural Science Museum sits at Chugushi, on the road along Lake Chuzenji near the Chuzenji-ko/Kegon Falls area, and closes on Mondays from December to April. It's a small nature-focused museum on the area's animals, insects and plants, good for a 30-45 minute stop between the falls and the lake. Go on your way between Kegon Falls and Lake Chuzenji rather than as a standalone trip.
 faq:
   - q: Where exactly is the Nikko Natural Science Museum?
     a: At 2480-1 Chugushi, Nikko, Tochigi, on the Chuzenji-ko loop road near Lake Chuzenji, within easy reach of Kegon Falls.
   - q: What are the opening hours?
-    a: Open daily, 9:00 AM to 5:00 PM, with no listed weekly closing day. Confirm before visiting around holidays or heavy snow.
+    a: From May to November it opens every day. From December to April it closes on Mondays, or on the next day when Monday is a public holiday. It also closes from 29 December to 3 January. Hours are 9:00 AM to 5:00 PM from 1 April to 10 November and 10:00 AM to 4:00 PM the rest of the year, with last entry 30 minutes before closing.
   - q: How long should I plan to spend there?
     a: 30 to 45 minutes covers the exhibits comfortably; it's a small single-building museum, not a half-day attraction.
   - q: How do I get there without a car?
@@ -46,7 +39,7 @@ faq:
     a: Kegon Falls and Lake Chuzenji are both a short drive or walk away, making this an easy add-on rather than a standalone trip.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-27'
+updatedDate: '2026-12-27'
 heroImage:
   url: https://upload.wikimedia.org/wikipedia/commons/9/96/Nikko_Natural_Science_Museum%2C_June_2023.jpg
   credit: 'Photo: Miyuki Meinaka / wikimedia (BY-SA)'
@@ -67,7 +60,7 @@ Expect the kind of exhibits built for school groups and casual walkers: taxiderm
 
 The museum sits along the Chuzenji-ko loop road, within easy reach of Kegon Falls and Lake Chuzenji, both a short drive or bus ride away. Most visitors reach the area via the Tobu bus network from Tobu-Nikko Station up to Chuzenjiko, then walk or taxi the last stretch.
 
-Hours run 9:00 AM to 5:00 PM daily, all week, no listed closing day. Budget 30 to 45 minutes inside; it's not large enough to fill an afternoon on its own.
+Hours are 9:00 AM to 5:00 PM from 1 April to 10 November and 10:00 AM to 4:00 PM the rest of the year. From December to April the museum closes on Mondays. Budget 30 to 45 minutes inside; it's not large enough to fill an afternoon on its own.
 
 - Pair it with Kegon Falls (short drive/walk)
 - Combine with a Lake Chuzenji walk or boat ride
@@ -75,7 +68,7 @@ Hours run 9:00 AM to 5:00 PM daily, all week, no listed closing day. Budget 30 t
 
 ## Why it's worth the detour
 
-This isn't a heavily trafficked stop, it's a quiet complement to the big-name scenery nearby. Nobody's queuing at the door, so you can read every panel at your own pace without crowd pressure.
+This is a quiet stop that goes well with the big-name scenery nearby. Nobody's queuing at the door, so you can read every panel at your own pace without crowd pressure.
 
 That also means don't expect polish on the scale of Tokyo's national museums. What you get instead is focused local context: the exhibits explain what's actually living in the forests and water you've just been looking at from the Kegon Falls platform or the lakeshore road. It reframes the scenery as habitat, not just a photo backdrop.
 
@@ -88,4 +81,4 @@ Treat it as a 30-minute add-on, not a destination in itself.
 - Bring a driving map or bus schedule for the Chuzenji-ko loop, since the museum isn't walkable from central Nikko town
 - Visit after Kegon Falls in the morning, then continue to the lake in the afternoon, keeping the natural history fresh in mind while you're still among the actual habitat
 
-No booking is needed and no reviews suggest crowding is ever an issue, so spontaneous drop-ins during opening hours work fine. Confirm current hours before a special-occasion trip, since seasonal adjustments around New Year or heavy snow are common at Chuzenji-ko elevation.
+No booking is needed and it is rarely crowded, so you can drop in whenever you pass, up to 30 minutes before closing. The museum closes from 29 December to 3 January.

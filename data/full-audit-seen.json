@@ -5434,9 +5434,9 @@
   "result": null
  },
  "nikko-nikko-natural-science-museum": {
-  "bodyHash": "e18f92a1699e",
+  "bodyHash": "02cee26d50af",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-09-19T20:58:36.641Z",
+  "at": "2026-12-27T12:50:48.990Z",
   "result": null
  },
  "harbin-zhaolin-park": {
@@ -9355,7 +9355,7 @@
   "result": null
  },
  "birmingham-lapworth-museum-of-geology": {
-  "bodyHash": "63e02edd0735",
+  "bodyHash": "bb924c25d33d",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-17T20:55:46.095Z",
   "result": null
@@ -9391,7 +9391,7 @@
   "result": null
  },
  "bath-museum-of-bath-at-work": {
-  "bodyHash": "23b4f439f7ad",
+  "bodyHash": "20e5345ff358",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-03T21:43:47.742Z",
   "result": null
@@ -14849,7 +14849,7 @@
   }
  },
  "rothenburg-ob-der-tauber-rothenburg-museum": {
-  "bodyHash": "9bf702a1306f",
+  "bodyHash": "d9a69b40d055",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-17T20:54:51.331Z",
   "result": {
@@ -16822,7 +16822,7 @@
   }
  },
  "ulaanbaatar-national-museum-of-mongolia": {
-  "bodyHash": "6776ca8d580b",
+  "bodyHash": "d4f4fa6e4e9b",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-11-07T22:17:05.654Z",
   "result": {
@@ -16838,7 +16838,7 @@
   }
  },
  "ulaanbaatar-choijin-lama-temple-museum": {
-  "bodyHash": "579480f39885",
+  "bodyHash": "229b7f8d5a1b",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-17T20:55:25.759Z",
   "result": null
@@ -16876,7 +16876,7 @@
   }
  },
  "ulaanbaatar-zanabazar-museum-of-fine-arts": {
-  "bodyHash": "b0a01ed36e80",
+  "bodyHash": "264b1c20e3e4",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-17T20:55:26.307Z",
   "result": {
@@ -21907,7 +21907,7 @@
   "result": null
  },
  "bath-american-museum-gardens": {
-  "bodyHash": "32c58b10589b",
+  "bodyHash": "bd6b4038b435",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-12T18:40:11.536Z",
   "result": null

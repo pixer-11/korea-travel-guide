@@ -19,41 +19,35 @@ gallery:
     license: "foursquare"
     source: "https://foursquare.com/v/4f61184be4b0e571a32e81a7"
 place:
-  id: "ChIJ4xH_Y2uBcUgRExwelDHLSl0"
-  name: "Museum of Bath at Work"
-  address: "Museum of Bath at Work, Julian Rd, Bath BA1 2RH, UK"
+  id: ChIJ4xH_Y2uBcUgRExwelDHLSl0
+  name: Museum of Bath at Work
+  address: Museum of Bath at Work, Julian Rd, Bath BA1 2RH, UK
   rating: 4.6
   userRatingsTotal: 242
-  googleMapsUrl: "https://maps.google.com/?cid=6722408807602723859&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=6722408807602723859&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 51.3881435
   lng: -2.3626359999999997
-  phone: "+44 1225 318348"
-  openingHours:
-    - "Monday: 10:30 AM – 5:00 PM"
-    - "Tuesday: 10:30 AM – 5:00 PM"
-    - "Wednesday: 10:30 AM – 5:00 PM"
-    - "Thursday: 10:30 AM – 5:00 PM"
-    - "Friday: 10:30 AM – 5:00 PM"
-    - "Saturday: 10:30 AM – 5:00 PM"
-    - "Sunday: 10:30 AM – 5:00 PM"
+  phone: +44 1225 318348
+  hoursOmitted: open at weekends only in November, February and March; closed in December and January
 tags:
   - "bath"
   - "hidden gem"
-quickAnswer: "The Museum of Bath at Work sits on Julian Road in Bath's upper town, a few minutes' walk north of the Royal Crescent and the Circus, inside a real tennis court built in 1777. Inside you'll find a reconstructed Victorian soft drinks factory, a cabinet maker's workshop and a car built in Bath. Google lists it as open daily from 10:30am to 5pm, so allow about 90 minutes and check the official site before you go."
+quickAnswer: The Museum of Bath at Work sits on Julian Road in Bath's upper town, a few minutes' walk north of the Royal Crescent and the Circus, inside a real tennis court built in 1777. Inside you'll find a reconstructed Victorian soft drinks factory, a cabinet maker's workshop and a car built in Bath. It opens 10:30am–5pm every day from April to October, and only at weekends in November, February and March. Allow about 90 minutes.
 faq:
-  - q: "Where is the Museum of Bath at Work and how do I get there?"
-    a: "It's on Julian Road (BA1 2RH) in Bath's upper town, north of the Circus and Royal Crescent. From Bath Spa station it's an uphill walk of roughly 20 to 25 minutes through the city centre. From the Royal Crescent it takes only a few minutes."
-  - q: "What are the opening hours?"
-    a: "Google lists it as open daily from 10:30am to 5pm. Small independent museums can change hours seasonally, so check the official website before you go."
-  - q: "How long should I spend there?"
-    a: "Allow about 90 minutes. Give yourself more if you want to read everything in the reconstructed J.B. Bowler engineering and soft drinks rooms, which are the heart of the collection."
-  - q: "What will I actually see inside?"
-    a: "The building is a real tennis court from 1777. Inside are the reassembled premises of Victorian engineer and mineral water maker J.B. Bowler, a cabinet maker's workshop, a car built in Bath by Horstmann, and displays on quarrying Bath stone."
-  - q: "What else is nearby?"
-    a: "The Royal Crescent, the Circus, the Assembly Rooms, Royal Victoria Park and the Museum of Bath Architecture are all within easy walking distance. That makes it simple to combine with a half-day in the upper town."
+  - q: Where is the Museum of Bath at Work and how do I get there?
+    a: It's on Julian Road (BA1 2RH) in Bath's upper town, north of the Circus and Royal Crescent. From Bath Spa station it's an uphill walk of roughly 20 to 25 minutes through the city centre. From the Royal Crescent it takes only a few minutes.
+  - q: What are the opening hours?
+    a: From April to October it opens every day, 10:30am–5pm. In November, February and March it keeps the same hours but opens at weekends only. It's closed in December and January. Last admission is at 4pm.
+  - q: How long should I spend there?
+    a: Allow about 90 minutes. Give yourself more if you want to read everything in the reconstructed J.B. Bowler engineering and soft drinks rooms, which are the heart of the collection.
+  - q: What will I actually see inside?
+    a: The building is a real tennis court from 1777. Inside are the reassembled premises of Victorian engineer and mineral water maker J.B. Bowler, a cabinet maker's workshop, a car built in Bath by Horstmann, and displays on quarrying Bath stone.
+  - q: What else is nearby?
+    a: The Royal Crescent, the Circus, the Assembly Rooms, Royal Victoria Park and the Museum of Bath Architecture are all within easy walking distance. That makes it simple to combine with a half-day in the upper town.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A Georgian Tennis Court Full of Lathes
@@ -76,7 +70,7 @@ Beyond Bowler's rooms the museum widens out to other Bath trades. The ones to lo
 
 - **The cabinet maker's workshop**, a reconstructed bench-and-tools room showing how furniture was made by hand.
 - **The Horstmann car**, built by the Bath firm of the same name. It's a reminder that this spa town once had a motor industry.
-- **Bath stone displays**, covering the quarrying and mining of the honey-coloured limestone the Royal Crescent and nearly everything else here is built from.
+- **Bath stone displays**, covering the quarrying and mining of the honey-coloured limestone the Royal Crescent and nearly everything else here are built from.
 
 The stone section pays off once you're back outside. It gives you a working-class backstory for the façades you'll pass on the walk downhill.
 
@@ -88,7 +82,7 @@ If you're already at the Royal Crescent or the Circus, it's only a few minutes f
 
 ## Pacing an Afternoon Here
 
-Google lists opening hours of 10:30am to 5pm, seven days a week. Smaller independent museums sometimes change their hours in winter, though, so confirm on the museum's own website before a special trip.
+From April to October the museum opens 10:30am–5pm, seven days a week. In November, February and March it opens at weekends only, and in December and January it is closed. Last admission is at 4pm.
 
 Most people need about 90 minutes, and longer if you read every label in the Bowler rooms. Avoid arriving after about 3:30pm if you want an unhurried look before closing. A visit fits neatly into a morning or afternoon in the upper town. Pair it with the Crescent and the Circus and you get a half-day in the elegant terraces and the workrooms that kept them supplied.
 

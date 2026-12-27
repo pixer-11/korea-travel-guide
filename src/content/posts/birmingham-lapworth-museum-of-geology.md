@@ -19,48 +19,42 @@ gallery:
     license: "foursquare"
     source: "https://foursquare.com/v/4e3d3e01d164b52911a9a6bb"
 place:
-  id: "ChIJMweNhqy9cEgR3FX_XKAi464"
-  name: "Lapworth Museum of Geology"
-  address: "Aston Webb Building, University of Birmingham, Birmingham B15 2TT, UK"
+  id: ChIJMweNhqy9cEgR3FX_XKAi464
+  name: Lapworth Museum of Geology
+  address: Aston Webb Building, University of Birmingham, Birmingham B15 2TT, UK
   rating: 4.7
   userRatingsTotal: 1454
-  googleMapsUrl: "https://maps.google.com/?cid=12601954254463129052&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=12601954254463129052&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 52.449203
   lng: -1.9322309999999998
-  phone: "+44 121 414 7294"
-  openingHours:
-    - "Monday: 10:00 AM – 4:00 PM"
-    - "Tuesday: 10:00 AM – 4:00 PM"
-    - "Wednesday: 10:00 AM – 4:00 PM"
-    - "Thursday: 10:00 AM – 4:00 PM"
-    - "Friday: 10:00 AM – 4:00 PM"
-    - "Saturday: 12:00 – 5:00 PM"
-    - "Sunday: 12:00 – 5:00 PM"
+  phone: +44 121 414 7294
   busyness:
-    updated: 2026-10-01
+    updated: 2026-10-01T00:00:00.000Z
     weekendQuiet:
       - 12
       - 13
       - 16
-    venueId: "ven_34363469414b585f58463352674563397971684e65774d4a496843"
+    venueId: ven_34363469414b585f58463352674563397971684e65774d4a496843
+  hoursOmitted: weekday closing moves between 4pm and 5pm with the season
 tags:
   - "birmingham"
   - "hidden gem"
-quickAnswer: "The Lapworth Museum of Geology sits inside the Aston Webb Building on the University of Birmingham's Edgbaston campus, a short walk from University railway station. It holds Silurian fossils from Dudley's Wenlock limestone, minerals, gems and crystals, and an hour or two covers it. It opens 10am to 4pm on weekdays and 12pm to 5pm on weekends, and the whole weekend window from 12pm to 5pm is its quietest time."
+quickAnswer: The Lapworth Museum of Geology sits inside the Aston Webb Building on the University of Birmingham's Edgbaston campus, a short walk from University railway station. It holds Silurian fossils from Dudley's Wenlock limestone, minerals, gems and crystals, and an hour or two covers it. On weekdays it opens at 10am and closes at 4pm from September to March and at 5pm from April to August. On weekends it opens 12pm to 5pm, and that whole window is its quietest time.
 faq:
-  - q: "How do I get to the Lapworth Museum of Geology?"
-    a: "Take a Cross-City line train from Birmingham New Street to University station, which is under ten minutes. Then walk up through campus to the Aston Webb Building on Chancellor's Court, next to the Old Joe clock tower. The postcode is B15 2TT."
-  - q: "When is the quietest time to visit?"
-    a: "Weekends from 12pm to 5pm, which covers the whole Saturday and Sunday opening window."
-  - q: "What are the opening hours?"
-    a: "Monday to Friday it opens 10am to 4pm. Saturday and Sunday it opens 12pm to 5pm. It is open every day, but check the university website for holiday closures."
-  - q: "How long should I spend there?"
-    a: "Allow 60 to 90 minutes for the fossils, minerals and crystals. Families using the hands-on displays may want longer."
-  - q: "What else is nearby?"
-    a: "The Barber Institute of Fine Arts is a short walk away on the same campus. The Old Joe clock tower stands just outside on Chancellor's Court."
+  - q: How do I get to the Lapworth Museum of Geology?
+    a: Take a Cross-City line train from Birmingham New Street to University station, which is under ten minutes. Then walk up through campus to the Aston Webb Building on Chancellor's Court, next to the Old Joe clock tower. The postcode is B15 2TT.
+  - q: When is the quietest time to visit?
+    a: Weekends from 12pm to 5pm, which covers the whole Saturday and Sunday opening window.
+  - q: What are the opening hours?
+    a: Monday to Friday it opens 10am to 4pm from September to March, and 10am to 5pm from April to August. Saturday and Sunday it opens 12pm to 5pm all year. It closes over Christmas and New Year.
+  - q: How long should I spend there?
+    a: Allow 60 to 90 minutes for the fossils, minerals and crystals. Families using the hands-on displays may want longer.
+  - q: What else is nearby?
+    a: The Barber Institute of Fine Arts is a short walk away on the same campus. The Old Joe clock tower stands just outside on Chancellor's Court.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 ## Under the dome on Chancellor's Court
 
@@ -81,7 +75,7 @@ Expect to spend 60 to 90 minutes. Families should allow longer, because many dis
 
 ## Timing a weekday or weekend visit
 
-The hours change at the weekend. Monday to Friday it opens 10am to 4pm. Saturday and Sunday it opens later and closes later, 12pm to 5pm.
+The hours change at the weekend. Monday to Friday it opens 10am to 4pm from September to March, and until 5pm from April to August. Saturday and Sunday it opens later, from 12pm to 5pm.
 
 The weekend is when it's calmest. Crowd levels tend to stay lower on weekend afternoons than during the week. That makes a weekend afternoon the easy choice for unhurried time at the fossil cases. On weekdays the campus is busy with term-time students. Getting there by 10am gives you the most of the shorter day.
 

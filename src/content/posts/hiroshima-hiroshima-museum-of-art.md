@@ -25,23 +25,14 @@ gallery:
 place:
   id: ChIJK3HPk327WjURYX3Mbfgw-3s
   name: Hiroshima Museum of Art
-  address: '3-2 Motomachi, Naka Ward, Hiroshima, 730-0011, Japan'
+  address: 3-2 Motomachi, Naka Ward, Hiroshima, 730-0011, Japan
   rating: 4.4
   userRatingsTotal: 2956
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=8933788129371651425&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=8933788129371651425&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 34.398696199999996
   lng: 132.4581124
   phone: +81 82-223-2530
-  openingHours:
-    - 'Monday: 9:00 AM – 5:00 PM'
-    - 'Tuesday: 9:00 AM – 5:00 PM'
-    - 'Wednesday: 9:00 AM – 5:00 PM'
-    - 'Thursday: 9:00 AM – 5:00 PM'
-    - 'Friday: 9:00 AM – 5:00 PM'
-    - 'Saturday: 9:00 AM – 5:00 PM'
-    - 'Sunday: 9:00 AM – 5:00 PM'
   busyness:
     updated: 2026-11-14T00:00:00.000Z
     weekdayQuiet:
@@ -54,16 +45,19 @@ place:
       - 14
       - 15
     venueId: ven_73332d776766624d33585952556a573732336b5048334b4a496843
+  openingHours:
+    - 'Monday: Closed'
+    - 'Tuesday: 9:00 AM – 5:00 PM'
+    - 'Wednesday: 9:00 AM – 5:00 PM'
+    - 'Thursday: 9:00 AM – 5:00 PM'
+    - 'Friday: 9:00 AM – 5:00 PM'
+    - 'Saturday: 9:00 AM – 5:00 PM'
+    - 'Sunday: 9:00 AM – 5:00 PM'
+  hoursSource: https://www.hiroshima-museum.jp/guide/
 tags:
   - hiroshima
   - art gallery
-quickAnswer: >-
-  The Hiroshima Museum of Art sits in Motomachi, Naka Ward, inside Hiroshima
-  Central Park, a short walk from Kamiyacho tram stop and about 10 minutes on
-  foot from Peace Memorial Park. It holds French art from Romanticism through
-  Impressionism to Picasso, plus modern Japanese painting, and needs about 1–1.5
-  hours. Go on a weekday between 9am and 10am or 4pm and 5pm for the quietest
-  rooms; avoid weekends from 11am to 4pm.
+quickAnswer: The Hiroshima Museum of Art sits in Motomachi, Naka Ward, inside Hiroshima Central Park, a short walk from Kamiyacho tram stop and about 10 minutes on foot from Peace Memorial Park. It holds French art from Romanticism through Impressionism to Picasso, plus modern Japanese painting, and needs about 1–1.5 hours. It usually closes on Mondays. Go on another weekday between 9am and 10am, or arrive at 4pm, for the quietest rooms; avoid weekends from 11am to 4pm.
 faq:
   - q: When is the quietest time to visit the Hiroshima Museum of Art?
     a: >-
@@ -91,7 +85,7 @@ faq:
       the river.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-27'
 ---
 
 ## A round building in a city park
@@ -115,7 +109,7 @@ A separate section shows modern Japanese painters working in oils and Western st
 
 The rooms make a loop. You walk around the circular plan, and the route itself carries you through the decades. Most people need 60–90 minutes for the permanent collection. Allow more if a special exhibition is on.
 
-The editorial note calls out the quiet courtyard, and it is worth stepping into. Use it as a break between the French rooms and the Japanese section. Benches and open sky give your eyes a rest after the dense canvases indoors.
+The quiet courtyard is worth stepping into. Use it as a break between the French rooms and the Japanese section. Benches and open sky give your eyes a rest after the dense canvases indoors.
 
 ## Getting there from the tram and the Peace Park
 
@@ -129,9 +123,9 @@ One warning. The **Hiroshima Prefectural Museum of Art** is a different museum, 
 
 ## Timing your visit around the crowds
 
-Google lists 9am–5pm every day of the week. Museum hours can change with the season, for exhibition changeovers and over holidays, so check the official site for this month's schedule before you set off.
+The museum is open 9am–5pm, with last entry at 4:30pm. It closes on Mondays, or on the next weekday when Monday is a public holiday, though it opens on some Mondays during special exhibitions. It also closes over New Year and while exhibitions are being changed, so check the calendar on the official site before you set off.
 
-BestTime's forecast of typical foot traffic points to weekdays. It's usually calmest between 9am and 10am, then again from 4pm to 5pm. Try not to come on a weekend between 11am and 4pm, when the galleries tend to be busiest. On a weekday, go to the Van Gogh first and enjoy it with fewer people around.
+Weekdays are the better choice. It's usually calmest between 9am and 10am, then again from 4pm to 5pm. Try not to come on a weekend between 11am and 4pm, when the galleries tend to be busiest. On a weekday, go to the Van Gogh first and enjoy it with fewer people around.
 
 ## Quiet rules inside the galleries
 

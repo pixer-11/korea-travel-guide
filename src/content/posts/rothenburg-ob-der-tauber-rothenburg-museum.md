@@ -20,32 +20,24 @@ gallery: []
 place:
   id: ChIJeaxWCqePmEcRAD9M4kMuGaU
   name: Rothenburg Museum
-  address: 'Klosterhof 5, 91541 Rothenburg ob der Tauber, Germany'
+  address: Klosterhof 5, 91541 Rothenburg ob der Tauber, Germany
   rating: 4.7
   userRatingsTotal: 477
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=11896590759770210048&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=11896590759770210048&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 49.3784147
   lng: 10.176274
   phone: +49 9861 939043
-  openingHours:
-    - 'Monday: 10:00 AM – 6:00 PM'
-    - 'Tuesday: 10:00 AM – 6:00 PM'
-    - 'Wednesday: 10:00 AM – 6:00 PM'
-    - 'Thursday: 10:00 AM – 6:00 PM'
-    - 'Friday: 10:00 AM – 6:00 PM'
-    - 'Saturday: 10:00 AM – 6:00 PM'
-    - 'Sunday: 10:00 AM – 6:00 PM'
+  hoursOmitted: hours change three times a year; afternoons only from mid-January to mid-March
 tags:
   - rothenburg ob der tauber
   - museum
-quickAnswer: The Rothenburg Museum sits in a former Dominican convent at Klosterhof 5, a few minutes' walk from the Marktplatz in Rothenburg ob der Tauber's old town. Highlights include the medieval convent kitchen, the Rothenburg Passion panels and the tankard tied to the Meistertrunk legend. Allow 1.5–2 hours. Hours are 10am–6pm, but they change with the season, so check the official site before you go.
+quickAnswer: The Rothenburg Museum sits in a former Dominican convent at Klosterhof 5, a few minutes' walk from the Marktplatz in Rothenburg ob der Tauber's old town. Highlights include the medieval convent kitchen, the Rothenburg Passion panels and the tankard tied to the Meistertrunk legend. Allow 1.5–2 hours. It opens 10am–6pm from late March to October and 10am–4pm in November and December. From mid-January to mid-March it opens only in the afternoon, 2pm–5pm.
 faq:
   - q: How long should I spend at the Rothenburg Museum?
     a: Allow 1.5–2 hours. That covers the convent kitchen, the Rothenburg Passion panels, the Meistertrunk tankard and the arms collection without rushing.
   - q: What are the opening hours?
-    a: It is open 10am–6pm every day. Hours change with the season and on holidays, so check the museum's official website before you visit.
+    a: From late March to the end of October it opens 10am–6pm every day, and from November to 10 January 10am–4pm. From 11 January to mid-March it opens only in the afternoon, 2pm–5pm. It's closed on 24 and 31 December.
   - q: How do I get there from Rothenburg station?
     a: Walk through the Rödertor into the old town and on to the Marktplatz, about 15–20 minutes. The museum is at Klosterhof 5, just behind St. Jakob's church.
   - q: Is it busy?
@@ -54,7 +46,7 @@ faq:
     a: St. Jakob's church with Riemenschneider's Holy Blood Altar is next door. The Marktplatz, Town Hall, Medieval Crime and Justice Museum and Burggarten are all within a short walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-12'
+updatedDate: '2026-12-27'
 ---
 
 ## A convent behind St. Jakob
@@ -76,9 +68,9 @@ Then head for the collection's best-known pieces:
 
 ## Timing your visit
 
-Plan on 1.5–2 hours to see it properly. Add more if you read every caption on the Passion panels. The museum opens 10am–6pm every day of the week. Like most German museums, its hours change through the year and it may close on some holidays, so check the official website for this month's times.
+Plan on 1.5–2 hours to see it properly. Add more if you read every caption on the Passion panels. The museum opens every day except 24 and 31 December, 10am–6pm from late March to October and 10am–4pm from November to early January. From mid-January to mid-March it opens only from 2pm to 5pm, so don't plan a morning visit then.
 
-The old town fills up as the tour coaches arrive from mid-morning onwards. A museum visit fits well into the middle of the day, when the Marktplatz and Plönlein are at their most crowded. You get the town's history under a roof while the photo spots clear a little. Then go back out in the late afternoon, when the light on the half-timbered houses softens.
+The old town fills up as the tour coaches arrive from mid-morning onwards. From late March to early January, a museum visit fits well into the middle of the day, when the Marktplatz and Plönlein are at their most crowded. You get the town's history under a roof while the photo spots clear a little. Then go back out in the late afternoon, when the light on the half-timbered houses softens.
 
 ## Moving through the rooms
 
