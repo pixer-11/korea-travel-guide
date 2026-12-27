@@ -29,6 +29,9 @@ heroImage:
   focus:
     x: 50
     'y': 25
+draft: true
+heldReason: duplicate
+heldFinal: the same venue as los-angeles-broken-mouth, written twice from two trend lists; that address stays and receives this one. Decided 2026-12-27.
 ---
 
 You find Broken Mouth by following the smell of garlic and soy through a Downtown LA food court, past stalls selling a dozen other things, to a counter with a line that's usually longer than its neighbors'. That line is the tell. Tim Lee's stall has gone from a food-court afterthought to a name people drive across the city for.

@@ -19,6 +19,9 @@ heroImage:
   focus:
     x: 45
     'y': 65
+draft: true
+heldReason: duplicate
+heldFinal: the same venue as tashkent-restaurant-caravan, written twice from two trend lists; that address stays and receives this one. Decided 2026-12-27.
 ---
 
 Tashkent has hundreds of places serving plov, but Caravan is the one people mention first when the conversation turns to where to get it done properly. The restaurant occupies a large, multi-level building built around the idea of Eastern hospitality on a grand scale: carved wooden ceilings, low seating nooks, and dining rooms that feel more like a merchant's house than a modern restaurant.

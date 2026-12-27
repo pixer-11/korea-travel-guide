@@ -27,7 +27,9 @@ faq:
   - q: What else is nearby?
     a: Seongsu-dong's cafe street, Common Ground shipping-container mall, and several Korean and international fashion flagship stores are all within easy walking distance.
 aiGenerated: true
-draft: false
+draft: true
+heldReason: closed
+heldFinal: 'a pop-up that ran from 25 October 2025 to 18 January 2026: Adidas announced the end date itself and Korean coverage gave the same one. Decided 2026-12-27.'
 ---
 ## Why go
 

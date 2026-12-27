@@ -22,6 +22,9 @@ faq:
     a: Karaköy's streets around the hotel have specialty coffee roasters and design shops worth a walk before dinner, and the Galata Bridge and Karaköy/Eminönü ferry terminals are close by for a post-dinner stroll along the water.
 aiGenerated: true
 photoless: true
+draft: true
+heldReason: duplicate
+heldFinal: the same venue as istanbul-lina-anatolian, written twice from two trend lists; that address stays and receives this one. Decided 2026-12-27.
 ---
 
 Karaköy sits right where the Golden Horn meets the Bosphorus, a former port district now packed with galleries, design shops and a new wave of hotel rooftops competing for the same water view. Lina Anatolian Kitchen, on top of The Maestro Hotel, is one of the newer entries in that competition, and in 2026 it's become one of the names people actually mention first.

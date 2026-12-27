@@ -29,6 +29,9 @@ heroImage:
   focus:
     x: 50
     'y': 45
+draft: true
+heldReason: duplicate
+heldFinal: the same venue as dubai-nobu-one-za-abeel, written twice from two trend lists; that address stays and receives this one. Decided 2026-12-27.
 ---
 ## What makes this Nobu different
 

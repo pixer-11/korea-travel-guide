@@ -621,6 +621,14 @@ export function regionRedirects() {
     // Same guide, right address: the car museum is in Konaev, on the road out of Almaty.
     // It was filed under Charyn, a canyon 170 km away (26 Dec, the day it was published).
     ['charyn-retro-museum', 'almaty-tulpar-retro-car-museum'],
+    // Six venues that two trend lists had named differently, so each was written twice
+    // (27 Dec). No record in Google or Bing for either half: the older address stays.
+    ['istanbul-lina-anatolian-kitchen', 'istanbul-lina-anatolian'],
+    ['los-angeles-broken-mouth-lee-s-homestyle', 'los-angeles-broken-mouth'],
+    ['singapore-milli-sky-dining-bar', 'singapore-milli'],
+    ['tashkent-caravan', 'tashkent-restaurant-caravan'],
+    ['dubai-nobu-the-link-one-za-abeel', 'dubai-nobu-one-za-abeel'],
+    ['istanbul-kinu-cafe', 'istanbul-kinu'],
   ];
   // Resolve one hop at build time: when the KEPT twin is itself quarantined,
   // pointing at it produced a 301→301 chain ending wherever the draft rule
