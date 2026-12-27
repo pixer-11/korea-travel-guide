@@ -3907,6 +3907,12 @@
   "reason": "patrol reject: Indoor guitar performance, unrelated to Loy Krathong festival",
   "at": "2026-10-15T22:36:23.978Z"
  },
+ "bangkok-maroon-5-asia-2027\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Maroon_5_live_in_Jakarta.jpg/3840px-Maroon_5_live_in_Jakarta.jpg": {
+  "slug": "bangkok-maroon-5-asia-2027",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Concert stage with performer visuals, valid event hero",
+  "at": "2026-12-27T20:48:21.603Z"
+ },
  "bangkok-my-chemical-romance-bangkok\u0001https://upload.wikimedia.org/wikipedia/commons/3/32/Disco_de_vinilo_de_The_Black_Parade.JPG": {
   "slug": "bangkok-my-chemical-romance-bangkok",
   "verdict": "MISMATCH",
@@ -4626,6 +4632,12 @@
   "reason": "La Rambla's famous tree-lined pedestrian street, Barcelona",
   "reasonKo": "바르셀로나 람블라의 특징적인 거리 풍경",
   "at": "2026-08-04T12:22:19.287Z"
+ },
+ "barcelona-llum-bcn-barcelona-light-festival\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Llum_BCN_2024_al_Teatre_Nacional_-_20240202_220536.jpg/1920px-Llum_BCN_2024_al_Teatre_Nacional_-_20240202_220536.jpg": {
+  "slug": "barcelona-llum-bcn-barcelona-light-festival",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Light beams at dark event, plausible light festival scene",
+  "at": "2026-12-27T20:49:02.673Z"
  },
  "barcelona-mas-cara-world-tour-bad-gyal-barcelona\u0001https://upload.wikimedia.org/wikipedia/commons/8/83/Primavera_Sound_L.A._%2852514286270%29.jpg": {
   "slug": "barcelona-mas-cara-world-tour-bad-gyal-barcelona",
@@ -5753,6 +5765,12 @@
   "reason": "publish gate: Classic facade view of Alte Nationalgalerie museum",
   "at": "2026-11-14T07:45:32.345Z"
  },
+ "berlin-andre-rieu-berlin-concert\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Uber_Arena_20260910_%289%29.JPG/3840px-Uber_Arena_20260910_%289%29.JPG": {
+  "slug": "berlin-andre-rieu-berlin-concert",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Shows Uber Arena venue exterior with signage",
+  "at": "2026-12-27T20:52:18.031Z"
+ },
  "berlin-artms-berlin-2026\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/20250503_ARTMS_Eindhoven_concert_01.jpg/1920px-20250503_ARTMS_Eindhoven_concert_01.jpg": {
   "slug": "berlin-artms-berlin-2026",
   "verdict": "MATCH",
@@ -5788,6 +5806,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Iconic illuminated view of Brandenburg Gate at dusk",
   "at": "2026-10-02T14:00:55.205Z"
+ },
+ "berlin-ctm-festival\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Participative_Audio_Lab.jpg/3840px-Participative_Audio_Lab.jpg": {
+  "slug": "berlin-ctm-festival",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Installation/stage lighting typical of CTM Festival art events",
+  "at": "2026-12-27T20:51:57.581Z"
  },
  "berlin-dussmann-das-kulturkaufhaus\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Dussmann_Kulturkaufhaus_4.JPG/1920px-Dussmann_Kulturkaufhaus_4.JPG": {
   "slug": "berlin-dussmann-das-kulturkaufhaus",
@@ -5885,6 +5909,12 @@
   "reason": "publish gate: Clear exterior facade view of Neues Museum building",
   "at": "2026-10-04T13:31:40.118Z"
  },
+ "berlin-nothing-but-thieves-berlin\u0001https://upload.wikimedia.org/wikipedia/commons/b/b1/Nothing_More_2014.jpg": {
+  "slug": "berlin-nothing-but-thieves-berlin",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Concert stage with crowd, representative of live event",
+  "at": "2026-12-27T20:52:26.341Z"
+ },
  "berlin-pamela\u0001https://fastly.4sqi.net/img/general/original/3710308_4RBMN789MU1ujck7wUSiAsf2NMRC5BKwHpUdqVkU2EA.jpg": {
   "slug": "berlin-pamela",
   "verdict": "MISMATCH",
@@ -5932,6 +5962,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Soviet War Memorial in Tiergarten park, Berlin",
   "at": "2026-10-05T07:51:19.781Z"
+ },
+ "berlin-transmediale-festival\u0001https://upload.wikimedia.org/wikipedia/commons/1/13/Design_Media_Lounge%2C_transmediale.02.jpg": {
+  "slug": "berlin-transmediale-festival",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Venue interior with seating, screens, people - plausible festival hall",
+  "at": "2026-12-27T20:52:35.567Z"
  },
  "berlin-viktoria-park\u0001https://upload.wikimedia.org/wikipedia/commons/3/36/Viktoria_park%2C_berlin_august_2012_-_panoramio.jpg": {
   "slug": "berlin-viktoria-park",
@@ -7016,6 +7052,12 @@
   "reason": "event publish gate: Live concert performer on stage, fits festival event",
   "at": "2026-12-20T20:59:55.937Z"
  },
+ "buenos-aires-louis-tomlinson-tour\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Harry_Styles%2C_Liam_Payne_and_Louis_Tomlinson_X_Factor_Live_Glasgow.jpg/3840px-Harry_Styles%2C_Liam_Payne_and_Louis_Tomlinson_X_Factor_Live_Glasgow.jpg": {
+  "slug": "buenos-aires-louis-tomlinson-tour",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Concert stage photo of performer matches event type",
+  "at": "2026-12-27T20:54:07.151Z"
+ },
  "buenos-aires-love-the-90s-argentina\u0001https://upload.wikimedia.org/wikipedia/commons/3/3e/Love_5.jpg": {
   "slug": "buenos-aires-love-the-90s-argentina",
   "verdict": "MISMATCH",
@@ -7297,6 +7339,12 @@
   "verdict": "MISMATCH",
   "reason": "hand-reviewed: filename shares only \"semana\" with the event title (audit-event-hero-identity --reject)",
   "at": "2026-10-26T19:00:10.431Z"
+ },
+ "buenos-aires-sin-bandera-reunion-tour\u0001https://upload.wikimedia.org/wikipedia/commons/6/65/Sin_Bandera_singing_at_Festival_Vi%C3%B1a_del_Mar.jpg": {
+  "slug": "buenos-aires-sin-bandera-reunion-tour",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Performers singing on concert stage, matches event type",
+  "at": "2026-12-27T20:53:52.471Z"
  },
  "buenos-aires-slayer-buenos-aires-2026\u0001https://upload.wikimedia.org/wikipedia/commons/0/09/Slayer_-_pentagram_-_live_2006.jpg": {
   "slug": "buenos-aires-slayer-buenos-aires-2026",
@@ -8633,6 +8681,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Representative interior view of Cardiff Market with stalls",
   "at": "2026-10-30T08:12:31.566Z"
+ },
+ "catania-festa-di-sant-agata\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Sant%27Agata_2026_Piazza_Iolanda.jpg/3840px-Sant%27Agata_2026_Piazza_Iolanda.jpg": {
+  "slug": "catania-festa-di-sant-agata",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Crowd procession in Catania street, matches festival event",
+  "at": "2026-12-27T20:48:45.729Z"
  },
  "causeway-bay-east-coast-park-precinct\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/East_Coast_Park_Precinct%2C_Fortress_Hill_07-01-2023%286%29.jpg/3840px-East_Coast_Park_Precinct%2C_Fortress_Hill_07-01-2023%286%29.jpg": {
   "slug": "causeway-bay-east-coast-park-precinct",
@@ -11788,6 +11842,12 @@
   "verdict": "MISMATCH",
   "reason": "patrol reject: Aerial landscape, unrelated to concert or venue",
   "at": "2026-12-06T21:24:03.581Z"
+ },
+ "dubai-calvin-harris-dubai\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Calvin_Harris%2C_Rag%27n%27Bone_Man%2C_Sam_Smith_and_Dua_Lipa_performing_at_the_BRIT_Awards_2019.jpg/3840px-Calvin_Harris%2C_Rag%27n%27Bone_Man%2C_Sam_Smith_and_Dua_Lipa_performing_at_the_BRIT_Awards_2019.jpg": {
+  "slug": "dubai-calvin-harris-dubai",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Concert stage with performers, matches event type",
+  "at": "2026-12-27T20:49:31.173Z"
  },
  "dubai-creek-park\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/CREEK_PARK_DUBAI.jpg/3840px-CREEK_PARK_DUBAI.jpg": {
   "slug": "dubai-creek-park",
@@ -16375,6 +16435,12 @@
   "reason": "patrol replace: Professional kitchen, Hong Kong restaurant setting",
   "at": "2026-09-17T22:21:55.659Z"
  },
+ "hong-kong-asian-financial-forum\u0001https://upload.wikimedia.org/wikipedia/commons/a/a3/Salman_F_Rahman_Private_Industry_and_Investment_Advisor_to_Prime_Minister_panel_discussion_Asian_Financial_Forum_Hong_Kong_2020-01-13_%28PID-0034793%29.jpg": {
+  "slug": "hong-kong-asian-financial-forum",
+  "verdict": "MATCH",
+  "reason": "event publish gate: AFF event stage with branded backdrop, speakers on panel",
+  "at": "2026-12-27T20:50:37.853Z"
+ },
  "hong-kong-asics-hong-kong-half-marathon-championships\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Hong_Kong_Skyline_Panorama_-_Dec_2008.jpg/3840px-Hong_Kong_Skyline_Panorama_-_Dec_2008.jpg": {
   "slug": "hong-kong-asics-hong-kong-half-marathon-championships",
   "verdict": "MISMATCH",
@@ -19294,6 +19360,12 @@
   "reason": "event-mode back-audit: Wish tree installation, Yoko Ono's Wish Tree artwork",
   "at": "2026-09-13T16:21:14.352Z"
  },
+ "ivrea-ivrea-carnival-battle-of-the-oranges\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Ivrea_75.jpg/3840px-Ivrea_75.jpg": {
+  "slug": "ivrea-ivrea-carnival-battle-of-the-oranges",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Crowd in costume with oranges at Ivrea Carnival battle",
+  "at": "2026-12-27T20:48:51.025Z"
+ },
  "izmir-agora-of-smyrna\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Izmir_Agora.JPG/1920px-Izmir_Agora.JPG": {
   "slug": "izmir-agora-of-smyrna",
   "verdict": "MATCH",
@@ -20025,6 +20097,12 @@
   "reason": "patrol replace: Modern upscale Jakarta restaurant interior, elegant dining.",
   "at": "2026-10-18T21:42:24.775Z"
  },
+ "jakarta-maroon-5-asia-tour-2027\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Maroon_5_at_JIS.jpg/3840px-Maroon_5_at_JIS.jpg": {
+  "slug": "jakarta-maroon-5-asia-tour-2027",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Concert arena stage with crowd, matches venue type",
+  "at": "2026-12-27T20:49:47.572Z"
+ },
  "jakarta-mayestik-market\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Pintu_Barat_Pasar_Mayestik.JPG/1920px-Pintu_Barat_Pasar_Mayestik.JPG": {
   "slug": "jakarta-mayestik-market",
   "verdict": "MATCH",
@@ -20066,6 +20144,12 @@
   "verdict": "MATCH",
   "reason": "event publish gate: N.Flying member performing at radio/event setting",
   "at": "2026-12-13T20:56:05.946Z"
+ },
+ "jakarta-nancy-ajram-live-in-jakarta\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Nancy_Ajram_signing_ceremony_%283%29.jpg/3840px-Nancy_Ajram_signing_ceremony_%283%29.jpg": {
+  "slug": "jakarta-nancy-ajram-live-in-jakarta",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Nancy Ajram with fans, performer photo valid anywhere",
+  "at": "2026-12-27T20:49:35.709Z"
  },
  "jakarta-national-museum-of-indonesia\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Front_facade_-_National_Museum_Indonesia%2C_Jakarta_%282025%29_-_img_07.jpg/1920px-Front_facade_-_National_Museum_Indonesia%2C_Jakarta_%282025%29_-_img_07.jpg": {
   "slug": "jakarta-national-museum-of-indonesia",
@@ -23979,6 +24063,12 @@
   "reason": "event publish gate: Concert stage scene with band performing live",
   "at": "2026-12-20T20:59:20.991Z"
  },
+ "lima-jungle-live-in-lima\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Jungle%2C_South_Facing_Festival%2C_London.jpg/3840px-Jungle%2C_South_Facing_Festival%2C_London.jpg": {
+  "slug": "lima-jungle-live-in-lima",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Concert stage with band and 'Jungle' logo visible",
+  "at": "2026-12-27T20:53:48.777Z"
+ },
  "lima-karol-g-tropicoqueta-world-tour\u0001https://upload.wikimedia.org/wikipedia/commons/9/91/14_06_2019_Abertura_da_Copa_Am%C3%A9rica_Brasil_2019_%2848064507457%29.jpg": {
   "slug": "lima-karol-g-tropicoqueta-world-tour",
   "verdict": "MATCH",
@@ -26015,6 +26105,12 @@
   "reason": "event publish gate: Performers singing on stage at concert event",
   "at": "2026-10-21T23:52:28.404Z"
  },
+ "macau-chinese-new-year-in-macau\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Edif%C3%ADcio_do_Instituto_para_os_Assuntos_Municipais_12-01-2025.jpg/3840px-Edif%C3%ADcio_do_Instituto_para_os_Assuntos_Municipais_12-01-2025.jpg": {
+  "slug": "macau-chinese-new-year-in-macau",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Macau building decorated with red lanterns for Chinese New Year",
+  "at": "2026-12-27T20:53:25.135Z"
+ },
  "macau-cnblue-live-world-tour-3logy-encore-in-macau\u0001https://upload.wikimedia.org/wikipedia/commons/c/cd/CN_Blue_and_F.T._Island_20120309.jpg": {
   "slug": "macau-cnblue-live-world-tour-3logy-encore-in-macau",
   "verdict": "MATCH",
@@ -26111,6 +26207,12 @@
   "reason": "event publish gate: Performer singing on concert stage, clearly visible",
   "at": "2026-12-02T21:01:00.080Z"
  },
+ "macau-lisa-viva-la-lisa-macao\u0001https://upload.wikimedia.org/wikipedia/commons/d/d9/Concert_with_Lisa_Vroman_%2817106830577%29.jpg": {
+  "slug": "macau-lisa-viva-la-lisa-macao",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Performers singing on stage, fits concert event hero",
+  "at": "2026-12-27T20:50:47.823Z"
+ },
  "macau-macau-international-kart-grand-prix\u0001https://upload.wikimedia.org/wikipedia/commons/f/fd/Klara_Kowalczyk_in_the_F1_Academy_DyD_kart.jpg": {
   "slug": "macau-macau-international-kart-grand-prix",
   "verdict": "MISMATCH",
@@ -26206,6 +26308,12 @@
   "verdict": "MISMATCH",
   "reason": "patrol reject: Photo of karaoke song list, not event/venue",
   "at": "2026-11-02T00:53:00.293Z"
+ },
+ "macau-taemin-world-tour-liminal-in-macau\u0001https://upload.wikimedia.org/wikipedia/commons/6/64/Taemin_at_SHINee_World_V_in_Jakarta_02.jpg": {
+  "slug": "macau-taemin-world-tour-liminal-in-macau",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Performer portrait, correct subject for his tour event",
+  "at": "2026-12-27T20:53:21.598Z"
  },
  "macau-taeyeon-concert-f-l-y-in-macau\u0001https://upload.wikimedia.org/wikipedia/commons/8/8d/Taeyeon_in_2009_Asia_Song_Festival.jpg": {
   "slug": "macau-taeyeon-concert-f-l-y-in-macau",
@@ -28165,6 +28273,12 @@
   "reason": "patrol reject: Craft figurines, not the parade or venue itself",
   "at": "2026-10-08T14:47:45.761Z"
  },
+ "mexico-city-edc-mexico-electric-daisy-carnival\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/EDC2024_Ferris_wheel.jpg/3840px-EDC2024_Ferris_wheel.jpg": {
+  "slug": "mexico-city-edc-mexico-electric-daisy-carnival",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Festival lasers, ferris wheel, crowd - typical EDC scene",
+  "at": "2026-12-27T20:53:08.709Z"
+ },
  "mexico-city-firstkhaotung-1st-fan-meeting-in-mexico\u0001https://upload.wikimedia.org/wikipedia/commons/4/43/Teatro_Metropolitan.jpg": {
   "slug": "mexico-city-firstkhaotung-1st-fan-meeting-in-mexico",
   "verdict": "MATCH",
@@ -28392,6 +28506,12 @@
   "verdict": "MATCH",
   "reason": "hand-picked: the exhibition centre it is held in, not a roller coaster called Time Warp — Expo Santa Fe venue exterior with attendees queuing",
   "at": "2026-12-26T04:02:55.767Z"
+ },
+ "mexico-city-u2-mexico-city-residency\u0001https://upload.wikimedia.org/wikipedia/commons/5/52/U2_performs_at_the_We_Are_One_concert_%283233139514%29.jpg": {
+  "slug": "mexico-city-u2-mexico-city-residency",
+  "verdict": "MATCH",
+  "reason": "event publish gate: U2 performing live onstage with band, concert event",
+  "at": "2026-12-27T20:53:12.535Z"
  },
  "mexico-city-vive-latino-2027\u0001https://upload.wikimedia.org/wikipedia/commons/0/07/Escenario_Doritos_Vive_Latino_2017.jpg": {
   "slug": "mexico-city-vive-latino-2027",
@@ -33730,6 +33850,12 @@
   "reason": "hand-reviewed: skyline strip wider than 3.3:1, blurry sliver in a 16:9 banner (owner photo review 2026-11-13)",
   "at": "2026-11-12T15:42:46.671Z"
  },
+ "paris-paris-half-marathon\u0001https://upload.wikimedia.org/wikipedia/commons/1/1c/Semi-marathon_de_Paris_2015_-_1.JPG": {
+  "slug": "paris-paris-half-marathon",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Runners racing through Paris street, matches event type",
+  "at": "2026-12-27T20:48:34.575Z"
+ },
  "paris-paris-photo\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Paris_Photo_2017_%2838847849132%29.jpg/3840px-Paris_Photo_2017_%2838847849132%29.jpg": {
   "slug": "paris-paris-photo",
   "verdict": "MATCH",
@@ -36966,6 +37092,12 @@
   "reason": "event-mode back-audit: Jay-Z performing live, valid hero for concert event",
   "at": "2026-09-13T16:21:35.429Z"
  },
+ "saint-denis-six-nations-rugby-france-matches-stade-de-france\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Rugby_France_vs_Italy_2022_Six_Nations_03.jpg/3840px-Rugby_France_vs_Italy_2022_Six_Nations_03.jpg": {
+  "slug": "saint-denis-six-nations-rugby-france-matches-stade-de-france",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Stade de France rugby match in progress, correct venue",
+  "at": "2026-12-27T20:48:31.962Z"
+ },
  "saitama-saitama-marathon\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Marathon_-_windmill.jpg/3840px-Marathon_-_windmill.jpg": {
   "slug": "saitama-saitama-marathon",
   "verdict": "MISMATCH",
@@ -38797,6 +38929,12 @@
   "verdict": "MATCH",
   "reason": "Vintage London-themed bagel shop interior, Seoul",
   "at": "2026-07-25T02:49:12.571Z"
+ },
+ "seoul-maroon-5-asia-tour-seoul\u0001https://upload.wikimedia.org/wikipedia/commons/d/d9/Maroon_5_performing_in_Sydney.jpg": {
+  "slug": "seoul-maroon-5-asia-tour-seoul",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Concert stage photo of performer singing, representative of tour",
+  "at": "2026-12-27T20:47:48.239Z"
  },
  "seoul-melon-music-awards-mma-2026\u0001https://upload.wikimedia.org/wikipedia/commons/c/c5/IVE_2024_MMA_2.jpg": {
   "slug": "seoul-melon-music-awards-mma-2026",
@@ -44885,6 +45023,12 @@
   "reason": "patrol reject: Crowd portrait, unrelated to Christmas market event",
   "at": "2026-11-01T23:30:36.636Z"
  },
+ "tbilisi-tbilisi-grand-slam-judo\u0001https://upload.wikimedia.org/wikipedia/commons/a/a3/Tbilisi_Grand_Slam_2021.jpg": {
+  "slug": "tbilisi-tbilisi-grand-slam-judo",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Judo athlete in gi, Italy patch, event context",
+  "at": "2026-12-27T20:53:46.066Z"
+ },
  "tbilisi-tbilisi-international-baroque-music-festival\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Music_of_the_Baroque_%2841622300325%29.jpg/3840px-Music_of_the_Baroque_%2841622300325%29.jpg": {
   "slug": "tbilisi-tbilisi-international-baroque-music-festival",
   "verdict": "MISMATCH",
@@ -47473,6 +47617,12 @@
   "reason": "publish gate: Shows Squero Vecio boatyard with workers and gondolas",
   "at": "2026-09-30T07:53:15.753Z"
  },
+ "venice-venice-carnival-carnevale-di-venezia\u0001https://upload.wikimedia.org/wikipedia/commons/b/b9/Costume_of_the_Venice_carnival_J1.jpg": {
+  "slug": "venice-venice-carnival-carnevale-di-venezia",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Venetian carnival costume, mask, headdress - representative event image",
+  "at": "2026-12-27T20:48:38.773Z"
+ },
  "venice-venice-international-film-festival-mostra-del-cinema\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Chloe_Sevigny_at_the_2025_Venice_Film_Festival.jpg/1920px-Chloe_Sevigny_at_the_2025_Venice_Film_Festival.jpg": {
   "slug": "venice-venice-international-film-festival-mostra-del-cinema",
   "verdict": "MATCH",
@@ -47538,6 +47688,12 @@
   "verdict": "MATCH",
   "reason": "event publish gate: Venetian carnival masks, representative imagery for Verona Carnival",
   "at": "2026-11-29T20:51:40.847Z"
+ },
+ "viareggio-carnevale-di-viareggio\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Cittadella_del_carnevale_di_viareggio_.jpg/3840px-Cittadella_del_carnevale_di_viareggio_.jpg": {
+  "slug": "viareggio-carnevale-di-viareggio",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Cittadella del Carnevale venue with murals, Viareggio",
+  "at": "2026-12-27T20:48:42.951Z"
  },
  "victoria-art-gallery-of-greater-victoria\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Art_Gallery_of_Greater_Victoria_01_%2820479023876%29.jpg/1920px-Art_Gallery_of_Greater_Victoria_01_%2820479023876%29.jpg": {
   "slug": "victoria-art-gallery-of-greater-victoria",
@@ -48399,6 +48555,12 @@
   "verdict": "MISMATCH",
   "reason": "patrol reject: identity: Commons places this in Seattle, post says Yokohama",
   "at": "2026-08-20T20:17:10.148Z"
+ },
+ "yokohama-green-expo-2027-yokohama\u0001https://upload.wikimedia.org/wikipedia/commons/9/9e/%E6%A8%AA%E6%B5%9C%E5%B8%82_%E8%84%B1%E7%82%AD%E7%B4%A0%E3%83%BBGREEN%C3%97EXPO%E6%8E%A8%E9%80%B2%E5%B1%80_%E4%B8%8A%E7%80%AC%E8%B0%B7%E6%95%B4%E5%82%99%E4%BA%8B%E5%8B%99%E6%89%80_2025%E5%B9%B412%E6%9C%8816%E6%97%A5%EF%BC%88%E7%81%AB%EF%BC%89.jpg": {
+  "slug": "yokohama-green-expo-2027-yokohama",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Shows venue building with GREEN×EXPO 2027 event banners",
+  "at": "2026-12-27T20:47:52.835Z"
  },
  "yokohama-harbor-view-park\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Harbor_View_Park_%28Yokohama%29_Observation_deck.jpg/3840px-Harbor_View_Park_%28Yokohama%29_Observation_deck.jpg": {
   "slug": "yokohama-harbor-view-park",
