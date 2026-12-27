@@ -21,6 +21,19 @@ const FIELD_MASK = [
   'places.types',
 ].join(',');
 
+// What one Text Search asks for, by job. `lookup` is geocode-placeless --lookup: all a
+// fact check needs about a venue we hold no id for, and no editorialSummary, so the
+// call is billed one tier lower, with 1,000 free calls a month nothing else uses.
+// movedPlace says where a closed venue went (IDs-only tier, read 2026-12-27).
+export const SEARCH_FIELDS = {
+  full: FIELD_MASK,
+  lookup: [
+    'id', 'displayName', 'formattedAddress', 'location', 'rating', 'userRatingCount', 'priceLevel',
+    'businessStatus', 'googleMapsUri', 'primaryType', 'types', 'regularOpeningHours',
+    'internationalPhoneNumber', 'websiteUri', 'movedPlace', 'movedPlaceId',
+  ].map((f) => `places.${f}`).join(','),
+};
+
 // What one Details call asks for, by job. Google bills a call at the tier of the
 // dearest field in its mask, and every tier has free calls of its own each month
 // (data-fields and pricing pages, read 2026-12-24):
@@ -53,7 +66,8 @@ const PRICE_LEVEL_MAP = {
  * Search for places by free-text query (e.g. "best bindaetteok in Seoul").
  * Returns a normalized array so the rest of the pipeline never touches raw API shapes.
  */
-export async function searchPlaces(query, { max = 5 } = {}) {
+export async function searchPlaces(query, { max = 5, fields = 'full' } = {}) {
+  if (!SEARCH_FIELDS[fields]) throw new Error(`unknown search fields "${fields}"`);
   if (!KEY) throw new Error('GOOGLE_MAPS_API_KEY is not set');
 
   const res = await fetch(SEARCH_URL, {
@@ -61,7 +75,7 @@ export async function searchPlaces(query, { max = 5 } = {}) {
     headers: {
       'Content-Type': 'application/json',
       'X-Goog-Api-Key': KEY,
-      'X-Goog-FieldMask': FIELD_MASK,
+      'X-Goog-FieldMask': SEARCH_FIELDS[fields],
     },
     body: JSON.stringify({ textQuery: query, maxResultCount: max, languageCode: 'en' }),
   });
@@ -216,6 +230,10 @@ function normalizePlace(p) {
     openingHours: p.regularOpeningHours?.weekdayDescriptions, // only when the mask asked (DETAILS_FIELDS.recheck)
     primaryType: p.primaryType,
     types: p.types,
+    // Only when the mask asked (SEARCH_FIELDS.lookup).
+    ...(p.internationalPhoneNumber && { phone: p.internationalPhoneNumber }),
+    ...(p.websiteUri && { website: p.websiteUri }),
+    ...(p.movedPlaceId && { movedTo: p.movedPlaceId }),
   };
 }
 

@@ -20,6 +20,7 @@ import {
   computeCentroid,
   buildCentroids,
   isTarget,
+  lookupTargets,
   buildPlaceBlock,
   insertPlaceIntoFrontmatter,
   writePostFile,
@@ -535,4 +536,25 @@ test('writePostFile stays all-LF when the source file is LF-only (no mixed line 
   } finally {
     await rm(dir, { recursive: true, force: true });
   }
+});
+
+// ── --lookup: what Google knows, written down, no post changed (2026-12-27) ──
+
+test('lookupTargets skips venues already answered, held guides, events and guides with an id', () => {
+  const post = (file, fm = {}) => ({ file: `${file}.md`, fm: { region: 'Seoul', category: 'restaurant', ...fm } });
+  const posts = [post('a'), post('b'), post('held', { draft: true }), post('show', { category: 'event' }), post('known', { place: { id: 'x' } }), post('c')];
+  const names = (o) => lookupTargets(posts, o).map((p) => p.file);
+  assert.deepEqual(names({}), ['a.md', 'b.md', 'c.md']);
+  assert.deepEqual(names({ seen: { a: {} } }), ['b.md', 'c.md']);
+  assert.deepEqual(names({ slugs: new Set(['c', 'held', 'known']) }), ['c.md']);
+  assert.deepEqual(names({ limit: 2 }), ['a.md', 'b.md']);
+  assert.deepEqual(names({ limit: 0 }), []);
+});
+
+test('the lookup mask stays one tier under the full one and asks where a closed venue went', async () => {
+  const { SEARCH_FIELDS } = await import('./lib/places.mjs');
+  assert.match(SEARCH_FIELDS.lookup, /places\.businessStatus/);
+  assert.match(SEARCH_FIELDS.lookup, /places\.movedPlaceId/);
+  assert.match(SEARCH_FIELDS.lookup, /places\.regularOpeningHours/);
+  assert.doesNotMatch(SEARCH_FIELDS.lookup, /editorialSummary|reviews|photos/);
 });

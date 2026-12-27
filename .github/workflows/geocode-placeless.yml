@@ -23,6 +23,14 @@ on:
         description: 'Max posts to process this run (1 Places search call each)'
         required: false
         default: ''
+      lookup:
+        description: 'true = only write down what Google knows (data/logs/placeless-lookup.json); no post changes, no message'
+        required: false
+        default: ''
+      slugs:
+        description: 'With lookup: only these guides, comma-separated'
+        required: false
+        default: ''
   # No gh CLI on the dev box, so committing data/geocode-trigger is the manual
   # trigger: its first line is the region argument ('' = all regions). Same
   # review-per-run intent as workflow_dispatch — the file only changes when a
@@ -30,6 +38,11 @@ on:
   push:
     branches: [main]
     paths: ['data/geocode-trigger']
+
+# A lookup spends the day's Text Searches, so it waits for publish and refresh.
+concurrency:
+  group: places-quota
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -51,6 +64,8 @@ jobs:
         id: geocode
         env:
           GOOGLE_MAPS_API_KEY: ${{ secrets.GOOGLE_MAPS_API_KEY }}
+          LOOKUP: ${{ inputs.lookup }}
+          SLUGS: ${{ inputs.slugs }}
         run: |
           REGION="${{ github.event.inputs.region }}"
           # push-trigger path: the region comes from the trigger file's first line
@@ -60,6 +75,8 @@ jobs:
           args=()
           if [ -n "$REGION" ]; then args+=("--region=$REGION"); fi
           if [ -n "${{ github.event.inputs.limit }}" ]; then args+=("--limit=${{ github.event.inputs.limit }}"); fi
+          if [ "$LOOKUP" = "true" ]; then args+=("--lookup"); fi
+          if [ -n "$SLUGS" ]; then args+=("--slugs=$SLUGS"); fi
           # pipefail: without it the pipeline's exit status is tee's, so a
           # crashed node (e.g. a missing import) reported SUCCESS with an empty
           # log — exactly what run 4c72a65 did. 2>&1 puts the crash reason in
@@ -81,19 +98,21 @@ jobs:
         run: |
           git config user.name "content-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add src/content/posts data/logs/geocode-last-run.txt
+          git add src/content/posts data/logs/geocode-last-run.txt data/places-budget.json
+          [ -f data/logs/placeless-lookup.json ] && git add data/logs/placeless-lookup.json
           summary=$(tail -1 /tmp/geocode.log)
           echo "summary=$summary" >> "$GITHUB_OUTPUT"
           if git diff --staged --quiet; then
             echo "changed=0" >> "$GITHUB_OUTPUT"
           else
             echo "changed=1" >> "$GITHUB_OUTPUT"
-            git commit -m "data: geocode placeless posts (Places verified)"
+            if [ "${{ inputs.lookup }}" = "true" ]; then git commit -m "chore: what Google knows about guides without a place id"
+            else git commit -m "data: geocode placeless posts (Places verified)"; fi
             bash scripts/git-push-retry.sh "${{ github.ref_name }}"
           fi
 
       - name: Notify Telegram (Korean)
-        if: always()
+        if: always() && inputs.lookup != 'true'
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}

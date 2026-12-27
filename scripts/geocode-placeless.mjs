@@ -12,6 +12,11 @@
 //   node scripts/geocode-placeless.mjs --dry-run --region=Seoul
 //   node scripts/geocode-placeless.mjs --region=Seoul --limit=5
 //   node scripts/geocode-placeless.mjs                        # all placeless posts, all regions
+//   node scripts/geocode-placeless.mjs --lookup --limit=60    # write down what Google knows
+//       (open, closed, moved, address, hours, site) in data/logs/placeless-lookup.json
+//       and change no post. A venue already looked up is not asked again; --slugs=a,b
+//       names them. 2026-12-27: 178 public café and restaurant guides had no place.id,
+//       so nothing ever re-checked them, and two had been closed since September.
 import './lib/env.mjs'; // MUST be first — loads .env before places.mjs reads the API key
 import { readdir, readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
@@ -19,6 +24,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 import yaml from 'js-yaml';
 import matter from 'gray-matter';
 import { searchPlaces } from './lib/places.mjs';
+import { SEARCH_DAILY_CAP, claimSearch, recordSearch } from './lib/places-budget.mjs';
 import { haversineKm } from '../src/lib/itinerary.mjs';
 
 const POSTS_DIR = fileURLToPath(new URL('../src/content/posts/', import.meta.url));
@@ -31,6 +37,12 @@ export const DRY_RUN = argv.includes('--dry-run');
 export const REGION = (argv.find((a) => a.startsWith('--region=')) || '').split('=')[1] || null;
 const limitRaw = (argv.find((a) => a.startsWith('--limit=')) || '').split('=')[1];
 export const LIMIT = limitRaw ? Number(limitRaw) : Infinity;
+const LOOKUP = argv.includes('--lookup');
+const SLUGS = new Set(((argv.find((a) => a.startsWith('--slugs=')) || '').split('=')[1] || '').split(/[,\s]+/).filter(Boolean));
+const LOOKUP_FILE = fileURLToPath(new URL('../data/logs/placeless-lookup.json', import.meta.url));
+// Text Searches a lookup leaves for the day's publish run, which has used at most 10
+// since the cut to five posts a day (55 once in November).
+const LEFT_FOR_PUBLISH = 25;
 
 // ── pure helpers (unit-tested in geocode-placeless.test.mjs) ───────────────
 
@@ -353,11 +365,54 @@ export async function writePostFile(filePath, fm, body, sourceRaw = body) {
   await writeFile(filePath, out, 'utf8');
 }
 
+/** The lookup's list: named slugs first come, first asked; anything answered already is skipped. */
+export function lookupTargets(posts, { slugs = new Set(), seen = {}, limit = Infinity } = {}) {
+  return posts
+    .filter((p) => isTarget(p.fm) && (!slugs.size || slugs.has(p.file.replace(/\.md$/, ''))))
+    .filter((p) => !seen[p.file.replace(/\.md$/, '')])
+    .slice(0, limit);
+}
+
+async function lookup(allPosts, centroids) {
+  let seen = {};
+  try { seen = JSON.parse(await readFile(LOOKUP_FILE, 'utf8')); } catch { /* the first run */ }
+  const { spentToday } = await claimSearch('other');
+  const room = Math.max(0, SEARCH_DAILY_CAP - spentToday - LEFT_FOR_PUBLISH);
+  const targets = lookupTargets(allPosts, { slugs: SLUGS, seen, limit: Math.min(LIMIT, room) });
+  let asked = 0;
+  const tally = {};
+  for (const t of targets) {
+    const region = t.fm.region;
+    const tmp = titleMainPart(t.fm.title, region);
+    const query = buildQuery(t.fm.title, region);
+    let results;
+    asked++;
+    try {
+      results = await searchPlaces(query, { max: 3, fields: 'lookup' });
+    } catch (e) {
+      console.log(`SKIPPED (search error: ${String(e.message).slice(0, 160)}): ${t.file}`);
+      if (/\b429\b|RESOURCE_EXHAUSTED/.test(e.message)) break; // the day is spent
+      continue;
+    }
+    const rows = results.map(({ photos, editorialSummary, ...r }) => ({
+      ...r, gate: evaluateGate({ titleMainPart: tmp, region, result: r, centroid: centroids.get(region) || null }).reason,
+    }));
+    seen[t.file.replace(/\.md$/, '')] = { at: new Date().toISOString().slice(0, 10), query, results: rows };
+    const word = rows[0] ? (rows[0].gate === 'ok' ? 'ok' : rows[0].gate.split(/ [—(]/)[0]) : 'nothing found';
+    tally[word] = (tally[word] || 0) + 1;
+    console.log(`${word}: ${t.file} ← ${rows[0]?.name ?? '-'} · ${rows[0]?.businessStatus ?? '-'} · ${rows[0]?.rating ?? '-'}`);
+  }
+  await recordSearch('other', asked);
+  await writeFile(LOOKUP_FILE, JSON.stringify(seen, null, 1) + '\n', 'utf8');
+  console.log(`\nGEOCODE RESULT: looked up ${asked} (${Object.entries(tally).map(([k, v]) => `${k} ${v}`).join(', ') || 'none'}), ${Object.keys(seen).length} on file, room was ${room}`);
+}
+
 // ── main ─────────────────────────────────────────────────────────────────
 
 async function main() {
   const allPosts = await loadPosts();
   const centroids = buildCentroids(allPosts);
+  if (LOOKUP) return lookup(allPosts, centroids);
 
   let targets = allPosts.filter((p) => isTarget(p.fm));
   if (REGION) targets = targets.filter((p) => String(p.fm.region || '').toLowerCase() === REGION.toLowerCase());
