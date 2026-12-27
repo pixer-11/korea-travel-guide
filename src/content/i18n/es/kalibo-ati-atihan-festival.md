@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: kalibo-ati-atihan-festival
-srcHash: 'ca59bd881adb'
+srcHash: '58ca4779d1ed'
 title: 'Festival Ati-Atihan: fechas, entradas y lugar (Kalibo)'
-description: Las fechas de la edición de 2027 del Festival Ati-Atihan, en Kalibo (Aklan), son del 11 al 18 de enero. La jornada principal es el domingo 17 de enero, tercer domingo del mes.
-quickAnswer: Las fechas de la edición de 2027 del Festival Ati-Atihan, en Kalibo (Aklan), son del 11 al 18 de enero, y su jornada principal es el domingo 17 de enero, tercer domingo del mes. Los desfiles y el baile callejero del sadsad llenan el centro de la ciudad en torno al parque Pastrana y la catedral de Kalibo, y cualquiera que esté en la calle puede presenciarlos. Lo habitual es llegar en avión al aeropuerto internacional de Kalibo y resolver el alojamiento con meses de antelación, porque durante esa semana la ciudad se llena por completo.
+description: La jornada principal del Festival Ati-Atihan, en Kalibo (Aklan), es el domingo 17 de enero de 2027, tercer domingo del mes, y cierra cerca de una semana de actos.
+quickAnswer: La jornada principal del Festival Ati-Atihan, en Kalibo (Aklan), es el domingo 17 de enero de 2027, tercer domingo del mes, y cierra cerca de una semana de actos. Los desfiles y el baile callejero del sadsad llenan el centro de la ciudad en torno al parque Pastrana y la catedral de Kalibo, y cualquiera que esté en la calle puede presenciarlos. Lo habitual es llegar en avión al aeropuerto internacional de Kalibo y resolver el alojamiento con meses de antelación, porque durante esa semana la ciudad se llena por completo.
 faq:
   - q: ¿Cuáles son las fechas del Festival Ati-Atihan en 2027?
-    a: Las fechas de la edición de 2027 son del 11 al 18 de enero, en Kalibo (Aklan). La jornada principal es el domingo 17 de enero, tercer domingo del mes, que concentra el mayor baile callejero y la procesión nocturna a la luz de las velas.
+    a: 'La jornada principal es el domingo 17 de enero de 2027, tercer domingo del mes, que concentra el mayor baile callejero y la procesión nocturna a la luz de las velas. El programa va creciendo en los días previos: tanto en 2025 como en 2026 empezó el 10 de enero. El calendario completo lo publica el ayuntamiento de Kalibo, por lo general poco antes del festival.'
   - q: ¿Hacen falta entradas para el Ati-Atihan?
     a: No se necesita entrada para ver los desfiles callejeros ni para sumarse a ellos, ya que recorren las calles públicas de Kalibo en torno al parque Pastrana y la catedral de Kalibo. Las condiciones particulares para presenciar la competición organizada las fijan los organizadores municipales de Kalibo.
   - q: ¿Cómo se llega a Kalibo para el festival?
@@ -26,11 +26,11 @@ Se le conoce como la «madre de todos los festivales filipinos», y buena parte 
 
 Las caras tiznadas remiten al relato sobre el origen de la fiesta. Según la leyenda, unos datus llegados de Borneo desembarcaron en Panay y comerciaron con Marikudo, jefe de los ati, el pueblo que habitaba la isla desde antes. Pintarse de oscuro es una forma de rendirles homenaje. Más tarde, el catolicismo de la época española superpuso la devoción al Santo Niño a aquella celebración más antigua, y desde entonces ambas han permanecido unidas.
 
-## Del 11 al 18 de enero de 2027: cómo crece la semana
+## 17 de enero de 2027: cómo crece la semana
 
-Las fechas de la edición de 2027 son del 11 al 18 de enero. El momento culminante es el tercer domingo de enero, que en 2027 cae el día 17. En los días previos el ambiente va creciendo poco a poco: bailan los grupos, salen las delegaciones de colegios y de barrios (barangays), y cada tarde hay más tambores por las calles.
+El festival culmina y termina el tercer domingo de enero, que en 2027 cae el día 17. En los días previos el ambiente va creciendo poco a poco: bailan los grupos, salen las delegaciones de colegios y de barrios (barangays), y cada tarde hay más tambores por las calles.
 
-El domingo es el gran día. La mayoría de los visitantes organiza su viaje en torno a él y llega a la ciudad el viernes o el sábado. El programa dominical suele reunir la misa en honor del Santo Niño, una larga jornada de baile en la calle y, ya de noche, una procesión religiosa a la luz de las velas por el centro. El último día, el 18 de enero, sirve de cierre a la semana.
+El domingo es el gran día. La mayoría de los visitantes organiza su viaje en torno a él y llega a la ciudad el viernes o el sábado. El programa dominical suele reunir la misa en honor del Santo Niño, una larga jornada de baile en la calle y, ya de noche, una procesión religiosa a la luz de las velas por el centro.
 
 Por lo general, las tribus que compiten actúan con el traje completo durante el último fin de semana, y es entonces cuando se ven los tocados más elaborados. Si solo dispone de un día, que sea el domingo: la procesión de las velas muestra la vertiente devocional que el desfile diurno a veces oculta.
 

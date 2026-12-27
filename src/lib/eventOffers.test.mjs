@@ -19,6 +19,8 @@ test('resellers and aggregators are refused', () => {
     'https://askjapantickets.com/event/ateez-world-tour/', // buys a ticket for you; not the sale
     'https://www.japanconcerttickets.com/event/ateez-in-tokyo-2027-02-02/',
     'https://www.runningcalendar.co.nz/calendar/running/marathons/', // a list of races
+    'https://www.theticketmerchant.co.nz/concerts-tickets/le-currents-tickets', // sells tickets on
+    'https://tokyocheapo.com/events/wrestle-kingdom/', // a magazine's own calendar
   ]) assert.equal(normalizeOffer({ url }), null, url);
 });
 
@@ -46,6 +48,7 @@ test('ordinary sellers with a similar look are kept', () => {
     'https://t.pia.jp/pia/event/event.do?eventCd=1',
     'https://feverup.com/m/868870',
     'https://www.teleticket.com.pe/campaign/fuerza-regida',
+    'https://www.ticketmaster.co.nz/le-currents-taupo-tickets/artist/1',
   ]) assert.deepEqual(normalizeOffer({ url }), { url }, url);
 });
 

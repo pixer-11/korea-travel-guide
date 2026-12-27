@@ -1,17 +1,17 @@
 ---
 title: 'IEB+ Argentina Open (ATP Buenos Aires): Dates, Tickets & Venue (Buenos Aires)'
-description: The IEB+ Argentina Open (ATP Buenos Aires) is an ATP 250 clay-court tournament held in February 2027 at the Buenos Aires Lawn Tennis Club in Palermo, where the main show court is the Estadio Guillermo Vilas.
+description: The IEB+ Argentina Open (ATP Buenos Aires) is an ATP 250 clay-court tournament, set for February 6 to 14, 2027 at the Buenos Aires Lawn Tennis Club in Palermo. Tickets are sold by session through Ticketek.
 country: Argentina
 region: Buenos Aires
 category: event
 pubDate: '2026-10-29'
-eventStartDate: '2027-02-08'
+eventStartDate: '2027-02-06'
 eventEndDate: '2027-02-14'
 eventRecurring: true
 eventVenue: Buenos Aires Lawn Tennis Club
 eventOrganizer:
-  name: ATP Tour
-  url: https://www.atptour.com
+  name: IEB+ Argentina Open
+  url: https://iebmasargentinaopen.com/
 eventFactsAsked: true
 heroImage:
   url: https://upload.wikimedia.org/wikipedia/commons/6/69/PXL_20250214_194701103.PANO.jpg
@@ -25,10 +25,10 @@ gallery: []
 tags:
   - buenos aires
   - event
-quickAnswer: The IEB+ Argentina Open (ATP Buenos Aires) is an ATP 250 clay-court tournament held in February 2027 at the Buenos Aires Lawn Tennis Club in Palermo, where the main show court is the Estadio Guillermo Vilas. The 2027 edition is reported to be the last one on clay before the event moves to hard courts in 2028. The organiser publishes dates, the order of play and ticket links on the tournament's official site.
+quickAnswer: The IEB+ Argentina Open (ATP Buenos Aires) is an ATP 250 clay-court tournament, set for February 6 to 14, 2027 at the Buenos Aires Lawn Tennis Club in Palermo. The main show court is the Estadio Guillermo Vilas, and tickets are sold by session through Ticketek. The 2027 edition is reported to be the last one on clay before the event moves to hard courts in 2028.
 faq:
   - q: When is the IEB+ Argentina Open 2027?
-    a: It takes place in February 2027. Qualifying is held on the opening weekend and the main draw runs through the following week. The organiser publishes the exact dates and the daily order of play on the tournament's official site.
+    a: From February 6 to 14, 2027. Qualifying is held on the opening weekend, and the main draw runs through the following week to the finals on the closing weekend. The daily order of play is published on the tournament's official site.
   - q: Where is the tournament held and how do I get there?
     a: It is held at the Buenos Aires Lawn Tennis Club in Palermo, and the main court is the Estadio Guillermo Vilas. Most fans take Subte Line D to Olleros station and walk about 15 minutes east, or they come by taxi or ride-hail.
   - q: Is 2027 really the last edition on clay?
@@ -40,6 +40,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOffers:
+  url: https://www.ticketek.com.ar/argentina-open/buenos-aires-lawn-tennis-club
+updatedDate: '2026-12-28'
 ---
 Red dust gets onto the shoelaces of the players, the ball kids and anyone in the front rows. At the IEB+ Argentina Open the courts are crushed brick, which Argentines call *polvo de ladrillo*. That brick surface has defined the tournament for decades, and the 2027 edition is reported to be its last.
 
@@ -51,7 +54,7 @@ Buenos Aires has long been part of South America's February clay swing, the run 
 
 ## When the tournament takes place
 
-The IEB+ Argentina Open takes place in February 2027. It is an ATP 250 event, so it follows the usual format for that level:
+The 2027 tournament runs from Saturday, February 6 to Sunday, February 14. It is an ATP 250 event, so it follows the usual format for that level:
 
 - Qualifying rounds on the opening weekend
 - A main draw that runs through the following week
@@ -79,9 +82,11 @@ Street parking near the club is scarce on tournament days. Most visitors leave t
 
 ## Tickets and sessions
 
-The organiser publishes ticket links and session details on the tournament's official site.
+Tickets are sold by session through Ticketek, and general sale for 2027 opened in December 2026. A day ticket covers every match of the day session, on the main court and the smaller ones. A night ticket lets you in from the set time for the two evening matches on the main court.
 
-Grounds passes and stadium seats are generally sold separately, and the weekend finals are the hardest seats to get. Qualifying days and the first rounds usually draw smaller crowds, so those are the days when wandering between outer courts works best.
+Seats are numbered only on the main court. On the smaller courts you sit wherever there's room. The weekend finals are the hardest seats to get. Qualifying days and the first rounds usually draw smaller crowds, so those are the days when wandering between outer courts works best.
+
+A few of the organiser's rules are worth knowing. Photo and video cameras aren't allowed in. Children need their own ticket from the age of 4. To go out and come back in, you need both your ticket and your wristband. And if rain stops play after a set has been completed, the session counts as played and the ticket isn't moved to another day.
 
 Fans who want to see local players usually look at the order of play first. Argentine names tend to get the stadium slots and the loudest crowds.
 

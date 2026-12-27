@@ -160,11 +160,12 @@ test('a rewrite escapes ~, checks its description, keeps a news source out of of
 });
 
 // The whole road one guide takes: the first reply, then (when it asks for more than
-// a stamp) the blind second one. `second` is that reply, null when it cannot be read.
-const road = async (claim, verdict, today, { recurring = true, country = 'X', placeholder = false, second = verdict, budget = { left: 5 } } = {}) => {
+// a stamp) the blind second one, and where those two differ a blind third. `second`
+// and `third` are those replies, null when one cannot be read.
+const road = async (claim, verdict, today, { recurring = true, country = 'X', placeholder = false, second = verdict, third = second, budget = { left: 5 } } = {}) => {
   const asks = [];
-  const { act: final } = await recheck({ claim, country, recurring, placeholder, today, verdict, budget, ask: async (blind) => { asks.push(blind); return second; } });
-  // the second question never tells the days, nor the summary that repeats them
+  const { act: final } = await recheck({ claim, country, recurring, placeholder, today, verdict, budget, ask: async (blind) => { asks.push(blind); return asks.length > 1 ? third : second; } });
+  // neither question tells the days, nor the summary that repeats them
   for (const q of asks) assert.deepEqual([q.name, q.city, q.startDate, q.endDate, q.summary], [claim.name, claim.city, null, null, null]);
   return { final, asked: asks.length, does: [final.action, final.startDate, final.endDate].filter(Boolean).join(' ') };
 };
@@ -173,7 +174,9 @@ const EVE = '2026-12-23';
 // 12-22: a concert a day off was stamped as "a difference too small to rewrite for".
 // 12-24: seventeen date differences had been stamped as "minor" or noted as "under
 // way"; every one that was looked up was the guide's mistake.
-test('any other day is settled by a second reply: the same days twice, or the guide stays as it is', async () => {
+// 12-28: where the second reply differed the guide stayed as it was and was filed as
+// answered, a trout festival that opened a week later among them. A third decides.
+test('any other day is settled by two replies out of three, or the guide stays as it is', async () => {
   for (const [name, claim, source] of [
     ['a concert', ['2027-02-01', '2027-02-01'], ['2027-02-02', '2027-02-02']],
     ['an added night', ['2027-02-01', '2027-02-01'], ['2027-02-01', '2027-02-02']],
@@ -188,15 +191,26 @@ test('any other day is settled by a second reply: the same days twice, or the gu
     const said = v({ startDate: source[0], endDate: source[1], venue: 'Hall' });
     const agreed = await road(c, said, EVE);
     assert.deepEqual([agreed.asked, agreed.does, agreed.final.venue], [1, `rewrite ${source.join(' ')}`, 'Hall'], name);
-    // the second reply repeats the guide's days, or cannot be read
-    const no = await road(c, said, EVE, { second: v({ startDate: claim[0], endDate: claim[1] }) });
-    assert.deepEqual([no.final.action, !!no.final.again], ['report', false], `${name}: asked and answered`);
-    const other = await road(c, said, EVE, { second: v({ startDate: '2027-03-20', endDate: '2027-03-21' }) });
-    assert.deepEqual([other.final.action, !!other.final.again], ['report', false], `${name}: two replies, two answers`);
-    const mute = await road(c, said, EVE, { second: null });
-    assert.deepEqual([mute.final.action, mute.final.again], ['report', true], `${name}: not answered, so the next run asks`);
-    const broken = await road(c, said, EVE, { second: { ...said, endDate: '2026-01-01' } });
-    assert.deepEqual([broken.final.action, broken.final.again], ['report', true], `${name}: a last day before the first is no answer`);
+    // the second reply repeats the guide's days, or has days of its own: a third decides
+    const own = v({ startDate: claim[0], endDate: claim[1] }), late = v({ startDate: '2027-03-20', endDate: '2027-03-21' });
+    for (const [second, third, does] of [
+      [own, said, `rewrite ${source.join(' ')}`], [late, said, `rewrite ${source.join(' ')}`],
+      [own, own, 'stamp'], [late, late, 'rewrite 2027-03-20 2027-03-21'],
+      [own, late, 'report'], [late, own, 'report'],
+    ]) {
+      const r = await road(c, said, EVE, { second, third });
+      assert.deepEqual([r.asked, r.does, !!r.final.again], [2, does, false], `${name}: ${second.startDate}, then ${third.startDate}`);
+    }
+    // not answered, so the next run asks: a reply that cannot be read, one whose last
+    // day is before its first, and no question left for the third
+    for (const [asked, more] of [
+      [1, { second: null }], [1, { second: { ...said, endDate: '2026-01-01' } }],
+      [2, { second: own, third: null }], [2, { second: own, third: { ...said, endDate: '2026-01-01' } }],
+      [1, { second: own, third: said, budget: { left: 1 } }],
+    ]) {
+      const r = await road(c, said, EVE, more);
+      assert.deepEqual([r.asked, r.final.action, r.final.again], [asked, 'report', true], `${name}: ${JSON.stringify(more)}`);
+    }
   }
   const c = { name: 'S', city: 'C', startDate: '2027-02-01', endDate: '2027-02-01', venue: 'Hall' };
   assert.equal((await road(c, v({ startDate: '2027-02-02', endDate: '' }), EVE)).does, 'rewrite 2027-02-02 2027-02-02', 'an empty last day means one day');
@@ -228,8 +242,9 @@ test('a guide is never taken down for being wrong about its own days, nor for on
   const show = { name: 'Show', city: 'C', startDate: '2027-01-02', endDate: '2027-01-03' };
   const past = v({ startDate: '2026-01-02', endDate: '2026-01-03' });
   assert.equal((await road(show, past, EVE, { recurring: false })).final.action, 'hold');
-  for (const [startDate, endDate] of [['2027-01-02', '2027-01-03'], ['2025-05-02', '2025-05-03']]) {
-    assert.equal((await road(show, past, EVE, { recurring: false, second: v({ startDate, endDate }) })).final.action, 'report', startDate);
+  const own = v({ startDate: '2027-01-02', endDate: '2027-01-03' }), older = v({ startDate: '2025-05-02', endDate: '2025-05-03' });
+  for (const [second, third, does] of [[own, own, 'stamp'], [own, older, 'report'], [older, own, 'report'], [own, past, 'hold'], [older, older, 'hold']]) {
+    assert.equal((await road(show, past, EVE, { recurring: false, second, third })).final.action, does, `${second.startDate}, then ${third.startDate}`);
   }
 });
 test('a running event with other days than the source is corrected', async () => {
@@ -295,10 +310,14 @@ test('no guide is taken down on one reply', async () => {
   const on = v({ startDate: '2027-01-05', endDate: '2027-01-05' });
   const elsewhen = v({ startDate: '2027-03-05', endDate: '2027-03-05' });
   const after = async (said, second, more) => { const r = await road(claim, said, EVE, { second, ...more }); return [r.asked, r.final.action, r.final.reason ?? !!r.final.again]; };
-  // called off: the second reply names this edition too
+  // called off: two replies name this edition. One alone takes nothing down, but it
+  // is not filed either: an awards show cancelled on 8 December was found by one
+  // reply on the 28th, the other still had the old announcement, and nobody would
+  // have asked again before the night itself.
   assert.deepEqual(await after(off, off), [1, 'hold', 'cancelled']);
   for (const second of [on, elsewhen, away, { status: 'unconfirmed' }, { status: 'not_found', note: 'It was cancelled.' }, { ...off, calledOff: '2026-01-05' }]) {
-    assert.deepEqual(await after(off, second), [1, 'report', false], JSON.stringify(second));
+    assert.deepEqual(await after(off, second), [2, 'report', true], JSON.stringify(second));
+    assert.deepEqual(await after(off, second, { third: off }), [2, 'hold', 'cancelled'], JSON.stringify(second));
   }
   // the day in one reply and its month in the other agree; two days of one month do not
   assert.deepEqual(await after(off, { ...off, calledOff: '2027-01' }), [1, 'hold', 'cancelled']);
@@ -309,8 +328,14 @@ test('no guide is taken down on one reply', async () => {
   }
   // another country: unless the second reply finds the guide's own days
   for (const second of [away, elsewhen, { status: 'unconfirmed' }]) assert.deepEqual(await after(away, second), [1, 'hold', 'wrong-country'], JSON.stringify(second));
-  assert.deepEqual(await after(away, on), [1, 'report', false], 'on as planned after all');
+  assert.deepEqual(await after(away, on), [2, 'stamp', false], 'on as planned after all');
+  assert.deepEqual(await after(away, on, { third: away }), [2, 'hold', 'wrong-country']);
+  assert.deepEqual(await after(away, on, { third: { status: 'unconfirmed' } }), [2, 'report', false], 'a third that knows nothing takes nothing down');
   // no second reply, or none that can be read: the next run asks
+  for (const said of [off, away]) {
+    assert.deepEqual(await after(said, on, { third: null }), [2, 'report', true]);
+    assert.deepEqual(await after(said, on, { budget: { left: 1 } }), [1, 'report', true]);
+  }
   for (const said of [off, away]) {
     assert.deepEqual(await after(said, null), [1, 'report', true]);
     for (const status of [null, ['not_found'], 'cancelled']) assert.deepEqual(await after(said, { ...said, status }), [1, 'report', true]);
@@ -318,12 +343,16 @@ test('no guide is taken down on one reply', async () => {
     assert.deepEqual(await after(said, said, { budget: { left: 0 } }), [0, 'report', true]);
   }
 });
-test('second questions stop at the bound, and what is left over is asked next time', async () => {
+test('second and third questions share one bound, and what is left over is asked next time', async () => {
   const budget = { left: 15 };
   const claim = { name: 'S', city: 'C', startDate: '2027-02-01', endDate: '2027-02-01' };
   const all = await Promise.all(Array.from({ length: 16 }, () => road(claim, v({ startDate: '2027-02-02' }), EVE, { budget })));
   assert.equal(all.reduce((n, r) => n + r.asked, 0), 15);
   assert.deepEqual(all.filter((r) => r.final.action !== 'rewrite').map((r) => [r.final.action, r.final.again]), [['report', true]]);
+  const split = { left: 15 }, own = v({ startDate: '2027-02-01' });
+  const more = await Promise.all(Array.from({ length: 16 }, () => road(claim, v({ startDate: '2027-02-02' }), EVE, { second: own, budget: split })));
+  assert.equal(more.reduce((n, r) => n + r.asked, 0), 15, 'a split costs a third question out of the same fifteen');
+  assert.ok(more.every((r) => r.final.action === 'stamp' || r.final.again));
 });
 test('the job sends the question it is given, asks all first questions before any second one, and saves a ticket page only for the dates the guide ends up with', () => {
   const src = readFileSync(new URL('../recheck-upcoming-events.mjs', import.meta.url), 'utf8');

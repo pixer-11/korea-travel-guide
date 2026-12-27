@@ -20,12 +20,12 @@ const named = (list) => new RegExp(`(?<![a-z0-9])(?:${list})(?![a-z0-9])`, 'i');
 // dead links or scalper listings a year later. "We buy it for you" services for
 // Japanese shows are the same thing with better manners: the ATEEZ Tokyo guide
 // called one of them the official sales route in five languages (2026-12-24).
-const RESELLER = named('viagogo|stubhub|seatgeek|vividseats|ticketswap|gigsberg|tickpick|ticombo|hellotickets|askjapantickets|japanconcerttickets');
+const RESELLER = named('viagogo|stubhub|seatgeek|vividseats|ticketswap|gigsberg|tickpick|ticombo|hellotickets|askjapantickets|japanconcerttickets|theticketmerchant');
 // Aggregators, guides and listings — someone else's sales funnel, not the
 // organiser's. (Our own affiliate partners included: an offer must point at
 // the event, not at us.)
 // A race or concert calendar lists the event; it does not sell it.
-const LISTING = named('tripadvisor|klook|getyourguide|viator|wikipedia|wikidata|wanderatlasguides\\.com|runningcalendar|bandsintown|songkick|allevents\\.in|10times\\.com|worldsmarathons|ahotu|raceraves|kpopofficial');
+const LISTING = named('tripadvisor|klook|getyourguide|viator|wikipedia|wikidata|wanderatlasguides\\.com|runningcalendar|bandsintown|songkick|allevents\\.in|10times\\.com|worldsmarathons|ahotu|raceraves|kpopofficial|tokyocheapo');
 // A profile is not a ticket page. For an organiser it can be all the web presence
 // there is, but a button that says "official site" should not open one.
 const SOCIAL = named('facebook\\.com|instagram\\.com|tiktok\\.com|twitter\\.com|x\\.com|weibo\\.com|linktr\\.ee|youtube\\.com|youtu\\.be|linkedin\\.com|threads\\.(?:net|com)|vk\\.com');

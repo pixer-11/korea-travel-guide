@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: rosario-rosario-challenger-atp-challenger-tour
-srcHash: '1a27ddb5c4b1'
+srcHash: '682c8699464f'
 title: 'Challenger de Rosario (ATP Challenger Tour): fechas, entradas y sede (Rosario)'
-description: El Challenger de Rosario (ATP Challenger Tour) es un torneo masculino de tenis sobre polvo de ladrillo en Rosario, Argentina. Su edición de 2027 corresponde a febrero de 2027.
-quickAnswer: El Challenger de Rosario (ATP Challenger Tour) es un torneo masculino de tenis sobre polvo de ladrillo que se juega en Rosario, Argentina. Su edición de 2027 corresponde a febrero de 2027 y, por tradición, coincide con la primera semana del mes. Las fechas exactas, el club anfitrión y los enlaces para comprar entradas los publica el organizador en sus canales oficiales. Durante esa semana se disputan la fase previa y el cuadro principal, con partidos que se ven muy de cerca bajo el calor del verano argentino.
+description: El Challenger de Rosario (ATP Challenger Tour) es un torneo masculino de tenis sobre polvo de ladrillo que se juega en el Jockey Club de Rosario, Argentina, del 31 de enero al 7 de febrero de 2027. El primer día de la fase previa es gratuito.
+quickAnswer: El Challenger de Rosario (ATP Challenger Tour) es un torneo masculino de tenis sobre polvo de ladrillo que se juega en el Jockey Club de Rosario, Argentina. La tercera edición va del 31 de enero al 7 de febrero de 2027. La fase previa del domingo 31 de enero es de acceso libre y gratuito, y las entradas para el resto de la semana se venden en la plataforma Vaslola. Los partidos se ven muy de cerca, bajo el calor del verano argentino.
 faq:
   - q: ¿Cuándo es el Challenger de Rosario en 2027?
-    a: La edición de 2027 es en febrero de 2027. Por tradición, el torneo coincide con la primera semana de febrero. El organizador indica las fechas exactas en sus canales oficiales, y también figuran en el calendario del ATP Challenger Tour del sitio web de la ATP.
+    a: Del domingo 31 de enero al domingo 7 de febrero de 2027. Empieza el 31 de enero con la fase previa, y el cuadro principal se juega a lo largo de la semana.
   - q: ¿Cuánto dura el torneo?
     a: Aproximadamente una semana. Primero se juega la fase previa; después, el cuadro principal avanza hasta las finales de individuales y de dobles, al cierre de la semana.
   - q: ¿Cómo se llega a Rosario desde Buenos Aires?
     a: Los micros de larga distancia que salen de la terminal de Retiro tardan unas cuatro horas en llegar a la Terminal Mariano Moreno de Rosario. El Aeropuerto Internacional de Rosario (Islas Malvinas) ofrece además vuelos nacionales.
-  - q: ¿Dónde se informan las entradas y la sede?
-    a: El organizador del torneo publica la sede, los enlaces de venta de entradas y el orden de juego de cada día en su sitio oficial y en sus redes sociales.
+  - q: ¿Dónde se juega y dónde se venden las entradas?
+    a: En el Jockey Club de Rosario, cuyas canchas están en el barrio de Fisherton, al oeste de la ciudad. La fase previa del 31 de enero es gratuita. Las entradas para los demás días se venden en Vaslola, con venta general desde el 28 de diciembre de 2026.
   - q: ¿Qué más se puede hacer en Rosario durante el torneo?
     a: Puede visitar el Monumento Nacional a la Bandera, pasear por la Costanera a orillas del río Paraná, recorrer el Parque de la Independencia o cruzar en lancha a las playas de las islas, en la otra margen del río.
 ---
@@ -24,11 +24,11 @@ Aquí el tenis profesional se vive sin barreras. Los torneos Challenger ocupan e
 
 En Rosario se juega sobre polvo de ladrillo, la superficie en la que se formó el tenis argentino. Antes de cada golpe se oye el deslizamiento, y entre set y set se barren las líneas. Cuando un fallo genera dudas, la marca de la pelota en la cancha zanja la discusión.
 
-La edición de 2027 corresponde a febrero de 2027. Por tradición, el torneo coincide con la primera semana de febrero, lo que lo sitúa dentro de la gira sudamericana de polvo de ladrillo de principios de temporada.
+La tercera edición va del 31 de enero al 7 de febrero de 2027, la semana anterior al cuadro principal del ATP de Buenos Aires. Forma parte de la gira sudamericana de polvo de ladrillo de principios de temporada.
 
 ## Cómo se organiza la semana
 
-Los Challenger siguen un esquema conocido. Los primeros días suelen dedicarse a la fase previa. A continuación, el cuadro principal se desarrolla a lo largo de la semana hasta culminar con las finales de individuales y de dobles.
+Los Challenger siguen un esquema conocido. Primero se juega la fase previa, que empieza el domingo 31 de enero, una jornada gratuita para el público. A continuación, el cuadro principal se desarrolla a lo largo de la semana hasta culminar con las finales de individuales y de dobles.
 
 Conviene tener en cuenta esa estructura al organizar el tiempo:
 
@@ -36,7 +36,7 @@ Conviene tener en cuenta esa estructura al organizar el tiempo:
 - **De cuartos de final en adelante:** hay menos partidos, la atención se concentra en la cancha central y se reúne el mayor público de la semana.
 - **Dobles:** suelen programarse en torno a los partidos de individuales y permiten ver de cerca voleas muy rápidas.
 
-Como en todo el circuito, el orden de juego se da a conocer día a día. Las fechas, los datos de la sede y los enlaces de venta de entradas los publica el organizador en su sitio oficial y en sus redes sociales, donde también aparece la programación diaria.
+Como en todo el circuito, el orden de juego se da a conocer día a día. Las entradas se venden en Vaslola, con venta general desde el 28 de diciembre de 2026. La organización ha anunciado además food trucks, un espacio de juegos para los más chicos y música en vivo el día de la final.
 
 ## Cómo llegar a Rosario
 
@@ -44,7 +44,7 @@ Tercera ciudad más grande de la Argentina, Rosario se extiende sobre la margen 
 
 - **En avión:** el Aeropuerto Internacional de Rosario (Islas Malvinas), al noroeste del centro, tiene conexiones nacionales, sobre todo con Buenos Aires.
 - **En micro:** desde la terminal de Retiro, en Buenos Aires, parten con frecuencia ómnibus de larga distancia que llegan en unas cuatro horas a la Terminal Mariano Moreno de Rosario.
-- **Dentro de la ciudad:** los taxis y los vehículos por aplicación cubren bien Rosario, y el centro es lo bastante compacto como para recorrerlo a pie.
+- **Dentro de la ciudad:** los taxis y los vehículos por aplicación cubren bien Rosario, y el centro es lo bastante compacto como para recorrerlo a pie. Las canchas del Jockey Club están en Fisherton, al oeste de la ciudad, así que lo más cómodo es ir en taxi.
 
 La mayoría de los visitantes se aloja en el centro o cerca de la Costanera, junto al río. Desde ambas zonas se llega caminando tanto al casco histórico como a los parques ribereños.
 

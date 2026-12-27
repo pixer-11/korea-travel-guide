@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: buenos-aires-ieb-argentina-open-atp-buenos-aires
-srcHash: '55c7814dfed7'
+srcHash: '3c3fd30c0d41'
 title: 'IEB+ Argentina Open (ATP de Buenos Aires): fechas, entradas y sede (Buenos Aires)'
-description: El IEB+ Argentina Open (ATP de Buenos Aires) es un torneo ATP 250 sobre tierra batida que se disputa en febrero de 2027 en el Buenos Aires Lawn Tennis Club, en Palermo. Su pista principal es el Estadio Guillermo Vilas.
-quickAnswer: El IEB+ Argentina Open (ATP de Buenos Aires) es un torneo ATP 250 sobre tierra batida que se disputa en febrero de 2027 en el Buenos Aires Lawn Tennis Club, en el barrio de Palermo. El Estadio Guillermo Vilas es su pista principal. Según diversas informaciones, la de 2027 es la última edición sobre tierra batida, ya que en 2028 el torneo pasa a pista dura. En la web oficial del torneo, la organización publica las fechas, el orden de juego y los enlaces para comprar entradas.
+description: El IEB+ Argentina Open (ATP de Buenos Aires) es un torneo ATP 250 sobre tierra batida que se disputa del 6 al 14 de febrero de 2027 en el Buenos Aires Lawn Tennis Club, en Palermo. Las entradas se venden por sesión en Ticketek.
+quickAnswer: El IEB+ Argentina Open (ATP de Buenos Aires) es un torneo ATP 250 sobre tierra batida que se disputa del 6 al 14 de febrero de 2027 en el Buenos Aires Lawn Tennis Club, en el barrio de Palermo. El Estadio Guillermo Vilas es su pista principal y las entradas se venden por sesión en Ticketek. Según diversas informaciones, la de 2027 es la última edición sobre tierra batida, ya que en 2028 el torneo pasa a pista dura.
 faq:
   - q: ¿Cuándo es el IEB+ Argentina Open 2027?
-    a: Se disputa en febrero de 2027. La fase previa ocupa el primer fin de semana y el cuadro principal se juega durante la semana siguiente. En la web oficial del torneo, la organización publica las fechas exactas y el orden de juego de cada jornada.
+    a: Del 6 al 14 de febrero de 2027. La fase previa ocupa el primer fin de semana y el cuadro principal se juega durante la semana siguiente, hasta las finales del último fin de semana. La organización publica el orden de juego de cada jornada en la web oficial del torneo.
   - q: ¿Dónde se juega el torneo y cómo se llega?
     a: La sede es el Buenos Aires Lawn Tennis Club, en Palermo, y la pista principal es el Estadio Guillermo Vilas. La mayoría de los aficionados toma la Línea D del Subte hasta la estación Olleros y camina unos 15 minutos hacia el este. Otros llegan en taxi o con aplicaciones de transporte.
   - q: ¿De verdad 2027 es la última edición sobre tierra batida?
@@ -28,7 +28,7 @@ Desde hace mucho tiempo, Buenos Aires forma parte de la gira sudamericana de tie
 
 ## Fechas del torneo
 
-El IEB+ Argentina Open se disputa en febrero de 2027. Como corresponde a un ATP 250, sigue el formato habitual de esta categoría:
+La edición de 2027 se disputa del sábado 6 al domingo 14 de febrero. Como corresponde a un ATP 250, sigue el formato habitual de esta categoría:
 
 - La fase previa ocupa el primer fin de semana.
 - El cuadro principal se juega a lo largo de la semana siguiente.
@@ -56,9 +56,11 @@ En los días de torneo cuesta mucho aparcar en la calle cerca del club, por lo q
 
 ## Entradas y sesiones
 
-En la web oficial del torneo, la organización publica los enlaces de venta de entradas y la información de cada sesión.
+Las entradas se venden por sesión en Ticketek, y la venta general para 2027 se abrió en diciembre de 2026. La entrada de la sesión diurna sirve para todos los partidos de esa sesión, tanto en la pista principal como en las secundarias. La de la sesión nocturna permite entrar a partir de la hora fijada para ver los dos partidos de la noche en la pista principal.
 
-Por lo general, el pase de acceso al recinto y las localidades del estadio se venden por separado. Las entradas más difíciles de conseguir son las de las finales del fin de semana. La fase previa y las primeras rondas suelen atraer a menos público, de modo que son los mejores días para ir de una pista exterior a otra.
+Solo la pista principal tiene asientos numerados; en las secundarias cada uno se sienta donde haya sitio. Las entradas más difíciles de conseguir son las de las finales del fin de semana. La fase previa y las primeras rondas suelen atraer a menos público, de modo que son los mejores días para ir de una pista exterior a otra.
+
+Conviene conocer algunas normas de la organización. No se puede entrar con cámaras de fotos ni de vídeo. Los niños pagan entrada a partir de los 4 años. Para salir y volver a entrar hay que conservar tanto la entrada como la pulsera. Y si la lluvia interrumpe el juego cuando ya se ha completado un set, la sesión se da por válida y la entrada no se cambia para otro día.
 
 Quien quiere ver a los tenistas locales suele consultar primero el orden de juego. Los jugadores argentinos acostumbran a ocupar los turnos del estadio y a reunir al público más ruidoso.
 

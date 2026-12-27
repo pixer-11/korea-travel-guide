@@ -1,12 +1,12 @@
 ---
 title: 'Philippine Women''s Open (WTA): Dates, Tickets & Venue (Manila)'
-description: The Philippine Women's Open (WTA) returns to Manila in January 2027 for its second edition.
+description: The Philippine Women's Open, a WTA 125 tournament, is played at Rizal Memorial Tennis Center in Manila from January 23 to 30, 2027. The main draw starts on January 25.
 country: Philippines
 region: Manila
 category: event
 pubDate: '2026-11-18'
-eventStartDate: '2027-01-25'
-eventEndDate: '2027-01-31'
+eventStartDate: '2027-01-23'
+eventEndDate: '2027-01-30'
 eventRecurring: true
 eventVenue: Rizal Memorial Tennis Center
 eventOrganizer:
@@ -24,33 +24,33 @@ gallery: []
 tags:
   - manila
   - event
-quickAnswer: The Philippine Women's Open (WTA) returns to Manila in January 2027 for its second edition. The inaugural tournament in January 2026 was held at Rizal Memorial Tennis Center in Malate, beside LRT-1 Vito Cruz station. Dates, ticket links and the daily order of play come from the tournament organiser.
+quickAnswer: The Philippine Women's Open, a WTA 125 tournament, returns to Manila for its second edition from January 23 to 30, 2027. Qualifying is on January 23 and 24, and the main draw runs from January 25 to 30. It is played at Rizal Memorial Tennis Center in Malate, beside LRT-1 Vito Cruz station. Camila Osorio of Colombia won the first edition in 2026.
 faq:
   - q: When is the Philippine Women's Open 2027?
-    a: The second edition takes place in January 2027 in Manila. The exact match dates and daily order of play come from the tournament organiser.
-  - q: Where was the first Philippine Women's Open held?
-    a: The inaugural January 2026 edition was played at Rizal Memorial Tennis Center, inside the Rizal Memorial Sports Complex on Pablo Ocampo Street in Malate, Manila.
+    a: From January 23 to 30, 2027. Qualifying is on January 23 and 24, and the main draw runs from January 25 to 30. The daily order of play is on the tournament's page on the WTA site.
+  - q: Where is the Philippine Women's Open held?
+    a: At Rizal Memorial Tennis Center, inside the Rizal Memorial Sports Complex on Pablo Ocampo Street in Malate, Manila. The first edition, in January 2026, was played there too.
   - q: How do I get to Rizal Memorial Tennis Center by train?
     a: Take LRT Line 1 to Vito Cruz station on Taft Avenue. From the station, walk west along Pablo Ocampo Street to the sports complex.
-  - q: Which players took part in the first edition?
-    a: The inaugural tournament drew players from Hong Kong, China, Taiwan and Thailand.
+  - q: Which players were on the 2027 entry list?
+    a: The list announced in December 2026 had ten players from the world's top 100, among them defending champion Camila Osorio of Colombia, Lanlana Tararudee and Mananchaya Sawangkaew of Thailand, Tatjana Maria of Germany and Elisabetta Cocciaretto of Italy. Alex Eala's participation was still uncertain then because of the Australian Open.
   - q: What is the weather like for a January tournament in Manila?
     a: January is in the dry season, so rain is rare. Afternoons on the outdoor courts are still hot, so day-session spectators usually bring hats, sunscreen and water.
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-28'
 ---
 
 ## The Philippines' own WTA week
 
-This is the country's first WTA Tour event. The inaugural edition ran in January 2026 and gave Filipino fans professional women's tennis on home soil for the first time.
+This is the first WTA tournament to be held in the Philippines. The inaugural edition was played in January 2026, and Camila Osorio of Colombia won it.
 
-That first draw had a strongly regional flavour, with players from Hong Kong, China, Taiwan and Thailand. The second edition takes place in January 2027 in Manila. Dates, ticket links and the order of play come from the tournament organiser.
+The second edition runs from January 23 to 30, 2027. Qualifying fills the first two days, January 23 and 24, and the main draw of 32 players runs from January 25 to 30. When the tournament was presented in December 2026, 115 players had signed up, ten of them from the world's top 100. For the first edition, tickets went on sale only about ten days before the start, and the details came out on the tournament's Facebook page.
 
 ## Rizal Memorial and getting to Malate
 
-The 2026 matches were played at Rizal Memorial Tennis Center. It sits inside the Rizal Memorial Sports Complex on Pablo Ocampo Street in Malate, the city's oldest major sports ground.
+The tournament is played at Rizal Memorial Tennis Center. It sits inside the Rizal Memorial Sports Complex on Pablo Ocampo Street in Malate, the city's oldest major sports ground.
 
 The tennis courts share the grounds with Rizal Memorial Coliseum, the old baseball stadium and Ninoy Aquino Stadium. The De La Salle University campus is just north of the complex, on the same side of Taft Avenue. From the complex, Manila Bay and the Roxas Boulevard seafront are a short ride west.
 

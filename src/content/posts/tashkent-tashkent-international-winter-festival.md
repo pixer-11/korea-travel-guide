@@ -38,8 +38,10 @@ faq:
   - q: What else is nearby?
     a: The Arch of Good and Noble Aspirations and the Mourning Mother monument are both on the square. Amir Timur Square and the pedestrian Sayilgoh Street (Broadway) are a short walk east.
 aiGenerated: true
-draft: false
+draft: true
 eventCheckedOn: '2026-12-27'
+heldReason: unconfirmed-date
+heldFinal: 'no trace that this festival exists: not on the city administration''s list of 18 New Year venues (21 December to 10 January), not on the city''s event calendar, and three searches in English and Russian found only copied listings without days. Release only when the city or an organiser announces it. Decided 2026-12-28.'
 ---
 
 ## Ice on the parade ground

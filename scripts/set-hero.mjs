@@ -7,7 +7,7 @@
 // event the person's reading is also recorded as reviewed, so the identity
 // audit does not ask again about a photo a person chose.
 //
-//   node scripts/set-hero.mjs <slug> "File:Jay Park performing.jpg" [--why="the act on stage"] [--city]
+//   node scripts/set-hero.mjs <slug> "File:Jay Park performing.jpg" [--why="the act on stage"] [--city] [--act="TXT"]
 import './lib/env.mjs';
 import { readFileSync, writeFileSync, readdirSync, existsSync } from 'node:fs';
 import matter from 'gray-matter';
@@ -42,9 +42,13 @@ const isEvent = data.category === 'event';
 // of the city it is held in, asked the way fill-event-city-heroes asks (event-
 // mode vision refuses a skyline as "not the event", correctly).
 const CITY = process.argv.includes('--city');
+// --act: an award show or a festival is not named after who plays, so the check
+// has to be told that the group in the photo is on the bill (12-28: it called TXT
+// "unrelated to D Awards").
+const ACT = (process.argv.find((a) => a.startsWith('--act=')) || '').slice(6);
 const vis = CITY
   ? await verifyHeroImage({ url: cand.url, name: `a view of ${data.region}`, category: 'city, landscape or landmark view', region: data.region, country: data.country })
-  : await verifyHeroImage({ url: cand.url, name: data.place?.name || data.title, category: data.category, region: data.region, country: data.country, eventMode: isEvent, venue: data.eventVenue || '' });
+  : await verifyHeroImage({ url: cand.url, name: ACT ? `${ACT}, an act on the line-up of ${data.title}` : data.place?.name || data.title, category: data.category, region: data.region, country: data.country, eventMode: isEvent, venue: data.eventVenue || '' });
 if (!vis.ok) { console.log(`✗ vision refused it: ${vis.reason}`); process.exit(1); }
 
 const hero = { url: cand.url, credit: cand.credit, license: cand.license, source: cand.source, ...(vis.focus ? { focus: vis.focus } : {}) };

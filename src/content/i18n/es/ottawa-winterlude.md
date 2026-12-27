@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: ottawa-winterlude
-srcHash: 'a8bf6b2b8a49'
+srcHash: 'd1e3cc3ed63d'
 title: 'Winterlude: fechas, entradas y recintos (Ottawa)'
-description: Winterlude, el gran festival anual de invierno de Ottawa, ocupa varias semanas de finales de enero y febrero de 2027 en Ottawa y Gatineau. Las fechas exactas y las actividades de pago figuran en su web oficial.
-quickAnswer: Winterlude, el gran festival anual de invierno de Ottawa, ocupa varias semanas de finales de enero y febrero de 2027 en Ottawa y Gatineau. Las fechas exactas y las actividades de pago figuran en su web oficial. Sus escenarios principales son la pista de patinaje del canal Rideau (Rideau Canal Skateway), las esculturas de hielo y el Festival de Barcos Dragón sobre Hielo (Ice Dragon Boat Festival), que se disputa en el propio canal.
+description: Winterlude, el festival de invierno de Ottawa y Gatineau, va del 29 de enero al 15 de febrero de 2027. Las esculturas de hielo están en el parque de la Confederación y los toboganes de nieve en el parque Jacques-Cartier, ambos de entrada libre.
+quickAnswer: 'La edición de 2027 de Winterlude va del 29 de enero al 15 de febrero en Ottawa y Gatineau. Los dos espacios oficiales abren los tres fines de semana: Crystal Garden, en el parque de la Confederación (Confederation Park), con las esculturas de hielo, y Snowflake Kingdom, en el parque Jacques-Cartier, con toboganes para bajar en flotador y zonas de juego. La entrada a ambos es gratuita y solo se pagan algunas actividades. La pista de patinaje del canal Rideau (Rideau Canal Skateway) abre únicamente cuando el hielo tiene el grosor suficiente.'
 faq:
   - q: ¿Cuándo es Winterlude 2027?
-    a: El programa de Winterlude 2027 se reparte entre varias semanas de enero y febrero de 2027, sobre todo en fin de semana. Las fechas exactas figuran en la web oficial de Winterlude.
+    a: Del 29 de enero al 15 de febrero de 2027. Los dos espacios principales abren los tres fines de semana, del 29 al 31 de enero, del 5 al 7 de febrero y del 12 al 15 de febrero, y Snowflake Kingdom, en Gatineau, abre además el 4, el 8 y el 11 de febrero. El programa completo se publica a mediados de enero.
   - q: ¿Dónde es Winterlude?
-    a: En Ottawa (Ontario) y Gatineau (Quebec). Los espacios principales son la pista de patinaje del canal Rideau (Rideau Canal Skateway), el centro de Ottawa con las esculturas de hielo, el parque Jacques-Cartier de Gatineau con los juegos en la nieve y el canal, escenario del Festival de Barcos Dragón sobre Hielo.
+    a: En Ottawa (Ontario) y Gatineau (Quebec). Los dos espacios oficiales son Crystal Garden, en el parque de la Confederación, en el centro de Ottawa, con las esculturas de hielo, y Snowflake Kingdom, en la parte norte del parque Jacques-Cartier de Gatineau, con los toboganes y los juegos en la nieve. La pista del canal Rideau queda a unos pasos del parque de la Confederación.
   - q: ¿Hacen falta entradas para Winterlude?
-    a: La mayor parte del festival transcurre al aire libre y tiene acceso libre. Algunas actividades concretas cuentan con venta de entradas propia, y la web oficial de Winterlude ofrece los enlaces correspondientes.
+    a: La entrada a Crystal Garden y a Snowflake Kingdom es gratuita. Algunas actividades tienen entrada propia, como Igloofest Gatineau, un festival de música electrónica, del 11 al 13 de febrero. Las entradas de Nature Nocturne, la velada del 5 de febrero en el Museo Canadiense de la Naturaleza, ya estaban agotadas a finales de diciembre de 2026. La web oficial de Winterlude enlaza con las páginas de venta.
   - q: ¿Está siempre abierta la pista del canal Rideau durante Winterlude?
     a: No. Su apertura depende del estado del hielo, y en los periodos templados algunos tramos permanecen cerrados. La Comisión de la Capital Nacional publica en su web el estado actualizado de la pista.
   - q: ¿Cómo se llega a los espacios de Winterlude?
@@ -24,16 +24,15 @@ Winterlude abarca dos ciudades y dos provincias, Ontario y Quebec. Los puentes s
 
 ## Fechas, recintos y dónde encontrar las entradas
 
-La edición de 2027 de Winterlude abarca enero y febrero de 2027. En lugar de concentrarse en un solo día, el programa se reparte entre varios fines de semana. En la web oficial de Winterlude figuran las fechas exactas, el plano de los espacios y los enlaces a las actividades que cuentan con venta de entradas propia.
+La edición de 2027 de Winterlude va del 29 de enero al 15 de febrero. Los dos espacios oficiales no abren a diario, sino los tres fines de semana, y el programa completo se publica a mediados de enero.
 
-No existe un recinto único. Las actividades ocupan varios espacios al aire libre a ambos lados del río:
+El festival ocupa varios espacios al aire libre a ambos lados del río:
 
-- **La pista de patinaje del canal Rideau (Rideau Canal Skateway)**, que parte del centro y avanza hacia el sur en dirección al lago Dows (Dows Lake)
-- **El centro de Ottawa**, donde tradicionalmente se exponen las esculturas de hielo
-- **Gatineau (Quebec)**, en la otra orilla, con las zonas de juegos en la nieve y los grandes toboganes
-- **El lago Dows y el canal**, escenario del Festival de Barcos Dragón sobre Hielo (Ice Dragon Boat Festival)
+- **Crystal Garden (parque de la Confederación, centro de Ottawa)**: las esculturas de hielo. Abre del 29 al 31 de enero, del 5 al 7 de febrero y del 12 al 15 de febrero: los viernes de 16:00 a 21:00, los sábados de 10:00 a 21:00, los domingos de 10:00 a 18:00 (el 14 de febrero, hasta las 21:00) y el lunes 15 de febrero de 10:00 a 18:00
+- **Snowflake Kingdom (parque Jacques-Cartier, Gatineau)**: toboganes, zonas de juego y una noria. Abre del 29 al 31 de enero, del 4 al 8 de febrero y del 11 al 15 de febrero: los sábados de 9:00 a 21:00, los domingos y lunes de 9:00 a 18:00, los jueves de 9:00 a 14:00 y los viernes de 9:00 a 21:00 (el 29 de enero, desde las 16:00)
+- **La pista de patinaje del canal Rideau (Rideau Canal Skateway)**: parte del centro y avanza hacia el sur en dirección al lago Dows (Dows Lake), siempre que el hielo sea seguro
 
-Casi todo lo que atrae a los visitantes está al aire libre y tiene acceso libre. Como en esas zonas no hay torniquetes, las «entradas» suelen corresponder a actividades sueltas y no al acceso al festival.
+La entrada a los dos parques es gratuita, de modo que aquí las «entradas» corresponden a actividades sueltas: algunas de los propios parques o Igloofest Gatineau, un festival de música electrónica, las noches del 11 al 13 de febrero. Las de Nature Nocturne, la velada del 5 de febrero en el Museo Canadiense de la Naturaleza, ya estaban agotadas a finales de diciembre de 2026. Los horarios pueden cambiar según el tiempo.
 
 ## La pista: un canal por el que se puede ir patinando al trabajo
 
@@ -45,17 +44,17 @@ A lo largo del trayecto hay bancos para atarse los patines, zonas de descanso co
 
 ## Esculturas de hielo y la orilla de Gatineau
 
-Los concursos de talla dejan las imágenes más memorables de Winterlude. Los equipos convierten bloques de hielo transparente en figuras, y al anochecer unas luces instaladas en las bases las iluminan desde abajo. Tradicionalmente, la mayoría se expone en el centro de Ottawa, en los alrededores del parque de la Confederación (Confederation Park) y de la calle peatonal Sparks (Sparks Street).
+Las esculturas de hielo dejan las imágenes más memorables de Winterlude. Los escultores convierten bloques de hielo transparente en figuras, y al anochecer unas luces instaladas en las bases las iluminan desde abajo. En 2027 se exponen en el parque de la Confederación (Confederation Park), a unos pasos de la Colina del Parlamento y del canal.
 
-Al otro lado de los puentes Portage y Alexandra, el parque Jacques-Cartier de Gatineau acoge desde hace años el parque de juegos en la nieve. Allí esperan toboganes gigantescos, fuertes de nieve y esculturas hechas de nieve compacta en lugar de hielo.
+Al otro lado de los puentes Portage y Alexandra, la parte norte del parque Jacques-Cartier de Gatineau se convierte en Snowflake Kingdom, el gran parque de nieve del festival, con toboganes, zonas de juego y una noria.
 
 En la orilla quebequense la lengua principal es el francés, de modo que carteles y anuncios cambian de idioma. Un simple «bonjour» siempre se agradece.
 
-## Barcos dragón sobre el hielo
+## Carreras de invierno y una que está en pausa
 
-El Festival de Barcos Dragón sobre Hielo es la estampa más insólita de la temporada, y figura en el programa oficial del festival. Los equipos no reman sobre el agua, sino que empujan por la superficie helada unos barcos dragón provistos de cuchillas. Igual que en verano, desde la proa los tamborileros marcan el ritmo.
+En el programa hay tres carreras de invierno abiertas a la inscripción: el Winterlude Triathlon el 31 de enero, la Winterlude Nordic Race, una carrera a pie de 1, 5 o 12 km en Snowflake Kingdom, el 7 de febrero, y la Embrace Winter Run en el Museo Canadiense de la Guerra el 14 de febrero. Las tres son de pago.
 
-El público, enfundado en monos de nieve, se agolpa en los bordes del hielo. Buena parte de los participantes son equipos de empresas y asociaciones vecinales con indumentaria a juego. En la carrera abunda más el bullicio que la técnica, y los gritos se oyen desde muy lejos en el aire frío.
+Las carreras de barcos dragón sobre hielo que describen muchas guías antiguas no figuran entre ellas. En 2023 y 2024 el hielo de la pista era demasiado fino para celebrarlas, la organización canceló también la edición de 2025 y, en diciembre de 2026, ni su web ni el calendario de Winterlude anunciaban una nueva.
 
 ## Patinar entre quienes van al trabajo
 

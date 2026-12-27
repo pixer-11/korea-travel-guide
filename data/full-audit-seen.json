@@ -20654,9 +20654,9 @@
   }
  },
  "buenos-aires-ieb-argentina-open-atp-buenos-aires": {
-  "bodyHash": "95a03ac092a3",
+  "bodyHash": "12a5119bc002",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-14T18:39:52.097Z",
+  "at": "2026-12-27T21:49:56.558Z",
   "result": null
  },
  "calgary-113th-grey-cup": {
@@ -26452,9 +26452,9 @@
   "result": null
  },
  "kalibo-ati-atihan-festival": {
-  "bodyHash": "9c892a54c966",
+  "bodyHash": "b53797224ac7",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-14T18:39:05.140Z",
+  "at": "2026-12-27T21:26:47.833Z",
   "result": null
  },
  "christchurch-rugby-league-world-cup-2026-knockout-stage-men-s": {
@@ -29495,9 +29495,9 @@
   "result": null
  },
  "ottawa-winterlude": {
-  "bodyHash": "415303eeecd5",
+  "bodyHash": "d475cc1e6ddc",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-28T18:39:23.079Z",
+  "at": "2026-12-27T21:26:47.833Z",
   "result": null
  },
  "paris-evnne-paris-concert": {
@@ -29659,9 +29659,9 @@
   }
  },
  "manila-philippine-women-s-open-wta": {
-  "bodyHash": "667535e40cc6",
+  "bodyHash": "57b86cf213a4",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-28T18:39:38.061Z",
+  "at": "2026-12-27T21:26:47.833Z",
   "result": null
  },
  "macau-2026-weibird-hi-we1-world-tour-macao": {
@@ -30973,20 +30973,10 @@
   "result": null
  },
  "tokyo-wrestle-kingdom-new-japan-pro-wrestling": {
-  "bodyHash": "9a14265728eb",
+  "bodyHash": "e7d96a908a4a",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-05T18:37:34.402Z",
-  "result": {
-   "slug": "tokyo-wrestle-kingdom-new-japan-pro-wrestling",
-   "category": "event",
-   "region": "Tokyo",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "The 2027 edition runs in early January, keeping that tradition."
-    }
-   ]
-  }
+  "at": "2026-12-27T21:49:56.558Z",
+  "result": null
  },
  "turin-irama-a-chi-ci-sara-sempre-palasport-tour": {
   "bodyHash": "6580c3c1254c",
@@ -31455,9 +31445,9 @@
   }
  },
  "rosario-rosario-challenger-atp-challenger-tour": {
-  "bodyHash": "725430de733e",
+  "bodyHash": "0b1f14cca20f",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-05T18:38:13.120Z",
+  "at": "2026-12-27T21:26:47.833Z",
   "result": null
  },
  "tashkent-caex-horeca-uzfpt-2027": {
@@ -31995,9 +31985,9 @@
   "result": null
  },
  "paris-notre-dame-cathedral-of-paris": {
-  "bodyHash": "715d680a72cc",
+  "bodyHash": "8ea0aee83c68",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T20:22:30.269Z",
+  "at": "2026-12-27T21:26:47.833Z",
   "result": null
  },
  "suzhou-humble-administrator-s-garden": {
@@ -33799,20 +33789,10 @@
   "result": null
  },
  "pyeongchang-pyeongchang-trout-festival": {
-  "bodyHash": "e941f4ce7675",
+  "bodyHash": "1f59cbbc7de3",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-12T18:39:03.171Z",
-  "result": {
-   "slug": "pyeongchang-pyeongchang-trout-festival",
-   "category": "event",
-   "region": "Pyeongchang",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "January 1 (Friday) to January 31 (Sunday)"
-    }
-   ]
-  }
+  "at": "2026-12-27T21:26:47.833Z",
+  "result": null
  },
  "paris-200-years-of-the-palais-brongniart": {
   "bodyHash": "2cd898745ded",
@@ -41347,6 +41327,12 @@
   "bodyHash": "dfc88d5e436d",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-27T20:22:30.269Z",
+  "result": null
+ },
+ "incheon-d-awards-2027": {
+  "bodyHash": "f518b3f6303e",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-27T21:51:01.312Z",
   "result": null
  }
 }

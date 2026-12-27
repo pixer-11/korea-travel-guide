@@ -1,6 +1,6 @@
 ---
 title: 'Wrestle Kingdom (New Japan Pro-Wrestling): Dates, Tickets & Venue (Tokyo)'
-description: Wrestle Kingdom (New Japan Pro-Wrestling) takes place at Tokyo Dome in Tokyo in early January 2027.
+description: Wrestle Kingdom 21, New Japan Pro-Wrestling's biggest show of the year, takes place at Tokyo Dome on Monday, January 4, 2027. Doors open at 2:30pm and the first match starts at 4:30pm.
 country: Japan
 region: Tokyo
 category: event
@@ -25,10 +25,10 @@ gallery: []
 tags:
   - tokyo
   - event
-quickAnswer: Wrestle Kingdom (New Japan Pro-Wrestling) takes place at Tokyo Dome in Tokyo in early January 2027. It is the promotion's biggest show of the year, and New Japan Pro-Wrestling publishes the dates and ticket links on its official site. The Dome is a short walk from JR Suidobashi Station and Korakuen Station on the Marunouchi and Namboku lines.
+quickAnswer: Wrestle Kingdom 21, the 2027 edition, takes place at Tokyo Dome on Monday, January 4, 2027. Doors open at 2:30pm and the first match starts at 4:30pm. It is New Japan Pro-Wrestling's biggest show of the year, and the promotion lists ticket links on its official site. The Dome is a short walk from JR Suidobashi Station and Korakuen Station on the Marunouchi and Namboku lines.
 faq:
   - q: When and where is Wrestle Kingdom 2027?
-    a: Wrestle Kingdom takes place at Tokyo Dome in Tokyo in early January 2027. The show traditionally centres on January 4th, which is why Japanese fans call it "Ittenyon" (1.4). New Japan Pro-Wrestling publishes the exact dates on its official site.
+    a: On Monday, January 4, 2027, at Tokyo Dome. Doors open at 2:30pm and the first match starts at 4:30pm. The show is traditionally held on January 4th, which is why Japanese fans call it "Ittenyon" (1.4).
   - q: Where are Wrestle Kingdom tickets sold?
     a: New Japan Pro-Wrestling publishes ticket links for Wrestle Kingdom on its official site, and prices are listed there by seat category. Seats range from the arena floor around the ring up to the upper stands of the Dome.
   - q: What is the nearest station to Tokyo Dome?
@@ -41,10 +41,11 @@ aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-27'
 eventOffers:
-  url: https://tokyocheapo.com/events/wrestle-kingdom-in-tokyo-dome/
+  url: https://l-tike.com/sports/mevent/?mid=793980
+updatedDate: '2026-12-28'
 ---
 
-A ring sits under the white fabric roof of Tokyo Dome. Every seat around it points toward a long entrance ramp. For New Japan Pro-Wrestling, this is the night the whole year builds toward. Wrestle Kingdom takes place at Tokyo Dome in early January 2027, and it draws fans from across Asia and well beyond.
+A ring sits under the white fabric roof of Tokyo Dome. Every seat around it points toward a long entrance ramp. For New Japan Pro-Wrestling, this is the night the whole year builds toward. The 2027 show, Wrestle Kingdom 21, takes place at Tokyo Dome on January 4, and it draws fans from across Asia and well beyond.
 
 The scale is the reason people make the trip. A wrestling show that usually fills a hall fills a baseball stadium here instead, and the matches are staged to match the size of the room.
 
@@ -52,7 +53,7 @@ The scale is the reason people make the trip. A wrestling show that usually fill
 
 Japanese fans call the show "Ittenyon," meaning "one-four." The name comes from January 4th, the date New Japan has held its Tokyo Dome show on for decades. For a Japanese wrestling fan, "1.4" means this event and nothing else.
 
-The date falls at the tail of the New Year holidays, when offices are reopening and the country is going back to work. So the show became a ritual of its own: the last big night out of the holiday season. In recent years New Japan has sometimes stretched the weekend across more than one night. The 2027 edition runs in early January, keeping that tradition.
+The date falls at the tail of the New Year holidays, when offices are reopening and the country is going back to work. So the show became a ritual of its own: the last big night out of the holiday season. In some recent years New Japan has stretched it over more than one night. In 2027 it is a single night, Monday, January 4.
 
 The card also has a long build. Since the 2010s, the winner of the G1 Climax, New Japan's summer tournament, has traditionally earned a title shot at the Dome. By January, many of the main matches carry months of story behind them.
 
@@ -71,7 +72,7 @@ The Dome has entry gates on several sides, each with its own number, and every t
 
 ## Getting a seat at the Dome
 
-New Japan Pro-Wrestling publishes the dates, venue and ticket links for Wrestle Kingdom on its official site. Seating runs from ringside rows on the arena floor up into the stadium stands, and prices are listed by seat category on the ticket pages.
+New Japan Pro-Wrestling lists ticket links for Wrestle Kingdom on its official site. Seating runs from ringside rows on the arena floor up into the stadium stands, and prices are listed by seat category on the ticket pages.
 
 The floor seats sit nearest the ring, but they are flat. Plenty of regulars prefer the lower stands, where the rake gives a clear view over the heads in front. The upper stands are a long way from the ring. Big screens carry the close-ups, and from up there you see the whole entrance ramp lit at once.
 

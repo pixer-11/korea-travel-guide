@@ -621,6 +621,8 @@ export function regionRedirects() {
     // Same guide, right address: the car museum is in Konaev, on the road out of Almaty.
     // It was filed under Charyn, a canyon 170 km away (26 Dec, the day it was published).
     ['charyn-retro-museum', 'almaty-tulpar-retro-car-museum'],
+    // The Paris nights were cancelled on 2026-12-08 and the ceremony moved to Incheon.
+    ['nanterre-d-awards-txt-ateez-p1harmony-k-pop-concert', 'incheon-d-awards-2027'],
     // Six venues that two trend lists had named differently, so each was written twice
     // (27 Dec). No record in Google or Bing for either half: the older address stays.
     ['istanbul-lina-anatolian-kitchen', 'istanbul-lina-anatolian'],

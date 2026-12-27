@@ -24,6 +24,7 @@
 // recurring guide, a source date 300-430 days away is a report, never an action.
 // Nothing of this is done on one reply: the event is asked about a second time
 // without the guide's dates, and both replies go through these rules (recheck, below).
+// Where the two differ a third one decides, two against one.
 import { isMonthPlaceholder } from '../../src/lib/eventDates.mjs';
 import { applyVerdict, calledOff, isDay, sameVenue } from './event-verify.mjs';
 
@@ -133,6 +134,13 @@ export function recheckAction({ claim, country = '', recurring = false, placehol
  * before the guide's last day). And three of the seven guides the 12-23 run held
  * for one reply were right.
  *
+ * Where the two replies differ, a third is asked for in the same blind way and two
+ * alike are enough. Before 2026-12-28 a difference was filed as answered, and the
+ * guide not asked about again for 21 days: longer than the event had left. Of the
+ * five filed that way by that morning's run two were plainly wrong and still up: an
+ * awards show in Nanterre cancelled three weeks earlier, and a trout festival that
+ * opened a week later than its guide said.
+ *
  * @param {{ claim: any, country?: string, recurring?: boolean, placeholder?: boolean, today: string, verdict: any, ask: (blind: any) => Promise<any>, budget: { left: number } }} x
  *   verdict: the first reply, or null; ask: puts the claim it is given to the
  *   search again, gives the verdict or null; budget: shared by the whole run.
@@ -151,33 +159,52 @@ export async function recheck({ claim, country = '', recurring = false, placehol
   const again = async () => { budget.left -= 1; return judge(await ask({ ...claim, startDate: null, endDate: null, summary: null })); };
 
   // A held guide is never asked about again, so none is held on one reply. Called
-  // off: both replies name this very edition. Another country: that stands unless
-  // the second reply comes up with the guide's own days by itself.
+  // off: two replies name this very edition. Another country: that stands unless
+  // the second comes up with the guide's own days by itself.
   if (act.action === 'hold' && act.reason !== 'past-event') {
+    const said = String(verdict.note ?? '').slice(0, 140);
     const second = budget.left > 0 ? await again() : null;
-    if (!second?.verdict || second.act.again) return report(`${act.reason} per one reply, no second one: ${String(verdict.note ?? '').slice(0, 140)}`, { again: true });
+    if (!second?.verdict || second.act.again) return report(`${act.reason} per one reply, no second one: ${said}`, { again: true });
     // The same day, or one of them the month of the other.
-    const [a, b] = [verdict, second.verdict].map((r) => String(r.calledOff ?? ''));
-    const stands = act.reason === 'cancelled' ? second.act.reason === act.reason && (a.startsWith(b) || b.startsWith(a)) : second.act.action !== 'stamp';
-    return stands ? first : report(`${act.reason} per one reply, not per the other (${second.act.why || `${second.act.action} ${span(second)}`}): ${String(verdict.note ?? '').slice(0, 140)}`);
+    const sameDay = (r) => { const [a, b] = [verdict, r.verdict].map((x) => String(x?.calledOff ?? '')); return a.startsWith(b) || b.startsWith(a); };
+    const says = (r) => r.act.reason === act.reason && (act.reason !== 'cancelled' || sameDay(r));
+    const abroad = act.reason === 'wrong-country';
+    if (says(second) || (abroad && second.act.action !== 'stamp')) return first;
+    const third = budget.left > 0 ? await again() : null;
+    const read = !!third?.verdict && !third.act.again;
+    if (read && says(third)) return first;
+    if (read && abroad && third.act.action === 'stamp') return second;
+    // Word that an event is off is never filed as answered: the next run asks again.
+    return report(`${act.reason} per one reply, not per the other${read ? ' two' : ''} (${second.act.why || `${second.act.action} ${span(second)}`}): ${said}`, (!abroad || !read) && { again: true });
   }
 
-  const told = `${span(first)} (the guide has ${claim.startDate}..${claim.endDate || claim.startDate})`;
-  if (budget.left <= 0) return report(`other dates per the source, left for the next run: ${told}`, { again: true });
+  const told = (one) => `${span(one)} (the guide has ${claim.startDate}..${claim.endDate || claim.startDate})`;
+  if (budget.left <= 0) return report(`other dates per the source, left for the next run: ${told(first)}`, { again: true });
   const second = await again();
-  if (!second.verdict) return report(`other dates per the source, no second reply: ${told}`, { again: true });
-  if (second.act.action !== act.action || second.act.reason !== act.reason || span(second) !== span(first)) {
-    return report(`asked again, not agreed on ${told}: ${second.act.why || `${second.act.action} ${span(second)}`}`, second.act.again && { again: true });
+  if (!second.verdict) return report(`other dates per the source, no second reply: ${told(first)}`, { again: true });
+  const alike = (one, two) => two.act.action === one.act.action && two.act.reason === one.act.reason && span(two) === span(one);
+  if (alike(first, second)) return settled(first, second);
+  const split = `asked again, not agreed on ${told(first)}: ${second.act.why || `${second.act.action} ${span(second)}`}`;
+  if (second.act.again || budget.left <= 0) return report(split, { again: true });
+  const third = await again();
+  if (!third.verdict || third.act.again) return report(`${split}; no third reply`, { again: true });
+  if (alike(first, third)) return settled(first, third);
+  // The other two have the guide's own days, or the same third ones.
+  if (second.act.action !== 'report' && alike(second, third)) return second.act.action === 'stamp' ? second : settled(second, third);
+  return report(`${split}; and ${third.act.why || `${third.act.action} ${span(third)}`}`);
+
+  /** Two replies that say the same: what is done, and which hall the writer is told. */
+  function settled(one, two) {
+    if (one.act.action === 'hold') return { ...one, act: { ...one.act, told: told(one) } };
+    // Agreeing on the days is not agreeing on the hall. The guide's own is replaced
+    // only when both name the same other one; a guide without one takes the one
+    // named, unless the two name different ones. The first reply's summary goes to
+    // the writer only with the hall it speaks of.
+    const [a, b] = [one, two].map((r) => String(r.verdict.venue ?? '').trim());
+    const both = !!a && !!b && sameVenue(a, b);
+    const venue = both ? one.applied.item.venue : claim.venue || (a && b ? null : a || b || null);
+    return { ...one, act: { ...one.act, venue, summary: !a || sameVenue(a, venue) ? one.verdict.summary || null : null, told: told(one) } };
   }
-  if (act.action === 'hold') return { ...first, act: { ...act, told } };
-  // Agreeing on the days is not agreeing on the hall. The guide's own is replaced
-  // only when both name the same other one; a guide without one takes the one
-  // named, unless the two name different ones. The first reply's summary goes to
-  // the writer only with the hall it speaks of.
-  const [a, b] = [first, second].map((r) => String(r.verdict.venue ?? '').trim());
-  const both = !!a && !!b && sameVenue(a, b);
-  const venue = both ? first.applied.item.venue : claim.venue || (a && b ? null : a || b || null);
-  return { ...first, act: { ...act, venue, summary: !a || sameVenue(a, venue) ? verdict.summary || null : null, told } };
 }
 
 /**

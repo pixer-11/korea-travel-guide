@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: paris-notre-dame-cathedral-of-paris
-srcHash: '318be5dd7962'
+srcHash: 'd3d4e77202c0'
 title: 'Catedral de Notre-Dame de París: guía de viaje'
 description: Notre-Dame reabrió sus puertas al público en diciembre de 2024 tras el incendio de 2019 y su posterior restauración, y vuelve a ser uno de los lugares más visitados de París, así que conviene llegar justo a la apertura o, los jueves, aprovechar el horario ampliado hasta las 22:00 h.
-quickAnswer: Notre-Dame reabrió sus puertas al público en diciembre de 2024 tras el incendio de 2019 y su posterior restauración, y vuelve a ser uno de los lugares más visitados de París, así que conviene llegar justo a la apertura o, los jueves, aprovechar el horario ampliado hasta las 22:00 h. Las mañanas de fin de semana justo después de la apertura son la franja más tranquila; evita el intervalo de 11:00 h a 18:00 h los sábados y domingos, cuando las colas se extienden por todo el atrio. La entrada a la nave es gratuita, y conviene reservar entre 45 minutos y una hora para el interior, además de tiempo para rodear el exterior.
+quickAnswer: Notre-Dame reabrió sus puertas al público en diciembre de 2024 tras el incendio de 2019 y su posterior restauración, y vuelve a ser uno de los lugares más visitados de París, así que conviene llegar justo a la apertura o, los jueves, aprovechar el horario ampliado hasta las 22:00 h. Los fines de semana, la franja más tranquila es justo después de la apertura; evita el intervalo de 11:00 h a 18:00 h los sábados y domingos, cuando las colas se extienden por todo el atrio. La entrada a la nave es gratuita, y conviene reservar entre 45 minutos y una hora para el interior, además de tiempo para rodear el exterior.
 faq:
   - q: ¿Necesito reservar entradas con antelación?
     a: No. La entrada es gratuita y siempre puedes hacer cola sin reserva o reservar gratis una franja horaria por internet con antelación. Las torres se visitan por separado, con entradas con hora asignada que solo se venden por internet. El acceso al tesoro, en el interior de la catedral, es de pago.
   - q: ¿Cuál es el momento más tranquilo para visitarla?
-    a: 'Entre semana se mantiene relativamente tranquila durante todo el día, desde la apertura a las 7:55 h hasta el cierre (19:00 h, o 22:00 h los jueves). Los fines de semana la única franja realmente tranquila es justo después de la apertura: a partir de las 11:00 h las colas van creciendo hasta cerca de las 18:00 h.'
+    a: Entre semana, desde la apertura a las 7:55 h hasta cerca de las 10:00 h; lo más concurrido suele ser de 13:00 h a 16:00 h. Los jueves, cuando abre hasta las 22:00 h, la noche vuelve a ser tranquila. Los fines de semana la única franja realmente tranquila es justo después de la apertura; a partir de las 11:00 h las colas van creciendo hasta cerca de las 18:00 h.
   - q: ¿Cuánto tiempo debo dedicarle a la visita?
     a: Calcula entre 45 minutos y una hora para el interior, más un rato adicional para rodear la catedral a pie y ver los arbotantes desde los muelles de la orilla izquierda del Sena.
   - q: ¿Cuál es la estación de metro más cercana?
@@ -40,7 +40,7 @@ Reserva entre 45 minutos y una hora para la nave y el coro, más si te detienes 
 
 ## Cuándo ir
 
-Los horarios de apertura varían según el día, y los jueves permanece abierta hasta las 22:00 h, una buena opción si quieres ver el interior iluminado por la noche y evitar la aglomeración diurna. Los patrones de afluencia aquí son bastante predecibles: entre semana, la franja más tranquila es de 8:00 h a 10:00 h y la de mayor afluencia, de 13:00 h a 16:00 h, mientras que los sábados y domingos la franja tranquila es breve, apenas las dos primeras horas tras la apertura, antes de que todo se llene sin remedio de 11:00 h a 18:00 h. Si visitarla en fin de semana es tu única opción, llega justo a la apertura.
+Los horarios de apertura varían según el día, y los jueves permanece abierta hasta las 22:00 h, una buena opción si quieres ver el interior iluminado por la noche y evitar la aglomeración diurna. Entre semana, lo más tranquilo suele ser de 8:00 h a 10:00 h y lo más concurrido, de 13:00 h a 16:00 h. Los sábados y domingos la franja tranquila es breve, apenas las dos primeras horas tras la apertura, antes de que todo se llene sin remedio de 11:00 h a 18:00 h. Si visitarla en fin de semana es tu única opción, llega justo a la apertura.
 
 ## Cómo visitarla como un local
 

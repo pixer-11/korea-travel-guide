@@ -1,11 +1,11 @@
 ---
 title: 'Rosario Challenger (ATP Challenger Tour): Dates, Tickets & Venue (Rosario)'
-description: The Rosario Challenger (ATP Challenger Tour) is a clay-court men's tennis tournament in Rosario, Argentina, and the 2027 edition takes place in February 2027.
+description: The Rosario Challenger (ATP Challenger Tour) is a clay-court men's tennis tournament at the Jockey Club de Rosario, Argentina, from January 31 to February 7, 2027. The first day of qualifying is free to watch.
 country: Argentina
 region: Rosario
 category: event
 pubDate: '2026-11-25'
-eventStartDate: '2027-02-01'
+eventStartDate: '2027-01-31'
 eventEndDate: '2027-02-07'
 eventRecurring: true
 eventOrganizer:
@@ -24,21 +24,23 @@ gallery: []
 tags:
   - rosario
   - event
-quickAnswer: The Rosario Challenger (ATP Challenger Tour) is a clay-court men's tennis tournament in Rosario, Argentina, and the 2027 edition takes place in February 2027. The tournament traditionally falls in the first week of the month. The organiser publishes the exact dates, the host club and ticket links on its official channels, and the week brings qualifying and main-draw matches played up close in the Argentine summer heat.
+quickAnswer: The Rosario Challenger (ATP Challenger Tour) is a clay-court men's tennis tournament at the Jockey Club de Rosario in Argentina. The third edition runs from January 31 to February 7, 2027. Qualifying on Sunday, January 31 is free to watch, and tickets for the rest of the week are sold through the ticket platform Vaslola. You watch professionals from close up, in the Argentine summer heat.
 faq:
   - q: When is the Rosario Challenger in 2027?
-    a: It takes place in February 2027. The tournament traditionally falls in the first week of February. The organiser lists the exact dates on its official channels, and the ATP Challenger Tour calendar on the ATP website shows them too.
+    a: From Sunday, January 31 to Sunday, February 7, 2027. It opens with qualifying on January 31, and the main draw runs through the week.
   - q: How long does the tournament last?
     a: About a week. Qualifying comes first, then the main draw runs through to the singles and doubles finals at the end of the week.
   - q: How do I get to Rosario from Buenos Aires?
     a: Long-distance coaches from Retiro terminal take about four hours to Rosario's Terminal Mariano Moreno. Rosario International Airport (Islas Malvinas) also has domestic flights.
-  - q: Where are tickets and the venue listed?
-    a: The tournament organiser publishes the venue, ticket links and daily order of play on its official site and social channels.
+  - q: Where is it played, and where are tickets sold?
+    a: At the Jockey Club de Rosario, whose courts are in the Fisherton neighbourhood in the west of the city. Qualifying on January 31 is free to watch. Tickets for the other days are sold through Vaslola, with general sale from December 28, 2026.
   - q: What else is there to do in Rosario during the tournament?
     a: You can visit the Monumento Nacional a la Bandera, walk the Costanera along the Paraná River, explore Parque de la Independencia or take a boat to the island beaches across the river.
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventVenue: Jockey Club de Rosario
+updatedDate: '2026-12-28'
 ---
 
 ## Red clay beside the Paraná
@@ -47,11 +49,11 @@ This is professional tennis without the barriers. A Challenger event sits one st
 
 Rosario's edition is played on clay, the surface Argentine tennis grew up on. You hear the slide before the shot, and the lines get swept between sets. A ball mark on the court settles a disputed call.
 
-The 2027 edition takes place in February 2027. The tournament traditionally falls in the first week of February, which puts it in the South American clay swing of the early season.
+The third edition runs from January 31 to February 7, 2027, the week before the main draw of the ATP tournament in Buenos Aires. It belongs to the South American clay swing of the early season.
 
 ## How the week is built
 
-Challenger tournaments follow a familiar pattern. Qualifying usually fills the opening days. The main draw then runs through the week and ends with the singles and doubles finals.
+Challenger tournaments follow a familiar pattern. Qualifying comes first: it starts on Sunday, January 31, and that day is free to watch. The main draw then runs through the week and ends with the singles and doubles finals.
 
 That shape matters for how you plan your time:
 
@@ -59,7 +61,7 @@ That shape matters for how you plan your time:
 - **Quarterfinals onward:** fewer matches, more focus on the main court, and the biggest crowds of the week.
 - **Doubles:** often scheduled around the singles, and a good way to see quick volleying from close range.
 
-The order of play comes out one day at a time, as it does across the tour. The organiser publishes the dates, venue details and ticket links on its official site and social channels. Those channels also carry the daily schedule.
+The order of play comes out one day at a time, as it does across the tour. Tickets are sold through Vaslola, with general sale from December 28, 2026. The organiser has also announced food trucks, a play area for children and live music on the day of the final.
 
 ## Getting to Rosario
 
@@ -67,7 +69,7 @@ Rosario is Argentina's third-largest city. It sits on the west bank of the Paran
 
 - **By air:** Rosario International Airport (Islas Malvinas) lies northwest of the centre and has domestic links, mainly with Buenos Aires.
 - **By coach:** long-distance buses from Buenos Aires's Retiro terminal reach Rosario's Terminal Mariano Moreno in about four hours, with frequent departures.
-- **In town:** taxis and app rides cover the city well, and the centre is compact enough to walk.
+- **In town:** taxis and app rides cover the city well, and the centre is compact enough to walk. The Jockey Club's courts are in Fisherton, in the west of the city, so take a taxi out there.
 
 Most visitors stay in the city centre or near the riverside Costanera. Both put the old downtown and the river parks within walking distance.
 

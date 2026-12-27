@@ -1,14 +1,14 @@
 ---
 title: 'Winterlude: Dates, Tickets & Venue (Ottawa)'
-description: Winterlude is Ottawa's annual winter festival, held across Ottawa and Gatineau over several weeks of late January and February 2027, with exact dates and any ticketed activities listed on the official Winterlude site.
+description: Winterlude, the winter festival of Ottawa and Gatineau, runs from January 29 to February 15, 2027. The ice sculptures are in Confederation Park and the snow slides in Jacques-Cartier Park, both free to enter.
 country: Canada
 region: Ottawa
 category: event
 pubDate: '2026-11-22'
 eventStartDate: '2027-01-29'
-eventEndDate: '2027-02-14'
+eventEndDate: '2027-02-15'
 eventRecurring: true
-eventVenue: Rideau Canal Skateway
+eventVenue: Confederation Park
 eventOrganizer:
   name: Government of Canada
   url: https://www.canada.ca/en/canadian-heritage/campaigns/winterlude.html
@@ -32,14 +32,14 @@ gallery:
 tags:
   - ottawa
   - event
-quickAnswer: Winterlude is Ottawa's annual winter festival, held across Ottawa and Gatineau over several weeks of late January and February 2027, with exact dates and any ticketed activities listed on the official Winterlude site. Its main venues are the Rideau Canal Skateway, the ice sculptures, and the Ice Dragon Boat Festival on the canal.
+quickAnswer: 'Winterlude 2027 runs from January 29 to February 15 in Ottawa and Gatineau. The two official sites open on the three weekends: Crystal Garden in Confederation Park, with the ice sculptures, and Snowflake Kingdom in Jacques-Cartier Park, with tube slides and play areas. Both are free to enter, and some activities cost extra. The Rideau Canal Skateway opens only when the ice is thick enough.'
 faq:
   - q: When is Winterlude 2027?
-    a: Winterlude 2027 runs over several weeks of January and February 2027, mostly on weekends. The exact dates are on the official Winterlude site.
+    a: From January 29 to February 15, 2027. The two main sites open on the three weekends, January 29–31, February 5–7 and February 12–15, and Snowflake Kingdom in Gatineau also opens on February 4, 8 and 11. The full programme comes out in mid-January.
   - q: Where does Winterlude take place?
-    a: Across Ottawa, Ontario and Gatineau, Quebec. The main sites are the Rideau Canal Skateway, downtown Ottawa for the ice sculptures, Jacques-Cartier Park in Gatineau for snow play, and the canal for the Ice Dragon Boat Festival.
+    a: In Ottawa, Ontario and Gatineau, Quebec. The two official sites are Crystal Garden in Confederation Park, downtown Ottawa, for the ice sculptures, and Snowflake Kingdom in the northern part of Jacques-Cartier Park, Gatineau, for slides and snow play. The Rideau Canal Skateway is a few steps from Confederation Park.
   - q: Do I need tickets for Winterlude?
-    a: Most of the festival is outdoors and open to walk into. Some individual activities have their own ticketing, and the official Winterlude site links to those.
+    a: Entry to Crystal Garden and Snowflake Kingdom is free. Some activities have their own tickets, such as Igloofest Gatineau, an electronic music festival on February 11–13. Nature Nocturne, the evening at the Canadian Museum of Nature on February 5, had already sold out by late December 2026. The official Winterlude site links to the ticket pages.
   - q: Is the Rideau Canal Skateway always open during Winterlude?
     a: No. Whether it opens depends on ice conditions, and in mild spells some sections stay closed. The National Capital Commission posts the current status of the Skateway on its website.
   - q: How do people get to the Winterlude sites?
@@ -47,6 +47,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+updatedDate: '2026-12-28'
 ---
 
 Your blades scrape over ice that sits directly on a 19th-century canal. Office towers rise on one bank and the Gothic Revival towers of Parliament Hill on the other. Winterlude is the festival Ottawa and Gatineau hold each year around the coldest stretch of the calendar. It treats the cold as the main event.
@@ -55,16 +56,15 @@ The festival spreads over two cities and two provinces, Ontario and Quebec. It i
 
 ## Dates, venue and where tickets live
 
-Winterlude 2027 runs through January and February 2027. The festival is spread over several weekends rather than a single day. The official Winterlude site carries the exact dates, the site map and links for any activities with their own ticketing.
+Winterlude 2027 runs from January 29 to February 15. The two official sites open on the three weekends rather than every day, and the full programme comes out in mid-January.
 
-There is no single venue. The festival takes place across several outdoor sites on both sides of the river:
+The festival is spread over several outdoor sites on both sides of the river:
 
-- **The Rideau Canal Skateway**, running from downtown south toward Dows Lake
-- **Downtown Ottawa**, where the ice sculptures traditionally sit
-- **Gatineau, Quebec**, across the river, home to the snow play areas and big slides
-- **Dows Lake and the canal**, where the Ice Dragon Boat Festival is held
+- **Crystal Garden, Confederation Park, downtown Ottawa**: the ice sculptures. Open January 29–31, February 5–7 and February 12–15: Fridays 4pm–9pm, Saturdays 10am–9pm, Sundays 10am–6pm (until 9pm on February 14), and 10am–6pm on Monday, February 15
+- **Snowflake Kingdom, Jacques-Cartier Park, Gatineau**: tube slides, play areas and a Ferris wheel. Open January 29–31, February 4–8 and February 11–15: Saturdays 9am–9pm, Sundays and Mondays 9am–6pm, Thursdays 9am–2pm, Fridays 9am–9pm (from 4pm on January 29)
+- **The Rideau Canal Skateway**: from downtown south toward Dows Lake, whenever the ice is safe
 
-Most of what visitors come for is outdoors and open to walk into. Those events have no turnstile, so "tickets" usually means individual add-ons, not entry to the festival.
+Both parks are free to enter, so "tickets" here means add-ons: some activities on site, or Igloofest Gatineau, an electronic music festival on the evenings of February 11–13. Nature Nocturne, the evening at the Canadian Museum of Nature on February 5, had already sold out by late December 2026. Opening hours can change with the weather.
 
 ## The Skateway: a canal you can skate to work on
 
@@ -76,17 +76,17 @@ Along the route you'll find benches for lacing up, heated rest areas and stands 
 
 ## Ice sculptures and the Gatineau side
 
-The carving competitions give Winterlude its sharpest images. Teams shape blocks of clear ice into figures, and at dusk lights set into the bases glow up through them. Downtown Ottawa, around Confederation Park and the pedestrian Sparks Street, has traditionally been where most of them stand.
+The ice sculptures give Winterlude its sharpest images. Carvers shape blocks of clear ice into figures, and at dusk lights set into the bases glow up through them. In 2027 they stand in Confederation Park, a few steps from Parliament Hill and the canal.
 
-Across the Portage or Alexandra bridges, Gatineau's Jacques-Cartier Park has long been home to the snow playground. Think towering slides, snow forts and sculptures built from packed snow instead of ice.
+Across the Portage or Alexandra bridges, the northern part of Gatineau's Jacques-Cartier Park becomes Snowflake Kingdom, the festival's snow playground, with tube slides, play areas and a Ferris wheel.
 
 French is the first language on the Quebec side, so signs and announcements switch accordingly. A "bonjour" goes a long way.
 
-## Dragon boats on frozen ice
+## Winter races, and one that's on hold
 
-The Ice Dragon Boat Festival is the oddest sight of the season, and it is in the festival's own billing. Crews race dragon boats fitted with blades, pushing them across the frozen surface instead of paddling through water. Drummers keep the beat from the bow, as they would in summer.
+You can sign up for three winter races on the programme: the Winterlude Triathlon on January 31, the Winterlude Nordic Race, a run of 1, 5 or 12 km at Snowflake Kingdom, on February 7, and the Embrace Winter Run at the Canadian War Museum on February 14. All three charge an entry fee.
 
-Spectators line the edges of the ice in snowsuits. Corporate and community teams in matching gear make up a large part of the field. The race has more noise than polish, and the shouting carries a long way in the cold air.
+The ice dragon boat races that many older guides describe are not among them. The Skateway's ice was too thin to hold them in 2023 and 2024, the organisers cancelled the 2025 edition as well, and as of December 2026 neither their own site nor the Winterlude calendar lists a new one.
 
 ## Skating with the commuters
 

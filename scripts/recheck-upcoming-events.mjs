@@ -48,7 +48,8 @@ const TO = process.env.TO || addDays(today, 45);
 // A number that cannot be read would lift the bound (`left <= 0` is false for NaN).
 const count = (v, otherwise) => (/^\d+$/.test(String(v ?? '').trim()) ? Number(v) : otherwise);
 const MAX = count(process.env.RECHECK_MAX, 80);
-// A second look is one direct request (about $0.10): bounded, soonest event first.
+// A second look (or a third, where two replies differ) is one direct request, about
+// $0.10: bounded together, soonest event first.
 const SECOND_MAX = count(process.env.RECHECK_SECOND_MAX, 15);
 const MODEL = process.env.WRITER_MODEL || 'claude-sonnet-5';
 
@@ -163,7 +164,7 @@ for (const r of results) {
     tally.report++; console.log(`  ·  ${g.slug} — ${act.why}`);
     // Asked and answered, though not acted on: noted, so the same question is
     // not sent again on every run. An unreadable reply is not an answer, nor is
-    // a difference the second question never got to.
+    // a difference the second or third question never got to.
     if (!REPORT_ONLY && !act.again) {
       try { writeFileSync(file(g.slug), editFrontmatter(readFileSync(file(g.slug), 'utf8'), { eventCheckedOn: today })); } catch { /* left as it was */ }
     }

@@ -1,12 +1,12 @@
 ---
 title: 'Ati-Atihan Festival: Dates, Tickets & Venue (Kalibo)'
-description: The Ati-Atihan Festival in Kalibo, Aklan runs from January 11 to 18, 2027, with the main day falling on Sunday, January 17, the third Sunday of January.
+description: The main day of the Ati-Atihan Festival in Kalibo, Aklan is Sunday, January 17, 2027, the third Sunday of January, at the end of about a week of events.
 country: Philippines
 region: Kalibo
 category: event
 pubDate: '2026-11-09'
 eventStartDate: '2027-01-11'
-eventEndDate: '2027-01-18'
+eventEndDate: '2027-01-17'
 eventRecurring: true
 eventOffers:
   free: true
@@ -26,10 +26,10 @@ gallery: []
 tags:
   - kalibo
   - event
-quickAnswer: The Ati-Atihan Festival in Kalibo, Aklan runs from January 11 to 18, 2027, with the main day falling on Sunday, January 17, the third Sunday of January. Its street parades and sadsad dancing fill the town centre around Pastrana Park and Kalibo Cathedral, and they are open to anyone standing on the street. Visitors usually fly into Kalibo International Airport and sort out rooms months in advance, because the town fills up for the week.
+quickAnswer: The main day of the Ati-Atihan Festival in Kalibo, Aklan is Sunday, January 17, 2027, the third Sunday of January, at the end of about a week of events. Its street parades and sadsad dancing fill the town centre around Pastrana Park and Kalibo Cathedral, and they are open to anyone standing on the street. Visitors usually fly into Kalibo International Airport and sort out rooms months in advance, because the town fills up for the week.
 faq:
   - q: When is the Ati-Atihan Festival in 2027?
-    a: It runs from January 11 to 18, 2027, in Kalibo, Aklan. The main day is Sunday, January 17, the third Sunday of January, which has the biggest street dancing and the evening candlelit procession.
+    a: 'The main day is Sunday, January 17, 2027, the third Sunday of January, which has the biggest street dancing and the evening candlelit procession. The programme builds up over the days before it: in both 2025 and 2026 it opened on January 10. Kalibo''s municipal government publishes the full schedule, usually shortly before the festival.'
   - q: Do you need tickets for Ati-Atihan?
     a: No ticket is needed to watch or join the street parades. They take place on Kalibo's public streets around Pastrana Park and Kalibo Cathedral. Any separate arrangements for organised competition viewing are set by Kalibo's municipal organisers.
   - q: How do I get to Kalibo for the festival?
@@ -41,6 +41,7 @@ faq:
 aiGenerated: true
 draft: false
 eventCheckedOn: '2026-12-27'
+updatedDate: '2026-12-28'
 ---
 
 ## Drums, soot and the Santo Niño
@@ -51,11 +52,11 @@ People call it the "Mother of All Philippine Festivals," and many of the country
 
 The blackened faces come from the festival's origin story. In the legend, Bornean datus arrive on Panay and trade with Marikudo, chief of the Ati people, the island's earlier inhabitants. Painting yourself dark honours the Ati. Spanish-era Catholicism later laid the Santo Niño devotion over that older celebration, and the two have stayed together ever since.
 
-## January 11–18, 2027: how the week builds
+## January 17, 2027: how the week builds
 
-The 2027 festival runs from January 11 to 18. It peaks on the third Sunday of January, which falls on January 17, 2027. The days before Sunday build up slowly, with group dancing, school and barangay contingents, and more drumming in the streets every evening.
+The festival peaks and ends on the third Sunday of January, which falls on January 17, 2027. The days before Sunday build up slowly, with group dancing, school and barangay contingents, and more drumming in the streets every evening.
 
-Sunday is the big day. Most visitors arrange their trip around it and are in town from Friday or Saturday. Sunday's programme usually combines Mass for the Santo Niño, a long day of street dancing, and a candlelit religious procession through the town centre after dark. The final day, January 18, winds the week down.
+Sunday is the big day. Most visitors arrange their trip around it and are in town from Friday or Saturday. Sunday's programme usually combines Mass for the Santo Niño, a long day of street dancing, and a candlelit religious procession through the town centre after dark.
 
 Typically the competing tribal groups perform in full costume over the final weekend, and that is when you see the most elaborate headdresses. If you can only manage one day, make it Sunday. The candle procession shows the devotional side that the daytime parade can hide.
 

@@ -67,7 +67,7 @@ faq:
   - q: Do I need to book tickets in advance?
     a: No. Entry is free and you can always join the queue without a booking, or reserve a free time slot online beforehand. The towers are a separate visit with timed tickets sold online only, and the treasury inside the cathedral charges admission.
   - q: What's the quietest time to visit?
-    a: 'On weekdays it stays relatively calm all day, from opening at 7:55am until closing (7pm, or 10pm on Thursdays). On weekends the only real quiet window is right after opening: after 11am, queues build until around 6pm.'
+    a: 'On weekdays, from opening at 7:55am until about 10am; 1pm to 4pm is usually the busiest stretch. On Thursdays, when it stays open until 10pm, the evening is calmer again. On weekends the only real quiet window is right after opening: after 11am, queues build until around 6pm.'
   - q: How long should I plan for the visit?
     a: Budget 45 minutes to an hour for the interior, plus extra time to walk around the outside and see the flying buttresses from the Left Bank quays.
   - q: What's the closest metro station?
@@ -76,7 +76,7 @@ faq:
     a: Yes, the cathedral reopened to the public in December 2024 following the restoration after the 2019 fire. Interior areas may still see occasional adjustments, so it's worth confirming current hours before visiting.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-28'
 ---
 ## Why go
 
@@ -98,7 +98,7 @@ Outside, look up at the gargoyles and chimeras along the roofline, the originals
 
 ## When to go
 
-Opening hours vary by day, and on Thursdays the doors stay open until 10pm, a good option if you want to see the interior lit at night and avoid the daytime crush. Crowd patterns are predictable here: on weekdays the quietest stretch is 8am to 10am and the busiest is 1pm to 4pm, while on Saturdays and Sundays the calm window is narrow, really just the first couple of hours after opening, before things fill in hard from 11am to 6pm. If a weekend visit is your only option, get there right at opening.
+Opening hours vary by day, and on Thursdays the doors stay open until 10pm, a good option if you want to see the interior lit at night and avoid the daytime crush. On weekdays the quietest stretch is usually 8am to 10am and the busiest is 1pm to 4pm, while on Saturdays and Sundays the calm window is narrow, really just the first couple of hours after opening, before things fill in hard from 11am to 6pm. If a weekend visit is your only option, get there right at opening.
 
 ## How to visit like a local
 
