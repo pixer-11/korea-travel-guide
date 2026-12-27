@@ -4025,5 +4025,200 @@
         "delta": -15
       }
     ]
+  },
+  {
+    "week": "2026-12-27",
+    "pageviews": 20640,
+    "visits": 20422,
+    "top": [
+      {
+        "path": "/zh/posts/shanghai-wtt-champions-shanghai/",
+        "views": 132
+      },
+      {
+        "path": "/",
+        "views": 84
+      },
+      {
+        "path": "/zh/posts/hangzhou-vct-china-kickoff-valorant/",
+        "views": 71
+      },
+      {
+        "path": "/zh/posts/lake-louise-moraine-lake/",
+        "views": 53
+      },
+      {
+        "path": "/zh/posts/beijing-dan-chyi-2026-concert-beijing/",
+        "views": 51
+      },
+      {
+        "path": "/tools/whats-closed/",
+        "views": 37
+      },
+      {
+        "path": "/zh/",
+        "views": 36
+      },
+      {
+        "path": "/posts/hangzhou-vct-china-kickoff-valorant/",
+        "views": 31
+      },
+      {
+        "path": "/zh/itinerary/berlin-3-days/",
+        "views": 28
+      },
+      {
+        "path": "/ko/",
+        "views": 20
+      },
+      {
+        "path": "/zh/posts/berlin-gendarmenmarkt-christmas-market-berlin/",
+        "views": 20
+      },
+      {
+        "path": "/zh/posts/hangzhou-bwf-world-tour-finals/",
+        "views": 19
+      },
+      {
+        "path": "/zh/posts/shanghai-ignis-table/",
+        "views": 18
+      },
+      {
+        "path": "/zh/posts/fuzhou-china-national-table-tennis-championships-singles-team-finals/",
+        "views": 18
+      },
+      {
+        "path": "/zh/regions/phu-quoc/",
+        "views": 17
+      },
+      {
+        "path": "/zh/posts/xi-an-xi-an-museum/",
+        "views": 17
+      },
+      {
+        "path": "/zh/posts/penang-pinang-peranakan-mansion/",
+        "views": 17
+      },
+      {
+        "path": "/zh/posts/seoul-ikseon-dong/",
+        "views": 16
+      },
+      {
+        "path": "/zh/tools/esim/hong-kong/",
+        "views": 16
+      },
+      {
+        "path": "/zh/posts/sapporo-algs-2027-championship-apex-legends/",
+        "views": 16
+      },
+      {
+        "path": "/zh/posts/da-nang-ba-na-hills/",
+        "views": 16
+      },
+      {
+        "path": "/zh/posts/tokyo-hakone-ekiden/",
+        "views": 16
+      },
+      {
+        "path": "/zh/posts/kuala-lumpur-2027-malaysia-open-petronas-malaysia-open-badminton/",
+        "views": 15
+      },
+      {
+        "path": "/zh/posts/macau-macao-international-marathon/",
+        "views": 15
+      },
+      {
+        "path": "/zh/posts/beijing-lama-temple/",
+        "views": 15
+      },
+      {
+        "path": "/zh/posts/kuala-lumpur-visit-malaysia-2026-christmas-celebration/",
+        "views": 15
+      },
+      {
+        "path": "/zh/posts/hanoi-hidden-gem-cafe-hanoi/",
+        "views": 15
+      },
+      {
+        "path": "/zh/regions/macau/",
+        "views": 15
+      },
+      {
+        "path": "/zh/posts/nape-macao-science-center/",
+        "views": 15
+      },
+      {
+        "path": "/zh/posts/lijiang-blue-moon-valley/",
+        "views": 15
+      }
+    ],
+    "risers": [
+      {
+        "path": "/zh/posts/lake-louise-moraine-lake/",
+        "delta": 53
+      },
+      {
+        "path": "/zh/posts/shanghai-wtt-champions-shanghai/",
+        "delta": 48
+      },
+      {
+        "path": "/tools/whats-closed/",
+        "delta": 37
+      },
+      {
+        "path": "/posts/hangzhou-vct-china-kickoff-valorant/",
+        "delta": 31
+      },
+      {
+        "path": "/zh/posts/hangzhou-vct-china-kickoff-valorant/",
+        "delta": 30
+      },
+      {
+        "path": "/zh/posts/berlin-gendarmenmarkt-christmas-market-berlin/",
+        "delta": 20
+      },
+      {
+        "path": "/zh/",
+        "delta": 18
+      },
+      {
+        "path": "/zh/regions/phu-quoc/",
+        "delta": 17
+      }
+    ],
+    "fallers": [
+      {
+        "path": "/zh/posts/beijing-dan-chyi-2026-concert-beijing/",
+        "delta": -55
+      },
+      {
+        "path": "/zh/itinerary/berlin-3-days/",
+        "delta": -31
+      },
+      {
+        "path": "/posts/shanghai-wtt-champions-shanghai/",
+        "delta": -25
+      },
+      {
+        "path": "/zh/posts/macau-f4-meteor-garden-reunion-world-tour-f-forever-macau/",
+        "delta": -23
+      },
+      {
+        "path": "/zh/posts/kuala-lumpur-bts-world-tour-arirang/",
+        "delta": -22
+      },
+      {
+        "path": "/zh/regions/austin/",
+        "delta": -21
+      },
+      {
+        "path": "/zh/posts/macau-2026-iqiyi-scream-night-scream-carnival/",
+        "delta": -20
+      },
+      {
+        "path": "/zh/posts/pamukkale-hierapolis-ancient-theater/",
+        "delta": -20
+      }
+    ]
   }
 ]
