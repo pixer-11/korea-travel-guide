@@ -71,7 +71,7 @@ faq:
   - q: How long should I spend at the Mob Museum?
     a: Budget two to three hours for a thorough visit; history enthusiasts often stay three to four hours given the density of the exhibits across three floors.
   - q: What's the best time to avoid crowds?
-    a: The museum stays comparatively calm from 9am to 10pm on both weekdays and weekends. Weekends get busiest between 11am and 7pm, so aim for opening time or a later evening slot if you want smaller crowds.
+    a: Weekdays stay comparatively calm all day. Weekends get busiest between 11am and 7pm, so aim for the 9am opening or the last two hours before the 9pm closing if you want smaller crowds.
   - q: How do I get there from the Las Vegas Strip?
     a: The Mob Museum is at 300 Stewart Ave in downtown Las Vegas. There's no direct light rail or monorail stop, so take a rideshare, taxi, or the Deuce bus up Las Vegas Boulevard. Plan for 20–25 minutes depending on traffic.
   - q: Is parking available on site?
@@ -80,7 +80,7 @@ faq:
     a: The Fremont Street Experience and downtown casinos like the Golden Nugget and El Cortez are about a 10–15 minute walk away, making it easy to pair a museum visit with an afternoon or evening downtown.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-13'
+updatedDate: '2026-12-27'
 ---
 You come around the corner from Fremont Street, past the neon and the noise, and suddenly you're standing in front of a squared-off, sand-colored Neoclassical building that looks like it belongs in front of a judge, not a slot machine. That's the point. This was Las Vegas's federal courthouse and post office, built in 1933, and it's the same building where, in 1950, Senator Estes Kefauver's traveling committee held hearings on organized crime, one of fourteen cities visited, but the only one where that history now anchors a museum on the very site it happened.
 

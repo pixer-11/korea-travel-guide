@@ -2145,9 +2145,9 @@
   "result": null
  },
  "taichung-taichung-second-market": {
-  "bodyHash": "9379bf07974d",
+  "bodyHash": "0df0cfaacd12",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-09-26T21:31:39.428Z",
+  "at": "2026-12-27T03:14:35.601Z",
   "result": null
  },
  "kuala-lumpur-thean-hou-temple": {
@@ -2854,9 +2854,9 @@
   "result": null
  },
  "taichung-national-taiwan-museum-of-fine-arts": {
-  "bodyHash": "57eed7099a33",
+  "bodyHash": "57c817011a83",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-09-19T20:59:10.664Z",
+  "at": "2026-12-27T03:14:35.601Z",
   "result": null
  },
  "malacca-baba-nyonya-heritage-museum": {
@@ -17829,9 +17829,9 @@
   }
  },
  "gyeongju-yangdong-folk-village": {
-  "bodyHash": "10d5bf5eba7d",
+  "bodyHash": "0e31063651a0",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-17T20:56:08.678Z",
+  "at": "2026-12-27T03:14:35.601Z",
   "result": null
  },
  "busan-haeundae-traditional-market": {
@@ -24219,20 +24219,10 @@
   "result": null
  },
  "gyeongju-seongdong-market": {
-  "bodyHash": "9aa349963f1c",
+  "bodyHash": "b9159e219e95",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:43:19.719Z",
-  "result": {
-   "slug": "gyeongju-seongdong-market",
-   "category": "hidden-gem",
-   "region": "Gyeongju",
-   "prose": [
-    {
-     "type": "broken-markdown",
-     "quote": "Come with small bills and coins (most stalls are cash-first, though card acceptance has grown at the larger shops; don't assume every vendor takes cards. There's no tipping at any stall, ever. Point-and-order is completely normal if your Korean is limited) vendors are used to gesturing customers"
-    }
-   ]
-  }
+  "at": "2026-12-27T03:14:35.601Z",
+  "result": null
  },
  "lyon-marche-saint-antoine": {
   "bodyHash": "8d5ebc9625d8",
@@ -24447,9 +24437,9 @@
   }
  },
  "gyeongju-gyeongju-national-museum": {
-  "bodyHash": "aadd7301610d",
+  "bodyHash": "99b30bd66d26",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-31T21:51:55.246Z",
+  "at": "2026-12-27T03:20:23.480Z",
   "result": null
  },
  "venice-saint-mark-s-basilica": {
@@ -24485,24 +24475,10 @@
   }
  },
  "los-angeles-the-getty": {
-  "bodyHash": "cc4c13d53e7e",
+  "bodyHash": "5af4f5191330",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-31T21:51:56.566Z",
-  "result": {
-   "slug": "los-angeles-the-getty",
-   "category": "attraction",
-   "region": "Los Angeles",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "around 8pm to 9pm, so an evening visit timed to sunset"
-    },
-    {
-     "type": "invented-specifics",
-     "quote": "Parking costs a flat fee (paid at the gate)"
-    }
-   ]
-  }
+  "at": "2026-12-27T03:20:23.480Z",
+  "result": null
  },
  "shanghai-shanghai-museum": {
   "bodyHash": "993fd3427d6b",
@@ -29868,7 +29844,7 @@
  "las-vegas-the-mob-museum": {
   "bodyHash": "59c78d29ae4b",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:43:19.720Z",
+  "at": "2026-12-27T03:20:23.480Z",
   "result": null
  },
  "granada-parque-de-las-ciencias": {
@@ -29878,20 +29854,10 @@
   "result": null
  },
  "venice-doge-s-palace": {
-  "bodyHash": "b37a2fcd59de",
+  "bodyHash": "664c4dcf58f4",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:43:19.720Z",
-  "result": {
-   "slug": "venice-doge-s-palace",
-   "category": "attraction",
-   "region": "Venice",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "arrive as close to 9am as you can on a weekday. According to visitor traffic patterns, weekdays stay relatively manageable across the day, while weekends get busy specifically between 11am and 5pm) that's the window to avoid"
-    }
-   ]
-  }
+  "at": "2026-12-27T03:14:35.601Z",
+  "result": null
  },
  "marseille-museum-of-european-and-mediterranean-civilisations": {
   "bodyHash": "983f8dd3d179",
@@ -29900,9 +29866,9 @@
   "result": null
  },
  "hiroshima-hiroshima-peace-memorial-museum": {
-  "bodyHash": "518fcde5fc56",
+  "bodyHash": "6541450bdc39",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:43:19.720Z",
+  "at": "2026-12-27T03:14:35.601Z",
   "result": null
  },
  "valencia-museo-de-las-ciencias-principe-felipe": {
@@ -33576,20 +33542,10 @@
   }
  },
  "madrid-royal-palace-of-madrid": {
-  "bodyHash": "2587789d9e8c",
+  "bodyHash": "18daa4042540",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-05T18:39:53.004Z",
-  "result": {
-   "slug": "madrid-royal-palace-of-madrid",
-   "category": "attraction",
-   "region": "Madrid",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "even weekend mornings stay fairly full from 10am through 4pm"
-    }
-   ]
-  }
+  "at": "2026-12-27T03:14:35.601Z",
+  "result": null
  },
  "xi-an-fortifications-of-xi-an": {
   "bodyHash": "d4ad5df5ad4c",
@@ -40293,24 +40249,10 @@
   }
  },
  "gyeongju-donggung-palace-wolji-pond": {
-  "bodyHash": "198c0e99d1c3",
+  "bodyHash": "a1f5dbf3091a",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-19T18:40:30.555Z",
-  "result": {
-   "slug": "gyeongju-donggung-palace-wolji-pond",
-   "category": "hidden-gem",
-   "region": "Gyeongju",
-   "prose": [
-    {
-     "type": "invented-specifics",
-     "quote": "worth 15–20 minutes if you want context before or after the outdoor loop"
-    },
-    {
-     "type": "other-glaring",
-     "quote": "The calmest window is right at opening for the evening lighting."
-    }
-   ]
-  }
+  "at": "2026-12-27T03:14:35.601Z",
+  "result": null
  },
  "busan-namaste-haeundae": {
   "bodyHash": "74cfcf144ca7",
@@ -43558,6 +43500,48 @@
   "bodyHash": "474f88a67d12",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-27T02:50:00.336Z",
+  "result": null
+ },
+ "tokyo-shinjuku-gyoen-national-garden": {
+  "bodyHash": "226593de2d5a",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-27T03:14:35.601Z",
+  "result": null
+ },
+ "seoul-gyeongbokgung-palace": {
+  "bodyHash": "687a4a4c178a",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-27T03:14:35.601Z",
+  "result": null
+ },
+ "naples-archaeological-park-of-pompeii": {
+  "bodyHash": "f9f407e314e7",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-27T03:14:35.601Z",
+  "result": null
+ },
+ "gyeongju-history": {
+  "bodyHash": "a3a8ff43ea30",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-27T03:14:35.601Z",
+  "result": null
+ },
+ "gyeongju-hwangnidan-gil": {
+  "bodyHash": "8b92f28c76c3",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-27T03:14:35.601Z",
+  "result": null
+ },
+ "gyeongju-woljeonggyo-bridge": {
+  "bodyHash": "2f7b66641395",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-27T03:14:35.601Z",
+  "result": null
+ },
+ "gyeongju-yangdongmaeul-gil": {
+  "bodyHash": "77a409ddb325",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-27T03:14:35.601Z",
   "result": null
  }
 }

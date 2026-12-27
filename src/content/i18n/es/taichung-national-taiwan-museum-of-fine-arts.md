@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taichung-national-taiwan-museum-of-fine-arts
-srcHash: 'c94c16553e8a'
+srcHash: 'bd834fa54d29'
 title: 'Museo Nacional de Bellas Artes de Taiwán: guía de viaje de Taichung'
 description: 'El Museo Nacional de Bellas Artes de Taiwán se encuentra en Wuquan W Rd, en el distrito West de Taichung, y abre de martes a domingo (cerrado los lunes), con entrada gratuita a las galerías permanentes. 4.6★ (26.203 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Museo Nacional de Bellas Artes de Taiwán se encuentra en Wuquan W Rd, en el distrito West de Taichung, y abre de martes a domingo (cerrado los lunes), con entrada gratuita a las galerías permanentes. Si puede, vaya un día laborable por la mañana, ya que los fines de semana de 10:00 a 18:00 son el tramo de mayor afluencia. Calcule entre dos y tres horas para recorrer las galerías y el parque de esculturas al aire libre.
@@ -12,8 +12,8 @@ faq:
     a: El museo cierra los lunes. De martes a viernes abre de 9:00 a 17:00, y los sábados y domingos permanece abierto hasta más tarde, de 9:00 a 18:00.
   - q: ¿Cuál es el mejor momento para visitarlo y evitar las aglomeraciones?
     a: Las mañanas de días laborables, justo a la apertura de las 9:00, son las más tranquilas. Los fines de semana de 10:00 a 18:00 son el tramo de mayor afluencia, así que conviene evitar ese horario si es posible.
-  - q: ¿Cómo llego sin usar el metro (MRT)?
-    a: Taichung todavía no cuenta con metro, así que hay que tomar un autobús, un taxi o un servicio de transporte privado hasta Wuquan W Road, en el distrito West, o bien caminar desde la cercana zona del Calligraphy Greenway si se aloja en el centro.
+  - q: ¿Se puede llegar en metro (MRT)?
+    a: No hasta la puerta. Tome la Línea Verde del metro hasta la estación de Nantun y desde allí el autobús 56 o 75 hasta la parada Art Museum (美術館), en Wuquan W Road, a unos 10 minutos por carretera. Desde la estación de tren de Taichung, el autobús 75 tarda unos 15 minutos. Si se aloja en el centro, también puede caminar desde la cercana zona del Calligraphy Greenway.
   - q: ¿Cuánto tiempo debería reservar para la visita?
     a: 'Calcule entre dos y tres horas: unos noventa minutos para las galerías permanentes y las exposiciones especiales, más el tiempo para recorrer el parque de esculturas al aire libre.'
 ---
@@ -43,7 +43,7 @@ Las familias extienden aquí sus mantas de pícnic las tardes de fin de semana, 
 
 ## Cómo llegar
 
-El museo se ubica en el distrito West de Taichung, en el número 2, Sección 1, de Wuquan W Road, un destino fácil de indicar a cualquier taxista o conductor de transporte privado. Taichung aún no tiene metro (MRT), así que la mayoría de los visitantes llega en autobús urbano o a pie desde la cercana zona del Calligraphy Greenway y el Fine Arts Park.
+El museo se ubica en el distrito West de Taichung, en el número 2, Sección 1, de Wuquan W Road, un destino fácil de indicar a cualquier taxista o conductor de transporte privado. La estación de metro más cercana es Nantun, de la Línea Verde, a unos 2 km al oeste, y desde allí salen los autobuses 56 y 75. La mayoría de los visitantes llega en autobús urbano o a pie desde la cercana zona del Calligraphy Greenway y el Fine Arts Park.
 
 Si se aloja en el centro, el trayecto es llano y se puede hacer caminando por un barrio frondoso, de tráfico escaso y salpicado de cafeterías. Ese paseo forma parte del atractivo: esta zona se ha convertido en una de las rutas más agradables de Taichung para combinar arte y café.
 

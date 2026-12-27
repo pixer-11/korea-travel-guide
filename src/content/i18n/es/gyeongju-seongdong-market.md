@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: gyeongju-seongdong-market
-srcHash: '376d99959f5d'
+srcHash: 'e0b776df900d'
 title: 'Mercado Seongdong: Guía de Viaje de Gyeongju (4,1★)'
-description: 'Cerca de la zona de la estación de tren, en el casco antiguo de Gyeongju, el mercado Seongdong es un mercado cubierto de productos frescos y comida, genuino y sin pulir, más que una atracción turística; abre todos los días de 5:00 a 19:00. 4,1★ (2.423 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Cerca de la zona de la estación de tren, en el casco antiguo de Gyeongju, el mercado Seongdong es un mercado cubierto de productos frescos y comida, genuino y sin pulir, más que una atracción turística; abre todos los días de 5:00 a 19:00. Para tener espacio para moverte, ve un día entre semana por la mañana, ya que los fines de semana entre las 10:00 y las 18:00 se concentra la mayor multitud. Calcula una hora para recorrer los callejones, comer algo de pie en los puestos y comprar fruta o banchan para llevar a tu alojamiento.
+description: 'Cerca de la antigua estación de tren, en el casco antiguo de Gyeongju, el mercado Seongdong es un mercado cubierto de productos frescos y comida, genuino y sin pulir, más que una atracción turística; abre todos los días de 5:00 a 19:00. 4,1★ (2.423 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: Cerca de la antigua estación de tren, en el casco antiguo de Gyeongju, el mercado Seongdong es un mercado cubierto de productos frescos y comida, genuino y sin pulir, más que una atracción turística; abre todos los días de 5:00 a 19:00. Para tener espacio para moverte, ve un día entre semana por la mañana, ya que los fines de semana entre las 10:00 y las 18:00 se concentra la mayor multitud. Calcula una hora para recorrer los callejones, comer algo de pie en los puestos y comprar fruta o banchan para llevar a tu alojamiento.
 faq:
   - q: ¿Cuál es el horario del mercado Seongdong?
     a: Abre todos los días de la semana, de 5:00 a 19:00, sin días de cierre indicados.
@@ -28,7 +28,7 @@ Los vendedores anuncian precios a viva voz, hay banquitos de plástico junto a l
 
 ## Cómo llegar
 
-El mercado Seongdong se encuentra en 11 Wonhwa-ro 281beon-gil, dentro de la cuadrícula del casco antiguo de Gyeongju, a poca distancia a pie o a un corto trayecto en taxi desde la Terminal de Autobuses Interurbanos de Gyeongju, y cerca de la zona histórica de la estación de tren de Gyeongju. Si te alojas cerca del Parque Tumuli o de Cheomseongdae, quedan unos 15-20 minutos a pie, o cinco minutos en taxi, una opción que vale la pena si prefieres evitar los trasbordos de autobús local.
+El mercado Seongdong se encuentra en 11 Wonhwa-ro 281beon-gil, dentro de la cuadrícula del casco antiguo de Gyeongju, a poca distancia a pie o a un corto trayecto en taxi desde la Terminal de Autobuses Interurbanos de Gyeongju, y cerca de la antigua estación de tren de Gyeongju, que cerró en diciembre de 2021. El KTX para en la nueva estación de Gyeongju, fuera del centro, y desde allí hace falta un autobús o un taxi. Si te alojas cerca del Parque Tumuli o de Cheomseongdae, quedan unos 15-20 minutos a pie, o cinco minutos en taxi, una opción que vale la pena si prefieres evitar los trasbordos de autobús local.
 
 Gyeongju no tiene metro, así que el autobús y el taxi son las opciones habituales; pídele a tu alojamiento que te indique cómo llegar a Wonhwa-ro, la calle junto a la que se extiende el mercado.
 

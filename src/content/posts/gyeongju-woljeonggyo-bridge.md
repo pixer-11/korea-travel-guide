@@ -54,33 +54,18 @@ quickAnswer: >-
   Wolseong (Banwolseong) Fortress ruins.
 faq:
   - q: How do I get to Woljeonggyo Bridge?
-    a: >-
-      It's centrally located in Gyeongju's Gyo-dong area, about a 15-20 minute
-      walk from Cheomseongdae Observatory or Donggung Palace and Wolji Pond, and
-      roughly 20-25 minutes on foot from the intercity bus terminal. A taxi from
-      Singyeongju KTX station takes about 20-30 minutes.
+    a: It's centrally located in Gyeongju's Gyo-dong area, about a 15-20 minute walk from Cheomseongdae Observatory or Donggung Palace and Wolji Pond, and roughly 20-25 minutes on foot from the intercity bus terminal. A taxi from Gyeongju Station, the KTX stop outside the centre, takes about 20-30 minutes.
   - q: Is there an admission fee?
-    a: >-
-      No, walking across Woljeonggyo Bridge is free and it's accessible in the
-      evening, which is when the illuminations make it most photogenic.
+    a: No, walking across Woljeonggyo Bridge is free and it's accessible in the evening, which is when the illuminations make it most photogenic.
   - q: How long should I spend there?
-    a: >-
-      About 20-30 minutes covers the bridge itself; add an hour or two if you
-      continue into nearby Gyochon Traditional Village or the Wolseong fortress
-      grounds.
+    a: About 20-30 minutes covers the bridge itself; add an hour or two if you continue into nearby Gyochon Traditional Village or the Wolseong fortress grounds.
   - q: What's the best time to visit?
-    a: >-
-      Sunset and early evening, when the bridge is lit and reflects in the
-      Namcheon stream. Spring and autumn offer the most comfortable weather for
-      walking the surrounding historic area.
+    a: Sunset and early evening, when the bridge is lit and reflects in the Namcheon stream. Spring and autumn offer the most comfortable weather for walking the surrounding historic area.
   - q: What else is nearby?
-    a: >-
-      Gyochon Traditional Village, Gyeongju Hyanggyo, the Choi Clan House,
-      Wolseong (Banwolseong) fortress ruins, Cheomseongdae Observatory, and
-      Donggung Palace and Wolji Pond are all within easy walking distance.
+    a: Gyochon Traditional Village, Gyeongju Hyanggyo, the Choi Clan House, Wolseong (Banwolseong) fortress ruins, Cheomseongdae Observatory, and Donggung Palace and Wolji Pond are all within easy walking distance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-05'
+updatedDate: '2026-12-27'
 ---
 ## Why Go
 
@@ -92,7 +77,7 @@ What makes it worth the trip today isn't just the history. It's the design. The 
 
 Woljeonggyo sits at 48 Gyo-dong, on the southern edge of central Gyeongju, just south of the Wolseong (Banwolseong) fortress site and within easy walking distance of Gyeongju's main historic cluster. Most visitors arrive on foot from Cheomseongdae Observatory or Donggung Palace and Wolji Pond, both about a 15-20 minute walk north. From Gyeongju's intercity bus terminal, it's roughly a 20-25 minute walk, or a short taxi ride (about 5 minutes).
 
-There's no dedicated train station nearby, Gyeongju is served by KTX at Singyeongju Station, from which a taxi or local bus into the historic core takes about 20-30 minutes. Because so much of central Gyeongju is flat and walkable, renting a bicycle from a shop near the bus terminal is a popular way to link Woljeonggyo with other sites in one loop.
+There's no train station nearby. The KTX stops outside the centre at Gyeongju Station (called Singyeongju until December 2023), from which a taxi or local bus into the historic core takes about 20-30 minutes. Because so much of central Gyeongju is flat and walkable, renting a bicycle from a shop near the bus terminal is a popular way to link Woljeonggyo with other sites in one loop.
 
 ## What to See and Do
 

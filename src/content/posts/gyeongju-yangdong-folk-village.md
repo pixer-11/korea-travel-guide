@@ -72,7 +72,7 @@ faq:
       structures near the entrance may be open for closer viewing.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-05'
+updatedDate: '2026-12-27'
 ---
 ## Why Yangdong is worth the detour
 
@@ -84,7 +84,7 @@ You're walking through someone's actual neighborhood, not a museum set. Laundry 
 
 ## Getting there
 
-Yangdong sits in Gangdong-myeon, about 16km northeast of central Gyeongju. There's no direct subway, Gyeongju itself has no metro line, so most visitors come by bus or taxi from the city center or the KTX station at Singyeongju.
+Yangdong sits in Gangdong-myeon, about 16km northeast of central Gyeongju. There's no subway, as Gyeongju itself has no metro line, so most visitors come by bus or taxi from the city center or from Gyeongju Station, the KTX stop west of town (called Singyeongju until December 2023). If you're coming by KTX, Pohang Station is closer: about 17km by road, against 31km from Gyeongju Station.
 
 Local buses run from Gyeongju's intercity bus terminal, though schedules are infrequent and worth checking the day before. A taxi from central Gyeongju takes about 25-30 minutes and is the easiest option if you're short on time or traveling with family.
 

@@ -35,6 +35,7 @@ faq:
     a: Oksan Seowon, a historic Confucian academy, is about 15 minutes away by car and pairs naturally with a Yangdong Village visit for a half-day trip.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## Why go
@@ -47,7 +48,7 @@ The layout itself is the attraction: houses are arranged along the natural conto
 
 Yangdongmaeul-gil sits in Gangdong-myeon, about 16 km (roughly 40 minutes by car) northeast of downtown Gyeongju. Driving is the most practical option. There's a paid parking lot at the village entrance where the road terminates. Public buses run from Gyeongju Intercity Bus Terminal but are infrequent (often hourly or less), so check the current schedule before relying on one, or budget extra time.
 
-A taxi from central Gyeongju is a reasonable alternative if you're not renting a car, and many visitors combine the trip with a rental car day that also covers Bulguksa or Yangnam's coastline. There is no direct KTX or subway connection; the nearest major rail hub is Singyeongju Station, from which you'd still need a taxi or bus transfer.
+A taxi from central Gyeongju is a reasonable alternative if you're not renting a car, and many visitors combine the trip with a rental car day that also covers Bulguksa or Yangnam's coastline. There is no direct KTX or subway connection. The closest KTX stop is Pohang Station, about 17km away by road, while Gyeongju Station (called Singyeongju until December 2023) is about 31km away. You'd need a taxi or bus transfer from either.
 
 ## What to see
 

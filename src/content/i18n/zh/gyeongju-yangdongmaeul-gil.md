@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: gyeongju-yangdongmaeul-gil
-srcHash: '8abdeeee7d45'
+srcHash: 'c0d570c21068'
 title: 良洞村路(Yangdongmaeul-gil):庆州旅行指南
 description: 良洞村路(Yangdongmaeul-gil)是通往良洞村(Yangdong Village)的进村道路。这是一座位于江东面(Gangdong-myeon)、有数百年历史的两班(贵族阶层)宗族村落，距庆州市中心东北方向约40分钟车程。
 quickAnswer: 良洞村路(Yangdongmaeul-gil)是通往良洞村(Yangdong Village)的进村道路。这是一座位于江东面(Gangdong-myeon)、有数百年历史的两班(贵族阶层)宗族村落，距庆州市中心东北方向约40分钟车程。建议安排半天时间前往，最好选在工作日上午，漫步于瓦顶韩屋与茅草农舍之间的静谧小巷，这里至今仍住着孙氏与李氏两大家族的后人。由于公交班次稀少，最好自驾或打车前往，也很适合顺路游览附近的玉山书院(Oksan Seowon)。
@@ -28,7 +28,7 @@ faq:
 
 良洞村路(Yangdongmaeul-gil)位于江东面(Gangdong-myeon)，距庆州市区东北方向约16公里（车程约40分钟）。自驾是最实用的方式——村口道路尽头设有一处收费停车场。从庆州市外巴士客运站(Gyeongju Intercity Bus Terminal)有公交车可达，但班次较少（通常每小时一班或更少），如果打算搭乘公交，出发前请务必确认最新时刻表，或预留充足的等待时间。若不租车，从庆州市中心打车也是一个不错的选择，许多游客也会选择租车一日游，将佛国寺(Bulguksa)或杨南(Yangnam)海岸线一并纳入行程。
 
-这里没有KTX或地铁直达，最近的主要铁路枢纽是新庆州站(Singyeongju Station)，从那里仍需转乘出租车或公交车前往。
+这里没有KTX或地铁直达。最近的KTX车站是公路距离约17公里的浦项站，庆州站（原新庆州站）则约31公里，从哪一站过来都需要转乘出租车或公交车。
 
 ## 参观看点
 

@@ -64,13 +64,13 @@ faq:
     a: The museum is closed Mondays. Tuesday to Friday it's open 9am–5pm, and on Saturday and Sunday it stays open later, from 9am to 6pm.
   - q: When is the best time to visit to avoid crowds?
     a: Weekday mornings right at the 9am opening are calmest. Weekends from 10am to 6pm are the busiest stretch, so avoid that window if you can.
-  - q: How do I get there without the MRT?
-    a: Taichung has no MRT yet, so take a bus, taxi, or rideshare to Wuquan W Road in the West District, or walk in from the nearby Calligraphy Greenway area if you're staying downtown.
+  - q: Can I get there by MRT?
+    a: Not all the way. Ride the MRT Green Line to Nantun Station, then take bus 56 or 75 to the Art Museum stop on Wuquan W Road, about 10 minutes by road. From Taichung's main railway station, bus 75 takes about 15 minutes. If you're staying downtown, you can also walk in from the nearby Calligraphy Greenway area.
   - q: How long should I plan to spend there?
     a: 'Budget two to three hours: about ninety minutes for the permanent galleries and special exhibitions, plus time to walk the outdoor sculpture park.'
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-23'
+updatedDate: '2026-12-27'
 ---
 ## Why go
 
@@ -97,7 +97,7 @@ Families spread out picnic blankets here on weekend afternoons, and kids chase p
 
 ## Getting there
 
-The museum sits in Taichung's West District at No. 2, Section 1, Wuquan W Road, an easy target for any taxi or rideshare driver. There's no MRT in Taichung yet, so most visitors arrive by city bus or on foot from the nearby Calligraphy Greenway and Fine Arts Park area.
+The museum sits in Taichung's West District at No. 2, Section 1, Wuquan W Road, an easy target for any taxi or rideshare driver. The nearest MRT stop is Nantun Station on the Green Line, about 2km to the west, and buses 56 and 75 run from there. Most visitors arrive by city bus or on foot from the nearby Calligraphy Greenway and Fine Arts Park area.
 
 If you're staying downtown, it's a flat, walkable route through a leafy, low-traffic neighborhood dotted with cafes. That walk is part of the appeal, this district has become one of Taichung's most pleasant art-and-coffee strolling zones.
 

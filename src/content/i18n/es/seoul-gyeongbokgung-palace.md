@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: seoul-gyeongbokgung-palace
-srcHash: 'cddce03e1805'
+srcHash: 'd4658723c5af'
 title: 'Palacio Gyeongbokgung: Guía de viaje de Seúl'
 description: El Palacio Gyeongbokgung, el palacio real más grande y majestuoso de la era Joseon en Seúl, se accede mejor por la Estación Gyeongbokgung (Línea 3), Salida 5, que conduce casi directamente a la puerta principal.
-quickAnswer: El Palacio Gyeongbokgung, el palacio real más grande y majestuoso de la era Joseon en Seúl, se accede mejor por la Estación Gyeongbokgung (Línea 3), Salida 5, que conduce casi directamente a la puerta principal. Calcula entre 2 y 3 horas para ver el Salón del Trono Geunjeongjeon, el Pabellón Gyeonghoeru y el Museo Folclórico Nacional dentro del recinto, y trata de coordinar tu visita con la Ceremonia del Cambio de la Guardia Real en la puerta principal. El palacio cierra los martes, así que consulta el horario oficial antes de ir.
+quickAnswer: 'El Palacio Gyeongbokgung, el palacio real más grande y majestuoso de la era Joseon en Seúl, se accede mejor por la Estación Gyeongbokgung (Línea 3), Salida 5, que conduce casi directamente a la puerta principal. Calcula entre 2 y 3 horas para ver el Salón del Trono Geunjeongjeon, el Pabellón Gyeonghoeru y el Museo Folclórico Nacional dentro del recinto, y trata de coordinar tu visita con la Ceremonia del Cambio de la Guardia Real en la puerta principal. El palacio cierra los martes, y la última entrada es una hora antes del cierre: a las 16:00 de noviembre a febrero.'
 faq:
   - q: ¿Cómo llego al Palacio Gyeongbokgung en metro?
     a: Toma la Línea 3 hasta la Estación Gyeongbokgung y usa la Salida 5, que conduce casi directamente a la zona de venta de entradas del palacio. La Estación Gwanghwamun de la Línea 5, Salida 2, es una buena alternativa si quieres llegar cerca de la puerta principal para ver la ceremonia de la guardia.
   - q: ¿Cuánto tiempo debo reservar para la visita?
     a: Calcula entre 2 y 3 horas para ver los salones principales, el Pabellón Gyeonghoeru y el Hyangwonjeong. Suma entre 30 y 60 minutos más si quieres incluir el Museo Folclórico Nacional o el Museo del Palacio Nacional dentro del recinto.
   - q: ¿El palacio cierra algún día?
-    a: Sí, Gyeongbokgung cierra los martes, al igual que varios de los otros grandes palacios de Seúl, según un sistema rotativo. Confirma el horario vigente antes de visitarlo, ya que los horarios en días festivos también pueden cambiar.
+    a: Sí, Gyeongbokgung cierra los martes. Si un martes coincide con un día festivo, abre ese día y cierra el siguiente día no festivo. El santuario de Jongmyo también cierra los martes, mientras que Changdeokgung, Changgyeonggung y Deoksugung cierran los lunes.
   - q: ¿Es verdad que llevar hanbok da entrada gratis?
     a: Sí, los visitantes que llevan el hanbok tradicional entran gratis. Hay numerosas tiendas de alquiler en las calles justo fuera del palacio, y esta es una opción muy popular para tomarse fotos frente al Pabellón Gyeonghoeru y el salón del trono.
   - q: ¿Cuál es la mejor época del año para visitarlo?
@@ -42,7 +42,7 @@ Vale la pena considerar alquilar un hanbok (vestimenta tradicional coreana) en a
 
 La mañana, justo después de la apertura, es el momento más tranquilo para ver los salones principales antes de que lleguen los grupos turísticos. La primavera (abril) trae los cerezos en flor a lo largo de los muros del palacio, mientras que el otoño (de finales de octubre a principios de noviembre) es probablemente la mejor temporada, con los gingkos y arces alrededor de Gyeonghoeru y Hyangwonjeong cambiando de color.
 
-El verano es caluroso y hay poca sombra en los patios abiertos, por lo que las visitas a primera hora de la mañana o última de la tarde resultan más cómodas. El palacio cierra los martes durante todo el año, una norma que también se aplica a varios otros palacios de Seúl, así que planifica tu itinerario por la zona de Jongno teniendo esto en cuenta.
+El verano es caluroso y hay poca sombra en los patios abiertos, por lo que las visitas a primera hora de la mañana o última de la tarde resultan más cómodas. El palacio abre a las 9:00, pero la hora de cierre cambia con la temporada: las 17:00 de noviembre a febrero, las 18:00 de marzo a mayo y en septiembre y octubre, y las 18:30 de junio a agosto. La última entrada es una hora antes del cierre. Cierra los martes durante todo el año, igual que el santuario de Jongmyo, mientras que Changdeokgung, Changgyeonggung y Deoksugung cierran los lunes, así que planifica tu itinerario por la zona de Jongno teniendo esto en cuenta.
 
 ## Cerca de allí y consejos
 

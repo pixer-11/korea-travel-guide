@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: venice-doge-s-palace
-srcHash: '5d3f27cbde09'
+srcHash: '513faf6022ca'
 title: 'Palacio Ducal: guía de viaje de Venecia (4.7★)'
-description: 'Para esquivar las peores aglomeraciones, conviene llegar justo a la apertura (9am) o en las dos últimas horas antes del cierre; los fines de semana se llena entre las 11am–5pm, así que lo ideal es una mañana entre semana. 4.7★ (40,931 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: Para esquivar las peores aglomeraciones, conviene llegar justo a la apertura (9am) o en las dos últimas horas antes del cierre. Los fines de semana se llena entre las 11am–5pm, de modo que, si es posible, lo mejor es elegir una mañana entre semana. Compre con antelación por internet una entrada con hora asignada, reserve entre dos y tres horas para la visita y, si dispone de tiempo, complétela con el Puente de los Suspiros y el recorrido de los Itinerarios Secretos. El palacio se alza en la misma Plaza de San Marcos (Piazza San Marco), a dos minutos a pie de la parada de vaporetto que lleva su nombre.
+description: Llegue justo a la apertura, a las 9:00, o en las dos últimas horas antes del cierre. Los fines de semana se llena de 11:00 a 17:00. 4.7★ (40,931 reseñas).
+quickAnswer: Para esquivar las peores aglomeraciones, conviene llegar justo a la apertura (9:00) o en las dos últimas horas antes del cierre. Los fines de semana se llena entre las 11:00 y las 17:00, de modo que, si es posible, lo mejor es elegir una mañana entre semana. Compre con antelación por internet una entrada con hora asignada, reserve entre dos y tres horas para la visita y, si dispone de tiempo, complétela con el Puente de los Suspiros y el recorrido de los Itinerarios Secretos. El palacio se alza en la misma Plaza de San Marcos (Piazza San Marco), a dos minutos a pie de la parada de vaporetto que lleva su nombre.
 faq:
   - q: ¿Cuánto tiempo hay que dedicar al Palacio Ducal?
     a: El recorrido principal por las salas de gobierno y la prisión requiere entre dos y tres horas. Si reserva aparte el recorrido de los Itinerarios Secretos, sume otros 45-60 minutos.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
-    a: Las mañanas entre semana, justo a la hora de apertura, son las de menos afluencia. Los fines de semana conviene evitar la franja de 11am-5pm, que es la de mayor concurrencia; una buena alternativa es ir a última hora de la tarde, ya que el palacio permanece abierto hasta las 7pm.
+    a: Las mañanas entre semana, justo a la hora de apertura, son las de menos afluencia. Los fines de semana conviene evitar la franja de 11:00 a 17:00, que es la de mayor concurrencia. De abril a octubre el palacio abre hasta las 19:00, con la última entrada a las 18:00, así que ir a partir de las 17:00 es una buena alternativa. De noviembre a marzo cierra a las 18:00 y la última entrada es a las 17:00.
   - q: ¿Cómo se llega al Palacio Ducal?
     a: Se encuentra en la Plaza de San Marcos. Tome el vaporetto hasta San Marco-Vallaresso o San Zaccaria (líneas 1, 2, 5.1, 5.2) y camine después de 3 a 5 minutos por el paseo junto al agua. En Venecia no existe metro.
   - q: ¿Es necesario reservar las entradas con antelación?
@@ -40,9 +40,9 @@ Quien quiera ver más puede apuntarse al recorrido de los Itinerarios Secretos, 
 
 ## Cuándo ir
 
-Las mañanas, justo a la hora de apertura, suelen ser las más tranquilas; entre semana, procure llegar lo más cerca posible de las 9am. Según los patrones de afluencia, los días laborables se mantienen bastante llevaderos durante toda la jornada, mientras que los fines de semana la concurrencia se dispara concretamente entre las 11am y las 5pm. Esa es la franja que conviene evitar si va un sábado o un domingo.
+Las mañanas, justo a la hora de apertura, suelen ser las más tranquilas; entre semana, procure llegar lo más cerca posible de las 9:00. Según los patrones de afluencia, los días laborables se mantienen bastante llevaderos durante toda la jornada, mientras que los fines de semana la concurrencia se dispara concretamente entre las 11:00 y las 17:00. Esa es la franja que conviene evitar si va un sábado o un domingo.
 
-Si solo puede ir en fin de semana, tenga en cuenta que el palacio abre hasta las 7pm: a última hora de la tarde, a partir de las 5pm, las salas de gobierno se recorren con bastante menos gente. Antes de ir, compruebe el horario del día, ya que puede variar según la temporada.
+Si solo puede ir en fin de semana, depende de la temporada. De abril a octubre el palacio abre hasta las 19:00, con la última entrada a las 18:00: a partir de las 17:00 las salas de gobierno se recorren con bastante menos gente. De noviembre a marzo cierra a las 18:00 y la última entrada es a las 17:00, así que es mejor llegar a la apertura, a las 9:00. El personal empieza a cerrar las salas 30 minutos antes de la hora de cierre.
 
 ## Cómo visitarlo como un veneciano
 

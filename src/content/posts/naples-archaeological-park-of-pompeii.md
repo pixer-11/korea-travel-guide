@@ -18,28 +18,23 @@ heroImage:
 place:
   id: ChIJg-rRh728OxMRNZtSjoBipHw
   name: Archaeological Park of Pompeii
-  address: '80045 Pompei, Metropolitan City of Naples, Italy'
+  address: 80045 Pompei, Metropolitan City of Naples, Italy
   rating: 4.7
   userRatingsTotal: 88562
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=8981411861166725941&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=8981411861166725941&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 40.7512189
   lng: 14.4886761
   busyness:
     updated: '2026-07-23'
-    weekdayQuiet:
-      - 17
-      - 18
+    weekdayQuiet: []
     weekdayBusy:
       - 10
       - 11
       - 12
       - 13
       - 14
-    weekendQuiet:
-      - 17
-      - 18
+    weekendQuiet: []
     weekendBusy:
       - 10
       - 11
@@ -48,14 +43,7 @@ place:
       - 14
     venueId: ven_77487069426f6a53745a4e524d784f3832376852722d674a496843
   phone: +39 081 857 5347
-  openingHours:
-    - 'Monday: 9:00 AM – 7:00 PM'
-    - 'Tuesday: 9:00 AM – 7:00 PM'
-    - 'Wednesday: 9:00 AM – 7:00 PM'
-    - 'Thursday: 9:00 AM – 7:00 PM'
-    - 'Friday: 9:00 AM – 7:00 PM'
-    - 'Saturday: 9:00 AM – 7:00 PM'
-    - 'Sunday: 9:00 AM – 7:00 PM'
+  hoursOmitted: 'Two seasons, both given in the text: 9am–5pm (last entry 3:30pm) from 15 October to 15 March, 9am–7pm (last entry 5:30pm) the rest of the year; Google shows 7pm all year (pompeiisites.org)'
 tags:
   - naples
   - Pompeii Ruins
@@ -66,13 +54,13 @@ faq:
   - q: How much time should I plan for a visit?
     a: Budget a minimum of 3-4 hours to see the highlights (Forum, Casa dei Vettii, Amphitheatre, plaster casts). History enthusiasts often spend a full day, especially if combining it with nearby Herculaneum.
   - q: What's the best time of day and year to visit?
-    a: Go right at opening time to avoid crowds and heat. Spring and early autumn offer the mildest weather; the site has very little shade, so midsummer afternoons can be exhausting.
+    a: 'Go right at opening time, 9am, to avoid crowds and heat. In winter don''t leave it late: from 15 October to 15 March the last entry is at 3:30pm. Spring and early autumn offer the mildest weather; the site has very little shade, so midsummer afternoons can be exhausting.'
   - q: Do I need to book tickets in advance?
-    a: It's recommended, especially in high season. Lines at the entrances can be long. Combined tickets covering Pompeii, Herculaneum, and other Vesuvian sites are often available.
+    a: It's recommended, especially in high season. Tickets are issued in your name, the site admits no more than 20,000 people a day, and lines at the entrances can be long. Herculaneum isn't covered by the Pompeii ticket. It sells its own.
   - q: Can I visit Pompeii and Herculaneum in one day?
     a: Yes, both are on the Circumvesuviana line, but they're each large sites. Pairing them in one day means moving briskly and possibly skipping some minor buildings at each.
 aiGenerated: true
-updatedDate: '2026-12-20'
+updatedDate: '2026-12-27'
 ---
 
 ## Why go
@@ -103,9 +91,9 @@ Give yourself a minimum of three to four hours; serious history travelers often 
 
 ## When to go and practical tips
 
-Arrive at opening time (check current hours before you go, as they shift seasonally) to avoid both tour-group crowds and the punishing midday sun. There's almost no shade across most of the site. Spring (April-May) and early autumn (September-October) offer the most comfortable walking temperatures; midsummer heat on unshaded volcanic stone can be brutal by early afternoon. Bring water, sun protection, and sturdy shoes, since original Roman paving is uneven and slippery when worn smooth.
+Arrive when the gates open at 9am to avoid both tour-group crowds and the punishing midday sun. From 16 March to 14 October the site closes at 7pm, with the last entry at 5:30pm. From 15 October to 15 March it closes at 5pm, and the last entry is at 3:30pm. It's closed on 25 December and 1 January. There's almost no shade across most of the site. Spring (April-May) and early autumn (September-October) offer the most comfortable walking temperatures; midsummer heat on unshaded volcanic stone can be brutal by early afternoon. Bring water, sun protection, and sturdy shoes, since original Roman paving is uneven and slippery when worn smooth.
 
-Buy tickets online in advance where possible, lines at the gate can be long, especially on weekends and holidays. A combined ticket sometimes covers Pompeii, Herculaneum, and other Vesuvian sites within a set validity window, which is worth it if you're doing more than one.
+Buy tickets online in advance where possible. They're issued in your name, no more than 20,000 people a day are let in, and lines at the gate can be long, especially on weekends and holidays. From 1 January 2027 a single ticket covers Pompeii, Boscoreale, Oplontis, the villas and museum of Stabiae and the shuttle bus between them. It's valid for 30 days, with one entry to each site. Herculaneum isn't part of it and sells its own ticket.
 
 ## Nearby & tips
 

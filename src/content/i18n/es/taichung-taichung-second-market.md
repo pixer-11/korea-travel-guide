@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taichung-taichung-second-market
-srcHash: '0cb38b0aa2fc'
+srcHash: '90ec6b706db8'
 title: 'Mercado Segundo de Taichung: Guía de viaje (4.2★)'
 description: 'El Mercado Segundo de Taichung es un mercado cubierto centenario en el Distrito Central, repleto de puestos de fideos, vendedores de albóndigas y tiendas de productos secos. 4.2★ (22.187 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Mercado Segundo de Taichung es un mercado cubierto centenario en el Distrito Central, repleto de puestos de fideos, vendedores de albóndigas y tiendas de productos secos. Abre todos los días excepto los lunes, de 7:30 a 15:30 h. Conviene ir justo a la apertura entre semana para evitar las aglomeraciones, ya que los fines de semana, de 9:00 a 15:00 h, el lugar se llena de verdad. Calcule una hora de visita, vaya con hambre y lleve algo de efectivo en billetes pequeños.
@@ -12,8 +12,8 @@ faq:
     a: Las mañanas entre semana, justo después de la apertura a las 7:30 h, suelen ser las más tranquilas. Los fines de semana, de 9:00 a 15:00 h, es cuando hay más ajetreo, así que conviene evitar ese horario si se busca espacio para curiosear con calma.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Una hora suele bastar para probar algunos puestos de comida y curiosear entre los vendedores de productos secos, aunque los más aficionados a la comida pueden fácilmente alargarlo a dos horas.
-  - q: ¿Cómo se llega sin metro?
-    a: Taichung todavía no tiene metro, así que la mayoría de los visitantes llega caminando (unos 15-20 minutos desde la estación de Taichung), en autobús local o en taxi hasta Sanmin Road, sección 2.
+  - q: ¿Se puede llegar en metro?
+    a: No directamente. La Línea Verde del metro de Taichung no pasa por el centro antiguo, así que la mayoría de los visitantes llega caminando (unos 15-20 minutos desde la estación de Taichung), en autobús local o en taxi hasta Sanmin Road, sección 2.
   - q: ¿Qué conviene pedir primero?
     a: Lo mejor es empezar con el gawan (sopa de albóndigas), el plato distintivo del mercado, y después probar el arroz con cerdo estofado o los fideos danzai en algún puesto cercano.
 ---
@@ -38,7 +38,7 @@ La mayoría de los puestos se especializan en uno o dos platos, perfeccionados d
 
 ## Cómo llegar
 
-El Mercado Segundo se encuentra en Sanmin Road, sección 2, en el Distrito Central, a poca distancia a pie o un breve trayecto en taxi del centro de Taichung. Taichung todavía no tiene metro, así que la mayoría de los visitantes llega en autobús, en taxi o caminando desde hoteles cercanos.
+El Mercado Segundo se encuentra en Sanmin Road, sección 2, en el Distrito Central, a poca distancia a pie o un breve trayecto en taxi del centro de Taichung. La Línea Verde del metro de Taichung no pasa cerca del mercado, así que la mayoría de los visitantes llega en autobús, en taxi o caminando desde hoteles cercanos.
 
 Si se viene desde la estación de Taichung, el trayecto a pie es de unos 15 a 20 minutos, o bien se puede tomar un autobús corto; conviene preguntar en el hotel cuál es la parada más cercana, ya que las rutas cambian. Cerca hay aparcamiento para escúteres y bicicletas por si se ha alquilado uno.
 

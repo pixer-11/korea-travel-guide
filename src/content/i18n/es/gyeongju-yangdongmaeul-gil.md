@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: gyeongju-yangdongmaeul-gil
-srcHash: '8abdeeee7d45'
+srcHash: 'c0d570c21068'
 title: 'Yangdongmaeul-gil: Guía de viaje de Gyeongju'
 description: Yangdongmaeul-gil es el camino de acceso a la aldea de Yangdong (Yangdong Village), una aldea clánica yangban (de la nobleza) de siglos de antigüedad en Gangdong-myeon, a unos 40 minutos al noreste del centro de Gyeongju.
 quickAnswer: Yangdongmaeul-gil es el camino de acceso a la aldea de Yangdong (Yangdong Village), una aldea clánica yangban (de la nobleza) de siglos de antigüedad en Gangdong-myeon, a unos 40 minutos al noreste del centro de Gyeongju. Vale la pena dedicarle medio día, idealmente una mañana entre semana, para pasear por sus tranquilos callejones entre hanok de tejas y casas de campo con techo de paja aún habitadas por descendientes de los clanes Son y Lee. Se llega mejor en coche o taxi, ya que el servicio de autobús es poco frecuente, y combina bien con una parada en el cercano Oksan Seowon.
@@ -28,7 +28,7 @@ La aldea ha estado habitada de forma continua durante más de 500 años por los 
 
 Yangdongmaeul-gil se encuentra en Gangdong-myeon, a unos 16 km (aproximadamente 40 minutos en coche) al noreste del centro de Gyeongju. Conducir es la opción más práctica: hay un estacionamiento de pago en la entrada de la aldea, donde termina el camino. Los autobuses públicos salen de la Terminal de Autobuses Interurbanos de Gyeongju (Gyeongju Intercity Bus Terminal), pero son poco frecuentes (a menudo cada hora o menos), así que conviene revisar el horario actual antes de depender de ellos, o calcular tiempo extra.
 
-Un taxi desde el centro de Gyeongju es una alternativa razonable si no vas a alquilar un coche, y muchos visitantes combinan el trayecto con un día de coche de alquiler que también incluye Bulguksa o la costa de Yangnam. No hay conexión directa de KTX ni de metro; la principal estación de tren más cercana es la estación de Singyeongju (Singyeongju Station), desde la cual aún haría falta tomar un taxi o autobús.
+Un taxi desde el centro de Gyeongju es una alternativa razonable si no vas a alquilar un coche, y muchos visitantes combinan el trayecto con un día de coche de alquiler que también incluye Bulguksa o la costa de Yangnam. No hay conexión directa de KTX ni de metro. La estación de KTX más cercana es la de Pohang, a unos 17 km por carretera, y la de Gyeongju (llamada Singyeongju hasta diciembre de 2023) queda a unos 31 km. Desde cualquiera de las dos hace falta tomar un taxi o un autobús.
 
 ## Qué ver
 

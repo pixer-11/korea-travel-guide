@@ -66,30 +66,18 @@ tags:
 quickAnswer: Taichung Second Market is a century-old covered market in Central District, packed with noodle stalls, meatball vendors and dry-goods shops. It's open every day except Monday, 7:30am–3:30pm. Go right at opening on a weekday to beat the crowds, since weekends from 9am to 3pm get genuinely packed. Budget an hour, come hungry, and bring small cash.
 faq:
   - q: What are the opening hours?
-    a: >-
-      Tuesday through Sunday, 7:30 AM to 3:30 PM. It's closed every Monday, so
-      plan around that.
+    a: Tuesday through Sunday, 7:30 AM to 3:30 PM. It's closed every Monday, so plan around that.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekday mornings right after the 7:30am opening tend to be calmest.
-      Weekends from 9am to 3pm are the busiest stretch, so avoid that window if
-      you want space to browse.
+    a: Weekday mornings right after the 7:30am opening tend to be calmest. Weekends from 9am to 3pm are the busiest stretch, so avoid that window if you want space to browse.
   - q: How long should I spend there?
-    a: >-
-      An hour is usually enough to sample a few food stalls and browse the
-      dry-goods sellers, though food lovers can easily stretch it to two.
-  - q: How do I get there without the MRT?
-    a: >-
-      Taichung has no metro yet, so most visitors walk (about 15–20 minutes from
-      Taichung Station), take a local bus, or grab a taxi to Sanmin Road Section
-      2.
+    a: An hour is usually enough to sample a few food stalls and browse the dry-goods sellers, though food lovers can easily stretch it to two.
+  - q: Can I get there by MRT?
+    a: Not directly. Taichung's MRT Green Line doesn't run through the old centre, so most visitors walk (about 15–20 minutes from Taichung Station), take a local bus, or grab a taxi to Sanmin Road Section 2.
   - q: What should I order first?
-    a: >-
-      Start with gawan (meatball soup), the market's signature dish, then try
-      braised pork rice or danzai noodles from a nearby stall.
+    a: Start with gawan (meatball soup), the market's signature dish, then try braised pork rice or danzai noodles from a nearby stall.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-24'
+updatedDate: '2026-12-27'
 ---
 ## Why go
 
@@ -111,7 +99,7 @@ Most stalls specialize in one or two items, perfected over decades. Order at the
 
 ## Getting there
 
-Second Market sits on Sanmin Road Section 2 in Central District, an easy walk or short taxi ride from central Taichung. There's no MRT in Taichung yet, so most visitors arrive by bus, taxi, or on foot from nearby hotels.
+Second Market sits on Sanmin Road Section 2 in Central District, an easy walk or short taxi ride from central Taichung. The MRT Green Line doesn't come near the market, so most visitors arrive by bus, taxi, or on foot from nearby hotels.
 
 If you're coming from Taichung Station, it's roughly a 15–20 minute walk or a quick bus hop. Ask your hotel for the closest stop, since routes shift. Scooter and bicycle parking is available nearby if you're renting.
 

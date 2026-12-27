@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: gyeongju-woljeonggyo-bridge
-srcHash: '64741f0ed30d'
+srcHash: '63b48516007a'
 title: 'Puente Woljeonggyo: Guía de viaje de Gyeongju'
 description: El puente Woljeonggyo es un puente de madera de la era Silla reconstruido que cruza el Namcheon (arroyo Nam) en el barrio de Gyo-dong de Gyeongju, y se recomienda visitarlo al atardecer para verlo iluminado sobre el agua oscura.
 quickAnswer: El puente Woljeonggyo es un puente de madera de la era Silla reconstruido que cruza el Namcheon (arroyo Nam) en el barrio de Gyo-dong de Gyeongju, y se recomienda visitarlo al atardecer para verlo iluminado sobre el agua oscura. Cruzarlo a pie es gratis, se necesitan unos 20-30 minutos para apreciarlo y fotografiarlo bien, y combina de forma natural con un paseo por la cercana Aldea Tradicional de Gyochon y las ruinas de la fortaleza de Wolseong (Banwolseong).
 faq:
   - q: ¿Cómo llego al puente Woljeonggyo?
-    a: Está ubicado en una zona céntrica del área de Gyo-dong en Gyeongju, a unos 15-20 minutos a pie del Observatorio Cheomseongdae o del Palacio Donggung y el estanque Wolji, y a unos 20-25 minutos a pie desde la terminal de autobuses interurbanos. Un taxi desde la estación de Singyeongju KTX (Singyeongju KTX station) tarda unos 20-30 minutos.
+    a: Está ubicado en una zona céntrica del área de Gyo-dong en Gyeongju, a unos 15-20 minutos a pie del Observatorio Cheomseongdae o del Palacio Donggung y el estanque Wolji, y a unos 20-25 minutos a pie desde la terminal de autobuses interurbanos. Un taxi desde la estación de Gyeongju, donde para el KTX fuera del centro, tarda unos 20-30 minutos.
   - q: ¿Hay que pagar entrada?
     a: No, cruzar el puente Woljeonggyo a pie es gratuito y es accesible por la noche, que es precisamente cuando las luces lo hacen más fotogénico.
   - q: ¿Cuánto tiempo debería dedicarle?
@@ -28,7 +28,7 @@ Lo que hace que valga la pena visitarlo hoy no es solo la historia, sino tambié
 
 Woljeonggyo se encuentra en 48 Gyo-dong, en el extremo sur del centro de Gyeongju, justo al sur del emplazamiento de la fortaleza de Wolseong (Banwolseong) y a poca distancia a pie del principal conjunto histórico de Gyeongju. La mayoría de los visitantes llegan caminando desde el Observatorio Cheomseongdae o desde el Palacio Donggung y el estanque Wolji, ambos a unos 15-20 minutos a pie hacia el norte.
 
-Desde la terminal de autobuses interurbanos de Gyeongju, son aproximadamente 20-25 minutos a pie, o un breve trayecto en taxi (unos 5 minutos). No hay una estación de tren propiamente dicha cerca: Gyeongju cuenta con servicio KTX en la estación de Singyeongju (Singyeongju Station), desde donde un taxi o un autobús local hasta el centro histórico tarda unos 20-30 minutos.
+Desde la terminal de autobuses interurbanos de Gyeongju, son aproximadamente 20-25 minutos a pie, o un breve trayecto en taxi (unos 5 minutos). No hay una estación de tren propiamente dicha cerca: el KTX para fuera del centro, en la estación de Gyeongju (llamada Singyeongju hasta diciembre de 2023), desde donde un taxi o un autobús local hasta el centro histórico tarda unos 20-30 minutos.
 
 Como gran parte del centro de Gyeongju es plano y transitable a pie, alquilar una bicicleta en alguna tienda cerca de la terminal de autobuses es una forma popular de conectar Woljeonggyo con otros lugares en un solo recorrido.
 

@@ -21,11 +21,10 @@ gallery:
 place:
   id: ChIJRawRj0NOZjURV-Bwn4zSng4
   name: Gyeongju National Museum
-  address: '186 Iljeong-ro, Gyeongju, Gyeongsangbuk-do, South Korea'
+  address: 186 Iljeong-ro, Gyeongju, Gyeongsangbuk-do, South Korea
   rating: 4.6
   userRatingsTotal: 13520
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=1053510864263503959&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=1053510864263503959&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 35.8294464
   lng: 129.2278919
@@ -34,9 +33,7 @@ place:
     weekdayQuiet:
       - 10
       - 17
-    weekendQuiet:
-      - 18
-      - 19
+    weekendQuiet: []
     weekendBusy:
       - 11
       - 12
@@ -47,32 +44,25 @@ place:
       - 17
     venueId: ven_34676e537a346e77422d5652556a5a4f4e306a527761524a496843
   phone: +82 54-740-7500
-  openingHours:
-    - 'Monday: 10:00 AM – 6:00 PM'
-    - 'Tuesday: 10:00 AM – 6:00 PM'
-    - 'Wednesday: 10:00 AM – 6:00 PM'
-    - 'Thursday: 10:00 AM – 6:00 PM'
-    - 'Friday: 10:00 AM – 6:00 PM'
-    - 'Saturday: 10:00 AM – 8:00 PM'
-    - 'Sunday: 10:00 AM – 6:00 PM'
+  hoursOmitted: Saturday closing changes with the season (8pm from March to October, 6pm in winter); both are in the text
 tags:
   - gyeongju
   - museum
-quickAnswer: Gyeongju National Museum, on Iljeong-ro just southeast of the Wolseong Palace site, is the single best place to understand the Silla Kingdom's thousand-year run as a royal capital. Plan on two to three hours for the main halls and outdoor grounds. Weekdays between 10am and 7pm are the calmest window; if you're only free on a weekend, go after 6pm rather than fighting the 11am–6pm crush.
+quickAnswer: Gyeongju National Museum, on Iljeong-ro just southeast of the Wolseong Palace site, is the single best place to understand the Silla Kingdom's thousand-year run as a royal capital. Plan on two to three hours for the main halls and outdoor grounds. Weekdays are the calmest time, and the museum is open from 10am to 6pm. If you're only free on a weekend, come right at 10am, before the crush that lasts from 11am to 6pm. From March to October it stays open until 8pm on Saturdays, and those last two hours are quieter.
 faq:
   - q: How much time should I budget for the museum?
     a: Two to three hours covers the main indoor galleries and the outdoor lapidary yard at a comfortable pace; add more if you want to watch the docent tours or linger over the gold crown displays.
   - q: When is it quietest?
-    a: Weekdays from 10am to 7pm are consistently calmer. On weekends, avoid 11am–6pm when day-trippers and tour groups peak, and aim instead for after 6pm.
+    a: Weekdays are consistently calmer. On weekends, avoid 11am–6pm, when day-trippers and tour groups peak, and come right at 10am. On Saturdays from March to October the museum stays open until 8pm, so going after 6pm works too.
   - q: Is admission free?
     a: The permanent collection has traditionally been free to enter, though special or touring exhibitions sometimes charge separately. Check the entrance signage or official notices on the day.
   - q: How do I get there without a car?
-    a: Base yourself in the Hwangnam-dong area near Daereungwon tomb park; the museum is an easy walk from there, or a short local bus ride from Gyeongju or Singyeongju train stations.
+    a: Base yourself in the Hwangnam-dong area near Daereungwon tomb park; the museum is an easy walk from there, and buses and taxis run in from Gyeongju Station, the KTX stop outside the centre.
   - q: What else is nearby to combine with a visit?
     a: Daereungwon tomb complex, Cheomseongdae observatory, and Donggung Palace/Wolji pond are all within walking distance, making a natural half-day loop with the museum.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-05'
+updatedDate: '2026-12-27'
 ---
 You come up the long approach road off Iljeong-ro and the first thing that registers is how much space the museum gives itself, lawns, pine trees, a reflecting pond, and low stone-and-glass pavilions arranged so no single building dominates. That restraint is deliberate. Everything here exists to point back to Silla, the kingdom that ruled from Gyeongju for close to a thousand years, and the museum treats its objects like the relics of a still-living capital rather than dusty curiosities in glass boxes.
 
@@ -86,7 +76,7 @@ Walking the halls in order gives you a chronology that the tomb parks and temple
 
 The museum sits an easy walk or short bus ride from the Daereungwon tomb complex and Cheomseongdae observatory, in the historic core of Gyeongju rather than out near the modern bus terminals. Most visitors base themselves in the Hwangnam-dong guesthouse area and either walk the twenty-odd minutes past the tomb park or hop one of the local city buses that loop through the heritage district. Ask your accommodation which number currently stops closest, since Gyeongju's bus routes get renumbered more often than you'd expect.
 
-There's no KTX or subway station in old Gyeongju itself; travelers arrive via Gyeongju or Singyeongju train stations and then bus or taxi in.
+There's no KTX or subway station in old Gyeongju itself. Trains stop outside the centre at Gyeongju Station (called Singyeongju until December 2023), and a bus or taxi takes you in from there.
 
 ## What to see and how much time to give it
 
@@ -96,7 +86,7 @@ Save time for the bell pavilion: the Bell of King Seongdeok, sometimes called th
 
 ## When to go
 
-Late morning through mid-afternoon on weekends is when the museum feels busiest, school groups, tour buses, and day-trippers from Busan and Daegu tend to converge on Saturdays and Sundays. If a weekday is possible, it tends to run noticeably quieter and you can linger over the gold crowns without shuffling past someone's shoulder. If a weekend is your only option, aim for after 6pm, when the galleries thin out considerably before closing.
+Late morning through mid-afternoon on weekends is when the museum feels busiest, school groups, tour buses, and day-trippers from Busan and Daegu tend to converge on Saturdays and Sundays. If a weekday is possible, it tends to run noticeably quieter and you can linger over the gold crowns without shuffling past someone's shoulder. If a weekend is your only option, come right at 10am. From March to October you can also go after 6pm on a Saturday, when the galleries thin out considerably before closing at 8pm. On every other day, and in the winter months, the museum closes at 6pm. It's closed on 1 January, Seollal (Lunar New Year's Day) and Chuseok.
 
 Spring cherry blossoms and autumn foliage along the approach road make either season worth timing your trip around, but confirm current opening hours before you go, since museum schedules shift seasonally.
 

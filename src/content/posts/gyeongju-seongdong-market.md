@@ -1,6 +1,6 @@
 ---
 title: 'Seongdong Market: Gyeongju Travel Guide (4.1★)'
-description: Seongdong Market is Gyeongju's old-town covered market near the train area — a working, unglamorous food-and-produce market rather than a tourist attraction, open daily 5am–7pm. 4.1★ (2,423 reviews). What visitors say, hours, and tips.
+description: Seongdong Market is Gyeongju's old-town covered market near the former train station — a working, unglamorous food-and-produce market rather than a tourist attraction, open daily 5am–7pm. 4.1★ (2,423 reviews). What visitors say, hours, and tips.
 country: South Korea
 region: Gyeongju
 category: hidden-gem
@@ -66,13 +66,7 @@ place:
 tags:
   - gyeongju
   - local market
-quickAnswer: >-
-  Seongdong Market is Gyeongju's old-town covered market near the train area — a
-  working, unglamorous food-and-produce market rather than a tourist attraction,
-  open daily 5am–7pm. Go on a weekday morning for elbow room; weekends from
-  10am–6pm bring the thickest crowds. Budget an hour to wander the alleys, eat
-  street food standing up, and buy fruit or banchan to take back to your
-  guesthouse.
+quickAnswer: Seongdong Market is Gyeongju's old-town covered market near the former train station — a working, unglamorous food-and-produce market rather than a tourist attraction, open daily 5am–7pm. Go on a weekday morning for elbow room; weekends from 10am–6pm bring the thickest crowds. Budget an hour to wander the alleys, eat street food standing up, and buy fruit or banchan to take back to your guesthouse.
 faq:
   - q: What are Seongdong Market's opening hours?
     a: It's open daily, 5:00 AM to 7:00 PM, every day of the week — no closing days listed.
@@ -86,7 +80,7 @@ faq:
     a: About an hour is enough to wander the aisles, eat something from a food stall, and pick up snacks or produce to take with you.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-05'
+updatedDate: '2026-12-27'
 ---
 
 ## Why Seongdong Market is worth the detour
@@ -97,7 +91,7 @@ Vendors call out prices, plastic stools sit outside soup stalls, and the smell s
 
 ## Getting there
 
-Seongdong Market sits at 11 Wonhwa-ro 281beon-gil, in Gyeongju's old downtown grid, an easy walk or short taxi ride from the Gyeongju Intercity Bus Terminal and not far from the historic Gyeongju train station area. If you're staying near Tumuli Park or Cheomseongdae, it's roughly a 15–20 minute walk, or five minutes by taxi, worth it if you'd rather not deal with local bus transfers.
+Seongdong Market sits at 11 Wonhwa-ro 281beon-gil, in Gyeongju's old downtown grid, an easy walk or short taxi ride from the Gyeongju Intercity Bus Terminal and not far from the old Gyeongju train station, which closed in December 2021. KTX trains stop at the new Gyeongju Station outside the centre, so you'll need a bus or taxi from there. If you're staying near Tumuli Park or Cheomseongdae, it's roughly a 15–20 minute walk, or five minutes by taxi, worth it if you'd rather not deal with local bus transfers.
 
 There's no subway system in Gyeongju, so buses and taxis are the default; ask your accommodation to point you toward Wonhwa-ro, the street the market runs alongside.
 

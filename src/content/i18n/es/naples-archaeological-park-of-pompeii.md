@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: naples-archaeological-park-of-pompeii
-srcHash: '4fd5b5088c87'
+srcHash: '87a11822544d'
 title: 'Parque Arqueológico de Pompeya: Guía de viaje de Nápoles'
 description: El Parque Arqueológico de Pompeya es una ciudad romana completa sepultada por el Vesubio en el año 79 d. C., ubicada en la localidad de Pompei, a unos 30 minutos en tren de Nápoles.
 quickAnswer: 'El Parque Arqueológico de Pompeya es una ciudad romana completa sepultada por el Vesubio en el año 79 d. C., ubicada en la localidad de Pompei, a unos 30 minutos en tren de Nápoles. Calcula un mínimo de 3-4 horas (un día entero si te apasiona la historia), entra por Porta Marina y ve a primera hora de la mañana para evitar tanto las multitudes como el calor del verano. Lleva calzado cómodo de verdad: los adoquines romanos originales son irregulares y hay poca sombra.'
@@ -11,9 +11,9 @@ faq:
   - q: ¿Cuánto tiempo debo planear para la visita?
     a: Reserva un mínimo de 3-4 horas para ver lo más destacado (el Foro, la Casa dei Vettii, el Anfiteatro, los moldes de yeso). Los aficionados a la historia suelen dedicarle un día entero, sobre todo si combinan la visita con la cercana Herculano.
   - q: ¿Cuál es la mejor hora del día y época del año para visitarlo?
-    a: Ve justo a la hora de apertura para evitar las multitudes y el calor. La primavera y principios de otoño ofrecen el clima más suave; el yacimiento tiene muy poca sombra, así que las tardes de pleno verano pueden ser agotadoras.
+    a: 'Ve justo a la hora de apertura, a las 9:00, para evitar las multitudes y el calor. En invierno no lo dejes para tarde: del 15 de octubre al 15 de marzo la última entrada es a las 15:30. La primavera y principios de otoño ofrecen el clima más suave; el yacimiento tiene muy poca sombra, así que las tardes de pleno verano pueden ser agotadoras.'
   - q: ¿Necesito reservar las entradas con antelación?
-    a: Se recomienda, especialmente en temporada alta, ya que las colas en las entradas pueden ser largas. A menudo hay entradas combinadas que incluyen Pompeya, Herculano y otros yacimientos vesubianos.
+    a: Se recomienda, especialmente en temporada alta. Las entradas son nominativas, el yacimiento admite como máximo a 20 000 personas al día y las colas en los accesos pueden ser largas. La entrada de Pompeya no incluye Herculano, que vende la suya.
   - q: ¿Puedo visitar Pompeya y Herculano en un solo día?
     a: 'Sí, ambos están en la línea Circumvesuviana, pero son yacimientos grandes cada uno: combinarlos en un solo día implica ir con paso ligero y posiblemente saltarse algunos edificios menores en cada uno.'
 ---
@@ -48,11 +48,11 @@ Resérvate un mínimo de tres a cuatro horas; los viajeros más apasionados por 
 
 ## Cuándo ir y consejos prácticos
 
-Llega a la hora de apertura (comprueba el horario vigente antes de ir, ya que varía según la temporada) para evitar tanto las multitudes de grupos turísticos como el sol implacable del mediodía: apenas hay sombra en la mayor parte del recinto. La primavera (abril-mayo) y principios de otoño (septiembre-octubre) ofrecen las temperaturas más agradables para caminar; el calor de pleno verano sobre la piedra volcánica sin sombra puede volverse brutal ya a primera hora de la tarde.
+Llega a las 9:00, cuando se abren las puertas, para evitar tanto las multitudes de grupos turísticos como el sol implacable del mediodía: apenas hay sombra en la mayor parte del recinto. Del 16 de marzo al 14 de octubre cierra a las 19:00, con la última entrada a las 17:30. Del 15 de octubre al 15 de marzo cierra a las 17:00 y la última entrada es a las 15:30. No abre el 25 de diciembre ni el 1 de enero. La primavera (abril-mayo) y principios de otoño (septiembre-octubre) ofrecen las temperaturas más agradables para caminar; el calor de pleno verano sobre la piedra volcánica sin sombra puede volverse brutal ya a primera hora de la tarde.
 
 Lleva agua, protección solar y calzado resistente, ya que el pavimento romano original es irregular y resbaladizo cuando está desgastado.
 
-Compra las entradas por internet con antelación siempre que sea posible: las colas en la puerta pueden ser largas, especialmente los fines de semana y días festivos. A veces hay una entrada combinada que incluye Pompeya, Herculano y otros yacimientos vesubianos dentro de un período de validez determinado, algo que vale la pena si visitas más de uno.
+Compra las entradas por internet con antelación siempre que sea posible. Son nominativas, se admite como máximo a 20 000 personas al día y las colas en la puerta pueden ser largas, especialmente los fines de semana y días festivos. Desde el 1 de enero de 2027 una sola entrada incluye Pompeya, Boscoreale, Oplontis, las villas y el museo de Estabia y el autobús que los une. Es válida durante 30 días, con un acceso a cada lugar. Herculano no está incluido y vende su propia entrada.
 
 ## Alrededores y consejos
 

@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: hiroshima-hiroshima-peace-memorial-museum
-srcHash: 'b52038af732f'
+srcHash: '62fc3ae67e48'
 title: 'Museo Conmemorativo de la Paz de Hiroshima: guía de viaje (4.6★)'
 description: Reserve entre 90 minutos y dos horas para el Museo Conmemorativo de la Paz de Hiroshima. Se encuentra en el Parque Conmemorativo de la Paz, en el distrito de Naka, a pocos minutos del centro a pie o en tranvía. Tiene una valoración de 4.6★ (31,627 reseñas); aquí encontrará las opiniones de los visitantes, información sobre horarios y algunos consejos.
-quickAnswer: Para recorrer el Museo Conmemorativo de la Paz de Hiroshima conviene reservar entre 90 minutos y dos horas. Se encuentra en el Parque Conmemorativo de la Paz, en el distrito de Naka, y desde el centro se llega con un breve paseo o en tranvía. Si puede, vaya temprano un día laborable. Las exposiciones tienen una enorme carga emocional y merece la pena recorrer con calma el Edificio Este y el Edificio Principal antes de que, hacia el mediodía, los grupos organizados llenen las salas. A pocos minutos a pie están la Cúpula de la Bomba Atómica y el Cenotafio, por lo que resulta fácil completar la visita con ambos.
+quickAnswer: Para recorrer el Museo Conmemorativo de la Paz de Hiroshima conviene reservar entre 90 minutos y dos horas. Se encuentra en el Parque Conmemorativo de la Paz, en el distrito de Naka, y desde el centro se llega con un breve paseo o en tranvía. Si puede, vaya temprano un día laborable. De 7:30 a 8:30 hace falta una entrada reservada por internet. Las exposiciones tienen una enorme carga emocional y merece la pena recorrer con calma el Edificio Este y el Edificio Principal antes de que, hacia el mediodía, los grupos organizados llenen las salas. A pocos minutos a pie están la Cúpula de la Bomba Atómica y el Cenotafio, por lo que resulta fácil completar la visita con ambos.
 faq:
   - q: ¿Cuánto tiempo hay que dedicar al museo?
     a: Para recorrer con detenimiento el Edificio Este y el Edificio Principal, calcule entre 90 minutos y dos horas. Si quiere leer los testimonios o ver alguna de las charlas grabadas de supervivientes, necesitará algo más de tiempo.
@@ -54,10 +54,10 @@ Conviene reservar algo más de tiempo en primavera, con los cerezos en flor, y e
 
 ## Cómo visitarlo como un local
 
-Las entradas se compran en la taquilla o en la máquina situada justo al entrar. La entrada es asequible y el trámite es sencillo, y fuera de temporada alta las colas avanzan con rapidez. Por lo general se permite hacer fotografías sin flash en casi todas las salas, pero tenga en cuenta a quienes leen en silencio a su lado: aquí las conversaciones en voz alta están realmente fuera de lugar.
+A partir de las 8:30, las entradas se compran en la taquilla o en la máquina situada justo al entrar. La entrada es asequible y el trámite es sencillo, y fuera de temporada alta las colas avanzan con rapidez. Por lo general se permite hacer fotografías sin flash en casi todas las salas, pero tenga en cuenta a quienes leen en silencio a su lado: aquí las conversaciones en voz alta están realmente fuera de lugar.
 
 Hay audioguías en varios idiomas. Si quiere más contexto del que ofrecen los carteles en inglés, el pequeño importe del alquiler está bien empleado.
 
 Las familias locales que acuden con niños suelen empezar por el Edificio Este para acercarse poco a poco al tema antes de llegar a las salas más duras del Edificio Principal. El error más habitual entre los turistas es tomarse el museo como una parada rápida entre un punto fotográfico y otro. Dedíquele el tiempo que merece y no programe nada emocionalmente exigente justo después.
 
-El horario cambia según la temporada, así que antes de ir consulte en la web oficial del museo el horario vigente y los días de cierre.
+El museo abre a las 7:30. Cierra a las 19:00 de marzo a julio y de septiembre a noviembre, a las 20:00 en agosto y a las 18:00 de diciembre a febrero, y la última entrada es 30 minutos antes del cierre. En la primera hora y en la última hora y media del día solo se puede entrar con una entrada reservada por internet. El museo cierra el 30 y el 31 de diciembre y, en 2027, también del 15 al 20 de febrero.

@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: gyeongju-donggung-palace-wolji-pond
-srcHash: '218ff2b51401'
+srcHash: '8527b6f8df20'
 title: 'Palacio Donggung y estanque Wolji: guía de viaje de Gyeongju'
 description: 'El Palacio Donggung y el estanque Wolji son el mejor plan nocturno de Gyeongju: un complejo palaciego de la era Silla (circa 674 d. C.) construido alrededor de un estanque artificial con tres islotes.'
 quickAnswer: 'El Palacio Donggung y el estanque Wolji son el mejor plan nocturno de Gyeongju: un complejo palaciego de la era Silla (circa 674 d. C.) construido alrededor de un estanque artificial con tres islotes, que se disfruta mejor al atardecer, cuando los pabellones reconstruidos y sus reflejos iluminan la superficie del agua. Calcula entre 45 y 90 minutos, ve después de la puesta de sol para las fotos con reflejos, y combínalo con un paseo por la cercana ruta de Wolseong/Gyerim en Gyeongju o una vuelta en bicicleta de alquiler pasando por Cheomseongdae. Con una calificación de 4.5 en más de 20,000 reseñas, es un lugar muy conocido; el truco está en calcular bien el horario de la visita para evitar las horas de más gente, no en buscar una alternativa poco conocida.'
 faq:
   - q: ¿Cómo llego al Palacio Donggung y el estanque Wolji sin auto?
-    a: Toma el KTX hasta la estación de Singyeongju (Singyeongju Station) y luego un autobús local o un taxi (unos 20–25 minutos) hasta el centro de Gyeongju; desde la zona de hoteles del centro está a 15–20 minutos a pie o un breve trayecto en bicicleta.
+    a: Toma el KTX hasta la estación de Gyeongju (llamada Singyeongju hasta diciembre de 2023) y luego un autobús local o un taxi (unos 20–25 minutos) hasta el centro de Gyeongju; desde la zona de hoteles del centro está a 15–20 minutos a pie o un breve trayecto en bicicleta.
   - q: ¿Cuál es el mejor momento del día para visitarlo?
     a: 'Ve en la hora previa a la puesta de sol y quédate hasta el inicio de la noche: los pabellones y la iluminación nocturna reflejados en el estanque son lo más destacado, mucho más impactantes que la vista de día.'
   - q: ¿Cuánto tiempo debo destinar a la visita?
@@ -26,7 +26,7 @@ Las excavaciones realizadas aquí sacaron a la luz decenas de miles de artefacto
 
 ## Cómo llegar
 
-El sitio se encuentra en 102 Wonhwa-ro, en Gyeongju, en el extremo oriental de la zona histórica del bosque de Wolseong/Gyerim, a unos 15–20 minutos a pie del distrito de hoteles del centro de Gyeongju y a una distancia similar del Observatorio Cheomseongdae. Gyeongju no tiene metro, así que la mayoría de los visitantes llega en autobús interurbano o en KTX hasta la estación de Singyeongju (Singyeongju Station), para luego tomar un autobús urbano local o un taxi hacia el centro (unos 20–25 minutos en taxi desde la estación de KTX).
+El sitio se encuentra en 102 Wonhwa-ro, en Gyeongju, en el extremo oriental de la zona histórica del bosque de Wolseong/Gyerim, a unos 15–20 minutos a pie del distrito de hoteles del centro de Gyeongju y a una distancia similar del Observatorio Cheomseongdae. Gyeongju no tiene metro, así que la mayoría de los visitantes llega en autobús interurbano o en KTX hasta la estación de Gyeongju (llamada Singyeongju hasta diciembre de 2023), para luego tomar un autobús urbano local o un taxi hacia el centro (unos 20–25 minutos en taxi desde la estación de KTX).
 
 Una vez en el centro, este conjunto de sitios de la era Silla —el estanque Wolji, Cheomseongdae, el Bosque Gyerim y Wolseong— es lo bastante compacto como para recorrerlo a pie o en bicicleta de alquiler, que es como muchos visitantes y locales se mueven por el llano centro histórico de Gyeongju.
 

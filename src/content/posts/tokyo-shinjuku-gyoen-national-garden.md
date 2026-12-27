@@ -25,24 +25,21 @@ gallery:
 place:
   id: ChIJPyOTG8KMGGARh_IXobWxHmo
   name: Shinjuku Gyoen National Garden
-  address: '11 Naitōmachi, Shinjuku City, Tokyo 160-0014, Japan'
+  address: 11 Naitōmachi, Shinjuku City, Tokyo 160-0014, Japan
   rating: 4.6
   userRatingsTotal: 46484
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=7646744610971579015&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=7646744610971579015&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 35.685176299999995
   lng: 139.7100517
   busyness:
     updated: '2026-07-23'
-    weekdayQuiet:
-      - 18
+    weekdayQuiet: []
     weekdayBusy:
       - 12
       - 13
       - 14
-    weekendQuiet:
-      - 18
+    weekendQuiet: []
     weekendBusy:
       - 10
       - 11
@@ -53,55 +50,25 @@ place:
       - 16
     venueId: ven_6f6d487857626f58495f68524147474d4b3847544f79504a496843
   phone: +81 3-3350-0151
-  openingHours:
-    - 'Monday: Closed'
-    - 'Tuesday: 9:00 AM – 7:00 PM'
-    - 'Wednesday: 9:00 AM – 7:00 PM'
-    - 'Thursday: 9:00 AM – 7:00 PM'
-    - 'Friday: 9:00 AM – 7:00 PM'
-    - 'Saturday: 9:00 AM – 7:00 PM'
-    - 'Sunday: 9:00 AM – 7:00 PM'
+  hoursOmitted: Three closing times a year (4:30pm in winter, 6pm, and 7pm from 11 June to 31 July), all given in the text; Google shows 7pm all year (policies.env.go.jp)
 tags:
   - tokyo
   - hidden gem
-quickAnswer: >-
-  Shinjuku Gyoen is a 144-acre former imperial estate blending French formal
-  gardens, an English landscape garden, and a traditional Japanese strolling
-  garden with ponds and teahouses. Enter via Shinjuku Gate (5-min walk from
-  Shinjuku-gyoenmae Station, Marunouchi Line, Exit 1), budget 2-3 hours, and go
-  on a weekday morning to avoid crowds. It's best known for cherry blossoms in
-  late March/early April and autumn foliage in November, but the greenhouse and
-  quiet lawns make it worthwhile any season.
+quickAnswer: Shinjuku Gyoen is a 144-acre former imperial estate blending French formal gardens, an English landscape garden, and a traditional Japanese strolling garden with ponds and teahouses. Enter via Shinjuku Gate (5-min walk from Shinjuku-gyoenmae Station, Marunouchi Line, Exit 1), budget 2-3 hours, and go on a weekday morning to avoid crowds. It's best known for cherry blossoms in late March/early April and autumn foliage in November, but the greenhouse and quiet lawns make it worthwhile any season. From October to mid-March the garden closes at 4:30pm, and the last entry is at 4pm.
 faq:
   - q: How do I get to Shinjuku Gyoen by train?
-    a: >-
-      Take the Marunouchi Line to Shinjuku-gyoenmae Station, Exit 1, then walk
-      about 5 minutes to the Shinjuku Gate. JR Sobu Line's Sendagaya Station
-      also works via the Sendagaya Gate.
+    a: Take the Marunouchi Line to Shinjuku-gyoenmae Station, Exit 1, then walk about 5 minutes to the Shinjuku Gate. JR Sobu Line's Sendagaya Station also works via the Sendagaya Gate.
   - q: How much does it cost and is there an entrance fee?
-    a: >-
-      Yes, admission is charged (it was a few hundred yen in recent years, with
-      the greenhouse sometimes requiring a small additional fee). Prices have
-      changed recently, so check the official Shinjuku Gyoen website before you
-      go.
+    a: Yes, there's an admission charge, and you can pay with a transit IC card at the gates. Children aged 15 and under get in free. Check the official Shinjuku Gyoen website for the current fee.
   - q: How long should I plan to spend there?
-    a: >-
-      Most visitors spend 2 to 3 hours walking the three garden sections and
-      greenhouse; picnicking on the English Garden's lawns or photographing
-      cherry blossoms can extend a visit to half a day.
+    a: Most visitors spend 2 to 3 hours walking the three garden sections and greenhouse; picnicking on the English Garden's lawns or photographing cherry blossoms can extend a visit to half a day.
   - q: When is the best time to visit for cherry blossoms or fall foliage?
-    a: >-
-      Cherry blossoms typically peak late March to early April, with staggered
-      varieties blooming into late April. Fall foliage peaks mid-to-late
-      November. Weekday mornings are quietest year-round.
+    a: Cherry blossoms typically peak late March to early April, with staggered varieties blooming into late April. Fall foliage peaks mid-to-late November. Weekday mornings are quietest year-round.
   - q: Is the park open every day?
-    a: >-
-      No, it's closed on Mondays (shifted to the next day if Monday is a public
-      holiday) and during the New Year holidays. Always confirm current opening
-      hours online before visiting.
+    a: No. It's closed on Mondays (or the following weekday when Monday is a public holiday) and from 29 December to 3 January. During the cherry blossom season, 25 March to 24 April, and the chrysanthemum exhibition, 1 to 15 November, it's open every day.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-18'
+updatedDate: '2026-12-27'
 ---
 
 ## Why go
@@ -130,6 +97,6 @@ Autumn, particularly mid-to-late November, brings vivid maple and gingko color i
 
 ## Nearby and practical tips
 
-The park is closed on Mondays (or the following day if Monday is a holiday) and over the New Year period, confirm current hours and admission fees on the official site before visiting, as these have changed in recent years. Bags and outside food are allowed, but food and drink other than in designated rest areas is restricted in some garden sections, so check signage.
+The garden always opens at 9am, but closing time moves with the season: 4:30pm from 1 October to 14 March, 6pm from 15 March to 30 September, and 7pm from 11 June to 31 July. The last entry is 30 minutes before closing. It's closed on Mondays (or the following weekday when Monday is a public holiday) and from 29 December to 3 January, except that it opens every day from 25 March to 24 April and from 1 to 15 November. On busy cherry blossom days you may need to reserve in advance. Bags and outside food are allowed, but eating and drinking is restricted in some garden sections, so check the signs.
 
 After visiting, the Sendagaya side puts you close to the National Stadium and Meiji Jingu Gaien, while the Shinjuku Gate side drops you back into the department stores and izakaya alleys of Shinjuku proper, a sharp contrast that makes the garden's calm even more striking in hindsight.

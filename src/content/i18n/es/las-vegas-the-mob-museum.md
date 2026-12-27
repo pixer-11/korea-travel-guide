@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: las-vegas-the-mob-museum
-srcHash: '62d3a9be3ea6'
+srcHash: '474f77745b3e'
 title: 'El Mob Museum: guía de viaje de Las Vegas (4.7★)'
 description: 'El Mob Museum se encuentra en un antiguo tribunal federal de 1933 en 300 Stewart Ave, en el centro de Las Vegas, a pocos minutos a pie de Fremont Street. 4.7★ (20,541 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Mob Museum se encuentra en un antiguo tribunal federal de 1933 en 300 Stewart Ave, en el centro de Las Vegas, a pocos minutos a pie de Fremont Street. Dedícale entre dos y tres horas, llega justo cuando abren las puertas para evitar las multitudes de los autobuses turísticos, y ten en cuenta que los fines de semana se llena rápido entre las 11am y las 7pm. Es una de las atracciones mejor valoradas de la ciudad de forma constante, así que reserva las entradas con horario fijo en línea antes de tu visita.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuánto tiempo debería pasar en el Mob Museum?
     a: Calcula entre dos y tres horas para una visita completa; los aficionados a la historia suelen quedarse entre tres y cuatro horas dada la densidad de las exhibiciones repartidas en tres plantas.
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
-    a: El museo se mantiene relativamente tranquilo de 9am a 10pm tanto en días de semana como en fines de semana. Los fines de semana se llenan más entre las 11am y las 7pm, así que procura ir justo a la apertura o en un horario más tardío por la noche si quieres menos gente.
+    a: Los días de semana el museo se mantiene relativamente tranquilo todo el día. Los fines de semana se llena más entre las 11:00 y las 19:00, así que procura ir justo a la apertura, a las 9:00, o en las dos últimas horas antes del cierre, a las 21:00, si quieres menos gente.
   - q: ¿Cómo llego desde el Las Vegas Strip?
     a: El Mob Museum está en 300 Stewart Ave, en el centro de Las Vegas. No hay parada directa de tren ligero o monorraíl, así que toma un servicio de transporte privado (rideshare), un taxi o el autobús Deuce por Las Vegas Boulevard; calcula entre 20 y 25 minutos según el tráfico.
   - q: ¿Hay estacionamiento disponible en el lugar?

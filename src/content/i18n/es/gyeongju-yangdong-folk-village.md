@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: gyeongju-yangdong-folk-village
-srcHash: 'b0aed2087538'
+srcHash: 'bf4edc2edd98'
 title: 'Aldea Folclórica de Yangdong: Guía de Viaje de Gyeongju (4.1★)'
 description: 'La Aldea Folclórica de Yangdong es una aldea de clanes de 500 años de antigüedad, aún habitada, situada a unos 16 km al noreste de Gyeongju, abierta todos los días de 9am a 5pm. 4.1★ (3.314 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'La Aldea Folclórica de Yangdong es una aldea de clanes de 500 años de antigüedad, aún habitada, situada a unos 16 km al noreste de Gyeongju, abierta todos los días de 9am a 5pm. Calcula entre 2 y 3 horas para recorrer los senderos de la cresta entre las casas de campo con techo de paja y las mansiones yangban de tejas. Si puedes, ve un día de semana por la mañana: los autobuses turísticos suelen llegar a partir de primera hora de la tarde.'
@@ -28,7 +28,7 @@ Estás caminando por el vecindario real de alguien, no por un decorado de museo.
 
 ## Cómo llegar
 
-Yangdong se encuentra en Gangdong-myeon, a unos 16 km al noreste del centro de Gyeongju. No hay metro directo —Gyeongju en sí no tiene línea de metro—, así que la mayoría de los visitantes llegan en autobús o taxi desde el centro de la ciudad o desde la estación de KTX en Singyeongju.
+Yangdong se encuentra en Gangdong-myeon, a unos 16 km al noreste del centro de Gyeongju. No hay metro directo —Gyeongju en sí no tiene línea de metro—, así que la mayoría de los visitantes llegan en autobús o taxi desde el centro de la ciudad o desde la estación de Gyeongju, donde para el KTX al oeste de la ciudad (llamada Singyeongju hasta diciembre de 2023). Si vienes en KTX, la estación de Pohang queda más cerca: unos 17 km por carretera, frente a los 31 km desde la de Gyeongju.
 
 Los autobuses locales salen de la terminal de autobuses interurbanos de Gyeongju, aunque los horarios son poco frecuentes y conviene revisarlos el día anterior. Un taxi desde el centro de Gyeongju tarda unos 25-30 minutos y es la opción más sencilla si tienes poco tiempo o viajas en familia.
 

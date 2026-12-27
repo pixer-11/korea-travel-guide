@@ -42,17 +42,10 @@ place:
 tags:
   - gyeongju
   - Hwangnidan-gil
-quickAnswer: >-
-  Hwangnidan-gil is Gyeongju's trendiest strip of cafes, hanbok rental shops,
-  and boutiques, tucked into a low-rise residential neighborhood a short walk
-  south of the Daereungwon tomb cluster and Cheomseongdae observatory. Plan for
-  a half-day of wandering: rent a hanbok, browse the side alleys for indie cafes
-  housed in converted hanok, and combine it with a sunset stroll around the
-  illuminated royal tombs nearby. There's no subway in Gyeongju, so arrival is
-  by bus, taxi, or the Gyeongju/Singyeongju train + intercity bus combo.
+quickAnswer: 'Hwangnidan-gil is Gyeongju''s trendiest strip of cafes, hanbok rental shops, and boutiques, tucked into a low-rise residential neighborhood a short walk south of the Daereungwon tomb cluster and Cheomseongdae observatory. Plan for a half-day of wandering: rent a hanbok, browse the side alleys for indie cafes housed in converted hanok, and combine it with a sunset stroll around the illuminated royal tombs nearby. There''s no subway in Gyeongju, so arrival is by bus or taxi from the bus terminal or from Gyeongju Station, the KTX stop outside the centre.'
 faq:
   - q: How do I get to Hwangnidan-gil from Seoul?
-    a: Take the KTX to Singyeongju Station (about 2 hours from Seoul), then a connecting bus or taxi (15–20 minutes) into central Gyeongju near Daereungwon, from where Hwangnidan-gil is a short walk.
+    a: Take the KTX to Gyeongju Station (about 2 hours from Seoul), then a connecting bus or taxi (15–20 minutes) into central Gyeongju near Daereungwon, from where Hwangnidan-gil is a short walk.
   - q: Is there an entrance fee for Hwangnidan-gil?
     a: No, it's an open neighborhood of streets and shops, so there's no admission fee. You only pay for what you eat, buy, or rent (like hanbok).
   - q: How long should I spend there?
@@ -63,7 +56,7 @@ faq:
     a: Daereungwon Tomb Complex and Cheomseongdae Observatory are both a short walk away; Gyeongju National Museum and Wolji Pond (Anapji) are a quick taxi ride further out.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-05'
+updatedDate: '2026-12-27'
 ---
 ## Why go
 
@@ -73,9 +66,9 @@ What makes it worth a stop isn't a single landmark but the atmosphere: low-slung
 
 ## Getting there
 
-Gyeongju has no subway system, so getting to Hwangnidan-gil means bus or taxi. Most visitors base themselves near Gyeongju Intercity/Express Bus Terminal, from which the area is roughly a 10–15 minute taxi ride or a short hop on a city bus (routes serving Daereungwon/Wolseong-dong stop within walking distance). If arriving by train, note that Gyeongju's KTX station is actually called Singyeongju Station and sits outside the city center, so you'll need a connecting bus (roughly 15–20 minutes) or taxi into town.
+Gyeongju has no subway system, so getting to Hwangnidan-gil means bus or taxi. Most visitors base themselves near Gyeongju Intercity/Express Bus Terminal, from which the area is roughly a 10–15 minute taxi ride or a short hop on a city bus (routes serving Daereungwon/Wolseong-dong stop within walking distance). If arriving by train, note that Gyeongju Station, where the KTX stops, sits outside the city center, so you'll need a connecting bus (roughly 15–20 minutes) or taxi into town. Until December 2023 it was called Singyeongju Station, and you may still see that name on older maps.
 
-The old Donghae-line Gyeongju Station downtown is much closer if your train stops there. Once in the historic core, Hwangnidan-gil is walkable from Daereungwon's ticket entrance. Head south from the tomb complex toward Hwangnam-dong and the cafe-lined alleys start appearing within five minutes.
+The old Gyeongju Station in the middle of town closed in December 2021, so trains no longer stop there. Once in the historic core, Hwangnidan-gil is walkable from Daereungwon's ticket entrance. Head south from the tomb complex toward Hwangnam-dong and the cafe-lined alleys start appearing within five minutes.
 
 ## What to see and do
 

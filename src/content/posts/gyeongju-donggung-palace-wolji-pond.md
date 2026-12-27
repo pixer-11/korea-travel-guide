@@ -48,32 +48,18 @@ tags:
 quickAnswer: 'Donggung Palace & Wolji Pond is Gyeongju''s best evening spot: a Silla-era palace complex (circa 674 CE) built around a manmade pond with three islets, best seen at dusk when the reconstructed pavilions and their reflections light up over the water. Budget 45–90 minutes, go after sunset for the reflection photos, and pair it with a walk along the nearby Gyeongju Wolseong/Gyerim path or a rental bike loop past Cheomseongdae. With a 4.5 rating across more than 20,000 reviews, it''s well-known. The trick is timing your visit to avoid the densest crowds, not finding an obscure alternative.'
 faq:
   - q: How do I get to Donggung Palace & Wolji Pond without a car?
-    a: >-
-      Take KTX to Singyeongju Station, then a local bus or taxi (about 20–25
-      minutes) into central Gyeongju; from the downtown hotel area it's a 15–20
-      minute walk or short bike ride.
+    a: Take KTX to Gyeongju Station (called Singyeongju until December 2023), then a local bus or taxi (about 20–25 minutes) into central Gyeongju; from the downtown hotel area it's a 15–20 minute walk or short bike ride.
   - q: What's the best time of day to visit?
-    a: >-
-      Go in the hour before sunset and stay into early evening — the pavilions
-      and night lighting reflected on the pond are the highlight, far more
-      striking than the daytime view.
+    a: Go in the hour before sunset and stay into early evening — the pavilions and night lighting reflected on the pond are the highlight, far more striking than the daytime view.
   - q: How long should I plan for the visit?
-    a: >-
-      Budget 45–90 minutes for the pond loop and pavilions, plus 15–20 minutes
-      if you visit the adjoining relics exhibition hall.
-  - q: 'Is it crowded, and when should I avoid it?'
-    a: >-
-      It's one of Gyeongju's most-visited sites, so weekend evenings and Korean
-      holidays get busy; a weekday evening or early arrival before dark gives
-      more space along the walkways.
+    a: Budget 45–90 minutes for the pond loop and pavilions, plus 15–20 minutes if you visit the adjoining relics exhibition hall.
+  - q: Is it crowded, and when should I avoid it?
+    a: It's one of Gyeongju's most-visited sites, so weekend evenings and Korean holidays get busy; a weekday evening or early arrival before dark gives more space along the walkways.
   - q: What else is nearby to combine with this visit?
-    a: >-
-      Cheomseongdae Observatory, Gyerim Forest, and Wolseong Fortress are all
-      within a 15–20 minute walk, making an easy evening walking or cycling loop
-      through Silla-era Gyeongju.
+    a: Cheomseongdae Observatory, Gyerim Forest, and Wolseong Fortress are all within a 15–20 minute walk, making an easy evening walking or cycling loop through Silla-era Gyeongju.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-05'
+updatedDate: '2026-12-27'
 ---
 ## Why go
 
@@ -83,7 +69,7 @@ Excavations here turned up tens of thousands of artifacts, from roof tiles to a 
 
 ## Getting there
 
-The site sits at 102 Wonhwa-ro in Gyeongju, on the eastern edge of the historic Wolseong/Gyerim forest area, roughly a 15–20 minute walk from Gyeongju's downtown hotel district and a similar distance from Cheomseongdae Observatory. There's no subway in Gyeongju, most visitors arrive by intercity bus or KTX to Singyeongju Station, then transfer to a local city bus or taxi into town (about 20–25 minutes from the KTX station by taxi).
+The site sits at 102 Wonhwa-ro in Gyeongju, on the eastern edge of the historic Wolseong/Gyerim forest area, roughly a 15–20 minute walk from Gyeongju's downtown hotel district and a similar distance from Cheomseongdae Observatory. There's no subway in Gyeongju, most visitors arrive by intercity bus or KTX to Gyeongju Station (called Singyeongju until December 2023), then transfer to a local city bus or taxi into town (about 20–25 minutes from the KTX station by taxi).
 
 Once downtown, this cluster of Silla-era sites (Wolji Pond, Cheomseongdae, Gyerim Forest, and Wolseong) is compact enough to cover on foot or by rented bicycle, which is how many visitors and locals get around Gyeongju's flat old town.
 

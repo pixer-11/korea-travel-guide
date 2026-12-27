@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: gyeongju-hwangnidan-gil
-srcHash: '74133da004bf'
+srcHash: '8f52175f6e87'
 title: Hwangnidan-gil en Gyeongju
 description: Hwangnidan-gil es la calle más de moda de Gyeongju, llena de cafeterías, tiendas de alquiler de hanbok y boutiques, ubicada en un tranquilo barrio residencial de casas bajas a poca distancia a pie al sur del conjunto de tumbas de Daereungwon y del observatorio Cheomseongdae.
-quickAnswer: 'Hwangnidan-gil es la calle más de moda de Gyeongju, llena de cafeterías, tiendas de alquiler de hanbok y boutiques, ubicada en un tranquilo barrio residencial de casas bajas a poca distancia a pie al sur del conjunto de tumbas de Daereungwon y del observatorio Cheomseongdae. Planea pasar medio día paseando: alquila un hanbok, explora los callejones en busca de cafeterías independientes instaladas en hanok reconvertidos y combina la visita con un paseo al atardecer alrededor de las tumbas reales iluminadas que hay cerca. Gyeongju no tiene metro, así que se llega en autobús, taxi o combinando el tren a Gyeongju/Singyeongju con un autobús interurbano.'
+quickAnswer: 'Hwangnidan-gil es la calle más de moda de Gyeongju, llena de cafeterías, tiendas de alquiler de hanbok y boutiques, ubicada en un tranquilo barrio residencial de casas bajas a poca distancia a pie al sur del conjunto de tumbas de Daereungwon y del observatorio Cheomseongdae. Planea pasar medio día paseando: alquila un hanbok, explora los callejones en busca de cafeterías independientes instaladas en hanok reconvertidos y combina la visita con un paseo al atardecer alrededor de las tumbas reales iluminadas que hay cerca. Gyeongju no tiene metro, así que se llega en autobús o taxi desde la terminal de autobuses o desde la estación de Gyeongju, donde para el KTX fuera del centro.'
 faq:
   - q: ¿Cómo llego a Hwangnidan-gil desde Seúl?
-    a: Toma el KTX hasta la estación de Singyeongju (Singyeongju Station) (unas 2 horas desde Seúl) y luego un autobús o taxi de conexión (15–20 minutos) hasta el centro de Gyeongju, cerca de Daereungwon, desde donde Hwangnidan-gil queda a poca distancia a pie.
+    a: Toma el KTX hasta la estación de Gyeongju (unas 2 horas desde Seúl) y luego un autobús o taxi de conexión (15–20 minutos) hasta el centro de Gyeongju, cerca de Daereungwon, desde donde Hwangnidan-gil queda a poca distancia a pie.
   - q: ¿Hay que pagar entrada para visitar Hwangnidan-gil?
     a: 'No: es un barrio abierto de calles y comercios, así que no hay tarifa de entrada. Solo pagas por lo que comas, compres o alquiles (como un hanbok).'
   - q: ¿Cuánto tiempo debería dedicarle?
@@ -30,9 +30,9 @@ Lo que hace que merezca la pena parar aquí no es un monumento en concreto, sino
 
 Gyeongju no tiene sistema de metro, así que para llegar a Hwangnidan-gil hay que ir en autobús o taxi. La mayoría de los visitantes se alojan cerca de la Terminal de Autobuses Interurbanos/Exprés de Gyeongju (Gyeongju Intercity/Express Bus Terminal), desde donde la zona queda aproximadamente a 10–15 minutos en taxi o a un corto trayecto en autobús urbano (las rutas que sirven Daereungwon/Wolseong-dong paran a poca distancia a pie).
 
-Si llegas en tren, ten en cuenta que la estación de KTX de Gyeongju en realidad se llama Estación de Singyeongju (Singyeongju Station) y se encuentra fuera del centro de la ciudad, por lo que necesitarás un autobús de conexión (unos 15–20 minutos) o un taxi para llegar al centro.
+Si llegas en tren, ten en cuenta que la estación de Gyeongju, donde para el KTX, se encuentra fuera del centro de la ciudad, por lo que necesitarás un autobús de conexión (unos 15–20 minutos) o un taxi para llegar al centro. Hasta diciembre de 2023 se llamaba estación de Singyeongju, y es posible que todavía veas ese nombre en mapas antiguos.
 
-La antigua Estación de Gyeongju (Gyeongju Station) de la línea Donghae, en pleno centro, queda mucho más cerca si tu tren para allí. Una vez en el casco histórico, Hwangnidan-gil se puede recorrer a pie desde la entrada de venta de billetes de Daereungwon: dirígete hacia el sur desde el complejo de tumbas hacia Hwangnam-dong, y los callejones llenos de cafeterías empiezan a aparecer en unos cinco minutos.
+La antigua estación de Gyeongju, en pleno centro, cerró en diciembre de 2021 y los trenes ya no paran allí. Una vez en el casco histórico, Hwangnidan-gil se puede recorrer a pie desde la entrada de venta de billetes de Daereungwon: dirígete hacia el sur desde el complejo de tumbas hacia Hwangnam-dong, y los callejones llenos de cafeterías empiezan a aparecer en unos cinco minutos.
 
 ## Qué ver y hacer
 

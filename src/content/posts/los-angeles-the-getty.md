@@ -1,6 +1,6 @@
 ---
 title: 'The Getty: Los Angeles Travel Guide (4.8★)'
-description: The Getty Center in Brentwood is free to enter (you only pay for parking), open Tuesday–Sunday, and best tackled in a half to full day. 4.8★ (38,003 reviews). What visitors say, hours, and tips.
+description: The Getty Center is free with a timed reservation (you only pay for parking). It closes for about a year on 15 March 2027. 4.8★ (38,003 reviews).
 country: United States
 region: Los Angeles
 category: attraction
@@ -51,20 +51,20 @@ place:
 tags:
   - los angeles
   - museum
-quickAnswer: The Getty Center in Brentwood is free to enter (you only pay for parking), open Tuesday–Sunday, and best tackled in a half to full day. Ride the driverless tram up the hill, start with the gardens or a single pavilion before the crowds thicken, and if you're going on a weekend aim for after 6pm. Foot traffic is heaviest 11am–7pm and quietest around 8–9pm, while weekdays calm down between 6 and 6:30pm.
+quickAnswer: The Getty Center in Brentwood is free to enter (you only pay for parking), but you need a timed-entry reservation. It's open Tuesday to Sunday and best tackled in a half to full day. It closes to the public on 15 March 2027 for about a year of renovation, and several galleries are closed already. Ride the driverless tram up the hill and start with the gardens before the crowds thicken. Weekends are busiest from 11am to 7pm. On Saturdays it stays open until 9pm, and the last hour is the quietest.
 faq:
   - q: Is the Getty Center free to visit?
-    a: Yes, general admission is free. The only cost is parking, paid at the entrance gate.
+    a: Yes, admission is free, but you need a timed-entry reservation, which you can make online. The only cost is parking.
   - q: How do I get up to the museum from the parking area?
     a: A driverless electric tram runs from the parking garage on Sepulveda Boulevard up to the museum plaza, taking about five minutes; you can also walk up via a hillside path.
   - q: When is the quietest time to visit?
-    a: On weekdays, it's calmest between 6pm and 6:30pm, just before closing. On weekends, the quietest hour is later, around 8pm–9pm. Avoid the 11am–7pm stretch on weekends if you want to skip crowds.
+    a: On weekdays, it's calmest between 6pm and 6:30pm, just before closing. On Saturdays it stays open until 9pm, and the quietest hour is 8pm–9pm. On Sundays it closes at 6:30pm, so come right at the 10am opening. Avoid the 11am–7pm stretch on weekends if you want to skip crowds.
   - q: How long should I plan to spend there?
     a: Half a day is enough to see one or two pavilions and the gardens properly; art and architecture enthusiasts often spend a full day.
   - q: What's nearby if I want to combine a visit?
     a: The Getty Center sits in Brentwood near the 405 Freeway, making it easy to pair with stops in Westwood or Santa Monica on the same day.
 aiGenerated: true
-updatedDate: '2026-12-14'
+updatedDate: '2026-12-27'
 ---
 
 ## Why go
@@ -75,21 +75,23 @@ Inside, the collection runs from medieval illuminated manuscripts to Van Gogh's 
 
 ## Getting there
 
-The address is 1200 Getty Center Drive, in Brentwood on the west side of LA, just off the San Diego (405) Freeway. Look for the Getty Center Drive exit whether you're coming from the Valley or the Westside. There's no direct subway line to the museum; the practical way in is by car, rideshare, or Metro bus (the 734 line stops near the entrance).
+The address is 1200 Getty Center Drive, in Brentwood on the west side of LA, just off the San Diego (405) Freeway. Look for the Getty Center Drive exit whether you're coming from the Valley or the Westside. There's no direct subway line to the museum; the practical way in is by car, rideshare, or Metro bus (line 761 stops at the entrance).
 
-Once you arrive, you park at the base of the hill and ride a smooth, driverless electric tram up to the museum plaza, a five-minute trip that's part of the experience, not just logistics. Parking costs a flat fee (paid at the gate), but once you're through, admission to the galleries themselves is free.
+Once you arrive, you park at the base of the hill and ride a smooth, driverless electric tram up to the museum plaza, a five-minute trip that's part of the experience, not just logistics. Parking gets cheaper after 3pm and again after 6pm, and it's free after 6pm on Saturdays. Admission to the galleries is free, but reserve a time slot online before you come.
 
 ## What to see
 
-Give yourself at least half a day, and ideally more. The museum is split across five pavilions (North, South, East, West, and the newer additions) organized roughly by century, so if you only have a couple of hours, pick one wing rather than trying to skim all of them. The North and East Pavilions hold the European paintings people come for: Rembrandt self-portraits, Titian, and that Van Gogh.
+Give yourself at least half a day, and ideally more. Check the map of open galleries on the museum's website first. The North and South Pavilions and the plaza level of the East Pavilion are closed for renovation, so some of the best-known works may not be on view. If you're coming for one painting in particular, look up where it is before you go.
+
+The whole Getty Center closes to the public on 15 March 2027, and reopening is planned for spring 2028. The Getty Villa in Pacific Palisades stays open during that time.
 
 Don't rush past the Central Garden, designed by artist Robert Irwin as a piece of art in its own right, a switchback path descends through a ravine of azaleas to a floating maze of plants in a pool, and it changes with the seasons. The outdoor terraces on the south side frame a postcard view of the city grid running out toward the ocean, and on a smog-free day you can pick out the coastline.
 
 ## When to go
 
-Because there's no ticket cost, the Getty draws a steady crowd, and weekends are its busiest stretch, with foot traffic building steadily from around 11am and staying heavy until about 7pm. If you want the galleries and gardens to yourself, weekday evenings are the sweet spot, things thin out noticeably between 6pm and 6:30pm, right up to closing. On weekends, the calmest hour is later still, around 8pm to 9pm, so an evening visit timed to sunset over the gardens can mean far fewer people between you and the art.
+Because there's no ticket cost, the Getty draws a steady crowd, and weekends are its busiest stretch, with foot traffic building steadily from around 11am and staying heavy until about 7pm. If you want the galleries and gardens to yourself, weekday evenings are the sweet spot, things thin out noticeably between 6pm and 6:30pm, right up to closing. On Saturdays the Getty stays open until 9pm, and the calmest hour is later still, around 8pm to 9pm. In summer that means you can watch the sun set over the gardens with far fewer people around you.
 
-Check the current daily closing time before you plan an evening trip, since hours can shift seasonally, and note the museum is closed on Mondays.
+The Getty opens at 10am. It closes at 6:30pm from Tuesday to Friday and on Sunday, and at 9pm on Saturday. It's closed on Mondays and on New Year's Day, Independence Day, Thanksgiving and Christmas Day, and it closes early on Christmas Eve and New Year's Eve.
 
 ## Practical tips
 
@@ -97,6 +99,6 @@ Bring a layer even in summer, the hilltop catches an ocean breeze that the parki
 
 ## How to visit like a local
 
-Skip the late-morning rush: arrive right at opening or, if you're free on a weekday, come after 5pm when the light through the skylights turns golden and the crowds have thinned toward that 6–6:30pm quiet window. Parking is prepaid at a machine or gate on arrival, carry a card, since cash isn't always practical at the kiosks. There's no ticket booth to queue at for entry itself since admission is free, so the real bottleneck is the tram and the parking structure, not the galleries; walking up the hillside path is a legitimate, often faster alternative if the tram line is long.
+Skip the late-morning rush: arrive right at opening or, if you're free on a weekday, come after 5pm when the light through the skylights turns golden and the crowds have thinned toward that 6–6:30pm quiet window. Parking is cashless. Pay on your phone with the code on your parking ticket, or by card at the machines by the elevators. There's no ticket booth to queue at, since entry is by free reservation, so the real bottleneck is the tram and the parking structure, not the galleries; walking up the hillside path is a legitimate, often faster alternative if the tram line is long.
 
 Locals treat the Getty as a rotating destination. Check what temporary exhibition is on before you go, since the permanent collection is only part of the draw, and pace yourself by picking one or two pavilions rather than attempting the entire campus in one visit.

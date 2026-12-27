@@ -20,64 +20,32 @@ heroImage:
 place:
   id: ChIJod7tSseifDUR9hXHLFNGMIs
   name: Gyeongbokgung Palace
-  address: '161 Sajik-ro, Jongno District, Seoul, South Korea'
+  address: 161 Sajik-ro, Jongno District, Seoul, South Korea
   rating: 4.6
   userRatingsTotal: 47364
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=10029593693201569270&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=10029593693201569270&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 37.579617
   lng: 126.977041
   phone: +82 2-3700-3900
-  openingHours:
-    - 'Monday: 9:00 AM – 6:30 PM'
-    - 'Tuesday: Closed'
-    - 'Wednesday: 9:00 AM – 6:30 PM'
-    - 'Thursday: 9:00 AM – 6:30 PM'
-    - 'Friday: 9:00 AM – 6:30 PM'
-    - 'Saturday: 9:00 AM – 6:30 PM'
-    - 'Sunday: 9:00 AM – 6:30 PM'
+  hoursOmitted: Three closing times a year (5pm, 6pm and 6:30pm), all given in the text; Google shows the summer 6:30pm all year (royal.khs.go.kr)
 tags:
   - seoul
   - palaces
-quickAnswer: >-
-  Gyeongbokgung Palace, Seoul's largest and grandest Joseon-era royal palace, is
-  best reached via Gyeongbokgung Station (Line 3), Exit 5, which leads almost
-  directly to the main gate. Plan on 2-3 hours to see Geunjeongjeon Throne Hall,
-  Gyeonghoeru Pavilion, and the National Folk Museum on the grounds, and try to
-  time your visit around the Royal Guard Changing Ceremony at the front gate.
-  The palace is closed on Tuesdays, so check the official schedule before
-  heading out.
+quickAnswer: 'Gyeongbokgung Palace, Seoul''s largest and grandest Joseon-era royal palace, is best reached via Gyeongbokgung Station (Line 3), Exit 5, which leads almost directly to the main gate. Plan on 2-3 hours to see Geunjeongjeon Throne Hall, Gyeonghoeru Pavilion, and the National Folk Museum on the grounds, and try to time your visit around the Royal Guard Changing Ceremony at the front gate. The palace is closed on Tuesdays, and the last entry is an hour before closing: 4pm from November to February.'
 faq:
   - q: How do I get to Gyeongbokgung Palace by subway?
-    a: >-
-      Take Line 3 to Gyeongbokgung Station and use Exit 5, which leads almost
-      directly to the palace's ticket area. Line 5's Gwanghwamun Station, Exit
-      2, is a good alternative if you want to arrive near the main gate for the
-      guard ceremony.
+    a: Take Line 3 to Gyeongbokgung Station and use Exit 5, which leads almost directly to the palace's ticket area. Line 5's Gwanghwamun Station, Exit 2, is a good alternative if you want to arrive near the main gate for the guard ceremony.
   - q: How much time should I budget for a visit?
-    a: >-
-      Plan on 2-3 hours to see the main halls, Gyeonghoeru Pavilion, and
-      Hyangwonjeong. Add 30-60 minutes if you want to include the National Folk
-      Museum or National Palace Museum on the grounds.
+    a: Plan on 2-3 hours to see the main halls, Gyeonghoeru Pavilion, and Hyangwonjeong. Add 30-60 minutes if you want to include the National Folk Museum or National Palace Museum on the grounds.
   - q: Is the palace closed on any day?
-    a: >-
-      Yes, Gyeongbokgung is closed on Tuesdays, along with several of Seoul's
-      other grand palaces on a rotating basis. Confirm the current schedule
-      before visiting since holiday hours can also shift.
+    a: Yes, Gyeongbokgung is closed on Tuesdays. If a public holiday falls on a Tuesday, it opens that day and closes on the next day that isn't a holiday. Jongmyo Shrine is also closed on Tuesdays, while Changdeokgung, Changgyeonggung and Deoksugung close on Mondays.
   - q: Does wearing hanbok really get free admission?
-    a: >-
-      Yes, visitors wearing traditional hanbok are admitted free. Numerous
-      rental shops line the streets just outside the palace, and this is a
-      popular option for photos in front of Gyeonghoeru Pavilion and the throne
-      hall.
+    a: Yes, visitors wearing traditional hanbok are admitted free. Numerous rental shops line the streets just outside the palace, and this is a popular option for photos in front of Gyeonghoeru Pavilion and the throne hall.
   - q: What's the best time of year to visit?
-    a: >-
-      Late October to early November is considered peak season for foliage
-      around Gyeonghoeru and Hyangwonjeong, while April brings cherry blossoms
-      along the palace walls. Early mornings year-round are quieter than midday.
+    a: Late October to early November is considered peak season for foliage around Gyeonghoeru and Hyangwonjeong, while April brings cherry blossoms along the palace walls. Early mornings year-round are quieter than midday.
 aiGenerated: true
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-27'
 ---
 
 ## Why go
@@ -100,7 +68,7 @@ Renting a hanbok (traditional Korean dress) from one of the many shops lining th
 
 Morning, right after opening, is the calmest time to see the main halls before tour groups arrive. Spring (April) brings cherry blossoms along the palace walls, while autumn (late October to early November) is arguably the best season, with the ginkgo and maple trees around Gyeonghoeru and Hyangwonjeong turning color. Summer is hot with little shade across the open courtyards, so early morning or late afternoon visits are more comfortable.
 
-The palace is closed on Tuesdays year-round, a rule that also applies to several other Seoul palaces, so plan your Jongno-area itinerary accordingly.
+The palace opens at 9am, but closing time moves with the season: 5pm from November to February, 6pm from March to May and in September and October, and 6:30pm from June to August. The last entry is an hour before closing. It's closed on Tuesdays year-round, as is Jongmyo Shrine, while Changdeokgung, Changgyeonggung and Deoksugung close on Mondays, so plan your Jongno-area itinerary accordingly.
 
 ## Nearby & tips
 

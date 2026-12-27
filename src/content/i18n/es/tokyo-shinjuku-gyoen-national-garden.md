@@ -1,21 +1,21 @@
 ---
 lang: es
 slug: tokyo-shinjuku-gyoen-national-garden
-srcHash: 'fb3bc3c0049a'
+srcHash: 'b5c29740695b'
 title: 'Jardín Nacional Shinjuku Gyoen: Guía de viaje de Tokio'
 description: Shinjuku Gyoen es una antigua propiedad imperial de 58 hectáreas que combina jardines formales franceses, un jardín paisajista inglés y un jardín tradicional japonés de paseo con estanques y casas de té.
-quickAnswer: Shinjuku Gyoen es una antigua propiedad imperial de 58 hectáreas que combina jardines formales franceses, un jardín paisajista inglés y un jardín tradicional japonés de paseo con estanques y casas de té. Se entra por la Puerta Shinjuku (5 minutos a pie desde la estación Shinjuku-gyoenmae, línea Marunouchi, salida 1); calcula entre 2 y 3 horas y ve una mañana entre semana para evitar las multitudes. Es célebre sobre todo por los cerezos en flor a finales de marzo/principios de abril y por el follaje otoñal en noviembre, pero el invernadero y sus tranquilos céspedes hacen que valga la pena visitarlo en cualquier época del año.
+quickAnswer: Shinjuku Gyoen es una antigua propiedad imperial de 58 hectáreas que combina jardines formales franceses, un jardín paisajista inglés y un jardín tradicional japonés de paseo con estanques y casas de té. Se entra por la Puerta Shinjuku (5 minutos a pie desde la estación Shinjuku-gyoenmae, línea Marunouchi, salida 1); calcula entre 2 y 3 horas y ve una mañana entre semana para evitar las multitudes. Es célebre sobre todo por los cerezos en flor a finales de marzo/principios de abril y por el follaje otoñal en noviembre, pero el invernadero y sus tranquilos céspedes hacen que valga la pena visitarlo en cualquier época del año. De octubre a mediados de marzo el jardín cierra a las 16:30, con la última entrada a las 16:00.
 faq:
   - q: ¿Cómo llego a Shinjuku Gyoen en tren?
     a: Toma la línea Marunouchi hasta la estación Shinjuku-gyoenmae, salida 1, y camina unos 5 minutos hasta la Puerta Shinjuku. La estación Sendagaya de la línea JR Sobu también sirve, a través de la Puerta Sendagaya.
   - q: ¿Cuánto cuesta y hay que pagar entrada?
-    a: Sí, la entrada tiene costo (en los últimos años rondaba unos pocos cientos de yenes, y el invernadero a veces requiere un pequeño suplemento). Los precios han cambiado recientemente, así que consulta el sitio web oficial de Shinjuku Gyoen antes de ir.
+    a: Sí, la entrada es de pago y en los accesos se puede pagar con una tarjeta de transporte IC. Los niños de hasta 15 años entran gratis. Consulta la tarifa vigente en el sitio web oficial de Shinjuku Gyoen.
   - q: ¿Cuánto tiempo debería planear pasar allí?
     a: La mayoría de los visitantes pasa entre 2 y 3 horas recorriendo las tres secciones del jardín y el invernadero; hacer un pícnic en los céspedes del Jardín Inglés o fotografiar los cerezos en flor puede extender la visita a medio día.
   - q: ¿Cuál es la mejor época para ver los cerezos en flor o el follaje otoñal?
     a: Los cerezos en flor suelen alcanzar su punto máximo entre finales de marzo y principios de abril, con variedades escalonadas que florecen hasta finales de abril. El follaje otoñal alcanza su punto máximo a mediados o finales de noviembre. Las mañanas entre semana son las más tranquilas durante todo el año.
   - q: ¿Está abierto el parque todos los días?
-    a: No, cierra los lunes (se traslada al día siguiente si el lunes es festivo) y durante las vacaciones de Año Nuevo. Confirma siempre el horario vigente en línea antes de visitarlo.
+    a: No. Cierra los lunes (o el siguiente día laborable si el lunes es festivo) y del 29 de diciembre al 3 de enero. Durante la temporada de los cerezos en flor, del 25 de marzo al 24 de abril, y la exposición de crisantemos, del 1 al 15 de noviembre, abre todos los días.
 ---
 
 ## Por qué ir
@@ -46,6 +46,6 @@ Ten en cuenta que está prohibido el alcohol y las esterillas grandes, lo que ha
 
 ## Alrededores y consejos prácticos
 
-El parque cierra los lunes (o al día siguiente si el lunes es festivo) y durante el periodo de Año Nuevo; confirma el horario y las tarifas de entrada vigentes en el sitio oficial antes de tu visita, ya que han cambiado en los últimos años. Se permite el ingreso de bolsos y comida traída de fuera, pero en algunas secciones del jardín está restringido comer o beber fuera de las zonas de descanso designadas, así que revisa la señalización.
+El jardín abre siempre a las 9:00, pero la hora de cierre cambia con la temporada: las 16:30 del 1 de octubre al 14 de marzo, las 18:00 del 15 de marzo al 30 de septiembre y las 19:00 del 11 de junio al 31 de julio. La última entrada es 30 minutos antes del cierre. Cierra los lunes (o el siguiente día laborable si el lunes es festivo) y del 29 de diciembre al 3 de enero, salvo del 25 de marzo al 24 de abril y del 1 al 15 de noviembre, cuando abre todos los días. En los días más concurridos de la floración puede hacer falta reservar. Se permite el ingreso de bolsos y comida traída de fuera, pero en algunas secciones del jardín está restringido comer o beber fuera de las zonas de descanso designadas, así que revisa la señalización.
 
 Después de la visita, el lado de Sendagaya te deja cerca del Estadio Nacional y de Meiji Jingu Gaien, mientras que el lado de la Puerta Shinjuku te devuelve a los grandes almacenes y callejones de izakayas del propio Shinjuku, un contraste marcado que hace que la calma del jardín resulte, en retrospectiva, aún más notable.

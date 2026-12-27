@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: gyeongju-gyeongju-national-museum
-srcHash: 'bd8df565b062'
+srcHash: 'e672752c9460'
 title: 'Museo Nacional de Gyeongju: Guía de viaje (4,6★)'
 description: 'Situado en Iljeong-ro, justo al sureste del sitio del Palacio de Wolseong, el Museo Nacional de Gyeongju es el mejor lugar para entender los mil años de historia de Silla como capital real; conviene reservar entre dos y tres horas para recorrer las salas principales y los jardines exteriores. 4,6★ (13.520 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Situado en Iljeong-ro, justo al sureste del sitio del Palacio de Wolseong, el Museo Nacional de Gyeongju es el mejor lugar para entender los mil años de historia de Silla como capital real; conviene reservar entre dos y tres horas para recorrer las salas principales y los jardines exteriores. Los días de semana entre las 10:00 y las 19:00 son el momento más tranquilo para visitarlo; si solo puedes ir un fin de semana, mejor ve después de las 18:00 en lugar de enfrentarte a la multitud entre las 11:00 y las 18:00.
+quickAnswer: Situado en Iljeong-ro, justo al sureste del sitio del Palacio de Wolseong, el Museo Nacional de Gyeongju es el mejor lugar para entender los mil años de historia de Silla como capital real; conviene reservar entre dos y tres horas para recorrer las salas principales y los jardines exteriores. Abre de 10:00 a 18:00, y los días de semana son los más tranquilos. Si solo puedes ir un fin de semana, llega a las 10:00, antes de la multitud que se concentra entre las 11:00 y las 18:00. De marzo a octubre, los sábados abre hasta las 20:00, y esas dos últimas horas también son más tranquilas.
 faq:
   - q: ¿Cuánto tiempo debo reservar para el museo?
     a: Entre dos y tres horas alcanzan para recorrer con calma las galerías interiores principales y el patio lapidario exterior; si además quieres sumarte a alguna visita guiada o detenerte más tiempo ante las coronas de oro, conviene sumar algo más.
   - q: ¿Cuándo hay menos gente?
-    a: Los días de semana de 10:00 a 19:00 suele haber constantemente menos afluencia. Los fines de semana conviene evitar el tramo de 11:00 a 18:00, cuando se concentran los excursionistas de un día y los grupos turísticos, y apuntar mejor a después de las 18:00.
+    a: Los días de semana suele haber menos afluencia. Los fines de semana conviene evitar el tramo de 11:00 a 18:00, cuando se concentran los excursionistas de un día y los grupos turísticos, y llegar a las 10:00, a la apertura. De marzo a octubre el museo abre los sábados hasta las 20:00, así que también funciona ir después de las 18:00.
   - q: ¿La entrada es gratuita?
     a: La colección permanente ha sido tradicionalmente gratuita, aunque las exposiciones especiales o itinerantes a veces tienen un cargo aparte; conviene revisar la señalización de la entrada o los avisos oficiales del día.
   - q: ¿Cómo llego sin auto?
-    a: Lo más práctico es alojarse en la zona de Hwangnam-dong, cerca del parque de tumbas de Daereungwon; desde ahí el museo queda a poca distancia caminando, o bien se puede tomar un autobús local corto desde las estaciones de tren de Gyeongju o Singyeongju.
+    a: Lo más práctico es alojarse en la zona de Hwangnam-dong, cerca del parque de tumbas de Daereungwon; desde ahí el museo queda a poca distancia caminando, y desde la estación de Gyeongju, donde para el KTX fuera del centro, se llega en autobús local o taxi.
   - q: ¿Qué más hay cerca para combinar con la visita?
     a: El complejo de tumbas de Daereungwon, el observatorio de Cheomseongdae y el Palacio Donggung con el estanque Wolji quedan todos a poca distancia caminando, así que forman un recorrido natural de medio día junto con el museo.
 ---
@@ -30,7 +30,7 @@ Recorrer las salas en orden ofrece una cronología que ni los parques de tumbas 
 
 El museo queda a poca distancia caminando o en un corto trayecto en autobús desde el complejo de tumbas de Daereungwon y el observatorio de Cheomseongdae, dentro del centro histórico de Gyeongju y no cerca de las terminales de autobuses modernas. La mayoría de los visitantes se aloja en la zona de pensiones de Hwangnam-dong y desde ahí camina unos veinte minutos pasando por el parque de tumbas, o toma uno de los autobuses urbanos locales que recorren el distrito patrimonial en bucle; conviene preguntar en el alojamiento qué número para actualmente más cerca, ya que las rutas de autobús de Gyeongju cambian de numeración con más frecuencia de lo esperable.
 
-En el casco antiguo de Gyeongju no hay estación de KTX ni de metro; los viajeros llegan a través de las estaciones de tren de Gyeongju o Singyeongju y desde ahí toman un autobús o un taxi.
+En el casco antiguo de Gyeongju no hay estación de KTX ni de metro; los trenes paran fuera del centro, en la estación de Gyeongju (llamada Singyeongju hasta diciembre de 2023), y desde ahí se toma un autobús o un taxi.
 
 ## Qué ver y cuánto tiempo dedicarle
 
@@ -42,7 +42,7 @@ Hay que guardar tiempo para el pabellón de la campana: la Campana del Rey Seong
 
 Entre media mañana y media tarde durante los fines de semana es cuando el museo se siente más concurrido: grupos escolares, autobuses turísticos y excursionistas de un día que llegan desde Busan y Daegu suelen coincidir los sábados y domingos. Si es posible ir un día de semana, la experiencia suele ser notablemente más tranquila y se puede disfrutar de las coronas de oro sin tener que abrirse paso entre la gente.
 
-Si el fin de semana es la única opción, lo mejor es apuntar a después de las 18:00, cuando las salas se vacían considerablemente antes del cierre.
+Si el fin de semana es la única opción, lo mejor es llegar a la apertura, a las 10:00. De marzo a octubre también puedes ir un sábado después de las 18:00, cuando las salas se vacían considerablemente antes del cierre a las 20:00. Los demás días, y en los meses de invierno, el museo cierra a las 18:00. No abre el 1 de enero, el día de Seollal (Año Nuevo lunar) ni el de Chuseok.
 
 Los cerezos en flor de primavera y el follaje otoñal a lo largo del camino de acceso hacen que cualquiera de las dos estaciones valga la pena para programar la visita, aunque conviene confirmar el horario vigente antes de ir, ya que los horarios del museo cambian según la temporada.
 

@@ -16,11 +16,10 @@ gallery: []
 place:
   id: ChIJiYRBbtexfkcR0XTK3ATSCbg
   name: Doge's Palace
-  address: 'P.za San Marco, 1, 30124 Venezia VE, Italy'
+  address: P.za San Marco, 1, 30124 Venezia VE, Italy
   rating: 4.7
   userRatingsTotal: 40931
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=13261361496095093969&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=13261361496095093969&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 45.4337035
   lng: 12.3403894
@@ -28,7 +27,6 @@ place:
     updated: 2026-08-05T00:00:00.000Z
     weekdayQuiet:
       - 9
-      - 18
     weekdayBusy:
       - 12
       - 13
@@ -36,7 +34,6 @@ place:
       - 15
     weekendQuiet:
       - 9
-      - 18
     weekendBusy:
       - 11
       - 12
@@ -46,47 +43,25 @@ place:
       - 16
     venueId: ven_676243535441334b54583052636b6678657462425259694a496843
   phone: +39 041 271 5911
-  openingHours:
-    - 'Monday: 9:00 AM – 7:00 PM'
-    - 'Tuesday: 9:00 AM – 7:00 PM'
-    - 'Wednesday: 9:00 AM – 7:00 PM'
-    - 'Thursday: 9:00 AM – 7:00 PM'
-    - 'Friday: 9:00 AM – 7:00 PM'
-    - 'Saturday: 9:00 AM – 7:00 PM'
-    - 'Sunday: 9:00 AM – 7:00 PM'
+  hoursOmitted: 'Two seasons, both given in the text: 9am–6pm from November to March, 9am–7pm from April to October; Google shows 7pm all year (palazzoducale.visitmuve.it)'
 tags:
   - venice
   - museum
 quickAnswer: Go right at opening (9am) or in the last two hours before closing to dodge the worst of the crowds. Weekends get packed 11am–5pm, so aim for a weekday morning if you can. Buy a timed-entry ticket online in advance, budget two to three hours, and combine it with the Bridge of Sighs and Secret Itineraries tour if you have time. It sits directly on Piazza San Marco, a two-minute walk from the Vaporetto stop of the same name.
 faq:
   - q: How long should I spend at the Doge's Palace?
-    a: >-
-      Plan on two to three hours for the main route through the state rooms and
-      prison. Add another 45-60 minutes if you book the separate Secret
-      Itineraries tour.
+    a: Plan on two to three hours for the main route through the state rooms and prison. Add another 45-60 minutes if you book the separate Secret Itineraries tour.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekday mornings right at opening are calmest. On weekends, try to avoid
-      11am-5pm, which is the busiest window; visiting later in the afternoon
-      (the palace stays open until 7pm) is a good workaround.
+    a: Weekday mornings right at opening are calmest. On weekends, try to avoid 11am-5pm, which is the busiest window. From April to October the palace stays open until 7pm, with the last admission at 6pm, so visiting after 5pm is a good workaround. From November to March it closes at 6pm, and the last admission is at 5pm.
   - q: How do I get to the Doge's Palace?
-    a: >-
-      It's on Piazza San Marco. Take the vaporetto to San Marco-Vallaresso or
-      San Zaccaria (lines 1, 2, 5.1, 5.2), then walk 3-5 minutes along the
-      waterfront. There's no direct metro option in Venice.
+    a: It's on Piazza San Marco. Take the vaporetto to San Marco-Vallaresso or San Zaccaria (lines 1, 2, 5.1, 5.2), then walk 3-5 minutes along the waterfront. There's no direct metro option in Venice.
   - q: Do I need to book tickets in advance?
-    a: >-
-      Yes, strongly recommended. A timed-entry online ticket avoids long queues
-      at the door, and it's often sold as a combined pass with the Museo Correr
-      and other Piazza San Marco museums.
+    a: Yes, strongly recommended. A timed-entry online ticket avoids long queues at the door, and it's often sold as a combined pass with the Museo Correr and other Piazza San Marco museums.
   - q: What's nearby if I want to extend my visit?
-    a: >-
-      The Basilica di San Marco and its Campanile are steps away, and the Museo
-      Correr sits on the opposite side of the same square, often covered by the
-      same ticket.
+    a: The Basilica di San Marco and its Campanile are steps away, and the Museo Correr sits on the opposite side of the same square, often covered by the same ticket.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-20'
+updatedDate: '2026-12-27'
 ---
 
 ## Why go
@@ -109,7 +84,7 @@ If you want more, the Secret Itineraries tour (book separately, in advance) take
 
 ## When to go
 
-Mornings right at opening tend to be calmest. Arrive as close to 9am as you can on a weekday. According to visitor traffic patterns, weekdays stay relatively manageable across the day, while weekends get busy specifically between 11am and 5pm. That's the window to avoid if you're visiting on a Saturday or Sunday. If you can only go on a weekend, the palace is open until 7pm, so an after-5pm visit in the late afternoon lets you see the state rooms with noticeably thinner crowds. Confirm the current day's opening hours before you go, since they can shift seasonally.
+Mornings right at opening tend to be calmest. Arrive as close to 9am as you can on a weekday. According to visitor traffic patterns, weekdays stay relatively manageable across the day, while weekends get busy specifically between 11am and 5pm. That's the window to avoid if you're visiting on a Saturday or Sunday. If you can only go on a weekend, the season decides. From April to October the palace is open until 7pm, with the last admission at 6pm, so an after-5pm visit lets you see the state rooms with noticeably thinner crowds. From November to March it closes at 6pm and the last admission is at 5pm, so come right at 9am instead. Staff start closing the rooms 30 minutes before the end of the day.
 
 ## How to visit like a local
 

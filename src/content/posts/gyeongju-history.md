@@ -19,7 +19,7 @@ faq:
   - q: How many days should I spend in Gyeongju?
     a: 'Two full days covers the essentials: one day for the downtown tomb parks, Cheomseongdae, and Wolji Pond; one day for Bulguksa Temple and Seokguram Grotto. Add a third day if you want Bomun Lake or the National Museum at a relaxed pace.'
   - q: How do I get from Seoul to Gyeongju?
-    a: The KTX high-speed train runs from Seoul to Singyeongju Station in about 2 hours; from there, a local bus or taxi (roughly 20 minutes) reaches the historic downtown area.
+    a: The KTX high-speed train runs from Seoul to Gyeongju Station (called Singyeongju until December 2023) in about 2 hours; from there, a local bus or taxi (roughly 20 minutes) reaches the historic downtown area.
   - q: Is Gyeongju walkable, or do I need a car?
     a: Downtown (Tumuli Park, Cheomseongdae, Wolji Pond, Hwangnidan-gil) is flat and easily done on foot or rented bicycle. Bulguksa and Seokguram require a bus, taxi, or car since they're in the hills outside the center.
   - q: What's the best time of year to visit?
@@ -28,6 +28,7 @@ faq:
     a: Yes, they're combined as a single UNESCO World Heritage listing and are close to each other on Mt. Tohamsan, so most visitors see both in one half-day trip via the same bus route.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## Why Gyeongju Matters
@@ -38,9 +39,9 @@ UNESCO has recognized both the Gyeongju Historic Areas and, separately, Bulguksa
 
 ## Getting There and Getting Around
 
-Gyeongju has no subway; visitors arrive via KTX to Singyeongju Station (a 20-minute bus or taxi ride into the historic center) or by intercity bus to the more centrally located Gyeongju Bus Terminal. Once in town, the downtown historic zone (Tumuli Park, Cheomseongdae Observatory, and Wolji Pond (also called Anapji)) is flat and compact enough to cover on foot or rented bicycle, with bike rental shops clustered near Hwangnidan-gil, the trendy café street that has become the unofficial base camp for visitors.
+Gyeongju has no subway; visitors arrive via KTX at Gyeongju Station (a 20-minute bus or taxi ride into the historic center) or by intercity bus to the more centrally located Gyeongju Bus Terminal. Once in town, the downtown historic zone (Tumuli Park, Cheomseongdae Observatory, and Wolji Pond (also called Anapji)) is flat and compact enough to cover on foot or rented bicycle, with bike rental shops clustered near Hwangnidan-gil, the trendy café street that has become the unofficial base camp for visitors.
 
-For Bulguksa Temple and Seokguram Grotto, which sit on the slopes of Mt. Tohamsan about 40 minutes southeast of downtown, city buses 10, 11, and 12 run from the Intercity Bus Terminal and Singyeongju Station; a taxi is faster and worth it if traveling in a small group.
+For Bulguksa Temple and Seokguram Grotto, which sit on the slopes of Mt. Tohamsan about 40 minutes southeast of downtown, city buses 10 and 11 run to Bulguksa from the Intercity Bus Terminal, bus 700 runs there from Gyeongju Station, and bus 12 connects Bulguksa with Seokguram. A taxi is faster and worth it if traveling in a small group.
 
 ## What to See
 

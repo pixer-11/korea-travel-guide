@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: gyeongju-history
-srcHash: '57ad20634d21'
+srcHash: '123f740026aa'
 title: Historia en Gyeongju
 description: 'Pasa dos días completos en Gyeongju: uno para el circuito del Parque Tumuli/Cheomseongdae/Estanque Wolji en el centro de la ciudad, y otro para el Templo Bulguksa y la Gruta Seokguram en las colinas del este.'
 quickAnswer: 'Pasa dos días completos en Gyeongju: uno para el circuito del Parque Tumuli/Cheomseongdae/Estanque Wolji en el centro de la ciudad, y otro para el Templo Bulguksa y la Gruta Seokguram en las colinas del este. Aloja tu base cerca de Hwangnidan-gil para poder moverte a pie, alquila una bicicleta para la zona llana de las tumbas del centro, y reserva presupuesto para un taxi o las líneas de autobús 10/11/12 para llegar a la zona de Bulguksa.'
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuántos días debería pasar en Gyeongju?
     a: 'Dos días completos cubren lo esencial: un día para los parques de tumbas del centro, Cheomseongdae y el Estanque Wolji; otro día para el Templo Bulguksa y la Gruta Seokguram. Añade un tercer día si quieres visitar el Lago Bomun o el Museo Nacional con calma.'
   - q: ¿Cómo llego de Seúl a Gyeongju?
-    a: El tren de alta velocidad KTX va de Seúl a la Estación de Singyeongju en aproximadamente 2 horas; desde allí, un autobús local o un taxi (unos 20 minutos) te lleva al centro histórico.
+    a: El tren de alta velocidad KTX va de Seúl a la Estación de Gyeongju (llamada Singyeongju hasta diciembre de 2023) en aproximadamente 2 horas; desde allí, un autobús local o un taxi (unos 20 minutos) te lleva al centro histórico.
   - q: ¿Se puede recorrer Gyeongju a pie, o necesito un coche?
     a: El centro (Parque Tumuli, Cheomseongdae, Estanque Wolji, Hwangnidan-gil) es plano y se puede recorrer fácilmente a pie o en bicicleta alquilada. Bulguksa y Seokguram requieren autobús, taxi o coche, ya que están en las colinas, fuera del centro.
   - q: ¿Cuál es la mejor época del año para visitar?
@@ -26,9 +26,9 @@ La UNESCO ha reconocido tanto las Áreas Históricas de Gyeongju como, por separ
 
 ## Cómo llegar y moverse
 
-Gyeongju no tiene metro; los visitantes llegan en KTX hasta la Estación de Singyeongju (a 20 minutos en autobús o taxi del centro histórico) o en autobús interurbano hasta la Terminal de Autobuses de Gyeongju, ubicada más céntricamente. Una vez en la ciudad, la zona histórica del centro —el Parque Tumuli, el Observatorio Cheomseongdae y el Estanque Wolji (también llamado Anapji)— es plana y lo suficientemente compacta como para recorrerla a pie o en bicicleta alquilada, con tiendas de alquiler de bicicletas agrupadas cerca de Hwangnidan-gil, la moderna calle de cafés que se ha convertido en el campamento base no oficial de los visitantes.
+Gyeongju no tiene metro; los visitantes llegan en KTX hasta la Estación de Gyeongju (a 20 minutos en autobús o taxi del centro histórico) o en autobús interurbano hasta la Terminal de Autobuses de Gyeongju, ubicada más céntricamente. Una vez en la ciudad, la zona histórica del centro —el Parque Tumuli, el Observatorio Cheomseongdae y el Estanque Wolji (también llamado Anapji)— es plana y lo suficientemente compacta como para recorrerla a pie o en bicicleta alquilada, con tiendas de alquiler de bicicletas agrupadas cerca de Hwangnidan-gil, la moderna calle de cafés que se ha convertido en el campamento base no oficial de los visitantes.
 
-Para el Templo Bulguksa y la Gruta Seokguram, situados en las laderas del monte Tohamsan a unos 40 minutos al sureste del centro, los autobuses urbanos 10, 11 y 12 salen desde la Terminal de Autobuses Interurbanos y la Estación de Singyeongju; un taxi es más rápido y vale la pena si se viaja en un grupo pequeño.
+Para el Templo Bulguksa y la Gruta Seokguram, situados en las laderas del monte Tohamsan a unos 40 minutos al sureste del centro, los autobuses urbanos 10 y 11 salen hacia Bulguksa desde la Terminal de Autobuses Interurbanos, el 700 va hasta allí desde la Estación de Gyeongju y el 12 une Bulguksa con Seokguram. Un taxi es más rápido y vale la pena si se viaja en un grupo pequeño.
 
 ## Qué ver
 
