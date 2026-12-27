@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: hobart-salamanca-market
-srcHash: '4e9233de1136'
+srcHash: 'bc0abcaf24fe'
 title: 'Mercado de Salamanca: guía de viaje de Hobart (4.5★)'
 description: 'El Mercado de Salamanca se celebra todos los sábados de 8:30 a 15:00 en Salamanca Place, en Hobart, y el resto de la semana permanece cerrado. 4.5★ (13,600 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Todos los sábados, de 8:30 a 15:00, el Mercado de Salamanca ocupa Salamanca Place, en Hobart. Los demás días de la semana no abre. Si llega hacia las 8:30, encontrará más espacio para moverse y la mejor selección de productos frescos. Calcule entre dos y tres horas de visita y, al terminar, suba por Kelly's Steps hasta Battery Point.
 faq:
   - q: ¿Qué días abre el Mercado de Salamanca?
-    a: Solo los sábados, de 8:30 a 15:00. De domingo a viernes está cerrado.
+    a: Solo los sábados, de 8:30 a 15:00, salvo cuando Navidad o el Día de Anzac caen en sábado. De domingo a viernes está cerrado.
   - q: ¿A qué hora conviene llegar para evitar las aglomeraciones?
     a: Es un mercado muy concurrido. Si llega hacia las 8:30, la hora de apertura, normalmente se adelantará a los excursionistas y a los grupos de cruceros. Además, a esa hora los puestos de productos frescos tienen su mejor género.
   - q: ¿Cómo se llega al Mercado de Salamanca desde el centro de Hobart?
@@ -31,7 +31,7 @@ La oferta se reparte en unas cuantas categorías generales:
 
 ## Cómo llegar y cuándo ir
 
-Solo abre los sábados, de 8:30 a 15:00. De domingo a viernes no hay puestos y la calle vuelve a ser simplemente Salamanca Place.
+Solo abre los sábados, de 8:30 a 15:00, salvo cuando Navidad o el Día de Anzac caen en sábado. De domingo a viernes no hay puestos y la calle vuelve a ser simplemente Salamanca Place.
 
 Desde el centro de Hobart, salga del Elizabeth Street Mall y baje hacia el agua pasando por Franklin Square. El paseo dura unos diez minutos. Mientras se celebra el mercado, Salamanca Place permanece cerrada al tráfico. Quien vaya en coche tendrá que buscar un aparcamiento cercano, y las plazas próximas al puerto se agotan pronto los sábados por la mañana.
 

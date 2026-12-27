@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: new-taipei-shilin-residence-park
-srcHash: 'd1ddbfb04906'
+srcHash: '1a41bbf20dfb'
 title: 'Parque de la Residencia de Shilin: guía de viaje de Taipéi (4.7★)'
 description: En el distrito de Shilin, en Taipéi, el Parque de la Residencia de Shilin abre todos los días de 8am a 6pm y la entrada a sus jardines es gratuita. Con una valoración de 4.7★ (1,609 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
-quickAnswer: El Parque de la Residencia de Shilin (Shilin Residence Park) se encuentra en el distrito de Shilin, en Taipéi. Abre a diario de 8am a 6pm y no se paga por entrar a los jardines. Los momentos más tranquilos son las mañanas entre semana, justo después de la apertura, antes de que lleguen los grupos turísticos y las excursiones escolares. Para recorrer con calma el jardín chino, el occidental y la antigua residencia, conviene reservar entre 45–90 minutos.
+quickAnswer: El Parque de la Residencia de Shilin (Shilin Residence Park) se encuentra en el distrito de Shilin, en Taipéi. Abre a diario de 8am a 6pm y no se paga por entrar a los jardines. Los momentos más tranquilos son las mañanas entre semana, justo después de la apertura, antes de que lleguen los grupos turísticos y las excursiones escolares. Para recorrer con calma el jardín chino, el occidental y la antigua residencia, conviene reservar entre 45 y 90 minutos. La casa abre a las 9:30am de martes a domingo y cierra los lunes.
 faq:
   - q: ¿Cuánto cuesta la entrada al Parque de la Residencia de Shilin?
     a: Por lo general, no se paga por entrar a los jardines, aunque el edificio de la antigua residencia puede cobrar una pequeña tarifa. Como los precios pueden cambiar, consulte los carteles de la entrada al llegar.
   - q: ¿Cuál es la estación de metro más cercana al Parque de la Residencia de Shilin?
     a: La más próxima es la estación Shilin, en la línea roja (Tamsui-Xinyi), a unos 10 minutos a pie de la entrada.
   - q: ¿Cuál es el mejor momento para ir con menos gente?
-    a: Los momentos más tranquilos son las mañanas entre semana, poco después de la apertura a las 8am, ya que los grupos turísticos y las excursiones escolares suelen llegar más tarde.
+    a: Los momentos más tranquilos son las mañanas entre semana, poco después de que los jardines abran a las 8am, ya que los grupos turísticos y las excursiones escolares suelen llegar más tarde. La casa abre de martes a domingo de 9:30am a mediodía y de 1:30pm a 5pm.
   - q: ¿Cuánto tiempo conviene dedicar a la visita?
     a: La mayoría de los visitantes pasa entre 45-90 minutos recorriendo ambos jardines y dando una vuelta por la antigua residencia.
   - q: ¿En qué época del año se ven mejor las rosas?
@@ -45,11 +45,11 @@ A última hora de la tarde, los fotógrafos suelen quedarse junto al estanque, c
 
 ## Cuándo ir
 
-Como el parque abre todos los días de 8am a 6pm y aquí no hay nada que funcione hasta tarde, organice la visita dentro de ese horario. La primavera, aproximadamente de marzo a mayo, es la temporada alta de las rosas y también la de mayor afluencia.
+Los jardines abren todos los días de 8am a 6pm. La residencia abre de martes a domingo de 9:30am a mediodía y de 1:30pm a 5pm, con último acceso diez minutos antes de cada cierre. También cierra durante el Año Nuevo lunar, en las festividades de Qingming, del Barco del Dragón y del Medio Otoño, y por labores de mantenimiento durante una semana en febrero o marzo y dos semanas en septiembre. Consulte las fechas en la web oficial. La primavera, aproximadamente de marzo a mayo, es la temporada alta de las rosas y también la de mayor afluencia.
 
 Las mañanas entre semana, nada más abrir a las 8am, suelen ser las más tranquilas, antes de que los autocares turísticos y los grupos escolares llenen los senderos. Si su intención es fotografiar los jardines sin gente en el encuadre, esa primera hora es su mejor oportunidad.
 
-En verano, las tardes de Taipéi son calurosas y húmedas. Si viaja entre junio y agosto, procure llegar en la primera o segunda hora tras la apertura, o bien en la última antes del cierre.
+En verano, las tardes de Taipéi son calurosas y húmedas. Si visita los jardines entre junio y agosto, procure llegar en la primera o segunda hora tras la apertura, o bien en la última antes del cierre.
 
 ## Cómo visitarlo como un local
 

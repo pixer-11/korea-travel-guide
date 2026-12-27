@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: busan-songdo-cloud-trails
-srcHash: '6001a648334a'
+srcHash: 'bf3edc9f490e'
 title: 'Songdo Cloud Trails: Guía de viaje de Busan (4.4★)'
-description: 'Songdo Cloud Trails (송도구름산책로) es un sinuoso paseo de madera y acero que recorre las rocas junto a la playa de Songdo, en el distrito de Seo-gu de Busan, con el teleférico de Songdo deslizándose por encima y un faro rojo y blanco al final. 4.4★ (6,307 reseñas): qué dicen los visitantes, horarios y consejos.'
-quickAnswer: Songdo Cloud Trails (송도구름산책로) es un sinuoso paseo de madera y acero que recorre las rocas junto a la playa de Songdo, en el distrito de Seo-gu de Busan, con el teleférico de Songdo deslizándose por encima y un faro rojo y blanco al final. Está abierto todos los días de 6am a 11pm, es gratuito y toma entre 30 y 45 minutos ida y vuelta. Ve temprano por la mañana o después del atardecer para evitar las multitudes que se forman al mediodía y los fines de semana.
+description: 'Songdo Cloud Trails (송도구름산책로) es un sinuoso paseo de madera y acero que recorre las rocas junto a la playa de Songdo, en el distrito de Seo-gu de Busan, con el teleférico de Songdo deslizándose por encima y un mirador al final. 4.4★ (6,307 reseñas): qué dicen los visitantes, horarios y consejos.'
+quickAnswer: Songdo Cloud Trails (송도구름산책로) es un sinuoso paseo de madera y acero que recorre las rocas junto a la playa de Songdo, en el distrito de Seo-gu de Busan, con el teleférico de Songdo deslizándose por encima y un mirador al final. Está abierto todos los días de 6am a 11pm, es gratuito y toma entre 30 y 45 minutos ida y vuelta. Ve temprano por la mañana o después del atardecer para evitar las multitudes que se forman al mediodía y los fines de semana.
 faq:
   - q: ¿Cuánto tiempo se tarda en recorrer Songdo Cloud Trails?
-    a: La mayoría de la gente pasa entre 30 y 45 minutos caminando hasta el faro y de vuelta, más tiempo si continúas por el sendero costero de Amnam Park.
+    a: La mayoría de la gente tarda entre 30 y 45 minutos en caminar hasta el mirador y volver. Necesitarás más tiempo si después vas a Hyeonin Square para tomar el sendero costero independiente que lleva a Amnam Park.
   - q: ¿Hay tarifa de entrada?
     a: No, el paseo en sí es gratuito. Solo pagas si te subes al Songdo Cable Car (teleférico de Songdo) adyacente.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cómo llego sin auto?
     a: Toma la Línea 1 del metro de Busan (Busan Subway Line 1) hasta la estación Nampo (Nampo Station), luego un autobús (6, 7, 30 o 71) hacia la playa de Songdo, o un taxi de 10 a 15 minutos desde Nampo-dong.
   - q: ¿Puedo combinarlo con otras atracciones cercanas?
-    a: 'Sí: la estación del Songdo Cable Car está justo en el inicio del sendero, y el paseo se conecta con los senderos costeros de Amnam Park.'
+    a: Sí, la estación del Songdo Cable Car está justo al inicio del sendero. Para tomar la ruta costera hacia Amnam Park, vuelve a la playa y dirígete a Hyeonin Square.
 ---
 
 ## Por qué ir
@@ -24,9 +24,9 @@ Vienes aquí por el momento en que la pasarela se separa de la playa y se adentr
 
 ## Qué verás
 
-El sendero es un camino elevado de tablones de madera y malla de acero, que se aferra al acantilado donde termina la playa de Songdo y comienza el promontorio. En algunos tramos, el piso de malla te permite mirar directamente hacia abajo, al oleaje y las rocas.
+El sendero es una pasarela elevada de tablones de madera y malla de acero situada en el lado este de la playa de Songdo, que conecta con la isla de Geobukseom. En algunos tramos, el piso de malla te permite mirar directamente hacia abajo, al oleaje y las rocas.
 
-Más adelante, un faro bajo marca el punto de retorno, y detrás de ti se amontonan los edificios altos del lado oeste de Busan contra las colinas. Los fotógrafos se agrupan donde la línea del teleférico cruza justo por encima; si calculas bien el momento, podrás captar una cabina de fondo de cristal pasando por el encuadre.
+Más adelante, un mirador marca el punto de retorno y, detrás de ti, los edificios altos del lado oeste de Busan se escalonan sobre las laderas. Los fotógrafos se agrupan donde la línea del teleférico cruza justo por encima; si calculas bien el momento, podrás captar una cabina de fondo de cristal pasando por el encuadre.
 
 ## Cómo llegar
 
@@ -42,7 +42,7 @@ El estacionamiento cerca de la playa es limitado y se llena rápido los fines de
 
 El paseo está abierto todos los días, de 6am a 11pm, así que tanto los madrugadores como los que caminan de noche tienen una ventana que la mayoría de los turistas se pierde. Al mediodía y las tardes de fin de semana es cuando la pasarela se llena de verdad, con cuellos de botella de gente en los tramos más estrechos de malla.
 
-El atardecer es popular por una buena razón: el faro y las torres del teleférico se recortan bellamente contra el agua, pero eso también significa que es la hora más concurrida. Si quieres tener el sendero más para ti, apunta a la primera hora tras la apertura o después de las 8pm, una vez que el espectáculo de luces en las cabinas del teleférico ya haya atraído a la multitud nocturna hacia las fotos en lugar de la caminata.
+El atardecer es popular por una buena razón. Las siluetas de las torres del teleférico se recortan bellamente sobre el agua, pero eso también significa que es la hora más concurrida del día. Si quieres tener el sendero más para ti, apunta a la primera hora tras la apertura o después de las 8pm, una vez que el espectáculo de luces en las cabinas del teleférico ya haya atraído a la multitud nocturna hacia las fotos en lugar de la caminata.
 
 ## Qué llevar y qué evitar
 
@@ -57,6 +57,6 @@ Este es uno de los paseos costeros más visitados de Busan, así que no esperes 
 
 Caminar por el sendero no cuesta nada; solo pagas si te subes al Songdo Cable Car en sí, que parte de la estación justo al lado del inicio del sendero. En la taquilla del teleférico aceptan tanto efectivo como tarjeta, pero no hay ninguna caseta de cobro en el paseo.
 
-Los locales lo recorren como un circuito: caminan por la pasarela hasta el faro y luego continúan por el sendero costero hacia Amnam Park en lugar de regresar por el mismo camino. Cede el paso a los caminantes más lentos en los tramos estrechos de malla; no hay un carril real para pasar, y el roce más común es apurar a alguien que está fotografiando la vista.
+Camina por la pasarela hasta el mirador y luego vuelve a la playa por el mismo camino. Para tomar el sendero costero hacia Amnam Park, que sigue una ruta aparte, dirígete a Hyeonin Square. Cede el paso a los caminantes más lentos en los tramos estrechos de malla; no hay un carril real para pasar, y el roce más común es apurar a alguien que está fotografiando la vista.
 
 El error más frecuente de los visitantes es llegar solo para el atardecer y encontrar los mejores miradores ya ocupados. Llega treinta minutos antes de lo que crees necesario, o invierte por completo el plan y ven al amanecer, cuando la luz sobre el agua es igual de impresionante y la pasarela está casi vacía.

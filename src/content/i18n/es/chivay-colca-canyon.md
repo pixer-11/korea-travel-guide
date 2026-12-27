@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chivay-colca-canyon
-srcHash: 'eb78a671ae8d'
+srcHash: '441e0607b54f'
 title: 'Cañón del Colca: guía de viaje desde Chivay (4.7★)'
 description: 'La mejor puerta de entrada al cañón del Colca es Chivay, el pueblo mercado situado en su extremo superior, en la región peruana de Arequipa. 4.7★ (7,246 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La mejor puerta de entrada al cañón del Colca es Chivay, el pueblo mercado situado en su extremo superior, en la región peruana de Arequipa. Conviene viajar en la estación seca (aproximadamente de mayo a octubre) y llegar al mirador de la Cruz del Cóndor a media mañana. A esa hora, los cóndores andinos ascienden desde el fondo de la garganta aprovechando el aire que se va calentando. Reserve al menos dos días, uno de ellos en Chivay para aclimatarse a la altura.
@@ -11,11 +11,11 @@ faq:
   - q: ¿Cuál es el mejor momento para ver cóndores?
     a: Por la mañana, más o menos de 8am a 10am, en la Cruz del Cóndor, cuando las corrientes térmicas elevan a las aves desde el cañón. En la estación seca, aproximadamente de mayo a octubre, el cielo suele estar más despejado y los avistamientos son más fiables.
   - q: ¿Cuántos días hacen falta?
-    a: 'Lo mínimo para ir con comodidad son dos días: uno para llegar a Chivay y aclimatarse, y otro para la Cruz del Cóndor y los pueblos. Si quiere bajar caminando desde Cabanaconde hasta el oasis de Sangalle, añada uno o dos días más.'
+    a: 'Lo mínimo para ir con comodidad son dos días: uno para llegar a Chivay y aclimatarse, y otro para la Cruz del Cóndor y los pueblos. Si quiere bajar caminando desde Cabanaconde hasta el oasis de Sangalle y volver a subir a pie, añada dos o tres días más.'
   - q: ¿Puede ser un problema la altitud?
     a: Puede serlo. Chivay está a unos 3,600 metros y la carretera atraviesa un abra de cerca de 4,900. Conviene pasar antes unos días en Arequipa, tomarse el primer día con calma y beber mate de coca, que se ofrece en casi todas partes.
   - q: ¿Se necesita un boleto para la visita?
-    a: Sí. El boleto turístico es obligatorio y se revisa en un puesto de control en la carretera de acceso al valle. Las excursiones suelen encargarse de él; el precio vigente está expuesto en el puesto de control.
+    a: Sí. Debe llevar consigo el boleto turístico y un documento oficial de identidad para presentarlos en el puesto de control de la carretera de acceso al valle. Si reservó en línea, lleve el mismo documento que utilizó para la reserva. Las excursiones suelen encargarse de él; el precio vigente está expuesto en el puesto de control.
 ---
 
 ## Andenes antes del abismo
@@ -65,7 +65,7 @@ Aquí la altitud condiciona cada decisión. Estos hábitos ayudan a que el viaje
 
 - **Duerma primero en Chivay.** Llegar directamente desde el nivel del mar y salir a caminar a la mañana siguiente es la receta perfecta para enfermarse. Arequipa, a unos 2,300 metros, es una escala previa sensata.
 - **Beba mate de coca.** La infusión de hojas de coca se sirve en la mayoría de los hoteles y cafeterías del valle, y los lugareños la toman con toda naturalidad.
-- **Lleve consigo el boleto turístico.** Este boleto es obligatorio en la zona del Colca y se revisa en un control a la entrada, junto a la carretera. Las excursiones suelen cobrarlo de antemano; la tarifa vigente figura en el puesto de control.
+- **Lleve consigo el boleto turístico y un documento oficial de identidad.** Ambos son obligatorios en el puesto de control de la carretera de acceso a la zona del Colca. Si reservó en línea, lleve el mismo documento que utilizó para la reserva. Las excursiones suelen cobrarlo de antemano; la tarifa vigente figura en el puesto de control.
 - **Tenga billetes pequeños en soles.** Los puestos de los pueblos, el mercado y los quioscos de las termas funcionan en efectivo.
 - **Pida permiso antes de fotografiar a las personas.** En los miradores posan mujeres con trajes tradicionales, a veces acompañadas de una alpaca o un halcón, que esperan una propina a cambio de la foto.
 

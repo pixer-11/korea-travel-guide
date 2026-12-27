@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: madrid-plaza-mayor
-srcHash: 'd612fab6de60'
+srcHash: 'd030959299bd'
 title: 马约尔广场:马德里旅行指南
 description: 马约尔广场（Plaza Mayor）是马德里中央区（Centro）一座宏伟的17世纪拱廊广场，从太阳门（Puerta del Sol）向南步行五分钟即到——来此欣赏建筑和费利佩三世的骑马雕像，但用餐建议去别处，因为拱廊下的咖啡馆是按游客价格定的。
 quickAnswer: 马约尔广场（Plaza Mayor）是马德里中央区（Centro）一座宏伟的17世纪拱廊广场，从太阳门（Puerta del Sol）向南步行五分钟即到——来此欣赏建筑和费利佩三世的骑马雕像，但用餐建议去别处，因为拱廊下的咖啡馆是按游客价格定的。清晨或天黑之后前来可以避开人群；正午时分则十分拥挤。
@@ -26,7 +26,7 @@ faq:
 
 ## 如何抵达
 
-广场位于马德里中央区（Madrid Centro），大致处在太阳门（Puerta del Sol）和圣米格尔市场（Mercado de San Miguel）之间。最近的地铁站是太阳门站（Sol，1、2、3号线）——从那里沿马约尔街（Calle Mayor）或波斯塔斯街（Calle de Postas）步行五分钟，路面平坦。如果你从王宫（Royal Palace）一侧过来，欧佩拉站（Ópera，2号线和5号线）也几乎同样方便，沿阿雷纳尔街（Calle de Arenal）步行约七分钟即可。广场本身没有专用停车场，而且开车进入这片步行为主的核心区域也远不如公共交通或从酒店步行来得省心——几乎所有人都是这样抵达的。
+广场位于马德里中央区（Madrid Centro），大致处在太阳门（Puerta del Sol）和圣米格尔市场（Mercado de San Miguel）之间。最近的地铁站是太阳门站（Sol，1、2、3号线）——从那里沿马约尔街（Calle Mayor）或波斯塔斯街（Calle de Postas）步行五分钟，路面平坦。如果你从王宫（Royal Palace）一侧过来，欧佩拉站（Ópera，2号线和5号线）也几乎同样方便，沿阿雷纳尔街（Calle de Arenal）步行约七分钟即可。广场就有一座市政停车场，行人出入口分别设在萨拉戈萨街（Calle Zaragoza）和凯旋门街（Calle Arco del Triunfo），不过开车进入这片市中心的步行区实在太麻烦，得不偿失。几乎所有人都是乘坐公共交通工具或从酒店步行前来的。
 
 ## 该看什么、该做什么
 

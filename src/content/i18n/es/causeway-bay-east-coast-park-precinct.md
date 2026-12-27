@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: causeway-bay-east-coast-park-precinct
-srcHash: '0c2d092367b8'
+srcHash: 'b80b610aaea8'
 title: 'East Coast Park Precinct: guía de viaje de Causeway Bay (4,4★)'
-description: 'East Coast Park Precinct, en Causeway Bay, es una estrecha franja frente al mar a lo largo de Watson Rd, en la costa norte de la isla de Hong Kong, abierta las 24 horas y de entrada gratuita. 4,4★ (817 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: East Coast Park Precinct, en Causeway Bay, es una estrecha franja frente al mar a lo largo de Watson Rd, en la costa norte de la isla de Hong Kong, abierta las 24 horas y de entrada gratuita. Está más tranquilo entre semana y los fines de semana por la mañana, entre las 7:00 y las 8:00, antes de que llegue la afluencia de público de 9:00 a 21:00 los fines de semana. Calcule entre 30 y 45 minutos si solo pasa por allí, o más tiempo si lleva bicicleta o un picnic.
+description: 'East Coast Park Precinct es una estrecha franja frente al mar junto a Watson Rd, entre Causeway Bay y Fortress Hill, en la costa norte de la isla de Hong Kong, abierta las 24 horas y de entrada gratuita. 4,4★ (817 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: East Coast Park Precinct es una estrecha franja frente al mar junto a Watson Rd, entre Causeway Bay y Fortress Hill, en la costa norte de la isla de Hong Kong, abierta las 24 horas y de entrada gratuita. Está más tranquilo entre semana y los fines de semana por la mañana, entre las 7:00 y las 8:00, antes de que llegue la afluencia de público de 9:00 a 21:00 los fines de semana. Calcule entre 30 y 45 minutos si solo pasa por allí, o más tiempo si lleva bicicleta o un picnic.
 faq:
   - q: ¿Cómo se llega a East Coast Park Precinct?
-    a: Camine hacia el este desde la estación de metro (MTR) de Causeway Bay, por la salida A o D, siguiendo Watson Rd. La estación de Tin Hau, en la Island Line, queda a una distancia similar a pie desde el extremo norte.
+    a: Desde la estación de metro (MTR) de Fortress Hill, camine por Oil Street y Electric Road hasta el final de Watson Rd, a unos siete minutos a pie. Desde la salida A2 de la estación de Tin Hau, son unos 15 minutos a pie por Hing Fat Street.
   - q: ¿Hay que pagar entrada?
     a: No. Es un paseo abierto, sin puertas, accesible las 24 horas del día, todos los días.
   - q: ¿Cuándo hay menos gente?
@@ -20,13 +20,13 @@ faq:
 
 ## Qué es realmente este tramo de costa
 
-East Coast Park Precinct no es un parque al estilo de Victoria Park, con céspedes y puertas de entrada. Se trata de un corredor costero ganado al mar a lo largo de Watson Rd, situado entre el refugio para tifones de Causeway Bay (Causeway Bay Typhoon Shelter) y el puerto, pensado para caminar, ir en bicicleta o simplemente sentarse a contemplar el paisaje.
+East Coast Park Precinct tiene una zona de césped de uso público y no tiene puertas de entrada. Se trata de un corredor costero ganado al mar al oeste de Watson Rd, situado entre el refugio para tifones de Causeway Bay (Causeway Bay Typhoon Shelter) y el puerto, pensado para caminar, ir en bicicleta o simplemente sentarse a descansar.
 
 Encontrará un paseo pavimentado, muros de contención sobre los que apoyarse y vistas despejadas hacia Kowloon y las terminales de contenedores al fondo. Hay bancos orientados al mar a intervalos regulares. No se cobra entrada ni hay ninguna puerta: el acceso está abierto las 24 horas, todos los días.
 
 ## Cómo llegar y orientarse
 
-El paseo discurre a lo largo de Watson Rd, a poca distancia a pie de la estación de metro (MTR) de Causeway Bay (las salidas A o D lo llevan hacia el este, en dirección al refugio). La estación de Tin Hau, en la línea Island Line, queda aproximadamente a la misma distancia desde el extremo norte.
+La entrada situada al final de Watson Rd queda a unos siete minutos a pie de la estación de metro (MTR) de Fortress Hill, pasando por Oil Street y Electric Road. Desde la salida A2 de la estación de Tin Hau, en la línea Island Line, calcule unos 15 minutos a pie por Hing Fat Street.
 
 Puntos de referencia para orientarse:
 

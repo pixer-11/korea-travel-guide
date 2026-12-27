@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: buenos-aires-obelisk
-srcHash: '33de9656fa3c'
+srcHash: '7ef8b9924627'
 title: 'El Obelisco: guía de viaje de Buenos Aires (4.6★)'
 description: En pleno barrio porteño de San Nicolás, sobre la Plaza de la República, se alza el Obelisco, donde se cruzan la Avenida 9 de Julio y la Avenida Corrientes. Tiene una valoración de 4.6★ (187,019 reseñas). Aquí encontrará qué opinan los visitantes, los horarios y algunos consejos.
-quickAnswer: En pleno barrio porteño de San Nicolás, sobre la Plaza de la República, se alza el Obelisco, justo donde se cruzan la Avenida 9 de Julio y la Avenida Corrientes. Al ser un monumento al aire libre, puede verse a cualquier hora, y tiene debajo estaciones de tres líneas de subte (B, C y D). Basta con dedicarle entre 20 y 30 minutos, aunque también sirve de punto de partida para recorrer los teatros y pizzerías de Corrientes o para caminar hasta el Teatro Colón.
+quickAnswer: En pleno barrio porteño de San Nicolás, sobre la Plaza de la República, se alza el Obelisco, justo donde se cruzan la Avenida 9 de Julio y la Avenida Corrientes. Puede verlo desde fuera a cualquier hora y, justo debajo, tienen parada tres líneas de subte (B, C y D). El mirador de la cima abre de domingo a miércoles de 9:00 a 21:00 y de jueves a sábado de 9:00 a 23:45. Basta con dedicarle entre 20 y 30 minutos, aunque también sirve de punto de partida para recorrer los teatros y pizzerías de Corrientes o para caminar hasta el Teatro Colón.
 faq:
   - q: ¿Cómo se llega al Obelisco en subte?
-    a: 'Debajo del monumento hay estaciones de tres líneas de subte: Carlos Pellegrini (Línea B), Diagonal Norte (Línea C) y 9 de Julio (Línea D). Las tres están comunicadas bajo tierra y el pasaje se paga con la tarjeta SUBE.'
+    a: 'Debajo del monumento hay estaciones de tres líneas de subte: Carlos Pellegrini (Línea B), Diagonal Norte (Línea C) y 9 de Julio (Línea D). Las tres están comunicadas bajo tierra y puede pagar el pasaje con la tarjeta SUBE o utilizar los lectores habilitados para pagos con tarjeta bancaria, dispositivos NFC o código QR.'
   - q: ¿Se puede entrar en el Obelisco?
-    a: Por lo general, no. El interior suele estar cerrado al público, así que lo mejor es contemplarlo desde fuera, ya sea desde la plaza, desde las medianas o desde las avenidas que llegan hasta él.
+    a: Sí. Desde 2025, el Mirador Obelisco, situado en la cima, está abierto al público de domingo a miércoles de 9:00 a 21:00 y de jueves a sábado de 9:00 a 23:45. Las entradas se venden por internet. Hay que subir ocho escalones para llegar al ascensor y, al salir, otros 35 por una escalera de caracol, por lo que el mirador no es accesible para personas en silla de ruedas. No se admite a menores de cuatro años.
   - q: ¿Cuánto tiempo conviene dedicar al Obelisco?
     a: Con unos 20–30 minutos hay tiempo de sobra para sacar fotos y leer las inscripciones de la base. La mayoría de los visitantes aprovecha para recorrer los teatros y pizzerías de Corrientes, acercarse al Teatro Colón, a pocas cuadras hacia el norte, o bajar por la Diagonal Norte hasta la Plaza de Mayo.
   - q: ¿Cuál es el mejor momento para ver el Obelisco?
@@ -28,7 +28,7 @@ El fuste, liso y de tono claro, mide unos 67 metros y tiene una pequeña ventana
 
 Se inauguró en 1936. La ciudad lo encargó para conmemorar el cuarto centenario de la primera fundación de Buenos Aires, obra de Pedro de Mendoza en 1536. Lo proyectó el arquitecto modernista Alberto Prebisch y se levantó a una velocidad asombrosa: bastaron unas pocas semanas, algo de lo que los porteños todavía se enorgullecen.
 
-Está revestido de piedra blanca de Córdoba, provincia del interior del país. Si rodea por completo la base, descubrirá inscripciones en sus caras, cada una dedicada a un momento fundacional:
+El revestimiento original de piedra caliza blanca de Córdoba, provincia del interior del país, se sustituyó por un revoque en 1939. Si rodea por completo la base, descubrirá inscripciones en sus caras, cada una dedicada a un momento fundacional:
 
 - La primera fundación de la ciudad, a cargo de Mendoza, en 1536
 - La segunda y definitiva, obra de Juan de Garay, en 1580
@@ -45,7 +45,7 @@ Lo más práctico es ir en subte. Justo debajo de la plaza hay un nudo de combin
 - **Línea C**: estación Diagonal Norte
 - **Línea D**: estación 9 de Julio
 
-Como las estaciones están comunicadas bajo tierra, es uno de los puntos de transbordo más sencillos de la ciudad. Necesitará una tarjeta SUBE, la misma que se usa en los autobuses urbanos y en el Metrobus, que tiene sus propias paradas muy cerca, en el bulevar central de la 9 de Julio.
+Como las estaciones están comunicadas bajo tierra, es uno de los puntos de transbordo más sencillos de la ciudad. Puede usar una tarjeta SUBE, la misma que se usa en los autobuses urbanos y en el Metrobus, o pagar con una tarjeta bancaria, un dispositivo NFC o un código QR en los lectores habilitados en todas las estaciones de subte. El Metrobus tiene sus propias paradas muy cerca, en el bulevar central de la 9 de Julio.
 
 Cruzar la 9 de Julio a pie suele llevar más de un ciclo de semáforo. Los vecinos no intentan atravesarla de una sola carrera, sino que esperan en las medianas entre un tramo y otro. Conviene hacer lo mismo, aunque parezca que el siguiente semáforo está cerca.
 
@@ -63,10 +63,10 @@ Cuando los porteños necesitan un punto de encuentro que nadie pueda confundir, 
 
 - **Precise la esquina.** «En el Obelisco» abarca una plaza enorme, así que conviene acordar un lado concreto, por ejemplo el de Corrientes, frente a los teatros.
 - **Saque las fotos desde las medianas o las aceras**, nunca desde la calzada. La mejor toma frontal se consigue mirando a lo largo de Corrientes o de la 9 de Julio, desde las isletas de los pasos peatonales mientras el semáforo está en rojo.
-- **No cuente con entrar.** El interior suele estar cerrado al público, y el estrecho acceso por dentro del fuste no forma parte de ninguna visita habitual.
+- **Reserve por internet la visita al mirador.** El Mirador Obelisco abre de domingo a miércoles de 9:00 a 21:00 y de jueves a sábado de 9:00 a 23:45. La visita dura unos 20 minutos. El ascensor no llega hasta la cima, así que tendrá que subir los últimos 35 escalones por una escalera de caracol.
 - **Vigile sus pertenencias.** Al ser uno de los rincones más visitados de la ciudad, siempre hay muchos turistas, y un bolso abierto sobre un banco es una presa fácil.
 
-No hay colas, ni entradas, ni vallas, así que puede acercarse a cualquier hora. A primera hora de la mañana logrará las fotos más limpias y con menos gente en el encuadre, aunque el tránsito no se detiene nunca.
+Para verlo desde fuera no necesita entrada y puede acercarse a cualquier hora. A primera hora de la mañana logrará las fotos más limpias y con menos gente en el encuadre, aunque el tránsito no se detiene nunca.
 
 ## Pizza y marquesinas en Corrientes
 

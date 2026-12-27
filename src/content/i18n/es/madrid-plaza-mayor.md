@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: madrid-plaza-mayor
-srcHash: 'd612fab6de60'
+srcHash: 'd030959299bd'
 title: 'Plaza Mayor: Guía de viaje de Madrid'
 description: 'La Plaza Mayor es la gran plaza porticada del siglo XVII de Madrid, en el distrito de Centro, a cinco minutos a pie al sur de la Puerta del Sol: merece la pena por su arquitectura y la estatua ecuestre de Felipe III, pero conviene comer en otro sitio, ya que los cafés de los soportales tienen precios pensados para turistas.'
 quickAnswer: 'La Plaza Mayor es la gran plaza porticada del siglo XVII de Madrid, en el distrito de Centro, a cinco minutos a pie al sur de la Puerta del Sol: merece la pena por su arquitectura y la estatua ecuestre de Felipe III, pero conviene comer en otro sitio, ya que los cafés de los soportales tienen precios pensados para turistas. Ve a primera hora de la mañana o después del anochecer para verla sin aglomeraciones; al mediodía está abarrotada.'
@@ -28,7 +28,7 @@ En el centro se alza una estatua ecuestre de bronce de Felipe III, el rey que or
 
 La plaza se encuentra en Madrid Centro, más o menos a medio camino entre la Puerta del Sol y el Mercado de San Miguel. El metro más cercano es Sol (Líneas 1, 2 y 3); desde allí es un paseo llano de cinco minutos por la Calle Mayor o por la Calle de Postas. Ópera (Líneas 2 y 5) funciona casi igual de bien si vienes desde el lado del Palacio Real, unos siete minutos a pie por la Calle de Arenal.
 
-No hay aparcamiento propio en la plaza, y conducir hasta este casco peatonal supone más complicaciones de las que merece la pena: casi todo el mundo llega en transporte público o caminando desde su hotel.
+En la propia plaza hay un aparcamiento municipal con accesos peatonales en la Calle Zaragoza y la Calle Arco del Triunfo, pero no merece la pena complicarse la vida conduciendo hasta esta zona peatonal del centro. Casi todo el mundo llega en transporte público o caminando desde su hotel.
 
 ## Qué ver y hacer
 

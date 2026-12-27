@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: palermo-quattro-canti
-srcHash: 'f170d73b584a'
+srcHash: '52e1f8abe951'
 title: 'Quattro Canti: guía de viaje de Palermo (4,7★)'
 description: 'Quattro Canti se encuentra en el cruce exacto de las dos calles principales más antiguas de Palermo, Via Maqueda y Via Vittorio Emanuele, justo donde se unen los cuatro barrios históricos del casco antiguo. 4,7★ (31.746 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Quattro Canti se encuentra en el cruce exacto de las dos calles principales más antiguas de Palermo, Via Maqueda y Via Vittorio Emanuele, justo donde se unen los cuatro barrios históricos del casco antiguo. Está abierto todo el día, todos los días, sin entrada ni verja, aunque el momento más tranquilo para contemplar de verdad las tallas es entre las 7:00 y las 9:00, antes de que lleguen los grupos turísticos y el tráfico se intensifique. Basta con dedicarle entre diez y quince minutos a pie, algo más si se añade la cercana fuente de Piazza Pretoria, a solo una manzana.
 faq:
   - q: ¿Qué es exactamente Quattro Canti y dónde se encuentra?
-    a: Se trata de un cruce barroco de planta octogonal, cuyo nombre oficial es Piazza Villena, donde se cortan las dos calles históricas principales de Palermo, Via Maqueda y Via Vittorio Emanuele, en pleno centro del casco antiguo. Cada una de sus cuatro esquinas curvas alberga, en niveles superpuestos, una fuente, la estatua de un virrey y la de una santa patrona.
+    a: Se trata de un cruce barroco de planta octogonal, cuyo nombre oficial es Piazza Villena, donde se cortan las dos calles históricas principales de Palermo, Via Maqueda y Via Vittorio Emanuele, en pleno centro del casco antiguo. Cada una de sus cuatro esquinas curvas alberga, en niveles superpuestos, una fuente que representa un río y las estatuas de una estación del año, un rey español y una santa patrona.
   - q: ¿Hay que pagar entrada o existe un horario fijo?
     a: No. Es un cruce de calles abierto, sin verja ni entrada, accesible las 24 horas de todos los días.
   - q: ¿Cuándo conviene visitarlo para evitar las aglomeraciones?
@@ -18,11 +18,11 @@ faq:
     a: Piazza Pretoria, con su gran fuente, está a una manzana de distancia; la Cattedrale di Palermo queda a un corto paseo hacia el oeste, y el barrio del mercado de la Vucciria se encuentra a pocos minutos hacia el norte, ideal para parar a comer después.
 ---
 
-Basta con colocarse en el punto donde Via Maqueda se cruza con Via Vittorio Emanuele para estar, literalmente, en la costura misma de Palermo. Este cruce, cuyo nombre oficial es Piazza Villena pero que todo el mundo conoce como Quattro Canti, los "Cuatro Rincones", se abrió a través de la ciudad medieval a finales del siglo XVI con un propósito muy concreto: dividirla en cuatro barrios administrativos: Kalsa, Albergheria, Capo y Vucciria. Cada dirección hacia la que se mire corresponde a un barrio distinto.
+Basta con colocarse en el punto donde Via Maqueda se cruza con Via Vittorio Emanuele para estar, literalmente, en la costura misma de Palermo. Este cruce, cuyo nombre oficial es Piazza Villena pero que todo el mundo conoce como Quattro Canti, los "Cuatro Rincones", surgió con la apertura de Via Maqueda en 1600, que dividió la ciudad medieval en los cuatro barrios administrativos de Kalsa, Albergheria, Capo y Loggia. Cada dirección hacia la que se mire corresponde a un barrio distinto.
 
 ## Qué se ve realmente al llegar
 
-Las cuatro esquinas son cóncavas y están organizadas en tres niveles de piedra tallada, de modo que todo el cruce parece más un escenario al aire libre que una simple encrucijada. En el nivel inferior de cada esquina hay una fuente con una estatua reclinada que representa una de las cuatro estaciones. En el nivel intermedio aparece un virrey español de la época de dominio siciliano. En el nivel superior se encuentra una santa, una de las cuatro patronas de Palermo: Cristina, Ninfa, Oliva y Ágata.
+Las cuatro esquinas son cóncavas y están organizadas en cuatro niveles de piedra tallada, de modo que todo el cruce parece más un escenario al aire libre que una simple encrucijada. En el nivel inferior de cada esquina hay una fuente que representa uno de los cuatro ríos. Encima se encuentra una estatua que representa una de las cuatro estaciones. En el siguiente nivel aparece un rey español. En el nivel superior se encuentra una santa, una de las cuatro patronas de Palermo: Cristina, Ninfa, Oliva y Ágata.
 
 Conviene mirar hacia arriba antes que a los lados: los detalles están tallados a la altura de un piso completo sobre la calle, algo que pasa fácilmente desapercibido si solo se presta atención a los escaparates y al tráfico.
 
@@ -56,11 +56,11 @@ Quattro Canti no cierra nunca, pero eso también significa que nunca queda del t
 
 La franja tranquila, tanto entre semana como en fin de semana, va de 7:00 a 9:00. A esa hora los comercios de alrededor todavía tienen las persianas bajadas, las estatuas reciben una luz suave y directa, y es posible quedarse en el centro del cruce el tiempo suficiente para girar y observar con calma las cuatro esquinas sin que la multitud lo arrastre a uno.
 
-Si solo se dispone de una visita, lo ideal es venir temprano una vez y regresar otra vez después del anochecer: las tallas iluminadas de noche ofrecen un efecto mucho más plano y distinto al que tiene la misma piedra a las 7:00 de la mañana.
+Si se puede venir dos veces, lo ideal es venir una vez temprano y regresar después del anochecer. Bajo la luz de los focos, las tallas adquieren un dramatismo completamente distinto al de la misma piedra a las 7:00 de la mañana, con un relieve menos marcado.
 
 ## Cómo interpretar la esquina en la que uno se encuentra
 
-Los habitantes de Palermo siguen usando los nombres de los barrios, Kalsa, Albergheria, Capo, Vucciria, como referencia habitual para dar indicaciones, tal como un neoyorquino diría "uptown". Si se pregunta hacia dónde queda el mercado, es tan probable que un palermitano señale hacia "Vucciria" como que mencione el nombre de una calle.
+Los habitantes de Palermo siguen usando los nombres de los barrios, Kalsa, Albergheria, Capo y Loggia, como referencia habitual para dar indicaciones, tal como un neoyorquino diría "uptown". Vucciria es la zona del mercado dentro del barrio de Loggia. Si se pregunta hacia dónde queda el mercado, es tan probable que un palermitano señale hacia "Vucciria" como que mencione el nombre de una calle.
 
 No existe sistema de colas, taquilla ni ninguna norma especial de comportamiento más allá del sentido común callejero: hay que prestar atención al tráfico, ya que coches y motocicletas siguen usando este cruce con normalidad, y conviene no quedarse plantado en medio para hacer una foto si se acerca una Vespa. Los locales cruzan rápido y en diagonal, mientras que los visitantes tienden a dar vueltas más despacio, lo cual no supone ningún problema siempre que se mantengan en el borde exterior del cruce.
 

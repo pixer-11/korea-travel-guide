@@ -84,41 +84,25 @@ quickAnswer: >-
   longer if you fold in the connecting Piazza Pretoria fountain one block away.
 faq:
   - q: What exactly is Quattro Canti and where is it?
-    a: >-
-      It's a Baroque octagonal intersection, officially Piazza Villena, where
-      Palermo's two main historic streets, Via Maqueda and Via Vittorio
-      Emanuele, cross in the old city centre. Each of its four curved corners
-      has a fountain, a viceroy statue and a patron saint statue stacked in
-      tiers.
+    a: It's a Baroque octagonal intersection, officially Piazza Villena, where Palermo's two main historic streets, Via Maqueda and Via Vittorio Emanuele, cross in the old city centre. Each of its four curved corners has a river fountain and statues of a season, a Spanish king and a patron saint stacked in tiers.
   - q: Is there an entry fee or set opening hours?
-    a: >-
-      No. It's an open street intersection with no gate or ticket, accessible 24
-      hours every day.
+    a: No. It's an open street intersection with no gate or ticket, accessible 24 hours every day.
   - q: When is it quietest to visit?
-    a: >-
-      Both weekdays and weekends, the calmest window is 7am to 9am, before shops
-      open and crowds build. Try to avoid 11am to 11pm on weekends, when it's
-      busiest.
+    a: Both weekdays and weekends, the calmest window is 7am to 9am, before shops open and crowds build. Try to avoid 11am to 11pm on weekends, when it's busiest.
   - q: How long should I spend here?
-    a: >-
-      Ten to fifteen minutes covers a proper look at all four corners. Most
-      visitors fold it into a longer walk toward Piazza Pretoria and the
-      Cattedrale di Palermo, which are both within a couple minutes on foot.
+    a: Ten to fifteen minutes covers a proper look at all four corners. Most visitors fold it into a longer walk toward Piazza Pretoria and the Cattedrale di Palermo, which are both within a couple minutes on foot.
   - q: What's nearby worth combining with a visit?
-    a: >-
-      Piazza Pretoria and its large fountain are one block away, the Cattedrale
-      di Palermo is a short walk west, and the Vucciria market quarter is a few
-      minutes north for a follow-on lunch stop.
+    a: Piazza Pretoria and its large fountain are one block away, the Cattedrale di Palermo is a short walk west, and the Vucciria market quarter is a few minutes north for a follow-on lunch stop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-18'
+updatedDate: '2026-12-28'
 ---
 
-Stand in the middle of Via Maqueda where it crosses Via Vittorio Emanuele and you are standing on the seam of Palermo itself. This intersection, officially Piazza Villena but known to everyone as Quattro Canti, the "Four Corners", was cut through the medieval city in the late 1500s specifically to divide it into four administrative quarters: Kalsa, Albergheria, Capo and Vucciria. Every direction you turn, you're looking down a different neighbourhood.
+Stand in the middle of Via Maqueda where it crosses Via Vittorio Emanuele and you are standing on the seam of Palermo itself. This intersection, officially Piazza Villena but known to everyone as Quattro Canti, the "Four Corners", was created when Via Maqueda opened in 1600, dividing the medieval city into the four administrative quarters of Kalsa, Albergheria, Capo and Loggia. Every direction you turn, you're looking down a different neighbourhood.
 
 ## What you're actually looking at
 
-Each of the four corners is curved concave and stacked in three tiers of carved stone, so the whole intersection reads like an open-air stage set rather than a crossroads. The bottom tier on each corner holds a fountain with a reclining statue representing one of the four seasons. The middle tier has a Spanish viceroy from the era of Sicilian rule. The top tier holds a female saint, one of Palermo's four patronesses: Christina, Ninfa, Oliva and Agata.
+Each of the four corners is curved concave and stacked in four tiers of carved stone, so the whole intersection reads like an open-air stage set rather than a crossroads. The bottom tier on each corner holds a fountain representing one of four rivers. Above it is a statue representing one of the four seasons. The next tier has a Spanish king. The top tier holds a female saint, one of Palermo's four patronesses: Christina, Ninfa, Oliva and Agata.
 
 Look up before you look around. The detail is carved a full storey above street level, easy to miss if you're only scanning shopfronts and traffic.
 
@@ -148,13 +132,13 @@ Quattro Canti never closes, but that also means it never truly empties out eithe
 
 The quiet window, on both weekdays and weekends, runs 7am to 9am. At that hour the shutters on the surrounding shops are still down, the statues get soft direct light, and you can stand in the centre of the crossing long enough to actually turn and read all four corners without being swept along by the crowd.
 
-If you can only come once, come once early and once again after dark; the carvings floodlit at night have a completely different, flatter drama to them than the same stone at 7am.
+If you can come twice, come once early and once again after dark. The floodlit carvings have a completely different, flatter drama to them than the same stone at 7am.
 
 ## Reading the corner you're standing on
 
-Locals still use the quarter names, Kalsa, Albergheria, Capo, Vucciria, as everyday shorthand for direction, the way a New Yorker says "uptown." Ask which way the market is and a Palermitano is as likely to point toward "Vucciria" as to name a street.
+Locals still use the quarter names, Kalsa, Albergheria, Capo and Loggia, as everyday shorthand for direction, the way a New Yorker says "uptown." Vucciria is the market area inside Loggia. Ask which way the market is and a Palermitano is as likely to point toward "Vucciria" as to name a street.
 
-There's no queue system, no ticket booth and no real etiquette to learn here beyond ordinary street sense: mind the traffic, since cars and scooters still use this as a live intersection, and don't stand mid-crossing for a photo if a Vespa is bearing down on you. Locals cut through fast and diagonally; visitors tend to circle slowly, which is fine, just keep to the outer edge of the crossing when you do.
+There's no queue system, no ticket booth and no real etiquette to learn here beyond ordinary street sense: mind the traffic, since cars and scooters still use this as a live intersection, and don't stand mid-crossing for a photo if a Vespa is bearing down on you. Locals cut through fast and diagonally, while visitors tend to circle slowly. That's fine, but keep to the outer edge of the crossing when you do.
 
 ## Combine it with a proper walk, not just a photo stop
 

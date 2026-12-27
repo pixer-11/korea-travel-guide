@@ -23,25 +23,27 @@ gallery:
 place:
   id: ChIJLSea6ooWEDERjUGwVxGoqz4
   name: Angkor Wat
-  address: 'Krong Siem Reap, Cambodia'
+  address: Krong Siem Reap, Cambodia
   rating: 4.8
   userRatingsTotal: 44238
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=4515887843808133517&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=4515887843808133517&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 13.4124693
   lng: 103.8669857
   phone: +855 63 765 577
+  openingHours:
+    - 'Monday: 5:00 AM – 5:30 PM'
+    - 'Tuesday: 5:00 AM – 5:30 PM'
+    - 'Wednesday: 5:00 AM – 5:30 PM'
+    - 'Thursday: 5:00 AM – 5:30 PM'
+    - 'Friday: 5:00 AM – 5:30 PM'
+    - 'Saturday: 5:00 AM – 5:30 PM'
+    - 'Sunday: 5:00 AM – 5:30 PM'
+  hoursSource: https://apsaraauthority.gov.kh/2021/06/14/angkor-wat/
 tags:
   - siem reap
   - Angkor Wat
-quickAnswer: >-
-  Angkor Wat rewards an early start: arrive before sunrise (gates open at 5am)
-  to beat both the heat and the tour-bus crowds, and budget at least half a day
-  inside the complex. A one-day pass covers just Angkor Wat plus a few nearby
-  temples, so most visitors buy a three-day pass to also see Bayon and Ta Prohm.
-  This is Cambodia's most visited site, so plan around the crowds rather than
-  expecting solitude.
+quickAnswer: 'Angkor Wat rewards an early start: arrive before sunrise (gates open at 5am) to beat both the heat and the tour-bus crowds, and budget at least half a day inside the complex. A one-day pass covers Angkor Wat, Bayon and Ta Prohm if you visit all three on the same day. This is Cambodia''s most visited site, so plan around the crowds rather than expecting solitude.'
 faq:
   - q: How much does it cost to visit Angkor Wat?
     a: 'Tickets are sold as passes: a one-day pass, a three-day pass, or a seven-day pass, priced in USD. Prices have changed over the years, so confirm current rates at the official Angkor Enterprise ticket office before you go.'
@@ -55,7 +57,7 @@ faq:
     a: Yes, shoulders and knees must be covered, especially to climb to the upper central sanctuary, and guards do enforce it at the stairs.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-24'
+updatedDate: '2026-12-28'
 ---
 ## Why go
 
@@ -67,7 +69,7 @@ Then you come for the detail. Half a kilometer of bas-relief carvings wraps the 
 
 Angkor Wat sits about 6 kilometers north of Siem Reap town, roughly a 15-20 minute ride. Most visitors hire a tuk-tuk driver for the day since the wider Angkor Archaeological Park spreads over hundreds of square kilometers.
 
-Tickets are sold only at the official Angkor Enterprise counter on the road toward the temples, not at the gate itself. Bring your passport, photos are taken on-site for your pass. A one-day pass covers Angkor Wat itself, but a three-day or seven-day pass makes far more sense once you factor in Bayon, Ta Prohm, and Banteay Srei.
+You can buy tickets at the Angkor Enterprise counter on the road toward the temples, on its website or mobile app, at self-service kiosks or through your tour guide. Bring your passport. Only three-day and seven-day passes require a photo. A one-day pass covers Angkor Wat, Bayon and Ta Prohm, but a three-day or seven-day pass makes sense if you want to spread your visits over several days.
 
 ## What to see inside
 
@@ -78,11 +80,11 @@ Budget at least half a day for the core complex. Highlights to prioritize:
 - The library buildings and cruciform terrace just past the main entrance
 - The reflecting pools on the northwest side, the classic sunrise photo spot
 
-Wear something that covers shoulders and knees. This is an active religious site, and guards do turn people away at the upper level.
+Wear something that covers shoulders and knees. This is an active religious site, and guards do turn people away at the upper level. Children under 12 and pregnant visitors cannot climb to the upper sanctuary.
 
 ## When to go
 
-Angkor Wat opens early, and the sunrise crowd gathers well before the sky lightens. If you want the classic reflection shot, arrive well before sunrise and stake out a spot at the left-hand pool.
+Angkor Wat opens from 5am to 5:30pm, and the sunrise crowd gathers well before the sky lightens. The Bakan upper sanctuary opens from 7:40am to 5pm and closes on Buddhist holy days. If you want the classic reflection shot, arrive well before sunrise and stake out a spot at the left-hand pool.
 
 Midday sun is brutal from around 11am to 2pm, with little shade inside the complex. Late afternoon, from around 4pm onward, is quieter and cooler, though the light inside the towers fades fast.
 
@@ -93,10 +95,10 @@ Dry season (November to March) brings the biggest crowds but the most reliable w
 Angkor Wat draws huge numbers of visitors year-round, so the smart move is working around the crowds rather than hoping to avoid them entirely.
 
 - Buy your pass the afternoon before at the ticket counter. It's open into the evening and saves a pre-dawn queue
-- Skip the packed reflecting-pool sunrise and instead enter through the west gate, walk straight to the central towers, and watch the light hit the sanctuary from inside, far fewer people bother
+- Skip the packed reflecting-pool sunrise. Enter through the west gate and walk the outer galleries while far fewer people are there, then climb to the Bakan when it opens at 7:40am
 - Pay your tuk-tuk driver in US dollars, cash, in small bills; card payment isn't standard for informal transport
 - Tip guides and drivers modestly at the end of the day rather than upfront
-- Remove shoes before climbing to the upper sanctuary, and keep voices low near monks or active prayer areas, this remains a working Buddhist site, not a museum
+- Remove shoes before climbing to the upper sanctuary and keep voices low near monks or active prayer areas. This remains a working Buddhist site, not a museum
 
 The most common tourist mistake is treating Angkor Wat as a quick photo stop. It rewards a slow, full morning, ideally paired with Angkor Thom's Bayon temple in the same trip since they're only about a 20-minute drive apart.
 

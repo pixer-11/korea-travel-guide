@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: singapore-lau-pa-sat
-srcHash: '28b5d3e98922'
+srcHash: '77c9ea850aad'
 title: 'Lau Pa Sat: dónde comer en Singapur'
 description: Lau Pa Sat es el mercado victoriano octogonal de hierro fundido en 18 Raffles Quay, en el CBD, a cinco minutos a pie de la estación MRT Raffles Place (salidas G o H) o Downtown.
-quickAnswer: Lau Pa Sat es el mercado victoriano octogonal de hierro fundido en 18 Raffles Quay, en el CBD, a cinco minutos a pie de la estación MRT Raffles Place (salidas G o H) o de la estación MRT Downtown (salida A). Ve a almorzar entre semana antes del mediodía para evitar a la multitud de oficinistas, o después de las 9pm, cuando Boon Tat Street cierra al tráfico y se convierte en una calle de satay al aire libre. Ten en cuenta que la mayoría de los puestos aceptan efectivo o PayNow/código QR móvil, y calcula entre 45 y 75 minutos para comer con calma.
+quickAnswer: Lau Pa Sat es el mercado victoriano octogonal de hierro fundido en 18 Raffles Quay, en el CBD, a cinco minutos a pie de la estación MRT Raffles Place (salidas G o H) o de la estación MRT Downtown (salida A). Ve a almorzar entre semana antes del mediodía para evitar a la multitud de oficinistas, o ven a disfrutar de Satay Street en Boon Tat Street a partir de las 7pm entre semana o de las 3pm los fines de semana. Ten en cuenta que la mayoría de los puestos aceptan efectivo o PayNow/código QR móvil, y calcula entre 45 y 75 minutos para comer con calma.
 faq:
   - q: ¿Cómo llego a Lau Pa Sat en MRT?
     a: Toma la estación MRT Raffles Place (líneas North-South/East-West), salida G o H, y camina unos cinco minutos por Cross Street o Church Street. La estación MRT Downtown (línea Downtown), salida A, queda igual de cerca.
   - q: ¿Cuál es el mejor momento para visitar y evitar las multitudes?
-    a: Evita el almuerzo entre semana, de 11:30am a 2pm, cuando el CBD se vuelca en los puestos de comida. Ve justo antes del mediodía, a media tarde, o espera a que pase la hora punta del almuerzo.
+    a: Evita el almuerzo entre semana, de 11:30am a 2pm, cuando el CBD se vuelca en los puestos de comida. Ve antes de las 11:30am o espera hasta después de las 2pm, cuando ya ha pasado la hora punta del almuerzo.
   - q: ¿Satay Street forma parte de Lau Pa Sat?
-    a: Es el tramo de Boon Tat Street justo al lado del mercado, cerrado al tráfico por las noches (normalmente desde las 7pm aproximadamente) para que los vendedores de satay puedan asar al aire libre; es una experiencia separada pero contigua al salón cubierto.
+    a: Es el tramo de Boon Tat Street justo al lado del mercado que se cierra al tráfico para que los vendedores de satay puedan asar sus brochetas al aire libre junto al salón cubierto. Satay Street abre de 7pm a 3am entre semana y de 3pm a 3am los fines de semana.
   - q: ¿Cuánto tiempo debo reservar para la visita?
     a: Entre 45 y 75 minutos alcanza para comer bien, con tiempo de recorrer los puestos primero y decidir. Si piensas hacer tanto el salón cubierto como Satay Street, calcula cerca de dos horas.
   - q: ¿Puedo pagar con tarjeta?
@@ -30,7 +30,7 @@ A la hora del almuerzo, el ruido es una muralla — cuchillas sobre tablas de co
 
 Aquí vienes por los clásicos de los puestos callejeros ("hawker") preparados en gran volumen: arroz con pollo hainanés, char kway teow ennegrecido en un wok bien curado, tortilla de ostras, laksa, "carrot cake" (la versión salada de nabo, frito con huevo y rábano encurtido), y Hokkien mee con su intenso aroma a caldo de camarón. También hay puestos internacionales (indios, japoneses, parrillas occidentales) que reflejan la variedad de antojos de los oficinistas del CBD.
 
-Pero el verdadero atractivo, y la razón por la que la gente organiza toda una noche alrededor de esta cuadra en particular, es Satay Street: al caer la noche, Boon Tat Street, en el flanco sur del mercado, cierra a los autos, y los puestos de satay sacan braseros de carbón directamente al asfalto, abanicando brochetas de pollo, res y cordero sobre fuego abierto, servidas con salsa de maní, ketupat, cebolla cruda y pepino.
+Pero el verdadero atractivo, y la razón por la que la gente organiza toda una noche alrededor de esta cuadra en particular, es Satay Street. Boon Tat Street, en el flanco sur del mercado, se cierra al tráfico de autos y los vendedores de satay sacan los braseros de carbón directamente al asfalto, donde avivan las brasas con abanicos mientras asan a fuego abierto las brochetas de pollo, res y cordero, que se sirven con salsa de maní, ketupat, cebolla cruda y pepino.
 
 ## Cómo llegar
 
@@ -40,7 +40,7 @@ Si vienes desde Marina Bay Sands o el paseo marítimo, es una agradable caminata
 
 ## Cuándo ir
 
-El almuerzo aquí, aproximadamente de 11:30am a 2pm entre semana, es la hora de mayor aglomeración. Los oficinistas se vuelcan desde las torres circundantes y los puestos agotan sus platos populares rápidamente. Si quieres realmente sentarte sin dar vueltas buscando mesa, apunta a justo antes del mediodía o después de las 2pm. La cena es más tranquila dentro del salón, pero Satay Street realmente no cobra vida hasta alrededor de las 7–8pm, y se extiende hasta bien entrada la noche, especialmente los fines de semana, cuando atrae una mezcla de turistas, locales y gente que sale de la oficina a tomar algo.
+El almuerzo aquí, aproximadamente de 11:30am a 2pm entre semana, es la hora de mayor aglomeración. Los oficinistas se vuelcan desde las torres circundantes y los puestos agotan sus platos populares rápidamente. Si quieres sentarte sin dar vueltas buscando mesa, intenta llegar antes de las 11:30am o después de las 2pm. La cena es más tranquila dentro del salón, mientras que Satay Street abre de 7pm a 3am entre semana y de 3pm a 3am los fines de semana, cuando se mezclan turistas, locales y gente que sale de la oficina a tomar algo.
 
 ## Cómo visitarlo como un local
 

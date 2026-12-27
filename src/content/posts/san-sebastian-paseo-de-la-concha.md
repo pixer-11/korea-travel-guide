@@ -59,7 +59,7 @@ faq:
     a: Monte Urgull and its castle at the eastern end, Isla de Santa Clara just offshore, Ondarreta beach and the Peine del Viento sculptures at the western end, and the funicular up Monte Igueldo beyond that.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-16'
+updatedDate: '2026-12-28'
 ---
 
 ## Why this promenade matters
@@ -70,11 +70,11 @@ The wrought-iron streetlamps and the double-globe railings along the barandilla 
 
 ## What you'll actually see and do
 
-Walking east to west, you start near the Old Town and Alderdi Eder gardens, pass the grand facade of the Hotel María Cristina's neighborhood, and continue along a wide tiled walkway separating the road from the beach. Beach clubs (balnearios) built into the retaining wall once let Belle Époque bathers change without crossing the promenade; some of those arched structures still stand as cafés and lifeguard posts.
+Walking east to west, you start near the Old Town and Alderdi Eder gardens and continue along a wide tiled walkway separating the road from the beach. Beach clubs (balnearios) built into the retaining wall once let Belle Époque bathers change without crossing the promenade; some of those arched structures still stand as cafés and lifeguard posts.
 
-Midway you'll hit the ornate Puente María Cristina area and views straight across to Santa Clara island. Rent a small boat in summer or just watch the ferries that occasionally run out to it. Keep going and the promenade narrows toward Ondarreta beach, backed by pine-covered slopes and the Peine del Viento (Wind Comb) sculptures by Eduardo Chillida further along the rocks, worth the extra 15 minutes if you have them.
+Midway you'll have views straight across to Santa Clara island. Rent a small boat in summer or just watch the ferries that occasionally run out to it. Keep going and the promenade narrows toward Ondarreta beach, backed by pine-covered slopes and the Peine del Viento (Wind Comb) sculptures by Eduardo Chillida further along the rocks, worth the extra 15 minutes if you have them.
 
-Along the whole route, function benches, a dedicated cycling/skating lane, and low walls perfect for sitting with an ice cream make it as much a local artery as a sight.
+Along the whole route, benches, a dedicated cycling and skating lane, and low walls perfect for sitting with an ice cream make it as much a local artery as a sight.
 
 ## Getting there
 
@@ -84,10 +84,10 @@ The promenade runs along the city's edge, so there's no single entrance. You joi
 
 Early morning (before 9am) gives you flat light on the water and a promenade shared mainly with joggers and swimmers doing laps in the bay. Sunset is the other prime window, when the sky over the bay's mouth turns orange and the streetlamps start to glow against the darkening water. This is when the crowd thickens, especially in summer.
 
-Midday in July and August brings the heaviest tourist and beach-day traffic, with the walkway packed shoulder to shoulder between the Old Town and the first beach access points. Outside summer, the promenade is genuinely pleasant even in light rain, the wide balustrade and covered arcades near the old bathhouses give some shelter.
+Midday in July and August brings the heaviest tourist and beach-day traffic, with the walkway packed shoulder to shoulder between the Old Town and the first beach access points. Outside summer, the promenade is genuinely pleasant even in light rain. The wide balustrade and covered arcades near the old bathhouses give some shelter.
 
 ## How to visit like a local
 
-Because this is a famous, well-visited stretch rather than a secret spot, the smartest move is timing, not discovery. Walk it early morning or after 8pm in summer to avoid the thickest tour-group traffic, locals doing their daily paseo or swim favor those hours too. There's nothing to pay and nothing to book: you just walk on. If you want to swim, look for the changing rooms and showers built into the old balneario structures rather than paying for a private beach club.
+Because this is a famous, well-visited stretch rather than a secret spot, the smartest move is timing, not discovery. Walk it early in the morning or after 8pm in summer to avoid the thickest tour-group traffic. Locals doing their daily paseo or swim favour those hours too. There's nothing to pay and nothing to book: you just walk on. If you want to swim, look for the changing rooms and showers built into the old balneario structures rather than paying for a private beach club.
 
 Cyclists and skaters use a marked lane on the sea side, so keep to the outer path if you're on foot with kids. The biggest mistake visitors make is treating La Concha as a quick photo stop from one bench. The real reward is walking the full arc, from the harbor end to Ondarreta, so you feel the curve of the bay rather than just seeing a slice of it.

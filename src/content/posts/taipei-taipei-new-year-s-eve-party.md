@@ -39,7 +39,7 @@ faq:
   - q: Which metro station is closest to the countdown?
     a: Taipei City Hall Station on the Blue Line (BL18) is about six minutes' walk away, and Taipei 101/World Trade Center on the Red Line (R03) about seven, but both get packed. The city suggests Sun Yat-Sen Memorial Hall (BL17, about 12 minutes) or Xiangshan (R02, about 15 minutes) instead.
   - q: Do you need a ticket for City Hall Square?
-    a: 'No. The square is free and standing-only. Only the rock zone in front of the stage needs a pass: a limited number go to guests who stay at partner hotels between December 7 and 25, and some tour packages include one.'
+    a: No. The square is free and standing-only. Only the rock zone in front of the stage needs a pass. A limited number went to people who registered by name after a stay at a partner hotel between December 7 and 25, and some tour packages include one.
   - q: Where is the best place to watch the Taipei 101 fireworks?
     a: City Hall Square gives you the concert and the tower together. For a view from above, the city suggests Hushan's 120 Highland or Baoshan Peak, which face Taipei 101 and draw fewer people than Xiangshan (Elephant Mountain). On Xiangshan the steps fill up hours before midnight.
   - q: How do people get home after midnight?
@@ -66,12 +66,12 @@ Three smaller stages play from 21:00 to 00:30, and any of them is a good plan B 
 
 Every sensible route is underground. From 19:00 cars may leave the blocks around the square but not enter them, and from 20:00 to 03:00 the streets are shut to traffic altogether. Taipei City Hall Bus Station takes no passengers from 19:00 to 04:00, and YouBike stations nearby are switched off from 17:00 to 01:00.
 
-- **Taipei City Hall Station** (Bannan Line, Blue, BL18) is the closest stop, about six minutes on foot, and the most crowded. Its underground passage closes at 21:00.
-- **Sun Yat-Sen Memorial Hall Station** (BL17) is one stop west, about 12 minutes on foot. The city suggests getting off here instead.
-- **Taipei 101/World Trade Center Station** (Tamsui-Xinyi Line, Red, R03) puts you at the foot of the tower, seven minutes from the square. It gets just as packed.
+- **Taipei City Hall Station** (Bannan Line, Blue, BL18) is the closest stop, about six minutes on foot, and the most crowded. The gate from Exit 2 into the bus station shuts at 21:30, and the passages into the department stores at 22:00.
+- **Sun Yat-Sen Memorial Hall Station** (BL17) is one stop west, about 12 minutes on foot. The city suggests getting off here instead. Exit 3 closes at midnight.
+- **Taipei 101/World Trade Center Station** (Tamsui-Xinyi Line, Red, R03) puts you at the foot of the tower, seven minutes from the square. It gets just as packed, and Exit 4 closes at 22:00.
 - **Xiangshan Station** (R02) is one stop further along the Red Line, about 15 minutes on foot. The city suggests it to Red Line passengers.
 
-Taipei Metro runs for 42 hours without a break, from 06:00 on December 31 to 24:00 on January 1. The short Xinbeitou and Xiaobitan branches are the exception, and stop at midnight on New Year's Eve.
+Taipei Metro runs for 42 hours without a break, from 06:00 on December 31 to 24:00 on January 1. The short Xinbeitou and Xiaobitan branches are the exception, and stop at midnight on New Year's Eve. When the platforms fill up, some trains may run through Sun Yat-Sen Memorial Hall and Taipei 101/World Trade Center without stopping.
 
 ## Where the Taipei 101 fireworks look best
 
@@ -84,7 +84,7 @@ The square gives you the concert and the tower together. The fireworks come off 
 
 ## Holding your ground in the Xinyi crowd
 
-This is a standing event. There are no seats, and the square is free to enter without a ticket. The one exception is the rock zone in front of the stage. A limited number of passes go to guests who stay at partner hotels between December 7 and 25, and some tour packages include one. Everyone else claims a patch hours ahead. Regulars usually turn up in the afternoon with a light mat or newspaper to sit on until the headliners begin.
+This is a standing event. There are no seats, and the square is free to enter without a ticket. The one exception is the rock zone in front of the stage. A limited number of passes went to people who registered by name after a stay at a partner hotel between December 7 and 25, and some tour packages include one. Everyone else claims a patch hours ahead. Regulars usually turn up in the afternoon with a light mat or newspaper to sit on until the headliners begin.
 
 How the city behaves on the night:
 

@@ -1,6 +1,6 @@
 ---
 title: 'East Coast Park Precinct: Causeway Bay Travel Guide (4.4★)'
-description: East Coast Park Precinct in Causeway Bay is a slim waterfront strip along Watson Rd on Hong Kong Island's north shore, open 24 hours and free to enter. 4.4★ (817 reviews). What visitors say, hours, and tips.
+description: East Coast Park Precinct is a slim waterfront strip off Watson Rd, between Causeway Bay and Fortress Hill on Hong Kong Island's north shore, open 24 hours and free to enter. 4.4★ (817 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Causeway Bay
 category: attraction
@@ -69,52 +69,35 @@ place:
 tags:
   - causeway bay
   - park
-quickAnswer: >-
-  East Coast Park Precinct in Causeway Bay is a slim waterfront strip along
-  Watson Rd on Hong Kong Island's north shore, open 24 hours and free to enter.
-  It's quietest on weekday and weekend mornings between 7am and 8am, before the
-  9am–9pm weekend crowd builds. Give it 30–45 minutes if you're passing through,
-  longer if you brought a bike or a picnic.
+quickAnswer: East Coast Park Precinct is a slim waterfront strip off Watson Rd, between Causeway Bay and Fortress Hill on Hong Kong Island's north shore, open 24 hours and free to enter. It's quietest on weekday and weekend mornings between 7am and 8am, before the 9am–9pm weekend crowd builds. Give it 30–45 minutes if you're passing through, longer if you brought a bike or a picnic.
 faq:
   - q: How do I get to East Coast Park Precinct?
-    a: >-
-      Walk east from Causeway Bay MTR station, Exit A or D, along Watson Rd. Tin
-      Hau station on the Island Line is a similar walking distance from the
-      northern end.
+    a: Walk from Fortress Hill MTR station along Oil Street and Electric Road to the end of Watson Road, about seven minutes. From Tin Hau station it's about 15 minutes on foot from Exit A2, along Hing Fat Street.
   - q: Is there an entrance fee?
-    a: >-
-      No. It's an open promenade with no gate, accessible 24 hours a day, every
-      day.
+    a: No. It's an open promenade with no gate, accessible 24 hours a day, every day.
   - q: When is it least crowded?
-    a: >-
-      Between 7am and 8am on both weekdays and weekends. Weekend afternoons and
-      evenings, roughly 9am to 9pm, are the busiest stretch.
+    a: Between 7am and 8am on both weekdays and weekends. The busiest stretch at weekends is roughly 9am to 9pm.
   - q: How long should I spend there?
-    a: >-
-      30 to 45 minutes covers the promenade at a walking pace. Add time if
-      you're cycling or combining it with Victoria Park or the Noonday Gun
-      nearby.
+    a: 30 to 45 minutes covers the promenade at a walking pace. Add time if you're cycling or combining it with Victoria Park or the Noonday Gun nearby.
   - q: Is parking available?
-    a: >-
-      Only limited metered street parking along Watson Rd and nearby streets;
-      there's no dedicated car park, so public transport is the easier option.
+    a: Only limited metered street parking along Watson Rd and nearby streets; there's no dedicated car park, so public transport is the easier option.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-21'
+updatedDate: '2026-12-28'
 ---
 ## What this stretch of coast actually is
 
-East Coast Park Precinct isn't a park in the Victoria Park sense, with lawns and gates. It's a reclaimed waterfront corridor along Watson Rd, sandwiched between the Causeway Bay Typhoon Shelter and the harbour, built for walking, cycling and sitting still.
+East Coast Park Precinct has a public lawn and no gates. It's a reclaimed waterfront corridor west of Watson Rd, sandwiched between the Causeway Bay Typhoon Shelter and the harbour, built for walking, cycling and sitting still.
 
 Expect a paved promenade, sea walls to lean on, and unobstructed views across to Kowloon and the container terminals beyond. Benches face the water at intervals. There's no admission fee and no gate; it's open around the clock, every day.
 
 ## Getting there and orientation
 
-The precinct runs along Watson Rd, a short walk from Causeway Bay MTR station (Exits A or D lead you east toward the shelter). Tin Hau station on the Island Line is roughly equidistant from the northern end.
+The entrance at the end of Watson Road is about a seven-minute walk from Fortress Hill MTR station via Oil Street and Electric Road. From Tin Hau station on the Island Line, allow about 15 minutes from Exit A2 along Hing Fat Street.
 
 Landmarks to orient by:
 
-- Causeway Bay Typhoon Shelter, moored with houseboats and junks, sits just inland
+- Causeway Bay Typhoon Shelter, where houseboats and junks are moored, sits just inland
 - Noonday Gun, a short walk west, marks the older colonial edge of the shoreline
 - Victoria Park is a five-minute walk south if you want shade and open grass afterward
 
@@ -133,7 +116,7 @@ Evenings after sunset bring a cooler breeze off the shelter and lit views of boa
 There's no ticket booth, no opening ritual, nothing to book. You just walk onto the promenade from Watson Rd or from the paths connecting to Victoria Park.
 
 - Bring your own bike or rent one nearby; the paved stretch suits an easy ride rather than a workout
-- Skip bulky camera gear at midday; the light off the water is harsh, mornings and late afternoon flatter the shelter's boats
+- Skip bulky camera gear at midday. The light off the water is harsh then, and mornings and late afternoon flatter the shelter's boats
 - Treat it as a connector, not a destination on its own: pair it with Victoria Park, the Noonday Gun, or a walk into Tin Hau
 
 Because it's a through-route rather than an enclosed attraction, locals mostly use it for commuting on foot or bike rather than lingering, so don't expect food stalls or restrooms at every turn. Bring water if you're staying more than half an hour, especially in summer humidity, and check the shelter side for a rare quiet bench even during the weekend rush.

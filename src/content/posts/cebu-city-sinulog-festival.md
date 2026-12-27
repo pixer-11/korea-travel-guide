@@ -29,7 +29,7 @@ gallery:
 tags:
   - cebu city
   - event
-quickAnswer: 'Sinulog Festival in Cebu City runs from January 7 to 18, 2027. The Grand Parade is on Sunday, January 17: it leaves the Cebu City Sports Center at 9:15am and ends there with fireworks at 6pm. Watching from the streets is free; grandstand tickets cover only the seated ritual showcase. Masses and processions centre on the Basilica Minore del Santo Niño downtown.'
+quickAnswer: 'Sinulog Festival in Cebu City runs from January 7 to 18, 2027. The Grand Parade is on Sunday, January 17: it leaves the Cebu City Sports Center at 9:15am and ends there with a grand finale at 6pm. Watching from the streets is free; grandstand tickets cover only the seated ritual showcase. Masses and processions centre on the Basilica Minore del Santo Niño downtown.'
 faq:
   - q: When is Sinulog 2027?
     a: Fiesta Señor, the religious feast, runs from January 7 to 17, 2027. The Sinulog Grand Parade is on Sunday, January 17, the third Sunday of the month, and the awards follow on Monday, January 18.
@@ -66,7 +66,7 @@ Two calendars run side by side, one religious and one civic. These are the dates
 - **Sunday, January 17:** the Grand Parade and the ritual showcase.
 - **Monday, January 18:** the winning contingents receive their awards at the Sports Center.
 
-The Sunday is the longest day by far. Mass begins at the basilica at 4am, and the parade sets off from the Sports Center at 9:15am. It covers about 6 km along P. del Rosario Street, Imus Road, General Maxilom Avenue and Osmeña Boulevard, passing Fuente Osmeña Circle, and comes back for the finale and fireworks at 6pm.
+The Sunday is the longest day by far. Mass begins at the basilica at 4am, and the parade sets off from the Sports Center at 9:15am. It covers about 6 km along P. del Rosario Street, Imus Road, General Maxilom Avenue and Osmeña Boulevard, passing Fuente Osmeña Circle, and comes back for the grand finale at 6pm.
 
 ## Venue, tickets and getting in
 

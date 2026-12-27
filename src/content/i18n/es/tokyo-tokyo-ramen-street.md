@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: tokyo-tokyo-ramen-street
-srcHash: '522da3d82538'
+srcHash: '80e70a46cf7e'
 title: 'Tokyo Ramen Street: dónde comer'
 description: Tokyo Ramen Street es una hilera de unas ocho reputadas tiendas de ramen en el nivel B1 del centro comercial subterráneo Ichibangai de la estación de Tokio, en Marunouchi, distrito de Chiyoda.
-quickAnswer: Tokyo Ramen Street es una hilera de unas ocho reputadas tiendas de ramen en el nivel B1 del centro comercial subterráneo Ichibangai de la estación de Tokio, en Marunouchi, distrito de Chiyoda. Hay que contar con hacer cola (entre 15 y 40 minutos en las horas punta de comida y cena), pagar en una máquina expendedora de tickets y comer en unos 20-30 minutos en total. Conviene ir justo antes de la apertura (sobre las 10:30-11:00) o a media tarde (14:00-16:00) para evitar las peores colas.
+quickAnswer: Tokyo Ramen Street es una hilera de unas ocho reputadas tiendas de ramen en el nivel B1 del centro comercial subterráneo Ichibangai de la estación de Tokio, en Marunouchi, distrito de Chiyoda. Hay que contar con hacer cola (entre 15 y 40 minutos en las horas punta de comida y cena), pagar en una máquina expendedora de tickets y comer en unos 20-30 minutos en total. Conviene ir cuando abra el local elegido o entre las 14:00 y las 16:00 para evitar las peores colas. Rokurinsha abre a las 7:30 y varios locales más a las 8:00.
 faq:
   - q: ¿Dónde está exactamente Tokyo Ramen Street?
     a: En el sótano B1 del centro comercial Ichibangai de la estación de Tokio, en Marunouchi, distrito de Chiyoda, dentro del lado Yaesu de la estación, cerca de la Salida Central Subterránea de Yaesu.
@@ -42,7 +42,7 @@ Predominan los asientos de barra, así que quienes viajan solos encuentran sitio
 
 ## Cuándo ir
 
-Las colas se forman rápido en los horarios habituales de comida japoneses: entre las 12:00 y las 13:30, y entre las 18:30 y las 20:30, son las franjas más complicadas, con esperas de 20 a 40 minutos en las tiendas más populares. Llegar justo a la apertura (la mayoría de los locales abren sobre las 10:30-11:00) o durante la calma de media tarde, entre las 14:00 y las 16:00, permite sentarse casi de inmediato.
+Las colas se forman rápido en los horarios habituales de comida japoneses: entre las 12:00 y las 13:30, y entre las 18:30 y las 20:30, son las franjas más complicadas, con esperas de 20 a 40 minutos en las tiendas más populares. Llegar cuando abre el local elegido o durante la calma de media tarde, entre las 14:00 y las 16:00, permite sentarse casi de inmediato. Rokurinsha abre a las 7:30 y varios locales más a las 8:00. Rokurinsha cierra brevemente de 9:45 a 10:00 y la mayoría de los locales aceptan los últimos pedidos a las 22:30 como muy tarde.
 
 Al estar completamente cubierto y bajo tierra, Ramen Street es una opción fiable sin importar el clima o la época del año, lo que lo convierte en un buen plan alternativo en un día de lluvia en Tokio o durante el calor del verano.
 

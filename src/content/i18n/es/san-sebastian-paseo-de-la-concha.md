@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: san-sebastian-paseo-de-la-concha
-srcHash: '4d4a9aeb805c'
+srcHash: '837510b3f0e7'
 title: 'Paseo de La Concha: guía de viaje de San Sebastián'
 description: El Paseo de La Concha es el gran paseo marítimo curvo de San Sebastián, que va desde el puerto y el Monte Urgull hasta la playa de Ondarreta, al pie del Monte Igueldo.
 quickAnswer: El Paseo de La Concha es el gran paseo marítimo curvo de San Sebastián, que va desde el puerto y el Monte Urgull hasta la playa de Ondarreta, al pie del Monte Igueldo. La mejor luz sobre la bahía de La Concha y la Isla de Santa Clara se da por la mañana o al atardecer, así que conviene recorrerlo en esos momentos. Si solo se trata de pasear, calcule entre 45 y 60 minutos; más si se detiene a nadar o a observar a la gente. Es gratuito, permanece abierto las 24 horas y es muy conocido, por lo que conviene evitar la aglomeración de grupos turísticos del mediodía si quiere disfrutar en solitario de la amplia vista al mar.
@@ -26,9 +26,9 @@ Las farolas de hierro forjado y la barandilla de doble globo se han convertido e
 
 ## Qué se puede ver y hacer
 
-Caminando de este a oeste, se empieza cerca del Casco Viejo y los jardines de Alderdi Eder, se pasa junto a la zona de la gran fachada del Hotel María Cristina y se continúa por un ancho paseo embaldosado que separa la carretera de la playa. En su día, los balnearios construidos en el muro de contención permitían a los bañistas de la Belle Époque cambiarse sin cruzar el paseo; algunas de esas estructuras abovedadas siguen en pie, hoy convertidas en cafeterías y puestos de socorristas.
+Caminando de este a oeste, se empieza cerca del Casco Viejo y los jardines de Alderdi Eder y se continúa por un ancho paseo embaldosado que separa la carretera de la playa. En su día, los balnearios construidos en el muro de contención permitían a los bañistas de la Belle Époque cambiarse sin cruzar el paseo; algunas de esas estructuras abovedadas siguen en pie, hoy convertidas en cafeterías y puestos de socorristas.
 
-A mitad de camino se llega a la zona del ornamentado Puente María Cristina, con vistas directas a la Isla de Santa Clara: en verano se puede alquilar una pequeña embarcación, o simplemente observar los transbordadores que de vez en cuando salen hacia allí. Un poco más adelante, el paseo se estrecha en dirección a la playa de Ondarreta, respaldada por laderas cubiertas de pinos, y algo más allá, sobre las rocas, aparecen las esculturas del Peine del Viento de Eduardo Chillida, un desvío que merece los 15 minutos extra si se dispone de ellos.
+A mitad de camino se tienen vistas directas a la Isla de Santa Clara. En verano se puede alquilar una pequeña embarcación, o simplemente observar los transbordadores que de vez en cuando salen hacia allí. Un poco más adelante, el paseo se estrecha en dirección a la playa de Ondarreta, respaldada por laderas cubiertas de pinos, y algo más allá, sobre las rocas, aparecen las esculturas del Peine del Viento de Eduardo Chillida, un desvío que merece los 15 minutos extra si se dispone de ellos.
 
 A lo largo de todo el recorrido, los bancos, un carril específico para bicicletas y patines, y unos muros bajos perfectos para sentarse con un helado hacen de este paseo tanto una arteria de la vida local como un lugar de interés turístico.
 

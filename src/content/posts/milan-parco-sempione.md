@@ -1,6 +1,6 @@
 ---
 title: 'Parco Sempione: Milan Travel Guide (4.6★)'
-description: Parco Sempione sits behind Sforza Castle in central Milan, open daily 6:30am to midnight and free to enter. 4.6★ (86,880 reviews). What visitors say, hours, and tips.
+description: Parco Sempione sits behind Sforza Castle in central Milan, open daily from 6am and free to enter. 4.6★ (86,880 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Milan
 category: attraction
@@ -24,36 +24,25 @@ gallery:
 place:
   id: ChIJWUblrUjBhkcRtpP5ICHdu7g
   name: Parco Sempione
-  address: '20121 Milan, Metropolitan City of Milan, Italy'
+  address: 20121 Milan, Metropolitan City of Milan, Italy
   rating: 4.6
   userRatingsTotal: 86880
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=13311476257980519350&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=13311476257980519350&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 45.4720981
   lng: 9.177224299999999
-  openingHours:
-    - 'Monday: 6:30 AM – 12:00 AM'
-    - 'Tuesday: 6:30 AM – 12:00 AM'
-    - 'Wednesday: 6:30 AM – 12:00 AM'
-    - 'Thursday: 6:30 AM – 12:00 AM'
-    - 'Friday: 6:30 AM – 12:00 AM'
-    - 'Saturday: 6:30 AM – 12:00 AM'
-    - 'Sunday: 6:30 AM – 12:00 AM'
   busyness:
     updated: 2026-09-09T00:00:00.000Z
     weekdayQuiet:
       - 7
       - 8
       - 21
-      - 22
     weekdayBusy:
       - 16
     weekendQuiet:
       - 7
       - 8
       - 21
-      - 22
     weekendBusy:
       - 11
       - 12
@@ -66,38 +55,25 @@ place:
       - 19
       - 20
     venueId: ven_673775644843493550707452636b68426a55726c6255574a496843
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - milan
   - park
-quickAnswer: >-
-  Parco Sempione sits behind Sforza Castle in central Milan, open daily 6:30am
-  to midnight and free to enter. It's the city's largest and most-visited park,
-  so weekends between 11am and 9pm get crowded fast; go before 11am or after 9pm
-  for open lawn space. Budget 1-2 hours for a loop past the Arco della Pace and
-  the Torre Branca.
+quickAnswer: Parco Sempione sits behind Sforza Castle in central Milan, open daily from 6am and free to enter. It closes at midnight from April to September and at 10pm from October to March. It's the city's largest and most-visited park, so weekends between 11am and 9pm get crowded fast; go before 11am or after 9pm for open lawn space. Budget 1-2 hours for a loop past the Arco della Pace and the Torre Branca.
 faq:
   - q: What are the opening hours for Parco Sempione?
-    a: 'Daily, 6:30am to midnight, with no separate closing day.'
+    a: The park opens daily from 6am to midnight from April to September and from 6am to 10pm from October to March.
   - q: When is the quietest time to visit?
-    a: >-
-      Both weekdays and weekends are calmest from 7am to 9am and from 9pm to
-      11pm; the crowds concentrate specifically in the 11am-9pm weekend window,
-      so early morning or after 9pm is your best bet for open space.
+    a: Both weekdays and weekends are calmest from 7am to 9am and again from 9pm until closing; the crowds concentrate specifically in the 11am-9pm weekend window, so early morning or after 9pm is your best bet for open space.
   - q: Is there an entrance fee?
-    a: >-
-      No, the park itself is free. The Torre Branca, Civic Aquarium, and
-      Triennale museum inside it each charge their own admission.
+    a: No, the park itself is free. The Torre Branca, Civic Aquarium, and Triennale museum inside it each charge their own admission.
   - q: How do I get to Parco Sempione by metro?
-    a: >-
-      Cairoli and Cadorna on Line 1, or Lanza and Cadorna on Line 2, all put you
-      within a 5-10 minute walk of a park gate.
+    a: Cairoli and Cadorna on Line 1, or Lanza and Cadorna on Line 2, all put you within a 5-10 minute walk of a park gate.
   - q: How long should I plan to spend there?
-    a: >-
-      A full walking loop takes about an hour; add 30-60 minutes if you want to
-      stop at the aquarium, Triennale, or climb Torre Branca.
+    a: A full walking loop takes about an hour; add 30-60 minutes if you want to stop at the aquarium, Triennale, or climb Torre Branca.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-17'
+updatedDate: '2026-12-28'
 ---
 
 Parco Sempione is 38.6 hectares of landscaped green wedged between Sforza Castle and the Arco della Pace, laid out by Emilio Alemagna in 1893 on former ducal hunting grounds and parade fields. It's the biggest park in central Milan and one of the most reviewed attractions in the city.
@@ -118,9 +94,9 @@ Paved paths loop the whole park, so a full circuit on foot takes about an hour; 
 
 ## When to go
 
-Hours run 6:30am to midnight every day, among the longest of any Milan park, so early joggers and late-evening walkers both have full access. Crowd patterns are steep here: weekends from 11am to 9pm draw the heaviest foot traffic, with families, tour groups from the castle, and picnic crowds filling the lawns near the lake.
+Hours run from 6am to midnight every day from April to September and from 6am to 10pm from October to March, giving early joggers and late-evening walkers plenty of time. Crowd patterns are steep here: weekends from 11am to 9pm draw the heaviest foot traffic, with families, tour groups from the castle, and picnic crowds filling the lawns near the lake.
 
-Both weekday and weekend mornings from 7am to 9am stay noticeably calmer, and the quiet returns from 9pm to 11pm. If you want the lake and lawns without jostling for space, arrive before 11am or come back after 9pm when the light-lit paths empty out.
+Both weekday and weekend mornings from 7am to 9am stay noticeably calmer, and the quiet returns from 9pm until the gates close. If you want the lake and lawns without jostling for space, arrive before 11am or come back after 9pm when the lit paths empty out.
 
 Spring and early summer are best for the lawns; the plane trees and horse chestnuts give heavy shade by June, useful since Milan summers run hot and humid.
 

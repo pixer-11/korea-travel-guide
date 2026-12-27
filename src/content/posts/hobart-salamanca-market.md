@@ -53,28 +53,18 @@ quickAnswer: >-
   hours, then walk Kelly's Steps up into Battery Point.
 faq:
   - q: What days is Salamanca Market open?
-    a: 'Saturdays only, from 8:30am to 3pm. It is closed Sunday through Friday.'
+    a: Saturdays only, from 8:30am to 3pm, except when Christmas Day or Anzac Day falls on a Saturday. It is closed Sunday through Friday.
   - q: When should I arrive to avoid the crowds?
-    a: >-
-      It's a very popular market. Arriving close to the 8:30am opening usually
-      gets you ahead of day-trippers and cruise groups, and produce stalls have
-      their best stock then.
+    a: It's a very popular market. Arriving close to the 8:30am opening usually gets you ahead of day-trippers and cruise groups, and produce stalls have their best stock then.
   - q: How do I get to Salamanca Market from central Hobart?
-    a: >-
-      It's about a ten-minute walk downhill from the Elizabeth Street Mall, past
-      Franklin Square, to Salamanca Place on the waterfront. The street is
-      closed to traffic during market hours.
+    a: It's about a ten-minute walk downhill from the Elizabeth Street Mall, past Franklin Square, to Salamanca Place on the waterfront. The street is closed to traffic during market hours.
   - q: How long should I spend there?
-    a: >-
-      Two to three hours covers the stalls and lunch. Add an hour if you walk up
-      Kelly's Steps into Battery Point.
+    a: Two to three hours covers the stalls and lunch. Add an hour if you walk up Kelly's Steps into Battery Point.
   - q: What's nearby?
-    a: >-
-      Kelly's Steps and Battery Point, St David's Park, Parliament House,
-      Constitution Dock, and Brooke Street Pier for the MONA ferry.
+    a: Kelly's Steps and Battery Point, St David's Park, Parliament House, Constitution Dock, and Brooke Street Pier for the MONA ferry.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-04'
+updatedDate: '2026-12-28'
 ---
 
 ## A Saturday strip of sandstone and canvas
@@ -90,7 +80,7 @@ Stalls fall into a few broad groups:
 
 ## Getting there and timing it
 
-It runs on Saturday only, from 8:30am to 3pm. Sunday through Friday the street is just Salamanca Place, with no stalls.
+It runs on Saturdays only, from 8:30am to 3pm, except when Christmas Day or Anzac Day falls on a Saturday. Sunday through Friday the street is just Salamanca Place, with no stalls.
 
 From the Elizabeth Street Mall in central Hobart, walk downhill past Franklin Square towards the water. The walk takes about ten minutes. Salamanca Place is closed to traffic while the market runs. Driving means finding a car park nearby, and spaces near the waterfront fill quickly on Saturday mornings.
 

@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: miami-bayside-marketplace
-srcHash: '57633e1f7881'
+srcHash: '4b454d557db5'
 title: 'Bayside Marketplace: guía de viaje de Miami (4,5★)'
-description: 'Bayside Marketplace es el complejo comercial y gastronómico al aire libre situado junto a la bahía de Biscayne, en el 401 de Biscayne Blvd, en pleno centro de Miami, entre Bayfront Park y el AmericanAirlines Arena. 4,5★ (81.203 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Bayside Marketplace es el complejo comercial y gastronómico al aire libre situado junto a la bahía de Biscayne, en el 401 de Biscayne Blvd, en pleno centro de Miami, entre Bayfront Park y el AmericanAirlines Arena. Es un lugar muy visitado, nada escondido, así que conviene ir un día laborable a primera hora, justo después de la apertura a las 10 de la mañana, si se quiere tener los muelles y los paseos para uno solo. Calcule una hora para recorrerlo con calma, o dos o tres si añade un paseo en barco o una comida frente al agua.
+description: 'Bayside Marketplace es el complejo comercial y gastronómico al aire libre situado junto a la bahía de Biscayne, en el 401 de Biscayne Blvd, en pleno centro de Miami, justo entre Bayfront Park y el Kaseya Center. 4,5★ (81.203 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: Bayside Marketplace es el complejo comercial y gastronómico al aire libre situado junto a la bahía de Biscayne, en el 401 de Biscayne Blvd, en pleno centro de Miami, justo entre Bayfront Park y el Kaseya Center. Es un lugar muy visitado, nada escondido, así que conviene ir un día laborable a primera hora, justo después de la apertura a las 10 de la mañana, si se quiere tener los muelles y los paseos para uno solo. Calcule una hora para recorrerlo con calma, o dos o tres si añade un paseo en barco o una comida frente al agua.
 faq:
   - q: ¿Dónde está exactamente Bayside Marketplace?
     a: Se encuentra en el 401 de Biscayne Blvd, en el centro de Miami, junto a la bahía de Biscayne, justo enfrente de Bayfront Park y a poca distancia a pie del recinto Kaseya Center.
@@ -15,14 +15,14 @@ faq:
   - q: ¿Hay que reservar con antelación los paseos en barco o las motos acuáticas?
     a: Normalmente no. A lo largo del muelle del puerto deportivo hay taquillas de venta de entradas y lo habitual es reservar el mismo día; conviene comparar un par de taquillas, ya que los precios y los horarios de salida varían.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
-    a: Una hora basta para recorrer las tiendas; añada dos o tres horas más si piensa combinarlo con un paseo en barco, una comida frente al agua o un paseo por el cercano Bayfront Park.
+    a: Una hora basta para recorrer las tiendas. Reserve dos o tres horas en total si piensa combinar la visita con un paseo en barco, una comida frente al agua o un paseo por el contiguo Bayfront Park.
 ---
 
-Bayside Marketplace se asienta al borde de la bahía de Biscayne: un complejo de dos plantas y aire libre, con cerca de 150 tiendas y restaurantes distribuidos junto a un puerto deportivo donde embarcan, a pocos pasos de los comercios, barcos chárter, motos acuáticas y los famosos tours anfibios del pato amarillo. Más que un centro comercial, es un paseo marítimo con techo sobre la zona de tiendas. Se puede entrar caminando desde Biscayne Boulevard o llegar directamente por agua si se viene en barco.
+Bayside Marketplace se asienta al borde de la bahía de Biscayne. Es un complejo al aire libre de dos plantas, con cerca de 150 tiendas y restaurantes distribuidos a lo largo de un puerto deportivo donde las empresas de barcos chárter y de motos acuáticas recogen a sus pasajeros a pocos pasos de los comercios. Más que un centro comercial, es un paseo marítimo con techo sobre la zona de tiendas. Se puede entrar caminando desde Biscayne Boulevard o llegar directamente por agua si se viene en barco.
 
 ## Qué hay realmente allí
 
-La oferta se inclina más hacia las grandes cadenas nacionales que hacia el comercio de autor: Foot Locker, Victoria's Secret, un Hard Rock Cafe y varios puestos de souvenirs con camisetas de Miami y recuerdos de temática cubana. En cuanto a comida, hay desde mostradores rápidos hasta locales con mesa y vistas a la bahía.
+Predominan las grandes cadenas nacionales conocidas, como Foot Locker y Victoria's Secret, frente al comercio de autor. También hay puestos de souvenirs con camisetas de Miami y recuerdos de temática cubana. En cuanto a comida, hay desde mostradores rápidos hasta locales con mesa y vistas a la bahía.
 
 - Tiendas de cadena y puestos de souvenirs en ambas plantas
 - Restaurantes con mesa y terraza sobre el agua
@@ -33,23 +33,23 @@ Nada de esto es un secreto. Con más de 80.000 reseñas, Bayside es una de las p
 
 ## Cuándo ir
 
-El complejo abre todos los días a las 10 de la mañana y cierra a las 10 de la noche de domingo a jueves, y a las 11 de la noche los viernes y sábados. El patrón de afluencia es bastante constante: entre semana el ritmo se mantiene estable desde la apertura hasta el cierre, mientras que los fines de semana el ambiente se anima notablemente a partir de la 1 de la tarde.
+El complejo abre de lunes a jueves de 10 de la mañana a 10 de la noche, los viernes y sábados de 10 de la mañana a 11 de la noche y los domingos de 11 de la mañana a 9 de la noche. El patrón de afluencia es bastante constante: entre semana el ritmo se mantiene estable desde la apertura hasta el cierre, mientras que los fines de semana el ambiente se anima notablemente a partir de la 1 de la tarde.
 
 Para disfrutar de los muelles y los paseos sin agobios de gente, lo mejor es llegar justo a las 10 de la mañana un día laborable. El horario más corto del domingo, de 11 de la mañana a 9 de la noche, también suele resultar más tranquilo que el ambiente nocturno de viernes y sábado.
 
 ## Cómo llegar y moverse por la zona
 
-Bayside está en el 401 de Biscayne Blvd, justo enfrente de Bayfront Park y a poca distancia a pie del American Airlines Arena (Kaseya Center), donde juega el Miami Heat. El Metromover, el sistema automático y gratuito de transporte de Miami, tiene paradas a poca distancia a pie en las estaciones Freedom Tower o College/Bayside, la forma más sencilla de llegar si se aloja en el centro y no dispone de coche.
+Bayside está en el 401 de Biscayne Blvd, justo enfrente de Bayfront Park y a poca distancia a pie del Kaseya Center, donde juega el Miami Heat. El Metromover, el sistema automático y gratuito de transporte de Miami, tiene paradas a poca distancia a pie en las estaciones Freedom Tower o College/Bayside, la forma más sencilla de llegar si se aloja en el centro y no dispone de coche.
 
 Hay aparcamiento tanto en el propio recinto como en garajes cercanos, aunque se llena rápido los días de crucero, ya que varias terminales del Puerto de Miami están a corta distancia en coche, hacia el norte, y muchos pasajeros de crucero pasan por Bayside antes o después de zarpar.
 
 ## Cómo reservar un paseo en barco sin dejarse presionar
 
-En la planta del puerto deportivo se alinean las taquillas para los paseos en barco por la bahía de Biscayne, el alquiler de motos acuáticas y los tours anfibios del pato, y no faltan vendedores que se acercan mientras se camina por el muelle. Conviene comparar un par de taquillas antes de decidirse, porque los precios y los horarios de salida varían más de lo que sugieren los vendedores.
+En la planta del puerto deportivo se alinean las taquillas para los paseos en barco por la bahía de Biscayne y el alquiler de motos acuáticas, y no faltan vendedores que se acercan mientras se camina por el muelle. Conviene comparar un par de taquillas antes de decidirse, porque los precios y los horarios de salida varían más de lo que sugieren los vendedores.
 
 - Los paseos en barco suelen durar entre 90 minutos y dos horas, recorriendo la bahía y la llamada Millionaire's Row
 - Las motos acuáticas suelen alquilarse por media hora o por hora
-- Los tours del pato combinan un recorrido por las calles con una inmersión final en la bahía
+- Los tours del pato, que recorren las calles y luego se lanzan al agua en la bahía, salen de la esquina de Lincoln Road y James Avenue, en Miami Beach, no de aquí
 
 Comprar la entrada el mismo día, directamente en el muelle, es lo habitual aquí; no hace falta reservar con antelación salvo que se tenga un horario fijo que cumplir, como la salida de un crucero.
 

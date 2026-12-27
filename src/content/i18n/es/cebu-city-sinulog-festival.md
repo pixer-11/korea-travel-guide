@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: cebu-city-sinulog-festival
-srcHash: '5fcfc6ca0a68'
+srcHash: '5bd1d31e3003'
 title: 'Festival Sinulog: fechas, entradas y sedes (Ciudad de Cebú)'
 description: El Festival Sinulog de la Ciudad de Cebú va del 7 al 18 de enero de 2027. El gran desfile es el domingo 17 de enero y el concurso de danza se celebra en el Cebu City Sports Center.
-quickAnswer: 'El Festival Sinulog de la Ciudad de Cebú va del 7 al 18 de enero de 2027. El gran desfile es el domingo 17 de enero: sale del Cebu City Sports Center a las 9:15 y termina allí mismo a las 18:00 con fuegos artificiales. Verlo desde la calle es gratis, y las entradas de tribuna solo dan acceso a la exhibición ritual, con asiento. Las misas y las procesiones giran en torno a la Basílica Menor del Santo Niño (Basilica Minore del Santo Niño), en el centro.'
+quickAnswer: 'El Festival Sinulog de la Ciudad de Cebú va del 7 al 18 de enero de 2027. El gran desfile es el domingo 17 de enero: sale del Cebu City Sports Center a las 9:15 y culmina allí mismo a las 18:00 con un gran final. Verlo desde la calle es gratis, y las entradas de tribuna solo dan acceso a la exhibición ritual, con asiento. Las misas y las procesiones giran en torno a la Basílica Menor del Santo Niño (Basilica Minore del Santo Niño), en el centro.'
 faq:
   - q: ¿Cuándo es el Sinulog 2027?
     a: La Fiesta Señor, la celebración religiosa, va del 7 al 17 de enero de 2027. El gran desfile del Sinulog es el 17 de enero, tercer domingo del mes, y la entrega de premios es al día siguiente, el lunes 18.
@@ -35,7 +35,7 @@ El festival sigue dos calendarios paralelos, uno religioso y otro cívico. Estas
 - **Domingo 17 de enero.** Es el día del gran desfile y de la exhibición ritual.
 - **Lunes 18 de enero.** Las comparsas ganadoras reciben sus premios en el Sports Center.
 
-El domingo es, con diferencia, la jornada más larga. La primera misa en la basílica es a las 4:00 y el desfile sale del Sports Center a las 9:15. Son unos 6 km por P. del Rosario Street, Imus Road, General Maxilom Avenue, la rotonda de Fuente Osmeña y el bulevar Osmeña, con regreso al punto de partida para el final y los fuegos artificiales de las 18:00.
+El domingo es, con diferencia, la jornada más larga. La primera misa en la basílica es a las 4:00 y el desfile sale del Sports Center a las 9:15. Son unos 6 km por P. del Rosario Street, Imus Road, General Maxilom Avenue, la rotonda de Fuente Osmeña y el bulevar Osmeña, con regreso al punto de partida para el gran final de las 18:00.
 
 ## Sedes, entradas y acceso
 

@@ -35,18 +35,19 @@ tags:
   - "hidden gem"
 quickAnswer: "Colca Canyon is best reached from Chivay, the market town at its upper end in Peru's Arequipa region. Go in the dry season (roughly May to October) and be at the Cruz del Cóndor viewpoint by mid-morning, when Andean condors ride the warming air up from the gorge. Allow at least two days, one of them in Chivay to adjust to the altitude."
 faq:
-  - q: "How do I get to Colca Canyon from Arequipa?"
-    a: "Buses run from Arequipa's Terminal Terrestre to Chivay, about three to four hours over the Patapampa pass. Most visitors book a one- or two-day tour instead, which covers the viewpoints and Cruz del Cóndor."
-  - q: "When is the best time to see condors?"
-    a: "Morning, broadly 8am to 10am, at Cruz del Cóndor, when thermals lift the birds out of the canyon. The dry season, roughly May to October, usually gives clearer skies and more reliable sightings."
-  - q: "How many days do I need?"
-    a: "Two days is the comfortable minimum: one to reach Chivay and acclimatise, one for Cruz del Cóndor and the villages. Add one or two more to trek from Cabanaconde down to the Sangalle oasis."
-  - q: "Will the altitude be a problem?"
-    a: "It can be. Chivay is around 3,600 metres and the road crosses a pass near 4,900. Spend time in Arequipa first, take the first day slowly and drink coca tea, which is widely served."
-  - q: "Do I need a ticket to visit?"
-    a: "Yes, a boleto turístico is required and is checked at a control point on the road into the valley. Tours usually handle it; the current price is posted at the checkpoint."
+  - q: How do I get to Colca Canyon from Arequipa?
+    a: Buses run from Arequipa's Terminal Terrestre to Chivay, about three to four hours over the Patapampa pass. Most visitors book a one- or two-day tour instead, which covers the viewpoints and Cruz del Cóndor.
+  - q: When is the best time to see condors?
+    a: Morning, broadly 8am to 10am, at Cruz del Cóndor, when thermals lift the birds out of the canyon. The dry season, roughly May to October, usually gives clearer skies and more reliable sightings.
+  - q: How many days do I need?
+    a: 'Two days is the comfortable minimum: one to reach Chivay and acclimatise, one for Cruz del Cóndor and the villages. Add two or three more days to trek from Cabanaconde down to the Sangalle oasis and back.'
+  - q: Will the altitude be a problem?
+    a: It can be. Chivay is around 3,600 metres and the road crosses a pass near 4,900. Spend time in Arequipa first, take the first day slowly and drink coca tea, which is widely served.
+  - q: Do I need a ticket to visit?
+    a: Yes, you must carry a boleto turístico and official ID for the checkpoint on the road into the valley. If you booked online, bring the same ID you used to book. Tours usually handle it; the current price is posted at the checkpoint.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 ## Terraces before the drop
@@ -96,7 +97,7 @@ Altitude shapes every decision here. These habits make the trip work:
 
 - **Sleep in Chivay first.** Coming straight from sea level and trekking the next morning is how people get sick. Arequipa, at around 2,300 metres, is a sensible stop beforehand.
 - **Drink mate de coca.** Coca-leaf tea is served in most hotels and cafés in the valley. Locals drink it as a matter of course.
-- **Carry your boleto turístico.** A tourist ticket is required for the Colca area and is checked at a roadside control on the way in. Tours usually collect for it; the current rate is posted at the checkpoint.
+- **Carry your boleto turístico and official ID.** Both are required at the roadside control on the way into the Colca area. If you booked online, bring the same ID you used to book. Tours usually collect for it; the current rate is posted at the checkpoint.
 - **Carry small notes in soles.** Village stalls, the market and hot-spring kiosks run on cash.
 - **Ask before photographing people.** Women in traditional dress, sometimes with an alpaca or hawk, pose at viewpoints and expect a tip for photos.
 

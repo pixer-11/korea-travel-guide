@@ -44,12 +44,7 @@ place:
 tags:
   - tokyo
   - street food
-quickAnswer: >-
-  Tokyo Ramen Street is a strip of about eight acclaimed ramen shops on the B1
-  level of Tokyo Station's Ichibangai underground mall, in Marunouchi, Chiyoda
-  City. Expect to queue (15-40 minutes at peak lunch and dinner), pay by ticket
-  machine, and eat in around 20-30 minutes total. Go right before opening
-  (around 10:30-11am) or mid-afternoon (2-4pm) to avoid the worst lines.
+quickAnswer: Tokyo Ramen Street is a strip of about eight acclaimed ramen shops on the B1 level of Tokyo Station's Ichibangai underground mall, in Marunouchi, Chiyoda City. Expect to queue (15-40 minutes at peak lunch and dinner), pay by ticket machine, and eat in around 20-30 minutes total. Go when your chosen shop opens or between 2pm and 4pm to avoid the worst queues. Rokurinsha opens at 7:30am and several other shops at 8am.
 faq:
   - q: Where exactly is Tokyo Ramen Street located?
     a: >-
@@ -76,7 +71,7 @@ faq:
       both a short walk from the station.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-18'
+updatedDate: '2026-12-28'
 ---
 ## Why go
 
@@ -98,7 +93,7 @@ Portions are compact by design, budget-friendly for the city, precisely so trave
 
 ## When to go
 
-Lines form fast at standard Japanese meal times, 12:00–1:30pm and 6:30–8:30pm are the worst crunches, with waits of 20-40 minutes at the most popular counters. Arriving right at opening (most shops start around 10:30-11:00am) or during the mid-afternoon lull between 2:00 and 4:00pm gets you seated almost immediately. Because it's fully indoors and underground, Ramen Street is a reliable option regardless of weather or season, making it a smart fallback on a rainy Tokyo day or during summer heat.
+Queues form quickly at standard Japanese mealtimes. The busiest periods are 12:00–1:30pm and 6:30–8:30pm, with waits of 20-40 minutes at the most popular counters. Arriving when your chosen shop opens or during the mid-afternoon lull between 2pm and 4pm gets you seated almost immediately. Rokurinsha opens at 7:30am and several others at 8am. Rokurinsha closes briefly from 9:45am to 10am, and most shops take their last orders by 10:30pm. Because it's fully indoors and underground, Ramen Street is a reliable option regardless of weather or season, making it a smart fallback on a rainy Tokyo day or during summer heat.
 
 ## Nearby & tips
 

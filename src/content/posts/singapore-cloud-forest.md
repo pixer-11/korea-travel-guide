@@ -48,28 +48,21 @@ place:
 tags:
   - singapore
   - hidden gem
-quickAnswer: >-
-  Cloud Forest is the domed conservatory at Gardens by the Bay (18 Marina
-  Gardens Dr) built around a 35-metre indoor waterfall and a mist-shrouded
-  mountain of tropical highland plants. With 31,500+ reviews and a 4.8 rating,
-  it's one of the most visited attractions in Singapore, so go right at opening
-  (10am) on a weekday to walk the mountain trail before the tour groups arrive.
-  Budget 60-90 minutes, and pair it with the neighboring Flower Dome on the same
-  ticket.
+quickAnswer: Cloud Forest is the domed conservatory at Gardens by the Bay (18 Marina Gardens Dr) built around a 35-metre indoor waterfall and a mist-shrouded mountain of tropical highland plants. With 31,500+ reviews and a 4.8 rating, it's one of the most visited attractions in Singapore, so go right at opening at 9am on a weekday to walk the mountain trail before the tour groups arrive. Budget 60-90 minutes, and pair it with the neighboring Flower Dome on the same ticket.
 faq:
   - q: How do I get to Cloud Forest by MRT?
-    a: Take the Circle or Downtown Line to Bayfront station and use Exit B, which connects via an underground link directly into Gardens by the Bay's ticketing area.
+    a: Take the Circle or Downtown Line to Bayfront station and use Exit B. Follow the underground link, then cross Dragonfly Bridge or Meadow Bridge into Gardens by the Bay.
   - q: How long should I spend at Cloud Forest?
     a: Plan on 45 minutes to an hour for the full mountain walkway loop, or up to 90 minutes if you're reading the ecology displays and taking photos at the waterfall.
   - q: What's the best time to avoid crowds?
-    a: Arrive right at opening (around 9am) on a weekday. Mid-morning through the afternoon, especially on weekends and holidays, brings the biggest crowds and lift queues.
+    a: Arrive right at opening at 9am on a weekday. Cloud Forest closes at 9pm, with last admission at 8pm. It also shuts for maintenance one day in most months, and Flower Dome and the OCBC Skyway close on other days, so check the dates on the Gardens by the Bay website before you book. Mid-morning through the afternoon, especially on weekends and holidays, brings the biggest crowds and lift queues.
   - q: Should I visit Cloud Forest or Flower Dome first?
     a: Either order works since they're adjacent, but many visitors do Flower Dome first for its brighter, drier atmosphere, then finish with Cloud Forest's waterfall and mist as the more dramatic closer.
   - q: Is Cloud Forest worth it if it's raining outside?
     a: Yes, it's fully indoors and climate-controlled, making it one of the best rainy-day options in Singapore compared to outdoor Gardens attractions like the Supertree Grove.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-19'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
@@ -78,7 +71,7 @@ You step through the glass doors and the temperature drops ten degrees in second
 
 ## Getting there
 
-The dome sits at 18 Marina Gardens Dr, inside Gardens by the Bay, on reclaimed land facing Marina Bay Sands. The easiest route is Bayfront MRT station (Circle and Downtown lines), taking Exit B, which feeds directly into an underground link to the Gardens, you barely see daylight before you're at the ticketing hall. From Marina Bay Sands itself, it's a flat, shaded ten-minute walk across the bridge past the Supertree Grove.
+The dome sits at 18 Marina Gardens Dr, inside Gardens by the Bay, on reclaimed land facing Marina Bay Sands. The easiest route is via Bayfront MRT station on the Circle and Downtown lines. Take Exit B, follow the underground link, then cross Dragonfly Bridge or Meadow Bridge into the Gardens. From Marina Bay Sands itself, it's a flat, shaded ten-minute walk across the bridge past the Supertree Grove.
 
 Taxis and ride-hail drop off at the Gardens by the Bay entrance closest to the conservatories, which saves you the longer walk from the Bayfront underpass if you're carrying bags or travelling with kids.
 
@@ -86,11 +79,11 @@ Taxis and ride-hail drop off at the Gardens by the Bay entrance closest to the c
 
 A lift near the entrance carries you straight to the top of the mountain, and from there you walk down via a suspended walkway called the Cloud Walk, followed by the Cloud Walk's lower loop, the Cavern, and the Crystal Mountain. The waterfall is best appreciated from the covered walkway roughly halfway down, where spray drifts across the path and the noise briefly drowns out everything else.
 
-Look for the Lost World section near the base, where gnarled trunks and epiphytes recreate a highland rainforest floor, and the crystalline "Secret Garden" display embedded partway up the mountain. The whole loop is one-directional and takes most people 45 minutes to an hour if you stop for photos, longer if you linger at the informational panels on cloud forest ecology.
+Look for the Lost World section at the summit, where gnarled trunks and epiphytes recreate a highland rainforest floor, and the limestone cave and forest of the Secret Garden at the end of the trail. The whole loop is one-directional and takes most people 45 minutes to an hour if you stop for photos, longer if you linger at the informational panels on cloud forest ecology.
 
 ## When to go
 
-This is one of the busiest paid attractions in Singapore, so timing matters more here than at almost any other stop on a Singapore itinerary. Arrive at opening, generally 9am, on a weekday morning, and you'll have long stretches of the walkway to yourself before tour buses and school groups fill in by mid-morning. Afternoons, especially weekends and public holidays, mean queued lifts and shoulder-to-shoulder photo spots at the waterfall viewpoint.
+This is one of the busiest paid attractions in Singapore, so timing matters more here than at almost any other stop on a Singapore itinerary. Arrive at opening at 9am on a weekday morning, and you'll have long stretches of the walkway to yourself before tour buses and school groups fill in by mid-morning. Last admission is at 8pm, an hour before closing. Afternoons, especially weekends and public holidays, mean queued lifts and shoulder-to-shoulder photo spots at the waterfall viewpoint.
 
 Rain doesn't affect anything since you're indoors, which makes Cloud Forest a genuinely good rainy-afternoon plan when outdoor Gardens attractions like the Supertree Grove or OCBC Skyway lose their appeal.
 
@@ -100,7 +93,7 @@ Combined tickets covering both conservatories are the standard option, and it's 
 
 ## How to visit like a local
 
-Buy tickets online in advance rather than queuing at the counter, the ticketing hall lines back up fast once tour groups arrive, and most locals book ahead through the official Gardens by the Bay site to skip straight to the entry gate. Payment inside is cashless-friendly, with card and mobile payment accepted at the on-site café and gift shop.
+Buy tickets online in advance rather than queuing at the counter. Queues in the ticketing hall build up fast once tour groups arrive, and most locals book ahead through the official Gardens by the Bay site to skip straight to the entry gate. Payment inside is cashless-friendly, with card and mobile payment accepted at the on-site café and gift shop.
 
 Don't make the common tourist mistake of doing Cloud Forest at midday: the crowds peak then, and the mountain's narrow walkways don't allow much overtaking, so a slow group ahead of you slows your whole loop. Wear light layers. You'll want short sleeves outside in Singapore's heat but will feel genuinely cold and damp inside the dome, especially near the upper Cloud Walk.
 

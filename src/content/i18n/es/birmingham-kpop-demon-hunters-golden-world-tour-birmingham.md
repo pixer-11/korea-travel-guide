@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: birmingham-kpop-demon-hunters-golden-world-tour-birmingham
-srcHash: '443fd80019be'
+srcHash: 'fbebe318314a'
 title: 'KPop Demon Hunters Golden World Tour - Birmingham: fechas, entradas y recinto (Birmingham)'
 description: La KPop Demon Hunters Golden World Tour - Birmingham tiene fecha el sábado 16 de octubre de 2027 en el Utilita Arena Birmingham. Este pabellón se alza junto al canal, al lado de Brindleyplace, en pleno centro de Birmingham.
 quickAnswer: 'La KPop Demon Hunters Golden World Tour - Birmingham tiene fecha el sábado 16 de octubre de 2027 en el Utilita Arena Birmingham. El pabellón está junto al canal, al lado de Brindleyplace, en pleno centro de Birmingham. Ese día hay dos funciones: una matiné anunciada a las 12:00/1:30pm y una función de noche anunciada a las 6:00/7:30pm. Desde la estación de Birmingham New Street se llega a pie en unos 15–20 minutos.'
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cómo se llega al Utilita Arena Birmingham?
     a: Desde Birmingham New Street hay unos 15–20 minutos a pie, ya sea por Broad Street o siguiendo el canal desde Gas Street Basin. La parada de tranvía Library, en Centenary Square, queda a unos 10 minutos andando, y la estación de Five Ways, a unos 15.
   - q: ¿Es mejor llevar a los niños a la matiné o a la función de noche?
-    a: El público de la matiné está formado sobre todo por familias, y su horario más temprano resulta más cómodo para los niños pequeños. A la función de noche suelen acudir fans de más edad y grupos de amigos.
+    a: El público de la matiné está formado sobre todo por familias, y su horario más temprano resulta más cómodo para los niños pequeños. A la función de noche suelen acudir fans de más edad y grupos de amigos. En ambas funciones, los menores de 14 años deben ir acompañados de un adulto de 18 años o más que también tenga entrada y no pueden acceder a la zona de pista de pie.
   - q: ¿Qué se puede hacer cerca del pabellón?
     a: Nada más cruzar la pasarela sobre el canal se encuentra Brindleyplace, con sus restaurantes y el National SEA LIFE Centre Birmingham. Gas Street Basin, la Biblioteca de Birmingham (Library of Birmingham) y el Symphony Hall quedan a un corto paseo.
 ---
@@ -53,7 +53,7 @@ En una jornada así, el público de la matiné está formado sobre todo por fami
 
 Hay algunas cosas que se repiten casi todas las noches en este pabellón:
 
-- **Control de bolsos en la entrada.** Los pabellones británicos limitan el tamaño de los bolsos y los registran al acceder. El recinto publica en su propia web la normativa vigente sobre bolsos.
+- **Solo bolsos pequeños.** En la entrada se registran todos los bolsos. No pueden superar los 21 × 30 × 19 cm ni tener más de dos compartimentos. No se admiten mochilas.
 - **Tarjeta, no efectivo.** En los bares, puestos de comida y tiendas de artículos oficiales de los pabellones británicos se paga casi exclusivamente sin contacto.
 - **Colas en la tienda al abrir puertas.** Los padres con niños pequeños suelen dirigirse a la tienda de artículos oficiales en cuanto entran, antes de que se llene el recinto.
 - **Entradas.** Las entradas para los espectáculos de este pabellón se venden en la web de taquilla del Utilita Arena Birmingham y a través de sus distribuidores autorizados. Allí figuran también los precios de cada función.

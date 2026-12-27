@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: phu-quoc-dinh-cau
-srcHash: '54573b47e2c4'
+srcHash: 'ba19676aac49'
 title: 'Dinh Cậu: Guía de Viaje de Phu Quoc (4,5★)'
-description: 'Dinh Cậu es el pequeño santuario asentado sobre una roca y el faro de rayas azules y blancas que marca la desembocadura del río Duong Dong: una parada de 10 minutos que conviene hacer entre las 7:00 y las 15:00, antes de que lleguen las multitudes del atardecer. 4,5★ (3.814 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: 'Dinh Cậu es el pequeño santuario asentado sobre una roca y el faro de rayas azules y blancas que marca la desembocadura del río Duong Dong: una parada de 10 minutos que conviene hacer entre las 7:00 y las 15:00, antes de que lleguen las multitudes del atardecer. La entrada es gratuita, abre todos los días de 7:00 a 20:30 y combina de forma natural con un paseo por el mercado nocturno de Duong Dong, justo al lado. Si quieres tener las escaleras para ti solo, evita el horario de 17:00 a 20:00 los fines de semana.'
+description: 'Dinh Cậu es el pequeño santuario asentado sobre una roca y el faro de rayas azules y blancas que se encuentran en la desembocadura del río Duong Dong. Reserva entre 15 y 20 minutos para la visita y ve entre las 7:00 y las 15:00, antes de que lleguen las multitudes del atardecer. 4,5★ (3.814 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: Dinh Cậu es el pequeño santuario asentado sobre una roca y el faro de rayas azules y blancas que se encuentran en la desembocadura del río Duong Dong. Reserva entre 15 y 20 minutos para la visita y ve entre las 7:00 y las 15:00, antes de que lleguen las multitudes del atardecer. La entrada es gratuita, abre todos los días de 7:00 a 20:30 y la visita se combina muy bien con un paseo por el puerto pesquero, justo al lado. Si quieres tener las escaleras para ti solo, evita el horario de 17:00 a 20:00 los fines de semana.
 faq:
   - q: ¿Cuánto cuesta visitar Dinh Cậu?
     a: 'Es gratis. No hay taquilla: se sube por las escaleras y se recorre la zona del santuario y el faro al propio ritmo. Si se enciende incienso, se agradecen pequeñas donaciones en efectivo.'
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: La mayoría de los visitantes necesita entre 15 y 20 minutos. Si te quedas para el atardecer o quieres pasear por el puerto, calcula cerca de una hora.
   - q: ¿Qué hay cerca?
-    a: El mercado nocturno de Duong Dong está a un par de minutos a pie, junto con el puerto pesquero del pueblo y varios restaurantes junto al río, fáciles de combinar en una misma salida.
+    a: El puerto pesquero del pueblo y los restaurantes junto al río están a un par de minutos a pie. El mercado nocturno de la calle Bach Dang perdió el contrato de alquiler a principios de 2026 y los puestos se han ido trasladando, así que pregunta en tu hotel antes de organizar la noche en torno al mercado.
 ---
 
 ## Por qué ir
@@ -36,9 +36,9 @@ Con 15 o 20 minutos basta, salvo que se planee quedarse para el atardecer, en cu
 
 Dinh Cậu está justo en el extremo occidental de Duong Dong, el pueblo principal de Phu Quoc, a poca distancia a pie o a un corto trayecto en taxi o xe om desde la mayoría de los hoteles de la zona.
 
-- **A pie:** quienes se alojen cerca del mercado nocturno o de las pensiones junto al río tienen entre 5 y 10 minutos de caminata.
+- **A pie:** si te alojas en una de las pensiones junto al río, tardarás entre 5 y 10 minutos en llegar andando.
 - **En taxi o Grab:** apenas unos minutos desde cualquier punto de Duong Dong; basta con decirle al conductor "Dinh Cậu".
-- **Se puede combinar con:** el mercado nocturno de Duong Dong, a solo un par de minutos a pie, y el puerto pesquero a lo largo del río.
+- **Se puede combinar con:** el puerto pesquero junto al río, a un par de minutos a pie.
 
 Abre todos los días de 7:00 a 20:30, por lo que funciona igual de bien como parada matutina o vespertina.
 
@@ -58,6 +58,6 @@ Dinh Cậu es un santuario en pleno funcionamiento, no una atracción turística
 - **Pago:** no hay entrada; si se desea encender incienso o dejar una pequeña ofrenda, las donaciones modestas suelen ser bien recibidas.
 - **Etiqueta:** hay que apartarse si alguien está rezando en ese momento y evitar tocar las ofrendas o hacer sonar campanas sin saber para qué sirven.
 - **El error habitual de los turistas:** tratarlo solo como parada fotográfica al atardecer y verlo únicamente a las 18:00. Ir por la mañana permite dedicarle tiempo de verdad al santuario, en lugar de fijarse solo en el paisaje.
-- **Después:** lo ideal es continuar directo hacia el mercado nocturno de Duong Dong para una cena temprana, mientras el puerto todavía brilla con luz dorada.
+- **Después:** lo ideal es cenar temprano en uno de los restaurantes junto al río, mientras el puerto todavía brilla con luz dorada.
 
 Es un lugar pequeño —veinte minutos bastan—, pero se trata de un rincón auténtico y todavía vivo de la vida local, no de una reconstrucción, y eso merece una pausa.

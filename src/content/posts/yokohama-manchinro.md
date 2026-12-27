@@ -58,25 +58,25 @@ faq:
   - q: How much does a meal cost?
     a: It's mid-to-upper range for Chinatown. Expect to pay noticeably more than at casual noodle or bun stalls nearby, especially if you order specialties like abalone, shark fin soup, or Peking duck. Confirm current menu prices before you go, as they change.
   - q: When is the best time to visit to avoid crowds?
-    a: Weekends and midday hours draw the heaviest Chinatown foot traffic. An early weekday lunch, right at opening, is your best bet for a calmer meal and shorter wait.
+    a: Weekends and midday hours draw the heaviest Chinatown foot traffic. An early lunch from Tuesday to Friday, right at opening, is your best bet for a calmer meal and shorter wait. Manchinro closes on Mondays except on public holidays, when it opens from 11am to 10pm.
   - q: Should I book ahead?
     a: Yes, Manchinro is one of Chinatown's best-known restaurants, and tables for dinner or weekend meals fill quickly. Reserve in advance if you can, especially for a group or a private room.
   - q: What's nearby if I want to explore after eating?
     a: Yamashita Park and the waterfront are a 15-20 minute walk away, and Chinatown's main gates, shops, and steamed-bun stalls are all within a few minutes on foot for an after-dinner stroll.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-19'
+updatedDate: '2026-12-28'
 ---
 
 ## Why Manchinro matters in Chinatown
 
-Walk into Yokohama's Chinatown from any of its ornamental gates and you'll notice the crowds thin and thicken around certain landmarks, Manchinro is one of them. It's one of the oldest and most storied names in a neighborhood that's been serving Cantonese food since Chinese merchants settled here in the 1860s. The building itself announces its ambitions before you've even opened the menu: red lacquered columns, gold detailing, carved screens, and a grand staircase that make it feel less like a restaurant and more like a banquet hall built for celebration.
+Walk into Yokohama's Chinatown from any of its ornamental gates and you'll notice the crowds thin and thicken around certain landmarks. Manchinro is one of them. It's one of the oldest and most storied names in a neighborhood that's been serving Cantonese food since Chinese merchants settled here in the 1860s. The building itself announces its ambitions before you've even opened the menu: red lacquered columns, gold detailing, carved screens, and a grand staircase that make it feel less like a restaurant and more like a banquet hall built for celebration.
 
 That opulence is the point. This is where Yokohama families come to mark birthdays, graduations, and anniversaries, not just to grab lunch between sightseeing stops.
 
 ## What to eat
 
-The kitchen works in the classic Cantonese register: whole steamed fish, slow-braised abalone, shark fin soup, Peking duck carved tableside, and a dim sum program that ranges from delicate shrimp har gow to sturdier char siu buns. Portions and presentation lean toward the formal, many dishes arrive as part of set courses rather than à la carte grazing, which suits the restaurant's role as a place for a proper sit-down meal rather than a fast Chinatown snack.
+The kitchen works in the classic Cantonese register: whole steamed fish, slow-braised abalone, shark fin soup, Peking duck carved tableside, and a dim sum program that ranges from delicate shrimp har gow to sturdier char siu buns. Portions and presentation lean toward the formal. Many dishes arrive as part of set courses, which suits the restaurant's role as a place for a proper sit-down meal rather than a quick Chinatown snack.
 
 Given the price level, expect a bill that reflects the ingredients (abalone and shark fin aren't cheap anywhere) and the setting; this isn't the noodle counter or steamed-bun stall you'll find elsewhere on the same block, and it isn't trying to be.
 
@@ -92,9 +92,9 @@ Manchinro sits at 153 Yamashitacho, right in the working core of Chinatown, a fe
 
 ## When to go
 
-Chinatown itself is busiest on weekends and around lunchtime, when tour groups and day-trippers from Tokyo flood the main streets, and Manchinro, as one of the most recognized names in the district, fills accordingly. If you want a calmer meal, aim for an early weekday lunch, sitting down as service opens gives you the best shot at being seated without a wait and lets you actually hear yourself think in a room that gets loud once full.
+Chinatown itself is busiest on weekends and around lunchtime, when tour groups and day-trippers from Tokyo flood the main streets, and Manchinro, as one of the most recognized names in the district, fills accordingly. If you want a calmer meal, aim for an early lunch from Tuesday to Friday. Sitting down as service opens gives you the best shot at being seated without a wait and lets you actually hear yourself think in a room that gets loud once full. Manchinro closes on Mondays except on public holidays, when it opens from 11am to 10pm.
 
-Dim sum lunch is generally a lighter, faster meal than the dinner banquets, so it's the better choice if you're short on time.
+Dim sum lunch is generally a lighter, faster meal than the dinner banquets, so it's the better choice if you're short on time. Last orders for weekday lunch courses are at 2pm. Order dinner courses by 8:30pm and à la carte dishes by 9pm on weekdays or 9:30pm on weekends and public holidays.
 
 ## How to visit like a local
 

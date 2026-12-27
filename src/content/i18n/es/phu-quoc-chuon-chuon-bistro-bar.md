@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: phu-quoc-chuon-chuon-bistro-bar
-srcHash: '85917701e5aa'
+srcHash: '73c670ff00da'
 title: 'Chuồn Chuồn Bistro & Bar: Guía de viaje de Phu Quoc'
 description: Chuồn Chuồn Bistro & Bar es un elegante restaurante-lounge con jardín en la calle Tran Hung Dao, en Phu Quoc Town, conocido por su terraza al aire libre iluminada con farolillos, sus platos de fusión vietnamita y sus cócteles.
-quickAnswer: Chuồn Chuồn Bistro & Bar es un elegante restaurante-lounge con jardín en la calle Tran Hung Dao, en Phu Quoc Town, conocido por su terraza al aire libre iluminada con farolillos, sus platos de fusión vietnamita y sus cócteles. Con una calificación de 4.3 basada en más de 6,000 reseñas y precios de gama media, funciona muy bien como cena relajada antes o después de recorrer el mercado nocturno. Conviene ir al atardecer o después de las 6pm para disfrutar del mejor ambiente, y reservar con antelación o llegar temprano los fines de semana, ya que se llena rápido.
+quickAnswer: Chuồn Chuồn Bistro & Bar es un elegante restaurante-lounge con jardín en la calle Tran Hung Dao, en Phu Quoc Town, conocido por su terraza al aire libre iluminada con farolillos, sus platos de fusión vietnamita y sus cócteles. Con una calificación de 4.3 basada en más de 6,000 reseñas y precios de gama media, es una buena opción para cenar con calma en la colina de Sao Mai. Conviene ir al atardecer o después de las 6pm para disfrutar del mejor ambiente, y reservar con antelación o llegar temprano los fines de semana, ya que se llena rápido.
 faq:
   - q: ¿Cómo llego a Chuồn Chuồn Bistro & Bar desde el aeropuerto?
     a: Está a unos 10–15 minutos en auto desde el Aeropuerto Internacional de Phu Quoc (PQC) en Grab, taxi o scooter alquilado, ubicado sobre la calle Tran Hung Dao, en Phu Quoc Town.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo conviene planear para la visita?
     a: La mayoría de los visitantes pasa entre 1.5 y 2 horas para una cena completa con bebidas, aunque el ambiente relajado del lounge invita a quedarse más tiempo.
   - q: ¿Qué hay cerca para combinar con la visita?
-    a: El mercado nocturno de Dinh Cau está a solo unos minutos en auto o scooter, lo que lo convierte en una combinación natural para el postre o para más comida callejera después de la cena.
+    a: El puerto de Duong Dong y el santuario de Dinh Cau, sobre las rocas, están a unos minutos en auto o scooter. El mercado nocturno de la calle Bach Dang perdió el contrato de alquiler a principios de 2026 y sus puestos se han ido trasladando, así que pregunta en tu hotel antes de organizar tus planes en torno al mercado.
 ---
 
 ## Por qué ir
@@ -28,9 +28,9 @@ Con más de 6,000 reseñas y una calificación de 4.3, es claramente uno de los 
 
 ## Cómo llegar
 
-Chuồn Chuồn se encuentra en la calle Tran Hung Dao (Đường Trần Hưng Đạo), en Phu Quoc Town, una de las principales arterias de la isla que conecta la zona del aeropuerto con el pueblo de Duong Dong y el mercado nocturno. Está a unos 10–15 minutos en auto desde el Aeropuerto Internacional de Phu Quoc (PQC) y a solo unos minutos en auto o scooter del mercado nocturno de Dinh Cau, lo que facilita combinarlo con un paseo nocturno por el puerto.
+Chuồn Chuồn se encuentra en la colina de Sao Mai, en Duong Dong, en el número 69 de la calle Tran Hung Dao, una de las principales vías de la isla que conectan la zona del aeropuerto con el pueblo. Está a unos 10–15 minutos en auto desde el Aeropuerto Internacional de Phu Quoc (PQC).
 
-La mayoría de los visitantes llega en Grab (la aplicación regional de transporte), en taxi o en scooter alquilado, ya que Phu Quoc no cuenta con una red de autobuses públicos orientada a turistas. Si conduces por tu cuenta, busca la entrada sobre Tran Hung Dao cerca de kp7 (Khu Pho 7); la dirección lo ubica en el mismo tramo que otros bares y restaurantes orientados a turistas, así que conviene confirmar el desvío exacto en una app de mapas antes de ir, especialmente de noche, cuando la señalización puede pasar desapercibida.
+La mayoría de los visitantes llega en Grab (la aplicación regional para pedir viajes), en taxi o en scooter alquilado. VinBus también opera autobuses públicos que conectan el aeropuerto, Grand World y otras zonas turísticas. Si conduces por tu cuenta, busca la entrada sobre Tran Hung Dao cerca de kp7 (Khu Pho 7); la dirección lo ubica en el mismo tramo que otros bares y restaurantes orientados a turistas, así que conviene confirmar el desvío exacto en una app de mapas antes de ir, especialmente de noche, cuando la señalización puede pasar desapercibida.
 
 ## Qué ver y comer
 
@@ -48,6 +48,6 @@ La temporada de lluvias (mayo–octubre) también puede funcionar para una visit
 
 ## Cerca de allí y consejos
 
-Combina la visita con una caminata hasta el mercado nocturno de Dinh Cau para el postre o para más comida callejera después: está lo suficientemente cerca como para combinar ambos planes en una sola salida nocturna. Como algunas reseñas mencionan que los períodos de mayor afluencia afectan la rapidez del servicio, ir un poco más temprano en la noche (alrededor de las 5:30–6pm) puede significar una mesa más rápida y un personal más atento antes de que llegue el pico de la cena.
+Llega antes de la puesta de sol para disfrutar de las vistas tanto de día como después de que anochezca. Como algunas reseñas mencionan que los períodos de mayor afluencia afectan la rapidez del servicio, ir un poco más temprano en la noche (alrededor de las 5:30–6pm) puede significar una mesa más rápida y un personal más atento antes de que llegue el pico de la cena.
 
 Como en la mayoría de los restaurantes independientes de Phu Quoc, suelen aceptarse tanto efectivo como tarjeta, pero confirmar las opciones de pago con antelación evita sorpresas.

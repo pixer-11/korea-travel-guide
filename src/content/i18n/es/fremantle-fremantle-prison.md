@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: fremantle-fremantle-prison
-srcHash: '943b4f62e530'
+srcHash: '04176be6c4d2'
 title: 'Prisión de Fremantle: guía de viaje (4.7★)'
 description: En lo alto de la colina que domina el centro de Fremantle, en 1 The Terrace, se alza la antigua prisión de la ciudad. Tiene una valoración de 4.7★ con 4,291 reseñas. Aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: La prisión de Fremantle (Fremantle Prison) se encuentra en 1 The Terrace, en la colina que domina el centro de Fremantle. Los convictos la levantaron en piedra caliza y hoy es Patrimonio de la Humanidad de la UNESCO. Se recorre con visitas guiadas que pasan por las celdas, el patíbulo y los túneles del subsuelo. Los fines de semana, la mayor afluencia se concentra entre las 11am y las 4pm. Si busca visitas más tranquilas, le conviene ir un día laborable.
 faq:
   - q: ¿Cómo se llega a la prisión de Fremantle desde Perth?
-    a: Tome la línea de tren de Fremantle hasta Fremantle Station, la última parada. Desde allí hay unos 15 minutos a pie hasta 1 The Terrace, con una cuesta en el tramo final. El autobús gratuito Fremantle CAT también recorre la ciudad en circuito.
+    a: Tome la línea de tren de Fremantle hasta Fremantle Station, la última parada. Desde allí hay unos 15 minutos a pie hasta 1 The Terrace, con una cuesta en el tramo final. El autobús gratuito Fremantle CAT dejó de circular en 2023.
   - q: ¿Cuál es el momento más tranquilo para visitar la prisión de Fremantle?
-    a: Entre semana hay poca gente de 9am a 5pm. Los fines de semana conviene evitar la franja de 11am a 4pm, que es la de mayor afluencia. El resto del horario es más tranquilo.
+    a: Entre semana hay poca gente de 9am a 5pm. Los fines de semana conviene evitar la franja de 11am a 4pm, que es la de mayor afluencia. El resto del horario, de 9am a 5pm, es más tranquilo. La prisión cierra el Viernes Santo y el día de Navidad.
   - q: ¿Cuánto tiempo hay que dedicar a la prisión de Fremantle?
-    a: Cada visita guiada dura entre 60 y 90 minutos. Si quiere hacer dos, por ejemplo Doing Time y Tunnels, y almorzar en la cafetería, reserve media jornada.
+    a: La mayoría de las visitas guiadas duran entre 60 y 90 minutos, pero Tunnels dura dos horas y media. Si quiere hacer dos, por ejemplo Behind Bars y Tunnels, reserve media jornada.
   - q: ¿La visita Tunnels es apta para todo el mundo?
-    a: No. Se desciende por un pozo con arnés y se recorren túneles inundados, en parte en barca, por lo que existen requisitos de edad y de forma física. Consúltelos en la web oficial al hacer la reserva.
+    a: No. Se desciende por un pozo con arnés y se recorren túneles inundados, en parte en barca, por lo que existen requisitos de edad y de forma física. Debe tener al menos 12 años y pesar entre 40 y 140 kg. También debe llegar sobrio y superar una prueba de alcoholemia.
   - q: ¿Qué más hay cerca de la prisión de Fremantle?
     a: El mercado de Fremantle (Fremantle Markets) está justo cuesta abajo, en South Terrace, junto a la franja de cafés. The Round House y el Centro de Artes de Fremantle también quedan a poca distancia a pie.
 ---
@@ -28,8 +28,8 @@ En 2010 fue declarada Patrimonio de la Humanidad dentro del conjunto de Sitios d
 
 La prisión se conoce sobre todo mediante visitas guiadas, y cada una de ellas se centra en una zona distinta. No obstante, la mayoría del público acude por los recorridos con guía:
 
-- **Doing Time:** es la visita fundamental. Pasa por el bloque de celdas, las celdas de aislamiento y el patíbulo en el que el Estado ejecutaba a los condenados a la horca.
-- **Great Escapes:** dedicada a las fugas. La más célebre es la de los fenianos en 1876, cuando seis presos irlandeses lograron huir a bordo del ballenero estadounidense *Catalpa*.
+- **Behind Bars** recorre el bloque de celdas, las celdas de aislamiento y el patíbulo en el que el Estado ejecutaba a los condenados a la horca.
+- **Convict Prison** y **True Crime** son las otras dos visitas diurnas. La fuga más célebre de la época en que la prisión albergaba a los deportados fue la de los fenianos en 1876, cuando seis presos irlandeses lograron huir a bordo del ballenero estadounidense *Catalpa*.
 - **Tunnels:** provistos de arnés y casco, los participantes descienden por un pozo hasta los túneles inundados bajo la prisión y recorren parte del trayecto en barca. Hay requisitos de edad y de forma física, así que conviene consultarlos al reservar.
 - **Torchlight:** un paseo nocturno a la luz de las linternas que ahonda en los episodios más sombríos de la prisión.
 
@@ -39,19 +39,19 @@ Fíjese en las celdas a medida que avanza, porque su tamaño aumenta conforme se
 
 La afluencia habitual no deja lugar a dudas. Los fines de semana, entre las 11am y las 4pm, las familias y los excursionistas llegados desde Perth llenan los turnos de las visitas más solicitadas. Si se presenta en esa franja sin reserva, es posible que tenga que esperar mucho hasta conseguir plaza.
 
-Entre semana, el ambiente suele ser tranquilo. Los fines de semana también hay calma, siempre que se evite el pico de 11am a 4pm. Los horarios de apertura y de las visitas cambian según la temporada, por lo que es recomendable consultar la web oficial antes de ir.
+Entre semana, el ambiente suele ser tranquilo. Los fines de semana también hay calma, siempre que se evite el pico de 11am a 4pm. El pabellón de acceso abre todos los días de 9am a 5pm, excepto el Viernes Santo y el día de Navidad. Consulte los horarios de las visitas en la web oficial antes de ir.
 
 ## Reserva de turno y normas durante la visita
 
-Reserve su turno por internet antes de acudir, sobre todo si le interesan Tunnels o Torchlight. Sus grupos son reducidos y son los primeros en agotarse. Llegue al pabellón de acceso con algo de antelación para registrarse, ya que los grupos salen a la hora prevista y no esperan a nadie.
+Compre las entradas para las visitas diurnas en la taquilla de la prisión o reserve por teléfono, ya que no se venden por internet. Para Tunnels y Torchlight es obligatorio reservar y pagar por adelantado, y en ambos casos las reservas por internet se cierran a las 3pm del día anterior. Sus grupos son reducidos y son los primeros en agotarse. Llegue al pabellón de acceso con antelación para registrarse, ya que los grupos salen a la hora prevista y no esperan a nadie. Para Tunnels debe llegar 15 minutos antes de la salida o no se le permitirá participar.
 
 Una vez iniciado el recorrido, hay que permanecer con el guía. Muchas zonas de la prisión solo pueden visitarse acompañado, así que no se permite deambular por libre. Los precios vigentes de las visitas y de las entradas combinadas figuran en la web oficial y en el pabellón de acceso. En Australia es habitual pagar con tarjeta, y aquí es la opción más cómoda.
 
-Para Tunnels, lleve calzado con buena sujeción, porque las escaleras y las pasarelas pueden estar mojadas. Calcule entre 60 y 90 minutos por visita. Muchos visitantes reservan dos en el mismo día y aprovechan el intervalo para almorzar en la cafetería.
+Para Tunnels, lleve calcetines o venga con ellos puestos. La prisión proporciona las botas. Calcule entre 60 y 90 minutos para la mayoría de las visitas y dos horas y media para Tunnels. Muchos visitantes reservan dos visitas el mismo día. La cafetería de la prisión está cerrada por reformas y aún no se ha anunciado la fecha de reapertura, así que prevea almorzar en la ciudad.
 
 ## Cómo subir a la colina
 
-Desde Perth, tome la línea de Fremantle hasta la última parada, Fremantle Station. Desde allí hay unos 15 minutos a pie en dirección sudeste atravesando el centro, con una subida constante en el último tramo hasta The Terrace. El autobús gratuito Fremantle CAT también recorre la ciudad en circuito, y resulta práctico si prefiere no subir la cuesta andando.
+Desde Perth, tome la línea de Fremantle hasta la última parada, Fremantle Station. Desde allí hay unos 15 minutos a pie en dirección sudeste atravesando el centro, con una subida constante en el último tramo hasta The Terrace. El autobús gratuito Fremantle CAT, que recorría la ciudad en circuito, dejó de circular en 2023.
 
 Quienes vayan en coche encontrarán aparcamiento cerca de la prisión. Las tarifas aparecen indicadas en los carteles del lugar.
 

@@ -60,30 +60,18 @@ quickAnswer: >-
   gives you the quietest tours.
 faq:
   - q: How do I get to Fremantle Prison from Perth?
-    a: >-
-      Take the Fremantle train line to Fremantle Station, the last stop. It's
-      about a 15-minute walk to 1 The Terrace, uphill at the end. The free
-      Fremantle CAT bus also loops through town.
+    a: Take the Fremantle train line to Fremantle Station, the last stop. It's about a 15-minute walk to 1 The Terrace, uphill at the end. The free Fremantle CAT bus stopped running in 2023.
   - q: When is the quietest time to visit Fremantle Prison?
-    a: >-
-      Weekdays are quiet between 9am and 5pm. On weekends, avoid 11am to 4pm,
-      which is the busiest window. The rest of the 9am to 5pm day is calmer.
+    a: Weekdays are quiet between 9am and 5pm. On weekends, avoid 11am to 4pm, which is the busiest window. The rest of the 9am to 5pm day is calmer. The prison closes on Good Friday and Christmas Day.
   - q: How long should I spend at Fremantle Prison?
-    a: >-
-      Each guided tour runs about 60 to 90 minutes. If you want to do two tours,
-      say Doing Time and Tunnels, and have lunch at the café, allow half a day.
+    a: Most guided tours run about 60 to 90 minutes, but the Tunnels Tour takes two and a half hours. If you want to do two tours, say Behind Bars and Tunnels, allow half a day.
   - q: Is the Tunnels Tour suitable for everyone?
-    a: >-
-      No. You climb down a shaft in a harness and go through flooded tunnels,
-      partly by boat, so age and fitness rules apply. Check them on the official
-      site when you book.
+    a: No. You climb down a shaft in a harness and go through flooded tunnels, partly by boat, so age and fitness rules apply. You must be at least 12 and weigh between 40 and 140 kg. You must also arrive sober and pass a breath test.
   - q: What else is near Fremantle Prison?
-    a: >-
-      Fremantle Markets are just downhill on South Terrace, next to the café
-      strip. The Round House and Fremantle Arts Centre are both walkable too.
+    a: Fremantle Markets are just downhill on South Terrace, next to the café strip. The Round House and Fremantle Arts Centre are both walkable too.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-29'
+updatedDate: '2026-12-28'
 ---
 ## A jail built from the hill it stands on
 
@@ -95,8 +83,8 @@ In 2010 it was World Heritage listed as one of the Australian Convict Sites. You
 
 Tours are the main way to see the prison, and each one covers a different part of it. Most people come for the guided routes, though:
 
-- **Doing Time:** the core tour. It covers the cell block, the solitary cells and the gallows, where the state carried out its hangings.
-- **Great Escapes:** the breakouts. The best known is the 1876 Fenian escape, when six Irish prisoners got out to the American whaling ship *Catalpa*.
+- **Behind Bars** covers the cell block, the solitary cells and the gallows, where the state carried out its hangings.
+- **Convict Prison** and **True Crime** are the other two daytime tours. The best-known breakout from the convict years is the 1876 Fenian escape, when six Irish prisoners got out to the American whaling ship *Catalpa*.
 - **Tunnels:** you go down a shaft into the flooded tunnels below the prison, wearing a harness and hard hat, and part of the route is by boat. Age and fitness rules apply, so check them when you book.
 - **Torchlight:** an after-dark walk by torchlight that leans into the prison's grimmer stories.
 
@@ -106,19 +94,19 @@ Look at the cells as you pass. They get bigger as you move through the decades o
 
 The typical foot-traffic is clear on this. Weekends are busiest between 11am and 4pm, when families and day-trippers from Perth fill the popular tour slots. Try not to turn up in that window without a booking, or you may wait a long time for a place.
 
-Weekdays are generally quiet. Weekends are calmer too, outside that 11am to 4pm peak. Opening hours and tour times change with the season, so check the official site before you go.
+Weekdays are generally quiet. Weekends are calmer too, outside that 11am to 4pm peak. The gatehouse opens daily from 9am to 5pm except on Good Friday and Christmas Day. Check the official website for tour times before you go.
 
 ## Booking a slot and staying with your guide
 
-Book a time slot online before you come, particularly for Tunnels and Torchlight. Those groups are small and sell out first. Get to the gatehouse a little early to check in, because the groups leave on schedule and don't wait.
+Buy day-tour tickets at the prison's ticket office or book by phone, because they aren't sold online. You must book and pay in advance for Tunnels and Torchlight, and online booking for both closes at 3pm the day before. Those groups are small and sell out first. Get to the gatehouse early to check in, because the groups leave on schedule and don't wait. For Tunnels, you must arrive 15 minutes before departure or you won't be admitted.
 
 Once the tour starts, you stay with your guide. Many parts of the prison are only open with a guide, so wandering off isn't an option. Current prices for tours and combination tickets are listed on the official website and at the gatehouse. Card payment is normal in Australia and is the easy way to pay here.
 
-Wear shoes with grip for Tunnels, since the ladders and walkways can be wet. Plan on 60 to 90 minutes for each tour. Many visitors book two tours on the same day and have lunch at the café between them.
+Bring or wear socks for Tunnels. The prison supplies the boots. Plan on 60 to 90 minutes for most tours and two and a half hours for Tunnels. Many visitors book two tours on the same day. The prison café is closed for renovations and no reopening date has been announced, so plan lunch in town.
 
 ## Getting up the hill
 
-From Perth, take the Fremantle line to its last stop at Fremantle Station. From there it's roughly a 15-minute walk south-east through the town centre, with a steady climb at the end up to The Terrace. The free Fremantle CAT bus also runs a loop through town, and it helps if you don't want to walk the hill.
+From Perth, take the Fremantle line to its last stop at Fremantle Station. From there it's roughly a 15-minute walk south-east through the town centre, with a steady climb at the end up to The Terrace. The free Fremantle CAT bus that used to loop through town stopped running in 2023.
 
 If you're driving, there's parking near the prison. Parking fees are shown on the signs there.
 

@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: chicago-cloud-gate
-srcHash: '14204c5d8019'
+srcHash: '6c103576fd3f'
 title: 'Cloud Gate: Guía de Viaje de Chicago'
 description: Cloud Gate —conocida universalmente como "The Bean" (el frijol)— se encuentra en AT&T Plaza, en la esquina noroeste de Millennium Park, 201 E Randolph St.
-quickAnswer: Cloud Gate —conocida universalmente como "The Bean" (el frijol)— se encuentra en AT&T Plaza, en la esquina noroeste de Millennium Park, 201 E Randolph St. Es gratuita, está abierta las 24 horas y lo mejor es visitarla temprano por la mañana o después del atardecer para evitar las multitudes; dedícale entre 20 y 30 minutos, más si quieres tomar fotos bajo la parte cóncava inferior, el "omphalos".
+quickAnswer: Cloud Gate —conocida universalmente como "The Bean" (el frijol)— se encuentra en AT&T Plaza, en la esquina noroeste de Millennium Park, 201 E Randolph St. Es gratuita y está abierta de 6 a.m. a 11 p.m., al igual que el resto de Millennium Park. Para evitar las multitudes, lo mejor es visitarla temprano por la mañana o después del atardecer. Dedícale entre 20 y 30 minutos, más si quieres tomar fotos bajo la parte cóncava inferior, el "omphalos".
 faq:
   - q: ¿Hay que pagar entrada para ver Cloud Gate?
-    a: No. Es una escultura pública gratuita al aire libre en Millennium Park, accesible las 24 horas del día.
+    a: No. Es una escultura pública gratuita al aire libre en Millennium Park, que abre todos los días de 6 a.m. a 11 p.m.
   - q: ¿Cómo llego a Cloud Gate en transporte público?
     a: Toma la línea Red del CTA hasta Lake, la Blue hasta Washington o las líneas Brown, Green, Orange, Pink o Purple hasta Washington/Wabash, y luego camina unos 5–10 minutos hacia el este hasta Millennium Park, en 201 E Randolph St.
   - q: ¿Cuánto tiempo debería planear pasar allí?
     a: La mayoría de los visitantes pasan entre 20 y 30 minutos rodeando y fotografiando la escultura; deja más tiempo si también vas a recorrer el resto de Millennium Park.
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
-    a: Las mañanas de días de semana antes de las 9 a.m. o cerca del atardecer son los momentos más tranquilos; el mediodía y los fines de semana de verano son los más concurridos.
+    a: Los momentos más tranquilos son las mañanas entre semana, de 6 a.m. a 9 a.m., o las horas cercanas al atardecer. El mediodía y los fines de semana de verano son los más concurridos.
   - q: ¿Qué más hay cerca que valga la pena combinar con la visita?
     a: La Crown Fountain, el Jay Pritzker Pavilion, el Lurie Garden y el Art Institute of Chicago (a través del Nichols Bridgeway) están todos a pocos minutos a pie.
 ---
@@ -34,7 +34,7 @@ Varias rutas de autobús del centro circulan por Michigan Avenue y Randolph Stre
 
 Lo obvio es caminar alrededor del Bean por completo y luego pasar por debajo. La parte cóncava inferior —a veces llamada el "omphalos"— crea un reflejo arremolinado y caleidoscópico de todos los que están debajo, y es el punto donde la mayoría de los visitantes hacen fila para tomarse una foto. Al rodear el exterior, notarás que la proporción del reflejo cambia: desde el lado este se ve el horizonte de Chicago estirado y delgado; desde el oeste, los árboles y el césped del parque se curvan.
 
-La luz de primera hora de la mañana (justo después del amanecer) ofrece los reflejos más nítidos y con menos gente en el encuadre, mientras que una visita durante la "hora azul", cuando ya se encienden las luces del horizonte, convierte la superficie en un espejo de tonos cálidos de la ciudad.
+La luz de primera hora de la mañana, una vez que abre el parque a las 6 a.m., ofrece los reflejos más nítidos y con menos gente en el encuadre, mientras que una visita durante la "hora azul", cuando ya se encienden las luces del horizonte, convierte la superficie en un espejo de tonos cálidos de la ciudad.
 
 Cloud Gate es solo una parada dentro de un parque mucho más grande, así que combínala con otras atracciones cercanas en lugar de tratarla como una visita aislada. La Crown Fountain, con sus proyecciones rotativas de rostros en LED y su estanque reflectante, está a poca distancia caminando hacia el sur y es especialmente animada con niños cuando hace buen tiempo. El Jay Pritzker Pavilion, el escenario diseñado por Frank Gehry, alberga conciertos gratuitos de verano a un par de minutos a pie hacia el noreste.
 
@@ -42,9 +42,9 @@ El ala moderna del Art Institute of Chicago está justo enfrente, cruzando Monro
 
 ## Cuándo ir
 
-Cloud Gate nunca cierra y no cobra entrada, así que la elección del momento depende de las multitudes y la luz, no de horarios. Las mañanas de días de semana antes de las 9 a.m. son el período más tranquilo; al mediodía y los fines de semana, especialmente en verano, se registran multitudes densas de grupos turísticos y fotógrafos. Las visitas en invierno implican menos gente y un reflejo más frío y austero de un cielo gris de Chicago, mientras que la primavera y el otoño traen un clima más suave y buena luz natural sin la congestión propia del pico del verano.
+Cloud Gate es de acceso gratuito y tiene el mismo horario que Millennium Park, de 6 a.m. a 11 p.m. todos los días, así que elige el momento de la visita según la afluencia de gente y la luz. De jueves a domingo, después de las 6 p.m., los menores de 18 años solo pueden entrar al parque acompañados de un adulto de 21 años o más. La franja más tranquila es de 6 a.m. a 9 a.m. entre semana. Al mediodía y los fines de semana, especialmente en verano, se congregan numerosos grupos turísticos y fotógrafos. Las visitas en invierno implican menos gente y un reflejo más frío y austero de un cielo gris de Chicago, mientras que la primavera y el otoño traen un clima más suave y buena luz natural sin la congestión propia del pico del verano.
 
-Si te importa conseguir una foto concreta sin obstáculos, llegar justo con la primera luz del día o poco antes del atardecer te da las mejores probabilidades de tener el primer plano despejado.
+Si te importa conseguir una foto concreta sin obstáculos, llegar justo cuando abre el parque a las 6 a.m. o poco antes del atardecer te da las mejores probabilidades de tener el primer plano despejado.
 
 ## Cerca de allí y consejos
 

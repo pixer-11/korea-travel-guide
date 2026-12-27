@@ -57,7 +57,7 @@ faq:
       Miguel.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-15'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
@@ -68,13 +68,13 @@ In the middle sits a bronze equestrian statue of Philip III, the king who ordere
 
 ## Getting there
 
-The plaza sits in Madrid Centro, roughly halfway between Puerta del Sol and the Mercado de San Miguel. The nearest metro is Sol (Lines 1, 2, and 3), from there it's a flat, five-minute walk down Calle Mayor or through Calle de Postas. Ópera (Lines 2 and 5) works almost as well if you're coming from the Royal Palace side, about seven minutes on foot through Calle de Arenal.
+The plaza sits in Madrid Centro, roughly halfway between Puerta del Sol and the Mercado de San Miguel. The nearest metro station is Sol (Lines 1, 2 and 3). From there it's a flat, five-minute walk down Calle Mayor or through Calle de Postas. Ópera (Lines 2 and 5) works almost as well if you're coming from the Royal Palace side, about seven minutes on foot through Calle de Arenal.
 
-There's no dedicated parking at the square itself, and driving into this pedestrianized core is more hassle than it's worth, public transport or a walk from your hotel is the way nearly everyone arrives.
+There's a municipal car park at the square itself, with pedestrian entrances on Calle Zaragoza and Calle Arco del Triunfo, but driving into this pedestrianized core is more hassle than it's worth. Public transport or a walk from your hotel is the way nearly everyone arrives.
 
 ## What to see and do
 
-Walk the full perimeter first. Nine gated entrances puncture the arcade, the grandest being the Arco de Cuchilleros on the south side, where stone steps drop down toward Calle Cava de San Miguel and the tapas bars of Cava Baja. Look up at the Casa de la Panadería, the former bakers' guild hall, its painted exterior is the square's single most photographed detail after the statue itself.
+Walk the full perimeter first. Nine gated entrances puncture the arcade, the grandest being the Arco de Cuchilleros on the south side, where stone steps drop down toward Calle Cava de San Miguel and the tapas bars of Cava Baja. Look up at the Casa de la Panadería, the former bakers' guild hall. Its painted exterior is the square's single most photographed detail after the statue itself.
 
 The plaza has worn many faces over the centuries: it hosted bullfights, public executions during the Inquisition, coronations, and markets, and the numbered floor tiles under your feet mark out the same grid used for royal ceremonies. Today the arcade shelters souvenir shops, a stamp-and-coin market on Sunday mornings, and cafés with outdoor seating, pleasant for a coffee if you don't mind paying a premium for the view, but skip a full meal here and walk two minutes toward Cava Baja or Mercado de San Miguel for better food at better prices.
 
@@ -88,6 +88,6 @@ December brings a large Christmas market that fills the square with wooden stall
 
 This square is squarely on the tourist circuit, so the local move is really about timing and habits, not secrecy. Madrileños pass through Plaza Mayor on their way somewhere else (to Cava Baja for tapas, to Mercado de San Miguel for a vermouth, to Sol for the metro) rather than lingering at an arcade café. Do the same: treat the plaza as a five- or ten-minute stop for photos and the statue, then walk on to eat and drink where prices drop and portions improve.
 
-If you do sit down for a coffee under the arches, a card is accepted almost everywhere now, though tipping is not expected the way it is in the US, rounding up or leaving small change is plenty. The single biggest mistake visitors make is arriving at 1 or 2pm expecting a quiet look at the architecture; that's peak tour-bus hour.
+If you do sit down for a coffee under the arches, cards are accepted almost everywhere now. Tipping is not expected the way it is in the US, and rounding up or leaving small change is plenty. The single biggest mistake visitors make is arriving at 1 or 2pm expecting a quiet look at the architecture; that's peak tour-bus hour.
 
-Come at opening light or after dinner instead, and give yourself fifteen to twenty minutes, not more, before moving on to the older, narrower streets around Cava de San Miguel.
+Come early in the morning or after dinner instead, and give yourself fifteen to twenty minutes before moving on to the older, narrower streets around Cava de San Miguel.

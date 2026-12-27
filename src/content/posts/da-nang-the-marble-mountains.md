@@ -27,11 +27,10 @@ gallery:
 place:
   id: ChIJ2y5L4dQNQjERxeSLc68fbrw
   name: The Marble Mountains
-  address: '81 Huyền Trân Công Chúa, Hoà Hải, Ngũ Hành Sơn, Đà Nẵng 550000, Vietnam'
+  address: 81 Huyền Trân Công Chúa, Hoà Hải, Ngũ Hành Sơn, Đà Nẵng 550000, Vietnam
   rating: 4.4
   userRatingsTotal: 43977
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=13577824764986909893&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=13577824764986909893&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 16.0037104
   lng: 108.2631605
@@ -57,13 +56,14 @@ place:
     venueId: ven_777262663836634c53657852456a514e5164344c3579324a496843
   phone: +84 236 3961 114
   openingHours:
-    - 'Monday: 7:00 AM – 5:30 PM'
-    - 'Tuesday: 7:00 AM – 5:30 PM'
-    - 'Wednesday: 7:00 AM – 5:30 PM'
-    - 'Thursday: 7:00 AM – 5:30 PM'
-    - 'Friday: 7:00 AM – 5:30 PM'
-    - 'Saturday: 7:00 AM – 5:30 PM'
-    - 'Sunday: 7:00 AM – 5:30 PM'
+    - 'Monday: 7:00 AM – 5:00 PM'
+    - 'Tuesday: 7:00 AM – 5:00 PM'
+    - 'Wednesday: 7:00 AM – 5:00 PM'
+    - 'Thursday: 7:00 AM – 5:00 PM'
+    - 'Friday: 7:00 AM – 5:00 PM'
+    - 'Saturday: 7:00 AM – 5:00 PM'
+    - 'Sunday: 7:00 AM – 5:00 PM'
+  hoursSource: https://danangfantasticity.com/en/plan-your-da-nang-journey-2026-updated-admission-prices-for-attractions-and-tourist-sites
 tags:
   - da nang
   - top attraction
@@ -76,18 +76,18 @@ quickAnswer: >-
   steps.
 faq:
   - q: How do I get to the Marble Mountains from Da Nang or Hoi An?
-    a: By taxi, Grab, or rented motorbike. It's about a 20-minute drive from central Da Nang and 15-20 minutes from Hoi An Ancient Town along the coastal road.
+    a: By taxi, Grab, or rented motorbike. It's about a 20-minute drive from central Da Nang and 30 minutes from Hoi An Ancient Town along the coastal road.
   - q: How long should I plan to spend there?
     a: Most visitors need 2-3 hours to walk the cave and pagoda loop on Thuy Son at a relaxed pace, including photo stops at the viewing platforms.
   - q: Is there an elevator, or do I have to climb?
     a: Both options exist. You can walk 156 stone steps up Thuy Son or pay a small additional fee to take an elevator most of the way, which many visitors prefer in the heat.
   - q: What's the best time of day or year to visit?
-    a: Early morning or late afternoon avoids the heat and tour-bus crowds; the dry season from roughly February to August offers safer, less slippery footing in the caves.
+    a: Early morning is best for avoiding the heat and tour-bus crowds. Thuy Son opens from 7am to 5pm. The dry season from roughly February to August offers safer, less slippery footing in the caves.
   - q: What else is nearby worth combining with this visit?
     a: Non Nuoc Beach and My Khe Beach are minutes away for a post-hike swim, and the marble-carving shops in Non Nuoc village at the mountain's base make for an easy browse.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-02'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
@@ -98,7 +98,7 @@ Inside you'll find stalactite-draped grottoes, war-era bullet scars from use as 
 
 ## Getting there
 
-The site sits at 81 Huyền Trân Công Chúa, in Hoà Hải Ward, Ngũ Hành Sơn District, roughly a 20-minute taxi or Grab ride from central Da Nang (My Khe Beach area) and about 15-20 minutes from Hoi An's Ancient Town, making it an easy stop between the two. There's no direct rail or bus line built for tourists, so most visitors arrive by taxi, rented motorbike, or as part of a Hoi An–Da Nang transfer package.
+The site sits at 81 Huyền Trân Công Chúa, in Hoà Hải Ward, Ngũ Hành Sơn District, roughly a 20-minute taxi or Grab ride from the My Khe Beach area of central Da Nang and about 30 minutes from Hoi An's Ancient Town, making it an easy stop between the two. There's no direct rail or bus line built for tourists, so most visitors arrive by taxi, rented motorbike, or as part of a Hoi An–Da Nang transfer package.
 
 If self-driving, look for the motorbike parking lots along Huyền Trân Công Chúa street facing the mountain's main entrance; attendants charge a small fee. The turnoff is easy to spot because of the marble-carving workshops and statue shops lining the road on either side.
 
@@ -117,7 +117,7 @@ At the base, the surrounding village of Non Nuoc has been a marble and stone-car
 
 ## When to go
 
-Aim for early morning (before 9am) or late afternoon to avoid both midday heat and the tour buses that cluster around late morning. The dry season, roughly February to August, gives the most comfortable conditions; Da Nang's wet season (September to December) brings heavier rain that turns cave steps slick. Weekday visits are noticeably quieter than weekends, when local families and tour groups both turn out.
+Thuy Son opens from 7am to 5pm. Aim for the early morning, between 7am and 9am, to avoid both midday heat and the tour buses that cluster around late morning. The dry season, roughly February to August, gives the most comfortable conditions; Da Nang's wet season (September to December) brings heavier rain that turns cave steps slick. Weekday visits are noticeably quieter than weekends, when local families and tour groups both turn out.
 
 ## Nearby & tips
 

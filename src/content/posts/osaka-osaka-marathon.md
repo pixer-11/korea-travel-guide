@@ -59,7 +59,7 @@ The 2027 race starts in front of the Osaka Prefectural Government building and f
 
 Earlier editions, from 2011 to 2018, finished out at INTEX Osaka in the bayside Suminoe area. Older race reports describing a waterfront finish come from those years. The course was redrawn for 2019 with a finish in the centre of the city.
 
-Around the start, runners usually spread across the park's lawns and paths in the cold early light. Some warm up along the moat, and long lines form at the temporary toilets. Spectators usually split away from the runners here and head to points along the route.
+Around the start, runners spread out in the cold early light, and long lines form at the temporary toilets. Spectators can't follow them in. The area by the start is closed to everyone else from about 6:30 am to 10:30 am, and the finish area on the east side of the park until about 5:30 pm. Head for a point along the route instead.
 
 ## Getting a bib: how entry works
 
@@ -71,7 +71,7 @@ The main entry routes are:
 - **Charity entry**, where runners commit to fundraising in exchange for a place; for 2027 it closed on October 19, 2026
 - **Specialist and elite categories**, which come with qualifying requirements
 
-Runners in Japan entered through RUNNET, and overseas applicants through JTB Sports Station. Entry fees, deadlines and the rules for overseas applicants change from edition to edition.
+Runners in Japan entered through RUNNET, and overseas applicants through JTB Sports Station. Entry fees, deadlines and the rules for overseas applicants change from edition to edition. Runners check in at INTEX Osaka, Hall 6, on Friday, February 26 (11 am to 7 pm) or Saturday, February 27 (10 am to 6 pm). There is no check-in on race day.
 
 ## Race-morning trains to the park
 
@@ -98,7 +98,7 @@ Osaka people are loud on race day, and visitors are welcome to join in. The usua
 
 A few habits keep the day running smoothly:
 
-- **Crossing happens only where marshals direct.** The course is closed, and volunteers manage set crossing points.
+- **You can't walk across the course.** While the road is closed, the way to the other side is a footbridge or the entrances of a subway station.
 - **Rubbish goes home.** Public bins are scarce in Japanese cities, and spectators usually take bottles and wrappers with them.
 - **The racing line stays clear.** Spectators don't step onto the road to pass runners water or snacks. The official aid stations handle that.
 - **Trains near the course get busy.** Roads along the course close in stages between about 7:15 am and 4:35 pm, so most people move by rail. Supporters following one runner usually pick two or three viewing points along a single line.

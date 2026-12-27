@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: yokohama-manchinro
-srcHash: '72eb36036e7d'
+srcHash: '4f34ebb7f85d'
 title: 'Manchinro: dónde comer en Yokohama'
 description: Manchinro es el restaurante insignia del barrio chino de Yokohama (Chinatown), donde se sirve una refinada cocina cantonesa en un comedor decorado con esmero, sobre la calle principal de Yamashita-cho.
 quickAnswer: Manchinro es el restaurante insignia del barrio chino de Yokohama (Chinatown), donde se sirve una refinada cocina cantonesa en un comedor decorado con esmero, sobre la calle principal de Yamashita-cho. Los precios son de rango medio-alto, así que conviene ir dispuesto a disfrutar de una comida completa de varios tiempos —un almuerzo de dim sum o una cena estilo banquete— y no de un bocado rápido; además, es mejor reservar con antelación o llegar justo a la apertura para evitar esperas. La estación más cercana es Ishikawacho (línea JR Negishi), a unos 7-8 minutos a pie del corazón de Chinatown.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuánto cuesta comer allí?
     a: 'Los precios son de rango medio-alto para Chinatown: hay que esperar pagar bastante más que en los puestos informales de fideos o bollos cercanos, sobre todo si se piden especialidades como abulón, sopa de aleta de tiburón o pato pekinés. Conviene confirmar los precios actuales del menú antes de ir, ya que pueden cambiar.'
   - q: ¿Cuál es el mejor momento para ir y evitar las multitudes?
-    a: Los fines de semana y las horas del mediodía son cuando más gente circula por Chinatown. La mejor opción para una comida más tranquila y con menos espera es ir a almorzar temprano entre semana, justo cuando abre el restaurante.
+    a: Los fines de semana y las horas del mediodía son cuando más gente circula por Chinatown. La mejor opción para una comida más tranquila y con menos espera es ir a almorzar temprano de martes a viernes, justo cuando abre el restaurante. Manchinro cierra los lunes, salvo cuando son festivos, en cuyo caso abre de 11:00 a 22:00.
   - q: ¿Conviene reservar con antelación?
     a: 'Sí: Manchinro es uno de los restaurantes más conocidos de Chinatown, y las mesas para la cena o para las comidas de fin de semana se llenan rápido. Es recomendable reservar con anticipación, especialmente si se va en grupo o se desea un salón privado.'
   - q: ¿Qué hay cerca para seguir el paseo después de comer?
@@ -44,9 +44,9 @@ Manchinro se encuentra en 153 Yamashitacho, en pleno corazón activo de Chinatow
 
 ## Cuándo ir
 
-Chinatown en sí registra su mayor afluencia los fines de semana y a la hora del almuerzo, cuando los grupos turísticos y los visitantes de un día llegados desde Tokio inundan las calles principales, y Manchinro, al ser uno de los nombres más reconocidos del barrio, se llena en consecuencia. Para disfrutar de una comida más tranquila, lo mejor es ir a almorzar temprano entre semana: sentarse justo cuando abre el servicio ofrece las mejores probabilidades de conseguir mesa sin espera y de poder conversar sin dificultad en un salón que se vuelve ruidoso una vez lleno.
+Chinatown en sí registra su mayor afluencia los fines de semana y a la hora del almuerzo, cuando los grupos turísticos y los visitantes de un día llegados desde Tokio inundan las calles principales, y Manchinro, al ser uno de los nombres más reconocidos del barrio, se llena en consecuencia. Para disfrutar de una comida más tranquila, conviene ir a almorzar temprano de martes a viernes. Llegar justo cuando abre el restaurante es la mejor manera de conseguir mesa sin esperar y disfrutar de un poco de tranquilidad en un salón que se vuelve ruidoso en cuanto se llena. Manchinro cierra los lunes, salvo cuando son festivos, en cuyo caso abre de 11:00 a 22:00.
 
-El almuerzo de dim sum es, en general, una comida más ligera y rápida que los banquetes de la cena, por lo que resulta la mejor opción si el tiempo apremia.
+El almuerzo de dim sum es, en general, una comida más ligera y rápida que los banquetes de la cena, por lo que resulta la mejor opción si el tiempo apremia. Entre semana, los menús de varios tiempos del almuerzo se pueden pedir hasta las 14:00. Los menús de la cena se deben pedir a más tardar a las 20:30 y los platos a la carta, hasta las 21:00 entre semana o las 21:30 los fines de semana y días festivos.
 
 ## Cómo visitarlo como un local
 

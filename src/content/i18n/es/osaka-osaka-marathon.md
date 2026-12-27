@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: osaka-osaka-marathon
-srcHash: '47de93be1707'
+srcHash: 'd89bb546be78'
 title: 'Maratón de Osaka: fechas, entradas y sede (Osaka)'
 description: El Maratón de Osaka 2027 es el domingo 28 de febrero de 2027. La salida es a las 9:15 frente a la sede del Gobierno de la Prefectura de Osaka y la meta está en el Parque del Castillo de Osaka.
 quickAnswer: El Maratón de Osaka 2027 es el domingo 28 de febrero de 2027, con la primera salida a las 9:15. Se sale frente a la sede del Gobierno de la Prefectura de Osaka y la meta está en el Parque del Castillo de Osaka. La inscripción general, por sorteo, se cerró el 28 de agosto de 2026. Ver la carrera es gratis, y las estaciones que rodean el parque son Tanimachi 4-chome, Morinomiya y Osakajokoen.
@@ -32,7 +32,7 @@ La carrera de 2027 sale frente a la sede del Gobierno de la Prefectura de Osaka 
 
 Entre 2011 y 2018, la meta se situaba lejos de allí, en INTEX Osaka, en la zona portuaria de Suminoe. De esos años proceden las crónicas antiguas que hablan de una llegada junto al mar. El recorrido se rediseñó en 2019 y la meta pasó al centro de la ciudad.
 
-En la zona de salida, los corredores suelen repartirse por los céspedes y senderos del parque bajo la fría luz del amanecer. Algunos calientan a lo largo del foso, mientras ante los aseos provisionales se forman largas colas. Es aquí donde los espectadores suelen separarse de los corredores para dirigirse a distintos puntos del recorrido.
+En la zona de salida, los corredores se dispersan bajo la fría luz del amanecer y ante los aseos provisionales se forman largas colas. Los espectadores no pueden entrar con ellos. El acceso está reservado a los corredores en los alrededores de la salida desde las 6:30 hasta las 10:30 aproximadamente, y en la zona de meta, al este del parque, hasta las 17:30 aproximadamente. Para ver la carrera, lo mejor es dirigirse a un punto del recorrido.
 
 ## Cómo conseguir dorsal: así funciona la inscripción
 
@@ -44,7 +44,7 @@ Las principales vías de inscripción son estas:
 - **Inscripción solidaria**: el corredor obtiene su plaza a cambio de comprometerse a recaudar fondos; para 2027 se cerró el 19 de octubre de 2026
 - **Categorías especiales y de élite**: para acceder a ellas hay que cumplir requisitos de clasificación
 
-En Japón la inscripción se hizo a través de RUNNET, y desde el extranjero, a través de JTB Sports Station. Las cuotas de inscripción, los plazos y las condiciones para los solicitantes extranjeros cambian en cada edición.
+En Japón la inscripción se hizo a través de RUNNET, y desde el extranjero, a través de JTB Sports Station. Las cuotas de inscripción, los plazos y las condiciones para los solicitantes extranjeros cambian en cada edición. Los corredores deben acreditarse en el pabellón 6 de INTEX Osaka el viernes 26 de febrero de 11:00 a 19:00 o el sábado 27 de febrero de 10:00 a 18:00. No es posible acreditarse el día de la carrera.
 
 ## En tren hasta el parque la mañana de la carrera
 
@@ -71,7 +71,7 @@ El día de la carrera, la gente de Osaka anima a voz en grito, y los visitantes 
 
 Algunas costumbres contribuyen a que la jornada transcurra sin contratiempos:
 
-- **Solo se cruza donde indican los auxiliares.** El recorrido está cerrado al tráfico y los voluntarios controlan los puntos de cruce establecidos.
+- **No se puede cruzar el recorrido a pie.** Mientras la calle esté cortada, para pasar al otro lado hay que utilizar una pasarela peatonal o los accesos de una estación de metro.
 - **Cada uno se lleva su basura.** En las ciudades japonesas apenas hay papeleras públicas, y los espectadores suelen llevarse consigo botellas y envoltorios.
 - **La trazada de carrera se deja libre.** Los espectadores no bajan a la calzada para dar agua o comida a los corredores; de eso se encargan los avituallamientos oficiales.
 - **Los trenes próximos al recorrido se llenan.** Las calles del trazado se cortan por tramos entre las 7:15 y las 16:35, aproximadamente, así que casi todo el mundo se mueve en tren. Quienes siguen a un corredor concreto suelen escoger dos o tres puntos de observación en una misma línea.

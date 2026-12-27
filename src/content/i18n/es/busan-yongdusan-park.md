@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: busan-yongdusan-park
-srcHash: '54e57b7f303a'
+srcHash: 'ef2281ea87c7'
 title: 'Parque Yongdusan: Guía de viaje de Busan (4,3★)'
 description: El parque Yongdusan es el espacio verde en la colina de Busan situado en Jung-gu, conocido sobre todo por la Torre de Busan y sus vistas de la ciudad y el puerto. 4,3★ (6.710 reseñas). Lo que dicen los visitantes, horarios y consejos.
 quickAnswer: El parque Yongdusan es el espacio verde en la colina de Busan situado en Jung-gu, conocido sobre todo por la Torre de Busan y sus vistas de la ciudad y el puerto. El parque está abierto las 24 horas y suele estar más tranquilo de 7am a 8am, tanto entre semana como los fines de semana. Evita la avalancha de 10am a 9pm los fines de semana si quieres disfrutar de las escaleras mecánicas y los miradores sin agobios.
 faq:
   - q: ¿Cómo llego al parque Yongdusan en metro?
-    a: Toma la Línea 1 del Metro de Busan hasta la estación Nampo y sal por la Salida 7; te deja justo al pie de la colina.
+    a: Toma la Línea 1 del Metro de Busan hasta la estación Nampo y sal por la Salida 7. Desde allí, el parque está a siete minutos a pie.
   - q: ¿Hay que pagar entrada para el parque?
     a: No, los terrenos del parque son gratuitos y están abiertos las 24 horas. Solo el mirador de la Torre de Busan requiere una entrada aparte; conviene revisar el precio actual antes de ir, ya que puede cambiar.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
@@ -26,13 +26,12 @@ El parque se asienta sobre una colina baja en Jung-gu, y es más una experiencia
 
 ## Cómo llegar y subir la colina
 
-La forma más sencilla de llegar es por la estación Nampo (Línea 1 del Metro de Busan), Salida 7, que te deja al pie de la colina en el centro de Nampo-dong.
+La forma más sencilla de llegar es por la Salida 7 de la estación Nampo (Línea 1 del Metro de Busan), a siete minutos a pie del parque.
 
-Desde ahí tienes tres opciones:
+Hay dos formas de subir la colina.
 
 - Subir a pie por las escaleras de piedra y los senderos ajardinados
 - Tomar las escaleras mecánicas al aire libre que atraviesan la colina, un atajo local que evita casi toda la subida
-- Usar el ascensor gratuito dentro de la sucursal Gwangbok de la tienda Lotte Department Store, que te deja cerca de la cima
 
 Como el parque nunca cierra, no hay puerta ni entrada para los terrenos en sí; solo la Torre de Busan tiene su propio acceso pagado.
 
@@ -63,7 +62,7 @@ Las noches ofrecen otro atractivo: la Torre de Busan iluminada contra la oscurid
 El parque Yongdusan es una de las atracciones más visitadas del centro de Busan, así que el objetivo no es encontrar un rincón tranquilo que nadie conozca, sino calcular bien el momento de tu visita para evitar la hora de mayor afluencia.
 
 - Ve temprano. Las mañanas de días de semana de 7am a 8am, o esa estrecha ventana de 7am a 8am los fines de semana, son tu mejor oportunidad de encontrar senderos vacíos.
-- Sáltate las escaleras si andas corto de tiempo: las escaleras mecánicas o el ascensor de Lotte Department Store te ahorran bastante esfuerzo.
+- Sáltate las escaleras si andas corto de tiempo. Las escaleras mecánicas al aire libre te ahorran bastante esfuerzo.
 - Compra la entrada de la torre allí mismo; rara vez es necesario reservar con antelación fuera de las semanas de temporada alta.
 - Combínalo con Nampo-dong y el mercado Gukje, ambos a poca distancia caminando, para que la colina sea una parada más dentro de un recorrido más amplio y no una excursión aparte.
 - El error que comete la mayoría de los visitantes es llegar al mediodía en fin de semana esperando un paseo tranquilo por la colina: es el tramo más concurrido de toda la semana aquí.

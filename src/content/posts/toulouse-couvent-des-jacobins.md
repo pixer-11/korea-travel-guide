@@ -62,41 +62,26 @@ place:
 tags:
   - toulouse
   - historic site
-quickAnswer: >-
-  Couvent des Jacobins in central Toulouse, a few steps from Place du Capitole,
-  is open Tuesday, Wednesday, Friday, Saturday and Sunday from 10am to 6pm, but
-  closed Monday and Thursday. Weekends run busy the entire 10am–6pm window, so a
-  weekday slot near opening is your best shot at an empty nave. Budget 45
-  minutes to an hour for the church, cloister and garden.
+quickAnswer: Couvent des Jacobins in central Toulouse, a few steps from Place du Capitole, is open Tuesday, Wednesday, Friday, Saturday and Sunday from 10am to 6pm, but closed Monday and Thursday. Weekends run busy the entire 10am–6pm window, so a slot near opening on Tuesday, Wednesday or Friday is your best shot at an empty nave. Budget 45 minutes to an hour for the church, cloister and garden.
 faq:
   - q: What are the opening hours for Couvent des Jacobins?
-    a: >-
-      Tuesday, Wednesday, Friday, Saturday and Sunday from 10am to 6pm. It's
-      closed Monday and Thursday.
+    a: Tuesday, Wednesday, Friday, Saturday and Sunday from 10am to 6pm. It's closed on Mondays and, except for booked groups, on Thursdays. It also closes on 1 January, 1 May and 25 December, and at 4pm on 24 and 31 December.
   - q: How do I get to Couvent des Jacobins?
-    a: >-
-      Take Metro Line A to Capitole station; it's about a 3-minute walk from
-      there, and 5 minutes from Place du Capitole.
+    a: Take Metro Line A to Capitole station; it's about a 3-minute walk from there, and 5 minutes from Place du Capitole.
   - q: How long should I spend inside?
-    a: >-
-      45 minutes to an hour covers the nave, Aquinas' tomb, the Chapelle
-      Saint-Antonin frescoes and the cloister garden.
+    a: 45 minutes to an hour covers the nave, Aquinas' tomb, the Chapelle Saint-Antonin frescoes and the cloister garden.
   - q: When is it least crowded?
-    a: >-
-      Weekends stay busy the entire 10am–6pm opening window. Aim for a weekday,
-      ideally right at 10am opening, to avoid tour groups.
+    a: Weekends stay busy the entire 10am–6pm opening window. Aim for Tuesday, Wednesday or Friday, ideally right at the 10am opening, to avoid tour groups.
   - q: What's the must-see detail inside?
-    a: >-
-      The palmier vault: the last of seven columns in the nave, fanning into 22
-      ribs and considered the widest vault span in medieval architecture.
+    a: The palmier vault spans the last of the seven columns in the nave, where 22 stone ribs fan out to form what is considered the widest vault span in medieval architecture.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-17'
+updatedDate: '2026-12-28'
 ---
 
 ## Palm-tree vaults, not palm trees
 
-The nave is the reason people come. A single row of seven slim columns runs down the middle of the church, each one fanning out at the top into 22 stone ribs, like an avenue of palm trees carved in rock. The last column, called the palmier, is the widest vault span in medieval architecture still standing. Light comes through tall stained-glass windows in reds and blues, original to the 13th and 14th centuries when the Dominican order built this as their mother church.
+The nave is the reason people come. A single row of seven slim columns runs down the middle of the church, each one fanning out at the top into 22 stone ribs, like an avenue of palm trees carved in rock. The last column, called the palmier, supports the widest surviving vault span in medieval architecture. Light comes through tall stained-glass windows in reds and blues, original to the 13th and 14th centuries when the Dominican order built this as their mother church.
 
 Thomas Aquinas is buried here, in a chest tomb beneath the altar, moved to Toulouse in 1369. The Dominicans founded their order in this city in 1215, and this convent became their intellectual base; Aquinas taught and wrote for the order before his death in 1274. That relic is why art historians and pilgrims both show up.
 
@@ -107,7 +92,8 @@ Step out the side door into a covered cloister walk, arcaded on all four sides a
 ## Hours, tickets, getting there
 
 - **Open:** Tuesday, Wednesday, Friday, Saturday, Sunday, 10am–6pm
-- **Closed:** Monday and Thursday
+- **Closed:** Monday and Thursday, plus 1 January, 1 May and 25 December
+- **Early closing:** 4pm on 24 and 31 December
 - **Metro:** Capitole station (Line A), 3-minute walk
 - **Nearby:** Place du Capitole and the Capitole itself, a 5-minute walk
 - Confirm current admission prices before you go; the church interior has historically been free, with a small fee for the cloister.
@@ -116,7 +102,7 @@ Weekends are busy across the full 10am–6pm stretch, so don't expect a lull on 
 
 ## Getting in without the crowd
 
-This is one of Toulouse's most visited monuments, so treat it like a popular sight, not a quiet find. Arriving right when doors open at 10am on a weekday usually beats the tour groups that build through midday. Keep your voice low inside; it's a working sacred space as well as a monument, and Mass or events occasionally close sections without notice.
+This is one of Toulouse's most visited monuments, so treat it like a popular sight, not a quiet find. Arriving right when doors open at 10am on Tuesday, Wednesday or Friday usually beats the tour groups that build through midday. Keep your voice low inside; it's a working sacred space as well as a monument, and Mass or events occasionally close sections without notice.
 
 - Wear layers: the stone interior stays cool even in Toulouse's hot summers.
 - Look up in the Chapelle Saint-Antonin for the fresco cycle.

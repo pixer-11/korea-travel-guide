@@ -58,12 +58,12 @@ faq:
   - q: Can visitors go inside the temple?
     a: No, the inner sanctum is reserved for Hindu worshippers. Visitors can walk around the base of the rock at low tide and explore the surrounding cliffs, shrines, and Pura Batu Bolong nearby.
   - q: How much time should I plan for the visit?
-    a: Plan on 1.5 to 2.5 hours, including the walk from the parking area through the market strip, time at both the main temple and Batu Bolong, and waiting for sunset if that's your goal.
+    a: Plan on 1.5 to 2.5 hours to explore the market strip, the main temple and Batu Bolong, or 2.5 to 4.5 hours if you arrive in mid-afternoon and stay for sunset.
   - q: What else is nearby worth combining with Tanah Lot?
     a: Tanah Lot Beach's black sand shoreline is right there, and the Jatiluwih rice terraces (a UNESCO World Heritage site) are about 45 minutes further inland for a fuller day trip.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-26'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
@@ -76,7 +76,7 @@ It was reportedly established in the 16th century by the priest Dang Hyang Nirar
 
 Tanah Lot sits roughly 20 km northwest of Seminyak and about 30-40 km from Ubud, translating to 45 minutes to just over an hour by car depending on traffic. There's no practical public bus route, so most visitors arrive by private driver/charter (easily arranged through hotels or apps like Grab/Gojek for the return leg), a rented scooter, or as a stop on an organized south/west Bali day tour that often pairs it with Alas Kedaton monkey forest or the rice terraces near Jatiluwih.
 
-Parking is a large paid lot a short walk from the entrance gate; from there it's a flat 10-15 minute walk through a market strip of sarongs, snacks, and souvenirs down to the temple grounds. If self-driving, aim to arrive by mid-afternoon, the access road backs up badly in the hour before sunset.
+Parking is a large paid lot a short walk from the entrance gate; from there it's a flat 10-15 minute walk through a market strip of sarongs, snacks, and souvenirs down to the temple grounds. If you're driving yourself, aim to arrive by mid-afternoon as the access road backs up badly in the hour before sunset.
 
 ## What to see and do
 
@@ -86,8 +86,8 @@ Local attendants near the base sometimes offer blessings with holy water for a d
 
 ## When to go
 
-Sunset is the obvious draw, the sky over the water typically peaks between about 5:30 and 6:30pm depending on the season, with the temple rock turning to near-silhouette. But this is also when tour buses converge, so the clifftop paths and viewing terraces get genuinely crowded. For a calmer visit with softer light and thinner crowds, arrive in the late morning or early-to-mid afternoon (10am-2pm), then either leave before the sunset rush or find a spot early and wait it out. Dry season (April-October) gives more reliable clear sunsets; rainy season (November-March) can mean cloud cover blocking the payoff entirely.
+Sunset is the obvious draw. The sky over the water typically peaks between about 5:30 and 6:30pm depending on the season, with the temple rock turning to near-silhouette. But this is also when tour buses converge, so the clifftop paths and viewing terraces get genuinely crowded. For a calmer visit with softer light and thinner crowds, arrive in the late morning or early-to-mid afternoon (10am-2pm), then either leave before the sunset rush or find a spot early and wait it out. Dry season (April-October) gives more reliable clear sunsets; rainy season (November-March) can mean cloud cover blocking the payoff entirely. Don't plan the visit for Nyepi, the Balinese day of silence, which usually falls in March. For 24 hours from 6am everyone on the island stays indoors and nothing opens, sights included.
 
 ## Nearby & tips
 
-Combine the visit with nearby Tanah Lot Beach for a walk on black volcanic sand, or continue to Jatiluwih's UNESCO-listed rice terraces (about 45 minutes further north) if doing a fuller west-Bali day. Dress modestly, sarongs are provided/rented at the entrance if needed, as this is an active religious site. Confirm current entrance fees and hours locally or with your driver before heading out, as these are adjusted periodically.
+Combine the visit with nearby Tanah Lot Beach for a walk on black volcanic sand, or continue to Jatiluwih's UNESCO-listed rice terraces (about 45 minutes further north) if doing a fuller west-Bali day. Dress modestly as this is an active religious site. Sarongs are provided or available to rent at the entrance if needed. Confirm current entrance fees and hours locally or with your driver before heading out, as these are adjusted periodically.

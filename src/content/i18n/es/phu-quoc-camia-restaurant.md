@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: phu-quoc-camia-restaurant
-srcHash: '63fa51a5d6bc'
+srcHash: '657adf0ba9ca'
 title: 'Camia Restaurant: dónde comer en Phu Quoc'
 description: Camia Restaurant es un local frente al mar en Ong Lang Beach, en la calle Le Thuc Nha, al norte de la ciudad de Duong Dong, ideal para visitar al atardecer y disfrutar de marisco fresco con los pies casi en la arena.
 quickAnswer: Camia Restaurant es un local frente al mar en Ong Lang Beach, en la calle Le Thuc Nha, al norte de la ciudad de Duong Dong, ideal para visitar al atardecer y disfrutar de marisco fresco con los pies casi en la arena. Tiene una valoración excepcional de 4.8 en casi 2,500 reseñas, así que conviene llegar a primera hora de la tarde-noche o reservar con antelación en temporada alta (nov-abr) para conseguir mesa justo junto al agua.
@@ -26,7 +26,7 @@ Es el tipo de lugar en torno al cual los viajeros organizan una noche entera, en
 
 ## Cómo llegar
 
-Camia está justo en la playa, en la calle Le Thuc Nha, en Ong Lang, un distrito costero situado aproximadamente entre 15 y 20 minutos en coche o scooter al norte de Duong Dong, la ciudad principal de Phu Quoc y sede del aeropuerto y del mercado nocturno. En la isla no hay una red de tren o autobús en la que se pueda confiar, así que las opciones prácticas son alquilar una scooter (ampliamente disponible en Duong Dong por unos pocos cientos de miles de VND al día), pedir un coche o moto de Grab a través de la app, o tomar un taxi del hotel.
+Camia está justo en la playa, en la calle Le Thuc Nha, en Ong Lang, un distrito costero situado aproximadamente entre 15 y 20 minutos en coche o scooter al norte de Duong Dong, la ciudad principal de Phu Quoc. En la isla no hay una red de tren o autobús en la que se pueda confiar, así que las opciones prácticas son alquilar una scooter (hay muchos sitios donde hacerlo en Duong Dong), pedir un coche o moto de Grab a través de la app, o tomar un taxi del hotel.
 
 Si te alojas en uno de los resorts de Ong Lang —este tramo de costa está salpicado de resorts de bungalows de gama media—, muchos están a solo cinco o diez minutos en scooter. Si vienes desde Long Beach o Duong Dong, sigue la carretera costera hacia el norte; el último tramo hacia Le Thuc Nha es un camino de arena más estrecho, así que ve despacio después del anochecer y lleva la linterna del móvil a mano para el trayecto desde donde aparques hasta la zona del restaurante.
 
@@ -40,7 +40,7 @@ Como el precio del marisco fresco varía según la pesca del día y la temporada
 
 La puesta de sol es el gran atractivo: al estar orientada al oeste, la playa de Ong Lang hace que el sol se hunda en el Golfo de Tailandia casi justo frente a las mesas, así que llegar entre las 5:30 y las 6:30 de la tarde en temporada seca (aproximadamente de noviembre a abril, cuando los cielos están más despejados y el mar en calma) te da la mejor luz durante la cena.
 
-La temporada de lluvias (mayo-octubre) trae aguaceros por la tarde y un mar más agitado, pero las noches suelen despejarse, y restaurantes como este normalmente cuentan con asientos cubiertos como alternativa. Dado el volumen de reseñas, las noches de fin de semana y de temporada alta pueden llenar rápido las mesas frente al mar, así que llamar con antelación o llegar justo a la apertura para conseguir un buen sitio es una precaución razonable.
+La temporada de lluvias (mayo-octubre) trae aguaceros por la tarde y un mar más agitado, pero las noches suelen despejarse, y restaurantes como este normalmente cuentan con asientos cubiertos como alternativa. Las mesas frente al mar pueden llenarse rápido las noches de fin de semana y de temporada alta, así que llama con antelación o llega temprano para cenar si quieres conseguir un buen sitio.
 
 ## Cerca de allí y consejos
 

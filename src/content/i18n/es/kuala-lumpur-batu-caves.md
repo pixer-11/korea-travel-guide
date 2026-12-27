@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: kuala-lumpur-batu-caves
-srcHash: 'a0dbf791c4f0'
+srcHash: '69646161c0bc'
 title: 'Batu Caves: Guía de viaje de Kuala Lumpur'
 description: Batu Caves es un complejo de cuevas de piedra caliza convertido en santuario hindú en el extremo norte de Kuala Lumpur, marcado por una estatua dorada de 42,7 metros del dios Murugan y una exigente subida de 272 escalones pintados con los colores del arcoíris.
-quickAnswer: Batu Caves es un complejo de cuevas de piedra caliza convertido en santuario hindú en el extremo norte de Kuala Lumpur, marcado por una estatua dorada de 42,7 metros del dios Murugan y una exigente subida de 272 escalones pintados con los colores del arcoíris. Toma el tren KTM Komuter desde KL Sentral hasta la estación de Batu Caves (para justo a la entrada), dedica entre 1,5 y 2 horas a explorar la Cueva del Templo (Temple Cave) y la Cueva Oscura (Dark Cave), y ve temprano por la mañana en día de semana para evitar tanto el calor como las multitudes.
+quickAnswer: Batu Caves es un complejo de cuevas de piedra caliza convertido en santuario hindú en el extremo norte de Kuala Lumpur, marcado por una estatua dorada de 42,7 metros del dios Murugan y una exigente subida de 272 escalones pintados con los colores del arcoíris. Toma el tren KTM Komuter desde KL Sentral hasta la estación de Batu Caves, justo a la entrada, dedica entre 1,5 y 2 horas a explorar la Cueva del Templo (Temple Cave) y los santuarios cercanos, y ve a primera hora de la mañana entre semana para evitar tanto el calor como las multitudes.
 faq:
   - q: ¿Cómo llego a Batu Caves desde el centro de Kuala Lumpur?
     a: 'Toma el tren KTM Komuter desde KL Sentral en dirección a Batu Caves: el trayecto dura unos 30 minutos y la estación queda justo al pie de las escaleras. Un Grab o taxi tarda entre 25 y 40 minutos según el tráfico y cuesta más.'
   - q: ¿Cuánto cuesta entrar a Batu Caves?
-    a: La Cueva del Templo principal y la escalera son de entrada libre, al ser un santuario abierto. El recorrido guiado por la Cueva Oscura y cualquier añadido de museo tienen un pequeño costo aparte, que puede cambiar, así que confirma los precios vigentes en las taquillas al llegar.
+    a: La Cueva del Templo principal y la escalera son de entrada libre, al ser un santuario abierto. La Cueva Ramayana (Ramayana Cave) y Cave Villa se encuentran al pie de las escaleras y cobran por separado una pequeña tarifa de entrada.
   - q: ¿Cuánto tiempo debería planear pasar allí?
-    a: Calcula entre 1,5 y 2 horas para las escaleras, la Cueva del Templo y los santuarios cercanos; añade entre 45 minutos y una hora si haces el recorrido guiado de la Cueva Oscura.
+    a: Calcula entre 1,5 y 2 horas para las escaleras, la Cueva del Templo y los santuarios cercanos. Los recorridos guiados por la Cueva Oscura se suspendieron en enero de 2019 y aún no se ha anunciado una fecha de reapertura.
   - q: ¿Cuál es el mejor momento del día para visitarlo?
     a: Ve temprano, idealmente antes de las 9 a. m. en un día de semana, para evitar tanto el calor del mediodía en la escalera al aire libre como las multitudes más densas, que aumentan avanzada la mañana y los fines de semana.
   - q: ¿Es Batu Caves apto para niños o personas con problemas de movilidad?
@@ -26,7 +26,7 @@ Detrás de él, un acantilado de piedra caliza vertical horadado por cuevas que 
 
 ## Cómo llegar
 
-Desde KL Sentral, sube al tren KTM Komuter en la línea Port Klang o Batu Caves: es un trayecto directo de unos 30 minutos y la estación literalmente te deja al pie de las escaleras, sin necesidad de negociar con ningún taxi. También es una de las formas más económicas de visitar un gran atractivo de KL: apenas unos pocos ringgits por trayecto.
+Desde KL Sentral, toma un tren KTM Komuter de la línea Batu Caves–Pulau Sebang con destino a Batu Caves. Es un trayecto directo de unos 30 minutos y la estación literalmente te deja al pie de las escaleras, sin necesidad de negociar con ningún taxi. También es una de las formas más económicas de visitar un gran atractivo de KL: apenas unos pocos ringgits por trayecto.
 
 Si prefieres usar una app de transporte, un Grab desde el centro de KL suele tardar entre 25 y 40 minutos según el tráfico en Middle Ring Road, más en horas punta. No hace falta reservar nada con antelación: es un santuario público al aire libre, no una atracción con entrada.
 
@@ -34,7 +34,7 @@ Si prefieres usar una app de transporte, un Grab desde el centro de KL suele tar
 
 Los 272 escalones son la atracción principal incluso antes de llegar a una cueva; pintados con tonos degradados del arcoíris desde 2018, son lo bastante empinados como para querer llevar una botella de agua, y hay macacos que patrullan las barandillas en busca de bocadillos desatendidos o pendientes colgantes. En la cima, la Cueva del Templo (Temple Cave) se abre en una caverna con aire de catedral, con un hueco en el techo por donde se cuela luz natural que ilumina los santuarios dedicados a Murugan y a otras deidades hindúes; las paredes de piedra caliza, veteadas y goteantes, y el humo del incienso ascendiendo hacia el haz de luz diurna.
 
-Antes de comenzar la subida, busca la Cueva Ramayana (Ramayana Cave) y la Cueva Oscura (Dark Cave) al pie del complejo; esta última, gestionada por un grupo de conservación, alberga una especie realmente rara de araña de trampilla y una colonia de murciélagos frugívoros, y solo se puede visitar en un recorrido guiado que también aborda la ecología de la cueva.
+Antes de comenzar la subida, busca la Cueva Ramayana (Ramayana Cave) al pie de las escaleras. La entrada a la Cueva Oscura (Dark Cave) está a media subida. Esta cueva alberga una especie realmente rara de araña de trampilla y una colonia de murciélagos frugívoros, pero los recorridos guiados se suspendieron en enero de 2019 y aún no se ha anunciado una fecha de reapertura.
 
 Alrededor del complejo pasarás junto a santuarios más pequeños, un Buda reclinado y puestos que venden guirnaldas de flores, cocos y bebidas frías.
 
@@ -46,9 +46,9 @@ Los días de semana son más tranquilos que los fines de semana, cuando confluye
 
 ## Cómo visitarlo como un local
 
-Batu Caves es un templo en funcionamiento, no un decorado para fotos, así que vístete cubriendo hombros y rodillas; hay sarongs disponibles para alquilar en la entrada si llegas en pantalón corto. Quítate los zapatos antes de entrar en los santuarios de la cueva principal; hay zonas para dejarlos cerca de las escaleras. El pago de guirnaldas, cocos o el tour de la Cueva Oscura suele hacerse en efectivo, en ringgits, aunque los pequeños puestos rara vez aceptan tarjetas.
+Batu Caves es un templo en funcionamiento, no un decorado para fotos, así que vístete cubriendo hombros y rodillas; hay sarongs disponibles para alquilar en la entrada si llegas en pantalón corto. Quítate los zapatos antes de entrar en los santuarios de la cueva principal; hay zonas para dejarlos cerca de las escaleras. Las guirnaldas y los cocos suelen pagarse en efectivo, en ringgits, ya que los pequeños puestos rara vez aceptan tarjetas.
 
-No reserves nada con antelación: simplemente te presentas, aunque el recorrido guiado de la Cueva Oscura a veces funciona por orden de llegada, así que pregunta en su taquilla poco después de llegar en lugar de dejarlo para el camino de vuelta. El error más grande que cometen los visitantes es tratar a los monos como si fueran atrezzo para fotos: te arrebatarán gafas de sol, comida y teléfonos directamente de las manos, así que mantén las bolsas cerradas y los snacks fuera de la vista en las escaleras.
+No necesitas reservar con antelación para visitar la Cueva del Templo. Basta con que vayas directamente. El error más grande que cometen los visitantes es tratar a los monos como si fueran atrezzo para fotos: te arrebatarán gafas de sol, comida y teléfonos directamente de las manos, así que mantén las bolsas cerradas y los snacks fuera de la vista en las escaleras.
 
 Al ser uno de los puntos de referencia más visitados del Valle de Klang, no esperes soledad: lo ideal es llegar a la hora de apertura, hacer primero la subida y la Cueva del Templo mientras hace fresco y hay poca gente, y luego recorrer las cuevas de nivel inferior y los puestos a medida que aumenta la multitud.
 

@@ -1,8 +1,6 @@
 ---
 title: 'Fashion Walk Food Street: Where to Eat in Causeway Bay'
-description: >-
-  Fashion Walk Food Street is an open-air cluster of restaurants tucked into the
-  Fashion Walk shopping strip in Causeway Bay, open daily 11:30am–10:30pm.
+description: Food Street is the open-air restaurant row of Fashion Walk in Causeway Bay, beside Victoria Park. What to eat, which exit to use and when to go.
 country: Hong Kong
 region: Causeway Bay
 category: restaurant
@@ -24,123 +22,69 @@ gallery:
 place:
   id: ChIJ1eUMdFYABDQRWaUtGn67QWw
   name: Fashion Walk Food Street
-  address: 'Causeway Bay, Hong Kong Island, Hong Kong'
+  address: Causeway Bay, Hong Kong Island, Hong Kong
   rating: 4.1
   userRatingsTotal: 95
   priceLevel: 2
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=7800722179861882201&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=7800722179861882201&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 22.2823583
   lng: 114.18525319999999
-  openingHours:
-    - 'Monday: 11:30 AM – 10:30 PM'
-    - 'Tuesday: 11:30 AM – 10:30 PM'
-    - 'Wednesday: 11:30 AM – 10:30 PM'
-    - 'Thursday: 11:30 AM – 10:30 PM'
-    - 'Friday: 11:30 AM – 10:30 PM'
-    - 'Saturday: 11:30 AM – 10:30 PM'
-    - 'Sunday: 11:30 AM – 10:30 PM'
-  busyness:
-    updated: 2026-08-14T00:00:00.000Z
-    weekdayQuiet:
-      - 16
-      - 21
-    weekendBusy:
-      - 13
-      - 14
-      - 15
-      - 16
-      - 17
-      - 18
-      - 19
-      - 20
-    venueId: ven_77575137366e477455615752514442415946644d5565314a496843
+  hoursOmitted: Each restaurant on the street keeps its own hours
 tags:
   - causeway bay
   - street food
-quickAnswer: >-
-  Fashion Walk Food Street is an open-air cluster of restaurants tucked into the
-  Fashion Walk shopping strip in Causeway Bay, open daily 11:30am–10:30pm. It's
-  mid-range, easygoing, and less packed than the malls nearby — weekdays from
-  4pm–10pm are the calmest window. Skip the 1pm–9pm weekend crunch if you want a
-  table without waiting.
+quickAnswer: Food Street is the open-air restaurant row of Fashion Walk, the shopping precinct beside Victoria Park in Causeway Bay. Expect proper restaurants, bars and a coffee shop with outdoor tables, not street stalls. Take the MTR to Causeway Bay and use Exit E. Each place keeps its own hours, and weekends are busiest from about 1pm to 9pm.
 faq:
   - q: How do I get to Fashion Walk Food Street?
-    a: >-
-      Take the MTR Island Line to Causeway Bay Station and leave via exit F1 or
-      F2. It's a short walk along Kingston Street/Cleveland Street into the
-      Fashion Walk shopping area.
-  - q: What time is quietest to visit?
-    a: >-
-      Weekdays between 4pm and 10pm are the calmest stretch. Weekends get busy
-      from 1pm and stay crowded until around 9pm, so avoid that window if you
-      can.
-  - q: What's the price range like?
-    a: >-
-      It's mid-range overall — mostly casual, shareable dishes from independent
-      stalls, so you can eat cheaply at one counter and splash out slightly more
-      at another.
-  - q: How long should I spend there?
-    a: >-
-      An hour to 90 minutes is enough to walk the strip, order from a couple of
-      stalls, and grab dessert on the way out.
-  - q: What's nearby if I want to combine a visit?
-    a: >-
-      Victoria Park and Times Square shopping centre are both within a short
-      walk, making this an easy add-on to a Causeway Bay shopping day.
+    a: Take the MTR Island Line to Causeway Bay and leave by Exit E. It's about five minutes on foot. Food Street is at the Victoria Park end of Fashion Walk, off Kingston Street.
+  - q: Is it a street-food market?
+    a: No, the name is misleading. It's a short pedestrian lane of restaurants, with menus, table service and seats both indoors and outdoors.
+  - q: What can I eat there?
+    a: Noodles, pho, pizza, steak and Korean bar food, plus speciality coffee, craft beer and cocktails. Hao Tang Hao Mian and Brass Spoon both have a Bib Gourmand recommendation from the Michelin Guide.
+  - q: What time is quietest?
+    a: Weekday afternoons and evenings. Weekends get busy from about 1pm and stay that way until around 9pm, so book ahead if you want dinner on a Saturday or Sunday.
+  - q: What's nearby?
+    a: Victoria Park is right next to Fashion Walk, and Times Square is an 8 to 10 minute walk away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-30'
+updatedDate: '2026-12-28'
 ---
-You smell it before you see it. Grilled skewers, fried garlic, the sugary drift of a bubble-waffle stand, Fashion Walk Food Street announces itself down a side lane of Causeway Bay's Fashion Walk precinct, a stretch of open-fronted restaurants and quick-eat counters wedged between clothing boutiques.
-
-It's not a single restaurant but a strip: a run of independently run kitchens sharing outdoor-facing seating and a shared, unhurried rhythm. Neon signage overhead, plastic stools spilling onto the pavement, staff calling orders through open kitchens, it feels closer to a night-market lane than a mall food court.
+Food Street (食街) sounds like a row of snack stalls. It isn't one. This is the restaurant lane of Fashion Walk, the shopping precinct between Causeway Bay station and Victoria Park, and most places here have menus, waiters and tables both inside and out.
 
 ## Why go
 
-This isn't a polished dining destination, and it doesn't try to be. It's a mid-range, reliably decent option when you want to eat well without booking ahead or dressing up.
+The main reason is the outdoor seating. The mall itself bills Food Street as its place for alfresco dining, which is handy in a district where most restaurants are upstairs or indoors.
 
-The draw is variety packed into a short walk (Cantonese comfort food, Japanese grills, Korean stalls, dessert counters) all within shouting distance of each other. You graze, you compare menus posted outside, you sit wherever smells best that day.
+The other reason is choice. Noodles, pizza, steak, Korean bar food and craft beer are all within a minute of each other, so it suits a group that can't agree on dinner.
 
 ## Getting there
 
-Fashion Walk sits a few minutes' walk from Causeway Bay MTR Station (Island Line); exit F1 or F2 puts you closest to the shopping strip. From there, follow the signs toward Kingston Street and Cleveland Street, where the Fashion Walk cluster of shops and eateries fans out.
+Take the MTR Island Line to Causeway Bay and leave by Exit E. Fashion Walk spreads over Great George Street, Paterson Street, Kingston Street and Cleveland Street. Food Street is a pedestrian lane at the Victoria Park end, off Kingston Street, about five minutes on foot from the station.
 
-If you're coming from Times Square or Sogo, it's a flat 8–10 minute walk east through Causeway Bay's grid of shopping streets.
+From Times Square or Sogo, allow 8 to 10 minutes. The pavements are flat all the way.
 
-## What to expect
+## What to eat
 
-Don't come expecting a single set menu. This is a food street, so options rotate by stall.
+Tenants change, as they do in any mall. Fashion Walk names these among its restaurants:
 
-Typical picks you'll find along the strip:
-
-- Charcoal-grilled skewers and yakitori-style counters
-- Hong Kong–style cha chaan teng snacks (satay noodles, egg waffles)
-- Korean fried chicken and tteokbokki stalls
-- Japanese donburi and ramen spots
-- Bubble tea and soft-serve counters for the walk home
-
-Portions lean casual and shareable rather than formal sit-down courses. It suits a wandering, one-dish-here-one-dish-there approach more than a single reserved table.
+- **Noodles:** Hao Tang Hao Mian, and pho at Brass Spoon. The Michelin Guide has given both a Bib Gourmand recommendation.
+- **Pizza:** JACOMAX, a Hong Kong brand.
+- **Steak:** Flat Iron Steak.
+- **Korean:** GYOJASANG, an izakaya-style bar with food.
+- **All-day bistro:** Bistro Bloom.
+- **Coffee:** Elephant Grounds, a speciality coffee shop that also serves brunch.
+- **Drinks:** craft beer at Second Draft & Friends, and cocktails with vinyl records at Mercury Recalls.
 
 ## When to go
 
-The whole street runs 11:30am to 10:30pm every day, so there's no early-morning rush. This is a lunch-through-late-dinner kind of place.
+There is no single opening time for the street, because each place sets its own hours. Bistro Bloom opens from noon to 11pm on weekdays and from 11:30am at weekends. Second Draft & Friends opens at 3pm from Monday to Friday and at noon on Saturday and Sunday, and stays open until midnight. If you have one restaurant in mind, check its hours before you set out.
 
-Weekends get busy fast, with the crowd building steadily from 1pm and staying thick until around 9pm. If you want breathing room, aim for a weekday afternoon or evening instead, foot traffic drops noticeably from 4pm to 10pm on weekdays, which is the easiest stretch to grab a stool without circling for one.
+Weekends get busy from about 1pm and stay busy until around 9pm. Weekday afternoons and evenings are easier.
 
-Early dinner on a weeknight, around 5 or 6pm, hits the sweet spot: kitchens are fully running, but you're not competing with the after-work and weekend surge.
+## Tips
 
-## How to visit like a local
-
-Treat it as a grazing circuit, not a sit-down restaurant. Walk the length of the street first, scan what's cooking at each counter, then double back to whatever pulled your attention.
-
-- **Pay:** most stalls take cash and cards; mobile payment (Octopus, e-wallets) is increasingly common but not universal, carry some cash as backup.
-- **Ordering:** many counters have English menus or photo boards; pointing works fine if there's a language gap.
-- **Seating:** it's shared and informal, grab any open stool, no need to wait for a "table for two."
-- **Tipping:** not expected; service charge, if any, is usually already on the bill.
-- **Timing mistake to avoid:** don't show up right at the 1pm weekend peak expecting quick seating. That's the busiest window of the week.
-
-Because this stretch stays under the radar compared to Causeway Bay's bigger malls, you'll generally find it calmer even on a decent evening, just steer clear of Saturday and Sunday lunch if you want it at its quietest.
-
-Pair it with a wander through Fashion Walk's boutiques beforehand, or a walk over to Victoria Park afterward. Both are a few minutes on foot, and neither requires planning around this street's hours.
+- **Book for weekend dinner.** These are restaurants with table service, so a group without a reservation may have to wait.
+- **Walk the lane once before you choose.** It only takes a couple of minutes, and you can compare menus on the way.
+- **Check the bill before you tip.** A service charge is usually already on it.
+- **Finish in Victoria Park.** It's next door, so it's an easy walk after dinner.

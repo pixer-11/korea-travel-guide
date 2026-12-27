@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taipei-taipei-new-year-s-eve-party
-srcHash: '7f4ac2551868'
+srcHash: '17309dbd891e'
 title: 'Fiesta de Nochevieja de Taipéi: fechas, entradas y recinto (Taipéi)'
 description: La Fiesta de Nochevieja de Taipéi es el 31 de diciembre de 2026 en la Plaza del Ayuntamiento, de 19:00 a 1:00, con fuegos artificiales desde el Taipei 101 a medianoche.
 quickAnswer: La Fiesta de Nochevieja de Taipéi es el 31 de diciembre de 2026 en la Plaza del Ayuntamiento, de 19:00 a 1:00, con fuegos artificiales desde el Taipei 101 a medianoche. La plaza es gratuita y el público está de pie; solo hace falta pase para la zona que queda justo delante del escenario. El metro funciona toda la noche. La estación más cercana, la del Ayuntamiento de Taipéi (Taipei City Hall), se abarrota, así que la ciudad recomienda bajarse en Sun Yat-Sen Memorial Hall, a unos 12 minutos a pie.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Qué estación de metro queda más cerca de la cuenta atrás?
     a: Las más próximas son la del Ayuntamiento de Taipéi (Taipei City Hall, BL18, Línea Azul), a unos 6 minutos a pie, y Taipei 101/World Trade Center (R03, Línea Roja), a unos 7, pero las dos se abarrotan. La ciudad recomienda bajarse en Sun Yat-Sen Memorial Hall (BL17, unos 12 minutos) o en Xiangshan (R02, unos 15).
   - q: ¿Hace falta entrada para la Plaza del Ayuntamiento?
-    a: 'No. La plaza es gratuita y el público está de pie. Solo hace falta pase para la zona que queda justo delante del escenario, la «rock zone»: se reparte un número limitado entre quienes se alojan en los hoteles asociados del 7 al 25 de diciembre, y algunas excursiones organizadas también lo incluyen.'
+    a: No. La plaza es gratuita y el público está de pie. Solo hace falta pase para la zona que queda justo delante del escenario, la «rock zone». Se repartió un número limitado de pases entre quienes se registraron con su nombre tras alojarse en un hotel asociado entre el 7 y el 25 de diciembre, y algunas excursiones organizadas también incluyen un pase.
   - q: ¿Cuál es el mejor sitio para ver los fuegos artificiales del Taipei 101?
     a: Desde la Plaza del Ayuntamiento se disfrutan a la vez el concierto y la torre. Para verlos desde lo alto, la ciudad propone la cota 120 de Hushan o la cima de Baoshan, que quedan frente al Taipei 101 y reciben menos gente que Xiangshan (Montaña del Elefante). En Xiangshan, los escalones se llenan varias horas antes de medianoche.
   - q: ¿Cómo vuelve la gente a casa después de medianoche?
@@ -34,12 +34,12 @@ Si la plaza está llena, una buena alternativa son los tres escenarios pequeños
 
 Cualquier ruta razonable pasa por el subsuelo. Desde las 19:00, los coches pueden salir de las manzanas que rodean la plaza, pero no entrar, y de 20:00 a 3:00 las calles quedan cerradas del todo al tráfico. La estación de autobuses del Ayuntamiento (Taipei City Hall Bus Station) no admite viajeros de 19:00 a 4:00, y las estaciones de YouBike cercanas dejan de funcionar de 17:00 a 1:00.
 
-- La parada más cercana es la **estación del Ayuntamiento de Taipéi (Taipei City Hall)**, en la Línea Bannan (Azul, BL18), a unos seis minutos a pie. También es la más abarrotada, y su paso subterráneo se cierra a las 21:00.
-- Una parada al oeste queda la **estación Sun Yat-Sen Memorial Hall** (BL17), a unos 12 minutos a pie. Es donde la ciudad recomienda bajarse.
-- La **estación Taipei 101/World Trade Center** (Línea Tamsui-Xinyi, Roja, R03) le deja al pie de la torre, a unos siete minutos de la plaza, y se abarrota igual.
+- La parada más cercana es la **estación del Ayuntamiento de Taipéi (Taipei City Hall)**, en la Línea Bannan (Azul, BL18), a unos seis minutos a pie. También es la más abarrotada. La puerta que comunica la salida 2 con la estación de autobuses se cierra a las 21:30 y los pasillos de acceso a los grandes almacenes, a las 22:00.
+- Una parada al oeste queda la **estación Sun Yat-Sen Memorial Hall** (BL17), a unos 12 minutos a pie. Es donde la ciudad recomienda bajarse. La salida 3 se cierra a medianoche.
+- La **estación Taipei 101/World Trade Center** (Línea Tamsui-Xinyi, Roja, R03) le deja al pie de la torre, a unos siete minutos de la plaza. Se abarrota igual y la salida 4 se cierra a las 22:00.
 - La **estación Xiangshan** (R02), una parada más allá en la Línea Roja, queda a unos 15 minutos a pie. Es la que la ciudad recomienda a quienes viajan en esa línea.
 
-El metro de Taipéi funciona 42 horas seguidas, desde las 6:00 del 31 de diciembre hasta las 24:00 del 1 de enero. La excepción son los ramales cortos de Xinbeitou y Xiaobitan, que terminan en la medianoche de Nochevieja.
+El metro de Taipéi funciona 42 horas seguidas, desde las 6:00 del 31 de diciembre hasta las 24:00 del 1 de enero. La excepción son los ramales cortos de Xinbeitou y Xiaobitan, que terminan en la medianoche de Nochevieja. Cuando se llenan los andenes, algunos trenes pueden pasar sin parar por las estaciones Sun Yat-Sen Memorial Hall y Taipei 101/World Trade Center.
 
 ## Dónde lucen más los fuegos del Taipei 101
 
@@ -52,7 +52,7 @@ Desde la plaza se ven a la vez el concierto y la torre. Los fuegos brotan de los
 
 ## Cómo mantener el sitio entre la multitud de Xinyi
 
-No hay asientos, pues se trata de un evento para ver de pie, y a la plaza se accede gratis y sin entrada. La única excepción es la «rock zone», la zona que queda justo delante del escenario. Los pases, en número limitado, se reparten entre quienes se alojan en los hoteles asociados del 7 al 25 de diciembre, y algunas excursiones organizadas también los incluyen. Los demás se hacen con su rincón con horas de antelación. Los habituales suelen presentarse por la tarde con una esterilla ligera o un periódico para sentarse hasta que actúan los artistas principales.
+No hay asientos, pues se trata de un evento para ver de pie, y a la plaza se accede gratis y sin entrada. La única excepción es la «rock zone», la zona que queda justo delante del escenario. Se repartió un número limitado de pases entre quienes se registraron con su nombre tras alojarse en un hotel asociado entre el 7 y el 25 de diciembre, y algunas excursiones organizadas también incluyen un pase. Los demás se hacen con su rincón con horas de antelación. Los habituales suelen presentarse por la tarde con una esterilla ligera o un periódico para sentarse hasta que actúan los artistas principales.
 
 Así funciona la ciudad esa noche:
 

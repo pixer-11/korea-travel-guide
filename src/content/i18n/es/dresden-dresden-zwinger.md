@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: dresden-dresden-zwinger
-srcHash: '4779e47ccbf7'
+srcHash: '8524cb110c30'
 title: 'Zwinger de Dresde: guía de viaje (4.7★)'
-description: 'En la Sophienstraße, dentro del casco antiguo (Altstadt) de Dresde y junto a la Theaterplatz y la Semperoper, se alza el Zwinger, un conjunto palaciego barroco cuyo patio abre todos los días de 6am a 10pm. 4.7★ (57,245 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En la Sophienstraße, dentro del casco antiguo (Altstadt) de Dresde y junto a la Theaterplatz y la Semperoper, se alza el Zwinger, un conjunto palaciego barroco cuyo patio abre todos los días de 6am a 10pm. Entre semana el ambiente es tranquilo durante toda la jornada, de 7am a 10pm. El fin de semana conviene evitar la franja de 11am a 8pm, que es cuando se concentra el público.
+description: 'En la Sophienstraße, dentro del casco antiguo (Altstadt) de Dresde y junto a la Theaterplatz y la Semperoper, se alza el Zwinger, un conjunto palaciego barroco cuyo patio abre todos los días de 8am a 7pm. 4.7★ (57,245 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: En la Sophienstraße, dentro del casco antiguo (Altstadt) de Dresde y junto a la Theaterplatz y la Semperoper, se alza el Zwinger, un conjunto palaciego barroco cuyo patio abre todos los días de 8am a 7pm. Entre semana el ambiente es tranquilo durante toda la jornada, de 8am a 7pm. El fin de semana conviene llegar entre las 8am y las 11am, antes de que empiece a aglomerarse la gente.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Zwinger de Dresde?
-    a: Entre semana se mantiene tranquilo de 7am a 10pm. El fin de semana, en cambio, la mayor afluencia se registra de 11am a 8pm, así que lo mejor es llegar antes de las 11am o después de las 8pm. El patio abre a las 6am todos los días.
+    a: Entre semana se mantiene tranquilo de 8am a 7pm. El fin de semana, en cambio, la mayor afluencia se registra desde las 11am hasta el cierre, así que lo mejor es llegar antes de las 11am. El patio abre a las 8am todos los días.
   - q: ¿La entrada al patio del Zwinger es gratuita?
-    a: Sí. Tanto el patio como la terraza superior pueden recorrerse libremente todos los días de 6am a 10pm. Los museos del interior requieren entrada propia; los precios vigentes figuran en la web de las SKD (Staatliche Kunstsammlungen Dresden, Colecciones Estatales de Arte de Dresde).
+    a: Sí. Tanto el patio como la terraza superior pueden recorrerse libremente todos los días de 8am a 7pm. Para visitar los museos del interior hace falta entrada. Con una sola entrada de las SKD para el Zwinger, la Hausticket, se pueden visitar las tres colecciones el mismo día. Los lunes cierran los tres museos.
   - q: ¿Cuánto tiempo hay que dedicar al Zwinger?
     a: Calcule entre 30 y 45 minutos para el patio y la terraza, y unas dos horas para la Gemäldegalerie Alte Meister. Si además quiere ver la Porzellansammlung y el Mathematisch-Physikalischer Salon, reserve buena parte del día.
   - q: ¿Cómo se llega al Zwinger?
@@ -20,7 +20,7 @@ faq:
 
 Cuatro alas de galerías de arenisca clara rodean un césped hundido. Sátiros y ninfas de piedra sostienen las cornisas, y por el centro discurren las fuentes. Augusto el Fuerte, príncipe elector de Sajonia, mandó construir el Zwinger entre 1710 y 1728 como escenario para las fiestas de la corte. Hoy es el edificio más visitado de Dresde.
 
-El patio puede recorrerse sin entrada. Los museos alojados en los pabellones, en cambio, son de pago y cada uno tiene su propia entrada.
+El patio puede recorrerse sin entrada. Para visitar los museos alojados en los pabellones hace falta entrada, y una sola Hausticket de las SKD permite visitar los tres el mismo día.
 
 ## Un patio concebido para la fiesta
 
@@ -30,7 +30,7 @@ Estos son los elementos que no debe perderse:
 
 - **Kronentor (Puerta de la Corona):** portada rematada por una cúpula bulbosa y coronada por una corona polaca dorada. Se levanta sobre el antiguo foso, en el lado oeste.
 - **Wallpavillon:** el pabellón de decoración más profusa, en cuya cima Hércules carga con el globo terráqueo.
-- **Nymphenbad (Baño de las Ninfas):** patio de fuentes con aire de gruta, escondido detrás del Wallpavillon. Muchos visitantes pasan de largo sin verlo.
+- **Nymphenbad (Baño de las Ninfas):** patio de fuentes con aire de gruta, escondido detrás del Pabellón Francés. Muchos visitantes pasan de largo sin verlo.
 - **Glockenspielpavillon:** su carillón está formado por campanas de porcelana de Meissen que suenan a horas fijas a lo largo del día.
 
 Los bombardeos aliados de febrero de 1945 dejaron en ruinas la mayor parte del Zwinger, y lo que hoy se contempla es fruto de la reconstrucción de las décadas siguientes. Fíjese en los fragmentos de piedra más clara y reciente que asoman entre los bloques oscurecidos.
@@ -45,15 +45,15 @@ La **Porzellansammlung** nació de la obsesión de Augusto por la porcelana. Con
 
 El **Mathematisch-Physikalischer Salon** expone relojes históricos, globos terráqueos e instrumentos científicos en uno de los pabellones del Zwinger.
 
-Cada colección tiene su propio horario, independiente del del patio. Antes de organizar la visita en torno a alguna de ellas, consulte la web de las SKD.
+Cada colección tiene su propio horario, independiente del del patio, y las tres cierran los lunes. Una de las alas de la colección de porcelana, la Langgalerie N, permanecerá cerrada por obras hasta aproximadamente la primavera de 2028. Antes de organizar la visita en torno a alguna de ellas, consulte la web de las SKD.
 
 ## Cuándo recorrerlo
 
-Las puertas del patio abren a diario de 6am a 10pm, de modo que el margen es amplio.
+Las puertas del patio abren a diario de 8am a 7pm.
 
-Entre semana, el flujo de visitantes se mantiene constante y llevadero de 7am a 10pm. El fin de semana es otra historia: la mayor afluencia se da de 11am a 8pm, cuando llegan los grupos organizados desde la Frauenkirche y la ribera del Elba. Si solo dispone de un sábado o un domingo, venga antes de las 11am o después de las 8pm.
+Entre semana, el flujo de visitantes se mantiene constante y llevadero de 8am a 7pm. El fin de semana es otra historia: la mayor afluencia en el patio se da desde las 11am hasta el cierre, cuando llegan los grupos organizados desde la Frauenkirche y la ribera del Elba. Si solo dispone de un sábado o un domingo, venga entre las 8am y las 11am.
 
-La visita nocturna es el mejor motivo para acudir tarde. Con las galerías iluminadas, el patio se vacía mucho antes del cierre.
+Desde finales de otoño hasta principios de primavera oscurece mucho antes de que las puertas cierren a las 7pm, así que aún podrá ver las galerías iluminadas.
 
 En cuanto al tiempo, calcule:
 

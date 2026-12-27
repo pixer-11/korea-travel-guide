@@ -41,44 +41,21 @@ place:
 tags:
   - buenos aires
   - top attraction
-quickAnswer: >-
-  The Obelisk (el Obelisco) stands in Buenos Aires' San Nicolás district, at the
-  crossing of Avenida 9 de Julio and Avenida Corrientes on Plaza de la
-  República. It is an open-air monument, so you can see it at any hour, and
-  three subte lines stop directly underneath it (B, C and D). Give it 20–30
-  minutes on its own, or use it as the starting point for Corrientes' theatres
-  and pizzerias and a walk down to Teatro Colón.
+quickAnswer: The Obelisk (el Obelisco) stands in Buenos Aires' San Nicolás district, at the crossing of Avenida 9 de Julio and Avenida Corrientes on Plaza de la República. You can see the outside at any hour, and three subte lines (B, C and D) stop directly underneath it. The observation deck at the top opens from 9am to 9pm Sunday to Wednesday and from 9am to 11:45pm Thursday to Saturday. Give it 20–30 minutes on its own, or use it as the starting point for Corrientes' theatres and pizzerias and a walk down to Teatro Colón.
 faq:
   - q: How do I get to the Obelisk by subway?
-    a: >-
-      Three subte lines stop underneath it: Line B at Carlos Pellegrini, Line C
-      at Diagonal Norte and Line D at 9 de Julio. The stations connect
-      underground, and you pay with a SUBE card.
+    a: 'Three subte lines stop underneath it: Line B at Carlos Pellegrini, Line C at Diagonal Norte and Line D at 9 de Julio. The stations connect underground, and you can pay with a SUBE card or use designated readers for bank cards, NFC devices and QR payments.'
   - q: Can you go inside the Obelisk?
-    a: >-
-      Not normally. The interior is generally closed to the public, so plan to
-      see it from outside: from the plaza, the medians and the avenues that lead
-      to it.
+    a: Yes. Since 2025 the Mirador Obelisco, the observation deck at the top, has been open to visitors, from 9am to 9pm Sunday to Wednesday and from 9am to 11:45pm Thursday to Saturday. Tickets are sold online. You climb eight steps to the lift and 35 spiral steps after it, so the deck doesn't work for wheelchair users, and children under four aren't admitted.
   - q: How long should I spend at the Obelisk?
-    a: >-
-      About 20–30 minutes covers photos and the inscriptions around the base.
-      Most visitors combine it with Corrientes' theatres and pizzerias, Teatro
-      Colón a few blocks north, or a walk down Diagonal Norte to Plaza de Mayo.
+    a: About 20–30 minutes covers photos and the inscriptions around the base. Most visitors combine it with Corrientes' theatres and pizzerias, Teatro Colón a few blocks north, or a walk down Diagonal Norte to Plaza de Mayo.
   - q: What is the best time to see the Obelisk?
-    a: >-
-      Early morning gives you the clearest photos with the fewest people. After
-      dark it is lit up, and the Corrientes theatre signs make the busiest
-      scene. On days of big football wins or large marches, expect huge crowds
-      and road closures.
+    a: Early morning gives you the clearest photos with the fewest people. After dark it is lit up, and the Corrientes theatre signs make the busiest scene. On days of big football wins or large marches, expect huge crowds and road closures.
   - q: Why was the Obelisk built?
-    a: >-
-      It went up in 1936 to mark 400 years since Pedro de Mendoza first founded
-      Buenos Aires. It stands where the church of San Nicolás de Bari once
-      stood, the site where the Argentine flag was first raised in the city in
-      1812.
+    a: It went up in 1936 to mark 400 years since Pedro de Mendoza first founded Buenos Aires. It stands where the church of San Nicolás de Bari once stood, the site where the Argentine flag was first raised in the city in 1812.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-25'
+updatedDate: '2026-12-28'
 ---
 
 ## A white needle between the traffic
@@ -91,7 +68,7 @@ The shaft is plain and pale, about 67 metres tall, with a small window near the 
 
 It opened in 1936. The city commissioned it for the 400th anniversary of Pedro de Mendoza's first founding of Buenos Aires in 1536. The modernist architect Alberto Prebisch designed it, and it was built at remarkable speed, in a matter of weeks, which is still a point of local pride.
 
-The facing is Córdoba white stone, from the province in the country's interior. Walk all the way around the base and you will find inscriptions on its sides. Each one marks a founding moment:
+The original white limestone facing from Córdoba, in the country's interior, was replaced with render in 1939. Walk all the way around the base and you will find inscriptions on its sides. Each one marks a founding moment:
 
 - Mendoza's first founding of the city in 1536
 - Juan de Garay's second, lasting founding in 1580
@@ -108,7 +85,7 @@ Go by subte. Three lines meet in an interchange right under the plaza:
 - **Line C**: Diagonal Norte station
 - **Line D**: 9 de Julio station
 
-The stations connect underground, so it is one of the easiest transfer points in the city. You will need a SUBE card, which is the same card used on city buses and the Metrobus. The Metrobus has its own stops on the 9 de Julio median, close by.
+The stations connect underground, so it is one of the easiest transfer points in the city. You can use a SUBE card, the same card used on city buses and the Metrobus, or pay at designated readers in every subte station with a bank card, an NFC device or a QR code. The Metrobus has its own stops on the 9 de Julio median, close by.
 
 Crossing 9 de Julio on foot usually takes more than one light cycle. Locals wait on the medians between sections and don't sprint the full width. Do the same, even when the next signal looks close.
 
@@ -126,10 +103,10 @@ Porteños say "nos vemos en el Obelisco" (see you at the Obelisk) when they need
 
 - **Name a corner.** "At the Obelisk" covers a big plaza. Agree on a side, such as the Corrientes side facing the theatres.
 - **Take photos from the medians or sidewalks**, not the road. The best straight-on shot looks along Corrientes or down 9 de Julio, and you get it from the crosswalk islands while the light is red.
-- **Don't plan on going inside.** The interior is normally closed to the public, and the narrow access inside the shaft is not a regular attraction.
+- **Book the observation deck online.** The Mirador Obelisco opens from 9am to 9pm Sunday to Wednesday and from 9am to 11:45pm Thursday to Saturday. A visit takes about 20 minutes. The lift doesn't go all the way, so expect 35 spiral steps at the top.
 - **Watch your belongings.** It is one of the most visited spots in the city, it draws a constant crowd of tourists, and bags left open on a bench are an easy target.
 
-There is no queue, no ticket and no gate. You can come at any hour. Early morning gives you the cleanest photos with the fewest people in the frame, though the traffic never stops.
+You need no ticket to see it from outside, and you can come at any hour. Early morning gives you the cleanest photos with the fewest people in the frame, though the traffic never stops.
 
 ## Pizza and marquees on Corrientes
 

@@ -33,7 +33,7 @@ faq:
   - q: How do I get to Utilita Arena Birmingham?
     a: From Birmingham New Street it's about a 15–20 minute walk, via Broad Street or along the canal from Gas Street Basin. The Library tram stop in Centenary Square is about 10 minutes away on foot, and Five Ways station is about 15 minutes away.
   - q: Should children go to the matinee or the evening show?
-    a: The matinee audience is mostly families, and the earlier time suits younger children. The evening show tends to draw older fans and groups of friends.
+    a: The matinee audience is mostly families, and the earlier time suits younger children. The evening show tends to draw older fans and groups of friends. At either show, under-14s must come with an adult aged 18 or over who has a ticket too, and they can't go on a standing floor.
   - q: What is there to do near the arena?
     a: Brindleyplace is just across the canal footbridge, with restaurants and the National SEA LIFE Centre Birmingham. Gas Street Basin, the Library of Birmingham and Symphony Hall are all within a short walk.
 aiGenerated: true
@@ -76,7 +76,7 @@ On a day like this, the matinee crowd is mostly families. There are lots of chil
 
 A few things are true of most nights at this arena:
 
-- **Bag checks at the doors.** UK arenas limit bag sizes and search bags on entry. The arena publishes its current bag policy on its own website.
+- **Small bags only.** Every bag is searched at the doors. It can be no bigger than 21 x 30 x 19 cm, with two compartments at most, and rucksacks are not allowed in.
 - **Card, not cash.** Bars, food counters and merchandise stands in UK arenas are almost entirely contactless.
 - **Merch queues build at doors.** Parents with younger children usually head for the merchandise stand as soon as they're inside, before the bowl fills.
 - **Tickets.** Arena shows here are sold through Utilita Arena Birmingham's box office website and its authorised ticketing partners. That's also where prices for each performance are shown.

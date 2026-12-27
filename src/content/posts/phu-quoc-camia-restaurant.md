@@ -64,7 +64,7 @@ faq:
   - q: What's nearby if I want to make a night of it?
     a: Ong Lang Beach itself is worth a pre-dinner walk, and several small resorts and bungalow stays line the same road, making it easy to combine dinner with a sunset stroll without much travel.
 aiGenerated: true
-updatedDate: '2026-10-31'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
@@ -73,9 +73,9 @@ Ong Lang is Phu Quoc's quieter alternative to the busy Long Beach strip further 
 
 ## Getting there
 
-Camia sits directly on the beach along Le Thuc Nha Street in Ong Lang, a coastal ward roughly 15–20 minutes by car or scooter north of Duong Dong, Phu Quoc's main town and the location of the airport and night market. There's no rail or bus network on the island worth relying on, so the practical options are a rental scooter (widely available in Duong Dong for a few hundred thousand VND a day), a Grab car/bike booked through the app, or a hotel taxi.
+Camia sits directly on the beach along Le Thuc Nha Street in Ong Lang, a coastal ward roughly 15–20 minutes by car or scooter north of Duong Dong, Phu Quoc's main town. There's no rail or bus network on the island worth relying on, so the practical options are a rental scooter (widely available in Duong Dong), a Grab car/bike booked through the app, or a hotel taxi.
 
-If you're staying in one of the Ong Lang resorts, this stretch of coast is dotted with mid-range bungalow resorts, many are within a five-to-ten-minute scooter ride. Coming from Long Beach or Duong Dong, follow the coastal road north; the last stretch onto Le Thuc Nha is a narrower sandy lane, so go slowly after dark and keep a phone flashlight handy for the walk from where you park to the dining area.
+Many of the mid-range bungalow resorts along this stretch of Ong Lang are within a five-to-ten-minute scooter ride of Camia. Coming from Long Beach or Duong Dong, follow the coastal road north; the last stretch onto Le Thuc Nha is a narrower sandy lane, so go slowly after dark and keep a phone flashlight handy for the walk from where you park to the dining area.
 
 ## What to eat
 
@@ -87,10 +87,10 @@ Because pricing on fresh seafood fluctuates with the day's catch and season, ask
 
 Sunset is the obvious draw: Ong Lang's west-facing beach means the sun drops into the Gulf of Thailand almost directly in front of the tables, so arriving around 5:30–6:30pm in the dry season (roughly November through April, when skies are clearest and the sea is calm) gives you the best light with dinner. The wet season (May–October) brings afternoon downpours and rougher water, but evenings often still clear up, and restaurants like this one usually have covered seating as backup.
 
-Given the review volume, weekend and peak-season evenings can fill the beachfront tables quickly, so calling ahead or arriving right at opening for prime seating is a reasonable precaution.
+Beachfront tables can fill quickly on weekend and peak-season evenings, so call ahead or arrive early in the evening for a good spot.
 
 ## Nearby & tips
 
-Ong Lang's appeal is exactly this low-key, unpolished stretch of coast, so pair dinner with a walk along the beach beforehand, sunsets here are less crowded than at Sunset Sanato or Long Beach further south. If you don't have your own transport, arrange a return Grab or taxi before you sit down to eat, since the sandy lanes off the main road aren't reliably lit and ride availability can thin out after dark in this less built-up part of the island.
+Ong Lang's appeal is exactly this low-key, unpolished stretch of coast, so pair dinner with a walk along the beach beforehand. Sunsets here are less crowded than at Sunset Sanato or Long Beach further south. If you don't have your own transport, arrange a return Grab or taxi before you sit down to eat, since the sandy lanes off the main road aren't reliably lit and ride availability can thin out after dark in this less built-up part of the island.
 
 Bring cash in Vietnamese dong for smaller incidentals, as card acceptance and connectivity can be inconsistent this far from Duong Dong's center. Finally, confirm current hours directly, since seasonal changes and weather can shift a beachfront restaurant's schedule more than a typical in-town eatery.
