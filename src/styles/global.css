@@ -1579,6 +1579,9 @@ html[lang^='zh'] {
   line-break: strict;
   overflow-wrap: break-word;
 }
+/* English and Spanish had no such rule: an address in a guide's text ran 67px past
+   the edge of a phone (2026-12-27). Running text only, so labels keep their words whole. */
+:is(.prose, .faq, .quick-answer) { overflow-wrap: break-word; }
 
 /* The four grades of a month (see --grade-* at the top). */
 .b-good { background: var(--grade-good); color: var(--grade-good-ink); }

@@ -427,7 +427,7 @@ const onThisMonth: { name: string; region: string; href: string; at: number; whe
   .cm-pill { display: inline-block; padding: 0.1rem 0.55rem; border-radius: 999px; font-size: 0.8125rem; font-weight: 600; white-space: nowrap; }
 
   .wtg-list { list-style: none; margin: 0; padding: 0; }
-  .wtg-list li { display: flex; gap: 0.7rem; align-items: baseline;
+  .wtg-list li { display: flex; flex-wrap: wrap; gap: 0.15rem 0.7rem; align-items: baseline;
     padding: 0.55rem 0; border-bottom: 1px solid var(--line-soft); }
   .wtg-list li:last-child { border-bottom: 0; }
   .wtg-list a { color: var(--ink); text-decoration: none; font-weight: 600; }
@@ -439,6 +439,7 @@ const onThisMonth: { name: string; region: string; href: string; at: number; whe
     border-radius: 999px; font-weight: 600;
     padding: 0.16rem 0.6rem; font-variant-numeric: tabular-nums;
   }
+  .wtg-hol .wtg-date + span { flex: 1 1 6.5rem; }
   .wtg-ev { margin-top: 1rem; }
   /* Wide enough for a run that crosses the year, "Nov 20 – Mar 14, 2027", and where a
      month holds two years, for both of them; past that it wraps, never over the name. */
@@ -447,7 +448,9 @@ const onThisMonth: { name: string; region: string; href: string; at: number; whe
   @media (min-width: 56rem) { .wtg-ev ul.is-long { columns: 2; column-gap: 2.5rem; } .wtg-ev .is-long li { break-inside: avoid; } }
   .wtg-when { color: var(--muted); font-size: 0.875rem; font-variant-numeric: tabular-nums; }
   .wtg-where { color: var(--muted); font-size: 0.875rem; } /* a space before it, not a margin: a margin indents the city when it wraps */
-  @media (max-width: 30rem) { .wtg-ev li, .wtg-ev .is-years li { grid-template-columns: minmax(0, 1fr); } }
+  /* On a phone the names go under the dates, in both lists: beside "8 de diciembre de 2027"
+     there was no room left for "Concepción", which ran past the card (2026-12-27). */
+  @media (max-width: 30rem) { .wtg-ev li, .wtg-ev .is-years li { grid-template-columns: minmax(0, 1fr); } .wtg-hol .wtg-date + span { flex-basis: 100%; } }
   .section-more { margin: 0.9rem 0 0; font-size: 0.88rem; }
   .section-more a { color: var(--accent-text); font-weight: 600; text-decoration: none; }
   .section-more a:hover { text-decoration: underline; }
