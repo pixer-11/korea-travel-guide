@@ -27,9 +27,9 @@
   "result": null
  },
  "baguio-oh-my-gulay": {
-  "bodyHash": "e7fbb98392ac",
+  "bodyHash": "9488ee62c3dc",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-09-19T20:59:22.625Z",
+  "at": "2026-12-27T05:01:38.088Z",
   "result": null
  },
  "kolkata-indian-museum": {
@@ -164,9 +164,9 @@
   "result": null
  },
  "chiayi-southern-branch-of-the-national-palace-museum": {
-  "bodyHash": "d712f454b9c4",
+  "bodyHash": "d873c369cfae",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-09-12T20:55:01.870Z",
+  "at": "2026-12-27T05:01:38.088Z",
   "result": null
  },
  "chiayi-chiayi-cheng-huang-temple": {
@@ -1354,9 +1354,9 @@
   "result": null
  },
  "kumamoto-kumamoto-castle": {
-  "bodyHash": "5fcf89f8fb5c",
+  "bodyHash": "4436aa0ab65a",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-10T22:00:20.459Z",
+  "at": "2026-12-27T05:01:38.088Z",
   "result": null
  },
  "sen-monorom-tuol-sleng-genocide-museum": {
@@ -1691,9 +1691,9 @@
   "result": null
  },
  "hong-kong-brunch-club": {
-  "bodyHash": "c68342d0515b",
+  "bodyHash": "39e9d0ba6abc",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-09-12T20:55:41.956Z",
+  "at": "2026-12-27T05:01:38.088Z",
   "result": null
  },
  "taichung-guangfu-new-village": {
@@ -1705,7 +1705,7 @@
  "dubai-creek-park": {
   "bodyHash": "efa1d830d41b",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-09-12T20:55:42.132Z",
+  "at": "2026-12-27T05:01:38.088Z",
   "result": null
  },
  "ho-chi-minh-city-saigon-skydeck": {
@@ -1812,20 +1812,10 @@
   "result": null
  },
  "abu-dhabi-khalifa-park": {
-  "bodyHash": "9385b6599eec",
+  "bodyHash": "2e36834090f3",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-14T18:40:34.519Z",
-  "result": {
-   "slug": "abu-dhabi-khalifa-park",
-   "category": "attraction",
-   "region": "Abu Dhabi",
-   "prose": [
-    {
-     "type": "invented-specifics",
-     "quote": "Carry cash: informal vendors and parking attendants often prefer cash over card"
-    }
-   ]
-  }
+  "at": "2026-12-27T05:01:38.088Z",
+  "result": null
  },
  "taichung-maple-garden": {
   "bodyHash": "49e2d07142b8",
@@ -2258,9 +2248,9 @@
   "result": null
  },
  "new-taipei-national-palace-museum": {
-  "bodyHash": "6ee91e1ef5da",
+  "bodyHash": "53a543e1e466",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-14T18:40:34.519Z",
+  "at": "2026-12-27T05:01:38.088Z",
   "result": null
  },
  "hanoi-vietnam-military-history-museum": {
@@ -3792,9 +3782,9 @@
   }
  },
  "tokyo-tokyo-national-museum": {
-  "bodyHash": "16ff12eaa1fe",
+  "bodyHash": "e2179c3b5768",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-09-12T20:54:38.860Z",
+  "at": "2026-12-27T05:01:38.088Z",
   "result": null
  },
  "colmar-musee-unterlinden": {
@@ -3830,7 +3820,7 @@
  "portland-omsi": {
   "bodyHash": "8222bfb86bfa",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-09-12T20:54:40.097Z",
+  "at": "2026-12-27T05:01:38.088Z",
   "result": null
  },
  "labuan-bajo-bena-traditional-village-thatched-roof-village": {
@@ -4465,9 +4455,9 @@
   }
  },
  "seoul-sema-seoul-museum-of-art": {
-  "bodyHash": "a6b0329da129",
+  "bodyHash": "267e31a7cf99",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-07T22:17:32.494Z",
+  "at": "2026-12-27T05:01:38.088Z",
   "result": null
  },
  "madrid-el-retiro-park": {
@@ -5148,9 +5138,9 @@
   "result": null
  },
  "phnom-penh-rosewood-phnom-penh-s-taste-of-cambodia-festival": {
-  "bodyHash": "ca610d509df7",
+  "bodyHash": "c0c91e82b321",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-09-19T20:58:22.656Z",
+  "at": "2026-12-27T05:01:38.088Z",
   "result": null
  },
  "paris-le-grand-cafe": {
@@ -7306,24 +7296,10 @@
   "result": null
  },
  "washington-dc-eastern-market": {
-  "bodyHash": "caeaecae0d77",
+  "bodyHash": "132545d6b962",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-03T21:45:30.012Z",
-  "result": {
-   "slug": "washington-dc-eastern-market",
-   "category": "hidden-gem",
-   "region": "Washington DC",
-   "prose": [
-    {
-     "type": "invented-specifics",
-     "quote": "the smell of griddle cakes and coffee at Market Lunch's counter"
-    },
-    {
-     "type": "other-glaring",
-     "quote": "Franklin's, the fishmonger, and the bakery counters draw the longest lines"
-    }
-   ]
-  }
+  "at": "2026-12-27T05:01:38.088Z",
+  "result": null
  },
  "dubai-waterfront-market": {
   "bodyHash": "42360a7f8150",
@@ -10859,9 +10835,9 @@
   }
  },
  "nagoya-nagoya-castle": {
-  "bodyHash": "4dae6b7f98e4",
+  "bodyHash": "9923d8145c0d",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-03T21:44:56.206Z",
+  "at": "2026-12-27T05:01:38.088Z",
   "result": null
  },
  "da-nang-dragon-bridge": {
@@ -18005,9 +17981,9 @@
   }
  },
  "new-orleans-octavia-books": {
-  "bodyHash": "c1b04d00788e",
+  "bodyHash": "6911a4ba93a3",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-17T20:56:10.807Z",
+  "at": "2026-12-27T05:01:38.088Z",
   "result": null
  },
  "new-orleans-ayu-bakehouse": {
@@ -21425,24 +21401,10 @@
   }
  },
  "oxford-the-covered-market": {
-  "bodyHash": "da26e7dccda5",
+  "bodyHash": "3fa820def09b",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-31T21:50:31.400Z",
-  "result": {
-   "slug": "oxford-the-covered-market",
-   "category": "hidden-gem",
-   "region": "Oxford",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "ask for a minimum card spend"
-    },
-    {
-     "type": "invented-specifics",
-     "quote": "Radcliffe Square to see the domed Camera after dark"
-    }
-   ]
-  }
+  "at": "2026-12-27T05:01:38.088Z",
+  "result": null
  },
  "lake-louise-fairmont-chateau-lake-louise": {
   "bodyHash": "98317830dba0",
@@ -24123,7 +24085,7 @@
  "barcelona-museu-d-art-contemporani-de-barcelona": {
   "bodyHash": "6e2db864b4d3",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-05T18:39:53.002Z",
+  "at": "2026-12-27T05:01:38.088Z",
   "result": null
  },
  "fukuoka-tanga-market": {
@@ -25612,24 +25574,10 @@
   "result": null
  },
  "montreal-bonsecours-market": {
-  "bodyHash": "420e58654cb3",
+  "bodyHash": "8816278f980e",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-07T22:16:01.135Z",
-  "result": {
-   "slug": "montreal-bonsecours-market",
-   "category": "hidden-gem",
-   "region": "Montreal",
-   "prose": [
-    {
-     "type": "invented-specifics",
-     "quote": "Tipping:** in the restaurants, leave 15 to 20 percent on the card machine"
-    },
-    {
-     "type": "invented-specifics",
-     "quote": "Champ-de-Mars station on the Orange Line is about ten minutes uphill"
-    }
-   ]
-  }
+  "at": "2026-12-27T05:01:38.088Z",
+  "result": null
  },
  "auckland-robbie-williams-britpop-world-tour-auckland": {
   "bodyHash": "5431456969f5",
@@ -29776,9 +29724,9 @@
   }
  },
  "florence-galleria-dell-accademia-di-firenze": {
-  "bodyHash": "f41c1fd66507",
+  "bodyHash": "88af80d3b321",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-05T18:39:53.003Z",
+  "at": "2026-12-27T05:01:38.088Z",
   "result": null
  },
  "jeju-jeju-national-museum": {
@@ -31315,9 +31263,9 @@
   }
  },
  "bangkok-the-temple-of-the-emerald-buddha": {
-  "bodyHash": "07cfe0e2dc29",
+  "bodyHash": "ab7127df9641",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-28T18:41:36.079Z",
+  "at": "2026-12-27T05:01:38.088Z",
   "result": null
  },
  "new-york-american-museum-of-natural-history": {
@@ -31869,24 +31817,10 @@
   "result": null
  },
  "new-york-the-metropolitan-museum-of-art": {
-  "bodyHash": "5ebb3879064a",
+  "bodyHash": "56c45d18f3af",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-28T18:41:36.081Z",
-  "result": {
-   "slug": "new-york-the-metropolitan-museum-of-art",
-   "category": "attraction",
-   "region": "New York",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "plan your week around that. Otherwise its hours vary by day, with extended evening hours on select nights, which changes the whole visit: the crowds thin, the light through the Great Hall's windows goes gold, and you can walk the American Wing courtyard without shuffling around tour groups. Typical foot traffic confirms what regulars already know"
-    },
-    {
-     "type": "other-glaring",
-     "quote": "Weekends from noon to 7pm are the opposite"
-    }
-   ]
-  }
+  "at": "2026-12-27T05:01:38.088Z",
+  "result": null
  },
  "cusco-museo-maximo-laura": {
   "bodyHash": "88271d32aa6b",
@@ -33383,20 +33317,10 @@
   }
  },
  "rome-saint-peter-s-basilica": {
-  "bodyHash": "0436ed45462c",
+  "bodyHash": "3bcd42f557eb",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-05T18:39:53.004Z",
-  "result": {
-   "slug": "rome-saint-peter-s-basilica",
-   "category": "attraction",
-   "region": "Rome",
-   "prose": [
-    {
-     "type": "invented-specifics",
-     "quote": "The real spike is 10am to 2pm on weekends"
-    }
-   ]
-  }
+  "at": "2026-12-27T05:01:38.088Z",
+  "result": null
  },
  "jinju-jinjuseong-fortress": {
   "bodyHash": "c3ddd151d72c",
@@ -33752,28 +33676,10 @@
   }
  },
  "paris-notre-dame-cathedral-of-paris": {
-  "bodyHash": "75051c7a1836",
+  "bodyHash": "2879eb1337e1",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-05T18:39:53.005Z",
-  "result": {
-   "slug": "paris-notre-dame-cathedral-of-paris",
-   "category": "attraction",
-   "region": "Paris",
-   "prose": [
-    {
-     "type": "broken-markdown",
-     "quote": "(a good option if you want to see the interior lit for evening and avoid the daytime crush. Weekend hours run a bit differently, so it's worth checking before you go. Crowd patterns are predictable here: weekday mornings through early evening stay manageable, but on Saturdays and Sundays the calm window is narrow)"
-    },
-    {
-     "type": "broken-markdown",
-     "quote": "(it's one of the most-visited religious buildings in the world, and the smart move is working around that rather than pretending otherwise."
-    },
-    {
-     "type": "broken-markdown",
-     "quote": "so it's queue-and-enter) the line moves faster than it looks"
-    }
-   ]
-  }
+  "at": "2026-12-27T05:01:38.088Z",
+  "result": null
  },
  "suzhou-humble-administrator-s-garden": {
   "bodyHash": "98c7b0dbdadf",
@@ -33830,20 +33736,10 @@
   }
  },
  "paris-louvre-museum": {
-  "bodyHash": "6580b5d4028d",
+  "bodyHash": "e3f0a1d5b306",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-05T18:39:53.005Z",
-  "result": {
-   "slug": "paris-louvre-museum",
-   "category": "attraction",
-   "region": "Paris",
-   "prose": [
-    {
-     "type": "broken-markdown",
-     "quote": "spend twenty minutes in the Egyptian or Greek antiquities first while the entrance hall crowd clears, then loop back. Cloakrooms are free and worth using; bags and coats slow you down in the packed rooms. Payment is overwhelmingly card and mobile pay these days, and given how many people pass through daily, don't expect quiet corners in the headline galleries) the real trick"
-    }
-   ]
-  }
+  "at": "2026-12-27T05:01:38.088Z",
+  "result": null
  },
  "kuala-lumpur-batu-caves": {
   "bodyHash": "bbcf080856b5",
@@ -37696,9 +37592,9 @@
   }
  },
  "florence-uffizi-galleries": {
-  "bodyHash": "00e5f7675768",
+  "bodyHash": "6cfbf4a5b09d",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-12T18:40:35.180Z",
+  "at": "2026-12-27T05:01:38.088Z",
   "result": null
  },
  "guilin-reed-flute-cave": {
@@ -37828,24 +37724,10 @@
   "result": null
  },
  "bilbao-guggenheim-museum-bilbao": {
-  "bodyHash": "8547864adcda",
+  "bodyHash": "1dcd8d8fdd7e",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-12T18:40:35.180Z",
-  "result": {
-   "slug": "bilbao-guggenheim-museum-bilbao",
-   "category": "attraction",
-   "region": "Bilbao",
-   "prose": [
-    {
-     "type": "broken-markdown",
-     "quote": "cash is accepted but card is faster through the gates. There's no tipping expected inside. If you only want the exterior and sculptures, you don't need a ticket at all)"
-    },
-    {
-     "type": "invented-specifics",
-     "quote": "Note that many Guggenheim branches, including this one, typically close on Mondays outside peak season."
-    }
-   ]
-  }
+  "at": "2026-12-27T05:01:38.088Z",
+  "result": null
  },
  "turin-museo-egizio": {
   "bodyHash": "f2cf31b89afc",
@@ -40655,20 +40537,10 @@
   "result": null
  },
  "istanbul-topkapi-palace-museum": {
-  "bodyHash": "33da8bcd4d32",
+  "bodyHash": "e27abf8bd8b6",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-19T18:40:30.555Z",
-  "result": {
-   "slug": "istanbul-topkapi-palace-museum",
-   "category": "attraction",
-   "region": "Istanbul",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "easy to combine with a Topkapi visit on the same ticket day"
-    }
-   ]
-  }
+  "at": "2026-12-27T05:01:38.088Z",
+  "result": null
  },
  "ajman-yemeni-corner-restaurant": {
   "bodyHash": "f4f8c4412b0f",
@@ -43542,6 +43414,18 @@
   "bodyHash": "77a409ddb325",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-27T03:14:35.601Z",
+  "result": null
+ },
+ "osaka-osaka-castle": {
+  "bodyHash": "15c4df739a5f",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-27T05:01:38.088Z",
+  "result": null
+ },
+ "bangkok-the-grand-palace": {
+  "bodyHash": "f951da5533bf",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-27T05:01:38.088Z",
   "result": null
  }
 }

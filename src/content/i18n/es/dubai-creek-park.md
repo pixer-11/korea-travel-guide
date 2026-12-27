@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dubai-creek-park
-srcHash: 'b35746a762b0'
+srcHash: '40395c88b188'
 title: 'Creek Park: Guía de viaje de Dubái (4.5★)'
 description: 'Creek Park es una extensa zona verde a lo largo del Dubai Creek, en Umm Hurair, conocida sobre todo por su teleférico, sus zonas de juegos infantiles, sus senderos botánicos y su oferta gastronómica junto al agua. 4.5★ (16.035 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Creek Park es una extensa zona verde a lo largo del Dubai Creek, en Umm Hurair, conocida sobre todo por su teleférico, sus zonas de juegos infantiles, sus senderos botánicos y su oferta gastronómica junto al agua. Abre de 8:00 a 22:00 entre semana y hasta las 23:00 de viernes a domingo. Conviene ir temprano los fines de semana (de 8:00 a 11:00) para evitar la afluencia que se acumula a partir de las 15:00.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el horario de Creek Park?
     a: De lunes a jueves abre de 8:00 a 22:00, y de viernes a domingo de 8:00 a 23:00. El horario puede variar en días festivos, así que conviene comprobarlo antes de salir.
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
-    a: Entre semana, el tramo más tranquilo es de 22:00 a 23:00. Los fines de semana, conviene llegar entre las 8:00 y las 11:00, ya que la afluencia aumenta de forma constante a partir de las 15:00 y se mantiene así hasta el cierre.
+    a: Entre semana, el tramo más tranquilo es de 22:00 a 23:00, pero solo se puede aprovechar los viernes, ya que de lunes a jueves el parque cierra a las 22:00. Los fines de semana, conviene llegar entre las 8:00 y las 11:00, ya que la afluencia aumenta de forma constante a partir de las 15:00 y se mantiene así hasta el cierre.
   - q: ¿Cómo se llega a Creek Park sin coche?
     a: Se puede tomar la Línea Roja del metro hasta la estación de Emirates Towers o ADCB y continuar en un taxi corto, o bien llegar directamente por el creek en abra o autobús acuático, una opción mucho más pintoresca.
   - q: ¿Cuánto tiempo conviene reservar para la visita?

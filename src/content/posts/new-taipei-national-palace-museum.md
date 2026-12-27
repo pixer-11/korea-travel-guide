@@ -61,39 +61,21 @@ place:
 tags:
   - taipei
   - museum
-quickAnswer: >-
-  The National Palace Museum sits in Taipei's Shilin District, open
-  Tuesday–Sunday 9am–5pm and closed Mondays. It's genuinely huge and genuinely
-  crowded (weekends from 10am to 5pm draw the thickest lines), so aim for a
-  weekday morning right at opening. Budget at least two to three hours, more if
-  you want to see the famous Jadeite Cabbage and Meat-shaped Stone up close.
+quickAnswer: The National Palace Museum sits in Taipei's Shilin District, open Tuesday–Sunday 9am–5pm and closed Mondays. It's genuinely huge and genuinely crowded (weekends from 10am to 5pm draw the thickest lines), so aim for a weekday morning right at opening. Budget at least two to three hours, more if you want to see the famous Meat-shaped Stone up close. The equally famous Jadeite Cabbage is on show at the museum's Southern Branch in Chiayi, not in Taipei, from 8 December 2026 to 7 March 2027.
 faq:
   - q: What are the National Palace Museum's opening hours?
-    a: >-
-      It's open Tuesday through Sunday, 9:00 AM to 5:00 PM, and closed all day
-      Monday. Confirm current hours before visiting since museums occasionally
-      adjust for holidays.
+    a: It's open Tuesday through Sunday, 9am to 5pm, and tickets are sold until 4:30pm. It closes on Mondays, apart from a number of special Monday openings that the museum lists on its website for each year.
   - q: How do I get to the National Palace Museum without a car?
-    a: >-
-      Take the MRT Red Line to Shilin Station, then transfer to bus 255, 304, or
-      the red 30 minibus, all of which stop at the museum gate in about 10–15
-      minutes.
+    a: Take the MRT Red Line to Shilin Station, then transfer to bus 255, 304, or the red 30 minibus, all of which stop at the museum gate in about 10–15 minutes.
   - q: When is the National Palace Museum least crowded?
-    a: >-
-      Weekends from 10am to 5pm are its busiest window in the forecast, so a
-      weekday morning right at 9am opening is your best bet for shorter lines.
+    a: Weekends from 10am to 5pm are its busiest window in the forecast, so a weekday morning right at 9am opening is your best bet for shorter lines.
   - q: How long should I plan for a visit?
-    a: >-
-      Budget at least two to three hours to see the highlights properly — the
-      Jadeite Cabbage, the Meat-shaped Stone, and a selection of the ceramics
-      and bronze galleries — longer if you want a deeper look.
+    a: Budget at least two to three hours to see the highlights properly — the Jadeite Cabbage, the Meat-shaped Stone, and a selection of the ceramics and bronze galleries — longer if you want a deeper look.
   - q: What's near the museum worth combining with the visit?
-    a: >-
-      The Shung Ye Museum of Formosan Aborigines sits right across the street,
-      and Shilin Night Market is a short ride away for an evening follow-up.
+    a: The Shung Ye Museum of Formosan Aborigines sits right across the street, and Shilin Night Market is a short ride away for an evening follow-up.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-27'
 ---
 
 ## Why go
@@ -112,7 +94,7 @@ Most visitors take the MRT Red Line to Shilin Station, then hop a bus (the 255, 
 
 Skip the urge to see everything, with a collection this size, that's a losing game even for a full day. Focus your energy instead.
 
-- **The Jadeite Cabbage**: a small, almost translucent carving of a napa cabbage with a locust and katydid hidden in its leaves, deceptively simple, always mobbed
+- **The Jadeite Cabbage**: a small, almost translucent carving of a napa cabbage with a locust and katydid hidden in its leaves, deceptively simple, always mobbed. From 8 December 2026 to 7 March 2027 it is on show at the Southern Branch in Chiayi instead
 - **The Meat-shaped Stone**: a piece of banded jasper carved and stained to look exactly like a braised pork belly slice
 - **Song dynasty ceramics**: room after room of celadon and porcelain that most visitors rush past but reward a slow look
 - **Bronze vessels and calligraphy scrolls**: the museum's deepest holdings, spanning multiple Chinese dynasties in one gallery run
@@ -121,7 +103,7 @@ The crowds cluster hardest around the two "celebrity" objects on the third floor
 
 ## When to go
 
-The museum closes Mondays entirely, so don't plan around that day. Every other day it runs a steady 9am to 5pm.
+The museum is closed on most Mondays, though it announces a number of special Monday openings for each year. From Tuesday to Sunday it runs a steady 9am to 5pm, and the ticket desk stops selling at 4:30pm.
 
 Weekends between 10am and 5pm are the museum's busiest stretch in the forecast, tour groups and families stack up through the main galleries and the queue for the Jadeite Cabbage can wind well back into the room. If a weekday is on the table, take it.
 

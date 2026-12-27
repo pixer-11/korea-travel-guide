@@ -67,39 +67,24 @@ quickAnswer: >-
   wander.
 faq:
   - q: What's the best time to visit the Louvre to avoid crowds?
-    a: >-
-      Arrive right at 9am on a weekday, especially Wednesday or Friday since
-      those days stay open until 9pm. Typical foot traffic shows 9am–10am is the
-      quietest weekday window, while the busiest period to avoid is 11am–6pm on
-      weekends.
+    a: Arrive right at 9am on a weekday, especially Wednesday or Friday since those days stay open until 9pm. Typical foot traffic shows 9am–10am is the quietest weekday window, while the busiest period to avoid is 11am–6pm on weekends.
   - q: How do I get to the Louvre by public transport?
-    a: >-
-      Take Métro Line 1 or Line 7 to Palais-Royal–Musée du Louvre station, which
-      connects directly to the underground Carrousel du Louvre entrance, often
-      faster than queuing at the Pyramid.
+    a: Take Métro Line 1 or Line 7 to Palais-Royal–Musée du Louvre station, which connects directly to the underground Carrousel du Louvre entrance, often faster than queuing at the Pyramid.
   - q: Is the Louvre open on Tuesdays?
-    a: >-
-      No, the Louvre is closed every Tuesday. It's open 9am–6pm Monday,
-      Thursday, Saturday and Sunday, and 9am–9pm on Wednesday and Friday.
+    a: No, the Louvre is closed every Tuesday. It's open 9am–6pm Monday, Thursday, Saturday and Sunday, and 9am–9pm on Wednesday and Friday, with last entry an hour before closing. It also closes on 1 January, 1 May and 25 December.
   - q: How much time should I plan for a visit?
-    a: >-
-      Budget at least half a day (3–4 hours) to see key highlights like the Mona
-      Lisa, Winged Victory, and major French paintings without rushing; a full
-      day suits those who want to explore multiple wings.
+    a: Budget at least half a day (3–4 hours) to see key highlights like the Mona Lisa, Winged Victory, and major French paintings without rushing; a full day suits those who want to explore multiple wings.
   - q: Should I book tickets in advance?
-    a: >-
-      Yes, timed-entry tickets booked online ahead of time are strongly
-      recommended, as walk-up lines can be long, particularly during peak season
-      and midday hours.
+    a: Yes. In the busiest weeks nobody gets in without a reservation, as from 19 December 2026 to 4 January 2027. At other times you can try without one, but the museum admits at most 30,000 people a day and the walk-up line can be long.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-27'
 ---
 You feel the scale of the place before you see a single painting. The glass Pyramid sits in the middle of the Cour Napoléon like a diamond dropped into a stone courtyard, and once you're through security and down the escalator into the Carrousel du Louvre, the sheer size of the building starts to sink in, three wings, Sully, Denon and Richelieu, wrapping around a courtyard so large you could lose an afternoon just walking its perimeter.
 
 ## Why it's worth the trip
 
-This was a royal palace centuries before it was a museum, and you can still feel that history in the moated medieval foundations visible in the Sully wing basement, the gilded ceilings of the Galerie d'Apollon, and the sheer weight of stone in the Cour Carrée. The collection itself runs from Mesopotamian steles and Egyptian sarcophagi to Roman marble, French Neoclassical epics, and, of course, the Mona Lisa, tucked behind glass and a permanent scrum of phones in the Salle des États.
+This was a royal palace centuries before it was a museum, and you can still feel that history in the moated medieval foundations visible in the Sully wing basement and the gilded ceilings of the Galerie d'Apollon. The collection itself runs from Mesopotamian steles and Egyptian sarcophagi to Roman marble, French Neoclassical epics, and, of course, the Mona Lisa, tucked behind glass and a permanent scrum of phones in the Salle des États.
 
 With one of the most-reviewed attractions on earth behind it, the Louvre's reputation isn't hype. It's just a genuinely enormous, genuinely world-class collection.
 
@@ -111,7 +96,7 @@ The closest stop is Palais-Royal–Musée du Louvre on Métro Line 1 (also serve
 
 Nobody sees the Louvre in one visit, accept that going in. Pick two or three anchors and let the rest be a bonus. The Mona Lisa and the Winged Victory of Samothrace, dramatically lit at the top of the Daru staircase, are the two pieces that pull the crowds, so see them early. From there, the Denon wing's French paintings (Géricault's *The Raft of the Medusa*, David's *The Coronation of Napoleon*) are close together and easy to string into one route.
 
-If you want quieter rooms, the Near Eastern antiquities and the Islamic art galleries in the Cour Visconti see a fraction of the foot traffic and are just as rewarding.
+If you want quieter rooms, the Near Eastern antiquities in the Richelieu and Sully wings see a fraction of the foot traffic and are just as rewarding. The Islamic art galleries are closed for renovation, with no reopening date announced.
 
 ## When to go
 
@@ -121,6 +106,6 @@ The crowd forecast backs this up. The calmest stretch on both weekdays and weeke
 
 ## How to visit like a local
 
-Book your timed-entry ticket online in advance. Walk-up lines at the Pyramid entrance can run long, especially in summer, and this is very much a "buy ahead" museum, not a "figure it out on arrival" one. Head for the Porte des Lions or the Carrousel underground entrance rather than the main Pyramid queue; regulars know these secondary entrances move faster.
+Book your timed-entry ticket online in advance. Walk-up lines at the Pyramid entrance can run long, especially in summer, and this is very much a "buy ahead" museum, not a "figure it out on arrival" one. With a ticket in hand, use the underground Carrousel entrance rather than the main Pyramid queue. The Porte des Lions entrance also takes ticket holders only, and its last entry is at 5pm even on the late evenings.
 
 Once inside, resist the pull toward the Mona Lisa as your very first stop if you're arriving right at 9am. Spend twenty minutes in the Egyptian or Greek antiquities first while the entrance hall crowd clears, then loop back. Cloakrooms are free and worth using; bags and coats slow you down in the packed rooms. Payment is overwhelmingly card and mobile pay these days, and given how many people pass through daily, don't expect quiet corners in the headline galleries. The real trick is choosing the *time* (Wednesday or Friday evening, right at opening) rather than hoping for a secret uncrowded route.

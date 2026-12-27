@@ -56,31 +56,25 @@ place:
 tags:
   - new york
   - Metropolitan Museum of Art
-quickAnswer: >-
-  The Met, on Fifth Avenue at 82nd Street, is best tackled by picking two or
-  three wings rather than trying to "see everything" — the collection spans
-  5,000 years and simply can't be done in one pass. Go on a Friday or Saturday,
-  when the museum stays open until 9pm, and aim for the last hour before closing
-  (5pm–6pm) to walk the Great Hall and main galleries without the daytime crush.
-  It's closed Wednesdays, so plan around that.
+quickAnswer: The Met, on Fifth Avenue at 82nd Street, is best tackled by picking two or three wings rather than trying to "see everything" — the collection spans 5,000 years and simply can't be done in one pass. Go on a Friday or Saturday, when the museum stays open until 9pm. Friday is calmest from 5pm to 6pm, and on Saturday the daytime crush eases after 7pm. It's closed Wednesdays, so plan around that.
 faq:
   - q: How do I get to the Met by subway?
     a: Take the 4, 5, or 6 train to 86th Street, then walk about six blocks west and south to Fifth Avenue and 82nd Street. It's roughly a 10-minute walk from the station.
   - q: What's the quietest time to visit?
-    a: Foot-traffic data shows 5pm–6pm is the calmest window, both on weekdays and weekends. Aim for a Friday or Saturday evening since the museum stays open until 9pm those days.
+    a: Friday from 5pm to 6pm; on most other days the museum has closed by then. On weekends the busy stretch runs from noon to 7pm, so come at 10am, or after 7pm on a Saturday, when the doors stay open until 9pm.
   - q: Is the Met open every day?
-    a: No, it's closed Wednesdays. Monday, Tuesday, Thursday, and Sunday it's open 10am–5pm; Friday and Saturday it's open later, until 9pm.
+    a: No, it's closed Wednesdays. Monday, Tuesday, Thursday, and Sunday it's open 10am–5pm; Friday and Saturday it's open later, until 9pm. It also closes on 1 January, the first Monday in May, Thanksgiving and 25 December.
   - q: How much time should I budget?
     a: Two to three hours lets you cover a couple of wings properly (say, Egyptian art plus European paintings); a full day is more realistic if you want to see the collection broadly, and most visitors return more than once rather than trying to see it all at once.
   - q: What's nearby if I want to combine visits?
     a: The museum sits right on Central Park, so a walk through the park is the obvious pairing. The Guggenheim is about a 10-minute walk north on Fifth Avenue, and the American Museum of Natural History is across the park on the West Side.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-27'
 ---
 ## Why go
 
-You come up out of the subway on the Upper East Side and the museum announces itself before you even see the doors, the banners strung across the colonnaded Beaux-Arts facade, the crowds already pooling on the wide stone steps. The Metropolitan Museum of Art isn't just big, it's disorienting in its range: Egyptian temple stones, Rembrandt self-portraits, a full suit of samurai armor, an entire reconstructed American wing with a real 1805 Wall Street bank facade built into it.
+You come up out of the subway on the Upper East Side and the museum announces itself before you even see the doors, the banners strung across the colonnaded Beaux-Arts facade, the crowds already pooling on the wide stone steps. The Metropolitan Museum of Art isn't just big, it's disorienting in its range: Egyptian temple stones, Rembrandt self-portraits, a full suit of samurai armor, an entire reconstructed American wing with a real 1820s Wall Street bank facade built into it.
 
 Few museums anywhere hold this much, this consistently well-regarded. It's one of the most reviewed art institutions in the world, and the crowds inside make clear why.
 
@@ -92,17 +86,17 @@ The Met sits at 1000 Fifth Avenue at 82nd Street, on the edge of Central Park. T
 
 Don't try to cover the whole museum, nobody does it in a day, and trying is how people burn out by the second hour. Give yourself a spine to follow: the Egyptian wing's Temple of Dendur, with its glass wall looking onto Central Park, is a natural anchor and rarely disappoints even repeat visitors. From there, the European paintings galleries on the second floor hold the Vermeers, the Bruegels, and a run of Impressionist rooms that rival any museum in Europe.
 
-The arms and armor collection on the first floor, all polished steel and horse armor under high ceilings, tends to be the one gallery that gets kids and skeptical teenagers actually looking up. If you have any energy left, the rooftop garden (seasonal, generally spring through fall) gives you a skyline view over Central Park's treeline that's worth the elevator ride alone.
+The arms and armor collection on the first floor, all polished steel and horse armor under high ceilings, tends to be the one gallery that gets kids and skeptical teenagers actually looking up. The rooftop garden and the modern and contemporary galleries are closed for a long renovation, so leave them out of your plan.
 
 ## When to go
 
-The Met is closed Wednesdays, so plan your week around that. Otherwise its hours vary by day, with extended evening hours on select nights, which changes the whole visit: the crowds thin, the light through the Great Hall's windows goes gold, and you can walk the American Wing courtyard without shuffling around tour groups. Typical foot traffic confirms what regulars already know: the museum is calmest in the last hour before closing, 5pm to 6pm, on both weekdays and weekends.
+The Met is closed Wednesdays, so plan your week around that. Otherwise its hours vary by day, with extended evening hours on select nights, which changes the whole visit: the crowds thin, the light through the Great Hall's windows goes gold, and you can walk the American Wing courtyard without shuffling around tour groups. Typical foot traffic is lightest on a Friday from 5pm to 6pm.
 
-Weekends from noon to 7pm are the opposite: this is when the galleries fill hardest, especially around the special exhibitions, so if you're set on visiting Saturday or Sunday, arrive right at 10am or hold off until late afternoon.
+Weekends from noon to 7pm are the opposite: this is when the galleries fill hardest, especially around the special exhibitions, so if you're set on visiting Saturday or Sunday, arrive right at 10am, or come after 7pm on a Saturday.
 
 ## How to visit like a local
 
-Buy your ticket online before you go, you still queue for security, but skipping the ticket line saves real time on a Saturday. The Met is genuinely one of the most visited museums on earth, so don't expect a quiet room at midday; the move is to go late, ideally that 5pm–6pm window on a Friday or Saturday night, when the evening hours mean you're not racing a 5pm closing bell.
+Buy your ticket online before you go, you still queue for security, but skipping the ticket line saves real time on a Saturday. The Met is genuinely one of the most visited museums on earth, so don't expect a quiet room at midday; the move is to go late, ideally that 5pm–6pm window on a Friday, when the evening hours mean you're not racing a 5pm closing bell.
 
 Coat check is free and worth using if you're carrying a bag, since large bags aren't allowed into galleries. Most locals treat the Met as a repeat destination rather than a once-through checklist, they pick a wing, spend an hour, and leave, rather than trying to power through every department in one visit. If you want the classic New York photo, sit on the front steps around sunset rather than fighting the midday crowd for space.
 
@@ -110,4 +104,4 @@ And don't skip the map at the entrance: the building's layout is genuinely labyr
 
 ## Good to know
 
-Photography without flash is generally allowed throughout the permanent collection, though special exhibitions sometimes restrict it, signage at each entrance will tell you. The museum connects underground to The Cloisters' spirit if not its building; if you love medieval art, that's a separate uptown branch worth a different day trip entirely, not something to squeeze into the same visit.
+Photography without flash is generally allowed throughout the permanent collection, though special exhibitions sometimes restrict it, signage at each entrance will tell you. If you love medieval art, The Met Cloisters is the museum's branch at the northern end of Manhattan. A ticket covers both on the same day, but the Cloisters deserve a day of their own.

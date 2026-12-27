@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: hong-kong-brunch-club
-srcHash: '58aef0810193'
+srcHash: '87ca2a83aca8'
 title: 'Brunch Club: dónde comer en Hong Kong (4.1★)'
 description: 'Brunch Club es un café informal de horario continuo en Peel Street, en Central, célebre por sus huevos benedictinos, su tostada de aguacate y su café bien cargado, todo en una sala pequeña y llena de plantas. 4.1★ (471 reseñas): lo que opinan los visitantes, horarios y consejos.'
 quickAnswer: Brunch Club es un café informal de horario continuo en Peel Street, en Central, célebre por sus huevos benedictinos, su tostada de aguacate y su café bien cargado, todo en una sala pequeña y llena de plantas. Los fines de semana, entre las 10:00 y las 16:00, es cuando más gente hay, así que conviene ir un día laborable por la mañana o por la noche (17:00–21:00) si se quiere mesa sin esperar. Ten en cuenta que los domingos el horario termina a las 17:00.
 faq:
   - q: ¿A qué hora conviene ir para no esperar?
-    a: 'Lo mejor es acudir entre las 17:00 y las 21:00, cualquier día de la semana: es el momento más tranquilo tanto entre semana como el fin de semana. Las mañanas del fin de semana, de 10:00 a 16:00, son las más concurridas y conviene evitarlas si no te gusta hacer cola.'
+    a: Lo mejor es acudir entre las 17:00 y las 21:00, la franja más tranquila de lunes a sábado. Los domingos cierra a las 17:00. Las mañanas del fin de semana, de 10:00 a 16:00, son las más concurridas y conviene evitarlas si no te gusta hacer cola.
   - q: ¿Cómo se llega a Brunch Club sin coche?
     a: Se puede tomar el metro (MTR) hasta la estación de Central y caminar unos 10-15 minutos cuesta arriba por SoHo, o subir parte del camino en la escalera mecánica Central-Mid-Levels y recorrer el resto a pie. El taxi también es una opción cómoda, dadas las calles empinadas de la zona.
   - q: ¿Abre Brunch Club los domingos?
@@ -45,7 +45,7 @@ Si la cuesta desanima, el taxi sube sin problema y deja prácticamente en la pue
 
 Brunch Club abre a las 8:30 entre semana y a las 8:00 los fines de semana, y cierra la mayoría de las noches a las 21:00. El domingo es la excepción: cierra a las 17:00, así que no conviene planear una cena tardía ese día.
 
-Las mañanas de fin de semana son el momento crítico. Entre la media mañana y primera hora de la tarde del sábado y el domingo suele concentrarse la mayor afluencia, justo cuando más visitantes quieren desayunar o comer el brunch. Si prefieres evitar la espera, el tramo más tranquilo, tanto entre semana como el fin de semana, va sistemáticamente de 17:00 a 21:00.
+Las mañanas de fin de semana son el momento crítico. Entre la media mañana y primera hora de la tarde del sábado y el domingo suele concentrarse la mayor afluencia, justo cuando más visitantes quieren desayunar o comer el brunch. Si prefiere evitar la espera, el tramo más tranquilo va de 17:00 a 21:00 todos los días salvo el domingo, cuando el local cierra a las 17:00.
 
 Vale la pena aprovechar ese momento de calma vespertina: se ofrece la misma carta, la misma sala y ninguna de las aglomeraciones propias del mediodía de fin de semana.
 

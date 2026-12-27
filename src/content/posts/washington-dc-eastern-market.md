@@ -71,30 +71,18 @@ quickAnswer: >-
   blue crabs sold by the pound.
 faq:
   - q: What Metro station is closest to Eastern Market?
-    a: >-
-      Eastern Market station, served by the Blue, Orange and Silver lines, is
-      about a block from the market entrance on 7th Street SE.
+    a: Eastern Market station, served by the Blue, Orange and Silver lines, is about a block from the market entrance on 7th Street SE.
   - q: Is Eastern Market open on Mondays?
-    a: >-
-      No. It's closed Mondays; the indoor food hall runs Tuesday through Sunday,
-      and the outdoor arts and farmers market only happens Saturday and Sunday.
+    a: No. It's closed Mondays; the indoor food hall runs Tuesday through Sunday, and the outdoor arts and farmers market only happens Saturday and Sunday.
   - q: When is Eastern Market least crowded?
-    a: >-
-      The quietest weekend window is 5pm-6pm, right before closing. Weekday
-      mornings (Tue-Fri) are generally calmer since there's no outdoor market to
-      draw extra crowds.
+    a: The quietest weekend window is 5pm–6pm on Saturday, right before closing. Weekday mornings (Tue-Fri) are generally calmer since there's no outdoor market to draw extra crowds.
   - q: What should I eat there?
-    a: >-
-      Market Lunch's counter (griddle cakes, crab cakes) is the classic order,
-      and the seafood counter sells blue crabs by the pound in season. The
-      bakery and butcher counters are also local staples.
+    a: Market Lunch's counter (griddle cakes, crab cakes) is the classic order, and the seafood counter sells blue crabs by the pound in season. The bakery and butcher counters are also local staples.
   - q: What's nearby if I want to extend the visit?
-    a: >-
-      The U.S. Capitol grounds and Barracks Row's restaurant strip on 8th Street
-      SE are both a short walk from the market.
+    a: The U.S. Capitol grounds and Barracks Row's restaurant strip on 8th Street SE are both a short walk from the market.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-27'
 ---
 ## What you're walking into
 

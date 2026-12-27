@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: istanbul-topkapi-palace-museum
-srcHash: '350de2199e80'
+srcHash: 'bd528461cba0'
 title: 'Museo del Palacio de Topkapi: guía de viaje de Estambul'
 description: El Palacio de Topkapi, sede de los sultanes otomanos durante casi 400 años, se alza en la punta de la península histórica de Sultanahmet, a poca distancia a pie de Santa Sofía.
-quickAnswer: El Palacio de Topkapi, sede de los sultanes otomanos durante casi 400 años, se alza en la punta de la península histórica de Sultanahmet, a poca distancia a pie de Santa Sofía (Hagia Sophia). Compra las entradas con horario fijado por internet con antelación (el palacio y la sección del Harén, aparte, requieren entradas individuales), llega justo a la apertura y reserva al menos tres horas para recorrer los patios, el Tesoro y el Harén sin prisas.
+quickAnswer: El Palacio de Topkapi, sede de los sultanes otomanos durante casi 400 años, se alza en la punta de la península histórica de Sultanahmet, a poca distancia a pie de Santa Sofía (Hagia Sophia). Compra la entrada por internet con antelación (la entrada combinada incluye el palacio, el Harén y Hagia Irene), llega justo a la apertura y reserva al menos tres horas para recorrer los patios, el Tesoro y el Harén sin prisas.
 faq:
   - q: ¿Necesito entradas aparte para el Harén?
-    a: Sí. La entrada general cubre los patios del palacio, el Tesoro y las Reliquias Sagradas, pero el Harén requiere una entrada adicional que se compra en su propio acceso, cerca del Segundo Patio; conviene comprar ambas a la vez por internet para ahorrar tiempo.
+    a: No. La entrada al palacio es una entrada combinada que incluye el palacio, el Harén y Hagia Irene. También se venden entradas individuales para el Harén o para Hagia Irene, pero si ya tienes la entrada combinada, no necesitas comprarlas.
   - q: ¿Cuál es el transporte público más cercano?
     a: Las estaciones de Sultanahmet o Gülhane, en la línea de tranvía T1, ambas a unos 10 minutos a pie a través del parque Gülhane hasta la entrada del palacio en Bab-ı Hümayun Caddesi.
   - q: ¿Cuánto tiempo debería reservar para la visita?
@@ -32,23 +32,23 @@ Si se llega en tranvía desde el lado del aeropuerto o desde Kabataş, conviene 
 
 ## Qué ver
 
-El palacio se despliega a lo largo de cuatro patios. El Primer Patio (entrada gratuita) alberga la iglesia bizantina de Hagia Irene, usada sobre todo para conciertos y no siempre abierta al público. La zona con entrada de pago comienza en la Puerta del Saludo, que da paso al Segundo Patio, flanqueado por las antiguas Cocinas del Palacio (hoy con celadón chino y utensilios de cocina otomanos) y el Diván, donde se reunía el consejo imperial.
+El palacio se despliega a lo largo de cuatro patios. El Primer Patio (entrada gratuita) alberga la iglesia bizantina de Hagia Irene, cuya visita está incluida en la entrada combinada. La zona con entrada de pago comienza en la Puerta del Saludo, que da paso al Segundo Patio, flanqueado por las antiguas Cocinas del Palacio (hoy con celadón chino y utensilios de cocina otomanos) y el Diván, donde se reunía el consejo imperial.
 
 El Tercer Patio alberga el Tesoro y las salas de las Reliquias Sagradas —ambas, habitualmente, las paradas más concurridas— además de la galería de retratos de los sultanes. Los quioscos de azulejos del Cuarto Patio (el Quiosco de Bagdad, el Quiosco de Ereván) y los jardines escalonados ofrecen las mejores vistas del Bósforo de todo el complejo y suelen estar más tranquilos, ya que muchos visitantes se saltan esa zona más alejada.
 
-El Harén requiere entrada y acceso aparte, cerca del Segundo Patio; merece la pena dedicarle tiempo extra para ver el Patio de la Valide Sultán y la Cámara Privada de Murad III, uno de los interiores con azulejos de Iznik mejor conservados que existen.
+La entrada combinada incluye el Harén, que tiene un acceso propio desde el Segundo Patio. Merece la pena dedicarle tiempo extra para ver el Patio de la Valide Sultán y la Cámara Privada de Murad III, uno de los interiores con azulejos de Iznik mejor conservados que existen.
 
 ## Cuándo ir
 
-La temporada alta de Estambul (de mayo a septiembre) trae consigo aglomeraciones considerables, especialmente entre las 10:00 y las 14:00. Conviene comprobar los días de apertura antes de ir, ya que los museos de Estambul suelen cerrar un día a la semana. Las mañanas de invierno, justo a la apertura, son el momento más tranquilo en general. Sea cual sea la temporada, el Tesoro y el Harén generan colas independientes; visitar uno a la apertura y dejar el otro para una hora antes del cierre ayuda a repartir la espera.
+La temporada alta de Estambul (de mayo a septiembre) trae consigo aglomeraciones considerables, especialmente entre las 10:00 y las 14:00. El palacio cierra los martes y el primer día de la festividad que marca el fin del Ramadán. Las taquillas cierran a las 17:00. Las mañanas de invierno, justo a la apertura, son el momento más tranquilo en general. Sea cual sea la temporada, el Tesoro y el Harén generan colas independientes; visitar uno a la apertura y dejar el otro para una hora antes del cierre ayuda a repartir la espera.
 
 ## Cómo visitarlo como un local
 
-Este es uno de los lugares más visitados de Estambul, así que el objetivo no es encontrar una versión tranquila del sitio, sino gestionar las aglomeraciones con inteligencia. Reserva entradas con horario fijado por internet en lugar de hacer cola en la puerta; las taquillas suelen agotar los pases del mismo día en temporada alta. Compra la entrada del Harén al mismo tiempo que la entrada general, ya que su fila, aparte, avanza más rápido a primera hora.
+Este es uno de los lugares más visitados de Estambul, así que el objetivo no es encontrar una versión tranquila del sitio, sino gestionar las aglomeraciones con inteligencia. Reserva entradas con horario fijado por internet en lugar de hacer cola en la puerta; las taquillas suelen agotar los pases del mismo día en temporada alta. El Harén tiene su propia cola, que avanza más rápido a primera hora.
 
 La mayoría de los visitantes se dirige directamente al Tesoro, así que invertir el orden —empezando por los jardines del Cuarto Patio y avanzando hacia atrás— evita la peor aglomeración. El pago de las entradas se hace con tarjeta o a través del sistema oficial de entradas electrónicas, no en efectivo. No se espera propina dentro del propio museo, aunque los guías que trabajan en la explanada de entrada son autónomos y negocian sus propias tarifas si se desea contratar uno.
 
-No se exige vestimenta recatada aquí (a diferencia de la cercana Mezquita Azul), pero el calzado cómodo importa más de lo habitual: los patios están adoquinados y el trayecto desde la entrada hasta el extremo del Cuarto Patio es más largo de lo que parece en el mapa. El error más común es tratar Topkapi como un complemento de una hora a la visita de Santa Sofía; el complejo realmente necesita al menos tres horas, más bien cuatro con el Harén, y darse prisa significa perderse por completo el más tranquilo Cuarto Patio.
+Lleva alguna prenda para cubrirte. En la Cámara Privada, donde se custodian las Reliquias Sagradas, tanto los hombres como las mujeres deben vestir de forma adecuada para un lugar de culto o se les denegará la entrada. Llevar calzado cómodo también importa más de lo habitual: los patios están adoquinados y el trayecto desde la entrada hasta el extremo del Cuarto Patio es más largo de lo que parece en el mapa. El error más común es tratar Topkapi como un complemento de una hora a la visita de Santa Sofía; el complejo realmente necesita al menos tres horas, más bien cuatro con el Harén, y darse prisa significa perderse por completo el más tranquilo Cuarto Patio.
 
 ## Alrededores
 

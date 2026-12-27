@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: chiayi-southern-branch-of-the-national-palace-museum
-srcHash: '77b890dbeeed'
+srcHash: '5fc909b9fa4f'
 title: 'Sede Sur del Museo del Palacio Nacional: guía de viaje de Chiayi'
 description: 'La Sede Sur del Museo del Palacio Nacional se encuentra en la ciudad de Taibao, condado de Chiayi, a unos 15 minutos en coche o en el transporte gratuito desde la Estación de Alta Velocidad de Chiayi. 4.3★ (42.371 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: La Sede Sur del Museo del Palacio Nacional se encuentra en la ciudad de Taibao, condado de Chiayi, a unos 15 minutos en coche o en el transporte gratuito desde la Estación de Alta Velocidad de Chiayi. Abre de martes a domingo (cerrado los lunes), con horario ampliado de 9:00 a 18:00 los fines de semana. La mayor afluencia de público los fines de semana se concentra entre las 11:00 y las 18:00, así que conviene llegar justo a la apertura para disfrutar de las salas con menos gente.
+quickAnswer: La Sede Sur del Museo del Palacio Nacional se encuentra en la ciudad de Taibao, condado de Chiayi, a unos 15 minutos en coche o en el transporte gratuito desde la Estación de Alta Velocidad de Chiayi. Abre de martes a domingo (cerrado los lunes), con horario ampliado de 9:00 a 18:00 los fines de semana. La mayor afluencia de público los fines de semana se concentra entre las 11:00 y las 18:00, así que conviene llegar justo a la apertura para disfrutar de las salas con menos gente. La Col de Jadeíta, la pieza más conocida de la colección de Taipéi, se exhibe aquí del 8 de diciembre de 2026 al 7 de marzo de 2027.
 faq:
   - q: ¿Cómo llego a la Sede Sur del Museo del Palacio Nacional desde la Estación de Alta Velocidad de Chiayi?
     a: El trayecto en taxi o en autobús lanzadera dura unos 15 minutos; los autobuses suelen coordinarse de forma aproximada con la llegada de los trenes, pero conviene confirmar los horarios vigentes antes de salir.
   - q: ¿Cuál es el horario de apertura?
-    a: De martes a viernes, de 9:00 a 17:00; sábados y domingos, de 9:00 a 18:00. Cerrado todos los lunes.
+    a: De martes a viernes, de 9:00 a 17:00; sábados y domingos, de 9:00 a 18:00. Cerrado los lunes, salvo en fechas especiales como las vacaciones del Año Nuevo lunar.
   - q: ¿Cuál es el mejor momento para evitar aglomeraciones?
     a: Los fines de semana la afluencia aumenta considerablemente entre las 11:00 y las 18:00. Llegar justo a la apertura, sobre todo entre semana, permite esquivar el momento de mayor concurrencia.
   - q: ¿Cuánto tiempo debo reservar para la visita?
@@ -28,12 +28,12 @@ Conviene reservar al menos entre dos y tres horas: la colección permanente por 
 
 ## Cómo planificar la visita
 
-El horario va de martes a domingo: de 9:00 a 17:00 entre semana y hasta las 18:00 los sábados y domingos. El museo permanece cerrado todos los lunes, sin excepción.
+El horario va de martes a domingo: de 9:00 a 17:00 entre semana y hasta las 18:00 los sábados y domingos. El museo cierra los lunes, salvo en fechas especiales como las vacaciones del Año Nuevo lunar.
 
 Se trata de una parada muy popular dentro del circuito de Chiayi, por lo que los fines de semana atraen bastante público entre las 11:00 y las 18:00. Llegar a la hora de apertura, o visitar el museo entre semana, permite recorrer las salas con más tranquilidad.
 
 - Dirección: No. 888, Gugong Blvd, Dongshi Village, Taibao City, Chiayi County
-- Cerrado los lunes durante todo el año
+- La Col de Jadeíta, cedida en préstamo por la sede de Taipéi hasta el 7 de marzo de 2027, en la sala S302
 - Los fines de semana el horario se extiende una hora más que entre semana
 
 ## Cómo llegar sin coche

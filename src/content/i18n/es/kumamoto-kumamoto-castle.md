@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: kumamoto-kumamoto-castle
-srcHash: '8fa0a7e75983'
+srcHash: '05094032982c'
 title: 'Castillo de Kumamoto: Guía de viaje (4,5★)'
 description: 'El Castillo de Kumamoto, en el distrito de Chuo, en la ciudad de Kumamoto, es una fortaleza reconstruida de 1607 situada en lo alto de una colina, con un museo de historia dentro de su torre principal, y es uno de los tres grandes castillos de Japón. 4,5★ (26.107 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Castillo de Kumamoto, en el distrito de Chuo, en la ciudad de Kumamoto, es una fortaleza reconstruida de 1607 situada en lo alto de una colina, con un museo de historia dentro de su torre principal, y es uno de los tres grandes castillos de Japón. Abre todos los días de 9:00 a 17:00, y el momento más tranquilo para visitarlo es cualquier hora de un día entre semana dentro de ese horario, ya que los fines de semana se llena entre las 10:00 y las 16:00. Conviene reservar unas dos horas, o más si se dedica tiempo a recorrer Sakuranobaba Josaien, la calle comercial situada a sus pies.
+quickAnswer: El Castillo de Kumamoto, en el distrito de Chuo, en la ciudad de Kumamoto, es una fortaleza reconstruida de 1607 situada en lo alto de una colina, con un museo de historia dentro de su torre principal, y es uno de los tres grandes castillos de Japón. Abre de 9:00 a 17:00, con último acceso a las 16:00. Los días entre semana son los más tranquilos. Los fines de semana hay mucha gente entre las 10:00 y las 16:00. Conviene reservar unas dos horas, o más si se dedica tiempo a recorrer Sakuranobaba Josaien, la calle comercial situada a sus pies.
 faq:
   - q: ¿Cómo se llega al Castillo de Kumamoto desde la estación de Kumamoto?
-    a: Hay que tomar el tranvía municipal de Kumamoto (Kumamoto City Tram) desde la estación hasta la parada Kumamoto-Jokaen-mae o Shiyakusho-mae, y luego caminar cuesta arriba unos 10 minutos.
+    a: Tome el tranvía municipal de Kumamoto (Kumamoto City Tram) desde la estación hasta la parada Kumamoto Castle City Hall (Kumamotojo-Shiyakusho-mae). El trayecto dura unos 20 minutos. Desde allí, camine cuesta arriba unos 15 minutos.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Cualquier día entre semana dentro del horario de apertura (9:00 a 17:00) resulta notablemente más tranquilo que los fines de semana, cuando la mayor afluencia se concentra entre las 10:00 y las 16:00.
   - q: ¿Cuánto tiempo conviene reservar para la visita al castillo?
@@ -26,9 +26,9 @@ El Castillo de Kumamoto se terminó originalmente en 1607 bajo las órdenes de K
 
 ## Cómo llegar y cómo entrar
 
-El castillo se encuentra en el distrito de Chuo, a un corto trayecto en tranvía desde la estación de Kumamoto. Hay que tomar el tranvía municipal de Kumamoto (Kumamoto City Tram) hasta la parada Kumamoto-Jokaen-mae o Shiyakusho-mae, y luego caminar cuesta arriba unos 10 minutos por el acceso flanqueado de muros de piedra.
+El castillo se encuentra en el distrito de Chuo, a un corto trayecto en tranvía desde la estación de Kumamoto. Tome el tranvía municipal de Kumamoto (Kumamoto City Tram) hasta la parada Kumamoto Castle City Hall (Kumamotojo-Shiyakusho-mae) y luego camine cuesta arriba unos 15 minutos, pasando por Sakuranobaba Josaien.
 
-- Abierto todos los días, de 9:00 a 17:00
+- Abierto de 9:00 a 17:00, con último acceso a las 16:00 (a las 16:30 para la torre principal). Cerrado el 29 de diciembre
 - Conviene calcular entre 90 minutos y 2 horas para la visita interior
 - Se puede combinar con Sakuranobaba Josaien, la calle de restaurantes y tiendas de artesanía a los pies del castillo, para almorzar antes o después
 
@@ -44,9 +44,9 @@ En el exterior, vale la pena seguir la pasarela elevada construida como parte de
 
 ## Cuándo ir
 
-Las mañanas y tardes entre semana son sistemáticamente más tranquilas. El castillo abre todos los días de 9:00 a 17:00. Los fines de semana concentran a los visitantes hacia la mitad del día, con el tramo de mayor afluencia entre las 10:00 y las 16:00.
+Las mañanas y tardes entre semana son sistemáticamente más tranquilas. El castillo abre de 9:00 a 17:00 y el último acceso es a las 16:00. Los fines de semana concentran a los visitantes hacia la mitad del día, con el tramo de mayor afluencia entre las 10:00 y las 16:00.
 
-Si la visita solo puede hacerse en fin de semana, conviene llegar justo a la apertura o durante la última hora antes del cierre para evitar las mayores aglomeraciones. La temporada de los cerezos en flor, de finales de marzo a abril, atrae el tráfico de fin de semana más intenso del año, cuando los terrenos del castillo se llenan de rosa junto a la torre negra.
+Si la visita solo puede hacerse en fin de semana, conviene llegar justo a la apertura para evitar las mayores aglomeraciones. La temporada de los cerezos en flor, de finales de marzo a abril, atrae el tráfico de fin de semana más intenso del año, cuando los terrenos del castillo se llenan de rosa junto a la torre negra.
 
 ## Cómo visitarlo como un local
 
@@ -56,6 +56,6 @@ El Castillo de Kumamoto es uno de los lugares más visitados de la región, así
 - Es recomendable comprar las entradas en las máquinas de la puerta o por internet con antelación para evitar la fila de la taquilla
 - Tanto el efectivo como las tarjetas IC de transporte (Suica, ICOCA) funcionan en las taquillas y en la mayoría de las tiendas de Josaien
 - Es aconsejable llevar calzado adecuado, ya que el camino de acceso tiene piedras irregulares y la torre cuenta con varias escaleras
-- Para evitar la avalancha de la puerta principal, se puede entrar por el lado de Sakuranobaba Josaien, lo que permite comer primero y esquivar el aumento de visitantes de media mañana
+- Entre semana solo se puede entrar por la Puerta Sur, del lado de Sakuranobaba Josaien. La Puerta Norte abre los fines de semana y los días festivos
 
 El error más común entre los turistas es tratar esta visita como una simple parada rápida para fotos. Vale la pena dedicar tiempo a las plantas del museo, en particular a las exhibiciones sobre la recuperación tras el terremoto, que son precisamente lo que distingue a este castillo de una simple postal.

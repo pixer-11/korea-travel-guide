@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: bangkok-the-grand-palace
-srcHash: '195c35b53911'
+srcHash: '4142a5aad9e9'
 title: 'El Gran Palacio: guía de viaje de Bangkok'
 description: Reserve medio día para la visita, llegue a las 8:30, hora de apertura, cuando el calor y las multitudes son menores, y vista ropa que cubra por completo hombros y rodillas (en la entrada se alquilan o prestan prendas, pero traer las suyas le ahorrará tiempo).
 quickAnswer: Reserve medio día para la visita, llegue a las 8:30, hora de apertura, cuando el calor y las multitudes son menores, y vista ropa que cubra por completo hombros y rodillas (en la entrada se alquilan o prestan prendas, pero traer las suyas le ahorrará tiempo). El Gran Palacio y su gran atractivo, Wat Phra Kaew (el Templo del Buda Esmeralda), se encuentran juntos en el casco antiguo de Bangkok, cerca del río Chao Phraya, y la entrada suele incluir también el acceso a varios museos reales cercanos.
 faq:
   - q: ¿Cuánto cuesta entrar al Gran Palacio?
-    a: Los visitantes extranjeros pagan una tarifa fija de entrada, algo elevada para tratarse de una atracción de Bangkok, que normalmente incluye el acceso a Wat Phra Kaew y a un par de museos reales cercanos. Los precios y lo que incluyen cambian de vez en cuando, así que conviene confirmar la tarifa vigente en el sitio web oficial del palacio o en la taquilla antes de ir.
+    a: Los visitantes extranjeros pagan una tarifa fija de entrada, algo elevada para tratarse de una atracción de Bangkok, que normalmente incluye el acceso a Wat Phra Kaew y a un par de museos reales cercanos. Puede comprar la entrada en el sitio web oficial del palacio con hasta un mes de antelación o en la taquilla el mismo día de la visita. Las entradas compradas por internet no admiten reembolsos ni cambios de fecha.
   - q: ¿Cuál es la estación más cercana al Gran Palacio?
     a: La opción ferroviaria más directa es tomar la Línea Azul del MRT hasta la estación Sanam Chai y caminar unos 10-15 minutos. La ruta clásica por el río consiste en tomar el Chao Phraya Express Boat hasta el embarcadero Tha Chang (N9) y seguir a pie un corto trecho, una opción que combina bien con un paseo junto al agua.
   - q: ¿Cuánto tiempo conviene dedicarle a la visita?
@@ -15,7 +15,7 @@ faq:
   - q: ¿Qué ropa hay que llevar?
     a: Hay que cubrirse los hombros y las rodillas y calzar zapatos cerrados o sandalias bien sujetas, ya que las camisetas sin mangas, los pantalones cortos y las chanclas pueden hacer que le nieguen la entrada o le pidan alquilar ropa de cobertura en la puerta. Llevar un pañuelo o un sarong propio ahorra tiempo frente a la cola para conseguir uno prestado.
   - q: ¿El Gran Palacio cierra alguna vez al público?
-    a: 'Sí: al tratarse de un recinto real en activo, ocasionalmente cierra por actos de Estado o ceremonias, a veces sin mucho aviso previo. Si sus fechas de viaje son fijas, conviene verificar el día anterior, y conviene desconfiar de cualquier persona fuera de las puertas que asegure que está cerrado como pretexto para llevarlo a otro sitio.'
+    a: Al tratarse de un recinto real en activo, algunas zonas cierran por actos de Estado y ceremonias reales. El calendario del sitio web oficial del palacio indica qué zonas están abiertas cada día, así que consúltelo antes de ir y desconfíe de cualquier persona fuera de las puertas que asegure que está cerrado como pretexto para llevarlo a otro sitio.
 ---
 
 ## Por qué ir
@@ -26,7 +26,7 @@ El centro indiscutible del conjunto es Wat Phra Kaew, el Templo del Buda Esmeral
 
 ## Cómo llegar
 
-El palacio se ubica en el distrito de Phra Nakhon, en la calle Na Phra Lan Road, cerca del río Chao Phraya, dentro del centro histórico conocido como la isla de Rattanakosin. No hay ninguna estación de MRT o BTS justo en la puerta, lo que explica en parte por qué muchos visitantes subestiman el tiempo del trayecto. La forma más habitual de llegar es tomar el Chao Phraya Express Boat hasta el embarcadero Tha Chang (N9) y luego caminar entre 5 y 10 minutos hacia el este hasta los muros del palacio.
+El palacio se ubica en el distrito de Phra Nakhon, en la calle Na Phra Lan Road, cerca del río Chao Phraya, dentro del centro histórico conocido como la isla de Rattanakosin. No hay ninguna estación de MRT o BTS justo en la puerta, lo que explica en parte por qué muchos visitantes subestiman el tiempo del trayecto. La forma más habitual de llegar es tomar el Chao Phraya Express Boat hasta el embarcadero Tha Chang (N9) y luego caminar entre 5 y 10 minutos hacia el este hasta los muros del palacio. Desde enero de 2024, los visitantes entran por la puerta Mani Noppharat, en Na Phra Lan Road, y ya no por la puerta Wiset Chaisi.
 
 Otra opción es tomar la Línea Azul del MRT hasta la estación Sanam Chai, inaugurada específicamente para dar servicio a esta zona, y caminar unos 10-15 minutos a través del casco antiguo. Los taxis y los tuk-tuks pueden dejar a los pasajeros cerca del recinto, pero el tráfico alrededor de la isla de Rattanakosin suele ser denso, así que conviene calcular tiempo adicional, sobre todo las mañanas de días laborables.
 
@@ -42,7 +42,7 @@ Las entradas compradas en el palacio suelen incluir el acceso al cercano Museo T
 
 Conviene llegar justo a la apertura, generalmente a las 8:30, para adelantarse tanto al calor del mediodía como a las multitudes de excursiones en autobús que van creciendo a media mañana. Todo el trayecto entre los edificios es al aire libre y apenas hay sombra, por lo que los meses más frescos, de noviembre a febrero, resultan los más cómodos; abril es el mes más caluroso de Bangkok y puede volverse extremo ya a las 11 de la mañana.
 
-El palacio suele cerrarse al público general a media tarde y, ocasionalmente, cierra por completo por ceremonias reales con poco aviso previo, por lo que conviene confirmar el estado de apertura el día anterior si las fechas del viaje son fijas.
+Las entradas se venden hasta las 15:30 y el recinto cierra a las 16:30. Algunas zonas del palacio cierran por ceremonias reales, así que consulte el calendario del sitio web oficial antes de salir.
 
 ## Alrededores y consejos prácticos
 

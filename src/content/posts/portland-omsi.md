@@ -56,14 +56,7 @@ place:
 tags:
   - portland
   - museum
-quickAnswer: >-
-  OMSI (Oregon Museum of Science and Industry) sits on the east bank of the
-  Willamette River at 1945 SE Water Ave in Portland's Central Eastside, not far
-  from OMSI/SE Water MAX station. It's open daily, with a moored submarine,
-  planetarium, science labs and rotating exhibits, and weekends run 9:30am to
-  7pm on Saturdays. If you want to dodge the crowds, aim for the last hour
-  before closing on a weekend, roughly 6 to 7pm, since 11am to 6pm is when it's
-  busiest.
+quickAnswer: OMSI (Oregon Museum of Science and Industry) sits on the east bank of the Willamette River at 1945 SE Water Ave in Portland's Central Eastside, not far from OMSI/SE Water MAX station. It's open daily, with a moored submarine, planetarium, science labs and rotating exhibits, and weekends run 9:30am to 7pm on Saturdays. If you want to dodge the crowds, aim for the last hour before closing on a Saturday, 6 to 7pm, since 11am to 6pm is when weekends are busiest.
 faq:
   - q: What are OMSI's hours?
     a: >-
@@ -96,7 +89,7 @@ faq:
       often sell out in advance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-04'
+updatedDate: '2026-12-27'
 ---
 
 ## What you're actually walking into

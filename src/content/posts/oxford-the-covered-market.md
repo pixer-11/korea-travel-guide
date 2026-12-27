@@ -72,7 +72,7 @@ quickAnswer: >-
   8am–11am or 9pm–10pm, and avoid 11am–6pm, when the avenues are packed.
 faq:
   - q: When is the quietest time to visit the Covered Market?
-    a: On weekdays, 8am–10am and 5pm–6pm. Monday to Wednesday it closes at 5:30pm, so the evening window is short. On weekends the quiet times are 8am–11am and 9pm–10pm. Avoid weekends from 11am to 6pm, which is the busiest stretch.
+    a: On weekdays, 8am–10am and 5pm–6pm. Monday to Wednesday it closes at 5:30pm, so the evening window is short. On Saturdays the quiet times are 8am–11am and 9pm–10pm, and on Sundays it's the first hour after the 10am opening. Avoid weekends from 11am to 6pm, which is the busiest stretch.
   - q: What are the Covered Market's opening hours?
     a: It opens 8am–5:30pm Monday to Wednesday, 8am–10pm Thursday to Saturday, and 10am–5pm on Sunday. Individual traders set their own hours inside these times, so check before you go if you want a specific shop.
   - q: How do I get to the Covered Market from Oxford station?
@@ -83,7 +83,7 @@ faq:
     a: Carfax Tower is next to the High Street entrance. Jesus College and Turl Street are just north, and the Radcliffe Camera is about five minutes' walk east.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-31'
+updatedDate: '2026-12-27'
 galleryAddedOn: '2026-11-01'
 ---
 
@@ -118,7 +118,7 @@ Plenty of visitors graze instead of sitting down for a meal. Buy coffee at one c
 
 The doors open at 8am Monday to Saturday and at 10am on Sunday. Closing is 5:30pm Monday to Wednesday and 5pm on Sunday. Thursday to Saturday it stays open until 10pm. Each trader keeps their own hours inside those times, so check before making a special trip for one shop.
 
-This is a very popular market, so plan around the crowds. On weekdays it's calmest from 8am to 10am and again from 5pm to 6pm. Monday to Wednesday that second window is short, because the market shuts at 5:30pm.
+This is a very popular market, so plan around the crowds. On weekdays it's calmest from 8am to 10am and again from 5pm to 6pm, though from Monday to Wednesday the market closes at 5:30pm. Monday to Wednesday that second window is short, because the market shuts at 5:30pm.
 
 Weekends are harder. Try not to arrive between 11am and 6pm, when the avenues fill shoulder to shoulder. On Saturday the quiet slots are 8am–11am and 9pm–10pm. On Sunday the quiet window starts when the doors open at 10am.
 

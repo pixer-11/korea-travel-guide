@@ -75,14 +75,14 @@ faq:
   - q: What are the opening hours?
     a: 10am to 10pm Sunday through Wednesday, and 10am to 11pm Thursday through Saturday. Always worth confirming current hours before you go, especially around public holidays.
   - q: When is the quietest time to visit?
-    a: On weekdays, the calmest window is 10pm–11pm, right before closing. On weekends, it's quietest between 10am and 11am, before families arrive for evening barbecues and the train ride draws crowds.
+    a: On Thursdays and Fridays, when the park stays open until 11pm, the calmest window is 10pm–11pm, right before closing. On weekends, it's quietest between 10am and 11am, before families arrive for evening barbecues and the train ride draws crowds.
   - q: How long should I plan to spend there?
     a: Two to three hours covers a relaxed walk plus the maritime museum and cultural library. If you're just picnicking or strolling, an hour or so is enough.
   - q: Can I have a barbecue there?
     a: Yes, the park has dedicated BBQ facilities, but they're self-service. Bring your own charcoal, grilling equipment and food, as nothing is sold on-site for that purpose.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-24'
+updatedDate: '2026-12-27'
 ---
 ## Why go
 
@@ -112,7 +112,7 @@ None of these will fill a whole day on their own, but together they make the par
 
 The park runs 10am to 10pm Monday, Tuesday, Wednesday and Sunday, and stretches to 11pm Thursday through Saturday. Given Abu Dhabi's climate, evenings are the natural time to visit almost any time of year, the museum and library work fine at any hour they're open, but the grounds themselves are far more pleasant after the sun drops.
 
-Typical foot-traffic shows the calmest stretch on weekdays is 10pm to 11pm, right near closing. On weekends, mornings tend to be quieter, before the evening crowds arrive. If you're weekend-only, that early slot is your best bet for space to yourself.
+Typical foot traffic shows the calmest stretch on weekdays is 10pm to 11pm, and Thursday and Friday are the weekdays when the park is still open then. On weekends, mornings tend to be quieter, before the evening crowds arrive. If you're weekend-only, that early slot is your best bet for space to yourself.
 
 ## How to visit like a local
 

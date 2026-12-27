@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: barcelona-museu-d-art-contemporani-de-barcelona
-srcHash: 'ee4860051d98'
+srcHash: 'a3e8be262c28'
 title: 'Museu d''Art Contemporani de Barcelona: guía de viaje (4.2★)'
 description: 'En la plaça dels Àngels, en pleno Raval, se alza el MACBA, un inconfundible buque blanco firmado por Richard Meier que reúne arte catalán e internacional desde los años cuarenta. 4.2★ (15,458 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En la plaça dels Àngels, en pleno Raval, se alza el MACBA, un inconfundible buque blanco firmado por Richard Meier que reúne arte catalán e internacional desde los años cuarenta. Las salas están más vacías entre semana de 10am a 11am, y conviene reservar unas dos horas para la visita. Cierra los martes y los domingos baja la persiana antes (a las 3pm), así que consulte el calendario antes de salir.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Abre el MACBA los martes?
     a: No. El MACBA cierra todos los martes. El horario es de 10am a 8pm los lunes y de miércoles a sábado, y de 10am a 3pm los domingos.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
-    a: La mayor calma se da entre semana de 10am a 11am, nada más abrir. En fin de semana, la franja de 3pm a 4pm es la que ofrece más posibilidades de encontrar menos gente.
+    a: La mayor calma se da entre semana de 10am a 11am, nada más abrir. Los sábados, la franja de 3pm a 4pm es la que ofrece más posibilidades de encontrar menos gente. Los domingos el museo cierra a las 3pm, así que llegue a las 10am en punto.
   - q: ¿Cuánto tiempo conviene dedicar a la visita?
     a: Con unas dos horas se recorren sin prisas la colección permanente y una exposición temporal.
   - q: ¿Cuál es la estación de metro más cercana?

@@ -79,7 +79,7 @@ faq:
     a: Notre-Dame-de-Bon-Secours Chapel is next door. Place Jacques-Cartier, Château Ramezay and the Old Port promenade are all a few minutes' walk away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-02'
+updatedDate: '2026-12-27'
 ---
 
 ## A dome over the Old Port
@@ -103,7 +103,7 @@ An hour is enough to see the shops. Give yourself two if you plan to eat here.
 
 This is one of Old Montreal's most-visited buildings, and weekend afternoons show it. From 1pm until closing on weekends, the corridors fill with people who drifted over from Place Jacques-Cartier. Get there at the 10am opening instead. From 10am to 11am the halls are at their quietest, on weekdays and weekends alike.
 
-On weekdays there is a second calm window from 6pm to 7pm. It only works on Thursday and Friday, when the market stays open until 7pm. From Monday to Wednesday it closes at 6pm, and on Sunday also at 6pm. Saturday runs to 7pm, but it's busy right up to the end.
+On Thursday and Friday there is a second calm window from 6pm to 7pm. It only works on Thursday and Friday, when the market stays open until 7pm. From Monday to Wednesday it closes at 6pm, and on Sunday also at 6pm. Saturday runs to 7pm, but it's busy right up to the end.
 
 - **Greeting:** shopkeepers usually open with "Bonjour-Hi". Answer in whichever language you prefer.
 - **Paying:** cards and tap payment are standard.

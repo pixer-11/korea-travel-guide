@@ -73,7 +73,7 @@ faq:
   - q: How do I get to Oh My Gulay?
     a: It's on the 5th floor of 108 Session Rd in central Baguio, an easy walk from Burnham Park. There's no elevator, so you'll take a stairwell decorated with local art all the way up.
   - q: What's the best time to visit to avoid crowds?
-    a: Weekday evenings between 7pm and 8pm are the quietest. Weekends stay busy from opening at 11am right through to closing at 8pm.
+    a: Friday evening between 7pm and 8pm is the quietest; on the other weekdays it closes at 7pm. Weekends stay busy from opening at 11am right through to closing at 8pm.
   - q: Is Oh My Gulay open every day?
     a: It's closed on Tuesdays. Monday, Wednesday, and Thursday hours are 11am–7pm, while Friday through Sunday it stays open until 8pm.
   - q: Is it expensive?
@@ -82,7 +82,7 @@ faq:
     a: The menu is vegetarian-leaning and built around Cordillera-grown produce, though it's worth confirming specific dish ingredients if you have strict dietary needs.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-26'
+updatedDate: '2026-12-27'
 ---
 ## Why Oh My Gulay is worth the climb
 
@@ -122,7 +122,7 @@ Give yourself at least 90 minutes, less for the meal itself and more for soaking
 
 Oh My Gulay is closed Tuesdays, so don't make the climb that day. Monday, Wednesday, and Thursday it runs 11am to 7pm; Friday through Sunday it stays open until 8pm.
 
-Weekends get busy, with a steady crowd from 11am through closing at 8pm. If you want the place closer to empty, aim for a weekday evening between 7pm and 8pm, the quietest window by a clear margin.
+Weekends get busy, with a steady crowd from 11am through closing at 8pm. If you want the place closer to empty, aim for Friday evening between 7pm and 8pm, the quietest window by a clear margin.
 
 ## How to visit like a local
 

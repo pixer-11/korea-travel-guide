@@ -77,7 +77,7 @@ quickAnswer: >-
   Sunday hours run only until 5pm.
 faq:
   - q: What time should I go to avoid a wait?
-    a: Aim for 5pm–9pm any day. That's the quietest window on both weekdays and weekends. Weekend mornings from 10am to 4pm are the busiest and worth avoiding if you dislike queuing.
+    a: Aim for 5pm–9pm, the quietest window from Monday to Saturday. On Sundays it closes at 5pm. Weekend mornings from 10am to 4pm are the busiest and worth avoiding if you dislike queuing.
   - q: How do I get to Brunch Club without a car?
     a: Take the MTR to Central Station, then walk roughly 10–15 minutes uphill through SoHo, or ride the Central–Mid-Levels Escalator partway and walk the rest. Taxis are also easy given the steep streets.
   - q: Is Brunch Club open on Sundays?
@@ -88,7 +88,7 @@ faq:
     a: PMQ, the Central–Mid-Levels Escalator, and Man Mo Temple are all a short walk away, making it easy to build a half-day SoHo route around the meal.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-06'
+updatedDate: '2026-12-27'
 ---
 ## Why go
 
@@ -117,7 +117,7 @@ If the incline puts you off, taxis handle the hill easily and drop you close to 
 
 Brunch Club opens at 8:30am on weekdays and 8am on weekends, closing at 9pm most nights. Sunday is the exception, it shuts at 5pm, so don't plan a late Sunday dinner here.
 
-Weekend mornings are the crunch point. Weekend late mornings into early afternoon tend to be the busiest time, especially on Saturdays and Sundays, exactly when most visitors want to eat brunch. If you'd rather skip the wait, the quietest stretch on both weekdays and weekends is consistently 5pm to 9pm.
+Weekend mornings are the crunch point. Weekend late mornings into early afternoon tend to be the busiest time, especially on Saturdays and Sundays, exactly when most visitors want to eat brunch. If you'd rather skip the wait, the quietest stretch is 5pm to 9pm, any day except Sunday, when it closes at 5pm.
 
 That evening lull is worth exploiting. You get the same menu, the same room, and none of the elbow-to-elbow seating that weekend midday brings.
 

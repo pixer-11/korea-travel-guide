@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: new-orleans-octavia-books
-srcHash: '0622392dbe57'
+srcHash: 'ca0f91864149'
 title: 'Octavia Books: Guía de viaje de Nueva Orleans (4.8★)'
 description: Octavia Books es una pequeña librería independiente y cuidada al detalle en el barrio Uptown de Nueva Orleans (New Orleans), cerca de la línea del tranvía y a poca distancia a pie del Garden District. 4.8★ (476 reseñas). Lo que dicen los visitantes, horarios y consejos.
-quickAnswer: Octavia Books es una pequeña librería independiente y cuidada al detalle en el barrio Uptown de Nueva Orleans, cerca de la línea del tranvía y a poca distancia a pie del Garden District. Está más tranquila entre semana de 10am a 11am, o los fines de semana de 4pm a 6pm. Evita el sábado y domingo de mediodía a 4pm, cuando hay más gente. Calcula entre 30 y 45 minutos, más si hay algún evento con autores.
+quickAnswer: Octavia Books es una pequeña librería independiente y cuidada al detalle en el barrio Uptown de Nueva Orleans, cerca de la línea del tranvía y a poca distancia a pie del Garden District. Está más tranquila entre semana de 10am a 11am, o los fines de semana desde las 4pm hasta el cierre (a las 6pm los sábados y a las 5pm los domingos). Evita el sábado y domingo de mediodía a 4pm, cuando hay más gente. Calcula entre 30 y 45 minutos, más si hay algún evento con autores.
 faq:
   - q: ¿Cómo llego a Octavia Books sin coche?
     a: Toma el tranvía de St. Charles Avenue y camina unas cuadras hacia Magazine Street, o usa un servicio de coche compartido — está a unos 15–20 minutos del French Quarter.
   - q: ¿Cuál es el momento más tranquilo para visitarla?
-    a: Entre semana, de 10am a 11am, justo a la apertura, es cuando está más tranquila. Los fines de semana, de 4pm a 6pm es la mejor opción para un recorrido sin aglomeraciones.
+    a: Entre semana, de 10am a 11am, justo a la apertura, es cuando está más tranquila. Los fines de semana, ven a partir de las 4pm para curiosear entre los libros con tranquilidad. La librería cierra a las 6pm los sábados y a las 5pm los domingos.
   - q: ¿Cuál es el horario de mayor afluencia que debería evitar?
     a: El sábado y el domingo de mediodía a 4pm registran el mayor tránsito de visitantes, especialmente en torno a los eventos con autores.
   - q: ¿Cuánto tiempo debería planear para la visita?
@@ -47,7 +47,7 @@ El patio es la sorpresa tranquila del lugar: un rincón sombreado y lleno de pla
 
 Confirma el horario actual antes de visitarla, ya que las tiendas pequeñas a veces ajustan sus horarios por festivos o eventos.
 
-Los datos de afluencia de público muestran que la franja más tranquila entre semana es de 10am a 11am, justo a la apertura. Los fines de semana, el ambiente vuelve a calmarse de 4pm a 6pm.
+Los datos de afluencia de público muestran que la franja más tranquila entre semana es de 10am a 11am, justo a la apertura. Los fines de semana, el ambiente vuelve a calmarse desde las 4pm hasta el cierre, a las 6pm los sábados y a las 5pm los domingos.
 
 El tramo de mayor afluencia es el sábado y el domingo entre mediodía y las 4pm. Es cuando coinciden quienes vienen a curiosear, familias y el público de los eventos. Si quieres tener las estanterías para ti solo, evita ese horario.
 

@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: new-taipei-national-palace-museum
-srcHash: '32238f273b38'
+srcHash: '43de514ba36b'
 title: 'Museo del Palacio Nacional: Guía de viaje de Taipéi (4,6★)'
 description: 'El Museo del Palacio Nacional se encuentra en el distrito de Shilin, en Taipéi, y abre de martes a domingo de 9:00 a 17:00, cerrado los lunes. 4,6★ (64.928 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: 'El Museo del Palacio Nacional se encuentra en el distrito de Shilin, en Taipéi, y abre de martes a domingo de 9:00 a 17:00, cerrado los lunes. Es un lugar realmente enorme y realmente concurrido: los fines de semana, entre las 10:00 y las 17:00, se forman las colas más largas, así que lo mejor es ir un día laborable a primera hora de la apertura. Conviene reservar al menos dos o tres horas, más si se quiere ver de cerca el famoso Repollo de Jade y la Piedra con Forma de Carne.'
+quickAnswer: 'El Museo del Palacio Nacional se encuentra en el distrito de Shilin, en Taipéi, y abre de martes a domingo de 9:00 a 17:00, cerrado los lunes. Es un lugar realmente enorme y realmente concurrido: los fines de semana, entre las 10:00 y las 17:00, se forman las colas más largas, así que lo mejor es ir un día laborable a primera hora de la apertura. Reserve al menos dos o tres horas, y algo más si quiere ver de cerca la famosa Piedra con Forma de Carne. Del 8 de diciembre de 2026 al 7 de marzo de 2027, el igualmente famoso Repollo de Jade se exhibe en la sede sur del museo, en Chiayi, y no en Taipéi.'
 faq:
   - q: ¿Cuál es el horario del Museo del Palacio Nacional?
-    a: Abre de martes a domingo, de 9:00 a 17:00, y permanece cerrado todo el lunes. Conviene confirmar el horario vigente antes de la visita, ya que los museos a veces lo ajustan por festivos.
+    a: Abre de martes a domingo, de 9:00 a 17:00, y las entradas se venden hasta las 16:30. Cierra los lunes, salvo algunos lunes de apertura extraordinaria cuyas fechas publica el museo cada año en su web.
   - q: ¿Cómo se llega al Museo del Palacio Nacional sin coche?
     a: Se toma la línea roja del metro (MRT) hasta la estación de Shilin y allí se hace transbordo al autobús 255, al 304 o al microbús rojo 30, todos los cuales paran junto a la puerta del museo en unos 10-15 minutos.
   - q: ¿Cuándo hay menos gente en el Museo del Palacio Nacional?
@@ -34,7 +34,7 @@ La mayoría de los visitantes toma la línea roja del metro (MRT) hasta la estac
 
 Conviene resistir la tentación de querer verlo todo: con una colección de este tamaño, es una batalla perdida incluso dedicándole el día entero. Mejor concentrar las energías.
 
-- **El Repollo de Jade**: una pequeña talla, casi translúcida, de un repollo chino con una langosta y un saltamontes escondidos entre las hojas; de apariencia engañosamente sencilla y siempre rodeada de gente.
+- **El Repollo de Jade**: una pequeña talla, casi translúcida, de un repollo chino con una langosta y un saltamontes escondidos entre las hojas; de apariencia engañosamente sencilla y siempre rodeada de gente. Del 8 de diciembre de 2026 al 7 de marzo de 2027 se exhibe en la sede sur del museo, en Chiayi, en lugar de en Taipéi.
 - **La Piedra con Forma de Carne**: un fragmento de jaspe veteado tallado y teñido para parecer, con total exactitud, una loncha de panceta de cerdo estofada.
 - **Cerámica de la dinastía Song**: sala tras sala de celadón y porcelana que la mayoría de los visitantes recorre deprisa, pero que recompensa con creces a quien se detiene a mirarla con calma.
 - **Vasijas de bronce y rollos de caligrafía**: el fondo más profundo del museo, que recorre varias dinastías chinas a lo largo de toda una galería.
@@ -43,7 +43,7 @@ Las multitudes se concentran sobre todo alrededor de las dos piezas «estrella»
 
 ## Cuándo ir
 
-El museo cierra por completo los lunes, así que no conviene planear la visita ese día. El resto de la semana funciona de forma constante de 9:00 a 17:00.
+El museo cierra la mayoría de los lunes, aunque cada año anuncia varios lunes de apertura extraordinaria. De martes a domingo abre de 9:00 a 17:00 y la taquilla deja de vender entradas a las 16:30.
 
 Los fines de semana, entre las 10:00 y las 17:00, se prevé la mayor afluencia del museo: los grupos turísticos y las familias se acumulan en las salas principales, y la cola para ver el Repollo de Jade puede llegar a serpentear buena parte de la sala. Si es posible elegir un día laborable, es la mejor opción.
 

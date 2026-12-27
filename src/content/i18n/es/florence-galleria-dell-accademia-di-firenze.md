@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: florence-galleria-dell-accademia-di-firenze
-srcHash: '171b35e22bc9'
+srcHash: '3d0b186f4c6a'
 title: 'Galleria dell''Accademia de Florencia: Guía de Viaje'
 description: 'El gran atractivo de la Accademia es el David de Miguel Ángel, situado al final de una larga galería flanqueada por sus inacabados "Prisioneros"; la visita completa dura entre 60 y 90 minutos. 4,6★ (59.470 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El gran atractivo de la Accademia es el David de Miguel Ángel, situado al final de una larga galería flanqueada por sus inacabados "Prisioneros"; la visita completa dura entre 60 y 90 minutos. Conviene reservar con antelación una entrada con horario fijo por internet para evitar la temida cola sin reserva en Via Ricasoli, y si va a visitarla en fin de semana, lo mejor es apuntar a la franja de apertura de 8:15 a 9:00, ya que la afluencia aumenta sin parar desde las 10:00 hasta las 18:00.
 faq:
   - q: ¿Es necesario reservar entradas con antelación?
-    a: 'Sí: se trata de uno de los museos más concurridos de Florencia, y reservar online una franja horaria antes de la visita permite evitar una cola sin reserva que puede superar la hora de espera, sobre todo en primavera y verano.'
+    a: No es obligatorio, pero se trata de uno de los museos más concurridos de Florencia, y reservar online una franja horaria antes de la visita permite evitar una cola sin reserva que puede superar la hora de espera, sobre todo en primavera y verano.
   - q: ¿Cuánto tiempo hay que reservar para la visita?
     a: Conviene calcular entre 60 y 90 minutos para ver el David, la sala de los Prisioneros, las galerías de pintura y la colección de iconos rusos sin prisas.
   - q: ¿Cuál es el momento más tranquilo para visitarla?
@@ -30,23 +30,23 @@ Los historiadores del arte siguen debatiendo si las dejó incompletas de forma d
 
 Más allá se encuentra el David original (las copias están al aire libre, en la Piazza della Signoria y en el Piazzale Michelangelo), tallado a partir de un único bloque de mármol de Carrara con defectos que dos escultores anteriores ya habían rechazado. Vale la pena fijarse en la tensión de su mano derecha, en el trabajo de las venas y en la cabeza y las manos deliberadamente sobredimensionadas, proporciones pensadas para verse correctamente desde abajo, ya que la estatua se encargó originalmente para un contrafuerte de catedral situado muy por encima del nivel de la calle.
 
-Más allá del David, el museo alberga una notable colección de pinturas sobre tabla del gótico florentino y del primer Renacimiento, una sala con modelos de yeso de Lorenzo Bartolini y otros escultores del siglo XIX, y, en la planta superior, una colección poco visitada de iconos rusos que la mayoría de los grupos turísticos se salta por completo; merece diez minutos de tranquilidad para quien busque un respiro lejos del bullicio de las salas de escultura.
+Más allá del David, el museo alberga una notable colección de pinturas sobre tabla del gótico florentino y del primer Renacimiento, una sala con modelos de yeso de Lorenzo Bartolini y otros escultores del siglo XIX, y varias salas con instrumentos musicales que pertenecieron a los grandes duques de Toscana de las casas de Médici y de Lorena. Merece la pena dedicarles diez minutos de tranquilidad para quien busque un respiro lejos del bullicio de las salas de escultura.
 
 ## Cómo llegar
 
 La Accademia se encuentra en Via Ricasoli 58/60, en el barrio universitario, a pocos minutos a pie al norte del Duomo. Basta con seguir Via Ricasoli en línea recta desde la catedral para llegar a la entrada en unos ocho minutos caminando. Se combina fácilmente con la Piazza San Marco (con los frescos de Fra Angelico en el Museo di San Marco) y con el complejo del Duomo en la misma mañana, ya que los tres puntos se encuentran dentro de un radio compacto a pie.
 
-En el centro de Florencia no hay metro, así que la mayoría de los visitantes llega caminando desde su alojamiento, o bien en uno de los autobuses urbanos de ATAF que paran cerca de la Piazza San Marco.
+En el centro de Florencia no hay metro, así que la mayoría de los visitantes llega caminando desde su alojamiento, o bien en uno de los autobuses urbanos de Autolinee Toscane que paran cerca de la Piazza San Marco.
 
 ## Cuándo ir
 
 Este es, de forma constante, uno de los museos más visitados de Italia, y la cola sin reserva en Via Ricasoli puede superar con creces la hora de espera, sobre todo en primavera y verano. Los datos de afluencia lo confirman: los fines de semana se mantiene concurrido desde las 10:00 hasta las 18:00, por lo que la franja tranquila es justo a la apertura.
 
-Llegar justo cuando abren las puertas es, sin duda, la mejor decisión posible. A menudo se puede disfrutar de la sala de los Prisioneros casi en solitario antes de que lleguen los grupos guiados. Fuera de temporada alta (aproximadamente de noviembre a febrero, salvo festivos), todo el museo respira con más calma durante toda la jornada.
+Llegar justo cuando abren las puertas es, sin duda, la mejor decisión posible. El último acceso es a las 18:10, y la planta superior y las salas de instrumentos musicales cierran a las 18:40. El museo cierra los lunes, el 1 de enero y el 25 de diciembre. A menudo se puede disfrutar de la sala de los Prisioneros casi en solitario antes de que lleguen los grupos guiados. Fuera de temporada alta (aproximadamente de noviembre a febrero, salvo festivos), todo el museo respira con más calma durante toda la jornada.
 
 ## Cómo visitarlo como un local
 
-Conviene reservar la entrada con horario fijo por internet con bastante antelación (es la práctica habitual entre quienes viven en Florencia y no son turistas primerizos, ya que las entradas sin reserva implican hacer cola hasta dar la vuelta a la manzana). El acceso se organiza por franjas horarias, así que lo recomendable es presentarse a la hora asignada y no antes; el control de seguridad y de bolsos lleva unos minutos.
+Conviene reservar la entrada con horario fijo por internet con bastante antelación (es la práctica habitual entre quienes viven en Florencia y no son turistas primerizos, ya que las entradas sin reserva implican hacer cola hasta dar la vuelta a la manzana). El acceso se organiza por franjas horarias, así que lo recomendable es presentarse a la hora asignada y no antes; el control de seguridad y de bolsos lleva unos minutos. El primer domingo de cada mes la entrada es gratuita y no se admiten reservas.
 
 El pago de las entradas es prácticamente siempre por internet o con tarjeta en el mostrador; las colas que solo aceptan efectivo son cada vez más raras.
 

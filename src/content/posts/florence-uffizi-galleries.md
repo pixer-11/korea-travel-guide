@@ -46,18 +46,18 @@ tags:
 quickAnswer: Book a timed-entry ticket online well in advance, arrive at your slot rather than early, and head straight for the Botticelli rooms before the mid-morning crush arrives. The Uffizi is one of the most visited museums on earth (rated 4.7 from over 93,000 reviews), so the walk-up line at Piazzale degli Uffizi 6 can run over an hour without a reservation. Skip it by pre-booking.
 faq:
   - q: Do I need to book Uffizi tickets in advance?
-    a: Yes, walk-up lines at Piazzale degli Uffizi 6 routinely exceed an hour. Reserve a timed-entry slot through the official online booking system before you arrive.
+    a: Yes, walk-up lines at Piazzale degli Uffizi 6 routinely exceed an hour. Reserve a timed-entry slot through the official online booking system before you arrive. Every ticket carries the visitor's name, and nobody gets in with a name that doesn't match their ID, so enter each person's name when you book and bring the documents.
   - q: How long should I spend at the Uffizi?
     a: Plan on two to three hours minimum to see the highlights (Botticelli, Leonardo, the Tribuna, Michelangelo's Doni Tondo); art lovers often stay half a day.
   - q: What's the quietest time to visit?
-    a: Right at opening or in the final ninety minutes before closing tends to be calmest; weekday mornings in the November-February off-season are the quietest overall, while midday on weekends in spring and early summer is the busiest.
+    a: Right at opening or from 5pm, the final ninety minutes, tends to be calmest, but the ticket office closes at 5:30pm; weekday mornings in the November-February off-season are the quietest overall, while midday on weekends in spring and early summer is the busiest.
   - q: How do I get to the Uffizi from Florence's train station?
     a: It's roughly a 12-15 minute walk from Firenze Santa Maria Novella station, heading through the historic center past Piazza della Signoria; there's no metro line, so walking or a short taxi ride is standard.
   - q: What's nearby the Uffizi worth combining with a visit?
     a: The Ponte Vecchio and Palazzo Vecchio are both a couple of minutes' walk away; the Accademia Gallery (home to Michelangelo's David) is a popular pairing but needs its own separate ticket.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-03'
+updatedDate: '2026-12-27'
 ---
 
 ## Why go
@@ -78,11 +78,11 @@ Don't skip the corridor windows themselves, the U-shape frames the Arno and the 
 
 This is one of the most-visited museums in the world, so treat crowd management as part of the plan, not an afterthought. Early morning, right at opening, and the last entry slot of the day are consistently calmer than midday. Weekday mornings in November through February are the closest thing to breathing room the Uffizi offers; April through June and September are the peak crush, especially around midday on weekends.
 
-The museum is typically closed Mondays, always confirm current hours before you go, since seasonal schedules and holiday closures shift year to year.
+The museum is open Tuesday to Sunday from 8:15am to 6:30pm. It closes on Mondays, 1 January and 25 December, and the ticket office shuts at 5:30pm. On the first Sunday of the month entry is free and can't be booked ahead.
 
 ## How to visit like a local
 
-Book your timed-entry ticket online in advance through the official Uffizi reservation system. This is standard practice here, not a workaround, and without it you're gambling on a walk-up line that regularly stretches past an hour outside Piazzale degli Uffizi. Arrive at your actual entry time rather than early; queuing well ahead of your slot just means standing in the sun for no benefit.
+Book your timed-entry ticket online in advance through the official Uffizi reservation system. This is standard practice here, not a workaround, and without it you're gambling on a walk-up line that regularly stretches past an hour outside Piazzale degli Uffizi. Arrive at your actual entry time rather than early; queuing well ahead of your slot just means standing in the sun for no benefit. Bring the ID that matches the name on your ticket.
 
 Payment inside is by card or cash at the few in-museum services, but your ticket itself should be settled online beforehand. There's no tipping expected. The single biggest mistake visitors make is trying to see everything at museum-marathon pace, the layout rewards picking a handful of rooms (Botticelli, Leonardo, the Tribuna) and lingering, rather than speed-walking the full chronological sweep.
 

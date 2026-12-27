@@ -65,35 +65,21 @@ place:
 tags:
   - seoul
   - museum
-quickAnswer: >-
-  SeMA, the Seoul Museum of Art, sits on Deoksugung-gil in Jung District, just
-  uphill from Deoksugung Palace's stone wall walkway. It's closed Mondays, open
-  until 8pm most weekdays and 9pm on Fridays, and the calmest stretch is weekday
-  evenings from 8 to 9pm. Weekend afternoons between 1pm and 5pm draw the
-  biggest crowds, so aim for a morning slot instead.
+quickAnswer: SeMA, the Seoul Museum of Art, sits on Deoksugung-gil in Jung District, just uphill from Deoksugung Palace's stone wall walkway. It's closed Mondays, open until 8pm most weekdays and 9pm on Fridays, and the calmest stretch is Friday evening from 8 to 9pm. Weekend afternoons between 1pm and 5pm draw the biggest crowds, so aim for a morning slot instead.
 faq:
   - q: What are SeMA's hours and is it open on Mondays?
-    a: >-
-      SeMA is closed every Monday. Tuesday to Thursday it's open 10am–8pm,
-      Friday until 9pm, and weekends 10am–7pm.
+    a: SeMA is closed every Monday. Tuesday to Thursday it's open 10am–8pm, Friday until 9pm, and weekends 10am–7pm.
   - q: How do I get to SeMA by subway?
-    a: >-
-      The nearest stations are City Hall (Line 1 or 2) and Seodaemun (Line 5),
-      both within a short walk of the museum on Deoksugung-gil in Jung District.
+    a: The nearest stations are City Hall (Line 1 or 2) and Seodaemun (Line 5), both within a short walk of the museum on Deoksugung-gil in Jung District.
   - q: When is SeMA least crowded?
-    a: >-
-      Weekday evenings between 8pm and 9pm are quietest. On weekends, avoid 1pm
-      to 5pm, when crowds peak; a morning visit right at 10am opening is calmer.
+    a: Friday evening between 8pm and 9pm is quietest; on the other weekdays the museum closes at 8pm. On weekends, avoid 1pm to 5pm, when crowds peak; a morning visit right at 10am opening is calmer.
   - q: How long should I plan to spend there?
-    a: 'Most visits run 1.5 to 2 hours, more if a major special exhibition is on.'
+    a: Most visits run 1.5 to 2 hours, more if a major special exhibition is on.
   - q: What else is nearby?
-    a: >-
-      Deoksugung Palace and its stone wall walking path are two minutes
-      downhill, and the Seoul Museum of History and Cheonggyecheon stream are
-      both within walking distance.
+    a: Deoksugung Palace and its stone wall walking path are two minutes downhill, and the Seoul Museum of History and Cheonggyecheon stream are both within walking distance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-22'
+updatedDate: '2026-12-27'
 ---
 
 Walk up Deoksugung-gil past the palace's grey stone wall and you'll hit a red-brick building that used to be the Gyeongseong District Court. That colonial-era facade is now the front door to SeMA, Seoul's main city-run art museum, and the contrast between the old courthouse shell and the white-cube galleries inside is part of what makes a visit here different from the private museums a few blocks away.
@@ -108,7 +94,7 @@ There's no admission charge for the permanent building entry in most cases, thou
 
 SeMA is closed every Monday, which trips up a lot of first-time visitors planning a weekday itinerary around it. Tuesday through Thursday it runs 10am to 8pm, Friday it stays open until 9pm, and weekends close earlier at 7pm.
 
-If you want the galleries close to yourself, the quietest window in the forecast is 8pm to 9pm on weekdays, right before closing. Weekend crowds build steadily and peak between 1pm and 5pm, so a Saturday or Sunday morning right at the 10am opening is a better bet than an afternoon drop-in.
+If you want the galleries close to yourself, the quietest window in the forecast is 8pm to 9pm on a Friday, right before closing. Weekend crowds build steadily and peak between 1pm and 5pm, so a Saturday or Sunday morning right at the 10am opening is a better bet than an afternoon drop-in.
 
 ## What's inside
 

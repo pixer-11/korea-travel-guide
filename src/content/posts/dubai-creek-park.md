@@ -63,32 +63,18 @@ quickAnswer: >-
   on weekends (8–11am) to avoid the crowds that build from 3pm onward.
 faq:
   - q: What are Creek Park's opening hours?
-    a: >-
-      8am–10pm Monday through Thursday, and 8am–11pm Friday through Sunday.
-      Hours can shift for holidays, so it's worth a quick check before heading
-      out.
+    a: 8am–10pm Monday through Thursday, and 8am–11pm Friday through Sunday. Hours can shift for holidays, so it's worth a quick check before heading out.
   - q: When is the quietest time to visit?
-    a: >-
-      On weekdays, 10–11pm is the calmest window. On weekends, arrive between
-      8am and 11am — crowds build steadily from 3pm right through closing.
+    a: On weekdays the calmest window is 10–11pm, which only works on a Friday, because the park closes at 10pm from Monday to Thursday. On weekends, arrive between 8am and 11am — crowds build steadily from 3pm right through closing.
   - q: How do I get to Creek Park without a car?
-    a: >-
-      Take the Red Line metro to Emirates Towers or ADCB station and grab a
-      short taxi, or arrive by abra/water bus directly along the creek for a
-      more scenic approach.
+    a: Take the Red Line metro to Emirates Towers or ADCB station and grab a short taxi, or arrive by abra/water bus directly along the creek for a more scenic approach.
   - q: How much time should I plan for a visit?
-    a: >-
-      Budget at least two hours if you want to ride the cable car and let kids
-      explore Children's City without rushing. A full half-day lets you add a
-      picnic and the botanical trails.
+    a: Budget at least two hours if you want to ride the cable car and let kids explore Children's City without rushing. A full half-day lets you add a picnic and the botanical trails.
   - q: Is there an entrance fee?
-    a: >-
-      The park itself has gated zones, each charging its own small entry fee —
-      the cable car, Children's City, and certain gardens are separate tickets.
-      Prices change occasionally, so confirm at the gate.
+    a: The park itself has gated zones, each charging its own small entry fee — the cable car, Children's City, and certain gardens are separate tickets. Prices change occasionally, so confirm at the gate.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-02'
+updatedDate: '2026-12-27'
 ---
 ## Why Creek Park still matters
 

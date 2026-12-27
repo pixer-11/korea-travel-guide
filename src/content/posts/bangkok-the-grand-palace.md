@@ -59,7 +59,7 @@ quickAnswer: >-
   River, and a ticket typically also covers a few nearby royal museums.
 faq:
   - q: How much does it cost to enter the Grand Palace?
-    a: Foreign visitors pay a set entrance fee, which is on the pricier side for a Bangkok attraction, and it usually bundles entry to Wat Phra Kaew and a couple of nearby royal museums. Prices and inclusions shift occasionally, so confirm the current fee on the official palace website or at the ticket counter before you go.
+    a: Foreign visitors pay a set entrance fee, which is on the pricier side for a Bangkok attraction, and it usually bundles entry to Wat Phra Kaew and a couple of nearby royal museums. You can buy the ticket on the official palace website up to a month ahead or at the ticket office on the day. Online tickets can't be refunded or moved to another date.
   - q: What's the nearest station to the Grand Palace?
     a: MRT Blue Line to Sanam Chai station, then about a 10-15 minute walk, is the most direct rail option. The Chao Phraya Express Boat to Tha Chang Pier (N9) followed by a short walk is the classic river route and pairs well with sightseeing along the water.
   - q: How long should I plan to spend there?
@@ -67,10 +67,10 @@ faq:
   - q: What should I wear?
     a: Cover your shoulders and knees and wear closed or secure footwear; sleeveless tops, shorts, and flip-flops can get you turned away or asked to rent cover-up clothing at the gate. Bringing a light scarf or sarong of your own saves time versus queuing for a loaner.
   - q: Is the Grand Palace ever closed to visitors?
-    a: Yes, since it's an active royal site, it occasionally closes for state functions or ceremonies without much advance public notice. If your trip dates are fixed, check the day before, and be skeptical of anyone outside the gates claiming it's closed as a pretext to redirect you elsewhere.
+    a: Parts of it do close for state functions and royal ceremonies, since it's an active royal site. The schedule page of the official palace website shows what is open on each day, so check it before you go, and be skeptical of anyone outside the gates claiming it's closed as a pretext to redirect you elsewhere.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-26'
+updatedDate: '2026-12-27'
 ---
 
 ## Why go
@@ -81,7 +81,7 @@ The undisputed centerpiece is Wat Phra Kaew, the Temple of the Emerald Buddha, w
 
 ## Getting there
 
-The palace sits in the Phra Nakhon district on Na Phra Lan Road, close to the Chao Phraya River, in the historic core known as Rattanakosin Island. There's no MRT or BTS station right at the door, which is part of why many visitors underestimate the trip time. The most common approach is to take the Chao Phraya Express Boat to Tha Chang Pier (N9), then walk about 5-10 minutes east to the palace walls.
+The palace sits in the Phra Nakhon district on Na Phra Lan Road, close to the Chao Phraya River, in the historic core known as Rattanakosin Island. There's no MRT or BTS station right at the door, which is part of why many visitors underestimate the trip time. The most common approach is to take the Chao Phraya Express Boat to Tha Chang Pier (N9), then walk about 5-10 minutes east to the palace walls. Since January 2024 visitors have entered through the Mani Noppharat Gate on Na Phra Lan Road, no longer through the Wiset Chaisi Gate.
 
 Alternatively, take the MRT Blue Line to Sanam Chai station, which opened specifically to serve this area, and walk roughly 10-15 minutes through the old quarter. Taxis and tuk-tuks can drop off nearby, but traffic around Rattanakosin Island is often heavy, so factor in extra time, especially on weekday mornings.
 
@@ -93,7 +93,7 @@ Tickets purchased at the palace generally include entry to the nearby Queen Siri
 
 ## When to go
 
-Arrive right at opening, generally 8:30am, to beat both the midday heat and the tour-bus crowds that build steadily through late morning. The complex is entirely outdoors between buildings, with almost no shade, so the cooler months of November through February are the most comfortable; April is Bangkok's hottest month and can be brutal by 11am. The palace typically closes to general visitors by mid-afternoon and occasionally shuts entirely for royal ceremonies with little public notice, so it's worth confirming opening status the day before if your dates are fixed.
+Arrive right at opening, generally 8:30am, to beat both the midday heat and the tour-bus crowds that build steadily through late morning. The complex is entirely outdoors between buildings, with almost no shade, so the cooler months of November through February are the most comfortable; April is Bangkok's hottest month and can be brutal by 11am. Tickets are sold until 3:30pm and the grounds close at 4:30pm. Parts of the palace shut for royal ceremonies, so look at the schedule page of the official website before you set out.
 
 ## Nearby & practical tips
 

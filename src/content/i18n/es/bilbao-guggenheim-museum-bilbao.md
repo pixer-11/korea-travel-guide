@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: bilbao-guggenheim-museum-bilbao
-srcHash: '2606546bf86c'
+srcHash: 'bf41c49dd1b7'
 title: 'Museo Guggenheim: guía de viaje de Bilbao'
 description: El Museo Guggenheim Bilbao, en el paseo ribereño de Abandoibarra, se disfruta mejor justo a la apertura o a última hora de la tarde entre semana para evitar la avalancha de autobuses turísticos.
-quickAnswer: 'El Museo Guggenheim Bilbao, en el paseo ribereño de Abandoibarra, se disfruta mejor justo a la apertura o a última hora de la tarde entre semana para evitar la avalancha de autobuses turísticos. Calcula entre dos y tres horas para la colección permanente, más el "Puppy" de Jeff Koons y la enorme araña "Maman" de Louise Bourgeois en el exterior. Reserva las entradas con hora asignada por internet con antelación: es uno de los museos más visitados de España y las colas sin reserva al mediodía pueden ser largas.'
+quickAnswer: 'El Museo Guggenheim Bilbao, en el paseo ribereño de Abandoibarra, se disfruta mejor justo a la apertura o a última hora de la tarde entre semana para evitar la avalancha de autobuses turísticos. Abre de martes a domingo de 10:00 h a 19:00 h, hasta las 20:00 h en verano. Fuera del verano, cierra la mayoría de los lunes. Calcula entre dos y tres horas para la colección permanente, más el "Puppy" de Jeff Koons y la enorme araña "Maman" de Louise Bourgeois en el exterior. Reserva las entradas con hora asignada por internet con antelación: es uno de los museos más visitados de España y las colas sin reserva al mediodía pueden ser largas.'
 faq:
   - q: ¿Cuánto tiempo debería dedicar al Guggenheim Bilbao?
     a: Calcula entre dos y tres horas para la colección permanente y las salas principales, más si hay una gran exposición temporal en curso. Añade 20-30 minutos para recorrer las esculturas exteriores.
@@ -28,7 +28,7 @@ Los locales todavía llaman al fenómeno "el efecto Bilbao", y al pararte bajo e
 
 El museo se encuentra en Abandoibarra Etorbidea, 2, en el distrito de Abando, a 15 minutos a pie por terreno llano desde el casco viejo de Bilbao siguiendo el paseo ribereño, sin duda uno de los accesos más agradables a cualquier museo de Europa. Si prefieres no caminar, la parada de Moyua en el Metro Bilbao (Línea 1 o Línea 2) te deja a unos 10 minutos a pie.
 
-El tranvía (Euskotran) tiene una parada llamada literalmente "Guggenheim", justo a la puerta, que es la opción más sencilla si vienes desde el Casco Viejo o las estaciones de tren. Los conductores deben tener en cuenta que el aparcamiento cerca de la ría se llena rápido; hay un parking subterráneo bajo el propio museo.
+El tranvía (Euskotran) tiene una parada llamada literalmente "Guggenheim", justo a la puerta, que es la opción más sencilla si vienes desde el Casco Viejo o las estaciones de tren. Los conductores deben tener en cuenta que el aparcamiento cerca de la ría se llena rápido; el museo no dispone de aparcamiento para visitantes y los aparcamientos subterráneos más cercanos están en la plaza Pío Baroja y la plaza Euskadi.
 
 ## Qué ver
 
@@ -41,6 +41,8 @@ En el exterior se vive la mitad de la experiencia. El "Puppy" de Jeff Koons, un 
 Ambas se pueden ver gratis sin necesidad de entrada, así que incluso un paseo después de cenar merece la pena si no tienes tiempo de entrar.
 
 ## Cuándo ir
+
+El horario habitual es de martes a domingo de 10:00 h a 19:00 h. En Semana Santa y en verano (del 15 de junio al 13 de septiembre en 2026), el museo permanece abierto hasta las 20:00 h. También abre los lunes de verano y algunos lunes próximos a días festivos. Cierra el 25 de diciembre y el 1 de enero, y el 24 y el 31 de diciembre cierra a las 17:00 h. Las taquillas dejan de vender entradas media hora antes del cierre.
 
 Al ser uno de los museos más visitados de España, el Guggenheim se llena de gente, especialmente los días de cruceros, cuando el puerto de Bilbao trae grupos en autocar desde media mañana. Intenta ir justo a la apertura o en las últimas dos horas antes del cierre entre semana, cuando la luz de las galerías es más suave y el atrio no está lleno de grupos turísticos apiñados en torno a sus guías.
 

@@ -59,40 +59,21 @@ place:
 tags:
   - chiayi
   - museum
-quickAnswer: >-
-  The Southern Branch of the National Palace Museum sits in Taibao City, Chiayi
-  County, about a 15-minute drive or free shuttle ride from Chiayi High Speed
-  Rail Station. It's open Tuesday to Sunday (closed Monday), with extended
-  9am–6pm hours on weekends. Weekend crowds peak from 11am to 6pm, so arrive
-  right at opening for the emptiest galleries.
+quickAnswer: The Southern Branch of the National Palace Museum sits in Taibao City, Chiayi County, about a 15-minute drive or free shuttle ride from Chiayi High Speed Rail Station. It's open Tuesday to Sunday (closed Monday), with extended 9am–6pm hours on weekends. Weekend crowds peak from 11am to 6pm, so arrive right at opening for the emptiest galleries. The Jadeite Cabbage, the best-known piece of the Taipei collection, is on show here from 8 December 2026 to 7 March 2027.
 faq:
-  - q: >-
-      How do I get to the Southern Branch of the National Palace Museum from
-      Chiayi HSR Station?
-    a: >-
-      It's about a 15-minute trip by taxi or shuttle bus; shuttles often
-      coordinate loosely with train arrivals, but confirm current schedules
-      before you go.
+  - q: How do I get to the Southern Branch of the National Palace Museum from Chiayi HSR Station?
+    a: It's about a 15-minute trip by taxi or shuttle bus; shuttles often coordinate loosely with train arrivals, but confirm current schedules before you go.
   - q: What are the opening hours?
-    a: >-
-      Tuesday to Friday, 9am–5pm; Saturday and Sunday, 9am–6pm. Closed every
-      Monday.
+    a: Tuesday to Friday, 9am–5pm; Saturday and Sunday, 9am–6pm. Closed on Mondays, except on special days such as the Lunar New Year holiday.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekend crowds build heavily from 11am to 6pm. Arriving right at opening,
-      especially on a weekday, avoids the peak.
+    a: Weekend crowds build heavily from 11am to 6pm. Arriving right at opening, especially on a weekday, avoids the peak.
   - q: How long should I plan for a visit?
-    a: >-
-      Budget two to three hours for the permanent collection; add more time if a
-      special exhibition is running or if you want to walk the lakeside grounds.
+    a: Budget two to three hours for the permanent collection; add more time if a special exhibition is running or if you want to walk the lakeside grounds.
   - q: Is this the same as the National Palace Museum in Taipei?
-    a: >-
-      It's the official southern branch, sharing the Taipei museum's mandate but
-      focused on broader Asian art and culture rather than a duplicate
-      collection.
+    a: It's the official southern branch, sharing the Taipei museum's mandate but focused on broader Asian art and culture rather than a duplicate collection.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-05'
+updatedDate: '2026-12-27'
 ---
 ## What you're looking at
 
@@ -104,12 +85,12 @@ Give yourself two to three hours minimum; the permanent collection alone spans m
 
 ## Planning your visit
 
-Hours run Tuesday through Sunday, 9am to 5pm on weekdays and until 6pm on Saturday and Sunday. The museum is closed every Monday, no exceptions.
+Hours run Tuesday through Sunday, 9am to 5pm on weekdays and until 6pm on Saturday and Sunday. The museum is closed on Mondays, except on special days such as the Lunar New Year holiday.
 
 It's a very popular stop on the Chiayi circuit, so weekends draw real crowds between 11am and 6pm. Arriving at opening, or coming on a weekday, gets you the galleries with breathing room.
 
 - Address: No. 888, Gugong Blvd, Dongshi Village, Taibao City, Chiayi County
-- Closed Mondays year-round
+- On loan from Taipei until 7 March 2027: the Jadeite Cabbage, in Gallery S302
 - Weekend hours extend one hour later than weekdays
 
 ## Getting there without a car

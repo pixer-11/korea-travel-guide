@@ -24,27 +24,19 @@ gallery:
 place:
   id: ChIJtTFg3t5PTg0RrW2vzbeTiFA
   name: Guggenheim Museum Bilbao
-  address: 'Abandoibarra Etorb., 2, Abando, 48009 Bilbao, Bizkaia, Spain'
+  address: Abandoibarra Etorb., 2, Abando, 48009 Bilbao, Bizkaia, Spain
   rating: 4.5
   userRatingsTotal: 99345
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=5803050537506008493&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=5803050537506008493&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 43.2686712
   lng: -2.9340118
   phone: +34 944 35 90 80
-  openingHours:
-    - 'Monday: 10:00 AM – 8:00 PM'
-    - 'Tuesday: 10:00 AM – 8:00 PM'
-    - 'Wednesday: 10:00 AM – 8:00 PM'
-    - 'Thursday: 10:00 AM – 8:00 PM'
-    - 'Friday: 10:00 AM – 8:00 PM'
-    - 'Saturday: 10:00 AM – 8:00 PM'
-    - 'Sunday: 10:00 AM – 8:00 PM'
+  hoursOmitted: 'Seasonal: Tuesday to Sunday 10am–7pm, until 8pm in Easter week and summer, Mondays only in summer and around holidays, all given in the text; Google shows the holiday week (guggenheim-bilbao.eus)'
 tags:
   - bilbao
   - top attraction
-quickAnswer: The Guggenheim Museum Bilbao, on the Abandoibarra riverside promenade, is best tackled right at opening or in the late afternoon on a weekday to dodge the tour-bus crush. Budget two to three hours for the permanent collection plus Jeff Koons's "Puppy" and Louise Bourgeois's giant spider "Maman" outside. Book timed-entry tickets online in advance. This is one of the most visited museums in Spain and walk-up queues at midday can be long.
+quickAnswer: The Guggenheim Museum Bilbao, on the Abandoibarra riverside promenade, is best tackled right at opening or in the late afternoon on a weekday to dodge the tour-bus crush. It's open Tuesday to Sunday from 10am to 7pm, until 8pm in summer, and outside the summer it closes on most Mondays. Budget two to three hours for the permanent collection plus Jeff Koons's "Puppy" and Louise Bourgeois's giant spider "Maman" outside. Book timed-entry tickets online in advance. This is one of the most visited museums in Spain and walk-up queues at midday can be long.
 faq:
   - q: How long should I spend at the Guggenheim Bilbao?
     a: >-
@@ -73,7 +65,7 @@ faq:
       when queues at the ticket hall and cloakroom are longest.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-28'
+updatedDate: '2026-12-27'
 ---
 ## Why go
 
@@ -83,7 +75,7 @@ Locals still call the phenomenon "the Bilbao effect," and standing under the mus
 
 ## Getting there
 
-The museum sits at Abandoibarra Etorbidea, 2, in the Abando district, a flat 15-minute walk from Bilbao's old town along the riverside promenade, genuinely one of the nicer approaches to any museum in Europe. If you'd rather not walk, the Moyua stop on Metro Bilbao (Line 1 or Line 2) leaves you about 10 minutes away on foot. The tram (Euskotran) has a stop literally named "Guggenheim," right outside the door, which is the easiest option if you're coming from Casco Viejo or the train stations. Drivers should note parking near the river fills quickly; there's an underground car park beneath the museum itself.
+The museum sits at Abandoibarra Etorbidea, 2, in the Abando district, a flat 15-minute walk from Bilbao's old town along the riverside promenade, genuinely one of the nicer approaches to any museum in Europe. If you'd rather not walk, the Moyua stop on Metro Bilbao (Line 1 or Line 2) leaves you about 10 minutes away on foot. The tram (Euskotran) has a stop literally named "Guggenheim," right outside the door, which is the easiest option if you're coming from Casco Viejo or the train stations. Drivers should note parking near the river fills quickly; the museum has no car park for visitors, and the nearest underground ones are at Plaza Pío Baroja and Plaza Euskadi.
 
 ## What to see
 
@@ -94,6 +86,8 @@ Give yourself two to three hours minimum, longer if a major touring exhibition i
 Outside is half the experience. Jeff Koons's "Puppy," a 43-foot West Highland terrier covered in living flowering plants, sits by the entrance and is repotted seasonally by museum gardeners. Round the riverside face of the building and you'll find Louise Bourgeois's bronze spider "Maman," nearly 30 feet tall on spindly legs, genuinely unsettling up close in a way photos don't convey. Both are free to view without a ticket, so even a walk-by after dinner is worthwhile if you don't have time to go inside.
 
 ## When to go
+
+The regular hours are 10am to 7pm, Tuesday to Sunday. In Easter week and in summer (15 June to 13 September in 2026) the museum stays open until 8pm, and it also opens on summer Mondays and on a few Mondays around public holidays. It closes on 25 December and 1 January, and at 5pm on 24 and 31 December. The ticket desks stop half an hour before closing time.
 
 As one of the most-visited museums in Spain, the Guggenheim gets genuinely crowded, especially cruise-ship days when Bilbao's port brings in coach groups by mid-morning. Aim for right at opening or the last couple of hours before closing on a weekday, when gallery light is softer and the atrium isn't full of tour groups clustering around guides. Avoid arriving between late morning and early afternoon on weekends if you can. That's when the ticket hall and cloakroom queues stack up.
 

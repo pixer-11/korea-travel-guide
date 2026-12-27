@@ -52,38 +52,21 @@ place:
 tags:
   - new orleans
   - bookshop
-quickAnswer: >-
-  Octavia Books is a small, hand-curated independent bookstore in New Orleans'
-  Uptown neighborhood, near the streetcar line and a short walk from the Garden
-  District. It's calmest on weekdays between 10am and 11am, or weekends from 4pm
-  to 6pm. Avoid Saturday and Sunday noon-to-4pm, when it's busiest. Budget 30–45
-  minutes, more if there's an author event.
+quickAnswer: Octavia Books is a small, hand-curated independent bookstore in New Orleans' Uptown neighborhood, near the streetcar line and a short walk from the Garden District. It's calmest on weekdays between 10am and 11am, or on weekends from 4pm until closing (6pm on Saturday, 5pm on Sunday). Avoid Saturday and Sunday noon-to-4pm, when it's busiest. Budget 30–45 minutes, more if there's an author event.
 faq:
   - q: How do I get to Octavia Books without a car?
-    a: >-
-      Take the St. Charles Avenue streetcar and walk a few blocks toward
-      Magazine Street, or use a rideshare. It's about 15–20 minutes from the
-      French Quarter.
+    a: Take the St. Charles Avenue streetcar and walk a few blocks toward Magazine Street, or use a rideshare. It's about 15–20 minutes from the French Quarter.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays between 10am and 11am, right at opening, are calmest. On
-      weekends, 4pm–6pm is your best bet for a quiet browse.
+    a: Weekdays between 10am and 11am, right at opening, are calmest. On weekends, come from 4pm for a quiet browse. The shop closes at 6pm on Saturday and 5pm on Sunday.
   - q: What's the busiest time I should avoid?
-    a: >-
-      Saturday and Sunday from noon to 4pm see the heaviest foot traffic,
-      especially around author events.
+    a: Saturday and Sunday from noon to 4pm see the heaviest foot traffic, especially around author events.
   - q: How long should I plan to spend there?
-    a: >-
-      Most visits run 30–45 minutes; add extra time if there's a scheduled
-      author signing or reading.
+    a: Most visits run 30–45 minutes; add extra time if there's a scheduled author signing or reading.
   - q: Is it worth visiting if I'm not a big reader?
-    a: >-
-      Yes, the patio, the local-authors section, and the general atmosphere make
-      it a pleasant stop even for a quick browse, and it pairs well with a
-      Magazine Street walk.
+    a: Yes, the patio, the local-authors section, and the general atmosphere make it a pleasant stop even for a quick browse, and it pairs well with a Magazine Street walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-27'
 ---
 ## Why Octavia Books is worth the detour
 
@@ -114,7 +97,7 @@ The patio is the quiet surprise: a shaded, plant-lined nook where you can flip t
 
 Confirm current hours before visiting, since small shops occasionally adjust for holidays or events.
 
-Foot traffic data shows the calmest weekday window is 10am–11am, right at opening. On weekends, things quiet down again from 4pm to 6pm.
+Foot traffic data shows the calmest weekday window is 10am–11am, right at opening. On weekends, things quiet down again from 4pm until closing, at 6pm on Saturday and 5pm on Sunday.
 
 The busiest stretch is Saturday and Sunday between noon and 4pm. That's when browsers, families, and event crowds overlap. If you want the shelves to yourself, steer clear of that window.
 

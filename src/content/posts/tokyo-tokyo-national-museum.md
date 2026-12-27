@@ -65,44 +65,24 @@ place:
 tags:
   - tokyo
   - museum
-quickAnswer: >-
-  Tokyo National Museum sits inside Ueno Park in Taito City, a five-building
-  complex holding Japan's largest collection of Japanese art and antiquities.
-  It's closed Mondays, open until 8pm on Friday and Saturday, and busiest on
-  weekends between 11am and 5pm, so a late Friday visit or the 5-8pm weekend
-  stretch is calmest. Budget at least two to three hours, more if you want to
-  cover all five galleries.
+quickAnswer: Tokyo National Museum sits inside Ueno Park in Taito City, a five-building complex holding Japan's largest collection of Japanese art and antiquities. It's closed on most Mondays and for the last days of December, open until 8pm on Friday and Saturday, and busiest on weekends between 11am and 5pm, so Friday or Saturday evening is calmest. Budget at least two to three hours, more if you want to see the other buildings as well.
 faq:
   - q: What are the opening hours for Tokyo National Museum?
-    a: >-
-      Closed Mondays. Tuesday, Wednesday, Thursday, and Sunday it's open
-      9:30am–5pm; Friday and Saturday it stays open until 8pm.
+    a: Tuesday, Wednesday, Thursday and Sunday it's open 9:30am–5pm; Friday and Saturday it stays open until 8pm. Last admission is 30 minutes before closing. It closes on Mondays, or on the following day when Monday is a public holiday, and for the last days of December.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays, the calmest window is 5pm–6pm right before closing. On Friday or
-      Saturday evenings, 5pm–8pm is much quieter than daytime; avoid weekends
-      between 11am and 5pm, which is the busiest stretch.
+    a: Friday and Saturday evenings. The museum stays open until 8pm on those two days, and 5pm–8pm is much quieter than daytime. Avoid weekends between 11am and 5pm, which is the busiest stretch.
   - q: How do I get to Tokyo National Museum?
-    a: >-
-      Walk about ten minutes north through Ueno Park from Ueno Station's park
-      exit (served by JR lines, Ginza Line, and Hibiya Line), or use Uguisudani
-      Station on the JR Yamanote Line, which is slightly closer.
+    a: Walk about ten minutes north through Ueno Park from Ueno Station's park exit (served by JR lines, Ginza Line, and Hibiya Line), or use Uguisudani Station on the JR Yamanote Line, which is slightly closer.
   - q: How long should I spend there?
-    a: >-
-      Plan on two to three hours for the Honkan main gallery alone; add another
-      hour or two if you want to see the Toyokan, Heiseikan, and Horyuji
-      Treasures gallery as well.
+    a: Plan on two to three hours for the Honkan main gallery alone; add another hour or two if you want to see the Toyokan, Heiseikan, and Horyuji Treasures gallery as well.
   - q: Is there anything nearby worth combining with a visit?
-    a: >-
-      The museum sits inside Ueno Park, within walking distance of Ueno Zoo, the
-      Tokyo Metropolitan Art Museum, and Shinobazu Pond, so it pairs easily with
-      a broader Ueno Park day.
+    a: The museum sits inside Ueno Park, within walking distance of Ueno Zoo, the Tokyo Metropolitan Art Museum, and Shinobazu Pond, so it pairs easily with a broader Ueno Park day.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-15'
+updatedDate: '2026-12-27'
 ---
 
-Five separate buildings, one ticket, and more National Treasures under one roof than anywhere else in Japan: that's the basic shape of the Tokyo National Museum. It anchors the northern end of Ueno Park, close enough to the zoo and the other museums that visitors often try to cram it into a single day and end up rushing the best part.
+Four gallery buildings, one ticket, and more National Treasures under one roof than anywhere else in Japan: that's the basic shape of the Tokyo National Museum. It anchors the northern end of Ueno Park, close enough to the zoo and the other museums that visitors often try to cram it into a single day and end up rushing the best part.
 
 The Honkan, the main gallery with its tiled 1938 facade, holds the permanent Japanese art collection: samurai armor, Buddhist sculpture, lacquerware, and a rotating selection of ukiyo-e prints too light-sensitive to display year-round. The Toyokan next door covers the rest of Asia, from Chinese bronzes to Gandharan Buddhist carvings. Behind them, the Heiseikan hosts special exhibitions and archaeological finds, including Jomon-period pottery.
 
@@ -110,7 +90,7 @@ The Honkan, the main gallery with its tiled 1938 facade, holds the permanent Jap
 
 Start at the Honkan. It's the building most people picture when they think of this museum, and it's also the one that rewards slow walking rather than a checklist approach.
 
-The second floor runs in roughly chronological order, from prehistoric pottery through samurai-era armor to Edo-period painting. Ground floor rooms are organized by medium instead, so if you only care about swords or ceramics, head straight there.
+The second floor runs in roughly chronological order, from prehistoric pottery through samurai-era armor to Edo-period painting. Ground-floor rooms are organized by medium instead. Rooms 2 to 4 there, the ones for lacquer, metalwork, swords and ceramics, are closed for new display cases until 25 April 2027. Swords are also shown upstairs, in Rooms 15 and 16.
 
 Only after the Honkan should you decide how much energy is left for the Toyokan or Heiseikan. Both are good, but neither is essential if your legs are done.
 
@@ -118,7 +98,7 @@ Only after the Honkan should you decide how much energy is left for the Toyokan 
 
 This museum is genuinely one of the most visited in Japan, not a quiet find, so plan around the crush rather than expecting to avoid it entirely. Weekends between 11am and 5pm are the busiest stretch, with tour groups and school trips filling the Honkan's ground floor.
 
-The calmest window on weekdays is 5pm to 6pm, right before closing. On Fridays and Saturdays, when the museum stays open until 8pm, the 5pm to 8pm stretch is noticeably quieter than the daytime rush.
+On Fridays and Saturdays the museum stays open until 8pm, and the 5pm to 8pm stretch is noticeably quieter than the daytime rush. On the other days the doors close at 5pm and the last visitors are let in at 4:30pm.
 
 If your schedule allows it, a Friday evening visit is close to ideal: fewer people, and enough daylight hours already used up elsewhere in Ueno Park.
 
@@ -142,8 +122,8 @@ If you have under two hours, skip the Toyokan and Heiseikan entirely and spend t
 
 A few practical notes:
 
-- Coin lockers near the entrance take standard Japanese coins; useful if you're carrying park gear or shopping bags
-- The garden behind the Honkan opens only seasonally, spring and autumn, and is worth checking for on the way in
+- Bags are checked at the main gate and suitcases aren't allowed into the museum, so leave your luggage at the hotel or in a station locker
+- The garden behind the Honkan is open all year on the days the museum is open, so leave time for a walk there
 - A single ticket covers Honkan, Toyokan, Heiseikan, and the Horyuji Gallery, so re-entry between buildings on the same day is normal, not an exception
 
 Confirm current opening hours and any special exhibition ticket requirements on the museum's own site before you go, since exhibition schedules shift seasonally.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: washington-dc-eastern-market
-srcHash: '77a7c23349f0'
+srcHash: 'd774eefa29b9'
 title: 'Eastern Market: Guía de viaje de Washington DC (4.6★)'
 description: 'Eastern Market, en el barrio de Capitol Hill de Washington DC, es el mercado público más antiguo de la ciudad en funcionamiento continuo; abre de martes a domingo (cerrado los lunes) en 225 7th St SE. 4.6★ (4,516 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Eastern Market, en el barrio de Capitol Hill de Washington DC, es el mercado público más antiguo de la ciudad en funcionamiento continuo; abre de martes a domingo (cerrado los lunes) en 225 7th St SE. Los fines de semana son los momentos de mayor afluencia, de 9am a 5pm; si busca más tranquilidad, la mejor opción es la última hora antes del cierre, de 5pm a 6pm los sábados. Vale la pena ir por los puestos del food hall, el mercado de arte al aire libre de sábados y domingos, y los cangrejos azules que se venden por libra.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Eastern Market abre los lunes?
     a: No. Cierra los lunes; el food hall interior funciona de martes a domingo, mientras que el mercado de arte y productos frescos al aire libre solo abre sábados y domingos.
   - q: ¿Cuándo hay menos gente en Eastern Market?
-    a: El momento más tranquilo del fin de semana es entre 5pm y 6pm, justo antes del cierre. Las mañanas entre semana (martes a viernes) también suelen ser más calmadas, ya que no hay mercado al aire libre que atraiga multitudes adicionales.
+    a: El momento más tranquilo del fin de semana es el sábado de 5pm a 6pm, justo antes del cierre. Las mañanas entre semana (martes a viernes) también suelen ser más calmadas, ya que no hay mercado al aire libre que atraiga multitudes adicionales.
   - q: ¿Qué se puede comer allí?
     a: El clásico es pedir en el puesto de Market Lunch (griddle cakes, pasteles de cangrejo), y el puesto de mariscos vende cangrejos azules por libra en temporada. Los puestos de panadería y carnicería también son favoritos de los locales.
   - q: ¿Qué hay cerca para extender la visita?

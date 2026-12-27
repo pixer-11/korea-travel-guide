@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: florence-uffizi-galleries
-srcHash: 'ab1f5a696900'
+srcHash: '4a539c02d9ea'
 title: 'Galería Uffizi: Guía de viaje de Florencia'
 description: Reserva online una entrada con horario asignado con bastante antelación, llega a tu franja horaria en lugar de con adelanto, y dirígete directamente a las salas de Botticelli antes de la avalancha de media mañana.
 quickAnswer: Reserva online una entrada con horario asignado con bastante antelación, llega a tu franja horaria en lugar de con adelanto, y dirígete directamente a las salas de Botticelli antes de que llegue la avalancha de media mañana. La Uffizi es uno de los museos más visitados del mundo (valorado con 4.7 sobre más de 93,000 reseñas), así que la fila sin reserva en Piazzale degli Uffizi 6 puede superar la hora de espera sin reserva previa — evítala reservando con antelación.
 faq:
   - q: ¿Necesito reservar las entradas a la Uffizi con antelación?
-    a: Sí, las filas sin reserva en Piazzale degli Uffizi 6 suelen superar la hora de espera. Reserva una franja horaria a través del sistema oficial de reservas online antes de llegar.
+    a: Sí, las filas sin reserva en Piazzale degli Uffizi 6 suelen superar la hora de espera. Reserva una franja horaria a través del sistema oficial de reservas online antes de llegar. Cada entrada lleva el nombre del visitante y nadie puede entrar si ese nombre no coincide con el de su documento de identidad, así que indica el nombre de cada persona al reservar y lleva los documentos de identidad de todos.
   - q: ¿Cuánto tiempo debería dedicar a la Uffizi?
     a: Prevé al menos dos o tres horas para ver lo más destacado (Botticelli, Leonardo, la Tribuna, el Tondo Doni de Miguel Ángel); los amantes del arte suelen quedarse medio día.
   - q: ¿Cuál es el momento más tranquilo para visitarla?
-    a: Justo a la apertura o en los últimos noventa minutos antes del cierre suele ser lo más tranquilo; las mañanas entre semana en temporada baja (noviembre-febrero) son, en general, las más despejadas, mientras que el mediodía de los fines de semana en primavera y a principios del verano es lo más concurrido.
+    a: Los momentos más tranquilos suelen ser justo a la apertura o a partir de las 17:00, durante los últimos noventa minutos antes del cierre, pero la taquilla cierra a las 17:30; las mañanas entre semana en temporada baja (noviembre-febrero) son, en general, las más despejadas, mientras que el mediodía de los fines de semana en primavera y a principios del verano es lo más concurrido.
   - q: ¿Cómo llego a la Uffizi desde la estación de tren de Florencia?
     a: Son aproximadamente 12-15 minutos a pie desde la estación de Firenze Santa Maria Novella, atravesando el centro histórico y pasando por Piazza della Signoria; no hay línea de metro, así que lo habitual es ir caminando o tomar un taxi corto.
   - q: ¿Qué hay cerca de la Uffizi que valga la pena combinar con la visita?
@@ -38,11 +38,11 @@ No te pierdas las propias ventanas del corredor: la forma de U enmarca el Arno y
 
 Este es uno de los museos más visitados del mundo, así que hay que tratar la gestión de las multitudes como parte del plan, no como una ocurrencia tardía. Temprano por la mañana, justo a la apertura, y la última franja de entrada del día son constantemente más tranquilos que el mediodía. Las mañanas entre semana de noviembre a febrero son lo más parecido a un respiro que ofrece la Uffizi; de abril a junio y en septiembre es cuando hay más aglomeración, especialmente al mediodía de los fines de semana.
 
-El museo suele cerrar los lunes; confirma siempre los horarios actuales antes de ir, ya que los horarios de temporada y los cierres por festivos cambian de un año a otro.
+El museo abre de martes a domingo de 8:15 a 18:30. Cierra los lunes, el 1 de enero y el 25 de diciembre, y la taquilla cierra a las 17:30. El primer domingo de cada mes la entrada es gratuita y no se puede reservar con antelación.
 
 ## Cómo visitarla como un local
 
-Reserva tu entrada con horario asignado online y con antelación a través del sistema oficial de reservas de la Uffizi; esto es lo habitual aquí, no un truco, y sin ella te arriesgas a una fila sin reserva que regularmente supera la hora de espera fuera de Piazzale degli Uffizi. Llega a tu horario real de entrada en lugar de con adelanto; hacer cola mucho antes de tu franja solo significa quedarte al sol sin ningún beneficio.
+Reserva tu entrada con horario asignado online y con antelación a través del sistema oficial de reservas de la Uffizi; esto es lo habitual aquí, no un truco, y sin ella te arriesgas a una fila sin reserva que regularmente supera la hora de espera fuera de Piazzale degli Uffizi. Llega a tu horario real de entrada en lugar de con adelanto; hacer cola mucho antes de tu franja horaria solo te hará esperar al sol sin ningún beneficio. Lleva el documento de identidad cuyo nombre coincida con el de tu entrada.
 
 Dentro, el pago es con tarjeta o efectivo en los pocos servicios del museo, pero la entrada en sí debe pagarse online de antemano. No se espera propina. El error más grande que cometen los visitantes es intentar verlo todo a ritmo de maratón: la distribución del museo premia elegir un puñado de salas (Botticelli, Leonardo, la Tribuna) y detenerse con calma en ellas, en lugar de recorrer a paso ligero todo el conjunto cronológico.
 

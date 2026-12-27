@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: baguio-oh-my-gulay
-srcHash: 'a2f2561dc47a'
+srcHash: '5533550d4987'
 title: 'Oh My Gulay: dónde comer en Baguio (4.4★)'
 description: 'Oh My Gulay es un restaurante repleto de plantas y arte en el quinto piso del 108 Session Road, en Baguio, al que se llega subiendo (sí, subiendo a pie) una escalera estrecha flanqueada por murales y esculturas colgantes. 4.4★ (1,063 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Oh My Gulay es un restaurante repleto de plantas y arte en el quinto piso del 108 Session Road, en Baguio, al que se llega subiendo (sí, subiendo a pie) una escalera estrecha flanqueada por murales y esculturas colgantes. Conviene ir un día de semana entre las 7 y las 8 de la tarde para encontrar mesas más despejadas, y evitar los martes, ya que ese día cierra. Es económico, de tendencia vegetariana y bien vale la subida.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo se llega a Oh My Gulay?
     a: Está en el quinto piso del 108 Session Rd, en pleno centro de Baguio, a poca distancia a pie del Burnham Park. No hay ascensor, así que hay que subir por una escalera decorada con arte local hasta arriba del todo.
   - q: ¿Cuál es el mejor momento para ir y evitar las multitudes?
-    a: Las tardes entre semana, entre las 7 y las 8 de la tarde, son las más tranquilas. Los fines de semana el lugar se mantiene concurrido desde la apertura, a las 11 de la mañana, hasta el cierre, a las 8 de la tarde.
+    a: La franja más tranquila es la de los viernes entre las 7 y las 8 de la tarde. Los demás días entre semana, el restaurante cierra a las 7 de la tarde. Los fines de semana el lugar se mantiene concurrido desde la apertura, a las 11 de la mañana, hasta el cierre, a las 8 de la tarde.
   - q: ¿Abre Oh My Gulay todos los días?
     a: Cierra los martes. Los lunes, miércoles y jueves el horario es de 11am a 7pm, mientras que de viernes a domingo permanece abierto hasta las 8pm.
   - q: ¿Es caro?
@@ -56,7 +56,7 @@ Conviene reservar al menos 90 minutos: no tanto para la comida en sí, sino para
 
 Oh My Gulay cierra los martes, así que ese día no vale la pena hacer la subida. Los lunes, miércoles y jueves el horario va de 11am a 7pm; de viernes a domingo permanece abierto hasta las 8pm.
 
-Los fines de semana el lugar se llena, con un flujo constante de gente desde las 11am hasta el cierre a las 8pm. Para encontrarlo casi vacío, lo mejor es ir un día de semana por la tarde, entre las 7pm y las 8pm: la franja más tranquila, sin lugar a dudas.
+Los fines de semana el lugar se llena, con un flujo constante de gente desde las 11am hasta el cierre a las 8pm. Para encontrarlo casi vacío, lo mejor es ir los viernes entre las 7pm y las 8pm, la franja más tranquila con diferencia.
 
 ## Cómo visitarlo como un local
 

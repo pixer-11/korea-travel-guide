@@ -1,10 +1,6 @@
 ---
 title: 'Saint Peter''s Basilica: Rome Travel Guide (4.8★)'
-description: >-
-  Go right at 7am when the doors open, or after 5pm — the basilica keeps the
-  same 7:00 AM–7:10 PM hours daily, and the crush of tour groups builds fast
-  between 10am and 2pm on weekends. 4.8★ (187,195 reviews). What visitors say,
-  hours, and tips.
+description: Go right at 7am when the doors open, or after 5pm. The crush of tour groups builds fast between 10am and 2pm on weekends. 4.8★ (187,195 reviews).
 country: Italy
 region: Rome
 category: attraction
@@ -26,23 +22,14 @@ gallery:
 place:
   id: ChIJWZsUt2FgLxMRg1KHzXfwS3I
   name: Saint Peter’s Basilica
-  address: 'Piazza San Pietro, 00120 Città del Vaticano, Vatican City'
+  address: Piazza San Pietro, 00120 Città del Vaticano, Vatican City
   rating: 4.8
   userRatingsTotal: 187195
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=8235940740917056131&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=8235940740917056131&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 41.902166699999995
   lng: 12.4539367
   phone: +39 06 6988 3462
-  openingHours:
-    - 'Monday: 7:00 AM – 7:10 PM'
-    - 'Tuesday: 7:00 AM – 7:10 PM'
-    - 'Wednesday: 7:00 AM – 7:10 PM'
-    - 'Thursday: 7:00 AM – 7:10 PM'
-    - 'Friday: 7:00 AM – 7:10 PM'
-    - 'Saturday: 7:00 AM – 7:10 PM'
-    - 'Sunday: 7:00 AM – 7:10 PM'
   busyness:
     updated: 2026-08-03T00:00:00.000Z
     weekdayQuiet:
@@ -62,15 +49,11 @@ place:
       - 12
       - 13
     venueId: ven_4933537766587a484b3167524d784c6746327455735a574a496843
+  hoursOmitted: 'Seasonal: closes at 7pm from late October to late March and later in summer, both given in the text; Google shows 7:10pm all year (basilicasanpietro.va)'
 tags:
   - rome
   - Vatican Museums and St Peters Basilica
-quickAnswer: >-
-  Go right at 7am when the doors open, or after 5pm — the basilica keeps the
-  same 7:00 AM–7:10 PM hours daily, and the crush of tour groups builds fast
-  between 10am and 2pm on weekends. Entry to the church itself is free, security
-  screening is the real bottleneck, and you should budget 1.5–2 hours for the
-  basilica alone (more if you're climbing the dome).
+quickAnswer: Go right at 7am when the doors open, or after 5pm. The crush of tour groups builds fast between 10am and 2pm on weekends. The basilica is open every day, until 7pm in winter and later in summer. Entry to the church itself is free, security screening is the real bottleneck, and you should budget 1.5–2 hours for the basilica alone (more if you're climbing the dome).
 faq:
   - q: How much does it cost to enter Saint Peter's Basilica?
     a: >-
@@ -99,7 +82,7 @@ faq:
       visitors, regardless of weather or how far you've traveled to get there.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-26'
+updatedDate: '2026-12-27'
 ---
 
 You come up Via della Conciliazione and the basilica just keeps getting bigger, which is the point, Bernini built this axis so the whole city funnels your eye straight toward Michelangelo's dome. Cross into Piazza San Pietro and the colonnades wrap around you like arms, four rows of Doric columns holding up a parade of saints against the sky.
@@ -118,14 +101,14 @@ The basilica sits at Piazza San Pietro, 00120 Vatican City, on the west bank of 
 
 Once through security, the sheer volume of the nave takes over, 187 meters long, with marble floor inlays marking how other famous cathedrals would fit inside it if you laid them end to end. Head for the Pietà first, just inside on the right, then work toward the crossing for Bernini's baldachin and the bronze statue of St. Peter, its foot worn smooth by centuries of pilgrims touching it.
 
-The dome climb (roughly 320 steps if you skip the elevator, more if you don't) rewards you with a view over Rome's rooftops that's worth the claustrophobic spiral staircase near the top. Down below, the Vatican Grottoes hold the tombs of past popes, including John Paul II.
+The dome climb (551 steps on foot, 320 if you take the lift for the first part) rewards you with a view over Rome's rooftops that's worth the claustrophobic spiral staircase near the top. Down below, the Vatican Grottoes hold the tombs of past popes. John Paul II is not among them: since 2011 his tomb has been in the Chapel of St Sebastian, on the main floor.
 
 ## When to go
 
-The basilica keeps the same hours every day, 7:00 AM to 7:10 PM, with no weekly closing day. Typical foot-traffic shows it's calmest right at opening and stays manageable through most of the day on both weekdays and weekends. The real spike is 10am to 2pm on weekends, when tour groups and day-trippers overlap. If you can only pick one window, arriving at 7am on a weekday gets you the nave nearly to yourself for the first half hour, with soft morning light coming through the dome's lantern windows.
+The basilica opens at 7am every day, with no weekly closing day. From late October to late March it closes at 7pm, and in summer it stays open longer, until 8pm from June to October 2026. Typical foot-traffic shows it's calmest right at opening and stays manageable through most of the day on both weekdays and weekends. The real spike is 10am to 2pm on weekends, when tour groups and day-trippers overlap. If you can only pick one window, arriving at 7am on a weekday gets you the nave nearly to yourself for the first half hour, with soft morning light coming through the dome's lantern windows.
 
 ## How to visit like a local
 
-Basilica entry is free, and there's no advance booking system for the church itself, so the queue is genuinely first-come-first-served, arriving before 7am, or after 5pm, cuts your wait dramatically versus midday. Security screening (metal detectors, bag checks) is the slow part, not ticketing, so travel light. Dress code is enforced at the door: covered shoulders and knees for everyone, no exceptions, no matter how far you've traveled.
+Basilica entry is free and you don't need a booking. If you want a guaranteed time slot, the basilica's own website sells one, with an audio guide included. Without it the queue is first come, first served, and arriving before 7am or after 5pm cuts your wait dramatically versus midday. Security screening (metal detectors, bag checks) is the slow part, not ticketing, so travel light. Dress code is enforced at the door: covered shoulders and knees for everyone, no exceptions, no matter how far you've traveled.
 
-The dome climb and the Vatican Museums/Sistine Chapel are separate tickets from the basilica itself. Don't assume one covers the other. The mistake most visitors make is treating St. Peter's Square and the basilica as a quick 20-minute photo stop; give yourself a genuine hour and a half minimum, longer with the dome, and resist the urge to skip the Grottoes just because they're not visible from the main floor.
+The dome climb and the Vatican Museums/Sistine Chapel are separate tickets from the basilica itself. Don't assume one covers the other. The dome also closes earlier than the church, at 5pm in winter and 6pm in summer. The mistake most visitors make is treating St. Peter's Square and the basilica as a quick 20-minute photo stop; give yourself a genuine hour and a half minimum, longer with the dome, and resist the urge to skip the Grottoes just because they're not visible from the main floor.

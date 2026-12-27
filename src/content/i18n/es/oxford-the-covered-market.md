@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: oxford-the-covered-market
-srcHash: 'd0a5161bfeca'
+srcHash: '12c39d384a9f'
 title: 'Covered Market: guía de viaje de Oxford (4.5★)'
 description: En Market Street, entre High Street y Cornmarket, el Covered Market de Oxford reúne bajo un mismo techo georgiano carnicerías, panaderías, cafeterías y pequeñas tiendas. Con una valoración de 4.5★ (11,942 reseñas), le contamos qué opinan los visitantes, cuál es el horario y algunos consejos prácticos.
 quickAnswer: En Market Street, entre High Street y Cornmarket, se encuentra el Covered Market de Oxford, un mercado cubierto de época georgiana que reúne bajo un mismo techo carnicerías, panaderías, cafeterías y pequeñas tiendas. Entre semana, el momento más tranquilo es de 8am a 10am. Los fines de semana conviene ir de 8am a 11am o de 9pm a 10pm y evitar la franja de 11am a 6pm, cuando los pasillos se llenan de gente.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Covered Market?
-    a: Entre semana, de 8am a 10am y de 5pm a 6pm. De lunes a miércoles cierra a las 5:30pm, por lo que la franja de la tarde es breve. Los fines de semana, las horas más tranquilas son de 8am a 11am y de 9pm a 10pm. Conviene evitar el fin de semana entre las 11am y las 6pm, que es cuando hay más gente.
+    a: Entre semana, de 8am a 10am y de 5pm a 6pm. De lunes a miércoles cierra a las 5:30pm, por lo que la franja de la tarde es breve. Los sábados, las horas más tranquilas son de 8am a 11am y de 9pm a 10pm. Los domingos, la hora más tranquila es la primera tras la apertura a las 10am. Conviene evitar el fin de semana entre las 11am y las 6pm, que es cuando hay más gente.
   - q: ¿Cuál es el horario del Covered Market?
     a: Abre de 8am a 5:30pm de lunes a miércoles, de 8am a 10pm de jueves a sábado y de 10am a 5pm los domingos. Dentro de ese horario, cada comerciante fija el suyo, así que, si le interesa una tienda concreta, compruébelo antes de ir.
   - q: ¿Cómo se llega al Covered Market desde la estación de Oxford?

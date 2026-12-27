@@ -64,28 +64,18 @@ quickAnswer: >-
   Sundays, so check the calendar before you set out.
 faq:
   - q: Is MACBA open on Tuesdays?
-    a: >-
-      No, MACBA is closed every Tuesday. It's open Monday and Wednesday through
-      Saturday, 10am–8pm, and Sunday 10am–3pm.
+    a: No, MACBA is closed every Tuesday. It's open Monday and Wednesday through Saturday, 10am–8pm, and Sunday 10am–3pm.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays between 10am and 11am, right at opening, are calmest. On
-      weekends, the 3pm–4pm window is your best bet for smaller crowds.
+    a: Weekdays between 10am and 11am, right at opening, are calmest. On Saturdays, the 3pm–4pm window is your best bet for smaller crowds. On Sundays the museum closes at 3pm, so come right at 10am.
   - q: How long should I plan for a visit?
-    a: >-
-      Around two hours covers the permanent collection and a temporary
-      exhibition at a comfortable pace.
+    a: Around two hours covers the permanent collection and a temporary exhibition at a comfortable pace.
   - q: What's the nearest metro station?
-    a: >-
-      Universitat (Lines 1 and 2) or Catalunya (Lines 1 and 3), both about an
-      8–10 minute walk from the museum on Plaça dels Àngels.
+    a: Universitat (Lines 1 and 2) or Catalunya (Lines 1 and 3), both about an 8–10 minute walk from the museum on Plaça dels Àngels.
   - q: Should I book tickets in advance?
-    a: >-
-      Booking online is worth it, especially on weekend afternoons between 2pm
-      and 8pm when lines tend to form.
+    a: Booking online is worth it, especially on weekend afternoons between 2pm and 8pm when lines tend to form.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-26'
+updatedDate: '2026-12-27'
 ---
 ## Why go
 

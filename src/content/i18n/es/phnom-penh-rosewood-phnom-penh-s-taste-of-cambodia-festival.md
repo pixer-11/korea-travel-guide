@@ -1,62 +1,49 @@
 ---
 lang: es
 slug: phnom-penh-rosewood-phnom-penh-s-taste-of-cambodia-festival
-srcHash: '2fc876eb1acb'
+srcHash: '01ddcca15a85'
 title: 'Festival Taste of Cambodia del Rosewood Phnom Penh: guía de viaje'
-description: El festival Taste of Cambodia del Rosewood Phnom Penh es un evento culinario de varios días que se celebra en la torre hotelera del Rosewood Phnom Penh, en los pisos superiores de Vattanac Capital, y que gira en torno a la cocina camboyana en lugar de ofrecer un bufé internacional genérico.
-quickAnswer: 'El festival Taste of Cambodia del Rosewood Phnom Penh es un evento culinario de varios días que se celebra en la torre hotelera del Rosewood Phnom Penh, en los pisos superiores de Vattanac Capital, y que gira en torno a la cocina camboyana en lugar de ofrecer un bufé internacional genérico. Se trata de una incorporación reciente al calendario gastronómico de la ciudad, así que conviene tratar las fechas y el formato como algo estacional: confirme directamente con el hotel la edición vigente y la política de reservas antes de planear la visita. Vaya con hambre, con curiosidad por la cocina regional jemer y reserve con antelación, ya que los cupos para este tipo de eventos gastronómicos en hoteles suelen ser limitados.'
+description: La tercera edición de Taste of Cambodia se celebró del 10 al 13 de septiembre de 2026 en el Rosewood Phnom Penh, con chefs invitados y ocho bares de visita.
+quickAnswer: Taste of Cambodia es el festival de cocina y cócteles que el Rosewood Phnom Penh organiza cada septiembre desde 2024, durante cuatro días. La tercera edición se celebró del 10 al 13 de septiembre de 2026 en los restaurantes y bares del hotel, en la Vattanac Capital Tower. El programa era una lista de cenas, noches con bares invitados y brunches independientes, así que no había una única sala del festival. Cada cita se reservaba directamente con el hotel.
 faq:
-  - q: ¿Cómo reservo una mesa para el festival Taste of Cambodia?
-    a: Póngase en contacto directamente con el Rosewood Phnom Penh, ya que se trata de un evento de duración limitada y los canales de reserva, las fechas y el formato pueden cambiar de una edición a otra. Confirme los detalles antes de organizar el viaje en torno a este evento.
-  - q: ¿Dónde se encuentra exactamente el Rosewood Phnom Penh?
-    a: Ocupa los pisos superiores de la Torre Vattanac Capital, en el centro de Phnom Penh, uno de los edificios más altos y reconocibles de la ciudad, a un trayecto corto en tuk-tuk o en servicio de transporte con aplicación desde los hoteles de la zona ribereña.
-  - q: ¿Este festival está pensado para turistas o para residentes locales?
-    a: Para ambos. Ha llamado la atención de los residentes de Phnom Penh como un reconocimiento a la cocina camboyana en un contexto de lujo, y también de los visitantes que buscan una introducción cuidada a la comida jemer más allá de los puestos callejeros.
-  - q: ¿Qué debería ponerme?
-    a: Los restaurantes del Rosewood suelen exigir un código de vestimenta que va de smart-casual a formal. Dado el entorno, conviene vestir un punto por encima de lo que se usaría para ir a un puesto de comida callejera.
-  - q: ¿Qué más puedo hacer cerca para vivir la gastronomía camboyana?
-    a: Combine la visita con el Mercado Central (Phsar Thmei) o con los puestos de comida junto al malecón de Sisowath Quay, para tener un contraste a pie de calle frente a la versión refinada de la misma cocina que ofrece el hotel.
+  - q: ¿Cuándo se celebró Taste of Cambodia 2026?
+    a: Del jueves 10 al domingo 13 de septiembre de 2026. La primera edición se anunció del 12 al 15 de septiembre de 2024 y la segunda, del 11 al 14 de septiembre de 2025.
+  - q: ¿Dónde se celebraba el festival?
+    a: En los restaurantes y bares del Rosewood Phnom Penh, en la Vattanac Capital Tower, Monivong Boulevard 66. En 2026 la cena inaugural fue en la galería de arte del hotel, y los bares invitados ocuparon Sora, en la planta 37.
+  - q: ¿Toda la comida era camboyana?
+    a: No. El hotel ha traído chefs de Kioto, Bangkok y Cantón, así que la cocina francesa y la cantonesa compartían programa con la jemer. El brunch de clausura de 2025 giraba en torno al cordero de Kep, y el de 2026 contaba con Kimsan Pol, de The Embassy, en Siem Reap.
+  - q: ¿Cómo se reservaba?
+    a: Directamente con el hotel, por teléfono o por correo electrónico. Cada cena, brunch y noche de bar tenía su propia fecha y su propio formato, de modo que los clientes elegían a cuáles ir.
+  - q: ¿Había actos benéficos?
+    a: Sí. Para el 14 de septiembre de 2024 estaba prevista una cena con cinco chefs para recaudar fondos para Smiling Gecko, que tiene proyectos de educación, formación profesional y agricultura en Camboya. La cena benéfica de 2026 fue a favor de Il Nodo Cambodia, que trabaja con niños, jóvenes y mujeres en situación vulnerable.
 ---
 
-Phnom Penh tiene muchos restaurantes que incluyen la palabra "camboyano" en el menú casi como un detalle secundario, encajada entre el pad thai y la pizza. Este festival hace justo lo contrario: durante varios días, el Rosewood Phnom Penh dedica por completo sus espacios gastronómicos a la cocina camboyana, convirtiéndola en la protagonista y no en un simple guiño al lugar donde se encuentra.
+Chefs de Kioto y de Cantón, bármanes de Kep y Koh Rong y una mesa de dulces jemeres han pasado por Taste of Cambodia, el festival de septiembre del Rosewood Phnom Penh. La tercera edición se celebró del 10 al 13 de septiembre de 2026.
 
-## Qué es realmente el festival
+## Cuatro días de septiembre de 2026
 
-Se trata de la primera edición del hotel, concebida como una celebración de varios días dedicada a la comida camboyana y no como una única cena de gala. La premisa es sencilla: reunir platos, técnicas e ingredientes de todo el país y presentarlos con el mismo cuidado con que una cocina de cinco estrellas presentaría la cocina francesa o japonesa, con técnica real y un emplatado cuidado, dejando de lado los atajos propios de los menús turísticos.
+El jueves abrió con Food Meets Art, una cena en la galería del hotel. Lyngouv Nguon, jefe de cocina de Brasserie Louis y originario de la provincia de Koh Kong, cocinó a partir de recetas de su familia, y cada plato iba acompañado de obras de Dina Chhan, artista de Camboya.
 
-Ese enfoque no es casual. La cocina camboyana suele quedar eclipsada en la región por sus vecinas tailandesa y vietnamita, y un festival como este es, en parte, una forma de defender que la cocina jemer —desde las salsas a base de prahok hasta los samlor, esas sopas de cocción lenta— merece la misma atención.
+El viernes y el sábado hubo chefs invitados en dos de los restaurantes. Thierry Drapeau, de Signature, en Bangkok, cocinó con flores y hierbas en CUTS, y Bill Feng, de Lingnan House, en Cantón, llevó platos cantoneses a Zhan Liang. Esas mismas dos noches Sora recibió a siete bares de distintos puntos de Camboya, además del Elysian Bar de Budapest.
 
-## Dónde encontrarlo
+La noche del sábado coincidieron dos citas. En Iza, el restaurante japonés del hotel, Teerapat Kaewphirom, al frente de la cocina, despiezó ante los comensales un atún entero llegado en avión desde Japón. En el salón de banquetes, Drapeau y Feng se unieron a cuatro chefs de Camboya para preparar una cena benéfica a doce manos en el baile anual de la International Business Chamber of Cambodia. El programa se cerraba el domingo con un brunch en Brasserie Louis junto a Kimsan Pol, de The Embassy, en Siem Reap.
 
-El Rosewood Phnom Penh ocupa los pisos superiores de la Torre Vattanac Capital, el rascacielos de cristal que se ha convertido en uno de los símbolos más reconocibles de la ciudad. Los restaurantes y espacios para eventos del hotel se sitúan muy por encima del nivel de la calle, con vistas sobre los ríos Tonlé Sap y Mekong y sobre la ciudad más antigua y de edificios bajos que se extiende debajo.
+## Los comienzos, en 2024
 
-Esa altura forma parte del atractivo. Se come comida camboyana con raíces en los puestos de mercado y las cocinas caseras, pero el entorno es una sala de paredes de cristal decenas de pisos por encima de las calles donde nacieron esos platos. El contraste es deliberado y explica en parte el revuelo que generó el lanzamiento del festival.
+El hotel anunció su primer Taste of Cambodia del 12 al 15 de septiembre de 2024. Alexis Moko, cuyo restaurante de Kioto tenía una estrella Michelin, iba a cocinar en CUTS, la parrilla de carnes y mariscos. En Zhan Liang, el restaurante chino del hotel, Teng Kam Seng iba a compartir una cena a cuatro manos con Matthew Geng, de Nan Bei, en Bangkok.
 
-## Por qué está dando tanto de qué hablar
+Ese mismo fin de semana estaba prevista una cena benéfica a favor de Smiling Gecko, cuya granja abastece de productos al hotel.
 
-La noticia corrió rápido tanto entre los residentes de Phnom Penh como entre los periodistas gastronómicos que visitan la ciudad, no porque la idea de un festival de comida camboyana resulte insólita en sí misma, sino por quién lo organiza. Que un grupo hotelero de lujo internacional ponga todos los recursos de su cocina al servicio de la gastronomía jemer, en lugar de optar por un menú continental más seguro, dice mucho sobre hacia dónde se dirige la escena culinaria del país.
+## Siete bares en 2025
 
-Para los residentes locales, es una forma de validar una cocina que ya conocen bien. Para los visitantes, en cambio, supone una puerta de entrada cómoda y accesible a platos que, de otro modo, solo probarían sentados en un taburete de plástico en algún puesto callejero, algo que no tiene nada de malo, pero que constituye una experiencia muy distinta.
+La segunda edición, prevista del 11 al 14 de septiembre de 2025, reservó dos noches a los bármanes de Camboya. Sora invitó a siete bares: tres de Siem Reap y uno de cada uno de estos lugares: Koh Rong, Kep, Sihanoukville y Phnom Penh.
 
-## Cómo reservar mesa sin perderse en el intento
+El té de la tarde en el Living Room incluía dulces jemeres como el num angsom chek y el arroz glutinoso negro fermentado con coco. El brunch de clausura en Brasserie Louis giraba en torno al cordero de Chamkar Damnak, en Kep.
 
-Al tratarse de un evento estacional recién lanzado y no de un restaurante fijo y permanente, todavía no existen detalles fijos en los que confiar a largo plazo.
+## Cuándo se anunciaban las fechas
 
-- Confirme las fechas vigentes del festival directamente con el Rosewood Phnom Penh antes de reservar vuelos o de organizar su agenda en torno a él.
-- Llame o escriba al hotel para saber si el festival funciona con un menú fijo, con una serie de cenas temáticas o con un formato de bufé abierto, ya que esto puede variar de una edición a otra.
-- Pregunte por el código de vestimenta. Los establecimientos Rosewood suelen inclinarse por un estilo de smart-casual a formal en sus restaurantes, y un evento en una torre de cinco estrellas no es el lugar para presentarse en chanclas.
-- Reserve cuanto antes. Los eventos gastronómicos de tiempo limitado en hoteles de alto perfil suelen llenarse rápido en cuanto los medios gastronómicos locales les dan cobertura.
+Las tres ediciones se programaron de jueves a domingo, en torno al segundo fin de semana completo de septiembre. El hotel publicó el programa de 2024 nueve días antes de la inauguración y el de 2025, dos semanas antes. En 2026 la prensa dio los nombres el 27 de agosto, también con dos semanas de antelación. Quien quería ir a la noche de un chef o un bar concreto tenía poco tiempo para decidirse.
 
-## Cómo llegar y orientarse
+## El hotel de la torre
 
-La Torre Vattanac Capital se encuentra en el centro de Phnom Penh, a un trayecto corto en tuk-tuk o en servicio de transporte con aplicación desde la mayoría de los hoteles del centro y de la zona ribereña. El tráfico en la ciudad puede ser impredecible en horas punta, así que conviene calcular tiempo de sobra en lugar de llegar justo a la reserva.
-
-Una vez dentro del edificio, el hotel ocupa la sección superior de la torre, separada de los pisos de oficinas de abajo, y el personal del hotel en la entrada de planta baja puede indicarle cuál es el ascensor correcto. Si es la primera vez que visita el Rosewood Phnom Penh, llegar con algo de antelación le dará tiempo para disfrutar de las vistas antes de que la mesa esté lista.
-
-## Comer en los alrededores del festival
-
-Incluso fuera de las fechas del festival, vale la pena tener en cuenta los restaurantes del Rosewood Phnom Penh si está preparando un itinerario gastronómico más amplio por la ciudad que combine alta cocina con comida callejera.
-
-Combine la visita con un paseo por el Mercado Central (Phsar Thmei) o por los puestos de comida junto al malecón de Sisowath Quay, para conocer los dos extremos del espectro: la versión refinada y elevada de la cocina camboyana en las alturas del hotel, y la versión de mesas de plástico y puestos de mercado a pie de calle.
-
-Ninguna de las dos es la versión "auténtica" frente a una simple imitación de la otra; son dos maneras igualmente genuinas en que esta misma cocina se prepara y se disfruta en la ciudad.
+El Rosewood Phnom Penh está en la Vattanac Capital Tower, en Monivong Boulevard 66, en el distrito de Daun Penh. El festival usaba los espacios habituales del hotel, entre ellos CUTS, Zhan Liang, Iza, Brasserie Louis, el Living Room y Sora, su bar en la azotea.

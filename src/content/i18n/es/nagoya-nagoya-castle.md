@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: nagoya-nagoya-castle
-srcHash: 'd2609e05caa7'
+srcHash: 'ecb5f1c6e8b6'
 title: 'Castillo de Nagoya: guía de viaje (4.2★)'
 description: El Castillo de Nagoya está en el distrito de Naka (Naka Ward), a pocos pasos de la estación Nagoya-jo de la línea Meijo. Tiene una valoración de 4.2★ en 45,554 reseñas. Aquí encontrará las opiniones de los visitantes, los horarios y consejos útiles.
-quickAnswer: El Castillo de Nagoya está en el distrito de Naka (Naka Ward), en Nagoya, a pocos pasos de la estación Nagoya-jo de la línea Meijo. Abre todos los días de 9:00am a 4:30pm. El mejor momento para visitarlo es de 9am a 10am, la hora más tranquila tanto entre semana como en fin de semana. Si va en fin de semana, procure no llegar entre 11am y 4pm, que es cuando el recinto recibe más gente.
+quickAnswer: El Castillo de Nagoya está en el distrito de Naka (Naka Ward), en Nagoya, a pocos pasos de la estación Nagoya-jo de la línea Meijo. Abre de 9:00am a 4:30pm, con último acceso a las 4pm. El mejor momento para visitarlo es de 9am a 10am, la hora más tranquila tanto entre semana como en fin de semana. Si va en fin de semana, procure no llegar entre 11am y 4pm, que es cuando el recinto recibe más gente.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Castillo de Nagoya?
     a: De 9am a 10am, tanto entre semana como en fin de semana. Los fines de semana conviene evitar la franja de 11am a 4pm, que es cuando más gente hay en el recinto.
   - q: ¿Se puede entrar en la torre del homenaje?
     a: La torre del homenaje está cerrada desde 2018 porque se va a reconstruir en madera. El Palacio Hommaru, que está al lado, sí está abierto y es el principal interior que se puede visitar. Consulte la situación actual de la torre en la web oficial del Castillo de Nagoya.
   - q: ¿Cuál es el horario de apertura?
-    a: El castillo abre todos los días de 9:00am a 4:30pm. Llegue con tiempo suficiente para recorrer el palacio antes del cierre.
+    a: El castillo abre a las 9:00am y cierra a las 4:30pm. Tanto en las puertas del castillo como en el palacio, el último acceso es a las 4pm. Desde las puertas hasta el palacio hay unos diez minutos a pie. El castillo cierra del 29 de diciembre al 1 de enero.
   - q: ¿Cómo se llega en metro?
     a: Tome la línea Meijo hasta la estación Nagoya-jo (antes Shiyakusho) y use la salida 7 para ir a la Puerta Este. También puede tomar la línea Tsurumai hasta la estación Sengen-cho y caminar unos diez minutos hasta la Puerta Principal (Oeste).
   - q: ¿Cuánto tiempo hay que dedicar al Castillo de Nagoya?
@@ -62,7 +62,7 @@ El castillo recibe muchísimas visitas, y la hora a la que vaya cambia mucho la 
 
 Si va en fin de semana, no llegue entre 11am y 4pm. Es cuando hay más gente en el recinto, los grupos turísticos se acumulan en la entrada del palacio y en cualquier foto de la torre saldrán cientos de desconocidos.
 
-El castillo abre todos los días de la semana de 9:00am a 4:30pm. Calcule tiempo suficiente para ver el palacio antes del cierre. Una visita completa dura unas dos o tres horas. Si solo quiere ver el palacio y las murallas, bastan unos 90 minutos.
+El castillo abre a las 9:00am y cierra a las 4:30pm todos los días de la semana, salvo del 29 de diciembre al 1 de enero, cuando permanece cerrado. Para visitar el palacio tiene que estar en su entrada antes de las 4pm, así que pase por las puertas del castillo a las 3:45pm como muy tarde. Una visita completa dura unas dos o tres horas. Si solo quiere ver el palacio y las murallas, bastan unos 90 minutos.
 
 ## Cómo llegar a Honmaru
 
