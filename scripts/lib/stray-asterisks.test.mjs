@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { strayAsterisks, unstar, unstarFields } from './stray-asterisks.mjs';
+import { shownEscape, strayAsterisks, unstar, unstarFields } from './stray-asterisks.mjs';
 
 test('화면에 그대로 보이는 강조 표시를 잡는다', () => {
   assert.equal(strayAsterisks('<p>카탈루냐어로 *보나 닛(bona nit)*이나 인사합니다</p>').length, 1);
@@ -41,6 +41,22 @@ test('평문 칸: 누르는 번호, 별점, 검열된 제목은 그대로', () =
   assert.equal(unstar('*123#または*456#', 'ja'), '*123#または*456#');
   assert.equal(unstar('**2026** and *2027*', 'en'), '2026 and 2027');
   assert.equal(unstar(undefined, 'ko'), undefined);
+});
+
+test('평문 칸: 물결표·따옴표 앞의 역슬래시는 화면에 그대로 보이므로 뺀다', () => {
+  assert.equal(unstar('출발 15\\~20분 전에 도착하세요.', 'ko'), '출발 15~20분 전에 도착하세요.');
+  assert.equal(unstar('**무료** 입장, 45\\~90분', 'ko'), '무료 입장, 45~90분');
+  assert.equal(unstar('打车时说\\"Parque del Amor\\"', 'zh'), '打车时说"Parque del Amor"');
+  assert.equal(unstar('a literal \\*star\\* stays', 'en'), 'a literal *star* stays');
+  for (const s of ['15~20분', 'a plain "quote"', 'back\\slash in a word']) assert.equal(unstar(s, 'en'), s);
+  assert.deepEqual(unstarFields({ quickAnswer: 'x', faq: [{ q: 'Q?', a: '15\\~20분' }] }, 'ko'), { faq: [{ q: 'Q?', a: '15~20분' }] });
+  assert.deepEqual(shownEscape({ title: 'T', quickAnswer: 'x', faq: [{ q: 'Q?', a: 'ok' }, { q: 'Q?', a: '도보 15\\~20분' }] }), { field: 'faq 2 a', text: '도보 15\\~20분' });
+  assert.equal(shownEscape({ title: 'T', description: '15~20분', faq: [] }), null);
+  assert.equal(shownEscape(null), null);
+  // 정규식의 자리 기억(lastIndex) 때문에 두 번째 호출이 놓치면 안 된다
+  const bad = { title: 'T', description: '1\\~2' };
+  assert.deepEqual([shownEscape(bad)?.field, shownEscape(bad)?.field], ['description', 'description']);
+  assert.ok(readFileSync(new URL('../validate-content.mjs', import.meta.url), 'utf8').includes('shownEscape(readFrontmatter(raw))'), '발행 전 검사가 부른다');
 });
 
 test('바뀐 칸만 돌려주고, 글과 번역을 쓰는 두 자리가 실제로 부른다', () => {

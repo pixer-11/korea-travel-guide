@@ -22,6 +22,7 @@ import { offTopicToken } from './lib/offtopic.mjs';
 import { topicKey, FILLER } from './lib/topic-key.mjs';
 import { liveTwinOf, noteLive, twinDecided } from './lib/live-twin.mjs';
 import { readFrontmatter } from './lib/frontmatter-edit.mjs';
+import { shownEscape } from './lib/stray-asterisks.mjs';
 import { CONNECTOR_HEAD, lostApostrophe } from './lib/titles.mjs';
 import { CURRENCY_WORDS_AFTER_ADJECTIVE, CURRENCY_WORDS_ALONE, CURRENCY_ADJECTIVES, CODED_AMOUNT_PATTERN, AMOUNT_DIGITS, SYMBOL_AFTER_DIGITS } from './lib/money-claim.mjs';
 import { eventKey, isEventTwin } from './lib/event-twin.mjs';
@@ -1036,6 +1037,15 @@ async function main() {
       const raw = await readFile(p, 'utf8');
       const fmEnd = raw.indexOf('\n---', 3);
       const body = fmEnd === -1 ? raw : raw.slice(fmEnd + 4);
+      // The other way round in a field: that text is printed as it is, backslash and all.
+      const shown = fmEnd !== -1 && raw.slice(0, fmEnd).includes('\\') ? shownEscape(readFrontmatter(raw)) : null;
+      if (shown) issues.push(`VISIBLE-BACKSLASH in ${rel}${e.name} ${shown.field}: "${shown.text}" — printed as plain text, so the reader sees the backslash`);
+      // The rating is put behind the description's last sentence, so a sentence that
+      // was clipped at "designed by I.M." ends in the middle and passed for whole.
+      const fm = fmEnd === -1 ? '' : raw.slice(0, fmEnd);
+      const described = /^description: ?[>|]/m.test(fm) ? String(readFrontmatter(raw).description ?? '') : fm.match(/^description:.*$/m)?.[0] ?? '';
+      const beforeRating = /^(.*?\.)["'”»]? \d[.,]\d★/s.exec(described);
+      if (beforeRating && endsInAbbreviation(beforeRating[1])) issues.push(`TRUNCATED-DESCRIPTION: ${rel}${e.name} — ends "…${beforeRating[1].slice(-50)}" before the rating`);
       if (/(^|[^\\])~/.test(body)) issues.push(`TILDE unescaped in ${rel}${e.name} body — renders as strikethrough (escape as \\~)`);
       // The page template prints the title as the one <h1>. A single "#" in a body
       // is a second one, and until 2026-12-27 only the finished-page audit saw it,

@@ -11542,18 +11542,8 @@
  "nape-macao-science-center": {
   "bodyHash": "6b4d5070d393",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-10T21:58:51.812Z",
-  "result": {
-   "slug": "nape-macao-science-center",
-   "category": "attraction",
-   "region": "NAPE",
-   "prose": [
-    {
-     "type": "invented-specifics",
-     "quote": "it was promoted as a record-holder for 3D image resolution"
-    }
-   ]
-  }
+  "at": "2026-12-27T19:53:22.601Z",
+  "result": null
  },
  "brighton-noodles-street": {
   "bodyHash": "cf7851896a87",
@@ -13209,7 +13199,7 @@
  "cologne-rheingarten": {
   "bodyHash": "322cf9713848",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-10T21:59:23.433Z",
+  "at": "2026-12-27T19:53:22.601Z",
   "result": null
  },
  "hamburg-planten-un-blomen": {
@@ -17634,7 +17624,7 @@
  "toronto-st-lawrence-market": {
   "bodyHash": "0f6746abc0c3",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-24T21:09:06.719Z",
+  "at": "2026-12-27T19:53:22.601Z",
   "result": null
  },
  "aguas-calientes-historic-sanctuary-of-machu-picchu": {
@@ -28509,7 +28499,7 @@
  "chicago-field-museum": {
   "bodyHash": "0113d8fde2d4",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T08:59:22.967Z",
+  "at": "2026-12-27T19:53:22.601Z",
   "result": null
  },
  "chiang-mai-chiang-mai-national-museum": {
@@ -28581,24 +28571,10 @@
   }
  },
  "suzhou-suzhou-museum": {
-  "bodyHash": "3b6cccb070d7",
+  "bodyHash": "f8af288afbc6",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:43:19.720Z",
-  "result": {
-   "slug": "suzhou-suzhou-museum",
-   "category": "attraction",
-   "region": "Suzhou",
-   "prose": [
-    {
-     "type": "invented-specifics",
-     "quote": "Because the museum is free"
-    },
-    {
-     "type": "invented-specifics",
-     "quote": "Book your free timed-entry ticket online in advance"
-    }
-   ]
-  }
+  "at": "2026-12-27T19:53:22.601Z",
+  "result": null
  },
  "las-vegas-the-mob-museum": {
   "bodyHash": "59c78d29ae4b",
@@ -32786,7 +32762,7 @@
  "bandung-vesper-sky-bar-lounge": {
   "bodyHash": "68b29f6d9d99",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-12T18:38:23.957Z",
+  "at": "2026-12-27T19:53:22.601Z",
   "result": null
  },
  "akhaltsikhe-old-rabati": {
@@ -41454,7 +41430,7 @@
  "bangkok-hidden-bangkok-tours": {
   "bodyHash": "c4c1b2332b81",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T19:16:13.174Z",
+  "at": "2026-12-27T19:46:21.168Z",
   "result": null
  },
  "barcelona-gloria-osteria": {

@@ -1,10 +1,6 @@
 ---
 title: 'Suzhou Museum: Travel Guide (4.4★)'
-description: >-
-  Suzhou Museum, on Dongbei Jie next to the Humble Administrator's Garden, is a
-  half-day stop for anyone visiting the old city — free to enter (reserve a
-  timed slot online or at the gate), designed by I.M. 4.4★ (498 reviews) — what
-  visitors say, hours, and tips.
+description: Suzhou Museum, on Dongbei Jie next to the Humble Administrator's Garden, is a half-day stop for anyone visiting the old city — free to enter (reserve a timed slot online or at the gate), designed by I.M. Pei. 4.4★ (498 reviews). What visitors say, hours, and tips.
 country: China
 region: Suzhou
 category: attraction

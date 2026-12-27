@@ -110,6 +110,27 @@ test('a street word in front of its name never ends a sentence, in any of the la
   assert.equal(isSentenceEnd(s, s.indexOf('118.') + 3), true);
 });
 
+// 2026-12-28: six live search snippets stopped inside a name ("…designed by I.M. 4.3★",
+// "…the old-town quarter below Groß St. 4.5★", "…in the Old Town/St. 4.6★").
+test('initials run together and a saint after a slash stand before a name', () => {
+  for (const s of ['a slanted silver cone designed by I.M.', 'an open-air rooftop bar on Jl. L. L. R.E.', 'the old-town quarter below Groß St.', 'on Front Street East, in the Old Town/St.', 'a novel by J.R.R.']) {
+    assert.equal(endsInAbbreviation(s), true, s);
+  }
+  const s = "Macao Science Center is a slanted silver cone designed by I.M. Pei's practice. It opens at ten.";
+  assert.equal(isSentenceEnd(s, s.indexOf('I.M.') + 3), false);
+  assert.equal(lastSentenceEnd(s.slice(0, 70)), -1);
+  assert.equal(isSentenceEnd(s, s.indexOf('practice.') + 8), true);
+});
+
+test('a country, a time, a measure, a century and a possessive end a sentence', () => {
+  for (const s of ['The largest market in the U.S.', 'It is five minutes from Union Station in Washington, D.C.', 'Doors open at 8 P.M.', 'The deck is at 450 m.', 'Abierta de 6 a 22 h.',
+    'Tallados a mediados del siglo I.', "It stands right above the Ruins of St. Paul's.", 'It stands beside St. Paul’s.']) {
+    assert.equal(endsInAbbreviation(s), false, s);
+    assert.equal(isSentenceEnd(s, s.length - 1), true, s);
+  }
+  assert.equal(endsInAbbreviation("the bar called 'J."), true, 'an opening quote before an initial');
+});
+
 test('the words that come after a name still end a sentence', () => {
   for (const s of ['The show stars Jimmy Carr.', 'It is on Istiklal Cd.', 'The bar is on Torstr.', 'The café is in Almaty.',
     'Музей стоит на берегу.', 'They play in the Prom.', 'It is a five-minute walk to the Pavilion.', 'The gate is by the canal.']) {

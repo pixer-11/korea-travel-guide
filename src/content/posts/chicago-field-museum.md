@@ -1,6 +1,6 @@
 ---
 title: 'Field Museum: Chicago Travel Guide (4.7★)'
-description: Go straight to the Field Museum at opening (9am) on a weekday and you'll get Sue the T. 4.7★ (32,564 reviews). What visitors say, hours, and tips.
+description: Go straight to the Field Museum at opening (9am) on a weekday and you'll get Sue the T. rex and the taxidermy halls almost to yourself before tour groups thicken up. 4.7★ (32,564 reviews). What visitors say, hours, and tips.
 country: United States
 region: Chicago
 category: attraction

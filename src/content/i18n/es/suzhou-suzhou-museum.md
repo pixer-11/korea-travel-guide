@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: suzhou-suzhou-museum
-srcHash: '95f551a6cf21'
+srcHash: '5118d6ab5473'
 title: 'Museo de Suzhou: Guía de viaje (4.4★)'
-description: El Museo de Suzhou, en Dongbei Jie junto al Jardín del Administrador Humilde, es una parada de medio día para quienes visitan el casco antiguo — entrada gratuita (reserva franja horaria en línea o en la puerta), diseñado por I.M. 4.4★ (498 reseñas) — opiniones de los visitantes, horarios y consejos.
+description: El Museo de Suzhou, en Dongbei Jie junto al Jardín del Administrador Humilde, es una parada de medio día para quienes visitan el casco antiguo — entrada gratuita (reserva franja horaria en línea o en la puerta), diseñado por I.M. Pei. 4.4★ (498 reseñas) — opiniones de los visitantes, horarios y consejos.
 quickAnswer: El Museo de Suzhou, en Dongbei Jie junto al Jardín del Administrador Humilde, es una parada de medio día para quienes visitan el casco antiguo — entrada gratuita (reserva franja horaria en línea o en la puerta), diseñado por I.M. Pei, y se disfruta mejor justo al abrir en una mañana entre semana, antes de que lleguen los grupos turísticos. Calcula entre 90 minutos y dos horas, más si te detienes a disfrutar del patio-jardín.
 faq:
   - q: ¿Hay que pagar para entrar al Museo de Suzhou?

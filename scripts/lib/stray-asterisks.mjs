@@ -20,16 +20,20 @@ const PAIR = /(?<!\d)\*[^\s*][^*]*\*/; // "5*-rated and 4*-rated" are hotel star
 
 const EMPHASIS = /(?<![\\*A-Za-z\d])(\*{1,3})(?=[^\s*])([^*\n]{1,160}?)(?<=[^\s*])\1(?![*A-Za-z])/gu;
 const QUOTES = { en: ['"', '"'], ko: ["'", "'"], ja: ['「', '」'], es: ['«', '»'], zh: ['“', '”'] };
+// In a body "\~" is a tilde. In a field printed as it is the reader sees the backslash:
+// "출발 15\~20분 전" in an FAQ answer of the Hidden Bangkok Tours guide (2026-12-28).
+const ESCAPED = /\\(?=[~*_#"'`])/g;
 const CJK = /[\p{Script=Hangul}\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u;
 
 /**
  * The text of a field that is printed as it is (a description, a quick answer,
  * an FAQ answer) without emphasis marks: nothing turns them into italics there,
  * so the reader saw the stars (31 answers on 24 guides, 2026-12-24). A title
- * gets the quotation marks of its language, a foreign word nothing.
+ * gets the quotation marks of its language, a foreign word nothing. The backslash
+ * markdown puts before a sign goes too.
  */
 export function unstar(s, lang = 'en') {
-  if (typeof s !== 'string' || !s.includes('*')) return s;
+  if (typeof s !== 'string' || !/[*\\]/.test(s)) return s;
   const [open, close] = QUOTES[lang] ?? QUOTES.en;
   // A number to dial keeps its stars, whatever stands around it: "*123#または*456#".
   s = s.replace(DIALED, (code) => code.replaceAll('*', '\uE001'));
@@ -38,7 +42,18 @@ export function unstar(s, lang = 'en') {
     const wrapped = /[(（"'“‘「『《«]$/u.test(s.slice(0, at)) && /^[)）"'”’」』》»]/u.test(s.slice(at + m.length));
     const title = lang === 'en' || lang === 'es' ? /^\p{Lu}.*\s/u.test(text) : CJK.test(text);
     return title && !wrapped ? `${open}${text}${close}` : text;
-  }).replaceAll('\uE001', '*');
+  }).replaceAll('\uE001', '*').replace(ESCAPED, '');
+}
+
+/** The first field printed as plain text that shows markdown's backslash: { field, text }, or null. */
+export function shownEscape(d) {
+  const fields = [['title', d?.title], ['description', d?.description], ['quickAnswer', d?.quickAnswer],
+    ...(Array.isArray(d?.faq) ? d.faq.flatMap((f, i) => [[`faq ${i + 1} q`, f?.q], [`faq ${i + 1} a`, f?.a]]) : [])];
+  for (const [field, s] of fields) {
+    const at = typeof s === 'string' ? s.search(ESCAPED) : -1;
+    if (at >= 0) return { field, text: s.slice(Math.max(0, at - 20), at + 20) };
+  }
+  return null;
 }
 
 /** { description, quickAnswer, faq } → only the fields `unstar` changes. */
