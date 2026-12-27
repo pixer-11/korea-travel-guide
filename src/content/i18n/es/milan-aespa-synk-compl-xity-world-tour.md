@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: milan-aespa-synk-compl-xity-world-tour
-srcHash: '057ed46fc598'
+srcHash: '2c65f0406801'
 title: 'aespa SYNK: COMPLÆXITY World Tour en Milán: fecha, entradas y recinto'
-description: 'La gira SYNK: COMPLÆXITY World Tour de aespa llega a Milán el 29 de enero de 2027. El concierto, el primero del grupo en Italia, tiene como sede el Unipol Dome de Santa Giulia.'
-quickAnswer: 'La gira SYNK: COMPLÆXITY World Tour de aespa llega a Milán el 29 de enero de 2027. El concierto, con sede en el Unipol Dome de Santa Giulia, es el primero del grupo en Italia. Tome la línea amarilla M3 del metro o el tren hasta Milano Rogoredo y, desde allí, el autobús lanzadera del concierto o camine unos 25 minutos hasta el pabellón. Conviene ir preparado, porque a finales de enero las noches milanesas son frías.'
+description: 'La gira SYNK: COMPLÆXITY World Tour de aespa llega a Milán el 29 de enero de 2027 a las 20:00, en el Unipol Dome de Santa Giulia. Es el primer concierto del grupo en Italia.'
+quickAnswer: 'La gira SYNK: COMPLÆXITY World Tour de aespa llega a Milán el viernes 29 de enero de 2027 a las 20:00, en el Unipol Dome de Santa Giulia. Es el primer concierto del grupo en Italia y los puntos de venta oficiales son Ticketmaster y TicketOne. Tome la línea amarilla M3 del metro o el tren hasta Milano Rogoredo y, desde allí, el autobús lanzadera del concierto o camine unos 25 minutos hasta el pabellón. Conviene ir preparado, porque a finales de enero las noches milanesas son frías.'
 faq:
   - q: ¿Cuándo y dónde actúa aespa en Milán?
-    a: El 29 de enero de 2027, en el Unipol Dome. El recinto se encuentra en el barrio de Santa Giulia, en el sureste de Milán, junto a Rogoredo. Será el primer concierto del grupo en Italia.
+    a: El viernes 29 de enero de 2027 a las 20:00, en el Unipol Dome. El recinto se encuentra en el barrio de Santa Giulia, en el sureste de Milán, junto a Rogoredo. Será el primer concierto del grupo en Italia.
   - q: ¿Cómo se llega al Unipol Dome en transporte público?
     a: La línea amarilla M3 del metro lleva directamente desde Milano Centrale y desde Duomo hasta la parada Rogoredo FS. Milano Rogoredo es también una estación de ferrocarril donde paran los Frecciarossa, los Italo y los trenes de cercanías de las líneas S. Desde allí hay unos 25 minutos a pie hasta el pabellón.
   - q: ¿Cómo es el Unipol Dome?
@@ -20,7 +20,7 @@ faq:
 
 ## La primera noche de aespa en Italia
 
-El 29 de enero de 2027 aespa actuará por primera vez en Italia. Con la gira SYNK: COMPLÆXITY, las cuatro integrantes del grupo de SM Entertainment (Karina, Giselle, Winter y Ningning) llegan al Unipol Dome de Milán para ofrecer una única fecha. Cuando un grupo se estrena en un país, su fandom, MY, suele acudir desde lugares muy alejados de Lombardía. Es de esperar que haya fans llegados de Turín, Bolonia y Roma, y también de la vecina Suiza.
+El 29 de enero de 2027 a las 20:00, aespa actuará por primera vez en Italia. Con la gira SYNK: COMPLÆXITY, las cuatro integrantes del grupo de SM Entertainment (Karina, Giselle, Winter y Ningning) llegan al Unipol Dome de Milán para ofrecer una única fecha. Cuando un grupo se estrena en un país, su fandom, MY, suele acudir desde lugares muy alejados de Lombardía. Es de esperar que haya fans llegados de Turín, Bolonia y Roma, y también de la vecina Suiza.
 
 ## El pabellón de Santa Giulia
 
@@ -47,6 +47,7 @@ Los conciertos de K-pop en Europa tienen sus propios rituales, y este no será u
 - **Fanchants:** los asistentes se aprenden de antemano los cánticos oficiales de los sencillos. En «Next Level», «Savage» y «Supernova», todo el público corea los nombres de las integrantes en el momento justo.
 - **Regalos:** antes de que abran las puertas, los fans reparten fuera photocards, pegatinas y pancartas impresas con lemas. Los intercambios se hacen en buen ambiente, y lo normal es coger uno y dar las gracias.
 - **Merchandising:** los puestos oficiales generan las colas más largas del día al aire libre, a menudo más concurridas que las del acceso al recinto.
-- **Clima:** a finales de enero, las temperaturas nocturnas en Milán rondan los cero grados y la niebla del valle del Po es habitual. Quienes hacen cola fuera se abrigan con varias capas y llevan un bolso lo bastante pequeño para pasar el control de seguridad del pabellón.
+- **Clima:** a finales de enero, las temperaturas nocturnas en Milán rondan los cero grados y la niebla del valle del Po es habitual. Quienes hacen cola fuera se abrigan con varias capas.
+- **Bolsos:** no se permite entrar con bolsos de tamaño superior a un A4 y las mochilas figuran en la lista de objetos prohibidos del pabellón, así que lleve un bolso pequeño de hombro. Tampoco se permite llevar comida ni bebida de fuera.
 
-Al terminar el concierto, unas 16.000 personas se dirigen a la vez hacia Rogoredo. El cuello de botella está en los andenes de la M3. Si vuelve al centro en la M3, cuente con unos 25 minutos a pie hasta Rogoredo.
+Al terminar el concierto, unas 16.000 personas se dirigen a la vez hacia Rogoredo. El cuello de botella está en los andenes de la M3. Las noches de evento se prolonga el servicio de la línea y el último tren hacia Comasina, en dirección al centro, sale a las 00:26. Si vuelve al centro en la M3, cuente con unos 25 minutos a pie hasta Rogoredo.

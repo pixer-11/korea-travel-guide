@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: sapporo-algs-2027-championship-apex-legends
-srcHash: '2c5919f304df'
+srcHash: '962de5ab8426'
 title: 'ALGS 2027 Championship (Apex Legends): fechas, entradas y sede en Sapporo'
 description: Las fechas del ALGS 2027 Championship (Apex Legends) son del 28 al 31 de enero de 2027, y la sede es el Daiwa House PREMIST DOME de Sapporo.
-quickAnswer: Las fechas del ALGS 2027 Championship (Apex Legends) son del 28 al 31 de enero de 2027, y la sede es el Daiwa House PREMIST DOME de Sapporo. Electronic Arts y Respawn Entertainment publican las entradas y el programa diario en los canales oficiales de la ALGS. Para llegar al estadio, la mayoría de los aficionados toma el metro de la línea Toho hasta la estación de Fukuzumi y después camina unos 10 minutos.
+quickAnswer: Las fechas del ALGS 2027 Championship (Apex Legends) son del 28 al 31 de enero de 2027, y la sede es el Daiwa House PREMIST DOME de Sapporo. Zaiko vende las entradas y en la web oficial de la ALGS figuran el enlace de compra y el programa diario. Para llegar al estadio, la mayoría de los aficionados toma el metro de la línea Toho hasta la estación de Fukuzumi y después camina unos 10 minutos.
 faq:
   - q: ¿Cuándo y dónde es el ALGS 2027 Championship?
     a: Las fechas son del 28 al 31 de enero de 2027. Durante las cuatro jornadas, la sede es el Daiwa House PREMIST DOME, situado en el distrito de Toyohira, en Sapporo (Japón).
   - q: ¿Cómo se llega al Daiwa House PREMIST DOME?
     a: Hay que tomar el metro de la línea Toho hasta la estación de Fukuzumi y, desde allí, caminar unos 10 minutos hasta el estadio. La línea Toho sale directamente de la estación de Sapporo y de Odori. Desde el aeropuerto Nuevo Chitose (New Chitose), el tren JR Rapid Airport llega a la estación de Sapporo en unos 40 minutos.
   - q: ¿Dónde se publican las entradas y el calendario de partidas?
-    a: Electronic Arts y Respawn Entertainment publican los enlaces de venta, los tipos de pase y el programa diario en la web oficial de la ALGS y en sus redes sociales. Los precios figuran allí.
+    a: Zaiko vende las entradas y la web oficial de la ALGS incluye el enlace de compra. El jueves y el viernes solo hay entradas generales. El sábado y el domingo también hay entradas prémium, que permiten acceder al recinto una hora antes que el resto del público. El programa diario también figura en la web de la ALGS.
   - q: ¿Qué tiempo hace en Sapporo a finales de enero?
     a: Es pleno invierno, con temperaturas bajo cero, nieve compacta y aceras heladas. Como el interior del estadio tiene calefacción, los aficionados suelen llevar botas con buen agarre y un abrigo que se pueda plegar, y en el centro de la ciudad se desplazan por los pasajes subterráneos.
   - q: ¿Qué más se puede hacer en Sapporo durante el evento?
@@ -28,7 +28,7 @@ El escenario es un edificio más conocido por el fútbol que por los tiroteos. E
 
 Las fechas son del 28 al 31 de enero de 2027. Las cuatro jornadas comparten sede, el Daiwa House PREMIST DOME, y la organización corre a cargo de Electronic Arts y Respawn Entertainment.
 
-En la web oficial de la ALGS y en sus redes sociales, EA y Respawn publican los enlaces de venta, los pases de día y el calendario de partidas. Es allí, y no en esta guía, donde figuran los precios y los horarios de cada sesión. En los ALGS Championships, las primeras jornadas suelen servir para reducir el número de equipos mediante fases de grupos.
+Zaiko vende las entradas y en la web oficial de la ALGS figuran el enlace de compra y el calendario de partidas. El jueves y el viernes solo hay entradas generales. El sábado y el domingo también hay entradas prémium, que permiten acceder al recinto una hora antes que el resto del público. Si compra una entrada con tarifa de estudiante, lleve el carné de estudiante, ya que se comprueba en el recinto. En los ALGS Championships, las primeras jornadas suelen servir para reducir el número de equipos mediante fases de grupos.
 
 El título suele decidirse el último día con el formato de *match point*: cada equipo debe alcanzar primero un umbral de puntos y, a continuación, ganar una partida.
 
@@ -37,7 +37,8 @@ El título suele decidirse el último día con el formato de *match point*: cada
 Llegar es sencillo, incluso con nieve. La parada de metro más cercana es la estación de Fukuzumi, en la línea Toho, que aparece en azul en los planos del metro de Sapporo. Desde la estación, una amplia avenida pensada para las multitudes de los días de partido lleva hasta el estadio en unos 10 minutos a pie.
 
 - **Desde la estación de Sapporo:** la línea Toho va directa a Fukuzumi, sin transbordos.
-- **Desde Susukino u Odori:** a pie o en metro hasta la estación de Odori y, desde allí, en la línea Toho en dirección sureste.
+- **Desde Odori:** la misma línea Toho también lleva directamente a Fukuzumi.
+- **Desde Susukino:** vaya a la estación de Hosui-Susukino, en la línea Toho. La estación de Susukino pertenece a la línea Namboku.
 - **Desde el aeropuerto Nuevo Chitose (New Chitose):** el tren JR Rapid Airport llega a la estación de Sapporo en unos 40 minutos; allí se hace transbordo al metro.
 
 Los días del evento, el público suele salir en masa por las mismas salidas de Fukuzumi que el resto de los viajeros, y normalmente hay personal con carteles que encauza el flujo hacia el estadio. Tras la última partida, lo habitual es una fila larga y lenta para volver a entrar en la estación.
@@ -81,6 +82,6 @@ Otros clásicos de Sapporo que bien merecen una velada:
 
 ## Dónde se alojan los aficionados
 
-La mayoría de los visitantes no se aloja junto al estadio, sino cerca de la estación de Sapporo o en Susukino. Ambas zonas están en la línea Toho, así que el trayecto hasta Fukuzumi es directo. Las dos concentran numerosos hoteles y están comunicadas por los pasajes subterráneos.
+La mayoría de los visitantes no se aloja junto al estadio, sino cerca de la estación de Sapporo o en Susukino. Cada zona cuenta con una parada de la línea Toho, la estación de Sapporo y la de Hosui-Susukino, respectivamente, así que el trayecto hasta Fukuzumi es directo. Las dos concentran numerosos hoteles y están comunicadas por los pasajes subterráneos.
 
 Entre ambas se extiende de este a oeste el parque Odori, en cuyo extremo oriental se alza la Torre de Televisión de Sapporo. Cada febrero, el parque acoge el Festival de la Nieve de Sapporo, que normalmente arranca poco después del final de este evento. Quienes prolongan el viaje unos días a veces pueden ver cómo se levantan las esculturas de nieve a lo largo del parque.

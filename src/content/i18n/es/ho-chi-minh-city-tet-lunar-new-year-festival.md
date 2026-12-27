@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: ho-chi-minh-city-tet-lunar-new-year-festival
-srcHash: '718f7915f1c2'
+srcHash: '1bf151fd9c7c'
 title: 'Tet (Año Nuevo Lunar) en Ciudad Ho Chi Minh: fechas, entradas y lugares'
 description: Las fechas del Tet (Año Nuevo Lunar) de 2027 en Ciudad Ho Chi Minh, feriado nacional, son del 4 al 10 de febrero, y el día de Año Nuevo cae el 6 de febrero.
-quickAnswer: 'Las fechas del Tet (Año Nuevo Lunar) de 2027 en Ciudad Ho Chi Minh, feriado nacional en todo el país, son del 4 al 10 de febrero, y el día de Año Nuevo cae el 6 de febrero. No hay entradas: los principales escenarios son espacios públicos y gratuitos, como la Calle de las Flores de Nguyen Hue, en pleno Distrito 1, el mercado de flores junto al río en el muelle de Binh Dong y las pagodas de la ciudad. Es la semana de los fuegos artificiales de medianoche y de las familias que salen en masa a hacerse fotos, y durante los primeros días del año muchas tiendas permanecen cerradas.'
+quickAnswer: 'Las fechas del Tet (Año Nuevo Lunar) de 2027 en Ciudad Ho Chi Minh, feriado nacional en todo el país, son del 4 al 10 de febrero, y el día de Año Nuevo cae el 6 de febrero. No hay entradas: los principales escenarios son espacios públicos y gratuitos. La Calle de las Flores de Nguyen Hue, en pleno Distrito 1, abre desde la tarde del 2 de febrero hasta el 10 de febrero, y el mercado de flores en barcas del muelle de Binh Dong se celebra hasta justo antes del día de Año Nuevo. Es la semana de los fuegos artificiales de medianoche y de las familias que salen en masa a hacerse fotos, y durante los primeros días del año muchas tiendas permanecen cerradas.'
 faq:
   - q: ¿Cuándo es el Tet de 2027 en Ciudad Ho Chi Minh?
     a: Las fechas del feriado nacional son del 4 al 10 de febrero de 2027. El día de Año Nuevo Lunar (Mùng Một) es el 6 de febrero, y la Nochevieja, con sus fuegos artificiales de medianoche, es la noche del 5 de febrero.
@@ -38,9 +38,9 @@ La mayoría de las familias sigue un mismo esquema a lo largo de la semana:
 
 ## La Calle de las Flores de Nguyen Hue y las barcas de Binh Dong
 
-Dos lugares concentran el espíritu del Tet en la ciudad. En los últimos años, la **Calle de las Flores de Nguyen Hue** (Đường hoa Nguyễn Huệ) se ha instalado a lo largo del bulevar peatonal que une la ribera con el Ayuntamiento de época colonial. Se llena de composiciones florales, farolillos y grandes figuras del animal del zodiaco del año. Las familias acuden vestidas con *áo dài* para posar ante la cámara, y por la tarde-noche el bulevar se abarrota.
+Dos lugares concentran el espíritu del Tet en la ciudad. La **Calle de las Flores de Nguyen Hue** (Đường hoa Nguyễn Huệ) abre el 2 de febrero de 2027 a las 19:00 y cierra el 10 de febrero a las 21:00. Se instala a lo largo del bulevar peatonal que va desde la ribera hacia el Ayuntamiento de época colonial y se llena de composiciones florales, farolillos y grandes figuras del animal del zodiaco del año. Las familias acuden vestidas con *áo dài* para posar ante la cámara, y por la tarde-noche el bulevar se abarrota.
 
-Quien busque algo más antiguo y menos pulido encontrará en el Distrito 8 el **mercado de flores del muelle de Binh Dong**. Allí, a orillas del canal Tau Hu, los cultivadores del delta del Mekong amarran sus barcas y venden directamente desde la cubierta. Los vecinos llaman a este sistema *trên bến dưới thuyền*, «en el muelle, bajo la barca».
+Quien busque algo más antiguo y menos pulido encontrará en el Distrito 8 el **mercado de flores del muelle de Binh Dong**. Allí, a orillas del canal Tau Hu, los cultivadores del delta del Mekong amarran sus barcas y venden directamente desde la cubierta. En 2027, el mercado comienza el 22 de enero y termina justo antes del día de Año Nuevo, el 6 de febrero. Los vecinos llaman a este sistema *trên bến dưới thuyền*, «en el muelle, bajo la barca».
 
 Los árboles de *mai*, los crisantemos y las caléndulas suben al muelle de mano en mano. La venta se apaga la víspera del Tet, cuando los cultivadores quieren volver a casa. Por tradición, el **parque Tao Dan**, cerca del mercado Ben Thanh, acoge también una exposición floral de primavera.
 

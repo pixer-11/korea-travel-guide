@@ -12547,9 +12547,9 @@
   "result": null
  },
  "milan-aespa-synk-compl-xity-world-tour": {
-  "bodyHash": "ce8cd3bdedb3",
+  "bodyHash": "b817f26001e2",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-10T21:59:08.518Z",
+  "at": "2026-12-27T16:08:23.667Z",
   "result": null
  },
  "mexico-city-xg-world-tour-the-core": {
@@ -15294,24 +15294,10 @@
   "result": null
  },
  "london-london-new-year-s-eve-fireworks": {
-  "bodyHash": "764400a0aba9",
+  "bodyHash": "d276182ee85e",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-17T20:54:58.700Z",
-  "result": {
-   "slug": "london-london-new-year-s-eve-fireworks",
-   "category": "event",
-   "region": "London",
-   "prose": [
-    {
-     "type": "invented-specifics",
-     "quote": "the event starts at 8:00pm on December 31"
-    },
-    {
-     "type": "invented-specifics",
-     "quote": "Since 2014 the official viewing areas along both banks have been ticketed"
-    }
-   ]
-  }
+  "at": "2026-12-27T16:08:23.667Z",
+  "result": null
  },
  "macau-triples-world-tour-andless-in-macau": {
   "bodyHash": "736af5eeb3c7",
@@ -15425,9 +15411,9 @@
   }
  },
  "san-fernando-giant-lantern-festival-ligligan-parul": {
-  "bodyHash": "ed128bff9d2e",
+  "bodyHash": "656c12064821",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-12T18:40:14.752Z",
+  "at": "2026-12-27T16:08:23.667Z",
   "result": null
  },
  "siem-reap-jayavarman-vii-festival": {
@@ -16311,9 +16297,9 @@
   }
  },
  "madrid-san-silvestre-vallecana": {
-  "bodyHash": "527824d8b657",
+  "bodyHash": "83e3095d106f",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-17T20:55:16.887Z",
+  "at": "2026-12-27T16:08:23.667Z",
   "result": null
  },
  "macau-2026-so-ji-sub-asia-fanmeeting-tour-soulmate-the-timeless-in-macao": {
@@ -18782,9 +18768,9 @@
   "result": null
  },
  "hong-kong-atp-hong-kong-tennis-open": {
-  "bodyHash": "41a4adfa9933",
+  "bodyHash": "3cbd09e8438e",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-24T21:09:20.089Z",
+  "at": "2026-12-27T16:08:23.667Z",
   "result": null
  },
  "hong-kong-hong-kong-open-badminton": {
@@ -19024,9 +19010,9 @@
   }
  },
  "sapporo-sapporo-snow-festival": {
-  "bodyHash": "c83495b56c9e",
+  "bodyHash": "7a8d3de54e07",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-24T21:09:23.822Z",
+  "at": "2026-12-27T16:08:23.667Z",
   "result": null
  },
  "seoul-seoul-cafe-show": {
@@ -20075,9 +20061,9 @@
   "result": null
  },
  "dubai-dubai-marathon-2027": {
-  "bodyHash": "43f07a779f8d",
+  "bodyHash": "be195ed2ca7e",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-14T18:40:14.021Z",
+  "at": "2026-12-27T16:08:23.667Z",
   "result": null
  },
  "hong-kong-hong-kong-winterfest": {
@@ -20305,9 +20291,9 @@
   "result": null
  },
  "melbourne-australian-open-2027": {
-  "bodyHash": "1661b648e558",
+  "bodyHash": "3ab41eff9dd4",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-24T21:09:46.015Z",
+  "at": "2026-12-27T16:08:23.667Z",
   "result": null
  },
  "melbourne-bts-world-tour-arirang": {
@@ -26052,9 +26038,9 @@
   "result": null
  },
  "dubai-katy-perry-new-year-s-eve-dubai": {
-  "bodyHash": "a404daa9e3a3",
+  "bodyHash": "32488b2bac66",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-14T18:38:24.652Z",
+  "at": "2026-12-27T16:08:23.667Z",
   "result": null
  },
  "bengaluru-bengaluru-midnight-marathon": {
@@ -27940,9 +27926,9 @@
   }
  },
  "ho-chi-minh-city-tet-lunar-new-year-festival": {
-  "bodyHash": "20b208e0c741",
+  "bodyHash": "6dfcf3fac7df",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:38:24.853Z",
+  "at": "2026-12-27T16:08:23.667Z",
   "result": null
  },
  "hwacheon-hwacheon-sancheoneo-ice-festival": {
@@ -28088,9 +28074,9 @@
   "result": null
  },
  "sydney-sydney-new-year-s-eve-fireworks": {
-  "bodyHash": "c3ae2c6ced52",
+  "bodyHash": "febc22448137",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:39:06.057Z",
+  "at": "2026-12-27T16:08:23.667Z",
   "result": null
  },
  "tashkent-lvbel-c5-tashkent-concert": {
@@ -28480,26 +28466,16 @@
   "result": null
  },
  "chiba-countdown-japan-26-27": {
-  "bodyHash": "107041f81103",
+  "bodyHash": "704bd73106ff",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:39:07.347Z",
+  "at": "2026-12-27T16:08:23.667Z",
   "result": null
  },
  "da-nang-da-nang-new-year-countdown-da-nang-concert": {
-  "bodyHash": "c490eb9b1eed",
+  "bodyHash": "bb857b5ea081",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-19T18:40:06.298Z",
-  "result": {
-   "slug": "da-nang-da-nang-new-year-countdown-da-nang-concert",
-   "category": "event",
-   "region": "Da Nang",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "The Han River Bridge, a short walk north along Bach Dang, gives you a second view back across the water toward the dragon."
-    }
-   ]
-  }
+  "at": "2026-12-27T16:08:23.667Z",
+  "result": null
  },
  "assago-cesare-cremonini-concerts-milan": {
   "bodyHash": "74677c56117d",
@@ -29347,20 +29323,10 @@
   "result": null
  },
  "bangkok-amazing-thailand-countdown-2027": {
-  "bodyHash": "9bb403afb610",
+  "bodyHash": "25c3cdb9c3e2",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-12T18:39:30.063Z",
-  "result": {
-   "slug": "bangkok-amazing-thailand-countdown-2027",
-   "category": "event",
-   "region": "Bangkok",
-   "prose": [
-    {
-     "type": "invented-specifics",
-     "quote": "The 2026 edition runs from 27 to 31 December 2026."
-    }
-   ]
-  }
+  "at": "2026-12-27T16:08:23.667Z",
+  "result": null
  },
  "cardiff-k-pop-forever-uk-tour": {
   "bodyHash": "ff500b84011c",
@@ -29651,24 +29617,10 @@
   }
  },
  "singapore-the-kallang-countdown-2027-concert-with-highlight": {
-  "bodyHash": "320d81fcec3b",
+  "bodyHash": "285c434d8b6f",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-28T18:39:01.947Z",
-  "result": {
-   "slug": "singapore-the-kallang-countdown-2027-concert-with-highlight",
-   "category": "event",
-   "region": "Singapore",
-   "prose": [
-    {
-     "type": "invented-specifics",
-     "quote": "On 31 December 2026, the Kallang Countdown"
-    },
-    {
-     "type": "other-glaring",
-     "quote": "That makes it a different night from the crowds packed around Marina Bay."
-    }
-   ]
-  }
+  "at": "2026-12-27T16:08:23.667Z",
+  "result": null
  },
  "singapore-wtt-singapore-smash": {
   "bodyHash": "f41f33c73539",
@@ -30137,9 +30089,9 @@
   "result": null
  },
  "istanbul-m8-world-championship-mobile-legends": {
-  "bodyHash": "65484aa3b3e7",
+  "bodyHash": "3e7d3968b0fb",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-28T18:39:15.538Z",
+  "at": "2026-12-27T16:08:23.667Z",
   "result": null
  },
  "maromme-french-snooker-championship-u18-u21-maromme": {
@@ -30257,9 +30209,9 @@
   "result": null
  },
  "seoul-sung-si-kyung-year-end-concert": {
-  "bodyHash": "ef6ae2a12836",
+  "bodyHash": "7177ed770f5d",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-28T18:39:23.182Z",
+  "at": "2026-12-27T16:08:23.667Z",
   "result": null
  },
  "singapore-hsbc-svns-singapore-rugby-sevens": {
@@ -31489,9 +31441,9 @@
   "result": null
  },
  "macau-leon-lai-robbaba-concert-2027": {
-  "bodyHash": "7b073f0adec3",
+  "bodyHash": "9a85f2acd341",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-26T18:40:45.261Z",
+  "at": "2026-12-27T16:08:23.667Z",
   "result": null
  },
  "macau-max-changmin-live-session-resonance-in-macau": {
@@ -31929,20 +31881,10 @@
   "result": null
  },
  "kuala-lumpur-bigbang-2026-world-tour-kuala-lumpur": {
-  "bodyHash": "76c586ca9f87",
+  "bodyHash": "e6e11484224a",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-26T18:40:47.716Z",
-  "result": {
-   "slug": "kuala-lumpur-bigbang-2026-world-tour-kuala-lumpur",
-   "category": "event",
-   "region": "Kuala Lumpur",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "built for the 1998 Commonwealth Games"
-    }
-   ]
-  }
+  "at": "2026-12-27T16:08:23.667Z",
+  "result": null
  },
  "kuala-lumpur-chinese-new-year-celebrations": {
   "bodyHash": "6d1291ad8c2a",
@@ -33972,9 +33914,9 @@
   "result": null
  },
  "ishigaki-ishigaki-island-marathon": {
-  "bodyHash": "5f8351ec0473",
+  "bodyHash": "4f011b96c9d6",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-26T18:40:01.819Z",
+  "at": "2026-12-27T16:08:23.667Z",
   "result": null
  },
  "melbourne-midsumma-festival": {
@@ -34436,9 +34378,9 @@
   "result": null
  },
  "bangkok-iu-world-tour-concert": {
-  "bodyHash": "ac1e17266872",
+  "bodyHash": "e2fadff15cd2",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-26T18:40:23.387Z",
+  "at": "2026-12-27T16:08:23.667Z",
   "result": null
  },
  "buenos-aires-jack-johnson-in-buenos-aires": {
@@ -34552,9 +34494,9 @@
   }
  },
  "macau-f4-meteor-garden-reunion-world-tour-f-forever-macau": {
-  "bodyHash": "9012ca807832",
+  "bodyHash": "2051b8221db4",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-12T18:39:00.837Z",
+  "at": "2026-12-27T16:08:23.667Z",
   "result": null
  },
  "macau-taeyeon-concert-f-l-y-in-macau": {
@@ -35026,9 +34968,9 @@
   "result": null
  },
  "ras-al-khaimah-raknye-new-year-s-eve-festival": {
-  "bodyHash": "225515c0662a",
+  "bodyHash": "c57a98d4293c",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-12T18:39:05.066Z",
+  "at": "2026-12-27T16:08:23.667Z",
   "result": null
  },
  "singapore-doh-kyung-soo-day-off-tour": {
@@ -36936,9 +36878,9 @@
   "result": null
  },
  "istanbul-aida-garifullina-murat-karahan-new-year-concert": {
-  "bodyHash": "285fa1e6e2cf",
+  "bodyHash": "38261dfccf9b",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-26T18:38:52.658Z",
+  "at": "2026-12-27T16:08:23.667Z",
   "result": null
  },
  "kuala-lumpur-let-s-kiiras-kiiras-1st-kuala-lumpur-fan-concert": {
@@ -37152,20 +37094,10 @@
   "result": null
  },
  "sapporo-algs-2027-championship-apex-legends": {
-  "bodyHash": "9985bff9d740",
+  "bodyHash": "4de9fe0cb6f0",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-26T18:38:54.231Z",
-  "result": {
-   "slug": "sapporo-algs-2027-championship-apex-legends",
-   "category": "event",
-   "region": "Sapporo",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "Both areas sit on the Toho Line, so the ride to Fukuzumi is direct."
-    }
-   ]
-  }
+  "at": "2026-12-27T16:08:23.667Z",
+  "result": null
  },
  "paris-festival-mondial-du-cirque-de-demain": {
   "bodyHash": "5e426ae13c50",
@@ -37681,20 +37613,10 @@
   "result": null
  },
  "chongqing-chongqing-marathon": {
-  "bodyHash": "c6b534585344",
+  "bodyHash": "c0ad0ef4683e",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-26T18:39:17.342Z",
-  "result": {
-   "slug": "chongqing-chongqing-marathon",
-   "category": "event",
-   "region": "Chongqing",
-   "prose": [
-    {
-     "type": "invented-specifics",
-     "quote": "The official competition regulations put the gun at 8:00 am on Sunday, January 10, 2027."
-    }
-   ]
-  }
+  "at": "2026-12-27T16:08:23.667Z",
+  "result": null
  },
  "christchurch-foo-fighters-nz-tour": {
   "bodyHash": "38711a9bd51c",
@@ -38133,9 +38055,9 @@
   "result": null
  },
  "saitama-saitama-marathon": {
-  "bodyHash": "018ff1299eb5",
+  "bodyHash": "abb35cd30571",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-19T18:39:20.847Z",
+  "at": "2026-12-27T16:08:23.667Z",
   "result": null
  },
  "san-diego-san-diego-open-atp-challenger": {
@@ -38265,9 +38187,9 @@
   }
  },
  "tokyo-bruno-mars-the-romantic-tour-in-japan-tokyo-dome": {
-  "bodyHash": "cb0d5de1bdf9",
+  "bodyHash": "59b80e0efb5c",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-19T18:39:23.351Z",
+  "at": "2026-12-27T16:08:23.667Z",
   "result": null
  },
  "sydney-katseye-sydney": {
@@ -38349,9 +38271,9 @@
   "result": null
  },
  "shanghai-wtt-champions-shanghai": {
-  "bodyHash": "98a00bc08ed0",
+  "bodyHash": "da92131a8ca7",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-19T18:39:42.280Z",
+  "at": "2026-12-27T16:08:23.667Z",
   "result": null
  },
  "bocaue-lalala-fest-manila-ft-olivia-dean": {
@@ -38385,9 +38307,9 @@
   "result": null
  },
  "hangzhou-vct-china-kickoff-valorant": {
-  "bodyHash": "cd4a71ed226c",
+  "bodyHash": "e8799b1a6efe",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-26T18:40:24.740Z",
+  "at": "2026-12-27T16:08:23.667Z",
   "result": null
  },
  "paris-marche-de-noel-paris-la-defense": {
@@ -38427,9 +38349,9 @@
   }
  },
  "seoul-fujii-kaze-prema-tour": {
-  "bodyHash": "3bd2692f8c2a",
+  "bodyHash": "91687ba40ab9",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-26T18:40:46.515Z",
+  "at": "2026-12-27T16:08:23.667Z",
   "result": null
  },
  "phuket-edc-thailand-electric-daisy-carnival": {

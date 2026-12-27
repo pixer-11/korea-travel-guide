@@ -31,7 +31,7 @@ gallery:
 tags:
   - singapore
   - event
-quickAnswer: The Kallang Countdown 2027 Concert with Highlight takes place on 31 December 2026 at Stadium Roar in Kallang, Singapore, with the K-pop group headlining the New Year's Eve show. Mimifly, Yung Raja, Sobs and The Freshman complete the bill. Stadium MRT on the Circle Line is the closest station, and tickets are sold through BookMyShow Singapore.
+quickAnswer: The Kallang Countdown 2027 Concert with Highlight takes place on 31 December 2026 at Stadium Roar in Kallang, Singapore, with the K-pop group headlining the New Year's Eve show. Mimifly, Yung Raja, Sobs and The Freshman are also on the bill. Stadium MRT on the Circle Line is the closest station, and tickets are sold through BookMyShow Singapore.
 faq:
   - q: When and where is the Kallang Countdown 2027 Concert with Highlight?
     a: It takes place on 31 December 2026, New Year's Eve, at Stadium Roar in The Kallang, the sports precinct around Singapore's National Stadium. Entry starts at 7.30pm.
@@ -51,7 +51,7 @@ eventOrganizer:
   url: https://www.thekallang.com.sg
 eventOffers:
   url: https://bookmyshow.sg/en/e/TKC2027C
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-28'
 ---
 
 ## A K-pop New Year at the Kallang waterfront
@@ -82,9 +82,9 @@ Taxis and ride-hailing cars are a hard sell on New Year's Eve. Roads around the 
 
 ## Tickets, entry and what to expect inside
 
-BookMyShow Singapore sells the tickets, up to four per account, and you show them on your phone at the gate. The Kallang warns that anyone with a resold ticket will be turned away. Everyone stands, and children under 12 or anyone shorter than 1.2 metres can't go in. There is no re-entry, so stay inside once you have found a spot you like.
+BookMyShow Singapore sells the tickets, up to four per account, and you show them on your phone at the gate. The Kallang warns that anyone with a resold ticket will be turned away. Everyone stands, and children under 12 or anyone shorter than 1.2 metres can't go in. For safety reasons the organiser doesn't admit wheelchair users or people on crutches to the standing pens either. There is no re-entry, so stay inside once you have found a spot you like.
 
-Be inside by 11.45pm at the latest. Bags are checked at the gate, and anything larger than 35 x 20 x 30 cm is refused. So are outside food and drink, umbrellas that don't fold, professional cameras, selfie sticks and fan boards bigger than A3. Water bottles must be empty. Each ticket comes with water, a lightstick and a poncho, which you collect after the bag check.
+Be inside by 11.45pm at the latest. Bags are checked at the gate, and anything larger than 35 x 20 x 30 cm is refused. So are outside food and drink, umbrellas that don't fold, professional cameras, action cameras, clip-on zoom lenses for phones, selfie sticks and fan boards bigger than A3. Water bottles must be empty. Each ticket comes with water, a lightstick and a poncho, which you collect after the bag check.
 
 December falls in Singapore's northeast monsoon season. Short, heavy downpours are common, and the air stays warm and humid after dark. An open-air crowd that size holds the heat.
 

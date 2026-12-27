@@ -10,8 +10,8 @@ eventEndDate: '2027-01-24'
 eventRecurring: false
 eventVenue: Galaxy Arena
 eventOrganizer:
-  name: Galaxy Macau
-  url: https://www.galaxymacau.com/ticketing/event-list/
+  name: TOPTOP, TOP FLAGSHIP
+  url: https://www.galaxymacau.com/offers/entertainment/leon-lai-robbaba-concert-2027-macau/
 eventOffers:
   url: https://www.galaxymacau.com/ticketing/event-list/
 eventPerformer:
@@ -36,12 +36,12 @@ gallery:
 tags:
   - macau
   - event
-quickAnswer: The Leon Lai ROBBABA Concert 2027 plays Galaxy Arena at Galaxy Macau in Cotai, Macau, on Saturday 23 and Sunday 24 January 2027. Galaxy Macau is the organiser, and it publishes tickets, show details and seating on its ticketing page at galaxymacau.com. The show is a pirate-themed "musical treasure hunt" stage production, and it is the closest thing to a weekend trip that the Cantopop calendar offers that January.
+quickAnswer: The Leon Lai ROBBABA Concert 2027 plays Galaxy Arena at Galaxy Macau in Cotai, Macau, on Saturday 23 and Sunday 24 January 2027. Both shows start at 8pm. Galaxy Ticketing, Damai, Maoyan and Trip.com sell the tickets, and children need one too. The show is a pirate-themed "musical treasure hunt" stage production. Suitcases aren't allowed into the arena.
 faq:
   - q: When and where is the Leon Lai ROBBABA Concert 2027?
-    a: It takes place on Saturday 23 and Sunday 24 January 2027 at Galaxy Arena, inside the Galaxy Macau resort in Cotai, Macau.
+    a: It takes place on Saturday 23 and Sunday 24 January 2027, at 8pm each night, at Galaxy Arena, inside the Galaxy Macau resort in Cotai, Macau.
   - q: Where are tickets for ROBBABA sold?
-    a: Galaxy Macau is the organiser. Its ticketing page at galaxymacau.com/ticketing/event-list/ lists the event, the ticket links and the seating information.
+    a: Galaxy Ticketing, Damai, Maoyan and Trip.com are the official sellers, and general sales opened on 14 December 2026. Everyone needs a ticket, children of any age included.
   - q: How do I get to Galaxy Arena from Hong Kong?
     a: Most visitors take a ferry to the Outer Harbour or Taipa ferry terminal, or a cross-border bus over the Hong Kong–Zhuhai–Macau Bridge. From there, Cotai resort shuttle buses or a taxi take you to Galaxy Macau.
   - q: What kind of show is ROBBABA?
@@ -51,7 +51,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-09'
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-28'
 ---
 
 ## A pirate ship for a Heavenly King
@@ -62,9 +62,9 @@ That is a big change for a singer people remember for slow ballads and a calm st
 
 ## Two nights at Galaxy Arena
 
-The concert runs on two nights: **Saturday 23 January** and **Sunday 24 January 2027**. Both shows are at **Galaxy Arena**, the indoor arena inside the Galaxy Macau resort on the Cotai Strip.
+The concert runs on two nights, **Saturday 23 January** and **Sunday 24 January 2027**, and starts at 8pm each time. Both shows are at **Galaxy Arena**, the indoor arena inside the Galaxy Macau resort on the Cotai Strip.
 
-Galaxy Macau is the organiser and the box office. Its ticketing page, galaxymacau.com/ticketing/event-list/, lists the event and links to tickets. The ticketing page also lists seating plans and show times.
+TOPTOP and TOP FLAGSHIP organise the concert. Galaxy Ticketing, Damai, Maoyan and Trip.com are the official sellers, and general sales opened on 14 December 2026. Galaxy's own page, galaxymacau.com/ticketing/event-list/, also has the seating plan.
 
 A weekend date suits the crowd. Fans from Hong Kong, Guangdong and further afield usually make a short break of it, staying one or two nights in Cotai.
 
@@ -91,7 +91,9 @@ That changes how the evening goes. Fans usually eat dinner in the resort, then d
 A Hong Kong arena concert has its own rhythm, and Macau's follows the same rules.
 
 - **Sing along.** Cantonese audiences sing the choruses of the classics, often louder than the band. You don't need the lyrics: the person next to you has them.
-- **Light sticks and banners** are part of the culture. Fan groups often hand out matching items before the show.
+- **Light sticks** are part of the culture, and fan groups often hand out matching items before the show. Banners need the arena's permission.
+- **Bags:** leave your luggage at the hotel. The arena refuses suitcases of any size, any bag bigger than 50 × 50 × 25 cm, and food or drink from outside, water included.
+- **Stepping out:** not every show allows it. If yours does, have your ticket scanned at the marked exit, or you won't get back in.
 - **Paying:** the Macau pataca is the local currency, but Hong Kong dollars are accepted almost everywhere in Cotai. Cards and mobile wallets work across the resort.
 - **Language:** Cantonese is the language of the stage and of most of the crowd. Resort staff also speak Mandarin and English.
 - **The encore:** experienced concertgoers stay put until the house lights come on. Hong Kong shows are known for long encores, and leaving at the first bow is a common mistake.

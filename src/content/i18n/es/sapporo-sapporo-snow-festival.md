@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: sapporo-sapporo-snow-festival
-srcHash: 'c10bffb84291'
+srcHash: '5cab98b34d35'
 title: 'Festival de la Nieve de Sapporo: fechas, entradas y recintos (Sapporo)'
-description: 'Del 4 al 11 de febrero de 2027, el centro de Sapporo acoge la 77.ª edición del Festival de la Nieve, con esculturas de nieve y de hielo repartidas en tres recintos: el parque Odori, Susukino y Tsudome.'
-quickAnswer: 'Del 4 al 11 de febrero de 2027, el centro de Sapporo acoge la 77.ª edición del Festival de la Nieve, con esculturas de nieve y de hielo repartidas en tres recintos: el parque Odori, Susukino y Tsudome. Odori y Susukino están al aire libre y se recorren sin entrada. Lo habitual es dedicar una velada a Odori y Susukino y reservar Tsudome para una visita de día, sobre todo si se viaja con niños.'
+description: 'Del 4 al 11 de febrero de 2027, Sapporo acoge la 77.ª edición del Festival de la Nieve, con esculturas de nieve y de hielo repartidas en tres recintos: el parque Odori, Susukino y Tsudome.'
+quickAnswer: 'Del 4 al 11 de febrero de 2027, Sapporo acoge la 77.ª edición del Festival de la Nieve, con esculturas de nieve y de hielo repartidas en tres recintos: el parque Odori, Susukino y Tsudome. Odori y Susukino están al aire libre y se recorren sin entrada. Las esculturas se iluminan hasta las 22:00 en Odori y hasta las 23:00 en Susukino, salvo la última noche, cuando en ambos se apagan a las 22:00. Tsudome abre de 10:00 a 16:00. Lo habitual es dedicar una velada a Odori y Susukino y reservar Tsudome para una visita de día, sobre todo si se viaja con niños.'
 faq:
   - q: ¿Cuándo se celebra el Festival de la Nieve de Sapporo de 2027?
-    a: Las fechas de la 77.ª edición son del 4 al 11 de febrero de 2027 y la sede está en el centro de Sapporo, repartida entre el parque Odori, Susukino y Tsudome.
+    a: Las fechas de la 77.ª edición son del 4 al 11 de febrero de 2027 y el festival se reparte entre el parque Odori, Susukino y Tsudome.
   - q: ¿Hace falta entrada para ver las esculturas?
     a: No. Las esculturas de Odori y Susukino se encuentran en un parque y en calles públicas, por lo que se puede pasear entre ellas sin entrada. En la web oficial del festival figuran los planos de los recintos y las actividades de pago, si las hay.
   - q: ¿Cómo se llega al festival desde la estación de Sapporo?
@@ -20,7 +20,7 @@ faq:
 
 Durante casi todo el año, el parque Odori es una larga franja de césped, parterres y fuentes encajada entre dos calzadas. Desde la Torre de Televisión de Sapporo se extiende hacia el oeste a lo largo de aproximadamente 1,5 kilómetros. Del 4 al 11 de febrero de 2027, sin embargo, sus manzanas se llenarán de edificios de nieve de varios pisos de altura, escenas talladas y obras más modestas firmadas por equipos aficionados.
 
-La 77.ª edición del Festival de la Nieve de Sapporo ocupa tres recintos del centro de la ciudad: el parque Odori, Susukino y Tsudome.
+La 77.ª edición del Festival de la Nieve de Sapporo ocupa tres recintos: el parque Odori, Susukino y Tsudome.
 
 ## Fechas, recintos y qué incluye la entrada
 
@@ -30,7 +30,7 @@ Esta 77.ª edición empieza el jueves 4 de febrero y termina el jueves 11 de feb
 - **Susukino**: en las calles del barrio de ocio nocturno de Sapporo se exponen esculturas de hielo.
 - **Tsudome**: situado en el distrito de Higashi-ku, combina espacios cubiertos y al aire libre dedicados a los juegos en la nieve.
 
-Como Odori es un parque público y Susukino se compone de calles públicas, ambos se recorren libremente y sin entrada. En la web oficial del festival se publican las fechas, los planos de los recintos y las actividades de pago de cada edición.
+Como Odori es un parque público y Susukino se compone de calles públicas, ambos se recorren libremente y sin entrada. En la web oficial del festival se publican las fechas, los planos de los recintos y las actividades de pago de cada edición. Las esculturas se iluminan hasta las 22:00 en Odori y hasta las 23:00 en Susukino, salvo la última noche, cuando en Susukino también se apagan las luces a las 22:00. Tsudome abre de 10:00 a 16:00, aunque los días de mayor afluencia los toboganes pueden dejar de admitir visitantes antes del cierre.
 
 ## De seis estatuas en 1950 a la actualidad
 
@@ -82,11 +82,11 @@ Los fotógrafos que quieren captar las grandes esculturas sin gente delante suel
 
 La mayoría de los visitantes internacionales aterriza en el aeropuerto de Nuevo Chitose (New Chitose Airport). Desde allí, el tren Rapid Airport de JR llega a la estación de Sapporo en unos 40 minutos. Odori queda a un breve paseo hacia el sur desde la estación, ya sea por la superficie o por Chi-Ka-Ho.
 
-El nudo principal es la estación de Odori, donde paran las líneas Namboku, Tōzai y Tōhō. Cada recinto está a una o dos paradas:
+El nudo principal es la estación de Odori, donde paran las líneas Namboku, Tōzai y Tōhō. Susukino queda a una parada, pero el trayecto hasta Tsudome es más largo:
 
 - **Parque Odori**: estación de Odori; el extremo de la Torre de Televisión también queda cerca de Bus Center-mae, en la línea Tōzai.
 - **Susukino**: estación de Susukino (línea Namboku), una parada al sur de Odori, o bien 10 minutos a pie.
-- **Tsudome**: estación de Sakaemachi (línea Tōhō) y, desde allí, a pie hasta la cúpula.
+- **Tsudome**: siete paradas hacia el norte en la línea Tōhō hasta la estación de Sakaemachi y, desde allí, unos 15 minutos a pie.
 
 Durante la semana del festival, las habitaciones de hotel cerca de Odori, Susukino y la estación de Sapporo están muy solicitadas, por lo que los visitantes suelen reservarlas con meses de antelación. Algunos prefieren alojarse más lejos, junto a alguna línea de metro, y desplazarse desde allí.
 

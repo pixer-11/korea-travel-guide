@@ -1,6 +1,6 @@
 ---
 title: 'aespa SYNK: COMPLÆXITY World Tour: Dates, Tickets & Venue (Milan)'
-description: 'The aespa SYNK: COMPLÆXITY World Tour plays Milan on January 29, 2027, at the Unipol Dome in Santa Giulia, and tickets for that 2027 night are for the group''s first-ever show in Italy.'
+description: 'The aespa SYNK: COMPLÆXITY World Tour plays Milan on January 29, 2027, at 8pm, at the Unipol Dome in Santa Giulia. It is the group''s first-ever show in Italy.'
 country: Italy
 region: Milan
 category: event
@@ -32,12 +32,12 @@ gallery: []
 tags:
   - milan
   - event
-quickAnswer: 'The aespa SYNK: COMPLÆXITY World Tour plays Milan on January 29, 2027, at the Unipol Dome in Santa Giulia, and tickets for that 2027 night are for the group''s first-ever show in Italy. Take the yellow M3 metro line or a train to Milano Rogoredo, then catch the event shuttle or walk about 25 minutes to the arena.'
+quickAnswer: 'The aespa SYNK: COMPLÆXITY World Tour plays Milan on Friday, January 29, 2027, at 8pm, at the Unipol Dome in Santa Giulia. It is the group''s first-ever show in Italy, and Ticketmaster and TicketOne are the official sellers. Take the yellow M3 metro line or a train to Milano Rogoredo, then catch the event shuttle or walk about 25 minutes to the arena.'
 faq:
   - q: When and where is aespa's Milan concert?
-    a: On January 29, 2027, at the Unipol Dome in the Santa Giulia district of south-east Milan, next to Rogoredo. It is the group's first-ever show in Italy.
+    a: On Friday, January 29, 2027, at 8pm, at the Unipol Dome in the Santa Giulia district of south-east Milan, next to Rogoredo. It is the group's first-ever show in Italy.
   - q: How do I get to the Unipol Dome by public transport?
-    a: Take the M3 yellow metro line to Rogoredo FS, which runs direct from Milano Centrale and Duomo. Frecciarossa, Italo and suburban S-line trains also stop at Milano Rogoredo, about a 25-minute walk from the arena.
+    a: Take the M3 yellow metro line, which runs direct from Milano Centrale and Duomo, to Rogoredo FS. Frecciarossa, Italo and suburban S-line trains also stop at Milano Rogoredo, about a 25-minute walk from the arena.
   - q: What is the Unipol Dome like?
     a: It is a new arena of roughly 16,000 capacity, built as the ice hockey venue for the Milano Cortina 2026 Winter Olympics. Tiered seating surrounds a flat central floor.
   - q: What's the weather like for a late-January concert in Milan?
@@ -47,12 +47,12 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-28'
 ---
 
 ## Italy's first aespa night
 
-aespa's first show in Italy is on January 29, 2027. The SYNK: COMPLÆXITY world tour brings SM Entertainment's four-member group (Karina, Giselle, Winter and Ningning) to Milan's Unipol Dome for that single date. A debut country tends to draw MY, the fandom, from well beyond Lombardy. Expect fans in from Turin, Bologna, Rome and across the Swiss border.
+aespa's first show in Italy is on January 29, 2027, at 8pm. The SYNK: COMPLÆXITY world tour brings SM Entertainment's four-member group (Karina, Giselle, Winter and Ningning) to Milan's Unipol Dome for that single date. A debut country tends to draw MY, the fandom, from well beyond Lombardy. Expect fans in from Turin, Bologna, Rome and across the Swiss border.
 
 ## The arena at Santa Giulia
 
@@ -79,6 +79,7 @@ European K-pop shows have their own routine, and this one follows it.
 - **Fanchants:** attendees learn the official fanchants for the singles in advance. Expect the room to shout member names on cue during "Next Level", "Savage" and "Supernova".
 - **Freebies:** fans hand out free photocards, stickers and printed slogan banners outside before doors. Trading is friendly, and people usually take one and say thanks.
 - **Merch:** the official merchandise stands draw the longest outdoor queues of the day. They are often busier than the entry lines.
-- **Weather:** late-January evenings in Milan hover near freezing, and Po Valley fog is common. Fans queuing outside layer up and carry a bag small enough for arena security.
+- **Weather:** late-January evenings in Milan hover near freezing, and Po Valley fog is common. Fans queuing outside layer up.
+- **Bags:** nothing bigger than A4 size gets in, and the arena's list of banned items includes backpacks, so bring a small shoulder bag. Food and drink from outside aren't allowed either.
 
-When the show ends, roughly 16,000 people head for Rogoredo at once. The M3 platforms are the pinch point. If you're heading back to the centre on the M3, allow about 25 minutes to walk to Rogoredo.
+When the show ends, roughly 16,000 people head for Rogoredo at once. The M3 platforms are the pinch point. The line runs later on event nights, and the last train towards Comasina, the direction of the city centre, leaves at 12:26am. If you're heading back to the centre on the M3, allow about 25 minutes to walk to Rogoredo.

@@ -1,6 +1,6 @@
 ---
 title: 'Countdown Japan 26/27: Dates, Tickets & Venue (Chiba)'
-description: Countdown Japan 26/27 takes place at Makuhari Messe in Chiba on December 26–31, 2026, with no show on December 28, giving five festival days and 179 acts.
+description: Countdown Japan 26/27 is at Makuhari Messe in Chiba on December 26, 27, 29, 30 and 31, 2026, with 179 acts. Every ticket sold out in November.
 country: Japan
 region: Chiba
 category: event
@@ -27,16 +27,16 @@ gallery: []
 tags:
   - chiba
   - event
-quickAnswer: Countdown Japan 26/27 takes place at Makuhari Messe in Chiba on December 26–31, 2026, with no show on December 28, giving five festival days and 179 acts. It ends on New Year's Eve. The venue is a short walk from Kaihin-Makuhari Station on the JR Keiyo Line, about half an hour from Tokyo Station, and the organiser posts tickets and timetables on its official site.
+quickAnswer: Countdown Japan 26/27 runs at Makuhari Messe in Chiba on December 26–31, 2026, with no show on December 28. That makes five festival days and 179 acts. The last day runs until 5am on January 1. Every ticket sold out in November, and there are no door sales. The venue is a short walk from Kaihin-Makuhari Station on the JR Keiyo Line, about half an hour from Tokyo Station.
 faq:
   - q: When is Countdown Japan 26/27?
-    a: It runs on December 26, 27, 29, 30 and 31, 2026. There is no show on December 28. The final day, December 31, runs to midnight on New Year's Eve.
+    a: It runs on December 26, 27, 29, 30 and 31, 2026. There is no show on December 28. On the first four days the doors open at 9:30am and the music runs from noon to about 8:40pm. On December 31 the doors open at 12:30pm and the music runs from 3:40pm until 5am on January 1.
   - q: Where is Countdown Japan 26/27 held?
     a: At Makuhari Messe in the Makuhari Shintoshin district of Mihama Ward, Chiba. The festival is entirely indoors, inside the convention centre's exhibition halls.
   - q: How do I get to Makuhari Messe from Tokyo?
     a: Take the JR Keiyo Line from Tokyo Station to Kaihin-Makuhari Station, which takes about 30 minutes. The halls are a 5–10 minute walk from the station. The Keiyo Line platforms at Tokyo Station are a long underground walk from the main concourse.
-  - q: Where are tickets and the lineup published?
-    a: The organiser, rockin'on, has dates, the day-by-day lineup, timetables and ticket information on the official Countdown Japan site. Prices are listed there too.
+  - q: Are there still tickets, and where is the lineup published?
+    a: Every ticket sold out in November, the official resale closed in December, and there are no door sales. The organiser, rockin'on, publishes the day-by-day lineup and the timetables on the official Countdown Japan site.
   - q: What are the rules inside the festival?
     a: Diving, crowd-surfing and moshing are banned. Filming performances is normally not allowed. Rubbish goes to sorting stations, and most attendees leave their coats in the cloakroom for the day.
 aiGenerated: true
@@ -44,6 +44,7 @@ draft: false
 eventVerifiedOn: '2026-12-23'
 eventOffers:
   url: https://countdown-japan.musicinjapan.com/
+updatedDate: '2026-12-28'
 ---
 
 ## Five days, one rest day, 179 acts
@@ -74,17 +75,17 @@ The walk from the station takes you past the office towers and hotels of the Mak
 
 ## Midnight on the 31st
 
-The 31st is the day the festival is named for. December 31 is the closing day, and its schedule runs up to midnight. The headline acts at that point count the hall into the new year.
+The 31st is the day the festival is named for. The acts on stage at midnight count the hall into the new year, and the music then carries on until 5am. Under-18s need a parent or guardian with them that day, or the organiser's signed consent form.
 
 The day off on the 28th is easy to miss, and it catches people buying a run of tickets in date order. The 26th and 27th make a weekend-style pair. The 29th, 30th and 31st run straight into New Year.
 
-After midnight on the 31st the trains are the main concern. Railways in the Tokyo area often add late or overnight services on New Year's Eve. The schedules change from year to year, though, so many attendees who stay to the end book a room nearby instead.
+After midnight on the 31st the trains are the main concern. The JR Keiyo Line and the Keisei Chiba Line don't run through the night. Special buses go from the Messe's central rotary to Makuhari-Hongo Station between 12:10am and 2:45am, leaving as they fill up, and the last ones may not have room for everyone. The local trains there run all night, but towards Tokyo there is a gap of about two hours between 1:14am and 3:15am. Many people stay until the end at 5am or book a room nearby.
 
-## Tickets, wristbands and where to find them
+## Tickets and entry checks
 
-The festival is run by rockin'on, the Japanese music publisher that also produces Rock in Japan Festival. Dates, the lineup by day, timetables and ticket information are on the organiser's official Countdown Japan site. Tickets are sold for a single day or for several days.
+The festival is run by rockin'on, the Japanese music publisher that also produces Rock in Japan Festival. Dates, the lineup by day, timetables and ticket information are on the organiser's official Countdown Japan site. Every ticket sold out in November, and there are no door sales.
 
-On the day, tickets are usually exchanged for a wristband at the entrance. You wear it for the whole visit and it gets you back in. Ticket prices and the sales channels are listed on the official site.
+Tickets are electronic. Bring your original photo ID, because copies and pictures of it are not accepted. If you leave the halls and come back, staff check your ticket and your face again. The areas right in front of the stages are only for people who won a place for that act in an advance draw.
 
 ## Festival manners inside the halls
 

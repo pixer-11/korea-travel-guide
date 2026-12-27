@@ -25,12 +25,12 @@ gallery: []
 tags:
   - seoul
   - event
-quickAnswer: Fujii Kaze Prema Tour plays Gocheok Sky Dome in Guro-gu, Seoul, on January 9, 2027, with ticket links and tour dates kept on Fujii Kaze's official site. The dome is a short walk from Guil Station on Seoul Subway Line 1, and the show is indoors, so the January cold is only a problem in the queues outside.
+quickAnswer: Fujii Kaze Prema Tour plays Gocheok Sky Dome in Guro-gu, Seoul, on January 9, 2027. Doors open at 4:30pm and the show starts at 6pm. Glow sticks, fan signs and anything that gives off light or sound are banned. The dome is a short walk from Guil Station on Seoul Subway Line 1, and the show is indoors, so the January cold is only a problem in the queues outside.
 faq:
   - q: When and where does the Fujii Kaze Prema Tour play in Seoul?
-    a: It plays Gocheok Sky Dome in Guro-gu, Seoul, on January 9, 2027.
+    a: It plays Gocheok Sky Dome in Guro-gu, Seoul, on Saturday, January 9, 2027. Doors open at 4:30pm and the show starts at 6pm.
   - q: Where are tickets for the Seoul show listed?
-    a: Ticket links and tour dates for the Prema tour are on Fujii Kaze's official site. Korean ticketing often ties tickets to the buyer's ID, so international fans usually bring their passport to the venue.
+    a: Fujii Kaze's official tour page links to Melon Ticket, which sells the Seoul show. Korean ticketing often ties tickets to the buyer's ID, so international fans usually bring their passport to the venue.
   - q: What is the nearest subway station to Gocheok Sky Dome?
     a: Guil Station on Seoul Subway Line 1 is closest. Walk straight ahead from Exit 2 for about three minutes to reach the dome. Gaebong Station, also on Line 1, is another walkable option.
   - q: Will the January weather affect the concert?
@@ -43,12 +43,12 @@ eventVerifiedOn: '2026-12-06'
 eventOrganizer:
   name: AEG Presents Asia
   url: https://asia.aegpresents.com/
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-28'
 ---
 
 ## One night, one dome, one piano
 
-The Seoul date is January 9, 2027. Fujii Kaze brings his Prema tour to Gocheok Sky Dome, the covered baseball stadium in southwest Seoul. It is a big room for an artist whose career began with a camera pointed at a piano in rural Okayama.
+The Seoul date is January 9, 2027, with doors at 4:30pm and the show at 6pm. Fujii Kaze brings his Prema tour to Gocheok Sky Dome, the covered baseball stadium in southwest Seoul. It is a big room for an artist whose career began with a camera pointed at a piano in rural Okayama.
 
 That history matters for what you hear. Kaze built his following on YouTube covers, playing piano and singing in his local Okayama dialect. "Shinunoga E-Wa" later travelled far beyond Japan through short-video apps, which is a large part of why a Japanese-language act fills a stadium in Korea.
 
@@ -64,7 +64,7 @@ Kaze's official site is where tour details and ticketing links live.
 
 Gocheok Sky Dome is South Korea's first domed baseball stadium. In the season it is home to the Kiwoom Heroes. It stands beside the Anyangcheon stream in Guro-gu, and its pale curved roof is easy to spot from the elevated tracks of Line 1.
 
-Inside, the bowl is steep and enclosed. Concert staging usually goes at one end of the former playing field, with floor seating on the turf area and tiered seats rising around it. Because the roof is fixed, sound stays in the building and the weather never stops the show.
+Inside, the bowl is steep and enclosed. Concert staging usually goes at one end of the playing field, with floor seating on the turf area and tiered seats rising around it. Because the roof is fixed, sound stays in the building and the weather never stops the show.
 
 For seating:
 - **Floor sections** are closest to the stage but flat, so sightlines depend on height.
@@ -88,6 +88,7 @@ Seoul in January is regularly below freezing. People in the outdoor queues dress
 A few habits worth knowing:
 - **ID**: Korean concert ticketing often matches tickets to the buyer's identity. Foreign fans usually carry their passport.
 - **Phones**: rules on filming are set by the artist's team. Venue staff enforce whatever is announced on the night.
+- **Leave at home**: glow sticks, fan signs and anything that gives off light or sound are banned on this tour.
 - **Fan culture**: Korean crowds sing along, cheer loudly between songs and stay quiet during ballads. The quiet piano numbers usually get the most respect in the room.
 - **Food**: convenience stores near Guil Station handle snacks and drinks before the show. The streets just outside the dome have few sit-down options.
 

@@ -29,7 +29,7 @@ gallery:
 tags:
   - ho chi minh city
   - event
-quickAnswer: 'Tet (Lunar New Year) Festival in Ho Chi Minh City runs February 4–10, 2027 as a national holiday, and New Year''s Day falls on February 6. There are no tickets: the main venues are free public spaces such as Nguyen Hue Flower Street in central District 1, the riverside flower market at Binh Dong wharf and the city''s pagodas. The week brings the midnight fireworks, crowds of families taking photos and many shops shut for the first days of the year.'
+quickAnswer: 'Tet (Lunar New Year) Festival in Ho Chi Minh City runs February 4–10, 2027 as a national holiday, and New Year''s Day falls on February 6. There are no tickets: the main venues are free public spaces. Nguyen Hue Flower Street in central District 1 is open from the evening of February 2 to February 10, and the boat flower market at Binh Dong wharf runs until just before New Year''s Day. The week brings the midnight fireworks, crowds of families taking photos and many shops shut for the first days of the year.'
 faq:
   - q: When is Tet 2027 in Ho Chi Minh City?
     a: The national holiday runs from February 4 to February 10, 2027. Lunar New Year's Day (Mùng Một) is February 6, and New Year's Eve, with its midnight fireworks, is the night of February 5.
@@ -44,6 +44,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+updatedDate: '2026-12-28'
 ---
 
 ## The week the city turns yellow
@@ -66,9 +67,9 @@ The week has a shape that most families follow:
 
 ## Nguyen Hue Flower Street and the Binh Dong boats
 
-Two places carry the Tet feeling in this city. In recent years, **Nguyen Hue Flower Street** (Đường hoa Nguyễn Huệ) has been laid out along the pedestrian boulevard that runs from the riverfront to the colonial-era City Hall. It fills with flower installations, lanterns and large figures of the year's zodiac animal. Families in *áo dài* come to pose for photos, and in the evenings the boulevard is shoulder to shoulder.
+Two places carry the Tet feeling in this city. **Nguyen Hue Flower Street** (Đường hoa Nguyễn Huệ) opens at 7pm on February 2 and closes at 9pm on February 10, 2027. It is laid out along the pedestrian boulevard that runs from the riverfront towards the colonial-era City Hall, and it fills with flower installations, lanterns and large figures of the year's zodiac animal. Families in *áo dài* come to pose for photos, and in the evenings the boulevard is shoulder to shoulder.
 
-For something older and rougher, go to the **Binh Dong wharf flower market** in District 8. There, along the Tau Hu canal, growers from the Mekong Delta moor their boats and sell straight from the deck. Locals call the arrangement *trên bến dưới thuyền*, "on the wharf, under the boat".
+For something older and rougher, go to the **Binh Dong wharf flower market** in District 8. There, along the Tau Hu canal, growers from the Mekong Delta moor their boats and sell straight from the deck. In 2027 the market starts on January 22 and ends just before New Year's Day, February 6. Locals call the arrangement *trên bến dưới thuyền*, "on the wharf, under the boat".
 
 Mai trees, chrysanthemums and marigolds are passed hand to hand up onto the quay. Selling winds down on the eve of Tet, when growers want to get home. **Tao Dan Park**, near Ben Thanh Market, also traditionally hosts a spring flower show.
 

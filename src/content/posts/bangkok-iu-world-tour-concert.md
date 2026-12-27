@@ -26,31 +26,31 @@ gallery: []
 tags:
   - bangkok
   - event
-quickAnswer: The IU World Tour Concert in Bangkok has two dates, January 16 and 17, 2027, and the venue for both nights is Rajamangala National Stadium in Hua Mak, eastern Bangkok. Tickets and seating plans come from the tour's promoter and its official ticketing partner, which publish the prices. Fans usually travel to the stadium by Airport Rail Link plus a short taxi or Grab ride, because no rail station is right at the gates.
+quickAnswer: The IU World Tour Concert in Bangkok has two dates, January 16 and 17, 2027, and the venue for both nights is Rajamangala National Stadium in Hua Mak, eastern Bangkok. Both shows start at 7pm, and every zone is seated, the pitch included. AllTicket is the official seller. Visitors should buy on its website, because the counters at 7-Eleven ask for a Thai ID card. Fans usually travel to the stadium by Airport Rail Link plus a short taxi or Grab ride, because no rail station is right at the gates.
 faq:
   - q: What are the dates and venue for the IU World Tour Concert in Bangkok?
-    a: The Bangkok dates are January 16 and 17, 2027. The venue for both nights is Rajamangala National Stadium in Hua Mak, Bang Kapi district, eastern Bangkok.
+    a: The Bangkok dates are January 16 and 17, 2027, at 7pm each night. The venue for both nights is Rajamangala National Stadium in Hua Mak, Bang Kapi district, eastern Bangkok.
   - q: How do I get to Rajamangala National Stadium?
     a: Most fans take the Airport Rail Link to Ramkhamhaeng or Hua Mak station. From there they cover the last few kilometres by taxi, Grab, Bolt or motorbike taxi. Driving all the way from central Bangkok usually means heavy traffic on Ramkhamhaeng Road on concert nights.
   - q: Where are IU Bangkok tickets and seating plans published?
-    a: The tour's promoter and its authorised Thai ticketing partner publish the zone map, the prices and the entry rules. Buying through those official channels is the reliable way to avoid fake or reused QR codes from social media resellers.
+    a: On AllTicket, the official seller, which has the zone map and the prices. Buy online, because the counters at 7-Eleven ask for a Thai ID card. Sticking to the official seller is the reliable way to avoid fake or reused QR codes from social media resellers.
   - q: What is the weather like for a January concert at Rajamangala?
     a: January is Bangkok's cool, dry season. Evenings are warm rather than humid and rain is uncommon. Rajamangala is an open-air stadium, so many fans carry a light layer for late in the show.
   - q: How do people get home after the concert?
     a: The roads around the stadium jam once the crowd leaves. Fans often walk toward Ramkhamhaeng Road before ordering a car, take a motorbike taxi to a rail station, or wait near the food stalls until the first rush thins out.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-28'
 ---
 ## Two nights in Hua Mak
 
-IU's 2027 World Tour has two Bangkok dates. They are January 16 and 17, 2027, and both shows are at Rajamangala National Stadium, Thailand's largest stadium. That makes this a stadium show, not an arena one. Expect a crowd in the tens of thousands, a stage at one end of a football pitch and an open sky above it.
+IU's 2027 World Tour has two Bangkok dates. They are January 16 and 17, 2027, at 7pm each night, and both shows are at Rajamangala National Stadium, Thailand's largest stadium. That makes this a stadium show, not an arena one. Expect a crowd in the tens of thousands, a stage at one end of a football pitch and an open sky above it.
 
 IU is Lee Ji-eun, the singer-songwriter who debuted in 2008. She is behind "Good Day", "Palette", "Blueming" and "Love wins all". Many Thai fans also know her from dramas such as *Hotel del Luna* and *My Mister*. Her fandom calls itself UAENA, and you will see the name on banners, shirts and handmade signs all around the stadium.
 
 ## Rajamangala: the concrete bowl
 
-The stadium was built for the 1998 Asian Games. It is a big oval of concrete stands around a pitch, with a roof over parts of the upper tiers. For concerts, standing and floor seats go onto the pitch, and the stands rise steeply around them.
+The stadium was built for the 1998 Asian Games. It is a big oval of concrete stands around a pitch, with a roof over parts of the upper tiers. For these concerts every zone is seated, the pitch included, and the stands rise steeply around it.
 
 Thai fans usually call it "Raja". The sightlines change a lot from one section to the next:
 
@@ -75,11 +75,11 @@ A few landmarks help when you're telling a driver where to go:
 
 ## Tickets, zones and where the details live
 
-Ticket prices, the zone map and any per-person purchase limits all come from the tour's promoter and its official ticketing partner. For big K-pop shows in Bangkok, sales usually happen online through one authorised Thai ticketing platform. Seats are allocated by zone, and the price for each zone is printed on the seating plan.
+AllTicket is the official seller, and general sales opened on December 13. You can buy on its website or at a 7-Eleven counter, but the counters need a Thai ID card, so visitors should use the website. Each ID card or passport can buy up to four tickets per show. Seats are allocated by zone, and the price for each zone is printed on the seating plan.
 
 Resale through social media is common for shows this size, and so are scams. Buying through the official partner or its listed resale channel is the only way to be sure the QR code works. Entry usually requires the e-ticket, and some promoters also match it to the buyer's ID. The promoter's terms say which documents a given show needs.
 
-Showtimes, gate times and the bag policy also come from the promoter. They can differ between the two nights, so the timing for your night is in the official notice.
+Both shows start at 7pm. The gate times and the bag policy come from the promoter, so check the official notice before you set off.
 
 ## Lightsticks, freebies and stadium manners
 

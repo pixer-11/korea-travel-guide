@@ -1,30 +1,30 @@
 ---
 lang: es
 slug: ras-al-khaimah-raknye-new-year-s-eve-festival
-srcHash: '6929b3202ec4'
+srcHash: '506330c96282'
 title: 'Festival de Nochevieja RAKNYE: fechas, entradas y recinto (Ras Al Khaimah)'
-description: El festival de Nochevieja RAKNYE de Ras Al Khaimah es gratuito. Su fecha es el 31 de diciembre de 2026 y su recinto, el Jais Festival Ground.
-quickAnswer: El festival de Nochevieja RAKNYE de Ras Al Khaimah es gratuito. Su fecha es el 31 de diciembre de 2026 y su recinto, el Jais Festival Ground. Las puertas abren a las 4 p. m., y a medianoche comienza el RAK NYE Sky Show, un espectáculo de fuegos artificiales y drones. Los visitantes suelen dedicarle toda la tarde y la noche. El autobús al festival sale del aparcamiento de la salida 122.
+description: El festival de Nochevieja RAKNYE de Ras Al Khaimah se celebra el 31 de diciembre de 2026. La entrada es gratuita, pero solo para quienes se hayan registrado, y el registro ya está cerrado.
+quickAnswer: El festival de Nochevieja RAKNYE se celebra el 31 de diciembre de 2026 en el Jais Festival Ground de Ras Al Khaimah, de las 4 p. m. a las 3 a. m. del día siguiente. La entrada es gratuita, pero solo para quienes se registraron previamente, y el registro se cerró al completarse el aforo. Sin registro no podrá utilizar el aparcamiento ni el autobús ni acceder al recinto del festival. La alternativa abierta a todo el público son los fuegos artificiales de Manar Mall a las 8 p. m.
 faq:
   - q: ¿Cuándo y dónde es RAKNYE 2026?
-    a: La fecha es el 31 de diciembre de 2026 y el recinto es el Jais Festival Ground, en Ras Al Khaimah. El festival abre a las 4 p. m. y el RAK NYE Sky Show empieza a medianoche.
+    a: La fecha es el 31 de diciembre de 2026 y el recinto es el Jais Festival Ground, en Ras Al Khaimah. El festival se celebra de las 4 p. m. a las 3 a. m. del día siguiente y el RAK NYE Sky Show está previsto de las 11:50 p. m. a las 12:05 a. m.
   - q: ¿Hace falta entrada para RAKNYE?
-    a: No necesita entrada, pero todos los asistentes, incluidos los niños, deben registrarse previamente. La comida y la bebida del recinto se pagan aparte, y cada puesto muestra sus precios.
+    a: No hay entradas, pero todos los asistentes, incluidos los niños, tenían que registrarse previamente y el registro se cerró al completarse el aforo. Le comprobarán el código QR en el aparcamiento de la salida 122 y de nuevo antes de subir al autobús. Lo mismo se aplica a quienes lleguen en taxi.
   - q: ¿Qué es el RAK NYE Sky Show?
-    a: Es el gran final de medianoche, en el que se combinan fuegos artificiales y un espectáculo de drones. Los drones iluminados vuelan en formación para dibujar figuras e imágenes mientras la pirotecnia estalla a su alrededor.
+    a: Es el gran final, previsto de las 11:50 p. m. a las 12:05 a. m., en el que se combinan fuegos artificiales y un espectáculo de drones. Los drones iluminados vuelan en formación para dibujar figuras e imágenes mientras la pirotecnia estalla a su alrededor.
   - q: ¿Cómo se llega a Ras Al Khaimah desde Dubái en Nochevieja?
-    a: Vaya en coche o en taxi por la E311 hasta el aparcamiento de la salida 122 y tome allí el autobús al festival. En Nochevieja, reserve tiempo de sobra para los atascos. Como el 1 de enero es festivo en los Emiratos Árabes Unidos, muchos visitantes pasan la noche en Ras Al Khaimah.
+    a: Si se ha registrado, vaya en coche o en taxi por la E311 hasta el aparcamiento de la salida 122 y tome allí el autobús gratuito al festival. Los autobuses empiezan a circular a las 4 p. m., las carreteras se cortan a partir de las 10 p. m. y el último autobús de vuelta sale a las 3 a. m. Como el 1 de enero es festivo en los Emiratos Árabes Unidos, muchos visitantes pasan la noche en Ras Al Khaimah.
   - q: ¿Qué ropa conviene llevar a RAKNYE?
     a: En los actos públicos de los Emiratos Árabes Unidos lo adecuado es una vestimenta discreta, con hombros y rodillas cubiertos. Las noches de diciembre refrescan al oscurecer, así que los asistentes habituales llevan una chaqueta ligera para las horas previas a la medianoche.
 ---
 
 Entre la apertura de las puertas y la cuenta atrás median ocho horas. RAKNYE abre a las 4 p. m. del 31 de diciembre de 2026, cuando el sol todavía queda muy por encima de las estribaciones de los montes Hajar. Todo el mundo acude por el RAK NYE Sky Show de medianoche, y el festival ocupa la tarde y la noche que lo preceden.
 
-Esa larga espera marca el carácter de la velada. Aquí nadie hace cola a las 11 p. m. para ver un espectáculo de veinte minutos. Lo que se vive es una noche entera en un recinto festivo del más septentrional de los grandes emiratos: la luz del atardecer da paso a la oscuridad total y, al final, a un cielo lleno de fuegos artificiales y drones.
+Esa larga espera marca el carácter de la velada. Aquí nadie hace cola a las 11 p. m. para ver un espectáculo de quince minutos. Lo que se vive es una noche entera en un recinto festivo del más septentrional de los grandes emiratos: la luz del atardecer da paso a la oscuridad total y, al final, a un cielo lleno de fuegos artificiales y drones.
 
 ## Ocho horas hasta la medianoche
 
-La gran peculiaridad del festival es el tiempo que separa la apertura del Sky Show. La mayoría de los asistentes no lo aprovecha entero. Las familias con niños pequeños suelen llegar a media tarde y acomodarse, mientras que los grupos que suben desde Dubái o Abu Dabi tienden a aparecer después de cenar.
+La gran peculiaridad del festival es el tiempo que separa la apertura del Sky Show. La mayoría de los asistentes no lo aprovecha entero. Las familias con niños pequeños suelen llegar a media tarde y acomodarse. Los grupos que vienen en coche desde Dubái o Abu Dabi tienen que haber aparcado antes de las 10 p. m., cuando se cortan las carreteras.
 
 A finales de diciembre, en los Emiratos Árabes Unidos el sol se pone antes de las 6 p. m. Por eso solo las dos primeras horas del festival transcurren con luz natural. A partir de entonces, y hasta la medianoche, el recinto se ilumina con los focos de los escenarios y el resplandor de los puestos de comida.
 
@@ -36,25 +36,28 @@ Los datos esenciales de esta edición son los siguientes:
 
 - **Fecha:** 31 de diciembre de 2026 (jueves)
 - **Recinto:** Jais Festival Ground, Ras Al Khaimah
-- **Apertura del festival:** 4 p. m.
-- **RAK NYE Sky Show (fuegos artificiales y drones):** medianoche
-- **Entrada:** gratuita
+- **Horario del festival:** de las 4 p. m. a las 3 a. m. del día siguiente
+- **RAK NYE Sky Show (fuegos artificiales y drones):** previsto de las 11:50 p. m. a las 12:05 a. m.
+- **Entrada:** gratuita, solo para personas registradas
+- **Registro:** cerrado por haberse completado el aforo
 
 El recinto debe su nombre al Jebel Jais, la montaña más alta de los Emiratos Árabes Unidos, que se alza tierra adentro desde la ciudad de Ras Al Khaimah. Buena parte del turismo al aire libre del emirato gira en torno a esta cumbre. Toda la velada se concentra en el recinto del festival, donde se encuentran los puestos, los escenarios y la zona principal para contemplar el Sky Show.
 
-## Entrada libre, multitudes reales
+## Entrada gratuita, solo con registro previo
 
-Asistir a RAKNYE no cuesta nada, de modo que no hay que reservar presupuesto para la entrada. Ese carácter abierto también atrae a multitudes enormes. Desde hace años, los fuegos artificiales de Año Nuevo de Ras Al Khaimah reúnen a visitantes de todos los Emiratos, y en ediciones anteriores el espectáculo ha perseguido varios récords Guinness.
+Asistir a RAKNYE no cuesta nada, pero no basta con presentarse allí. La organización cerró el registro al completarse el aforo y quienes no se hayan registrado tendrán que darse la vuelta en el aparcamiento. Aun así, la afluencia sigue siendo multitudinaria. Desde hace años, los fuegos artificiales de Año Nuevo de Ras Al Khaimah reúnen a visitantes de todos los Emiratos, y en ediciones anteriores el espectáculo ha perseguido varios récords Guinness.
 
-Todos los asistentes necesitan su código QR de registro para acceder al aparcamiento, subir al autobús y entrar en el festival. Quienes buscan una buena vista para la medianoche suelen instalarse en algún momento de la noche, en lugar de llegar a las 11:30 p. m. La comida y la bebida del recinto se pagan aparte, y cada puesto muestra sus precios.
+Todos los asistentes, incluidos los niños, necesitan su código QR de registro para acceder al aparcamiento, subir al autobús y entrar en el festival. En la salida 122 se revisan los bolsos. Como no hay consigna, no lleve comida ni bebida de fuera, alcohol, mantas de pícnic, bolsos grandes, maletas, drones ni mascotas. Se permiten la comida para bebés y los medicamentos, y en el recinto se venden comida y bebida.
+
+Si no se registró, tiene dos formas de sumarse a la celebración. Los fuegos artificiales de Manar Mall a las 8 p. m. están abiertos a todo el público y la organización retransmite el Sky Show en directo en su web a partir de las 11:50 p. m.
 
 ## Cómo llegar a Ras Al Khaimah la última noche del año
 
-Ras Al Khaimah no tiene metro, así que la mayoría de la gente llega en coche o en taxi. Desde Dubái, tome la salida 119 de la E311 y siga por Al Shuhada Road hacia el aparcamiento de la salida 122, donde sale el autobús al festival. En Nochevieja, conviene salir con tiempo por los atascos.
+Ras Al Khaimah no tiene metro, así que la mayoría de la gente llega en coche o en taxi. Desde Dubái, tome la salida 119 de la E311 y siga por Al Shuhada Road hacia el aparcamiento de la salida 122, de donde sale el autobús gratuito al festival a partir de las 4 p. m. Es el único aparcamiento público del festival y está prohibido aparcar en el arcén. Reserve tiempo de sobra para los atascos, ya que las carreteras se cortan a partir de las 10 p. m.
 
 Estas son las opciones más habituales:
 
-- **Conducir uno mismo:** es la alternativa más flexible, aunque en las horas previas a la medianoche la circulación suele volverse lenta en los alrededores del recinto, y después se forman colas aún mayores.
+- **Conducir uno mismo:** es la alternativa más flexible, siempre que haya aparcado en la salida 122 antes de que se corten las carreteras a las 10 p. m. Cuente con que habrá colas a la salida.
 - **Taxi o vehículo con conductor por aplicación:** llegar resulta fácil; volver, bastante menos, porque pasada la medianoche la demanda se dispara en todo el emirato.
 - **Pernoctar en Ras Al Khaimah:** es lo que hacen muchos visitantes, y así se evitan por completo el regreso nocturno a Dubái.
 
@@ -62,7 +65,7 @@ El día de Año Nuevo es festivo en los Emiratos Árabes Unidos. Por eso tanta g
 
 ## El Sky Show de medianoche
 
-El broche final es el RAK NYE Sky Show, que une fuegos artificiales y drones sincronizados con las campanadas de medianoche. En los espectáculos de este tipo, cientos o miles de drones iluminados vuelan en formación y trazan en la oscuridad figuras, palabras e imágenes en movimiento, mientras la pirotecnia estalla a su alrededor y entre ellos.
+El broche final es el RAK NYE Sky Show, que combina fuegos artificiales y drones. Está previsto que empiece a las 11:50 p. m. y termine a las 12:05 a. m., así que ocupe su sitio antes de la cuenta atrás. En los espectáculos de este tipo, cientos o miles de drones iluminados vuelan en formación y trazan en la oscuridad figuras, palabras e imágenes en movimiento, mientras la pirotecnia estalla a su alrededor y entre ellos.
 
 Esta combinación cambia la manera de mirar. Los fuegos artificiales lucen más con una amplia vista del cielo. Las formaciones de drones, en cambio, se aprecian mejor de frente, donde las imágenes se componen correctamente en vez de verse de canto. Por eso los asistentes veteranos buscan un lugar central con el cielo despejado, y no los márgenes de la multitud.
 
@@ -82,6 +85,6 @@ Los grupos suelen acordar un punto de encuentro antes de la medianoche. Cuando t
 
 ## Después de medianoche: una salida sin prisas
 
-El último gran reto del festival es marcharse. Miles de personas se dirigen a las mismas carreteras en el mismo momento. Muchos asistentes optan a propósito por quedarse en el recinto media hora o más tras el Sky Show, hasta que se despeja la primera oleada de coches.
+El último gran reto del festival es marcharse. Miles de personas se dirigen al mismo tiempo a tomar el mismo autobús. Muchos asistentes optan a propósito por quedarse en el recinto media hora o más tras el Sky Show, hasta que pasa la primera oleada de gente. El último autobús de vuelta a la salida 122 sale a las 3 a. m.
 
 Quienes se alojan en Ras Al Khaimah suelen elegir hoteles de la costa, entre ellos los complejos turísticos de la isla de Al Marjan (Al Marjan Island), y se toman el 1 de enero con calma. Subir en coche al Jebel Jais, la montaña que da nombre al recinto, o pasar la tarde en la playa son formas habituales de disfrutar del festivo antes de volver a casa.

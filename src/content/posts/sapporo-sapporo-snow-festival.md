@@ -1,6 +1,6 @@
 ---
 title: 'Sapporo Snow Festival: Dates, Tickets & Venue (Sapporo)'
-description: 'The 77th Sapporo Snow Festival runs February 4–11, 2027 in central Sapporo, with snow and ice sculptures at three venues: Odori Park, Susukino and Tsudome.'
+description: 'The 77th Sapporo Snow Festival runs February 4–11, 2027 in Sapporo, with snow and ice sculptures at three venues: Odori Park, Susukino and Tsudome.'
 country: Japan
 region: Sapporo
 category: event
@@ -31,10 +31,10 @@ gallery:
 tags:
   - sapporo
   - event
-quickAnswer: 'The 77th Sapporo Snow Festival runs February 4–11, 2027 in central Sapporo, with snow and ice sculptures at three venues: Odori Park, Susukino and Tsudome. Odori Park and Susukino are open-air and need no ticket to walk around. Most visitors spend an evening at Odori and Susukino and give Tsudome a daytime visit, especially with children.'
+quickAnswer: 'The 77th Sapporo Snow Festival runs February 4–11, 2027 in Sapporo, with snow and ice sculptures at three venues: Odori Park, Susukino and Tsudome. Odori Park and Susukino are open-air and need no ticket to walk around. The sculptures are lit until 10pm at Odori and 11pm at Susukino, or 10pm at both on the last night. Tsudome is open from 10am to 4pm. Most visitors spend an evening at Odori and Susukino and give Tsudome a daytime visit, especially with children.'
 faq:
   - q: When is the 2027 Sapporo Snow Festival?
-    a: The 77th Sapporo Snow Festival runs from February 4 to February 11, 2027, across Odori Park, Susukino and Tsudome in central Sapporo.
+    a: The 77th Sapporo Snow Festival runs from February 4 to February 11, 2027, across Odori Park, Susukino and Tsudome in Sapporo.
   - q: Do I need a ticket to see the sculptures?
     a: No ticket is needed to walk among the sculptures at Odori Park and Susukino, because they are in a public park and on public streets. The festival's official site lists venue maps and any paid extras.
   - q: How do I get from Sapporo Station to the festival?
@@ -46,9 +46,10 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+updatedDate: '2026-12-28'
 ---
 
-Most of the year, Odori Park is a long strip of lawn, flowerbeds and fountains running between two lanes of traffic. It stretches roughly 1.5 kilometres west from the Sapporo TV Tower. From February 4 to 11, 2027, its blocks fill with snow buildings several storeys high, carved scenes and smaller works by amateur teams. The 77th Sapporo Snow Festival spreads across three venues in central Sapporo: Odori Park, Susukino and Tsudome.
+Most of the year, Odori Park is a long strip of lawn, flowerbeds and fountains running between two lanes of traffic. It stretches roughly 1.5 kilometres west from the Sapporo TV Tower. From February 4 to 11, 2027, its blocks fill with snow buildings several storeys high, carved scenes and smaller works by amateur teams. The 77th Sapporo Snow Festival spreads across three venues in Sapporo: Odori Park, Susukino and Tsudome.
 
 ## Dates, venues and what a ticket covers
 
@@ -58,13 +59,13 @@ The 77th edition runs from Thursday, February 4 to Thursday, February 11, 2027. 
 - **Susukino**: ice sculptures along the streets of Sapporo's nightlife district.
 - **Tsudome**: an indoor and outdoor site in Higashi-ku built around snow play.
 
-Odori and Susukino are a public park and public streets, so no ticket is needed to wander them. The festival's official site carries the dates, venue maps and any paid extras for the current edition.
+Odori and Susukino are a public park and public streets, so no ticket is needed to wander them. The festival's official site carries the dates, venue maps and any paid extras for the current edition. The sculptures are lit until 10pm at Odori and until 11pm at Susukino, or 10pm there on the last night. Tsudome is open from 10am to 4pm, and its slides can stop taking people earlier on busy days.
 
 ## From six statues in 1950
 
 The festival began in 1950, when local high school students built six snow statues in Odori Park. Japan's Self-Defense Forces began contributing large sculptures in the 1950s. Their work grew into the building-sized pieces that now anchor the park's main blocks.
 
-The scale has changed but the setting hasn't. The sculptures still stand on the same downtown park, a few minutes' walk from offices and department stores. That's why you can see the whole thing on foot and still go back to your hotel to warm up.
+The scale has changed but the setting hasn't. The sculptures still stand in the same downtown park, a few minutes' walk from offices and department stores. That's why you can see the whole thing on foot and still go back to your hotel to warm up.
 
 ## Walking Odori Park block by block
 
@@ -101,7 +102,7 @@ The city has worked out how to handle winter, and the festival runs on the same 
 - **Go underground.** The Chi-Ka-Ho walkway runs from Sapporo Station to Odori. Below Odori, the Aurora Town and Pole Town arcades continue towards Susukino. Locals use them to cover most of the distance in the warm.
 - **Walk the local way.** Take short, flat-footed steps with your weight over your front foot. Convenience stores and shoe shops around the city sell strap-on shoe grips, and many visitors buy a pair on day one.
 - **Layer for indoors too.** Subways, shops and restaurants are heated well, so a coat you can open matters as much as one that's thick.
-- **Pay ready.** IC transit cards such as Kitaca and Suica work on the subway and in many shops. Small stalls are often simplest with cash. Tipping isn't part of Japanese custom, at stalls or anywhere else.
+- **Have cash as well as a card.** IC transit cards such as Kitaca and Suica work on the subway and in many shops. Small stalls are often simplest with cash. Tipping isn't part of Japanese custom, at stalls or anywhere else.
 - **Leave the sculptures alone.** Climbing on or touching the works is off limits. Public bins are scarce in Japan, so festival-goers use the sorting stations near the food areas or carry rubbish back with them.
 
 Photographers who want the big sculptures without a crowd in front usually come in daylight. In the evening, people stand several deep for the projections.
@@ -110,11 +111,11 @@ Photographers who want the big sculptures without a crowd in front usually come 
 
 Most international visitors fly into New Chitose Airport. JR's Rapid Airport train reaches Sapporo Station in about 40 minutes. From the station, Odori is a short walk south, either above ground or through Chi-Ka-Ho.
 
-Odori Station is the hub, served by the Namboku, Tōzai and Tōhō lines. Each venue is a stop or two away:
+Odori Station is the hub, served by the Namboku, Tōzai and Tōhō lines. Susukino is one stop away, but Tsudome is a longer ride:
 
 - **Odori Park**: Odori Station; the TV Tower end is also near Bus Center-mae on the Tōzai Line.
 - **Susukino**: Susukino Station (Namboku Line), one stop south of Odori, or a 10-minute walk.
-- **Tsudome**: Sakaemachi Station (Tōhō Line), then the walk to the dome.
+- **Tsudome**: seven stops north on the Tōhō Line to Sakaemachi Station, then a walk of about 15 minutes.
 
 Hotel rooms near Odori, Susukino and Sapporo Station are in heavy demand during festival week. Visitors usually reserve them months in advance. Some stay further out along a subway line and travel in.
 

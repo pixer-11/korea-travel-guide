@@ -32,14 +32,14 @@ gallery:
 tags:
   - tokyo
   - event
-quickAnswer: 'Bruno Mars: The Romantic Tour in Japan (Tokyo Dome) dates are January 27 and 28, 2027, at Tokyo Dome in Tokyo''s Bunkyo ward, the last two nights of his 12-show, six-city Japan dome run. The nearest stations are Suidobashi (JR Chuo-Sobu and Toei Mita lines) and Korakuen (Marunouchi and Namboku lines). Japanese dome tickets are usually digital and tied to the buyer''s name, so the ID check at the gate matters.'
+quickAnswer: 'Bruno Mars: The Romantic Tour in Japan (Tokyo Dome) dates are January 27 and 28, 2027, at Tokyo Dome in Tokyo''s Bunkyo ward, the last two nights of his 12-show, six-city Japan dome run. The nearest stations are Suidobashi (JR Chuo-Sobu and Toei Mita lines) and Korakuen (Marunouchi and Namboku lines). Doors open at 4pm and the show starts at 6pm, with Bruno Mars due on stage at 6:45pm. Your name is on the ticket, so bring original photo ID. Children under 6 can''t go in.'
 faq:
   - q: What are the dates for Bruno Mars at Tokyo Dome?
-    a: The Tokyo dates are January 27 and 28, 2027. Both nights are at Tokyo Dome, and they are the final shows of his 12-show, six-city Japan dome run on The Romantic Tour.
+    a: The Tokyo dates are January 27 and 28, 2027. Both nights are at Tokyo Dome, and they are the final shows of his 12-show, six-city Japan dome run on The Romantic Tour. Doors open at 4pm and the show starts at 6pm.
   - q: Which station is closest to Tokyo Dome?
     a: 'Suidobashi Station is closest: the JR Chuo-Sobu Line West Exit or Toei Mita Line Exit A3. Korakuen Station (Marunouchi and Namboku lines) and Kasuga Station (Oedo and Mita lines) are also a few minutes'' walk away.'
   - q: Do I need ID to enter a Tokyo Dome concert?
-    a: Japanese dome concerts often use name-linked e-tickets, and staff can ask for photo ID that matches the ticket holder. Overseas visitors usually carry their passport.
+    a: Yes. The visitor's name is printed on the ticket, and only original photo ID is accepted, not copies or pictures of it. Overseas visitors usually carry their passport.
   - q: Can I take photos or videos during the show?
     a: Filming and photography during Japanese concerts are generally prohibited, and venue staff enforce the rule. Re-entry is also normally not allowed.
   - q: What is there to do near Tokyo Dome before the concert?
@@ -51,11 +51,12 @@ eventOffers:
 eventOrganizer:
   name: Live Nation H.I.P.
   url: https://www.livenationhip.co.jp/en/all-events/bruno-mars-tickets-ae147754
+updatedDate: '2026-12-28'
 ---
 
 ## Two nights to close the run
 
-The tour ends at the Big Egg. The Tokyo dates are January 27 and 28, 2027, and the venue for both nights is Tokyo Dome. They close Bruno Mars's 12-show, six-city run of Japan's domes on The Romantic Tour, a record-breaking stretch for a foreign act in the country.
+The tour ends at the Big Egg. The Tokyo dates are January 27 and 28, 2027, and the venue for both nights is Tokyo Dome. Doors open at 4pm, the opening act DJ Pee .Wee plays from 6pm, and Bruno Mars is due on stage at 6:45pm. They close Bruno Mars's 12-show, six-city run of Japan's domes on The Romantic Tour, a record-breaking stretch for a foreign act in the country.
 
 Japan has been one of his strongest markets for years. His catalogue covers a lot of ground, from the retro funk of *24K Magic* to the falsetto ballads of his early records, and arena crowds here know the words to the deep cuts as well as the hits. The two Tokyo nights are the finale, and a final night always has a different feel to it.
 
@@ -78,9 +79,11 @@ After the show, 50,000-odd people leave at once and JR Suidobashi gets badly con
 
 ## How dome nights work in Japan
 
-Japanese concerts run to their own system, and it rewards anyone who knows it. Tickets for dome shows are usually sold through lotteries and issued as smartphone e-tickets. Seat numbers often appear only shortly before the show. Staff at the gates can ask for photo ID that matches the ticket holder's name, so overseas visitors carry their passport.
+Japanese concerts run to their own system, and it rewards anyone who knows it. Tickets for dome shows are usually sold through lotteries and issued as smartphone e-tickets. Seat numbers often appear only shortly before the show. The visitor's name is printed on each ticket, and only original photo ID is accepted, so overseas visitors carry their passport.
 
-- **Merch ("goods") lines** form hours before doors and often sell out of popular sizes. Many fans queue for goods first and then go for food.
+Both Tokyo nights had sold out before the promoter released extra tickets through Ticket Pia on December 26. Don't buy from unofficial resellers, because the promoter can refuse entry on those tickets. Children under 6 can't go in, and everyone else needs a ticket.
+
+- **Merch ("goods") lines** form hours before doors open, and popular sizes often sell out. Many fans queue for goods first and then go for food.
 - **Recording**: filming and photography during the show are generally prohibited, and staff enforce it.
 - **No re-entry** is the normal rule once you're inside.
 - **Exits are staggered.** After the encore, announcements release the stands block by block. People wait for their section to be called, and nobody minds.

@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: dubai-katy-perry-new-year-s-eve-dubai
-srcHash: 'afdfe236d071'
+srcHash: 'c546ed97e4b2'
 title: 'Katy Perry en la Nochevieja de Dubái: fechas, entradas y recinto (Dubái)'
 description: El concierto de Nochevieja de Katy Perry en Dubái es el jueves 31 de diciembre de 2026 en Atlantis, The Palm, el complejo situado en el extremo exterior de Palm Jumeirah.
-quickAnswer: El concierto de Nochevieja de Katy Perry en Dubái es el jueves 31 de diciembre de 2026 en Atlantis, The Palm, el complejo situado en el extremo exterior de Palm Jumeirah. Lo habitual es llegar a la isla en el monorraíl Palm Monorail o en taxi. En Nochevieja, el tráfico por la avenida principal de la isla avanza muy despacio. Los detalles de las entradas y los paquetes del espectáculo corren a cargo del propio Atlantis, The Palm a través de sus canales.
+quickAnswer: El concierto de Nochevieja de Katy Perry en Dubái es el jueves 31 de diciembre de 2026 en Atlantis, The Palm, el complejo situado en el extremo exterior de Palm Jumeirah. El concierto forma parte de la cena de gala del complejo, así que la entrada da derecho a un asiento en la cena e incluye el espectáculo y los fuegos artificiales de medianoche. Lo habitual es llegar a la isla en el monorraíl Palm Monorail o en taxi. En Nochevieja, el tráfico por la avenida principal de la isla avanza muy despacio.
 faq:
   - q: ¿Cuándo y dónde es el concierto de Nochevieja de Katy Perry en Dubái?
     a: Es el jueves 31 de diciembre de 2026 en Atlantis, The Palm, en el extremo de Palm Jumeirah. La medianoche se marca según la hora estándar del Golfo (GMT+4).
   - q: ¿Cómo se llega a Atlantis, The Palm en Nochevieja?
     a: El Palm Monorail va desde la estación Gateway hasta la estación Atlantis Aquaventure. Gateway enlaza con la parada Palm Jumeirah del tranvía de Dubái (Dubai Tram), que a su vez conecta con la línea Roja del metro en DMCC y Sobha Realty. También se puede llegar al complejo en taxi o con aplicaciones de transporte, aunque esa noche la única carretera de acceso a la isla está muy congestionada.
   - q: ¿Dónde se venden las entradas?
-    a: El acceso a su evento de Nochevieja lo gestiona Atlantis, The Palm a través de sus propios canales. En la web oficial del complejo figuran las categorías de entrada y los detalles de cada paquete.
+    a: En la web oficial de Atlantis. Puede reservar un asiento para la cena de gala Under the Stars por separado o añadirlo a una estancia en Atlantis, The Palm o Atlantis The Royal. Las categorías de los asientos dependen de la proximidad al escenario. Se admite a niños de todas las edades.
   - q: ¿Hay también fuegos artificiales?
     a: Palm Jumeirah, con Atlantis en el centro, es uno de los principales escenarios de los fuegos artificiales de Nochevieja en Dubái. El espectáculo de medianoche se ve justo delante del complejo.
   - q: ¿Qué conviene saber sobre el alcohol y el comportamiento?
@@ -36,9 +36,9 @@ Muchos invitados se alojan en Atlantis o en algún hotel de la media luna para n
 
 ## Entradas y desarrollo de la velada
 
-El espectáculo corre a cargo de Atlantis, The Palm, que vende el acceso a su Nochevieja a través de sus propios canales. En la web oficial del complejo y en sus páginas de reserva aparecen las categorías vigentes y lo que incluye cada una.
+El espectáculo forma parte de la cena de gala Under the Stars del complejo, así que la entrada corresponde a un asiento en la cena. Puede reservarlo en la web oficial de Atlantis, por separado o junto con una estancia en el hotel. Las categorías se diferencian principalmente por la ubicación del asiento.
 
-En Dubái, las fiestas de Nochevieja de los complejos hoteleros suelen plantearse como una velada completa: primero una cena de gala o un paquete de bebidas, después la actuación principal y, por último, los fuegos artificiales de medianoche. Los horarios de la actuación y el código de vestimenta se comunican con la entrada.
+La velada empieza con champán y canapés y continúa con una cena de bufé y actuaciones en directo. A medianoche llegan los fuegos artificiales. Hay un código de vestimenta. A las mujeres se les pide que lleven vestido de noche o de gala. Los hombres deben llevar camisa de manga larga con cuello, pantalones largos o vaqueros elegantes y zapatos cerrados. También se admite el traje nacional de los Emiratos Árabes Unidos.
 
 En diciembre, las noches en la Palmera son templadas y algo ventosas junto al agua, así que al aire libre se agradece una prenda ligera de abrigo.
 
@@ -47,7 +47,7 @@ En diciembre, las noches en la Palmera son templadas y algo ventosas junto al ag
 Los Emiratos Árabes Unidos tienen sus propias normas, y en una noche señalada pesan todavía más. Solo se sirve alcohol en locales con licencia, como los espacios para eventos de los hoteles. Mostrarse ebrio en público, también en taxis o en el monorraíl, puede acarrear una multa o la detención. Quienes han bebido vuelven a casa en taxi, porque en el país la tolerancia con el alcohol al volante es cero.
 
 - **Pagos:** en casi todo el complejo se aceptan tarjetas y Apple Pay. Es habitual dejar una propina de alrededor del 10 %, aunque muchos restaurantes ya incluyen un cargo por servicio.
-- **Vestimenta:** dentro del complejo lo normal es ir de etiqueta. En el metro, los centros comerciales y los taxis, la gente suele cubrirse hombros y rodillas.
+- **Vestimenta:** la gala tiene un código de vestimenta, así que vístase de acuerdo con él antes de salir. En el metro, los centros comerciales y los taxis, la gente suele cubrirse hombros y rodillas.
 - **Fotografías:** grabar el escenario es algo corriente. En cambio, filmar de cerca a otros invitados sin su permiso infringe la ley de privacidad de los Emiratos.
 - **Salida:** el último monorraíl de Atlantis sale normalmente a las 22:00, así que reserve un coche para volver después de los fuegos de medianoche.
 

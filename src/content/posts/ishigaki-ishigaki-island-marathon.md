@@ -1,6 +1,6 @@
 ---
 title: 'Ishigaki Island Marathon: Dates, Tickets & Venue (Ishigaki)'
-description: The Ishigaki Island Marathon is dated Sunday, January 17, 2027, and its venue is Ishigaki Central Sports Park Athletic Field on Ishigaki Island in Okinawa's Yaeyama chain.
+description: The Ishigaki Island Marathon takes place on Sunday, January 17, 2027, at Ishigaki Central Sports Park Athletic Field on Ishigaki Island in Okinawa's Yaeyama chain.
 country: Japan
 region: Ishigaki
 category: event
@@ -23,12 +23,12 @@ gallery: []
 tags:
   - ishigaki
   - event
-quickAnswer: The Ishigaki Island Marathon is dated Sunday, January 17, 2027, and its venue is Ishigaki Central Sports Park Athletic Field on Ishigaki Island in Okinawa's Yaeyama chain. This 24th edition offers a full marathon, a half marathon and a 10km race. Race entries, which work as the event's tickets, and the start times sit with the organiser's official race site.
+quickAnswer: The Ishigaki Island Marathon takes place on Sunday, January 17, 2027, at Ishigaki Central Sports Park Athletic Field on Ishigaki Island in Okinawa's Yaeyama chain. This 24th edition has a full marathon, a half marathon, a 10km race and a 10km relay. Entries have closed. Runners have to collect their bib on Saturday, January 16, because nothing is handed out on race morning.
 faq:
   - q: When and where is the 2027 Ishigaki Island Marathon?
-    a: The 24th edition is dated Sunday, January 17, 2027. Its venue is Ishigaki Central Sports Park Athletic Field on Ishigaki Island, Okinawa.
+    a: The 24th edition takes place on Sunday, January 17, 2027. Its venue is Ishigaki Central Sports Park Athletic Field on Ishigaki Island, Okinawa.
   - q: What distances can I enter?
-    a: 'There are three: a full marathon, a half marathon and a 10km road race. Entry details, the course map and cut-off times are on the organiser''s official race site.'
+    a: There are four races. The full marathon starts at 9am, the 10km race and the 10km relay for teams of five at 9:30am, and the half marathon at 9:50am. Entries for this edition have closed.
   - q: How do I get to Ishigaki for the race?
     a: You fly into New Ishigaki Airport. It has direct domestic flights from Naha, and seasonal routes run from mainland hubs such as Tokyo and Osaka. Buses and taxis link the airport to downtown Ishigaki, where most runners stay.
   - q: What is the weather like for a January race on Ishigaki?
@@ -40,25 +40,27 @@ draft: false
 eventOrganizer:
   name: Ishigaki Island Marathon Executive Committee
   url: https://www.ishigakijima-marathon.jp/
+updatedDate: '2026-12-28'
 ---
 
 ## A marathon at the edge of Japan
 
 Ishigaki sits far closer to Taiwan than to Tokyo. That geography is the whole appeal of this race. While most of Japan is racing in winter tights, the field here lines up in mid-January on a subtropical island, where roads cut between sugarcane fields and the sea is never far away.
 
-The 24th Ishigaki Island Marathon (石垣島マラソン) is dated Sunday, January 17, 2027. It offers three distances:
+The 24th Ishigaki Island Marathon (石垣島マラソン) takes place on Sunday, January 17, 2027. There are four races:
 
-- Full marathon (42.195km)
-- Half marathon
-- 10km road race
+- Full marathon (42.195km), starting at 9am
+- Half marathon, starting at 9:50am. At 21.6km it is a little longer than a standard half
+- 10km road race, starting at 9:30am
+- 10km relay, five runners doing 2km each, starting at 9:30am
 
-Twenty-three earlier editions mean this is no experiment. It is a fixed part of the island's winter calendar, and many runners treat it as a winter holiday with a race attached.
+Twenty-three earlier editions mean this is no experiment. It is a fixed part of the island's winter calendar, and many runners treat it as a winter holiday with a race attached. Entries for this edition closed at the start of November 2026. Runners have to be at least 16, or in junior high school for the relay, and nobody can run in someone else's place.
 
 ## The venue: Ishigaki Central Sports Park Athletic Field
 
 The race hub for 2027 is Ishigaki Central Sports Park Athletic Field. It's the main athletics stadium in Ishigaki's municipal sports park, with a track, stands and open lawn. On race morning that space fills with bag drop, warm-ups and family groups.
 
-The organiser publishes the course map, start times and cut-offs on its official race site. A Japanese road race tends to keep strictly to its published timetable.
+The organiser publishes the course map and cut-offs on its official race site. The full marathon has a seven-hour limit. A Japanese road race tends to keep strictly to its published timetable.
 
 ## Getting to Ishigaki in January
 
@@ -73,7 +75,7 @@ The island is small, but public buses are sparse. Many visitors rent a car, and 
 A few habits make the weekend smoother, and most of them come from Japanese race culture:
 
 - **Accommodation goes first.** There are only so many hotel rooms on Ishigaki. Runners from the mainland usually book their beds the moment they have an entry.
-- **Packet pickup.** At many Japanese marathons you collect your bib the day before. The organiser's race guide sets out how this race does it.
+- **Bib pick-up is the day before.** It is on Saturday, January 16, from 9am to 7pm, in the main arena of Ishigaki City General Gymnasium. Bring your exchange voucher. Nothing can be collected on race day, so be on the island by Saturday.
 - **Cut-offs are enforced.** Japanese marathons generally close checkpoints right on time. Runners near the limit read the cut-off table before the start.
 - **Carry your rubbish.** Public bins are rare in Japan. Gel wrappers belong in the bins at aid stations, not on the verge.
 - **Cash still matters.** Card and mobile payment have spread. Even so, small izakaya and family-run soba shops on the island often prefer cash.

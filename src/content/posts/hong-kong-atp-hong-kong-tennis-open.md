@@ -16,16 +16,16 @@ eventFactsAsked: true
 tags:
   - hong kong
   - event
-quickAnswer: The ATP Hong Kong Tennis Open dates are January 3-10, 2027, and the venue is Victoria Park Tennis Stadium in Causeway Bay, Hong Kong Island. This ATP 250 event, also called the Bank of China Hong Kong Tennis Open, is one of the first tour stops of the season, and the tournament's official site carries ticket links and the order of play.
+quickAnswer: The ATP Hong Kong Tennis Open dates are January 3-10, 2027, and the venue is Victoria Park Tennis Stadium in Causeway Bay, Hong Kong Island. This ATP 250 event, also called the Bank of China Hong Kong Tennis Open, is one of the first tour stops of the season. The stadium court needs a ticket from Ticketflap, while matches on Courts 1 and 2 are free to watch.
 faq:
   - q: When is the ATP Hong Kong Tennis Open 2027?
-    a: The dates are January 3-10, 2027. Finals weekend closes the programme on January 10.
+    a: The dates are January 3-10, 2027. Qualifying is on January 3 and 4, the main draw starts on January 4, and finals day is Sunday, January 10.
   - q: Where is the venue?
     a: Victoria Park Tennis Stadium, at the eastern end of Victoria Park in Causeway Bay, on Hong Kong Island.
   - q: Which MTR station is closest?
     a: Tin Hau Station on the Island Line, Exit A2, is a few minutes' walk away. Causeway Bay Station, Exit E, also works, but the walk across the park is longer.
   - q: Where are tickets sold?
-    a: Ticket links and the daily order of play are on the tournament's official site.
+    a: Ticketflap is the official seller for the stadium court. Everyone needs a ticket there, except children under two who don't take up a seat. Matches on Courts 1 and 2 are free to watch.
   - q: What is the weather like for January matches?
     a: January falls in Hong Kong's dry season, with mild, cool days. The stadium court is open-air, and evening sessions can feel chilly, so spectators often bring a light layer.
 aiGenerated: true
@@ -38,7 +38,7 @@ heroImage:
   focus:
     x: 80
     'y': 55
-updatedDate: '2026-12-22'
+updatedDate: '2026-12-28'
 eventVerifiedOn: '2026-12-22'
 ---
 
@@ -46,7 +46,7 @@ eventVerifiedOn: '2026-12-22'
 
 This edition fits in the first week of the season. The dates are January 3-10, 2027. The event is an ATP 250, the entry tier of the men's tour, and its full name is the Bank of China Hong Kong Tennis Open.
 
-Its place on the calendar matters. Hong Kong sits in the run-up to the Australian Open, so players use the week as match practice before Melbourne. Early rounds mean qualifying and first-round singles, plus doubles on the outside courts. Finals weekend closes the programme on January 10.
+Its place on the calendar matters. Hong Kong sits in the run-up to the Australian Open, so players use the week as match practice before Melbourne. Qualifying is on January 3 and 4, and the main draw runs from January 4 to finals day on Sunday, January 10.
 
 ## Victoria Park Tennis Stadium
 
@@ -56,7 +56,7 @@ The tennis centre is at the park's eastern end. The stadium court is open to the
 
 ## Getting there on the MTR and tram
 
-Two Island Line stations serve the park:
+Two Island Line stations and the tram serve the park:
 
 - **Tin Hau Station**, Exit A2: the shortest walk to the tennis centre, a few minutes along Causeway Road.
 - **Causeway Bay Station**, Exit E: comes out at the park's western edge. The walk across the park is longer, past the lawns.
@@ -68,10 +68,10 @@ Parking in Causeway Bay is scarce and costly, so most spectators use the MTR. An
 
 Tennis audiences follow strict rhythms, and the stewards here enforce them. People move to or from their seats only at changeovers, every odd game, and not while the ball is in play. Phones stay silent, and spectators keep the flash off during points.
 
-On early-round days, fans usually wander between the outside courts, where they can stand a few metres from players ranked well inside the top 100. The order of play is posted on the tournament's official site and app. Attendees usually check it each morning, because a long match on stadium court pushes back everything after it.
+Courts 1 and 2 are free to watch, in qualifying and in the main draw, and there you stand only a few metres from the players. An e-ticket for the stadium is scanned only once, so ask the staff before you step out between matches. The order of play is posted on the tournament's official site and app. Attendees usually check it each morning, because a long match on stadium court pushes back everything after it.
 
 Food options fill the streets beyond the park gates. Causeway Bay's lanes around Jardine's Crescent and Lee Garden Road have noodle shops, cha chaan teng cafés and dessert counters. Tin Hau's side streets, near the small Tin Hau Temple that gives the district its name, tend to be quieter between sessions.
 
-Between matches, the Noonday Gun on the harbourfront is a short walk west of the park. The waterfront promenade beside the typhoon shelter faces back toward Kowloon.
+Before or after the tennis, the Noonday Gun on the harbourfront is a short walk west of the park. The waterfront promenade beside the typhoon shelter faces back toward Kowloon.
 
 Hong Kong first hosted men's tour tennis decades ago, and this tournament continues that history. The venue sits in one of the city's busiest districts, so a day of tennis fits easily alongside dinner and shopping in Causeway Bay.

@@ -25,14 +25,14 @@ gallery: []
 tags:
   - bangkok
   - event
-quickAnswer: Amazing Thailand Countdown 2027 runs from 27 to 31 December 2026 at ICONSIAM, on the Chao Phraya River in Bangkok's Khlong San district. It brings five nights of concerts, drone shows and cultural performances, and ends with a 1,400-metre fireworks display on New Year's Eve. The organiser publishes ticket and entry details on its official site.
+quickAnswer: Amazing Thailand Countdown 2027 runs from 27 to 31 December 2026 at ICONSIAM, on the Chao Phraya River in Bangkok's Khlong San district. It brings five nights of concerts, drone shows and cultural performances, and ends with a 1,400-metre fireworks display on New Year's Eve. You need a pass to get into the event area. Queue tickets for the free standing passes are handed out at ICONSIAM each day from 10am, one per person, to people who show the ONESIAM app or the Global Visitor Card.
 faq:
   - q: When does Amazing Thailand Countdown 2027 take place?
     a: It runs for five nights, from 27 to 31 December 2026. The 1,400-metre fireworks display is on New Year's Eve, 31 December.
   - q: Where is it held and how do I get there?
     a: It's held at ICONSIAM, on the Chao Phraya River in Khlong San, Bangkok. The BTS Gold Line stops at Charoen Nakhon station, which links to the mall, and it connects with the Silom Line at Krung Thon Buri. Shuttle boats also cross from Sathorn Pier, next to Saphan Taksin BTS station.
-  - q: Where can I find ticket information?
-    a: The organiser publishes the programme, entry details and any ticket links on its official site and social channels, and ICONSIAM shares event information on its own channels. Riverside hotel and cruise packages are sold separately through those businesses.
+  - q: Do I need a ticket or a pass?
+    a: You need a pass for the event area. ICONSIAM hands out free standing passes each day, one per person, to people who show the ONESIAM app or the ONESIAM Global Visitor Card. From 27 to 30 December, collect a queue ticket at Bodhi Tree Plaza on the ground floor between 10am and 2pm. On 31 December, collect it there between 10am and 3pm, then swap it for an entry sticker at Suralai Hall on Level 7 at 4:30pm.
   - q: Can I see the fireworks without being at ICONSIAM?
     a: Yes, for the fireworks. Because the display stretches along the river, parts of it can be seen from riverside hotels, Asiatique The Riverfront and boats on the Chao Phraya. The drone shows and stage performances are centred on ICONSIAM.
   - q: Is it less crowded on the earlier nights?
@@ -40,6 +40,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-23'
+updatedDate: '2026-12-28'
 ---
 ## Five nights on the Thonburi bank
 
@@ -61,7 +62,7 @@ Because the fireworks run so far along the water, you don't have to be at the ma
 
 On these nights the rail is quicker than the roads. The BTS Gold Line stops at Charoen Nakhon station, which is linked directly to ICONSIAM. It connects with the BTS Silom Line at Krung Thon Buri station.
 
-The river is the other route in:
+Other ways to get there:
 
 - **Shuttle boats** cross from Sathorn Pier, beside Saphan Taksin BTS station (Silom Line, Exit 2).
 - **Chao Phraya Express boats** run up and down the river and link with piers on the Bangkok bank.
@@ -71,9 +72,15 @@ When the fireworks finish, thousands of people leave at once. The Gold Line plat
 
 ## Tickets and what entry looks like
 
-The organiser publishes the dates, programme and any ticket links for Amazing Thailand Countdown on its official site and social channels. ICONSIAM also posts event information through its own channels.
+The event area on River Park is not open to people without a pass. The seats went to shoppers who collected receipts, and a Facebook draw closed on 22 December. What is left for visitors is the free standing pass. Show the ONESIAM app or the ONESIAM Global Visitor Card, the mall's card for tourists, and you get one pass a day.
 
-Some parts of a countdown at this scale tend to be open viewing, while others need tickets: reserved zones, riverside dining packages and private boat cruises. Riverfront hotel restaurants and dinner cruises sell their New Year's Eve packages separately, through their own booking pages. The official channels are the place to find out which kind of access you have.
+The numbers are limited and the hours are strict:
+
+- **27 to 30 December, River Park:** 2,000 standing passes a day. Collect a queue ticket at Bodhi Tree Plaza on the ground floor between 10am and 2pm and line up from 2:30pm. The gates open at 3:30pm.
+- **31 December, River Park:** 1,300 standing passes. Collect a queue ticket at Bodhi Tree Plaza between 10am and 3pm, then swap it for an entry sticker at Suralai Hall on Level 7 at 4:30pm.
+- **31 December, ICONSIAM Park on Level 2:** 1,500 standing passes to watch the fireworks, with the stage shown on screens. Collect a sticker at Suralai Hall between 3:30pm and 7pm.
+
+Children under 13 have to come with a guardian over 18 who holds a pass for the same zone. Riverfront hotel restaurants and dinner cruises sell their New Year's Eve packages separately, through their own booking pages.
 
 Big events like this one usually involve security screening and bag checks at the entrances. Attendees tend to carry small bags and leave large camera rigs, tripods and bulky items at the hotel.
 
@@ -83,7 +90,7 @@ New Year's Eve here feels like a family outing as much as a party. Thai groups a
 
 What attendees typically do:
 
-- **Settle in for the long haul.** The best river-facing spots go to people who arrive in the afternoon and stay put through the evening.
+- **Come in the morning for the pass.** Queue tickets are handed out from 10am, and on 31 December they stop at 3pm at the latest.
 - **Eat inside first.** SookSiam and the mall's restaurants are the obvious places to eat, and they fill up as the night goes on.
 - **Pay by card or QR.** Thai QR payments and cards are accepted widely in the mall, and small stalls take cash.
 - **Keep the royal anthem in mind.** Official Thai events often include tributes to the monarchy. People stand quietly when these play.

@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: bangkok-iu-world-tour-concert
-srcHash: 'cc44d7ded863'
+srcHash: '7ec26c37db64'
 title: 'Gira mundial de IU en Bangkok: fechas, entradas y recinto'
 description: La gira mundial de IU tiene dos fechas en Bangkok, el 16 y el 17 de enero de 2027. Ambas noches el escenario es el Estadio Nacional Rajamangala, en el barrio de Hua Mak, al este de la ciudad.
-quickAnswer: La gira mundial de IU tiene dos fechas en Bangkok, el 16 y el 17 de enero de 2027. Las dos noches el recinto es el Estadio Nacional Rajamangala, situado en Hua Mak, al este de la ciudad. El promotor de la gira y su plataforma oficial de venta de entradas son quienes publican las entradas, los planos de asientos y los precios. Como ninguna estación de tren queda junto a las puertas del estadio, los fans suelen combinar el Airport Rail Link con un breve trayecto en taxi o en Grab.
+quickAnswer: La gira mundial de IU tiene dos fechas en Bangkok, el 16 y el 17 de enero de 2027. Las dos noches el recinto es el Estadio Nacional Rajamangala, situado en Hua Mak, al este de la ciudad. Ambos conciertos empiezan a las 19:00 y todas las zonas tienen asientos, incluida la pista. AllTicket es la plataforma oficial de venta de entradas. A los visitantes les conviene comprar en su web, ya que en los mostradores de 7-Eleven se exige un documento de identidad tailandés. Como ninguna estación de tren queda junto a las puertas del estadio, los fans suelen combinar el Airport Rail Link con un breve trayecto en taxi o en Grab.
 faq:
   - q: ¿Cuáles son las fechas y el recinto de la gira mundial de IU en Bangkok?
-    a: Las fechas en Bangkok son el 16 y el 17 de enero de 2027. Las dos noches el recinto es el Estadio Nacional Rajamangala, en Hua Mak, distrito de Bang Kapi, al este de la ciudad.
+    a: Los conciertos en Bangkok son el 16 y el 17 de enero de 2027, ambos a las 19:00. Las dos noches el recinto es el Estadio Nacional Rajamangala, en Hua Mak, distrito de Bang Kapi, al este de la ciudad.
   - q: ¿Cómo se llega al Estadio Nacional Rajamangala?
     a: La mayoría de los fans toma el Airport Rail Link hasta la estación de Ramkhamhaeng o la de Hua Mak. Desde allí recorren los últimos kilómetros en taxi, Grab, Bolt o mototaxi. Ir en coche desde el centro de Bangkok suele implicar mucho tráfico en la avenida Ramkhamhaeng las noches de concierto.
   - q: ¿Dónde se publican las entradas y los planos de asientos del concierto de IU en Bangkok?
-    a: El plano de zonas, los precios y las condiciones de acceso los publican el promotor de la gira y su plataforma tailandesa autorizada de venta de entradas. Comprar por esos canales oficiales es la forma segura de evitar códigos QR falsos o ya utilizados que circulan entre revendedores en redes sociales.
+    a: En AllTicket, la plataforma oficial de venta de entradas, donde también figuran el plano de zonas y los precios. Compra en línea, ya que en los mostradores de 7-Eleven se exige un documento de identidad tailandés. Comprar únicamente a través de la plataforma oficial es la forma segura de evitar los códigos QR falsos o ya utilizados que ofrecen los revendedores en redes sociales.
   - q: ¿Qué tiempo hace en enero para un concierto en Rajamangala?
     a: Enero es la estación fresca y seca de Bangkok. Las noches son templadas más que húmedas, y la lluvia es poco habitual. Como Rajamangala es un estadio al aire libre, muchos fans llevan una prenda ligera para el final del concierto.
   - q: ¿Cómo vuelve la gente a casa después del concierto?
@@ -20,13 +20,13 @@ faq:
 
 ## Dos noches en Hua Mak
 
-La gira mundial de IU de 2027 incluye dos fechas en Bangkok: el 16 y el 17 de enero de 2027. Ambos conciertos son en el Estadio Nacional Rajamangala, el mayor estadio de Tailandia. No se trata, por tanto, de un concierto en pabellón, sino en estadio. Cabe esperar un público de decenas de miles de personas, con el escenario montado en uno de los fondos de un campo de fútbol y el cielo abierto sobre él.
+La gira mundial de IU de 2027 incluye dos fechas en Bangkok: el 16 y el 17 de enero de 2027, ambas a las 19:00. Ambos conciertos son en el Estadio Nacional Rajamangala, el mayor estadio de Tailandia. No se trata, por tanto, de un concierto en pabellón, sino en estadio. Cabe esperar un público de decenas de miles de personas, con el escenario montado en uno de los fondos de un campo de fútbol y el cielo abierto sobre él.
 
 IU es el nombre artístico de Lee Ji-eun, cantautora que debutó en 2008. Suyos son temas como "Good Day", "Palette", "Blueming" y "Love wins all". Muchos fans tailandeses la conocen además por series como *Hotel del Luna* y *My Mister*. Sus seguidores se hacen llamar UAENA, y ese nombre aparece por todo el estadio en pancartas, camisetas y carteles hechos a mano.
 
 ## Rajamangala, la gran olla de hormigón
 
-El estadio se construyó para los Juegos Asiáticos de 1998. Es un gran óvalo de gradas de hormigón que rodea el terreno de juego, y parte de las gradas superiores está cubierta. En los conciertos, las zonas de pie y las sillas de pista se instalan sobre el césped, mientras que las gradas se elevan con gran pendiente a su alrededor.
+El estadio se construyó para los Juegos Asiáticos de 1998. Es un gran óvalo de gradas de hormigón que rodea el terreno de juego, y parte de las gradas superiores está cubierta. En estos conciertos habrá asientos en todas las zonas, incluida la pista, a cuyo alrededor se elevan las gradas con gran pendiente.
 
 Entre los fans tailandeses es habitual llamarlo simplemente "Raja". La visibilidad cambia mucho según la sección:
 
@@ -51,11 +51,11 @@ Algunos puntos de referencia facilitan indicar el destino al conductor:
 
 ## Entradas, zonas y dónde consultar los detalles
 
-El promotor de la gira y su plataforma oficial de venta son quienes fijan los precios de las entradas, el plano de zonas y los posibles límites de compra por persona. En los grandes conciertos de K-pop en Bangkok, la venta suele hacerse en línea a través de una única plataforma tailandesa autorizada. Los asientos se asignan por zonas, y el precio de cada una figura en el plano.
+AllTicket es la plataforma oficial de venta de entradas y la venta general se abrió el 13 de diciembre. Puedes comprar en su web o en un mostrador de 7-Eleven, pero allí se exige un documento de identidad tailandés, por lo que a los visitantes les conviene usar la web. Se pueden comprar hasta cuatro entradas por concierto con cada documento de identidad o pasaporte. Los asientos se asignan por zonas, y el precio de cada una figura en el plano.
 
 En conciertos de esta envergadura abunda la reventa a través de redes sociales, y con ella las estafas. Comprar a través de la plataforma oficial o de su canal de reventa autorizado es la única garantía de que el código QR funcione. Para entrar suele exigirse la entrada electrónica, y algunos promotores la cotejan además con el documento de identidad del comprador. Las condiciones del promotor indican qué documentación pide cada concierto.
 
-El horario del espectáculo, la hora de apertura de puertas y las normas sobre bolsos también las establece el promotor. Pueden variar de una noche a otra, de modo que el horario de cada fecha figura en el aviso oficial correspondiente.
+Ambos conciertos empiezan a las 19:00. El promotor establece los horarios de apertura de puertas y las normas sobre bolsos, así que consulta el aviso oficial antes de salir.
 
 ## Varitas luminosas, regalos y costumbres en el estadio
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: shanghai-wtt-champions-shanghai
-srcHash: '94b578b92308'
+srcHash: 'ef5fdc17688a'
 title: 'WTT Champions Shanghai: fechas, entradas y sede (Shanghái)'
 description: Las fechas del WTT Champions Shanghai 2027 son del 19 al 24 de enero de 2027, y su sede es el SPD Bank Oriental Sports Center, en el distrito de Pudong (Shanghái).
 quickAnswer: Las fechas del WTT Champions Shanghai 2027 son del 19 al 24 de enero de 2027, y su sede es el SPD Bank Oriental Sports Center, en el distrito de Pudong (Shanghái). Las entradas se venden en Damai y en Maiseat, su web internacional, y la primera venta es el 23 de diciembre de 2026 a las 10:18, hora de China. El pabellón cuenta con su propia parada de metro, la estación Oriental Sports Center, donde confluyen las líneas 6, 8 y 11.
@@ -20,7 +20,7 @@ faq:
 
 ## Seis días de tenis de mesa de máximo nivel
 
-En la categoría Champions es donde la clasificación mundial se pone seria. World Table Tennis organiza este nivel como un torneo breve, casi por invitación, con un cuadro individual reducido. Por eso no hay largas jornadas de clasificación: los mejores jugadores se enfrentan entre sí desde la primera ronda.
+En la categoría Champions es donde la clasificación mundial se pone seria. World Table Tennis organiza este nivel como un torneo breve, casi por invitación, con un cuadro individual reducido. Por eso no hay largas jornadas de clasificación: los mejores jugadores se enfrentan entre sí desde la primera ronda. Participan 32 hombres y 32 mujeres, y una sola derrota pone fin a la participación de cada jugador en el torneo.
 
 Las fechas del WTT Champions Shanghai son del 19 al 24 de enero de 2027. Entre los participantes figuran jugadores de élite de China, Japón y Corea, los tres países que dominan la clasificación mundial. Presenciar ese nivel en China, donde el tenis de mesa es el deporte nacional, no tiene nada que ver con seguirlo por internet.
 
@@ -32,7 +32,7 @@ En un deporte tan rápido como el tenis de mesa, lo que realmente se ve depende 
 
 - **Desde las gradas laterales bajas** se aprecian con claridad los efectos, el juego de pies y el lanzamiento de la pelota en el saque.
 - **Desde los fondos** se perciben bien los ángulos, aunque el jugador más cercano tapa parte de la mesa.
-- **Desde las gradas altas** resulta más fácil seguir dos mesas a la vez en las primeras rondas, cuando los partidos coinciden.
+- **Desde las gradas altas** se tiene la mejor visión de conjunto. Los partidos se disputan uno tras otro en una sola mesa, de modo que desde todos los asientos se sigue el mismo encuentro.
 
 ## Cómo llegar al pabellón
 

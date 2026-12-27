@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: kuala-lumpur-bigbang-2026-world-tour-kuala-lumpur
-srcHash: '162a547e8c14'
+srcHash: '8f75db0c54bf'
 title: 'BIGBANG 2026 World Tour - Kuala Lumpur: fechas, entradas y recinto (Kuala Lumpur)'
 description: Las fechas del BIGBANG 2026 World Tour - Kuala Lumpur son el 9 y el 10 de enero de 2027, y ambos conciertos tienen como escenario el TM Stadium Nasional de Bukit Jalil.
-quickAnswer: Las fechas del BIGBANG 2026 World Tour - Kuala Lumpur son el 9 y el 10 de enero de 2027, y ambos conciertos tienen como escenario el TM Stadium Nasional de Bukit Jalil. El concierto previsto en un principio es el del 9 de enero; el del 10 se añadió por la gran demanda. Las entradas de las dos noches se venden a través del organizador de la gira y de su plataforma de venta autorizada. La mayoría de los fans llega al estadio en la línea Sri Petaling del LRT, hasta la estación de Bukit Jalil.
+quickAnswer: Las fechas del BIGBANG 2026 World Tour - Kuala Lumpur son el 9 y el 10 de enero de 2027, y ambos conciertos tienen como escenario el TM Stadium Nasional de Bukit Jalil. El concierto del 9 de enero empieza a las 20:00 y las entradas se agotaron en septiembre. El del 10 de enero, que se añadió el mismo día en que se agotaron las entradas, empieza a las 19:00. Fantopia es la plataforma oficial de venta y todos los integrantes de una misma reserva deben entrar juntos con el titular de la cuenta. La mayoría de los fans llega al estadio en la línea Sri Petaling del LRT, hasta la estación de Bukit Jalil.
 faq:
   - q: ¿Cuáles son las fechas de los conciertos de BIGBANG en Kuala Lumpur?
-    a: 'La gira World Tour XX: COSMOS incluye dos conciertos: el 9 de enero de 2027 (la fecha original) y el 10 de enero de 2027 (añadido por la demanda). Ambos son en el TM Stadium Nasional de Bukit Jalil.'
+    a: 'La gira World Tour XX: COSMOS incluye dos conciertos. La fecha original es el sábado 9 de enero de 2027 a las 20:00 y, por la gran demanda, se añadió una segunda fecha el domingo 10 de enero a las 19:00. Ambos son en el TM Stadium Nasional de Bukit Jalil.'
   - q: ¿Cómo se llega al TM Stadium Nasional de Bukit Jalil?
     a: En la línea Sri Petaling del LRT, hasta la estación de Bukit Jalil, desde donde una pasarela cubierta conduce hacia el estadio. Desde el centro de la ciudad, lo habitual es hacer transbordo a esta línea en Hang Tuah o en Plaza Rakyat. También se puede usar Grab, aunque tras el concierto las recogidas cerca del estadio están congestionadas.
   - q: ¿Dónde se venden las entradas?
-    a: Únicamente a través del organizador de la gira y de su plataforma de venta autorizada. El plano de asientos, las categorías, los precios y las normas de acceso figuran en la página oficial de venta. Si se comprueban los nombres, las entradas de reventa no oficial pueden ser rechazadas en la puerta.
+    a: Fantopia es la plataforma oficial de venta. Las entradas para el 9 de enero se agotaron en septiembre. El comprador debe acudir en persona, ya que el nombre y el número de documento de la reserva deben coincidir con los del documento de identidad o el pasaporte. Todos los integrantes de la reserva deben entrar juntos.
   - q: ¿Qué tiempo hace en Kuala Lumpur durante un concierto en enero?
     a: Hace calor y mucha humedad, y durante el monzón del noreste son frecuentes los aguaceros fuertes por la tarde o por la noche. Muchos fans llevan un chubasquero ligero, ya que en los conciertos en estadios no suelen permitirse los paraguas.
   - q: ¿Dónde suelen alojarse los fans para los conciertos de Bukit Jalil?
@@ -20,7 +20,7 @@ faq:
 
 ## Dos noches en Bukit Jalil
 
-Un solo estadio para dos noches. La gira World Tour XX: COSMOS de BIGBANG incluye dos fechas en Kuala Lumpur: el 9 y el 10 de enero de 2027. Ambos conciertos son en el TM Stadium Nasional de Bukit Jalil, el estadio nacional de fútbol, situado en el sur de la ciudad.
+Un solo estadio para dos noches. La gira World Tour XX: COSMOS de BIGBANG incluye dos fechas en Kuala Lumpur: el sábado 9 de enero de 2027 a las 20:00 y el domingo 10 de enero a las 19:00. Ambos conciertos son en el TM Stadium Nasional de Bukit Jalil, el estadio nacional de fútbol, situado en el sur de la ciudad.
 
 La fecha original es la del 9 de enero. La del 10 se sumó después, cuando la demanda desbordó la primera noche. El nombre de la gira alude a un hito del grupo: BIGBANG debutó en 2006, de modo que esta serie de conciertos coincide con su vigésimo aniversario. Los fans de Malasia, a quienes se conoce como VIP al igual que a los seguidores de BIGBANG de todo el mundo, tienen así un estadio entero para celebrarlo.
 
@@ -42,13 +42,18 @@ El tren es la opción más sencilla. La estación de Bukit Jalil pertenece a la 
 
 Lo difícil es la salida. Cuando termina un concierto con el estadio lleno, el andén de Bukit Jalil se abarrota enseguida y el personal de la estación suele contener a la gente y dejarla pasar por tandas. Muchos fans caminan hasta la estación siguiente o esperan a que pase la primera avalancha en Pavilion Bukit Jalil, el centro comercial próximo al complejo.
 
-En Malasia, la principal aplicación de transporte con conductor es Grab. Tras los bises, las recogidas justo a la salida del estadio se colapsan, así que muchos usuarios se alejan unas cuantas calles y piden el coche desde allí. En los tornos del LRT se puede pagar con la tarjeta Touch 'n Go o con una tarjeta bancaria sin contacto.
+En Malasia, la principal aplicación de transporte con conductor es Grab. Tras los bises, las recogidas justo a la salida del estadio se colapsan, así que muchos usuarios se alejan unas cuantas calles y piden el coche desde allí. Para viajar en el LRT, lleva una tarjeta Touch 'n Go o compra una ficha en la estación. No cuentes con poder pasar por los tornos acercando una tarjeta bancaria.
 
 ## Entradas y segunda fecha
 
-Las entradas de ambas noches las venden el organizador de la gira y su plataforma de venta autorizada, que son los únicos canales oficiales. Los planos de asientos, las categorías y los precios de los conciertos de Kuala Lumpur figuran en la página oficial de venta, no en los anuncios de reventa.
+Fantopia es la plataforma oficial de venta de entradas para ambas noches. Las entradas del 9 de enero se agotaron el 22 de septiembre y ese mismo día se anunció el concierto del 10 de enero. Los detalles de las localidades se publican a partir del 7 de enero, así que vuelve a consultar tu reserva esa semana. Los planos de asientos, las categorías y los precios figuran en la página de Fantopia, no en los anuncios de reventa.
 
-Los conciertos en estadios de Malasia suelen contar con normas de acceso por escrito sobre la transferencia de entradas, la comprobación de documentos de identidad, el tamaño de los bolsos y los objetos permitidos. Quienes compran a revendedores no oficiales descubren a veces que una entrada a nombre de otra persona no les permite pasar el control. En la página oficial de venta se detallan las normas de cada concierto.
+Las normas de acceso para estas dos noches son estrictas:
+
+- **Entra con tu grupo:** todos los integrantes de una misma reserva deben entrar con el titular de la cuenta de Fantopia, al mismo tiempo y en la misma zona.
+- **Lleva el documento de identidad original:** el nombre y el número de documento del comprador deben coincidir con los del documento de identidad o el pasaporte.
+- **Abre la entrada en el móvil:** no se aceptan capturas de pantalla ni fotografías de la entrada electrónica.
+- **Comprueba los límites de edad:** los niños de 7 años o menos no pueden entrar. Tampoco se permite el acceso a las zonas de pie a los niños de 10 años o menos ni a las embarazadas.
 
 ## Noche de concierto al estilo de Bukit Jalil
 

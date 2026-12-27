@@ -26,21 +26,21 @@ gallery: []
 tags:
   - sapporo
   - event
-quickAnswer: The ALGS 2027 Championship (Apex Legends) has its dates set for January 28-31, 2027, at the Daiwa House PREMIST DOME in Sapporo. Electronic Arts and Respawn Entertainment publish tickets and the daily schedule through the official ALGS channels. Most fans reach the dome on the Toho subway line to Fukuzumi Station, then walk about 10 minutes.
+quickAnswer: The ALGS 2027 Championship (Apex Legends) has its dates set for January 28-31, 2027, at the Daiwa House PREMIST DOME in Sapporo. Zaiko sells the tickets, and the official ALGS site has the link and the daily schedule. Most fans reach the dome on the Toho subway line to Fukuzumi Station, then walk about 10 minutes.
 faq:
   - q: When and where is the ALGS 2027 Championship?
     a: The dates are January 28-31, 2027, and the venue for all four days is the Daiwa House PREMIST DOME in Sapporo's Toyohira ward, Japan.
   - q: How do I get to the Daiwa House PREMIST DOME?
     a: Take the Toho subway line to Fukuzumi Station, then walk about 10 minutes to the dome. The Toho Line runs direct from Sapporo Station and Odori, and from New Chitose Airport the JR Rapid Airport train reaches Sapporo Station in about 40 minutes.
   - q: Where are tickets and the match schedule published?
-    a: Electronic Arts and Respawn Entertainment publish ticket links, pass types and the daily schedule through the official ALGS site and social channels. Prices are listed there.
+    a: Zaiko sells the tickets, and the official ALGS site links to it. Thursday and Friday have general admission only. Saturday and Sunday also have premium tickets, which let you in an hour before everyone else. The daily schedule is on the ALGS site too.
   - q: What is the weather like in Sapporo in late January?
     a: 'It is deep winter: below-freezing temperatures, packed snow and icy pavements. The dome is heated inside, so fans usually wear grippy boots and a coat they can pack down, and use the underground walkways in the city centre.'
   - q: What else is there to do in Sapporo around the event?
     a: Try miso ramen at Ganso Ramen Yokocho in Susukino, soup curry or jingisukan grilled lamb, and seafood near Nijo Market. You can also walk Odori Park to the Sapporo TV Tower. The Sapporo Snow Festival is held in Odori Park every February.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-28'
 ---
 ## Four days under the silver dome
 
@@ -52,14 +52,15 @@ The setting is a building better known for football than firefights. The Daiwa H
 
 The dates are January 28-31, 2027. All four days use the same venue, the Daiwa House PREMIST DOME. The organisers are Electronic Arts and Respawn Entertainment.
 
-EA and Respawn publish the ticket links, day passes and match schedule through the official ALGS site and social channels. Ticket prices and session times appear there, not here. In ALGS Championships the early days usually narrow the field through group stages. The final day usually decides the title using the match-point format, where a team must first reach a points threshold and then win a game.
+Zaiko sells the tickets, and the official ALGS site has the link and the match schedule. Thursday and Friday have general admission only. Saturday and Sunday also have premium tickets, which let you in an hour before everyone else. If you buy at the student price, bring your student ID, because it is checked at the venue. In ALGS Championships the early days usually narrow the field through group stages. The final day usually decides the title using the match-point format, where a team must first reach a points threshold and then win a game.
 
 ## The Toho Line run to Fukuzumi
 
 Getting there is simple, even in snow. The nearest subway stop is Fukuzumi Station on the Toho Line, the line marked in blue on Sapporo's subway maps. From the station, the dome is roughly a 10-minute walk along a wide road built for matchday crowds.
 
 - **From Sapporo Station:** the Toho Line runs direct to Fukuzumi, with no transfer.
-- **From Susukino or Odori:** walk or ride to Odori Station, then take the Toho Line south-east.
+- **From Odori:** the same line, also direct.
+- **From Susukino:** go to Hosui-Susukino Station, which is on the Toho Line. Susukino Station itself is on the Namboku Line.
 - **From New Chitose Airport:** the JR Rapid Airport train reaches Sapporo Station in about 40 minutes. From there, change to the subway.
 
 On event days, attendees usually stream out of the same Fukuzumi exits as everyone else. Staff with signs normally direct the flow toward the dome. After the last match, expect a long, slow line back into the station.
@@ -103,6 +104,6 @@ Other Sapporo staples worth an evening:
 
 ## Where fans base themselves
 
-Most visitors stay near Sapporo Station or Susukino instead of by the dome. Both areas sit on the Toho Line, so the ride to Fukuzumi is direct. Hotels cluster around both, and the underground walkways connect them.
+Most visitors stay near Sapporo Station or Susukino instead of by the dome. Both areas have a Toho Line stop, Sapporo Station and Hosui-Susukino, so the ride to Fukuzumi is direct. Hotels cluster around both, and the underground walkways connect them.
 
 Odori Park runs east to west between the two areas. The Sapporo TV Tower stands at its eastern end. The Sapporo Snow Festival is held there every February, usually starting soon after this event ends. Travellers who extend their trip by a few days sometimes see the snow sculptures going up along the park.

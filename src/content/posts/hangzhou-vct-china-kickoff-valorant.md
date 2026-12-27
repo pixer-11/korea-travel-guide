@@ -26,28 +26,28 @@ gallery: []
 tags:
   - hangzhou
   - event
-quickAnswer: VCT China Kickoff (Valorant) is the opening tournament of the 2027 Chinese Valorant season in Hangzhou. The dates are January 14-31, 2027, at Hangzhou Esports Center, with 12 teams competing for spots at Masters Seoul. Riot Games publishes the schedule and ticket information on valorantesports.com.
+quickAnswer: VCT China Kickoff (Valorant) is the opening tournament of the 2027 Chinese Valorant season in Hangzhou. The dates are January 14-31, 2027, at Hangzhou Esports Center, with 12 teams competing for three places at Masters Seoul. Riot Games publishes the schedule and ticket information on valorantesports.com.
 faq:
   - q: When is VCT China Kickoff 2027?
     a: The dates are January 14-31, 2027. Riot Games publishes the day-by-day match schedule and bracket on valorantesports.com.
   - q: Where is the VCT China Kickoff venue?
     a: The venue is Hangzhou Esports Center in Gongshu District, north of the West Lake area. It was the esports venue for the Hangzhou Asian Games. Taxi drivers know it as 杭州电竞中心.
   - q: What is at stake at the Kickoff?
-    a: Twelve teams compete for qualification to Masters Seoul, the first international Valorant event of the 2027 season.
+    a: Twelve teams compete, and the top three qualify for Masters Seoul, the first international Valorant event of the 2027 season.
   - q: Where are tickets sold, and what ID do foreign fans need?
     a: Ticket information is published by Riot Games on valorantesports.com. Large events in China typically use real-name ticketing, and international visitors usually register with their passport. The same passport is then shown at entry.
   - q: How do people get to Hangzhou for the event?
     a: Most visitors arrive by high-speed rail into Hangzhou East Railway Station, around an hour from Shanghai Hongqiao, or fly into Hangzhou Xiaoshan International Airport. The city metro connects both to the centre.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-28'
 ---
 
-## Eighteen days, twelve teams, one ticket to Seoul
+## Eighteen days, twelve teams, three places in Seoul
 
 The Chinese Valorant season opens here. VCT China Kickoff is Riot Games' season-opening tournament for the China league, one of the four international leagues in the Valorant Champions Tour. The other three are Americas, EMEA and Pacific.
 
-The dates are January 14-31, 2027. Twelve teams compete for qualification to Masters Seoul, the first international event of the competitive year. That makes the Kickoff more than a warm-up: a team's whole first half of the season can depend on how it plays in these two and a half weeks.
+The dates are January 14-31, 2027. Twelve teams play a triple-elimination bracket, so a team goes home after its third defeat. The top three go on to Masters Seoul, the first international event of the competitive year. That makes the Kickoff more than a warm-up: a team's whole first half of the season can depend on how it plays in these two and a half weeks.
 
 Valorant is Riot's five-versus-five tactical shooter. Rounds are short, economies swing, and a single clutch can flip a map. In China the game is known as 无畏契约 (Wúwèi Qìyuē), and that name appears across Chinese-language signage and broadcasts.
 
@@ -61,7 +61,7 @@ The arena sits in Gongshu District, north of the West Lake area and the older ci
 
 Riot Games runs the event. It publishes the daily match schedule, the bracket and ticket information on valorantesports.com, and lists the participating teams there too.
 
-Large live events in China commonly use real-name ticketing, where each ticket is tied to the holder's ID. International visitors usually register with a passport number, and the same passport is typically what gets scanned at entry. Weekend match days and the final stretch at the end of January tend to draw the biggest crowds. Early group days are usually easier to get into.
+Large live events in China commonly use real-name ticketing, where each ticket is tied to the holder's ID. International visitors usually register with a passport number, and the same passport is typically what gets scanned at entry. Weekend match days and the final stretch at the end of January tend to draw the biggest crowds. The first days are usually easier to get into.
 
 ## Paying, cheering and getting in
 

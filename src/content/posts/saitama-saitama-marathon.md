@@ -23,14 +23,14 @@ gallery: []
 tags:
   - saitama
   - event
-quickAnswer: The Saitama Marathon 2027 (the 4th edition) is on Sunday, February 14, 2027, in Saitama, with the start and finish around GMO Arena Saitama (Saitama Super Arena) beside Saitama-Shintoshin Station. Runner entries and the official schedule are handled by the organiser's Saitama Marathon site. Watching from the roadside needs no ticket at all.
+quickAnswer: The Saitama Marathon 2027 (the 4th edition) is on Sunday, February 14, 2027, in Saitama, with the start and finish around GMO Arena Saitama (Saitama Super Arena) beside Saitama-Shintoshin Station. The full marathon starts at 9am, with a six-hour limit. Entries have closed, but watching from the roadside needs no ticket at all.
 faq:
   - q: When is the Saitama Marathon 2027?
-    a: The date is Sunday, February 14, 2027. It is the fourth edition, billed as SAITAMA MARATHON 4th.
-  - q: Where do the Saitama Marathon start and finish?
+    a: The date is Sunday, February 14, 2027, and the full marathon starts at 9am. It is the fourth edition, billed as SAITAMA MARATHON 4th.
+  - q: Where does the Saitama Marathon start and finish?
     a: Both are around GMO Arena Saitama (Saitama Super Arena), a short walk from Saitama-Shintoshin Station on the JR Keihin-Tōhoku, Utsunomiya and Takasaki lines.
   - q: How do runners enter, and do spectators need tickets?
-    a: Runner entry, the course map and start times are handled through the organiser's official Saitama Marathon site. Spectators need no ticket; the roadside and the public plazas around the arena are open to everyone.
+    a: Entries for 2027 have closed. For runners from abroad the deadline was October 31, 2026. Spectators need no ticket; the roadside and the public plazas around the arena are open to everyone.
   - q: What is the weather like for the race?
     a: Mid-February in the Kantō region is usually cold and dry, often with clear skies. Runners typically wear a throwaway layer in the start pens. Spectators rely on hot canned drinks and kairo heat packs from convenience stores.
   - q: What is there to do near the arena after the race?
@@ -39,6 +39,7 @@ aiGenerated: true
 draft: false
 eventOffers:
   url: https://saitama-marathon.jp/entry/
+updatedDate: '2026-12-28'
 ---
 
 ## A start line built for crowds
@@ -49,16 +50,16 @@ The setting is Saitama-Shintoshin, a planned district of office towers and wide 
 
 ## The 2027 date and edition
 
-The date is Sunday, February 14, 2027. This is the fourth edition run under the Saitama Marathon name, billed as SAITAMA MARATHON 4th. The start and finish are both around GMO Arena Saitama.
+The date is Sunday, February 14, 2027. This is the fourth edition run under the Saitama Marathon name, billed as SAITAMA MARATHON 4th. The start and finish are both around GMO Arena Saitama. The full marathon starts at 9am and has a six-hour limit, so the finish closes at 3pm.
 
-Everything runners need sits with the organiser's official Saitama Marathon site:
+The organiser's official Saitama Marathon site has the rest:
 
-- entry categories
+- the rules for each race
 - the course map
 - wave start times
 - cut-off rules
 
-Domestic Japanese races often take entries through national running portals, so international runners usually begin at the official site and follow its entry link from there.
+Entries for 2027 have closed, and for runners from abroad the deadline was October 31, 2026. If you have a place in the full marathon, plan to be in Saitama the day before. Race packs for overseas runners are due to be handed out on Saturday, February 13, from 10am to 2pm, just outside the ticket gates of Saitama-Shintoshin Station.
 
 There's nothing to buy if you're spectating. The roadside is open to anyone, and the arena plaza is public space.
 
@@ -98,7 +99,7 @@ Mid-February is the heart of winter in the Kantō plain. The weather is usually 
 
 Spectators have the harder job in the cold. Standing still on a pavement for an hour is colder than running past it. Convenience stores sell hot canned coffee and heat packs called kairo, which are the standard Japanese answer to a cold roadside.
 
-The plum trees in the region's parks and shrine grounds begin flowering around this time of year. On a good year that adds a little colour to recovery walks.
+The plum trees in the region's parks and shrine grounds begin flowering around this time of year. In a good year that adds a little colour to recovery walks.
 
 ## After the finish: Ōmiya on foot
 

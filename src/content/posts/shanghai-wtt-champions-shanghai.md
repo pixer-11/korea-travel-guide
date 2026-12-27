@@ -42,12 +42,12 @@ aiGenerated: true
 draft: false
 eventOffers:
   url: https://detail.damai.cn/item.htm?id=1104040236234
-updatedDate: '2026-12-22'
+updatedDate: '2026-12-28'
 ---
 
 ## Six days of top-level table tennis
 
-The Champions tier is where the rankings get serious. World Table Tennis runs this level as a short, invitation-style event with a compact singles draw. That means no long qualifying days: the top players meet each other from the first round.
+The Champions tier is where the rankings get serious. World Table Tennis runs this level as a short, invitation-style event with a compact singles draw. That means no long qualifying days: the top players meet each other from the first round. The field is 32 men and 32 women, and one defeat ends a player's week.
 
 The dates for WTT Champions Shanghai are January 19–24, 2027. The field draws elite players from China, Japan and Korea, the three countries that dominate the world rankings. Watching that standard in China, where table tennis is the national sport, is very different from watching it on a stream.
 
@@ -59,7 +59,7 @@ Table tennis is fast, and the seating decides what you actually see:
 
 - **Lower side seats** show spin, footwork and the serve toss clearly.
 - **End seats** show the angles, but the near player blocks part of the table.
-- **Upper tiers** make it easier to follow two tables at once during early rounds, when matches overlap.
+- **Upper tiers** give the best overall view. Matches are played one after another on a single table, so every seat faces the same action.
 
 ## Getting to the arena
 
@@ -97,7 +97,7 @@ A few habits help you fit in:
 
 ## Shanghai in late January
 
-January is cold and damp in Shanghai. Daytime temperatures usually sit just above freezing to the high single digits Celsius. The arena is heated, but the riverside walk to the metro is exposed to the wind. Attendees usually dress in layers they can take off once they're inside.
+January is cold and damp in Shanghai. Daytime temperatures usually range from just above freezing to the high single digits Celsius. The arena is heated, but the riverside walk to the metro is exposed to the wind. Attendees usually dress in layers they can take off once they're inside.
 
 The dates fall about two weeks before Lunar New Year, which is on February 6, 2027. Red lanterns and festive displays go up across the city during these weeks. Long-distance trains fill quickly as people head home for the holiday.
 

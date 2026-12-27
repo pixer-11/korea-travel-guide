@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: seoul-fujii-kaze-prema-tour
-srcHash: '322c1899074e'
+srcHash: '0fdcf7e29f5e'
 title: 'Gira Prema de Fujii Kaze en Seúl: fecha, entradas y recinto'
 description: La gira Prema de Fujii Kaze llega el 9 de enero de 2027 al Gocheok Sky Dome, en el distrito seulense de Guro-gu. Los enlaces de venta de entradas y el calendario completo de la gira figuran en la web oficial de Fujii Kaze.
-quickAnswer: La gira Prema de Fujii Kaze tiene parada en el Gocheok Sky Dome, en el distrito seulense de Guro-gu, el 9 de enero de 2027. Los enlaces de venta de entradas y el calendario de la gira figuran en la web oficial de Fujii Kaze. El estadio queda a pocos minutos a pie de la estación de Guil (Guil Station), en la línea 1 del metro de Seúl. Como el concierto es bajo techo, el frío de enero solo se nota en las colas del exterior.
+quickAnswer: La gira Prema de Fujii Kaze tiene parada en el Gocheok Sky Dome, en el distrito seulense de Guro-gu, el 9 de enero de 2027. Las puertas se abren a las 16:30 y el concierto empieza a las 18:00. Están prohibidos los bastones luminosos, los carteles de apoyo y cualquier objeto que emita luz o sonido. El estadio queda a pocos minutos a pie de la estación de Guil (Guil Station), en la línea 1 del metro de Seúl. Como el concierto es bajo techo, el frío de enero solo se nota en las colas del exterior.
 faq:
   - q: ¿Cuándo y dónde actúa Fujii Kaze con la gira Prema en Seúl?
-    a: En el Gocheok Sky Dome, situado en el distrito seulense de Guro-gu, el 9 de enero de 2027.
+    a: En el Gocheok Sky Dome, situado en el distrito seulense de Guro-gu, el sábado 9 de enero de 2027. Las puertas se abren a las 16:30 y el concierto empieza a las 18:00.
   - q: ¿Dónde se publican las entradas para el concierto de Seúl?
-    a: En la web oficial de Fujii Kaze se encuentran los enlaces de venta y el calendario de la gira Prema. En Corea es habitual que la entrada vaya vinculada a la identidad del comprador, por lo que los aficionados extranjeros suelen llevar el pasaporte al recinto.
+    a: La página oficial de la gira de Fujii Kaze incluye un enlace a Melon Ticket, que vende las entradas para el concierto de Seúl. En Corea es habitual que la entrada vaya vinculada a la identidad del comprador, por lo que los aficionados extranjeros suelen llevar el pasaporte al recinto.
   - q: ¿Cuál es la estación de metro más cercana al Gocheok Sky Dome?
     a: La más próxima es la estación de Guil (Guil Station), de la línea 1 del metro de Seúl. Desde la salida 2, siga recto unos tres minutos a pie hasta el estadio. La estación de Gaebong, de la misma línea, también permite llegar caminando.
   - q: ¿Puede afectar al concierto el tiempo de enero?
@@ -20,7 +20,7 @@ faq:
 
 ## Una noche, un estadio cubierto y un piano
 
-La fecha de Seúl es el 9 de enero de 2027. Fujii Kaze lleva su gira Prema al Gocheok Sky Dome, el estadio de béisbol cubierto del suroeste de la ciudad. Es un recinto enorme para un artista que empezó su carrera grabándose al piano con una cámara en la Okayama rural.
+La fecha de Seúl es el 9 de enero de 2027, con apertura de puertas a las 16:30 y comienzo del concierto a las 18:00. Fujii Kaze lleva su gira Prema al Gocheok Sky Dome, el estadio de béisbol cubierto del suroeste de la ciudad. Es un recinto enorme para un artista que empezó su carrera grabándose al piano con una cámara en la Okayama rural.
 
 Ese origen se nota en lo que suena. Kaze reunió a sus seguidores en YouTube con versiones al piano que cantaba en el dialecto de su Okayama natal. Más tarde, gracias a las aplicaciones de vídeos cortos, «Shinunoga E-Wa» llegó mucho más allá de Japón, y en buena parte por eso un artista que canta en japonés es capaz de llenar un estadio en Corea.
 
@@ -36,7 +36,7 @@ Los detalles de la gira y los enlaces de venta de entradas están en la web ofic
 
 El Gocheok Sky Dome fue el primer estadio de béisbol cubierto de Corea del Sur y, durante la temporada, acoge los partidos de los Kiwoom Heroes. Se alza junto al arroyo Anyangcheon, en Guro-gu, y su cubierta curva de tono claro se distingue fácilmente desde las vías elevadas de la línea 1.
 
-Por dentro, las gradas son empinadas y el espacio queda totalmente cerrado. En los conciertos, el escenario suele montarse en uno de los extremos del antiguo terreno de juego; sobre el césped se colocan localidades de pista y alrededor se elevan las gradas escalonadas. Gracias a la cubierta fija, el sonido no se escapa del edificio y el tiempo nunca obliga a suspender el espectáculo.
+Por dentro, las gradas son empinadas y el espacio queda totalmente cerrado. En los conciertos, el escenario suele montarse en uno de los extremos del terreno de juego; sobre el césped se colocan localidades de pista y alrededor se elevan las gradas escalonadas. Gracias a la cubierta fija, el sonido no se escapa del edificio y el tiempo nunca obliga a suspender el espectáculo.
 
 En cuanto a las localidades:
 - **Las secciones de pista** son las más cercanas al escenario, pero al ser planas, la visibilidad depende de la estatura.
@@ -60,6 +60,7 @@ En enero, Seúl está con frecuencia bajo cero. Quienes esperan en las colas ext
 Algunas costumbres que conviene conocer:
 - **Identificación**: en Corea, la venta de entradas para conciertos suele vincular cada entrada a la identidad del comprador. Los aficionados extranjeros acostumbran a llevar el pasaporte.
 - **Teléfonos**: las normas sobre grabar las fija el equipo del artista, y el personal del recinto aplica lo que se anuncie esa misma noche.
+- **Qué dejar en casa**: en esta gira están prohibidos los bastones luminosos, los carteles de apoyo y cualquier objeto que emita luz o sonido.
 - **Ambiente**: el público coreano canta las canciones, aclama con fuerza entre tema y tema y guarda silencio en las baladas. Los temas íntimos al piano suelen ser los que reciben más respeto en la sala.
 - **Comida**: para picar algo o comprar bebida antes del concierto están las tiendas de conveniencia cercanas a la estación de Guil. En las calles que rodean el estadio apenas hay sitios donde sentarse a comer.
 

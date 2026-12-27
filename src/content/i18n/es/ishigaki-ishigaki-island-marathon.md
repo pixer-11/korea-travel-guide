@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: ishigaki-ishigaki-island-marathon
-srcHash: '68ae524a84f3'
+srcHash: 'ccfbbac3cf82'
 title: 'Maratón de la Isla de Ishigaki: fechas, inscripciones y sede (Ishigaki)'
 description: La fecha del Maratón de la Isla de Ishigaki es el domingo 17 de enero de 2027. Su sede es el estadio de atletismo del Parque Deportivo Central de Ishigaki, en la isla de Ishigaki, dentro del archipiélago okinawense de Yaeyama.
-quickAnswer: 'La fecha del Maratón de la Isla de Ishigaki es el domingo 17 de enero de 2027. Su sede es el estadio de atletismo del Parque Deportivo Central de Ishigaki (Ishigaki Central Sports Park Athletic Field), en la isla de Ishigaki, dentro del archipiélago okinawense de Yaeyama. Esta 24.ª edición ofrece tres pruebas: maratón, media maratón y 10 km. Las inscripciones, que hacen las veces de entradas, y los horarios de salida corresponden a la web oficial de la organización.'
+quickAnswer: 'La fecha del Maratón de la Isla de Ishigaki es el domingo 17 de enero de 2027. Su sede es el estadio de atletismo del Parque Deportivo Central de Ishigaki (Ishigaki Central Sports Park Athletic Field), en la isla de Ishigaki, dentro del archipiélago okinawense de Yaeyama. Esta 24.ª edición ofrece cuatro pruebas: maratón, media maratón, 10 km y relevos de 10 km. Las inscripciones ya están cerradas. Los corredores deben recoger el dorsal el sábado 16 de enero, ya que no se entregan dorsales la mañana de la carrera.'
 faq:
   - q: ¿Cuándo y dónde es el Maratón de la Isla de Ishigaki de 2027?
     a: La fecha de la 24.ª edición es el domingo 17 de enero de 2027. Su sede es el estadio de atletismo del Parque Deportivo Central de Ishigaki, en la isla de Ishigaki (Okinawa).
   - q: ¿En qué distancias puedo inscribirme?
-    a: 'Hay tres: maratón, media maratón y una carrera en ruta de 10 km. En la web oficial de la organización figuran los detalles de inscripción, el mapa del recorrido y los tiempos de corte.'
+    a: Hay cuatro pruebas. El maratón sale a las 9:00, la carrera de 10 km y los relevos de 10 km por equipos de cinco a las 9:30, y la media maratón a las 9:50. Las inscripciones para esta edición ya están cerradas.
   - q: ¿Cómo se llega a Ishigaki para la carrera?
     a: En avión, hasta el nuevo aeropuerto de Ishigaki (New Ishigaki Airport). Cuenta con vuelos nacionales directos desde Naha, además de rutas de temporada desde grandes aeropuertos de las islas principales, como Tokio y Osaka. Autobuses y taxis comunican el aeropuerto con el centro de Ishigaki, donde se aloja la mayoría de los corredores.
   - q: ¿Qué tiempo suele hacer en Ishigaki en enero?
@@ -22,19 +22,20 @@ faq:
 
 Ishigaki queda mucho más cerca de Taiwán que de Tokio, y precisamente esa ubicación constituye todo el encanto de esta carrera. Mientras en la mayor parte de Japón se corre en pleno invierno con mallas largas, aquí los participantes toman la salida a mediados de enero en una isla subtropical, por carreteras que atraviesan campos de caña de azúcar y nunca se alejan demasiado del mar.
 
-La fecha del 24.º Maratón de la Isla de Ishigaki (石垣島マラソン) es el domingo 17 de enero de 2027. Hay tres distancias:
+La fecha del 24.º Maratón de la Isla de Ishigaki (石垣島マラソン) es el domingo 17 de enero de 2027. Hay cuatro pruebas:
 
-- Maratón (42,195 km)
-- Media maratón
-- Carrera en ruta de 10 km
+- Maratón (42,195 km), con salida a las 9:00
+- Media maratón, con salida a las 9:50. Sus 21,6 km la hacen algo más larga que una media maratón estándar
+- Carrera en ruta de 10 km, con salida a las 9:30
+- Relevos de 10 km, con cinco corredores que recorren 2 km cada uno y salida a las 9:30
 
-Con veintitrés ediciones anteriores a sus espaldas, no se trata de ningún experimento, sino de una cita fija del calendario invernal de la isla. Muchos corredores la viven como unas vacaciones de invierno con una carrera incluida.
+Con veintitrés ediciones anteriores a sus espaldas, no se trata de ningún experimento, sino de una cita fija del calendario invernal de la isla. Muchos corredores la viven como unas vacaciones de invierno con una carrera incluida. Las inscripciones para esta edición se cerraron a principios de noviembre de 2026. Para participar hay que tener al menos 16 años, salvo en los relevos, en los que se puede participar desde el primer ciclo de secundaria. Nadie puede correr en lugar de otra persona.
 
 ## La sede: estadio de atletismo del Parque Deportivo Central de Ishigaki
 
 El centro neurálgico de la edición de 2027 es el estadio de atletismo del Parque Deportivo Central de Ishigaki (Ishigaki Central Sports Park Athletic Field). Se trata del principal recinto de atletismo del parque deportivo municipal, con pista, gradas y una amplia explanada de césped. La mañana de la carrera, ese espacio se llena de guardarropas, corredores calentando y familias.
 
-La organización publica en su web oficial el mapa del recorrido, los horarios de salida y los tiempos de corte. En Japón, las carreras en ruta suelen ceñirse con rigor al horario publicado.
+La organización publica en su web oficial el mapa del recorrido y los tiempos de corte. El tiempo límite del maratón es de siete horas. En Japón, las carreras en ruta suelen ceñirse con rigor al horario publicado.
 
 ## Cómo llegar a Ishigaki en enero
 
@@ -49,7 +50,7 @@ Aunque la isla es pequeña, el autobús público pasa con poca frecuencia. Mucho
 Algunas costumbres, heredadas en su mayoría de la cultura deportiva japonesa, facilitan el fin de semana:
 
 - **El alojamiento, lo primero.** Las plazas hoteleras de Ishigaki son limitadas, por lo que los corredores procedentes de las islas principales suelen reservar cama en cuanto obtienen su dorsal.
-- **Recogida del dorsal.** En muchos maratones japoneses el dorsal se recoge la víspera. La guía de la organización explica el procedimiento de esta carrera.
+- **El dorsal se recoge la víspera.** La recogida es el sábado 16 de enero, de 9:00 a 19:00, en la pista principal del Gimnasio Municipal de Ishigaki (Ishigaki City General Gymnasium). Lleva tu vale de canje. El día de la carrera no se entrega nada, así que llega a la isla a más tardar el sábado.
 - **Los tiempos de corte se cumplen.** En los maratones japoneses, los puntos de control suelen cerrarse a la hora exacta. Quienes van justos de tiempo consultan la tabla de cortes antes de la salida.
 - **La basura, con uno mismo.** En Japón escasean las papeleras públicas. Los envoltorios de los geles van a los contenedores de los avituallamientos, nunca a la cuneta.
 - **El efectivo sigue contando.** El pago con tarjeta y con el móvil se ha extendido, pero las pequeñas izakayas y los locales familiares de soba de la isla a menudo prefieren efectivo.

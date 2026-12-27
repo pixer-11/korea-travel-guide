@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: tokyo-bruno-mars-the-romantic-tour-in-japan-tokyo-dome
-srcHash: '8a525071fcb8'
+srcHash: '5447518ddecc'
 title: 'Bruno Mars: The Romantic Tour en Japón (Tokyo Dome): fechas, entradas y recinto (Tokio)'
 description: Bruno Mars actúa en el Tokyo Dome, en el distrito tokiota de Bunkyo, el 27 y el 28 de enero de 2027. Son las dos últimas noches de su gira de 12 conciertos por los estadios cubiertos de seis ciudades japonesas dentro de The Romantic Tour.
-quickAnswer: Bruno Mars actúa en el Tokyo Dome, en el distrito tokiota de Bunkyo, el 27 y el 28 de enero de 2027. Con estas dos noches cierra su gira de 12 conciertos por los estadios cubiertos de seis ciudades japonesas dentro de The Romantic Tour. Las estaciones más cercanas son Suidobashi (líneas JR Chuo-Sobu y Toei Mita) y Korakuen (líneas Marunouchi y Namboku). En Japón, las entradas para estos estadios suelen ser digitales y van a nombre del comprador, de modo que el control de identidad en la puerta es importante.
+quickAnswer: Bruno Mars actúa en el Tokyo Dome, en el distrito tokiota de Bunkyo, el 27 y el 28 de enero de 2027. Con estas dos noches cierra su gira de 12 conciertos por los estadios cubiertos de seis ciudades japonesas dentro de The Romantic Tour. Las estaciones más cercanas son Suidobashi (líneas JR Chuo-Sobu y Toei Mita) y Korakuen (líneas Marunouchi y Namboku). Las puertas se abren a las 16:00 y el espectáculo comienza a las 18:00. Está previsto que Bruno Mars salga al escenario a las 18:45. La entrada lleva su nombre, así que lleve el original de un documento de identidad con fotografía. Los menores de 6 años no pueden entrar.
 faq:
   - q: ¿Cuáles son las fechas de Bruno Mars en el Tokyo Dome?
-    a: En Tokio, Bruno Mars actúa el 27 y el 28 de enero de 2027. Las dos noches son en el Tokyo Dome y con ellas cierra su gira de 12 conciertos por los estadios cubiertos de seis ciudades japonesas dentro de The Romantic Tour.
+    a: En Tokio, Bruno Mars actúa el 27 y el 28 de enero de 2027. Las dos noches son en el Tokyo Dome y con ellas cierra su gira de 12 conciertos por los estadios cubiertos de seis ciudades japonesas dentro de The Romantic Tour. Las puertas se abren a las 16:00 y el espectáculo comienza a las 18:00.
   - q: ¿Qué estación queda más cerca del Tokyo Dome?
     a: 'La más cercana es la estación de Suidobashi: la salida Oeste de la línea JR Chuo-Sobu o la salida A3 de la línea Toei Mita. A pocos minutos a pie están también la estación de Korakuen (líneas Marunouchi y Namboku) y la de Kasuga (líneas Oedo y Mita).'
   - q: ¿Hace falta documentación para entrar a un concierto en el Tokyo Dome?
-    a: En los conciertos en estadios japoneses es habitual que las entradas electrónicas vayan a nombre del comprador, y el personal puede pedir un documento de identidad con fotografía que coincida con el del titular. Los visitantes extranjeros suelen llevar el pasaporte.
+    a: Sí. La entrada lleva impreso el nombre del asistente y solo se acepta el original de un documento de identidad con fotografía. No se admiten copias ni fotos del documento. Los visitantes extranjeros suelen llevar el pasaporte.
   - q: ¿Se pueden hacer fotos o grabar vídeos durante el concierto?
     a: En los conciertos en Japón, por lo general, está prohibido filmar y fotografiar, y el personal del recinto hace cumplir la norma. Tampoco suele permitirse volver a entrar una vez que se sale.
   - q: ¿Qué se puede hacer cerca del Tokyo Dome antes del concierto?
@@ -20,7 +20,7 @@ faq:
 
 ## Dos noches para cerrar la gira
 
-La gira termina en el Gran Huevo. En Tokio, Bruno Mars actúa el 27 y el 28 de enero de 2027, y el escenario de ambas noches es el Tokyo Dome. Con estas dos fechas pone fin a sus 12 conciertos en los estadios cubiertos de seis ciudades japonesas dentro de The Romantic Tour, una serie sin precedentes para un artista extranjero en el país.
+La gira termina en el Gran Huevo. En Tokio, Bruno Mars actúa el 27 y el 28 de enero de 2027, y el escenario de ambas noches es el Tokyo Dome. Las puertas se abren a las 16:00, el telonero DJ Pee .Wee actúa a partir de las 18:00 y está previsto que Bruno Mars salga al escenario a las 18:45. Con estas dos fechas pone fin a sus 12 conciertos en los estadios cubiertos de seis ciudades japonesas dentro de The Romantic Tour, una serie sin precedentes para un artista extranjero en el país.
 
 Desde hace años, Japón figura entre sus mercados más fieles. Su repertorio abarca mucho terreno, desde el funk retro de *24K Magic* hasta las baladas en falsete de sus primeros discos, y aquí el público de los grandes recintos se sabe de memoria tanto los éxitos como las canciones menos conocidas. Las dos noches de Tokio son el broche final, y una última noche siempre tiene un ambiente distinto.
 
@@ -43,7 +43,9 @@ Al terminar el concierto, unas 50.000 personas salen a la vez y la estación JR 
 
 ## Cómo funcionan los conciertos en estadios japoneses
 
-Los conciertos en Japón siguen un sistema propio, y conocerlo es una ventaja. Las entradas para los estadios suelen venderse por sorteo y se emiten como entradas electrónicas en el móvil. Con frecuencia, el número de asiento no aparece hasta poco antes del concierto. En los accesos, el personal puede pedir un documento de identidad con fotografía que coincida con el nombre del titular, por lo que los visitantes extranjeros llevan consigo el pasaporte.
+Los conciertos en Japón siguen un sistema propio, y conocerlo es una ventaja. Las entradas para los estadios suelen venderse por sorteo y se emiten como entradas electrónicas en el móvil. Con frecuencia, el número de asiento no aparece hasta poco antes del concierto. Cada entrada lleva impreso el nombre del asistente y solo se acepta el original de un documento de identidad con fotografía, por lo que los visitantes extranjeros llevan consigo el pasaporte.
+
+Las entradas para las dos noches de Tokio ya se habían agotado cuando el promotor puso más a la venta a través de Ticket Pia el 26 de diciembre. No compre entradas a revendedores no oficiales, porque el promotor puede denegarle el acceso con esas entradas. Los menores de 6 años no pueden entrar y todos los demás necesitan entrada.
 
 - **Las colas de artículos oficiales** (los «goods») se forman horas antes de la apertura de puertas, y las tallas más solicitadas suelen agotarse. Muchos aficionados hacen primero esa cola y después van a comer.
 - **Grabaciones**: por lo general está prohibido filmar y hacer fotos durante el concierto, y el personal vela por que se cumpla.

@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: melbourne-australian-open-2027
-srcHash: 'c5175c694d53'
+srcHash: 'b23c3a89684f'
 title: 'Abierto de Australia 2027: fechas, entradas y sede (Melbourne)'
-description: El Abierto de Australia 2027 se disputará del 11 al 31 de enero de 2027 en Melbourne Park, en Melbourne. Las entradas las vende Tennis Australia en la web oficial del torneo.
-quickAnswer: El Abierto de Australia 2027 se disputará del 11 al 31 de enero de 2027 en Melbourne Park, en Melbourne. Las entradas las vende Tennis Australia en la web oficial del torneo. La semana inaugural abre el torneo, el cuadro principal empieza el 17 de enero y las finales individuales se jugarán los días 30 y 31 de enero. La mayoría del público llega a pie desde la estación de Flinders Street o en el tranvía que recorre Batman Avenue.
+description: El Abierto de Australia 2027 se disputará del 10 al 31 de enero de 2027 en Melbourne Park, en Melbourne, con el cuadro principal a partir del 17 de enero. Ticketmaster es el punto de venta oficial de entradas.
+quickAnswer: El Abierto de Australia 2027 se disputará del 10 al 31 de enero de 2027 en Melbourne Park, en Melbourne. Ticketmaster es el punto de venta oficial de entradas. El torneo arranca con la semana inaugural, con el Kids Tennis Day el 10 de enero y la fase previa del 11 al 14 de enero. El cuadro principal empieza el 17 de enero y las finales individuales se jugarán los días 30 y 31 de enero. La mayoría del público llega a pie desde la estación de Flinders Street o en el tranvía que recorre Batman Avenue.
 faq:
   - q: ¿Cuándo se celebra el Abierto de Australia 2027?
-    a: Del 11 al 31 de enero de 2027, en Melbourne Park. El torneo arranca con la semana inaugural, el cuadro principal empieza el domingo 17 de enero y las finales individuales se disputan el 30 y el 31 de enero.
+    a: Del 10 al 31 de enero de 2027, en Melbourne Park. El torneo arranca el domingo 10 de enero con el Kids Tennis Day y la fase previa se juega del 11 al 14 de enero. El cuadro principal empieza el domingo 17 de enero y las finales individuales se disputan el 30 y el 31 de enero.
   - q: ¿Dónde se compran las entradas para el Abierto de Australia 2027?
-    a: Las vende Tennis Australia, la entidad organizadora, a través de la web oficial del torneo. En ella también se publican los precios vigentes y lo que incluye cada tipo de entrada.
+    a: Ticketmaster es el punto de venta oficial de entradas de Tennis Australia, la entidad organizadora. La web oficial del Abierto de Australia explica qué incluye cada tipo de entrada.
   - q: ¿Cómo se llega a Melbourne Park?
     a: La mayoría del público va caminando desde la estación de Flinders Street y atraviesa Birrarung Marr; el paseo dura unos 15–20 minutos. La línea 70 del tranvía para en Batman Avenue, junto al Rod Laver Arena. Las estaciones de Richmond y Jolimont también quedan a poca distancia a pie.
   - q: ¿Qué incluye el pase general?
@@ -18,15 +18,15 @@ faq:
     a: La Política de Calor Extremo del torneo permite suspender los partidos en las pistas exteriores y cerrar las cubiertas retráctiles de las tres pistas principales. Lo habitual es llevar sombrero y protector solar, y rellenar la botella en las fuentes de agua potable repartidas por el recinto.
 ---
 
-Pistas azules, la cubierta blanca del Rod Laver Arena y, tras los árboles de Birrarung Marr, el perfil urbano de Melbourne: esa es la estampa del primer Grand Slam de la temporada. El Abierto de Australia 2027 se disputará del 11 al 31 de enero en Melbourne Park. Comenzará con la semana inaugural, el 17 de enero dará paso al cuadro principal y terminará con las finales individuales del 30 y el 31 de enero.
+Pistas azules, la cubierta blanca del Rod Laver Arena y, tras los árboles de Birrarung Marr, el perfil urbano de Melbourne: esa es la estampa del primer Grand Slam de la temporada. El Abierto de Australia 2027 se disputará del 10 al 31 de enero en Melbourne Park. Comenzará con la semana inaugural, el 17 de enero dará paso al cuadro principal y terminará con las finales individuales del 30 y el 31 de enero.
 
 El recinto se encuentra en el límite del centro de la ciudad y se puede llegar caminando desde el distrito financiero. Esa cercanía explica en buena parte por qué resulta tan fácil acercarse al torneo sin demasiada planificación. Muchos visitantes acuden a una sola sesión de tarde y acaban repitiendo al día siguiente.
 
 ## Tres semanas en un mismo recinto
 
-Conocer cómo se estructura el torneo ayuda a elegir los días. Primero llega la semana inaugural, cuando el cuadro está más abierto que nunca y en las pistas exteriores se juega desde primera hora de la mañana.
+Conocer cómo se estructura el torneo ayuda a elegir los días. Primero llega la semana inaugural, del 10 al 16 de enero. El domingo 10 de enero se abre con el Kids Tennis Day y del 11 al 14 de enero se disputan los partidos de la fase previa de individuales.
 
-El cuadro principal empieza el domingo 17 de enero y ocupa el resto del mes. Con cada ronda quedan menos jugadores y los partidos se concentran en menos pistas. El último fin de semana se reserva para las finales individuales:
+El cuadro principal empieza el domingo 17 de enero y ocupa el resto del mes. Ese día las puertas se abren a las 9:00. Con cada ronda quedan menos jugadores y los partidos se concentran en menos pistas. El último fin de semana se reserva para las finales individuales:
 
 - **Sábado 30 de enero:** tradicionalmente, la final individual femenina
 - **Domingo 31 de enero:** tradicionalmente, la final individual masculina
@@ -73,7 +73,7 @@ Las normas de comportamiento son sencillas y casi todo el mundo las aprende tras
 - **Ruido:** animar entre punto y punto forma parte de la diversión, sobre todo en el John Cain Arena. Durante los peloteos, en cambio, el público guarda silencio y a quien grita se le manda callar.
 - **Sol:** los australianos se toman muy en serio la protección solar. Los habitantes de la ciudad llevan sombrero, protector solar y gafas de sol, y rellenan sus botellas en las fuentes de agua potable del recinto.
 - **Pagos:** lo habitual en todo el recinto es pagar con tarjeta o sin contacto. En los puestos de comida no se espera propina.
-- **Elegir pista:** quienes tienen pase general suelen consultar el orden de juego del día y trazar un recorrido por las pistas exteriores. Cuando a una figura le toca jugar en una pista pequeña durante la semana inaugural, uno puede acabar sentado a pocas filas de un cabeza de serie.
+- **Elegir pista:** quienes tienen pase general suelen consultar el orden de juego del día y trazar un recorrido por las pistas exteriores. Cuando a una figura le toca jugar en una pista pequeña en las primeras rondas del cuadro principal, uno puede acabar sentado a pocas filas de un cabeza de serie.
 
 ## La ciudad alrededor del tenis
 
@@ -91,6 +91,6 @@ Para alojarse, los visitantes suelen elegir entre estas zonas:
 
 Con una sola sesión ya se obtiene una buena idea del lugar. Un día completo permite conocer las dos caras del torneo: una tarde recorriendo las pistas exteriores y, después, un partido en una pista principal bajo los focos.
 
-Quienes viajan a Melbourne expresamente para el torneo suelen repartir sus jornadas. Con el pase general aprovechan la semana inaugural o las primeras rondas, cuando hay más tenis para ver, y reservan una localidad numerada en el Rod Laver Arena para una ronda posterior.
+Quienes viajan a Melbourne expresamente para el torneo suelen repartir sus jornadas. Con el pase general aprovechan las primeras rondas del cuadro principal, cuando hay más tenis para ver, y reservan una localidad numerada en el Rod Laver Arena para una ronda posterior.
 
 El fin de semana de las finales, los días 30-31 de enero, es el momento más codiciado de las dos semanas. También es cuando la ciudad recibe más visitantes atraídos por el tenis.

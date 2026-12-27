@@ -1,6 +1,6 @@
 ---
 title: 'Sung Si-kyung Year-end Concert: Dates, Tickets & Venue (Seoul)'
-description: The Sung Si-kyung Year-end Concert runs at KSPO Dome in Olympic Park, Songpa-gu, Seoul, from December 31, 2026 to January 3, 2027, and tickets cover one of those four dates.
+description: The Sung Si-kyung Year-end Concert is at KSPO Dome in Olympic Park, Seoul, from December 31, 2026 to January 3, 2027. All four nights sold out in November.
 country: South Korea
 region: Seoul
 category: event
@@ -27,14 +27,14 @@ gallery: []
 tags:
   - seoul
   - event
-quickAnswer: The Sung Si-kyung Year-end Concert runs at KSPO Dome in Olympic Park, Songpa-gu, Seoul, from December 31, 2026 to January 3, 2027, and tickets cover one of those four dates. The dome is a short walk from Olympic Park Station (Lines 5 and 9), while Mongchontoseong Station (Line 8) is across the park. Seoul nights at the turn of the year are well below freezing, so fans usually dress for the queue outside as well as the seat inside.
+quickAnswer: The Sung Si-kyung Year-end Concert runs at KSPO Dome in Olympic Park, Songpa-gu, Seoul, from December 31, 2026 to January 3, 2027. The shows start at 9pm on December 31, 7pm on January 1, and 6pm on January 2 and 3. All four nights sold out as soon as booking opened on November 12. Returned seats, if there are any, go back on sale at NOL Ticket, the official seller.
 faq:
   - q: When and where is the Sung Si-kyung Year-end Concert?
-    a: It runs from December 31, 2026 to January 3, 2027 at KSPO Dome, inside Olympic Park in Songpa-gu, southeast Seoul.
+    a: It runs from December 31, 2026 to January 3, 2027 at KSPO Dome, inside Olympic Park in Songpa-gu, southeast Seoul. The shows start at 9pm on December 31, 7pm on January 1, and 6pm on January 2 and 3, and last about two hours.
   - q: Which subway station is closest to KSPO Dome?
     a: Olympic Park Station (Lines 5 and 9, exit 3) is closest, and the walk from Mongchontoseong Station (Line 8, exit 1) is much longer. After the show, many people walk to Bangi Station (Line 5) or Jamsil to get away from the crowds.
   - q: Do I need ID to enter a concert in Seoul?
-    a: At large Korean concerts, reserved tickets are usually in the booker's name, and staff often check photo ID at the gate. Overseas fans normally bring their passport.
+    a: At large Korean concerts, reserved tickets are usually in the booker's name, and staff often check photo ID at the gate. Overseas fans normally bring their passport. For this concert, VIP and R seats are collected at the venue, so bring your ID and come early. Children who haven't started elementary school can't attend.
   - q: Can I take photos or film during the concert?
     a: Filming and photography during the performance are generally banned at Korean concerts, and ushers enforce it. Most fans take their pictures of the stage before the show starts.
   - q: What is there to do near KSPO Dome?
@@ -45,12 +45,12 @@ eventVerifiedOn: '2026-12-23'
 eventOrganizer:
   name: S27 Co., Ltd. (㈜에스이십칠)
   url: http://www.s27entertainment.com
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-28'
 ---
 
 ## Four nights to close the year
 
-The calendar does most of the work here. Sung Si-kyung holds his traditional year-end concert at KSPO Dome from December 31, 2026 to January 3, 2027. That makes four dates that straddle the change of year, with the first one falling on New Year's Eve itself.
+The calendar does most of the work here. Sung Si-kyung holds his traditional year-end concert at KSPO Dome from December 31, 2026 to January 3, 2027. That makes four dates that straddle the change of year, with the first one falling on New Year's Eve itself. The first show starts at 9pm, January 1 at 7pm, and January 2 and 3 at 6pm. All four nights sold out as soon as booking opened on November 12.
 
 He has been a fixture of Korean ballad singing since his debut in 2000. The songs people know him for are slow and built around his voice: "On the Street" (거리에서), "Two People" (두사람), and "Every Moment of You" (너의 모든 순간) from the drama *My Love from the Star*. The set list for this run is not public, so treat those as his catalogue rather than a promise.
 
@@ -72,7 +72,7 @@ The walk from Olympic Park Station is short, but from Mongchontoseong Station yo
 
 ## Getting through the gate at a Korean arena show
 
-Korean concerts follow a fairly fixed routine. Reserved tickets at large Seoul shows are usually issued under the booker's name. Staff at the entrance commonly match that name against photo ID, so overseas fans carry their passport rather than a photocopy.
+Korean concerts follow a fairly fixed routine. Reserved tickets at large Seoul shows are usually issued under the booker's name. Staff at the entrance commonly match that name against photo ID, so overseas fans carry their passport rather than a photocopy. VIP and R tickets for this concert are collected on site, so allow time for that queue. Children who haven't started elementary school are not admitted.
 
 Merchandise booths are set up outside the dome, and the lines for them often form long before the hall opens. Inside, filming and photography during the performance are generally banned at Korean concerts, and ushers enforce it. Fans keep phones down and save their photos for the stage before the lights drop.
 

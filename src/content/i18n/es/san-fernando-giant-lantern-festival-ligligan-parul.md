@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: san-fernando-giant-lantern-festival-ligligan-parul
-srcHash: '23b18f3a158b'
+srcHash: '348833ae12c8'
 title: 'Festival de los Faroles Gigantes (Ligligan Parul): fechas, entradas y sede (San Fernando)'
 description: La noche del concurso de la 118.ª edición del Festival de los Faroles Gigantes (Ligligan Parul), en San Fernando (Pampanga), es el sábado 19 de diciembre de 2026, en Robinsons Starmills Pampanga.
-quickAnswer: La noche del concurso de la 118.ª edición del Festival de los Faroles Gigantes (Ligligan Parul), en San Fernando (Pampanga), es el sábado 19 de diciembre de 2026, en Robinsons Starmills Pampanga. La exposición de faroles gigantes abarca del 19 de diciembre de 2026 al 1 de enero de 2027, de modo que quien no pueda asistir al concurso tiene ocasión de contemplarlos durante las fiestas.
+quickAnswer: La noche del concurso de la 118.ª edición del Festival de los Faroles Gigantes (Ligligan Parul), en San Fernando (Pampanga), es el sábado 19 de diciembre de 2026, en Robinsons Starmills Pampanga. Después del concurso, los faroles se encienden en el mismo centro comercial a las 18:00 del 20 al 23 de diciembre, del 25 al 30 de diciembre y el 1 de enero de 2027. El 31 de diciembre no hay encendido allí. El acceso es gratuito.
 faq:
   - q: ¿Cuáles son las fechas del Festival de los Faroles Gigantes de 2026 en San Fernando?
-    a: La noche del concurso de la 118.ª edición del Festival de los Faroles Gigantes (Ligligan Parul) es el sábado 19 de diciembre de 2026. El periodo de exposición de los faroles gigantes abarca del 19 de diciembre de 2026 al 1 de enero de 2027.
+    a: La noche del concurso de la 118.ª edición del Festival de los Faroles Gigantes (Ligligan Parul) es el sábado 19 de diciembre de 2026. Los faroles vuelven a encenderse a las 18:00 del 20 al 23 de diciembre, del 25 al 30 de diciembre y el 1 de enero de 2027, pero no el 31 de diciembre.
   - q: ¿Dónde es el festival de 2026?
     a: La sede es Robinsons Starmills Pampanga, en la avenida Jose Abad Santos del barangay San Jose, en la ciudad de San Fernando. Queda a pocos minutos en coche de la salida de San Fernando de la NLEX.
   - q: ¿Cómo se llega desde Manila sin coche?
     a: Desde Cubao o Pasay salen autobuses provinciales hacia San Fernando (Pampanga). Desde la parada donde se baja o desde la terminal de la ciudad, un jeepney, un triciclo o un coche de Grab le dejan en Robinsons Starmills.
   - q: '¿Qué conviene más: la noche del concurso o la exposición?'
-    a: 'La noche del concurso reúne al público, la música y la deliberación del jurado, y los faroles se encienden uno tras otro. Los días de exposición, hasta el 1 de enero, son más tranquilos: resulta más fácil acercarse y hacer fotografías.'
+    a: La noche del concurso reúne al público, la música y la deliberación del jurado, y los faroles se encienden uno tras otro. Las noches posteriores al concurso son más tranquilas, por lo que resulta más fácil acercarse y hacer fotografías. Ambas opciones son gratuitas.
   - q: ¿Qué hace que los faroles se muevan?
     a: Cada farol funciona con un rotor, un tambor que se gira a mano. Está forrado con cinta de carrocero recortada y lleva horquillas que encienden y apagan los distintos circuitos de bombillas. Gracias a él, los dibujos de luz ondulan y cambian al compás de la música.
 ---
@@ -28,14 +28,14 @@ El festival se llama Ligligan Parul, que en pampango significa «concurso de far
 
 ## La edición de 2026: fechas y sede
 
-El festival de 2026 es la 118.ª edición. La noche del concurso es el sábado 19 de diciembre de 2026, y la sede es Robinsons Starmills Pampanga, en la ciudad de San Fernando.
+El festival de 2026 es la 118.ª edición. La noche del concurso es el sábado 19 de diciembre de 2026, y la sede es Robinsons Starmills Pampanga, en la ciudad de San Fernando. Barangay Del Pilar ganó el concurso por delante de las otras siete localidades.
 
-La exposición de faroles gigantes abarca del 19 de diciembre de 2026 al 1 de enero de 2027. Hay, por tanto, dos maneras de ver los faroles:
+Después del concurso, los faroles vuelven a encenderse para el público en el centro comercial a las 18:00 del 20 al 23 de diciembre, del 25 al 30 de diciembre y el 1 de enero de 2027. El 31 de diciembre no hay encendido en el centro comercial. Hay, por tanto, dos maneras de ver los faroles:
 
 - **Noche del concurso, 19 de diciembre:** los faroles se iluminan uno tras otro ante el jurado y con todo el público presente.
-- **La quincena de exposición:** los faroles terminados permanecen expuestos hasta el día de Año Nuevo, por lo general con un ambiente más pausado.
+- **Las noches posteriores al concurso:** los faroles terminados se encienden a las 18:00 en las fechas indicadas, por lo general en un ambiente más tranquilo.
 
-El festival lo organiza el Gobierno municipal de San Fernando. De su oficina de turismo dependen el acceso al recinto, la venta de entradas, si la hay, y el programa de cada edición.
+El festival lo organiza el Gobierno municipal de San Fernando. Tanto el concurso como los encendidos de las noches posteriores son gratuitos y no hace falta entrada.
 
 ## Cómo un rotor hace bailar una estrella
 

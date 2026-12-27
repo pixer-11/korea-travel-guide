@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: singapore-the-kallang-countdown-2027-concert-with-highlight
-srcHash: 'f75d916173d7'
+srcHash: 'dcd84aeed2b8'
 title: 'Concierto Kallang Countdown 2027 con Highlight: fechas, entradas y recinto (Singapur)'
 description: El concierto Kallang Countdown 2027 con Highlight es el 31 de diciembre de 2026 en Stadium Roar, en Kallang (Singapur). El grupo de K-pop encabeza el cartel de esta Nochevieja.
-quickAnswer: El concierto Kallang Countdown 2027 con Highlight es el 31 de diciembre de 2026 en Stadium Roar, en Kallang (Singapur). El grupo de K-pop encabeza el cartel de esta Nochevieja, que completan Mimifly, Yung Raja, Sobs y The Freshman. La estación más cercana es Stadium, de la línea Circle (Circle Line) del MRT. Las entradas se venden en BookMyShow Singapore.
+quickAnswer: El concierto Kallang Countdown 2027 con Highlight es el 31 de diciembre de 2026 en Stadium Roar, en Kallang (Singapur). El grupo de K-pop encabeza el cartel de esta Nochevieja, en el que también figuran Mimifly, Yung Raja, Sobs y The Freshman. La estación más cercana es Stadium, de la línea Circle (Circle Line) del MRT. Las entradas se venden en BookMyShow Singapore.
 faq:
   - q: ¿Cuándo y dónde es el concierto Kallang Countdown 2027 con Highlight?
     a: Es el 31 de diciembre de 2026, Nochevieja, en Stadium Roar, dentro de The Kallang, el complejo deportivo que rodea el Estadio Nacional (National Stadium) de Singapur. La entrada empieza a las 19:30.
@@ -46,9 +46,9 @@ En Nochevieja, el taxi y los vehículos con conductor son poco recomendables. La
 
 ## Entradas, acceso y qué esperar dentro
 
-BookMyShow Singapore vende las entradas, con un máximo de cuatro por cuenta, y se muestran en el móvil al entrar. The Kallang advierte de que no dejará pasar a nadie con una entrada revendida. El concierto es de pie y no pueden entrar menores de 12 años ni personas de menos de 1,20 metros. No se permite volver a entrar, así que quédese dentro una vez que haya encontrado sitio.
+BookMyShow Singapore vende las entradas, con un máximo de cuatro por cuenta, y se muestran en el móvil al entrar. The Kallang advierte de que no dejará pasar a nadie con una entrada revendida. El concierto es de pie y no pueden entrar menores de 12 años ni personas de menos de 1,20 metros. Por motivos de seguridad, el organizador tampoco permite el acceso a las zonas de público de pie a quienes usen silla de ruedas o muletas. No se permite volver a entrar, así que quédese dentro una vez que haya encontrado sitio.
 
-Entre como muy tarde a las 23:45. En la puerta se revisan los bolsos y no se admiten los que superen 35 x 20 x 30 cm. Tampoco se permiten comida ni bebida del exterior, paraguas que no se plieguen, cámaras profesionales, palos para selfis ni carteles de más de un A3. Las botellas de agua deben ir vacías. La entrada incluye agua, un lightstick y un poncho, que se recogen después del control.
+Entre como muy tarde a las 23:45. En la puerta se revisan los bolsos y no se admiten los que superen 35 x 20 x 30 cm. Tampoco se permiten comida ni bebida del exterior, paraguas que no se plieguen, cámaras profesionales, cámaras de acción, objetivos con zoom de pinza para móviles, palos para selfis ni carteles de más de un A3. Las botellas de agua deben ir vacías. La entrada incluye agua, un lightstick y un poncho, que se recogen después del control.
 
 Diciembre coincide con el monzón del noreste en Singapur. Los chaparrones breves e intensos son frecuentes, y al caer la noche el ambiente sigue siendo cálido y húmedo. Además, una multitud de ese tamaño al aire libre retiene el calor.
 

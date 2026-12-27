@@ -23,7 +23,7 @@ gallery: []
 tags:
   - chongqing
   - event
-quickAnswer: The Chongqing Marathon 2027 date is Sunday, January 10, 2027, and the official competition regulations set the start at 8:00 am. The course runs along Nanbin Road and Babin Road in Chongqing's Nan'an District, with the start and finish at Haitang Misty Rain Park on the south bank of the Yangtze. Race entries are places, not spectator tickets. Watching from the riverside is free.
+quickAnswer: The Chongqing Marathon 2027 date is Sunday, January 10, 2027, and the official competition regulations set the start at 8:00 am. The course runs along Nanbin Road and Babin Road in Chongqing's Nan'an District, with the start and finish at Haitang Misty Rain Park on the south bank of the Yangtze. Entries closed in September, so only runners with a confirmed place can take part. Watching from the riverside is free.
 faq:
   - q: When is the 2027 Chongqing Marathon?
     a: The official competition regulations set the start at 8:00 am on Sunday, January 10, 2027.
@@ -40,6 +40,7 @@ draft: false
 eventOrganizer:
   name: Chongqing Marathon Organizing Committee
   url: https://www.cqmarathon.com
+updatedDate: '2026-12-28'
 ---
 
 ## A race run under a city of bridges
@@ -58,15 +59,16 @@ Haitang Misty Rain Park is a landscaped riverside park beside Nanbin Road. On ra
 
 ## Entries, bibs and where the details live
 
-A marathon "ticket" is a race entry. The official 2027 competition regulations set out the race date, start time and course roads. Distances, entry categories, eligibility and fees are all governed by the organiser's registration process.
+Entries for 2027 are closed. Pre-registration ran from September 2 to 13, 2026, and the results came out on September 23. Runners have to be at least 20 years old on January 1, 2027.
 
-Large Chinese road races usually handle entries online. When the field is oversubscribed, places are often allocated by ballot. Bib and timing-chip collection normally happens at a race expo in the days before the start. Runners from abroad typically need their passport for identity checks there.
+Bib and timing-chip collection normally happens at a race expo in the days before the start. Runners from abroad typically need their passport for identity checks there. The entry window for 2027 lasted less than two weeks, so anyone planning the next edition should start checking the official site in August.
 
 ## Race morning on the south bank
 
 Nan'an on race morning runs to the marathon's timetable, and a few local habits make it easier.
 
 - **Getting there:** the riverside roads are closed for the course, so runners and spectators mostly come by Chongqing Rail Transit and walk the last stretch. Taxis and ride-hailing drivers get stuck behind closures.
+- **Being on time:** the pen printed on your bib opens at 7:00 am, and bags have to be handed in before 7:40 am. Only the official race bag is accepted. The start closes ten minutes after the last starting signal.
 - **Paying for things:** WeChat Pay and Alipay are used for almost everything, from breakfast stalls to metro tickets. Both apps now accept many foreign bank cards. Tipping isn't part of the culture.
 - **Breakfast:** the local fuel is *xiaomian*, Chongqing's chili-and-Sichuan-pepper noodles, served from early morning. Runners who are wary of spice before a race usually ask for *bu la* (not spicy) or switch to plain noodles or steamed buns.
 - **Layers:** with an 8:00 am start in January, many runners wear a cheap throwaway top in the start pen.

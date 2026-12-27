@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: chiba-countdown-japan-26-27
-srcHash: 'e2573bfd399c'
+srcHash: '01109d9e1d57'
 title: 'Countdown Japan 26/27: fechas, entradas y recinto (Chiba)'
-description: Las fechas de Countdown Japan 26/27 en Makuhari Messe (Chiba) son del 26 al 31 de diciembre de 2026. El 28 de diciembre no hay programación, así que el festival suma cinco jornadas y 179 artistas.
-quickAnswer: Las fechas de Countdown Japan 26/27 en Makuhari Messe (Chiba) son del 26 al 31 de diciembre de 2026. El 28 de diciembre no hay programación, así que el festival suma cinco jornadas y 179 artistas. La última jornada es la de Nochevieja. El recinto queda a un corto paseo de la estación de Kaihin-Makuhari, en la línea JR Keiyo, a una media hora de la estación de Tokio. El organizador publica las entradas y los horarios en su web oficial.
+description: Countdown Japan 26/27 se celebra en Makuhari Messe (Chiba) los días 26, 27, 29, 30 y 31 de diciembre de 2026, con 179 artistas. Todas las entradas se agotaron en noviembre.
+quickAnswer: Countdown Japan 26/27 se celebra en Makuhari Messe (Chiba) del 26 al 31 de diciembre de 2026. El 28 de diciembre no hay programación, así que el festival suma cinco jornadas, con 179 artistas. La última jornada se prolonga hasta las 5:00 del 1 de enero. Todas las entradas se agotaron en noviembre y no hay venta en taquilla. El recinto queda a un corto paseo de la estación de Kaihin-Makuhari, en la línea JR Keiyo, a una media hora de la estación de Tokio.
 faq:
   - q: ¿Cuándo es Countdown Japan 26/27?
-    a: Las jornadas son el 26, 27, 29, 30 y 31 de diciembre de 2026. El 28 de diciembre no hay programación. La última jornada, la del 31 de diciembre, llega hasta la medianoche de Nochevieja.
+    a: Las jornadas son el 26, 27, 29, 30 y 31 de diciembre de 2026. El 28 de diciembre no hay programación. Las cuatro primeras jornadas, las puertas se abren a las 9:30 y los conciertos van desde el mediodía hasta las 20:40 aproximadamente. El 31 de diciembre, las puertas se abren a las 12:30 y los conciertos se prolongan desde las 15:40 hasta las 5:00 del 1 de enero.
   - q: ¿Dónde se celebra Countdown Japan 26/27?
     a: En Makuhari Messe, situado en el distrito de Makuhari Shintoshin, dentro del barrio de Mihama (Chiba). Todo el festival transcurre bajo techo, en los pabellones de exposiciones del centro de convenciones.
   - q: ¿Cómo se llega a Makuhari Messe desde Tokio?
     a: Desde la estación de Tokio, la línea JR Keiyo llega a la estación de Kaihin-Makuhari en unos 30 minutos. Desde allí, los pabellones quedan a 5-10 minutos a pie. Hay que tener en cuenta que, en la estación de Tokio, los andenes de la línea Keiyo están lejos del vestíbulo principal y se llega a ellos tras un largo recorrido subterráneo.
-  - q: ¿Dónde se publican las entradas y el cartel?
-    a: El organizador, rockin'on, ofrece en la web oficial de Countdown Japan las fechas, el cartel de cada jornada, los horarios y la información sobre entradas. Allí figuran también los precios.
+  - q: ¿Quedan entradas y dónde se publica el cartel?
+    a: Todas las entradas se agotaron en noviembre, la reventa oficial se cerró en diciembre y no hay venta en taquilla. El organizador, rockin'on, publica el cartel de cada jornada y los horarios en la web oficial de Countdown Japan.
   - q: ¿Qué normas rigen dentro del festival?
     a: Están prohibidos los saltos desde el escenario, el crowd-surfing y los pogos. Por lo general no se permite grabar las actuaciones. La basura se deposita en los puntos de separación de residuos, y la mayoría de los asistentes deja el abrigo en el guardarropa durante toda la jornada.
 ---
@@ -46,17 +46,17 @@ El camino desde la estación atraviesa las torres de oficinas y los hoteles del 
 
 ## La medianoche del 31
 
-El 31 es el día que da nombre al festival. El 31 de diciembre es la jornada de clausura y su programación se prolonga hasta la medianoche, cuando los cabezas de cartel hacen la cuenta atrás con todo el pabellón para recibir el Año Nuevo.
+El 31 es el día que da nombre al festival. Los artistas que están en el escenario a medianoche hacen la cuenta atrás con todo el pabellón para recibir el Año Nuevo, y después la música continúa hasta las 5:00. Ese día, los menores de 18 años deben ir acompañados de su padre, madre o tutor, o llevar firmado el formulario de consentimiento del organizador.
 
 El día de descanso del 28 pasa fácilmente desapercibido y suele sorprender a quien compra entradas para varios días seguidos. El 26 y el 27 forman una pareja al estilo de un fin de semana, mientras que el 29, el 30 y el 31 enlazan directamente con el Año Nuevo.
 
-Pasada la medianoche del 31, la principal preocupación son los trenes. En Nochevieja, las compañías ferroviarias del área de Tokio suelen añadir servicios nocturnos o de madrugada, pero los horarios cambian de un año a otro. Por eso muchos de los que se quedan hasta el final prefieren reservar habitación cerca.
+Pasada la medianoche del 31, la principal preocupación son los trenes. Las líneas JR Keiyo y Keisei Chiba no circulan toda la noche. Entre las 0:10 y las 2:45 salen autobuses especiales desde la rotonda central de Messe hasta la estación de Makuhari-Hongo a medida que se llenan, y en los últimos puede que no haya sitio para todos. Desde allí, los trenes locales circulan toda la noche, aunque en dirección a Tokio hay un intervalo de unas dos horas sin servicio entre la 1:14 y las 3:15. Mucha gente se queda hasta el final, a las 5:00, o reserva habitación cerca.
 
-## Entradas, pulseras y dónde encontrarlas
+## Entradas y control de acceso
 
-El festival lo organiza rockin'on, la editorial musical japonesa que también produce el Rock in Japan Festival. En la web oficial de Countdown Japan figuran las fechas, el cartel de cada día, los horarios y la información sobre entradas, que se venden tanto para un solo día como para varios.
+El festival lo organiza rockin'on, la editorial musical japonesa que también produce el Rock in Japan Festival. En la web oficial de Countdown Japan figuran las fechas, el cartel de cada día, los horarios y la información sobre entradas. Todas las entradas se agotaron en noviembre y no hay venta en taquilla.
 
-El día del festival, lo habitual es canjear la entrada por una pulsera en el acceso. Hay que llevarla durante toda la visita, ya que permite volver a entrar. Los precios y los canales de venta aparecen en la web oficial.
+Las entradas son electrónicas. Lleve el original de su documento de identidad con foto, porque no se admiten copias ni fotografías del documento. Si sale de los pabellones y vuelve a entrar, el personal comprobará de nuevo su entrada y su rostro. Las zonas situadas justo delante de los escenarios están reservadas a quienes hayan conseguido una plaza en el sorteo previo para esa actuación.
 
 ## Normas de convivencia en los pabellones
 

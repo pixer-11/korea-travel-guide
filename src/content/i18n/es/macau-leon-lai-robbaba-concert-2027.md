@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: macau-leon-lai-robbaba-concert-2027
-srcHash: '66a938ed2daf'
+srcHash: '83337aeeb75b'
 title: 'Concierto ROBBABA de Leon Lai 2027: fechas, entradas y recinto (Macao)'
 description: El sábado 23 y el domingo 24 de enero de 2027, el concierto ROBBABA de Leon Lai sube al escenario del Galaxy Arena, en el complejo Galaxy Macau de Cotai (Macao).
-quickAnswer: El sábado 23 y el domingo 24 de enero de 2027, el concierto ROBBABA de Leon Lai sube al escenario del Galaxy Arena, en el complejo Galaxy Macau de Cotai (Macao). La organización corre a cargo de Galaxy Macau, que publica las entradas, los detalles del espectáculo y la distribución de los asientos en su página de venta de galaxymacau.com. Se trata de una producción escénica de temática pirata planteada como una «búsqueda musical del tesoro». En el calendario del cantopop de ese enero, ninguna otra cita se parece tanto a una escapada de fin de semana.
+quickAnswer: El sábado 23 y el domingo 24 de enero de 2027, el concierto ROBBABA de Leon Lai sube al escenario del Galaxy Arena, en el complejo Galaxy Macau de Cotai (Macao). Ambas funciones empiezan a las 20:00. Las entradas se venden en Galaxy Ticketing, Damai, Maoyan y Trip.com, y los niños también necesitan entrada. Se trata de una producción escénica de temática pirata planteada como una «búsqueda musical del tesoro». No se permite entrar en el recinto con maletas.
 faq:
   - q: ¿Cuándo y dónde es el concierto ROBBABA de Leon Lai en 2027?
-    a: Las funciones son el sábado 23 y el domingo 24 de enero de 2027 en el Galaxy Arena, situado dentro del complejo Galaxy Macau, en Cotai (Macao).
+    a: Las funciones son el sábado 23 y el domingo 24 de enero de 2027, ambas a las 20:00, en el Galaxy Arena, situado dentro del complejo Galaxy Macau, en Cotai (Macao).
   - q: ¿Dónde se venden las entradas para ROBBABA?
-    a: La organización corre a cargo de Galaxy Macau. En su página de venta de entradas, galaxymacau.com/ticketing/event-list/, figuran el evento, los enlaces de compra y la información sobre los asientos.
+    a: Los puntos de venta oficiales son Galaxy Ticketing, Damai, Maoyan y Trip.com, y la venta general se abrió el 14 de diciembre de 2026. Todos los asistentes necesitan entrada, incluidos los niños de cualquier edad.
   - q: ¿Cómo se llega al Galaxy Arena desde Hong Kong?
     a: La mayoría de los visitantes toma un ferri hasta la terminal del Puerto Exterior (Outer Harbour) o la de Taipa, o bien un autobús transfronterizo por el puente Hong Kong-Zhuhai-Macao. Una vez allí, los autobuses lanzadera de los complejos de Cotai o un taxi le dejan en Galaxy Macau.
   - q: ¿Qué tipo de espectáculo es ROBBABA?
@@ -26,9 +26,9 @@ Para un cantante al que el público asocia con baladas lentas y una presencia se
 
 ## Dos noches en el Galaxy Arena
 
-Hay dos funciones: el **sábado 23 de enero** y el **domingo 24 de enero de 2027**. Ambas son en el **Galaxy Arena**, el pabellón cubierto que alberga el complejo Galaxy Macau, en el Cotai Strip.
+Hay dos funciones, el **sábado 23 de enero** y el **domingo 24 de enero de 2027**, ambas a las 20:00. Ambas son en el **Galaxy Arena**, el pabellón cubierto que alberga el complejo Galaxy Macau, en el Cotai Strip.
 
-Galaxy Macau ejerce a la vez de organizador y de taquilla. Su página de venta, galaxymacau.com/ticketing/event-list/, recoge el evento y enlaza con las entradas. Allí aparecen también los planos de asientos y los horarios.
+TOPTOP y TOP FLAGSHIP organizan el concierto. Los puntos de venta oficiales son Galaxy Ticketing, Damai, Maoyan y Trip.com, y la venta general se abrió el 14 de diciembre de 2026. En la página de Galaxy Macau, galaxymacau.com/ticketing/event-list/, también figura el plano de asientos.
 
 Que las fechas caigan en fin de semana viene bien al público. Los aficionados de Hong Kong, de Guangdong y de lugares más lejanos suelen convertir el concierto en una escapada breve, con una o dos noches de estancia en Cotai.
 
@@ -55,7 +55,9 @@ Eso marca el desarrollo de la velada. Lo habitual es cenar en el propio complejo
 Los conciertos en los grandes recintos de Hong Kong tienen un ritmo propio, y en Macao rigen las mismas reglas.
 
 - **Cantar a coro.** El público cantonés entona los estribillos de los clásicos, a menudo con más fuerza que la banda. No hace falta saberse las letras: su vecino de asiento se las sabe.
-- **Las barras de luz y las pancartas** forman parte de la cultura de estos conciertos. Es frecuente que los clubes de fans repartan artículos a juego antes de empezar.
+- **Las barras de luz** forman parte de la cultura de estos conciertos y es frecuente que los clubes de fans repartan artículos a juego antes de empezar. Para llevar pancartas se necesita permiso del recinto.
+- **Equipaje:** deje el equipaje en el hotel. El recinto no admite maletas de ningún tamaño, bolsos o mochilas de más de 50 × 50 × 25 cm ni comida o bebida del exterior, ni siquiera agua.
+- **Salidas temporales:** no todos los conciertos las permiten. Si en el suyo están permitidas, haga que le escaneen la entrada en la salida señalizada o no podrá volver a entrar.
 - **Pagos:** la moneda local es la pataca de Macao, aunque en Cotai se aceptan dólares de Hong Kong prácticamente en todas partes. Las tarjetas y los monederos móviles funcionan en todo el complejo.
 - **Idioma:** sobre el escenario y entre la mayor parte del público se habla cantonés. El personal del complejo habla también mandarín e inglés.
 - **Los bises:** quienes tienen experiencia no se mueven de su sitio hasta que se encienden las luces de la sala. Los conciertos hongkoneses son famosos por sus bises largos, y marcharse tras el primer saludo es un error frecuente.

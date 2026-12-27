@@ -1,28 +1,28 @@
 ---
 lang: es
 slug: hangzhou-vct-china-kickoff-valorant
-srcHash: 'fdf945be253a'
+srcHash: '845974b7c4be'
 title: 'VCT China Kickoff (Valorant): fechas, entradas y sede en Hangzhou'
 description: Con el VCT China Kickoff (Valorant), en Hangzhou, arranca la temporada china de Valorant de 2027.
-quickAnswer: Con el VCT China Kickoff (Valorant), en Hangzhou, arranca la temporada china de Valorant de 2027. Las fechas de esta edición son del 14 al 31 de enero de 2027, y la sede es el Centro de Deportes Electrónicos de Hangzhou (Hangzhou Esports Center). Allí, 12 equipos luchan por las plazas para el Masters Seúl. Riot Games publica el calendario y la información sobre las entradas en valorantesports.com.
+quickAnswer: Con el VCT China Kickoff (Valorant), en Hangzhou, arranca la temporada china de Valorant de 2027. Las fechas de esta edición son del 14 al 31 de enero de 2027, y la sede es el Centro de Deportes Electrónicos de Hangzhou (Hangzhou Esports Center). Allí, 12 equipos luchan por tres plazas para el Masters Seúl. Riot Games publica el calendario y la información sobre las entradas en valorantesports.com.
 faq:
   - q: ¿Cuándo es el VCT China Kickoff 2027?
     a: Las fechas de la edición de 2027 son del 14 al 31 de enero de 2027. Riot Games publica en valorantesports.com el cuadro del torneo y el calendario de partidas, día a día.
   - q: ¿Dónde está la sede del VCT China Kickoff?
     a: La sede es el Centro de Deportes Electrónicos de Hangzhou (Hangzhou Esports Center). Se encuentra en el distrito de Gongshu, al norte de la zona del Lago del Oeste, y acogió las competiciones de deportes electrónicos de los Juegos Asiáticos de Hangzhou. Los taxistas lo conocen como 杭州电竞中心.
   - q: ¿Qué está en juego en el Kickoff?
-    a: Doce equipos luchan por clasificarse para el Masters Seúl, que abre el calendario internacional de Valorant de la temporada 2027.
+    a: Compiten doce equipos y los tres primeros se clasifican para el Masters Seúl, que abre el calendario internacional de Valorant de la temporada 2027.
   - q: ¿Dónde se venden las entradas y qué documento necesitan los aficionados extranjeros?
     a: Riot Games publica la información sobre las entradas en valorantesports.com. En China, los grandes eventos suelen vender entradas nominativas, y los visitantes extranjeros normalmente se registran con su pasaporte. Ese mismo pasaporte es el que se presenta en el acceso.
   - q: ¿Cómo se llega a Hangzhou para el evento?
     a: La mayoría de los visitantes llega en tren de alta velocidad a la estación de Hangzhou Este (Hangzhou East), a una hora aproximada de Shanghai Hongqiao, o en avión al Aeropuerto Internacional de Hangzhou Xiaoshan. El metro de la ciudad comunica ambos puntos con el centro.
 ---
 
-## Dieciocho días, doce equipos y un billete a Seúl
+## Dieciocho días, doce equipos y tres plazas para Seúl
 
 Aquí empieza la temporada china de Valorant. El VCT China Kickoff es el torneo con el que Riot Games inaugura cada año la liga de China, una de las cuatro ligas internacionales del Valorant Champions Tour junto a las de Américas, EMEA y Pacífico.
 
-Las fechas de esta edición son del 14 al 31 de enero de 2027. Doce equipos se disputan la clasificación para el Masters Seúl, primer evento internacional del año competitivo. Por eso el Kickoff es mucho más que un torneo de preparación: de lo que haga cada equipo en estas dos semanas y media puede depender toda su primera mitad de temporada.
+Las fechas de esta edición son del 14 al 31 de enero de 2027. Doce equipos compiten en un cuadro de triple eliminación, de modo que cada equipo queda fuera al sufrir su tercera derrota. Los tres primeros se clasifican para el Masters Seúl, primer evento internacional del año competitivo. Por eso el Kickoff es mucho más que un torneo de preparación: de lo que haga cada equipo en estas dos semanas y media puede depender toda su primera mitad de temporada.
 
 Valorant es el shooter táctico de cinco contra cinco de Riot. Las rondas son breves, la economía cambia constantemente de signo y basta un solo *clutch* para darle la vuelta a un mapa. En China el juego se llama 无畏契约 (Wúwèi Qìyuē), y es ese nombre el que aparece en la señalización y en las retransmisiones en chino.
 
@@ -36,7 +36,7 @@ El recinto se encuentra en el distrito de Gongshu, al norte de la zona del Lago 
 
 El evento lo organiza Riot Games, que publica en valorantesports.com el calendario diario de partidas, el cuadro del torneo y la información sobre las entradas, además de la lista de equipos participantes.
 
-En China, los grandes espectáculos en directo suelen vender entradas nominativas, de modo que cada una queda vinculada al documento de identidad de su titular. Los visitantes extranjeros normalmente se registran con el número de pasaporte, y suele ser ese mismo pasaporte el que se escanea en el acceso. Las jornadas de fin de semana y el tramo final, a finales de enero, son las que más público atraen. En los primeros días de la fase de grupos, en cambio, entrar suele resultar más fácil.
+En China, los grandes espectáculos en directo suelen vender entradas nominativas, de modo que cada una queda vinculada al documento de identidad de su titular. Los visitantes extranjeros normalmente se registran con el número de pasaporte, y suele ser ese mismo pasaporte el que se escanea en el acceso. Las jornadas de fin de semana y el tramo final, a finales de enero, son las que más público atraen. En los primeros días del torneo, en cambio, entrar suele resultar más fácil.
 
 ## Pagos, ambiente y acceso
 

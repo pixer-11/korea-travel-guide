@@ -27,14 +27,14 @@ gallery: []
 tags:
   - istanbul
   - event
-quickAnswer: 'The M8 World Championship (Mobile Legends) has its ticketed days in Istanbul in January 2027: the Knockout Stage at ESA Espor Arena on January 14 to 19, and the Grand Finals at Ora Arena on Saturday, January 23. Tickets are sold on Biletix. The Swiss Stage is also in Istanbul, earlier in January, while the December Wild Card round belongs to Bangkok, not Istanbul.'
+quickAnswer: 'The M8 World Championship (Mobile Legends) has its ticketed days in Istanbul in January 2027: the Knockout Stage at ESA Espor Arena on January 14 to 19, and the Grand Finals at Ora Arena on Saturday, January 23. Tickets are sold on Biletix, and for the Grand Finals you first need Moonton''s Gen-M verification. The Swiss Stage is also in Istanbul, earlier in January, while the December Wild Card round belongs to Bangkok, not Istanbul.'
 faq:
   - q: When is the M8 World Championship held?
     a: The Knockout Stage is on January 14 to 19, 2027, and the Grand Finals are on Saturday, January 23, 2027, all in Istanbul. The Swiss Stage comes first, also in Istanbul in early January. The Wild Card round in December is in Bangkok, Thailand.
   - q: Where is M8 held in Istanbul?
     a: The Knockout Stage is at ESA Espor Arena, inside the 42 Maslak mall in the Maslak business district. The Grand Finals are at Ora Arena in Bayrampaşa. Both are on the European side of the city, in different districts.
   - q: Where are M8 tickets sold?
-    a: Biletix sells the tickets, with a separate listing for each knockout day and for the Grand Finals. Moonton, the game's publisher, gives verified players early access to Grand Finals seats through its Gen-M scheme. Current prices are on the Biletix pages.
+    a: Biletix sells them. January 14 and 17 have one ticket each. January 15, 16, 18 and 19 are sold as two separate matches, A and B, so check which one you are buying. Grand Finals tickets go only to people who have completed Moonton's Gen-M verification, three at most per buyer. Current prices are on the Biletix pages.
   - q: How do I get from Istanbul's airports into the city?
     a: From Istanbul Airport (IST), take the M11 metro or a Havaist bus. Sabiha Gökçen (SAW) on the Asian side is linked by the M4 metro. An Istanbulkart transit card covers the metro, trams, Marmaray and city ferries.
   - q: What is Istanbul's weather like during M8?
@@ -42,7 +42,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-22'
-updatedDate: '2026-12-22'
+updatedDate: '2026-12-28'
 ---
 
 ## A world final a long way from home
@@ -57,7 +57,7 @@ The M8 World Championship is the top international MLBB tournament of the year. 
 
 The part of M8 that sells tickets fits into ten days. The Knockout Stage is on January 14, 15, 16, 17, 18 and 19, 2027. The Grand Finals follow on Saturday, January 23.
 
-Before that comes the Swiss Stage, also in Istanbul. Esports calendars list it from January 3. Moonton's ticket announcement covers the Knockout Stage and the Grand Finals, and gives no hall for the Swiss Stage. Most travelling fans pick a slice of the event:
+Before that comes the Swiss Stage, also in Istanbul. It starts on January 3. Moonton's ticket announcement covers the Knockout Stage and the Grand Finals, and gives no hall for the Swiss Stage. Most travelling fans pick a slice of the event:
 
 - **Early knockout days:** eight teams still in, and the most matches to watch.
 - **Late knockouts and Grand Finals:** the fewest matches, the loudest rooms, and the heaviest demand for seats.
@@ -67,11 +67,12 @@ Before that comes the Swiss Stage, also in Istanbul. Esports calendars list it f
 
 - **Knockout Stage:** ESA Espor Arena, inside the 42 Maslak mall in Maslak, a business district in Sarıyer.
 - **Grand Finals:** Ora Arena, in the Bayrampaşa district.
-- **Tickets:** Biletix, with one listing per day. For the Grand Finals, Moonton gives early access to players who verify their account through its Gen-M scheme.
+- **Tickets:** Biletix. January 14 and 17 have one ticket each, while January 15, 16, 18 and 19 are split into Match A and Match B, with a separate ticket for each. For the Grand Finals, you can only buy once you have completed Moonton's Gen-M verification, and three tickets is the limit.
+- **Times:** Biletix lists 1pm for January 14 and 3pm for the Grand Finals on January 23.
 
 Both arenas are on the European side, but they are not close to each other, so the stage you attend decides where you sleep. Fans at earlier M-series events typically chose hotels near transit rather than near one building. In Istanbul that means staying close to a metro or Marmaray station.
 
-Prices are not something this guide prints. They sit on the Biletix pages.
+Current prices are on the Biletix pages.
 
 ## How the bracket works
 
@@ -100,8 +101,8 @@ A few habits travelling fans tend to follow:
 
 - **Team chants carry across the room.** Filipino and Indonesian fans often chant in their own languages; joining in is welcome.
 - **Signs stay below head height** so the people behind can see the stage.
-- **Bag checks at the door** are standard at large esports events, so fans usually travel light.
-- **Phones up for big plays, down for the rest.** A full match can run long, and the screen behind you does not need your camera.
+- **Security is strict.** Large bags, suitcases and helmets can be refused at the door, and selfie sticks are banned. Bring your ID. Under-18s have to be with a parent or guardian the whole time.
+- **Phones up for big plays, down for the rest.** A full match can run long, and nobody behind you wants to watch it through your screen.
 
 Outside the arena, Turkish courtesy goes a long way. "Merhaba" is hello and "teşekkür ederim" is thank you. Cards are accepted almost everywhere in central Istanbul, though small cash still helps at simit carts and corner kiosks. In restaurants, diners usually round up or leave around ten percent.
 
@@ -111,4 +112,4 @@ Long gaps between your team's matches are where Istanbul pays off. The old city 
 
 Across the Golden Horn, Galata Tower overlooks the Karaköy waterfront. Many visitors take the public ferry from Eminönü or Karaköy to Kadıköy on the Asian side for an inexpensive Bosphorus crossing. Kadıköy's market streets are full of fish stalls, pickle shops and meyhanes.
 
-Mosques remain places of worship during esports season too. Visitors take their shoes off at the entrance, women cover their hair, and nobody walks in during prayer times. A cup of çay in a glass tulip, handed over on a small saucer, is the city's standard warm-up on a cold walk back.
+Mosques remain places of worship during esports season too. Visitors take their shoes off at the entrance, women cover their hair, and nobody walks in during prayer times. A cup of çay in a tulip-shaped glass, handed over on a small saucer, is the city's standard warm-up on a cold walk back.

@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: bangkok-amazing-thailand-countdown-2027
-srcHash: 'd51674ede828'
+srcHash: '73a460b1cf6a'
 title: 'Amazing Thailand Countdown 2027: fechas, entradas y recinto (Bangkok)'
 description: Las fechas de Amazing Thailand Countdown 2027 son del 27 al 31 de diciembre de 2026, en ICONSIAM, a orillas del río Chao Phraya, en el distrito bangkokiano de Khlong San.
-quickAnswer: Las fechas de Amazing Thailand Countdown 2027 son del 27 al 31 de diciembre de 2026, y el escenario es ICONSIAM, a orillas del río Chao Phraya, en el distrito de Khlong San de Bangkok. El programa reúne durante cinco noches conciertos, espectáculos de drones y actuaciones culturales, y culmina en Nochevieja con un despliegue de fuegos artificiales de 1.400 metros. La organización publica en su web oficial la información sobre entradas y acceso.
+quickAnswer: Las fechas de Amazing Thailand Countdown 2027 son del 27 al 31 de diciembre de 2026, y el escenario es ICONSIAM, a orillas del río Chao Phraya, en el distrito de Khlong San de Bangkok. El programa reúne durante cinco noches conciertos, espectáculos de drones y actuaciones culturales, y culmina en Nochevieja con un despliegue de fuegos artificiales de 1.400 metros. Para acceder al recinto hace falta un pase. Cada día, a partir de las 10:00, en ICONSIAM se reparten números de turno para los pases gratuitos de la zona de pie, uno por persona, a quienes presenten la aplicación ONESIAM o la Global Visitor Card.
 faq:
   - q: ¿Cuándo es Amazing Thailand Countdown 2027?
     a: Son cinco noches, del 27 al 31 de diciembre de 2026. Los fuegos artificiales de 1.400 metros corresponden a la Nochevieja, el 31 de diciembre.
   - q: ¿Dónde es y cómo se llega?
     a: El escenario es ICONSIAM, a orillas del río Chao Phraya, en Khlong San (Bangkok). La línea Dorada (Gold Line) del BTS para en la estación de Charoen Nakhon, comunicada con el centro comercial, y enlaza con la línea Silom en Krung Thon Buri. También hay barcos lanzadera que cruzan el río desde el muelle de Sathorn (Sathorn Pier), junto a la estación Saphan Taksin del BTS.
-  - q: ¿Dónde puedo encontrar información sobre las entradas?
-    a: La organización publica el programa, las condiciones de acceso y, en su caso, los enlaces de venta de entradas en su web oficial y en sus redes sociales; ICONSIAM, por su parte, difunde información del evento en sus propios canales. Los paquetes de los hoteles ribereños y de los cruceros fluviales se venden aparte, a través de cada uno de esos establecimientos.
+  - q: ¿Necesito entrada o pase?
+    a: Para acceder al recinto hace falta un pase. Cada día, ICONSIAM reparte pases gratuitos para la zona de pie, uno por persona, a quienes presenten la aplicación ONESIAM o la ONESIAM Global Visitor Card. Del 27 al 30 de diciembre hay que recoger un número de turno en Bodhi Tree Plaza, en la planta baja, entre las 10:00 y las 14:00. El 31 de diciembre se recoge allí mismo entre las 10:00 y las 15:00 y se canjea por una pegatina de acceso a las 16:30 en Suralai Hall, en la planta 7.
   - q: ¿Se pueden ver los fuegos artificiales sin estar en ICONSIAM?
     a: Los fuegos, sí. Como el espectáculo se extiende a lo largo del río, una parte puede contemplarse desde los hoteles de la ribera, desde Asiatique The Riverfront y desde las embarcaciones del Chao Phraya. Los espectáculos de drones y las actuaciones sobre el escenario, en cambio, se concentran en ICONSIAM.
   - q: ¿Hay menos gente las primeras noches?
@@ -38,7 +38,7 @@ Dado que los fuegos se prolongan tanto a lo largo del río, no hace falta estar 
 
 En estas noches, el tren resulta más rápido que la carretera. La línea Dorada (Gold Line) del BTS para en la estación de Charoen Nakhon, conectada directamente con ICONSIAM, y enlaza con la línea Silom del BTS en la estación de Krung Thon Buri.
 
-El río ofrece la otra vía de acceso:
+Otras formas de llegar:
 
 - **Barcos lanzadera**: cruzan desde el muelle de Sathorn (Sathorn Pier), junto a la estación Saphan Taksin del BTS (línea Silom, salida 2).
 - **Barcos del Chao Phraya Express**: recorren el río en ambos sentidos y conectan con los muelles de la orilla de Bangkok.
@@ -48,9 +48,15 @@ Al terminar los fuegos, miles de personas se marchan a la vez, y tanto los anden
 
 ## Entradas y condiciones de acceso
 
-La organización publica en su web oficial y en sus redes sociales las fechas, el programa y, en su caso, los enlaces de venta de entradas de Amazing Thailand Countdown. ICONSIAM también difunde información del evento en sus propios canales.
+Sin pase no se puede entrar en la zona del evento en River Park. Las localidades con asiento se asignaron a clientes que reunieron recibos de compra y el plazo para participar en el sorteo de Facebook terminó el 22 de diciembre. A los visitantes les queda la opción del pase gratuito para la zona de pie. Al presentar la aplicación ONESIAM o la ONESIAM Global Visitor Card, la tarjeta del centro comercial para turistas, se obtiene un pase al día.
 
-En una cuenta atrás de esta envergadura, algunos espacios suelen ser de acceso libre, mientras que otros requieren entrada, como las zonas reservadas, los paquetes de cena junto al río o los cruceros privados. Los restaurantes de los hoteles ribereños y los cruceros con cena venden sus paquetes de Nochevieja por separado, en sus propias páginas de reserva. En los canales oficiales figura qué tipo de acceso corresponde a cada caso.
+El número de pases es limitado y los horarios se cumplen a rajatabla:
+
+- **Del 27 al 30 de diciembre, River Park:** 2.000 pases diarios para la zona de pie. Hay que recoger un número de turno en Bodhi Tree Plaza, en la planta baja, entre las 10:00 y las 14:00 y ponerse a la cola a partir de las 14:30. Las puertas abren a las 15:30.
+- **31 de diciembre, River Park:** 1.300 pases para la zona de pie. Hay que recoger un número de turno en Bodhi Tree Plaza entre las 10:00 y las 15:00 y canjearlo por una pegatina de acceso a las 16:30 en Suralai Hall, en la planta 7.
+- **31 de diciembre, ICONSIAM Park, en la planta 2:** 1.500 pases para ver los fuegos artificiales de pie, con la actuación del escenario retransmitida en pantallas. La pegatina se recoge en Suralai Hall entre las 15:30 y las 19:00.
+
+Los menores de 13 años deben ir acompañados de un adulto responsable mayor de 18 años con pase para la misma zona. Los restaurantes de los hoteles ribereños y los cruceros con cena venden sus paquetes de Nochevieja por separado, en sus propias páginas de reserva.
 
 En acontecimientos multitudinarios como este, lo habitual es que en las entradas haya controles de seguridad y revisión de bolsos. Los asistentes suelen llevar bolsos pequeños y dejar en el hotel los equipos fotográficos voluminosos, los trípodes y cualquier objeto aparatoso.
 
@@ -60,7 +66,7 @@ Aquí la Nochevieja tiene tanto de salida en familia como de fiesta. Los grupos 
 
 Esto es lo que suelen hacer los asistentes:
 
-- **Instalarse sin prisa.** Los mejores sitios frente al río son para quienes llegan por la tarde y no se mueven en toda la velada.
+- **Ir por la mañana a por el pase.** Los números de turno se reparten a partir de las 10:00 y el 31 de diciembre el reparto termina a las 15:00 como muy tarde.
 - **Cenar dentro primero.** SookSiam y los restaurantes del centro comercial son la opción natural para comer, y se van llenando a medida que avanza la noche.
 - **Pagar con tarjeta o con código QR.** En el centro comercial se aceptan ampliamente las tarjetas y los pagos QR tailandeses; los puestos pequeños admiten efectivo.
 - **Tener presente el himno real.** En los actos oficiales tailandeses son frecuentes los homenajes a la monarquía. Mientras suenan, el público permanece de pie y en silencio.
