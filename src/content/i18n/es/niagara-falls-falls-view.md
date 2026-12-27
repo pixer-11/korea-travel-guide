@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: niagara-falls-falls-view
-srcHash: '0709d532e846'
+srcHash: '4489640376d6'
 title: 'Falls View: guía de viaje de las cataratas del Niágara'
 description: En el distrito de Fallsview, en Niagara Falls (Ontario), Falls View es un pequeño mirador que goza de valoraciones excelentes de forma constante. Se alza sobre el acantilado que domina la catarata Herradura y, como está al aire libre, puede visitarse de día y de noche.
 quickAnswer: En el distrito de Fallsview, en Niagara Falls (Ontario), Falls View es un pequeño mirador que goza de valoraciones excelentes de forma constante. Se alza sobre el acantilado que domina la catarata Herradura y, como está al aire libre, puede visitarse de día y de noche. Para disfrutar de vistas despejadas conviene llegar a primera hora de la mañana, antes que los excursionistas de un día, o bien al anochecer, cuando las luces de colores bailan sobre el agua. Reserve entre 20 y 40 minutos para la visita y después baje a pie hasta Table Rock para asomarse al borde mismo de las cataratas.
@@ -24,7 +24,7 @@ Aquí estamos en lo alto. La mayoría de los visitantes descubren el Niágara a 
 
 Desde esta altura, el paisaje entero cabe en un solo encuadre. A un lado se dibuja la curva de la catarata Herradura; al otro lado del desfiladero se alza la línea más recta de las cataratas Americanas, y abajo el río corre entre verdes y blancos. Como la bruma brota de la Herradura casi sin pausa, la nube que cubre las cataratas se distingue incluso desde bastante lejos, en plena ciudad.
 
-Google clasifica el lugar como parque. Apenas suma unas pocas decenas de reseñas, aunque casi todas son entusiastas, de modo que resulta uno de los rincones más tranquilos para contemplar un panorama que atrae a millones de personas.
+Es un pequeño parque sobre el que pocos visitantes han escrito reseñas, pero a casi todos ellos les encantó. Eso lo convierte en uno de los rincones más tranquilos para contemplar un panorama que atrae a millones de personas.
 
 ## Cómo interpretar el paisaje
 

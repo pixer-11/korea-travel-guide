@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: york-heavenly-desserts-york
-srcHash: '2214a3c06280'
+srcHash: '9c07bbfa2d22'
 title: 'Heavenly Desserts: guía de viaje de York (4.7★)'
 description: 'En pleno centro de York, en el 19-21 de Blake St y a pocos pasos de la catedral (York Minster) y de St Helen''s Square, Heavenly Desserts es un elegante café de postres con gofres creativos, fondue de chocolate y copas de helado. 4.7★ (2,781 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'En pleno centro de York, en el 19-21 de Blake St y a pocos pasos de la catedral (York Minster) y de St Helen''s Square, Heavenly Desserts es un elegante café de postres con gofres creativos, fondue de chocolate y copas de helado. Los momentos más tranquilos son entre semana de 10am a 11am y, los fines de semana, de 9pm a 11pm. Conviene evitar las franjas de mayor afluencia: los fines de semana de 10am a 2pm y de 5pm a 9pm.'
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo hay menos gente en Heavenly Desserts York?
     a: Entre semana, el momento más tranquilo es de 10am a 11am. Los fines de semana, la franja más tranquila va de 9pm a 11pm. Procure evitar los fines de semana de 10am a 2pm y de 5pm a 9pm, que son los periodos de mayor afluencia.
   - q: ¿Hasta qué hora abre Heavenly Desserts York?
-    a: Abre todos los días a las 10am y cierra a las 11pm, salvo los sábados, cuando permanece abierto hasta las 11:30pm. Como los horarios pueden cambiar, consulte la ficha de Google antes de ir.
+    a: Abre todos los días a las 10am y cierra a las 11pm, salvo los sábados, cuando permanece abierto hasta las 11:30pm. Como los horarios pueden cambiar, consulte la web oficial antes de ir.
   - q: ¿Cómo se llega a Heavenly Desserts desde la estación de York?
     a: Cruce el puente de Lendal (Lendal Bridge), suba por Museum Street y gire a la derecha en Blake Street. A pie se tarda unos 10–15 minutos. La dirección es 19-21 Blake St, YO1 8QJ.
   - q: ¿Qué conviene pedir?
@@ -60,7 +60,7 @@ Entre semana, la calma reina de 10am a 11am, nada más abrir. Puede parecer una 
 
 Algunas costumbres le ayudarán a que todo vaya sobre ruedas:
 
-- **Consulte las reservas antes de ir.** La política de reservas vigente aparece en la web oficial o en la ficha de Google. Compruébela si va un sábado de mucho movimiento o en grupo.
+- **Consulte las reservas antes de ir.** La política de reservas vigente aparece en la web oficial. Compruébela si va un sábado de mucho movimiento o en grupo.
 - **Pague con tarjeta o con el móvil.** El pago sin contacto es lo habitual en todo el centro de York, y rara vez necesitará efectivo.
 - **Deje propina como en cualquier restaurante británico.** Hay servicio en mesa, y lo normal es en torno al 10%. Revise antes la cuenta: algunos locales añaden automáticamente un cargo por servicio, y en ese caso no se espera propina adicional.
 - **En grupo, pida platos para compartir.** Una fondue para la mesa y un gofre suelen ser mejor opción que un postre entero por persona.

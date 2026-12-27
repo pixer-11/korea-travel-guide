@@ -45,6 +45,7 @@ faq:
     a: "Current pass prices, lift schedules and season dates are posted on the resort's official website. Buying online also lets you skip the ticket line at the base."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 ## Two mountains, depending on the month
 
@@ -52,7 +53,7 @@ The ridge earns its name from its spires. Jagged granite towers line the summit 
 
 In winter it is one of the largest ski areas in South America. Runs face the lakes, so from the upper lifts you look down on Lago Gutiérrez on one side and the long arms of Nahuel Huapi on the other. On clear days the snow cone of Cerro Tronador shows up to the west.
 
-In summer the snow pulls back and the same lifts carry walkers and mountain bikers. Trails head out across scree and lenga forest. The editorial line on the mountain is accurate: a sizable winter ski centre, summertime trails, lake views throughout.
+In summer the snow pulls back and the same lifts carry walkers and mountain bikers. Trails head out across scree and lenga forest. It's a big ski centre in winter and a network of trails in summer, with lake views all year.
 
 ## Getting up from Bariloche
 
@@ -66,7 +67,7 @@ The drive is short. Take Avenida Bustillo west out of town, then turn south towa
 
 Start with the calendar. Argentina's school winter holidays fall in July, and Brazilian visitors arrive in numbers across July and August. Those weeks bring the longest lift lines and the fullest rental shops. Late August and September usually mean fewer families on the slopes, though conditions vary year to year.
 
-- **Buy passes online.** The resort sells lift tickets and season prices on its official site, and buying ahead skips the ticket-window line at the base.
+- **Buy passes online.** The resort sells lift tickets and lists season prices on its official site, and buying ahead skips the ticket-window line at the base.
 - **Rent in town the evening before.** Shops along the road to Catedral and in central Bariloche fit boots at night, so you are not queuing at the base in the morning.
 - **Eat on Argentine time.** Mountain restaurants fill around 1–2pm. A late lunch is easier, or an early one.
 - **Share the mate.** Groups pass the gourd around on chairlifts and terraces. If someone offers, drink it and hand it back. Say "gracias" only when you don't want more.

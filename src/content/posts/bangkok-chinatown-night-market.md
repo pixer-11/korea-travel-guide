@@ -84,12 +84,12 @@ faq:
       Wat Traimit (Golden Buddha temple) is about a 10-minute walk south, and
       Sampeng Lane market is a parallel street worth a daytime visit.
 aiGenerated: true
-updatedDate: '2026-11-26'
+updatedDate: '2026-12-27'
 ---
 
 ## Why Go
 
-Bangkok's Chinatown, known locally as Yaowarat, has been a center of Chinese-Thai commerce and street food since the late 18th century, when Chinese merchants settled along the Chao Phraya River. Today the Chinatown Night Market (centered around Maha Chak Road and Yaowarat Road, Samphanthawong district) is one of the most concentrated stretches of street-food stalls in the city, with a Google rating of 4.5 from nearly 3,900 reviews, a strong signal for a destination with no fixed menu and constantly rotating vendors.
+Bangkok's Chinatown, known locally as Yaowarat, has been a center of Chinese-Thai commerce and street food since the late 18th century, when Chinese merchants settled along the Chao Phraya River. Today the Chinatown Night Market (centered around Maha Chak Road and Yaowarat Road, Samphanthawong district) is one of the most concentrated stretches of street-food stalls in the city, with no fixed menu and constantly rotating vendors.
 
 This isn't a curated food hall; it's a living, chaotic market where woks fire up after dark and the smell of charcoal-grilled seafood mixes with incense from nearby shrines.
 
@@ -109,13 +109,13 @@ The stretch of Yaowarat Road between Odeon Circle and the Chinatown Gate is pack
 - **Bird's nest soup and shark fin soup stalls**, controversial to some, but historically tied to Chinatown's identity as a Chinese trading district; skip if you prefer not to.
 - **Roast duck and char siu** hanging in shopfront windows are a reliable, low-risk option if you want something familiar.
 - **Ba-mee** (egg noodles with wonton) and **oyster omelets (oh suan)** round out the savory side.
-- For dessert, look for **gui chai** (Chinese chive dumplings) and mango sticky rice carts near the market's edges.
+- Look for **gui chai** (Chinese chive dumplings) near the market's edges, and finish with mango sticky rice from one of the carts.
 
 Portions are small and inexpensive by design. The point is to sample five or six different stalls rather than fill up on one.
 
 ## When to Go
 
-The market comes alive after **6pm** and runs until around midnight, with the peak crowd and full stall lineup typically between 7pm and 9pm. Arriving earlier means fewer options and half-lit stalls still setting up; arriving too late (after 11pm) risks some vendors packing up. Weeknights are noticeably calmer than Friday and Saturday, when both locals and tourists pack the narrow sois. Avoid visiting during heavy rain, as the market is entirely outdoors and stalls close early if the weather turns.
+The market comes alive after **6pm**, with the peak crowd and the full stall lineup typically between 7pm and 9pm. Stalls start packing up from around midnight. Arriving earlier means fewer options and half-lit stalls still setting up; arriving too late (after 11pm) risks some vendors packing up. Weeknights are noticeably calmer than Friday and Saturday, when both locals and tourists pack the narrow sois. Avoid visiting during heavy rain, as the market is entirely outdoors and stalls close early if the weather turns.
 
 ## Nearby & Tips
 

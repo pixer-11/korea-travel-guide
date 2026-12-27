@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: pattaya-sheeva-cafe
-srcHash: 'ab03fda76816'
+srcHash: '529c1e09743c'
 title: 'Sheeva Cafe: Guía de viaje de Pattaya'
 description: Sheeva Cafe es un café-restaurante con temática de jungla en Sukhumvit-Pattaya 75 (Soi 75) en Pattaya, conocido por su vegetación densa, cascadas, estanques de koi y fotogénicos túneles de enredaderas entrelazadas alrededor de rincones para comer.
 quickAnswer: Sheeva Cafe es un café-restaurante con temática de jungla en Sukhumvit-Pattaya 75 (Soi 75) en Pattaya, conocido por su vegetación densa, cascadas, estanques de koi y fotogénicos túneles de enredaderas entrelazadas alrededor de rincones para comer. Conviene ir a almorzar temprano o a media tarde para tomar un café y ver el follaje con luz natural, calcular precios de gama media para platos tailandeses e internacionales, y reservar entre 1,5 y 2 horas para comer y recorrer el lugar tomando fotos.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo llego a Sheeva Cafe desde el centro de Pattaya?
     a: La forma más fácil es en Grab o en un taxi con taxímetro hasta 146/167 Sukhumvit-Pattaya 75, un trayecto de aproximadamente 15 a 25 minutos desde Central Pattaya Road o Jomtien. Si conduces por tu cuenta, el café cuenta con estacionamiento en el lugar, junto al Soi 75.
   - q: ¿Cuánto cuesta comer en Sheeva Cafe?
-    a: 'Es de gama media (priceLevel 2 en Google): espera precios estándar de café-restaurante tailandés e internacional, no un gasto de lujo. Confirma los precios actuales del menú en el lugar o a través de las apps de entrega, ya que pueden cambiar.'
+    a: Es de gama media. Espera precios estándar de café-restaurante tailandés e internacional, no un gasto de lujo. Confirma los precios actuales del menú en el lugar o a través de las apps de entrega, ya que pueden cambiar.
   - q: ¿Cuál es el mejor momento para ir a tomar fotos?
     a: De media mañana a media tarde se obtiene la mejor luz natural a través del dosel de la jungla. El atardecer añade ambiente, pero algunos rincones a la sombra quedan poco iluminados para las fotos.
   - q: ¿Cuánto tiempo debería planear pasar allí?

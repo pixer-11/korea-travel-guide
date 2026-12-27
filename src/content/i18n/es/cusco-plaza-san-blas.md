@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cusco-plaza-san-blas
-srcHash: '44fd53afa169'
+srcHash: '2ee21189d4bc'
 title: 'Plaza San Blas: guía de viaje de Cusco (4.5★)'
 description: 'En lo alto de la Cuesta de San Blas, dentro del barrio artesano de San Blas, en Cusco, se encuentra esta pequeña plaza en pendiente, a unos 10–15 minutos de empinada subida desde la Plaza de Armas. Valoración de 4.5★ (3,225 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En lo alto de la Cuesta de San Blas, dentro del barrio artesano de San Blas, en Cusco, se encuentra la Plaza San Blas, una pequeña plaza en pendiente a la que se llega tras 10–15 minutos de empinada subida desde la Plaza de Armas. Merece la visita por el encalado Templo de San Blas y su púlpito de cedro tallado, por los talleres de las callejuelas que la rodean y por las vistas desde las azoteas. Para sobrellevar mejor la altitud, conviene ir por la mañana, con buena luz, y caminar sin prisas.
@@ -61,7 +61,7 @@ La Plaza San Blas es muy conocida y figura en la mayoría de los recorridos a pi
 - **Dentro de la iglesia:** no se permite hacer fotografías. Quítese el sombrero y hable en voz baja, porque sigue siendo una parroquia en activo.
 - **Vendedores ambulantes:** basta con un educado «no, gracias» sin detener el paso.
 
-Google indica que la plaza está abierta las 24 horas, lo cual es lógico tratándose de un espacio público. La iglesia y las tiendas, sin embargo, tienen su propio horario. Si llega por la mañana, normalmente se adelantará a los grupos de visitas a pie que suben más tarde desde la Plaza de Armas.
+La plaza es un espacio público abierto a todas horas. La iglesia y las tiendas, sin embargo, tienen su propio horario. Si llega por la mañana, normalmente se adelantará a los grupos de visitas a pie que suben más tarde desde la Plaza de Armas.
 
 ## Cómo combinarla con el resto de la parte alta de Cusco
 

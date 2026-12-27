@@ -81,7 +81,7 @@ faq:
       check them before you go.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-28'
+updatedDate: '2026-12-27'
 ---
 
 ## The yellow fleet at the Banquina
@@ -95,7 +95,7 @@ What you see on an ordinary day:
 - Nets, crates and coiled rope piled along the quay
 - Gulls working the edges of anything being unloaded
 - Rust-streaked trawlers moored behind the small boats
-- The breakwater stretching out toward open Atlantic
+- The breakwater stretching out toward the open Atlantic
 
 This is a working port, so trucks and forklifts move along parts of the dock. Stay on the walkways and out of the unloading areas.
 
@@ -113,7 +113,7 @@ A few rules people do not always follow:
 
 ## Rabas, cornalitos and the port cantinas
 
-Across from the wharf, the Centro Comercial del Puerto and the streets around it are lined with seafood restaurants. Most are big, plain dining rooms where tables of families share plates, with a few more polished places among them. The editorial line on the port as "lined with seafood shacks" is fair, though most are now proper restaurants and not huts.
+Across from the wharf, the Centro Comercial del Puerto and the streets around it are lined with seafood restaurants. Most are big, plain dining rooms where tables of families share plates, with a few more polished places among them.
 
 What to order:
 
@@ -148,7 +148,7 @@ Driving is possible, but parking near the restaurants fills fast on summer weeke
 
 ## Through the day and through the year
 
-Google lists the port area as open 24 hours, and the wharf is a public space. The restaurants, shops and harbour boat operators keep their own hours, so check the ones you want before planning around them.
+The port area is open at all hours, and the wharf is a public space. The restaurants, shops and harbour boat operators keep their own hours, so check the ones you want before planning around them.
 
 Mornings are the best time for watching the boats and the working dock. You will see the fishing side of the port before the lunch trade takes over. Late afternoon light on the yellow hulls is the photographers' favourite, and that is a good time to see the sea lions before an early dinner.
 

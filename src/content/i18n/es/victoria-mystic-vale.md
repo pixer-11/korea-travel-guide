@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: victoria-mystic-vale
-srcHash: '9542db599244'
+srcHash: '3fe6b3a1790f'
 title: 'Mystic Vale: guía de viaje de Victoria (4.8★)'
 description: En el extremo oriental del campus de la Universidad de Victoria, en Victoria (Saanich), se esconde Mystic Vale, un pequeño barranco boscoso al que se llega por el Alumni Chip Trail. Con una valoración de 4.8★ (168 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En el extremo oriental del campus de la Universidad de Victoria, en Victoria (Saanich), se encuentra Mystic Vale, un pequeño barranco boscoso al que se accede por el Alumni Chip Trail. Para bajar hasta el arroyo Hobbs (Hobbs Creek) y volver, calcule entre 30–60 minutos. Conviene ir de día y con un calzado que aguante el barro.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuánto dura un paseo por Mystic Vale?
     a: El circuito de bajada hasta el arroyo Hobbs y vuelta lleva entre 30–60 minutos. Necesitará más tiempo si continúa hasta Cadboro Bay o si recorre entero el Alumni Chip Trail alrededor del campus.
   - q: ¿Está abierto Mystic Vale por la noche?
-    a: Según Google, abre las 24 horas, pero el barranco carece de iluminación y la vegetación es muy tupida. Lo recomendable es visitarlo de día y salir antes del anochecer.
+    a: Está abierto de día y de noche, pero el barranco carece de iluminación y el follaje de los árboles es muy tupido. Lo recomendable es visitarlo de día y salir antes del anochecer.
   - q: ¿Qué ropa conviene llevar?
     a: Lleve botas o zapatillas de montaña. En los senderos del barranco abundan las raíces y los escalones, y tras la lluvia se vuelven embarrados y resbaladizos, sobre todo entre el otoño y la primavera.
   - q: ¿Qué más hay cerca?
@@ -44,7 +44,7 @@ Qué observar:
 - **El arroyo Hobbs**, en el fondo del barranco, con su mayor caudal en los meses húmedos y más apacible a finales del verano.
 - **Las empinadas laderas del barranco**, donde en las mañanas despejadas la luz se cuela en haces.
 
-Según Google, abre las 24 horas. Sin embargo, el barranco no tiene iluminación y, con la espesura del follaje, allí abajo oscurece antes, así que procure salir antes de que caiga la noche. Puede completar el paseo con una visita a los Finnerty Gardens, en el propio campus, famosos por sus rododendros en primavera.
+Está abierto a cualquier hora. Sin embargo, el barranco no tiene iluminación y, con la espesura del follaje, allí abajo oscurece antes, así que procure salir antes de que caiga la noche. Puede completar el paseo con una visita a los Finnerty Gardens, en el propio campus, famosos por sus rododendros en primavera.
 
 ## Normas de convivencia en el valle
 

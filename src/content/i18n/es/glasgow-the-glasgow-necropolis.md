@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: glasgow-the-glasgow-necropolis
-srcHash: '324679b0fdd8'
+srcHash: 'f6fe888bbee5'
 title: 'Necrópolis de Glasgow: guía de viaje (4.7★)'
 description: En Castle Street, justo al este de la catedral de Glasgow y en pleno East End histórico, se alza la Necrópolis de Glasgow, un cementerio victoriano sobre una colina al que se llega cruzando el Puente de los Suspiros desde la plaza de la Catedral. Con 4.7★ (1,330 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: 'En Castle Street, justo al este de la catedral de Glasgow y en pleno East End histórico, se alza la Necrópolis de Glasgow, un cementerio victoriano sobre una colina. Se accede a ella cruzando el Puente de los Suspiros (Bridge of Sighs) desde la plaza de la Catedral (Cathedral Square). Calcule entre 1–2 horas de visita y lleve calzado con buen agarre, porque los senderos son empinados. Lo ideal es ir por la mañana: según Google, abre de 7am–4:30pm, pero el horario del cementerio puede variar a lo largo del año, así que conviene confirmarlo si piensa ir por la tarde.'
+quickAnswer: En Castle Street, justo al este de la catedral de Glasgow y en pleno East End histórico, se alza la Necrópolis de Glasgow, un cementerio victoriano sobre una colina. Se accede a ella cruzando el Puente de los Suspiros (Bridge of Sighs) desde la plaza de la Catedral (Cathedral Square). Calcule entre 1–2 horas de visita y lleve calzado con buen agarre, porque los senderos son empinados. Lo ideal es ir por la mañana. Las puertas suelen abrirse a las 7am y cerrarse al anochecer, que en invierno puede ser tan temprano como las 4:30pm.
 faq:
   - q: ¿Cómo se llega a la Necrópolis de Glasgow?
     a: Diríjase a la plaza de la Catedral (Cathedral Square), en Castle Street (G4 0UZ), junto a la catedral de Glasgow. Desde la estación de Queen Street o la estación de metro de Buchanan Street hay unos 15–20 minutos a pie, cuesta arriba. La estación de tren de High Street está algo más cerca. La entrada se hace cruzando el Puente de los Suspiros.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Reserve entre 1–2 horas para subir hasta el monumento a John Knox, localizar algunas de las tumbas más destacadas y disfrutar de la vista. Si además quiere visitar la catedral de Glasgow y la vecina Provand's Lordship, añada una o dos horas más.
   - q: ¿Cuál es el horario?
-    a: Según Google, abre de 7am–4:30pm todos los días. Como el horario del cementerio puede variar a lo largo del año, consulte la información oficial antes de ir, sobre todo si piensa visitarlo a última hora de la tarde.
+    a: Las puertas suelen abrirse todos los días a las 7am y cerrarse al anochecer, que en invierno puede ser tan temprano como las 4:30pm. Si piensa ir a última hora de la tarde, consulte antes la página del Ayuntamiento de Glasgow.
   - q: ¿Hay visitas guiadas?
     a: Sí. La asociación Friends of Glasgow Necropolis organiza recorridos guiados; en su web encontrará las próximas fechas y cómo reservar. Es la mejor manera de conocer las historias que esconden los mausoleos.
   - q: ¿Es accesible y qué ropa conviene llevar?
@@ -52,7 +52,7 @@ Algunos consejos útiles:
 
 - **El calzado es importante.** Los senderos son empinados e irregulares, y resbalan cuando están mojados. Acceder a los niveles superiores en silla de ruedas o con cochecito resulta muy complicado.
 - **No se suba a los monumentos**, por buena que sea la foto. Muchos son frágiles y algunos están inclinados.
-- **Vaya temprano.** El horario publicado es de 7am–4:30pm todos los días, lo que la convierte en una visita matinal poco habitual antes de que abran los museos. Como puede variar según la estación, consulte la información del ayuntamiento si piensa ir tarde, sobre todo en invierno.
+- **Vaya temprano.** Las puertas suelen abrirse a las 7am, lo que la convierte en una visita poco habitual para primera hora de la mañana, antes de que abran los museos. Se cierran al anochecer, en invierno incluso a las 4:30pm, así que consulte la página del ayuntamiento si piensa ir tarde.
 - **Apúntese a una visita guiada para conocer las historias.** La asociación Friends of Glasgow Necropolis organiza recorridos guiados. En su web encontrará las fechas y la forma de reservar, y los guías cuentan quiénes fueron las personas que descansan en las tumbas más grandes.
 
 ## Cómo llegar a Castle Street

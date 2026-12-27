@@ -40,12 +40,12 @@ place:
 tags:
   - "merida"
   - "old quarter"
-quickAnswer: "Arco de San Juan is a colonial-era stone arch on Calle 64 in Mérida's Centro, at the edge of Parque de San Juan and about a 10-minute walk south of the Plaza Grande. It's a public street structure with no gate, so you can see it at any hour. Early morning or after dark are the most comfortable times, because the Yucatán heat builds through the day."
+quickAnswer: Arco de San Juan is a colonial-era stone arch on Calle 64 in Mérida's Centro, at the edge of Parque de San Juan and about a 10-minute walk south of the Plaza Grande. It's a public street structure with no gate, so you can see it at any hour. Early morning and after dark are the most comfortable times, because the Yucatán heat builds through the day.
 faq:
   - q: Where exactly is Arco de San Juan in Mérida?
     a: It's on Calle 64, near the corner of Calle 69, in Mérida's Centro, at one end of Parque de San Juan. From the Plaza Grande, walk about 10 minutes south on Calle 62 or 64.
   - q: Is Arco de San Juan open at night?
-    a: Google lists it as open 24 hours. It's a public arch over a working street, so there's no gate. The neighbouring Iglesia de San Juan Bautista keeps its own hours.
+    a: You can see it at any hour. It's a public arch over a working street, so there's no gate. The neighbouring Iglesia de San Juan Bautista keeps its own hours.
   - q: How long should I spend there?
     a: About 20–30 minutes covers the arch and Parque de San Juan. Add more time if you're joining it to a walk past the Plaza Grande or to the other surviving arches, Arco de Dragones and Arco del Puente.
   - q: What's the best time of day to visit?
@@ -54,6 +54,7 @@ faq:
     a: Yes. The CAME terminal is a few blocks west, around Calle 70, so you can walk from the bus station to the arch.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## An arch you can drive through
@@ -80,7 +81,7 @@ This part of Centro sees far fewer visitors than the streets around the cathedra
 
 The heat decides your timing more than crowds do. Mérida is hot all year, and April and May are the hardest months, with very little shade on the pavements. In the hours just after sunrise the stone is still cool and the streets are calm. After sunset is the other good window.
 
-Google lists the arch as open 24 hours, which makes sense: it's a public street structure, not a ticketed site. The church next to it has its own schedule, so check before you go if you want to look inside.
+The arch is a public street structure, not a ticketed site, so you can see it at any hour. The church next to it has its own schedule, so check before you go if you want to look inside.
 
 ## Around the arch after dark
 
@@ -89,7 +90,7 @@ At street level you share the arch with traffic, so stick to the pavements. Don'
 A few habits that fit right in here:
 
 - **Greet people.** A "buenos días" or "buenas tardes" to anyone on a bench or in a shop doorway is normal in Mérida's neighbourhoods.
-- **Carry small pesos.** Street vendors and corner shops in residential parts of Centro often prefer cash. In the evening, carts selling marquesitas (crisp rolled crêpes, often filled with Edam cheese) are a common sight in the city's parks.
+- **Carry pesos in small denominations.** Street vendors and corner shops in residential parts of Centro often prefer cash. In the evening, carts selling marquesitas (crisp rolled crêpes, often filled with Edam cheese) are a common sight in the city's parks.
 - **Do as the neighbours do.** In the cooler evening hours, families sit out in the squares. Pick a bench, stay a while and leave the park as you found it.
 - **Mind the church.** If a service is on at San Juan Bautista, keep your voice down near the doors and cover your shoulders if you go in.
 

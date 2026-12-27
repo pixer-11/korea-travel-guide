@@ -26,7 +26,7 @@ faq:
   - q: When is the best time to visit?
     a: Weekday mornings tend to be calmer. Weekend afternoons get busy as Chinatown fills with visitors heading toward Yaowarat, so avoid that window if you want counter space.
   - q: Should I check hours before going?
-    a: Yes, as a recently opened location, hours and any reservation policy may still be settling in. Check Roast8ry's official social media or Google listing on the day you plan to visit.
+    a: Yes. As the branch has only recently opened, its hours and any reservation policy may still be settling in. Check Roast8ry's official social media on the day you plan to visit.
   - q: What else is nearby?
     a: Song Wat Road itself is worth a walk for its shophouse cafés and river glimpses, and Yaowarat's night food stalls are a short walk away for later in the evening.
 aiGenerated: true
@@ -62,7 +62,7 @@ place:
     - 'Friday: 9:00 AM – 5:30 PM'
     - 'Saturday: 9:00 AM – 5:30 PM'
     - 'Sunday: 9:00 AM – 5:30 PM'
-updatedDate: '2026-12-23'
+updatedDate: '2026-12-27'
 ---
 
 ## Why Roast8ry is worth the detour
@@ -95,16 +95,16 @@ The space itself trades on the neighborhood's texture, exposed brick, old shutte
 
 Song Wat's shophouse cafés tend to fill up on weekend afternoons when Chinatown itself gets crowded with visitors heading to Yaowarat for the evening food stalls. Weekday mornings are your best bet for a calmer counter and a seat.
 
-Because this is a newly opened branch, opening hours and any reservation policy may still be settling in. Check Roast8ry's official social channels or Google listing the same day you plan to visit, rather than relying on hours printed elsewhere.
+Because this is a newly opened branch, opening hours and any reservation policy may still be settling in. Check Roast8ry's official social channels the same day you plan to visit, rather than relying on hours printed elsewhere.
 
 ## How to visit like a local
 
-Bangkok's specialty coffee scene runs on a mix of walk-in casualness and quiet respect for the barista's craft. This isn't a grab-and-go counter, it's a place to slow down.
+Bangkok's specialty coffee scene runs on a mix of walk-in casualness and quiet respect for the barista's craft. This isn't a grab-and-go counter. It's a place to slow down.
 
-- **Ordering:** Ask what's currently being poured as filter coffee, specialty cafés like this rotate single-origin beans, and the counter staff usually welcome questions about origin and roast.
+- **Ordering:** Ask what's currently being poured as filter coffee. Speciality cafés like this rotate single-origin beans, and the counter staff usually welcome questions about origin and roast.
 - **Payment:** Thai cafés increasingly accept PromptPay QR and cards alongside cash, but carrying some baht is still sensible insurance at a newer location.
 - **Timing:** Come before the late-morning wave if you want counter space to actually watch the latte art poured rather than just receive it.
-- **Etiquette:** Keep an eye on your table if it's busy, shophouse cafés have tight seating, and turnover is expected during peak hours.
+- **Etiquette:** Keep an eye on your table if it's busy. Shophouse cafés have tight seating, and turnover is expected during peak hours.
 - **The mistake to avoid:** Treating this as a quick coffee stop before Yaowarat's night market. Roast8ry rewards sitting with the drink, not rushing it. The whole point is tasting what a world champion's technique actually does to a cup.
 
 Pair the visit with a wander down Song Wat itself. The street's mix of coffee bars, old trading houses, and river glimpses makes for one of Chinatown's most rewarding short walks, especially in the hour before sunset when the light hits the shophouse facades directly.

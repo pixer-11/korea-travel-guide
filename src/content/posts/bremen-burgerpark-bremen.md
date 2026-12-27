@@ -32,12 +32,12 @@ place:
 tags:
   - bremen
   - park
-quickAnswer: Bürgerpark in Bremen is the city's big 19th-century landscape park, roughly a ten-minute walk north of the Hauptbahnhof across the Bürgerweide. Google lists it as open 24 hours. Give it two to three hours for the Emmasee, the Meierei and the Hollersee, or half a day if you carry on into the Stadtwald.
+quickAnswer: Bürgerpark in Bremen is the city's big 19th-century landscape park, roughly a ten-minute walk north of the Hauptbahnhof across the Bürgerweide. It's open 24 hours. Give it two to three hours for the Emmasee, the Meierei and the Hollersee, or half a day if you carry on into the Stadtwald.
 faq:
   - q: How do I get to Bürgerpark from Bremen Hauptbahnhof?
     a: Leave the station by the north exit and cross the Bürgerweide square. The park's southern edge, near the Hollersee and the Parkhotel Bremen, is about a ten-minute walk away.
   - q: Is Bürgerpark open at night?
-    a: Google lists it as open 24 hours. Much of it is unlit woodland after dark, though, so stay on the main paths. The cafés and the Meierei restaurant keep their own seasonal hours.
+    a: It's open 24 hours. Much of it is unlit woodland after dark, though, so stay on the main paths. The cafés and the Meierei restaurant keep their own seasonal hours.
   - q: How long should I spend in Bürgerpark?
     a: Two to three hours covers the Emmasee, the Hollersee, the Meierei and the small animal enclosure. Allow half a day if you continue north through the Stadtwald to the Unisee.
   - q: Can I go boating or swimming?
@@ -46,7 +46,7 @@ faq:
     a: The Bürgerweide, home of the Freimarkt fair every October, lies between the park and the Hauptbahnhof. The old town, with the Marktplatz, the Roland statue and the Schnoor quarter, is on the far side of the station.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-19'
+updatedDate: '2026-12-27'
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/46228094_gnYWK2O3X9fceQdN61Cvu8a6-aK9y9yOwP1At96Vyew.jpg
   credit: 'Photo: Foursquare user content (Bürgerpark)'
@@ -67,7 +67,7 @@ This is an English-style landscape park, laid out from 1866 to designs by Wilhel
 
 The name means exactly what it says. Bürgerpark translates as "citizens' park": Bremen residents created it, not the city government. A private association, the Bürgerparkverein, still looks after it, and the upkeep is paid for largely by members and donations.
 
-You'll see its best-known fundraiser in the old town. Every year, ticket booths for the Bürgerpark-Tombola go up in Bremen's city centre. This lottery has been running for decades. If you pass the stands on your way to the Marktplatz, a ticket goes straight to the trees and paths you're about to walk under.
+You'll see its best-known fundraiser in the old town. Every year, ticket booths for the Bürgerpark-Tombola go up in Bremen's city centre. This lottery has been running for decades. If you pass the stands on your way to the Marktplatz, buying a ticket helps pay for the trees you'll walk under and the paths you'll follow.
 
 That arrangement shapes the feel of the place. The park is free and open to everyone, and it's kept in good order by people who live nearby and chose to fund it.
 
@@ -114,6 +114,6 @@ Sundays have a rhythm of their own. Shops in Germany close on Sundays, so famili
 
 Every season works here, for different reasons. Spring brings fresh green and lighter crowds. Summer is the time for rowing boats on the Emmasee and swimming at the Unisee. Autumn is arguably the best time: old beeches and oaks turn the long sightlines gold.
 
-Google currently lists the park as open around the clock. The Meierei, Emma am See and other cafés keep their own hours, which change with the season, so check them before planning lunch. After dark, much of the park is unlit woodland. Stick to the main paths if you're walking through late.
+The park is open at all hours. The Meierei, Emma am See and other cafés keep their own hours, which change with the season, so check them before planning lunch. After dark, much of the park is unlit woodland. Stick to the main paths if you're walking through late.
 
 For a first visit, allow two to three hours for the lakes, the Meierei and the animal enclosure. Add the Stadtwald and a stop at the Unisee and it becomes a half day.

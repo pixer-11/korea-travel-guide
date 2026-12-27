@@ -82,14 +82,14 @@ faq:
     a: Plan on about an hour to browse the books. If you also want to dig through the music department, especially the classical section, allow closer to two hours.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-08'
+updatedDate: '2026-12-27'
 ---
 
 ## A department store that sells culture instead of clothes
 
 The name tells you how to read the place. A *Kaufhaus* is a department store, and this one stocks culture: books, records, films, gifts and stationery, stacked over several floors on Friedrichstraße. It works the way a department store does. You take the escalators, drift from one department to the next and lose track of time.
 
-The editorial line calls it a massive bookshop, which is accurate but undersells the music and the events. It is also one of the most-reviewed shops in Berlin, and its reviews are consistently glowing. Don't expect a quiet secret. Expect a big, well-run cultural store that Berliners and visitors both pile into, especially at weekends.
+It's a massive bookshop, but the music and the events count just as much. Don't expect a quiet secret. Expect a big, well-run cultural store that Berliners and visitors both pile into, especially at weekends.
 
 ## The green wall in the atrium
 

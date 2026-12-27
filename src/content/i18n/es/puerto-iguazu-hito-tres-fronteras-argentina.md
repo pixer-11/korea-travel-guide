@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: puerto-iguazu-hito-tres-fronteras-argentina
-srcHash: '2883345033e2'
+srcHash: '0a12f4d85d05'
 title: 'Hito Tres Fronteras (Argentina): guía de viaje de Puerto Iguazú'
 description: 'En el extremo oeste de Puerto Iguazú, sobre la Av. Río Iguazú, se encuentra el Hito Tres Fronteras (Argentina). Allí confluyen los ríos Iguazú y Paraná, y desde una misma baranda se divisan Brasil y Paraguay. 4.4★ (65,358 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el extremo oeste de Puerto Iguazú, sobre la Av. Río Iguazú, se encuentra el Hito Tres Fronteras (Argentina). Allí confluyen los ríos Iguazú y Paraná, y desde una misma baranda se divisan Brasil y Paraguay. Según la información publicada, abre las 24 horas, y desde el centro se llega fácilmente a pie o tras un breve trayecto en taxi. Lo ideal es ir a última hora de la tarde para ver la puesta de sol sobre la orilla paraguaya y reservar para la visita entre 45 minutos y una hora.
@@ -49,7 +49,7 @@ Si viene del Parque Nacional Iguazú, situado a unos 18 km, le resultará fácil
 
 Es al atardecer cuando el lugar luce en todo su esplendor. El sol se oculta más o menos por el lado paraguayo y su luz tiñe el río de color cobre, al tiempo que realza el perfil de los obeliscos.
 
-Aunque Google indica que el parque abre las 24 horas, la mayor afluencia se concentra a última hora de la tarde, porque a todos se les ocurre lo mismo después de pasar el día en las cataratas. Si llega un poco antes de que empiece a caer la luz, conseguirá un hueco en la baranda.
+Aunque el parque está abierto a cualquier hora, la mayor afluencia se concentra a última hora de la tarde, porque a todos se les ocurre lo mismo después de pasar el día en las cataratas. Si llega un poco antes de que empiece a caer la luz, conseguirá un hueco en la baranda.
 
 Las mañanas son una alternativa más tranquila, ya que a esas horas los grupos organizados están en el parque nacional. En los meses de verano, el calor del mediodía en la plaza, sin sombra, es intenso: lleve agua y sombrero.
 

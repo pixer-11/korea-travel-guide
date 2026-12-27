@@ -43,18 +43,19 @@ tags:
   - "viewpoint"
 quickAnswer: "Henry Ross Lookout is a roadside viewpoint on the Kennedy Highway as it climbs the Macalister Range between Smithfield, on Cairns' northern edge, and Kuranda. It's a quick stop of 10–20 minutes, open around the clock, and best done in daylight on a clear dry-season morning. Pull in on the way up to Kuranda instead of making it a trip of its own."
 faq:
-  - q: "Where exactly is Henry Ross Lookout?"
-    a: "It's on the Kennedy Highway (the Kuranda Range Road) as it climbs the Macalister Range, between Smithfield on Cairns' northern edge and Kuranda. The address is Kennedy Hwy, Macalister Range QLD 4871."
-  - q: "Can I reach it by Skyrail or the Kuranda Scenic Railway?"
-    a: "No. Both follow different routes up the range. To reach the lookout you need to drive or ride along the Kennedy Highway yourself."
-  - q: "How long should I spend there?"
-    a: "About 10–20 minutes. It's a roadside viewpoint, so it fits best as a stop on the way to Kuranda, Barron Falls or the Atherton Tablelands."
-  - q: "What is the best time to visit?"
-    a: "Come in daylight on a clear day. The dry season, roughly May to October, usually gives sharper views to the coast. In the wet season, cloud and haze often cover the range. Google lists the lookout as open 24 hours, but there's little to see after dark."
-  - q: "What else is nearby?"
-    a: "Kuranda village is a short drive further up the highway. Barron Falls in Barron Gorge National Park is reached from Kuranda via Barron Falls Road. Back down the range are Smithfield and Cairns' northern beaches."
+  - q: Where exactly is Henry Ross Lookout?
+    a: It's on the Kennedy Highway (the Kuranda Range Road) as it climbs the Macalister Range, between Smithfield on Cairns' northern edge and Kuranda. The address is Kennedy Hwy, Macalister Range QLD 4871.
+  - q: Can I reach it by Skyrail or the Kuranda Scenic Railway?
+    a: No. Both follow different routes up the range. To reach the lookout you need to drive or ride along the Kennedy Highway yourself.
+  - q: How long should I spend there?
+    a: About 10–20 minutes. It's a roadside viewpoint, so it fits best as a stop on the way to Kuranda, Barron Falls or the Atherton Tablelands.
+  - q: What is the best time to visit?
+    a: Come in daylight on a clear day. The dry season, roughly May to October, usually gives sharper views to the coast. In the wet season, cloud and haze often cover the range. The lookout is open day and night, but there's little to see after dark.
+  - q: What else is nearby?
+    a: Kuranda village is a short drive further up the highway. Barron Falls in Barron Gorge National Park is reached from Kuranda via Barron Falls Road. Back down the range are Smithfield and Cairns' northern beaches.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A pull-off on the range road
@@ -77,7 +78,7 @@ There's no realistic way to reach it without a car. The two famous Kuranda route
 
 Clear air matters more here than the time of day. During the dry season, roughly May to October, you're more likely to get a long, sharp view to the coast. In the wet season, cloud often settles on the range and humidity haze softens the far edges of the view.
 
-Google lists the lookout as open 24 hours, which makes sense for a highway pull-off. Still, the reason to stop is the view, and after dark you won't get much of it. The range road is also harder to drive at night. A morning stop on the way to Kuranda gets the best of both.
+The lookout is a highway pull-off, so you can stop at any hour. Still, the reason to stop is the view, and after dark you won't get much of it. The range road is also harder to drive at night. A morning stop on the way to Kuranda gets the best of both.
 
 ## Pulling in off the range road
 
@@ -94,7 +95,7 @@ Because it's a quiet pull-off, it suits the way people around Cairns already use
 
 The lookout works best as the first stop on a longer drive. Kuranda village is a short way further up the highway, with its markets and rainforest walks. From there you can follow Barron Falls Road into Barron Gorge National Park for the boardwalk views over Barron Falls. The falls are at their fullest after wet-season rain.
 
-A popular loop is to drive up past Henry Ross Lookout and back down the same road later in the day. Some visitors use the car for one direction and ride the Skyrail or the Scenic Railway for the other, but that takes some planning around where you left the car. If you keep heading inland past Kuranda, the Kennedy Highway continues towards Mareeba and the Atherton Tablelands.
+A popular day trip is to drive up past Henry Ross Lookout and back down the same road later in the day. Some visitors use the car for one direction and ride the Skyrail or the Scenic Railway for the other, but that takes some planning around where you left the car. If you keep heading inland past Kuranda, the Kennedy Highway continues towards Mareeba and the Atherton Tablelands.
 
 ## Is it worth stopping?
 

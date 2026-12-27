@@ -69,6 +69,7 @@ faq:
     a: "The Kaiserdom St. Bartholomäus is across the lane. The Römerberg, the Hühnermarkt with its Stoltze fountain and the Schirn Kunsthalle are a few minutes' walk away. The Eiserner Steg footbridge over the Main is about five minutes south."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A merchant's house, rebuilt beam by beam
@@ -93,7 +94,7 @@ The doors open at 11am every day. Closing is 7pm, except Saturday, when it is 7:
 
 On weekends the quiet window is short: **11am to 12pm**. From 12pm to 7pm it stays busy all afternoon. Cathedral visitors and Old Town walkers fill the tables, and you may have to wait for a seat. A weekday morning soon after 11am is the safest bet for a calm table.
 
-The house is popular and Google reviewers rate it consistently well. Don't expect a quiet local secret. Expect a well-run café in one of Frankfurt's most-visited streets.
+The house is popular and consistently well reviewed. Don't expect a quiet local secret. Expect a well-run café in one of Frankfurt's most-visited streets.
 
 ## Coffee and cake, the Frankfurt way
 

@@ -95,12 +95,12 @@ faq:
       The Ajman Corniche, Ajman Museum in the old fort, and City Centre Ajman
       mall are all a short drive away and easy to combine with a meal.
 aiGenerated: true
-updatedDate: '2026-11-21'
+updatedDate: '2026-12-27'
 ---
 
 ## Why go
 
-Souryana has become one of Ajman's most-reviewed restaurants, and the numbers back it up: close to 8,000 Google reviews with an average rating of 4.8. That kind of volume in a relatively small emirate signals a restaurant that has moved well beyond word-of-mouth among a niche crowd. It's a genuine local institution that draws residents from across Ajman and neighboring Sharjah. The kitchen specializes in Syrian and broader Levantine cuisine: char-grilled meats, fresh-baked bread, and mezze spreads built for sharing.
+Souryana has become one of Ajman's most-reviewed restaurants, well beyond word-of-mouth among a niche crowd. It's a genuine local institution that draws residents from across Ajman and neighboring Sharjah. The kitchen specializes in Syrian and broader Levantine cuisine: char-grilled meats, fresh-baked bread, and mezze spreads built for sharing.
 
 ## What to eat
 
@@ -120,7 +120,7 @@ Dinner is the peak time here, particularly Thursday and Friday evenings (the sta
 
 ## How to visit like a local
 
-This is a genuinely popular spot rather than a hidden find, so the smart move is managing timing, not seeking secrecy. Weeknight dinners between 6 and 7pm, or a midday weekday lunch, are noticeably calmer than the Thursday-Friday evening crush. If you're set on a weekend dinner, calling ahead or arriving right as the restaurant opens for the evening will save you a wait, large group tables in particular should try to reserve or call ahead given the review volume this place attracts.
+This is a genuinely popular spot rather than a hidden find, so the smart move is managing timing, not seeking secrecy. Weeknight dinners between 6 and 7pm, or a midday weekday lunch, are noticeably calmer than the Thursday-Friday evening crush. If you're set on a weekend dinner, call ahead or arrive early to avoid a wait. Larger groups in particular should try to book ahead.
 
 Payment is straightforward: cards are widely accepted across UAE restaurants at this level, though carrying some cash is still sensible for smaller add-ons or in case of system downtime. Tipping isn't mandatory in the UAE, but rounding up or leaving 10% for good service is common practice and appreciated. Ordering family-style, a few mezze plates plus a mixed grill platter for the table, is how most regulars eat here rather than ordering individual mains, and it's a more economical, sociable way to sample the menu.
 

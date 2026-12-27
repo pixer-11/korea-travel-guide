@@ -55,6 +55,7 @@ faq:
     a: "The Water of Leith Walkway runs alongside, leading to St Bernard's Well and Dean Village. Raeburn Place's shops, the Stockbridge Colonies, Inverleith Park and the Royal Botanic Garden Edinburgh are all within a short walk."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## Sunday Only, Saunders Street
@@ -67,7 +68,7 @@ It is well known and consistently well rated, and plenty of people already know 
 
 ## Reading the Stalls
 
-Two kinds of trader make up the market. The editorial line sums it up: artisanal goods from local producers, plus stalls for global street fare. Plan your loop with both in mind.
+Two kinds of trader make up the market. Some sell artisanal goods from local producers, and the others sell street food from around the world. Plan your loop with both in mind.
 
 On the producer side, look for things that travel well or that you can eat that evening:
 

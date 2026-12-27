@@ -95,7 +95,7 @@ faq:
       Canal path starts at the port's western end.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-21'
+updatedDate: '2026-12-27'
 ---
 
 ## Where the city meets the river
@@ -129,7 +129,7 @@ The port is very popular, and the crowds come at predictable times. On weekends,
 
 The quietest window every day is 7am–9am. Early morning suits the place well: the promenades are mostly runners and cyclists, the river is calm, and the Clock Tower quay is close to empty. On weekdays, 10pm–11pm is quiet too. It's a good time for a stroll by the lit-up bridge after dinner in Old Montreal.
 
-Google lists the grounds as open 6am to midnight. Attractions on the piers keep their own seasonal hours, so check each one before you go.
+The grounds are open 6am to midnight. Attractions on the piers keep their own seasonal hours, so check each one before you go.
 
 ## Paying, tipping and saying bonjour
 

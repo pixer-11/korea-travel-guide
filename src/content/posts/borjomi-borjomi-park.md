@@ -47,11 +47,12 @@ faq:
     a: Ask the host what time you can check in. Message the host through your booking platform with your arrival time, especially if you're coming by marshrutka, since there may be no 24-hour desk.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## What you're actually booking
 
-Start with what the name means. Google lists borjomi-park as an inn, not as the town's famous mineral-water park, and its address is 5 Ketevan Tsamebuli St. Searches for "Borjomi park" mix the two up all the time. Make sure you know which one you're looking for.
+Start with what the name means. This Borjomi Park is an inn, not the town's famous mineral-water park, and its address is 5 Ketevan Tsamebuli St. Searches for "Borjomi park" mix the two up all the time. Make sure you know which one you're looking for.
 
 It's a small place with a modest number of reviews, and guests rate it consistently well. That makes it a quieter find than the bigger hotels along the river. Check the current listing for details of the rooms, breakfast and facilities.
 

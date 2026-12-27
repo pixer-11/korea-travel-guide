@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: akhaltsikhe-the-akhaltsikhe-synagogue
-srcHash: '80583799668f'
+srcHash: '615aa6c06b23'
 title: 'La sinagoga de Ajaltsije: guía de viaje'
 description: En Ajaltsije, capital de la región georgiana de Samtsje-Yavajeti, se conserva una sinagoga que es una de las últimas huellas materiales de la comunidad judía que antaño llenaba la ciudad.
-quickAnswer: En Ajaltsije, capital de la región georgiana de Samtsje-Yavajeti, se conserva una sinagoga que es una de las últimas huellas materiales de la comunidad judía que antaño llenaba la ciudad. Es una parada tranquila que pasa inadvertida para la mayoría de quienes visitan la fortaleza de Rabati. Aunque Google indica que está abierta las 24 horas, la sala de oración puede estar cerrada con llave. Calcule una visita breve, de 20–40 minutos, y prepárese para buscar a la persona que la custodia.
+quickAnswer: En Ajaltsije, capital de la región georgiana de Samtsje-Yavajeti, se conserva una sinagoga que es una de las últimas huellas materiales de la comunidad judía que antaño llenaba la ciudad. Es una parada tranquila que pasa inadvertida para la mayoría de quienes visitan la fortaleza de Rabati. No hay un horario fijo de visitas y la sala de oración puede estar cerrada con llave. Calcule una visita breve, de 20–40 minutos, y prepárese para buscar a la persona que la custodia.
 faq:
   - q: ¿De verdad la sinagoga de Ajaltsije abre las 24 horas?
-    a: Así figura actualmente en Google, pero el dato se refiere sobre todo al acceso al recinto. Como la sala de oración suele estar cerrada con llave, conviene ir de día y estar dispuesto a preguntar en los alrededores, o a través de su alojamiento, quién guarda la llave.
+    a: No hay un horario fijo de visitas. Como la sala de oración suele estar cerrada con llave, conviene ir de día y estar dispuesto a preguntar en los alrededores, o a través de su alojamiento, quién guarda la llave.
   - q: ¿Cómo se llega a la sinagoga desde Tiflis?
     a: Desde la estación de autobuses de Didube, en Tiflis, salen marshrutkas hacia Ajaltsije; el trayecto dura entre tres y cuatro horas. Una vez allí, introduzca el código plus JXVJ+X4G en Google Maps y vaya a pie o en un breve trayecto en taxi hasta la parte antigua de la ciudad.
   - q: ¿Cuánto tiempo hay que dedicarle?
@@ -18,7 +18,7 @@ faq:
     a: En la propia ciudad se encuentra la fortaleza de Rabati. Unos 60 km al sur está el monasterio rupestre de Vardzia, y el monasterio de Sapara queda a poca distancia en coche, ya en las colinas. Por la carretera de regreso a Tiflis, a cerca de una hora, se halla la ciudad balneario de Borjomi.
 ---
 
-## Una sala de oración que sobrevivió a su comunidad
+## Una sala de oración que sobrevivió a la mayoría de sus fieles
 
 A Ajaltsije se viene, sobre todo, por la fortaleza. La mayoría de los visitantes fotografía la cúpula dorada de Rabati, almuerza y sigue camino hacia Vardzia. Muy pocos se acercan a buscar la sinagoga, y precisamente por eso merece la pena ir.
 
@@ -32,7 +32,7 @@ A lo largo del siglo XX, y en especial a partir de la década de 1970, la mayor 
 
 Antes de ir, resulta útil leer algo sobre los judíos georgianos. Sus tradiciones difieren de las asquenazíes, y convivieron con los cristianos georgianos durante bastante más de mil años. Con ese contexto, una sala silenciosa se convierte en un lugar que realmente se puede interpretar.
 
-## Qué significa aquí «abierto las 24 horas»
+## Cómo entrar
 
 Se puede llegar hasta el edificio a cualquier hora. Otra cosa es que la puerta esté abierta.
 

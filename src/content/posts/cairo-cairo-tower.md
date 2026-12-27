@@ -84,10 +84,10 @@ faq:
   - q: How long should I spend at Cairo Tower?
     a: Allow 45 minutes to an hour for security, the lift and a full circuit of the observation deck. Add more time if you eat at the revolving restaurant.
   - q: What are Cairo Tower's opening hours?
-    a: Google lists 9am–11pm, Monday through Sunday. Hours can change on holidays, so check the official listing before a late visit.
+    a: It's usually open 9am–11pm, Monday through Sunday. Hours can change on holidays, so check before a late visit.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-10'
+updatedDate: '2026-12-27'
 ---
 
 ## A concrete lotus over the Nile
@@ -121,7 +121,7 @@ Cairo's air decides how much you see. Dust and smog often blur the far horizon. 
 
 The lift line decides how long you wait. The tower is calmest from **9am–11am on weekdays** and **9am–12pm on weekends**. Try not to arrive on a weekend between **4pm and 11pm**. That's when Cairo families come for sunset and the city lights, and the wait for the lift grows long.
 
-Google lists 9am–11pm for all seven days. Hours can change for holidays and events, so check the official listing before you go late in the evening.
+The tower is usually open 9am–11pm on all seven days. Hours can change for holidays and events, so check before you go late in the evening.
 
 ## Ticket window and lift-line etiquette
 

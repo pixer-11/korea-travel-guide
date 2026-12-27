@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cotai-le-jardin
-srcHash: 'd95d8dfb6506'
+srcHash: '4ccf97ea7a06'
 title: 'Le Jardin: guía de viaje de Cotai'
 description: En la Estrada do Istmo de Cotai (Macao), la avenida que flanquean los grandes resorts del Strip, se encuentra Le Jardin, un pequeño parque.
 quickAnswer: En la Estrada do Istmo de Cotai (Macao), la avenida que flanquean los grandes resorts del Strip, se encuentra Le Jardin, un pequeño parque. Entre casino y casino, ofrece un rincón tranquilo al aire libre. Abre todos los días de 10am–8pm, y basta con dedicarle entre 20–45 minutos.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Dónde se encuentra exactamente Le Jardin en Cotai?
     a: En la Estrada do Istmo, la avenida principal que recorre el Cotai Strip. En esa misma vía tienen también su dirección City of Dreams, The Parisian y The Londoner.
   - q: ¿Cuál es el horario de Le Jardin?
-    a: Según Google, abre todos los días de 10am–8pm. Como el horario de los parques puede variar según la temporada y en días festivos, compruébelo antes de ir.
+    a: Abre todos los días de 10am a 8pm, con último acceso a las 7:30pm.
   - q: ¿Cómo se llega desde las terminales de ferris?
     a: Desde la Terminal del Puerto Exterior o la de Taipa, tome un autobús lanzadera gratuito hasta algún resort de Cotai situado en la Estrada do Istmo y continúe a pie. La zona también cuenta con servicio de taxis y con la línea de Taipa del metro ligero (LRT).
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -36,11 +36,11 @@ Caminando por las pasarelas de los resorts, el Strip parece más pequeño de lo 
 
 ## Cuándo hacer la parada
 
-Según Google, el horario es de 10am–8pm todos los días. Como el horario de los parques puede variar según la temporada y en días festivos, compruébelo antes de desplazarse expresamente.
+El jardín abre todos los días de 10am a 8pm y se permite la entrada hasta las 7:30pm.
 
 - **Por la mañana, a partir de las 10am:** a primera hora reina la calma en los casinos y centros comerciales de Cotai, y también en la calle.
 - **A última hora de la tarde:** durante el verano caluroso y húmedo de Macao (aproximadamente de mayo a septiembre), es mejor esperar a que el sol baje antes de sentarse al aire libre.
-- **Antes de las 8pm:** al anochecer se iluminan las fachadas de los resorts de la Estrada do Istmo. Si llega durante la última hora de apertura, verá cómo la luz del día da paso al neón.
+- **Alrededor de la puesta de sol:** al anochecer se iluminan las fachadas de los resorts de la Estrada do Istmo. Si entra a las 7:30pm como muy tarde, verá cómo la luz del día da paso al neón.
 
 En otoño y a comienzos del invierno, más o menos de octubre a diciembre, el ambiente es más seco y templado. Es la época más agradable del año para cualquier actividad al aire libre en Macao.
 

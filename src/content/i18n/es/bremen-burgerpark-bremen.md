@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: bremen-burgerpark-bremen
-srcHash: '43139df3a733'
+srcHash: 'd9881e81ac22'
 title: 'Bürgerpark: guía de viaje de Bremen (4.8★)'
 description: 'El Bürgerpark es el gran parque paisajístico decimonónico de Bremen. Se llega a pie desde la Hauptbahnhof en unos diez minutos: basta cruzar hacia el norte la explanada de la Bürgerweide. Valoración de 4.8★ (2,711 reseñas), con opiniones de visitantes, horarios y consejos.'
-quickAnswer: El Bürgerpark es el gran parque paisajístico que Bremen creó en el siglo XIX. Desde la Hauptbahnhof se llega en unos diez minutos a pie, cruzando hacia el norte la explanada de la Bürgerweide. Según Google, permanece abierto las 24 horas. Para recorrer el Emmasee, la Meierei y el Hollersee bastan dos o tres horas. Si quiere adentrarse también en el Stadtwald, cuente con media jornada.
+quickAnswer: El Bürgerpark es el gran parque paisajístico que Bremen creó en el siglo XIX. Desde la Hauptbahnhof se llega en unos diez minutos a pie, cruzando hacia el norte la explanada de la Bürgerweide. Permanece abierto las 24 horas. Para recorrer el Emmasee, la Meierei y el Hollersee bastan dos o tres horas. Si quiere adentrarse también en el Stadtwald, cuente con media jornada.
 faq:
   - q: ¿Cómo se llega al Bürgerpark desde la estación central de Bremen (Hauptbahnhof)?
     a: Salga por la salida norte de la estación y atraviese la plaza de la Bürgerweide. En unos diez minutos a pie alcanzará el extremo sur del parque, donde se encuentran el Hollersee y el Parkhotel Bremen.
   - q: ¿El Bürgerpark abre de noche?
-    a: Según Google, está abierto las 24 horas. Ahora bien, al caer la noche gran parte del parque es un bosque sin iluminación, así que conviene no apartarse de los caminos principales. Los cafés y el restaurante de la Meierei tienen horarios propios, que varían según la temporada.
+    a: Está abierto las 24 horas. Ahora bien, al caer la noche gran parte del parque es un bosque sin iluminación, así que conviene no apartarse de los caminos principales. Los cafés y el restaurante de la Meierei tienen horarios propios, que varían según la temporada.
   - q: ¿Cuánto tiempo conviene dedicar al Bürgerpark?
     a: Con dos o tres horas tendrá tiempo de ver el Emmasee, el Hollersee, la Meierei y el pequeño recinto de animales. Si piensa seguir hacia el norte por el Stadtwald hasta el Unisee, reserve media jornada.
   - q: ¿Se puede pasear en barca o bañarse?
@@ -75,6 +75,6 @@ Los domingos tienen un ritmo propio. Como en Alemania las tiendas cierran ese d�
 
 Cualquier estación del año tiene su encanto, aunque por motivos distintos. La primavera trae un verde recién estrenado y menos visitantes. El verano es la época de las barcas de remos en el Emmasee y de los baños en el Unisee. Probablemente el otoño sea el mejor momento, cuando las viejas hayas y robles tiñen de dorado las largas perspectivas.
 
-Según Google, el parque está abierto a todas horas. La Meierei, Emma am See y los demás cafés tienen horarios propios que varían según la temporada, de modo que conviene consultarlos antes de planear el almuerzo. De noche, buena parte del parque es un bosque sin iluminación. Si lo atraviesa a última hora, no se aparte de los caminos principales.
+El parque está abierto a todas horas. La Meierei, Emma am See y los demás cafés tienen horarios propios que varían según la temporada, de modo que conviene consultarlos antes de planear el almuerzo. De noche, buena parte del parque es un bosque sin iluminación. Si lo atraviesa a última hora, no se aparte de los caminos principales.
 
 Para una primera visita, reserve dos o tres horas para los lagos, la Meierei y el recinto de animales. Si añade el Stadtwald y una parada en el Unisee, la excursión se convierte en media jornada.

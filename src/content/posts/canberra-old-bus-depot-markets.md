@@ -55,6 +55,7 @@ faq:
     a: Canberra Glassworks, in the old Kingston Powerhouse, is a few steps along Wentworth Avenue. The Kingston Foreshore at East Basin has lakeside cafés and restaurants. The Green Square and Manuka shopping areas are also close.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## One day a week on Wentworth Avenue
@@ -78,7 +79,7 @@ The stallholders change from week to week, so expect a slightly different mix ea
 
 ## The Sunday-only clock
 
-Timing is the single most important thing to get right here. The market opens only on Sundays, from 9:30am to 2:30pm. Google lists Monday to Saturday as closed. Turn up on a Saturday and you'll find locked doors.
+Timing is the single most important thing to get right here. The market opens only on Sundays, from 9:30am to 2:30pm. Turn up on a Saturday and you'll find locked doors.
 
 That five-hour window shapes the whole visit. Come early and stallholders are still setting out stock, with the best handmade pieces still on the tables. Late morning is lunch time, so food stalls will have queues. Popular items can sell out by early afternoon, and some sellers start packing up as 2:30pm gets close.
 
@@ -89,7 +90,7 @@ Hours can change around public holidays and special events. Check the market's o
 The market is at 21 Wentworth Ave, Kingston, a few kilometres southeast of the city centre (Civic). Kingston is one of Canberra's older inner-south suburbs, near the eastern end of Lake Burley Griffin.
 
 - **By car:** most visitors drive. Parking nearby fills up on Sunday mornings, so arriving close to opening makes it easier to find a spot.
-- **By bus:** Canberra's public buses (Transport Canberra) run to the inner south. Check the Transport Canberra journey planner for Sunday timetables, which run less often than weekday services.
+- **By bus:** Canberra's public buses (Transport Canberra) run to the inner south. Check the Transport Canberra journey planner for Sunday timetables, as buses run less often than on weekdays.
 - **On foot or by bike:** if you're staying near the lake, the paths around East Basin and the Kingston Foreshore get you here without a car.
 - **Rideshare and taxis:** a short trip from Civic or the Parliamentary Triangle.
 
@@ -114,4 +115,4 @@ The market is a good anchor for a morning in the inner south. **Canberra Glasswo
 
 Past the Glassworks, the **Kingston Foreshore** runs along the water at East Basin. It's an easy flat walk with cafés and restaurants facing the lake. If you'd rather stay on dry land, the shops and cafés around **Green Square** in Kingston and nearby **Manuka** are both close by for a late lunch after the stalls pack up.
 
-Heading back to the Parliamentary Triangle afterwards, Old Parliament House and the National Gallery are a short drive away. That makes a Sunday that starts at the depot and ends at the national institutions very easy to put together.
+If you're heading back to the Parliamentary Triangle afterwards, Old Parliament House and the National Gallery are a short drive away. That makes a Sunday that starts at the depot and ends at the national institutions very easy to put together.

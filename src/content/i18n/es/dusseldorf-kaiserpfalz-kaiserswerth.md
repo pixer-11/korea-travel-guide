@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: dusseldorf-kaiserpfalz-kaiserswerth
-srcHash: 'b4cfd04fe187'
+srcHash: '669439e8cc36'
 title: 'Kaiserpfalz Kaiserswerth: guía de viaje de Düsseldorf (4.6★)'
 description: En el barrio de Kaiserswerth, al norte de Düsseldorf, se alzan a orillas del Rin las ruinas de la Kaiserpfalz, un palacio imperial del siglo XII situado a una media hora del centro en el Stadtbahn U79. Con una valoración de 4.6★ (3,493 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: A orillas del Rin, en el barrio de Kaiserswerth, al norte de Düsseldorf, se conservan las ruinas de la Kaiserpfalz, un palacio imperial del siglo XII. Desde el centro se llega en una media hora con el Stadtbahn U79. Según Google, abre todos los días de 10am a 6pm, pero como el recinto funciona por temporadas, conviene consultar la web del Ayuntamiento de Düsseldorf antes de ir en invierno. Para recorrer solo las ruinas basta con una hora; si además quiere ver el casco antiguo de Kaiserswerth y pasear por la ribera, cuente con media jornada.
+quickAnswer: A orillas del Rin, en el barrio de Kaiserswerth, al norte de Düsseldorf, se conservan las ruinas de la Kaiserpfalz, un palacio imperial del siglo XII. Desde el centro se llega en una media hora con el Stadtbahn U79. Abre todos los días de 10am a 6pm desde el Viernes Santo hasta el 31 de octubre y cierra en invierno. Para recorrer solo las ruinas basta con una hora; si además quiere ver el casco antiguo de Kaiserswerth y pasear por la ribera, cuente con media jornada.
 faq:
   - q: ¿Cómo se llega a la Kaiserpfalz Kaiserswerth desde el centro de Düsseldorf?
     a: Tome el Stadtbahn U79 en la Hauptbahnhof o en Heinrich-Heine-Allee en dirección a Duisburg y bájese en Klemensplatz o en Kaiserswerth. El viaje dura unos 30 minutos. Desde allí, camine hacia el oeste por el casco antiguo hasta llegar al río y a Burgallee.
   - q: ¿Cuál es el horario de apertura?
-    a: Según Google, abre de 10am a 6pm todos los días de la semana. Sin embargo, como el recinto funciona por temporadas, conviene consultar la web del Ayuntamiento de Düsseldorf antes de ir en los meses fríos.
+    a: Desde el Viernes Santo hasta el 31 de octubre abre de 10am a 6pm todos los días de la semana. Las ruinas permanecen cerradas el resto del año.
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: Para ver las ruinas basta con una hora, más o menos. Si añade el Kaiserswerther Markt, la basílica de San Suitberto y un paseo junto al Rin, tendrá media jornada sin agobios.
   - q: ¿Es apta para niños o para personas con movilidad reducida?
@@ -67,4 +67,4 @@ Recorrer sin prisa las ruinas, el Markt, la basílica y la ribera lleva media jo
 
 Las ruinas reciben muchas visitas, y en cuanto llega el buen tiempo el paseo del Rin se llena de familias y ciclistas. Para adelantarse a los paseantes del fin de semana, lo mejor suele ser ir un día laborable por la mañana, poco después de la apertura de las 10am. Llegar antes de que los caminantes de la tarde alcancen el río también facilita las fotos.
 
-En verano, el final de la tarde es otro buen momento, porque el sol bajo calienta la piedra oscura y todavía queda margen antes del cierre de las 6pm. Como el recinto abre por temporadas, si piensa ir entre finales de otoño y principios de primavera, compruebe en la web municipal que esté abierto. En invierno, de todos modos, los muros que dan al río pueden verse desde el dique.
+En verano, el final de la tarde es otro buen momento, porque el sol bajo calienta la piedra oscura y todavía queda margen antes del cierre de las 6pm. Pasado el 31 de octubre, las puertas se cierran durante el invierno y vuelven a abrirse el Viernes Santo. Mientras tanto, los muros que dan al río pueden seguir viéndose desde el dique.

@@ -95,11 +95,11 @@ faq:
       distance, making Jetis a convenient coffee break before or after exploring
       the old city.
 aiGenerated: true
-updatedDate: '2026-11-18'
+updatedDate: '2026-12-27'
 ---
 ## Why go
 
-Blanco Coffee And Books has built a loyal following (4.6 stars across more than 4,100 Google reviews) by doing a simple thing well: pairing sustainably and locally sourced Indonesian coffee with a pared-back, book-lined space that feels more like a design studio than a typical Jogja warung-kopi. The editorial line on it ("trendy, pared-back cafe specializing in light fare & sustainable, locally sourced coffee") is accurate.
+Blanco Coffee And Books has built a loyal following by doing a simple thing well: pairing sustainably and locally sourced Indonesian coffee with a pared-back, book-lined space that feels more like a design studio than a typical Jogja warung-kopi.
 
 Expect exposed concrete, neutral tones, shelves of books for browsing, and a menu built around single-origin pour-overs, espresso drinks, and light bites rather than heavy rice-plate meals. It's the kind of place suited to a slow morning, a laptop session, or a coffee break between temple- and museum-hopping in the old city.
 
@@ -123,7 +123,7 @@ Weekday mornings (opening through around 10am) tend to be the calmest window, be
 
 Order at the counter rather than waiting for table service. This is standard café etiquette in Jogja's newer-wave coffee shops. Payment is typically accepted by cash (Indonesian rupiah) and increasingly by QRIS mobile payment or card, so having a QRIS-linked e-wallet ready speeds things up if you have one; tipping isn't expected but rounding up is appreciated. If you're visiting solo to read or work, order first and keep your stay proportional to what you've bought, since seating turns over quickly during busy hours.
 
-The most common mistake visitors make is treating it as a full-meal stop, come with modest expectations for food (light bites, not heavy Javanese dishes) and you won't be disappointed. Since it draws a genuinely busy, well-known crowd rather than being an under-the-radar spot, the real "local" move is timing your visit for the quieter morning window and being ready to share the space rather than expecting solitude.
+The most common mistake visitors make is treating it as a full-meal stop. Come expecting light bites rather than heavy Javanese dishes and you won't be disappointed. Since the café is busy and well known, the real "local" move is to come in the quieter morning window and be ready to share the space.
 
 ## Nearby to pair with your visit
 

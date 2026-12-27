@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: labuan-bajo-puncak-waringin
-srcHash: 'fa004d3cf926'
+srcHash: '360cb6fd4fd1'
 title: 'Puncak Waringin: guía de viaje de Labuan Bajo (4.6★)'
 description: Sobre el puerto de Labuan Bajo se alza Puncak Waringin, un mirador en lo alto de una colina desde el que se contemplan, hacia el oeste, los barcos fondeados y las islas que conducen al Parque Nacional de Komodo. Con una valoración de 4.6★ (1,452 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
-quickAnswer: Sobre el puerto de Labuan Bajo se alza Puncak Waringin, un mirador en lo alto de una colina desde el que se contemplan, hacia el oeste, los barcos fondeados y las islas que conducen al Parque Nacional de Komodo. Aunque el gran atractivo es la puesta de sol, las tardes y noches de fin de semana, entre las 5pm y las 11pm, son el momento de mayor afluencia. Si busca espacio y la luz limpia de la mañana, vaya un fin de semana entre las 7am y las 12pm.
+quickAnswer: Sobre el puerto de Labuan Bajo se alza Puncak Waringin, un mirador en lo alto de una colina desde el que se contemplan, hacia el oeste, los barcos fondeados y las islas que conducen al Parque Nacional de Komodo. Abre todos los días de 8am a 7pm. El gran atractivo es la puesta de sol, así que la mayor afluencia se concentra desde las 5pm hasta el cierre. Si busca espacio y la luz limpia de la mañana, vaya entre las 8am y las 12pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Puncak Waringin?
-    a: Las mañanas de fin de semana, entre las 7am y las 12pm, son las más tranquilas. En cambio, las tardes y noches de fin de semana, de 5pm a 11pm, concentran la mayor afluencia, ya que los visitantes suben a ver el atardecer y se quedan cuando ya ha oscurecido.
+    a: Las mañanas de fin de semana, entre las 8am y las 12pm, son las más tranquilas. La mayor afluencia se concentra desde las 5pm hasta el cierre, a las 7pm, ya que es cuando los visitantes suben a ver el atardecer.
   - q: ¿Cómo se llega a Puncak Waringin desde el puerto de Labuan Bajo?
     a: El mirador se encuentra en la colina que domina el puerto y la carretera del paseo marítimo. Puede subir a pie por las empinadas calles en pocos minutos, tomar un ojek (mototaxi) en el paseo marítimo o pedirle al conductor de su hotel que le lleve a Puncak Waringin.
   - q: ¿Puncak Waringin abre por la noche?
-    a: Según Google, está abierto las 24 horas. Al tratarse de un espacio público al aire libre, conviene informarse in situ antes de ir muy tarde y llevar una linterna para bajar después de la puesta de sol.
+    a: No. Cierra a las 7pm, pero aún da tiempo a ver la puesta de sol y las primeras luces del puerto. Lleve una linterna para la bajada.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Para disfrutar de las vistas basta con entre 30 minutos y una hora. Si quiere ver el atardecer, calcule algo más de tiempo para llegar temprano y hacerse con un sitio junto a la barandilla antes de que aparezca el gentío de la tarde.
   - q: ¿Qué se puede combinar con la visita en los alrededores?
@@ -37,11 +37,11 @@ Una vez arriba, en pocos minutos habrá visto desde la zona pavimentada todo lo 
 
 ## Luz matinal en la bahía y multitudes al atardecer
 
-El ambiente cambia mucho según la hora. Según Google, el mirador está abierto las 24 horas, así que usted decide cuándo ir. Aun así, al tratarse de un espacio público al aire libre, conviene informarse in situ antes de subir muy tarde o muy temprano.
+El ambiente cambia mucho según la hora. El mirador abre todos los días de 8am a 7pm, así que podrá disfrutar de la luz de la mañana o de la puesta de sol, pero no ver el amanecer ni quedarse hasta bien entrada la noche.
 
-**Las tardes de fin de semana se llena.** Entre las 5pm y las 11pm se registra la mayor afluencia: los visitantes se reúnen para ver el atardecer y se quedan cuando ya ha anochecido. Si quiere un buen sitio junto a la barandilla durante la hora dorada, llegue bastante antes de las 5pm; de lo contrario, le tocará mirar por encima de hombros y teléfonos ajenos.
+**Las tardes de fin de semana se llena.** La mayor afluencia se registra desde las 5pm hasta el cierre, a las 7pm, cuando los visitantes se reúnen para ver el atardecer. Si quiere un buen sitio junto a la barandilla durante la hora dorada, llegue bastante antes de las 5pm; de lo contrario, le tocará mirar por encima de hombros y teléfonos ajenos.
 
-**Las mañanas de fin de semana ocurre justo lo contrario.** De 7am a 12pm es cuando reina la mayor tranquilidad. La luz llega por detrás y cae sobre la bahía, de modo que el agua y los barcos se distinguen con nitidez. Encontrará menos gente y una subida más fresca, y podrá fotografiar el puerto sin multitudes en el encuadre.
+**Las mañanas de fin de semana ocurre justo lo contrario.** De 8am a 12pm es cuando reina la mayor tranquilidad. La luz llega por detrás y cae sobre la bahía, de modo que el agua y los barcos se distinguen con nitidez. Encontrará menos gente y una subida más fresca, y podrá fotografiar el puerto sin multitudes en el encuadre.
 
 ## Cómo interpretar el puerto desde arriba
 
@@ -65,7 +65,7 @@ Al atardecer, un poco de previsión marca la diferencia.
 - **Lleve luz para la bajada.** Tan cerca del ecuador, el cielo se oscurece enseguida tras la puesta de sol. La linterna del teléfono le será útil en los senderos y en las empinadas calles de abajo.
 - **Pida permiso antes de fotografiar a otras personas.** La gente del lugar también sube, a menudo en familia o con amigos. Lo cortés es señalar la cámara con un gesto y sonreír.
 - **Llévese su basura.** Las botellas y los envoltorios que se dejan en la colina acaban rodando ladera abajo hacia la misma bahía que usted ha venido a contemplar.
-- **Si le molestan las aglomeraciones, vaya una mañana de fin de semana.** La franja de 7am a 12pm es lo más parecido a una hora tranquila que tiene este mirador tan conocido.
+- **Si le molestan las aglomeraciones, vaya una mañana de fin de semana.** La franja de 8am a 12pm es lo más parecido a una hora tranquila que tiene este mirador tan conocido.
 
 ## Cómo organizar un día en Labuan Bajo en torno al mirador
 
@@ -77,7 +77,7 @@ Al estar dentro de la ciudad, Puncak Waringin se combina fácilmente con otras v
 
 **Con otros miradores y cuevas.** Si quiere ver más atardeceres desde lo alto, Bukit Sylvia y Bukit Amelia quedan más alejados de la ciudad y hace falta vehículo para llegar. Goa Batu Cermin, una cueva de piedra caliza situada en la zona este de la ciudad, ofrece durante el día un respiro fresco y a la sombra.
 
-**En su última noche.** Muchos visitantes reservan la colina para su última tarde y contemplan desde allí las islas entre las que acaban de navegar. Si esa es su idea, procure adelantarse a la avalancha de fin de semana de 5pm a 11pm.
+**En su última noche.** Muchos visitantes reservan la colina para su última tarde y contemplan desde allí las islas entre las que acaban de navegar. Si esa es su idea, procure llegar antes de que empiece la avalancha de visitantes a las 5pm.
 
 ## Qué llevar
 

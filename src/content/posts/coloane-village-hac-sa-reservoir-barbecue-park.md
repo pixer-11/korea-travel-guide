@@ -37,7 +37,7 @@ place:
 tags:
   - hac sa
   - top attraction
-quickAnswer: "Hác Sá Reservoir Barbecue Park sits on Estrada de Hac Sa in Coloane, Macau, a short walk inland from Hac Sa Beach. It pairs public barbecue pits with a walking path around the reservoir and a children's glass slide. Google lists it as open 24 hours, but you will get the most out of it on a dry daytime visit between October and December."
+quickAnswer: Hác Sá Reservoir Barbecue Park sits on Estrada de Hac Sa in Coloane, Macau, a short walk inland from Hac Sa Beach. It pairs public barbecue pits with a walking path around the reservoir and a children's glass slide. You'll get the most out of it on a dry daytime visit between October and December.
 faq:
   - q: "How do I get to Hác Sá Reservoir Barbecue Park?"
     a: "Take a bus towards Hac Sa Beach (routes such as 21A, 25 and 26A) and walk from there, or take a taxi from Cotai, which takes roughly 15 to 20 minutes. Check current routes on the DSAT app and plan your return trip, because taxis are scarce in Coloane."
@@ -51,6 +51,7 @@ faq:
     a: "Yes. The reservoir path is gentle and the park has a children's glass slide. Bring insect repellent and sun protection, because shade is patchy."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## Smoke, water and a hillside behind it
@@ -93,7 +94,7 @@ You can pay bus fares with a Macau Pass card or in coins. Patacas and Hong Kong 
 
 Macau summers are hot, humid and wet. Typhoon season runs roughly from June to October, and storm signals can close outdoor areas at short notice. October to December brings drier, cooler air, the best conditions for standing next to a fire.
 
-Google lists the park as open 24 hours. Even so, the trail and the slide are daytime activities, and the nearby beach and restaurants feel more alive before dark. Weekdays tend to be calmer than weekends and public holidays, when families from the peninsula head south for the day.
+The trail and the slide are daytime activities, and the nearby beach and restaurants feel more alive before dark. Weekdays tend to be calmer than weekends and public holidays, when families from the peninsula head south for the day.
 
 ## Pairing it with the rest of Coloane
 

@@ -59,7 +59,7 @@ faq:
     a: Adelaide's Chinatown and the Moonta Street mall are right beside it. Gouger Street's restaurant strip is out the front door, and Victoria Square is a short walk east.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-13'
+updatedDate: '2026-12-27'
 ---
 
 ## A city block of produce under one roof
@@ -72,7 +72,7 @@ The pleasure is in the variety. Organic fruit and premium meats sit next to gour
 
 ## Reading the trading week
 
-The schedule catches visitors out. Google lists these hours:
+The schedule catches visitors out. These are the hours:
 
 - **Monday:** closed
 - **Tuesday:** 7am–5:30pm

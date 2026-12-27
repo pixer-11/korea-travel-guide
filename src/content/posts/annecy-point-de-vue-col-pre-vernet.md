@@ -71,6 +71,7 @@ faq:
     a: "Yes, by bike or on foot from Annecy-le-Vieux, but the road is steep and winding. Walking up makes the most sense as part of a longer hike toward Mont Baron."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 ## A col above Annecy-le-Vieux
 
@@ -80,7 +81,7 @@ Lake Annecy lies below you. Across the water, the Semnoz ridge runs along the we
 
 ## When the light and the crowds line up
 
-It's an outdoor landmark, and Google lists it as open 24 hours. Mountain roads can still be affected by snow or roadworks, so check road conditions in winter.
+It's an outdoor landmark you can visit at any hour. Mountain roads can still be affected by snow or roadworks, so check road conditions in winter.
 
 Timing matters more than access. Usually:
 

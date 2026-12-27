@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: manchester-the-old-wellington
-srcHash: '59ba54a64d38'
+srcHash: 'e3e27391fa5f'
 title: 'The Old Wellington: guía de viaje de Mánchester (4.6★)'
 description: En pleno centro de Mánchester, junto a la catedral y a pocos minutos a pie de la estación Victoria, el Old Wellington es un pub Tudor con entramado de madera situado en Shambles Square. Tiene una valoración de 4.6★ (5,260 reseñas). Aquí encontrará lo que opinan los visitantes, el horario y algunos consejos.
 quickAnswer: El Old Wellington es un pub Tudor de entramado de madera que se alza en Shambles Square, en pleno centro de Mánchester. Queda junto a la catedral y a un corto paseo de la estación Victoria. Merece la visita por su cerveza de barril tradicional y su contundente comida de pub, servidas en el edificio con estructura de madera más antiguo de la ciudad. Abre todos los días a las 10am, y si llega temprano se adelantará a la multitud que acude al salir del trabajo.
@@ -11,7 +11,7 @@ faq:
   - q: ¿De verdad es un edificio Tudor?
     a: Sí. Su estructura de madera data aproximadamente de 1552. Tras el atentado del IRA de 1996, el edificio se trasladó a Shambles Square en 1999. Es el edificio con entramado de madera más antiguo de Mánchester.
   - q: ¿Cuál es el horario?
-    a: Abre todos los días a las 10am. De lunes a jueves cierra a las 11pm; el viernes y el sábado, a medianoche, y el domingo, a las 10:30pm. Como el horario puede cambiar, consúltelo en Google o con el propio pub antes de ir.
+    a: Abre todos los días a las 10am. De lunes a jueves cierra a las 11pm; el viernes y el sábado, a medianoche, y el domingo, a las 10:30pm. Como el horario puede cambiar, consúltelo con el propio pub antes de ir.
   - q: ¿Hay que reservar? ¿Cómo se pide?
     a: 'No hace falta reserva: basta con presentarse. Las bebidas se piden en la barra, y la comida normalmente también; al pedir, indique el número de su mesa. Las noches de fin de semana se llena muchísimo, así que, si quiere sentarse, procure llegar más temprano.'
   - q: ¿Qué más hay cerca?
@@ -58,4 +58,4 @@ Para tomarse una pinta y echar un vistazo basta con una hora. Si piensa comer, r
 - **El Museo Nacional del Fútbol (National Football Museum)**, en el acristalado edificio Urbis
 - **El Corn Exchange**, que hoy alberga restaurantes bajo su cúpula
 
-Y para completar el plan, tómese algo en el Sinclair's, al otro lado de la plaza.
+Y para completar el plan, tómese algo en el Sinclair's, justo al lado.

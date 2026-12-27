@@ -27,27 +27,19 @@ gallery:
 place:
   id: ChIJVZJRWSiypL0R3dHwpGmtXeY
   name: Parque Nacional Los Glaciares
-  address: 'Santa Cruz Province, Argentina'
+  address: Santa Cruz Province, Argentina
   rating: 4.9
   userRatingsTotal: 6478
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=16599614470807933405&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=16599614470807933405&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: -50.3305556
   lng: -73.2341667
   phone: +54 2902 49-1005
-  openingHours:
-    - 'Monday: 8:00 AM – 6:00 PM'
-    - 'Tuesday: 8:00 AM – 6:00 PM'
-    - 'Wednesday: 8:00 AM – 6:00 PM'
-    - 'Thursday: 8:00 AM – 6:00 PM'
-    - 'Friday: 8:00 AM – 6:00 PM'
-    - 'Saturday: 8:00 AM – 6:00 PM'
-    - 'Sunday: 8:00 AM – 6:00 PM'
+  hoursOmitted: 'Seasonal hours on the Perito Moreno road: entry 8am–6pm from September to April, 9am–4pm from May to August.'
 tags:
   - el calafate
   - Perito Moreno Glacier
-quickAnswer: Parque Nacional Los Glaciares is the national park on El Calafate's doorstep. Its most visited sight, the Perito Moreno Glacier, sits about 80 km west of town along Ruta Provincial 11, roughly 90 minutes by car or bus. Plan a full day for Perito Moreno and add a separate trip north to El Chaltén for the Fitz Roy hikes. The park gate lists 8am–6pm, but hours change with the season, so check the official site before you go.
+quickAnswer: Parque Nacional Los Glaciares is the national park on El Calafate's doorstep. Its most visited sight, the Perito Moreno Glacier, sits about 80 km west of town along Ruta Provincial 11, roughly 90 minutes by car or bus. Plan a full day for Perito Moreno and add a separate trip north to El Chaltén for the Fitz Roy hikes. The gate on the Perito Moreno road lets visitors in 8am–6pm from September to April and 9am–4pm from May to August.
 faq:
   - q: How do I get from El Calafate to Perito Moreno Glacier?
     a: It's about 80 km west on Ruta Provincial 11, roughly 90 minutes. You can drive, take a scheduled bus from the El Calafate terminal, or join a tour.
@@ -56,12 +48,12 @@ faq:
   - q: What is the best time to visit?
     a: November to March gives the longest days and most boat trips. Winter is quieter, and the glacier is still visible from the walkways. Go early in the day to get ahead of the tour buses.
   - q: What are the park's opening hours?
-    a: Google lists 8am–6pm daily. Hours change with the season, so check the Parques Nacionales website for this month's times.
+    a: On the Perito Moreno road, you can enter 8am–6pm and stay until 8pm from 1 September to 30 April. From 1 May to 31 August you can enter 9am–4pm and need to leave by 6pm.
   - q: Can I walk on the glacier?
     a: Yes, but only on a guided ice trek with a licensed operator, booked in El Calafate. Crampons are supplied. In summer, reserve ahead.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-25'
+updatedDate: '2026-12-27'
 ---
 
 ## Where the ice meets the walkways
@@ -91,7 +83,7 @@ Wind is the constant here. It comes off the ice and gets through anything that i
 - sunglasses, because the ice reflects strong light
 - food and water, since options inside the park are limited and on the pricier side
 
-Google lists the park at 8am–6pm every day. Those hours shift through the year, so the Parques Nacionales site has this month's schedule.
+From 1 September to 30 April the gate on the Perito Moreno road lets visitors in 8am–6pm, and you can stay until 8pm. From 1 May to 31 August it lets visitors in 9am–4pm, with everyone out by 6pm.
 
 ## Getting past the gate and the crowds
 

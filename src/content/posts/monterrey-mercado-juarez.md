@@ -44,7 +44,7 @@ tags:
 quickAnswer: Mercado Juárez is a traditional municipal market in Centro, Monterrey, at Calle Juárez and Calle Vicente Guerrero. It's good for a cheap market breakfast, herb and remedy stalls, piñatas and party supplies, and it opens 7:30am–7:30pm every day of the week. Bring pesos in small bills and give yourself about an hour.
 faq:
   - q: What are Mercado Juárez's opening hours?
-    a: Google lists it as open 7:30am–7:30pm every day of the week. Some stalls close earlier than the market itself, so arrive well before closing.
+    a: It's usually open 7:30am–7:30pm every day of the week. Some stalls close earlier than the market itself, so arrive well before closing.
   - q: How do I get to Mercado Juárez by public transport?
     a: Take Metrorrey Line 2 to Alameda station on Avenida Cuauhtémoc. From there it's a short walk east through Centro to Calle Juárez and Calle Vicente Guerrero.
   - q: What should I eat at Mercado Juárez?
@@ -55,6 +55,7 @@ faq:
     a: Allow about an hour, or two if you sit down to eat. Afterwards you can walk south through Centro to the Macroplaza and Barrio Antiguo.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## Inside the market hall

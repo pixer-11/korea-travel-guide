@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: can-tho-ho-chi-minh-monument
-srcHash: 'cf3a2bb560ee'
+srcHash: 'bbf458d34591'
 title: 'Monumento a Ho Chi Minh: guía de viaje de Can Tho (4.7★)'
 description: 'Frente al río Hậu, en el muelle de Ninh Kiều (24 Hai Bà Trưng, distrito de Ninh Kiều, Can Tho), se alza el Monumento a Ho Chi Minh. Valoración de 4.7★ (158 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En el muelle de Ninh Kiều, en el número 24 de Hai Bà Trưng (distrito de Ninh Kiều, Can Tho), se encuentra el Monumento a Ho Chi Minh, de cara al río Hậu. Según Google, este espacio ribereño permanece abierto las 24 horas. Entre semana hay menos gente de 7am–9am y de 4pm–5pm. Los fines de semana, en cambio, las horas de mayor afluencia son de 7am–8am y de 8pm–9pm. Basta con dedicarle 20–30 minutos. Después puede seguir a pie por el paseo fluvial hasta el mercado antiguo y la pagoda de Ông.
+quickAnswer: En el muelle de Ninh Kiều, en el número 24 de Hai Bà Trưng (distrito de Ninh Kiều, Can Tho), se encuentra el Monumento a Ho Chi Minh, de cara al río Hậu. Este espacio ribereño permanece abierto las 24 horas. Entre semana hay menos gente de 7am–9am y de 4pm–5pm. Los fines de semana, en cambio, las horas de mayor afluencia son de 7am–8am y de 8pm–9pm. Basta con dedicarle 20–30 minutos. Después puede seguir a pie por el paseo fluvial hasta el mercado antiguo y la pagoda de Ông.
 faq:
   - q: ¿Dónde se encuentra exactamente el Monumento a Ho Chi Minh en Can Tho?
     a: Está en el número 24 de Hai Bà Trưng, sobre el muelle de Ninh Kiều, en el distrito del mismo nombre, y mira hacia el río Hậu. Para llegar, pídale al conductor que le lleve a «Bến Ninh Kiều» o a «Tượng Bác Hồ».
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Entre semana, las franjas más tranquilas son de 7am–9am y de 4pm–5pm. Los fines de semana, de 10am–1pm y de 3pm–7pm. Conviene evitar los sábados y domingos de 7am–8am, que es cuando zarpan las barcas hacia el mercado flotante. Tampoco es buena idea ir de 8pm–9pm, porque la zona se llena de gente que sale a pasear por la noche.
   - q: ¿Se puede visitar de noche?
-    a: Al encontrarse en un parque abierto junto al río, Google lo indica como abierto las 24 horas. Aun así, el ayuntamiento puede cerrar la zona con motivo de ceremonias o de actos festivos.
+    a: Está en un parque abierto junto al río, así que puede visitarlo a cualquier hora. Aun así, el ayuntamiento puede cerrar la zona con motivo de ceremonias o de actos festivos.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Para ver la estatua y contemplar el río bastan 20–30 minutos. Si además quiere conocer el Mercado Antiguo, la pagoda de Ông y el puente peatonal cercano, calcule una o dos horas.
   - q: ¿Puede combinarse con el mercado flotante de Cái Răng?
@@ -57,14 +57,14 @@ Para los habitantes de la ciudad, este es un lugar que merece respeto. Las famil
 - **No se suba al pedestal.** Tampoco se siente en él ni se apoye para las fotos.
 - **Opte por fotos serias.** Las poses en tono de broma con la estatua sientan mal. En cambio, posar de pie delante es perfectamente aceptable y muy habitual.
 - **Vista con decoro.** No rigen las normas de un templo, pero la ropa de playa desentona en este lugar.
-- **Mantenga la calma.** Los drones, los altavoces y los grupos ruidosos tienen su sitio en la zona abierta del paseo.
+- **No haga ruido.** No se permiten drones, altavoces ni grupos ruidosos en los alrededores de la estatua.
 - **Cuente con que le pidan algo.** Es posible que alguna familia vietnamita le pida que les haga una foto o que salga en la suya. Lo habitual es acceder con una sonrisa.
 
 Junto a la estatua no hay nada que comprar ni taquilla. Los vendedores de tentempiés y bebidas del paseo suelen cobrar en efectivo y en đồng. Lleve billetes pequeños, ya que a menudo les cuesta dar cambio de los grandes.
 
 ## Cuándo ir
 
-Al encontrarse en un parque abierto junto al río, Google indica que el monumento está abierto las 24 horas. Tómelo como un dato orientativo y no como una garantía, porque el ayuntamiento puede cerrar la zona para ceremonias y actos festivos.
+El monumento se encuentra en un parque abierto junto al río, así que puede visitarlo a cualquier hora. Aun así, el ayuntamiento puede cerrar la zona para ceremonias y actos festivos.
 
 Las previsiones de afluencia muestran una pauta clara:
 

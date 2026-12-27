@@ -55,6 +55,7 @@ faq:
     a: "June to September, ideally on a bright day. Sunlight brings out the green and blue shades, while overcast light flattens them. Early autumn adds yellow aspens and usually fewer hikers."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## Five lakes, one easy loop
@@ -75,7 +76,7 @@ A few things to sort before you leave town:
 - **Trail status:** the 2024 Jasper wildfire burned large areas of forest around the townsite. Check Parks Canada's trail conditions page for closures or changes before you drive out.
 - **Fuel and food:** buy both in Jasper. There's nothing to buy at the trailhead.
 
-Google lists the site as open 24 hours. That means the trail itself, though, not any staffed facility. Daylight and conditions decide when it's sensible to go.
+You can walk the trail at any hour, but nothing here is staffed. Daylight and conditions decide when it's sensible to go.
 
 ## Reading the colours
 
@@ -122,7 +123,7 @@ In winter the lakes freeze and the loop can be walked or snowshoed when conditio
 
 ## Pairing it with the rest of the Parkway
 
-Since you're already on Highway 93, it's easy to build a half-day around the hike. Combine it with stops further south:
+Since you're already on Highway 93, it's easy to build a half-day around the hike. Combine it with stops further south or back towards Jasper:
 
 - **Wabasso Lake:** reachable on a longer trail connection from the same area, if you want more distance.
 - **Athabasca Falls:** a short drive further south, where the Athabasca River forces its way through a narrow limestone gorge.

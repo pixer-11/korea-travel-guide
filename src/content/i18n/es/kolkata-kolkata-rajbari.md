@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kolkata-kolkata-rajbari
-srcHash: '9ef54eea6755'
+srcHash: 'a961b3f5db31'
 title: 'Kolkata Rajbari: dónde comer (4,6★)'
 description: En Jatin Das Road, en el barrio de Kalighat, al sur de Calcuta, Kolkata Rajbari es un restaurante bengalí amplio y de ambiente relajado donde se sirven currys, platos de arroz y otras recetas tradicionales a precios moderados. Tiene una valoración de 4.6★ (17,459 reseñas). Aquí encontrará la opinión de los visitantes, el horario y algunos consejos.
 quickAnswer: Kolkata Rajbari es un restaurante bengalí amplio y de ambiente relajado situado en Jatin Das Road, en el barrio de Kalighat, al sur de Calcuta. Sirve currys, platos de arroz y otras recetas tradicionales a precios moderados. Abre todos los días de 12pm a 11pm. Como tiene muchísimo éxito, conviene llegar hacia el mediodía o reservar con antelación si admiten reservas.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Dónde se encuentra exactamente Kolkata Rajbari?
     a: En 56 Jatin Das Road, Lake Terrace, Kalighat, Kolkata 700029, al sur de Calcuta, cerca de Rabindra Sarobar. La estación de metro más próxima es Jatin Das Park, en la Línea 1 (Línea Azul), aunque la de Kalighat también queda cerca.
   - q: ¿Cuál es su horario?
-    a: Abre todos los días de la semana de 12pm a 11pm. El horario puede variar, así que consulte Google o llame antes de desplazarse expresamente.
+    a: Abre todos los días de la semana de 12pm a 11pm. El horario puede variar, así que llame antes de desplazarse expresamente.
   - q: ¿Qué tipo de cocina ofrece?
     a: 'Cocina bengalí tradicional: currys, platos de arroz y otras recetas clásicas, servidos en un comedor amplio y de ambiente relajado. Consulte la carta vigente para ver los platos de pescado y de cordero, así como las especialidades de temporada, como el hilsa.'
   - q: ¿Tendré que esperar para conseguir mesa?
@@ -22,7 +22,7 @@ faq:
 
 En bengalí, *rajbari* designa la mansión de una familia real o de un zamindar. En toda Bengala, la palabra evoca grandes casas familiares y comidas largas y sin prisas. Este Kolkata Rajbari se encuentra en el 56 de Jatin Das Road, dentro del pequeño enclave de Lake Terrace, en Kalighat. Es una zona residencial del sur de Calcuta que queda a pocos minutos a pie de los lagos.
 
-Según la descripción de Google, se trata de un local amplio y de ambiente relajado donde se sirven currys, arroz y otras recetas tradicionales. Es la mejor manera de entenderlo: aquí no se viene a picar algo rápido, sino a sentarse a disfrutar de una auténtica comida bengalí.
+Es un local amplio y de ambiente relajado donde se sirven currys, arroz y otras recetas tradicionales. Aquí no se viene a picar algo rápido, sino a sentarse a disfrutar de una auténtica comida bengalí.
 
 Además, figura entre los restaurantes con más reseñas de la ciudad, y las valoraciones son siempre excelentes. Cuente con encontrarlo concurrido.
 
@@ -49,7 +49,7 @@ En cuanto al pago, los restaurantes de precio medio de Calcuta suelen aceptar ta
 
 ## Cuándo ir
 
-Abre a las 12pm y cierra a las 11pm, los siete días de la semana. El horario puede cambiar, así que consulte Google o llame antes de hacer un viaje expresamente.
+Abre a las 12pm y cierra a las 11pm, los siete días de la semana. El horario puede cambiar, así que llame con antelación si va a desplazarse expresamente.
 
 Al ser tan popular, es probable que haya que esperar en las horas punta. Llegar justo a la apertura del mediodía suele permitir adelantarse a la afluencia principal del almuerzo. Las noches de fin de semana son el momento preferido de familias y grupos para salir, por lo que una cena entre semana y algo más tarde es la opción más segura. Si son un grupo numeroso, pregunte si admiten reservas.
 

@@ -42,18 +42,19 @@ tags:
   - "hidden gem"
 quickAnswer: "Mystic Vale is a small forested ravine on the eastern edge of the University of Victoria campus in Victoria (Saanich), reached from the Alumni Chip Trail. Plan 30–60 minutes for a loop down to Hobbs Creek and back. Come in daylight with shoes that can handle mud."
 faq:
-  - q: "How do I get to Mystic Vale by bus?"
-    a: "Take a BC Transit bus to the UVic Exchange. Several routes from downtown Victoria stop there, including the 4 and the 14. Then walk east across campus to the Alumni Chip Trail and follow the signs into the ravine."
-  - q: "How long does a walk through Mystic Vale take?"
-    a: "A loop down to Hobbs Creek and back takes 30–60 minutes. Add time if you continue down to Cadboro Bay or walk the full Alumni Chip Trail around campus."
-  - q: "Is Mystic Vale open at night?"
-    a: "Google lists it as open 24 hours, but the ravine has no lighting and the canopy is dense. Visit in daylight and aim to be out before dusk."
-  - q: "What should I wear?"
-    a: "Wear boots or trail shoes. The ravine paths have roots and steps, and they get muddy and slick after rain, especially from autumn through spring."
-  - q: "What else is nearby?"
-    a: "Finnerty Gardens is on the UVic campus and is known for its rhododendrons in spring. Downhill, Cadboro-Gyro Park sits on the beach at Cadboro Bay."
+  - q: How do I get to Mystic Vale by bus?
+    a: Take a BC Transit bus to the UVic Exchange. Several routes from downtown Victoria stop there, including the 4 and the 14. Then walk east across campus to the Alumni Chip Trail and follow the signs into the ravine.
+  - q: How long does a walk through Mystic Vale take?
+    a: A loop down to Hobbs Creek and back takes 30–60 minutes. Add time if you continue down to Cadboro Bay or walk the full Alumni Chip Trail around campus.
+  - q: Is Mystic Vale open at night?
+    a: It's open day and night, but the ravine has no lighting and the canopy is dense. Visit in daylight and aim to be out before dusk.
+  - q: What should I wear?
+    a: Wear boots or trail shoes. The ravine paths have roots and steps, and they get muddy and slick after rain, especially from autumn through spring.
+  - q: What else is nearby?
+    a: Finnerty Gardens is on the UVic campus and is known for its rhododendrons in spring. Downhill, Cadboro-Gyro Park sits on the beach at Cadboro Bay.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A ravine below the campus
@@ -82,7 +83,7 @@ What to look for:
 - **Hobbs Creek** at the ravine floor, fullest in the wet months and quieter by late summer.
 - **Steep ravine walls** where the light comes down in shafts on clear mornings.
 
-Google lists it as open 24 hours. The ravine has no lighting, though, and the canopy makes dusk come early down there, so plan to be out before dark. Pair the walk with Finnerty Gardens on campus, which is known for its rhododendrons in spring.
+It's open at all hours. The ravine has no lighting, though, and the canopy makes dusk come early down there, so plan to be out before dark. Pair the walk with Finnerty Gardens on campus, which is known for its rhododendrons in spring.
 
 ## Trail manners in the vale
 

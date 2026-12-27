@@ -1,6 +1,6 @@
 ---
 title: "City View: Chinatown Travel Guide"
-description: "City View is a free waterfront viewpoint at Customs House, 70 Collyer Quay, on the Marina Bay edge of Singapore's Chinatown and CBD district, looking straight across the water at Marina Bay Sands."
+description: City View is a free waterfront viewpoint at Customs House, 70 Collyer Quay, in Singapore's financial district near Chinatown, looking straight across the water at Marina Bay Sands.
 country: "Singapore"
 region: "Chinatown"
 category: "attraction"
@@ -36,20 +36,21 @@ place:
 tags:
   - "chinatown"
   - "viewpoint"
-quickAnswer: "City View is a free waterfront viewpoint at Customs House, 70 Collyer Quay, on the Marina Bay edge of Singapore's Chinatown and CBD district, looking straight across the water at Marina Bay Sands. It's listed as open 24 hours. Come after dark for the skyline and the Spectra light-and-water show across the bay (check the official Marina Bay Sands site for show times), then walk 10 minutes inland to Lau Pa Sat for dinner."
+quickAnswer: City View is a free waterfront viewpoint at Customs House, 70 Collyer Quay, in Singapore's financial district near Chinatown, looking straight across the water at Marina Bay Sands. It's listed as open 24 hours. Come after dark for the skyline and the Spectra light-and-water show across the bay (check the official Marina Bay Sands site for show times), then walk 10 minutes inland to Lau Pa Sat for dinner.
 faq:
-  - q: "Which MRT station is closest to City View at Customs House?"
-    a: "Downtown station on the Downtown Line (DT17) is the nearest. Raffles Place on the East-West and North-South Lines is a few minutes further inland. From either one, walk toward the water and follow signs for Collyer Quay."
-  - q: "Can I see the Spectra light show from City View?"
-    a: "Yes. Customs House faces the Event Plaza at Marina Bay Sands almost directly across the bay, so you see the whole show along with the skyline. The music is harder to hear from here. Check show times on the official Marina Bay Sands website."
-  - q: "How long should I spend there?"
-    a: "Plan on 20–40 minutes for the view, or longer if you're waiting for sunset or the light show. It fits well into an evening walk from Chinatown through Telok Ayer and Lau Pa Sat to Merlion Park."
-  - q: "Is City View actually in Chinatown?"
-    a: "Google lists it under Chinatown, but it sits on the Marina Bay waterfront at 70 Collyer Quay in the financial district. Chinatown's main streets are about a 10–15 minute walk inland."
-  - q: "Can I have a drink at the waterfront at night?"
-    a: "Only until 10:30pm. Singapore bans drinking alcohol in public places from 10:30pm to 7am. After that, drink at a licensed bar or restaurant instead."
+  - q: Which MRT station is closest to City View at Customs House?
+    a: Downtown station on the Downtown Line (DT17) is the nearest. Raffles Place on the East-West and North-South Lines is a few minutes further inland. From either one, walk toward the water and follow signs for Collyer Quay.
+  - q: Can I see the Spectra light show from City View?
+    a: Yes. Customs House faces the Event Plaza at Marina Bay Sands almost directly across the bay, so you see the whole show along with the skyline. The music is harder to hear from here. Check show times on the official Marina Bay Sands website.
+  - q: How long should I spend there?
+    a: Plan on 20–40 minutes for the view, or longer if you're waiting for sunset or the light show. It fits well into an evening walk from Chinatown through Telok Ayer and Lau Pa Sat to Merlion Park.
+  - q: Is City View actually in Chinatown?
+    a: Close, but not in it. The spot is on the Marina Bay waterfront at 70 Collyer Quay, in the financial district. Chinatown's main streets are about a 10–15 minute walk inland.
+  - q: Can I have a drink at the waterfront at night?
+    a: Only until 10:30pm. Singapore bans drinking alcohol in public places from 10:30pm to 7am. After that, drink at a licensed bar or restaurant instead.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 Stand at the railing behind Customs House and Marina Bay opens up in front of you. Marina Bay Sands' three towers and their ship-shaped SkyPark sit on the far shore. The ArtScience Museum's white petals are to the left of them, and the bay's dark water takes up everything in between.
 
@@ -64,9 +65,9 @@ That corner matters. From here you see the whole curve of Marina Bay in one fram
 - **Straight ahead:** Marina Bay Sands and its SkyPark
 - **Left:** the ArtScience Museum and the Helix Bridge
 - **Behind you:** the glass towers of Raffles Place
-- **Right, along the quay:** Clifford Pier and the Fullerton Bay Hotel
+- **Further left, along the quay:** Clifford Pier and the Fullerton Bay Hotel
 
-Google files the spot under Chinatown. In practice you're in the financial district, about a 10–15 minute walk from the shophouse streets around Pagoda Street.
+You're in the financial district here, about a 10–15 minute walk from the shophouse streets around Pagoda Street.
 
 ## Getting to Collyer Quay
 
@@ -118,7 +119,7 @@ Customs House itself has places to eat facing the water. Their hours and menus c
 
 ## Building a route around it
 
-City View works best as one stop on a walk, not a trip on its own. Here's a loop that takes an evening:
+City View works best as one stop on a walk, not a trip on its own. Here's a walk that takes an evening:
 
 1. Start in Chinatown at the **Buddha Tooth Relic Temple** on South Bridge Road.
 2. Walk east past **Thian Hock Keng Temple** on Telok Ayer Street.
@@ -126,4 +127,4 @@ City View works best as one stop on a walk, not a trip on its own. Here's a loop
 4. Continue to Customs House for the bay view and the light show.
 5. Follow the waterfront north past **Clifford Pier** to **Merlion Park**.
 
-Plan on 20–40 minutes at the viewpoint itself, and longer if you're waiting for the show or the sunset. The full loop is about three hours at an easy pace. If you'd rather keep walking, the waterfront promenade carries on around the bay to the Helix Bridge and Marina Bay Sands.
+Plan on 20–40 minutes at the viewpoint itself, and longer if you're waiting for the show or the sunset. The full walk takes about three hours at an easy pace. If you'd rather keep walking, the waterfront promenade carries on around the bay to the Helix Bridge and Marina Bay Sands.

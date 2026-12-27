@@ -73,7 +73,7 @@ faq:
       official international bridge checkpoints, not this park.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-06'
+updatedDate: '2026-12-27'
 ---
 
 ## Three countries, one railing
@@ -107,7 +107,7 @@ If you're coming from Iguazú National Park, about 18 km away, it is easy to sto
 
 Sunset is when this place comes into its own. The sun drops roughly over the Paraguayan side, and the light turns the river copper. The obelisks look sharper too.
 
-Google lists the park as open 24 hours. Late afternoon still draws the biggest gathering, because everyone has had the same idea after a day at the falls. Arrive a bit before the light starts to go and you'll get a spot at the railing.
+The park is open at all hours. Late afternoon still draws the biggest gathering, because everyone has had the same idea after a day at the falls. Arrive a bit before the light starts to go and you'll get a spot at the railing.
 
 Mornings are the quieter alternative, since the tour groups are out at the national park then. In the summer months the midday heat on the open plaza is fierce, so bring water and a hat.
 

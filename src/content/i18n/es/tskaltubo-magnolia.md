@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: tskaltubo-magnolia
-srcHash: '10cffdf34299'
+srcHash: '32f14d8eb1c5'
 title: 'Magnolia: guía de viaje de Tskaltubo (4.3★)'
 description: En la calle Zakaria Paliashvili 1 de Tskaltubo, el antiguo balneario soviético situado a pocos minutos en coche al noroeste de Kutaisi, se encuentra Magnolia, un restaurante de cocina de Europa del Este con precios moderados. Tiene una valoración de 4.3★ (845 reseñas). Aquí encontrará las opiniones de los visitantes, el horario y algunos consejos.
 quickAnswer: En la calle Zakaria Paliashvili 1 de Tskaltubo, el antiguo balneario soviético situado a pocos minutos en coche al noroeste de Kutaisi, se encuentra Magnolia, un restaurante de cocina de Europa del Este con precios moderados. Su horario es poco habitual. Los lunes, miércoles, viernes y domingos no cierra en todo el día, mientras que los martes, jueves y sábados abre de 11:00 a 00:00. Por eso es uno de los pocos sitios de esta tranquila localidad donde se puede cenar tarde después de visitar las cuevas o los baños, siempre que se elija bien la noche.
 faq:
   - q: ¿Abre Magnolia toda la noche en Tskaltubo?
-    a: Solo algunas noches. Abre 24 horas los lunes, miércoles, viernes y domingos, y de 11:00 a 00:00 los martes, jueves y sábados. Como el horario puede variar según la temporada, consulte la ficha actualizada de Google antes de ir a última hora.
+    a: Solo algunas noches. Abre 24 horas los lunes, miércoles, viernes y domingos, y de 11:00 a 00:00 los martes, jueves y sábados. Como el horario puede variar según la temporada, llame antes si piensa ir a última hora.
   - q: ¿Cómo se llega a Magnolia desde Kutaisi?
     a: 'Tskaltubo está a unos 20 minutos en coche al noroeste de Kutaisi. Durante el día hay marshrutkas entre ambas localidades. Por la noche resulta más cómodo el taxi o una aplicación de transporte como Bolt. Enseñe al conductor la dirección en georgiano: ზაქარია ფალიაშვილის ქუჩა 1.'
   - q: ¿Qué tipo de comida sirve Magnolia?
@@ -24,16 +24,16 @@ En Tskaltubo la gente se acuesta temprano. La localidad creció en torno a sus m
 
 Magnolia rompe con esa costumbre. Cuatro noches por semana no cierra sus puertas, algo poco frecuente en toda Imericia salvo en Kutaisi. Quienes dan con él lo puntúan bien de forma constante. De momento sigue siendo un descubrimiento discreto y no figura en el itinerario de todos los excursionistas de un día.
 
-Google lo clasifica como restaurante de cocina de Europa del Este, con precios de gama media. Ocupa así un término medio razonable: permite comer sentado como es debido sin pagar lo que costaría el comedor de un hotel del balneario.
+Es un restaurante de cocina de Europa del Este con precios de gama media. Ocupa así un término medio razonable: permite comer sentado como es debido sin pagar lo que costaría el comedor de un hotel del balneario.
 
 ## Una cocina que alterna los días
 
-Conviene organizarse en función del horario, que cambia de un día a otro:
+Conviene organizarse en función del horario, que divide los días de la semana en dos grupos:
 
 - **Lunes, miércoles, viernes y domingo:** abierto 24 horas
 - **Martes, jueves y sábado:** de 11:00 a 00:00
 
-En la práctica, una noche de viernes que se alarga hasta cenar a las dos de la madrugada es perfectamente posible. Un sábado, en cambio, no lo es, porque a medianoche se cierran las puertas. En los días de horario reducido se puede almorzar desde las 11:00 o cenar hasta bien entrada la noche.
+Fíjese bien en qué noche de la semana es. Si la noche del sábado se alarga más allá de la medianoche, ya es domingo y el restaurante abre las 24 horas, así que puede cenar a las dos de la madrugada. El viernes por la noche no es posible, porque el sábado el restaurante no abre hasta las 11:00. En los días de horario reducido se puede almorzar desde las 11:00 o cenar hasta bien entrada la noche.
 
 Los restaurantes de las localidades termales suelen ajustar sus horas según la afluencia de visitantes. Antes de contar con una comida pasada la medianoche, consulte con el restaurante, sobre todo si llega en un vuelo nocturno al Aeropuerto Internacional de Kutaisi.
 
@@ -51,7 +51,7 @@ La etiqueta de cocina de Europa del Este hace pensar que la carta quizá no se l
 
 ## Pedir y pagar a la georgiana
 
-En Georgia los platos se comparten. Se piden varios para toda la mesa y van llegando a medida que salen de la cocina, sin un orden de primero y segundo. Pida un plato más de lo que crea necesario: el pan y el queso se encargan de rellenar los huecos.
+En Georgia los platos se comparten. Se piden varios para toda la mesa y van llegando a medida que salen de la cocina, sin un orden de primero y segundo. Pida un plato menos de lo que crea necesario, porque el pan y el queso se encargan de rellenar los huecos.
 
 - **Cartas:** el georgiano se escribe con su propio alfabeto, el mjedruli. Pregunte con amabilidad si tienen una carta en inglés o en ruso; en toda Imericia el personal de más edad suele entender el ruso.
 - **Pago:** en los restaurantes georgianos lo normal es pagar con tarjeta, aunque llevar algunos laris en efectivo le cubre por si el datáfono falla a altas horas de la noche.

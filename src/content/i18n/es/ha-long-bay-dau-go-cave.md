@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: ha-long-bay-dau-go-cave
-srcHash: '13274f53e2eb'
+srcHash: '78f98156bef3'
 title: 'Cueva de Dau Go: guía de viaje por la bahía de Ha Long (4.6★)'
 description: 'En la isla de Dau Go, en plena bahía de Ha Long, se abre esta cueva de piedra caliza. Se llega en barco desde Bai Chay, en la ciudad de Ha Long, y suele visitarse en la misma parada que la cueva de Thien Cung. 4.6★ (1,564 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: La cueva de Dau Go es una cavidad de piedra caliza situada en la isla del mismo nombre, en la bahía de Ha Long. Solo se llega en barco desde Bai Chay, en la ciudad de Ha Long, y casi siempre se visita en la misma parada que la cueva de Thien Cung. Cuente con pasar dentro entre 30 y 45 minutos. Conviene evitar los fines de semana entre las 8am y las 5pm, cuando más gente hay. Por lo general, las horas más tranquilas van de 6pm a 11pm, aunque será el horario de su barco el que decida si puede ir a esas horas.
+quickAnswer: La cueva de Dau Go es una cavidad de piedra caliza situada en la isla del mismo nombre, en la bahía de Ha Long. Solo se llega en barco desde Bai Chay, en la ciudad de Ha Long, y casi siempre se visita en la misma parada que la cueva de Thien Cung. Cuente con pasar dentro entre 30 y 45 minutos. La cueva abre a las 7:30am y cierra a las 5:30pm desde mediados de abril hasta octubre y a las 5pm el resto del año. Los fines de semana son los días de mayor afluencia, así que, si puede, tome un barco entre semana.
 faq:
   - q: ¿Cómo se llega a la cueva de Dau Go?
     a: La única forma de llegar es en barco. Las embarcaciones de un día zarpan desde Bai Chay, en la ciudad de Ha Long, y muchos cruceros con noche a bordo salen del puerto deportivo de la isla de Tuan Chau. Al bajar en el embarcadero hay que subir una empinada escalera de piedra hasta la entrada de la cueva.
   - q: ¿Cuál es el momento más tranquilo para visitar la cueva de Dau Go?
-    a: Por lo general, hay menos gente entre las 6pm y las 11pm, tanto entre semana como en fin de semana. Los fines de semana de 8am a 5pm se concentra el mayor número de visitantes, así que es mejor evitarlos siempre que se pueda. Antes de organizarse en función de ese horario, confirme que su barco realmente hace escala allí por la tarde.
+    a: Un día laborable, en uno de los primeros barcos de la mañana. Los fines de semana hay mucha gente de 8am a 5pm, prácticamente todo el tiempo que la cueva permanece abierta. No es posible visitarla al anochecer, porque cierra a las 5:30pm del 16 de abril al 31 de octubre y a las 5pm el resto del año.
   - q: ¿Cuánto tiempo conviene dedicarle a la visita?
     a: Para Dau Go bastan entre 30 y 45 minutos. La mayoría de los visitantes también entra en la cueva de Thien Cung, en la misma isla, lo que supone más o menos otro tanto.
   - q: ¿Es difícil recorrer la cueva de Dau Go?
@@ -36,11 +36,11 @@ Desde el embarcadero, una empinada escalera de piedra trepa por el acantilado ha
 
 ## Cuándo ir para esquivar las multitudes
 
-Según Google, la cueva abre las 24 horas todos los días. En la práctica, usted llegará cuando llegue su barco.
+La cueva abre de 7:30am a 5:30pm del 16 de abril al 31 de octubre y de 7:30am a 5pm el resto del año. Dentro de ese horario, usted llegará cuando llegue su barco.
 
 - **Evite:** los fines de semana de 8am a 5pm. A esas horas los grupos organizados se amontonan en la escalera y en los pasajes más estrechos.
-- **Lo más tranquilo:** de 6pm a 11pm, tanto entre semana como en fin de semana, según la afluencia habitual. Como pocos barcos programan la visita a la cueva tan tarde, pregunte a su operador antes de contar con ello.
-- **La segunda mejor opción:** salir un día laborable. Durante el día, entre semana, hay menos gente que en las horas punta del fin de semana.
+- **Mejor opción:** salir un día laborable. Entre semana hay menos gente que en las horas punta del fin de semana.
+- **Si puede elegir el barco:** tome uno de los primeros de la mañana. Entre semana empieza a haber más gente hacia las 9am.
 
 Reserve entre 30 y 45 minutos para Dau Go. Si también visita Thien Cung, sume aproximadamente otro tanto.
 

@@ -50,6 +50,7 @@ faq:
     a: Usually you can, but ask first, never use flash, and don't photograph people praying. During services, follow whatever the parish staff tell you.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A church that is in use every day
@@ -83,7 +84,7 @@ From the hotels along Sheraton Road or further south, a local taxi or a ride-hai
 
 Check today's hours first. They are short on one day of the week.
 
-According to the schedule Google shows, it opens 7am to midnight Friday through Wednesday. On Thursdays it closes at 12pm (noon). Hours can change around major feasts, Holy Week and Christmas (7 January in the Coptic calendar), so check on the day if your dates fall near one.
+It usually opens 7am to midnight Friday through Wednesday. On Thursdays it closes at 12pm (noon). Hours can change around major feasts, Holy Week and Christmas (7 January in the Coptic calendar), so check on the day if your dates fall near one.
 
 In Egypt, Friday and Sunday are the main liturgy days, with services in the morning. If you'd like to look around rather than worship, a weekday morning or late afternoon usually gives you more room. If you'd like to experience a liturgy, a Friday or Sunday morning is when one is most likely. Stand quietly at the back and stay as long as you like.
 

@@ -43,12 +43,12 @@ place:
 tags:
   - bandung
   - local restaurant
-quickAnswer: Hummingbird Eatery & Space is a leafy, patio-filled all-day café on Jl. Progo in Bandung's Citarum area, known for a menu that spans Indonesian classics, Western mains, crepes, and fresh juices. With a 4.7 rating from nearly 13,000 reviews, it's a genuinely popular, well-visited spot. Go on a weekday morning or mid-afternoon to avoid the weekend crush, and expect mid-range pricing for the city (price level 2).
+quickAnswer: Hummingbird Eatery & Space is a leafy, patio-filled all-day café on Jl. Progo in Bandung's Citarum area, known for a menu that spans Indonesian classics, Western mains, crepes, and fresh juices. With a 4.8 rating from more than 13,000 reviews, it's a genuinely popular, well-visited spot. Go on a weekday morning or mid-afternoon to avoid the weekend crush, and expect mid-range pricing for the city (price level 2).
 faq:
   - q: How do I get to Hummingbird Eatery & Space without a car?
-    a: Use Grab or Gojek (Indonesia's main ride-hailing apps) — the Citarum/Progo area isn't served by rail or metro, so a short ride from Bandung Station or nearby districts like Dago is the easiest option, typically 10–15 minutes.
+    a: Use Grab or Gojek (Indonesia's main ride-hailing apps), as the Citarum/Progo area isn't served by rail or metro. The ride typically takes 10–15 minutes from Bandung Station and 5–10 minutes from Dago.
   - q: How much does a meal cost?
-    a: It's mid-range for Bandung (price level 2 on Google), so expect a casual sit-down restaurant tab rather than street-food pricing. Plan on multiple courses or a shared crepe and juice for a light meal.
+    a: It's mid-range for Bandung, so expect a casual sit-down restaurant tab rather than street-food pricing. Plan on multiple courses or a shared crepe and juice for a light meal.
   - q: What's the best time to visit to avoid crowds?
     a: Weekday mornings before 11 am or mid-afternoons around 2–4 pm are calmer; weekend lunch and brunch hours (12–2 pm) see the heaviest crowds given its popularity.
   - q: How long should I plan to stay?
@@ -56,14 +56,14 @@ faq:
   - q: What should I order?
     a: Try one Indonesian classic like nasi goreng or rendang alongside a crepe and a fresh juice to get a sense of the full menu range in one visit.
 aiGenerated: true
-updatedDate: '2026-11-26'
+updatedDate: '2026-12-27'
 ---
 
 ## Why go
 
-Jl. Progo is one of Bandung's small cluster of tree-lined "heritage streets" in Citarum, a residential pocket a few minutes from the city center that's known for colonial-era houses converted into cafés and boutiques. Hummingbird Eatery & Space fits that mold: a restored bungalow with a garden patio, indoor seating, and a menu built to please a mixed crowd, nasi goreng and rendang sit alongside pasta, burgers, crepes, and cold-pressed juices.
+Jl. Progo is one of Bandung's small cluster of tree-lined "heritage streets" in Citarum, a residential pocket a few minutes from the city center that's known for colonial-era houses converted into cafés and boutiques. Hummingbird Eatery & Space fits that mould, with a restored bungalow, a garden patio, indoor seating and a menu built to please a mixed crowd. Nasi goreng and rendang sit alongside pasta, burgers, crepes and cold-pressed juices.
 
-It's currently one of the most-reviewed restaurants in the city (nearly 13,000 reviews and a 4.8 average), which tells you two things: the food and setting are reliably good, and you should expect company, especially on weekends.
+It's one of the most-reviewed restaurants in the city, with more than 13,000 reviews and a 4.8 average, so expect company, especially on weekends.
 
 ## Getting there
 
@@ -85,12 +85,12 @@ The overall vibe leans toward a laid-back, plant-filled café-restaurant hybrid,
 
 ## When to go
 
-Bandung's dry season (roughly April through October) makes outdoor patio seating more comfortable and reliable; the wet season (November–March) brings afternoon downpours that can push everyone indoors or delay plans. Within the day, mornings (before 11 am or so) and mid-afternoons (roughly 2–4 pm) tend to be calmer than the usual lunch rush (around 12–1:30 pm) or weekend brunch hours, patterns shift, so treat these windows as a rough guide rather than a guarantee, when the popularity reflected in its review count becomes very visible in wait times.
+Bandung's dry season (roughly April through October) makes outdoor patio seating more comfortable and reliable; the wet season (November–March) brings afternoon downpours that can push everyone indoors or delay plans. Mornings (before 11 am or so) and mid-afternoons (roughly 2–4 pm) tend to be calmer than the usual lunch rush (around 12–1:30 pm) or weekend brunch hours, when waits can be long. Patterns shift, so treat these windows as a rough guide.
 
 ## How to visit like a local
 
 Given its size in review volume and its "very popular" status, this is not an under-the-radar find. It's a well-established, busy restaurant, and the smart move is timing rather than secrecy. Aim for a weekday visit, or a weekend arrival right at opening, to shorten the wait for a table, especially for patio seating. Payment is typically by cash or card, and most restaurants in this bracket in Bandung now accept QRIS mobile payment as well, so having a payment app or e-wallet set up (alongside cash as backup) smooths things along.
 
-Tipping isn't obligatory in Indonesia the way it is in the US, rounding up or leaving small change is appreciated but not expected, and a service charge may already be added to the bill. The most common visitor mistake is treating it as a quick stop: with a menu this broad and a setting built for lingering, it rewards a slower sit-down meal rather than a rushed one.
+Tipping isn't obligatory in Indonesia the way it is in the US. Rounding up or leaving small change is appreciated but not expected, and a service charge may already be added to the bill. The most common visitor mistake is treating it as a quick stop: with a menu this broad and a setting built for lingering, it rewards a slower sit-down meal rather than a rushed one.
 
 If you want the patio specifically, ask when seated rather than assuming indoor is the only option. Staff will accommodate preference when tables are free.

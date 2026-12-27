@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jasper-valley-of-the-five-lakes
-srcHash: '8cf3308f415f'
+srcHash: '454bc2c562fc'
 title: 'Valle de los Cinco Lagos (Valley of the Five Lakes): guía de viaje de Jasper (4.7★)'
 description: 'A poca distancia al sur del pueblo de Jasper, junto a la Icefields Parkway (Highway 93), el Valle de los Cinco Lagos ofrece una ruta circular corta y de suaves desniveles. Valoración de 4.7★ (114 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: A poca distancia al sur del pueblo de Jasper, junto a la Icefields Parkway (Highway 93), se encuentra el Valle de los Cinco Lagos (Valley of the Five Lakes), una ruta circular corta de suaves desniveles. Cada uno de sus cinco pequeños lagos luce un tono de verde o de azul ligeramente distinto. Conviene reservarle unas dos horas. Si busca tranquilidad en el sendero, vaya a primera o a última hora del día, y antes de salir consulte el estado de los senderos en la web de Parks Canada.
@@ -36,7 +36,7 @@ Antes de salir del pueblo conviene resolver algunas cuestiones:
 - **Estado del sendero:** el incendio forestal que sufrió Jasper en 2024 arrasó grandes extensiones de bosque alrededor del pueblo. Antes de ponerse en camino, consulte en la página de Parks Canada sobre el estado de los senderos si hay cierres o cambios.
 - **Combustible y comida:** compre ambas cosas en Jasper, porque en el inicio del sendero no hay dónde abastecerse.
 
-Según Google, el lugar está abierto las 24 horas. Esto se refiere al propio sendero, no a ninguna instalación con personal. Son la luz del día y las condiciones las que determinan cuándo es sensato ir.
+Puede recorrer el sendero a cualquier hora, pero aquí no hay ninguna instalación atendida por personal. Son la luz del día y las condiciones las que determinan cuándo es sensato ir.
 
 ## Cómo interpretar los colores
 
@@ -83,7 +83,7 @@ En invierno los lagos se congelan y, si las condiciones lo permiten, el circuito
 
 ## Cómo combinarlo con el resto de la Parkway
 
-Ya que estará en la Highway 93, resulta fácil organizar media jornada en torno a esta excursión y añadir otras paradas más al sur:
+Ya que estará en la Highway 93, resulta fácil organizar media jornada en torno a esta excursión y añadir otras paradas más al sur o de vuelta hacia Jasper:
 
 - **Lago Wabasso (Wabasso Lake):** si desea caminar más, se llega por un enlace de sendero más largo desde la misma zona.
 - **Cataratas Athabasca (Athabasca Falls):** a poca distancia en coche hacia el sur, donde el río Athabasca se abre paso con fuerza por un estrecho desfiladero de caliza.

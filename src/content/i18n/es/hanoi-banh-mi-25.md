@@ -1,5 +1,5 @@
 ---
-srcHash: '595d8d9b3bfa'
+srcHash: 'f577852c9d15'
 lang: es
 slug: hanoi-banh-mi-25
 title: 'Banh Mi 25: dónde comer en Hanói'
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-Banh Mi 25 se ha ganado una reputación —casi 17.000 reseñas en Google y una valoración de 4,5— como una de las paradas de banh mi más fiables del Casco Antiguo (Old Quarter) de Hanói. No es un restaurante pulido; es un puesto callejero que hace una sola cosa a gran escala: rellenar baguettes vietnamitas crujientes con una amplísima variedad de rellenos, desde las combinaciones clásicas de paté y cerdo hasta carnes a la parrilla, huevo y fiambres.
+Banh Mi 25 se ha ganado una reputación como una de las paradas de banh mi más fiables del Casco Antiguo (Old Quarter) de Hanói. No es un restaurante pulido; es un puesto callejero que hace una sola cosa a gran escala: rellenar baguettes vietnamitas crujientes con una amplísima variedad de rellenos, desde las combinaciones clásicas de paté y cerdo hasta carnes a la parrilla, huevo y fiambres.
 
 Para quien quiera entender por qué el banh mi se convirtió en un producto de comida rápida exportado a todo el mundo, este es un lugar sólido y sin florituras para probar el formato original hecho a gran escala.
 

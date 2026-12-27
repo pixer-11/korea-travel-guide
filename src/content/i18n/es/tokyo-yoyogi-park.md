@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: tokyo-yoyogi-park
-srcHash: 'e8ba84fb0a07'
+srcHash: '55425d1b07d8'
 title: 'Parque Yoyogi: guía de viaje de Tokio (4.4★)'
 description: El parque Yoyogi se encuentra en Shibuya (Tokio), junto al santuario Meiji Jingu y a pocos minutos a pie de la estación de Harajuku, en la línea JR Yamanote. Con una valoración de 4.4★ (27,903 reseñas), aquí encontrará qué opinan los visitantes, su horario y consejos prácticos.
-quickAnswer: En pleno Shibuya, junto al santuario Meiji Jingu, se extiende el parque Yoyogi, a pocos minutos a pie de la estación de Harajuku (línea JR Yamanote). Según Google, abre las 24 horas. La mayor afluencia se concentra los fines de semana entre las 9am y las 8pm; si busca espacio para tumbarse a sus anchas, es preferible ir un día laborable.
+quickAnswer: En pleno Shibuya, junto al santuario Meiji Jingu, se extiende el parque Yoyogi, a pocos minutos a pie de la estación de Harajuku (línea JR Yamanote). Está abierto las 24 horas. La mayor afluencia se concentra los fines de semana entre las 9am y las 8pm; si busca espacio para tumbarse a sus anchas, es preferible ir un día laborable.
 faq:
   - q: ¿Cuál es la estación más cercana al parque Yoyogi?
     a: La más próxima a la puerta principal es la estación de Harajuku, en la línea JR Yamanote. También queda cerca la estación de Meiji-jingumae (líneas Chiyoda y Fukutoshin). Si prefiere el lado oeste, más tranquilo, utilice la estación de Yoyogi-koen, en la línea Chiyoda.
   - q: ¿Cuándo es más tranquila la visita?
     a: Según la previsión de afluencia, el periodo de mayor concurrencia son los fines de semana de 9am a 8pm, así que conviene evitar esa franja siempre que sea posible. Tendrá más espacio si va un día laborable y se queda en el lado oeste, lejos de la puerta de Harajuku.
   - q: ¿Abre el parque Yoyogi por la noche?
-    a: Según Google, abre las 24 horas. No obstante, el horario puede variar según la estación y con motivo de algunos eventos, por lo que le recomendamos consultar la web oficial de los parques de Tokio antes de ir a última hora.
+    a: Está abierto las 24 horas. No obstante, el horario puede variar según la estación y con motivo de algunos eventos, por lo que le recomendamos consultar la web oficial de los parques de Tokio antes de ir a última hora.
   - q: ¿Cuál es la mejor época para visitarlo?
     a: Entre finales de marzo y principios de abril, para hacer un pícnic bajo los cerezos en flor, y a finales de noviembre, cuando la avenida de ginkgos se vuelve amarilla. Cuente con que los fines de semana de floración habrá muchísima gente.
   - q: ¿Cuánto tiempo conviene dedicarle y qué hay cerca?
@@ -22,7 +22,7 @@ faq:
 
 Amplio, llano y verde: así es el parque Yoyogi. Antes de convertirse en parque, estos terrenos sirvieron de campo de maniobras al Ejército Imperial Japonés. Terminada la guerra, aquí se levantó Washington Heights, un complejo residencial para las fuerzas estadounidenses. En 1964 acogió la villa de los atletas de los Juegos Olímpicos de Tokio.
 
-Hoy no queda rastro de todo aquello. Lo que encontrará es una de las mayores praderas abiertas del centro de Tokio, rodeada de árboles altos y centenarios y con un estanque y una fuente en el centro. Aunque los cruces de Shibuya y las calles comerciales de Harajuku quedan a pocos minutos a pie, dentro apenas se oyen los graznidos de los cuervos, las pisadas de quienes salen a correr y algún músico que ensaya a la sombra de un árbol.
+Hoy no queda rastro de todo aquello. Lo que encontrará es una de las mayores praderas abiertas del centro de Tokio, rodeada de árboles altos y centenarios y con un estanque y una fuente en el centro. Las calles comerciales de Harajuku quedan a pocos minutos a pie y Shibuya, a unos veinte minutos andando. Aun así, dentro apenas se oyen los graznidos de los cuervos, las pisadas de quienes salen a correr y algún músico que ensaya a la sombra de un árbol.
 
 ## Llegada desde Harajuku o por el lado más tranquilo
 
@@ -71,4 +71,4 @@ Las normas del parque, como los lugares donde se permite hacer barbacoa o lo que
 
 El parque se disfruta más como parte de una jornada más larga a pie. Recorra el camino de grava y cruce el enorme torii de madera del Meiji Jingu para salir después por la puerta de Harajuku. Al otro lado de la estación le esperan la calle Takeshita y Omotesando. Hacia el sur, llegará a Shibuya en unos veinte minutos.
 
-Según Google, el parque abre las 24 horas. Como el horario de los parques puede variar según la estación y con motivo de algunos eventos, consulte la web oficial antes de planear una visita a última hora.
+El parque está abierto a todas horas. Como el horario de los parques puede variar según la estación y con motivo de algunos eventos, consulte la web oficial antes de planear una visita a última hora.

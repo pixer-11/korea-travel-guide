@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: puerto-vallarta-andale-s-restaurant-bar
-srcHash: 'e7065edc47fa'
+srcHash: '165c034090b6'
 title: 'Andale''s Restaurant & Bar: dónde comer en Puerto Vallarta'
 description: En Olas Altas 425, en plena Zona Romántica de Puerto Vallarta, Andale's Restaurant & Bar lleva años funcionando como bar y parrilla. Tiene 4.6★ (3,476 reseñas). Aquí encontrará la opinión de los visitantes, el horario y algunos consejos.
 quickAnswer: En Olas Altas 425, en la Zona Romántica de Puerto Vallarta, se encuentra Andale's Restaurant & Bar, un bar y parrilla con muchos años de historia. A pocos pasos de la playa Los Muertos, ofrece comida casera y margaritas todos los días de 7am a 2am, a precios moderados. Si busca una mesa tranquila, vaya a desayunar; si lo que quiere es fiesta, vaya cuando caiga la noche.
@@ -22,7 +22,7 @@ faq:
 
 A medida que avanza el día, Andale's cambia de carácter. Abre a las 7am todos los días de la semana y no cierra hasta las 2am. A lo largo de esas diecinueve horas, el mismo local de la calle Olas Altas sirve primero desayunos, luego comidas sencillas y, ya entrada la noche, funciona como un bar ruidoso.
 
-El propio resumen de Google lo describe como un «lugar de reunión acogedor y de larga trayectoria, con decoración rústica y ambiente festivo». La descripción se ajusta bastante a lo que el visitante va a encontrar. No espere un hallazgo secreto, porque se trata de un nombre muy conocido en la Zona Romántica. Lo que sí encontrará es un local que lleva años haciendo lo mismo y, a juzgar por sus reseñas, siempre favorables, lo hace bien.
+Es un lugar de reunión acogedor y de larga trayectoria, con decoración rústica y ambiente festivo. También es un nombre muy conocido en la Zona Romántica, así que no espere un hallazgo secreto. Lo que sí encontrará es un local que lleva años haciendo lo mismo y, a juzgar por sus reseñas, siempre favorables, lo hace bien.
 
 ## Qué pedir
 

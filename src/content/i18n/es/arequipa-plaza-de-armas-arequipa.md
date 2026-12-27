@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: arequipa-plaza-de-armas-arequipa
-srcHash: '3bebad6f7cf5'
+srcHash: 'a9a75eeb694d'
 title: 'Plaza de Armas: guía de viaje de Arequipa (4.7★)'
 description: La Plaza de Armas es la plaza principal del centro histórico de Arequipa. Tres de sus lados están rodeados de portales de piedra blanca y la Basílica Catedral ocupa el cuarto entero. Tiene una valoración de 4.7★ (52,593 reseñas). Aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
-quickAnswer: La Plaza de Armas es la plaza principal del centro histórico de Arequipa. Tres de sus lados están rodeados de portales de piedra blanca y la Basílica Catedral ocupa el cuarto entero. Lo ideal es llegar temprano, en una mañana despejada, cuando el Misti asoma detrás de las torres de la catedral. Con una hora basta para recorrerla. Desde allí, la iglesia de La Compañía queda a dos cuadras y el Monasterio de Santa Catalina, a unas pocas más.
+quickAnswer: La Plaza de Armas es la plaza principal del centro histórico de Arequipa. Tres de sus lados están rodeados de portales de piedra blanca y la Basílica Catedral ocupa el cuarto entero. Lo ideal es llegar temprano, en una mañana despejada, cuando el Misti asoma detrás de las torres de la catedral. Con una hora basta para recorrerla. Después, conviene visitar la iglesia de La Compañía, justo al salir de la plaza por la esquina sureste, y caminar unas pocas cuadras hacia el norte hasta el Monasterio de Santa Catalina.
 faq:
   - q: ¿Cuál es el mejor momento del día para visitar la Plaza de Armas de Arequipa?
-    a: Por la mañana el Misti suele verse con más nitidez detrás de la catedral, porque con el paso de las horas pueden formarse nubes sobre los volcanes. Al anochecer conviene volver para ver iluminada la fachada de la catedral. Como se trata de un espacio público, Google indica que está abierta las 24 horas.
+    a: Por la mañana el Misti suele verse con más nitidez detrás de la catedral, porque con el paso de las horas pueden formarse nubes sobre los volcanes. Al anochecer conviene volver para ver iluminada la fachada de la catedral. La plaza es un espacio público abierto de día y de noche.
   - q: ¿Cuánto tiempo hay que dedicar a la Plaza de Armas?
     a: Para la plaza y la catedral basta con una hora, aproximadamente. Si decide tomar algo en uno de los balcones de los portales, necesitará algo más. Y si después sigue hasta el Monasterio de Santa Catalina, situado a pocas cuadras al norte, sume un par de horas.
   - q: ¿Se puede entrar en la Catedral de Arequipa?
@@ -49,7 +49,7 @@ En esta plaza, el momento de la visita importa más que en la mayoría de las pl
 
 Si quiere asegurarse de ver los volcanes, venga entre mayo y octubre, durante la estación seca. Para fotografiarlos, colóquese en el lado sur de la plaza, de espaldas a los portales. Desde allí quedan encuadradas las dos torres, con el cono entre ambas o detrás.
 
-Merece la pena volver también de noche, cuando la fachada de la catedral se ilumina y los portales resplandecen bajo sus faroles. Al ser un espacio público, Google indica que la plaza está abierta a cualquier hora. La catedral y los negocios del entorno tienen sus propios horarios.
+Merece la pena volver también de noche, cuando la fachada de la catedral se ilumina y los portales resplandecen bajo sus faroles. La plaza es un espacio público, por lo que nunca cierra. La catedral y los negocios del entorno tienen sus propios horarios.
 
 ## Cómo llegar al centro
 
@@ -67,7 +67,7 @@ La plaza tiene sus propias normas no escritas, y respetarlas facilita la visita.
 - **Dentro de la catedral**: vista con recato, hable en voz baja y no tome fotografías durante la misa. Si hay un oficio en curso, quédese al fondo o vuelva más tarde.
 - **Pagos**: en cafeterías y restaurantes los precios están en soles. Los locales más grandes de los portales suelen aceptar tarjeta, pero lleve algo de efectivo para los vendedores ambulantes y las compras pequeñas. En los restaurantes con servicio de mesa se acostumbra a dejar alrededor de un diez por ciento de propina cuando el servicio no está incluido. Cada carta indica sus precios.
 - **Sol**: a esta altitud la radiación ultravioleta es intensa, aunque el aire se note fresco. A mediodía, los arequipeños buscan la sombra de los portales y de los bancos bajo las palmeras del centro, y lo más sensato es hacer lo mismo.
-- **El almuerzo del domingo**: por tradición, los arequipeños toman los domingos por la mañana adobo arequipeño, un guiso de cerdo cocinado a fuego lento. Pídalo por su nombre en una picantería tradicional, en lugar de esperar encontrarlo en una carta pensada para turistas.
+- **Las mañanas de domingo**: por tradición, los arequipeños toman los domingos por la mañana adobo arequipeño, un guiso de cerdo cocinado a fuego lento. Pídalo por su nombre en una picantería tradicional, en lugar de esperar encontrarlo en una carta pensada para turistas.
 
 Como es uno de los lugares más visitados de la ciudad, la plaza nunca está vacía. A primera hora de la mañana hay más calma, y la luz sobre la piedra es también la más limpia.
 
@@ -80,4 +80,4 @@ Lo mejor del centro queda a un corto paseo de la pila.
 - **Queso helado**: el postre helado de Arequipa, lácteo y especiado. Los vendedores ambulantes del centro lo sirven directamente de sus recipientes metálicos.
 - **Yanahuara**: un mirador al otro lado del río Chili, cuyos arcos de sillar enmarcan el Misti. Se llega con un breve trayecto en taxi o con un paseo algo más largo cruzando el puente.
 
-Para una media jornada bien aprovechada, empiece por la plaza a primera hora y continúe con la catedral y La Compañía. Después de almorzar, dedique la tarde a Santa Catalina. Al caer la tarde, vuelva a los balcones para contemplar la fachada iluminada.
+Si va a pasar un día entero en el centro, empiece por la plaza por la mañana, visite la catedral y La Compañía y luego almuerce antes de dirigirse a Santa Catalina por la tarde. Al caer la tarde, vuelva a los balcones para contemplar la fachada iluminada.

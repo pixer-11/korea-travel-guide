@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cairo-khan-el-khalili
-srcHash: 'b4e9f8b9c1d6'
+srcHash: '6cf9b5632442'
 title: 'Khan el-Khalili: guía de viaje de El Cairo (4.4★)'
 description: El gran bazar de El Cairo se encuentra en el barrio de El Gamaliya, en el Cairo islámico, junto a la mezquita de Al-Hussein y frente a la mezquita de Al-Azhar. Tiene una valoración de 4.4★ (76,541 reseñas). Aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: Khan el-Khalili, el gran bazar de El Cairo, se encuentra en el barrio de El Gamaliya, dentro del Cairo islámico. Queda junto a la mezquita de Al-Hussein y al otro lado de la calle de la mezquita de Al-Azhar. Las tiendas abren de 11am a 11pm. Los momentos más tranquilos son de 11am a 3pm entre semana y de 11am a 2pm los fines de semana. Las tardes del fin de semana, de 4pm a 10pm, son las de mayor afluencia.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Khan el-Khalili?
     a: Por lo general, de 11am a 3pm entre semana y de 11am a 2pm los fines de semana. Conviene evitar los fines de semana de 4pm a 10pm, que suelen ser las horas de mayor afluencia.
   - q: ¿Cuál es el horario de Khan el-Khalili?
-    a: Según Google, abre todos los días de 11am a 11pm. Cada tienda fija su propio horario, que además varía durante el Ramadán y en torno a la oración del mediodía del viernes, así que tómelo solo como referencia.
+    a: La mayoría de los comercios del bazar abre todos los días de 11am a 11pm aproximadamente. Cada tienda fija su propio horario, y los horarios varían durante el Ramadán y en torno a la oración del mediodía del viernes.
   - q: ¿Cómo se llega a Khan el-Khalili?
     a: Pida al taxista o al conductor de la aplicación que le lleve a la mezquita de Al-Hussein, situada en la entrada principal. En metro, la estación de Bab El Shaaria, en la Line 3, queda a unos 15 minutos a pie. Desde la mezquita de Al-Azhar, cruce la calle Al-Azhar por el paso subterráneo peatonal.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -36,7 +36,7 @@ Si viene de la mezquita de Al-Azhar, tome el paso subterráneo peatonal que disc
 
 ## Qué se vende en sus estantes
 
-La descripción oficial del lugar habla de «recuerdos, artesanía, joyería, ropa y especias», y es fiel a la realidad. Estos son los artículos que verá una y otra vez:
+En los puestos se venden recuerdos, artesanía, joyería, ropa y especias. Estos son los artículos que verá una y otra vez:
 
 - Faroles de latón calado y de vidrio de colores, algunos tan grandes que resulta imposible llevárselos a casa
 - Cajas de madera con incrustaciones de nácar

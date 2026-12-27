@@ -54,13 +54,14 @@ faq:
     a: "The Islas Ballestas wildlife is on the same boat trip. The Paracas National Reserve, with its red-sand beaches and cliff viewpoints, covers most of the peninsula and fills an afternoon well."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A trident on a desert slope
 
 Out on the water, the shape rises out of a bare tan slope above the bay. A central stem branches into three arms, like a candelabra or a trident. It is cut straight into the hardened sand and lies on the peninsula's northern flank. It faces the sea, not the town.
 
-The editorial record puts it possibly around 200 BCE. It has survived because this stretch of coast gets almost no rain. The same dryness means any footprint left on the slope can last for years. That is why people view it from a distance rather than walking up to it.
+It may date from around 200 BCE. It has survived because this stretch of coast gets almost no rain. The same dryness means any footprint left on the slope can last for years. That is why people view it from a distance rather than walking up to it.
 
 ## The theories nobody has settled
 

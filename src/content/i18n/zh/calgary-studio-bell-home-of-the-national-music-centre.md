@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: calgary-studio-bell-home-of-the-national-music-centre
-srcHash: '195219c55cc2'
+srcHash: '8f1a74cacd04'
 title: 国家音乐中心所在地 Studio Bell：卡尔加里旅行指南
 description: 国家音乐中心（National Music Centre）的所在地 Studio Bell 位于卡尔加里东村，地址为 850 4 St. SE。评分 4.6★（3,271 条评价），本文汇总游客评价、开放时间和参观建议。
 quickAnswer: Studio Bell 位于卡尔加里东村（East Village）的 850 4 St. SE，是国家音乐中心（National Music Centre）的所在地。这座博物馆专门展示加拿大音乐，馆里的藏品不仅能看，有些还能亲手弹奏。每天上午10点–下午5点开放。博物馆的开放时间时有调整，出发前最好先查一下官网。参观大约需要两到三个小时。
@@ -26,7 +26,7 @@ faq:
 
 ## 五层楼里都有什么
 
-馆方的定位很简单，就是三样东西：加拿大音乐史展览、可以亲手弹奏的乐器体验区，还有音乐会。具体来说包括：
+来这里，你可以看加拿大音乐史展览，在乐器体验区亲手试奏，还可以听音乐会。具体来说包括：
 
 - **TONTO**：一台诞生于 1970 年代的巨型模拟合成器，名字取自“The Original New Timbral Orchestra”（初代新音色管弦乐队）的首字母
 - **滚石乐队移动录音室**：许多里程碑式的摇滚专辑都是在这辆录音车上录制的

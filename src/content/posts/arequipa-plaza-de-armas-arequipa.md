@@ -46,45 +46,21 @@ place:
 tags:
   - arequipa
   - historic site
-quickAnswer: >-
-  Plaza de Armas is the main square of Arequipa's historic centre: arcaded white
-  stone on three sides and the Basilica Cathedral filling the whole fourth. Come
-  early on a clear morning, when El Misti stands behind the cathedral towers.
-  Give it an hour, then walk two blocks to La Compañía and a few more to Santa
-  Catalina Monastery.
+quickAnswer: 'Plaza de Armas is the main square of Arequipa''s historic centre: arcaded white stone on three sides and the Basilica Cathedral filling the whole fourth. Come early on a clear morning, when El Misti stands behind the cathedral towers. Give it an hour, then see La Compañía, just off the southeast corner, and walk a few blocks north to Santa Catalina Monastery.'
 faq:
   - q: When is the best time of day to visit Plaza de Armas in Arequipa?
-    a: >-
-      Morning usually gives the clearest view of El Misti behind the cathedral,
-      because cloud can build over the volcanoes later in the day. Come back
-      after dark to see the cathedral facade floodlit. The square is public
-      space and Google lists it as open 24 hours.
+    a: Morning usually gives the clearest view of El Misti behind the cathedral, because cloud can build over the volcanoes later in the day. Come back after dark to see the cathedral facade floodlit. The square is public space, open day and night.
   - q: How long should I spend at the Plaza de Armas?
-    a: >-
-      Allow about an hour for the square and the cathedral, more if you stop for
-      a drink on a portal balcony. Add a couple of hours if you continue to
-      Santa Catalina Monastery, a few blocks north.
+    a: Allow about an hour for the square and the cathedral, more if you stop for a drink on a portal balcony. Add a couple of hours if you continue to Santa Catalina Monastery, a few blocks north.
   - q: Can I go inside Arequipa Cathedral?
-    a: >-
-      Yes. The cathedral offers guided visits and has a museum, and inside
-      you'll find a large Belgian organ and a carved pulpit with the devil at
-      its base. Visiting hours and mass times change, so check the cathedral's
-      posted notices before you go, and avoid taking photos during services.
+    a: Yes. The cathedral offers guided visits and has a museum, and inside you'll find a large Belgian organ and a carved pulpit with the devil at its base. Visiting hours and mass times change, so check the cathedral's posted notices before you go, and avoid taking photos during services.
   - q: How do I get to the Plaza de Armas from the airport or bus terminal?
-    a: >-
-      Arequipa has no metro. Take an official taxi or use a ride-hailing app
-      from Rodríguez Ballón airport or the Terrapuerto bus terminal and ask for
-      "Plaza de Armas". From hotels in the historic centre, it's usually a short
-      walk.
+    a: Arequipa has no metro. Take an official taxi or use a ride-hailing app from Rodríguez Ballón airport or the Terrapuerto bus terminal and ask for "Plaza de Armas". From hotels in the historic centre, it's usually a short walk.
   - q: What is there to see near the Plaza de Armas?
-    a: >-
-      Iglesia de la Compañía and its cloisters are just off the southeast
-      corner. Santa Catalina Monastery is a few blocks north, and Calle
-      Mercaderes is a pedestrian street leading off the square. The Yanahuara
-      viewpoint, across the Chili River, frames El Misti through sillar arches.
+    a: Iglesia de la Compañía and its cloisters are just off the southeast corner. Santa Catalina Monastery is a few blocks north, and Calle Mercaderes is a pedestrian street leading off the square. The Yanahuara viewpoint, across the Chili River, frames El Misti through sillar arches.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-23'
+updatedDate: '2026-12-27'
 ---
 
 ## White stone, three volcanoes
@@ -118,7 +94,7 @@ Timing matters more here than at most city squares, because the best view depend
 
 For reliable volcano views, come between May and October, the dry season. Shoot from the south side of the square with your back to the arcades. That frames both towers with the cone between or behind them.
 
-Come back after dark too. The cathedral facade is floodlit, and the arcades glow under their lamps. Google lists the plaza as open around the clock, since it is public space. The cathedral and businesses around it keep their own hours.
+Come back after dark too. The cathedral facade is floodlit, and the arcades glow under their lamps. The plaza is public space, so it never closes. The cathedral and businesses around it keep their own hours.
 
 ## Getting into the centre
 
@@ -136,7 +112,7 @@ The plaza has its own unwritten rules, and following them makes a visit easier.
 - **Inside the cathedral**: dress modestly, keep your voice down, and don't take photos during mass. If a service is under way, stay at the back or come back later.
 - **Paying**: café and restaurant prices are in soles. Bigger places on the portales usually take cards, but carry some cash for vendors and small purchases. A tip of around ten percent is customary at sit-down restaurants when service isn't already added. Prices are posted on each menu.
 - **Sun**: UV at this altitude is strong even when the air feels cool. Locals stick to the shaded arcades and benches under the palms in the middle of the day, and you should too.
-- **Sunday lunch**: Arequipeños traditionally eat adobo arequipeño, a slow-cooked pork stew, on Sunday mornings. Ask for it by name at a traditional picantería rather than expecting it from a tourist menu.
+- **Sunday mornings**: Arequipeños traditionally eat adobo arequipeño, a slow-cooked pork stew, on Sunday mornings. Ask for it by name at a traditional picantería rather than expecting it from a tourist menu.
 
 The plaza is one of the most visited places in the city, so it is never empty. Early morning is calmer and also gives the clearest light on the stone.
 
@@ -149,4 +125,4 @@ The best of the centre is within a short walk of the fountain.
 - **Queso helado**: Arequipa's spiced, milky frozen dessert. Street vendors in the centre scoop it from metal tubs.
 - **Yanahuara**: a viewpoint across the Chili River with sillar arches framing El Misti. It is a short taxi ride, or a longer walk over the bridge.
 
-A sensible half-day starts at the plaza in the morning, goes to the cathedral and La Compañía, then has lunch before Santa Catalina in the afternoon. Return to the balconies at dusk to see the facade lit up.
+For a full day in the centre, start at the plaza in the morning, visit the cathedral and La Compañía, then have lunch before heading to Santa Catalina in the afternoon. Return to the balconies at dusk to see the facade lit up.

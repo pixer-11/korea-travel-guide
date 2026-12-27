@@ -79,7 +79,7 @@ faq:
       two to acclimatise.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-23'
+updatedDate: '2026-12-27'
 ---
 
 ## A Square Built on a Slope
@@ -125,7 +125,7 @@ Plaza San Blas is well known and on most walking routes, so don't expect to have
 - **Inside the church:** photography isn't allowed. Remove hats and keep your voice low, because it's still a working parish.
 - **Street sellers:** a polite "no, gracias" while you keep walking is all you need.
 
-Google lists the square as open 24 hours, which is fair, since it's a public space. The church and shops keep their own hours, though. Arriving in the morning usually puts you there before the walking tours that come up from the Plaza de Armas later in the day.
+The square is a public space, open at all hours. The church and shops keep their own hours, though. Arriving in the morning usually puts you there before the walking tours that come up from the Plaza de Armas later in the day.
 
 ## Linking It With the Rest of Upper Cusco
 

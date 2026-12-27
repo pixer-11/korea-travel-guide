@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: manchester-fletcher-moss-botanical-gardens
-srcHash: 'fc4f1fb335db'
+srcHash: 'cdd26839d4a9'
 title: 'Jardín Botánico Fletcher Moss (Fletcher Moss Botanical Gardens): guía de viaje de Mánchester'
-description: En Stenner Lane, en el barrio de Didsbury, al sur de Mánchester, se encuentra el Jardín Botánico Fletcher Moss, un jardín público de acceso gratuito que abre todos los días de 7am a 8:30pm. Tiene una valoración de 4.7★ (3,702 reseñas). Aquí encontrará las opiniones de los visitantes, el horario y varios consejos.
-quickAnswer: En Stenner Lane, en el barrio de Didsbury, al sur de Mánchester, se encuentra el Jardín Botánico Fletcher Moss, un jardín público de acceso gratuito que abre todos los días de 7am a 8:30pm. Entre semana hay poca gente de 7am a 8pm. Los fines de semana conviene ir entre las 7am y las 9am, ya que de 10am a 6pm es cuando más visitantes hay.
+description: En Stenner Lane, en el barrio de Didsbury, al sur de Mánchester, se encuentra el Jardín Botánico Fletcher Moss, un jardín público de acceso gratuito que abre todos los días desde el amanecer hasta el anochecer. Tiene una valoración de 4.7★ (3,702 reseñas). Aquí encontrará las opiniones de los visitantes, el horario y varios consejos.
+quickAnswer: En Stenner Lane, en el barrio de Didsbury, al sur de Mánchester, se encuentra el Jardín Botánico Fletcher Moss, un jardín público de acceso gratuito que abre todos los días desde el amanecer hasta el anochecer. Entre semana hay poca gente durante todo el día. Los fines de semana conviene ir antes de las 9am, ya que a partir de las 10am hay mucha gente.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Jardín Botánico Fletcher Moss?
-    a: Entre semana hay poca gente de 7am a 8pm. Los fines de semana es mejor ir entre las 7am y las 9am y evitar la franja de 10am a 6pm, cuando los senderos están más concurridos.
+    a: Entre semana hay poca gente durante todo el día. Los fines de semana, venga antes de las 9am. Los senderos están más concurridos desde las 10am hasta bien entrada la tarde.
   - q: ¿Cuál es el horario de apertura?
-    a: Según Google, abre de lunes a domingo, de 7am a 8:30pm.
+    a: El jardín abre todos los días desde el amanecer hasta el anochecer, por lo que en invierno cierra mucho antes que en verano.
   - q: ¿Cómo se llega en transporte público?
     a: En la línea East Didsbury del Metrolink hay que bajarse en la parada de Didsbury Village. Desde allí se llega a Stenner Lane caminando unos 15 minutos hacia el sur por Wilmslow Road. También paran cerca los autobuses que recorren Wilmslow Road desde el centro de la ciudad.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -34,9 +34,9 @@ La dirección es 18 Stenner Lane, M20 2RQ, en una bocacalle de Wilmslow Road sit
 
 ## Cómo recorren la ladera los habituales
 
-La entrada es gratuita y el horario es de 7am a 8:30pm todos los días. No hace falta comprar entrada ni reservar. Basta con entrar desde Stenner Lane.
+La entrada es gratuita y el jardín abre todos los días desde el amanecer hasta el anochecer. No hace falta comprar entrada ni reservar. Basta con entrar desde Stenner Lane.
 
-Lo más importante es elegir bien el momento de la visita. Entre semana hay tranquilidad a cualquier hora entre las 7am y las 8pm. Los sábados y domingos conviene llegar entre las 7am y las 9am, porque a partir de las 10am las familias y quienes pasean al perro llenan los estrechos senderos de la rocalla hasta cerca de las 6pm.
+Lo más importante es elegir bien el momento de la visita. Entre semana hay tranquilidad. Los sábados y domingos conviene llegar antes de las 9am. Pasadas las 10am, las familias y quienes pasean al perro llenan los estrechos senderos de la rocalla hasta bien entrada la tarde.
 
 - **No salga de los senderos.** Los parterres alpinos tienen muy poca tierra sobre la piedra, así que basta un solo paso fuera del camino para dañarlos.
 - **Pague con tarjeta.** Como la mayoría de los cafés de Didsbury, el del jardín acepta pago sin contacto. Dejar propina en la barra no es obligatorio.

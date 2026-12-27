@@ -39,27 +39,28 @@ place:
 tags:
   - gold coast
   - historic site
-quickAnswer: Ernest Junction Railway Tunnel sits off Ashmore Road in Molendinar, Gold Coast, a short drive inland from Southport. It's a heritage-listed fragment of the old South Coast railway line, which closed in 1964. Google lists the site as open 24 hours, but go in daylight, give it 30 to 45 minutes, and wear shoes that can handle mud.
+quickAnswer: Ernest Junction Railway Tunnel sits off Ashmore Road in Molendinar, Gold Coast, a short drive inland from Southport. It's a heritage-listed fragment of the old South Coast railway line, which closed in 1964. The site is open 24 hours, but go in daylight, give it 30 to 45 minutes, and wear shoes that can handle mud.
 faq:
   - q: Where exactly is Ernest Junction Railway Tunnel?
     a: It's at 797 Ashmore Rd, Molendinar QLD 4214, a short drive inland from Southport on the Gold Coast. Enter the full street address into your map app, because the site is easy to miss from the road.
   - q: Can I get there by public transport?
     a: Not directly. The G:link light rail reaches Southport and Griffith University, and a local bus or rideshare covers the last stretch. Check current bus routes on the Translink website before you go.
   - q: Is it open at night?
-    a: Google lists it as open 24 hours because there's no gate, but go in daylight. The ground is uneven and often wet, and Ashmore Road is busy.
+    a: There's no gate, so you can get in at any hour, but go in daylight. The ground is uneven and often wet, and Ashmore Road is busy.
   - q: How long should I spend there?
     a: About 30 to 45 minutes is enough to see the portal and cutting. Pair it with Southport or the Broadwater parklands nearby.
   - q: Can I walk through the tunnel?
     a: Only where it's clearly open and safe. If the portal is fenced, gated or signed, stay outside, since closures at old tunnels often protect wildlife or visitors.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A railway with no trains
 
 A brick-and-earth mouth opens in the bush beside a suburban road. That's Ernest Junction Railway Tunnel, at 797 Ashmore Rd, Molendinar. Dozens of cars pass it every minute, and almost nobody slows down.
 
-The tunnel is a leftover from the South Coast railway. That line once carried trains from Brisbane down to Southport and on toward the Tweed, until the Queensland government closed it in 1964. The rails came up and most of the route went under roads and houses. This stretch of cutting and tunnel didn't.
+The tunnel is a leftover from the South Coast railway. That line once carried trains from Brisbane to Southport and, on a separate branch, towards the Tweed, until the Queensland government closed it in 1964. The rails came up and most of the route went under roads and houses. This stretch of cutting and tunnel didn't.
 
 Expect a structure, not a museum. You won't find a ticket window, a gift shop or a guided tour. You get a heritage-listed piece of engineering and a short walk to reach it.
 
@@ -77,7 +78,7 @@ Today the bush has taken back the approach cutting, so the tunnel feels older th
 
 ## Getting to Molendinar
 
-You'll need a car or rideshare. Molendinar is mostly light industry and suburbs, a short drive inland from Southport and close to Ashmore and Parkwood. Ashmore Road is a main arterial road, so put the exact street number into your map app. If you just search the suburb, you'll drive straight past.
+A car or rideshare is the easiest way to get there. Molendinar is mostly light industry and suburbs, a short drive inland from Southport and close to Ashmore and Parkwood. Ashmore Road is a main arterial road, so put the exact street number into your map app. If you just search the suburb, you'll drive straight past.
 
 Public transport gets you close but not to the door. The G:link light rail reaches Griffith University and Southport, and from there a local bus or rideshare covers the rest. Check current routes on the Translink website before relying on a bus.
 
@@ -85,7 +86,7 @@ Parking isn't a formal car park. Pull off where it's legal and safe, away from d
 
 ## Light, mud and the inside of a hill
 
-Google lists the site as open 24 hours, which simply means there's no gate time. That doesn't make midnight a good idea. Go in full daylight, when you can see the ground and the traffic can see you.
+There's no gate, so there are no opening hours either. That doesn't make midnight a good idea. Go in full daylight, when you can see the ground and the traffic can see you.
 
 A disused tunnel collects water. After the Gold Coast's summer storms, the floor and the approach can turn to standing puddles and slick clay. Bring these:
 

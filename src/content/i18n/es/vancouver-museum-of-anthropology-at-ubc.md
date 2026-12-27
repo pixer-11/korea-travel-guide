@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: vancouver-museum-of-anthropology-at-ubc
-srcHash: '23741b61b9f9'
+srcHash: 'f67833466fdb'
 title: 'Museo de Antropología de la UBC: guía de viaje de Vancouver (4.7★)'
 description: 'En el campus de la Universidad de la Columbia Británica, en Point Grey, al extremo oeste de Vancouver, se encuentra el Museo de Antropología de la UBC. Valoración de 4.7★ (6,125 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En el campus de la Universidad de la Columbia Británica, en Point Grey, al extremo oeste de Vancouver, se encuentra el Museo de Antropología de la UBC. Su mayor reclamo es el Gran Salón de hormigón y vidrio que Arthur Erickson diseñó para albergar los postes de la costa noroeste. La franja más tranquila de cualquier día de apertura va de 10am a 11am, así que conviene llegar a esa hora y evitar los fines de semana entre la 1pm y las 4pm. Calcule entre 2 y 3 horas de visita y tenga en cuenta que el museo cierra los lunes.
+quickAnswer: En el campus de la Universidad de la Columbia Británica, en Point Grey, al extremo oeste de Vancouver, se encuentra el Museo de Antropología de la UBC. Su mayor reclamo es el Gran Salón de hormigón y vidrio que Arthur Erickson diseñó para albergar los postes de la costa noroeste. La franja más tranquila de cualquier día de apertura va de 10am a 11am, así que conviene llegar a esa hora y evitar los fines de semana entre la 1pm y las 4pm. Calcule entre 2 y 3 horas de visita y tenga en cuenta que el museo cierra los lunes desde mediados de octubre hasta mediados de mayo.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Museo de Antropología?
     a: Tanto entre semana como en fin de semana, la hora de menor afluencia es de 10am a 11am. Los jueves, día en que cierra a las 9pm, también hay calma de 5pm a 6pm. Los fines de semana, en cambio, es mejor evitar el tramo de 1pm a 4pm, que es el de mayor afluencia.
   - q: ¿Cómo se llega al Museo de Antropología en transporte público?
     a: Los autobuses 99 B-Line, R4, 4, 14 y 44 llegan hasta el UBC Exchange. Desde allí hay unos 15 minutos a pie en dirección norte, atravesando el campus, hasta el 6393 NW Marine Drive.
   - q: ¿Abre el museo los lunes?
-    a: 'No: según Google, los lunes permanece cerrado. El resto de la semana abre de 10am a 5pm, salvo los jueves, cuando cierra a las 9pm. Como los horarios varían a lo largo del año, consulte la web oficial antes de ir.'
+    a: Solo de mediados de mayo a mediados de octubre. Del 15 de octubre al 15 de mayo, el museo permanece cerrado los lunes. El resto de la semana abre de 10am a 5pm, salvo los jueves, cuando cierra a las 9pm.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Para recorrer el Gran Salón, la Rotonda Bill Reid, las Galerías Multiversity y los postes y casas del exterior, reserve entre 2 y 3 horas. Si después piensa ir a pie al Jardín Conmemorativo Nitobe o bajar a Wreck Beach, necesitará más tiempo.
   - q: ¿Qué más hay cerca, dentro del campus de la UBC?
@@ -55,7 +55,7 @@ Al tratarse de un lugar muy concurrido, disfrutar de la sala casi en solitario d
 - **Jueves:** cierra a las 9pm, y de 5pm a 6pm se abre otra franja de calma.
 - **Fines de semana:** mejor evitar el tramo de 1pm a 4pm, cuando las galerías están a rebosar.
 
-Los lunes permanece cerrado. El resto de la semana abre de 10am a 5pm, con el cierre más tardío de los jueves. Como el horario varía a lo largo del año y en días festivos, consulte en la web oficial el calendario del mes; allí figuran también los precios de las entradas.
+Del 15 de octubre al 15 de mayo permanece cerrado los lunes. El resto de la semana abre de 10am a 5pm, con el cierre más tardío de los jueves. El horario puede variar en días festivos, así que consulte la web oficial antes de ir. Allí figuran también los precios de las entradas.
 
 Buena parte de las piezas no son reliquias, sino bienes culturales de comunidades vivas. En algunas vitrinas no se permite fotografiar, así que lea los avisos de cada una. Tampoco está permitido el flash. En las Galerías Multiversity, abra los cajones con suavidad y cierre cada uno antes de abrir el siguiente.
 

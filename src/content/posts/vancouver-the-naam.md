@@ -69,6 +69,7 @@ faq:
     a: Kitsilano Beach and Kits Pool are about a 15–20 minute walk away, and Jericho Beach is roughly 25 minutes west on foot. West 4th Avenue itself is lined with shops and cafés.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## West 4th, since 1968
@@ -90,7 +91,7 @@ Menus get revised over time, so check the current one when you sit down. Portion
 
 ## Art on the walls, music after dark
 
-The editorial line on The Naam is simple. It's a casual place with local art, a garden patio and live music every night. Inside, there are wooden tables and walls hung with work by local artists, so it feels more like a neighbourhood living room than a dining room.
+The Naam is a casual place with local art, a garden patio and live music every night. Inside, there are wooden tables and walls hung with work by local artists, so it feels more like a neighbourhood living room than a dining room.
 
 Out back, the garden patio is where people head in the warmer months. Then there's the nightly music. Plan on a solo guitarist or a small acoustic act more than a full band. Dinner turns into a slow evening if you let it.
 

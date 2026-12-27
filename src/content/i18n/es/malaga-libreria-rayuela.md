@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: malaga-libreria-rayuela
-srcHash: 'a9a19aaa5aec'
+srcHash: 'd91c94e8644b'
 title: 'Librería Rayuela: guía de viaje de Málaga (4.7★)'
 description: En la calle Cárcer 1, en pleno centro histórico de Málaga (Distrito Centro), se encuentra la Librería Rayuela, una librería independiente muy bien valorada por quienes la descubren y situada a pocos pasos de los principales monumentos.
 quickAnswer: En la calle Cárcer 1, en pleno centro histórico de Málaga (Distrito Centro), se encuentra la Librería Rayuela, una librería independiente muy bien valorada por quienes la descubren y situada a pocos pasos de los principales monumentos. Su horario es de 10:00 a 20:00 de lunes a viernes y de 10:00 a 14:00 los sábados; los domingos permanece cerrada. Calcule entre 20 y 45 minutos de visita y, si quiere disponer de todo el día para curiosear, vaya entre semana.
@@ -41,7 +41,7 @@ Pregunte al personal por los títulos, las secciones o las actividades que le in
 
 Lo que con más probabilidad puede pillarle desprevenido es el horario. Rayuela abre de lunes a viernes de 10:00 a 20:00 de forma ininterrumpida. Al no cerrar a mediodía, resulta una buena opción para las horas centrales y más calurosas del día, cuando mucha gente busca refugio bajo techo de todos modos.
 
-El sábado la jornada es corta: solo de 10:00 a 14:00. Si ese es su único día libre, vaya por la mañana, ya que a media tarde encontrará la puerta cerrada. Los domingos no abre. Estos horarios pueden cambiar, de modo que consulte Google o los canales de la propia librería antes de desplazarse expresamente.
+El sábado la jornada es corta: solo de 10:00 a 14:00. Si ese es su único día libre, vaya por la mañana, ya que a media tarde encontrará la puerta cerrada. Los domingos no abre. Estos horarios pueden cambiar, de modo que consulte los canales de la propia librería antes de desplazarse expresamente.
 
 ## Cómo llegar a la calle Cárcer
 

@@ -56,7 +56,7 @@ place:
 tags:
   - "canberra"
   - "night view"
-quickAnswer: "Red Hill Lookout sits on the summit of Red Hill in Canberra's inner south, just south of Parliament House, with a sealed road and car park almost at the top. On weekends the quietest window is usually 7am–8am, and it stays busy from 8am–10pm. Plan on 30–60 minutes for the view, or half a day if you walk up through the nature reserve."
+quickAnswer: Red Hill Lookout sits on the summit of Red Hill in Canberra's inner south, just south of Parliament House, with a sealed road and car park almost at the top. On weekends the quietest window is usually 7am–8am, and it stays busy from 8am–10pm. Plan on 30–60 minutes for the view, or 2–3 hours if you walk up and back through the nature reserve.
 faq:
   - q: "How do I get to Red Hill Lookout?"
     a: "Drive up Red Hill Drive, which leaves Mugga Way in the suburb of Red Hill and ends at a summit car park. You can also walk up through Red Hill Nature Reserve on several tracks, including a section of the Canberra Centenary Trail."
@@ -70,6 +70,7 @@ faq:
     a: "The Manuka and Kingston shopping areas are a short drive downhill for food and coffee. Parliament House is just north, and Mount Ainslie Lookout makes a good second viewpoint from the opposite side of the city."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A city laid out like a drawing
@@ -112,7 +113,7 @@ Canberrans treat Red Hill as a backyard hill, not a sight. It's a workout first 
 - **Watch for kangaroos on the road** when you drive at dawn or dusk. That's when they cross.
 - **Take your rubbish down with you.** This is a nature reserve, not a park with staff clearing up.
 
-Google lists the lookout as open 24 hours. Road access and conditions can still change, so check the signs at the bottom of Red Hill Drive, especially after dark.
+Road access and conditions can change, so check the signs at the bottom of Red Hill Drive, especially after dark.
 
 ## When the light is best
 

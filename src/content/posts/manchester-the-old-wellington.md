@@ -52,14 +52,14 @@ faq:
   - q: Is The Old Wellington really Tudor?
     a: Yes. The timber frame dates from around 1552. The building was moved to Shambles Square in 1999, after the 1996 IRA bomb, and it is Manchester's oldest timber-framed building.
   - q: What are the opening hours?
-    a: It opens at 10am every day. It closes at 11pm Monday to Thursday, at midnight on Friday and Saturday, and at 10:30pm on Sunday. Check Google or the pub before you go, because hours can change.
+    a: It opens at 10am every day. It closes at 11pm Monday to Thursday, at midnight on Friday and Saturday, and at 10:30pm on Sunday. Check with the pub before you go, because hours can change.
   - q: Do I need to book, and how do I order?
     a: 'It is a walk-in pub. Drinks are ordered at the bar, and food usually is too: give your table number when you order. It gets very busy on weekend evenings, so arrive earlier in the day if you want a seat.'
   - q: What else is nearby?
     a: Manchester Cathedral is next door. Chetham's Library, the National Football Museum and the Corn Exchange are all within a few minutes' walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-15'
+updatedDate: '2026-12-27'
 ---
 
 ## Black beams among the glass
@@ -80,7 +80,7 @@ This is not a quiet local's secret. It is one of the city's most-reviewed pubs a
 
 - **Order at the bar.** As in most British pubs, there is no table service for drinks. Food is usually ordered at the bar too: give your table number when you do.
 - **No tip is expected for drinks.** Card and contactless are standard.
-- **Ask what's on cask.** The handpumps on the bar are the real ales. Bar staff will usually let you taste one before you commit.
+- **Ask what's on cask.** The handpumps on the bar dispense the real ales. Bar staff will usually let you taste one before you commit.
 - **Bring ID if you look young.** UK pubs check under the Challenge 25 policy.
 - **Go early to get a seat.** It opens at 10am every day. A late-morning or early-afternoon visit usually beats the after-work rush and the weekend evenings, when the square fills shoulder to shoulder.
 - **Watch for matchdays and December.** Football crowds and the Christmas markets around Exchange Square and Cathedral Gardens both pack the area.
@@ -102,4 +102,4 @@ An hour is enough for a pint and a look around. Allow two if you're eating. Pair
 - **The National Football Museum**, in the glass Urbis building
 - **The Corn Exchange**, now restaurants under a domed roof
 
-Fill in the rest with a drink at Sinclair's across the square.
+Fill in the rest with a drink at Sinclair's next door.

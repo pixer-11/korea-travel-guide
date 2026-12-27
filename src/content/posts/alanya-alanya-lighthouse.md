@@ -48,7 +48,7 @@ faq:
   - q: How do I get to Alanya Lighthouse?
     a: Walk the coastal road around the western base of the castle peninsula, starting near Damlataş Cave at the end of Cleopatra Beach. It's flat and paved. Taxis and dolmuş minibuses run to the Damlataş area if you want a shorter walk.
   - q: What are the opening hours?
-    a: It's listed as open 9am–5pm every day. Hours can change with the season, so check Google or ask locally before you go.
+    a: It usually opens 9am–5pm. Hours can change with the season, so ask locally before you go.
   - q: How long should I spend there?
     a: About an hour covers the walk from Damlataş, time on the rocks and the return. If you add Damlataş Cave and the castle, make it half a day.
   - q: What is the best time of day to visit?
@@ -57,7 +57,7 @@ faq:
     a: Damlataş Cave and Cleopatra Beach are at the start of the walk, and Alanya Castle sits on the ridge above. Kızılkule and the harbour are on the peninsula's east side, and boat trips from there pass the sea caves on the headland.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-06'
+updatedDate: '2026-12-27'
 ---
 
 ## Where the peninsula runs out
@@ -86,15 +86,15 @@ Don't expect a grand monument. The tower is compact, and the attraction is the s
 
 The rocks are sharp and uneven, and they get slippery near the waterline. Sandals with grip are better than flip-flops if you plan to scramble down for photos. There's little shade at the point, so carry water from town.
 
-Google lists the site as a museum-type venue with set hours. Whether anything inside is open on a given day is worth confirming locally, rather than counting on it.
+Don't count on anything inside being open. Ask locally on the day.
 
 ## Timing your visit
 
-Alanya Lighthouse is listed as open 9am–5pm every day of the week. Hours at sites like this can shift with the season, so check locally or on Google before you set out.
+Alanya Lighthouse usually opens 9am–5pm. Hours at sites like this can shift with the season, so check locally before you set out.
 
 Morning is the smart choice in summer. The walk out is fully exposed, and the rock holds heat by the afternoon. Arriving soon after 9am usually beats the people who come after a beach morning.
 
-Spring and autumn are the most comfortable months for the walk. The sea is still warm and the light is softer on the cliffs.
+Spring and autumn are the most comfortable seasons for the walk. The sea is still warm and the light is softer on the cliffs.
 
 ## Making the walk part of a longer day
 

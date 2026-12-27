@@ -80,14 +80,14 @@ faq:
       on Labouchere Road.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-29'
+updatedDate: '2026-12-27'
 ---
 
 Stand at the edge of the grass and the whole of central Perth sits in front of you, low and wide across the water. The towers of the CBD line the far bank. Between you and them runs the Swan River, which the Whadjuk Noongar people call Derbarl Yerrigan. Mindeerup puts you on the South Perth side of that view, and it's the side most visitors never cross over to.
 
 ## What Mindeerup is
 
-It's a named foreshore attraction, not a building. Google lists Mindeerup as a tourist attraction on South Perth Esplanade, and it's open at every hour of every day. There's no gate, no ticket window and no closing time to plan around.
+It's a named foreshore attraction, not a building. Mindeerup is on South Perth Esplanade, and it's open at every hour of every day. There's no gate, no ticket window and no closing time to plan around.
 
 The name fits the pattern of Noongar place names, where the "-up" ending, as in Joondalup or Nannup, usually marks a place. Any interpretive signs on site will tell you what the name means and why it was chosen. Read those rather than trusting a guidebook's paraphrase.
 

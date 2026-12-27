@@ -63,7 +63,7 @@ faq:
     a: Taipa Village, with its lanes around Rua do Cunha and the Taipa Houses-Museum, is just to the north. Coloane village and Hac Sa beach are a short taxi ride south, and the LRT takes you from Lotus station to Hengqin station at the port.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-26'
+updatedDate: '2026-12-27'
 ---
 
 Stand on the footbridge over Estrada do Istmo after sunset and turn slowly. On one side, a half-scale Eiffel Tower is lit gold. Behind you, a full-size replica of Big Ben glows in front of The Londoner. Across the road, the steel lattice of Morpheus has a hole cut through its middle. None of this land existed a generation ago, and the buildings seem to know it.
@@ -97,9 +97,9 @@ You can't see everything in one night, so pick three or four.
 
 ## After dark on Estrada do Istmo
 
-The strip makes most sense at night. The editorial line on the place says it plainly: huge hotel casinos, illuminated, lining one buzzing road. Daytime shows you concrete and car parks; after sunset every façade becomes a light display.
+The strip makes most sense at night, when huge hotel casinos light up along one buzzing road. Daytime shows you concrete and car parks; after sunset every façade becomes a light display.
 
-Time it like this. Arrive in the late afternoon and eat inside one of the resorts. Then head up to the Parisian's tower deck or a footbridge as the lights come on. Because the strip runs 24 hours, nothing closes on you. The malls and restaurants keep their own hours, so check those before you head out.
+Time it like this. Arrive in the late afternoon and eat inside one of the resorts. Then head up to the Parisian's tower deck or a footbridge as the lights come on. The strip itself never closes, but the malls and restaurants keep their own hours, so check those before you head out.
 
 Footbridges and covered walkways link several resorts. Using them means you can cross from The Venetian to The Parisian to The Londoner without dealing with traffic. In the humid summer months, that air-conditioned route matters more than any map.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: franz-josef-minnehaha-walk
-srcHash: '58b9fe697c00'
+srcHash: 'd0f8c27d1fb5'
 title: 'Minnehaha Walk: guía de viaje de Franz Josef (4.8★)'
 description: 'A las afueras del pueblo de Fox Glacier, unos 25 minutos en coche al sur de Franz Josef por la State Highway 6, este breve circuito por la selva templada es famoso por los gusanos luminosos que brillan de noche en las orillas de su arroyo. 4.8★ (235 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: A las afueras del pueblo de Fox Glacier, unos 25 minutos en coche al sur de Franz Josef por la State Highway 6, el Minnehaha Walk es un breve circuito por la selva templada famoso por los gusanos luminosos que brillan de noche en las orillas de su arroyo. Recorrerlo lleva unos 20 minutos. Los fines de semana, la franja más tranquila suele ser entre las 9pm y las 10pm, que coincide además con el mejor momento para ver los gusanos luminosos.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Se pueden ver gusanos luminosos en el Minnehaha Walk?
     a: Sí. Habitan en las orillas del arroyo que discurre junto al sendero y se dejan ver cuando ha oscurecido por completo. Apague la linterna, no use el flash y no toque los hilos.
   - q: ¿Qué otros lugares hay cerca del Minnehaha Walk?
-    a: A pocos kilómetros al oeste del pueblo de Fox Glacier se encuentra el lago Matheson (Lake Matheson). El Fox Glacier Valley Walk parte del final de la Glacier Access Road. Las caminatas al glaciar de Franz Josef quedan a unos 25 minutos hacia el norte.
+    a: A pocos kilómetros al oeste del pueblo de Fox Glacier se encuentra el lago Matheson (Lake Matheson). El Fox Glacier South Side Walkway, que lleva a los miradores del glaciar, comienza a unos 2 km al sur del pueblo. Las caminatas al glaciar de Franz Josef quedan a unos 25 minutos hacia el norte.
 ---
 
 ## Un circuito por la selva a las puertas del pueblo
@@ -46,12 +46,12 @@ Los fines de semana, la franja más tranquila suele ser entre las 9pm y las 10pm
 
 Por carretera, Fox Glacier está a unos 23 km al sur de Franz Josef: aproximadamente 25 minutos de coche por los tramos de montaña, llenos de curvas, de la State Highway 6. Si está cansado, no haga el trayecto de vuelta de noche; mucha gente pasa una noche en Fox para hacer el paseo nocturno con calma.
 
-Según la información publicada, el sendero está abierto las 24 horas. Aun así, los temporales de la Costa Oeste obligan a veces a cerrar caminos, por lo que, tras lluvias intensas, conviene consultar la web del Departamento de Conservación (Department of Conservation, DOC) o la oficina de información turística de Fox Glacier antes de salir.
+El sendero no tiene puerta de acceso, así que puede recorrerlo a cualquier hora. Aun así, los temporales de la Costa Oeste obligan a veces a cerrar caminos, por lo que, tras lluvias intensas, conviene consultar la web del Departamento de Conservación (Department of Conservation, DOC) o la oficina de información turística de Fox Glacier antes de salir.
 
 Buenas combinaciones en los alrededores:
 
 - **El lago Matheson (Lake Matheson)**, a pocos kilómetros al oeste del pueblo, donde en las mañanas sin viento se reflejan como en un espejo el Aoraki/monte Cook y el monte Tasman.
-- **El Fox Glacier Valley Walk**, al final de la Glacier Access Road, con vistas del valle sembrado de grava que sube hacia el hielo.
+- **El Fox Glacier South Side Walkway**, con salida desde un aparcamiento en la State Highway 6, a unos 2 km al sur del pueblo. Lleva a los miradores del glaciar y se tarda unas dos horas en ir y volver a pie.
 - **El Franz Josef Glacier Valley Walk** y los túneles de Tatare (Tatare Tunnels), si su base está en Franz Josef.
 
 Un buen plan para el día: el lago Matheson al amanecer, el valle del glaciar a mediodía, la cena en el pueblo de Fox y, cuando ya sea noche cerrada, el Minnehaha Walk.

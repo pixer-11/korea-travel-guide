@@ -72,18 +72,18 @@ faq:
       Gyeongpo Beach is a 5–10 minute walk away, and Ojukheon House, the
       historic home linked to scholar Yi I, is a short ride from the lake.
 aiGenerated: true
-updatedDate: '2026-12-04'
+updatedDate: '2026-12-27'
 ---
 
 ## Why go
 
-Gyeongpo Lake is a shallow, brackish lagoon separated from the East Sea by a narrow strip of sand, and it's one of Gangneung's signature landscapes. The kind of place old paintings and poems were written about. The lake draws migratory birds in cooler months, and its flat banks are lined with pine trees, flower beds, and a paved path that makes it one of the easiest lakes in Korea to walk around fully.
+Gyeongpo Lake is a shallow, brackish lagoon separated from the East Sea by a narrow strip of sand, and it's one of Gangneung's signature landscapes. It's the kind of place that inspired old paintings and poems. The lake draws migratory birds in cooler months, and its flat banks are lined with pine trees, flower beds, and a paved path that makes it one of the easiest lakes in Korea to walk around fully.
 
 With a 4.4 rating from nearly 600 reviews, it's a reliable, well-loved stop rather than an obscure detour. Expect other visitors, especially at sunset.
 
 ## Getting there
 
-Gyeongpo Lake sits in Jeo-dong, about 6km northeast of Gangneung Station (the KTX terminus since the line opened in 2018). From the station, city buses (numbers such as 202, 300, or 302 have historically served the Gyeongpo area, confirm the current route at the station or with a taxi driver, since numbering shifts occasionally) take about 20–25 minutes. A taxi runs roughly 15 minutes and is inexpensive enough that groups often split one rather than wait for a bus.
+Gyeongpo Lake sits in Jeo-dong, about 6km northeast of Gangneung Station (the KTX terminus since the line opened in 2018). City buses take about 20–25 minutes from the station. Numbers 202, 300 and 302 have served the Gyeongpo area, but routes are sometimes renumbered, so confirm at the station. A taxi runs roughly 15 minutes and is inexpensive enough that groups often split one rather than wait for a bus.
 
 If you're coming from Gyeongpo Beach, the lake is a 5–10 minute walk inland. Many visitors do both in one outing.
 
@@ -95,7 +95,7 @@ Nearby, Heojun and Heo Nanseolheon memorial sites and small gardens commemorate 
 
 ## When to go
 
-Sunrise and sunset are the standout times, the lake's flat, open water reflects color especially well at dusk, and the editorial consensus on this spot centers on sunset views. Early morning (before 8am) is quietest and best for birdwatching and photos without crowds. Cherry blossom season (late March–early April) and the crisp days of October–November (migratory bird season, fall foliage) are the two peak windows; summer is green and pleasant but busier due to nearby beach tourism.
+Sunrise and sunset are the standout times, and sunset above all, because the lake's flat, open water reflects color especially well at dusk. Early morning (before 8am) is quietest and best for birdwatching and photos without crowds. Cherry blossom season (late March–early April) and the crisp days of October–November (migratory bird season, fall foliage) are the two peak windows; summer is green and pleasant but busier due to nearby beach tourism.
 
 The loop is doable year-round since it's flat and mostly paved, though winter wind off the sea can be sharp.
 

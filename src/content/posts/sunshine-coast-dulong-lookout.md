@@ -50,6 +50,7 @@ faq:
     a: "Don't count on any. It's a small roadside viewpoint, so bring your own water or coffee from Nambour or Mapleton and take your rubbish away with you."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A ridge-top window facing the sea
@@ -66,7 +67,7 @@ That leaves a spot where you can usually park, step out and have the view mostly
 
 ## Driving up Dulong Road
 
-You need a car for this one. Dulong Road climbs off the Nambour–Mapleton Road, and the drive up from Nambour takes roughly 15 minutes through steep, winding country. Coming the other way, Mapleton village is a few minutes beyond the lookout.
+You need a car for this one. Dulong Road climbs off the Nambour–Mapleton Road, and the drive up from Nambour takes roughly 15 minutes through steep, winding country. Continuing from the lookout, you'll reach Mapleton village in a few minutes.
 
 A few things to know about the road:
 
@@ -74,7 +75,7 @@ A few things to know about the road:
 - **Parking is limited.** Pull fully off the road surface so you're not blocking traffic on a bend.
 - **Mobile coverage can drop.** Load your map before you leave Nambour.
 
-Google lists it as open 24 hours. In practice it's an open roadside area with no gate, but there's no lighting either, so after dark you're on your own.
+It's open at all hours. In practice it's an open roadside area with no gate, but there's no lighting either, so after dark you're on your own.
 
 ## Chasing the light
 

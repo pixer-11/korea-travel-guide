@@ -62,6 +62,7 @@ faq:
     a: The Okayama Orient Museum is next door, and the Hayashibara Museum of Art is a short walk away. Okayama Castle and Kōrakuen garden are just to the east, so all of them fit in one day.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A gallery that collects its own prefecture
@@ -86,7 +87,7 @@ If one work is the reason you are coming, check the museum's official site for t
 
 ## Reading the exhibition calendar
 
-Two kinds of show run here. Collection exhibitions draw on the museum's own holdings. Special exhibitions bring in loans and touring shows, and the editorial line runs across Western and Japanese art.
+Two kinds of show run here. Collection exhibitions draw on the museum's own holdings. Special exhibitions bring in loans and touring shows, and they range across Western and Japanese art.
 
 The two are usually ticketed separately. The current charges are posted at the entrance and on the official site. Special exhibitions are what fill the building, so it is worth knowing which one is on before you go. The museum also runs guided tours and craft workshops. Schedules and sign-up details are listed with each exhibition, and many sessions are in Japanese.
 

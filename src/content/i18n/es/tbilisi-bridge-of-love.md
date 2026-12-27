@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: tbilisi-bridge-of-love
-srcHash: 'b2edaff02b03'
+srcHash: '6993470deb40'
 title: 'Puente del Amor (Bridge Of Love): guía de viaje de Tiflis (4.5★)'
 description: En el 31 Abano St, dentro de Abanotubani, el barrio de los baños de azufre del casco antiguo de Tiflis, se encuentra el Puente del Amor. Tiene una valoración de 4.5★ con 565 reseñas. Aquí encontrará la opinión de los visitantes, el horario y consejos prácticos.
-quickAnswer: El Puente del Amor (Bridge Of Love) está en el 31 Abano St, en Abanotubani, el barrio de los baños de azufre del casco antiguo de Tiflis. Se trata de una pequeña pasarela peatonal sobre el arroyo que recorre el desfiladero de Leghvtakhevi. Según Google, permanece abierto las 24 horas, y basta con 15–20 minutos para verlo. Lo más recomendable es combinar la visita con los baños, la cascada del desfiladero y la subida a pie hasta la estatua de la Madre de Georgia, en lo alto de la cresta. La fortaleza de Narikala está cerrada por restauración.
+quickAnswer: El Puente del Amor (Bridge Of Love) está en el 31 Abano St, en Abanotubani, el barrio de los baños de azufre del casco antiguo de Tiflis. Se trata de una pequeña pasarela peatonal sobre el arroyo que recorre el desfiladero de Leghvtakhevi. Se puede cruzar a cualquier hora y bastan 10 minutos para visitar el puente en sí. Lo más recomendable es combinar la visita con los baños, la cascada del desfiladero y la subida a pie hasta la estatua de la Madre de Georgia, en lo alto de la cresta. La fortaleza de Narikala está cerrada por restauración.
 faq:
   - q: ¿Dónde se encuentra exactamente el Puente del Amor de Tiflis?
     a: Está en el 31 Abano St, en Abanotubani, el barrio de los baños de azufre de Tiflis. El puente salva el arroyo que sale del desfiladero de Leghvtakhevi, muy cerca de Chreli Abano (baños Orbeliani) y a pocos minutos a pie de Meidan.
   - q: ¿Cuál es la estación de metro más cercana?
     a: La de Avlabari (línea 1), a unos 15 minutos andando cruzando el puente de Metekhi. Desde Plaza de la Libertad (línea 1) hay unos 20 minutos a pie, cuesta abajo por el casco antiguo.
   - q: ¿Se puede visitar de noche?
-    a: Sí. Al tratarse de una pasarela pública, Google indica que está abierta las 24 horas. Merece la pena acercarse a última hora de la tarde para ver las cúpulas de los baños iluminadas.
+    a: Sí. Es una pasarela pública abierta de día y de noche. Merece la pena acercarse a última hora de la tarde para ver las cúpulas de los baños iluminadas.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: El puente se ve en unos 10 minutos. Si añade la cascada, la mezquita Juma y la subida a la estatua de la Madre de Georgia, necesitará entre dos y tres horas.
   - q: ¿Venden candados en el puente?
@@ -38,7 +38,7 @@ El empedrado es irregular y, cerca de la cascada, las salpicaduras vuelven resba
 
 ## Cómo dejar un candado sin complicaciones
 
-El puente es de acceso público y gratuito, y Google indica que está abierto las 24 horas. No hace falta reservar ni hay colas: basta con cruzarlo.
+El puente es de acceso público y gratuito, y se puede cruzar a cualquier hora. No hace falta reservar ni hay colas: basta con cruzarlo.
 
 - **Lleve su propio candado.** Los encontrará en las ferreterías ambulantes y las tiendas de recuerdos del casco antiguo. No espere que haya alguien vendiéndolos en el puente.
 - **Si pregunta por el camino, utilice el nombre georgiano.** En georgiano se llama *siq'varulis khidi* (სიყვარულის ხიდი). Aun así, casi todos los vecinos le orientarán sin más hacia «Abanotubani».

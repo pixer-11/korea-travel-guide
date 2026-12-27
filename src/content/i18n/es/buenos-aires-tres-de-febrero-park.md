@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: buenos-aires-tres-de-febrero-park
-srcHash: 'a5b090af3b92'
+srcHash: 'd3d2dfe2aac9'
 title: 'Parque Tres de Febrero: guía de viaje de Buenos Aires (4.7★)'
 description: En pleno barrio de Palermo, el Parque Tres de Febrero, conocido popularmente como los Bosques de Palermo, es el mayor parque paisajístico de Buenos Aires. Con una valoración de 4.7★ (40,213 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
-quickAnswer: Conocido popularmente como los Bosques de Palermo, el Parque Tres de Febrero es el mayor parque paisajístico de Buenos Aires y se encuentra en el barrio de Palermo. Entre sus atractivos figuran unos lagos con botes a pedal, el jardín de rosas del Rosedal y el Planetario Galileo Galilei. Según Google, cierra los lunes y abre de martes a domingo de 8am–8pm. Como los fines de semana se llena de 1pm–8pm, conviene ir entre semana o, si va en sábado o domingo, antes de la 1pm.
+quickAnswer: Conocido popularmente como los Bosques de Palermo, el Parque Tres de Febrero es el mayor parque paisajístico de Buenos Aires y se encuentra en el barrio de Palermo. Entre sus atractivos figuran unos lagos con botes a pedal, el jardín de rosas del Rosedal y el Planetario Galileo Galilei. El parque abre todos los días, pero el Rosedal cierra los lunes. Como los fines de semana se llena de 1pm a 8pm, conviene ir de martes a viernes o, si va en sábado o domingo, antes de la 1pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Parque Tres de Febrero?
-    a: La mayor afluencia prevista se da los fines de semana de 1pm–8pm, así que conviene evitar esa franja. Entre semana, o un sábado o domingo por la mañana poco después de la apertura de las 8am, el ambiente es mucho más tranquilo.
+    a: La mayor afluencia prevista se da los fines de semana de 1pm–8pm, así que conviene evitar esa franja. Entre semana y los sábados y domingos por la mañana, el ambiente es mucho más tranquilo.
   - q: ¿Abre el parque los lunes?
-    a: Google indica que los lunes permanece cerrado. De martes a domingo figura un horario de 8am–8pm. Como varía según la temporada, consulte la web del Gobierno de la Ciudad antes de ir.
+    a: Sí. Puede pasear por los lagos y las zonas de césped cualquier día de la semana. Los lunes solo cierra el Rosedal, el jardín de rosas rodeado por una valla. De martes a domingo abre a las 8am y cierra a las 6pm en invierno y a las 8pm en verano.
   - q: ¿Cómo se llega al Parque Tres de Febrero en Subte?
     a: Tome la línea D hasta Plaza Italia. Desde allí, suba a pie por la Av. Sarmiento dejando atrás el Ecoparque y el planetario; en unos 15–20 minutos llegará a los lagos y al Rosedal.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -56,7 +56,7 @@ Numerosas líneas de colectivo recorren la Av. del Libertador y la Av. Sarmiento
 
 ## Cómo esquivar las aglomeraciones del fin de semana
 
-El parque se llena de verdad los fines de semana. Si puede, evite el sábado y el domingo entre la 1pm y las 8pm, cuando el césped, el alquiler de botes y los senderos del Rosedal están más concurridos. Entre semana, o un sábado o domingo a primera hora, poco después de la apertura de las 8am, tendrá mucho más espacio en el puente.
+El parque se llena de verdad los fines de semana. Si puede, evite el sábado y el domingo entre la 1pm y las 8pm, cuando el césped, el alquiler de botes y los senderos del Rosedal están más concurridos. De martes a viernes o un sábado o domingo por la mañana tendrá mucho más espacio en el puente.
 
 Los fines de semana suelen cerrarse al tráfico las calles que rodean los lagos. Los ciclistas salen ganando, pero circulan muchísimas ruedas, de modo que quienes vayan a pie harán bien en mantenerse por los senderos interiores.
 
@@ -66,4 +66,4 @@ Lleve una manta y algo para compartir. Los argentinos se instalan en grupo sobre
 
 En los quioscos y puestos ambulantes del fin de semana se suele pagar en efectivo. Lleve billetes pequeños y pesos para los botes y los tentempiés. En el propio parque no se dejan propinas.
 
-Preste atención al horario. Según Google, el parque cierra los lunes, lo que normalmente se refiere a las puertas del Rosedal, y abre de martes a domingo de 8am–8pm. Como los horarios varían según la temporada y en torno a los días festivos, consulte en la web del Gobierno de la Ciudad de Buenos Aires los de este mes antes de ir.
+Preste atención al horario. El parque en sí abre todos los días, pero las puertas del Rosedal permanecen cerradas los lunes. De martes a domingo, el jardín de rosas abre de 8am a 6pm en invierno y de 8am a 8pm en verano.

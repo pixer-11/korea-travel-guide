@@ -63,27 +63,28 @@ place:
 tags:
   - "heidelberg"
   - "street food"
-quickAnswer: "Kulturbrauerei Heidelberg is a hotel with its own brewery, restaurant and beer-garden pub on Leyergasse in Heidelberg's Altstadt, a few minutes' walk from the Alte Brücke. It opens at noon daily and closes at 11pm, except Sundays when it shuts at 9pm. On weekends it's busy from 1pm to 11pm, and the forecast flags no standout quiet hour, so arrive at the noon opening, before the busy stretch."
+quickAnswer: Kulturbrauerei Heidelberg is a hotel with its own brewery, restaurant and beer-garden pub on Leyergasse in Heidelberg's Altstadt, a few minutes' walk from the Alte Brücke. It opens at noon daily and closes at 11pm, except Sundays when it shuts at 9pm. On weekends it's busy from 1pm until closing, so arrive at the noon opening, before the busy stretch.
 faq:
-  - q: "Where exactly is Kulturbrauerei Heidelberg?"
-    a: "At Leyergasse 6, 69117 Heidelberg-Altstadt, in the Old Town. The Alte Brücke and the Kornmarkt Bergbahn station are a short walk away."
-  - q: "When is the quietest time to visit?"
-    a: "On weekends, the forecast flags no standout quiet hour, so arrive at the noon opening, before the busy stretch. Avoid weekend afternoons and evenings from 1pm to 11pm (to the 9pm close on Sundays), when it's at its busiest."
-  - q: "What are the opening hours?"
-    a: "Monday to Saturday it's open 12:00 to 11:00 PM. On Sunday it's open 12:00 to 9:00 PM."
-  - q: "Do I need a reservation?"
-    a: "For weekend meals it's sensible, because it's busy from 1pm through to 11pm on Saturdays and Sundays. On weekdays, walk-ins are more realistic."
-  - q: "What else is nearby?"
-    a: "The Alte Brücke over the Neckar, the Heiliggeistkirche and Marktplatz are all nearby. So is the Bergbahn funicular up to Heidelberg Castle, which leaves from Kornmarkt."
+  - q: Where exactly is Kulturbrauerei Heidelberg?
+    a: At Leyergasse 6, 69117 Heidelberg-Altstadt, in the Old Town. The Alte Brücke and the Kornmarkt Bergbahn station are a short walk away.
+  - q: When is the quietest time to visit?
+    a: On weekends, the forecast flags no standout quiet hour, so arrive at the noon opening, before the busy stretch. Avoid weekend afternoons and evenings from 1pm to 11pm (to the 9pm close on Sundays), when it's at its busiest.
+  - q: What are the opening hours?
+    a: Monday to Saturday it's open 12:00 to 11:00 PM. On Sunday it's open 12:00 to 9:00 PM.
+  - q: Do I need a reservation?
+    a: For weekend meals it's sensible, because it's busy from 1pm until 11pm on Saturdays and 9pm on Sundays. On weekdays, walk-ins are more realistic.
+  - q: What else is nearby?
+    a: The Alte Brücke over the Neckar, the Heiliggeistkirche and Marktplatz are all nearby. So is the Bergbahn funicular up to Heidelberg Castle, which leaves from Kornmarkt.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## Beer brewed on site, on a side street
 
-Leyergasse 6 is a short lane running off the Old Town's main tourist axis. The Kulturbrauerei is several things at once: a hotel, a restaurant, a pub, a beer garden and a working brewery. That means the beer in your glass was brewed in the same building.
+Leyergasse is a short lane running off the Old Town's main tourist axis. The Kulturbrauerei is several things at once: a hotel, a restaurant, a pub, a beer garden and a working brewery. That means the beer in your glass was brewed in the same building.
 
-It has a big following on Google and steady ratings. It's a well-known Altstadt address, so don't expect a secret. Visitors and Heidelbergers share the long tables.
+It has a big following and steady ratings. It's a well-known Altstadt address, so don't expect a secret. Visitors and Heidelbergers share the long tables.
 
 ## Finding Leyergasse
 
@@ -99,7 +100,7 @@ Coming from Heidelberg Hauptbahnhof, take a bus to the Altstadt stops around Rat
 
 The kitchen side opens at 12:00 every day. From Monday to Saturday it stays open until 11pm. Sunday is shorter, with doors shut at 9pm, so plan a Sunday dinner for early evening.
 
-Weekends are crowded from 1pm to 11pm, which covers most of the day. If you want a table without a wait, note that the forecast flags no standout quiet hour on weekends, so arrive at the noon opening, before the busy stretch. On weekdays the forecast flags no standout quiet hour either and marks 6pm to 10pm as busiest, so a weekday visit before 6pm is the simplest way around the crowds.
+Weekends are crowded from 1pm until closing, which covers most of the day. If you want a table without a wait, note that the forecast flags no standout quiet hour on weekends, so arrive at the noon opening, before the busy stretch. On weekdays the forecast flags no standout quiet hour either and marks 6pm to 10pm as busiest, so a weekday visit before 6pm is the simplest way around the crowds.
 
 Give it around 90 minutes for a sit-down meal, or longer if you're staying for a second round in the beer garden.
 

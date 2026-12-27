@@ -71,6 +71,7 @@ faq:
     a: "The Mellado mining district is right around it. Further along the Panorámica is Valenciana, with the Templo de San Cayetano and its mine tours, which pairs well with Rayas in a half-day loop."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 Guanajuato hides from itself. Down in the centre you walk through tunnels and alleys so narrow that the city never fits into a single frame. Climb to the Panorámica, the road that loops around the rim of the valley, and the whole place finally lays itself out below you.
@@ -91,7 +92,7 @@ Walking up is possible but punishing. Guanajuato sits at roughly 2,000 metres, a
 
 ## When to go, and when to stay away
 
-The listing shows the viewpoint open around the clock, as you'd expect from a roadside lookout. Crowds are a different matter. **Weekends from 11am to 11pm are the busy window.** Families, tour vans and couples arrive in waves, and the railing fills up just when you want a clear photo.
+The viewpoint is open at all hours, as you'd expect from a roadside lookout. Crowds are a different matter. **Weekends from 11am to 11pm are the busy window.** Families, tour vans and couples arrive in waves, and the railing fills up just when you want a clear photo.
 
 To have the view mostly to yourself:
 

@@ -74,6 +74,7 @@ faq:
     a: "Dollars are usually accepted this close to the cruise pier, and so are cards. Paying in pesos, or choosing pesos on the card machine, usually gets you a better rate. Plan to tip 10 to 15 percent unless the bill already includes a service charge."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A themed bar on the cruise-pier road
@@ -92,9 +93,9 @@ Cozumel's west coast has one main road. Heading south from the San Miguel waterf
 
 ## What arrives at the table
 
-Google lists it as an American restaurant, so think burgers and bar food more than Yucatecan cooking. With the Margaritaville name, the margarita is the drink most people order. The full menu and current prices are on the menu at the table, so check them there instead of trusting an old list online.
+It's an American restaurant, so think burgers and bar food more than Yucatecan cooking. With the Margaritaville name, the margarita is the drink most people order. The full menu and current prices are on the menu at the table, so check them there instead of trusting an old list online.
 
-Google puts it in its lowest price band. For a branded venue right beside a cruise terminal, that's a fair reason to sit down without worrying about the bill. Reviewers have rated it consistently well across a couple of thousand reviews. That kind of record usually means the place delivers what it promises: easy food, cold drinks and no surprises.
+Prices sit at the low end for a branded venue right beside a cruise terminal, so you can sit down without worrying about the bill. Reviewers have rated it consistently well across a couple of thousand reviews. That kind of record usually means the place delivers what it promises: easy food, cold drinks and no surprises.
 
 If you want cochinita pibil or a marquesita, go to San Miguel's streets in the evening. This place is for an easy, predictable meal between the gangway and the beach.
 

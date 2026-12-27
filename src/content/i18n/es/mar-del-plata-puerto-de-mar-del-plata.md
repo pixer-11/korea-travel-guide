@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mar-del-plata-puerto-de-mar-del-plata
-srcHash: '93c721d1d626'
+srcHash: '3cf2cb56b467'
 title: 'Puerto de Mar del Plata: guía de viaje (4.4★)'
 description: 'En el extremo sur de Mar del Plata, el puerto pesquero en plena actividad reúne la flota amarilla de la Banquina de Pescadores, la colonia de lobos marinos y las cantinas donde se comen rabas. 4.4★ (25,168 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el extremo sur de Mar del Plata se encuentra su puerto pesquero, todavía en plena actividad. Allí se puede contemplar la flota amarilla amarrada en la Banquina de Pescadores, observar la colonia de lobos marinos y comer rabas en las cantinas de mariscos. Es uno de los rincones más visitados de la ciudad, por lo que conviene evitar los fines de semana de pleno verano. Calcule entre dos y tres horas para recorrerlo, ver los lobos marinos y almorzar sin prisas.
@@ -47,7 +47,7 @@ Hay algunas normas que no todo el mundo respeta:
 
 ## Rabas, cornalitos y las cantinas del puerto
 
-Frente al muelle, el Centro Comercial del Puerto y las calles cercanas están repletos de restaurantes de pescados y mariscos. La mayoría son salones amplios y sencillos donde las familias comparten los platos, aunque también hay algunos locales más cuidados. Suele decirse que el puerto está lleno de chiringuitos de mariscos, y la descripción es acertada, si bien hoy casi todos son auténticos restaurantes y no simples casetas.
+Frente al muelle, el Centro Comercial del Puerto y las calles cercanas están repletos de restaurantes de pescados y mariscos. La mayoría son salones amplios y sencillos donde las familias comparten los platos, aunque también hay algunos locales más cuidados.
 
 Qué pedir:
 
@@ -82,7 +82,7 @@ También se puede ir en coche, pero los fines de semana de verano el estacionami
 
 ## A lo largo del día y del año
 
-Según Google, la zona portuaria está abierta las 24 horas, y el muelle es un espacio público. Los restaurantes, las tiendas y los operadores de paseos en barco tienen sus propios horarios, así que consulte los que le interesen antes de organizar la visita.
+La zona portuaria está abierta a todas horas y el muelle es un espacio público. Los restaurantes, las tiendas y los operadores de paseos en barco tienen sus propios horarios, así que consulte los que le interesen antes de organizar la visita.
 
 Las mañanas son el mejor momento para ver los barcos y la actividad del muelle, ya que permiten descubrir la cara pesquera del puerto antes de que la hora del almuerzo lo acapare todo. Los fotógrafos prefieren la luz del atardecer sobre los cascos amarillos, y esas horas son también ideales para ver los lobos marinos antes de una cena temprana.
 

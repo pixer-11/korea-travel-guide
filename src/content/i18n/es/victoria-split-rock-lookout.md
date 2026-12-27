@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: victoria-split-rock-lookout
-srcHash: '69597dd494a5'
+srcHash: '3dc5ecfb3fd1'
 title: 'Split Rock Lookout: guía de viaje desde Victoria (4.7★)'
 description: 'Al norte de Victoria, en el valle de Cowichan, se alza el mirador rocoso de Split Rock Lookout. Valoración de 4.7★ (565 reseñas): opiniones de los visitantes, horario y consejos.'
-quickAnswer: Split Rock Lookout es un mirador rocoso situado en el valle de Cowichan, al norte de Victoria. Se llega en coche por la Transcanadiense (Highway 1), cruzando el Malahat. Según Google, permanece abierto las 24 horas, así que conviene organizar la visita en función de la luz del día y del tiempo. Antes de salir, revise la ruta y el estado de la carretera.
+quickAnswer: Split Rock Lookout es un mirador rocoso situado en el valle de Cowichan, al norte de Victoria. Se llega en coche por la Transcanadiense (Highway 1), cruzando el Malahat. Permanece abierto las 24 horas, así que puede organizar la visita en función de la luz del día y del tiempo. Antes de salir, revise la ruta y el estado de la carretera.
 faq:
   - q: ¿Cómo se llega a Split Rock Lookout desde Victoria?
     a: Salga de Victoria hacia el norte por la Transcanadiense (Highway 1) y cruce el Malahat hasta entrar en el valle de Cowichan. En su aplicación de mapas, busque el mirador por su nombre además de por la dirección (Cowichan Valley, BC V8H 1B7). Descargue antes los mapas sin conexión, porque en las colinas puede perderse la señal.
   - q: ¿Está abierto Split Rock Lookout por la noche?
-    a: Según Google, permanece abierto las 24 horas. No obstante, al tratarse de un mirador sobre roca expuesta, conviene visitarlo con luz natural y consultar antes el pronóstico del tiempo y cualquier aviso local.
+    a: Permanece abierto de día y de noche. No obstante, al tratarse de un mirador sobre roca expuesta, conviene visitarlo con luz natural y consultar antes el pronóstico del tiempo y cualquier aviso local.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Calcule entre 1 y 2 horas en el mirador, más el trayecto de ida y vuelta desde Victoria. Puede combinarlo con otras paradas del valle de Cowichan para completar una jornada entera.
   - q: ¿Qué conviene llevar?
@@ -37,7 +37,7 @@ En el tramo del Malahat hay pendientes pronunciadas y curvas cerradas. Deténgas
 
 ## Cómo elegir la luz y el tiempo
 
-Según Google, el mirador abre las 24 horas todos los días. En la práctica, el verdadero horario lo marca la luz del día: no tiene sentido estar sobre una roca expuesta cuando ya ha anochecido.
+El mirador está abierto todos los días a todas horas. En la práctica, el verdadero horario lo marca la luz del día: no tiene sentido estar sobre una roca expuesta cuando ya ha anochecido.
 
 - **Los días despejados** ofrecen las vistas más amplias. La niebla costera y las nubes bajas pueden asentarse sobre la cresta y ocultar todo lo que queda abajo.
 - **La roca mojada** resbala, sobre todo de noviembre a marzo, cuando cae la mayor parte de la lluvia en la isla.

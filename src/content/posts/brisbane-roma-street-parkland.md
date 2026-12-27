@@ -67,39 +67,21 @@ place:
 tags:
   - brisbane
   - park
-quickAnswer: >-
-  Roma Street Parkland is a free, large subtropical garden on the northern edge
-  of the Brisbane City centre, a short walk from Roma Street Station. Google
-  lists it as open 24 hours, but the gardens look their best in daylight.
-  Weekends between 9am and 9pm are the busiest stretch, so come on a weekday if
-  you want the paths to yourself.
+quickAnswer: Roma Street Parkland is a free, large subtropical garden on the northern edge of the Brisbane City centre, a short walk from Roma Street Station. The main parkland never closes, but the Spectacle Garden and the Rainforest Walk are open only from dawn to dusk. Weekends between 9am and 9pm are the busiest stretch, so come on a weekday if you want the paths to yourself.
 faq:
   - q: How do I get to Roma Street Parkland?
-    a: >-
-      Take a train to Roma Street Station, which sits right beside the park.
-      Queensland Rail City network trains and the Airtrain from Brisbane Airport
-      both stop there. You can also walk up from Queen Street Mall in about
-      10–15 minutes.
+    a: Take a train to Roma Street Station, which sits right beside the park. Queensland Rail City network trains and the Airtrain from Brisbane Airport both stop there. You can also walk up from Queen Street Mall in about 10–15 minutes.
   - q: When is Roma Street Parkland busiest?
-    a: >-
-      Weekends from 9am to 9pm are the busiest time. If you want quieter paths
-      and an easy pick of barbecues and shady spots, go on a weekday.
+    a: Weekends from 9am to 9pm are the busiest time. If you want quieter paths and an easy pick of barbecues and shady spots, go on a weekday.
   - q: Is Roma Street Parkland open at night?
-    a: >-
-      Google lists it as open 24 hours every day. The gardens are the main draw,
-      though, so daylight is the best time to see the planting.
+    a: The main parkland is open 24 hours a day. The Spectacle Garden and the Rainforest Walk are open only from dawn to dusk, so come in daylight to see the planting.
   - q: How long should I spend at Roma Street Parkland?
-    a: >-
-      Allow 1–2 hours to loop through the Spectacle Garden, Fern Gully and the
-      Lake. Stay longer if you're planning a picnic or a barbecue.
+    a: Allow 1–2 hours to loop through the Spectacle Garden, Fern Gully and the Lake. Stay longer if you're planning a picnic or a barbecue.
   - q: Can I have a barbecue or picnic there?
-    a: >-
-      Yes. The park has public barbecue areas and open lawns. The barbecues are
-      shared and first come, first served, so expect a wait on weekends. Clean
-      the plate when you finish.
+    a: Yes. The park has public barbecue areas and open lawns. The barbecues are shared and first come, first served, so expect a wait on weekends. Clean the plate when you finish.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-01'
+updatedDate: '2026-12-27'
 ---
 
 ## A garden built on railway yards
@@ -132,7 +114,7 @@ On foot, it takes about 10–15 minutes to walk from Queen Street Mall up to the
 
 The busiest window is on weekends, from 9am to 9pm. That covers pretty much all of Saturday and Sunday, so if you can, choose a weekday. Weekends are when the barbecues fill up, birthday groups claim the lawns and the playground gets loud.
 
-Google lists the park as open 24 hours, every day of the week. Even so, the planting is the reason to come, and it's best seen in daylight. Brisbane summers are hot and humid. In the warmer months, the morning or late afternoon light is more comfortable for the uphill sections. Allow 1–2 hours for a proper loop, or longer if you're bringing lunch.
+The main parkland is open 24 hours a day. The planting is the reason to come, though, and the Spectacle Garden and the Rainforest Walk are open only from dawn to dusk. Brisbane summers are hot and humid. In the warmer months, the morning or late afternoon light is more comfortable for the uphill sections. Allow 1–2 hours for a proper loop, or longer if you're bringing lunch.
 
 ## Using the park the Brisbane way
 

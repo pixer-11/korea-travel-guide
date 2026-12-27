@@ -72,16 +72,16 @@ faq:
       away (shuttle or bus only) and Banff is about 45 minutes' drive.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-31'
+updatedDate: '2026-12-27'
 ---
 
 ## A hotel built for one view
 
 Every window worth having points west. The Chateau stands at the end of Lake Louise Drive, roughly 4 km uphill from Lake Louise village. Its long façade faces the turquoise lake, with Mount Victoria and Victoria Glacier closing off the far end of the valley.
 
-Canadian Pacific Railway opened a wooden chalet here in 1890 to fill its trains. Most of what you see now went up between 1913 and the mid-1920s, after fire destroyed the old timber wing in 1924. It is a big, heavily visited place. Treat it as a landmark with a lobby, not a quiet retreat.
+Canadian Pacific Railway opened a wooden chalet here in 1890 to fill its trains. Most of what you see now went up between 1913 and the mid-1920s. A fire destroyed the old timber wing in 1924. It is a big, heavily visited place. Treat it as a landmark with a lobby, not a quiet retreat.
 
-The editorial line covers the facilities: several restaurants, an indoor pool, a spa and outdoor activities run from the property.
+Inside you'll find several restaurants, an indoor pool and a spa, and the hotel runs its own outdoor activities.
 
 ## Getting up the hill
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tokyo-tsutaya-books-daikanyama
-srcHash: '1c50988a7df1'
+srcHash: '25309297f317'
 title: 'Tsutaya Books Daikanyama: guía de viaje de Tokio (4.5★)'
 description: 'En Daikanyama (Shibuya), a unos cinco minutos a pie de la estación de Daikanyama de la línea Tokyu Toyoko, Tsutaya Books Daikanyama reúne librería y cafetería en tres edificios. Valoración de 4.5★ (10,041 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En Daikanyama, dentro del distrito de Shibuya, Tsutaya Books Daikanyama ocupa tres edificios donde conviven librería y cafetería. Se llega en unos cinco minutos a pie desde la estación de Daikanyama, en la línea Tokyu Toyoko. El horario es de 9am–10pm. Para recorrer sus estanterías con calma, lo mejor es ir a primera hora, antes de que llegue la multitud de compradores del fin de semana. Reserve entre 1–2 horas para la visita, o algo más si piensa instalarse en la cafetería con un montón de revistas.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo se llega a Tsutaya Books Daikanyama?
     a: 'Desde Shibuya, la estación de Daikanyama queda a una sola parada en la línea Tokyu Toyoko. Al salir, basta con caminar unos cinco minutos por Kyu-Yamate-dori. También puede ir a pie desde la estación de Ebisu (línea JR Yamanote) o desde la de Nakameguro: desde cualquiera de las dos se tarda aproximadamente entre 15–20 minutos.'
   - q: ¿Cuál es el horario?
-    a: Según Google, abre de lunes a domingo de 9:00am a 10:00pm. Como el horario puede variar, conviene consultar la página oficial de T-Site si piensa ir a última hora.
+    a: La librería abre todos los días de 9:00am a 10:00pm. En torno a Año Nuevo tiene un horario reducido, así que conviene consultar la página oficial de T-Site si piensa ir en esas fechas.
   - q: ¿Cuándo hay menos gente?
     a: Quien llega poco después de la apertura de las 9am, cuando la mayoría de las tiendas vecinas siguen cerradas, suele librarse del gentío de las tardes de fin de semana. Una visita entre semana al anochecer es otra alternativa tranquila.
   - q: ¿Cuánto tiempo conviene dedicarle?

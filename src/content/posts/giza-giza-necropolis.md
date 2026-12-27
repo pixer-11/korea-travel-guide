@@ -56,7 +56,7 @@ place:
 tags:
   - giza
   - top attraction
-quickAnswer: Giza Necropolis is on the desert plateau above Al Haram, the Giza district at the far end of Pyramids Road, roughly 15–20 km southwest of central Cairo. It opens at 7am every day, with last entry at 4pm. The first hours are the calmest, until about 9am on weekdays and 10am at weekends. At weekends, try not to arrive between 10am and 2pm, when crowds peak. The main entrance is now the visitor centre on the Fayoum Highway, not the old gate by the Mena House.
+quickAnswer: Giza Necropolis is on the desert plateau above Al Haram, the Giza district at the far end of Pyramids Road, roughly 15–20 km southwest of central Cairo. It usually opens at 7am, with last entry at 4pm. During Ramadan it opens at 8am, with last entry at 3:30pm. The first hours are the calmest, until about 9am on weekdays and 10am at weekends. At weekends, try not to arrive between 10am and 2pm, when crowds peak. The main entrance is now the visitor centre on the Fayoum Highway, not the old gate by the Mena House.
 faq:
   - q: When is the quietest time to visit Giza Necropolis?
     a: The first hours after the 7am opening. It usually stays calm until about 9am on weekdays and 10am at weekends. Try not to arrive between 10am and 2pm at the weekend, when it usually peaks.
@@ -70,15 +70,15 @@ faq:
     a: 'The simplest way is a taxi or ride-hailing car to the visitor centre on the Fayoum Highway, the main entrance since April 2025, or to the smaller gate by the Sphinx in Nazlet el-Samman. The metro doesn''t reach the site: Line 2 to Giza station still leaves you a car ride from the gates.'
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-27'
 ---
 ## Where the city stops and the plateau starts
 
-Giza does not fade out gently. Apartment blocks, satellite dishes and traffic on Pyramids Road (Shari' al-Haram) run right up to a wall of tan limestone. Above that wall stand the oldest of the ancient Seven Wonders and the only one still standing.
+Giza does not fade out gently. Apartment blocks, satellite dishes and traffic on Pyramids Road (Shari' al-Haram) run right up to a wall of tan limestone. Above that wall stands the Great Pyramid, the oldest of the ancient Seven Wonders and the only one still standing.
 
 The plateau is bedrock. The pyramids were built from blocks cut out of it, so the ground under your feet and the stone above you are one material. Sand collects in the hollows, and the wind carries it across the paths.
 
-This is the most visited ancient site in Egypt, with well over 100,000 reviews on Google, and it lives up to the attention. Plan on half a day. Give it longer if you want to go inside a pyramid and walk out to the cemeteries.
+This is the most visited ancient site in Egypt, and it lives up to the attention. Plan on half a day. Give it longer if you want to go inside a pyramid and walk out to the cemeteries.
 
 ## Three pyramids, walked in order
 

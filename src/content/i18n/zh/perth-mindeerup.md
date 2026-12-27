@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: perth-mindeerup
-srcHash: 'df6b26a50c3f'
+srcHash: '583e4b720190'
 title: Mindeerup：珀斯旅行指南（4.7★）
 description: Mindeerup位于南珀斯（South Perth）的南珀斯滨河大道（South Perth Esplanade），是一处免费开放、可随意漫步的河畔景点，隔着天鹅河与珀斯城市天际线相望。评分4.7★（119条评价），本文汇总游客评价、开放时间与游览建议。
 quickAnswer: Mindeerup坐落在南珀斯的南珀斯滨河大道（South Perth Esplanade）上，免费开放，可随意漫步，隔着天鹅河正对珀斯城市天际线。据标注，这里24小时开放。建议傍晚前来，一直待到黄昏，看城市灯火次第亮起，之后从门兹街码头（Mends Street Jetty）搭渡轮返回伊丽莎白码头（Elizabeth Quay）。
@@ -22,7 +22,7 @@ faq:
 
 ## Mindeerup是什么
 
-这里并非一座建筑，而是一处有名字的滨河景点。谷歌地图将Mindeerup列为南珀斯滨河大道上的旅游景点，全年无休、全天开放。没有大门，没有售票处，也不必惦记闭园时间。
+这里并非一座建筑，而是一处有名字的滨河景点。Mindeerup位于南珀斯滨河大道上，全年无休、全天开放。没有大门，没有售票处，也不必惦记闭园时间。
 
 这个名字符合努加语地名的规律：以"-up"结尾的地名，比如君达乐（Joondalup）和南纳普（Nannup），通常用来指代某个地方。至于名字的含义和命名缘由，现场若有解说牌，上面自会说明。与其相信旅游指南的转述，不如亲自读一读这些解说牌。
 

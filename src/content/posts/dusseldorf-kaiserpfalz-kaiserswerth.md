@@ -23,65 +23,33 @@ gallery:
 place:
   id: ChIJV8j3ob23uEcRjZYNCRp04lM
   name: Kaiserpfalz Kaiserswerth
-  address: 'Burgallee, 40489 Düsseldorf, Germany'
+  address: Burgallee, 40489 Düsseldorf, Germany
   rating: 4.6
   userRatingsTotal: 3493
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=6044521305054484109&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=6044521305054484109&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 51.29943
   lng: 6.731929
   phone: +49 211 22973077
-  openingHours:
-    - 'Monday: 10:00 AM – 6:00 PM'
-    - 'Tuesday: 10:00 AM – 6:00 PM'
-    - 'Wednesday: 10:00 AM – 6:00 PM'
-    - 'Thursday: 10:00 AM – 6:00 PM'
-    - 'Friday: 10:00 AM – 6:00 PM'
-    - 'Saturday: 10:00 AM – 6:00 PM'
-    - 'Sunday: 10:00 AM – 6:00 PM'
+  hoursOmitted: Open 10am–6pm from Good Friday to 31 October and closed in winter.
 tags:
   - düsseldorf
   - historic site
-quickAnswer: >-
-  Kaiserpfalz Kaiserswerth is the ruin of a 12th-century imperial palace on the
-  Rhine in Düsseldorf's northern Kaiserswerth district, about half an hour from
-  the centre on the U79 Stadtbahn. Google lists it as open 10am to 6pm every
-  day, but it is a seasonal site, so check the City of Düsseldorf's website
-  before a winter visit. Allow an hour for the ruin itself, or half a day with
-  Kaiserswerth's old village and the riverbank.
+quickAnswer: Kaiserpfalz Kaiserswerth is the ruin of a 12th-century imperial palace on the Rhine in Düsseldorf's northern Kaiserswerth district, about half an hour from the centre on the U79 Stadtbahn. It's open 10am to 6pm every day from Good Friday to 31 October and closed in winter. Allow an hour for the ruin itself, or half a day with Kaiserswerth's old village and the riverbank.
 faq:
   - q: How do I get to Kaiserpfalz Kaiserswerth from central Düsseldorf?
-    a: >-
-      Take the U79 Stadtbahn from the Hauptbahnhof or Heinrich-Heine-Allee
-      towards Duisburg and get off at Klemensplatz or Kaiserswerth, roughly 30
-      minutes. Then walk west through the old village to the river and
-      Burgallee.
+    a: Take the U79 Stadtbahn from the Hauptbahnhof or Heinrich-Heine-Allee towards Duisburg and get off at Klemensplatz or Kaiserswerth, roughly 30 minutes. Then walk west through the old village to the river and Burgallee.
   - q: What are the opening hours?
-    a: >-
-      Google lists 10am to 6pm every day of the week. It is a seasonal site,
-      though, so check the City of Düsseldorf's website before visiting in the
-      colder months.
+    a: From Good Friday to 31 October it's open 10am to 6pm every day of the week. The ruin is closed for the rest of the year.
   - q: How long should I spend there?
-    a: >-
-      Around an hour covers the ruin. Add the Kaiserswerther Markt, the Basilica
-      of St. Suitbertus and a stroll on the Rhine and you have a comfortable
-      half day.
+    a: Around an hour covers the ruin. Add the Kaiserswerther Markt, the Basilica of St. Suitbertus and a stroll on the Rhine and you have a comfortable half day.
   - q: Is it suitable for children or visitors with limited mobility?
-    a: >-
-      Children usually love clambering through it, but the paths are uneven with
-      irregular steps and few railings, so keep little ones close. Wheelchair
-      access inside the ruin is limited, though the riverside path outside is
-      flat.
+    a: Children usually love clambering through it, but the paths are uneven with irregular steps and few railings, so keep little ones close. Wheelchair access inside the ruin is limited, though the riverside path outside is flat.
   - q: What else is nearby?
-    a: >-
-      The Basilica of St. Suitbertus with the shrine of Saint Suitbert, the
-      historic Kaiserswerther Markt, the Kaiserswerther Diakonie where Florence
-      Nightingale trained, and the small Rhine ferry across to Langst in
-      Meerbusch.
+    a: The Basilica of St. Suitbertus with the shrine of Saint Suitbert, the historic Kaiserswerther Markt, the Kaiserswerther Diakonie where Florence Nightingale trained, and the small Rhine ferry across to Langst in Meerbusch.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-05'
+updatedDate: '2026-12-27'
 ---
 ## Black stone at the water's edge
 
@@ -132,4 +100,4 @@ A loop of ruin, Markt, basilica and riverbank takes a relaxed half day.
 
 The ruin gets plenty of visitors, and families and cyclists pour along the Rhine promenade when the weather turns warm. Weekday mornings shortly after the 10am opening usually beat the weekend strollers. Arriving before the afternoon walkers reach the river makes the photos easier too.
 
-Late afternoon in summer is also good: the low sun warms the dark stone, and there is still time before the 6pm close. The site is seasonal, so for a visit between late autumn and early spring, confirm on the city's website that it is open. In winter you can still see the riverside walls from the embankment.
+Late afternoon in summer is also good: the low sun warms the dark stone, and there is still time before the 6pm close. The gates close for the winter after 31 October and open again on Good Friday. In between you can still see the riverside walls from the embankment.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: yogyakarta-blanco-coffee-and-books
-srcHash: '14bc3dfcf485'
+srcHash: 'c0a679e3d3a4'
 title: 'Blanco Coffee And Books: guía de viaje de Yogyakarta'
 description: Blanco Coffee And Books es un café minimalista y luminoso en Jl. Kranggan, en Jetis, justo al norte de la antigua muralla de Yogyakarta y cerca del monumento Tugu Jogja.
 quickAnswer: Blanco Coffee And Books es un café minimalista y luminoso en Jl. Kranggan, en Jetis, justo al norte de la antigua muralla de Yogyakarta y cerca del monumento Tugu Jogja. Vale la pena ir por su café indonesio de origen único y buena procedencia, su breve carta de platos ligeros y su ambiente tranquilo de rincón de lectura; se disfruta mejor un día laborable por la mañana, antes de que lleguen el bullicio del mediodía y el tráfico de instagramers. Calcule entre 45 y 90 minutos de visita y un gasto de nivel medio (nivel de precio 2) por un café y algo para picar.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-Blanco Coffee And Books se ha ganado una clientela fiel (4,6 estrellas en más de 4.100 reseñas de Google) gracias a hacer bien algo sencillo: combinar café indonesio de origen sostenible y local con un espacio austero, lleno de libros, que recuerda más a un estudio de diseño que a un warung-kopi típico de Jogja. La descripción habitual que circula sobre el lugar —"café moderno y minimalista especializado en comida ligera y café sostenible de origen local"— resulta acertada.
+Blanco Coffee And Books se ha ganado una clientela fiel gracias a hacer bien algo sencillo: combinar café indonesio de origen sostenible y local con un espacio austero, lleno de libros, que recuerda más a un estudio de diseño que a un warung-kopi típico de Jogja.
 
 Cabe esperar hormigón visto, tonos neutros, estanterías de libros para hojear y una carta centrada en cafés de filtro de origen único, bebidas de espresso y platos ligeros, más que en los contundentes platos de arroz. Es el tipo de sitio ideal para una mañana tranquila, una sesión con el portátil o una pausa cafetera entre visitas a templos y museos del casco antiguo.
 

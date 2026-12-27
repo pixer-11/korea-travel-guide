@@ -19,32 +19,33 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Pintura_rupestre_en_Yagul,_Oaxaca.jpg"
 place:
-  id: "ChIJnUiwMP8yx4URFI49E4EC7j8"
-  name: "Yagul"
-  address: "Oaxaca, Mexico"
+  id: ChIJnUiwMP8yx4URFI49E4EC7j8
+  name: Yagul
+  address: Oaxaca, Mexico
   rating: 4.6
   userRatingsTotal: 851
-  googleMapsUrl: "https://maps.google.com/?cid=4606622222243434004&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=4606622222243434004&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 16.958058299999998
   lng: -96.44995259999999
   openingHours:
-    - "Monday: 10:00 AM – 4:00 PM"
-    - "Tuesday: 10:00 AM – 4:00 PM"
-    - "Wednesday: 10:00 AM – 4:00 PM"
-    - "Thursday: 10:00 AM – 4:00 PM"
-    - "Friday: 10:00 AM – 4:00 PM"
-    - "Saturday: 10:00 AM – 4:00 PM"
-    - "Sunday: 10:00 AM – 4:00 PM"
+    - 'Monday: 8:00 AM – 5:00 PM'
+    - 'Tuesday: 8:00 AM – 5:00 PM'
+    - 'Wednesday: 8:00 AM – 5:00 PM'
+    - 'Thursday: 8:00 AM – 5:00 PM'
+    - 'Friday: 8:00 AM – 5:00 PM'
+    - 'Saturday: 8:00 AM – 5:00 PM'
+    - 'Sunday: 8:00 AM – 5:00 PM'
+  hoursSource: https://www.mexicodesconocido.com.mx/palacio-de-los-seis-patios-yagul.html
 tags:
   - "oaxaca"
   - "old quarter"
-quickAnswer: Yagul is a Zapotec archaeological zone in the Tlacolula Valley, roughly 35 km southeast of Oaxaca city off Highway 190, with a huge ball court, a maze-like palace and a hilltop fortress. It opens 10am–4pm every day, but hours at archaeological sites shift, so check INAH before you go. Plan on 1.5–2 hours, and pair it with Mitla or the Tlacolula market.
+quickAnswer: Yagul is a Zapotec archaeological zone in the Tlacolula Valley, roughly 35 km southeast of Oaxaca city off Highway 190, with a huge ball court, a maze-like palace and a hilltop fortress. It's open 8am–5pm every day, with last entry at 4pm. Plan on 1.5–2 hours, and pair it with Mitla or the Tlacolula market.
 faq:
   - q: How do I get to Yagul from Oaxaca city without a car?
     a: Take a Mitla-bound bus or colectivo along Highway 190 and ask for the 'crucero de Yagul.' From the turnoff, walk about 1.5 km uphill to the gate, or catch a taxi from Tlacolula de Matamoros.
   - q: What are Yagul's opening hours?
-    a: Google lists 10am–4pm every day. Archaeological sites change their hours through the year and close on some holidays, so check INAH's official site before you go.
+    a: The site is open 8am–5pm every day, with last entry at 4pm. If you're coming on a public holiday, check INAH's official site first.
   - q: How long should I spend at Yagul?
     a: Allow 1.5–2 hours. That covers the ball court, the Palace of the Six Patios, the tombs and the climb to the fortress.
   - q: Is the climb to the fortress difficult?
@@ -53,6 +54,7 @@ faq:
     a: Mitla's ruins are a short drive further east. Tlacolula de Matamoros, just west of the turnoff, holds a large Sunday market.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A city-state on a volcanic ridge
@@ -82,9 +84,9 @@ Take Highway 190 east toward Mitla. Yagul's signed turnoff is a few kilometres p
 
 ## Timing your Yagul morning
 
-Google lists 10am–4pm daily. Opening hours at archaeological sites change with the season and close on some holidays, so confirm on INAH's site that week.
+The site is open 8am–5pm daily, and the last visitors are let in at 4pm. If you're coming on a public holiday, confirm on INAH's site that week.
 
-- **Arrive close to 10am.** You'll do the fortress climb before the valley heats up, and you'll have time left for a second stop.
+- **Arrive soon after 8am.** You'll do the fortress climb before the valley heats up, and you'll have time left for a second stop.
 - **Pay at the booth.** The ticket price is posted at the entrance. Carry pesos in cash, because card payment can't be relied on at small rural sites.
 - **Bring water and a hat.** The site has no café.
 - **Stay off the walls.** Keep to marked paths and don't climb the ball court slopes. Custodians will call you back.

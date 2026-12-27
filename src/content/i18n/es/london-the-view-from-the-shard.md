@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: london-the-view-from-the-shard
-srcHash: '806617a484b5'
+srcHash: 'ca10e5509e21'
 title: 'The View from The Shard: guía de viaje de Londres (4.6★)'
 description: The View from The Shard es el mirador de los pisos 68–72 del Shard, junto a la estación de London Bridge, en Southwark; en días despejados, la vista alcanza hasta 65 km. Con 4.6★ (8,332 reseñas), recogemos la opinión de los visitantes, los horarios y nuestros consejos.
-quickAnswer: The View from The Shard es el mirador que ocupa los pisos 68–72 del Shard, en Southwark, junto a la estación de London Bridge. En días despejados se ve hasta a 65 km de distancia. Conviene reservar una entrada con hora fija. Las franjas más tranquilas son de 11am a 2pm entre semana y de 10am a 12pm los fines de semana. Cierra los lunes y los martes, y los sábados permanece abierto hasta las 10pm.
+quickAnswer: The View from The Shard es el mirador que ocupa los pisos 68–72 del Shard, en Southwark, junto a la estación de London Bridge. En días despejados se ve hasta a 65 km de distancia. Reserve una entrada con hora fija y procure ir de 11am a 2pm de miércoles a viernes o antes del mediodía los fines de semana, cuando hay menos gente. Cierra los lunes y los martes, y los sábados permanece abierto hasta las 10pm.
 faq:
   - q: ¿Cuándo hay menos gente en The View from The Shard?
-    a: Según las previsiones de afluencia, las horas más tranquilas son de 11am a 2pm entre semana y de 10am a 12pm los fines de semana. La mayor concentración de visitantes se da las tardes y noches del fin de semana, de 12pm a 10pm.
+    a: Suele haber menos gente de 11am a 2pm de miércoles a viernes y antes del mediodía los fines de semana. Los sábados abre a las 10am y los domingos a las 11am. Ambos días, la mayor afluencia se da desde el mediodía hasta el cierre.
   - q: ¿Cuál es la estación más cercana al Shard?
     a: La de London Bridge, que se encuentra justo debajo del edificio. Allí paran las líneas Northern y Jubilee del metro, así como los trenes de National Rail, entre ellos los de Thameslink y Southern.
   - q: ¿Qué ocurre si el día está nublado?
@@ -15,14 +15,14 @@ faq:
   - q: ¿Cuánto tiempo hay que dedicar a The View from The Shard?
     a: 'Calcule alrededor de una hora, contando el control de seguridad y los dos niveles del mirador: las galerías cubiertas de los pisos 68–69 y el piso 72, en parte al aire libre.'
   - q: ¿Abre todos los días?
-    a: Por ahora, no. Cierra los lunes y los martes. De miércoles a viernes y los domingos abre de 11am a 7pm, y los sábados, de 10am a 10pm. Los horarios varían según la temporada, así que conviene consultar la web oficial.
+    a: Por ahora, no. Cierra los lunes y los martes. De miércoles a viernes y los domingos abre de 11am a 7pm, y los sábados, de 10am a 10pm. El último acceso es una hora antes del cierre. Los horarios varían según la temporada y los eventos, así que consulte el calendario de la web oficial.
 ---
 
 ## A sesenta y ocho pisos sobre Southwark
 
 El cristal lo envuelve todo, y precisamente de eso se trata. Obra de Renzo Piano, el Shard se terminó en 2012 y se alza unos 310 metros sobre la orilla sur del Támesis, junto a la estación de London Bridge. Sus plantas de observación se sitúan cerca de lo alto de la aguja, donde el edificio se estrecha hasta rematar en una afilada punta de paneles inclinados.
 
-Desde allí arriba, Londres deja de parecer un entramado de calles y se convierte en un mapa. El Támesis se curva al pasar junto al Tower Bridge y el HMS Belfast; al oeste asoma, a baja altura, la cúpula de San Pablo, y al este se agrupan las torres de Canary Wharf. En un día despejado se cumple lo que prometen los propios responsables: la vista alcanza hasta 65 km.
+Desde allí arriba, Londres deja de parecer un entramado de calles y se convierte en un mapa. El Támesis se curva al pasar junto al Tower Bridge y el HMS Belfast; al oeste asoma, a baja altura, la cúpula de San Pablo, y al este se agrupan las torres de Canary Wharf. En un día despejado se puede ver hasta a 65 km de distancia.
 
 Es un lugar muy concurrido y que recibe valoraciones excelentes de forma constante. Por eso conviene organizar la visita en función de la afluencia en lugar de presentarse sin más.
 
@@ -58,11 +58,11 @@ A continuación, suba al **piso 72**, el nivel más alto abierto al público. Es
 
 ## Cómo elegir la hora
 
-Los horarios varían a lo largo del año y en días festivos, así que consulte en la web oficial los del mes en curso. **cierra los lunes y los martes**. De miércoles a viernes y los domingos abre de 11am a 7pm, mientras que los sábados el horario se amplía de 10am a 10pm.
+Los horarios varían a lo largo del año y en días festivos, así que consulte en la web oficial los del mes en curso. **cierra los lunes y los martes**. De miércoles a viernes y los domingos abre de 11am a 7pm, mientras que los sábados el horario se amplía de 10am a 10pm. El último acceso es una hora antes del cierre.
 
-Las previsiones de afluencia no dejan lugar a dudas. Entre semana, el momento más tranquilo suele ser de **11am a 2pm**. Los fines de semana, la franja con menos gente va de **10am a 12pm**, lo que en la práctica significa el sábado por la mañana, ya que los domingos no se abre hasta las 11am.
+De miércoles a viernes, la franja más tranquila suele ser de **11am a 2pm**. Los fines de semana, la franja con menos gente va de **10am a 12pm**, lo que en la práctica significa el sábado por la mañana, ya que los domingos no se abre hasta las 11am.
 
-Procure no reservar una hora posterior a las 12pm en fin de semana. Desde entonces y hasta las 10pm es el periodo de mayor afluencia, y junto a las cristaleras se forman dos filas de visitantes. El cierre tardío del sábado permite ver cómo se encienden las luces de la ciudad, aunque no estará solo.
+Procure no reservar una hora posterior a las 12pm en fin de semana. Desde entonces y hasta el cierre se registra la mayor afluencia, y junto a las cristaleras se forman dos filas de visitantes. El cierre tardío del sábado permite ver cómo se encienden las luces de la ciudad, aunque no estará solo.
 
 ## Cómo subir sin esperas
 

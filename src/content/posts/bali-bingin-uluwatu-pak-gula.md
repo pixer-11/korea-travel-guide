@@ -1,9 +1,6 @@
 ---
 title: 'Pak Gula, Uluwatu (Bingin): Menu Highlights, Hours & How to Book'
-description: >-
-  Pak Gula in Bingin, Uluwatu: what to order from the Asian-fusion menu (char
-  siu pork bao, shareable plates), when it is quietest, how to reserve, and what
-  to expect. Rated 4.9 on Google.
+description: 'Pak Gula in Bingin, Uluwatu: what to order from the Asian-fusion menu (char siu pork bao, shareable plates), when it is quietest, how to reserve, and what to expect. Rated 4.9.'
 country: Indonesia
 region: Bali
 category: trendy
@@ -48,7 +45,7 @@ faq:
 aiGenerated: true
 draft: false
 photoless: true
-updatedDate: '2026-11-26'
+updatedDate: '2026-12-27'
 ---
 
 ## Why go
@@ -61,7 +58,7 @@ The restaurant is spread across two storeys, which in practice means different m
 
 The signature draw is the char siu pork bao buns, a fusion dish that leans into modern pan-Asian small-plates dining rather than traditional Indonesian fare. Expect the format to follow the shareable-plates model that's become the norm at trendy Bali restaurants: order several dishes for the table, mix in a cocktail or two, and graze over a couple of hours rather than committing to one main course.
 
-The cocktail program is called out specifically as a highlight, so it's worth treating drinks as a reason to visit in their own right, not just an add-on. Because this is a newly opened venue, treat any menu details beyond the bao buns as fluid, dishes, pricing, and even format details can change quickly in the first months of operation, so don't go in expecting a fixed, unchanging lineup.
+The cocktail program is called out specifically as a highlight, so it's worth treating drinks as a reason to visit in their own right, not just an add-on. Because this is a newly opened venue, treat any menu details beyond the bao buns as fluid. Dishes, pricing and even the format can change quickly in the first few months, so don't expect a fixed menu.
 
 ## Getting there
 

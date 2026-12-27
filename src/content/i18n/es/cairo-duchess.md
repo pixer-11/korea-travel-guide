@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cairo-duchess
-srcHash: '2809b23efdf3'
+srcHash: '94a6f456e4bf'
 title: 'Duchess: dónde comer en El Cairo (4.8★)'
 description: En el Nuevo Cairo, en el extremo oriental de la ciudad, Duchess es un restaurante de desayunos de precio medio situado en North Teseen (North 90th Street). Abre todos los días de 7:30am a 11:30pm. Con 4.8★ y 1,362 reseñas, aquí encontrará la opinión de los visitantes, el horario y algunos consejos.
 quickAnswer: En el Nuevo Cairo, en el extremo oriental de la ciudad, Duchess es un restaurante de desayunos de precio medio situado en North Teseen (North 90th Street). Abre todos los días de 7:30am a 11:30pm. Los momentos más tranquilos suelen ser de 8am a 10am entre semana y de 8am a 12pm los fines de semana. Conviene evitar los fines de semana entre las 12pm y las 10pm, cuando se llenan las mesas.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para ir a Duchess?
     a: Según la previsión de afluencia habitual de BestTime, la franja más tranquila es de 8am a 10am entre semana y de 8am a 12pm los fines de semana. Conviene evitar los fines de semana de 12pm a 10pm, el periodo de mayor afluencia.
   - q: ¿Cuál es el horario de Duchess?
-    a: Abre de 7:30am a 11:30pm todos los días de la semana. Como el horario puede cambiar, sobre todo durante el Ramadán, consulte su ficha de Google antes de ir muy temprano o muy tarde.
+    a: Abre de 7:30am a 11:30pm todos los días de la semana. Como el horario puede cambiar, sobre todo durante el Ramadán, llame antes de ir muy temprano o muy tarde.
   - q: ¿Cómo se llega a Duchess, en el Nuevo Cairo?
     a: Lo mejor es pedir un Uber o un Careem, porque el metro de El Cairo no llega a esta parte del Nuevo Cairo. Indique al conductor el código plus 2FHV+CGG o la dirección N Teseen (North 90th Street), New Cairo 1. Desde el centro, calcule entre 45 minutos y más de una hora, según el tráfico.
   - q: ¿Duchess es mejor para desayunar o para cenar?
@@ -30,13 +30,13 @@ Lo más útil que conviene saber es el horario. Duchess abre a las 7:30am y no c
 
 Si llega justo a la hora de apertura, tendrá el local para usted antes de que el día arranque de verdad. Según la previsión de afluencia habitual de BestTime, la franja más tranquila es de **8am–10am entre semana**. Los fines de semana se alarga: **8am–12pm**. A esas horas también se libra de lo peor del tráfico de la calle 90, que se intensifica a medida que oficinas y colegios se vacían por la tarde.
 
-Con una jornada tan larga, el desayuno no es la única opción. La cocina sigue abierta mucho después del anochecer, así que puede ir si aterriza en un vuelo vespertino o sale tarde de una reunión. Como los horarios pueden cambiar, consulte Google o llame antes de una visita a última hora.
+Con una jornada tan larga, el desayuno no es la única opción. La cocina sigue abierta mucho después del anochecer, así que puede ir si aterriza en un vuelo vespertino o sale tarde de una reunión. Como los horarios pueden cambiar, llame antes de una visita a última hora.
 
 ## Qué esperar en la mesa
 
 Este es un lugar pensado para la primera comida del día. Su fama se debe a los desayunos, así que conviene organizar la visita en torno a ellos. El almuerzo y la cena pasan a un segundo plano.
 
-Lo mejor es preguntar al camarero cuál es la especialidad de la casa y echar un vistazo a las fotos más recientes de su ficha de Google antes de ir. Los camareros de los restaurantes del Nuevo Cairo suelen hablar algo de inglés, y en esta parte de la ciudad las cartas se imprimen a menudo en árabe y en inglés.
+Lo mejor es preguntar al camarero de qué plato se siente más orgulloso el equipo de cocina. Los camareros de los restaurantes del Nuevo Cairo suelen hablar algo de inglés, y en esta parte de la ciudad las cartas se imprimen a menudo en árabe y en inglés.
 
 Si le apetece un desayuno egipcio tradicional, estos son los platos que conviene reconocer en cualquier carta de El Cairo:
 
@@ -69,7 +69,7 @@ En el Nuevo Cairo se viste de manera desenfadada y moderna, y nadie se fijará e
 
 Es los fines de semana cuando la hora elegida importa de verdad. Según la previsión, la franja de mayor afluencia va de **12pm–10pm los fines de semana**, un periodo larguísimo. Si se presenta un fin de semana para un brunch tardío, cuente con esperar mesa o con sentarse donde no habría elegido.
 
-Hay dos maneras de evitarlo. La primera, llegar antes del mediodía, a ser posible cerca de la apertura de las 7:30am. La segunda, trasladar la visita a una mañana laborable, cuando el local está más tranquilo, entre las 8am y las 10am. Una noche entre semana, a última hora, es otro hueco que vale la pena probar, aunque la previsión dice menos al respecto.
+Hay varias maneras de evitarlo. La primera, llegar antes del mediodía, a ser posible cerca de la apertura de las 7:30am. La segunda, trasladar la visita a una mañana laborable, cuando el local está más tranquilo, entre las 8am y las 10am. Una noche entre semana, a última hora, es otro hueco que vale la pena probar, aunque la previsión dice menos al respecto.
 
 ## Una mañana en el Nuevo Cairo
 

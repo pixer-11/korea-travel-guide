@@ -51,6 +51,7 @@ faq:
     a: "Australia Zoo at Beerwah and the Glass House Mountains are a short drive away. For a beach afternoon, Mooloolaba and Kings Beach in Caloundra are both easy to reach from Palmview."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A theme park built on a family scale
@@ -61,7 +62,7 @@ It sits in the hinterland stretch between the beaches and the Glass House Mounta
 
 ## What you'll find through the gates
 
-Google sums it up as a "time-tested theme park" with rides, attractions, shops and casual dining. That's accurate. Expect a spread aimed mostly at primary-school ages, plus a few rides with more pull for older kids and teenagers.
+It's a long-running theme park with rides, attractions, shops and casual dining. Expect a spread aimed mostly at primary-school ages, plus a few rides with more pull for older kids and teenagers.
 
 Roughly, the day breaks down into:
 

@@ -64,7 +64,7 @@ faq:
   - q: When is the quietest time to visit Heavenly Desserts York?
     a: On weekdays it's calmest from 10am to 11am. On weekends the quietest window is 9pm–11pm. Try to avoid weekends from 10am to 2pm and from 5pm to 9pm, the busiest periods.
   - q: How late is Heavenly Desserts York open?
-    a: It opens at 10am every day and closes at 11pm, except Saturday, when it stays open until 11:30pm. Check the Google listing before you go, as hours can change.
+    a: It opens at 10am every day and closes at 11pm, except Saturday, when it stays open until 11:30pm. Check the official site before you go, as hours can change.
   - q: How do I get to Heavenly Desserts from York station?
     a: Walk over Lendal Bridge, up Museum Street, then turn right into Blake Street. It's roughly 10–15 minutes on foot. The address is 19-21 Blake St, YO1 8QJ.
   - q: What should I order?
@@ -73,6 +73,7 @@ faq:
     a: York Minster is a couple of minutes up the road at Duncombe Place. St Helen's Square, Stonegate, Museum Gardens, York Art Gallery, Bootham Bar and the Theatre Royal are all within a few minutes' walk.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## Pudding on the road to the Minster
@@ -117,7 +118,7 @@ On weekdays it's calmest from 10am to 11am, right after the doors open. That's a
 
 A few habits that will make it go smoothly:
 
-- **Check booking before you go.** The current booking policy is on the official site or the Google listing. Check it before a busy Saturday or a group visit.
+- **Check booking before you go.** The current booking policy is on the official site. Check it before a busy Saturday or a group visit.
 - **Pay by card or phone.** Contactless is standard across York city centre, and you'll rarely need cash.
 - **Tip as you would at a British restaurant.** It's table service, and around 10% is the usual norm. Read your bill first: some places add a service charge automatically, and then no extra tip is expected.
 - **Order sharing plates for groups.** Fondue for the table plus one waffle often beats a full dessert each.

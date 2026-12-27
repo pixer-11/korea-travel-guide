@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: bali-bingin-uluwatu-pak-gula
-srcHash: 'bd78c8e9c1e8'
+srcHash: '1d9131425267'
 title: Pak Gula探店指南（乌鲁瓦图·宾金）：必点菜品、营业时间与订位攻略
-description: 乌鲁瓦图宾金（Bingin）的Pak Gula餐厅：亚洲融合菜单上有哪些必点（叉烧包、可拼盘小食），什么时段人少，怎么订位，以及去之前该有什么心理准备。谷歌评分4.9。
+description: 乌鲁瓦图宾金（Bingin）的Pak Gula餐厅：亚洲融合菜单上有哪些必点（叉烧包、可拼盘小食），什么时段人少，怎么订位，以及去之前该有什么心理准备。评分4.9。
 quickAnswer: Pak Gula是乌鲁瓦图宾金新开的一家双层亚洲融合餐厅，出品团队正是The Cashew Tree的原班人马，招牌是叉烧包一类的拼盘小食，酒单也很出色。这里人气飙升得很快，最好提前订位，尤其是想约在日落或晚间时段的话，而且巴厘岛新开的店铺信息变动频繁，出发前务必再确认一下最新营业时间。
 faq:
   - q: Pak Gula具体在什么位置？

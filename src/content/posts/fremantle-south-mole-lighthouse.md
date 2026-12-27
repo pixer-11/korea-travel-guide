@@ -71,11 +71,12 @@ faq:
   - q: Can I go inside the lighthouse?
     a: No. It's a working navigation light marking the harbour entrance, so you view it from outside. The appeal is the walk out and the views over the ocean, the shipping channel and Rottnest Island.
   - q: Is it good for sunset?
-    a: Yes. The mole faces west over the Indian Ocean. Google lists the site as open 24 hours, but obey any port gates or signs, and expect weekend evenings to be the busiest time.
+    a: Yes. The mole faces west over the Indian Ocean. Obey any port gates or signs, and expect weekend evenings to be the busiest time.
   - q: What else is nearby?
     a: The WA Maritime Museum is close to the start of the mole. Bathers Beach, the Round House, Fishing Boat Harbour and the Rottnest ferry terminal at Victoria Quay are all a short walk from there.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A green light at the harbour mouth
@@ -109,7 +110,7 @@ Between ships, the view is all water. Watch for the swell breaking on the seawar
 
 ## Sunset, the Doctor and the weekend rush
 
-The mole faces west, so sunset drops straight into the ocean ahead of you. Google lists the site as open 24 hours. Port access can still change, so obey any gates or signage on the day.
+The mole faces west, so sunset drops straight into the ocean ahead of you. Port access can change, so obey any gates or signs on the day.
 
 Weekends have a clear pattern. It's usually quietest between 12pm and 2pm. Try not to arrive between 7am and 9am, when early fishers and walkers fill the road. Also avoid 2pm–11pm, the long afternoon and evening stretch when most people drive out for sunset and stay into the night.
 
@@ -128,7 +129,7 @@ A few habits that keep it pleasant:
 
 There's no kiosk or café out on the mole. Bring water and anything else you need from town. Because it's under the radar compared with the West End's main sights, you'll often have long stretches of the walk to yourself, even when the town centre is full.
 
-## Before and after: the West End end of Fremantle
+## Before and after: Fremantle's West End
 
 South Mole is part of the town, so it pairs easily with the West End. The WA Maritime Museum sits near the start of the mole, and its galleries cover the harbour you've just been looking at.
 

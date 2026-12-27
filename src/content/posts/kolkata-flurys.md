@@ -72,19 +72,19 @@ faq:
   - q: What should I order at Flurys?
     a: The English breakfast is the classic sit-down order. Rum balls, pastries and cream cakes are the favourites to take away, and plum cake is the one to buy in December.
   - q: What are Flurys' opening hours?
-    a: It opens 6am–11pm every day of the week. Hours can change around holidays, so check Google or call ahead before you go.
+    a: It opens 6am–11pm every day of the week. Hours can change around holidays, so call ahead before you go.
   - q: How long should I spend there, and what is nearby?
     a: Allow 45 minutes to an hour for a sit-down meal. Trincas, Peter Cat and the Oxford Bookstore are on Park Street itself. South Park Street Cemetery, the Indian Museum and the Victoria Memorial are all a short ride away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-27'
 ---
 
 ## Breakfast on Park Street since 1927
 
 Park Street wakes up slowly, and Flurys opens before most of it. The doors open at 6am, which puts it ahead of the restaurants and bars the street is better known for. A Swiss couple, Joseph and Rose Flury, founded it in 1927. Kolkata has kept coming back ever since, for one cake box or one plate of eggs at a time.
 
-It calls itself a tearoom, and that is the right word. Seated diners and takeaway customers share the same address at 18A Park Street. Pastries, cakes and savouries sit in glass cases near the entrance, and the dining room is for lingering over a pot of tea. The editorial line Google uses is "Indian & European cakes/pastries, plus light fare". In practice that means a menu that moves between a full English breakfast and a cream-filled pastry without any embarrassment.
+It calls itself a tearoom, and that is the right word. Seated diners and takeaway customers share the same address at 18A Park Street. Pastries, cakes and savouries sit in glass cases near the entrance, and the dining room is for lingering over a pot of tea. The menu moves between a full English breakfast and a cream-filled pastry without any embarrassment.
 
 ## What to put on the table
 

@@ -1,6 +1,6 @@
 ---
 title: "Westland Tai Poutini National Park: Franz Josef Travel Guide"
-description: Westland Tai Poutini National Park wraps around Franz Josef and Fox Glacier townships on New Zealand's West Coast, with the glacier valley walks starting a few minutes' drive from each. 4.7★ (954 reviews). What visitors say, hours, and tips.
+description: Westland Tai Poutini National Park wraps around Franz Josef and Fox Glacier townships on New Zealand's West Coast, with walks to the glacier viewpoints starting a few minutes' drive from each. 4.7★ (954 reviews). What visitors say, hours, and tips.
 country: "New Zealand"
 region: "Franz Josef"
 category: "attraction"
@@ -16,26 +16,18 @@ heroImage:
     y: 55
 gallery: []
 place:
-  id: "ChIJrf9HCpTUK20R4FdcZYfvAA8"
-  name: "Westland Tai Poutini National Park"
-  address: "West Coast Region 7886, New Zealand"
+  id: ChIJrf9HCpTUK20R4FdcZYfvAA8
+  name: Westland Tai Poutini National Park
+  address: West Coast Region 7886, New Zealand
   rating: 4.7
   userRatingsTotal: 954
-  googleMapsUrl: "https://maps.google.com/?cid=1081127275369093088&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=1081127275369093088&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: -43.5
   lng: 170.16666669999998
-  phone: "+64 3 752 0360"
-  openingHours:
-    - "Monday: 8:00 AM – 8:00 PM"
-    - "Tuesday: 8:00 AM – 8:00 PM"
-    - "Wednesday: 8:00 AM – 8:00 PM"
-    - "Thursday: 8:00 AM – 8:00 PM"
-    - "Friday: 8:00 AM – 8:00 PM"
-    - "Saturday: 8:00 AM – 8:00 PM"
-    - "Sunday: 8:30 AM – 5:00 PM"
+  phone: +64 3 752 0360
   busyness:
-    updated: 2026-11-07
+    updated: 2026-11-07T00:00:00.000Z
     weekendQuiet:
       - 8
       - 9
@@ -50,24 +42,26 @@ place:
       - 13
       - 14
       - 15
-    venueId: "ven_3841417666595a636446345230324b55547043483966724a496843"
+    venueId: ven_3841417666595a636446345230324b55547043483966724a496843
+  hoursOmitted: A national park without gates; the listed hours are not the park’s.
 tags:
   - "franz josef"
   - "park"
-quickAnswer: "Westland Tai Poutini National Park wraps around Franz Josef and Fox Glacier townships on New Zealand's West Coast, with the glacier valley walks starting a few minutes' drive from each. On weekends, aim for 8am–9am or 4pm–5pm, because 9am–4pm is when it fills up. Give it a full day for the two glacier valleys and Lake Matheson, and keep a spare day in case rain or cloud cancels a helicopter flight."
+quickAnswer: Westland Tai Poutini National Park wraps around Franz Josef and Fox Glacier townships on New Zealand's West Coast, with walks to the glacier viewpoints starting a few minutes' drive from each. On weekends, aim for 8am–9am or 4pm–5pm, because 9am–4pm is when it fills up. Give it a full day for the two glacier valleys and Lake Matheson, and keep a spare day in case rain or cloud cancels a helicopter flight.
 faq:
-  - q: "When is the quietest time to visit Westland Tai Poutini National Park?"
-    a: "On weekends it is quietest from 8am to 9am and from 4pm to 5pm. On Sunday the morning window starts at 8:30. Avoid 9am–4pm on Saturday and Sunday, when it is busiest."
-  - q: "How do I get to the Franz Josef Glacier walks?"
-    a: "Take the Glacier Access Road off State Highway 6, just south of Franz Josef township. It ends at a car park where the Valley Walk, Sentinel Rock and Peters Pool tracks start."
-  - q: "Can I walk onto the glacier?"
-    a: "Not on your own. The ice is only reachable on a guided heli-hike. Book one through operators in Franz Josef or Fox Glacier, and leave a spare day in case weather cancels it."
-  - q: "How long should I spend in the park?"
-    a: "A full day covers both glacier valley walks and the Lake Matheson loop. Two days give you a buffer for rain, a heli-hike or the longer Robert's Point Track."
-  - q: "What is nearby?"
-    a: "Fox Glacier township and Lake Matheson are about half an hour south of Franz Josef. Okarito, a lagoon village good for kayaking and birdwatching, is to the north."
+  - q: When is the quietest time to visit Westland Tai Poutini National Park?
+    a: On weekends it is quietest from 8am to 9am and from 4pm to 5pm. On Sunday the morning window starts at 8:30. Avoid 9am–4pm on Saturday and Sunday, when it is busiest.
+  - q: How do I get to the Franz Josef Glacier walks?
+    a: Take the Glacier Access Road off State Highway 6, just south of Franz Josef township. It ends at a paid car park where the Glacier Valley Walk, Sentinel Rock and Peters Pool tracks start.
+  - q: Can I walk onto the glacier?
+    a: Not on your own. The ice is only reachable on a guided heli-hike. Book one through operators in Franz Josef or Fox Glacier, and leave a spare day in case weather cancels it.
+  - q: How long should I spend in the park?
+    a: A full day covers a viewpoint walk at each glacier and the Lake Matheson loop. Two days give you a buffer for rain, a heli-hike or the much longer Roberts Point Track.
+  - q: What is nearby?
+    a: Fox Glacier township and Lake Matheson are about half an hour south of Franz Josef. Okarito, a lagoon village good for kayaking and birdwatching, is to the north.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 ## Ice above rainforest
 
@@ -77,19 +71,20 @@ The park has existed for decades. It forms part of Te Wāhipounamu, the South We
 
 ## The walks worth your boots
 
-Each glacier has its own access road off State Highway 6. Fox Glacier township is roughly half an hour's drive south of Franz Josef.
+Franz Josef's access road leaves State Highway 6 just south of the township and ends at a paid car park. Fox Glacier township is roughly half an hour's drive further south. Landslides closed the old road into its valley in 2019, so you now walk or cycle in along the south side.
 
-- **Franz Josef Glacier Valley Walk:** a riverbed route over gravel to a viewpoint below the terminal, about 1.5 hours return.
+- **Franz Josef Glacier Valley Walk:** about 30 minutes return through rainforest to a viewpoint over the valley. The Waiho River has cut off the old route up the valley floor, so the walk ends there.
 - **Sentinel Rock:** a short climb from the same car park, roughly 20 minutes return, looking straight up the valley.
-- **Peters Pool:** a few minutes off the valley track. On a still day the glacier reflects in the pool.
-- **Robert's Point Track:** a full day out, with swing bridges and steep rock, finishing high above the Franz Josef ice.
+- **Peters Pool:** about 25 minutes return from the same car park. On a still day the glacier reflects in the pool.
+- **Roberts Point Track:** more than five hours return, for fit and experienced hikers. It crosses swing bridges, unbridged streams and steep rock, and finishes high above the Franz Josef ice.
+- **Fox Glacier South Side Walkway:** 6.4 km return through rainforest to viewpoints of Fox Glacier, about two hours on foot. It starts from a car park on State Highway 6, about 2 km south of Fox Glacier township.
 - **Lake Matheson:** near Fox Glacier. A loop of about 1.5 hours goes to the jetty viewpoint, where calm water mirrors Aoraki/Mount Cook and Mount Tasman. Early morning usually has the least wind.
 
 You can only stand on the ice itself on a guided heli-hike, booked through operators in either township.
 
 ## Timing it against the crowds
 
-Google lists the park's hours as 8am–8pm Monday to Saturday and 8:30am–5pm on Sunday. Hours shift through the year, so check the Department of Conservation (DOC) site for this month's times.
+The park has no gates and no opening hours. What does change is the state of the tracks and roads, so check the Department of Conservation (DOC) site before you set out.
 
 Weekends are calmest from 8am to 9am and from 4pm to 5pm. On Sunday that morning window starts at 8:30. Try not to turn up between 9am and 4pm on a Saturday or Sunday, when the valley car parks fill and the tracks get busy. No weekday quiet hours are forecast, but going early is still a sensible default.
 

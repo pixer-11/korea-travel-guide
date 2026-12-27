@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: chinatown-city-view
-srcHash: '1b6852c49b4f'
+srcHash: '9310c0b53eb3'
 title: 'City View: guía de viaje de Chinatown'
-description: City View es un mirador gratuito junto al agua situado en Customs House, 70 Collyer Quay, en el borde de Marina Bay que linda con Chinatown y el distrito financiero (CBD) de Singapur, justo frente a Marina Bay Sands.
-quickAnswer: City View es un mirador gratuito junto al agua situado en Customs House, 70 Collyer Quay, en el borde de Marina Bay que linda con Chinatown y el distrito financiero (CBD) de Singapur, justo frente a Marina Bay Sands. Figura como abierto las 24 horas. Lo ideal es venir de noche para contemplar el perfil urbano y Spectra, el espectáculo de luz y agua que se celebra al otro lado de la bahía (consulte los horarios en la web oficial de Marina Bay Sands). Después, a 10 minutos a pie tierra adentro, Lau Pa Sat es una buena opción para cenar.
+description: City View es un mirador gratuito junto al agua situado en Customs House, 70 Collyer Quay, en el distrito financiero de Singapur, cerca de Chinatown, justo frente a Marina Bay Sands, al otro lado de la bahía.
+quickAnswer: City View es un mirador gratuito junto al agua situado en Customs House, 70 Collyer Quay, en el distrito financiero de Singapur, cerca de Chinatown, justo frente a Marina Bay Sands, al otro lado de la bahía. Figura como abierto las 24 horas. Lo ideal es venir de noche para contemplar el perfil urbano y Spectra, el espectáculo de luz y agua que se celebra al otro lado de la bahía (consulte los horarios en la web oficial de Marina Bay Sands). Después, a 10 minutos a pie tierra adentro, Lau Pa Sat es una buena opción para cenar.
 faq:
   - q: ¿Cuál es la estación de MRT más cercana a City View, en Customs House?
     a: La más próxima es la estación Downtown, en la línea Downtown (DT17). Raffles Place, en las líneas Este-Oeste y Norte-Sur, queda unos minutos más hacia el interior. Desde cualquiera de las dos, camine hacia el agua siguiendo las indicaciones de Collyer Quay.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Para disfrutar de las vistas bastan entre 20 y 40 minutos, aunque hará falta más si espera la puesta de sol o el espectáculo de luces. Encaja muy bien en un paseo vespertino que vaya de Chinatown a Merlion Park pasando por Telok Ayer y Lau Pa Sat.
   - q: ¿Está City View realmente en Chinatown?
-    a: Google lo clasifica dentro de Chinatown, pero en realidad se encuentra en el paseo marítimo de Marina Bay, en el número 70 de Collyer Quay, dentro del distrito financiero. Las calles principales de Chinatown quedan a unos 10–15 minutos a pie hacia el interior.
+    a: Está cerca de Chinatown, pero fuera del barrio. Se encuentra en el paseo marítimo de Marina Bay, en el número 70 de Collyer Quay, dentro del distrito financiero. Las calles principales de Chinatown quedan a unos 10–15 minutos a pie hacia el interior.
   - q: ¿Se puede tomar una copa junto al agua por la noche?
     a: Solo hasta las 10:30pm. En Singapur está prohibido consumir alcohol en espacios públicos entre las 10:30pm y las 7am. A partir de esa hora, tendrá que beber en un bar o restaurante con licencia.
 ---
@@ -31,9 +31,9 @@ Ese rincón no es casual. Desde aquí se abarca toda la curva de Marina Bay en u
 - **De frente:** Marina Bay Sands y su SkyPark
 - **A la izquierda:** el ArtScience Museum y el Helix Bridge
 - **A su espalda:** las torres de cristal de Raffles Place
-- **A la derecha, siguiendo el muelle:** Clifford Pier y el Fullerton Bay Hotel
+- **Más a la izquierda, siguiendo el muelle:** Clifford Pier y el Fullerton Bay Hotel
 
-Google sitúa el lugar dentro de Chinatown. En la práctica, sin embargo, se encuentra en el distrito financiero, a unos 10–15 minutos a pie de las calles de casas-tienda que rodean Pagoda Street.
+Aquí se encuentra en el distrito financiero, a unos 10–15 minutos a pie de las calles de casas-tienda que rodean Pagoda Street.
 
 ## Cómo llegar a Collyer Quay
 

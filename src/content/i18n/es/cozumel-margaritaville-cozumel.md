@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cozumel-margaritaville-cozumel
-srcHash: '70206365c0fe'
+srcHash: '2e1a05196f07'
 title: 'Margaritaville: dónde comer en Cozumel (4.4★)'
 description: Restaurante de estilo estadounidense situado en el km 4.5 de la Carretera Costera Sur, en la zona de terminales de cruceros al sur del centro de San Miguel. Con 4.4★ en 2,173 reseñas, le contamos qué opinan los visitantes, sus horarios y algunos consejos.
 quickAnswer: Margaritaville Cozumel es un restaurante de estilo estadounidense que se encuentra en el km 4.5 de la Carretera Costera Sur, dentro de la zona de terminales de cruceros, al sur del centro de San Miguel. Abre todos los días de 9am a 6pm, salvo los viernes, cuando cierra a las 8pm. Entre semana, el momento más tranquilo va de las 4pm hasta el cierre, y los fines de semana hay poca gente durante todo el día.
@@ -34,9 +34,9 @@ Por la costa oeste de Cozumel discurre una única carretera principal. Al salir 
 
 ## Qué llega a la mesa
 
-Google lo clasifica como restaurante estadounidense, así que cabe esperar más hamburguesas y comida de bar que cocina yucateca. Con el nombre que lleva, la margarita es la bebida que pide casi todo el mundo. La carta completa y los precios vigentes figuran en el menú de la mesa; es mejor consultarlos allí que fiarse de una lista antigua publicada en internet.
+Es un restaurante estadounidense, así que cabe esperar más hamburguesas y comida de bar que cocina yucateca. Con el nombre que lleva, la margarita es la bebida que pide casi todo el mundo. La carta completa y los precios vigentes figuran en el menú de la mesa; es mejor consultarlos allí que fiarse de una lista antigua publicada en internet.
 
-Google lo sitúa en su franja de precios más baja. Para un local de marca pegado a una terminal de cruceros, es un buen motivo para sentarse sin preocuparse por la cuenta. Las valoraciones han sido buenas de forma constante a lo largo de un par de miles de reseñas, un historial que suele indicar que el sitio cumple lo que promete: comida sencilla, bebidas frías y ninguna sorpresa.
+Los precios son bajos para un local de marca pegado a una terminal de cruceros, así que puede sentarse sin preocuparse por la cuenta. Las valoraciones han sido buenas de forma constante a lo largo de un par de miles de reseñas, un historial que suele indicar que el sitio cumple lo que promete: comida sencilla, bebidas frías y ninguna sorpresa.
 
 Si lo que busca es cochinita pibil o una marquesita, recorra por la noche las calles de San Miguel. Este lugar sirve para una comida fácil y previsible entre la pasarela del barco y la playa.
 

@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: mtskheta-samtavro-s-convent
-srcHash: 'e8685dc45888'
+srcHash: 'cbc39cbf8ca8'
 title: 'Convento de Samtavro: guía de viaje de Mtsjeta (4.9★)'
 description: El convento de Samtavro está en el norte de Mtsjeta, a pocos minutos a pie de la catedral de Svetitsjoveli. Tiene una valoración de 4.9★ (3,234 reseñas). Aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: El convento de Samtavro está en el norte de Mtsjeta, a pocos minutos a pie de la catedral de Svetitsjoveli. Es un convento de monjas en activo. En su recinto reposan el rey Mirian III y la reina Nana, se alza la pequeña iglesia vinculada a santa Nino y se encuentra la tumba de san Gabriel, un monje muy venerado. La visita lleva entre 45 y 90 minutos. Según Google, abre de 9am–7pm, y para entrar se exige vestimenta recatada.
+quickAnswer: El convento de Samtavro está en el norte de Mtsjeta, a pocos minutos a pie de la catedral de Svetitsjoveli. Es un convento de monjas en activo. En su recinto reposan el rey Mirian III y la reina Nana, se alza la pequeña iglesia vinculada a santa Nino y se encuentra la tumba de san Gabriel, un monje muy venerado. La visita lleva entre 45 y 90 minutos. Suele abrir de 9am a 7pm y para entrar se exige vestimenta recatada.
 faq:
   - q: ¿Cómo se llega al convento de Samtavro desde Tiflis?
     a: Tome una marshrutka (microbús) a Mtsjeta en la estación de autobuses de Didube, situada junto a la estación de metro de Didube de la Línea 1. Mtsjeta está a unos 20 km al norte de Tiflis. Desde el centro del pueblo, cerca de la catedral de Svetitsjoveli, se tarda entre 10–15 minutos a pie hacia el norte hasta el convento. Si quiere incluir el monasterio de Jvari, también puede ir en taxi o con una excursión de un día.
   - q: ¿Cuál es el horario de apertura?
-    a: Según Google, abre todos los días de 9am–7pm. En los lugares de culto el horario puede cambiar por festividades y oficios, así que, si dispone de poco tiempo, compruébelo antes de ir.
+    a: Suele abrir todos los días de 9am a 7pm. El horario puede cambiar por festividades y oficios, así que, si dispone de poco tiempo, compruébelo antes de ir.
   - q: ¿Cómo hay que vestir para visitar Samtavro?
     a: Las mujeres deben cubrirse el cabello, los hombros y las rodillas, y es preferible que lleven falda. Los hombres necesitan pantalón largo y deben quitarse el sombrero en el interior. En la entrada de las iglesias georgianas suele haber chales a disposición de los visitantes, pero conviene llevar un pañuelo propio por si se han agotado.
   - q: ¿Cuánto tiempo hay que dedicarle?

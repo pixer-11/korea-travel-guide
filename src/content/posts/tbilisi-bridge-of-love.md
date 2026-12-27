@@ -36,21 +36,21 @@ place:
 tags:
   - "tbilisi"
   - "hidden gem"
-quickAnswer: Bridge Of Love sits at 31 Abano St in Tbilisi's Abanotubani sulphur-bath district, Old Town. It's a short footbridge over the stream running through the Leghvtakhevi gorge. Google lists it as open 24 hours, and 15–20 minutes covers it. The best plan is to pair it with the baths, the gorge waterfall and the walk up to the Mother of Georgia statue on the ridge. Narikala Fortress itself is closed for restoration.
+quickAnswer: Bridge Of Love sits at 31 Abano St in Tbilisi's Abanotubani sulphur-bath district, Old Town. It's a short footbridge over the stream running through the Leghvtakhevi gorge. You can cross it at any hour, and 10 minutes is enough for the bridge itself. The best plan is to pair it with the baths, the gorge waterfall and the walk up to the Mother of Georgia statue on the ridge. Narikala Fortress itself is closed for restoration.
 faq:
   - q: Where exactly is Bridge Of Love in Tbilisi?
     a: It's at 31 Abano St in Abanotubani, Tbilisi's sulphur-bath district. The bridge crosses the stream that flows out of the Leghvtakhevi gorge, close to Chreli Abano (Orbeliani Baths) and a few minutes' walk from Meidan.
   - q: Which metro station is closest?
     a: Avlabari (Line 1) is about 15 minutes away on foot, across Metekhi Bridge. Liberty Square (Line 1) is roughly 20 minutes' walk downhill through Old Town.
   - q: Is it open at night?
-    a: Yes. It's a public footbridge, and Google lists it as open 24 hours. The lit bath domes make a late-evening visit worthwhile.
+    a: Yes. It's a public footbridge, open day and night. The lit bath domes make a late-evening visit worthwhile.
   - q: How long should I spend there?
     a: The bridge takes about 10 minutes. Add the waterfall, Juma Mosque and the climb to the Mother of Georgia statue and you'll need two to three hours.
   - q: Can I buy a padlock at the bridge?
     a: Don't count on it. Pick one up at a hardware stall or souvenir shop elsewhere in Old Town before you walk down. Keep the key or bin it rather than throwing it in the stream.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-27'
 eventVerifiedOn: '2026-12-24'
 ---
 
@@ -74,7 +74,7 @@ The ground is cobbled and uneven, and the gorge path gets slick from spray near 
 
 ## Leaving a lock without the fuss
 
-The bridge is public and unticketed, and Google lists it as open 24 hours. You don't book anything and there's no queue. You simply walk on.
+The bridge is public and unticketed, and you can cross it at any hour. You don't book anything and there's no queue. You simply walk on.
 
 - **Bring your lock with you.** Hardware stalls and souvenir shops around Old Town sell padlocks. Don't count on a seller standing at the bridge.
 - **Use the Georgian name if you're asking the way.** The name translates as *siq'varulis khidi* (სიყვარულის ხიდი). Most locals will simply point you to "Abanotubani".

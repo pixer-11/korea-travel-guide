@@ -78,7 +78,7 @@ That age shows in the details. Look for:
 - **Displays of armour, swords and documents** on the lower floors
 - **The top-floor windows**, open to the city, the Seto Inland Sea and the hills of Shikoku
 
-The castle is consistently rated among the best sights in Shikoku and draws well over 17,000 Google reviews. Expect company, not solitude.
+The castle is consistently rated among the best sights in Shikoku. Expect company, not solitude.
 
 ## Getting up Mount Katsuyama
 

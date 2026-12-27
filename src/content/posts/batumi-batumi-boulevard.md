@@ -78,15 +78,16 @@ faq:
   - q: When is the quietest time to visit Batumi Boulevard?
     a: It's usually calmest from 7am to 9am on weekdays and 7am to 10am at weekends. Avoid weekends between 12pm and 11pm, when it's typically at its busiest.
   - q: Is Batumi Boulevard open at night?
-    a: Google lists the park as open 24 hours. The cafés and bars along it keep their own hours, so check those separately. The port end, with the Ali and Nino sculpture and the Alphabet Tower, is lit after dark.
+    a: The park is open day and night. The cafés and bars along it keep their own hours, so check those separately. The port end, with the Ali and Nino sculpture and the Alphabet Tower, is lit after dark.
   - q: How long does it take to walk Batumi Boulevard?
     a: The boulevard is roughly seven kilometres long, so walking all of it one way takes a couple of hours. Two to three hours is enough for the Old Boulevard and the port end. Public bikes are a faster way to cover it.
   - q: Can you swim off Batumi Boulevard?
-    a: Yes. The beach is pebble, so bring water shoes and a thick towel or mat. The sea is warmest from roughly June to September, and the seabed drops away quickly near the shore.
+    a: Yes. It's a pebble beach, so bring water shoes and a thick towel or mat. The sea is warmest from roughly June to September, and the seabed drops away quickly near the shore.
   - q: What is near Batumi Boulevard?
     a: The Ali and Nino sculpture, the Alphabet Tower, the Batumi Lighthouse and a Ferris wheel are at the port end. Europe Square, Piazza and the Chacha Clock Tower are a short walk inland in the old town.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 ## A city that faces the sea
 
@@ -135,7 +136,7 @@ A few habits make the visit easier:
 - **Check prices before you sit.** Seafront menus are on the pricier side compared with places a few streets inland, so look at the menu first.
 - **Rent a bike** from the city's public bike stations along the route to cover the full length.
 
-Google lists the park as open 24 hours a day. The cafés and bars along the route keep their own hours, so check any you plan to visit.
+The park is open at all hours. The cafés and bars along the route keep their own hours, so check any you plan to visit.
 
 ## Getting there and moving along it
 

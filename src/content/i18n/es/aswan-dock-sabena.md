@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: aswan-dock-sabena
-srcHash: 'd8d9cdd73a06'
+srcHash: '34bfa52265bf'
 title: 'Dock Sabena: guía de viaje de Asuán (4.4★)'
-description: 'En Abu al-Rish Qibli, en la orilla oriental del Nilo y algo al sur del centro de Asuán, se encuentra Dock Sabena, un pequeño embarcadero que figura en Google como abierto las 24 horas. Tiene 4.4★ (159 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En Abu al-Rish Qibli, en la orilla oriental del Nilo y algo al sur del centro de Asuán, se encuentra Dock Sabena, un pequeño embarcadero que figura en Google como abierto las 24 horas. Tanto entre semana como el fin de semana, la franja más tranquila va de 7am a 10am. Conviene evitar las noches del fin de semana entre las 9pm y las 11pm, que suelen ser las horas de mayor afluencia.
+description: 'En Abu al-Rish Qibli, en la orilla oriental del Nilo y algo al sur del centro de Asuán, se encuentra Dock Sabena, un pequeño embarcadero abierto las 24 horas. Tiene 4.4★ (159 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: En Abu al-Rish Qibli, en la orilla oriental del Nilo y algo al sur del centro de Asuán, se encuentra Dock Sabena, un pequeño embarcadero abierto las 24 horas. Tanto entre semana como el fin de semana, la franja más tranquila va de 7am a 10am. Conviene evitar las noches del fin de semana entre las 9pm y las 11pm, que suelen ser las horas de mayor afluencia.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Dock Sabena?
     a: Por lo general, la mayor calma se da entre las 7am y las 10am, sin diferencia entre días laborables y fines de semana. Las noches del fin de semana, de 9pm a 11pm, son las de más movimiento, así que es preferible evitarlas en la medida de lo posible.
   - q: ¿Cómo se llega a Dock Sabena desde el centro de Asuán?
     a: Lo más práctico es tomar un taxi desde la Corniche en dirección sur hasta Abu al-Rish Qibli. Enseñe al conductor la dirección o el código plus 4V4X+9VQ y pacte el precio antes de arrancar.
   - q: ¿Está abierto Dock Sabena por la noche?
-    a: Según Google, abre las 24 horas. En la práctica, sin embargo, el acceso queda en manos del personal de la entrada y de los horarios de los barcos, de modo que conviene llevar el pasaporte y saber en qué embarcación va a subir.
+    a: Está abierto día y noche. En la práctica, sin embargo, el acceso queda en manos del personal de la entrada y de los horarios de los barcos, de modo que conviene llevar el pasaporte y saber en qué embarcación va a subir.
   - q: ¿Qué se puede ver cerca de Dock Sabena?
     a: El templo de Filae, la antigua presa de Asuán y el obelisco inacabado quedan a pocos minutos en coche. En dirección al centro de la ciudad se encuentran el Museo Nubio y la Corniche.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -41,7 +41,7 @@ Acuerde la tarifa antes de que el coche se ponga en marcha. Es la costumbre habi
 
 ## Cuándo está más tranquilo el río
 
-Aunque Google indica que Dock Sabena abre las 24 horas, lo que de verdad importa es saber cuándo hay menos gente. La calma suele reinar entre las **7am y las 10am**, igual entre semana que en fin de semana. Además, es la franja más fresca del día en Asuán, algo nada desdeñable entre mayo y septiembre, cuando por la tarde se superan con frecuencia los 40°C.
+Dock Sabena está abierto a todas horas, pero lo que de verdad importa es saber cuándo hay menos gente. La calma suele reinar entre las **7am y las 10am**, igual entre semana que en fin de semana. Además, es la franja más fresca del día en Asuán, algo nada desdeñable entre mayo y septiembre, cuando por la tarde se superan con frecuencia los 40°C.
 
 Procure no llegar a primera hora de la noche, cuando suelen acumularse embarques y desembarques y los taxis se disputan el sitio junto a la entrada.
 

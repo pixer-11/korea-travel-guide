@@ -80,18 +80,18 @@ faq:
       seafront and its seafood market are an easy stop for dinner afterwards.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-13'
+updatedDate: '2026-12-27'
 ---
 
 ## A grass slope under a white turbine
 
 The landmark gives the place its name. A tall white wind turbine stands on the headland above Ya Nui, and the hillside below it drops away towards the Andaman Sea. There's no ticket gate or boardwalk. You get a roadside pull-off, a kiosk, and grass sloping towards a wide stretch of water.
 
-Most people come for the hour around sunset, and you can see why within a minute of parking. The sun goes down over open sea, and the coastline curves away on both sides. Google lists the site as open 24 hours. In practice it's an unfenced lookout beside a public road, not a venue with doors.
+Most people come for the hour around sunset, and you can see why within a minute of parking. The sun goes down over open sea, and the coastline curves away on both sides. It's an unfenced lookout beside a public road, so you can stop at any hour.
 
 ## Reading the view
 
-Face the water and get your bearings. Here's what's in front of you:
+Face the water and get your bearings. Here's what you can see around you:
 
 - **Ya Nui Beach**, the small cove directly below, popular for snorkelling and kayaking
 - **Koh Man**, the small island just offshore from Ya Nui
@@ -141,7 +141,7 @@ The season decides how good your sunset is. Phuket's dry season runs roughly fro
 
 From about May to October the southwest monsoon brings cloud, rain squalls and a rougher sea. Evenings are hit and miss. Sometimes a storm cloud breaks up and the sunset beats any in the dry season, but often the sun just disappears into grey. Check the cloud cover on the day before you make a trip south. Bring rain protection for the scooter ride home.
 
-Plan for 45 minutes to an hour and a half. That's enough to arrive, settle in, watch the sunset and leave before the road gets busy.
+For sunset, plan for about an hour and a half. That's enough to arrive, settle in, watch the sunset and wait for the first rush of traffic to clear.
 
 ## Before or after: the Rawai loop
 

@@ -33,7 +33,7 @@ faq:
   - q: How do I get to Taiping Old Street from Chiayi city?
     a: The usual route is by car or scooter through Meishan Township, then up the 36 Bends road to Taiping Village. Public transport into the hills is limited. Check current Chiayi County bus or tourist shuttle timetables for Meishan and Taiping before you set off.
   - q: Is Taiping Old Street open at night?
-    a: The street is a public lane, and Google lists it as open 24 hours. Stalls and shops set their own hours, though, and many close after dark. Daytime is when there's actually something to see and eat.
+    a: The street is a public lane, open day and night. Stalls and shops set their own hours, though, and many close after dark. Daytime is when there's actually something to see and eat.
   - q: Is the Taiping Suspension Bridge part of the old street?
     a: It's nearby, but it runs separately. The bridge has its own hours and entry arrangements, and it can close for weather. Check the official Chiayi County tourism information for this month's times before you go.
   - q: How long should I spend at Taiping?
@@ -43,6 +43,7 @@ faq:
 aiGenerated: true
 draft: false
 photoless: true
+updatedDate: '2026-12-27'
 ---
 ## A village at the top of the switchbacks
 
@@ -54,7 +55,7 @@ The old street is short and walkable. Most people come for three things together
 
 The street is known locally as Taiping Old Street. Its character comes from buildings put up during the Japanese colonial period. You'll see low facades, timber and plaster details, and ground floors opening straight onto the lane. Today most of them sell food, tea and souvenirs.
 
-The street itself has no gate and no ticket. You can walk it any time, and Google lists it as open 24 hours. That only applies to the public lane, though. Each stall keeps its own hours, so arriving after dark mostly means shuttered fronts and a quiet mountain road.
+The street itself has no gate and no ticket. You can walk it at any time of day. That only applies to the public lane, though. Each stall keeps its own hours, so arriving after dark mostly means shuttered fronts and a quiet mountain road.
 
 Walk to one end and back slowly. Look up above the shop signs at the older upper storeys, which are easy to miss when you're watching the food. Then step off onto the side paths for views down the valley.
 
@@ -103,7 +104,7 @@ A few habits make the day easier.
 
 **Order simply.** Pointing and holding up fingers works at most stalls. Saying 這個 (zhège, "this one") and 謝謝 (xièxie, "thank you") goes a long way.
 
-**Pack a layer.** Even in warm months, the air at Taiping can feel noticeably fresher than the plains. Mist and light rain can roll in quickly.
+**Pack a layer.** Even in warm months, the air at Taiping can feel noticeably fresher than the air down on the plains. Mist and light rain can roll in quickly.
 
 ## Building a Meishan day around it
 

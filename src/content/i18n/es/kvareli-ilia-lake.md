@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kvareli-ilia-lake
-srcHash: '606d165a4b20'
+srcHash: 'cc6afe4bca65'
 title: 'Lago Ilia: guía de viaje de Kvareli (4.6★)'
 description: 'Al norte de Kvareli, en la región vinícola georgiana de Kajetia, el lago Ilia es un embalse con las montañas como telón de fondo. 4.6★ (235 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Con las montañas como telón de fondo, el lago Ilia es un embalse situado justo al norte de Kvareli, en Kajetia, la región vinícola de Georgia. Se llega en un breve trayecto en taxi desde el centro, y el paseo por la orilla lleva entre una y dos horas. Conviene ir por la mañana, en primavera o durante la vendimia de septiembre–octubre, cuando las cumbres del Cáucaso que se alzan tras el agua suelen verse con mayor nitidez. La visita se completa bien con los túneles de vino de Kvareli y la ciudadela de Gremi.
@@ -24,7 +24,7 @@ Es un lugar pequeño y tranquilo. Pocos viajeros extranjeros se adentran tanto e
 
 ## Un lago al pie de las montañas
 
-El lago Ilia es un embalse artificial. Se encuentra en el límite norte de Kvareli, justo donde termina el fondo del valle y empiezan las laderas. Su dirección completa en Google se reduce a un código plus, XQ4W+3FC, en una carretera sin nombre, lo que da una idea de su discreción.
+El lago Ilia es un embalse artificial. Se encuentra en el límite norte de Kvareli, justo donde termina el fondo del valle y empiezan las laderas. Su dirección completa se reduce a un código plus, XQ4W+3FC, en una carretera sin nombre, lo que da una idea de su discreción.
 
 La mayoría de los visitantes recorre la orilla, se sienta en algún banco frente a las montañas y toma la fotografía que todos vienen a buscar: la cresta reflejada en el agua inmóvil. Como el agua está más en calma a primera hora, la mañana ofrece las mejores posibilidades de lograr un reflejo nítido.
 
@@ -34,7 +34,7 @@ No es una excursión de montaña, sino un simple paseo. Calcule entre una y dos 
 
 El lago lleva el nombre de Ilia Chavchavadze, escritor y personalidad pública del siglo XIX a quien los georgianos consideran el padre de la nación moderna. La Iglesia ortodoxa georgiana lo canonizó como san Ilia el Justo. Nació en Kvareli, y la localidad no lo ha olvidado.
 
-La casa familiar, en el centro del pueblo, se ha convertido en casa museo y constituye una segunda parada lógica después del lago. Juntas, ambas visitas explican por qué los georgianos se acercan hasta aquí y por qué el pueblo honra su nombre de esa manera.
+La casa familiar, en el centro del pueblo, se ha convertido en casa museo y constituye una segunda parada lógica después del lago. Juntas, ambas visitas explican por qué los georgianos vienen en coche hasta aquí y por qué el lago lleva su nombre.
 
 En georgiano, el lago se llama **ილიას ტბა** (*Ilias tba*, «el lago de Ilia»). Los conductores y la gente del lugar lo reconocerán antes por este nombre que por el inglés.
 

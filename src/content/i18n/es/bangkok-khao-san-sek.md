@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bangkok-khao-san-sek
-srcHash: '9cf61dc30662'
+srcHash: '60c6b49399c6'
 title: Khao San Sek en Bangkok
 description: 'Khao San Sek es un restaurante de Bangkok recién inaugurado y liderado por la chef Pam que ya está dando de qué hablar por colocar en el centro de cada plato los cinco ingredientes fundamentales de Tailandia: arroz, chile, coco, salsa de pescado y azúcar de palma.'
 quickAnswer: 'Khao San Sek es un restaurante de Bangkok recién inaugurado y liderado por la chef Pam que ya está dando de qué hablar por colocar en el centro de cada plato los cinco ingredientes fundamentales de Tailandia: arroz, chile, coco, salsa de pescado y azúcar de palma. Como fue nombrado la apertura más interesante del año en la lista Top Tables 2026 de BK Magazine, es de esperar que la demanda de mesas sea alta, así que conviene llamar o reservar en línea con anticipación en lugar de presentarse sin aviso. Conviene pensarlo como una comida de destino y no como algo rápido, y confirmar directamente con el restaurante los horarios vigentes y su política de reservas antes de ir.'
@@ -36,7 +36,7 @@ En este restaurante recién abierto cabe esperar una propuesta guiada por el che
 
 Dado el reconocimiento de Top Tables, es de esperar que Khao San Sek se llene rápido, especialmente en las noches de fin de semana y durante los meses más frescos y turísticos de Bangkok, de noviembre a febrero. Como suele pasar con cualquier apertura que genera expectación, los horarios de atención, los días de funcionamiento y las políticas de reserva pueden cambiar durante el primer año, así que conviene confirmar los detalles directamente a través de los canales oficiales del restaurante o de una plataforma de reservas de confianza, sin fiarse de listados de terceros.
 
-Si todavía no es posible reservar en línea, lo más seguro es llamar con anticipación o revisar la cobertura local reciente —BK Magazine, cuentas de Instagram gastronómicas de Bangkok o el perfil comercial en vivo de Google— en lugar de presentarse sin previo aviso.
+Si todavía no es posible reservar en línea, lo más seguro es llamar con anticipación o revisar la cobertura local reciente —BK Magazine o cuentas gastronómicas de Instagram de Bangkok— en lugar de presentarse sin previo aviso.
 
 En cuanto al presupuesto, conviene contar con una comida de gama media-alta, lejos de los precios de un puesto callejero. En Bangkok, los restaurantes que ofrecen menús degustación diseñados por el chef suelen ser más caros que los locales informales.
 

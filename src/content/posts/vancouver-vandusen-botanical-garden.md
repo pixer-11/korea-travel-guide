@@ -19,50 +19,44 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Sedum_spathulifolium_-_VanDusen_Botanical_Garden_-_Vancouver,_BC.jpg"
 place:
-  id: "ChIJwW3HeIZzhlQRVxJgWI8VjAg"
-  name: "VanDusen Botanical Garden"
-  address: "5251 Oak St, Vancouver, BC V6M 4H1, Canada"
+  id: ChIJwW3HeIZzhlQRVxJgWI8VjAg
+  name: VanDusen Botanical Garden
+  address: 5251 Oak St, Vancouver, BC V6M 4H1, Canada
   rating: 4.7
   userRatingsTotal: 13989
-  googleMapsUrl: "https://maps.google.com/?cid=615890954450113111&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=615890954450113111&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 49.239568999999996
   lng: -123.13254049999998
-  phone: "+1 604-257-8463"
-  openingHours:
-    - "Monday: 10:00 AM – 2:00 PM"
-    - "Tuesday: 10:00 AM – 2:00 PM"
-    - "Wednesday: 10:00 AM – 2:00 PM"
-    - "Thursday: 10:00 AM – 2:00 PM"
-    - "Friday: 10:00 AM – 2:00 PM"
-    - "Saturday: 10:00 AM – 2:00 PM"
-    - "Sunday: 10:00 AM – 2:00 PM"
+  phone: +1 604-257-8463
   busyness:
-    updated: 2026-11-04
+    updated: 2026-11-04T00:00:00.000Z
     weekdayQuiet:
       - 10
     weekendBusy:
       - 11
       - 12
       - 13
-    venueId: "ven_67416a56384957674a785652516c687a5a4965483357774a496843"
+    venueId: ven_67416a56384957674a785652516c687a5a4965483357774a496843
+  hoursOmitted: 'Seasonal hours: 10am–2pm from mid-November through December, 10am–3:30pm in January and February, 9am until 5–7pm from March to October.'
 tags:
   - "vancouver"
   - "hidden gem"
-quickAnswer: VanDusen Botanical Garden sits at 5251 Oak St in Vancouver's Shaughnessy area, about a 15–20 minute walk from Canada Line's Oakridge–41st Avenue station, or right beside the Oak Street bus. It opens 10am–2pm daily. Weekdays between 10am and 11am are usually the quietest, while weekends from 11am to 2pm are the busiest and best avoided.
+quickAnswer: VanDusen Botanical Garden sits at 5251 Oak St in Vancouver's Shaughnessy area, about a 15–20 minute walk from Canada Line's Oakridge–41st Avenue station, or right beside the Oak Street bus. From mid-November to the end of December it's open only 10am–2pm, but from March to October it opens at 9am and closes between 5pm and 7pm. Weekdays before 11am are usually the quietest.
 faq:
   - q: When is the quietest time to visit VanDusen Botanical Garden?
-    a: Weekdays between 10am and 11am are typically the calmest. On weekends, the busiest stretch is 11am–2pm, so arrive right at the 10am opening if you can only come on a Saturday or Sunday.
+    a: Weekdays before 11am are typically the calmest. On weekends, the busiest stretch is 11am–2pm, so arrive right at opening if you can only come on a Saturday or Sunday.
   - q: What are VanDusen's opening hours?
-    a: Google lists 10am–2pm every day, but hours change through the year and the Festival of Lights runs on its own evening schedule. Check the official VanDusen website for this month's times.
+    a: They follow the season. From mid-November to the end of December the garden is open 10am–2pm, and in January and February 10am–3:30pm. From March to October it opens at 9am and closes between 5pm and 7pm, latest in summer. Last entry is 30 minutes before closing, and the garden is closed on 25 December. The Festival of Lights runs on its own evening schedule.
   - q: How do I get to VanDusen without a car?
     a: Take the 17 Oak bus, which stops close to the entrance at 5251 Oak St. Or ride the Canada Line to Oakridge–41st Avenue and walk about 15–20 minutes west and north.
   - q: How long should I spend at VanDusen?
-    a: Plan on two to three hours. That's enough for the main loop, the Elizabethan hedge maze and a café stop within the current four-hour opening window.
+    a: Plan on two to three hours. That's enough for the main loop, the Elizabethan hedge maze and a café stop, and it fits even the short winter hours.
   - q: What else is nearby?
-    a: Queen Elizabeth Park and the Bloedel Conservatory are a short walk east along 33rd Avenue. Visit VanDusen first because of its early closing time.
+    a: Queen Elizabeth Park and the Bloedel Conservatory are a short walk east along 33rd Avenue. In winter, visit VanDusen first because it closes early.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## Fifty-five acres on an old golf course
@@ -71,11 +65,11 @@ VanDusen was not always a garden. The land was once part of the Shaughnessy Golf
 
 Today it covers roughly 55 acres at the corner of Oak Street and West 37th Avenue. The plantings are arranged by region and theme, so a single loop can take you from Himalayan rhododendrons to a stand of Pacific Northwest natives in a few minutes. Flowers and art installations change through the year, and you can eat on site.
 
-## Working with a four-hour window
+## Short days in winter, long ones in summer
 
-The schedule shapes the whole visit. Google lists the garden as open 10am–2pm every day of the week. That is a short window, and it usually reflects the darker months, so hours shift through the year. Check the official VanDusen site for this month's times before you set out.
+The schedule shapes the whole visit. From mid-November to the end of December the garden is open only 10am–2pm, and in January and February it closes at 3:30pm. From March to October it opens at 9am and closes between 5pm and 7pm, latest in summer. Last entry is always 30 minutes before closing. The dates move a little from year to year, so check the official VanDusen site before you set out.
 
-With four hours, arrive close to opening. It's calmest between 10am and 11am on weekdays, which also gives you the full stretch before the gates close. On weekends, try not to arrive after 11am; from then until the 2pm close is when the paths, café and maze fill up.
+Arrive close to opening, above all in winter. Weekdays are calmest before 11am, which also gives you the full stretch before the gates close. On weekends, try not to arrive between 11am and 2pm, when the paths, café and maze fill up.
 
 A comfortable visit takes two to three hours. That covers the main loop, a stop at the maze and a coffee, and still leaves time to wander off toward whatever is flowering that week.
 
@@ -105,11 +99,11 @@ You can get here easily without a car. The garden's address is 5251 Oak St, on t
 - **SkyTrain:** Canada Line to Oakridge–41st Avenue, then walk about 15–20 minutes west and north through quiet residential streets.
 - **Car:** there is an on-site parking lot off the main entrance. It fills on weekend middays, which is one more reason to come early.
 
-Queen Elizabeth Park, with the Bloedel Conservatory dome on its summit, is a short walk east along 33rd Avenue. Pairing the two makes a full green day, but plan VanDusen first because of its early close.
+Queen Elizabeth Park, with the Bloedel Conservatory dome on its summit, is a short walk east along 33rd Avenue. Pairing the two makes a full green day, but in winter plan VanDusen first because it closes early.
 
 ## Moving through the garden without the crowd
 
-Doing it in the right order makes the visit easier. Pick up a map at the entrance; the paths loop and fork, and the signage names collections rather than directions. Ask at the front desk what is in bloom that week. Staff and volunteers track it closely, and it's the best way to decide where to spend your limited hours.
+Doing it in the right order makes the visit easier. Pick up a map at the entrance; the paths loop and fork, and the signage names collections rather than directions. Ask at the front desk what is in bloom that week. Staff and volunteers track it closely, and it's the best way to decide where to spend your time.
 
 A few habits that help:
 
@@ -122,6 +116,6 @@ Picnics on the lawns are part of the Vancouver garden habit. Bring a jacket outs
 
 ## Eating on site
 
-Two options sit near the entrance: a casual café for coffee, soup and something quick, and a fine-dining restaurant for a proper sit-down meal. With a 2pm close, the café is the practical choice. Eat early or after your loop, rather than losing your quiet 10am window to a table.
+Two options sit near the entrance: a casual café for coffee, soup and something quick, and a fine-dining restaurant for a proper sit-down meal. When the garden closes at 2pm, the café is the practical choice. Eat after your loop, rather than losing the quiet first hour to a table.
 
 If you want the restaurant, book ahead and check that its service hours suit your visit, since they may differ from the garden's. For a wider choice of food afterwards, Oakridge and the shops along Cambie Street are a short bus ride or walk east.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mexico-city-taqueria-arandas
-srcHash: '50e71673e817'
+srcHash: '4c1714a9910f'
 title: 'Taquería Arandas: dónde comer en la Ciudad de México (4.2★)'
 description: En Av. 5 de Mayo 46, a pocas cuadras del Zócalo en el Centro Histórico de la Ciudad de México, la Taquería Arandas abre las 24 horas todos los días. Con 4.2★ (11,604 reseñas), le contamos qué opinan los visitantes, su horario y algunos consejos.
 quickAnswer: En el Centro Histórico de la Ciudad de México, a pocas cuadras del Zócalo, la Taquería Arandas ocupa el número 46 de la Av. 5 de Mayo y abre las 24 horas todos los días. Si quiere esperar lo menos posible, vaya entre las 7am y las 10am, cualquier día de la semana. Los fines de semana conviene evitar la franja de 12pm a 11pm, cuando se llena más.
@@ -22,7 +22,7 @@ faq:
 
 Entre fachadas antiguas de piedra, la concurrida calle 5 de Mayo une el Palacio de Bellas Artes con el Zócalo, en dirección este. La Taquería Arandas está en el número 46, en el tramo más cercano a la plaza. Por su puerta desfilan durante todo el día oficinistas, compradores y turistas.
 
-Según Google, se trata de una sucursal sencilla de una cadena con muchos años de historia, especializada en el estilo de los tacos de puesto callejero. La descripción se ajusta bien a lo que encontrará: tacos rápidos e informales a precios de económicos a moderados, sin manteles de por medio. Es una de las taquerías con más reseñas del Centro y sus calificaciones son buenas de forma constante. No espere un hallazgo tranquilo y desconocido, sino una barra llena de gente.
+Es una sucursal sencilla de una cadena con muchos años de historia, especializada en la comida típica de los camiones de tacos. Aquí encontrará tacos que se sirven rápido, en un ambiente informal y sin manteles, a precios que van de económicos a moderados. Es una de las taquerías con más reseñas del Centro y sus calificaciones son buenas de forma constante. No espere un hallazgo tranquilo y desconocido, sino una barra llena de gente.
 
 ## Cómo llegar al número 46
 

@@ -75,7 +75,7 @@ Start with the facade, from the middle of the square. Bands of white and dark gr
 
 To the left stands the tall brick bell tower, a late 16th-century addition attributed to Pellegrino Tibaldi. Brick against polished stone tells you this church was built in stages. The first church here was founded at the end of the 6th century by Theodelinda, the Lombard queen who still runs through Monza's history.
 
-Inside, the nave is darker and richer than the striped front suggests. There is gilding, painted vaults and side chapels running toward the altar. The editorial line on the place is accurate: a centuries-old church with ornate frescoes and a treasury of relics. The parish uses the building every day, and it is one of the most-reviewed sights in the Brianza.
+Inside, the nave is darker and richer than the striped front suggests. There is gilding, painted vaults and side chapels running toward the altar. This is a centuries-old church with ornate frescoes and a treasury of relics, and the parish still uses it every day.
 
 ## Theodelinda's Chapel and the Iron Crown
 

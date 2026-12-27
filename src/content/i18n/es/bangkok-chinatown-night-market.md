@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bangkok-chinatown-night-market
-srcHash: '39dbe7c53962'
+srcHash: '99770079a305'
 title: 'Mercado Nocturno de Chinatown: dónde comer en Bangkok'
 description: Después de las 18:00, cuando se encienden los letreros de neón y las cocinas callejeras sacan sus carritos a Yaowarat Road y a callejuelas como Soi Texas y Phadungdao, vale la pena adentrarse en el barrio chino de Bangkok (Yaowarat).
 quickAnswer: Después de las 18:00, cuando se encienden los letreros de neón y las cocinas callejeras sacan sus carritos a Yaowarat Road y a callejuelas como Soi Texas y Phadungdao, vale la pena adentrarse en el barrio chino de Bangkok (Yaowarat). Conviene empezar cerca del arco de Odeon Circle e ir probando platillos —mariscos a la parrilla, boat noodles y pato asado— mientras se avanza hacia el Wat Traimit. Hay que calcular entre 2 y 3 horas de recorrido a pie, ir con hambre y, sobre todo, llegar con el estómago vacío en lugar de después de una comida abundante.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-El barrio chino de Bangkok, conocido localmente como Yaowarat, es desde finales del siglo XVIII un centro del comercio chino-tailandés y de la comida callejera, cuando los primeros comerciantes chinos se establecieron a orillas del río Chao Phraya. Hoy en día, el Mercado Nocturno de Chinatown —concentrado en torno a Maha Chak Road y Yaowarat Road, en el distrito de Samphanthawong— es uno de los tramos con mayor densidad de puestos callejeros de toda la ciudad: tiene una calificación de 4,5 en Google con casi 3.900 reseñas, una cifra notable tratándose de un destino sin carta fija y con vendedores que cambian constantemente.
+El barrio chino de Bangkok, conocido localmente como Yaowarat, es desde finales del siglo XVIII un centro del comercio chino-tailandés y de la comida callejera, cuando los primeros comerciantes chinos se establecieron a orillas del río Chao Phraya. Hoy en día, el Mercado Nocturno de Chinatown —concentrado en torno a Maha Chak Road y Yaowarat Road, en el distrito de Samphanthawong— es uno de los tramos con mayor densidad de puestos de comida callejera de toda la ciudad, sin carta fija y con vendedores que cambian constantemente.
 
 No se trata de un food hall organizado, sino de un mercado vivo y caótico donde los woks se encienden al caer la noche y el olor a mariscos asados al carbón se mezcla con el incienso de los templos cercanos.
 
@@ -40,13 +40,13 @@ El tramo de Yaowarat Road entre Odeon Circle y la puerta de Chinatown está repl
 - **Sopa de nido de golondrina y sopa de aleta de tiburón**: son opciones que generan controversia, pero están históricamente ligadas a la identidad de Chinatown como distrito comercial chino; quien prefiera evitarlas puede simplemente pasar de largo.
 - **Pato asado y char siu**, colgados en los escaparates, son una opción confiable y de bajo riesgo para quien busque algo más familiar.
 - **Ba-mee** (fideos de huevo con wontón) y **tortillas de ostión** (oh suan) completan el lado salado de la oferta.
-- Para el postre, conviene buscar los puestos de **gui chai** (empanadillas chinas de cebollín) y de arroz con mango en los bordes del mercado.
+- Conviene buscar los **gui chai** (empanadillas chinas de cebollín) en los bordes del mercado y terminar con un arroz glutinoso con mango de alguno de los carritos.
 
 Las porciones son pequeñas y económicas de forma deliberada: la idea es probar cinco o seis puestos distintos en lugar de llenarse en uno solo.
 
 ## Cuándo ir
 
-El mercado cobra vida después de las **18:00** y funciona hasta cerca de la medianoche, con el momento de mayor afluencia y oferta completa entre las 19:00 y las 21:00. Llegar antes significa encontrar menos opciones y puestos aún montándose a medias; llegar demasiado tarde (después de las 23:00) implica el riesgo de que algunos vendedores ya estén recogiendo. Las noches entre semana son notablemente más tranquilas que los viernes y sábados, cuando tanto locales como turistas llenan los estrechos sois.
+El mercado cobra vida después de las **18:00** y suele ser entre las 19:00 y las 21:00 cuando hay más gente y están abiertos todos los puestos. Los vendedores empiezan a recoger hacia la medianoche. Llegar antes significa encontrar menos opciones y puestos aún montándose a medias; llegar demasiado tarde (después de las 23:00) implica el riesgo de que algunos vendedores ya estén recogiendo. Las noches entre semana son notablemente más tranquilas que los viernes y sábados, cuando tanto locales como turistas llenan los estrechos sois.
 
 Conviene evitar el mercado en días de lluvia intensa, ya que es completamente al aire libre y los puestos suelen cerrar antes si el clima se complica.
 

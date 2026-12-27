@@ -16,31 +16,24 @@ heroImage:
     y: 45
 gallery: []
 place:
-  id: "ChIJXVS_g33aQkARUS5-tggHn9E"
-  name: "The Akhaltsikhe Synagogue"
-  address: "JXVJ+X4G, Akhaltsikhe, Georgia"
+  id: ChIJXVS_g33aQkARUS5-tggHn9E
+  name: The Akhaltsikhe Synagogue
+  address: JXVJ+X4G, Akhaltsikhe, Georgia
   rating: 4.8
   userRatingsTotal: 65
-  googleMapsUrl: "https://maps.google.com/?cid=15104799409226788433&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=15104799409226788433&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 41.6449481
   lng: 42.9803298
-  phone: "+995 599 93 72 80"
-  openingHours:
-    - "Monday: Open 24 hours"
-    - "Tuesday: Open 24 hours"
-    - "Wednesday: Open 24 hours"
-    - "Thursday: Open 24 hours"
-    - "Friday: Open 24 hours"
-    - "Saturday: Open 24 hours"
-    - "Sunday: Open 24 hours"
+  phone: +995 599 93 72 80
+  hoursOmitted: 'No set visiting hours: the prayer hall is usually locked.'
 tags:
   - "akhaltsikhe"
   - "old quarter"
-quickAnswer: The Akhaltsikhe Synagogue sits in Akhaltsikhe, the main town of Georgia's Samtskhe-Javakheti region, and it is one of the last physical traces of a Jewish community that once filled this town. It's a quieter stop that most visitors to Rabati Castle never see. Google lists it as open 24 hours, but the prayer hall may be locked, so expect a short visit of 20–40 minutes and be ready to find a caretaker.
+quickAnswer: The Akhaltsikhe Synagogue sits in Akhaltsikhe, the main town of Georgia's Samtskhe-Javakheti region, and it is one of the last physical traces of a Jewish community that once filled this town. It's a quieter stop that most visitors to Rabati Castle never see. There are no set visiting hours and the prayer hall may be locked, so expect a short visit of 20–40 minutes and be ready to find a caretaker.
 faq:
   - q: Is the Akhaltsikhe Synagogue really open 24 hours?
-    a: Google lists it as open 24 hours, but that mainly reflects access to the site. The prayer hall is often locked, so go in daylight and be ready to ask nearby or through your guesthouse for whoever holds the key.
+    a: There are no set visiting hours. The prayer hall is often locked, so go in daylight and be ready to ask nearby or through your guesthouse for whoever holds the key.
   - q: How do I get to the synagogue from Tbilisi?
     a: Take a marshrutka from Tbilisi's Didube bus station to Akhaltsikhe, a trip of about three to four hours. Then enter the plus code JXVJ+X4G into Google Maps, and walk or take a short taxi ride into the old part of town.
   - q: How long should I spend there?
@@ -51,9 +44,9 @@ faq:
     a: Rabati Castle is in town. The Vardzia cave monastery is about 60 km south, Sapara Monastery is a short drive into the hills, and the spa town of Borjomi is about an hour away on the road back to Tbilisi.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-27'
 ---
-## A prayer hall that outlived its congregation
+## A prayer hall that outlived most of its congregation
 
 Most people come to Akhaltsikhe for the castle. They photograph the gilded dome of Rabati, eat lunch, and drive on to Vardzia. Very few go looking for the synagogue, and that's the reason to go.
 
@@ -67,7 +60,7 @@ During the twentieth century, and especially from the 1970s onward, most Georgia
 
 Before you go, it helps to read a little about Georgian Jews. Their traditions are distinct from Ashkenazi ones, and they lived alongside Georgian Christians for well over a thousand years. Knowing that turns a quiet room into something you can actually read.
 
-## What "open 24 hours" really means here
+## Getting inside
 
 You can walk up to the building at any time of day. Whether the door is open is another matter.
 

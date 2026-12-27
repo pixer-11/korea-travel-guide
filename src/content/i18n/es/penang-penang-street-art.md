@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: penang-penang-street-art
-srcHash: '622c2d56d1f9'
+srcHash: 'cb387b46d03e'
 title: 'Arte urbano de Penang: guía de viaje (4.4★)'
 description: 'Por todo el casco antiguo de George Town, declarado Patrimonio de la Humanidad por la UNESCO, se reparten los murales y las caricaturas de hierro forjado del arte urbano de Penang, y sus callejuelas pueden recorrerse gratis a cualquier hora. 4.4★ (12,357 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Por todo el casco antiguo de George Town, declarado Patrimonio de la Humanidad por la UNESCO, se reparten los murales y las caricaturas de hierro forjado del arte urbano de Penang, y sus callejuelas pueden recorrerse gratis a cualquier hora. El mejor momento para ir es entre las 7am y las 9am, sea cual sea el día de la semana, porque es cuando menos gente hay. Los fines de semana, de 10am a 11pm, habrá que hacer cola para fotografiar las paredes más conocidas.
@@ -24,7 +24,7 @@ El punto de partida ideal es Armenian Street (Lebuh Armenian). Allí, dos niños
 
 Su otro muro célebre está en Ah Quee Street: un niño pintado sentado en una moto real, aparcada contra la pared. Por el resto de la cuadrícula de calles hay caricaturas negras de hierro forjado fijadas en las esquinas. Cada una lleva un texto sobre la historia de la calle, ya sean los oficios, los apodos o las rencillas entre clanes.
 
-Los murales están al aire libre y pueden verse las 24 horas. Aunque en Google aparecen ubicados en 316 Beach Street, las obras se reparten por todo el casco antiguo. La UNESCO inscribió George Town y Malaca (Melaka) de forma conjunta en 2008. El sol tropical ha desvaído mucho algunos de los murales más antiguos, y ese desgaste forma ya parte de su encanto.
+Los murales están al aire libre y pueden verse las 24 horas. Aunque el marcador del mapa está en 316 Beach Street, las obras se reparten por todo el casco antiguo. La UNESCO inscribió George Town y Malaca (Melaka) de forma conjunta en 2008. El sol tropical ha desvaído mucho algunos de los murales más antiguos, y ese desgaste forma ya parte de su encanto.
 
 ## Cómo organizar el recorrido
 

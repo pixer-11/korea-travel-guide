@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cotai-the-cotai-strip
-srcHash: '11bb5867234a'
+srcHash: '7c01a6965017'
 title: 'Cotai Strip: guía de viaje (4.7★)'
 description: 'En Cotai (Macao), a lo largo de la Estrada do Istmo, se alinean los gigantescos complejos de hoteles y casinos que forman el Cotai Strip, cuyo mejor momento llega al anochecer, con las fachadas iluminadas. 4.7★ (289 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En Cotai (Macao), a lo largo de la Estrada do Istmo, se alinean los gigantescos complejos de hoteles y casinos que forman el Cotai Strip. Conviene visitarlo al anochecer, cuando se iluminan las fachadas. Está abierto las 24 horas. Para recorrer a pie The Venetian, The Parisian, The Londoner y City of Dreams, reserve una velada de tres a cinco horas. Puede llegar en los autobuses lanzadera gratuitos de los complejos o en el metro ligero de la línea de Taipa (Taipa Line).
@@ -49,9 +49,9 @@ Como es imposible verlo todo en una noche, conviene elegir tres o cuatro.
 
 ## La Estrada do Istmo de noche
 
-El Strip cobra todo su sentido por la noche. La reseña editorial del lugar lo resume sin rodeos: enormes hoteles casino iluminados a ambos lados de una avenida bulliciosa. De día solo se ven hormigón y aparcamientos; cuando se pone el sol, cada fachada se transforma en un espectáculo de luces.
+El Strip cobra todo su sentido por la noche, cuando los enormes hoteles casino se iluminan a lo largo de una misma avenida bulliciosa. De día solo se ven hormigón y aparcamientos; cuando se pone el sol, cada fachada se transforma en un espectáculo de luces.
 
-Lo ideal es organizarse así: llegue a media tarde y cene en el interior de alguno de los complejos. Después, cuando empiecen a encenderse las luces, suba al mirador de la torre del Parisian o a una de las pasarelas. Como el Strip funciona las 24 horas, nada le cerrará las puertas. Eso sí, los centros comerciales y los restaurantes tienen su propio horario, así que consúltelo antes de salir.
+Lo ideal es organizarse así: llegue a media tarde y cene en el interior de alguno de los complejos. Después, cuando empiecen a encenderse las luces, suba al mirador de la torre del Parisian o a una de las pasarelas. El Strip en sí nunca cierra, pero los centros comerciales y los restaurantes tienen sus propios horarios, así que consúltelos antes de salir.
 
 Varios complejos están unidos por pasarelas y corredores cubiertos. Gracias a ellos se puede ir de The Venetian a The Parisian y de ahí a The Londoner sin lidiar con el tráfico. En los húmedos meses de verano, ese itinerario climatizado vale más que cualquier mapa.
 

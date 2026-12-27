@@ -71,7 +71,7 @@ faq:
   - q: When is the quietest time to visit Khan el-Khalili?
     a: Typically 11am–3pm on weekdays and 11am–2pm at weekends. Avoid weekends from 4pm–10pm, which are usually the busiest hours.
   - q: What are Khan el-Khalili's opening hours?
-    a: Google lists 11am–11pm every day. Individual shops set their own times, and patterns change during Ramadan and around Friday midday prayer, so treat these as a guide.
+    a: Most of the bazaar trades from about 11am to 11pm every day. Individual shops set their own times, and patterns change during Ramadan and around Friday midday prayer.
   - q: How do I get to Khan el-Khalili?
     a: Ask a taxi or ride-hailing driver for Al-Hussein Mosque, which sits at the main entrance. By metro, Bab El Shaaria on Line 3 is about a 15-minute walk away. From Al-Azhar Mosque, cross under Al-Azhar Street by the pedestrian underpass.
   - q: How long should I spend there?
@@ -80,7 +80,7 @@ faq:
     a: Al-Hussein Mosque is at the entrance. Al-Azhar Mosque is just across Al-Azhar Street. Al-Muizz Street, with the Qalawun complex, runs along the western edge, and the Wikala of al-Ghuri and Bab Zuweila are a short walk south.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-27'
 ---
 
 ## A market laid out in 1382
@@ -101,7 +101,7 @@ If you're coming from Al-Azhar Mosque, use the pedestrian underpass beneath Al-A
 
 ## What fills the shelves
 
-The editorial line on this place is "souvenirs, crafts, jewellery, clothing and spices", and that's accurate. Here's what you'll see over and over:
+The stalls sell souvenirs, crafts, jewellery, clothing and spices. Here's what you'll see over and over:
 
 - Pierced brass and coloured-glass lanterns, in sizes up to ones you can't carry home
 - Wooden boxes inlaid with mother-of-pearl

@@ -59,12 +59,12 @@ faq:
   - q: When is the best time to visit?
     a: Spring (October–November) and autumn (March–April) are the most comfortable seasons. Summer afternoons are hot and the hill road has little shade. Go in daylight, because the paths are empty after dark.
   - q: Is the park open at night?
-    a: Google lists the park as open 24 hours. The Ecoparque and other facilities keep their own schedules, though, and the park is best visited in daylight and early evening.
+    a: The park is open day and night. The Ecoparque and other facilities keep their own schedules, though, and the park is best visited in daylight and early evening.
   - q: What else is inside or next to the park?
     a: Inside the park you'll find the lake and rowing club, the Rosedal rose garden, the Teatro Griego Frank Romero Day amphitheatre, the Ecoparque wildlife centre and Cerro de la Gloria with the Monumento al Ejército de los Andes.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-26'
+updatedDate: '2026-12-27'
 ---
 
 ## Through the English gates
@@ -91,7 +91,7 @@ From Plaza Independencia, walk west along Av. Sarmiento and continue onto Av. Em
 
 Allow two hours for the gates, lake and Rosedal. Allow half a day if you add the hill. Summer afternoons are hot under a strong sun. October–November and March–April are milder, and in April the leaves turn gold.
 
-Google lists the park as open 24 hours. Park services and the Ecoparque keep their own schedules, so check those before you go. The park is a daytime and early-evening place: once it gets dark, the paths and the hill feel empty.
+The park is open day and night. Park services and the Ecoparque keep their own schedules, so check those before you go. The park is a daytime and early-evening place: once it gets dark, the paths and the hill feel empty.
 
 ## Doing the park the Mendocino way
 

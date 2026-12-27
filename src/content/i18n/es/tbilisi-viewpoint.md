@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tbilisi-viewpoint
-srcHash: '90c9d6dbad9c'
+srcHash: '3b3ba54a049f'
 title: 'Viewpoint: guía de viaje de Tiflis'
 description: En las colinas occidentales de Tiflis, por encima del barrio de Vake, se encuentra Viewpoint, un pequeño mirador con valoraciones siempre altas. Su código plus (MQW2+XR) lo sitúa en la misma loma boscosa que el lago de la Tortuga.
 quickAnswer: En las colinas occidentales de Tiflis, por encima del barrio de Vake, se encuentra Viewpoint, un pequeño mirador con valoraciones siempre altas. Su código plus (MQW2+XR) lo sitúa en la misma loma boscosa que el lago de la Tortuga. Figura como abierto las 24 horas y recibe pocos visitantes. Introduzca el código plus en su aplicación de mapas y suba a última hora de la tarde o hacia el atardecer, cuando la luz es mejor. Reserve entre 30 y 60 minutos para la visita.
@@ -13,18 +13,18 @@ faq:
   - q: ¿Cuál es el mejor momento para ir?
     a: Desde última hora de la tarde hasta el atardecer, porque la vista se orienta al este y la luz cae sobre la ciudad que tiene delante. Los días despejados de primavera y otoño ofrecen las vistas más nítidas.
   - q: ¿Está abierto por la noche?
-    a: Google lo muestra como abierto las 24 horas. Sin embargo, es una ladera al aire libre, así que no dé por hecho que haya iluminación. Si se queda cuando oscurezca, lleve una linterna y planifique de antemano el camino de bajada.
+    a: Está abierto de día y de noche. Sin embargo, es una ladera al aire libre, así que no dé por hecho que haya iluminación. Si se queda cuando oscurezca, lleve una linterna y planifique de antemano el camino de bajada.
   - q: ¿Qué más hay cerca?
     a: En las mismas colinas occidentales se encuentran el parque Vake, el lago de la Tortuga con su teleférico y el Museo Etnográfico al Aire Libre. Para cenar después, los restaurantes de la avenida Chavchavadze, en Vake, quedan muy cerca.
 ---
 
-Casi todos los visitantes contemplan Tiflis desde Narikala o desde Mtatsminda. Este rincón mira en sentido contrario. En Google aparece con el escueto nombre de «Viewpoint» y el código plus MQW2+XR, y ocupa las laderas verdes del extremo occidental de la ciudad. Desde allí, Tiflis se extiende hacia el este y en primer plano se apiñan los bloques de Vake y Saburtalo.
+Casi todos los visitantes contemplan Tiflis desde Narikala o desde Mtatsminda. Este rincón mira en sentido contrario. En los mapas aparece con el escueto nombre de «Viewpoint» y el código plus MQW2+XR, y ocupa las laderas verdes del extremo occidental de la ciudad. Desde allí, Tiflis se extiende hacia el este y en primer plano se apiñan los bloques de Vake y Saburtalo.
 
 Las reseñas no son muchas, pero sí muy favorables. Es lo habitual en los lugares que uno descubre por casualidad y de los que se alegra de haber dado con ellos.
 
 ## Un mirador sin taquilla
 
-Conviene ajustar las expectativas: se trata de un punto panorámico y no de un monumento. Según Google, no hay puerta, ni mostrador de entrada, ni horario fijo, y figura como abierto las 24 horas todos los días de la semana en curso.
+Conviene ajustar las expectativas: se trata de un punto panorámico y no de un monumento. No hay puerta, ni mostrador de entrada, ni horario fijo: se puede ir a cualquier hora.
 
 Lo que ofrece es altura y perspectiva. El centro de Tiflis se asienta en el valle de un río, entre colinas a ambos lados. Desde las laderas del oeste se abarca toda la hondonada hasta las crestas de la otra orilla del Mtkvari (Kurá).
 

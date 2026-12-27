@@ -56,7 +56,7 @@ faq:
     a: The ArtScience Museum is right beside it, and the Helix Bridge, Gardens by the Bay and the Sands SkyPark Observation Deck are all within walking distance. The Merlion and the Fullerton Hotel are on the other side of the bay loop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-09'
+updatedDate: '2026-12-27'
 heroImage:
   url: https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Singapore_%28SG%29%2C_Marina_Bay%2C_Night_View_--_2019_--_4682.jpg/3840px-Singapore_%28SG%29%2C_Marina_Bay%2C_Night_View_--_2019_--_4682.jpg
   credit: 'Photo: Dietmar Rabich / Wikimedia Commons (CC BY-SA 4.0)'
@@ -69,7 +69,7 @@ heroImage:
 
 ## Where the water does the framing
 
-From here the city lines up in a single row. Google pins this viewpoint at 10 Bayfront Ave, on the Marina Bay Sands side of the bay. Look west across the water and you see Singapore's financial district from end to end, with nothing standing between you and it.
+From here the city lines up in a single row. The viewpoint is at 10 Bayfront Ave, on the Marina Bay Sands side of the bay. Look west across the water and you see Singapore's financial district from end to end, with nothing standing between you and it.
 
 It gets fewer visitors than the observation decks and rooftop bars around it, and that is the reason to come. There's no ticket, no lift queue and no closing time. You get the stone edge of the promenade, the bay and the towers on the other side.
 

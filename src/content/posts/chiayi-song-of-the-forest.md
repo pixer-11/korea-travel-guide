@@ -51,7 +51,7 @@ place:
 tags:
   - "chiayi"
   - "night view"
-quickAnswer: 'Song of the Forest is a free-standing public artwork in Chiayi City''s East District, on Wenhua Road: a large dome built from reclaimed wooden railroad ties inside a small landscaped park. Google lists it as open 24 hours. Weekends are busiest from 8am–12pm and 4pm–8pm, so aim for a weekday or the early-afternoon gap on weekends, and allow 20–40 minutes.'
+quickAnswer: 'Song of the Forest is a free-standing public artwork in Chiayi City''s East District, on Wenhua Road: a large dome built from reclaimed wooden railroad ties inside a small landscaped park. It''s open 24 hours. Weekends are busiest from 8am–12pm and 4pm–8pm, so aim for a weekday or the early-afternoon gap on weekends, and allow 20–40 minutes.'
 faq:
   - q: When is the quietest time to visit Song of the Forest?
     a: BestTime's forecast doesn't name a quietest window, but it shows weekends are busiest from 8am–12pm and 4pm–8pm. Avoid those hours. A weekday visit, or the early-afternoon gap on a weekend, gives you the best chance of a clear photo under the dome.
@@ -60,11 +60,12 @@ faq:
   - q: How long should I spend there?
     a: 'Most visitors stay 20–40 minutes: walk under the dome, circle it for photos and sit on the lawn for a while. It fits easily into a half-day loop with Hinoki Village and Beimen Station.'
   - q: Is Song of the Forest open at night?
-    a: Google lists the park as open 24 hours. Because it's an outdoor public space, access can change for events or maintenance, so check locally before a very late or very early visit.
+    a: The park is open day and night. Because it's an outdoor public space, access can change for events or maintenance, so check locally before a very late or very early visit.
   - q: What else is nearby?
     a: Hinoki Village and Beimen Station on the Alishan Forest Railway are in the same northern part of the city. Further south, Wenhua Road leads to the night market, where you can try Chiayi turkey rice. Chiayi Park is a short ride east.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## Timber laid where trains once ran
@@ -92,7 +93,7 @@ It is one of Chiayi City's most photographed spots, and on weekends it fills up.
 
 The forecast gives no quietest hours, but the gap between those two peaks is the obvious weekend choice. A weekday visit is the simpler answer if your schedule allows.
 
-Google lists the park as open 24 hours. Outdoor public spaces can still change access for events or maintenance, so check locally if you plan an unusual hour.
+The park is open day and night. Outdoor public spaces can still change access for events or maintenance, so check locally if you plan an unusual hour.
 
 ## Photo manners under the beams
 

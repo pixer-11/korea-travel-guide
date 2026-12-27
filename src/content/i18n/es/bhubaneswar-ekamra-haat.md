@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bhubaneswar-ekamra-haat
-srcHash: '33b4e4c0e4b5'
+srcHash: 'dbdcc266a424'
 title: 'Ekamra Haat: Guía de viaje de Bhubaneswar (4,3★)'
 description: 'Ekamra Haat, en Bhubaneswar, es un bazar artesanal permanente al aire libre situado en Madhusudan Marg, en la Unidad 3 de Ekamra Vihar, donde los puestos de artesanos venden textiles de telar manual, pinturas y piezas de metal de Odisha. 4,3★ (9.257 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Ekamra Haat, en Bhubaneswar, es un bazar artesanal permanente al aire libre situado en Madhusudan Marg, en la Unidad 3 de Ekamra Vihar, donde los puestos de artesanos venden textiles de telar manual, pinturas y piezas de metal de Odisha. Abre todos los días de 11:00 a 21:00. El momento con menos gente es entre las 11:00 y las 12:00, tanto entre semana como los fines de semana, y la afluencia de público el fin de semana aumenta entre las 14:00 y las 21:00.
@@ -67,7 +67,7 @@ Unas pocas palabras en oriya sirven de mucho. Preguntar «¿cuánto cuesta?» en
 
 ## Cuando el haat se convierte en recinto de eventos
 
-Google incluye Ekamra Haat como recinto de eventos, y con razón. Además de los puestos permanentes, el recinto acoge exposiciones temáticas y ferias de artesanía, ocasiones en las que artesanos visitantes montan puestos temporales. En esos períodos, la oferta de productos puede ser muy distinta de la de una semana normal.
+Ekamra Haat también es un recinto de eventos. Además de los puestos permanentes, el recinto acoge exposiciones temáticas y ferias de artesanía, ocasiones en las que artesanos visitantes montan puestos temporales. En esos períodos, la oferta de productos puede ser muy distinta de la de una semana normal.
 
 Antes de ir, conviene consultar los canales de turismo y artesanía del gobierno de Odisha o las carteleras locales. Una semana de feria significa más para ver, pero también más multitud, así que la regla de las 11:00 importa todavía más.
 

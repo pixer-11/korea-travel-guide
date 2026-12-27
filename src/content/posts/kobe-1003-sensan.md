@@ -43,7 +43,7 @@ faq:
   - q: How do I get to 1003 (Sensan) in Kobe?
     a: Walk south from Motomachi Station (JR Kobe Line or Hanshin Main Line), past Nankinmachi, to Sakaemachi-dori. The shop is in room 504 on the fifth floor of the Toho Sangyo Toho Building at Sakaemachidori 1-chome 1-9. Kyukyoryuchi-Daimarumae Station on the subway Kaigan Line is also close.
   - q: What are the opening hours?
-    a: It opens 12pm–7pm every day, Monday to Sunday. Small independent shops can change hours or close for events, so check its social media or Google listing before a special trip.
+    a: It opens 12pm–7pm every day, Monday to Sunday. Small independent shops can change hours or close for events, so check its social media before a special trip.
   - q: How long should I spend there?
     a: Give it 30 minutes to an hour. It is a single room, but browsing a curated shelf is slow work, especially if you read Japanese.
   - q: Why can't I see the shop from the street?
@@ -52,6 +52,7 @@ faq:
     a: Nankinmachi (Chinatown) and the Motomachi shopping arcade are a few minutes away. The former foreign settlement and Meriken Park, with Kobe Port Tower, are a short walk south and east.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 Look for the building name, not a shop sign. 1003 sits on the fifth floor of the Toho Sangyo Toho Building on Sakaemachi-dori, behind the door of room 504. At street level there is no window display or stack of paperbacks on a cart. There is an office lobby, an elevator and a corridor of numbered doors, and one of them opens onto shelves.
@@ -78,7 +79,7 @@ Kyukyoryuchi-Daimarumae Station on the Kobe Municipal Subway Kaigan Line is anot
 
 The shop opens 12pm–7pm, seven days a week. That rules out a morning visit. It fits neatly after lunch in Nankinmachi, where steamed buns and street snacks are sold from counters along the main lane.
 
-Hours at small independent shops change with little notice, and a one-person operation may close for a holiday or an event. Check the shop's own social media or the Google listing on the day before you make a special trip. Give yourself at least half an hour inside. An hour is easier if you read Japanese or collect zines and small-press work.
+Hours at small independent shops change with little notice, and a one-person operation may close for a holiday or an event. Check the shop's own social media on the day before you make a special trip. Give yourself at least half an hour inside. An hour is easier if you read Japanese or collect zines and small-press work.
 
 ## Browsing in room 504
 

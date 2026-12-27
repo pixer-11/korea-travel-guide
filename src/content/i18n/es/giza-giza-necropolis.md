@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: giza-giza-necropolis
-srcHash: '809e2b4ae66c'
+srcHash: '77074c49bb8e'
 title: 'Necrópolis de Guiza: guía de viaje (4.6★)'
 description: La Necrópolis de Guiza ocupa la meseta desértica que domina Al Haram, el barrio de Guiza situado al final de la calle de las Pirámides, a unos 15–20 km al suroeste del centro de El Cairo. Con 4.6★ (112,984 reseñas), recogemos las opiniones de los visitantes, el horario y varios consejos prácticos.
-quickAnswer: 'La Necrópolis de Guiza ocupa la meseta desértica que domina Al Haram, el barrio de Guiza situado al final de la calle de las Pirámides, a unos 15–20 km al suroeste del centro de El Cairo. Abre todos los días a las 7am y la última entrada es a las 4pm. Las primeras horas son las más tranquilas: hasta las 9am, más o menos, entre semana y hasta las 10am los fines de semana. El sábado y el domingo conviene no llegar entre las 10am y las 2pm, cuando se concentra el mayor número de visitantes. La entrada principal ya no es la antigua puerta junto al Mena House, sino el centro de visitantes de la autopista de Fayum (Fayoum Highway).'
+quickAnswer: 'La Necrópolis de Guiza ocupa la meseta desértica que domina Al Haram, el barrio de Guiza situado al final de la calle de las Pirámides, a unos 15–20 km al suroeste del centro de El Cairo. Suele abrir a las 7am y la última entrada es a las 4pm. Durante el Ramadán abre a las 8am y la última entrada es a las 3:30pm. Las primeras horas son las más tranquilas: hasta las 9am, más o menos, entre semana y hasta las 10am los fines de semana. El sábado y el domingo conviene no llegar entre las 10am y las 2pm, cuando se concentra el mayor número de visitantes. La entrada principal ya no es la antigua puerta junto al Mena House, sino el centro de visitantes de la autopista de Fayum (Fayoum Highway).'
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar la Necrópolis de Guiza?
     a: Las primeras horas tras la apertura, a las 7am. Suele haber poca gente hasta las 9am, más o menos, entre semana y hasta las 10am los fines de semana. El fin de semana conviene no llegar entre las 10am y las 2pm, que es cuando suele haber más gente.
@@ -24,7 +24,7 @@ En Guiza la ciudad no se desvanece poco a poco. Los bloques de viviendas, las an
 
 La meseta es roca viva. Con bloques extraídos de ella se levantaron las pirámides, de modo que el suelo que pisa y la piedra que se eleva sobre su cabeza son el mismo material. La arena se acumula en las hondonadas y el viento la arrastra por los caminos.
 
-Se trata del yacimiento antiguo más visitado de Egipto, con muchas más de 100,000 reseñas en Google, y la fama está más que justificada. Calcule medio día de visita, o algo más si quiere entrar en una pirámide y acercarse a pie hasta los cementerios.
+Se trata del yacimiento antiguo más visitado de Egipto y la fama está más que justificada. Calcule medio día de visita, o algo más si quiere entrar en una pirámide y acercarse a pie hasta los cementerios.
 
 ## Las tres pirámides, una tras otra
 

@@ -78,7 +78,7 @@ faq:
   - q: When is the quietest time to visit PROCOFFEE?
     a: It's usually quietest between 7am and 12pm, on weekdays and weekends alike. On weekends, avoid 12pm–11pm, which is typically the busiest period.
   - q: What are PROCOFFEE's opening hours?
-    a: It's open 7am–3am every day. Hours can change, so check its Google or 2GIS listing before a late-night visit.
+    a: It's open 7am–3am every day. Hours can change, so check 2GIS before a late-night visit.
   - q: How do I get to PROCOFFEE in Shymkent?
     a: It's at G. Ilyaev St 3 (улица Ильяева in Russian). Shymkent has no metro, so take a Yandex Go taxi or a city bus. 2GIS gives the most accurate routes and pin.
   - q: Can I pay by card?
@@ -87,6 +87,7 @@ faq:
     a: Morning is your best bet. The 7am–12pm window is usually the calmest, while weekend afternoons and evenings are typically the busiest.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A coffee stop that stays open late
@@ -115,7 +116,7 @@ Try not to arrive between 12pm and 11pm on Saturday or Sunday. That's typically 
 
 ## Paying and ordering in Shymkent
 
-Kazakhstan runs on Kaspi. Locals pay almost everything by scanning a Kaspi QR code with their phone. Foreign visitors without a Kaspi account will usually get by with a contactless bank card, so check that yours works before you rely on it.
+Kazakhstan runs on Kaspi. Locals pay for almost everything by scanning a Kaspi QR code with their phone. Foreign visitors without a Kaspi account will usually get by with a contactless bank card, so check that yours works before you rely on it.
 
 Menus in Shymkent cafés are typically in Kazakh and Russian, and the city is more Kazakh-speaking than Almaty. A few words will help:
 

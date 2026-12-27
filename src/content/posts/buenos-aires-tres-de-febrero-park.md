@@ -20,25 +20,17 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Parque_Tres_de_Febrero_during_the_2018_YOG_05.jpg"
 place:
-  id: "ChIJ69QzDp-1vJURLtNEAC18TQs"
-  name: "Tres de Febrero Park"
-  address: "Av. Infanta Isabel 110, C1425 Cdad. Autónoma de Buenos Aires, Argentina"
+  id: ChIJ69QzDp-1vJURLtNEAC18TQs
+  name: Tres de Febrero Park
+  address: Av. Infanta Isabel 110, C1425 Cdad. Autónoma de Buenos Aires, Argentina
   rating: 4.7
   userRatingsTotal: 40213
-  googleMapsUrl: "https://maps.google.com/?cid=814443640343810862&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=814443640343810862&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: -34.5708801
   lng: -58.4171029
-  openingHours:
-    - "Monday: Closed"
-    - "Tuesday: 8:00 AM – 8:00 PM"
-    - "Wednesday: 8:00 AM – 8:00 PM"
-    - "Thursday: 8:00 AM – 8:00 PM"
-    - "Friday: 8:00 AM – 8:00 PM"
-    - "Saturday: 8:00 AM – 8:00 PM"
-    - "Sunday: 8:00 AM – 8:00 PM"
   busyness:
-    updated: 2026-10-26
+    updated: 2026-10-26T00:00:00.000Z
     weekendBusy:
       - 13
       - 14
@@ -47,24 +39,26 @@ place:
       - 17
       - 18
       - 19
-    venueId: "ven_73515438314341454e744c52554a76312d70447a5139364a496843"
+    venueId: ven_73515438314341454e744c52554a76312d70447a5139364a496843
+  hoursOmitted: Only the Rosedal rose garden has gates; it is closed on Mondays and shuts at 6pm in winter and 8pm in summer.
 tags:
   - "buenos aires"
   - "park"
-quickAnswer: Tres de Febrero Park, better known as the Bosques de Palermo, is Buenos Aires' largest landscaped park, in the Palermo neighbourhood. It has lakes with paddle boats, the Rosedal rose garden and the Galileo Galilei Planetarium. Google lists it as closed on Monday and open 8am–8pm Tuesday to Sunday. Weekends are packed from 1pm–8pm, so go on a weekday or before 1pm at the weekend.
+quickAnswer: Tres de Febrero Park, better known as the Bosques de Palermo, is Buenos Aires' largest landscaped park, in the Palermo neighbourhood. It has lakes with paddle boats, the Rosedal rose garden and the Galileo Galilei Planetarium. The park is open every day, but the Rosedal is closed on Mondays. Weekends are packed from 1pm–8pm, so go from Tuesday to Friday, or before 1pm at the weekend.
 faq:
   - q: When is the quietest time to visit Tres de Febrero Park?
-    a: The forecast peak is weekends from 1pm–8pm, so avoid those hours. Weekdays, or a weekend morning soon after the 8am opening, are much calmer.
+    a: The forecast peak is weekends from 1pm–8pm, so avoid those hours. Weekdays and weekend mornings are much calmer.
   - q: Is the park open on Mondays?
-    a: Google lists Monday as closed. Tuesday to Sunday it shows 8am–8pm. Hours change with the season, so check the city government site before going.
+    a: Yes. You can walk around the lakes and lawns any day of the week. Only the Rosedal, the fenced rose garden, is closed on Mondays. From Tuesday to Sunday it opens at 8am and closes at 6pm in winter and 8pm in summer.
   - q: How do I get to Tres de Febrero Park by Subte?
-    a: Take Line D to Plaza Italia. Then walk up Av. Sarmiento past the Ecoparque and the planetarium, which takes about 15–20 minutes to reach the lakes and the Rosedal.
+    a: Take Line D to Plaza Italia. Then walk up Av. Sarmiento past the Ecoparque and the planetarium. It takes about 15–20 minutes to reach the lakes and the Rosedal.
   - q: How long should I spend there?
     a: Allow about two hours for the Rosedal and the lakes. Make it half a day if you add a planetarium show, the Japanese Garden or a picnic.
   - q: When do the roses bloom?
     a: The Rosedal is at its best in spring and early summer, roughly October to December. Some roses keep flowering into autumn.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## Lakes, bridges and a white Greek footbridge
@@ -105,7 +99,7 @@ Plenty of buses run along Av. del Libertador and Av. Sarmiento. Taxis and ride-h
 
 ## Beating the weekend crush
 
-Weekends are when the park really fills up. Avoid Saturday and Sunday between 1pm and 8pm if you can: that is when the lawns, boat hire and Rosedal paths are at their most crowded. A weekday, or a weekend morning soon after the 8am opening, gives you far more room on the bridge.
+Weekends are when the park really fills up. Avoid Saturday and Sunday between 1pm and 8pm if you can: that is when the lawns, boat hire and Rosedal paths are at their most crowded. A weekday from Tuesday on, or a weekend morning, gives you far more room on the bridge.
 
 The roads around the lakes often close to cars at weekends. That is good for cyclists and makes for a lot of traffic on wheels. Walkers should keep to the inner paths.
 
@@ -115,4 +109,4 @@ Pack a blanket and something to share. Argentines settle on the grass in groups,
 
 Weekend kiosks and street vendors are usually cash-first. Carry small notes and pesos for the boats and snacks. There is no tipping at the park itself.
 
-Mind the schedule. Google lists the park as closed on Mondays, which usually means the Rosedal gates, and open 8am–8pm Tuesday to Sunday. Opening times change with the season and around holidays, so check the Buenos Aires city government site for this month's hours before you go.
+Mind the schedule. The park itself is open every day, but the Rosedal's gates stay shut on Mondays. From Tuesday to Sunday the rose garden is open from 8am until 6pm in winter and 8pm in summer.

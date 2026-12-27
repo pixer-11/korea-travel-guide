@@ -72,9 +72,10 @@ faq:
   - q: How long should I spend there?
     a: About 20–40 minutes. It's a short rest stop that pairs well with a visit to Qorikancha on the same avenue.
   - q: Is it open at night?
-    a: Google lists it as open 24 hours. Daylight is the better time to visit, though, and after dark a taxi back to the centre is the safer choice.
+    a: It's open day and night. Daylight is the better time to visit, though, and after dark a taxi back to the centre is the safer choice.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## The puma's tail
@@ -97,7 +98,7 @@ Pair it with Qorikancha, or with the walk down from San Blas. It works as a shor
 
 Timing makes the biggest difference. On weekdays it's calmest between 7am and 8am. That's when the avenue is waking up and you can sit without company.
 
-Try not to show up on weekends between 8am and 11am, or from 4pm to 11pm. Those are the busiest windows, with families and groups filling the space. Google lists the park as open 24 hours. Even so, daylight is the sensible time for a visitor to come, and Cusco mornings are usually the clearest part of the day.
+Try not to show up on weekends between 8am and 11am, or from 4pm to 11pm. Those are the busiest windows, with families and groups filling the space. The park is open at all hours. Even so, daylight is the sensible time for a visitor to come, and Cusco mornings are usually the clearest part of the day.
 
 ## Using a Cusco public park
 

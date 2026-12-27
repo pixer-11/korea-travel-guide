@@ -82,14 +82,14 @@ faq:
       the north.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-06'
+updatedDate: '2026-12-27'
 ---
 
 ## One address, three different places
 
 Andale's changes its personality as the day goes on. It opens at 7am every day of the week and doesn't close until 2am. Over those nineteen hours the same rooms on Calle Olas Altas serve as a breakfast stop, a lunch counter and, late in the evening, a loud bar.
 
-Google's own summary calls it a "cozy, longtime hangout with rustic decor & a festive atmosphere." That's a fair description of what you're signing up for. It's a well-known name in the Zona Romántica, so don't expect a quiet discovery. Expect a place that has done the same job for years and does it well, judging by its consistently strong reviews.
+It's a cosy, long-running hangout with rustic decor and a festive atmosphere. It's also a well-known name in the Zona Romántica, so don't expect a quiet discovery. Expect a place that has done the same job for years and does it well, judging by its consistently strong reviews.
 
 ## What to order here
 

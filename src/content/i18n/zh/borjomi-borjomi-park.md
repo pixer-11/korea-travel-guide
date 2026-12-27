@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: borjomi-borjomi-park
-srcHash: 'c7a1c5107d13'
+srcHash: '31a83e4874e9'
 title: borjomi-park 旅行指南（4.6★）
 description: borjomi-park 是格鲁吉亚博尔若米的一家小旅馆，位于 5 Ketevan Tsamebuli St，口碑一向稳定。
 quickAnswer: borjomi-park 是格鲁吉亚博尔若米的一家小旅馆，位于 5 Ketevan Tsamebuli St，住客评价一向稳定。想找个安静落脚点，去逛镇上的矿泉公园、到峡谷深处泡硫磺温泉、或前往博尔若米-哈拉高利国家公园的旅行者，住这里都很合适。出发前请先向房东确认营业时间和入住时间。
@@ -20,7 +20,7 @@ faq:
 
 ## 你订的究竟是哪里
 
-先把名字弄清楚。在谷歌上，borjomi-park 登记为一家旅馆，地址是 5 Ketevan Tsamebuli St，并不是镇上那座著名的矿泉公园。搜索“Borjomi park”时，两者常常被混为一谈，所以动身前务必弄明白自己要找的是哪一个。
+先把名字弄清楚。这里说的 Borjomi Park 是一家旅馆，并不是镇上那座著名的矿泉公园，地址是 5 Ketevan Tsamebuli St。搜索“Borjomi park”时，两者常常被混为一谈，所以动身前务必弄明白自己要找的是哪一个。
 
 这家旅馆规模不大，评价数量也不多，但住客打分一直不错。比起河边那些大酒店，这里算是个更清静的选择。客房、早餐和设施的具体情况，请以最新的房源信息为准。
 

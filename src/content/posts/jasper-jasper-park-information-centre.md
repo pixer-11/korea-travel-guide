@@ -19,26 +19,18 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Jasper_Park_Information_Centre_in_Jasper.jpg"
 place:
-  id: "ChIJERgoFQwrg1MR3BfXHO7n9ow"
-  name: "Jasper Park Information Centre"
-  address: "500 Connaught Dr, Jasper, AB T0E 0A8, Canada"
+  id: ChIJERgoFQwrg1MR3BfXHO7n9ow
+  name: Jasper Park Information Centre
+  address: 500 Connaught Dr, Jasper, AB T0E 0A8, Canada
   rating: 4.6
   userRatingsTotal: 3066
-  googleMapsUrl: "https://maps.google.com/?cid=10157561019452823516&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=10157561019452823516&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 52.8772971
   lng: -118.08073660000001
-  phone: "+1 780-852-6176"
-  openingHours:
-    - "Monday: 9:00 AM – 5:00 PM"
-    - "Tuesday: 9:00 AM – 5:00 PM"
-    - "Wednesday: 9:00 AM – 5:00 PM"
-    - "Thursday: 9:00 AM – 5:00 PM"
-    - "Friday: 9:00 AM – 5:00 PM"
-    - "Saturday: 9:00 AM – 5:00 PM"
-    - "Sunday: 9:00 AM – 5:00 PM"
+  phone: +1 780-852-6176
   busyness:
-    updated: 2026-11-03
+    updated: 2026-11-03T00:00:00.000Z
     weekdayQuiet:
       - 9
     weekendQuiet:
@@ -49,11 +41,12 @@ place:
       - 14
       - 15
       - 16
-    venueId: "ven_776f396e374f4858664233524d3167727751466f6752454a496843"
+    venueId: ven_776f396e374f4858664233524d3167727751466f6752454a496843
+  hoursOmitted: 'Seasonal hours: 9am–5pm from October to mid-May, 9am–7pm from mid-May to September; closed on 25 December.'
 tags:
   - "jasper"
   - "old quarter"
-quickAnswer: The Jasper Park Information Centre is the stone-and-timber building at 500 Connaught Drive in downtown Jasper, Alberta, where Parks Canada and local tourism staff give out trail conditions, maps and passes for Jasper National Park. Go between 9am and 10am, its quietest hour on both weekdays and weekends, and avoid weekend afternoons from 12pm to 5pm. It opens 9am–5pm, but hours change with the season, so check the official Parks Canada site before you go.
+quickAnswer: The Jasper Park Information Centre is the stone-and-timber building at 500 Connaught Drive in downtown Jasper, Alberta, where Parks Canada and local tourism staff give out trail conditions, maps and passes for Jasper National Park. Go between 9am and 10am, its quietest hour on both weekdays and weekends, and avoid weekend afternoons from 12pm to 5pm. It's open 9am–5pm from October to mid-May and until 7pm from mid-May to September.
 faq:
   - q: "When is the quietest time to visit the Jasper Park Information Centre?"
     a: "9am–10am is usually the quietest hour on both weekdays and weekends. Avoid weekend afternoons from 12pm to 5pm, when it's typically busiest."
@@ -67,6 +60,7 @@ faq:
     a: "It's a stone-and-timber building from 1913–14, designed by A.M. Calderon as the park's administration building. It's now a National Historic Site of Canada."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## Rubble stone and a steep roof
@@ -124,6 +118,6 @@ From here the town is easy to use as a base:
 
 ## Timing your visit through the year
 
-The schedule depends on the season. Google shows 9am–5pm every day, but visitor centres in mountain parks change their hours through the year and can close on some holidays. Check the official Parks Canada site for this month's hours before you plan around them.
+The schedule depends on the season. From October to mid-May the centre is open 9am–5pm every day, and from mid-May to September it stays open until 7pm. It's closed on 25 December.
 
 Jasper is also a dark sky preserve. Staff can tell you about stargazing spots and any evening programs running that season. That's worth asking if you're staying overnight rather than driving through.

@@ -45,7 +45,7 @@ faq:
   - q: How do I get to Tsutaya Books Daikanyama?
     a: Take the Tokyu Toyoko Line one stop from Shibuya to Daikanyama Station, then walk about five minutes along Kyu-Yamate-dori. Ebisu Station (JR Yamanote Line) and Nakameguro Station are each roughly a 15–20 minute walk.
   - q: What are the opening hours?
-    a: Google lists 9:00am–10:00pm, Monday to Sunday. Hours can change, so check the official T-Site page before a late visit.
+    a: The bookshop is open 9:00am–10:00pm every day. It keeps shorter hours around New Year, so check the official T-Site page then.
   - q: When is the quietest time to visit?
     a: Arriving soon after the 9am opening, before most nearby boutiques open, usually beats the weekend afternoon shopping crowd. A weekday evening visit is another calmer option.
   - q: How long should I spend there?
@@ -54,6 +54,7 @@ faq:
     a: Yes. The magazine selection includes many foreign titles, and the art, design, architecture and photography sections are very visual, so they're easy to enjoy without reading Japanese.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## Three white pavilions on Kyu-Yamate-dori

@@ -19,24 +19,17 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Biblioteca_Monte_Urgull_photo3.jpg"
 place:
-  id: "ChIJdTG5OrO6UQ0RX6mBaN5vrP0"
-  name: "Monte Urgull"
-  address: "Subida al Castillo Kalea, 6, 20003 Donostia / San Sebastián, Gipuzkoa, Spain"
+  id: ChIJdTG5OrO6UQ0RX6mBaN5vrP0
+  name: Monte Urgull
+  address: Subida al Castillo Kalea, 6, 20003 Donostia / San Sebastián, Gipuzkoa, Spain
   rating: 4.7
   userRatingsTotal: 714
-  googleMapsUrl: "https://maps.google.com/?cid=18279107988616751455&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=18279107988616751455&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 43.3252324
   lng: -1.9898448999999998
-  phone: "+34 943 48 11 66"
-  openingHours:
-    - "Monday: 8:00 AM – 9:00 PM"
-    - "Tuesday: 8:00 AM – 9:00 PM"
-    - "Wednesday: 8:00 AM – 9:00 PM"
-    - "Thursday: 8:00 AM – 9:00 PM"
-    - "Friday: 8:00 AM – 9:00 PM"
-    - "Saturday: 8:00 AM – 9:00 PM"
-    - "Sunday: 8:00 AM – 9:00 PM"
+  phone: +34 943 48 11 66
+  hoursOmitted: 'Seasonal hours: 8am–9pm from 1 May to 30 September, 8am–7:30pm from 1 October to 30 April (sansebastianturismoa.eus).'
 tags:
   - "san sebastian"
   - "viewpoint"
@@ -45,7 +38,7 @@ faq:
   - q: How do I get up Monte Urgull?
     a: Walk. Stepped paths climb from Plaza de la Trinidad, next to the San Telmo Museum in the Parte Vieja, and from the fishing port near the Aquarium. Stairways also lead up from Paseo Nuevo. The summit is about 20–30 minutes from the Old Town.
   - q: What are Monte Urgull's opening hours?
-    a: It is a gated park. Google lists it as open 8am–9pm daily, but park hours change through the year. Check the San Sebastián city council's official site for this month's times.
+    a: It is a gated park that closes at night. From 1 May to 30 September it opens 8am–9pm, and from 1 October to 30 April 8am–7:30pm.
   - q: How long should I spend on Monte Urgull?
     a: About 1.5–2 hours lets you reach Castillo de la Mota and the Sacred Heart statue and look around the old gun batteries. It also leaves time for the English Cemetery on the north slope. A quick climb to the top and back takes under an hour.
   - q: What is at the top of Monte Urgull?
@@ -54,6 +47,7 @@ faq:
     a: The San Telmo Museum, the Aquarium, the Basilica of Santa María del Coro and the pintxo bars of the Parte Vieja are all at the foot of the hill. Paseo Nuevo loops around its base and connects to the La Concha promenade.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 Stand at the end of any lane in the Parte Vieja and look up. A green hill rises straight out of the rooftops, and a stone figure with outstretched arms stands on its summit. That is Monte Urgull: 123 metres of oak, laurel and old military stonework between the Old Town and the open Bay of Biscay.
@@ -115,7 +109,7 @@ Arriving early in the morning usually means you share the batteries with joggers
 
 ## When the gates open and close
 
-Monte Urgull is a park with gates. Google lists it as open 8am–9pm every day of the week. Park hours like these shift through the year, and summer evenings often run later than winter ones. Check the San Sebastián city council's site for this month's times before planning a sunrise or sunset climb.
+Monte Urgull is a park with gates. It opens at 8am every day and closes at 9pm from May to September and at 7:30pm from October to April. In June and July the sun rises before the gates open and sets after they close.
 
 Within the listed hours, the hill works at almost any time of day. Mornings are cooler and good for the climb. Afternoons are better for photographing La Concha with the light behind you. On grey Atlantic days the hill is still worth climbing: the batteries and the woods suit a bit of mist.
 

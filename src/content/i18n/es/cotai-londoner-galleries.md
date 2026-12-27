@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: cotai-londoner-galleries
-srcHash: '165f19f1fbe2'
+srcHash: '5e1f44b6a8c3'
 title: 'Londoner Galleries: guía de viaje de Cotai'
 description: En The Londoner Macao, sobre el Cotai Strip de Macao, se encuentra Londoner Galleries, un pequeño espacio de arte muy bien valorado que casi nunca figura en los itinerarios de los visitantes.
 quickAnswer: En The Londoner Macao, sobre el Cotai Strip de Macao, se encuentra Londoner Galleries, un pequeño espacio de arte muy bien valorado que casi nunca figura en los itinerarios de los visitantes. Para llegar, introduzca su plus code (4HW7+FX) en Google Maps. Antes de ir, consulte el horario vigente y la exposición en curso, y aproveche para combinar la visita con un paseo por el Strip o una breve escapada a la Vila da Taipa (Taipa Village).
 faq:
   - q: ¿Dónde se encuentra exactamente Londoner Galleries?
-    a: Está dentro de The Londoner Macao, en el Cotai Strip (Cotai), y su ubicación figura con el plus code de Google 4HW7+FX. Si introduce ese código en Google Maps, obtendrá un marcador en el mapa. Una vez allí, el conserje o cualquier mostrador de información le indicarán la planta y el ala correctas.
+    a: Está dentro de The Londoner Macao, en el Cotai Strip (Cotai), y su plus code es 4HW7+FX. Si introduce ese código en Google Maps, obtendrá un marcador en el mapa. Una vez allí, el conserje o cualquier mostrador de información le indicarán la planta y el ala correctas.
   - q: ¿Cómo se llega a The Londoner desde las terminales de ferri o desde la frontera?
     a: Los complejos de Sands, entre ellos The Londoner, ofrecen autobuses lanzadera gratuitos que salen de puntos como la Terminal Marítima del Porto Exterior (Macau Outer Harbour Ferry Terminal), la Terminal Marítima de Taipa (Taipa Ferry Terminal) y las Portas do Cerco (Border Gate). Las rutas vigentes pueden consultarse en la web oficial de The Londoner. El taxi también es una opción rápida, y desde The Venetian o The Parisian se puede llegar a pie.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -40,7 +40,7 @@ Cotai es la franja de terreno ganada al mar entre Taipa y Coloane. The Londoner 
 
 ## Cómo encontrar la galería con su plus code
 
-La dirección que figura es un plus code de Google: **4HW7+FX**. Es lo habitual en los espacios situados dentro de los enormes complejos de Cotai, donde una sola dirección postal agrupa miles de habitaciones, tiendas y restaurantes. Si lo escribe directamente en Google Maps, obtendrá un marcador mucho más útil que cualquier nombre de calle.
+La dirección es un plus code: **4HW7+FX**. Es lo habitual en los espacios situados dentro de los enormes complejos de Cotai, donde una sola dirección postal agrupa miles de habitaciones, tiendas y restaurantes. Si lo escribe directamente en Google Maps, obtendrá un marcador mucho más útil que cualquier nombre de calle.
 
 Una vez dentro, el marcador ayuda poco. Los recorridos interiores serpentean por las plantas comerciales y rodean la sala de juego, y la señalización da prioridad al casino y a las grandes marcas. Lo mejor es preguntar por Londoner Galleries en el mostrador del conserje o en cualquier punto de información, cuyo personal le indicará la planta y el ala correctas. En la primera visita, reserve diez minutos más para orientarse.
 

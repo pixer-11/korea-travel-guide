@@ -70,13 +70,14 @@ faq:
     a: It's an outdoor sculpture on a public plaza, and it's listed as open 24 hours. Weekend evenings are the busiest time, so for a calm visit, go early on a weekend morning.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A face made of air
 
 From half a block away, the head looks solid. A young girl sits with her eyes closed, calm and enormous, at the foot of a glass skyscraper. Walk closer and she starts to come apart. The face is a grid of bent white steel wire, and you can see straight through her cheeks to the tower, the traffic and the sky.
 
-This is *Wonderland*, by the Barcelona-based sculptor Jaume Plensa. It was installed in 2013 on the plaza of The Bow, the curved, diagrid-braced office tower designed by Foster + Partners. The editorial line calls it a 12-metre bent-wire girl's head, and that's accurate. What the line leaves out is how much it changes with distance, light and season.
+This is *Wonderland*, by the Barcelona-based sculptor Jaume Plensa. It was installed in 2013 on the plaza of The Bow, the curved, diagrid-braced office tower designed by Foster + Partners. It's 12 metres tall, and it changes a great deal with distance, light and season.
 
 ## Where it sits in downtown Calgary
 
@@ -135,4 +136,4 @@ The sculpture sits within easy walking distance of several downtown sights, so i
 - **Chinatown:** a short walk north, a good choice for a meal after an early visit.
 - **The Bow River pathways:** follow the river west toward Prince's Island Park if you want to stretch the walk out.
 
-A good sequence: Wonderland at weekend opening light, coffee and breakfast in Chinatown, then the river path while the plaza fills up behind you.
+A good sequence: Wonderland at first light on a weekend, coffee and breakfast in Chinatown, then the river path while the plaza fills up behind you.

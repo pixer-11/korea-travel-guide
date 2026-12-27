@@ -1,6 +1,6 @@
 ---
 title: 'Fletcher Moss Botanical Gardens: Manchester Travel Guide'
-description: Fletcher Moss Botanical Gardens is a free public garden on Stenner Lane in Didsbury, south Manchester, open 7am to 8:30pm every day. 4.7★ (3,702 reviews). What visitors say, hours, and tips.
+description: Fletcher Moss Botanical Gardens is a free public garden on Stenner Lane in Didsbury, south Manchester, open every day from dawn to dusk. 4.7★ (3,702 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Manchester
 category: hidden-gem
@@ -26,32 +26,20 @@ gallery:
 place:
   id: ChIJfyiBTIuye0gRL0-GQms0X3I
   name: Fletcher Moss Botanical Gardens
-  address: '18 Stenner Ln, Didsbury, Manchester M20 2RQ, UK'
+  address: 18 Stenner Ln, Didsbury, Manchester M20 2RQ, UK
   rating: 4.7
   userRatingsTotal: 3702
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=8241363478393540399&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=8241363478393540399&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 53.4097528
   lng: -2.2336972999999998
   phone: +44 161 434 1877
-  openingHours:
-    - 'Monday: 7:00 AM – 8:30 PM'
-    - 'Tuesday: 7:00 AM – 8:30 PM'
-    - 'Wednesday: 7:00 AM – 8:30 PM'
-    - 'Thursday: 7:00 AM – 8:30 PM'
-    - 'Friday: 7:00 AM – 8:30 PM'
-    - 'Saturday: 7:00 AM – 8:30 PM'
-    - 'Sunday: 7:00 AM – 8:30 PM'
   busyness:
     updated: 2026-09-30T00:00:00.000Z
     weekdayQuiet:
-      - 7
       - 8
       - 9
-      - 19
     weekendQuiet:
-      - 7
       - 8
     weekendBusy:
       - 10
@@ -60,41 +48,26 @@ place:
       - 13
       - 14
       - 15
-      - 16
-      - 17
     venueId: ven_49335830736d51472d304c5267306579754954426979664a496843
+  hoursOmitted: The gardens are open from dawn to dusk, so the closing time follows the season.
 tags:
   - manchester
   - hidden gem
-quickAnswer: >-
-  Fletcher Moss Botanical Gardens is a free public garden on Stenner Lane in
-  Didsbury, south Manchester, open 7am to 8:30pm every day. Weekdays stay quiet
-  from 7am to 8pm. At weekends, go between 7am and 9am, because 10am to 6pm is
-  the busy stretch.
+quickAnswer: Fletcher Moss Botanical Gardens is a free public garden on Stenner Lane in Didsbury, south Manchester, open every day from dawn to dusk. Weekdays stay quiet all day. At weekends, go before 9am, because it's busy from 10am.
 faq:
   - q: When is the quietest time to visit Fletcher Moss Botanical Gardens?
-    a: >-
-      Weekdays are quiet from 7am to 8pm. At weekends, come between 7am and 9am,
-      and try to avoid 10am to 6pm, when the paths are busiest.
+    a: Weekdays are quiet all day. At weekends, come before 9am. From 10am until late afternoon the paths are at their busiest.
   - q: What are the opening hours?
-    a: 'Google lists 7am to 8:30pm every day of the week, Monday to Sunday.'
+    a: The gardens are open every day from dawn to dusk, so they close much earlier in winter than in summer.
   - q: How do I get there by public transport?
-    a: >-
-      Take the Metrolink East Didsbury line to Didsbury Village, then walk about
-      15 minutes south along Wilmslow Road to Stenner Lane. Wilmslow Road buses
-      from the city centre also stop nearby.
+    a: Take the Metrolink East Didsbury line to Didsbury Village, then walk about 15 minutes south along Wilmslow Road to Stenner Lane. Wilmslow Road buses from the city centre also stop nearby.
   - q: How long should I spend there?
-    a: >-
-      About an hour covers the rock garden and ponds. Allow two hours if you
-      want to walk down into Stenner Woods and along the Mersey.
+    a: About an hour covers the rock garden and ponds. Allow two hours if you want to walk down into Stenner Woods and along the Mersey.
   - q: What else is nearby?
-    a: >-
-      The Parsonage gardens and St James' Church are next door. Didsbury
-      village's cafés and pubs are a short walk up Wilmslow Road, and the Mersey
-      Valley paths start at the bottom of the gardens.
+    a: The Parsonage gardens and St James' Church are next door. Didsbury village's cafés and pubs are a short walk up Wilmslow Road, and the Mersey Valley paths start at the bottom of the gardens.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-06'
+updatedDate: '2026-12-27'
 ---
 
 ## A rock garden that drops toward the Mersey
@@ -113,9 +86,9 @@ The address is 18 Stenner Lane, M20 2RQ, just off Wilmslow Road at the southern 
 
 ## Walking the slope the way regulars do
 
-The gardens are free and open 7am to 8:30pm daily. There's no ticket and no booking; you just walk in off Stenner Lane.
+The gardens are free and open every day from dawn to dusk. There's no ticket and no booking; you just walk in off Stenner Lane.
 
-Timing matters more than anything else here. Any weekday between 7am and 8pm is calm. On Saturdays and Sundays, arrive between 7am and 9am. After 10am, families and dog walkers fill the narrow rock-garden paths until around 6pm.
+Timing matters more than anything else here. Weekdays are calm. On Saturdays and Sundays, arrive before 9am. After 10am, families and dog walkers fill the narrow rock-garden paths until late afternoon.
 
 - **Stay on the paths.** The alpine beds are shallow planting on stone, and one step off the path does damage.
 - **Pay by card.** The café, like most in Didsbury, takes contactless. Tipping at a counter is optional.

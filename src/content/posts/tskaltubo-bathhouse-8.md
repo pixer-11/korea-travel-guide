@@ -21,25 +21,17 @@ gallery:
     license: "foursquare"
     source: "https://foursquare.com/v/677aa27ad21fe24d525971a3"
 place:
-  id: "ChIJQ6AFVr-LXEARf6ZErxFJqs8"
-  name: "Bathhouse 8"
-  address: "Tskaltubo-Khoni 1, Tskaltubo, Georgia"
+  id: ChIJQ6AFVr-LXEARf6ZErxFJqs8
+  name: Bathhouse 8
+  address: Tskaltubo-Khoni 1, Tskaltubo, Georgia
   rating: 4.8
   userRatingsTotal: 150
-  googleMapsUrl: "https://maps.google.com/?cid=14963853052195677823&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=14963853052195677823&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 42.3232956
   lng: 42.5976644
-  openingHours:
-    - "Monday: Open 24 hours"
-    - "Tuesday: Open 24 hours"
-    - "Wednesday: Open 24 hours"
-    - "Thursday: Open 24 hours"
-    - "Friday: Open 24 hours"
-    - "Saturday: Open 24 hours"
-    - "Sunday: Open 24 hours"
   busyness:
-    updated: 2026-12-11
+    updated: 2026-12-11T00:00:00.000Z
     weekdayBusy:
       - 15
       - 17
@@ -56,24 +48,26 @@ place:
       - 19
       - 20
       - 21
-    venueId: "ven_3873714a467872455a3666524145584c2d7256464136514a496843"
+    venueId: ven_3873714a467872455a3666524145584c2d7256464136514a496843
+  hoursOmitted: An abandoned building without staff or opening hours.
 tags:
   - "tskaltubo"
   - "night view"
-quickAnswer: "Bathhouse 8 is a disused Soviet-era spa building in Tskaltubo, the old radon-spring resort town about 10 km northwest of Kutaisi in western Georgia. Google lists it as open 24 hours. Weekends are calmest from 7am to 9am, so try not to arrive between 1pm and 10pm, when visitors and photographers usually crowd in."
+quickAnswer: Bathhouse 8 is a disused Soviet-era spa building in Tskaltubo, the old radon-spring resort town about 10 km northwest of Kutaisi in western Georgia. Nobody staffs it, so there are no opening hours. Weekends are calmest from 7am to 9am, so try not to arrive after 1pm, when visitors and photographers usually crowd in.
 faq:
-  - q: "When is the quietest time to visit Bathhouse 8?"
-    a: "Weekend mornings from 7am to 9am are typically the calmest. Avoid 1pm–10pm on weekends, the usual busiest stretch. No quiet weekday window is forecast, but early daylight is still your best option."
-  - q: "How do I get to Bathhouse 8 from Kutaisi?"
-    a: "Take a marshrutka from Kutaisi to Tskaltubo, or a taxi of roughly 20 minutes. The building is at Tskaltubo-Khoni 1, on the road out toward Khoni."
-  - q: "Is Bathhouse 8 safe to enter?"
-    a: "It is a disused, unstaffed building with debris, dark rooms and weakened structures. Go in daylight, wear sturdy closed shoes, carry a light and don't climb."
-  - q: "How long should I spend there?"
-    a: "Allow 30–60 minutes for the bathhouse, or half a day if you add the spa park, the old sanatoriums and Prometheus Cave."
-  - q: "Can I bathe in Tskaltubo's springs?"
-    a: "Not at Bathhouse 8, which is out of service. Other bathhouses in town still offer treatments; check locally for which are open."
+  - q: When is the quietest time to visit Bathhouse 8?
+    a: Weekend mornings from 7am to 9am are typically the calmest. Avoid 1pm–10pm on weekends, the usual busiest stretch. No quiet weekday window is forecast, but early daylight is still your best option.
+  - q: How do I get to Bathhouse 8 from Kutaisi?
+    a: Take a marshrutka from Kutaisi to Tskaltubo, or a taxi, which takes roughly 20 minutes. The building is at Tskaltubo-Khoni 1, on the road out toward Khoni.
+  - q: Is Bathhouse 8 safe to enter?
+    a: It is a disused, unstaffed building with debris, dark rooms and weakened structures. Go in daylight, wear sturdy closed shoes, carry a light and don't climb.
+  - q: How long should I spend there?
+    a: Allow 30–60 minutes for the bathhouse, or half a day if you add the spa park, the old sanatoriums and Prometheus Cave.
+  - q: Can I bathe in Tskaltubo's springs?
+    a: Not at Bathhouse 8, which is out of service. Other bathhouses in town still offer treatments; check locally for which are open.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A bathhouse the spa town left behind
@@ -96,7 +90,7 @@ Give the bathhouse itself 30–60 minutes. Allow half a day for Tskaltubo as a w
 
 ## Walking the ruin without getting hurt
 
-Google lists Bathhouse 8 as open 24 hours. In practice that means nobody staffs a gate, so you are responsible for yourself.
+Bathhouse 8 has no opening hours. Nobody staffs a gate, so you are responsible for yourself.
 
 - **Light:** go in daylight. Interiors are dark, and floors may hide holes or debris.
 - **Feet:** wear closed shoes with thick soles. Broken glass and loose tile are normal in Tskaltubo's abandoned buildings.

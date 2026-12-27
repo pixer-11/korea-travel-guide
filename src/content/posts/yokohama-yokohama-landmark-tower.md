@@ -48,14 +48,14 @@ faq:
   - q: Is the Sky Garden observation deck open?
     a: No. The 69th-floor deck closed after 31 December 2025 for a large-scale repair of the building. The official page says reopening is planned for 2028 or later and gives no date yet.
   - q: What are the opening hours?
-    a: Shops in Landmark Plaza open from 11am to 8pm, and cafés and restaurants from 11am to 10pm. A few places keep their own hours. The 11am to 8pm that Google lists for the tower is the mall's timetable, so it does not mean the observation deck is open.
+    a: Shops in Landmark Plaza open from 11am to 8pm, and cafés and restaurants from 11am to 10pm. A few places keep their own hours. If a map shows the tower as open 11am to 8pm, that's the mall's timetable, not the observation deck's.
   - q: How long should I spend there?
     a: Dockyard Garden, at the foot of the tower, is a short stop. Allow another hour if you want to eat or shop in Landmark Plaza, and a whole afternoon if you walk on along the harbour to Osanbashi Pier and Yamashita Park.
   - q: Where can I get a view over Yokohama instead?
     a: Yokohama Marine Tower by Yamashita Park has a two-level observation floor, open from 10am to 10pm with separate day and night visits. The Cosmo Clock 21 Ferris wheel takes about 15 minutes a turn. The roof of Osanbashi Pier is a park that is open 24 hours, so you can simply walk up.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-27'
 ---
 
 ## The 69th-floor deck is closed
@@ -68,7 +68,7 @@ The tower itself still stands 296 metres tall over Minato Mirai. It opened in 19
 
 ## What is open at the tower
 
-Landmark Plaza, the shopping mall in the lower floors, trades as usual. Shops open from 11am to 8pm, cafés and restaurants from 11am to 10pm, and a few places keep their own hours. The 11am to 8pm that Google lists for Yokohama Landmark Tower is the mall's timetable. An "open" label on the map does not mean the observation deck is open.
+Landmark Plaza, the shopping mall in the lower floors, trades as usual. Shops open from 11am to 8pm, cafés and restaurants from 11am to 10pm, and a few places keep their own hours. An "open" label on the map refers to the mall. It does not mean the observation deck is open.
 
 The mall is handy in the rain too, because you can reach it under cover from both stations. The restaurants of Mirai Yokocho stay open until 11pm.
 

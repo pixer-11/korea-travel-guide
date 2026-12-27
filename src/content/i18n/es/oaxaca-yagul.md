@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: oaxaca-yagul
-srcHash: 'f89ddd015360'
+srcHash: '4f09ca5c0c68'
 title: 'Yagul: guía de viaje por Oaxaca (4.6★)'
 description: En el valle de Tlacolula, a unos 35 km al sureste de la ciudad de Oaxaca y junto a la carretera 190, la zona arqueológica zapoteca de Yagul reúne un enorme juego de pelota, un palacio laberíntico y una fortaleza en lo alto del cerro. Con 4.6★ (851 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: A unos 35 km al sureste de la ciudad de Oaxaca, junto a la carretera 190, se encuentra Yagul, una zona arqueológica zapoteca del valle de Tlacolula. Entre sus atractivos destacan un enorme juego de pelota, un palacio laberíntico y una fortaleza en la cima del cerro. Abre todos los días de 10am a 4pm, aunque conviene consultar el sitio del INAH antes de ir, ya que los horarios de las zonas arqueológicas suelen variar. Calcule entre 1.5 y 2 horas de visita, que puede completar con Mitla o con el mercado de Tlacolula.
+quickAnswer: A unos 35 km al sureste de la ciudad de Oaxaca, junto a la carretera 190, se encuentra Yagul, una zona arqueológica zapoteca del valle de Tlacolula. Entre sus atractivos destacan un enorme juego de pelota, un palacio laberíntico y una fortaleza en la cima del cerro. Abre todos los días de 8am a 5pm, con último acceso a las 4pm. Calcule entre 1.5 y 2 horas de visita, que puede completar con Mitla o con el mercado de Tlacolula.
 faq:
   - q: ¿Cómo se llega a Yagul desde la ciudad de Oaxaca sin coche?
     a: Suba a un autobús o colectivo con destino a Mitla por la carretera 190 y pida que lo dejen en el «crucero de Yagul». Desde el desvío hay que caminar cuesta arriba alrededor de 1.5 km hasta la entrada. También puede tomar un taxi en Tlacolula de Matamoros.
   - q: ¿Cuál es el horario de Yagul?
-    a: Según Google, abre todos los días de 10am a 4pm. Las zonas arqueológicas modifican su horario a lo largo del año y cierran algunos días festivos, así que consulte el sitio oficial del INAH antes de ir.
+    a: La zona arqueológica abre todos los días de 8am a 5pm, con último acceso a las 4pm. Si va en un día festivo, consulte primero el sitio oficial del INAH.
   - q: ¿Cuánto tiempo conviene dedicar a Yagul?
     a: Reserve entre 1.5 y 2 horas. Es tiempo suficiente para ver el juego de pelota, el Palacio de los Seis Patios y las tumbas, y para subir a la fortaleza.
   - q: ¿Es difícil la subida a la fortaleza?
@@ -45,9 +45,9 @@ Tome la carretera 190 hacia el este, en dirección a Mitla. Unos kilómetros des
 
 ## Cómo organizar su mañana en Yagul
 
-Según Google, el horario es de 10am a 4pm todos los días. Como los horarios de las zonas arqueológicas cambian según la temporada y algunos días festivos cierran, confírmelo en el sitio del INAH esa misma semana.
+La zona arqueológica abre todos los días de 8am a 5pm y se permite la entrada hasta las 4pm. Si va en un día festivo, confirme el horario en el sitio del INAH esa misma semana.
 
-- **Llegue hacia las 10am.** Así subirá a la fortaleza antes de que apriete el calor en el valle y aún le quedará tiempo para una segunda parada.
+- **Llegue poco después de las 8am.** Así subirá a la fortaleza antes de que apriete el calor en el valle y aún le quedará tiempo para una segunda parada.
 - **Pague en la taquilla.** El precio del boleto está anunciado en la entrada. Lleve pesos en efectivo, pues en los pequeños sitios rurales no siempre se puede pagar con tarjeta.
 - **Lleve agua y sombrero.** En el sitio no hay cafetería.
 - **No se suba a los muros.** No se salga de los senderos marcados ni trepe por los taludes del juego de pelota, o los custodios le llamarán la atención.

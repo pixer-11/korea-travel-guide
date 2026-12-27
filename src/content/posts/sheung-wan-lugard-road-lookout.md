@@ -52,7 +52,7 @@ place:
 tags:
   - "sheung wan"
   - "night view"
-quickAnswer: Lugard Road Lookout is a railed viewpoint at about 1,300 ft on Victoria Peak, looking down over Sheung Wan, Central and the harbour. It's a flat 15–20 minute walk from the Peak Tower, it's free, and Google lists it as open 24 hours. For the best time, go at dusk on a weekday or a clear autumn evening, and avoid weekends at 8am–9am, 11am–2pm and 9pm–10pm, which are usually the busiest hours.
+quickAnswer: Lugard Road Lookout is a railed viewpoint at about 1,300 ft on Victoria Peak, looking down over Sheung Wan, Central and the harbour. It's a flat 15–20 minute walk from the Peak Tower. It's free and open 24 hours. For the best time, go at dusk on a weekday or a clear autumn evening, and avoid weekends at 8am–9am, 11am–2pm and 9pm–10pm, which are usually the busiest hours.
 faq:
   - q: "How do I get to Lugard Road Lookout from Central or Sheung Wan?"
     a: "Take the Peak Tram from Garden Road in Central, bus 15 from Exchange Square, or green minibus 1 from near Hong Kong Station up to The Peak. From the Peak Tower, follow Lugard Road for about 15–20 minutes on the flat. Hikers can also come up Old Peak Road or Hatton Road."
@@ -66,6 +66,7 @@ faq:
     a: "Yes. Lugard Road is level and paved, and it's fine for prams and slow walkers. The cantilevered sections feel exposed, but they're railed. There are no toilets or shops at the lookout, so use the ones at the Peak Tower or Peak Galleria first."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A railing, a drop, and the whole harbour
@@ -78,12 +79,12 @@ It's well known, so don't expect it to yourself. What you get is a free, flat, s
 
 ## Getting up to the Peak
 
-Every route ends at the cluster around the Peak Tower and Peak Galleria. Lugard Road starts beside them.
+The tram, bus and minibus routes end at the cluster around the Peak Tower and Peak Galleria. Lugard Road starts beside them.
 
 - **Peak Tram:** from the lower terminus on Garden Road in Central. It's the steepest and most scenic way up, but the queue can be long on weekends and holidays.
 - **Bus 15:** from Central (Exchange Square) to The Peak. The ride is slower and windier but rarely has a queue.
 - **Green minibus 1:** from Central near Hong Kong Station, also to The Peak.
-- **On foot:** hikers climb from the Mid-Levels on Old Peak Road. You can also come up Hatton Road from the area around the University of Hong Kong, which joins Lugard Road at its western end.
+- **On foot:** hikers climb from the Mid-Levels on Old Peak Road. You can also come up Hatton Road from the area around the University of Hong Kong. Hatton Road joins Lugard Road at its western end.
 
 An Octopus card works on the tram, bus and minibus. From the Peak Tower, look for the signs to Lugard Road. It forks off at the roundabout, the level, quieter option next to Harlech Road.
 

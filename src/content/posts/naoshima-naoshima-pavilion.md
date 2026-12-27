@@ -75,6 +75,7 @@ faq:
     a: "Yayoi Kusama's Red Pumpkin stands on the quay by the ferry terminal. Shinro Ohtake's Naoshima Bath \"I♥湯\" is a short walk inland."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A 28th island made of mesh
@@ -101,7 +102,7 @@ Ferry timetables change with the season. Check the operators' current schedules 
 
 ## When the light and the crowds work for you
 
-Google lists the pavilion as open 24 hours, since it's an outdoor structure with no gate. On weekends it's usually calmest 7am–9am and 11am–4pm.
+The pavilion is an outdoor structure with no gate, so you can visit at any hour. On weekends it's usually calmest 7am–9am and 11am–4pm.
 
 Don't arrive between 8pm and 11pm on a weekend if you want it to yourself. That's when it's typically busiest. Early morning is the easiest window, before the first big wave of day-trippers comes off the boats.
 

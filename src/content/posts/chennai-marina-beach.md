@@ -19,33 +19,26 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Follow_Me_Chennai_Marina_Beach_(8608692713).png"
 place:
-  id: "ChIJOUzl29xpUjoRC6lritlWRqM"
-  name: "Marina Beach"
-  address: "Marina Beach, Triplicane, Chennai, Tamil Nadu 600005, India"
+  id: ChIJOUzl29xpUjoRC6lritlWRqM
+  name: Marina Beach
+  address: Marina Beach, Triplicane, Chennai, Tamil Nadu 600005, India
   rating: 4.4
   userRatingsTotal: 24567
-  googleMapsUrl: "https://maps.google.com/?cid=11765186568882202891&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=11765186568882202891&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 13.0471263
   lng: 80.2824339
-  phone: "+91 1800 4253 1111"
-  openingHours:
-    - "Monday: 7:00 AM – 7:00 PM"
-    - "Tuesday: 7:00 AM – 7:00 PM"
-    - "Wednesday: 7:00 AM – 7:00 PM"
-    - "Thursday: 7:00 AM – 7:00 PM"
-    - "Friday: 7:00 AM – 7:00 PM"
-    - "Saturday: 7:00 AM – 7:00 PM"
-    - "Sunday: 7:00 AM – 7:00 PM"
+  phone: +91 1800 4253 1111
+  hoursOmitted: An open public beach without a gate; the listed hours are not real opening hours.
 tags:
   - "chennai"
   - "night view"
-quickAnswer: Marina Beach runs along Kamarajar Salai in Triplicane, Chennai. It is a wide, flat stretch of sand on the Bay of Bengal, where people come for the sea breeze, snack carts and promenade memorials rather than for swimming. Google lists it as open 7am–7pm, so aim for the cooler first hours after opening or the late afternoon. Stay out of the surf, because the currents here are strong.
+quickAnswer: Marina Beach runs along Kamarajar Salai in Triplicane, Chennai. It is a wide, flat stretch of sand on the Bay of Bengal, where people come for the sea breeze, snack carts and promenade memorials rather than for swimming. It's an open public beach with no gate and no ticket, so come in the cool of the early morning or in the late afternoon. Stay out of the surf, because the currents here are strong.
 faq:
   - q: Can you swim at Marina Beach?
     a: No. Strong rip currents make the sea dangerous, and bathing is prohibited. Police and lifeguards patrol the shore. Paddling at the water's edge is as far as locals go.
   - q: What are the opening hours of Marina Beach?
-    a: Google lists it as open 7am–7pm every day. Hours for public spaces can change, so check locally before planning a visit near opening or closing.
+    a: It has none. It's an open public beach without a gate. The police do move people off the sand late in the evening, so don't plan on staying into the night.
   - q: How do I get to Marina Beach by train?
     a: Take the MRTS suburban line to Chepauk, Thiruvallikeni (Triplicane) or Light House station. Each is a 10–15 minute walk east to the sand, depending on which part of the beach you want.
   - q: How long should I spend at Marina Beach?
@@ -54,6 +47,7 @@ faq:
     a: Along Kamarajar Salai you will find the Anna, MGR and Jayalalithaa memorials, Presidency College, Vivekanandar Illam and the Chennai Lighthouse. San Thome Basilica is at the southern end, and the Parthasarathy Temple is a short ride inland in Triplicane.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## Sand the width of a city block
@@ -115,7 +109,7 @@ Combine the trip with the Parthasarathy Temple in Triplicane, a short ride inlan
 
 ## Timing your visit
 
-Google lists the beach as open 7am–7pm every day. Public spaces like this can change their hours, so check locally before planning around the edges. Within those hours, the early morning is the coolest. That is when joggers and walkers use the promenade before the heat sets in.
+The beach has no gate and no opening hours, though the police move people off the sand late in the evening. The early morning is the coolest time. That is when joggers and walkers use the promenade before the heat sets in.
 
 Late afternoon brings the sea breeze and the snack carts at full strength. Between April and June, the hottest months, midday on the open sand is punishing. The northeast monsoon, roughly October to December, can bring heavy rain and rough seas.
 

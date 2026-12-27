@@ -69,6 +69,7 @@ faq:
     a: "Montville village is a few minutes south, with cafés, galleries and coastal lookouts. Maleny and the Mary Cairncross Scenic Reserve are further along the range, Baroon Pocket Dam is nearby, and the Mapleton Falls lookout is to the north."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## Where the Blackall Range drops away
@@ -121,7 +122,7 @@ A few habits regulars stick to:
 - **Give way on the stairs.** People climbing up are working harder, so step aside for them on narrow sections.
 - **Leave drones at home.** Flying in national parks generally needs a permit.
 
-There's no gate or ticket booth, and Google lists the park as open 24 hours. Treat it as a daylight walk all the same. The forest track goes dark early under the canopy, and the base of the falls is no place to be fumbling with a phone torch.
+There's no gate or ticket booth, and the park is open at all hours. Treat it as a daylight walk all the same. The forest track goes dark early under the canopy, and the base of the falls is no place to be fumbling with a phone torch.
 
 ## Pairing it with Montville and Maleny
 

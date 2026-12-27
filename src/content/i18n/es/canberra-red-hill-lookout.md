@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: canberra-red-hill-lookout
-srcHash: 'c452a11cb65c'
+srcHash: 'a682d044f476'
 title: 'Mirador de Red Hill (Red Hill Lookout): guía de viaje de Canberra (4.4★)'
 description: En la cima de Red Hill, al sur del centro de Canberra y muy cerca del Parlamento, se encuentra este mirador, al que se llega por una carretera asfaltada con aparcamiento casi en lo alto. Tiene 4.4★ (673 reseñas); aquí encontrará opiniones de visitantes, horarios y consejos.
-quickAnswer: El mirador de Red Hill ocupa la cumbre de esta colina del sur interior de Canberra, muy cerca del Parlamento, y cuenta con una carretera asfaltada y un aparcamiento casi en lo alto. Los fines de semana, la franja más tranquila suele ser de 7am–8am; a partir de ahí, hay mucha afluencia de 8am–10pm. Para disfrutar de la vista bastan 30–60 minutos, aunque, si sube a pie por la reserva natural, conviene reservar medio día.
+quickAnswer: El mirador de Red Hill ocupa la cumbre de esta colina del sur interior de Canberra, muy cerca del Parlamento, y cuenta con una carretera asfaltada y un aparcamiento casi en lo alto. Los fines de semana, la franja más tranquila suele ser de 7am–8am; a partir de ahí, hay mucha afluencia de 8am–10pm. Para disfrutar de la vista bastan 30–60 minutos, aunque, si sube y baja a pie por la reserva natural, conviene reservar 2–3 horas.
 faq:
   - q: ¿Cómo se llega al mirador de Red Hill?
     a: En coche, por Red Hill Drive, carretera que sale de Mugga Way, en el barrio de Red Hill, y termina en un aparcamiento en la cumbre. También puede subir a pie por la reserva natural de Red Hill a través de varios senderos, entre ellos un tramo del Canberra Centenary Trail.
@@ -58,7 +58,7 @@ Para los habitantes de Canberra, Red Hill no es una atracción, sino la colina d
 - **Esté atento a los canguros en la carretera** si conduce al amanecer o al atardecer, que es cuando la cruzan.
 - **Llévese la basura consigo.** Esto es una reserva natural, no un parque con personal de limpieza.
 
-Google indica que el mirador está abierto las 24 horas. Aun así, el acceso por carretera y su estado pueden variar, de modo que conviene consultar la señalización al pie de Red Hill Drive, sobre todo de noche.
+El acceso por carretera y su estado pueden variar, de modo que conviene consultar la señalización al pie de Red Hill Drive, sobre todo de noche.
 
 ## Cuándo la luz es mejor
 

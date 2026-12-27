@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: sheung-wan-lugard-road-lookout
-srcHash: '90c35fa8a14a'
+srcHash: '923106ff83ac'
 title: 'Mirador de Lugard Road: guía de viaje de Sheung Wan (4.7★)'
 description: En el Pico Victoria, a unos 400 metros de altura, el mirador de Lugard Road ofrece desde su barandilla una vista de Sheung Wan, Central y el puerto. Con 4.7★ (2,494 reseñas), le contamos qué opinan los visitantes, el horario y algunos consejos.
-quickAnswer: A unos 400 metros de altura en el Pico Victoria (Victoria Peak), el mirador de Lugard Road (Lugard Road Lookout) es un balcón con barandilla desde el que se domina Sheung Wan, Central y el puerto. Desde la Peak Tower se llega en 15–20 minutos por un camino llano. La entrada es gratuita y, según Google, abre las 24 horas. Lo ideal es acudir al anochecer un día laborable o en una tarde despejada de otoño. Conviene evitar los fines de semana entre las 8am–9am, las 11am–2pm y las 9pm–10pm, que suelen ser las horas de mayor afluencia.
+quickAnswer: A unos 400 metros de altura en el Pico Victoria (Victoria Peak), el mirador de Lugard Road (Lugard Road Lookout) es un balcón con barandilla desde el que se domina Sheung Wan, Central y el puerto. Desde la Peak Tower se llega en 15–20 minutos por un camino llano. La entrada es gratuita y el mirador está abierto las 24 horas. Lo ideal es acudir al anochecer un día laborable o en una tarde despejada de otoño. Conviene evitar los fines de semana entre las 8am–9am, las 11am–2pm y las 9pm–10pm, que suelen ser las horas de mayor afluencia.
 faq:
   - q: ¿Cómo se llega al mirador de Lugard Road desde Central o Sheung Wan?
     a: Para subir a The Peak puede tomar el tranvía del Pico (Peak Tram) en Garden Road, en Central. También tiene el autobús 15, que sale de Exchange Square, y el minibús verde 1, con parada cerca de la estación de Hong Kong (Hong Kong Station). Una vez en la Peak Tower, siga Lugard Road durante unos 15–20 minutos por terreno llano. Si prefiere caminar, puede subir por Old Peak Road o por Hatton Road.
@@ -28,7 +28,7 @@ Como es un lugar muy conocido, no cuente con tenerlo para usted solo. A cambio, 
 
 ## Cómo subir al Pico
 
-Todas las rutas terminan en el conjunto formado por la Peak Tower y la Peak Galleria, junto al cual empieza Lugard Road.
+Las rutas del tranvía, el autobús y el minibús terminan en el conjunto formado por la Peak Tower y la Peak Galleria, junto al cual empieza Lugard Road.
 
 - **Tranvía del Pico (Peak Tram):** sale de la estación inferior, en Garden Road (Central). Es la forma de subir más empinada y la de mejores vistas, aunque los fines de semana y festivos las colas pueden ser largas.
 - **Autobús 15:** une Central (Exchange Square) con The Peak. El trayecto es más lento y tiene más curvas, pero casi nunca hay cola.

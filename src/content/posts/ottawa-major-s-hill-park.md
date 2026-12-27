@@ -68,9 +68,10 @@ faq:
   - q: What is near Major's Hill Park?
     a: The National Gallery of Canada, Notre-Dame Cathedral Basilica, the ByWard Market, the Rideau Canal locks and Parliament Hill are all within about a ten-minute walk.
   - q: Is Major's Hill Park open at night?
-    a: Google lists it as open 24 hours. Event days can close off sections, so check the NCC site if you're planning around a festival.
+    a: The National Capital Commission (NCC), which runs the park, gives no closing time, and some of the paths are lit. Event days can close off sections, so check the NCC site if you're planning around a festival.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A lawn with Parliament in the frame
@@ -129,4 +130,4 @@ A few habits that help:
 - **Sunset faces the river.** The western edge looks toward Parliament and the Ottawa River. Find your spot a little early in summer.
 - **Use the bins.** NCC parks are kept tidy, and you're expected to pack out or bin your rubbish.
 
-Google lists the park as open 24 hours. Paths are lit in places, but if you plan an after-dark walk, stick to the main routes near Mackenzie Avenue and the Château Laurier.
+Paths are lit in places, but if you plan an after-dark walk, stick to the main routes near Mackenzie Avenue and the Château Laurier.

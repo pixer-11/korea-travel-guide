@@ -3,7 +3,7 @@ lang: zh
 slug: aguas-calientes-manco-capac-square
 srcHash: '5fb0efaf1571'
 title: 曼科·卡帕克广场：热水镇旅行指南（4.6★）
-description: 曼科·卡帕克广场是热水镇（Aguas Calientes，正式名称为马丘比丘镇）的中心广场，位于 Calle Collasuyo，从火车站和马丘比丘巴士站步行只需几分钟。谷歌评分4.6★（4,725条评价），介绍周边有什么，以及怎样排进马丘比丘行程。
+description: 曼科·卡帕克广场是热水镇（Aguas Calientes，正式名称为马丘比丘镇）的中心广场，位于 Calle Collasuyo，从火车站和马丘比丘巴士站步行只需几分钟。4.6★（4,725条评价）。介绍周边有什么，以及怎样排进马丘比丘行程。
 quickAnswer: 曼科·卡帕克广场（Manco Capac Square）位于 Calle Collasuyo，是热水镇（Aguas Calientes，正式名称为马丘比丘镇）的中心广场，从火车站和马丘比丘巴士站步行几分钟即到。这里是开放式广场，随时都可以过来。看看雕像和教堂、欣赏一下山景，留出20–30分钟就够了；也可以把这里当作集合点，再一起上山去遗址。
 faq:
   - q: 曼科·卡帕克广场在热水镇的什么位置？

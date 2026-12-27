@@ -58,12 +58,12 @@ place:
     - 'Saturday: 9:00 AM – 10:00 PM'
     - 'Sunday: 9:00 AM – 10:00 PM'
   priceLevel: 2
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-27'
 ---
 
 Sangenjaya doesn't look like a neighbourhood hiding an Indonesian coffee bar. It's mostly narrow lanes, decades-old apartment blocks, and small shopfronts that have belonged to the same family for two generations. Samaa sits inside one of those old buildings, a structure with roughly 70 years behind it, kept standing rather than torn down and rebuilt from scratch.
 
-That choice shapes the whole feel of the place. The renovation didn't erase the building's age, it worked with it, so you get old bones and a new concept layered on top rather than a generic new-build cafe interior.
+That choice shapes the whole feel of the place. The renovation worked with the building's age rather than erasing it, so you get old bones and a new concept layered on top rather than a generic new-build cafe interior.
 
 ## What Samaa actually is
 
@@ -82,7 +82,7 @@ Treat the visit as two drinks, not one. Start with the Super Milk Brew if you wa
 
 Then order the Jamu Shot on the side, almost like a digestif in reverse: a short, sharp, earthy hit that resets your palate before or after the coffee. It's a small pour, so don't expect it to substitute for a full drink.
 
-Because this is a genuinely new and still-trending opening, don't assume there's a large printed food menu or long opening hours. Confirm both directly (via their social accounts or Google's live listing) before you go, especially if you're planning the trip around a specific time of day.
+Because this is a genuinely new and still-trending opening, don't assume there's a large printed food menu or long opening hours. Confirm both directly (via their social accounts) before you go, especially if you're planning the trip around a specific time of day.
 
 ## The building itself
 
@@ -106,7 +106,7 @@ Sangenjaya has built a reputation over the past decade as one of Tokyo's better 
 
 Seating in places like this tends to be limited, often a mix of counter stools and a couple of small tables, so solo visits or pairs are more comfortable than large groups. If you're visiting with three or more people, it's worth checking whether reservations are possible before turning up.
 
-Payment in small Tokyo cafes increasingly accepts IC cards (Suica, Pasmo) and major credit cards alongside cash, but smaller or newer operations sometimes stay cash-only or card-only. Have both on hand just in case.
+Small Tokyo cafes increasingly accept IC cards (Suica, Pasmo) and major credit cards alongside cash, but smaller or newer operations sometimes stay cash-only or card-only. Have both on hand just in case.
 
 ## Making it part of a Sangenjaya afternoon
 

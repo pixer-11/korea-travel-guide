@@ -1,6 +1,6 @@
 ---
 title: "Old Stone Chimney: Niagara Falls Travel Guide (4.3★)"
-description: The Old Stone Chimney sits in Niagara Falls, New York, on the American side of the river, so if you're staying in Niagara Falls, Canada, you need a passport and a trip over the Rainbow Bridge. 4.3★ (240 reviews). What visitors say, hours, and tips.
+description: The Old Stone Chimney sits in Niagara Falls, New York, on the American side of the river, so if you're staying in Niagara Falls, Canada, cross the Rainbow Bridge with a passport or another document accepted for entry to the US. 4.3★ (240 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Niagara Falls"
 category: "hidden-gem"
@@ -39,12 +39,12 @@ place:
 tags:
   - "niagara falls"
   - "old quarter"
-quickAnswer: "The Old Stone Chimney sits in Niagara Falls, New York, on the American side of the river, so if you're staying in Niagara Falls, Canada, you need a passport and a trip over the Rainbow Bridge. It's an open-air monument listed as open 24 hours. You'll need 15–20 minutes, and it's best seen in daylight so you can read the marker, then paired with Niagara Falls State Park."
+quickAnswer: The Old Stone Chimney sits in Niagara Falls, New York, on the American side of the river, so if you're staying in Niagara Falls, Canada, cross the Rainbow Bridge with a passport or another document accepted for entry to the US. It's an open-air monument listed as open 24 hours. You'll need 15–20 minutes, and it's best seen in daylight so you can read the marker, then paired with Niagara Falls State Park.
 faq:
   - q: Is the Old Stone Chimney in Canada or the US?
     a: It's in the US, in Niagara Falls, New York (NY 14303). From Niagara Falls, Canada, cross the Rainbow Bridge with your passport and any US entry authorisation your nationality requires.
   - q: When can I visit?
-    a: Google lists it as open 24 hours, since it's an open-air monument. Daylight is best, because you can read the historical marker and see the stonework properly.
+    a: It's an open-air monument, so you can see it at any hour. Daylight is best, because you can read the historical marker and see the stonework properly.
   - q: How long should I spend there?
     a: About 10–20 minutes. It's one freestanding chimney with a marker, so pair it with Niagara Falls State Park or Old Fort Niagara.
   - q: Why is it significant?
@@ -54,6 +54,7 @@ faq:
 aiGenerated: true
 draft: false
 galleryAddedOn: '2026-11-01'
+updatedDate: '2026-12-27'
 ---
 
 ## A chimney with no house around it
@@ -93,7 +94,7 @@ Once you're across, the chimney is a short drive east of downtown, out toward th
 
 ## Seeing it without making a special trip
 
-Treat the chimney as a stop on a wider day, not a destination by itself. Google lists it as open 24 hours, and that makes sense for an open-air monument. Still, come in daylight. The marker is hard to read in the dark, and this isn't a part of town to wander at night.
+Treat the chimney as a stop on a wider day, not a destination by itself. It's an open-air monument with no opening hours. Still, come in daylight. The marker is hard to read in the dark, and this isn't a part of town to wander at night.
 
 Locals don't hold special rituals here, and there's no visitor desk. A few good habits:
 

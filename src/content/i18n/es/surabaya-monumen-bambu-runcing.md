@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: surabaya-monumen-bambu-runcing
-srcHash: '62f110728458'
+srcHash: '7a7f890cab74'
 title: 'Monumen Bambu Runcing: guía de viaje de Surabaya (4.7★)'
 description: 'En la calle Jalan Panglima Sudirman, en pleno distrito de Genteng, en el centro de Surabaya, se alza el Monumen Bambu Runcing: un grupo de enormes lanzas de bambú en hormigón rodeadas por una fuente y parterres de flores. 4.7★ (6,195 reseñas): opiniones de los visitantes, horario y consejos.'
-quickAnswer: 'En la calle Jalan Panglima Sudirman, en pleno distrito de Genteng, en el centro de Surabaya, se alza el Monumen Bambu Runcing: un grupo de enormes lanzas de bambú en hormigón rodeadas por una fuente y parterres de flores. Según la información publicada, el recinto abre las 24 horas y la entrada es libre. Bastan 20–30 minutos, a primera hora de la mañana o a última de la tarde, cuando el calor da tregua. Si lo combina con el Tugu Pahlawan y el Museo 10 de Noviembre, tendrá media jornada dedicada a la historia de la independencia en Surabaya.'
+quickAnswer: 'En la calle Jalan Panglima Sudirman, en pleno distrito de Genteng, en el centro de Surabaya, se alza el Monumen Bambu Runcing: un grupo de enormes lanzas de bambú en hormigón rodeadas por una fuente y parterres de flores. El monumento está al aire libre y no hace falta entrada. Bastan 20–30 minutos, a primera hora de la mañana o a última de la tarde, cuando el calor da tregua. Si lo combina con el Tugu Pahlawan y el Museo 10 de Noviembre, tendrá media jornada dedicada a la historia de la independencia en Surabaya.'
 faq:
   - q: ¿Dónde se encuentra exactamente el Monumen Bambu Runcing?
-    a: Ocupa una isleta ajardinada en mitad de la calle Jalan Panglima Sudirman, en el barrio de Embong Kaliasin, distrito de Genteng, en el centro de Surabaya. Para pedir un Grab o un Gojek, conviene fijar el punto de recogida en Jalan Panglima Sudirman, junto al monumento.
+    a: Ocupa una isleta ajardinada en mitad de la calle Jalan Panglima Sudirman, en el barrio de Embong Kaliasin, distrito de Genteng, en el centro de Surabaya. Si viene en Grab o Gojek, fije el destino en Jalan Panglima Sudirman, junto al monumento.
   - q: ¿Cuál es el mejor momento para visitarlo?
-    a: Google indica que el recinto abre las 24 horas, aunque es recomendable comprobarlo antes de ir. Las horas más agradables son las primeras de la mañana y las últimas de la tarde, ya que la isleta apenas tiene sombra y a mediodía el calor de Surabaya aprieta. En torno al 10 de noviembre (Día de los Héroes), los actos conmemorativos pueden alterar el tráfico y el acceso.
+    a: Las horas más agradables son las primeras de la mañana y las últimas de la tarde, ya que la isleta apenas tiene sombra y a mediodía el calor de Surabaya aprieta. En torno al 10 de noviembre (Día de los Héroes), los actos conmemorativos pueden alterar el tráfico y el acceso.
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: Con unos 20–30 minutos basta para rodear las lanzas, ver la fuente y hacer fotografías. Si piensa combinar la visita con el Tugu Pahlawan y el Museo 10 de Noviembre, reserve más tiempo.
   - q: ¿Qué representa el monumento?
@@ -57,7 +57,7 @@ Al ser uno de los hitos más conocidos de la ciudad, no espere tenerlo para uste
 En un lugar así conviene seguir algunas pautas.
 
 - **Recuerde que es un monumento conmemorativo.** No trepe al pedestal ni a las lanzas, y no se meta en la fuente. Para la población local, es un homenaje a quienes murieron en 1945.
-- **Llegue en un vehículo de plataforma.** La mayoría de los visitantes recurre a Grab o Gojek, que funcionan bien en el centro de Surabaya. Fije la recogida en Jalan Panglima Sudirman, junto al monumento, para que el conductor pueda parar en el lado correcto de la calle.
+- **Llegue en un vehículo de plataforma.** La mayoría de los visitantes recurre a Grab o Gojek, que funcionan bien en el centro de Surabaya. Fije el destino en Jalan Panglima Sudirman, junto al monumento, para que el conductor pueda parar en el lado correcto de la calle.
 - **No cuente con aparcar.** En la propia isleta no hay un lugar evidente donde dejar el coche. Es más fácil que lo dejen allí que ir conduciendo.
 - **Prepárese para algún saludo.** Los indonesios son muy cordiales con los visitantes y quizá le pidan una foto. Una sonrisa y un *terima kasih* (gracias) le abrirán muchas puertas.
 - **Tenga en cuenta la fecha.** En torno al 10 de noviembre, la ciudad celebra ceremonias y actos por el Día de los Héroes. Resultan emocionantes, pero pueden alterar el tráfico y el acceso en todo el centro.

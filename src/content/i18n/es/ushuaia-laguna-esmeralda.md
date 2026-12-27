@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ushuaia-laguna-esmeralda
-srcHash: '783be03de702'
+srcHash: '1431a13c6dcc'
 title: 'Laguna Esmeralda: guía de viaje de Ushuaia (4.9★)'
 description: En el valle de Tierra Mayor, a unos 20 km al noreste de Ushuaia por la Ruta Nacional 3, se encuentra la Laguna Esmeralda, un lago de origen glaciar. Con 4.9★ (5,268 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: A unos 20 km al noreste de Ushuaia, siguiendo la Ruta Nacional 3, la Laguna Esmeralda ocupa una cuenca glaciar del valle de Tierra Mayor. Se llega por un sendero embarrado y, en general, de pendiente suave, que atraviesa bosque de lengas y turberas a lo largo de unos 9–10 km de ida y vuelta. Conviene reservar entre 3 y 5 horas, llevar botas impermeables y salir temprano para adelantarse a los grupos que llegan en los traslados.
@@ -63,7 +63,7 @@ El tiempo en el valle cambia en un momento, incluso en enero. Lleve varias capas
 
 En invierno, la excursión es otra. Aproximadamente de junio a septiembre, la nieve cubre el sendero y la turbera se congela. Muchos visitantes la hacen con raquetas, a menudo en salidas guiadas, y la propia laguna puede estar helada en parte o por completo.
 
-A mediados del invierno hay pocas horas de luz, así que los tiempos se ajustan. Google indica que el lugar está abierto las 24 horas, pero eso solo significa que es un espacio natural sin cierre. En Ushuaia la luz varía muchísimo a lo largo del año, desde las largas tardes de verano hasta los breves días invernales. Calcule terminar bastante antes de que oscurezca. Antes de salir, consulte el pronóstico y el estado actual del sendero en la oficina de turismo o en una agencia.
+A mediados del invierno hay pocas horas de luz, así que los tiempos se ajustan. Es un espacio natural de libre acceso, sin horario de apertura ni de cierre. En Ushuaia la luz varía muchísimo a lo largo del año, desde las largas tardes de verano hasta los breves días invernales. Calcule terminar bastante antes de que oscurezca. Antes de salir, consulte el pronóstico y el estado actual del sendero en la oficina de turismo o en una agencia.
 
 ## Compartir el sendero y la laguna
 

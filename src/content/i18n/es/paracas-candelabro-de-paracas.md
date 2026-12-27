@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: paracas-candelabro-de-paracas
-srcHash: '49572a9ff154'
+srcHash: '546d992bc1c4'
 title: 'Candelabro de Paracas: guía de viaje (4.7★)'
 description: 'En una ladera arenosa del norte de la península de Paracas, frente a la bahía de Pisco, se encuentra trazado el Candelabro de Paracas, un geoglifo gigante que se aprecia mejor desde el mar. 4.7★ (1,000 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En una ladera arenosa del norte de la península de Paracas, frente a la bahía de Pisco, se encuentra trazado el Candelabro de Paracas, un geoglifo gigante que se aprecia mejor desde el mar. Casi todos los visitantes lo contemplan desde la lancha que zarpa por la mañana del muelle El Chaco, en el pueblo de Paracas, rumbo a las Islas Ballestas. Frente a la figura, la embarcación reduce la velocidad para que los pasajeros puedan tomar fotografías. Al tratarse de una ladera abierta, no hay entrada ni horario fijo, de modo que la visita se organiza en función de las salidas de las lanchas.
@@ -22,7 +22,7 @@ faq:
 
 Desde el mar, la silueta se recorta sobre una ladera desnuda de color ocre que domina la bahía. De un tallo central nacen tres brazos, a la manera de un candelabro o de un tridente. La figura, excavada directamente en la arena endurecida, ocupa la vertiente norte de la península y mira hacia el mar, no hacia el pueblo.
 
-Según los registros, podría remontarse aproximadamente al año 200 a. C. Si se ha conservado hasta hoy es porque en este tramo de costa apenas llueve. Esa misma sequedad hace que cualquier huella dejada en la ladera pueda durar años, y por eso se contempla desde lejos en lugar de subir hasta ella.
+Podría remontarse aproximadamente al año 200 a. C. Si se ha conservado hasta hoy es porque en este tramo de costa apenas llueve. Esa misma sequedad hace que cualquier huella dejada en la ladera pueda durar años, y por eso se contempla desde lejos en lugar de subir hasta ella.
 
 ## Las teorías que nadie ha resuelto
 

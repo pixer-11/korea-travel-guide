@@ -55,13 +55,14 @@ faq:
     a: "Many larger shops and pharmacies on the street offer tax-free purchases for visitors. Bring your physical passport to the till."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A roof over twelve blocks
 
 Look up and you see the arcade roof running away from you for block after block. Kobe Motomachi Shopping Street stretches roughly east to west through six numbered sections, from 1-chōme near Motomachi Station out toward the Kobe Station end. Under that roof, a rainy afternoon in Kobe turns into a dry stroll.
 
-The mix is what Google sums up as Japanese and Western retail and restaurants side by side. Old-line confectioners, kimono and tea shops, and pharmacies share the walk with cafés, bakeries and Western clothing stores. That blend makes sense here. Kobe opened as a treaty port in the 1860s, and Motomachi grew up as the shopping street serving the foreign settlement next door.
+The mix is Japanese and Western, with shops and restaurants side by side. Old-line confectioners, kimono and tea shops, and pharmacies share the walk with cafés, bakeries and Western clothing stores. That blend makes sense here. Kobe opened as a treaty port in the 1860s, and Motomachi grew up as the shopping street serving the foreign settlement next door.
 
 ## Walking it east to west
 

@@ -19,33 +19,26 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:National_Museum_Cardiff_-_Claws.jpg"
 place:
-  id: "ChIJy34izLscbkgRjrmqq9ULIxA"
-  name: "National Museum Cardiff"
-  address: "Cathays Park, Cardiff CF10 3NP, UK"
+  id: ChIJy34izLscbkgRjrmqq9ULIxA
+  name: National Museum Cardiff
+  address: Cathays Park, Cardiff CF10 3NP, UK
   rating: 4.6
   userRatingsTotal: 10810
-  googleMapsUrl: "https://maps.google.com/?cid=1162786141127752078&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=1162786141127752078&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 51.485682
   lng: -3.1768498999999997
-  phone: "+44 300 111 2333"
-  openingHours:
-    - "Monday: Closed"
-    - "Tuesday: 10:00 AM – 5:00 PM"
-    - "Wednesday: 10:00 AM – 5:00 PM"
-    - "Thursday: 10:00 AM – 5:00 PM"
-    - "Friday: 10:00 AM – 5:00 PM"
-    - "Saturday: 10:00 AM – 5:00 PM"
-    - "Sunday: 10:00 AM – 5:00 PM"
+  phone: +44 300 111 2333
+  hoursOmitted: Closes at 5pm, or 4pm in winter; closed on Mondays except bank holidays (museum.wales).
 tags:
   - "cardiff"
   - "museum"
-quickAnswer: 'National Museum Cardiff sits in Cathays Park, Cardiff''s civic centre, beside City Hall and a short walk north of Cardiff Castle. General admission is free. Give it two to three hours: Impressionist paintings upstairs, the Evolution of Wales natural history galleries downstairs. It is open Tuesday to Sunday, 10am–5pm, and closed Mondays, but check the official Amgueddfa Cymru site before you go because hours shift around holidays.'
+quickAnswer: 'National Museum Cardiff sits in Cathays Park, Cardiff''s civic centre, beside City Hall and a short walk north of Cardiff Castle. General admission is free. Give it two to three hours: Impressionist paintings upstairs, the Evolution of Wales natural history galleries downstairs. It''s open Tuesday to Sunday from 10am and closes at 5pm, or 4pm in winter. It''s closed on Mondays except bank holidays.'
 faq:
   - q: How long should I spend at National Museum Cardiff?
     a: Two to three hours covers the Impressionist galleries upstairs and the Evolution of Wales natural history walk downstairs. Since general admission is free, you can also split it over two shorter visits.
   - q: Is National Museum Cardiff open on Mondays?
-    a: No. It is closed on Mondays and open Tuesday to Sunday, 10am–5pm. Hours can change around holidays, so check the official Amgueddfa Cymru website before you go.
+    a: Only on bank holidays. The museum is open Tuesday to Sunday from 10am and closes at 5pm, or 4pm in winter. It's also closed on 24, 25 and 26 December and 1 January.
   - q: What is the nearest train station?
     a: Cathays station is the closest. Cardiff Queen Street is about a 10–15 minute walk, and Cardiff Central is about 20 minutes on foot.
   - q: What are the highlights of the collection?
@@ -54,21 +47,22 @@ faq:
     a: City Hall and the Gorsedd Gardens are next door, the Welsh National War Memorial is in Alexandra Gardens behind them, and Cardiff Castle and Bute Park are a short walk south.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
-Cross the lawns of Cathays Park and the museum stands to your left of City Hall, both in pale Portland stone. It has a columned portico and a copper-green dome. The two buildings were designed to read as a pair. Together they make up the Edwardian civic centre Cardiff built when it was at its richest.
+Cross the lawns in front of City Hall and the museum is on its right, both in pale Portland stone. It has a columned portico and a copper-green dome. The two buildings were designed to read as a pair. Together they make up the Edwardian civic centre Cardiff built when it was at its richest.
 
 ## A palace for Wales on Cathays Park
 
 The museum opened in the 1920s. Its Welsh name, Amgueddfa Genedlaethol Caerdydd, is on the signs beside the English one, and every label inside is bilingual. Through the doors is a tall domed main hall with marble floors and balconies. Most visitors stop here to work out which way to go.
 
-The editorial line sums it up well: archaeology, art and natural history, plus visiting exhibitions, all in one grand setting. It is one of the most-reviewed attractions in the city and is consistently well rated. Expect company, especially on wet days, when half of Cardiff seems to come indoors.
+It brings art and natural history together in one grand building, along with visiting exhibitions. Expect company, especially on wet days, when half of Cardiff seems to come indoors.
 
 ## Upstairs: the Davies sisters' paintings
 
 The art galleries are the reason many people come. Gwendoline and Margaret Davies were granddaughters of a Welsh coal and railway magnate. They bought French Impressionist and Post-Impressionist work early, then left it to the nation. Their bequest is the core of one of the best collections of its kind in Britain.
 
-Paintings to look for:
+Works to look for:
 
 - **Renoir, *La Parisienne***, the full-length woman in blue, often called "The Blue Lady"
 - **Monet's water lilies** and his views of Rouen Cathedral and Venice
@@ -82,7 +76,7 @@ Around these are galleries of Welsh art. Look for Gwen John and Augustus John, a
 
 The natural history floors run as a single walk, the Evolution of Wales. It starts with the Big Bang and rocks billions of years old. Then come dinosaur skeletons and Ice Age mammoths, with models standing in moody lighting. Children tend to drag adults through this part first.
 
-Near the marine displays hangs the leatherback turtle found on Harlech beach in 1988, recorded as the largest ever found. Its size stops most people. The archaeology galleries trace Wales from early settlers through the Romans, with gold and bronze work that is easy to walk past too quickly.
+Near the marine displays hangs the leatherback turtle found on Harlech beach in 1988, recorded as the largest ever found. Its size stops most people. Don't look for archaeology here, though. Those collections have moved to St Fagans National Museum of History, on the western edge of the city.
 
 ## Getting to Cathays Park
 
@@ -105,9 +99,9 @@ Practical habits that help:
 - Ask at the front desk for a floor plan. The galleries loop in ways that are easy to get lost in.
 - Large bags may need to go in the cloakroom. Travelling light makes the stairs and lifts easier.
 - In term time, school groups use the natural history floors, so the art galleries are often the calmer place to start.
-- Last-minute arrivals lose out. The doors close at 5pm, so arriving after 3:30pm leaves too little time for both floors.
+- Last-minute arrivals lose out. The galleries shut 15 minutes before the museum closes at 5pm (4pm in winter), so come at least two hours before that if you want to see both floors.
 
-The museum is closed on Mondays, which catches visitors out. Opening hours can change on bank holidays and in some seasons, so check Amgueddfa Cymru's website for this month's times.
+The museum is closed on Mondays except bank holidays, which catches visitors out. So does the early 4pm close in winter. Check Amgueddfa Cymru's website for the dates, especially around Christmas.
 
 ## After the museum: the rest of the civic centre
 

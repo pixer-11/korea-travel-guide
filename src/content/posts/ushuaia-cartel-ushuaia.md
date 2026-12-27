@@ -37,12 +37,12 @@ place:
 tags:
   - "ushuaia"
   - "top attraction"
-quickAnswer: Cartel Ushuaia is the open-air sign spelling out the town's name, listed on Luis Pedro Fique in Ushuaia, Tierra del Fuego, and it's the standard "end of the world" photo stop. Google lists it as open 24 hours and it costs nothing to stand in front of. Expect a short wait for the letters to clear, so give it 15–20 minutes and pair it with a walk along the bay.
+quickAnswer: Cartel Ushuaia is the open-air sign spelling out the town's name, listed on Luis Pedro Fique in Ushuaia, Tierra del Fuego, and it's the standard "end of the world" photo stop. You can visit at any hour and it costs nothing to stand in front of. Expect a short wait for the letters to clear, so give it 15–20 minutes and pair it with a walk along the bay.
 faq:
   - q: Where exactly is Cartel Ushuaia?
-    a: Google lists it on Luis Pedro Fique in Ushuaia. Most visitors walk down from Avenida San Martín towards the bay. The tourist pier (Muelle Turístico) and the Museo Marítimo y del Presidio are nearby on the waterfront.
+    a: It's on Luis Pedro Fique in Ushuaia. Most visitors walk down from Avenida San Martín towards the bay. The tourist pier (Muelle Turístico) and the Museo Marítimo y del Presidio are nearby on the waterfront.
   - q: When is the best time to photograph the sign?
-    a: Google lists it as open 24 hours because it's an open-air sign. Summer evenings give long, late light. Early mornings usually beat the crowds from cruise ships and tour departures. If the mountains are clear when you pass, take the photo straight away, because the weather turns fast.
+    a: It's an open-air sign, so you can visit at any hour. Summer evenings give long, late light. Early mornings usually beat the crowds from cruise ships and tour departures. If the mountains are clear when you pass, take the photo straight away, because the weather turns fast.
   - q: How long should I spend there?
     a: About 15–20 minutes, including a short wait for your turn. Combine it with a walk along the bay to the tourist pier or the prison museum.
   - q: Is it crowded?
@@ -51,6 +51,7 @@ faq:
     a: Along the shore you'll find the Muelle Turístico, where Beagle Channel boat trips leave, the Museo Marítimo y del Presidio and Avenida San Martín for food and shops. Tierra del Fuego National Park and the Tren del Fin del Mundo are west of town and need a separate half-day.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## Proof you made it south
@@ -61,7 +62,7 @@ The view behind the letters is the reason it works. Ushuaia sits on a narrow str
 
 ## Finding the sign
 
-Google lists it on Luis Pedro Fique. From the centre, most visitors walk down from Avenida San Martín, the main shopping street, towards the bay. Ushuaia is compact and hilly, so the downhill direction is usually the water.
+It's on Luis Pedro Fique. From the centre, most visitors walk down from Avenida San Martín, the main shopping street, towards the bay. Ushuaia is compact and hilly, so the downhill direction is usually the water.
 
 Useful anchors nearby:
 

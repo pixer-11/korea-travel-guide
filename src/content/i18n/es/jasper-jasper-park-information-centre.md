@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: jasper-jasper-park-information-centre
-srcHash: '0012ee30d4d4'
+srcHash: '1a65657a746d'
 title: 'Centro de Información del Parque de Jasper: guía de viaje (4.6★)'
 description: En el centro de Jasper (Alberta), en el número 500 de Connaught Drive, se alza un edificio de piedra y madera donde el personal de Parques de Canadá y de la oficina de turismo local informa sobre el estado de los senderos y entrega mapas y pases para el Parque Nacional de Jasper. Con una valoración de 4.6★ (3,066 reseñas), le contamos qué opinan los visitantes, cuáles son los horarios y algunos consejos prácticos.
-quickAnswer: En el centro de Jasper (Alberta), en el número 500 de Connaught Drive, se encuentra el Centro de Información del Parque de Jasper (Jasper Park Information Centre). En este edificio de piedra y madera, el personal de Parques de Canadá y de la oficina de turismo local informa sobre el estado de los senderos y proporciona mapas y pases para el Parque Nacional de Jasper. Tanto entre semana como en fin de semana, la franja más tranquila va de 9am a 10am, mientras que conviene evitar las tardes de los fines de semana, de 12pm a 5pm. Abre de 9am–5pm, aunque el horario varía según la temporada, así que le recomendamos consultar el sitio oficial de Parques de Canadá antes de ir.
+quickAnswer: En el centro de Jasper (Alberta), en el número 500 de Connaught Drive, se encuentra el Centro de Información del Parque de Jasper (Jasper Park Information Centre). En este edificio de piedra y madera, el personal de Parques de Canadá y de la oficina de turismo local informa sobre el estado de los senderos y proporciona mapas y pases para el Parque Nacional de Jasper. Tanto entre semana como en fin de semana, la franja más tranquila va de 9am a 10am, mientras que conviene evitar las tardes de los fines de semana, de 12pm a 5pm. De octubre a mediados de mayo abre de 9am a 5pm y de mediados de mayo a septiembre, hasta las 7pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Centro de Información del Parque de Jasper?
     a: Tanto entre semana como en fin de semana, la hora con menos gente suele ser de 9am–10am. Las tardes de los fines de semana, de 12pm a 5pm, son normalmente las de mayor afluencia, por lo que es mejor evitarlas.
@@ -73,6 +73,6 @@ Desde aquí resulta muy fácil utilizar el pueblo como campamento base:
 
 ## Cuándo ir según la época del año
 
-El horario cambia con las estaciones. Google indica de 9am–5pm todos los días, pero los centros de visitantes de los parques de montaña modifican su horario a lo largo del año y pueden cerrar algunos festivos. Antes de organizar su plan, consulte el horario de este mes en el sitio oficial de Parques de Canadá.
+El horario cambia con las estaciones. De octubre a mediados de mayo, el centro abre todos los días de 9am a 5pm y, de mediados de mayo a septiembre, permanece abierto hasta las 7pm. El 25 de diciembre está cerrado.
 
 Jasper es, además, una reserva de cielo oscuro. El personal puede orientarle sobre los mejores lugares para observar las estrellas y sobre los programas nocturnos de la temporada. Vale la pena preguntar si va a pasar la noche aquí y no solo de paso.

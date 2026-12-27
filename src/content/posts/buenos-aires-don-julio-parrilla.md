@@ -73,13 +73,13 @@ faq:
     a: Start with the bife de chorizo or ojo de bife cooked a punto. Add mollejas and provoleta to share, plus an Argentine Malbec.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-26'
+updatedDate: '2026-12-27'
 ---
 ## A corner grill in Palermo Soho
 
 Don Julio sits on a corner. Find it where Guatemala meets Gurruchaga, a few blocks from Plaza Serrano in Palermo Soho. Inside, the walls are lined with empty wine bottles signed by past diners in marker. The dining room is close-packed, and a wood-and-charcoal parrilla does the cooking.
 
-The editorial line calls it a place for classic steaks, local dishes and a long wine list in an intimate room. It has also been ranked among Latin America's 50 Best Restaurants, and the crowds show it. It's at the top end for price, so read the menu posted on the official site before you go.
+You come here for classic steaks, local dishes and a long wine list in an intimate room. It has also been ranked among Latin America's 50 Best Restaurants, and the crowds show it. It's at the top end for price, so read the menu posted on the official site before you go.
 
 ## What to order
 
@@ -92,7 +92,7 @@ Order the beef first. Cuts are listed by their Argentine names:
 - **Provoleta**: a disc of provolone grilled until the edges crisp
 - **Chorizo and morcilla**: pork sausage and blood sausage to share
 
-Ask for your steak *a punto* for medium, *jugoso* for pinker. One cut and a couple of starters easily feeds two. The wine list leans hard on Argentina, so Malbec from Mendoza is the obvious pairing. Ask staff for something outside the big names.
+Ask for your steak *a punto* for medium, *jugoso* for pinker. One cut and a couple of starters easily feed two. The wine list leans hard on Argentina, so Malbec from Mendoza is the obvious pairing. Ask staff for something outside the big names.
 
 ## Booking, timing and paying
 

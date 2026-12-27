@@ -39,7 +39,7 @@ place:
 tags:
   - "jasper"
   - "top attraction"
-quickAnswer: "Lac Beauvert is a small glacier-green lake a short drive east of the Jasper townsite, along Old Fort Point Road, with the Fairmont Jasper Park Lodge on its shore. Walk the flat loop around the water early or late in the day, when the colour is strongest and the shoreline is quiet. Allow 1–2 hours and carry a valid Parks Canada pass."
+quickAnswer: Lac Beauvert is a small glacier-green lake a short drive east of the Jasper townsite, along Old Fort Point Road, with the Fairmont Jasper Park Lodge on its shore. Walk the flat loop around the water early or late in the day for a quiet shoreline, or when the sun is higher for the strongest colour. Allow 1–2 hours and carry a valid Parks Canada pass.
 faq:
   - q: How do I get to Lac Beauvert from Jasper town?
     a: Drive or cycle east across the Athabasca River toward Old Fort Point and follow the signs for the Fairmont Jasper Park Lodge. The drive is about ten minutes.
@@ -48,11 +48,12 @@ faq:
   - q: Do I need a pass to visit Lac Beauvert?
     a: Yes. Everyone stopping in Jasper National Park needs a valid Parks Canada pass. You can buy one at the visitor centre in Jasper or online, where the current prices are posted.
   - q: When is the best time of day to visit?
-    a: Early morning gives you calm water and reflections, plus a good chance of seeing elk. Evenings are quiet too. Google lists the lake as open 24 hours, and on a clear night the sky over this Dark Sky Preserve is worth staying for.
+    a: Early morning gives you calm water and reflections, plus a good chance of seeing elk. Evenings are quiet too. You can visit the lake at any hour, and on a clear night the sky over this Dark Sky Preserve is worth staying for.
   - q: Can non-guests use the Fairmont Jasper Park Lodge facilities?
     a: The lodge's restaurants and patios welcome non-guests. Keep to the marked paths through the grounds, stay off the golf course, and ask at the front desk about any seasonal rentals.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## Green water, log lodge
@@ -73,7 +74,7 @@ From the Jasper townsite, head east across the Athabasca River toward Old Fort P
 
 A loop trail follows the water's edge and the lodge's paths, mostly flat and easy for any fitness level. Plan on 1–2 hours if you stop for photos. On still mornings the surface mirrors the surrounding Rockies, and the colour looks most saturated when the sun is high enough to light the shallows.
 
-Google lists the lake as open 24 hours. Jasper is a designated Dark Sky Preserve, so a clear night here is a good way to see a properly black sky. Bring a headlamp. Conditions inside the park change with the seasons and after events like the 2024 wildfire, so check Parks Canada's trail reports before you set out.
+You can visit the lake at any hour. Jasper is a designated Dark Sky Preserve, so a clear night here is a good way to see a properly black sky. Bring a headlamp. Conditions inside the park change with the seasons and after events like the 2024 wildfire, so check Parks Canada's trail reports before you set out.
 
 What to bring:
 

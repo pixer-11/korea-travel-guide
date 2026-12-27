@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: wellington-wellington-botanic-garden
-srcHash: 'f756883e6a68'
+srcHash: 'f3d967d62ad5'
 title: 'Jardín Botánico de Wellington: guía de viaje (4.6★)'
 description: En la ladera de Kelburn, entre la estación superior del funicular de Wellington y Thorndon, se extienden las 25 hectáreas del Jardín Botánico de Wellington. Con 4.6★ (10,400 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
-quickAnswer: En la ladera de Kelburn, en Wellington, se extienden las 25 hectáreas del Jardín Botánico, entre la estación superior del funicular (Wellington Cable Car) y el barrio de Thorndon. La franja más tranquila va de 7am–8am, tanto entre semana como en fin de semana. Conviene evitar los fines de semana entre las 10am y las 10pm, cuando suele registrar la mayor afluencia. Lo ideal es subir en funicular y recorrer el jardín cuesta abajo.
+quickAnswer: En la ladera de Kelburn, en Wellington, se extienden las 25 hectáreas del Jardín Botánico, entre la estación superior del funicular (Wellington Cable Car) y el barrio de Thorndon. El jardín abre del amanecer al anochecer y la franja más tranquila es de 7am a 8am, tanto entre semana como en fin de semana. Los fines de semana empieza a llenarse a partir de las 10am. Lo ideal es subir en funicular y recorrer el jardín cuesta abajo.
 faq:
   - q: ¿Cómo se llega al Jardín Botánico de Wellington?
     a: Lo más cómodo es tomar el funicular (Wellington Cable Car) desde Lambton Quay hasta Kelburn, ya que la estación superior queda junto al jardín. También puede entrar a pie por el acceso principal, en 101 Glenmore Street, aunque desde allí la subida hasta la parte alta es muy empinada.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
-    a: De 7am–8am, tanto entre semana como en fin de semana. Los sábados y domingos la mayor afluencia suele concentrarse entre las 10am y las 10pm.
+    a: De 7am–8am, tanto entre semana como en fin de semana. Los sábados y domingos suele haber mucha gente desde las 10am hasta que el jardín cierra al anochecer.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: El descenso desde el funicular hasta la rosaleda lleva aproximadamente una hora. Si además quiere visitar la Begonia House y los senderos de bosque autóctono, calcule dos horas o más.
   - q: ¿Cuál es la mejor época para visitarlo?
@@ -38,9 +38,9 @@ Bajar a pie desde el funicular hasta la rosaleda lleva aproximadamente una hora.
 
 ## Cómo evitar las aglomeraciones en la ladera
 
-El jardín recibe muchísimos visitantes, de modo que el momento elegido importa más que el itinerario. La franja más tranquila es de 7am a 8am, todos los días. A esa hora casi solo se cruzará con corredores y personas paseando al perro, y la rosaleda estará vacía. Los fines de semana la mayor afluencia suele darse entre las 10am y las 10pm; si el sábado es su único día disponible, madrugue.
+El jardín recibe muchísimos visitantes, de modo que el momento elegido importa más que el itinerario. La franja más tranquila es de 7am a 8am, todos los días. A esa hora casi solo se cruzará con corredores y personas paseando al perro, y la rosaleda estará vacía. Los fines de semana suele haber mucha gente a partir de las 10am, así que, si el sábado es su único día disponible, madrugue.
 
-Google indica que el recinto abre las 24 horas. Sin embargo, la Begonia House y la cafetería, si la hay, tienen un horario propio más reducido que varía según la estación. Antes de organizar la visita en función de ellos, consulte los horarios del mes en la página del jardín del Ayuntamiento de Wellington.
+El recinto abre del amanecer al anochecer durante todo el año. La Begonia House y la cafetería, si la hay, tienen sus propios horarios, más reducidos, así que consúltelos en la web de Wellington Gardens antes de organizar la visita en función de ellos.
 
 Algunos consejos prácticos:
 

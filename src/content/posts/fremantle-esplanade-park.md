@@ -32,14 +32,14 @@ place:
 tags:
   - fremantle
   - park
-quickAnswer: Esplanade Park sits on Marine Terrace in Fremantle, a big lawn shaded by tall Norfolk Island pines between the town centre and Fishing Boat Harbour, with an observation wheel, a playground and a cafe. Google lists the park as open 24 hours. Give it an hour, longer if you combine it with Bathers Beach and the harbour.
+quickAnswer: Esplanade Park sits on Marine Terrace in Fremantle, a big lawn shaded by tall Norfolk Island pines between the town centre and Fishing Boat Harbour, with an observation wheel, a playground and a cafe. The park is open 24 hours. Give it an hour, longer if you combine it with Bathers Beach and the harbour.
 faq:
   - q: Where exactly is Esplanade Park in Fremantle?
     a: On Marine Terrace, Fremantle WA 6160, between the town's West End and Fishing Boat Harbour. Bathers Beach and the Round House are a short walk away.
   - q: How do I get there from Perth?
     a: Take the train to Fremantle Station, the end of the line, then walk south through the town centre for roughly 10–15 minutes. Fremantle's free CAT buses also loop the centre.
   - q: Is the park open at night?
-    a: Google lists the park itself as open 24 hours. The observation wheel, cafe and playground keep their own hours, so check those separately.
+    a: The park itself is open day and night. The observation wheel, cafe and playground keep their own hours, so check those separately.
   - q: How long should I spend there?
     a: An hour covers a picnic or a wheel ride. Allow half a day if you add Fishing Boat Harbour, Bathers Beach, the Round House and the WA Shipwrecks Museum, all close by.
   - q: Is it good for kids?
@@ -54,6 +54,7 @@ heroImage:
   focus:
     x: 50
     'y': 50
+updatedDate: '2026-12-27'
 ---
 
 ## Lawn, pines and a wheel
@@ -66,13 +67,13 @@ The park is well known and well used, one of the most-reviewed open spaces in Fr
 ## Finding your way to Marine Terrace
 The park fronts Marine Terrace, on the seaward side of Fremantle's old West End.
 
-- **By train:** Fremantle Station, the end of the line from Perth, is roughly a 10–15 minute walk south through the town centre.
+- **By train:** From Fremantle Station, the end of the line from Perth, walk south through the town centre for roughly 10–15 minutes.
 - **By free bus:** Fremantle's free CAT buses loop the centre. Check Transperth for current routes and stops.
 - **By car:** City of Fremantle runs paid parking around Marine Terrace. Rates and time limits are on the street signs and meters.
 - **On foot from the cafe strip:** South Terrace's Cappuccino Strip is a few blocks inland.
 
 ## Using the park well
-Google lists the park as open 24 hours. The wheel, cafe and playground run on their own schedules, so check them before planning a night ride. Ticket prices for the wheel are posted at the booth.
+The park is open 24 hours. The wheel, cafe and playground run on their own schedules, so check them before planning a night ride. Ticket prices for the wheel are posted at the booth.
 
 Expect a strong southwesterly sea breeze, the "Fremantle Doctor", on many summer afternoons. Come prepared:
 

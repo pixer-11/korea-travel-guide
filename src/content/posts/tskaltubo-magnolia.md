@@ -36,7 +36,7 @@ tags:
 quickAnswer: 'Magnolia is a mid-range Eastern European restaurant at 1 Zakaria Paliashvili Street in Tskaltubo, the old Soviet spa town a short drive northwest of Kutaisi. Its current schedule is unusual: it stays open 24 hours on Monday, Wednesday, Friday and Sunday, and runs 11am to midnight on Tuesday, Thursday and Saturday. That makes it one of the few places in a quiet town where a late meal after the caves or the baths is realistic, as long as you pick the right night.'
 faq:
   - q: Is Magnolia in Tskaltubo open all night?
-    a: Only on some nights. It opens 24 hours on Monday, Wednesday, Friday and Sunday, and runs 11am to midnight on Tuesday, Thursday and Saturday. Check the live Google listing before a late visit, as hours can change with the season.
+    a: Only on some nights. It opens 24 hours on Monday, Wednesday, Friday and Sunday, and runs 11am to midnight on Tuesday, Thursday and Saturday. Call ahead before a late visit, as hours can change with the season.
   - q: How do I get to Magnolia from Kutaisi?
     a: 'Tskaltubo is roughly a 20-minute drive northwest of Kutaisi. Daytime marshrutkas run between the towns, and taxis or ride-hailing apps like Bolt are easier at night. Show the driver the Georgian address: ზაქარია ფალიაშვილის ქუჩა 1.'
   - q: What kind of food does Magnolia serve?
@@ -55,7 +55,7 @@ heroImage:
   focus:
     x: 50
     'y': 50
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-27'
 ---
 
 ## A late table in a sleepy spa town
@@ -64,16 +64,16 @@ Tskaltubo goes to bed early. This is a town built around radon-carbonate springs
 
 Magnolia breaks that pattern. On four nights a week it keeps its doors open around the clock, which is rare anywhere in Imereti outside Kutaisi. It is consistently well rated by the people who find it. For now it remains a quieter find rather than a stop on every day-tripper's list.
 
-Google files it as an Eastern European restaurant, and its prices sit in the mid-range. That puts it in a sensible middle: a proper sit-down meal without the bill of a resort hotel dining room.
+It's an Eastern European restaurant with mid-range prices. That puts it in a sensible middle: a proper sit-down meal without the bill of a resort hotel dining room.
 
 ## The every-other-night kitchen
 
-The hours are the thing to plan around. At the moment the schedule alternates day by day:
+The hours are the thing to plan around. The schedule splits the week in two:
 
 - **Monday, Wednesday, Friday, Sunday:** open 24 hours
 - **Tuesday, Thursday, Saturday:** 11am to midnight
 
-In practice, a Friday night that turns into a 2am dinner works. A Saturday night like that does not, because the doors close at midnight. On the shorter days you can still sit down for lunch from 11am or dinner into the late evening.
+Mind which night you're on. When Saturday night runs past midnight you're into Sunday's 24-hour opening, so a 2am dinner works. On a Friday it doesn't, because on Saturday the doors open at 11am. On the shorter days you can still sit down for lunch from 11am or dinner into the late evening.
 
 Restaurants in spa towns often shift their hours as the visitor calendar changes. Check with the restaurant before you count on a post-midnight meal, especially if you are arriving on a late flight into Kutaisi International Airport.
 
@@ -91,7 +91,7 @@ The "Eastern European" label suggests the menu may also go beyond Georgia, which
 
 ## Ordering and paying the Georgian way
 
-Georgian meals are shared. You order several plates for the table, and they arrive as each one is ready, not in courses. Order one more dish than you think you need, because bread and cheese fill the gaps.
+Georgian meals are shared. You order several plates for the table, and they arrive as each one is ready, not in courses. Order one dish fewer than you think you need, because bread and cheese fill the gaps.
 
 - **Menus:** Georgian uses its own Mkhedruli script. Ask politely whether there is a menu in English or Russian; Russian is widely understood by older staff across Imereti.
 - **Paying:** card payment is normal in Georgian restaurants, though carrying some lari covers you if a terminal is down late at night.

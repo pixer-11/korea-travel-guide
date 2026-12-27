@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: tsim-sha-tsui-hong-kong-palace-museum
-srcHash: '7aff58644fc8'
+srcHash: '63283f014001'
 title: 'Museo del Palacio de Hong Kong: guía de viaje de Tsim Sha Tsui (4,4★)'
 description: 'El Museo del Palacio de Hong Kong se encuentra en el West Kowloon Cultural District, a poca distancia a pie de la estación de Kowloon o del embarcadero del Star Ferry. 4,4★ (5.356 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Museo del Palacio de Hong Kong se encuentra en el West Kowloon Cultural District, a poca distancia a pie de la estación de Kowloon o del embarcadero del Star Ferry. Abre todos los días salvo los martes, con horario extendido hasta las 20:00 los viernes y sábados, y suele estar realmente concurrido, así que conviene apuntar a la franja de 18:00 a 19:00 en cualquier día de apertura si se quieren las salas para uno mismo. Conviene reservar entre dos y tres horas, más si se quieren ver las nueve salas de exposición.
+quickAnswer: El Museo del Palacio de Hong Kong se encuentra en el West Kowloon Cultural District, a poca distancia a pie de la estación de Kowloon o del embarcadero del Star Ferry. Abre todos los días salvo los martes, con horario extendido hasta las 20:00 los viernes y sábados, así que para una visita más tranquila conviene ir el viernes de 18:00 a 19:00. Conviene reservar entre dos y tres horas, más si se quieren ver las nueve salas de exposición.
 faq:
   - q: ¿Dónde está exactamente el Museo del Palacio de Hong Kong?
     a: Se encuentra en Museum Drive, dentro del West Kowloon Cultural District, junto al M+, a unos 10 o 15 minutos a pie de las estaciones de MTR de Kowloon o Austin.
   - q: ¿Cuál es el horario de apertura?
     a: De 10:00 a 18:00 los miércoles, jueves y domingos; de 10:00 a 20:00 los viernes y sábados; de 10:00 a 18:00 los lunes; cerrado todo el día los martes.
   - q: ¿Cuándo hay menos gente?
-    a: Tanto entre semana como los fines de semana, la franja con menos visitantes es de 18:00 a 19:00. Los fines de semana son más concurridos entre el mediodía y las 19:00, así que conviene evitar ese tramo si es posible.
+    a: El viernes de 18:00 a 19:00 es un buen momento para una visita más tranquila. Las horas de mayor afluencia son el sábado desde el mediodía hasta las 19:00 y el domingo desde el mediodía hasta el cierre, a las 18:00, así que conviene evitar esas horas si es posible.
   - q: ¿Cuánto tiempo debería reservar para la visita?
-    a: Con dos o tres horas se recorren las nueve salas permanentes a un ritmo normal; conviene sumar una hora más si también se visita una exposición especial.
+    a: Conviene reservar entre dos y tres horas para recorrer las salas permanentes a un ritmo normal y sumar una hora más si también se visita una exposición especial.
   - q: ¿Cómo se llega sin coche?
     a: Caminando de 10 a 15 minutos desde las estaciones de MTR de Kowloon o Austin, o tomando el Star Ferry desde Central o Wan Chai y completando el trayecto a pie o en taxi.
 ---
@@ -44,9 +44,9 @@ Las salas 1 y 2 presentan la estructura y la vida cotidiana de la Ciudad Prohibi
 
 ## Cómo evitar las aglomeraciones
 
-Este museo está permanentemente concurrido, y los propios datos de visitantes de Google lo confirman: los fines de semana registran un flujo intenso desde el mediodía hasta las 19:00.
+Este museo está siempre muy concurrido. Los sábados suele haber aglomeraciones sin interrupción desde el mediodía hasta las 19:00 y los domingos desde el mediodía hasta la hora de cierre.
 
-Si solo se puede ir un sábado o un domingo, conviene llegar justo a la apertura, a las 10:00, o bien esperar hasta las 18:00, hora en la que tanto entre semana como en fin de semana la afluencia baja notablemente antes del cierre a las 20:00 de los viernes y sábados.
+Si solo se puede ir un sábado o un domingo, conviene llegar a las 10:00, justo cuando abre el museo.
 
 Los martes el museo permanece cerrado todo el día, así que no conviene planear la visita en torno a esa jornada.
 

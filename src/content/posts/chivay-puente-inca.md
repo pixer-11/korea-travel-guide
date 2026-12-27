@@ -1,6 +1,6 @@
 ---
 title: "Puente Inca: Chivay Travel Guide (4.4★)"
-description: Puente Inca in Chivay is an old stone bridge over the Río Colca on the edge of town, with water and canyon-wall views. Google lists it as open 24 hours. 4.4★ (158 reviews). What visitors say, hours, and tips.
+description: Puente Inca in Chivay is an old stone bridge over the Río Colca on the edge of town, with water and canyon-wall views. You can cross it at any hour. 4.4★ (158 reviews). What visitors say, hours, and tips.
 country: "Peru"
 region: "Chivay"
 category: "attraction"
@@ -58,7 +58,7 @@ place:
 tags:
   - "chivay"
   - "night view"
-quickAnswer: "Puente Inca in Chivay is an old stone bridge over the Río Colca on the edge of town, with water and canyon-wall views. Google lists it as open 24 hours. On weekends it's calmest between 7am and 8am, and you should avoid 3pm–9pm, when it's at its busiest. Allow 30–60 minutes, or longer if you keep walking along the river."
+quickAnswer: Puente Inca in Chivay is an old stone bridge over the Río Colca on the edge of town, with water and canyon-wall views. You can cross it at any hour. On weekends it's calmest between 7am and 8am, and you should avoid 3pm–9pm, when it's at its busiest. Allow 30–60 minutes, or longer if you keep walking along the river.
 faq:
   - q: "When is the quietest time to visit Puente Inca in Chivay?"
     a: "On weekends it's calmest between 7am and 8am. Avoid 3pm–9pm on weekends, which is usually the busiest stretch."
@@ -72,6 +72,7 @@ faq:
     a: "The La Calera hot springs are a few kilometres away, Chivay's market is near the plaza, and Yanque has a colonial-era church. The Cruz del Cóndor viewpoint is about an hour and a half's drive down the canyon."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## Stone over the Colca
@@ -87,16 +88,16 @@ Chivay is small, so you'll find the bridge without a guide. Start at the Plaza d
 Getting to Chivay is the bigger job:
 
 - **From Arequipa:** around 3–4 hours by bus or tour van. The road climbs over the Patapampa pass at roughly 4,900 m.
-- **Tours:** most two-day Colca tours sleep in Chivay. That gives you a free late afternoon or early morning, which suits the bridge well.
+- **Tours:** most two-day Colca tours sleep in Chivay. If you have a free late afternoon or early morning, choose the morning for the bridge, especially at weekends.
 - **Colca tourist ticket:** foreign visitors to the valley need the *boleto turístico*. It's usually checked at a roadside checkpoint on the way in, and the current price is posted there.
 
 ## Morning light, afternoon crowds
 
 The quiet hour is early. On weekends, the bridge is calmest between 7am and 8am. Low sun comes in sideways across the terraces at that hour, and you'll often have the stones to yourself.
 
-Don't arrive between 3pm and 9pm on a weekend. That's the busiest stretch, when tour groups finish their day and walk down from town. No weekday pattern is available, but weekday mornings are a fair bet too, given the rhythm of the tours.
+Don't arrive between 3pm and 9pm on a weekend. That's the busiest stretch, when tour groups finish their day and walk down from town. On weekdays it's busiest from 11am to 7pm, so try to come before 11am.
 
-Google lists the bridge as open 24 hours, since it's a public crossing. After dark, though, the riverbank is unlit and uneven. Go in daylight.
+It's a public crossing, so there are no opening hours. After dark, though, the riverbank is unlit and uneven. Go in daylight.
 
 ## Crossing the way the valley does
 
@@ -107,7 +108,7 @@ A few habits that help:
 - **Greet people.** A "buenos días" or "buenas tardes" is normal when you pass someone on a rural path.
 - **Ask before photographing people.** Many women in the Colca wear embroidered Collagua dress with a distinctive hat. Ask first. Those posing with alpacas in the plaza often expect a tip.
 - **Carry small notes in soles.** Chivay's market and small cafés rarely take cards.
-- **Stay off the terraces.** The stone walls are working fields, not viewing platforms.
+- **Stay off the terraces.** The terraces are working fields, so keep off the stone walls.
 
 ## Altitude, footing and what to carry
 

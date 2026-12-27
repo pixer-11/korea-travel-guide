@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cairns-henry-ross-lookout
-srcHash: 'b9924ac7defc'
+srcHash: '423a43ecba98'
 title: 'Mirador Henry Ross (Henry Ross Lookout): guía de viaje de Cairns (4.5★)'
 description: El mirador Henry Ross se encuentra junto a la Kennedy Highway, en el tramo en que esta asciende por la cordillera Macalister entre Smithfield, en el extremo norte de Cairns, y Kuranda. Con 4.5★ (357 reseñas), reunimos aquí las opiniones de los visitantes, el horario y algunos consejos.
 quickAnswer: Junto a la Kennedy Highway, allí donde la carretera remonta la cordillera Macalister entre Smithfield (en el extremo norte de Cairns) y Kuranda, se encuentra el mirador Henry Ross. Basta con una parada breve de 10–20 minutos. Está abierto a cualquier hora, aunque lo ideal es visitarlo con luz natural en una mañana despejada de la estación seca. Más que dedicarle una excursión propia, conviene detenerse en él durante la subida a Kuranda.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Unos 10–20 minutos. Al tratarse de un mirador de carretera, encaja mejor como parada de camino a Kuranda, a las cataratas Barron o a la meseta de Atherton (Atherton Tablelands).
   - q: ¿Cuál es la mejor época para visitarlo?
-    a: Lo recomendable es ir con luz natural y en un día despejado. Durante la estación seca, aproximadamente de mayo a octubre, la vista hacia la costa suele ser más nítida. En la estación húmeda, en cambio, las nubes y la bruma cubren a menudo la cordillera. Según Google, el mirador está abierto las 24 horas, pero de noche apenas hay nada que ver.
+    a: Lo recomendable es ir con luz natural y en un día despejado. Durante la estación seca, aproximadamente de mayo a octubre, la vista hacia la costa suele ser más nítida. En la estación húmeda, en cambio, las nubes y la bruma cubren a menudo la cordillera. El mirador está abierto día y noche, pero de noche apenas hay nada que ver.
   - q: ¿Qué más hay en los alrededores?
     a: Siguiendo la carretera hacia arriba, a poca distancia en coche, está el pueblo de Kuranda. Desde allí, la Barron Falls Road conduce a las cataratas Barron, dentro del Parque Nacional de la Garganta del Barron (Barron Gorge National Park). Al bajar de nuevo la cordillera se llega a Smithfield y a las playas del norte de Cairns.
 ---
@@ -38,7 +38,7 @@ Sin coche, llegar resulta prácticamente imposible. Las dos rutas más conocidas
 
 Aquí importa más la claridad del aire que la hora del día. En la estación seca, aproximadamente de mayo a octubre, hay más probabilidades de disfrutar de una vista amplia y nítida hasta la costa. En la estación húmeda, por el contrario, las nubes suelen posarse sobre la cordillera y la bruma que provoca la humedad difumina el horizonte.
 
-Según Google, el mirador está abierto las 24 horas, algo lógico tratándose de un apartadero junto a la carretera. Aun así, lo que justifica la parada es la vista, y de noche poco se aprecia. Además, conducir por la cordillera a oscuras resulta más difícil. Detenerse por la mañana de camino a Kuranda es la mejor forma de aprovechar ambas cosas.
+El mirador es un apartadero junto a la carretera, así que puede detenerse a cualquier hora. Aun así, lo que justifica la parada es la vista, y de noche poco se aprecia. Además, conducir por la cordillera a oscuras resulta más difícil. Detenerse por la mañana de camino a Kuranda es la mejor forma de aprovechar ambas cosas.
 
 ## Cómo entrar y salir del apartadero
 

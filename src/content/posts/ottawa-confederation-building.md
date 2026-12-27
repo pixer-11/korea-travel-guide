@@ -54,6 +54,7 @@ faq:
     a: "The exterior can be seen at any hour. Early morning or late afternoon light shows the stone texture best, and winter snow on the green copper roof makes for classic Ottawa photos."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## The Parliament building people walk past
@@ -75,7 +76,7 @@ The style is what Canadians call Château: the federal take on Gothic Revival th
 
 ## Looking without going inside
 
-The Confederation Building is a working building. It holds offices for Members of Parliament, so it is not a museum you can wander through. Google lists it as open 24 hours, and that really means the exterior: the pavement and the view are there at any time. The doors are run by parliamentary security, and access is for staff and invited visitors.
+The Confederation Building is a working building. It holds offices for Members of Parliament, so it is not a museum you can wander through. You can see the exterior at any hour from the pavement. The doors are run by parliamentary security, and access is for staff and invited visitors.
 
 Some practical points for the people around you:
 

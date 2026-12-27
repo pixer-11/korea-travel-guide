@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: cardiff-national-museum-cardiff
-srcHash: 'aeafe40eeefc'
+srcHash: 'e68394d37b76'
 title: 'Museo Nacional de Cardiff: guía de viaje (4.6★)'
 description: El Museo Nacional de Cardiff (National Museum Cardiff) se levanta en Cathays Park, el centro cívico de la ciudad, junto al Ayuntamiento y a pocos pasos al norte del castillo de Cardiff. La entrada general es gratuita. Con una valoración de 4.6★ (10,810 reseñas), reunimos aquí opiniones de los visitantes, horarios y consejos.
-quickAnswer: 'El Museo Nacional de Cardiff (National Museum Cardiff) se levanta en Cathays Park, el centro cívico de la ciudad, junto al Ayuntamiento y a pocos pasos al norte del castillo de Cardiff. La entrada general es gratuita. Conviene reservarle entre dos y tres horas: en la planta superior aguardan los cuadros impresionistas y, en la inferior, las salas de historia natural de la Evolución de Gales. Abre de martes a domingo, de 10am–5pm, y cierra los lunes. Aun así, antes de ir consulte la web oficial de Amgueddfa Cymru, porque los horarios varían en torno a los días festivos.'
+quickAnswer: 'El Museo Nacional de Cardiff (National Museum Cardiff) se levanta en Cathays Park, el centro cívico de la ciudad, junto al Ayuntamiento y a pocos pasos al norte del castillo de Cardiff. La entrada general es gratuita. Conviene reservarle entre dos y tres horas: en la planta superior aguardan los cuadros impresionistas y, en la inferior, las salas de historia natural de la Evolución de Gales. Abre de martes a domingo a las 10am y cierra a las 5pm, o a las 4pm en invierno. Cierra los lunes, salvo los festivos oficiales.'
 faq:
   - q: ¿Cuánto tiempo conviene dedicar al Museo Nacional de Cardiff?
     a: Con dos o tres horas se pueden ver las salas impresionistas de la planta superior y el recorrido de historia natural de la Evolución de Gales en la inferior. Como la entrada general es gratuita, también es posible repartir la visita en dos ocasiones más breves.
   - q: ¿Abre el Museo Nacional de Cardiff los lunes?
-    a: No. Cierra los lunes y abre de martes a domingo, de 10am–5pm. Los horarios pueden cambiar en torno a los festivos, así que consulte la web oficial de Amgueddfa Cymru antes de ir.
+    a: Solo si el lunes es festivo oficial. El museo abre de martes a domingo a las 10am y cierra a las 5pm, o a las 4pm en invierno. También cierra los días 24, 25 y 26 de diciembre y el 1 de enero.
   - q: ¿Cuál es la estación de tren más cercana?
     a: La más próxima es la de Cathays. Cardiff Queen Street queda a unos 10–15 minutos andando, y Cardiff Central, a unos 20 minutos a pie.
   - q: ¿Cuáles son las obras más destacadas de la colección?
@@ -18,13 +18,13 @@ faq:
     a: Justo al lado están el Ayuntamiento y los jardines Gorsedd. Detrás, en los jardines Alexandra, se alza el Monumento Nacional a los Caídos de Gales, y a poca distancia hacia el sur se encuentran el castillo de Cardiff y el parque Bute.
 ---
 
-Al cruzar el césped de Cathays Park, el museo aparece a la izquierda del Ayuntamiento (City Hall). Ambos edificios comparten la misma piedra clara de Portland. El museo luce un pórtico de columnas y una cúpula de cobre verdoso. Los dos se concibieron para formar pareja, y juntos componen el centro cívico eduardiano que Cardiff levantó en su época de mayor riqueza.
+Al cruzar el césped que hay frente al Ayuntamiento (City Hall), verá el museo a la derecha del Ayuntamiento. Ambos edificios comparten la misma piedra clara de Portland. El museo luce un pórtico de columnas y una cúpula de cobre verdoso. Los dos se concibieron para formar pareja, y juntos componen el centro cívico eduardiano que Cardiff levantó en su época de mayor riqueza.
 
 ## Un palacio para Gales en Cathays Park
 
 El museo abrió sus puertas en la década de 1920. Los carteles muestran su nombre galés, Amgueddfa Genedlaethol Caerdydd, al lado del inglés, y en el interior todas las cartelas están en ambas lenguas. Tras la entrada se abre un vestíbulo principal de gran altura, coronado por una cúpula, con suelos de mármol y balconadas. Aquí se detiene la mayoría de los visitantes para decidir por dónde empezar.
 
-La reseña editorial lo resume con acierto: arqueología, arte e historia natural, además de exposiciones temporales, todo ello en un marco majestuoso. Figura entre los atractivos de la ciudad con más reseñas y recibe valoraciones altas de forma constante. Cuente con encontrar gente, sobre todo los días de lluvia, cuando parece que media ciudad busca refugio bajo techo.
+El museo reúne arte e historia natural en un mismo edificio majestuoso y acoge también exposiciones itinerantes. Cuente con encontrar gente, sobre todo los días de lluvia, cuando parece que media ciudad busca refugio bajo techo.
 
 ## Planta superior: los cuadros de las hermanas Davies
 
@@ -44,7 +44,7 @@ Alrededor de estas piezas se distribuyen las salas de arte galés, donde destaca
 
 Las plantas de historia natural se recorren como un único itinerario, la Evolución de Gales (Evolution of Wales). El paseo arranca con el Big Bang y con rocas de miles de millones de años. Siguen después los esqueletos de dinosaurios y los mamuts de la Edad de Hielo, con reproducciones dispuestas bajo una iluminación sugerente. Los niños suelen arrastrar a los mayores hasta esta zona antes que a ninguna otra.
 
-Junto a las vitrinas dedicadas al mar cuelga la tortuga laúd hallada en la playa de Harlech en 1988, registrada como la mayor jamás encontrada. Sus dimensiones dejan boquiabierto a casi todo el mundo. Las salas de arqueología repasan la historia de Gales desde los primeros pobladores hasta la época romana. Merece la pena detenerse ante sus piezas de oro y bronce, que es fácil pasar por alto con demasiadas prisas.
+Junto a las vitrinas dedicadas al mar cuelga la tortuga laúd hallada en la playa de Harlech en 1988, registrada como la mayor jamás encontrada. Sus dimensiones dejan boquiabierto a casi todo el mundo. Eso sí, no busque aquí las salas de arqueología. Esas colecciones se han trasladado al St Fagans National Museum of History, en el extremo occidental de la ciudad.
 
 ## Cómo llegar a Cathays Park
 
@@ -67,9 +67,9 @@ Algunas costumbres prácticas que ayudan:
 - Pida un plano en el mostrador de información, porque el recorrido de las salas da vueltas y es fácil desorientarse.
 - Es posible que deba dejar el equipaje voluminoso en el guardarropa. Ir ligero facilita el uso de escaleras y ascensores.
 - Durante el curso escolar, los grupos de colegios ocupan las plantas de historia natural, de modo que las galerías de arte suelen ser el lugar más tranquilo para empezar.
-- Llegar con el tiempo justo sale caro. Las puertas cierran ahora a las 5pm, y quien entra después de las 3:30pm no tiene tiempo suficiente para ver las dos plantas.
+- Llegar con el tiempo justo sale caro. Las salas cierran 15 minutos antes de la hora de cierre del museo, que es a las 5pm (a las 4pm en invierno), así que, si quiere ver las dos plantas, llegue al menos dos horas antes del cierre del museo.
 
-Muchos visitantes se llevan la sorpresa de que el museo cierra los lunes. Los horarios pueden variar en los festivos oficiales y en determinadas temporadas, por lo que conviene consultar en la web de Amgueddfa Cymru los horarios del mes en curso.
+Muchos visitantes se llevan la sorpresa de que el museo cierra los lunes, salvo los festivos oficiales. También les sorprende que en invierno cierre tan pronto, a las 4pm. Consulte las fechas en la web de Amgueddfa Cymru, sobre todo en torno a la Navidad.
 
 ## Después del museo: el resto del centro cívico
 

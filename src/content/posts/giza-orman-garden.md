@@ -53,7 +53,9 @@ faq:
   - q: What's nearby?
     a: The Giza Zoo is directly across the road and Cairo University is next door. The Nile corniche is close by. The Pyramids of Giza are a separate trip further west.
 aiGenerated: true
-draft: false
+draft: true
+heldReason: closed
+heldFinal: Closed for redevelopment together with Giza Zoo since 9 July 2023 (Ministry of Agriculture; egyptianstreets.com, dailynewsegypt.com). Google Maps marks it permanently closed (seen 2026-12-27). On 14 December 2026 the developer aimed for a trial opening of the zoo in the second quarter of 2027 (egyptindependent.com). Release only once the garden itself has reopened and the text is rewritten with the new entrance, hours and tickets.
 ---
 
 ## Green ground at Giza Square

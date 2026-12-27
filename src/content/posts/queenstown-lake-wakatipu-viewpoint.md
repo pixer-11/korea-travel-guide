@@ -72,13 +72,14 @@ faq:
   - q: Where exactly is it and how do I get there?
     a: It's at 76/92 Hensman Road, a residential street on the hill above Queenstown. Driving is easiest. The streets are steep and narrow, so park legally and keep driveways clear.
   - q: Is it open at night?
-    a: Google lists it as open 24 hours, since it's a spot on a public road. Please keep noise down, because people live in the houses around you.
+    a: It's a spot on a public road, so you can stop at any hour. Please keep noise down, because people live in the houses around you.
   - q: How long should I spend there?
     a: Most visitors stay 10–20 minutes. That's long enough to take in Cecil Peak and Walter Peak and spot boats crossing the lake. It works well as a stop on the way to somewhere else in town.
   - q: What else is nearby?
     a: You can combine it with the Skyline Gondola on Bob's Peak for a higher view of the lake, a walk in Queenstown Gardens, or the longer Queenstown Hill Time Walk.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A lake shaped like a lightning bolt
@@ -99,7 +100,7 @@ The lake has a quirk worth knowing before you stare at the shoreline. Its level 
 
 ## Timing your stop
 
-Google lists the viewpoint as open 24 hours, which makes sense for a stretch of public road. The light changes it more than the clock does. In the morning the far peaks catch the sun while the water stays in shadow.
+The viewpoint is on a public road and has no opening hours. The light changes it more than the clock does. In the morning the far peaks catch the sun while the water stays in shadow.
 
 Weekend mornings are calmest. Between 7am and 8am on a Saturday or Sunday you'll usually have the view mostly to yourself. Late morning is different: from 10am to 12pm and again from 2pm to 8pm, more cars stop and you'll wait for a clear spot at the edge.
 

@@ -51,6 +51,7 @@ faq:
     a: Calgary Central Library, the Bow River RiverWalk and St. Patrick's Island are all within walking distance in East Village. Stampede Park is just to the south.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## Tiles, towers and a bridge over 4 Street
@@ -61,7 +62,7 @@ There are two towers. A skybridge over 4 Street SE links them, and it connects t
 
 ## What fills the five floors
 
-The editorial line is simple: exhibits on Canadian music history, hands-on instrument areas and concerts. In practice that means:
+You come here for exhibits on Canadian music history, hands-on instrument areas and concerts. In practice that means:
 
 - **TONTO**, the giant analog synthesizer from the 1970s whose name stands for The Original New Timbral Orchestra
 - **The Rolling Stones Mobile Studio**, the recording truck used on landmark rock albums

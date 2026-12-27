@@ -97,14 +97,14 @@ faq:
       Azulejos, the Torre Latinoamericana and the Palacio de Bellas Artes are
       all within walking distance.
 aiGenerated: true
-updatedDate: '2026-10-11'
+updatedDate: '2026-12-27'
 ---
 
 ## Tacos on Avenida 5 de Mayo
 
 5 de Mayo is a busy street of old stone facades. It runs from the Palacio de Bellas Artes east to the Zócalo, and Taqueria Arandas is at number 46, in the stretch nearer the square. Office workers, shoppers and tourists pass the door all day.
 
-Google calls it a no-frills outpost of a long-running chain that specialises in taco-truck fare. That's an accurate idea of what to expect: quick, casual tacos at budget-to-mid-range prices, without tablecloths. It's one of the most-reviewed taco spots in the Centro and consistently well rated. Don't expect a quiet discovery. Expect a busy counter.
+It's a no-frills branch of a long-running chain that specialises in taco-truck fare. Expect quick, casual tacos at budget-to-mid-range prices, without tablecloths. It's one of the most-reviewed taco spots in the Centro and consistently well rated. Don't expect a quiet discovery. Expect a busy counter.
 
 ## Getting to number 46
 

@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: toronto-edwards-gardens
-srcHash: '1702da5d77c6'
+srcHash: '309da1d88178'
 title: 'Edwards Gardens: guía de viaje de Toronto (4.7★)'
 description: 'En la esquina de Lawrence Avenue East con Leslie Street, en North York (Toronto), Edwards Gardens es el jardín de una antigua finca que se recorre gratis. Tiene parterres de perennes, una rocalla, fuentes y un sendero por el valle del arroyo, y justo al lado está el Toronto Botanical Garden. 4.7★ (9,471 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En la esquina de Lawrence Avenue East con Leslie Street, en North York (Toronto), se encuentra Edwards Gardens, el jardín de una antigua finca que puede recorrerse gratis. Ofrece parterres de perennes, una rocalla, fuentes y un sendero por el valle del arroyo, y linda con el Toronto Botanical Garden. Los momentos más tranquilos son los días laborables de 10am a 12pm o de 6pm a 8pm. Los fines de semana conviene evitar la franja de 11am a 7pm, cuando hay más gente. Calcule entre 1.5 y 2 horas, o algo más si decide bajar por el sendero del arroyo hacia el sur.
+quickAnswer: En la esquina de Lawrence Avenue East con Leslie Street, en North York (Toronto), se encuentra Edwards Gardens, el jardín de una antigua finca que puede recorrerse gratis. Ofrece parterres de perennes, una rocalla, fuentes y un sendero por el valle del arroyo, y linda con el Toronto Botanical Garden. Los jardines abren todos los días desde el amanecer hasta el anochecer. Los momentos más tranquilos son los días laborables de 10am a 12pm y los fines de semana antes de las 11am. Calcule entre 1.5 y 2 horas, o algo más si decide bajar por el sendero del arroyo hacia el sur.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Edwards Gardens?
-    a: Por lo general, la calma se encuentra entre semana de 10am a 12pm y, de nuevo, de 6pm a 8pm. Los fines de semana la mayor afluencia se concentra de 11am a 7pm, así que, si va un sábado o un domingo, procure llegar poco después de la apertura de las 10am.
+    a: Por lo general, el momento más tranquilo es entre semana de 10am a 12pm. En verano también hay poca gente de 6pm a 8pm. Los fines de semana empieza a haber más gente a partir de las 11am, así que, si va un sábado o un domingo, llegue antes de esa hora.
   - q: ¿Cómo se llega a Edwards Gardens sin coche?
     a: Lo más práctico es usar la red de la TTC. Por Lawrence Avenue East y por Leslie Street circulan autobuses con parada en la misma esquina, junto a los jardines, en 755 Lawrence Ave E. El planificador de viajes de la TTC le indicará la mejor combinación desde la Line 1.
   - q: ¿Cuánto tiempo hay que dedicar a Edwards Gardens?
     a: Para recorrer los jardines y el vecino Toronto Botanical Garden bastan entre 1.5 y 2 horas. Si quiere seguir el sendero del Wilket Creek hacia el sur, en dirección a Sunnybrook Park, y volver, reserve de 3 a 4 horas.
   - q: ¿Cuál es el horario de apertura?
-    a: Según Google, abre todos los días de 10am a 8:30pm. Como el horario de los jardines varía según la estación, le recomendamos consultar en la web de la City of Toronto o del Toronto Botanical Garden el horario del mes en curso.
+    a: Los jardines abren todos los días desde el amanecer hasta el anochecer, por lo que la hora de cierre varía según la estación. El edificio contiguo del Toronto Botanical Garden, con su tienda y su cafetería, tiene su propio horario, más reducido.
   - q: ¿Es accesible Edwards Gardens con cochecito o silla de ruedas?
     a: La zona más cómoda es el nivel superior, junto a Lawrence Avenue. Los caminos que bajan hasta el Wilket Creek tienen tramos de fuerte pendiente, por lo que el barranco y sus pasarelas resultan más difíciles de recorrer.
 ---
@@ -46,13 +46,13 @@ A finales de la primavera florecen los rododendros y los árboles ornamentales. 
 
 Los fines de semana de verano, Edwards Gardens se llena de cortejos nupciales. Parejas vestidas de gala hacen cola ante las mismas pasarelas y fuentes, mientras los fotógrafos organizan el turno. Resulta un espectáculo alegre, pero transforma el lugar: los mejores miradores van quedando ocupados uno tras otro, en una lenta rotación.
 
-Todo ello coincide con las previsiones de afluencia. Los fines de semana, la hora punta va de 11am a 7pm, es decir, casi toda la jornada de apertura. Si quiere disfrutar de las pasarelas en solitario, evite las tardes de fin de semana.
+Los fines de semana hay mucha gente desde las 11am y durante toda la tarde. Si quiere disfrutar de las pasarelas en solitario, venga antes de esa hora o entre semana.
 
 ## Cómo llegar y moverse
 
 La dirección es 755 Lawrence Ave E, North York. Los jardines ocupan la esquina de Lawrence Avenue East con Leslie Street, al noreste del centro de la ciudad.
 
-- **En coche:** hay un aparcamiento con acceso desde Lawrence. Los fines de semana de buen tiempo se llena pronto, así que conviene llegar cerca de la hora de apertura.
+- **En coche:** hay un aparcamiento con acceso desde Lawrence. Los fines de semana de buen tiempo se llena pronto, así que conviene llegar por la mañana.
 - **En TTC:** tanto por Lawrence Avenue East como por Leslie Street pasan autobuses que paran en la esquina. Con el planificador de viajes de la TTC podrá elegir la mejor combinación desde la Line 1.
 - **A pie o en bicicleta:** desde la parte baja de los jardines, el sendero del Wilket Creek se dirige hacia el sur a través de Wilket Creek Park. Enlaza con la red de senderos del Don Valley y continúa en dirección a Sunnybrook Park.
 
@@ -62,9 +62,9 @@ Algunos tramos de los caminos del valle son muy empinados. Con cochecito o silla
 
 Aquí, elegir bien el momento lo cambia todo. Estas costumbres le facilitarán la visita:
 
-- **Vaya entre semana.** Las franjas más tranquilas son de 10am a 12pm y de 6pm a 8pm. Una tarde de día laborable, con la luz baja sobre el barranco, ofrece la mejor cara del lugar.
-- **El fin de semana, llegue a las 10am.** La afluencia empieza a las 11am, de modo que la primera hora es la única tranquila.
-- **Consulte el horario antes de ir.** Google indica de 10am a 8:30pm todos los días, pero los horarios del parque y de los jardines varían según la estación. Las webs de la City of Toronto y del Toronto Botanical Garden publican los horarios vigentes.
+- **Vaya entre semana.** La franja más tranquila es de 10am a 12pm. En verano también hay calma de 6pm a 8pm, y una tarde entre semana, con la luz baja sobre el barranco, ofrece la mejor cara del lugar.
+- **El fin de semana, llegue antes de las 11am.** A esa hora empieza a acumularse la gente.
+- **Salga antes de que oscurezca.** Los jardines cierran al anochecer, que en pleno invierno llega hacia las 5pm.
 - **Respete los parterres.** No se salga de los caminos ni pise las terrazas plantadas, aunque sea para una foto. El personal y los voluntarios cuidan estos parterres a mano.
 - **Las sesiones profesionales requieren permiso.** La City of Toronto expide permisos de fotografía para el parque. Si va a contratar a un fotógrafo, pregúntele por este trámite.
 - **Lleve al perro con correa** y cuente con que las pasarelas estarán concurridas.

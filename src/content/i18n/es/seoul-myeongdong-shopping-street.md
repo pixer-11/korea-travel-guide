@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-myeongdong-shopping-street
-srcHash: '675160313a8e'
+srcHash: '06bf2dc0670e'
 title: 'Calle comercial de Myeongdong: guía de viaje de Seúl'
 description: Myeongdong es el mayor distrito de compras callejeras y comida callejera de Seúl, concentrado en una cuadrícula compacta a pocos minutos de las estaciones de Euljiro o Myeongdong.
 quickAnswer: Myeongdong es el mayor distrito de compras callejeras y comida callejera de Seúl, concentrado en una cuadrícula compacta a pocos minutos de las estaciones de metro de Euljiro o Myeongdong. Ve un día entre semana por la tarde o justo cuando abren los puestos a primera hora de la noche para comprar cosméticos y probar tteokbokki, hotteok y brochetas antes de que el gentío alcance su punto máximo tras la cena. Reserva de 2 a 3 horas, más si quieres una comida completa sentado o una escapada a la Catedral de Myeongdong.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo llego a la calle comercial de Myeongdong?
     a: Toma la Línea 4 hasta la estación de Myeongdong (Salida 6 u 8), o la Línea 2 hasta la estación de Euljiro 1(il)-ga (Salida 5 o 6). Ambas te dejan a pocos minutos a pie del principal callejón peatonal de compras.
   - q: ¿Cuánto cuesta visitarlo?
-    a: Pasear por la calle es gratis. Los productos de comida callejera suelen ser compras pequeñas y cómodas en efectivo, de pocos miles de wones cada una; los precios de cosméticos y ropa varían según la tienda, y muchos comercios ofrecen devolución de impuestos al momento para turistas.
+    a: Pasear por la calle es gratis. La comida callejera se vende en raciones pequeñas, fáciles de pagar en efectivo; los precios de cosméticos y ropa varían según la tienda, y muchos comercios ofrecen devolución de impuestos al momento para turistas.
   - q: ¿Cuál es el mejor momento para ir?
     a: Las tardes entre semana (aproximadamente de 14:00 a 17:00) son más tranquilas para curiosear. Para la comida callejera con colas más cortas, procura ir a primera hora de la noche, entre las 17:00 y las 18:00, justo cuando abren los carritos, antes de que el gentío del viernes y sábado por la noche alcance su punto máximo.
   - q: ¿Cuánto tiempo debería quedarme aquí?
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-Myeongdong, en el distrito de Jung, es la franja comercial más concentrada del centro de Seúl: una densa cuadrícula de calles peatonales bordeadas de tiendas insignia de cosmética coreana (Innisfree, Etude, Olive Young, Nature Republic), tiendas de moda rápida y grandes almacenes libres de impuestos, todo ello entrelazado con puestos de comida callejera. Con más de 26,000 reseñas y una calificación de 4.4 en Google, es uno de los distritos comerciales más visitados de la ciudad de forma constante; no es un lugar por descubrir, sino uno genuinamente esencial para entender cómo Seúl compra y come en la calle. Espera multitudes; no se trata de buscar soledad, sino de vivir su densidad y energía.
+Myeongdong, en el distrito de Jung, es la franja comercial más concentrada del centro de Seúl: una densa cuadrícula de calles peatonales bordeadas de tiendas insignia de cosmética coreana (Innisfree, Etude, Olive Young, Nature Republic), tiendas de moda rápida y grandes almacenes libres de impuestos, todo ello entrelazado con puestos de comida callejera. Es uno de los distritos comerciales que se mantienen entre los más visitados de la ciudad; no es un lugar por descubrir, sino uno genuinamente esencial para entender cómo Seúl compra y come en la calle. Espera multitudes; no se trata de buscar soledad, sino de vivir su densidad y energía.
 
 ## Cómo llegar
 
@@ -29,11 +29,11 @@ El barrio se encuentra entre dos líneas de metro, así que puedes acceder desde
 - **Estación de Myeongdong (Línea 4), Salida 6 u 8** te deja directamente en el principal callejón peatonal de compras.
 - **Estación de Euljiro 1(il)-ga (Línea 2), Salida 5 o 6** está a un corto paseo hacia el norte y resulta útil si vienes desde Euljiro o City Hall.
 
-Ambas salidas conducen a una cuadrícula transitable y en gran parte plana, así que una vez dentro puedes recorrer la mayor parte a pie en menos de 20 minutos de punta a punta, aunque querrás quedarte más tiempo para curiosear con calma.
+Ambas estaciones dan acceso a una red de calles en cuadrícula, en su mayoría llanas y fáciles de recorrer a pie, así que una vez allí puedes cubrir la mayor parte del barrio en menos de 20 minutos de punta a punta, aunque querrás quedarte más tiempo para curiosear con calma.
 
 ## Qué ver y comer
 
-La escena principal de comida callejera cobra vida en el callejón peatonal central, donde los puestos venden **tteokbokki** (pastelitos de arroz picantes), **hotteok** (tortitas dulces rellenas), **gyeran-ppang** (pan de huevo), brochetas de carne y grandes mandu fritos. Los precios suelen ser bocados pequeños y cómodos en efectivo, de pocos miles de wones, aunque conviene tener también tarjetas a mano, ya que la mayoría de los puestos ahora aceptan pagos móviles y con tarjeta.
+La escena principal de comida callejera cobra vida en el callejón peatonal central, donde los puestos venden **tteokbokki** (pastelitos de arroz picantes), **hotteok** (tortitas dulces rellenas), **gyeran-ppang** (pan de huevo), brochetas de carne y grandes mandu fritos. Suelen ser bocados pequeños, fáciles de pagar en efectivo, aunque conviene tener también tarjetas a mano, ya que la mayoría de los puestos ahora aceptan pagos móviles y con tarjeta.
 
 En cuanto a las compras, el pasillo de belleza es el gran atractivo: las marcas coreanas de cuidado de la piel y cosméticos se agrupan aquí con varios locales cada una, a menudo con sets de regalo exclusivos para turistas y frecuentes obsequios promocionales (muestras, mini mascarillas) en la caja; vale la pena preguntar, ya que el personal a veces los ofrece sin que se les pida a los visitantes extranjeros.
 

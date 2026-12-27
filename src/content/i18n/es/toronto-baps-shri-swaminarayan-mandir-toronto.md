@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: toronto-baps-shri-swaminarayan-mandir-toronto
-srcHash: '84d17605b6a8'
+srcHash: 'e9f0b2ce2140'
 title: 'BAPS Shri Swaminarayan Mandir: guía de viaje de Toronto (4.8★)'
-description: El BAPS Shri Swaminarayan Mandir de Toronto se encuentra en 61 Claireville Dr, en Etobicoke, junto a la autopista 427, en el extremo noroeste de la ciudad. Según Google, abre de 9am a 7pm. Con 4.8★ (8,740 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: En el extremo noroeste de Toronto, junto a la autopista 427, se alza el BAPS Shri Swaminarayan Mandir, en 61 Claireville Dr (Etobicoke). Google indica un horario de 9am a 7pm. Como las tardes de fin de semana, de 2pm a 7pm, suelen ser las de mayor afluencia, conviene ir entre semana o una mañana de sábado o domingo. Hay que llevar hombros y rodillas cubiertos, y lo habitual es descalzarse.
+description: El BAPS Shri Swaminarayan Mandir de Toronto se encuentra en 61 Claireville Dr, en Etobicoke, junto a la autopista 427, en el extremo noroeste de la ciudad. Está abierto al público todos los días de 9am a 7pm. Con 4.8★ (8,740 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
+quickAnswer: En el extremo noroeste de Toronto, junto a la autopista 427, se alza el BAPS Shri Swaminarayan Mandir, en 61 Claireville Dr (Etobicoke). El recinto abre todos los días de 9am a 7pm, pero el santuario interior cierra de mediodía a 4pm entre semana y de mediodía a 3:30pm los fines de semana, así que conviene ir por la mañana. Así también evitará las aglomeraciones del fin de semana, que alcanzan su punto álgido de 2pm a 7pm. Hay que llevar hombros y rodillas cubiertos, y lo habitual es descalzarse.
 faq:
   - q: ¿Cuál es el horario?
-    a: Según Google, abre todos los días de 9am a 7pm. Durante las festividades el horario puede variar, así que le recomendamos consultar la web oficial de BAPS Toronto antes de ir.
+    a: El recinto del mandir está abierto al público todos los días de 9am a 7pm. El santuario interior cierra tres veces al día, de 10:25am a 11:15am, de mediodía a 4pm (de mediodía a 3:30pm los fines de semana) y de 5:40pm a 6:30pm. Si su visita coincide con las fechas de alguna festividad, consulte la web oficial de BAPS Toronto antes de ir.
   - q: ¿Cuándo hay menos gente?
     a: 'La previsión solo señala el periodo de mayor afluencia: los fines de semana de 2pm a 7pm. Para evitarlo, vaya entre semana por la mañana o el fin de semana poco después de la apertura de las 9am.'
   - q: ¿Hay que seguir alguna norma de vestimenta?
@@ -50,8 +50,8 @@ Se accede por el complejo principal, donde normalmente unos voluntarios le indic
 
 ## Cómo esquivar las aglomeraciones del fin de semana
 
-El momento que conviene evitar son las tardes de fin de semana. Los sábados y domingos, de 2pm a 7pm, llegan familias y grupos organizados, y tanto la zona del calzado como el santuario se llenan. Si solo puede ir en fin de semana, llegue poco después de la apertura de las 9am: así se marchará justo cuando empiece la afluencia.
+El momento que conviene evitar son las tardes de fin de semana. Los sábados y domingos, de 2pm a 7pm, llegan familias y grupos organizados, y tanto la zona del calzado como el santuario se llenan. Si solo puede ir en fin de semana, llegue poco después de la apertura de las 9am. Así también tendrá tiempo de visitar el santuario interior antes de que cierre a las 10:25am.
 
-Entre semana no hay visitas familiares como las del fin de semana, de modo que el ambiente suele ser más tranquilo, sobre todo por la mañana. Aunque Google indica un horario de 9am a 7pm todos los días, el del templo puede cambiar durante las festividades. Consulte la web oficial de BAPS Toronto antes de ir.
+Entre semana no hay visitas familiares como las del fin de semana, de modo que el ambiente suele ser más tranquilo, sobre todo por la mañana. El recinto abre todos los días de 9am a 7pm, pero el santuario interior, donde se encuentran las deidades, tiene un horario más reducido. Cierra de 10:25am a 11:15am y de 5:40pm a 6:30pm para las ofrendas rituales de comida, y hace una larga pausa de mediodía a 4pm (hasta las 3:30pm los fines de semana). Procure ir de 9am a 10:25am o de 11:15am a mediodía.
 
 Con Diwali y el Año Nuevo hindú (Annakut) llegan grandes multitudes y vistosas exposiciones de ofrendas de comida. Es la ocasión ideal para ver el mandir en su momento de mayor animación y con la decoración más espléndida, aunque deberá armarse de paciencia para una larga espera.

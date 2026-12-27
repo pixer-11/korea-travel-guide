@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ayutthaya-the-artisans-ayutthaya
-srcHash: '18ef0a0912c4'
+srcHash: 'df97a2684d8e'
 title: 'The Artisans: Dónde comer en Ayutthaya'
 description: The Artisans Ayutthaya es un café-restaurante junto al río, en el lado de Ban Run del río Pa Sak, a un corto trayecto en songthaew o taxi desde el parque histórico de Ayutthaya, conocido por su entorno escénico, su decoración fotogénica y su menú de fusión tailandesa-occidental.
 quickAnswer: The Artisans Ayutthaya es un café-restaurante junto al río, en el lado de Ban Run del río Pa Sak, a un corto trayecto en songthaew o taxi desde el parque histórico de Ayutthaya, conocido por su entorno escénico, su decoración fotogénica y su menú de fusión tailandesa-occidental. Con una calificación de 4.9 basada en más de 2,000 reseñas, es ideal para un almuerzo tranquilo o una cena a la hora dorada tras recorrer las ruinas de los templos. Se recomienda reservar con anticipación o llegar temprano los fines de semana, ya que es muy popular tanto entre locales como entre turistas.
@@ -36,7 +36,7 @@ Espera un menú que se inclina hacia la fusión tailandesa-occidental: versiones
 
 Las porciones y la presentación se orientan más al estilo café-restaurante que al volumen de la comida callejera, así que ve con tiempo para disfrutar de una comida sentada como corresponde, en lugar de un bocado rápido entre paradas turísticas.
 
-Dado el entorno junto al río, pide asientos al aire libre o junto a la ventana si quieres vistas al agua; esto es parte de lo que distingue al restaurante de las muchas opciones interiores agrupadas alrededor del casco antiguo. Como los menús y las especialidades de temporada cambian, vale la pena revisar la oferta actual en las redes sociales del restaurante o en su ficha de Google Business poco antes de tu visita, en lugar de asumir que un plato específico estará disponible.
+Dado el entorno junto al río, pide asientos al aire libre o junto a la ventana si quieres vistas al agua; esto es parte de lo que distingue al restaurante de las muchas opciones interiores agrupadas alrededor del casco antiguo. Como los menús y las especialidades de temporada cambian, vale la pena revisar la oferta actual en las redes sociales del restaurante poco antes de tu visita, en lugar de asumir que un plato específico estará disponible.
 
 ## Cuándo ir
 

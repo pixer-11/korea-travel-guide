@@ -20,25 +20,17 @@ gallery:
     license: "foursquare"
     source: "https://foursquare.com/v/5ae91b20d807ee002c5afa5e"
 place:
-  id: "ChIJc7mteEGKMW0RgCMAzvpuQnU"
-  name: "New Zealand World Peace Bell"
-  address: "Christchurch Central City, Christchurch 8013, New Zealand"
+  id: ChIJc7mteEGKMW0RgCMAzvpuQnU
+  name: New Zealand World Peace Bell
+  address: Christchurch Central City, Christchurch 8013, New Zealand
   rating: 4.6
   userRatingsTotal: 83
-  googleMapsUrl: "https://maps.google.com/?cid=8449437874377466752&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=8449437874377466752&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: -43.5313517
   lng: 172.62168359999998
-  openingHours:
-    - "Monday: Open 24 hours"
-    - "Tuesday: Open 24 hours"
-    - "Wednesday: Open 24 hours"
-    - "Thursday: Open 24 hours"
-    - "Friday: Open 24 hours"
-    - "Saturday: Open 24 hours"
-    - "Sunday: Open 24 hours"
   busyness:
-    updated: 2026-10-23
+    updated: 2026-10-23T00:00:00.000Z
     weekendQuiet:
       - 7
       - 8
@@ -47,8 +39,8 @@ place:
     weekendBusy:
       - 12
       - 13
-      - 18
-    venueId: "ven_556e517570767a414d43675230574d4b474565746d37634a496843"
+    venueId: ven_556e517570767a414d43675230574d4b474565746d37634a496843
+  hoursOmitted: The bell is inside the Botanic Gardens, whose gates close at 9pm, 8:30pm or 6:30pm depending on the month.
 tags:
   - "christchurch"
   - "historic site"
@@ -57,16 +49,16 @@ faq:
   - q: Where exactly is the New Zealand World Peace Bell?
     a: Inside the Christchurch Botanic Gardens on the western edge of the Central City, entered from Rolleston Avenue near the Arts Centre. The free garden maps at the entrances mark the pavilion.
   - q: When is the quietest time to visit?
-    a: On weekends it's quietest from 7am–9am and 3pm–5pm. Avoid 12pm–2pm and 6pm–7pm, when weekend visits peak.
+    a: On weekends it's quietest from 7am–9am and 3pm–5pm. Avoid 12pm–2pm, when weekend visits peak. In the summer months 6pm–7pm is busy too.
   - q: How long should I spend there?
     a: 15–20 minutes covers the bell and its plaques. Most people make it one stop on a one- to two-hour walk through the gardens.
   - q: Can I visit at night?
-    a: Google lists the bell as open 24 hours, but the Botanic Gardens' gates follow seasonal hours. Check the Christchurch City Council gardens page for current times.
+    a: No. The bell stands inside the Botanic Gardens, and the gates close at night. They open at 7am every day and close at 9pm from November to February, 8:30pm in March and October, and 6:30pm from April to September.
   - q: What's nearby?
     a: The Peacock Fountain, the garden glasshouses, Hagley Park, the Arts Centre and punting on the Avon from the Antigua Boat Sheds are all within easy walking distance. Canterbury Museum's own building is closed for redevelopment, but its free pop-up museum at 66 Gloucester Street is a short walk too.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-27'
 ---
 
 ## A bell cast from the world's coins
@@ -83,11 +75,11 @@ The bell is inside the Christchurch Botanic Gardens, the stretch of lawns and sp
 - **By tram:** the heritage city tram runs along Rolleston Avenue, right at the gardens' edge.
 - **By car:** there is paid parking off Armagh Street, on the gardens' northern side. Check the posted signs for limits.
 
-Google lists the bell as open 24 hours. The gardens' gates follow seasonal hours, though, so check the Christchurch City Council botanic gardens page for this month's times before you plan a dawn or evening visit.
+You can only reach the bell while the Botanic Gardens' gates are open. They open at 7am every day and close at 9pm from November to February, 8:30pm in March and October, and 6:30pm from April to September.
 
 ## Timing a quiet visit
 
-Weekend foot traffic follows a clear pattern. **It's calmest from 7am–9am and again from 3pm–5pm**, when you'll often have the pavilion to yourself. Avoid **12pm–2pm and 6pm–7pm on Saturdays and Sundays**. Those are the peaks, when picnic groups and families pour through the main paths.
+Weekend foot traffic follows a clear pattern. **It's calmest from 7am–9am and again from 3pm–5pm**, when you'll often have the pavilion to yourself. Avoid **12pm–2pm on Saturdays and Sundays**, when picnic groups and families pour through the main paths. In the summer months 6pm–7pm is a second peak.
 
 Early morning suits photographs best, because there's nobody in the frame and the lawns are still empty. Late afternoon works if you're combining the bell with a punt on the Avon from the Antigua Boat Sheds, which sit at the gardens' southern edge.
 

@@ -41,38 +41,23 @@ quickAnswer: >-
   meal or a side trip to Myeongdong Cathedral.
 faq:
   - q: How do I get to Myeongdong Shopping Street?
-    a: >-
-      Take Line 4 to Myeongdong Station (Exit 6 or 8), or Line 2 to Euljiro
-      1(il)-ga Station (Exit 5 or 6). Both put you within a few minutes' walk of
-      the main pedestrian shopping lane.
+    a: Take Line 4 to Myeongdong Station (Exit 6 or 8), or Line 2 to Euljiro 1(il)-ga Station (Exit 5 or 6). Both put you within a few minutes' walk of the main pedestrian shopping lane.
   - q: How much does it cost to visit?
-    a: >-
-      Walking the street is free. Street food items are typically small
-      cash-friendly purchases in the low thousands of won each; cosmetics and
-      clothing prices vary by store, and many shops offer on-the-spot tax
-      refunds for tourists.
+    a: Walking the street is free. Street food comes in small portions that are easy to pay for in cash. Cosmetics and clothing prices vary by store, and many shops offer on-the-spot tax refunds for tourists.
   - q: What's the best time to go?
-    a: >-
-      Weekday afternoons (roughly 2–5pm) are calmer for browsing. For street
-      food with shorter lines, aim for early evening around 5–6pm, just as carts
-      open, before Friday/Saturday night crowds peak.
+    a: Weekday afternoons (roughly 2–5pm) are calmer for browsing. For street food with shorter lines, aim for early evening around 5–6pm, just as carts open, before Friday/Saturday night crowds peak.
   - q: How long should I spend here?
-    a: >-
-      Two to three hours covers a solid loop of shopping and street food; add
-      20–30 minutes if you want to walk over to nearby Myeongdong Cathedral.
+    a: Two to three hours covers a solid loop of shopping and street food; add 20–30 minutes if you want to walk over to nearby Myeongdong Cathedral.
   - q: What else is nearby?
-    a: >-
-      Myeongdong Cathedral is a short walk south, and Lotte Department Store
-      Main Branch and Shinsegae Department Store sit at the edges of the
-      district for duty-free shopping.
+    a: Myeongdong Cathedral is a short walk south, and Lotte Department Store Main Branch and Shinsegae Department Store sit at the edges of the district for duty-free shopping.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-18'
+updatedDate: '2026-12-27'
 ---
 
 ## Why go
 
-Myeongdong, in Jung District, is the most concentrated retail strip in central Seoul, a dense grid of pedestrian lanes lined with Korean cosmetics flagships (Innisfree, Etude, Olive Young, Nature Republic), fast-fashion stores, and duty-free department stores, threaded through with street-food carts. With over 26,000 reviews and a 4.4 rating on Google, it's one of the most consistently visited commercial districts in the city, not an undiscovered spot, but a genuinely essential one for understanding how Seoul shops and eats on the street. Expect crowds; the point isn't solitude, it's the density and energy of it.
+Myeongdong, in Jung District, is the most concentrated retail strip in central Seoul, a dense grid of pedestrian lanes lined with Korean cosmetics flagships (Innisfree, Etude, Olive Young, Nature Republic), fast-fashion stores, and duty-free department stores, threaded through with street-food carts. It's one of the most consistently visited commercial districts in the city, not an undiscovered spot, but a genuinely essential one for understanding how Seoul shops and eats on the street. Expect crowds; the point isn't solitude, it's the density and energy of it.
 
 ## Getting there
 
@@ -81,11 +66,11 @@ The neighborhood sits between two subway lines, so approach from whichever suits
 - **Myeongdong Station (Line 4), Exit 6 or 8** drops you directly into the main pedestrian shopping lane.
 - **Euljiro 1(il)-ga Station (Line 2), Exit 5 or 6** is a short walk north and useful if you're coming from Euljiro or City Hall.
 
-Both exits lead into a walkable, largely flat grid, so once you're in you can cover most of it on foot in under 20 minutes end to end, though you'll want longer to actually browse.
+Both stations lead into a walkable, largely flat grid, so once you're in you can cover most of it on foot in under 20 minutes end to end, though you'll want longer to actually browse.
 
 ## What to see and eat
 
-The main street food scene comes alive on the central pedestrian lane, where carts sell **tteokbokki** (spicy rice cakes), **hotteok** (sweet filled pancakes), **gyeran-ppang** (egg bread), skewered meats and giant fried mandu. Prices are usually cash-friendly small bites in the low thousands of won, though it's worth having cards ready too since most stalls now take mobile and card payment.
+The main street food scene comes alive on the central pedestrian lane, where carts sell **tteokbokki** (spicy rice cakes), **hotteok** (sweet filled pancakes), **gyeran-ppang** (egg bread), skewered meats and giant fried mandu. Small bites are usually easy to pay for in cash, though it's worth having cards ready too since most stalls now take mobile and card payments.
 
 For shopping, the beauty aisle is the main draw: Korean skincare and cosmetics brands cluster here with multiple storefronts each, often stocked with tourist-exclusive gift sets and frequent promotional giveaways (samples, mini masks) at checkout. It's worth asking, as staff sometimes offer these unprompted to foreign visitors. Bigger anchors like Lotte Department Store Main Branch and Shinsegae Department Store sit at the edges of the district and are useful for duty-free shopping or a break from the street crowd.
 
@@ -99,4 +84,4 @@ Myeongdong is busiest in early evening through night, especially Friday and Satu
 
 Treat Myeongdong as a fast-moving grazing route rather than a sit-down meal: order one or two items per cart, eat standing at the small counters provided, and keep moving. This is how the flow of the street actually works, and lingering at a single cart during peak hours draws attention. Payment varies by vendor: many street stalls are cash-first but increasingly accept card or mobile pay (Naver Pay, Kakao Pay), so carry some small won notes as backup rather than relying on cards alone.
 
-Tipping isn't expected anywhere in Korea, including here. In cosmetics shops, browsing without buying is completely normal and staff won't pressure you, but if you do buy, ask about the tourist discount or VAT refund counter, since many stores process it on the spot with your passport. The most common visitor mistake is arriving on a Friday or Saturday night expecting easy movement, the lanes genuinely bottleneck then, so if crowd-avoidance matters more to you than nightlife energy, shift your visit earlier in the day or midweek.
+Tipping isn't expected anywhere in Korea, including here. In cosmetics shops, browsing without buying is completely normal and staff won't pressure you, but if you do buy, ask about the tourist discount or VAT refund counter, since many stores process it on the spot with your passport. The most common visitor mistake is arriving on a Friday or Saturday night expecting easy movement. The lanes genuinely bottleneck then, so if avoiding crowds matters more to you than nightlife, shift your visit earlier in the day or midweek.

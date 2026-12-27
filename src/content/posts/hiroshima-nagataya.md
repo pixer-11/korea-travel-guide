@@ -71,12 +71,12 @@ faq:
   - q: What else is nearby?
     a: The Peace Memorial Park and A-Bomb Dome are about a 10-minute walk away, and the Hondori shopping arcade is close by, making it easy to combine with sightseeing.
 aiGenerated: true
-updatedDate: '2026-12-22'
+updatedDate: '2026-12-27'
 ---
 
 ## Why Nagataya
 
-Hiroshima-style okonomiyaki is stacked, not mixed — a thin crepe, a mountain of shredded cabbage, pork belly, egg, and springy yakisoba or udon noodles, all pressed together on a teppan griddle and finished with a tangy-sweet sauce. Nagataya is one of the city's respected addresses for this dish, with a reputation built over decades and a Google rating of 4.4 from over 3,300 reviews — a strong signal in a city with hundreds of okonomiyaki shops competing for the same tourists and regulars.
+Hiroshima-style okonomiyaki is stacked, not mixed — a thin crepe, a mountain of shredded cabbage, pork belly, egg, and springy yakisoba or udon noodles, all pressed together on a teppan griddle and finished with a tangy-sweet sauce. Nagataya is one of the city's respected addresses for this dish, with a reputation built over decades in a city with hundreds of okonomiyaki shops competing for the same tourists and regulars.
 
 What sets it apart for international visitors is that it's one of the relatively few okonomiyaki spots in central Hiroshima to explicitly offer vegan and vegetarian versions, swapping the pork and traditional sauce components so plant-based travelers don't have to skip the city's signature dish.
 
@@ -100,4 +100,4 @@ Lunchtime (roughly 11:30am–1:30pm) and early evening tend to draw the heaviest
 
 Pair a visit with the Peace Memorial Park and Museum (10 minutes' walk), the A-Bomb Dome, or a wander through Hondori, Hiroshima's main covered shopping arcade, which is close enough to combine into one afternoon loop. Because Nagataya is a teppan-counter restaurant, expect a casual, low-frills atmosphere rather than table service — part of the charm, and typical of the genre.
 
-Price level is moderate (in the ¥¥ range), and like many smaller local restaurants in Japan, having cash on hand is still a sensible backup even if card payment is accepted. If you want to compare styles, Hiroshima's Okonomimura building (a multi-floor okonomiyaki food court) is a short tram ride away, but Nagataya's steady 4.4-star reputation makes it a solid single stop if you only have time for one.
+As at many smaller local restaurants in Japan, it's sensible to carry cash as a backup even if cards are accepted. If you want to compare styles, Hiroshima's Okonomimura building (a multi-floor okonomiyaki food court) is a short tram ride away, but Nagataya's steady 4.4-star reputation makes it a solid single stop if you only have time for one.

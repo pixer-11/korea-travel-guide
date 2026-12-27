@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sunshine-coast-dulong-lookout
-srcHash: '9534981dd8b5'
+srcHash: '9e4f926155f3'
 title: 'Mirador de Dulong (Dulong Lookout): guía de viaje por la Sunshine Coast (4.6★)'
 description: El mirador de Dulong es un pequeño balcón junto a Dulong Road, en Kureelpa, sobre la cordillera Blackall que domina Nambour, en el interior de la Sunshine Coast. Con 4.6★ (420 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: En Dulong Road, en Kureelpa, se encuentra el mirador de Dulong (Dulong Lookout), un pequeño balcón de carretera situado en la cordillera Blackall, sobre Nambour, en el interior de la Sunshine Coast. Desde allí la vista se abre hacia el este, sobre tierras de cultivo y la llanura de Maroochy, hasta llegar a la costa; por eso conviene acudir a primera hora para disfrutar de la luz del amanecer. Calcule entre 15 y 30 minutos de visita. Necesitará coche, ya que ningún transporte público sube a la cordillera.
@@ -32,7 +32,7 @@ Gracias a ello, por lo general podrá aparcar, bajar del coche y contemplar el p
 
 ## La subida por Dulong Road
 
-Para llegar hasta aquí es imprescindible el coche. Dulong Road se separa de la carretera Nambour–Mapleton y asciende por un terreno escarpado y lleno de curvas; desde Nambour, el trayecto dura unos 15 minutos. Si viene en sentido contrario, el pueblo de Mapleton queda a pocos minutos del mirador.
+Para llegar hasta aquí es imprescindible el coche. Dulong Road se separa de la carretera Nambour–Mapleton y asciende por un terreno escarpado y lleno de curvas; desde Nambour, el trayecto dura unos 15 minutos. Si sigue adelante desde el mirador, llegará al pueblo de Mapleton en pocos minutos.
 
 Conviene tener en cuenta varias cosas sobre la carretera:
 
@@ -40,7 +40,7 @@ Conviene tener en cuenta varias cosas sobre la carretera:
 - **Hay poco aparcamiento.** Saque el vehículo por completo de la calzada para no entorpecer el tráfico en plena curva.
 - **La cobertura móvil puede fallar.** Descargue el mapa antes de salir de Nambour.
 
-Según Google, permanece abierto las 24 horas. En la práctica es una zona abierta junto a la carretera, sin barrera alguna, pero tampoco tiene iluminación, así que de noche cada cual va por su cuenta.
+Permanece abierto a todas horas. En la práctica es una zona abierta junto a la carretera, sin barrera alguna, pero tampoco tiene iluminación, así que de noche cada cual va por su cuenta.
 
 ## En busca de la mejor luz
 

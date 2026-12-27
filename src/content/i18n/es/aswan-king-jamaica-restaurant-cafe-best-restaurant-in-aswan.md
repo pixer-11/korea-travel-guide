@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: aswan-king-jamaica-restaurant-cafe-best-restaurant-in-aswan
-srcHash: 'fed58d5342af'
+srcHash: 'e4b359dc069c'
 title: 'King Jamaica Restaurant & Café, «el mejor restaurante de Asuán»: guía de viaje'
 description: En la isla Elefantina, a un breve trayecto en barca desde la Corniche de Asuán, se encuentra King Jamaica Restaurant & Café, que se presenta como «el mejor restaurante de Asuán». Con 4.7★ (1,729 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos prácticos.
 quickAnswer: King Jamaica Restaurant & Café, que se anuncia como «el mejor restaurante de Asuán», está en la isla Elefantina, a un breve trayecto en barca desde la Corniche de Asuán, al otro lado del Nilo. Abre todos los días de 8am–3am. Los momentos más tranquilos son entre semana de 8am–10am y los fines de semana de 8am–12pm. La mayor afluencia se concentra los fines de semana de 6pm–11pm.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el mejor momento para ir con tranquilidad?
     a: Entre semana, la franja más tranquila va de 8am–10am; los fines de semana, de 8am–12pm. Conviene evitar los fines de semana entre las 6pm y las 11pm, cuando se registra la mayor afluencia.
   - q: ¿Cuál es el horario de apertura?
-    a: Según Google, abre todos los días de la semana de 8am–3am. Consulte la ficha antes de ir y, si piensa quedarse hasta tarde, pregunte a qué hora sale el último transbordador de regreso a la Corniche.
+    a: Abre todos los días de la semana de 8am a 3am. El horario puede variar y, si piensa quedarse hasta tarde, pregunte a qué hora sale el último transbordador de regreso a la Corniche.
   - q: ¿Cuánto tiempo conviene reservar?
     a: Calcule alrededor de una hora para comer. La mayoría de los visitantes lo incluye en una media jornada en Elefantina, junto con las ruinas de Abu o los pueblos nubios.
   - q: ¿Qué más se puede ver cerca, en la isla Elefantina?
@@ -22,7 +22,7 @@ faq:
 
 Justo frente al centro de Asuán, la isla Elefantina divide en dos el cauce del Nilo. En su extremo sur se extienden la ciudad excavada de Abu y el templo de Jnum. En la parte central se encuentran dos pueblos nubios, Siou y Koti, con fachadas pintadas y estrechas callejuelas de arena.
 
-En esta isla, en la dirección que figura como Sheyakhah Oula, se halla King Jamaica Restaurant & Café. Google lo clasifica como restaurante de cocina fusión. Goza de gran fama entre los visitantes y recibe de forma constante numerosas reseñas muy favorables. Más que cruzar el río a toda prisa solo para comer, lo recomendable es integrarlo en una media jornada dedicada a Elefantina.
+En esta isla, en Sheyakhah Oula, se halla King Jamaica Restaurant & Café, cuya carta es de cocina fusión. Goza de gran fama entre los visitantes y recibe de forma constante numerosas reseñas muy favorables. Más que cruzar el río a toda prisa solo para comer, lo recomendable es integrarlo en una media jornada dedicada a Elefantina.
 
 ## Cómo cruzar el Nilo
 
@@ -36,7 +36,7 @@ La comida puede combinarse con una visita a las ruinas de Abu y al nilómetro, e
 
 ## Cuándo sentarse a la mesa
 
-El local cierra tarde. Según Google, abre todos los días de la semana de 8am–3am, aunque los horarios pueden variar, de modo que conviene consultar la ficha antes de ir.
+El local cierra tarde. Abre todos los días de la semana de 8am a 3am. Si piensa ir a última hora, llame antes, ya que el horario puede variar.
 
 Los momentos de mayor calma son entre semana de 8am a 10am y los fines de semana de 8am a 12pm. Procure no llegar los fines de semana entre las 6pm y las 11pm, ya que es entonces cuando suele llenarse.
 

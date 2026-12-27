@@ -19,33 +19,34 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Casa_Aliaga_-_50478389021.jpg"
 place:
-  id: "ChIJu-mVUrTIBZERN5yBElGYhVw"
-  name: "Casa de Aliaga"
-  address: "Jr. de la Unión 224, Lima 15001, Peru"
+  id: ChIJu-mVUrTIBZERN5yBElGYhVw
+  name: Casa de Aliaga
+  address: Jr. de la Unión 224, Lima 15001, Peru
   rating: 4.4
   userRatingsTotal: 832
-  googleMapsUrl: "https://maps.google.com/?cid=6666902297362144311&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=6666902297362144311&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: -12.0441699
   lng: -77.03038289999999
-  phone: "+51 1 4277736"
+  phone: +51 1 4277736
   openingHours:
-    - "Monday: 10:00 AM – 4:00 PM"
-    - "Tuesday: 10:00 AM – 4:00 PM"
-    - "Wednesday: 10:00 AM – 4:00 PM"
-    - "Thursday: 10:00 AM – 4:00 PM"
-    - "Friday: 10:00 AM – 4:00 PM"
-    - "Saturday: 10:00 AM – 4:00 PM"
-    - "Sunday: 10:00 AM – 4:00 PM"
+    - 'Monday: 9:30 AM – 5:00 PM'
+    - 'Tuesday: 9:30 AM – 5:00 PM'
+    - 'Wednesday: 9:30 AM – 5:00 PM'
+    - 'Thursday: 9:30 AM – 5:00 PM'
+    - 'Friday: 9:30 AM – 5:00 PM'
+    - 'Saturday: 9:30 AM – 5:00 PM'
+    - 'Sunday: 9:30 AM – 5:00 PM'
+  hoursSource: https://casadealiaga.com/visitas-turisticas/
 tags:
   - "lima"
   - "hidden gem"
-quickAnswer: Casa de Aliaga is a colonial mansion at Jr. de la Unión 224 in Lima's historic centre, half a block from the Plaza de Armas, on a plot Francisco Pizarro granted in 1535. Visits are guided tours that you arrange ahead, and Google lists it as open 10am–4pm. Plan on about an hour, then walk to the Cathedral and the Government Palace around the corner.
+quickAnswer: Casa de Aliaga is a colonial mansion at Jr. de la Unión 224 in Lima's historic centre, half a block from the Plaza de Armas, on a plot Francisco Pizarro granted in 1535. Visits are guided tours that you arrange ahead, between 9:30am and 5pm. Plan on about an hour, then walk to the Cathedral and the Government Palace around the corner.
 faq:
   - q: Can I just walk into Casa de Aliaga?
     a: Don't count on it. Visits run as guided tours, so book ahead through the house's official channels or a Lima tour operator that includes it.
   - q: What are the opening hours?
-    a: Google lists 10am–4pm every day. Historic houses can change their schedule, so confirm the time when you book, and start well before 4pm.
+    a: Guided visits run 9:30am–5pm every day. This is a private home, so confirm the day and time when you book, and start by 4pm at the latest.
   - q: How long does a visit take?
     a: The guided tour takes about an hour. Most people pair it with the Plaza de Armas, the Cathedral and San Francisco for a half or full day in the centre.
   - q: Where exactly is it?
@@ -54,6 +55,7 @@ faq:
     a: No. Pizarro granted the plot in 1535 to Jerónimo de Aliaga, one of his conquistadors, and Aliaga's descendants still own it. Pizarro's own residence stood where the Government Palace is now, a few steps away.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A family address since 1535
@@ -81,7 +83,7 @@ You can't simply walk in off the street. Visits run as guided tours, so the usua
 
 - **Reserve in advance.** Use the house's official channels or a Lima tour operator that includes it. Don't count on turning up at the door and getting in.
 - **Check the price when you book.** The cost is set by whoever arranges the tour, so confirm it at that point rather than at the door.
-- **Fit it into the hours.** Google lists 10am–4pm every day. Historic houses can change their schedule, so confirm when you book and aim to start well before 4pm.
+- **Fit it into the hours.** Visits run 9:30am–5pm every day. Confirm the day and time when you book, and aim to start by 4pm at the latest.
 - **Behave as you would in someone's home.** Ask before taking photos in each room and don't touch the furniture. The family's privacy limits which rooms you can enter.
 - **Carry some small change in soles.** Shops and cafés on Jirón de la Unión take cards more and more, but small purchases and tips for guides still tend to be in cash.
 

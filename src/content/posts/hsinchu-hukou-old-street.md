@@ -55,6 +55,7 @@ faq:
     a: "It's a public street, so you can walk it at any hour. The shops and food stalls keep their own hours, though, and most close well before late evening. Visit in the daytime if you want to eat and shop."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A street you walk under, not along
@@ -103,7 +104,7 @@ Taking photos from across the lane works better than standing under the arches. 
 
 ## Strolling the arcades the Hakka way
 
-Google lists the street as open 24 hours because it's a public road. The shops keep their own hours. Weekends bring the most open stalls and also the most people. On weekdays the street is calmer, but more shutters stay down, especially at the food stalls. Getting there in the morning, before day-trippers drive in from Taipei and Hsinchu, usually gives you clearer arcades.
+The street is a public road, so you can walk it at any hour. The shops keep their own hours. Weekends bring the most open stalls and also the most people. On weekdays the street is calmer, but more shutters stay down, especially at the food stalls. Getting there in the morning, before day-trippers drive in from Taipei and Hsinchu, usually gives you clearer arcades.
 
 How things work here:
 

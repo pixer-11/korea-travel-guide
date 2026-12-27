@@ -45,10 +45,11 @@ faq:
     a: "Linh Ung Pagoda with its Lady Buddha statue, Ban Co Peak, and the forest roads where red-shanked douc langurs live are all on the Son Tra Peninsula. My Khe Beach is just to the south."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 ## A coffee stop that takes its name from the view
 
-The view gets top billing, and the name says so. Son Tra Viewpoint is listed on Google as a coffee shop in Son Tra district, the part of Da Nang that sits east of the Han River and runs up onto the forested Son Tra Peninsula. Nearly everyone who reviews it gives it top marks. The total number of reviews is still small, so it's still a relatively undiscovered spot.
+The view gets top billing, and the name says so. Son Tra Viewpoint is a coffee shop in Son Tra district, the part of Da Nang that sits east of the Han River and runs up onto the forested Son Tra Peninsula. Nearly everyone who reviews it gives it top marks. The total number of reviews is still small, so it's still a relatively undiscovered spot.
 
 Expect what a Vietnamese café usually serves:
 

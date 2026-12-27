@@ -59,14 +59,14 @@ faq:
     a: If the format follows a tasting progression through its core ingredients, plan for at least 90 minutes to two hours to enjoy the meal without rushing.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-26'
+updatedDate: '2026-12-27'
 ---
 
 ## Why go
 
 Bangkok's restaurant scene turns over constantly, but Khao San Sek has separated itself from the pack quickly enough to catch the attention of BK Magazine, which named it the most exciting new opening on its Top Tables 2026 list. The premise is deceptively simple: rather than chasing fusion trends, Chef Pam builds the menu around five ingredients that already define Thai cooking at the household level, rice, chili, coconut, fish sauce, and palm sugar.
 
-Critics describing it as a "masterclass" suggests a kitchen more interested in technique and balance than spectacle, which is a notable departure in a city where flashy plating often gets the headlines. For visitors who want to understand Thai food at its roots rather than a tourist-oriented version of it, this is shaping up to be one of the more instructive tables in the city right now.
+The fact that critics describe it as a "masterclass" suggests a kitchen more interested in technique and balance than spectacle, which is a notable departure in a city where flashy plating often gets the headlines. For visitors who want to understand Thai food at its roots rather than a tourist-oriented version of it, this is shaping up to be one of the more instructive tables in the city right now.
 
 ## What makes it stand out
 
@@ -78,7 +78,7 @@ At this new restaurant, expect a chef-driven menu that may change with the seaso
 
 Given the Top Tables recognition, expect Khao San Sek to fill up, especially on weekend evenings and during Bangkok's cooler, more tourist-heavy months from November through February. As with any buzzy new opening, opening hours, days of operation, and reservation policies can shift in the first year, so confirm details directly through the restaurant's official channels or a trusted reservation platform before making plans. Don't rely on secondhand listings.
 
-If reservations aren't yet bookable online, calling ahead or checking recent local coverage (BK Magazine, Bangkok-based food Instagram accounts, or Google's live business profile) is the safer bet than showing up unannounced.
+If reservations aren't yet bookable online, calling ahead or checking recent local coverage (BK Magazine or Bangkok-based food Instagram accounts) is the safer bet than showing up unannounced.
 
 Budget for a mid-to-upper-tier meal rather than street-food prices. Chef-led restaurants in Bangkok that specialise in tasting menus typically cost more than casual eateries. Plan for a proper sit-down meal of at least 90 minutes to two hours if the format leans toward a tasting progression through the five core ingredients.
 
@@ -90,4 +90,4 @@ Bangkok's restaurant addresses can shift or be tucked into sois (side streets) t
 
 Given the name's nod to Khao San Road, it's worth checking whether the restaurant sits near that backpacker district or elsewhere in the city. The two experiences (backpacker street food chaos versus a chef-driven tasting concept) are entirely different, so don't assume proximity. If you're already exploring Bangkok's old city (Wat Pho, the Grand Palace, or the Democracy Monument area), a meal here could bookend a day of temple-hopping with something more considered.
 
-Bring an appetite for concentrated, intensely flavored small plates rather than large individual portions, since ingredient-focused tasting menus tend to favor volume of dishes over size of each one.
+Bring an appetite for concentrated, intensely flavoured small plates rather than large individual portions, since ingredient-focused tasting menus tend to favour a larger number of smaller dishes.

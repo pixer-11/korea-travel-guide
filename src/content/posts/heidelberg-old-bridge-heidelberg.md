@@ -32,12 +32,12 @@ place:
 tags:
   - heidelberg
   - historic site
-quickAnswer: The Old Bridge in Heidelberg links the Altstadt to Neuenheim across the Neckar. It's a red sandstone footbridge from 1788 with views straight up to Heidelberg Castle. Google lists it as open 24 hours, so come early in the morning or late in the evening for the quietest crossing, then climb the Schlangenweg to the Philosophenweg for the view back down.
+quickAnswer: The Old Bridge in Heidelberg links the Altstadt to Neuenheim across the Neckar. It's a red sandstone footbridge from 1788 with views straight up to Heidelberg Castle. You can cross it at any hour, so come early in the morning or late in the evening for the quietest crossing, then climb the Schlangenweg to the Philosophenweg for the view back down.
 faq:
   - q: How do I get to the Old Bridge from Heidelberg Hauptbahnhof?
     a: Take a tram or bus to Bismarckplatz. From there, walk east along Hauptstraße to the Marktplatz, then down Steingasse to the bridge gate.
   - q: Is the Old Bridge open at night?
-    a: Google lists it as open 24 hours, since it's a public pedestrian crossing. After dark you get the floodlit castle reflected in the Neckar.
+    a: It's a public pedestrian crossing, open day and night. After dark you get the floodlit castle reflected in the Neckar.
   - q: How long should I spend there?
     a: Allow 20–30 minutes for the bridge, the gate and the monkey statue. Allow about two hours if you climb the Schlangenweg to the Philosophenweg viewpoint.
   - q: What is the monkey statue by the bridge?
@@ -46,7 +46,7 @@ faq:
     a: On the Altstadt side you have the Marktplatz, the Heiliggeistkirche and Heidelberg Castle. On the Neuenheim side you have the Schlangenweg, the Philosophenweg and the Neckarwiese meadow.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-13'
+updatedDate: '2026-12-27'
 heroImage:
   url: https://live.staticflickr.com/6058/5870200697_498df744dc_b.jpg
   credit: 'Photo: jurvetson / flickr (BY)'
@@ -75,7 +75,7 @@ Just before the gate stands the Brückenaffe, a bronze monkey by Gernot Rumpf fr
 
 ## Timing the crossing
 
-The bridge is a public walkway, and Google currently lists it as open around the clock. That means you can cross whenever the light suits you. The Altstadt fills up as the day goes on, and walking tours usually make the bridge an early stop. Arriving before the shops open, or after dinner, usually gets you a deck without groups on it.
+The bridge is a public walkway, open at all hours. That means you can cross whenever the light suits you. The Altstadt fills up as the day goes on, and walking tours usually make the bridge an early stop. Arriving before the shops open, or after dinner, usually gets you a deck without groups on it.
 
 Evening is worth the wait. The castle is floodlit after dark and its reflection lies on the Neckar. Allow 20–30 minutes for the bridge itself. Allow two hours if you add the climb on the far bank.
 

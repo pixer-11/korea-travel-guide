@@ -1,6 +1,6 @@
 ---
-title: "Downtown El gouna: Hurghada Travel Guide (4.6★)"
-description: Downtown El gouna is the walkable centre of El Gouna, the lagoon resort town about 25 km north of central Hurghada, packed with domed, earth-toned buildings, cafés and mid-range restaurants. 4.6★ (797 reviews). What visitors say, hours, and tips.
+title: 'Downtown El Gouna: Hurghada Travel Guide (4.6★)'
+description: Downtown El Gouna is the walkable centre of El Gouna, the lagoon resort town about 25 km north of central Hurghada, packed with domed, earth-toned buildings, cafés and mid-range restaurants. 4.6★ (797 reviews). What visitors say, hours, and tips.
 country: "Egypt"
 region: "Hurghada"
 category: "hidden-gem"
@@ -16,28 +16,28 @@ heroImage:
     y: 55
 gallery: []
 place:
-  id: "ChIJ6X6KdpBmUhQR1kx0jqZS-2A"
-  name: "Downtown El gouna"
-  address: "Unnamed Road,، Hurghada, Red Sea Governorate 1982710, Egypt"
+  id: ChIJ6X6KdpBmUhQR1kx0jqZS-2A
+  name: Downtown El Gouna
+  address: Unnamed Road,، Hurghada, Red Sea Governorate 1982710, Egypt
   rating: 4.6
   userRatingsTotal: 797
   priceLevel: 2
-  googleMapsUrl: "https://maps.google.com/?cid=6988270122103491798&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=6988270122103491798&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 27.3960606
   lng: 33.675426699999996
   openingHours:
-    - "Monday: Open 24 hours"
-    - "Tuesday: Open 24 hours"
-    - "Wednesday: Open 24 hours"
-    - "Thursday: Open 24 hours"
-    - "Friday: Open 24 hours"
-    - "Saturday: Open 24 hours"
-    - "Sunday: Open 24 hours"
+    - 'Monday: Open 24 hours'
+    - 'Tuesday: Open 24 hours'
+    - 'Wednesday: Open 24 hours'
+    - 'Thursday: Open 24 hours'
+    - 'Friday: Open 24 hours'
+    - 'Saturday: Open 24 hours'
+    - 'Sunday: Open 24 hours'
 tags:
   - "hurghada"
   - "local market"
-quickAnswer: "Downtown El gouna is the walkable centre of El Gouna, the lagoon resort town about 25 km north of central Hurghada, packed with domed, earth-toned buildings, cafés and mid-range restaurants. Google lists it as open 24 hours because it is a public quarter rather than a single venue, so the evening after sunset is usually the best time to wander and eat."
+quickAnswer: Downtown El Gouna is the walkable centre of El Gouna, the lagoon resort town about 25 km north of central Hurghada, packed with domed, earth-toned buildings, cafés and mid-range restaurants. It's a public quarter rather than a single venue, so there are no opening hours, and the evening after sunset is usually the best time to wander and eat.
 faq:
   - q: "How far is Downtown El Gouna from Hurghada?"
     a: "About 25 km north of central Hurghada, and roughly 30–40 minutes by road from Hurghada International Airport. Taxis, ride-hailing and hotel shuttles all make the trip."
@@ -51,6 +51,7 @@ faq:
     a: "Tuk-tuks and the El Gouna bus link downtown with the marina, beaches and hotels. Carry some cash in Egyptian pounds for tuk-tuks."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A town centre built on lagoons

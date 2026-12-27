@@ -49,12 +49,13 @@ faq:
   - q: What is the best time to visit?
     a: Sunrise and sunset give the clearest, most dramatic view down Anzac Parade to Parliament House. Night views of the city lights are also popular. In March, dawn visits can include hot-air balloons during the Canberra Balloon Spectacular.
   - q: Is the lookout open at night?
-    a: Google lists it as open 24 hours. Access can change for road works or fire danger, so check ACT Parks before you go.
+    a: Usually, yes. Road works or high fire danger can close the road, so check ACT Parks before you go.
   - q: What else is nearby?
     a: The Australian War Memorial sits at the foot of the walking track. Anzac Parade, Lake Burley Griffin and the parliamentary triangle are all a short drive away.
 aiGenerated: true
 draft: false
 galleryAddedOn: '2026-11-21'
+updatedDate: '2026-12-27'
 ---
 
 ## The line the city was drawn on
@@ -67,7 +68,7 @@ Information plaques around the deck name the landmarks you are looking at. Swing
 
 ## Getting to the top
 
-You have two options, and they make for very different visits.
+You can drive, walk or cycle up, and each makes for a very different visit.
 
 - **By car:** Mount Ainslie Drive turns off Fairbairn Avenue and winds up through bush to a car park at the summit. It is a short drive from the city centre, and the deck is a few steps from your car.
 - **On foot:** the Kokoda Track Memorial Walk starts behind the Australian War Memorial in Campbell. It climbs roughly 2 km through dry eucalypt woodland, with plaques along the way marking the 1942 Kokoda campaign. The grade is steady and steep in places.
@@ -75,7 +76,7 @@ You have two options, and they make for very different visits.
 
 ## Timing the light
 
-Sunrise and sunset are the classic times to come. Low light picks out the War Memorial dome and turns the lake to metal. Google lists the lookout as open 24 hours, but the road and reserve can be affected by maintenance or fire danger, so check ACT Parks before a night or early trip.
+Sunrise and sunset are the classic times to come. Low light picks out the War Memorial dome and turns the lake to metal. The road and reserve can be affected by maintenance or fire danger, so check ACT Parks before a night or early trip.
 
 After dark, the city lights trace the avenues and the lit Parliament House sits at the end of the axis. In March, during the Canberra Balloon Spectacular, hot-air balloons drift over the parliamentary triangle at dawn. Winter mornings are sharp and often frosty at the summit.
 

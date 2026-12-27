@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: berlin-dussmann-das-kulturkaufhaus
-srcHash: 'c901a0a767bd'
+srcHash: '4e6ae5f252bd'
 title: 'Dussmann das KulturKaufhaus: guía de viaje de Berlín (4.8★)'
 description: En el número 90 de Friedrichstraße, en el distrito berlinés de Mitte y a pocos pasos de la estación S+U Friedrichstraße, Dussmann das KulturKaufhaus reparte libros, música y cine en varias plantas. Con 4.8★ (22,930 reseñas), aquí encontrará qué opinan los visitantes, el horario y consejos prácticos.
 quickAnswer: Dussmann das KulturKaufhaus es una gran tienda de libros, música y cine repartida en varias plantas. Se encuentra en Friedrichstraße 90, en el distrito berlinés de Mitte, a pocos pasos de la estación S+U Friedrichstraße. Abre de lunes a viernes hasta medianoche, y la hora más tranquila para visitarla es entre las 9 a. m. y las 10 a. m. de los días laborables. Conviene evitar los fines de semana entre las 11 a. m. y las 9 p. m., cuando suele registrar la mayor afluencia.
@@ -22,7 +22,7 @@ faq:
 
 El propio nombre ya indica cómo entender el lugar. *Kaufhaus* significa «grandes almacenes», y en este caso lo que se vende es cultura: libros, discos, películas, regalos y papelería, distribuidos en varias plantas de Friedrichstraße. Funciona igual que unos grandes almacenes. Se sube por las escaleras mecánicas, se pasea sin rumbo de una sección a otra y se pierde la noción del tiempo.
 
-La descripción editorial la presenta como una enorme librería. Es cierto, aunque se queda corta, porque no hace justicia ni a la música ni a la programación de actividades. Además, figura entre las tiendas con más reseñas de Berlín, y las opiniones son unánimemente entusiastas. No espere un rincón secreto y silencioso. Lo que encontrará es una gran tienda cultural, muy bien gestionada, que atrae en masa tanto a berlineses como a visitantes, sobre todo los fines de semana.
+Es una librería enorme, pero la música y la programación de actividades tienen tanto peso como los libros. No espere un rincón secreto y silencioso. Lo que encontrará es una gran tienda cultural, muy bien gestionada, que atrae en masa tanto a berlineses como a visitantes, sobre todo los fines de semana.
 
 ## El muro verde del atrio
 

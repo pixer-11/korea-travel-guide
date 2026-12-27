@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: vancouver-the-naam
-srcHash: '9de5618b46d1'
+srcHash: '015f929eb8ca'
 title: 'The Naam: dónde comer en Vancouver (4.3★)'
 description: 'En el barrio de Kitsilano, en el 2724 W 4th Ave de Vancouver, The Naam es un veterano restaurante vegetariano con patio ajardinado, obras de artistas locales en las paredes y música en directo todas las noches. 4.3★ (3,016 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el barrio de Kitsilano, en el 2724 W 4th Ave de Vancouver, The Naam es un veterano restaurante vegetariano con patio ajardinado, obras de artistas locales en las paredes y música en directo todas las noches. Si quiere evitar la cola, vaya entre semana de 11am a 12pm o, el fin de semana, de 9am a 10am. Las horas de mayor afluencia son el almuerzo del fin de semana, de 12pm a 1pm, y la larga franja de 2pm a 10pm, así que conviene evitarlas.
@@ -37,7 +37,7 @@ Como la carta cambia con el tiempo, échele un vistazo a la vigente al sentarse.
 
 ## Arte en las paredes y música al caer la noche
 
-La propuesta de The Naam se resume fácilmente: un local informal con arte local, patio ajardinado y música en directo cada noche. Dentro hay mesas de madera y paredes cubiertas de obras de artistas de la zona, de modo que el ambiente recuerda más al salón de una casa del barrio que a un comedor.
+The Naam es un local informal con arte local, patio ajardinado y música en directo cada noche. Dentro hay mesas de madera y paredes cubiertas de obras de artistas de la zona, de modo que el ambiente recuerda más al salón de una casa del barrio que a un comedor.
 
 En los meses cálidos, la gente se dirige al patio ajardinado de la parte trasera. Y luego está la música de cada noche: cuente más bien con un guitarrista en solitario o un pequeño grupo acústico que con una banda completa. Si se deja llevar, la cena puede convertirse en una velada tranquila.
 

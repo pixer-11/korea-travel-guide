@@ -1,21 +1,21 @@
 ---
 lang: es
 slug: vancouver-vandusen-botanical-garden
-srcHash: '96ae05defccc'
+srcHash: '4b9c289108c9'
 title: 'Jardín Botánico VanDusen: guía de viaje de Vancouver (4.7★)'
 description: El Jardín Botánico VanDusen se encuentra en 5251 Oak St, en el barrio de Shaughnessy (Vancouver). Queda a unos 15–20 minutos a pie de la estación Oakridge–41st Avenue de la Canada Line, y el autobús de Oak Street para justo al lado. Tiene una valoración de 4.7★ (13,989 reseñas); aquí encontrará opiniones de visitantes, horarios y consejos.
-quickAnswer: El Jardín Botánico VanDusen se encuentra en 5251 Oak St, en el barrio de Shaughnessy (Vancouver). Se llega en unos 15–20 minutos a pie desde la estación Oakridge–41st Avenue de la Canada Line, aunque el autobús de Oak Street para justo al lado. Abre todos los días de 10am a 2pm. Lo más tranquilo suele ser ir entre semana de 10am a 11am. Conviene evitar los fines de semana entre las 11am y las 2pm, cuando se registra la mayor afluencia.
+quickAnswer: El Jardín Botánico VanDusen se encuentra en 5251 Oak St, en el barrio de Shaughnessy (Vancouver). Se llega en unos 15–20 minutos a pie desde la estación Oakridge–41st Avenue de la Canada Line, aunque el autobús de Oak Street para justo al lado. Desde mediados de noviembre hasta finales de diciembre solo abre de 10am a 2pm, pero de marzo a octubre abre a las 9am y cierra entre las 5pm y las 7pm. Lo más tranquilo suele ser ir entre semana antes de las 11am.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Jardín Botánico VanDusen?
-    a: Lo habitual es que haya más calma entre semana, de 10am a 11am. Los fines de semana, la franja más concurrida va de 11am a 2pm. Si solo puede ir un sábado o un domingo, procure llegar a las 10am, justo cuando abren.
+    a: Lo habitual es que haya más calma entre semana, antes de las 11am. Los fines de semana, la franja más concurrida va de 11am a 2pm. Si solo puede ir un sábado o un domingo, procure llegar justo cuando abren.
   - q: ¿Qué horario tiene VanDusen?
-    a: Según Google, abre todos los días de 10am a 2pm. Sin embargo, el horario cambia a lo largo del año, y el Festival de las Luces tiene su propio calendario nocturno. Consulte el horario de este mes en la web oficial de VanDusen.
+    a: El horario varía según la estación. Desde mediados de noviembre hasta finales de diciembre, el jardín abre de 10am a 2pm, y en enero y febrero, de 10am a 3:30pm. De marzo a octubre abre a las 9am y cierra entre las 5pm y las 7pm. En verano es cuando más tarde cierra. La última entrada es 30 minutos antes del cierre y el jardín permanece cerrado el 25 de diciembre. El Festival de las Luces tiene su propio horario nocturno.
   - q: ¿Cómo se llega a VanDusen sin coche?
     a: El autobús 17 Oak tiene una parada muy cerca de la entrada, en 5251 Oak St. Otra opción es tomar la Canada Line hasta Oakridge–41st Avenue y caminar unos 15–20 minutos en dirección oeste y luego norte.
   - q: ¿Cuánto tiempo hay que dedicar a VanDusen?
-    a: Calcule entre dos y tres horas. Con las cuatro horas que abre actualmente, le da tiempo a hacer el circuito principal, recorrer el laberinto isabelino de setos y hacer una pausa en la cafetería.
+    a: Calcule entre dos y tres horas. Con ese tiempo le basta para hacer el circuito principal, recorrer el laberinto isabelino de setos y hacer una pausa en la cafetería, incluso con el horario reducido de invierno.
   - q: ¿Qué más hay cerca?
-    a: Queen Elizabeth Park y el Bloedel Conservatory quedan a poca distancia a pie hacia el este por la 33rd Avenue. Como VanDusen cierra temprano, conviene visitarlo primero.
+    a: Queen Elizabeth Park y el Bloedel Conservatory quedan a poca distancia a pie hacia el este por la 33rd Avenue. En invierno, como VanDusen cierra temprano, conviene visitarlo primero.
 ---
 
 ## Veintidós hectáreas sobre un antiguo campo de golf
@@ -24,11 +24,11 @@ Estos terrenos no siempre fueron un jardín. Antes formaban parte del campo de g
 
 Hoy ocupa unas 22 hectáreas en la esquina de Oak Street con West 37th Avenue. Las plantaciones se agrupan por regiones y temas, de modo que en un solo recorrido y en pocos minutos se pasa de los rododendros del Himalaya a un bosquecillo de especies autóctonas del Pacífico Noroeste. Las flores y las instalaciones artísticas cambian a lo largo del año, y se puede comer en el propio jardín.
 
-## Cómo aprovechar un horario de cuatro horas
+## Días cortos en invierno y largos en verano
 
-El horario condiciona toda la visita. Google indica que el jardín abre de 10am a 2pm todos los días de la semana. El margen es corto y suele corresponder a los meses de menos luz, así que el horario varía a lo largo del año. Antes de salir, consulte en la web oficial de VanDusen el horario de este mes.
+El horario condiciona toda la visita. Desde mediados de noviembre hasta finales de diciembre, el jardín solo abre de 10am a 2pm, y en enero y febrero cierra a las 3:30pm. De marzo a octubre abre a las 9am y cierra entre las 5pm y las 7pm. En verano es cuando más tarde cierra. La última entrada es siempre 30 minutos antes del cierre. Las fechas de los cambios de horario varían un poco de un año a otro, así que consulte la web oficial de VanDusen antes de salir.
 
-Con solo cuatro horas por delante, lo mejor es llegar poco después de la apertura. Entre semana, la franja más tranquila es la de 10am a 11am, y además así podrá aprovechar todo el tiempo hasta el cierre. Los fines de semana, intente no llegar después de las 11am, porque desde esa hora hasta el cierre de las 2pm se llenan los senderos, la cafetería y el laberinto.
+Procure llegar cerca de la hora de apertura, sobre todo en invierno. Entre semana, el momento más tranquilo es antes de las 11am, y además así podrá aprovechar todo el tiempo hasta el cierre. Los fines de semana, intente no llegar entre las 11am y las 2pm, cuando se llenan los senderos, la cafetería y el laberinto.
 
 Para una visita sin prisas bastan dos o tres horas. Así le dará tiempo a hacer el circuito principal, pasar por el laberinto y tomar un café. Aun así le quedará tiempo para desviarse hacia lo que esté en flor esa semana.
 
@@ -58,11 +58,11 @@ Llegar sin coche es muy sencillo. El jardín está en 5251 Oak St, en la acera o
 - **SkyTrain:** tome la Canada Line hasta Oakridge–41st Avenue. Desde allí hay unos 15–20 minutos a pie hacia el oeste y luego hacia el norte por tranquilas calles residenciales.
 - **Coche:** junto a la entrada principal hay un aparcamiento propio. Los fines de semana se llena a mediodía, otro motivo más para llegar temprano.
 
-A poca distancia a pie hacia el este por la 33rd Avenue se encuentra Queen Elizabeth Park, en cuya cima se alza la cúpula del Bloedel Conservatory. Combinar ambas visitas da para una jornada entera entre jardines, pero empiece por VanDusen, que cierra temprano.
+A poca distancia a pie hacia el este por la 33rd Avenue se encuentra Queen Elizabeth Park, en cuya cima se alza la cúpula del Bloedel Conservatory. Combinar ambas visitas da para una jornada entera entre jardines, pero en invierno empiece por VanDusen, que cierra temprano.
 
 ## Cómo recorrer el jardín sin aglomeraciones
 
-Seguir un buen orden facilita mucho la visita. Recoja un plano en la entrada, porque los senderos dan vueltas y se bifurcan, y los carteles indican el nombre de las colecciones, no la dirección. Pregunte en el mostrador de la entrada qué está en flor esa semana. El personal y los voluntarios lo siguen muy de cerca, y es la mejor manera de decidir a qué dedicar sus pocas horas.
+Seguir un buen orden facilita mucho la visita. Recoja un plano en la entrada, porque los senderos dan vueltas y se bifurcan, y los carteles indican el nombre de las colecciones, no la dirección. Pregunte en el mostrador de la entrada qué está en flor esa semana. El personal y los voluntarios lo siguen muy de cerca, y es la mejor manera de decidir a qué dedicar su tiempo.
 
 Algunas costumbres útiles:
 
@@ -75,6 +75,6 @@ Hacer un pícnic en las praderas forma parte de la tradición de los jardines de
 
 ## Dónde comer en el jardín
 
-Cerca de la entrada hay dos opciones. La cafetería informal sirve café, sopa y algo rápido, y el restaurante de alta cocina permite sentarse a comer con calma. Como el jardín cierra a las 2pm, lo más práctico es la cafetería. Coma temprano o al terminar el recorrido para no desperdiciar en una mesa la tranquila franja de las 10am.
+Cerca de la entrada hay dos opciones. La cafetería informal sirve café, sopa y algo rápido, y el restaurante de alta cocina permite sentarse a comer con calma. Cuando el jardín cierra a las 2pm, lo más práctico es la cafetería. Coma al terminar el recorrido para no pasar sentado a la mesa la primera hora, cuando el jardín aún está tranquilo.
 
 Si prefiere el restaurante, reserve con antelación y compruebe que su horario de servicio le encaje, ya que puede no coincidir con el del jardín. Para tener más opciones después de la visita, Oakridge y las tiendas de Cambie Street quedan al este, a un corto trayecto en autobús o a pie.

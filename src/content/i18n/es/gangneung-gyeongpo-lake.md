@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: gangneung-gyeongpo-lake
-srcHash: '010d1c405d92'
+srcHash: 'de562b91503f'
 title: 'Lago Gyeongpo: guía de viaje de Gangneung'
 description: En la costa este de Gangneung, el lago Gyeongpo es una laguna poco profunda ideal para ver el amanecer o el atardecer sobre el agua, con una ruta plana de unos 4,3 km para caminar o pedalear alrededor de sus orillas.
 quickAnswer: En la costa este de Gangneung, el lago Gyeongpo es una laguna poco profunda ideal para ver el amanecer o el atardecer sobre el agua, con una ruta plana de unos 4,3 km para caminar o pedalear alrededor de sus orillas. Conviene reservar entre 1,5 y 2 horas para completar el circuito y detenerse en el Pabellón Gyeongpodae y el pinar junto al lago; se puede combinar con la cercana Playa Gyeongpo para una salida de medio día. Recorrer el perímetro es gratuito, se llega fácilmente en autobús urbano desde la Estación de Gangneung, y las mejores épocas son la primavera (cerezos en flor) y el otoño (aves migratorias).
@@ -20,13 +20,13 @@ faq:
 
 ## Por qué ir
 
-Separado del Mar del Este por una estrecha franja de arena, el lago Gyeongpo es una laguna somera de aguas salobres y uno de los paisajes emblemáticos de Gangneung, el tipo de lugar que antiguas pinturas y poemas tomaban como tema. En los meses más fríos el lago atrae aves migratorias, y sus orillas planas, bordeadas de pinos, jardines florales y un sendero pavimentado, lo convierten en uno de los lagos más fáciles de recorrer por completo en toda Corea.
+Separado del Mar del Este por una estrecha franja de arena, el lago Gyeongpo es una laguna somera de aguas salobres y uno de los paisajes emblemáticos de Gangneung. Es de esos lugares que inspiraron pinturas y poemas de antaño. En los meses más fríos el lago atrae aves migratorias, y sus orillas planas, bordeadas de pinos, jardines florales y un sendero pavimentado, lo convierten en uno de los lagos más fáciles de recorrer por completo en toda Corea.
 
 Con una calificación de 4.4 sobre casi 600 reseñas, se trata de una parada confiable y muy apreciada, no de un desvío desconocido: hay que contar con la presencia de otros visitantes, sobre todo al atardecer.
 
 ## Cómo llegar
 
-El lago Gyeongpo se encuentra en el barrio de Jeo-dong, unos 6 km al noreste de la Estación de Gangneung (terminal del KTX desde que la línea abrió en 2018). Desde la estación, los autobuses urbanos (líneas como la 202, la 300 o la 302 han cubierto históricamente la zona de Gyeongpo, aunque conviene confirmar la ruta vigente en la estación o con el taxista, ya que la numeración cambia de vez en cuando) tardan entre 20 y 25 minutos.
+El lago Gyeongpo se encuentra en el barrio de Jeo-dong, unos 6 km al noreste de la Estación de Gangneung (terminal del KTX desde que la línea abrió en 2018). Desde la estación, los autobuses urbanos tardan entre 20 y 25 minutos. Las líneas 202, 300 y 302 han cubierto la zona de Gyeongpo, pero la numeración cambia de vez en cuando, así que conviene confirmarla en la estación.
 
 Un taxi demora unos 15 minutos y resulta lo bastante económico como para que los grupos prefieran compartirlo antes que esperar el autobús.
 
@@ -40,7 +40,7 @@ Cerca de allí, los sitios conmemorativos de Heojun y Heo Nanseolheon, junto con
 
 ## Cuándo ir
 
-El amanecer y el atardecer son los momentos más destacados: las aguas planas y abiertas del lago reflejan especialmente bien los colores del ocaso, y el consenso entre quienes escriben sobre este lugar apunta sobre todo a las vistas del atardecer. La mañana temprana (antes de las 8:00) es el momento más tranquilo, ideal para observar aves y tomar fotos sin multitudes.
+Los mejores momentos son el amanecer y, sobre todo, el atardecer, porque la superficie tranquila y despejada del lago refleja especialmente bien los colores del ocaso. La mañana temprana (antes de las 8:00) es el momento más tranquilo, ideal para observar aves y tomar fotos sin multitudes.
 
 La temporada de cerezos en flor (fines de marzo a principios de abril) y los días frescos de octubre y noviembre (temporada de aves migratorias y follaje otoñal) son las dos ventanas de mayor afluencia; el verano es verde y agradable, pero más concurrido debido al turismo de playa cercano.
 

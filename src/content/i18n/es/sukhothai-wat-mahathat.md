@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: sukhothai-wat-mahathat
-srcHash: '5d59e7285d3f'
+srcHash: '91d7be5a1b98'
 title: 'Wat Mahathat: guía de viaje de Sukhothai (4.8★)'
 description: En el Viejo Sukhothai (Mueang Kao), a unos 12 km al oeste de la ciudad moderna, se alza Wat Mahathat, el mayor templo de la Zona Central del Parque Histórico de Sukhothai. Con una valoración de 4.8★ (3,847 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
-quickAnswer: Wat Mahathat es el mayor templo de la Zona Central del Parque Histórico de Sukhothai y se encuentra en el Viejo Sukhothai (Mueang Kao), a unos 12 km al oeste de la ciudad moderna. Para recorrer solo las ruinas bastan de 1 a 1.5 horas. Conviene llevar ropa que cubra hombros y rodillas y consultar el horario vigente del parque antes de ir, ya que el que figura en Google no siempre coincide con el de cada temporada.
+quickAnswer: Wat Mahathat es el mayor templo de la Zona Central del Parque Histórico de Sukhothai y se encuentra en el Viejo Sukhothai (Mueang Kao), a unos 12 km al oeste de la ciudad moderna. Para recorrer solo las ruinas bastan de 1 a 1.5 horas. Conviene llevar ropa que cubra hombros y rodillas y llegar temprano, pues las ruinas abren todos los días a las 6:30am, antes de que apriete el calor.
 faq:
   - q: ¿Cómo se llega a Wat Mahathat desde la ciudad nueva de Sukhothai?
     a: Los songthaews azules recorren la carretera que lleva hacia el oeste, hasta el Viejo Sukhothai (Mueang Kao), situado a unos 12 km. Los conductores paran cerca de la entrada de la Zona Central del Parque Histórico de Sukhothai, y desde allí Wat Mahathat queda a pocos minutos a pie o en bicicleta.
   - q: ¿Cuánto tiempo conviene dedicar a Wat Mahathat?
     a: El templo en sí requiere de 1 a 1.5 horas. Si además desea recorrer en bicicleta el resto de la Zona Central y visitar el Museo Nacional Ramkhamhaeng, reserve media jornada.
   - q: ¿Cuál es el horario de apertura?
-    a: Según Google, abre todos los días de 9:30am a medianoche. No obstante, el horario de los parques históricos varía según la temporada y los eventos, así que antes de ir consulte la información oficial del parque o del Departamento de Bellas Artes correspondiente al mes en curso.
+    a: Las ruinas abren todos los días a las 6:30am. Cierran a las 7:30pm, salvo los sábados, cuando cierran a las 9pm. El horario puede cambiar si hay eventos, así que, si va a desplazarse expresamente para visitarlas, consulte antes la página del Departamento de Bellas Artes.
   - q: ¿Qué ropa conviene llevar?
     a: Al tratarse de un lugar de culto en activo, la ropa debe cubrir hombros y rodillas. Lleve también sombrero y agua, porque los céspedes y las plataformas de laterita apenas ofrecen sombra.
   - q: ¿Merece la pena visitarlo durante el Loy Krathong?
@@ -37,13 +37,13 @@ En el siglo XIX, el buda de bronce original, el Phra Si Sakyamuni, se trasladó 
 
 ## Hacia Mueang Kao
 
-No espere un paseo corto si se aloja en la ciudad: el Sukhothai moderno, donde se concentran la mayoría de las casas de huéspedes y la terminal de autobuses, queda a unos 12 km al este del parque histórico. Por la carretera que une ambos puntos circulan songthaews azules (camionetas compartidas), que le dejarán cerca de la puerta de la Zona Central.
+Si se aloja en la ciudad, no cuente con llegar a pie a las ruinas. El Sukhothai moderno, donde se concentran la mayoría de las casas de huéspedes y la terminal de autobuses, queda a unos 12 km al este del parque histórico. Por la carretera que une ambos puntos circulan songthaews azules (camionetas compartidas), que le dejarán cerca de la puerta de la Zona Central.
 
 A lo largo de la carretera, frente a la entrada del parque, se suceden los locales de alquiler de bicicletas. La bicicleta es el medio habitual para enlazar Wat Mahathat con los templos más alejados. La Zona Central es llana y está asfaltada, y como Wat Mahathat queda cerca de la entrada, llegará en pocos minutos tras comprar la entrada. En la puerta se indican los precios de la entrada y del alquiler de bicicletas.
 
 ## Cuándo ir
 
-Según Google, el recinto abre todos los días de 9:30am a medianoche. Sin embargo, los parques históricos de Tailandia modifican su horario según la temporada y los eventos, de modo que conviene consultar en el Departamento de Bellas Artes o en los canales oficiales del parque el horario de este mes.
+Las ruinas abren todos los días a las 6:30am y cierran a las 7:30pm, salvo los sábados, cuando cierran a las 9pm. El horario puede cambiar si hay eventos, así que, si va a desplazarse expresamente para visitarlas, consulte antes los canales oficiales del Departamento de Bellas Artes.
 
 El momento ideal depende del calor y de la luz. Al mediodía, el sol reverbera con fuerza sobre la laterita clara, y en los céspedes escasea la sombra. Si llega poco después de la apertura o deja la visita para última hora de la tarde, el paseo resultará más llevadero y las sombras sobre el estuco serán más largas. Cuando el agua está en calma, los estanques que rodean el templo reflejan los chedis.
 

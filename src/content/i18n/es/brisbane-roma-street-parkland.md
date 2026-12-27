@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: brisbane-roma-street-parkland
-srcHash: '4febb167ded6'
+srcHash: 'd03e92e1a8d2'
 title: 'Roma Street Parkland: guía de viaje de Brisbane (4.7★)'
 description: 'En el límite norte del centro de Brisbane, a pocos pasos de la estación de Roma Street, se extiende Roma Street Parkland, un gran jardín subtropical de acceso gratuito. 4.7★ (11,004 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En el límite norte del centro de Brisbane, a pocos pasos de la estación de Roma Street, se extiende Roma Street Parkland, un gran jardín subtropical de acceso gratuito. Según Google, abre las 24 horas, aunque los jardines se disfrutan mucho más con luz de día. Los fines de semana, entre las 9am y las 9pm, se concentra la mayor afluencia, así que conviene ir entre semana si prefiere recorrer los senderos con tranquilidad.
+quickAnswer: En el límite norte del centro de Brisbane, a pocos pasos de la estación de Roma Street, se extiende Roma Street Parkland, un gran jardín subtropical de acceso gratuito. La zona principal del parque nunca cierra, pero el Spectacle Garden y el Rainforest Walk solo abren del amanecer al anochecer. Los fines de semana, entre las 9am y las 9pm, se concentra la mayor afluencia, así que conviene ir entre semana si prefiere recorrer los senderos con tranquilidad.
 faq:
   - q: ¿Cómo se llega a Roma Street Parkland?
     a: Lo más sencillo es tomar el tren hasta la estación de Roma Street, que está justo al lado del parque. Allí paran tanto los trenes de la red urbana de Queensland Rail (City network) como el Airtrain procedente del aeropuerto de Brisbane. También puede subir a pie desde Queen Street Mall en unos 10–15 minutos.
   - q: ¿Cuándo hay más gente en Roma Street Parkland?
     a: La mayor afluencia se registra los fines de semana, de 9am a 9pm. Entre semana encontrará senderos más tranquilos y le resultará fácil conseguir una barbacoa o un rincón con sombra.
   - q: ¿Roma Street Parkland abre de noche?
-    a: Según Google, permanece abierto las 24 horas todos los días. Ahora bien, el gran atractivo son los jardines, y la vegetación se aprecia mejor con luz natural.
+    a: La zona principal del parque abre las 24 horas del día. El Spectacle Garden y el Rainforest Walk solo abren del amanecer al anochecer, así que venga de día para disfrutar de la vegetación.
   - q: ¿Cuánto tiempo conviene dedicar a Roma Street Parkland?
     a: Para recorrer el Spectacle Garden, Fern Gully y el lago calcule entre 1–2 horas. Si piensa hacer un pícnic o una barbacoa, reserve más tiempo.
   - q: ¿Se puede hacer una barbacoa o un pícnic?
@@ -48,7 +48,7 @@ A pie, desde Queen Street Mall hasta las entradas inferiores del parque se tarda
 
 La franja de mayor afluencia corresponde a los fines de semana, de 9am a 9pm, es decir, prácticamente todo el sábado y el domingo. Si puede, elija un día laborable. Es en fin de semana cuando las barbacoas se llenan, los grupos de cumpleaños ocupan el césped y la zona infantil se vuelve ruidosa.
 
-Según Google, el parque abre las 24 horas, todos los días de la semana. Aun así, el motivo de la visita es la vegetación, y esta luce mejor de día. Los veranos de Brisbane son calurosos y húmedos. En los meses más cálidos, las tramos en cuesta se llevan mejor por la mañana o a última hora de la tarde. Para dar una vuelta completa calcule entre 1–2 horas, o algo más si trae la comida.
+La zona principal del parque abre las 24 horas del día. Ahora bien, el gran atractivo es la vegetación, y el Spectacle Garden y el Rainforest Walk solo abren del amanecer al anochecer. Los veranos de Brisbane son calurosos y húmedos. En los meses más cálidos, las tramos en cuesta se llevan mejor por la mañana o a última hora de la tarde. Para dar una vuelta completa calcule entre 1–2 horas, o algo más si trae la comida.
 
 ## Disfrutar del parque como un habitante de Brisbane
 

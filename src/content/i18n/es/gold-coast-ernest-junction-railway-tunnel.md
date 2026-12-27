@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: gold-coast-ernest-junction-railway-tunnel
-srcHash: 'ab2c5e798b9d'
+srcHash: '02ea1e358081'
 title: 'Túnel ferroviario de Ernest Junction: guía de viaje de la Gold Coast'
 description: El túnel ferroviario de Ernest Junction se encuentra junto a Ashmore Road, en Molendinar (Gold Coast), a pocos minutos en coche de Southport hacia el interior.
-quickAnswer: El túnel ferroviario de Ernest Junction se encuentra junto a Ashmore Road, en Molendinar (Gold Coast), a pocos minutos en coche de Southport hacia el interior. Es un tramo protegido como patrimonio de la antigua línea ferroviaria de la Costa Sur, clausurada en 1964. Según Google, el lugar está abierto las 24 horas, pero conviene ir de día, reservar entre 30 y 45 minutos para la visita y llevar un calzado al que no le afecte el barro.
+quickAnswer: El túnel ferroviario de Ernest Junction se encuentra junto a Ashmore Road, en Molendinar (Gold Coast), a pocos minutos en coche de Southport hacia el interior. Es un tramo protegido como patrimonio de la antigua línea ferroviaria de la Costa Sur, clausurada en 1964. El lugar está abierto las 24 horas, pero conviene ir de día, reservar entre 30 y 45 minutos para la visita y llevar un calzado al que no le afecte el barro.
 faq:
   - q: ¿Dónde se encuentra exactamente el túnel ferroviario de Ernest Junction?
     a: En 797 Ashmore Rd, Molendinar QLD 4214, a pocos minutos en coche de Southport hacia el interior, en la Gold Coast. Introduzca la dirección completa en su aplicación de mapas, ya que desde la carretera el lugar pasa fácilmente desapercibido.
   - q: ¿Se puede llegar en transporte público?
     a: No directamente. El tren ligero G:link llega a Southport y a Griffith University, y el último tramo puede cubrirse en autobús local o en VTC. Antes de salir, consulte las líneas de autobús vigentes en la web de Translink.
   - q: ¿Se puede visitar de noche?
-    a: Google indica que está abierto las 24 horas porque no hay ninguna puerta, pero es mejor ir de día. El terreno es irregular y suele estar mojado, y Ashmore Road tiene mucho tráfico.
+    a: No hay puerta de acceso, así que puede entrar a cualquier hora, pero es mejor ir de día. El terreno es irregular y suele estar mojado, y Ashmore Road tiene mucho tráfico.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Entre 30 y 45 minutos bastan para ver la boca del túnel y la trinchera. Puede combinar la visita con Southport o con los parques del Broadwater, muy cerca.
   - q: ¿Se puede atravesar el túnel a pie?
@@ -22,7 +22,7 @@ faq:
 
 Junto a una carretera de las afueras, entre la maleza, asoma una boca de ladrillo y tierra. Es el túnel ferroviario de Ernest Junction (Ernest Junction Railway Tunnel), situado en 797 Ashmore Rd, Molendinar. Por delante pasan decenas de coches cada minuto y casi ninguno reduce la velocidad.
 
-El túnel es un vestigio del ferrocarril de la Costa Sur. Por esa línea circulaban antaño los trenes que bajaban de Brisbane a Southport y continuaban hacia el Tweed, hasta que el gobierno de Queensland la clausuró en 1964. Se levantaron los raíles y casi todo el trazado acabó sepultado bajo carreteras y viviendas. Este tramo de trinchera y túnel, en cambio, se salvó.
+El túnel es un vestigio del ferrocarril de la Costa Sur. Por esa línea circulaban antaño trenes de Brisbane a Southport y, por un ramal aparte, hacia el Tweed, hasta que el gobierno de Queensland la clausuró en 1964. Se levantaron los raíles y casi todo el trazado acabó sepultado bajo carreteras y viviendas. Este tramo de trinchera y túnel, en cambio, se salvó.
 
 No espere un museo, sino una construcción. Aquí no hay taquilla, ni tienda de recuerdos, ni visitas guiadas. Lo que encontrará es una obra de ingeniería protegida como patrimonio, a la que se llega tras un breve paseo.
 
@@ -40,7 +40,7 @@ Hoy la vegetación ha recuperado la trinchera de acceso, por lo que el túnel pa
 
 ## Cómo llegar a Molendinar
 
-Necesitará coche o un servicio de VTC. Molendinar es una zona de industria ligera y barrios residenciales, a pocos minutos en coche de Southport hacia el interior y cerca de Ashmore y Parkwood. Como Ashmore Road es una arteria principal, introduzca el número exacto de la calle en su aplicación de mapas. Si se limita a buscar el barrio, pasará de largo sin verlo.
+Lo más fácil es llegar en coche o en un VTC. Molendinar es una zona de industria ligera y barrios residenciales, a pocos minutos en coche de Southport hacia el interior y cerca de Ashmore y Parkwood. Como Ashmore Road es una arteria principal, introduzca el número exacto de la calle en su aplicación de mapas. Si se limita a buscar el barrio, pasará de largo sin verlo.
 
 El transporte público le dejará cerca, aunque no en la puerta. El tren ligero G:link llega hasta Griffith University y Southport; desde allí, un autobús local o un VTC cubren el resto del trayecto. Antes de confiar en el autobús, consulte las líneas vigentes en la web de Translink.
 
@@ -48,7 +48,7 @@ No hay un aparcamiento propiamente dicho. Estacione donde sea legal y seguro, le
 
 ## Luz, barro y el interior de una colina
 
-Que Google indique que el lugar está abierto las 24 horas significa sencillamente que no hay horario de cierre. Eso no convierte la medianoche en buena idea. Vaya a plena luz del día, cuando usted pueda ver el suelo y los conductores puedan verle a usted.
+No hay puerta de acceso, así que tampoco hay horario de apertura. Eso no convierte la medianoche en buena idea. Vaya a plena luz del día, cuando usted pueda ver el suelo y los conductores puedan verle a usted.
 
 Un túnel en desuso acumula agua. Tras las tormentas estivales de la Gold Coast, tanto el suelo como el acceso pueden llenarse de charcos y de arcilla resbaladiza. Lleve consigo:
 

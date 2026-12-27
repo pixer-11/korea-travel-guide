@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cancun-yamil-lu-um
-srcHash: '597e5b2b6e42'
+srcHash: '9ec4dfbdaa2f'
 title: 'Yamil Lu''um: guía de viaje de Cancún (4.6★)'
 description: 'En la Zona Hotelera de Cancún, sobre una pequeña loma frente al mar en el Km 12.5 del Blvd. Kukulcán, se encuentra Yamil Lu''um, un modesto conjunto de templos mayas del siglo XIII. 4.6★ (331 reseñas): opiniones de los visitantes, horario y consejos.'
 quickAnswer: En la Zona Hotelera de Cancún, sobre una pequeña loma frente al mar en el Km 12.5 del Blvd. Kukulcán, se encuentra Yamil Lu'um, un modesto conjunto de templos mayas del siglo XIII. Pocas ruinas de Cancún son tan tranquilas como esta. La mayoría de los visitantes llega caminando por la arena, y con 20 a 30 minutos basta para recorrerla. Conviene ir de día, mejor por la mañana, y completar la visita con el Museo Maya y San Miguelito, situados unos kilómetros más al sur.
@@ -13,12 +13,12 @@ faq:
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: Entre 20 y 30 minutos. Como el sitio solo cuenta con dos templos pequeños, la mayoría de la gente lo combina con el Museo Maya, San Miguelito y El Rey, más al sur.
   - q: ¿Cuál es el mejor momento para visitarlo?
-    a: De día y, a ser posible, por la mañana. Aunque Google indica que abre las 24 horas, el lugar carece de iluminación, y a primera hora la arena está más fresca. Hacia el mediodía apenas queda sombra.
+    a: De día y, a ser posible, por la mañana. El lugar está abierto de día y de noche, pero carece de iluminación y por la mañana la arena está más fresca. Hacia el mediodía apenas queda sombra.
   - q: ¿Se puede subir a los templos?
     a: No, porque son estructuras arqueológicas protegidas. Obsérvelas y fotografíelas desde los senderos, sin trepar ni sentarse sobre la piedra.
 ---
 
-## Un templo entre las torres
+## Dos pequeños templos entre las torres
 
 Sobre una colina baja asomada al Caribe se alza Yamil Lu'um. A ambos lados se suceden las torres hoteleras de la Zona Hotelera de Cancún, junto a las cuales la ruina parece diminuta. Los restos de piedra datan aproximadamente del siglo XIII. Los levantaron los mayas de la costa cuando esta franja de arena, mucho antes de llenarse de hoteles, era una ruta de comercio y navegación.
 
@@ -32,7 +32,7 @@ La dirección es Blvd. Kukulcán Km 12.5. En la Zona Hotelera, todas las direcci
 - **A pie:** la mayoría de los visitantes llega por la playa. Los templos se encuentran en la línea de dunas, así que busque con la mirada la elevación que hay entre los hoteles.
 - **En taxi:** diga «Kilómetro doce y medio, Yamil Lu'um». Muchos taxistas ubican el lugar mejor por el kilómetro que por el nombre.
 
-El sitio está flanqueado por complejos hoteleros, motivo por el cual se suele acceder por la playa y no desde la avenida. Según Google, abre las 24 horas, pero se trata de una ruina al aire libre sin iluminación. Vaya de día para apreciar bien la piedra y pisar terreno seguro.
+El sitio está flanqueado por complejos hoteleros, motivo por el cual se suele acceder por la playa y no desde la avenida. Está abierto a todas horas, pero se trata de una ruina al aire libre sin iluminación. Vaya de día para apreciar bien la piedra y pisar terreno seguro.
 
 ## Pequeño, sin prisas y tranquilo
 

@@ -67,13 +67,14 @@ faq:
   - q: How do I get to Stubbs Road Lookout by public transport?
     a: Take Citybus route 15, which runs between Central and the Peak along Stubbs Road, and pay with an Octopus card. A taxi from Wan Chai or Causeway Bay is quicker, and fit walkers can climb up from Bowen Road.
   - q: Can I visit at night?
-    a: Yes. Google lists it as open 24 hours, and after dark you can see the lit skylines of Wan Chai, Causeway Bay and Kowloon. During the racing season you'll also see the floodlit Happy Valley Racecourse.
+    a: Yes. It's open day and night, and after dark you can see the lit skylines of Wan Chai, Causeway Bay and Kowloon. During the racing season you'll also see the floodlit Happy Valley Racecourse.
   - q: How long should I spend there?
     a: Most people spend 20–30 minutes at the railing. Allow longer if you're photographing dusk, or if you're combining the stop with a walk along Bowen Road or up to Wan Chai Gap.
   - q: Are there facilities at the lookout?
     a: No. There are no toilets, bins or places to buy food or drink, so bring water and take your rubbish away with you.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A railing above Happy Valley
@@ -94,7 +95,7 @@ Plan on 20–30 minutes at the railing. Stay longer if you're photographing the 
 
 ## When the view works best
 
-Google lists it as open 24 hours, but this is a public roadside spot rather than a staffed attraction. The calmest times are usually 7am–8am on weekdays, and 7am–9am or 8pm–9pm at weekends. Early morning gives you flat light on the harbour and the railing more or less to yourself.
+You can stop here at any hour, because it's a public roadside spot rather than a staffed attraction. The calmest times are usually 7am–8am on weekdays, and 7am–9am or 8pm–9pm at weekends. Early morning gives you flat light on the harbour and the railing more or less to yourself.
 
 Try not to come on a weekend between 1pm and 7pm. That's when it's typically busiest, and the narrow platform fills up quickly. At night the towers of Wan Chai and Kowloon light up. During the racing season, the floodlit track at Happy Valley is a bright green oval in the middle of the view.
 
@@ -104,7 +105,7 @@ Haze is the biggest risk. On a murky day the Kowloon hills disappear completely,
 
 The edge of the road is the hazard here, and people who know the spot treat it carefully:
 
-- **Stay behind the railing side.** Never step onto the road for a wider angle. Buses and taxis come round the bend with very little warning.
+- **Stay behind the railing.** Never step onto the road for a wider angle. Buses and taxis come round the bend with very little warning.
 - **Set up compactly.** If you bring a tripod, keep the legs tucked in so the walkway stays clear for joggers. Plenty of local runners use Stubbs Road on their routes.
 - **Bring what you need.** There are no toilets, drinks or bins at the platform, so carry your rubbish back down with you.
 - **Get your ride sorted before you leave the city.** Taxis rarely cruise past empty up here. Either know when the next route 15 bus is due or go on foot.

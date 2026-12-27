@@ -64,7 +64,7 @@ updatedDate: '2026-12-27'
 
 ## A zoo for a steppe city
 
-Karaganda is a mining city in the middle of the Kazakh steppe, and its zoo is one of the places families head on a day off. It is well known across the city and draws a steady local crowd. It is consistently well rated, with several thousand reviews on Google.
+Karaganda is a mining city in the middle of the Kazakh steppe, and its zoo is one of the places families head on a day off. It is well known across the city and draws a steady local crowd. Visitors rate it consistently well.
 
 Expect an outdoor walking circuit between enclosures, so the weather decides the visit. Central Kazakhstan has long, hard winters and hot, dry summers. Late spring and early autumn are the easiest months to be outside for a couple of hours.
 

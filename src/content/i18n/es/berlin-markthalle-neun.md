@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: berlin-markthalle-neun
-srcHash: '14a970b5ad9a'
+srcHash: '91d9329b229d'
 title: 'Markthalle Neun: guía de viaje de Berlín (4.4★)'
 description: En plena Eisenbahnstraße, en el barrio berlinés de Kreuzberg y a cinco minutos a pie de Görlitzer Bahnhof (U1/U3), se alza la Markthalle Neun, un mercado cubierto de ladrillo del siglo XIX lleno de puestos de comida, productores y largas mesas compartidas. Con una valoración de 4.4★ (20,428 reseñas), le contamos qué opinan los visitantes, cuáles son sus horarios y algunos consejos.
 quickAnswer: En plena Eisenbahnstraße, en el barrio berlinés de Kreuzberg y a cinco minutos a pie de Görlitzer Bahnhof (U1/U3), se encuentra la Markthalle Neun, un mercado cubierto de ladrillo del siglo XIX que reúne puestos de comida, productores y largas mesas compartidas. Entre semana el ambiente es tranquilo; los sábados, en cambio, la mayor afluencia se concentra de 11am a 7pm. Abre de lunes a sábado de 8am a 8pm, aunque los jueves alarga el horario hasta las 10pm para recibir al público de la sesión nocturna de comida callejera. Los domingos permanece cerrado.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar la Markthalle Neun?
-    a: Los días laborables son los más sosegados de la semana y la franja más tranquila va de 9am a 8pm, salvo los jueves, cuando el Street Food Thursday empieza a las 5pm. Conviene evitar el sábado entre las 11am y las 7pm, cuando se alcanza el pico de afluencia.
+    a: Entre semana hay menos gente y la hora más tranquila suele ser de 9am a 10am. Los jueves, el mercado empieza a llenarse a las 5pm, cuando comienza el Street Food Thursday. Conviene evitar el sábado entre las 11am y las 7pm, cuando se alcanza el pico de afluencia.
   - q: ¿Abre la Markthalle Neun los domingos?
     a: No, los domingos está cerrada. De lunes a sábado abre de 8am a 8pm, y los jueves hasta las 10pm.
   - q: ¿Cuál es la estación de U-Bahn más cercana?
@@ -26,7 +26,7 @@ Hoy sigue cumpliendo la función para la que se concibió, pues la gente acude a
 
 El edificio, de 1891, formaba parte de un programa municipal que pretendía sacar el comercio de alimentos de la calle y trasladarlo a recintos cubiertos. A lo largo del siglo siguiente, la mayoría de aquellas naves cerraron o cambiaron de uso. Esta llegó a la década de 2000 en un estado deteriorado y con buena parte de su superficie ocupada por comercios de saldo.
 
-En 2011, una iniciativa vecinal se hizo cargo de ella y la reorganizó en torno a productores regionales, negocios gastronómicos independientes y eventos. Esa trayectoria explica la variedad que ofrece hoy. En algunos puestos se venden alimentos para llevar a casa; en otros, almuerzos que se comen de pie. La descripción que encontrará en todas partes es fiel a la realidad: vendedores de comida internacional, tiendas y, de vez en cuando, actividades para el vecindario, todo bajo el mismo techo.
+En 2011, una iniciativa vecinal se hizo cargo de ella y la reorganizó en torno a productores regionales, negocios gastronómicos independientes y eventos. Esa trayectoria explica la variedad que ofrece hoy. En algunos puestos se venden alimentos para llevar a casa; en otros, almuerzos que se comen de pie. Bajo el mismo techo se reúnen vendedores de comida de todo el mundo y tiendas, y de vez en cuando se celebran actividades para el vecindario.
 
 ## Cómo llegar a la Eisenbahnstraße
 
@@ -42,7 +42,7 @@ No merece la pena ir en coche. Aparcar en las calles del barrio es complicado y 
 
 El mercado abre de lunes a sábado de 8am a 8pm, con horario ampliado hasta las 10pm los jueves. **Los domingos permanece cerrado**, algo que pilla desprevenidos a muchos visitantes de fin de semana.
 
-Entre semana, la franja más tranquila va de 9am a 8pm, salvo los jueves. Los jueves, procure llegar antes de que empiece la sesión de comida callejera a las 5pm. El inconveniente es el sábado. Procure no llegar entre las 11am y las 7pm, cuando los pasillos se abarrotan y encontrar mesa se vuelve difícil. Si solo dispone del sábado, acuda a las 10am, cuando abre el principal mercado de productores, antes de que los pasillos se llenen a las 11am. El mercado de productores termina a las 6pm.
+Los días laborables son los más tranquilos y la hora de menor afluencia suele ser de 9am a 10am. Los jueves, procure llegar antes de que empiece la sesión de comida callejera a las 5pm. El inconveniente es el sábado. Procure no llegar entre las 11am y las 7pm, cuando los pasillos se abarrotan y encontrar mesa se vuelve difícil. Si solo dispone del sábado, acuda a las 10am, cuando abre el principal mercado de productores, antes de que los pasillos se llenen a las 11am. El mercado de productores termina a las 6pm.
 
 El jueves merece mención aparte. La apertura prolongada gira en torno a la sesión nocturna de comida callejera que dio fama al mercado. Durante el día reina la calma, pero la noche es animada por definición. Consulte la web oficial para saber qué se ofrece esa semana.
 

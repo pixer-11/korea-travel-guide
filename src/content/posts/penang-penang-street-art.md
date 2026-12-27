@@ -106,7 +106,7 @@ faq:
       are all within walking distance in George Town's old quarter.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-29'
+updatedDate: '2026-12-27'
 ---
 
 ## Paint on Old Shophouse Walls
@@ -115,7 +115,7 @@ Start on Armenian Street (Lebuh Armenian). Two painted children ride a real, rus
 
 His other famous wall is on Ah Quee Street. A painted boy sits on a real motorbike parked against the wall. Elsewhere, black wrought-iron cartoons are fixed to corners across the grid. Each one carries a caption about the street's history: the trades, the nicknames, the clan feuds.
 
-The murals are outdoors and open 24 hours. The Google pin sits at 316 Beach Street, but the works are spread through the whole old quarter. George Town and Melaka were listed together by UNESCO in 2008. Some older murals have faded badly in the tropical sun, and that fading is part of the look now.
+The murals are outdoors and open 24 hours. The map pin sits at 316 Beach Street, but the works are spread through the whole old quarter. George Town and Melaka were listed together by UNESCO in 2008. Some older murals have faded badly in the tropical sun, and that fading is part of the look now.
 
 ## Routing the Walk
 

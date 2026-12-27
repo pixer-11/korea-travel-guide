@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: calgary-wonderland-sculpture
-srcHash: 'b4e41f91c216'
+srcHash: 'e7cbe0c444ea'
 title: 'Escultura Wonderland: guía de viaje de Calgary (4.6★)'
 description: Frente a la torre The Bow, en 110 6 Ave SE, en pleno centro de Calgary, se alza la escultura Wonderland. Con una valoración de 4.6★ (1,321 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: La escultura Wonderland se encuentra en la plaza de la torre The Bow, en 110 6 Ave SE, en el centro de Calgary. Esta cabeza de niña de 12 metros, obra de Jaume Plensa, está hecha de malla de alambre y se expone al aire libre. Figura como abierta las 24 horas, y no hay vallas ni entradas. Los fines de semana, la franja más tranquila es de 7am–11am, mientras que entre las 4pm–11pm se concentra la mayor afluencia.
@@ -22,7 +22,7 @@ faq:
 
 Vista a media manzana de distancia, la cabeza parece maciza. Al pie de un rascacielos de cristal descansa una niña de proporciones colosales, serena y con los ojos cerrados. Pero a medida que uno se acerca, la figura empieza a deshacerse. El rostro es en realidad una retícula de alambre de acero blanco doblado, y a través de sus mejillas se ven la torre, el tráfico y el cielo.
 
-Se trata de *Wonderland*, obra del escultor Jaume Plensa, afincado en Barcelona. Desde 2013 ocupa la plaza de The Bow, la torre de oficinas de forma curva y estructura en diagrid que diseñó el estudio Foster + Partners. La descripción oficial habla de una cabeza de niña de 12 metros hecha con alambre doblado, y es exacta. Lo que no cuenta es hasta qué punto la obra se transforma según la distancia, la luz y la estación del año.
+Se trata de *Wonderland*, obra del escultor Jaume Plensa, afincado en Barcelona. Desde 2013 ocupa la plaza de The Bow, la torre de oficinas de forma curva y estructura en diagrid que diseñó el estudio Foster + Partners. Mide 12 metros de altura y su aspecto cambia mucho según la distancia, la luz y la estación del año.
 
 ## Su ubicación en el centro de Calgary
 

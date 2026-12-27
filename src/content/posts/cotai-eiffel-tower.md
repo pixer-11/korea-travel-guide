@@ -20,41 +20,43 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:MC_%E6%BE%B3%E9%96%80_Macau_%E8%B7%AF%E6%B0%B9%E5%9F%8E_Cotai_%E6%BE%B3%E9%96%80%E5%B7%B4%E9%BB%8E%E4%BA%BA_The_Parisian_Macao_shop_Eiffel_Tower_November_2024_R12S_02.jpg"
 place:
-  id: "ChIJQ2eMjBpwATQRGd4O0nWx6eI"
-  name: "Eiffel Tower"
-  address: "巴黎人酒店, Macao"
+  id: ChIJQ2eMjBpwATQRGd4O0nWx6eI
+  name: Eiffel Tower
+  address: 巴黎人酒店, Macao
   rating: 4.6
   userRatingsTotal: 1534
-  googleMapsUrl: "https://maps.google.com/?cid=16350795041738776089&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=16350795041738776089&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 22.1435751
   lng: 113.56283239999999
-  phone: "+853 8111 2768"
+  phone: +853 8111 2768
   openingHours:
-    - "Monday: 12:00 – 9:15 PM"
-    - "Tuesday: 12:00 – 9:15 PM"
-    - "Wednesday: 12:00 – 9:15 PM"
-    - "Thursday: 12:00 – 9:15 PM"
-    - "Friday: 12:00 – 9:15 PM"
-    - "Saturday: 12:00 – 9:15 PM"
-    - "Sunday: 12:00 – 9:15 PM"
+    - 'Monday: 12:00 – 11:00 PM'
+    - 'Tuesday: 12:00 – 11:00 PM'
+    - 'Wednesday: 12:00 – 11:00 PM'
+    - 'Thursday: 12:00 – 11:00 PM'
+    - 'Friday: 12:00 – 11:00 PM'
+    - 'Saturday: 12:00 – 11:00 PM'
+    - 'Sunday: 12:00 – 11:00 PM'
+  hoursSource: https://www.parisianmacao.com/amenities/eiffel-tower.html
 tags:
   - "cotai"
   - "night view"
-quickAnswer: The Eiffel Tower in Cotai, Macau is the half-scale replica outside The Parisian Macao on the Cotai Strip, with two observation platforms for views across the resort district. It opens 12:00–9:15 PM daily, but hours shift through the year, so check The Parisian's official site first. Go in the late afternoon if you want daylight views and then the tower lit after dark.
+quickAnswer: The Eiffel Tower in Cotai, Macau is the half-scale replica outside The Parisian Macao on the Cotai Strip, with two observation platforms for views across the resort district. The platforms are open 12:00–11:00 PM when the weather allows, with last entry at 10:15 PM. Go in the late afternoon if you want daylight views and then the tower lit after dark.
 faq:
   - q: Where exactly is the Eiffel Tower in Macau?
     a: It stands in front of The Parisian Macao (巴黎人酒店) on the Cotai Strip, across the road from The Venetian Macao. Access to the platforms is from inside the hotel.
   - q: What are the opening hours?
-    a: Google lists 12:00–9:15 PM every day. Hours can change through the year and on holidays, so check The Parisian's official site before you go.
+    a: The platforms are open 12:00–11:00 PM when the weather allows, with last entry at 10:15 PM. The tower is closed from 26 December 2026 to 1 January 2027 while the New Year's Eve countdown is set up, so check The Parisian's official site if you're coming around New Year.
   - q: How do I get there?
     a: Taxis all know The Parisian. Free Sands resort shuttles run from points such as the ferry terminals and the Border Gate area (check current routes on the official site), and the Taipa Line of the light rail has Cotai stations within walking distance.
   - q: How long should I spend at the tower?
     a: About an hour covers finding the entrance, waiting for the lift and time on the platforms. Allow longer if you want to stay through sunset and see the tower lit up.
   - q: Is it worth visiting at night?
-    a: Yes, if you time it well. The tower is lit after dark and the platforms are open until 9:15 PM, so a late-afternoon visit lets you catch daylight views, dusk and the illuminated tower.
+    a: Yes, if you time it well. The tower is lit after dark and the platforms are open until 11:00 PM, so a late-afternoon visit lets you catch daylight views, dusk and the illuminated tower.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## Half the height, every girder
@@ -84,7 +86,7 @@ You won't get the Macau Peninsula skyline or the Ruins of St. Paul's up close. F
 
 The tower changes character once the sun goes down. It is lit after dark, and the bronze lattice turns into a frame of light at the end of the Strip. Many visitors photograph it from the forecourt or from across the road outside The Venetian. That spot gives you the whole tower without craning your neck.
 
-Closing time is 9:15 PM, so an evening visit to the platforms is possible. You can ride up in daylight, watch the resort lights come on, then come down to photograph the tower itself. Sunset in Macau falls earlier in winter than in summer, so check the time on the day you go. Then arrive with enough margin to see both.
+The last visitors go up at 10:15 PM, so an evening visit to the platforms is easy to fit in. You can ride up in daylight, watch the resort lights come on, then come down to photograph the tower itself. Sunset in Macau falls earlier in winter than in summer, so check the time on the day you go. Then arrive with enough margin to see both.
 
 ## Reaching The Parisian
 

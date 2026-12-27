@@ -67,6 +67,7 @@ faq:
     a: About an hour to ninety minutes to walk the whole loop, or longer if you are choosing textiles. It fits easily into a day with the Old Town temples.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 Low stalls ring a walled compound in Unit 3, facing inward onto paths and patches of lawn. Folded saris are stacked high on the tables. Painted cloth scrolls hang from the rafters, and small brass figures stand in rows at the front edge. Ekamra Haat is Bhubaneswar's standing crafts bazaar, and it collects in one compound the work you would otherwise travel half of Odisha to find.
 
@@ -117,7 +118,7 @@ A few words of Odia go a long way. Asking 'how much?' in Odia gets a smile, and 
 
 ## When the haat turns into a venue
 
-Google lists Ekamra Haat as an event venue, and that fits. Besides the permanent stalls, the compound hosts themed exhibitions and craft expos, when visiting artisans set up temporary stands. At those times the mix of goods can be very different from an ordinary week.
+Ekamra Haat is an event venue too. Besides the permanent stalls, the compound hosts themed exhibitions and craft expos, when visiting artisans set up temporary stands. At those times the mix of goods can be very different from an ordinary week.
 
 Before you go, check the Odisha government's tourism and handicrafts channels or local listings. An expo week means more to see and bigger crowds, so the 11am rule matters even more.
 
@@ -136,4 +137,4 @@ The haat is a good way to understand the city's other sights, because many of th
 - **Odisha State Museum:** palm-leaf manuscripts and sculpture, useful before you buy talapatra
 - **Udayagiri and Khandagiri caves:** Jain rock-cut caves on the western edge of town
 
-A workable day: temples in the early morning, then the haat at 11am opening, then leave before the weekend rush starts at 2pm.
+A workable day: temples in the early morning, then the haat when it opens at 11am, then leave before the weekend rush starts at 2pm.

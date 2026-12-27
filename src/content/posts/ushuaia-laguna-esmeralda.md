@@ -50,6 +50,7 @@ faq:
     a: "Shuttles from the city tend to arrive mid-morning, so starting earlier by car or taxi usually puts you at the lake ahead of the main wave. Midsummer weekends are the busiest."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## Where the colour comes from
@@ -97,7 +98,7 @@ Weather in the valley turns quickly, even in January. Pack layers that cope with
 
 In winter it becomes a different walk. From roughly June to September, snow covers the trail and the bog freezes. Many visitors go on snowshoes, often on a guided outing, and the lake itself may be partly or fully frozen.
 
-Daylight is short in midwinter, so the timing tightens up. Google lists the site as open around the clock, but that only means it is an open natural area. Ushuaia's light changes enormously through the year, from long summer evenings to brief winter days. Plan to finish well before dark. Check the forecast and current trail conditions with the tourist office or an agency before you go.
+Daylight is short in midwinter, so the timing tightens up. It is an open natural area with no opening hours. Ushuaia's light changes enormously through the year, from long summer evenings to brief winter days. Plan to finish well before dark. Check the forecast and current trail conditions with the tourist office or an agency before you go.
 
 ## Sharing the trail at the lake
 

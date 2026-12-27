@@ -67,7 +67,7 @@ faq:
   - q: When is the quietest time to visit Zhetisu Park?
     a: On weekends, 7am–9am is usually the calmest window. Avoid 2pm–9pm on Saturdays and Sundays, when it's typically busiest.
   - q: Is Zhetisu Park open at night?
-    a: Google lists it as open 24 hours every day. Park schedules can shift with the season, so check local notices before a late visit.
+    a: It's open day and night, every day. Park schedules can shift with the season, so check local notices before a late visit.
   - q: How do I get to Zhetisu Park?
     a: Put the plus code 4CPQ+8J8 into Yandex Go for a taxi, or into 2GIS to find city bus routes and the nearest stops.
   - q: How long should I spend there?
@@ -77,6 +77,7 @@ faq:
 aiGenerated: true
 draft: false
 galleryAddedOn: '2026-12-26'
+updatedDate: '2026-12-27'
 ---
 
 ## A park named for seven rivers
@@ -97,7 +98,7 @@ The address is a plus code, **4CPQ+8J8, Astana 020000**, and that's the most rel
 
 The quietest window is weekend mornings between 7am and 9am. Locals have barely left home, the paths are clear and the low sun is kind for photos. Try not to arrive between 2pm and 9pm on Saturday or Sunday. That's when the park is usually at its busiest, benches fill up and families crowd the main walkways.
 
-Google lists the park as open 24 hours. Park schedules can change with the season, so check the city's notices before a late-night walk.
+The park is open at all hours. Park schedules can change with the season, so check the city's notices before a late-night walk.
 
 Season matters more than the clock in Astana. Winters are long and bitterly cold, and wind crosses the open steppe city. In those months, a park walk is a short, bundled-up outing. In late spring and summer, the evenings stay light for a long time, and that's when the park comes alive.
 

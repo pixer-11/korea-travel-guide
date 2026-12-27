@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: wellington-otari-wilton-s-bush
-srcHash: 'd34f834a8d8e'
+srcHash: 'dcd27144636b'
 title: 'Otari-Wilton''s Bush: guía de viaje de Wellington (4.8★)'
 description: En el barrio de Wilton, en el 150 de Wilton Road, Otari-Wilton's Bush es un jardín botánico de bosque autóctono en Wellington. Con una valoración de 4.8★ (1,468 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: En el 150 de Wilton Road, dentro del barrio de Wilton (Wellington), se encuentra Otari-Wilton's Bush, un jardín botánico de bosque autóctono. A unos 10 minutos en coche del centro, es el lugar indicado para conocer el bosque antiguo de Nueva Zelanda y una colección de plantas nativas. Conviene dedicarle entre 1 y 2 horas y llevar un calzado adecuado para senderos húmedos. Antes de ir, consulte en la web del Ayuntamiento de Wellington (Wellington City Council) las condiciones de acceso vigentes y si hay algún sendero cerrado.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Entre 1 y 2 horas bastan para recorrer la pasarela entre las copas (Canopy Walkway), el sendero de naturaleza (Nature Trail) y el camino que baja hasta el viejo rimu. Si piensa enlazar con el Northern Walkway, necesitará más tiempo.
   - q: ¿Se puede visitar de noche?
-    a: Según Google, abre las 24 horas, aunque el acceso y los servicios pueden variar a lo largo del año. Consulte la página de Otari en la web del Ayuntamiento de Wellington y procure recorrer los senderos del bosque con luz de día.
+    a: No. Otari abre del amanecer al anochecer durante todo el año, así que organice la visita para salir del bosque antes de que oscurezca. El centro de visitantes abre de 7:30am a 4pm.
   - q: ¿Son difíciles los senderos?
     a: Cerca de la entrada, los caminos son bastante suaves. En cambio, los que descienden hacia la hondonada del arroyo Kaiwharawhara tienen mucha pendiente y pueden embarrarse tras la lluvia. Lleve calzado con buen agarre y cuente con una subida de vuelta.
   - q: ¿Qué más hay en los alrededores?
@@ -58,7 +58,7 @@ Se trata de un jardín dedicado activamente a la conservación, por lo que la fo
 - **Consulte las normas sobre perros** en la web del ayuntamiento antes de llevar a su mascota, ya que cambian de una reserva a otra.
 - **Lleve su propia comida y agua.** No hay cafetería en el recinto; para comer, lo mejor es el césped de pícnic que hay cerca de la entrada.
 
-Aunque los habitantes de Wellington lo conocen bien, recibe muchas menos visitas que el Jardín Botánico y el funicular de Kelburn. Un día laborable cualquiera, los senderos inferiores pueden parecer casi desiertos. Google indica que abre las 24 horas, pero el acceso al jardín y sus servicios pueden variar según la temporada. En la página de Otari del ayuntamiento encontrará información actualizada; en cualquier caso, los senderos del bosque se disfrutan mejor de día.
+Aunque los habitantes de Wellington lo conocen bien, recibe muchas menos visitas que el Jardín Botánico y el funicular de Kelburn. Un día laborable cualquiera, los senderos inferiores pueden parecer casi desiertos. La reserva abre del amanecer al anochecer durante todo el año y el centro de visitantes, de 7:30am a 4pm.
 
 ## Cómo llegar a Wilton Road
 

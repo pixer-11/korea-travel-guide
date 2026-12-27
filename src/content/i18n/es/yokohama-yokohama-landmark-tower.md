@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: yokohama-yokohama-landmark-tower
-srcHash: 'a1b1b6f75680'
+srcHash: '39e48a07604d'
 title: 'Yokohama Landmark Tower: guía de viaje (4.2★)'
 description: La Yokohama Landmark Tower se alza en Minato Mirai (Yokohama), a un breve paseo cubierto de la estación de Sakuragichō. El mirador de la planta 69 está cerrado y su reapertura se prevé para 2028 o más tarde. Con 4.2★ (30,803 reseñas), le contamos qué opinan los visitantes, qué horario tiene y algunos consejos útiles.
 quickAnswer: 'El mirador Sky Garden, en la planta 69 de la Yokohama Landmark Tower, está cerrado. Dejó de recibir visitas tras el 31 de diciembre de 2025 por una reparación a gran escala del edificio, y la reapertura está prevista para 2028 o más tarde, todavía sin fecha anunciada. Landmark Plaza, el centro comercial de las plantas inferiores, sigue abierto: las tiendas atienden de 11am a 8pm, y está a un breve paseo cubierto de la estación de Sakuragichō. Para ver el puerto desde lo alto, suba a la Torre Marina de Yokohama (Yokohama Marine Tower) o pasee por la azotea del muelle de Ōsanbashi, abierta las 24 horas.'
@@ -11,7 +11,7 @@ faq:
   - q: ¿Está abierto el mirador Sky Garden?
     a: No. El mirador de la planta 69 cerró tras el 31 de diciembre de 2025 por una reparación a gran escala del edificio. La página oficial prevé la reapertura para 2028 o más tarde y todavía no ha anunciado la fecha.
   - q: ¿Cuál es el horario?
-    a: En Landmark Plaza, las tiendas abren de 11am a 8pm y las cafeterías y restaurantes, de 11am a 10pm. Algunos locales tienen su propio horario. El horario de 11am a 8pm que Google muestra para la torre es el del centro comercial, así que no significa que el mirador esté abierto.
+    a: En Landmark Plaza, las tiendas abren de 11am a 8pm y las cafeterías y restaurantes, de 11am a 10pm. Algunos locales tienen su propio horario. Si un mapa indica que la torre abre de 11am a 8pm, ese es el horario del centro comercial, no el del mirador.
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: El Dockyard Garden, al pie de la torre, se ve en poco tiempo. Calcule una hora más si quiere comer o ir de compras en Landmark Plaza, y toda la tarde si sigue caminando junto al puerto hasta el muelle de Ōsanbashi y el parque Yamashita.
   - q: ¿Desde dónde se puede ver Yokohama en su lugar?
@@ -28,7 +28,7 @@ La torre en sí sigue dominando Minato Mirai con sus 296 metros. Se inauguró en
 
 ## Qué sigue abierto en la torre
 
-Landmark Plaza, el centro comercial de las plantas inferiores, funciona con normalidad. Las tiendas abren de 11am a 8pm; las cafeterías y los restaurantes, de 11am a 10pm. Algunos locales tienen su propio horario. El horario de 11am a 8pm que Google muestra para la Yokohama Landmark Tower es el del centro comercial. Aunque el mapa indique "abierto", eso no significa que lo esté el mirador.
+Landmark Plaza, el centro comercial de las plantas inferiores, funciona con normalidad. Las tiendas abren de 11am a 8pm; las cafeterías y los restaurantes, de 11am a 10pm. Algunos locales tienen su propio horario. La indicación de "abierto" en el mapa se refiere al centro comercial. No significa que el mirador esté abierto.
 
 También viene bien cuando llueve, porque se llega a cubierto desde las dos estaciones. Los restaurantes de Mirai Yokocho abren hasta las 11pm.
 

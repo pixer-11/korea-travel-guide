@@ -76,32 +76,18 @@ quickAnswer: >-
   hour for the walk there and back plus the skyline view from the far side.
 faq:
   - q: When is the quietest time to visit the Old Elbe Tunnel?
-    a: >-
-      On weekdays it's quiet from 7am to 11pm. On weekends, the calm window is
-      7am to 8am. Avoid weekends between 10am and 11pm, which is the busiest
-      stretch.
+    a: On weekdays it's quiet from 7am to 11pm. On weekends, the calm window is 7am to 8am. Avoid weekends between 10am and 11pm, which is the busiest stretch.
   - q: How do I get to the Old Elbe Tunnel?
-    a: >-
-      Take the U3, S1 or S3 to Landungsbrücken station. The domed entrance
-      building is across the road, beside the St. Pauli-Landungsbrücken pier
-      halls.
+    a: Take the U3, S1 or S3 to Landungsbrücken station. The domed entrance building is across the road, beside the St. Pauli-Landungsbrücken pier halls.
   - q: How long does it take to walk through?
-    a: >-
-      Each tube is a little over 400 metres long, so it takes about 10 minutes
-      each way. Allow around an hour if you want to look at the tiles and enjoy
-      the skyline view from Steinwerder.
+    a: Each tube is a little over 400 metres long, so it takes about 10 minutes each way. Allow around an hour if you want to look at the tiles and enjoy the skyline view from Steinwerder.
   - q: Is it open at night?
-    a: >-
-      The listing shows it open 24 hours every day. Renovation work sometimes
-      closes one tube or a lift, so check before a late visit.
+    a: It's open day and night, every day. Renovation work sometimes closes one tube or a lift, so check before a late visit.
   - q: What else can I combine it with?
-    a: >-
-      A HADAG harbour ferry from the Landungsbrücken piers makes a good loop
-      with the tunnel. St. Michaelis, the Rickmer Rickmers museum ship and the
-      Elbphilharmonie are all within walking distance on the north bank.
+    a: A HADAG harbour ferry from the Landungsbrücken piers makes a good loop with the tunnel. St. Michaelis, the Rickmer Rickmers museum ship and the Elbphilharmonie are all within walking distance on the north bank.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-05'
+updatedDate: '2026-12-27'
 ---
 
 ## Down Through the Copper Dome
@@ -121,7 +107,7 @@ Most people walk straight through, and in doing so they miss the details. Slow d
 - **The waterline sense of it.** Ships pass overhead while you walk, which is a strange thing to think about halfway along.
 - **The Steinwerder entrance hall**, a smaller twin of the north-side building, with its own shaft and stairs.
 
-The tunnel is listed by Google as "modernized" and used for exhibitions. A long renovation has been going on for years, so expect one tube to be closed at times and fenced work areas in the halls.
+A long renovation has been going on for years, so expect one tube to be closed at times and fenced work areas in the halls.
 
 ## The View From Steinwerder
 
@@ -131,7 +117,7 @@ From left to right you can pick out the Landungsbrücken pier halls, the spire o
 
 ## Timing the Crossing
 
-The listing shows the tunnel open 24 hours, every day of the week. That flexibility helps, because weekends are when it gets crowded.
+The tunnel is open at all hours, every day. That flexibility helps, because weekends are when it gets crowded.
 
 On weekdays it's quiet across a long stretch, from 7am to 11pm. On Saturdays and Sundays the quiet window shrinks to 7am–8am. Try not to arrive between 10am and 11pm on a weekend. That's when tour groups and day-trippers fill the lifts and the tubes turn into a slow-moving procession.
 

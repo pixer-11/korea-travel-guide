@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: yogyakarta-blanco-coffee-and-books
-srcHash: '14bc3dfcf485'
+srcHash: 'c0a679e3d3a4'
 title: Blanco Coffee And Books：日惹旅行指南
 description: Blanco Coffee And Books 是一家位于日惹婕蒂斯（Jetis）Jl. Kranggan 街上的极简风咖啡馆，采光极好，就在日惹古城墙以北、Tugu Jogja 纪念碑附近。
 quickAnswer: Blanco Coffee And Books 是一家位于婕蒂斯 Jl. Kranggan 街上的极简风咖啡馆，采光通透，坐落在日惹古城墙以北、Tugu Jogja 纪念碑附近。这里值得一去的理由是精选的印尼单一产地咖啡、简短的轻食菜单，以及安静宜人的阅读角氛围——最好选在工作日上午前来，避开午餐人潮和社交媒体打卡人群。建议预留45到90分钟，消费属中等水平（价位2级），一杯咖啡加一份点心的花费大致如此。
@@ -20,7 +20,7 @@ faq:
 
 ## 为什么要去
 
-Blanco Coffee And Books 靠一件事做得扎实赢得了大批忠实拥趸（Google评分4.6星，评价数超过4,100条）：把可持续、本地采购的印尼咖啡，和一个简约、藏书环绕的空间搭配在一起，氛围更像设计工作室，而不是日惹常见的传统咖啡馆（warung-kopi）。外界给它的评价——"走轻食路线、专注可持续本地咖啡的时尚简约咖啡馆"——十分贴切。
+Blanco Coffee And Books 靠一件事做得扎实赢得了大批忠实拥趸：把可持续、本地采购的印尼咖啡，和一个简约、藏书环绕的空间搭配在一起，氛围更像设计工作室，而不是日惹常见的传统咖啡馆（warung-kopi）。
 
 店内可见裸露的水泥墙面、大地色调、供人随意翻阅的书架，菜单也是围绕单品手冲、意式浓缩咖啡饮品和轻食小点展开，而非分量十足的米饭正餐。无论是想悠闲度过一个上午、带上笔记本电脑办公，还是在古城逛庙宇、博物馆的间隙歇脚喝杯咖啡，这里都很合适。
 

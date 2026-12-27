@@ -71,14 +71,14 @@ faq:
   - q: How do I get there without a car?
     a: Walk — it's about 10-15 minutes from Hoan Kiem Lake through the Old Quarter's Hang streets. There's no metro stop directly serving the Old Quarter, so taxis/Grab or walking are the main options.
   - q: What should I order if it's my first banh mi?
-    a: Try a classic combo with pate, cha lua (Vietnamese cold cut), pickled daikon and carrot, cucumber, herbs, and a chili sauce dash. Ask for it 'cay' if you want extra spice.
+    a: Try a classic combo with pate, cha lua (Vietnamese cold cut), pickled daikon and carrot, cucumber, herbs and a dash of chilli sauce. Ask for it 'cay' if you want extra spice.
 aiGenerated: true
-updatedDate: '2026-12-05'
+updatedDate: '2026-12-27'
 ---
 
 ## Why go
 
-Banh Mi 25 has built a reputation (nearly 17,000 Google reviews and a 4.5 rating) as one of the most reliable banh mi stops in Hanoi's Old Quarter. It's not a polished restaurant; it's a street-side stall doing one thing at high volume: stuffing crusty Vietnamese baguettes with an extensive range of fillings, from classic pâté-and-pork combos to grilled meats, eggs, and cold cuts.
+Banh Mi 25 has built a reputation as one of the most reliable banh mi stops in Hanoi's Old Quarter. It's not a polished restaurant; it's a street-side stall doing one thing at high volume: stuffing crusty Vietnamese baguettes with an extensive range of fillings, from classic pâté-and-pork combos to grilled meats, eggs, and cold cuts.
 
 For visitors trying to understand why banh mi became a global fast-food export, this is a solid, unfussy place to taste the original format done at scale.
 
@@ -100,6 +100,6 @@ True to its street-stall roots, Banh Mi 25 doesn't have conventional restaurant 
 
 ## When to go & nearby tips
 
-Mornings are prime banh mi time in Hanoi generally, many locals treat it as a breakfast or mid-morning food, so arriving before the late-morning crowd (roughly before 10am) tends to mean a shorter wait and fresher stock of the popular fillings. Early evening is a secondary peak. Because it's genuinely popular with both locals and tourists, expect to queue at busy periods, especially weekends.
+Mornings are prime banh mi time in Hanoi. Many locals eat it for breakfast or as a mid-morning snack, so arriving before 10am tends to mean a shorter wait and fresher stock of the popular fillings. Early evening is a secondary peak. Because it's genuinely popular with both locals and tourists, expect to queue at busy periods, especially weekends.
 
 Use the visit as an anchor for an Old Quarter food walk: nearby streets like Hang Buom, Hang Giay, and Ta Hien are packed with other stalls, beer corners, and coffee shops, and Dong Xuan Market, Hanoi's largest indoor market, is only a few minutes' walk away. Hoan Kiem Lake, Ngoc Son Temple, and the Old Quarter's weekend night market (Friday–Sunday evenings) are all within easy walking distance, making Banh Mi 25 an easy, cheap stop to fold into a longer afternoon or evening exploring the district on foot.

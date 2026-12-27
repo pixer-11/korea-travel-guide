@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: ibiza-torre-des-savinar
-srcHash: 'ad89ce5e0709'
+srcHash: '40a9b5838061'
 title: 'Torre des Savinar: guía de viaje de Ibiza (4.7★)'
 description: En lo alto de los acantilados de Cala d'Hort, en Sant Josep de sa Talaia (costa suroeste de Ibiza), se alza la Torre des Savinar, una atalaya circular de piedra levantada en la década de 1750 frente a Es Vedrà. Con una valoración de 4.7★ (704 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: 'Frente a Es Vedrà, en lo alto de los acantilados de Cala d''Hort, se levanta la Torre des Savinar. Esta atalaya circular de piedra data de la década de 1750 y pertenece a Sant Josep de sa Talaia, en la costa suroeste de Ibiza. Lo habitual es dejar el coche en el camino de tierra y subir a pie entre los pinos. El mejor momento es la puesta de sol, así que conviene llevar una linterna para el regreso. Antes de ir, consulte Google: indica que el lugar está abierto las 24 horas.'
+quickAnswer: Frente a Es Vedrà, en lo alto de los acantilados de Cala d'Hort, se levanta la Torre des Savinar. Esta atalaya circular de piedra data de la década de 1750 y pertenece a Sant Josep de sa Talaia, en la costa suroeste de Ibiza. Lo habitual es dejar el coche en el camino de tierra y subir a pie entre los pinos. Vaya a la puesta de sol, lleve una linterna para el camino de vuelta y, antes de salir, compruebe si hay cierres por riesgo de incendio.
 faq:
   - q: ¿Cómo se llega a la Torre des Savinar?
     a: Desde Sant Josep de sa Talaia hay que conducir en dirección a Cala d'Hort y tomar el camino de tierra señalizado. Tras aparcar en ese mismo camino, se sigue a pie un sendero pedregoso que atraviesa el pinar y llega a la torre en unos 20–30 minutos.
   - q: ¿Cuál es el mejor momento para visitarla?
-    a: El atardecer, cuando el sol se oculta tras Es Vedrà. Para conseguir un buen sitio hay que llegar con bastante antelación. No olvide la linterna, porque el camino de bajada se queda a oscuras muy pronto. Según Google, el lugar está abierto las 24 horas, pero conviene comprobar si hay cierres por temporada o por riesgo de incendio.
+    a: El atardecer, cuando el sol se oculta tras Es Vedrà. Para conseguir un buen sitio hay que llegar con bastante antelación. No olvide la linterna, porque el camino de bajada se queda a oscuras muy pronto. El lugar está abierto día y noche, pero compruebe si hay cierres por temporada o por riesgo de incendio.
   - q: ¿Cuánto tiempo hay que reservar para la visita?
     a: Entre la caminata y el rato en lo alto, la visita lleva aproximadamente 1–2 horas. Si además piensa bajar a Sa Pedrera (Atlantis) por el empinado sendero, cuente con varias horas más.
   - q: ¿Se puede entrar en la torre?
@@ -39,7 +39,7 @@ A continuación, un sendero pedregoso atraviesa pinos y sabinas hasta la torre e
 
 ## Normas de cortesía al atardecer, al filo del acantilado
 
-Como la puesta de sol es el gran momento del día, la plataforma se llena durante la hora previa. Quien llega con tiempo consigue una roca plana con vistas despejadas a Es Vedrà. Quien llega tarde tendrá que asomarse por encima de los hombros de los demás. Google indica que el lugar está abierto las 24 horas. Aun así, se trata de campo abierto, de modo que conviene informarse allí mismo de posibles restricciones de acceso por temporada o de cierres por riesgo de incendio.
+Como la puesta de sol es el gran momento del día, la plataforma se llena durante la hora previa. Quien llega con tiempo consigue una roca plana con vistas despejadas a Es Vedrà. Quien llega tarde tendrá que asomarse por encima de los hombros de los demás. El lugar está abierto a todas horas. Aun así, se trata de campo abierto, de modo que conviene informarse allí mismo de posibles restricciones de acceso por temporada o de cierres por riesgo de incendio.
 
 - **Ni fuego ni cigarrillos.** En verano las laderas de pinar están sumamente secas y los incendios forestales son una amenaza real en Ibiza.
 - **Hable en voz baja.** Quienes suben buscan silencio, y los altavoces no están bien vistos.

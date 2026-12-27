@@ -19,41 +19,35 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Glasgow_Necropolis_in_the_Summer.jpg"
 place:
-  id: "ChIJ8SGo-qlGiEgRDWHs4567if0"
-  name: "The Glasgow Necropolis"
-  address: "Castle St, Glasgow G4 0UZ, UK"
+  id: ChIJ8SGo-qlGiEgRDWHs4567if0
+  name: The Glasgow Necropolis
+  address: Castle St, Glasgow G4 0UZ, UK
   rating: 4.7
   userRatingsTotal: 1330
-  googleMapsUrl: "https://maps.google.com/?cid=18269339654508273933&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=18269339654508273933&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 55.8626867
   lng: -4.2311217
-  phone: "+44 141 287 5064"
-  openingHours:
-    - "Monday: 7:00 AM – 4:30 PM"
-    - "Tuesday: 7:00 AM – 4:30 PM"
-    - "Wednesday: 7:00 AM – 4:30 PM"
-    - "Thursday: 7:00 AM – 4:30 PM"
-    - "Friday: 7:00 AM – 4:30 PM"
-    - "Saturday: 7:00 AM – 4:30 PM"
-    - "Sunday: 7:00 AM – 4:30 PM"
+  phone: +44 141 287 5064
+  hoursOmitted: The gates close around dusk, so the closing time moves through the year.
 tags:
   - "glasgow"
   - "historic site"
-quickAnswer: 'The Glasgow Necropolis is a Victorian hillside cemetery on Castle Street, directly east of Glasgow Cathedral in the city''s old East End, reached by crossing the Bridge of Sighs from Cathedral Square. Give it 1–2 hours, wear grippy footwear for the steep paths, and go in the morning: Google lists it as open 7am–4:30pm, but cemetery hours can change through the year, so check before an afternoon visit.'
+quickAnswer: The Glasgow Necropolis is a Victorian hillside cemetery on Castle Street, directly east of Glasgow Cathedral in the city's old East End, reached by crossing the Bridge of Sighs from Cathedral Square. Give it 1–2 hours, wear grippy footwear for the steep paths, and go in the morning. The gates usually open at 7am and close around dusk, as early as 4:30pm in winter.
 faq:
   - q: How do I get to the Glasgow Necropolis?
     a: Head for Cathedral Square on Castle Street (G4 0UZ), next to Glasgow Cathedral. It's about a 15–20 minute walk uphill from Queen Street station or Buchanan Street subway. High Street railway station is a bit closer. You enter by crossing the Bridge of Sighs.
   - q: How long should I spend there?
     a: Allow 1–2 hours to climb to the John Knox monument, find a few of the notable tombs and enjoy the view. Add an hour or two if you're also visiting Glasgow Cathedral and Provand's Lordship next door.
   - q: What are the opening hours?
-    a: Google lists 7am–4:30pm every day. Cemetery hours can change through the year, so check the official listing before you go, especially for a late-afternoon visit.
+    a: The gates usually open at 7am every day and close around dusk, as early as 4:30pm in winter. Check Glasgow City Council's page before a late-afternoon visit.
   - q: Are there guided tours?
     a: Yes. The Friends of Glasgow Necropolis run guided walks, and their website has upcoming dates and booking details. A tour is the best way to learn the stories behind the mausoleums.
   - q: Is it accessible and what should I wear?
     a: The paths are steep and uneven, and they get slippery in the rain, so wear shoes with good grip. Wheelchair and pushchair access beyond the lower areas is difficult. The summit is exposed to the wind, so bring a warm layer.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A city of the dead on a hill
@@ -90,7 +84,7 @@ A few things that help:
 
 - **Footwear matters.** The paths are steep and uneven, and they get slippery when wet. Wheelchair and pushchair access to the upper levels is hard going.
 - **Don't climb on the monuments**, however good the photo would be. Many are fragile and some lean.
-- **Go early.** The listed hours are 7am–4:30pm every day, which makes it an unusual early-morning stop before the museums open. These hours can shift with the seasons, so check the council's listing before a late visit, especially in winter.
+- **Go early.** The gates usually open at 7am, which makes this an unusual early-morning stop before the museums open. They close around dusk, as early as 4:30pm in winter, so check the council's page before a late visit.
 - **Join a tour for the stories.** The Friends of Glasgow Necropolis run guided walks. Their website lists dates and how to book, and the guides explain who the people behind the biggest tombs were.
 
 ## Getting to Castle Street

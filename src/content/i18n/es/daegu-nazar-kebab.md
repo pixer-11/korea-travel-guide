@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: daegu-nazar-kebab
-srcHash: '8546d79c15c5'
+srcHash: 'd4d3f636eee2'
 title: 'Nazar Kebab: dónde comer en Daegu'
 description: 'Nazar Kebab es un mostrador de kebab turco/de Oriente Medio en la zona comercial de Dongseong-ro, en Jung-gu, Daegu, una parada fiable y económica para tomar döner, İskender y panes planos estilo lahmacun cuando necesitas un descanso de la comida coreana.'
-quickAnswer: Nazar Kebab es un mostrador de kebab turco/de Oriente Medio en la zona comercial de Dongseong-ro, en Jung-gu, Daegu, una parada fiable y económica para tomar döner, İskender y panes planos estilo lahmacun cuando necesitas un descanso de la comida coreana. Tiene una calificación de 4.4 sobre 469 reseñas de Google, precios moderados (nivel de precio 2), y conviene tratarlo como un almuerzo rápido o un bocado nocturno más que como un destino gastronómico para sentarse con calma.
+quickAnswer: Nazar Kebab es un mostrador de kebab turco/de Oriente Medio en la zona comercial de Dongseong-ro, en Jung-gu, Daegu, una parada fiable y económica para tomar döner, İskender y panes planos estilo lahmacun cuando necesitas un descanso de la comida coreana. Tiene precios moderados y es más apropiado para un almuerzo rápido o un bocado nocturno que para sentarse a comer con calma.
 faq:
   - q: ¿Cómo llego a Nazar Kebab sin auto?
     a: Toma la Línea 1 del metro de Daegu hasta la estación Jungangno (Jungangno Station) y camina hacia el norte hacia la zona peatonal de Dongseong-ro, unos 5 a 10 minutos a pie; la estación Banwoldang (Banwoldang Station, Líneas 1 y 2) implica una caminata algo más larga, pero también es una opción.

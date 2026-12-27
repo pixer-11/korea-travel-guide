@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taipa-vila-da-taipa
-srcHash: '4e18d0bcace2'
+srcHash: '9a51c6d119b7'
 title: 'Vila da Taipa: guía de viaje (4.3★)'
 description: 'A pocos minutos a pie al norte de los casinos de Cotai se conserva Vila da Taipa, el antiguo núcleo del pueblo de Taipa, en Macao: unas cuantas manzanas de callejones con azulejos portugueses, templos chinos y tiendas de dulces y tentempiés en torno a la Rua do Cunha. 4.3★ (405 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'A pocos minutos a pie al norte de los casinos de Cotai se conserva Vila da Taipa, el antiguo núcleo del pueblo de Taipa, en Macao: unas cuantas manzanas de callejones con azulejos portugueses, templos chinos y tiendas de dulces y tentempiés en torno a la Rua do Cunha. Las calles pueden recorrerse a cualquier hora, pero cada tienda, cada templo y las Casas-Museo de Taipa tienen su propio horario, así que conviene consultarlo antes de ir. Calcule entre dos y tres horas para la visita.'
@@ -22,7 +22,7 @@ faq:
 
 Vistas desde las torres de los casinos de Cotai, las casas bajas de Vila da Taipa apenas forman una mancha de tejados al pie de una ladera. Basta con adentrarse en el pueblo para que todo cambie de escala. Los callejones se estrechan hasta dejar paso a un solo coche, y los nombres de las calles aparecen en azulejos portugueses azules y blancos, con los caracteres chinos debajo.
 
-Antes de que los terrenos ganados al mar unieran Taipa con Coloane, aquí vivían pescadores y artesanos de fuegos artificiales. El pueblo sigue recibiendo menos visitantes que la plaza del Senado (Largo do Senado), en la península, sobre todo en cuanto uno se aleja de la calle principal de tentempiés. En Google aparece situado en la Rua Governador Tamagnini Barbosa, uno de los callejones que atraviesan el casco antiguo.
+Antes de que los terrenos ganados al mar unieran Taipa con Coloane, aquí vivían pescadores y artesanos de fuegos artificiales. El pueblo sigue recibiendo menos visitantes que la plaza del Senado (Largo do Senado), en la península, sobre todo en cuanto uno se aleja de la calle principal de tentempiés. El marcador del mapa está en la Rua Governador Tamagnini Barbosa, uno de los callejones que atraviesan el casco antiguo.
 
 ## La Rua do Cunha y los callejones laterales
 

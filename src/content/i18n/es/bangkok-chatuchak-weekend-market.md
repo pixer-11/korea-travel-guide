@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: bangkok-chatuchak-weekend-market
-srcHash: 'bd6e7dcf3d67'
+srcHash: '50b8d2b15303'
 title: 'Mercado de Chatuchak: guía de viaje de Bangkok'
 description: El mercado de fin de semana de Chatuchak (conocido localmente como "JJ Market") se extiende por 27 secciones y más de 15.000 puestos en el norte de Bangkok, y abre principalmente los sábados y domingos.
-quickAnswer: El mercado de fin de semana de Chatuchak (conocido localmente como "JJ Market") se extiende por 27 secciones y más de 15.000 puestos en el norte de Bangkok, y abre principalmente los sábados y domingos, aproximadamente de 9am a 6pm. Toma el MRT hasta la estación Kamphaeng Phet (la salida 1 lleva directo al mercado) o las estaciones Chatuchak Park/Mo Chit del BTS, consigue un mapa impreso de las secciones en algún quiosco de información, y reserva al menos 3–4 horas para explorarlo con algo de profundidad.
+quickAnswer: El mercado de fin de semana de Chatuchak (conocido localmente como "JJ Market") se extiende por 27 secciones y más de 15.000 puestos en el norte de Bangkok, y abre principalmente los sábados y domingos, aproximadamente de 9am a 6pm. Toma el MRT hasta la estación Kamphaeng Phet (la salida 1 lleva directo al mercado) o la estación Chatuchak Park, o toma el BTS hasta la estación Mo Chit. Consigue un mapa impreso de las secciones en un quiosco de información y reserva al menos 3–4 horas para explorar el mercado con cierta profundidad.
 faq:
   - q: ¿Cómo llego al mercado de fin de semana de Chatuchak en transporte público?
     a: Toma el MRT hasta la estación Kamphaeng Phet y usa la Salida 1, que da directamente al mercado. También puedes tomar el BTS hasta la estación Mo Chit, que te deja a poca distancia caminando a través de Chatuchak Park.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-Chatuchak no es un ordenado bazar turístico: es un mercado genuinamente activo que muchos habitantes de Bangkok todavía usan para comprar muebles, plantas y mascotas, y precisamente por eso vale la pena visitarlo. Con más de 15.000 puestos repartidos en 27 secciones numeradas, se le suele considerar uno de los mercados de fin de semana más grandes del mundo, y su calificación de 4,4 sobre más de 56.000 reseñas de Google refleja lo bien que funciona tanto para quienes lo visitan por primera vez como para los residentes de siempre en Bangkok.
+Chatuchak no es un ordenado bazar turístico: es un mercado genuinamente activo que muchos habitantes de Bangkok todavía usan para comprar muebles, plantas y mascotas, y precisamente por eso vale la pena visitarlo. Con más de 15.000 puestos repartidos en 27 secciones numeradas, se le suele considerar uno de los mercados de fin de semana más grandes del mundo y atrae tanto a quienes lo visitan por primera vez como a quienes llevan años viviendo en Bangkok.
 
 Espera una mezcla verdaderamente ecléctica: Levi's vintage y excedentes militares, cerámica hecha a mano, comida callejera de Isaan, vinilos de segunda mano, taxidermia y, sí, animales vivos a la venta (más sobre esto abajo).
 

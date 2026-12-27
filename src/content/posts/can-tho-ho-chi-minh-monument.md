@@ -58,20 +58,21 @@ place:
 tags:
   - "can tho"
   - "old quarter"
-quickAnswer: "The Ho Chi Minh Monument stands on Ninh Kiều wharf at 24 Hai Bà Trưng in Ninh Kiều district, Can Tho, facing the Hậu River. Google lists the riverside site as open 24 hours. It's quietest on weekdays from 7am–9am and 4pm–5pm, and busiest on weekends from 7am–8am and 8pm–9pm. Give it 20–30 minutes, then walk the waterfront to the old market and Ông Pagoda."
+quickAnswer: The Ho Chi Minh Monument stands on Ninh Kiều wharf at 24 Hai Bà Trưng in Ninh Kiều district, Can Tho, facing the Hậu River. The riverside site is open 24 hours. It's quietest on weekdays from 7am–9am and 4pm–5pm, and busiest on weekends from 7am–8am and 8pm–9pm. Give it 20–30 minutes, then walk the waterfront to the old market and Ông Pagoda.
 faq:
-  - q: "Where exactly is the Ho Chi Minh Monument in Can Tho?"
-    a: "It's at 24 Hai Bà Trưng on the Ninh Kiều wharf in Ninh Kiều district, facing the Hậu River. Ask a driver for \"Bến Ninh Kiều\" or \"Tượng Bác Hồ\"."
-  - q: "When is the quietest time to visit?"
-    a: "On weekdays, 7am–9am and 4pm–5pm are the calmest. On weekends, it's 10am–1pm and 3pm–7pm. Avoid weekends from 7am–8am, when the floating-market boats leave, and from 8pm–9pm, when evening strollers fill the area."
-  - q: "Is it open at night?"
-    a: "Google lists it as open 24 hours because it sits in an open riverside park. The city can still close the area for ceremonies or holiday events."
-  - q: "How long should I spend there?"
-    a: "Allow 20–30 minutes for the statue and the river view. Allow an hour or two if you add the Old Market, Ông Pagoda and the pedestrian bridge nearby."
-  - q: "Can I combine it with the Cái Răng floating market?"
-    a: "Yes. The boats to Cái Răng leave from Ninh Kiều wharf, right beside the monument, so you can visit before you board or on your way back."
+  - q: Where exactly is the Ho Chi Minh Monument in Can Tho?
+    a: It's at 24 Hai Bà Trưng on the Ninh Kiều wharf in Ninh Kiều district, facing the Hậu River. Ask a driver for "Bến Ninh Kiều" or "Tượng Bác Hồ".
+  - q: When is the quietest time to visit?
+    a: On weekdays, 7am–9am and 4pm–5pm are the calmest. On weekends, it's 10am–1pm and 3pm–7pm. Avoid weekends from 7am–8am, when the floating-market boats leave, and from 8pm–9pm, when evening strollers fill the area.
+  - q: Is it open at night?
+    a: It sits in an open riverside park, so you can visit at any hour. The city can still close the area for ceremonies or holiday events.
+  - q: How long should I spend there?
+    a: Allow 20–30 minutes for the statue and the river view. Allow an hour or two if you add the Old Market, Ông Pagoda and the pedestrian bridge nearby.
+  - q: Can I combine it with the Cái Răng floating market?
+    a: Yes. The boats to Cái Răng leave from Ninh Kiều wharf, right beside the monument, so you can visit before you board or on your way back.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A statue that faces the river
@@ -94,7 +95,7 @@ Stop anyway, for a few reasons:
 
 ## Boats at dawn, Uncle Ho behind you
 
-Here, the morning starts early. The boats to Cái Răng floating market leave from Ninh Kiều wharf. The market trades busiest early in the day, so departures tend to cluster around first light, and the stretch around the statue fills with drivers, touts and passengers.
+Here, the morning starts early. The boats to Cái Răng floating market leave from Ninh Kiều wharf. The market is busiest early in the day, so departures tend to cluster around first light, and the stretch around the statue fills with drivers, touts and passengers.
 
 That rush is why Saturday and Sunday from 7am–8am are among the monument's busiest hours. If you're catching a boat, use the waiting time to walk up to the plinth. If you've come for the statue alone, avoid that weekend window. On weekdays, 7am–9am is one of the calmest stretches of the day, because the early boats have already gone.
 
@@ -113,14 +114,14 @@ Locals treat the spot as a place of respect. Families pose for formal photos her
 - **Stay off the plinth.** Don't climb it, sit on it or lean against it for photos.
 - **Keep photos straight.** Jokey poses with the statue go down badly. A standing photo in front is fine and very common.
 - **Dress modestly.** You don't need temple rules, but swimwear-style outfits look out of place here.
-- **Keep it calm.** Use the open promenade for drone flights, speakers and loud groups.
+- **Keep it calm.** No drones, loudspeakers or noisy groups around the statue.
 - **Expect to be asked.** Vietnamese families may ask you to take their picture, or to be in theirs. A smile and a quick yes is the local norm.
 
 There's nothing to buy and no ticket office at the statue itself. Snack and drink sellers along the promenade usually expect cash in đồng. Have small notes ready, because they may struggle to break large ones.
 
 ## When to come
 
-Google lists the monument as open 24 hours, since it sits in an open riverside park. Treat that as a listing, not a promise: the city can close the area for ceremonies and holiday events.
+The monument sits in an open riverside park, so you can visit at any hour. The city can still close the area for ceremonies and holiday events.
 
 The crowd forecast gives a clear pattern:
 

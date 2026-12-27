@@ -70,10 +70,10 @@ place:
 tags:
   - "london"
   - "viewpoint"
-quickAnswer: The View from The Shard is the observation deck on floors 68–72 of the Shard, beside London Bridge station in Southwark, with views of up to 40 miles on a clear day. Book a timed ticket and aim for weekdays between 11am and 2pm or weekends between 10am and 12pm, the quietest windows. It is closed Monday and Tuesday and stays open until 10pm on Saturdays.
+quickAnswer: The View from The Shard is the observation deck on floors 68–72 of the Shard, beside London Bridge station in Southwark, with views of up to 40 miles on a clear day. Book a timed ticket and aim for 11am–2pm from Wednesday to Friday or before noon at the weekend, when it's quietest. It is closed Monday and Tuesday and stays open until 10pm on Saturdays.
 faq:
   - q: When is the quietest time to visit The View from The Shard?
-    a: Crowd forecasts put the quietest times at 11am–2pm on weekdays and 10am–12pm at weekends. Weekend afternoons and evenings, from 12pm to 10pm, are the busiest.
+    a: It's usually quietest from 11am to 2pm, Wednesday to Friday, and before noon at the weekend. Doors open at 10am on Saturday and 11am on Sunday. From noon until closing on either day it's at its busiest.
   - q: What is the nearest station to The Shard?
     a: London Bridge, directly underneath it. It's served by the Northern and Jubilee lines plus National Rail, including Thameslink and Southern trains.
   - q: What happens if it's cloudy?
@@ -81,16 +81,17 @@ faq:
   - q: How long should I spend at The View from The Shard?
     a: 'Allow about an hour, including security and both viewing levels: the indoor galleries on floors 68–69 and the partly open-air floor 72.'
   - q: Is it open every day?
-    a: Not at the moment. It's closed on Monday and Tuesday, open 11am–7pm Wednesday to Friday and Sunday, and 10am–10pm on Saturday. Hours change seasonally, so check the official site.
+    a: Not at the moment. It's closed on Monday and Tuesday, open 11am–7pm Wednesday to Friday and Sunday, and 10am–10pm on Saturday. Last entry is an hour before closing. Hours change with the season and for events, so check the calendar on the official site.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## Sixty-eight floors above Southwark
 
 Glass is everywhere, and that's the point. The Shard, designed by Renzo Piano and finished in 2012, rises about 310 metres from the south bank beside London Bridge station. Its observation floors sit near the top of the spire, where the building narrows to a sharp point of angled panes.
 
-Up there, London stops looking like a series of streets. It becomes a map. The Thames curls past Tower Bridge and HMS Belfast, St Paul's dome sits low to the west, and Canary Wharf's towers cluster to the east. On a clear day the editors' own line holds: views of up to 40 miles.
+Up there, London stops looking like a series of streets. It becomes a map. The Thames curls past Tower Bridge and HMS Belfast, St Paul's dome sits low to the west, and Canary Wharf's towers cluster to the east. On a clear day you can see for up to 40 miles.
 
 It's consistently well rated and very popular, so plan around the crowds rather than expecting to wander in.
 
@@ -126,11 +127,11 @@ Then climb to **floor 72**, the highest public level. It is partly open to the a
 
 ## Timing your slot
 
-Hours shift through the year and on holidays, so check the official site for this month. It's **closed Monday and Tuesday**. Wednesday to Friday and Sunday it runs 11am–7pm, and Saturday stretches from 10am to 10pm.
+Hours shift through the year and on holidays, so check the official site for this month. It's **closed Monday and Tuesday**. Wednesday to Friday and Sunday it runs 11am–7pm, and Saturday stretches from 10am to 10pm. Last entry is an hour before closing.
 
-Crowd forecasts are clear. On weekdays it's usually calmest between **11am and 2pm**. At weekends the quiet window is **10am to 12pm**, which in practice means Saturday morning, since Sunday doors open at 11am.
+From Wednesday to Friday it's usually calmest between **11am and 2pm**. At weekends the quiet window is **10am to 12pm**, which in practice means Saturday morning, since Sunday doors open at 11am.
 
-Try not to book a weekend slot after 12pm. From then until 10pm is the busiest stretch, and the glass edges fill two deep. Saturday's late opening is the time to see the city lights come on, but expect company.
+Try not to book a weekend slot after 12pm. From then until closing is the busiest stretch, and the glass edges fill two deep. Saturday's late opening is the time to see the city lights come on, but expect company.
 
 ## Getting up without the wait
 

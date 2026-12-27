@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: astana-lovers-park
-srcHash: '003f542d059e'
+srcHash: '275da30832b5'
 title: 'Parque de los Enamorados (Lovers Park): guía de viaje de Astaná (4.6★)'
 description: En la Margen Izquierda de Astaná, a pocos pasos de la gran carpa de Khan Shatyr, se encuentra el Parque de los Enamorados, un pequeño parque público muy bien valorado.
 quickAnswer: En la Margen Izquierda de Astaná, a pocos pasos de la gran carpa de Khan Shatyr, se encuentra el Parque de los Enamorados (Lovers Park), un pequeño parque público muy bien valorado. Según la información publicada, abre las 24 horas y la entrada es libre. Los fines de semana, la franja más tranquila va de las 7:00 a las 11:00, mientras que entre las 15:00 y las 21:00 se registra la mayor afluencia.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Recorrer sus senderos lleva entre 30–45 minutos. Lo ideal es incluirlo como una parada más dentro de un paseo de media jornada entre Khan Shatyr y Bayterek.
   - q: ¿Abre por la noche?
-    a: Google indica que abre las 24 horas, lo que lo convierte en un buen lugar para pasear al anochecer. Aun así, el horario puede variar según la temporada o los eventos municipales, de modo que es recomendable consultar la aplicación de mapas antes de acudir muy tarde.
+    a: Está abierto día y noche, lo que lo convierte en un buen lugar para pasear al anochecer. Aun así, el horario puede variar según la temporada o los eventos municipales, de modo que es recomendable consultar la aplicación de mapas antes de acudir muy tarde.
   - q: ¿Cuál es la mejor época para ir?
     a: De finales de mayo a principios de septiembre, cuando las tardes son largas y templadas. El invierno en Astaná es extremadamente frío y ventoso; si lo visita en esa estación, hágalo brevemente y combínelo con un rato a cubierto en Khan Shatyr.
 ---
@@ -44,7 +44,7 @@ Su carácter romántico atrae a parejas y, en temporada, a cortejos nupciales qu
 
 Los fines de semana, la franja tranquila va de las 7:00 a las 11:00. A esas horas solo coincidirá en los senderos con gente que pasea a su perro o sale a correr, y la luz llega rasante sobre el bulevar. Si busca sosiego, evite las tardes del fin de semana: los sábados y domingos, de 15:00 a 21:00, los bancos se llenan y se forman colas en los puntos más fotografiados.
 
-Según Google, el parque abre las 24 horas. No obstante, el horario de los espacios públicos puede cambiar con las estaciones o con motivo de eventos municipales, por lo que conviene comprobarlo con el ayuntamiento o en la aplicación de mapas antes de una visita a altas horas de la noche.
+El parque está abierto a todas horas. No obstante, el horario de los espacios públicos puede cambiar con las estaciones o con motivo de eventos municipales, por lo que conviene comprobarlo con el ayuntamiento o en la aplicación de mapas antes de una visita a altas horas de la noche.
 
 Aquí importa más la estación que la hora. Astaná figura entre las capitales más frías del mundo: en enero las temperaturas suelen quedar muy por debajo de cero y el viento de la estepa barre la despejada Margen Izquierda. La época más agradable va de finales de mayo a principios de septiembre. En junio, gracias a las largas tardes del norte, la luz del día se prolonga hasta tarde.
 

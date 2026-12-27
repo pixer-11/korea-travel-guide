@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: fujairah-fujairah-fort
-srcHash: '84834e884531'
+srcHash: 'dfd1ba8ac799'
 title: 'Fuerte de Fujairah: Guía de viaje'
 description: El Fuerte de Fujairah es el fuerte en pie más antiguo de los Emiratos Árabes Unidos, construido entre 1500 y 1550 d. C. sobre un afloramiento rocoso en Al Sharyah, justo al lado del Museo de Fujairah.
 quickAnswer: El Fuerte de Fujairah (Fujairah Fort) es el fuerte en pie más antiguo de los Emiratos Árabes Unidos, construido entre 1500 y 1550 d. C. sobre un afloramiento rocoso en Al Sharyah, justo al lado del Museo de Fujairah. Calcula entre 30 y 45 minutos para recorrer los terrenos y subir hacia las torres; ve a primera hora de la mañana o justo antes de la puesta de sol para evitar el calor y aprovechar la mejor luz para las fotos. Combina bien con el Heritage Village (Aldea del Patrimonio) situado a sus pies y con el museo de al lado, así que reserva medio día para todo el conjunto.
@@ -26,7 +26,7 @@ La estructura está construida con materiales locales (piedra, adobe y coral) y 
 
 ## Cómo llegar
 
-El Fuerte de Fujairah se encuentra en Al Sharyah, justo al lado del Museo de Fujairah (el código Plus Code de Google de la zona es 48QP+FRQ). Está a poca distancia en coche del centro de la ciudad de Fujairah. La mayoría de los visitantes llega en taxi o en coche de alquiler, ya que los emiratos de la Costa Este de los EAU no cuentan con red de metro.
+El Fuerte de Fujairah se encuentra en Al Sharyah, justo al lado del Museo de Fujairah (Plus Code 48QP+FRQ). Está a poca distancia en coche del centro de la ciudad de Fujairah. La mayoría de los visitantes llega en taxi o en coche de alquiler, ya que los emiratos de la Costa Este de los EAU no cuentan con red de metro.
 
 Suele haber estacionamiento informal cerca del museo y del Heritage Village, al pie de la colina. Si vienes desde Dubái o Sharjah, el trayecto cruzando las montañas Hajar por la autopista E99 o E84 lleva aproximadamente entre 1,5 y 2 horas, y el fuerte se puede añadir fácilmente a una excursión de un día que también incluya la Mezquita de Al Bidyah o las playas de Fujairah.
 

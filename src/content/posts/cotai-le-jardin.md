@@ -16,23 +16,24 @@ heroImage:
     y: 55
 gallery: []
 place:
-  id: "ChIJP7sOuB5xATQRarcm62qvEoY"
-  name: "Le Jardin"
-  address: "Estr. do Istmo, Macao"
+  id: ChIJP7sOuB5xATQRarcm62qvEoY
+  name: Le Jardin
+  address: Estr. do Istmo, Macao
   rating: 4.3
   userRatingsTotal: 85
-  googleMapsUrl: "https://maps.google.com/?cid=9660977024409712490&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=9660977024409712490&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 22.143482
   lng: 113.56469539999999
   openingHours:
-    - "Monday: 10:00 AM – 8:00 PM"
-    - "Tuesday: 10:00 AM – 8:00 PM"
-    - "Wednesday: 10:00 AM – 8:00 PM"
-    - "Thursday: 10:00 AM – 8:00 PM"
-    - "Friday: 10:00 AM – 8:00 PM"
-    - "Saturday: 10:00 AM – 8:00 PM"
-    - "Sunday: 10:00 AM – 8:00 PM"
+    - 'Monday: 10:00 AM – 8:00 PM'
+    - 'Tuesday: 10:00 AM – 8:00 PM'
+    - 'Wednesday: 10:00 AM – 8:00 PM'
+    - 'Thursday: 10:00 AM – 8:00 PM'
+    - 'Friday: 10:00 AM – 8:00 PM'
+    - 'Saturday: 10:00 AM – 8:00 PM'
+    - 'Sunday: 10:00 AM – 8:00 PM'
+  hoursSource: https://www.parisianmacao.com/amenities/le-jardin.html
 tags:
   - "cotai"
   - "park"
@@ -41,7 +42,7 @@ faq:
   - q: Where exactly is Le Jardin in Cotai?
     a: It's on Estrada do Istmo, the main road along the Cotai Strip. City of Dreams, The Parisian and The Londoner also have addresses on this road.
   - q: What are Le Jardin's opening hours?
-    a: Google lists it as open 10am–8pm every day. Park hours can change with the season and on holidays, so check before you go.
+    a: It's open 10am–8pm every day, with last entry at 7:30pm.
   - q: How do I get there from the ferry terminals?
     a: Take a free resort shuttle from the Outer Harbour or Taipa Ferry Terminal to a Cotai resort on Estrada do Istmo, then walk. The LRT Taipa Line and taxis also serve the area.
   - q: How long should I spend there?
@@ -50,6 +51,7 @@ faq:
     a: October to December is drier and milder. In summer, go after 10am or late in the day, and carry an umbrella for sudden storms.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 ## A garden on the Strip
 
@@ -69,11 +71,11 @@ On foot, the resort walkways make the Strip feel smaller than it is. At street l
 
 ## Timing your stop
 
-Google lists the hours as 10am–8pm daily. Park hours can change with the season and on holidays, so check before a special trip.
+The garden is open 10am–8pm daily, and the last visitors are let in at 7:30pm.
 
 - **Morning, after 10am:** Cotai's casinos and malls are quietest early, and so is the street outside.
 - **Late afternoon:** in Macau's hot, humid summer (roughly May to September), wait until the sun is lower before sitting outdoors.
-- **Before 8pm:** the resort façades along Estrada do Istmo light up after dark. Arrive in the hour before closing and you get the change from daylight to neon.
+- **Around sunset:** the resort façades along Estrada do Istmo light up after dark. Be inside by 7:30pm and you get the change from daylight to neon.
 
 Autumn and early winter, from about October to December, bring drier, milder air. That's the most comfortable time of year for anything outdoors in Macau.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tokyo-ise-sueyoshi
-srcHash: '6f094c0c2098'
+srcHash: '28afdf9458f5'
 title: 'Ise Sueyoshi: dónde comer en Tokio'
 description: Ise Sueyoshi es un pequeño restaurante kaiseki, con barra y mesas, en Nishiazabu, Minato City, conocido por su menú japonés de varios tiempos, de inspiración estacional y presentación meticulosa, y por una calificación de 4.9 entre más de 450 comensales.
 quickAnswer: 'Ise Sueyoshi es un pequeño restaurante kaiseki, con barra y mesas, en Nishiazabu, Minato City, conocido por su menú japonés de varios tiempos, de inspiración estacional y presentación meticulosa, y por una calificación de 4.9 entre más de 450 comensales. Es un lugar pensado para ocasiones especiales y solo con reserva, no para llegar por su cuenta: conviene reservar con semanas de antelación, vestir de manera formal-casual y reservar toda una velada (entre dos y tres horas aproximadamente) para disfrutar la experiencia completa del menú.'
@@ -20,9 +20,9 @@ faq:
 
 ## Por qué ir
 
-Ise Sueyoshi se ha ganado la reputación de ser una de esas barras kaiseki de Tokio que brillan discretamente, el tipo de lugar del que hablan los locales en voz baja y no el que aparece en carteles de neón. El consenso de la crítica es sencillo: una sala íntima y minimalista, y platos tradicionales japoneses de varios tiempos servidos con esmero.
+Ise Sueyoshi se ha ganado la reputación de ser una de esas barras kaiseki de Tokio que brillan discretamente, el tipo de lugar del que hablan los locales en voz baja y no el que aparece en carteles de neón. La sala es íntima y minimalista, y cada plato del menú tradicional de varios tiempos se presenta con esmero.
 
-Con una calificación de 4.9 basada en 451 reseñas, se ubica firmemente entre los restaurantes japoneses de alta cocina mejor valorados de Tokio, y los elogios suelen destacar menos el espectáculo que la precisión: ingredientes de temporada, una presentación contenida y un ritmo tranquilo y sin prisas que permite que cada plato se aprecie por sí mismo.
+Los elogios que recibe destacan menos el espectáculo que la precisión: ingredientes de temporada, una presentación contenida y un ritmo tranquilo y sin prisas que permite que cada plato se aprecie por sí mismo.
 
 Este no es un restaurante en el que uno entra por casualidad entre paradas turísticas. Es una comida de destino, el tipo de cena alrededor de la cual se planea un viaje a Tokio, sobre todo si interesa el kaiseki (el formato tradicional de varios tiempos construido en torno a la estacionalidad, el equilibrio y el oficio) pero se busca un ambiente más íntimo y menos turístico que el de los grandes restaurantes de hotel.
 

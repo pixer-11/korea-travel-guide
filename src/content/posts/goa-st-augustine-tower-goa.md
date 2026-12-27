@@ -26,22 +26,21 @@ gallery:
 place:
   id: ChIJ7YKn9fG-vzsRqG6gJbaQxPs
   name: St. Augustine Tower Goa
-  address: 'Church of St. Augustine Ruins, Old Goa, Goa 403402, India'
+  address: Church of St. Augustine Ruins, Old Goa, Goa 403402, India
   rating: 4.5
   userRatingsTotal: 4290
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=18141784310944919208&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=18141784310944919208&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 15.5005094
   lng: 73.9064616
   openingHours:
-    - 'Monday: 9:00 AM – 5:00 PM'
-    - 'Tuesday: 9:00 AM – 5:00 PM'
-    - 'Wednesday: 9:00 AM – 5:00 PM'
-    - 'Thursday: 9:00 AM – 5:00 PM'
-    - 'Friday: 9:00 AM – 5:00 PM'
-    - 'Saturday: 9:00 AM – 5:00 PM'
-    - 'Sunday: 9:00 AM – 5:00 PM'
+    - 'Monday: 8:30 AM – 5:30 PM'
+    - 'Tuesday: 8:30 AM – 5:30 PM'
+    - 'Wednesday: 8:30 AM – 5:30 PM'
+    - 'Thursday: 8:30 AM – 5:30 PM'
+    - 'Friday: 8:30 AM – 5:30 PM'
+    - 'Saturday: 8:30 AM – 5:30 PM'
+    - 'Sunday: 8:30 AM – 5:30 PM'
   busyness:
     updated: 2026-11-05T00:00:00.000Z
     weekdayQuiet:
@@ -57,38 +56,25 @@ place:
       - 15
       - 16
     venueId: ven_7350785161624a6736477152737a762d4766396e4b59374a496843
+  hoursSource: https://asi.nic.in/pages/WorldHeritageChurchesandConventsofGoa
 tags:
   - goa
   - old quarter
-quickAnswer: St. Augustine Tower in Old Goa is the 46m laterite bell tower left standing from an Augustinian church complex completed in 1602, on Holy Hill a short walk from the Basilica of Bom Jesus. It is listed as open 9am–5pm. The quietest times are usually 9am–11am on weekdays and 9am–10am on weekends; weekends from 11am to 5pm are the time to avoid.
+quickAnswer: St. Augustine Tower in Old Goa is the 46m laterite bell tower left standing from an Augustinian church complex completed in 1602, on Holy Hill a short walk from the Basilica of Bom Jesus. It's open 8:30am–5:30pm every day. The quietest times are usually before 11am on weekdays and before 10am on weekends; weekends from 11am to 5pm are the time to avoid.
 faq:
   - q: When is the quietest time to visit St. Augustine Tower?
-    a: >-
-      Typically 9am–11am on weekdays and 9am–10am on weekends. Avoid weekends
-      between 11am and 5pm, when it is usually busiest.
+    a: Typically before 11am on weekdays and before 10am on weekends. Avoid weekends between 11am and 5pm, when it is usually busiest.
   - q: How do I get to St. Augustine Tower from Panaji?
-    a: >-
-      Old Goa is about 10km east of Panaji. Local buses run from the Kadamba bus
-      stand, and taxis and scooters are common. The tower is a short uphill walk
-      from the Basilica of Bom Jesus on Holy Hill.
+    a: Old Goa is about 10km east of Panaji. Local buses run from the Kadamba bus stand, and taxis and scooters are common. The tower is a short uphill walk from the Basilica of Bom Jesus on Holy Hill.
   - q: Can you climb the tower?
-    a: >-
-      No. The tower is a fragile ruin, the last standing part of a church that
-      collapsed in stages from 1842 onwards. You see it from the ground and walk
-      the excavated church footprint around it.
+    a: No. The tower is a fragile ruin, the last standing part of a church that collapsed in stages from 1842 onwards. You see it from the ground and walk the excavated church footprint around it.
   - q: How long should I spend there?
-    a: >-
-      About 30–45 minutes for the ruins alone. Allow half a day if you add the
-      Basilica of Bom Jesus, Sé Cathedral, the Church of St. Francis of Assisi
-      and the Archaeological Museum.
+    a: About 30–45 minutes for the ruins alone. Allow half a day if you add the Basilica of Bom Jesus, Sé Cathedral, the Church of St. Francis of Assisi and the Archaeological Museum.
   - q: What are the opening hours?
-    a: >-
-      The current listing shows 9am–5pm. Heritage sites can change hours by
-      season and on holidays, so check the posted information or the official
-      listing before you go.
+    a: The site is open 8:30am–5:30pm every day, public holidays included.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-06'
+updatedDate: '2026-12-27'
 ---
 ## Four storeys of rust-red stone
 
@@ -112,7 +98,7 @@ Once you're in Old Goa, the tower sits up the lane behind the main church cluste
 
 ## Walking the ruins without the crowds
 
-This is a well-known stop on the Old Goa circuit, and the tour coaches find it. The quietest windows are usually 9am–11am on weekdays and 9am–10am on weekends. Try not to arrive on a weekend between 11am and 5pm. That's when groups pile in after the Basilica.
+This is a well-known stop on the Old Goa circuit, and the tour coaches find it. The quietest windows are usually before 11am on weekdays and before 10am on weekends. Try not to arrive on a weekend between 11am and 5pm. That's when groups pile in after the Basilica.
 
 A few practical habits help:
 
@@ -121,7 +107,7 @@ A few practical habits help:
 - **Dress for the church next door.** The ruin itself isn't a place of worship, but most people pair it with the Basilica and Sé Cathedral, which still hold services. Covered shoulders and knees keep the day simple.
 - **Check details at the gate.** The site is run as a protected monument. Entry rules and any ticketing are posted at the entrance, and the official Archaeological Survey of India listings carry current information.
 
-The listing shows 9am–5pm. Heritage sites shift their hours through the year and around holidays, though, so confirm before you make a special trip.
+The site is open 8:30am–5:30pm every day, public holidays included, so an early start is easy here.
 
 ## Pairing it with the rest of Old Goa
 

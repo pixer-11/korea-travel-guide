@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: phuket-windmill-viewpoint
-srcHash: '9ec3fa594b42'
+srcHash: '8f5c35a7f9ad'
 title: 'Windmill Viewpoint: guía de viaje de Phuket (4.7★)'
 description: 'En lo alto de la loma que domina la playa de Ya Nui, en Rawai, entre Nai Harn y el cabo Promthep, Windmill Viewpoint es uno de los lugares gratuitos preferidos para ver el atardecer en el extremo sur de Phuket. 4.7★ (6,535 reseñas): opiniones de los visitantes, horario y consejos.'
 quickAnswer: En lo alto de la loma que domina la playa de Ya Nui, en Rawai, entre Nai Harn y el cabo Promthep, Windmill Viewpoint es uno de los lugares gratuitos preferidos para ver el atardecer en el extremo sur de Phuket. Conviene llegar una hora antes de la puesta de sol para encontrar un buen rincón en la hierba y dónde aparcar. La mejor época es la estación seca, de noviembre a abril.
@@ -22,11 +22,11 @@ faq:
 
 El lugar debe su nombre a su elemento más visible: un alto aerogenerador blanco plantado en el promontorio que domina Ya Nui. Bajo él, la colina desciende hacia el mar de Andamán. No hay taquilla ni pasarelas; solo un apartadero junto a la carretera, un quiosco y una pendiente de hierba que se abre a una amplia extensión de agua.
 
-La mayoría de la gente acude durante la hora del atardecer, y basta un minuto después de aparcar para entender por qué. El sol se pone sobre el mar abierto mientras la costa se curva a ambos lados. Según Google, el lugar está abierto las 24 horas, aunque en realidad se trata de un mirador sin vallar junto a una vía pública, no de un recinto con puertas.
+La mayoría de la gente acude durante la hora del atardecer, y basta un minuto después de aparcar para entender por qué. El sol se pone sobre el mar abierto mientras la costa se curva a ambos lados. Es un mirador sin vallar junto a una vía pública, así que puede detenerse a cualquier hora.
 
 ## Cómo interpretar la vista
 
-Sitúese de cara al mar para orientarse. Esto es lo que tendrá delante:
+Sitúese de cara al mar para orientarse. Esto es lo que podrá ver a su alrededor:
 
 - **Playa de Ya Nui**: la pequeña cala que queda justo debajo, muy frecuentada para hacer esnórquel y kayak.
 - **Koh Man**: el islote situado frente a la costa de Ya Nui.
@@ -76,7 +76,7 @@ La calidad del atardecer depende de la estación. En Phuket, la temporada seca v
 
 Entre mayo y octubre, más o menos, el monzón del suroeste trae nubes, chubascos y mar más agitado, y las tardes son una lotería. A veces una nube de tormenta se abre y la puesta de sol supera a cualquiera de la estación seca, pero a menudo el sol simplemente se esfuma entre el gris. Consulte la nubosidad del día antes de desplazarse al sur y lleve protección contra la lluvia para la vuelta en moto.
 
-Reserve entre 45 minutos y una hora y media: tiempo suficiente para llegar, acomodarse, ver la puesta de sol y marcharse antes de que la carretera se llene.
+Para ver la puesta de sol, reserve alrededor de una hora y media. Es tiempo suficiente para llegar, acomodarse, ver la puesta de sol y esperar a que se despeje la carretera tras la primera oleada de tráfico.
 
 ## Antes o después: la ruta por Rawai
 

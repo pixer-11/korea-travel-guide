@@ -77,12 +77,12 @@ faq:
   - q: How do I get there by public transport?
     a: The nearest Metro stations are Kalighat and Rabindra Sarobar on the Blue Line (Line 1). From either one, take a short auto-rickshaw or cab ride to Golpark. Ballygunge suburban station is also nearby.
   - q: What are the opening hours?
-    a: It's open 8am–11pm every day of the week. Hours can change, so check the café's Google listing before you go.
+    a: It's open 8am–11pm every day of the week. Hours can change, so check with the café before you go.
   - q: What else is nearby?
     a: Gariahat Market and the shopping streets around Gariahat crossing, the Ramakrishna Mission Institute of Culture at the Golpark roundabout, Rabindra Sarobar lake, and Dakshinapan Shopping Complex in Dhakuria are all close by.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-27'
 ---
 
 ## A café with a club for an address

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: san-sebastian-monte-urgull
-srcHash: '8641f2f3063e'
+srcHash: '95cca82ad2d2'
 title: 'Monte Urgull: guía de viaje de San Sebastián (4.7★)'
 description: Al borde de la Parte Vieja de San Sebastián se alza el Monte Urgull, una colina cubierta de bosque. Con 4.7★ (714 reseñas), le contamos qué opinan los visitantes, cuál es su horario y algunos consejos prácticos.
 quickAnswer: Al borde de la Parte Vieja de San Sebastián se alza el Monte Urgull, una colina cubierta de bosque. Desde lo alto, las murallas del castillo y la estatua del Sagrado Corazón dominan la bahía de La Concha, el puerto y la Isla Santa Clara. Se sube a pie desde la Plaza de la Trinidad o desde el puerto. Hasta la cima se tarda unos 20–30 minutos, y para recorrer toda la colina conviene reservar 1.5–2 horas. Como el horario del parque varía a lo largo del año, consulte la web oficial del ayuntamiento si piensa ir a primera o a última hora.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo se sube al Monte Urgull?
     a: A pie. Hay caminos escalonados que parten de la Plaza de la Trinidad, junto al Museo San Telmo, en la Parte Vieja, y otros que arrancan del puerto pesquero, cerca del Aquarium. También se puede subir por las escaleras que salen del Paseo Nuevo. Desde la Parte Vieja, la cima queda a unos 20–30 minutos.
   - q: ¿Cuál es el horario del Monte Urgull?
-    a: Se trata de un parque cerrado con verjas. Según Google, abre a diario de 8am–9pm, aunque el horario cambia a lo largo del año. Antes de ir, consulte en la web oficial del Ayuntamiento de San Sebastián el horario del mes en curso.
+    a: Es un parque con verjas que cierra por la noche. Del 1 de mayo al 30 de septiembre abre de 8am a 9pm y del 1 de octubre al 30 de abril, de 8am a 7:30pm.
   - q: ¿Cuánto tiempo hay que dedicar al Monte Urgull?
     a: Con 1.5–2 horas aproximadamente da tiempo a llegar al Castillo de la Mota y a la estatua del Sagrado Corazón, y a recorrer las antiguas baterías de cañones. Además, sobra tiempo para visitar el Cementerio de los Ingleses, en la ladera norte. Si solo quiere subir a la cima y bajar, le bastará con menos de una hora.
   - q: ¿Qué hay en la cima del Monte Urgull?
@@ -77,7 +77,7 @@ Si llega a primera hora de la mañana, lo normal es que comparta las baterías c
 
 ## Horario de apertura
 
-El Monte Urgull es un parque con verjas. Según Google, abre todos los días de la semana de 8am–9pm. Este tipo de horarios varía a lo largo del año, y en verano el parque suele cerrar más tarde que en invierno. Si piensa subir al amanecer o al atardecer, consulte antes en la web del Ayuntamiento de San Sebastián el horario del mes en curso.
+El Monte Urgull es un parque con verjas. Abre todos los días a las 8am y cierra a las 9pm de mayo a septiembre y a las 7:30pm de octubre a abril. En junio y julio, el sol sale antes de que se abran las verjas y se pone después de que se cierren.
 
 Dentro de ese horario, cualquier momento del día es bueno para subir. Las mañanas, más frescas, invitan a la ascensión. Por la tarde, en cambio, la luz queda a la espalda y resulta ideal para fotografiar La Concha. Incluso en los días grises del Atlántico merece la pena la subida: las baterías y el bosque ganan encanto con un poco de bruma.
 

@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: coloane-village-hac-sa-reservoir-barbecue-park
-srcHash: 'aff801780e13'
+srcHash: 'd97b8c774dbc'
 title: 'Parque de Barbacoas del Embalse de Hác Sá: guía de viaje de Hac Sa (4.3★)'
 description: 'En la Estrada de Hac Sa, en Coloane (Macao), a pocos pasos tierra adentro de la playa de Hac Sa, se encuentra el Parque de Barbacoas del Embalse de Hác Sá. Valoración de 4.3★ (165 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: El Parque de Barbacoas del Embalse de Hác Sá (Hác Sá Reservoir Barbecue Park) se encuentra en la Estrada de Hac Sa, en Coloane (Macao), a un corto paseo tierra adentro de la playa de Hac Sa. Ofrece barbacoas públicas, un sendero que rodea el embalse y un tobogán de cristal para niños. Según Google, abre las 24 horas, aunque se disfruta mucho más de día y con tiempo seco, entre octubre y diciembre.
+quickAnswer: El Parque de Barbacoas del Embalse de Hác Sá (Hác Sá Reservoir Barbecue Park) se encuentra en la Estrada de Hac Sa, en Coloane (Macao), a un corto paseo tierra adentro de la playa de Hac Sa. Ofrece barbacoas públicas, un sendero que rodea el embalse y un tobogán de cristal para niños. La mejor forma de disfrutarlo es visitarlo de día y con tiempo seco, entre octubre y diciembre.
 faq:
   - q: ¿Cómo se llega al Parque de Barbacoas del Embalse de Hác Sá?
     a: Puede tomar un autobús en dirección a la playa de Hac Sa (líneas como la 21A, la 25 y la 26A) y continuar a pie desde allí, o bien ir en taxi desde Cotai, un trayecto de unos 15 a 20 minutos. Consulte las líneas vigentes en la aplicación de la DSAT y organice la vuelta con antelación, porque en Coloane escasean los taxis.
@@ -58,7 +58,7 @@ El billete de autobús se paga con la tarjeta Macau Pass o en monedas. En Coloan
 
 Los veranos de Macao son calurosos, húmedos y lluviosos. La temporada de tifones va aproximadamente de junio a octubre, y las alertas por tormenta pueden obligar a cerrar los espacios al aire libre con poca antelación. De octubre a diciembre el aire es más seco y fresco: las mejores condiciones para ponerse junto al fuego.
 
-Aunque Google indica que el parque abre las 24 horas, tanto el sendero como el tobogán son actividades diurnas, y la playa y los restaurantes cercanos tienen más vida antes de que anochezca. Entre semana suele haber más calma que los fines de semana y festivos, cuando las familias de la península bajan a pasar el día.
+Tanto recorrer el sendero como tirarse por el tobogán son actividades diurnas, y la playa y los restaurantes cercanos tienen más vida antes de que anochezca. Entre semana suele haber más calma que los fines de semana y festivos, cuando las familias de la península bajan a pasar el día.
 
 ## Qué más ver en Coloane
 

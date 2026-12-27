@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: bandung-hummingbird-eatery-space
-srcHash: '663ee39b1959'
+srcHash: 'd76443f86226'
 title: 'Hummingbird Eatery & Space: dónde comer en Bandung'
 description: En la calle Jl. Progo, en el barrio de Citarum (Bandung), Hummingbird Eatery & Space es un café abierto todo el día, rodeado de vegetación y con varias terrazas. Su carta reúne clásicos indonesios, platos occidentales, crepes y jugos naturales.
-quickAnswer: En la calle Jl. Progo, en el barrio de Citarum (Bandung), Hummingbird Eatery & Space es un café abierto todo el día, rodeado de vegetación y con varias terrazas. Su carta reúne clásicos indonesios, platos occidentales, crepes y jugos naturales. Su valoración de 4.7, con casi 13,000 reseñas, confirma que es un local muy concurrido y de verdadero éxito. Para no coincidir con las aglomeraciones del fin de semana, conviene ir un día laborable por la mañana o a media tarde. Sus precios son moderados para la ciudad (nivel de precio 2).
+quickAnswer: En la calle Jl. Progo, en el barrio de Citarum (Bandung), Hummingbird Eatery & Space es un café abierto todo el día, rodeado de vegetación y con varias terrazas. Su carta reúne clásicos indonesios, platos occidentales, crepes y jugos naturales. Su valoración de 4.8, con más de 13,000 reseñas, confirma que es un local muy concurrido y de verdadero éxito. Para no coincidir con las aglomeraciones del fin de semana, conviene ir un día laborable por la mañana o a media tarde. Sus precios son moderados para la ciudad (nivel de precio 2).
 faq:
   - q: ¿Cómo se llega a Hummingbird Eatery & Space sin coche?
-    a: Lo más sencillo es pedir un vehículo por Grab o Gojek, las principales aplicaciones de transporte de Indonesia, porque ni el tren ni el metro llegan a la zona de Citarum y Progo. Desde la estación de Bandung o desde barrios cercanos como Dago, el trayecto suele durar entre 10 y 15 minutos.
+    a: Conviene pedir un vehículo por Grab o Gojek, las principales aplicaciones de transporte de Indonesia, porque ni el tren ni el metro llegan a la zona de Citarum y Progo. El trayecto suele durar entre 10 y 15 minutos desde la estación de Bandung y entre 5 y 10 minutos desde Dago.
   - q: ¿Cuánto cuesta una comida?
-    a: Para Bandung, sus precios son moderados (nivel 2 en Google). La cuenta se parece más a la de un restaurante informal con servicio de mesa que a la de un puesto callejero. Para comer bien, calcule varios platos; si busca algo ligero, basta con compartir una crepe y un jugo.
+    a: Para Bandung, sus precios son moderados. La cuenta se parece más a la de un restaurante informal con servicio de mesa que a la de un puesto callejero. Para comer bien, calcule varios platos; si busca algo ligero, basta con compartir una crepe y un jugo.
   - q: ¿Cuál es el mejor momento para evitar las aglomeraciones?
     a: Hay más tranquilidad entre semana por la mañana, antes de las 11 am, o a media tarde, hacia las 2–4 pm. Dada su popularidad, la mayor afluencia se concentra en las comidas y los desayunos tardíos del fin de semana (12–2 pm).
   - q: ¿Cuánto tiempo conviene reservar para la visita?
@@ -24,7 +24,7 @@ En Citarum, una zona residencial a pocos minutos del centro, se encuentra un peq
 
 Su carta está pensada para contentar a un público variado: el nasi goreng y el rendang comparten espacio con pastas, hamburguesas, crepes y jugos prensados en frío.
 
-Hoy figura entre los restaurantes con más reseñas de la ciudad, con casi 13,000 opiniones y una media de 4.8. De ello se deducen dos cosas: la cocina y el entorno no suelen decepcionar, y difícilmente estará solo, sobre todo en fin de semana.
+Figura entre los restaurantes con más reseñas de la ciudad, con más de 13,000 opiniones y una media de 4.8, así que cuente con encontrar bastante gente, sobre todo los fines de semana.
 
 ## Cómo llegar
 

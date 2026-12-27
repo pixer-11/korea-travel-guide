@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: ushuaia-cartel-ushuaia
-srcHash: 'c2ae354d2ad8'
+srcHash: 'e0ffbd1e0705'
 title: 'Cartel de Ushuaia: guía de viaje (4.8★)'
 description: El Cartel de Ushuaia es un letrero al aire libre con el nombre de la ciudad, situado en la calle Luis Pedro Fique de Ushuaia (Tierra del Fuego), y la parada obligada para la foto del «fin del mundo». Tiene una valoración de 4.8★ (3,709 reseñas). Aquí encontrará qué opinan los visitantes, el horario y algunos consejos.
-quickAnswer: En la calle Luis Pedro Fique de Ushuaia (Tierra del Fuego) se alza el Cartel de Ushuaia, un letrero al aire libre que forma con grandes letras el nombre de la ciudad y que se ha convertido en la parada clásica para la foto del «fin del mundo». Según Google, está abierto las 24 horas, y fotografiarse frente a él no cuesta nada. Como suele haber que esperar un poco a que las letras queden libres, conviene reservarle entre 15 y 20 minutos y aprovechar para pasear junto a la bahía.
+quickAnswer: En la calle Luis Pedro Fique de Ushuaia (Tierra del Fuego) se alza el Cartel de Ushuaia, un letrero al aire libre que forma con grandes letras el nombre de la ciudad y que se ha convertido en la parada clásica para la foto del «fin del mundo». Puede visitarlo a cualquier hora y ponerse delante del cartel no cuesta nada. Como suele haber que esperar un poco a que las letras queden libres, conviene reservarle entre 15 y 20 minutos y aprovechar para pasear junto a la bahía.
 faq:
   - q: ¿Dónde se encuentra exactamente el Cartel de Ushuaia?
-    a: Según Google, está en la calle Luis Pedro Fique, en Ushuaia. La mayoría de los visitantes llegan bajando a pie desde la avenida San Martín hacia la bahía. Muy cerca, en la costanera, se encuentran el Muelle Turístico y el Museo Marítimo y del Presidio.
+    a: Está en la calle Luis Pedro Fique, en Ushuaia. La mayoría de los visitantes llegan bajando a pie desde la avenida San Martín hacia la bahía. Muy cerca, en la costanera, se encuentran el Muelle Turístico y el Museo Marítimo y del Presidio.
   - q: ¿Cuál es el mejor momento para fotografiar el cartel?
-    a: Al ser un letrero al aire libre, Google indica que está abierto las 24 horas. Las tardes de verano ofrecen una luz larga que se prolonga hasta muy tarde. A primera hora de la mañana suele haber menos gente que cuando llegan los pasajeros de los cruceros y salen las excursiones. Si al pasar ve las montañas despejadas, haga la foto enseguida, porque el tiempo cambia muy rápido.
+    a: Como es un letrero al aire libre, puede visitarlo a cualquier hora. Las tardes de verano ofrecen una luz larga que se prolonga hasta muy tarde. A primera hora de la mañana suele haber menos gente que cuando llegan los pasajeros de los cruceros y salen las excursiones. Si al pasar ve las montañas despejadas, haga la foto enseguida, porque el tiempo cambia muy rápido.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Unos 15–20 minutos, contando la breve espera hasta que le llegue el turno. Puede completar la visita con un paseo por la bahía hasta el Muelle Turístico o el museo del presidio.
   - q: ¿Suele haber mucha gente?
@@ -26,7 +26,7 @@ Su encanto se debe al paisaje que asoma tras las letras. Ushuaia ocupa una estre
 
 ## Cómo llegar al cartel
 
-Google lo sitúa en la calle Luis Pedro Fique. Desde el centro, la mayoría de los visitantes bajan hacia la bahía desde la avenida San Martín, la principal calle comercial. Ushuaia es una ciudad pequeña y en pendiente, de modo que cuesta abajo suele encontrarse el agua.
+Está en la calle Luis Pedro Fique. Desde el centro, la mayoría de los visitantes bajan hacia la bahía desde la avenida San Martín, la principal calle comercial. Ushuaia es una ciudad pequeña y en pendiente, de modo que cuesta abajo suele encontrarse el agua.
 
 Puntos de referencia cercanos:
 

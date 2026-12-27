@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: borjomi-borjomi-park
-srcHash: 'c7a1c5107d13'
+srcHash: '31a83e4874e9'
 title: 'borjomi-park: guía de viaje (4.6★)'
 description: borjomi-park es una pequeña posada de Borjomi (Georgia), situada en 5 Ketevan Tsamebuli St y con valoraciones altas de forma constante.
 quickAnswer: borjomi-park es una pequeña posada de Borjomi (Georgia), situada en 5 Ketevan Tsamebuli St y con valoraciones altas de forma constante. Es una buena opción para quien busque una base tranquila desde la que visitar el parque de aguas minerales de la ciudad, las piscinas sulfurosas que hay garganta arriba y el Parque Nacional de Borjomi-Kharagauli. Conviene confirmar los horarios de apertura y de registro de entrada con el anfitrión antes del viaje.
@@ -20,7 +20,7 @@ faq:
 
 ## Qué está reservando en realidad
 
-Lo primero es aclarar el nombre. Google clasifica borjomi-park como posada, con dirección en 5 Ketevan Tsamebuli St, y no como el célebre parque de aguas minerales de la ciudad. Las búsquedas de «parque de Borjomi» confunden ambos lugares continuamente, así que asegúrese de saber cuál de los dos le interesa.
+Lo primero es aclarar el nombre. El Borjomi Park del que hablamos es una posada, no el célebre parque de aguas minerales de la ciudad. Su dirección es 5 Ketevan Tsamebuli St. Las búsquedas de «parque de Borjomi» confunden ambos lugares continuamente, así que asegúrese de saber cuál de los dos le interesa.
 
 Se trata de un alojamiento pequeño, con un número moderado de reseñas y una puntuación alta muy constante entre sus huéspedes. Resulta, por tanto, un hallazgo más tranquilo que los grandes hoteles de la ribera. Consulte el anuncio actualizado para conocer los detalles de las habitaciones, el desayuno y los servicios.
 

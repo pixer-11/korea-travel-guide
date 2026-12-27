@@ -1,9 +1,6 @@
 ---
 title: 'GYUKATSU Kyoto Katsugyu Kyoto Ekimae: Where to Eat'
-description: >-
-  GYUKATSU Kyoto Katsugyu Kyoto Ekimae is a breaded, deep-fried beef cutlet
-  (gyukatsu) specialist steps from Kyoto Station, best eaten for lunch when
-  queues are shorter.
+description: GYUKATSU Kyoto Katsugyu Kyoto Ekimae specialises in breaded, deep-fried beef cutlets (gyukatsu) just steps from Kyoto Station. Come for lunch when queues are shorter.
 country: Japan
 region: Kyoto
 category: restaurant
@@ -58,40 +55,20 @@ place:
 tags:
   - kyoto
   - local restaurant
-quickAnswer: >-
-  GYUKATSU Kyoto Katsugyu Kyoto Ekimae is a breaded, deep-fried beef cutlet
-  (gyukatsu) specialist steps from Kyoto Station, best eaten for lunch when
-  queues are shorter. Order the set menu, cook your slices on the individual
-  tabletop stone to your preferred doneness, and expect a mid-range meal for the
-  city (Google's price level 2). Budget 15–30 minutes of wait outside peak lunch
-  or dinner rush.
+quickAnswer: GYUKATSU Kyoto Katsugyu Kyoto Ekimae specialises in breaded, deep-fried beef cutlets (gyukatsu) just steps from Kyoto Station. Come for lunch when queues are shorter. Order the set menu, cook your slices on the individual tabletop stone to your preferred doneness, and expect a mid-range meal for the city. Allow 15–30 minutes to queue during the lunch or dinner rush.
 faq:
   - q: How do I get to GYUKATSU Kyoto Katsugyu Kyoto Ekimae?
-    a: >-
-      It's in Maoyachō, Shimogyo Ward, an easy walk from Kyoto Station's
-      central/north exits — reachable via JR lines, the Karasuma subway line, or
-      the city bus terminal at the station.
+    a: It's in Maoyachō, Shimogyo Ward, an easy walk from Kyoto Station's central/north exits — reachable via JR lines, the Karasuma subway line, or the city bus terminal at the station.
   - q: How much does a meal cost?
-    a: >-
-      Google lists it at price level 2 (moderate); expect a mid-range meal for
-      the city for a standard gyukatsu set with rice, miso soup, and cabbage.
-  - q: 'How long does a meal take, including waiting?'
-    a: >-
-      Plan for 45–75 minutes total: 15–30 minutes waiting during peak lunch
-      (12:00–13:30) or dinner (18:30–20:00), plus 30-40 minutes to eat and sear
-      the beef at your own pace.
+    a: Expect a mid-range meal for the city for a standard gyukatsu set with rice, miso soup, and cabbage.
+  - q: How long does a meal take, including waiting?
+    a: 'Plan for 45–75 minutes total: 15–30 minutes waiting during peak lunch (12:00–13:30) or dinner (18:30–20:00), plus 30-40 minutes to eat and sear the beef at your own pace.'
   - q: What should I order?
-    a: >-
-      Start with the standard gyukatsu set (teishoku), which includes rice, miso
-      soup, and cabbage; try the beef with the soy-based tare, wasabi, and salt
-      before deciding on one sauce.
+    a: Start with the standard gyukatsu set (teishoku), which includes rice, miso soup, and cabbage; try the beef with the soy-based tare, wasabi, and salt before deciding on one sauce.
   - q: What's nearby if I have extra time?
-    a: >-
-      Kyoto Tower, Higashi Hongan-ji temple, and Isetan's basement food hall are
-      all within a 10–15 minute walk, making it easy to combine the meal with
-      light sightseeing near the station.
+    a: Kyoto Tower, Higashi Hongan-ji temple, and Isetan's basement food hall are all within a 10–15 minute walk, making it easy to combine the meal with light sightseeing near the station.
 aiGenerated: true
-updatedDate: '2026-12-13'
+updatedDate: '2026-12-27'
 ---
 
 ## Why go
@@ -118,6 +95,6 @@ Given the review volume, expect a line at conventional mealtimes, typically some
 
 ## Nearby & tips
 
-Because gyukatsu is meant to be seared to order, don't rush the tabletop cooking, the beef continues to cook slightly after you plate it, so err toward less time on the stone than you think you need. Bring a light appetite for rice, since sets are usually rice-forward, and skip a heavy breakfast if you're going for lunch. The Kyoto Station area also offers Kyoto Tower, Higashi Hongan-ji, and the Isetan department store's basement food hall within a 10–15 minute walk, so it's easy to pair a meal here with an hour of sightseeing on either side.
+Because gyukatsu is meant to be seared to order, don't rush the tabletop cooking. The beef continues to cook slightly after you plate it, so give it a little less time on the stone than you think you need. Leave room for plenty of rice, and skip a heavy breakfast if you're going for lunch. The Kyoto Station area also offers Kyoto Tower, Higashi Hongan-ji, and the Isetan department store's basement food hall within a 10–15 minute walk, so it's easy to pair a meal here with an hour of sightseeing on either side.
 
 Given the price level and portion sizes, this is a solidly mid-range meal rather than a splurge, making it a practical choice for a filling lunch before a full day of temple-hopping.

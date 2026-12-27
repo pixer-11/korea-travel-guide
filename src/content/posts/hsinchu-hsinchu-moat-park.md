@@ -67,13 +67,14 @@ faq:
   - q: How do I get to Hsinchu Moat Park?
     a: Take the TRA to Hsinchu Station and walk up Zhongzheng Road toward Yingxi Gate (the East Gate), roughly ten minutes. From the High Speed Rail, transfer at HSR Hsinchu Station to the TRA Liujia Line into Hsinchu Station.
   - q: Is the park open at night?
-    a: Google lists it as open 24 hours. Sections can still close for maintenance or events, so check before a late visit.
+    a: It's open day and night. Sections can still close for maintenance or events, so check before a late visit.
   - q: How long should I spend there?
     a: About 45 minutes to an hour for a walk along the moat. Plan half a day if you add Yingxi Gate, the City God Temple food lanes and the Hsinchu Image Museum.
   - q: What can I eat nearby?
     a: 'Walk a few minutes to the lanes around the Hsinchu City God Temple for the city''s specialities: rice vermicelli (mifen) and pork meatball soup (gongwan). Most stalls take cash.'
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A moat that outlived its walls
@@ -107,7 +108,7 @@ Timing is everything on weekends. BestTime's forecast of typical foot traffic pu
 
 The busy stretch is long. From 11am to 10pm on Saturdays and Sundays the paths usually fill with families, couples and people cutting through town. If you only have a weekend afternoon, expect to share the banks and move at the crowd's pace.
 
-Google lists the park as open 24 hours. Parks can close sections for maintenance or events, though, so check before planning a late walk.
+The park is open at all hours. Parks can close sections for maintenance or events, though, so check before planning a late walk.
 
 ## Sharing the banks with Hsinchu
 
@@ -123,7 +124,7 @@ There's no ticket and no gate to queue at. You simply walk in from whichever str
 
 ## Rice noodles, meatballs and the City God
 
-Hsinchu is famous for two foods: thin rice vermicelli (*mifen*) and springy pork meatballs (*gongwan*). Both pair well with a moat walk. The densest place to try them is the lanes around the Hsinchu City God Temple, a few minutes' walk from the moat into the old centre.
+Hsinchu is famous for two foods: thin rice vermicelli (*mifen*) and springy pork meatballs (*gongwan*). Both pair well with a moat walk. The biggest concentration of stalls serving them is in the lanes around the Hsinchu City God Temple, a few minutes' walk from the moat into the old centre.
 
 The stalls around the temple serve meatball soup, fried rice noodles and other snacks in small bowls. Most are cash-only, and it's normal to share tables. The temple itself is one of the most important City God temples in Taiwan and draws a steady flow of worshippers. Step inside quietly and keep clear of anyone burning incense.
 

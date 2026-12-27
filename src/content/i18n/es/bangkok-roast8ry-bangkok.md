@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bangkok-roast8ry-bangkok
-srcHash: '9119f237d02c'
+srcHash: '564fbff8312d'
 title: 'Roast8ry: guía de viaje de Bangkok'
 description: 'Roast8ry Bangkok, en Bangkok, Tailandia: un local nuevo y de moda del que te contamos qué es, dónde está y cómo llegar.'
 quickAnswer: Roast8ry Bangkok es la primera sucursal en la capital de la aclamada marca de café de especialidad nacida en Chiang Mai y fundada por Arnon Thitiprasert, campeón mundial de latte art en 2017. El local se esconde entre las viejas calles de shophouses cerca de Song Wat, en el barrio chino. Vale la pena ir por su espresso y su café de filtro de nivel competitivo, y hay que estar preparado para un latte art tan cuidado que dan ganas de fotografiarlo antes de probarlo. Conviene confirmar el horario antes de ir, ya que los locales recién abiertos suelen cambiar de horario con frecuencia en sus primeros meses.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuál es el mejor momento para ir?
     a: Las mañanas entre semana suelen ser más tranquilas. Las tardes de fin de semana se llenan de gente, ya que el barrio chino se colma de visitantes que se dirigen hacia Yaowarat, así que conviene evitar esa franja horaria si se quiere conseguir sitio en la barra.
   - q: ¿Conviene comprobar el horario antes de ir?
-    a: Sí. Al tratarse de un local recién abierto, el horario y la posible política de reservas todavía pueden estar ajustándose. Lo mejor es revisar las redes sociales oficiales de Roast8ry o su ficha de Google el mismo día de la visita.
+    a: Sí. Al tratarse de un local recién abierto, el horario y la posible política de reservas todavía pueden estar ajustándose. Lo mejor es revisar las redes sociales oficiales de Roast8ry el mismo día de la visita.
   - q: ¿Qué más hay cerca?
     a: La propia Song Wat Road merece un paseo por sus cafés en antiguas shophouses y sus vistas al río, y los puestos de comida nocturnos de Yaowarat quedan a poca distancia caminando para más tarde.
 ---
@@ -48,7 +48,7 @@ El espacio en sí mismo saca partido a la textura del barrio: ladrillo visto, an
 
 Los cafés instalados en las shophouses de Song Wat suelen llenarse las tardes de fin de semana, cuando el barrio chino se llena de visitantes que se dirigen a los puestos de comida nocturnos de Yaowarat. Las mañanas entre semana son la mejor opción para encontrar la barra más tranquila y conseguir asiento.
 
-Al tratarse de una sucursal recién inaugurada, el horario de apertura y la posible política de reservas todavía pueden estar ajustándose. Conviene revisar las redes sociales oficiales de Roast8ry o su ficha de Google el mismo día de la visita, en lugar de fiarse de horarios publicados en otras fuentes.
+Al tratarse de una sucursal recién inaugurada, el horario de apertura y la posible política de reservas todavía pueden estar ajustándose. Conviene revisar las redes sociales oficiales de Roast8ry el mismo día de la visita, en lugar de fiarse de horarios publicados en otras fuentes.
 
 ## Cómo visitarlo como un local
 

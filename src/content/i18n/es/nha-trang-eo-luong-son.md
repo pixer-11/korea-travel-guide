@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: nha-trang-eo-luong-son
-srcHash: '153f9b856467'
+srcHash: 'd7eaea81a835'
 title: 'Đèo Lương Sơn: guía de viaje de Nha Trang (4.7★)'
 description: En Bắc Nha Trang, sobre la carretera Phạm Văn Đồng, el Đèo Lương Sơn es un puerto de montaña que bordea la costa a unos 30–40 minutos en moto al norte de la playa principal de la ciudad. Con una valoración de 4.7★ (979 reseñas), le contamos qué opinan los visitantes, cuál es el horario y qué conviene saber.
 quickAnswer: 'En Bắc Nha Trang, sobre la carretera Phạm Văn Đồng, el Đèo Lương Sơn es un puerto de montaña que bordea la costa a unos 30–40 minutos en moto al norte de la playa principal de la ciudad. Como la carretera está abierta a todas horas, lo ideal es subir al amanecer: la luz cae sobre el mar y apenas hay tráfico. Para detenerse, utilice únicamente los apartaderos amplios.'
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el mejor momento para visitar el puerto?
     a: El amanecer. Como la costa mira al este, el sol sale sobre el mar, y a primera hora la carretera está tranquila y hace más fresco. La segunda mejor opción es la luz de última hora de la tarde. Si no conoce las curvas, no lo recorra de noche.
   - q: ¿Se puede visitar el Đèo Lương Sơn de noche?
-    a: Se trata de una carretera pública y, según Google, está abierta las 24 horas todos los días. Sin embargo, las curvas están poco iluminadas, así que ir de día resulta más seguro y, además, permite disfrutar de las vistas.
+    a: Es una carretera pública abierta día y noche. Sin embargo, las curvas están poco iluminadas, así que ir de día resulta más seguro y, además, permite disfrutar de las vistas.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Para recorrer el puerto y hacer algunas paradas fotográficas basta con una hora aproximadamente. Si a la excursión suma las torres cham de Po Nagar, Hòn Chồng y un café en Vĩnh Lương, reserve media jornada.
   - q: ¿Es seguro detenerse a hacer fotos?
@@ -26,7 +26,7 @@ Aquí no se viene a ver ningún edificio ni hay taquilla alguna. Lo que atrae es
 
 ## Cómo subir desde la ciudad
 
-El puerto se encuentra en Bắc Nha Trang («Nha Trang Norte»), y Google lo sitúa en la dirección 865M+FCJ, Phạm Văn Đồng. Desde el paseo marítimo de Trần Phú hay que dirigirse hacia el norte, cruzar el puente de Xóm Bóng junto a las torres cham de Po Nagar y continuar por Phạm Văn Đồng. Como la carretera sigue la orilla durante todo el recorrido, es difícil equivocarse.
+El puerto se encuentra en Bắc Nha Trang («Nha Trang Norte»), en Phạm Văn Đồng, a la altura del código plus 865M+FCJ. Desde el paseo marítimo de Trần Phú hay que dirigirse hacia el norte, cruzar el puente de Xóm Bóng junto a las torres cham de Po Nagar y continuar por Phạm Văn Đồng. Como la carretera sigue la orilla durante todo el recorrido, es difícil equivocarse.
 
 Estas son sus opciones:
 
@@ -38,7 +38,7 @@ Desde el centro se tarda unos 30–40 minutos, según el tráfico que haya en lo
 
 ## Elegir la hora para subir
 
-La carretera nunca cierra; según Google, el puerto está abierto las 24 horas todos los días. Lo que de verdad importa es la luz y el tráfico.
+La carretera nunca cierra. Lo que de verdad importa es la luz y el tráfico.
 
 Este tramo de litoral mira al este, así que el **amanecer** es la elección evidente. El sol emerge directamente del mar, la carretera está casi vacía y el aire se mantiene fresco antes de que apriete el calor. La última hora de la tarde también merece la pena: las colinas que quedan detrás se tiñen de una luz cálida y el agua adquiere un azul más intenso.
 

@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: kyoto-gyukatsu-kyoto-katsugyu-kyoto-ekimae
-srcHash: 'd89a2e4de0de'
+srcHash: '0dc1c828ee76'
 title: 'GYUKATSU Kyoto Katsugyu Kyoto Ekimae: dónde comer'
 description: GYUKATSU Kyoto Katsugyu Kyoto Ekimae es un especialista en gyukatsu (chuleta de ternera empanada y frita) a pocos pasos de la estación de Kioto; conviene ir a comer al mediodía, cuando las colas son más cortas.
-quickAnswer: GYUKATSU Kyoto Katsugyu Kyoto Ekimae es un especialista en gyukatsu (chuleta de ternera empanada y frita) a pocos pasos de la estación de Kioto; conviene ir a comer al mediodía, cuando las colas son más cortas. Lo mejor es pedir el menú fijo (set) y cocinar las lonchas de carne uno mismo sobre la piedra caliente de la mesa, al punto que se prefiera; el precio es medio para la ciudad (nivel 2 según Google). Hay que contar con una espera de entre 15 y 30 minutos fuera de las horas punta de comida o cena.
+quickAnswer: GYUKATSU Kyoto Katsugyu Kyoto Ekimae es un especialista en gyukatsu (chuleta de ternera empanada y frita) a pocos pasos de la estación de Kioto; conviene ir a comer al mediodía, cuando las colas son más cortas. Lo mejor es pedir el menú fijo (set) y cocinar las lonchas de carne uno mismo sobre la piedra caliente de la mesa, al punto que se prefiera; el precio es medio para la ciudad. En las horas punta de comida o cena, hay que contar con entre 15 y 30 minutos de cola.
 faq:
   - q: ¿Cómo se llega a GYUKATSU Kyoto Katsugyu Kyoto Ekimae?
     a: El restaurante está en Maoyachō, en el distrito de Shimogyo, a poca distancia a pie de las salidas central y norte de la estación de Kioto. Se puede llegar en las líneas JR, en la línea de metro Karasuma o desde la terminal de autobuses urbanos de la propia estación.
   - q: ¿Cuánto cuesta una comida?
-    a: Según Google, el precio se sitúa en el nivel 2 (moderado); un set estándar de gyukatsu con arroz, sopa de miso y col cuesta lo que suele costar una comida de gama media en la ciudad.
+    a: Un set estándar de gyukatsu con arroz, sopa de miso y col tiene un precio medio para la ciudad.
   - q: ¿Cuánto tiempo hay que dedicarle a la comida, contando la espera?
     a: 'Conviene reservar entre 45 y 75 minutos en total: de 15 a 30 minutos de espera en las horas punta de mediodía (12:00–13:30) o de cena (18:30–20:00), más otros 30 o 40 minutos para comer y cocinar la carne a su propio ritmo.'
   - q: ¿Qué conviene pedir?

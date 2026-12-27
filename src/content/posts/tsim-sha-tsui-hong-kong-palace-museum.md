@@ -61,37 +61,20 @@ place:
 tags:
   - tsim sha tsui
   - museum
-quickAnswer: >-
-  The Hong Kong Palace Museum sits in the West Kowloon Cultural District, a
-  short walk from Kowloon Station or the Star Ferry pier. It's open daily except
-  Tuesday, with late nights until 8pm on Friday and Saturday, and it's genuinely
-  busy, so aim for the 6pm–7pm window on any open day if you want the galleries
-  to yourself. Budget two to three hours, more if you want to see all nine
-  exhibition halls.
+quickAnswer: The Hong Kong Palace Museum sits in the West Kowloon Cultural District, a short walk from Kowloon Station or the Star Ferry pier. It's open daily except Tuesday, with late nights until 8pm on Friday and Saturday, so aim for 6pm–7pm on Friday if you want a quieter visit. Budget two to three hours, more if you want to see all nine exhibition halls.
 faq:
   - q: Where exactly is the Hong Kong Palace Museum?
-    a: >-
-      On Museum Drive in the West Kowloon Cultural District, next to M+, about a
-      10 to 15 minute walk from Kowloon or Austin MTR stations.
+    a: On Museum Drive in the West Kowloon Cultural District, next to M+, about a 10 to 15 minute walk from Kowloon or Austin MTR stations.
   - q: What are the opening hours?
-    a: >-
-      10am to 6pm Wednesday, Thursday and Sunday; 10am to 8pm Friday and
-      Saturday; 10am to 6pm Monday; closed all day Tuesday.
+    a: 10am to 6pm Wednesday, Thursday and Sunday; 10am to 8pm Friday and Saturday; 10am to 6pm Monday; closed all day Tuesday.
   - q: When is it quietest?
-    a: >-
-      Both weekdays and weekends see the fewest visitors between 6pm and 7pm.
-      Weekends are busiest from noon through 7pm, so avoid that stretch if you
-      can.
+    a: Friday from 6pm to 7pm is a good time for a quieter visit. On Saturday the busiest stretch runs from noon to 7pm, and on Sunday from noon until closing time at 6pm, so avoid those hours if you can.
   - q: How long should I plan to spend there?
-    a: >-
-      Two to three hours covers the nine permanent galleries at a normal pace;
-      add an extra hour if you're also visiting a special exhibition.
+    a: Allow two to three hours for the permanent galleries at a normal pace and an extra hour if you're also visiting a special exhibition.
   - q: How do I get there without a car?
-    a: >-
-      Walk 10 to 15 minutes from Kowloon or Austin MTR stations, or take the
-      Star Ferry from Central or Wan Chai and walk or taxi the rest of the way.
+    a: Walk 10 to 15 minutes from Kowloon or Austin MTR stations, or take the Star Ferry from Central or Wan Chai and walk or taxi the rest of the way.
 aiGenerated: true
-updatedDate: '2026-12-20'
+updatedDate: '2026-12-27'
 ---
 
 ## Getting your bearings
@@ -120,9 +103,9 @@ Galleries 1 and 2 lay out the structure and daily life of the Forbidden City, wh
 
 ## Avoiding the crush
 
-This museum is consistently busy, and Google's own visitor data backs that up: weekends run heavy traffic from noon straight through to 7pm.
+This museum is consistently busy. On Saturdays the crowds usually run from noon straight through to 7pm, and on Sundays from noon until closing time.
 
-If you can only go on a Saturday or Sunday, arrive right at 10am opening or hold out until 6pm, when both weekday and weekend crowds thin out noticeably before the Friday/Saturday 8pm close.
+If you can only go on a Saturday or Sunday, arrive when the museum opens at 10am.
 
 Tuesday closures mean the museum is dark that whole day, so don't build a Tuesday visit around it.
 

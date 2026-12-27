@@ -70,11 +70,12 @@ faq:
   - q: Can I go paragliding as a beginner?
     a: Yes, tandem flights with a pilot are run from the launch ramp. They depend on wind and weather, so flights can be cancelled on the day. Leave a spare morning if flying matters to you.
   - q: Is it worth going at night?
-    a: Google lists the site as open 24 hours, and after dark you get the lights of Batu and Malang spread below. Hours on hilltop sites can change, so check the listing first and bring warm clothing because it gets cold up there.
+    a: The site is open day and night, and after dark you get the lights of Batu and Malang spread below. Hours on hilltop sites can change, so check first and bring warm clothing because it gets cold up there.
   - q: How long should I spend there?
     a: One to two hours covers the views, photos and a hot drink at the stalls. Add more time if you're waiting for a tandem flight slot or for good flying conditions.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A ramp that drops into the Batu valley
@@ -93,7 +94,7 @@ The address is Jl. Brigjend Abd Manan Wijaya No.186, in Maron, Pandesari village
 
 ## Timing the light and the crowds
 
-Google lists the site as open 24 hours. Hilltop attractions change their hours with the season and with the weather, though, so check the latest listing before a dawn or late-night trip.
+The site is open at all hours. Hilltop attractions change their hours with the season and with the weather, though, so check before a dawn or late-night trip.
 
 The quietest window is usually 7am–9am on weekdays. That's also when the morning haze is often thinnest over the basin. Weekends are the opposite. Try not to arrive between 7am and 8am, when sunrise crowds peak, or anywhere from 12pm to 11pm, which is busy for the whole stretch. On weekend afternoons parking fills up and the ramp edge gets a queue of people waiting to take photos.
 

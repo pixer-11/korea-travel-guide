@@ -82,7 +82,7 @@ faq:
       main street.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-26'
+updatedDate: '2026-12-27'
 ---
 
 ## What you're actually walking into
@@ -101,7 +101,7 @@ Telok Ayer MRT (Downtown Line) is the better exit if you're heading straight for
 
 ## Reading the crowds
 
-This is a very-popular market district with well over 8,000 Google reviews, so don't expect a quiet find. Weekday mornings right after the 10am opening are calmest, before tour groups and lunch-hour office crowds arrive.
+This is a very popular market district, so don't expect a quiet find. Weekday mornings right after the 10am opening are calmest, before tour groups and lunch-hour office crowds arrive.
 
 Evenings bring the district's other identity: the hawker stalls along Smith Street (Chinatown Food Street) light up and the temples glow against the shophouse facades, but foot traffic peaks then too.
 
@@ -115,7 +115,7 @@ Bargaining is normal at the souvenir stalls on Pagoda and Trengganu Streets, les
 
 - Buddha Tooth Relic Temple: check shoes-off, modest-dress norms before entering
 - Sri Mariamman Temple: remove footwear at the entrance
-- Chinatown Complex hawker centre: grab a table first, then order, stalls will find you
+- Chinatown Complex hawker centre: grab a table first, then order. The stallholders will find you.
 - Ann Siang Hill: quieter uphill detour with fewer stalls, more cafes
 
 Give the district two to three hours minimum if you want temples, food and street shopping; half a day if you're adding Ann Siang and Club Street's bars.

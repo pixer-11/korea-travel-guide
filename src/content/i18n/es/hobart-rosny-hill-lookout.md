@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: hobart-rosny-hill-lookout
-srcHash: 'bcb1181b9463'
+srcHash: '28de97266bf2'
 title: 'Mirador de Rosny Hill: guía de viaje de Hobart (4.5★)'
 description: 'En la orilla oriental de Hobart, en Rosny, se alza el mirador de Rosny Hill (Rosny Hill Lookout), una colina de acceso libre con vistas al oeste sobre el río Derwent, la ciudad, el puente Tasman y kunanyi/monte Wellington. 4.5★ (1,091 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En la orilla oriental de Hobart, en el barrio de Rosny, se alza el mirador de Rosny Hill (Rosny Hill Lookout), una colina de acceso libre. Desde ella se contemplan hacia el oeste el río Derwent, la ciudad, el puente Tasman y kunanyi/monte Wellington. Según Google, permanece abierto las 24 horas. Los momentos más tranquilos suelen ser de 7am–8am entre semana y de 7am–11am los fines de semana, mientras que los sábados y domingos hay mucha afluencia de 11am–11pm.
+quickAnswer: En la orilla oriental de Hobart, en el barrio de Rosny, se alza el mirador de Rosny Hill (Rosny Hill Lookout), una colina de acceso libre. Desde ella se contemplan hacia el oeste el río Derwent, la ciudad, el puente Tasman y kunanyi/monte Wellington. Los momentos más tranquilos suelen ser de 7am–8am entre semana y de 7am–11am los fines de semana, mientras que los sábados y domingos la afluencia sigue siendo alta desde las 11am hasta bien entrada la noche.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el mirador de Rosny Hill?
     a: Según la previsión habitual de afluencia de BestTime, las franjas más tranquilas son de 7am–8am entre semana y de 7am–11am los fines de semana. Los sábados y domingos, la mayor afluencia suele concentrarse de 11am–11pm.
@@ -40,7 +40,7 @@ Si no se dispone de coche, se puede tomar un autobús de Metro Tasmania hasta el
 
 Nada transforma tanto esta vista como la hora del día. Puesto que el mirador está orientado al oeste, por la mañana el sol queda a la espalda del visitante. La luz rasante ilumina de lleno la ciudad y la montaña, y las fotografías salen nítidas y bien iluminadas.
 
-Al atardecer, el sol se oculta tras kunanyi. La montaña se convierte en un contorno oscuro mientras el cielo se tiñe de color a su espalda. Ya de noche, al otro lado del agua brillan las luces de la ciudad y del puente iluminado. Aunque Google indica que el mirador está abierto las 24 horas, es recomendable comprobar las condiciones antes de una visita nocturna. Tenga en cuenta, además, que en la colina puede hacer viento y frío en cualquier época del año.
+Al atardecer, el sol se oculta tras kunanyi. La montaña se convierte en un contorno oscuro mientras el cielo se tiñe de color a su espalda. Ya de noche, al otro lado del agua brillan las luces de la ciudad y del puente iluminado. Consulte la previsión del tiempo antes de una visita nocturna. Tenga en cuenta, además, que en la colina puede hacer viento y frío en cualquier época del año.
 
 ## Las horas tranquilas de la colina
 

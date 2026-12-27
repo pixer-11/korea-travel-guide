@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: okayama-okayama-prefectural-museum-of-art
-srcHash: '83e32422e61a'
+srcHash: '7a27f9e05d0f'
 title: 'Museo de Arte de la Prefectura de Okayama: guía de viaje (4.1★)'
 description: 'A pocos pasos del Castillo de Okayama y del jardín Kōrakuen, en el barrio de Tenjinchō (distrito de Kita), el Museo de Arte de la Prefectura de Okayama reúne el arte vinculado a la prefectura: pintura a tinta de Sesshū y Miyamoto Musashi junto a obra japonesa y de estilo occidental más tardía. 4.1★ (1,564 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'A pocos pasos del Castillo de Okayama y del jardín Kōrakuen, en el barrio de Tenjinchō (distrito de Kita), se encuentra el Museo de Arte de la Prefectura de Okayama (Okayama Prefectural Museum of Art). Es el lugar indicado para conocer el arte ligado a la prefectura: la pintura a tinta de Sesshū y Miyamoto Musashi convive con obra japonesa y de estilo occidental de épocas posteriores. Abre de martes a domingo, en horario de 9am–5pm, y cierra los lunes. Los fines de semana hay mucha afluencia de 9am a 5pm, así que entre semana tendrá más posibilidades de recorrer salas tranquilas.'
@@ -40,7 +40,7 @@ Si viene expresamente por una obra, consulte antes en la web oficial del museo q
 
 ## Cómo interpretar el calendario de exposiciones
 
-El museo programa dos tipos de muestras. Las exposiciones de la colección se nutren de sus propios fondos. Las exposiciones temporales, en cambio, presentan préstamos y muestras itinerantes, con una línea que abarca tanto el arte occidental como el japonés.
+El museo programa dos tipos de muestras. Las exposiciones de la colección se nutren de sus propios fondos. Las exposiciones temporales, en cambio, presentan obras en préstamo y muestras itinerantes, y abarcan tanto el arte occidental como el japonés.
 
 Por lo general, cada una requiere su propia entrada. Las tarifas vigentes figuran en la entrada del edificio y en la web oficial. Son las exposiciones temporales las que llenan el museo, de modo que merece la pena saber cuál está en cartel antes de ir. También se organizan visitas guiadas y talleres de artesanía; los horarios y las condiciones de inscripción se publican junto a cada exposición, y muchas de estas actividades se imparten en japonés.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: karaganda-karagandy-zoo
-srcHash: '3d6fcebd8ce9'
+srcHash: 'd396cfe79363'
 title: 'Zoológico de Karagandá (Karagandy Zoo): guía de viaje de Karagandá (4.1★)'
 description: El Zoológico de Karagandá, en el centro de Kazajistán, suele abrir de 9am a 6pm y cierra los lunes. Con una valoración de 4.1★ (3,156 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos prácticos.
 quickAnswer: El Zoológico de Karagandá, en el centro de Kazajistán, suele abrir de 9am a 6pm y cierra los lunes. Si va a última hora de la tarde entre semana, compre la entrada antes de las 5pm. Los fines de semana conviene no llegar entre la 1pm y las 6pm, que es cuando suele concentrarse el mayor número de familias.
@@ -20,7 +20,7 @@ faq:
 
 ## Un zoológico en plena estepa
 
-En pleno corazón de la estepa kazaja se alza Karagandá, una ciudad minera cuyo zoológico figura entre los destinos preferidos de las familias en sus días libres. Todos en la ciudad lo conocen y recibe un flujo constante de público local. Sus valoraciones son buenas de forma sostenida y acumula varios miles de reseñas en Google.
+En pleno corazón de la estepa kazaja se alza Karagandá, una ciudad minera cuyo zoológico figura entre los destinos preferidos de las familias en sus días libres. Todos en la ciudad lo conocen y recibe un flujo constante de público local. Los visitantes lo valoran bien de forma constante.
 
 La visita consiste en un recorrido a pie y al aire libre de un recinto a otro, de modo que el tiempo que haga será decisivo. En el centro de Kazajistán los inviernos son largos y duros, y los veranos, calurosos y secos. Los meses más llevaderos para pasar un par de horas a la intemperie son el final de la primavera y el comienzo del otoño.
 

@@ -45,16 +45,16 @@ faq:
   - q: What is the best time to visit?
     a: Late afternoon into sunset, because you're looking east and the light falls on the city in front of you. Clear days in spring and autumn give the sharpest views.
   - q: Is it open at night?
-    a: Google lists it as open 24 hours. It's an open hillside, though, so don't assume there's lighting. Bring a torch if you stay after dark and plan your way down in advance.
+    a: It's open day and night. It's an open hillside, though, so don't assume there's lighting. Bring a torch if you stay after dark and plan your way down in advance.
   - q: What else is nearby?
     a: Vake Park, Turtle Lake with its cable car, and the Open Air Museum of Ethnography are all on the same western hills. The restaurants along Chavchavadze Avenue in Vake are close by for dinner afterwards.
 aiGenerated: true
 draft: false
 photoless: true
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-27'
 ---
 
-Most visitors to Tbilisi do their looking from Narikala or Mtatsminda. This spot faces the other way. It's marked on Google simply as "Viewpoint", plus code MQW2+XR, and it sits on the green slopes at the city's western edge. From there the city spreads away from you to the east, and the dense blocks of Vake and Saburtalo fill the foreground.
+Most visitors to Tbilisi do their looking from Narikala or Mtatsminda. This spot faces the other way. On maps it's simply "Viewpoint", plus code MQW2+XR, and it sits on the green slopes at the city's western edge. From there the city spreads away from you to the east, and the dense blocks of Vake and Saburtalo fill the foreground.
 
 It has only a modest number of reviews, and they are strongly positive. That's typical of a place people find by chance and are pleased they did.
 

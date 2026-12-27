@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: quebec-city-place-d-armes
-srcHash: '10002604c9a9'
+srcHash: 'dff89fa87cea'
 title: 'Place d''Armes: guía de viaje de Quebec (4.6★)'
 description: 'Frente al Château Frontenac, en la Ciudad Alta del Viejo Quebec, se encuentra la Place d''Armes, una pequeña plaza arbolada de acceso gratuito. 4.6★ (984 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: Justo delante del Château Frontenac, en la Ciudad Alta del Viejo Quebec, se encuentra la Place d'Armes, una pequeña plaza arbolada de acceso gratuito. La mayoría de los visitantes la cruza sin detenerse camino de la terraza Dufferin. Merece la pena dedicarle entre 20 y 30 minutos para recorrer el Monument de la Foi, la Rue du Trésor y los edificios antiguos que la rodean. Si piensa ir muy temprano o muy tarde, consulte antes el horario municipal.
+quickAnswer: Justo delante del Château Frontenac, en la Ciudad Alta del Viejo Quebec, se encuentra la Place d'Armes, una pequeña plaza arbolada de acceso gratuito. La mayoría de los visitantes la cruza sin detenerse camino de la terraza Dufferin. Merece la pena dedicarle entre 20 y 30 minutos para recorrer el Monument de la Foi, la Rue du Trésor y los edificios antiguos que la rodean.
 faq:
   - q: ¿Dónde se encuentra exactamente la Place d'Armes?
     a: Está en la Ciudad Alta del Viejo Quebec, justo delante del Château Frontenac. A ella desembocan tanto la Rue Saint-Louis como la Rue Sainte-Anne, y la terraza Dufferin queda al lado.
   - q: ¿Cuánto tiempo conviene dedicar a la Place d'Armes?
     a: Con 20–30 minutos hay tiempo de ver el Monument de la Foi y los edificios de alrededor, y de pasear por la Rue du Trésor. Es un buen punto de partida para un recorrido de media jornada que incluya la terraza Dufferin y la Ciudad Baja.
   - q: ¿Está abierta la Place d'Armes por la noche?
-    a: Según Google, el horario va de 6am a 11pm. Como el horario de los parques municipales puede variar según la temporada, consulte el que publica la ciudad antes de ir muy temprano o muy tarde.
+    a: Hasta las 11pm. Los parques de la ciudad de Quebec permanecen cerrados de 11pm a 5am.
   - q: ¿Cómo se llega desde la Place d'Armes a la Ciudad Baja?
     a: A un minuto a pie está la terraza Dufferin, desde donde el funicular baja hasta la Rue du Petit-Champlain. Otra opción es la escalera Casse-Cou, que queda muy cerca.
   - q: ¿Qué es el monumento que hay en el centro de la plaza?
@@ -57,9 +57,9 @@ En coche, el acceso al casco antiguo es lento y cuesta aparcar. Lo más sencillo
 
 ## Para disfrutar de la plaza sin prisas
 
-Este es un lugar para quedarse un rato, y conviene hacerlo bien. Según Google, la plaza abre de 6am a 11pm. Como el horario de los parques municipales puede variar según la temporada, consulte el que publica la ciudad si piensa ir al amanecer o a altas horas de la noche.
+Este es un lugar para quedarse un rato, y conviene hacerlo bien. Los parques de la ciudad de Quebec abren de 5am a 11pm, lo que deja margen de sobra para una visita a primera o a última hora.
 
-- **Madrugue para aprovechar la luz.** Poco después de la apertura, el sol de la mañana ilumina la fachada del Château y los grupos organizados todavía no han subido desde los autobuses.
+- **Madrugue para aprovechar la luz.** A primera hora de la mañana, el sol ilumina la fachada del Château y los grupos organizados todavía no han subido desde los autobuses.
 - **Chapurree algo de francés.** En Quebec se habla francés, y un «bonjour» antes de preguntar algo se agradece mucho, tanto entre los cocheros de las calesas como entre los artistas de la Rue du Trésor.
 - **Infórmese sobre los coches de caballos.** Las calesas esperan en el borde de la plaza. Pacte el recorrido y el precio antes de subir. La mayoría de los cocheros acepta tarjeta, pero pregunte primero.
 - **Respete el monumento.** La gente se sienta en los escalones que rodean la fuente, pero quien trepa por la piedra no tardará en recibir un aviso para que baje.
@@ -69,4 +69,4 @@ Este es un lugar para quedarse un rato, y conviene hacerlo bien. Según Google, 
 
 La Place d'Armes se encuentra en el punto donde confluyen los principales paseos de la Ciudad Alta, lo que la convierte en un buen punto de partida. Diríjase a la **terraza Dufferin** para contemplar el río San Lorenzo desde su paseo de tablas y continúe por ella hasta el **Paseo de los Gobernadores**, que bordea el acantilado bajo la Ciudadela.
 
-Otra opción es subir hacia el norte por la Rue des Jardins hasta la catedral y seguir hasta la **basílica-catedral de Notre-Dame de Québec**. También puede bajar en funicular hasta la **Place Royale**, en la Ciudad Baja, donde Champlain fundó la ciudad en 1608. Si prefiere un recorrido más pausado, dedique media jornada a los tres lugares y vuelva a la plaza para descansar.
+Otra opción es subir hacia el norte por la Rue des Jardins hasta la catedral y seguir hasta la **basílica-catedral de Notre-Dame de Québec**. También puede bajar en funicular hasta la Rue du Petit-Champlain y seguir a pie hasta la **Place Royale**, en la Ciudad Baja, donde Champlain fundó la ciudad en 1608. Si prefiere un recorrido más pausado, dedique media jornada a los tres lugares y vuelva a la plaza para descansar.

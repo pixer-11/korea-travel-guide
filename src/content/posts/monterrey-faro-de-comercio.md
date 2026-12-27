@@ -50,6 +50,7 @@ faq:
     a: "Luis Barragán, working with Raúl Ferrera. It was completed in 1984 for the centenary of Monterrey's Chamber of Commerce."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## An orange blade beside the cathedral
@@ -88,7 +89,7 @@ Zaragoza station on Metro Line 2 drops you on the Macroplaza, a short walk from 
 
 ## How to visit Faro de Comercio
 
-There is no ticket, no gate and no way inside. It's a sculpture on a public square, which is why Google lists it as open 24 hours. You walk up, look and walk on. Plan on 15 to 30 minutes, longer if you're photographing it.
+There is no ticket, no gate and no way inside. It's a sculpture on a public square, so you can see it at any hour. You walk up, look and walk on. Plan on 15 to 30 minutes, longer if you're photographing it.
 
 Some habits that help:
 

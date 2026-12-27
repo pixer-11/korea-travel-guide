@@ -42,6 +42,7 @@ faq:
     a: "The wine tunnels carved into the mountainside near Kvareli, cellars making the local Kindzmarauli wine, Gremi Citadel about 15–20 minutes away, and Nekresi Monastery further along the valley."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 The Greater Caucasus does most of the work here. The range rises almost straight up from the far shore of Ilia Lake, covered in forest and close enough that its ridges fill the top half of the view. In front of it is a calm sheet of reservoir water. Behind you, the Alazani Valley spreads out flat and green with vineyards.
@@ -50,7 +51,7 @@ It's a small place and a quiet one. Not many international visitors make it this
 
 ## A lake at the foot of the mountains
 
-Ilia Lake is a man-made reservoir. It sits on the northern edge of Kvareli, where the valley floor stops and the slopes start. Its full Google address is just a plus code, XQ4W+3FC, on an unnamed road, which tells you how low-key it is.
+Ilia Lake is a man-made reservoir. It sits on the northern edge of Kvareli, where the valley floor stops and the slopes start. Its full address is just a plus code, XQ4W+3FC, on an unnamed road, which tells you how low-key it is.
 
 Most visitors walk the shoreline, sit on a bench facing the mountains, and take the photograph everyone comes for: still water with the ridge reflected in it. The water stays calmest early in the day, so morning gives you the best chance of a sharp reflection.
 
@@ -60,7 +61,7 @@ This is a stroll, not a hike. Budget one to two hours here, more if you bring lu
 
 The lake is named after Ilia Chavchavadze. He was the 19th-century writer and public figure Georgians call the father of the modern nation, and the Georgian Orthodox Church canonised him as Saint Ilia the Righteous. He was born in Kvareli, and the town hasn't forgotten it.
 
-His family home in the town centre is now a house museum. It makes a natural second stop after the lake. The two together show you why Georgians drive out here and why the town carries his name the way it does.
+His family home in the town centre is now a house museum. It makes a natural second stop after the lake. The two together show you why Georgians drive out here and why the lake bears his name.
 
 In Georgian the lake is **ილიას ტბა** (*Ilias tba*, "Ilia's lake"). Drivers and locals will know it by that name more readily than by the English one.
 

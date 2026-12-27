@@ -19,26 +19,18 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Begonia_House_in_Wellington_Botanic_Garden.jpg"
 place:
-  id: "ChIJPaSvMdOxOG0REKudJGLvAA8"
-  name: "Wellington Botanic Garden"
-  address: "101 Glenmore Street, Kelburn, Wellington 6012, New Zealand"
+  id: ChIJPaSvMdOxOG0REKudJGLvAA8
+  name: Wellington Botanic Garden
+  address: 101 Glenmore Street, Kelburn, Wellington 6012, New Zealand
   rating: 4.6
   userRatingsTotal: 10400
-  googleMapsUrl: "https://maps.google.com/?cid=1081127115369065232&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=1081127115369065232&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: -41.282936199999995
   lng: 174.7666016
-  phone: "+64 4 499 1400"
-  openingHours:
-    - "Monday: Open 24 hours"
-    - "Tuesday: Open 24 hours"
-    - "Wednesday: Open 24 hours"
-    - "Thursday: Open 24 hours"
-    - "Friday: Open 24 hours"
-    - "Saturday: Open 24 hours"
-    - "Sunday: Open 24 hours"
+  phone: +64 4 499 1400
   busyness:
-    updated: 2026-11-07
+    updated: 2026-11-07T00:00:00.000Z
     weekdayQuiet:
       - 7
     weekdayBusy:
@@ -56,29 +48,26 @@ place:
       - 14
       - 15
       - 16
-      - 17
-      - 18
-      - 19
-      - 20
-      - 21
-    venueId: "ven_384141764c474a64754b455230474f784f644d765361504a496843"
+    venueId: ven_384141764c474a64754b455230474f784f644d765361504a496843
+  hoursOmitted: Open from dawn to dusk, so the closing time follows the season.
 tags:
   - "wellington"
   - "park"
-quickAnswer: "Wellington Botanic Garden spreads across 61 acres of hillside in Kelburn, Wellington, between the top of the Wellington Cable Car and Thorndon. It's quietest from 7am–8am on both weekdays and weekends. Try not to arrive between 10am and 10pm on a weekend, when it's usually at its busiest. Ride the cable car up and walk downhill through the garden."
+quickAnswer: Wellington Botanic Garden spreads across 61 acres of hillside in Kelburn, Wellington, between the top of the Wellington Cable Car and Thorndon. It's open from dawn to dusk and quietest from 7am–8am, on both weekdays and weekends. At weekends it gets busy from 10am. Ride the cable car up and walk downhill through the garden.
 faq:
-  - q: "How do I get to Wellington Botanic Garden?"
-    a: "Take the Wellington Cable Car from Lambton Quay up to Kelburn. The top station sits right beside the garden. You can also walk in at the main entrance, 101 Glenmore Street, though reaching the upper garden from there is a steep climb."
-  - q: "When is the quietest time to visit?"
-    a: "7am–8am, on both weekdays and weekends. Weekends are usually busiest from 10am to 10pm."
-  - q: "How long should I spend there?"
-    a: "About an hour for the walk down from the cable car to the rose garden. Give it two hours or more to include the Begonia House and the native bush tracks."
-  - q: "When is the best season to visit?"
-    a: "Spring (September–October) for tulips and bulbs, and late spring into summer for the Lady Norwood Rose Garden. The native bush is green all year round."
-  - q: "What's nearby?"
-    a: "Space Place at Carter Observatory and the Kelburn lookout are at the top of the garden. Bolton Street Cemetery, Thorndon and Parliament are below it, all within walking distance."
+  - q: How do I get to Wellington Botanic Garden?
+    a: Take the Wellington Cable Car from Lambton Quay up to Kelburn. The top station sits right beside the garden. You can also walk in at the main entrance, 101 Glenmore Street, though reaching the upper garden from there is a steep climb.
+  - q: When is the quietest time to visit?
+    a: 7am–8am, on both weekdays and weekends. Weekends are usually busy from 10am until the garden closes at dusk.
+  - q: How long should I spend there?
+    a: About an hour for the walk down from the cable car to the rose garden. Give it two hours or more to include the Begonia House and the native bush tracks.
+  - q: When is the best season to visit?
+    a: Spring (September–October) for tulips and bulbs, and late spring into summer for the Lady Norwood Rose Garden. The native bush is green all year round.
+  - q: What's nearby?
+    a: Space Place at Carter Observatory and the Kelburn lookout are at the top of the garden. Bolton Street Cemetery, Thorndon and Parliament are below it, all within walking distance.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## Starting from the cable car
@@ -101,9 +90,9 @@ You need about an hour to walk from the cable car down to the rose garden. Allow
 
 ## Beating the crowds on the slope
 
-The garden draws very large numbers, so when you go matters more than where you walk. It's calmest from 7am to 8am every day. At that hour you'll mostly meet joggers and dog walkers, and the rose beds are empty. Weekends are usually busiest from 10am to 10pm, so if Saturday is your only day, go early.
+The garden draws very large numbers, so when you go matters more than where you walk. It's calmest from 7am to 8am every day. At that hour you'll mostly meet joggers and dog walkers, and the rose beds are empty. Weekends are usually busy from 10am on, so if Saturday is your only day, go early.
 
-Google lists the grounds as open 24 hours. The Begonia House and any café keep shorter hours of their own, and these change with the seasons. Check this month's times on the Wellington City Council's garden page before you plan around them.
+The grounds are open from dawn to dusk all year. The Begonia House and any café keep shorter hours of their own, so check those on the Wellington Gardens website before you plan around them.
 
 Some practical points:
 

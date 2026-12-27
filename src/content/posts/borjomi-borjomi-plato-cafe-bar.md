@@ -54,7 +54,7 @@ faq:
   - q: When is the quietest time to visit Borjomi Plato Cafe&Bar?
     a: The forecast flags weekend evenings from 7pm–9pm as the busiest stretch, so that's the window to avoid. A late lunch, a weekend dinner before 7pm, or a weekday visit gets you out of the peak. It opens at 10am.
   - q: What are the opening hours?
-    a: It's open 10am–10pm every day, Monday to Sunday. Hours can change, so check the Google listing before you make a special trip.
+    a: It's open 10am–10pm every day, Monday to Sunday. Hours can change, so call ahead before you make a special trip.
   - q: Where exactly is it? Is it up on the plateau?
     a: '"Plato" is the local name for the plateau above Borjomi, reached by cable car near Central Park, but the listed address only says Borjomi. Check the map pin before you head out so you don''t take the cable car up when the tables are down in town, or the other way round.'
   - q: How do I get to Borjomi from Tbilisi?
@@ -63,7 +63,7 @@ faq:
     a: Borjomi Central Park and its mineral spring, the open-air sulphur pools at the far end of the park, the cable car up to the plateau, and Likani palace just west of town. Borjomi-Kharagauli National Park is good for a full day of hiking.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-27'
 ---
 
 ## A grill stop in a mineral-water town
@@ -117,7 +117,7 @@ Give the park and pools half a day, then eat. Or eat first and take the cable ca
 
 ## Getting to Borjomi
 
-Most people arrive from Tbilisi. Marshrutkas (shared minibuses) leave from Didube bus station and take roughly two and a half to three hours. A slower train also runs on the same route. Driving yourself follows the main east–west highway before turning south into the gorge at Khashuri.
+Most people arrive from Tbilisi. Marshrutkas (shared minibuses) leave from Didube bus station and take roughly two and a half to three hours. A slower train also runs on the same route. If you're driving yourself, follow the main east–west highway and turn south into the gorge at Khashuri.
 
 From the west, Borjomi is a natural stop between Kutaisi and Akhaltsikhe. That makes it an easy lunch break on the way to Vardzia, the cave monastery further south. In winter, the narrow-gauge train to the ski resort of Bakuriani also starts in Borjomi, so a meal here can bookend a ski day.
 

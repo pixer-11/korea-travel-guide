@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: perth-mindeerup
-srcHash: 'df6b26a50c3f'
+srcHash: '583e4b720190'
 title: 'Mindeerup: guía de viaje de Perth (4.7★)'
 description: A orillas del río Swan, en South Perth Esplanade (South Perth), Mindeerup es un rincón de acceso libre con el perfil urbano de Perth en la otra orilla. Tiene 4.7★ (119 reseñas). Aquí encontrará qué opinan los visitantes, los horarios y algunos consejos.
 quickAnswer: Mindeerup es un rincón ribereño de South Perth Esplanade, en South Perth, que puede recorrerse libremente y desde el que se contempla, al otro lado del río Swan, el perfil urbano de Perth. Figura como abierto las 24 horas. Lo ideal es llegar a última hora de la tarde y quedarse hasta el anochecer, cuando se encienden las luces de la ciudad. Después, el ferri de Mends Street Jetty le devolverá a Elizabeth Quay.
@@ -22,7 +22,7 @@ Desde el borde del césped se abarca todo el centro de Perth, que se extiende ba
 
 ## Qué es Mindeerup
 
-No se trata de un edificio, sino de un punto de interés con nombre propio situado en la ribera. Google lo clasifica como atracción turística de South Perth Esplanade y lo da por abierto a cualquier hora, todos los días. No hay verjas ni taquillas, y tampoco una hora de cierre que condicione sus planes.
+No se trata de un edificio, sino de un punto de interés con nombre propio situado en la ribera. Mindeerup está en South Perth Esplanade y abre todos los días a cualquier hora. No hay verjas ni taquillas, y tampoco una hora de cierre que condicione sus planes.
 
 El nombre sigue el patrón de la toponimia noongar, en la que la terminación «-up» suele designar un lugar, como ocurre en Joondalup o Nannup. Si hay paneles informativos en el recinto, en ellos se explica qué significa el nombre y por qué se eligió. Fíese más de ellos que de lo que resuma cualquier guía.
 

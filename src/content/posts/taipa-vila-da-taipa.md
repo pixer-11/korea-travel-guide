@@ -50,13 +50,14 @@ faq:
     a: "The Cotai casino resorts, including the Venetian, are directly south across the reclaimed land. Coloane village is a short bus ride further south."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## Two Macaus, one hill apart
 
 From the casino towers of Cotai, Vila da Taipa looks like a smudge of low rooftops at the foot of a slope. Walk in and the scale drops fast. Lanes narrow to a car's width, and street signs come in blue-and-white Portuguese tiles with Chinese characters underneath.
 
-This was a fishing and fireworks-making village before land reclamation joined Taipa to Coloane. It still sees fewer visitors than Senado Square on the peninsula, especially once you leave the main snack street. The Google listing sits on Rua Governador Tamagnini Barbosa, one of the lanes threading the core.
+This was a fishing and fireworks-making village before land reclamation joined Taipa to Coloane. It still sees fewer visitors than Senado Square on the peninsula, especially once you leave the main snack street. The map pin sits on Rua Governador Tamagnini Barbosa, one of the lanes threading the core.
 
 ## Rua do Cunha and the side lanes
 
@@ -73,7 +74,7 @@ Step one street sideways and the crowd thins. Largo dos Bombeiros and the alleys
 
 Climb the stairs at the village's southern edge to Our Lady of Carmel Church. It's a cream-coloured Catholic church from the late 19th century, set in a small garden above the old waterfront.
 
-Below it, on Avenida da Praia, stand the Taipa Houses-Museum. These are five mint-green houses built in 1921 for Macanese families, with furnished period rooms inside. The trees in front once lined the shore. Across the former water now is reclaimed land and the Venetian, which gives you the island's whole history in one view.
+Below it, on Avenida da Praia, stands the Taipa Houses-Museum. These are five mint-green houses built in 1921 for Macanese families, with furnished period rooms inside. The trees in front once lined the shore. Across the former water now is reclaimed land and the Venetian, which gives you the island's whole history in one view.
 
 From the Venetian it's roughly a 10 to 15 minute walk. Several public buses stop on the village edge.
 
@@ -83,4 +84,4 @@ Macau runs on the pataca. Hong Kong dollars are widely accepted at small shops, 
 
 Arriving in the morning usually beats the day-trippers coming over from the casinos. After dark the lanes empty out, and the church and museum houses are lit up. Inside temples, keep your voice down. Don't photograph people praying, and don't step over the raised door thresholds.
 
-The Taipa Houses-Museum and the shops set their own hours and close days. Check the museum's official listing before planning around it, and see the menu boards for prices. Learning a few Cantonese words goes further here than Portuguese: *m̀h-gōi* (thanks) gets used at every counter.
+The Taipa Houses-Museum and the shops set their own opening hours and closing days. Check the museum's official listing before planning around it, and see the menu boards for prices. Learning a few Cantonese words goes further here than Portuguese: *m̀h-gōi* (thanks) gets used at every counter.

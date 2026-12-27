@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: batumi-state-art-museum-of-adjara
-srcHash: 'fafa7283d0a3'
+srcHash: '1419e162d033'
 title: 'Museo Estatal de Arte de Ayaria: guía de viaje de Batumi (4.4★)'
 description: En el número 8 de la calle Zurab Gorgiladze, en pleno centro de Batumi, el Museo Estatal de Arte de Ayaria reúne en un espacio reducido colecciones permanentes y temporales de pintura y escultura de distintas épocas. Con una valoración de 4.4★ (963 reseñas), le contamos qué opinan los visitantes, cuál es el horario y algunos consejos útiles.
-quickAnswer: En el número 8 de la calle Zurab Gorgiladze, en pleno centro de Batumi, se encuentra el Museo Estatal de Arte de Ayaria, un museo de dimensiones reducidas con colecciones permanentes y temporales de pintura y escultura de varias épocas. Calcule alrededor de una hora de visita y consulte el horario vigente en la web oficial o en la propia entrada (según Google, abre todos los días de 10am–6pm). Es una pausa tranquila y bajo techo, lejos del bullicio del paseo marítimo.
+quickAnswer: En el número 8 de la calle Zurab Gorgiladze, en pleno centro de Batumi, se encuentra el Museo Estatal de Arte de Ayaria, un museo de dimensiones reducidas con colecciones permanentes y temporales de pintura y escultura de varias épocas. Calcule alrededor de una hora de visita. El horario es de 10am a 6pm, pero los lunes podría estar cerrado, así que, si puede, elija otro día. Aproveche la visita para hacer una pausa tranquila y bajo techo, lejos del bullicio del paseo marítimo.
 faq:
   - q: ¿Dónde se encuentra el Museo Estatal de Arte de Ayaria?
     a: En el número 8 de la calle Zurab Gorgiladze, en pleno centro de Batumi. Se puede llegar a pie desde el casco antiguo, en los alrededores de la plaza de Europa y la Piazza, y desde otros puntos de la ciudad basta un breve trayecto en Bolt o en taxi.
   - q: ¿Cuál es el horario de apertura?
-    a: Según Google, abre todos los días de 10am–6pm, lunes incluido. Los horarios de los museos pueden variar según la temporada y en días festivos, así que consulte la web oficial antes de la visita.
+    a: El horario es de 10am a 6pm. Las fuentes discrepan sobre los lunes. Algunas indican que abre todos los días y otras que los lunes cierra. Vaya de martes a domingo o llame antes al museo.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Alrededor de una hora para la colección permanente, y hasta 90 minutos si hay una exposición temporal que quiera ver con detenimiento.
   - q: ¿Es un buen plan para un día de lluvia en Batumi?
@@ -56,7 +56,7 @@ En los museos georgianos es frecuente que haya un vigilante sentado en cada sala
 
 ## Cuándo ir y cuánto tiempo dedicarle
 
-Según Google, el museo abre todos los días de 10am–6pm, lunes incluido. Como los horarios cambian a lo largo del año y en días festivos, confirme el calendario del mes en la web oficial antes de salir.
+El horario del museo es de 10am a 6pm. No cuente con poder visitarlo un lunes, ya que algunas fuentes indican que ese día cierra. El horario también puede variar en días festivos.
 
 A la mayoría de los visitantes les basta con una hora, aunque si una exposición temporal le atrapa puede necesitar hasta 90 minutos. Si llega al menos una hora antes del cierre, no tendrá que recorrer a la carrera las últimas salas.
 

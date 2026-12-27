@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ajman-souryana-restaurant-and-cafe
-srcHash: '620c31495768'
+srcHash: '117b80cf0470'
 title: 'Souryana Restaurant and Cafe: dónde comer en Ajman'
 description: Souryana Restaurant and Cafe, en Al Nakhil 2, Ajman, es una parrilla siria/levantina que ha acumulado una de las cifras de reseñas más altas (casi 8,000, con una calificación de 4.8) de cualquier restaurante del emirato.
 quickAnswer: Souryana Restaurant and Cafe, en Al Nakhil 2, Ajman, es una parrilla siria/levantina que ha acumulado una de las cifras de reseñas más altas (casi 8,000, con una calificación de 4.8) de cualquier restaurante del emirato. Ve por las parrilladas mixtas, el shawarma y los platos de mezze; espera un salón concurrido la mayoría de las noches, y llega temprano o reserva con antelación los fines de semana para evitar la espera.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-Souryana se ha convertido en uno de los restaurantes con más reseñas de Ajman, y las cifras lo respaldan: cerca de 8,000 reseñas en Google con una calificación promedio de 4.8. Ese volumen en un emirato relativamente pequeño indica un restaurante que ha trascendido el boca a boca de un público reducido: es una auténtica institución local que atrae a residentes de toda Ajman y de la vecina Sharjah.
+Souryana se ha convertido en uno de los restaurantes con más reseñas de Ajman y su fama ha ido mucho más allá del boca a boca entre un público reducido. Es una auténtica institución local que atrae a residentes de toda Ajman y de la vecina Sharjah.
 
 La cocina se especializa en gastronomía siria y levantina en general: carnes a la brasa, pan recién horneado y platos de mezze pensados para compartir.
 
@@ -44,7 +44,7 @@ Durante el Ramadán, los horarios y el ritmo del servicio cambian de forma notab
 
 ## Cómo visitarlo como un local
 
-Este es un lugar genuinamente popular, no un hallazgo escondido, así que la estrategia inteligente es manejar bien los horarios, no buscar el secreto. Las cenas entre semana de 18:00 a 19:00, o un almuerzo entre semana al mediodía, son notablemente más tranquilos que el ajetreo de las noches de jueves y viernes. Si tienes decidido cenar un fin de semana, llamar con antelación o llegar justo cuando el restaurante abre por la noche te ahorrará la espera; los grupos grandes en particular deberían intentar reservar o llamar antes, dado el volumen de reseñas que atrae este lugar.
+Este es un lugar genuinamente popular, no un hallazgo escondido, así que la estrategia inteligente es manejar bien los horarios, no buscar el secreto. Las cenas entre semana de 18:00 a 19:00, o un almuerzo entre semana al mediodía, son notablemente más tranquilos que el ajetreo de las noches de jueves y viernes. Si tienes decidido cenar un fin de semana, llama con antelación o llega temprano para evitar la espera. Los grupos grandes, en particular, deberían procurar reservar con antelación.
 
 El pago es sencillo: las tarjetas se aceptan ampliamente en restaurantes de este nivel en los EAU, aunque sigue siendo sensato llevar algo de efectivo para gastos menores o en caso de fallos en el sistema. Dar propina no es obligatorio en los EAU, pero redondear la cuenta o dejar un 10% por buen servicio es una práctica común y apreciada.
 

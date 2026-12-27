@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sunshine-coast-laguna-lookout
-srcHash: 'e27a83d1eb99'
+srcHash: 'a6d542d99bc3'
 title: 'Laguna Lookout: guía de viaje de la Sunshine Coast (4.6★)'
 description: En lo alto de Noosa Hill, en Noosa Heads (Sunshine Coast), se encuentra Laguna Lookout, en 5 Viewland Dr. Con una valoración de 4.6★ (1,081 reseñas), le contamos qué opinan los visitantes, cuál es su horario y algunos consejos prácticos.
 quickAnswer: En lo alto de Noosa Hill, en Noosa Heads (Sunshine Coast), se encuentra Laguna Lookout, en 5 Viewland Dr. Este mirador circular, rodeado de terreno de parque nacional, domina la costa y el río Noosa. Puede subir en coche por Viewland Drive o a pie desde Hastings Street por una cuesta empinada; calcule entre 20–40 minutos de visita. Si busca una luz rasante sobre el agua, el mejor momento es a última hora de la tarde.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Se puede llegar en coche a Laguna Lookout? ¿Hay aparcamiento?
     a: Sí. Se sube por Viewland Drive, aunque es una calle residencial estrecha y cerca de la cima apenas hay plazas. Si están todas ocupadas, aparque más abajo en las zonas señalizadas y termine el trayecto a pie. No bloquee nunca la entrada de las viviendas.
   - q: ¿Cuál es el mejor momento del día para ir?
-    a: La última hora de la tarde. Con el sol más bajo resaltan los canales del río, los bancos de arena y las crestas del interior. Según Google, el mirador está abierto las 24 horas; aun así, lleve una linterna si piensa bajar a pie después del anochecer.
+    a: La última hora de la tarde. Con el sol más bajo resaltan los canales del río, los bancos de arena y las crestas del interior. El mirador está abierto de día y de noche, pero lleve una linterna si piensa bajar a pie después del anochecer.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: En el mirador bastan entre 20–40 minutos. Si sube andando desde Hastings Street, sume el tiempo de la empinada subida. Muchos visitantes lo combinan el mismo día con el sendero costero del Parque Nacional de Noosa.
   - q: ¿Se puede llegar sin coche?
@@ -43,7 +43,7 @@ Aquí el momento de la visita importa más que en la mayoría de los miradores. 
 
 A mediodía, la bahía se ve pálida y sin relieve. Más tarde, cuando el sol desciende, los canales del río se dibujan sobre los bancos de arena y las colinas del fondo dejan de ser una masa verde uniforme para convertirse en crestas superpuestas. De ahí que los fotógrafos elijan sin dudar la última hora de la tarde.
 
-Según Google, el mirador está abierto las 24 horas. No deja de ser, sin embargo, monte bajo en lo alto de una colina, y nada garantiza que el camino esté iluminado. Si se queda hasta el anochecer, lleve una linterna o use la del teléfono para bajar.
+El mirador está abierto a todas horas. No deja de ser, sin embargo, monte bajo en lo alto de una colina, y nada garantiza que el camino esté iluminado. Si se queda hasta el anochecer, lleve una linterna o use la del teléfono para bajar.
 
 ## Cómo subir a Noosa Hill
 

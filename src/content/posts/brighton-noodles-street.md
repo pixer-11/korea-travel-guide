@@ -40,18 +40,19 @@ tags:
   - "noodles"
 quickAnswer: "Noodles Street is a moderately priced noodle shop at 14 London Road in Brighton, at the southern end of the street near The Level and St Peter's Church. It opens 10:30am to 10pm every day of the week, so it works for an early lunch, a mid-afternoon bowl or a late dinner. It's still fairly under the radar, and reviewers rate it consistently highly."
 faq:
-  - q: "Where exactly is Noodles Street in Brighton?"
-    a: "It's at 14 London Road, Brighton BN1 4JA. That's the southern end of London Road, close to The Level park and St Peter's Church."
-  - q: "What are Noodles Street's opening hours?"
-    a: "It opens 10:30am to 10pm every day, Monday to Sunday. There's no closing day."
-  - q: "How do I get there from Brighton station?"
-    a: "Walk downhill and east through the North Laine towards The Level. It takes roughly 10 to 15 minutes. Many buses also stop along London Road."
-  - q: "Is it expensive?"
-    a: "No. It's a mid-range noodle shop. The current prices are on the menu at the door and on its Google listing."
-  - q: "What's nearby after eating?"
-    a: "The Level park and skate park are right outside. The Open Market is a short walk up London Road. The North Laine and the Royal Pavilion are about 10 minutes south on foot."
+  - q: Where exactly is Noodles Street in Brighton?
+    a: It's at 14 London Road, Brighton BN1 4JA. That's the southern end of London Road, close to The Level park and St Peter's Church.
+  - q: What are Noodles Street's opening hours?
+    a: It opens 10:30am to 10pm every day, Monday to Sunday. There's no closing day.
+  - q: How do I get there from Brighton station?
+    a: Walk downhill and east through the North Laine towards The Level. It takes roughly 10 to 15 minutes. Many buses also stop along London Road.
+  - q: Is it expensive?
+    a: No. It's a mid-range noodle shop. The current prices are on the menu at the door.
+  - q: What's nearby after eating?
+    a: The Level park and skate park are right outside. The Open Market is a short walk up London Road. The North Laine and the Royal Pavilion are about 10 minutes south on foot.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## Bowls on London Road
@@ -95,6 +96,6 @@ On tipping:
 - If no charge has been added and someone served your table, around 10 to 12.5 percent is the British norm.
 - At counter-service places, tipping is optional.
 
-It's a small neighbourhood shop, not a booking-app restaurant. If you're coming as a large group, call ahead or check its Google listing before you turn up. That's better than arriving with eight people and hoping for space.
+It's a small neighbourhood shop, not a booking-app restaurant. If you're coming as a large group, call ahead before you turn up. That's better than arriving with eight people and hoping for space.
 
 Takeaway is common on this stretch of London Road. If the tables are full, ask whether you can take your order out. The benches on The Level are a short walk away.

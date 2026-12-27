@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: seville-catedral-de-sevilla
-srcHash: '40d2bce13b93'
+srcHash: 'a5c88f4484f9'
 title: 'Catedral de Sevilla: guía de viaje de Sevilla'
-description: 'La Catedral de Sevilla es la catedral gótica más grande del mundo, construida sobre la antigua mezquita almohade, y merece una mañana entera: sube a la Giralda para ver las vistas de los tejados y la ciudad, y luego busca la tumba de Colón sostenida en alto por cuatro reyes de bronce.'
-quickAnswer: 'La Catedral de Sevilla es la catedral gótica más grande del mundo, construida sobre la antigua mezquita almohade, y merece una mañana entera: sube a la Giralda para ver las vistas de los tejados y la ciudad, y luego busca la tumba de Colón sostenida en alto por cuatro reyes de bronce. Reserva online una entrada con hora asignada con antelación: es uno de los lugares más visitados de Sevilla, con más de 59.000 reseñas en Google y una valoración de 4,8, así que llegar justo a la apertura o en las últimas dos horas antes del cierre marca una diferencia real.'
+description: La Catedral de Sevilla, construida sobre la antigua mezquita almohade, es la catedral gótica más grande del mundo y merece que le dediques un par de horas. Sube a la Giralda para contemplar los tejados y la ciudad, y luego busca la tumba de Colón, sostenida en alto por cuatro reyes de bronce.
+quickAnswer: 'La Catedral de Sevilla, construida sobre la antigua mezquita almohade, es la catedral gótica más grande del mundo y merece que le dediques un par de horas. Sube a la Giralda para contemplar los tejados y la ciudad, y luego busca la tumba de Colón, sostenida en alto por cuatro reyes de bronce. Reserva online una entrada con hora asignada con antelación: es uno de los lugares más visitados de Sevilla, así que llegar justo a la apertura o en las últimas dos horas antes del cierre marca una diferencia real.'
 faq:
   - q: ¿Cuánto tiempo debo reservar para la visita?
-    a: Calcula entre 1,5 y 2 horas para la catedral y unos 30–45 minutos para la subida a la torre de la Giralda si quieres detenerte en la galería mirador.
+    a: Calcula entre 1,5 y 2 horas para la visita completa, incluidos unos 30–45 minutos para la subida a la torre de la Giralda si quieres detenerte en la galería mirador.
   - q: ¿Cuál es el momento más tranquilo para visitarla?
-    a: Justo a la apertura por la mañana es el momento más tranquilo; las últimas dos horas antes del cierre son la otra franja fiable con menos gente. El mediodía, especialmente de mayo a octubre, es el momento de mayor afluencia.
+    a: El momento más tranquilo es justo a la hora de apertura, y las dos últimas horas antes del cierre también suelen ser una buena opción para evitar las aglomeraciones. El mediodía, especialmente de mayo a octubre, es el momento de mayor afluencia.
   - q: ¿Cómo llego a la catedral en transporte público?
     a: Toma el tranvía T1 hasta Puerta de Jerez o Prado de San Sebastián, ambas a unos 5–10 minutos a pie, o camina unos 25 minutos desde la estación de tren de Santa Justa.
   - q: ¿Necesito reservar entradas con antelación?
-    a: 'Sí: se recomienda encarecidamente comprar online una entrada con hora asignada para evitar la cola en taquilla, ya que es una de las atracciones más visitadas de España.'
+    a: Se recomienda encarecidamente. Comprar online una entrada con hora asignada permite evitar la cola en taquilla, y esta es una de las atracciones más visitadas de España.
   - q: ¿Qué más hay cerca?
     a: El Real Alcázar, el Archivo de Indias y la Plaza de España están todos a poca distancia a pie, lo que convierte esta zona en un itinerario natural para todo un día.
 ---
@@ -42,7 +42,7 @@ Si llegas en tren regional o de alta velocidad, la estación de Santa Justa est�
 
 ## Cuándo ir
 
-La primera hora de la mañana, justo a la apertura, es sistemáticamente el momento más tranquilo para visitar el interior; los grupos turísticos suelen llegar a partir de media mañana y su número va en aumento hasta el mediodía. Si las mañanas no te encajan, las últimas dos horas antes del cierre son la otra franja fiable de calma, una vez que los grupos de excursionistas de un día se han marchado.
+El momento más tranquilo para visitar el interior es siempre justo a la hora de apertura. La catedral abre a las 11:00 de lunes a sábado y a las 14:30 los domingos. Si las mañanas no te encajan, las últimas dos horas antes del cierre son la otra franja fiable de calma, una vez que los grupos de excursionistas de un día se han marchado.
 
 Evita el mediodía en temporada alta (aproximadamente de mayo a octubre), cuando coinciden el calor exterior y la mayor afluencia de gente en el interior. El calor del verano sevillano es realmente intenso a primera hora de la tarde, una razón más para concentrar la visita a primera hora.
 

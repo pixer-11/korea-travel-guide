@@ -57,20 +57,21 @@ place:
 tags:
   - "segovia"
   - "viewpoint"
-quickAnswer: Mirador del Acueducto is a small viewpoint on Calle San Juan in Segovia's old town. It looks along the Roman aqueduct's granite arches above Plaza del Azoguejo. Google lists it as open 24 hours; on weekdays it's usually quietest from 8pm to 9pm, while on weekends you'll want to avoid 8am–9am, 10am–12pm and 3pm–9pm.
+quickAnswer: Mirador del Acueducto is a small viewpoint on Calle San Juan in Segovia's old town. It looks along the Roman aqueduct's granite arches above Plaza del Azoguejo. It's open 24 hours; on weekdays it's usually quietest from 8pm to 9pm, while on weekends you'll want to avoid 8am–9am, 10am–12pm and 3pm–9pm.
 faq:
   - q: Where exactly is Mirador del Acueducto?
     a: It's at Calle San Juan 12 in Segovia's old town. It's a short uphill walk from Plaza del Azoguejo, where the aqueduct is at its tallest.
   - q: When is the quietest time to visit?
     a: On weekdays it's usually quietest from 8pm to 9pm. On weekends, try to avoid 8am–9am, 10am–12pm and 3pm–9pm, which are the busiest periods.
   - q: Is it open at night?
-    a: Google lists it as open 24 hours. It's an open street viewpoint, so you can come back after dark to see the floodlit arches.
+    a: It's open day and night. It's an open street viewpoint, so you can come back after dark to see the floodlit arches.
   - q: How long should I spend there?
     a: About 15–20 minutes. Combine it with a walk up Calle Real to the Plaza Mayor, the cathedral and the Alcázar.
   - q: How do I get there from Madrid?
     a: Take a high-speed train to Segovia-Guiomar, then a city bus to the Azoguejo. Or take an intercity coach from Moncloa to Segovia's bus station and walk to the aqueduct. From there it's a short climb up Calle San Juan.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## Granite at eye level
@@ -97,7 +98,7 @@ BestTime's forecast shows weekdays are usually calmest from 8pm to 9pm. That hou
 
 Weekends are a different story. Try not to arrive between 8am and 9am, 10am and 12pm, or 3pm and 9pm. Those windows cover most of a Saturday or Sunday, so if a weekend is your only option, aim between them. Better still, come on a weekday evening.
 
-Google lists the spot as open 24 hours. Because it's public street space, you can come back after dark to see the arches under their floodlights.
+The spot is open at all hours. Because it's public street space, you can come back after dark to see the arches under their floodlights.
 
 ## Sharing a viewpoint on a residential street
 

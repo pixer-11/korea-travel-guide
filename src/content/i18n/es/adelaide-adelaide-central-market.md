@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: adelaide-adelaide-central-market
-srcHash: 'ba4fcace6ca4'
+srcHash: '0e63fa6e80cc'
 title: 'Mercado Central de Adelaida: guía de viaje (4.6★)'
 description: En pleno centro de Adelaida, en 44/60 Gouger St, junto al barrio chino y a pocos pasos de Victoria Square, el Mercado Central reúne a más de 80 comerciantes bajo un mismo techo. Con una valoración de 4.6★ (13,539 reseñas), aquí encontrará la opinión de los visitantes, los horarios y algunos consejos.
 quickAnswer: En pleno centro de Adelaida, en 44/60 Gouger St, junto al barrio chino y a pocos pasos de Victoria Square, el Mercado Central reúne a más de 80 comerciantes bajo un mismo techo. Abre de martes a sábado. El viernes alarga el horario hasta las 9pm, el sábado cierra a las 3pm y los lunes y domingos permanece cerrado. Calcule entre 1 y 2 horas de visita y lleve sus propias bolsas. Si quiere ver los puestos en su mejor momento, conviene llegar temprano.
@@ -28,7 +28,7 @@ Su gran atractivo es la variedad. Los puestos de fruta ecológica y carnes de pr
 
 ## Cómo entender el horario semanal
 
-El horario suele pillar desprevenido al visitante. Según Google, en este momento es el siguiente:
+El horario suele pillar desprevenido al visitante. El horario es el siguiente:
 
 - **Lunes:** cerrado
 - **Martes:** 7am–5:30pm

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: naoshima-naoshima-pavilion
-srcHash: 'd017310cb595'
+srcHash: '1a4af2bed738'
 title: 'Pabellón de Naoshima: guía de viaje (4.3★)'
 description: Junto al puerto de Miyanoura, a pocos minutos a pie de la terminal de ferris, se alza el Pabellón de Naoshima, una escultura transitable de malla blanca de acero inoxidable. Con 4.3★ (351 reseñas), le contamos qué opinan los visitantes, cuál es su horario y qué conviene saber antes de ir.
 quickAnswer: El Pabellón de Naoshima es una escultura de malla blanca de acero inoxidable por la que se puede caminar. Se encuentra junto al puerto de Miyanoura, en la isla de Naoshima, a pocos minutos a pie de la terminal de ferris. Figura como abierto las 24 horas. Los fines de semana, los momentos más tranquilos suelen ser de 7am a 9am y de 11am a 4pm, mientras que la franja de 8pm a 11pm, la de mayor afluencia, es mejor evitarla. Calcule entre 15 y 30 minutos de visita, o algo más si quiere esperar a que la luz sobre el agua sea la adecuada.
@@ -42,7 +42,7 @@ Los horarios de los ferris varían según la temporada. Si va a hacer un transbo
 
 ## Cuándo acompañan la luz y la afluencia
 
-Al tratarse de una estructura al aire libre y sin acceso cerrado, Google indica que el pabellón abre las 24 horas. Los fines de semana, los momentos más tranquilos suelen ser de 7am a 9am y de 11am a 4pm.
+El pabellón es una estructura al aire libre sin puerta de acceso, así que puede visitarlo a cualquier hora. Los fines de semana, los momentos más tranquilos suelen ser de 7am a 9am y de 11am a 4pm.
 
 Si quiere disfrutarlo en soledad durante un fin de semana, evite llegar entre las 8pm y las 11pm, ya que es cuando suele haber más gente. La primera hora de la mañana es la franja más cómoda, antes de que desembarque la primera gran oleada de excursionistas.
 

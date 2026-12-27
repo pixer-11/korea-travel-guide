@@ -19,26 +19,26 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Prince%27s_Island_Lagoon.jpg"
 place:
-  id: "ChIJpS1pyfBvcVMRR_gMg_K0K0Y"
-  name: "Prince's Island Park"
-  address: "698 Eau Claire Ave SW, Calgary, AB T2P 5N4, Canada"
+  id: ChIJpS1pyfBvcVMRR_gMg_K0K0Y
+  name: Prince's Island Park
+  address: 698 Eau Claire Ave SW, Calgary, AB T2P 5N4, Canada
   rating: 4.7
   userRatingsTotal: 9121
-  googleMapsUrl: "https://maps.google.com/?cid=5056333960327264327&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=5056333960327264327&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 51.0556
   lng: -114.07025329999999
-  phone: "+1 403-268-2489"
+  phone: +1 403-268-2489
   openingHours:
-    - "Monday: Open 24 hours"
-    - "Tuesday: Open 24 hours"
-    - "Wednesday: Open 24 hours"
-    - "Thursday: Open 24 hours"
-    - "Friday: Open 24 hours"
-    - "Saturday: Open 24 hours"
-    - "Sunday: Open 24 hours"
+    - 'Monday: 5:00 AM – 11:00 PM'
+    - 'Tuesday: 5:00 AM – 11:00 PM'
+    - 'Wednesday: 5:00 AM – 11:00 PM'
+    - 'Thursday: 5:00 AM – 11:00 PM'
+    - 'Friday: 5:00 AM – 11:00 PM'
+    - 'Saturday: 5:00 AM – 11:00 PM'
+    - 'Sunday: 5:00 AM – 11:00 PM'
   busyness:
-    updated: 2026-10-21
+    updated: 2026-10-21T00:00:00.000Z
     weekdayQuiet:
       - 7
       - 8
@@ -61,7 +61,8 @@ place:
       - 19
       - 20
       - 21
-    venueId: "ven_59304b304b5f674d675f52524d566376426679703153704a496843"
+    venueId: ven_59304b304b5f674d675f52524d566376426679703153704a496843
+  hoursSource: https://www.calgary.ca/parks/princes-island-park.html
 tags:
   - "calgary"
   - "top attraction"
@@ -79,6 +80,7 @@ faq:
     a: "It's not a good idea. The Bow is cold and fast-flowing. Summer floaters on the river wear life jackets and use proper gear."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## An island you reach on foot
@@ -115,7 +117,7 @@ From the downtown CTrain stations along 7 Avenue, you're looking at a 10–15 mi
 
 The typical foot traffic is easy to read. On weekdays and weekends alike, the calmest window is 7am–9am. At that hour you mostly share the paths with runners and cyclists commuting along the river, and the light comes low across the water.
 
-Try not to arrive on a weekend after 11am. From then until 10pm the park is at its busiest, the bridges slow down and good picnic shade is gone. Google lists the island as open 24 hours, but city park rules and event closures can change that, so check the City of Calgary's park page before planning a late visit.
+Try not to arrive on a weekend after 11am. From then until 10pm the park is at its busiest, the bridges slow down and good picnic shade is gone. The park closes overnight, from 11pm to 5am.
 
 Summer is when the island fills. It's the home ground of the Calgary Folk Music Festival in July, and Canada Day crowds pack in on July 1. Theatre Calgary's Shakespeare by the Bow also runs here in summer. During ticketed events, parts of the island are fenced off, so look at the event calendar before you go.
 

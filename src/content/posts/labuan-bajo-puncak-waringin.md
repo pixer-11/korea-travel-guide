@@ -21,34 +21,29 @@ gallery:
     license: "foursquare"
     source: "https://foursquare.com/v/52542d26498e1d9eb63875da"
 place:
-  id: "ChIJJWq6loFmtC0RtE_f2H_eBow"
-  name: "Puncak Waringin"
-  address: "Labuan Bajo, Komodo, West Manggarai Regency, East Nusa Tenggara, Indonesia"
+  id: ChIJJWq6loFmtC0RtE_f2H_eBow
+  name: Puncak Waringin
+  address: Labuan Bajo, Komodo, West Manggarai Regency, East Nusa Tenggara, Indonesia
   rating: 4.6
   userRatingsTotal: 1452
-  googleMapsUrl: "https://maps.google.com/?cid=10089996655850901428&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=10089996655850901428&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: -8.494919
   lng: 119.879615
   openingHours:
-    - "Monday: Open 24 hours"
-    - "Tuesday: Open 24 hours"
-    - "Wednesday: Open 24 hours"
-    - "Thursday: Open 24 hours"
-    - "Friday: Open 24 hours"
-    - "Saturday: Open 24 hours"
-    - "Sunday: Open 24 hours"
+    - 'Monday: 8:00 AM – 7:00 PM'
+    - 'Tuesday: 8:00 AM – 7:00 PM'
+    - 'Wednesday: 8:00 AM – 7:00 PM'
+    - 'Thursday: 8:00 AM – 7:00 PM'
+    - 'Friday: 8:00 AM – 7:00 PM'
+    - 'Saturday: 8:00 AM – 7:00 PM'
+    - 'Sunday: 8:00 AM – 7:00 PM'
   busyness:
-    updated: 2026-12-02
+    updated: 2026-12-02T00:00:00.000Z
     weekdayBusy:
       - 17
       - 18
-      - 19
-      - 20
-      - 21
-      - 22
     weekendQuiet:
-      - 7
       - 8
       - 9
       - 10
@@ -56,28 +51,26 @@ place:
     weekendBusy:
       - 17
       - 18
-      - 19
-      - 20
-      - 21
-      - 22
-    venueId: "ven_776f42655f4832665f4574523043746d466f6c3671574a4a496843"
+    venueId: ven_776f42655f4832665f4574523043746d466f6c3671574a4a496843
+  hoursSource: https://sisparnas.kemenpar.go.id/p/134887
 tags:
   - "labuan bajo"
   - "night view"
-quickAnswer: "Puncak Waringin is a hilltop viewpoint just above the harbour in Labuan Bajo, looking west over moored boats and the islands toward Komodo National Park. Sunset is the big draw, but weekend evenings from 5pm–11pm are the busiest. For space and clear morning light, go between 7am–12pm on a weekend."
+quickAnswer: Puncak Waringin is a hilltop viewpoint just above the harbour in Labuan Bajo, looking west over moored boats and the islands toward Komodo National Park. It's open 8am–7pm every day. Sunset is the big draw, so it's busiest from 5pm until closing. For space and clear morning light, go between 8am and 12pm.
 faq:
   - q: When is the quietest time to visit Puncak Waringin?
-    a: Weekend mornings between 7am and 12pm are the quietest. Weekend evenings from 5pm to 11pm are the busiest, because that's when visitors come for sunset and stay after dark.
+    a: Weekend mornings between 8am and 12pm are the quietest. It's busiest from 5pm until closing at 7pm, because that's when visitors come for sunset.
   - q: How do I get to Puncak Waringin from Labuan Bajo harbour?
     a: It's on the hill directly above the harbour and the waterfront road. You can walk up the steep streets in a few minutes, take an ojek (motorbike taxi) from the waterfront, or ask a hotel driver for Puncak Waringin.
   - q: Is Puncak Waringin open at night?
-    a: Google lists it as open 24 hours. As it's an outdoor public space, check locally before a very late visit, and bring a torch for the walk down after sunset.
+    a: No. It closes at 7pm, which still leaves time for sunset and the first lights in the harbour. Bring a torch for the walk down.
   - q: How long should I spend there?
     a: 30 minutes to an hour covers the view. For sunset, add time to arrive early and get a spot at the railing before the evening crowd.
   - q: What can I combine it with nearby?
     a: After sunset, walk down to the Kampung Ujung seafood stalls on the waterfront for dinner. Goa Batu Cermin cave is on the eastern side of town, and Bukit Sylvia and Bukit Amelia are other sunset viewpoints further out.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A hill named for a banyan
@@ -99,11 +92,11 @@ Once at the top, you can see everything worth seeing from the paved viewing area
 
 ## Morning light on the bay, sunset crowds
 
-The place feels different depending on the hour. Google lists it as open 24 hours, so timing is up to you. Since it's an outdoor public space, it's still worth checking locally before a very late or very early visit.
+The place feels different depending on the hour. It's open 8am–7pm every day, so you can have the morning light or the sunset, but not the sunrise or a late evening.
 
-**Weekend evenings are when it fills up.** The busiest stretch is 5pm–11pm, as visitors gather for sunset and stay on after dark. If you want a good spot at the railing for golden hour, get there well before 5pm. Otherwise expect to look over other people's shoulders and phones.
+**Weekend evenings are when it fills up.** The busiest stretch is from 5pm until closing at 7pm, as visitors gather for sunset. If you want a good spot at the railing for golden hour, get there well before 5pm. Otherwise expect to look over other people's shoulders and phones.
 
-**Weekend mornings are the opposite.** It's quietest from 7am–12pm. The light comes from behind you and falls on the bay, so the water and the boats show up clearly. Expect fewer people and a cooler walk up, and you can photograph the harbour without a crowd in the frame.
+**Weekend mornings are the opposite.** It's quietest from 8am–12pm. The light comes from behind you and falls on the bay, so the water and the boats show up clearly. Expect fewer people and a cooler walk up, and you can photograph the harbour without a crowd in the frame.
 
 ## Reading the harbour below
 
@@ -127,7 +120,7 @@ A little forethought makes the difference at sunset.
 - **Bring a light for the way down.** The sky goes dark quickly after sunset this close to the equator. A phone torch helps on the paths and the steep streets below.
 - **Ask before photographing people.** Locals come up here too, often families or groups of friends. A quick gesture toward your camera and a smile is the polite approach.
 - **Take your rubbish with you.** Bottles and snack wrappers left on the hill blow down the slope toward the bay you came to see.
-- **Go on a weekend morning if crowds bother you.** The 7am–12pm window is the closest thing this well-known lookout has to a quiet hour.
+- **Go on a weekend morning if crowds bother you.** The 8am–12pm window is the closest thing this well-known lookout has to a quiet hour.
 
 ## Building a Labuan Bajo day around it
 
@@ -139,7 +132,7 @@ Since it's in town, Puncak Waringin is easy to pair with other places.
 
 **With other viewpoints and caves.** If you want more hilltop sunsets, Bukit Sylvia and Bukit Amelia are further out of town and need a vehicle. Goa Batu Cermin, a limestone cave on the eastern side of town, makes a cool, shaded break from the heat during the day.
 
-**On your last night.** Many visitors save the hill for their final evening and look back over the islands they've just sailed through. If that's your plan, the 5pm–11pm weekend rush is the thing to get ahead of.
+**On your last night.** Many visitors save the hill for their final evening and look back over the islands they've just sailed through. If that's your plan, the rush from 5pm is the thing to get ahead of.
 
 ## What to carry up
 

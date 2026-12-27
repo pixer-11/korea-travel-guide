@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: segovia-mirador-del-acueducto
-srcHash: 'a9fc66f08756'
+srcHash: 'b16e1b7a3ce7'
 title: 'Mirador del Acueducto: guía de viaje de Segovia (4,8★)'
 description: En plena ciudad vieja de Segovia, en la calle San Juan, se encuentra el Mirador del Acueducto, un pequeño balcón con 4,8★ (232 reseñas). Opiniones de los visitantes, horarios y consejos.
-quickAnswer: En la calle San Juan, dentro del casco antiguo de Segovia, se encuentra el Mirador del Acueducto, un pequeño balcón desde el que la vista recorre los arcos de granito del acueducto romano sobre la plaza del Azoguejo. Según Google, permanece abierto las 24 horas. Entre semana, la franja más tranquila suele ser de 8pm a 9pm; los fines de semana conviene evitar las franjas de 8am–9am, 10am–12pm y 3pm–9pm.
+quickAnswer: En la calle San Juan, dentro del casco antiguo de Segovia, se encuentra el Mirador del Acueducto, un pequeño balcón desde el que la vista recorre los arcos de granito del acueducto romano sobre la plaza del Azoguejo. Permanece abierto las 24 horas. Entre semana, la franja más tranquila suele ser de 8pm a 9pm; los fines de semana conviene evitar las franjas de 8am–9am, 10am–12pm y 3pm–9pm.
 faq:
   - q: ¿Dónde se encuentra exactamente el Mirador del Acueducto?
     a: Está en la calle San Juan 12, en el casco antiguo de Segovia. Se llega con un breve paseo cuesta arriba desde la plaza del Azoguejo, donde el acueducto alcanza su mayor altura.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Entre semana, la franja más tranquila suele ser de 8pm a 9pm. Los fines de semana, las horas de mayor afluencia son de 8am–9am, 10am–12pm y 3pm–9pm, así que conviene evitarlas.
   - q: ¿Se puede visitar de noche?
-    a: Según Google, permanece abierto las 24 horas. Al tratarse de un mirador en plena calle, puede volver cuando anochezca para contemplar los arcos iluminados.
+    a: Está abierto de día y de noche. Al tratarse de un mirador en plena calle, puede volver cuando anochezca para contemplar los arcos iluminados.
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: Unos 15–20 minutos. Merece la pena completar la visita subiendo por la calle Real hasta la Plaza Mayor, la catedral y el Alcázar.
   - q: ¿Cómo se llega desde Madrid?
@@ -42,7 +42,7 @@ Según las previsiones de BestTime, entre semana la franja más tranquila suele 
 
 Los fines de semana la situación cambia. Procure no llegar entre las 8am y las 9am, entre las 10am y las 12pm ni entre las 3pm y las 9pm. Como esas franjas ocupan buena parte del sábado o del domingo, si solo puede ir en fin de semana, busque los huecos que quedan entre ellas. Mejor aún es acercarse una tarde entre semana.
 
-Google indica que el lugar está abierto las 24 horas. Al ser una vía pública, puede volver cuando anochezca para ver los arcos bajo los focos.
+El mirador está abierto a cualquier hora. Al ser una vía pública, puede volver cuando anochezca para ver los arcos bajo los focos.
 
 ## Un mirador compartido en una calle residencial
 

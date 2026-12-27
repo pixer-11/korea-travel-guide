@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: cotai-taipa-grande-viewing-platform
-srcHash: '172bbde2d877'
+srcHash: '763f85e31e1b'
 title: 'Mirador de Taipa Grande: guía de viaje de Cotai (4.7★)'
 description: 'En Taipa Grande, la mayor de las colinas de la isla de Taipa, justo al norte de Cotai (Macao), se alza este mirador. Valoración de 4.7★ (176 reseñas): opiniones de los visitantes, horario y consejos.'
-quickAnswer: En Taipa Grande, la mayor de las colinas de la isla de Taipa, situada justo al norte de Cotai (Macao), se encuentra este mirador (Taipa Grande Viewing Platform). Desde allí se domina la pista del aeropuerto, junto con los puentes que llevan a la península de Macao y el perfil de rascacielos de Cotai. Según Google, permanece abierto las 24 horas. Es un respiro tranquilo, y aparentemente gratuito, lejos de los casinos que combina muy bien con una tarde por el casco antiguo de Taipa.
+quickAnswer: En Taipa Grande, la mayor de las colinas de la isla de Taipa, situada justo al norte de Cotai (Macao), se encuentra este mirador (Taipa Grande Viewing Platform). Desde allí se domina la pista del aeropuerto, junto con los puentes que llevan a la península de Macao y el perfil de rascacielos de Cotai. Es un lugar tranquilo donde tomarse un respiro lejos de los casinos y combina muy bien con una tarde por el casco antiguo de Taipa.
 faq:
   - q: ¿Dónde está exactamente el mirador de Taipa Grande?
     a: Se encuentra cerca de la cima de Taipa Grande, la colina más grande del lado oriental de la isla de Taipa, justo al norte del Cotai Strip. Si busca en Google Maps el código plus 5H46+5H6, Macao, llegará directamente a la plataforma y no a otro punto de la colina.
   - q: ¿Cómo se llega desde los complejos hoteleros de Cotai?
-    a: Lo más sencillo es tomar un taxi hasta el acceso por carretera más cercano y subir después a pie un breve tramo. Enséñele al conductor la ubicación marcada en el mapa de su teléfono. Otra posibilidad es incluir la visita en una caminata más larga por los senderos de la colina, saliendo desde el lado del casco antiguo de Taipa.
+    a: Lo más sencillo es tomar un taxi hasta el acceso por carretera más cercano y subir después a pie un breve tramo. Enséñele al conductor la ubicación marcada en el mapa de su teléfono. Otra posibilidad es incluir la visita en una caminata más larga por los senderos de la colina, saliendo desde el lado del casco antiguo de Taipa, donde un ascensor inclinado le lleva hasta el sendero de la ladera de 7am a 8pm.
   - q: ¿Cuál es el mejor momento para ir?
     a: Lo fundamental es que el día esté despejado, ya que la bruma puede ocultar la península y los puentes. Si sube a última hora de la tarde y se queda hasta el anochecer, verá cómo se iluminan las torres de Cotai y los puentes. Lleve una linterna para la bajada.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -42,7 +42,7 @@ Qué buscar:
 
 No hace falta mucha planificación, pero sí conviene marcar el lugar antes de salir. Su código plus es **5H46+5H6, Macao**. Si lo introduce en Google Maps, el mapa le llevará a la plataforma y no a un punto cualquiera de la colina. A Taipa Grande se accede por carreteras y senderos desde distintos lados, y en ella se encuentra también la oficina meteorológica del Gobierno, de modo que indicar solo «Taipa Grande» como destino resulta demasiado impreciso.
 
-Lo más cómodo es ir en taxi hasta el acceso por carretera más próximo y completar el trayecto con un breve paseo. También puede incluir la visita en una caminata más larga por los senderos de la colina. Desde los complejos de Cotai la distancia es corta, pero hay que subir, y durante buena parte del año la humedad de Macao hace que hasta una pendiente moderada parezca empinada.
+Lo más cómodo es ir en taxi hasta el acceso por carretera más próximo y completar el trayecto con un breve paseo. También puede incluir la visita en una caminata más larga por los senderos de la colina. Desde el lado del casco antiguo de Taipa, un ascensor inclinado le lleva hasta el sendero de la ladera (todos los días, de 7am a 8pm). Desde los complejos de Cotai la distancia es corta, pero hay que subir, y durante buena parte del año la humedad de Macao hace que hasta una pendiente moderada parezca empinada.
 
 Reserve entre una y dos horas, contando la subida, que es lo que más tiempo lleva. Una vez arriba, veinte minutos son suficientes, a menos que quiera esperar una luz concreta o el paso de un avión.
 
@@ -81,4 +81,4 @@ Conviene comprobar algunas cosas ese mismo día:
 - **Una fuente de luz** para bajar cuando ya sea de noche.
 - **Calzado con buen agarre.** Los senderos pueden volverse resbaladizos tras los frecuentes chubascos de Macao.
 
-Los horarios publicados en internet pueden cambiar, sobre todo en parques y miradores. Aunque la plataforma figure ahora como abierta a todas horas, consulte la información más reciente sobre parques del Gobierno de Macao antes de planear una visita muy tarde o muy temprano.
+El mirador está al aire libre, pero el ascensor inclinado deja de funcionar a las 8pm. Consulte la información sobre parques del Gobierno de Macao antes de planear una visita muy tarde o muy temprano.

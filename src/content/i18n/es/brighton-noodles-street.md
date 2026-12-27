@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: brighton-noodles-street
-srcHash: 'b752315f364d'
+srcHash: 'b486b65e3f76'
 title: 'Noodles Street: dónde comer en Brighton (4.9★)'
 description: En el número 14 de London Road, en el extremo sur de la calle y cerca de The Level y de la iglesia de St Peter, Noodles Street sirve fideos a precios moderados. Con 4.9★ (290 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
 quickAnswer: En el número 14 de London Road, en Brighton, se encuentra Noodles Street, un local de fideos de precios moderados situado en el extremo sur de la calle, muy cerca de The Level y de la iglesia de St Peter. Abre todos los días de la semana de 10:30am a 10pm, de modo que resulta igual de práctico para almorzar temprano, tomar un cuenco a media tarde o cenar tarde. Aunque todavía pasa bastante desapercibido, las reseñas le otorgan de forma constante muy buenas valoraciones.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cómo se llega desde la estación de Brighton?
     a: A pie, bajando la cuesta hacia el este por el North Laine en dirección a The Level, se tarda entre 10 y 15 minutos aproximadamente. También paran muchos autobuses a lo largo de London Road.
   - q: ¿Es caro?
-    a: No. Es un local de fideos de precio medio. Los precios actualizados figuran en la carta expuesta en la puerta y en su ficha de Google.
+    a: No. Es un local de fideos de precio medio. Los precios actualizados figuran en la carta expuesta en la puerta.
   - q: ¿Qué hay cerca para después de comer?
     a: Justo enfrente están el parque The Level y su pista de skate. Subiendo un poco por London Road se llega al Open Market. Hacia el sur, a unos 10 minutos a pie, se encuentran el North Laine y el Royal Pavilion.
 ---
@@ -59,6 +59,6 @@ En cuanto a la propina:
 - Si no se ha incluido ningún cargo y le han atendido en la mesa, lo normal en el Reino Unido es dejar entre un 10 y un 12.5 por ciento.
 - En los locales donde se pide en la barra, la propina es opcional.
 
-Es una tienda de barrio pequeña, no un restaurante que funcione con aplicaciones de reserva. Si va a acudir con un grupo numeroso, llame antes o consulte su ficha de Google. Siempre será mejor que presentarse con ocho personas confiando en que haya sitio.
+Es una tienda de barrio pequeña, no un restaurante que funcione con aplicaciones de reserva. Si va a acudir con un grupo numeroso, llame antes de ir. Siempre será mejor que presentarse con ocho personas confiando en que haya sitio.
 
 En este tramo de London Road es muy habitual pedir para llevar. Si las mesas están ocupadas, pregunte si puede llevarse el pedido; los bancos de The Level quedan a un paso.

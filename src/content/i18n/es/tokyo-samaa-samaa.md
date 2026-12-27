@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tokyo-samaa-samaa
-srcHash: 'eb2980d3c6a7'
+srcHash: '6e29b9d003ef'
 title: 'Samaa (SAMAA_): guía de viaje de Tokio'
 description: 'Samaa (SAMAA_) en Tokio, Japón: un local nuevo y muy comentado. Qué es, dónde está y cómo visitarlo.'
 quickAnswer: 'Samaa (SAMAA_) es un pequeño café indonesio-japonés de Sangenjaya, Tokio, instalado en un edificio reformado con unos 70 años de antigüedad. Es célebre por dos bebidas: el café Super Milk Brew y el Jamu Shot indonesio, un tónico de cúrcuma y especias que rara vez aparece en la carta de un café tokiota. Conviene ir un día laborable por la tarde si se quiere mesa sin esperar, y conviene confirmar el horario antes de salir, ya que se trata de una apertura reciente y todavía cambiante.'
@@ -39,7 +39,7 @@ Conviene plantear la visita como dos bebidas, no una sola. Se puede empezar por 
 
 Después se pide el Jamu Shot como acompañamiento, casi como un digestivo a la inversa: un golpe corto, intenso y terroso que limpia el paladar antes o después del café. Es una ración pequeña, así que no hay que esperar que sustituya a una bebida completa.
 
-Al tratarse de una apertura genuinamente nueva y todavía en pleno auge, no conviene dar por hecho que existe una carta de comida extensa ni un horario amplio. Ambos datos conviene confirmarlos directamente, a través de sus redes sociales o de la ficha activa en Google, especialmente si se planea la visita en torno a una hora concreta del día.
+Al tratarse de una apertura genuinamente nueva y todavía en pleno auge, no conviene dar por hecho que existe una carta de comida extensa ni un horario amplio. Conviene confirmar ambos datos directamente a través de sus redes sociales, especialmente si se planea la visita en torno a una hora concreta del día.
 
 ## El edificio en sí mismo
 

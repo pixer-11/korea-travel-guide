@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: daegu-ayang-railroad
-srcHash: '2ed653161c83'
+srcHash: '4a31ea685846'
 title: 'Vía férrea de Ayang: guía de viaje de Daegu (4.1★)'
 description: 'Antiguo puente ferroviario sobre el río Geumho, en Jijeo-dong (Dong-gu, Daegu), convertido hoy en paseo peatonal. 4.1★ (1,285 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La vía férrea de Ayang es un antiguo puente de ferrocarril que cruza el río Geumho en Jijeo-dong, en el distrito de Dong-gu (Daegu), y que hoy funciona como paseo peatonal. Tanto entre semana como el fin de semana, la franja más tranquila va de 7am a 9am. Conviene evitar los fines de semana de 3pm a 11pm, cuando se concentra más gente. Calcule entre 30–60 minutos de visita, y algo más si quiere recorrer la ribera.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cómo se llega en metro a la vía férrea de Ayang?
     a: Tome la Línea 1 del metro de Daegu hasta la estación de Ayanggyo; desde allí, un breve paseo le lleva hasta el río Geumho, en Jijeo-dong (Dong-gu). Si prefiere ir en taxi, enséñele al conductor el nombre 아양기찻길.
   - q: ¿Se puede visitar de noche?
-    a: Según Google, el puente está abierto las 24 horas, y las noches son muy concurridas. Los servicios instalados sobre el tablero tienen un horario propio y más reducido, por lo que conviene consultarlo allí mismo.
+    a: El puente está abierto de día y de noche, y al caer la tarde suele haber mucha gente. Los servicios instalados sobre el tablero tienen un horario propio y más reducido, por lo que conviene consultarlo allí mismo.
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: El puente en sí requiere entre 30–60 minutos. Si además quiere recorrer los caminos de la ribera del Geumho, reserve un par de horas.
   - q: ¿Qué más hay en los alrededores?
@@ -32,7 +32,7 @@ El puente se encuentra en 930 Jijeo-dong, Dong-gu, al noreste del centro de la c
 - **Taxi:** enséñele al conductor el nombre 아양기찻길 (Ayang Gichatgil). Es la forma más rápida de llegar desde la estación de Dongdaegu, el gran nudo del KTX.
 - **Tiempo necesario:** entre 30–60 minutos para cruzar, hacer fotos y sentarse un rato junto al agua.
 
-Según Google, el puente está abierto las 24 horas. Los servicios del tablero, en cambio, tienen un horario propio y más reducido; compruébelo allí mismo antes de organizar la visita en función de ellos.
+El puente está abierto a todas horas. Los servicios del tablero, en cambio, tienen un horario propio y más reducido; compruébelo allí mismo antes de organizar la visita en función de ellos.
 
 ## Cómo tener el puente casi para usted
 

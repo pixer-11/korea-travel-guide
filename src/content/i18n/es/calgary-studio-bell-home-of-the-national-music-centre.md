@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: calgary-studio-bell-home-of-the-national-music-centre
-srcHash: '195219c55cc2'
+srcHash: '8f1a74cacd04'
 title: 'Studio Bell, sede del National Music Centre: guía de viaje de Calgary'
 description: 'En el número 850 4 St. SE del East Village de Calgary se alza Studio Bell, sede del National Music Centre. Valoración de 4.6★ (3,271 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el número 850 4 St. SE, dentro del East Village de Calgary, se alza Studio Bell, la sede del National Music Centre. Este museo dedicado a la música canadiense reúne colecciones que no solo se contemplan, sino que también pueden tocarse. Hoy abre todos los días de 10am–5pm. Como los horarios de los museos cambian, conviene consultar el sitio oficial antes de ir. Calcule entre dos y tres horas para la visita.
@@ -26,7 +26,7 @@ El conjunto se compone de dos torres, unidas por una pasarela elevada que cruza 
 
 ## Qué ocupa las cinco plantas
 
-La propuesta es sencilla: exposiciones sobre la historia de la música canadiense, espacios para tocar instrumentos y conciertos. En la práctica, esto se traduce en lo siguiente:
+Aquí se viene a ver exposiciones sobre la historia de la música canadiense, a tocar instrumentos en los espacios habilitados para ello y a disfrutar de conciertos. En la práctica, esto se traduce en lo siguiente:
 
 - **TONTO**, el gigantesco sintetizador analógico de los años setenta, cuyo nombre es el acrónimo de The Original New Timbral Orchestra
 - **The Rolling Stones Mobile Studio**, el camión de grabación con el que se registraron álbumes emblemáticos del rock

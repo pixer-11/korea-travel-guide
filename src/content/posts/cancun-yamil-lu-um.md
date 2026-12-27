@@ -37,20 +37,21 @@ tags:
   - "historic site"
 quickAnswer: "Yamil Lu'um is a small 13th-century Mayan temple site on a beachfront knoll at Km 12.5 of Blvd. Kukulcán, in Cancún's Hotel Zone. It's one of the quietest ruins in Cancún. Most people walk to it along the sand, and 20 to 30 minutes is enough. Go in daylight, ideally in the morning, and pair it with the Museo Maya and San Miguelito a few kilometres south."
 faq:
-  - q: "Where exactly is Yamil Lu'um?"
-    a: "It's at Blvd. Kukulcán Km 12.5 in Cancún's Hotel Zone, on a beachfront knoll between resort properties. Most visitors approach it along the beach."
-  - q: "How do I get there without a car?"
-    a: "Take an R-1 or R-2 bus along Blvd. Kukulcán and get off at Km 12.5, then walk to the beach and look for the rise in the dune line. A taxi works too. Give the driver the km marker."
-  - q: "How long should I spend there?"
-    a: "About 20 to 30 minutes. The site has two small temples, so most people combine it with the Museo Maya, San Miguelito and El Rey further south."
-  - q: "What's the best time to visit?"
-    a: "Go in daylight, ideally in the morning. Google lists the site as open 24 hours, but it's unlit, and the morning sand is cooler. There's almost no shade by midday."
-  - q: "Can I climb the temples?"
-    a: "No. They're protected archaeological structures. Look and photograph from the paths, and don't climb or sit on the stonework."
+  - q: Where exactly is Yamil Lu'um?
+    a: It's at Blvd. Kukulcán Km 12.5 in Cancún's Hotel Zone, on a beachfront knoll between resort properties. Most visitors approach it along the beach.
+  - q: How do I get there without a car?
+    a: Take an R-1 or R-2 bus along Blvd. Kukulcán and get off at Km 12.5, then walk to the beach and look for the rise in the dune line. A taxi works too. Give the driver the km marker.
+  - q: How long should I spend there?
+    a: About 20 to 30 minutes. The site has two small temples, so most people combine it with the Museo Maya, San Miguelito and El Rey further south.
+  - q: What's the best time to visit?
+    a: Go in daylight, ideally in the morning. The site is open day and night, but it's unlit, and the morning sand is cooler. There's almost no shade by midday.
+  - q: Can I climb the temples?
+    a: No. They're protected archaeological structures. Look and photograph from the paths, and don't climb or sit on the stonework.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
-## A temple between the towers
+## Two small temples between the towers
 
 Yamil Lu'um sits on a low hill above the Caribbean. On either side of it, resort towers line Cancún's Hotel Zone, and the ruin is far smaller than they are. The stone remains date to around the 13th century. Coastal Maya built them here when this sandbar was a trading and navigation route, long before it held hotels.
 
@@ -64,7 +65,7 @@ The address is Blvd. Kukulcán Km 12.5. Every Hotel Zone address is a kilometre 
 - **On foot:** most visitors reach the site along the beach. The temples sit on the dune line, so look up at the rise between the hotels.
 - **By taxi:** say "Kilómetro doce y medio, Yamil Lu'um." Many drivers know it better by the km marker than by the name.
 
-Resort properties border the site on both sides. That's why the beach is the usual approach, not the road frontage. Google lists it as open 24 hours, but it's an unlit outdoor ruin. Go in daylight to see the stonework and stay on safe footing.
+Resort properties border the site on both sides. That's why the beach is the usual approach, not the road frontage. It's open at all hours, but it's an unlit outdoor ruin. Go in daylight to see the stonework and stay on safe footing.
 
 ## Small, unhurried and quiet
 

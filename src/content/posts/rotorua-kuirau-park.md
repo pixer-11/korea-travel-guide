@@ -44,12 +44,7 @@ place:
 tags:
   - rotorua
   - top attraction
-quickAnswer: >-
-  Kuirau Park is a free public geothermal park on the western edge of central
-  Rotorua, a short walk from Fenton Street and the i-SITE. Come for the steaming
-  lake, fenced boiling mud pits and hot foot pools you can sit in at no charge.
-  An hour covers it; give it a morning on Saturday, when the market sets up in
-  the park.
+quickAnswer: Kuirau Park is a free public geothermal park on the western edge of central Rotorua, a short walk from Fenton Street and the i-SITE. Come for the steaming lake, fenced boiling mud pits and hot foot pools where you can soak your feet at no charge. An hour covers it; give it a morning on Saturday, when the market sets up in the park.
 faq:
   - q: Do I have to pay to enter Kuirau Park?
     a: >-
@@ -76,7 +71,7 @@ faq:
       Puia at Whakarewarewa is a short drive south.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-12'
+updatedDate: '2026-12-27'
 ---
 
 Steam comes up through the grass here. It rises from crater pools beside the footpaths and drifts off a lake the colour of milky tea, and it does this in a city park with a playground and picnic tables. Kuirau Park sits between Ranolf Street and Pukuatua Street on the western side of Rotorua's centre, and it has no gate and no ticket booth.
@@ -107,7 +102,7 @@ Kuirau looks gentle, and that is the risk. A few habits keep a visit uneventful.
 
 - **Stay on the paths and behind the fences.** The crust beside a vent can be thin, and the water under it is near boiling.
 - **Keep children's hands in.** The playground is close to active ground, so supervise anyone who might climb or lean over a barrier.
-- **Feet only in the foot pools.** As at any New Zealand geothermal water, keep your head above the surface. Never splash water onto your face.
+- **Feet only in the foot pools.** As with any geothermal pool in New Zealand, keep your head above the surface. Never splash water onto your face.
 - **Dogs on a lead.** A dog running loose off the path can end up in a hot pool.
 - **Read the signs as you go.** The council updates closures when the ground shifts, and a path that was open last year may be roped off now.
 
@@ -123,7 +118,7 @@ To combine both, walk the market first while it is fully set up. Then cross into
 
 From the Rotorua i-SITE on Fenton Street you can walk west along Pukuatua Street in about ten minutes. Eat Streat, the covered dining strip on Tutanekai Street by the lakefront, is a similar walk in the other direction. That makes the park an easy stop before or after a meal. There is roadside parking on the streets around the edges.
 
-Google lists the park as open 24 hours, and there is no gate to close. Even so, it is best seen in daylight. Paths beside boiling pools are not where you want to misjudge a step in the dark. Early morning, especially in the cooler months, gives you the thickest steam over the lake.
+The park is open at all hours, and there is no gate to close. Even so, it is best seen in daylight. Paths beside boiling pools are not where you want to misjudge a step in the dark. Early morning, especially in the cooler months, gives you the thickest steam over the lake.
 
 ## Pairing it with the rest of Rotorua
 

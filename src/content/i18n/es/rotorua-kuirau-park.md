@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: rotorua-kuirau-park
-srcHash: 'c2d247d480b6'
+srcHash: 'd603f93263b9'
 title: 'Parque Kuirau (Kuirau Park): guía de viaje de Rotorua (4.5★)'
 description: 'En el extremo occidental del centro de Rotorua, a pocos pasos de Fenton Street y del i-SITE, se encuentra el parque Kuirau, un parque geotérmico público y gratuito. 4.5★ (3,700 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En el extremo occidental del centro de Rotorua, a pocos minutos a pie de Fenton Street y del i-SITE, se encuentra el parque Kuirau, un parque geotérmico público y gratuito. Merece la visita por su lago humeante y sus pozas de lodo hirviente protegidas con vallas. También tiene pozas termales para los pies, donde puede sentarse sin pagar nada. Con una hora basta para recorrerlo, aunque el sábado conviene dedicarle la mañana, porque ese día el mercado se instala en el parque.
+quickAnswer: En el extremo occidental del centro de Rotorua, a pocos minutos a pie de Fenton Street y del i-SITE, se encuentra el parque Kuirau, un parque geotérmico público y gratuito. Merece la visita por su lago humeante y sus pozas de lodo hirviente protegidas con vallas. También tiene pozas termales donde puede poner los pies en remojo sin pagar nada. Con una hora basta para recorrerlo, aunque el sábado conviene dedicarle la mañana, porque ese día el mercado se instala en el parque.
 faq:
   - q: ¿Hay que pagar para entrar en el parque Kuirau?
     a: No. El parque Kuirau es un parque municipal sin puertas ni taquilla, y el uso de las pozas para los pies es gratuito.
@@ -62,7 +62,7 @@ Si quiere disfrutar de ambas cosas, recorra primero el mercado, cuando todos los
 
 Desde el i-SITE de Rotorua, en Fenton Street, se llega a pie en unos diez minutos caminando hacia el oeste por Pukuatua Street. En sentido contrario, y a una distancia similar, se encuentra Eat Streat, la calle gastronómica cubierta de Tutanekai Street, junto al lago. Por eso el parque resulta una parada cómoda antes o después de comer. En las calles que lo rodean se puede aparcar junto a la acera.
 
-Según Google, el parque está abierto las 24 horas, y tampoco hay ninguna puerta que cerrar. Aun así, lo mejor es visitarlo de día: un sendero junto a pozas hirviendo no es el lugar ideal para dar un paso en falso a oscuras. A primera hora de la mañana, sobre todo en los meses más frescos, el vapor que cubre el lago es más denso.
+El parque está abierto a todas horas y no hay ninguna puerta que cerrar. Aun así, lo mejor es visitarlo de día: un sendero junto a pozas hirviendo no es el lugar ideal para dar un paso en falso a oscuras. A primera hora de la mañana, sobre todo en los meses más frescos, el vapor que cubre el lago es más denso.
 
 ## Cómo combinarlo con el resto de Rotorua
 

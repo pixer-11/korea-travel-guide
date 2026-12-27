@@ -39,7 +39,7 @@ faq:
   - q: Which MTR station is closest?
     a: Prince Edward station (Tsuen Wan and Kwun Tong lines) is the usual approach, about 10–15 minutes' walk west. Olympic station on the Tung Chung line is a similar walk from the south-west.
   - q: What are the opening hours?
-    a: Upstairs independent bookshops can keep irregular schedules, so check the shop's Google listing or social pages on the day you plan to go.
+    a: Upstairs independent bookshops can keep irregular schedules, so check the shop's social pages on the day you plan to go.
   - q: How long should I spend there?
     a: Around 30–60 minutes for a browse. It works best as one stop on a half-day walk with the Flower Market, the Bird Garden and Tai Nan Street toward Sham Shui Po.
   - q: What else is nearby?
@@ -47,6 +47,7 @@ faq:
 aiGenerated: true
 draft: false
 galleryAddedOn: '2026-11-28'
+updatedDate: '2026-12-27'
 ---
 
 Look up, not around. On Tai Nan Street the shop signs at street level belong to leather suppliers, hardware sellers and cafés. The bookshop you came for is three storeys above them, behind a building lobby that looks like any other in Kowloon. That's the whole point of Book Punch, and of the Hong Kong habit it belongs to.
@@ -90,7 +91,7 @@ A small upstairs bookshop behaves more like someone's front room than a chain st
 
 On payment, Hong Kong runs on the Octopus card, cash and, more and more, mobile wallets. What a small independent shop takes is its own decision, so carry some cash as a fallback and ask at the counter. Tipping isn't expected in Hong Kong shops.
 
-The hours of upstairs bookshops can be irregular. Check the shop's own social pages or Google listing the same day, because the climb up three floors feels long when the door at the top is shut.
+The hours of upstairs bookshops can be irregular. Check the shop's own social pages the same day, because the climb up three floors feels long when the door at the top is shut.
 
 ## Pairing it with the street below
 

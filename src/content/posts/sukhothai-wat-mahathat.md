@@ -20,40 +20,42 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Sukhothai,_Wat_Mahathat,_Thailand.jpg"
 place:
-  id: "ChIJrZB6nDZY3jARBA19KxN4GGY"
-  name: "Wat Mahathat"
-  address: "2P83+QF4, Mueang Kao, Mueang Sukhothai District, Sukhothai 64210, Thailand"
+  id: ChIJrZB6nDZY3jARBA19KxN4GGY
+  name: Wat Mahathat
+  address: 2P83+QF4, Mueang Kao, Mueang Sukhothai District, Sukhothai 64210, Thailand
   rating: 4.8
   userRatingsTotal: 3847
-  googleMapsUrl: "https://maps.google.com/?cid=7356762015039032580&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=7356762015039032580&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 17.0168768
   lng: 99.7036978
   openingHours:
-    - "Monday: 9:30 AM – 12:00 AM"
-    - "Tuesday: 9:30 AM – 12:00 AM"
-    - "Wednesday: 9:30 AM – 12:00 AM"
-    - "Thursday: 9:30 AM – 12:00 AM"
-    - "Friday: 9:30 AM – 12:00 AM"
-    - "Saturday: 9:30 AM – 12:00 AM"
-    - "Sunday: 9:30 AM – 12:00 AM"
+    - 'Monday: 6:30 AM – 7:30 PM'
+    - 'Tuesday: 6:30 AM – 7:30 PM'
+    - 'Wednesday: 6:30 AM – 7:30 PM'
+    - 'Thursday: 6:30 AM – 7:30 PM'
+    - 'Friday: 6:30 AM – 7:30 PM'
+    - 'Saturday: 6:30 AM – 9:00 PM'
+    - 'Sunday: 6:30 AM – 7:30 PM'
+  hoursSource: https://qrcode.finearts.go.th/index.php/th/historicalpark/sukhothai/sukhothai-05
 tags:
   - "sukhothai"
   - "old quarter"
-quickAnswer: "Wat Mahathat is the largest temple in the Central Zone of Sukhothai Historical Park, in Old Sukhothai (Mueang Kao), about 12 km west of the modern town. Plan 1–1.5 hours for the ruins alone, wear clothes that cover your shoulders and knees, and check the park's current hours before you go, because Google's listed schedule may not match every season."
+quickAnswer: 'Wat Mahathat is the largest temple in the Central Zone of Sukhothai Historical Park, in Old Sukhothai (Mueang Kao), about 12 km west of the modern town. Plan 1–1.5 hours for the ruins alone, wear clothes that cover your shoulders and knees, and come early: the ruins open at 6:30am every day, before the heat builds.'
 faq:
   - q: How do I get to Wat Mahathat from Sukhothai New Town?
     a: Take a blue songthaew along the road west to Old Sukhothai (Mueang Kao), about 12 km away. Drivers stop near the Central Zone entrance of Sukhothai Historical Park, and Wat Mahathat is a few minutes' walk or ride from the gate.
   - q: How long should I spend at Wat Mahathat?
     a: Allow 1–1.5 hours for Wat Mahathat itself. If you want to cycle the rest of the Central Zone and visit the Ramkhamhaeng National Museum too, budget half a day.
   - q: What are the opening hours?
-    a: Google lists 9:30am to midnight every day. Historical park hours change by season and for events, so check the official park or Fine Arts Department information for this month before you go.
+    a: The ruins open at 6:30am every day. They close at 7:30pm, or at 9pm on Saturdays. Events can change that, so check the Fine Arts Department's page before a special trip.
   - q: What should I wear?
     a: Wear clothes that cover your shoulders and knees, because it is an active religious site. Bring a hat and water too, since the lawns and laterite platforms have very little shade.
   - q: Is it worth visiting during Loy Krathong?
     a: Yes, if you don't mind crowds. Sukhothai's November Loy Krathong celebrations are held around these ruins, with lanterns and performances, but you should book your room in town well ahead.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A lotus bud above the moat
@@ -75,13 +77,13 @@ The original bronze Phra Si Sakyamuni Buddha that once sat here was moved to Wat
 
 ## Out to Mueang Kao
 
-Don't stay near the ruins expecting a short walk. Modern Sukhothai, where most guesthouses and the bus terminal are, sits about 12 km east of the historical park. Blue songthaews (shared pickup trucks) run along the road between the two, and they will drop you near the Central Zone gate.
+If you stay in town, don't expect to walk to the ruins. Modern Sukhothai, where most guesthouses and the bus terminal are, sits about 12 km east of the historical park. Blue songthaews (shared pickup trucks) run along the road between the two, and they will drop you near the Central Zone gate.
 
 Bicycle rental shops line the road outside the park entrance. Cycling is the usual way to link Wat Mahathat with the outer temples. The Central Zone is flat and paved, and Wat Mahathat sits close to the entrance, so you reach it within minutes of buying your ticket. Ticket prices for entry and bicycles are posted at the gate.
 
 ## Picking your hours
 
-Google lists the site as open from 9:30am to midnight every day. Historical parks in Thailand change their hours with the season and for events, though, so check the Fine Arts Department or the park's official channels for this month's times.
+The ruins open at 6:30am every day and close at 7:30pm, or at 9pm on Saturdays. Events can change those times, so check the Fine Arts Department's channels before a special trip.
 
 Timing comes down to heat and light. Midday sun bounces hard off pale laterite, and the lawns have little shade. Arriving early in the opening hours, or saving the visit for late afternoon, makes the walk easier and gives you longer shadows on the stucco. The ponds around the temple reflect the chedis when the water is still.
 

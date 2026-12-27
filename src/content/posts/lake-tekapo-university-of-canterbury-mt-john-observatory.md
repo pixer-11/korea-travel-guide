@@ -20,26 +20,26 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Mount_John_University_Observatory_(9380796647).jpg"
 place:
-  id: "ChIJqbONRvKfK20Ri6emJZoBRXE"
-  name: "University of Canterbury Mt John Observatory"
-  address: "Tekapo 7999, New Zealand"
+  id: ChIJqbONRvKfK20Ri6emJZoBRXE
+  name: University of Canterbury Mt John Observatory
+  address: Tekapo 7999, New Zealand
   rating: 4.7
   userRatingsTotal: 1933
-  googleMapsUrl: "https://maps.google.com/?cid=8161931661247162251&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=8161931661247162251&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: -43.9852108
   lng: 170.46413239999998
-  phone: "+64 3 680 6960"
+  phone: +64 3 680 6960
   openingHours:
-    - "Monday: 10:00 AM – 4:00 PM"
-    - "Tuesday: 10:00 AM – 4:00 PM"
-    - "Wednesday: 10:00 AM – 4:00 PM"
-    - "Thursday: 10:00 AM – 4:00 PM"
-    - "Friday: 10:00 AM – 4:00 PM"
-    - "Saturday: 10:00 AM – 4:00 PM"
-    - "Sunday: 10:00 AM – 4:00 PM"
+    - 'Monday: 9:00 AM – 4:00 PM'
+    - 'Tuesday: 9:00 AM – 4:00 PM'
+    - 'Wednesday: 9:00 AM – 4:00 PM'
+    - 'Thursday: 9:00 AM – 4:00 PM'
+    - 'Friday: 9:00 AM – 4:00 PM'
+    - 'Saturday: 9:00 AM – 4:00 PM'
+    - 'Sunday: 9:00 AM – 4:00 PM'
   busyness:
-    updated: 2026-10-21
+    updated: 2026-10-21T00:00:00.000Z
     weekdayBusy:
       - 10
       - 11
@@ -47,24 +47,26 @@ place:
       - 13
       - 14
       - 15
-    venueId: "ven_455852426f5a4a6d6536695230324b664b76524e4f62714a496843"
+    venueId: ven_455852426f5a4a6d6536695230324b664b76524e4f62714a496843
+  hoursSource: https://www.darkskyproject.co.nz/dine/astro-cafe/
 tags:
   - "lake tekapo"
   - "Mount John Observatory"
-quickAnswer: University of Canterbury Mt John Observatory sits on the summit of Mt John above Lake Tekapo village, in the Aoraki Mackenzie International Dark Sky Reserve. By day you can drive the toll road or walk up the summit track. Google lists visiting hours as 10am–4pm, and they shift with the season. To see the night sky from the top, you need to book a guided stargazing tour.
+quickAnswer: University of Canterbury Mt John Observatory sits on the summit of Mt John above Lake Tekapo village, in the Aoraki Mackenzie International Dark Sky Reserve. By day you can drive the toll road, which is open 9am–4pm when the weather allows, or walk up the summit track. To see the night sky from the top, you need to book a guided stargazing tour.
 faq:
   - q: Can I visit Mt John Observatory at night?
     a: Not on your own. The summit road closes in the late afternoon to protect the observatory from light. To be on the summit after dark you need a guided stargazing tour, which leaves from Tekapo village's lakefront. Book ahead in busy seasons.
   - q: What are the opening hours for the Mt John summit?
-    a: Google lists 10am–4pm every day. Hours change with the season, so check the official site for the current month before you go.
+    a: The summit road is open 9am–4pm every day, weather permitting. Check the Dark Sky Project site on the day if it looks rough.
   - q: How do I get to the top of Mt John?
     a: Drive the toll road that leaves Godley Peaks Road just west of Lake Tekapo village. It takes about 15 minutes, and the charge is posted at the gate. You can also walk the Mt John Summit Track from near Tekapo Springs, which takes roughly 1 to 1.5 hours uphill.
-  - q: Can I go inside the telescopes?
-    a: No. The observatory is a private University of Canterbury research facility and the domes are working instruments. Visitors can walk the summit loop, read the interpretive panels and see the domes from outside.
+  - q: Can I go inside the telescope domes?
+    a: No. The observatory is a private University of Canterbury research facility and the domes house working telescopes. Visitors can walk the summit loop, read the interpretive panels and see the domes from outside.
   - q: How long should I spend at Mt John?
     a: Plan on 1 to 1.5 hours on the summit for the loop walk and views. If you hike up from Tekapo Springs, add the climb and descent, and pair the visit with the hot pools at the base.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A research station with a public view
@@ -91,7 +93,7 @@ Interpretive panels explain the observatory's work. There is no access inside th
 
 Lake Tekapo is about three hours' drive from Christchurch on State Highway 8. The summit road starts just west of the village, off Godley Peaks Road. It climbs in a series of bends to the top in roughly 15 minutes.
 
-The road is privately managed and has a toll gate at the bottom. The charge is posted at the gate, and the gate also controls when the road is open. Google shows the hours as 10am–4pm every day. Those times change through the year, so check the official site for this month's hours before you go.
+The road is privately managed and has a toll gate at the bottom. The charge is posted at the gate, and the gate also controls when the road is open: 9am–4pm every day, weather permitting. Bad weather can close it, so check the Dark Sky Project site before you set out.
 
 If you would rather walk, the **Mt John Summit Track** starts near Tekapo Springs at the foot of the hill. It zigzags up through conifer forest before coming out onto open tussock near the top. Allow about an hour to an hour and a half to climb it, and give yourself time to walk back down before dark.
 

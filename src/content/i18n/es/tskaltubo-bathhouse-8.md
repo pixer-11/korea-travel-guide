@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: tskaltubo-bathhouse-8
-srcHash: '33c8cf2eaf12'
+srcHash: 'd9171e0d6f1e'
 title: 'Baño 8: guía de viaje de Tskaltubo (4.8★)'
 description: El Baño 8 es un edificio termal de la época soviética, hoy en desuso, situado en Tskaltubo, la antigua ciudad balneario de aguas radónicas a unos 10 km al noroeste de Kutaisi, en el oeste de Georgia. Con una valoración de 4.8★ (150 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: En Tskaltubo, la antigua ciudad balneario de aguas radónicas situada a unos 10 km al noroeste de Kutaisi, en el oeste de Georgia, se alza el Baño 8, un edificio termal de la época soviética que hoy está en desuso. Según Google, permanece abierto las 24 horas. Los fines de semana, la franja más tranquila es de 7am a 9am; conviene evitar llegar entre la 1pm y las 10pm, cuando suelen concentrarse visitantes y fotógrafos.
+quickAnswer: En Tskaltubo, la antigua ciudad balneario de aguas radónicas situada a unos 10 km al noroeste de Kutaisi, en el oeste de Georgia, se alza el Baño 8, un edificio termal de la época soviética que hoy está en desuso. No hay personal, así que tampoco hay horario de apertura. Los fines de semana, la franja más tranquila es de 7am a 9am, por lo que conviene evitar llegar después de la 1pm, cuando suelen concentrarse visitantes y fotógrafos.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Baño 8?
     a: Lo más tranquilo suelen ser las mañanas de fin de semana, de 7am a 9am. Los fines de semana, la franja de mayor afluencia suele ir de 1pm a 10pm, así que es mejor evitarla. Para los días laborables no se prevé ningún momento especialmente tranquilo, pero las primeras horas de luz siguen siendo la mejor opción.
@@ -38,7 +38,7 @@ Para el baño en sí bastan de 30 a 60 minutos; para Tskaltubo en su conjunto, c
 
 ## Recorrer la ruina sin hacerse daño
 
-Google indica que el Baño 8 está abierto las 24 horas. En la práctica, eso significa que nadie vigila la entrada y que cada visitante es responsable de su propia seguridad.
+El Baño 8 no tiene horario de apertura. Nadie vigila la entrada, así que cada visitante es responsable de su propia seguridad.
 
 - **Luz:** vaya de día. Los interiores son oscuros y el suelo puede ocultar agujeros o escombros.
 - **Calzado:** use zapatos cerrados con suela gruesa. En los edificios abandonados de Tskaltubo es habitual encontrar cristales rotos y baldosas sueltas.

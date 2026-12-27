@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hiroshima-nagataya
-srcHash: '4b613da4e5d0'
+srcHash: 'fbe89237ef2b'
 title: 'Nagataya: dónde comer en Hiroshima'
 description: Nagataya es un restaurante de okonomiyaki con barra y plancha teppan que lleva décadas abierto en Otemachi, distrito de Naka, a poca distancia del Parque Memorial de la Paz. Aquí se pide el clásico okonomiyaki estilo Hiroshima "soba-iri" con cerdo y huevo, o se pregunta por la versión vegana o vegetariana.
 quickAnswer: Nagataya es un restaurante de okonomiyaki con barra y plancha teppan que lleva décadas abierto en Otemachi, distrito de Naka, a poca distancia del Parque Memorial de la Paz. Aquí se pide el clásico okonomiyaki estilo Hiroshima "soba-iri" con cerdo y huevo, o se pregunta por la versión vegana o vegetariana. Hay que esperar un local modesto y sin lujos, con una plancha caliente justo delante, precios accesibles en efectivo (rango ¥¥) y colas en las horas punta de comida y cena, ya que mantiene una valoración de 4,4 sobre más de 3.300 reseñas.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué elegir Nagataya
 
-El okonomiyaki estilo Hiroshima se apila, no se mezcla: una crepe fina, una montaña de repollo rallado, panceta de cerdo, huevo y fideos yakisoba o udon elásticos, todo prensado junto sobre una plancha teppan y terminado con una salsa agridulce. Nagataya es una de las direcciones más respetadas de la ciudad para este plato, con una reputación construida a lo largo de décadas y una valoración de 4,4 en Google basada en más de 3.300 reseñas, una señal potente en una ciudad con cientos de locales de okonomiyaki que compiten por los mismos turistas y clientes habituales.
+El okonomiyaki estilo Hiroshima se apila, no se mezcla: una crepe fina, una montaña de repollo rallado, panceta de cerdo, huevo y fideos yakisoba o udon elásticos, todo prensado junto sobre una plancha teppan y terminado con una salsa agridulce. Nagataya es una de las direcciones más respetadas para probar este plato, con una reputación forjada a lo largo de décadas en una ciudad donde cientos de locales de okonomiyaki compiten por los mismos turistas y clientes habituales.
 
 Lo que lo distingue para los visitantes internacionales es que es uno de los pocos locales de okonomiyaki en el centro de Hiroshima que ofrece explícitamente versiones vegana y vegetariana, sustituyendo el cerdo y los componentes tradicionales de la salsa para que los viajeros que siguen una dieta vegetal no tengan que renunciar al plato insignia de la ciudad.
 

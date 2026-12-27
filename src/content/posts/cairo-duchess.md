@@ -77,7 +77,7 @@ faq:
   - q: When is the quietest time to visit Duchess?
     a: BestTime's forecast of typical foot traffic puts the calmest stretch at 8am–10am on weekdays and 8am–12pm at weekends. Avoid weekends from 12pm to 10pm, the busiest period.
   - q: What are Duchess's opening hours?
-    a: It is open 7:30am to 11:30pm every day of the week. Hours can change, especially during Ramadan, so check its Google listing before a very early or late visit.
+    a: It is open 7:30am to 11:30pm every day of the week. Hours can change, especially during Ramadan, so call ahead before a very early or late visit.
   - q: How do I get to Duchess in New Cairo?
     a: Take an Uber or Careem, since the Cairo Metro doesn't serve this part of New Cairo. Give the driver the plus code 2FHV+CGG or the address N Teseen (North 90th Street), New Cairo 1. From downtown, allow 45 minutes to over an hour depending on traffic.
   - q: Is Duchess good for breakfast or for dinner?
@@ -86,7 +86,7 @@ faq:
     a: Cards are widely accepted in New Cairo restaurants. Check the bill for a service charge, then leave a little cash for your waiter, as is customary in Cairo.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-27'
 ---
 
 ## A breakfast address on North Teseen
@@ -101,13 +101,13 @@ The hours are the most useful thing to know. Duchess opens at 7:30am and keeps g
 
 Arrive right at opening and you get the room before the day properly starts. BestTime's forecast of typical foot traffic puts the quietest stretch at **8am–10am on weekdays**. At weekends it runs longer, **8am–12pm**. Those windows also beat the worst of the 90th Street traffic, which builds as offices and schools empty out later in the day.
 
-The long day means breakfast is not your only option. If you land on an evening flight or finish late at a meeting, the kitchen is still open well after dark. Hours can change, so check Google or call ahead before a late visit.
+The long day means breakfast is not your only option. If you land on an evening flight or finish late at a meeting, the kitchen is still open well after dark. Hours can change, so call ahead before a late visit.
 
 ## What to expect on the plate
 
 Treat this as a place built around the first meal of the day. Breakfast is the category it is known for, so that is what to plan around. Lunch and dinner come second.
 
-The best approach is to ask your server what the kitchen is proudest of, and to look at the most recent photos on its Google listing before you go. Waiters in New Cairo restaurants generally speak some English. Menus in this part of the city are often printed in both Arabic and English.
+The best approach is to ask your server what the kitchen is proudest of. Waiters in New Cairo restaurants generally speak some English. Menus in this part of the city are often printed in both Arabic and English.
 
 If you want a traditional Egyptian breakfast, here are the words to recognise on any Cairo menu:
 
@@ -140,10 +140,10 @@ Dress in New Cairo is relaxed and modern, and nobody will look twice at casual c
 
 Weekends are where timing really matters. The forecast puts the busiest stretch at **12pm–10pm at weekends**, a very long run. If you turn up for a late brunch on a weekend, expect to wait for a table or to sit somewhere you didn't choose.
 
-There are two ways to avoid this. Come before noon, ideally close to the 7:30am opening. Or move your visit to a weekday morning, when the room is at its calmest between 8am and 10am. A late weekday evening is the other gap worth trying, though the forecast says less about it.
+There are a few ways to avoid this. Come before noon, ideally close to the 7:30am opening. Or move your visit to a weekday morning, when the room is at its calmest between 8am and 10am. A late weekday evening is the other gap worth trying, though the forecast says less about it.
 
 ## Making a morning of New Cairo
 
-Duchess works best as the first stop of a New Cairo day rather than a reason to cross the city on its own. The 90th Street corridor is lined with malls, offices and cafés. The American University in Cairo's New Cairo campus sits along the same district. Cairo Festival City, one of the larger shopping and dining complexes on the east side, is a short drive toward the Ring Road.
+Duchess works best as the first stop of a New Cairo day rather than a reason to cross the city on its own. The 90th Street corridor is lined with malls, offices and cafés. The American University in Cairo's New Cairo campus sits in the same district. Cairo Festival City, one of the larger shopping and dining complexes on the east side, is a short drive toward the Ring Road.
 
 If you are heading back into central Cairo, an early breakfast here lets you beat the worst of the traffic. You can still reach the Egyptian Museum on Tahrir Square or the lanes of Khan el-Khalili by late morning. For the Giza Pyramids, allow for a much longer cross-city drive west.

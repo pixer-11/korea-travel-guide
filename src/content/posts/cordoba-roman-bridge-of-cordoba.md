@@ -68,7 +68,7 @@ faq:
   - q: When is the quietest time to visit the Roman Bridge of Córdoba?
     a: 7am–9am, both on weekdays and at weekends. Avoid weekends from 12pm to 10pm, when it is usually at its busiest.
   - q: Is the Roman Bridge open at night?
-    a: Google lists it as open 24 hours. It is a pedestrian bridge, and in the evening the arches and the Mezquita-Catedral walls are floodlit.
+    a: It's open day and night. It is a pedestrian bridge, and in the evening the arches and the Mezquita-Catedral walls are floodlit.
   - q: How long does it take to walk across?
     a: The bridge is about 250 metres long, so crossing takes around ten minutes. Allow 30–45 minutes to stop at the San Rafael statue and look at the views from both banks.
   - q: What is near the Roman Bridge?
@@ -78,6 +78,7 @@ faq:
 aiGenerated: true
 draft: false
 galleryAddedOn: '2026-11-21'
+updatedDate: '2026-12-27'
 ---
 
 ## Sixteen arches across the Guadalquivir

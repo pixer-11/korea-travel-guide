@@ -64,7 +64,7 @@ tags:
 quickAnswer: Markthalle Neun is a 19th-century brick market hall on Eisenbahnstraße in Berlin's Kreuzberg, a five-minute walk from Görlitzer Bahnhof (U1/U3), filled with food stalls, producers and long shared tables. Weekdays are the quiet side of the week, while Saturdays are busiest from 11am to 7pm. It opens from 8am to 8pm Monday to Saturday, stays open until 10pm on Thursday for the evening street-food crowd, and is closed on Sunday.
 faq:
   - q: When is the quietest time to visit Markthalle Neun?
-    a: Weekdays are the quiet side of the week, with the calmest window from 9am to 8pm, except on Thursdays when Street Food Thursday starts at 5pm. Avoid Saturday between 11am and 7pm, which is the busiest stretch.
+    a: Weekdays are the quiet side of the week, and 9am to 10am is usually the calmest hour. On Thursdays it fills up from 5pm, when Street Food Thursday starts. Avoid Saturday between 11am and 7pm, which is the busiest stretch.
   - q: Is Markthalle Neun open on Sunday?
     a: No. It's closed on Sunday. It opens from 8am to 8pm Monday to Saturday, and until 10pm on Thursday.
   - q: What's the nearest U-Bahn station?
@@ -84,7 +84,7 @@ Iron columns hold up a roof of skylights over rows of wooden stalls. The hall is
 
 The building dates from 1891. It was part of a city programme to move food trading off the streets and into covered halls. Over the following century most of those halls closed or were converted. This one survived into the 2000s in a run-down state, with discount retail filling much of the floor.
 
-In 2011 a local initiative took it over and rebuilt it around regional producers, independent food businesses and events. That history explains its mix today. Some stalls sell groceries you would carry home. Others sell lunch you eat standing up. The editorial line you'll see everywhere is accurate: international food vendors, shops and occasional community events, all under one roof.
+In 2011 a local initiative took it over and rebuilt it around regional producers, independent food businesses and events. That history explains its mix today. Some stalls sell groceries you would carry home. Others sell lunch you eat standing up. Food vendors from around the world, shops and occasional community events all share one roof.
 
 ## Getting to Eisenbahnstraße
 
@@ -100,7 +100,7 @@ There's no point in driving. Street parking in the Kiez is tight and the U-Bahn 
 
 The hall opens from 8am to 8pm Monday to Saturday, with Thursday running until 10pm. **Sunday it is closed**, which catches out plenty of weekend visitors.
 
-The quietest weekday stretch runs from 9am to 8pm, except on Thursdays. On Thursdays, aim to arrive before the street-food session starts at 5pm. Saturday is the problem. Try not to arrive between 11am and 7pm, when the aisles fill and the tables are hard to come by. If Saturday is your only day, come at 10am when the main producer market opens, before the aisles fill up at 11am. The market finishes at 6pm.
+Weekdays are the quietest, and 9am to 10am is usually the calmest hour. On Thursdays, aim to arrive before the street-food session starts at 5pm. Saturday is the problem. Try not to arrive between 11am and 7pm, when the aisles fill and the tables are hard to come by. If Saturday is your only day, come at 10am when the main producer market opens, before the aisles fill up at 11am. The market finishes at 6pm.
 
 Thursday is a special case. The late opening is built around the evening street-food session that made the hall famous. Thursday daytime is calm, but the evening is lively by design. Check the official site for what's running that week.
 

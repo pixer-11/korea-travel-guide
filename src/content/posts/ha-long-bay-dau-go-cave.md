@@ -20,31 +20,18 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:%C3%90au_Go_Cave.jpg"
 place:
-  id: "ChIJM9d8nEhZSjERJv5nVOPuujQ"
-  name: "Dau Go Cave"
-  address: "Bai Chay"
+  id: ChIJM9d8nEhZSjERJv5nVOPuujQ
+  name: Dau Go Cave
+  address: Bai Chay
   rating: 4.6
   userRatingsTotal: 1564
-  googleMapsUrl: "https://maps.google.com/?cid=3799611895781522982&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=3799611895781522982&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 20.911156800000004
   lng: 107.0186591
-  openingHours:
-    - "Monday: Open 24 hours"
-    - "Tuesday: Open 24 hours"
-    - "Wednesday: Open 24 hours"
-    - "Thursday: Open 24 hours"
-    - "Friday: Open 24 hours"
-    - "Saturday: Open 24 hours"
-    - "Sunday: Open 24 hours"
   busyness:
-    updated: 2026-09-29
-    weekdayQuiet:
-      - 18
-      - 19
-      - 20
-      - 21
-      - 22
+    updated: 2026-09-29T00:00:00.000Z
+    weekdayQuiet: []
     weekdayBusy:
       - 9
       - 10
@@ -53,12 +40,7 @@ place:
       - 13
       - 14
       - 15
-    weekendQuiet:
-      - 18
-      - 19
-      - 20
-      - 21
-      - 22
+    weekendQuiet: []
     weekendBusy:
       - 8
       - 9
@@ -69,24 +51,26 @@ place:
       - 14
       - 15
       - 16
-    venueId: "ven_516a7575504f566e35764a52456a535a68456e3864394d4a496843"
+    venueId: ven_516a7575504f566e35764a52456a535a68456e3864394d4a496843
+  hoursOmitted: 'Seasonal hours: 7:30am–5:30pm from 16 April to 31 October, 7:30am–5pm the rest of the year.'
 tags:
   - "ha long bay"
   - "old quarter"
-quickAnswer: "Dau Go Cave is a limestone cave on Dau Go Island in Ha Long Bay, reached by boat from the Bai Chay side of Ha Long City and usually visited alongside Thien Cung Cave on the same stop. Budget 30 to 45 minutes inside, and skip weekends between 8am and 5pm, when it is at its busiest. Typical foot traffic is lowest from 6pm to 11pm, but your boat schedule decides whether you can actually get there then."
+quickAnswer: Dau Go Cave is a limestone cave on Dau Go Island in Ha Long Bay, reached by boat from the Bai Chay side of Ha Long City and usually visited alongside Thien Cung Cave on the same stop. Budget 30 to 45 minutes inside. The cave opens at 7:30am and closes at 5:30pm from mid-April to October and at 5pm the rest of the year. Weekends are the busiest, so take a weekday boat if you can.
 faq:
-  - q: "How do I get to Dau Go Cave?"
-    a: "Only by boat. Day boats leave from the Bai Chay side of Ha Long City, and many overnight cruises leave from Tuan Chau Island marina. From the pier, a steep stone staircase climbs to the cave entrance."
-  - q: "When is the quietest time to visit Dau Go Cave?"
-    a: "Typical foot traffic is lowest from 6pm to 11pm on both weekdays and weekends. Weekends from 8am to 5pm are the busiest time, so avoid them if you can. Check that your boat actually stops there in the evening before you plan around it."
-  - q: "How long should I spend inside?"
-    a: "Plan on 30 to 45 minutes for Dau Go. Most visitors also see Thien Cung Cave on the same island, which adds roughly the same again."
-  - q: "Is Dau Go Cave hard to walk?"
-    a: "The paths are paved, but the entrance stairs are steep and the floors can be wet. You'll want shoes with grip, and the climb is tough for anyone who struggles with steps."
-  - q: "Why is it called the Cave of Wooden Stakes?"
-    a: "Legend says General Tran Hung Dao hid the stakes here that he used against the Mongol fleet at the Bach Dang River in 1288."
+  - q: How do I get to Dau Go Cave?
+    a: Only by boat. Day boats leave from the Bai Chay side of Ha Long City, and many overnight cruises leave from Tuan Chau Island marina. From the pier, a steep stone staircase climbs to the cave entrance.
+  - q: When is the quietest time to visit Dau Go Cave?
+    a: A weekday, on an early boat. Weekends are busy from 8am to 5pm, which is almost the whole time the cave is open. There is no evening option, because the cave closes at 5:30pm from 16 April to 31 October and at 5pm the rest of the year.
+  - q: How long should I spend inside?
+    a: Plan on 30 to 45 minutes for Dau Go. Most visitors also see Thien Cung Cave on the same island, which adds roughly the same again.
+  - q: Is Dau Go Cave hard to walk?
+    a: The paths are paved, but the entrance stairs are steep and the floors can be wet. You'll want shoes with grip, and the climb is tough for anyone who struggles with steps.
+  - q: Why is it called the Cave of Wooden Stakes?
+    a: Legend says General Tran Hung Dao hid the stakes here that he used against the Mongol fleet at the Bach Dang River in 1288.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## Stakes, legend and coloured light
@@ -107,11 +91,11 @@ From the landing pier, a steep stone staircase climbs the cliff to the cave mout
 
 ## Timing around the crowds
 
-Google lists the cave as open 24 hours every day. In practice, you arrive whenever your boat does.
+The cave is open 7:30am–5:30pm from 16 April to 31 October and 7:30am–5pm the rest of the year. Within that, you arrive whenever your boat does.
 
 - **Avoid:** weekends from 8am to 5pm. Tour groups stack up on the stairs and the narrower passages then.
-- **Quietest:** 6pm to 11pm on both weekdays and weekends, going by typical foot traffic. Few boats schedule a cave stop that late, so ask your operator before counting on it.
-- **Next best:** a weekday departure. Weekday daytime crowds run lighter than weekend peaks.
+- **Better:** a weekday departure. Weekday crowds run lighter than weekend peaks.
+- **If you can choose your boat:** take an early one. On weekdays the busy stretch starts at around 9am.
 
 Allow 30 to 45 minutes for Dau Go itself. Add roughly the same again if you are doing Thien Cung too.
 
@@ -119,7 +103,7 @@ Allow 30 to 45 minutes for Dau Go itself. Add roughly the same again if you are 
 
 Entry is almost always packaged with your boat. On a cruise, the cave is part of the itinerary. On a public route boat, you buy the bay route ticket at the wharf, and the price is posted at the ticket counter. Carry some Vietnamese dong for drinks and souvenirs at the pier stalls.
 
-The cave moves in one direction, with groups following each other through. If a large group is ahead, let it get a chamber's length in front before you walk on. You get the formations to yourself for a minute, and your photos come out clearer.
+You walk through the cave in one direction, with groups following each other. If a large group is ahead, let it get a chamber's length in front before you walk on. You get the formations to yourself for a minute, and your photos come out clearer.
 
 - **Humidity:** the air inside is warm and damp, so wear breathable clothes.
 - **Shoes:** grippy soles help on the wet steps and the polished floor.

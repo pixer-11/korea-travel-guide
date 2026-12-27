@@ -39,10 +39,10 @@ place:
 tags:
   - "tbilisi"
   - "Bridge of Peace"
-quickAnswer: The Bridge of Peace in Tbilisi's Old Town is a steel-and-glass footbridge over the Mtkvari (Kura) River, linking the old Baratashvili and Erekle II side with Rike Park. Google lists it as open 24 hours, and there is no ticket. Go at dusk, when the LED lighting comes on, and plan on 20–30 minutes, or longer if you add the Narikala cable car from the Rike Park end.
+quickAnswer: The Bridge of Peace in Tbilisi's Old Town is a steel-and-glass footbridge over the Mtkvari (Kura) River, linking the old Baratashvili and Erekle II side with Rike Park. You can cross it at any hour, and there is no ticket. Go at dusk, when the LED lighting comes on, and plan on 20–30 minutes, or longer if you add the Narikala cable car from the Rike Park end.
 faq:
   - q: Is the Bridge of Peace open at night?
-    a: Google lists the Bridge of Peace as open 24 hours every day. It's a public footbridge with no gate and no ticket. Evening is when most people come, because that's when the LED lighting runs.
+    a: The Bridge of Peace is open day and night. It's a public footbridge with no gate and no ticket. Evening is when most people come, because that's when the LED lighting runs.
   - q: What is the nearest metro station to the Bridge of Peace?
     a: Avlabari (Line 1) is about a 10-minute walk downhill through Rike Park to the eastern end. Liberty Square (Line 1) is about 10–15 minutes on foot to the Old Town end, via Pushkin Street and Erekle II Street.
   - q: What is the best time to see the Bridge of Peace?
@@ -53,7 +53,7 @@ faq:
     a: Next to the bridge you'll find Rike Park, the Rike Park Concert Hall, and the Narikala cable car up to the ridge with the Mother of Georgia statue. Narikala Fortress, beside the top station, is closed for restoration. Metekhi Church and the Abanotubani sulphur baths are a short walk away. The Presidential Palace and Sameba Cathedral are visible on the hills above Avlabari.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-27'
 ---
 
 ## A glass canopy over the Mtkvari
@@ -101,4 +101,4 @@ This is one of the most visited spots in Tbilisi, and the deck is narrow. At sun
 
 Begin on the Old Town side in late afternoon and walk across slowly. Then take the cable car up to the Narikala ridge before the light goes. The platform by the top station looks out over the Old Town. When the LEDs come on, ride back down to Rike Park and see the bridge's full shape against the river from the riverside path.
 
-Walk back down through the old lanes toward Abanotubani and Meidan Square. Then cross the bridge again in the dark. The second crossing usually beats the first: the canopy glows over your head and the hillside churches are floodlit behind it.
+From there, cross Metekhi Bridge to Meidan Square and the old lanes of Abanotubani. Then walk back along the river and cross the Bridge of Peace again in the dark. The second crossing usually beats the first: the canopy glows over your head and the hillside churches are floodlit behind it.

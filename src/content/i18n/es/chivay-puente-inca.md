@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: chivay-puente-inca
-srcHash: '68aa270f7624'
+srcHash: '81b15d39136b'
 title: 'Puente Inca: guía de viaje de Chivay (4.4★)'
-description: En las afueras de Chivay, el Puente Inca es un antiguo puente de piedra que cruza el río Colca, con vistas al agua y a las paredes del cañón. Según Google, está abierto las 24 horas. Con 4.4★ (158 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: En las afueras de Chivay, el Puente Inca es un antiguo puente de piedra que cruza el río Colca, con vistas al agua y a las paredes del cañón. Según Google, está abierto las 24 horas. Los fines de semana, el momento más tranquilo es entre las 7:00 y las 8:00, y conviene evitar la franja de 15:00 a 21:00, cuando se concentra la mayor afluencia. Calcule entre 30 y 60 minutos, o algo más si decide seguir caminando junto al río.
+description: En las afueras de Chivay, el Puente Inca es un antiguo puente de piedra que cruza el río Colca, con vistas al agua y a las paredes del cañón. Puede cruzarlo a cualquier hora. Con 4.4★ (158 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
+quickAnswer: En las afueras de Chivay, el Puente Inca es un antiguo puente de piedra que cruza el río Colca, con vistas al agua y a las paredes del cañón. Puede cruzarlo a cualquier hora. Los fines de semana, el momento más tranquilo es entre las 7:00 y las 8:00, y conviene evitar la franja de 15:00 a 21:00, cuando se concentra la mayor afluencia. Calcule entre 30 y 60 minutos, o algo más si decide seguir caminando junto al río.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Puente Inca de Chivay?
     a: Los fines de semana, la calma es mayor entre las 7:00 y las 8:00. En cambio, la franja de 15:00 a 21:00 suele ser la más concurrida esos días, así que es mejor evitarla.
@@ -31,16 +31,16 @@ Chivay es un pueblo pequeño y no hace falta guía para encontrar el puente. Par
 Lo que realmente exige esfuerzo es llegar a Chivay:
 
 - **Desde Arequipa:** el trayecto en autobús o en furgoneta turística dura entre 3 y 4 horas aproximadamente. La carretera atraviesa el abra de Patapampa, a unos 4,900 m.
-- **Excursiones:** casi todos los tours de dos días por el Colca hacen noche en Chivay. Así queda libre el final de la tarde o el comienzo de la mañana, momentos muy adecuados para visitar el puente.
+- **Excursiones:** casi todos los tours de dos días por el Colca hacen noche en Chivay. Si dispone de tiempo libre a última hora de la tarde o a primera hora de la mañana, elija la mañana para visitar el puente, sobre todo los fines de semana.
 - **Boleto turístico del Colca:** los visitantes extranjeros necesitan el *boleto turístico* para recorrer el valle. Suele revisarse en un control situado junto a la carretera de acceso, donde también figura el precio vigente.
 
 ## Luz de mañana, multitudes de tarde
 
 La hora tranquila llega temprano. Los fines de semana, el puente está más sereno entre las 7:00 y las 8:00. A esa hora, el sol bajo ilumina de lado los andenes y con frecuencia tendrá las piedras para usted solo.
 
-Un fin de semana, no se presente entre las 15:00 y las 21:00: es la franja de mayor afluencia, cuando los grupos terminan su jornada y bajan desde el pueblo. No hay datos sobre los días laborables, aunque, dado el ritmo de las excursiones, las mañanas entre semana también parecen una apuesta razonable.
+Un fin de semana, no se presente entre las 15:00 y las 21:00: es la franja de mayor afluencia, cuando los grupos terminan su jornada y bajan desde el pueblo. Los días laborables, la mayor afluencia se concentra entre las 11:00 y las 19:00, así que procure llegar antes de las 11:00.
 
-Al tratarse de un paso público, Google lo indica como abierto las 24 horas. Sin embargo, de noche la orilla carece de iluminación y el terreno es irregular, así que es preferible ir con luz natural.
+Al tratarse de un paso público, no tiene horario de apertura. Sin embargo, de noche la orilla carece de iluminación y el terreno es irregular, así que es preferible ir con luz natural.
 
 ## Cruzar como lo hace el valle
 

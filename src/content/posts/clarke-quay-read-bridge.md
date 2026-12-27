@@ -62,13 +62,14 @@ faq:
   - q: When is the quietest time to visit Read Bridge?
     a: BestTime's forecast of typical foot traffic puts the quietest weekday windows at 9am–10am and 11am–12pm. At weekends it's 8am–10am, 2pm–3pm and 4pm–5pm. Avoid weekends 12pm–2pm and 9pm–11pm, the busiest times.
   - q: Is Read Bridge open at night?
-    a: Yes. It's a public pedestrian bridge and Google lists it as open 24 hours. Late on weekend evenings it gets busy with people from the Clarke Quay nightlife.
+    a: Yes. It's a public pedestrian bridge, open day and night. Late on weekend evenings it gets busy with people from the Clarke Quay nightlife.
   - q: How long should I spend at Read Bridge?
     a: Ten to fifteen minutes is enough for the bridge itself. It works best as one stop on a river walk to Boat Quay and Marina Bay downstream, or to Robertson Quay upstream.
   - q: What is there to see near Read Bridge?
     a: The Clarke Quay warehouses, Coleman, Ord and Elgin Bridges, Boat Quay, Fort Canning Park and the river cruise jetty at Clarke Quay are all within easy walking distance.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 ## A crossing older than the party
 
@@ -78,7 +79,7 @@ At street level it feels modest. Its age shows in the riveted ironwork and the g
 
 The bridge is named after William Henry Macleod Read, a 19th-century Scottish merchant and public figure in colonial Singapore. The present structure dates from the late 1800s. It replaced an earlier timber crossing at the same point.
 
-Today it is pedestrianised, and that changes how you use it. You can stop dead in the middle and lean on the railing. No traffic pushes you on.
+Today it is pedestrianised, and that changes how you use it. Halfway across, you can step to one side and lean on the railing. No traffic pushes you on.
 
 ## Where the storytellers sat
 

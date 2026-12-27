@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: batumi-fountain
-srcHash: '32973d53c178'
+srcHash: '20f0d7e222b3'
 title: 'La Fuente de Batumi: guía de viaje'
 description: En un camino peatonal de Batumi (Georgia) se esconde la Fuente, un rincón pequeño y poco conocido.
-quickAnswer: En un camino peatonal de Batumi (Georgia) se esconde la Fuente, un rincón pequeño y poco conocido. Para llegar sin rodeos, introduzca su código plus, JHFV+RR6, en su aplicación de mapas. Según Google, está abierta las 24 horas, de modo que puede hacer una breve parada en cualquier paseo por la ciudad, ya sea por la mañana o a última hora de la tarde.
+quickAnswer: En un camino peatonal de Batumi (Georgia) se esconde la Fuente, un rincón pequeño y poco conocido. Para llegar sin rodeos, introduzca su código plus, JHFV+RR6, en su aplicación de mapas. Está abierta las 24 horas, de modo que puede hacer una breve parada en cualquier paseo por la ciudad, ya sea por la mañana o a última hora de la noche.
 faq:
   - q: ¿Cómo se llega a la Fuente de Batumi?
     a: Lo más sencillo es escribir el código plus JHFV+RR6 en Google Maps. Como se encuentra en un camino peatonal sin número, el código resulta mucho más útil que una dirección, tanto si va a pie como si tiene que indicar el destino a un conductor de Bolt o Yandex Go.
   - q: ¿Se puede visitar la Fuente de noche?
-    a: Al tratarse de un espacio público al aire libre, Google indica que está abierta las 24 horas. Sin embargo, es posible que el agua se apague a ciertas horas o en determinadas temporadas, así que quizá no funcione por la noche.
+    a: Al tratarse de un espacio público al aire libre, puede verla a cualquier hora. Sin embargo, es posible que el agua se apague a ciertas horas o en determinadas temporadas, así que quizá no funcione por la noche.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Entre 15 y 30 minutos. Lo ideal es incluirla como una breve parada dentro de un paseo más largo por el centro de Batumi o por el paseo marítimo.
   - q: ¿Cuál es la mejor época del año para visitarla?
@@ -20,7 +20,7 @@ faq:
 
 ## Una fuente sin más nombre
 
-Que Google la registre simplemente como «Fuente» ya dice mucho. No hay taquilla ni nada que la convierta en un monumento: es un pequeño surtidor situado en un camino peatonal de Batumi. Quienes la han descubierto le otorgan valoraciones altas de forma constante, aunque la mayoría de los visitantes de la ciudad pasa de largo sin reparar en ella.
+Que no tenga más nombre que «Fuente» ya dice mucho. No hay taquilla ni nada que la convierta en un monumento: es un pequeño surtidor situado en un camino peatonal de Batumi. Quienes la han descubierto le otorgan valoraciones altas de forma constante, aunque la mayoría de los visitantes de la ciudad pasa de largo sin reparar en ella.
 
 En Batumi el agua está por todas partes. El mar Negro acompaña al Bulevar de Batumi y las plazas cuentan con sus propias fuentes. Esta, en cambio, queda al margen de todo eso. Es de esos lugares con los que uno se topa durante un paseo, así que no hace falta organizar el día en torno a ella.
 
@@ -36,7 +36,7 @@ Calcule entre 15 y 30 minutos de visita. Se trata de un alto en el camino, no de
 
 ## Cuándo hacer la parada
 
-Google indica que está abierta las 24 horas todos los días. Esto se debe a que es un espacio público al aire libre y sin verja, pero no garantiza que el agua corra a cualquier hora. Las fuentes públicas suelen apagarse por la noche, durante los meses fríos o por tareas de mantenimiento, así que cabe la posibilidad de encontrar el estanque vacío.
+Puede acercarse a la fuente a cualquier hora porque es un espacio público al aire libre y sin verja. Eso no garantiza que el agua corra a cualquier hora. Las fuentes públicas suelen apagarse por la noche, durante los meses fríos o por tareas de mantenimiento, así que cabe la posibilidad de encontrar el estanque vacío.
 
 Más que cualquier horario, lo que condiciona la visita es el clima de Batumi. Los veranos son calurosos y húmedos; un camino a la sombra junto al agua en movimiento se disfruta sobre todo a primera hora de la mañana o tras la puesta de sol. En otoño llegan las lluvias intensas a la costa de Adjaria, por lo que a partir de septiembre conviene llevar una chaqueta impermeable ligera. El invierno es suave pero húmedo, y la ciudad se vacía una vez terminada la temporada de playa.
 

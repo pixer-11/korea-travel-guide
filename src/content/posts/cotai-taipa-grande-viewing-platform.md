@@ -37,21 +37,21 @@ place:
 tags:
   - "cotai"
   - "viewpoint"
-quickAnswer: The Taipa Grande Viewing Platform is a lookout on Taipa Grande, the larger hill on Taipa island just north of Cotai, Macau. From it you look over the airport runway, the bridges to the Macau Peninsula and the Cotai skyline. Google lists it as open 24 hours. It's a quiet, free-feeling break from the casinos, and it pairs well with an afternoon in Taipa Village.
+quickAnswer: The Taipa Grande Viewing Platform is a lookout on Taipa Grande, the larger hill on Taipa island just north of Cotai, Macau. From it you look over the airport runway, the bridges to the Macau Peninsula and the Cotai skyline. It's a quiet break from the casinos, and it pairs well with an afternoon in Taipa Village.
 faq:
-  - q: "Where exactly is the Taipa Grande Viewing Platform?"
-    a: "It's near the top of Taipa Grande, the larger hill on the eastern side of Taipa island, just north of the Cotai Strip. Search for the plus code 5H46+5H6, Macao in Google Maps to land on the platform itself rather than elsewhere on the hill."
-  - q: "How do I get there from the Cotai resorts?"
-    a: "The simplest way is a short taxi ride to the nearest road access, followed by a walk uphill. Show the driver the map pin on your phone. You can also make it part of a longer walk on the hill's trails, starting from the Taipa Village side."
-  - q: "What is the best time to go?"
-    a: "Clear days matter most, because haze can hide the peninsula and the bridges. Late afternoon into dusk lets you see the Cotai towers and the bridges light up. Bring a torch for the walk down."
-  - q: "How long should I spend there?"
-    a: "Allow about an hour or two in total, including the walk up. About twenty minutes at the platform is enough unless you're waiting for sunset or for planes on the runway below."
-  - q: "What else is nearby?"
-    a: "Taipa Village is at the foot of the hill. Head there for the snack shops on Rua do Cunha and the colonial villas of the Taipa Houses-Museum. The Cotai resorts are a short ride south."
+  - q: Where exactly is the Taipa Grande Viewing Platform?
+    a: It's near the top of Taipa Grande, the larger hill on the eastern side of Taipa island, just north of the Cotai Strip. Search for the plus code 5H46+5H6, Macao in Google Maps to land on the platform itself rather than elsewhere on the hill.
+  - q: How do I get there from the Cotai resorts?
+    a: The simplest way is a short taxi ride to the nearest road access, followed by a walk uphill. Show the driver the map pin on your phone. You can also make it part of a longer walk on the hill's trails, starting from the Taipa Village side, where an inclined lift carries you up to the hillside trail between 7am and 8pm.
+  - q: What is the best time to go?
+    a: Clear days matter most, because haze can hide the peninsula and the bridges. Late afternoon into dusk lets you see the Cotai towers and the bridges light up. Bring a torch for the walk down.
+  - q: How long should I spend there?
+    a: Allow about an hour or two in total, including the walk up. About twenty minutes at the platform is enough unless you're waiting for sunset or for planes on the runway below.
+  - q: What else is nearby?
+    a: Taipa Village is at the foot of the hill. Head there for the snack shops on Rua do Cunha and the colonial villas of the Taipa Houses-Museum. The Cotai resorts are a short ride south.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-27'
 ---
 
 ## Green hill, glass skyline
@@ -78,7 +78,7 @@ What to look for:
 
 You don't need to plan much, but do pin the spot before you go. Its plus code is **5H46+5H6, Macao**. Type that into Google Maps and it will put you on the platform rather than at some random part of the hill. Approach roads and footpaths come up from different sides, and the government weather bureau also stands on Taipa Grande. That makes "Taipa Grande" too vague as a destination.
 
-The easiest option is a taxi to the closest road access, followed by a short walk. You can also make it part of a longer walk on the hill's trails. If you're coming from a Cotai resort, the trip is short in distance. It's still a climb, though, and Macau's humidity makes even a modest slope feel steep for much of the year.
+The easiest option is a taxi to the closest road access, followed by a short walk. You can also make it part of a longer walk on the hill's trails. From the Taipa Village side, an inclined lift takes you up to the hillside trail (daily, 7am–8pm). If you're coming from a Cotai resort, the trip is short in distance. It's still a climb, though, and Macau's humidity makes even a modest slope feel steep for much of the year.
 
 Give it about an hour or two, including the walk up. Most of that is the approach. Once you're at the top, twenty minutes is plenty unless you're waiting for a particular light or a plane.
 
@@ -117,4 +117,4 @@ Some things to check on the day:
 - **A light source** for coming down after dark.
 - **Shoes with grip.** The paths can get slippery after Macau's frequent showers.
 
-Opening times listed online can change, especially at parks and lookouts. Even though the platform currently shows as open all hours, check the latest status with the Macau government's parks information before planning a very late or very early visit.
+The platform is out in the open, but the inclined lift stops at 8pm. Check the Macau government's parks information before planning a very late or very early visit.

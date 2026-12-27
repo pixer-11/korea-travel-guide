@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: marina-bay-singapore-skyline-view
-srcHash: 'aa120c534c83'
+srcHash: '6c0f8148f2e0'
 title: 'Singapore Skyline View: guía de viaje de Marina Bay (4.8★)'
 description: Singapore Skyline View es un mirador gratuito junto al agua, abierto las 24 horas, situado en 10 Bayfront Ave, en la orilla de Marina Bay donde se alza Marina Bay Sands. Tiene una valoración de 4.8★ (379 reseñas). Aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: En 10 Bayfront Ave, en la orilla de Marina Bay donde se alza Marina Bay Sands, se encuentra Singapore Skyline View, un mirador gratuito junto al agua que permanece abierto las 24 horas. Desde allí se contemplan de frente, al otro lado de la bahía, los rascacielos del distrito financiero (Central Business District), el hotel Fullerton y el Merlion. Si busca tranquilidad, vaya los fines de semana por la mañana. Evite en cambio las franjas de 4pm–5pm y 8pm–11pm del sábado y el domingo, cuando el lugar se llena.
@@ -20,7 +20,7 @@ faq:
 
 ## Donde el agua enmarca la ciudad
 
-Desde aquí, toda la ciudad se despliega en una sola línea. Según Google, este mirador está en 10 Bayfront Ave, en la orilla de la bahía donde se alza Marina Bay Sands. Basta mirar hacia el oeste, por encima del agua, para abarcar de punta a punta el distrito financiero de Singapur sin que nada se interponga en el camino.
+Desde aquí, toda la ciudad se despliega en una sola línea. Este mirador está en 10 Bayfront Ave, en la orilla de la bahía donde se alza Marina Bay Sands. Basta mirar hacia el oeste, por encima del agua, para abarcar de punta a punta el distrito financiero de Singapur sin que nada se interponga en el camino.
 
 Recibe menos visitantes que los miradores y las azoteas con bar de los alrededores, y precisamente por eso merece la pena. No hace falta entrada, no hay que hacer cola para el ascensor y nunca cierra. Solo tiene usted el borde de piedra del paseo, la bahía y, enfrente, los rascacielos.
 

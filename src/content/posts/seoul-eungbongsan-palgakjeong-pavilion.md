@@ -44,18 +44,19 @@ tags:
   - "night view"
 quickAnswer: "Eungbongsan Palgakjeong Pavilion is an octagonal wooden pavilion on top of Eungbongsan, a small rocky hill in Geumho-dong, Seongdong-gu, Seoul, and it's one of the best free spots in the city for Han River night views. Take the Gyeongui–Jungang Line to Eungbong Station, then walk uphill for about 15 minutes. Arrive just before sunset so you see both daylight and the city lights, or come in early April when forsythia turns the whole hill yellow."
 faq:
-  - q: "How do I get to Eungbongsan Palgakjeong Pavilion by subway?"
-    a: "Take the Gyeongui–Jungang Line to Eungbong Station, then follow the park paths uphill for about 15 minutes. From Line 3, Geumho or Oksu Station also work, but the walk is longer."
-  - q: "What is the best time to visit?"
-    a: "Arrive about 30 minutes before sunset to see the Han River in daylight and then the night lights. Early April is the season highlight, when forsythia covers the hill."
-  - q: "How long should I plan to spend there?"
-    a: "About an hour covers the climb, time at the pavilion and the walk down. Photographers shooting night light trails often stay longer."
-  - q: "Is the climb difficult?"
-    a: "It's short but steep, mostly on stairways and paved paths. Ordinary trainers are fine, and you don't need hiking gear."
-  - q: "What can I combine with a visit?"
-    a: "Seongsu-dong's cafés and Seoul Forest are close by. You can also walk along the Han River and Jungnangcheon before climbing up for sunset."
+  - q: How do I get to Eungbongsan Palgakjeong Pavilion by subway?
+    a: Take the Gyeongui–Jungang Line to Eungbong Station, then follow the park paths uphill for about 15 minutes. From Line 3, either Geumho Station or Oksu Station also works, but the walk is longer.
+  - q: What is the best time to visit?
+    a: Arrive about 30 minutes before sunset to see the Han River in daylight and then the night lights. Early April is the season highlight, when forsythia covers the hill.
+  - q: How long should I plan to spend there?
+    a: About an hour covers the climb, time at the pavilion and the walk down. Photographers shooting night light trails often stay longer.
+  - q: Is the climb difficult?
+    a: It's short but steep, mostly on stairways and paved paths. Ordinary trainers are fine, and you don't need hiking gear.
+  - q: What can I combine with a visit?
+    a: Seongsu-dong's cafés and Seoul Forest are close by. You can also walk along the Han River and Jungnangcheon before climbing up for sunset.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A hill built for looking south
@@ -70,7 +71,7 @@ The name gives away the hill's past. *Eungbong* means "hawk peak": Joseon-era ki
 
 That traffic is part of the view. After dark, it turns into the main event:
 
-- **The Gangbyeon Expressway and Dongbu Expressway:** streams of red and white headlights tracing the riverbank
+- **The Gangbyeon Expressway and Dongbu Expressway:** streams of red tail lights and white headlights tracing the riverbank
 - **Gyeongui–Jungang Line trains:** lit carriages sliding along the tracks at the foot of the hill
 - **The bridges:** Dongho and Seongsu, lit up against the dark water
 - **The Gangnam skyline:** an unbroken wall of lit towers on the far bank
@@ -103,7 +104,7 @@ Eungbongsan is a well-known viewpoint, not a secret. The pavilion deck is small,
 - **Pay for transport with a T-money card.** It works on the Gyeongui–Jungang Line and Line 3, so you don't need a ticket for each ride.
 - **Bring a small torch or use your phone light.** The main paths have lights, but some side stairways are dim.
 
-Google lists the park as open 24 hours. Opening times and lighting in public parks can change with the season or during festivals, so check locally if you're planning a very late or pre-dawn visit.
+The park is open at all hours. Opening times and lighting in public parks can change with the season or during festivals, so check locally if you're planning a very late or pre-dawn visit.
 
 ## Pairing it with the neighbourhood
 

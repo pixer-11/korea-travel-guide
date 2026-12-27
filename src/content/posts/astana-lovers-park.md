@@ -71,11 +71,12 @@ faq:
   - q: How long should I spend there?
     a: A loop of the paths takes 30–45 minutes. It fits best as one stop on a half-day walk between Khan Shatyr and Bayterek.
   - q: Is it open at night?
-    a: Google lists it as open 24 hours, which suits an evening stroll. Opening can shift with seasons or city events, so check your map app before a very late visit.
+    a: It's open day and night, which suits an evening stroll. Opening can shift with seasons or city events, so check your map app before a very late visit.
   - q: What's the best season to go?
     a: Late May to early September, when evenings are long and mild. Winter in Astana is severely cold and windy, so keep any winter visit short and combine it with indoor time at Khan Shatyr.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A park built for an evening stroll
@@ -104,7 +105,7 @@ The romantic theme draws couples and, in season, wedding parties doing photo rou
 
 On weekends the calm window is 7am to 11am. In the morning you share the paths with dog walkers and joggers, and the light comes low across the boulevard. Avoid weekend afternoons if you want quiet. From 3pm to 9pm on Saturdays and Sundays the benches fill and the photo spots get queues.
 
-Google lists the park as open 24 hours. Opening patterns for public spaces can still shift with the seasons or city events, so a quick check with the city or your map app before a late-night visit is sensible.
+The park is open at all hours. Opening patterns for public spaces can still shift with the seasons or city events, so a quick check with the city or your map app before a late-night visit is sensible.
 
 Season matters more than hour here. Astana is one of the coldest capitals in the world. January routinely sits well below freezing, and the steppe wind cuts across the open Left Bank. Late May to early September is the comfortable window. Long northern evenings mean daylight runs late in June.
 

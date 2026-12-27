@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sunshine-coast-aussie-world
-srcHash: '298e629fc636'
+srcHash: '27a48eec1358'
 title: 'Aussie World: guía de viaje por la Sunshine Coast (4.3★)'
 description: En 1 Downunder Dr, Palmview, a un paso de la Bruce Highway, se encuentra Aussie World, un veterano parque temático familiar de la Sunshine Coast. Con 4.3★ (3,938 reseñas), le contamos qué opinan los visitantes, cómo informarse sobre los horarios y qué conviene saber antes de ir.
 quickAnswer: Aussie World es un parque temático familiar con muchos años de trayectoria. Se encuentra en 1 Downunder Dr, Palmview, en la Sunshine Coast, muy cerca de la Bruce Highway. Combina atracciones, tiendas y comida informal, y resulta más adecuado para familias con niños pequeños que para quienes buscan emociones fuertes. Calcule entre media jornada y un día entero. Antes de ponerse en camino, consulte en la web oficial los días de apertura y el precio de las entradas.
@@ -26,7 +26,7 @@ El parque ocupa la franja del interior que queda entre las playas y los Glass Ho
 
 ## Qué le espera al cruzar la entrada
 
-Google lo define como un «parque temático de toda la vida», con atracciones, tiendas y restauración informal, y la descripción es acertada. La oferta se dirige sobre todo a niños en edad de primaria, aunque hay también algunas atracciones más llamativas para los mayores y los adolescentes.
+Es un parque temático con muchos años de trayectoria, con atracciones mecánicas, otras actividades, tiendas y restaurantes informales. La oferta se dirige sobre todo a niños en edad de primaria, aunque hay también algunas atracciones más llamativas para los mayores y los adolescentes.
 
 A grandes rasgos, la jornada se reparte así:
 

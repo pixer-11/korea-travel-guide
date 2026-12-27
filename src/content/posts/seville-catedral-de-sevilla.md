@@ -1,10 +1,6 @@
 ---
 title: 'Catedral de Sevilla: Seville Travel Guide'
-description: >-
-  Seville's Catedral is the largest Gothic cathedral in the world, built atop
-  the old Almohad mosque, and it's worth a full morning: climb the Giralda for
-  rooftop-and-city views, then find Columbus's tomb held aloft by four bronze
-  kings.
+description: Seville's Catedral is the largest Gothic cathedral in the world, built atop the old Almohad mosque, and it's worth a couple of hours. Climb the Giralda for rooftop-and-city views, then find Columbus's tomb held aloft by four bronze kings.
 country: Spain
 region: Seville
 category: attraction
@@ -46,21 +42,21 @@ place:
 tags:
   - seville
   - Seville Cathedral and Giralda
-quickAnswer: 'Seville''s Catedral is the largest Gothic cathedral in the world, built atop the old Almohad mosque, and it''s worth a full morning: climb the Giralda for rooftop-and-city views, then find Columbus''s tomb held aloft by four bronze kings. Book a timed-entry ticket online in advance. This is one of Seville''s most visited sites, with 59,000+ Google reviews and a 4.8 rating, so arriving right at opening or in the last two hours before closing makes a real difference.'
+quickAnswer: Seville's Catedral is the largest Gothic cathedral in the world, built atop the old Almohad mosque, and it's worth a couple of hours. Climb the Giralda for rooftop-and-city views, then find Columbus's tomb held aloft by four bronze kings. Book a timed-entry ticket online in advance. This is one of Seville's most visited sites, so arriving right at opening or in the last two hours before closing makes a real difference.
 faq:
   - q: How much time should I plan for the visit?
-    a: Budget 1.5–2 hours for the cathedral and around 30–45 minutes for the Giralda tower climb if you want to linger at the viewing gallery.
+    a: Budget 1.5–2 hours for the whole visit, including around 30–45 minutes for the Giralda tower climb if you want to linger at the viewing gallery.
   - q: When is the quietest time to visit?
-    a: Right at opening in the morning is calmest; the last two hours before closing are the other reliable low-crowd window. Midday, especially May–October, is busiest.
+    a: Right at opening is calmest, and the last two hours before closing are the other reliable low-crowd window. Midday, especially May–October, is busiest.
   - q: How do I get to the cathedral by public transport?
     a: Take the T1 tram to Puerta de Jerez or Prado de San Sebastián, both about a 5–10 minute walk away, or walk roughly 25 minutes from Santa Justa train station.
   - q: Do I need to book tickets in advance?
-    a: Yes, buying a timed-entry ticket online is strongly recommended to skip the walk-up line, since this is one of Spain's most-visited attractions.
+    a: It's strongly recommended. A timed-entry ticket bought online lets you skip the walk-up line, and this is one of Spain's most-visited attractions.
   - q: What else is nearby?
     a: The Real Alcázar, Archivo de Indias, and Plaza de España are all within easy walking distance, making this area a natural full-day itinerary.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-19'
+updatedDate: '2026-12-27'
 ---
 You feel the scale before you understand it. Walking down Avenida de la Constitución, the cathedral's flying buttresses and pinnacles rise over the orange trees of the Patio de los Naranjos, and the sheer footprint of the building, officially the largest Gothic cathedral in the world by volume, makes the surrounding plaza feel small. Locals still call the bell tower "la Giralda," a name that gives away the building's real history: this was the minaret of the Almohad mosque that stood here before the Christian reconquest, and the cathedral that replaced it in the 15th century was built specifically, according to the chapter's own founding statement, so grand that "those who see it built will think we were mad."
 
@@ -82,7 +78,7 @@ If you're coming by regional or high-speed train, Santa Justa station is about a
 
 ## When to go
 
-Early morning, right at opening, is consistently the calmest time to be inside, tour groups tend to arrive from mid-morning onward and build through midday. If mornings don't work, the final couple of hours before closing are the other reliable lull, once day-trip groups have moved on. Avoid midday in high season (roughly May through October) when both heat outside and crowds inside peak together. Seville's summer heat is genuinely brutal by early afternoon, which is one more reason to front-load your visit.
+Right at opening is consistently the calmest time to be inside. The cathedral opens at 11am from Monday to Saturday and at 2:30pm on Sunday. If mornings don't work, the final couple of hours before closing are the other reliable lull, once day-trip groups have moved on. Avoid midday in high season (roughly May through October) when both heat outside and crowds inside peak together. Seville's summer heat is genuinely brutal by early afternoon, which is one more reason to front-load your visit.
 
 ## How to visit like a local
 

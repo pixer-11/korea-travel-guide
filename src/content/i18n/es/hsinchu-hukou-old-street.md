@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hsinchu-hukou-old-street
-srcHash: 'eb04ff94751e'
+srcHash: '864d540700e7'
 title: 'Calle Vieja de Hukou: guía de viaje de Hsinchu (4.0★)'
 description: En el municipio de Hukou, en el condado de Hsinchu, la Calle Vieja de Hukou (湖口老街) reúne en un tramo corto casas-tienda porticadas de ladrillo rojo de principios del siglo XX. Con una valoración de 4.0★ (13,473 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: En el municipio de Hukou, en el condado de Hsinchu, la Calle Vieja de Hukou (湖口老街) es un tramo corto de casas-tienda de ladrillo rojo con soportales, levantadas a principios del siglo XX. Debe su fama a los tentempiés hakka y a sus fachadas ornamentadas. Calcule entre 1–2 horas de visita. Para llegar, tome un taxi o un autobús local desde la estación de Hukou de los Ferrocarriles de Taiwán (TRA). Si busca la mayor cantidad de puestos abiertos, vaya en fin de semana; si prefiere una calle más tranquila, elija la mañana de un día laborable.
@@ -64,7 +64,7 @@ Las fotos salen mejor desde el otro lado del callejón que desde debajo de los a
 
 ## Pasear por los soportales al estilo hakka
 
-Google indica que la calle está abierta las 24 horas, ya que es una vía pública, pero las tiendas tienen sus propios horarios. El fin de semana hay más puestos abiertos, aunque también más gente. Entre semana el ambiente es más tranquilo, si bien hay más persianas bajadas, sobre todo en los puestos de comida. Si llega por la mañana, antes de que los excursionistas de Taipéi y Hsinchu lleguen en coche, encontrará por lo general unos soportales más despejados.
+La calle es una vía pública, así que puede recorrerla a pie a cualquier hora, pero las tiendas tienen sus propios horarios. El fin de semana hay más puestos abiertos, aunque también más gente. Entre semana el ambiente es más tranquilo, si bien hay más persianas bajadas, sobre todo en los puestos de comida. Si llega por la mañana, antes de que los excursionistas de Taipéi y Hsinchu lleguen en coche, encontrará por lo general unos soportales más despejados.
 
 Algunas normas de la casa:
 

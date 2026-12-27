@@ -46,7 +46,7 @@ tags:
 quickAnswer: The Larco Museum (Museo Larco) is in Pueblo Libre, Lima. It is an 18th-century mansion holding one of Peru's best-known private collections of pre-Columbian art, including its famous gallery of erotic ceramics. Give it 2–3 hours, take a taxi or ride-hail from Miraflores, and check the official site for this month's hours. Regular hours are 9am–7pm, with shorter hours over Christmas and New Year.
 faq:
   - q: How do I get to the Larco Museum from Miraflores?
-    a: Most visitors take a taxi or a ride-hailing app like Uber or Cabify to Museo Larco on Avenida Simón Bolívar in Pueblo Libre. The drive usually takes 35–50 minutes depending on traffic.
+    a: Most visitors take a taxi or use a ride-hailing app like Uber or Cabify to get to Museo Larco on Avenida Simón Bolívar in Pueblo Libre. The drive usually takes 35–50 minutes depending on traffic.
   - q: How long should I spend at the Larco Museum?
     a: Plan on 2–3 hours for the main galleries, the open storerooms and the erotic gallery. Add time if you want lunch at the garden café or plan to walk on to the national museum on Plaza Bolívar.
   - q: What are the opening hours?
@@ -57,7 +57,7 @@ faq:
     a: A painted blue line on the pavement leads about 15–20 minutes on foot to the Museo Nacional de Arqueología, Antropología e Historia del Perú on Plaza Bolívar. The historic Antigua Taberna Queirolo bar is close by too.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-27'
 ---
 
 ## A white mansion on top of a pyramid
@@ -91,7 +91,7 @@ Go slowly here. The repetition is the point. Pick one shelf and compare a dozen 
 
 ## The erotic gallery
 
-The editorial line on Larco always mentions it, and so does nearly everyone who visits. The erotic ceramics have their own gallery, set apart from the main building across the garden.
+Nearly everyone who visits Larco talks about this part. The erotic ceramics have their own gallery, set apart from the main building across the garden.
 
 The pieces are explicit, often funny, and frequently tied to ideas about fertility, death and the afterlife rather than simple titillation. The labels give that context, and reading them changes how the room feels.
 

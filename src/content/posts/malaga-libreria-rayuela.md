@@ -56,6 +56,7 @@ faq:
 aiGenerated: true
 draft: false
 galleryAddedOn: '2026-11-28'
+updatedDate: '2026-12-27'
 ---
 
 ## A bookshop named after a game of hopscotch
@@ -81,7 +82,7 @@ Ask the staff about specific titles, sections or events. In an independent shop,
 
 The hours are the thing most likely to catch you out. Rayuela opens 10am–8pm Monday to Friday and runs straight through. There's no afternoon shutdown, so it works well during the hot middle of the day when many people go indoors anyway.
 
-Saturday is short: 10am–2pm only. If Saturday is your one free day, come in the morning, because by mid-afternoon the door will be locked. Sunday it is closed. These times can change, so check Google or the shop's own channels before you make a special trip.
+Saturday is short: 10am–2pm only. If Saturday is your one free day, come in the morning, because by mid-afternoon the door will be locked. Sunday it is closed. These times can change, so check the shop's own channels before you make a special trip.
 
 ## Getting to Calle Cárcer
 

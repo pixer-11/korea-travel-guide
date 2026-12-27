@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: clarke-quay-read-bridge
-srcHash: 'b7e8b85bf196'
+srcHash: 'b19466e4b9f8'
 title: 'Puente Read: guía de viaje de Clarke Quay (4.5★)'
 description: En Clarke Quay (Singapur), el puente Read es una pasarela peatonal del siglo XIX que cruza el río Singapur. Con 4.5★ (318 reseñas), aquí encontrará qué opinan los visitantes, el horario y algunos consejos.
 quickAnswer: En Clarke Quay (Singapur), el puente Read (Read Bridge) es una pasarela peatonal del siglo XIX que cruza el río Singapur. Une los antiguos almacenes de Clarke Quay con la orilla de Riverside Point y permanece abierto a todas horas. Entre semana, los momentos más tranquilos suelen ser de 9am–10am y de 11am–12pm. Conviene evitar los fines de semana de 12pm–2pm y de 9pm–11pm, cuando la ribera registra más afluencia.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el puente Read?
     a: Según la previsión de afluencia habitual de BestTime, entre semana las franjas más tranquilas son de 9am–10am y de 11am–12pm. Los fines de semana, de 8am–10am, de 2pm–3pm y de 4pm–5pm. Las horas de mayor concurrencia, que conviene evitar, son las de los fines de semana de 12pm–2pm y de 9pm–11pm.
   - q: ¿Está abierto el puente Read por la noche?
-    a: Sí. Se trata de una pasarela peatonal pública y, según Google, está abierta las 24 horas. Las noches de fin de semana, a última hora, se llena con el público que sale de los locales de ocio de Clarke Quay.
+    a: Sí. Es una pasarela peatonal pública, abierta de día y de noche. Las noches de fin de semana, a última hora, se llena con el público que sale de los locales de ocio de Clarke Quay.
   - q: ¿Cuánto tiempo hay que dedicar al puente Read?
     a: Para el puente en sí bastan entre diez y quince minutos. Donde mejor encaja es como parada de un paseo junto al río, ya sea aguas abajo hacia Boat Quay y Marina Bay o aguas arriba hacia Robertson Quay.
   - q: ¿Qué se puede ver cerca del puente Read?
@@ -26,7 +26,7 @@ A pie de calle parece una obra modesta. Sus años se adivinan en la estructura d
 
 Debe su nombre a William Henry Macleod Read, comerciante escocés y figura pública de la Singapur colonial del siglo XIX. La estructura actual data de finales del siglo XIX y sustituyó a un paso de madera anterior situado en el mismo punto.
 
-Hoy es peatonal, y eso cambia la manera de recorrerlo: uno puede detenerse en mitad del puente y apoyarse en la barandilla sin que ningún tráfico le obligue a seguir.
+Hoy es peatonal, y eso cambia la manera de recorrerlo: a mitad del puente, uno puede hacerse a un lado y apoyarse en la barandilla.
 
 ## El lugar de los narradores
 

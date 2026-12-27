@@ -54,7 +54,7 @@ faq:
     a: Nearby are the Table Rock Welcome Centre and Journey Behind the Falls, Queen Victoria Park, Clifton Hill, the Skylon Tower and the Fallsview Casino Resort. The boat tours into the mist leave from the docks at the foot of Clifton Hill, but they don't run from late December to the end of March.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-27'
 ---
 
 ## Above the brink, not at it
@@ -63,7 +63,7 @@ This is the high ground. Most visitors meet Niagara at river level, pressed agai
 
 From up here the whole scene fits in one frame. The curve of the Horseshoe Falls sits to one side. The straighter line of the American Falls stands across the gorge, and the river runs green and white below. Mist rises off the Horseshoe almost constantly, so the cloud over the falls can be seen from well back in town.
 
-Google lists the spot as a park with only a few dozen reviews, nearly all of them glowing. That makes it one of the quieter places to take in a view that millions of people come to see.
+The spot is a small park that few visitors have reviewed, and nearly all of them loved it. That makes it one of the quieter places to take in a view that millions of people come to see.
 
 ## Reading the view
 

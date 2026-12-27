@@ -73,20 +73,21 @@ faq:
   - q: When is the quietest time to visit?
     a: On weekdays it's quietest from 8am–10am, and at weekends from 8am–12pm. Avoid weekends between 6pm and 11pm, which is the busiest stretch.
   - q: What are the opening hours?
-    a: Google lists 8am–3am every day of the week. Check the listing before you go, and if you're staying late, ask about the last ferry back to the Corniche.
+    a: It opens 8am–3am every day of the week. Hours can change, and if you're staying late, ask about the last ferry back to the Corniche.
   - q: How long should I plan for?
     a: Allow about an hour for the meal. Most people make it part of a half-day on Elephantine that also takes in the Abu ruins or the Nubian villages.
   - q: What else is nearby on Elephantine Island?
     a: The ruins of ancient Abu and the Temple of Khnum, the Nilometer, and the Nubian villages of Siou and Koti are all within walking distance on the island.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A table on the island, not the Corniche
 
 Elephantine Island splits the Nile right opposite central Aswan. The excavated town of Abu and the Temple of Khnum fill its southern end. In the middle are two Nubian villages, Siou and Koti, with painted house fronts and narrow sandy lanes.
 
-King Jamaica Restaurant & Café sits on the island, at the address listed as Sheyakhah Oula. Google lists it as a fusion restaurant. A large, steady stream of reviewers rate it highly, and it's well known among visitors. Plan to make it part of a half-day on Elephantine rather than a dash across the river for one meal.
+King Jamaica Restaurant & Café sits on the island, at Sheyakhah Oula, and the menu is fusion. A large, steady stream of reviewers rate it highly, and it's well known among visitors. Plan to make it part of a half-day on Elephantine rather than a dash across the river for one meal.
 
 ## Crossing the Nile
 
@@ -100,7 +101,7 @@ Combine the meal with the Abu ruins and the Nilometer at the south end, or with 
 
 ## When to sit down
 
-It's open late. Google shows 8am–3am on every day of the week, and you should check the listing before going because hours can change.
+It's open late: 8am–3am, every day of the week. Call ahead for a late visit, because hours can change.
 
 It's calmest between 8am and 10am on weekdays and between 8am and 12pm at weekends. Try not to arrive between 6pm and 11pm at weekends: that's when it typically fills up.
 

@@ -19,24 +19,17 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:%C5%8Ctari-Wilton_Bush_panoramic.jpg"
 place:
-  id: "ChIJ4XCk3MCxOG0RIKmdJGLvAA8"
-  name: "Otari-Wilton's Bush"
-  address: "150 Wilton Road, Wilton, Wellington 6012, New Zealand"
+  id: ChIJ4XCk3MCxOG0RIKmdJGLvAA8
+  name: Otari-Wilton's Bush
+  address: 150 Wilton Road, Wilton, Wellington 6012, New Zealand
   rating: 4.8
   userRatingsTotal: 1468
-  googleMapsUrl: "https://maps.google.com/?cid=1081127115369064736&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=1081127115369064736&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: -41.2678428
   lng: 174.7577758
-  phone: "+64 4 499 1400"
-  openingHours:
-    - "Monday: Open 24 hours"
-    - "Tuesday: Open 24 hours"
-    - "Wednesday: Open 24 hours"
-    - "Thursday: Open 24 hours"
-    - "Friday: Open 24 hours"
-    - "Saturday: Open 24 hours"
-    - "Sunday: Open 24 hours"
+  phone: +64 4 499 1400
+  hoursOmitted: Open from dawn to dusk, so the closing time follows the season.
 tags:
   - "wellington"
   - "hidden gem"
@@ -47,13 +40,14 @@ faq:
   - q: How long should I spend there?
     a: Allow 1–2 hours for the Canopy Walkway, the Nature Trail and the track down to the old rimu. Allow longer if you're linking up with the Northern Walkway.
   - q: Is it open at night?
-    a: Google lists it as open 24 hours, but access and facilities can change through the year. Check the Wellington City Council Otari page, and plan to walk the forest tracks in daylight.
+    a: No. Otari is open from dawn to dusk all year, so plan to be out of the forest before it gets dark. The visitor centre is open 7:30am–4pm.
   - q: Are the tracks difficult?
     a: The tracks near the entrance are fairly gentle. The tracks down into the Kaiwharawhara Stream gully are steep and can be muddy after rain, so wear shoes with grip and expect a climb back up.
   - q: What else is nearby?
     a: The Wellington Botanic Garden and Tinakori Hill are linked by the Northern Walkway. Zealandia ecosanctuary in Karori is a short drive away and pairs well for birdwatching.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A garden that grows only one country's plants
@@ -96,7 +90,7 @@ This is a working conservation garden, and how you walk here matters. Here is ho
 - **Check the dog rules** on the council website before bringing a pet. Rules differ from reserve to reserve.
 - **Bring your own snacks and water.** There's no café on site, so the picnic lawn near the entrance is the place to eat.
 
-It is well known in Wellington but still far less visited than the Botanic Garden and cable car in Kelburn. On an ordinary weekday the lower tracks can feel close to empty. Google lists it as open 24 hours, but garden access and facilities can change with the season. The council's Otari page has current information, and the forest tracks are best walked in daylight.
+It is well known in Wellington but still far less visited than the Botanic Garden and cable car in Kelburn. On an ordinary weekday the lower tracks can feel close to empty. The reserve is open from dawn to dusk all year, and the visitor centre 7:30am–4pm.
 
 ## Getting to Wilton Road
 

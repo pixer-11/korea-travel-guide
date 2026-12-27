@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: tbilisi-bridge-of-peace
-srcHash: 'e3a76fda2ef4'
+srcHash: '0b9811a20c29'
 title: 'Puente de la Paz: guía de viaje de Tiflis (4.7★)'
 description: En pleno casco antiguo de Tiflis, el Puente de la Paz es una pasarela peatonal de acero y vidrio que cruza el río Mtkvari (Kurá) y une la orilla de las calles Baratashvili y Erekle II con el parque Rike. Con una valoración de 4.7★ (18,834 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
-quickAnswer: En pleno casco antiguo de Tiflis, el Puente de la Paz es una pasarela peatonal de acero y vidrio sobre el río Mtkvari (Kurá) que une la orilla de las calles Baratashvili y Erekle II con el parque Rike. Según Google, permanece abierto las 24 horas y no hace falta entrada. Lo ideal es ir al atardecer, cuando se enciende la iluminación LED. Reserve entre 20 y 30 minutos, o algo más si desde el extremo del parque Rike piensa subir en el teleférico de Narikala.
+quickAnswer: En pleno casco antiguo de Tiflis, el Puente de la Paz es una pasarela peatonal de acero y vidrio sobre el río Mtkvari (Kurá) que une la orilla de las calles Baratashvili y Erekle II con el parque Rike. Puede cruzarlo a cualquier hora y no hace falta entrada. Lo ideal es ir al atardecer, cuando se enciende la iluminación LED. Reserve entre 20 y 30 minutos, o algo más si desde el extremo del parque Rike piensa subir en el teleférico de Narikala.
 faq:
   - q: ¿Se puede visitar el Puente de la Paz de noche?
-    a: Según Google, el Puente de la Paz está abierto las 24 horas todos los días. Al tratarse de una pasarela peatonal pública, no tiene puertas ni requiere entrada. La mayoría de los visitantes acude por la tarde-noche, que es cuando funciona la iluminación LED.
+    a: El Puente de la Paz está abierto día y noche. Al tratarse de una pasarela peatonal pública, no tiene puertas ni requiere entrada. La mayoría de los visitantes acude por la tarde-noche, que es cuando funciona la iluminación LED.
   - q: ¿Cuál es la estación de metro más cercana al Puente de la Paz?
     a: Desde Avlabari (línea 1) se tarda unos 10 minutos en llegar al extremo oriental, bajando a pie por el parque Rike. Desde Liberty Square (línea 1) hay unos 10–15 minutos andando hasta el extremo del casco antiguo, por la calle Pushkin y la calle Erekle II.
   - q: ¿Cuál es el mejor momento para ver el Puente de la Paz?
@@ -63,4 +63,4 @@ Es uno de los rincones más visitados de Tiflis y la pasarela es estrecha. Al at
 
 Empiece a última hora de la tarde en el lado del casco antiguo y cruce sin prisa. Suba después en teleférico a la cresta de Narikala antes de que se vaya la luz. La plataforma junto a la estación superior se asoma al casco antiguo. Cuando se enciendan los LED, baje al parque Rike y contemple desde el paseo fluvial la silueta completa del puente recortada sobre el río.
 
-Regrese a pie por las callejuelas antiguas hacia Abanotubani y la plaza Meidan, y vuelva a cruzar el puente ya de noche. Este segundo paseo suele superar al primero: la cubierta resplandece sobre su cabeza y, al fondo, las iglesias de la ladera aparecen iluminadas por los focos.
+Desde allí, cruce el puente de Metekhi para llegar a la plaza Meidan y a las callejuelas antiguas de Abanotubani. Después, regrese a pie por la orilla del río y vuelva a cruzar el Puente de la Paz ya de noche. Este segundo paseo suele superar al primero: la cubierta resplandece sobre su cabeza y, al fondo, las iglesias de la ladera aparecen iluminadas por los focos.

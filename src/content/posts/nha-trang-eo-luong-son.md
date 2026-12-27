@@ -39,18 +39,19 @@ tags:
   - "night view"
 quickAnswer: "Đèo Lương Sơn is a coastal mountain pass on Phạm Văn Đồng road in Bắc Nha Trang. It sits roughly 30–40 minutes by motorbike north of the city's main beach. The road is open around the clock, so go at sunrise for light over the sea and a near-empty road, and stop only at the wide pull-offs."
 faq:
-  - q: "How do I get to Đèo Lương Sơn from central Nha Trang?"
-    a: "Head north along Phạm Văn Đồng, the coastal road past Po Nagar Cham Towers and Hòn Chồng. The pass is in Bắc Nha Trang, roughly 30–40 minutes from the Trần Phú beachfront by motorbike. Rent a motorbike or book a Grab, and arrange a return ride in advance."
-  - q: "When is the best time to visit the pass?"
-    a: "Sunrise. The coast faces east, so the sun rises over the sea, and the road is quiet and cooler early in the day. Late afternoon light is the second choice. Avoid riding it in the dark if you don't know the bends."
-  - q: "Is Đèo Lương Sơn open at night?"
-    a: "It's a public road, and Google lists it as open 24 hours every day. Lighting on the curves is limited, though, so daylight visits are safer and give you the views."
-  - q: "How long should I spend there?"
-    a: "About an hour on the pass is enough for the ride and photo stops. Allow a half-day if you add Po Nagar Cham Towers, Hòn Chồng and a coffee stop in Vĩnh Lương."
-  - q: "Is it safe to stop for photos?"
-    a: "Yes, if you pull fully off the road at the wider shoulders. Never stop on a blind curve: buses and trucks use the route. Wear a helmet, which Vietnamese law requires."
+  - q: How do I get to Đèo Lương Sơn from central Nha Trang?
+    a: Head north along Phạm Văn Đồng, the coastal road past Po Nagar Cham Towers and Hòn Chồng. The pass is in Bắc Nha Trang, roughly 30–40 minutes from the Trần Phú beachfront by motorbike. Rent a motorbike or book a Grab, and arrange a return ride in advance.
+  - q: When is the best time to visit the pass?
+    a: Sunrise. The coast faces east, so the sun rises over the sea, and the road is quiet and cooler early in the day. Late afternoon light is the second choice. Avoid riding it in the dark if you don't know the bends.
+  - q: Is Đèo Lương Sơn open at night?
+    a: It's a public road, open day and night. Lighting on the curves is limited, though, so daylight visits are safer and give you the views.
+  - q: How long should I spend there?
+    a: About an hour on the pass is enough for the ride and photo stops. Allow a half-day if you add Po Nagar Cham Towers, Hòn Chồng and a coffee stop in Vĩnh Lương.
+  - q: Is it safe to stop for photos?
+    a: 'Yes, if you pull fully off the road at the wider shoulders. Never stop on a blind curve: buses and trucks use the route. Wear a helmet, which Vietnamese law requires.'
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A road that climbs out of town
@@ -61,7 +62,7 @@ You don't come here for a building or a ticket gate. You come for the ride itsel
 
 ## Getting up there from the city
 
-The pass is in Bắc Nha Trang ("North Nha Trang"), at the address Google lists as 865M+FCJ, Phạm Văn Đồng. From the Trần Phú beachfront you head north, cross the Xóm Bóng bridge near Po Nagar Cham Towers, and stay on Phạm Văn Đồng. The road follows the shore the whole way, so it's hard to take a wrong turn.
+The pass is in Bắc Nha Trang ("North Nha Trang"), at plus code 865M+FCJ on Phạm Văn Đồng. From the Trần Phú beachfront you head north, cross the Xóm Bóng bridge near Po Nagar Cham Towers, and stay on Phạm Văn Đồng. The road follows the shore the whole way, so it's hard to take a wrong turn.
 
 Your options:
 
@@ -73,7 +74,7 @@ The ride from the centre takes roughly 30–40 minutes, depending on traffic aro
 
 ## Picking your hour on the pass
 
-The road itself never closes. Google lists the pass as open 24 hours every day. The real question is light and traffic.
+The road itself never closes. The real question is light and traffic.
 
 This stretch of coast faces east, so **sunrise** is the obvious choice. The sun comes up straight out of the sea. The road is close to empty, and the air is cooler before the heat builds. Late afternoon also works: the hills behind you take the warm light and the water turns a deeper blue.
 

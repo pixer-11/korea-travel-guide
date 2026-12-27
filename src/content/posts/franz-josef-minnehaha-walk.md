@@ -63,18 +63,19 @@ tags:
   - "night view"
 quickAnswer: "Minnehaha Walk is a short rainforest loop on the edge of Fox Glacier township, about 25 minutes' drive south of Franz Josef on State Highway 6, and it's best known for the glow-worms along its stream banks after dark. Allow about 20 minutes for the loop. On weekends it's usually calmest between 9pm and 10pm, which is also when the glow-worms are at their best."
 faq:
-  - q: "Where is Minnehaha Walk, and how far is it from Franz Josef?"
-    a: "It's on State Highway 6 at the southern edge of Fox Glacier village, about 23 km south of Franz Josef. The drive takes roughly 25 minutes."
-  - q: "How long does Minnehaha Walk take?"
-    a: "The loop takes about 20 minutes on a level, well-formed track. Allow extra time at night to stand still and let your eyes adjust to the glow-worms."
-  - q: "When is the quietest time to visit?"
-    a: "On weekends it's typically quietest between 9pm and 10pm. Avoid 8am–9am, 10am–9pm and 10pm–11pm on weekends, when it's usually busiest."
-  - q: "Can you see glow-worms on Minnehaha Walk?"
-    a: "Yes. They live along the stream banks beside the track and show up after full dark. Turn your torch off, don't use flash, and don't touch the threads."
-  - q: "What else is near Minnehaha Walk?"
-    a: "Lake Matheson is a few kilometres west of Fox Glacier village. The Fox Glacier Valley Walk is at the end of Glacier Access Road. Franz Josef's glacier walks are about 25 minutes north."
+  - q: Where is Minnehaha Walk, and how far is it from Franz Josef?
+    a: It's on State Highway 6 at the southern edge of Fox Glacier village, about 23 km south of Franz Josef. The drive takes roughly 25 minutes.
+  - q: How long does Minnehaha Walk take?
+    a: The loop takes about 20 minutes on a level, well-formed track. Allow extra time at night to stand still and let your eyes adjust to the glow-worms.
+  - q: When is the quietest time to visit?
+    a: On weekends it's typically quietest between 9pm and 10pm. Avoid 8am–9am, 10am–9pm and 10pm–11pm on weekends, when it's usually busiest.
+  - q: Can you see glow-worms on Minnehaha Walk?
+    a: Yes. They live along the stream banks beside the track and show up after full dark. Turn your torch off, don't use flash, and don't touch the threads.
+  - q: What else is near Minnehaha Walk?
+    a: Lake Matheson is a few kilometres west of Fox Glacier village. The Fox Glacier South Side Walkway, which leads to viewpoints of the glacier, starts about 2 km south of the village. Franz Josef's glacier walks are about 25 minutes north.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 ## A rainforest loop at the edge of town
 
@@ -104,12 +105,12 @@ On weekends it's usually quietest between 9pm and 10pm, which suits glow-worm vi
 
 Fox Glacier is about 23 km south of Franz Josef by road, roughly a 25-minute drive over winding hill sections of State Highway 6. Don't drive back after dark if you're tired; plenty of people stay a night in Fox to make the evening walk easy.
 
-The track is currently listed as open around the clock. West Coast storms do close tracks, though, so check the Department of Conservation (DOC) site or the Fox Glacier visitor information before setting out after heavy rain.
+The track has no gate, so you can walk it at any hour. West Coast storms do close tracks, though, so check the Department of Conservation (DOC) site or the Fox Glacier visitor information before setting out after heavy rain.
 
 Good pairings nearby:
 
 - **Lake Matheson**, a few kilometres west of the village, for the mirror reflections of Aoraki/Mount Cook and Mount Tasman on a still morning.
-- **Fox Glacier Valley Walk**, at the end of Glacier Access Road, for the view up the gravel-strewn valley toward the ice.
+- **Fox Glacier South Side Walkway**, from a car park on State Highway 6 about 2 km south of the village. It takes about two hours return on foot and leads to viewpoints of the glacier.
 - **Franz Josef Glacier Valley Walk** and the Tatare Tunnels, if you're based back in Franz Josef.
 
 A good plan for the day: Lake Matheson at dawn, the glacier valley at midday, dinner in Fox village, then Minnehaha once it's properly dark.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: monza-parrocchia-di-s-giovanni-battista-duomo-di-monza
-srcHash: '783e561b8d87'
+srcHash: 'bfd0015f1797'
 title: 'Parrocchia di S. Giovanni Battista Duomo di Monza: guía de viaje'
 description: 'Catedral de Monza, situada en la Piazza Duomo del casco antiguo y a 15 minutos a pie de la estación, la Parrocchia di S. Giovanni Battista Duomo di Monza custodia la Corona Férrea de Lombardía. Valoración de 4.7★ (6,385 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La Parrocchia di S. Giovanni Battista Duomo di Monza es la catedral de Monza. Se alza en la Piazza Duomo, en pleno casco antiguo, a 15 minutos a pie de la estación, y en ella se conserva la Corona Férrea de Lombardía. Abre de 7:30am a 12pm y de 3pm a 6pm, con cierre a mediodía. Los fines de semana, las horas de mayor afluencia van de 9am a 12pm y de 3pm a 6pm. Por eso, si va en sábado o domingo y solo quiere visitar la iglesia, el momento más tranquilo es a las 7:30am, cuando abre.
@@ -24,7 +24,7 @@ Lo primero es contemplar la fachada desde el centro de la plaza. La recorren ban
 
 A la izquierda se levanta el alto campanario de ladrillo, añadido a finales del siglo XVI y atribuido a Pellegrino Tibaldi. El contraste entre el ladrillo y la piedra pulida revela que el templo se construyó por fases. La primera iglesia de este lugar la fundó a finales del siglo VI Teodolinda, la reina longobarda cuya figura sigue presente en toda la historia de Monza.
 
-El interior resulta más oscuro y suntuoso de lo que hace pensar la fachada rayada. Dorados, bóvedas pintadas y capillas laterales acompañan al visitante hasta el altar. La descripción habitual del lugar no exagera: se trata de una iglesia con siglos de historia, frescos profusamente decorados y un tesoro de reliquias. La parroquia celebra en ella sus oficios a diario, y figura entre los monumentos con más reseñas de toda la Brianza.
+El interior resulta más oscuro y suntuoso de lo que hace pensar la fachada rayada. Dorados, bóvedas pintadas y capillas laterales acompañan al visitante hasta el altar. Es una iglesia con siglos de historia, frescos de rica ornamentación y un tesoro de reliquias, y la parroquia sigue utilizándola a diario.
 
 ## La capilla de Teodolinda y la Corona Férrea
 
