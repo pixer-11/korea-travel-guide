@@ -95,6 +95,7 @@ OPENING HOURS: when facts.openingHours is present, it is one week of the venue's
 
 CROWD DATA: use it whenever facts.crowdData is present. It is a forecast of a typical week built from past visits, and our most quotable fact. State it as what usually happens, never as measured, live or real-time, and never name it in the article (no "crowd data", "foot traffic data", "the forecast", "BestTime"):
 - State the quietest window in PLAIN language in the prose ("It's calmest between 9am and 11am on weekdays…"), fold it into the quickAnswer, and include one FAQ entry along the lines of "When is the quietest time to visit?" answered with the actual hours.
+- Every window comes with the days it holds on ("Thursdays 5pm–8pm"). Say those days with it, and never widen it: "weekday evenings" for a museum that opens late on Thursdays only sends people to a locked door on the other four.
 - When busiest hours are given, frame them as something to AVOID ("Try not to arrive after 1pm on weekends; that's when lines form"), not as a neutral statistic. Losses motivate more than gains; use only the exact hours provided.
 - Use the given hours verbatim; never invent or round them into different times, and never claim crowd levels for a venue with no crowdData.
 - Outdoors, daylight comes first. A park, garden, viewpoint, beach, ruin or street is empty at 10pm because it is dark: never recommend an hour after dark for being quiet, use the earliest daylight hour you were given. The exception is a place people visit FOR the night (a night market, a lit-up tower, a skyline).

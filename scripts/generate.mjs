@@ -35,7 +35,8 @@ import { topicMismatch } from './lib/topic-fit.mjs';
 import { checkPlace, isImageAllowed } from './lib/guardrails.mjs';
 import { heroUrlOf, isUsedImage, markUsedImage } from './lib/hero-url.mjs';
 import { qualifyingPosts } from '../src/lib/itinerary.mjs';
-import { openHourSet, clampBusynessHours } from '../src/lib/hours.mjs';
+import { clampBusynessHours } from '../src/lib/hours.mjs';
+import { crowdFactsForWriter } from './lib/quiet-window.mjs';
 import { officeHoursReason } from './lib/public-place-hours.mjs';
 import { exitIfSlotServed } from './lib/slot-served.mjs';
 import { stripLeadingRule, demoteH1 } from './lib/body-normalize.mjs';
@@ -1389,37 +1390,11 @@ async function buildLivePost(target) {
   }
 
   // Real foot-traffic hours are our ONE data moat (nobody else publishes this per
-  // venue) — hand them to the writer in plain language so they land in the prose,
+  // venue): hand them to the writer in plain language so they land in the prose,
   // quickAnswer and FAQ, not just the sidebar box. Big AI-citation signal.
-  // %24 so an end hour of 24 reads as 12am (midnight), not 12pm.
-  const hr12 = (h) => { const x = ((h % 24) + 24) % 24; return `${x % 12 || 12}${x < 12 ? 'am' : 'pm'}`; };
-  // Each run of consecutive hours is its own window. Min-to-max made one window
-  // out of separate hours: quiet at 10 and 17 reached the writer as "10am–6pm",
-  // the busiest stretch of the day in between, and the Blanton guide told
-  // readers that was the calm time (owner, 2026-10-12; Marina Bay's 7 and 20
-  // became "7am–9pm", Leipzig's 7 and 22 "7am–11pm").
-  const span = (a) => {
-    const xs = [...new Set(a ?? [])].sort((x, y) => x - y);
-    if (!xs.length) return null;
-    const runs = [];
-    for (const h of xs) { const r = runs.at(-1); if (r && h === r[1] + 1) r[1] = h; else runs.push([h, h]); }
-    return runs.map(([s, e]) => `${hr12(s)}–${hr12(e + 1)}`).join(' and ');
-  };
-  // An hour stored as both quiet and busy is busy (src/lib/busyness resolveBusyness,
-  // what the page's own crowd box shows): the Blanton's 5pm was in both lists.
-  const { resolveBusyness, quietToCome } = await import('../src/lib/busyness.mjs');
-  const bz = place.busyness && { ...place.busyness, ...resolveBusyness(place.busyness) };
-  // BestTime reports foot traffic around the venue, which does not stop when the
-  // doors do — a café that opens at 11 still has a quiet 7–9am on the pavement
-  // outside. The writer is told to quote these hours verbatim, so an unfiltered
-  // quiet window becomes "come at 7am" for a place that is shut until 11.
-  const openHours = openHourSet(place.openingHours);
-  const inOpen = (a) => (!openHours ? a : (a ?? []).filter((h) => openHours.has(((h % 24) + 24) % 24)));
-  const crowdFacts = bz && {
-    quietestWeekday: span(quietToCome(inOpen(bz.weekdayQuiet), openHours)),
-    quietestWeekend: span(quietToCome(inOpen(bz.weekendQuiet), openHours)),
-    busiestWeekend: span(inOpen(bz.weekendBusy)),
-  };
+  // Each separate run is its own window, an hour that is both quiet and busy is busy,
+  // and every window names the days whose doors are open then (lib/quiet-window.mjs).
+  const crowdFacts = crowdFactsForWriter(place.busyness, place.openingHours);
 
   // What the photo gate saw. "Retro Museum" was written, translated and published
   // without one word about the sixty cars in it, while the gate had just noted "Retro
@@ -1445,7 +1420,7 @@ async function buildLivePost(target) {
     ...(place.openingHours?.length && { openingHours: place.openingHours }),
     ...(localSignals && { localSignals }),
     ...(leadPhoto && { leadPhoto }),
-    ...(crowdFacts && Object.values(crowdFacts).some(Boolean) && { crowdData: crowdFacts }),
+    ...(crowdFacts && { crowdData: crowdFacts }),
   };
 
   const reservedKeys = DEFER_WRITER ? [slugify(`${target.region}-${place.name}`), topicKey(title, target.region)].filter(Boolean) : [];

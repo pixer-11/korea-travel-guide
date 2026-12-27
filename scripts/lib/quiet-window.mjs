@@ -1,4 +1,4 @@
-import { quietDayGroups, dayGroupKind } from '../../src/lib/busyness.mjs';
+import { quietDayGroups, busyDayGroups, dayGroupKind, resolveBusyness } from '../../src/lib/busyness.mjs';
 // The quiet-hours fact the itinerary writer is handed for each stop.
 //
 // It is a CLOSED-WORLD fact: the model is told to use nothing else, so whatever
@@ -76,4 +76,34 @@ export function quietWindowSummaryWithinHours(busyness, openingHours) {
     parts.push(label ? `${label} ${runs}` : runs);
   }
   return parts.length ? parts.join(' · ') : null;
+}
+
+// ── the guide writer's copy ──────────────────────────────────
+/** [10, 17] → "10am–11am and 5pm–6pm": the clock an English guide is written in. */
+export function hourRuns12(hours) {
+  const h12 = (h) => `${h % 12 || 12}${h % 24 < 12 ? 'am' : 'pm'}`;
+  return hourRuns24(hours)?.replace(/(\d+):00-(\d+):00/g, (_, a, b) => `${h12(+a)}–${h12(+b)}`) ?? null;
+}
+
+/**
+ * What a new guide is told about its crowds, every window with the days it is true on.
+ *
+ * generate.mjs used to cut the quiet hours by the union of the whole week's doors, so
+ * a museum open late on Thursday gave the writer "quietest weekday: 5pm–8pm", and the
+ * guide promised a calm evening on four days when the place is shut. The page's own
+ * crowd box, the pins and the itineraries were already right, because they read
+ * quietDayGroups(); eleven published guides were not (2026-12-27).
+ * @returns {{quietest?: string, busiestAtWeekends?: string} | null}
+ */
+export function crowdFactsForWriter(busyness, openingHours) {
+  if (!busyness) return null;
+  const say = (groups, field) => groups
+    .map((g) => [dayGroupLabel(g.days) ?? 'every day', hourRuns12(g[field])])
+    .filter(([, runs]) => runs).slice(0, 2).map((x) => x.join(' ')).join(' · ');
+  const weekend = ['Saturday', 'Sunday'];
+  const busy = (busyDayGroups(busyness, openingHours) ?? [{ days: weekend, busy: resolveBusyness(busyness).weekendBusy }])
+    .map((g) => ({ days: g.days.filter((d) => weekend.includes(d)), busy: g.busy })).filter((g) => g.days.length);
+  const quietest = say(quietDayGroups(busyness, openingHours), 'quiet');
+  const busiestAtWeekends = say(busy, 'busy');
+  return quietest || busiestAtWeekends ? { ...(quietest && { quietest }), ...(busiestAtWeekends && { busiestAtWeekends }) } : null;
 }
