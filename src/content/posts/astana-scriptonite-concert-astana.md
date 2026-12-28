@@ -17,13 +17,15 @@ eventPerformer:
   kind: person
 eventFactsAsked: true
 heroImage:
-  url: 'https://upload.wikimedia.org/wikipedia/commons/7/7e/Kazakhstan%2C_Aqmola%2C_Astana_-_Chubary_microdistrict_WMID8669636.jpg'
-  credit: 'Photo: jinx13 / Wikimedia Commons (CC BY-SA 3.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/d/d7/Scriptonite.jpg
+  credit: 'Photo: Live Stage (YouTube channel), A. Pesotsky / Wikimedia Commons (CC BY 3.0)'
   license: wikimedia
-  source: 'https://commons.wikimedia.org/wiki/File:Kazakhstan,_Aqmola,_Astana_-_Chubary_microdistrict_WMID8669636.jpg'
+  source: https://commons.wikimedia.org/wiki/File:Scriptonite.jpg
   focus:
-    x: 50
-    y: 50
+    x: 52
+    'y': 30
+    top: 10
+    bottom: 50
 gallery: []
 tags:
   - astana

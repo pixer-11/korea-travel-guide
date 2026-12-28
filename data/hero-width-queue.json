@@ -869,7 +869,6 @@
   "manila-jose-rizal-monument\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Jose_Rizal_National_Monument.jpg/3840px-Jose_Rizal_National_Monument.jpg": 3840,
   "mumbai-rameshwaram-cafe\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Rameshwaram_Cafe_Dosa.jpg/3840px-Rameshwaram_Cafe_Dosa.jpg": 3840,
   "ninh-binh-hoa-lu-ancient-capital\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Codohoalu2010k5.jpg/1920px-Codohoalu2010k5.jpg": 1920,
-  "mumbai-flint\u0001https://fastly.4sqi.net/img/general/original/20416737_YaUzzrUjbgoLpHsi10G8Lp3x2DUpyeiqXYZAg_QkwOM.jpg": 1440,
   "paris-danico\u0001https://fastly.4sqi.net/img/general/original/79897552_zPnBp7PcsUfoOBYUD0jaNJcjy7kM6b_P5uvGUAFZPqU.jpg": 1920,
   "phu-quoc-phu-quoc-prison-history-museum\u0001https://fastly.4sqi.net/img/general/original/18746189_RkiM85314AzfKqx9-UywnLmcPEy5Poue1tQ7Z0dvh3g.jpg": 1920,
   "samarkand-afrasiyab-museum\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Afrasiab_Museum_of_Samarkand.jpg/1920px-Afrasiab_Museum_of_Samarkand.jpg": 1920,
@@ -1333,7 +1332,6 @@
   "madrid-evanescence-madrid-2026\u0001https://upload.wikimedia.org/wikipedia/commons/b/bd/Evanescence_at_concert_in_San_Petersburg.jpg": 785,
   "mong-kok-lingnan-garden\u0001https://upload.wikimedia.org/wikipedia/commons/9/9d/Lai_Chi_Kok_Park%2C_Lingnan_Garden%2C_Chess_Board_%28Hong_Kong%29.jpg": 3474,
   "nashville-cheekwood\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/WTN_PeepHoles_082.JPG/1920px-WTN_PeepHoles_082.JPG": 1920,
-  "mumbai-ammakai\u0001https://fastly.4sqi.net/img/general/original/1378677409_AUi-I9rV9dyI9Y2my96KwLwOlZqHRKuR6SDIhQazcMY.jpg": 1920,
   "new-delhi-bwf-world-championships-2026\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/TOTAL_BWF_World_Champs_2015_Day_2_Lin_Dan.jpg/1920px-TOTAL_BWF_World_Champs_2015_Day_2_Lin_Dan.jpg": 1920,
   "nashville-two-rivers-mansion\u0001https://upload.wikimedia.org/wikipedia/commons/4/48/Two_Rivers_Mansion_%28Nashville%2C_Tennessee%29.JPG": 2771,
   "philadelphia-independence-hall\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Independence_Hall.jpg/1920px-Independence_Hall.jpg": 1920,
@@ -1350,7 +1348,6 @@
   "singapore-my-chemical-romance-reunion-tour\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/My_Chemical_Romance_%40_Wembley_Stadium%2C_11_July_2026_B-Stage_03.jpg/1920px-My_Chemical_Romance_%40_Wembley_Stadium%2C_11_July_2026_B-Stage_03.jpg": 1920,
   "sokcho-seoraksan-national-park\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Seoraksan_National_Park_panorama_7.jpg/1920px-Seoraksan_National_Park_panorama_7.jpg": 1920,
   "shanghai-rolex-shanghai-masters\u0001https://upload.wikimedia.org/wikipedia/commons/5/5c/Qizhong_Stadium.jpg": 1600,
-  "taipei-aufglet\u0001https://fastly.4sqi.net/img/general/original/583591750_SFRUlYL976Cowj0UsF51GSoiuasn3tsd7WASr__rmo0.jpg": 1920,
   "tokyo-samaa-samaa\u0001https://fastly.4sqi.net/img/general/original/37279248_cAjv8NlBXDk3Ix574gCnEx7-QWD_DdFWkZGidHzn6E4.jpg": 1440,
   "tokyo-zojo-ji\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Z%C5%8Dj%C5%8D-ji_20241021.jpg/1920px-Z%C5%8Dj%C5%8D-ji_20241021.jpg": 1920,
   "verona-castelvecchio-museum\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Verona%2C_castelvecchio%2C_museo_01.jpg/1920px-Verona%2C_castelvecchio%2C_museo_01.jpg": 1920,
@@ -4547,43 +4544,43 @@
  "queue": {
   "abu-dhabi-art-house-cafe": {
    "width": 1080,
-   "attempts": 21,
-   "nextTry": "2026-12-28",
+   "attempts": 22,
+   "nextTry": "2027-01-04",
    "flaggedAt": "2026-08-03",
    "lastResult": "no-wider"
   },
   "ajman-souryana-restaurant-and-cafe": {
    "width": 1100,
-   "attempts": 21,
-   "nextTry": "2026-12-28",
+   "attempts": 22,
+   "nextTry": "2027-01-04",
    "flaggedAt": "2026-08-03",
    "lastResult": "no-wider"
   },
   "hue-maison-trang": {
    "width": 1080,
-   "attempts": 21,
-   "nextTry": "2026-12-28",
+   "attempts": 22,
+   "nextTry": "2027-01-04",
    "flaggedAt": "2026-08-03",
    "lastResult": "no-wider"
   },
   "jeonju-jeonju-hanok-village-cafe-masirange": {
    "width": 1080,
-   "attempts": 21,
-   "nextTry": "2026-12-28",
+   "attempts": 22,
+   "nextTry": "2027-01-04",
    "flaggedAt": "2026-08-03",
    "lastResult": "no-wider"
   },
   "phuket-day-night-of-phuket": {
    "width": 1080,
-   "attempts": 21,
-   "nextTry": "2026-12-28",
+   "attempts": 22,
+   "nextTry": "2027-01-04",
    "flaggedAt": "2026-08-03",
    "lastResult": "no-wider"
   },
   "provence-lavender-sunflower-field": {
    "width": 1080,
-   "attempts": 21,
-   "nextTry": "2026-12-28",
+   "attempts": 22,
+   "nextTry": "2027-01-04",
    "flaggedAt": "2026-08-03",
    "lastResult": "no-wider"
   },
@@ -4596,8 +4593,8 @@
   },
   "el-nido-taraw-cliff": {
    "width": 960,
-   "attempts": 20,
-   "nextTry": "2026-12-28",
+   "attempts": 21,
+   "nextTry": "2027-01-04",
    "flaggedAt": "2026-08-10",
    "lastResult": "no-wider"
   },
@@ -5112,5 +5109,5 @@
    "flaggedAt": "2026-12-28"
   }
  },
- "updated": "2026-12-28T08:22:59.939Z"
+ "updated": "2026-12-28T19:37:14.009Z"
 }

@@ -2086,9 +2086,9 @@
  },
  "astana-scriptonite-concert-astana\u0001https://upload.wikimedia.org/wikipedia/commons/d/d7/Scriptonite.jpg": {
   "slug": "astana-scriptonite-concert-astana",
-  "verdict": "MISMATCH",
-  "reason": "patrol reject: Casual portrait, no concert context, can't verify performer",
-  "at": "2026-12-27T21:12:19.580Z"
+  "verdict": "MATCH",
+  "reason": "performer upgrade: Portrait of performer likely Scriptonite in casual setting",
+  "at": "2026-12-28T19:38:14.684Z"
  },
  "astana-the-shoreditch\u0001https://fastly.4sqi.net/img/general/original/20122717_d-rbj9hAK7zOYpF07LZRpQud444i3lrg7dnrQy1Yle8.jpg": {
   "slug": "astana-the-shoreditch",
