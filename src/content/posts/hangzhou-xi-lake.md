@@ -36,10 +36,10 @@ place:
 tags:
   - hangzhou
   - West Lake
-quickAnswer: West Lake (Xī Hú, sometimes transliterated "Xi Lake") is Hangzhou's freshwater centerpiece and a UNESCO World Heritage Site, best explored on foot or bike along its 15km shoreline path, or by boat to the islands in the middle. Give it a half-day minimum, a full day if you want to circle the whole lake and climb one of the surrounding hills; go at sunrise or just before sunset to avoid the biggest tour crowds. Entry to the lakeside parks and causeways is free. You only pay for boat rides, specific gardens like Lingyin Temple, or bike rental.
+quickAnswer: West Lake (Xī Hú, sometimes transliterated "Xi Lake") is Hangzhou's freshwater centerpiece and a UNESCO World Heritage Site, best explored on foot or bike along its 15km shoreline path, or by boat to the islands in the middle. Give it a half-day minimum, a full day if you want to circle the whole lake and climb one of the surrounding hills; go at sunrise or just before sunset to avoid the biggest tour crowds. Entry to the lakeside parks and causeways is free. You only pay for boat rides, a few sights such as Leifeng Pagoda, or bike rental.
 faq:
   - q: Is there an entrance fee for West Lake?
-    a: No, the lakeside parks, causeways, and paths are free and open to the public. You only pay for specific attractions like boat rides to the islands, Leifeng Pagoda, or Lingyin Temple, plus bike rentals.
+    a: No, the lakeside parks, causeways, and paths are free and open to the public. You only pay for boat rides to the islands, a few sights such as Leifeng Pagoda, and bike rentals. Lingyin Temple has been free since December 2025, but you have to book it by the day before.
   - q: How do I get to West Lake from Hangzhou East Railway Station?
     a: Take Metro Line 1 straight to Longxiangqiao station and walk a few minutes west to the lake's eastern shore, or take a taxi/rideshare directly — about 25-30 minutes depending on traffic.
   - q: How much time should I budget?
@@ -50,7 +50,7 @@ faq:
     a: Look for West Lake vinegar fish and beggar's chicken at restaurants along Hubin Road, and sample fresh longjing green tea, grown in the nearby hills, at tea houses around Meijiawu village.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go

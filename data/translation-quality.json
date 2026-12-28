@@ -1624,11 +1624,11 @@
   "at": "2026-08-16T11:03:44.846Z"
  },
  "es/chengdu-chengdu-museum": {
-  "hash": "a8454b191d6b",
+  "hash": "11aceef4dc1d",
   "score": 1,
   "registerBreak": false,
-  "worst": "lo bastante cerca de una talla en piedra de la dinastía Han como para distinguir las marcas",
-  "at": "2026-08-15T10:38:29.658Z"
+  "worst": "",
+  "at": "2026-12-28T07:51:21.174Z"
  },
  "es/chengdu-chengdu-research-base-of-giant-panda-breeding": {
   "hash": "19b6519a0591",
@@ -2639,18 +2639,18 @@
   "at": "2026-08-15T03:21:18.000Z"
  },
  "es/hangzhou-lingyin-temple": {
-  "hash": "ac5f139a8ee0",
+  "hash": "668e366556c1",
   "score": 1,
   "registerBreak": false,
-  "worst": "El complejo se ha incendiado y ha sido reconstruido más de una docena de veces a lo largo de los siglos",
-  "at": "2026-08-15T03:21:17.058Z"
+  "worst": "",
+  "at": "2026-12-28T07:51:21.174Z"
  },
  "es/hangzhou-xi-lake": {
-  "hash": "bd41c428cffc",
+  "hash": "0f9af89a4008",
   "score": 1,
   "registerBreak": false,
-  "worst": "Los locales lo valoran muy bien (4,7 estrellas en más de 1.100 reseñas), no por un monum",
-  "at": "2026-08-15T03:21:29.204Z"
+  "worst": "",
+  "at": "2026-12-28T07:51:21.174Z"
  },
  "es/hangzhou-xixi-national-wetland-park": {
   "hash": "e1d2fb4e9ba1",
@@ -6811,11 +6811,11 @@
   "at": "2026-08-15T03:38:09.186Z"
  },
  "es/taiyuan-shanxi-museum": {
-  "hash": "5eb3863396bd",
+  "hash": "0a90a2aa6feb",
   "score": 1,
   "registerBreak": false,
-  "worst": "no sentirte arreado por un recorrido fijo.",
-  "at": "2026-08-15T03:38:10.905Z"
+  "worst": "",
+  "at": "2026-12-28T07:51:21.174Z"
  },
  "es/taroko-gorge-silks-place-taroko": {
   "hash": "de682f66dd6a",
@@ -8897,11 +8897,11 @@
   "at": "2026-08-16T11:02:49.340Z"
  },
  "ja/chengdu-chengdu-museum": {
-  "hash": "e80f72919f2c",
+  "hash": "d48b97cb31da",
   "score": 1,
   "registerBreak": false,
-  "worst": "金沙遺跡博物館やパンダ基地のような団体観光客の波は、成都博物館にはありません。",
-  "at": "2026-08-15T10:35:57.594Z"
+  "worst": "",
+  "at": "2026-12-28T07:51:21.174Z"
  },
  "ja/chengdu-chengdu-research-base-of-giant-panda-breeding": {
   "hash": "bf575dce81c9",
@@ -9884,18 +9884,18 @@
   "at": "2026-08-15T02:52:10.220Z"
  },
  "ja/hangzhou-lingyin-temple": {
-  "hash": "464688651dc1",
+  "hash": "e7d8fd7b63d9",
   "score": 1,
   "registerBreak": false,
-  "worst": "その重要性に対して今なお驚くほど訪問者が少ないのがこの寺院の魅力であり、急ぐ必要はありません。",
-  "at": "2026-08-15T02:52:13.759Z"
+  "worst": "",
+  "at": "2026-12-28T07:51:21.174Z"
  },
  "ja/hangzhou-xi-lake": {
-  "hash": "87ab45a74d08",
+  "hash": "acf515c69f39",
   "score": 1,
   "registerBreak": false,
-  "worst": "地元の人々からの評価も高く(1,100件以上のレビューで星4.7)、それは特定の一つの名所によるものではなく",
-  "at": "2026-08-15T02:52:12.433Z"
+  "worst": "",
+  "at": "2026-12-28T07:51:21.174Z"
  },
  "ja/hangzhou-xixi-national-wetland-park": {
   "hash": "3ad118530c42",
@@ -13874,11 +13874,11 @@
   "at": "2026-08-15T03:10:34.757Z"
  },
  "ja/taiyuan-shanxi-museum": {
-  "hash": "359c28ec640d",
+  "hash": "7829ad14d0d4",
   "score": 1,
   "registerBreak": false,
-  "worst": "兵馬俑のような山西を代表する観光地と違い、まだあまり知られていないため、人混みのピークに合わせて訪問時間を調整する必要はありません。",
-  "at": "2026-08-15T03:10:34.364Z"
+  "worst": "",
+  "at": "2026-12-28T07:51:21.174Z"
  },
  "ja/taroko-gorge-silks-place-taroko": {
   "hash": "a53708c51049",
@@ -16191,11 +16191,11 @@
   "at": "2026-09-21T08:02:15.549Z"
  },
  "ko/chengdu-chengdu-museum": {
-  "hash": "45f974403e18",
+  "hash": "671b687ad4d0",
   "score": 1,
   "registerBreak": false,
-  "worst": "많은 방문객들이 저지르는 실수는 판다기지 가기 전 잠깐 들르는 곳 정도로 여기고 20분 만에 서둘러 훑고 지나가는 것입니다.",
-  "at": "2026-09-21T08:02:13.523Z"
+  "worst": "",
+  "at": "2026-12-28T07:51:21.174Z"
  },
  "ko/chengdu-chengdu-research-base-of-giant-panda-breeding": {
   "hash": "8743a643e09d",
@@ -17157,18 +17157,18 @@
   "at": "2026-10-12T07:11:50.784Z"
  },
  "ko/hangzhou-lingyin-temple": {
-  "hash": "416279fb3a78",
+  "hash": "ce375ff2470d",
   "score": 1,
   "registerBreak": false,
-  "worst": "대신 지금 눈앞에 있는 것은 살아 숨 쉬는 현장이다 — 실제로 운영되는 수도원이자 활발한 순례지, 그리고 노천 석조 박물관이 한데 어우러진 곳이다.",
-  "at": "2026-10-12T07:11:52.262Z"
+  "worst": "",
+  "at": "2026-12-28T07:51:21.174Z"
  },
  "ko/hangzhou-xi-lake": {
-  "hash": "c7db45ddaf56",
+  "hash": "88cb1e759281",
   "score": 1,
   "registerBreak": false,
-  "worst": "근처 페이라이봉(飛来峰, Feilai Peak)의 석굴 조각까지 포함해 그것만으로도 1~2시간을 들일 가치가 있다.",
-  "at": "2026-10-12T07:11:52.257Z"
+  "worst": "",
+  "at": "2026-12-28T07:51:21.174Z"
  },
  "ko/hangzhou-xixi-national-wetland-park": {
   "hash": "6ebfb121fcbe",
@@ -20979,11 +20979,11 @@
   "at": "2026-08-15T02:40:23.275Z"
  },
  "ko/taiyuan-shanxi-museum": {
-  "hash": "56d13926c8f9",
+  "hash": "415a4c4f9849",
   "score": 1,
   "registerBreak": false,
-  "worst": "이런 중국의 국립 박물관 입장료는 보통 무료이거나 매우 저렴하지만, 도착 시 최신 티켓 발권 정책을 반드시 확인하세요.",
-  "at": "2026-08-15T02:39:57.980Z"
+  "worst": "",
+  "at": "2026-12-28T07:51:21.174Z"
  },
  "ko/taroko-gorge-silks-place-taroko": {
   "hash": "6a7a51c7dae1",
@@ -22946,11 +22946,11 @@
   "at": "2026-08-16T11:04:59.049Z"
  },
  "zh/chengdu-chengdu-museum": {
-  "hash": "2523d671578a",
+  "hash": "dc2a30d75201",
   "score": 1,
   "registerBreak": false,
-  "worst": "由于这里很少拥挤，在成都炎热的午后，如果想找个既能吹空调又不用人挤人的去处，这里也是个舒服的选择。",
-  "at": "2026-08-15T10:42:46.946Z"
+  "worst": "",
+  "at": "2026-12-28T07:51:21.174Z"
  },
  "zh/chengdu-chengdu-research-base-of-giant-panda-breeding": {
   "hash": "ae07fffc5f79",
@@ -23842,18 +23842,18 @@
   "at": "2026-08-15T03:52:33.215Z"
  },
  "zh/hangzhou-lingyin-temple": {
-  "hash": "3df92e55742d",
+  "hash": "4316e8408eaf",
   "score": 1,
   "registerBreak": false,
-  "worst": "很多人甚至没意识到自己错过了什么",
-  "at": "2026-08-15T06:50:58.764Z"
+  "worst": "",
+  "at": "2026-12-28T07:51:21.174Z"
  },
  "zh/hangzhou-xi-lake": {
-  "hash": "504eff16f6cb",
+  "hash": "bd71ca9d51a6",
   "score": 1,
   "registerBreak": false,
-  "worst": "当地人给西湖打出很高的评分（超过1100条评价，平均4.7星），这份评价并非源于某一处单一景观",
-  "at": "2026-08-15T06:51:02.086Z"
+  "worst": "",
+  "at": "2026-12-28T07:51:21.174Z"
  },
  "zh/hangzhou-xixi-national-wetland-park": {
   "hash": "0f2bbc4587a4",
@@ -27713,11 +27713,11 @@
   "at": "2026-08-15T09:26:09.718Z"
  },
  "zh/taiyuan-shanxi-museum": {
-  "hash": "02953cd209ca",
+  "hash": "786361c18d90",
   "score": 1,
   "registerBreak": false,
-  "worst": "这其实是个失误,因为这座省会城市藏有中国最被低估的收藏之一",
-  "at": "2026-08-15T04:17:34.143Z"
+  "worst": "",
+  "at": "2026-12-28T07:51:21.174Z"
  },
  "zh/taroko-gorge-silks-place-taroko": {
   "hash": "b1d1ea008974",

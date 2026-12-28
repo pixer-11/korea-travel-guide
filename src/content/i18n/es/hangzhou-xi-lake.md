@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: hangzhou-xi-lake
-srcHash: '674485c3f979'
+srcHash: 'f87b2a7f5c69'
 title: 'Lago Xi: Guía de viaje de Hangzhou'
 description: El Lago del Oeste (Xī Hú, a veces transliterado como "Xi Lake") es el corazón de agua dulce de Hangzhou y Patrimonio de la Humanidad por la UNESCO, ideal para explorar a pie o en bicicleta.
-quickAnswer: 'El Lago del Oeste (Xī Hú, a veces transliterado como "Xi Lake") es el corazón de agua dulce de Hangzhou y Patrimonio de la Humanidad por la UNESCO, ideal para explorar a pie o en bicicleta por su sendero costero de 15 km, o en barco hasta las islas del centro. Dedícale al menos medio día, o un día completo si quieres rodear todo el lago y subir a una de las colinas cercanas; ve al amanecer o justo antes del atardecer para evitar las multitudes de turistas más numerosas. La entrada a los parques junto al lago y a las calzadas es gratuita: solo se paga por los paseos en barco, jardines específicos como el Templo Lingyin, o el alquiler de bicicletas.'
+quickAnswer: 'El Lago del Oeste (Xī Hú, a veces transliterado como "Xi Lake") es el corazón de agua dulce de Hangzhou y Patrimonio de la Humanidad por la UNESCO, ideal para explorar a pie o en bicicleta por su sendero costero de 15 km, o en barco hasta las islas del centro. Dedícale al menos medio día, o un día completo si quieres rodear todo el lago y subir a una de las colinas cercanas; ve al amanecer o justo antes del atardecer para evitar las multitudes de turistas más numerosas. La entrada a los parques junto al lago y a las calzadas es gratuita: solo se paga por los paseos en barco, algunos lugares como la Pagoda Leifeng, o el alquiler de bicicletas.'
 faq:
   - q: ¿Hay que pagar entrada para visitar el Lago del Oeste?
-    a: 'No: los parques junto al lago, las calzadas y los senderos son gratuitos y de acceso público. Solo se paga por atracciones específicas como los paseos en barco a las islas, la Pagoda Leifeng o el Templo Lingyin, además del alquiler de bicicletas.'
+    a: 'No: los parques junto al lago, las calzadas y los senderos son gratuitos y de acceso público. Solo se paga por los paseos en barco a las islas, algunos lugares como la Pagoda Leifeng y el alquiler de bicicletas. El Templo Lingyin es gratuito desde diciembre de 2025, pero hay que reservarlo como muy tarde el día anterior.'
   - q: ¿Cómo llego al Lago del Oeste desde la estación de tren de Hangzhou East?
     a: 'Toma la Línea 1 del metro directamente hasta la estación Longxiangqiao y camina unos minutos hacia el oeste hasta la orilla oriental del lago, o toma un taxi/rideshare directamente: unos 25-30 minutos según el tráfico.'
   - q: ¿Cuánto tiempo debo reservar para la visita?

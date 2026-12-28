@@ -1,55 +1,70 @@
 ---
 lang: es
 slug: hangzhou-lingyin-temple
-srcHash: '9d53bbd50d29'
+srcHash: '36de5f4a6cc4'
 title: 'Templo Lingyin: Guía de viaje de Hangzhou'
-description: El templo Lingyin, escondido en las colinas boscosas al oeste del Lago del Oeste, es el templo budista más antiguo de Hangzhou, fundado en el año 328 d.C.
-quickAnswer: 'El templo Lingyin, escondido en las colinas boscosas al oeste del Lago del Oeste (West Lake), es el templo budista más antiguo de Hangzhou, fundado en el año 328 d.C. Resérvale medio día: recorre primero las tallas de piedra caliza del cañón de Feilai Feng, luego pasa a los salones del templo y termina en el Salón del Buda de la Medicina, en la ladera. Ve una mañana entre semana si puedes: sigue siendo agradablemente tranquilo en comparación con el propio lago.'
+description: El templo Lingyin y las tallas de Feilai Feng son gratuitos, pero hay que reservar antes del día de la visita y de día los taxis no llegan a la puerta.
+quickAnswer: El templo Lingyin es el templo budista más antiguo de Hangzhou, fundado en el año 328 en un valle boscoso al oeste del Lago del Oeste. Es gratuito, igual que las tallas de Feilai Feng que hay a la entrada, pero no se puede llegar sin más. Reserve turno de mañana o de tarde, como muy tarde el día anterior, en el miniprograma 杭州灵隐飞来峰 de WeChat o Alipay, y lleve el pasaporte con el que reservó. Abre todos los días de 7:30 a 17:30, con última entrada a las 17:00. Vaya en metro y autobús, porque de 8:00 a 17:00 los taxis tienen que parar fuera de la zona. Calcule de dos a tres horas.
 faq:
-  - q: ¿Cómo llego al templo Lingyin desde el Lago del Oeste?
-    a: Son unos 20 minutos en taxi o servicio de transporte privado desde la orilla principal del Lago del Oeste, o puedes tomar los autobuses Y1, Y2 o 807. No hay estación de metro directa, así que calcula entre 30 y 40 minutos por trayecto.
-  - q: ¿Cuánto tiempo debería dedicarle?
-    a: Calcula entre dos y tres horas para ver tanto las tallas de roca de Feilai Feng como los salones principales del templo sin apuros, incluyendo la subida al Salón del Buda de la Medicina.
-  - q: ¿Cuál es el mejor momento para visitarlo y evitar multitudes?
-    a: Ve un día entre semana, justo a la hora de apertura por la mañana. Ya es más tranquilo que las principales atracciones del Lago del Oeste, pero las primeras horas evitan tanto los grupos turísticos como el humo más denso de incienso.
-  - q: ¿Feilai Feng forma parte de la misma visita?
-    a: 'Sí: el cañón de piedra caliza tallada de Feilai Feng se encuentra justo en la entrada del recinto del templo y vale la pena verlo antes de entrar en los salones.'
-  - q: ¿Qué más hay cerca?
-    a: La orilla occidental del Lago del Oeste, con lugares como la Calzada Su (Su Causeway) y el Templo de Yue Fei, está a un corto trayecto en taxi y combina de forma natural con una visita matutina al templo Lingyin.
+  - q: ¿Hay que reservar para visitar el templo Lingyin?
+    a: Sí. Cada visitante necesita una reserva gratuita a su nombre, que se hace en el miniprograma 杭州灵隐飞来峰 (Hangzhou Lingyin Feilai Peak) de WeChat o Alipay. Las plazas nuevas salen a las 8:00, con siete días de antelación, y se puede reservar hasta el día anterior. No hay reservas para el mismo día ni registro en la puerta. Si su fecha está completa, apúntese a la lista de espera en el mismo miniprograma antes de las 20:00 de la víspera.
+  - q: ¿Se puede reservar con un pasaporte extranjero?
+    a: Sí, el pasaporte es uno de los documentos aceptados. Lleve el original, porque lo comprueban en la entrada. Con un número de teléfono se puede reservar para un máximo de cinco personas por turno, y los niños de 14 años o menos van en la reserva de un adulto.
+  - q: ¿Cómo se llega al templo Lingyin?
+    a: El metro no llega, así que el último tramo es en autobús. Tome la línea 3 o la 10 hasta Huanglong Sports Center, salga por la C y cambie al autobús 278M. Desde la estación de Chengzhan, en las líneas 1 y 5, salga por la A y tome el autobús 7 hasta Lingyin. Si va en taxi entre las 8:00 y las 17:00, tendrá que bajarse en el 608 de Xixi Road o en la parada de Xiaoyawu y seguir en un autobús lanzadera.
+  - q: ¿Cuánto cuesta la entrada?
+    a: Nada. Desde el 1 de diciembre de 2025, la zona de Feilai Feng y los templos que hay dentro son gratuitos. En la puerta del templo también reparten gratis tres varillas de incienso.
+  - q: ¿Cuánto dura la visita?
+    a: De dos a tres horas para las tallas y los salones principales, y más si sigue hasta los templos Yongfu y Taoguang. Con cada documento solo se puede entrar una vez al día, así que véalo todo antes de salir.
 ---
 
-## Por qué ir
+## Un templo y el pico que llegó volando
 
-La mayoría de los visitantes de Hangzhou dedican su tiempo a las calzadas y pabellones del Lago del Oeste, lo que hace que el valle boscoso justo al oeste quede fuera del radar de quienes nunca se dan cuenta de lo que se están perdiendo. El templo Lingyin —cuyo nombre se traduce aproximadamente como "Templo del Retiro del Alma"— fue fundado en el año 328 d.C. por un monje indio llamado Huili, quien, según se cuenta, al mirar el pico de piedra caliza cercano declaró que se trataba de un espíritu que había volado hasta allí desde la India.
+En este valle hay dos cosas que ver. A un lado del arroyo está Feilai Feng, "el pico que llegó volando", una colina caliza de 168 metros con figuras budistas talladas en cuevas y paredes. Al otro está Lingyin, un monasterio en activo cuyos salones suben por la ladera uno detrás de otro.
 
-Ese pico, Feilai Feng ("Pico que Voló desde Lejos"), está hoy cubierto de tallas de roca budistas y taoístas que datan de los siglos X al XIV, y es lo primero que se atraviesa incluso antes de llegar a las puertas del templo.
+La leyenda une los dos lugares. Un monje indio llamado Huili pasó por aquí en el año 328, reconoció en la colina un pequeño pico de su tierra y se preguntó cuándo había llegado volando. Al pie levantó su templo. Desde entonces lo han destruido y reconstruido muchas veces.
 
-El complejo se ha incendiado y ha sido reconstruido más de una docena de veces a lo largo de los siglos —guerras, incendios, la Revolución Cultural—, así que casi nada de lo que se ve hoy es original. Lo que se contempla en cambio es un lugar vivo: un monasterio en funcionamiento, un destino de peregrinación activo y un museo al aire libre de tallado en piedra, todo a la vez.
+No es un rincón escondido. En el primer año sin entrada de pago vinieron más de 11 millones de personas. Los turnos reparten la afluencia, pero cuente con tener compañía.
 
-## Cómo llegar
+## Cómo funciona la reserva
 
-El templo Lingyin se encuentra en el extremo occidental del distrito de Xihu (Lago del Oeste) de Hangzhou, a unos 20 minutos en taxi o servicio de transporte privado desde la orilla principal del lago, o bien un trayecto en autobús más largo pero manejable: las rutas Y1, Y2 y 807 paran todas cerca de la entrada del templo. No hay una estación de metro directamente en el lugar, lo cual es en parte la razón por la que se mantiene más tranquilo que el propio lago; la mayoría de la gente no se molesta en hacer el viaje.
+- **Dónde**: solo en el miniprograma 杭州灵隐飞来峰, en WeChat o Alipay
+- **Cuándo**: a las 8:00 salen las plazas para el mismo día de la semana siguiente, y se cierra el día anterior
+- **Turno de mañana**: de 7:30 a 12:00, con entrada como muy tarde a las 13:00
+- **Turno de tarde**: de 12:00 a 17:00, aunque se puede entrar desde las 11:00
+- **¿Completo?** Apúntese a la lista de espera antes de las 20:00 de la víspera. Las plazas se dan por orden de inscripción
+- **¿Cambio de planes?** Cancele. A quien no se presenta le pueden bloquear las reservas durante un tiempo
 
-Si vienes desde el centro de Hangzhou, calcula entre 30 y 40 minutos por trayecto y trátalo como una excursión de medio día en lugar de una parada rápida.
+Los festivos pueden llenarse por completo, así que reserve en cuanto se abran.
 
-## Qué ver y hacer
+## Cómo llegar sin rodeos
 
-Empieza por Feilai Feng antes que por el templo propiamente dicho: está incluido dentro del mismo recinto y es fácil pasarlo por alto si vas con prisa. El fondo del cañón está a la sombra, húmedo y fresco incluso en verano, con un arroyo que corre junto al sendero, y la pared rocosa está salpicada de cientos de figuras talladas, siendo la más fotografiada un Buda Maitreya gordo y risueño cerca de la entrada, cuya piedra está desgastada y pulida por siglos de manos que la han tocado.
+La propia ciudad recomienda metro y autobús:
 
-Dentro del templo mismo, el Salón de los Reyes Celestiales y el Gran Salón (Salón Mahavira) albergan imponentes estatuas doradas de Buda —el Sakyamuni sentado en el salón principal es una de las estatuas de Buda sentado más grandes talladas a partir de un solo núcleo de madera de alcanforero en China, reconstruida en la década de 1950 tras la pérdida de versiones anteriores—.
+- **Huanglong Sports Center** (líneas 3 y 10), salida C: autobús 278M hasta el 32 de Lingyin Road
+- **Chengzhan** (líneas 1 y 5), salida A: autobús 7 hasta la terminal de Lingyin
+- **Wulian** (línea 19), salida D: autobús 319M, cómodo desde el aeropuerto y la estación Hangzhou Este
 
-Sube los escalones de piedra detrás de los salones principales hasta el Salón del Buda de la Medicina, donde las multitudes se reducen notablemente y se obtiene una vista de vuelta hacia los tejados del templo y el dosel arbóreo. Reserva entre dos y tres horas en total si quieres ver tanto las tallas como los salones sin prisas.
+El taxi solo sirve antes de las 8:00 o después de las 17:00. Entre esas horas, ni taxis ni coches de aplicación pueden entrar en la zona del templo, sea el día que sea. Le dejan en el 608 de Xixi Road o en la parada de Xiaoyawu, donde sale una lanzadera cada 10 o 15 minutos. A la vuelta, salga primero de la zona en autobús y pida el coche desde allí.
 
-## Cuándo ir
+## Un paseo por el valle
 
-La mañana temprano, justo después de la apertura, es el momento más tranquilo: el incienso aún no se ha espesado en una neblina y los grupos turísticos todavía no han llegado. Los días entre semana son notablemente más tranquilos que los fines de semana, y el templo se llena de verdad en torno al Año Nuevo Chino y otras fechas importantes de festivales budistas, cuando los fieles locales acuden a quemar incienso y rezar.
+El camino desde la entrada sigue el arroyo, con las tallas en la roca de enfrente. Hay más de 400, del siglo X a la dinastía Ming, la mayoría de las épocas Song y Yuan. La que todo el mundo fotografía es el Maitreya sonriente, rodeado de dieciocho arhats. Entre también en las cuevas, porque hay figuras en las paredes.
 
-La primavera y el otoño ofrecen el clima más agradable para caminar por el cañón de Feilai Feng, que tiene poca sombra en algunos tramos a pesar del dosel arbóreo.
+Después cruce al templo y suba por los salones en orden:
 
-## Cómo visitarlo como un local
+- **Salón de los Reyes Celestiales**, el primer edificio
+- **Gran Salón**, de 33,6 metros de altura. El Buda sentado del interior está montado con 24 bloques de madera de alcanfor y mide 24,8 metros con la base
+- **Salón del Buda de la Medicina**, reconstruido en 1993
+- **Salón de los Quinientos Arhats**, al oeste del Gran Salón
 
-Compra tu entrada en la taquilla o a través del mini-programa oficial de WeChat, en lugar de a los vendedores ambulantes cerca del estacionamiento: la estructura de precios aquí ha cambiado a lo largo de los años (a veces la entrada al recinto de Feilai Feng y al templo propiamente dicho se cobra por separado), así que confirma el precio actual en la puerta en lugar de confiar en lo que diga un blog.
+Las dos pagodas de piedra que hay delante del Gran Salón llevan ahí desde el año 960.
 
-Lleva tus propias varillas de incienso o compra las sencillas y sueltas que se venden cerca de la entrada: los manojos decorativos de gran tamaño que ofrecen a los turistas están sobrevalorados y son innecesarios, ya que tradicionalmente tres varillas finas bastan para una ofrenda respetuosa. Tomar fotografías está permitido en el exterior, pero suele estar restringido dentro de los salones principales, así que fíjate en los carteles en lugar de dar por sentado que se puede.
+Los templos Yongfu y Taoguang, valle arriba, entran en la misma reserva.
 
-Como se trata de un monasterio en funcionamiento, mantén la voz baja cerca de los salones y hazte a un lado ante los fieles que realmente están allí para rezar, no para hacer turismo. El templo sigue estando agradablemente poco visitado en relación con su importancia, así que no hace falta apresurarse: la calma es parte de lo que hace que valga la pena el viaje desde el lago.
+## En el templo
+
+- Entre semana, las 7:30, cuando se abre la puerta, suele ser la hora más tranquila
+- No hace falta comprar incienso fuera, porque en la puerta del templo dan tres varillas a cada visitante
+- Baje la voz cerca de los salones y no fotografíe a quien reza. Dentro de los salones no suele estar permitido hacer fotos
+- El centro de visitantes de la entrada guarda equipaje

@@ -5551,9 +5551,9 @@
   "result": null
  },
  "chengdu-chengdu-museum": {
-  "bodyHash": "18a68ce187dd",
+  "bodyHash": "c559c8d9f5c4",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-09-19T20:59:28.208Z",
+  "at": "2026-12-28T07:51:21.174Z",
   "result": null
  },
  "bukit-timah-bukit-timah-nature-reserve-visitor-centre": {
@@ -31639,9 +31639,9 @@
   "result": null
  },
  "taiyuan-shanxi-museum": {
-  "bodyHash": "5d604f0bb004",
+  "bodyHash": "f194a4bcd62d",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-05T18:39:53.004Z",
+  "at": "2026-12-28T07:51:21.174Z",
   "result": null
  },
  "lyon-cafe-joyeux": {
@@ -31743,20 +31743,10 @@
   }
  },
  "hangzhou-lingyin-temple": {
-  "bodyHash": "709dc24aa081",
+  "bodyHash": "3927612b355b",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-05T18:39:53.005Z",
-  "result": {
-   "slug": "hangzhou-lingyin-temple",
-   "category": "hidden-gem",
-   "region": "Hangzhou",
-   "prose": [
-    {
-     "type": "broken-markdown",
-     "quote": "(pricing structures here have changed over the years (entry to the Feilai Feng grounds and the temple itself are sometimes ticketed separately), so confirm current admission at the gate rather than relying on what a blog told you. Bring your own incense sticks or buy the plain, unbundled ones sold near the entrance)"
-    }
-   ]
-  }
+  "at": "2026-12-28T07:51:21.174Z",
+  "result": null
  },
  "paris-louvre-museum": {
   "bodyHash": "e3f0a1d5b306",
@@ -41143,6 +41133,12 @@
   "bodyHash": "3f6b932fac2d",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-28T07:29:14.683Z",
+  "result": null
+ },
+ "hangzhou-xi-lake": {
+  "bodyHash": "2dc0896bb060",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-28T07:51:21.174Z",
   "result": null
  }
 }
