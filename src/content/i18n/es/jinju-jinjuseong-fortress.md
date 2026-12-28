@@ -1,21 +1,21 @@
 ---
 lang: es
 slug: jinju-jinjuseong-fortress
-srcHash: 'e4c6baf7bc80'
+srcHash: 'cb761d05f185'
 title: 'Fortaleza de Jinjuseong: Guía de viaje de Jinju (4,5★)'
-description: 'La Fortaleza de Jinjuseong es el castillo amurallado de piedra a orillas del río en Jinju, abierto todos los días de 9:00 a 18:00, sede del Museo Nacional de Jinju, el pabellón Chokseongnu y vistas al río Namgang. 4,5★ (4.185 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: La Fortaleza de Jinjuseong es el castillo amurallado de piedra a orillas del río en Jinju, abierto todos los días de 9:00 a 18:00, sede del Museo Nacional de Jinju, el pabellón Chokseongnu y vistas al río Namgang. Calcula entre 1,5 y 2 horas, lleva calzado adecuado para caminar sobre la muralla y, si vas un fin de semana, llega justo a las 9:00, ya que el flujo de visitantes aumenta rápidamente después de las 11:00. Entre semana, todo el horario de 9:00 a 18:00 se mantiene tranquilo sin problemas.
+description: 'La Fortaleza de Jinjuseong es el castillo amurallado de piedra a orillas del río en Jinju, abierto todos los días (con entrada de pago de 9:00 a 18:00), sede del Museo Nacional de Jinju, el pabellón Chokseongnu y vistas al río Namgang. 4,5★ (4.185 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: La Fortaleza de Jinjuseong es el castillo amurallado de piedra a orillas del río en Jinju, abierto todos los días (con entrada de pago de 9:00 a 18:00), sede del Museo Nacional de Jinju, el pabellón Chokseongnu y vistas al río Namgang. Calcula entre 1,5 y 2 horas, lleva calzado adecuado para caminar sobre la muralla y, si vas un fin de semana, llega justo a las 9:00, ya que el flujo de visitantes aumenta rápidamente después de las 11:00. Entre semana, todo el horario de 9:00 a 18:00 se mantiene tranquilo sin problemas.
 faq:
   - q: ¿Cuánto tiempo debería dedicar a la Fortaleza de Jinjuseong?
     a: Calcula entre 1,5 y 2 horas para recorrer la muralla, el pabellón Chokseongnu y el museo; añade más tiempo si quieres relajarte junto al río o asistir a algún evento.
   - q: ¿Cuál es el horario de apertura?
-    a: La fortaleza está abierta todos los días de 9:00 a 18:00, sin día de cierre semanal.
+    a: El horario de pago es de 9:00 a 18:00 todos los días, sin día de cierre semanal. Las puertas abren de 5:00 a 23:00 entre marzo y octubre y de 5:00 a 22:00 entre noviembre y febrero, y fuera del horario de pago la entrada es gratuita.
   - q: ¿Cuándo es el momento más tranquilo para visitarla?
-    a: Entre semana está tranquila durante todo el horario de 9:00 a 18:00. Los fines de semana, ve justo a las 9:00, ya que los datos muestran que las multitudes aumentan notablemente entre las 11:00 y el cierre.
+    a: Entre semana está tranquila durante todo el horario de 9:00 a 18:00. Los fines de semana, ve justo a las 9:00, ya que la afluencia aumenta notablemente entre las 11:00 y las 18:00.
   - q: ¿Cómo se llega a la Fortaleza de Jinjuseong?
     a: Desde la Terminal de Autobuses Interurbanos de Jinju (Jinju Intercity Bus Terminal) o la Estación de Jinju (Jinju Station), toma un autobús local o un taxi hasta 626 Namgang-ro, en la orilla norte del río Namgang; son aproximadamente 15–20 minutos a pie desde la zona de la terminal.
   - q: ¿Hay tarifa de entrada?
-    a: Normalmente hay una tarifa de entrada modesta que se paga en la puerta en efectivo o con tarjeta; conviene confirmar el precio actual in situ, ya que puede cambiar.
+    a: Normalmente se cobra una entrada modesta entre las 9:00 y las 18:00, que se paga en la puerta en efectivo o con tarjeta. La ciudad de Jinju la ha suprimido hasta el 9 de febrero de 2027. Fuera de ese horario la entrada siempre es gratuita.
 ---
 
 Subes desde el camino junto al río y lo primero que ves es piedra: gris, desgastada, apilada en largas hileras curvas que siguen el recodo natural del río Namgang en lugar de contrariarlo. Esa es la señal de que esta muralla es antigua y ha sido reconstruida muchas veces: 1.760 metros de ella, trazando el perímetro medieval original, con la ciudad moderna bullendo a un lado y el agua verde y lenta al otro.
@@ -44,7 +44,7 @@ El Museo Nacional de Jinju, dentro del recinto, ofrece exposiciones sobre la Gue
 
 ## Cuándo ir
 
-La fortaleza mantiene el mismo horario todos los días de la semana, pero el museo que hay en su interior cierra los lunes. Entre semana está tranquila durante todo el horario de apertura: puedes presentarte en cualquier momento entre las 9:00 y las 18:00 y esperar espacio de sobra. Los fines de semana son otra historia: el tramo tranquilo es temprano, de 9:00 a 10:00, antes de que la afluencia aumente con fuerza a partir de las 11:00 y hasta el cierre. Si un fin de semana es tu única opción, llega a la apertura.
+La fortaleza cobra entrada de 9:00 a 18:00 todos los días de la semana, pero el museo que hay en su interior cierra los lunes. Las puertas abren a las 5:00 y cierran a las 23:00 entre marzo y octubre o a las 22:00 entre noviembre y febrero, así que temprano o por la noche se puede recorrer la muralla gratis. Entre semana está tranquila durante todo el horario de pago: puedes presentarte en cualquier momento entre las 9:00 y las 18:00 y esperar espacio de sobra. Los fines de semana son otra historia: el tramo tranquilo es temprano, de 9:00 a 10:00, antes de que la afluencia aumente con fuerza a partir de las 11:00 y hasta las 18:00. Si un fin de semana es tu única opción, llega antes de las 9:00.
 
 ## Cómo visitarla como un local
 

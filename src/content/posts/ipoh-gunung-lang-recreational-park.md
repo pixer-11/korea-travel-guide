@@ -45,7 +45,7 @@ faq:
   - q: How do I get to Gunung Lang Recreational Park without a car?
     a: Take a Grab (ride-hailing) from central Ipoh or the old town. It's roughly a 10–15 minute drive. There's no train or bus line that serves the park directly, so a taxi or ride-share is the most practical option.
   - q: How much time should I plan for a visit?
-    a: About 1.5 to 2 hours covers a boat ride, a walk across the suspension bridge, and a loop past the man-made waterfall without feeling rushed. Boats run from 8am to 6pm on weekdays, with a break from noon to 3pm on Fridays, and from 8:30am to 6pm on weekends and public holidays.
+    a: About 1.5 to 2 hours covers a boat ride, a walk across the suspension bridge, and a loop past the man-made waterfall without feeling rushed. Boats run on demand and usually pause around midday, for longer on Fridays. Published boat times vary, so ask at the jetty when the last boat back leaves.
   - q: When is the quietest time to visit?
     a: Weekday mornings before around 9am are calmest, with shorter boat-rental queues and empty stretches of the lake path. Avoid weekends and public holidays, when the park is at its busiest and lines form at the boat dock.
   - q: Do I need to book the boat rides in advance?

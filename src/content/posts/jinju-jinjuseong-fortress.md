@@ -1,6 +1,6 @@
 ---
 title: 'Jinjuseong Fortress: Jinju Travel Guide (4.5★)'
-description: Jinjuseong Fortress is Jinju's riverside stone-walled castle, open daily 9am–6pm, home to Jinju National Museum, Chokseongnu pavilion, and views over the Namgang River. 4.5★ (4,185 reviews). What visitors say, hours, and tips.
+description: Jinjuseong Fortress is Jinju's riverside stone-walled castle, open daily with ticketed hours of 9am–6pm, home to Jinju National Museum, Chokseongnu pavilion, and views over the Namgang River. 4.5★ (4,185 reviews). What visitors say, hours, and tips.
 country: South Korea
 region: Jinju
 category: hidden-gem
@@ -57,7 +57,7 @@ place:
 tags:
   - jinju
   - hidden gem
-quickAnswer: Jinjuseong Fortress is Jinju's riverside stone-walled castle, open daily 9am–6pm, home to Jinju National Museum, Chokseongnu pavilion, and views over the Namgang River. Budget 1.5–2 hours, wear good shoes for the wall-top walk, and if you're coming on a weekend, arrive right at 9am — foot traffic climbs fast after 11am. On weekdays the whole 9am–6pm stretch stays comfortably quiet.
+quickAnswer: Jinjuseong Fortress is Jinju's riverside stone-walled castle, open daily with ticketed hours of 9am–6pm, home to Jinju National Museum, Chokseongnu pavilion, and views over the Namgang River. Budget 1.5–2 hours, wear good shoes for the wall-top walk, and if you're coming on a weekend, arrive right at 9am — foot traffic climbs fast after 11am. On weekdays the whole 9am–6pm stretch stays comfortably quiet.
 faq:
   - q: How long should I spend at Jinjuseong Fortress?
     a: >-
@@ -66,12 +66,14 @@ faq:
       event.
   - q: What are the opening hours?
     a: >-
-      The fortress is open daily from 9:00 AM to 6:00 PM, with no weekly closing
-      day.
+      Ticketed hours are 9am to 6pm every day, with no weekly closing day. The
+      gates themselves open from 5am to 11pm between March and October and from
+      5am to 10pm between November and February, and entry is free outside
+      ticketed hours.
   - q: When is the quietest time to visit?
     a: >-
       Weekdays are quiet throughout the full 9am–6pm window. On weekends, go
-      right at 9am, since crowds build noticeably from 11am to closing.
+      right at 9am, since crowds build noticeably from 11am to 6pm.
   - q: How do I get to Jinjuseong Fortress?
     a: >-
       From Jinju Intercity Bus Terminal or Jinju Station, take a local bus or
@@ -79,11 +81,12 @@ faq:
       roughly a 15–20 minute walk from the terminal area.
   - q: Is there an entrance fee?
     a: >-
-      There's typically a modest admission fee payable at the gate by cash or
-      card; check the current price locally since it can change.
+      There's normally a modest admission fee between 9am and 6pm, payable at
+      the gate by cash or card. Jinju has waived it through 9 February 2027.
+      Outside those hours entry is always free.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-28'
 ---
 You come up from the riverside path and the first thing you see is stone, grey, weathered, stacked in long curving courses that follow the natural bend of the Namgang River rather than fighting it. That's the tell that this wall is old and has been rebuilt many times. All 1,760 meters trace the original medieval perimeter, with the modern city humming on one side and the slow green water on the other.
 
@@ -111,7 +114,7 @@ Jinju National Museum, inside the grounds, covers the Imjin War and is a good, a
 
 ## When to go
 
-The fortress keeps the same hours every day of the week, but the museum inside closes on Mondays. Weekdays are quiet across the entire opening window. You can turn up anytime between 9 and 6 and expect breathing room. Weekends are a different story: the calm window is early, 9am to 10am, before things pick up sharply from 11am through closing. If a weekend visit is your only option, get there at opening.
+The fortress charges admission from 9am to 6pm every day of the week, but the museum inside closes on Mondays. The gates open at 5am and close at 11pm between March and October or 10pm between November and February, so you can walk the walls for free early or late. Weekdays are quiet across the entire ticketed window. You can turn up anytime between 9 and 6 and expect breathing room. Weekends are a different story: the calm window is early, 9am to 10am, before things pick up sharply from 11am to 6pm. If a weekend visit is your only option, get there by 9am.
 
 ## How to visit like a local
 

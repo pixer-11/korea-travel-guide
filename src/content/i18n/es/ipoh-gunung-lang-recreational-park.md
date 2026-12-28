@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ipoh-gunung-lang-recreational-park
-srcHash: '14424cd2cd47'
+srcHash: '9096077d26fd'
 title: 'Parque Recreativo Gunung Lang: Guía de viaje de Ipoh'
 description: El Parque Recreativo Gunung Lang, en Jalan Damai, en el norte de Ipoh, es un parque con un lago rodeado de colinas de piedra caliza. Lo ideal es visitarlo temprano por la mañana (antes de las 9 a.m.) o alrededor de las 3 p.m. para que te dé tiempo a recorrer todo el parque antes de que cierre a las 5 p.m.
 quickAnswer: El Parque Recreativo Gunung Lang, en Jalan Damai, en el norte de Ipoh, es un parque con un lago rodeado de colinas de piedra caliza. Lo ideal es visitarlo temprano por la mañana (antes de las 9 a.m.) o alrededor de las 3 p.m. para que te dé tiempo a recorrer todo el parque antes de que cierre a las 5 p.m. Ven a dar un tranquilo paseo en bote de pedales o de remos por el lago en calma, a caminar por el puente colgante y a ver la cascada artificial. Calcula entre 1.5 y 2 horas. Es un parque muy querido y muy visitado (no un hallazgo escondido), así que los fines de semana y días festivos se llena rápido.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo llego al Parque Recreativo Gunung Lang sin auto?
     a: Toma un Grab (aplicación de transporte) desde el centro de Ipoh o el casco antiguo. Es un trayecto de aproximadamente 10–15 minutos en auto. No hay línea de tren ni de autobús que sirva directamente al parque, así que un taxi o un servicio de transporte compartido es la opción más práctica.
   - q: ¿Cuánto tiempo debo planear para la visita?
-    a: Con 1.5 a 2 horas tienes tiempo para dar un paseo en bote, cruzar el puente colgante y dar una vuelta por la cascada artificial sin sentirte apurado. Los botes funcionan entre semana de 8 a.m. a 6 p.m., con una pausa los viernes del mediodía a las 3 p.m., y los fines de semana y días festivos de 8:30 a.m. a 6 p.m.
+    a: Con 1.5 a 2 horas tienes tiempo para dar un paseo en bote, cruzar el puente colgante y dar una vuelta por la cascada artificial sin sentirte apurado. Los botes salen según la demanda y suelen hacer una pausa hacia el mediodía, más larga los viernes. Los horarios publicados varían, así que pregunta en el embarcadero a qué hora sale el último bote de regreso.
   - q: ¿Cuál es el momento más tranquilo para visitar?
     a: Las mañanas entre semana antes de las 9 a.m. aproximadamente son las más tranquilas, con filas más cortas para el alquiler de botes y tramos vacíos del sendero del lago. Evita los fines de semana y días festivos, cuando el parque está en su momento más concurrido y se forman filas en el muelle de botes.
   - q: ¿Necesito reservar los paseos en bote con anticipación?

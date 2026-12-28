@@ -59,7 +59,7 @@ faq:
   - q: How much time should I budget for Palazzo dei Normanni?
     a: 'Plan on about an hour total: 20-25 minutes for the Cappella Palatina alone, plus time for the Sala di Ruggero and any temporary exhibitions, if they''re open that day.'
   - q: What are the opening hours?
-    a: Palace admission starts at 8:30am, with last entry at 4:30pm Monday to Saturday and 12:30pm on Sundays and public holidays. The whole complex closes on 25 December and 1 January. The chapel opens from 9am to 5pm Monday to Friday, from 8:30am to 5pm on Saturday and from 8:30am to 9:30am and 11:30am to 1pm on Sunday.
+    a: Palace admission starts at 8:30am, with last entry at 4:30pm Monday to Saturday and 12:30pm on Sundays and public holidays. The whole complex closes on 25 December and 1 January. On Sundays the chapel closes to visitors from 9:30am to 11am, and on some dates until 11:30am. Hours can change at short notice, so check the official website for your date.
   - q: When is it quietest?
     a: On Saturdays, 9am to 10am and 1pm to 2pm run calmer. On Sundays, aim for 9am before the chapel closes for worship at 9:30am. Try to avoid 11am to noon on Saturdays and Sundays, when crowds peak.
   - q: Can I always see the Royal Apartments and Sala di Ruggero?
@@ -68,7 +68,7 @@ faq:
     a: It's a 15-20 minute walk from Quattro Canti down Corso Vittorio Emanuele, passing Palermo Cathedral along the way; several buses also stop near Piazza Indipendenza close to the entrance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-28'
 ---
 
 This is Sicily's oldest royal residence, and also its seat of government today, which is why half the building is roped off behind metal detectors and the other half is covered floor to ceiling in Byzantine gold. The Sicilian Regional Assembly meets in rooms upstairs from a 12th-century chapel. Few palaces anywhere ask you to hold both facts in your head at once.
@@ -95,7 +95,7 @@ Access to the Royal Apartments depends on parliamentary business. The apartments
 
 ## Working around the parliament's schedule
 
-Palace admission starts at 8:30am, with last entry at 4:30pm Monday to Saturday and 12:30pm on Sundays and public holidays. The whole complex closes on 25 December and 1 January. The chapel opens from 9am to 5pm Monday to Friday and from 8:30am to 5pm on Saturday. On Sundays it opens from 8:30am to 9:30am, then again after Mass from 11:30am to 1pm. Build in roughly an hour for the chapel and apartments combined, more if you linger over the mosaics or catch a temporary exhibition in the palace's other halls.
+Palace admission starts at 8:30am, with last entry at 4:30pm Monday to Saturday and 12:30pm on Sundays and public holidays. The whole complex closes on 25 December and 1 January. On Sundays the chapel closes to visitors from 9:30am to 11am, and on some dates until 11:30am. Hours can change at short notice, so check the official website for your date. Build in roughly an hour for the chapel and apartments combined, more if you linger over the mosaics or catch a temporary exhibition in the palace's other halls.
 
 Because this is a functioning government building, not just a museum, expect occasional closures of specific rooms for official events. This isn't a quirk to work around so much as a fact to accept: check the current situation at the ticket desk rather than planning around a fixed floor plan.
 
@@ -103,7 +103,7 @@ Because this is a functioning government building, not just a museum, expect occ
 
 The palace is a well-visited stop on Palermo's main tourist route, and it earns that popularity, so don't expect to have the chapel to yourself. Weekend crowds build steadily and peak between 11am and noon; that hour is worth avoiding if you can help it.
 
-Saturdays from 9am to 10am or 1pm to 2pm run noticeably calmer. On Sundays, aim for 9am before the chapel closes for worship at 9:30am. Weekday visits spread the crowd out more evenly across the day. Arriving close to the chapel's opening time, 9am on weekdays and 8:30am at weekends, gives you the best shot at photographing the mosaics without a shuffling line of tour groups between you and the apse.
+Saturdays from 9am to 10am or 1pm to 2pm run noticeably calmer. On Sundays, aim for 9am before the chapel closes for worship at 9:30am. Weekday visits spread the crowd out more evenly across the day. Arriving close to the 8:30am opening gives you the best shot at photographing the mosaics without a shuffling line of tour groups between you and the apse.
 
 ## Reading the muqarnas ceiling without a guide
 
