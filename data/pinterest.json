@@ -1039,7 +1039,11 @@
     "adelaide-adelaide-fringe-festival-2027": "1103100502535591368",
     "astana-lumenem-pop-rock-concert": "1103100502535591370",
     "astana-scriptonite-concert-astana": "1103100502535591372",
-    "bangkok-bangkok-music-city-2027": "1103100502535591374"
+    "bangkok-bangkok-music-city-2027": "1103100502535591374",
+    "rome-trevi-fountain": "1103100502535627138",
+    "paris-louvre-museum": "1103100502535627139",
+    "new-york-central-park": "1103100502535627142",
+    "paris-arc-de-triomphe": "1103100502535627144"
   },
   "magnetPinned": {
     "magnet:itinerary:bangkok-3-days": "1103100502524165822",
@@ -1079,5 +1083,11 @@
     "magnet:itinerary:cairo-3-days": "1103100502534189166",
     "magnet:itinerary:taipei-3-days": "1103100502535381219",
     "magnet:itinerary:ulaanbaatar-3-days": "1103100502535424756"
+  },
+  "pinnedAt": {
+    "rome-trevi-fountain": "2026-12-28",
+    "paris-louvre-museum": "2026-12-28",
+    "new-york-central-park": "2026-12-28",
+    "paris-arc-de-triomphe": "2026-12-28"
   }
 }
