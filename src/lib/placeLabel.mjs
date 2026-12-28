@@ -24,11 +24,16 @@ const SEPARATORS = /[:\uff1a\u2014\u2013\uff5c|]/;
 // What each language appends to a place name to make an article title. Longest
 // first: 완전 가이드 must be tried before 가이드.
 const SUFFIXES = {
-  ko: ['여행 가이드', '완전 가이드', '가이드'],
-  ja: ['旅行ガイド', '完全ガイド', 'ガイド'],
+  // The sightseeing forms added 2026-12-28: with only ガイド and 攻略 cut off, the home's
+  // picture of a day named its places 「東京スカイツリー観光」 and 「卢克索神庙旅行」, and
+  // so did about 190 chips, stops and cards. Not グルメ or 美食: what is left of
+  // 「巴厘岛美食指南」 would be the island.
+  ko: ['여행 가이드', '방문 가이드', '완전 가이드', '완벽 가이드', '가이드'],
+  ja: ['の旅行ガイド', '旅行ガイド', 'の観光ガイド', '観光ガイド', '訪問ガイド', '完全ガイド', '徹底ガイド', 'ガイド'],
   // 攻略 forms added 2026-09-24: 「契迪龙寺完全攻略」「曼谷国际舞蹈与音乐节全攻略(曼谷)」
   // printed whole on the country hub's city cards and event list.
-  zh: ['旅行指南', '完全攻略', '完整指南', '全攻略', '攻略', '指南'],
+  zh: ['完全旅行指南', '旅行指南', '旅游指南', '游览指南', '游玩指南', '参观指南', '观光指南', '探店指南', '完全指南', '完整指南',
+    '旅行攻略', '旅游攻略', '游玩攻略', '完全攻略', '全攻略', '攻略', '指南'],
   es: ['Guía de viaje', 'Guía'],
   en: ['Travel Guide', 'Guide'],
 };

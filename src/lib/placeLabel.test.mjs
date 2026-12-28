@@ -53,6 +53,21 @@ test('攻略 접미사와 접미사 뒤 (도시) 괄호를 뗀다 — 이름 안
   assert.equal(shortPlaceLabel('나라 공원(Nara Park) 여행 가이드', 'ko'), '나라 공원(Nara Park)');
 });
 
+// 2026-12-28: 첫 화면의 하루 그림이 장소 이름을 「東京スカイツリー観光」「卢克索神庙旅行」로 불렀다.
+test('観光ガイド·旅行攻略 처럼 앞에 붙은 말까지 함께 뗀다', () => {
+  assert.equal(shortPlaceLabel('東京スカイツリー観光ガイド（4.4★）', 'ja'), '東京スカイツリー');
+  assert.equal(shortPlaceLabel('名古屋城 観光ガイド', 'ja'), '名古屋城');
+  assert.equal(shortPlaceLabel('トビリシ・平和橋の観光ガイド', 'ja'), 'トビリシ・平和橋');
+  assert.equal(shortPlaceLabel('卢克索神庙旅行攻略', 'zh'), '卢克索神庙');
+  assert.equal(shortPlaceLabel('Hikiniku To Come 上海探店指南', 'zh'), 'Hikiniku To Come 上海');
+  assert.equal(shortPlaceLabel('서울 런던베이글뮤지엄 방문 가이드', 'ko'), '서울 런던베이글뮤지엄');
+});
+
+test('🛑 이름의 일부이거나, 떼면 도시만 남는 말은 두고 온다', () => {
+  assert.equal(shortPlaceLabel('瀑布后之旅：尼亚加拉瀑布旅行指南', 'zh'), '瀑布后之旅');
+  assert.equal(shortPlaceLabel('巴厘岛美食指南', 'zh'), '巴厘岛美食');
+});
+
 // 2026-09-28: 글 페이지 Klook 상자가 「スルタンアフメット広場：イスタンブール旅行ガイド（4.7★）の
 // ツアー・チケット」 로 떴다. 이 헬퍼는 있었는데 PostArticle 이 쓰지 않고 split(/[:—]/) 을 따로 했다.
 test('실제 글 제목 4개 언어 — 이스탄불 술탄아흐메트 광장', () => {
