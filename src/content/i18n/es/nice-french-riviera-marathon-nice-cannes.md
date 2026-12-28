@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: nice-french-riviera-marathon-nice-cannes
-srcHash: '69da07cdb68f'
+srcHash: '9d3a03ab4319'
 title: 'Maratón French Riviera Nice-Cannes: fechas, dorsales y sede (Niza)'
 description: El Maratón French Riviera Nice-Cannes tenía fecha anunciada para el domingo 8 de noviembre de 2026, con un recorrido lineal de Cannes a Niza por la Costa Azul.
 quickAnswer: La fecha anunciada del Maratón French Riviera Nice-Cannes era el domingo 8 de noviembre de 2026. En la edición de 2026, el trazado unía Cannes con Niza siguiendo el litoral de la Costa Azul, sin volver al punto de partida. Es una de las grandes citas del calendario otoñal de maratones en Francia. Las inscripciones se vendían en la web oficial de la carrera.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Dónde estaban la salida y la meta del maratón?
     a: En la edición de 2026, la salida estaba prevista en Cannes y la meta en Niza. El recorrido seguía la costa y atravesaba por el camino Antibes y Cagnes-sur-Mer.
   - q: ¿Cómo se hacía la inscripción y se conseguía el dorsal?
-    a: Las inscripciones para la edición de 2026 se vendían en la web oficial de la carrera, con tarifas distintas según la categoría. En las carreras de ruta francesas se suele exigir un certificado médico que acredite la aptitud para correr en competición o bien una licencia de la federación francesa de atletismo. Los dorsales se recogen normalmente en la feria del corredor, antes de la prueba.
+    a: Las inscripciones para la edición de 2026 se vendían en la web oficial de la carrera, con tarifas distintas según la categoría. En las carreras de ruta francesas se pide a los adultos una licencia de la federación francesa de atletismo o el certificado de salud en línea llamado PPS (Parcours Prévention Santé). El certificado médico ya no hace falta. Los dorsales se recogen normalmente en la feria del corredor, antes de la prueba.
   - q: ¿Cómo se desplazaban corredores y espectadores entre Cannes y Niza?
     a: La mayoría recurría a los trenes regionales TER, que circulan por la costa entre Cannes y Nice-Ville con parada en Antibes y en otras localidades. Como las carreteras costeras suelen cortarse la mañana de la carrera, desplazarse en coche resultaba lento.
   - q: ¿Qué se podía hacer en Niza después de la carrera?
@@ -36,7 +36,7 @@ En un maratón no hay entradas como en un concierto. Aquí, hablar de «entradas
 
 Para entregar el dorsal, las grandes carreras de ruta francesas suelen pedir algunos documentos:
 
-- Un certificado médico vigente que acredite la aptitud para correr en competición, o una licencia de la federación francesa de atletismo
+- Una licencia de la federación francesa de atletismo, o un PPS (Parcours Prévention Santé) vigente obtenido en pps.athle.fr
 - Un documento de identidad con fotografía a nombre de la persona inscrita
 - La confirmación de la inscripción, impresa o en el móvil
 

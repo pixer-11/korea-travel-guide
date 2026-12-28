@@ -28,13 +28,14 @@ faq:
   - q: Where does the marathon start and finish?
     a: The 2026 edition was planned to start in Cannes and finish in Nice. The route followed the coast, passing Antibes and Cagnes-sur-Mer on the way.
   - q: How do I register or get a bib?
-    a: Entries for the 2026 edition were sold through the race's official site, with fees set by entry category. French road races usually ask for a medical certificate covering competitive running, or a French athletics licence. Runners normally collect their bibs at the pre-race expo.
+    a: Entries for the 2026 edition were sold through the race's official site, with fees set by entry category. French road races ask adults for a French athletics licence or the online health attestation called PPS (Parcours Prévention Santé). A medical certificate is no longer needed. Runners normally collect their bibs at the pre-race expo.
   - q: How do runners and spectators travel between Cannes and Nice?
     a: Most use the regional TER trains that run along the coast between Cannes and Nice-Ville, stopping at Antibes and other towns. Coastal roads usually close on race morning, so driving is slow.
   - q: What is there to do in Nice after the race?
     a: You can walk the Promenade des Anglais or try socca at the Cours Saleya market in Vieux Nice. The climb up Castle Hill gives a view over the Baie des Anges.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 ## Cannes to Nice, with the sea beside you
 
@@ -54,7 +55,7 @@ A marathon has no tickets in the concert sense. "Tickets" here means a race entr
 
 Big French road races usually need a few documents to issue a bib:
 
-- A valid medical certificate covering competitive running, or a French athletics federation licence
+- A French athletics federation licence, or a valid PPS (Parcours Prévention Santé) attestation from pps.athle.fr
 - Photo ID matching the registration name
 - The registration confirmation, on paper or on a phone
 

@@ -1,6 +1,6 @@
 ---
 title: '2027 Masters Snooker: Dates, Tickets & Venue (London)'
-description: The 2027 Masters Snooker runs from January 10 to 17, 2027 at Alexandra Palace in north London, and the World Snooker Tour sells the tickets through its official channels.
+description: The 2027 Masters Snooker runs from January 10 to 17 at Alexandra Palace, London. First-round matches are at 1pm and 7pm, and several sessions are sold out.
 country: United Kingdom
 region: London
 category: event
@@ -26,35 +26,43 @@ gallery:
 tags:
   - london
   - event
-quickAnswer: The 2027 Masters Snooker runs from January 10 to 17, 2027 at Alexandra Palace in north London, and the World Snooker Tour sells the tickets through its official channels. It is an invitational Triple Crown event for the world's top-ranked players, played on a single table in front of one crowd all week.
+quickAnswer: The 2027 Masters Snooker runs from January 10 to 17, 2027 at Alexandra Palace in north London. Sixteen top-ranked players are invited, with matches at 1pm and 7pm in the first round. Several sessions had sold out by mid-December, and the World Snooker Tour sells the rest on its official site. All week there's a single table and a single crowd.
 faq:
   - q: When is the 2027 Masters Snooker?
     a: The 2027 Masters runs from January 10 to 17, 2027 at Alexandra Palace in north London. The final is played across two sessions on the last day.
   - q: How do I get to Alexandra Palace for the snooker?
     a: Take a Great Northern train from King's Cross or Moorgate to Alexandra Palace station, then walk uphill through the park. You can also take the Piccadilly line to Wood Green and catch the W3 bus up to the palace. The W3 runs from Finsbury Park too.
   - q: Where are tickets for the Masters sold?
-    a: The World Snooker Tour runs the event, and its official site carries the session schedule and ticket links. Prices for each seating zone appear on the ticketing page.
+    a: The World Snooker Tour runs the event and sells tickets on its official site, wst.tv. On December 17, 2026 it said several sessions were already sold out, and that returns or extra tickets are sometimes released for them. Prices for each seating zone appear on the ticketing page.
   - q: Can I leave my seat during a match?
     a: Only between frames. While a frame is being played, ushers hold people at the doors, and the crowd stays silent whenever a player is on a shot.
   - q: What is there to do near Alexandra Palace?
     a: The palace terrace has wide views across London, and the surrounding park is good for a walk. Muswell Hill Broadway, just west of the palace, has plenty of pubs and restaurants between sessions.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-27'
+eventVerifiedOn: '2026-12-28'
 eventOrganizer:
   name: World Snooker Tour
   url: https://www.wst.tv
 eventOffers:
   url: https://www.wst.tv/tickets/masters-tickets-2027/
+updatedDate: '2026-12-28'
 ---
 
 ## A week on one table
 
 There is only one match on at a time. That is the whole point of the Masters, and the reason fans rate it so highly among snooker's Triple Crown events, alongside the UK Championship and the World Championship.
 
-The 2027 Masters takes place from January 10 to 17, 2027. It is invitation-only and built around the world's top-ranked players. Every session plays out on one table under one lighting rig, so the entire arena watches the same shot together.
+The 2027 Masters takes place from January 10 to 17, 2027. It is invitation-only, for sixteen of the world's top-ranked players, and Kyren Wilson is the defending champion. Every session plays out on one table under one lighting rig, so the entire arena watches the same shot together.
 
 Players walk on to music and introductions. The crowd is far bigger than the usual hushed snooker hall, and it reacts to every long pot and safety exchange. The format runs as a straight knockout through the week and finishes in a final across two sessions on the last day.
+
+The first round fills four days, two matches a day. The draw made in early December:
+
+- **Sunday, January 10:** Wu Yize v Ali Carter (1pm), John Higgins v Chang Bingyu (7pm)
+- **Monday, January 11:** Judd Trump v Mark Williams (1pm), Zhao Xintong v Xiao Guodong (7pm)
+- **Tuesday, January 12:** Mark Selby v Barry Hawkins (1pm), Neil Robertson v Chris Wakelin (7pm)
+- **Wednesday, January 13:** Shaun Murphy v Mark Allen (1pm), Kyren Wilson v Ronnie O'Sullivan (7pm)
 
 ## Alexandra Palace in January
 
@@ -62,7 +70,7 @@ Alexandra Palace, which Londoners call "Ally Pally", has hosted the Masters sinc
 
 The building has its own television history. The BBC made its first regular public broadcasts from here in 1936, and the transmitter mast still rises from the eastern end of the palace.
 
-In mid-January the park around it is cold, exposed and usually dark by late afternoon. Inside, the arena is tiered seating rising up from a single green baize table. The front rows sit close enough to see a player chalk his cue.
+In mid-January the park around it is cold, exposed and usually dark by late afternoon. Inside, the arena is tiered seating rising up from a single green baize table. The front rows sit close enough to see a player chalk his cue. A new layout for 2027 raises the capacity to more than 2,600.
 
 ## Getting up the hill
 
@@ -76,11 +84,11 @@ After the evening session ends, the W3 stops and the path down to the station bo
 
 ## Tickets and sessions
 
-Each day is split into separate ticketed sessions, usually one in the afternoon and one in the evening. The World Snooker Tour runs the Masters, and its official site carries the schedule and the ticket links.
+Each day is split into separate ticketed sessions, one in the afternoon and one in the evening. Doors open at 11:30am. The World Snooker Tour runs the Masters, and its official site carries the schedule and the ticket links. All ages are welcome, but under-16s have to come with an adult over 21.
 
 Seats closer to the table cost more than those higher up the tiers. The posted prices for each zone appear on the ticketing page. Seats for the semi-finals and the final are usually the hardest to get, because those are the sessions with the biggest names left in the draw.
 
-Early-round sessions are often the easier way in. Every match still has top players in it, since the field is invitation-only from the start.
+Even so, several sessions had sold out by December 17, 2026. Early-round sessions are often the easier way in. Every match still has top players in it, since the field is invitation-only from the start.
 
 ## The rules of a snooker crowd
 

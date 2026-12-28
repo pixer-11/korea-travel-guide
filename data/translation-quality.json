@@ -33796,11 +33796,11 @@
   "at": "2026-10-12T09:17:42.477Z"
  },
  "ko/hong-kong-standard-chartered-hong-kong-marathon": {
-  "hash": "e9e82abdf234",
+  "hash": "15333ba709d9",
   "score": 1,
   "registerBreak": false,
-  "worst": "관람은 무료이고, 대회의 분위기를 만드는 것도 관중입니다.",
-  "at": "2026-10-12T09:17:43.375Z"
+  "worst": "",
+  "at": "2026-12-28T02:58:58.337Z"
  },
  "ko/hong-kong-terrace-boulud": {
   "hash": "bcf3e4a96cc4",
@@ -58805,5 +58805,222 @@
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T01:48:48.290Z"
+ },
+ "ko/paris-10km-des-champs-elysees": {
+  "hash": "e227f378d66e",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T02:58:58.337Z"
+ },
+ "ja/paris-10km-des-champs-elysees": {
+  "hash": "a3c825572cfb",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T02:58:58.337Z"
+ },
+ "es/paris-10km-des-champs-elysees": {
+  "hash": "b6141114e442",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T02:58:58.337Z"
+ },
+ "zh/paris-10km-des-champs-elysees": {
+  "hash": "b34f80a6b3f4",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T02:58:58.337Z"
+ },
+ "ko/nice-french-riviera-marathon-nice-cannes": {
+  "hash": "1b71fd575f59",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T02:58:58.337Z"
+ },
+ "ja/nice-french-riviera-marathon-nice-cannes": {
+  "hash": "4a7fdf50fed5",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T02:58:58.337Z"
+ },
+ "es/nice-french-riviera-marathon-nice-cannes": {
+  "hash": "cf5f4cb4d855",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T02:58:58.337Z"
+ },
+ "zh/nice-french-riviera-marathon-nice-cannes": {
+  "hash": "8ba01dbc1a3e",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T02:58:58.337Z"
+ },
+ "ko/tokyo-hatsu-basho-january-grand-sumo-tournament": {
+  "hash": "752ffaf323a1",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T02:58:58.337Z"
+ },
+ "ja/tokyo-hatsu-basho-january-grand-sumo-tournament": {
+  "hash": "05ef66b1cea4",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T02:58:58.337Z"
+ },
+ "es/tokyo-hatsu-basho-january-grand-sumo-tournament": {
+  "hash": "eb25ca228e4d",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T02:58:58.337Z"
+ },
+ "zh/tokyo-hatsu-basho-january-grand-sumo-tournament": {
+  "hash": "b2b46ba9e135",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T02:58:58.337Z"
+ },
+ "ko/london-2027-masters-snooker": {
+  "hash": "4ef2c217ef1e",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T02:58:58.337Z"
+ },
+ "ja/london-2027-masters-snooker": {
+  "hash": "a3f59c716d32",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T02:58:58.337Z"
+ },
+ "es/london-2027-masters-snooker": {
+  "hash": "45fee4c5bab1",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T02:58:58.337Z"
+ },
+ "zh/london-2027-masters-snooker": {
+  "hash": "1114bcc65059",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T02:58:58.337Z"
+ },
+ "ja/hong-kong-standard-chartered-hong-kong-marathon": {
+  "hash": "603e68041e2f",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T02:58:58.337Z"
+ },
+ "es/hong-kong-standard-chartered-hong-kong-marathon": {
+  "hash": "314b752bec06",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T02:58:58.337Z"
+ },
+ "zh/hong-kong-standard-chartered-hong-kong-marathon": {
+  "hash": "cf3e158d30b3",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T02:58:58.337Z"
+ },
+ "ko/sydney-united-cup": {
+  "hash": "b76cebcabfc4",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T02:58:58.337Z"
+ },
+ "ja/sydney-united-cup": {
+  "hash": "0b002c5b0d08",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T02:58:58.337Z"
+ },
+ "es/sydney-united-cup": {
+  "hash": "9aec2b87641f",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T02:58:58.337Z"
+ },
+ "zh/sydney-united-cup": {
+  "hash": "d616ef1e013a",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T02:58:58.337Z"
+ },
+ "ko/changchun-2027-winter-world-university-games-winter-universiade": {
+  "hash": "7353de635fd7",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T02:58:58.337Z"
+ },
+ "ja/changchun-2027-winter-world-university-games-winter-universiade": {
+  "hash": "e7a7311e98e3",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T02:58:58.337Z"
+ },
+ "es/changchun-2027-winter-world-university-games-winter-universiade": {
+  "hash": "a014bc75ba64",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T02:58:58.337Z"
+ },
+ "zh/changchun-2027-winter-world-university-games-winter-universiade": {
+  "hash": "18b77268f101",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T02:58:58.337Z"
+ },
+ "ko/xiamen-xiamen-marathon": {
+  "hash": "4d16c04c64e5",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T03:00:33.445Z"
+ },
+ "ja/xiamen-xiamen-marathon": {
+  "hash": "4e608df4926c",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T03:00:33.445Z"
+ },
+ "es/xiamen-xiamen-marathon": {
+  "hash": "172de61bd669",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T03:00:33.445Z"
+ },
+ "zh/xiamen-xiamen-marathon": {
+  "hash": "c2f4ced76451",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T03:00:33.445Z"
  }
 }

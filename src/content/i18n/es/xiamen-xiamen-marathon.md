@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: xiamen-xiamen-marathon
-srcHash: '56504d56c04f'
+srcHash: 'f980da4ed005'
 title: 'Maratón de Xiamen: fechas, inscripción y recorrido (Xiamen)'
-description: El Maratón de Xiamen, en China, es el 10 de enero de 2027 y reúne a unos 35.000 corredores.
-quickAnswer: El Maratón de Xiamen, en China, es el 10 de enero de 2027 y reúne a unos 35.000 corredores. Figura entre las mayores carreras en ruta del país, con un recorrido que bordea el litoral de la isla de Xiamen. Los canales oficiales del organizador facilitan la información sobre inscripciones, lugar de salida y logística del día de la carrera. Las plazas suelen adjudicarse por sorteo.
+description: El Maratón de Xiamen es el 10 de enero de 2027, con salida a las 7:00 y 35.000 corredores. Solo hay maratón, con salida y meta en el centro de exposiciones.
+quickAnswer: 'El Maratón de Xiamen, en China, es el domingo 10 de enero de 2027, con salida a las 7:00 y 35.000 corredores. Solo hay maratón: ese día no se corre medio maratón ni carrera popular. La salida y la meta están en el Centro Internacional de Conferencias y Exposiciones de Xiamen (Xiamen International Conference and Exhibition Center), y el recorrido bordea el litoral de la isla de Xiamen. Las plazas de 2027 se adjudicaron por sorteo y por marca mínima, y la inscripción está cerrada.'
 faq:
   - q: ¿Cuándo es el Maratón de Xiamen 2027?
-    a: La fecha es el domingo 10 de enero de 2027, en Xiamen (China).
+    a: La fecha es el domingo 10 de enero de 2027, en Xiamen (China). La primera tanda sale a las 7:00, y la línea de salida se cierra 15 minutos después de la última.
   - q: ¿Cómo se consigue una plaza en el Maratón de Xiamen?
-    a: La inscripción suele hacerse por internet, en la web oficial de la carrera o en su cuenta de WeChat. Como hay más solicitudes que plazas, los dorsales suelen repartirse por sorteo. Los corredores extranjeros se inscriben con los datos de su pasaporte.
+    a: Las plazas se consiguen por sorteo o con una marca mínima. Para 2027, la preinscripción fue del 23 de septiembre al 14 de octubre de 2026, el sorteo se hizo el 22 de octubre y la lista de espera se cerró el 25 de diciembre. Unas 10.000 plazas fueron para corredores con marca. Los corredores extranjeros se inscriben con los datos de su pasaporte.
   - q: ¿Por dónde transcurre la carrera?
-    a: En las últimas ediciones, el recorrido ha seguido el paseo marítimo de la avenida Huandao (Huandao Road), en la isla de Xiamen. En la web oficial del organizador se publican el punto de salida y el mapa del circuito de cada edición.
+    a: Sale del Centro Internacional de Conferencias y Exposiciones de Xiamen y termina allí mismo. Sigue el paseo marítimo de la avenida Huandao (Huandao Road), cruza el puente Yanwu hasta las avenidas Lujiang y Hubin Sur, y vuelve por el mismo camino.
   - q: ¿Qué tiempo suele hacer el día de la carrera?
     a: 'En Xiamen, el invierno es templado y bastante seco: las mañanas son frescas y la temperatura sube a lo largo del día. El principal obstáculo para los corredores es el viento que sopla del mar en la carretera costera.'
   - q: ¿Dónde conviene alojarse?
@@ -22,34 +22,44 @@ faq:
 
 Junto al agua, un maratón de estas dimensiones se vive de otra manera. El 10 de enero de 2027, unos 35.000 corredores toman las calles de la isla de Xiamen, en una de las salidas más multitudinarias de todas las carreras en ruta de China.
 
-La prueba existe desde 2003 y, en las últimas ediciones, su recorrido ha seguido el paseo marítimo de la avenida Huandao (Huandao Road). Durante largos tramos, el estrecho de Taiwán queda a uno u otro lado, se pisa un paseo flanqueado de palmeras y a la espalda se alzan los rascacielos del distrito de Siming. Su trazado costero, célebre por lo llano, le ha valido desde hace tiempo la fama de ser uno de los maratones más rápidos del país.
+La prueba existe desde 2003 y esta es la edición de su 25.º aniversario. El recorrido sigue el paseo marítimo de la avenida Huandao (Huandao Road). Durante largos tramos, el estrecho de Taiwán queda a uno u otro lado, se pisa un paseo flanqueado de palmeras y a la espalda se alzan los rascacielos del distrito de Siming. Su trazado costero, célebre por lo llano, le ha valido desde hace tiempo la fama de ser uno de los maratones más rápidos del país.
 
 ## Fecha y participantes
 
-La edición de 2027 es el domingo 10 de enero de 2027. Por tradición, esta carrera abre el calendario de maratones en China, de modo que atrae tanto a corredores de élite como a atletas de clubes nacionales muy competitivos. En la línea de salida se oye mucho más mandarín y minnan (hokkien) que inglés.
+La edición de 2027 es el domingo 10 de enero de 2027, y la primera tanda sale a las 7:00. Por tradición, esta carrera abre el calendario de maratones en China, de modo que atrae tanto a corredores de élite como a atletas de clubes nacionales muy competitivos. En la línea de salida se oye mucho más mandarín y minnan (hokkien) que inglés.
 
-Con alrededor de 35.000 inscritos, la participación no se limita a la distancia reina. Los maratones urbanos chinos suelen incluir también un medio maratón y, en ocasiones, carreras populares más cortas. En su web oficial, el organizador publica las categorías, el punto de salida y el mapa del recorrido de cada edición.
+Las 35.000 plazas son para el maratón. Ese día no hay medio maratón ni carrera popular. Los corredores salen desde 16 zonas en ocho tandas, y la línea de salida se cierra 15 minutos después de la última.
+
+La salida y la meta están en el Centro Internacional de Conferencias y Exposiciones de Xiamen. Desde allí, el recorrido sigue por la avenida Huandao Sur, cruza el puente Yanwu y sube por la avenida Lujiang, gira en las avenidas Hubin Sur y Hubin Oeste y regresa por el litoral.
+
+**El tiempo límite es de 6 horas** desde el disparo de cada tanda, con cortes intermedios:
+
+- 10 km en 1 hora y 30 minutos
+- 20 km en 2 horas y 50 minutos
+- 30 km en 4 horas y 15 minutos
+- 40 km en 5 horas y 45 minutos
 
 ## Cómo conseguir dorsal
 
-El sistema de inscripción no se parece al de muchas carreras occidentales. En los grandes maratones chinos, el registro suele hacerse por internet, a través de la web oficial de la prueba o de su cuenta de WeChat, y las solicitudes acostumbran a superar las plazas disponibles. Por eso los dorsales se adjudican por sorteo y no por orden de llegada.
+El sistema de inscripción no se parece al de muchas carreras occidentales. Las plazas se adjudican por sorteo, más unas 10.000 para corredores con marca mínima, y nunca por orden de llegada. Para 2027, la preinscripción fue del 23 de septiembre al 14 de octubre de 2026, el sorteo se hizo el 22 de octubre y la lista de espera se cerró el 25 de diciembre. La plaza, el dorsal y el chip no se pueden ceder a otra persona.
 
 Esto es lo que suelen necesitar los corredores extranjeros:
 
+- Tener al menos 20 años (haber nacido antes del 1 de enero de 2007)
 - Pasaporte, cuyo nombre debe coincidir exactamente con el de la inscripción
-- Una declaración médica o de salud, requisito habitual en las carreras chinas
-- En algunas categorías, la acreditación de una marca anterior
+- A partir de los 65 años, un compromiso firmado también por un familiar
 - Alguna forma de leer páginas en chino, ya que las versiones en inglés suelen ser limitadas
+- Un reconocimiento médico reciente, que la organización recomienda hacer en el mes previo a la carrera
 
-La bolsa del corredor se recoge normalmente en persona, presentando el pasaporte, en una feria que se organiza los días previos a la carrera. Por ese motivo, quienes vienen del extranjero suelen llegar a Xiamen con al menos dos días de antelación.
+La bolsa del corredor se recoge antes del día de la carrera. El lugar y el horario se anuncian alrededor de una semana antes en la web oficial, en la cuenta de WeChat 厦门马拉松赛 y en su miniprograma. Del 7 al 9 de enero hay además una feria de running en ese mismo centro de exposiciones. Por ese motivo, quienes vienen del extranjero suelen llegar a Xiamen con al menos dos días de antelación.
 
 ## La mañana de la carrera en la isla
 
-Aquí las mañanas de carrera siguen una pauta conocida. Se cortan las calles en buena parte de la isla y el metro pasa a ser el principal medio de transporte. Con motivo de muchos grandes eventos urbanos, el metro de Xiamen abre temprano, y la mayoría de los corredores lo utiliza o va andando desde los hoteles cercanos en lugar de buscar taxi.
+Aquí las mañanas de carrera siguen una pauta conocida. Las bolsas se dejan en la salida y se pueden recoger hasta las 14:30. Se cortan las calles en buena parte de la isla y el metro pasa a ser el principal medio de transporte. Con motivo de muchos grandes eventos urbanos, el metro de Xiamen abre temprano, y la mayoría de los corredores lo utiliza o va andando desde los hoteles cercanos en lugar de buscar taxi.
 
 El tiempo de enero juega a favor de la prueba. Para lo que es el sur de China, el invierno en Xiamen es templado y seco, con mañanas frescas que se vuelven más cálidas hacia el mediodía. La gran incógnita es el viento marino en la avenida Huandao. Lo habitual es tomar la salida con una prenda desechable y dejarla en los cajones de salida.
 
-La mayoría de los corredores de fuera se aloja en el distrito de Siming, cerca del paseo marítimo o de la calle Zhongshan (Zhongshan Road). Así, las zonas de salida y meta, y también la comida de después de la carrera, quedan a un corto trayecto.
+La mayoría de los corredores de fuera se aloja en el distrito de Siming, cerca del paseo marítimo o de la calle Zhongshan (Zhongshan Road). El centro de exposiciones, con la salida y la meta, está en ese mismo distrito, en la costa este de la isla. La calle Zhongshan, con los sitios para comer después de la carrera, queda en el lado oeste.
 
 ## Correr como un vecino de Xiamen
 

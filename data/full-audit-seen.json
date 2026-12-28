@@ -15655,24 +15655,10 @@
   }
  },
  "hong-kong-standard-chartered-hong-kong-marathon": {
-  "bodyHash": "7de74cace200",
+  "bodyHash": "18bde7fb2874",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-17T20:55:13.294Z",
-  "result": {
-   "slug": "hong-kong-standard-chartered-hong-kong-marathon",
-   "category": "event",
-   "region": "Hong Kong",
-   "prose": [
-    {
-     "type": "invented-specifics",
-     "quote": "a record 78,000 places across three distances"
-    },
-    {
-     "type": "other-glaring",
-     "quote": "The Hong Kong Association of Athletics Affiliates organises the race."
-    }
-   ]
-  }
+  "at": "2026-12-28T02:58:58.337Z",
+  "result": null
  },
  "hong-kong-stray-kids-world-tour-run-it-hong-kong": {
   "bodyHash": "1642033ac715",
@@ -21372,20 +21358,10 @@
   "result": null
  },
  "xiamen-xiamen-marathon": {
-  "bodyHash": "90dce2cd2771",
+  "bodyHash": "1c339235db86",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-31T21:50:53.358Z",
-  "result": {
-   "slug": "xiamen-xiamen-marathon",
-   "category": "event",
-   "region": "Xiamen",
-   "prose": [
-    {
-     "type": "invented-specifics",
-     "quote": "peanut soup and oyster omelettes"
-    }
-   ]
-  }
+  "at": "2026-12-28T03:00:33.445Z",
+  "result": null
  },
  "niagara-falls-walker-s-country-market": {
   "bodyHash": "84b25f8f44a9",
@@ -24686,9 +24662,9 @@
   "result": null
  },
  "london-2027-masters-snooker": {
-  "bodyHash": "f01094f6314a",
+  "bodyHash": "a7784a663eaa",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-07T22:16:11.419Z",
+  "at": "2026-12-28T02:58:58.337Z",
   "result": null
  },
  "hong-kong-garmin-run-hong-kong-run-asia-series": {
@@ -24766,9 +24742,9 @@
   "result": null
  },
  "nice-french-riviera-marathon-nice-cannes": {
-  "bodyHash": "3ed88860af2b",
+  "bodyHash": "560d67d4872a",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-14T18:39:51.515Z",
+  "at": "2026-12-28T02:58:58.337Z",
   "result": null
  },
  "paris-paris-autumn-festival-festival-d-automne-a-paris": {
@@ -29615,9 +29591,9 @@
   "result": null
  },
  "tokyo-hatsu-basho-january-grand-sumo-tournament": {
-  "bodyHash": "e69a165a057f",
+  "bodyHash": "f66897072d57",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-28T18:39:35.400Z",
+  "at": "2026-12-28T02:58:58.337Z",
   "result": null
  },
  "koblenz-koblenz-open-atp-challenger-tennis": {
@@ -33927,20 +33903,10 @@
   "result": null
  },
  "sydney-united-cup": {
-  "bodyHash": "37f02300110b",
+  "bodyHash": "e341c0608f5d",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-12T18:39:04.991Z",
-  "result": {
-   "slug": "sydney-united-cup",
-   "category": "event",
-   "region": "Sydney",
-   "prose": [
-    {
-     "type": "invented-specifics",
-     "quote": "The United States won the first edition, and Germany won the second."
-    }
-   ]
-  }
+  "at": "2026-12-28T02:58:58.337Z",
+  "result": null
  },
  "taipei-jeonghan-x-joshua-seventeen-taipei": {
   "bodyHash": "24d13c3cfa06",
@@ -39780,9 +39746,9 @@
   }
  },
  "changchun-2027-winter-world-university-games-winter-universiade": {
-  "bodyHash": "a633d627b2a0",
+  "bodyHash": "7aab30584e1f",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-26T18:38:09.966Z",
+  "at": "2026-12-28T02:58:58.337Z",
   "result": null
  },
  "dubai-quoz-arts-fest": {
@@ -40808,20 +40774,10 @@
   "result": null
  },
  "paris-10km-des-champs-elysees": {
-  "bodyHash": "2b1dd69dff1d",
+  "bodyHash": "2cae834dd0db",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-26T18:40:01.749Z",
-  "result": {
-   "slug": "paris-10km-des-champs-elysees",
-   "category": "event",
-   "region": "Paris",
-   "prose": [
-    {
-     "type": "invented-specifics",
-     "quote": "Start time:** 10:30"
-    }
-   ]
-  }
+  "at": "2026-12-28T02:58:58.337Z",
+  "result": null
  },
  "santa-margherita-ligure-portofino-marathon": {
   "bodyHash": "f8f1748d313e",

@@ -1,6 +1,6 @@
 ---
 title: 'Hatsu Basho (January Grand Sumo Tournament): Dates, Tickets & Venue (Tokyo)'
-description: Hatsu Basho (January Grand Sumo Tournament) runs from January 10 to 24, 2027 at Ryogoku Kokugikan in Ryogoku, Tokyo, and tickets are sold by the Japan Sumo Association through its official channels.
+description: Hatsu Basho, the January Grand Sumo Tournament, is at Ryogoku Kokugikan, Tokyo, from January 10 to 24, 2027. All 15 days are sold out.
 country: Japan
 region: Tokyo
 category: event
@@ -27,23 +27,24 @@ gallery: []
 tags:
   - tokyo
   - event
-quickAnswer: Hatsu Basho (January Grand Sumo Tournament) runs from January 10 to 24, 2027 at Ryogoku Kokugikan in Ryogoku, Tokyo, and tickets are sold by the Japan Sumo Association through its official channels. Bouts run all day for 15 days, with the top division in the late afternoon. Ryogoku Station on the JR Sobu Line sits right beside the hall.
+quickAnswer: Hatsu Basho, the January Grand Sumo Tournament, is at Ryogoku Kokugikan in Tokyo from January 10 to 24, 2027. All 15 days are sold out, and no tickets are sold on the day. Doors open at 8:45am on most days, the main bouts start around 2pm, and the last one ends around 6pm. Ryogoku Station on the JR Sobu Line sits right beside the hall.
 faq:
   - q: When is the Hatsu Basho 2027?
     a: It runs for 15 days, from Sunday January 10 to Sunday January 24, 2027. It's the first of Japan's six annual Grand Sumo Tournaments.
   - q: Where is the January sumo tournament held, and how do I get there?
     a: It's held at Ryogoku Kokugikan in Ryogoku, Tokyo. From the west exit of Ryogoku Station on the JR Sobu Line, the hall is a short walk. The Toei Oedo Line's Ryogoku Station is also a few minutes away.
   - q: Who sells Hatsu Basho tickets?
-    a: The Japan Sumo Association, the tournament organiser, sells tickets through its official ticketing site. Seat types are ringside (tamari-seki), floor boxes for four (masu-seki) and upper-tier chairs (isu-seki).
+    a: The Japan Sumo Association, the tournament organiser, sells them through its official ticketing site. All 15 days of January 2027 are sold out, and the box office sells nothing on the day. Seat types are ringside (tamari-seki), floor boxes for four (masu-seki) and upper-tier chairs (isu-seki).
   - q: How long should I stay on the day?
-    a: Bouts run from morning to the end of the afternoon. Many visitors come in after lunch and stay through the top-division ring-entering ceremony and bouts, which take up the late afternoon.
+    a: Doors open at 8:45am, at 10:30am on January 22 and 23, and at 10am on January 24. Bouts finish around 6pm. Many visitors come in after lunch and stay through the top-division ring-entering ceremony and bouts, which take up the late afternoon.
   - q: Can I eat in my seat?
     a: Yes, in the box seats and chairs, and the hall's yakitori and bento are standard. Ringside tamari seats don't allow food, drink or photography.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-27'
+eventVerifiedOn: '2026-12-28'
 eventOffers:
   url: https://sumo.pia.jp/en/
+updatedDate: '2026-12-28'
 ---
 
 ## A Shrine Roof Hanging Over a Clay Ring
@@ -54,7 +55,7 @@ The Hatsu Basho opens the sumo year. It's the first of Japan's six annual Grand 
 
 ## From Morning Drum to the Final Bout
 
-The day starts slowly and finishes loud. In the morning, the lower divisions fight in a mostly empty hall, with young wrestlers in their teens taking turns on the clay. The bouts move fast and you can sit almost anywhere nobody has claimed yet.
+The day starts slowly and finishes loud. In the morning, the lower divisions fight in a mostly empty hall, with young wrestlers in their teens taking turns on the clay. The bouts move fast, and most of the seats around you stay empty until the afternoon.
 
 The crowd fills in over the afternoon. Things change in the late afternoon, when the top-division wrestlers walk in for the dohyo-iri, the ring-entering ceremony. They wear heavy embroidered aprons called kesho-mawashi, and the yokozuna performs his own separate ritual.
 
@@ -68,13 +69,15 @@ The fight itself often lasts a few seconds. Nearly all of the time goes on the b
 
 ## Seats: Boxes, Ringside and the Upper Tier
 
-There are three kinds of seat, and the choice decides your day. The organiser is the Japan Sumo Association (Nihon Sumo Kyokai), which sells tickets through its official ticketing site. That's also where the tournament dates and seating plans appear.
+There are three kinds of seat, and the choice decides your day. The organiser is the Japan Sumo Association (Nihon Sumo Kyokai), which sells tickets through its official ticketing site. That's also where the tournament dates and seating plans appear. Children aged four and over need a ticket of their own.
 
 - **Tamari-seki (ringside):** floor cushions right beside the dohyo. You get a close view and a real chance that a wrestler lands in your lap. Eating, drinking and photography aren't allowed here.
 - **Masu-seki (box seats):** square floor boxes with cushions, sold as whole boxes, usually for four. They're cramped for long legs, but they're where most of the eating, drinking and conversation happens.
 - **Isu-seki (chairs):** tiered seating on the upper level. The back rows are far from the ring, but you get the full view of the hanging roof.
 
-Weekend days and the final days usually draw the biggest demand. Opening day and the closing Sunday both fall on weekends this year. The Sumo Association has sold a limited batch of same-day upper-tier tickets at the venue box office in past tournaments. Whether it does so for any given tournament is the association's decision.
+**January 2027 is sold out on all 15 days**, and when that happens the box office sells no tickets on the day. Resale sites are a gamble. Tickets may be passed on to family or friends without profit, but resale without the association's permission is banned, and people who trade in tickets can be refused entry.
+
+The 2027 calendar has five more tournaments. The next one is in Osaka from March 14 to 28, with tickets on sale from February 6. Sumo returns to the Kokugikan from May 9 to 23, on sale from April 10, and from September 12 to 26, on sale from August 7.
 
 ## Getting to Ryogoku
 
@@ -92,7 +95,7 @@ In the boxes, everyone takes their shoes off and leaves them on the edge of the 
 
 Fans shout a wrestler's ring name (shikona) as he steps up. They clap at a good win and stay quiet during the crouch. When a yokozuna loses to a lower-ranked wrestler, people sometimes throw their seat cushions at the ring. The association discourages it, but it still happens.
 
-Many visitors drift in and out during the morning. They step out to the museum or to eat, then settle in for good once the top-division ring-entering starts.
+A ticket covers the whole day, and the hall allows one re-entry, up to 5pm. Many visitors use it to step out for a meal or a museum, then settle in for good once the top-division ring-entering starts.
 
 ## Chicken, Chanko and the Hall's Own Kitchen
 

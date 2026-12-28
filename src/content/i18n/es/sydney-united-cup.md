@@ -1,21 +1,21 @@
 ---
 lang: es
 slug: sydney-united-cup
-srcHash: 'ccc32c3c9c64'
+srcHash: '6b8775fadf33'
 title: 'United Cup: fechas, entradas y sede (Sídney)'
-description: La United Cup es un torneo de tenis por equipos mixtos. Las fechas de la edición de 2027 son del 1 al 10 de enero, con partidos repartidos entre Perth y Sídney; en Sídney, la sede es el Ken Rosewall Arena del Sydney Olympic Park.
-quickAnswer: La United Cup es un torneo de tenis por equipos mixtos. Las fechas de la edición de 2027 son del 1 al 10 de enero, con partidos repartidos entre Perth y Sídney; en Sídney, la sede es el Ken Rosewall Arena del Sydney Olympic Park. Este torneo de los circuitos ATP y WTA abre la temporada de tenis, y en unitedcup.com se publican las entradas y el calendario.
+description: La United Cup es un torneo de tenis por equipos mixtos. Las sesiones de Sídney son del 2 al 10 de enero de 2027 en el Ken Rosewall Arena, con la final el día 10.
+quickAnswer: La United Cup es un torneo de tenis por equipos mixtos que abre la temporada. En 2027, las sesiones de Sídney son del 2 al 10 de enero en el Ken Rosewall Arena del Sydney Olympic Park, donde también se juega la final, el 10 de enero. Perth, la otra sede, empieza el 1 de enero. Las sesiones diurnas comienzan a las 10:30 y las nocturnas a las 17:30, y a las entradas se llega desde unitedcup.com.
 faq:
   - q: ¿Cuándo es la United Cup en 2027?
-    a: Las fechas de la edición de 2027 son del 1 al 10 de enero, con partidos repartidos entre Perth y Sídney. En unitedcup.com se publican el orden de juego de cada jornada y las eliminatorias que se disputan en Sídney.
+    a: Las sesiones de Sídney son del sábado 2 al domingo 10 de enero de 2027. Los cuartos de final son el 7 y el 8 de enero, las semifinales el 9 y la final el 10. Perth, la otra sede, empieza el 1 de enero.
   - q: ¿Dónde se juega la United Cup en Sídney?
     a: La sede de Sídney es el Ken Rosewall Arena, la pista principal del Sydney Olympic Park Tennis Centre. Se encuentra en Homebush, a unos 15 km al oeste del centro de la ciudad.
   - q: ¿Cómo se llega al Ken Rosewall Arena en transporte público?
     a: La mayoría de los aficionados toma el tren hasta la estación Olympic Park (Olympic Park Station), a 10–15 minutos a pie del complejo de tenis. Los ferris del río Parramatta también paran en el muelle de Sydney Olympic Park, desde donde hay que tomar un autobús hasta las pistas. Para pagar el billete sirven la tarjeta Opal y las tarjetas bancarias o los móviles sin contacto.
   - q: ¿Dónde se venden las entradas para la United Cup?
-    a: Las entradas y la información sobre las sesiones se publican en la web oficial, unitedcup.com, donde también figuran los precios y las categorías de asiento.
+    a: Las vende Ticketmaster, y la web oficial, unitedcup.com, enlaza con la página de venta. Cada entrada vale para una sesión de tres partidos. Las entradas suelen incluir el viaje en tren de ida y vuelta a Olympic Park, salvo la tasa de las estaciones del aeropuerto.
   - q: '¿Sesión diurna o nocturna: cuál es mejor?'
-    a: Las sesiones nocturnas suelen reunir a más público, con más ambiente, y temperaturas más suaves. Las diurnas son más calurosas, pero dejan más tiempo para recorrer las pistas exteriores y ver los entrenamientos.
+    a: Las sesiones nocturnas empiezan a las 17:30 y suelen reunir a más público, con más ambiente y temperaturas más suaves. Las diurnas empiezan a las 10:30, cuando ya aprieta el calor, pero una cubierta sobre todo el estadio da sombra a los asientos.
 ---
 
 ## El primer saque de la temporada
@@ -28,17 +28,25 @@ El torneo nació en 2023 como sucesor de la ATP Cup. Estados Unidos ganó la pri
 
 ## Fechas y reparto entre Perth y Sídney
 
-Las fechas de la edición de 2027 son del 1 al 10 de enero, y la competición se reparte entre dos ciudades: Perth y Sídney. Esa división es la peculiaridad del calendario del torneo. Los equipos se agrupan por ciudad, de modo que los países que juegan en Sídney no forman el cuadro completo. La otra mitad compite en el extremo opuesto del continente, donde en verano los relojes van tres horas por detrás.
+El torneo es del 1 al 10 de enero de 2027 y se reparte entre dos ciudades: Perth empieza el 1 de enero y Sídney, el 2. Los equipos se agrupan por ciudad, de modo que los países que juegan al principio en Sídney no forman el cuadro completo. La otra mitad compite en el extremo opuesto del continente, donde en verano los relojes van tres horas por detrás.
+
+Estas son las sesiones de Sídney:
+
+- **Del 2 al 5 de enero, fase de grupos:** 10:30 y 17:30
+- **6 de enero, fase de grupos:** solo 10:30
+- **7 y 8 de enero, cuartos de final:** solo 17:30
+- **9 de enero, semifinales:** 10:30 y 17:30
+- **10 de enero, final:** 17:30
 
 En la web del organizador, unitedcup.com, figuran el cuadro completo, el orden de juego y las eliminatorias asignadas a Sídney. El torneo forma parte de los circuitos ATP y WTA.
 
-Como el juego empieza el día de Año Nuevo, muchos visitantes encajan alguna sesión en unas vacaciones en Sídney que ya incluyen los fuegos artificiales de Nochevieja sobre la bahía.
+Como la primera sesión de Sídney es el 2 de enero, muchos visitantes encajan alguna en unas vacaciones que ya incluyen los fuegos artificiales de Nochevieja sobre la bahía.
 
 ## Ken Rosewall Arena, Sydney Olympic Park
 
 La sede de Sídney es el Ken Rosewall Arena, la pista principal del Sydney Olympic Park Tennis Centre. Se encuentra en Homebush, a unos 15 km al oeste del centro de la ciudad. El complejo de tenis se construyó para los Juegos Olímpicos de Sídney 2000, y el estadio lleva el nombre de Ken Rosewall, campeón nacido en Sídney que ganó grandes torneos a lo largo de tres décadas.
 
-Las gradas forman un cuenco de fuerte pendiente en torno a una única pista dura, así que incluso las filas superiores quedan cerca del juego. Alrededor del estadio, el recinto se abre en amplias explanadas y pistas exteriores. Los días de partido, los paseos que las unen se llenan de aficionados con los colores de sus equipos.
+Las gradas forman un cuenco de fuerte pendiente en torno a una única pista dura, así que incluso las filas superiores quedan cerca del juego. Una cubierta de tela se extiende sobre todo el estadio. Alrededor del estadio, el recinto se abre en amplias explanadas y pistas exteriores. Los días de partido, los paseos que las unen se llenan de aficionados con los colores de sus equipos.
 
 El propio Sydney Olympic Park es un gran distrito planificado de estadios, zonas verdes y amplios bulevares. Se levantó para los Juegos sobre antiguos terrenos industriales a orillas del río Parramatta.
 
@@ -46,7 +54,7 @@ El propio Sydney Olympic Park es un gran distrito planificado de estadios, zonas
 
 La mayoría de los aficionados va al tenis en tren.
 
-- **Tren:** la estación Olympic Park (Olympic Park Station) está dentro del recinto, a unos 10–15 minutos a pie del complejo de tenis. Los servicios regulares pasan por Lidcombe, y en las jornadas de grandes eventos suele haber trenes adicionales con un trayecto más directo desde Central.
+- **Tren:** la estación Olympic Park (Olympic Park Station) está dentro del recinto, a unos 10–15 minutos a pie del complejo de tenis. Los servicios regulares pasan por Lidcombe, y en las jornadas de grandes eventos suele haber trenes adicionales con un trayecto más directo desde Central. Las entradas suelen incluir el viaje de ida y vuelta en tren a Olympic Park, salvo la tasa de las estaciones del aeropuerto.
 - **Ferri:** los ferris del río Parramatta paran en el muelle de Sydney Olympic Park, una opción pintoresca para quien sale de Circular Quay. Desde el muelle hasta las pistas hay que tomar un autobús o dar un largo paseo.
 - **Coche:** el recinto cuenta con grandes aparcamientos de varias plantas, y en los días de mayor afluencia se aplica el plan de gestión del tráfico de Olympic Park para eventos.
 
@@ -56,9 +64,9 @@ Muchos visitantes se alojan en el centro y se desplazan hasta el recinto para ca
 
 ## Entradas y sesiones
 
-Las entradas y el calendario de sesiones se publican en unitedcup.com, la página oficial de venta de entradas del torneo.
+Las entradas las vende Ticketmaster. La web oficial, unitedcup.com, enlaza con la página de venta y publica el calendario de sesiones.
 
-Las jornadas suelen dividirse en una sesión diurna y otra nocturna, cada una con su propia entrada. Las nocturnas atraen a más público, porque para entonces ha bajado el calor y quienes trabajan en oficinas pueden acercarse. Las diurnas convienen a las familias y a quienes quieren recorrer las pistas exteriores.
+La sesión diurna y la nocturna tienen entradas distintas, y cada una es una eliminatoria de tres partidos. Las puertas abren una hora o más antes del juego: a las 9:30 para las diurnas (a las 9:00 el 2 de enero) y a las 16:00 o 16:30 para las nocturnas. Si la diurna se alarga, la nocturna puede empezar más tarde. Las nocturnas atraen a más público, porque para entonces ha bajado el calor y quienes trabajan en oficinas pueden acercarse.
 
 Los precios y las categorías de asiento figuran en la web oficial. Las sesiones en las que juega el equipo local suelen ser las más codiciadas, ya que los aficionados australianos acuden en masa a animar a los suyos.
 
@@ -72,13 +80,14 @@ Aun así, las normas del tenis siguen vigentes. Unas pocas costumbres evitan pro
 - **Espere la pausa.** Los acomodadores retienen al público en los accesos a los pasillos hasta que los jugadores se sientan.
 - **Silencio en el saque.** Los ánimos cesan cuando quien saca bota la pelota y se reanudan al terminar el punto.
 - **Sin flash.** Las fotos están permitidas, pero no el flash durante el juego.
+- **Banderas de hasta 180 por 90 cm.** Las más grandes y las de países que no compiten se quedan fuera.
 
 El público australiano aplaude los buenos golpes de ambos lados y espera lo mismo de los visitantes. En los puestos de comida y bebida no se espera propina, y en todo el recinto lo normal es pagar con tarjeta o con el móvil.
 
 ## Verano en Olympic Park
 
-En enero, el oeste de Sídney es realmente caluroso. Por la tarde, las temperaturas del interior suelen superar con creces las de la costa, y el sol cae sin tregua sobre las gradas descubiertas. Los aficionados suelen llevar sombrero, protector solar y gafas de sol, y muchos eligen asientos en el lado que queda a la sombra conforme avanza el día.
+En enero, el oeste de Sídney es realmente caluroso. Por la tarde, las temperaturas del interior suelen superar con creces las de la costa. La cubierta protege del sol la pista y las gradas, pero en las explanadas y en el camino desde la estación apenas hay sombra. Los aficionados suelen llevar sombrero, protector solar y gafas de sol.
 
-En los recintos deportivos australianos hay puntos de recarga de agua repartidos por todas partes. Lo habitual para mantenerse hidratado durante una sesión larga es llevar una botella reutilizable vacía.
+En las fuentes del recinto hay agua potable gratis, y se puede entrar con botellas de plástico y comida propia. No se admiten vidrio, alcohol, bolsas grandes ni recipientes de más de 1,5 litros, y no hay guardarropa. No se acepta efectivo y no hay wifi público.
 
-Entre partido y partido, en las pistas exteriores se pueden ver de cerca entrenamientos y partidos de dobles. Fuera del complejo de tenis, el Bicentennial Park ofrece senderos a la sombra, humedales y pasarelas de madera para alejarse del gentío. Para cenar después de una sesión diurna, los restaurantes a orillas del río en Parramatta quedan a un corto trayecto hacia el oeste, y el centro de la ciudad está a menos de una hora en tren.
+Fuera del complejo de tenis, el Bicentennial Park ofrece senderos a la sombra, humedales y pasarelas de madera para alejarse del gentío. Para cenar después de una sesión diurna, los restaurantes a orillas del río en Parramatta quedan a un corto trayecto hacia el oeste, y el centro de la ciudad está a menos de una hora en tren.

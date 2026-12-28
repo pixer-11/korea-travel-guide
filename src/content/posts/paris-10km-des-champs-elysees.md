@@ -1,13 +1,13 @@
 ---
 title: '10km des Champs-Élysées: Dates, Tickets & Venue (Paris)'
-description: The 10km des Champs-Élysées date is Sunday 7 February 2027. The start is at 10:30 on Avenue des Champs-Élysées, near Pavillon Ledoyen in Paris's 8th arrondissement.
+description: The 10km des Champs-Élysées is set for Sunday 7 February 2027, first wave at 10:30. Bibs are collected on Friday or Saturday, never on race day.
 country: France
 region: Paris
 category: event
 pubDate: '2026-12-09'
 eventStartDate: '2027-02-07'
 eventEndDate: '2027-02-07'
-eventVerifiedOn: '2026-12-09'
+eventVerifiedOn: '2026-12-28'
 eventRecurring: true
 eventVenue: Avenue des Champs-Élysées
 eventFactsAsked: true
@@ -22,25 +22,29 @@ heroImage:
 tags:
   - paris
   - event
-quickAnswer: The 10km des Champs-Élysées date is Sunday 7 February 2027. The start is at 10:30 on Avenue des Champs-Élysées, near Pavillon Ledoyen in Paris's 8th arrondissement. This is the race's fifth edition, sponsored by FULFIL and part of the Paris Masters Circuit 2027. The closest metro stop to the start is Champs-Élysées–Clemenceau (Lines 1 and 13).
+quickAnswer: The 10km des Champs-Élysées date is Sunday 7 February 2027. The first wave starts at 10:30 on Avenue des Champs-Élysées, near Pavillon Ledoyen in Paris's 8th arrondissement. Bibs are collected there on Friday 5 or Saturday 6 February; none are handed out on race morning. This is the race's fifth edition, sponsored by FULFIL and part of the Paris Masters Circuit 2027. The closest metro stop to the start is Champs-Élysées–Clemenceau (Lines 1 and 13).
 faq:
   - q: When is the 10km des Champs-Élysées in 2027?
-    a: The date is Sunday 7 February 2027, and the start time is 10:30. This is the fifth edition of the race, which is part of the Paris Masters Circuit 2027.
+    a: The date is Sunday 7 February 2027, and the first wave starts at 10:30. This is the fifth edition of the race, which is part of the Paris Masters Circuit 2027.
   - q: Where exactly is the start?
     a: The start is on Avenue des Champs-Élysées near Pavillon Ledoyen, in the gardens at the lower, Concorde end of the avenue in the 8th arrondissement. The nearest metro is Champs-Élysées–Clemenceau (Lines 1 and 13), and Concorde is a few minutes' walk away.
   - q: Do foreign runners need a medical certificate?
-    a: French road races generally ask for either a Fédération Française d'Athlétisme licence or a Parcours Prévention Santé (PPS) health attestation, which is completed online. The race's registration page lists the documents it accepts.
+    a: No. Adults need either a licence from the Fédération Française d'Athlétisme or a Parcours Prévention Santé (PPS) attestation, an online health course at pps.athle.fr. The PPS is valid for three months, so it has to be done within the three months before the race.
   - q: What is the course surface like?
-    a: The roadway of the Champs-Élysées is granite setts, not smooth asphalt. The avenue also climbs gently from Concorde toward the Arc de Triomphe, so stretches heading west run slightly uphill.
+    a: Mostly city streets. The stretch on the Champs-Élysées, between the sixth and eighth kilometres, is paved with granite setts, not smooth asphalt. It climbs gently from the Rond-Point toward the Arc de Triomphe, then turns back down.
   - q: What is there to do near the start after the race?
     a: The Petit Palais, the Grand Palais, Place de la Concorde and Pont Alexandre III are all within a few minutes' walk. The Tuileries Garden leads on toward the Louvre.
 aiGenerated: true
 draft: false
 eventOffers:
   url: https://www.klikego.com/inscription/10km-des-champs-elysees-fulfil-2027/course-a-pied-running/1665608501151-7
+eventOrganizer:
+  name: Sport Concept Organisation
+  url: https://www.10kmchampselysees.fr/
+updatedDate: '2026-12-28'
 ---
 
-## A winter Sunday on the widest avenue in Paris
+## A winter Sunday on the Champs-Élysées
 
 On race morning, the Champs-Élysées belongs to runners. Most days the avenue is eight lanes of taxis and tour buses running between Place de la Concorde and the Arc de Triomphe. For the 10km des Champs-Élysées, runners in club vests and thermal layers fill that roadway instead.
 
@@ -51,13 +55,15 @@ The avenue is close to two kilometres long. It is lined with plane trees, and it
 The facts for this edition are short and fixed:
 
 - **Date:** Sunday 7 February 2027
-- **Start time:** 10:30
-- **Start area:** Avenue des Champs-Élysées, near Pavillon Ledoyen, 8th arrondissement
+- **Start time:** first wave at 10:30
+- **Start and finish:** Avenue des Champs-Élysées, near Pavillon Ledoyen, 8th arrondissement
+- **Bib pick-up:** Friday 5 February, 1pm to 7pm, and Saturday 6 February, 10am to 6:30pm
+- **Time limit:** 1 hour 30 minutes
 - **Edition:** the fifth
 - **Sponsor:** FULFIL
 - **Series:** one of the races in the Paris Masters Circuit 2027
 
-The start comes mid-morning. Sunrise in Paris in early February is around 8am, so runners usually warm up in full daylight.
+Runners leave in waves by target time, and the organiser writes to each of them with a start time. At the 2026 race the fastest wave left at 10:30 and the slowest at 11:50. Sunrise in Paris in early February is around 8am, so everybody warms up in full daylight.
 
 The temperature is a different story. Typical February highs in Paris are only in the single digits Celsius, and a mid-morning start rarely gets the warmest part of the day.
 
@@ -74,36 +80,38 @@ The nearest metro stations are:
 
 Line 1 runs under the whole avenue. That makes it the obvious line for runners staying anywhere along its route, from La Défense to Bastille and Vincennes.
 
-## Ten kilometres on setts and a slow climb
+## The route: Parc Monceau, the Champs-Élysées and the Seine
 
-This is the feature that makes the race unusual. The roadway of the Champs-Élysées is paved with granite setts, the same stones Tour de France riders rattle over on the race's final day. They feel firmer and less even than asphalt underfoot. Runners who usually race on smooth roads tend to notice them in the calves.
+The race is one loop, and it leaves the avenue almost at once. The organiser's map shows it crossing Place de la Concorde, then heading up Rue Royale and Boulevard Malesherbes to Parc Monceau. It returns by Boulevard Haussmann and Avenue Franklin D. Roosevelt. The Champs-Élysées comes between the sixth and eighth kilometres, up toward the Arc de Triomphe and back down. Avenue Montaigne and the bank of the Seine lead to the finish, in the same place as the start.
 
-The gradient is the second thing. From Concorde to the Arc de Triomphe the avenue climbs steadily, never steeply. Any stretch heading west runs slightly uphill, and any stretch heading back toward Concorde runs slightly downhill. Experienced runners usually save something for the uphill stretches rather than racing the opening downhill.
+The avenue's roadway is paved with granite setts, the same stones Tour de France riders rattle over on the race's final day. They feel firmer and less even than asphalt underfoot, and runners used to smooth roads tend to notice them in the calves. From the Rond-Point to the turn below the Arc, the avenue climbs steadily but never steeply. The way back is downhill.
 
-The exact course map belongs to the organiser. It is part of the race information distributed through the event's own channels, alongside the start-area plan.
+The map and a GPX file of the route are on the organiser's site, 10kmchampselysees.fr.
 
 ## Bibs, registration and the paperwork French races ask for
 
-At a road race, the "ticket" is a race bib, known in French as a *dossard*. Places are sold through the race's official registration channels. The entry fee is listed only through those channels.
+At a road race, the "ticket" is a race bib, known in French as a *dossard*. Places are sold on the registration site Klikego, linked from 10kmchampselysees.fr, and the race T-shirt is included.
 
-Paperwork catches out a lot of foreign runners. French road races generally ask entrants to show one of two documents:
+**No bibs are handed out on race morning, without exception.** They are collected on Friday 5 February from 1pm to 7pm or Saturday 6 February from 10am to 6:30pm, on the side lane at the bottom of the avenue, opposite Pavillon Ledoyen. Runners show an ID and the QR code that Klikego e-mails on Wednesday 3 February. A friend can collect the bib with that code and a copy of the runner's ID. Running on somebody else's bib is forbidden.
+
+Paperwork catches out a lot of foreign runners. A medical certificate is no longer asked for. Adults need one of two documents:
 
 - a running licence from the Fédération Française d'Athlétisme
-- a health attestation, the *Parcours Prévention Santé* (PPS), which is completed online
+- a *Parcours Prévention Santé* (PPS) attestation, an online health course at pps.athle.fr that is valid for three months
 
-The registration page for each race says which documents it accepts. Visitors from abroad who run French races regularly tend to sort this out at the same time as their entry, not in the final week.
+The document goes into the runner's Klikego account, and the bib is released only when the file is complete. The race is open from the French *cadet* age group, which starts at 16. Runners under 18 hand in a parental authorisation and a signed declaration instead.
 
 ## Race morning on the Champs-Élysées: how it works
 
-French road races follow a familiar rhythm, and knowing it helps. Runners usually arrive at the start area well before 10:30. They drop bags, queue for portable toilets and warm up on the pavements around the gardens. Many wear an old layer to the start and peel it off just before the gun.
+Runners usually arrive at the start area well before their wave. The free bag drop is in trucks on Avenue Winston-Churchill from 9:30am to 1:30pm and takes bags up to 40 by 60 cm. The colour of the bib shows which start zone to go to. Pacers for 40, 45, 50, 55 and 60 minutes run with a flag on their backs, and a warm-up with music begins about 20 minutes before the start. Many runners wear an old layer to the line and peel it off just before the gun.
 
-Along the course, spectators shout *"Allez!"* followed by the runner's name if it is printed on the bib. A clap and *"bon courage"* works for strangers. The drinks station is called the *ravitaillement*, and runners take a cup and keep moving to the side, not stopping in the middle of the road.
+Along the course, spectators shout *"Allez!"* followed by the runner's name if it is printed on the bib. A clap and *"bon courage"* works for strangers. **There is no water along the route.** Disposable cups and bottles are banned, so food and drink wait only at the finish, and anyone who needs a drink on the way carries it. After 1 hour 30 minutes the roads reopen to traffic, and the organiser is no longer responsible for anybody still running.
 
 For people watching, a few habits keep things smooth:
 
 - **Crossing:** spectators cross the avenue only where marshals open a gap, never between runners.
 - **Getting there:** most arrive by metro, because the roadway is given over to the race for the morning.
-- **Choosing a spot:** the area around the Rond-Point des Champs-Élysées is popular, with metro access at Franklin D. Roosevelt and plenty of pavement.
+- **Choosing a spot:** around the Rond-Point des Champs-Élysées the runners come past twice, on the way up and on the way down. There is metro access at Franklin D. Roosevelt and plenty of pavement.
 - **Paying:** cafés along the avenue take contactless card payment as standard, so a coffee afterwards needs no cash.
 
 ## Before and after: the lower Champs-Élysées

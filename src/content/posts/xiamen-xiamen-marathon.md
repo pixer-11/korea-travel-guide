@@ -1,6 +1,6 @@
 ---
 title: 'Xiamen Marathon: Dates, Tickets & Venue (Xiamen)'
-description: The Xiamen Marathon takes place in Xiamen, China, on January 10, 2027, with a field of around 35,000 runners.
+description: The Xiamen Marathon is on January 10, 2027, with a 7am start and 35,000 runners. It is a full marathon only, starting and finishing at the exhibition centre.
 country: China
 region: Xiamen
 category: event
@@ -21,61 +21,72 @@ gallery: []
 tags:
   - xiamen
   - event
-quickAnswer: The Xiamen Marathon takes place in Xiamen, China, on January 10, 2027, with a field of around 35,000 runners. It is one of China's largest road races, and its course runs along the city's seafront on Xiamen Island. Entries, the start venue and race-day logistics come from the organiser's official channels, and places are usually allocated by ballot.
+quickAnswer: The Xiamen Marathon is on Sunday, January 10, 2027, in Xiamen, China, with a 7am start and 35,000 runners. It is a full marathon only, with no half marathon or fun run on the day. The start and finish are at the Xiamen International Conference and Exhibition Center, and the course follows the seafront of Xiamen Island. Entries for 2027 were settled by ballot and by qualifying times, and they are closed.
 faq:
   - q: When is the Xiamen Marathon 2027?
-    a: It takes place on Sunday, January 10, 2027, in Xiamen, China.
+    a: It is on Sunday, January 10, 2027, in Xiamen, China. The first wave starts at 7am, and the start line closes 15 minutes after the last wave.
   - q: How do you get a place in the Xiamen Marathon?
-    a: Registration is usually online through the official race site or its WeChat account. Demand is higher than the number of places, so bibs are usually given out by ballot. Foreign runners register with their passport details.
+    a: Places come by ballot or by a qualifying time. For 2027, pre-registration ran from September 23 to October 14, 2026, the draw was on October 22, and the waiting list closed on December 25. Around 10,000 places went to runners with qualifying times. Foreign runners register with their passport details.
   - q: Where does the race run?
-    a: In recent editions the course has followed the Huandao Road seafront on Xiamen Island. The organiser's official site publishes the start location and course map for each edition.
+    a: It starts and finishes at the Xiamen International Conference and Exhibition Center. The course follows the seafront along Huandao Road, crosses Yanwu Bridge to Lujiang Road and Hubin South Road, and comes back the same way.
   - q: What is the weather like for the race?
     a: Xiamen winters are mild and fairly dry, with cool mornings that warm up later in the day. Wind off the sea along the coastal road is the main thing runners have to deal with.
   - q: Where should runners stay?
     a: Most visiting runners stay in Siming District, near the seafront or Zhongshan Road. On race morning the metro and walking are the easiest options while roads are closed.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-27'
+eventVerifiedOn: '2026-12-28'
 eventOrganizer:
   name: Xiamen Marathon Organizing Committee
   url: https://www.xmim.org/
 eventOffers:
   url: https://www.xmim.org/
 eventVenue: Xiamen International Conference and Exhibition Center
+updatedDate: '2026-12-28'
 ---
 
 ## Sea on one side, the city on the other
 
 A marathon this big feels different by the water. On January 10, 2027, around 35,000 runners fill the roads of Xiamen Island, one of the largest fields at any road race in China.
 
-The race has been held since 2003, and in recent editions the route has followed the Huandao Road seafront. You spend long stretches with the Taiwan Strait to your left or right, palm-lined promenade underfoot and high-rise Siming District behind you. The course is famously flat and coastal, and it has a long reputation as one of the fastest marathons in China.
+The race has been held since 2003, and this is its 25th anniversary edition. The route follows the Huandao Road seafront. You spend long stretches with the Taiwan Strait to your left or right, palm-lined promenade underfoot and high-rise Siming District behind you. The course is famously flat and coastal, and it has a long reputation as one of the fastest marathons in China.
 
 ## The date and the field
 
-The 2027 edition takes place on Sunday, January 10, 2027. The race traditionally opens the Chinese marathon calendar, so it draws serious domestic club runners alongside elite fields. You will hear far more Mandarin and Minnan (Hokkien) on the start line than English.
+The 2027 edition is on Sunday, January 10, 2027, and the first wave starts at 7am. The race traditionally opens the Chinese marathon calendar, so it draws serious domestic club runners alongside elite fields. You will hear far more Mandarin and Minnan (Hokkien) on the start line than English.
 
-With around 35,000 participants, the field covers more than the full marathon. Chinese city marathons usually offer a half marathon too, and sometimes shorter fun-run distances. The organiser's official site publishes the race categories, the start location and the course map for each edition.
+All 35,000 places are for the full marathon. There is no half marathon and no fun run on the day. Runners start from 16 zones in eight waves, and the start line closes 15 minutes after the last wave.
+
+The start and finish are at the Xiamen International Conference and Exhibition Center. From there the course heads along Huandao South Road, over Yanwu Bridge and up Lujiang Road, turns on Hubin South Road and Hubin West Road, and comes back along the seafront.
+
+**The time limit is 6 hours** from the gun of your own wave, with cut-offs on the way:
+
+- 10 km in 1 hour 30 minutes
+- 20 km in 2 hours 50 minutes
+- 30 km in 4 hours 15 minutes
+- 40 km in 5 hours 45 minutes
 
 ## Getting a bib
 
-Entry works differently from many Western races. For big Chinese marathons, registration is usually done online through the official race site or its WeChat account, and demand usually goes beyond the places available. Bibs are then allocated by a ballot rather than first come, first served.
+Entry works differently from many Western races. Places go by ballot, plus about 10,000 for runners with a qualifying time, and never first come, first served. For 2027, pre-registration ran from September 23 to October 14, 2026, the draw was on October 22, and the waiting list closed on December 25. A place, bib or timing chip cannot be passed on to someone else.
 
 What foreign runners typically need:
 
+- An age of at least 20 (born before January 1, 2007)
 - A passport, with the name matching the registration exactly
-- A medical or health declaration, which Chinese races commonly require
-- Proof of a previous finishing time for some categories
+- From the age of 65, a commitment form co-signed by a family member
 - A way to read Chinese pages, since English versions are often limited
+- A medical exam within the last month, which the organiser recommends
 
-Race packs are usually collected in person at an expo in the days before the race, with your passport. Runners from abroad therefore tend to arrive in Xiamen at least two days early.
+Race packs are collected before race day. The organiser publishes the place and times about a week ahead on the official site, in the WeChat account 厦门马拉松赛 and in its mini program. There is also a road-running expo in the same exhibition centre, dated January 7 to 9. Runners from abroad therefore tend to arrive in Xiamen at least two days early.
 
 ## Race morning on Xiamen Island
 
-Race mornings here follow a familiar pattern. Roads close across a wide part of the island and the metro becomes the main way to move. Xiamen Metro opens early on race day for many big city events, and runners mostly use it or walk from nearby hotels rather than look for taxis.
+Race mornings here follow a familiar pattern. Bags are dropped at the start and can be collected until 2:30pm. Roads close across a wide part of the island and the metro becomes the main way to move. Xiamen Metro opens early on race day for many big city events, and runners mostly use it or walk from nearby hotels rather than look for taxis.
 
 January weather is in the race's favour. Xiamen winters are mild and dry by southern Chinese standards, with cool mornings that warm up by midday. Sea wind along Huandao Road is the main variable. Runners usually start in a disposable layer and drop it in the corrals.
 
-Most visiting runners stay in Siming District, near the seafront or Zhongshan Road. That keeps the start and finish areas, and the post-race food, within a short ride.
+Most visiting runners stay in Siming District, near the seafront or Zhongshan Road. The exhibition centre with the start and finish is in the same district, on the east coast of the island. Zhongshan Road, with the post-race food, is on the west side.
 
 ## Running it the way the Xiamen crowd does
 

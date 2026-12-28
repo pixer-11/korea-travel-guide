@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: tokyo-hatsu-basho-january-grand-sumo-tournament
-srcHash: 'f69096032ff6'
+srcHash: '04c6bfc85175'
 title: 'Hatsu Basho (Gran Torneo de Sumo de Enero): fechas, entradas y sede (Tokio)'
-description: Las fechas del Hatsu Basho (Gran Torneo de Sumo de Enero) de 2027 son del 10 al 24 de enero, en el Ryogoku Kokugikan del barrio tokiota de Ryogoku. Las entradas las vende la Asociación Japonesa de Sumo a través de sus canales oficiales.
-quickAnswer: Las fechas del Hatsu Basho (Gran Torneo de Sumo de Enero) de 2027 son del 10 al 24 de enero, y la sede es el Ryogoku Kokugikan, en el barrio de Ryogoku (Tokio). La venta de entradas corre a cargo de la Asociación Japonesa de Sumo a través de sus canales oficiales. Durante 15 días hay combates de la mañana a la tarde, y los de la máxima división ocupan el final de la tarde. La estación de Ryogoku, de la línea JR Sobu, queda justo al lado del pabellón.
+description: El Hatsu Basho (Gran Torneo de Sumo de Enero) es del 10 al 24 de enero de 2027 en el Ryogoku Kokugikan de Tokio. Las entradas de los 15 días están agotadas.
+quickAnswer: El Hatsu Basho, el Gran Torneo de Sumo de Enero, es del 10 al 24 de enero de 2027 en el Ryogoku Kokugikan de Tokio. Las entradas de los 15 días están agotadas y no se venden entradas en el mismo día. Las puertas abren a las 8:45 casi todos los días, los combates principales empiezan hacia las 14:00 y el último termina hacia las 18:00. La estación de Ryogoku, de la línea JR Sobu, queda justo al lado del pabellón.
 faq:
   - q: ¿Cuándo es el Hatsu Basho de 2027?
     a: Son 15 días de competición, del domingo 10 al domingo 24 de enero de 2027. Es el primero de los seis Grandes Torneos de Sumo que se disputan cada año en Japón.
   - q: ¿Dónde se disputa el torneo de sumo de enero y cómo se llega?
     a: La sede es el Ryogoku Kokugikan, en el barrio tokiota de Ryogoku. Desde la salida oeste de la estación de Ryogoku, en la línea JR Sobu, el pabellón está a un corto paseo. La estación de Ryogoku de la línea Toei Oedo también queda a pocos minutos a pie.
   - q: ¿Quién vende las entradas del Hatsu Basho?
-    a: 'Las vende la Asociación Japonesa de Sumo, organizadora del torneo, en su web oficial de venta de entradas. Hay tres tipos de localidad: junto al ring (tamari-seki), palcos en el suelo para cuatro personas (masu-seki) y sillas en la grada superior (isu-seki).'
+    a: 'Las vende la Asociación Japonesa de Sumo, organizadora del torneo, en su web oficial de venta de entradas. Las de los 15 días de enero de 2027 están agotadas y en la taquilla no se vende nada en el mismo día. Hay tres tipos de localidad: junto al ring (tamari-seki), palcos en el suelo para cuatro personas (masu-seki) y sillas en la grada superior (isu-seki).'
   - q: ¿Cuánto tiempo conviene quedarse ese día?
-    a: Los combates empiezan por la mañana y terminan al final de la tarde. Muchos visitantes entran después de comer y se quedan hasta ver la ceremonia de entrada al ring de la máxima división y sus combates, que llenan el final de la tarde.
+    a: Las puertas abren a las 8:45; el 22 y el 23 de enero, a las 10:30, y el 24, a las 10:00. Los combates terminan hacia las 18:00. Muchos visitantes entran después de comer y se quedan hasta ver la ceremonia de entrada al ring de la máxima división y sus combates, que llenan el final de la tarde.
   - q: ¿Se puede comer en el asiento?
     a: Sí, tanto en los palcos como en las sillas; el yakitori y el bento del pabellón son lo habitual. En las localidades tamari, junto al ring, no se permite comer, beber ni hacer fotos.
 ---
@@ -26,7 +26,7 @@ El año del sumo arranca con el Hatsu Basho, el primero de los seis Grandes Torn
 
 ## Del tambor matinal al último combate
 
-La jornada empieza con calma y termina con estruendo. Por la mañana combaten las divisiones inferiores ante un pabellón casi vacío, y sobre la arcilla se van turnando luchadores jóvenes, algunos todavía adolescentes. Los combates se suceden con rapidez y es posible sentarse casi en cualquier sitio que nadie haya ocupado aún.
+La jornada empieza con calma y termina con estruendo. Por la mañana combaten las divisiones inferiores ante un pabellón casi vacío, y sobre la arcilla se van turnando luchadores jóvenes, algunos todavía adolescentes. Los combates se suceden con rapidez, y la mayoría de los asientos de alrededor sigue vacía hasta la tarde.
 
 A lo largo de la tarde el público va llenando las gradas. Al caer la tarde el ambiente cambia: es el momento del dohyo-iri, la ceremonia en la que los luchadores de la máxima división entran al ring. Lucen unos pesados delantales bordados llamados kesho-mawashi, y el yokozuna ejecuta su propio ritual por separado.
 
@@ -40,13 +40,15 @@ El combate en sí suele durar apenas unos segundos. Casi todo el tiempo se va en
 
 ## Localidades: palcos, primera fila y grada superior
 
-Hay tres tipos de localidad, y la elección marca toda la jornada. El torneo lo organiza la Asociación Japonesa de Sumo (Nihon Sumo Kyokai), que vende las entradas en su web oficial de venta de entradas. Allí se publican también las fechas del torneo y los planos de las localidades.
+Hay tres tipos de localidad, y la elección marca toda la jornada. El torneo lo organiza la Asociación Japonesa de Sumo (Nihon Sumo Kyokai), que vende las entradas en su web oficial de venta de entradas. Allí se publican también las fechas del torneo y los planos de las localidades. Los niños necesitan entrada propia a partir de los cuatro años.
 
 - **Tamari-seki (junto al ring):** cojines en el suelo pegados al dohyo. La vista es cercanísima y existe una posibilidad muy real de que un luchador acabe cayéndole encima. Aquí no se permite comer, beber ni hacer fotos.
 - **Masu-seki (palcos):** recintos cuadrados en el suelo con cojines, que se venden enteros, normalmente para cuatro personas. Para quien tenga las piernas largas resultan estrechos, pero es donde más se come, se bebe y se conversa.
 - **Isu-seki (sillas):** gradas escalonadas en el nivel superior. Las últimas filas quedan lejos del ring, pero ofrecen una vista completa del tejado suspendido.
 
-Los fines de semana y los últimos días suelen concentrar la mayor demanda. Este año, tanto la jornada inaugural como el domingo de clausura caen en fin de semana. En torneos anteriores, la Asociación de Sumo ha vendido en la taquilla del recinto un número limitado de entradas para la grada superior el mismo día. Hacerlo o no en cada torneo es decisión de la asociación.
+**Las entradas de enero de 2027 están agotadas para los 15 días** y, cuando eso ocurre, la taquilla no vende ninguna en el mismo día. Las webs de reventa son una lotería. Se permite ceder una entrada a familiares o amigos sin ganar dinero, pero la reventa sin permiso de la asociación está prohibida, y a quien comercia con entradas se le puede negar el acceso.
+
+El calendario de 2027 tiene otros cinco torneos. El siguiente es en Osaka, del 14 al 28 de marzo, con venta desde el 6 de febrero. En el Kokugikan, las próximas fechas son del 9 al 23 de mayo (venta desde el 10 de abril) y del 12 al 26 de septiembre (venta desde el 7 de agosto).
 
 ## Cómo llegar a Ryogoku
 
@@ -64,7 +66,7 @@ En los palcos, todo el mundo se descalza y deja los zapatos en el borde del reci
 
 Cuando un luchador sube al ring, el público grita su nombre de combate (shikona). Una buena victoria se premia con aplausos, y durante la fase en que los luchadores se agachan reina el silencio. Si un yokozuna pierde ante un rival de menor rango, a veces vuelan cojines hacia el ring. La asociación desaconseja esta práctica, pero sigue ocurriendo.
 
-Por la mañana, muchos visitantes entran y salen: se escapan al museo o a comer y, cuando empieza la entrada al ring de la máxima división, se acomodan ya para el resto de la jornada.
+La entrada vale para toda la jornada y se puede volver a entrar una sola vez, antes de las 17:00. Muchos visitantes aprovechan para ir a un museo o a comer y, cuando empieza la entrada al ring de la máxima división, se acomodan ya para el resto del día.
 
 ## Pollo, chanko y la cocina del propio pabellón
 
