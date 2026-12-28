@@ -11,7 +11,7 @@
 //  Env: ANTHROPIC_API_KEY. LIMIT, CONCURRENCY (default 6), START (slug offset).
 // ─────────────────────────────────────────────────────────────
 import './lib/env.mjs';
-import { heroTierReason } from './lib/event-hero-tier.mjs';
+import { judgePhoto, photoFindingNow } from './lib/audit-photo.mjs';
 import regionCovers from '../data/region-covers.json' with { type: 'json' };
 import { crowdClaimSupported } from './lib/crowd-claim.mjs';
 import { recordBacksQuote, recordFactLines } from './lib/record-claim.mjs';
@@ -184,9 +184,11 @@ async function main() {
         }
         const heroNow = p.data.heroImage?.url;
         const v = heroNow ? vision[`${p.slug}\x01${heroNow}`] : null;
-        if (carriedRow.image && v && v.verdict !== 'MISMATCH') {
-          console.log(`    · ${p.slug}: photo since judged ${v.verdict} — dropping the carried finding`);
-          delete carriedRow.image;
+        const said = carriedRow.image;
+        const stands = photoFindingNow(said, { data: p.data, verdict: v, covers: regionCovers });
+        if (said !== stands) {
+          console.log(`    · ${p.slug}: "${said.slice(0, 40)}" no longer describes its photo (${v?.verdict ?? (heroNow ? 'replaced or city photo' : 'removed')}) — ${stands ? `now "${stands}"` : 'dropping the carried finding'}`);
+          if (stands) carriedRow.image = stands; else delete carriedRow.image;
         }
         if (carriedRow.image || carriedRow.prose || carriedRow.imageError || carriedRow.proseError) carried.push(carriedRow);
       }
@@ -215,7 +217,7 @@ async function main() {
   const editorReplies = await runBatch(client, todo.map((p) => ({ id: p.slug, params: editorParams(p) })), { waitMin: 60 });
 
   const results = [...carried];
-  let imgBad = 0, proseBad = 0, doneN = 0;
+  let imgBad = 0, proseBad = 0, doneN = 0, cityPhotos = 0;
   const queue = [...todo];
   await Promise.all(Array.from({ length: CONCURRENCY }, async () => {
     for (;;) {
@@ -223,30 +225,18 @@ async function main() {
       if (!p) return;
       const r = { slug: p.slug, category: p.data.category, region: p.data.region };
       try {
-        if (!p.data.heroImage?.url) r.image = 'NO HERO';
-        else if (p.visionVerdict) {
-          // Already judged by the daily patrol for this exact hero — reuse it
-          // rather than paying for the same verdict twice.
-          if (p.visionVerdict.verdict === 'MISMATCH') { r.image = p.visionVerdict.reason; imgBad++; }
-        } else {
-          const subject = p.data.place?.name || p.data.title;
-          const vis = await verifyHeroImage({
-            url: p.data.heroImage.url, name: subject, category: p.data.category,
+        // City photos on events are not asked about: every answer led to the
+        // same place (lib/audit-photo, 2026-12-28).
+        const photo = await judgePhoto({
+          data: p.data, verdict: p.visionVerdict, covers: regionCovers,
+          ask: () => verifyHeroImage({
+            url: p.data.heroImage.url, name: p.data.place?.name || p.data.title, category: p.data.category,
             region: p.data.region, country: p.data.country, eventMode: p.data.category === 'event',
-          });
-          // A download or API failure is not an image defect; as imageError it
-          // is retried next week instead of banked as a finding (2026-09-02).
-          if (!vis.ok && /vision unavailable|no-api-key|vision check failed/i.test(vis.reason || '')) r.imageError = vis.reason.slice(0, 60);
-          else if (!vis.ok && p.data.category === 'event' && heroTierReason(p.data.heroImage.url, p.data, regionCovers)) {
-            // Third tier (owner rule 2026-09-11): an event with no photograph
-            // of its own may wear a verified photo of its host city. The gate
-            // and audit-event-heroes both allow it; this audit used to report
-            // it as a failure, which is how "9 photos failed" arrived in the
-            // owner's Saturday message with nothing for a patrol to do.
-            console.log(`    · ${p.slug}: city photo on an event — third tier, not a failure`);
-          }
-          else if (!vis.ok) { r.image = vis.reason; imgBad++; }
-        }
+          }),
+        });
+        if (photo.cityPhoto) cityPhotos++;
+        if (photo.image) { r.image = photo.image; if (photo.image !== 'NO HERO') imgBad++; }
+        if (photo.imageError) r.imageError = photo.imageError;
       } catch (e) { r.imageError = e.message.slice(0, 60); }
       try {
         const issues = await editorCheck(p, editorReplies.get(p.slug) ?? null);
@@ -353,8 +343,17 @@ async function main() {
   // kept one would bring the finding back, and full-audit-seen.json has to
   // remember what the model said, or an unchanged guide would be excused for
   // good after its mark ran out (Codex, 2026-12-24).
+  // A photo finding is checked here as well: a row kept from an older report
+  // never passed the carry step above, and that is how posts that had long been
+  // given a photo went on being counted as photoless (2026-12-28).
+  const dataOf = new Map(posts.map((p) => [p.slug, p.data]));
   const report = results.flatMap((row) => {
     const { prose, ...rest } = row;
+    const data = dataOf.get(row.slug);
+    if (rest.image && data) {
+      const now = photoFindingNow(rest.image, { data, verdict: vision[`${row.slug}\x01${data.heroImage?.url}`], covers: regionCovers });
+      if (now) rest.image = now; else delete rest.image;
+    }
     const stands = withoutCheckedFacts(prose, CHECKED, row.slug);
     if (stands.length) return [{ ...rest, prose: stands }];
     return rest.image || rest.imageError || rest.proseError ? [rest] : [];
@@ -364,7 +363,7 @@ async function main() {
   const covered = todo.length + skipped;
   await writeFile(OUT, JSON.stringify({ audited: covered, checkedNow: todo.length, skipped, at: new Date().toISOString(), imgBad, proseBad, results: report }, null, 2) + '\n', 'utf8');
   console.log(`\n📦 AUDIT DONE — ${covered} posts | image FAIL ${imgBad} | prose issues ${proseBad} → ${OUT}`);
-  console.log(`   (이번 실행에서 모델 호출: ${todo.length}편 · 지난 판정 재사용: ${skipped}편)`);
+  console.log(`   (이번 실행에서 모델 호출: ${todo.length}편 · 지난 판정 재사용: ${skipped}편 · 도시 사진이라 사진을 묻지 않은 행사 글: ${cityPhotos}편)`);
   const types = {};
   for (const r of report) for (const i of r.prose || []) types[i.type] = (types[i.type] || 0) + 1;
   console.log('prose issue types:', JSON.stringify(types));
