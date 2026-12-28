@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-27'
 eventStartDate: '2027-01-22'
 eventEndDate: '2027-01-31'
-eventVerifiedOn: '2026-12-27'
+eventVerifiedOn: '2026-12-28'
 eventRecurring: true
 eventOrganizer:
   name: CTM Festival
@@ -31,47 +31,54 @@ gallery:
 tags:
   - berlin
   - event
-quickAnswer: CTM Festival in Berlin is a festival for experimental and electronic music and art, and the 2027 dates are January 22-31, spread across several venues in the city's club and arts scene. Tickets and the full programme are published by the organiser on ctm-festival.de, including the ticket page at ctm-festival.de/festival-2027/tickets.
+quickAnswer: CTM Festival in Berlin is a festival for experimental and electronic music and art, and the 2027 dates are January 22-31. The 28th edition is called "Process...ing". Its venues include Radialsystem, Berghain, RSO.Berlin, the Volksbühne and Haus der Visionäre. Passes and single tickets are sold at ctm-festival.de/festival-2027/tickets.
 faq:
   - q: When is CTM Festival 2027?
     a: The dates are January 22-31, 2027, across several venues in Berlin.
   - q: Where are tickets for CTM Festival sold?
-    a: The organiser publishes ticket links, prices and ticket types at ctm-festival.de/festival-2027/tickets.
+    a: The organiser sells them at ctm-festival.de/festival-2027/tickets. There is a festival pass, a pass for each of the two weekends, a joint pass with transmediale, and tickets for single events. The passes leave out a few events, and the page names them.
   - q: Where does CTM Festival happen?
-    a: Events spread across Berlin clubs, theatres and arts spaces. Past editions used Berghain, HAU Hebbel am Ufer and Radialsystem. The venue for each event is listed in the programme on ctm-festival.de.
+    a: Events spread across Berlin clubs, theatres and arts spaces. For 2027 the organiser names Radialsystem, Berghain, RSO.Berlin, the Volksbühne am Rosa-Luxemburg-Platz, Morphine Raum and Haus der Visionäre, among others. The venue for each event is listed in the programme on ctm-festival.de.
   - q: What kind of music is at CTM?
     a: 'Experimental and electronic music plus art: concerts, club nights, installations and talks. It started in 1999 as Club Transmediale.'
   - q: Where do festival-goers usually stay?
     a: Many stay in Kreuzberg or Friedrichshain, since several venues are in or near those districts and night public transport links them.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 ## Ten nights of sound in a Berlin winter
 
-The 2027 dates are January 22-31. CTM Festival covers experimental and electronic music alongside art, and the programme spans ten days. It began in 1999 as Club Transmediale and grew into one of Europe's best-known gatherings for adventurous sound. It shares its end-of-January slot with transmediale, Berlin's long-running media art festival.
+The 2027 dates are January 22-31. It is the 28th edition, and its title is "Process...ing". CTM Festival covers experimental and electronic music alongside art, and the programme spans ten days. It began in 1999 as Club Transmediale and grew into one of Europe's best-known gatherings for adventurous sound. It shares its end-of-January slot with transmediale, Berlin's long-running media art festival.
 
 Expect concerts where the PA is the instrument, and club nights that run well past dawn. Expect installations, talks and workshops too. It is a festival for listening, as much as for dancing.
 
 ## Venues and the festival map
 
-There is no single site. Events spread across venues in Berlin's nightlife and arts scene, and past editions have used:
+There is no single site. For 2027 the organiser names a long list of venues in Berlin's nightlife and arts scene, among them:
 
-- Berghain, for club nights
-- HAU Hebbel am Ufer, for concerts and talks
-- Radialsystem, on the Spree
+- Berghain, with Panorama Bar and Säule, in Friedrichshain
+- Radialsystem, on the Spree near Ostbahnhof
+- RSO.Berlin, a club in Schöneweide in the south-east
+- Volksbühne am Rosa-Luxemburg-Platz, a theatre in Mitte
+- Haus der Visionäre and Festsaal Kreuzberg, on the edge of Treptow
+- HAU Hebbel am Ufer and Morphine Raum, in Kreuzberg
+- Hamburger Bahnhof, the museum of contemporary art, for the "Continuum" concerts on January 29 and 30
 
 The venue for each event is listed in the programme on ctm-festival.de. That site also shows the way to each venue, and most can be reached by U-Bahn or S-Bahn. Many festival-goers stay in Kreuzberg or Friedrichshain, because several venues sit in or near those districts and night trains connect them at weekends.
 
 ## Tickets and passes
 
-The organiser, CTM Festival, publishes ticket links at ctm-festival.de/festival-2027/tickets. The same site carries prices, ticket types and the full schedule.
+The organiser, CTM Festival, sells tickets at ctm-festival.de/festival-2027/tickets. You can choose a pass for the whole festival, for one of the two weekends (January 22-24 or 29-31) or a joint pass with transmediale.
+
+The passes don't cover everything. Among the exceptions are the workshops, the listening sessions at Bar Neiro, "Víddir" by Bára Gísladóttir in the Kaiser Wilhelm Memorial Church (Gedächtniskirche) on January 29 and "Death by Sun" by Tianzhuo Chen at HAU1 on January 28-31. The "Continuum" concerts cost extra too, though pass holders pay a reduced price. Films at Kino Arsenal are included, but pass holders have to reserve a seat.
 
 The programme mixes seated concerts with club nights. Smaller rooms have fixed capacity, so regulars usually pick the shows they care about most first and fill the rest of the ten days around them. Talks and daytime events often draw a different, slower crowd than the late sets.
 
 ## Getting through a CTM night like a Berliner
 
-Berlin club codes apply at the night events. At venues such as Berghain, staff put stickers over phone cameras at the door. Photographing the dancefloor is a serious breach. The door staff make the decision on entry, and a queue that chats loudly or arrives as a drunk group of six tends to do worse.
+Berlin club codes apply at the night events. Photography is banned completely at Berghain and RSO.Berlin, and staff put stickers over phone cameras at the door. At the other CTM venues it is generally allowed. The door staff make the decision on entry, and a queue that chats loudly or arrives as a drunk group of six tends to do worse.
 
 A few habits that help:
 

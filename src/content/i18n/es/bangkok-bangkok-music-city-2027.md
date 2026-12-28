@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: bangkok-bangkok-music-city-2027
-srcHash: '20d043bbd781'
+srcHash: '83d0543e3730'
 title: 'Bangkok Music City 2027: fechas, entradas y sedes (Bangkok)'
-description: Bangkok Music City 2027 es un congreso musical y festival de showcases de dos días en el Charoenkrung Creative District de Bangkok. Las fechas de esta edición son el 30 y el 31 de enero de 2027.
-quickAnswer: Bangkok Music City 2027 reúne durante dos días un congreso musical y un festival de showcases en el Charoenkrung Creative District de Bangkok. Las fechas de esta edición son el 30 y el 31 de enero de 2027. En bmcfestival.com figuran las entradas, el programa y la lista de sedes. Para llegar, la organización recomienda el MRT hasta Hua Lamphong, salida 1.
+description: Bangkok Music City 2027 es un festival de showcases y congreso musical en Charoenkrung, el 30 y el 31 de enero. La entrada es gratuita, con registro en su aplicación.
+quickAnswer: Bangkok Music City 2027 reúne durante dos días un congreso musical y un festival de showcases en el Charoenkrung Creative District de Bangkok. Las fechas de esta edición son el 30 y el 31 de enero de 2027. La entrada es gratuita, pero todos deben registrarse en la aplicación Bangkok Music City (BMC) y mostrar su código QR en cada escenario. El registro se cierra al completarse el aforo. Para llegar, la organización recomienda el MRT hasta Hua Lamphong, salida 1.
 faq:
   - q: ¿Cuándo y dónde es Bangkok Music City 2027?
-    a: Las fechas son el 30 y el 31 de enero de 2027. Las sedes se reparten por el Charoenkrung Creative District, a lo largo de la calle Charoen Krung (Charoen Krung Road), en el antiguo barrio ribereño de Bangkok.
+    a: Las fechas son el 30 y el 31 de enero de 2027. Las sedes se reparten por el Charoenkrung Creative District, a lo largo de la calle Charoen Krung (Charoen Krung Road), en el antiguo barrio ribereño de Bangkok. La página de venta indica las 15:00 para la apertura de puertas y las 16:00 para las primeras actuaciones; la organización anuncia los horarios exactos alrededor de una semana antes.
   - q: ¿Cómo se llega a Bangkok Music City?
     a: 'La organización recomienda el transporte público: el MRT hasta Hua Lamphong, salida 1. Las direcciones de las sedes figuran en bmcfestival.com.'
-  - q: ¿Dónde se publican las entradas y el programa?
-    a: La organización publica en bmcfestival.com las entradas, los tipos de pase, los precios y el programa de cada sede.
+  - q: ¿Es gratis Bangkok Music City y cómo hay que registrarse?
+    a: 'Sí, la entrada es gratuita. El registro se hace en la aplicación Bangkok Music City (BMC), para un día o para los dos, y genera un código QR que se escanea cada vez que se entra o se sale de la zona de un escenario. Una captura de pantalla no sirve. Hay dos pases de pago, que vende ThaiTicketMajor: el Priority Lane, con una cola más rápida en todos los escenarios, y el Delegate Pass, que da acceso al congreso.'
   - q: ¿Qué tipo de festival es?
     a: Es a la vez un congreso y un festival de showcases. Artistas tailandeses e internacionales ofrecen actuaciones breves en varias salas pequeñas, ante un público en el que se mezclan aficionados a la música y profesionales del sector.
   - q: ¿Qué hay cerca del festival?
@@ -20,11 +20,13 @@ faq:
 
 ## Un festival repartido por todo un barrio
 
-Aquí no hay escenario principal. Bangkok Music City 2027 combina en un mismo evento un congreso musical y un festival de showcases. Las fechas de esta edición son el 30 y el 31 de enero de 2027, y las actuaciones se reparten entre varias sedes del Charoenkrung Creative District. En el cartel conviven artistas tailandeses e internacionales.
+Aquí no hay escenario principal. Bangkok Music City 2027 combina en un mismo evento un congreso musical y un festival de showcases. Las fechas de esta edición son el 30 y el 31 de enero de 2027, y las actuaciones se reparten entre varias sedes del Charoenkrung Creative District. En el cartel conviven artistas tailandeses e internacionales. En 2026 la organización contó 86 artistas de 16 países en ocho escenarios y unos 16.000 asistentes.
 
 Los festivales de showcases tienen un ritmo propio. Las actuaciones son breves y las salas, pequeñas. Entre el público se mezclan los aficionados con gente del sector: programadores de salas y de festivales, así como personal de sellos discográficos, que acuden en busca de nuevos talentos. La parte del congreso añade charlas y reuniones pensadas para ese público profesional.
 
-La organización publica en bmcfestival.com las entradas, el programa y la lista de sedes. En la página de entradas aparecen los tipos de pase y sus precios, además de la sala en la que actúa cada artista.
+La entrada es gratuita, pero sin registro no se entra. Se hace en la aplicación Bangkok Music City (BMC), para un día o para los dos, y genera un código QR que se escanea cada vez que se entra o se sale de la zona de un escenario. Una captura de pantalla no lo sustituye. El registro sigue abierto hasta completar el aforo, y en un escenario lleno solo se entra a medida que sale gente.
+
+ThaiTicketMajor vende dos pases. El Priority Lane da derecho a una cola más rápida en todos los escenarios durante los dos días, y su pulsera se recoge en la zona de registro. El Delegate Pass está pensado para profesionales de la música e incluye el congreso, con sus mesas redondas, talleres y encuentros. La organización pide que los menores de 16 años vayan con uno de sus padres o un tutor. El cartel figura en bmcfestival.com.
 
 ## Charoen Krung, la vieja calle junto al río
 

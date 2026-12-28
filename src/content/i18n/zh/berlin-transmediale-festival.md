@@ -1,10 +1,10 @@
 ---
 lang: zh
 slug: berlin-transmediale-festival
-srcHash: '6c6ee5b0e826'
+srcHash: '27573425dadd'
 title: Transmediale 艺术节：日期、门票与场地（柏林）
 description: 柏林 Transmediale 艺术节迎来第40届周年庆，日程为2027年1月28日至31日，地点为韦丁区的 silent green Kulturquartier，主题为“groundstates”。
-quickAnswer: 柏林 Transmediale 艺术节迎来第40届周年庆，日程为2027年1月28日至31日，地点为韦丁区的 silent green Kulturquartier，主题为“groundstates”。门票页面设在 transmediale.de；同期展览“fragile currents”在柏林艺术学院（Akademie der Künste）展出，展期至2027年3月7日。
+quickAnswer: 柏林 Transmediale 艺术节迎来第40届周年庆，日程为2027年1月28日至31日，地点为韦丁区的 silent green Kulturquartier，主题为“groundstates”。门票页面设在 transmediale.de；同期展览“fragile currents”在柏林艺术学院（Akademie der Künste）展出，展期至2027年3月7日。1月27日在艺术学院、28日在 silent green 的两场开幕活动均免费。
 faq:
   - q: 2027年 Transmediale 的日期是哪几天？
     a: 本届艺术节日程为2027年1月28日至31日。这是第40届周年庆，主题为“groundstates”。同期展览“fragile currents”在柏林艺术学院展出，展期为2027年1月28日至3月7日。
@@ -13,7 +13,7 @@ faq:
   - q: 怎样前往 silent green Kulturquartier？
     a: 可乘地铁 U6 至 Wedding 站，或乘 U6/U9 至 Leopoldplatz 站；也可乘环线城铁 S41/S42 至 Wedding 站。公交方面，120路和147路停靠 S+U Wedding 站，M27路停靠 Nettelbeckplatz/S+U Wedding 站，247路停靠 Schererstraße 站。
   - q: 门票和节目单在哪里发布？
-    a: Transmediale 在 transmediale.de/en/2027/tickets-2027 发布门票信息，完整节目单则刊登在 transmediale.de 上，票价也一并公布在网站上。
+    a: Transmediale 在 transmediale.de/en/2027/tickets-2027 发售艺术节通票和单日票，完整节目单刊登在 transmediale.de 上。1月27日和28日的开幕活动免费。网上购买的通票须先在票证柜台换成手环才能入场。
   - q: 不会德语的游客适合参加这个艺术节吗？
     a: 适合。Transmediale 的讲座和圆桌讨论大多使用英语，艺术节也吸引了大批来自世界各地的艺术家和研究者。
 ---
@@ -22,7 +22,7 @@ faq:
 
 一月下旬的柏林，傍晚未到天就黑了。Transmediale 恰好用艺术、讲座和放映填满这段冬日时光，聚焦科技以及围绕科技的种种政治议题。2027年是艺术节创办40周年，本届主题为“groundstates”。
 
-本届日程为2027年1月28日至31日，四天的活动全部在韦丁区（Wedding）的 silent green Kulturquartier 举行。主办方 Transmediale 在 transmediale.de 上发布节目单和购票链接，门票页面位于 transmediale.de/en/2027/tickets-2027。
+本届日程为2027年1月28日至31日，四天的活动全部在韦丁区（Wedding）的 silent green Kulturquartier 举行。主办方 Transmediale 在 transmediale.de 上发布节目单和购票链接，门票页面位于 transmediale.de/en/2027/tickets-2027。1月28日（星期四）的开幕活动免费，通票适用于29日起的三天。仅凭网上购买的通票不能入场，要在 silent green 或艺术学院的票证柜台换成手环。
 
 艺术节的历史可追溯到20世纪80年代末，最初是一个录像艺术节。几十年来，它一路见证了媒介从录像带到网络、再到软件和机器学习的演变，如今已是欧洲历史最悠久的数字文化盛会之一。前来参加的既有艺术家、研究者、策展人和学生，也有不少只是来看看热闹的普通观众。
 
@@ -46,11 +46,11 @@ silent green 由韦丁区的老火葬场改建而成，这组砖石建筑群建�
 
 ## 柏林艺术学院的同期展览
 
-四天的艺术节只是周年庆的一部分。同期展览“fragile currents”在柏林艺术学院（Akademie der Künste）展出，展期为2027年1月28日至3月7日。
+四天的艺术节只是周年庆的一部分。同期展览“fragile currents”在柏林艺术学院（Akademie der Künste）展出，展期为2027年1月28日至3月7日。展览于1月27日傍晚6点起免费开幕。
 
 较长的展期带来两点便利：没能赶上四天艺术节的观众，到了二月仍能看到周年庆节目中相当重要的一部分；而白天泡在讲座里的参会者，往往会把看展留到之后某个清静的工作日。
 
-柏林艺术学院是柏林最重要的艺术机构之一。比起紧凑的艺术节日程，它的展厅能给装置作品留出更从容的空间。
+柏林艺术学院是柏林最重要的艺术机构之一。比起紧凑的艺术节日程，它的展厅能给装置作品留出更从容的空间。展览设在汉萨区 Hanseatenweg 10 号的馆舍，而不是勃兰登堡门旁边的那一栋。城铁 Bellevue 站距此约230米，地铁U9线 Hansaplatz 站约430米。从 silent green 出发，可在 Leopoldplatz 站乘U9到 Hansaplatz 站，主办方估计路上约需25分钟。1月31日之后，看展需要单独购票。
 
 ## 像老观众一样逛艺术节
 

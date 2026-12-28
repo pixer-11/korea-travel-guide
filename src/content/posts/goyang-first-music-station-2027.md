@@ -27,7 +27,7 @@ faq:
   - q: When and where is First Music Station 2027?
     a: It takes place on 30–31 January 2027 at KINTEX (Korea International Exhibition Center) in the Ilsan district of Goyang, just northwest of Seoul.
   - q: What is the nearest subway station to KINTEX?
-    a: KINTEX Station on GTX-A is closest to the exhibition halls, with Daehwa Station on Seoul Subway Line 3 a longer walk away.
+    a: KINTEX Station on GTX-A is closest to the exhibition halls, about 17 minutes from Seoul Station. Daehwa Station on Seoul Subway Line 3 is a slightly longer walk away, and the ride from central Seoul takes about an hour.
   - q: Who is on the lineup?
     a: News outlets have reported AxMxP joining the bill for these dates. The organiser publishes the full lineup and the day-by-day split on its official site.
   - q: Do I need ID to get in?
@@ -39,7 +39,7 @@ draft: false
 eventVerifiedOn: '2026-12-16'
 eventOffers:
   url: https://world.nol.com/en/ticket/products/26016908
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-28'
 ---
 
 ## Two days indoors at the coldest point of the year
@@ -64,7 +64,7 @@ The neighbours are useful on a long festival day:
 
 ## Getting to KINTEX from Seoul and the airports
 
-The closest stop is **KINTEX Station** on GTX-A, though Seoul Subway Line 3 also takes you to Daehwa Station. From there it is roughly a 15–20 minute walk or a short taxi ride to the halls.
+The closest stop is **KINTEX Station** on GTX-A, about 17 minutes from Seoul Station and about 10 minutes on foot from the halls. Seoul Subway Line 3 also takes you to Daehwa Station, a 10 to 15-minute walk or a short taxi ride away.
 
 From Gyeongbokgung or Jongno 3-ga in central Seoul, Line 3 takes you to Daehwa in close to an hour with no changes. Gimpo Airport is the nearer airport. Incheon International Airport has limousine bus routes into Ilsan.
 

@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: seoul-maroon-5-asia-tour-seoul
-srcHash: '88919d238402'
+srcHash: '87435de37780'
 title: 'Maroon 5 Asia Tour – Seoul: fecha, entradas y recinto (Seúl)'
 description: La fecha del Maroon 5 Asia Tour – Seoul es el 27 de enero de 2027. El recinto es KINTEX Hall 4 & 5, en Ilsan (Goyang), a las afueras de Seúl.
-quickAnswer: La fecha del Maroon 5 Asia Tour – Seoul es el 27 de enero de 2027. El recinto es KINTEX Hall 4 & 5, en Ilsan (Goyang), a las afueras de Seúl. Live Nation Korea organiza el concierto y vende las entradas en la página del evento en livenation.kr. Cae en miércoles por la noche y en pleno invierno, así que la mayoría de los fans planifica la velada pensando en el frío y en la vuelta a la ciudad.
+quickAnswer: La fecha del Maroon 5 Asia Tour – Seoul es el 27 de enero de 2027. El recinto es KINTEX Hall 4 & 5, en Ilsan (Goyang), a las afueras de Seúl. Live Nation Korea organiza el concierto y vende las entradas en la página del evento en livenation.kr. Desde la estación de Seúl, la línea GTX-A llega a la estación de KINTEX en unos 17 minutos, y los pabellones quedan a unos 10 minutos a pie.
 faq:
   - q: ¿Cuándo y dónde toca Maroon 5 en Seúl?
     a: La fecha de Seúl es el miércoles 27 de enero de 2027, en KINTEX Hall 4 & 5, un recinto situado en Ilsan (Goyang), a las afueras de Seúl. En el calendario de la gira, esta parada va entre la de Kaohsiung y los conciertos del Tokyo Dome.
   - q: ¿Dónde se venden las entradas?
-    a: El organizador es Live Nation Korea. En su página del evento en livenation.kr figuran los enlaces de venta y las categorías de localidades del concierto de Seúl.
+    a: El organizador es Live Nation Korea. En su página del evento en livenation.kr figuran los enlaces de venta y las categorías de localidades del concierto de Seúl. La edad mínima es de 12 años.
   - q: ¿Cómo se llega a KINTEX desde el centro de Seúl?
-    a: KINTEX está en Goyang, fuera del término municipal de Seúl, de modo que llegar exige un trayecto considerable. En kintex.com, el propio recinto publica las rutas en metro, autobús y coche. Al terminar el concierto, muchos fans piden un taxi con la aplicación Kakao T o vuelven en metro.
+    a: 'La línea GTX-A va de la estación de Seúl a la de KINTEX en unos 17 minutos, sin transbordos, y los pabellones quedan a unos 10 minutos a pie. La línea 3 del metro hasta la estación de Daehwa es más lenta: aproximadamente una hora desde el centro. Al terminar el concierto, muchos fans piden un taxi con la aplicación Kakao T o vuelven en tren.'
   - q: ¿Qué tiempo hace en Seúl a finales de enero?
     a: Hace frío. Las máximas diurnas rondan los 0 °C y por la noche es habitual bajar hasta unos -8 °C o menos. Cuando se llena, el pabellón se caldea, por eso los fans suelen ir vestidos por capas y con un abrigo que se pueda plegar.
   - q: ¿Dónde suelen alojarse los asistentes?
@@ -48,9 +48,9 @@ El promotor decide en cada concierto la distribución de la pista, ya sea de pie
 
 ## El factor Ilsan
 
-KINTEX no está en Seúl propiamente dicho, sino en Ilsanseo-gu, un distrito de Goyang, en la provincia de Gyeonggi. Se trata de una ciudad nueva planificada que creció en torno al parque del lago de Ilsan. Desde el centro de Seúl, llegar hasta allí supone un viaje de verdad y no un simple salto de un barrio a otro.
+KINTEX no está en Seúl propiamente dicho, sino en Ilsanseo-gu, un distrito de Goyang, en la provincia de Gyeonggi. Se trata de una ciudad nueva planificada que creció en torno al parque del lago de Ilsan. Aun así, la línea exprés GTX-A ha acortado el trayecto: unos 17 minutos desde la estación de Seúl hasta la de KINTEX y, después, unos 10 minutos a pie.
 
-En su propia web, kintex.com, el recinto publica las rutas en metro, autobús y coche. Muchos de los fans que salen del centro de la ciudad van en metro. Otros comparten taxi, una opción que a un grupo le sale a cuenta.
+La ruta de siempre es la línea 3 del metro de Seúl hasta Daehwa, su última estación: aproximadamente una hora desde el centro y, desde allí, entre 10 y 15 minutos a pie hasta los pabellones. En su propia web, kintex.com, el recinto publica las rutas en metro, autobús y coche.
 
 El momento crítico llega al final de la noche. Miles de personas abandonan a la vez un mismo pabellón en día laborable, y las colas para los taxis y los trenes crecen enseguida. Los fans que viven en Seúl suelen marcharse unos minutos antes del último bis o, simplemente, esperan dentro del complejo a que pase la primera avalancha.
 

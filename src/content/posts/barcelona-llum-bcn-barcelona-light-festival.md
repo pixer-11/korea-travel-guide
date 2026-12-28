@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-27'
 eventStartDate: '2027-02-05'
 eventEndDate: '2027-02-07'
-eventVerifiedOn: '2026-12-27'
+eventVerifiedOn: '2026-12-28'
 eventRecurring: true
 eventVenue: Poblenou
 eventOrganizer:
@@ -33,10 +33,10 @@ gallery:
 tags:
   - barcelona
   - event
-quickAnswer: Llum BCN (Barcelona Light Festival) is Barcelona's light arts festival, and its 16th edition is dated February 5–7, 2027, across streets and spaces of the Poblenou neighbourhood, centred on the DHub design museum at Glòries. Barcelona City Council organises it and publishes the programme, map and any ticket or access details on barcelona.cat/llumbcn/en/. It's an evening event, and most visitors walk the route on foot over two to three hours.
+quickAnswer: Llum BCN (Barcelona Light Festival) is Barcelona's light arts festival, and its 16th edition is dated February 5–7, 2027, across streets and spaces of the Poblenou neighbourhood, centred on the DHub design museum at Glòries. Some thirty installations are announced. The city's Institute of Culture organises the festival and publishes the programme, map and access details on barcelona.cat/llumbcn/en/. It's an evening event, and most visitors walk the route on foot over two to three hours.
 faq:
   - q: When is Llum BCN 2027?
-    a: The 16th edition of Llum BCN is dated February 5–7, 2027. The nightly switch-on hours and the full programme are on the official site, barcelona.cat/llumbcn/en/.
+    a: The 16th edition of Llum BCN is dated February 5–7, 2027, from Friday to Sunday. The nightly hours and the full programme are published on the official site, barcelona.cat/llumbcn/en/.
   - q: Where does Llum BCN take place?
     a: Across streets and spaces of the Poblenou neighbourhood, centred on the DHub (Disseny Hub Barcelona) at Plaça de les Glòries. Glòries station on metro line L1 is right beside the DHub.
   - q: Do I need tickets for Llum BCN?
@@ -47,6 +47,7 @@ faq:
     a: February evenings in Barcelona are usually around 10°C (50°F), and the open squares around Glòries catch the sea wind. A warm layer and shoes you can walk in for a few hours are enough.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 ## Light art in a factory district
@@ -57,9 +58,15 @@ Expect projections thrown across façades, sculptures that glow or pulse in squa
 
 ## The 16th edition: dates and organiser
 
-The dates for the 16th edition are February 5–7, 2027. The setting is Poblenou, with the DHub at its centre. Barcelona City Council is the organiser.
+The dates for the 16th edition are February 5–7, 2027, from Friday to Sunday. The setting is Poblenou, with the DHub at its centre. The organiser is the Barcelona Institute of Culture, part of the city council, and the architects Xevi Bayona and Núria Prieto are the artistic directors.
 
-The council publishes the full programme, the route map and any ticket or access information on its official site, barcelona.cat/llumbcn/en/. That page also lists the artists and the switch-on hours for each night. Earlier editions were largely free and open-air, with a handful of indoor works that managed entry by queue or pass.
+Some thirty installations are announced, by artists and by the city's universities. Three of them have been named in advance:
+
+- **Moulin Banal**, an inflatable light pavilion by the SelgasCano studio that you walk through
+- **La boca humeante de Etna**, a drawing and mapping piece by Paula Bonet on the façade of the DHub
+- **A new video work by Luis Úrculo** at the Mirador Torre Glòries, the viewpoint in Jean Nouvel's tower
+
+The full programme, the route map and the hours for each night are published on the official site, barcelona.cat/llumbcn/en/. Earlier editions were largely free and open-air, with a handful of indoor works that managed entry by queue or pass.
 
 The festival is tied to the winter calendar of Santa Eulàlia, Barcelona's co-patron saint, whose feast falls on 12 February. That's why it lands in early February, when nights come early and the city's own festival season is under way.
 
@@ -67,7 +74,7 @@ The festival is tied to the winter calendar of Santa Eulàlia, Barcelona's co-pa
 
 The DHub is the hub, and it's hard to miss. Disseny Hub Barcelona, home of the Museu del Disseny, is the metal-clad building at Plaça de les Glòries that cantilevers out over the square. Locals call it *la grapadora*, the stapler, for its shape.
 
-Around it you'll find two other landmarks worth recognising after dark:
+Around it you'll find three other landmarks worth recognising after dark:
 
 - **Jean Nouvel's bullet-shaped tower**, which has its own façade lighting and works as a beacon from most of the route
 - **Els Encants**, the flea market beneath a huge mirrored canopy, beside the DHub
@@ -95,7 +102,7 @@ Llum BCN is a walking festival, and the crowd moves like a slow river. People dr
 
 - **Pick a direction.** Many people do a loop from the DHub outwards and back, rather than zigzagging after every glow they spot.
 - **Queue for the indoor works first.** Interior installations have the longest lines, and attendees often do these first, then wander the outdoor pieces.
-- **Go on a weeknight if you can.** Friday and Saturday evenings draw families and groups from across the city; the first night tends to feel calmer.
+- **Don't count on a quiet night.** All three nights fall on a weekend, from Friday to Sunday, and the 2026 edition counted about 300,000 visits.
 - **Step aside to film.** Stopping dead in the middle of a lane blocks the whole stream behind you.
 
 Payment in Poblenou's bars is card and contactless almost everywhere. Tipping is small and optional in Spain: rounding up or leaving coins is plenty. A few words of Catalan go a long way here, since this is a proudly Catalan-speaking neighbourhood: *bona nit* (good night), *gràcies* (thanks).

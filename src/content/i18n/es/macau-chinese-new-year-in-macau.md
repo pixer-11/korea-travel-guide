@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: macau-chinese-new-year-in-macau
-srcHash: '30c003c4cb24'
+srcHash: 'b602f769aa99'
 title: 'Año Nuevo chino en Macao: fechas, entradas y lugares'
 description: Del 6 al 8 de febrero de 2027, con inicio el sábado 6, el Año Nuevo chino abre en Macao el año de la Cabra de Fuego. Hay desfiles, danzas del león y del dragón, fuegos artificiales y visitas a los templos por toda la ciudad.
-quickAnswer: Del 6 al 8 de febrero de 2027, con inicio el sábado 6, el Año Nuevo chino abre en Macao el año de la Cabra de Fuego. Hay desfiles, danzas del león y del dragón, fuegos artificiales y visitas a los templos por toda la ciudad. La mayoría de los actos callejeros no requieren entrada. El programa y los recorridos los publica la Oficina de Turismo del Gobierno de Macao (Macao Government Tourism Office) en macaotourism.gov.mo.
+quickAnswer: Del 6 al 8 de febrero de 2027, con inicio el sábado 6, el Año Nuevo chino abre en Macao el año de la Cabra de Fuego. Hay desfiles, danzas del león y del dragón, fuegos artificiales y visitas a los templos por toda la ciudad. La mayoría de los actos callejeros no requieren entrada. En 2026, el desfile de carrozas y los primeros fuegos artificiales fueron el tercer día del año nuevo, que en 2027 es el 8 de febrero. El programa lo publica la Oficina de Turismo del Gobierno de Macao (Macao Government Tourism Office) en macaotourism.gov.mo.
 faq:
   - q: ¿Cuáles son las fechas del Año Nuevo chino de 2027 en Macao?
-    a: Las fechas son del 6 al 8 de febrero de 2027. El sábado 6 de febrero es el primer día del año de la Cabra de Fuego.
+    a: 'Las fechas son del 6 al 8 de febrero de 2027. El sábado 6 de febrero es el primer día del año de la Cabra de Fuego. Esos tres días son festivos, y el programa de la oficina de turismo dura más: en 2026 hubo un segundo desfile el duodécimo día y unos últimos fuegos artificiales a principios de marzo.'
   - q: ¿Hace falta entrada para los desfiles y las danzas del león?
-    a: La mayoría de los actos callejeros, entre ellos los desfiles, las danzas del león y las visitas a los templos, se ven desde la calle sin entrada. El programa lo publica la Oficina de Turismo del Gobierno de Macao en macaotourism.gov.mo.
+    a: La mayoría de los actos callejeros, entre ellos los desfiles, las danzas del león y las visitas a los templos, se ven desde la calle sin entrada. El programa lo publica la Oficina de Turismo del Gobierno de Macao en macaotourism.gov.mo. En 2026, el desfile contó además con más de 4200 asientos en gradas a lo largo del recorrido, que se ocupaban por orden de llegada.
   - q: ¿Dónde están las principales celebraciones?
     a: 'El núcleo es la antigua península de Macao: la plaza del Senado, las callejuelas que suben hasta las Ruinas de San Pablo y templos como los de A-Ma, Kun Iam y Lin Fung. La Vila de Taipa y los complejos turísticos de Cotai tienen sus propias danzas del león y su propia decoración.'
   - q: ¿Abren las tiendas y los restaurantes durante las fiestas?
@@ -28,9 +28,9 @@ Sobre el empedrado ondulado en blanco y negro de la plaza del Senado (Largo do S
 
 El programa combina el espectáculo callejero con los ritos de los templos. Esto es lo que suele atraer a los visitantes:
 
-- **Desfiles**: carrozas, comparsas disfrazadas y artistas recorren el casco antiguo. Es una tradición que la oficina de turismo organiza cada Año Nuevo lunar.
+- **Desfiles**: en 2026, un enorme dragón dorado salió de las Ruinas de San Pablo los dos primeros días y pasó por la plaza del Senado hasta el templo de A-Ma. El desfile de carrozas partió de la plaza del lago Sai Van a las 20:00 del tercer día y siguió la costa hasta Macau Fisherman's Wharf. El duodécimo día, las carrozas recorrieron la zona norte.
 - **Danzas del león y del dragón**: el ritmo lo marcan tambores y címbalos. Las compañías actúan en plazas, ante los comercios y en las explanadas de los casinos. En el ritual de «arrancar el verde» (cai qing), los bailarines atrapan la lechuga y el sobre rojo que cuelgan sobre una puerta.
-- **Fuegos artificiales**: el programa festivo incluye espectáculos pirotécnicos que iluminan el paseo marítimo.
+- **Fuegos artificiales**: en 2026 los espectáculos combinaron drones y pirotecnia sobre el agua, frente a la Torre de Macao, el tercer y el séptimo día del año nuevo y una vez más a principios de marzo.
 - **Visitas a los templos**: el templo de A-Ma, al pie de la colina de la Barra, es el que reúne más gente. Los templos de Kun Iam y de Lin Fung se llenan de familias que queman espirales de incienso por el nuevo año.
 
 Los recorridos, los horarios de las actuaciones y los puntos de los fuegos artificiales varían de un año a otro. La Oficina de Turismo del Gobierno de Macao los publica en macaotourism.gov.mo.

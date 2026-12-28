@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: vadodara-mg-vadodara-international-marathon
-srcHash: '78ac35313160'
+srcHash: '10f19a6c359e'
 title: 'MG Vadodara International Marathon: fechas, inscripciones y recorrido (Vadodara)'
 description: La MG Vadodara International Marathon tiene fecha el domingo 7 de febrero de 2027, en Vadodara (Guyarat). La organización publica las inscripciones y las categorías de participación en vadodaramarathon.com.
 quickAnswer: La MG Vadodara International Marathon tiene fecha el domingo 7 de febrero de 2027, en Vadodara (Guyarat). La organización publica las inscripciones y las categorías de participación en vadodaramarathon.com. Se trata de una carrera anual en ruta que recorre la antigua capital del principado de Baroda. Las mañanas de febrero son allí frescas y secas, y por esa razón la ciudad la organiza en invierno.
@@ -22,11 +22,11 @@ faq:
 
 La fecha es el domingo 7 de febrero de 2027. La MG Vadodara International Marathon es una carrera anual en ruta por las calles de Vadodara, la ciudad de Guyarat a la que muchos de sus vecinos siguen llamando Baroda. La mañana de la prueba, los corredores con sus dorsales numerados llenan las calles cortadas al tráfico, mientras desde las aceras empiezan los ánimos.
 
-Febrero es el mes ideal. En Vadodara suele amanecer con unos 15 °C, y a media tarde el termómetro puede rondar los 30 °C. Las maratones urbanas de la India suelen arrancar con las primeras luces del día, o poco después, para que las distancias más largas terminen antes de que apriete el calor.
+Febrero es el mes ideal. En Vadodara suele amanecer con unos 15 °C, y a media tarde el termómetro puede rondar los 30 °C. Las maratones urbanas de la India suelen arrancar antes del amanecer o con las primeras luces del día, para que las distancias más largas terminen antes de que apriete el calor.
 
 ## Inscripciones y entradas
 
-Los corredores no compran entradas: participan mediante inscripción. En vadodaramarathon.com/price_chart, la organización detalla las categorías de la carrera y la cuota de cada una. En vadodaramarathon.com figuran también la zona de salida, los horarios y la información sobre la recogida de dorsales.
+Los corredores no compran entradas: participan mediante inscripción. En vadodaramarathon.com/price_chart, la organización detalla las categorías de la carrera y la cuota de cada una. En vadodaramarathon.com figuran también la zona de salida, los horarios y la información sobre la recogida de dorsales. En 2025 la salida fue en Navlakhi Ground: el maratón completo, a las 4:30, y el medio, a las 4:45.
 
 Para el público, la carrera es gratuita. Los espectadores se sitúan a lo largo del recorrido, en la vía pública. Los vecinos suelen concentrarse cerca de la salida y la meta, donde se reúne más gente.
 

@@ -17,13 +17,13 @@ eventPerformer:
   kind: person
 eventFactsAsked: true
 heroImage:
-  url: 'https://upload.wikimedia.org/wikipedia/commons/c/ca/Hong_Kong_Disneyland_Main_Street.jpg'
-  credit: 'Photo: Louiemantia / Wikimedia Commons (CC BY-SA 4.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/2024%E5%B9%B45%E6%9C%88-%E9%A6%99%E6%B8%AF%E9%AB%94%E8%82%B2%E9%A4%A8.jpg/3840px-2024%E5%B9%B45%E6%9C%88-%E9%A6%99%E6%B8%AF%E9%AB%94%E8%82%B2%E9%A4%A8.jpg
+  credit: 'Photo: 建園春秋 / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: 'https://commons.wikimedia.org/wiki/File:Hong_Kong_Disneyland_Main_Street.jpg'
+  source: https://commons.wikimedia.org/wiki/File:2024%E5%B9%B45%E6%9C%88-%E9%A6%99%E6%B8%AF%E9%AB%94%E8%82%B2%E9%A4%A8.jpg
   focus:
     x: 50
-    y: 45
+    'y': 45
 gallery: []
 tags:
   - hong kong

@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: singapore-kenshi-yonezu-world-tour-ghost
-srcHash: 'db1dab8eb273'
+srcHash: 'e646ccab076c'
 title: 'Kenshi Yonezu World Tour: GHOST: fechas, entradas y recinto (Singapur)'
 description: 'La gira Kenshi Yonezu World Tour: GHOST incluye dos fechas en Singapur, el 29 y el 30 de enero de 2027, ambas en el Singapore Indoor Stadium de Kallang.'
-quickAnswer: 'La gira Kenshi Yonezu World Tour: GHOST incluye dos fechas en Singapur, el 29 y el 30 de enero de 2027, ambas en el Singapore Indoor Stadium de Kallang. Las entradas y el programa se publican en ticketmaster.sg. La estación de MRT más cercana es Stadium (CC6), de la Circle Line, y desde allí se llega al recinto en un breve paseo a cubierto.'
+quickAnswer: 'La gira Kenshi Yonezu World Tour: GHOST incluye dos fechas en Singapur, el 29 y el 30 de enero de 2027, ambas en el Singapore Indoor Stadium de Kallang. Los dos conciertos empiezan a las 20:00, y las entradas se venden en ticketmaster.sg. La estación de MRT más cercana es Stadium (CC6), de la Circle Line, y desde allí se llega al recinto en un breve paseo a cubierto.'
 faq:
   - q: ¿Cuándo son los conciertos de GHOST de Kenshi Yonezu en Singapur?
-    a: Las fechas en Singapur son el 29 y el 30 de enero de 2027, viernes y sábado respectivamente. Las dos noches tienen como escenario el Singapore Indoor Stadium de Kallang.
+    a: Las fechas en Singapur son el 29 y el 30 de enero de 2027, viernes y sábado respectivamente. Los dos conciertos empiezan a las 20:00 en el Singapore Indoor Stadium de Kallang.
   - q: ¿Dónde se venden las entradas para los conciertos de Singapur?
     a: La página oficial de venta de estos conciertos es ticketmaster.sg, donde se publican tanto las entradas como el programa del evento. Las reventas no oficiales en redes sociales son el terreno donde más a menudo sufren estafas los aficionados.
   - q: ¿Cuál es la estación de MRT más cercana al Singapore Indoor Stadium?
@@ -20,7 +20,7 @@ faq:
 
 ## Dos noches en Kallang
 
-Singapur cuenta con dos fechas: el viernes 29 y el sábado 30 de enero de 2027. Ambas noches tienen como escenario el Singapore Indoor Stadium, a orillas del agua en Kallang. Estos conciertos forman parte de GHOST, la gira mundial 2026-2027 de Kenshi Yonezu.
+Singapur cuenta con dos fechas: el viernes 29 y el sábado 30 de enero de 2027, ambas a las 20:00. Ambas noches tienen como escenario el Singapore Indoor Stadium, a orillas del agua en Kallang. Estos conciertos forman parte de GHOST, la gira mundial 2026-2027 de Kenshi Yonezu.
 
 A finales de enero, Singapur vive la temporada del monzón del noreste. Por las tardes son frecuentes los aguaceros intensos, y las noches resultan algo menos bochornosas que a mitad de año. Además, ese fin de semana cae aproximadamente una semana antes del Año Nuevo chino, así que quien aproveche el concierto para alargar el viaje encontrará Chinatown engalanado con farolillos rojos.
 

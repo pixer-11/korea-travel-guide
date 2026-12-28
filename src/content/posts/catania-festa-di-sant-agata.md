@@ -1,13 +1,13 @@
 ---
 title: 'Festa di Sant''Agata: Dates, Tickets & Venue (Catania)'
-description: The Festa di Sant'Agata in Catania, Sicily, is a free street festival with no tickets.
+description: The Festa di Sant'Agata in Catania, Sicily, is a free street festival with no tickets. The 2027 dates are February 3-5.
 country: Italy
 region: Catania
 category: event
 pubDate: '2026-12-27'
 eventStartDate: '2027-02-03'
 eventEndDate: '2027-02-05'
-eventVerifiedOn: '2026-12-27'
+eventVerifiedOn: '2026-12-28'
 eventRecurring: true
 eventOffers:
   free: true
@@ -25,20 +25,24 @@ gallery: []
 tags:
   - catania
   - event
-quickAnswer: The Festa di Sant'Agata in Catania, Sicily, is a free street festival with no tickets. The 2027 dates are February 3-5, and the processions centre on the Cathedral of Sant'Agata in Piazza Duomo and Via Etnea. Expect white-robed devotees pulling a silver carriage with the saint's reliquary through the city for days, plus large fireworks displays.
+quickAnswer: The Festa di Sant'Agata in Catania, Sicily, is a free street festival that needs no tickets. The 2027 dates are February 3-5, and the processions centre on the Cathedral of Sant'Agata in Piazza Duomo and Via Etnea. Expect white-robed devotees pulling a silver carriage with the saint's reliquary through the city for days, plus large fireworks displays. The dawn Mass is at 6am on February 4, and the last procession sets off at 5pm on February 5.
 faq:
   - q: When is the Festa di Sant'Agata in 2027?
-    a: The 2027 dates are February 3-5. The final climb up Via di Sangiuliano usually comes after midnight on the last night.
+    a: The 2027 dates are February 3-5. The last procession sets off at 5pm on February 5 and runs on into the next day. In 2026 the climb up Via di Sangiuliano was not over until 11am on February 6.
   - q: Do I need tickets for the Festa di Sant'Agata?
     a: No. The processions, Masses and fireworks are public events on the streets of Catania and in the Cathedral of Sant'Agata, and they are open to everyone.
   - q: Where does the festival take place?
     a: It centres on the Cathedral of Sant'Agata in Piazza Duomo. The processions then cover the historic centre, including the port area, Via Etnea, Via Crociferi and Via di Sangiuliano.
   - q: What are the highlights not to miss?
-    a: Most visitors aim for the fireworks over Piazza Duomo on the evening of February 3, the bust's first appearance at the dawn Mass on February 4, and the run up Via di Sangiuliano at the end of February 5.
+    a: Most visitors aim for the fireworks over Piazza Duomo on the evening of February 3, the bust's first appearance at the 6am Mass on February 4, and the climb up Via di Sangiuliano, which usually comes on the morning of February 6.
   - q: What should I eat during the festa?
     a: Look out for minnuzze (cassatelle di Sant'Agata), which are iced ricotta cakes, and olivette di Sant'Agata, green almond-paste sweets. Both fill pastry shop windows around the festival.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: Comitato per la Festa di Sant'Agata
+  url: https://www.lafestadisantagatacatania.it/
+updatedDate: '2026-12-28'
 ---
 
 ## A city dressed in white
@@ -51,9 +55,9 @@ On the carriage sits the reliquary bust of Agatha, the young Catanese woman mart
 
 The 2027 dates are February 3-5. The festa follows the same broad shape every year, built around three phases:
 
-- **February 3:** the offering of wax. A long procession brings candles and city dignitaries to the cathedral, and the evening closes with a large fireworks display over Piazza Duomo.
-- **February 4:** the dawn Mass, when the bust leaves its locked chapel to an enormous crowd. The *fercolo* then makes the outer circuit of the city, past the old port and the places tied to Agatha's martyrdom, often deep into the night.
-- **February 5:** the inner circuit along Via Etnea, the city's main street. The climax is the steep run up Via di Sangiuliano, which usually comes after midnight.
+- **February 3:** the offering of wax, from noon. A long procession brings candles and city dignitaries to the cathedral, and the evening closes with a large fireworks display over Piazza Duomo.
+- **February 4:** the dawn Mass at 6am, when the bust leaves its locked chapel to an enormous crowd. At 7am the *fercolo* leaves Porta Uzeda for the outer circuit of the city, past the old port and the places tied to Agatha's martyrdom, often deep into the night.
+- **February 5:** a solemn Mass at 10:15am, then from 5pm the inner circuit along Via Etnea, the city's main street. The climax is the steep run up Via di Sangiuliano, which usually comes only on the morning of February 6. The fireworks on Piazza Cavour go off before it, at about 6:40am in 2023 and 7:30am in 2026.
 
 The festa's committee and the Archdiocese of Catania publish the detailed programme each year, including the route and the timing of each Mass.
 
@@ -95,7 +99,7 @@ Most visitors pick one or two moments rather than trying to see everything:
 
 - the fireworks on the evening of February 3
 - the bust's first appearance at dawn on February 4
-- the climb up Via di Sangiuliano at the end of February 5
+- the climb up Via di Sangiuliano on the morning of February 6
 
 The full cycle runs almost without a break, and even many Catanesi sleep through part of it.
 

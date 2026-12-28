@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: ivrea-ivrea-carnival-battle-of-the-oranges
-srcHash: '2c83c2663d5b'
+srcHash: '0a1b51382756'
 title: 'Carnaval de Ivrea (Batalla de las Naranjas): fechas, entradas y escenario (Ivrea)'
 description: Las fechas de la edición de 2027 del Carnaval de Ivrea (Batalla de las Naranjas) son del 7 al 9 de febrero, y su escenario son las calles y plazas del casco antiguo de Ivrea, en el Piamonte.
-quickAnswer: Las fechas de la edición de 2027 del Carnaval de Ivrea (Batalla de las Naranjas) son del 7 al 9 de febrero, y su escenario son las calles y plazas del casco antiguo de Ivrea, en el Piamonte. Verlo desde la calle no cuesta nada. En storicocarnevaleivrea.it, la entidad organizadora, Storico Carnevale di Ivrea, informa de los asientos en gradas y del programa de desfiles. Quien lleva el gorro frigio rojo deja claro que no participa en la batalla.
+quickAnswer: Las fechas de la edición de 2027 del Carnaval de Ivrea (Batalla de las Naranjas) son del 7 al 9 de febrero, y su escenario son las calles y plazas del casco antiguo de Ivrea, en el Piamonte. La batalla empieza cada día a las 14:00. El domingo 7 de febrero los visitantes necesitan entrada, que se vende en TicketOne y, el mismo día, en las taquillas. El público lleva el gorro frigio rojo para indicar que no participa en la batalla.
 faq:
   - q: ¿Qué fechas tiene la Batalla de las Naranjas de Ivrea en 2027?
-    a: Las jornadas principales de batalla son el 7, el 8 y el 9 de febrero de 2027, es decir, el domingo, el lunes y el martes de Carnaval. Las ceremonias de clausura, entre ellas la quema de los scarli, corresponden a la tarde-noche del martes.
+    a: Las jornadas principales de batalla son el 7, el 8 y el 9 de febrero de 2027, es decir, el domingo, el lunes y el martes de Carnaval. Las ceremonias de clausura, entre ellas la quema de los scarli, corresponden a la tarde-noche del martes. La batalla empieza a las 14:00 los tres días.
   - q: ¿Hace falta entrada para verla?
-    a: No. Verla desde la calle es gratis. Los asientos de las gradas instaladas a lo largo del recorrido del desfile sí son de pago. Los vende la entidad organizadora, Storico Carnevale di Ivrea, a través de storicocarnevaleivrea.it, donde también figuran los precios vigentes.
+    a: El domingo, sí. El 7 de febrero los visitantes necesitan entrada, que se compra por internet en TicketOne o, el mismo día, en las taquillas. El límite de edad para entrar gratis es de 14 años, y tampoco pagan los residentes en Ivrea ni las personas con discapacidad. La organización solo ha anunciado entradas para el domingo.
   - q: ¿Puede alcanzarme una naranja si solo voy como espectador?
     a: Es posible si se sitúa en una plaza abierta. Lo habitual es que el público lleve el gorro frigio rojo, señal de que no combate, y que siga la batalla tras las redes o desde las calles laterales. Conviene ir con ropa vieja y llevar el teléfono protegido.
   - q: ¿Pueden los visitantes lanzar naranjas?
-    a: Solo lanzan los miembros de los equipos a pie inscritos. Los espectadores no participan, salvo que se hayan unido a un equipo mediante su propio proceso de inscripción.
+    a: Solo si se inscriben. Cualquiera puede unirse a uno de los nueve equipos a pie o a un carro, pero cada uno tiene su propia inscripción. Los demás solo miran.
   - q: ¿Cómo se llega a Ivrea durante el carnaval?
     a: Desde Turín salen trenes regionales hasta la estación de Ivrea; el casco antiguo queda al otro lado del río. Como en la ciudad hay pocas habitaciones, muchos visitantes se alojan en Turín o en los pueblos cercanos del Canavese.
 ---
@@ -26,13 +26,14 @@ Al caer cada tarde, el empedrado queda cubierto por una capa resbaladiza de cás
 
 ## Las jornadas de batalla de 2027
 
-Los días principales de combate son el 7, el 8 y el 9 de febrero de 2027, es decir, el domingo, el lunes y el martes de Carnaval. Al día siguiente es Miércoles de Ceniza, y cada año el carnaval de Ivrea se organiza en torno a ese calendario.
+Los días principales de combate son el 7, el 8 y el 9 de febrero de 2027, es decir, el domingo, el lunes y el martes de Carnaval. La batalla empieza a las 14:00 los tres días. Tras el martes llega el Miércoles de Ceniza, y cada año el carnaval de Ivrea se organiza en torno a ese calendario.
 
 La batalla es el momento más ruidoso de un programa más amplio, que comprende:
 
-- el desfile histórico (corteo storico), con trajes de época
-- el paseo por la ciudad de la Mugnaia, la hija del molinero y heroína del carnaval
-- las ceremonias de clausura del martes por la tarde, en las que se queman en las plazas unos altos postes llamados scarli
+- **Sábado 6 de febrero:** a las 21:00, la Mugnaia, la hija del molinero y heroína del carnaval, se presenta en el balcón del ayuntamiento. Después hay una marcha de antorchas y, a las 22:30, fuegos artificiales junto al Dora
+- **Domingo 7 de febrero:** a las 9:00 empieza el reparto del guiso de judías y a las 11:00 desfilan junto al río los grupos invitados. A las 14:00 sale el desfile histórico (corteo storico) y comienza la batalla
+- **Lunes 8 de febrero:** a las 13:00, concurso de lanzamiento de naranja a distancia en la Piazza di Città; a las 14:00, la batalla
+- **Martes 9 de febrero:** a las 14:00, la batalla; a las 18:00, los premios a los equipos. Desde las 20:15 se queman uno tras otro unos altos postes llamados scarli, y el último arde a las 22:15 en la Piazza Lamarmora
 
 La entidad organizadora, Storico Carnevale di Ivrea, publica el programa completo y el recorrido en storicocarnevaleivrea.it.
 
@@ -40,19 +41,21 @@ La entidad organizadora, Storico Carnevale di Ivrea, publica el programa complet
 
 Todo se remonta a una revuelta medieval. Según la leyenda local, Violetta, hija de un molinero, se negó a someterse a las pretensiones de un tirano y le dio muerte, tras lo cual el pueblo se alzó con ella. Los equipos a pie representan a los vecinos, y los carros, a la guardia del tirano.
 
-Las naranjas llegaron después: en las versiones más antiguas del carnaval se lanzaban judías. Como en Ivrea no se cultivan cítricos, la fruta llega en camiones desde el sur de Italia. Eso también forma parte del espectáculo: en el borde de cada plaza esperan las cajas apiladas.
+Las naranjas llegaron en el siglo XIX, cuando las jóvenes las lanzaban desde los balcones a quienes pasaban por la calle. Los equipos a pie y sus reglas nacieron justo después de la Segunda Guerra Mundial. Como en Ivrea no se cultivan cítricos, la fruta llega en camiones desde el sur de Italia. Eso también forma parte del espectáculo: en el borde de cada plaza esperan las cajas apiladas.
 
-## Escenario, asientos y dónde situarse
+## Entradas, plazas y dónde situarse
 
-El escenario son las propias calles de Ivrea. Los combates se libran en plazas fijas repartidas por el casco antiguo, y cada una la defiende un equipo. Entre las más conocidas figuran la Piazza di Città, la Piazza Ottinetti, el Borghetto y el tramo junto al Dora. Cada equipo tiene sus colores y su rincón de la ciudad.
+El escenario son las propias calles de Ivrea. Nueve equipos a pie defienden las plazas de lanzamiento: la Piazza di Città, la Piazza Ottinetti, el Borghetto, la Piazza del Rondolino y la Piazza Freguglia. Cada equipo tiene sus colores, y algunos comparten plaza.
 
-Seguir la batalla a pie de calle es gratis. El público se coloca tras las redes o en las calles laterales contiguas a las zonas de lanzamiento. Los asientos de pago en las gradas situadas a lo largo del recorrido del desfile se venden en la web de la organización. Los niños y quienes temen recibir algún golpe suelen optar por las gradas o por las calles laterales.
+El domingo hace falta entrada para acceder. Se vende por internet en TicketOne y, el mismo día, en las taquillas. El límite de edad para entrar gratis es de 14 años, y tampoco pagan los residentes en Ivrea ni las personas con discapacidad. La organización solo ha anunciado entradas para el domingo.
 
-Los impactos son reales. Una naranja dura como una piedra por el frío, lanzada desde un carro, hace daño, y entre los combatientes abundan los ojos morados y las narices ensangrentadas. Quien se planta en primera fila de una plaza abierta se convierte en blanco legítimo.
+El público se coloca tras las redes o en las calles laterales contiguas a las zonas de lanzamiento. Para hacer una pausa con niños está el Villaggio Arancio, una zona de puestos de comida con una carpa con calefacción en los jardines públicos, abierta del 4 al 9 de febrero.
+
+Los impactos son reales. Una naranja lanzada desde un carro hace daño, y entre los combatientes abundan los ojos morados. Quien se planta en primera fila de una plaza abierta se convierte en blanco legítimo.
 
 ## El gorro rojo y otras normas no escritas
 
-Lo más útil que conviene saber es qué es el **berretto frigio**, un gorro frigio rojo. Llevarlo indica que uno está del lado de la revolución, pero no combate, y los lanzadores suelen respetar a quienes lo llevan. Durante el carnaval se vende en puestos por toda la ciudad, y casi todos los visitantes lo lucen.
+Lo más útil que conviene saber es qué es el **berretto frigio**, un gorro frigio rojo. Desde el jueves anterior a la batalla, una orden del General del carnaval obliga a llevarlo. Indica que uno está del lado de la revolución, pero no combate, y los lanzadores suelen respetar a quienes lo llevan. Durante el carnaval se vende en puestos por toda la ciudad, y casi todos los visitantes lo lucen.
 
 Los asiduos siguen además algunas costumbres:
 
@@ -61,7 +64,7 @@ Los asiduos siguen además algunas costumbres:
 - Nunca entran en una plaza abierta en plena batalla para hacer una foto: los huecos entre las redes son pasillos de lanzamiento.
 - Solo se unen a un equipo a pie tras inscribirse en él. Los espectadores no lanzan.
 
-Entre batalla y batalla, la gente come en los bares y trattorias del centro. Merece la pena buscar el guiso de judías que se cocina en grandes calderos, una tradición de carnaval en toda esta zona del Piamonte.
+Entre batalla y batalla, la gente come en los bares y trattorias del centro. Merece la pena buscar el guiso de judías que se cocina en grandes calderos, una tradición de carnaval en toda esta zona del Piamonte. El domingo se reparte desde las 9:00, entre otros lugares en la Piazza Maretta.
 
 ## Cómo llegar a Ivrea y dónde dormir
 

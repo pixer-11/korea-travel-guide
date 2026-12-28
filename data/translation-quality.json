@@ -57321,5 +57321,957 @@
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T21:51:01.312Z"
+ },
+ "ko/venice-venice-carnival-carnevale-di-venezia": {
+  "hash": "a75b00b28004",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T22:19:48.083Z"
+ },
+ "ja/venice-venice-carnival-carnevale-di-venezia": {
+  "hash": "fa8ac47ff07c",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T22:19:48.083Z"
+ },
+ "es/venice-venice-carnival-carnevale-di-venezia": {
+  "hash": "dfe24d36d17a",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T22:19:48.083Z"
+ },
+ "zh/venice-venice-carnival-carnevale-di-venezia": {
+  "hash": "81b802340c7c",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T22:19:48.083Z"
+ },
+ "ko/goyang-valorant-masters-seoul-2027": {
+  "hash": "2a0f15a521cb",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T22:19:48.083Z"
+ },
+ "ja/goyang-valorant-masters-seoul-2027": {
+  "hash": "944893e81078",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T22:19:48.083Z"
+ },
+ "es/goyang-valorant-masters-seoul-2027": {
+  "hash": "8c1c8c0f6a00",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T22:19:48.083Z"
+ },
+ "zh/goyang-valorant-masters-seoul-2027": {
+  "hash": "a21141fd7fbd",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T22:19:48.083Z"
+ },
+ "ko/seoul-maroon-5-asia-tour-seoul": {
+  "hash": "5ef5db7d0bd6",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T22:19:48.083Z"
+ },
+ "ja/seoul-maroon-5-asia-tour-seoul": {
+  "hash": "ec315ebb5c8d",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T22:19:48.083Z"
+ },
+ "es/seoul-maroon-5-asia-tour-seoul": {
+  "hash": "95ba9eddeb66",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T22:19:48.083Z"
+ },
+ "zh/seoul-maroon-5-asia-tour-seoul": {
+  "hash": "ae97cfabc1a2",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T22:19:48.083Z"
+ },
+ "ko/goyang-first-music-station-2027": {
+  "hash": "ef1b9bf8fb6f",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T22:19:48.083Z"
+ },
+ "ja/goyang-first-music-station-2027": {
+  "hash": "733623c86c9d",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T22:19:48.083Z"
+ },
+ "es/goyang-first-music-station-2027": {
+  "hash": "da440e33f69c",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T22:19:48.083Z"
+ },
+ "zh/goyang-first-music-station-2027": {
+  "hash": "0a59c25c4658",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T22:19:48.083Z"
+ },
+ "ko/yokohama-green-expo-2027-yokohama": {
+  "hash": "f9a6c6ee95b8",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T22:24:20.299Z"
+ },
+ "ja/yokohama-green-expo-2027-yokohama": {
+  "hash": "7027d7d339f3",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T22:24:20.299Z"
+ },
+ "es/yokohama-green-expo-2027-yokohama": {
+  "hash": "873295b93e0d",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T22:24:20.299Z"
+ },
+ "zh/yokohama-green-expo-2027-yokohama": {
+  "hash": "d60c7ade9c05",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T22:24:20.299Z"
+ },
+ "ko/viareggio-carnevale-di-viareggio": {
+  "hash": "eebd5a8d28f6",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T22:24:20.299Z"
+ },
+ "ja/viareggio-carnevale-di-viareggio": {
+  "hash": "555caa42c217",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T22:24:20.299Z"
+ },
+ "es/viareggio-carnevale-di-viareggio": {
+  "hash": "d4b42f98ad20",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T22:24:20.299Z"
+ },
+ "zh/viareggio-carnevale-di-viareggio": {
+  "hash": "c0dab696d355",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T22:24:20.299Z"
+ },
+ "ko/ivrea-ivrea-carnival-battle-of-the-oranges": {
+  "hash": "ee464671898a",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:01:31.499Z"
+ },
+ "ja/ivrea-ivrea-carnival-battle-of-the-oranges": {
+  "hash": "ba9bce9935cd",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:01:31.499Z"
+ },
+ "es/ivrea-ivrea-carnival-battle-of-the-oranges": {
+  "hash": "80f2a1a5dee5",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:01:31.499Z"
+ },
+ "zh/ivrea-ivrea-carnival-battle-of-the-oranges": {
+  "hash": "130471c056a7",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:01:31.499Z"
+ },
+ "ko/catania-festa-di-sant-agata": {
+  "hash": "0bb00f8b5e7d",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:05:30.364Z"
+ },
+ "ja/catania-festa-di-sant-agata": {
+  "hash": "69467533fb97",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:05:30.364Z"
+ },
+ "es/catania-festa-di-sant-agata": {
+  "hash": "13a599a03a7f",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:05:30.364Z"
+ },
+ "zh/catania-festa-di-sant-agata": {
+  "hash": "31d5f467cd92",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:05:30.364Z"
+ },
+ "ko/macau-chinese-new-year-in-macau": {
+  "hash": "9238ce0fecda",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:01:31.499Z"
+ },
+ "ja/macau-chinese-new-year-in-macau": {
+  "hash": "5765ec47ff83",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:01:31.499Z"
+ },
+ "es/macau-chinese-new-year-in-macau": {
+  "hash": "ab078b6bc06d",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:01:31.499Z"
+ },
+ "zh/macau-chinese-new-year-in-macau": {
+  "hash": "c82cc9145676",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:01:31.499Z"
+ },
+ "ko/macau-taemin-world-tour-liminal-in-macau": {
+  "hash": "dc0a2aca360c",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:01:31.499Z"
+ },
+ "ja/macau-taemin-world-tour-liminal-in-macau": {
+  "hash": "f0e9ccd1c92c",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:01:31.499Z"
+ },
+ "es/macau-taemin-world-tour-liminal-in-macau": {
+  "hash": "793e3e9c86a4",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:01:31.499Z"
+ },
+ "zh/macau-taemin-world-tour-liminal-in-macau": {
+  "hash": "3beb081abd2a",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:01:31.499Z"
+ },
+ "ko/macau-lisa-viva-la-lisa-macao": {
+  "hash": "f3e877610d60",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:01:31.499Z"
+ },
+ "ja/macau-lisa-viva-la-lisa-macao": {
+  "hash": "ed204ba5cc70",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:01:31.499Z"
+ },
+ "es/macau-lisa-viva-la-lisa-macao": {
+  "hash": "76ba91e23261",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:01:31.499Z"
+ },
+ "zh/macau-lisa-viva-la-lisa-macao": {
+  "hash": "f129f4c7dd38",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:01:31.499Z"
+ },
+ "ko/matsuyama-ehime-marathon": {
+  "hash": "0b6468b14c4c",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:05:30.364Z"
+ },
+ "ja/matsuyama-ehime-marathon": {
+  "hash": "8fa9226f58fe",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:05:30.364Z"
+ },
+ "es/matsuyama-ehime-marathon": {
+  "hash": "d7145340d220",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:05:30.364Z"
+ },
+ "zh/matsuyama-ehime-marathon": {
+  "hash": "bc0308e0f42e",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:05:30.364Z"
+ },
+ "ko/leicester-betvictor-championship-league-snooker-invitational-2027-winners-group": {
+  "hash": "9c0196e788f8",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:05:30.364Z"
+ },
+ "ja/leicester-betvictor-championship-league-snooker-invitational-2027-winners-group": {
+  "hash": "1be7508665a6",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:05:30.364Z"
+ },
+ "es/leicester-betvictor-championship-league-snooker-invitational-2027-winners-group": {
+  "hash": "c9668f24f353",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:05:30.364Z"
+ },
+ "zh/leicester-betvictor-championship-league-snooker-invitational-2027-winners-group": {
+  "hash": "d516db0e1b8b",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:05:30.364Z"
+ },
+ "ko/berlin-nothing-but-thieves-berlin": {
+  "hash": "e5b0cdb8c995",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:35:36.181Z"
+ },
+ "ja/berlin-nothing-but-thieves-berlin": {
+  "hash": "3e08f8a58402",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:35:36.181Z"
+ },
+ "es/berlin-nothing-but-thieves-berlin": {
+  "hash": "4b944ad4a6c3",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:35:36.181Z"
+ },
+ "zh/berlin-nothing-but-thieves-berlin": {
+  "hash": "6a1798f5bd2d",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:35:36.181Z"
+ },
+ "ko/mexico-city-milk-love-teatro-metropolitan": {
+  "hash": "c7394df12a85",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:35:36.181Z"
+ },
+ "ja/mexico-city-milk-love-teatro-metropolitan": {
+  "hash": "69f0321b4761",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:35:36.181Z"
+ },
+ "es/mexico-city-milk-love-teatro-metropolitan": {
+  "hash": "ebbaeea8d787",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:35:36.181Z"
+ },
+ "zh/mexico-city-milk-love-teatro-metropolitan": {
+  "hash": "b76c63318b64",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:35:36.181Z"
+ },
+ "ko/dubai-calvin-harris-dubai": {
+  "hash": "8fb34b737fab",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:35:36.181Z"
+ },
+ "ja/dubai-calvin-harris-dubai": {
+  "hash": "9bead0901aeb",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:35:36.181Z"
+ },
+ "es/dubai-calvin-harris-dubai": {
+  "hash": "ba687658d3fc",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:35:36.181Z"
+ },
+ "zh/dubai-calvin-harris-dubai": {
+  "hash": "3df614ec93c9",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:35:36.181Z"
+ },
+ "ko/berlin-andre-rieu-berlin-concert": {
+  "hash": "94710a651b7a",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:35:36.181Z"
+ },
+ "ja/berlin-andre-rieu-berlin-concert": {
+  "hash": "a47861f566cd",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:35:36.181Z"
+ },
+ "es/berlin-andre-rieu-berlin-concert": {
+  "hash": "1ed3a597f01a",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:35:36.181Z"
+ },
+ "zh/berlin-andre-rieu-berlin-concert": {
+  "hash": "d720df895f7e",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:35:36.181Z"
+ },
+ "ko/jakarta-nancy-ajram-live-in-jakarta": {
+  "hash": "b89b9690db2b",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:35:36.181Z"
+ },
+ "ja/jakarta-nancy-ajram-live-in-jakarta": {
+  "hash": "861bc692d7f2",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:35:36.181Z"
+ },
+ "es/jakarta-nancy-ajram-live-in-jakarta": {
+  "hash": "9d8e2f0ab2ba",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:35:36.181Z"
+ },
+ "zh/jakarta-nancy-ajram-live-in-jakarta": {
+  "hash": "db40ad56d5c6",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:35:36.181Z"
+ },
+ "ko/berlin-ctm-festival": {
+  "hash": "7b7d4cef007f",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T00:15:24.849Z"
+ },
+ "ja/berlin-ctm-festival": {
+  "hash": "d0ff49093e94",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T00:15:24.849Z"
+ },
+ "es/berlin-ctm-festival": {
+  "hash": "6551ddeeeefd",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T00:15:24.849Z"
+ },
+ "zh/berlin-ctm-festival": {
+  "hash": "6ae48a536f88",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T00:15:24.849Z"
+ },
+ "ko/berlin-transmediale-festival": {
+  "hash": "8f8e4d831abc",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:35:36.181Z"
+ },
+ "ja/berlin-transmediale-festival": {
+  "hash": "820632eff315",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:35:36.181Z"
+ },
+ "es/berlin-transmediale-festival": {
+  "hash": "ca231bd7e0e1",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:35:36.181Z"
+ },
+ "zh/berlin-transmediale-festival": {
+  "hash": "cfbc99b8ac53",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:35:36.181Z"
+ },
+ "ko/hong-kong-asian-financial-forum": {
+  "hash": "e3a008fd0502",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:35:36.181Z"
+ },
+ "ja/hong-kong-asian-financial-forum": {
+  "hash": "e8021c3a73b6",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:35:36.181Z"
+ },
+ "es/hong-kong-asian-financial-forum": {
+  "hash": "0cb0ab1fbd1a",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:35:36.181Z"
+ },
+ "zh/hong-kong-asian-financial-forum": {
+  "hash": "5c9b9b539dca",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:35:36.181Z"
+ },
+ "ko/bangkok-bangkok-music-city-2027": {
+  "hash": "660e4bb925ba",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:57:06.058Z"
+ },
+ "ja/bangkok-bangkok-music-city-2027": {
+  "hash": "04f584810f29",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:57:06.058Z"
+ },
+ "es/bangkok-bangkok-music-city-2027": {
+  "hash": "4d6176aaccff",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:57:06.058Z"
+ },
+ "zh/bangkok-bangkok-music-city-2027": {
+  "hash": "0a1c16d75c19",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:57:06.058Z"
+ },
+ "ko/bangkok-maroon-5-asia-2027": {
+  "hash": "845072738e92",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T00:15:24.849Z"
+ },
+ "ja/bangkok-maroon-5-asia-2027": {
+  "hash": "d43303385454",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T00:15:24.849Z"
+ },
+ "es/bangkok-maroon-5-asia-2027": {
+  "hash": "a5354803cce4",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T00:15:24.849Z"
+ },
+ "zh/bangkok-maroon-5-asia-2027": {
+  "hash": "7fd9ec591d56",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T00:15:24.849Z"
+ },
+ "ko/barcelona-llum-bcn-barcelona-light-festival": {
+  "hash": "bc01ed1e5c93",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T00:15:24.849Z"
+ },
+ "ja/barcelona-llum-bcn-barcelona-light-festival": {
+  "hash": "d2e2851a2b58",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T00:15:24.849Z"
+ },
+ "es/barcelona-llum-bcn-barcelona-light-festival": {
+  "hash": "e3e338d86e63",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T00:15:24.849Z"
+ },
+ "zh/barcelona-llum-bcn-barcelona-light-festival": {
+  "hash": "d1ae6a208031",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T00:15:24.849Z"
+ },
+ "ko/incheon-kenshi-yonezu-world-tour": {
+  "hash": "bb02a809de69",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T00:15:24.849Z"
+ },
+ "ja/incheon-kenshi-yonezu-world-tour": {
+  "hash": "674ae6eec4df",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T00:15:24.849Z"
+ },
+ "es/incheon-kenshi-yonezu-world-tour": {
+  "hash": "c7da977dd559",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T00:15:24.849Z"
+ },
+ "zh/incheon-kenshi-yonezu-world-tour": {
+  "hash": "3c27a8c64b21",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T00:15:24.849Z"
+ },
+ "ko/jakarta-maroon-5-asia-tour-2027": {
+  "hash": "87fb2dcdbeb5",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:57:06.058Z"
+ },
+ "ja/jakarta-maroon-5-asia-tour-2027": {
+  "hash": "0470b9ffa87d",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:57:06.058Z"
+ },
+ "es/jakarta-maroon-5-asia-tour-2027": {
+  "hash": "79ee3373838e",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:57:06.058Z"
+ },
+ "zh/jakarta-maroon-5-asia-tour-2027": {
+  "hash": "8e253efc221e",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:57:06.058Z"
+ },
+ "ko/mexico-city-kenshi-yonezu-concert-mexico-city": {
+  "hash": "ce14a996e6fb",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:57:06.058Z"
+ },
+ "ja/mexico-city-kenshi-yonezu-concert-mexico-city": {
+  "hash": "44ab947a4420",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:57:06.058Z"
+ },
+ "es/mexico-city-kenshi-yonezu-concert-mexico-city": {
+  "hash": "30ddc2e8d2dd",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:57:06.058Z"
+ },
+ "zh/mexico-city-kenshi-yonezu-concert-mexico-city": {
+  "hash": "e481a440c804",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:57:06.058Z"
+ },
+ "ko/paris-kenshi-yonezu-world-tour-paris": {
+  "hash": "e3056ca0349b",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:57:06.058Z"
+ },
+ "ja/paris-kenshi-yonezu-world-tour-paris": {
+  "hash": "619115ab0004",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:57:06.058Z"
+ },
+ "es/paris-kenshi-yonezu-world-tour-paris": {
+  "hash": "72c6c852b19b",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:57:06.058Z"
+ },
+ "zh/paris-kenshi-yonezu-world-tour-paris": {
+  "hash": "e6cf9a2de96f",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:57:06.058Z"
+ },
+ "ko/toronto-kenshi-yonezu-world-tour": {
+  "hash": "73e057cb3fbe",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T00:15:24.849Z"
+ },
+ "ja/toronto-kenshi-yonezu-world-tour": {
+  "hash": "c927ae0e5296",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T00:15:24.849Z"
+ },
+ "es/toronto-kenshi-yonezu-world-tour": {
+  "hash": "31e61ff1f883",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T00:15:24.849Z"
+ },
+ "zh/toronto-kenshi-yonezu-world-tour": {
+  "hash": "c021ff607583",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T00:15:24.849Z"
+ },
+ "ko/singapore-kenshi-yonezu-world-tour-ghost": {
+  "hash": "b5df76c571b6",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:57:06.058Z"
+ },
+ "ja/singapore-kenshi-yonezu-world-tour-ghost": {
+  "hash": "dc9c1462e330",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:57:06.058Z"
+ },
+ "es/singapore-kenshi-yonezu-world-tour-ghost": {
+  "hash": "cb75e48ff5f1",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:57:06.058Z"
+ },
+ "zh/singapore-kenshi-yonezu-world-tour-ghost": {
+  "hash": "421b1dcb106d",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:57:06.058Z"
+ },
+ "ko/perth-perth-chinese-new-year-fair": {
+  "hash": "2b6bedc6a493",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:57:06.058Z"
+ },
+ "ja/perth-perth-chinese-new-year-fair": {
+  "hash": "cb7f7a4a521f",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:57:06.058Z"
+ },
+ "es/perth-perth-chinese-new-year-fair": {
+  "hash": "d6133125c3fa",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:57:06.058Z"
+ },
+ "zh/perth-perth-chinese-new-year-fair": {
+  "hash": "d0d81e859b9e",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:57:06.058Z"
+ },
+ "ko/saint-denis-six-nations-rugby-france-matches-stade-de-france": {
+  "hash": "37761b443a1a",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:57:06.058Z"
+ },
+ "ja/saint-denis-six-nations-rugby-france-matches-stade-de-france": {
+  "hash": "b977e781e198",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:57:06.058Z"
+ },
+ "es/saint-denis-six-nations-rugby-france-matches-stade-de-france": {
+  "hash": "fb2e120b4688",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:57:06.058Z"
+ },
+ "zh/saint-denis-six-nations-rugby-france-matches-stade-de-france": {
+  "hash": "3f6caa882f8c",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T23:57:06.058Z"
+ },
+ "ko/vadodara-mg-vadodara-international-marathon": {
+  "hash": "b252ba8e3b6d",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T00:15:24.849Z"
+ },
+ "ja/vadodara-mg-vadodara-international-marathon": {
+  "hash": "72c3db935b27",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T00:15:24.849Z"
+ },
+ "es/vadodara-mg-vadodara-international-marathon": {
+  "hash": "5b0d6253f003",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T00:15:24.849Z"
+ },
+ "zh/vadodara-mg-vadodara-international-marathon": {
+  "hash": "863709ca2c25",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T00:15:24.849Z"
+ },
+ "ko/incheon-ateez-world-tour-2027-zero-to-all": {
+  "hash": "41ff0a72962e",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T00:11:39.460Z"
+ },
+ "ja/incheon-ateez-world-tour-2027-zero-to-all": {
+  "hash": "e564670d660e",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T00:11:39.460Z"
+ },
+ "es/incheon-ateez-world-tour-2027-zero-to-all": {
+  "hash": "337804342c6e",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T00:11:39.460Z"
+ },
+ "zh/incheon-ateez-world-tour-2027-zero-to-all": {
+  "hash": "a16a10f619df",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T00:11:39.460Z"
  }
 }

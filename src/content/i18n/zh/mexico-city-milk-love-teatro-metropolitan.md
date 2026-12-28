@@ -1,15 +1,15 @@
 ---
 lang: zh
 slug: mexico-city-milk-love-teatro-metropolitan
-srcHash: '50395a6bc1e5'
-title: Milk Love墨西哥城大都会剧院演唱会：日期、门票与场馆
-description: Milk Love乐队墨西哥城演唱会的演出日期为2027年1月20日（星期三），地点是历史中心区独立大道（Avenida Independencia）上的大都会剧院（Teatro Metropólitan）。
-quickAnswer: Milk Love乐队墨西哥城演唱会的演出日期为2027年1月20日（星期三），地点是历史中心区（Centro Histórico）独立大道（Avenida Independencia）上的大都会剧院（Teatro Metropólitan）。门票、座位图和入场时间都公布在剧院官网teatrometropolitan.mx上。剧院全场均为座位，离阿拉米达中央公园（Alameda Central）和艺术宫（Palacio de Bellas Artes）都不远。
+srcHash: 'd266d9f0f22c'
+title: Milk Love墨西哥城大都会剧院粉丝见面会：日期、门票与场馆
+description: 泰国女演员组合MilkLove（Milk与Love）在墨西哥的首场官方粉丝见面会日期为2027年1月20日（星期三），地点是墨西哥城的大都会剧院（Teatro Metropólitan）。
+quickAnswer: MilkLove是泰国女演员Milk（Pansa Vosbein）与Love（Pattranite Limpatiyakorn）的组合。她们在墨西哥的首场官方粉丝见面会日期为2027年1月20日（星期三）晚上9点，地点是历史中心区（Centro Histórico）独立大道（Avenida Independencia）上的大都会剧院（Teatro Metropólitan）。门票由Ticketmaster México发售。剧院全场均为座位，离阿拉米达中央公园（Alameda Central）和艺术宫（Palacio de Bellas Artes）都不远。
 faq:
-  - q: Milk Love墨西哥城演唱会的时间和地点是？
-    a: 演出日期为2027年1月20日（星期三），场地是墨西哥城历史中心区独立大道上的大都会剧院。
-  - q: Milk Love大都会剧院演唱会的门票在哪里买？
-    a: 剧院在官网teatrometropolitan.mx上公布购票链接、座位图和入场时间。
+  - q: MilkLove墨西哥城粉丝见面会的时间和地点是？
+    a: 日期为2027年1月20日（星期三）晚上9点，场地是墨西哥城历史中心区独立大道上的大都会剧院。
+  - q: Milk Love大都会剧院见面会的门票在哪里买？
+    a: 门票由Ticketmaster México发售，剧院官网teatrometropolitan.mx上也有购票链接。彩排加海报的套餐需另外购买，不包含见面会门票。
   - q: 大都会剧院是坐席还是站席？
     a: 剧院由一座20世纪40年代的老影院改建而来，全场均为座位，可容纳约3,000人，分为池座（luneta）和坡度很陡的楼上看台。
   - q: 怎样往返大都会剧院？
@@ -20,9 +20,15 @@ faq:
 
 ## 老城区的一个星期三
 
-这是一场在老城区举办的周中演出。演出日期为2027年1月20日（星期三），场地是墨西哥城历史中心区（Centro Histórico）独立大道（Avenida Independencia）上的大都会剧院（Teatro Metropólitan）。门票、座位图和入场时间均由剧院在自家官网teatrometropolitan.mx上公布。
+这是一场在老城区举办的周中粉丝见面会。日期为2027年1月20日（星期三）晚上9点，场地是墨西哥城历史中心区（Centro Histórico）独立大道（Avenida Independencia）上的大都会剧院（Teatro Metropólitan）。主办方是OCESA，门票由Ticketmaster México发售。
 
 演出安排在工作日晚上，整个夜晚的节奏也随之不同。观众陆续抵达之际，正赶上下班人潮穿过历史中心区回家，因此阿拉米达一带的街道直到天黑很久以后都还是熙熙攘攘。
+
+## MilkLove是谁
+
+MilkLove不是乐队，而是两位泰国女演员Milk（Pansa Vosbein）与Love（Pattranite Limpatiyakorn）的荧幕搭档名，两人都是GMMTV旗下艺人。观众最初在剧集《Bad Buddy》里注意到她们，后来两人在讲述女性恋情的《23.5》中首次一起担任主演。
+
+2026年，她们出演了《Girl Rules》，并演唱主题曲《Cross the Line》；在《Ditto》里，Milk饰演空乘，Love饰演舞者。主办方预告现场有与两人互动的环节，所以这一晚更像见面会，而不是演唱会。
 
 ## 走进大都会剧院
 
@@ -44,11 +50,11 @@ faq:
 
 ## 大都会剧院的演出之夜
 
-墨西哥城的演唱会观众自有一套习惯。巡演乐队的歌迷往往在开门前很久就已到场，买周边，在招牌灯箱下拍照留念。
+粉丝往往在开门前很久就已到场，买周边，在招牌灯箱下拍照留念。
 
 - **先在历史中心区吃饭。** 五月五日大道（Avenida 5 de Mayo）上的歌剧院酒吧（Bar La Ópera）和塔库巴街（Calle Tacuba）上的塔库巴咖啡馆（Café de Tacuba）都是老城里的老字号，走几步就到。
-- **人行道上摆满小摊。** 墨西哥城的演唱会门外总有小贩叫卖塔可、玉米杯（esquites）和非官方的乐队T恤，官方周边柜台则设在场内。
+- **人行道上摆满小摊。** 墨西哥城的演出场馆门外总有小贩叫卖塔可、玉米杯（esquites）和非官方的周边，官方周边柜台通常设在场内。
 - **入场时会点西班牙语更方便。** 工作人员首先说的是西班牙语。和引座员打交道，记住*boleto*（门票）、*fila*（排）和*asiento*（座位）这几个词基本就够了。
-- **跟着大合唱是惯例。** 墨西哥城的观众以合唱响亮、歌词一字不差而出名，即便是坐席演出也不例外，返场时很多人还会站起来。
+- **彩排要另外付费。** 这个套餐包括观看彩排和一张海报，见面会本身需要单独的门票。
 
 工作日的夜晚，演出一散，历史中心区的小街很快就安静下来。大多数人会朝华雷斯大道或艺术宫旁灯火通明的路段走，而不是穿行冷清的街区。

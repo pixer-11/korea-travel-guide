@@ -30667,9 +30667,9 @@
   }
  },
  "incheon-kenshi-yonezu-world-tour": {
-  "bodyHash": "1bb36b910ffa",
+  "bodyHash": "4d850a754f91",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-26T18:40:45.261Z",
+  "at": "2026-12-28T00:15:24.849Z",
   "result": null
  },
  "istanbul-faust-by-gounod-istanbul-state-opera-and-ballet": {
@@ -30721,9 +30721,9 @@
   "result": null
  },
  "goyang-first-music-station-2027": {
-  "bodyHash": "72b7dee8b72d",
+  "bodyHash": "91f5a187fed4",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-26T18:40:45.261Z",
+  "at": "2026-12-27T22:19:48.083Z",
   "result": null
  },
  "lorne-lorne-pier-to-pub-mountain-to-surf-running-events": {
@@ -34035,9 +34035,9 @@
   }
  },
  "toronto-kenshi-yonezu-world-tour": {
-  "bodyHash": "6a0b5afcc9c0",
+  "bodyHash": "3f70ce1712d8",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-26T18:40:26.127Z",
+  "at": "2026-12-28T00:15:24.849Z",
   "result": null
  },
  "toronto-simple-plan-bigger-than-you-think-canada-tour": {
@@ -36712,9 +36712,9 @@
   "result": null
  },
  "incheon-ateez-world-tour-2027-zero-to-all": {
-  "bodyHash": "6d9832c1836c",
+  "bodyHash": "b10b02174d86",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-26T18:39:17.342Z",
+  "at": "2026-12-28T00:11:39.460Z",
   "result": null
  },
  "hong-kong-world-grand-prix-snooker": {
@@ -37202,20 +37202,10 @@
   }
  },
  "singapore-kenshi-yonezu-world-tour-ghost": {
-  "bodyHash": "6f8352e57dec",
+  "bodyHash": "4049414d8645",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-26T18:39:40.610Z",
-  "result": {
-   "slug": "singapore-kenshi-yonezu-world-tour-ghost",
-   "category": "event",
-   "region": "Singapore",
-   "prose": [
-    {
-     "type": "invented-specifics",
-     "quote": "Some shops are shut during a renovation that runs until 2028."
-    }
-   ]
-  }
+  "at": "2026-12-27T23:57:06.058Z",
+  "result": null
  },
  "tokyo-bruno-mars-the-romantic-tour-in-japan-tokyo-dome": {
   "bodyHash": "59b80e0efb5c",
@@ -39880,9 +39870,9 @@
   }
  },
  "goyang-valorant-masters-seoul-2027": {
-  "bodyHash": "26116bf03dee",
+  "bodyHash": "2a962b4f40f6",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-26T18:38:10.113Z",
+  "at": "2026-12-27T22:19:48.083Z",
   "result": null
  },
  "gudauri-gudauri-ski-tbilisi-wine-culture-week": {
@@ -40640,9 +40630,9 @@
   }
  },
  "paris-kenshi-yonezu-world-tour-paris": {
-  "bodyHash": "428221fba5ae",
+  "bodyHash": "9a944ce99852",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-26T18:38:29.809Z",
+  "at": "2026-12-27T23:57:06.058Z",
   "result": null
  },
  "milan-f1-live-milan-2027-f1-season-launch-show": {
@@ -41333,6 +41323,168 @@
   "bodyHash": "f518b3f6303e",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-27T21:51:01.312Z",
+  "result": null
+ },
+ "venice-venice-carnival-carnevale-di-venezia": {
+  "bodyHash": "fbd60c753aab",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-27T22:19:48.083Z",
+  "result": null
+ },
+ "seoul-maroon-5-asia-tour-seoul": {
+  "bodyHash": "3f1ef46f436d",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-27T22:19:48.083Z",
+  "result": null
+ },
+ "yokohama-green-expo-2027-yokohama": {
+  "bodyHash": "faebc1dd94b5",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-27T22:24:20.299Z",
+  "result": null
+ },
+ "viareggio-carnevale-di-viareggio": {
+  "bodyHash": "e2f83f7dfc43",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-27T22:24:20.299Z",
+  "result": null
+ },
+ "ivrea-ivrea-carnival-battle-of-the-oranges": {
+  "bodyHash": "d8170073a7b7",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-27T23:01:31.499Z",
+  "result": null
+ },
+ "catania-festa-di-sant-agata": {
+  "bodyHash": "4d3a60def90e",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-27T23:05:30.364Z",
+  "result": null
+ },
+ "macau-chinese-new-year-in-macau": {
+  "bodyHash": "189a54870697",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-27T23:01:31.499Z",
+  "result": null
+ },
+ "macau-taemin-world-tour-liminal-in-macau": {
+  "bodyHash": "0743dda63839",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-27T23:01:31.499Z",
+  "result": null
+ },
+ "macau-lisa-viva-la-lisa-macao": {
+  "bodyHash": "765b00082540",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-27T23:01:31.499Z",
+  "result": null
+ },
+ "matsuyama-ehime-marathon": {
+  "bodyHash": "27977b2c27d8",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-27T23:05:30.364Z",
+  "result": null
+ },
+ "leicester-betvictor-championship-league-snooker-invitational-2027-winners-group": {
+  "bodyHash": "56216e1fd95d",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-27T23:05:30.364Z",
+  "result": null
+ },
+ "berlin-nothing-but-thieves-berlin": {
+  "bodyHash": "f132df966ecc",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-27T23:35:36.181Z",
+  "result": null
+ },
+ "mexico-city-milk-love-teatro-metropolitan": {
+  "bodyHash": "ab1fe72e434d",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-27T23:35:36.181Z",
+  "result": null
+ },
+ "dubai-calvin-harris-dubai": {
+  "bodyHash": "025f2fdc6a8d",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-27T23:35:36.181Z",
+  "result": null
+ },
+ "berlin-andre-rieu-berlin-concert": {
+  "bodyHash": "7139bb8c4556",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-27T23:35:36.181Z",
+  "result": null
+ },
+ "jakarta-nancy-ajram-live-in-jakarta": {
+  "bodyHash": "4d6e82df7012",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-27T23:35:36.181Z",
+  "result": null
+ },
+ "berlin-ctm-festival": {
+  "bodyHash": "ab1a2b54a746",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-28T00:15:24.849Z",
+  "result": null
+ },
+ "berlin-transmediale-festival": {
+  "bodyHash": "a98452ed603b",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-27T23:35:36.181Z",
+  "result": null
+ },
+ "hong-kong-asian-financial-forum": {
+  "bodyHash": "e159ed836233",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-27T23:35:36.181Z",
+  "result": null
+ },
+ "bangkok-bangkok-music-city-2027": {
+  "bodyHash": "ff96b37e6dce",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-27T23:57:06.058Z",
+  "result": null
+ },
+ "bangkok-maroon-5-asia-2027": {
+  "bodyHash": "3acdb9a2219c",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-28T00:15:24.849Z",
+  "result": null
+ },
+ "barcelona-llum-bcn-barcelona-light-festival": {
+  "bodyHash": "3f2b25bfcaea",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-28T00:15:24.849Z",
+  "result": null
+ },
+ "jakarta-maroon-5-asia-tour-2027": {
+  "bodyHash": "2eab693f26f1",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-27T23:57:06.058Z",
+  "result": null
+ },
+ "mexico-city-kenshi-yonezu-concert-mexico-city": {
+  "bodyHash": "642a9d12b3a6",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-27T23:57:06.058Z",
+  "result": null
+ },
+ "perth-perth-chinese-new-year-fair": {
+  "bodyHash": "0003864da051",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-27T23:57:06.058Z",
+  "result": null
+ },
+ "saint-denis-six-nations-rugby-france-matches-stade-de-france": {
+  "bodyHash": "c7687fe163db",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-27T23:57:06.058Z",
+  "result": null
+ },
+ "vadodara-mg-vadodara-international-marathon": {
+  "bodyHash": "de1b815d03d9",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-28T00:15:24.849Z",
   "result": null
  }
 }

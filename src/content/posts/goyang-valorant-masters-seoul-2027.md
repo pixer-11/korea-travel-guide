@@ -7,11 +7,11 @@ category: event
 pubDate: '2026-12-23'
 eventStartDate: '2027-02-20'
 eventEndDate: '2027-03-07'
-eventVerifiedOn: '2026-12-23'
+eventVerifiedOn: '2026-12-28'
 eventRecurring: false
 eventVenue: KINTEX
 eventOffers:
-  url: https://www.tixr.com
+  url: https://www.tixr.com/groups/riotgameskorea
 eventFactsAsked: true
 heroImage:
   url: https://upload.wikimedia.org/wikipedia/commons/2/21/OpTic_Gaming_win_Valorant_Masters_Reykjav%C3%ADk_2022.jpg
@@ -27,20 +27,24 @@ gallery: []
 tags:
   - goyang
   - event
-quickAnswer: VALORANT Masters Seoul 2027 has its dates set as February 20 to March 7, 2027, and its venue is KINTEX in Goyang, the exhibition centre in the Ilsan district northwest of Seoul. Tickets are sold through tixr.com. Most fans reach the venue on Seoul Subway Line 3 to Daehwa Station, then take a short taxi or bus ride.
+quickAnswer: VALORANT Masters Seoul 2027 has its dates set as February 20 to March 7, 2027, and its venue is KINTEX in Goyang, the exhibition centre in the Ilsan district northwest of Seoul. Tickets are sold on tixr.com, on the Riot Games Korea page. From Seoul Station, the GTX-A line reaches KINTEX Station in about 17 minutes, and the venue is about 10 minutes away on foot.
 faq:
   - q: What are the dates of VALORANT Masters Seoul 2027?
-    a: The dates are February 20 to March 7, 2027, and KINTEX in Goyang is the venue. It is the first Masters event of the revamped VCT season.
+    a: 'The dates are February 20 to March 7, 2027, and KINTEX in Goyang is the venue. It is the first Masters event of the revamped VCT season. Tickets are sold for 13 days of play: February 20 to 25, 27 and 28, and March 1, 3, 5, 6 and 7. The grand final is on Sunday, March 7.'
   - q: Where are tickets for VALORANT Masters Seoul 2027 sold?
-    a: Tickets are sold through tixr.com, the event's official ticket page, which lists the ticket types and seating.
+    a: 'Tickets are sold on tixr.com, on the Riot Games Korea page. There are two kinds: a limited number of reserved seats, and general admission with first come, first served seating. Both include the Fan Fest area. General sale opened on December 9, 2026.'
   - q: How do I get to KINTEX from Seoul?
-    a: Take Seoul Subway Line 3 to Daehwa Station, the end of the line, or to Juyeop Station. The ride from central Seoul takes roughly an hour. From either station, most visitors take a short taxi or bus ride to the halls.
+    a: Take the GTX-A line from Seoul Station to KINTEX Station, which takes about 17 minutes without a change, and walk for about 10 minutes. Seoul Subway Line 3 to Daehwa Station is slower, roughly an hour from central Seoul. Daehwa is a 10 to 15-minute walk from the halls.
   - q: Where do fans usually stay for the event?
-    a: Fans going to several match days often stay in Ilsan, near KINTEX or around Jeongbalsan and Juyeop stations. Visitors combining the matches with sightseeing tend to stay in central Seoul areas like Hongdae and commute on Line 3.
+    a: Fans going to several match days often stay in Ilsan, near KINTEX or around Jeongbalsan and Juyeop stations. Visitors combining the matches with sightseeing tend to stay in central Seoul. Seoul Station is the handiest base there, since the GTX-A leaves from it.
   - q: What is the weather like in Goyang in late February?
     a: Cold. Sub-zero mornings are common in the Seoul area at that time of year. A warm coat matters most for the walk or taxi queue between the station and the halls.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: Riot Games
+  url: https://playvalorant.com/en-us/news/esports/masters-seoul-live-audience-and-ticket-sale-information/
+updatedDate: '2026-12-28'
 ---
 
 ## Two weeks of Masters on Seoul's edge
@@ -61,16 +65,16 @@ Directly beside the complex is the Hyundai Department Store KINTEX branch. Its f
 
 ## Getting to Goyang
 
-Goyang sits just over the city line from Seoul, and Line 3 connects the two. Daehwa Station is the end of the line and the usual stop for KINTEX. Juyeop Station, one stop earlier, is the other option.
+Goyang sits just over the city line from Seoul. The quickest link is the GTX-A express line, which has joined Seoul Station with Goyang and Paju since December 2024 and stops at KINTEX Station. The older route is Seoul Subway Line 3, and Daehwa Station at the end of that line is its stop for KINTEX.
 
-- **From central Seoul:** Line 3 from stations such as Gyeongbokgung or Jongno 3-ga reaches Daehwa in roughly an hour.
-- **From Daehwa or Juyeop:** the halls are a long walk along broad streets. Most visitors take a short taxi ride or a local bus.
-- **From Incheon Airport:** airport limousine buses serve the Ilsan area. Gimpo Airport is closer still, a short taxi ride away.
-- **Late finishes:** taxis cluster outside the halls after big events. Visitors heading back to Seoul often share them, or take one to Daehwa and ride the subway from there.
+- **By GTX-A:** about 17 minutes from Seoul Station to KINTEX Station without a change. Riot Games gives the walk from there to the venue as about 10 minutes.
+- **By Line 3:** stations such as Gyeongbokgung or Jongno 3-ga reach Daehwa in roughly an hour. The halls are a 10 to 15-minute walk from there along broad streets.
+- **From Incheon Airport:** airport limousine bus 5600 stops at KINTEX Exhibition Center 1. Gimpo Airport is closer still, a short taxi ride away.
+- **Late finishes:** taxis cluster outside the halls after big events. The last GTX-A train towards Seoul leaves KINTEX Station later than the last Line 3 train leaves Daehwa.
 
 ## Where fans base themselves
 
-Two strategies dominate. Fans who are in for several match days usually stay in Ilsan itself, near KINTEX or around Jeongbalsan and Juyeop stations. That cuts out the daily hour-long commute.
+Two strategies dominate. Fans who are in for several match days usually stay in Ilsan itself, near KINTEX or around Jeongbalsan and Juyeop stations. That cuts out the daily trip from Seoul.
 
 Others stay in central Seoul, in areas like Hongdae or Myeongdong, and treat Goyang as a day trip. That makes sense if the matches are only part of the holiday.
 
@@ -92,6 +96,6 @@ Korean esports crowds are loud and organised. Supporters often bring printed ban
 
 ## Tickets and the schedule
 
-Tickets for VALORANT Masters Seoul 2027 are sold through tixr.com, the official ticket page for the event. Ticket types, seating and pricing are listed there.
+Tickets for VALORANT Masters Seoul 2027 are sold on tixr.com, on the Riot Games Korea page. Reserved seats are limited in number, and general admission is first come, first served. The days of play are February 20 to 25, 27 and 28, and March 1, 3, 5, 6 and 7, when the grand final takes place.
 
-The match order, team list and daily start times sit with Riot Games and the VCT channels. As with other international VALORANT events, the later stages and the final weekend draw the biggest crowds. Early group days are usually the easier seats to get.
+Twelve teams take part, the top three from each Kickoff tournament in the Americas, EMEA, the Pacific and China. The match order and daily start times sit with Riot Games and the VCT channels. As with other international VALORANT events, the later stages and the final weekend draw the biggest crowds. Early group days are usually the easier seats to get.

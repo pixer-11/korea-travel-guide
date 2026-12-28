@@ -34,15 +34,13 @@ faq:
 aiGenerated: true
 draft: false
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/1/1b/Taemin_at_K-POP_Concert_in_October_2015_02.jpg
-  credit: 'Photo: 위드태민::WithTaemin随行 / Wikimedia Commons (CC BY 4.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Barcelona%2C_airport_approach_%2827733825928%29.jpg/3840px-Barcelona%2C_airport_approach_%2827733825928%29.jpg
+  credit: 'Photo: Mike McBey / Wikimedia Commons (CC BY 2.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Taemin_at_K-POP_Concert_in_October_2015_02.jpg
+  source: https://commons.wikimedia.org/wiki/File:Barcelona,_airport_approach_(27733825928).jpg
   focus:
     x: 50
-    'y': 19
-    top: 5
-    bottom: 32
+    'y': 50
 ---
 
 ## A Friday night of fan chants on the Olympic hillside

@@ -1,17 +1,17 @@
 ---
 lang: zh
 slug: macau-lisa-viva-la-lisa-macao
-srcHash: 'e773f8d0673b'
+srcHash: '49445cc4294a'
 title: LISA Viva La Lisa Macao：日期、门票与场馆（澳门）
 description: LISA Viva La Lisa Macao在澳门路氹的银河综艺馆连演两晚，日程为2027年2月20日至21日，门票由主办方Galaxy Resorts、AEG Presents Asia和iMe发售。
-quickAnswer: LISA Viva La Lisa Macao在澳门路氹的银河综艺馆（Galaxy Arena）连演两晚，日程为2027年2月20日至21日，门票由主办方Galaxy Resorts、AEG Presents Asia和iMe发售。场馆就在澳门银河综合度假城内，所以多数歌迷会在路氹住上一晚，而不是从香港当天往返。
+quickAnswer: LISA Viva La Lisa Macao在澳门路氹的银河综艺馆（Galaxy Arena）连演两晚，日程为2027年2月20日至21日，门票由主办方Galaxy Resorts、AEG Presents Asia和iMe发售。场馆就在澳门银河综合度假城内，所以多数歌迷会在路氹住上一晚，而不是从香港当天往返。开票日期、座位图和售票网站均在澳门银河的活动页面公布。
 faq:
   - q: LISA Viva La Lisa Macao是什么时候？
-    a: 日程为2027年2月20日和21日，两晚都在银河综艺馆举行。
+    a: 日程为2027年2月20日（星期六）和21日（星期日），两晚都在银河综艺馆举行。
   - q: 银河综艺馆在哪里？
     a: 场馆位于路氹金光大道上的澳门银河综合度假城内，处在氹仔与路环之间。澳门银河自营的穿梭巴士往返度假城与各主要口岸及客运码头，线路列在度假城官网上。
   - q: 门票由谁发售？
-    a: 主办方为Galaxy Resorts、AEG Presents Asia和iMe。购票链接、入场时间和演出时间均以这三家主办方的官方信息为准。
+    a: 主办方为Galaxy Resorts、AEG Presents Asia和iMe。开票日期、座位图和售票网站均在galaxymacau.com的活动页面公布。
   - q: 去澳门看演唱会需要签证或证件吗？
     a: 外国游客入境澳门需持护照，许多国家的公民可免签入境。内地游客需持有效的往来港澳通行证。
   - q: 歌迷一般住在哪里？
@@ -20,9 +20,9 @@ faq:
 
 ## 一座场馆，连演两晚
 
-LISA的个人驻场演出来到澳门，共两场。澳门站日程为2027年2月20日和21日，两晚都在银河综艺馆举行。
+LISA的个人驻场演出来到澳门，共两场。澳门站日程为2027年2月20日（星期六）和21日（星期日），两晚都在银河综艺馆举行。
 
-Lalisa Manoban是BLACKPINK的泰国籍成员。2021年，她推出个人单曲专辑《LALISA》，从此开启个人发展之路。专辑收录的《Money》是同期流媒体播放量最高的K-pop个人单曲之一。她的驻场演出名为*Viva La Lisa*，澳门是其中一站。
+Lalisa Manoban是BLACKPINK的泰国籍成员。2021年，她推出个人单曲专辑《LALISA》，从此开启个人发展之路。专辑收录的《Money》是同期流媒体播放量最高的K-pop个人单曲之一。她的驻场演出名为*Viva La Lisa*，2026年11月在拉斯维加斯凯撒宫的The Colosseum开演。2023年5月，她曾在BLACKPINK“BORN PINK”巡演中于银河综艺馆演唱《Money》，这次则是她首次在这里举办个人演唱会。
 
 本场演出由Galaxy Resorts、AEG Presents Asia和iMe联合主办。演出时间、入场时间和购票链接都以这三家主办方发布的为准，凡是通过其他渠道出售的门票都属于转售票。
 

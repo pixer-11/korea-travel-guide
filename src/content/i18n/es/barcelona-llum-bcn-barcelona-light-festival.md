@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: barcelona-llum-bcn-barcelona-light-festival
-srcHash: '674b16cbfe8a'
+srcHash: 'ac5ff53b537a'
 title: 'Llum BCN (Festival de la Luz de Barcelona): fechas, entradas y sede (Barcelona)'
 description: Llum BCN (Festival de la Luz de Barcelona) es el festival de artes lumínicas de Barcelona. Las fechas de su 16.ª edición son del 5 al 7 de febrero de 2027, en calles y espacios del barrio del Poblenou, con el museo de diseño DHub de Glòries como eje.
-quickAnswer: Llum BCN (Festival de la Luz de Barcelona) es el festival de artes lumínicas de Barcelona. Las fechas de su 16.ª edición son del 5 al 7 de febrero de 2027, y su escenario son las calles y espacios del barrio del Poblenou, con el museo de diseño DHub de Glòries como eje. Lo organiza el Ayuntamiento de Barcelona, que publica en barcelona.cat/llumbcn/en/ el programa, el mapa y cualquier información sobre entradas o acceso. Es un evento nocturno, y la mayoría de los visitantes recorre el itinerario a pie en dos o tres horas.
+quickAnswer: Llum BCN (Festival de la Luz de Barcelona) es el festival de artes lumínicas de Barcelona. Las fechas de su 16.ª edición son del 5 al 7 de febrero de 2027, y su escenario son las calles y espacios del barrio del Poblenou, con el museo de diseño DHub de Glòries como eje. Hay una treintena de instalaciones anunciadas. Lo organiza el Instituto de Cultura de Barcelona, del Ayuntamiento, que publica en barcelona.cat/llumbcn/en/ el programa, el mapa y la información de acceso. Es un evento nocturno, y la mayoría de los visitantes recorre el itinerario a pie en dos o tres horas.
 faq:
   - q: ¿Cuándo es Llum BCN 2027?
-    a: Las fechas de la 16.ª edición de Llum BCN son del 5 al 7 de febrero de 2027. El horario de encendido de cada noche y el programa completo figuran en la web oficial, barcelona.cat/llumbcn/en/.
+    a: Las fechas de la 16.ª edición de Llum BCN son del 5 al 7 de febrero de 2027, de viernes a domingo. El horario de cada noche y el programa completo se publican en la web oficial, barcelona.cat/llumbcn/en/.
   - q: ¿En qué zona de Barcelona está Llum BCN?
     a: En calles y espacios del barrio del Poblenou, con el DHub (Disseny Hub Barcelona) de la Plaça de les Glòries como eje. La estación de Glòries, en la línea L1 del metro, está justo al lado del DHub.
   - q: ¿Hacen falta entradas para Llum BCN?
@@ -26,9 +26,15 @@ El visitante encontrará proyecciones sobre las fachadas, esculturas que brillan
 
 ## La 16.ª edición: fechas y organización
 
-Las fechas de la 16.ª edición son del 5 al 7 de febrero de 2027. El escenario es el Poblenou, con el DHub como centro neurálgico, y la organización corre a cargo del Ayuntamiento de Barcelona.
+Las fechas de la 16.ª edición son del 5 al 7 de febrero de 2027, de viernes a domingo. El escenario es el Poblenou, con el DHub como centro neurálgico. La organización corre a cargo del Instituto de Cultura de Barcelona, del Ayuntamiento, y la dirección artística, de los arquitectos Xevi Bayona y Núria Prieto.
 
-En su web oficial, barcelona.cat/llumbcn/en/, el Ayuntamiento publica el programa completo, el mapa del recorrido y cualquier información sobre entradas o acceso. En esa misma página figuran también los artistas y el horario de encendido de cada noche. Las ediciones anteriores fueron, en su mayor parte, gratuitas y al aire libre, y solo unas pocas obras de interior regulaban la entrada mediante colas o pases.
+Hay una treintena de instalaciones anunciadas, obra de artistas y de las universidades de la ciudad. Tres se conocen ya:
+
+- **Moulin Banal**, un pabellón de luz hinchable y transitable del estudio SelgasCano
+- **La boca humeante de Etna**, una intervención de dibujo y mapping de Paula Bonet en la fachada del DHub
+- **Una nueva pieza de videoarte de Luis Úrculo** en el Mirador Torre Glòries, en la torre de Jean Nouvel
+
+En la web oficial, barcelona.cat/llumbcn/en/, se publican el programa completo, el mapa del recorrido y el horario de cada noche. Las ediciones anteriores fueron, en su mayor parte, gratuitas y al aire libre, y solo unas pocas obras de interior regulaban la entrada mediante colas o pases.
 
 El festival está ligado al calendario invernal de Santa Eulàlia, copatrona de Barcelona, cuya festividad es el 12 de febrero. Por eso coincide con los primeros días de febrero, cuando anochece pronto y la ciudad ya vive su propia temporada de fiestas.
 
@@ -64,7 +70,7 @@ Llum BCN es un festival para recorrer a pie, y el público avanza como un río l
 
 - **Elegir una dirección.** Muchos trazan un circuito que sale del DHub y vuelve a él, en lugar de ir en zigzag tras cada destello que divisan.
 - **Empezar por las obras de interior.** Las instalaciones cerradas acumulan las colas más largas, así que muchos asistentes las visitan primero y después pasean entre las piezas exteriores.
-- **Ir en día laborable, si es posible.** Las noches de viernes y sábado atraen a familias y grupos de toda la ciudad; la primera noche suele ser más tranquila.
+- **No contar con una noche tranquila.** Las tres noches caen en fin de semana, de viernes a domingo, y la edición de 2026 sumó unas 300.000 visitas.
 - **Apartarse para grabar.** Quien se detiene en seco en mitad de la calle bloquea a toda la corriente de gente que viene detrás.
 
 En los bares del Poblenou se puede pagar con tarjeta y sin contacto prácticamente en todas partes. En España la propina es escasa y opcional: basta con redondear o dejar unas monedas. Unas pocas palabras en catalán se agradecen mucho en este barrio, orgulloso de su lengua: *bona nit* (buenas noches) y *gràcies* (gracias).

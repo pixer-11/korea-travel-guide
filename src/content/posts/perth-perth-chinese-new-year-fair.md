@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-27'
 eventStartDate: '2027-02-07'
 eventEndDate: '2027-02-07'
-eventVerifiedOn: '2026-12-27'
+eventVerifiedOn: '2026-12-28'
 eventRecurring: true
 eventVenue: Northbridge Piazza
 eventOrganizer:
@@ -33,15 +33,16 @@ faq:
   - q: When is the 2027 Perth Chinese New Year Fair?
     a: It is on Sunday 7 February 2027, from noon to 9pm, the day after Lunar New Year (6 February 2027).
   - q: Where is the fair held?
-    a: At Northbridge Piazza on James Street in Northbridge, the district just across the railway from Perth's city centre and close to the Perth Cultural Centre.
+    a: At Northbridge Piazza, on the corner of James and Lake Streets in Northbridge, the district just across the railway from Perth's city centre and close to the Perth Cultural Centre.
   - q: Where are tickets for the fair?
     a: The Chung Wah Association's event page on eventbrite.com, titled "2027 Perth Chinese New Year Fair", carries the admission and ticket details.
   - q: What happens at the fair?
-    a: Lion and dragon dances are the main acts, along with cultural performances. Northbridge's restaurants and the museums of the Perth Cultural Centre are close by.
+    a: Lion dances through the day are the main draw. The programme also has a Chinese drum troupe, Cantonese and Peking opera, food stalls, calligraphy to try, face painting and lantern making for children, and a concert in the evening.
   - q: How hot is it in February, and when is it most comfortable?
     a: February is high summer, and afternoons often reach the low 30s°C (around 88–90°F). Many visitors come in the evening, when the square cools before the 9pm finish.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 ## Drums on James Street
@@ -52,7 +53,7 @@ This is the Perth Chinese New Year Fair, run by the Chung Wah Association, one o
 
 ## Date, hours and tickets
 
-The details are simple. The 2027 fair is on **Sunday 7 February 2027, from noon to 9pm**, at Northbridge Piazza. Lunar New Year itself falls on 6 February 2027, which makes this the first full day of the Year of the Goat.
+The details are simple. The 2027 fair is on **Sunday 7 February 2027, from noon to 9pm**, at Northbridge Piazza. Lunar New Year itself falls on 6 February 2027, so the fair comes on the second day of the Year of the Goat.
 
 The ticket page sits on eventbrite.com under "2027 Perth Chinese New Year Fair", and that page carries the admission details and any ticket options. The schedule on the day decides when the lions and dragon appear.
 
@@ -64,9 +65,11 @@ Expect movement, colour and noise. The headline acts are the **lion and dragon d
 
 - **Lion dances** use two performers inside one costume, one working the head and one the hindquarters. The lion's eyes and mouth move, and the dance follows the drum.
 - **Dragon dances** need a whole team holding the long body up on poles, so the dragon ripples through the space like a wave.
-- **Cultural performances** round out the programme between the big dances.
+- **Cultural performances** fill the time between the big dances. The association's drum troupe plays before the opening ceremony, Cantonese and Peking opera have their own slots, and a multicultural concert closes the evening.
 
 In lion dance tradition, the lion "plucks the greens": it snatches a lettuce, often hung with a red envelope, and scatters the leaves as a blessing for the year. If you see lettuce dangling above a doorway, that's where the lion is going.
+
+There is plenty to do between the shows as well. International and Chinese food stalls line the fair, children can have their faces painted or make a lantern, and in the Murdoch University area you can try writing the character *fu* (good fortune) with a brush.
 
 ## Finding Northbridge Piazza
 

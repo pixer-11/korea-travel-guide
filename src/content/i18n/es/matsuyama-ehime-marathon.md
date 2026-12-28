@@ -1,24 +1,24 @@
 ---
 lang: es
 slug: matsuyama-ehime-marathon
-srcHash: 'f2fa8267bbad'
+srcHash: '32fba2118000'
 title: 'Maratón de Ehime: fechas, entradas y sede (Matsuyama)'
 description: La 64.ª edición del Maratón de Ehime, en Matsuyama, es el domingo 7 de febrero de 2027.
-quickAnswer: La 64.ª edición del Maratón de Ehime, en Matsuyama, es el domingo 7 de febrero de 2027. La salida está en la sede del Gobierno de la Prefectura de Ehime (Ehime Prefectural Office) y la meta, en el parque Shiroyama (Horinouchi), a los pies del castillo de Matsuyama. La organización publica en su web en inglés, ehimemarathon.jp, las condiciones de inscripción, el horario y la información para corredores. Para ver la carrera desde la calle no hace falta entrada.
+quickAnswer: La 64.ª edición del Maratón de Ehime, en Matsuyama, es el domingo 7 de febrero de 2027. La salida es a las 10:00 desde la sede del Gobierno de la Prefectura de Ehime (Ehime Prefectural Office), y la meta está en el parque Shiroyama (Horinouchi), a los pies del castillo de Matsuyama, donde la carrera se cierra a las 16:00. La información para corredores está en la web de la organización, ehimemarathon.jp. Para ver la carrera desde la calle no hace falta entrada.
 faq:
   - q: ¿Cuándo es el Maratón de Ehime de 2027?
-    a: La 64.ª edición del Maratón de Ehime es el domingo 7 de febrero de 2027, en Matsuyama. El horario del día de la carrera figura en la web de la organización, ehimemarathon.jp.
+    a: La 64.ª edición del Maratón de Ehime es el domingo 7 de febrero de 2027, en Matsuyama. La ceremonia de apertura es a las 9:20 en el parque Shiroyama, la salida a las 10:00 y el cierre de la carrera a las 16:00.
   - q: ¿Dónde están la salida y la meta del Maratón de Ehime?
     a: La salida está en la sede del Gobierno de la Prefectura de Ehime y la meta, en el parque Shiroyama (Horinouchi), una amplia explanada de césped al pie de la colina del castillo de Matsuyama. Ambos puntos se encuentran muy cerca el uno del otro, en el centro de Matsuyama, así que el público puede presenciar con facilidad tanto la salida como la llegada.
   - q: ¿Cómo se llega a la meta en el parque Shiroyama?
     a: Desde la estación JR Matsuyama hay unos 15 minutos a pie, y desde la estación Matsuyama-shi (Iyotetsu), unos 12 minutos caminando hacia el norte. Desde el aeropuerto de Matsuyama, el autobús limusina lleva en unos 18 minutos hasta la parada «Ehime Shimbun-sha mae», a 6 minutos a pie del parque.
   - q: ¿Necesita entrada el público?
-    a: No. Seguir la carrera desde las calles del recorrido es gratuito. Solo los corredores necesitan inscribirse, y la información de inscripción para corredores extranjeros está en ehimemarathon.jp/english/.
+    a: No. Seguir la carrera desde las calles del recorrido es gratuito. Solo los corredores necesitan inscribirse, y la información de inscripción para corredores extranjeros está en ehimemarathon.jp/english/. JR Shikoku prevé trenes locales adicionales ese día entre Matsuyama e Iyo-Hojo, y desde las estaciones de Yanagihara, Awai y Koyodai se llega a pie al recorrido.
   - q: ¿Qué se puede hacer en Matsuyama después de la carrera?
     a: La mayoría de los visitantes sube al castillo de Matsuyama, en lo alto del monte Katsuyama, va en tranvía hasta Dogo Onsen para darse un baño termal y cena en las galerías comerciales de Ōkaidō y Gintengai. El recuerdo más habitual son las cajas de cítricos de Ehime.
 ---
 
-Desde casi cualquier punto del recorrido del Maratón de Ehime por el centro de Matsuyama, basta con levantar la vista para ver el castillo. El castillo de Matsuyama corona el Katsuyama, una colina boscosa en pleno corazón de la ciudad, y a sus pies están tanto la salida como la meta. Los corredores parten del barrio administrativo, recorren las calles de la ciudad y regresan a las extensiones de césped que ocupan el antiguo recinto exterior de la fortaleza.
+Desde casi cualquier punto del recorrido del Maratón de Ehime por el centro de Matsuyama, basta con levantar la vista para ver el castillo. El castillo de Matsuyama corona el Katsuyama, una colina boscosa en pleno corazón de la ciudad, y a sus pies están tanto la salida como la meta. Los corredores parten del barrio administrativo, corren hacia el norte hasta Hojo y regresan a las extensiones de césped que ocupan el antiguo recinto exterior de la fortaleza.
 
 Se trata de un maratón urbano con una larga trayectoria. La carrera de 2027 es la 64.ª edición, lo que la sitúa entre los maratones en ruta más veteranos de Japón. Se disputa cada mes de febrero, en plena época fría y seca del invierno de Shikoku.
 
@@ -28,17 +28,18 @@ Los datos básicos caben en pocas líneas.
 
 - **Fecha:** domingo 7 de febrero de 2027
 - **Edición:** 64.º Maratón de Ehime
-- **Salida:** sede del Gobierno de la Prefectura de Ehime (Ehime Prefectural Office), Matsuyama
+- **Salida:** a las 10:00, sede del Gobierno de la Prefectura de Ehime (Ehime Prefectural Office), Matsuyama
+- **Tiempo límite:** seis horas, con diez puntos de control en el recorrido
 - **Meta:** parque Shiroyama (Horinouchi)
 - **Web oficial:** ehimemarathon.jp, con una sección en inglés en ehimemarathon.jp/english/
 
-En ehimemarathon.jp, la organización publica el reglamento de inscripción, el horario del día de la carrera, los tiempos de corte y el mapa del recorrido. Allí figuran también las horas de salida, las cuotas de inscripción y el número de plazas, y esas son las cifras que valen.
+Los puntos de control se cierran uno tras otro, desde las 11:05 en el kilómetro 5,9 hasta las 15:47 en el 40,5. La lista completa y el mapa del recorrido están en la web de la organización, ehimemarathon.jp.
 
 ## Inscripciones, no entradas
 
 En un maratón, quienes miran no pagan entrada. El público se agolpa gratis a lo largo de las calles, y lo único que se compra es la inscripción de los corredores.
 
-Las inscripciones se tramitan a través de la web oficial. Las páginas en inglés de ehimemarathon.jp/english/ están dirigidas a los corredores extranjeros, que suelen organizar el alojamiento y el viaje al mismo tiempo que se inscriben. El fin de semana de la carrera, el centro de Matsuyama se llena de corredores, familiares y equipos de apoyo. La mayoría se aloja cerca de la estación JR Matsuyama, junto a las galerías comerciales de Ōkaidō y Gintengai o algo más lejos, en Dogo.
+Las inscripciones se tramitan en la web oficial, y para la carrera de 2027 la inscripción general fue por sorteo en agosto de 2026. Cada corredor recoge en persona su dorsal en el parque Shiroyama, con el código QR que envía la organización. La recogida está prevista para el sábado, de 13:00 a 18:00, y para la mañana de la carrera, de 7:30 a 9:00. Nadie puede recogerlo por otra persona, y no hay aparcamiento para corredores. Las páginas en inglés de ehimemarathon.jp/english/ están dirigidas a los corredores extranjeros. El fin de semana de la carrera, el centro de Matsuyama se llena de corredores, familiares y equipos de apoyo. La mayoría se aloja cerca de la estación JR Matsuyama, junto a las galerías comerciales de Ōkaidō y Gintengai o algo más lejos, en Dogo.
 
 ## Bajo la colina del castillo: la meta de Horinouchi
 
@@ -79,7 +80,7 @@ Quienes han corrido ediciones anteriores suelen decir que el Maratón de Ehime s
 
 Matsuyama es una ciudad muy agradecida para unas piernas cansadas, y casi todo lo que atrae a los visitantes queda cerca del recorrido.
 
-- **Castillo de Matsuyama:** en lo alto del Katsuyama se alza una de las torres del homenaje originales que aún se conservan en Japón. Un teleférico y un telesilla suben a los visitantes durante buena parte de la ascensión. Su horario varía según la temporada, y la web oficial del castillo recoge el vigente.
+- **Castillo de Matsuyama:** en lo alto del Katsuyama se alza una de las torres del homenaje originales que aún se conservan en Japón. Un teleférico sube a los visitantes durante buena parte de la ascensión. El telesilla que va al lado está cerrado por reparaciones del 12 de enero al 4 de marzo de 2027. Su horario varía según la temporada, y la web oficial del castillo recoge el vigente.
 - **Dogo Onsen:** el antiguo barrio termal, en las afueras de la ciudad, al que se llega en tranvía. Su emblema es el edificio de madera de Dogo Onsen Honkan. Varios baños modernos de los alrededores absorben al público que no cabe en él, y darse un baño allí es la forma clásica de cerrar el fin de semana de carrera.
 - **Ōkaidō y Gintengai:** las galerías comerciales cubiertas situadas al pie de la colina del castillo, ideales para cenar, comprar recuerdos y hacerse con cajas de cítricos para llevar a casa.
 - **Reloj Botchan Karakuri:** este reloj mecánico se encuentra frente a la estación de Dogo Onsen. A cada hora en punto salen de él unas figuras de *Botchan*, la novela de Natsume Sōseki.

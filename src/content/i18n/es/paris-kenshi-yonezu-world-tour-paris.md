@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: paris-kenshi-yonezu-world-tour-paris
-srcHash: 'faf76580d9a5'
+srcHash: '516cfe849d05'
 title: 'Gira mundial de Kenshi Yonezu en París: fechas, entradas y recinto (París)'
 description: 'La gira KENSHI YONEZU 2026-2027 WORLD TOUR / GHOST tiene una única fecha en París: el viernes 26 de febrero de 2027, en el Accor Arena de Bercy, en el distrito 12 de la capital francesa.'
-quickAnswer: 'La gira KENSHI YONEZU 2026-2027 WORLD TOUR / GHOST tiene una única fecha en París: el viernes 26 de febrero de 2027, en el Accor Arena de Bercy, en el distrito 12. El pabellón se alza justo encima de la estación de metro Bercy (líneas 6 y 14). Los enlaces para comprar entradas figuran en la web oficial de la gira, donde los publica el organizador.'
+quickAnswer: 'La gira KENSHI YONEZU 2026-2027 WORLD TOUR / GHOST tiene una única fecha en París: el viernes 26 de febrero de 2027, en el Accor Arena de Bercy, en el distrito 12. El pabellón se alza justo encima de la estación de metro Bercy (líneas 6 y 14). El comienzo está previsto a las 20:00, y las entradas las venden Ticketmaster y Fnac Spectacles.'
 faq:
   - q: ¿Cuándo y dónde es el concierto de Kenshi Yonezu en París?
-    a: La fecha parisina es el viernes 26 de febrero de 2027, en el Accor Arena (8 Boulevard de Bercy, distrito 12). Es el único concierto en París de la gira 2026-2027 WORLD TOUR / GHOST.
+    a: La fecha parisina es el viernes 26 de febrero de 2027 a las 20:00, en el Accor Arena (8 Boulevard de Bercy, distrito 12). Es el único concierto en París de la gira 2026-2027 WORLD TOUR / GHOST.
   - q: ¿Cómo se llega al Accor Arena?
     a: Las líneas 6 y 14 del metro llevan hasta la estación Bercy, cuya salida da directamente a la explanada del pabellón. A pocos minutos a pie queda Gare de Lyon, con servicio de RER A y D, de la línea 14 y de trenes de largo recorrido.
   - q: ¿Dónde se venden las entradas?
-    a: El organizador publica en la web oficial de la gira tanto los enlaces de venta como las condiciones de las entradas. Conviene saber que «fosse» designa la pista de pie y «gradins», las gradas con asiento.
+    a: Las venden Ticketmaster y Fnac Spectacles; el promotor es Live Nation. Conviene saber que «fosse» designa la pista de pie y «gradins», las gradas con asiento.
   - q: ¿Se puede entrar con mochila?
     a: En el acceso al Accor Arena se registran los bolsos, y por lo general no se admiten mochilas ni bolsas grandes. Por eso la mayoría de los asistentes lleva solo un bolso pequeño.
   - q: ¿Qué hay cerca del recinto para antes o después del concierto?
@@ -20,7 +20,7 @@ faq:
 
 ## Una sola noche, un solo pabellón
 
-París tendrá un único concierto. En el calendario de la gira KENSHI YONEZU 2026-2027 WORLD TOUR / GHOST figura una sola fecha parisina: el viernes 26 de febrero de 2027, en el Accor Arena. Al no haber segunda noche, todos los seguidores franceses y buena parte del público europeo coinciden en el mismo recinto.
+París tendrá un único concierto. En el calendario de la gira KENSHI YONEZU 2026-2027 WORLD TOUR / GHOST figura una sola fecha parisina: el viernes 26 de febrero de 2027 a las 20:00, en el Accor Arena. Al no haber segunda noche, todos los seguidores franceses y buena parte del público europeo coinciden en el mismo recinto.
 
 Basta repasar su trayectoria para entender semejante atracción. Yonezu empezó como productor de Vocaloid con el nombre de Hachi, firmando temas como «Matryoshka» y «Sand Planet». Después llegó «Lemon», uno de los sencillos japoneses de mayor éxito de su década. Los aficionados al anime lo conocen por «Kick Back», la canción de apertura de *Chainsaw Man*, y el público de cine por «Spinning Globe», de *El chico y la garza*.
 

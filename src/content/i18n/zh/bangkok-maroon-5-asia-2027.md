@@ -1,15 +1,15 @@
 ---
 lang: zh
 slug: bangkok-maroon-5-asia-2027
-srcHash: '8796274a9cb1'
+srcHash: 'a6b644dfcac5'
 title: 魔力红（Maroon 5）2027亚洲巡演曼谷站：日期、门票与场馆
 description: 魔力红2027亚洲巡演曼谷站只有一场，日期为2027年2月9日，场馆为IMPACT Arena。场馆位于曼谷城外暖武里府的蒙通他尼（Muang Thong Thani）。
-quickAnswer: 魔力红（Maroon 5）2027亚洲巡演曼谷站只有一场，日期为2027年2月9日，场馆为IMPACT Arena。场馆位于曼谷城外暖武里府的蒙通他尼（Muang Thong Thani）。本场演出由Live Nation Tero主办，门票和演出详情均发布在livenationtero.co.th上。
+quickAnswer: 魔力红（Maroon 5）2027亚洲巡演曼谷站只有一场，日期为2027年2月9日，场馆为IMPACT Arena。场馆位于曼谷城外暖武里府的蒙通他尼（Muang Thong Thani）。本场演出由Live Nation Tero主办。门票只在ticketmaster.co.th以电子票形式发售，需要先注册账号。
 faq:
   - q: 魔力红曼谷演唱会的时间和地点是什么？
-    a: 演出日期为2027年2月9日，场馆为IMPACT Arena。场馆位于曼谷近郊暖武里府的蒙通他尼。
+    a: 演出日期为2027年2月9日（星期二），场馆为IMPACT Arena。场馆位于曼谷近郊暖武里府的蒙通他尼。
   - q: 魔力红曼谷站的官方门票在哪里出售？
-    a: 官方门票由主办方Live Nation Tero销售。购票链接和座位分区都发布在livenationtero.co.th上。
+    a: 门票只在ticketmaster.co.th发售，需要先注册账号。发放的是电子票，没有纸质票，ThaiTicketMajor的售票点也不卖这场演出。主办方Live Nation Tero的网站livenationtero.co.th上有购票链接。
   - q: 怎样前往IMPACT Arena？
     a: 大多数歌迷乘坐Grab、出租车或包车前往蒙通他尼的IMPACT会展中心。从公共交通出发的路线，IMPACT官网上有详细说明。
   - q: 去IMPACT Arena看演出，歌迷一般住在哪里？
@@ -22,13 +22,13 @@ faq:
 
 曼谷站日期为2027年2月9日，场馆为IMPACT Arena，属于魔力红（Maroon 5）亚洲巡演的一站。乐队此前曾在这座场馆演出，因此这次泰国站算是故地重游。
 
-二十多年来，这支体育场级流行乐队积累了大量作品，现场曲目自然也会以此为主：从《*Songs About Jane*》时期的“This Love”和“She Will Be Loved”，一直到“Moves Like Jagger”“Sugar”和“Girls Like You”。其中大部分歌曲都靠亚当·莱文（Adam Levine）的假声撑起。至于曲目顺序和有无暖场嘉宾，以主办方活动页面为准，不必凭空猜测。
+二十多年来，这支体育场级流行乐队积累了大量作品，现场曲目自然也会以此为主：从《*Songs About Jane*》时期的“This Love”和“She Will Be Loved”，一直到“Moves Like Jagger”“Sugar”和“Girls Like You”。其中大部分歌曲都靠亚当·莱文（Adam Levine）的假声撑起。
 
-## 门票请认准livenationtero.co.th
+## 门票只在ticketmaster.co.th发售
 
-本场演出的主办方是Live Nation Tero。购票链接、座位分区和入场规定都发布在livenationtero.co.th上。魔力红曼谷站的页面位于网站的活动栏目下，各分区票价也在该页面列出。
+本场演出的主办方是Live Nation Tero，其网站livenationtero.co.th的演出页面上有购票链接。门票本身只在ticketmaster.co.th发售，需要先注册账号。入场使用电子票，不发纸质票，ThaiTicketMajor的售票点也不售本场门票。
 
-通过其他渠道购买的门票，都存在转售票常见的风险。泰国场馆在入口处扫码验票，同一个票码如果被复制，只有最先走到闸机的人才能入场。本场演出对包的尺寸、拍摄设备和年龄的限制，主办方页面上也都有说明。
+通过其他渠道购买的门票，都存在转售票常见的风险。泰国场馆在入口处扫码验票，同一个票码如果被复制，只有最先走到闸机的人才能入场。
 
 ## 前往蒙通他尼
 

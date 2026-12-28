@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-27'
 eventStartDate: '2027-02-06'
 eventEndDate: '2027-02-08'
-eventVerifiedOn: '2026-12-27'
+eventVerifiedOn: '2026-12-28'
 eventRecurring: true
 eventOffers:
   free: true
@@ -25,12 +25,12 @@ gallery: []
 tags:
   - macau
   - event
-quickAnswer: Chinese New Year in Macau covers February 6-8, 2027, starting Saturday February 6 and opening the Year of the Fire Goat, with parades, lion and dragon dances, fireworks and temple visits across the city. Most street events need no ticket. The Macao Government Tourism Office publishes the programme and routes on macaotourism.gov.mo.
+quickAnswer: Chinese New Year in Macau covers February 6-8, 2027, starting Saturday February 6 and opening the Year of the Fire Goat, with parades, lion and dragon dances, fireworks and temple visits across the city. Most street events need no ticket. In 2026 the float parade and the first fireworks came on the third day of the new year; in 2027 that day is February 8. The Macao Government Tourism Office publishes the programme on macaotourism.gov.mo.
 faq:
   - q: What are the dates of Chinese New Year in Macau in 2027?
-    a: The dates are February 6-8, 2027, beginning on Saturday February 6, the first day of the Year of the Fire Goat.
+    a: The dates are February 6-8, 2027, beginning on Saturday February 6, the first day of the Year of the Fire Goat. The three days are public holidays, and the tourism office's programme goes on longer. In 2026 it had a second parade on the twelfth day and a last fireworks show in early March.
   - q: Do I need tickets for the parades and lion dances?
-    a: Most street events, including parades, lion dances and temple visits, are watched from the street without tickets. The Macao Government Tourism Office lists the programme on macaotourism.gov.mo.
+    a: Most street events, including parades, lion dances and temple visits, are watched from the street without tickets. The Macao Government Tourism Office lists the programme on macaotourism.gov.mo. For the 2026 parade there were also more than 4,200 seats in stands along the route, filled on a first-come, first-served basis.
   - q: Where are the main celebrations?
     a: 'The centre is the old Macau Peninsula: Senado Square, the lanes up to the Ruins of St. Paul''s, and temples such as A-Ma, Kun Iam and Lin Fung. Taipa Village and the Cotai resorts host their own lion dances and decorations.'
   - q: Are shops and restaurants open over the holiday?
@@ -39,6 +39,10 @@ faq:
     a: The Cantonese greeting is "Kung hei fat choi" (恭喜發財), and you will hear it everywhere from shops to hotel lobbies.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: Macao Government Tourism Office
+  url: https://www.macaotourism.gov.mo/en/
+updatedDate: '2026-12-28'
 ---
 
 ## Red lanterns over Senado Square
@@ -51,9 +55,9 @@ The wavy black-and-white cobbles of Senado Square sit under strings of lanterns.
 
 The programme mixes street spectacle with temple ritual. What visitors usually come for:
 
-- **Parades**: floats, costumed troupes and performers move through the old centre in a tradition the tourism office runs every Lunar New Year.
+- **Parades**: on the first two days of the 2026 holiday a giant golden dragon set out from the Ruins of St. Paul's and went past Senado Square to A-Ma Temple. The float parade left Sai Van Lake Square at 8pm on the third day and followed the waterfront to Macau Fisherman's Wharf. On the twelfth day the floats went through the northern district.
 - **Lion and dragon dances**: drums and cymbals set the beat. Troupes perform at squares, shopfronts and casino forecourts, and dancers "pluck the green" (cai qing), snatching lettuce and a red envelope hung over a doorway.
-- **Fireworks**: displays light up the waterfront in the holiday programme.
+- **Fireworks**: the 2026 shows combined drones and fireworks over the water in front of Macau Tower, on the third and seventh days of the new year and once more in early March.
 - **Temple visits**: A-Ma Temple at the foot of Barra Hill draws the biggest crowds. Kun Iam Temple and Lin Fung Temple fill with families burning incense coils for the new year.
 
 Routes, show times and fireworks locations change from year to year. The Macao Government Tourism Office lists them on macaotourism.gov.mo.

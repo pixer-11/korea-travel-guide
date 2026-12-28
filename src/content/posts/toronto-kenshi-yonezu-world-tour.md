@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-06'
 eventStartDate: '2027-02-14'
 eventEndDate: '2027-02-14'
-eventVerifiedOn: '2026-12-06'
+eventVerifiedOn: '2026-12-28'
 eventRecurring: false
 eventVenue: Scotiabank Arena
 eventPerformer:
@@ -26,12 +26,12 @@ gallery: []
 tags:
   - toronto
   - event
-quickAnswer: The Kenshi Yonezu World Tour Toronto date is February 14, 2027, at Scotiabank Arena, as part of his 2026-2027 World Tour / GHOST. The arena sits at the south end of downtown, connected indoors to Union Station. Prices and seat maps come from the arena's event page and the artist's official site, not resale listings.
+quickAnswer: The Kenshi Yonezu World Tour Toronto date is February 14, 2027, at Scotiabank Arena, as part of his 2026-2027 World Tour / GHOST. The start is set for 8pm, and Ticketmaster sells the tickets. The arena sits at the south end of downtown, connected indoors to Union Station.
 faq:
   - q: When and where is Kenshi Yonezu's Toronto show?
-    a: The date is February 14, 2027, and the venue is Scotiabank Arena, 40 Bay Street, in downtown Toronto. It is part of his 2026-2027 World Tour / GHOST.
+    a: The date is Sunday, February 14, 2027, at 8pm, and the venue is Scotiabank Arena, 40 Bay Street, in downtown Toronto. It is part of his 2026-2027 World Tour / GHOST.
   - q: Where do tickets for the Toronto date come from?
-    a: Prices and seat maps are on Scotiabank Arena's event page and Kenshi Yonezu's official site. Resale listings are not a reliable source.
+    a: Ticketmaster sells them, and its event page shows the prices and the seat map. Resale listings are not a reliable source.
   - q: What's the easiest way to reach Scotiabank Arena?
     a: Union Station, served by TTC Line 1, GO Transit and the UP Express from Pearson Airport. The indoor PATH walkway connects the station to the arena, which helps on a February night.
   - q: Which songs is he known for?
@@ -43,11 +43,12 @@ draft: false
 eventOrganizer:
   name: Live Nation
   url: https://news.livenationentertainment.com/news/kenshi-yonezu-announces-dates-in-north-america-asia-europe-and-the-uk-on-ghost-world-tour
+updatedDate: '2026-12-28'
 ---
 
 ## February 14 at Scotiabank Arena
 
-The Toronto date is Sunday, February 14, 2027. It is a single Valentine's Day show at Scotiabank Arena, part of Kenshi Yonezu's 2026-2027 World Tour / GHOST.
+The Toronto date is Sunday, February 14, 2027, at 8pm. It is a single Valentine's Day show at Scotiabank Arena, part of Kenshi Yonezu's 2026-2027 World Tour / GHOST.
 
 Scotiabank Arena is the downtown home of the Maple Leafs and the Raptors, at 40 Bay Street. In concert layout, a stage fills one end of the hockey bowl. The lower bowl wraps close, and the upper 300 level looks down steeply from above.
 

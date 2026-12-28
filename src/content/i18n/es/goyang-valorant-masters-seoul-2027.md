@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: goyang-valorant-masters-seoul-2027
-srcHash: 'e0980ed26daa'
+srcHash: '3f232f08fc28'
 title: 'VALORANT Masters Seoul 2027: fechas, entradas y sede (Goyang)'
 description: Las fechas de VALORANT Masters Seoul 2027 son del 20 de febrero al 7 de marzo de 2027. La sede es KINTEX, el recinto ferial de Goyang situado en el distrito de Ilsan, al noroeste de Seúl.
-quickAnswer: Las fechas de VALORANT Masters Seoul 2027 son del 20 de febrero al 7 de marzo de 2027. La sede es KINTEX, el recinto ferial de Goyang situado en el distrito de Ilsan, al noroeste de Seúl. Las entradas se venden en tixr.com. La mayoría de los aficionados toma la línea 3 del metro de Seúl hasta la estación de Daehwa y, desde allí, recorre en taxi o en autobús el corto trayecto que queda hasta el recinto.
+quickAnswer: Las fechas de VALORANT Masters Seoul 2027 son del 20 de febrero al 7 de marzo de 2027. La sede es KINTEX, el recinto ferial de Goyang situado en el distrito de Ilsan, al noroeste de Seúl. Las entradas se venden en tixr.com, en la página de Riot Games Korea. Desde la estación de Seúl, la línea GTX-A llega a la estación de KINTEX en unos 17 minutos, y el recinto queda a unos 10 minutos a pie.
 faq:
   - q: ¿Cuáles son las fechas de VALORANT Masters Seoul 2027?
-    a: Las fechas son del 20 de febrero al 7 de marzo de 2027, y la sede es KINTEX, en Goyang. Es el primer Masters de la renovada temporada del VCT.
+    a: 'Las fechas son del 20 de febrero al 7 de marzo de 2027, y la sede es KINTEX, en Goyang. Es el primer Masters de la renovada temporada del VCT. Se venden entradas para 13 jornadas: del 20 al 25, el 27 y el 28 de febrero, y el 1, el 3, el 5, el 6 y el 7 de marzo. La gran final es el domingo 7 de marzo.'
   - q: ¿Dónde se venden las entradas para VALORANT Masters Seoul 2027?
-    a: Las entradas se venden en tixr.com, la página oficial de venta del evento. En ella figuran los tipos de entrada y la distribución de los asientos.
+    a: 'Las entradas se venden en tixr.com, en la página de Riot Games Korea. Hay dos tipos: un número limitado de asientos reservados y la entrada general, con asientos por orden de llegada. Ambas dan acceso a la zona del Fan Fest. La venta general se abrió el 9 de diciembre de 2026.'
   - q: ¿Cómo se llega a KINTEX desde Seúl?
-    a: Con la línea 3 del metro de Seúl hasta la estación de Daehwa, que es la última de la línea, o hasta la de Juyeop. Desde el centro de Seúl, el viaje dura aproximadamente una hora. Desde cualquiera de las dos estaciones, la mayoría de los visitantes llega a los pabellones con un breve trayecto en taxi o en autobús.
+    a: 'Con la línea GTX-A, que va de la estación de Seúl a la de KINTEX en unos 17 minutos y sin transbordos; desde allí hay unos 10 minutos a pie. La línea 3 del metro hasta la estación de Daehwa es más lenta: aproximadamente una hora desde el centro de Seúl. De Daehwa a los pabellones se tarda entre 10 y 15 minutos a pie.'
   - q: ¿Dónde suelen alojarse los aficionados durante el evento?
-    a: Quienes asisten a varias jornadas suelen alojarse en Ilsan, cerca de KINTEX o en los alrededores de las estaciones de Jeongbalsan y Juyeop. Los que combinan los partidos con el turismo tienden a elegir barrios céntricos de Seúl, como Hongdae, y se desplazan a diario en la línea 3.
+    a: Quienes asisten a varias jornadas suelen alojarse en Ilsan, cerca de KINTEX o en los alrededores de las estaciones de Jeongbalsan y Juyeop. Los que combinan los partidos con el turismo tienden a alojarse en el centro de Seúl. La zona más práctica es la de la estación de Seúl, de donde sale la GTX-A.
   - q: ¿Qué tiempo hace en Goyang a finales de febrero?
     a: Hace frío. En esa época del año, las mañanas bajo cero son habituales en la zona de Seúl. Un buen abrigo resulta imprescindible sobre todo para el paseo entre la estación y los pabellones o para la espera en la cola de los taxis.
 ---
@@ -36,16 +36,16 @@ Junto al complejo se encuentra la sucursal KINTEX de los grandes almacenes Hyund
 
 ## Cómo llegar a Goyang
 
-Goyang queda justo al otro lado del límite municipal de Seúl, y la línea 3 del metro une ambas ciudades. La parada habitual para ir a KINTEX es Daehwa, la última estación de la línea. La otra alternativa es Juyeop, una parada antes.
+Goyang queda justo al otro lado del límite municipal de Seúl. La conexión más rápida es la línea exprés GTX-A, que desde diciembre de 2024 une la estación de Seúl con Goyang y Paju y para en la estación de KINTEX. La ruta de siempre es la línea 3 del metro de Seúl, cuya última estación, Daehwa, es la parada para KINTEX.
 
-- **Desde el centro de Seúl:** la línea 3 tarda aproximadamente una hora en llegar a Daehwa desde estaciones como Gyeongbokgung o Jongno 3-ga.
-- **Desde Daehwa o Juyeop:** a pie, el camino hasta los pabellones por las amplias avenidas se hace largo. La mayoría de los visitantes opta por un breve trayecto en taxi o por un autobús local.
-- **Desde el aeropuerto de Incheon:** los autobuses lanzadera del aeropuerto llegan hasta la zona de Ilsan. El aeropuerto de Gimpo queda aún más cerca, a poca distancia en taxi.
-- **Salidas a altas horas:** al terminar los grandes eventos, los taxis se agolpan frente a los pabellones. Quienes regresan a Seúl suelen compartirlos o tomar uno hasta Daehwa para seguir allí en metro.
+- **En la GTX-A:** unos 17 minutos sin transbordos desde la estación de Seúl hasta la de KINTEX. Según Riot Games, desde allí hay unos 10 minutos a pie hasta el recinto.
+- **En la línea 3:** aproximadamente una hora hasta Daehwa desde estaciones como Gyeongbokgung o Jongno 3-ga. Desde Daehwa, los pabellones quedan a entre 10 y 15 minutos a pie por amplias avenidas.
+- **Desde el aeropuerto de Incheon:** el autobús limusina 5600 para en KINTEX Exhibition Center 1. El aeropuerto de Gimpo queda aún más cerca, a poca distancia en taxi.
+- **Salidas a altas horas:** al terminar los grandes eventos, los taxis se agolpan frente a los pabellones. El último tren de la GTX-A hacia Seúl sale de KINTEX más tarde que el último de la línea 3 desde Daehwa.
 
 ## Dónde se alojan los aficionados
 
-Predominan dos estrategias. Quienes asisten a varias jornadas suelen alojarse en el propio Ilsan, cerca de KINTEX o en los alrededores de las estaciones de Jeongbalsan y Juyeop. Así se ahorran una hora de trayecto cada día.
+Predominan dos estrategias. Quienes asisten a varias jornadas suelen alojarse en el propio Ilsan, cerca de KINTEX o en los alrededores de las estaciones de Jeongbalsan y Juyeop. Así se ahorran el viaje diario desde Seúl.
 
 Otros prefieren el centro de Seúl, en barrios como Hongdae o Myeongdong, y van a Goyang como si fuera una excursión de un día. Es una opción lógica cuando los partidos son solo una parte del viaje.
 
@@ -67,6 +67,6 @@ El público coreano de los deportes electrónicos es ruidoso y está muy organiz
 
 ## Entradas y calendario
 
-Las entradas para VALORANT Masters Seoul 2027 se venden en tixr.com, la página oficial de venta del evento. Allí figuran los tipos de entrada, la distribución de los asientos y los precios.
+Las entradas para VALORANT Masters Seoul 2027 se venden en tixr.com, en la página de Riot Games Korea. Los asientos reservados son limitados y los de la entrada general se ocupan por orden de llegada. Las jornadas son del 20 al 25, el 27 y el 28 de febrero, y el 1, el 3, el 5, el 6 y el 7 de marzo, día de la gran final.
 
-El orden de los partidos, la lista de equipos y los horarios de cada jornada corresponden a Riot Games y a los canales del VCT. Como en otros torneos internacionales de VALORANT, las fases finales y el último fin de semana son los que más público atraen. Para las primeras jornadas de la fase de grupos suele ser más fácil conseguir asiento.
+Participan doce equipos: los tres primeros de cada torneo Kickoff de las Américas, EMEA, el Pacífico y China. El orden de los partidos y los horarios de cada jornada corresponden a Riot Games y a los canales del VCT. Como en otros torneos internacionales de VALORANT, las fases finales y el último fin de semana son los que más público atraen. Para las primeras jornadas de la fase de grupos suele ser más fácil conseguir asiento.

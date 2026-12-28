@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-27'
 eventStartDate: '2027-03-19'
 eventEndDate: '2027-09-26'
-eventVerifiedOn: '2026-12-27'
+eventVerifiedOn: '2026-12-28'
 eventRecurring: false
 eventVenue: Former Kamiseya Communication Facility (Yokohama, Kanagawa Prefecture)
 eventOffers:
@@ -25,20 +25,24 @@ gallery: []
 tags:
   - yokohama
   - event
-quickAnswer: GREEN×EXPO 2027 (Yokohama) is the International Horticultural Expo, and its dates are March 19 to September 26, 2027, a 192-day run at the former Kamiseya Communication Facility in Yokohama, Kanagawa Prefecture. Tickets are sold at ticket.expo2027yokohama.or.jp, and the organiser's site, expo2027yokohama.or.jp, carries the schedule, venue map and access routes.
+quickAnswer: GREEN×EXPO 2027 (Yokohama) is the International Horticultural Expo, and its dates are March 19 to September 26, 2027, a 192-day run at the former Kamiseya Communication Facility in Yokohama, Kanagawa Prefecture. Every visitor reserves a date and entry time on the ticket site, ticket.expo2027yokohama.or.jp, and the shuttle buses from the four nearest stations have to be reserved too.
 faq:
   - q: What are the dates of GREEN×EXPO 2027?
-    a: The dates are March 19 to September 26, 2027, a 192-day run. The organiser's site, expo2027yokohama.or.jp, carries the daily schedule and opening hours.
+    a: The dates are March 19 to September 26, 2027, a 192-day run. The expo is open from 9:30am to 9:30pm, with last entry planned for 9pm.
   - q: Where is the GREEN×EXPO 2027 venue?
-    a: The venue is the former Kamiseya Communication Facility in Yokohama, Kanagawa Prefecture. It is a former US Navy site spanning Seya and Asahi wards, inland and well west of central Yokohama. Access routes from the surrounding stations are set out on expo2027yokohama.or.jp.
+    a: The venue is the former Kamiseya Communication Facility in Yokohama, Kanagawa Prefecture. It is a former US Navy site spanning Seya and Asahi wards, inland and well west of central Yokohama. Shuttle buses, which have to be reserved, run from Seya, Mitsukyo, Minami-machida Grandberry Park and Tokaichiba stations and take about 10 to 25 minutes.
   - q: Where are tickets sold?
-    a: Tickets are sold on the official ticket site, ticket.expo2027yokohama.or.jp, which lists ticket types and current prices.
+    a: Tickets are sold on the official ticket site, ticket.expo2027yokohama.or.jp. You register an account, buy the ticket and then reserve the date and time of your visit. Besides one-day tickets there are season and summer passes, and a night ticket for entry after 5pm goes on sale on March 19. One-day tickets are cheaper until March 18, 2027. Children aged 3 and under go in free.
   - q: What is the best season to go?
     a: Spring, from late March to May, is mild and overlaps with cherry blossom season. June to mid-July is the rainy season. Mid-July to September is hot and humid, with highs often above 30°C (86°F). Golden Week and August school holidays are the busiest periods.
   - q: How long do people spend at the expo?
     a: Most visitors treat it as a full day, because the site is large and flat with long walks between zones. Garden enthusiasts often come back in a second season to see the planting change.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: Japan Association for the International Horticultural Expo 2027, Yokohama
+  url: https://expo2027yokohama.or.jp/en/
+updatedDate: '2026-12-28'
 ---
 
 Picture a stretch of flat, open ground on Yokohama's inland western edge, far from the harbour cranes and the Ferris wheel. For decades this was the Kamiseya Communication Facility, a US Navy listening and relay station closed to the public. For GREEN×EXPO 2027 it becomes a garden expo site, with plants where the fences and antennas used to be.
@@ -73,15 +77,23 @@ The long run is this expo's real quirk. A garden in late March is a different pl
 
 ## Tickets and the official channels
 
-Tickets are sold online at ticket.expo2027yokohama.or.jp, the official ticket site run by the expo organiser. Ticket types and prices are listed there in full.
+Tickets are sold online at ticket.expo2027yokohama.or.jp, the organiser's official ticket site, where buyers register an account. One-day tickets are cheaper until March 18, 2027. There are also season passes for the whole run, summer passes for July and August, and a night ticket for entry after 5pm that goes on sale on March 19.
 
-The organiser's main site, expo2027yokohama.or.jp, carries the dates, the venue map, exhibitor information and access details. It is the reference for anything that varies by day, such as opening hours and special events. Third-party resale sites are not part of the official system.
+A ticket alone does not get you in. Every visitor also reserves a date and an entry time on the ticket site. You can change the reservation up to three times, and you can enter at any point that day after the reserved time. Some exhibitions take their own reservations, on the day itself and through the same site.
+
+The organiser's main site, expo2027yokohama.or.jp, carries the venue map, exhibitor information and access details. Authorised travel agencies sell tickets as well, but third-party resale sites are not part of the official system.
 
 ## Getting to Kamiseya
 
 The venue is the former Kamiseya Communication Facility in Yokohama, Kanagawa Prefecture. It lies inland, well west of central Yokohama and the waterfront, between the suburban rail corridors that serve Seya and Asahi wards.
 
-There is no single landmark station at the gate. The organiser's site at expo2027yokohama.or.jp sets out the routes from the surrounding railway stations and the onward transport to the entrances. Most visitors coming from Tokyo or central Yokohama change trains at least once, so the trip from a city-centre hotel is a meaningful part of the day.
+There is no station at the gate. Shuttle buses run from four stations around the site and take about 10 to 25 minutes:
+
+- **Seya** and **Mitsukyo** on the Sotetsu Main Line
+- **Minami-machida Grandberry Park** on the Tokyu Den-en-toshi Line
+- **Tokaichiba** on the JR Yokohama Line
+
+They run from 8:30am to 10:30pm and have to be reserved in advance, once for the way there and once for the way back. Walking from Seya Station takes about 30 minutes. Direct buses are also planned from Yokohama Station, Shin-Yokohama Station, the Minato Mirai and Kannai area, Haneda Airport, Tokyo Station and Shizuoka Station, with bookings opening from January 19, 2027. The car parks at the site are by reservation only.
 
 A rechargeable IC card such as Suica or PASMO covers trains and most local buses in the Tokyo and Yokohama area. It saves buying a paper ticket at every change.
 

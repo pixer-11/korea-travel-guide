@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: jakarta-nancy-ajram-live-in-jakarta
-srcHash: 'bdc0f6b8e13e'
+srcHash: '9711ece09991'
 title: 'Nancy Ajram en Yakarta: fecha, entradas y recinto'
 description: El concierto de Nancy Ajram en Yakarta es el sábado 30 de enero de 2027 en el Istora Senayan, el pabellón cubierto del complejo deportivo Gelora Bung Karno, en el barrio de Senayan.
-quickAnswer: El concierto de Nancy Ajram en Yakarta es el sábado 30 de enero de 2027 en el Istora Senayan, el pabellón cubierto del complejo deportivo Gelora Bung Karno, en Senayan. Las entradas se venden en Traveloka (traveloka.com). La parada de metro más cercana es Istora Mandiri, a unos 400–500 metros del recinto.
+quickAnswer: El concierto de Nancy Ajram en Yakarta es el sábado 30 de enero de 2027 en el Istora Senayan, el pabellón cubierto del complejo deportivo Gelora Bung Karno, en Senayan. El pabellón abre a las 18:00 y está previsto que Nancy Ajram salga al escenario a las 20:00. Las entradas se venden en Traveloka (traveloka.com). La parada de metro más cercana es Istora Mandiri, a unos 400–500 metros del recinto.
 faq:
   - q: ¿Cuándo y dónde es el concierto de Nancy Ajram en Yakarta?
-    a: El concierto es el sábado 30 de enero de 2027 en el Istora Senayan, el pabellón cubierto del complejo deportivo Gelora Bung Karno, situado en Senayan, en el centro de Yakarta.
+    a: El concierto es el sábado 30 de enero de 2027 en el Istora Senayan, el pabellón cubierto del complejo deportivo Gelora Bung Karno, situado en Senayan, en el centro de Yakarta. Según el horario del organizador, los accesos exteriores abren a las 16:00 y el pabellón a las 18:00; el programa empieza a las 19:30 y Nancy Ajram sale al escenario a las 20:00.
   - q: ¿Dónde se venden las entradas?
-    a: Las entradas se venden en Traveloka (traveloka.com), concretamente en la página del concierto de Nancy Ajram, que es la página oficial de venta para este espectáculo. Allí figuran las categorías de localidades y sus precios.
+    a: Las entradas se venden en Traveloka (traveloka.com), en la página del concierto de Nancy Ajram. La web del concierto, nancyajramjakarta.com, muestra el plano y las categorías y enlaza con la venta. Los impuestos y los gastos de gestión se suman al pagar.
   - q: ¿Cuál es la mejor forma de llegar al Istora Senayan?
     a: Lo más práctico es tomar el metro de Yakarta (MRT) hasta la estación Istora Mandiri, que es la más cercana. Desde las salidas Pintu 5 o 6, el recinto queda a unos 400–500 metros a pie.
   - q: ¿Qué tiempo hace en Yakarta a finales de enero?
@@ -20,11 +20,11 @@ faq:
 
 ## Un sábado en Senayan
 
-La cita es el sábado 30 de enero de 2027. El escenario es el Istora Senayan, dentro del complejo deportivo Gelora Bung Karno, en el centro de Yakarta.
+La cita es el sábado 30 de enero de 2027. El escenario es el Istora Senayan, dentro del complejo deportivo Gelora Bung Karno, en el centro de Yakarta. El organizador, Rajawali Indonesia, ha publicado este horario: accesos exteriores y control de entradas desde las 16:00, pabellón desde las 18:00, apertura del programa a las 19:30 y Nancy Ajram a las 20:00.
 
-Sobre el escenario estará Nancy Ajram, la cantante libanesa cuyas canciones llevan más de dos décadas formando parte del pop árabe. No es habitual que actúe en Yakarta. En una ciudad donde el árabe se escucha sobre todo en la oración y en la recitación del Corán, una noche entera de pop de Beirut es algo excepcional.
+Sobre el escenario estará Nancy Ajram, la cantante libanesa cuyas canciones llevan más de dos décadas formando parte del pop árabe. Es su segundo concierto en Indonesia, después del primero, en 2025. En una ciudad donde el árabe se escucha sobre todo en la oración y en la recitación del Corán, una noche entera de pop de Beirut es algo excepcional.
 
-Las entradas y la información del evento se encuentran en Traveloka (traveloka.com), en la ficha del concierto de Nancy Ajram. Esa es la página oficial de venta para este espectáculo.
+Las entradas se venden en Traveloka (traveloka.com), en la ficha del concierto de Nancy Ajram. El plano de asientos está en la web del concierto, nancyajramjakarta.com. El organizador advierte de que la distribución puede cambiar y de que los números de asiento se comunican cuando se acerca la fecha.
 
 ## La voz de «Akhasmak Ah»
 
@@ -69,7 +69,7 @@ El público de los conciertos de Yakarta tiene costumbres bien asentadas, y casi
 
 **Pagos.** En Indonesia casi todo se paga con QRIS, el código QR nacional de pago, vinculado a aplicaciones como GoPay, OVO y DANA y a las de la banca local. Los puestos de comida y quioscos de Senayan suelen exhibir el adhesivo de QRIS. Quienes llevan tarjetas extranjeras acostumbran a guardar algunas rupias en billetes pequeños por si acaso.
 
-**Entradas.** Los asistentes llevan la entrada electrónica de Traveloka a mano en el móvil y a menudo guardan una captura de pantalla por si la cobertura falla entre la multitud. En los grandes conciertos de Yakarta es habitual canjear la entrada electrónica por una pulsera en un mostrador cercano al recinto. Los detalles concretos de este espectáculo figuran en la página de venta.
+**Entradas.** Los asistentes llevan la entrada electrónica de Traveloka a mano en el móvil y a menudo guardan una captura de pantalla por si la cobertura falla entre la multitud. En los grandes conciertos de Yakarta es habitual canjear la entrada electrónica por una pulsera en un mostrador cercano al recinto. Las normas de acceso de este espectáculo figuran en la web del concierto.
 
 **Regreso.** Gojek y Grab son las aplicaciones de transporte de la ciudad, y ambas ofrecen coches y mototaxis. Tras los grandes eventos, los usuarios suelen alejarse unos minutos a pie de las puertas del pabellón, donde resulta más fácil que los recojan. Muchos prescinden de las aplicaciones y vuelven en metro por Sudirman.
 

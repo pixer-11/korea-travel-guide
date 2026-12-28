@@ -36,11 +36,15 @@ faq:
   - q: Who organises the forum and who attends?
     a: 'It is co-organised by the Hong Kong SAR Government and the Hong Kong Trade Development Council. Attendees are mainly finance professionals: policymakers, regulators, bankers, investors, fund managers and fintech founders.'
   - q: How do I get to the HKCEC?
-    a: The centre is in Wan Chai, beside Golden Bauhinia Square. Wan Chai MTR station on the Island Line is the long-established stop for the district, and covered footbridges connect the area to the centre. The HKCEC website shows routes from each direction.
+    a: The centre is in Wan Chai, beside Golden Bauhinia Square. It is within a 10-minute walk of Exhibition Centre station on the East Rail line, Wan Chai station on the Island Line and the Wan Chai ferry pier. The HKCEC website shows routes from each direction.
   - q: What is Hong Kong's weather like during the forum?
     a: Late January is Hong Kong's coolest, driest stretch, usually around 15–19°C (59–66°F). The air-conditioned halls make a suit jacket practical, and a light coat helps on the waterfront in the evening.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: Hong Kong Trade Development Council
+  url: https://www.asianfinancialforum.com/
+updatedDate: '2026-12-28'
 ---
 
 ## Two days of money talk on the harbour
@@ -59,7 +63,7 @@ Tickets, delegate passes and the full programme are published on asianfinancialf
 
 The HKCEC sits on the Wan Chai waterfront on Hong Kong Island. It is the building with the curved, wing-like roof that juts into Victoria Harbour. Golden Bauhinia Square, with its gilded flower sculpture, sits right beside it. The tall windows look straight across the water to Tsim Sha Tsui and the Kowloon skyline.
 
-Wan Chai MTR station on the Island Line is the long-established stop for the district. Covered footbridges link the surrounding office towers to the centre, so most delegates walk to it without stepping onto street level. The HKCEC's own website shows the walking routes and transport options from each direction. Taxis drop off at the centre's forecourt, and queues there grow when the sessions end each evening.
+Exhibition Centre station on the East Rail line is the closest MTR stop, and Wan Chai station on the Island Line and the Wan Chai ferry pier are also within a 10-minute walk. Covered footbridges link the surrounding office towers to the centre, so many delegates walk to it without stepping onto street level. The HKCEC's own website shows the walking routes and transport options from each direction. Taxis drop off at the centre's forecourt, and queues there grow when the sessions end each evening.
 
 ## How the two days are shaped
 

@@ -7,19 +7,19 @@ category: event
 pubDate: '2026-12-27'
 eventStartDate: '2027-02-07'
 eventEndDate: '2027-02-07'
-eventVerifiedOn: '2026-12-27'
+eventVerifiedOn: '2026-12-28'
 eventRecurring: true
 eventOffers:
   url: https://vadodaramarathon.com/price_chart
 eventFactsAsked: true
 heroImage:
-  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Baroda_vadodara_airport.jpg/1280px-Baroda_vadodara_airport.jpg'
-  credit: 'Photo: Notnarayan (CC BY-SA 3.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Lakshmi_Vilas_Palace_2.jpg/3840px-Lakshmi_Vilas_Palace_2.jpg
+  credit: 'Photo: Basavaraj M / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: 'File:Baroda vadodara airport.jpg'
+  source: https://commons.wikimedia.org/wiki/File:Lakshmi_Vilas_Palace_2.jpg
   focus:
     x: 50
-    y: 45
+    'y': 40
 gallery: []
 tags:
   - vadodara
@@ -38,17 +38,18 @@ faq:
     a: Laxmi Vilas Palace and Sayaji Baug, with the Baroda Museum and Picture Gallery inside it, are both in the city. Champaner-Pavagadh, a UNESCO World Heritage site, is about 50km away.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 ## Race day in Baroda
 
 The date is Sunday, February 7, 2027. The MG Vadodara International Marathon is an annual road race in Vadodara, the Gujarat city many residents still call Baroda. On race morning, closed roads fill with runners in numbered bibs and the cheering starts at the kerbside.
 
-February suits it. Dawn in Vadodara is usually around 15°C (59°F), and by mid-afternoon it can reach about 30°C (86°F). Indian city marathons usually start at or near first light so the longer distances finish before the heat builds.
+February suits it. Dawn in Vadodara is usually around 15°C (59°F), and by mid-afternoon it can reach about 30°C (86°F). Indian city marathons usually start before dawn or at first light so the longer distances finish before the heat builds.
 
 ## Registration and tickets
 
-Entry for runners works by registration, not spectator tickets. The organiser lists the race categories and their entry fees at vadodaramarathon.com/price_chart. The start area, timings and bib collection details are on vadodaramarathon.com as well.
+Entry for runners works by registration, not spectator tickets. The organiser lists the race categories and their entry fees at vadodaramarathon.com/price_chart. The start area, timings and bib collection details are on vadodaramarathon.com as well. In 2025 the race started at Navlakhi Ground, with the full marathon off at 4:30am and the half at 4:45am.
 
 Watching costs nothing. Spectators line the course on public roads. Residents usually gather near the start and finish, where the crowd is thickest.
 

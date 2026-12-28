@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: mexico-city-kenshi-yonezu-concert-mexico-city
-srcHash: '69b75d12b6e7'
+srcHash: 'b522e4192aec'
 title: 'Concierto de Kenshi Yonezu en Ciudad de México: fecha, entradas y recinto (Ciudad de México)'
 description: El concierto de Kenshi Yonezu en Ciudad de México tiene fecha el martes 9 de febrero de 2027 en el Palacio de los Deportes. La venta de entradas corre a cargo de ticketmaster.com.mx.
-quickAnswer: El concierto de Kenshi Yonezu en Ciudad de México tiene fecha el martes 9 de febrero de 2027 en el Palacio de los Deportes, y las entradas se venden en ticketmaster.com.mx. Esta parada de la gira KENSHI YONEZU 2026-2027 WORLD TOUR / GHOST supone su primera actuación en la capital mexicana.
+quickAnswer: El concierto de Kenshi Yonezu en Ciudad de México tiene fecha el martes 9 de febrero de 2027 a las 20:00 en el Palacio de los Deportes, y las entradas se venden en ticketmaster.com.mx. Esta parada de la gira KENSHI YONEZU 2026-2027 WORLD TOUR / GHOST supone su primera actuación en la capital mexicana.
 faq:
   - q: ¿Cuándo es el concierto de Kenshi Yonezu en Ciudad de México?
-    a: La fecha es el martes 9 de febrero de 2027, en el Palacio de los Deportes. Se trata de su primera actuación en Ciudad de México, dentro de la gira KENSHI YONEZU 2026-2027 WORLD TOUR / GHOST.
+    a: La fecha es el martes 9 de febrero de 2027 a las 20:00, en el Palacio de los Deportes. Se trata de su primera actuación en Ciudad de México, dentro de la gira KENSHI YONEZU 2026-2027 WORLD TOUR / GHOST.
   - q: ¿Dónde se venden las entradas?
-    a: La venta se hace en ticketmaster.com.mx, desde la página del artista Kenshi Yonezu, donde también figuran los precios y los planos del recinto.
+    a: La venta se hace en ticketmaster.com.mx, desde la página del artista Kenshi Yonezu, donde también figuran los precios y los planos del recinto. El estacionamiento y el Beat Lounge se venden allí aparte, y ninguno de los dos incluye boleto para el concierto.
   - q: ¿Dónde está el Palacio de los Deportes?
     a: Se encuentra en la alcaldía Iztacalco, dentro de la Ciudad Deportiva Magdalena Mixiuhca y junto al Autódromo Hermanos Rodríguez. El complejo cuenta con servicio de Metro, y en el sitio web del recinto aparece la ruta desde cada estación cercana.
   - q: ¿Cuáles son sus canciones más conocidas?
@@ -20,7 +20,7 @@ faq:
 
 ## Un debut en Ciudad de México
 
-Kenshi Yonezu se presenta por primera vez en la ciudad. La cita es el martes 9 de febrero de 2027, como parte de la gira KENSHI YONEZU 2026-2027 WORLD TOUR / GHOST.
+Kenshi Yonezu se presenta por primera vez en la ciudad. La cita es el martes 9 de febrero de 2027 a las 20:00, como parte de la gira KENSHI YONEZU 2026-2027 WORLD TOUR / GHOST.
 
 Buena parte del público local descubrió su música gracias al anime y a las plataformas de streaming. Estas son algunas de las canciones que le resultarán familiares:
 

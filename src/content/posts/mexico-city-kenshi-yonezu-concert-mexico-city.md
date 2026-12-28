@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-27'
 eventStartDate: '2027-02-09'
 eventEndDate: '2027-02-09'
-eventVerifiedOn: '2026-12-27'
+eventVerifiedOn: '2026-12-28'
 eventRecurring: false
 eventVenue: Palacio de los Deportes
 eventOffers:
@@ -28,12 +28,12 @@ gallery: []
 tags:
   - mexico city
   - event
-quickAnswer: The Kenshi Yonezu Concert Mexico City date is Tuesday, February 9, 2027, at Palacio de los Deportes, and tickets are sold through ticketmaster.com.mx. It is a stop on the KENSHI YONEZU 2026-2027 WORLD TOUR / GHOST and his first-ever show in Mexico City.
+quickAnswer: The Kenshi Yonezu Concert Mexico City date is Tuesday, February 9, 2027, at 8pm at Palacio de los Deportes, and tickets are sold through ticketmaster.com.mx. It is a stop on the KENSHI YONEZU 2026-2027 WORLD TOUR / GHOST and his first-ever show in Mexico City.
 faq:
   - q: When is Kenshi Yonezu's Mexico City concert?
-    a: The date is Tuesday, February 9, 2027, at Palacio de los Deportes. It is part of the KENSHI YONEZU 2026-2027 WORLD TOUR / GHOST and his first show in Mexico City.
+    a: The date is Tuesday, February 9, 2027, at 8pm at Palacio de los Deportes. It is part of the KENSHI YONEZU 2026-2027 WORLD TOUR / GHOST and his first show in Mexico City.
   - q: Where are tickets sold?
-    a: Tickets are sold on ticketmaster.com.mx, on the Kenshi Yonezu artist page. Prices and seating plans are shown there.
+    a: Tickets are sold on ticketmaster.com.mx, on the Kenshi Yonezu artist page. Prices and seating plans are shown there. Parking and the Beat Lounge are sold there separately, and neither includes a ticket for the concert.
   - q: Where is Palacio de los Deportes?
     a: It is in the Iztacalco borough, inside the Magdalena Mixiuhca sports complex beside the Autódromo Hermanos Rodríguez. The Metro serves the complex, and the arena's site shows the route from each nearby station.
   - q: Which songs is he known for?
@@ -42,11 +42,12 @@ faq:
     a: Many people take Uber or DiDi, often walking a few blocks away from the complex before requesting a car to avoid the jam at the exits. Others take the Metro.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 ## A first night for Mexico City
 
-This is Kenshi Yonezu's debut in the city. The date is Tuesday, February 9, 2027, and the show belongs to the KENSHI YONEZU 2026-2027 WORLD TOUR / GHOST.
+This is Kenshi Yonezu's debut in the city. The date is Tuesday, February 9, 2027, at 8pm, and the show belongs to the KENSHI YONEZU 2026-2027 WORLD TOUR / GHOST.
 
 For many fans here, the catalogue arrived through anime and streaming. Expect to recognise:
 

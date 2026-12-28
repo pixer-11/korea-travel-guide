@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: macau-taemin-world-tour-liminal-in-macau
-srcHash: 'ae83b8142611'
+srcHash: '8ca1de3cee3b'
 title: 'TAEMIN World Tour <LiMiNaL> en Macao: fechas, entradas y recinto (Macao)'
 description: La parada de TAEMIN World Tour <LiMiNaL> en Macao es una sola noche, el 30 de enero de 2027, en el Studio City Event Center del Cotai Strip. Las entradas y la ficha del evento están en studiocity-macau.com.
-quickAnswer: La parada de TAEMIN World Tour <LiMiNaL> en Macao es una sola noche, el 30 de enero de 2027, en el Studio City Event Center del Cotai Strip. Las entradas y la ficha del evento están en studiocity-macau.com. Ese día es sábado y faltan siete días para el Año Nuevo Lunar, así que los hoteles de Cotai suelen llenarse en torno al concierto, tanto de fans como de viajeros que empiezan sus vacaciones.
+quickAnswer: La parada de TAEMIN World Tour <LiMiNaL> en Macao es una sola noche, el 30 de enero de 2027, en el Studio City Event Center del Cotai Strip. Empieza a las 19:00, y las entradas se venden en studiocity-macau.com. Ese día es sábado y faltan siete días para el Año Nuevo Lunar, así que los hoteles de Cotai suelen llenarse en torno al concierto, tanto de fans como de viajeros que empiezan sus vacaciones.
 faq:
   - q: ¿Cuándo y dónde es TAEMIN World Tour <LiMiNaL> en Macao?
-    a: La fecha en Macao es el sábado 30 de enero de 2027. El recinto es el Studio City Event Center, dentro del complejo Studio City, en Cotai.
+    a: La fecha en Macao es el sábado 30 de enero de 2027. El recinto es el Studio City Event Center, dentro del complejo Studio City, en Cotai. El concierto empieza a las 19:00 y está previsto que dure unas dos horas.
   - q: ¿Dónde se venden las entradas?
-    a: En la página de eventos de Studio City, en studiocity-macau.com, figuran las entradas, los planos de asientos y las normas de acceso.
+    a: Las entradas se venden desde el 18 de diciembre en la página de eventos de Studio City, en studiocity-macau.com, donde figuran también el plano de asientos y las normas de acceso.
   - q: ¿Cómo se llega al Studio City Event Center?
     a: Studio City está en el Cotai Strip, entre Taipa y Coloane. Desde las terminales de ferri, el aeropuerto y los pasos fronterizos se puede llegar en taxi o en autobús. En la web del complejo aparecen las opciones de transporte vigentes. Si se aloja en Cotai, podrá volver a pie al terminar el concierto.
   - q: ¿Qué tiempo hace en Macao a finales de enero?
@@ -20,7 +20,7 @@ faq:
 
 ## Un sábado en Cotai
 
-Esta gira recala en Macao una única noche: el sábado 30 de enero de 2027, en el Studio City Event Center, situado dentro del complejo Studio City, en Cotai. El concierto forma parte de la gira mundial <LiMiNaL> de Taemin de 2026–27.
+Esta gira recala en Macao una única noche: el sábado 30 de enero de 2027, en el Studio City Event Center, situado dentro del complejo Studio City, en Cotai. Empieza a las 19:00 y está previsto que dure unas dos horas. El concierto forma parte de la gira mundial <LiMiNaL> de Taemin de 2026–27.
 
 La página de eventos de Studio City, en studiocity-macau.com, reúne las entradas y la ficha del evento. Allí aparecen también los planos de asientos, la hora de apertura de puertas y las normas de acceso de esa noche. Esa información no está en los sitios de reventa ni en los foros de fans, donde los datos se copian de un lado a otro y acaban desvirtuándose.
 
@@ -28,7 +28,7 @@ La página de eventos de Studio City, en studiocity-macau.com, reúne las entrad
 
 Taemin es el miembro más joven de SHINee, uno de los grupos masculinos de más larga trayectoria del K-pop, y lleva subido a un escenario desde la adolescencia. En 2014 inició su carrera en solitario con «Danger». Desde entonces se ha ganado un prestigio que descansa sobre todo en el movimiento. Su coreografía es precisa y sensual, y los aficionados al baile analizan fotograma a fotograma su presencia escénica.
 
-Por temas como «Move», «Criminal» o «Guilty», mucha gente prefiere comprar una entrada para verlo en directo antes que limitarse a escucharlo en streaming. Será él quien desvele esa noche el repertorio y la duración del espectáculo. Lo que sí deja claro su discografía es que un concierto de Taemin gira en torno a la actuación, y no consiste solo en cantar sobre una base grabada.
+Por temas como «Move», «Criminal» o «Guilty», mucha gente prefiere comprar una entrada para verlo en directo antes que limitarse a escucharlo en streaming. Será él quien desvele esa noche el repertorio. Lo que sí deja claro su discografía es que un concierto de Taemin gira en torno a la actuación, y no consiste solo en cantar sobre una base grabada.
 
 ## El Studio City Event Center por dentro
 

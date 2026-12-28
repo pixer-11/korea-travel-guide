@@ -14,15 +14,13 @@ eventPerformer:
   kind: group
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Fatih_Duman_at_42nd_Istanbul_Book_Fair_20251220.jpg/1920px-Fatih_Duman_at_42nd_Istanbul_Book_Fair_20251220.jpg
-  credit: 'Photo: Y. Caner Özyayıkçı / Wikimedia Commons (CC BY-SA 4.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/View_of_the_Galata_Tower_from_the_Bosphorus.jpg/3840px-View_of_the_Galata_Tower_from_the_Bosphorus.jpg
+  credit: 'Photo: Yair Haklai / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Fatih_Duman_at_42nd_Istanbul_Book_Fair_20251220.jpg
+  source: https://commons.wikimedia.org/wiki/File:View_of_the_Galata_Tower_from_the_Bosphorus.jpg
   focus:
-    x: 44
-    'y': 26
-    top: 10
-    bottom: 42
+    x: 45
+    'y': 40
 gallery: []
 tags:
   - istanbul

@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: berlin-andre-rieu-berlin-concert
-srcHash: 'ea0a45955f26'
+srcHash: '9461bf5bbc7e'
 title: 'Concierto de André Rieu en Berlín: fechas, entradas y recinto (Berlín)'
 description: El concierto de André Rieu en Berlín está fechado el 27 de enero de 2027 en el Uber Arena, en el distrito berlinés de Friedrichshain, dentro de su gira alemana de 2027.
-quickAnswer: El concierto de André Rieu en Berlín está fechado el 27 de enero de 2027 en el Uber Arena, situado en el distrito berlinés de Friedrichshain. Es una de las paradas de su gira alemana de 2027. En uber-arena.de figuran las entradas y la página oficial del evento.
+quickAnswer: El concierto de André Rieu en Berlín está fechado el 27 de enero de 2027 en el Uber Arena, situado en el distrito berlinés de Friedrichshain. Es una de las paradas de su gira alemana de 2027. Las puertas abren a las 17:30 y el comienzo está previsto a las 19:30. En uber-arena.de figuran las entradas y la página oficial del evento.
 faq:
   - q: ¿Cuándo es el concierto de André Rieu en Berlín?
-    a: La cita berlinesa es el 27 de enero de 2027 y forma parte de su gira alemana de 2027.
+    a: La cita berlinesa es el miércoles 27 de enero de 2027 y forma parte de su gira alemana de 2027. Las puertas abren a las 17:30 y el comienzo está previsto a las 19:30.
   - q: ¿Dónde está el recinto?
-    a: En el Uber Arena, en la Mercedes-Platz del distrito berlinés de Friedrichshain, junto al río Spree y la East Side Gallery. En la web del recinto, uber-arena.de, se indica cómo llegar desde cada una de las estaciones cercanas de S-Bahn y U-Bahn.
+    a: En el Uber Arena, Uber Platz 1, en el distrito berlinés de Friedrichshain, junto al río Spree y la East Side Gallery. La plaza se llamaba antes Mercedes-Platz. La estación de Warschauer Straße queda a unos cinco minutos a pie y Ostbahnhof, a unos doce.
   - q: ¿Dónde se venden las entradas?
-    a: La página oficial del evento está en uber-arena.de, donde se publican los enlaces de venta y la información sobre los asientos de esta fecha. Allí también figuran los precios.
+    a: La página oficial del evento está en uber-arena.de, donde se publican los enlaces de venta y la información sobre los asientos de esta fecha. Allí también figuran los precios. Los niños de hasta 2 años entran sin entrada si se sientan en el regazo de un adulto; a partir de los 3 años todos pagan el precio completo. Los menores de 16 años deben ir acompañados por un tutor.
   - q: ¿Cuánto dura un concierto de André Rieu?
     a: Sus espectáculos en grandes recintos suelen superar con holgura las dos horas, con un intermedio incluido, y normalmente terminan con una larga tanda de bises.
   - q: ¿Qué ropa conviene llevar?
@@ -20,7 +20,7 @@ faq:
 
 ## Una noche de valses en un gran recinto del este de Berlín
 
-La fecha en Berlín es el 27 de enero de 2027. El escenario es el Uber Arena, un gran recinto cubierto a orillas del Spree, en Friedrichshain, y el concierto es una de las paradas de la gira alemana de André Rieu en 2027.
+La fecha en Berlín es el miércoles 27 de enero de 2027, con apertura de puertas a las 17:30 y comienzo previsto a las 19:30. El escenario es el Uber Arena, un gran recinto cubierto a orillas del Spree, en Friedrichshain, y el concierto es una de las paradas de la gira alemana de André Rieu en 2027.
 
 Rieu, violinista y director de orquesta neerlandés nacido en Maastricht, fundó en 1987 la Johann Strauss Orchestra. En sus espectáculos se combinan valses vieneses, opereta, bandas sonoras de cine y clásicos para cantar a coro. Cabe imaginar una orquesta vestida de gala, sopranos con amplios vestidos de baile y a Rieu charlando con el público entre pieza y pieza.
 
@@ -28,7 +28,7 @@ En los grandes recintos, sus conciertos suelen superar con holgura las dos horas
 
 ## Entradas y asientos en el Uber Arena
 
-En uber-arena.de está la página oficial del evento, con los enlaces de venta de esta fecha. Los precios cambian según el sector, de modo que las cifras concretas aparecen en esa página y en la de la empresa de venta a la que remite.
+En uber-arena.de está la página oficial del evento, con los enlaces de venta de esta fecha. Los precios cambian según el sector, de modo que las cifras concretas aparecen en esa página y en la de la empresa de venta a la que remite. Los niños de hasta 2 años pueden verlo sin entrada en el regazo de un adulto. A partir de los 3 años todos pagan el precio completo, y los menores de 16 años deben ir acompañados por un tutor.
 
 Para un concierto orquestal, el recinto se dispone con todas las localidades sentadas. En las entradas alemanas aparecen varias palabras que conviene conocer:
 
@@ -41,9 +41,9 @@ Desde la platea se ve a la orquesta a su misma altura. Las gradas elevadas de lo
 
 ## Cómo llegar a Friedrichshain
 
-El recinto se alza en el barrio de Mercedes-Platz, en Friedrichshain. En torno a la plaza que se abre ante él se agrupan restaurantes, un cine y una sala de conciertos. Justo al lado, a lo largo del Spree, se extiende la East Side Gallery, el tramo más largo que se conserva del Muro de Berlín.
+El recinto se alza en Uber Platz, en Friedrichshain, una plaza que en los mapas antiguos figura como Mercedes-Platz. En torno a ella se agrupan restaurantes, un cine y una sala de conciertos. Justo al lado, a lo largo del Spree, se extiende la East Side Gallery, el tramo más largo que se conserva del Muro de Berlín.
 
-La zona cuenta con varias líneas de S-Bahn y U-Bahn, y en uber-arena.de se explica el recorrido desde cada estación. La mayoría del público llega en transporte público, ya que las noches de evento escasea el aparcamiento alrededor de la plaza y la red de la BVG funciona hasta lo bastante tarde como para volver a casa después de los bises.
+Warschauer Straße queda a unos cinco minutos a pie; allí paran el S-Bahn, las líneas U1 y U3 y el tranvía M10. Ostbahnhof, con trenes regionales y S-Bahn, está a unos doce minutos. La mayoría del público llega en transporte público, ya que las noches de evento escasea el aparcamiento alrededor de la plaza. Entre semana, el U-Bahn circula hasta las 0:30 aproximadamente y el último S-Bahn sale hacia la 1:30.
 
 A finales de enero, Berlín suele rondar los 0 °C y anochece a media tarde. Quienes vienen de fuera de la ciudad suelen alojarse en Friedrichshain o, al otro lado del río, en Kreuzberg, ambos a un paso del recinto.
 
@@ -53,10 +53,10 @@ En Berlín, el público suele vivir el concierto como una ocasión especial. Muc
 
 Esto es lo que suelen hacer los asistentes:
 
-- **Normalmente llegan alrededor de una hora antes de la apertura de puertas.** Así tienen tiempo para el control de seguridad y la cola del guardarropa (*Garderobe*).
+- **Llegan con tiempo.** Las puertas abren dos horas antes del comienzo, lo que deja margen para el control de seguridad y la cola del guardarropa (*Garderobe*).
 - **La mayoría deja el abrigo en la Garderobe.** Con un voluminoso abrigo de invierno cuesta más pasar por filas estrechas, y los alemanes lo dejan allí por pura costumbre.
 - **Los habituales van ligeros de equipaje.** Las normas sobre el tamaño de los bolsos figuran en uber-arena.de, y los bolsos grandes retrasan los controles de acceso.
-- **Muchos cenan antes en la Mercedes-Platz.** Antes del espectáculo, los restaurantes de la plaza se llenan de público del concierto.
+- **Muchos cenan antes en Uber Platz.** Antes del espectáculo, los restaurantes de la plaza se llenan de público del concierto.
 
 Dentro, la gente permanece sentada mientras suena la música y reserva los aplausos para el final de cada pieza. La excepción llega cuando Rieu invita al pabellón a acompañar con palmas o a ponerse en pie, algo que suele hacer varias veces.
 

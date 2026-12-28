@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hong-kong-asian-financial-forum
-srcHash: '47b7211dfb8c'
+srcHash: '086bf1d2bdac'
 title: 'Asian Financial Forum: fechas, entradas y sede (Hong Kong)'
 description: Las fechas de la edición de 2027 del Asian Financial Forum de Hong Kong son el 26 y el 27 de enero. La sede es el Centro de Convenciones y Exposiciones de Hong Kong (HKCEC), junto al puerto de Wan Chai.
 quickAnswer: Las fechas de la edición de 2027 del Asian Financial Forum de Hong Kong son el 26 y el 27 de enero. La sede es el Centro de Convenciones y Exposiciones de Hong Kong (Hong Kong Convention and Exhibition Centre, HKCEC), en el frente marítimo de Wan Chai. La web oficial del foro, asianfinancialforum.com, publica las entradas, la inscripción de delegados y el programa.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Quién organiza el foro y quién asiste?
     a: 'Lo organizan conjuntamente el Gobierno de la Región Administrativa Especial de Hong Kong y el Consejo de Desarrollo Comercial de Hong Kong. El público está formado sobre todo por profesionales de las finanzas: responsables políticos, reguladores, banqueros, inversores, gestores de fondos y fundadores de empresas de tecnología financiera.'
   - q: ¿Cómo se llega al HKCEC?
-    a: El centro está en Wan Chai, al lado de la plaza Golden Bauhinia. La parada de referencia del barrio desde hace años es la estación de Wan Chai, en la línea Island del MTR, y una red de pasarelas cubiertas une la zona con el centro. La web del HKCEC indica los itinerarios de acceso desde cada dirección.
+    a: El centro está en Wan Chai, al lado de la plaza Golden Bauhinia. Queda a menos de diez minutos a pie de la estación Exhibition Centre, en la línea East Rail del MTR, de la de Wan Chai, en la línea Island, y del muelle de ferris de Wan Chai. La web del HKCEC indica los itinerarios de acceso desde cada dirección.
   - q: ¿Qué tiempo hace en Hong Kong durante el foro?
     a: A finales de enero Hong Kong vive su época más fresca y seca, con temperaturas que suelen rondar los 15–19 °C. Por el aire acondicionado de las salas, la chaqueta de traje resulta práctica, y por la noche conviene un abrigo ligero para pasear junto al agua.
 ---
@@ -34,7 +34,7 @@ En asianfinancialforum.com se publican las entradas, los pases de delegado y el 
 
 El HKCEC ocupa el frente marítimo de Wan Chai, en la isla de Hong Kong. Es fácil de reconocer por su cubierta curva en forma de ala, que se adentra en el puerto Victoria. Justo al lado se encuentra la plaza Golden Bauhinia, presidida por una escultura dorada en forma de flor. Desde sus altos ventanales se contempla, al otro lado del agua, Tsim Sha Tsui y el perfil de rascacielos de Kowloon.
 
-La parada de referencia del barrio desde hace años es la estación de Wan Chai, en la línea Island del MTR. Las torres de oficinas de los alrededores están conectadas con el centro mediante pasarelas cubiertas, de modo que la mayoría de los delegados llega a pie sin bajar a la calle. La web del propio HKCEC detalla los itinerarios peatonales y las opciones de transporte desde cada dirección. Los taxis dejan a los pasajeros en la explanada de entrada, donde las colas crecen cada tarde al terminar las sesiones.
+La parada de MTR más cercana es Exhibition Centre, en la línea East Rail; la estación de Wan Chai, en la línea Island, y el muelle de ferris de Wan Chai también quedan a menos de diez minutos a pie. Las torres de oficinas de los alrededores están conectadas con el centro mediante pasarelas cubiertas, de modo que muchos delegados llegan a pie sin bajar a la calle. La web del propio HKCEC detalla los itinerarios peatonales y las opciones de transporte desde cada dirección. Los taxis dejan a los pasajeros en la explanada de entrada, donde las colas crecen cada tarde al terminar las sesiones.
 
 ## Cómo se organizan las dos jornadas
 

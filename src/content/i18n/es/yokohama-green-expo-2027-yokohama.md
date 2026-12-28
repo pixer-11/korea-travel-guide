@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: yokohama-green-expo-2027-yokohama
-srcHash: '9479e3527ff0'
+srcHash: '2ff01be81b82'
 title: 'GREEN×EXPO 2027 (Yokohama): fechas, entradas y recinto'
 description: 'La GREEN×EXPO 2027 (Yokohama) es la Exposición Internacional de Horticultura. Sus fechas van del 19 de marzo al 26 de septiembre de 2027: 192 días en el antiguo Centro de Comunicaciones de Kamiseya, en Yokohama (prefectura de Kanagawa).'
-quickAnswer: La GREEN×EXPO 2027 (Yokohama) es la Exposición Internacional de Horticultura. Sus fechas van del 19 de marzo al 26 de septiembre de 2027, 192 días en total, y su sede es el antiguo Centro de Comunicaciones de Kamiseya (Kamiseya Communication Facility), en Yokohama (prefectura de Kanagawa). Las entradas se venden en ticket.expo2027yokohama.or.jp. En la web del organizador, expo2027yokohama.or.jp, figuran el programa, el plano del recinto y las rutas de acceso.
+quickAnswer: La GREEN×EXPO 2027 (Yokohama) es la Exposición Internacional de Horticultura. Sus fechas van del 19 de marzo al 26 de septiembre de 2027, 192 días en total, y su sede es el antiguo Centro de Comunicaciones de Kamiseya (Kamiseya Communication Facility), en Yokohama (prefectura de Kanagawa). Para entrar hay que reservar día y hora en la web de entradas, ticket.expo2027yokohama.or.jp, y los autobuses lanzadera desde las cuatro estaciones más cercanas también se reservan.
 faq:
   - q: ¿Cuáles son las fechas de la GREEN×EXPO 2027?
-    a: La exposición abarca del 19 de marzo al 26 de septiembre de 2027, es decir, 192 días. El programa diario y los horarios de apertura figuran en la web del organizador, expo2027yokohama.or.jp.
+    a: La exposición abarca del 19 de marzo al 26 de septiembre de 2027, es decir, 192 días. Abre de 9:30 a 21:30, y la última entrada está prevista para las 21:00.
   - q: ¿Dónde está el recinto de la GREEN×EXPO 2027?
-    a: El recinto ocupa el antiguo Centro de Comunicaciones de Kamiseya (Kamiseya Communication Facility), en Yokohama (prefectura de Kanagawa). Estos terrenos, que pertenecieron a la Marina de los Estados Unidos, se reparten entre los distritos de Seya y Asahi, en el interior y bastante al oeste del centro de Yokohama. En expo2027yokohama.or.jp se detallan las rutas de acceso desde las estaciones cercanas.
+    a: El recinto ocupa el antiguo Centro de Comunicaciones de Kamiseya (Kamiseya Communication Facility), en Yokohama (prefectura de Kanagawa). Estos terrenos, que pertenecieron a la Marina de los Estados Unidos, se reparten entre los distritos de Seya y Asahi, en el interior y bastante al oeste del centro de Yokohama. Desde las estaciones de Seya, Mitsukyo, Minami-machida Grandberry Park y Tokaichiba salen autobuses lanzadera con reserva previa, que tardan entre 10 y 25 minutos.
   - q: ¿Dónde se venden las entradas?
-    a: La venta se hace en la web oficial de entradas, ticket.expo2027yokohama.or.jp, donde aparecen los distintos tipos de entrada y sus precios vigentes.
+    a: La venta se hace en la web oficial de entradas, ticket.expo2027yokohama.or.jp. Allí se crea una cuenta, se compra la entrada y después se reservan el día y la hora de la visita. Además de la entrada de un día hay pases de temporada y de verano, y el 19 de marzo sale a la venta una entrada nocturna para acceder a partir de las 17:00. La entrada de un día es más barata hasta el 18 de marzo de 2027. Los niños de hasta 3 años entran gratis.
   - q: ¿Cuál es la mejor época para ir?
     a: La primavera, de finales de marzo a mayo, ofrece un clima suave y coincide con la floración de los cerezos. De junio a mediados de julio es la estación de lluvias. Entre mediados de julio y septiembre hace calor y mucha humedad, y las máximas superan a menudo los 30 °C. Los periodos de mayor afluencia son la Semana Dorada (Golden Week) y las vacaciones escolares de agosto.
   - q: ¿Cuánto tiempo suele dedicarse a la exposición?
@@ -50,15 +50,23 @@ La larga duración es la auténtica peculiaridad de esta exposición. Un mismo j
 
 ## Entradas y canales oficiales
 
-Las entradas se venden por internet en ticket.expo2027yokohama.or.jp, la web oficial de venta gestionada por el organizador de la exposición. Allí se detallan todos los tipos de entrada y sus precios.
+Las entradas se venden por internet en ticket.expo2027yokohama.or.jp, la web oficial de venta del organizador, donde hay que crear una cuenta. La entrada de un día es más barata hasta el 18 de marzo de 2027. También hay pases de temporada para toda la exposición, pases de verano para julio y agosto y una entrada nocturna, para acceder a partir de las 17:00, que sale a la venta el 19 de marzo.
 
-La web principal del organizador, expo2027yokohama.or.jp, recoge las fechas, el plano del recinto, la información sobre los expositores y los datos de acceso. Es la referencia para todo lo que varía de un día a otro, como los horarios de apertura y los actos especiales. Las webs de reventa de terceros no forman parte del sistema oficial.
+Con la entrada no basta. Todos los visitantes reservan además el día y la hora de acceso en la web de entradas. La reserva se puede cambiar hasta tres veces, y se puede entrar en cualquier momento de ese día a partir de la hora reservada. Algunas exposiciones tienen su propia reserva, que se hace el mismo día y en la misma web.
+
+La web principal del organizador, expo2027yokohama.or.jp, recoge el plano del recinto, la información sobre los expositores y los datos de acceso. Las agencias de viajes autorizadas también venden entradas, pero las webs de reventa de terceros no forman parte del sistema oficial.
 
 ## Cómo llegar a Kamiseya
 
 El recinto ocupa el antiguo Centro de Comunicaciones de Kamiseya, en Yokohama (prefectura de Kanagawa). Se encuentra tierra adentro, bastante al oeste del centro de la ciudad y del frente marítimo, entre los corredores ferroviarios de cercanías que dan servicio a los distritos de Seya y Asahi.
 
-No hay ninguna estación emblemática junto a la entrada. En la web del organizador, expo2027yokohama.or.jp, se explican las rutas desde las estaciones de tren cercanas y el transporte que enlaza con los accesos. Quienes vienen desde Tokio o desde el centro de Yokohama suelen hacer al menos un transbordo, de modo que el trayecto desde un hotel céntrico ocupa una parte considerable de la jornada.
+No hay ninguna estación junto a la entrada. Los autobuses lanzadera salen de cuatro estaciones cercanas y tardan entre 10 y 25 minutos:
+
+- **Seya** y **Mitsukyo**, en la línea principal de Sotetsu
+- **Minami-machida Grandberry Park**, en la línea Den-en-toshi de Tokyu
+- **Tokaichiba**, en la línea Yokohama de JR
+
+Circulan de 8:30 a 22:30 y hay que reservarlos con antelación, una vez para la ida y otra para la vuelta. A pie, desde la estación de Seya se tardan unos 30 minutos. También están previstos autobuses directos desde las estaciones de Yokohama y Shin-Yokohama, la zona de Minato Mirai y Kannai, el aeropuerto de Haneda y las estaciones de Tokio y Shizuoka, con reservas a partir del 19 de enero de 2027. El aparcamiento del recinto también exige reserva previa.
 
 Una tarjeta IC recargable, como Suica o PASMO, sirve para los trenes y para la mayoría de los autobuses urbanos de la zona de Tokio y Yokohama, y evita comprar un billete de papel en cada transbordo.
 

@@ -14,15 +14,15 @@ eventPerformer:
   kind: group
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/b/ba/Noel_Schajris_y_Camila_Cabello.jpg
-  credit: 'Photo: Noel Schajris / Wikimedia Commons (CC BY-SA 4.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/7/72/Camila_band_2.jpg
+  credit: 'Photo: jorgemejia from Managua, Nicaragua / Wikimedia Commons (CC BY 2.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Noel_Schajris_y_Camila_Cabello.jpg
+  source: https://commons.wikimedia.org/wiki/File:Camila_band_2.jpg
   focus:
-    x: 74
-    'y': 22
+    x: 42
+    'y': 24
     top: 15
-    bottom: 29
+    bottom: 32
 gallery: []
 tags:
   - mexico city

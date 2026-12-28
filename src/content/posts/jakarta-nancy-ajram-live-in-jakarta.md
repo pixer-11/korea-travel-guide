@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-27'
 eventStartDate: '2027-01-30'
 eventEndDate: '2027-01-30'
-eventVerifiedOn: '2026-12-27'
+eventVerifiedOn: '2026-12-28'
 eventRecurring: false
 eventVenue: Istora Senayan
 eventOffers:
@@ -30,12 +30,12 @@ gallery: []
 tags:
   - jakarta
   - event
-quickAnswer: Nancy Ajram Live in Jakarta is on Saturday, January 30, 2027, at Istora Senayan, the indoor arena inside the Gelora Bung Karno sports complex in Senayan. Tickets are sold on Traveloka (traveloka.com), and the closest MRT stop is Istora Mandiri, about 400–500 metres from the venue.
+quickAnswer: Nancy Ajram Live in Jakarta is on Saturday, January 30, 2027, at Istora Senayan, the indoor arena inside the Gelora Bung Karno sports complex in Senayan. The hall is due to open at 6pm, and Nancy Ajram is due on stage at 8pm. Tickets are sold on Traveloka (traveloka.com), and the closest MRT stop is Istora Mandiri, about 400–500 metres from the venue.
 faq:
   - q: When and where is Nancy Ajram Live in Jakarta?
-    a: The concert is on Saturday, January 30, 2027, at Istora Senayan, the indoor arena in the Gelora Bung Karno sports complex in Senayan, Central Jakarta.
+    a: The concert is on Saturday, January 30, 2027, at Istora Senayan, the indoor arena in the Gelora Bung Karno sports complex in Senayan, Central Jakarta. The organiser's timetable opens the outer gates at 4pm and the hall at 6pm, starts the programme at 7:30pm and puts Nancy Ajram on stage at 8pm.
   - q: Where are tickets sold?
-    a: Tickets are sold on Traveloka (traveloka.com), on its Nancy Ajram concert page, which is the official ticket page for the show. Seat categories and prices are listed there.
+    a: Tickets are sold on Traveloka (traveloka.com), on its Nancy Ajram concert page. The concert's own site, nancyajramjakarta.com, shows the seating layout and the categories and links to the sale. Tax and booking fees are added at checkout.
   - q: What is the best way to get to Istora Senayan?
     a: Take the Jakarta MRT to Istora Mandiri station, the closest stop. Leave through Pintu 5 or 6; the venue is about a 400–500 metre walk away.
   - q: What is the weather like in Jakarta in late January?
@@ -44,15 +44,19 @@ faq:
     a: Plaza Senayan, Senayan City and FX Sudirman all sit close to the Gelora Bung Karno complex. Their restaurants and food courts are where many fans eat before the concert.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: Rajawali Indonesia
+  url: https://nancyajramjakarta.com/
+updatedDate: '2026-12-28'
 ---
 
 ## One Saturday in Senayan
 
-The date is Saturday, January 30, 2027. The venue is Istora Senayan, inside the Gelora Bung Karno sports complex in Central Jakarta.
+The date is Saturday, January 30, 2027. The venue is Istora Senayan, inside the Gelora Bung Karno sports complex in Central Jakarta. The organiser, Rajawali Indonesia, has published a timetable: outer gates and ticket scanning from 4pm, the hall from 6pm, the opening at 7:30pm and Nancy Ajram at 8pm.
 
-The performer is Nancy Ajram, the Lebanese singer whose songs have been part of Arabic pop for more than two decades. A Jakarta date is unusual for her. In a city where Arabic is heard mostly in prayer and Quran recitation, a full night of Beirut pop is a rare thing.
+The performer is Nancy Ajram, the Lebanese singer whose songs have been part of Arabic pop for more than two decades. It is her second concert in Indonesia, after a first one in 2025. In a city where Arabic is heard mostly in prayer and Quran recitation, a full night of Beirut pop is a rare thing.
 
-Tickets and event details sit on Traveloka, at traveloka.com, under the Nancy Ajram concert listing. That page is the official ticket page for this show.
+Tickets are sold on Traveloka, at traveloka.com, under the Nancy Ajram concert listing. The concert's own site, nancyajramjakarta.com, shows the seating layout. The organiser notes that the layout can still change and that seat numbers are given out closer to the date.
 
 ## The voice behind "Akhasmak Ah"
 
@@ -97,7 +101,7 @@ Jakarta's concert crowds have settled habits. Most of them make the evening smoo
 
 **Paying.** Indonesia runs on QRIS, the national QR payment code, linked to apps such as GoPay, OVO and DANA and to local banking apps. Food stalls and kiosks around Senayan usually show a QRIS sticker. Visitors with foreign cards tend to carry some rupiah in small notes as backup.
 
-**Tickets.** Fans keep their Traveloka e-ticket ready on their phone, often with a screenshot saved in case the signal drops in a dense crowd. Large Jakarta shows commonly exchange e-tickets for wristbands at a counter near the venue. The ticket page carries the specifics for this one.
+**Tickets.** Fans keep their Traveloka e-ticket ready on their phone, often with a screenshot saved in case the signal drops in a dense crowd. Large Jakarta shows commonly exchange e-tickets for wristbands at a counter near the venue. The concert's site carries the entrance rules for this one.
 
 **Getting home.** Gojek and Grab are the city's ride-hailing apps, and both offer cars and motorbike taxis. After big events, riders usually walk a few minutes away from the arena gates, where pick-ups are easier to find. Many skip the apps and take the MRT back along Sudirman.
 

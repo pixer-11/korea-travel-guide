@@ -4604,6 +4604,12 @@
   "reason": "patrol replace: K-pop performer on stage with concert lighting",
   "at": "2026-12-27T21:12:40.020Z"
  },
+ "barcelona-k-pop-live-world-tour-barcelona\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Barcelona%2C_airport_approach_%2827733825928%29.jpg/3840px-Barcelona%2C_airport_approach_%2827733825928%29.jpg": {
+  "slug": "barcelona-k-pop-live-world-tour-barcelona",
+  "verdict": "MATCH",
+  "reason": "hand-picked: Barcelona from the air with the Collserola hills, below which the venue stands — Aerial cityscape of Barcelona with harbor and mountains",
+  "at": "2026-12-28T00:20:01.079Z"
+ },
  "barcelona-k-pop-live-world-tour-barcelona\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/K-pop_7343.jpg/3840px-K-pop_7343.jpg": {
   "slug": "barcelona-k-pop-live-world-tour-barcelona",
   "verdict": "MISMATCH",
@@ -5938,6 +5944,12 @@
   "verdict": "MATCH",
   "reason": "event publish gate: Concert stage with crowd, representative of live event",
   "at": "2026-12-27T20:52:26.341Z"
+ },
+ "berlin-nothing-but-thieves-berlin\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Nothing_but_Thieves_-_Southside_Festival_2022_-_IMG_5209_-_1.jpg/3840px-Nothing_but_Thieves_-_Southside_Festival_2022_-_IMG_5209_-_1.jpg": {
+  "slug": "berlin-nothing-but-thieves-berlin",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the band itself on stage at Southside 2022, name on the backdrop — Live concert photo of Nothing But Thieves performing onstage",
+  "at": "2026-12-28T00:14:08.755Z"
  },
  "berlin-pamela\u0001https://fastly.4sqi.net/img/general/original/3710308_4RBMN789MU1ujck7wUSiAsf2NMRC5BKwHpUdqVkU2EA.jpg": {
   "slug": "berlin-pamela",
@@ -13894,6 +13906,12 @@
   "reason": "patrol reject: Unrelated artifact, not venue or event",
   "at": "2026-12-27T21:13:08.203Z"
  },
+ "giza-ramses-ii-sun-alignment-at-grand-egyptian-museum\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/75_Tonnen_wiegt_die_Kolossalstatue_des_Ramses_II_im_Gro%C3%9Fen_%C3%84gyptischen_Museum._04.jpg/3840px-75_Tonnen_wiegt_die_Kolossalstatue_des_Ramses_II_im_Gro%C3%9Fen_%C3%84gyptischen_Museum._04.jpg": {
+  "slug": "giza-ramses-ii-sun-alignment-at-grand-egyptian-museum",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the Ramses II colossus in the Grand Hall of the museum, the subject of the event — Shows Grand Egyptian Museum venue with Ramses statue",
+  "at": "2026-12-28T00:14:49.112Z"
+ },
  "giza-red-pyramid\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Rote_Pyramide_%28Dahschur%29_04.jpg/1920px-Rote_Pyramide_%28Dahschur%29_04.jpg": {
   "slug": "giza-red-pyramid",
   "verdict": "MATCH",
@@ -16784,6 +16802,12 @@
   "reason": "patrol reject: identity: Commons places this in Wellington, post says Hong Kong",
   "at": "2026-12-27T21:13:32.684Z"
  },
+ "hong-kong-gareth-t-coliseum-live-2027\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/2024%E5%B9%B45%E6%9C%88-%E9%A6%99%E6%B8%AF%E9%AB%94%E8%82%B2%E9%A4%A8.jpg/3840px-2024%E5%B9%B45%E6%9C%88-%E9%A6%99%E6%B8%AF%E9%AB%94%E8%82%B2%E9%A4%A8.jpg": {
+  "slug": "hong-kong-gareth-t-coliseum-live-2027",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the Hong Kong Coliseum, the venue of the concerts — Shows Hong Kong Coliseum venue exterior",
+  "at": "2026-12-28T00:14:34.994Z"
+ },
  "hong-kong-gareth-t-coliseum-live-2027\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Gareth_Thomas_001_%2851459329097%29.jpg/3840px-Gareth_Thomas_001_%2851459329097%29.jpg": {
   "slug": "hong-kong-gareth-t-coliseum-live-2027",
   "verdict": "MISMATCH",
@@ -18780,6 +18804,12 @@
   "verdict": "MATCH",
   "reason": "patrol replace: Corvino storefront, Istanbul street setting, seasonal decor",
   "at": "2026-09-17T22:22:44.626Z"
+ },
+ "istanbul-duman-istanbul\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/View_of_the_Galata_Tower_from_the_Bosphorus.jpg/3840px-View_of_the_Galata_Tower_from_the_Bosphorus.jpg": {
+  "slug": "istanbul-duman-istanbul",
+  "verdict": "MATCH",
+  "reason": "hand-picked: Istanbul from the Bosphorus with the Galata Tower — Istanbul skyline with Galata Tower, recognizable cityscape view",
+  "at": "2026-12-28T00:20:14.742Z"
  },
  "istanbul-duman-istanbul\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Fatih_Duman_at_42nd_Istanbul_Book_Fair_20251220.jpg/1920px-Fatih_Duman_at_42nd_Istanbul_Book_Fair_20251220.jpg": {
   "slug": "istanbul-duman-istanbul",
@@ -23821,6 +23851,12 @@
   "reason": "event publish gate: Morrissey performing live on stage with microphone",
   "at": "2026-11-15T20:53:33.276Z"
  },
+ "leicester-betvictor-championship-league-snooker-invitational-2027-winners-group\u0001https://upload.wikimedia.org/wikipedia/commons/5/59/Riders_Arena.jpg": {
+  "slug": "leicester-betvictor-championship-league-snooker-invitational-2027-winners-group",
+  "verdict": "MATCH",
+  "reason": "hand-picked: inside the hall on Charter Street, today Mattioli Arena — Venue arena interior, matches Mattioli Arena Leicester",
+  "at": "2026-12-28T00:15:03.199Z"
+ },
  "leicester-champion-of-champions-snooker\u0001https://upload.wikimedia.org/wikipedia/commons/8/86/2017_Race_of_Champions_-_Champion_of_Champions_%283%29.jpg": {
   "slug": "leicester-champion-of-champions-snooker",
   "verdict": "MISMATCH",
@@ -26285,6 +26321,12 @@
   "reason": "event publish gate: Performer singing on concert stage, clearly visible",
   "at": "2026-12-02T21:01:00.080Z"
  },
+ "macau-lisa-viva-la-lisa-macao\u0001https://upload.wikimedia.org/wikipedia/commons/9/93/BLACKPINK%27s_Lisa_for_BULGARI_June_2023_01.jpg": {
+  "slug": "macau-lisa-viva-la-lisa-macao",
+  "verdict": "MATCH",
+  "reason": "hand-picked: LISA of BLACKPINK herself, June 2023 — Performer LISA, valid hero for her event",
+  "at": "2026-12-28T00:14:21.654Z"
+ },
  "macau-lisa-viva-la-lisa-macao\u0001https://upload.wikimedia.org/wikipedia/commons/d/d9/Concert_with_Lisa_Vroman_%2817106830577%29.jpg": {
   "slug": "macau-lisa-viva-la-lisa-macao",
   "verdict": "MATCH",
@@ -28279,6 +28321,12 @@
   "reason": "event publish gate: Group photo of performers for the tour event",
   "at": "2026-10-12T00:16:56.993Z"
  },
+ "mexico-city-camila-concert-arena-cdmx\u0001https://upload.wikimedia.org/wikipedia/commons/7/72/Camila_band_2.jpg": {
+  "slug": "mexico-city-camila-concert-arena-cdmx",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the band Camila on stage — Live band performing on stage, concert event photo",
+  "at": "2026-12-28T00:15:30.479Z"
+ },
  "mexico-city-camila-concert-arena-cdmx\u0001https://upload.wikimedia.org/wikipedia/commons/b/ba/Noel_Schajris_y_Camila_Cabello.jpg": {
   "slug": "mexico-city-camila-concert-arena-cdmx",
   "verdict": "MATCH",
@@ -28506,6 +28554,12 @@
   "verdict": "MISMATCH",
   "reason": "patrol reject: Milk tank equipment, unrelated to theater event",
   "at": "2026-12-27T21:14:32.532Z"
+ },
+ "mexico-city-milk-love-teatro-metropolitan\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Alameda_Central_desde_el_aire_1.jpg/3840px-Alameda_Central_desde_el_aire_1.jpg": {
+  "slug": "mexico-city-milk-love-teatro-metropolitan",
+  "verdict": "MATCH",
+  "reason": "hand-picked: Alameda Central, Avenida Juarez and the dome of Bellas Artes, the streets next to the theatre — Aerial view of Mexico City's Alameda Central and skyline",
+  "at": "2026-12-28T00:19:47.049Z"
  },
  "mexico-city-milk-love-teatro-metropolitan\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Milk_on_the_Go.jpg/3840px-Milk_on_the_Go.jpg": {
   "slug": "mexico-city-milk-love-teatro-metropolitan",
@@ -47411,6 +47465,12 @@
   "verdict": "MISMATCH",
   "reason": "patrol reject: Yurt camp, unrelated to Orkhon Waterfall Ice Festival",
   "at": "2026-11-12T04:55:55.755Z"
+ },
+ "vadodara-mg-vadodara-international-marathon\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Lakshmi_Vilas_Palace_2.jpg/3840px-Lakshmi_Vilas_Palace_2.jpg": {
+  "slug": "vadodara-mg-vadodara-international-marathon",
+  "verdict": "MATCH",
+  "reason": "hand-picked: Lakshmi Vilas Palace, the landmark of Vadodara — Landmark palace building in Vadodara, clearly visible exterior view",
+  "at": "2026-12-28T00:15:16.697Z"
  },
  "vadodara-wtt-youth-contender-vadodara\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Laxmi_Vilas_Palace_-_Vadodara.jpg/3840px-Laxmi_Vilas_Palace_-_Vadodara.jpg": {
   "slug": "vadodara-wtt-youth-contender-vadodara",

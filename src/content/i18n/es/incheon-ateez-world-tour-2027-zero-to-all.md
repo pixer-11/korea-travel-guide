@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: incheon-ateez-world-tour-2027-zero-to-all
-srcHash: '34dc9f15a436'
+srcHash: 'd46f289a4581'
 title: 'ATEEZ World Tour 2027: ZERO TO ALL en Incheon: fechas, entradas y recinto'
 description: 'Las fechas de Incheon de la gira ATEEZ World Tour 2027: ZERO TO ALL son del 22 al 24 de enero de 2027. Las tres noches tienen como escenario el Naver Arena at Inspire, antiguo Inspire Arena, en la isla de Yeongjong, junto al Aeropuerto Internacional de Incheon.'
-quickAnswer: 'Las fechas de Incheon de la gira ATEEZ World Tour 2027: ZERO TO ALL son del 22 al 24 de enero de 2027. Las tres noches tienen como escenario el Naver Arena at Inspire, antiguo Inspire Arena, situado en la isla de Yeongjong, junto al Aeropuerto Internacional de Incheon. El calendario y los enlaces de venta de entradas aparecen en los canales oficiales de KQ Entertainment, que es tanto la agencia del grupo como la organizadora de la gira. La mayoría de los fans llega en el tren AREX hasta el aeropuerto y recorre el último tramo en taxi o en autobús lanzadera.'
+quickAnswer: 'Las fechas de Incheon de la gira ATEEZ World Tour 2027: ZERO TO ALL son del 22 al 24 de enero de 2027. Las tres noches tienen como escenario el Naver Arena at Inspire, antiguo Inspire Arena, situado en la isla de Yeongjong, junto al Aeropuerto Internacional de Incheon. Los conciertos empiezan el viernes a las 19:00, el sábado a las 17:00 y el domingo a las 16:00. Los tres se agotaron el 8 de diciembre, primer día de la venta general. La mayoría de los fans llega en el tren AREX hasta el aeropuerto y recorre el último tramo en taxi o en autobús lanzadera.'
 faq:
   - q: ¿Cuándo y dónde son los conciertos de ZERO TO ALL de ATEEZ en Incheon?
-    a: Las fechas de Incheon son del 22 al 24 de enero de 2027. Las tres noches tienen como escenario el Naver Arena at Inspire, antiguo Inspire Arena, dentro del complejo Inspire Entertainment Resort, en la isla de Yeongjong, junto al Aeropuerto Internacional de Incheon.
+    a: Las fechas de Incheon son el viernes 22 de enero de 2027 a las 19:00, el sábado 23 a las 17:00 y el domingo 24 a las 16:00. Las tres noches tienen como escenario el Naver Arena at Inspire, antiguo Inspire Arena, dentro del complejo Inspire Entertainment Resort, en la isla de Yeongjong, junto al Aeropuerto Internacional de Incheon.
   - q: ¿Dónde se publican las entradas y la información de los conciertos?
-    a: KQ Entertainment, agencia de ATEEZ y organizadora de la gira, publica el calendario y los enlaces de venta de entradas en sus canales oficiales. En los conciertos del grupo en Corea, ser miembro del club de fans oficial ATINY suele dar acceso a la preventa.
+    a: Solo las vende NOL Ticket, y la agencia KQ Entertainment anunció el 9 de diciembre que los tres conciertos se habían agotado. Las entradas se recogen en el recinto; no se envían. No se admite a menores de 7 años. Los sectores 202, 214 y 314 quedaron fuera de la venta hasta comprobar la visibilidad del escenario, y su salida a la venta se anunciará aparte.
   - q: ¿Cómo llegan los fans al Naver Arena at Inspire desde Seúl?
     a: Lo habitual es tomar el tren AREX Airport Railroad desde la estación de Seúl (Seoul Station) hasta la estación Incheon Airport Terminal 1 y, desde allí, hacer el breve trayecto hasta el complejo en taxi o en autobús lanzadera. Como a última hora de la noche apenas hay trenes de regreso a Seúl, muchos fans se alojan en la propia isla de Yeongjong.
   - q: ¿Dónde suelen alojarse los asistentes?
@@ -20,7 +20,7 @@ faq:
 
 ## Conciertos en casa, en una isla con aeropuerto
 
-ZERO TO ALL arranca en terreno propio. Las fechas de Incheon son del 22 al 24 de enero de 2027, y estas tres noches son las primeras del calendario de la gira. Las tres tienen como escenario el Naver Arena at Inspire, el pabellón cubierto antes conocido como Inspire Arena.
+ZERO TO ALL arranca en terreno propio. Las fechas de Incheon son del 22 al 24 de enero de 2027: el viernes a las 19:00, el sábado a las 17:00 y el domingo a las 16:00. Son los tres primeros conciertos del calendario de la gira, y se agotaron el 8 de diciembre, primer día de la venta general. Las tres tienen como escenario el Naver Arena at Inspire, el pabellón cubierto antes conocido como Inspire Arena.
 
 El recinto se encuentra dentro del Inspire Entertainment Resort, en la isla de Yeongjong, una franja de terreno ganado al mar donde también está el Aeropuerto Internacional de Incheon. A pocos minutos de allí, los aviones despegan sobre el mar del Oeste. Para quien viene del extranjero, pocos conciertos en pabellón de Corea resultan tan cómodos de alcanzar en avión.
 

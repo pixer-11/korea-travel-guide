@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: goyang-first-music-station-2027
-srcHash: 'b63a6a08e976'
+srcHash: '5c0fdca331cc'
 title: 'First Music Station 2027: fechas, entradas y recinto (Goyang)'
 description: Las fechas de First Music Station 2027 son el 30 y el 31 de enero de 2027, y el recinto es el KINTEX, situado en el distrito de Ilsan (Goyang), en el extremo noroeste de Seúl.
 quickAnswer: Las fechas de First Music Station 2027 son el 30 y el 31 de enero de 2027. El recinto es el KINTEX, en el distrito de Ilsan (Goyang), en el extremo noroeste de Seúl. Según diversos medios, AxMxP figura entre los artistas de esas fechas. En su web oficial, la organización publica los enlaces de venta de entradas y el cartel completo. La estación más cercana al recinto es KINTEX, de la línea GTX-A.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo y dónde es First Music Station 2027?
     a: Las fechas son el 30 y el 31 de enero de 2027. El recinto es el KINTEX (Korea International Exhibition Center), en el distrito de Ilsan, en Goyang, justo al noroeste de Seúl.
   - q: ¿Cuál es la estación de metro más cercana al KINTEX?
-    a: La estación más cercana a los pabellones es KINTEX, de la línea GTX-A, aunque también puede caminar desde Daehwa, en la línea 3 del metro de Seúl. Desde el centro de Seúl, el viaje en la línea 3 dura aproximadamente una hora.
+    a: La estación más cercana a los pabellones es KINTEX, de la línea GTX-A, a unos 17 minutos de la estación de Seúl. También puede caminar desde Daehwa, en la línea 3 del metro de Seúl, que queda algo más lejos. Desde el centro de Seúl, el viaje en la línea 3 dura aproximadamente una hora.
   - q: ¿Qué artistas hay en el cartel?
     a: Según diversos medios, AxMxP forma parte del cartel de estas fechas. En su web oficial, la organización publica la programación completa y el reparto de artistas por días.
   - q: ¿Hace falta documentación para entrar?
@@ -40,7 +40,7 @@ Durante una larga jornada de festival, los alrededores resultan muy prácticos:
 
 ## Cómo llegar al KINTEX desde Seúl y los aeropuertos
 
-La parada más cercana es la **estación de KINTEX**, en la línea GTX-A, aunque también puede tomar la línea 3 del metro de Seúl hasta Daehwa. Desde allí hasta los pabellones hay unos 15–20 minutos a pie o un breve trayecto en taxi.
+La parada más cercana es la **estación de KINTEX**, en la línea GTX-A, a unos 17 minutos de la estación de Seúl y a unos 10 minutos a pie de los pabellones. También puede tomar la línea 3 del metro de Seúl hasta Daehwa, desde donde hay entre 10 y 15 minutos a pie o un breve trayecto en taxi.
 
 Desde Gyeongbokgung o Jongno 3-ga, en el centro de Seúl, la línea 3 le lleva a Daehwa en cerca de una hora sin transbordos. El aeropuerto más próximo es el de Gimpo. Desde el Aeropuerto Internacional de Incheon, varias líneas de autobús limusina llegan hasta Ilsan.
 

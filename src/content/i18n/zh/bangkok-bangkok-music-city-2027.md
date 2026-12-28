@@ -1,17 +1,17 @@
 ---
 lang: zh
 slug: bangkok-bangkok-music-city-2027
-srcHash: '20d043bbd781'
+srcHash: '83d0543e3730'
 title: Bangkok Music City 2027：日期、门票与场地（曼谷）
-description: Bangkok Music City 2027是在曼谷石龙军路创意区（Charoenkrung Creative District）举办的音乐大会兼展演音乐节，为期两天，日程为2027年1月30日至31日。
-quickAnswer: Bangkok Music City 2027是在曼谷石龙军路创意区（Charoenkrung Creative District）举办的音乐大会兼展演音乐节，为期两天，日程为2027年1月30日至31日。门票、日程和场地名单均可在bmcfestival.com查到。主办方建议乘MRT到华南蓬站（Hua Lamphong），从1号出口出站。
+description: Bangkok Music City 2027是在石龙军路举办的展演音乐节兼音乐大会，日程为1月30日至31日。入场免费，但需要在官方应用里登记。
+quickAnswer: Bangkok Music City 2027集音乐大会与展演音乐节于一身，在曼谷石龙军路创意区（Charoenkrung Creative District）举办两天，日程为2027年1月30日至31日。入场免费，但每个人都必须先在Bangkok Music City（BMC）应用里登记，并在每个舞台出示二维码。名额满了就停止登记。主办方建议乘MRT到华南蓬站（Hua Lamphong），从1号出口出站。
 faq:
   - q: Bangkok Music City 2027在什么时间、什么地点举办？
-    a: 日程为2027年1月30日至31日。各演出场地分布在石龙军路创意区，也就是曼谷沿河老城区的石龙军路（Charoen Krung Road）一带。
+    a: 日程为2027年1月30日至31日。各演出场地分布在石龙军路创意区，也就是曼谷沿河老城区的石龙军路（Charoen Krung Road）一带。购票页面上写的是下午3点开门、下午4点开始演出，各舞台的确切时间由主办方在活动前一周左右公布。
   - q: 怎么去Bangkok Music City？
     a: 主办方建议搭乘公共交通：乘MRT到华南蓬站，从1号出口出站。各场地地址列在bmcfestival.com上。
-  - q: 门票和日程在哪里发布？
-    a: 门票、通票类型、价格以及各场地的演出日程，都由主办方发布在bmcfestival.com上。
+  - q: Bangkok Music City是免费的吗？怎么登记？
+    a: 是的，入场免费。在Bangkok Music City（BMC）应用里选择一天或两天登记后，会得到一个二维码，每次进出舞台区域都要扫码，截图无效。另有两种付费通票，由ThaiTicketMajor发售：在所有舞台走快速队伍的Priority Lane，以及可参加音乐大会的Delegate Pass。
   - q: 这是一个什么样的音乐节？
     a: 它既是行业大会，也是展演音乐节。泰国本土和国际艺人在几处小型场地轮番登台，每场演出时间都不长；台下观众既有乐迷，也有音乐行业的从业者。
   - q: 音乐节周边还有什么可逛？
@@ -20,11 +20,13 @@ faq:
 
 ## 散落在整片街区里的音乐节
 
-这里没有主舞台。Bangkok Music City 2027集音乐大会与展演音乐节于一身，日程为2027年1月30日至31日，演出分散在石龙军路创意区（Charoenkrung Creative District）的多处场地。阵容中既有泰国本土艺人，也有国际艺人。
+这里没有主舞台。Bangkok Music City 2027集音乐大会与展演音乐节于一身，日程为2027年1月30日至31日，演出分散在石龙军路创意区（Charoenkrung Creative District）的多处场地。阵容中既有泰国本土艺人，也有国际艺人。据主办方统计，2026年共有来自16个国家的86组艺人在八个舞台演出，观众约1.6万人。
 
 展演型音乐节自有一套节奏：每场演出时间短，场地空间小，观众里除了乐迷，还有不少行业人士。演出经纪、唱片公司员工和音乐节策划人都会到场，为的是物色新人。大会部分则为这些专业观众安排了讲座和洽谈。
 
-门票、日程和场地名单由主办方发布在bmcfestival.com上。通票类型和价格见该网站的购票页面，哪位艺人在哪个场地演出也一并列在那里。
+入场免费，但没有登记就进不去。在Bangkok Music City（BMC）应用里选择一天或两天登记后，会得到一个二维码，每次进出舞台区域都要扫码，截图不能代替。登记开放到名额满为止；舞台满员时，出来几个人才能再放几个人进去。
+
+另有两种付费通票，由ThaiTicketMajor发售。Priority Lane可在两天里走所有舞台的快速队伍，手环要到登记处领取。Delegate Pass面向音乐行业人士，可参加音乐大会的论坛、工作坊和交流活动。主办方建议16岁以下的观众由家长或监护人陪同。演出阵容见bmcfestival.com。
 
 ## 石龙军路：河边的老街
 

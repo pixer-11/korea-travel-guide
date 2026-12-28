@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-27'
 eventStartDate: '2027-02-05'
 eventEndDate: '2027-02-05'
-eventVerifiedOn: '2026-12-27'
+eventVerifiedOn: '2026-12-28'
 eventRecurring: false
 eventVenue: Indonesia Arena, Gelora Bung Karno (GBK), Jakarta
 eventOffers:
@@ -35,13 +35,17 @@ faq:
   - q: Did the Maroon 5 Jakarta show move venues?
     a: Yes. The concert was moved from Jakarta International Stadium in North Jakarta to Indonesia Arena at GBK. Older posts that name the stadium point to the wrong part of the city.
   - q: Where are tickets sold?
-    a: The official ticket page is maroon5jakarta2027.com. It also carries the seating plans and entry rules, and it is the only reliable source for ticket prices.
+    a: The official ticket page is maroon5jakarta2027.com. It also carries the seating plans and entry rules, and it is the only reliable source for ticket prices. The name on the ticket has to match your ID, because the e-voucher is exchanged for a wristband against photo ID.
   - q: How do people get to Indonesia Arena?
     a: Most fans use Jakarta's MRT or TransJakarta buses, which serve the Senayan area, or a Gojek or Grab ride. Friday evening traffic around Sudirman is very heavy, so road trips usually take far longer than the distance suggests.
   - q: What's nearby for food or a hotel?
     a: Plaza Senayan and Senayan City are two big malls with food courts right by the GBK area. Visitors usually stay along Sudirman, in Senayan or in SCBD, which keeps the trip home after the show short.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: TEM Presents
+  url: https://maroon5jakarta2027.com/
+updatedDate: '2026-12-28'
 ---
 
 Friday night in Senayan, and the GBK complex fills up. Office workers come off Jalan Sudirman, and fans in band shirts gather around the arena doors. Fourteen-year-olds who know "Memories" stand next to parents who first heard "This Love" on the radio.
@@ -54,7 +58,7 @@ The Jakarta date is **February 5, 2027**, a Friday. The show is part of Maroon 5
 
 The venue is **Indonesia Arena, Gelora Bung Karno (GBK), Jakarta**. The concert was moved there from Jakarta International Stadium, which stands in the north of the city. Any ticket, hotel or travel plan built around the old stadium points to the wrong side of Jakarta.
 
-Tickets, seating plans and entry rules are on the official page, **maroon5jakarta2027.com**. Its stated prices are the only ones to trust. Resellers on social media are a familiar problem at big Jakarta shows.
+Tickets, seating plans and entry rules are on the official page, **maroon5jakarta2027.com**. Its stated prices are the only ones to trust. Resellers on social media are a familiar problem at big Jakarta shows, and the organiser declares resold tickets invalid. Tickets bought before the move stay valid for the new venue; the refund period for it ended on December 20, 2026.
 
 ## Indonesia Arena inside the GBK complex
 
@@ -62,12 +66,15 @@ Indonesia Arena is the indoor arena of the Gelora Bung Karno complex. The site i
 
 Because it is a roofed arena, a February downpour stays outside. That matters. February falls in Jakarta's rainy season, with daytime highs around 30°C (86°F), heavy humidity and short, intense storms, often in the afternoon or evening.
 
-Most fans carry the essentials and little else:
+The organiser's rules decide most of what goes in your bag:
 
+- **Photo ID and wristband.** You get the wristband in exchange for the e-voucher, against photo ID in the buyer's name. The promoter announces the time and place on its channels
+- **One bag, no larger than A4.** There is nowhere to leave a bigger one
+- **No cameras with detachable lenses, GoPro-type cameras or tablets**, and no food or drink from outside
 - A light rain jacket or poncho for the walk between the road and the doors
-- A charged phone, since tickets and ride-hailing both live on it
-- A small bag, as arenas usually limit bag size at security
-- Earplugs, if you're bringing children
+- A charged phone for the ride home, and earplugs if you're bringing children
+
+Once you're in, you can't leave and come back. Children under 3 aren't admitted, and under 14s have to come with a parent or guardian aged 18 or over. The standing area is closed to anyone under 14 or shorter than 140 cm.
 
 ## Getting to Senayan on a Friday night
 

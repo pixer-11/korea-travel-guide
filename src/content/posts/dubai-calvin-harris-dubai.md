@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-27'
 eventStartDate: '2027-01-23'
 eventEndDate: '2027-01-23'
-eventVerifiedOn: '2026-12-27'
+eventVerifiedOn: '2026-12-28'
 eventRecurring: false
 eventVenue: Ushuaïa Dubai Harbour Experience
 eventOffers:
@@ -32,27 +32,31 @@ gallery:
 tags:
   - dubai
   - event
-quickAnswer: Calvin Harris Dubai is on Saturday, January 23, 2027, at Ushuaïa Dubai Harbour Experience in the Dubai Marina area. It is his third appearance at the venue. Tickets and event details are on ushuaiadubai.com.
+quickAnswer: Calvin Harris Dubai is on Saturday, January 23, 2027, at Ushuaïa Dubai Harbour Experience in the Dubai Marina area. It is his third appearance at the venue. Doors are at 8pm. Nobody under 21 is admitted, and the original passport or Emirates ID is checked. Tickets and event details are on ushuaiadubai.com.
 faq:
   - q: When and where is Calvin Harris playing in Dubai?
-    a: The date is Saturday, January 23, 2027, and the venue is Ushuaïa Dubai Harbour Experience in the Dubai Harbour district, beside Dubai Marina. It is his third appearance at the venue.
+    a: The date is Saturday, January 23, 2027, and the venue is Ushuaïa Dubai Harbour Experience in the Dubai Harbour district, beside Dubai Marina. It is his third appearance at the venue. Doors are at 8pm.
   - q: Where are tickets sold?
-    a: Ushuaïa Dubai sells tickets on its official event page at ushuaiadubai.com/events/2027/calvin-harris. Ticket tiers, door times, age rules and prices are posted there.
+    a: The official event page, ushuaiadubai.com/events/2027/calvin-harris, links to the sale on Platinumlist. Ticket types, prices and the entry rules are listed there.
   - q: How do people get to Ushuaïa Dubai Harbour Experience?
     a: Most attendees take a taxi or a Careem or Uber ride to Dubai Harbour, which sits between Dubai Marina and Palm Jumeirah. The venue's site shows the drop-off point. Leaving, many walk toward the Marina or JBR and order their car from there, away from the post-show rush.
   - q: What do I need at the door?
-    a: Licensed venues in Dubai ask for photo ID. Visitors usually carry their passport and residents their Emirates ID. The legal drinking age in the UAE is 21, and the dress code is printed on the official ticket page.
+    a: You need your original passport or, as a resident, your original Emirates ID, and you have to be 21 or older. The dress code is casual, without flip-flops, and the ticket page says that local traditional dress and the hijab are not admitted. There is no re-entry, and food and drink from outside are not allowed in.
   - q: Where do concertgoers stay and eat nearby?
     a: Dubai Marina and JBR are the closest hotel areas. Both have rows of restaurants along the Dubai Marina Walk and The Walk at JBR, and Bluewaters Island across the water has more seafront dining.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: Ushuaïa Dubai
+  url: https://www.ushuaiadubai.com/
+updatedDate: '2026-12-28'
 ---
 
 ## A Saturday at the harbour
 
 Dubai Harbour sits on the water between the Dubai Marina towers and the trunk of Palm Jumeirah. On a January night those towers light up the skyline behind you. That's the setting for Calvin Harris Dubai.
 
-The date is Saturday, January 23, 2027, and the venue is Ushuaïa Dubai Harbour Experience. It's his third appearance there. Few touring headliners come back to the same Dubai stage that often, and repeat bookings like this usually mean the room has worked for both sides.
+The date is Saturday, January 23, 2027, with doors at 8pm, and the venue is Ushuaïa Dubai Harbour Experience. It's his third appearance there. Few touring headliners come back to the same Dubai stage that often, and repeat bookings like this usually mean the room has worked for both sides.
 
 ## The man behind the decks
 
@@ -67,9 +71,9 @@ A DJ set is not a concert setlist, so nobody can say in advance which of these h
 
 ## Ushuaïa Dubai Harbour Experience
 
-Ushuaïa is the name behind one of Ibiza's best-known clubs, where Calvin Harris has long held a residency. Its Dubai Harbour venue brings that big-name, poolside-party format to the Gulf.
+Ushuaïa is the name behind one of Ibiza's best-known clubs, where Calvin Harris has long held a residency. Its Dubai Harbour venue brings that big-name, open-air format to the Gulf.
 
-The official ticket page is ushuaiadubai.com/events/2027/calvin-harris. Ticket tiers, door times, age rules and the dress code are all posted there, and that page is the reference for anything specific to the night. Prices are listed there too.
+The official event page is ushuaiadubai.com/events/2027/calvin-harris. It links to the ticket sale on Platinumlist, where the ticket types, the prices and the entry rules are listed.
 
 January is the most comfortable month to be outside in Dubai. Evenings by the water usually settle around 18–20°C (64–68°F), and the sea breeze makes it feel cooler after midnight. Regulars at outdoor events this time of year tend to bring a light layer for the walk out.
 
@@ -77,17 +81,18 @@ January is the most comfortable month to be outside in Dubai. Evenings by the wa
 
 Dubai Harbour is its own waterfront district. It sits at the edge of Dubai Marina, close to Jumeirah Beach Residence (JBR) and Bluewaters Island. The venue's site shows the approach and drop-off point.
 
-Most people come by taxi or ride-hailing; Careem and Uber both operate across Dubai. Getting home is the harder part. When a headliner finishes, a whole crowd wants a car at once, so many attendees walk a few minutes toward the Marina or JBR and order their ride from there. Others stay in a Marina or JBR hotel so the trip home is short.
+Most people come by taxi or ride-hailing; Careem and Uber both operate across Dubai. Getting home is the harder part. When a headliner finishes, a whole crowd wants a car at once, so many attendees walk a few minutes toward the Marina or JBR and order their ride from there. Others stay in a Marina or JBR hotel so the trip home is short. Parking at the harbour is limited.
 
 ## Getting through the door, Dubai-style
 
 Nightlife in Dubai runs on rules that differ from Ibiza or London. Knowing them makes the night smoother:
 
-- **ID:** licensed venues ask for photo identification at the door. Visitors normally carry their passport and residents their Emirates ID, since a photo on a phone is often refused.
+- **ID and age:** bring your original passport or, as a resident, your original Emirates ID. A photo on a phone doesn't replace it, and nobody under 21 gets in.
+- **No way back in:** re-entry isn't allowed, and food and drink from outside stay at the gate.
 - **Alcohol:** the legal drinking age in the UAE is 21. Being visibly drunk in public, including on the street outside, is an offence, so most people pace themselves.
 - **Paying:** bars run almost entirely on cards and phone payments. Cash is handy mainly for small tips.
-- **Dress:** Dubai venues tend to expect a polished look even outdoors. The ticket page states the house dress code.
-- **Phones and filming:** filming the stage is normal. Filming strangers up close is frowned on, and UAE privacy law takes it seriously.
+- **Dress:** the ticket page asks for casual dress and rules out flip-flops. It also says that local traditional dress and the hijab are not admitted.
+- **Phones and filming:** the ticket page rules out photography and video. Filming strangers is a risk anywhere in the city, because UAE privacy law takes it seriously.
 
 ## Before and after on the Marina side
 

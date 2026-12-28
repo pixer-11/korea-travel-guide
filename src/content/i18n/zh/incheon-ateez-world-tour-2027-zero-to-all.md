@@ -1,15 +1,15 @@
 ---
 lang: zh
 slug: incheon-ateez-world-tour-2027-zero-to-all
-srcHash: '34dc9f15a436'
+srcHash: 'd46f289a4581'
 title: ATEEZ 2027世界巡演“ZERO TO ALL”仁川站：日期、门票与场馆
 description: ATEEZ 2027世界巡演“ZERO TO ALL”仁川站日程为2027年1月22日至24日，三场均在Naver Arena at Inspire举行。这座场馆原名Inspire Arena，位于仁川国际机场所在的永宗岛上。
-quickAnswer: ATEEZ 2027世界巡演“ZERO TO ALL”仁川站日程为2027年1月22日至24日，三场演出的场馆都是位于永宗岛的Naver Arena at Inspire（原名Inspire Arena），与仁川国际机场相邻。巡演日程和购票链接由组合所属经纪公司兼巡演主办方KQ Entertainment在其官方渠道发布。大多数粉丝先乘AREX机场铁路到机场，再换乘出租车或接驳车，很快就能到达场馆。
+quickAnswer: ATEEZ 2027世界巡演“ZERO TO ALL”仁川站日程为2027年1月22日至24日，三场演出的场馆都是位于永宗岛的Naver Arena at Inspire（原名Inspire Arena），与仁川国际机场相邻。演出时间为星期五晚上7点、星期六下午5点、星期日下午4点。12月8日公开发售首日，三场就全部售罄。大多数粉丝先乘AREX机场铁路到机场，再换乘出租车或接驳车，很快就能到达场馆。
 faq:
   - q: ATEEZ“ZERO TO ALL”仁川站的演出时间和地点是什么？
-    a: 仁川站日程为2027年1月22日至24日。三场演出均在Naver Arena at Inspire（原名Inspire Arena）举行。场馆位于永宗岛上的Inspire娱乐度假村（Inspire Entertainment Resort）内，与仁川国际机场相邻。
+    a: 仁川站日程为2027年1月22日（星期五）晚上7点、23日（星期六）下午5点和24日（星期日）下午4点。三场演出均在Naver Arena at Inspire（原名Inspire Arena）举行。场馆位于永宗岛上的Inspire娱乐度假村（Inspire Entertainment Resort）内，与仁川国际机场相邻。
   - q: 门票和演出信息在哪里发布？
-    a: 巡演日程和购票链接由ATEEZ所属经纪公司兼巡演主办方KQ Entertainment在其官方渠道发布。组合在韩国本土的演出，官方ATINY粉丝俱乐部会员往往享有优先购票资格。
+    a: 门票只由NOL Ticket发售，经纪公司KQ Entertainment在12月9日宣布三场全部售罄。门票不邮寄，只能在现场领取。观众须年满7岁。202、214和314区因需要确认舞台视线而没有开售，开售时间另行公布。
   - q: 从首尔怎么去Naver Arena at Inspire？
     a: 大多数人从首尔站乘AREX机场铁路到仁川机场1号航站楼站，再打车或乘接驳车，很快就能到度假村。深夜返回首尔的列车班次稀少，所以不少粉丝会在永宗岛住一晚。
   - q: 看演出的人一般住在哪里？
@@ -20,7 +20,7 @@ faq:
 
 ## 机场岛上的主场演出
 
-“ZERO TO ALL”从主场开启。仁川站日程为2027年1月22日至24日，这三晚也是整个巡演日程的头三场。演出场馆是室内体育馆Naver Arena at Inspire，其原名为Inspire Arena。
+“ZERO TO ALL”从主场开启。仁川站日程为2027年1月22日（星期五）晚上7点、23日（星期六）下午5点和24日（星期日）下午4点，也是整个巡演日程的头三场。12月8日公开发售首日，门票就全部售罄。演出场馆是室内体育馆Naver Arena at Inspire，其原名为Inspire Arena。
 
 场馆位于永宗岛上的Inspire娱乐度假村内。永宗岛是一片填海造地，仁川国际机场也建在这里。几分钟车程之外，就有飞机从西海上空爬升。正因为这样，对海外粉丝来说，这里是韩国最方便坐飞机前来的体育馆级演出场地之一。
 

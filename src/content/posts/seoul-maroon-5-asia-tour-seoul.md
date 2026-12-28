@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-27'
 eventStartDate: '2027-01-27'
 eventEndDate: '2027-01-27'
-eventVerifiedOn: '2026-12-27'
+eventVerifiedOn: '2026-12-28'
 eventRecurring: false
 eventVenue: KINTEX Hall 4 & 5
 eventOrganizer:
@@ -37,20 +37,21 @@ gallery:
 tags:
   - seoul
   - event
-quickAnswer: The Maroon 5 Asia Tour – Seoul date is January 27, 2027, and the venue is KINTEX Hall 4 & 5 in Ilsan, Goyang, just outside Seoul. Live Nation Korea organises the show and sells tickets through its event page on livenation.kr. It is a Wednesday night in midwinter, so most fans plan around the trip back into the city and the cold.
+quickAnswer: The Maroon 5 Asia Tour – Seoul date is January 27, 2027, and the venue is KINTEX Hall 4 & 5 in Ilsan, Goyang, just outside Seoul. Live Nation Korea organises the show and sells tickets through its event page on livenation.kr. From Seoul Station, the GTX-A line reaches KINTEX Station in about 17 minutes, and the halls are about 10 minutes away on foot.
 faq:
   - q: When and where is Maroon 5 playing in Seoul?
     a: The Seoul date is Wednesday, January 27, 2027, and the venue is KINTEX Hall 4 & 5 in Ilsan, Goyang, just outside Seoul. It sits between the tour's Kaohsiung stop and the Tokyo Dome shows.
   - q: Where are tickets sold?
-    a: Live Nation Korea is the organiser, and its event page on livenation.kr carries the ticket links and seating categories for the Seoul show.
+    a: Live Nation Korea is the organiser, and its event page on livenation.kr carries the ticket links and seating categories for the Seoul show. The minimum age is 12.
   - q: How do people get to KINTEX from central Seoul?
-    a: KINTEX is in Goyang, beyond the Seoul city boundary, so it is a proper journey. KINTEX publishes the routes by subway, bus and car on kintex.com. After the show, many fans call cabs through the Kakao T app or ride the subway back.
+    a: The GTX-A line runs from Seoul Station to KINTEX Station in about 17 minutes without a change, and the halls are about 10 minutes away on foot. Seoul Subway Line 3 to Daehwa Station is slower, roughly an hour from the centre. After the show, many fans call cabs through the Kakao T app or take the train back.
   - q: What is the weather like in Seoul in late January?
     a: Cold. Daytime highs are around 0°C (32°F) and nights regularly drop to about -8°C (18°F) or below. The hall itself gets warm when it fills, so fans usually wear layers and a packable coat.
   - q: Where do concertgoers usually stay?
     a: Many stay in Ilsan near KINTEX to avoid the late trip back after a weeknight show. Others choose Hongdae or the Seoul Station area for easier access to the rest of the city and the airport.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 ## One night, one hall, one Wednesday
@@ -83,9 +84,9 @@ The floor layout, standing or seated, is set by the promoter for each show. The 
 
 ## The Ilsan factor
 
-KINTEX is not in Seoul proper. It sits in Ilsanseo-gu, part of Goyang in Gyeonggi Province, a planned new town that grew up around Ilsan Lake Park. The trip from central Seoul is real travel, not a hop across town.
+KINTEX is not in Seoul proper. It sits in Ilsanseo-gu, part of Goyang in Gyeonggi Province, a planned new town that grew up around Ilsan Lake Park. The GTX-A express line has made the trip short all the same: about 17 minutes from Seoul Station to KINTEX Station, then about 10 minutes on foot.
 
-KINTEX publishes the routes by subway, bus and car on its own site, kintex.com. Many fans from the city centre ride the subway out. Others share taxis, which adds up for groups.
+The older route is Seoul Subway Line 3 to Daehwa Station, roughly an hour from the city centre and a 10 to 15-minute walk from the halls. KINTEX publishes the routes by subway, bus and car on its own site, kintex.com.
 
 The end of the night is the pinch point. Thousands of people leave one hall together on a weeknight, and the queues for taxis and trains build fast. Fans who live in Seoul often leave a few minutes before the last encore, or they simply wait out the first surge inside the complex.
 

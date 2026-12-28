@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: macau-lisa-viva-la-lisa-macao
-srcHash: 'e773f8d0673b'
+srcHash: '49445cc4294a'
 title: 'LISA Viva La Lisa Macao: fechas, entradas y recinto (Macao)'
 description: 'LISA ofrece dos noches de Viva La Lisa en el Galaxy Arena de Cotai (Macao), con fechas el 20 y el 21 de febrero de 2027. Las entradas se venden a través de los organizadores: Galaxy Resorts, AEG Presents Asia e iMe.'
-quickAnswer: 'LISA ofrece dos noches de Viva La Lisa en el Galaxy Arena de Cotai (Macao), con fechas el 20 y el 21 de febrero de 2027. Las entradas se venden a través de los organizadores: Galaxy Resorts, AEG Presents Asia e iMe. Como el pabellón forma parte del complejo Galaxy Macau, la mayoría de los fans no viene y vuelve en el día desde Hong Kong, sino que pasa la noche en Cotai.'
+quickAnswer: 'LISA ofrece dos noches de Viva La Lisa en el Galaxy Arena de Cotai (Macao), con fechas el 20 y el 21 de febrero de 2027. Las entradas se venden a través de los organizadores: Galaxy Resorts, AEG Presents Asia e iMe. Como el pabellón forma parte del complejo Galaxy Macau, la mayoría de los fans no viene y vuelve en el día desde Hong Kong, sino que pasa la noche en Cotai. La fecha de venta, el plano de asientos y la web de entradas se anuncian en la página del evento de Galaxy Macau.'
 faq:
   - q: ¿Cuándo es LISA Viva La Lisa Macao?
-    a: Las fechas son el 20 y el 21 de febrero de 2027. Ambas noches tienen como escenario el Galaxy Arena.
+    a: Las fechas son el sábado 20 y el domingo 21 de febrero de 2027. Ambas noches tienen como escenario el Galaxy Arena.
   - q: ¿Dónde está el Galaxy Arena?
     a: Se encuentra dentro del complejo Galaxy Macau, en el Cotai Strip, entre Taipa y Coloane. El propio Galaxy Macau dispone de autobuses lanzadera que conectan el complejo con los principales pasos fronterizos y terminales de ferris; las rutas figuran en su sitio web.
   - q: ¿Quién vende las entradas?
-    a: Los organizadores son Galaxy Resorts, AEG Presents Asia e iMe. De ellos proceden oficialmente los enlaces de venta, así como los horarios de apertura de puertas y de inicio del espectáculo.
+    a: Los organizadores son Galaxy Resorts, AEG Presents Asia e iMe. La fecha de venta, el plano de asientos y la web de entradas se anuncian en la página del evento, en galaxymacau.com.
   - q: ¿Necesito visado o algún documento para entrar en Macao y asistir al concierto?
     a: Los visitantes extranjeros deben presentar el pasaporte para entrar en Macao, y los ciudadanos de muchos países no necesitan visado. Quienes viajan desde la China continental necesitan un permiso de viaje válido para Macao.
   - q: ¿Dónde suelen alojarse los fans?
@@ -22,7 +22,7 @@ faq:
 
 LISA lleva a Macao su residencia de conciertos en solitario durante dos noches. Las fechas en Macao son el 20 y el 21 de febrero de 2027, y ambos conciertos tienen lugar en el Galaxy Arena.
 
-Lalisa Manoban es la integrante tailandesa de BLACKPINK. Su carrera en solitario arrancó en 2021 con el álbum sencillo *LALISA*, que incluía «Money», uno de los temas solistas de K-pop más reproducidos de su época. *Viva La Lisa* es el nombre de su residencia, y Macao figura entre sus paradas.
+Lalisa Manoban es la integrante tailandesa de BLACKPINK. Su carrera en solitario arrancó en 2021 con el álbum sencillo *LALISA*, que incluía «Money», uno de los temas solistas de K-pop más reproducidos de su época. *Viva La Lisa* es el nombre de su residencia, que se estrenó en noviembre de 2026 en The Colosseum, en el Caesars Palace de Las Vegas. Las noches de Macao son sus primeros conciertos en solitario en el Galaxy Arena, donde cantó «Money» en la gira Born Pink de BLACKPINK en mayo de 2023.
 
 La promoción corre a cargo de Galaxy Resorts, AEG Presents Asia e iMe. Son estos tres organizadores quienes publican los horarios del espectáculo y de apertura de puertas, además de los enlaces de venta; cualquier entrada vendida fuera de sus canales es de reventa.
 

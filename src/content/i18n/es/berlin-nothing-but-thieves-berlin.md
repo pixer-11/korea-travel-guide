@@ -1,30 +1,32 @@
 ---
 lang: es
 slug: berlin-nothing-but-thieves-berlin
-srcHash: '09eb3d10d97a'
+srcHash: 'aa18c3e0db93'
 title: 'Nothing But Thieves en Berlín: fechas, entradas y recinto'
-description: La cita berlinesa de Nothing But Thieves es un único concierto en pabellón, el 29 de enero de 2027, en el Max-Schmeling-Halle de Prenzlauer Berg, dentro de The Stray Dogs World Tour.
-quickAnswer: 'La cita berlinesa de Nothing But Thieves es un único concierto en pabellón, el 29 de enero de 2027, en el Max-Schmeling-Halle de Prenzlauer Berg, dentro de The Stray Dogs World Tour. Las entradas y la información de la velada se publican en eventim.de. El pabellón está junto al Mauerpark y cuenta con varias conexiones: Schönhauser Allee (S-Bahn), Eberswalder Straße (U2) y diversas líneas de tranvía.'
+description: La cita berlinesa de Nothing But Thieves es el 29 de enero de 2027 en la Uber Eats Music Hall, en Friedrichshain. El concierto se trasladó allí desde el Max-Schmeling-Halle.
+quickAnswer: La cita berlinesa de Nothing But Thieves es el viernes 29 de enero de 2027 en la Uber Eats Music Hall, en Uber Platz, Friedrichshain. El concierto se trasladó allí desde el Max-Schmeling-Halle, y las entradas ya compradas siguen siendo válidas. Las puertas abren a las 18:30 y el comienzo está previsto a las 20:00. La estación de Warschauer Straße queda a unos cinco minutos a pie.
 faq:
   - q: ¿Cuándo y dónde toca Nothing But Thieves en Berlín?
-    a: La fecha de Berlín es el 29 de enero de 2027, y el recinto es el Max-Schmeling-Halle, en Prenzlauer Berg, junto al Mauerpark. El concierto forma parte de The Stray Dogs World Tour.
+    a: La fecha de Berlín es el viernes 29 de enero de 2027, en la Uber Eats Music Hall, Uber Platz 2, en Friedrichshain. Las puertas abren a las 18:30 y el comienzo está previsto a las 20:00. Este concierto de The Stray Dogs World Tour se anunció primero para el Max-Schmeling-Halle y después cambió de recinto.
   - q: ¿Dónde se venden las entradas?
-    a: Las entradas se venden a través de Eventim, en eventim.de. En la página del concierto figuran también el plano de asientos, las categorías de entrada y la información sobre la apertura de puertas.
-  - q: ¿Cómo se llega al Max-Schmeling-Halle?
-    a: Puede tomar el S-Bahn (S41, S42, S8 o S85) hasta Schönhauser Allee o la U2 hasta Eberswalder Straße. Otras opciones son el tranvía M10 hasta Friedrich-Ludwig-Jahn Sportpark, el M1 o el 12 hasta Eberswalder Straße, el M1 hasta Milastraße o el autobús 247.
+    a: Las entradas se venden a través de Eventim, y la página del concierto en uber-eats-music-hall.de enlaza con la venta. Las compradas para el Max-Schmeling-Halle siguen siendo válidas. Con una entrada de asiento se le asigna una butaca en la nueva sala al llegar, y una entrada de pie sigue siendo de pie.
+  - q: ¿Cómo se llega a la Uber Eats Music Hall?
+    a: Puede tomar el S-Bahn (S3, S5, S7, S9 o S75) o el metro (U1 o U3) hasta Warschauer Straße, a unos cinco minutos a pie. Allí paran también los tranvías M10 y M13. Desde Ostbahnhof son unos doce minutos a pie.
   - q: ¿En qué se diferencian las entradas de Innenraum y de Ränge?
-    a: Innenraum es la pista de pie situada frente al escenario. Ränge, también llamadas Tribüne, son las gradas con asiento que se elevan a los lados del pabellón.
+    a: Innenraum es la pista de pie situada frente al escenario. Ränge, también llamadas Tribüne, son las gradas con asiento que quedan detrás y por encima de la pista.
   - q: ¿Dónde se puede comer cerca del recinto antes del concierto?
-    a: En los alrededores de Eberswalder Straße está Konnopke's Imbiss, el puesto de currywurst situado bajo el viaducto de la U2. También hay cafeterías y bares en Kastanienallee, además de la Kulturbrauerei, en Schönhauser Allee.
+    a: Uber Platz, la plaza que se abre ante la sala, está rodeada de restaurantes. El puente de Oberbaum cruza el Spree hacia Kreuzberg, con sus locales de kebab y de fideos.
 ---
 
-## Un falsete bajo un parque
+## Un falsete junto a la East Side Gallery
 
-La fecha de Berlín es el 29 de enero de 2027. El escenario elegido es el Max-Schmeling-Halle, un pabellón semienterrado en la ladera contigua al Mauerpark, en Prenzlauer Berg. Visto desde fuera, buena parte del edificio parece obra de paisajismo: taludes cubiertos de césped, una cubierta larga y baja y casi todo el volumen escondido bajo tierra. Dentro, sin embargo, es un auténtico pabellón cubierto, y esa noche el escenario es de Nothing But Thieves.
+La fecha de Berlín es el viernes 29 de enero de 2027. El recinto es la Uber Eats Music Hall, en Uber Platz, Friedrichshain, al otro lado de la calle de la East Side Gallery. El concierto se anunció primero para el Max-Schmeling-Halle, en Prenzlauer Berg. El promotor, Loft Concerts, lo trasladó por motivos de producción, y algunas agendas conservaron la dirección anterior.
 
-El concierto forma parte de The Stray Dogs World Tour, nombre con el que figura la gira en la ficha de venta. Las entradas para Berlín las vende Eventim, la mayor plataforma de venta de entradas de Alemania, a través de eventim.de. En esa misma página aparecen el plano de asientos, las categorías y la información sobre la apertura de puertas.
+El concierto forma parte de The Stray Dogs World Tour, nombre con el que figura la gira en la ficha de venta. Las puertas abren a las 18:30 y el comienzo está previsto a las 20:00. Gang of Youths son los teloneros y Tom A Smith abre la velada.
 
-## Por qué una banda de Essex llena un pabellón en Berlín
+Las entradas compradas para el Max-Schmeling-Halle siguen siendo válidas. Si la suya es de asiento, al llegar se le asigna una butaca en la nueva sala, así que conviene ir con tiempo. Una entrada de pie sigue siendo de pie. Las entradas para Berlín las vende Eventim, la mayor plataforma de venta de entradas de Alemania.
+
+## Una banda de Essex con público fiel en Alemania
 
 Nothing But Thieves proceden de Southend-on-Sea, en el condado inglés de Essex. A mediados de la década de 2010 dieron el salto con un debut homónimo y canciones como "Trip Switch" e "Itch". Su gran baza es la voz de Conor Mason, un falsete agudo y nervioso capaz de flotar sobre las estrofas más tranquilas y de abrirse paso después entre un muro de guitarras.
 
@@ -34,58 +36,50 @@ Los discos posteriores llevaron su sonido por caminos distintos:
 - **Moral Panic** (2020): más afilado y político; en él figura "Is Everybody Going Crazy?"
 - **Dead Club City** (2023): un pulido álbum conceptual en torno a un club privado ficticio, con "Welcome to the DCC"
 
-Gracias a sus actuaciones en festivales y a sus giras por salas, el grupo se ha ganado en Alemania un público fiel. Que ahora ocupen un pabellón del tamaño del Max-Schmeling-Halle demuestra cuánto ha crecido ese seguimiento. El orden de las canciones lo decide la banda, así que el repertorio es una sorpresa hasta que se apagan las luces.
+La gira toma su nombre del nuevo disco de la banda, Stray Dogs. Gracias a sus actuaciones en festivales y a sus giras por salas, el grupo se ha ganado en Alemania un público fiel. Berlín es una de las cinco fechas alemanas de enero de 2027, junto con Colonia, Múnich, Ludwigsburg y Hamburgo. El orden de las canciones lo decide la banda, así que el repertorio es una sorpresa hasta que se apagan las luces.
 
-## Max-Schmeling-Halle, el pabellón excavado en la ladera
+## La Uber Eats Music Hall, junto al gran pabellón
 
-Inaugurado en los años noventa, el pabellón lleva el nombre de Max Schmeling, el boxeador de los pesos pesados nacido en Berlín. Además de conciertos, acoge partidos de balonmano y baloncesto. Esa configuración deportiva condiciona cualquier actuación: delante del escenario hay una pista llana, y a los lados se elevan gradas de pendiente pronunciada.
+La sala se inauguró en 2018 con el nombre de Verti Music Hall y está justo al lado del Uber Arena, un recinto mucho más grande. Dentro hay una pista llana de pie frente al escenario, y detrás y por encima de ella se elevan gradas con asiento.
 
-Como el edificio está hundido en el terreno, a menudo se entra bajando en lugar de subiendo. Los vestíbulos son más prácticos que vistosos: hormigón, barras, puestos de productos oficiales y colas para los aseos en cada pausa. Para lo que es habitual en un pabellón, desde las gradas se ve el escenario de cerca, algo que favorece a una banda cuyo cantante se mueve mucho por la parte delantera.
+Se admiten bolsos de hasta tamaño A4 (21 × 29,7 cm), y el personal comprueba la medida con una plantilla en la entrada. Para los más grandes hay una consigna de pago con plazas limitadas en la propia sala, y taquillas en Ostbahnhof. Todo el mundo pasa por un detector; el móvil, las llaves y la cartera pueden quedarse en los bolsillos.
 
-Justo al lado se encuentra el Friedrich-Ludwig-Jahn-Sportpark. Un poco más allá se extiende la larga ladera despejada del Mauerpark, trazado sobre la antigua franja de la muerte del Muro de Berlín.
+Al otro lado de la Mühlenstraße, la East Side Gallery se extiende a lo largo del Spree. Es el tramo más largo que se conserva del Muro de Berlín.
 
-## Cómo llegar a Falkplatz
+## Cómo llegar a Uber Platz
 
-Casi todo el mundo llega a este rincón de Prenzlauer Berg en transporte público. Estas son las conexiones que indica el recinto:
+Casi todo el mundo llega a la plaza en transporte público. El recinto indica dos estaciones:
 
-- **S-Bahn:** S41, S42, S8 o S85 hasta Schönhauser Allee
-- **U-Bahn:** U2 hasta Eberswalder Straße
-- **Tranvía:** M10 hasta Friedrich-Ludwig-Jahn Sportpark, M1 o 12 hasta Eberswalder Straße, o M1 hasta Milastraße
-- **Autobús:** línea 247
+- **Warschauer Straße:** a unos cinco minutos a pie. S-Bahn S3, S5, S7, S9 y S75, metro U1 y U3, tranvías M10 y M13
+- **Ostbahnhof:** a unos doce minutos a pie. S-Bahn S3, S5, S7 y S9
 
-Las líneas S41 y S42 forman la Ringbahn, el anillo que rodea todo el centro de la ciudad. Por eso a Schönhauser Allee se llega con facilidad desde Friedrichshain, Neukölln o Charlottenburg sin hacer transbordo en el centro. El tranvía M10 cruza desde Friedrichshain y Warschauer Straße, un trayecto que muchos berlineses utilizan para salir de noche.
+La fecha cae en viernes, y las noches de fin de semana el metro y el S-Bahn de Berlín funcionan sin interrupción. Si reservó hotel cerca del primer recinto, el tranvía M10 une Prenzlauer Berg con Warschauer Straße sin transbordo.
 
-Tras el bis, miles de personas se marchan a la vez y las estaciones y paradas de tranvía se llenan enseguida. Quienes viven cerca del anillo suelen ir andando hasta Schönhauser Allee, donde los trenes pasan con mucha frecuencia.
+Tras el bis, la mayor parte del público se dirige a la vez a Warschauer Straße. Hay quien camina hasta Ostbahnhof o toma algo antes en la plaza.
 
-## Bajo el viaducto de la U2
+## Antes del concierto
 
-Eberswalder Straße es bastante más que una parada. En este punto la U2 circula por encima de la calle sobre un viaducto de hierro, y el cruce que queda debajo es uno de los más animados de Prenzlauer Berg. Bajo esas vías, Konnopke's Imbiss vende currywurst desde los años treinta, y para muchos asistentes a conciertos tomar allí una salchicha es todo un ritual berlinés.
+En Uber Platz se suceden los restaurantes y hay un cine, así que es fácil comer cerca. El puente de Oberbaum cruza el Spree hacia Kreuzberg, donde los puestos de kebab y los locales de fideos sirven algo más rápido.
 
-En los alrededores del cruce se concentran las opciones habituales del barrio antes de un concierto:
+A finales de enero el sol se pone antes de las 17:00. Para ver con luz los murales de la East Side Gallery, vaya por la tarde y coma después en la plaza.
 
-- **Kastanienallee:** cafeterías, bares y comida económica en dirección sur
-- **Kulturbrauerei:** el antiguo complejo cervecero de Schönhauser Allee, con bares y un cine
-- **Spätis:** tiendas de barrio que abren hasta tarde y donde la gente compra una botella de cerveza para el camino
+## Pista, gradas y las costumbres de los conciertos alemanes
 
-En una tarde de invierno, el paseo desde Eberswalder Straße hasta el pabellón bordea el parque. Quienes prefieren comer algo con tranquilidad antes del concierto suelen hacerlo cerca del viaducto. La oferta de comida y bebida del propio pabellón es la típica de cualquier recinto de este tipo.
-
-## Pista, gradas y las costumbres de los pabellones alemanes
-
-Algunas costumbres hacen más llevadera una noche en un pabellón alemán. Lo más importante es la categoría de la entrada: **Innenraum** es la pista de pie situada frente al escenario, mientras que **Ränge** o **Tribüne** designan las gradas con asiento. El plano de asientos de eventim.de muestra a qué corresponde cada una.
+Algunas costumbres hacen más llevadera una noche de concierto en Alemania. Lo más importante es la categoría de la entrada: **Innenraum** es la pista de pie situada frente al escenario, mientras que **Ränge** o **Tribüne** designan las gradas con asiento.
 
 Esto es lo que suelen encontrarse los asistentes:
 
 - **Garderobe:** un guardarropa atendido por personal, normalmente de pago y con largas colas al terminar
 - **Pfand:** las bebidas suelen servirse en vasos con depósito; al devolver el vaso en la barra se recupera el importe
-- **Normas sobre bolsos:** en Alemania es habitual que los pabellones limiten el tamaño de los bolsos, y el recinto publica sus normas
+- **Normas sobre bolsos:** aquí el límite es el tamaño A4, como en muchas salas alemanas
 - **Pago:** dentro se paga con tarjeta sin problema, pero los Spätis y puestos de comida de Berlín suelen preferir efectivo
 
-Los seguidores que quieren colocarse junto a la valla acostumbran a hacer cola fuera mucho antes de la apertura de puertas, incluso con frío. Quienes tienen asiento en las gradas suelen entrar más tarde e ir directamente a su localidad.
+Los seguidores que quieren colocarse junto a la valla acostumbran a hacer cola fuera mucho antes de la apertura de puertas, incluso con frío.
 
 ## Qué ponerse en un enero berlinés
 
-A finales de enero Berlín vive prácticamente sus días más fríos. Por la noche, el termómetro ronda los 0 °C y a menudo baja de ahí, y el terreno abierto que rodea el Mauerpark apenas resguarda del viento. Tampoco son raras la nieve y el aguanieve.
+A finales de enero Berlín vive prácticamente sus días más fríos. Por la noche, el termómetro ronda los 0 °C y a menudo baja de ahí, y ni la plaza abierta ni la orilla del río resguardan del viento. Tampoco son raras la nieve y el aguanieve.
 
-De ahí surge el dilema clásico de los conciertos invernales: una pista abarrotada de gente de pie se caldea muy rápido, pero en la cola de fuera hace falta un buen abrigo. Muchos lo resuelven vistiéndose por capas y usando el guardarropa. Otros dejan el abrigo grueso en el hotel y van en tranvía hasta la misma puerta.
+De ahí surge el dilema clásico de los conciertos invernales: una pista abarrotada de gente de pie se caldea muy rápido, pero en la cola de fuera hace falta un buen abrigo. Muchos lo resuelven vistiéndose por capas y usando el guardarropa. Otros dejan el abrigo grueso en el hotel y van en tren con una chaqueta más ligera.
 
-El barrio es sobre todo residencial; cuando acaba el concierto, la noche continúa en el tramo iluminado de Schönhauser Allee.
+Después del concierto, los bares de Friedrichshain y, al otro lado del puente, los de Kreuzberg quedan a un paseo.

@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-27'
 eventStartDate: '2027-02-07'
 eventEndDate: '2027-02-07'
-eventVerifiedOn: '2026-12-27'
+eventVerifiedOn: '2026-12-28'
 eventRecurring: true
 eventVenue: Shiroyama Park (finish); start at Ehime Prefectural Office
 eventOffers:
@@ -25,23 +25,27 @@ gallery: []
 tags:
   - matsuyama
   - event
-quickAnswer: The 64th Ehime Marathon in Matsuyama is on Sunday, February 7, 2027. It starts at Ehime Prefectural Office and finishes at Shiroyama Park (Horinouchi), below Matsuyama Castle. Entry details, the schedule and runner information are on the organiser's English site, ehimemarathon.jp, and watching from the roadside needs no ticket.
+quickAnswer: The 64th Ehime Marathon in Matsuyama is on Sunday, February 7, 2027. It starts at 10am at Ehime Prefectural Office and finishes at Shiroyama Park (Horinouchi), below Matsuyama Castle, where the race closes at 4pm. Runner information is on the organiser's site, ehimemarathon.jp, and watching from the roadside needs no ticket.
 faq:
   - q: When is the 2027 Ehime Marathon?
-    a: The 64th Ehime Marathon is on Sunday, February 7, 2027, in Matsuyama. The race-day timetable is on the organiser's site, ehimemarathon.jp.
+    a: The 64th Ehime Marathon is on Sunday, February 7, 2027, in Matsuyama. The opening ceremony is at 9:20am in Shiroyama Park, the start is at 10am and the race closes at 4pm.
   - q: Where does the Ehime Marathon start and finish?
     a: It starts at Ehime Prefectural Office and finishes at Shiroyama Park (Horinouchi), the open lawns at the foot of Matsuyama Castle's hill. The two are close together in central Matsuyama, so supporters can easily see both.
   - q: How do I get to the finish at Shiroyama Park?
     a: It is about 15 minutes on foot from JR Matsuyama Station and about 12 minutes on foot north from Matsuyama-shi Station (Iyotetsu). From Matsuyama Airport, take the limousine bus to the 'Ehime Shimbun-sha mae' stop (about 18 minutes) and walk 6 minutes.
   - q: Do spectators need tickets?
-    a: No. Watching from the roadside along the public course is free. Only runners need an entry, and entry information for overseas runners is at ehimemarathon.jp/english/.
+    a: No. Watching from the roadside along the public course is free. Only runners need an entry, and entry information for overseas runners is at ehimemarathon.jp/english/. JR Shikoku plans extra local trains between Matsuyama and Iyo-Hojo that day, and the course is within walking distance of Yanagihara, Awai and Koyodai stations.
   - q: What is there to do in Matsuyama after the race?
     a: Most visitors go up to Matsuyama Castle on Katsuyama, take the streetcar to Dogo Onsen for a hot-spring soak, and eat in the Ōkaidō and Gintengai arcades. Boxes of Ehime citrus are the usual souvenir.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: Ehime Marathon Executive Committee
+  url: https://ehimemarathon.jp/
+updatedDate: '2026-12-28'
 ---
 
-Look up from almost anywhere on the Ehime Marathon course through central Matsuyama and you will see the castle. Matsuyama Castle sits on Katsuyama, the wooded hill in the middle of the city, and the race starts and finishes at its foot. The race goes out from the government district, follows city streets and comes back to lawns where the castle's outer grounds once stood.
+Look up from almost anywhere on the Ehime Marathon course through central Matsuyama and you will see the castle. Matsuyama Castle sits on Katsuyama, the wooded hill in the middle of the city, and the race starts and finishes at its foot. The race goes out from the government district, runs north to Hojo and comes back to lawns where the castle's outer grounds once stood.
 
 This is a city marathon with a long record. The 2027 race is the 64th edition, which puts it among the longest-running road marathons in Japan. It is held every February, in the cold, dry stretch of a Shikoku winter.
 
@@ -51,17 +55,18 @@ The basic facts are short.
 
 - **Date:** Sunday, February 7, 2027
 - **Edition:** the 64th Ehime Marathon
-- **Start:** Ehime Prefectural Office, Matsuyama
+- **Start:** 10am, Ehime Prefectural Office, Matsuyama
+- **Time limit:** six hours, with ten checkpoints along the course
 - **Finish:** Shiroyama Park (Horinouchi)
 - **Official site:** ehimemarathon.jp, with an English section at ehimemarathon.jp/english/
 
-The organiser publishes entry rules, the race-day timetable, cut-off times and the course map on ehimemarathon.jp. Start times, entry fees and field size all live there, and they are the figures that count.
+The checkpoints close one after another, from 11:05am at 5.9 km to 3:47pm at 40.5 km. The organiser's site, ehimemarathon.jp, has the full list and the course map.
 
 ## Entries, not tickets
 
 A marathon has no tickets for the people watching it. Spectators line the public roads for free, and the only thing anyone buys is a runner's entry.
 
-Entries go through the official site. The English pages at ehimemarathon.jp/english/ cover overseas runners, who usually sort out accommodation and travel at the same time as they enter. On race weekend, central Matsuyama fills with runners, their families and support crews. Most of them stay near JR Matsuyama Station, along the Ōkaidō and Gintengai arcades, or out in Dogo.
+Entries go through the official site, and for the 2027 race general entry was a lottery in August 2026. Runners collect their bib in person in Shiroyama Park, with the QR code the organiser sends them. Collection is planned for Saturday from 1pm to 6pm and race morning from 7:30am to 9am. Nobody can collect a bib for someone else, and there is no car park for runners. The English pages at ehimemarathon.jp/english/ are for overseas runners. On race weekend, central Matsuyama fills with runners, their families and support crews. Most of them stay near JR Matsuyama Station, along the Ōkaidō and Gintengai arcades, or out in Dogo.
 
 ## Under the castle hill: the Horinouchi finish
 
@@ -102,7 +107,7 @@ Runners who have done earlier editions often say the Ehime Marathon is remembere
 
 Matsuyama is a good city for tired legs. Most of what visitors come for sits close to the course.
 
-- **Matsuyama Castle:** one of Japan's original surviving castle keeps, on top of Katsuyama. A ropeway and chairlift carry visitors most of the way up. Its hours change with the season, and the castle's official site lists the current ones.
+- **Matsuyama Castle:** one of Japan's original surviving castle keeps, on top of Katsuyama. A ropeway carries visitors most of the way up. The chairlift beside it is closed for repairs from January 12 to March 4, 2027. Its hours change with the season, and the castle's official site lists the current ones.
 - **Dogo Onsen:** the old hot-spring district on the edge of the city, reached by streetcar. The wooden Dogo Onsen Honkan is its landmark. Several modern bathhouses nearby take the overflow, and a soak there is the classic way to finish a race weekend.
 - **Ōkaidō and Gintengai:** the covered shopping arcades below the castle hill, for dinner, souvenirs and boxes of citrus to take home.
 - **Botchan Karakuri Clock:** the mechanical clock outside Dogo Onsen Station, whose figures from Natsume Sōseki's novel *Botchan* come out on the hour.

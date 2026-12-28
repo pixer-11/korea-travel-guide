@@ -40,7 +40,7 @@ const LOCAL = {
   },
   ko: {
     'South Korea': [
-      [/^Gocheok Sky Dome/i, '고척스카이돔'], [/^KSPO Dome/i, 'KSPO 돔'], [/^KINTEX/i, '킨텍스'], [/^Olympic Hall/i, '올림픽공원 올림픽홀'], [/Inspire$/i, '인스파이어 네이버 아레나'], [/^INSPIRE Arena/i, '인스파이어 아레나'],
+      [/^Gocheok Sky Dome/i, '고척스카이돔'], [/^KSPO Dome/i, 'KSPO 돔'], [/^KINTEX/i, '킨텍스'], [/^Olympic Hall/i, '올림픽공원 올림픽홀'], [/^Naver Arena/i, '네이버 아레나(옛 인스파이어 아레나)'], [/^INSPIRE Arena/i, '인스파이어 아레나'],
       [/^(?:DDP$|Dongdaemun Design Plaza)/i, '동대문디자인플라자(DDP)'], [/Hwajeong Tiger Dome/i, '고려대학교 화정체육관'], [/^Mokdong Ice Rink/i, '목동아이스링크'], [/^Gwanghwamun Square/i, '광화문광장'],
       [/^Haeundae Beach/i, '해운대해수욕장'], [/^Garden of Morning Calm/i, '아침고요수목원'],
     ],

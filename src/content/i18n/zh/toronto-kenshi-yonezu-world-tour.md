@@ -1,15 +1,15 @@
 ---
 lang: zh
 slug: toronto-kenshi-yonezu-world-tour
-srcHash: '9200119b3c97'
+srcHash: '67ef2451e7f4'
 title: 米津玄师世界巡演多伦多站：日期、门票与场馆
 description: 米津玄师“2026-2027 World Tour / GHOST”世界巡演多伦多站的日期为2027年2月14日，场馆为丰业银行球馆（Scotiabank Arena）。
-quickAnswer: 米津玄师“2026-2027 World Tour / GHOST”世界巡演多伦多站的日期为2027年2月14日，场馆为丰业银行球馆（Scotiabank Arena）。球馆位于市中心南端，与联合车站（Union Station）有室内通道相连。票价和座位图以球馆活动页面及艺人官网公布的信息为准，二手转售平台上的信息不足为凭。
+quickAnswer: 米津玄师“2026-2027 World Tour / GHOST”世界巡演多伦多站的日期为2027年2月14日，场馆为丰业银行球馆（Scotiabank Arena）。演出预定晚上8点开始，门票由Ticketmaster发售。球馆位于市中心南端，与联合车站（Union Station）有室内通道相连。
 faq:
   - q: 米津玄师多伦多站的演出时间和地点是？
-    a: 演出日期为2027年2月14日，场馆为多伦多市中心的丰业银行球馆（Scotiabank Arena），地址为40 Bay Street。该场是“2026-2027 World Tour / GHOST”世界巡演的一站。
+    a: 演出日期为2027年2月14日（星期日）晚上8点，场馆为多伦多市中心的丰业银行球馆（Scotiabank Arena），地址为40 Bay Street。该场是“2026-2027 World Tour / GHOST”世界巡演的一站。
   - q: 多伦多站的门票信息从哪里获取？
-    a: 票价和座位图都公布在丰业银行球馆的活动页面和米津玄师官网上。二手转售平台的信息并不可靠。
+    a: 门票由Ticketmaster发售，票价和座位图也在其活动页面上。二手转售平台的信息并不可靠。
   - q: 前往丰业银行球馆最方便的方式是什么？
     a: 乘车到联合车站（Union Station）即可。这里有TTC 1号线、GO Transit区域列车，还有从皮尔逊机场开来的UP Express机场快线。车站与球馆之间有PATH室内步道相连，二月的夜晚走这条路会舒服很多。
   - q: 他有哪些代表作？
@@ -20,7 +20,7 @@ faq:
 
 ## 2月14日，丰业银行球馆
 
-多伦多站的日期为2027年2月14日（星期日）。这是“2026-2027 World Tour / GHOST”世界巡演中的一站，赶上情人节，只演一场，地点为丰业银行球馆（Scotiabank Arena）。
+多伦多站的日期为2027年2月14日（星期日）晚上8点。这是“2026-2027 World Tour / GHOST”世界巡演中的一站，赶上情人节，只演一场，地点为丰业银行球馆（Scotiabank Arena）。
 
 丰业银行球馆位于市中心，地址为40 Bay Street，是NHL枫叶队和NBA猛龙队的主场。演唱会模式下，舞台搭在冰球场看台环绕的一端。下层看台离舞台很近，上方的300层看台坡度较陡，属于居高临下的视角。
 

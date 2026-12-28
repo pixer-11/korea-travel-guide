@@ -1,26 +1,26 @@
 ---
 lang: es
 slug: venice-venice-carnival-carnevale-di-venezia
-srcHash: '1cd11bd6c762'
+srcHash: '8a05d5c1b412'
 title: 'Carnaval de Venecia (Carnevale di Venezia): fechas, entradas y escenario (Venecia)'
 description: Las fechas de la edición de 2027 del Carnaval de Venecia (Carnevale di Venezia) son del 23 de enero al 9 de febrero. Sus actos ocupan la plaza de San Marcos y todo el centro histórico de Venecia.
-quickAnswer: Las fechas de la edición de 2027 del Carnaval de Venecia (Carnevale di Venezia) son del 23 de enero al 9 de febrero. Sus actos ocupan la plaza de San Marcos y todo el centro histórico de Venecia. La mayor parte de lo que ocurre en la calle es de acceso libre. Los bailes de máscaras y los demás espectáculos de pago figuran en la web del organizador, carnevale.venezia.it.
+quickAnswer: Las fechas de la edición de 2027 del Carnaval de Venecia (Carnevale di Venezia) son del 23 de enero al 9 de febrero. Sus actos ocupan la plaza de San Marcos y todo el centro histórico de Venecia. La mayor parte de lo que ocurre en la calle es de acceso libre. Los actos de pago, como el espectáculo acuático del Arsenale y la cena espectáculo oficial, figuran en la web del organizador, carnevale.venezia.it.
 faq:
   - q: ¿Cuáles son las fechas del Carnaval de Venecia 2027?
     a: Las fechas de la edición de 2027 son del 23 de enero al 9 de febrero. El último día corresponde al Martes de Carnaval (Martedì Grasso).
   - q: ¿Dónde tiene lugar el Carnaval de Venecia?
-    a: Se extiende por todo el centro histórico de Venecia. El escenario principal es la plaza de San Marcos (Piazza San Marco), donde se concentran el Vuelo del Ángel y los desfiles de disfraces.
+    a: Se extiende por el centro histórico de Venecia, las islas de la laguna y Mestre, en tierra firme. La plaza de San Marcos (Piazza San Marco) acoge el baile de máscaras que abre el Carnaval el 23 de enero, y allí se proclama a la María del año el 9 de febrero.
   - q: ¿Hace falta entrada para el Carnaval de Venecia?
-    a: Pasear con máscara por las calles y por la plaza es gratuito. Los bailes de máscaras y algunos espectáculos son de pago, y sus entradas se venden en la web oficial, carnevale.venezia.it.
+    a: Pasear con máscara por las calles y por la plaza es gratuito, y los espectáculos callejeros y el desfile acuático son al aire libre. El espectáculo acuático del Arsenale y la cena espectáculo oficial son de pago, y sus entradas se venden en la web oficial, carnevale.venezia.it. Los bailes de máscaras privados que se celebran en los palazzi venden sus propias entradas.
   - q: ¿Cómo se llega a la plaza de San Marcos durante el Carnaval?
     a: Los trenes llegan a la estación de Venezia Santa Lucia, y el tráfico rodado termina en Piazzale Roma. Desde allí se puede tomar un vaporetto por el Gran Canal o ir a pie siguiendo las señales amarillas con el rótulo «Per S. Marco».
-  - q: ¿Qué es el Vuelo del Ángel?
-    a: Es el acto más emblemático del Carnaval. Un artista disfrazado desciende suspendido de un cable desde el Campanile de San Marcos hasta un escenario instalado en la plaza.
+  - q: ¿Hay Vuelo del Ángel en 2027?
+    a: No figura entre los actos que el organizador anunció para 2027. En ediciones anteriores, un artista disfrazado descendía suspendido de un cable desde el Campanile de San Marcos hasta un escenario instalado en la plaza. El Carnaval de 2027 se abre el sábado 23 de enero con un baile de máscaras en la plaza, y el domingo 24 hay un desfile acuático por el Gran Canal.
 ---
 
 ## Dieciocho días de máscaras
 
-Las fechas de la edición de 2027 son del 23 de enero al 9 de febrero, y la jornada final coincide con el Martes de Carnaval (Martedì Grasso). Organiza el Ayuntamiento de Venecia (Città di Venezia), con un programa que abarca todo el centro histórico y tiene en la plaza de San Marcos su escenario principal.
+Las fechas de la edición de 2027 son del 23 de enero al 9 de febrero, y la jornada final coincide con el Martes de Carnaval (Martedì Grasso). El Ayuntamiento de Venecia (Città di Venezia) promueve el Carnaval y Vela lo organiza. El tema de 2027 es «Carnavales del mundo», que reúne en la laguna tradiciones carnavalescas de los cinco continentes.
 
 Se trata de uno de los carnavales más antiguos de Europa. En tiempos de la antigua República, gracias a la máscara, un noble y un criado podían recorrer las mismas calli en pie de igualdad. Los rostros tradicionales siguen viéndose por todas partes:
 
@@ -29,11 +29,19 @@ Se trata de uno de los carnavales más antiguos de Europa. En tiempos de la anti
 - **Colombina**: media máscara, con frecuencia adornada con oro y plumas
 - **Medico della peste**: el médico de la peste, con su largo pico
 
-## La plaza de San Marcos y el Vuelo del Ángel
+## El programa de 2027
 
-El escenario es la plaza de San Marcos (Piazza San Marco), junto con el centro histórico de Venecia. El momento más emblemático es el Vuelo del Ángel (Volo dell'Angelo), en el que un artista disfrazado baja suspendido de un cable desde el Campanile, la torre de San Marcos, hasta un escenario montado en la plaza.
+El Carnaval se reparte entre la plaza de San Marcos (Piazza San Marco), otras plazas del centro histórico y Mestre, en tierra firme. Estas son las fechas principales que anunció el organizador:
 
-Aquí se reúnen también los desfiles de disfraces. Bajo los soportales de las Procuratie y con el Palacio Ducal como telón de fondo posan figuras vestidas de seda de pies a cabeza y tocadas con tricornio. El resto del programa se reparte por los sestieri: conciertos, actos a orillas de los canales y bailes de máscaras en distintos palazzi.
+- **Baile inaugural**: sábado 23 de enero, un baile de máscaras al aire libre en la plaza de San Marcos
+- **Festa Veneziana**: domingo 24 de enero, un desfile de barcas de remo. Los remeros, con máscara, se reúnen hacia las 11:00 en Punta della Dogana y siguen a la Pantegana, una rata de papel maché, por el Gran Canal hasta el puente de Rialto
+- **Festa delle Marie**: recuerda a doce muchachas raptadas por piratas en el año 973. Doce jóvenes venecianas se presentan en un desfile acuático el sábado 30 de enero y recorren Piazza Ferretto, en Mestre, el domingo 7 de febrero. La María del año se proclama el martes 9 de febrero en la plaza de San Marcos
+- **Espectáculos callejeros**: el 30 y el 31 de enero y del 4 al 9 de febrero, en plazas como Campo San Geremia, Campo Santa Maria Formosa y Campo Santa Margherita. El 23 y el 24 de enero hay un adelanto en la plaza de San Marcos y en Piazza Ferretto. La commedia dell'arte se representa en la Piazzetta San Marco y en Campo Santo Stefano
+- **Arsenale Water Show**: del 29 al 31 de enero y del 4 al 9 de febrero, a las 18:30 y a las 21:00, con entrada
+
+El Vuelo del Ángel (Volo dell'Angelo), en el que un artista disfrazado bajaba suspendido de un cable desde el Campanile, era uno de los grandes momentos de ediciones anteriores. No figura entre los actos anunciados para 2027.
+
+Durante todo el Carnaval, la plaza de San Marcos reúne a gente disfrazada. Bajo los soportales de las Procuratie y con el Palacio Ducal como telón de fondo posan figuras vestidas de seda de pies a cabeza y tocadas con tricornio. Las carrozas desfilan en barrios de tierra firme como Mestre y Marghera y en islas como el Lido y Burano, y en los palazzi se celebran bailes de máscaras privados.
 
 El organizador publica en carnevale.venezia.it el calendario diario y los enlaces para adquirir entradas.
 
@@ -47,7 +55,9 @@ Febrero suele ser frío y húmedo en la laguna, con temperaturas diurnas de entr
 
 ## Llevar máscara a la manera veneciana
 
-Casi todo el Carnaval es gratuito. Cualquiera puede pasear por las calles con máscara, y muchos venecianos lo hacen. Los actos de pago, sobre todo los bailes y los espectáculos con butaca, se venden a través de la web oficial.
+Casi todo el Carnaval es gratuito. Cualquiera puede pasear por las calles con máscara, y muchos venecianos lo hacen. Las entradas del espectáculo acuático del Arsenale y de la cena espectáculo oficial se venden en la web oficial, y los bailes privados venden las suyas.
+
+Para ir al espectáculo del Arsenale hay que bajar del vaporetto en la parada Bacini - Arsenale Nord. La parada llamada Arsenale queda a unos 30 minutos a pie. En la entrada no se venden localidades. A la cena espectáculo de Ca' Vendramin Calergi solo pueden entrar adultos con traje de época: no se admiten vestidos de noche ni esmóquines, y los menores de 18 años tienen prohibida la entrada.
 
 - **Comprar una máscara**: en los auténticos talleres se venden máscaras de papel maché pintadas a mano, mientras que los puestos baratos ofrecen copias de plástico. Fíjese en si hay un taller artesano al fondo de la tienda.
 - **Alquilar un disfraz**: varios ateliers de la ciudad alquilan trajes de época, y quienes se toman en serio el disfraz suelen apartar el suyo con meses de antelación.

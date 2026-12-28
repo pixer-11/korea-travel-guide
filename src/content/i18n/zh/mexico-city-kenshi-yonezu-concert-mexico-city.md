@@ -1,15 +1,15 @@
 ---
 lang: zh
 slug: mexico-city-kenshi-yonezu-concert-mexico-city
-srcHash: '69b75d12b6e7'
+srcHash: 'b522e4192aec'
 title: 米津玄师墨西哥城演唱会：日期、门票与场馆（墨西哥城）
 description: 米津玄师墨西哥城演唱会的日期为2027年2月9日（星期二），地点是体育宫（Palacio de los Deportes），门票通过ticketmaster.com.mx发售。
-quickAnswer: 米津玄师墨西哥城演唱会的日期为2027年2月9日（星期二），地点是体育宫（Palacio de los Deportes），门票通过ticketmaster.com.mx发售。这场演出属于KENSHI YONEZU 2026-2027 WORLD TOUR / GHOST巡演，也是他在墨西哥城的首场演出。
+quickAnswer: 米津玄师墨西哥城演唱会的日期为2027年2月9日（星期二）晚上8点，地点是体育宫（Palacio de los Deportes），门票通过ticketmaster.com.mx发售。这场演出属于KENSHI YONEZU 2026-2027 WORLD TOUR / GHOST巡演，也是他在墨西哥城的首场演出。
 faq:
   - q: 米津玄师的墨西哥城演唱会在哪天举行？
-    a: 演出日期为2027年2月9日（星期二），地点是体育宫（Palacio de los Deportes）。这场演出属于KENSHI YONEZU 2026-2027 WORLD TOUR / GHOST巡演，也是他在墨西哥城的首场演出。
+    a: 演出日期为2027年2月9日（星期二）晚上8点，地点是体育宫（Palacio de los Deportes）。这场演出属于KENSHI YONEZU 2026-2027 WORLD TOUR / GHOST巡演，也是他在墨西哥城的首场演出。
   - q: 门票在哪里发售？
-    a: 门票在ticketmaster.com.mx的米津玄师艺人页面发售，票价和座位图也都在该页面上公布。
+    a: 门票在ticketmaster.com.mx的米津玄师艺人页面发售，票价和座位图也都在该页面上公布。停车票和Beat Lounge在同一页面另售，都不包含演唱会门票。
   - q: 体育宫在什么位置？
     a: 体育宫位于伊斯塔卡尔科区（Iztacalco），坐落在马格达莱纳·米希乌卡体育中心（Magdalena Mixiuhca）内，紧邻罗德里格斯兄弟赛车场（Autódromo Hermanos Rodríguez）。地铁可直达体育中心，场馆官网列出了从附近各站前往的路线。
   - q: 他有哪些代表作？
@@ -20,7 +20,7 @@ faq:
 
 ## 墨西哥城的第一夜
 
-这是米津玄师首次登上墨西哥城的舞台。演出日期为2027年2月9日（星期二），属于KENSHI YONEZU 2026-2027 WORLD TOUR / GHOST巡演。
+这是米津玄师首次登上墨西哥城的舞台。演出日期为2027年2月9日（星期二）晚上8点，属于KENSHI YONEZU 2026-2027 WORLD TOUR / GHOST巡演。
 
 当地许多歌迷是通过动画和流媒体认识他的作品的。以下几首大家应该都耳熟能详：
 

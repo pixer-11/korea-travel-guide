@@ -1,14 +1,14 @@
 ---
 lang: es
 slug: incheon-kenshi-yonezu-world-tour
-srcHash: 'b3c45bbfd5b6'
+srcHash: '1f0b23277388'
 title: 'Gira mundial de Kenshi Yonezu: fechas, entradas y recinto (Incheon)'
-description: La gira mundial de Kenshi Yonezu llega al INSPIRE Arena de Incheon los días 14, 16 y 17 de enero de 2027. Las entradas se venden por los canales oficiales de la gira.
-quickAnswer: La gira mundial de Kenshi Yonezu tiene tres fechas en el INSPIRE Arena de Incheon, los días 14, 16 y 17 de enero de 2027, y las entradas se venden por los canales oficiales de la gira. El recinto forma parte del complejo INSPIRE, en la isla de Yeongjong, a poca distancia del Aeropuerto Internacional de Incheon. Por eso la mayoría de los seguidores llega desde Seúl en AREX, el tren del aeropuerto.
+description: La gira mundial de Kenshi Yonezu tiene tres fechas en Incheon, el 14, el 16 y el 17 de enero de 2027, en el NAVER Arena at INSPIRE, antes llamado INSPIRE Arena.
+quickAnswer: 'La gira mundial de Kenshi Yonezu tiene tres fechas en el NAVER Arena at INSPIRE de Incheon: el 14 de enero de 2027 a las 19:30, y el 16 y el 17 a las 19:00. El recinto se llamó INSPIRE Arena hasta diciembre de 2026. Las entradas salieron a la venta en NOL Ticket el 22 de octubre y se agotaron ese mismo día. El recinto forma parte del complejo INSPIRE, en la isla de Yeongjong, a poca distancia del Aeropuerto Internacional de Incheon. Por eso la mayoría de los seguidores llega desde Seúl en AREX, el tren del aeropuerto.'
 faq:
   - q: ¿Cuándo y dónde actúa Kenshi Yonezu en Incheon con su gira mundial?
-    a: La gira ofrece tres conciertos en el INSPIRE Arena, los días 14, 16 y 17 de enero de 2027. El 15 no hay concierto. El recinto pertenece al INSPIRE Entertainment Resort, en la isla de Yeongjong.
-  - q: ¿Cómo se llega al INSPIRE Arena desde Seúl?
+    a: 'La gira tiene tres fechas en el NAVER Arena at INSPIRE, dentro del INSPIRE Entertainment Resort, en la isla de Yeongjong: el 14 de enero de 2027 a las 19:30, y el 16 y el 17 a las 19:00. El 15 no hay concierto. Hasta diciembre de 2026 el recinto se llamaba INSPIRE Arena, y la página de venta conserva ese nombre.'
+  - q: ¿Cómo se llega al NAVER Arena at INSPIRE desde Seúl?
     a: Lo más habitual es tomar en la estación de Seúl el AREX, el tren del aeropuerto, hasta las terminales del Aeropuerto Internacional de Incheon. Desde allí, el autobús lanzadera del complejo o un taxi cubren en poco tiempo el tramo final hasta el recinto. Quien vaya en coche desde Seúl tendrá que cruzar un puente de peaje para llegar a la isla de Yeongjong.
   - q: ¿Se puede volver a Seúl después del concierto?
     a: 'El AREX no funciona toda la noche y el trayecto hasta el centro de Seúl dura alrededor de una hora. Por ese motivo, muchos seguidores prefieren alojarse en la propia isla de Yeongjong: en los hoteles de INSPIRE, en los alrededores de la estación de Unseo o en Paradise City.'
@@ -20,7 +20,9 @@ faq:
 
 ## Tres noches junto al aeropuerto
 
-Incheon cuenta con tres fechas en enero. La gira mundial de Kenshi Yonezu llega al INSPIRE Arena el jueves 14, el sábado 16 y el domingo 17 de enero de 2027. Para el público coreano supone una oportunidad poco frecuente: ver a uno de los cantautores más importantes de Japón sin necesidad de subirse a un avión.
+Incheon cuenta con tres fechas en enero: el jueves 14 de enero de 2027 a las 19:30, y el sábado 16 y el domingo 17 a las 19:00, en el NAVER Arena at INSPIRE. Para el público coreano supone una oportunidad poco frecuente: ver a uno de los cantautores más importantes de Japón sin necesidad de subirse a un avión.
+
+Las entradas salieron a la venta en NOL Ticket el 22 de octubre de 2026 y se agotaron ese mismo día. Sus primeros conciertos en Corea, dos noches en el mismo recinto en marzo de 2025, reunieron a unas 22.000 personas.
 
 A quien viene de fuera, la ubicación le resulta especialmente cómoda. El recinto se encuentra en la isla de Yeongjong, un terreno ganado al mar donde también está el Aeropuerto Internacional de Incheon. Es posible aterrizar, hacer un breve traslado y plantarse ante las puertas del recinto el mismo día.
 
@@ -36,11 +38,9 @@ Su repertorio es amplio. Entre los temas que la mayoría del público ya conoce 
 - "Spinning Globe" (Chikyūgi), compuesta para *El chico y la garza*, de Studio Ghibli
 - "Paprika", que escribió y produjo para el grupo infantil Foorin
 
-El orden de las canciones de cada noche es decisión exclusiva del artista, y esta guía no se aventura a adivinarlo.
+## NAVER Arena at INSPIRE, en la isla de Yeongjong
 
-## INSPIRE Arena, en la isla de Yeongjong
-
-El recinto forma parte del INSPIRE Entertainment Resort, un gran complejo cercano al aeropuerto con hoteles, restaurantes y una calle comercial cubierta. Se trata de una sala de conciertos cubierta construida expresamente para ese fin, no de un estadio deportivo reconvertido, así que la visibilidad está pensada en función del escenario.
+El recinto forma parte del INSPIRE Entertainment Resort, un gran complejo cercano al aeropuerto con hoteles, restaurantes y una calle comercial cubierta. Se trata de una sala de conciertos cubierta construida expresamente para ese fin, no de un estadio deportivo reconvertido, así que la visibilidad está pensada en función del escenario. Hasta diciembre de 2026 se llamó INSPIRE Arena; la empresa de internet NAVER ha comprado los derechos del nombre por tres años.
 
 En enero, que sea cubierto no es un detalle menor. Yeongjong es un terreno llano y despejado a orillas del mar Amarillo. En invierno, el viento llega directamente desde el agua y por la noche las temperaturas bajan con frecuencia de cero. Los asistentes suelen abrigarse para el trayecto a la intemperie entre el transporte y las puertas, y luego se quitan capas una vez dentro.
 

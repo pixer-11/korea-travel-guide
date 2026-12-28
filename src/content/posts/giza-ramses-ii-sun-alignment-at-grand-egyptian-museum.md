@@ -15,13 +15,13 @@ eventOrganizer:
   url: https://gem.eg/
 eventFactsAsked: true
 heroImage:
-  url: 'https://upload.wikimedia.org/wikipedia/commons/0/03/The_Giza_Pyramids_Bruno_Girin_2005.jpg'
-  credit: 'Photo: Bruno Girin / Wikimedia Commons (CC BY-SA 2.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/75_Tonnen_wiegt_die_Kolossalstatue_des_Ramses_II_im_Gro%C3%9Fen_%C3%84gyptischen_Museum._04.jpg/3840px-75_Tonnen_wiegt_die_Kolossalstatue_des_Ramses_II_im_Gro%C3%9Fen_%C3%84gyptischen_Museum._04.jpg
+  credit: 'Photo: Holger Uwe Schmitt / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: 'https://commons.wikimedia.org/wiki/File:The_Giza_Pyramids_Bruno_Girin_2005.jpg'
+  source: https://commons.wikimedia.org/wiki/File:75_Tonnen_wiegt_die_Kolossalstatue_des_Ramses_II_im_Gro%C3%9Fen_%C3%84gyptischen_Museum._04.jpg
   focus:
-    x: 50
-    y: 40
+    x: 60
+    'y': 45
 gallery: []
 tags:
   - giza

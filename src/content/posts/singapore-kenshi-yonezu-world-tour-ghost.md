@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-13'
 eventStartDate: '2027-01-29'
 eventEndDate: '2027-01-30'
-eventVerifiedOn: '2026-12-13'
+eventVerifiedOn: '2026-12-28'
 eventRecurring: false
 eventVenue: Singapore Indoor Stadium
 eventOffers:
@@ -28,10 +28,10 @@ gallery: []
 tags:
   - singapore
   - event
-quickAnswer: 'Kenshi Yonezu World Tour: GHOST has two Singapore dates, January 29 and 30, 2027, and both are at Singapore Indoor Stadium in Kallang. Tickets and the schedule are published on ticketmaster.sg. The nearest MRT is Stadium (CC6) on the Circle Line, a short covered walk from the arena.'
+quickAnswer: 'Kenshi Yonezu World Tour: GHOST has two Singapore dates, January 29 and 30, 2027, and both are at Singapore Indoor Stadium in Kallang. Both start at 8pm, and tickets are sold on ticketmaster.sg. The nearest MRT is Stadium (CC6) on the Circle Line, a short covered walk from the arena.'
 faq:
   - q: When are Kenshi Yonezu's GHOST shows in Singapore?
-    a: The Singapore dates are January 29 and 30, 2027, a Friday and a Saturday. Both are at Singapore Indoor Stadium in Kallang.
+    a: The Singapore dates are January 29 and 30, 2027, a Friday and a Saturday. Both start at 8pm at Singapore Indoor Stadium in Kallang.
   - q: Where are tickets for the Singapore shows sold?
     a: Tickets and the event schedule are published on ticketmaster.sg, the official ticket page for these shows. Unofficial resale on social media is where fans most often get scammed.
   - q: What is the nearest MRT station to Singapore Indoor Stadium?
@@ -42,12 +42,12 @@ faq:
     a: His best-known songs include "Lemon", "Kick Back" (the Chainsaw Man opening), "Spinning Globe" from The Boy and the Heron, and "Paprika". He began as the Vocaloid producer Hachi. Only the artist decides the GHOST setlist.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-28'
 ---
 
 ## Two nights in Kallang
 
-There are two Singapore dates. They are January 29 and 30, 2027, a Friday and a Saturday, and both nights are at Singapore Indoor Stadium on the Kallang waterfront. The shows are part of Kenshi Yonezu's 2026-2027 World Tour, GHOST.
+There are two Singapore dates. They are January 29 and 30, 2027, a Friday and a Saturday, both at 8pm, and both nights are at Singapore Indoor Stadium on the Kallang waterfront. The shows are part of Kenshi Yonezu's 2026-2027 World Tour, GHOST.
 
 Late January falls in Singapore's northeast monsoon season. Afternoons often bring heavy downpours, and evenings feel a little less sticky than they do mid-year. The weekend is also about a week before Chinese New Year, so Chinatown is hung with red lanterns for anyone turning the concert into a longer trip.
 

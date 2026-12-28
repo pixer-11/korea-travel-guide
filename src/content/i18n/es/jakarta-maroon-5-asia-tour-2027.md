@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jakarta-maroon-5-asia-tour-2027
-srcHash: '85ecc1c4fcb9'
+srcHash: '01ad8aacf7f9'
 title: 'Maroon 5 Asia Tour 2027: fecha, entradas y recinto (Yakarta)'
 description: La fecha de Yakarta del Maroon 5 Asia Tour 2027 es el 5 de febrero de 2027.
 quickAnswer: La fecha de Yakarta del Maroon 5 Asia Tour 2027 es el 5 de febrero de 2027. El recinto es el Indonesia Arena, dentro del complejo Gelora Bung Karno (GBK), en Senayan, y las entradas se venden en maroon5jakarta2027.com. El concierto pasó del Jakarta International Stadium al GBK, de modo que las publicaciones antiguas que mencionan aquel estadio del norte de Yakarta han quedado desfasadas.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cambió de recinto el concierto de Maroon 5 en Yakarta?
     a: Sí. El concierto se trasladó del Jakarta International Stadium, situado en el norte de Yakarta, al Indonesia Arena del GBK. Las publicaciones antiguas que citan aquel estadio remiten a una zona equivocada de la ciudad.
   - q: ¿Dónde se venden las entradas?
-    a: La página oficial de venta es maroon5jakarta2027.com. Allí figuran también los planos de las localidades y las normas de acceso, y es la única fuente fiable en cuanto a precios.
+    a: La página oficial de venta es maroon5jakarta2027.com. Allí figuran también los planos de las localidades y las normas de acceso, y es la única fuente fiable en cuanto a precios. El nombre de la entrada debe coincidir con el del documento de identidad, porque el bono electrónico se canjea por una pulsera presentando un documento con foto.
   - q: ¿Cómo se llega al Indonesia Arena?
     a: La mayoría del público recurre al metro de Yakarta (MRT) o a los autobuses de TransJakarta, que tienen servicio en la zona de Senayan, o bien pide un vehículo por Gojek o Grab. El viernes por la tarde el tráfico en torno a Sudirman es muy denso, por lo que los trayectos por carretera suelen durar mucho más de lo que haría pensar la distancia.
   - q: ¿Qué opciones hay cerca para comer o alojarse?
@@ -28,7 +28,7 @@ La fecha de Yakarta es el **5 de febrero de 2027**, un viernes, dentro del Asia 
 
 El recinto es el **Indonesia Arena, Gelora Bung Karno (GBK), Yakarta**. El concierto se trasladó allí desde el Jakarta International Stadium, que se alza en el norte de la ciudad. Cualquier entrada, hotel o plan de viaje pensado en función del antiguo estadio apunta a la otra punta de Yakarta.
 
-En la página oficial, **maroon5jakarta2027.com**, se publican las entradas, los planos de las localidades y las normas de acceso. Solo cabe fiarse de los precios que figuran en ella: la reventa en redes sociales es un problema habitual en los grandes conciertos de Yakarta.
+En la página oficial, **maroon5jakarta2027.com**, se publican las entradas, los planos de las localidades y las normas de acceso. Solo cabe fiarse de los precios que figuran en ella: la reventa en redes sociales es un problema habitual en los grandes conciertos de Yakarta, y el organizador declara nulas las entradas revendidas. Las compradas antes del cambio siguen siendo válidas en el nuevo recinto; el plazo de devolución por ese cambio terminó el 20 de diciembre de 2026.
 
 ## El Indonesia Arena, dentro del complejo del GBK
 
@@ -36,12 +36,15 @@ El Indonesia Arena es el pabellón cubierto del complejo Gelora Bung Karno, un e
 
 Al tratarse de un pabellón techado, los aguaceros de febrero se quedan fuera, y eso es importante. Febrero cae en plena estación de lluvias en Yakarta, con máximas diurnas de unos 30 °C, mucha humedad y tormentas breves pero intensas, a menudo por la tarde o por la noche.
 
-La mayoría de los asistentes lleva lo imprescindible y poco más:
+Las normas del organizador deciden casi todo lo que hay que llevar:
 
+- **Documento con foto y pulsera.** La pulsera se obtiene a cambio del bono electrónico, con un documento a nombre del comprador. El promotor anuncia la hora y el lugar en sus canales
+- **Un solo bolso, no mayor que un A4.** No hay consigna para los más grandes
+- **Nada de cámaras con objetivos intercambiables, cámaras tipo GoPro ni tabletas**, ni comida o bebida de fuera
 - Un chubasquero ligero o un poncho para el trayecto entre la calle y las puertas
-- El teléfono con la batería cargada, porque en él están tanto las entradas como las aplicaciones de transporte
-- Un bolso pequeño, ya que los pabellones suelen limitar su tamaño en el control de seguridad
-- Tapones para los oídos, en caso de ir con niños
+- El teléfono cargado para pedir el coche de vuelta, y tapones para los oídos en caso de ir con niños
+
+Una vez dentro, no se puede salir y volver a entrar. No se admite a menores de 3 años, y los menores de 14 deben ir con uno de sus padres o un tutor de al menos 18. A la zona de pie no pueden acceder los menores de 14 años ni quienes midan menos de 140 cm.
 
 ## Cómo llegar a Senayan un viernes por la noche
 

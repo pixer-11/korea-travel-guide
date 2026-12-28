@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-27'
 eventStartDate: '2027-02-20'
 eventEndDate: '2027-02-21'
-eventVerifiedOn: '2026-12-27'
+eventVerifiedOn: '2026-12-28'
 eventRecurring: false
 eventVenue: Galaxy Arena
 eventOrganizer:
@@ -18,40 +18,43 @@ eventPerformer:
   kind: person
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/d/d9/Concert_with_Lisa_Vroman_%2817106830577%29.jpg
-  credit: 'Photo: Florida Grand Opera / Wikimedia Commons (CC BY 2.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/9/93/BLACKPINK%27s_Lisa_for_BULGARI_June_2023_01.jpg
+  credit: 'Photo: 티비텐 / Wikimedia Commons (CC BY 3.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Concert_with_Lisa_Vroman_(17106830577).jpg
+  source: https://commons.wikimedia.org/wiki/File:BLACKPINK%27s_Lisa_for_BULGARI_June_2023_01.jpg
   focus:
-    x: 70
-    'y': 64
-    top: 32
-    bottom: 95
+    x: 50
+    'y': 20
+    top: 0
+    bottom: 40
 gallery: []
 tags:
   - macau
   - event
-quickAnswer: LISA Viva La Lisa Macao is two nights at Galaxy Arena in Cotai, Macau, with dates of February 20-21, 2027, and tickets sold through the organisers Galaxy Resorts, AEG Presents Asia and iMe. The arena is inside the Galaxy Macau resort, so most fans treat the trip as an overnight stay on Cotai rather than a day trip from Hong Kong.
+quickAnswer: LISA Viva La Lisa Macao is two nights at Galaxy Arena in Cotai, Macau, with dates of February 20-21, 2027, and tickets sold through the organisers Galaxy Resorts, AEG Presents Asia and iMe. The arena is inside the Galaxy Macau resort, so most fans treat the trip as an overnight stay on Cotai rather than a day trip from Hong Kong. The on-sale date, seat map and ticketing site are announced on Galaxy Macau's event page.
 faq:
   - q: When is LISA Viva La Lisa Macao?
-    a: The dates are February 20 and 21, 2027. Both nights are at Galaxy Arena.
+    a: The dates are February 20 and 21, 2027, a Saturday and a Sunday. Both nights are at Galaxy Arena.
   - q: Where is Galaxy Arena?
     a: It's inside the Galaxy Macau resort on the Cotai Strip, between Taipa and Coloane. Galaxy Macau's own shuttle buses link the resort with the main border crossings and ferry terminals, and the routes are listed on the resort's site.
   - q: Who sells the tickets?
-    a: The organisers are Galaxy Resorts, AEG Presents Asia and iMe. They're the official source for ticket links, door times and show times.
+    a: The organisers are Galaxy Resorts, AEG Presents Asia and iMe. The on-sale date, seat map and ticketing site are announced on the event page at galaxymacau.com.
   - q: Do I need a visa or documents to get into Macau for the concert?
     a: Foreign visitors need a passport to enter Macau, and many nationalities can visit without a visa. Mainland Chinese visitors need a valid travel permit for Macau.
   - q: Where do fans usually stay?
     a: Most fans stay on Cotai, either at Galaxy Macau or at a resort close by. That way they can walk back after the show instead of queuing for shuttles or taxis late at night.
 aiGenerated: true
 draft: false
+eventOffers:
+  url: https://www.galaxymacau.com/offers/entertainment/viva-la-lisa-macao/
+updatedDate: '2026-12-28'
 ---
 
 ## Two nights, one arena
 
 LISA brings her solo residency to Macau for two nights. The Macao dates are February 20 and 21, 2027, and the venue for both is Galaxy Arena.
 
-Lalisa Manoban is the Thai member of BLACKPINK. Her solo work started with the 2021 single album *LALISA*, which included "Money", one of the most-streamed K-pop solo tracks of its era. *Viva La Lisa* is the name of her residency, and Macau is one of its stops.
+Lalisa Manoban is the Thai member of BLACKPINK. Her solo work started with the 2021 single album *LALISA*, which included "Money", one of the most-streamed K-pop solo tracks of its era. *Viva La Lisa* is the name of her residency, which opened in November 2026 at The Colosseum at Caesars Palace in Las Vegas. The Macau nights are her first solo concerts at Galaxy Arena, where she sang "Money" on BLACKPINK's Born Pink tour in May 2023.
 
 The promoters are Galaxy Resorts, AEG Presents Asia and iMe. Show times, door times and ticket links all come from those three organisers, and anything sold outside their channels is resale.
 

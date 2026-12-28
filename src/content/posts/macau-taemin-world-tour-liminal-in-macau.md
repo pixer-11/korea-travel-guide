@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-27'
 eventStartDate: '2027-01-30'
 eventEndDate: '2027-01-30'
-eventVerifiedOn: '2026-12-27'
+eventVerifiedOn: '2026-12-28'
 eventRecurring: false
 eventVenue: Studio City Event Center
 eventOffers:
@@ -30,12 +30,12 @@ gallery: []
 tags:
   - macau
   - event
-quickAnswer: TAEMIN World Tour <LiMiNaL> in Macau is one night, January 30, 2027, at Studio City Event Center on the Cotai Strip, and tickets and the event listing are on studiocity-macau.com. It is a Saturday a week before Lunar New Year, so Cotai hotels around the show tend to fill with both fans and holiday travellers.
+quickAnswer: TAEMIN World Tour <LiMiNaL> in Macau is one night, January 30, 2027, at Studio City Event Center on the Cotai Strip, starting at 7pm. Tickets are sold on studiocity-macau.com. It is a Saturday a week before Lunar New Year, so Cotai hotels around the show tend to fill with both fans and holiday travellers.
 faq:
   - q: When and where is TAEMIN World Tour <LiMiNaL> in Macau?
-    a: The Macau date is Saturday, January 30, 2027, and the venue is Studio City Event Center inside the Studio City resort on Cotai.
+    a: The Macau date is Saturday, January 30, 2027, and the venue is Studio City Event Center inside the Studio City resort on Cotai. The show starts at 7pm and is planned to run for about two hours.
   - q: Where are tickets sold?
-    a: Tickets, seating plans and entry rules are on Studio City's events page at studiocity-macau.com.
+    a: Tickets went on sale on December 18 on Studio City's events page at studiocity-macau.com, which also has the seating plan and the entry rules.
   - q: How do I get to Studio City Event Center?
     a: Studio City is on the Cotai Strip between Taipa and Coloane. You can reach it by taxi or bus from the ferry terminals, the airport and the border crossings. The resort's website lists the current ways to get there. Staying on Cotai means you can walk back after the show.
   - q: What is the weather like in Macau in late January?
@@ -44,11 +44,12 @@ faq:
     a: Taipa Village's Rua do Cunha snack lane and the Taipa Houses are close to Cotai. Coloane Village has the original Lord Stow's Bakery. On the peninsula you can see Senado Square and the Ruins of St. Paul's, which are usually decorated in the run-up to Lunar New Year on February 6, 2027.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 ## One Saturday on Cotai
 
-Macau gets a single night of this tour. The date is Saturday, January 30, 2027, and the venue is Studio City Event Center, inside the Studio City resort on Cotai. The show is part of Taemin's 2026–27 World Tour <LiMiNaL>.
+Macau gets a single night of this tour. The date is Saturday, January 30, 2027, and the venue is Studio City Event Center, inside the Studio City resort on Cotai. It starts at 7pm and is planned to run for about two hours. The show is part of Taemin's 2026–27 World Tour <LiMiNaL>.
 
 Tickets and the event listing sit on Studio City's events page at studiocity-macau.com. Seating plans, door times and entry rules for the night are all on that page. You won't find them on resale sites or fan forums, where details get copied around and drift.
 
@@ -56,7 +57,7 @@ Tickets and the event listing sit on Studio City's events page at studiocity-mac
 
 Taemin is the youngest member of SHINee. That is one of the longest-running boy groups in K-pop, and he has been on stage since his teens. His solo career began in 2014 with "Danger". It has since built a reputation that rests mostly on movement: tight, sensual choreography and a stage presence that dance fans study frame by frame.
 
-Songs like "Move", "Criminal" and "Guilty" are why many people buy a ticket to see him rather than just stream him. The setlist and the length of this show are his to reveal on the night. What the catalogue tells you is that a Taemin concert is built around performance, not just vocals over a backing track.
+Songs like "Move", "Criminal" and "Guilty" are why many people buy a ticket to see him rather than just stream him. The setlist is his to reveal on the night. What the catalogue tells you is that a Taemin concert is built around performance, not just vocals over a backing track.
 
 ## Inside Studio City Event Center
 

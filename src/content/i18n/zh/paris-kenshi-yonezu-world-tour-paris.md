@@ -1,17 +1,17 @@
 ---
 lang: zh
 slug: paris-kenshi-yonezu-world-tour-paris
-srcHash: 'faf76580d9a5'
+srcHash: '516cfe849d05'
 title: 米津玄师世界巡演巴黎站：日期、门票与场馆（巴黎）
 description: 米津玄师世界巡演巴黎站的日期为2027年2月26日（星期五），在巴黎第十二区贝尔西的雅高体育馆（Accor Arena）只演一场。这一场属于KENSHI YONEZU 2026-2027 WORLD TOUR / GHOST巡演。
-quickAnswer: 米津玄师世界巡演巴黎站的日期为2027年2月26日（星期五），场地是巴黎第十二区贝尔西的雅高体育馆（Accor Arena），仅此一场。这一场属于KENSHI YONEZU 2026-2027 WORLD TOUR / GHOST巡演。体育馆就在地铁贝尔西站（Bercy，6号线和14号线）的正上方。购票链接由主办方发布在巡演官网上。
+quickAnswer: 米津玄师世界巡演巴黎站的日期为2027年2月26日（星期五），场地是巴黎第十二区贝尔西的雅高体育馆（Accor Arena），仅此一场。这一场属于KENSHI YONEZU 2026-2027 WORLD TOUR / GHOST巡演。体育馆就在地铁贝尔西站（Bercy，6号线和14号线）的正上方。演出预定晚上8点开始，门票由Ticketmaster和Fnac Spectacles发售。
 faq:
   - q: 米津玄师巴黎演唱会在什么时间、什么地点举行？
-    a: 巴黎站的日期为2027年2月26日（星期五），场地是位于第十二区8 Boulevard de Bercy的雅高体育馆（Accor Arena）。在2026-2027 WORLD TOUR / GHOST巡演中，巴黎只有这一场。
+    a: 巴黎站的日期为2027年2月26日（星期五）晚上8点，场地是位于第十二区8 Boulevard de Bercy的雅高体育馆（Accor Arena）。在2026-2027 WORLD TOUR / GHOST巡演中，巴黎只有这一场。
   - q: 怎样前往雅高体育馆？
     a: 乘地铁6号线或14号线到贝尔西站（Bercy），出站就是体育馆前的广场。里昂火车站（Gare de Lyon）步行过去也不远，那里有RER A线和D线、地铁14号线以及干线列车。
   - q: 门票在哪里售卖？
-    a: 购票链接和购票条款由主办方发布在巡演官网上。Fosse指内场站票区，gradins指看台座位。
+    a: 门票由Ticketmaster和Fnac Spectacles发售，主办方是Live Nation。Fosse指内场站票区，gradins指看台座位。
   - q: 可以背双肩包入场吗？
     a: 入场时要过安检，雅高体育馆一般不允许大包和双肩包入内，所以大多数歌迷只带个小包。
   - q: 演出前后，场馆附近有什么去处？
@@ -20,9 +20,9 @@ faq:
 
 ## 一晚，一座场馆
 
-巴黎只有一场。在KENSHI YONEZU 2026-2027 WORLD TOUR / GHOST的日程上，巴黎站仅列了一个日期：2027年2月26日（星期五），地点是雅高体育馆（Accor Arena）。不设加场，于是法国乃至欧洲各地的大批歌迷都汇聚到同一座场馆。
+巴黎只有一场。在KENSHI YONEZU 2026-2027 WORLD TOUR / GHOST的日程上，巴黎站仅列了一个日期：2027年2月26日（星期五）晚上8点，地点是雅高体育馆（Accor Arena）。不设加场，于是法国乃至欧洲各地的大批歌迷都汇聚到同一座场馆。
 
-米津玄师为何有如此号召力，看看他的作品就明白了。他最早以Vocaloid制作人“八”（Hachi）的身份出道，代表作有《俄罗斯套娃》和《砂之惑星》。后来的《Lemon》成了那十年间最火的日本单曲之一。动画观众熟悉他，是因为《电锯人》的片头曲《KICK BACK》；电影观众认识他，则多半是通过《你想活出怎样的人生》中的《地球仪》。歌单详情、购票链接和开门时间均由主办方发布在巡演官网上。
+米津玄师为何有如此号召力，看看他的作品就明白了。他最早以Vocaloid制作人“八”（Hachi）的身份出道，代表作有《俄罗斯套娃》和《砂之惑星》。后来的《Lemon》成了那十年间最火的日本单曲之一。动画观众熟悉他，是因为《电锯人》的片头曲《KICK BACK》；电影观众认识他，则多半是通过《你想活出怎样的人生》中的《地球仪》。主办方是Live Nation，门票由Ticketmaster和Fnac Spectacles发售。
 
 ## 走进雅高体育馆
 

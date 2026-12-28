@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-27'
 eventStartDate: '2027-02-06'
 eventEndDate: '2027-02-21'
-eventVerifiedOn: '2026-12-27'
+eventVerifiedOn: '2026-12-28'
 eventRecurring: true
 eventVenue: Stade de France
 eventOrganizer:
@@ -26,12 +26,12 @@ gallery: []
 tags:
   - saint-denis
   - event
-quickAnswer: 'Six Nations Rugby - France Matches (Stade de France) in Saint-Denis has two 2027 dates: February 6 and February 21, both at the national stadium. Six Nations Rugby publishes the fixtures and the official ticket links. Most fans reach the ground by RER from central Paris.'
+quickAnswer: 'Six Nations Rugby - France Matches (Stade de France) in Saint-Denis has two 2027 dates: France v Wales on Saturday, February 6, at 5:40pm, and France v Scotland on Sunday, February 21, at 4:10pm. The stadium''s own box office, stadefrance.com, sells tickets. Most fans reach the ground by RER from central Paris.'
 faq:
   - q: What are the dates of France's 2027 Six Nations matches at Stade de France?
-    a: The two home dates are February 6, 2027 and February 21, 2027. Both are at Stade de France in Saint-Denis. Six Nations Rugby publishes the opponents and kick-off times on its official site.
+    a: France play Wales on Saturday, February 6, 2027, with kick-off at 5:40pm, and Scotland on Sunday, February 21, 2027, with kick-off at 4:10pm. Both matches are at Stade de France in Saint-Denis, and the times are French time.
   - q: Where are official tickets sold?
-    a: The official Six Nations Rugby site links to the authorised ticket sellers for France's home matches. Resale outside those channels carries a real risk of invalid tickets.
+    a: The stadium's own box office at stadefrance.com sells them, and the Six Nations Rugby site links to the authorised sellers. Resale outside those channels carries a real risk of invalid tickets; stadefrance.com also runs an official ticket exchange.
   - q: How do I get to Stade de France from central Paris?
     a: Take the RER. La Plaine–Stade de France is on RER B and Stade de France–Saint-Denis is on RER D, and both lines stop at Gare du Nord. The stadium's site shows the walking route from each station.
   - q: Is the stadium covered if it rains?
@@ -40,11 +40,12 @@ faq:
     a: The Basilica of Saint-Denis, the royal necropolis of France and an early Gothic landmark, is in the town centre close to the ground.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 ## Two February dates at the national stadium
 
-France's two home dates are in the 2027 championship. The first is February 6, 2027, and the second is February 21, 2027. Stade de France hosts both. Six Nations Rugby organises the tournament and publishes the full fixture list, the opponents and the kick-off times on its official site.
+France's two home dates are in the 2027 championship. The first is against Wales on Saturday, February 6, 2027, with kick-off at 5:40pm. The second is against Scotland on Sunday, February 21, with kick-off at 4:10pm. Stade de France hosts both, and the times are French time.
 
 The championship is played every year between late winter and early spring. Its six teams are England, France, Ireland, Italy, Scotland and Wales. Each side hosts two or three matches, alternating year to year, so a Paris weekend in a France home year draws visiting fans from across Europe.
 
@@ -65,7 +66,7 @@ The stadium's site shows the walking routes from each station. Driving is the wo
 
 ## Match-day habits around the ground
 
-Fans usually split the day between Paris and Saint-Denis. Many start in bars near Gare du Nord or in the town, then head out on a packed RER. Security searches and bag checks happen at the outer perimeter, so small bags or none at all make entry quicker.
+Fans usually split the day between Paris and Saint-Denis. Many start in bars near Gare du Nord or in the town, then head out on a packed RER. Security searches and bag checks happen at the outer perimeter, so small bags or none at all make entry quicker. Suitcases and backpacks over 15 litres are not allowed in, and the stadium doesn't store them either.
 
 - **Tickets:** resale outside the official channels is common and risky. The Six Nations Rugby site links to the authorised sellers.
 - **Paying:** contactless cards are accepted almost everywhere around the ground. Some fans still carry a few euros for street stalls.

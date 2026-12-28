@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: berlin-transmediale-festival
-srcHash: '6c6ee5b0e826'
+srcHash: '27573425dadd'
 title: 'Festival Transmediale: fechas, entradas y sede (Berlín)'
 description: La edición del 40.º aniversario del Festival Transmediale de Berlín va del 28 al 31 de enero de 2027, con sede en silent green Kulturquartier, en el barrio de Wedding, y lleva por lema «groundstates».
-quickAnswer: La edición del 40.º aniversario del Festival Transmediale de Berlín va del 28 al 31 de enero de 2027, con sede en silent green Kulturquartier, en el barrio de Wedding, y lleva por lema «groundstates». La información sobre entradas figura en transmediale.de. La exposición complementaria, «fragile currents», puede visitarse en la Akademie der Künste hasta el 7 de marzo de 2027.
+quickAnswer: La edición del 40.º aniversario del Festival Transmediale de Berlín va del 28 al 31 de enero de 2027, con sede en silent green Kulturquartier, en el barrio de Wedding, y lleva por lema «groundstates». La información sobre entradas figura en transmediale.de. La exposición complementaria, «fragile currents», puede visitarse en la Akademie der Künste hasta el 7 de marzo de 2027. Las inauguraciones, el 27 de enero en la Akademie der Künste y el 28 en silent green, son gratuitas.
 faq:
   - q: ¿Cuáles son las fechas de Transmediale 2027?
     a: Las fechas de la edición de 2027 son del 28 al 31 de enero de 2027. Esta edición del 40.º aniversario lleva por lema «groundstates». La exposición complementaria, «fragile currents», ocupa la Akademie der Künste del 28 de enero al 7 de marzo de 2027.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cómo se llega a silent green Kulturquartier?
     a: En metro, la U6 lleva hasta Wedding, y tanto la U6 como la U9 paran en Leopoldplatz. También puede tomarse el tren de cercanías circular (Ringbahn), líneas S41/S42, hasta Wedding. Los autobuses 120 y 147 tienen parada en S+U Wedding; el M27, en Nettelbeckplatz/S+U Wedding, y el 247, en Schererstraße.
   - q: ¿Dónde se publican las entradas y el programa?
-    a: Transmediale publica la información sobre entradas en transmediale.de/en/2027/tickets-2027, y el programa completo figura en transmediale.de. Los precios aparecen en esa misma web.
+    a: Transmediale vende abonos para el festival y pases de un día en transmediale.de/en/2027/tickets-2027, y el programa completo figura en transmediale.de. Las inauguraciones del 27 y el 28 de enero son gratuitas. El abono comprado por internet hay que canjearlo por una pulsera en un mostrador de pases antes de entrar.
   - q: ¿Es un festival apto para quienes no hablan alemán?
     a: Sí. Buena parte de las charlas y mesas redondas de Transmediale se imparten en inglés, y el festival reúne a un numeroso público internacional de artistas e investigadores.
 ---
@@ -22,7 +22,7 @@ faq:
 
 A finales de enero, en Berlín ya es de noche a media tarde. Durante esas semanas de invierno, Transmediale llena la ciudad de arte, charlas y proyecciones en torno a la tecnología y a la política que la rodea. La edición de 2027 coincide con el 40.º aniversario del festival y lleva por lema «groundstates».
 
-Las fechas de esta edición son del 28 al 31 de enero de 2027. Las cuatro jornadas transcurren en silent green Kulturquartier, en el barrio de Wedding. El organizador, Transmediale, publica el programa y los enlaces de venta en transmediale.de; la página de entradas está en transmediale.de/en/2027/tickets-2027.
+Las fechas de esta edición son del 28 al 31 de enero de 2027. Las cuatro jornadas transcurren en silent green Kulturquartier, en el barrio de Wedding. El organizador, Transmediale, publica el programa y los enlaces de venta en transmediale.de; la página de entradas está en transmediale.de/en/2027/tickets-2027. La inauguración del jueves 28 de enero es gratuita; los abonos cubren los tres días a partir del 29. El abono en línea no basta para entrar: se canjea por una pulsera en el mostrador de pases de silent green o de la Akademie der Künste.
 
 Los orígenes del festival se remontan a finales de los años ochenta, cuando nació como certamen de vídeo. Con el paso de las décadas ha acompañado el tránsito de la cinta magnética a las redes, y de ahí al software y al aprendizaje automático. Es uno de los encuentros de cultura digital más veteranos de Europa, y atrae tanto a artistas, investigadores, comisarios y estudiantes como a visitantes ocasionales.
 
@@ -46,11 +46,11 @@ La entrada principal, en Gerichtstraße 35, no tiene escalones. Para quien se al
 
 ## La exposición de la Akademie der Künste
 
-Las jornadas del festival son solo una parte del aniversario. Del 28 de enero al 7 de marzo de 2027, la Akademie der Künste acoge una exposición complementaria titulada «fragile currents».
+Las jornadas del festival son solo una parte del aniversario. Del 28 de enero al 7 de marzo de 2027, la Akademie der Künste acoge una exposición complementaria titulada «fragile currents». Se inaugura el 27 de enero a partir de las 18:00, con entrada gratuita.
 
 Este periodo más largo tiene una doble ventaja. Quienes no puedan asistir a los cuatro días del festival tienen ocasión de ver en febrero una parte importante del programa del aniversario. Y muchos asistentes que dedican las jornadas a las charlas suelen reservar la exposición para algún día laborable más tranquilo, una vez terminado el festival.
 
-La Akademie der Künste es una de las principales instituciones artísticas de Berlín, y en sus salas las instalaciones disponen de más espacio del que permite el calendario de un festival.
+La Akademie der Künste es una de las principales instituciones artísticas de Berlín, y en sus salas las instalaciones disponen de más espacio del que permite el calendario de un festival. La exposición está en su sede de Hanseatenweg 10, en el Hansaviertel, no en la que hay junto a la Puerta de Brandeburgo. La estación de S-Bahn Bellevue queda a unos 230 metros y la de U-Bahn Hansaplatz (U9), a unos 430. Desde silent green, la U9 lleva de Leopoldplatz a Hansaplatz, y el organizador calcula unos 25 minutos de trayecto. Después del 31 de enero, la exposición requiere su propia entrada.
 
 ## Moverse por el programa como un habitual
 

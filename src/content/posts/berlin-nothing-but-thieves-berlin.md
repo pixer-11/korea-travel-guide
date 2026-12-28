@@ -1,56 +1,64 @@
 ---
 title: 'Nothing But Thieves Berlin: Dates, Tickets & Venue (Berlin)'
-description: Nothing But Thieves Berlin is a single arena date on January 29, 2027, at Max-Schmeling-Halle in Prenzlauer Berg, part of The Stray Dogs World Tour.
+description: Nothing But Thieves Berlin is on January 29, 2027, at Uber Eats Music Hall in Friedrichshain. The concert was moved there from Max-Schmeling-Halle.
 country: Germany
 region: Berlin
 category: event
 pubDate: '2026-12-27'
 eventStartDate: '2027-01-29'
 eventEndDate: '2027-01-29'
-eventVerifiedOn: '2026-12-27'
+eventVerifiedOn: '2026-12-28'
 eventRecurring: false
-eventVenue: Max-Schmeling-Halle
+eventVenue: Uber Eats Music Hall
 eventOffers:
-  url: https://www.eventim.de/event/nothing-but-thieves-the-stray-dogs-world-tour-max-schmeling-halle-21661182/
+  url: https://www.uber-eats-music-hall.de/events/detail/nothing-but-thieves/2027-01-29-2000
 eventPerformer:
   name: Nothing But Thieves
   kind: group
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/b/b1/Nothing_More_2014.jpg
-  credit: 'Photo: Jax 0677 / Wikimedia Commons (CC BY-SA 4.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Nothing_but_Thieves_-_Southside_Festival_2022_-_IMG_5209_-_1.jpg/3840px-Nothing_but_Thieves_-_Southside_Festival_2022_-_IMG_5209_-_1.jpg
+  credit: 'Photo: Mr. Rossi / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Nothing_More_2014.jpg
+  source: https://commons.wikimedia.org/wiki/File:Nothing_but_Thieves_-_Southside_Festival_2022_-_IMG_5209_-_1.jpg
   focus:
-    x: 50
-    'y': 45
+    x: 45
+    'y': 41
+    top: 39
+    bottom: 43
 gallery: []
 tags:
   - berlin
   - event
-quickAnswer: Nothing But Thieves Berlin is a single arena date on January 29, 2027, at Max-Schmeling-Halle in Prenzlauer Berg, part of The Stray Dogs World Tour. Tickets and the evening's details are published on eventim.de. The hall sits beside Mauerpark and is served by Schönhauser Allee (S-Bahn), Eberswalder Straße (U2) and several tram lines.
+quickAnswer: Nothing But Thieves Berlin is on Friday, January 29, 2027, at Uber Eats Music Hall on Uber Platz in Friedrichshain. The concert was moved there from Max-Schmeling-Halle, and tickets already bought stay valid. Doors are at 6:30pm and the start is set for 8pm. Warschauer Straße station is about five minutes away on foot.
 faq:
   - q: When and where is Nothing But Thieves playing in Berlin?
-    a: The Berlin date is January 29, 2027, and the venue is Max-Schmeling-Halle in Prenzlauer Berg, next to Mauerpark. It is part of The Stray Dogs World Tour.
+    a: The Berlin date is Friday, January 29, 2027, at Uber Eats Music Hall, Uber Platz 2, in Friedrichshain. Doors are at 6:30pm and the start is set for 8pm. The Stray Dogs World Tour date was first announced for Max-Schmeling-Halle and then moved.
   - q: Where are tickets sold?
-    a: Tickets are sold through Eventim on eventim.de. The event page also shows the seating plan, the ticket categories and the door details.
-  - q: How do I get to Max-Schmeling-Halle?
-    a: Take the S-Bahn (S41, S42, S8 or S85) to Schönhauser Allee or the U2 to Eberswalder Straße. You can also take the M10 tram to Friedrich-Ludwig-Jahn Sportpark, the M1 or 12 to Eberswalder Straße, the M1 to Milastraße, or bus 247.
+    a: Tickets are sold through Eventim, and the hall's own event page on uber-eats-music-hall.de links to them. Tickets bought for Max-Schmeling-Halle stay valid. With a seated ticket you are given a seat in the new hall when you arrive, and a standing ticket stays a standing ticket.
+  - q: How do I get to Uber Eats Music Hall?
+    a: Take the S-Bahn (S3, S5, S7, S9 or S75) or the U-Bahn (U1 or U3) to Warschauer Straße, about five minutes away on foot. The M10 and M13 trams stop there too. From Ostbahnhof it is about 12 minutes on foot.
   - q: What is the difference between Innenraum and Ränge tickets?
-    a: Innenraum is the standing floor in front of the stage. Ränge, or Tribüne, are the seated tiers rising around the sides of the arena.
+    a: Innenraum is the standing floor in front of the stage. Ränge, or Tribüne, are the seated tiers behind and above it.
   - q: Where can I eat near the venue before the show?
-    a: Around Eberswalder Straße you'll find Konnopke's Imbiss, the currywurst stand under the U2 viaduct, plus the cafés and bars of Kastanienallee and the Kulturbrauerei on Schönhauser Allee.
+    a: Uber Platz, the square in front of the hall, is lined with restaurants. The Oberbaum Bridge leads over the Spree to Kreuzberg, with its kebab and noodle shops.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: Loft Concerts
+  url: https://loft.de/
+updatedDate: '2026-12-28'
 ---
 
-## A falsetto under a park
+## A falsetto beside the East Side Gallery
 
-The Berlin date is January 29, 2027. The venue is Max-Schmeling-Halle, an arena built half into the slope beside Mauerpark in Prenzlauer Berg. From the outside, much of it looks like landscaping: grassy banks, a long low roofline, the bulk of the building tucked into the ground. Inside, it is a full indoor arena, and on this night the stage belongs to Nothing But Thieves.
+The Berlin date is Friday, January 29, 2027. The venue is Uber Eats Music Hall on Uber Platz in Friedrichshain, across the road from the East Side Gallery. The concert was first announced for Max-Schmeling-Halle in Prenzlauer Berg. The promoter, Loft Concerts, moved it for production reasons, and some event calendars kept the old address.
 
-The show is part of The Stray Dogs World Tour, the name the ticket listing gives the run. Eventim, Germany's largest ticketing platform, sells the Berlin tickets on eventim.de. That page carries the seating plan, the categories and the door details for the evening.
+The show is part of The Stray Dogs World Tour, the name the ticket listing gives the run. Doors are at 6:30pm and the start is set for 8pm. Gang of Youths are the support act, and Tom A Smith opens the evening.
 
-## Why an Essex band fills a Berlin arena
+Tickets bought for Max-Schmeling-Halle stay valid. If yours is for a seat, you are given one in the new hall when you arrive, so it pays to come early. A standing ticket stays a standing ticket. Eventim, Germany's largest ticketing platform, sells the Berlin tickets.
+
+## An Essex band with a German following
 
 Nothing But Thieves come from Southend-on-Sea in Essex. They broke through in the mid-2010s with a self-titled debut and songs like "Trip Switch" and "Itch". Conor Mason's voice is the hook: a high, wiry falsetto that can float over the quiet verses and then cut through a wall of guitar.
 
@@ -60,58 +68,50 @@ The records that followed pushed the sound in different directions:
 - **Moral Panic** (2020): sharper and more political, home to "Is Everybody Going Crazy?"
 - **Dead Club City** (2023): a glossy concept album built around a fictional members' club, with "Welcome to the DCC"
 
-The band have built a steady following in Germany through festival slots and club tours. An arena the size of Max-Schmeling-Halle is a sign of how far that has grown. The running order for the night belongs to the band, so the setlist is a surprise until the lights go down.
+The tour takes its name from the band's new record, Stray Dogs. They have built a steady following in Germany through festival slots and club tours, and Berlin is one of five German dates in January 2027, with Cologne, Munich, Ludwigsburg and Hamburg. The running order for the night belongs to the band, so the setlist is a surprise until the lights go down.
 
-## Max-Schmeling-Halle, the arena dug into the slope
+## Uber Eats Music Hall, next door to the big arena
 
-The hall opened in the 1990s and carries the name of Max Schmeling, the Berlin-born heavyweight boxer. It hosts handball and basketball as well as concerts. That sporting layout shapes a gig here: a flat floor in front of the stage, with tiers of seating rising steeply on the sides.
+The hall opened in 2018 as Verti Music Hall and stands right beside the much larger Uber Arena. Inside, a flat standing floor faces the stage, and tiered seating rises behind and above it.
 
-Because the building is sunk into the ground, you often walk down into it rather than up. The concourses are functional rather than grand: concrete, bars, merchandise stands, queues for the toilets at every break. Sightlines from the tiers are close by arena standards, which suits a band whose singer works the front of the stage.
+Bags up to A4 size (21 × 29.7 cm) are allowed in, and staff check the size with a template at the entrance. The hall has limited paid storage for bigger ones, and there are lockers at Ostbahnhof. Everyone walks through a detector, and phones, keys and wallets can stay in your pockets.
 
-Next door stands the Friedrich-Ludwig-Jahn-Sportpark. Just beyond it is the long open slope of Mauerpark, laid out on the former death strip of the Berlin Wall.
+Across Mühlenstraße, the East Side Gallery runs along the Spree. It is the longest surviving stretch of the Berlin Wall.
 
-## Getting to Falkplatz
+## Getting to Uber Platz
 
-Public transport is how nearly everyone reaches this corner of Prenzlauer Berg. These are the connections the venue lists:
+Public transport is how nearly everyone reaches the square. The venue lists two stations:
 
-- **S-Bahn:** S41, S42, S8 or S85 to Schönhauser Allee
-- **U-Bahn:** U2 to Eberswalder Straße
-- **Tram:** M10 to Friedrich-Ludwig-Jahn Sportpark, M1 or 12 to Eberswalder Straße, or M1 to Milastraße
-- **Bus:** line 247
+- **Warschauer Straße:** about five minutes on foot. S-Bahn S3, S5, S7, S9 and S75, U-Bahn U1 and U3, trams M10 and M13
+- **Ostbahnhof:** about 12 minutes on foot. S-Bahn S3, S5, S7 and S9
 
-The Ringbahn lines, S41 and S42, loop the whole inner city. That makes Schönhauser Allee easy to reach from Friedrichshain, Neukölln or Charlottenburg without changing trains in the centre. The M10 tram runs across from Friedrichshain and Warschauer Straße, a route many Berliners use for nights out.
+The date is a Friday, and on weekend nights Berlin's U-Bahn and S-Bahn run around the clock. If you booked a hotel near the first venue, the M10 tram connects Prenzlauer Berg with Warschauer Straße without a change.
 
-After the encore, the stations and tram stops fill quickly as thousands of people leave at once. Fans who live near the Ring often walk to Schönhauser Allee, where trains come frequently.
+After the encore, most of the crowd heads for Warschauer Straße at once. Some people walk to Ostbahnhof instead, or stop for a drink on the square first.
 
-## Under the U2 viaduct
+## Before the show
 
-Eberswalder Straße is more than a stop. Here the U2 runs above the street on an iron viaduct, and the junction below is one of the liveliest crossings in Prenzlauer Berg. Konnopke's Imbiss has been selling currywurst under those tracks since the 1930s. A sausage there is a Berlin ritual for a lot of concert-goers.
+Restaurants and a cinema line Uber Platz, so eating close by is easy. The Oberbaum Bridge crosses the Spree to Kreuzberg, which has kebab counters and noodle shops for a quicker bite.
 
-Around the junction you'll find the neighbourhood's everyday pre-gig options:
+Late January sunsets come before 5pm. To see the murals of the East Side Gallery in daylight, go in the afternoon and eat on the square afterwards.
 
-- **Kastanienallee:** cafés, bars and cheap eats heading south
-- **Kulturbrauerei:** the former brewery complex on Schönhauser Allee, with bars and a cinema
-- **Spätis:** late-opening corner shops where people buy a bottle of beer for the walk
+## Floor, tiers and the German concert routine
 
-On a winter evening, the walk from Eberswalder Straße to the hall runs along the edge of the park. Fans who want a quiet bite before the show usually eat near the viaduct. The hall's own food and drink is standard arena fare.
-
-## Floor, tiers and the German arena routine
-
-A few habits make a German arena night smoother. The ticket category matters most. **Innenraum** is the standing floor in front of the stage, and **Ränge** or **Tribüne** are the seated tiers. The seating plan on eventim.de shows which is which.
+A few habits make a concert night in Germany smoother. The ticket category matters most. **Innenraum** is the standing floor in front of the stage, and **Ränge** or **Tribüne** are the seated tiers.
 
 What attendees usually expect:
 
 - **Garderobe:** a staffed cloakroom for coats, normally with its own fee and long queues after the show
 - **Pfand:** drinks often come in deposit cups, and you hand the cup back at the bar to get the deposit returned
-- **Bag rules:** arenas in Germany commonly limit bag size, and the venue publishes its rules
+- **Bag rules:** A4 is the limit here, as in many German halls
 - **Payment:** card is common inside, but Berlin's Spätis and snack stands often prefer cash
 
-Fans who want a spot near the barrier usually queue outside well before doors, even in the cold. People in the tiers tend to come in later and go straight to their seats.
+Fans who want a spot near the barrier usually queue outside well before doors, even in the cold.
 
 ## Dressing for a Berlin January
 
-Late January is about as cold as Berlin gets. Evening temperatures sit around 0°C (32°F), often lower, and the open ground around Mauerpark offers little shelter from the wind. Snow and slush are both possible.
+Late January is about as cold as Berlin gets. Evening temperatures sit around 0°C (32°F), often lower, and the open square and the riverbank offer little shelter from the wind. Snow and slush are both possible.
 
-That creates the usual winter-gig dilemma. Inside, a packed standing floor gets hot fast, while outside in the queue you need a proper coat. Many people solve it with layers and the cloakroom. Others leave the heavy coat at their hotel and ride the tram straight to the door.
+That creates the usual winter-gig dilemma. Inside, a packed standing floor gets hot fast, while outside in the queue you need a proper coat. Many people solve it with layers and the cloakroom. Others leave the heavy coat at their hotel and come by train in a lighter jacket.
 
-The neighbourhood is mostly residential, and the lit stretch of Schönhauser Allee is where the evening goes on after the show.
+After the show, the bars of Friedrichshain and, over the bridge, of Kreuzberg are within walking distance.
