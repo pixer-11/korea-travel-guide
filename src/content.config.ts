@@ -130,6 +130,9 @@ const posts = defineCollection({
         lat: z.number().optional(),
         lng: z.number().optional(),
         phone: z.string().optional(),
+        // The phone is absent ON PURPOSE, and this is why (an Italian mobile filed
+        // under a Shanghai restaurant, 2026-12-28); backfill-place-details leaves it.
+        phoneOmitted: z.string().optional(),
         openingHours: z.array(z.string()).optional(),
         // Hours are absent ON PURPOSE — Google filed a different entity's
         // schedule under this place (Bromo, 2026-08-14: the park office's

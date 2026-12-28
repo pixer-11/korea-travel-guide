@@ -1,11 +1,19 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { orderCandidates } from './backfill-place-details.mjs';
+import { orderCandidates, hasPhoneAnswer } from './backfill-place-details.mjs';
 
 // orderCandidates powers the default (no --slugs) run: itinerary stops/rain-
 // swaps should be processed before the daily --limit cap reaches them, since
 // they're what the closed-day warning chips depend on. Only order changes —
 // these tests assert the reordering itself, not any of the fetch/skip logic.
+
+test('hasPhoneAnswer: a number or a stated reason settles it, nothing else does', () => {
+  assert.equal(hasPhoneAnswer({ phone: '+86 21 0000 0000' }), true);
+  assert.equal(hasPhoneAnswer({ phoneOmitted: 'an Italian mobile under a Shanghai restaurant' }), true);
+  assert.equal(hasPhoneAnswer({ hoursOmitted: 'other schedule' }), false);
+  assert.equal(hasPhoneAnswer({}), false);
+  assert.equal(hasPhoneAnswer(null), false);
+});
 
 test('orderCandidates: a priority slug sorts ahead of an alphabetically-earlier non-priority slug', () => {
   const files = ['aaa-alpha.md', 'zzz-priority.md'];

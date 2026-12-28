@@ -62,6 +62,9 @@ const SLUGS = (() => {
 // YAML single-quote a scalar (only ' needs escaping, as '').
 const yq = (s) => `'${String(s).replace(/'/g, "''")}'`;
 
+/** Is the phone question settled: a number, or a reason why there is none? */
+export const hasPhoneAnswer = (place) => place?.phone != null || place?.phoneOmitted != null;
+
 // Pure ordering helper (unit-tested): moves any file whose slug is in
 // prioritySet to the front (sorted alphabetically within that group),
 // leaving everyone else in their existing relative order. An empty/missing
@@ -192,7 +195,8 @@ async function main() {
     // SECOND phone key. Duplicate mapping keys are fatal to js-yaml: four hours
     // later the fill/generate job died on that file and lost the night's posts.
     const parsedPlace = readFrontmatter(t)?.place ?? null;
-    const hasPhone = parsedPlace ? parsedPlace.phone != null : /^[ ]{2}phone:/m.test(placeBody);
+    // phoneOmitted: left out on purpose, with the reason (see hoursOmitted below).
+    const hasPhone = parsedPlace ? hasPhoneAnswer(parsedPlace) : /^[ ]{2}phone(Omitted)?:/m.test(placeBody);
     // hoursOmitted counts as having hours: it marks a post whose hours are
     // absent ON PURPOSE — Google filed a different entity's schedule under the
     // attraction (Bromo, 2026-08-14: the park office's weekday desk hours on a
@@ -351,7 +355,7 @@ async function main() {
         if (!id) continue;
         const prior = noDataLog[id];
         if (prior && (Date.now() - Date.parse(prior.at)) < NODATA_REST_DAYS * 864e5) continue;
-        if (!/^[ ]{2}phone:/m.test(block[1]) || !/^[ ]{2}(openingHours|hoursOmitted):/m.test(block[1])) n++;
+        if (!/^[ ]{2}phone(Omitted)?:/m.test(block[1]) || !/^[ ]{2}(openingHours|hoursOmitted):/m.test(block[1])) n++;
       } catch {}
     }
     return n;

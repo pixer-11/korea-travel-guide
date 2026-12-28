@@ -43,6 +43,7 @@ place:
   lat: 31.23271
   lng: 121.49161000000001
   priceLevel: 4
+  phoneOmitted: Google lists an Italian mobile number for this Shanghai restaurant (2026-12-28)
   openingHours:
     - 'Monday: 6:00 PM – 2:00 AM'
     - 'Tuesday: 6:00 PM – 2:00 AM'

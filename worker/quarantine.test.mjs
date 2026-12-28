@@ -5,6 +5,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import worker from './index.mjs';
+import { ROUNDUPS } from '../src/lib/roundups.mjs';
 
 const TABLE = { 'seoul-held-cafe': 'seoul', 'nowhere-held': '' };
 const env = {
@@ -62,6 +63,25 @@ test('a retired twin is off the table: its slashless URL reaches its own rule, G
     assert.equal(r.status, 301, method);
     assert.equal(new URL(r.headers.get('location')).pathname, '/posts/retired-twin/', method);
   }
+});
+
+test('a city list page that is no longer built goes to the city, every list in every language (12-28)', async () => {
+  const built = new Set(['/regions/mumbai/', '/ko/regions/mumbai/', '/ja/regions/mumbai/', '/es/regions/mumbai/', '/zh/regions/mumbai/', '/regions/mumbai/things-to-do/']);
+  const e4 = { ASSETS: { fetch: async (req) => (built.has(new URL(req.url).pathname) ? new Response('page') : new Response('', { status: 404 })) } };
+  const go = (p, method = 'GET') => worker.fetch(new Request(`https://wanderatlasguides.com${p}`, { method }), e4);
+  for (const key of Object.keys(ROUNDUPS)) {
+    for (const p of ['', '/ko', '/ja', '/es', '/zh']) {
+      if (`${p}/${key}` === '/things-to-do') continue; // that one is built
+      const r = await go(`${p}/regions/mumbai/${key}/?utm_source=ig`);
+      assert.equal(r.status, 302, `${p} ${key}`);
+      assert.equal(r.headers.get('location'), `https://wanderatlasguides.com${p}/regions/mumbai/?utm_source=ig`);
+    }
+  }
+  assert.equal((await go('/regions/mumbai/cafes')).status, 302, 'slashless');
+  assert.equal((await go('/ko/regions/mumbai/cafes/', 'HEAD')).status, 302, 'HEAD');
+  assert.equal((await go('/regions/mumbai/things-to-do/')).status, 200, 'a list that is built is served');
+  assert.equal((await go('/regions/nowhere/cafes/')).status, 404, 'no city page: still a 404');
+  assert.equal((await go('/regions/mumbai/museums/')).status, 404, 'not one of our lists');
 });
 
 test('live pages, unknown posts and other paths are untouched', async () => {

@@ -42,13 +42,14 @@ place:
   lng: 104.9302779
   phone: +855 93 575 157
   openingHours:
-    - 'Monday: 6:30 AM – 10:30 PM'
-    - 'Tuesday: 6:30 AM – 10:30 PM'
-    - 'Wednesday: 6:30 AM – 10:30 PM'
-    - 'Thursday: 6:30 AM – 10:30 PM'
-    - 'Friday: 6:30 AM – 10:30 PM'
-    - 'Saturday: 6:30 AM – 10:30 PM'
-    - 'Sunday: 6:30 AM – 10:30 PM'
+    - 'Monday: 6:30 – 10:00 AM, 11:30 AM – 2:30 PM, 6:00 – 10:30 PM'
+    - 'Tuesday: 6:30 – 10:00 AM, 11:30 AM – 2:30 PM, 6:00 – 10:30 PM'
+    - 'Wednesday: 6:30 – 10:00 AM, 11:30 AM – 2:30 PM, 6:00 – 10:30 PM'
+    - 'Thursday: 6:30 – 10:00 AM, 11:30 AM – 2:30 PM, 6:00 – 10:30 PM'
+    - 'Friday: 6:30 – 10:00 AM, 11:30 AM – 2:30 PM, 6:00 – 10:30 PM'
+    - 'Saturday: 6:30 – 10:00 AM, 11:30 AM – 2:30 PM, 6:00 – 10:30 PM'
+    - 'Sunday: 6:30 – 10:00 AM, 11:30 AM – 2:30 PM, 6:00 – 10:30 PM'
+  hoursSource: https://sombok.asia/contact/
 ---
 
 Sombok Restaurant in Phnom Penh specialises in modern Khmer fine dining. Its dinner set menu has featured a sour tomato soup with smoked duck and a stir-fried king prawn served with holy basil sauce.

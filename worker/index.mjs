@@ -568,6 +568,10 @@ async function quarantineTarget(env, request, slug) {
   }
 }
 
+// The list pages of a city. The last part is the keys of ROUNDUPS in
+// src/lib/roundups.mjs; quarantine.test.mjs fails when the two differ.
+const LIST_PAGE = /^(\/(?:ko|ja|es|zh))?\/regions\/([^/]+)\/(?:things-to-do|best-restaurants|cafes|hidden-gems)\/?$/;
+
 // ── router ───────────────────────────────────────────────────
 export default {
   async fetch(request, env, ctx) {
@@ -645,6 +649,19 @@ export default {
           const dest = new URL(to ? `${p}/regions/${to}/` : `${p}/`, url);
           dest.search = url.search;
           return Response.redirect(dest.toString(), 302);
+        }
+      }
+      // A city's list page ("cafés in Mumbai") is built only while the city has
+      // four guides for it (src/lib/roundups.mjs MIN_ITEMS). One held guide can
+      // take the list away in five languages, and one released guide brings it
+      // back (Mumbai and Taipei, 2026-12-28) — so 302 to the city, if it has a page.
+      const list = LIST_PAGE.exec(url.pathname);
+      if (list) {
+        const hub = new URL(`${list[1] || ''}/regions/${list[2]}/`, url);
+        const there = await env.ASSETS.fetch(new Request(hub.toString())).catch(() => null);
+        if (there?.status === 200) {
+          hub.search = url.search;
+          return Response.redirect(hub.toString(), 302);
         }
       }
       // HEAD as well: a link checker should see what a browser gets, and a retired
