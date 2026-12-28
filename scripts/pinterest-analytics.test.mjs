@@ -3,7 +3,7 @@
 //   node --test scripts/pinterest-analytics.test.mjs
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { extractSummary, summarize, weeklyRow } from './pinterest-analytics.mjs';
+import { addWeek, extractSummary, summarize, totalsByType, trialLines, weeklyRow } from './pinterest-analytics.mjs';
 
 test('요약 지표: all.summary_metrics 표준 모양', () => {
   const body = { all: { summary_metrics: { IMPRESSION: 120, SAVE: 3, PIN_CLICK: 9, OUTBOUND_CLICK: 2 } } };
@@ -61,6 +61,34 @@ test('주차 행: 표식이 없거나 못 찾으면 총계만 남는다 (없는 
   assert.equal(weeklyRow(rows, { end: '2026-10-19', firstSlug: 'missing' }).after, undefined);
   // The marker being the very first pin means there is no "before" to compare.
   assert.equal(weeklyRow(rows, { end: '2026-10-19', firstSlug: 'a' }).after, undefined);
+});
+
+// ── 2026-12-28: 종류별 합계와 새 장소 핀 시험 ─────────────────
+test('종류별 합계: 방문이 어느 종류에서 왔는지 보인다', () => {
+  const by = totalsByType([
+    { category: 'attraction', impressions: 10, saves: 1, outboundClicks: 1 },
+    { category: 'event', impressions: 3, saves: 0, outboundClicks: 0 },
+    { category: 'event', impressions: 4, saves: 0, outboundClicks: 0 },
+    { impressions: 1, saves: 0, outboundClicks: 0 },
+  ]);
+  assert.deepEqual(by.attraction, { pins: 1, impressions: 10, saves: 1, outboundClicks: 1 });
+  assert.deepEqual(by.event, { pins: 2, impressions: 7, saves: 0, outboundClicks: 0 });
+  assert.equal(by.unknown.pins, 1);
+});
+
+test('같은 날 두 번 재면 그 주를 두 번 세지 않는다', () => {
+  const weeks = addWeek(addWeek([{ at: '2026-12-21', pins: 1 }], { at: '2026-12-28', pins: 2 }), { at: '2026-12-28', pins: 3 });
+  assert.deepEqual(weeks, [{ at: '2026-12-21', pins: 1 }, { at: '2026-12-28', pins: 3 }]);
+  assert.equal(addWeek(Array.from({ length: 60 }, (_, i) => ({ at: String(i) })), { at: 'x' }).length, 52);
+});
+
+test('새 장소 핀 줄: 영어 종류 이름 없이, 멈춘 종류가 있을 때만 멈췄다고 말한다', () => {
+  const trial = { since: '2026-12-28', types: ['attraction', 'hidden-gem'] };
+  const week = { trial: { attraction: { pins: 40, impressions: 12, outboundClicks: 1 }, 'hidden-gem': { pins: 16, impressions: 0, outboundClicks: 0 } } };
+  assert.deepEqual(trialLines(trial, week), ['새로 단 장소 핀(12-28부터): 명소 40개 노출 12 · 방문 1 / 숨은 명소 16개 노출 0 · 방문 0']);
+  assert.match(trialLines(trial, week, ['hidden-gem'])[1], /멈춘 종류: 숨은 명소$/);
+  assert.deepEqual(trialLines(undefined, week), []);
+  assert.deepEqual(trialLines(trial, { trial: {} }), []);
 });
 
 // 2026-10-05: a 429 burst dropped 139 of 352 pins from the week's totals.

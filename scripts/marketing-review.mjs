@@ -105,7 +105,7 @@ async function main() {
     // newsletter, both of which had been live for over a month. A weekly
     // report that assigns finished work is worse than no report.
     channels: {
-      pinterest: 'LIVE since 2026-08-08 — auto-pins posting daily (ramping 2→8/day), weekly scorecard to Telegram Mondays',
+      pinterest: 'LIVE since 2026-08-08 — auto-pins posting daily, held at 8/day. Since 2026-12-28 new pins go only on place guides (attraction, hidden-gem); each type is judged by the weekly numbers on 2027-01-11 and stops by itself without response. Weekly scorecard to Telegram Mondays. Do not propose more pins or event pins before then',
       newsletter: 'LIVE since 2026-07-26 — MailerLite sending, welcome flow + itinerary lead magnet live since 08-02; subscriber growth is the open problem, not the plumbing',
       social: 'Instagram @wander_atlas_guides + Threads LIVE since 2026-08-27 — Threads daily, Instagram carousels Mon/Wed/Fri, all automated',
       seo: 'sitemap/hreflang/schema/llms.txt done; GSC weekly report live. THE bottleneck is backlinks — domain authority is the reason good pages sit on page 8',

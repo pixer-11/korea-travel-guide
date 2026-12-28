@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // ─────────────────────────────────────────────────────────────
 //  PINTEREST AUTO-PIN — turns published posts into vertical pins.
-//  For each not-yet-pinned post (newest first, capped per run):
+//  For each not-yet-pinned place guide (lib/pin-choice picks, capped per run):
 //   • composes a 1000×1500 vertical pin image with sharp
 //     (hero photo + bottom scrim + title + site branding)
 //   • finds/creates a per-country board ("Japan Travel Guide")
@@ -16,6 +16,7 @@
 // ─────────────────────────────────────────────────────────────
 import './lib/env.mjs';
 import { pinDescription } from './lib/pin-description.mjs';
+import { choosePins, stoppedTypes } from './lib/pin-choice.mjs';
 import { readFile, writeFile, readdir } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
@@ -24,12 +25,12 @@ import sharp from 'sharp';
 import { upright } from './lib/upright.mjs';
 import { getAccessToken } from './lib/pinterest-token.mjs';
 import { imageFetch } from './lib/image-fetch.mjs';
-import { dateKey } from './lib/date-key.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, '..');
 const POSTS_DIR = join(ROOT, 'src', 'content', 'posts');
 const STATE_FILE = join(ROOT, 'data', 'pinterest.json');
+const LEDGER_FILE = join(ROOT, 'data', 'pinterest-analytics.json');
 const SITE_URL = 'https://wanderatlasguides.com';
 // NOTE: the API sandbox (api-sandbox.pinterest.com) requires its own console-
 // generated token — our OAuth token 401s there, so there is no sandbox mode.
@@ -230,37 +231,25 @@ async function main() {
   const rampPerRun = everPinned < 14 ? 1 : everPinned < 40 ? 2 : everPinned < 80 ? 3 : 4;
   const perRun = process.env.PINS_PER_RUN ? PINS_PER_RUN : rampPerRun;
 
+  // Which types get new pins, and which of them the weekly numbers have ended
+  // (lib/pin-choice). Without the ledger the defaults hold and nothing is stopped.
+  let ledger = {};
+  try { ledger = JSON.parse(await readFile(LEDGER_FILE, 'utf8')); } catch {}
+  const trial = ledger.decision?.trial;
+  const stopped = stoppedTypes(trial, ledger.weeks, today);
+  if (stopped.length) console.log(`⏹  no response, no longer pinned: ${stopped.join(', ')}`);
+
   const files = (await readdir(POSTS_DIR)).filter((f) => f.endsWith('.md'));
-  const posts = [];
+  const unpinned = [];
   for (const f of files) {
     const slug = f.replace(/\.md$/, '');
     if (state.pinned[slug]) continue;
     try {
       const { data } = matter(await readFile(join(POSTS_DIR, f), 'utf8'));
-      if (!data.title || !data.heroImage?.url || data.draft) continue;
-      // Pinning a finished event sends people to something they can't attend.
-      if (data.eventEndDate && String(data.eventEndDate).slice(0, 10) < today) continue;
-      posts.push({ slug, ...data });
+      unpinned.push({ slug, ...data });
     } catch {}
   }
-  // Season-ahead boost (growth research B4, 2026-08-13): Pinterest search
-  // momentum builds MONTHS before an event — travel bloggers' measured wins
-  // came from pinning seasonal content a season early, and events are this
-  // site's impression engine (80% of GSC impressions). An event starting 30 to
-  // 150 days out jumps the queue; too soon (<30d) misses Pinterest's indexing
-  // lag, too far (>150d) outruns searcher intent. Everything else keeps
-  // newest-first, and the finished-event guard above still applies.
-  const seasonScore = (p) => {
-    const start = String(p.eventStartDate || '').slice(0, 10);
-    if (!start) return 0;
-    const days = (new Date(start) - new Date(today)) / 864e5;
-    return days >= 30 && days <= 150 ? 1 : 0;
-  };
-  // dateKey, not String(): gray-matter hands back a Date for the 118 posts whose
-  // pubDate is unquoted in YAML and a string for the other 1,290, so a bare
-  // String() compared "Sun Jul 26 2026 …" against "2026-08-01T…" and queued
-  // those 118 by the English name of their weekday (found 2026-09-07).
-  posts.sort((a, b) => seasonScore(b) - seasonScore(a) || dateKey(b.pubDate).localeCompare(dateKey(a.pubDate)));
+  const posts = choosePins(unpinned, { types: trial?.types, stopped, today });
 
   // One magnet pin per run takes the first slot while unpinned targets remain.
   state.magnetPinned = state.magnetPinned || {};
@@ -327,6 +316,8 @@ async function main() {
         }),
       });
       state.pinned[post.slug] = pin.id;
+      // The day it was made, so the weekly numbers can tell new pins from old ones.
+      (state.pinnedAt ??= {})[post.slug] = today;
       done++;
       console.log(`  ✅ ${post.slug} → pin ${pin.id}`);
     } catch (err) {
@@ -347,6 +338,8 @@ async function main() {
   console.log(`\n📦 ${done + magnetOk} pinned (${magnetOk} magnet) · ${failed} failed · ${total} total pins\n`);
   if (authFailed) console.log('PIN_AUTH_FAILED'); // workflow turns this into a Korean Telegram alert
   if (trialBlocked) console.log('PIN_TRIAL_BLOCKED');
+  // Every type has ended: the workflow stays quiet instead of reporting "0 pins" twice a day.
+  if (stopped.length && !posts.length && !magnetOk) console.log('PIN_ALL_STOPPED');
   console.log(`PIN_SUMMARY new=${done + magnetOk} total=${total}`);
 }
 

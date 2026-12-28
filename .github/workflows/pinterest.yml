@@ -94,6 +94,7 @@ jobs:
           echo "total=$(echo "$summary" | sed 's/.*total=\([0-9]*\).*/\1/')" >> "$GITHUB_OUTPUT"
           grep -q '^PIN_AUTH_FAILED' /tmp/pins.log && echo "auth_failed=true" >> "$GITHUB_OUTPUT" || true
           grep -q '^PIN_TRIAL_BLOCKED' /tmp/pins.log && echo "trial_blocked=true" >> "$GITHUB_OUTPUT" || true
+          grep -q '^PIN_ALL_STOPPED' /tmp/pins.log && echo "all_stopped=true" >> "$GITHUB_OUTPUT" || true
 
       - name: Commit pin state
         # `always()` because the refresh token ROTATES. pinterest-token.mjs saves
@@ -133,8 +134,10 @@ jobs:
             --data-urlencode chat_id="$TELEGRAM_CHAT_ID" \
             --data-urlencode "text=📌 핀터레스트 토큰이 만료되었거나 무효합니다. developers.pinterest.com에서 새 토큰을 발급해 GitHub Secrets(PINTEREST_ACCESS_TOKEN)를 갱신해 주세요." >/dev/null || true
 
+      # Quiet once every type has been stopped for lack of response: the weekly
+      # digest says so once, and "0 new pins" twice a day would say nothing.
       - name: Notify Telegram
-        if: always() && steps.gate.outputs.on == 'true' && steps.slot.outputs.served != 'true'
+        if: always() && steps.gate.outputs.on == 'true' && steps.slot.outputs.served != 'true' && steps.pins.outputs.all_stopped != 'true'
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}

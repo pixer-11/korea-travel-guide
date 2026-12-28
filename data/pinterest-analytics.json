@@ -10411,6 +10411,21 @@
    "2026-09-21: hook is a ladder now (quiet hours -> closed days -> uniform opening hours -> the guide quickAnswer). Coverage across the 1,475 queued posts: 93% (quiet 39, answer 29, hours 15, closed 11), up from 25%. Money amounts and perishable sentences are refused. The closing line now reads the guide body instead of promising a getting-there passage 40% of guides do not have.",
    "2026-09-21: re-measure moved 10-14 -> 10-19, four weeks after the wording that is actually live. Judge `after` (the cohort from florence-boboli-gardens on), not the totals: 241 pins carry the old wording and will drown the signal.",
    "Change (b), board consolidation, is STILL not done. Two wording changes in one month is already one experiment too many, and consolidating boards moves pins that are the only baseline we have. It waits for the 10-19 read."
-  ]
+  ],
+  "reMeasuredOn": "2026-12-28",
+  "reMeasuredKey": "overPinning",
+  "reMeasuredNote": "Late: neither the 10-19 re-measure nor the early-November keep-or-kill was written down when it was due. Read from this ledger on 12-28. Impressions per pin 2.69 (10-05) -> 1.78 (10-19) -> 0.62 (11-02) -> 0.23 (11-09) -> 0.04 (12-28) while pins went to 1005; saves 0 since 10-26, outbound clicks 0 since 11-02. That is overPinning as written: hold the rate. It is not only the mix. From 10-05 nine new pins in ten were events (the season boost had hundreds of candidates by then), and events never sent a visitor, but attraction pins that had 3.6 impressions each in the 30 days to 10-19 had none at all in the 30 days to 11-09. The whole account all but stopped being shown around 10-10. The cause is not known.",
+  "trial": {
+   "since": "2026-12-28",
+   "judgeOn": "2027-01-11",
+   "lastCall": "2027-02-08",
+   "types": [
+    "attraction",
+    "hidden-gem"
+   ],
+   "why": "Owner approved the 2026-12-28 revenue meeting: no more pins than today, new ones only on pages with a clear travel purpose, and no more of a type nobody responds to. All three pins that ever sent a visitor were attractions. Events, restaurants and trendy spots are paused, not judged: to bring one back, add it to types.",
+   "rule": "lib/pin-choice stoppedTypes, read on every run from judgeOn: a visit from any new pin keeps the type; no visit and under 1 impression a pin stops it; no visit but 1 impression a pin or more goes on, not past lastCall. A visitor who arrives later brings the type back.",
+   "expect": "Three pins in 1005 ever sent a visitor and the account is hardly shown, so a visit within two weeks is unlikely. The likely reading on 01-11 is a stop."
+  }
  }
 }

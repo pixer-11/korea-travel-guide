@@ -18,6 +18,7 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { getAccessToken } from './lib/pinterest-token.mjs';
 import { isTransientApiError, transientBackoffMs } from './lib/api-transient.mjs';
+import { stoppedTypes } from './lib/pin-choice.mjs';
 
 const API = process.env.PINTEREST_API_BASE || 'https://api.pinterest.com/v5';
 let TOKEN = process.env.PINTEREST_ACCESS_TOKEN;
@@ -99,6 +100,29 @@ export function weeklyRow(rows, { end, firstSlug } = {}) {
   return week;
 }
 
+/** The same totals per type of page. A total over 1,005 pins hid that every visit came from one type (2026-12-28). */
+export function totalsByType(rows) {
+  const by = {};
+  for (const r of rows) (by[r.category || 'unknown'] ??= []).push(r);
+  return Object.fromEntries(Object.entries(by).map(([type, xs]) => [type, totalsOf(xs)]));
+}
+
+/** One row a day: a second run on the same day replaces the first instead of counting the week twice. */
+export const addWeek = (weeks, week) => [...(weeks || []).filter((w) => w.at !== week.at), week].slice(-52);
+
+const TYPE_KO = { attraction: '명소', 'hidden-gem': '숨은 명소', restaurant: '맛집', trendy: '새로 뜨는 곳', event: '행사', itinerary: '여행 일정' };
+
+/** The two lines the owner needs about the new-pin trial: how the new pins do, and what has ended. */
+export function trialLines(trial, week, stopped = []) {
+  if (!trial || !week?.trial) return [];
+  const each = trial.types.map((t) => [TYPE_KO[t] || t, week.trial[t]]).filter(([, n]) => n);
+  if (!each.length) return [];
+  return [
+    `새로 단 장소 핀(${trial.since.slice(5)}부터): ${each.map(([ko, n]) => `${ko} ${n.pins}개 노출 ${n.impressions} · 방문 ${n.outboundClicks}`).join(' / ')}`,
+    ...(stopped.length ? [`⏹ 반응이 없어 새 핀을 멈춘 종류: ${stopped.map((t) => TYPE_KO[t] || t).join(', ')}`] : []),
+  ];
+}
+
 export function summarize(pins, { start, end } = {}) {
   const tot = (k) => pins.reduce((n, p) => n + (p[k] || 0), 0);
   const seen = pins.filter((p) => p.impressions > 0);
@@ -156,18 +180,24 @@ async function main() {
     };
   }
 
+  // Itinerary pins live in a list of their own and were never read back: 37 of
+  // them, on the pages closest to a booking (found 2026-12-28).
+  const itineraries = Object.entries(state.magnetPinned || {});
+  for (const [key] of itineraries) meta[key] = { category: 'itinerary' };
+
   const end = new Date().toISOString().slice(0, 10);
   const start = new Date(Date.now() - 30 * 864e5).toISOString().slice(0, 10);
   const rows = [];
   let failed = 0, firstShapeLogged = false;
-  for (const [slug, pinId] of pinned) {
+  for (const [slug, pinId] of [...pinned, ...itineraries]) {
     try {
       const body = await withRetry(() => api(`/pins/${pinId}/analytics?start_date=${start}&end_date=${end}&metric_types=${METRICS}&app_types=ALL`));
       if (!firstShapeLogged) {
         console.log(`shape keys: ${Object.keys(body).join(',')}`);
         firstShapeLogged = true;
       }
-      rows.push({ slug, pinId, ...(meta[slug] || {}), ...extractSummary(body) });
+      const made = state.pinnedAt?.[slug];
+      rows.push({ slug, pinId, ...(meta[slug] || {}), ...(made ? { made } : {}), ...extractSummary(body) });
     } catch (e) {
       if (e.status === 401 || e.status === 403) { console.log(`PIN_ANALYTICS_AUTH_FAILED ${e.message}`); return; }
       failed++;
@@ -184,10 +214,19 @@ async function main() {
   out.pins = rows;
   // attempted/failed ride along so a partial week can be told from a quiet one
   // when the series is read (2026-10-05: 139 of 352 pins went unmeasured).
-  out.weeks = [...(out.weeks || []), { ...weeklyRow(rows, { end, firstSlug: out.decision?.cohort?.firstSlug }), attempted: pinned.length, failed }].slice(-52);
+  // The week's own totals stay guides only, or the series would jump by the 37
+  // itinerary pins the day they were first counted; byType and attempted hold both.
+  const guides = rows.filter((r) => r.category !== 'itinerary');
+  const trial = out.decision?.trial;
+  const week = {
+    ...weeklyRow(guides, { end, firstSlug: out.decision?.cohort?.firstSlug }),
+    attempted: pinned.length + itineraries.length, failed, byType: totalsByType(rows),
+    ...(trial ? { trial: totalsByType(guides.filter((r) => r.made >= trial.since)) } : {}),
+  };
+  out.weeks = addWeek(out.weeks, week);
   await writeFile(OUT_FILE, JSON.stringify(out, null, 1) + '\n', 'utf8');
 
-  const digest = summarize(rows, { start, end });
+  const digest = [summarize(guides, { start, end }), ...trialLines(trial, week, stoppedTypes(trial, out.weeks, end))].join('\n');
   console.log(digest);
   if (failed) console.log(`조회 실패 ${failed}건 — 이번 주 합계에서 빠졌습니다(재시도 4회 뒤에도 실패)`);
   console.log(`PIN_ANALYTICS pins=${rows.length} impressions=${out.weeks.at(-1).impressions} clicks=${out.weeks.at(-1).outboundClicks} failed=${failed}`);
