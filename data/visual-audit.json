@@ -13176,6 +13176,12 @@
   "reason": "Beach scene, not Fukuoka venue interior/setting",
   "at": "2026-07-25T02:42:58.642Z"
  },
+ "fukuoka-mt-sarakura-observation-deck-hobashira-park\u0001https://fastly.4sqi.net/img/general/original/1974743_5KtgFIrWNF4vkK2D76oVlubK0oDvUmvztcpITfjTjvI.jpg": {
+  "slug": "fukuoka-mt-sarakura-observation-deck-hobashira-park",
+  "verdict": "MATCH",
+  "reason": "publish gate: Panoramic view from observation deck, matches venue purpose",
+  "at": "2026-12-28T07:26:57.324Z"
+ },
  "fukuoka-ohori-park\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Ohori_Park_%2830681292984%29.jpg/1920px-Ohori_Park_%2830681292984%29.jpg": {
   "slug": "fukuoka-ohori-park",
   "verdict": "MATCH",
@@ -29783,6 +29789,12 @@
   "verdict": "MATCH",
   "reason": "event publish gate: Concert stage with performer, matches event type",
   "at": "2026-10-12T00:07:24.830Z"
+ },
+ "mumbai-bandra-sea-view\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Bandra_sea_link.jpg/3840px-Bandra_sea_link.jpg": {
+  "slug": "mumbai-bandra-sea-view",
+  "verdict": "MATCH",
+  "reason": "publish gate: Sea link bridge and skyline view, representative of Bandra Sea View",
+  "at": "2026-12-28T07:26:57.255Z"
  },
  "mumbai-chhatrapati-shivaji-maharaj-vastu-sangrahalaya\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Mumbai_-_Chhatrapati_Shivaji_Maharaj_Vastu_Sangrahalaya.jpg/1920px-Mumbai_-_Chhatrapati_Shivaji_Maharaj_Vastu_Sangrahalaya.jpg": {
   "slug": "mumbai-chhatrapati-shivaji-maharaj-vastu-sangrahalaya",

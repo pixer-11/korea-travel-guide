@@ -3,7 +3,7 @@ Seoul, South Korea — 28 qualifying post(s), variants: 3, 5
   = Seoul 3d — unchanged, skipping
   = Seoul 5d — unchanged, skipping
 
-Tokyo, Japan — 24 qualifying post(s), variants: 3, 5
+Tokyo, Japan — 25 qualifying post(s), variants: 3, 5
   = Tokyo 3d — unchanged, skipping
   = Tokyo 5d — unchanged, skipping
 
@@ -29,7 +29,7 @@ Brighton, United Kingdom — 13 qualifying post(s), variants: 3
 Buenos Aires, Argentina — 14 qualifying post(s), variants: 3
   = Buenos Aires 3d — unchanged, skipping
 
-Busan, South Korea — 13 qualifying post(s), variants: 3
+Busan, South Korea — 14 qualifying post(s), variants: 3
   = Busan 3d — unchanged, skipping
 
 Cairo, Egypt — 12 qualifying post(s), variants: 3
@@ -58,20 +58,19 @@ Hiroshima, Japan — 12 qualifying post(s), variants: 3
 
 Ho Chi Minh City, Vietnam — 29 qualifying post(s), variants: 3, 5
   = Ho Chi Minh City 3d — unchanged, skipping
-VALIDATE-FAILED ho-chi-minh-city-5-days.md — the plan itself has 1 issue(s), nothing written and no text ordered:
-  • DAY-TOTAL-TOO-SHORT: ho-chi-minh-city-5-days.md — day 2 totals 178 min (floor 240)
+  · Ho Chi Minh City 5d — not enough to fill every day yet: DAY-TOTAL-TOO-SHORT: ho-chi-minh-city-5-days.md — day 2 totals 178 min (floor 240)
 
 Hobart, Australia — 12 qualifying post(s), variants: 3
   = Hobart 3d — unchanged, skipping
 
-Hong Kong, Hong Kong — 103 qualifying post(s), variants: 3, 5
+Hong Kong, Hong Kong — 107 qualifying post(s), variants: 3, 5
   = Hong Kong 3d — unchanged, skipping
   = Hong Kong 5d — unchanged, skipping
 
-Istanbul, Turkey — 12 qualifying post(s), variants: 3
+Istanbul, Turkey — 17 qualifying post(s), variants: 3
   = Istanbul 3d — unchanged, skipping
 
-Los Angeles, United States — 16 qualifying post(s), variants: 3
+Los Angeles, United States — 18 qualifying post(s), variants: 3
   = Los Angeles 3d — unchanged, skipping
 
 Macau, Macau — 57 qualifying post(s), variants: 3, 5
@@ -81,16 +80,16 @@ Macau, Macau — 57 qualifying post(s), variants: 3, 5
 New Orleans, United States — 17 qualifying post(s), variants: 3
   = New Orleans 3d — unchanged, skipping
 
-New York, United States — 17 qualifying post(s), variants: 3
+New York, United States — 18 qualifying post(s), variants: 3
   = New York 3d — unchanged, skipping
 
-Paris, France — 14 qualifying post(s), variants: 3
+Paris, France — 18 qualifying post(s), variants: 3
   = Paris 3d — unchanged, skipping
 
-Siem Reap, Cambodia — 16 qualifying post(s), variants: 3
+Siem Reap, Cambodia — 17 qualifying post(s), variants: 3
   = Siem Reap 3d — unchanged, skipping
 
-Singapore, Singapore — 84 qualifying post(s), variants: 3, 5
+Singapore, Singapore — 85 qualifying post(s), variants: 3, 5
   = Singapore 3d — unchanged, skipping
   = Singapore 5d — unchanged, skipping
 
@@ -105,10 +104,12 @@ SKIP new city "Abu Dhabi" — weekly new-city cap (2/7d) reached
 SKIP new city "Almaty" — weekly new-city cap (2/7d) reached
 SKIP new city "Glasgow" — weekly new-city cap (2/7d) reached
 SKIP new city "Kolkata" — weekly new-city cap (2/7d) reached
+SKIP new city "Kuala Lumpur" — weekly new-city cap (2/7d) reached
 SKIP new city "Kyoto" — weekly new-city cap (2/7d) reached
 SKIP new city "London" — weekly new-city cap (2/7d) reached
 SKIP new city "Luxor" — weekly new-city cap (2/7d) reached
 SKIP new city "Lyon" — weekly new-city cap (2/7d) reached
+SKIP new city "Milan" — weekly new-city cap (2/7d) reached
 SKIP new city "Montreal" — weekly new-city cap (2/7d) reached
 SKIP new city "Phuket" — weekly new-city cap (2/7d) reached
 SKIP new city "Quebec City" — weekly new-city cap (2/7d) reached
