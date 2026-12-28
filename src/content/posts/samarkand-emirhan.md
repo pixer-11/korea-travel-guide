@@ -30,6 +30,26 @@ heroImage:
     x: 50
     'y': 40
 updatedDate: '2026-12-27'
+place:
+  id: ChIJm2fuHpcZTT8R7Q-1OzGXdvc
+  name: Emirhan Restaurant
+  address: Махмуджанова 1/18 Самарканд Сиябский, 140100, Samarkand, Samarqand Region, Uzbekistan
+  rating: 4.7
+  userRatingsTotal: 6537
+  googleMapsUrl: https://maps.google.com/?cid=17831606012330971117&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 39.6561796
+  lng: 66.9746706
+  priceLevel: 2
+  phone: +998 88 891 60 00
+  openingHours:
+    - 'Monday: 11:00 AM – 11:00 PM'
+    - 'Tuesday: 11:00 AM – 11:00 PM'
+    - 'Wednesday: 11:00 AM – 11:00 PM'
+    - 'Thursday: 11:00 AM – 11:00 PM'
+    - 'Friday: 11:00 AM – 11:00 PM'
+    - 'Saturday: 11:00 AM – 11:00 PM'
+    - 'Sunday: 11:00 AM – 11:00 PM'
 ---
 
 EMIRHAN's open-air rooftop terrace overlooks the madrasas of Registan Square in Samarkand. The restaurant also has two floors of indoor dining. Musicians perform in the evenings.

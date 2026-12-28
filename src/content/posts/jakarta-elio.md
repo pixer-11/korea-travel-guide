@@ -30,6 +30,26 @@ heroImage:
     x: 50
     'y': 45
 updatedDate: '2026-12-27'
+place:
+  id: ChIJT4gszPbxaS4R0wv6dIw1M1g
+  name: Elio
+  address: Sentral Senayan II, Jl. Asia Afrika, RT.1/RW.3, Gelora, Tanah Abang, Central Jakarta City, Jakarta 10270, Indonesia
+  rating: 4.6
+  userRatingsTotal: 259
+  googleMapsUrl: https://maps.google.com/?cid=6355482376524139475&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: -6.2237852
+  lng: 106.7988436
+  priceLevel: 4
+  phone: +62 852-1801-2195
+  openingHours:
+    - 'Monday: 8:00 AM – 11:00 PM'
+    - 'Tuesday: 8:00 AM – 11:00 PM'
+    - 'Wednesday: 8:00 AM – 11:00 PM'
+    - 'Thursday: 8:00 AM – 11:00 PM'
+    - 'Friday: 7:00 AM – 12:00 AM'
+    - 'Saturday: 7:00 AM – 12:00 AM'
+    - 'Sunday: 7:00 AM – 12:00 AM'
 ---
 
 At Elio you can start with falafel and hummus, move on to a plate of lamb ribs and finish with a warm pancake cooked in cast iron. You can also make a meal of several mezze or choose a starter and a main course for yourself.

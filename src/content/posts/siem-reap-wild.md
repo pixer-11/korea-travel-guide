@@ -30,6 +30,26 @@ heroImage:
     x: 85
     'y': 45
 updatedDate: '2026-12-27'
+place:
+  id: ChIJl-e-uq0XEDERCyIgThg6UIk
+  name: WILD Siem Reap
+  address: Wat Damnak, Aleah Road, ក្រុងសៀមរាប 17000, Cambodia
+  rating: 4.9
+  userRatingsTotal: 2340
+  googleMapsUrl: https://maps.google.com/?cid=9894472257397334539&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 13.3515812
+  lng: 103.85462199999999
+  priceLevel: 1
+  phone: +855 99 360 579
+  openingHours:
+    - 'Monday: 11:00 AM – 10:30 PM'
+    - 'Tuesday: 11:00 AM – 10:30 PM'
+    - 'Wednesday: 11:00 AM – 10:30 PM'
+    - 'Thursday: 11:00 AM – 10:30 PM'
+    - 'Friday: 11:00 AM – 10:30 PM'
+    - 'Saturday: 11:00 AM – 10:30 PM'
+    - 'Sunday: 11:00 AM – 10:30 PM'
 ---
 
 At Wild, a Cambodian salad and a dish of aubergine cooked with meat can arrive at the table in much the same shape. Both are fillings for spring rolls, the dish around which Lorraine and Renaud built their restaurant and cocktail bar. They opened the first Wild in Siem Reap in 2018 and a second in Phnom Penh in 2022.

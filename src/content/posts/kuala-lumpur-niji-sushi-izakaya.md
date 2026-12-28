@@ -23,6 +23,25 @@ faq:
 aiGenerated: true
 photoless: true
 updatedDate: '2026-12-27'
+place:
+  id: ChIJ_Tu5ig43zDEROZUlb7LOYM8
+  name: NIJI Sushi Izakaya
+  address: 21, Jln Mesui, Bukit Bintang, 50200 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia
+  rating: 4.7
+  userRatingsTotal: 285
+  googleMapsUrl: https://maps.google.com/?cid=14943170829379540281&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 3.1486674999999997
+  lng: 101.7084908
+  phone: +60 3-2011 7366
+  openingHours:
+    - 'Monday: Closed'
+    - 'Tuesday: 5:00 – 11:00 PM'
+    - 'Wednesday: 5:00 – 11:00 PM'
+    - 'Thursday: 5:00 – 11:00 PM'
+    - 'Friday: 5:00 – 11:00 PM'
+    - 'Saturday: 5:00 – 11:00 PM'
+    - 'Sunday: 5:00 – 11:00 PM'
 ---
 
 NIJI Sushi Izakaya serves premium sushi in the relaxed setting of a Japanese izakaya. Alongside the sushi and sashimi sets, the opening menu featured Japanese home-style cooking. The Sun describes the menu as designed for sharing, with sushi, maki rolls, side dishes and drinks.

@@ -30,6 +30,26 @@ heroImage:
     x: 50
     'y': 55
 updatedDate: '2026-12-27'
+place:
+  id: ChIJd-G2HwDJ5zsRTrJrA_ESL6U
+  name: Mokai Cafe Pali Hill
+  address: 600 hill crest Building Ground floor Ambedkar Rd, Pali Mala Rd, near Arvind store, Bandra West, Mumbai, Maharashtra 400050, India
+  rating: 4.3
+  userRatingsTotal: 2031
+  googleMapsUrl: https://maps.google.com/?cid=11902753166517318222&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 19.0633484
+  lng: 72.8295262
+  priceLevel: 3
+  phone: +91 98209 83607
+  openingHours:
+    - 'Monday: 8:00 AM – 11:30 PM'
+    - 'Tuesday: 8:00 AM – 11:30 PM'
+    - 'Wednesday: 8:00 AM – 11:30 PM'
+    - 'Thursday: 8:00 AM – 11:30 PM'
+    - 'Friday: 8:00 AM – 11:30 PM'
+    - 'Saturday: 8:00 AM – 11:30 PM'
+    - 'Sunday: 8:00 AM – 11:30 PM'
 ---
 
 Founder Karreena Bulchandani envisioned Mokai as a relaxed café serving Asian-inspired comfort food. The original café opened in 2024. On 19 March 2026, Mokai reopened as Mokai 2.0 after moving from Chapel Road to Pali Hill in Mumbai. The two-storey café serves speciality coffee, matcha and an all-day food menu.

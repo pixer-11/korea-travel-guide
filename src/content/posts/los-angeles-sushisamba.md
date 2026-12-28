@@ -30,6 +30,26 @@ heroImage:
     x: 45
     'y': 25
 updatedDate: '2026-12-27'
+place:
+  id: ChIJqVYNKQC_woARJYTclb06csI
+  name: SUSHISAMBA Los Angeles
+  address: 639 N La Peer Dr, West Hollywood, CA 90069, USA
+  rating: 4.4
+  userRatingsTotal: 427
+  googleMapsUrl: https://maps.google.com/?cid=14011325976640521253&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 34.0819353
+  lng: -118.38675389999997
+  priceLevel: 4
+  phone: +1 213-444-0424
+  openingHours:
+    - 'Monday: 4:00 PM – 12:00 AM'
+    - 'Tuesday: 4:00 PM – 12:00 AM'
+    - 'Wednesday: 12:00 PM – 12:00 AM'
+    - 'Thursday: 12:00 PM – 12:00 AM'
+    - 'Friday: 12:00 PM – 1:00 AM'
+    - 'Saturday: 12:00 PM – 1:00 AM'
+    - 'Sunday: 12:00 PM – 12:00 AM'
 ---
 
 The main dining room at SushiSamba sits a little below the rest of the rooftop. It occupies what used to be a swimming pool, with a retractable roof overhead and views across the Hollywood Hills and Beverly Hills.

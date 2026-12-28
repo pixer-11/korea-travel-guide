@@ -30,6 +30,25 @@ heroImage:
     x: 45
     'y': 45
 updatedDate: '2026-12-27'
+place:
+  id: ChIJ7-ZZXQAFdkgRSTL7vNlRbzs
+  name: Impala
+  address: 13-14 Dean St, London W1D 3RS, UK
+  rating: 4.6
+  userRatingsTotal: 409
+  googleMapsUrl: https://maps.google.com/?cid=4282731766272963145&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 51.5147517
+  lng: -0.1331213
+  priceLevel: 4
+  openingHours:
+    - 'Monday: 12:00 – 2:30 PM, 5:00 – 10:30 PM'
+    - 'Tuesday: 12:00 – 2:30 PM, 5:00 – 10:30 PM'
+    - 'Wednesday: 12:00 – 2:30 PM, 5:00 – 10:30 PM'
+    - 'Thursday: 12:00 – 2:30 PM, 5:00 – 10:30 PM'
+    - 'Friday: 12:00 – 2:30 PM, 5:00 – 10:30 PM'
+    - 'Saturday: 12:00 – 2:30 PM, 5:00 – 10:30 PM'
+    - 'Sunday: 12:00 – 2:30 PM, 5:00 – 9:00 PM'
 ---
 
 Impala cooks over two kinds of fire. A charcoal grill stands in the middle of the dining room, and the kitchen also has a separate wood-fired oven.

@@ -32,6 +32,25 @@ heroImage:
     x: 50
     'y': 45
 updatedDate: '2026-12-27'
+place:
+  id: ChIJ4cmBm-yKrjgRO2lp837XxFA
+  name: Restaurant Caravan
+  address: Abdulla Kaxxar ko'chasi 22, Тоshkent, Toshkent, Uzbekistan
+  rating: 4.4
+  userRatingsTotal: 1383
+  googleMapsUrl: https://maps.google.com/?cid=5820013558719146299&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 41.2851722
+  lng: 69.2575792
+  phone: +998 78 150 66 06
+  openingHours:
+    - 'Monday: 11:00 AM – 2:00 AM'
+    - 'Tuesday: 11:00 AM – 2:00 AM'
+    - 'Wednesday: 11:00 AM – 2:00 AM'
+    - 'Thursday: 11:00 AM – 2:00 AM'
+    - 'Friday: 11:00 AM – 2:00 AM'
+    - 'Saturday: 11:00 AM – 2:00 AM'
+    - 'Sunday: 11:00 AM – 2:00 AM'
 ---
 
 Restaurant Caravan serves Uzbek food in a former private house in Tashkent. The restaurant describes its speciality as refined Uzbek cooking, a tradition it dates to 1999.

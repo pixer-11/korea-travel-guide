@@ -30,6 +30,26 @@ heroImage:
     x: 51
     'y': 50
 updatedDate: '2026-12-27'
+place:
+  id: ChIJtxEtPwCBhYARjixit0xj2Ws
+  name: The Happy Crane
+  address: 451 Gough St, San Francisco, CA 94102, USA
+  rating: 4.4
+  userRatingsTotal: 189
+  googleMapsUrl: https://maps.google.com/?cid=7771351813149830286&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 37.7774909
+  lng: -122.42330030000001
+  priceLevel: 4
+  phone: +1 415-610-1823
+  openingHours:
+    - 'Monday: Closed'
+    - 'Tuesday: 5:00 – 9:00 PM'
+    - 'Wednesday: 5:00 – 9:00 PM'
+    - 'Thursday: 5:00 – 9:00 PM'
+    - 'Friday: 5:00 – 9:00 PM'
+    - 'Saturday: 5:00 – 9:00 PM'
+    - 'Sunday: Closed'
 ---
 
 Chef-owner James Yeun Leong Parry previously worked at Bo Innovation in Hong Kong and Benu in San Francisco. In April 2026, Condé Nast Traveler's Omar Mamoon recommended The Happy Crane's crispy-skinned quail. It takes five days to prepare and draws on Cantonese roast duck.

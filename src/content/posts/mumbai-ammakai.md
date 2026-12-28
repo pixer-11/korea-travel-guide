@@ -30,6 +30,27 @@ heroImage:
     x: 50
     'y': 45
 updatedDate: '2026-12-27'
+place:
+  id: ChIJ_yAXVLHJ5zsRFB1UuQxmeP8
+  name: Bastian Ammakai
+  address: Kamal Building, B/1, Link Rd, Khar, Bandra West, Mumbai, Maharashtra 400050, India
+  rating: 3.8
+  userRatingsTotal: 243
+  googleMapsUrl: https://maps.google.com/?cid=18408575681711840532&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 19.0633767
+  lng: 72.83508189999999
+  phone: +91 70450 83714
+  openingHours:
+    - 'Monday: 9:00 AM – 1:00 AM'
+    - 'Tuesday: 9:00 AM – 1:00 AM'
+    - 'Wednesday: 9:00 AM – 1:00 AM'
+    - 'Thursday: 9:00 AM – 1:00 AM'
+    - 'Friday: 9:00 AM – 1:00 AM'
+    - 'Saturday: 9:00 AM – 1:00 AM'
+    - 'Sunday: 9:00 AM – 1:00 AM'
+draft: true
+heldReason: rating
 ---
 
 Bastian Hospitality opened Ammakai on 19 December 2025 in the premises of the original Bastian Bandra. For its menu of Mangalorean home cooking, chefs from southern India travelled to villages around Mangaluru to learn recipes directly from home cooks.

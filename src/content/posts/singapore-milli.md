@@ -31,6 +31,26 @@ faq:
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-27'
+place:
+  id: ChIJxya3-NoZ2jERtkMmQMYAzCM
+  name: Milli
+  address: '1 St Andrew''s Rd, #05-02, #06-01 National Gallery Singapore, Singapore 178957'
+  rating: 4.8
+  userRatingsTotal: 975
+  googleMapsUrl: https://maps.google.com/?cid=2579437538056225718&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 1.2900372
+  lng: 103.8516134
+  priceLevel: 4
+  phone: +65 8242 7357
+  openingHours:
+    - 'Monday: 11:00 AM – 1:00 AM'
+    - 'Tuesday: 11:00 AM – 1:00 AM'
+    - 'Wednesday: 11:00 AM – 3:00 AM'
+    - 'Thursday: 11:00 AM – 3:00 AM'
+    - 'Friday: 11:00 AM – 3:00 AM'
+    - 'Saturday: 11:00 AM – 4:00 AM'
+    - 'Sunday: 11:00 AM – 1:00 AM'
 ---
 
 Chef LG Han, bartender Vijay Mudaliar and the team behind Bae's Cocktail Club joined forces at Milli, a restaurant, bar and club lounge serving contemporary Singaporean food and cocktails. It opened at the National Gallery Singapore on 31 May 2026.

@@ -31,6 +31,26 @@ heroImage:
     x: 45
     'y': 65
 updatedDate: '2026-12-27'
+place:
+  id: ChIJnW1tAwD_0YURtJJi-oDoi2Y
+  name: Bartola
+  address: Tabasco 189, Roma Nte., Cuauhtémoc, 06700 Ciudad de México, CDMX, Mexico
+  rating: 4.4
+  userRatingsTotal: 1079
+  googleMapsUrl: https://maps.google.com/?cid=7389255254285652660&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 19.4189161
+  lng: -99.1614889
+  priceLevel: 3
+  phone: +52 56 2600 0933
+  openingHours:
+    - 'Monday: 12:00 PM – 12:00 AM'
+    - 'Tuesday: 12:00 PM – 12:00 AM'
+    - 'Wednesday: 12:00 PM – 12:00 AM'
+    - 'Thursday: 12:00 PM – 12:00 AM'
+    - 'Friday: 9:00 AM – 12:00 AM'
+    - 'Saturday: 9:00 AM – 12:00 AM'
+    - 'Sunday: 9:00 AM – 10:00 PM'
 ---
 
 At Bartola, diners can watch the chefs at work in the open kitchen. In March 2026, Metro Noticias singled out the kitchen as part of the restaurant's appeal. The chicken parm gets its finishing touch in the dining room, right at your table.

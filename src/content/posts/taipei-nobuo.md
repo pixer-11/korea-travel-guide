@@ -30,6 +30,25 @@ heroImage:
     x: 50
     'y': 60
 updatedDate: '2026-12-27'
+place:
+  id: ChIJHXEjL_SpQjQRtPqWK5a_D1w
+  name: NOBUO
+  address: No. 8號, Tai'an St, Wenbei Village, Zhongzheng District, Taipei City, Taiwan 100022
+  rating: 4.5
+  userRatingsTotal: 345
+  googleMapsUrl: https://maps.google.com/?cid=6633731427837344436&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 25.039958799999997
+  lng: 121.5279626
+  priceLevel: 4
+  openingHours:
+    - 'Monday: Closed'
+    - 'Tuesday: Closed'
+    - 'Wednesday: 6:00 – 10:00 PM'
+    - 'Thursday: 12:00 – 2:30 PM, 6:00 – 10:00 PM'
+    - 'Friday: 12:00 – 2:30 PM, 6:00 – 10:00 PM'
+    - 'Saturday: 12:00 – 2:30 PM, 6:00 – 10:00 PM'
+    - 'Sunday: 12:00 – 2:30 PM, 6:00 – 10:00 PM'
 ---
 
 Chef Nobu Lee designed his French restaurant in Taipei around his idea of home. When Vogue Taiwan covered NOBUO’s opening in December 2023, it described a dining room with just 16 seats overlooking an open kitchen where guests could watch Lee cook.

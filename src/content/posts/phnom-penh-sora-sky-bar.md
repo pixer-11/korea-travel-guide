@@ -30,6 +30,26 @@ heroImage:
     x: 50
     'y': 55
 updatedDate: '2026-12-27'
+place:
+  id: ChIJzadboUNRCTERDhj1kx5tY2Q
+  name: Sora
+  address: Level 37, Vattanac Capital Tower, 66 Monivong Boulevard, Phnom Penh, Cambodia
+  addressSource: https://www.rosewoodhotels.com/en/phnom-penh/dining/sora
+  rating: 4.6
+  userRatingsTotal: 758
+  googleMapsUrl: https://maps.google.com/?cid=7233745404585908238&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 11.573427599999999
+  lng: 104.91849479999999
+  phone: +855 23 936 860
+  openingHours:
+    - 'Monday: 5:00 PM – 12:00 AM'
+    - 'Tuesday: 5:00 PM – 12:00 AM'
+    - 'Wednesday: 5:00 PM – 12:00 AM'
+    - 'Thursday: 5:00 PM – 12:00 AM'
+    - 'Friday: 5:00 PM – 12:00 AM'
+    - 'Saturday: 5:00 PM – 12:00 AM'
+    - 'Sunday: 5:00 PM – 12:00 AM'
 ---
 
 Sora Sky Bar is the rooftop cocktail bar at Rosewood Phnom Penh. Its outdoor terrace projects from the 37th floor of Vattanac Capital Tower. The indoor part of Sora houses a lounge and a library of whiskies.

@@ -30,6 +30,26 @@ heroImage:
     x: 55
     'y': 55
 updatedDate: '2026-12-27'
+place:
+  id: ChIJX97UMwBbwokRIFRlD1YzSRc
+  name: Lei
+  address: 15-17 Doyers St, New York, NY 10013, USA
+  rating: 4.6
+  userRatingsTotal: 193
+  googleMapsUrl: https://maps.google.com/?cid=1677928780890723360&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 40.714594999999996
+  lng: -73.998267
+  priceLevel: 4
+  openingHours:
+    - 'Monday: 5:00 – 11:00 PM'
+    - 'Tuesday: 5:00 – 11:00 PM'
+    - 'Wednesday: 5:00 – 11:00 PM'
+    - 'Thursday: 5:00 – 11:00 PM'
+    - 'Friday: 5:00 – 11:00 PM'
+    - 'Saturday: 5:00 – 11:00 PM'
+    - 'Sunday: 5:00 – 11:00 PM'
+  hoursSource: https://www.leiwine.nyc/contact
 ---
 
 Lei is a 28-seat wine bar at 15–17 Doyers Street in Manhattan's Chinatown. It opened on 6 June 2025. The street outside is a pedestrian-only lane that curves through Chinatown.

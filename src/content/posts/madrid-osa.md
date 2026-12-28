@@ -30,6 +30,19 @@ heroImage:
     x: 50
     y: 60
 updatedDate: '2026-12-27'
+place:
+  id: ChIJb8yyUbMpQg0RLtHW6aW7vR0
+  name: OSA
+  address: C. de la Ribera del Manzanares, 123, Moncloa - Aravaca, 28008 Madrid, Spain
+  rating: 4.7
+  userRatingsTotal: 273
+  googleMapsUrl: https://maps.google.com/?cid=2143075318965391662&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 40.428843
+  lng: -3.7328183000000004
+  priceLevel: 4
+  phone: +34 670 83 55 07
+  hoursOmitted: 'the restaurant publishes seating windows instead of opening hours: dinner Tuesday to Saturday 20:30-21:15, lunch Wednesday to Saturday 13:30-14:15 (osarestaurante.com)'
 ---
 
 OSA occupies a two-storey house at Calle de la Ribera del Manzanares 123 in Madrid's Colonia del Manzanares. Its winter 2026 menu offered two tasting menus and, on Thursdays, a separate cocido madrileño menu.

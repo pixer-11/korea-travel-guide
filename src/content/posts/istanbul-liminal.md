@@ -30,6 +30,25 @@ heroImage:
     x: 50
     'y': 45
 updatedDate: '2026-12-27'
+place:
+  id: ChIJez3lDJTHyhQRCxpk7R0FfZQ
+  name: Liminal
+  address: Suadiye, Kazım Özalp Sk. No:60/C, 34740 Kadıköy/İstanbul, Türkiye
+  rating: 4.9
+  userRatingsTotal: 902
+  googleMapsUrl: https://maps.google.com/?cid=10699713915797117451&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 40.9595084
+  lng: 29.073015699999996
+  phone: +90 532 405 24 22
+  openingHours:
+    - 'Monday: 4:00 PM – 1:00 AM'
+    - 'Tuesday: 4:00 PM – 1:00 AM'
+    - 'Wednesday: 4:00 PM – 1:00 AM'
+    - 'Thursday: 4:00 PM – 1:00 AM'
+    - 'Friday: 3:00 PM – 2:00 AM'
+    - 'Saturday: 3:00 PM – 2:00 AM'
+    - 'Sunday: 3:00 PM – 1:00 AM'
 ---
 
 Everyone on Liminal's service team is a bartender. You can talk directly to the person making your cocktail about the flavours you like or the ingredients in a particular drink.

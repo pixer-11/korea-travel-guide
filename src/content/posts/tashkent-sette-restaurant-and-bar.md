@@ -30,6 +30,26 @@ heroImage:
     x: 35
     'y': 55
 updatedDate: '2026-12-27'
+place:
+  id: ChIJzRYT0i-LrjgReIOoXv23O90
+  name: Sette Restaurant & Bar
+  address: Navoiy shoh ko'chasi 1, 100017, Тоshkent, Toshkent, Uzbekistan
+  rating: 4.6
+  userRatingsTotal: 117
+  googleMapsUrl: https://maps.google.com/?cid=15941537604850713464&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 41.316534999999995
+  lng: 69.277012
+  phone: +998 71 207 13 71
+  openingHours:
+    - 'Monday: 6:00 – 11:00 PM'
+    - 'Tuesday: 6:00 – 11:00 PM'
+    - 'Wednesday: 6:00 – 11:00 PM'
+    - 'Thursday: 6:00 – 11:00 PM'
+    - 'Friday: 6:00 – 11:00 PM'
+    - 'Saturday: 6:00 – 11:00 PM'
+    - 'Sunday: 6:00 – 11:00 PM'
+  hoursSource: https://www.hyatt.com/hyatt-regency/en-US/tasrt-hyatt-regency-tashkent/dining
 ---
 
 Sette is Italian for seven, and the name tells you the floor. The restaurant is on the rooftop of the Hyatt Regency Tashkent, with an outdoor terrace and a wide view over the city. It opens in the evening, so plan it for dinner or drinks rather than lunch.

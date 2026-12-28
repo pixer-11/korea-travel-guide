@@ -30,6 +30,24 @@ heroImage:
     x: 50
     'y': 60
 updatedDate: '2026-12-27'
+place:
+  id: ChIJK1MGJ8YZ2jERHdsEQPtyh_k
+  name: Hi Stranger
+  address: 27 Neil Rd, Singapore 088817
+  rating: 4.8
+  userRatingsTotal: 125
+  googleMapsUrl: https://maps.google.com/?cid=17980466460736412445&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 1.2799451
+  lng: 103.8432631
+  openingHours:
+    - 'Monday: Closed'
+    - 'Tuesday: 6:00 – 11:30 PM'
+    - 'Wednesday: 6:00 – 11:30 PM'
+    - 'Thursday: 6:00 – 11:30 PM'
+    - 'Friday: 6:00 – 11:30 PM'
+    - 'Saturday: 6:00 – 11:30 PM'
+    - 'Sunday: Closed'
 ---
 
 Bastien Renard and Roomi Luo founded Hi Stranger as a modular cocktail bar. They plan to change the look of the room with each successive menu, so the volcanic imagery belongs to the opening collection. The bar opened on Neil Road in May 2026 with a room lit in warm amber and images inspired by flowing lava.

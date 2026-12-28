@@ -30,6 +30,20 @@ heroImage:
     x: 45
     'y': 45
 updatedDate: '2026-12-27'
+place:
+  id: ChIJI1OjUNnR5zsRw2LD_K912v0
+  name: Flint
+  address: Ground Floor, No. 2, Gate, NCPA Marg, Nariman Point, Mumbai, Maharashtra 400021, India
+  rating: 4.3
+  userRatingsTotal: 81
+  googleMapsUrl: https://maps.google.com/?cid=18292062235239080643&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: CLOSED_TEMPORARILY
+  lat: 18.925639999999998
+  lng: 72.81933599999999
+  priceLevel: 4
+  phone: +91 88288 68555
+draft: true
+heldReason: closed
 ---
 
 At Flint, even the fruit gets a turn on the grill. In June 2026, Time Out described a salad of thick, sweet pieces of papaya charred on the outside and served with burrata that had also been put to the flame. Chefs Rahul Akerkar and Jaydeep Mukherjee developed the café at Mumbai’s NCPA for Aditya Birla New Age Hospitality.

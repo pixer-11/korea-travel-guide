@@ -30,6 +30,27 @@ heroImage:
     x: 50
     'y': 50
 updatedDate: '2026-12-27'
+place:
+  id: ChIJVbqeWwAZ2jERIcSS6g03Dt8
+  name: MOZmoji
+  address: '252 South Bridge Road, #02-01, Singapore 058801'
+  addressSource: https://danielfooddiary.com/2026/05/07/mozmoji/
+  rating: 4.4
+  userRatingsTotal: 71
+  googleMapsUrl: https://maps.google.com/?cid=16072844653041468449&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 1.2823227
+  lng: 103.845047
+  priceLevel: 2
+  phone: +65 8930 1779
+  openingHours:
+    - 'Monday: Closed'
+    - 'Tuesday: 11:00 AM – 7:00 PM'
+    - 'Wednesday: 11:00 AM – 7:00 PM'
+    - 'Thursday: 11:00 AM – 7:00 PM'
+    - 'Friday: 11:00 AM – 7:00 PM'
+    - 'Saturday: 10:00 AM – 7:00 PM'
+    - 'Sunday: 10:00 AM – 7:00 PM'
 ---
 
 At Mozmoji, you can choose the cup for your coffee and the ceramic dish for your cake. Owner Olivia Zhang took up pottery in Jingdezhen, and her Singapore café doubles as a shop selling work by ceramic artists from China.

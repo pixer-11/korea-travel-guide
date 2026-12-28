@@ -23,6 +23,26 @@ faq:
 aiGenerated: true
 photoless: true
 updatedDate: '2026-12-27'
+place:
+  id: ChIJxy2DKwChfDUR3_pO9aLOM14
+  name: Chipotle Gangnam
+  address: 423 Gangnam-daero, Seocho District, Seoul, South Korea
+  rating: 4.1
+  userRatingsTotal: 59
+  googleMapsUrl: https://maps.google.com/?cid=6787996262673087199&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 37.5002511
+  lng: 127.0258605
+  priceLevel: 2
+  phone: +82 2-3478-5009
+  openingHours:
+    - 'Monday: 10:30 AM – 10:00 PM'
+    - 'Tuesday: 10:30 AM – 10:00 PM'
+    - 'Wednesday: 10:30 AM – 10:00 PM'
+    - 'Thursday: 10:30 AM – 10:00 PM'
+    - 'Friday: 10:30 AM – 10:00 PM'
+    - 'Saturday: 10:30 AM – 10:00 PM'
+    - 'Sunday: 10:30 AM – 10:00 PM'
 ---
 
 A few steps from Exit 10 of Gangnam Station is the restaurant where Chipotle Mexican Grill made its Asian debut on 2 September 2026. Despite the Gangnam name, Chipotle Gangnam is in Seoul's Seocho-gu, across the district boundary from Gangnam-gu.

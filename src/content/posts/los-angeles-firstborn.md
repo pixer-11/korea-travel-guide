@@ -30,6 +30,26 @@ heroImage:
     x: 40
     'y': 35
 updatedDate: '2026-12-27'
+place:
+  id: ChIJSQ9xYQDHwoARz_yZdvIZ3k8
+  name: Firstborn
+  address: 978 N Broadway, Los Angeles, CA 90012, USA
+  rating: 4.3
+  userRatingsTotal: 139
+  googleMapsUrl: https://maps.google.com/?cid=5755065902988655823&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 34.066116199999996
+  lng: -118.23596
+  priceLevel: 4
+  phone: +1 213-537-0142
+  openingHours:
+    - 'Monday: Closed'
+    - 'Tuesday: Closed'
+    - 'Wednesday: 5:00 – 8:30 PM'
+    - 'Thursday: 5:00 – 8:30 PM'
+    - 'Friday: 5:00 – 9:00 PM'
+    - 'Saturday: 5:00 – 9:00 PM'
+    - 'Sunday: 5:00 – 8:30 PM'
 ---
 
 At Firstborn, two people can sit down to the same four-course dinner and eat different dishes all the way through to dessert. Chef-owner Anthony Wang draws on the Chinese food he ate growing up, his training in classical French cooking and the produce he finds in California.

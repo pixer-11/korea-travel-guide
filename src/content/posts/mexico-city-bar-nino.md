@@ -30,6 +30,26 @@ heroImage:
     x: 50
     'y': 50
 updatedDate: '2026-12-27'
+place:
+  id: ChIJhTK6MQD_0YURElYGtwM3apw
+  name: Bar Nino
+  address: Sinaloa 252, Roma Nte., Cuauhtémoc, 06700 Ciudad de México, CDMX, Mexico
+  rating: 4.3
+  userRatingsTotal: 141
+  googleMapsUrl: https://maps.google.com/?cid=11270881506543162898&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 19.4188497
+  lng: -99.17538830000001
+  priceLevel: 4
+  phone: +52 55 9246 2652
+  openingHours:
+    - 'Monday: 1:00 – 10:30 PM'
+    - 'Tuesday: 1:00 – 10:30 PM'
+    - 'Wednesday: 1:00 – 10:30 PM'
+    - 'Thursday: 1:00 – 10:30 PM'
+    - 'Friday: 1:00 – 10:30 PM'
+    - 'Saturday: 1:00 – 10:30 PM'
+    - 'Sunday: 1:00 – 8:30 PM'
 ---
 
 Bar Nino began serving customers without a name or an Instagram account. It’s an Italian restaurant on a Roma Norte corner, and by October 2026 Eater was strongly recommending a reservation.

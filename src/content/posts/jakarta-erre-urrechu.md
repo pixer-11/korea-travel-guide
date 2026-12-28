@@ -30,6 +30,25 @@ heroImage:
     x: 50
     'y': 50
 updatedDate: '2026-12-27'
+place:
+  id: ChIJ-3euTPjzaS4RJ8x5NT-A3Xw
+  name: ERRE & Urrechu Jakarta
+  address: Jl. H. R. Rasuna Said No.5 4, RT.5/RW.4, Kuningan Tim., Kecamatan Setiabudi, Jakarta, Daerah Khusus Ibukota Jakarta 12950, Indonesia
+  rating: 4.9
+  userRatingsTotal: 374
+  googleMapsUrl: https://maps.google.com/?cid=8997488639524588583&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: -6.2351344
+  lng: 106.8301903
+  priceLevel: 4
+  openingHours:
+    - 'Monday: 11:30 AM – 10:00 PM'
+    - 'Tuesday: 11:30 AM – 10:00 PM'
+    - 'Wednesday: 11:30 AM – 10:00 PM'
+    - 'Thursday: 11:30 AM – 10:00 PM'
+    - 'Friday: 11:30 AM – 10:00 PM'
+    - 'Saturday: 11:30 AM – 10:00 PM'
+    - 'Sunday: 11:00 AM – 10:00 PM'
 ---
 
 Erre means “to burn” in Basque. The restaurant takes the other half of its name from Íñigo Urrechu, the Basque chef who leads the ERRE & URRECHU concept. In Jakarta, the kitchen uses the grill for fish and vegetables as well as beef.

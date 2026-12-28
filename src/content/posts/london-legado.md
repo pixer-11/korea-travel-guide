@@ -30,6 +30,26 @@ heroImage:
     x: 45
     'y': 55
 updatedDate: '2026-12-27'
+place:
+  id: ChIJie6cOxsddkgRwMuFOl3itdI
+  name: Legado Restaurant
+  address: Unit 1C Montacute, Yards, London E1 6HU, UK
+  rating: 4.5
+  userRatingsTotal: 543
+  googleMapsUrl: https://maps.google.com/?cid=15183290608791178176&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 51.52442440000001
+  lng: -0.0783523
+  priceLevel: 4
+  phone: +44 20 3962 2700
+  openingHours:
+    - 'Monday: 5:30 – 10:00 PM'
+    - 'Tuesday: 12:00 – 2:30 PM, 5:30 – 10:00 PM'
+    - 'Wednesday: 12:00 – 2:30 PM, 5:30 – 10:00 PM'
+    - 'Thursday: 12:00 – 2:30 PM, 5:30 – 10:00 PM'
+    - 'Friday: 12:00 – 2:30 PM, 5:30 – 10:00 PM'
+    - 'Saturday: 12:00 – 2:30 PM, 5:30 – 10:00 PM'
+    - 'Sunday: 12:00 – 3:00 PM'
 ---
 
 At Legado in London's Shoreditch, chef Nieves Barragán Mohacho serves contemporary Spanish food in a warehouse dining room. The separate Legado Taberna combines a tapas and pintxos bar with a cocktail menu.

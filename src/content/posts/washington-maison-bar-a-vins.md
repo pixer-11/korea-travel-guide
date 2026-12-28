@@ -30,6 +30,25 @@ heroImage:
     x: 45
     'y': 55
 updatedDate: '2026-12-27'
+place:
+  id: ChIJUeAfBHq3t4kRfZyXt-9KQmE
+  name: Maison Bar À Vins
+  address: 1834 Columbia Rd NW, Washington, DC 20009, USA
+  rating: 4.3
+  userRatingsTotal: 111
+  googleMapsUrl: https://maps.google.com/?cid=7008246363579718781&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 38.9217101
+  lng: -77.0431487
+  priceLevel: 4
+  openingHours:
+    - 'Monday: Closed'
+    - 'Tuesday: Closed'
+    - 'Wednesday: 5:00 PM – 12:00 AM'
+    - 'Thursday: 5:00 PM – 12:00 AM'
+    - 'Friday: 5:00 PM – 1:00 AM'
+    - 'Saturday: 5:00 PM – 1:00 AM'
+    - 'Sunday: 5:00 PM – 12:00 AM'
 ---
 
 Maison Bar à Vins is a French-inspired wine bar and restaurant in Adams Morgan. Its menu was designed for both small plates to share over a glass of wine and a full dinner.

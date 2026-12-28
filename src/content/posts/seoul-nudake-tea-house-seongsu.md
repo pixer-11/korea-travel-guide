@@ -31,6 +31,26 @@ heroImage:
     x: 50
     'y': 45
 updatedDate: '2026-12-27'
+place:
+  id: ChIJ7z3R-OalfDURRMjtwAF3rdA
+  name: Nudake Teahouse
+  address: South Korea, Seoul, Seongdong-gu, Ttukseom-ro, 433 5층
+  rating: 4.7
+  userRatingsTotal: 52
+  googleMapsUrl: https://maps.google.com/?cid=15036805580275435588&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 37.5381263
+  lng: 127.05889780000001
+  phone: +82 70-5147-0772
+  openingHours:
+    - 'Monday: 12:00 – 9:00 PM'
+    - 'Tuesday: 12:00 – 9:00 PM'
+    - 'Wednesday: 12:00 – 9:00 PM'
+    - 'Thursday: 12:00 – 9:00 PM'
+    - 'Friday: 12:00 – 9:00 PM'
+    - 'Saturday: 12:00 – 9:00 PM'
+    - 'Sunday: 12:00 – 9:00 PM'
+  hoursSource: https://www.nudake.com/kr/en/store
 ---
 
 NUDAKE Tea House (Seongsu) specialises in scented teas and desserts designed to accompany them. NUDAKE describes a selection of 12 teas served in distinctive teapots. The brand belongs to IICOMBINED, the company behind the eyewear brand Gentle Monster and the fragrance brand Tamburins.

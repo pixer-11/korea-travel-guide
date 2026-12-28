@@ -30,6 +30,26 @@ heroImage:
     x: 45
     'y': 50
 updatedDate: '2026-12-27'
+place:
+  id: ChIJr_AKJ5gnQg0R_4bU_puxw7c
+  name: Restaurante Maché
+  address: C. de Atocha, 83, Centro, 28012 Madrid, Spain
+  rating: 4.5
+  userRatingsTotal: 151
+  googleMapsUrl: https://maps.google.com/?cid=13241622612952778495&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 40.4119597
+  lng: -3.6974657
+  priceLevel: 3
+  phone: +34 680 25 63 06
+  openingHours:
+    - 'Monday: 11:00 AM – 11:00 PM'
+    - 'Tuesday: 11:00 AM – 11:00 PM'
+    - 'Wednesday: 11:00 AM – 11:00 PM'
+    - 'Thursday: 11:00 AM – 11:00 PM'
+    - 'Friday: 11:00 AM – 11:00 PM'
+    - 'Saturday: 11:00 AM – 11:00 PM'
+    - 'Sunday: 11:00 AM – 11:00 PM'
 ---
 
 The room where you eat at Maché once served as a theatre and a gathering place for a union. Look up from the table and you'll see the historic stained glass made by Casa Maumejean.

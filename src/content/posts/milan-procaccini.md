@@ -30,6 +30,27 @@ heroImage:
     x: 50
     'y': 50
 updatedDate: '2026-12-27'
+place:
+  id: ChIJ-wcYPsPBhkcR-HLMSUocJdI
+  name: Ristorante Procaccini Milano
+  address: Via Giulio Cesare Procaccini, 33, 20154 Milano MI, Italy
+  rating: 4.4
+  userRatingsTotal: 251
+  googleMapsUrl: https://maps.google.com/?cid=15142540427494454008&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 45.4833607
+  lng: 9.1703839
+  priceLevel: 4
+  phone: +39 02 7709 1277
+  openingHours:
+    - 'Monday: 7:30 PM – 12:00 AM'
+    - 'Tuesday: 7:30 PM – 12:00 AM'
+    - 'Wednesday: 7:30 PM – 12:00 AM'
+    - 'Thursday: 7:30 PM – 12:00 AM'
+    - 'Friday: 7:30 PM – 12:00 AM'
+    - 'Saturday: 7:30 PM – 12:00 AM'
+    - 'Sunday: 7:30 PM – 12:00 AM'
+  hoursSource: https://procaccini.com/pages/contatti-procaccini-milano
 ---
 
 Chef and co-owner Emin Haziri opened Procaccini Milano with entrepreneur Paolo Marafioti in June 2024. The restaurant earned its first Michelin star in November 2025 and retained it in the 2027 Michelin Guide. There is live piano music every evening.

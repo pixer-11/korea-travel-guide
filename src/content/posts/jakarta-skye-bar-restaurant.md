@@ -30,6 +30,26 @@ heroImage:
     x: 50
     'y': 50
 updatedDate: '2026-12-27'
+place:
+  id: ChIJM-uT5yH0aS4RJb8FLs-zz4Y
+  name: SKYE Rooftop Dining & Lounge
+  address: BCA Tower Lt. 56, Jl. M.H. Thamrin No. 1, RT.001 / RW.005, Menteng, RT.1/RW.5, Menteng, Kec. Menteng, Kota Jakarta Pusat, Daerah Khusus Ibukota Jakarta 10350, Indonesia
+  rating: 4.6
+  userRatingsTotal: 7150
+  googleMapsUrl: https://maps.google.com/?cid=9714180623673179941&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: -6.196727999999999
+  lng: 106.822582
+  priceLevel: 4
+  phone: +62 878-9014-1994
+  openingHours:
+    - 'Monday: 5:00 PM – 1:00 AM'
+    - 'Tuesday: 5:00 PM – 1:00 AM'
+    - 'Wednesday: 5:00 PM – 1:00 AM'
+    - 'Thursday: 5:00 PM – 1:00 AM'
+    - 'Friday: 5:00 PM – 2:00 AM'
+    - 'Saturday: 5:00 PM – 2:00 AM'
+    - 'Sunday: 5:00 PM – 1:00 AM'
 ---
 
 SKYE Bar & Restaurant is a rooftop restaurant and lounge from Ismaya Group Lifestyle. From the 56th floor of Menara BCA, its connected indoor and outdoor spaces overlook the Jakarta skyline.

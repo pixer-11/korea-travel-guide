@@ -30,6 +30,26 @@ heroImage:
     x: 45
     'y': 45
 updatedDate: '2026-12-27'
+place:
+  id: ChIJmQOZTgC7woARN-0kvvPBCBw
+  name: Lielle
+  address: 9575 W Pico Blvd, Los Angeles, CA 90035, USA
+  rating: 4.6
+  userRatingsTotal: 81
+  googleMapsUrl: https://maps.google.com/?cid=2020077685486972215&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 34.05536440000001
+  lng: -118.39756709999999
+  priceLevel: 4
+  phone: +1 213-376-6574
+  openingHours:
+    - 'Monday: Closed'
+    - 'Tuesday: Closed'
+    - 'Wednesday: 5:30 – 9:00 PM'
+    - 'Thursday: 5:30 – 9:00 PM'
+    - 'Friday: 5:30 – 9:00 PM'
+    - 'Saturday: 5:30 – 9:00 PM'
+    - 'Sunday: 5:30 – 9:00 PM'
 ---
 
 A meal at Lielle might begin with bluefin tuna and persimmon and lead to a plate of elk with juniper. The four-course set menu takes its shape from the people who supply the restaurant, from local farmers and ranchers to artisan producers and winemakers.

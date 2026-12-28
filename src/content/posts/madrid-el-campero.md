@@ -30,6 +30,26 @@ heroImage:
     x: 50
     'y': 80
 updatedDate: '2026-12-27'
+place:
+  id: ChIJ_cnrsTspQg0RCARAAIRGwm0
+  name: Restaurante El Campero Madrid
+  address: Calle de Lagasca 148, Calle de María de Molina, 25, Chamartín, 28006 Madrid, Spain
+  rating: 4.2
+  userRatingsTotal: 545
+  googleMapsUrl: https://maps.google.com/?cid=7908961428369835016&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 40.4379518
+  lng: -3.6837292
+  priceLevel: 3
+  phone: +34 919 59 70 50
+  openingHours:
+    - 'Monday: 1:00 PM – 1:30 AM'
+    - 'Tuesday: 1:00 PM – 1:30 AM'
+    - 'Wednesday: 1:00 PM – 1:30 AM'
+    - 'Thursday: 1:00 PM – 1:30 AM'
+    - 'Friday: 1:00 PM – 2:00 AM'
+    - 'Saturday: 1:00 PM – 2:00 AM'
+    - 'Sunday: 1:00 PM – 1:30 AM'
 ---
 
 One of El Campero's classic stews is *atún de almadraba en tomate con yema frita*. In March 2026, El País described how the restaurant serves the wild bluefin tuna cooked in tomato sauce with a fried egg yolk.

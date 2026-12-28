@@ -30,6 +30,27 @@ heroImage:
     x: 62
     'y': 42
 updatedDate: '2026-12-27'
+place:
+  id: ChIJR7AiWMsFdkgRRYjsKu6-jPA
+  name: Oudh 1722
+  address: 66 Union St, London SE1 1TD, UK
+  rating: 4.7
+  userRatingsTotal: 430
+  googleMapsUrl: https://maps.google.com/?cid=17333438995973834821&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 51.5041191
+  lng: -0.0949719
+  priceLevel: 4
+  phone: +44 20 3179 1722
+  openingHours:
+    - 'Monday: 5:30 – 9:30 PM'
+    - 'Tuesday: 5:30 – 9:30 PM'
+    - 'Wednesday: 12:00 – 2:30 PM, 5:30 – 9:30 PM'
+    - 'Thursday: 12:00 – 2:30 PM, 5:30 – 9:30 PM'
+    - 'Friday: 12:00 – 2:30 PM, 5:30 – 9:30 PM'
+    - 'Saturday: 12:00 – 2:30 PM, 5:30 – 9:30 PM'
+    - 'Sunday: 12:00 – 5:00 PM'
+  hoursSource: https://www.oudh1722.com/
 ---
 
 Oxtail, sweet carrot and aged basmati rice went into the biryani at Oudh 1722 when Hot Dinners visited in May 2026. It's one of the dishes through which Aktar Islam interprets the Awadhi cooking of Lucknow at his first London restaurant, which opened on 1 May 2026.

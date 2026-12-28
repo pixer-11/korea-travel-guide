@@ -30,6 +30,28 @@ heroImage:
     x: 50
     'y': 45
 updatedDate: '2026-12-27'
+place:
+  id: ChIJRfVMb6urQjQRQzYeT3TZ7y4
+  name: AUFGLET Taipei
+  address: No. 53號, Section 1, Anhe Rd, Jianlun Village, Da’an District, Taipei City, Taiwan 106
+  rating: 3.9
+  userRatingsTotal: 345
+  googleMapsUrl: https://maps.google.com/?cid=3382160938745345603&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 25.0383796
+  lng: 121.55123770000002
+  priceLevel: 3
+  phone: +886 2 2775 5598
+  openingHours:
+    - 'Monday: 9:00 AM – 6:00 PM'
+    - 'Tuesday: 9:00 AM – 6:00 PM'
+    - 'Wednesday: 9:00 AM – 6:00 PM'
+    - 'Thursday: 9:00 AM – 6:00 PM'
+    - 'Friday: 9:00 AM – 10:00 PM'
+    - 'Saturday: 8:00 AM – 10:00 PM'
+    - 'Sunday: 8:00 AM – 10:00 PM'
+draft: true
+heldReason: rating
 ---
 
 AUFGLET’s November 2026 menu featured freshly baked croffles with fried chicken and maple syrup or with ice cream. Both were house specialities at the Seoul café’s first branch outside Korea, which opened in Taipei in March 2026.

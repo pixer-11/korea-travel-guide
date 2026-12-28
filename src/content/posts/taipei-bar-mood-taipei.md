@@ -30,6 +30,26 @@ heroImage:
     x: 50
     'y': 50
 updatedDate: '2026-12-27'
+place:
+  id: ChIJgbsg4tqrQjQRNTNaBAUYOfA
+  name: Bar Mood Taipei
+  address: No. 53號, Lane 160, Section 1, Dunhua S Rd, Guangwu Village, Da’an District, Taipei City, Taiwan 106
+  rating: 4.4
+  userRatingsTotal: 1859
+  googleMapsUrl: https://maps.google.com/?cid=17309893052602135349&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 25.043701
+  lng: 121.54663920000002
+  priceLevel: 3
+  phone: +886 905 773 621
+  openingHours:
+    - 'Monday: 6:00 PM – 1:00 AM'
+    - 'Tuesday: 6:00 PM – 1:00 AM'
+    - 'Wednesday: 6:00 PM – 1:00 AM'
+    - 'Thursday: 6:00 PM – 1:00 AM'
+    - 'Friday: 6:00 PM – 2:00 AM'
+    - 'Saturday: 6:00 PM – 2:00 AM'
+    - 'Sunday: 6:00 PM – 1:00 AM'
 ---
 
 Bartender Nick Wu founded Bar Mood Taipei with a bistro in mind, somewhere guests could order a meal alongside their cocktails. The bar opened in September 2017.

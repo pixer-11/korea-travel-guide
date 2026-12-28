@@ -30,6 +30,26 @@ heroImage:
     x: 50
     'y': 60
 updatedDate: '2026-12-27'
+place:
+  id: ChIJdUv-akbnAGARPLxjxHYxbB8
+  name: Bible Club Osaka
+  address: Japan, 〒542-0085 Osaka, Chuo Ward, Shinsaibashisuji, 2-chōme−1−１１ Benyondcool bldg B1F
+  rating: 4.6
+  userRatingsTotal: 800
+  googleMapsUrl: https://maps.google.com/?cid=2264239098831289404&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 34.6711563
+  lng: 135.5020254
+  priceLevel: 2
+  phone: +81 6-4708-1238
+  openingHours:
+    - 'Monday: 6:00 PM – 1:00 AM'
+    - 'Tuesday: 6:00 PM – 1:00 AM'
+    - 'Wednesday: 6:00 PM – 1:00 AM'
+    - 'Thursday: 6:00 PM – 1:00 AM'
+    - 'Friday: 6:00 PM – 1:00 AM'
+    - 'Saturday: 6:00 PM – 1:00 AM'
+    - 'Sunday: 6:00 PM – 1:00 AM'
 ---
 
 Some of the craftspeople who built Bible Club in Portland, Oregon, came to work on its sister bar in Osaka. When the Osaka bar opened on 18 June 2018, most of its furnishings and equipment were American antiques dating from around 1910.

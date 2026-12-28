@@ -30,6 +30,25 @@ heroImage:
     x: 50
     'y': 50
 updatedDate: '2026-12-27'
+place:
+  id: ChIJqZiIIKQZ2jERaJ9dTojL0KU
+  name: Hikiniku To Come (VivoCity)
+  address: '1 Habourfront Walk #01-102/103 (Lobby, F VivoCity, Singapore 098585'
+  rating: 4.7
+  userRatingsTotal: 93
+  googleMapsUrl: https://maps.google.com/?cid=11948273597704675176&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 1.2635250999999998
+  lng: 103.82293209999999
+  priceLevel: 2
+  openingHours:
+    - 'Monday: 11:00 AM – 10:00 PM'
+    - 'Tuesday: 11:00 AM – 10:00 PM'
+    - 'Wednesday: 11:00 AM – 10:00 PM'
+    - 'Thursday: 11:00 AM – 10:00 PM'
+    - 'Friday: 11:00 AM – 10:00 PM'
+    - 'Saturday: 11:00 AM – 10:00 PM'
+    - 'Sunday: 11:00 AM – 10:00 PM'
 ---
 
 At Hikiniku To Come, the cooks deliver three charcoal-grilled hamburg steaks to the individual grill in front of you, one at a time. Shohei Yamamoto founded the Japanese chain, which specialises in charcoal-grilled hamburg steak. Its Singapore restaurant opened in VivoCity in May 2026.

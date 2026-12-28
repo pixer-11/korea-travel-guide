@@ -30,6 +30,26 @@ heroImage:
     x: 50
     'y': 55
 updatedDate: '2026-12-27'
+place:
+  id: ChIJL37DpkNRCTERa_QyqMXyX_I
+  name: Iza Japanese Restaurant
+  address: Preah Monivong Boulevard, Vattanac Capital Tower, 66 Level 37, Phnom Penh 12202, Cambodia
+  rating: 4.4
+  userRatingsTotal: 309
+  googleMapsUrl: https://maps.google.com/?cid=17464944810710463595&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 11.5736191
+  lng: 104.9184056
+  priceLevel: 4
+  phone: +855 23 936 860
+  openingHours:
+    - 'Monday: 11:00 AM – 10:30 PM'
+    - 'Tuesday: 11:00 AM – 10:30 PM'
+    - 'Wednesday: 11:00 AM – 10:30 PM'
+    - 'Thursday: 11:00 AM – 10:30 PM'
+    - 'Friday: 11:00 AM – 10:30 PM'
+    - 'Saturday: 11:00 AM – 10:30 PM'
+    - 'Sunday: 11:00 AM – 10:30 PM'
 ---
 
 The centrepiece of Iza is an open kitchen with a charcoal fire and a row of seats at the counter. This Japanese izakaya at Rosewood Phnom Penh has three kitchens. Alongside the charcoal grill are a sushi and sashimi kitchen and a kitchen devoted to noodles.

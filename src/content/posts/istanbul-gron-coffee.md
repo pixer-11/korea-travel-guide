@@ -30,6 +30,25 @@ heroImage:
     x: 55
     'y': 40
 updatedDate: '2026-12-27'
+place:
+  id: ChIJfSRnKJPHyhQRmKik-yLPW9A
+  name: Grōn Coffee
+  address: Caddebostan, Beyaz Akasya Sk. No:4/A, 34728 Kadıköy/İstanbul, Türkiye
+  rating: 4.1
+  userRatingsTotal: 1685
+  googleMapsUrl: https://maps.google.com/?cid=15013821531927390360&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 40.967485499999995
+  lng: 29.065669299999996
+  priceLevel: 3
+  openingHours:
+    - 'Monday: 9:00 AM – 12:00 AM'
+    - 'Tuesday: 9:00 AM – 12:00 AM'
+    - 'Wednesday: 9:00 AM – 12:00 AM'
+    - 'Thursday: 9:00 AM – 12:00 AM'
+    - 'Friday: 9:00 AM – 12:00 AM'
+    - 'Saturday: 9:00 AM – 12:00 AM'
+    - 'Sunday: 9:00 AM – 12:00 AM'
 ---
 
 GRŌN Coffee opened in early 2019 with the motto “Fresh coffee, healthy food and good music”. It combines an espresso bar with a breakfast café in Caddebostan, away from the ferry terminal and market in central Kadıköy.

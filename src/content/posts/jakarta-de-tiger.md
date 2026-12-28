@@ -23,6 +23,26 @@ faq:
 aiGenerated: true
 photoless: true
 updatedDate: '2026-12-27'
+place:
+  id: ChIJ6SLd35sdai4RhvPeMqSEmb4
+  name: De Tiger Bar - a Far East Speakeasy
+  address: Jl. Kali Besar Barat No.27, RT.7/RW.3, Roa Malaka, Kec. Tambora, Jakarta, Daerah Khusus Ibukota Jakarta 11230, Indonesia
+  rating: 5
+  userRatingsTotal: 232
+  googleMapsUrl: https://maps.google.com/?cid=13734154379406013318&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: -6.1348313
+  lng: 106.8111084
+  phone: +62 811-8711-248
+  openingHours:
+    - 'Monday: 4:00 PM – 12:00 AM'
+    - 'Tuesday: 4:00 PM – 12:00 AM'
+    - 'Wednesday: 4:00 PM – 12:00 AM'
+    - 'Thursday: 4:00 PM – 12:00 AM'
+    - 'Friday: 4:00 PM – 1:00 AM'
+    - 'Saturday: 4:00 PM – 1:00 AM'
+    - 'Sunday: 4:00 PM – 12:00 AM'
+  hoursSource: https://tuguhotels.com/hotels/jakarta/dining/
 ---
 
 Merem, a one-eyed Javanese tiger, is central to the story of De Tiger, the Far East speakeasy at House of Tugu Jakarta in the Old Town. The bar also draws on Batavia’s trading history and the family heritage of House of Tugu. The hotel announced 26 June 2026 as the opening date for the bar, which occupies a building dating from the colonial era.

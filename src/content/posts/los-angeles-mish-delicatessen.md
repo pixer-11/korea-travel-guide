@@ -30,6 +30,26 @@ heroImage:
     x: 45
     'y': 65
 updatedDate: '2026-12-27'
+place:
+  id: ChIJl23DfnG5woARPo8unUPkxD0
+  name: Mish Delicatessen
+  address: 127 S La Brea Ave, Los Angeles, CA 90036, USA
+  rating: 4.3
+  userRatingsTotal: 186
+  googleMapsUrl: https://maps.google.com/?cid=4450933310799908670&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 34.0727025
+  lng: -118.3443402
+  priceLevel: 2
+  phone: +1 213-723-0723
+  openingHours:
+    - 'Monday: 8:00 AM – 5:00 PM'
+    - 'Tuesday: 8:00 AM – 5:00 PM'
+    - 'Wednesday: 8:00 AM – 5:00 PM'
+    - 'Thursday: 8:00 AM – 5:00 PM, 8:00 PM – 1:00 AM'
+    - 'Friday: 8:00 AM – 5:00 PM, 8:00 PM – 1:00 AM'
+    - 'Saturday: 8:00 AM – 5:00 PM, 8:00 PM – 1:00 AM'
+    - 'Sunday: 8:00 AM – 5:00 PM'
 ---
 
 Chef Eric Greenspan opened Mish Delicatessen in Beverly Grove on 2 June 2026. His business partner in the contemporary Jewish deli is restaurateur Bill Chait.

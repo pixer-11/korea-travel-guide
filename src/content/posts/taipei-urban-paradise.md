@@ -28,6 +28,26 @@ faq:
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-27'
+place:
+  id: ChIJnea3ei-rQjQRJJpRyMTUlEE
+  name: URBAN PARADISE
+  address: 110, Taiwan, Taipei City, Xinyi District, Xingya Village, Songgao Rd, 11號5樓
+  rating: 4.8
+  userRatingsTotal: 8344
+  googleMapsUrl: https://maps.google.com/?cid=4725635850657962532&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 25.0397197
+  lng: 121.5658739
+  priceLevel: 4
+  phone: +886 2 2758 8111
+  openingHours:
+    - 'Monday: 11:30 AM – 2:00 PM, 2:30 – 4:30 PM, 5:30 – 9:00 PM'
+    - 'Tuesday: 11:30 AM – 2:00 PM, 2:30 – 4:30 PM, 5:30 – 9:00 PM'
+    - 'Wednesday: 11:30 AM – 2:00 PM, 2:30 – 4:30 PM, 5:30 – 9:00 PM'
+    - 'Thursday: 11:30 AM – 2:00 PM, 2:30 – 4:30 PM, 5:30 – 9:00 PM'
+    - 'Friday: 11:30 AM – 2:00 PM, 2:30 – 4:30 PM, 5:30 – 9:00 PM'
+    - 'Saturday: 11:30 AM – 2:00 PM, 2:30 – 4:30 PM, 5:30 – 9:30 PM'
+    - 'Sunday: 11:30 AM – 2:00 PM, 2:30 – 4:30 PM, 5:30 – 9:30 PM'
 ---
 
 A theatre curtain hides the dining room as you arrive at URBAN PARADISE. Behind it, the 417-ping dining room seats 306 people. Its nine themed stations include a bar specialising in cocktails and craft beer. Taiwan’s 饗賓 restaurant group opened the Xinyi branch in Dream Plaza on 25 July 2025.

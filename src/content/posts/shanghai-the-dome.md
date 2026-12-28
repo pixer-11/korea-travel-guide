@@ -32,6 +32,25 @@ heroImage:
     x: 50
     'y': 30
 updatedDate: '2026-12-27'
+place:
+  id: ChIJxblfm1MBBDQRw2QaMVcNRAw
+  name: The Dome Shanghai
+  address: 5/f, 1 Yan An Dong Lu, Waitan, Huang Pu Qu, Shang Hai Shi, China, 200120
+  rating: 4.9
+  userRatingsTotal: 51
+  googleMapsUrl: https://maps.google.com/?cid=883846095008588995&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 31.23271
+  lng: 121.49161000000001
+  priceLevel: 4
+  openingHours:
+    - 'Monday: 6:00 PM – 2:00 AM'
+    - 'Tuesday: 6:00 PM – 2:00 AM'
+    - 'Wednesday: 6:00 PM – 2:00 AM'
+    - 'Thursday: 6:00 PM – 2:00 AM'
+    - 'Friday: 6:00 PM – 2:00 AM'
+    - 'Saturday: 6:00 PM – 2:00 AM'
+    - 'Sunday: 6:00 PM – 2:00 AM'
 ---
 
 At The Dome on Shanghai's Bund, you can leave the choice of seasonal dishes to the chef at the omakase counter or order individual Japanese dishes from the à la carte menu in the main dining room. The restaurant also has a bar and lounge.

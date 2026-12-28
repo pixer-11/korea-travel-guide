@@ -30,6 +30,26 @@ heroImage:
     x: 45
     'y': 65
 updatedDate: '2026-12-27'
+place:
+  id: ChIJIUD0izkZ2jERu0KeawkegbE
+  name: BAR KAP
+  address: 101 Penang Rd, House of Tan Yeok Nee, Singapore 238466
+  rating: 4.7
+  userRatingsTotal: 80
+  googleMapsUrl: https://maps.google.com/?cid=12790537442517992123&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 1.2987328999999999
+  lng: 103.84325849999999
+  priceLevel: 3
+  phone: +65 8896 1035
+  openingHours:
+    - 'Monday: 5:00 PM – 12:00 AM'
+    - 'Tuesday: 5:00 PM – 12:00 AM'
+    - 'Wednesday: 5:00 PM – 12:00 AM'
+    - 'Thursday: 5:00 PM – 12:00 AM'
+    - 'Friday: 5:00 PM – 12:00 AM'
+    - 'Saturday: 5:00 PM – 12:00 AM'
+    - 'Sunday: 5:00 PM – 12:00 AM'
 ---
 
 At Bar Kap (House of Tan Yeok Nee), guests choose a carved wooden object from a storytelling box. As HungryGoWhere explained in July 2026, each object points to one of four sections of the cocktail menu, each with a historical theme.

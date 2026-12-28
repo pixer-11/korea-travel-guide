@@ -32,6 +32,26 @@ faq:
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-27'
+place:
+  id: ChIJ1bJ6kpcZ2jERLD5vOrP5_4M
+  name: House of Tan Yeok Nee
+  address: 101 Penang Rd, Singapore 238466
+  rating: 4.4
+  userRatingsTotal: 102
+  googleMapsUrl: https://maps.google.com/?cid=9511595486204608044&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 1.2987391
+  lng: 103.8433689
+  phone: +65 6328 0800
+  openingHours:
+    - 'Monday: 10:00 AM – 12:00 AM'
+    - 'Tuesday: 10:00 AM – 12:00 AM'
+    - 'Wednesday: 10:00 AM – 12:00 AM'
+    - 'Thursday: 10:00 AM – 12:00 AM'
+    - 'Friday: 10:00 AM – 12:00 AM'
+    - 'Saturday: 10:00 AM – 12:00 AM'
+    - 'Sunday: 10:00 AM – 12:00 AM'
+  hoursSource: https://houseoftyn.sg/plan-your-visit/
 ---
 
 House of Tan Yeok Nee is a national monument and the last of Singapore's Four Grand Mansions. The Heritage Gallery is open daily to visitors without advance booking, whether or not they plan to eat or drink at the house.

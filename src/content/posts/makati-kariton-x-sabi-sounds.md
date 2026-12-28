@@ -31,6 +31,26 @@ faq:
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-27'
+place:
+  id: ChIJ1zdCEJDJlzMR8G8pSsqPI-o
+  name: Kariton x Sabi Sounds
+  address: Tiffany Place, Salcedo Village, 156 L.P. Leviste Street, SALCEDO, Makati City, 1227 Metro Manila, Philippines
+  rating: 4
+  userRatingsTotal: 171
+  googleMapsUrl: https://maps.google.com/?cid=16871486728050405360&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 14.560001300000001
+  lng: 121.02493899999999
+  priceLevel: 1
+  phone: +63 956 075 0224
+  openingHours:
+    - 'Monday: 11:00 AM – 11:00 PM'
+    - 'Tuesday: 11:00 AM – 11:00 PM'
+    - 'Wednesday: 11:00 AM – 11:00 PM'
+    - 'Thursday: 11:00 AM – 11:00 PM'
+    - 'Friday: 11:00 AM – 1:30 AM'
+    - 'Saturday: 9:00 AM – 1:30 AM'
+    - 'Sunday: 9:00 AM – 11:00 PM'
 ---
 
 At Kariton x Sabi Sounds in Salcedo Village, Makati, you can order a flight of martinis at the same venue that has served corn gelato with grated cheese. Kariton shares the space with Sabi Sounds, a Melbourne café that also serves as a listening lounge and neighbourhood bar.

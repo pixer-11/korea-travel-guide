@@ -30,6 +30,26 @@ heroImage:
     x: 55
     'y': 50
 updatedDate: '2026-12-27'
+place:
+  id: ChIJ-0wkqocZ2jERmiCYm6fV3D4
+  name: Jiin Omakase
+  address: '1 Scotts Rd, #01-11 Shaw Centre, Singapore 228208'
+  rating: 4.4
+  userRatingsTotal: 18
+  googleMapsUrl: https://maps.google.com/?cid=4529730241074569370&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 1.3063025
+  lng: 103.83185420000001
+  priceLevel: 4
+  phone: +65 9666 6131
+  openingHours:
+    - 'Monday: 12:00 – 3:00 PM, 6:30 – 10:00 PM'
+    - 'Tuesday: 12:00 – 3:00 PM, 6:30 – 10:00 PM'
+    - 'Wednesday: 12:00 – 3:00 PM, 6:30 – 10:00 PM'
+    - 'Thursday: 12:00 – 3:00 PM, 6:30 – 10:00 PM'
+    - 'Friday: 12:00 – 3:00 PM, 6:30 – 10:00 PM'
+    - 'Saturday: 12:00 – 3:00 PM, 6:30 – 10:00 PM'
+    - 'Sunday: 12:00 – 3:00 PM, 6:30 – 10:00 PM'
 ---
 
 Jiin Omakase often selects seafood harvested at the height of one of Japan's micro-seasons, the brief periods when particular ingredients are at their best. The restaurant describes its approach as a combination of premium seafood and omotenashi, the Japanese tradition of hospitality. Part of the Les Amis Group's Japanese Collective, Jiin Omakase opened at Shaw Centre on 8 May 2026.

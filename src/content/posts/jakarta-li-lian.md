@@ -30,6 +30,26 @@ heroImage:
     x: 45
     'y': 55
 updatedDate: '2026-12-27'
+place:
+  id: ChIJofIuA-z1aS4RcWxMM9qkP6g
+  name: Li Lian
+  address: Park Hyatt Jakarta, Jl. Kebon Sirih No.17-19, RT.15/RW.7, Kb. Sirih, Kec. Menteng, Jakarta, Daerah Khusus Ibukota Jakarta 10340, Indonesia
+  rating: 4.9
+  userRatingsTotal: 234
+  googleMapsUrl: https://maps.google.com/?cid=12123589978975136881&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: -6.1849728
+  lng: 106.831564
+  priceLevel: 4
+  phone: +62 888-8000-006
+  openingHours:
+    - 'Monday: 11:30 AM – 2:30 PM, 5:30 – 10:30 PM'
+    - 'Tuesday: 11:30 AM – 2:30 PM, 5:30 – 10:30 PM'
+    - 'Wednesday: 11:30 AM – 2:30 PM, 5:30 – 10:30 PM'
+    - 'Thursday: 11:30 AM – 2:30 PM, 5:30 – 10:30 PM'
+    - 'Friday: 11:30 AM – 2:30 PM, 5:30 – 10:30 PM'
+    - 'Saturday: 11:00 AM – 2:30 PM, 5:30 – 10:30 PM'
+    - 'Sunday: 11:00 AM – 2:30 PM, 5:30 – 10:00 PM'
 ---
 
 At Li Lian, the wood that fires the duck oven comes from local rambutan trees. The restaurant’s signature Peking duck roasts slowly for 50 minutes, then comes to the table for carving. Park Hyatt Jakarta opened Li Lian on 19 October 2025. The restaurant takes its inspiration from Cantonese home cooking and family traditions passed down through several generations.

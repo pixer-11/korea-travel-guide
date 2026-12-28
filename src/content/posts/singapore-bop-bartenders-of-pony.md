@@ -30,6 +30,25 @@ faq:
     a: Reserve online through SevenRooms. BOP welcomes couples on dates as well as groups celebrating an occasion.
 aiGenerated: true
 updatedDate: '2026-12-27'
+place:
+  id: ChIJk9RzX8EZ2jERCulUGmWx10o
+  name: BOP (Bartenders of Pony)
+  address: 76 Tras St, Singapore 079015
+  rating: 4.6
+  userRatingsTotal: 156
+  googleMapsUrl: https://maps.google.com/?cid=5392974126591043850&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 1.2774891
+  lng: 103.8442118
+  phone: +65 8985 5876
+  openingHours:
+    - 'Monday: 6:00 PM – 1:00 AM'
+    - 'Tuesday: 6:00 PM – 1:00 AM'
+    - 'Wednesday: 6:00 PM – 1:00 AM'
+    - 'Thursday: 6:00 PM – 1:00 AM'
+    - 'Friday: 6:00 PM – 2:00 AM'
+    - 'Saturday: 6:00 PM – 2:00 AM'
+    - 'Sunday: 6:00 PM – 1:00 AM'
 ---
 
 At BOP (Bartenders of Pony) in Singapore, the Iced Somaek pairs draught beer with shaved soju ice. In February 2026, Wallpaper described the ice as a topping for the beer. The bar's cocktail menu draws on Korean ingredients and drinking rituals as well as familiar cocktail recipes.

@@ -30,6 +30,26 @@ heroImage:
     x: 50
     'y': 45
 updatedDate: '2026-12-27'
+place:
+  id: ChIJAbIJKRkXEDERdDpKOmjuwJ4
+  name: 1932 (Raffles Grand Hotel d'Angkor)
+  address: Khum, 1 Vithei Preah Sihanouk Ave, Krong Siem Reap 17252, Cambodia
+  rating: 4.9
+  userRatingsTotal: 18
+  googleMapsUrl: https://maps.google.com/?cid=11439405184943012468&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 13.364424999999999
+  lng: 103.8598524
+  priceLevel: 4
+  phone: +855 63 963 888
+  openingHours:
+    - 'Monday: 6:30 – 10:30 PM'
+    - 'Tuesday: 6:30 – 10:30 PM'
+    - 'Wednesday: 6:30 – 10:30 PM'
+    - 'Thursday: 6:30 – 10:30 PM'
+    - 'Friday: 6:30 – 10:30 PM'
+    - 'Saturday: 6:30 – 10:30 PM'
+    - 'Sunday: 6:30 – 10:30 PM'
 ---
 
 A vegetarian menu honouring King Jayavarman VII and a menu bringing Latin American cooking into the Khmer kitchen were two of the four choices 1932 announced on 27 July 2026. The restaurant at Raffles Grand Hotel d'Angkor first introduced Khmer tasting menus in 2023.

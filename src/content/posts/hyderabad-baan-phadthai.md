@@ -30,6 +30,25 @@ heroImage:
     x: 50
     'y': 50
 updatedDate: '2026-12-27'
+place:
+  id: ChIJn0LWBCWTyzsR_VyCpN5hcpI
+  name: Baan Phadthai
+  address: Gate 3, Ground floor, Octave unit 3, SALARPURIA SATTVA KNOWLEDGE CITY, Silpa Gram Craft Village, Madhapur, Hyderabad, Telangana 500032, India
+  rating: 4.4
+  userRatingsTotal: 462
+  googleMapsUrl: https://maps.google.com/?cid=10552604485753134333&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 17.4339965
+  lng: 78.38201939999999
+  phone: +91 81978 91798
+  openingHours:
+    - 'Monday: 12:00 PM – 12:00 AM'
+    - 'Tuesday: 12:00 PM – 12:00 AM'
+    - 'Wednesday: 12:00 PM – 12:00 AM'
+    - 'Thursday: 12:00 PM – 12:00 AM'
+    - 'Friday: 12:00 PM – 12:30 AM'
+    - 'Saturday: 12:00 PM – 12:30 AM'
+    - 'Sunday: 12:00 PM – 12:30 AM'
 ---
 
 At Baan Phadthai in Hyderabad, diners assemble their own sausage wraps at the table. They wrap the sausage in cabbage leaves and add the condiments served alongside it. Anshula Udayraj Dhulekar described the dish in her July 2026 review for Indulge. She also tried Gai Yang Vichainburi, an Esaan-style chicken dish cooked over charcoal.

@@ -30,6 +30,26 @@ heroImage:
     x: 45
     'y': 68
 updatedDate: '2026-12-27'
+place:
+  id: ChIJDxzO6k5v5kcRkDMZxh4sKlk
+  name: Hando Champs-Elysées
+  address: 63 Rue Pierre Charron, 75008 Paris, France
+  rating: 4.7
+  userRatingsTotal: 310
+  googleMapsUrl: https://maps.google.com/?cid=6424996329081615248&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 48.8699702
+  lng: 2.303867
+  phone: +33 1 43 59 78 78
+  openingHours:
+    - 'Monday: 12:00 – 3:30 PM, 7:30 – 11:30 PM'
+    - 'Tuesday: 12:00 – 3:30 PM, 7:30 – 11:30 PM'
+    - 'Wednesday: 12:00 – 3:30 PM, 7:30 – 11:30 PM'
+    - 'Thursday: 12:00 – 3:30 PM, 7:30 – 11:30 PM'
+    - 'Friday: 12:30 – 5:00 PM, 7:30 – 11:30 PM'
+    - 'Saturday: 12:30 – 5:00 PM, 7:30 PM – 12:00 AM'
+    - 'Sunday: 12:30 – 5:00 PM, 7:30 – 11:30 PM'
+  hoursSource: https://www.hando-paris.com/champs-elysees
 ---
 
 Hando Champs-Élysées is the fourth location of Hando, a Japanese restaurant specialising in handrolls. It opened on 4 May 2026 at 63 rue Pierre Charron in Paris’s eighth arrondissement. Alongside the handrolls, the restaurant serves hot dishes and a salad made with sole fried in tempura batter.

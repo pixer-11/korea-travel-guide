@@ -30,6 +30,25 @@ heroImage:
     x: 50
     'y': 45
 updatedDate: '2026-12-27'
+place:
+  id: ChIJ05LCRgxRCTER-PYadT4eKCA
+  name: Sombok Restaurant
+  address: No. 1, Street 154, Preah Sisowath Quay Phnom Penh, Phnom Penh 12200, Cambodia
+  rating: 4.5
+  userRatingsTotal: 341
+  googleMapsUrl: https://maps.google.com/?cid=2317135261883627256&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 11.569023399999999
+  lng: 104.9302779
+  phone: +855 93 575 157
+  openingHours:
+    - 'Monday: 6:30 AM – 10:30 PM'
+    - 'Tuesday: 6:30 AM – 10:30 PM'
+    - 'Wednesday: 6:30 AM – 10:30 PM'
+    - 'Thursday: 6:30 AM – 10:30 PM'
+    - 'Friday: 6:30 AM – 10:30 PM'
+    - 'Saturday: 6:30 AM – 10:30 PM'
+    - 'Sunday: 6:30 AM – 10:30 PM'
 ---
 
 Sombok Restaurant in Phnom Penh specialises in modern Khmer fine dining. Its dinner set menu has featured a sour tomato soup with smoked duck and a stir-fried king prawn served with holy basil sauce.

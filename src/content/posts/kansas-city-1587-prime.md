@@ -30,6 +30,26 @@ heroImage:
     x: 50
     'y': 55
 updatedDate: '2026-12-27'
+place:
+  id: ChIJk4c9GQDxwIcRUfxRhfhruhQ
+  name: 1587 Prime
+  address: 1500 Baltimore Ave, Kansas City, MO 64108, USA
+  rating: 4.6
+  userRatingsTotal: 1665
+  googleMapsUrl: https://maps.google.com/?cid=1493624941559544913&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 39.0957334
+  lng: -94.5850127
+  priceLevel: 4
+  phone: +1 913-379-5784
+  openingHours:
+    - 'Monday: 4:30 – 9:00 PM'
+    - 'Tuesday: 4:30 – 9:00 PM'
+    - 'Wednesday: 4:30 – 9:00 PM'
+    - 'Thursday: 4:30 – 9:00 PM'
+    - 'Friday: 4:30 – 10:00 PM'
+    - 'Saturday: 4:30 – 10:00 PM'
+    - 'Sunday: 9:30 AM – 2:00 PM, 4:30 – 9:00 PM'
 ---
 
 The football connection at 1587 Prime extends all the way to the condiments. Patrick Mahomes and Travis Kelce are co-owners, with Noble 33 as the hospitality partner. The restaurant offers a selection of house-made ketchups for tasting, endorsed by Mahomes. The décor includes subtle references to American football.

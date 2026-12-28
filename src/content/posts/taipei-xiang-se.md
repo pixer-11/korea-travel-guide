@@ -23,6 +23,26 @@ faq:
 aiGenerated: true
 updatedDate: '2026-12-27'
 photoless: true
+place:
+  id: ChIJI9qVUZ-pQjQRJilzwIDYucI
+  name: Xiang Se
+  address: No. 1-2號, Hukou St, Zhongzheng District, Taipei City, Taiwan 100
+  rating: 4.2
+  userRatingsTotal: 1685
+  googleMapsUrl: https://maps.google.com/?cid=14031484161545677094&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 25.0327865
+  lng: 121.51501569999999
+  priceLevel: 4
+  phone: +886 2 2358 1819
+  openingHours:
+    - 'Monday: Closed'
+    - 'Tuesday: 5:30 – 10:00 PM'
+    - 'Wednesday: 5:30 – 10:00 PM'
+    - 'Thursday: 5:30 – 10:00 PM'
+    - 'Friday: 5:30 – 10:00 PM'
+    - 'Saturday: 12:00 – 3:00 PM, 5:30 – 10:00 PM'
+    - 'Sunday: 12:00 – 3:00 PM, 5:30 – 10:00 PM'
 ---
 
 At Xiang Se (香色) in the summer of 2026, diners added a layer of colour with a stamp at each course. By the sixth course, they had completed a picture.

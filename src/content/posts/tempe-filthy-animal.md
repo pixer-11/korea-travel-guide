@@ -30,6 +30,26 @@ heroImage:
     x: 45
     'y': 50
 updatedDate: '2026-12-27'
+place:
+  id: ChIJFaCxRNcJK4cR1M7QLlcObA0
+  name: Filthy Animal
+  address: 740 S Mill Ave Ste D140, Tempe, AZ 85281, USA
+  rating: 4.5
+  userRatingsTotal: 862
+  googleMapsUrl: https://maps.google.com/?cid=967163787588194004&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 33.4222253
+  lng: -111.9403023
+  priceLevel: 2
+  phone: +1 480-397-1046
+  openingHours:
+    - 'Monday: 11:00 AM – 9:00 PM'
+    - 'Tuesday: 11:00 AM – 9:00 PM'
+    - 'Wednesday: 11:00 AM – 9:00 PM'
+    - 'Thursday: 11:00 AM – 9:00 PM'
+    - 'Friday: 11:00 AM – 11:00 PM'
+    - 'Saturday: 10:00 AM – 11:00 PM'
+    - 'Sunday: 10:00 AM – 9:00 PM'
 ---
 
 A life-size stuffed jaguar shares the dining room at Filthy Animal with tropical plants and animal prints. The other spectacle is in the open kitchen, where cuts of meat hang in view before going on the wood-fired grill. By 21 March 2025, Pretty Decent Concepts had begun serving diners at Filthy Animal in downtown Tempe as part of a soft opening. The group is also behind Wren & Wolf, Chico Malo and Carry On in Phoenix.
