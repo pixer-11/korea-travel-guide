@@ -64,17 +64,28 @@
   },
   "budgetUsd": 400,
   "lastRun": {
-   "on": "2026-12-21",
-   "cost30": 384.84,
-   "visibility": 0.009,
-   "visiblePosts": "20/2115",
-   "gscMeasured": "2026-12-20",
+   "on": "2026-12-28",
+   "cost30": 375.4,
+   "visibility": 0.006,
+   "visiblePosts": "12/2022",
+   "gscMeasured": "2026-12-27",
    "postsPerRun": "2 -> 2",
    "eventsPerCountry": "4 -> 4",
-   "postsWhy": "30~90일 된 글 노출률 0.9% (3% 미만)",
+   "postsWhy": "30~90일 된 글 노출률 0.6% (3% 미만)",
    "eventsWhy": "유지"
   },
   "history": [
+   {
+    "on": "2026-12-28",
+    "cost30": 375.4,
+    "visibility": 0.006,
+    "visiblePosts": "12/2022",
+    "gscMeasured": "2026-12-27",
+    "postsPerRun": "2 -> 2",
+    "eventsPerCountry": "4 -> 4",
+    "postsWhy": "30~90일 된 글 노출률 0.6% (3% 미만)",
+    "eventsWhy": "유지"
+   },
    {
     "on": "2026-12-21",
     "cost30": 384.84,

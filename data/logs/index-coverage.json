@@ -1,17 +1,17 @@
 {
-  "at": "2026-12-21T22:06:57.869Z",
+  "at": "2026-12-28T22:07:25.204Z",
   "results": [
     {
       "key": "when-to-go",
       "programmatic": true,
-      "pool": 340,
+      "pool": 366,
       "sampled": 60,
-      "indexed": 17,
+      "indexed": 15,
       "failed": 0,
       "denied": false,
       "causes": {
-        "notCrawled": 14,
-        "crawledOut": 18,
+        "notCrawled": 20,
+        "crawledOut": 14,
         "unknown": 10,
         "other": 1
       }
@@ -19,45 +19,45 @@
     {
       "key": "itinerary",
       "programmatic": true,
-      "pool": 35,
-      "sampled": 35,
+      "pool": 37,
+      "sampled": 37,
       "indexed": 5,
       "failed": 0,
       "denied": false,
       "causes": {
-        "notCrawled": 16,
+        "notCrawled": 15,
         "crawledOut": 0,
-        "unknown": 14,
+        "unknown": 17,
         "other": 0
       }
     },
     {
       "key": "esim",
       "programmatic": true,
-      "pool": 33,
-      "sampled": 33,
+      "pool": 34,
+      "sampled": 34,
       "indexed": 26,
       "failed": 0,
       "denied": false,
       "causes": {
         "notCrawled": 7,
         "crawledOut": 0,
-        "unknown": 0,
+        "unknown": 1,
         "other": 0
       }
     },
     {
       "key": "posts",
       "programmatic": false,
-      "pool": 4019,
+      "pool": 4113,
       "sampled": 60,
-      "indexed": 13,
+      "indexed": 7,
       "failed": 0,
       "denied": false,
       "causes": {
-        "notCrawled": 28,
-        "crawledOut": 1,
-        "unknown": 18,
+        "notCrawled": 29,
+        "crawledOut": 0,
+        "unknown": 24,
         "other": 0
       }
     }
