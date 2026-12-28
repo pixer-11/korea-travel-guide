@@ -159,27 +159,30 @@
     "cardiff-the-cardiff-market",
     "denpasar-galungan-and-kuningan",
     "christchurch-world-buskers-festival",
-    "istanbul-fenerbahce-beko-vs-real-madrid-euroleague"
+    "istanbul-fenerbahce-beko-vs-real-madrid-euroleague",
+    "tokyo-the-tale-of-genji-radiant-culture-of-the-japanese-imperial-court-exhibitio"
   ],
-  "lastSentDay": "2026-12-28",
+  "lastSentDay": "2026-12-29",
   "material": {
-    "day": "2026-12-28",
-    "slug": "istanbul-fenerbahce-beko-vs-real-madrid-euroleague",
-    "title": "Fenerbahçe Beko vs Real Madrid (EuroLeague): Dates, Tickets & Venue (Istanbul)",
+    "day": "2026-12-29",
+    "slug": "tokyo-the-tale-of-genji-radiant-culture-of-the-japanese-imperial-court-exhibitio",
+    "title": "The Tale of Genji: Radiant Culture of the Japanese Imperial Court Exhibition: Dates, Tickets & Venue (Tokyo)",
     "urls": [
-      "https://wanderatlasguides.com/og/social/2026-12-28-istanbul-fenerbahce-beko-vs-real-madrid-euroleague-1.jpg",
-      "https://wanderatlasguides.com/og/social/2026-12-28-istanbul-fenerbahce-beko-vs-real-madrid-euroleague-2.jpg"
+      "https://wanderatlasguides.com/og/social/2026-12-29-tokyo-the-tale-of-genji-radiant-culture-of-the-japanese-imperial-court-exhibitio-1.jpg",
+      "https://wanderatlasguides.com/og/social/2026-12-29-tokyo-the-tale-of-genji-radiant-culture-of-the-japanese-imperial-court-exhibitio-2.jpg",
+      "https://wanderatlasguides.com/og/social/2026-12-29-tokyo-the-tale-of-genji-radiant-culture-of-the-japanese-imperial-court-exhibitio-3.jpg",
+      "https://wanderatlasguides.com/og/social/2026-12-29-tokyo-the-tale-of-genji-radiant-culture-of-the-japanese-imperial-court-exhibitio-4.jpg"
     ],
-    "igCaption": "Yellow and navy vs all-white: Fenerbahçe Beko host Real Madrid at Ülker Sports and Event Hall on January 29, 2027. Expect a packed lower bowl, nonstop chants, and whistles raining down during Real Madrid's free throws.\n\n#Istanbul #Turkey #events #Fenerbahçe #RealMad\n📷 Photo: Zafer / Wikimedia Commons (CC BY-SA 4.0) (edited)",
-    "thOption": "Fenerbahçe Beko won the EuroLeague in 2017 right here in Istanbul, and Real Madrid holds more European titles than any other club. Who do you think takes this one at Ülker Sports and Event Hall?",
-    "link": "https://wanderatlasguides.com/posts/istanbul-fenerbahce-beko-vs-real-madrid-euroleague/"
+    "igCaption": "A thousand-year-old novel comes to Ueno: National Treasure Genji handscrolls, gold-flecked calligraphy, and painters who removed palace roofs just to tell the story. Tokyo National Museum's Heiseikan, Jan 19–Mar 14, 2027.\n\n#Tokyo #Japan #events #TaleOfGenji #TokyoNationalMuseum\n📷 Photo: Roy Zuo / Wikimedia Commons (CC BY-SA 4.0) (edited)\n📷 Photo: Foursquare user content (Tokyo National Museum (東京国立博物館)) (edited)",
+    "thOption": "Genji-era painters gave every courtier the same serene \"line eyes, hook nose\" face and hid all emotion in posture and sleeves instead. Could you read heartbreak in a slumped shoulder alone?",
+    "link": "https://wanderatlasguides.com/posts/tokyo-the-tale-of-genji-radiant-culture-of-the-japanese-imperial-court-exhibitio/"
   },
   "social": {
-    "thDay": "2026-12-28",
-    "thId": "18142013101735800",
+    "thDay": "2026-12-29",
+    "thId": "18146993512716434",
     "igDay": "2026-12-28",
     "igId": "18125498920948253",
-    "thSlug": "istanbul-fenerbahce-beko-vs-real-madrid-euroleague",
+    "thSlug": "tokyo-the-tale-of-genji-radiant-culture-of-the-japanese-imperial-court-exhibitio",
     "igSlug": "istanbul-fenerbahce-beko-vs-real-madrid-euroleague",
     "history": [
       {
@@ -1559,7 +1562,17 @@
       {
         "day": "2026-12-22",
         "slug": "panaji-goa-marathon",
-        "thId": "17984509869160969"
+        "thId": "17984509869160969",
+        "insights": {
+          "at": "2026-12-29",
+          "th": {
+            "views": 15,
+            "likes": 0,
+            "replies": 0,
+            "reposts": 0,
+            "quotes": 0
+          }
+        }
       },
       {
         "day": "2026-12-23",
@@ -1593,6 +1606,11 @@
         "slug": "istanbul-fenerbahce-beko-vs-real-madrid-euroleague",
         "thId": "18142013101735800",
         "igId": "18125498920948253"
+      },
+      {
+        "day": "2026-12-29",
+        "slug": "tokyo-the-tale-of-genji-radiant-culture-of-the-japanese-imperial-court-exhibitio",
+        "thId": "18146993512716434"
       }
     ]
   }
