@@ -30456,12 +30456,6 @@
   "reason": "patrol reject: Visible watermark/signature overlaid on photo",
   "at": "2026-12-06T21:26:30.391Z"
  },
- "nanterre-d-awards-txt-ateez-p1harmony-k-pop-concert\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Entr%C3%A9e_4_Paris_D%C3%A9fense_Arena_-_Nanterre_%28FR92%29_-_2022-07-24_-_1.jpg/3840px-Entr%C3%A9e_4_Paris_D%C3%A9fense_Arena_-_Nanterre_%28FR92%29_-_2022-07-24_-_1.jpg": {
-  "slug": "nanterre-d-awards-txt-ateez-p1harmony-k-pop-concert",
-  "verdict": "MATCH",
-  "reason": "hand-picked: the arena it is held in, not a park — Entrance of Paris La Défense Arena venue",
-  "at": "2026-12-26T02:57:24.318Z"
- },
  "nanterre-enhypen-paris-concert-2027\u0001https://upload.wikimedia.org/wikipedia/commons/3/3a/Enhypen_-_Border_DAY_ONE_%28Cover%29.jpg": {
   "slug": "nanterre-enhypen-paris-concert-2027",
   "verdict": "MISMATCH",
