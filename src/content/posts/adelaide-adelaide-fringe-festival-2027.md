@@ -1,13 +1,13 @@
 ---
 title: 'Adelaide Fringe Festival 2027: Dates, Tickets & Venue (Adelaide)'
-description: Adelaide Fringe Festival 2027 dates are February 19 to March 21, 2027, with shows across Adelaide and regional South Australia, and tickets on adelaidefringe.
+description: Adelaide Fringe Festival 2027 dates are February 19 to March 21, 2027, with more than 1,400 shows across Adelaide and regional South Australia.
 country: Australia
 region: Adelaide
 category: event
 pubDate: '2026-12-27'
 eventStartDate: '2027-02-19'
 eventEndDate: '2027-03-21'
-eventVerifiedOn: '2026-12-27'
+eventVerifiedOn: '2026-12-28'
 eventRecurring: true
 eventOffers:
   url: https://adelaidefringe.com.au/
@@ -15,7 +15,7 @@ eventFactsAsked: true
 tags:
   - adelaide
   - event
-quickAnswer: 'Adelaide Fringe Festival 2027 dates are February 19 to March 21, 2027, with shows across Adelaide and regional South Australia, and tickets on adelaidefringe.com.au. There is no single venue: most visitors base themselves in the city''s East End parklands hubs and stack two or three short shows into an evening.'
+quickAnswer: 'Adelaide Fringe Festival 2027 dates are February 19 to March 21, 2027, with shows across Adelaide and regional South Australia. Tickets are sold on adelaidefringe.com.au. There is no single venue: most visitors base themselves in the city''s East End parklands hubs and stack two or three short shows into an evening.'
 faq:
   - q: What are the dates of Adelaide Fringe 2027?
     a: The dates are February 19 to March 21, 2027, which makes 31 days of shows across Adelaide and regional South Australia.
@@ -26,7 +26,7 @@ faq:
   - q: How many shows can you see in a day?
     a: Most Fringe shows last about an hour. Many visitors see two or three in an evening by choosing venues in the same hub.
   - q: What else is on in Adelaide at the same time?
-    a: The Fringe overlaps with Adelaide Festival and WOMADelaide, a busy stretch locals call Mad March. City-centre accommodation fills quickly during that period.
+    a: Adelaide Festival is from February 26 to March 14, 2027, and WOMADelaide from March 5 to 8, so both overlap with the Fringe. Locals call this busy stretch Mad March. City-centre accommodation fills quickly during that period.
 aiGenerated: true
 draft: false
 heroImage:
@@ -37,11 +37,12 @@ heroImage:
   focus:
     x: 35
     'y': 55
+updatedDate: '2026-12-28'
 ---
 
 ## Thirty-one days, hundreds of stages
 
-The 2027 dates are February 19 to March 21. Adelaide Fringe is the largest arts festival in the Southern Hemisphere. Its programme covers comedy, cabaret, theatre, circus and music, spread through Adelaide and out into regional South Australia.
+The 2027 dates are February 19 to March 21. Adelaide Fringe is the largest arts festival in the Southern Hemisphere. Its 2027 programme lists more than 1,400 shows of comedy, cabaret, theatre, circus and music, spread through Adelaide and out into regional South Australia.
 
 What sets it apart is open access. Any act that registers can join the programme, so a single night might pair an international touring comedian with a first-time solo show in a converted function room. Most performances run about an hour, which is why people fit several into one night.
 
@@ -72,6 +73,6 @@ Seasoned Fringe-goers plan by neighbourhood, not by genre. Choosing two or three
 
 Ticket holders usually show their phone at the door. Card and phone payment are the norm at the hub bars and food stalls.
 
-The Fringe also overlaps with Adelaide Festival and WOMADelaide. Locals call the stretch "Mad March", and accommodation in the city centre fills quickly. Visitors who can't get a room in the CBD often stay in North Adelaide or at Glenelg and ride the tram into town.
+The Fringe also overlaps with Adelaide Festival, from February 26 to March 14, and with WOMADelaide in Botanic Park, from March 5 to 8. Locals call the stretch "Mad March", and accommodation in the city centre fills quickly. Visitors who can't get a room in the CBD often stay in North Adelaide or at Glenelg and ride the tram into town.
 
 One trap catches newcomers every year. People treat the Fringe like a single-venue event, buy tickets at opposite ends of the city with fifteen minutes between them, and miss the start of the second show. Late seating is often refused in small rooms.

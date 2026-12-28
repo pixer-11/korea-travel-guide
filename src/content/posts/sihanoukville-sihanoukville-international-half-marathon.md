@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-27'
 eventStartDate: '2027-03-28'
 eventEndDate: '2027-03-28'
-eventVerifiedOn: '2026-12-27'
+eventVerifiedOn: '2026-12-28'
 eventRecurring: true
 eventVenue: Ochheuteal Beach
 eventOrganizer:
@@ -19,12 +19,12 @@ eventFactsAsked: true
 tags:
   - sihanoukville
   - event
-quickAnswer: The 12th Sihanoukville International Half Marathon is on Sunday, March 28, 2027, at Ochheuteal Beach in Sihanoukville, Cambodia, with 21km, 10km, 5km and 3km races starting around 5:10am. Entries and the race schedule are on the organiser's site, cambodia-events.org. The beach is about 15 minutes by tuk-tuk from central Sihanoukville.
+quickAnswer: The 12th Sihanoukville International Half Marathon is on Sunday, March 28, 2027, at Ochheuteal Beach in Sihanoukville, Cambodia, with 21km, 10km, 5km and 3km races starting around 5:10am. Entries and the race schedule are on the organiser's site, cambodia-events.org. Runners have to collect a race kit first and be at the start at least 30 minutes early. The beach is about 15 minutes by tuk-tuk from central Sihanoukville.
 faq:
   - q: When is the Sihanoukville International Half Marathon in 2027?
     a: The 12th edition is on Sunday, March 28, 2027. Races start around 5:10am to beat the heat.
   - q: What distances can I enter?
-    a: 'There are four: 21km (the half marathon), 10km, 5km and 3km. Entries for every distance are handled on cambodia-events.org.'
+    a: 'There are four: 21km (the half marathon), 10km, 5km and 3km. Entries for every distance are handled on cambodia-events.org. A limited number of last-minute entries are taken where the race kits are handed out.'
   - q: Where is the start and how do I get there?
     a: The venue is Ochheuteal Beach, about 15 minutes by tuk-tuk from central Sihanoukville. With such an early start, runners usually arrange the ride the night before or stay close to the beach.
   - q: Who organises the race?
@@ -41,6 +41,7 @@ heroImage:
   focus:
     x: 50
     'y': 55
+updatedDate: '2026-12-28'
 ---
 
 ## A start line in the dark
@@ -58,11 +59,13 @@ There are four races, so one event covers serious runners and families alike:
 - **5km**: a steady run or brisk walk
 - **3km**: the short fun run, often chosen by children and casual walkers
 
-The National Olympic Committee of Cambodia runs the event together with Cambodian Events Organizer Co., Ltd. That company publishes the dates, distances and entry links on cambodia-events.org. Registration and race fees are there too, along with the race-pack details.
+The National Olympic Committee of Cambodia runs the event together with Cambodian Events Organizer Co., Ltd. That company publishes the dates, distances and entry links on cambodia-events.org. Registration and race fees are there too.
+
+Every runner has to collect a race kit at the organiser's collection point, showing the registration confirmation. Someone else can pick it up with a letter of authorisation written by the runner. A limited number of last-minute entries are taken at the same place. An entry can't be passed on to another runner or moved to the next year.
 
 ## Reaching Ochheuteal Beach
 
-Ochheuteal Beach is about 15 minutes by tuk-tuk from central Sihanoukville. Before a pre-dawn start, most runners staying in town arrange that ride the night before. Few drivers are waiting on the street at 4am.
+Ochheuteal Beach is about 15 minutes by tuk-tuk from central Sihanoukville. Before a pre-dawn start, most runners staying in town arrange that ride the night before. Few drivers are waiting on the street at 4am. The organiser asks runners to be at the start line at least 30 minutes before the start.
 
 Many visitors avoid the problem by staying near the beach. Guesthouses and small hotels sit right behind the sand, close enough to walk to the start line. The shorter races finish while it is still early, which leaves the rest of the day for the beach. Ferries from Sihanoukville also serve Koh Rong and Koh Rong Samloem, and some runners add a night on the islands.
 

@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: giza-ramses-ii-sun-alignment-at-grand-egyptian-museum
-srcHash: '274e862bd56e'
+srcHash: '73696bff1a5a'
 title: 'Alineación solar de Ramsés II en el Gran Museo Egipcio: fechas, entradas y sede (Guiza)'
 description: En el atrio del Gran Museo Egipcio de Guiza, un haz de luz solar ilumina el rostro de la colosal estatua de Ramsés II durante la alineación solar.
-quickAnswer: En la alineación solar de Ramsés II del Gran Museo Egipcio (Grand Egyptian Museum), en Guiza, un haz de luz solar alcanza el rostro de la colosal estatua del faraón que preside el atrio del museo. El fenómeno reproduce la célebre alineación solar de Abu Simbel. La fecha prevista para la alineación invernal de 2027 es en torno al 21 de febrero de 2027. El propio museo vende las entradas y publica su horario en su página web oficial.
+quickAnswer: En la alineación solar de Ramsés II del Gran Museo Egipcio (Grand Egyptian Museum), en Guiza, un haz de luz solar alcanza el rostro de la colosal estatua del faraón que preside el atrio del museo. El fenómeno reproduce la célebre alineación solar de Abu Simbel. La fecha prevista para la alineación invernal de 2027 es en torno al 21 de febrero de 2027. La luz llega a primera hora de la mañana, poco después del amanecer, mientras que las salas suelen abrir a las 9:00. Todas las entradas se reservan por internet con antelación y con hora de acceso.
 faq:
   - q: ¿Cuándo es la alineación solar de Ramsés II de 2027 en el Gran Museo Egipcio?
-    a: La fecha prevista para la alineación invernal de 2027 es en torno al 21 de febrero de 2027. Cada año hay dos alineaciones, y la hora exacta figura en la página web oficial del museo.
+    a: La fecha prevista para la alineación invernal de 2027 es en torno al 21 de febrero de 2027, que cae en domingo. La luz llega al rostro a primera hora de la mañana, poco después del amanecer, que en esas fechas es hacia las 6:30. Cada año hay dos alineaciones, y las nubes pueden ocultarlas, como ocurrió en 2023.
   - q: ¿Dónde tiene lugar la alineación?
     a: En el atrio del Gran Museo Egipcio de Guiza. Allí, junto a la entrada del museo, se alza la estatua de granito rojo de Ramsés II, de unos 11 m de altura.
   - q: ¿Es lo mismo que el festival del sol de Abu Simbel?
@@ -22,7 +22,7 @@ faq:
 
 Unas 83 toneladas de granito rojo dan forma a la figura de Ramsés II, que con sus casi 11 m de altura avanza con paso firme en el atrio donde se recibe a todos los visitantes del Gran Museo Egipcio (Grand Egyptian Museum). Durante décadas permaneció en pleno centro de El Cairo, en la plaza de Ramsés, rodeado de tráfico y humo, hasta que un equipo de ingenieros lo trasladó al recinto del museo en la meseta de Guiza.
 
-Dos veces al año, el diseño del edificio hace que un rayo de sol se pose sobre el rostro del faraón. La fecha prevista para la alineación invernal de 2027 es en torno al 21 de febrero de 2027. Esa luz ilumina la pieza central de toda la sala: un rostro tallado hace unos 3.200 años.
+Dos veces al año, el diseño del edificio hace que un rayo de sol se pose sobre el rostro del faraón. La fecha prevista para la alineación invernal de 2027 es en torno al 21 de febrero de 2027. Esa luz ilumina la pieza central de toda la sala: un rostro tallado hace unos 3.200 años. Ocurre a primera hora de la mañana, poco después de que amanezca hacia las 6:30, y dura poco. En 2023 las nubes impidieron que la luz llegara al rostro.
 
 ## El vínculo con Abu Simbel
 
@@ -34,7 +34,7 @@ La tradición asocia esas fechas al cumpleaños y a la coronación del rey, aunq
 
 La sede es el Gran Museo Egipcio, situado en el borde de la meseta de Guiza; desde su recinto se ven las pirámides de Guiza. La mayoría de los visitantes que parten del centro de El Cairo llegan en taxi, mediante aplicaciones de transporte con conductor o en autocares turísticos. Como el tráfico de la ciudad cambia mucho según la hora, resulta difícil calcular la duración del trayecto.
 
-En la página web oficial del museo figuran el horario de apertura y la forma de acceder. Allí se venden también las entradas y se publica la hora exacta de cada alineación.
+Las salas abren todos los días de 9:00 a 18:00, y hasta las 21:00 los sábados y miércoles; la venta de entradas termina una hora antes del cierre. Cuando abren, la luz ya ha pasado, así que una entrada normal no garantiza ver el rayo. El museo anuncia en su página web oficial, poco antes de la fecha, si habrá acceso a primera hora. Todas las entradas se reservan allí con antelación y con hora de acceso; en la puerta no se venden.
 
 ## Cómo aprovechar el día de la alineación
 
@@ -45,6 +45,6 @@ En los días de alineación acude más público que en un día laborable cualqui
 - **Dedicarle la jornada entera.** La entrada incluye también las salas principales, y después del atrio el gran atractivo es la colección de Tutankamón.
 - **Combinarlo con las pirámides.** Muchas personas pasan la mañana en el museo y la tarde en la meseta contigua.
 
-En cuanto a los pagos, las taquillas del museo aceptan tarjeta en la mayoría de los casos. Aun así, en Guiza lo habitual sigue siendo llevar billetes pequeños de libras egipcias para los taxistas y para las propinas de los guías. Muchos visitantes contratan a un egiptólogo con licencia de guía para recorrer las salas, ya que aporta un contexto que las cartelas no ofrecen.
+En Guiza lo habitual sigue siendo llevar billetes pequeños de libras egipcias para los taxistas y para las propinas de los guías. Muchos visitantes contratan a un egiptólogo con licencia de guía para recorrer las salas, ya que aporta un contexto que las cartelas no ofrecen.
 
-Solo para el museo conviene reservar al menos medio día. La alineación en sí dura poco, pero las salas que se extienden detrás de Ramsés II son lo bastante amplias para ocupar el resto de la jornada.
+Solo para el museo conviene reservar al menos medio día. La alineación en sí dura poco, pero las salas que se extienden detrás de Ramsés II son lo bastante amplias para ocupar el resto de la jornada. De noche, la misma sala acoge Eternal Sun, un espectáculo de luz de 35 minutos con entrada aparte, a la venta en la web del museo.

@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: buenos-aires-sin-bandera-reunion-tour
-srcHash: '5628590d0470'
-title: 'Gira de reencuentro de Sin Bandera en Buenos Aires: fecha, entradas y recinto'
-description: La gira de reencuentro de Sin Bandera tiene su fecha en Buenos Aires el 27 de febrero de 2027, en el Movistar Arena del barrio de Villa Crespo.
-quickAnswer: La gira de reencuentro de Sin Bandera tiene su fecha en Buenos Aires el 27 de febrero de 2027, en el Movistar Arena del barrio de Villa Crespo. El propio Movistar Arena anuncia el concierto en su sitio web, junto con los enlaces de venta de entradas. Como el recinto queda entre Villa Crespo y Palermo, los seguidores suelen aprovechar la noche en alguno de esos dos barrios.
+srcHash: 'de866e7bd0e1'
+title: 'Escenas Tour de Sin Bandera en Buenos Aires: fecha, entradas y recinto'
+description: Sin Bandera cierra su Escenas Tour en el Movistar Arena de Buenos Aires el sábado 27 de febrero de 2027. Las puertas abren a las 19:00 y el concierto empieza a las 21:00.
+quickAnswer: Sin Bandera cierra su Escenas Tour el sábado 27 de febrero de 2027 en el Movistar Arena de Buenos Aires. Las puertas abren a las 19:00 y el concierto empieza a las 21:00. Las entradas se venden en el sitio web del propio estadio, movistararena.com.ar. El recinto está en Villa Crespo, junto a Palermo, y no se puede entrar con bolsos ni mochilas.
 faq:
   - q: ¿Cuándo y dónde toca Sin Bandera en Buenos Aires?
-    a: La fecha porteña de la gira de reencuentro es el 27 de febrero de 2027, y el recinto es el Movistar Arena, en Villa Crespo.
+    a: El sábado 27 de febrero de 2027, en el Movistar Arena, en Villa Crespo. Las puertas abren a las 19:00 y el concierto empieza a las 21:00. Es la noche de cierre del Escenas Tour del dúo.
   - q: ¿Dónde se venden las entradas?
-    a: En su propio sitio web, el Movistar Arena publica el concierto con su plano de ubicaciones y los enlaces de venta de entradas.
+    a: En el sitio web del propio estadio, movistararena.com.ar, con un máximo de seis entradas por compra. Para comprar hay que crear una cuenta. Las entradas digitales no son nominativas, así que en la puerta no se pide el documento.
   - q: ¿Cómo se llega al Movistar Arena?
-    a: La mayoría del público va en subte, en colectivo o con una aplicación de transporte. El transporte público se paga con la tarjeta recargable SUBE. En el sitio web del recinto se explica cómo llegar en transporte público.
+    a: La estación de subte más cercana es Dorrego, de la línea B. La mayoría del público va en subte, en colectivo o con una aplicación de transporte. El transporte público se paga con la tarjeta recargable SUBE. Los viernes y sábados la línea B suele alargar su horario, con los últimos trenes pasada la 1 de la madrugada.
   - q: ¿Qué tiempo hace a finales de febrero?
     a: Es pleno verano y el clima suele ser caluroso y húmedo, con máximas diurnas que con frecuencia rondan los 30 °C. El recinto es cubierto y tiene aire acondicionado.
   - q: ¿Dónde se alojan los visitantes que van al concierto?
@@ -22,13 +22,13 @@ faq:
 
 Pocos artistas del pop latino tienen un vínculo tan estrecho con Buenos Aires como Sin Bandera. Noel Schajris nació en Buenos Aires, mientras que Leonel García es mexicano. Juntos firmaron uno de los repertorios de pop romántico más emblemáticos de la década de 2000, hecho de armonías vocales muy cuidadas, piano, guitarra acústica y estribillos pensados para que los cante todo el público.
 
-Tras separarse en 2008, volvieron a reunirse años después. Para Schajris, un concierto de reencuentro en Argentina tiene algo de regreso a casa. En los estadios cubiertos de aquí, el público canta las baladas más fuerte que el propio grupo, así que en los versos más conocidos se oyen miles de voces.
+Tras separarse en 2008, volvieron a reunirse años después. Para Schajris, un concierto en Argentina tiene algo de regreso a casa. En los estadios cubiertos de aquí, el público canta las baladas más fuerte que el propio grupo, así que en los versos más conocidos se oyen miles de voces.
 
 ## Fecha y recinto
 
-La fecha de Buenos Aires es el 27 de febrero de 2027 y el recinto es el Movistar Arena. Se trata de un estadio cubierto situado en Villa Crespo, barrio residencial y comercial vecino de Palermo. Su disposición es la habitual en los conciertos de pop en grandes recintos: una pista central rodeada de gradas escalonadas.
+El concierto es el sábado 27 de febrero de 2027 en el Movistar Arena. Las puertas abren a las 19:00 y el concierto empieza a las 21:00. El Escenas Tour arrancó aquí en febrero de 2026 con dos noches agotadas, y esta es su función de cierre. El recinto es un estadio cubierto situado en Villa Crespo, barrio residencial y comercial vecino de Palermo. Su disposición es la habitual en los conciertos de pop en grandes recintos: una pista central rodeada de gradas escalonadas.
 
-El Movistar Arena publica en su propio sitio web su programación y los enlaces de venta de entradas, además del plano de ubicaciones de cada espectáculo. El calendario completo de la gira en otros países aparece en las redes sociales del dúo.
+Las entradas se venden en movistararena.com.ar, con un máximo de seis por compra, y para comprar hay que crear una cuenta. El plano de ubicaciones está en la misma página. El edificio tiene tres accesos: Humboldt 450, avenida Corrientes 6094 y avenida Dorrego 489. En la entrada figura cuál corresponde.
 
 ## Las canciones que el público viene a escuchar
 
@@ -41,11 +41,11 @@ Quien va a ver a Sin Bandera suele saberse de memoria los primeros discos. Estas
 - «Mientes tan bien»
 - «Sirena»
 
-Como el repertorio de este concierto no se ha hecho público, la lista recoge sus clásicos y no el orden en que sonarán. En los temas lentos suelen encenderse las linternas de los teléfonos. Buena parte de las butacas acostumbra a ocuparla parejas que conocieron al grupo en sus primeros años.
+El anuncio del estadio menciona casi todas, junto con canciones nuevas del séptimo disco del dúo, como «Qué culpa tiene ella?» y «Nunca». En los temas lentos suelen encenderse las linternas de los teléfonos. Buena parte de las butacas acostumbra a ocuparla parejas que conocieron al grupo en sus primeros años.
 
 ## Cómo llegar a Villa Crespo
 
-El recinto está en Villa Crespo, a poca distancia de Palermo y de Almagro. La mayoría del público llega en subte (metro), en colectivo (autobús) o con una aplicación de transporte. En el sitio web del recinto se indica cómo llegar en transporte público.
+El recinto está en Villa Crespo, a poca distancia de Palermo y de Almagro. La mayoría del público llega en subte (metro), en colectivo (autobús) o con una aplicación de transporte. La estación de subte más cercana es Dorrego, de la línea B, y también sirve la estación Villa Crespo del tren San Martín. Los viernes y sábados la línea B suele alargar su horario, con los últimos trenes pasada la 1 de la madrugada, y Dorrego es una de las estaciones que siguen abiertas.
 
 En Buenos Aires, el transporte público se paga con la tarjeta recargable SUBE, que los visitantes compran y recargan en quioscos y estaciones de subte. Al terminar un concierto, los taxis y los coches de aplicación se agolpan alrededor del estadio, por lo que muchos asistentes caminan unas cuadras antes de pedir un vehículo.
 
@@ -62,7 +62,7 @@ Conviene conocer algunas costumbres:
 - **Pedidos:** el «cortado» es el café exprés con un poco de leche que se pide por defecto. La «fugazzeta» es la pizza de cebolla y queso que se come por porciones al final de una noche de salida.
 - **Dentro del recinto:** en la pista, el público argentino permanece de pie y canta. En las gradas también suele levantarse en cuanto empiezan las baladas.
 
-Las puertas se abren antes del inicio del concierto. Los horarios figuran en la página de entradas del recinto.
+En el estadio no se puede entrar con bolsos ni mochilas. Tampoco se admiten cámaras, tabletas, computadoras portátiles, palos de selfi, paraguas, comida ni bebida. Los menores de 3 años no pueden entrar, y los menores de 14 deben ir acompañados por un adulto.
 
 ## Los alrededores del estadio, antes y después
 

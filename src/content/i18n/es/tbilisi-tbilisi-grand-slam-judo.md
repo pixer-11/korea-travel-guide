@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tbilisi-tbilisi-grand-slam-judo
-srcHash: '3955b276b86b'
+srcHash: '5b627660d1a7'
 title: 'Tbilisi Grand Slam (judo): fechas, entradas y sede (Tiflis)'
 description: Las fechas del Tbilisi Grand Slam (judo) 2027 son del 26 al 28 de marzo, en Tiflis (Georgia).
 quickAnswer: Las fechas del Tbilisi Grand Slam (judo) 2027 son del 26 al 28 de marzo, en Tiflis (Georgia). Es una de las paradas de primer nivel del World Judo Tour de la Federación Internacional de Judo (IJF), que publica en ijf.org la sede, el programa y la información sobre las entradas. Lo que espera al público son tres días de judo de élite, una afición local muy ruidosa y potentes selecciones de Japón y Corea del Sur.
@@ -11,11 +11,11 @@ faq:
   - q: ¿Dónde se publican las entradas y el programa?
     a: La organizadora, la Federación Internacional de Judo, publica en ijf.org la información sobre las entradas y el programa de cada jornada. Allí figuran también los precios.
   - q: ¿Qué recinto acoge la competición?
-    a: La IJF indica en ijf.org la sede de 2027. Las ediciones anteriores tuvieron lugar en el Tbilisi Sports Palace, el gran pabellón cubierto de la ciudad.
+    a: La IJF indica en ijf.org la sede de 2027. La edición de 2026 tuvo lugar en el Olympic Sports Palace.
   - q: ¿Qué día conviene más asistir?
     a: Como cada jornada reúne categorías de peso distintas, los aficionados suelen elegir el día en que compiten las que siguen. En el bloque final de cada jornada se disputan las medallas y la afición local hace más ruido que nunca.
   - q: ¿Qué más se puede hacer en Tiflis?
-    a: Los visitantes suelen combinar la competición con el casco antiguo, los baños de azufre de Abanotubani, el teleférico a la fortaleza de Narikala y una cena en la avenida Rustaveli.
+    a: Los visitantes suelen combinar la competición con el casco antiguo, los baños de azufre de Abanotubani, el teleférico a la cresta de Narikala y una cena en la avenida Rustaveli. La fortaleza de Narikala está cerrada por restauración.
 ---
 
 ## Tres días sobre el tatami
@@ -28,7 +28,7 @@ En un Grand Slam, las 14 categorías de peso (siete masculinas y siete femeninas
 
 En Georgia, el judo y la lucha tienen rango de deporte nacional. El país cuenta además con una lucha tradicional propia, la chidaoba, y sus judocas cosechan muchas más medallas de las que cabría esperar por el tamaño de su población. Cada vez que un deportista local pisa el tatami, las gradas se llenan de banderas rojas y blancas y el estruendo es ensordecedor. Precisamente por ese ambiente, muchos aficionados que viajan para ver judo prefieren Tiflis a otras paradas más tranquilas del circuito.
 
-Las ediciones anteriores tuvieron lugar en el Tbilisi Sports Palace, el gran pabellón cubierto de la ciudad. La IJF indica en ijf.org la sede de 2027 junto con el programa. Los combates son breves: cuatro minutos de tiempo reglamentario, más el golden score si hace falta. Como se compite en dos o más tatamis a la vez, una sesión completa avanza con rapidez.
+La edición de 2026 tuvo lugar en el Olympic Sports Palace, con 386 judocas de 51 países inscritos. La IJF indica en ijf.org la sede de 2027 junto con el programa. Los combates son breves: cuatro minutos de tiempo reglamentario, más el golden score si hace falta. Como se compite en dos o más tatamis a la vez, una sesión completa avanza con rapidez.
 
 ## Entradas, programa y seguimiento del sorteo
 
@@ -39,7 +39,7 @@ Lo que suele hacer el público:
 - Acudir al bloque final si quiere ver podios, himnos y a la grada en su momento más ruidoso
 - Seguir en el móvil la retransmisión en directo de la IJF para no perderse lo que ocurre en los demás tatamis
 
-A finales de marzo, Tiflis vive el comienzo de la primavera: las máximas diurnas rondan a menudo los 10–15 °C y las noches son frescas. Los visitantes suelen combinar la competición con un paseo por el casco antiguo, los baños de azufre de Abanotubani y el teleférico que sube a la fortaleza de Narikala.
+A finales de marzo, Tiflis vive el comienzo de la primavera: las máximas diurnas rondan a menudo los 10–15 °C y las noches son frescas. Los visitantes suelen combinar la competición con un paseo por el casco antiguo, los baños de azufre de Abanotubani y el teleférico que sube a la cresta de Narikala. La fortaleza, junto a la estación superior, está cerrada por restauración.
 
 ## En la grada con la afición georgiana
 

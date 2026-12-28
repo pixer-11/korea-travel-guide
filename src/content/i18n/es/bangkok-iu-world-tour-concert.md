@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bangkok-iu-world-tour-concert
-srcHash: '7ec26c37db64'
+srcHash: '1066e691aa8f'
 title: 'Gira mundial de IU en Bangkok: fechas, entradas y recinto'
 description: La gira mundial de IU tiene dos fechas en Bangkok, el 16 y el 17 de enero de 2027. Ambas noches el escenario es el Estadio Nacional Rajamangala, en el barrio de Hua Mak, al este de la ciudad.
 quickAnswer: La gira mundial de IU tiene dos fechas en Bangkok, el 16 y el 17 de enero de 2027. Las dos noches el recinto es el Estadio Nacional Rajamangala, situado en Hua Mak, al este de la ciudad. Ambos conciertos empiezan a las 19:00 y todas las zonas tienen asientos, incluida la pista. AllTicket es la plataforma oficial de venta de entradas. A los visitantes les conviene comprar en su web, ya que en los mostradores de 7-Eleven se exige un documento de identidad tailandés. Como ninguna estación de tren queda junto a las puertas del estadio, los fans suelen combinar el Airport Rail Link con un breve trayecto en taxi o en Grab.
@@ -55,7 +55,7 @@ AllTicket es la plataforma oficial de venta de entradas y la venta general se ab
 
 En conciertos de esta envergadura abunda la reventa a través de redes sociales, y con ella las estafas. Comprar a través de la plataforma oficial o de su canal de reventa autorizado es la única garantía de que el código QR funcione. Para entrar suele exigirse la entrada electrónica, y algunos promotores la cotejan además con el documento de identidad del comprador. Las condiciones del promotor indican qué documentación pide cada concierto.
 
-Ambos conciertos empiezan a las 19:00. El promotor establece los horarios de apertura de puertas y las normas sobre bolsos, así que consulta el aviso oficial antes de salir.
+Ambos conciertos empiezan a las 19:00. El promotor fija los horarios de apertura de puertas y las normas sobre bolsos, y los publica en su aviso oficial.
 
 ## Varitas luminosas, regalos y costumbres en el estadio
 

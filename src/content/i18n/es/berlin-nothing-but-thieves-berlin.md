@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: berlin-nothing-but-thieves-berlin
-srcHash: 'aa18c3e0db93'
+srcHash: 'd092288de6de'
 title: 'Nothing But Thieves en Berlín: fechas, entradas y recinto'
 description: La cita berlinesa de Nothing But Thieves es el 29 de enero de 2027 en la Uber Eats Music Hall, en Friedrichshain. El concierto se trasladó allí desde el Max-Schmeling-Halle.
 quickAnswer: La cita berlinesa de Nothing But Thieves es el viernes 29 de enero de 2027 en la Uber Eats Music Hall, en Uber Platz, Friedrichshain. El concierto se trasladó allí desde el Max-Schmeling-Halle, y las entradas ya compradas siguen siendo válidas. Las puertas abren a las 18:30 y el comienzo está previsto a las 20:00. La estación de Warschauer Straße queda a unos cinco minutos a pie.
@@ -24,7 +24,7 @@ La fecha de Berlín es el viernes 29 de enero de 2027. El recinto es la Uber Eat
 
 El concierto forma parte de The Stray Dogs World Tour, nombre con el que figura la gira en la ficha de venta. Las puertas abren a las 18:30 y el comienzo está previsto a las 20:00. Gang of Youths son los teloneros y Tom A Smith abre la velada.
 
-Las entradas compradas para el Max-Schmeling-Halle siguen siendo válidas. Si la suya es de asiento, al llegar se le asigna una butaca en la nueva sala, así que conviene ir con tiempo. Una entrada de pie sigue siendo de pie. Las entradas para Berlín las vende Eventim, la mayor plataforma de venta de entradas de Alemania.
+Las entradas compradas para el Max-Schmeling-Halle siguen siendo válidas. A las entradas de asiento se les asigna una butaca de la nueva sala al llegar. Una entrada de pie sigue siendo de pie. Las entradas para Berlín las vende Eventim, la mayor plataforma de venta de entradas de Alemania.
 
 ## Una banda de Essex con público fiel en Alemania
 

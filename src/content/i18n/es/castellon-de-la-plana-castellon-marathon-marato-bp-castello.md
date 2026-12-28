@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: castellon-de-la-plana-castellon-marathon-marato-bp-castello
-srcHash: '5111ec4c1093'
+srcHash: '5da0055c3f62'
 title: 'Maratón de Castellón (Marató BP Castelló): fechas, inscripciones y ubicación (Castellón de la Plana)'
 description: La XVII Maratón de Castellón (Marató BP Castelló), en Castellón de la Plana, es el domingo 14 de febrero de 2027.
-quickAnswer: La XVII Maratón de Castellón (Marató BP Castelló), en Castellón de la Plana, es el domingo 14 de febrero de 2027. La salida está en la avenida Vila-real y la meta, en el Parque Ribalta. El programa incluye un maratón y una carrera de 10 km. Las inscripciones y el horario figuran en la página oficial de inscripción de rockthesport.com.
+quickAnswer: La XVII Maratón de Castellón (Marató BP Castelló), en Castellón de la Plana, es el domingo 14 de febrero de 2027. Primero sale la carrera de 10 km y, hacia las 9:15, el maratón, desde la avenida Vila-real y con meta en el Parque Ribalta. Los dorsales se entregan solo el viernes y el sábado anteriores, en la feria del corredor del Grau, y nunca el día de la prueba. Las inscripciones están en rockthesport.com.
 faq:
   - q: ¿Cuándo es la Maratón de Castellón 2027?
-    a: La XVII Marató BP Castelló es el domingo 14 de febrero de 2027. Tanto el maratón como la prueba de 10 km se disputan esa misma mañana.
+    a: La XVII Marató BP Castelló es el domingo 14 de febrero de 2027. Primero sale la carrera de 10 km y, hacia las 9:15, el maratón.
   - q: ¿Dónde están la salida y la meta?
     a: La salida está en la avenida Vila-real. La meta se sitúa en el Parque Ribalta (Parc Ribalta), el parque histórico próximo al centro de Castellón de la Plana.
   - q: ¿Dónde se publican las inscripciones y el horario de la carrera?
-    a: En la página del evento en rockthesport.com se encuentran las inscripciones, el horario, los detalles del recorrido y la información sobre la bolsa del corredor. También aparecen allí los precios de inscripción.
+    a: Las inscripciones y los precios están en la página del evento en rockthesport.com. Para correr el maratón hay que tener 18 años cumplidos el día de la prueba, y quien no tenga licencia española de atletismo paga una licencia de día al inscribirse. El reglamento y los horarios figuran en maratonbpcastellon.com.
   - q: ¿Es un recorrido apto para hacer buena marca?
     a: La carrera cuenta con una etiqueta World Athletics Label y su recorrido tiene fama de ser llano. Muchos corredores la eligen a finales del invierno como carrera objetivo para batir su marca personal.
   - q: ¿Cómo suelen llegar a Castellón los visitantes que acuden a la carrera?
@@ -22,7 +22,7 @@ faq:
 
 La carrera se disputa un domingo de mediados de febrero. La 17.ª Marató BP Castelló es el 14 de febrero de 2027. Los corredores toman la salida en la avenida Vila-real y cruzan la meta dentro del Parque Ribalta, el antiguo parque arbolado que se encuentra junto al centro de Castellón de la Plana.
 
-Esa mañana comparten las calles dos pruebas: el maratón completo y una carrera de 10 km. Gracias a esa combinación, la cita es tan popular como de élite. Atletas de clubes de toda la Comunidad Valenciana se colocan en la línea de salida junto a quienes debutan en la distancia, y las familias llenan las aceras con pancartas hechas a mano.
+Esa mañana comparten las calles dos pruebas: una carrera de 10 km y, justo después, hacia las 9:15, el maratón completo. Gracias a esa combinación, la cita es tan popular como de élite. Atletas de clubes de toda la Comunidad Valenciana se colocan en la línea de salida junto a quienes debutan en la distancia, y las familias llenan las aceras con pancartas hechas a mano.
 
 Febrero es un buen mes en esta costa. El Mediterráneo suaviza las mañanas de invierno, de modo que a la hora de la salida suele haber unos 10 °C, y al mediodía la temperatura ya es más agradable. Precisamente por eso acuden tantos corredores del norte de Europa.
 
@@ -30,12 +30,12 @@ Febrero es un buen mes en esta costa. El Mediterráneo suaviza las mañanas de i
 
 La prueba posee una etiqueta World Athletics Label. Con ella, el organismo que rige las carreras en ruta reconoce la medición del recorrido, el cronometraje y la organización. Para los atletas de club, supone que su resultado tiene validez oficial.
 
-En la página de inscripción del evento en rockthesport.com se reúnen las inscripciones, el horario completo y los detalles de la bolsa del corredor. Esa misma página recoge además:
+Las inscripciones se hacen en la página del evento en rockthesport.com, y el reglamento está en la web de la propia carrera, maratonbpcastellon.com. Esto es lo que más se les escapa a quienes vienen de fuera:
 
-- las categorías de inscripción del maratón y de los 10 km
-- la organización de la recogida de dorsales
-- los planos del recorrido y las normas de cronometraje
-- el reglamento oficial de la carrera
+- **Recogida del dorsal:** solo en la feria del corredor, en la sala El Grau, junto al Casino de Puerto Azahar, el viernes 12 de febrero de 17:00 a 20:00 y el sábado 13 de febrero de 10:00 a 14:00 y de 16:00 a 20:00. El día de la prueba no se entregan dorsales.
+- **Qué llevar:** el justificante de la inscripción y un documento de identidad. Otra persona puede recoger el dorsal con una autorización firmada.
+- **Edad y licencia:** el maratón exige 18 años cumplidos el día de la prueba, y quien no tenga licencia española necesita la licencia de día.
+- **Guardarropa:** en el colegio Gaetà Huguet, de 7:45 a 15:00.
 
 El maratón de Castellón es conocido por su recorrido llano, y buena parte de su atractivo reside ahí. Muchos participantes lo eligen como carrera objetivo de primavera con la vista puesta en mejorar su marca personal.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore-westlife-25-the-anniversary-world-tour
-srcHash: '32f55bf60bc7'
+srcHash: '2cfb58341232'
 title: 'Westlife 25: The Anniversary World Tour en Singapur: fechas, entradas y recinto'
 description: 'Westlife 25: The Anniversary World Tour tiene en Singapur las fechas del 16, 17 y 18 de enero de 2027. Las entradas corresponden a las tres noches en el Singapore Indoor Stadium, situado en Kallang.'
 quickAnswer: 'Las fechas de Westlife 25: The Anniversary World Tour en Singapur son el 16, el 17 y el 18 de enero de 2027. Las entradas corresponden a las tres noches en el Singapore Indoor Stadium, en Kallang. La tercera noche se sumó después de las dos primeras. La estación Stadium de la línea Circle (Circle Line) del MRT da servicio al recinto. En su web oficial, el organizador publica los enlaces de venta y los horarios de los conciertos.'
@@ -65,6 +65,6 @@ En Singapur apenas se usa el efectivo. En los tornos del MRT se puede pagar con 
 
 ## Antes y después, en torno al Sports Hub
 
-Kallang Wave Mall es el centro comercial conectado al Sports Hub, y antes de que se abran las puertas sus restaurantes y su patio de comidas se llenan de público. Al otro lado de la calle, Leisure Park Kallang ofrece más cadenas informales y un cine.
+Kallang Wave Mall es el centro comercial conectado al Sports Hub, y antes de que se abran las puertas sus restaurantes y su patio de comidas se llenan de público. Está en obras hasta 2028, así que algunos locales están cerrados. Al otro lado de la calle, Leisure Park Kallang ofrece más cadenas informales y un cine.
 
 Para una auténtica cena de puestos callejeros, Old Airport Road Food Centre queda a un breve trayecto en taxi. Es uno de los centros de comida callejera (hawker centres) más conocidos de la ciudad: bajo un mismo tejado alargado se suceden puestos de char kway teow, satay y rojak. Como suelen cerrar a última hora de la tarde, resulta más adecuado para comer antes del concierto que después.

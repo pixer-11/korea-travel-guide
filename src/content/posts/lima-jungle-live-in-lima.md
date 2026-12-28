@@ -1,13 +1,13 @@
 ---
 title: 'Jungle Live in Lima: Dates, Tickets & Venue (Lima)'
-description: Jungle Live in Lima has one date, March 24, 2027, at Multiespacio Costa 21 on the San Miguel seafront, and tickets are sold on teleticket.com.pe.
+description: Jungle Live in Lima is on Wednesday, March 24, 2027, at 9pm, at Multiespacio Costa 21 on the San Miguel seafront, with tickets on teleticket.com.pe.
 country: Peru
 region: Lima
 category: event
 pubDate: '2026-12-27'
 eventStartDate: '2027-03-24'
 eventEndDate: '2027-03-24'
-eventVerifiedOn: '2026-12-27'
+eventVerifiedOn: '2026-12-28'
 eventRecurring: false
 eventVenue: Multiespacio Costa 21
 eventOffers:
@@ -32,12 +32,12 @@ gallery:
 tags:
   - lima
   - event
-quickAnswer: Jungle Live in Lima has one date, March 24, 2027, at Multiespacio Costa 21 on the San Miguel seafront, and tickets are sold on teleticket.com.pe. The date is a Wednesday, so most fans come straight from work through Lima's evening traffic and use a ride app to get home along the Costa Verde.
+quickAnswer: Jungle Live in Lima is on Wednesday, March 24, 2027, at 9pm, at Multiespacio Costa 21 on the San Miguel seafront, with tickets on teleticket.com.pe. Children under 10 can't enter, and anyone aged 10 to 17 needs an adult with a ticket for the same zone. Most fans come straight from work through Lima's evening traffic and use a ride app to get home along the Costa Verde.
 faq:
   - q: When and where is Jungle Live in Lima?
-    a: The date is Wednesday, March 24, 2027, and the venue is Multiespacio Costa 21, an events space on the Circuito de Playas along the Costa Verde in San Miguel, Lima.
+    a: The date is Wednesday, March 24, 2027, with a 9pm start, and the venue is Multiespacio Costa 21, an events space on the Circuito de Playas along the Costa Verde in San Miguel, Lima.
   - q: Where are tickets for Jungle in Lima sold?
-    a: Tickets are sold on Teleticket, at teleticket.com.pe. The event page there lists the ticket zones, their prices and the purchase link.
+    a: Tickets are sold on Teleticket, at teleticket.com.pe, with a limit of four per customer. The zones are VIP and General, and a handful of places are kept for people with disabilities.
   - q: How do people get to Multiespacio Costa 21?
     a: Most concertgoers take a ride app such as Uber, Cabify or InDrive, or a taxi, down to the coastal road below San Miguel. Weekday evening traffic is heavy, and after the show pickups are slow because so many people order cars at once.
   - q: What should I wear to a March concert at Costa 21?
@@ -46,21 +46,22 @@ faq:
     a: Plaza San Miguel shopping centre is up on the clifftop in San Miguel and works for a quick meal. Miraflores and Barranco, further along the Costa Verde, have most of Lima's restaurants and are where visitors usually stay.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 ## A midweek night of falsetto soul
 
-The Lima date is Wednesday, March 24, 2027. The venue is Multiespacio Costa 21, an events ground on the coastal strip of San Miguel, where the Costa Verde road runs between the cliffs and the Pacific.
+The Lima date is Wednesday, March 24, 2027, at 9pm. The special guests are the band Sports. The venue is Multiespacio Costa 21, an events ground on the coastal strip of San Miguel, where the Costa Verde road runs between the cliffs and the Pacific.
 
 March is the tail end of Lima's summer. Days usually reach around 26°C (79°F), and evenings drop toward 20°C (68°F) with a damp breeze off the ocean. That breeze matters at a seafront venue. A light layer you can tie round your waist while dancing is what most people bring.
 
 ## What Jungle brings to a stage
 
-Jungle is the London project built around Josh Lloyd-Watson and Tom McFarland. Their sound sits where modern soul, disco and funk meet. The hooks rest on stacked falsetto harmonies over basslines made for moving, not standing still.
+Jungle is the London project built around Josh Lloyd-Watson and Tom McFarland. Singer and producer Lydia Kitto has been a permanent member since 2023. Their sound sits where modern soul, disco and funk meet. The hooks rest on stacked falsetto harmonies over basslines made for moving, not standing still.
 
-Their self-titled debut in 2014 carried "Busy Earnin'" and "Time", and it earned a Mercury Prize nomination. Later albums added "Casio", "Keep Moving" and "Back On 74", the track whose dance video spread across social media. Fans who know Jungle from those one-take choreographed videos tend to arrive expecting to dance. The crowd usually obliges.
+Their self-titled debut in 2014 carried "Busy Earnin'" and "Time", and it earned a Mercury Prize nomination. Later albums added "Casio", "Keep Moving" and "Back On 74", the track whose dance video spread across social media. This tour presents *Sunshine*, the album they released in August 2026. Fans who know Jungle from those one-take choreographed videos tend to arrive expecting to dance. The crowd usually obliges.
 
-On stage the duo play with a full band and backing singers, so the recordings' layered vocals come out live rather than from a laptop. The setlist for this night is the band's own business. The songs above are the ones a Lima crowd sings back.
+On stage they play with a full band and backing singers, so the recordings' layered vocals come out live rather than from a laptop. The Lima show mixes the new songs with their biggest hits.
 
 ## Multiespacio Costa 21 and the San Miguel shoreline
 
@@ -70,7 +71,9 @@ The surroundings are coastal rather than urban. You have the ocean on one side a
 
 ## Tickets on teleticket.com.pe
 
-Tickets and ticket zones for Jungle Live in Lima are sold on teleticket.com.pe, Peru's main concert ticketing platform. The event page there carries the zones, their prices and the purchase link. It is the source fans rely on for this show.
+Tickets for Jungle Live in Lima are sold on teleticket.com.pe, Peru's main concert ticketing platform. There are two zones, VIP and General, plus a handful of places for people with disabilities. The limit is four tickets per customer. Teleticket delivers tickets to Apple Wallet or Google Wallet, as a PDF, or printed at its sales points in Lima and Arequipa.
+
+Children under 10 are not admitted. Anyone aged 10 to 17 needs a responsible adult who has a ticket for the same zone and stays beside them, and both can be asked for their ID at the entrance. The organiser recommends the concert for ages 14 and up.
 
 Resale offers circulate on social media for most big Lima concerts. Buyers who stay with the official Teleticket page avoid the duplicated QR codes that turn up at the entrance.
 
@@ -88,7 +91,7 @@ A few habits make a big Costa 21 concert easier:
 
 - **Paying:** Cards are common at the bars and food stands, and Peruvians also pay by phone with Yape or Plin. A little cash in soles still helps with street vendors outside.
 - **Your ticket:** Fans keep the Teleticket QR code downloaded or screenshotted. Mobile signal often struggles when a full crowd sits on the same patch of coast.
-- **ID:** Peruvians carry their DNI and visitors carry their passport or a copy, since bar staff ask for proof of age.
+- **ID:** Peruvians carry their DNI and visitors their passport, since bar staff ask for proof of age and families can be asked for ID at the entrance.
 - **Bags:** Small bags clear the entrance checks fastest. Bulky backpacks slow the line.
 - **Language:** Staff and security speak Spanish. "¿Dónde está la entrada de [zone name]?" gets you to the right gate.
 

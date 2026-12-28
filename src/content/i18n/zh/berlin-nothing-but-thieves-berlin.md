@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: berlin-nothing-but-thieves-berlin
-srcHash: 'aa18c3e0db93'
+srcHash: 'd092288de6de'
 title: Nothing But Thieves柏林演出：日期、门票与场馆
 description: Nothing But Thieves柏林站日期为2027年1月29日，地点是弗里德里希斯海因的Uber Eats Music Hall。演出已从马克斯·施梅林体育馆改到这里。
 quickAnswer: Nothing But Thieves柏林站日期为2027年1月29日（星期五），地点是弗里德里希斯海因区Uber Platz上的Uber Eats Music Hall。演出已从最初公布的马克斯·施梅林体育馆（Max-Schmeling-Halle）改到这里，已购门票继续有效。入场时间为晚上6:30，预定晚上8点开演。从华沙大街站（Warschauer Straße）步行约5分钟即到。
@@ -24,7 +24,7 @@ faq:
 
 这场演出是The Stray Dogs World Tour巡演的一站，巡演名称以售票页面上的写法为准。入场时间为晚上6:30，预定晚上8点开演。嘉宾乐队是Gang of Youths，暖场由Tom A Smith担任。
 
-为马克斯·施梅林体育馆场次购买的门票继续有效。如果你买的是坐票，到场后会在新场馆分到座位，所以早点到比较稳妥。站票仍为站票。柏林站门票由德国最大的票务平台Eventim发售。
+为马克斯·施梅林体育馆场次购买的门票继续有效。坐票的新座位在到场后分配。站票仍为站票。柏林站门票由德国最大的票务平台Eventim发售。
 
 ## 一支在德国拥有稳定乐迷的埃塞克斯乐队
 

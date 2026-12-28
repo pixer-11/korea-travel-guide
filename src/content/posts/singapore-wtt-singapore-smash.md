@@ -41,8 +41,8 @@ faq:
     a: Kallang Wave Mall, in The Kallang, has a food court and restaurants. For hawker food, Old Airport Road Food Centre is two Circle Line stops away at Dakota (CC8).
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-22'
-updatedDate: '2026-12-24'
+eventVerifiedOn: '2026-12-28'
+updatedDate: '2026-12-28'
 ---
 
 ## Eleven days of table tennis under one roof
@@ -96,7 +96,7 @@ Singapore pays by card and phone nearly everywhere, the arena concessions includ
 
 ## Eating around Kallang between sessions
 
-The quickest food is next door. Kallang Wave Mall is in The Kallang and has a food court and casual restaurants, which is where most spectators go between sessions.
+The quickest food is next door. Kallang Wave Mall is in The Kallang and has a food court and casual restaurants, which is where most spectators go between sessions. Some shops are shut during a renovation that runs until 2028.
 
 For a proper hawker meal, Old Airport Road Food Centre is two stops east on the Circle Line at Dakota station (CC8). It is one of Singapore's best-known hawker centres, a long open-sided hall with rows of stalls selling dishes such as:
 

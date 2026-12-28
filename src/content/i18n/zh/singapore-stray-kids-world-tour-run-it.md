@@ -1,13 +1,13 @@
 ---
 lang: zh
 slug: singapore-stray-kids-world-tour-run-it
-srcHash: 'dd3d8fdcb59b'
+srcHash: '86eeda453e0a'
 title: Stray Kids World Tour <Run It>新加坡站：日期、门票与场馆
 description: Stray Kids World Tour <Run It>新加坡站共两场，日程为2027年3月6日至7日，场地是位于加冷（Kallang）新加坡体育城内的新加坡室内体育馆。
 quickAnswer: Stray Kids World Tour <Run It>新加坡站共两场，日程为2027年3月6日至7日，场地是位于加冷（Kallang）新加坡体育城内的新加坡室内体育馆。门票和座位图在ticketmaster.sg发售。歌迷一般搭乘地铁环线（Circle Line），在体育场站（Stadium）下车前往。
 faq:
   - q: Stray Kids World Tour <Run It>新加坡站在什么时间、什么地点举行？
-    a: 新加坡站日程为2027年3月6日和7日，两晚的场地都是加冷新加坡体育城内的新加坡室内体育馆。
+    a: 新加坡站日程为2027年3月6日和7日，均为傍晚6点开演，两晚的场地都是加冷新加坡体育城内的新加坡室内体育馆。
   - q: 门票在哪里发售？
     a: 门票、座位图和各档票价都在新加坡Ticketmaster官网ticketmaster.sg上。在其他渠道购票，尤其是通过社交媒体上的转卖者，很可能买到假票或重复票。
   - q: 歌迷怎样前往新加坡室内体育馆？
@@ -15,14 +15,14 @@ faq:
   - q: 歌迷通常会带些什么？
     a: 歌迷一般会带上充好电的应援棒、充电宝，备一把小伞应对3月的雷阵雨，再准备些消暑的东西，因为白天气温在31°C左右。大包、专业相机和外带食物都在场馆的违禁物品之列。
   - q: 场馆附近哪里可以吃饭？
-    a: 紧挨着场馆的加冷Wave购物中心（Kallang Wave Mall）里餐饮选择很多。同区的旧机场路熟食中心（Old Airport Road Food Centre）是有名的小贩中心，打车很快就到，散场后不少人会去那里吃东西。
+    a: 紧挨着场馆的加冷Wave购物中心（Kallang Wave Mall）里餐饮选择很多。翻新工程要持续到2028年，部分店铺暂停营业。同区的旧机场路熟食中心（Old Airport Road Food Centre）是有名的小贩中心，打车很快就到，散场后不少人会去那里吃东西。
 ---
 
 ## 加冷两夜
 
-新加坡站日程为2027年3月6日和7日。Stray Kids World Tour <Run It>的这两场演出都在新加坡室内体育馆举行。这一站属于巡演中的室内场馆场次，而非大型体育场演出，因此即便坐在最高层，离舞台也不算太远。
+新加坡站日程为2027年3月6日（星期六）和7日（星期日）。两场均为傍晚6点开演，下午4点开始入场。Stray Kids World Tour <Run It>的这两场演出都在新加坡室内体育馆举行。这一站属于巡演中的室内场馆场次，而非大型体育场演出，因此即便坐在最高层，离舞台也不算太远。
 
-Stray Kids是JYP Entertainment旗下的男团，2018年出道。团内的创作小分队3RACHA由方灿、徐彰彬和韩知城组成，团队的大部分作品都由他们自己包办词曲和制作。粉丝名为STAY，大家冲着力度十足的编舞和成员们在歌曲间隙的聊天而来。本页不涉及歌单和演出时长。
+Stray Kids是JYP Entertainment旗下的男团，2018年出道。团内的创作小分队3RACHA由方灿、徐彰彬和韩知城组成，团队的大部分作品都由他们自己包办词曲和制作。粉丝名为STAY，大家冲着力度十足的编舞和成员们在歌曲间隙的聊天而来。
 
 ## 斜屋顶下的场馆
 

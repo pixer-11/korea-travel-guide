@@ -38,7 +38,8 @@ heroImage:
   focus:
     x: 50
     'y': 35
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-28'
+updatedDate: '2026-12-28'
 ---
 
 ## Two days, dozens of short matches
@@ -88,7 +89,7 @@ A few practical patterns:
 
 Food inside the stadium is fine for a quick bite. Many fans head out between sessions, though, because some of Singapore's better eating is close by.
 
-- **Kallang Wave Mall** has casual chains and food-court options a short walk from the gates.
+- **Kallang Wave Mall** has casual chains and food-court options a short walk from the gates. Some shops are shut during a renovation that runs until 2028.
 - **Old Airport Road Food Centre** is one of the city's best-known hawker centres, two stops up the Circle Line near Dakota MRT (CC8). People go for its char kway teow, satay and rojak stalls.
 - **Leisure Park Kallang**, beside the basin, holds more restaurants and is often quieter than the mall.
 

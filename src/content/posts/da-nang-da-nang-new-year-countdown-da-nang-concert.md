@@ -32,7 +32,7 @@ faq:
   - q: Where does it take place?
     a: The countdown stage is on Bach Dang pedestrian street, the stretch along the west bank of the Han River just south of Dragon Bridge. The Da Nang Concert is about 2km north of the bridge, at the Da Nang Museum, 42 Bach Dang.
   - q: Who performs at the Da Nang Concert, and does it need tickets?
-    a: A contemporary symphony orchestra, Vietnamese opera singers and ballroom dancers perform. It does have tickets. The city set aside 500 of them for visitors, handed out through travel companies, so ask your hotel or tour operator before you go.
+    a: A contemporary symphony orchestra, Vietnamese opera singers and ballroom dancers perform. It does have tickets. The city set aside 500 of them for visitors, handed out through travel companies, which makes a hotel or tour operator the place to ask.
   - q: How do I get there from the airport?
     a: Da Nang International Airport is about 3km from the riverfront, a short Grab ride. Bach Dang is closed to traffic between APEC Park and Binh Minh 10 Street from December 25 to January 7, so get out on 2 Thang 9 Street and walk the last block.
   - q: What is nearby for the days after New Year?

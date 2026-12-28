@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-27'
 eventStartDate: '2027-03-26'
 eventEndDate: '2027-03-28'
-eventVerifiedOn: '2026-12-27'
+eventVerifiedOn: '2026-12-28'
 eventRecurring: true
 eventOrganizer:
   name: International Judo Federation (IJF)
@@ -34,13 +34,14 @@ faq:
   - q: Where are tickets and the schedule published?
     a: The organiser, the International Judo Federation, publishes ticket information and the daily schedule on ijf.org. Prices are shown there.
   - q: Which venue hosts it?
-    a: The IJF lists the 2027 venue on ijf.org. Earlier editions were held at the Tbilisi Sports Palace, the city's large indoor arena.
+    a: The IJF lists the 2027 venue on ijf.org. The 2026 edition was held at the Olympic Sports Palace.
   - q: Which day is best to attend?
     a: Each day covers different weight categories, so fans usually pick the day featuring the categories they follow. The final block of each day brings the medal contests and the loudest home crowd.
   - q: What else is there to do nearby in Tbilisi?
-    a: Visitors typically pair the event with the Old Town, the sulphur baths of Abanotubani, the cable car to Narikala Fortress and dinner along Rustaveli Avenue.
+    a: Visitors typically pair the event with the Old Town, the sulphur baths of Abanotubani, the cable car up to the Narikala ridge and dinner along Rustaveli Avenue. Narikala Fortress itself is closed for restoration.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 ## Three days on the tatami
@@ -53,7 +54,7 @@ Grand Slams usually spread the 14 weight categories, seven men's and seven women
 
 Georgia treats judo and wrestling as national sports. The country also has its own folk wrestling, chidaoba, and Georgian judoka win medals far beyond the size of the population. When a home athlete steps onto the mat, the arena fills with red-and-white flags and a wall of noise. That noise is the reason many travelling fans pick Tbilisi over quieter Tour stops.
 
-Earlier editions were staged at the Tbilisi Sports Palace, the city's large indoor arena. The IJF lists the 2027 venue alongside the schedule on ijf.org. Matches are short, four minutes of regular time plus golden score. A full session moves quickly between two or more mats running side by side.
+The 2026 edition was staged at the Olympic Sports Palace, with 386 judoka from 51 nations entered. The IJF lists the 2027 venue alongside the schedule on ijf.org. Matches are short, four minutes of regular time plus golden score. A full session moves quickly between two or more mats running side by side.
 
 ## Tickets, schedule and following the draw
 
@@ -64,7 +65,7 @@ What attendees usually do:
 - Come for the final block if they want podiums, anthems and the loudest crowd
 - Follow the IJF's live stream on a phone to track the other mats
 
-Late March in Tbilisi is early spring, with daytime highs often around 10–15°C (50–59°F) and cool evenings. Visitors typically pair the competition with the Old Town, the sulphur baths of Abanotubani and the cable car up to Narikala Fortress.
+Late March in Tbilisi is early spring, with daytime highs often around 10–15°C (50–59°F) and cool evenings. Visitors typically pair the competition with the Old Town, the sulphur baths of Abanotubani and the cable car up to the Narikala ridge. The fortress beside the top station is closed for restoration.
 
 ## Sitting in with the Georgian fans
 

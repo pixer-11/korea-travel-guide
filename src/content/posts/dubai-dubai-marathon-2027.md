@@ -65,7 +65,7 @@ The organiser publishes the full route on the official race site.
 
 Road closures shape race morning, and the Metro is no help for the early starts. It opens at 8am on Sundays, when both marathons are already under way. Runners come by taxi, by ride-hailing app or in their own car, and walk the last stretch.
 
-- **Taxis and Careem:** the drop-off and pick-up point is on Al Wasl Road. Book ahead, and be there at least 90 minutes before your start
+- **Taxis and Careem:** the drop-off and pick-up point is on Al Wasl Road. Runners usually book ahead, and the organiser asks them to be there at least 90 minutes before their start
 - **By car:** don't park near the start or finish, because the roads there are closed. The Mall of the Emirates and Al Barsha area is one option, with a footbridge at the Metro station leading towards the start
 - **Metro:** too late for the marathon and the 10km, but fine for the way back. The Red Line stops at Mall of the Emirates, near where Umm Suqeim Road meets Sheikh Zayed Road
 - **Staying nearby:** visiting runners often book hotels in Umm Suqeim, Al Barsha or along Jumeirah Beach Road, within walking or short-ride distance of the start

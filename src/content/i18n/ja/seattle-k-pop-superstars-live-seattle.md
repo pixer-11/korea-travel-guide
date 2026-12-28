@@ -1,13 +1,13 @@
 ---
 lang: ja
 slug: seattle-k-pop-superstars-live-seattle
-srcHash: '16779102e072'
-title: K-POP Superstars Live - Seattle：日程・チケット・会場ガイド（シアトル）
-description: K-POP Superstars Live - Seattleの公演日は2027年1月24日（日）です。会場はシアトルのダウンタウン北端、セカンド・アベニュー沿いのムーア・シアター（The Moore Theatre）で、開場は午後4時、開演は午後5時です。
-quickAnswer: K-POP Superstars Live - Seattleの公演日は2027年1月24日（日）です。会場はシアトルのダウンタウン北端、セカンド・アベニュー沿いに建つムーア・シアター（The Moore Theatre）で、開場は午後4時、開演は午後5時です。主催はSTG PresentsとLocomotive Liveの2社で、ムーア・シアターのチケット販売はSTG Presentsが担当しています。
+srcHash: 'da6216a94957'
+title: K-POP Superstars Live - Seattle（トリビュートショー）：日程・チケット・会場ガイド（シアトル）
+description: K-POP Superstars Live - Seattleは、K-POPのヒット曲をカバーするトリビュートショーです。公演日は2027年1月24日（日）、会場はムーア・シアター、開場は午後4時、開演は午後5時です。
+quickAnswer: K-POP Superstars Live - Seattleは、K-POPと映画『KPOPガールズ！デーモン・ハンターズ』の曲をカバーするトリビュートショーです。公演日は2027年1月24日（日）、会場はムーア・シアター（The Moore Theatre）で、開場は午後4時、開演は午後5時です。BTSやBLACKPINK、KATSEYEなどの曲を歌うのはこのショーの出演者で、グループ本人は出演しません。会場はシアトルのダウンタウン北端、セカンド・アベニュー沿いにあり、チケット販売はSTG Presentsが担当しています。
 faq:
   - q: K-POP Superstars Live - Seattleの日時と会場を教えてください。
-    a: 公演日は2027年1月24日（日）、会場はシアトルのセカンド・アベニューとバージニア・ストリート（Virginia Street）の角にあるムーア・シアターです。開場は午後4時、開演は午後5時です。
+    a: 公演日は2027年1月24日（日）、会場はシアトルのセカンド・アベニューとバージニア・ストリート（Virginia Street）の角にあるムーア・シアターです。開場は午後4時、開演は午後5時です。全席指定で、年齢制限はありません。
   - q: チケットはどこで販売していますか？
     a: 主催はSTG PresentsとLocomotive Liveです。ムーア・シアターのボックスオフィスとチケット販売はSTG Presentsが運営しており、同社のイベントページに料金と座席が掲載されています。
   - q: 公共交通機関でムーア・シアターへ行くには？
@@ -20,9 +20,9 @@ faq:
 
 ## 日曜の夕方から楽しむK-POPの夜
 
-K-POP Superstars Live - Seattleの公演日は2027年1月24日（日）、会場はムーア・シアター（The Moore Theatre）です。開場は午後4時、開演は午後5時です。コンサートとしては早めのスタートなので、終演後はゆっくり夕食を楽しめます。
+K-POP Superstars Live - Seattleの公演日は2027年1月24日（日）、会場はムーア・シアター（The Moore Theatre）です。開場は午後4時、開演は午後5時です。グループ本人のコンサートではなく、トリビュートショーです。出演者がBTS、TXT、ROSÉ、FIFTY FIFTY、KATSEYE、ジョングク、BLACKPINKの曲と、映画『KPOPガールズ！デーモン・ハンターズ』に登場するHUNTR/Xやサジャ・ボーイズの曲を披露します。劇場の案内にも、もとのアーティストとは関係のない公演だと記されています。早めのスタートなので、終演後はゆっくり夕食を楽しめます。
 
-主催はSTG PresentsとLocomotive Liveの2社です。STG Presentsとはシアトル・シアター・グループ（Seattle Theatre Group）のことで、ムーア・シアターのほか、パラマウント・シアターとネプチューン・シアターも運営する非営利団体です。同劇場のチケットは同団体のボックスオフィスが扱っており、チケットページには出演者と座席が掲載されています。
+主催はSTG PresentsとLocomotive Liveの2社です。STG Presentsとはシアトル・シアター・グループ（Seattle Theatre Group）のことで、ムーア・シアターのほか、パラマウント・シアターとネプチューン・シアターも運営する非営利団体です。同劇場のチケットは同団体のボックスオフィスが扱っており、全席指定です。
 
 ## ムーア・シアターの館内
 

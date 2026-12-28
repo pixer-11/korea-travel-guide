@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: da-nang-da-nang-new-year-countdown-da-nang-concert
-srcHash: '82fa984aa44e'
+srcHash: 'd9cf03d9074c'
 title: 'Cuenta atrás de Año Nuevo y Concierto de Da Nang: fechas, entradas y ubicación (Da Nang)'
 description: Las fechas de la Cuenta atrás de Año Nuevo y Concierto de Da Nang son del 30 de diciembre de 2026 al 3 de enero de 2027. La cuenta atrás se celebra en Bach Dang, junto al puente del Dragón.
 quickAnswer: Las fechas de la Cuenta atrás de Año Nuevo y Concierto de Da Nang (Da Nang New Year Countdown & Da Nang Concert) son del 30 de diciembre de 2026 al 3 de enero de 2027. El espectáculo de la cuenta atrás tiene lugar en la calle peatonal Bach Dang, justo al sur del puente del Dragón, desde las 23:00 del 31 de diciembre hasta las 00:15 del día siguiente. Los fuegos artificiales de medianoche se lanzan desde el puente Nguyen Van Troi, aproximadamente 1km más al sur. El Concierto de Da Nang es un espectáculo aparte que se celebra la noche del 1 de enero en el Museo de Da Nang, en el número 42 de Bach Dang.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Dónde es?
     a: El escenario de la cuenta atrás está en la calle peatonal Bach Dang, en el tramo que bordea la orilla oeste del río Han justo al sur del puente del Dragón. El Concierto de Da Nang se celebra unos 2km al norte del puente, en el Museo de Da Nang, en el número 42 de Bach Dang.
   - q: ¿Quién actúa en el Concierto de Da Nang? ¿Hace falta entrada?
-    a: Actúan una orquesta sinfónica contemporánea, cantantes de ópera vietnamitas y bailarines de salón. Sí, hace falta entrada. La ciudad ha reservado 500 para los visitantes y las distribuye a través de agencias de viajes, así que consulte con su hotel o su operador turístico antes de ir.
+    a: Actúan una orquesta sinfónica contemporánea, cantantes de ópera vietnamitas y bailarines de salón. Sí, hace falta entrada. La ciudad ha reservado 500 para los visitantes y las distribuye a través de agencias de viajes, así que quien puede informar es el hotel o el operador turístico.
   - q: ¿Cómo se llega desde el aeropuerto?
     a: El Aeropuerto Internacional de Da Nang está a unos 3km de la ribera, un trayecto corto en Grab. Del 25 de diciembre al 7 de enero, Bach Dang está cerrada al tráfico entre el parque APEC y la calle Binh Minh 10, así que bájese en la calle 2 Thang 9 y recorra a pie la última manzana.
   - q: ¿Qué se puede visitar cerca en los días posteriores al Año Nuevo?

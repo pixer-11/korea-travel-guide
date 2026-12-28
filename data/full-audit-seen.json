@@ -12191,7 +12191,7 @@
  "milan-aespa-synk-compl-xity-world-tour": {
   "bodyHash": "b817f26001e2",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T16:08:23.667Z",
+  "at": "2026-12-28T01:54:08.403Z",
   "result": null
  },
  "mexico-city-xg-world-tour-the-core": {
@@ -18282,7 +18282,7 @@
  "hong-kong-atp-hong-kong-tennis-open": {
   "bodyHash": "3cbd09e8438e",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T16:08:23.667Z",
+  "at": "2026-12-28T01:54:08.403Z",
   "result": null
  },
  "hong-kong-hong-kong-open-badminton": {
@@ -19563,9 +19563,9 @@
   "result": null
  },
  "dubai-dubai-marathon-2027": {
-  "bodyHash": "be195ed2ca7e",
+  "bodyHash": "4be976cc5759",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T16:08:23.667Z",
+  "at": "2026-12-28T01:54:08.403Z",
   "result": null
  },
  "hong-kong-hong-kong-winterfest": {
@@ -19795,7 +19795,7 @@
  "melbourne-australian-open-2027": {
   "bodyHash": "3ab41eff9dd4",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T16:08:23.667Z",
+  "at": "2026-12-28T01:54:08.403Z",
   "result": null
  },
  "melbourne-bts-world-tour-arirang": {
@@ -27308,7 +27308,7 @@
  "ho-chi-minh-city-tet-lunar-new-year-festival": {
   "bodyHash": "6dfcf3fac7df",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T16:08:23.667Z",
+  "at": "2026-12-28T01:54:08.403Z",
   "result": null
  },
  "hwacheon-hwacheon-sancheoneo-ice-festival": {
@@ -27836,7 +27836,7 @@
  "da-nang-da-nang-new-year-countdown-da-nang-concert": {
   "bodyHash": "bb857b5ea081",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T16:08:23.667Z",
+  "at": "2026-12-28T01:54:39.392Z",
   "result": null
  },
  "assago-cesare-cremonini-concerts-milan": {
@@ -28971,9 +28971,9 @@
   "result": null
  },
  "singapore-wtt-singapore-smash": {
-  "bodyHash": "f41f33c73539",
+  "bodyHash": "c4b5eac0578c",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-28T18:39:01.947Z",
+  "at": "2026-12-28T01:48:48.290Z",
   "result": null
  },
  "nanterre-d-awards-txt-ateez-p1harmony-k-pop-concert": {
@@ -29559,24 +29559,14 @@
  "seoul-sung-si-kyung-year-end-concert": {
   "bodyHash": "7177ed770f5d",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T16:08:23.667Z",
+  "at": "2026-12-28T01:54:08.403Z",
   "result": null
  },
  "singapore-hsbc-svns-singapore-rugby-sevens": {
-  "bodyHash": "01a3b8e807d3",
+  "bodyHash": "9a8bb6c4062d",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-28T18:39:35.400Z",
-  "result": {
-   "slug": "singapore-hsbc-svns-singapore-rugby-sevens",
-   "category": "event",
-   "region": "Singapore",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "In a late-January Singapore, that roof matters"
-    }
-   ]
-  }
+  "at": "2026-12-28T01:48:48.290Z",
+  "result": null
  },
  "singapore-riize-riizing-loud-world-tour": {
   "bodyHash": "f7f7ba9ef971",
@@ -30975,7 +30965,7 @@
  "tokyo-wrestle-kingdom-new-japan-pro-wrestling": {
   "bodyHash": "e7d96a908a4a",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T21:49:56.558Z",
+  "at": "2026-12-28T01:54:08.403Z",
   "result": null
  },
  "turin-irama-a-chi-ci-sara-sempre-palasport-tour": {
@@ -31177,7 +31167,7 @@
  "kuala-lumpur-bigbang-2026-world-tour-kuala-lumpur": {
   "bodyHash": "e6e11484224a",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T16:08:23.667Z",
+  "at": "2026-12-28T01:54:08.403Z",
   "result": null
  },
  "kuala-lumpur-chinese-new-year-celebrations": {
@@ -31447,7 +31437,7 @@
  "rosario-rosario-challenger-atp-challenger-tour": {
   "bodyHash": "0b1f14cca20f",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T21:26:47.833Z",
+  "at": "2026-12-28T01:54:08.403Z",
   "result": null
  },
  "tashkent-caex-horeca-uzfpt-2027": {
@@ -33489,9 +33479,9 @@
   "result": null
  },
  "bangkok-iu-world-tour-concert": {
-  "bodyHash": "e2fadff15cd2",
+  "bodyHash": "a6138efc0315",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T16:08:23.667Z",
+  "at": "2026-12-28T01:54:08.403Z",
   "result": null
  },
  "buenos-aires-jack-johnson-in-buenos-aires": {
@@ -33607,7 +33597,7 @@
  "macau-f4-meteor-garden-reunion-world-tour-f-forever-macau": {
   "bodyHash": "2051b8221db4",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T16:08:23.667Z",
+  "at": "2026-12-28T01:54:08.403Z",
   "result": null
  },
  "macau-taeyeon-concert-f-l-y-in-macau": {
@@ -33925,20 +33915,10 @@
   "result": null
  },
  "singapore-westlife-25-the-anniversary-world-tour": {
-  "bodyHash": "e07b8b9bd1ba",
+  "bodyHash": "29ba20fbc205",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-26T18:40:26.127Z",
-  "result": {
-   "slug": "singapore-westlife-25-the-anniversary-world-tour",
-   "category": "event",
-   "region": "Singapore",
-   "prose": [
-    {
-     "type": "invented-specifics",
-     "quote": "Some shops are shut during a renovation that runs until 2028."
-    }
-   ]
-  }
+  "at": "2026-12-28T01:48:48.290Z",
+  "result": null
  },
  "sydney-australia-day": {
   "bodyHash": "92940715e69f",
@@ -34071,7 +34051,7 @@
  "ras-al-khaimah-raknye-new-year-s-eve-festival": {
   "bodyHash": "c57a98d4293c",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T16:08:23.667Z",
+  "at": "2026-12-28T01:54:08.403Z",
   "result": null
  },
  "singapore-doh-kyung-soo-day-off-tour": {
@@ -35911,7 +35891,7 @@
  "istanbul-aida-garifullina-murat-karahan-new-year-concert": {
   "bodyHash": "38261dfccf9b",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T16:08:23.667Z",
+  "at": "2026-12-28T01:54:08.403Z",
   "result": null
  },
  "kuala-lumpur-let-s-kiiras-kiiras-1st-kuala-lumpur-fan-concert": {
@@ -37086,9 +37066,9 @@
   "result": null
  },
  "saitama-saitama-marathon": {
-  "bodyHash": "abb35cd30571",
+  "bodyHash": "01fbc9e69c1b",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T16:08:23.667Z",
+  "at": "2026-12-28T01:54:08.403Z",
   "result": null
  },
  "san-diego-san-diego-open-atp-challenger": {
@@ -37210,7 +37190,7 @@
  "tokyo-bruno-mars-the-romantic-tour-in-japan-tokyo-dome": {
   "bodyHash": "59b80e0efb5c",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T16:08:23.667Z",
+  "at": "2026-12-28T01:54:08.403Z",
   "result": null
  },
  "sydney-katseye-sydney": {
@@ -37354,25 +37334,15 @@
   }
  },
  "seattle-k-pop-superstars-live-seattle": {
-  "bodyHash": "e59dc1116dc1",
+  "bodyHash": "8f0c4f0bde2b",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-19T18:39:46.626Z",
-  "result": {
-   "slug": "seattle-k-pop-superstars-live-seattle",
-   "category": "event",
-   "region": "Seattle",
-   "prose": [
-    {
-     "type": "invented-specifics",
-     "quote": "Doors open at 4pm and the show starts at 5pm."
-    }
-   ]
-  }
+  "at": "2026-12-28T01:08:31.468Z",
+  "result": null
  },
  "seoul-fujii-kaze-prema-tour": {
   "bodyHash": "91687ba40ab9",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T16:08:23.667Z",
+  "at": "2026-12-28T01:54:08.403Z",
   "result": null
  },
  "phuket-edc-thailand-electric-daisy-carnival": {
@@ -39872,7 +39842,7 @@
  "goyang-valorant-masters-seoul-2027": {
   "bodyHash": "2a962b4f40f6",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T22:19:48.083Z",
+  "at": "2026-12-28T01:54:08.403Z",
   "result": null
  },
  "gudauri-gudauri-ski-tbilisi-wine-culture-week": {
@@ -41328,7 +41298,7 @@
  "venice-venice-carnival-carnevale-di-venezia": {
   "bodyHash": "fbd60c753aab",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T22:19:48.083Z",
+  "at": "2026-12-28T01:54:08.403Z",
   "result": null
  },
  "seoul-maroon-5-asia-tour-seoul": {
@@ -41340,7 +41310,7 @@
  "yokohama-green-expo-2027-yokohama": {
   "bodyHash": "faebc1dd94b5",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T22:24:20.299Z",
+  "at": "2026-12-28T01:54:08.403Z",
   "result": null
  },
  "viareggio-carnevale-di-viareggio": {
@@ -41370,7 +41340,7 @@
  "macau-taemin-world-tour-liminal-in-macau": {
   "bodyHash": "0743dda63839",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T23:01:31.499Z",
+  "at": "2026-12-28T01:54:08.403Z",
   "result": null
  },
  "macau-lisa-viva-la-lisa-macao": {
@@ -41392,9 +41362,9 @@
   "result": null
  },
  "berlin-nothing-but-thieves-berlin": {
-  "bodyHash": "f132df966ecc",
+  "bodyHash": "f36d0c8404d0",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T23:35:36.181Z",
+  "at": "2026-12-28T01:54:08.403Z",
   "result": null
  },
  "mexico-city-milk-love-teatro-metropolitan": {
@@ -41412,13 +41382,13 @@
  "berlin-andre-rieu-berlin-concert": {
   "bodyHash": "7139bb8c4556",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T23:35:36.181Z",
+  "at": "2026-12-28T01:54:08.403Z",
   "result": null
  },
  "jakarta-nancy-ajram-live-in-jakarta": {
-  "bodyHash": "4d6e82df7012",
+  "bodyHash": "61ebb405f8f9",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T23:35:36.181Z",
+  "at": "2026-12-28T01:54:08.403Z",
   "result": null
  },
  "berlin-ctm-festival": {
@@ -41485,6 +41455,96 @@
   "bodyHash": "de1b815d03d9",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-28T00:15:24.849Z",
+  "result": null
+ },
+ "buenos-aires-sin-bandera-reunion-tour": {
+  "bodyHash": "db9799b3320c",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-28T00:46:03.421Z",
+  "result": null
+ },
+ "buenos-aires-louis-tomlinson-tour": {
+  "bodyHash": "a5d4bc37e5e4",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-28T00:46:03.421Z",
+  "result": null
+ },
+ "astana-scriptonite-concert-astana": {
+  "bodyHash": "3d8aa6877f46",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-28T01:08:31.468Z",
+  "result": null
+ },
+ "mexico-city-u2-mexico-city-residency": {
+  "bodyHash": "756b64e6795c",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-28T01:08:31.468Z",
+  "result": null
+ },
+ "mexico-city-edc-mexico-electric-daisy-carnival": {
+  "bodyHash": "8a276cb5e536",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-28T01:08:31.468Z",
+  "result": null
+ },
+ "barcelona-k-pop-live-world-tour-barcelona": {
+  "bodyHash": "63e48a91f5e3",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-28T01:08:31.468Z",
+  "result": null
+ },
+ "giza-ramses-ii-sun-alignment-at-grand-egyptian-museum": {
+  "bodyHash": "14a90081d268",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-28T01:14:59.339Z",
+  "result": null
+ },
+ "london-justb-k-pop-rave-european-tour-london": {
+  "bodyHash": "3c55a4e30531",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-28T01:14:59.339Z",
+  "result": null
+ },
+ "castellon-de-la-plana-castellon-marathon-marato-bp-castello": {
+  "bodyHash": "c882795e6266",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-28T01:14:59.339Z",
+  "result": null
+ },
+ "adelaide-adelaide-fringe-festival-2027": {
+  "bodyHash": "4166202758c7",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-28T01:14:59.339Z",
+  "result": null
+ },
+ "paris-paris-half-marathon": {
+  "bodyHash": "4963d3c66f31",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-28T01:50:54.304Z",
+  "result": null
+ },
+ "lima-jungle-live-in-lima": {
+  "bodyHash": "cccf4b7cd2df",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-28T01:48:48.290Z",
+  "result": null
+ },
+ "tbilisi-tbilisi-grand-slam-judo": {
+  "bodyHash": "89ecddb7e8bd",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-28T01:48:48.290Z",
+  "result": null
+ },
+ "sihanoukville-sihanoukville-international-half-marathon": {
+  "bodyHash": "c702fe2272f8",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-28T01:48:48.290Z",
+  "result": null
+ },
+ "singapore-stray-kids-world-tour-run-it": {
+  "bodyHash": "0b95713abf0f",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-28T01:48:48.290Z",
   "result": null
  }
 }

@@ -1,13 +1,13 @@
 ---
 lang: zh
 slug: seattle-k-pop-superstars-live-seattle
-srcHash: '16779102e072'
-title: 西雅图K-POP Superstars Live：日期、门票与场馆
-description: 西雅图K-POP Superstars Live演出日期为2027年1月24日（星期日），地点是西雅图市中心北缘第二大道上的摩尔剧院（The Moore Theatre），下午4点开门，下午5点开演。
-quickAnswer: 西雅图K-POP Superstars Live演出日期为2027年1月24日（星期日），地点是西雅图市中心北缘第二大道上的摩尔剧院（The Moore Theatre），下午4点开门，下午5点开演。演出由STG Presents与Locomotive Live联合主办，摩尔剧院的票务由STG Presents负责。
+srcHash: 'da6216a94957'
+title: 西雅图K-POP Superstars Live（致敬演出）：日期、门票与场馆
+description: 西雅图K-POP Superstars Live是一场翻唱K-pop热门歌曲的致敬演出，日期为2027年1月24日（星期日），地点是摩尔剧院，下午4点开门，下午5点开演。
+quickAnswer: 西雅图K-POP Superstars Live是一场致敬演出，翻唱K-pop热门歌曲和电影《K-Pop猎魔女团》里的歌。日期为2027年1月24日（星期日），地点是摩尔剧院（The Moore Theatre），下午4点开门，下午5点开演。演唱BTS、BLACKPINK、KATSEYE等组合歌曲的是本场演出的演员，组合本人并不登台。剧院位于西雅图市中心北缘的第二大道，票务由STG Presents负责。
 faq:
   - q: 西雅图K-POP Superstars Live的时间和地点是？
-    a: 演出日期为2027年1月24日（星期日），地点是西雅图第二大道与弗吉尼亚街（Virginia Street）交汇处的摩尔剧院。下午4点开门，下午5点开演。
+    a: 演出日期为2027年1月24日（星期日），地点是西雅图第二大道与弗吉尼亚街（Virginia Street）交汇处的摩尔剧院。下午4点开门，下午5点开演。全场对号入座，不限年龄。
   - q: 门票由谁出售？
     a: 演出由STG Presents与Locomotive Live联合主办。摩尔剧院的售票处及票务均由STG Presents负责，其活动页面列有票价和座位信息。
   - q: 乘公共交通怎么去摩尔剧院？
@@ -20,9 +20,9 @@ faq:
 
 ## 周日傍晚开场的K-pop之夜
 
-西雅图K-POP Superstars Live的演出日期为2027年1月24日（星期日），地点是摩尔剧院（The Moore Theatre）。下午4点开门，下午5点开演。对演唱会来说，这个开场时间相当早，散场后正好还能从容去吃晚饭。
+西雅图K-POP Superstars Live的演出日期为2027年1月24日（星期日），地点是摩尔剧院（The Moore Theatre）。下午4点开门，下午5点开演。这是一场致敬演出，不是组合本人的演唱会：演员们翻唱BTS、TXT、ROSÉ、FIFTY FIFTY、KATSEYE、田柾国和BLACKPINK的歌曲，还有电影《K-Pop猎魔女团》里HUNTR/X和Saja Boys的歌。剧院页面注明，这场演出与原唱艺人没有关联。开场时间相当早，散场后正好还能从容去吃晚饭。
 
-演出由STG Presents与Locomotive Live联合主办。STG Presents即西雅图剧院集团（Seattle Theatre Group），这家非营利机构同时运营摩尔剧院、派拉蒙剧院和海王星剧院。剧院的门票由其售票处负责，票务页面上列有演出阵容和座位信息。
+演出由STG Presents与Locomotive Live联合主办。STG Presents即西雅图剧院集团（Seattle Theatre Group），这家非营利机构同时运营摩尔剧院、派拉蒙剧院和海王星剧院。剧院的门票由其售票处负责，全场对号入座。
 
 ## 走进摩尔剧院
 

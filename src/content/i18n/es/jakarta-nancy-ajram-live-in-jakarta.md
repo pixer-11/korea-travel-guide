@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jakarta-nancy-ajram-live-in-jakarta
-srcHash: '9711ece09991'
+srcHash: '0bc5762350b4'
 title: 'Nancy Ajram en Yakarta: fecha, entradas y recinto'
 description: El concierto de Nancy Ajram en Yakarta es el sábado 30 de enero de 2027 en el Istora Senayan, el pabellón cubierto del complejo deportivo Gelora Bung Karno, en el barrio de Senayan.
 quickAnswer: El concierto de Nancy Ajram en Yakarta es el sábado 30 de enero de 2027 en el Istora Senayan, el pabellón cubierto del complejo deportivo Gelora Bung Karno, en Senayan. El pabellón abre a las 18:00 y está previsto que Nancy Ajram salga al escenario a las 20:00. Las entradas se venden en Traveloka (traveloka.com). La parada de metro más cercana es Istora Mandiri, a unos 400–500 metros del recinto.
@@ -24,7 +24,7 @@ La cita es el sábado 30 de enero de 2027. El escenario es el Istora Senayan, de
 
 Sobre el escenario estará Nancy Ajram, la cantante libanesa cuyas canciones llevan más de dos décadas formando parte del pop árabe. Es su segundo concierto en Indonesia, después del primero, en 2025. En una ciudad donde el árabe se escucha sobre todo en la oración y en la recitación del Corán, una noche entera de pop de Beirut es algo excepcional.
 
-Las entradas se venden en Traveloka (traveloka.com), en la ficha del concierto de Nancy Ajram. El plano de asientos está en la web del concierto, nancyajramjakarta.com. El organizador advierte de que la distribución puede cambiar y de que los números de asiento se comunican cuando se acerca la fecha.
+Las entradas se venden en Traveloka (traveloka.com), en la ficha del concierto de Nancy Ajram. El plano de asientos está en la web del concierto, nancyajramjakarta.com. El organizador advierte de que la distribución puede cambiar y de que los números de asiento se comunican poco antes del concierto.
 
 ## La voz de «Akhasmak Ah»
 

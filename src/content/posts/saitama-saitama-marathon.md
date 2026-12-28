@@ -59,7 +59,7 @@ The organiser's official Saitama Marathon site has the rest:
 - wave start times
 - cut-off rules
 
-Entries for 2027 have closed, and for runners from abroad the deadline was October 31, 2026. If you have a place in the full marathon, plan to be in Saitama the day before. Race packs for overseas runners are due to be handed out on Saturday, February 13, from 10am to 2pm, just outside the ticket gates of Saitama-Shintoshin Station.
+Entries for 2027 have closed, and for runners from abroad the deadline was October 31, 2026. Overseas runners in the full marathon have to be in Saitama the day before: their race packs are handed out on Saturday, February 13, from 10am to 2pm, just outside the ticket gates of Saitama-Shintoshin Station.
 
 There's nothing to buy if you're spectating. The roadside is open to anyone, and the arena plaza is public space.
 

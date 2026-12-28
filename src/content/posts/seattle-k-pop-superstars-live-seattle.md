@@ -1,6 +1,6 @@
 ---
-title: 'K-POP Superstars Live - Seattle: Dates, Tickets & Venue (Seattle)'
-description: K-POP Superstars Live - Seattle takes place on Sunday, January 24, 2027, at The Moore Theatre on Second Avenue at the north edge of downtown Seattle, with doors at 4pm and the show at 5pm.
+title: 'K-POP Superstars Live - Seattle (Tribute Show): Dates, Tickets & Venue (Seattle)'
+description: K-POP Superstars Live is a tribute show at The Moore Theatre in Seattle on Sunday, January 24, 2027. Doors open at 4pm, and the show, all covers, starts at 5pm.
 country: United States
 region: Seattle
 category: event
@@ -22,10 +22,10 @@ gallery: []
 tags:
   - seattle
   - event
-quickAnswer: K-POP Superstars Live - Seattle takes place on Sunday, January 24, 2027, at The Moore Theatre on Second Avenue at the north edge of downtown Seattle, with doors at 4pm and the show at 5pm. STG Presents and Locomotive Live present the show, and STG Presents runs ticketing for The Moore.
+quickAnswer: K-POP Superstars Live - Seattle is a K-pop and KPop Demon Hunters tribute show at The Moore Theatre on Sunday, January 24, 2027, with doors at 4pm and the show at 5pm. A live cast performs covers of songs by BTS, BLACKPINK, KATSEYE and others; none of the groups appear. The Moore is on Second Avenue at the north edge of downtown, and STG Presents runs its ticketing.
 faq:
   - q: When and where is K-POP Superstars Live - Seattle?
-    a: It takes place on Sunday, January 24, 2027, at The Moore Theatre, Second Avenue and Virginia Street, Seattle. Doors open at 4pm and the show starts at 5pm.
+    a: It takes place on Sunday, January 24, 2027, at The Moore Theatre, Second Avenue and Virginia Street, Seattle. Doors open at 4pm and the show starts at 5pm. Seats are reserved, and all ages are welcome.
   - q: Who sells tickets?
     a: STG Presents and Locomotive Live present the show. STG Presents runs The Moore's box office and ticketing, and its event page shows prices and seating.
   - q: How do I get to The Moore Theatre by transit?
@@ -36,14 +36,17 @@ faq:
     a: Pike Place Market is three blocks south. Belltown's restaurants line First and Second Avenues just north of the theatre.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-13'
+eventVerifiedOn: '2026-12-28'
+eventOffers:
+  url: https://www.stgpresents.org/events/k-pop-superstars-live/
+updatedDate: '2026-12-28'
 ---
 
 ## A Sunday matinee-hour K-pop night
 
-K-POP Superstars Live - Seattle plays The Moore Theatre on Sunday, January 24, 2027. Doors open at 4pm and the show starts at 5pm. That is an early start for a concert, so the evening is free for dinner afterwards.
+K-POP Superstars Live - Seattle plays The Moore Theatre on Sunday, January 24, 2027. Doors open at 4pm and the show starts at 5pm. It is a tribute show: a live cast covers songs by BTS, TXT, ROSÉ, FIFTY FIFTY, KATSEYE, Jung Kook and BLACKPINK, along with HUNTR/X and the Saja Boys from the film KPop Demon Hunters. The theatre's page says the show has no link to the artists it covers. The early start leaves the evening free for dinner.
 
-STG Presents and Locomotive Live present the show. STG Presents is the Seattle Theatre Group, the nonprofit that runs The Moore along with the Paramount and Neptune theatres. Its box office handles tickets for the venue, and the ticket page lists performers and seating.
+STG Presents and Locomotive Live present the show. STG Presents is the Seattle Theatre Group, the nonprofit that runs The Moore along with the Paramount and Neptune theatres. Its box office handles tickets for the venue, and all seats are reserved.
 
 ## Inside The Moore Theatre
 

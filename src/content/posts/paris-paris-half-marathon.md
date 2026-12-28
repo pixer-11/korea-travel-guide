@@ -1,17 +1,17 @@
 ---
 title: 'Paris Half Marathon: Dates, Tickets & Venue (Paris)'
-description: The Paris Half Marathon (HOKA Semi de Paris) date is Sunday, March 7, 2027, and race entries and event details are published on asicsmarathondeparis.com.
+description: The Paris Half Marathon (HOKA Semi de Paris) is on Sunday, March 7, 2027. Places were drawn by ballot; bibs given back go to an official waiting list.
 country: France
 region: Paris
 category: event
 pubDate: '2026-12-27'
 eventStartDate: '2027-03-07'
 eventEndDate: '2027-03-07'
-eventVerifiedOn: '2026-12-27'
+eventVerifiedOn: '2026-12-28'
 eventRecurring: true
 eventVenue: 'Start: Pont Alexandre III (facing Les Invalides); Finish: Champs-Élysées'
 eventOffers:
-  url: https://www.asicsmarathondeparis.com
+  url: https://www.hokasemimarathondeparis.com/en
 eventFactsAsked: true
 heroImage:
   url: https://upload.wikimedia.org/wikipedia/commons/1/1c/Semi-marathon_de_Paris_2015_-_1.JPG
@@ -31,45 +31,50 @@ gallery:
 tags:
   - paris
   - event
-quickAnswer: The Paris Half Marathon (HOKA Semi de Paris) date is Sunday, March 7, 2027, and race entries and event details are published on asicsmarathondeparis.com. The 2027 edition has a new route that starts on Pont Alexandre III, facing Les Invalides, and finishes on the Champs-Élysées, passing through 12 of the city's arrondissements.
+quickAnswer: 'The Paris Half Marathon (HOKA Semi de Paris) date is Sunday, March 7, 2027. The route is new: it starts on Pont Alexandre III, facing Les Invalides, and finishes on the Champs-Élysées, passing through 12 of the city''s arrondissements. Places were drawn by ballot in autumn 2026, so the ways in are now the official second-chance waiting list and charity entries, both on hokasemimarathondeparis.com. Bibs are collected at Place de la Concorde on March 5 and 6, not on race day.'
 faq:
   - q: When is the Paris Half Marathon 2027?
     a: The date is Sunday, March 7, 2027. The event is officially called the HOKA Semi de Paris.
   - q: Where are the start and finish?
     a: The start is on Pont Alexandre III, facing Les Invalides, and the finish is on the Champs-Élysées. The 2027 route is new and passes through 12 arrondissements of Paris.
   - q: How do runners enter the race?
-    a: Registration, entry rules and prices are published on asicsmarathondeparis.com. French races usually require a running-club licence or a medical certificate of fitness for competitive running, and the entry rules explain which documents foreign runners can use.
+    a: The ballot closed on September 30, 2026. Places that runners give up are offered on the official second-chance platform, and charity entries come with a fundraising target. Every adult runner also needs a number from the Pass Prévention Santé (PPS), done online at pps.athle.fr, or from a French athletics licence, entered by February 28, 2027. Licences from other countries aren't accepted, and a medical certificate isn't enough.
   - q: Do spectators need tickets?
     a: No. The course runs on public streets, so spectators can watch from the barriers anywhere along the route. The start on Pont Alexandre III and the finish on the Champs-Élysées draw the biggest crowds.
   - q: What is the weather like in Paris in early March?
     a: Early March is typically cool, around 5–12°C (41–54°F), often with light rain. Spectators who stand still at a barrier usually bring warm layers and a waterproof.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: HOKA Semi de Paris
+  url: https://www.hokasemimarathondeparis.com/en
+updatedDate: '2026-12-28'
 ---
 
 ## A gilded bridge as the start line
 
 Few races start somewhere this ornate. Pont Alexandre III is the single-arch bridge built for the 1900 Exposition Universelle. Its four tall pillars carry gilded winged horses, and its lamps are wrought in Belle Époque bronze. For the 2027 HOKA Semi de Paris, the start corrals fill this span, with runners facing the golden dome of Les Invalides.
 
-The date is Sunday, March 7, 2027. The distance is the standard half marathon, 21.1km (13.1 miles). The finish sits on the Champs-Élysées, so the morning goes from the Seine to the city's widest avenue.
+The date is Sunday, March 7, 2027. The distance is the standard half marathon, 21.1km (13.1 miles). The finish sits on the Champs-Élysées, so the morning goes from the Seine to the city's best-known avenue.
 
 ## The new route through 12 arrondissements
 
 This edition has a new course. It begins on Pont Alexandre III and ends on the Champs-Élysées, passing through 12 of Paris's 20 arrondissements along the way. That is a large slice of the city for a single morning's run.
 
-The start and finish sit close to each other, both in the grand western stretch of central Paris. The organiser publishes the full route map on asicsmarathondeparis.com, and that is the reference for which streets close and where the course runs between the bridge and the avenue.
+The start and finish sit close to each other, both in the grand western stretch of central Paris. In between, the course passes Parc Monceau, Strasbourg-Saint-Denis and the banks of the Canal Saint-Martin. The full map is on the race's own site, hokasemimarathondeparis.com.
 
 For runners, a few things are true of any Paris course:
 
 - **Cobbles** appear on older streets and on parts of the Champs-Élysées itself
 - **Riverside stretches** along the Seine are flat but open to wind
 - **Tunnels and underpasses** on the quays briefly cut GPS signal, so watch splits often drift
+- **No cups** are handed out at the refreshment stations, so runners carry their own cup, flask or hydration pack
 
 ## Entries, bibs and the official site
 
-The race's official page is asicsmarathondeparis.com. The organiser publishes registration, entry conditions and race-weekend logistics there, including bib collection and the start-wave system. Prices are listed on that site and nowhere else worth trusting.
+The race has its own site, hokasemimarathondeparis.com, separate from the Paris Marathon's. Places were drawn by ballot, and that closed on September 30, 2026. Runners who can't start give their place back on the official platform, which offers it to the waiting list. Selling a bib privately isn't allowed. Charity entries are the other way in. Bibs are collected at the race village on Place de la Concorde on Friday, March 5 from 10am to 8pm and Saturday, March 6 from 9am to 7pm, with the QR code from the organiser's email and an ID. None are given out on race day.
 
-French road races usually ask for either a running-club licence or a recent medical certificate stating fitness to run in competition. Foreign entrants typically upload this during registration. The exact form required is set out in the entry rules on the official site.
+French road races no longer ask adults for a medical certificate. Instead, runners complete the Pass Prévention Santé (PPS) online at pps.athle.fr, or use a licence from the French athletics federation. The number has to be in the runner's account by February 28, 2027. A licence from another country isn't accepted, so foreign runners need the PPS. It must be less than a year old on race day.
 
 ## Watching from the pavement
 

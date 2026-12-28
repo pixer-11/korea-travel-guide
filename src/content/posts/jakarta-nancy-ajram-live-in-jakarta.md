@@ -56,7 +56,7 @@ The date is Saturday, January 30, 2027. The venue is Istora Senayan, inside the 
 
 The performer is Nancy Ajram, the Lebanese singer whose songs have been part of Arabic pop for more than two decades. It is her second concert in Indonesia, after a first one in 2025. In a city where Arabic is heard mostly in prayer and Quran recitation, a full night of Beirut pop is a rare thing.
 
-Tickets are sold on Traveloka, at traveloka.com, under the Nancy Ajram concert listing. The concert's own site, nancyajramjakarta.com, shows the seating layout. The organiser notes that the layout can still change and that seat numbers are given out closer to the date.
+Tickets are sold on Traveloka, at traveloka.com, under the Nancy Ajram concert listing. The concert's own site, nancyajramjakarta.com, shows the seating layout. The organiser notes that the layout can still change and that seat numbers are given out shortly before the show.
 
 ## The voice behind "Akhasmak Ah"
 

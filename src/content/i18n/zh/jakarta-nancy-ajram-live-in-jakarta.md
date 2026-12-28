@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: jakarta-nancy-ajram-live-in-jakarta
-srcHash: '9711ece09991'
+srcHash: '0bc5762350b4'
 title: 南希·阿杰拉姆雅加达演唱会：日期、门票与场馆（雅加达）
 description: 南希·阿杰拉姆雅加达演唱会的演出日期为2027年1月30日（星期六），地点是塞纳扬区格罗拉·蓬·卡诺体育中心内的室内馆塞纳扬体育馆（Istora Senayan）。
 quickAnswer: 南希·阿杰拉姆（Nancy Ajram）雅加达演唱会的演出日期为2027年1月30日（星期六），地点是塞纳扬区格罗拉·蓬·卡诺体育中心（Gelora Bung Karno）内的室内馆塞纳扬体育馆（Istora Senayan）。场馆预定晚上6点开门，南希·阿杰拉姆预定晚上8点登台。门票在Traveloka（traveloka.com）发售。离场馆最近的地铁站是Istora Mandiri站，步行约400–500米。
@@ -24,7 +24,7 @@ faq:
 
 登台的是黎巴嫩歌手南希·阿杰拉姆（Nancy Ajram）。二十多年来，她的歌一直是阿拉伯流行乐的重要组成部分。继2025年首次来印度尼西亚开唱之后，这是她在这里的第二场演唱会。在这座城市，阿拉伯语多半只在祷告和诵读《古兰经》时才听得到，能完完整整听上一晚贝鲁特流行乐，实属难得。
 
-门票在Traveloka（traveloka.com）的南希·阿杰拉姆演唱会页面发售，座位图则在演唱会官网nancyajramjakarta.com上。主办方说明，座位布局仍可能调整，座位号会在临近演出日期时公布。
+门票在Traveloka（traveloka.com）的南希·阿杰拉姆演唱会页面发售，座位图则在演唱会官网nancyajramjakarta.com上。主办方说明，座位布局仍可能调整，座位号在演出前不久公布。
 
 ## 《Akhasmak Ah》背后的歌声
 

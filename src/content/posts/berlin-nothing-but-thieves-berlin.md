@@ -56,7 +56,7 @@ The Berlin date is Friday, January 29, 2027. The venue is Uber Eats Music Hall o
 
 The show is part of The Stray Dogs World Tour, the name the ticket listing gives the run. Doors are at 6:30pm and the start is set for 8pm. Gang of Youths are the support act, and Tom A Smith opens the evening.
 
-Tickets bought for Max-Schmeling-Halle stay valid. If yours is for a seat, you are given one in the new hall when you arrive, so it pays to come early. A standing ticket stays a standing ticket. Eventim, Germany's largest ticketing platform, sells the Berlin tickets.
+Tickets bought for Max-Schmeling-Halle stay valid. For seated tickets, the new seat is given out at the hall on arrival. A standing ticket stays a standing ticket. Eventim, Germany's largest ticketing platform, sells the Berlin tickets.
 
 ## An Essex band with a German following
 

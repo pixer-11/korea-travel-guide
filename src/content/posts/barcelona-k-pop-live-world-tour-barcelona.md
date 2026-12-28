@@ -1,13 +1,13 @@
 ---
-title: 'K-Pop Live World Tour Barcelona: Dates, Tickets & Venue (Barcelona)'
-description: The K-Pop Live World Tour Barcelona date is Friday, February 26, 2027, at the Palau Olímpic Vall d'Hebron, and tickets are sold on tomaticket.es.
+title: 'K-Pop Live World Tour Barcelona (Tribute Show): Dates, Tickets & Venue (Barcelona)'
+description: K-Pop Live World Tour Barcelona is a tribute show on February 26, 2027, at the Palau Olímpic Vall d'Hebron. Singers and dancers perform the groups' hits.
 country: Spain
 region: Barcelona
 category: event
 pubDate: '2026-12-27'
 eventStartDate: '2027-02-26'
 eventEndDate: '2027-02-26'
-eventVerifiedOn: '2026-12-27'
+eventVerifiedOn: '2026-12-28'
 eventRecurring: false
 eventVenue: Palau Olímpic Vall d'Hebron
 eventOffers:
@@ -19,10 +19,10 @@ eventFactsAsked: true
 tags:
   - barcelona
   - event
-quickAnswer: The K-Pop Live World Tour Barcelona date is Friday, February 26, 2027, at the Palau Olímpic Vall d'Hebron, and tickets are sold on tomaticket.es. The venue is an indoor sports hall in the Vall d'Hebron Olympic area of Horta-Guinardó, on the hills above the city centre. The ticket page on tomaticket.es carries the current event details.
+quickAnswer: K-Pop Live World Tour Barcelona is a tribute show on Friday, February 26, 2027, at the Palau Olímpic Vall d'Hebron. Singers and dancers perform hits by BTS, BLACKPINK, TWICE and others; the groups themselves are not on stage. Tickets are sold on tomaticket.es. The venue is an indoor sports hall in the Vall d'Hebron Olympic area of Horta-Guinardó, on the hills above the city centre.
 faq:
   - q: When and where is K-Pop Live World Tour Barcelona?
-    a: The date is Friday, February 26, 2027, and the venue is the Palau Olímpic Vall d'Hebron in the Horta-Guinardó district of Barcelona.
+    a: 'Friday, February 26, 2027, at the Palau Olímpic Vall d''Hebron in the Horta-Guinardó district of Barcelona. It is a tribute show: the songs are performed by its own singers and dancers, not by the groups.'
   - q: Where are tickets sold?
     a: Tickets are sold through Tomaticket on tomaticket.es, which carries the official ticket page for this show, with ticket types and event details.
   - q: How do I get to the Palau Olímpic Vall d'Hebron?
@@ -41,19 +41,20 @@ heroImage:
   focus:
     x: 50
     'y': 50
+updatedDate: '2026-12-28'
 ---
 
 ## A Friday night of fan chants on the Olympic hillside
 
 Picture the Olympic hillside after dark. Lightsticks bob along the paths between the 1992 sports buildings of Vall d'Hebron, and fan chants carry across the forecourt of a sports hall that usually hosts matches. That is the setting for K-Pop Live World Tour Barcelona.
 
-This is a multi-act K-pop touring production, not a single group's solo tour. Expect a show built around several performers and a run of songs, staged in a hall sized for a crowd you can actually see across.
+This is a tribute show, not a concert by the groups. Singers and a dance company perform songs made famous by BTS, BLACKPINK, TWICE, ITZY, ROSÉ and KATSEYE, so expect a run of hits and choreography rather than one act's own set. The hall is small enough to see across.
 
 ## The date and where tickets are sold
 
 The date is Friday, February 26, 2027, and the venue is the Palau Olímpic Vall d'Hebron. It is one night only in Barcelona, at the end of a working week. Fans coming from elsewhere in Spain or from abroad can make a weekend of the city.
 
-Tickets are sold through Tomaticket at tomaticket.es, and the event page there is the official ticket page for this show. Ticket types, door times and performer details all sit on that page. Resale sites and social-media sellers are not the official channel.
+Tickets are sold through Tomaticket at tomaticket.es, and the event page there is the official ticket page for this show. Listings differ on the start time, 7pm or 8pm, so the time on the ticket is the one to go by. Resale sites and social-media sellers are not the official channel.
 
 ## Inside the Palau Olímpic Vall d'Hebron
 
@@ -78,7 +79,6 @@ February evenings in Barcelona are mild but cool, usually somewhere around 8–1
 K-pop crowds in Spain have their own habits, and a few are worth knowing:
 
 - **Lightsticks and fan banners** are part of the show. Fans bring official lightsticks for the acts they follow, and the hall glows in several colours at once.
-- **Merch queues** usually form well before the show starts. Many fans buy their goods first and only then go to their spot.
 - **Tickets on your phone** are the norm with Tomaticket, scanned at the door. Fans typically turn the screen brightness up and keep the ticket open while they queue.
 - **Fan chants** follow Korean conventions. Spanish fans learn them and shout them, and newcomers pick them up by the second song.
 

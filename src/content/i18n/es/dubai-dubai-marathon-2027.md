@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dubai-dubai-marathon-2027
-srcHash: '22c74dffdce7'
+srcHash: 'cc75a2910c82'
 title: 'Maratón de Dubái 2027: fechas, inscripciones y lugar de salida (Dubái)'
 description: La fecha del Maratón de Dubái 2027 es el domingo 17 de enero de 2027, con salida en la avenida Umm Suqeim (Umm Suqeim Road) de Dubái.
 quickAnswer: El domingo 17 de enero de 2027 es la fecha del Maratón de Dubái 2027, cuya salida se sitúa en la avenida Umm Suqeim (Umm Suqeim Road). Será la 26.ª edición de una prueba que ostenta la Etiqueta de Oro de World Athletics. El maratón sale a las 6:30, antes de que abra el metro a las 8:00 los domingos, así que ve en taxi o en coche. Los dorsales deben recogerse entre el 13 y el 16 de enero.
@@ -39,7 +39,7 @@ En la web oficial de la carrera, la organización publica el recorrido completo.
 
 La mañana de la carrera está condicionada por los cortes de tráfico y el metro no sirve para las salidas más tempranas. Los domingos abre a las 8:00, cuando tanto el maratón de élite como el popular ya están en marcha. Los corredores llegan en taxi, en un vehículo solicitado por aplicación o en su propio coche y hacen el último tramo a pie.
 
-- **Taxis y Careem:** el punto de bajada y recogida está en Al Wasl Road. Reserva con antelación y llega al menos 90 minutos antes de tu salida
+- **Taxis y Careem:** el punto de bajada y recogida está en Al Wasl Road. Los corredores suelen reservar con antelación, y el organizador pide llegar al menos 90 minutos antes de la salida
 - **En coche:** no aparques cerca de la salida ni de la meta, ya que las calles de los alrededores están cortadas. Una opción es la zona del Mall of the Emirates y Al Barsha, donde hay una pasarela peatonal junto a la estación de metro que lleva en dirección a la salida
 - **Metro:** abre demasiado tarde para el maratón y los 10 km, pero viene bien para la vuelta. La línea roja para en Mall of the Emirates, cerca del cruce de la avenida Umm Suqeim con Sheikh Zayed Road
 - **Alojamiento cercano:** muchos corredores llegados de fuera se alojan en Umm Suqeim, Al Barsha o a lo largo de Jumeirah Beach Road, a poca distancia de la salida, ya sea a pie o tras un breve trayecto en coche

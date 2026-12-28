@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: singapore-stray-kids-world-tour-run-it
-srcHash: 'dd3d8fdcb59b'
+srcHash: '86eeda453e0a'
 title: 'Stray Kids World Tour <Run It> en Singapur: fechas, entradas y recinto'
 description: La gira Stray Kids World Tour <Run It> ofrece dos noches en Singapur, el 6 y el 7 de marzo de 2027, en el Singapore Indoor Stadium de Kallang, dentro del Singapore Sports Hub.
 quickAnswer: La gira Stray Kids World Tour <Run It> ofrece dos noches en Singapur, el 6 y el 7 de marzo de 2027, en el Singapore Indoor Stadium de Kallang, dentro del Singapore Sports Hub. Las entradas y los planos de asientos están a la venta en ticketmaster.sg. Para llegar, el público suele tomar la estación de MRT Stadium, en la Circle Line.
 faq:
   - q: ¿Cuándo y dónde actúa Stray Kids World Tour <Run It> en Singapur?
-    a: Las fechas en Singapur son el 6 y el 7 de marzo de 2027. Ambas noches tienen como escenario el Singapore Indoor Stadium, situado en el Singapore Sports Hub de Kallang.
+    a: Las fechas en Singapur son el 6 y el 7 de marzo de 2027, y los dos conciertos empiezan a las 18:00. Ambas noches tienen como escenario el Singapore Indoor Stadium, situado en el Singapore Sports Hub de Kallang.
   - q: ¿Dónde se venden las entradas?
     a: En Ticketmaster Singapore (ticketmaster.sg) figuran las entradas, los planos de asientos y los precios de cada categoría. Comprar en cualquier otro sitio, y sobre todo a revendedores de las redes sociales, supone arriesgarse a recibir entradas falsas o duplicadas.
   - q: ¿Cómo llega el público al Singapore Indoor Stadium?
@@ -15,14 +15,14 @@ faq:
   - q: ¿Qué suele llevar el público?
     a: Lo habitual es llevar el lightstick cargado, una batería externa, un paraguas pequeño por las tormentas de marzo y algo para combatir el calor, ya que durante el día se ronda los 31 °C. Las normas del recinto prohíben las bolsas grandes, las cámaras profesionales y la comida del exterior.
   - q: ¿Dónde se puede comer cerca del recinto?
-    a: Junto al pabellón se encuentra el centro comercial Kallang Wave Mall, con una amplia oferta de restaurantes. En el mismo distrito, a un corto trayecto en taxi, está Old Airport Road Food Centre, un conocido hawker centre muy frecuentado después del concierto.
+    a: Junto al pabellón se encuentra el centro comercial Kallang Wave Mall, con una amplia oferta de restaurantes. Está en obras hasta 2028, así que algunos locales están cerrados. En el mismo distrito, a un corto trayecto en taxi, está Old Airport Road Food Centre, un conocido hawker centre muy frecuentado después del concierto.
 ---
 
 ## Dos noches en Kallang
 
-Las fechas en Singapur son el 6 y el 7 de marzo de 2027. Un mismo recinto, el Singapore Indoor Stadium, acoge las dos noches de Stray Kids World Tour <Run It>. Se trata, por tanto, de una de las paradas de la gira en pabellón cubierto y no en estadio, de modo que incluso desde las gradas más altas el escenario queda relativamente cerca.
+Las fechas en Singapur son el sábado 6 y el domingo 7 de marzo de 2027. Los dos conciertos empiezan a las 18:00 y las puertas se abren a las 16:00. Un mismo recinto, el Singapore Indoor Stadium, acoge las dos noches de Stray Kids World Tour <Run It>. Se trata, por tanto, de una de las paradas de la gira en pabellón cubierto y no en estadio, de modo que incluso desde las gradas más altas el escenario queda relativamente cerca.
 
-Stray Kids es el grupo de JYP Entertainment que debutó en 2018. Buena parte de su repertorio la escriben y producen ellos mismos a través de 3RACHA, el trío interno que forman Bang Chan, Changbin y Han. Sus seguidores, conocidos como STAY, acuden atraídos por la contundencia de sus coreografías y por las charlas de los miembros entre canción y canción. Esta página no recoge el repertorio ni la duración del concierto.
+Stray Kids es el grupo de JYP Entertainment que debutó en 2018. Buena parte de su repertorio la escriben y producen ellos mismos a través de 3RACHA, el trío interno que forman Bang Chan, Changbin y Han. Sus seguidores, conocidos como STAY, acuden atraídos por la contundencia de sus coreografías y por las charlas de los miembros entre canción y canción.
 
 ## El pabellón del tejado inclinado
 

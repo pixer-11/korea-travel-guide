@@ -7,7 +7,7 @@ description: Wrestle Kingdom 21, el mayor espectáculo del año de New Japan Pro
 quickAnswer: Wrestle Kingdom 21, la edición de 2027, es el lunes 4 de enero de 2027 en el Tokyo Dome de Tokio. Las puertas abren a las 14:30 y el primer combate empieza a las 16:30. Se trata del mayor espectáculo del año de New Japan Pro-Wrestling, que publica en su web oficial los enlaces para comprar entradas. Desde la estación JR de Suidobashi y desde la de Korakuen, servida por las líneas Marunouchi y Namboku, se llega al Dome con un breve paseo.
 faq:
   - q: ¿Cuándo y dónde es Wrestle Kingdom 2027?
-    a: El lunes 4 de enero de 2027, en el Tokyo Dome. Las puertas abren a las 14:30 y el primer combate empieza a las 16:30. Por tradición, el evento se celebra el 4 de enero, y de ahí que los aficionados japoneses lo llamen «Ittenyon» (1.4).
+    a: El lunes 4 de enero de 2027, en el Tokyo Dome. Las puertas abren a las 14:30 y el primer combate empieza a las 16:30. Por tradición, la fecha del evento es el 4 de enero, y de ahí que los aficionados japoneses lo llamen «Ittenyon» (1.4).
   - q: ¿Dónde se venden las entradas para Wrestle Kingdom?
     a: Los enlaces de venta de entradas para Wrestle Kingdom aparecen en la web oficial de New Japan Pro-Wrestling, donde los precios figuran según la categoría de asiento. Las localidades van desde la pista que rodea el ring hasta las gradas más altas del Dome.
   - q: ¿Cuál es la estación más cercana al Tokyo Dome?

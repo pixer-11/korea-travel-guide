@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: adelaide-adelaide-fringe-festival-2027
-srcHash: '8869282aa7e3'
+srcHash: '591451a8db84'
 title: 'Adelaide Fringe Festival 2027: fechas, entradas y sedes (Adelaida)'
-description: Las fechas del Adelaide Fringe Festival 2027 son del 19 de febrero al 21 de marzo de 2027. Hay espectáculos por toda Adelaida y en el interior de Australia Meridional, y las entradas se venden en adelaidefringe.com.au.
+description: Las fechas del Adelaide Fringe Festival 2027 son del 19 de febrero al 21 de marzo de 2027, con más de 1.400 espectáculos en Adelaida y en el interior de Australia Meridional.
 quickAnswer: Las fechas del Adelaide Fringe Festival 2027 son del 19 de febrero al 21 de marzo de 2027. La programación ocupa toda Adelaida y llega también a localidades del interior de Australia Meridional, y las entradas se venden en adelaidefringe.com.au. No existe una sede única. La mayoría de los visitantes se mueve por los recintos instalados en los parques del East End y encadena dos o tres espectáculos breves en una misma noche.
 faq:
   - q: ¿Cuáles son las fechas del Adelaide Fringe 2027?
@@ -15,12 +15,12 @@ faq:
   - q: ¿Cuántos espectáculos se pueden ver en un día?
     a: Casi todos los espectáculos del Fringe duran alrededor de una hora. Muchos visitantes ven dos o tres en una sola noche porque eligen salas dentro del mismo recinto.
   - q: ¿Qué otros eventos coinciden en Adelaida por esas fechas?
-    a: El Fringe coincide con el Adelaide Festival y con WOMADelaide. Los habitantes de la ciudad llaman a esta temporada de tanta actividad «Mad March». Durante esas semanas, el alojamiento del centro se llena enseguida.
+    a: El Adelaide Festival es del 26 de febrero al 14 de marzo de 2027 y WOMADelaide, del 5 al 8 de marzo, de modo que ambos coinciden con el Fringe. Los habitantes de la ciudad llaman a esta temporada de tanta actividad «Mad March». Durante esas semanas, el alojamiento del centro se llena enseguida.
 ---
 
 ## Treinta y un días, cientos de escenarios
 
-Las fechas de la edición de 2027 son del 19 de febrero al 21 de marzo. El Adelaide Fringe es el mayor festival de artes del hemisferio sur. Su programación abarca comedia, cabaré, teatro, circo y música, y se extiende por toda Adelaida hasta llegar a las localidades del interior de Australia Meridional.
+Las fechas de la edición de 2027 son del 19 de febrero al 21 de marzo. El Adelaide Fringe es el mayor festival de artes del hemisferio sur. Su programa de 2027 reúne más de 1.400 espectáculos de comedia, cabaré, teatro, circo y música, y se extiende por toda Adelaida hasta llegar a las localidades del interior de Australia Meridional.
 
 Lo que lo distingue es su carácter abierto: cualquier compañía o artista que se inscriba puede formar parte del programa. Por eso, en una misma noche pueden convivir un humorista internacional en plena gira y alguien que estrena su primer unipersonal en un antiguo salón de eventos reconvertido. Como la mayoría de las funciones dura aproximadamente una hora, el público suele ver varias en una sola noche.
 
@@ -51,6 +51,6 @@ Los habituales del festival organizan su agenda por zonas, no por géneros. Si s
 
 Para entrar, lo habitual es mostrar la entrada en el móvil. En los bares y puestos de comida de los recintos se paga normalmente con tarjeta o con el teléfono.
 
-Además, el Fringe coincide con el Adelaide Festival y con WOMADelaide. Los habitantes de la ciudad llaman a esta temporada «Mad March», y el alojamiento del centro se llena enseguida. Quienes no encuentran habitación en el distrito central suelen alojarse en North Adelaide o en Glenelg y llegan al centro en tranvía.
+Además, el Fringe coincide con el Adelaide Festival, del 26 de febrero al 14 de marzo, y con WOMADelaide, del 5 al 8 de marzo en Botanic Park. Los habitantes de la ciudad llaman a esta temporada «Mad March», y el alojamiento del centro se llena enseguida. Quienes no encuentran habitación en el distrito central suelen alojarse en North Adelaide o en Glenelg y llegan al centro en tranvía.
 
 Hay un error en el que caen los recién llegados todos los años. Tratan el Fringe como si fuera un evento con una sola sede y compran entradas para dos salas situadas en extremos opuestos de la ciudad con apenas quince minutos de diferencia, de modo que se pierden el comienzo del segundo espectáculo. En las salas pequeñas, muchas veces no se deja entrar a nadie una vez empezada la función.

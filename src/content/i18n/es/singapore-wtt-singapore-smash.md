@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore-wtt-singapore-smash
-srcHash: '8d8ac2d331be'
+srcHash: '399bdf6b3ef3'
 title: 'WTT Singapore Smash: fechas, entradas y sede (Singapur)'
 description: Las fechas del WTT Singapore Smash son del 18 al 28 de febrero de 2027, en el OCBC Arena de The Kallang, en el barrio de Kallang (Singapur).
 quickAnswer: Las fechas del WTT Singapore Smash son del 18 al 28 de febrero de 2027, en el OCBC Arena de The Kallang, en el barrio singapurense de Kallang. Pertenece a la categoría Grand Smash, la más alta del circuito World Table Tennis, por lo que reúne durante once días a los mejores jugadores del mundo. La parada más cercana es la estación Stadium, en la línea circular del MRT (Circle Line). Las entradas están a la venta general en AXS desde el 20 de noviembre de 2026.
@@ -69,7 +69,7 @@ En Singapur se paga con tarjeta o con el móvil casi en cualquier sitio, incluid
 
 ## Dónde comer en Kallang entre sesiones
 
-La opción más rápida está al lado. El Kallang Wave Mall, en The Kallang, cuenta con una zona de restauración y restaurantes informales, y allí acude la mayoría de los espectadores entre sesiones.
+La opción más rápida está al lado. El Kallang Wave Mall, en The Kallang, cuenta con una zona de restauración y restaurantes informales, y allí acude la mayoría de los espectadores entre sesiones. Está en obras hasta 2028, así que algunos locales están cerrados.
 
 Para una comida en toda regla en un mercado de puestos tradicionales, el Old Airport Road Food Centre queda dos paradas al este por la línea circular, en la estación Dakota (CC8). Es uno de los centros de comida popular más conocidos de Singapur: una larga nave abierta por los lados, con hileras de puestos que sirven platos como estos:
 

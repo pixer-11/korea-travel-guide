@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-27'
 eventStartDate: '2027-03-06'
 eventEndDate: '2027-03-07'
-eventVerifiedOn: '2026-12-27'
+eventVerifiedOn: '2026-12-28'
 eventRecurring: false
 eventVenue: Singapore Indoor Stadium
 eventOffers:
@@ -22,7 +22,7 @@ tags:
 quickAnswer: Stray Kids World Tour <Run It> in Singapore is two nights, March 6-7, 2027, at the Singapore Indoor Stadium in Kallang, part of the Singapore Sports Hub. Tickets and seating plans are sold on ticketmaster.sg, and Stadium MRT station on the Circle Line is the usual way in for fans.
 faq:
   - q: When and where is Stray Kids World Tour <Run It> in Singapore?
-    a: The Singapore dates are March 6 and 7, 2027, and the venue for both nights is the Singapore Indoor Stadium in the Singapore Sports Hub, Kallang.
+    a: The Singapore dates are March 6 and 7, 2027, with a 6pm start on both days, and the venue for both nights is the Singapore Indoor Stadium in the Singapore Sports Hub, Kallang.
   - q: Where are tickets sold?
     a: Tickets, seating maps and category prices are on Ticketmaster Singapore at ticketmaster.sg. Buying anywhere else, especially through social-media resellers, risks fake or duplicated tickets.
   - q: How do fans get to the Singapore Indoor Stadium?
@@ -30,7 +30,7 @@ faq:
   - q: What do fans usually bring?
     a: Fans usually bring a charged lightstick, a power bank, a small umbrella for March thunderstorms and something to keep cool in the heat, around 31°C (88°F) by day. Large bags, professional cameras and outside food fall under the venue's banned-items rules.
   - q: Where can I eat near the venue?
-    a: Kallang Wave Mall sits right beside the arena and has plenty of places to eat. Old Airport Road Food Centre, a well-known hawker centre, is a short taxi ride away in the same district and is a popular stop after the show.
+    a: Kallang Wave Mall sits right beside the arena and has plenty of places to eat. Some shops are shut during a renovation that runs until 2028. Old Airport Road Food Centre, a well-known hawker centre, is a short taxi ride away in the same district and is a popular stop after the show.
 aiGenerated: true
 draft: false
 heroImage:
@@ -43,13 +43,14 @@ heroImage:
     'y': 27
     top: 15
     bottom: 38
+updatedDate: '2026-12-28'
 ---
 
 ## Two nights in Kallang
 
-The Singapore dates are March 6 and 7, 2027. Both nights of Stray Kids World Tour <Run It> share one venue, the Singapore Indoor Stadium. That makes it one of the tour's indoor arena stops rather than a stadium show, so even the top tiers sit fairly close to the stage.
+The Singapore dates are Saturday and Sunday, March 6 and 7, 2027. Both shows start at 6pm, with doors from 4pm. Both nights of Stray Kids World Tour <Run It> share one venue, the Singapore Indoor Stadium. That makes it one of the tour's indoor arena stops rather than a stadium show, so even the top tiers sit fairly close to the stage.
 
-Stray Kids are the JYP Entertainment group that debuted in 2018. They write and produce much of their own catalogue through 3RACHA, the in-house trio of Bang Chan, Changbin and Han. Fans, known as STAY, come for the hard-hitting choreography and the members' talk between songs. The setlist and show length stay off this page.
+Stray Kids are the JYP Entertainment group that debuted in 2018. They write and produce much of their own catalogue through 3RACHA, the in-house trio of Bang Chan, Changbin and Han. Fans, known as STAY, come for the hard-hitting choreography and the members' talk between songs.
 
 ## The arena under the angled roof
 

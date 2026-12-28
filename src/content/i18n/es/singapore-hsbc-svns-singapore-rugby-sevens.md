@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore-hsbc-svns-singapore-rugby-sevens
-srcHash: '83818722f8ad'
+srcHash: '9bf588f6484a'
 title: 'HSBC SVNS Singapur (Rugby 7): fechas, entradas y sede (Singapur)'
 description: Las fechas de HSBC SVNS Singapur (Rugby 7) son el 30–31 de enero de 2027, en el Estadio Nacional (National Stadium) de The Kallang, en Singapur. Es una de las etapas de la Serie Mundial de Rugby 7, el circuito anual masculino y femenino.
 quickAnswer: Las fechas de HSBC SVNS Singapur (Rugby 7) son el 30–31 de enero de 2027, en el Estadio Nacional (National Stadium) de The Kallang, en Singapur. El torneo forma parte de la Serie Mundial de Rugby 7, el circuito anual con competición masculina y femenina. En la web oficial de SVNS, la organización publica los enlaces de venta de entradas y el calendario de partidos. Para llegar, la estación de MRT Stadium, en la línea Circle (Circle Line), le deja junto al recinto.
@@ -65,7 +65,7 @@ Algunas pautas prácticas:
 
 Dentro del estadio, la comida cumple para un tentempié rápido. Aun así, muchos aficionados salen entre sesiones, ya que algunos de los mejores sitios para comer de Singapur quedan muy cerca.
 
-- **Kallang Wave Mall** reúne cadenas informales y patios de comidas a pocos pasos de las puertas.
+- **Kallang Wave Mall** reúne cadenas informales y patios de comidas a pocos pasos de las puertas. Está en obras hasta 2028, así que algunos locales están cerrados.
 - **Old Airport Road Food Centre**, uno de los centros de comida callejera (hawker centres) más conocidos de la ciudad, está dos paradas más allá en la línea Circle, junto a la estación de Dakota (CC8). La gente acude por sus puestos de char kway teow, satay y rojak.
 - **Leisure Park Kallang**, junto a la bahía, alberga más restaurantes y suele estar más tranquilo que el centro comercial.
 

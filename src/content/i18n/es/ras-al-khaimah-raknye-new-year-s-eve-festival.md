@@ -3,8 +3,8 @@ lang: es
 slug: ras-al-khaimah-raknye-new-year-s-eve-festival
 srcHash: '506330c96282'
 title: 'Festival de Nochevieja RAKNYE: fechas, entradas y recinto (Ras Al Khaimah)'
-description: El festival de Nochevieja RAKNYE de Ras Al Khaimah se celebra el 31 de diciembre de 2026. La entrada es gratuita, pero solo para quienes se hayan registrado, y el registro ya está cerrado.
-quickAnswer: El festival de Nochevieja RAKNYE se celebra el 31 de diciembre de 2026 en el Jais Festival Ground de Ras Al Khaimah, de las 4 p. m. a las 3 a. m. del día siguiente. La entrada es gratuita, pero solo para quienes se registraron previamente, y el registro se cerró al completarse el aforo. Sin registro no podrá utilizar el aparcamiento ni el autobús ni acceder al recinto del festival. La alternativa abierta a todo el público son los fuegos artificiales de Manar Mall a las 8 p. m.
+description: El festival de Nochevieja RAKNYE de Ras Al Khaimah es el 31 de diciembre de 2026. La entrada es gratuita, pero solo para quienes se hayan registrado, y el registro ya está cerrado.
+quickAnswer: El festival de Nochevieja RAKNYE es el 31 de diciembre de 2026 en el Jais Festival Ground de Ras Al Khaimah, de las 4 p. m. a las 3 a. m. del día siguiente. La entrada es gratuita, pero solo para quienes se registraron previamente, y el registro se cerró al completarse el aforo. Sin registro no podrá utilizar el aparcamiento ni el autobús ni acceder al recinto del festival. La alternativa abierta a todo el público son los fuegos artificiales de Manar Mall a las 8 p. m.
 faq:
   - q: ¿Cuándo y dónde es RAKNYE 2026?
     a: La fecha es el 31 de diciembre de 2026 y el recinto es el Jais Festival Ground, en Ras Al Khaimah. El festival se celebra de las 4 p. m. a las 3 a. m. del día siguiente y el RAK NYE Sky Show está previsto de las 11:50 p. m. a las 12:05 a. m.

@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: paris-paris-half-marathon
-srcHash: '052e1fb18e0d'
+srcHash: 'e6b95c2d48f7'
 title: 'Medio Maratón de París: fechas, inscripciones y recorrido (París)'
-description: El Medio Maratón de París (HOKA Semi de París) corresponde al domingo 7 de marzo de 2027. Las inscripciones y toda la información de la prueba se publican en asicsmarathondeparis.com.
-quickAnswer: 'El Medio Maratón de París (HOKA Semi de Paris) tiene como fecha el domingo 7 de marzo de 2027. Las inscripciones y los detalles de la prueba se publican en asicsmarathondeparis.com. La edición de 2027 estrena recorrido: la salida está en el puente Alejandro III (Pont Alexandre III), frente a los Inválidos (Les Invalides), y la meta, en los Campos Elíseos (Champs-Élysées). Entre ambos puntos, el trazado atraviesa 12 distritos de la ciudad.'
+description: El Medio Maratón de París (HOKA Semi de Paris) es el domingo 7 de marzo de 2027. Las plazas se sortearon; las que quedan libres van a la lista de espera oficial.
+quickAnswer: 'El Medio Maratón de París (HOKA Semi de Paris) tiene como fecha el domingo 7 de marzo de 2027. La edición de 2027 estrena recorrido: la salida está en el puente Alejandro III (Pont Alexandre III), frente a los Inválidos (Les Invalides), y la meta, en los Campos Elíseos (Champs-Élysées). Entre ambos puntos, el trazado atraviesa 12 distritos de la ciudad. Las plazas se sortearon en otoño de 2026, así que quedan la lista de espera oficial de segunda oportunidad y los dorsales solidarios, ambos en hokasemimarathondeparis.com. El dorsal se recoge en la plaza de la Concordia el 5 y el 6 de marzo, no el día de la carrera.'
 faq:
   - q: ¿Cuándo es el Medio Maratón de París 2027?
     a: La fecha es el domingo 7 de marzo de 2027. El nombre oficial de la prueba es HOKA Semi de Paris.
   - q: ¿Dónde están la salida y la meta?
     a: La salida está en el puente Alejandro III, frente a los Inválidos, y la meta, en los Campos Elíseos. El recorrido de 2027 es nuevo y atraviesa 12 distritos de París.
   - q: ¿Cómo se inscriben los corredores?
-    a: La inscripción, el reglamento y los precios se publican en asicsmarathondeparis.com. En las carreras francesas suele exigirse una licencia de club de atletismo o un certificado médico de aptitud para la carrera en competición. El reglamento detalla qué documentos sirven a los corredores extranjeros.
+    a: El sorteo se cerró el 30 de septiembre de 2026. Las plazas a las que renuncian otros corredores se ofrecen en la plataforma oficial de segunda oportunidad, y hay dorsales solidarios con un objetivo de recaudación. Todo corredor adulto necesita además el número del Pass Prévention Santé (PPS), que se hace por internet en pps.athle.fr, o el de una licencia francesa de atletismo, y debe registrarlo a más tardar el 28 de febrero de 2027. No se aceptan licencias de otros países, y un certificado médico no basta.
   - q: ¿Necesitan entrada los espectadores?
     a: No. Al discurrir por la vía pública, la carrera puede seguirse desde las vallas en cualquier punto del recorrido. Donde más público se concentra es en la salida, sobre el puente Alejandro III, y en la meta de los Campos Elíseos.
   - q: ¿Qué tiempo hace en París a principios de marzo?
@@ -22,25 +22,26 @@ faq:
 
 Pocas carreras pueden presumir de una salida tan suntuosa. El puente Alejandro III (Pont Alexandre III), de un solo arco, se construyó para la Exposición Universal de 1900. Sobre sus cuatro altos pilares se alzan caballos alados dorados, y sus farolas son obras de bronce de la Belle Époque. En el HOKA Semi de Paris de 2027, los cajones de salida ocupan todo el tablero del puente, y los corredores tienen ante sí la cúpula dorada de los Inválidos (Les Invalides).
 
-La fecha es el domingo 7 de marzo de 2027. Se corre la distancia oficial de medio maratón, 21,1 km. Como la meta está en los Campos Elíseos (Champs-Élysées), la mañana lleva a los participantes desde el Sena hasta la avenida más ancha de la ciudad.
+La fecha es el domingo 7 de marzo de 2027. Se corre la distancia oficial de medio maratón, 21,1 km. Como la meta está en los Campos Elíseos (Champs-Élysées), la mañana lleva a los participantes desde el Sena hasta la avenida más famosa de la ciudad.
 
 ## El nuevo recorrido por 12 distritos
 
 Esta edición estrena trazado. Desde el puente Alejandro III hasta los Campos Elíseos, la carrera atraviesa 12 de los 20 distritos de París, lo que supone recorrer buena parte de la ciudad en una sola mañana.
 
-Salida y meta quedan muy próximas entre sí, ambas en el majestuoso sector occidental del centro de París. El organizador publica el mapa completo en asicsmarathondeparis.com. Allí se indica qué calles se cortan y por dónde discurre la carrera entre el puente y la avenida.
+Salida y meta quedan muy próximas entre sí, ambas en el majestuoso sector occidental del centro de París. Entre una y otra, el recorrido pasa por el parque Monceau, Strasbourg-Saint-Denis y las orillas del canal Saint-Martin. El mapa completo está en la web de la propia carrera, hokasemimarathondeparis.com.
 
 Hay algunas características que el corredor encuentra en cualquier recorrido parisino:
 
 - **Adoquines** en las calles más antiguas y en algunos tramos de los propios Campos Elíseos
 - **Tramos junto al Sena**, llanos pero expuestos al viento
 - **Túneles y pasos inferiores** en los muelles, donde la señal GPS se pierde un momento y los parciales del reloj suelen desajustarse
+- **Avituallamientos sin vasos**, por lo que cada corredor lleva su propio vaso, botella blanda o mochila de hidratación
 
 ## Inscripciones, dorsales y web oficial
 
-La página oficial de la carrera es asicsmarathondeparis.com. En ella publica el organizador la inscripción, el reglamento y la logística del fin de semana de la prueba, incluidos la recogida de dorsales y el sistema de salida por oleadas. Los precios figuran en esa web, la única fuente realmente fiable.
+La carrera tiene su propia web, hokasemimarathondeparis.com, distinta de la del maratón de París. Las plazas se asignaron por sorteo y la inscripción se cerró el 30 de septiembre de 2026. Quien no puede correr devuelve su plaza en la plataforma oficial, que la ofrece a la lista de espera; vender el dorsal entre particulares está prohibido. La otra vía son los dorsales solidarios. El dorsal se recoge en el recinto de la carrera, en la plaza de la Concordia (Place de la Concorde), el viernes 5 de marzo de 10:00 a 20:00 y el sábado 6 de marzo de 9:00 a 19:00, con el código QR que envía la organización por correo y un documento de identidad. El día de la carrera no se entregan dorsales.
 
-En las carreras de ruta francesas suele pedirse una licencia de club de atletismo o un certificado médico reciente que acredite la aptitud para correr en competición. Los participantes extranjeros normalmente lo suben durante la inscripción. El reglamento de la web oficial especifica el formato exacto que se exige.
+Las carreras de ruta francesas ya no piden certificado médico a los adultos. En su lugar hay que completar por internet el Pass Prévention Santé (PPS), en pps.athle.fr, o tener una licencia de la federación francesa de atletismo. El número debe figurar en la cuenta del corredor a más tardar el 28 de febrero de 2027. Las licencias de otros países no se aceptan, de modo que los corredores extranjeros necesitan el PPS, que el día de la carrera debe tener menos de un año.
 
 ## La carrera vista desde la acera
 

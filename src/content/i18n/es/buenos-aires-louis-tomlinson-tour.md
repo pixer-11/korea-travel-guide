@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: buenos-aires-louis-tomlinson-tour
-srcHash: '2d42d613323a'
+srcHash: '90813bc8334a'
 title: 'Gira de Louis Tomlinson: fechas, entradas y recinto (Buenos Aires)'
-description: La gira de Louis Tomlinson pasa por Buenos Aires el 2 de abril de 2027, con un concierto en el Movistar Arena, en el barrio de Villa Crespo.
-quickAnswer: La gira de Louis Tomlinson pasa por Buenos Aires el 2 de abril de 2027, con un concierto en el Movistar Arena, en el barrio de Villa Crespo. Las entradas y los detalles de esta fecha se publican en movistararena.com.ar, el sitio del propio estadio y página oficial de venta del concierto.
+description: Louis Tomlinson actúa en el Movistar Arena de Buenos Aires el viernes 2 de abril de 2027. Las puertas abren a las 19:00 y el concierto empieza a las 21:00.
+quickAnswer: Louis Tomlinson actúa el viernes 2 de abril de 2027 en el Movistar Arena de Buenos Aires, dentro de su gira «How Did We Get Here?». Las puertas abren a las 19:00 y el concierto empieza a las 21:00. Las entradas se venden en movistararena.com.ar, el sitio del propio estadio. El recinto está en Villa Crespo, cerca de la estación Dorrego de la línea B del Subte, y no se puede entrar con bolsos ni mochilas.
 faq:
   - q: ¿Cuándo y dónde es el concierto de Louis Tomlinson en Buenos Aires?
-    a: La fecha es el 2 de abril de 2027 y el recinto es el Movistar Arena, en el barrio porteño de Villa Crespo.
+    a: El viernes 2 de abril de 2027, en el Movistar Arena, en el barrio porteño de Villa Crespo. Las puertas abren a las 19:00 y el concierto empieza a las 21:00.
   - q: ¿Dónde se venden las entradas oficiales?
-    a: La página oficial de venta del concierto está en movistararena.com.ar, el sitio del propio estadio. Allí figuran las categorías de entradas, el plano de ubicaciones y las condiciones de acceso para esta fecha.
+    a: En movistararena.com.ar, el sitio del propio estadio, con un máximo de seis entradas por compra. Para comprar hay que crear una cuenta. Las entradas digitales no son nominativas, así que en la puerta no se pide el documento.
   - q: ¿Cómo se llega al Movistar Arena?
-    a: Lo habitual es llegar en Subte, en colectivo (autobús urbano) o con una aplicación de transporte. Tanto el Subte como los colectivos se pagan con la tarjeta SUBE. En la web del estadio se indica cómo acceder en transporte público, y al terminar el concierto muchos asistentes caminan hacia la avenida Corrientes o hacia Palermo antes de pedir un coche.
+    a: Lo habitual es llegar en Subte, en colectivo (autobús urbano) o con una aplicación de transporte. La estación más cercana es Dorrego, de la línea B, y tanto el Subte como los colectivos se pagan con la tarjeta SUBE. El 2 de abril es feriado nacional y el Subte suele cerrar hacia las 22:30, de modo que la vuelta se hace en colectivo, en taxi o con una aplicación.
   - q: ¿Qué diferencia hay entre las entradas de campo y las de platea?
     a: El campo es la zona de pie situada frente al escenario. Las plateas son los asientos de las gradas que la rodean. Para conseguir un buen lugar en el campo, los fans más entregados suelen hacer fila durante mucho tiempo y se organizan mediante listas numeradas.
   - q: ¿Dónde conviene alojarse para el concierto?
@@ -22,15 +22,15 @@ Entre los artistas pop que salen de gira, Buenos Aires tiene fama propia, y Loui
 
 ## Una noche en Villa Crespo
 
-La fecha es el 2 de abril de 2027 y el escenario es el Movistar Arena, el estadio cubierto de Villa Crespo, en el noroeste de la ciudad. Es la única actuación de la gira en Buenos Aires.
+La fecha es el viernes 2 de abril de 2027, con puertas a las 19:00 y concierto a las 21:00. El escenario es el Movistar Arena, el estadio cubierto de Villa Crespo, en el noroeste de la ciudad. Es la única actuación de la gira en Buenos Aires.
 
 El protagonista es Louis Tomlinson, el cantante de Doncaster que emprendió su carrera en solitario tras la pausa de One Direction. Sus discos propios se sostienen sobre guitarras potentes y grandes estribillos para cantar en grupo. Las canciones de *Walls* y *Faith in the Future* nacieron para que el público se las devolviera a gritos, y pocos lugares lo hacen con tanta fuerza como un estadio porteño.
 
-Aquí no se recogen los teloneros ni los horarios de apertura de puertas y de inicio del concierto. Esa información figura en la página del evento en el sitio del estadio, junto con las entradas.
+La gira se llama «How Did We Get Here?» y trae a Argentina su disco en solitario más reciente, *How Did I Get Here?*, junto con canciones del resto de su carrera.
 
 ## Dónde están las entradas
 
-La página oficial de venta de este concierto se encuentra en movistararena.com.ar. El estadio comercializa sus propios espectáculos a través de ese sitio, de modo que allí la página del evento recoge el plano de ubicaciones, las categorías de entradas y las condiciones de acceso para el 2 de abril.
+La página oficial de venta de este concierto se encuentra en movistararena.com.ar. El estadio comercializa sus propios espectáculos a través de ese sitio, de modo que allí la página del evento recoge el plano de ubicaciones, las categorías de entradas y las condiciones de acceso para el 2 de abril. Cada compra admite hasta seis entradas, y para comprar hay que crear una cuenta en el sitio.
 
 Hay algunas cuestiones que los fans en la Argentina suelen tener presentes:
 
@@ -44,15 +44,15 @@ Se trata de un estadio moderno y completamente techado. A comienzos de abril eso
 
 La distribución es la clásica de un estadio cubierto: una pista plana para el público de pie y gradas que se elevan en forma de cuenco a su alrededor. Desde las ubicaciones altas se domina toda la pista, y es ahí donde mejor lucen los momentos con las luces de los móviles y las coreografías de pancartas que organizan los propios fans.
 
-En los accesos, el personal del estadio revisa los bolsos. Lo que suele quedarse fuera son los bolsos grandes, las cámaras profesionales y cualquier objeto que parezca un arma. El sitio del recinto detalla sus normas para cada evento.
+Para este concierto no se permite entrar con bolsos ni mochilas, y el personal lo controla en los accesos. Tampoco se admiten cámaras, tabletas, computadoras portátiles, palos de selfi, paraguas, comida, bebida ni camisetas de fútbol. Los menores de 3 años no pueden entrar, y los menores de 14 deben ir acompañados por un adulto.
 
 ## Cómo llegar al estadio
 
 Villa Crespo es un barrio residencial y comercial que limita con Palermo y Chacarita. Lo atraviesa la avenida Corrientes, una de las grandes arterias de la ciudad, y el estadio se encuentra en las calles que se abren a partir de ese eje.
 
-La mayoría del público llega en Subte (el metro), en colectivo (autobús urbano) o con una aplicación de transporte. Para pagar el Subte y los colectivos se utiliza la tarjeta SUBE, que los visitantes suelen comprar y recargar al llegar en un quiosco o en una estación. En el sitio del estadio se indica cómo acceder en transporte público.
+La mayoría del público llega en Subte (el metro), en colectivo (autobús urbano) o con una aplicación de transporte. Para pagar el Subte y los colectivos se utiliza la tarjeta SUBE, que los visitantes suelen comprar y recargar al llegar en un quiosco o en una estación. La estación de Subte más cercana es Dorrego, de la línea B. El edificio tiene tres accesos: Humboldt 450, avenida Corrientes 6094 y avenida Dorrego 489. En la entrada figura cuál corresponde.
 
-Al terminar el concierto salen miles de personas a la vez. Las tarifas de las aplicaciones de transporte suben y las recogidas colapsan las manzanas de alrededor. Por eso muchos fans caminan unas cuadras hacia Corrientes o se adentran en Palermo antes de pedir un coche.
+El 2 de abril es feriado nacional en Argentina, y en los feriados el Subte suele cerrar hacia las 22:30, antes de que termine un concierto que empieza a las 21:00. Quedan los colectivos, los taxis y las aplicaciones de transporte para miles de personas que salen a la vez. Las tarifas suben y las recogidas colapsan las manzanas de alrededor. Por eso muchos fans caminan unas cuadras hacia Corrientes o se adentran en Palermo antes de pedir un coche.
 
 ## Cómo funciona la fila del campo en Buenos Aires
 

@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-27'
 eventStartDate: '2027-02-14'
 eventEndDate: '2027-02-14'
-eventVerifiedOn: '2026-12-27'
+eventVerifiedOn: '2026-12-28'
 eventRecurring: true
 eventVenue: Parque Ribalta (Parc Ribalta)
 eventOffers:
@@ -25,27 +25,28 @@ gallery: []
 tags:
   - castellón de la plana
   - event
-quickAnswer: The XVII Castellón Marathon (Marató BP Castelló) in Castellón de la Plana is on Sunday, February 14, 2027. It starts on Avenida Vila-real and finishes at Parque Ribalta, with a marathon and a 10K. Race entries and the schedule are on the official registration page at rockthesport.com.
+quickAnswer: The XVII Castellón Marathon (Marató BP Castelló) in Castellón de la Plana is on Sunday, February 14, 2027. The 10K goes first, and the marathon follows at about 9:15am from Avenida Vila-real, finishing at Parque Ribalta. Bibs are handed out only on the Friday and Saturday before the race, at the runners' fair in El Grau, and never on race day. Entries are on rockthesport.com.
 faq:
   - q: When is the Castellón Marathon 2027?
-    a: The XVII Marató BP Castelló is on Sunday, February 14, 2027. The marathon and the 10K are both on that morning.
+    a: The XVII Marató BP Castelló is on Sunday, February 14, 2027. The 10K goes first, and the marathon follows at about 9:15am.
   - q: Where do the races start and finish?
     a: The start is on Avenida Vila-real and the finish is at Parque Ribalta (Parc Ribalta), the historic park close to the centre of Castellón de la Plana.
   - q: Where are entries and the race schedule published?
-    a: Registration, the schedule, course details and race-pack information are on the event page at rockthesport.com. Entry prices are listed there too.
+    a: Entries and prices are on the event page at rockthesport.com. Marathon runners must be at least 18 on race day, and anyone without a Spanish athletics licence pays for a one-day licence with the entry. The regulations and the schedule are on maratonbpcastellon.com.
   - q: Is the course suitable for a fast time?
     a: The race holds a World Athletics Label, and the course is known for being flat. Many runners choose it as a target race for a personal best in late winter.
   - q: How do visitors usually get to Castellón for the race?
     a: Most fly into Valencia and take the train on the Mediterranean line to Castelló de la Plana station. Trains from Barcelona also stop there. Hotels in the centre are close to both the start and the finish.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 ## A February Sunday on Castellón's streets
 
 The race is on a Sunday in mid-February. The 17th Marató BP Castelló is on February 14, 2027. The start line is on Avenida Vila-real and the finish is inside Parque Ribalta, the old tree-lined park close to the centre of Castellón de la Plana.
 
-Two races share the morning: the full marathon and a 10K. That mix makes it a city event as much as an elite one. Club runners from across the Valencian Community line up beside first-timers, while families fill the pavements with handmade signs.
+Two races share the morning: a 10K and, just after it, the full marathon at about 9:15am. That mix makes it a city event as much as an elite one. Club runners from across the Valencian Community line up beside first-timers, while families fill the pavements with handmade signs.
 
 February suits this coast. The Mediterranean keeps winter mornings mild, often around 10°C (50°F) at the start and warmer by midday. Runners from northern Europe come for exactly that reason.
 
@@ -53,12 +54,12 @@ February suits this coast. The Mediterranean keeps winter mornings mild, often a
 
 The race carries a World Athletics Label. That means road racing's governing body recognises its course measurement, timing and organisation. For club runners, it means a result that counts.
 
-Entries, the full schedule and race-pack details are all on the event's registration page at rockthesport.com. That page also covers:
+Entries are on the event's registration page at rockthesport.com, and the regulations are on the race's own site, maratonbpcastellon.com. These are the points that catch visitors out:
 
-- the marathon and 10K entry categories
-- bib collection arrangements
-- course maps and timing rules
-- the official race regulations
+- **Bib collection:** only at the runners' fair in the El Grau hall, beside the Casino de Puerto Azahar, on Friday, February 12 from 5pm to 8pm and Saturday, February 13 from 10am to 2pm and 4pm to 8pm. No bibs are given out on race day.
+- **What to bring:** the entry receipt and an ID document. Someone else can collect the bib with a signed authorisation.
+- **Age and licence:** marathon runners must be 18 by race day, and runners without a Spanish licence need the one-day licence.
+- **Bag drop:** at the Gaetà Huguet school, from 7:45am to 3pm.
 
 Castellón's marathon is known for a flat course, which is a large part of its appeal. Many entrants pick it as a spring target race, aiming for a personal best.
 

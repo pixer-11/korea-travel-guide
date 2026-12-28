@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-27'
 eventStartDate: '2027-02-21'
 eventEndDate: '2027-02-21'
-eventVerifiedOn: '2026-12-27'
+eventVerifiedOn: '2026-12-28'
 eventRecurring: true
 eventVenue: Grand Egyptian Museum
 eventOrganizer:
@@ -26,10 +26,10 @@ gallery: []
 tags:
   - giza
   - event
-quickAnswer: The Ramses II Sun Alignment at Grand Egyptian Museum in Giza is the day a beam of sunlight reaches the face of the colossal Ramses II statue in the museum's atrium. It recreates the solar alignment at Abu Simbel, and the date for the 2027 winter alignment is around February 21, 2027. The Grand Egyptian Museum sells entry and publishes its hours on its official website.
+quickAnswer: The Ramses II Sun Alignment at Grand Egyptian Museum in Giza is the day a beam of sunlight reaches the face of the colossal Ramses II statue in the museum's atrium. It recreates the solar alignment at Abu Simbel, and the date for the 2027 winter alignment is around February 21, 2027. The light comes in the early morning, soon after sunrise, while the galleries normally open at 9am. All tickets are booked online in advance, with an entry time.
 faq:
   - q: When is the 2027 Ramses II sun alignment at the Grand Egyptian Museum?
-    a: The date for the 2027 winter alignment is around February 21, 2027. There are two alignments a year. The museum's official website gives the exact timing.
+    a: The date for the 2027 winter alignment is around February 21, 2027, a Sunday. The light reaches the face in the early morning, soon after sunrise, which is at about 6:30am at that time of year. There are two alignments a year, and clouds can hide them, as they did in 2023.
   - q: Where does the alignment happen?
     a: It happens in the atrium of the Grand Egyptian Museum in Giza. The roughly 11m red granite statue of Ramses II stands there, at the museum's entrance.
   - q: Is this the same as the Abu Simbel sun festival?
@@ -40,13 +40,14 @@ faq:
     a: The Pyramids of Giza are right next door on the same plateau. Many visitors pair the museum with the pyramids on the same day.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 ## Light on a granite king
 
 The statue weighs about 83 tonnes. Ramses II stands roughly 11m tall in red granite, striding forward in the atrium that greets every visitor to the Grand Egyptian Museum. For decades he stood in central Cairo at Ramses Square, among traffic and exhaust, before engineers moved him to the museum site on the Giza plateau.
 
-Twice a year, the museum's design lines up so that a shaft of sunlight lands on the pharaoh's face. The date for the 2027 winter alignment is around February 21, 2027. The same light meets the whole room's centrepiece: a carved face about 3,200 years old.
+Twice a year, the museum's design lines up so that a shaft of sunlight lands on the pharaoh's face. The date for the 2027 winter alignment is around February 21, 2027. It happens in the early morning, soon after sunrise at about 6:30am, and it doesn't last long. In 2023 clouds kept the light off the face altogether. The same light meets the whole room's centrepiece: a carved face about 3,200 years old.
 
 ## The Abu Simbel connection
 
@@ -58,7 +59,7 @@ Tradition links those dates to the king's birthday and coronation. Scholars stil
 
 The Grand Egyptian Museum is the venue. It stands at the edge of the Giza plateau, and the Pyramids of Giza are visible from its grounds. Most visitors from central Cairo arrive by taxi, ride-hailing app or tour coach. Traffic across Cairo varies widely by hour, so the drive time is hard to predict.
 
-The museum's official website lists its opening hours and the way in. It also sells admission tickets and is the source for the exact timing of each alignment.
+The galleries are open daily from 9am to 6pm, and until 9pm on Saturdays and Wednesdays, with the last tickets an hour before closing. By opening time the light has already passed, so an ordinary ticket doesn't promise the beam. The museum announces any early entry shortly before the day, on its official website. All tickets have to be booked there in advance, with a fixed entry time, and none are sold at the door.
 
 ## Making the most of alignment day
 
@@ -69,6 +70,6 @@ People come in larger numbers on alignment days than on an ordinary weekday, and
 - **Make a full day of it.** The ticket also covers the main galleries, and the Tutankhamun collection is the big draw after the atrium.
 - **Pair it with the pyramids.** Plenty of people spend the morning at the museum and the afternoon on the plateau next door.
 
-On payment, cards are widely accepted at the museum's ticketing. Carrying small Egyptian pound notes is still the norm in Giza for taxi drivers and for tipping guides. Many visitors hire a licensed Egyptologist guide for the galleries, which adds context the labels don't give.
+Carrying small Egyptian pound notes is still the norm in Giza for taxi drivers and for tipping guides. Many visitors hire a licensed Egyptologist guide for the galleries, which adds context the labels don't give.
 
-Allow at least half a day for the museum alone. The alignment itself is short, but the galleries behind Ramses II are big enough to fill the rest of the day.
+Allow at least half a day for the museum alone. The alignment itself is short, but the galleries behind Ramses II are big enough to fill the rest of the day. After dark the same hall hosts Eternal Sun, a 35-minute light show with its own ticket, sold on the museum's website.

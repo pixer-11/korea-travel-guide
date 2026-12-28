@@ -34,8 +34,10 @@ faq:
   - q: Where do visiting fans usually stay?
     a: Around Sol, Gran Vía or Malasaña, which have direct Metro links to most venues. Fans arriving by train come into Atocha or Chamartín, and those flying in use Barajas airport, linked by Metro Line 8.
 aiGenerated: true
-draft: false
+draft: true
 eventCheckedOn: '2026-12-23'
+heldReason: unconfirmed-date
+heldFinal: 'the show never got a Spanish date: the organiser''s own posters for 2026 and 2027 (kpopforever.net/worldtour) list no city in Spain, and its account of the 2026 tour (kpopforever.net/about) names none either. It is a tribute show, which the text did not say. Release only when the organiser announces a Madrid date. Decided 2026-12-28.'
 ---
 
 ## What the Madrid announcement says

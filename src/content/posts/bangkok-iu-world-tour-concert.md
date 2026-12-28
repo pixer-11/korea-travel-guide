@@ -81,7 +81,7 @@ AllTicket is the official seller, and general sales opened on December 13. You c
 
 Resale through social media is common for shows this size, and so are scams. Buying through the official partner or its listed resale channel is the only way to be sure the QR code works. Entry usually requires the e-ticket, and some promoters also match it to the buyer's ID. The promoter's terms say which documents a given show needs.
 
-Both shows start at 7pm. The gate times and the bag policy come from the promoter, so check the official notice before you set off.
+Both shows start at 7pm. The promoter sets the gate times and the bag policy and publishes them in its official notice.
 
 ## Lightsticks, freebies and stadium manners
 

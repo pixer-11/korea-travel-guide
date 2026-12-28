@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: mexico-city-u2-mexico-city-residency
-srcHash: '263c98cb1b0b'
+srcHash: '833447fb38b4'
 title: 'Residencia de U2 en Ciudad de México: fechas, entradas y recinto'
-description: 'La residencia de U2 en Ciudad de México tiene cuatro fechas en el Estadio GNP Seguros: el 23, el 26 y el 28 de febrero y el 2 de marzo de 2027.'
-quickAnswer: 'La residencia de U2 en Ciudad de México tiene cuatro fechas en el Estadio GNP Seguros: el 23, el 26 y el 28 de febrero y el 2 de marzo de 2027. En u2.com se publican el calendario de la gira y los enlaces oficiales de venta de entradas. El estadio forma parte del complejo del Autódromo Hermanos Rodríguez, en la alcaldía Iztacalco, junto al Palacio de los Deportes.'
+description: U2 abre su gira mundial en el Estadio GNP Seguros de Ciudad de México los días 23, 26 y 28 de febrero y 2 de marzo de 2027, a las 21:00 y con Beck como telonero.
+quickAnswer: U2 actúa en el Estadio GNP Seguros de Ciudad de México los días 23, 26 y 28 de febrero y 2 de marzo de 2027, siempre a las 21:00 y con Beck como telonero. Estas cuatro noches abren The Greatest Show On Earth World Tour. El 28 de diciembre, la página de giras de u2.com marcaba las tres primeras como agotadas y solo quedaban entradas para el 2 de marzo. El estadio forma parte del complejo del Autódromo Hermanos Rodríguez, en la alcaldía Iztacalco, junto al Palacio de los Deportes, y la Línea 9 del metro pasa al lado.
 faq:
   - q: ¿Cuáles son las fechas de la residencia de U2 en Ciudad de México?
-    a: Los conciertos son el 23, el 26 y el 28 de febrero y el 2 de marzo de 2027. Las cuatro noches tienen lugar en el Estadio GNP Seguros de Ciudad de México.
+    a: Los conciertos son el 23, el 26 y el 28 de febrero y el 2 de marzo de 2027, siempre a las 21:00. Las cuatro noches tienen lugar en el Estadio GNP Seguros de Ciudad de México, con Beck como telonero.
   - q: ¿Dónde se venden las entradas oficiales?
-    a: El grupo publica el calendario de la gira y los enlaces oficiales de venta en la sección de giras de u2.com. Los precios de cada categoría figuran en la página oficial de venta de cada fecha.
+    a: En Ticketmaster México; los enlaces están en la página de giras de u2.com. El 28 de diciembre de 2026, las tres primeras noches figuraban allí como agotadas y solo quedaban entradas para el 2 de marzo.
   - q: ¿Dónde está el Estadio GNP Seguros?
-    a: Se encuentra dentro del complejo del Autódromo Hermanos Rodríguez, en la alcaldía Iztacalco, en el mismo recinto deportivo que el Palacio de los Deportes. A la zona llegan varias estaciones de metro, y la web del estadio indica el camino desde cada una de ellas.
+    a: Se encuentra dentro del complejo del Autódromo Hermanos Rodríguez, en la alcaldía Iztacalco, en el mismo recinto deportivo que el Palacio de los Deportes. La Línea 9 del metro pasa junto al complejo, con las estaciones Ciudad Deportiva, Velódromo y Puebla.
   - q: ¿Qué tiempo hace en las fechas de los conciertos?
     a: A finales de febrero y principios de marzo, Ciudad de México está en plena temporada seca. Los días son cálidos, pero por la noche la temperatura en el estadio, que es descubierto, suele bajar a unos 10 °C, por lo que es habitual llevar una chaqueta ligera.
   - q: ¿Dónde suelen alojarse los visitantes que acuden a los conciertos?
@@ -20,7 +20,7 @@ faq:
 
 ## Cuatro noches en un mismo estadio
 
-En lugar de hacer una sola parada, U2 ofrece cuatro noches en la misma ciudad. Las fechas en Ciudad de México son el 23, el 26 y el 28 de febrero y el 2 de marzo de 2027, todas en el Estadio GNP Seguros. Como entre concierto y concierto median uno o dos días, la serie completa abarca algo más de una semana.
+En lugar de hacer una sola parada, U2 ofrece cuatro noches en la misma ciudad, y son las primeras de The Greatest Show On Earth World Tour. Las fechas en Ciudad de México son el 23, el 26 y el 28 de febrero y el 2 de marzo de 2027, todas en el Estadio GNP Seguros y a las 21:00, con Beck como telonero. Como entre concierto y concierto median uno o dos días, la serie completa abarca algo más de una semana.
 
 Este calendario condiciona la manera de viajar de los seguidores. Hay quien llega en avión para una sola noche y dedica el resto del viaje a conocer la ciudad, y hay quien organiza una semana entera en torno a dos conciertos. Ciudad de México ha sido siempre una plaza fuerte del rock, y U2 ya ha llenado estadios aquí en varias giras desde los años noventa.
 
@@ -32,15 +32,15 @@ Las noches de concierto, el campo se convierte en una pista para el público de 
 
 ## Entradas y calendario oficial
 
-En la sección de giras de u2.com, el grupo publica el calendario de la gira y los enlaces oficiales de venta. Allí aparecen las cuatro noches de Ciudad de México junto con el resto de la gira, cada una con su enlace oficial de venta.
+En la sección de giras de u2.com, el grupo publica el calendario y los enlaces oficiales de venta, que llevan a Ticketmaster México. El 28 de diciembre de 2026, la página marcaba como agotadas las noches del 23, el 26 y el 28 de febrero, y aún había entradas para el 2 de marzo. Después de Ciudad de México, la gira sigue en São Paulo y Buenos Aires.
 
 Las categorías y los precios de las entradas figuran en la página oficial de venta de cada fecha. La reventa en torno a los grandes conciertos de estadio de la capital mexicana arrastra una larga historia de entradas falsificadas. Quienes compran únicamente a través del enlace oficial se libran de las copias impresas y las capturas de pantalla que acaban rechazadas en los torniquetes.
 
 ## Cómo llegar al complejo del Autódromo
 
-El estadio se encuentra en Iztacalco, dentro del mismo complejo deportivo que el Palacio de los Deportes, el pabellón cubierto con cúpula. Por eso el Palacio es la referencia más sencilla que puede darse a un conductor. A los alrededores del complejo llegan varias estaciones de metro, y la web del propio recinto explica el camino desde cada una.
+El estadio se encuentra en Iztacalco, dentro del mismo complejo deportivo que el Palacio de los Deportes, el pabellón cubierto con cúpula. Por eso el Palacio es la referencia más sencilla que puede darse a un conductor. La Línea 9 del metro bordea el complejo, con las estaciones Ciudad Deportiva, Velódromo y Puebla.
 
-Las noches de concierto, el metro de la zona se llena de seguidores con camisetas del grupo, y tras el bis los andenes quedan abarrotados. Por eso muchos optan por una aplicación de transporte con conductor: se alejan unas cuadras de los accesos y solo entonces solicitan el vehículo. El tráfico alrededor del circuito empieza a acumularse varias horas antes de cada concierto de estadio.
+Las noches de concierto, el metro de la zona se llena de seguidores con camisetas del grupo, y tras el bis los andenes quedan abarrotados. El metro suele cerrar a medianoche, así que un concierto que empieza a las 21:00 deja poco margen. Por eso muchos optan por una aplicación de transporte con conductor: se alejan unas cuadras de los accesos y solo entonces solicitan el vehículo. El tráfico alrededor del circuito empieza a acumularse varias horas antes de cada concierto de estadio.
 
 ## Una noche de estadio a la chilanga
 

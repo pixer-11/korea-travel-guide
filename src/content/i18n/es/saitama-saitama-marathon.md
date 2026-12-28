@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: saitama-saitama-marathon
-srcHash: 'f9cfe30cab03'
+srcHash: '0a1d8671ed75'
 title: 'Maratón de Saitama: fechas, entradas y sede (Saitama)'
 description: El domingo 14 de febrero de 2027 es la fecha del Maratón de Saitama 2027, su cuarta edición. La salida y la meta se sitúan en torno al GMO Arena Saitama (Saitama Super Arena), junto a la estación de Saitama-Shintoshin.
 quickAnswer: El domingo 14 de febrero de 2027 es la fecha del Maratón de Saitama 2027, que corresponde a su cuarta edición. La salida y la meta se sitúan en torno al GMO Arena Saitama (Saitama Super Arena), junto a la estación de Saitama-Shintoshin. El maratón completo sale a las 9:00 y tiene un tiempo límite de seis horas. Las inscripciones ya están cerradas, pero para ver la carrera desde la acera no hace falta ninguna entrada.
@@ -35,7 +35,7 @@ El resto de la información figura en la web oficial del Maratón de Saitama, a 
 - los horarios de salida por oleadas
 - las normas sobre tiempos de corte
 
-Las inscripciones para 2027 ya están cerradas y, para los corredores procedentes del extranjero, el plazo terminó el 31 de octubre de 2026. Si tiene plaza en el maratón completo, prevea llegar a Saitama el día anterior. Está previsto que las bolsas de corredor para los participantes procedentes del extranjero se entreguen el sábado 13 de febrero, de 10:00 a 14:00, justo a la salida de los tornos de la estación de Saitama-Shintoshin.
+Las inscripciones para 2027 ya están cerradas y, para los corredores procedentes del extranjero, el plazo terminó el 31 de octubre de 2026. Los corredores del extranjero que participan en el maratón completo tienen que estar en Saitama el día anterior: sus bolsas de corredor se entregan el sábado 13 de febrero, de 10:00 a 14:00, justo a la salida de los tornos de la estación de Saitama-Shintoshin.
 
 Quien vaya solo a animar no tiene que comprar nada. El borde del recorrido está abierto a cualquiera y la plaza del pabellón es espacio público.
 

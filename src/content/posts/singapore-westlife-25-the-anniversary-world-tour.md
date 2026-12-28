@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-06'
 eventStartDate: '2027-01-16'
 eventEndDate: '2027-01-18'
-eventVerifiedOn: '2026-12-27'
+eventVerifiedOn: '2026-12-28'
 eventRecurring: false
 eventVenue: Singapore Indoor Stadium
 eventPerformer:
@@ -41,7 +41,7 @@ heroImage:
     'y': 43
     top: 40
     bottom: 46
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-28'
 eventOffers:
   url: https://www.ticketmaster.sg
 ---
@@ -93,6 +93,6 @@ Singapore is close to cashless. Contactless bank cards and phone wallets work at
 
 ## Before and after, around the Sports Hub
 
-Kallang Wave Mall is the shopping centre attached to the Sports Hub. Concertgoers fill its restaurants and food court before the doors open. Leisure Park Kallang, across the road, has more casual chains and a cinema.
+Kallang Wave Mall is the shopping centre attached to the Sports Hub. Concertgoers fill its restaurants and food court before the doors open. Some shops are shut during a renovation that runs until 2028. Leisure Park Kallang, across the road, has more casual chains and a cinema.
 
 For a proper hawker dinner, Old Airport Road Food Centre is a short taxi ride away. It is one of the city's best-known hawker centres, with stalls selling char kway teow, satay and rojak under one long roof. Stalls there usually close by late evening, so it suits a pre-show meal better than a post-show one.

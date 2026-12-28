@@ -1,13 +1,13 @@
 ---
 title: 'U2 Mexico City Residency: Dates, Tickets & Venue (Mexico City)'
-description: The U2 Mexico City Residency dates are February 23, 26, 28 and March 2, 2027, at Estadio GNP Seguros in Mexico City.
+description: U2 open their world tour at Estadio GNP Seguros in Mexico City on February 23, 26, 28 and March 2, 2027. Each show starts at 9pm, with Beck as support.
 country: Mexico
 region: Mexico City
 category: event
 pubDate: '2026-12-27'
 eventStartDate: '2027-02-23'
 eventEndDate: '2027-03-02'
-eventVerifiedOn: '2026-12-27'
+eventVerifiedOn: '2026-12-28'
 eventRecurring: false
 eventVenue: Estadio GNP Seguros
 eventOffers:
@@ -30,25 +30,26 @@ gallery: []
 tags:
   - mexico city
   - event
-quickAnswer: The U2 Mexico City Residency dates are February 23, 26, 28 and March 2, 2027, at Estadio GNP Seguros in Mexico City. The tour schedule and official ticket links are published at u2.com. The stadium sits inside the Autódromo Hermanos Rodríguez racetrack complex in the Iztacalco borough, beside the Palacio de los Deportes.
+quickAnswer: U2 play Estadio GNP Seguros in Mexico City on February 23, 26, 28 and March 2, 2027, starting at 9pm each night, with Beck as support. The four nights open The Greatest Show On Earth World Tour. On December 28 the band's tours page at u2.com marked the first three as sold out, and only March 2 still had tickets. The stadium is inside the Autódromo Hermanos Rodríguez complex in Iztacalco, beside the Palacio de los Deportes, and Metro Line 9 stops next to it.
 faq:
   - q: What are the dates of the U2 Mexico City Residency?
-    a: The dates are February 23, 26 and 28, and March 2, 2027. All four shows are at Estadio GNP Seguros in Mexico City.
+    a: February 23, 26 and 28, and March 2, 2027, at 9pm each night. All four shows are at Estadio GNP Seguros in Mexico City, with Beck as support.
   - q: Where are the official tickets sold?
-    a: The tour schedule and official ticket links are published on the band's tours page at u2.com. Prices for each category appear on the official sales page for each date.
+    a: Through Ticketmaster México; the links are on the band's tours page at u2.com. On December 28, 2026, the first three nights were marked as sold out there, and only March 2 still had tickets.
   - q: Where is Estadio GNP Seguros?
-    a: It is inside the Autódromo Hermanos Rodríguez racetrack complex in the Iztacalco borough, in the same sports complex as the Palacio de los Deportes. Several Metro stations serve the area, and the venue's site shows the way from each.
+    a: It is inside the Autódromo Hermanos Rodríguez racetrack complex in the Iztacalco borough, in the same sports complex as the Palacio de los Deportes. Metro Line 9 runs along the complex, with the stations Ciudad Deportiva, Velódromo and Puebla.
   - q: What is the weather like for the shows?
     a: Late February and early March fall in Mexico City's dry season. Days are warm, but evenings in the open-air stadium often cool to around 10°C (50°F), so a light jacket is common.
   - q: Where do visitors usually stay for the concerts?
     a: Many stay in Roma or Condesa for the cafés, parks and easy rides across the city. Others choose the Centro Histórico, close to the Zócalo and Templo Mayor.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 ## Four nights, one stadium
 
-Rather than a single stop, U2 have four nights in one city. The Mexico City dates are February 23, 26 and 28, and March 2, 2027, all at Estadio GNP Seguros. With gaps of a day or two between shows, the run spreads across just over a week.
+Rather than a single stop, U2 have four nights in one city, and these are the first nights of The Greatest Show On Earth World Tour. The Mexico City dates are February 23, 26 and 28, and March 2, 2027, all at Estadio GNP Seguros and all at 9pm. Beck plays support. With gaps of a day or two between shows, the run spreads across just over a week.
 
 That spacing shapes how fans travel. Some fly in for one night and spend the rest of the trip in the city. Others build a whole week around two shows. Mexico City has always been a big rock town, and U2 have filled stadiums here on several tours since the 1990s.
 
@@ -60,15 +61,15 @@ On concert nights the field becomes a standing floor facing a stage at one end. 
 
 ## Tickets and the official schedule
 
-The band publishes the tour schedule and official ticket links at u2.com, on its tours page. That page lists all four Mexico City nights alongside the rest of the tour, with the official sales link for each date.
+The band publishes the tour schedule and official ticket links at u2.com, on its tours page, and the links lead to Ticketmaster México. On December 28, 2026, the page marked February 23, 26 and 28 as sold out and still had tickets for March 2. After Mexico City the tour goes on to São Paulo and Buenos Aires.
 
 Ticket categories and prices sit on the official sales page for each date. Resale (*reventa*) around big Mexico City stadium shows has a long history of forged tickets. Fans who stick to the official link avoid the printed copies and screenshots that get rejected at the turnstile.
 
 ## Getting to the Autódromo complex
 
-The stadium is in Iztacalco, in the same sports complex as the Palacio de los Deportes, the domed indoor arena. That makes the Palacio the easiest landmark to give a driver. Several Metro stations serve the edge of the complex, and the venue's own site shows the way from each one.
+The stadium is in Iztacalco, in the same sports complex as the Palacio de los Deportes, the domed indoor arena. That makes the Palacio the easiest landmark to give a driver. Metro Line 9 runs along the edge of the complex, with the stations Ciudad Deportiva, Velódromo and Puebla.
 
-On show nights the Metro near the complex fills with fans in band T-shirts, and the platforms get packed after the encore. Many people take a ride-hailing app instead, then walk a few blocks away from the gates before requesting a pickup. Traffic around the circuit builds for hours before a stadium show.
+On show nights the Metro near the complex fills with fans in band T-shirts, and the platforms get packed after the encore. The Metro normally closes at midnight, so a show that starts at 9pm doesn't leave much time. Many people take a ride-hailing app instead, then walk a few blocks away from the gates before requesting a pickup. Traffic around the circuit builds for hours before a stadium show.
 
 ## A stadium night, chilango style
 
