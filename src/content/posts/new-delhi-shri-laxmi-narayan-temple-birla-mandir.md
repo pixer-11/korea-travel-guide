@@ -76,7 +76,7 @@ faq:
     a: Most visitors spend 45–60 minutes, but arriving early lets you slow down and explore the gardens and side shrines over 90 minutes without crowds.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
@@ -112,7 +112,7 @@ Major Hindu festivals, especially Janmashtami and Diwali, draw large crowds and 
 
 ## How to visit like a local
 
-Arrive early. With rating and foot traffic this high, the temple is firmly on the tourist circuit, so beating the crowd is the main skill here, not finding a secret.
+Arrive early. The temple is firmly on the tourist circuit, so what matters is getting there ahead of the crowd.
 
 - Remove your shoes before entering; a free counter near the gate holds them.
 - Dress modestly, keeping your shoulders and knees covered.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: heidelberg-schlossgarten-heidelberg
-srcHash: '2c394ea47dda'
+srcHash: '3a477ae7fbf8'
 title: 'Schlossgarten: guía de viaje de Heidelberg (4.7★)'
 description: En la ladera que rodea el castillo de Heidelberg, por encima del casco antiguo, se escalonan las terrazas del Schlossgarten. Tiene una valoración de 4.7★ (1,477 reseñas). Aquí encontrará la opinión de los visitantes, el horario y varios consejos.
 quickAnswer: El Schlossgarten es el jardín en terrazas que se extiende por la ladera del castillo de Heidelberg, por encima del casco antiguo (Altstadt). Se sube en el funicular Bergbahn desde Kornmarkt o a pie por el Burgweg, una cuesta empinada de unos 15 minutos. Reserve una o dos horas para disfrutar de la vista del Neckar desde la terraza de Scheffel. El jardín abre durante las horas de luz todo el año.

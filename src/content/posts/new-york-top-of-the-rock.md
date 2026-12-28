@@ -72,7 +72,7 @@ faq:
     a: Plan for 60–90 minutes to cover all three observation levels (67, 69, and 70) rather than rushing through for a quick photo.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-25'
+updatedDate: '2026-12-28'
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/1415200107_sxeRZROSNL24DYuqTXLb2dC2qHkPKj2nX2UvAqq-QzY.jpg
   credit: 'Photo: Foursquare user content (Top of The Rock)'
@@ -102,7 +102,7 @@ At night the deck transforms, the city becomes a grid of lit windows and moving 
 
 ## When to go
 
-Opening and closing times vary by season, with the last elevator typically running about an hour before closing, worth confirming on the day before you go. Typical foot-traffic data points to the same quiet window both on weekdays and weekends: right at opening through late evening tends to stay manageable, while the crunch on weekends lands squarely between 4pm and 8pm as the after-lunch crowd overlaps with sunset-seekers.
+Opening and closing times vary by season, with the last elevator typically running about an hour before closing, worth confirming on the day before you go. The deck is usually calmest right at opening and after 10pm, on weekdays and weekends alike. Weekdays fill from noon to 7pm, and on weekends the crunch lands between 4pm and 8pm, when the after-lunch crowd overlaps with sunset-seekers.
 
 If you want the golden-hour-into-night transition without elbow-to-elbow rails, book a slot just before sunset on a weekday, or go for the last entry window and watch the city light up with a fraction of the daytime crowd around you.
 
@@ -112,4 +112,4 @@ Buy your timed ticket online days ahead. This isn't a spot where you casually sh
 
 Dress for wind. The open-air floors are noticeably breezier and colder than street level, even in shoulder seasons. Payment for tickets, food, and gift-shop items is card and mobile-pay first; don't expect to need much cash. Locals who do come up tend to skip the ground-floor gift shop scrum and head straight for the express elevator line, then linger longest on floor 70 rather than crowding floor 67's glassed-in level.
 
-The one mistake almost every first-timer makes: treating this as a five-minute photo stop and rushing back down. Budget 60–90 minutes to actually walk all three levels, let the light change, and find the angle where the Empire State Building lines up perfectly between the two Rockefeller towers below you.
+The one mistake almost every first-timer makes: treating this as a five-minute photo stop and rushing back down. Budget 60–90 minutes to walk all three levels and watch the light change over the Empire State Building to the south.

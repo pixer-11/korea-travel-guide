@@ -82,7 +82,7 @@ faq:
     a: The U.S. Capitol grounds and Barracks Row's restaurant strip on 8th Street SE are both a short walk from the market.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-28'
 ---
 ## What you're walking into
 
@@ -92,7 +92,7 @@ It's rated 4.6 from well over 4,000 reviews, and it's a known destination, not a
 
 ## Navigating the building and the street
 
-Inside, the layout is simple: one long room, counters on both sides, a shared row of tables in the middle for eating. Franklin's, the fishmonger, and the bakery counters draw the longest lines. Outside:
+Inside, the layout is simple: one long room, counters on both sides, a shared row of tables in the middle for eating. The merchants sell meat, poultry, seafood, cheese, fresh pasta, baked goods and flowers, and Market Lunch cooks at its own counter. Outside:
 
 - Saturdays: full farmers line plus arts and crafts vendors along 7th Street
 - Sundays: a smaller flea-market and crafts lineup, hours run 8am-5pm (an hour shorter than Saturday)

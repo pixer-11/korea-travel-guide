@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: luxor-egyptian-marathon-luxor-marathon
-srcHash: 'd492e87233ae'
+srcHash: 'b744c21089fb'
 title: 'Maratón de Egipto (Maratón de Luxor): fechas, entradas y sede (Luxor)'
 description: El Maratón de Egipto, en Luxor, es el 8 de enero de 2027. Las cuatro carreras salen a las 7:00 junto al Templo de Hatshepsut; el kit se recoge la víspera.
 quickAnswer: La 34.ª edición del Maratón de Egipto es el viernes 8 de enero de 2027, en la orilla occidental de Luxor. Los 5K, los 12K, el medio maratón y el maratón salen a las 7:00 junto al Templo de Hatshepsut. El kit de corredor se entrega el jueves 7 de enero, de 16:00 a 20:00, en el Hilton Luxor Resort & Spa. La organización vende aparte un pase de autobús hasta la salida, con partida a las 5:30. La edad mínima es de 8 años en los 5K, 10 en los 12K, 16 en el medio maratón y 21 en el maratón.

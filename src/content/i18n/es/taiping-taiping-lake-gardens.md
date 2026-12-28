@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taiping-taiping-lake-gardens
-srcHash: 'f8b06bd9771c'
+srcHash: '03a3b18b189c'
 title: 'Taiping Lake Gardens: Guía de viaje (4.6★)'
 description: Taiping Lake Gardens es el parque público más antiguo de Malasia, una antigua mina de estaño convertida en amplios césped, árboles de lluvia y ocho lagos conectados, abierto todos los días de 8am a 10pm. 4.6★ (10,425 reseñas). Qué dicen los visitantes, horarios y consejos.
 quickAnswer: 'Taiping Lake Gardens es el parque público más antiguo de Malasia, una antigua mina de estaño convertida en amplios césped, árboles de lluvia y ocho lagos conectados, abierto todos los días de 8am a 10pm. Dedícale de dos a tres horas: camina o pedalea por la carretera perimetral, visita el Museo de Perak y el antiguo cementerio de guerra contiguo, y ve temprano por la mañana para ver la niebla sobre el agua y disfrutar del aire más fresco. Los fines de semana después de las 4pm atraen a las mayores multitudes, así que procura ir en día de semana si puedes.'
@@ -26,7 +26,7 @@ Taiping Lake Gardens no es solo un parque bonito: es el más antiguo de Malasia,
 
 ## Cómo llegar
 
-Los jardines se encuentran justo en el borde de la ciudad de Taiping, en Jalan Pekeliling, a poca distancia a pie o a un corto trayecto en tuk-tuk desde la mayoría de los hoteles del casco antiguo. Taiping tiene su propia estación de tren, donde paran los trenes ETS de la línea entre Kuala Lumpur y Butterworth. Si vienes en autobús o en coche desde Kuala Lumpur o Penang, lo habitual es tomar la autopista North-South Expressway.
+Los jardines se encuentran justo en el borde de la ciudad de Taiping, en Jalan Pekeliling, a poca distancia a pie o a un corto trayecto en taxi desde la mayoría de los hoteles del casco antiguo. Taiping tiene su propia estación de tren, donde paran los trenes ETS de la línea entre Kuala Lumpur y Butterworth. Si vienes en autobús o en coche desde Kuala Lumpur o Penang, lo habitual es tomar la autopista North-South Expressway.
 
 Una vez que llegas, el parque en sí no tiene una única "entrada": es una red de carreteras y senderos a los que puedes acceder desde varios puntos. La mayoría de los visitantes empiezan cerca del Lake Club o del estacionamiento del Zoológico de Taiping (Taiping Zoo), ambos bien señalizados.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-york-top-of-the-rock
-srcHash: '4069ffb7dfb0'
+srcHash: '4aa31fc07af1'
 title: 'Top of The Rock: Guía de viaje de Nueva York (4.7★)'
 description: Top of The Rock, el mirador ubicado en los pisos 67 a 70 del Rockefeller Center, abre todos los días de 8am a medianoche (el último ascensor suele salir alrededor de las 11pm), y es más tranquilo si vas justo a las 8am o más tarde en la noche. Evita el tramo de 4pm a 8pm los fines de semana, cuando el mirador se llena más rápido. 4.7★ (91,356 reseñas). Lo que dicen los visitantes, horarios y consejos.
 quickAnswer: Top of The Rock, el mirador ubicado en los pisos 67 a 70 del Rockefeller Center, abre todos los días de 8am a medianoche (el último ascensor suele salir alrededor de las 11pm), y es más tranquilo si vas justo a las 8am o más tarde en la noche. Evita el tramo de 4pm a 8pm los fines de semana, cuando el mirador se llena más rápido. Reserva un boleto con hora asignada en línea con anticipación; este es uno de los miradores con más reseñas de la ciudad, y las filas sin reserva las tardes de fin de semana pueden quitarte una hora de tu día.
@@ -40,7 +40,7 @@ Por la noche, el mirador se transforma. La ciudad se convierte en una cuadrícul
 
 ## Cuándo ir
 
-Los horarios de apertura y cierre varían según la temporada, y el último ascensor suele salir aproximadamente una hora antes del cierre. Vale la pena confirmarlo el mismo día de tu visita. Los datos típicos de afluencia de visitantes señalan la misma franja tranquila tanto entre semana como los fines de semana: justo a la apertura y hasta bien entrada la noche suele mantenerse manejable, mientras que la saturación de los fines de semana se concentra justamente entre las 4pm y las 8pm, cuando la multitud de después del almuerzo se cruza con quienes buscan ver el atardecer.
+Los horarios de apertura y cierre varían según la temporada, y el último ascensor suele salir aproximadamente una hora antes del cierre. Vale la pena confirmarlo el mismo día de tu visita. Tanto entre semana como los fines de semana, lo más tranquilo suele ser justo a la apertura y después de las 10pm. Entre semana hay más gente de 12pm a 7pm, y los fines de semana la saturación se concentra entre las 4pm y las 8pm, cuando la multitud de después del almuerzo se cruza con quienes buscan ver el atardecer.
 
 Si quieres la transición de la hora dorada a la noche sin codearte con las barandillas, reserva un horario justo antes del atardecer entre semana, o elige la última franja de entrada y observa cómo se ilumina la ciudad con una fracción de la multitud diurna a tu alrededor.
 
@@ -50,4 +50,4 @@ Compra tu boleto con hora asignada en línea con días de anticipación. Este no
 
 Vístete pensando en el viento. Los pisos al aire libre son notablemente más ventosos y fríos que a nivel de calle, incluso en temporadas intermedias. El pago de boletos, comida y artículos de la tienda de regalos es principalmente con tarjeta y pago móvil; no esperes necesitar mucho efectivo. Los locales que sí suben suelen evitar el tumulto de la tienda de regalos en la planta baja y dirigirse directamente a la fila del ascensor exprés, para luego quedarse más tiempo en el piso 70 en lugar de aglomerarse en el nivel acristalado del piso 67.
 
-El error que casi todo primerizo comete: tratarlo como una parada rápida de cinco minutos para la foto y bajar corriendo. Calcula entre 60 y 90 minutos para recorrer realmente los tres niveles, dejar que cambie la luz y encontrar el ángulo perfecto donde el Empire State Building queda alineado exactamente entre las dos torres del Rockefeller que tienes debajo.
+El error que casi todo primerizo comete: tratarlo como una parada rápida de cinco minutos para la foto y bajar corriendo. Calcula entre 60 y 90 minutos para recorrer los tres niveles y ver cómo cambia la luz sobre el Empire State Building, al sur.

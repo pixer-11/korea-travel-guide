@@ -91,7 +91,7 @@ Salzburg Airport, across the Austrian border, is the closest airport. Munich Air
 
 ## How race days work in the stands
 
-A day at Chiemgau Arena means hours standing still on snow, and veterans dress for that rather than for skiing. Here is what regular fans usually carry:
+A day at Chiemgau Arena means hours standing still on snow, and veterans dress for that rather than for skiing. Regular fans usually carry:
 
 - Insulated boots with real grip; the paths between stands get icy
 - Layers, a warm hat and chemical hand warmers in the pockets

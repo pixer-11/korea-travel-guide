@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: heidelberg-schlossgarten-heidelberg
-srcHash: '2c394ea47dda'
+srcHash: '3a477ae7fbf8'
 title: 하이델베르크 성 정원(Schlossgarten) 여행 가이드 (4.7★)
 description: 하이델베르크 성 정원은 구시가지 위쪽, 하이델베르크 성을 둘러싼 산비탈에 계단식으로 조성된 정원입니다. 4.7★(리뷰 1,477개)를 받은 이곳의 방문객 후기와 운영 시간, 여행 팁을 정리했습니다.
 quickAnswer: 하이델베르크 성 정원은 구시가지(Altstadt) 위쪽, 하이델베르크 성을 둘러싼 산비탈에 계단식으로 조성된 정원입니다. 코른마르크트(Kornmarkt)에서 베르크반(Bergbahn) 푸니쿨라를 타고 올라가도 되고, 가파른 부르크베크(Burgweg)를 15분 정도 걸어 올라가도 됩니다. 네카어강이 내려다보이는 셰펠 테라스까지 둘러보려면 1~2시간은 잡아 두시는 것이 좋습니다. 정원은 연중 해가 떠 있는 동안 개방됩니다.

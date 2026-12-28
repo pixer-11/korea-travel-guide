@@ -83,7 +83,7 @@ faq:
     a: Not always. The operator sells SkyBridge as an add-on or in a combo with the cable car, so check that your SkyCab ticket includes the bridge before you pay. The SkyGlide lift between the cable car and the bridge has its own ticket, sold at the Top Station.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
@@ -104,7 +104,7 @@ Most visitors combine a taxi or rental car to Oriental Village with the cable ca
 
 ## What you'll experience
 
-The cable car ride is half the attraction. The middle section is the steepest cable car incline in the world at this scale, and the cabin swings out over a ravine before the final ascent.
+The cable car ride is half the attraction. The first section climbs at about 42 degrees and is often named among the steepest cable car rides in the world. After the middle station, the cabin swings out over a ravine before the final ascent.
 
 At the top, a viewing platform gives you your first look at the bridge's arc before you actually step onto it. Crossing takes only a few minutes, but everyone stops halfway to take photos over the glass-paneled midpoint.
 

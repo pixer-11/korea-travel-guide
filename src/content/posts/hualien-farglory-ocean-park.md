@@ -72,7 +72,7 @@ Farglory Ocean Park sits on the coast road between Hualien City and Hualien Airp
 
 The park sits in Yanliao Village, Shoufeng Township, about a 20-minute drive north of central Hualien City. Most visitors arrive by rental car, scooter or a pre-booked shuttle/tour bus, since there's no train station within walking distance.
 
-- Address: 福德189號, Shoufeng Township, Hualien County
+- Address: No. 189, Fude, Shoufeng Township, Hualien County
 - Standard hours are from 9:30am to 5pm, with different weekday and weekend hours in summer
 - Budget the full day: gondola, aquarium halls and shows together easily fill 5-6 hours
 - Parking is on-site for those driving themselves

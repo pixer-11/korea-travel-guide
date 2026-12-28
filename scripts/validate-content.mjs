@@ -23,6 +23,7 @@ import { topicKey, FILLER } from './lib/topic-key.mjs';
 import { liveTwinOf, noteLive, twinDecided } from './lib/live-twin.mjs';
 import { readFrontmatter } from './lib/frontmatter-edit.mjs';
 import { shownEscape } from './lib/stray-asterisks.mjs';
+import { modelRemark } from './lib/model-remark.mjs';
 import { CONNECTOR_HEAD, lostApostrophe } from './lib/titles.mjs';
 import { CURRENCY_WORDS_AFTER_ADJECTIVE, CURRENCY_WORDS_ALONE, CURRENCY_ADJECTIVES, CODED_AMOUNT_PATTERN, AMOUNT_DIGITS, SYMBOL_AFTER_DIGITS } from './lib/money-claim.mjs';
 import { eventKey, isEventTwin } from './lib/event-twin.mjs';
@@ -1058,10 +1059,10 @@ async function main() {
       // working notes between tool calls, and build-essentials joined every
       // text block. The generator now strips it at the source; this catches
       // any future leak the moment it lands in ANY collection, ANY language.
-      const firstLine = body.split('\n').find((l) => l.trim() !== '')?.trim() ?? '';
-      if (/^(Now I\b|I now\b|I have (all|enough|sufficient)\b)|충분한 정보|정보가 모였|정보를 확보|작성할 준비가|十分な情報|ガイドを作成します|información suficiente|Ya contamos con|Ahora cuento con|足够的信息|掌握了足够/.test(firstLine)) {
-        issues.push(`LLM-NOTE leaked in ${rel}${e.name} — first body line is the writer talking to itself`);
-      }
+      // "Here is the repaired markdown body:" was one it did not know
+      // (lib/model-remark.mjs, 2026-12-28).
+      const said = modelRemark(body);
+      if (said) issues.push(`LLM-NOTE leaked in ${rel}${e.name} — the writer talking to itself: "${said.slice(0, 90)}"`);
     }
   }
   await tildeWalk(CONTENT_ROOT);

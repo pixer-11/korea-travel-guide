@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ruhpolding-biathlon-world-cup-ruhpolding
-srcHash: '5123178da501'
+srcHash: '3fa4e214d0ef'
 title: 'Copa del Mundo de Biatlón de Ruhpolding: fechas, entradas y sede (Ruhpolding)'
 description: 'La Copa del Mundo de Biatlón de Ruhpolding es del 6 al 10 de enero de 2027: relevos miércoles y jueves, esprints viernes y sábado, y persecuciones el domingo.'
 quickAnswer: La Copa del Mundo de Biatlón de Ruhpolding es del 6 al 10 de enero de 2027, con todas las pruebas en la Chiemgau Arena, en el valle situado al sur del pueblo bávaro de Ruhpolding. El miércoles y el jueves son los relevos, el viernes y el sábado los esprints, y el domingo las dos persecuciones. Las entradas se venden en la web oficial del estadio, biathlon-ruhpolding.de, e incluyen los trenes regionales del día desde Múnich por Traunstein. El estadio no tiene aparcamiento; desde la estación de Ruhpolding salen autobuses lanzadera gratuitos.

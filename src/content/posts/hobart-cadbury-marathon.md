@@ -85,7 +85,7 @@ The Intercity Cycleway, a shared path along the old rail corridor between Hobart
 
 ## Race-morning habits at Claremont
 
-This is a community race on factory grounds, and it runs to a familiar Tasmanian pattern. Here is how the morning usually goes:
+This is a community race on factory grounds, and the morning runs to a familiar Tasmanian pattern:
 
 - **Arrivals:** runners in the longer events tend to reach the factory well before their start. Parking around a single venue fills up, and nobody wants to warm up in a traffic queue.
 - **Bib collection:** bibs are at The Running Edge, 73 Murray Street in central Hobart, from 10am to 4pm on December 30 and 31 and January 2. On race morning they are in the Admin building at the factory, and the organiser asks for another 30 minutes for that. The bag drop is in the same building and uses the tag on the bib.

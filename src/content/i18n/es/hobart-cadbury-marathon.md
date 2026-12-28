@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hobart-cadbury-marathon
-srcHash: 'cc3b589e184d'
+srcHash: 'b09888ee75d6'
 title: 'Maratón Cadbury: fechas, inscripciones y sede (Hobart)'
 description: El Maratón Cadbury es el domingo 3 de enero de 2027 en la fábrica Cadbury de Claremont, Hobart. Inscripciones agotadas; el maratón sale a las 6:00.
 quickAnswer: La edición de 2027 del Maratón Cadbury (Cadbury Marathon) es el domingo 3 de enero, con salida y meta en la fábrica de chocolate Cadbury (Cadbury Chocolate Factory), 100 Cadbury Road, Claremont, en el extremo norte de Hobart. El maratón sale a las 6:00; la media maratón, a las 6:45; el 1km, a las 8:45; el 5km, a las 9:20, y el 10km, a las 9:30. Todas las distancias están agotadas. Desde Brook Street Pier, en el centro de Hobart, hay un autobús gratuito de la carrera que se reserva en línea.

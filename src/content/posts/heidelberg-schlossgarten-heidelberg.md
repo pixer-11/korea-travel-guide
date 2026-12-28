@@ -97,7 +97,7 @@ Most people come up for a few hours at most. Give the garden itself an hour, or 
 
 ## Finding the quieter corners
 
-Here is the trick to the Schlossgarten. Most visitors walk straight from the funicular to the castle courtyard and the Scheffel Terrace balustrade, and stop there. The upper terraces and the far reaches of the garden see far fewer people, even when the courtyard is full.
+Most visitors walk straight from the funicular to the castle courtyard and the Scheffel Terrace balustrade, and stop there. The upper terraces and the far reaches of the garden see far fewer people, even when the courtyard is full.
 
 - Head uphill past the main terrace. The higher levels, near the Father Rhine grotto, are where you get space to yourself.
 - Arrive early in the opening hours. You beat the tour groups, which usually come up after mid-morning once the funicular is running at full capacity.

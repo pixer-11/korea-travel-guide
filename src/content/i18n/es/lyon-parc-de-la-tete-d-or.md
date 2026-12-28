@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lyon-parc-de-la-tete-d-or
-srcHash: 'd2ad60dd4401'
+srcHash: '25334cb1aa00'
 title: 'Parc de la Tête d''Or: Guía de viaje de Lyon'
 description: El Parc de la Tête d'Or es el pulmón verde de Lyon, con 117 hectáreas en el distrito 6 (6e arrondissement). La entrada es gratuita todos los días a partir de las 6:30. El parque cuenta con un lago, un jardín botánico, una rosaleda y un zoo gratuito.
 quickAnswer: 'El Parc de la Tête d''Or es el pulmón verde de Lyon, con 117 hectáreas en el distrito 6 (6e arrondissement). La entrada es gratuita todos los días a partir de las 6:30. El parque cuenta con un lago, un jardín botánico, una rosaleda y un zoo gratuito. Cierra a las 20:30 del 15 de octubre al 14 de abril y a las 22:30 del 15 de abril al 14 de octubre. Es realmente popular, con más de 60.000 reseñas, así que lo mejor es visitarlo por la mañana: los fines de semana se mantiene tranquilo desde las 7:00, pero se llena bastante entre las 13:00 y las 20:00. Calcula entre dos y tres horas para recorrer el lago, pasear por la rosaleda y ver a los animales.'
@@ -36,7 +36,7 @@ Empieza por el lago, la pieza central del parque, donde en los meses más cálid
 
 El jardín botánico, uno de los más grandes de Francia, tiene invernaderos que merece la pena visitar por sus orquídeas y plantas tropicales en cualquier época del año. Del 15 de octubre al 14 de abril, el jardín cierra a las 17:00 y los invernaderos a las 16:30. Del 15 de abril al 14 de octubre, el jardín cierra a las 18:00 y los invernaderos a las 17:30, o a las 17:00 los domingos y festivos. El zoo gratuito del parque alberga jirafas y un gran aviario, y es un auténtico atractivo para las familias, no un simple añadido a la zona verde.
 
-En el recinto también encontrarás una pista de minigolf y, cerca de la entrada principal, la verja del Grand Ballon, del siglo XIX, una vieja puerta de hierro que deja entrever los orígenes del parque durante el Segundo Imperio.
+En el recinto también encontrarás una pista de minigolf y, en la entrada principal, una monumental puerta de hierro forjado, la Porte des Enfants du Rhône, terminada en 1902.
 
 ## Cuándo ir
 

@@ -62,7 +62,7 @@ quickAnswer: The National WWII Museum sits in New Orleans' Warehouse District at
 faq: []
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-28'
 ---
 ## Why go
 
@@ -81,7 +81,7 @@ Driving in, there's a paid parking garage on-site, though street parking and nea
 Start at the Louisiana Memorial Pavilion for orientation, then move into the Road to Berlin and Road to Tokyo galleries, which split the war into two immersive tracks. The D-Day exhibit in the first pavilion is closed for renovation and is due to reopen in 2027. Don't skip:
 
 - **The submarine experience**, a walk-through re-creation with tight corridors and sonar pings that puts you inside the claustrophobia of undersea warfare
-- **Boeing Center's restored aircraft**, a B-17 and Japanese Zero suspended at angles that make the hangar feel alive
+- **Boeing Center's restored aircraft**, six American warplanes hung from the ceiling, among them the B-17E My Gal Sal, a P-51 Mustang and a Corsair
 - **Beyond All Boundaries**, the 4-D theater with rumbling seats and snow that falls from the ceiling during the Battle of the Bulge sequence
 
 Downstairs, the American Sector restaurant and the Soda Shop handle lunch if you don't want to leave the grounds. Neither is fine dining, but both are convenient enough to keep your momentum through a full day of exhibits.

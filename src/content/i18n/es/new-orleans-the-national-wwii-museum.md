@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-orleans-the-national-wwii-museum
-srcHash: '7b574f2d4d7b'
+srcHash: 'c1348fea366a'
 title: 'El Museo Nacional de la Segunda Guerra Mundial: Guía de viaje de Nueva Orleans (4.8★)'
 description: El Museo Nacional de la Segunda Guerra Mundial (The National WWII Museum) se encuentra en el Warehouse District de Nueva Orleans, en 945 Magazine St, abierto de 9am a 5pm, salvo algunos días festivos. 4.8★ (31,168 reseñas). Lo que dicen los visitantes, horarios y consejos.
 quickAnswer: El Museo Nacional de la Segunda Guerra Mundial se encuentra en el Warehouse District de Nueva Orleans, en 945 Magazine St, abierto de 9am a 5pm, salvo algunos días festivos. Reserva medio día completo (4-5 horas) para recorrer bien todos los pabellones y ve justo a las 9am para adelantarte a las aglomeraciones del mediodía de los fines de semana (el horario más concurrido es de 12pm a 3pm). Se trata de un museo muy popular y con gran afluencia de visitantes, así que reserva entradas con horario asignado en línea antes de ir.
@@ -25,7 +25,7 @@ Si vas en auto, hay un estacionamiento de pago en el propio predio, aunque tambi
 Empieza por el Louisiana Memorial Pavilion para orientarte, y luego avanza hacia las galerías Road to Berlin y Road to Tokyo, que dividen la guerra en dos recorridos inmersivos. La exhibición del Día D en el primer pabellón está cerrada por obras de renovación y su reapertura está prevista para 2027. No te pierdas:
 
 - **La experiencia del submarino**: una recreación para recorrer a pie, con pasillos angostos y pings de sonar, que te sumerge en la claustrofobia de la guerra submarina
-- **Los aviones restaurados del Boeing Center**: un B-17 y un Zero japonés suspendidos en ángulos que hacen que el hangar cobre vida
+- **Los aviones restaurados del Boeing Center**: seis aviones de guerra estadounidenses colgados del techo, entre ellos el B-17E My Gal Sal, un P-51 Mustang y un Corsair
 - **Beyond All Boundaries**: el teatro 4-D con asientos que vibran y nieve que cae del techo durante la secuencia de la Batalla de las Ardenas
 
 En la planta baja, el restaurante American Sector y el Soda Shop resuelven el almuerzo si no quieres salir del recinto. Ninguno es alta cocina, pero ambos son lo bastante prácticos como para mantener el ritmo durante un día completo de exhibiciones.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: langkawi-langkawi-sky-bridge
-srcHash: 'a9c1df1b5d3a'
+srcHash: '5c8600b64346'
 title: 'Puente Sky Bridge de Langkawi: Guía de viaje (4.6★)'
 description: 'El Sky Bridge de Langkawi es un puente colgante curvo de 125 metros en la cima del Gunung Mat Cincang, al que se llega en el teleférico SkyCab desde Oriental Village. 4.6★ (20.877 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Sky Bridge de Langkawi es un puente colgante curvo de 125 metros situado en la cima del Gunung Mat Cincang, al que se accede mediante el teleférico SkyCab desde Oriental Village. Abre todos los días de 9:30 a 18:00; conviene ir justo a la apertura o durante la última hora (17:00-18:00) para evitar las multitudes, ya que entre las 11:00 y las 16:00 los fines de semana se llena mucho. Conviene reservar medio día, contando las colas del teleférico.
@@ -36,7 +36,7 @@ La mayoría de los visitantes combinan un taxi o un coche de alquiler hasta Orie
 
 ## Qué vas a vivir
 
-El trayecto en teleférico es la mitad de la experiencia. El tramo intermedio tiene la pendiente de teleférico más pronunciada del mundo a esta escala, y la cabina se balancea sobre un barranco justo antes del ascenso final.
+El trayecto en teleférico es la mitad de la experiencia. El primer tramo sube con una inclinación de unos 42 grados y suele citarse entre los teleféricos más empinados del mundo. Pasada la estación intermedia, la cabina cruza sobre un barranco antes del ascenso final.
 
 Arriba, una plataforma de observación ofrece la primera vista del arco del puente antes de poner un pie en él. Cruzarlo lleva solo unos minutos, pero todo el mundo se detiene a mitad de camino para fotografiar el tramo central con paneles de cristal.
 

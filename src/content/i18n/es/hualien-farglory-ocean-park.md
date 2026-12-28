@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hualien-farglory-ocean-park
-srcHash: '5d54e1202b76'
+srcHash: '5331abe9f8b3'
 title: 'Farglory Ocean Park: guía de viaje de Hualien (4,4★)'
 description: 'Farglory Ocean Park, en el municipio de Shoufeng, justo al norte de la ciudad de Hualien, combina un acuario, un parque temático con espectáculos de animales y un teleférico construido alrededor de un muelle de estilo británico del siglo XIX. 4,4★ (28.483 opiniones): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Farglory Ocean Park, en el municipio de Shoufeng, justo al norte de la ciudad de Hualien, combina un acuario, un parque temático con espectáculos de animales y un teleférico, todo ello construido alrededor de un muelle que imita los del Reino Unido del siglo XIX. El horario habitual es de 9:30 a 17:00 y en verano varía entre semana y los fines de semana, así que conviene reservar un día entero en lugar de medio día. La afluencia es mayor los fines de semana, por lo que visitarlo en día de semana deja más espacio para moverse entre los pabellones del acuario y las atracciones.
@@ -24,7 +24,7 @@ Farglory Ocean Park se encuentra en la carretera costera entre la ciudad de Hual
 
 El parque está en la aldea de Yanliao, en el municipio de Shoufeng, a unos 20 minutos en coche al norte del centro de la ciudad de Hualien. La mayoría de los visitantes llega en coche de alquiler, en escúter o en un transporte reservado con antelación (lanzadera o autobús turístico), ya que no hay ninguna estación de tren a poca distancia.
 
-- Dirección: 福德189號, municipio de Shoufeng, condado de Hualien
+- Dirección: Fude 189, municipio de Shoufeng, condado de Hualien
 - El horario habitual es de 9:30 a 17:00 y en verano varía entre semana y los fines de semana
 - Reserva el día completo: el teleférico, los pabellones del acuario y los espectáculos ocupan fácilmente entre 5 y 6 horas
 - Hay aparcamiento en el propio recinto para quienes llegan en vehículo propio

@@ -144,6 +144,11 @@ test('cleanRepairOutput strips the echoed prompt separator and refuses new fence
   assert.deepEqual(cleanRepairOutput('# Why go\n\nNew text.\n\n---\n\nMore.', body), { out: '## Why go\n\nNew text.\n\n---\n\nMore.' });
   // A new one anywhere else is refused.
   assert.ok('reason' in cleanRepairOutput('## Why go\n---\nText here.\n\n---\n\nMore.', body));
+  // The 2026-09-26 shape: the model introduced its answer, with or without the separator around it.
+  for (const said of ['Here is the repaired markdown body:\n\n', '---\nHere is the repaired markdown body:\n\n', "Sure! Here's the corrected article:\n---\n"])
+    assert.deepEqual(cleanRepairOutput(`${said}## Why go\n\nNew text.\n\n---\n\nMore.`, body), { out: '## Why go\n\nNew text.\n\n---\n\nMore.' }, said);
+  // A report underneath the article is refused, not guessed away.
+  assert.match(cleanRepairOutput(`${body}\n\n**Changes made:**\n\n- One sentence.`, body).reason, /talks about itself/);
 });
 
 // 2026-10-06: the ended-event rewrite edits the description, Quick Answer and

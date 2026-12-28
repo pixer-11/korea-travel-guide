@@ -91,7 +91,7 @@ January mornings in Luxor are cold before sunrise and warm by late morning. Runn
 
 Race packs are given out on Thursday, January 7, from 4pm to 8pm at the official hotel, the Hilton Luxor Resort & Spa on the East Bank.
 
-Luxor works on cash and conversation. Here is what visitors usually do:
+Luxor works on cash and conversation, and a few habits help:
 
 - **Carry Egyptian pounds in small notes.** Taxis, felucca captains, ferry tickets and small cafés run on cash. Cards work mainly in larger hotels and restaurants.
 - **Agree taxi fares before getting in.** Meters are not the norm, so fares are settled at the kerb. Hotel reception can tell you what a fair fare looks like.

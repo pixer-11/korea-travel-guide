@@ -74,7 +74,7 @@ faq:
     a: Yes, the New Orleans Museum of Art sits right nearby, and City Park's oak-lined paths and, on weekends, the Train Garden make for an easy add-on to the same visit.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-28'
 ---
 ## Why go
 
@@ -98,7 +98,7 @@ Don't rush the greenhouses. They're where the collection gets specific. Look for
 
 - The **orchid house**, humid and dim, packed with blooms rotated seasonally
 - A dense **cactus and succulent** collection, some specimens decades old
-- The **conservatory of two sisters**, a glass pavilion good for a shaded pause
+- The **Conservatory of the Two Sisters**, a glass pavilion good for a shaded pause
 - **Seasonal plant sales**, held periodically and worth timing a visit around if you're a gardener yourself
 
 Outside, follow the garden's original WPA-era paths past reflecting pools and sculpture gardens. The Train Garden, a miniature railway winding through scaled-down local landmarks, is a highlight if you're visiting with kids. The trains run only on Saturdays and Sundays.

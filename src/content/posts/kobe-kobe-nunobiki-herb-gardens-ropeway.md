@@ -73,7 +73,7 @@ The ropeway station sits a short walk from Shin-Kobe Station, the Shinkansen sto
 
 You can also walk up via the falls trail in about 30-40 minutes, then ride the ropeway down, or buy a one-way ticket either direction. Round-trip tickets cost more than one-way but most visitors do the full loop.
 
-Glass-walled cabins give clear views back over Kobe's harbor and the Akashi Kaikyo Bridge on clear days. Hold your bags on your lap; the cabins are compact and fit maybe eight riders comfortably.
+Glass-walled cabins give clear views back over Kobe's harbor and the Akashi Kaikyo Bridge on clear days. Hold your bags on your lap; the cabins are compact and hold six people.
 
 ## What's actually in the gardens
 
@@ -93,7 +93,7 @@ Weekday mornings right after the gardens open at 10am are a reasonable alternati
 
 ## Riding and walking like a regular
 
-Buy the ropeway ticket at the base station counter or from the machines; cash and IC cards (Suica, ICOCA) both work at most kiosks in the area. There's no need to reserve gondola seats. Just queue and board the next car.
+Buy the ropeway ticket at the base station counter or from the machines. Credit cards, e-money and code payments are accepted, though not at every shop in the gardens. There's no need to reserve gondola seats. Just queue and board the next car.
 
 If you're mobility-limited or short on time, ride up and down rather than walking the falls trail, which has stairs and uneven stone steps. Families with strollers should also default to the gondola both ways.
 

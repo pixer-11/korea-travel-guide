@@ -51,7 +51,7 @@ faq:
     a: The Perak Museum, All Saints' Church, the Commonwealth war cemetery, and Taiping Zoo all sit at the edge of the gardens and can be combined into one half-day outing.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
@@ -62,7 +62,7 @@ Century-old rain trees arch over the main road, their canopies meeting overhead 
 
 ## Getting there
 
-The gardens sit right at the edge of Taiping town, on Jalan Pekeliling, an easy walk or short tuk-tuk ride from most hotels in the old town. Taiping has its own railway station, with ETS trains on the line between Kuala Lumpur and Butterworth. By bus or car you'll usually come via the North-South Expressway from Kuala Lumpur or Penang.
+The gardens sit right at the edge of Taiping town, on Jalan Pekeliling, an easy walk or short taxi ride from most hotels in the old town. Taiping has its own railway station, with ETS trains on the line between Kuala Lumpur and Butterworth. By bus or car you'll usually come via the North-South Expressway from Kuala Lumpur or Penang.
 
 Once you arrive, the park itself has no single "entrance". It's a network of roads and paths you can join from several points. Most visitors start near the Lake Club or the Taiping Zoo car park, both well signposted.
 

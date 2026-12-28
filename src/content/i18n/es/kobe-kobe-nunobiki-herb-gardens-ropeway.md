@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kobe-kobe-nunobiki-herb-gardens-ropeway
-srcHash: 'c8f77fcd772d'
+srcHash: '52c9df18979b'
 title: 'Jardines de Hierbas Nunobiki de Kobe y su teleférico: guía de viaje (4,5★)'
 description: 'Los Jardines de Hierbas Nunobiki de Kobe, junto con su teleférico, se asientan en las laderas del monte Rokko, sobre la estación de Shin-Kobe, a la que se llega en una cabina que sube en unos diez minutos. 4,5★ (7.566 opiniones): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Los Jardines de Hierbas Nunobiki de Kobe y su teleférico se asientan en las laderas del monte Rokko, sobre la estación de Shin-Kobe, a la que se llega en una cabina que sube en unos diez minutos. Los fines de semana la afluencia aumenta entre las 10:00 y las 16:00. Desde finales de diciembre hasta mediados de marzo, los jardines abren todos los días de 10:00 a 17:00. En 2027, tanto los jardines como el teleférico cerrarán por inspección del 22 de enero al 19 de febrero. Calcula entre dos y tres horas para la visita, incluyendo la subida y la bajada.
@@ -24,7 +24,7 @@ La estación del teleférico está a un breve paseo de la estación de Shin-Kobe
 
 También es posible subir a pie por el sendero de las cascadas en unos 30-40 minutos y bajar después en teleférico, o bien comprar un billete de ida en cualquiera de las dos direcciones. Los billetes de ida y vuelta cuestan más que los de solo ida, pero la mayoría de los visitantes opta por hacer el recorrido completo.
 
-Las cabinas, de paredes acristaladas, ofrecen vistas despejadas sobre el puerto de Kobe y, en días claros, sobre el puente de Akashi Kaikyo. Conviene llevar el equipaje sobre el regazo, ya que las cabinas son reducidas y caben cómodamente unas ocho personas.
+Las cabinas, de paredes acristaladas, ofrecen vistas despejadas sobre el puerto de Kobe y, en días claros, sobre el puente de Akashi Kaikyo. Conviene llevar el equipaje sobre el regazo, ya que las cabinas son reducidas y tienen capacidad para seis personas.
 
 ## Qué hay realmente en los jardines
 
@@ -44,7 +44,7 @@ Si no puedes ir por la tarde, una buena alternativa es llegar un día laborable 
 
 ## Recorrer el lugar como un habitual
 
-El billete del teleférico se compra en el mostrador de la estación base o en las máquinas expendedoras; en la mayoría de los puntos de venta de la zona se aceptan tanto efectivo como tarjetas IC (Suica, ICOCA). No es necesario reservar asiento en la cabina: basta con hacer cola y subir al siguiente vagón disponible.
+El billete del teleférico se compra en el mostrador de la estación base o en las máquinas expendedoras. Se aceptan tarjetas de crédito, dinero electrónico y pago con código, aunque no en todas las tiendas del jardín. No es necesario reservar asiento en la cabina: basta con hacer cola y subir al siguiente vagón disponible.
 
 Si se tiene movilidad reducida o poco tiempo, es mejor subir y bajar en teleférico en lugar de recorrer el sendero de las cascadas, que tiene escaleras y tramos de piedra irregulares. Las familias con carritos de bebé también deberían optar por el teleférico en ambos sentidos.
 

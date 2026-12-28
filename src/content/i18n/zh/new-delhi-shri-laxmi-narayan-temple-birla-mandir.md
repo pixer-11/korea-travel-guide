@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: new-delhi-shri-laxmi-narayan-temple-birla-mandir
-srcHash: '7daf485b74cd'
+srcHash: '85b52947a431'
 title: 比拉庙（Shri Laxmi Narayan Temple）：新德里旅行指南
 description: 比拉庙（Birla Mandir，即 Shri Laxmi Narayan Temple）坐落在戈尔市场（Gole Market）附近的曼迪尔马格路（Mandir Marg）上，每日开放时间为凌晨4:30–晚上9:00，除周日外，下午1:30–2:30闭门休息。评分4.6星（18,429条评价）。游客评价、开放时间与实用建议一并奉上。
 quickAnswer: 比拉庙（Birla Mandir，即 Shri Laxmi Narayan Temple）坐落在戈尔市场（Gole Market）附近的曼迪尔马格路（Mandir Marg）上，每日开放时间为凌晨4:30–晚上9:00，除周日外，下午1:30–2:30会闭门休息。工作日早上7点到9点是最清静的时段。周末从上午10点起就开始热闹起来，所以值得早点出发。建议预留45到60分钟游览时间，穿容易脱下的鞋子，入口附近有免费的寄鞋处。
@@ -51,7 +51,7 @@ faq:
 
 ## 像本地人一样游览
 
-早点到。凭这么高的评分和人流量，这座寺庙早已是游客必到之地，所以真正的诀窍在于避开人潮高峰，而不是寻找什么小众秘境。
+早点到。这座寺庙早已是游客必到之地，赶在人潮之前到达才是关键。
 
 - 进殿前先脱鞋，大门附近有免费寄存处。
 - 穿着要得体，肩膀和膝盖遮住是最保险的标准。

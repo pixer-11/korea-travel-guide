@@ -22,6 +22,7 @@
 
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { keepHeadingLevels } from './body-normalize.mjs';
+import { dropOpeningRemark, modelRemark } from './model-remark.mjs';
 
 export const PATCHES_FILE = new URL('../../data/prose-patches.json', import.meta.url);
 const KEEP_DAYS = 45;
@@ -300,11 +301,18 @@ export function newFigures(out, body) {
  * translations. A leading echo is stripped; any OTHER bare `---` line the
  * original body did not have is a reason to leave the post alone.
  *
+ * It may also introduce its answer. "Here is the repaired markdown body:" was
+ * published that way on 2026-09-26 and stood there for three months
+ * (lib/model-remark.mjs): in front it is dropped, anywhere else it is a reason.
+ *
  * @returns {{ out: string } | { reason: string }}
  */
 export function cleanRepairOutput(out, body) {
   const fences = (s) => (String(s).match(/^-{3,}[ \t]*$/gm) || []).length;
-  let text = String(out ?? '').replace(/^\s*-{3,}[ \t]*\r?\n/, '');
+  const bare = (s) => s.replace(/^\s*-{3,}[ \t]*\r?\n/, '');
+  const text = bare(dropOpeningRemark(bare(String(out ?? ''))));
+  const said = modelRemark(text);
+  if (said && !String(body).includes(said)) return { reason: `the rewrite talks about itself ("${said.slice(0, 60)}")` };
   if (fences(text) > fences(body)) return { reason: 'the rewrite added a bare "---" line the article never had' };
   const added = newFigures(text, body);
   if (added.length) return { reason: `the rewrite wrote figures the article never had (${added.slice(0, 4).join(', ')})` };

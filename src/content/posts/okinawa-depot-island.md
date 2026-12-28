@@ -85,7 +85,7 @@ Sunset Beach, a small man-made beach, is a short walk north along the same shore
 
 ## Beating the crowd at American Village
 
-This is one of the busiest evening spots in central Okinawa, so plan around the crowd. Here is how regulars tend to handle it.
+This is one of the busiest evening spots in central Okinawa, so plan around the crowd:
 
 - **Come early on weekends.** The Depot Island shop opens at 10am, though other shops open later, and arriving soon after 10am usually beats the afternoon arrivals from Naha and the cruise and tour groups.
 - **Claim a sunset seat early.** Terrace tables with sea views go first. Walk in at least 45 minutes before sunset, or sit on the seawall instead.

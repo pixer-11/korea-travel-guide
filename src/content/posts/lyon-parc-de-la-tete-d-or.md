@@ -82,7 +82,7 @@ Start at the lake, the park's centrepiece, where you can rent a rowboat in the w
 
 The botanical garden, one of the largest in France, has greenhouses worth ducking into for orchids and tropical plants regardless of season. From 15 October to 14 April the garden closes at 5pm and the greenhouses at 4:30pm. From 15 April to 14 October the garden closes at 6pm and the greenhouses at 5:30pm, or 5pm on Sundays and public holidays. The park's free zoo has giraffes and a large aviary, and it's a genuine draw for families rather than an afterthought bolted onto the greenery.
 
-Scattered through the grounds you'll also find a mini-golf course and the 19th-century Grand Ballon railings near the main entrance, an old iron gate that hints at the park's Second Empire origins.
+There's a mini-golf course in the grounds too, and the main entrance has a monumental wrought-iron gate, the Porte des Enfants du Rhône, completed in 1902.
 
 ## When to go
 

@@ -503,20 +503,10 @@
   "result": null
  },
  "singapore-asian-civilisations-museum": {
-  "bodyHash": "33ed521dfac0",
+  "bodyHash": "812e0349ffaa",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-03T21:45:34.522Z",
-  "result": {
-   "slug": "singapore-asian-civilisations-museum",
-   "category": "attraction",
-   "region": "Singapore",
-   "prose": [
-    {
-     "type": "template-chatter",
-     "quote": "Here is the repaired markdown body:"
-    }
-   ]
-  }
+  "at": "2026-12-28T05:51:49.139Z",
+  "result": null
  },
  "suwon-hwaseong-haenggung": {
   "bodyHash": "ca50ea6412be",
@@ -2729,9 +2719,9 @@
   "result": null
  },
  "langkawi-langkawi-sky-bridge": {
-  "bodyHash": "b2317fa2cc74",
+  "bodyHash": "7cb65e890d1f",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T20:22:30.269Z",
+  "at": "2026-12-28T05:37:53.144Z",
   "result": null
  },
  "tiong-bahru-tiong-bahru-market": {
@@ -3024,9 +3014,9 @@
   "result": null
  },
  "new-delhi-shri-laxmi-narayan-temple-birla-mandir": {
-  "bodyHash": "2af0c2135466",
+  "bodyHash": "bbb5913e85f5",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T20:22:30.269Z",
+  "at": "2026-12-28T05:37:53.144Z",
   "result": null
  },
  "kolkata-dakshineswar-kali-temple": {
@@ -4397,9 +4387,9 @@
   }
  },
  "hualien-farglory-ocean-park": {
-  "bodyHash": "d1db777f7d87",
+  "bodyHash": "9666a627bd30",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T17:00:47.783Z",
+  "at": "2026-12-28T05:37:53.144Z",
   "result": null
  },
  "sukhothai-ramkhamhaeng-national-museum": {
@@ -5146,9 +5136,9 @@
   "result": null
  },
  "kobe-kobe-nunobiki-herb-gardens-ropeway": {
-  "bodyHash": "0c3904db0975",
+  "bodyHash": "2f147b87aa74",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T17:00:47.783Z",
+  "at": "2026-12-28T05:37:53.144Z",
   "result": null
  },
  "amritsar-the-partition-museum": {
@@ -6830,9 +6820,9 @@
   "result": null
  },
  "washington-dc-eastern-market": {
-  "bodyHash": "132545d6b962",
+  "bodyHash": "1754307bd655",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T05:01:38.088Z",
+  "at": "2026-12-28T05:37:53.144Z",
   "result": null
  },
  "dubai-waterfront-market": {
@@ -7960,9 +7950,9 @@
   "result": null
  },
  "taiping-taiping-lake-gardens": {
-  "bodyHash": "268d2acc89b8",
+  "bodyHash": "f322878f83b2",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T08:59:22.967Z",
+  "at": "2026-12-28T05:37:53.144Z",
   "result": null
  },
  "koh-phi-phi-monkey-bay": {
@@ -15331,9 +15321,9 @@
   "result": null
  },
  "heidelberg-schlossgarten-heidelberg": {
-  "bodyHash": "9c8948165443",
+  "bodyHash": "53294e9872ae",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T17:00:47.783Z",
+  "at": "2026-12-28T05:37:53.144Z",
   "result": null
  },
  "heidelberg-old-bridge-heidelberg": {
@@ -17017,9 +17007,9 @@
   }
  },
  "new-orleans-new-orleans-botanical-garden": {
-  "bodyHash": "2912aa236416",
+  "bodyHash": "1121e6cc142e",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T08:59:22.967Z",
+  "at": "2026-12-28T05:37:53.144Z",
   "result": null
  },
  "new-orleans-longue-vue-house-and-gardens": {
@@ -17055,9 +17045,9 @@
   }
  },
  "new-orleans-the-national-wwii-museum": {
-  "bodyHash": "63bde25c364c",
+  "bodyHash": "2bf5fa11cf3a",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T08:59:22.967Z",
+  "at": "2026-12-28T05:37:53.144Z",
   "result": null
  },
  "new-york-strand-bookstore": {
@@ -27628,9 +27618,9 @@
   }
  },
  "okinawa-depot-island": {
-  "bodyHash": "bae81bace8f7",
+  "bodyHash": "2b2af001edde",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T17:00:47.783Z",
+  "at": "2026-12-28T05:37:53.144Z",
   "result": null
  },
  "toronto-toronto-skyline-viewpoint": {
@@ -28054,9 +28044,9 @@
   "result": null
  },
  "luxor-egyptian-marathon-luxor-marathon": {
-  "bodyHash": "c3af0c019099",
+  "bodyHash": "5b608353eacc",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-28T05:27:43.912Z",
+  "at": "2026-12-28T05:37:53.144Z",
   "result": null
  },
  "quezon-city-gong-yoo-asia-fanmeeting-tour-the-long-take-in-manila": {
@@ -30159,9 +30149,9 @@
   }
  },
  "new-york-top-of-the-rock": {
-  "bodyHash": "1c34a0aca8b1",
+  "bodyHash": "b54df52aab0b",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T08:59:22.967Z",
+  "at": "2026-12-28T05:37:53.144Z",
   "result": null
  },
  "seville-parque-de-maria-luisa": {
@@ -30759,9 +30749,9 @@
   }
  },
  "hobart-cadbury-marathon": {
-  "bodyHash": "f38598acfec7",
+  "bodyHash": "15b0cc2787a7",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-28T04:40:36.890Z",
+  "at": "2026-12-28T05:37:53.144Z",
   "result": null
  },
  "london-van-eyck-the-portraits": {
@@ -32169,9 +32159,9 @@
   }
  },
  "lyon-parc-de-la-tete-d-or": {
-  "bodyHash": "3bc4ff8b55cb",
+  "bodyHash": "4b353cb8d561",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T19:16:13.174Z",
+  "at": "2026-12-28T05:37:53.144Z",
   "result": null
  },
  "new-delhi-humayun-s-tomb": {
@@ -33029,9 +33019,9 @@
   }
  },
  "ruhpolding-biathlon-world-cup-ruhpolding": {
-  "bodyHash": "39de4bda443e",
+  "bodyHash": "9313f61de5ff",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-28T05:27:43.912Z",
+  "at": "2026-12-28T05:37:53.144Z",
   "result": null
  },
  "istanbul-international-istanbul-furniture-fair-iiff": {

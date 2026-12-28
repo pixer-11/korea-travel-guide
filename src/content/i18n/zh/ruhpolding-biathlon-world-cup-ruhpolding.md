@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: ruhpolding-biathlon-world-cup-ruhpolding
-srcHash: '5123178da501'
+srcHash: '3fa4e214d0ef'
 title: 鲁波尔丁冬季两项世界杯：日程、门票与场馆（鲁波尔丁）
 description: 鲁波尔丁冬季两项世界杯日程为2027年1月6日至10日：周三、周四为接力，周五、周六为短距离，周日为追逐赛。
 quickAnswer: 鲁波尔丁冬季两项世界杯的日程为2027年1月6日至10日，全部比赛的场馆是巴伐利亚州鲁波尔丁村（Ruhpolding）以南山谷中的基姆高体育场（Chiemgau Arena）。周三、周四是女子和男子接力，周五、周六是短距离，周日是男女追逐赛。门票在体育场官网 biathlon-ruhpolding.de 出售，票价已包含当天从慕尼黑经特劳恩施泰因的区域列车。体育场没有停车场，从鲁波尔丁火车站有免费接驳巴士。
