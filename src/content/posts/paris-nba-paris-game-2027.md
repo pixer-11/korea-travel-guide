@@ -1,13 +1,13 @@
 ---
 title: 'NBA Paris Game 2027: Dates, Tickets & Venue (Paris)'
-description: The NBA Paris Game 2027 is the San Antonio Spurs against the New Orleans Pelicans on January 14, 2027, at Accor Arena in Bercy, Paris.
+description: San Antonio Spurs against New Orleans Pelicans at Accor Arena, Paris, on January 14, 2027, tip-off 8pm. General-sale tickets have sold out.
 country: France
 region: Paris
 category: event
 pubDate: '2026-12-09'
 eventStartDate: '2027-01-14'
 eventEndDate: '2027-01-14'
-eventVerifiedOn: '2026-12-09'
+eventVerifiedOn: '2026-12-28'
 eventRecurring: true
 eventVenue: Accor Arena
 eventOrganizer:
@@ -28,12 +28,12 @@ gallery: []
 tags:
   - paris
   - event
-quickAnswer: The NBA Paris Game 2027 is the San Antonio Spurs against the New Orleans Pelicans on January 14, 2027, at Accor Arena in Bercy, Paris. The NBA publishes the tickets and tip-off time on its official site. The arena sits right above Bercy Métro station (Lines 6 and 14).
+quickAnswer: The NBA Paris Game 2027 is the San Antonio Spurs against the New Orleans Pelicans on Thursday, January 14, 2027, at Accor Arena in Bercy, Paris, with tip-off at 8pm. General-sale tickets have sold out, leaving the NBA's official premium packages. The arena sits right above Bercy Métro station (Lines 6 and 14).
 faq:
   - q: When and where is the NBA Paris Game 2027?
-    a: The date is January 14, 2027, a Thursday. The venue is Accor Arena in Bercy, in Paris's 12th arrondissement, and the matchup is the San Antonio Spurs against the New Orleans Pelicans.
-  - q: Where are tickets and the tip-off time published?
-    a: The NBA, which organises the game, is the source for the tip-off time, the seating chart, prices and authorised ticket links, on its official site. Fans buying resale usually use the league's authorised route, not touts outside the arena.
+    a: The date is January 14, 2027, a Thursday, with tip-off at 8pm. The venue is Accor Arena in Bercy, in Paris's 12th arrondissement, and the matchup is the San Antonio Spurs against the New Orleans Pelicans.
+  - q: Is the NBA Paris Game 2027 sold out?
+    a: General-sale tickets have sold out, according to the NBA's event site (nbaevents.nba.com/paris). The same site sells official premium packages, which come with extras beyond the seat. Fans buying resale usually use the league's authorised route, not touts outside the arena.
   - q: How do I get to Accor Arena?
     a: Take Métro Line 6 or 14 to Bercy station, which is right next to the arena. Gare de Lyon (RER A and D) is one stop away on Line 14, or a 10–15 minute walk.
   - q: How long does the game last?
@@ -42,11 +42,12 @@ faq:
     a: Bercy Village, a row of old wine warehouses on Cour Saint-Émilion, is the usual pre-game dinner spot. Parc de Bercy, the Cinémathèque française and the Simone-de-Beauvoir footbridge are all a short walk from the arena.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 From the Seine embankment, Accor Arena looks more like a hill than a stadium. Grass covers its sloping sides, which angle up toward a flat roof. The whole block sits beside Parc de Bercy in Paris's 12th arrondissement. For one January night, that hill belongs to American basketball.
 
-The date of the NBA Paris Game 2027 is January 14, 2027, a Thursday. The San Antonio Spurs face the New Orleans Pelicans, and the game is part of the NBA's annual international series.
+The date of the NBA Paris Game 2027 is January 14, 2027, a Thursday, with tip-off at 8pm. The San Antonio Spurs face the New Orleans Pelicans, and the game is part of the NBA's annual international series.
 
 ## Why the Spurs, why Paris
 
@@ -56,7 +57,7 @@ The club has history in this building too. In January 2025 the Spurs played two 
 
 ## Date, matchup and tickets
 
-All the official information comes from one organiser. The NBA is the source for the tip-off time, the seating chart and the authorised ticket links, on its official site. Prices depend on the seat category, and that site is where they are posted.
+The NBA organises the game and sells it through its own event site, **nbaevents.nba.com/paris**. General-sale tickets have sold out. What the site sells besides are official premium packages, which come with extras beyond the seat.
 
 Past Paris games have drawn heavy demand, so resale listings appear quickly. Fans buying secondhand usually stay with the league's authorised resale route. Tickets offered by touts on the Bercy forecourt are a real risk: some turn out to be invalid at the scanner.
 
@@ -76,11 +77,11 @@ With stoppages, an NBA game usually runs about two and a half hours from tip-off
 
 Bercy station, on Lines 6 and 14, is right beside the arena. Line 14 is driverless and runs through Châtelet and Gare de Lyon. From central Paris it is the quickest way to the game. Gare de Lyon is one stop away and connects to RER A and D.
 
-After the final buzzer, crowds pack Bercy station. Many fans walk 10–15 minutes to Gare de Lyon, or one stop east to Cour Saint-Émilion on Line 14. On weeknights the Métro stops a little after midnight. Fans staying in the suburbs usually rely on a Noctilien night bus or a taxi.
+After the final buzzer, crowds pack Bercy station. Many fans walk 10–15 minutes to Gare de Lyon, or one stop east to Cour Saint-Émilion on Line 14. With an 8pm tip-off, the game usually ends at about 10:30pm. From Sunday to Thursday the last Métro trains reach the end of the line at about 1:15am, so there is time to let the crowd thin out. RER trains from Gare de Lyon normally still run at that hour too, for fans staying in the suburbs.
 
 ## Getting through the doors at Bercy
 
-Security at a Paris arena is thorough. At the entrances, fans go through bag searches and pat-downs. Large backpacks slow the line down and often cause the longest delays. Most regulars bring a small bag or none at all.
+Security at a Paris arena is thorough. At the entrances, fans go through bag searches and pat-downs. Accor Arena lists what stays out of the hall for this game. Backpacks have to be checked in at the cloakroom, and suitcases, holdalls, professional cameras and food or drink from outside are not allowed in. Most regulars bring a small bag or none at all.
 
 The phrases worth knowing:
 
@@ -102,3 +103,12 @@ Bercy has plenty to see within a short walk of the arena:
 - **Le Train Bleu**: the ornate Belle Époque restaurant upstairs in Gare de Lyon.
 
 Visitors in town for the game often stay near Gare de Lyon or Bastille. Both are a short Métro ride or a walk from the arena.
+
+## NBA House in the Marais
+
+NBA House Paris is the league's own fan event around the game. The address is 13–15 Rue du Pont aux Choux, in the 3rd arrondissement, and the dates are Tuesday, January 12 to Thursday, January 14.
+
+- **Hours**: noon to 8pm on Tuesday and Wednesday, 10am to 5pm on the day of the game
+- **Tickets**: sold by session on the NBA's event site, up to four per person. A ticket is valid only for the session it was bought for, and it is shown on the phone at the door
+- **Programme**: talks on the game, fashion, music and French basketball, appearances by NBA legends, and photos with the Larry O'Brien Trophy
+- **Under 18s**: only with an adult

@@ -11949,9 +11949,9 @@
   "result": null
  },
  "bangkok-bangkok-marathon": {
-  "bodyHash": "a2d0eb177b4e",
+  "bodyHash": "f023e0ca5dce",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-05T18:39:46.731Z",
+  "at": "2026-12-28T04:40:36.890Z",
   "result": null
  },
  "kuala-lumpur-jeong-eunji-solo-concert-asia-tour": {
@@ -18117,9 +18117,9 @@
   "result": null
  },
  "auckland-asb-classic-auckland-tennis-open": {
-  "bodyHash": "969f2d00a19e",
+  "bodyHash": "61ed1cb40512",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-24T21:09:16.062Z",
+  "at": "2026-12-28T04:40:36.890Z",
   "result": null
  },
  "auckland-babymonster-choom-world-tour": {
@@ -19818,9 +19818,9 @@
   }
  },
  "mumbai-tata-mumbai-marathon": {
-  "bodyHash": "1605ba81f786",
+  "bodyHash": "a5c632a6161f",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-24T21:09:46.603Z",
+  "at": "2026-12-28T04:40:36.890Z",
   "result": null
  },
  "new-taipei-city-taipei-christmasland-2026": {
@@ -29233,20 +29233,10 @@
   "result": null
  },
  "cebu-cebu-marathon": {
-  "bodyHash": "965a04d7ff3f",
+  "bodyHash": "36e1f2a75af7",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-28T18:39:13.542Z",
-  "result": {
-   "slug": "cebu-cebu-marathon",
-   "category": "event",
-   "region": "Cebu",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "exactly one week before Sinulog's main parade day on the third Sunday of the month"
-    }
-   ]
-  }
+  "at": "2026-12-28T04:40:36.890Z",
+  "result": null
  },
  "ho-chi-minh-city-gem-cafe": {
   "bodyHash": "85468e03f5ab",
@@ -29391,20 +29381,10 @@
   }
  },
  "ho-chi-minh-city-ho-chi-minh-city-marathon": {
-  "bodyHash": "2f1c6c5b4b68",
+  "bodyHash": "e867f3997ca9",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-28T18:39:14.914Z",
-  "result": {
-   "slug": "ho-chi-minh-city-ho-chi-minh-city-marathon",
-   "category": "event",
-   "region": "Ho Chi Minh City",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "not ideal straight after 42 km and very popular anyway"
-    }
-   ]
-  }
+  "at": "2026-12-28T04:40:36.890Z",
+  "result": null
  },
  "lima-ava-la-vuelta-8k-4k-miraflores": {
   "bodyHash": "36e7cc295309",
@@ -30799,20 +30779,10 @@
   }
  },
  "hobart-cadbury-marathon": {
-  "bodyHash": "15a9ab8df55a",
+  "bodyHash": "f38598acfec7",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-05T18:37:32.387Z",
-  "result": {
-   "slug": "hobart-cadbury-marathon",
-   "category": "event",
-   "region": "Hobart",
-   "prose": [
-    {
-     "type": "template-chatter",
-     "quote": "Here is how the morning usually goes"
-    }
-   ]
-  }
+  "at": "2026-12-28T04:40:36.890Z",
+  "result": null
  },
  "london-van-eyck-the-portraits": {
   "bodyHash": "41c00d2be4d0",
@@ -33047,20 +33017,10 @@
   "result": null
  },
  "paris-nba-paris-game-2027": {
-  "bodyHash": "3b00c6f8bb4b",
+  "bodyHash": "6a3b3792ebd6",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-12T18:38:26.926Z",
-  "result": {
-   "slug": "paris-nba-paris-game-2027",
-   "category": "event",
-   "region": "Paris",
-   "prose": [
-    {
-     "type": "invented-specifics",
-     "quote": "In January 2025 the Spurs played two games against the Indiana Pacers at this arena."
-    }
-   ]
-  }
+  "at": "2026-12-28T04:40:36.890Z",
+  "result": null
  },
  "perth-fringe-world": {
   "bodyHash": "123cac8bb852",
@@ -36173,20 +36133,10 @@
   }
  },
  "taipei-standard-chartered-taipei-marathon": {
-  "bodyHash": "ab7ddca3f163",
+  "bodyHash": "a8dc43ffc299",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-19T18:38:17.309Z",
-  "result": {
-   "slug": "taipei-standard-chartered-taipei-marathon",
-   "category": "event",
-   "region": "Taipei",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "Many of them wear layers they will discard before the gun."
-    }
-   ]
-  }
+  "at": "2026-12-28T04:40:36.890Z",
+  "result": null
  },
  "singapore-evo-singapore-2027-with-tekken-world-tour-global-finals": {
   "bodyHash": "c9c0ed8de151",
@@ -40650,9 +40600,9 @@
   "result": null
  },
  "manchester-nba-manchester-game-2027": {
-  "bodyHash": "66cd1c1242d0",
+  "bodyHash": "f286a8e789c7",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-26T18:38:53.899Z",
+  "at": "2026-12-28T04:40:36.890Z",
   "result": null
  },
  "mexico-city-nsqk-mexico-city-concert": {

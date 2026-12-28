@@ -1,18 +1,18 @@
 ---
 title: 'Standard Chartered Taipei Marathon: Dates, Tickets & Venue (Taipei)'
-description: The Standard Chartered Taipei Marathon date is Sunday, January 10, 2027, in Taipei, Taiwan, with marathon, half marathon and 12K races.
+description: The 2027 Standard Chartered Taipei Marathon is on Sunday, January 10. The marathon starts at 5am, before the MRT runs, and entries closed on October 30.
 country: Taiwan
 region: Taipei
 category: event
 pubDate: '2026-12-16'
 eventStartDate: '2027-01-10'
 eventEndDate: '2027-01-10'
-eventVerifiedOn: '2026-12-16'
+eventVerifiedOn: '2026-12-28'
 eventRecurring: true
 eventVenue: Presidential Office Square (start) / Dajia Riverside Park (finish)
 eventOrganizer:
   name: Chinese Taipei Road Running Association
-  url: https://www.sportsnet.org.tw/
+  url: https://www.scbmarathon.com/
 eventFactsAsked: true
 heroImage:
   url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Taipei_-_Skyline_Sunset.jpg/3840px-Taipei_-_Skyline_Sunset.jpg'
@@ -26,20 +26,21 @@ gallery: []
 tags:
   - taipei
   - event
-quickAnswer: The Standard Chartered Taipei Marathon date is Sunday, January 10, 2027, in Taipei, Taiwan, with marathon, half marathon and 12K races. The start is at Presidential Office Square on Ketagalan Boulevard in Zhongzheng District and the finish is at Dajia Riverside Park beside the Keelung River. The Chinese Taipei Road Running Association organises the race and publishes registration details on its official site.
+quickAnswer: The 2027 Standard Chartered Taipei Marathon is on Sunday, January 10. The marathon starts at 5am, the half marathon at 5:20am and the 12K at 6:15am, all from Presidential Office Square on Ketagalan Boulevard. The finish is at Dajia Riverside Park beside the Keelung River, where a 3K also starts at 9:30am. Entries closed on October 30, 2026. The MRT does not open early for the race, so the organiser advises a taxi to the start. Race packs are not handed out on race day.
 faq:
   - q: When is the Standard Chartered Taipei Marathon in 2027?
-    a: The race date is Sunday, January 10, 2027. The programme covers a full marathon, a half marathon and a 12K.
+    a: The race date is Sunday, January 10, 2027. The marathon starts at 5am, the half marathon at 5:20am, the 12K at 6:15am and the 3K at 9:30am.
   - q: Where does the race start and finish?
-    a: The start is Presidential Office Square on Ketagalan Boulevard in Zhongzheng District. NTU Hospital Station on the Red line is the closest MRT stop. The finish is Dajia Riverside Park beside the Keelung River in Zhongshan District.
-  - q: Where are entries and race information published?
-    a: The organiser, the Chinese Taipei Road Running Association, publishes entry details, course maps, the race-day timetable and fees on its official site.
+    a: The marathon, half marathon and 12K start at Presidential Office Square on Ketagalan Boulevard in Zhongzheng District and finish at Dajia Riverside Park beside the Keelung River in Zhongshan District. The 3K starts and finishes inside the park. NTU Hospital Station on the Red line is the closest MRT stop to the start, but trains do not run early for the race, so the organiser advises a taxi.
+  - q: Are entries closed, and how are race packs collected?
+    a: Yes. Entries ran from August 26 to October 30, 2026, and there is no waiting list. Race packs are collected at NOKE (3F, 200 Lequn 3rd Road, Zhongshan District) on January 7 and 8 from noon to 8pm and on January 9 from 11am to 6pm. Runners bring ID and the receipt that arrives by e-mail about a week before the race. Someone else can collect with the runner's ID or a copy of it. Nothing is handed out on race day, and nobody starts without a race pack.
   - q: Is the course certified for official times?
-    a: Yes. The race has AIMS and World Athletics certification, so marathon finish times count for official record and ranking purposes.
+    a: The course is certified by AIMS and World Athletics. The organiser points out, however, that results do not yet count in the result certification of Taiwan's own athletics association.
   - q: What is the weather like for the race?
     a: January is Taipei's coolest month. Mornings are typically in the low-to-mid teens Celsius and humid, with drizzle common. Many runners wear a disposable poncho or layers in the start pens.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 ## A start line under a clock tower
@@ -48,29 +49,38 @@ The start sits in front of a red-brick tower. Presidential Office Square spreads
 
 Look east along the boulevard and you see Jingfu Gate. It is one of the surviving gates of the old Qing-era city wall, sitting on a traffic island. On race morning the lanes that normally carry Zhongzheng District's government traffic fill with runners in start pens. Many of them wear layers they will discard before the gun.
 
-For the 2027 edition, the start is Presidential Office Square and the finish is Dajia Riverside Park. That makes it a point-to-point race, so runners and spectators have to think about two ends of the city.
+For the 2027 edition, the marathon, half marathon and 12K start at Presidential Office Square and finish at Dajia Riverside Park. That makes them point-to-point races, so runners and spectators have to think about two ends of the city. The 3K stays inside the park.
 
-## Three distances on one Sunday
+The MRT does not open early for the race. The organiser therefore advises marathon, half marathon and 12K runners to come to the start **by taxi**. 3K runners can take the MRT to Yuanshan Station and a shuttle bus from exit 1, which runs between 7:30am and 8:30am.
 
-The race date is Sunday, January 10, 2027. The programme has three categories:
+Bags travel to the finish only in the official race bag or in one of the same size with a full zip and a clear pocket. They are handed in at the Presidential Office from 3:30am to 4:30am for the marathon, from 3:50am to 4:50am for the half marathon and from 4:45am to 5:45am for the 12K. Dajia gives them back from 7am. The organiser asks runners to carry ID during the race.
 
-- **Marathon**: the full 42.195km, the event that carries AIMS and World Athletics certification
-- **Half marathon**: the most common choice for visitors combining the race with a short trip
-- **12K**: the shorter road race, popular with first-timers and running groups
+## Four distances on one Sunday
 
-The certification matters to anyone chasing a qualifying or ranking time. A course measured to AIMS standards makes a finish time official for record purposes. Exact course maps and wave start times are published by the organiser alongside the race information.
+The race date is Sunday, January 10, 2027, and entries closed on October 30, 2026. The programme has four categories:
+
+- **Marathon** (42.195km): starts at 5am, limit six hours, for runners born in 2010 or earlier
+- **Half marathon** (21.0975km): starts at 5:20am, limit three and a half hours, for runners born in 2010 or earlier
+- **12K**: starts at 6:15am, limit two hours, for runners born in 2020 or earlier
+- **3K**: starts at 9:30am at Dajia Riverside Park, limit 30 minutes, no age limit
+
+Anyone who sets off more than 15 minutes after the gun can be stopped, and people without an entry are not allowed to run along.
+
+The course is certified by AIMS and World Athletics, which matters to anyone chasing a qualifying time. The organiser points out, however, that results do not yet count in the result certification of Taiwan's own athletics association.
+
+From the Presidential Office, the three longer races head up Zhongshan North Road to Zhongshan Bridge. There the 12K turns onto the riverside cycle paths, crosses Bailing Bridge and follows the river back to Dajia. The marathon and half marathon continue along Bei'an Road, Lequn 1st Road and Tiding Boulevard. The half then runs out and back on the Huandong elevated road, while the marathon loops through the riverside parks as far as Nanhu Bridge. The organiser says the route can still shift, because Dajia Riverside Park is being rebuilt.
 
 ## Where entries and race details live
 
-The Chinese Taipei Road Running Association organises the race. Its official site carries entry details, category rules, course maps and the race-day timetable. Entry fees appear on that same registration page.
+The Chinese Taipei Road Running Association organises the race. The race site, scbmarathon.com, carries the category rules, the course maps and the race-day timetable. Entries closed on October 30, 2026, and there is no waiting list.
 
-Bibs and timing chips at road races of this size are usually collected in person in the days before the start. That's why most international runners land in Taipei at least a day or two before race day. The organiser's race information explains where and when to collect them, and what ID foreign entrants need to show.
+Race packs with the bib and timing chip are not handed out on race day, and **nobody starts without one**. Couriers deliver them only within Taiwan. Everyone else collects at **NOKE** (3F, 200 Lequn 3rd Road, Zhongshan District), on January 7 and 8 from noon to 8pm or on January 9 from 11am to 6pm. It is about three minutes on foot from exit 3 of MRT Jiannan Road Station. ID and the e-mailed receipt are needed, and someone else can collect with the runner's ID or a copy of it. That's why most international runners land in Taipei at least a day or two before race day.
 
 Standard Chartered is the title sponsor, which is why the bank's name appears in the race title. You'll see its branding on the arches at both the start and the finish.
 
 ## Running weather in a Taipei winter
 
-January is the coolest stretch of Taipei's year, and that suits distance running. Daytime temperatures typically sit in the low-to-mid teens Celsius. Humidity stays high and light drizzle is common, because winter monsoon winds push grey cloud against the hills around the basin.
+January is the coolest stretch of Taipei's year, and that suits distance running. Mornings are typically in the low-to-mid teens Celsius, and the average daytime high is about 19°C (66°F). Humidity stays high and light drizzle is common, because winter monsoon winds push grey cloud against the hills around the basin.
 
 Rain is not a rare event here, so runners usually pack for it. A cheap rain poncho or a bin bag over the race kit in the start pen is a common sight. So are arm sleeves that come off a few kilometres in. Mornings near the river can feel colder than the downtown streets because the wind runs straight along the water.
 
@@ -78,7 +88,7 @@ Rain is not a rare event here, so runners usually pack for it. A cheap rain ponc
 
 The finish comes with a quirk of Taipei's geography. The city's rivers sit behind tall concrete flood walls, and riverside parks like Dajia lie on the water side of them. You reach them through numbered water gates (水門, shuǐmén), openings in the levee that close when typhoon floods rise.
 
-Dajia Riverside Park lies along the Keelung River in Zhongshan District. Its flat cycle paths, lawns and sports fields give the organisers space for a finish area, bag collection and the post-race crowd. After the finish line, runners usually walk out through one of these gates and back into the street grid to find the MRT or a taxi.
+Dajia Riverside Park lies along the Keelung River in Zhongshan District. Its flat cycle paths, lawns and sports fields give the organisers space for a finish area, bag collection and the post-race crowd. From 8am to noon the organiser runs shuttle buses. They take 25 to 30 minutes from the stop outside gate 8 to Yuanshan Station, and 40 to 45 minutes from the car park between gate 8 and Dazhi Bridge to NTU Hospital Station, and they leave when full.
 
 The park is long and fairly open. Supporters meeting a runner usually pick a specific landmark inside the finish zone, because phone signal can struggle with thousands of people in one place.
 

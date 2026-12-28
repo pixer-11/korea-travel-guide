@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: mumbai-tata-mumbai-marathon
-srcHash: '598049fcca79'
+srcHash: 'ec303d979aaa'
 title: 'Maratón Tata de Bombay: fechas, inscripciones y sede (Bombay)'
-description: El 17 de enero de 2027 se celebra en Bombay la 22.ª edición del Maratón Tata de Bombay (Tata Mumbai Marathon). El maratón sale de la estación Chhatrapati Shivaji Maharaj Terminus (CSMT) y el medio maratón suele salir de Mahim Reti Bunder.
-quickAnswer: 'El 17 de enero de 2027 se celebra en Bombay la 22.ª edición del Maratón Tata de Bombay (Tata Mumbai Marathon). El maratón sale de la estación Chhatrapati Shivaji Maharaj Terminus (CSMT) y el medio maratón suele salir de Mahim Reti Bunder. No se venden entradas: para correr hay que inscribirse en la web oficial de la carrera, gestionada por la organizadora Procam International. Seguir la prueba desde la calle es gratis, y el lugar clásico para hacerlo es Marine Drive.'
+description: El 22.º Maratón Tata de Bombay es el 17 de enero de 2027. El maratón y el medio salen por oleadas desde las 5:00; inscripciones cerradas y dorsal con hora reservada.
+quickAnswer: La 22.ª edición del Maratón Tata de Bombay (Tata Mumbai Marathon) es el domingo 17 de enero de 2027. El maratón y el medio maratón salen por oleadas desde las 5:00, y su línea de salida cierra a las 5:30. Las inscripciones están cerradas, y cada corredor recoge su dorsal en persona en la Expo de la carrera, del 14 al 16 de enero, en una franja horaria elegida de antemano. Seguir la prueba desde la calle es gratis, y el lugar clásico para hacerlo es Marine Drive.
 faq:
   - q: ¿Cuándo se celebra el Maratón Tata de Bombay 2027?
-    a: La cita de la 22.ª edición es en Bombay el domingo 17 de enero de 2027. Las salidas se dan a primera hora de la mañana, antes de que aprieten el calor y la humedad.
-  - q: ¿Cómo se consigue una entrada o un dorsal?
-    a: Los corredores se inscriben en la web oficial del Maratón Tata de Bombay, a cargo de la organizadora Procam International, donde figuran las categorías, las condiciones de inscripción y las cuotas. El público no necesita entrada para ver la carrera desde la calle.
+    a: La cita de la 22.ª edición es en Bombay el domingo 17 de enero de 2027. El maratón y el medio maratón salen por oleadas desde las 5:00, antes de que aprieten el calor y la humedad, y la línea de salida cierra a las 5:30.
+  - q: ¿Cómo funcionan la inscripción y la recogida del dorsal?
+    a: Los corredores se inscriben en la web oficial del Maratón Tata de Bombay, a cargo de la organizadora Procam International. Para 2027, el plazo del medio maratón terminó el 18 de agosto de 2026 y el del maratón, el 5 de noviembre. El dorsal se recoge en persona en la Expo, del 14 al 16 de enero, en una franja horaria elegida de antemano. El público no necesita entrada para ver la carrera desde la calle.
   - q: ¿Dónde están la salida y la meta?
-    a: El maratón sale de la CSMT, mientras que el medio maratón suele salir de Mahim Reti Bunder y terminar en el sur de Bombay. El recorrido del maratón completo discurre por Marine Drive, pasa junto a Haji Ali y cruza el puente marítimo Bandra-Worli (Bandra-Worli Sea Link).
+    a: Para 2027, la organización señala la CSMT como salida y meta del maratón de élite. En 2026, el maratón popular también salió de allí y terminó en MG Road, cerca del Bombay Gymkhana, y el medio maratón fue de Mahim Reti Bunder a OCS Chowki, en el sur de Bombay. El maratón completo pasa por Marine Drive y Haji Ali y, desde 2026, recorre la Coastal Road además del puente marítimo Bandra-Worli (Bandra-Worli Sea Link).
   - q: ¿Cuál es la mejor manera de llegar al recorrido el día de la carrera?
     a: Lo más práctico es el tren de cercanías, ya que la carrera obliga a cortar el tráfico en buena parte del sur de Bombay. Para la salida del maratón y la zona de meta, bájese en CSMT, para Marine Drive, en Churchgate o Marine Lines, y para Haji Ali, en Mahalaxmi.
   - q: ¿Cuál es el mejor sitio para ver la carrera?
@@ -20,27 +20,30 @@ faq:
 
 ## Mañana de carrera en el Collar de la Reina
 
-El 17 de enero de 2027 se disputa la 22.ª edición del Maratón Tata de Bombay, el maratón más multitudinario de Asia y el mayor acontecimiento deportivo de participación popular del continente. Durante la mañana de ese domingo, las grandes avenidas de la ciudad dejan de ser de los taxis y pasan a ser de los corredores.
+El 17 de enero de 2027 se disputa la 22.ª edición del Maratón Tata de Bombay. En 2026 se apuntaron unas 65.500 personas para correr en la calle, sumadas todas las carreras, lo que la convierte en una de las mayores citas del atletismo popular de Asia. Durante la mañana de ese domingo, las grandes avenidas de la ciudad dejan de ser de los taxis y pasan a ser de los corredores.
 
-Como la humedad de Bombay se dispara en cuanto amanece, las salidas se dan todavía de noche. El maratón completo parte de las inmediaciones de la CSMT y avanza hacia el norte siguiendo la curva de Marine Drive. Después pasa junto a Haji Ali y cruza el puente marítimo Bandra-Worli (Bandra-Worli Sea Link) antes de volver hacia la meta, situada en el Azad Maidan. Ese día el puente se cierra al tráfico, de modo que solo se puede atravesar a pie y con dorsal.
+Como la humedad de Bombay se dispara en cuanto amanece, el maratón y el medio maratón salen por oleadas desde las 5:00, todavía de noche. En 2026, el maratón completo partió de las inmediaciones de la CSMT, siguió hacia el norte la curva de Marine Drive, pasó junto a Haji Ali y recorrió la nueva Coastal Road y el puente marítimo Bandra-Worli (Bandra-Worli Sea Link). Después volvió por Mahim y Worli hasta la meta, en MG Road, junto al Azad Maidan. Ese día el puente se cierra al tráfico, de modo que solo se puede atravesar a pie y con dorsal.
 
-## Inscripciones, categorías y web oficial
+## Inscripciones, categorías y dorsales
 
-La organizadora, Procam International, publica en la web oficial del Maratón Tata de Bombay las fechas, las categorías y los enlaces de inscripción. En esta prueba, las inscripciones hacen las veces de entradas. En las últimas ediciones ha habido estas categorías:
+La inscripción se hace en la web oficial del Maratón Tata de Bombay, a cargo de la organizadora, Procam International, y la de 2027 está cerrada. El maratón y el medio maratón solo admiten a corredores con un certificado de tiempo de una carrera anterior. Las categorías son estas:
 
-- Maratón (42.195 km)
-- Medio maratón (21.097 km)
-- Dream Run, una carrera popular más corta y de ambiente festivo
+- Maratón (42,195 km), desde los 18 años
+- Medio maratón (21,097 km), desde los 18 años
+- Open 10K, desde los 15 años
+- Dream Run, una carrera popular de 5,9 km y ambiente festivo, desde los 12 años
 - Carrera para mayores (Senior Citizens' Run)
 - Carrera para deportistas con discapacidad (Champions with Disability)
 
-La prueba cuenta con una etiqueta de World Athletics. Gracias a ella, en cabeza de la salida se sitúan atletas de élite del este de África y de la India, seguidos por decenas de miles de corredores aficionados. Las cuotas de inscripción figuran en la web oficial.
+La prueba cuenta con una etiqueta de World Athletics. Gracias a ella, en cabeza de la salida se sitúan atletas de élite del este de África y de la India, seguidos por decenas de miles de corredores aficionados.
+
+Cada corredor recoge su propio dorsal en la Expo de la carrera, del jueves 14 al sábado 16 de enero, en una franja horaria elegida de antemano. La organización pide a quienes viven en Bombay, Navi Mumbai y Thane que acudan los dos primeros días y reserva el 16 para los que vienen de fuera. El día de la carrera, la línea de salida del maratón y del medio maratón cierra a las 5:30, y antes se forman largas colas en los accesos al recinto. El guardarropa solo acepta bolsas con la etiqueta oficial que se entrega en la Expo.
 
 ## Dónde ponerse y cómo llegar
 
 El público suele agolparse en Marine Drive, donde el murete del paseo marítimo ofrece una vista larga y despejada del pelotón con el mar Arábigo de fondo. También se congrega gente en Pedder Road y en el tramo próximo a Haji Ali. Cuando llegan los corredores, la mayor aglomeración se forma en la zona de meta, alrededor del Azad Maidan.
 
-La mañana de la carrera hay calles cortadas en buena parte del sur de Bombay, por lo que casi todo el mundo se desplaza en tren de cercanías:
+La mañana de la carrera hay calles cortadas en buena parte del sur de Bombay, por lo que casi todo el mundo se desplaza en tren de cercanías. Para la carrera de 2026 hubo trenes especiales de madrugada en la línea Western y en la Aqua Line del metro. Las estaciones de tren más útiles son:
 
 - **CSMT** (líneas Central y Harbour), para la salida del maratón y la zona de meta
 - **Churchgate** y **Marine Lines** (línea Western), para Marine Drive
@@ -58,6 +61,6 @@ Algunas costumbres ayudan a que la mañana transcurra sin contratiempos:
 
 - No traspase las vallas: los comisarios son estrictos, sobre todo en los accesos al puente marítimo.
 - Lleve algo de efectivo en billetes pequeños o UPI en el móvil para los puestos de chai y desayunos que hay cerca de las estaciones.
-- Tras la llegada, los trenes se llenan de corredores envueltos en mantas térmicas, así que cuente con un regreso lento.
+- Tras la llegada, los trenes se llenan de corredores, así que cuente con un regreso lento.
 
 Terminada la carrera, a poca distancia a pie del Azad Maidan se encuentran el barrio artístico de Kala Ghoda y los cafés iraníes de Fort, dos lugares muy concurridos para tomar un desayuno tardío.

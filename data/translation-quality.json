@@ -31864,11 +31864,11 @@
   "at": "2026-10-12T00:20:17.736Z"
  },
  "ko/bangkok-bangkok-marathon": {
-  "hash": "047da43ee471",
+  "hash": "2f282ba53edb",
   "score": 1,
   "registerBreak": false,
-  "worst": "가장 큰 보상은 결승 구역 바로 옆에 있습니다.",
-  "at": "2026-12-07T08:15:03.780Z"
+  "worst": "",
+  "at": "2026-12-28T04:40:36.890Z"
  },
  "ko/barra-chapel-of-our-lady-of-penha": {
   "hash": "3a6e66ddbdd5",
@@ -36764,11 +36764,11 @@
   "at": "2026-11-02T17:39:59.826Z"
  },
  "ko/auckland-asb-classic-auckland-tennis-open": {
-  "hash": "fe0147540142",
+  "hash": "6dcf1fb59934",
   "score": 1,
   "registerBreak": false,
-  "worst": "경기장은 파넬의 비탈이 도심 동쪽 끝자락으로 내려가는 스탠리 스트리트의 움푹한 지대에 자리하고 있습니다.",
-  "at": "2026-10-26T08:17:19.987Z"
+  "worst": "",
+  "at": "2026-12-28T04:40:36.890Z"
  },
  "ko/auckland-omnipotent-youth-society-australia-new-zealand-tour": {
   "hash": "177116b78391",
@@ -41237,11 +41237,11 @@
   "at": "2026-11-23T19:43:23.476Z"
  },
  "ko/cebu-cebu-marathon": {
-  "hash": "2f0c0e6137dc",
+  "hash": "19d238d63659",
   "score": 1,
   "registerBreak": false,
-  "worst": "세부 마라톤은 바로 이 한가운데에 자리합니다.",
-  "at": "2026-11-23T19:43:25.394Z"
+  "worst": "",
+  "at": "2026-12-28T04:40:36.890Z"
  },
  "ko/canberra-red-hill-lookout": {
   "hash": "7c3f3bcd451b",
@@ -59022,5 +59022,236 @@
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T03:00:33.445Z"
+ },
+ "ko/hobart-cadbury-marathon": {
+  "hash": "c6e8322dab8b",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T04:40:36.890Z"
+ },
+ "ja/hobart-cadbury-marathon": {
+  "hash": "2d03ac7e3afb",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T04:40:36.890Z"
+ },
+ "es/hobart-cadbury-marathon": {
+  "hash": "c1482e7e07d3",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T04:40:36.890Z"
+ },
+ "zh/hobart-cadbury-marathon": {
+  "hash": "cb8e93733f8a",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T04:40:36.890Z"
+ },
+ "ja/auckland-asb-classic-auckland-tennis-open": {
+  "hash": "7d512adba1b5",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T04:40:36.890Z"
+ },
+ "es/auckland-asb-classic-auckland-tennis-open": {
+  "hash": "6055ded4fff3",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T04:40:36.890Z"
+ },
+ "zh/auckland-asb-classic-auckland-tennis-open": {
+  "hash": "61ddec4ef76f",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T04:40:36.890Z"
+ },
+ "ja/bangkok-bangkok-marathon": {
+  "hash": "4c5d369f01fd",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T04:40:36.890Z"
+ },
+ "es/bangkok-bangkok-marathon": {
+  "hash": "b806fcc358a4",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T04:40:36.890Z"
+ },
+ "zh/bangkok-bangkok-marathon": {
+  "hash": "24988f7353e9",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T04:40:36.890Z"
+ },
+ "ja/cebu-cebu-marathon": {
+  "hash": "f64fa2ac058d",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T04:40:36.890Z"
+ },
+ "es/cebu-cebu-marathon": {
+  "hash": "cc27f5a62088",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T04:40:36.890Z"
+ },
+ "zh/cebu-cebu-marathon": {
+  "hash": "fd0046bf1bdd",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T04:40:36.890Z"
+ },
+ "ko/taipei-standard-chartered-taipei-marathon": {
+  "hash": "dd7e2b21dfd8",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T04:40:36.890Z"
+ },
+ "ja/taipei-standard-chartered-taipei-marathon": {
+  "hash": "88751cee12ac",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T04:40:36.890Z"
+ },
+ "es/taipei-standard-chartered-taipei-marathon": {
+  "hash": "de22ba60aeee",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T04:40:36.890Z"
+ },
+ "zh/taipei-standard-chartered-taipei-marathon": {
+  "hash": "7c920f9136d9",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T04:40:36.890Z"
+ },
+ "ko/paris-nba-paris-game-2027": {
+  "hash": "44b78c328900",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T04:40:36.890Z"
+ },
+ "ja/paris-nba-paris-game-2027": {
+  "hash": "f49b8a2fe569",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T04:40:36.890Z"
+ },
+ "es/paris-nba-paris-game-2027": {
+  "hash": "627e9d0a18f7",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T04:40:36.890Z"
+ },
+ "zh/paris-nba-paris-game-2027": {
+  "hash": "96e0b6c2fc65",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T04:40:36.890Z"
+ },
+ "ko/manchester-nba-manchester-game-2027": {
+  "hash": "34ad949ca8f4",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T04:40:36.890Z"
+ },
+ "ja/manchester-nba-manchester-game-2027": {
+  "hash": "c152626b2066",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T04:40:36.890Z"
+ },
+ "es/manchester-nba-manchester-game-2027": {
+  "hash": "93bc53a34b35",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T04:40:36.890Z"
+ },
+ "zh/manchester-nba-manchester-game-2027": {
+  "hash": "d916eba9af14",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T04:40:36.890Z"
+ },
+ "ko/ho-chi-minh-city-ho-chi-minh-city-marathon": {
+  "hash": "f12d4a633822",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T04:40:36.890Z"
+ },
+ "ja/ho-chi-minh-city-ho-chi-minh-city-marathon": {
+  "hash": "b70cd454fc85",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T04:40:36.890Z"
+ },
+ "es/ho-chi-minh-city-ho-chi-minh-city-marathon": {
+  "hash": "600921758591",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T04:40:36.890Z"
+ },
+ "zh/ho-chi-minh-city-ho-chi-minh-city-marathon": {
+  "hash": "dce6ca209fff",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T04:40:36.890Z"
+ },
+ "ko/mumbai-tata-mumbai-marathon": {
+  "hash": "a118246c5b49",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T04:40:36.890Z"
+ },
+ "ja/mumbai-tata-mumbai-marathon": {
+  "hash": "15a4b10f368f",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T04:40:36.890Z"
+ },
+ "es/mumbai-tata-mumbai-marathon": {
+  "hash": "cb4109d0ffab",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T04:40:36.890Z"
+ },
+ "zh/mumbai-tata-mumbai-marathon": {
+  "hash": "9952a31ab5a7",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T04:40:36.890Z"
  }
 }

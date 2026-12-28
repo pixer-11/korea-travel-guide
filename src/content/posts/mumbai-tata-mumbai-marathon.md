@@ -1,6 +1,6 @@
 ---
 title: 'Tata Mumbai Marathon: Dates, Tickets & Venue (Mumbai)'
-description: The 22nd Tata Mumbai Marathon takes place on January 17, 2027 in Mumbai, with the full marathon starting at Chhatrapati Shivaji Maharaj Terminus (CSMT) and the half marathon traditionally starting at Mahim Reti Bunder.
+description: The 22nd Tata Mumbai Marathon is on Sunday, January 17, 2027. Marathon and half start in waves from 5am, entries have closed, and bibs need a booked slot.
 country: India
 region: Mumbai
 category: event
@@ -26,48 +26,51 @@ gallery: []
 tags:
   - mumbai
   - event
-quickAnswer: The 22nd Tata Mumbai Marathon takes place on January 17, 2027 in Mumbai, with the full marathon starting at Chhatrapati Shivaji Maharaj Terminus (CSMT) and the half marathon traditionally starting at Mahim Reti Bunder. Runners enter through registration on the official race site run by organiser Procam International, not through tickets. Watching from the roadside is free, and Marine Drive is the classic place to stand.
+quickAnswer: The 22nd Tata Mumbai Marathon takes place in Mumbai on Sunday, January 17, 2027. The marathon and the half marathon start in waves from 5am, and their start line closes at 5:30am. Entries have closed, and runners collect their bibs in person at the event's Expo from January 14 to 16, in time slots booked beforehand. Watching from the roadside is free, and Marine Drive is the classic place to stand.
 faq:
   - q: When is the Tata Mumbai Marathon 2027?
-    a: The 22nd edition takes place on Sunday, January 17, 2027, in Mumbai. The races start in the early morning, before the day's heat and humidity build.
-  - q: How do I get tickets or an entry?
-    a: Runners register through the official Tata Mumbai Marathon site, run by organiser Procam International. Categories, entry details and fees are listed there. Spectators don't need tickets to watch from the roadside.
+    a: The 22nd edition takes place in Mumbai on Sunday, January 17, 2027. Marathon and half marathon runners set off in waves from 5am, before the day's heat and humidity build, and the start line closes at 5:30am.
+  - q: How do entries and bib collection work?
+    a: Runners enter through the official Tata Mumbai Marathon site, run by organiser Procam International. For 2027 the half marathon closed on August 18, 2026 and the marathon on November 5. Bibs are collected in person at the Expo from January 14 to 16, in a time slot chosen beforehand. Spectators don't need tickets to watch from the roadside.
   - q: Where does the race start and finish?
-    a: The full marathon starts at CSMT, while the half marathon traditionally starts at Mahim Reti Bunder and finishes in South Mumbai. The full marathon route runs along Marine Drive, past Haji Ali and across the Bandra-Worli Sea Link.
+    a: For 2027 the organiser names CSMT as start and finish of the elite marathon. In 2026 the amateur marathon also started there and ended on MG Road, near Bombay Gymkhana, while the half marathon went from Mahim Reti Bunder to OCS Chowki in South Mumbai. The full marathon runs along Marine Drive and past Haji Ali and, since 2026, over the Coastal Road as well as the Bandra-Worli Sea Link.
   - q: What is the best way to reach the course on race day?
     a: Take the suburban railway, because roads across South Mumbai close for the race. Get off at CSMT for the full marathon start and the finish area, Churchgate or Marine Lines for Marine Drive, and Mahalaxmi for Haji Ali.
   - q: Where is the best place to watch?
     a: Marine Drive has long, open views along the seafront promenade. The finish area near Azad Maidan has the biggest crowds and the most noise.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-27'
-updatedDate: '2026-12-24'
+eventVerifiedOn: '2026-12-28'
+updatedDate: '2026-12-28'
 eventVenue: Chhatrapati Shivaji Terminus (CSMT)
 ---
 
 ## Race morning on the Queen's Necklace
 
-The 22nd Tata Mumbai Marathon runs on January 17, 2027. It is Asia's largest marathon and the continent's biggest mass-participation sporting event. For one Sunday morning, the city's arterial roads belong to runners, not taxis.
+The 22nd Tata Mumbai Marathon runs on January 17, 2027. About 65,500 people signed up to run on the ground in 2026, across all its races, which makes it one of the biggest running events in Asia. For one Sunday morning, the city's arterial roads belong to runners, not taxis.
 
-The races start in the dark because Mumbai's humidity builds quickly after sunrise. The full marathon heads north from the CSMT area, along the curve of Marine Drive, past Haji Ali and across the Bandra-Worli Sea Link. Then it turns back toward the finish at Azad Maidan. The sea link closes to traffic for the race, so the only way across it that morning is on foot, wearing a bib.
+The marathon and the half marathon start in waves from 5am, in the dark, because Mumbai's humidity builds quickly after sunrise. In 2026 the full marathon headed north from the CSMT area along the curve of Marine Drive and past Haji Ali, then over the new Coastal Road and the Bandra-Worli Sea Link. It turned back through Mahim and Worli toward a finish on MG Road, beside Azad Maidan. The sea link closes to traffic for the race, so the only way across it that morning is on foot, wearing a bib.
 
-## Entries, categories and the official site
+## Entries, categories and bibs
 
-Organiser Procam International publishes the dates, race categories and registration links on the official Tata Mumbai Marathon site. Entries are the event's version of tickets. Categories in recent editions have included:
+Runners enter on the official Tata Mumbai Marathon site, run by organiser Procam International, and entries for 2027 have closed. The marathon and the half marathon take only runners with a timing certificate from an earlier race. The categories are:
 
-- Full marathon (42.195 km)
-- Half marathon (21.097 km)
-- Dream Run, a shorter, festive fun run
+- Full marathon (42.195 km), from age 18
+- Half marathon (21.097 km), from age 18
+- Open 10K, from age 15
+- Dream Run, a festive fun run of 5.9 km, from age 12
 - Senior Citizens' Run
 - Champions with Disability run
 
-The race carries a World Athletics label. That status brings elite East African and Indian fields to the front of the start, with tens of thousands of amateurs filling in behind them. Entry fees appear on the official site.
+The race carries a World Athletics label. That status brings elite East African and Indian fields to the front of the start, with tens of thousands of amateurs filling in behind them.
+
+Every runner collects their own bib at the event's Expo, from Thursday, January 14 to Saturday, January 16, in a time slot chosen beforehand. The organiser asks people who live in Mumbai, Navi Mumbai and Thane to take the first two days and leaves the 16th to runners from elsewhere. On race day the start line of the marathon and the half closes at 5:30am, and long queues form at the venue gates before that. The baggage counters take only bags with the official tag from the Expo.
 
 ## Where to stand and how to get there
 
 Spectators typically line Marine Drive, where the promenade wall gives a long, unobstructed view of the field against the Arabian Sea. Pedder Road and the stretch near Haji Ali draw crowds too. The finish zone around Azad Maidan gets the densest crowds as runners come in.
 
-Road closures cover much of South Mumbai on race morning, so most people travel by the suburban railway:
+Road closures cover much of South Mumbai on race morning, so most people travel by the suburban railway. For the 2026 race, special early trains ran on the Western line and on the Aqua Line metro. The useful railway stations are:
 
 - **CSMT** (Central and Harbour lines) for the full marathon start and the finish area
 - **Churchgate** and **Marine Lines** (Western line) for Marine Drive
@@ -85,6 +88,6 @@ A few habits keep the morning smooth:
 
 - Stay behind the barricades; marshals are strict, especially on the Sea Link approaches.
 - Carry small cash or UPI on your phone for chai and breakfast stalls near the stations.
-- Expect the trains to fill with runners in foil blankets after the finish, and plan a slow ride out.
+- Expect the trains to fill with runners after the finish, and plan a slow ride out.
 
 After the race, the Kala Ghoda art district and the Fort area's Irani cafés are a short walk from Azad Maidan. Both are popular places for a late breakfast.

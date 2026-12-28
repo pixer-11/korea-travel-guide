@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: manchester-nba-manchester-game-2027
-srcHash: '606f0ce9e74e'
+srcHash: '2fb18b531913'
 title: 'Partido de la NBA en Mánchester 2027: fecha, entradas y recinto'
-description: El partido de la NBA en Mánchester 2027 enfrenta a los New Orleans Pelicans y los San Antonio Spurs en el Co-op Live el domingo 17 de enero de 2027. Es el primer partido de temporada regular de la liga en la ciudad.
-quickAnswer: El partido de la NBA en Mánchester 2027 enfrenta a los New Orleans Pelicans y los San Antonio Spurs en el Co-op Live, en Mánchester, el domingo 17 de enero de 2027. Es el primer partido de temporada regular que la NBA disputa en la ciudad. La propia NBA publica las entradas y la información del evento en nbaevents.nba.com/manchester. El pabellón se encuentra en el Etihad Campus, al este de Mánchester, y lo habitual es llegar en el tranvía Metrolink hasta la parada Etihad Campus.
+description: New Orleans Pelicans contra San Antonio Spurs en el Co-op Live de Mánchester, el domingo 17 de enero de 2027 a las 15:30. Entradas de venta general agotadas.
+quickAnswer: El partido de la NBA en Mánchester 2027 enfrenta a los New Orleans Pelicans y los San Antonio Spurs en el Co-op Live, en Mánchester, el domingo 17 de enero de 2027, con el salto inicial a las 15:30. Es el primer partido de temporada regular que la NBA disputa en la ciudad. Las entradas de venta general están agotadas; la NBA ofrece aparte paquetes prémium oficiales. El pabellón se encuentra en el Etihad Campus, al este de Mánchester, y lo habitual es llegar en el tranvía Metrolink hasta la parada Etihad Campus.
 faq:
   - q: ¿Cuándo y dónde es el partido de la NBA en Mánchester 2027?
-    a: La fecha es el domingo 17 de enero de 2027 y el escenario es el Co-op Live, situado en el Etihad Campus, al este de Mánchester. Se enfrentan los New Orleans Pelicans y los San Antonio Spurs.
-  - q: ¿Dónde se venden las entradas para el partido de la NBA en Mánchester?
-    a: La NBA publica los enlaces de venta y la información del evento en nbaevents.nba.com/manchester, que es la página oficial de entradas del partido. Allí figuran también los precios y la hora del salto inicial.
+    a: La fecha es el domingo 17 de enero de 2027, con el salto inicial a las 15:30, y el escenario es el Co-op Live, situado en el Etihad Campus, al este de Mánchester. Se enfrentan los New Orleans Pelicans y los San Antonio Spurs.
+  - q: ¿Están agotadas las entradas del partido de la NBA en Mánchester?
+    a: Las de venta general sí, según la web de eventos de la NBA, nbaevents.nba.com/manchester. Esa misma web vende paquetes prémium oficiales, que añaden ventajas a la localidad. La NBA House, el evento para aficionados del 15 al 17 de enero en los Aviva Studios, es gratuita, pero exige registrarse en línea.
   - q: ¿Cómo se llega al Co-op Live en transporte público?
     a: Desde Piccadilly, el tranvía Metrolink de la línea de Ashton-under-Lyne lleva hasta la parada Etihad Campus, a pocos minutos a pie del pabellón. Para volver, utilice también Etihad Campus, ya que Velopark cierra al terminar los eventos.
   - q: ¿Es un partido oficial de la NBA o una exhibición?
@@ -28,17 +28,17 @@ Las dos franquicias tienen trayectorias muy distintas. San Antonio ha ganado cin
 
 ## Fecha, entradas y dónde encontrar la información
 
-La fecha es el domingo 17 de enero de 2027 y el recinto, el Co-op Live. La organización corre a cargo de la National Basketball Association.
+La fecha es el domingo 17 de enero de 2027, con el salto inicial a las 15:30, y el recinto, el Co-op Live. La organización corre a cargo de la National Basketball Association.
 
-La NBA publica los enlaces de venta y la información del evento en **nbaevents.nba.com/manchester**, que es además la página oficial de entradas del partido. Los partidos internacionales atraen a aficionados de toda Gran Bretaña y de la Europa continental, que suelen tomar como punto de partida la página de la propia liga, ya que remite a los vendedores autorizados.
+Las entradas de venta general están agotadas, según indica la web de eventos de la NBA, **nbaevents.nba.com/manchester**. Aparte, esa web ofrece paquetes prémium oficiales, que añaden ventajas a la localidad. Los partidos internacionales atraen a aficionados de toda Gran Bretaña y de la Europa continental, que suelen tomar como punto de partida la página de la propia liga, ya que remite a los vendedores autorizados.
 
-La hora del salto inicial y los precios de las localidades figuran en esa página.
+Con el salto inicial a las 15:30, es un partido de tarde. Un encuentro de la NBA suele durar unas dos horas y media, así que el final llega hacia las 18:00.
 
 ## El Co-op Live y el Etihad Campus
 
 El Co-op Live es un pabellón cubierto construido expresamente para grandes eventos. Se levanta en el Etihad Campus, a unos 3,2 km al este del centro, junto al Etihad Stadium del Manchester City y al Centro Nacional de Ciclismo (National Cycling Centre), sede del velódromo de Mánchester.
 
-El complejo se construyó con motivo de los Juegos de la Mancomunidad de 2002. Es amplio y llano, con anchos paseos entre los recintos, algo de agradecer cuando decenas de miles de personas salen a la vez. Como esa noche no hay fútbol, el pabellón dispone de casi todo el espacio para él solo.
+El complejo se construyó con motivo de los Juegos de la Mancomunidad de 2002. Es amplio y llano, con anchos paseos entre los recintos, algo de agradecer cuando decenas de miles de personas salen a la vez.
 
 ## El tranvía de la línea de Ashton
 
@@ -50,19 +50,19 @@ La mayoría de los aficionados va en Metrolink. La parada Etihad Campus pertenec
 
 Quienes vienen de fuera de la ciudad suelen llegar a Manchester Piccadilly, con trenes directos desde Londres Euston, Birmingham, Leeds y el aeropuerto de Mánchester.
 
-## Un domingo por la noche en enero
+## Un domingo por la tarde en enero
 
-El calendario condiciona todo el viaje. A mediados de enero, Mánchester es una ciudad fría y casi siempre lluviosa, donde anochece a media tarde. En las noches de invierno, siga las farolas azules de la ruta peatonal CityLink.
+El calendario condiciona todo el viaje. A mediados de enero, Mánchester es una ciudad fría y casi siempre lluviosa. A la ida todavía hay luz, pero el sol se pone antes de las 16:30, así que la vuelta es de noche. A pie, las farolas azules señalan la ruta peatonal CityLink.
 
-Al ser domingo, muchos visitantes pasan la noche en la ciudad y regresan el lunes por la mañana. Los hoteles de las zonas de Piccadilly, Deansgate y Salford Quays son la base habitual, y desde Piccadilly sale la conexión de tranvía más directa con el pabellón.
+Al ser un partido de tarde, da tiempo a volver a casa ese mismo día, aunque muchos visitantes pasan la noche en la ciudad y regresan el lunes por la mañana. Los hoteles de las zonas de Piccadilly, Deansgate y Salford Quays son la base habitual, y desde Piccadilly sale la conexión de tranvía más directa con el pabellón.
 
 El abrigo no es un detalle menor: las colas ante los controles de seguridad se forman al aire libre, y el público espera en una explanada descubierta antes de entrar al calor.
 
 ## Puertas, bolsos y el tranvía de vuelta
 
-Las noches de pabellón en Mánchester siguen una rutina muy conocida, y los habituales saben cómo hacerla más llevadera.
+Los eventos de pabellón en Mánchester siguen una rutina muy conocida, y los habituales saben cómo hacerla más llevadera.
 
-- **Apertura y seguridad:** lo normal es que el público llegue más o menos una hora antes del salto inicial y pase directamente al registro de bolsos. En los pabellones británicos, los bolsos grandes son la causa más frecuente de retrasos, así que los asiduos van ligeros de equipaje.
+- **Apertura y seguridad:** lo normal es que el público llegue más o menos una hora antes del salto inicial y pase directamente al registro de bolsos. El Co-op Live admite un solo bolso pequeño por persona, no mayor que un A4, así que los asiduos van ligeros de equipaje.
 - **Pagos dentro del recinto:** los pabellones británicos funcionan casi por completo con tarjeta y pago sin contacto, y en barras y puestos de comida lo habitual es pagar con el móvil.
 - **Entradas en el móvil:** en los grandes eventos de pabellón, la entrada digital es la norma. Los aficionados suelen tenerla abierta antes de llegar al control, porque la cobertura falla cuando miles de teléfonos se concentran en la misma explanada.
 - **La avalancha de la salida:** en cuanto acaba el partido, el andén del tranvía de Etihad Campus se llena casi al instante. Hay quien prefiere seguir a pie la ruta CityLink hacia Ancoats antes que esperar, mientras que otros se quedan en su asiento para disfrutar de lo que ocurre tras el final y dejan pasar la primera oleada.
@@ -73,4 +73,13 @@ Los partidos de la NBA en el extranjero tienen, además, un ambiente propio. En 
 
 Los barrios animados más cercanos quedan entre el pabellón y el centro. Ancoats, levantado en torno a antiguas fábricas de algodón de ladrillo rojo y al canal de Rochdale, se ha convertido en una de las zonas gastronómicas más conocidas de Mánchester. El Northern Quarter, justo al norte de Piccadilly Gardens, concentra en sus calles estrechas bares, tiendas de discos y cafeterías independientes.
 
-Ambos quedan de camino hacia Piccadilly, lo que los hace ideales para cenar antes del partido o tomar la última copa. Quienes tienen libre la mañana del lunes suelen visitar el Museo Nacional del Fútbol (National Football Museum), cerca de la estación Victoria, o el Museo de la Ciencia y la Industria (Science and Industry Museum), en Castlefield.
+Ambos quedan de camino hacia Piccadilly, lo que los hace ideales para almorzar antes del partido o cenar después. Quienes tienen libre la mañana del lunes suelen visitar el Museo Nacional del Fútbol (National Football Museum), cerca de la estación Victoria, o el Museo de la Ciencia y la Industria (Science and Industry Museum), en Castlefield.
+
+## La NBA House en los Aviva Studios
+
+La NBA House Manchester es el evento para aficionados que la propia liga prepara para ese mismo fin de semana, del 15 al 17 de enero. La dirección es Aviva Studios, Water Street, M3 4JQ, en el extremo oeste del centro.
+
+- **Horario:** de 10:00 a 20:00 el viernes, de 12:00 a 20:00 el sábado y de 10:00 a 18:00 el domingo, con la última entrada más o menos una hora antes del cierre.
+- **Acceso:** la entrada es gratuita, pero cada adulto debe registrarse en línea. El código QR para la puerta llega por correo electrónico siete días antes. El registro no garantiza el acceso, que es por orden de llegada.
+- **Con niños:** cada adulto puede añadir a su pase hasta cuatro menores de 18 años.
+- **Dentro:** retos de tiro, partidos 3 contra 3 de la Jr. NBA, fotos con el trofeo Larry O'Brien y encuentros con leyendas de la NBA.
