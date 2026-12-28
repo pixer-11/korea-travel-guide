@@ -1,31 +1,136 @@
 {
   "validate-content": {},
-  "audit-translations": {
-    "TRUNCATED-DESCRIPTION posts/ja/florence-boboli-gardens.md": {
-      "since": "2026-12-27",
-      "last": "2026-12-27",
+  "audit-translations": {},
+  "audit-hours-claims": {
+    "HOURS-CONTRADICTION abu-dhabi-louvre-abu-dhabi.md": {
+      "since": "2026-12-28",
+      "last": "2026-12-28",
       "seen": 1
     },
-    "TRUNCATED-DESCRIPTION posts/ko/florence-boboli-gardens.md": {
-      "since": "2026-12-27",
-      "last": "2026-12-27",
+    "HOURS-CONTRADICTION dresden-dresden-zwinger.md": {
+      "since": "2026-12-28",
+      "last": "2026-12-28",
       "seen": 1
     },
-    "TRUNCATED-DESCRIPTION posts/ko/london-kensington-gardens.md": {
-      "since": "2026-12-27",
-      "last": "2026-12-27",
+    "HOURS-CONTRADICTION fukuoka-ohori-park.md": {
+      "since": "2026-12-28",
+      "last": "2026-12-28",
       "seen": 1
     },
-    "TRUNCATED-DESCRIPTION posts/zh/florence-boboli-gardens.md": {
-      "since": "2026-12-27",
-      "last": "2026-12-27",
+    "HOURS-CONTRADICTION goa-fort-aguada.md": {
+      "since": "2026-12-28",
+      "last": "2026-12-28",
       "seen": 1
     },
-    "TRUNCATED-DESCRIPTION posts/zh/london-kensington-gardens.md": {
-      "since": "2026-12-27",
-      "last": "2026-12-27",
+    "HOURS-CONTRADICTION hiroshima-hiroshima-botanical-garden.md": {
+      "since": "2026-12-28",
+      "last": "2026-12-28",
+      "seen": 1
+    },
+    "HOURS-CONTRADICTION hong-kong-hong-kong-park.md": {
+      "since": "2026-12-28",
+      "last": "2026-12-28",
+      "seen": 1
+    },
+    "HOURS-CONTRADICTION ipoh-gunung-lang-recreational-park.md": {
+      "since": "2026-12-28",
+      "last": "2026-12-28",
+      "seen": 1
+    },
+    "HOURS-CONTRADICTION jinju-jinjuseong-fortress.md": {
+      "since": "2026-12-28",
+      "last": "2026-12-28",
+      "seen": 1
+    },
+    "HOURS-CONTRADICTION kolkata-victoria-memorial.md": {
+      "since": "2026-12-28",
+      "last": "2026-12-28",
+      "seen": 1
+    },
+    "HOURS-CONTRADICTION lyon-temple-du-change.md": {
+      "since": "2026-12-28",
+      "last": "2026-12-28",
+      "seen": 1
+    },
+    "HOURS-CONTRADICTION monterrey-paseo-santa-lucia.md": {
+      "since": "2026-12-28",
+      "last": "2026-12-28",
+      "seen": 1
+    },
+    "HOURS-CONTRADICTION nagoya-noritake-garden.md": {
+      "since": "2026-12-28",
+      "last": "2026-12-28",
+      "seen": 1
+    },
+    "HOURS-CONTRADICTION okinawa-ocean-expo-park.md": {
+      "since": "2026-12-28",
+      "last": "2026-12-28",
+      "seen": 1
+    },
+    "HOURS-CONTRADICTION paju-dora-observatory.md": {
+      "since": "2026-12-28",
+      "last": "2026-12-28",
+      "seen": 1
+    },
+    "HOURS-CONTRADICTION palermo-palazzo-dei-normanni.md": {
+      "since": "2026-12-28",
+      "last": "2026-12-28",
+      "seen": 1
+    },
+    "HOURS-CONTRADICTION pattaya-the-collective-pattaya.md": {
+      "since": "2026-12-28",
+      "last": "2026-12-28",
+      "seen": 1
+    },
+    "HOURS-CONTRADICTION quebec-city-musee-national-des-beaux-arts-du-quebec.md": {
+      "since": "2026-12-28",
+      "last": "2026-12-28",
+      "seen": 1
+    },
+    "HOURS-CONTRADICTION salta-san-bernardo-s-hill.md": {
+      "since": "2026-12-28",
+      "last": "2026-12-28",
+      "seen": 1
+    },
+    "HOURS-CONTRADICTION samarkand-bibi-khanym-mosque.md": {
+      "since": "2026-12-28",
+      "last": "2026-12-28",
+      "seen": 1
+    },
+    "HOURS-CONTRADICTION sokcho-sokcho-lighthouse.md": {
+      "since": "2026-12-28",
+      "last": "2026-12-28",
+      "seen": 1
+    },
+    "HOURS-CONTRADICTION suncheon-suncheon-bay-national-garden.md": {
+      "since": "2026-12-28",
+      "last": "2026-12-28",
+      "seen": 1
+    },
+    "HOURS-CONTRADICTION taupo-orakei-korako-geothermal-park-cave.md": {
+      "since": "2026-12-28",
+      "last": "2026-12-28",
+      "seen": 1
+    },
+    "HOURS-CONTRADICTION toronto-royal-ontario-museum.md": {
+      "since": "2026-12-28",
+      "last": "2026-12-28",
+      "seen": 1
+    },
+    "HOURS-CONTRADICTION ulaanbaatar-national-museum-of-mongolia.md": {
+      "since": "2026-12-28",
+      "last": "2026-12-28",
+      "seen": 1
+    },
+    "HOURS-CONTRADICTION washington-dc-u-s-national-arboretum.md": {
+      "since": "2026-12-28",
+      "last": "2026-12-28",
+      "seen": 1
+    },
+    "HOURS-CONTRADICTION yogyakarta-prambanan-temple.md": {
+      "since": "2026-12-28",
+      "last": "2026-12-28",
       "seen": 1
     }
-  },
-  "audit-hours-claims": {}
+  }
 }
