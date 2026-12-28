@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { MONTH_CREDITS, contradicted, creditsThisMonth, ledgerText, pickBacklog, withBusyness } from './busyness-backlog.mjs';
+import { MONTH_CREDITS, contradicted, creditsThisMonth, ledgerText, pickBacklog, withBusyness, shutNow } from './busyness-backlog.mjs';
 import { readFrontmatter } from './frontmatter-edit.mjs';
 
 const g = (slug, over = {}) => ({ slug, pubDate: '2026-11-01', updated: null, reviews: 100, askable: true, ...over });
@@ -49,6 +49,18 @@ test('a guide that says the opposite is noticed before the forecast stands besid
   assert.deepEqual(contradicted(guide(undefined, 'Come right at opening on a weekday, before the lunch crowd.\n'), forecast), []);
   // Seven to nine in the evening is past closing time and gone from the forecast.
   assert.deepEqual(contradicted(guide(undefined, 'Weekend evenings are quietest.\n'), forecast), []);
+});
+
+// 2026-12-28: a forecast went into the guide to a footbridge that had been shut for four weeks.
+test('a place that is shut is not asked about; one with short winter hours is', () => {
+  assert.equal(shutNow({ businessStatus: 'OPERATIONAL', hoursOmitted: 'The bridge has been closed to walkers since 2 December 2026, with no reopening date announced' }), true);
+  assert.equal(shutNow({ hoursOmitted: 'closed to visitors since 2025 (border fighting)' }), true);
+  assert.equal(shutNow({ hoursOmitted: 'The old villa is closed for restoration (planned until the end of 2027); the text gives the hours of the Elephantine site' }), true);
+  assert.equal(shutNow({ businessStatus: 'CLOSED_TEMPORARILY' }), true);
+  assert.equal(shutNow({ businessStatus: 'OPERATIONAL', hoursOmitted: 'hours change six times a year and it closes for maintenance 4–15 January 2027 (banffjaspercollection.com)' }), false);
+  assert.equal(shutNow({ hoursOmitted: 'closed on most Mondays and from early January to mid-February; shorter hours in winter' }), false);
+  assert.equal(shutNow({ openingHours: ['Monday: Closed'] }), false);
+  assert.equal(shutNow(undefined), false);
 });
 
 test('the ledger reads back as it was, one place a line', () => {

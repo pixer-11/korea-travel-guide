@@ -50,6 +50,16 @@ export function creditsThisMonth(guides, asked, today) {
   return n;
 }
 
+/**
+ * Shut at present, as the listing or the guide itself has it: where the hours are left out,
+ * the reason says so ("closed to walkers since 2 December 2026"). BestTime still answers for
+ * such a place, with how busy it used to be. A seasonal "closes on Mondays in winter" is not this.
+ */
+export function shutNow(place) {
+  return /^CLOSED/.test(place?.businessStatus ?? '')
+    || /\bclosed (?:to (?:visitors|walkers|everyone|the public)|for (?:restoration|renovation|repairs?))\b/i.test(place?.hoursOmitted ?? '');
+}
+
 /** Two weeks after the guide was written, then three months after each empty answer. */
 function isDue(g, last, today) {
   if (last && typeof last !== 'string') return false; // its forecast is waiting for the words

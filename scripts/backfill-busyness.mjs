@@ -17,7 +17,7 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { readFrontmatter } from './lib/frontmatter-edit.mjs';
 import { busynessReport, fetchBusyness, isAnswer, lastMiss } from './lib/besttime.mjs';
-import { contradicted, ledgerText, pickBacklog, withBusyness } from './lib/busyness-backlog.mjs';
+import { contradicted, ledgerText, pickBacklog, withBusyness, shutNow } from './lib/busyness-backlog.mjs';
 
 const DIR = fileURLToPath(new URL('../src/content/posts/', import.meta.url));
 const LEDGER = fileURLToPath(new URL('../data/busyness-asked.json', import.meta.url));
@@ -38,7 +38,7 @@ for (const f of readdirSync(DIR).filter((x) => x.endsWith('.md'))) {
   guides.push({
     slug: f.slice(0, -3), pubDate: day(d.pubDate), reviews: p.userRatingsTotal ?? 0, place: p,
     updated: p.busyness ? day(p.busyness.updated) || day(d.pubDate) : null,
-    askable: !d.draft && Boolean(p.name && p.address),
+    askable: !d.draft && Boolean(p.name && p.address) && !shutNow(p),
   });
 }
 
