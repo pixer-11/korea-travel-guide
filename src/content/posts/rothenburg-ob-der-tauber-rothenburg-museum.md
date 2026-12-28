@@ -29,6 +29,12 @@ place:
   lng: 10.176274
   phone: +49 9861 939043
   hoursOmitted: hours change three times a year; afternoons only from mid-January to mid-March
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [16]
+    weekendQuiet: [10, 16]
+    weekendBusy: [12, 13, 14, 15]
+    venueId: 'ven_556147754d6b344d3944415263456d50657143577861654a496843'
 tags:
   - rothenburg ob der tauber
   - museum

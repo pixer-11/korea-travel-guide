@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: goa-fort-aguada
-srcHash: 'caa146284aec'
+srcHash: 'c3ea44c56325'
 title: 'Fuerte Aguada: Guía de viaje de Goa'
 description: El Fuerte Aguada (Fort Aguada) se encuentra en el promontorio sobre la playa de Sinquerim, en la desembocadura del río Mandovi, a unos 30–40 minutos en taxi del aeropuerto de Dabolim/Goa y 15 minutos de Panaji.
 quickAnswer: El Fuerte Aguada (Fort Aguada) se encuentra en el promontorio sobre la playa de Sinquerim, en la desembocadura del río Mandovi, a unos 30–40 minutos en taxi del aeropuerto de Dabolim/Goa y 15 minutos de Panaji. Ve justo a la hora de apertura, a las 9:30am, para evitar la avalancha de autobuses turísticos, y reserva entre 1 y 1.5 horas para recorrer las murallas y la zona del faro. Es un lugar realmente muy visitado, no un secreto, así que conviene planificar en torno a las multitudes en lugar de esperar soledad.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuánto tiempo debo reservar?
     a: Calcula entre 60 y 90 minutos para recorrer con calma las murallas y la zona del faro. Reserva más tiempo si quieres visitar el Aguad Port & Jail Complex, que es una atracción aparte, o bajar después a pie a la playa de Sinquerim.
   - q: ¿Cuándo hay menos gente?
-    a: Justo a la hora de apertura por la mañana tienes más posibilidades de encontrar menos gente; al final de la tarde, cerca del atardecer, es cuando más bonito se ve, pero también es el momento de mayor afluencia, ya que atrae al mismo público que busca la misma luz.
+    a: Justo a la hora de apertura por la mañana tienes más posibilidades de encontrar menos gente; la mayor afluencia llega hacia el mediodía, y los fines de semana de 11:00 a 15:00. La luz más bonita es la del final de la tarde, poco antes del cierre.
   - q: ¿Hay tarifa de entrada?
     a: Sí, hay una tarifa de entrada modesta, típica de los monumentos gestionados por el gobierno en India. Lleva efectivo en billetes pequeños, ya que el pago con tarjeta no siempre funciona en la puerta, y consulta las tarifas actuales localmente, ya que pueden cambiar.
   - q: ¿Qué más hay cerca?

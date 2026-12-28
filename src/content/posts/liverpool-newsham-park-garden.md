@@ -34,6 +34,13 @@ place:
     - "Friday: 7:00 AM – 10:00 PM"
     - "Saturday: 7:00 AM – 10:00 PM"
     - "Sunday: 7:00 AM – 10:00 PM"
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [7, 8, 9, 21]
+    weekdayBusy: [14, 15, 16, 17]
+    weekendQuiet: [7, 8, 9, 10, 21]
+    weekendBusy: [12, 13, 14, 15, 16, 17, 18]
+    venueId: 'ven_5534426c5f57394d714c785267306568457179396731614a496843'
 tags:
   - "liverpool"
   - "park"

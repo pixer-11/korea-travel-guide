@@ -28,6 +28,12 @@ place:
   lng: 13.3690105
   phone: +39 091 740 9302
   hoursOmitted: Winter closing is at 6pm, and other seasonal closing times are unconfirmed
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [20]
+    weekendQuiet: [20]
+    weekendBusy: [9, 10, 11, 12, 13, 14]
+    venueId: 'ven_30764d4c6138474c31446a524d52476c4c5f764d6e5a2d4a496843'
 tags:
   - palermo
   - park

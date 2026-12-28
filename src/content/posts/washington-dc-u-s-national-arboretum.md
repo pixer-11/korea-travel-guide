@@ -43,6 +43,10 @@ place:
     - 'Saturday: 8:00 AM – 5:00 PM'
     - 'Sunday: 8:00 AM – 5:00 PM'
   hoursSource: https://washington.org/visit-dc/guide-us-national-arboretum
+  busyness:
+    updated: '2026-12-28'
+    weekendBusy: [10, 11, 12, 13, 14, 15, 16]
+    venueId: 'ven_6b77664f4f584c64423969526b3474342d48304a3138634a496843'
 tags:
   - washington dc
   - hidden gem

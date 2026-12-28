@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: pamukkale-hierapolis
-srcHash: '061385df66b2'
+srcHash: '9ce584ec668f'
 title: 'Hierápolis: Guía de viaje de Pamukkale'
 description: 'Hierápolis se encuentra justo encima de las terrazas blancas de travertino de Pamukkale, en la provincia de Denizli, en el suroeste de Turquía, y está incluida en el mismo yacimiento arqueológico con entrada única: una sola entrada cubre ambos lugares.'
-quickAnswer: 'Hierápolis se encuentra justo encima de las terrazas blancas de travertino de Pamukkale, en la provincia de Denizli, en el suroeste de Turquía, y está incluida en el mismo yacimiento arqueológico con entrada única: una sola entrada cubre ambos lugares. Ve justo a la apertura (a las 6:30am de mayo a septiembre y a las 8am de octubre a abril) o en las últimas dos horas antes del atardecer para evitar la avalancha de autobuses turísticos que llena las terrazas y la Piscina Antigua hacia el mediodía. Calcula entre tres y cuatro horas: una hora para las terrazas, una hora para el teatro y el Plutonium, y el resto para la necrópolis y el museo.'
+quickAnswer: 'Hierápolis se encuentra justo encima de las terrazas blancas de travertino de Pamukkale, en la provincia de Denizli, en el suroeste de Turquía, y está incluida en el mismo yacimiento arqueológico con entrada única: una sola entrada cubre ambos lugares. Ve justo a la apertura (a las 6:30am de mayo a septiembre y a las 8am de octubre a abril) o, entre semana, en las últimas dos horas antes del atardecer, para evitar la avalancha de autobuses turísticos que llena las terrazas y la Piscina Antigua hacia el mediodía. Calcula entre tres y cuatro horas: una hora para las terrazas, una hora para el teatro y el Plutonium, y el resto para la necrópolis y el museo.'
 faq:
   - q: ¿Cómo llego a Hierápolis y Pamukkale sin un tour?
     a: Vuela o toma un autobús hasta Denizli, y desde allí toma un minibús dolmuş (que circula aproximadamente cada 30 minutos) 20 km al norte hasta el pueblo de Pamukkale, donde tanto la puerta norte como la sur del yacimiento están a poca distancia caminando del centro del pueblo.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo debería quedarme allí?
     a: 'Planea al menos entre tres y cuatro horas: alrededor de una hora en las terrazas, una hora en el teatro y el Plutonium, y el resto para la necrópolis y el museo.'
   - q: ¿Cuándo hay menos aglomeración?
-    a: Los momentos más tranquilos son justo a la apertura y las últimas dos horas antes del cierre. El yacimiento abre todos los días de 6:30am a 9pm de mayo a septiembre y de 8am a 6pm de octubre a abril, cuando la taquilla cierra a las 5pm. El mediodía, especialmente en verano, trae tanto el calor máximo como el mayor tráfico de autobuses turísticos.
+    a: Los momentos más tranquilos son justo a la apertura y, entre semana, las últimas dos horas antes del cierre. El yacimiento abre todos los días de 6:30am a 9pm de mayo a septiembre y de 8am a 6pm de octubre a abril, cuando la taquilla cierra a las 5pm. El mediodía, especialmente en verano, trae tanto el calor máximo como el mayor tráfico de autobuses turísticos.
   - q: ¿Tengo que quitarme los zapatos?
     a: Sí, caminar descalzo por las terrazas blancas de travertino es obligatorio para proteger la superficie mineral, así que lleva una bolsa para cargar tus zapatos y un traje de baño si planeas meterte en las piscinas.
 ---
@@ -46,6 +46,6 @@ De octubre a abril, el yacimiento abre de 8am a 6pm y la taquilla cierra a las 5
 
 ## Cómo visitarlo como un local
 
-Lleva puesto un traje de baño debajo de la ropa y carga una bolsa para guardar los zapatos: es obligatorio caminar descalzo sobre las terrazas de travertino para proteger la costra mineral, y el recorrido puede tomar entre 15 y 20 minutos sobre piedra caliza mojada y a veces resbaladiza. Como se trata de un sitio muy visitado y no de un descubrimiento poco conocido, el verdadero conocimiento local tiene que ver con el momento del día, no con el secreto: tanto los locales como los guías buscan la primera hora tras la apertura o las últimas dos horas de luz para esquivar la principal ola de autobuses turísticos.
+Lleva puesto un traje de baño debajo de la ropa y carga una bolsa para guardar los zapatos: es obligatorio caminar descalzo sobre las terrazas de travertino para proteger la costra mineral, y el recorrido puede tomar entre 15 y 20 minutos sobre piedra caliza mojada y a veces resbaladiza. Como se trata de un sitio muy visitado y no de un descubrimiento poco conocido, el verdadero conocimiento local tiene que ver con el momento del día, no con el secreto: tanto los locales como los guías buscan la primera hora tras la apertura, o las últimas dos horas de luz entre semana, para esquivar la principal ola de autobuses turísticos.
 
 Lleva efectivo en liras turcas para pequeños gastos extra, como el baño en la Piscina Antigua y la entrada al museo, aunque cada vez se acepta más el pago con tarjeta en las taquillas. Lleva agua y protección solar: hay poca sombra entre las terrazas y el teatro. El error más común de los visitantes es tratar Pamukkale como una parada fotográfica de 45 minutos y saltarse Hierápolis propiamente dicha; dedica tiempo de verdad a las ruinas, ya que el teatro, la necrópolis y el Plutonium son tan importantes como las propias terrazas.

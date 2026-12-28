@@ -31,6 +31,12 @@ place:
   lng: -101.25334370000002
   phone: +52 473 732 0314
   hoursOmitted: the listing shows weekday office hours; the church itself is open daily
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [7, 8, 20]
+    weekendQuiet: [7, 8, 20]
+    weekendBusy: [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    venueId: 'ven_6759364d4857796858775a5251344b30647733716256584a496843'
 tags:
   - "guanajuato"
   - "historic site"

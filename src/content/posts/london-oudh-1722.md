@@ -51,6 +51,12 @@ place:
     - 'Saturday: 12:00 – 2:30 PM, 5:30 – 9:30 PM'
     - 'Sunday: 12:00 – 5:00 PM'
   hoursSource: https://www.oudh1722.com/
+  busyness:
+    updated: '2026-12-28'
+    weekdayBusy: [18, 19, 20]
+    weekendQuiet: [12, 15, 16]
+    weekendBusy: [15, 18, 19, 20]
+    venueId: 'ven_41506a2d36754b736a595252676b6446734d57694137524a496843'
 ---
 
 Oxtail, sweet carrot and aged basmati rice went into the biryani at Oudh 1722 when Hot Dinners visited in May 2026. It's one of the dishes through which Aktar Islam interprets the Awadhi cooking of Lucknow at his first London restaurant, which opened on 1 May 2026.

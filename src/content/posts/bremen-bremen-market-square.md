@@ -36,6 +36,13 @@ place:
     - 'Friday: Open 24 hours'
     - 'Saturday: Open 24 hours'
     - 'Sunday: Open 24 hours'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [7, 8, 22]
+    weekdayBusy: [12, 13, 14, 15, 16, 17, 18]
+    weekendQuiet: [7, 8]
+    weekendBusy: [11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]
+    venueId: 'ven_673051577a445635534434526355736f41526f764752644a496843'
 tags:
   - bremen
   - local market
@@ -73,7 +80,7 @@ faq:
       is a few minutes south.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-19'
+updatedDate: '2026-12-28'
 ---
 ## Stone, gold and a knight with a sword
 
@@ -108,7 +115,7 @@ Locals use the square as a shortcut, so keep the paths toward Obernstraße and t
 - **The Spuckstein:** near the cathedral, a cobble marked with a cross. It marks where the poisoner Gesche Gottfried was executed in 1831. Some locals still spit on it. Don't confuse it with a lucky stone.
 - **The donkey's legs:** hold both legs with both hands for the full ritual. Expect a short queue on weekend afternoons.
 
-In practice the square is quietest early in the morning, before tour groups arrive from the Weser cruise boats and coaches. It's quiet again after dinner, when the floodlit façades are at their best.
+In practice the square is quietest early in the morning, before tour groups arrive from the Weser cruise boats and coaches. On weekdays it's quiet again after dinner, when the floodlit façades are at their best; on weekends it stays busy all evening.
 
 ## When the square fills with stalls
 

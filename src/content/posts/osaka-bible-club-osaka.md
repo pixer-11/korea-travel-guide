@@ -50,6 +50,13 @@ place:
     - 'Friday: 6:00 PM – 1:00 AM'
     - 'Saturday: 6:00 PM – 1:00 AM'
     - 'Sunday: 6:00 PM – 1:00 AM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [18, 19]
+    weekdayBusy: [22]
+    weekendQuiet: [18]
+    weekendBusy: [21, 22]
+    venueId: 'ven_384262785948786a784c50524147416e626b612d7655644a496843'
 ---
 
 Some of the craftspeople who built Bible Club in Portland, Oregon, came to work on its sister bar in Osaka. When the Osaka bar opened on 18 June 2018, most of its furnishings and equipment were American antiques dating from around 1910.

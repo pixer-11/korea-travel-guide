@@ -39,6 +39,13 @@ place:
     - 'Friday: 12:00 – 3:00 PM, 5:00 – 11:00 PM'
     - 'Saturday: 12:00 – 3:00 PM, 5:00 – 11:00 PM'
     - 'Sunday: 12:00 – 3:00 PM, 5:00 – 11:00 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [22]
+    weekdayBusy: [12, 13, 19]
+    weekendQuiet: [12, 13]
+    weekendBusy: [17, 18, 19, 20, 21, 22]
+    venueId: 'ven_30685f464656414432393952416a53445f5f6c2d3257764a496843'
 tags:
   - penang
   - new & trending
@@ -62,7 +69,7 @@ faq:
     a: The restaurant sits in the heart of George Town's heritage district, close to the Blue Mansion, Armenian Street, and the city's famous street art trail — good for an afternoon of sightseeing before dinner.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-29'
+updatedDate: '2026-12-28'
 ---
 
 ## Why Root House by Gēn stands out
@@ -93,6 +100,6 @@ Evenings are the natural time for a restaurant positioned around a considered di
 
 ## How to visit like a local
 
-Book ahead rather than walking in, as a recently opened, widely talked-about concept, Root House by Gēn is unlikely to have the kind of easy walk-in availability that older neighbourhood restaurants do, and reservations are the standard way Penang diners secure a table at buzzy new openings. Aim for a weekday evening if you want a calmer room; weekend dinner service at any new George Town opening tends to draw the heaviest local and visitor interest.
+Book ahead rather than walking in, as a recently opened, widely talked-about concept, Root House by Gēn is unlikely to have the kind of easy walk-in availability that older neighbourhood restaurants do, and reservations are the standard way Penang diners secure a table at buzzy new openings. Aim for a weekday evening after 8pm, or a weekend lunch, if you want a calmer room; weekend dinner service at any new George Town opening tends to draw the heaviest local and visitor interest.
 
 Card and mobile payments (DuitNow, e-wallets) are standard across Penang's restaurant scene, so don't assume you need cash on hand. Dress is likely smart-casual given the heritage-hotel setting, shorts and flip-flops that work fine at a hawker stall will feel out of place here. The most common mistake visitors make with new heritage-building restaurants is treating them as a five-minute photo stop; budget real time for the meal itself, and confirm opening hours and reservation policy directly with the restaurant before you go, since both can shift in the months after a launch.

@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: al-barsha-dubai-gold-souk
-srcHash: '47ff9324c184'
+srcHash: '64997964b1bf'
 title: 'Zoco del Oro de Dubái: Guía de viaje de Deira (4,4★)'
 description: 'El Zoco del Oro de Dubái se encuentra en el barrio de Al Ras, en Deira, en la orilla norte del Dubai Creek: es el histórico mercado cubierto con cientos de tiendas de oro tras un arco de madera tallada. 4,4★ (11.624 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: 'El Zoco del Oro de Dubái se encuentra en el barrio de Al Ras, en Deira, en la orilla norte del Dubai Creek: es el histórico mercado cubierto con cientos de tiendas de oro tras un arco de madera tallada. Conviene ir a primera hora de la tarde-noche, después de las 16:00 y antes de la avalancha posterior a la cena, cuando los callejones ya están iluminados pero aún no abarrotados. Recorrerlo y curiosear es gratis; solo se paga si se compra algo.'
+quickAnswer: 'El Zoco del Oro de Dubái se encuentra en el barrio de Al Ras, en Deira, en la orilla norte del Dubai Creek: es el histórico mercado cubierto con cientos de tiendas de oro tras un arco de madera tallada. Entre semana, conviene ir de 16:00 a 18:00, cuando los callejones ya están iluminados pero aún no abarrotados; los fines de semana el zoco se llena desde las 13:00. Recorrerlo y curiosear es gratis; solo se paga si se compra algo.'
 faq:
   - q: ¿Está el Zoco del Oro de Dubái realmente en Al Barsha?
     a: 'No: se encuentra físicamente en Al Ras, Deira, en el lado norte del Dubai Creek. Para llegar hay que dirigirse a Al Ras/Deira, no a Al Barsha.'
@@ -13,7 +13,7 @@ faq:
   - q: ¿Es gratis la entrada?
     a: Sí, recorrer el zoco y curiosear es gratuito; solo se gasta dinero si se decide comprar joyas o piedras preciosas.
   - q: ¿Cuándo hay menos gente?
-    a: El mercado está más concurrido por las noches, sobre todo los jueves y viernes. Conviene ir a última hora de la tarde, poco después de que las tiendas reabran, para disfrutar de una visita más tranquila.
+    a: El mercado está más concurrido por las noches, sobre todo los jueves y viernes. Conviene ir entre semana a última hora de la tarde, poco después de que las tiendas reabran, para disfrutar de una visita más tranquila.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
     a: Basta con calcular entre 45 minutos y una hora para un paseo general; hay que reservar más tiempo si se piensa comparar tiendas y negociar una compra.
 ---
@@ -54,7 +54,7 @@ Conviene reservar entre 45 minutos y una hora para un paseo completo, más tiemp
 
 El zoco alcanza su mayor concurrencia por la noche, cuando tanto turistas como compradores locales convergen en los callejones tras la puesta de sol.
 
-Dada la constancia con la que se llena, lo mejor es apuntar a la franja justo después de que las tiendas reabran a última hora de la tarde, antes de que llegue el pico nocturno. Las noches entre semana son más tranquilas que las de jueves y viernes, cuando los propios compradores de Dubái salen en masa.
+Dada la constancia con la que se llena, lo mejor es ir entre semana, justo después de que las tiendas reabran a última hora de la tarde y antes de que llegue el pico nocturno. Las noches entre semana son más tranquilas que las de jueves y viernes, cuando los propios compradores de Dubái salen en masa.
 
 El calor diurno también reduce la afluencia, pero conviene recordar que muchas tiendas cierran al mediodía y reabren más tarde, así que una visita muy temprana puede significar encontrarse con las puertas cerradas.
 

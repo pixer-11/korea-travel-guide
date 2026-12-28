@@ -42,6 +42,12 @@ place:
     - 'Friday: 9:30 AM – 5:30 PM'
     - 'Saturday: 9:30 AM – 5:30 PM'
     - 'Sunday: 9:30 AM – 5:30 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [15, 16]
+    weekdayBusy: [11]
+    weekendBusy: [10, 11, 12, 13]
+    venueId: 'ven_59645f42315130655a784752414552764a422d4c41656b4a496843'
 tags:
   - mtskheta
   - Jvari Monastery

@@ -43,6 +43,11 @@ place:
     - 'Friday: 10:30 AM – 7:30 PM'
     - 'Saturday: 10:30 AM – 7:30 PM'
     - 'Sunday: 10:30 AM – 7:30 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayBusy: [15]
+    weekendQuiet: [15, 16, 17]
+    venueId: 'ven_55616b324547434f2d75635249526d376f6f744164576a4a496843'
 tags:
   - ibiza
   - top attraction

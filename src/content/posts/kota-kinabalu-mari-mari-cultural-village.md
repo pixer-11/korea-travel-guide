@@ -44,6 +44,10 @@ place:
     - 'Friday: 10:00 AM – 1:00 PM, 2:00 – 5:00 PM'
     - 'Saturday: 10:00 AM – 1:00 PM, 2:00 – 5:00 PM'
     - 'Sunday: 10:00 AM – 1:00 PM, 2:00 – 5:00 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekendBusy: [10, 11, 12, 14, 15]
+    venueId: 'ven_734452573451524942364752497a4f706849725a397a424a496843'
 tags:
   - kota kinabalu
   - top attraction

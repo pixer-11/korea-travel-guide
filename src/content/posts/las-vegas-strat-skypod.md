@@ -35,6 +35,11 @@ place:
     - 'Friday: 10:00 AM – 1:00 AM'
     - 'Saturday: 10:00 AM – 1:00 AM'
     - 'Sunday: 10:00 AM – 1:00 AM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [10]
+    weekendBusy: [12, 13, 14]
+    venueId: 'ven_45417a6a526d73634d6d6952414979446672774e4f32714a496843'
 tags:
   - las vegas
   - top attraction

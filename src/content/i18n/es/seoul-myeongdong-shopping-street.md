@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: seoul-myeongdong-shopping-street
-srcHash: '06bf2dc0670e'
+srcHash: 'f4c1c830061b'
 title: 'Calle comercial de Myeongdong: guía de viaje de Seúl'
 description: Myeongdong es el mayor distrito de compras callejeras y comida callejera de Seúl, concentrado en una cuadrícula compacta a pocos minutos de las estaciones de Euljiro o Myeongdong.
-quickAnswer: Myeongdong es el mayor distrito de compras callejeras y comida callejera de Seúl, concentrado en una cuadrícula compacta a pocos minutos de las estaciones de metro de Euljiro o Myeongdong. Ve un día entre semana por la tarde o justo cuando abren los puestos a primera hora de la noche para comprar cosméticos y probar tteokbokki, hotteok y brochetas antes de que el gentío alcance su punto máximo tras la cena. Reserva de 2 a 3 horas, más si quieres una comida completa sentado o una escapada a la Catedral de Myeongdong.
+quickAnswer: Myeongdong es el mayor distrito de compras callejeras y comida callejera de Seúl, concentrado en una cuadrícula compacta a pocos minutos de las estaciones de metro de Euljiro o Myeongdong. La calle está más llena de 11:00 a 20:00, más o menos, todos los días, así que ve después de las 20:00 para comprar cosméticos y probar tteokbokki, hotteok y brochetas con más espacio. Reserva de 2 a 3 horas, más si quieres una comida completa sentado o una escapada a la Catedral de Myeongdong.
 faq:
   - q: ¿Cómo llego a la calle comercial de Myeongdong?
     a: Toma la Línea 4 hasta la estación de Myeongdong (Salida 6 u 8), o la Línea 2 hasta la estación de Euljiro 1(il)-ga (Salida 5 o 6). Ambas te dejan a pocos minutos a pie del principal callejón peatonal de compras.
   - q: ¿Cuánto cuesta visitarlo?
     a: Pasear por la calle es gratis. La comida callejera se vende en raciones pequeñas, fáciles de pagar en efectivo; los precios de cosméticos y ropa varían según la tienda, y muchos comercios ofrecen devolución de impuestos al momento para turistas.
   - q: ¿Cuál es el mejor momento para ir?
-    a: Las tardes entre semana (aproximadamente de 14:00 a 17:00) son más tranquilas para curiosear. Para la comida callejera con colas más cortas, procura ir a primera hora de la noche, entre las 17:00 y las 18:00, justo cuando abren los carritos, antes de que el gentío del viernes y sábado por la noche alcance su punto máximo.
+    a: La calle está más llena de 11:00 a 20:00, más o menos, tanto entre semana como en fin de semana. Para curiosear con más espacio y hacer menos cola en los carritos de comida, ve después de las 20:00.
   - q: ¿Cuánto tiempo debería quedarme aquí?
     a: De dos a tres horas cubren un buen recorrido de compras y comida callejera; añade de 20 a 30 minutos si quieres caminar hasta la cercana Catedral de Myeongdong.
   - q: ¿Qué más hay cerca?
@@ -43,12 +43,12 @@ A pocos minutos a pie hacia el sur se llega a la **Catedral de Myeongdong**, la 
 
 ## Cuándo ir
 
-Myeongdong está más concurrido a primera hora de la noche y durante la noche, especialmente los viernes y sábados, cuando tanto los compradores como el gentío de comida callejera alcanzan su punto máximo a la vez. Para una visita más tranquila, procura ir un **día entre semana por la tarde** (aproximadamente de 14:00 a 17:00), después del ajetreo del almuerzo y antes del repunte nocturno.
+Myeongdong está más concurrido desde última hora de la mañana hasta las 20:00, más o menos, tanto entre semana como en fin de semana. Para una visita más tranquila, ve **después de las 20:00**, cuando la gente empieza a marcharse.
 
-Los puestos callejeros suelen empezar a instalarse a última hora de la tarde y siguen hasta la noche, así que si buscas específicamente el Myeongdong de los carritos de comida, la primera hora de la noche (entre las 17:00 y las 18:00) da con el punto justo: los puestos ya están abiertos pero las colas todavía son cortas. Las noches de invierno añaden luces y un atractivo propio del frío para el hotteok y las brochetas; en verano los puestos siguen funcionando mucho después de anochecer.
+Los puestos callejeros suelen empezar a instalarse a última hora de la tarde y siguen hasta la noche, así que a esa hora los carritos de comida continúan abiertos. Las noches de invierno añaden luces y un atractivo propio del frío para el hotteok y las brochetas; en verano los puestos siguen funcionando mucho después de anochecer.
 
 ## Cómo visitarlo como un local
 
 Trata Myeongdong como una ruta de picoteo ágil en lugar de una comida sentada: pide uno o dos productos por puesto, come de pie en los pequeños mostradores disponibles y sigue avanzando; así es como realmente fluye la calle, y quedarse mucho tiempo en un solo puesto durante las horas punta llama la atención. La forma de pago varía según el vendedor: muchos puestos callejeros priorizan el efectivo pero cada vez aceptan más tarjeta o pago móvil (Naver Pay, Kakao Pay), así que lleva algunos billetes pequeños de won como respaldo en lugar de depender solo de las tarjetas.
 
-No se espera propina en ningún lugar de Corea, y aquí tampoco. En las tiendas de cosméticos, curiosear sin comprar es totalmente normal y el personal no te presionará, pero si compras, pregunta por el descuento para turistas o el mostrador de devolución del IVA, ya que muchas tiendas lo tramitan al momento con tu pasaporte. El error más común de los visitantes es llegar un viernes o sábado por la noche esperando moverse con facilidad: los callejones realmente se saturan en esos momentos, así que si evitar las multitudes te importa más que la energía nocturna, adelanta tu visita a horas más tempranas del día o entre semana.
+No se espera propina en ningún lugar de Corea, y aquí tampoco. En las tiendas de cosméticos, curiosear sin comprar es totalmente normal y el personal no te presionará, pero si compras, pregunta por el descuento para turistas o el mostrador de devolución del IVA, ya que muchas tiendas lo tramitan al momento con tu pasaporte. El error más común de los visitantes es llegar a última hora de la tarde o a primera de la noche esperando moverse con facilidad: los callejones realmente se saturan en esos momentos, así que si te importa evitar las multitudes, ve después de las 20:00.

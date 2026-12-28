@@ -1,6 +1,6 @@
 ---
 title: 'Alcazaba: Malaga Travel Guide'
-description: Go right at opening (usually 9am) or in the last hour before closing to dodge the cruise-ship crowds. The Alcazaba is Málaga's best-preserved Moorish fortress, perched over C/ Alcazabilla with sea views, horseshoe arches, and terraced gardens dripping with bougainvillea.
+description: Go right at opening (usually 9am), or in the last hour on a weekday, to dodge the cruise-ship crowds. The Alcazaba is Málaga's best-preserved Moorish fortress, perched over C/ Alcazabilla with sea views, horseshoe arches, and terraced gardens dripping with bougainvillea.
 country: Spain
 region: Malaga
 category: attraction
@@ -36,15 +36,22 @@ place:
     - 'Friday: 9:00 AM – 6:00 PM'
     - 'Saturday: 9:00 AM – 6:00 PM'
     - 'Sunday: 9:00 AM – 6:00 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [9]
+    weekdayBusy: [13]
+    weekendQuiet: [9, 10]
+    weekendBusy: [12, 13, 14, 15, 16, 17]
+    venueId: 'ven_51596164753276344b375a5230676333724f6f374b53784a496843'
 tags:
   - malaga
   - top attraction
-quickAnswer: Go right at opening (usually 9am) or in the last hour before closing to dodge the cruise-ship crowds. The Alcazaba is Málaga's best-preserved Moorish fortress, perched over C/ Alcazabilla with sea views, horseshoe arches, and terraced gardens dripping with bougainvillea. Budget 60-90 minutes, wear grippy shoes for the worn stone ramps, and combine it with the Roman theatre at its foot and the Gibralfaro castle above.
+quickAnswer: Go right at opening (usually 9am), or in the last hour on a weekday, to dodge the cruise-ship crowds. The Alcazaba is Málaga's best-preserved Moorish fortress, perched over C/ Alcazabilla with sea views, horseshoe arches, and terraced gardens dripping with bougainvillea. Budget 60-90 minutes, wear grippy shoes for the worn stone ramps, and combine it with the Roman theatre at its foot and the Gibralfaro castle above.
 faq:
   - q: How long should I spend at the Alcazaba?
     a: Plan on 60-90 minutes to walk the full circuit of courtyards, gardens, and upper terraces; less if you're only after the view and main photo spots.
   - q: What's the quietest time to visit?
-    a: Right at opening (typically 9am) or in the final hour before closing, since it's a very popular, heavily visited site that fills up with tour and cruise groups by mid-morning.
+    a: Right at opening (typically 9am) or, on a weekday, in the final hour before closing, since it's a very popular, heavily visited site that fills up with tour and cruise groups by mid-morning.
   - q: How do I get to the Alcazaba?
     a: It's on C/ Alcazabilla, 2, in central Málaga, a 5-minute walk from the Cathedral and right next to the Roman theatre — an easy walk from most old-town hotels, or a short taxi from the train station or cruise port.
   - q: Should I visit the Alcazaba and Gibralfaro castle together?
@@ -53,7 +60,7 @@ faq:
     a: It's manageable but not flat. Expect ramps and shallow steps rather than a single staircase, and wear shoes with good grip since the old stone can be slick, especially after rain.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-16'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
@@ -76,7 +83,7 @@ Look for the ticket booth near the theatre; the climb itself is a series of ramp
 
 ## When to go
 
-Because this is a very popular, heavily trafficked sight, timing your visit matters more than almost anything else. Arrive at opening, usually around 9am, before tour groups and cruise excursions fill the ramps, or come in the final hour before closing when the light turns gold on the walls and the crowds have thinned. Midday in July and August is brutal, there's little shade on the upper paths, so if you're visiting in summer, mornings are non-negotiable. Spring and autumn afternoons are more forgiving.
+Because this is a very popular, heavily trafficked sight, timing your visit matters more than almost anything else. Arrive at opening, usually around 9am, before tour groups and cruise excursions fill the ramps, or come on a weekday in the final hour before closing, when the light turns gold on the walls and the crowds have thinned. Midday in July and August is brutal, there's little shade on the upper paths, so if you're visiting in summer, mornings are non-negotiable. Spring and autumn afternoons are more forgiving.
 
 ## Pairing it with the rest of the hill
 

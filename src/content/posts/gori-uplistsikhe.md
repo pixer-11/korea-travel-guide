@@ -37,6 +37,13 @@ place:
     - "Friday: 10:00 AM – 7:00 PM"
     - "Saturday: 10:00 AM – 7:00 PM"
     - "Sunday: 10:00 AM – 7:00 PM"
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [10, 11, 18]
+    weekdayBusy: [13, 14, 15]
+    weekendQuiet: [10, 18]
+    weekendBusy: [13, 14, 15, 16]
+    venueId: 'ven_5565634b71655f776e575f5241455262694754396d63494a496843'
 tags:
   - "gori"
   - "Uplistsikhe"

@@ -30,6 +30,13 @@ place:
   lng: -3.1768498999999997
   phone: +44 300 111 2333
   hoursOmitted: Closes at 5pm, or 4pm in winter; closed on Mondays except bank holidays (museum.wales).
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [17]
+    weekdayBusy: [12, 13]
+    weekendQuiet: [17]
+    weekendBusy: [11, 12, 13, 14, 15, 16]
+    venueId: 'ven_4178494c553971716d726a52676b6263734c7a693433794a496843'
 tags:
   - "cardiff"
   - "museum"

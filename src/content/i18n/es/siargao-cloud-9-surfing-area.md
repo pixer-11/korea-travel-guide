@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: siargao-cloud-9-surfing-area
-srcHash: '7b544e1d9270'
+srcHash: '803e3322b124'
 title: 'Zona de surf Cloud 9: guía de viaje de Siargao'
 description: Cloud 9 es el break de arrecife más emblemático de Siargao, a las afueras de General Luna, célebre por sus tubos huecos y su icónico paseo de madera que se adentra en el Pacífico.
-quickAnswer: Cloud 9 es el break de arrecife más emblemático de Siargao, a las afueras de General Luna, célebre por sus tubos huecos y su icónico paseo de madera que se adentra en el Pacífico. Quienes no practican surf suelen ir a ver el amanecer y el atardecer desde la torre mirador, mientras que los surfistas de cualquier nivel pueden alquilar tablas o reservar un instructor allí mismo, en la playa. Es un lugar muy conocido y concurrido, así que conviene ir a primera hora de la mañana (antes de las 8 a. m.) o al final de la tarde para disfrutarlo en su mejor momento.
+quickAnswer: Cloud 9 es el break de arrecife más emblemático de Siargao, a las afueras de General Luna, célebre por sus tubos huecos y su icónico paseo de madera que se adentra en el Pacífico. Quienes no practican surf suelen ir a ver el amanecer y el atardecer desde la torre mirador, mientras que los surfistas de cualquier nivel pueden alquilar tablas o reservar un instructor allí mismo, en la playa. Es un lugar muy conocido y concurrido, así que conviene ir a primera hora de la mañana (antes de las 8 a. m.) para disfrutarlo en su mejor momento.
 faq:
   - q: ¿Cómo llego a Cloud 9 desde el aeropuerto?
     a: Vuela hasta el aeropuerto de Sayak (IAO) y luego toma una van, un triciclo o un habal-habal para un trayecto de unos 40 a 50 minutos hasta General Luna. Desde allí, Cloud 9 queda a otros 10-15 minutos en triciclo o a unos 20 minutos en bicicleta hasta el paseo de madera.
@@ -46,11 +46,11 @@ Al pie de la torre se agrupan pequeños cafés y puestos de jugos, ideales para 
 
 La temporada de surf en Siargao va, aproximadamente, de agosto a noviembre, cuando el oleaje constante del sureste produce las olas más grandes y confiables en Cloud 9. Esta es la temporada alta para surfistas experimentados, pero también la de mayor afluencia, tanto en el agua como en el paseo de madera. De marzo a junio las condiciones son más suaves y las olas más pequeñas, ideales para principiantes o para quienes prefieren un remado menos exigente.
 
-Sin importar la temporada, el amanecer y el atardecer son, según locales y visitantes habituales, los dos momentos en que la luz y el ambiente se lucen más: la torre se recorta contra el cielo y el agua se vuelve cristalina con la luz baja, justo cuando circulan menos botes y grupos turísticos.
+Sin importar la temporada, el amanecer y el atardecer son, según locales y visitantes habituales, los dos momentos en que la luz y el ambiente se lucen más: la torre se recorta contra el cielo y el agua se vuelve cristalina con la luz baja. De los dos, el amanecer es el más tranquilo.
 
 ## Cómo visitarlo como un local
 
-Como Cloud 9 es un lugar muy conocido que atrae un flujo constante de visitantes durante todo el año, no hay que esperar encontrar la ola vacía: la clave está en elegir bien el horario, no en buscar secretos. Conviene llegar antes de las 8 a. m. si se quiere disfrutar de un paseo más tranquilo y una ola menos concurrida; el final de la tarde, antes de la puesta de sol, es la segunda mejor opción.
+Como Cloud 9 es un lugar muy conocido que atrae un flujo constante de visitantes durante todo el año, no hay que esperar encontrar la ola vacía: la clave está en elegir bien el horario, no en buscar secretos. Conviene llegar antes de las 8 a. m. si se quiere disfrutar de un paseo más tranquilo y una ola menos concurrida; la tarde, hasta la puesta de sol, es el momento más concurrido del día.
 
 El alquiler de equipo y las clases casi siempre se pagan en efectivo (pesos filipinos), y una propina para el instructor se agradece, aunque no es obligatoria; conviene acordar el precio antes de salir a remar, no después.
 

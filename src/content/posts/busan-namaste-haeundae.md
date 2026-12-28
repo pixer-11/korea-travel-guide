@@ -44,40 +44,29 @@ place:
     - 'Friday: 11:00 AM – 11:50 PM'
     - 'Saturday: 11:00 AM – 11:50 PM'
     - 'Sunday: 11:00 AM – 11:50 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [11, 14, 15, 16]
+    weekdayBusy: [19, 20]
+    weekendBusy: [17, 18, 19, 20, 21]
+    venueId: 'ven_5543412d4d67495f736733525544614e79564d645252774a496843'
 tags:
   - busan
   - local restaurant
-quickAnswer: >-
-  Namaste Haeundae is an Indian and Nepali restaurant tucked a few minutes' walk
-  inland from Haeundae Beach, popular for tandoori dishes, curries, and fresh
-  naan at moderate prices (4.8 rating from over 3,200 reviews). Go for lunch or
-  an early dinner (before 6:30pm) to avoid the wait, and pair a visit with a
-  stroll along Haeundae Beach or the nearby Dalmaji-gil coastal road.
+quickAnswer: Namaste Haeundae is an Indian and Nepali restaurant tucked a few minutes' walk inland from Haeundae Beach, popular for tandoori dishes, curries, and fresh naan at moderate prices (4.8 rating from over 3,200 reviews). Go for lunch, or for an early dinner (before 6:30pm) on a weekday, to avoid the wait, and pair a visit with a stroll along Haeundae Beach or the nearby Dalmaji-gil coastal road.
 faq:
   - q: How do I get to Namaste Haeundae without a car?
-    a: >-
-      Take Busan Metro Line 2 to Haeundae Station, exit 5, then walk about 10–15
-      minutes toward the beachfront lanes where the restaurant is located.
+    a: Take Busan Metro Line 2 to Haeundae Station, exit 5, then walk about 10–15 minutes toward the beachfront lanes where the restaurant is located.
   - q: Is it expensive?
-    a: >-
-      It's mid-range for Busan — priced above casual street food but below
-      upscale dining, with dishes generally meant for sharing between two or
-      more people.
+    a: It's mid-range for Busan — priced above casual street food but below upscale dining, with dishes generally meant for sharing between two or more people.
   - q: What should I order first?
-    a: >-
-      Butter chicken or chicken tikka masala with garlic naan is a common
-      starting combo, and saag paneer is a solid vegetarian pick.
+    a: Butter chicken or chicken tikka masala with garlic naan is a common starting combo, and saag paneer is a solid vegetarian pick.
   - q: What's the best time to avoid a wait?
-    a: >-
-      Early lunch (around noon) or dinner before 6:30pm tends to be quieter than
-      peak evening hours, especially in the busy summer months.
+    a: Lunch, or a weekday dinner before 6:30pm, tends to be quieter than peak evening hours, especially in the busy summer months. On weekends the evening rush starts around 5pm.
   - q: What else can I do nearby?
-    a: >-
-      Haeundae Beach, the Haeundae Traditional Market, SEA LIFE Busan Aquarium,
-      and the Dalmaji-gil coastal road are all within easy walking or short taxi
-      distance.
+    a: Haeundae Beach, the Haeundae Traditional Market, SEA LIFE Busan Aquarium, and the Dalmaji-gil coastal road are all within easy walking or short taxi distance.
 aiGenerated: true
-updatedDate: '2026-11-29'
+updatedDate: '2026-12-28'
 ---
 ## Why go
 
@@ -97,7 +86,7 @@ Portions are generally sized for sharing, so a table of two or three ordering a 
 
 ## When to go
 
-Haeundae is at its busiest from late morning through evening in summer (July–August), when beach crowds spill into the surrounding streets looking for food. Shoulder-season visits, spring (April–May) or autumn (September–October), mean shorter waits and more comfortable outdoor walking between the beach and the restaurant. Within a single day, lunch (roughly 12–2pm) or an early dinner before 6:30pm tends to be calmer than peak dinner hours, when the small dining room can fill up quickly given its popularity and limited seating.
+Haeundae is at its busiest from late morning through evening in summer (July–August), when beach crowds spill into the surrounding streets looking for food. Shoulder-season visits, spring (April–May) or autumn (September–October), mean shorter waits and more comfortable outdoor walking between the beach and the restaurant. Within a single day, lunch (roughly 12–2pm) or, on weekdays, an early dinner before 6:30pm tends to be calmer than peak dinner hours, when the small dining room can fill up quickly given its popularity and limited seating.
 
 ## Nearby things to pair with your meal
 
@@ -107,6 +96,6 @@ If you're extending your day, the Busan X the Sky observation deck and the Dongb
 
 ## How to visit like a local
 
-Because this restaurant draws a loyal crowd rather than only passing tourists, expect it to be genuinely busy at peak meal times, arriving slightly off-hour (early lunch or dinner before 6:30pm) is the simplest way to avoid a queue rather than assuming it'll be quiet. Card and mobile payment are standard across Busan restaurants, including here, so don't worry about carrying large amounts of cash, though it's wise to have some on hand as backup.
+Because this restaurant draws a loyal crowd rather than only passing tourists, expect it to be genuinely busy at peak meal times, arriving slightly off-hour (lunch, or a weekday dinner before 6:30pm) is the simplest way to avoid a queue rather than assuming it'll be quiet. Card and mobile payment are standard across Busan restaurants, including here, so don't worry about carrying large amounts of cash, though it's wise to have some on hand as backup.
 
 Tipping is not expected or practiced in South Korea, so skip it. If the small dining room is full, consider takeout or delivery, both of which are common for this kind of spot in Haeundae. A common visitor mistake is treating this as a five-minute stop between beach activities, dishes are cooked to order, so build in real time rather than rushing.

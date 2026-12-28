@@ -1,10 +1,6 @@
 ---
 title: 'Basilica of Notre Dame of Fourvière: Lyon Travel Guide'
-description: >-
-  Perched above Lyon's Old Town, the Basilica of Notre-Dame de Fourvière is a
-  free-to-enter, richly decorated 19th-century church best visited early morning
-  (before 10am) or at sunset to avoid the tour-bus crush and catch the light
-  over the city and the Alps.
+description: Perched above Lyon's Old Town, the Basilica of Notre-Dame de Fourvière is a free-to-enter, richly decorated 19th-century church best visited early in the morning (before 10am), or at sunset on a weekday, to avoid the tour-bus crush and catch the light over the city and the Alps.
 country: France
 region: Lyon
 category: attraction
@@ -43,24 +39,30 @@ place:
     - 'Saturday: 7:00 AM – 8:00 PM'
     - 'Sunday: 7:00 AM – 9:00 PM'
   hoursSource: https://www.fourviere.org/fr/horaires/
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [7, 8, 9]
+    weekendQuiet: [7, 8, 9, 20]
+    weekendBusy: [11, 12, 13, 14, 15, 16, 17, 18]
+    venueId: 'ven_3035474d6e33476e35594b52634539726e6164784a314b4a496843'
 tags:
   - lyon
   - top attraction
-quickAnswer: Perched above Lyon's Old Town, the Basilica of Notre-Dame de Fourvière is a free-to-enter, richly decorated 19th-century church best visited early morning (before 10am) or at sunset to avoid the tour-bus crush and catch the light over the city and the Alps. Take the funicular ("Ficelle") from Vieux Lyon métro station up to Fourvière stop. It's a two-minute ride and saves you a steep climb. Budget 45–60 minutes for the interior and terrace, more if you add the small museum of sacred art or the Roman theatres next door.
+quickAnswer: Perched above Lyon's Old Town, the Basilica of Notre-Dame de Fourvière is a free-to-enter, richly decorated 19th-century church best visited early in the morning (before 10am), or at sunset on a weekday, to avoid the tour-bus crush and catch the light over the city and the Alps. Take the funicular ("Ficelle") from Vieux Lyon métro station up to Fourvière stop. It's a two-minute ride and saves you a steep climb. Budget 45–60 minutes for the interior and terrace, more if you add the small museum of sacred art or the Roman theatres next door.
 faq:
   - q: How do I get to the Basilica of Fourvière from central Lyon?
     a: Take the métro to Vieux Lyon (Line D), then ride the funicular ('la Ficelle') up to the Fourvière stop, about a two-minute climb. A standard TCL transit ticket covers the funicular.
   - q: Is it free to enter the basilica?
     a: Yes, entry to the basilica's nave and crypt is free. The attached Musée d'Art Sacré may charge a small admission. Check current pricing before you go, as it can change.
   - q: When is the best time to visit to avoid crowds?
-    a: Go in the morning before 10am or in the hour before sunset. The crypt is only open from 8:30am to 6:30pm, so a sunset visit in summer will miss it. Midday and early afternoon draw the heaviest tour-bus traffic, especially in summer.
+    a: Go in the morning before 10am, or on a weekday in the hour before sunset. The crypt is only open from 8:30am to 6:30pm, so a sunset visit in summer will miss it. Midday and early afternoon draw the heaviest tour-bus traffic, especially in summer.
   - q: How long should I plan to spend there?
     a: Budget 45–60 minutes for the basilica and terrace view alone. Add another 1–2 hours if you want to include the art museum and the nearby Roman theatres.
   - q: What else is nearby worth seeing?
     a: The Théâtres Romains de Fourvière (Roman amphitheater ruins) are a short walk downhill, and Vieux Lyon's Renaissance streets are easily reached back down via the funicular or the stairways.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
@@ -83,7 +85,7 @@ Just downhill are the Roman theatres (Théâtres Romains de Fourvière), Lyon's 
 
 ## When to go
 
-This is one of Lyon's most-visited sites, and it shows. Tour groups and coach parties cluster around midday and early afternoon, especially in summer. Arriving early in the morning, or coming up for the last light before sunset, gives you a noticeably calmer basilica and a terrace you can actually enjoy without jostling for a spot at the railing. The basilica opens at 7am and closes at 8pm, or 9pm on Sundays, and the crypt keeps shorter hours, from 8:30am to 6:30pm. Evenings are also when the exterior lighting comes on, worth a separate trip down in Vieux Lyon to look back up at the illuminated towers.
+This is one of Lyon's most-visited sites, and it shows. Tour groups and coach parties cluster around midday and early afternoon, especially in summer. Arriving early in the morning, or coming up on a weekday for the last light before sunset, gives you a noticeably calmer basilica and a terrace you can actually enjoy without jostling for a spot at the railing. The basilica opens at 7am and closes at 8pm, or 9pm on Sundays, and the crypt keeps shorter hours, from 8:30am to 6:30pm. Evenings are also when the exterior lighting comes on, worth a separate trip down in Vieux Lyon to look back up at the illuminated towers.
 
 ## How to visit like a local
 

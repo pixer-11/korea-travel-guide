@@ -36,6 +36,12 @@ place:
     - 'Friday: 8:00 AM – 10:00 PM'
     - 'Saturday: 8:00 AM – 10:00 PM'
     - 'Sunday: 10:00 AM – 8:00 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [8, 9, 10]
+    weekendQuiet: [8, 9, 10, 19, 20]
+    weekendBusy: [12, 13, 14, 15, 16, 17, 18, 19]
+    venueId: 'ven_6b794f5a4c5079446c51465263306e5864714d496b566c4a496843'
 tags:
   - nuremberg
   - local market

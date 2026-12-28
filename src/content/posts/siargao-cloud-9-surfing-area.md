@@ -36,16 +36,17 @@ place:
     - 'Friday: Open 24 hours'
     - 'Saturday: Open 24 hours'
     - 'Sunday: Open 24 hours'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [21, 22]
+    weekdayBusy: [14, 15, 16, 17]
+    weekendQuiet: [20, 21, 22]
+    weekendBusy: [10, 11, 12, 13, 14, 15, 16, 17, 18]
+    venueId: 'ven_49397546486c616d563979524d44424a307558394d61504a496843'
 tags:
   - siargao
   - top attraction
-quickAnswer: >-
-  Cloud 9 is Siargao's signature reef break, just outside General Luna, famous
-  for its hollow barrels and the iconic wooden boardwalk jutting into the
-  Pacific. Non-surfers come for sunrise and sunset from the viewing tower, while
-  surfers of every level can rent boards or book an instructor right on the
-  beach. It's well-known and busy, so aim for early morning (before 8am) or late
-  afternoon to see it at its best.
+quickAnswer: Cloud 9 is Siargao's signature reef break, just outside General Luna, famous for its hollow barrels and the iconic wooden boardwalk jutting into the Pacific. Non-surfers come for sunrise and sunset from the viewing tower, while surfers of every level can rent boards or book an instructor right on the beach. It's well-known and busy, so aim for early morning (before 8am) to see it at its best.
 faq:
   - q: How do I get to Cloud 9 from the airport?
     a: Fly into Sayak Airport (IAO), then take a van, tricycle, or habal-habal about 40–50 minutes to General Luna. From there it's a further 10–15 minutes by tricycle or a 20-minute bike ride to the Cloud 9 boardwalk.
@@ -58,7 +59,7 @@ faq:
   - q: Do I need to book a surf lesson in advance?
     a: Not usually. Equipment rental stalls and instructors are available right at the beach access near the boardwalk, and lessons are typically arranged and paid for in cash on the spot.
 aiGenerated: true
-updatedDate: '2026-11-19'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
@@ -83,10 +84,10 @@ Beginners aren't shut out, though, several surf schools and equipment-rental sta
 
 Siargao's surf season runs roughly August through November, when consistent southeast swells produce the biggest, most reliable waves at Cloud 9. This is peak season for experienced surfers and also the busiest stretch for crowds in the water and on the boardwalk. Calmer, smaller conditions from March to June suit beginners and anyone who just wants an easier paddle.
 
-Regardless of season, sunrise and sunset are the two times locals and repeat visitors say the light and atmosphere are best, the tower silhouettes against the sky and the water turns glassy in the low light, which is also when the fewest boats and tour groups are around.
+Regardless of season, sunrise and sunset are the two times locals and repeat visitors say the light and atmosphere are best: the tower silhouettes against the sky and the water turns glassy in the low light. Of the two, sunrise is the calmer.
 
 ## How to visit like a local
 
-Since Cloud 9 is well-known and draws a steady stream of visitors year-round, don't expect an empty lineup. The smart move is timing, not secrecy. Arrive before 8am if you want a quieter turn on the boardwalk and a less crowded wave; late afternoon before sunset is the second-best window. Surf rentals and lessons are almost always paid in cash (Philippine pesos), and small tips for instructors are appreciated but not obligatory. Agree on a rate before you paddle out rather than after.
+Since Cloud 9 is well-known and draws a steady stream of visitors year-round, don't expect an empty lineup. The smart move is timing, not secrecy. Arrive before 8am if you want a quieter turn on the boardwalk and a less crowded wave; the afternoon up to sunset is the busiest part of the day. Surf rentals and lessons are almost always paid in cash (Philippine pesos), and small tips for instructors are appreciated but not obligatory. Agree on a rate before you paddle out rather than after.
 
 If you're new to surfing, resist the urge to jump straight into the main break: it's shallow reef, not sand, and injuries happen when visitors overestimate their level. Instead, ask a local instructor to point you toward a mellower peak nearby. Wear reef shoes or at least check tide charts, since low tide exposes coral close to the surface. And when you're just there to watch, buy a drink from one of the small stalls rather than only using the tower as a photo backdrop. It's a small courtesy that keeps the local economy around the break ticking over.

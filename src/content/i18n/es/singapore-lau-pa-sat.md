@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore-lau-pa-sat
-srcHash: '77c9ea850aad'
+srcHash: '21edd0269ab4'
 title: 'Lau Pa Sat: dónde comer en Singapur'
 description: Lau Pa Sat es el mercado victoriano octogonal de hierro fundido en 18 Raffles Quay, en el CBD, a cinco minutos a pie de la estación MRT Raffles Place (salidas G o H) o Downtown.
 quickAnswer: Lau Pa Sat es el mercado victoriano octogonal de hierro fundido en 18 Raffles Quay, en el CBD, a cinco minutos a pie de la estación MRT Raffles Place (salidas G o H) o de la estación MRT Downtown (salida A). Ve a almorzar entre semana antes del mediodía para evitar a la multitud de oficinistas, o ven a disfrutar de Satay Street en Boon Tat Street a partir de las 7pm entre semana o de las 3pm los fines de semana. Ten en cuenta que la mayoría de los puestos aceptan efectivo o PayNow/código QR móvil, y calcula entre 45 y 75 minutos para comer con calma.
@@ -40,7 +40,7 @@ Si vienes desde Marina Bay Sands o el paseo marítimo, es una agradable caminata
 
 ## Cuándo ir
 
-El almuerzo aquí, aproximadamente de 11:30am a 2pm entre semana, es la hora de mayor aglomeración. Los oficinistas se vuelcan desde las torres circundantes y los puestos agotan sus platos populares rápidamente. Si quieres sentarte sin dar vueltas buscando mesa, intenta llegar antes de las 11:30am o después de las 2pm. La cena es más tranquila dentro del salón, mientras que Satay Street abre de 7pm a 3am entre semana y de 3pm a 3am los fines de semana, cuando se mezclan turistas, locales y gente que sale de la oficina a tomar algo.
+El almuerzo aquí, aproximadamente de 11:30am a 2pm entre semana, es la hora de mayor aglomeración. Los oficinistas se vuelcan desde las torres circundantes y los puestos agotan sus platos populares rápidamente. Si quieres sentarte sin dar vueltas buscando mesa, intenta llegar antes de las 11:30am o después de las 2pm. El salón vuelve a llenarse a partir de las 6pm. Satay Street abre de 7pm a 3am entre semana y de 3pm a 3am los fines de semana, cuando se mezclan turistas, locales y gente que sale de la oficina a tomar algo.
 
 ## Cómo visitarlo como un local
 

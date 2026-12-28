@@ -37,6 +37,12 @@ place:
     - "Friday: 10:00 AM – 4:00 PM"
     - "Saturday: 10:00 AM – 4:00 PM"
     - "Sunday: Closed"
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [10]
+    weekendQuiet: [10, 13, 14, 15]
+    weekendBusy: [12, 13, 14]
+    venueId: 'ven_3470542d5a63627a627a4d52676b6263416234453953554a496843'
 tags:
   - "cardiff"
   - "hidden gem"

@@ -43,43 +43,31 @@ place:
     - 'Friday: Open 24 hours'
     - 'Saturday: Open 24 hours'
     - 'Sunday: Open 24 hours'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [7, 8]
+    weekdayBusy: [12, 13, 14, 15, 16, 17]
+    weekendQuiet: [7, 8, 22]
+    weekendBusy: [11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+    venueId: 'ven_305333576e6c64314453555263456d502d4b54796832774a496843'
 tags:
   - rothenburg ob der tauber
   - historic site
-quickAnswer: >-
-  Plönlein is the forked street corner in Rothenburg ob der Tauber's old town,
-  where a narrow yellow half-timbered house sits between two lanes, one climbing
-  to the Siebersturm and one dropping to the Kobolzeller Tor. It's a public
-  street with no gate, so you can visit at any hour. Come early in the morning
-  or in the evening to get a photo without the midday tour groups.
+quickAnswer: Plönlein is the forked street corner in Rothenburg ob der Tauber's old town, where a narrow yellow half-timbered house sits between two lanes, one climbing to the Siebersturm and one dropping to the Kobolzeller Tor. It's a public street with no gate, so you can visit at any hour. Come early in the morning, or in the evening on a weekday, to get a photo without the midday tour groups.
 faq:
   - q: How do I get to Plönlein from the Marktplatz?
-    a: >-
-      Walk south along Obere Schmiedgasse into Untere Schmiedgasse. It takes
-      about five minutes, all downhill and on cobbles. Plönlein is the fork at
-      the bottom of the street.
+    a: Walk south along Obere Schmiedgasse into Untere Schmiedgasse. It takes about five minutes, all downhill and on cobbles. Plönlein is the fork at the bottom of the street.
   - q: Is Plönlein open at night?
-    a: >-
-      Yes. It's a public street with no gate, so you can come at any hour. Early
-      morning and evening are the calmest times for photos, because the coach
-      groups come through from mid-morning.
+    a: Yes. It's a public street with no gate, so you can come at any hour. Early morning and weekday evenings are the calmest times for photos, because the coach groups come through from mid-morning. On weekends the lane stays busy until about 10pm.
   - q: How long should I spend at Plönlein?
-    a: >-
-      About 15–20 minutes for photos. Allow an hour if you also walk through the
-      Siebersturm to the Kobolzeller Tor and the Spitaltor.
+    a: About 15–20 minutes for photos. Allow an hour if you also walk through the Siebersturm to the Kobolzeller Tor and the Spitaltor.
   - q: What is the yellow house at Plönlein?
-    a: >-
-      It's a narrow half-timbered house standing in the wedge where the street
-      splits. The upper lane goes to the Siebersturm and the lower one,
-      Kobolzeller Steige, goes down to the Kobolzeller Tor.
+    a: It's a narrow half-timbered house standing in the wedge where the street splits. The upper lane goes to the Siebersturm and the lower one, Kobolzeller Steige, goes down to the Kobolzeller Tor.
   - q: What is near Plönlein?
-    a: >-
-      The Siebersturm, the Kobolzeller Tor, the Spitaltor with its walkable town
-      walls, and the Marktplatz with the Rathaus. All of them are within a few
-      minutes' walk.
+    a: The Siebersturm, the Kobolzeller Tor, the Spitaltor with its walkable town walls, and the Marktplatz with the Rathaus. All of them are within a few minutes' walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-12'
+updatedDate: '2026-12-28'
 ---
 
 ## Where the lane splits in two
@@ -100,7 +88,7 @@ Look out for the occasional delivery van or resident's car in the lanes. They're
 
 ## Getting the shot without a crowd in it
 
-Plönlein is very popular. Tour coaches drop groups at the Marktplatz from mid-morning, and many of those groups walk straight here. Arriving early usually beats them. After the day-trippers leave, the evening is calmer too, and the lamps come on along the façades.
+Plönlein is very popular. Tour coaches drop groups at the Marktplatz from mid-morning, and many of those groups walk straight here. Arriving early usually beats them. On weekdays the evening is calmer too, once the day-trippers leave and the lamps come on along the façades.
 
 Some tips:
 

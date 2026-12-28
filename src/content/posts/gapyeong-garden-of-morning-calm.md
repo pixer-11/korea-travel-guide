@@ -28,6 +28,12 @@ place:
   lng: 127.35248639999999
   phone: +82 1544-6703
   hoursOmitted: Opening hours change during the winter Lighting Festival.
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [8, 9, 17, 18, 19]
+    weekendQuiet: [8, 18, 19]
+    weekendBusy: [10, 11, 12, 13, 14, 15, 16]
+    venueId: 'ven_30316850505a70374d616a52554466662d62694c4a7a7a4a496843'
 tags:
   - gapyeong
   - hidden gem

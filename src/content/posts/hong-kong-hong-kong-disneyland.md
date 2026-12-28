@@ -40,6 +40,11 @@ place:
     - 'Friday: 10:30 AM – 8:00 PM'
     - 'Saturday: 10:00 AM – 8:30 PM'
     - 'Sunday: 10:00 AM – 8:30 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekendQuiet: [10]
+    weekendBusy: [15, 16, 17]
+    venueId: 'ven_557a73767947354852564252517a41385f795554585a504a496843'
 tags:
   - hong kong
   - top attraction

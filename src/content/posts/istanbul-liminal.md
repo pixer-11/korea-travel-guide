@@ -49,6 +49,12 @@ place:
     - 'Friday: 3:00 PM – 2:00 AM'
     - 'Saturday: 3:00 PM – 2:00 AM'
     - 'Sunday: 3:00 PM – 1:00 AM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [16, 17]
+    weekendQuiet: [15, 16, 21]
+    weekendBusy: [19, 20, 21, 22]
+    venueId: 'ven_515a66463052376b7078435251687948544a446c337a654a496843'
 ---
 
 Everyone on Liminal's service team is a bartender. You can talk directly to the person making your cocktail about the flavours you like or the ingredients in a particular drink.

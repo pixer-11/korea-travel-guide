@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: davao-people-s-park
-srcHash: '78cf1b2919a2'
+srcHash: '9850e5034a27'
 title: 'Parque People''s Park: guía de viaje de Davao'
 description: People's Park es un espacio verde de 4,39 hectáreas en el distrito de Poblacion, en pleno centro de Davao, sobre la calle J. Palma Gil. Conviene visitarlo justo después de la apertura, a la 1 p. m., o por la noche después de las 6 p. m., para evitar tanto el calor de la tarde como las mayores multitudes.
 quickAnswer: 'People''s Park es un espacio verde de 4,39 hectáreas en el distrito de Poblacion, en pleno centro de Davao, sobre la calle J. Palma Gil. Conviene visitarlo justo después de la apertura, a la 1 p. m., o por la noche después de las 6 p. m., para evitar tanto el calor de la tarde como las mayores multitudes. La entrada es gratuita, se puede llegar caminando desde la mayoría de los hoteles del centro, y conviene reservar entre 45 minutos y una hora para recorrer las esculturas, la colección de plantas nativas y la zona de la fuente. Si puedes, ve un día entre semana: los fines de semana llegan familias en masa.'
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuánto tiempo debería dedicarle a People's Park?
     a: Calcula entre 45 minutos y una hora para completar un recorrido por las esculturas, la fuente y la cúpula de mariposas; más tiempo si vas con niños que quieran quedarse en la zona de chapoteo.
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
-    a: La mejor opción para una visita tranquila es justo después de la apertura (1 p. m.) en días de semana; el parque se va llenando a medida que avanza la tarde y alcanza su punto más concurrido los fines de semana por la tarde y por la noche.
+    a: La mejor opción para una visita tranquila es justo después de la apertura (1 p. m.) en días de semana; el parque se va llenando a medida que avanza la tarde y alcanza su punto más concurrido entre las 4 p. m. y las 6 p. m.
   - q: ¿Cómo llego a People's Park desde el aeropuerto o el centro?
     a: Desde el Aeropuerto Internacional de Davao son unos 20-25 minutos en Grab o taxi, o bien una caminata corta desde la mayoría de los hoteles del centro, en Poblacion. Está sobre la calle J. Palma Gil, cerca del Parque Rizal y de la Catedral de San Pedro.
   - q: ¿Qué más hay cerca?

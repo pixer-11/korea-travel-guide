@@ -28,6 +28,11 @@ place:
     - 'Saturday: 5:00 – 11:00 PM'
     - 'Sunday: 5:00 – 11:00 PM'
   priceLevel: 2
+  busyness:
+    updated: '2026-12-28'
+    weekdayBusy: [18, 19, 20]
+    weekendBusy: [17, 18, 19, 20, 21]
+    venueId: 'ven_3058664d5946503745467852554466667546796863594e4a496843'
 tags:
   - seoul
   - new & trending

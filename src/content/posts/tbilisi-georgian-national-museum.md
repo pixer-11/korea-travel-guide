@@ -37,6 +37,12 @@ place:
     - "Friday: 10:00 AM – 6:00 PM"
     - "Saturday: 10:00 AM – 6:00 PM"
     - "Sunday: 10:00 AM – 6:00 PM"
+  busyness:
+    updated: '2026-12-28'
+    weekdayBusy: [12, 13, 14, 15, 16, 17]
+    weekendQuiet: [10]
+    weekendBusy: [12, 13, 14, 15, 16]
+    venueId: 'ven_30684c54314979396c716a524145524d384f563634314c4a496843'
 tags:
   - "tbilisi"
   - "Georgian National Museum"

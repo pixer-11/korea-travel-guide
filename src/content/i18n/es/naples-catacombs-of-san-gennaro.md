@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: naples-catacombs-of-san-gennaro
-srcHash: '598532f7f3d1'
+srcHash: 'a1f9eff23a5c'
 title: 'Catacumbas de San Genaro: guía de viaje de Nápoles'
 description: Las Catacumbas de San Genaro (Catacombe di San Gennaro) se encuentran en Via Capodimonte, a un paseo cuesta arriba o un trayecto en autobús desde el centro histórico, y solo se visitan con tour guiado (unos 60-75 minutos, con salidas en horarios fijos a lo largo del día).
 quickAnswer: Las Catacumbas de San Genaro (Catacombe di San Gennaro) se encuentran en Via Capodimonte, a un paseo cuesta arriba o un trayecto en autobús desde el centro histórico, y solo se visitan con tour guiado (unos 60-75 minutos, con salidas en horarios fijos a lo largo del día). Reserva tu turno con antelación por internet, ya que se trata de una atracción muy visitada y bien valorada (4.7 estrellas con más de 13,000 reseñas), no de un rincón tranquilo y poco conocido. Combínala con el Museo de Capodimonte, justo al lado, y calcula alrededor de medio día en total, incluyendo los desplazamientos.
@@ -40,7 +40,7 @@ Los guías (incluidos en la entrada) señalan detalles fáciles de pasar por alt
 
 ## Cuándo ir
 
-Las mañanas entre semana suelen ser más tranquilas, antes de que lleguen los grupos de cruceros y excursiones escolares a medida que avanza el mediodía. Dada la popularidad del lugar —una valoración de 4.7 con más de 13,000 reseñas—, hay que esperar encontrarse una atracción realmente concurrida y no un rincón tranquilo de la ciudad, especialmente de abril a octubre. Si tu agenda lo permite, un turno temprano te permite escuchar al guía con claridad en las cámaras abovedadas, sin el eco de la multitud compitiendo con su voz.
+Las catacumbas están concurridas desde media mañana hasta las 16:00, más o menos, cuando pasan los grupos de cruceros y las excursiones escolares, así que una de las últimas visitas de un día entre semana es la opción más tranquila. Dada la popularidad del lugar —una valoración de 4.7 con más de 13,000 reseñas—, hay que esperar encontrarse una atracción realmente concurrida y no un rincón tranquilo de la ciudad, especialmente de abril a octubre. Si tu agenda lo permite, un turno tardío te permite escuchar al guía con claridad en las cámaras abovedadas, sin el eco de la multitud compitiendo con su voz.
 
 ## Cómo visitarlo como un local
 

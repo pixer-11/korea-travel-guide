@@ -42,6 +42,13 @@ place:
     - 'Friday: Open 24 hours'
     - 'Saturday: Open 24 hours'
     - 'Sunday: Open 24 hours'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [21, 22]
+    weekdayBusy: [10, 11, 12, 13, 14]
+    weekendQuiet: [22]
+    weekendBusy: [8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+    venueId: 'ven_592d61653166554438586d523032433643745239777a6b4a496843'
 tags:
   - paihia
   - top attraction

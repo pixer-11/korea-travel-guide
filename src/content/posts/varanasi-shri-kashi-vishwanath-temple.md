@@ -31,6 +31,11 @@ place:
     - 'Friday: 3:00 AM – 11:00 PM'
     - 'Saturday: 3:00 AM – 11:00 PM'
     - 'Sunday: 3:00 AM – 11:00 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [7, 8]
+    weekendBusy: [16, 17, 18, 19, 20, 21, 22]
+    venueId: 'ven_6745594f38557a37763345526b6a6a75456937557577464a496843'
 tags:
   - varanasi
   - top attraction

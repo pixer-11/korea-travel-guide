@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: bordeaux-tour-pey-berland
-srcHash: 'cc719d125381'
+srcHash: '885cdf9d0784'
 title: 'Torre Pey Berland: Guía de viaje de Burdeos'
 description: 'La Torre Pey Berland (Tour Pey Berland) es el campanario gótico exento del siglo XV situado junto a la Catedral de Burdeos, en la Place Pey Berland, y el motivo para visitarla es la subida: unos 230 estrechos escalones de piedra que llevan hasta una plataforma al aire libre con vistas de 360 grados sobre los tejados de terracota de la ciudad y el río Garona.'
-quickAnswer: 'La Torre Pey Berland (Tour Pey Berland) es el campanario gótico exento del siglo XV situado junto a la Catedral de Burdeos, en la Place Pey Berland, y el motivo para visitarla es la subida: unos 230 estrechos escalones de piedra que llevan hasta una plataforma al aire libre con vistas de 360 grados sobre los tejados de terracota de la ciudad y el río Garona. Calcula entre 30 y 45 minutos, ve a primera hora o a última de la tarde para evitar los grupos organizados, y consulta online los horarios y precios actuales antes de ir, ya que la torre cierra en ciertos días festivos y los lunes en temporada baja.'
+quickAnswer: 'La Torre Pey Berland (Tour Pey Berland) es el campanario gótico exento del siglo XV situado junto a la Catedral de Burdeos, en la Place Pey Berland, y el motivo para visitarla es la subida: unos 230 estrechos escalones de piedra que llevan hasta una plataforma al aire libre con vistas de 360 grados sobre los tejados de terracota de la ciudad y el río Garona. Calcula entre 30 y 45 minutos, ve justo a la apertura, o a última hora de la tarde entre semana, para evitar los grupos organizados, y consulta online los horarios y precios actuales antes de ir, ya que la torre cierra en ciertos días festivos y los lunes en temporada baja.'
 faq:
   - q: ¿Cuántos escalones hay y cuánto dura la visita?
     a: Unos 230 escalones de piedra en espiral, sin ascensor; la mayoría de los visitantes dedican entre 30 y 45 minutos en total, incluyendo la subida, el tiempo en la plataforma mirador y la bajada.
   - q: ¿Cómo se llega a la Torre Pey Berland en transporte público?
     a: Toma el Tranvía Línea A o B hasta la parada Hôtel de Ville, y luego camina unos 2 minutos hasta Place Pey Berland; desde Gare Saint-Jean el trayecto en tranvía hasta el centro dura aproximadamente entre 15 y 20 minutos.
   - q: ¿Cuál es el mejor momento del día para evitar las aglomeraciones?
-    a: Ve justo a la apertura o a última hora de la tarde; se trata de un lugar muy conocido y los grupos organizados suelen concentrarse al mediodía, así que visitarlo temprano o al final del día implica menos espera en la estrecha escalera.
+    a: Ve justo a la apertura, o a última hora de la tarde entre semana; se trata de un lugar muy conocido y los grupos organizados suelen concentrarse al mediodía, así que visitarlo temprano o al final del día implica menos espera en la estrecha escalera.
   - q: ¿Es adecuada para niños pequeños o personas con movilidad reducida?
     a: La escalera es empinada, estrecha e irregular, y no cuenta con ascensor, por lo que no es accesible para sillas de ruedas ni carritos, y puede resultar difícil para niños muy pequeños o para cualquiera que no se sienta seguro en escaleras.
   - q: ¿Qué más hay cerca para combinar con la visita?

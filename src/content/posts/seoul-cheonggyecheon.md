@@ -39,10 +39,17 @@ place:
     - 'Friday: Open 24 hours'
     - 'Saturday: Open 24 hours'
     - 'Sunday: Open 24 hours'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [7]
+    weekdayBusy: [9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+    weekendQuiet: [7, 8, 9, 10, 11, 22]
+    weekendBusy: [15, 16, 17, 18, 19, 20]
+    venueId: 'ven_30726836374769333645315255446669792d34544377494a496843'
 tags:
   - seoul
   - top attraction
-quickAnswer: Cheonggyecheon is the sunken, restored stream that cuts through central Seoul past Dongdaemun, with a free, open-air walkway lined with willows, stepping stones, and public art that's ideal for an hour-long stroll rather than a whole-day destination. Start at Cheonggye Plaza (near Gwanghwamun Station, Line 5, Exit 5) and walk east toward Dongdaemun; go early morning or after dark on a weekday to avoid the crowds that build up on weekend afternoons.
+quickAnswer: Cheonggyecheon is the sunken, restored stream that cuts through central Seoul past Dongdaemun, with a free, open-air walkway lined with willows, stepping stones, and public art that's ideal for an hour-long stroll rather than a whole-day destination. Start at Cheonggye Plaza (near Gwanghwamun Station, Line 5, Exit 5) and walk east toward Dongdaemun; go before 9am on a weekday or before noon on a weekend to avoid the crowds.
 faq:
   - q: How do I get to Cheonggyecheon?
     a: Walk to Cheonggye Plaza, the stream's starting point, from Gwanghwamun Station (Line 5, Exit 5) or City Hall Station (Lines 1/2), both about a 5-minute walk. Jonggak and Dongdaemun stations offer entry points further along.
@@ -51,7 +58,7 @@ faq:
   - q: How long should I spend there?
     a: Most visitors walk 1–2 km from Cheonggye Plaza to Gwangtong or Supyo Bridge, about 30–45 minutes. The full restored stretch runs 5.84 km from Taepyeong-ro through Dongdaemun to Sindap Railway Bridge.
   - q: When is the quietest time to visit?
-    a: Weekday mornings before 10am or evenings after dinner are calmest. Weekend afternoons, especially near Cheonggye Plaza, get the heaviest crowds.
+    a: Before 9am on weekdays and before noon on weekends is calmest. Weekend afternoons, especially near Cheonggye Plaza, get the heaviest crowds.
   - q: What's nearby worth combining with a visit?
     a: Gwangjang Market for street food, Insadong for traditional shopping, and Dongdaemun Design Plaza further east all sit within walking distance of the path.
 aiGenerated: true
@@ -81,7 +88,7 @@ Most visitors don't walk the whole 5.84 km restored stretch. A satisfying visit 
 
 ## When to go
 
-This is Seoul's most visited public space, so timing matters more than at a quieter park. Weekend afternoons draw the heaviest foot traffic, especially from Cheonggye Plaza through the first kilometer, so if you want the stream to yourself, aim for a weekday morning before 10am or after dinnertime on a weeknight, when the surrounding lighting installations come on and the office crowd has thinned.
+This is Seoul's most visited public space, so timing matters more than at a quieter park. Weekend afternoons draw the heaviest foot traffic, especially from Cheonggye Plaza through the first kilometer, so if you want the stream to yourself, come before 9am, or after 9pm on a weeknight, when the surrounding lighting installations are on and the office crowd has thinned.
 
 Spring (cherry blossoms and forsythia along the banks, April) and early autumn (September–October, cooler air, fewer mosquitoes) are the most comfortable seasons; midsummer brings humidity and the stream can smell faintly of standing water after heavy rain.
 

@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: tokyo-smith-wollensky
-srcHash: '883e11448900'
+srcHash: 'bddc90639f89'
 title: Smith & Wollensky llega a Tokio
 description: 'Smith & Wollensky en Tokio, Japón —un local nuevo y muy comentado—: qué es, dónde está y cómo visitarlo.'
-quickAnswer: Smith & Wollensky, el legendario asador neoyorquino, ha abierto su primer local en Japón en Ginza, repartido en tres plantas, donde sirve steaks USDA Prime madurados en seco con la característica hospitalidad americana de la marca. Es un lugar de moda que conviene reservar con antelación, ideal para una cena entre semana o para un almuerzo de fin de semana más tranquilo. Reserva con tiempo y confirma el horario vigente antes de ir, ya que los detalles pueden cambiar en los primeros meses tras una apertura de esta envergadura.
+quickAnswer: Smith & Wollensky, el legendario asador neoyorquino, ha abierto su primer local en Japón en Ginza, repartido en tres plantas, donde sirve steaks USDA Prime madurados en seco con la característica hospitalidad americana de la marca. Es un lugar de moda que conviene reservar con antelación. Para comer con más tranquilidad, llega justo a la apertura, a las 11:00, o entre semana antes de las 20:00. Reserva con tiempo y confirma el horario vigente antes de ir, ya que los detalles pueden cambiar en los primeros meses tras una apertura de esta envergadura.
 faq:
   - q: ¿Hace falta reserva para ir a Smith & Wollensky Tokio?
     a: Sí, se recomienda encarecidamente reservar con antelación, sobre todo para la cena. Al tratarse de un debut recién inaugurado y de gran repercusión en Ginza, es probable que los horarios de mayor demanda se llenen rápido, así que conviene reservar a través de la web oficial del restaurante o por teléfono, una vez confirmados los datos de contacto vigentes.

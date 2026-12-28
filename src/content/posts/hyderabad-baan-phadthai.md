@@ -49,6 +49,12 @@ place:
     - 'Friday: 12:00 PM – 12:30 AM'
     - 'Saturday: 12:00 PM – 12:30 AM'
     - 'Sunday: 12:00 PM – 12:30 AM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [12, 16, 17]
+    weekendQuiet: [12]
+    weekendBusy: [14, 15, 18, 19, 20, 21, 22]
+    venueId: 'ven_49706368354e704379565f52737a7954574342574c306e4a496843'
 ---
 
 At Baan Phadthai in Hyderabad, diners assemble their own sausage wraps at the table. They wrap the sausage in cabbage leaves and add the condiments served alongside it. Anshula Udayraj Dhulekar described the dish in her July 2026 review for Indulge. She also tried Gai Yang Vichainburi, an Esaan-style chicken dish cooked over charcoal.

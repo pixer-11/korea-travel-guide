@@ -41,31 +41,31 @@ place:
     - 'Friday: Open 24 hours'
     - 'Saturday: Open 24 hours'
     - 'Sunday: Open 24 hours'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [7, 8, 9, 10]
+    weekdayBusy: [16, 17, 18, 19, 20, 21, 22]
+    weekendQuiet: [7, 8, 9, 10]
+    weekendBusy: [15, 16, 17, 18, 19, 20, 21, 22]
+    venueId: 'ven_4d4c4b624d584d2d556e4f525178775265536f4b4534614a496843'
 tags:
   - antalya
   - hidden gem
-quickAnswer: >-
-  Hadrian's Gate (Üçkapılar) sits on Atatürk Caddesi in Antalya's old town,
-  Kaleiçi, right where the modern boulevard meets the ancient walls — a
-  three-arched Roman gate built around 130 AD for Emperor Hadrian's visit. It's
-  free, open-air, and takes only 15–20 minutes to see properly, though it's
-  worth pairing with a stroll through Kaleiçi's lanes. Go early morning or after
-  sunset to avoid the tour groups and midday heat that fill the gate by late
-  morning.
+quickAnswer: Hadrian's Gate (Üçkapılar) sits on Atatürk Caddesi in Antalya's old town, Kaleiçi, right where the modern boulevard meets the ancient walls — a three-arched Roman gate built around 130 AD for Emperor Hadrian's visit. It's free, open-air, and takes only 15–20 minutes to see properly, though it's worth pairing with a stroll through Kaleiçi's lanes. Go before 11am to avoid the crowds and the midday heat.
 faq:
   - q: How much does it cost to visit Hadrian's Gate?
     a: It's free and always accessible. The gate is an open street arch, not a ticketed monument, so you simply walk through it.
   - q: How long should I spend there?
     a: 15–20 minutes to see the gate and towers properly, though most visitors continue straight on into Kaleiçi's old-town lanes, turning it into a longer walk.
   - q: When is the quietest time to visit?
-    a: Early morning right after sunrise or after sunset is calmest; tour groups and coach parties fill the gate from mid-morning through late afternoon, so try to avoid that window.
+    a: The morning, up to about 11am, is calmest; from mid-afternoon until late in the evening the gate is at its busiest.
   - q: How do I get there from central Antalya?
     a: Take the Antray tram to the Kalekapısı stop, which lets out right at the arches, or walk along Atatürk Caddesi from the marina or Konyaaltı area.
   - q: What else is nearby?
     a: Kaleiçi's old harbor, Hıdırlık Tower and the clock tower (Saat Kulesi) are all within easy walking distance. The Antalya Archaeological Museum is closed until its new building opens, which is planned for 2027.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-28'
 ---
 ## Why go
 
@@ -89,11 +89,11 @@ A short walk downhill takes you to the old harbor, and Hıdırlık Tower and the
 
 ## When to go
 
-With a 4.7 rating from online visitor reviews, this is one of Antalya's most visited landmarks, and it shows. Tour groups routinely funnel through here between mid-morning and late afternoon, especially when cruise ships or coach tours are in town. The gate itself is compact, so even a moderate crowd can make it feel congested for photos. Early morning, right after sunrise, or the hour after sunset when the stone catches warm floodlighting, are both far calmer and cooler, especially in the summer months when midday heat in Antalya is intense.
+With a 4.7 rating from online visitor reviews, this is one of Antalya's most visited landmarks, and it shows. Tour groups routinely funnel through here between mid-morning and late afternoon, especially when cruise ships or coach tours are in town. The gate itself is compact, so even a moderate crowd can make it feel congested for photos. Early morning, right after sunrise, is far calmer and cooler, especially in the summer months when midday heat in Antalya is intense. After sunset the stone catches warm floodlighting, but the old town's evening crowd is out then too.
 
 ## How to visit like a local
 
-Don't expect a quiet, undiscovered corner here (this is one of the most photographed spots in the city and it draws crowds accordingly), so the smart move is timing rather than searching for a secret angle. Arrive before 9am or after the dinner hour to get the arches largely to yourself and better light for photos. There's nothing to buy and nothing to book: you simply walk through, so there's no queue system to navigate, though foot traffic can bottleneck at the central arch when a tour group passes through. Step to one side and let it clear rather than fighting through it.
+Don't expect a quiet, undiscovered corner here (this is one of the most photographed spots in the city and it draws crowds accordingly), so the smart move is timing rather than searching for a secret angle. Arrive before 9am to get the arches largely to yourself and better light for photos. There's nothing to buy and nothing to book: you simply walk through, so there's no queue system to navigate, though foot traffic can bottleneck at the central arch when a tour group passes through. Step to one side and let it clear rather than fighting through it.
 
 Locals crossing between the new town and Kaleiçi use the gate as an everyday shortcut, so keep to the edges rather than stopping dead-center for photos. Wear proper shoes: the ancient paving stones underfoot are uneven and polished smooth in places. The most common visitor mistake is treating the gate as a five-minute photo op and turning back. Instead, keep walking through into Kaleiçi itself, since the gate is really the doorway to the old town's lanes, not a standalone attraction.
 

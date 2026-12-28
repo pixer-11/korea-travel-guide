@@ -47,6 +47,12 @@ place:
     - 'Saturday: 8:00 AM – 12:00 AM'
     - 'Sunday: 8:00 AM – 12:00 AM'
   priceLevel: 3
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [22]
+    weekendQuiet: [9, 10, 11, 12, 13, 14, 15, 16]
+    weekendBusy: [20, 21, 22]
+    venueId: 'ven_38736775467139447365595255684b7074632d4e517a394a496843'
 tags:
   - cappadocia
   - new & trending

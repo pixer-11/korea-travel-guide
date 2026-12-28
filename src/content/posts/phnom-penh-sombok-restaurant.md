@@ -50,6 +50,13 @@ place:
     - 'Saturday: 6:30 – 10:00 AM, 11:30 AM – 2:30 PM, 6:00 – 10:30 PM'
     - 'Sunday: 6:30 – 10:00 AM, 11:30 AM – 2:30 PM, 6:00 – 10:30 PM'
   hoursSource: https://sombok.asia/contact/
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [7]
+    weekdayBusy: [18, 19, 20]
+    weekendQuiet: [7, 8]
+    weekendBusy: [18, 19, 20, 21]
+    venueId: 'ven_41434b653454646159502d5245544352786752434c35304a496843'
 ---
 
 Sombok Restaurant in Phnom Penh specialises in modern Khmer fine dining. Its dinner set menu has featured a sour tomato soup with smoked duck and a stir-fried king prawn served with holy basil sauce.

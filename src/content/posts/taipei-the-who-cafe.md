@@ -36,6 +36,11 @@ place:
     - 'Friday: 12:00 – 8:30 PM'
     - 'Saturday: 12:00 – 8:30 PM'
     - 'Sunday: 12:00 – 8:30 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [12, 15]
+    weekendBusy: [12, 13, 14, 15, 16, 17, 18, 19]
+    venueId: 'ven_45755a66436f2d47655f6f52516a51704b4955664d56494a496843'
 tags:
   - taipei
   - trendy cafe

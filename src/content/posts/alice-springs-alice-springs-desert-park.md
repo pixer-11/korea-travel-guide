@@ -37,6 +37,11 @@ place:
     - "Friday: 7:30 AM – 6:00 PM"
     - "Saturday: 7:30 AM – 6:00 PM"
     - "Sunday: 7:30 AM – 6:00 PM"
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [8]
+    weekendBusy: [10, 11, 12, 13, 14, 15]
+    venueId: 'ven_38462d384b633741724b755273694d5a516b744b6d55714a496843'
 tags:
   - "alice springs"
   - "park"

@@ -35,6 +35,12 @@ place:
   lng: 174.762191
   phone: +64 9 363 6000
   hoursOmitted: Closing times change with the season.
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [9, 20]
+    weekendQuiet: [9]
+    weekendBusy: [12, 13, 14, 15, 16, 17, 18, 19, 20]
+    venueId: 'ven_495130314f4d67744f356852305744484266624c78644a4a496843'
 tags:
   - auckland
   - top attraction
@@ -52,7 +58,7 @@ faq:
     a: Yes, booking ahead is strongly recommended for all three, especially at weekends and for dinner at Orbit 360° Dining. Prices and availability are listed on the official Sky Tower website.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-28'
 ---
 
 ## A Needle Over the Harbour City
@@ -96,7 +102,7 @@ A few habits make the visit smoother here:
 
 - **Buy tickets online first.** The ticket desk in the lobby is where waiting happens. Current prices and any combo deals with the SkyWalk or SkyJump are on the official Sky Tower site.
 - **Check the weather and cloud base, not just the sun.** Low cloud can wrap the pod completely. If the top of the tower is hidden when you look up from Queen Street, wait.
-- **Arrive early or go in the evening.** Reasoning from how the city runs, the morning opening tends to beat the cruise-ship and tour-coach groups. Weekday evenings tend to be calmer than weekend afternoons.
+- **Arrive early, or go in the evening on a weekday.** Reasoning from how the city runs, the morning opening tends to beat the cruise-ship and tour-coach groups. Weekday evenings tend to be calmer than weekend afternoons.
 - **Pay by card.** Contactless works everywhere in the complex. Tipping isn't expected in New Zealand, though you can leave something for exceptional service at Orbit.
 - **Expect security screening** for SkyWalk and SkyJump. Loose items such as phones, sunglasses and hats are locked away, because nothing may fall onto the street.
 

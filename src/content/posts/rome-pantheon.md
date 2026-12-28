@@ -45,6 +45,12 @@ place:
     - 'Friday: 9:00 AM – 7:00 PM'
     - 'Saturday: 9:00 AM – 7:00 PM'
     - 'Sunday: 9:00 AM – 7:00 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [9]
+    weekendQuiet: [9, 10, 11]
+    weekendBusy: [13, 14, 15, 16]
+    venueId: 'ven_6f63306c70504932344d4c524d784c6739305a474355714a496843'
 tags:
   - rome
   - historic site

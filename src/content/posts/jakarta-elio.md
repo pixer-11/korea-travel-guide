@@ -50,6 +50,13 @@ place:
     - 'Friday: 7:00 AM – 12:00 AM'
     - 'Saturday: 7:00 AM – 12:00 AM'
     - 'Sunday: 7:00 AM – 12:00 AM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [8, 9]
+    weekdayBusy: [19]
+    weekendQuiet: [7, 8, 9, 10]
+    weekendBusy: [16, 17, 18, 19, 20, 21]
+    venueId: 'ven_67314d3177496436767730523453617862507a736734544a496843'
 ---
 
 At Elio you can start with falafel and hummus, move on to a plate of lamb ribs and finish with a warm pancake cooked in cast iron. You can also make a meal of several mezze or choose a starter and a main course for yourself.

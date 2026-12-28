@@ -36,6 +36,12 @@ place:
     - 'Friday: Open 24 hours'
     - 'Saturday: Open 24 hours'
     - 'Sunday: Open 24 hours'
+  busyness:
+    updated: '2026-12-28'
+    weekdayBusy: [8]
+    weekendQuiet: [7, 8, 9, 13, 21]
+    weekendBusy: [9, 10, 11, 16, 17, 21, 22]
+    venueId: 'ven_55686e506f79465a717365525554596b586970523058654a496843'
 tags:
   - gangneung
   - top attraction

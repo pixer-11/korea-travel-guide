@@ -45,17 +45,14 @@ place:
     - 'Friday: 8:00 AM – 9:00 PM'
     - 'Saturday: 8:00 AM – 9:00 PM'
     - 'Sunday: 8:00 AM – 9:00 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekendBusy: [9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+    venueId: 'ven_304a45447042782d5573375234696558393467486f77544a496843'
 tags:
   - yogyakarta
   - museum
-quickAnswer: >-
-  Museum Sonobudoyo Unit I sits on the north side of Yogyakarta's Alun-Alun
-  Utara, right beside the Kraton (Sultan's Palace) complex, and it's open
-  Tuesday–Sunday from 8am to 9pm (closed Mondays). Budget 60–90 minutes for the
-  collection of masks, keris daggers and wayang puppets, and plan your visit
-  around the evening wayang kulit shadow-puppet show. It's one of Yogyakarta's
-  most-reviewed museums, so arriving right at opening or heading straight for
-  the evening performance helps you dodge the midday tour-bus crush.
+quickAnswer: Museum Sonobudoyo Unit I sits on the north side of Yogyakarta's Alun-Alun Utara, right beside the Kraton (Sultan's Palace) complex, and it's open Tuesday–Sunday from 8am to 9pm (closed Mondays). Budget 60–90 minutes for the collection of masks, keris daggers and wayang puppets, and plan your visit around the evening wayang kulit shadow-puppet show. It's one of Yogyakarta's most-reviewed museums, so arriving right at opening, ideally on a weekday, helps you dodge the tour-bus crush.
 faq:
   - q: How do I get to Museum Sonobudoyo Unit I?
     a: >-
@@ -85,7 +82,7 @@ faq:
       into one half-day exploring the old royal quarter.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-25'
+updatedDate: '2026-12-28'
 ---
 
 You step through the gate off Jalan Pangurakan and the noise of the square drops away almost immediately. Museum Sonobudoyo Unit I occupies a pair of traditional Javanese pendopo-style pavilions, their tiled roofs held up by dark teak pillars, arranged around a quiet inner courtyard. It's one of the oldest museums in Indonesia, and it feels like it, not dusty, but settled, the way an old library feels settled.
@@ -119,7 +116,7 @@ The gamelan music alone is worth timing your visit around, the metallic, layered
 
 The museum runs Tuesday through Sunday, 8am to 9pm, and is closed all day Monday.
 
-Because it's one of the most-visited museums in the city, late morning through early afternoon tends to fill up with tour groups working through a Kraton-Sonobudoyo-Malioboro circuit. Coming right at 8am, or arriving in the late afternoon ahead of the evening puppet show, gives you noticeably more breathing room in front of the display cases.
+Because it's one of the most-visited museums in the city, late morning through early afternoon tends to fill up with tour groups working through a Kraton-Sonobudoyo-Malioboro circuit. Coming right at 8am, or arriving on a weekday in the late afternoon ahead of the evening puppet show, gives you noticeably more breathing room in front of the display cases.
 
 ## How to visit like a local
 
@@ -131,5 +128,5 @@ Buy your ticket at the small counter just inside the entrance. It's a walk-up sy
 - Combine your visit with the Kraton and Taman Sari water castle, both a short walk away, to make a full half-day of Yogyakarta's old royal quarter
 - The mistake most first-time visitors make is treating it as a 20-minute photo stop; the labels and craftsmanship reward a slower pace, especially in the keris and mask rooms
 
-Sunset is a particularly good window, the courtyard light softens, the day-trip crowds thin out, and you're perfectly positioned to stay on for the evening performance without a second trip across town.
+Sunset is a particularly good window on a weekday: the courtyard light softens, the day-trip crowds thin out, and you're perfectly positioned to stay on for the evening performance without a second trip across town. On weekends the museum stays busy into the evening.
 

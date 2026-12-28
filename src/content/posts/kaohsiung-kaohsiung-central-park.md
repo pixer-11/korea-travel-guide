@@ -36,15 +36,15 @@ place:
     - 'Friday: Open 24 hours'
     - 'Saturday: Open 24 hours'
     - 'Sunday: Open 24 hours'
+  busyness:
+    updated: '2026-12-28'
+    weekdayBusy: [17, 18]
+    weekendBusy: [13, 14, 15, 16, 17, 18, 19, 20, 21]
+    venueId: 'ven_7734505743695f5577554952516a6245636f70577178554a496843'
 tags:
   - kaohsiung
   - top attraction
-quickAnswer: >-
-  Kaohsiung Central Park is a large, shaded city park in Qianjin District built
-  around a lake, fountains, and looping walking paths — reachable directly via
-  Central Park Station (Kaohsiung MRT Red Line, R9). Plan on 45–90 minutes for a
-  loop plus a coffee stop; early morning or after dinner are the most pleasant
-  times, since midday heat and weekend late afternoons draw the biggest crowds.
+quickAnswer: Kaohsiung Central Park is a large, shaded city park in Qianjin District built around a lake, fountains, and looping walking paths — reachable directly via Central Park Station (Kaohsiung MRT Red Line, R9). Plan on 45–90 minutes for a loop plus a coffee stop; early morning, or after dinner on a weekday, is the most pleasant time, since middays are hot and weekend afternoons and evenings draw the biggest crowds.
 faq:
   - q: How do I get to Kaohsiung Central Park?
     a: Take the Kaohsiung MRT Red Line to Central Park Station, R9, and use Exit 1, which opens directly onto the park grounds, so no additional walking or transfer is needed.

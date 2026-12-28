@@ -50,6 +50,12 @@ place:
     - 'Friday: 11:00 AM – 11:00 PM'
     - 'Saturday: 10:00 AM – 11:00 PM'
     - 'Sunday: 10:00 AM – 9:00 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [21]
+    weekendQuiet: [10, 11, 12, 13, 14, 15, 21]
+    weekendBusy: [17, 18, 19, 20]
+    venueId: 'ven_3041624f636c4c51374d315263344b4a634e52784361464a496843'
 ---
 
 A life-size stuffed jaguar shares the dining room at Filthy Animal with tropical plants and animal prints. The other spectacle is in the open kitchen, where cuts of meat hang in view before going on the wood-fired grill. By 21 March 2025, Pretty Decent Concepts had begun serving diners at Filthy Animal in downtown Tempe as part of a soft opening. The group is also behind Wren & Wolf, Chico Malo and Carry On in Phoenix.

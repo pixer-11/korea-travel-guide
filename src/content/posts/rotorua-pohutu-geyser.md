@@ -40,6 +40,12 @@ place:
     - 'Saturday: 8:45 AM – 5:00 PM'
     - 'Sunday: 8:45 AM – 5:00 PM'
   hoursSource: https://www.tepuia.com/faqs/
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [9, 16]
+    weekendQuiet: [9, 16]
+    weekendBusy: [11, 12, 15]
+    venueId: 'ven_6f50456750702d4c39722d523047626e63466f6d38596e4a496843'
 tags:
   - rotorua
   - Te Puia

@@ -33,6 +33,12 @@ place:
     - "Friday: Open 24 hours"
     - "Saturday: Open 24 hours"
     - "Sunday: Open 24 hours"
+  busyness:
+    updated: '2026-12-28'
+    weekdayBusy: [9]
+    weekendQuiet: [14]
+    weekendBusy: [10, 11, 15, 17, 18, 19]
+    venueId: 'ven_7748515363434d43334762524145524e554a76457661714a496843'
 tags:
   - "tbilisi"
   - "hidden gem"

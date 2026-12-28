@@ -34,6 +34,11 @@ place:
     - "Friday: 10:00 AM – 5:00 PM"
     - "Saturday: 10:00 AM – 5:00 PM"
     - "Sunday: 11:30 AM – 5:00 PM"
+  busyness:
+    updated: '2026-12-28'
+    weekdayBusy: [14]
+    weekendBusy: [11, 12, 13, 14, 15, 16]
+    venueId: 'ven_34666e44317150524f3957526355736f4142672d6132574a496843'
 tags:
   - "bremen"
   - "historic site"

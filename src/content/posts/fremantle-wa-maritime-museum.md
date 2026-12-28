@@ -42,6 +42,11 @@ place:
     - 'Friday: 9:30 AM – 5:00 PM'
     - 'Saturday: 9:30 AM – 5:00 PM'
     - 'Sunday: 9:30 AM – 5:00 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [16]
+    weekendBusy: [11, 12, 13, 14, 15]
+    venueId: 'ven_5167735263496871676d6e526f694d68325734523037694a496843'
 tags:
   - fremantle
   - museum

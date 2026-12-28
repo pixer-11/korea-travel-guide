@@ -50,6 +50,12 @@ place:
     - 'Saturday: 12:30 – 5:00 PM, 7:30 PM – 12:00 AM'
     - 'Sunday: 12:30 – 5:00 PM, 7:30 – 11:30 PM'
   hoursSource: https://www.hando-paris.com/champs-elysees
+  busyness:
+    updated: '2026-12-28'
+    weekdayBusy: [20, 21, 22]
+    weekendQuiet: [16, 20, 21, 22]
+    weekendBusy: [20, 21, 22]
+    venueId: 'ven_6b6c4b733468785a4d446b52636b3576356b364f7a78444a496843'
 ---
 
 Hando Champs-Élysées is the fourth location of Hando, a Japanese restaurant specialising in handrolls. It opened on 4 May 2026 at 63 rue Pierre Charron in Paris’s eighth arrondissement. Alongside the handrolls, the restaurant serves hot dishes and a salad made with sole fried in tempura batter.

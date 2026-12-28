@@ -36,6 +36,13 @@ place:
     - "Friday: Open 24 hours"
     - "Saturday: Open 24 hours"
     - "Sunday: Open 24 hours"
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [7, 8]
+    weekdayBusy: [12, 13, 14, 15, 16, 17, 18]
+    weekendQuiet: [7, 8, 22]
+    weekendBusy: [10, 11, 12, 13, 14, 15, 16, 17, 18]
+    venueId: 'ven_30525a50344643557348705241455265537145687153484a496843'
 tags:
   - "gori"
   - "top attraction"

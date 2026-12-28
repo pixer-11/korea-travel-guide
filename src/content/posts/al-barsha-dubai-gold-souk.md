@@ -34,10 +34,17 @@ place:
     - 'Friday: 9:00 AM – 12:30 PM, 2:00 – 9:30 PM'
     - 'Saturday: 9:00 AM – 9:30 PM'
     - 'Sunday: 9:00 AM – 9:30 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [9, 10]
+    weekdayBusy: [18, 19]
+    weekendQuiet: [9, 10, 11]
+    weekendBusy: [13, 14, 15, 16, 17, 18, 19, 20]
+    venueId: 'ven_774c422d5265347256546252347a58444e6b6a6244577a4a496843'
 tags:
   - deira
   - local market
-quickAnswer: The Dubai Gold Souk sits in Deira's Al Ras district, on the north bank of Dubai Creek. It's the historic covered market strung with hundreds of gold shops behind a carved wooden arch. Come in the early evening, after 4pm and before the after-dinner rush, when the alleys are lit but not yet packed. It's free to walk through and browse; you only pay if you buy.
+quickAnswer: The Dubai Gold Souk sits in Deira's Al Ras district, on the north bank of Dubai Creek. It's the historic covered market strung with hundreds of gold shops behind a carved wooden arch. On a weekday, come between 4pm and 6pm, when the alleys are lit but not yet packed; on weekends the souk is busy from 1pm. It's free to walk through and browse; you only pay if you buy.
 faq:
   - q: Is the Dubai Gold Souk actually in Al Barsha?
     a: No, it's physically located in Al Ras, Deira, on the northern side of Dubai Creek. Head to Al Ras/Deira, not Al Barsha, to find it.
@@ -46,12 +53,12 @@ faq:
   - q: Is entry free?
     a: Yes, walking through and browsing is free. You only spend money if you choose to buy jewellery or gemstones.
   - q: When is it least crowded?
-    a: It's busiest in the evenings, especially Thursday and Friday nights. Go in the late afternoon shortly after shops reopen for a calmer browse.
+    a: It's busiest in the evenings, especially Thursday and Friday nights. Go on a weekday in the late afternoon, shortly after shops reopen, for a calmer browse.
   - q: How much time should I plan for a visit?
     a: Budget 45 minutes to an hour for a general wander; allow longer if you intend to compare shops and negotiate on a purchase.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-25'
+updatedDate: '2026-12-28'
 ---
 
 ## Why the Gold Souk still matters
@@ -90,7 +97,7 @@ Budget 45 minutes to an hour for a proper wander, longer if you plan to negotiat
 
 The souk runs busiest in the evening, when both tourists and local shoppers converge on the lanes after sunset.
 
-Given how consistently crowded it gets, aim for the window right after the shops reopen in late afternoon, before the evening peak sets in. Weekday evenings are calmer than Thursday and Friday nights, when Dubai's own shoppers turn out in force.
+Given how consistently crowded it gets, aim for a weekday, in the window right after the shops reopen in late afternoon and before the evening peak sets in. Weekday evenings are calmer than Thursday and Friday nights, when Dubai's own shoppers turn out in force.
 
 Daytime heat also thins the crowds, but remember many shops close over the midday period and reopen later, so a very early visit may mean tugging on shuttered doors.
 

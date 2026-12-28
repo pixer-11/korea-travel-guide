@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: jaipur-hawa-mahal
-srcHash: 'f0f7ebc3b986'
+srcHash: 'ff4c61299a1e'
 title: 'Hawa Mahal: guía de viaje de Jaipur'
-description: El Hawa Mahal es la fachada rosa de cinco pisos con forma de panal que se alza en Badi Choupad, en la Ciudad Vieja de Jaipur. Conviene llegar justo a la apertura (9 de la mañana) o en la última hora antes del cierre para evitar a los grupos de autobuses turísticos, y calcular entre 45 minutos y una hora para la visita interior.
-quickAnswer: El Hawa Mahal es la fachada rosa de cinco pisos con forma de panal que se alza en Badi Choupad, en la Ciudad Vieja de Jaipur. Conviene llegar justo a la apertura (9 de la mañana) o en la última hora antes del cierre para evitar a los grupos de autobuses turísticos, y calcular entre 45 minutos y una hora para la visita interior. La entrada se encuentra en la parte trasera, por Tripolia Bazaar Road, y no a través del famoso muro que da a la calle, así que no pierda tiempo buscando una puerta en esa fachada tan fotografiada.
+description: El Hawa Mahal es la fachada rosa de cinco pisos con forma de panal que se alza en Badi Choupad, en la Ciudad Vieja de Jaipur. Conviene llegar justo a la apertura (9 de la mañana) para evitar a los grupos de autobuses turísticos, y calcular entre 45 minutos y una hora para la visita interior.
+quickAnswer: El Hawa Mahal es la fachada rosa de cinco pisos con forma de panal que se alza en Badi Choupad, en la Ciudad Vieja de Jaipur. Conviene llegar justo a la apertura (9 de la mañana) para evitar a los grupos de autobuses turísticos, y calcular entre 45 minutos y una hora para la visita interior. La entrada se encuentra en la parte trasera, por Tripolia Bazaar Road, y no a través del famoso muro que da a la calle, así que no pierda tiempo buscando una puerta en esa fachada tan fotografiada.
 faq:
   - q: ¿Cómo se entra al Hawa Mahal? ¿Dónde está la entrada?
     a: No se entra por el famoso muro que da a la calle. La entrada con boletos está a la vuelta de la esquina, por Tripolia Bazaar Road; busque allí la puerta de acceso en lugar de recorrer la fachada de celosías buscando una.
   - q: ¿Cuánto tiempo conviene dedicarle al Hawa Mahal?
     a: Entre 45 minutos y una hora bastan para recorrer las rampas, llegar a las ventanas superiores y visitar el pequeño museo cercano a la entrada.
   - q: ¿Cuál es el mejor momento del día para visitarlo?
-    a: Justo a la apertura por la mañana, cuando la fachada orientada al este recibe luz directa y hay menos gente; la última hora antes del cierre es la otra franja tranquila. El mediodía suele ser el momento de mayor afluencia, con la llegada de autobuses turísticos.
+    a: Justo a la apertura por la mañana, cuando la fachada orientada al este recibe luz directa y hay menos gente; entre semana, la última hora antes del cierre es la otra franja tranquila. El mediodía suele ser el momento de mayor afluencia, con la llegada de autobuses turísticos.
   - q: ¿Se puede combinar la visita al Hawa Mahal con otros lugares cercanos?
     a: 'Sí: el City Palace y el Jantar Mantar están a poca distancia a pie, dentro del mismo barrio rosa de la Ciudad Vieja, por lo que es fácil visitar los tres lugares en una sola salida.'
   - q: ¿Hay que pagar para fotografiar la fachada?
@@ -42,7 +42,7 @@ El Hawa Mahal es un monumento sumamente visitado y, con más de 100.000 reseñas
 
 El edificio está orientado al este, así que el sol de la mañana ilumina la fachada de frente, una razón genuina para ir temprano más allá de evitar las filas.
 
-A última hora de la tarde, cerca del cierre, es la otra franja realista de relativa calma. El mediodía concentra la mayor afluencia, con autobuses que llegan durante las horas de almuerzo, así que conviene evitar ese tramo si es posible.
+Entre semana, la última hora de la tarde, cerca del cierre, es la otra franja realista de relativa calma. El mediodía concentra la mayor afluencia, con autobuses que llegan durante las horas de almuerzo, así que conviene evitar ese tramo si es posible.
 
 ## Cómo visitarlo como un local
 

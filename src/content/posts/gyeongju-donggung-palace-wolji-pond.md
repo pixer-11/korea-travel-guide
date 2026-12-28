@@ -42,6 +42,13 @@ place:
     - 'Friday: 9:00 AM – 10:00 PM'
     - 'Saturday: 9:00 AM – 10:00 PM'
     - 'Sunday: 9:00 AM – 10:00 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [9, 10, 11, 12]
+    weekdayBusy: [19, 20]
+    weekendQuiet: [9, 10]
+    weekendBusy: [17, 18, 19, 20, 21]
+    venueId: 'ven_30747a6a624c38486e595f52556a5a4f42484f695553394a496843'
 tags:
   - gyeongju
   - hidden gem
@@ -54,12 +61,12 @@ faq:
   - q: How long should I plan for the visit?
     a: Budget 45–90 minutes for the pond loop and pavilions, plus 15–20 minutes if you visit the adjoining relics exhibition hall.
   - q: Is it crowded, and when should I avoid it?
-    a: It's one of Gyeongju's most-visited sites, so weekend evenings and Korean holidays get busy; a weekday evening or early arrival before dark gives more space along the walkways.
+    a: 'It''s one of Gyeongju''s most-visited sites, and it fills up in the evening: around 7pm to 9pm on weekdays and from 5pm on weekends. Arriving before dark on a weekday gives more space along the walkways.'
   - q: What else is nearby to combine with this visit?
     a: Cheomseongdae Observatory, Gyerim Forest, and Wolseong Fortress are all within a 15–20 minute walk, making an easy evening walking or cycling loop through Silla-era Gyeongju.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-28'
 ---
 ## Why go
 
@@ -81,11 +88,11 @@ The adjoining Wolji Pond Exhibition Hall (sometimes labeled the Donggung and Wol
 
 ## When to go
 
-Arrive in the last hour before sunset to watch the transition from daylight to the night lighting. This is when the reflections are sharpest and the pavilions glow against a darkening sky. Spring and autumn evenings are the most comfortable temperature-wise; summer adds lotus blooms but also heat and humidity during the day. The site tends to be busiest on weekend evenings and around Korean holidays (Chuseok, Lunar New Year), so a weekday visit or an early-evening arrival before the after-dinner crowd builds gives more breathing room at the water's edge.
+Arrive in the last hour before sunset to watch the transition from daylight to the night lighting. This is when the reflections are sharpest and the pavilions glow against a darkening sky. Spring and autumn evenings are the most comfortable temperature-wise; summer adds lotus blooms but also heat and humidity during the day. The site tends to be busiest on weekend evenings and around Korean holidays (Chuseok, Lunar New Year), so an early-evening arrival on a weekday, before the after-dinner crowd builds, gives more breathing room at the water's edge.
 
 ## How to visit like a local
 
-This is one of Gyeongju's signature attractions, not a secret, so plan around the crowds rather than expecting to avoid them entirely. The calmest window is just before the evening lighting begins. Arrive as the sky is still blue rather than fully dark, since that's when photographers cluster most densely. Entry is typically via ticket booths near the main gate; buy on the spot rather than expecting online-only sales, and have cash or a card ready, as both are commonly accepted at Korean cultural sites.
+This is one of Gyeongju's signature attractions, not a secret, so plan around the crowds rather than expecting to avoid them entirely. The calmest hours are in the morning, from 9am to about 11am; for the lights, the easiest moment is just before they come on. Arrive as the sky is still blue rather than fully dark, since that's when photographers cluster most densely. Entry is typically via ticket booths near the main gate; buy on the spot rather than expecting online-only sales, and have cash or a card ready, as both are commonly accepted at Korean cultural sites.
 
 There's rarely a formal queue system, so it self-organizes, just follow the flow along the wooden walkway rather than backtracking against foot traffic, which is the main etiquette friction point. The most common visitor mistake is treating this as a quick daytime drive-by; the daytime view is pleasant but ordinary, while the after-dark reflection is the reason the site has its reputation, so don't skip the evening return.
 

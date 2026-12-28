@@ -40,6 +40,12 @@ place:
     - 'Saturday: 9:00 AM – 9:00 PM'
     - 'Sunday: 9:00 AM – 9:00 PM'
   hoursSource: https://kutaisi.travel/en/5676/bagrati-cathedral/
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [10, 11, 20]
+    weekendQuiet: [10, 20]
+    weekendBusy: [13, 14, 15, 16, 17, 18]
+    venueId: 'ven_5561424847505338795162524145584d5776774b65354c4a496843'
 tags:
   - kutaisi
   - top attraction

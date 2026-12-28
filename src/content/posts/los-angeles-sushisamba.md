@@ -50,6 +50,13 @@ place:
     - 'Friday: 12:00 PM – 1:00 AM'
     - 'Saturday: 12:00 PM – 1:00 AM'
     - 'Sunday: 12:00 PM – 12:00 AM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [12, 13, 14, 15]
+    weekdayBusy: [20, 21]
+    weekendQuiet: [12, 13, 14]
+    weekendBusy: [19, 20, 21, 22]
+    venueId: 'ven_4973633630626c6354594a52416f775f43514b4e5956714a496843'
 ---
 
 The main dining room at SushiSamba sits a little below the rest of the rooftop. It occupies what used to be a swimming pool, with a retractable roof overhead and views across the Hollywood Hills and Beverly Hills.

@@ -40,6 +40,13 @@ place:
     - 'Friday: Open 24 hours'
     - 'Saturday: Open 24 hours'
     - 'Sunday: Open 24 hours'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [7, 8, 9]
+    weekdayBusy: [17, 18, 19, 20, 21]
+    weekendQuiet: [7, 8, 9]
+    weekendBusy: [12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]
+    venueId: 'ven_4d7676557375457843507752636b68417a465a534334424a496843'
 tags:
   - milan
   - top attraction
@@ -56,14 +63,14 @@ faq:
   - q: How long should I spend at Piazza del Duomo?
     a: Allow 20-30 minutes to see the square itself, plus 1-2 hours if you're also visiting the cathedral interior, rooftop terraces, or the Galleria's shops and caf√©s.
   - q: What's the best time of day to visit?
-    a: Early morning before 9am or evening after 7pm are calmest and give the best light on the facade; midday and weekend afternoons draw the biggest crowds.
+    a: Early morning before 10am is calmest and gives the best light on the facade. On weekdays the square is fullest from 5pm to 10pm, on weekends from noon onwards.
   - q: Is it worth buying tickets in advance?
     a: Yes, buying timed-entry tickets online for the Duomo and its rooftop terraces in advance lets you skip the ticket-office queue. Allow extra time for security checks, especially at midday.
   - q: What else is near Piazza del Duomo?
     a: The Royal Palace (Palazzo Reale) sits right on the square, and the Galleria Vittorio Emanuele II arcade opens directly off it, leading toward La Scala opera house a short walk away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
@@ -86,7 +93,7 @@ Overhead, the arcade's iron-and-glass roof throws diagonal light across the caf√
 
 Piazza del Duomo carries a rating near the top of the scale from tens of thousands of reviewers, and it earns that reputation, but it also means the square is rarely empty. Midday and early afternoon, especially on weekends, is when tour groups cluster thickest in front of the cathedral steps. Early morning light, before the crowds arrive and before the sun climbs high enough to flatten the facade's shadows, gives you the best photos and the calmest atmosphere.
 
-Evenings after dinner are a close second: the floodlit facade takes on a warmer, almost golden cast, and the square empties out enough that you can actually hear your own footsteps on the stone.
+Evenings are busier, but worth it for the facade: floodlit, it takes on a warmer, almost golden cast.
 
 ## How to visit like a local
 

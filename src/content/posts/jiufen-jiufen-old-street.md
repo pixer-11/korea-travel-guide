@@ -43,6 +43,13 @@ place:
     - 'Friday: 10:00 AM – 8:00 PM'
     - 'Saturday: 10:00 AM – 8:00 PM'
     - 'Sunday: 10:00 AM – 8:00 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [10, 11]
+    weekdayBusy: [16, 17, 18]
+    weekendQuiet: [10, 11]
+    weekendBusy: [14, 15, 16, 17, 18]
+    venueId: 'ven_38564643716c706b657130525154584664682d37545a634a496843'
 tags:
   - jiufen
   - top attraction
@@ -80,7 +87,7 @@ faq:
       a day-tour minivan from Taipei.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-28'
 ---
 
 The alley announces itself before you see it: a funnel of red lanterns strung so tightly overhead that daylight comes through in patches, and underneath, a slow-moving river of people shuffling past stalls selling taro balls, fish ball soup, and grilled squid on sticks. This is Jishan Street, the spine of Jiufen Old Street, and it's steep, stone steps worn smooth by decades of feet, narrow enough that two people with umbrellas have to turn sideways to pass.
@@ -105,7 +112,7 @@ For food, look for taro balls (芋圓) served hot or cold in sweet syrup, peanut
 
 ## When to go
 
-Jiufen has no shade and no flat ground, so midsummer midday visits are genuinely uncomfortable. Spring and autumn mornings are more forgiving. Given how popular this attraction is, timing matters more than season: arriving right when shops open, before the tour buses unload, gets you the alley nearly to yourself for a short window. Late afternoon into early evening, once the lanterns are lit but before dinner-hour crowds peak, is the second-best option, just know that weekends compress everything into a slow shuffle from about midday onward.
+Jiufen has no shade and no flat ground, so midsummer midday visits are genuinely uncomfortable. Spring and autumn mornings are more forgiving. Given how popular this attraction is, timing matters more than season: arriving right when shops open, before the tour buses unload, gets you the alley nearly to yourself for a short window. Late afternoon into early evening, when the lanterns are lit, is the busiest time of the day, and on weekends the slow shuffle starts soon after lunch.
 
 ## How to visit like a local
 

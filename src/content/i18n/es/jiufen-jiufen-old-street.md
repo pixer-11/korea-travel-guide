@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jiufen-jiufen-old-street
-srcHash: '13530aebbf0a'
+srcHash: 'e3eca6b824cf'
 title: 'la calle vieja de Jiufen: guía de viaje de Jiufen'
 description: La calle vieja de Jiufen es un laberinto empinado de casas de té, puestos de comida y miradores entre montaña y mar, engalanado con farolillos, en el distrito de Ruifang, a unos 45-60 minutos de Taipéi.
 quickAnswer: 'La calle vieja de Jiufen es un laberinto empinado de casas de té, puestos de comida y miradores entre montaña y mar, engalanado con farolillos, en el distrito de Ruifang, a unos 45-60 minutos de Taipéi. Es extremadamente popular, así que conviene ir un día entre semana por la mañana o aprovechar el resplandor de los farolillos al atardecer después de las 5 de la tarde en día laborable: las tardes de fin de semana se llenan hasta los topes. Calcule entre 2 y 3 horas, principalmente a pie, y lleve efectivo para los puestos.'
@@ -46,7 +46,7 @@ En cuanto a la comida, conviene buscar las bolitas de taro (芋圓), servidas ca
 
 Jiufen no tiene sombra ni terreno llano, así que visitarlo a mediodía en pleno verano resulta realmente incómodo. Las mañanas de primavera y otoño son más llevaderas. Dada la popularidad de este lugar, el horario importa más que la estación del año: llegar justo cuando abren los comercios, antes de que descarguen los autobuses turísticos, permite tener el callejón casi para uno mismo durante un breve rato.
 
-La segunda mejor opción es a última hora de la tarde, ya con los farolillos encendidos pero antes de que llegue el pico de gente de la hora de la cena; eso sí, hay que saber que los fines de semana comprimen todo en un lento avanzar a paso de tortuga desde el mediodía en adelante.
+El final de la tarde, con los farolillos ya encendidos, es el momento más concurrido del día, y los fines de semana el lento avanzar a paso de tortuga empieza justo después de comer.
 
 ## Cómo visitarlo como un local
 

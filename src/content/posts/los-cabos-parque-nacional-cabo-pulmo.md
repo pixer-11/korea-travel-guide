@@ -37,6 +37,12 @@ place:
     - "Friday: 8:00 AM – 5:00 PM"
     - "Saturday: 8:00 AM – 5:00 PM"
     - "Sunday: 8:00 AM – 5:00 PM"
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [8]
+    weekendQuiet: [8, 9]
+    weekendBusy: [13, 14, 15]
+    venueId: 'ven_386a42445a6c634950656d525959704c437548576d55474a496843'
 tags:
   - "los cabos"
   - "park"

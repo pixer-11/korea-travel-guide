@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: turin-museo-egizio
-srcHash: '5f99f6ff684e'
+srcHash: 'b0ab9cd0fa39'
 title: 'Museo Egizio: guía de viaje de Turín'
 description: El Museo Egizio, en Via Accademia delle Scienze, en pleno centro de Turín, es el museo de egiptología más antiguo del mundo y alberga la mayor colección de antigüedades egipcias fuera de El Cairo.
-quickAnswer: El Museo Egizio, en Via Accademia delle Scienze, en pleno centro de Turín, es el museo de egiptología más antiguo del mundo y alberga la mayor colección de antigüedades egipcias fuera de El Cairo. Reserva una entrada con horario asignado online, llega justo a la apertura (9:00) o durante las dos últimas horas antes del cierre para evitar la avalancha de grupos turísticos, y calcula entre dos y tres horas para visitarlo como se merece.
+quickAnswer: El Museo Egizio, en Via Accademia delle Scienze, en pleno centro de Turín, es el museo de egiptología más antiguo del mundo y alberga la mayor colección de antigüedades egipcias fuera de El Cairo. Reserva una entrada con horario asignado online, llega justo a la apertura (9:00) para evitar la avalancha de grupos turísticos, y calcula entre dos y tres horas para visitarlo como se merece.
 faq:
   - q: ¿Cuánto tiempo debería dedicar al Museo Egizio?
     a: Calcula entre dos y tres horas para una visita adecuada; los aficionados a la egiptología pueden fácilmente llenar medio día dada la profundidad de las colecciones de papiros y tumbas.
   - q: ¿Necesito reservar entradas con antelación?
     a: Sí, se recomienda encarecidamente reservar online una franja horaria de entrada dada la popularidad del museo; así evitas la cola de compra de entradas en el mismo lugar.
   - q: ¿Cuál es la mejor hora del día para evitar las aglomeraciones?
-    a: Procura llegar justo a la apertura una mañana entre semana o durante las dos últimas horas antes del cierre; de media mañana a media tarde, especialmente los fines de semana, es cuando hay más gente.
+    a: Procura llegar justo a la apertura, mejor entre semana; los fines de semana hay mucha gente desde las 11:00 hasta el cierre.
   - q: ¿Cierra el Museo Egizio algún día en particular?
     a: 'No: el Museo Egizio abre todos los días de la semana, incluidos los lunes. El horario de los lunes es más corto que el resto de la semana (9:00-14:00 en lugar de hasta la tarde-noche), así que planifica en consecuencia, y confirma siempre el horario vigente en la web oficial antes de tu viaje, ya que puede variar según la temporada.'
   - q: ¿Cómo se llega al Museo Egizio desde la estación de tren?
@@ -38,7 +38,7 @@ En la planta superior, no te pierdas la Tumba de Kha y Merit, un conjunto funera
 
 ## Cuándo ir
 
-Con una valoración de 4.7 basada en decenas de miles de reseñas, este es uno de los lugares más visitados de Turín, y atrae multitudes considerables: grupos turísticos, excursiones escolares y visitantes de cruceros o excursiones de un día pasan todos por aquí. No hay datos publicados sobre horas tranquilas específicas de este museo, pero la regla general de las grandes colecciones europeas también se cumple aquí: las mañanas entre semana justo a la apertura y las últimas dos horas antes del cierre suelen ser más tranquilas que la avalancha del mediodía y los fines de semana. Si puedes, evita llegar entre media mañana y media tarde en sábado.
+Con una valoración de 4.7 basada en decenas de miles de reseñas, este es uno de los lugares más visitados de Turín, y atrae multitudes considerables: grupos turísticos, excursiones escolares y visitantes de cruceros o excursiones de un día pasan todos por aquí. Entre semana, las dos primeras horas tras la apertura son las más tranquilas. Los fines de semana las salas están llenas desde las 11:00 hasta el cierre, así que llega a las 9:00.
 
 ## Cómo visitarlo como un local
 

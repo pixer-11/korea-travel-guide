@@ -41,6 +41,11 @@ place:
     - 'Friday: Open 24 hours'
     - 'Saturday: Open 24 hours'
     - 'Sunday: Open 24 hours'
+  busyness:
+    updated: '2026-12-28'
+    weekdayBusy: [15, 16, 17]
+    weekendBusy: [7, 8, 9, 10, 11, 12, 13, 14, 15]
+    venueId: 'ven_384141764c474a64794434523047626e635841314f56454a496843'
 tags:
   - rotorua
   - top attraction

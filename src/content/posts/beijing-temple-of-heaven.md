@@ -34,6 +34,13 @@ place:
   lng: 116.40660559999998
   phone: +86 10 6702 8866
   hoursOmitted: The park gates and the halls keep different hours, both change with the season, and the halls close on Mondays; the guide lists them.
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [7, 18, 19, 20, 21]
+    weekdayBusy: [9, 10, 11, 14, 15, 16]
+    weekendQuiet: [7, 18, 19, 20, 21]
+    weekendBusy: [9, 10, 11, 12, 13, 14, 15, 16]
+    venueId: 'ven_63444c5655304f52346761525544384e4257475f4835364a496843'
 tags:
   - beijing
   - Temple of Heaven

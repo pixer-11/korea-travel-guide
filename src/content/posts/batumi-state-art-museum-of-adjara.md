@@ -27,6 +27,12 @@ place:
   lng: 41.6338805
   phone: +995 422 27 62 28
   hoursOmitted: Sources disagree about Mondays; the text says to check first.
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [10, 11, 18]
+    weekendQuiet: [10, 18]
+    weekendBusy: [12, 13, 14, 15, 16]
+    venueId: 'ven_3865386d62654d6b6c725f5241305a47714772312d32774a496843'
 tags:
   - batumi
   - museum

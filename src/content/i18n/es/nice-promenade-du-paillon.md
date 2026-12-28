@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: nice-promenade-du-paillon
-srcHash: '98432a191605'
+srcHash: '12e3d4a9c67e'
 title: 'Promenade du Paillon: Guía de viaje de Niza'
 description: La Promenade du Paillon es una franja de parque de 20 hectáreas que atraviesa el corazón de Niza (Nice), desde el paseo marítimo hasta el Palais des Expositions, pasando por la Place Masséna y el Museo de Arte Moderno y Contemporáneo (MAMAC).
-quickAnswer: La Promenade du Paillon es una franja de parque de 20 hectáreas que atraviesa el corazón de Niza (Nice), desde el paseo marítimo hasta el Palais des Expositions, pasando por la Place Masséna y el Museo de Arte Moderno y Contemporáneo (MAMAC). Ve por la mañana o al atardecer para evitar la avalancha de después del colegio y de los fines de semana en torno al estanque espejo y las zonas de juego, y calcula una hora para el tramo entre el mar y el MAMAC, más si vas con niños. Es gratuita, abre todos los días a las 7:00 y cierra a las 21:00 de octubre a marzo y a las 23:00 de abril a septiembre. Combina de maravilla con un café en la Place Masséna o un paseo por el casco antiguo, a solo unos pasos.
+quickAnswer: La Promenade du Paillon es una franja de parque de 20 hectáreas que atraviesa el corazón de Niza (Nice), desde el paseo marítimo hasta el Palais des Expositions, pasando por la Place Masséna y el Museo de Arte Moderno y Contemporáneo (MAMAC). Ve por la mañana para evitar la avalancha de después del colegio y de los fines de semana en torno al estanque espejo y las zonas de juego, y calcula una hora para el tramo entre el mar y el MAMAC, más si vas con niños. Es gratuita, abre todos los días a las 7:00 y cierra a las 21:00 de octubre a marzo y a las 23:00 de abril a septiembre. Combina de maravilla con un café en la Place Masséna o un paseo por el casco antiguo, a solo unos pasos.
 faq:
   - q: ¿Cómo se llega a la Promenade du Paillon?
     a: Toma el Tram 1 hasta la parada Masséna, justo en la entrada sur del parque, o camina unos 15 minutos cuesta abajo desde la estación de tren Gare de Nice-Ville.

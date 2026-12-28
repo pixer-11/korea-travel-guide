@@ -50,6 +50,13 @@ place:
     - 'Friday: 4:30 – 10:00 PM'
     - 'Saturday: 4:30 – 10:00 PM'
     - 'Sunday: 9:30 AM – 2:00 PM, 4:30 – 9:00 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [21]
+    weekdayBusy: [19]
+    weekendQuiet: [10, 11, 12, 13, 21]
+    weekendBusy: [17, 18, 19, 20, 21]
+    venueId: 'ven_516875726866685278665552634977784451473963346b4a496843'
 ---
 
 The football connection at 1587 Prime extends all the way to the condiments. Patrick Mahomes and Travis Kelce are co-owners, with Noble 33 as the hospitality partner. The restaurant offers a selection of house-made ketchups for tasting, endorsed by Mahomes. The décor includes subtle references to American football.

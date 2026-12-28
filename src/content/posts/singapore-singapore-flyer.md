@@ -41,6 +41,12 @@ place:
     - 'Friday: 10:00 AM – 10:00 PM'
     - 'Saturday: 10:00 AM – 10:00 PM'
     - 'Sunday: 10:00 AM – 10:00 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [10, 15]
+    weekendQuiet: [10]
+    weekendBusy: [13, 16, 17, 18, 19, 20, 21]
+    venueId: 'ven_3848746c7259324e4c6f6252456a325a6b714e4648567a4a496843'
 tags:
   - singapore
   - top attraction

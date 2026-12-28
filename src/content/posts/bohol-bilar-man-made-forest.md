@@ -37,6 +37,12 @@ place:
     - 'Friday: Open 24 hours'
     - 'Saturday: Open 24 hours'
     - 'Sunday: Open 24 hours'
+  busyness:
+    updated: '2026-12-28'
+    weekdayBusy: [12, 14]
+    weekendQuiet: [7, 8, 9, 19, 20, 22]
+    weekendBusy: [12, 13, 14, 15, 16]
+    venueId: 'ven_382d6b5a4c575462586459524d6a7142686c2d574d33564a496843'
 tags:
   - bohol
   - top attraction

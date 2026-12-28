@@ -38,6 +38,12 @@ place:
     - "Friday: 7:30 AM – 7:30 PM"
     - "Saturday: 7:30 AM – 7:30 PM"
     - "Sunday: 7:30 AM – 7:30 PM"
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [8, 9]
+    weekendQuiet: [8, 9]
+    weekendBusy: [11, 12, 13, 14, 15, 16, 17]
+    venueId: 'ven_3875364e4173706e37324f52596f5956653445386834394a496843'
 tags:
   - "monterrey"
   - "local market"

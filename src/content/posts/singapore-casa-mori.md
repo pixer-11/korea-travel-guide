@@ -37,6 +37,12 @@ place:
     - 'Friday: 11:30 AM – 2:30 PM, 5:30 – 10:30 PM'
     - 'Saturday: 11:00 AM – 10:30 PM'
     - 'Sunday: 11:00 AM – 10:00 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayBusy: [19, 20]
+    weekendQuiet: [11]
+    weekendBusy: [13, 18, 19, 20, 21]
+    venueId: 'ven_38674379496b7a5f79664152456a3262385163784b385f4a496843'
 tags:
   - singapore
   - new & trending

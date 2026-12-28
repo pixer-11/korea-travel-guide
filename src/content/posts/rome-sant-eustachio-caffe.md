@@ -38,6 +38,12 @@ place:
     - 'Friday: 7:30 AM – 12:00 AM'
     - 'Saturday: 7:30 AM – 1:00 AM'
     - 'Sunday: 7:30 AM – 12:00 AM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayBusy: [11]
+    weekendQuiet: [8, 22]
+    weekendBusy: [10, 11, 12, 14, 15, 16, 17]
+    venueId: 'ven_5557534834492d5f4c4c32524d784c67396b305f4334464a496843'
 tags:
   - rome
   - trendy cafe

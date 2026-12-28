@@ -34,6 +34,12 @@ place:
     - "Friday: 9:00 AM – 5:00 PM"
     - "Saturday: 9:00 AM – 5:00 PM"
     - "Sunday: 9:00 AM – 5:00 PM"
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [9]
+    weekendQuiet: [9]
+    weekendBusy: [12, 13, 14, 15]
+    venueId: 'ven_7341477a48717067482d6752303243362d37744d4161694a496843'
 tags:
   - "paihia"
   - "Waitangi Treaty Grounds"

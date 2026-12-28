@@ -41,6 +41,11 @@ place:
     - 'Friday: 10:15 AM – 6:00 PM'
     - 'Saturday: 10:15 AM – 6:00 PM'
     - 'Sunday: 10:15 AM – 6:00 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekendQuiet: [11]
+    weekendBusy: [13, 14, 15, 16]
+    venueId: 'ven_5130356d4152562d49355552737a35525073363448374a4a496843'
 tags:
   - mumbai
   - top attraction

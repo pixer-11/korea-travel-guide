@@ -37,6 +37,12 @@ place:
     - "Friday: Open 24 hours"
     - "Saturday: Open 24 hours"
     - "Sunday: Open 24 hours"
+  busyness:
+    updated: '2026-12-28'
+    weekdayBusy: [13, 14]
+    weekendQuiet: [21, 22]
+    weekendBusy: [12, 13, 14, 15, 16]
+    venueId: 'ven_735f52563555546b5236795267306a783546705f3258364a496843'
 tags:
   - "inverness"
   - "park"

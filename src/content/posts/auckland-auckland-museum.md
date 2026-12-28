@@ -38,6 +38,12 @@ place:
     - "Friday: 10:00 AM – 5:00 PM"
     - "Saturday: 9:00 AM – 5:00 PM"
     - "Sunday: 9:00 AM – 5:00 PM"
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [16, 17]
+    weekendQuiet: [9]
+    weekendBusy: [11, 12, 13, 14, 15]
+    venueId: 'ven_6762655a66674b614e49775230574449747753395834414a496843'
 tags:
   - "auckland"
   - "Auckland War Memorial Museum"

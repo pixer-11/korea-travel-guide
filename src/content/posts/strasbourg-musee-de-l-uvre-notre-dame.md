@@ -35,6 +35,11 @@ place:
     - 'Friday: 10:00 AM – 1:00 PM, 2:00 – 6:00 PM'
     - 'Saturday: 10:00 AM – 6:00 PM'
     - 'Sunday: 10:00 AM – 6:00 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayBusy: [16]
+    weekendBusy: [10, 11, 12, 13, 14, 15, 16, 17]
+    venueId: 'ven_417a6c745967446448433652636b6c49503164434557634a496843'
 tags:
   - strasbourg
   - top attraction

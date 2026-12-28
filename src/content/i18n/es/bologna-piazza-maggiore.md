@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bologna-piazza-maggiore
-srcHash: 'fa49926d5437'
+srcHash: '139309556125'
 title: 'Piazza Maggiore: guía de viaje de Bolonia'
 description: Piazza Maggiore es el corazón medieval de Bolonia, enmarcado por la fachada de mármol inacabada de la Basílica de San Petronio, el almenado Palazzo d'Accursio y el Palazzo dei Notai, y la vecina Piazza del Nettuno con la fuente de bronce de Neptuno de Giambologna.
 quickAnswer: Piazza Maggiore es el corazón medieval de Bolonia, enmarcado por la fachada de mármol inacabada de la Basílica de San Petronio, el almenado Palazzo d'Accursio y el Palazzo dei Notai, y la vecina Piazza del Nettuno con la fuente de bronce de Neptuno de Giambologna. Es gratuita, está abierta todo el día, y se disfruta mejor a primera hora de la mañana (antes de las 9h) o después de cenar, ya que a mediodía y al caer la tarde es cuando hay más afluencia. Reserva entre 45 minutos y una hora solo para sentarte, contemplar el ladrillo visto y recorrer los soportales del perímetro.
@@ -42,7 +42,7 @@ Aquí no hay aparcamiento: es centro histórico peatonal, y eso forma parte de l
 
 Con más de 88.000 reseñas y una valoración de 4.7, este es el lugar más visitado de Bolonia, así que no esperes soledad al mediodía. A primera hora de la mañana, antes de que las tiendas y los cafés abran del todo, la plaza pertenece a corredores, palomas y bicicletas de reparto: la luz baja incide de forma rasante sobre el ladrillo y el mármol de la fachada de San Petronio brilla con un tono rosado.
 
-Por la noche, después de cenar, también se respira cierta tranquilidad, con la basílica iluminada y estudiantes repantigados en los escalones bajos de la iglesia. Desde el mediodía hasta el atardecer es cuando más afluencia hay de grupos turísticos, artistas callejeros y gente almorzando; si estás aquí en ese momento, trátalo como un lugar de paso en lugar de una parada prolongada, y vuelve más tarde.
+Entre semana, por la noche, después de cenar, también se respira cierta tranquilidad, con la basílica iluminada y estudiantes repantigados en los escalones bajos de la iglesia. Los fines de semana la plaza sigue llena hasta tarde. Desde el mediodía hasta el atardecer es cuando más afluencia hay de grupos turísticos, artistas callejeros y gente almorzando; si estás aquí en ese momento, trátalo como un lugar de paso en lugar de una parada prolongada, y vuelve más tarde.
 
 ## Cómo visitarla como un local
 

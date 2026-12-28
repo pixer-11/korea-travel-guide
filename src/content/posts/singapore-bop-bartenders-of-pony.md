@@ -49,6 +49,11 @@ place:
     - 'Friday: 6:00 PM – 2:00 AM'
     - 'Saturday: 6:00 PM – 2:00 AM'
     - 'Sunday: 6:00 PM – 1:00 AM'
+  busyness:
+    updated: '2026-12-28'
+    weekendQuiet: [18, 19]
+    weekendBusy: [20, 21, 22]
+    venueId: 'ven_6f303178576d47556c754352456a325a4538587a52396b4a496843'
 ---
 
 At BOP (Bartenders of Pony) in Singapore, the Iced Somaek pairs draught beer with shaved soju ice. In February 2026, Wallpaper described the ice as a topping for the beer. The bar's cocktail menu draws on Korean ingredients and drinking rituals as well as familiar cocktail recipes.

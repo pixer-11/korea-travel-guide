@@ -38,16 +38,17 @@ place:
     - 'Friday: 8:00 AM – 5:00 PM'
     - 'Saturday: 8:00 AM – 5:00 PM'
     - 'Sunday: 8:00 AM – 5:00 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [8, 9]
+    weekdayBusy: [16]
+    weekendQuiet: [8]
+    weekendBusy: [13, 14, 15, 16]
+    venueId: 'ven_30736537446266776b7141524d547162437533786959694a496843'
 tags:
   - cebu
   - top attraction
-quickAnswer: >-
-  Fort San Pedro sits at the edge of Plaza Independencia in downtown Cebu City,
-  a squat triangular stone fortress you can walk through in 30–45 minutes. It's
-  a well-visited landmark (4.2 stars, nearly 8,000 reviews), so aim for the
-  morning right after opening or later in the afternoon to avoid tour-bus
-  clusters. Combine it with the nearby Malacañang sa Sugbo and the Cebu port
-  pier area for a half-day of Spanish-colonial history.
+quickAnswer: Fort San Pedro sits at the edge of Plaza Independencia in downtown Cebu City, a squat triangular stone fortress you can walk through in 30–45 minutes. It's a well-visited landmark (4.2 stars, nearly 8,000 reviews), so aim for the morning right after opening to avoid tour-bus clusters. Combine it with the nearby Malacañang sa Sugbo and the Cebu port pier area for a half-day of Spanish-colonial history.
 faq:
   - q: How long should I spend at Fort San Pedro?
     a: 'Most visitors spend 30–45 minutes: about 20 minutes for the small museum rooms and the rest walking the ramparts and courtyard garden.'
@@ -61,7 +62,7 @@ faq:
     a: Go shortly after opening in the morning or later in the afternoon. Mid-morning through early afternoon tends to draw tour groups and school trips since this is one of Cebu's most-visited landmarks.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-30'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
@@ -88,7 +89,7 @@ The fort works best as one stop on a walking loop through Cebu's colonial core. 
 
 ## When to go
 
-Cebu's heat builds fast, so mornings shortly after opening are noticeably more comfortable for walking the exposed ramparts. There's little shade once you're up on the walls. Because this is one of the most visited heritage sites in the city, expect tour groups and school trips through mid-morning into early afternoon; things generally thin out again in the late afternoon before closing. Dry season, roughly December through May, gives you the best odds of clear views from the ramparts out toward the harbor, though it's also warmer.
+Cebu's heat builds fast, so mornings shortly after opening are noticeably more comfortable for walking the exposed ramparts. There's little shade once you're up on the walls. Because this is one of the most visited heritage sites in the city, expect tour groups and school trips through mid-morning into early afternoon; the last hour before closing fills up again. Dry season, roughly December through May, gives you the best odds of clear views from the ramparts out toward the harbor, though it's also warmer.
 
 ## How to visit like a local
 

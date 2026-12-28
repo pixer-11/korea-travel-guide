@@ -41,6 +41,12 @@ place:
     - 'Friday: 9:00 AM – 10:00 PM'
     - 'Saturday: 9:00 AM – 10:00 PM'
     - 'Sunday: 9:00 AM – 10:00 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [9, 20, 21]
+    weekendQuiet: [9, 21]
+    weekendBusy: [11, 12, 13, 14, 15, 16, 17]
+    venueId: 'ven_494f42616733776941534d52383143703035584853576a4a496843'
 tags:
   - sapporo
   - top attraction

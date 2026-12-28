@@ -40,17 +40,17 @@ place:
     - 'Friday: 8:00 AM – 8:00 PM'
     - 'Saturday: 8:00 AM – 8:00 PM'
     - 'Sunday: 8:00 AM – 8:00 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [8, 9, 10]
+    weekdayBusy: [15, 16, 17]
+    weekendQuiet: [8, 9]
+    weekendBusy: [15, 16, 17, 18]
+    venueId: 'ven_4d7a784b463662716b646252517a53394a6c704d695a634a496843'
 tags:
   - hangzhou
   - top attraction
-quickAnswer: >-
-  Leifeng Pagoda sits on Sunset Hill at the southern edge of West Lake, at 15
-  Nan Shan Lu — the golden five-story tower you see gleaming across the water in
-  every classic Hangzhou postcard. Budget 1.5–2 hours: ride the escalator up
-  through the excavated ruins of the original 975 AD foundation, then climb the
-  modern tower for a panorama over West Lake. Go early morning or on a weekday
-  afternoon to avoid tour groups, since despite its fame it's still relatively
-  uncrowded compared to the lake's other big-name sights.
+quickAnswer: 'Leifeng Pagoda sits on Sunset Hill at the southern edge of West Lake, at 15 Nan Shan Lu — the golden five-story tower you see gleaming across the water in every classic Hangzhou postcard. Budget 1.5–2 hours: ride the escalator up through the excavated ruins of the original 975 AD foundation, then climb the modern tower for a panorama over West Lake. Go between 8am and 10am to avoid tour groups; from 3pm to about 6pm the pagoda is at its busiest.'
 faq:
   - q: How do I get to Leifeng Pagoda without a car?
     a: >-
@@ -79,7 +79,7 @@ faq:
       the Su Causeway across West Lake makes a natural next stop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-05'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
@@ -102,10 +102,10 @@ Public buses (routes such as Y2 and K4) stop within a few minutes' walk. If you'
 
 ## When to go
 
-Set aside about 1.5 to 2 hours, more if you want to linger over the relief carvings on each floor. Early morning, shortly after opening, gives you the clearest light for photos over the lake and the thinnest crowds moving through the ruins chamber. Weekday afternoons are also noticeably calmer than weekends, when domestic tour groups tend to cluster around midday. Despite its postcard fame, Leifeng Pagoda draws a lighter crowd than West Lake's other headline stops, so even on a moderately busy day you're unlikely to feel jostled.
+Set aside about 1.5 to 2 hours, more if you want to linger over the relief carvings on each floor. Early morning, shortly after opening, gives you the clearest light for photos over the lake and the thinnest crowds moving through the ruins chamber. The busiest hours are from 3pm to about 6pm, on weekdays as well as weekends. Despite its postcard fame, Leifeng Pagoda draws a lighter crowd than West Lake's other headline stops, so even on a moderately busy day you're unlikely to feel jostled.
 
 ## How to visit like a local
 
 Buy your ticket at the gate or through a Chinese ticketing app (Meituan or Ctrip both list it), cash and mobile payment via Alipay or WeChat Pay are both accepted, and card machines are less reliable, so don't count on a foreign card working smoothly. There's no need to book far ahead; queues are short enough that walking up on the day works fine outside major holidays.
 
-Wear shoes with grip. The escalators inside are steep and the ruins chamber floor is uneven stone. The mistake most first-time visitors make is treating this as a quick photo-op from outside and skipping the interior entirely; the excavated foundation and the legend murals are the actual substance of the visit, not the exterior shell. If you want the view without the crowds, time your climb to the top deck for late afternoon, when the light softens over the lake and day-trip groups have started heading back toward their buses.
+Wear shoes with grip. The escalators inside are steep and the ruins chamber floor is uneven stone. The mistake most first-time visitors make is treating this as a quick photo-op from outside and skipping the interior entirely; the excavated foundation and the legend murals are the actual substance of the visit, not the exterior shell. If you want the view without the crowds, climb to the top deck in the morning; the light over the lake is softest in the late afternoon, but that is also when most people are up there.

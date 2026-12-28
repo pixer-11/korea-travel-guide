@@ -36,6 +36,12 @@ place:
   lng: -0.11951919999999999
   phone: +44 20 7967 8021
   hoursOmitted: 'hours change by date: 11am-6pm on most term-time weekdays, 10am-8:30pm at spring weekends, in school holidays and in June and July, closed for maintenance in January; the listing showed one season as if it held all year. Calendar: https://www.londoneye.com/plan-your-visit/before-you-visit/opening-hours/'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [11, 18]
+    weekendQuiet: [18]
+    weekendBusy: [13, 14, 15, 16, 17]
+    venueId: 'ven_49556b7a66424a4a6f756b52676b64456b4c41536e32634a496843'
 tags:
   - london
   - top attraction

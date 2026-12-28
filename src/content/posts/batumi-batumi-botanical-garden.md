@@ -37,6 +37,13 @@ place:
     - 'Friday: 9:00 AM – 8:00 PM'
     - 'Saturday: 9:00 AM – 8:00 PM'
     - 'Sunday: 9:00 AM – 8:00 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [9, 10]
+    weekdayBusy: [14, 15, 16]
+    weekendQuiet: [9, 10, 11]
+    weekendBusy: [13, 14, 15, 16, 17]
+    venueId: 'ven_386a6565465a307670706a52415558396832576d7457434a496843'
 tags:
   - batumi
   - Batumi Botanical Garden

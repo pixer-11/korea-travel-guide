@@ -37,6 +37,11 @@ place:
     - "Friday: 10:00 AM – 6:00 PM"
     - "Saturday: 10:00 AM – 6:00 PM"
     - "Sunday: 10:00 AM – 6:00 PM"
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [17]
+    weekendBusy: [10, 11, 12, 13, 14]
+    venueId: 'ven_6f4a5166795036746f4a4d5230474f764764725961526e4a496843'
 tags:
   - "wellington"
   - "Te Papa Tongarewa"
@@ -54,7 +59,7 @@ faq:
     a: Oriental Bay beach and Cuba Street are each about 10 minutes' walk away. Wellington Museum is on Queens Wharf, and the Cable Car leaves from Lambton Quay.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-28'
 ---
 
 ## Six floors on the harbour edge
@@ -78,7 +83,7 @@ You need three to four hours to see all of it without rushing. With two hours, p
 
 Te Papa treats the marae as a living space, not a display. You don't have to take your shoes off to visit it, and visitors keep their voices down inside. Ask before photographing taonga (treasured objects) in areas where signs request it. Staff wearing name badges, called hosts, will explain protocol if you ask.
 
-Sign up for daily guided tours at the Level 2 ticket desk. Family activities start from the ground floor information desk. Taking a guided tour is the quickest way to make sense of the Māori collections. Payment in the shop and cafés is contactless card as standard. Tipping is not expected in New Zealand. Go at the 10am opening if you can: you get about an hour before school groups fill the nature galleries.
+Sign up for daily guided tours at the Level 2 ticket desk. Family activities start from the ground floor information desk. Taking a guided tour is the quickest way to make sense of the Māori collections. Payment in the shop and cafés is contactless card as standard. Tipping is not expected in New Zealand. On a weekday, go at the 10am opening if you can: you get about an hour before school groups fill the nature galleries. On weekends it is busiest from opening until about 3pm, so come later in the afternoon.
 
 The museum is open from 10am to 6pm every day except Christmas Day. International visitors aged 16 and over need an entry ticket, available online or at the museum.
 

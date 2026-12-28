@@ -33,10 +33,17 @@ place:
     - 'Friday: 7:00 AM – 9:00 PM'
     - 'Saturday: 7:00 AM – 9:00 PM'
     - 'Sunday: 7:00 AM – 9:00 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [7, 8, 9, 20]
+    weekdayBusy: [15, 16]
+    weekendQuiet: [7, 8, 9]
+    weekendBusy: [12, 13, 14, 15, 16, 17, 18, 19]
+    venueId: 'ven_514e6b51444d35515738365249527a615071354c4134744a496843'
 tags:
   - nice
   - top attraction
-quickAnswer: The Promenade du Paillon is a 20-hectare ribbon of parkland through the heart of Nice, running from the seafront past Place Masséna and the Museum of Modern and Contemporary Art (MAMAC) to the Palais des Expositions. Come in the morning or early evening to avoid the after-school and weekend crush around the mirror pool and playgrounds, and budget an hour for the stretch between the sea and MAMAC, longer if you have kids in tow. It's free and opens daily at 7am, closing at 9pm from October to March and at 11pm from April to September. Pair it with a coffee on Place Masséna or a wander into the Old Town, just steps away.
+quickAnswer: The Promenade du Paillon is a 20-hectare ribbon of parkland through the heart of Nice, running from the seafront past Place Masséna and the Museum of Modern and Contemporary Art (MAMAC) to the Palais des Expositions. Come in the morning to avoid the after-school and weekend crush around the mirror pool and playgrounds, and budget an hour for the stretch between the sea and MAMAC, longer if you have kids in tow. It's free and opens daily at 7am, closing at 9pm from October to March and at 11pm from April to September. Pair it with a coffee on Place Masséna or a wander into the Old Town, just steps away.
 faq:
   - q: How do I get to the Promenade du Paillon?
     a: Take Tram 1 to the Masséna stop, right at the park's southern entrance, or walk about 15 minutes downhill from Gare de Nice-Ville train station.
@@ -50,7 +57,7 @@ faq:
     a: The Old Town (Vieux Nice) and Cours Saleya market are a few minutes' walk east, and Place Masséna anchors the southern entrance. To the north, the park passes the MAMAC modern art museum, which reopened on 22 December 2026.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-28'
 ---
 ## Why go
 

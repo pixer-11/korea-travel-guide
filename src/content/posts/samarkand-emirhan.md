@@ -50,6 +50,13 @@ place:
     - 'Friday: 11:00 AM – 11:00 PM'
     - 'Saturday: 11:00 AM – 11:00 PM'
     - 'Sunday: 11:00 AM – 11:00 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [11, 12, 13]
+    weekdayBusy: [18, 19, 20, 21]
+    weekendQuiet: [11, 12, 13, 14, 15, 16]
+    weekendBusy: [18, 19, 20, 21]
+    venueId: 'ven_63766458477a4f312d5137523854545a6370487566326d4a496843'
 ---
 
 EMIRHAN's open-air rooftop terrace overlooks the madrasas of Registan Square in Samarkand. The restaurant also has two floors of indoor dining. Musicians perform in the evenings.

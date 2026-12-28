@@ -36,6 +36,13 @@ place:
     - "Friday: Open 24 hours"
     - "Saturday: Open 24 hours"
     - "Sunday: Open 24 hours"
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [7, 8, 9, 10]
+    weekdayBusy: [14, 15, 16, 17, 18, 19, 20, 21, 22]
+    weekendQuiet: [7, 8, 9, 10]
+    weekendBusy: [13, 14, 15, 16, 17, 18, 19, 20, 21, 22]
+    venueId: 'ven_4d4e51534a4f37546c522d524145524d6f766a776259684a496843'
 tags:
   - "tbilisi"
   - "Bridge of Peace"

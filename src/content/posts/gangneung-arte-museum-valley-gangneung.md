@@ -37,6 +37,12 @@ place:
     - 'Friday: 10:00 AM – 8:00 PM'
     - 'Saturday: 10:00 AM – 8:00 PM'
     - 'Sunday: 10:00 AM – 8:00 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [10, 17, 18, 19]
+    weekendQuiet: [18, 19]
+    weekendBusy: [11, 12, 13, 14, 15, 16, 17]
+    venueId: 'ven_67713245532d75426e3459525554596e4c326e3375556f4a496843'
 tags:
   - gangneung
   - hidden gem

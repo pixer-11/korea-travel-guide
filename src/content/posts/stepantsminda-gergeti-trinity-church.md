@@ -37,6 +37,13 @@ place:
     - "Friday: 9:00 AM – 6:00 PM"
     - "Saturday: 9:00 AM – 6:00 PM"
     - "Sunday: 9:00 AM – 6:00 PM"
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [9, 10, 11]
+    weekdayBusy: [14, 15, 16]
+    weekendQuiet: [9, 10]
+    weekendBusy: [13, 14, 15, 16, 17]
+    venueId: 'ven_554678517a6b374463464b524155523141536f7a4259304a496843'
 tags:
   - "stepantsminda"
   - "Gergeti Trinity Church"

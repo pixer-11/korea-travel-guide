@@ -40,6 +40,11 @@ place:
     - 'Friday: 8:15 AM – 6:30 PM'
     - 'Saturday: 8:15 AM – 6:30 PM'
     - 'Sunday: 8:15 AM – 6:30 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayBusy: [11, 12, 13, 14, 15, 16]
+    weekendBusy: [11, 12, 13, 14, 15, 16]
+    venueId: 'ven_3073333369386d7754637a524d684b5542516a46445a674a496843'
 tags:
   - florence
   - Uffizi Gallery

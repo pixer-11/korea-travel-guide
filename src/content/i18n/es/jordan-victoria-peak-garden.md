@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: jordan-victoria-peak-garden
-srcHash: 'a5ea308d3176'
+srcHash: '4b86cff698d4'
 title: 'Victoria Peak Garden: Guía de viaje de Hong Kong (4.5★)'
 description: 'En lo alto de Mount Austin Road, en la isla de Hong Kong, se encuentra Victoria Peak Garden, al que se llega tras una breve caminata cuesta arriba dejando atrás las multitudes de la Peak Tower. Abre las 24 horas y la entrada es gratuita. 4.5★ (2.800 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En lo alto de Mount Austin Road, en la isla de Hong Kong, se encuentra Victoria Peak Garden, al que se llega tras una breve caminata cuesta arriba dejando atrás las multitudes de la Peak Tower. Abre las 24 horas y no cobra entrada. Para disfrutar de las vistas más despejadas y tranquilas sobre la ciudad y el puerto, conviene ir a primera hora de la mañana o después del atardecer. Basta con 30-45 minutos, aunque si se lleva algo para picar puede alargarse la visita.
+quickAnswer: En lo alto de Mount Austin Road, en la isla de Hong Kong, se encuentra Victoria Peak Garden, al que se llega tras una breve caminata cuesta arriba dejando atrás las multitudes de la Peak Tower. Abre las 24 horas y no cobra entrada. Para disfrutar de las vistas más despejadas y tranquilas sobre la ciudad y el puerto, conviene ir a primera hora de la mañana. Basta con 30-45 minutos, aunque si se lleva algo para picar puede alargarse la visita.
 faq:
   - q: ¿Cómo se llega a Victoria Peak Garden?
     a: Tome el Peak Tram desde Garden Road, en Central, hasta la estación superior y luego camine unos 15-20 minutos cuesta arriba por Mount Austin Road. Los autobuses y los taxis hasta el Peak son alternativas útiles si la cola del tranvía es larga.
   - q: ¿Hay que pagar entrada en Victoria Peak Garden?
     a: No, el acceso al jardín es gratuito y permanece abierto las 24 horas del día, a diferencia de los miradores de pago de la cercana Peak Tower.
   - q: ¿Cuál es el mejor momento para visitarlo?
-    a: Los días despejados entre octubre y diciembre ofrecen la mejor visibilidad del perfil urbano. Para evitar aglomeraciones conviene ir a media mañana; el atardecer es una opción popular, aunque también más concurrida.
+    a: Los días despejados entre octubre y diciembre ofrecen la mejor visibilidad del perfil urbano. Para evitar aglomeraciones conviene ir antes de las 11:00; el atardecer es una opción popular, aunque también más concurrida.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: La mayoría de los visitantes pasa entre 30 y 45 minutos, más si se lleva un picnic o si se continúa por los senderos cercanos de Lugard Road o Harlech Road.
   - q: ¿Qué más hay cerca si se quiere ver algo más?
@@ -44,7 +44,7 @@ Conviene llevar algo de comer y plantearlo como una parada para picnic, ya que a
 
 El jardín permanece abierto las 24 horas, todos los días, algo poco habitual entre las atracciones de Hong Kong y que conviene tener en cuenta al planificar la visita. Los días despejados y secos entre octubre y diciembre ofrecen la mejor visibilidad, ya que en verano la neblina y las nubes suelen difuminar la vista del puerto.
 
-El atardecer atrae a mucha gente, por razones obvias, así que quien busque disfrutar de la vista sin pelear por un sitio junto a la barandilla debería optar por media mañana. Las visitas nocturnas son aún más tranquilas y regalan las luces de la ciudad extendidas abajo, aunque el camino de subida no está iluminado en algunos tramos, así que conviene llevar una linterna o usar la del teléfono.
+El atardecer atrae a mucha gente, por razones obvias, así que quien busque disfrutar de la vista sin pelear por un sitio junto a la barandilla debería llegar antes de las 11:00. Las visitas nocturnas regalan las luces de la ciudad extendidas abajo, aunque el camino de subida no está iluminado en algunos tramos, así que conviene llevar una linterna o usar la del teléfono.
 
 ## Cómo visitarlo como un local
 

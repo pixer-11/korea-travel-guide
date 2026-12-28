@@ -41,6 +41,13 @@ place:
     - 'Saturday: Open 24 hours'
     - 'Sunday: Open 24 hours'
   priceLevel: 2
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [7, 8, 9]
+    weekdayBusy: [11, 12, 13, 18, 19, 20, 21, 22]
+    weekendQuiet: [7, 8, 9, 10, 11]
+    weekendBusy: [18, 19, 20, 21, 22]
+    venueId: 'ven_307636546a49444b304c5952456a325a3051346c3659354a496843'
 tags:
   - singapore
   - local restaurant
@@ -81,7 +88,7 @@ Lau Pa Sat sits at 18 Raffles Quay, wedged between Robinson Road and the Raffles
 
 ## When to go
 
-Lunch here, roughly 11:30am to 2pm on weekdays, is the peak crush. Office workers pour out of the surrounding towers and stalls sell out of popular dishes fast. If you want to sit down without circling for a table, aim for before 11:30am or after 2pm. Dinner is calmer inside the hall itself, while Satay Street runs from 7pm to 3am on weekdays and from 3pm to 3am on weekends, when it draws a mixed crowd of tourists, locals, and after-work drinkers.
+Lunch here, roughly 11:30am to 2pm on weekdays, is the peak crush. Office workers pour out of the surrounding towers and stalls sell out of popular dishes fast. If you want to sit down without circling for a table, aim for before 11:30am or after 2pm. The hall fills up again from 6pm. Satay Street runs from 7pm to 3am on weekdays and from 3pm to 3am on weekends, when it draws a mixed crowd of tourists, locals, and after-work drinkers.
 
 ## How to visit like a local
 

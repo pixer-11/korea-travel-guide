@@ -39,6 +39,10 @@ place:
     - 'Friday: 11:00 AM – 6:00 PM'
     - 'Saturday: 11:00 AM – 6:00 PM'
     - 'Sunday: 2:30 – 7:00 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekendQuiet: [18]
+    venueId: 'ven_51656e67323135653057355230674573645256316555674a496843'
 tags:
   - seville
   - Seville Cathedral and Giralda

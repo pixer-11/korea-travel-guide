@@ -46,17 +46,17 @@ place:
     - 'Friday: Open 24 hours'
     - 'Saturday: Open 24 hours'
     - 'Sunday: Open 24 hours'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [7, 8]
+    weekdayBusy: [11, 12, 13, 17, 18, 19, 20]
+    weekendQuiet: [7, 8]
+    weekendBusy: [11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+    venueId: 'ven_3474654b52393766576b4352305155364f36496e7a544d4a496843'
 tags:
   - san sebastian
   - hidden gem
-quickAnswer: >-
-  Haizearen Orrazia ("The Comb of the Wind") sits at the far western end of
-  Ondarreta beach, where the promenade dead-ends into the rocks below Monte
-  Igueldo. It's free, unstaffed, and open all day and night, so the real trick
-  is timing: go at sunrise or just before sunset on a weekday to have the iron
-  claws and the crashing surf mostly to yourself, since midday and weekends draw
-  the heaviest crowds. Budget 20–30 minutes there, more if you walk the full
-  length of La Concha and Ondarreta to reach it.
+quickAnswer: 'Haizearen Orrazia ("The Comb of the Wind") sits at the far western end of Ondarreta beach, where the promenade dead-ends into the rocks below Monte Igueldo. It''s free, unstaffed, and open all day and night, so the real trick is timing: go before 9am to have the iron claws and the crashing surf mostly to yourself, since midday, early evenings and weekends draw the heaviest crowds. Budget 20–30 minutes there, more if you walk the full length of La Concha and Ondarreta to reach it.'
 faq:
   - q: How do I get to Haizearen Orrazia (Comb of the Wind)?
     a: Walk the seafront promenade from La Concha/Ondarreta beach (about 30–40 minutes from the Old Town), or take a bus running toward Ondarreta/Igueldo, which drops you a few minutes' walk away. It sits right at the base of the Monte Igueldo funicular.
@@ -69,7 +69,7 @@ faq:
   - q: What's nearby worth combining with the visit?
     a: Ondarreta beach, the Miramar Palace gardens, and the Monte Igueldo funicular and viewpoint are all within a 10-minute walk.
 aiGenerated: true
-updatedDate: '2026-11-15'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
@@ -94,7 +94,7 @@ There's no ticket booth, no signage beyond a small plaque, no gift shop, just th
 
 ## When to go
 
-Because it's an open-air public sculpture with no gate, it's accessible 24 hours a day, every day of the week. There's genuinely no wrong hour by the rules, only a wrong hour by the crowds. Sunrise and the hour before sunset are the calmest and most photogenic, with soft raking light on the rust-colored iron and far fewer people in your shot.
+Because it's an open-air public sculpture with no gate, it's accessible 24 hours a day, every day of the week. There's genuinely no wrong hour by the rules, only a wrong hour by the crowds. Sunrise is the calmest and most photogenic time, with soft raking light on the rust-colored iron and far fewer people in your shot. The light before sunset is just as good, but you share it with the evening walkers.
 
 Midday in summer, especially weekends, brings tour groups walking the promenade from La Concha, so the little viewing plaza can feel genuinely packed. Storm season (autumn through winter) is when the sculpture earns its reputation, with waves breaking dramatically over the rocks, just stay behind the railings, as the swell here is stronger than it looks.
 

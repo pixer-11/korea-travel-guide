@@ -41,6 +41,10 @@ place:
     - 'Friday: 9:00 AM – 6:00 PM'
     - 'Saturday: 9:00 AM – 6:00 PM'
     - 'Sunday: 9:00 AM – 6:00 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekendBusy: [9, 10, 11, 12, 13, 14, 15, 16, 17]
+    venueId: 'ven_674c2d4c3733736c534a6c526f694d68755841475135764a496843'
 tags:
   - fremantle
   - local market
@@ -58,7 +62,7 @@ faq:
     a: The South Terrace café strip starts at the door. Fremantle Prison is a short walk uphill. The Fishing Boat Harbour, Esplanade Park and the Round House are all within about 10–15 minutes on foot.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-18'
+updatedDate: '2026-12-28'
 ---
 
 ## A Victorian hall that still trades
@@ -81,7 +85,7 @@ Driving works, but Fremantle's weekend parking fills fast. Paid parking is sprea
 
 ## Working the aisles
 
-Weekends get crowded because everyone else has the same free day. Arriving close to the 9am opening usually means room to browse before the lunch crowd turns up. On Friday the hall is often calmer, since most people are at work.
+Weekends get crowded because everyone else has the same free day. On Friday the hall is often calmer, since most people are at work, and arriving close to the 9am opening usually means room to browse before the lunch crowd turns up. On Saturday and Sunday it is busy from the start.
 
 How the stalls operate:
 - **Paying:** tap-and-go cards are standard. Carry a little cash for the odd small stall that only takes notes.

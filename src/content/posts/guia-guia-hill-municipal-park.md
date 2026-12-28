@@ -38,6 +38,13 @@ place:
     - "Friday: Open 24 hours"
     - "Saturday: Open 24 hours"
     - "Sunday: Open 24 hours"
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [7]
+    weekdayBusy: [10, 11, 12, 20, 21]
+    weekendQuiet: [7]
+    weekendBusy: [9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+    venueId: 'ven_3041493252746b3679796752515441363574696874566a4a496843'
 tags:
   - "guia"
   - "park"

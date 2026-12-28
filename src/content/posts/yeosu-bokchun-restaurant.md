@@ -30,23 +30,22 @@ place:
     - 'Friday: 9:00 AM – 9:00 PM'
     - 'Saturday: 9:00 AM – 9:00 PM'
     - 'Sunday: 9:00 AM – 9:00 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayBusy: [11, 12, 13]
+    weekendBusy: [9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    venueId: 'ven_417238772d574a6874397a5255546259726449744253394a496843'
 tags:
   - yeosu
   - street food
-quickAnswer: >-
-  Bokchun Restaurant is a long-running local spot in Yeosu's old downtown
-  (Gyodong area) known for hearty Jeollanam-do-style home cooking, especially
-  fish-based stews and banchan spreads. With a 4.2 rating across 941 reviews and
-  mid-range pricing, it's best visited at lunch on a weekday to avoid the dinner
-  rush and to see the banchan at its freshest. Budget 45–60 minutes and pair it
-  with a stroll through nearby Jongpo or Gyodong market streets.
+quickAnswer: Bokchun Restaurant is a long-running local spot in Yeosu's old downtown (Gyodong area) known for hearty Jeollanam-do-style home cooking, especially fish-based stews and banchan spreads. With a 4.2 rating across 941 reviews and mid-range pricing, it's best visited on a weekday after 2pm, once the lunch rush is over. Budget 45–60 minutes and pair it with a stroll through nearby Jongpo or Gyodong market streets.
 faq:
   - q: How do I get to Bokchun Restaurant without a car?
     a: Take a taxi from Yeosu Expo Station or central Yeosu into the Gyo-dong neighborhood; it's a short, inexpensive ride (around 10–15 minutes) from the main train/bus terminals. Public bus routes also serve the older downtown, but a taxi is simplest if you don't read Korean bus signage.
   - q: How much does a meal cost?
     a: It's priced at a mid-range level, typical for a Korean home-style seafood restaurant. Expect set meals or shared dishes priced per person rather than steep à la carte pricing, but confirm current menu prices on arrival since they can shift.
   - q: What's the best time to visit to avoid a wait?
-    a: Weekday lunch is the quietest window. Dinner service and weekends, especially during Yeosu's summer tourist season and the fireworks festival period, tend to be busiest.
+    a: On a weekday, come after the 11am to 2pm lunch rush. Weekday lunch and weekends, especially during Yeosu's summer tourist season and the fireworks festival period, tend to be busiest.
   - q: How long should I plan for the meal?
     a: Budget about 45–60 minutes for a full sit-down meal with banchan, longer if you're sharing several dishes across a larger group.
   - q: What's nearby to combine with a visit?
@@ -79,7 +78,7 @@ Afterward, walk off the meal in the surrounding Gyodong/Jongpo area, where Yeosu
 
 ## When to go
 
-Lunch on a weekday is the easiest time to get a table without a wait, and it lets you see the banchan freshly set rather than picked over from an earlier dinner service. Yeosu draws heavy domestic tourist traffic in summer (July–August) for its coastal scenery and night views, and around the Yeosu International Fireworks Festival dates, so a restaurant like this in an older neighborhood can still see spillover crowds during those peaks. Spring and autumn are calmer, with milder weather for the walk to and from the restaurant.
+After 2pm on a weekday is the easiest time to get a table without a wait. Yeosu draws heavy domestic tourist traffic in summer (July–August) for its coastal scenery and night views, and around the Yeosu International Fireworks Festival dates, so a restaurant like this in an older neighborhood can still see spillover crowds during those peaks. Spring and autumn are calmer, with milder weather for the walk to and from the restaurant.
 
 ## How to visit like a local
 

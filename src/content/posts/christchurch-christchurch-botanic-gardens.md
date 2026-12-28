@@ -30,6 +30,12 @@ place:
   lng: 172.6232211
   phone: +64 3 941 7590
   hoursOmitted: 'season: gates close 6:30pm, 8:30pm or 9pm depending on the month (Christchurch City Council)'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [7, 8, 9, 18, 19, 20]
+    weekendQuiet: [7, 8, 20]
+    weekendBusy: [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    venueId: 'ven_676c44357349733958735252306d4d637364474746664e4a496843'
 tags:
   - "christchurch"
   - "top attraction"

@@ -36,6 +36,12 @@ place:
     - 'Friday: 6:00 AM – 12:00 AM'
     - 'Saturday: Open 24 hours'
     - 'Sunday: Open 24 hours'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [7]
+    weekdayBusy: [12, 13]
+    weekendBusy: [11, 12, 13, 16, 17, 18, 19, 20, 21]
+    venueId: 'ven_73436d3235706562574f6652456a323859526833642d714a496843'
 tags:
   - singapore
   - street food

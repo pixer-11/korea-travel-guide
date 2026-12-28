@@ -40,6 +40,13 @@ place:
     - 'Friday: 8:00 AM – 12:00 AM'
     - 'Saturday: 8:00 AM – 12:00 AM'
     - 'Sunday: 8:00 AM – 12:00 AM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [8, 21, 22]
+    weekdayBusy: [10, 11, 12, 13]
+    weekendQuiet: [8, 9, 22]
+    weekendBusy: [12, 13]
+    venueId: 'ven_6b6f4a316a4f645472644f5230674575647162324737444a496843'
 tags:
   - seville
   - Plaza de Espana Seville

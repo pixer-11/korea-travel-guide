@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: yeosu-bokchun-restaurant
-srcHash: 'd58a9d3ba604'
+srcHash: '48253958ae7e'
 title: 'Restaurante Bokchun: dónde comer en Yeosu'
 description: En el casco antiguo de Yeosu, en la zona de Gyodong, el Restaurante Bokchun lleva años sirviendo una contundente cocina casera al estilo de Jeolla del Sur (Jeollanam-do). Su fama se debe sobre todo a sus guisos de pescado y a sus abundantes surtidos de banchan.
-quickAnswer: 'En el casco antiguo de Yeosu, en la zona de Gyodong, el Restaurante Bokchun lleva años sirviendo una contundente cocina casera al estilo de Jeolla del Sur (Jeollanam-do). Su fama se debe sobre todo a sus guisos de pescado y a sus abundantes surtidos de banchan. Tiene una puntuación de 4.2 sobre 941 reseñas y precios moderados. Conviene ir a almorzar un día laborable: así se evita la aglomeración de la cena y los banchan se sirven en su punto más fresco. Calcule entre 45 y 60 minutos y aproveche para pasear después por las calles de mercado cercanas de Jongpo o de Gyodong.'
+quickAnswer: En el casco antiguo de Yeosu, en la zona de Gyodong, el Restaurante Bokchun lleva años sirviendo una contundente cocina casera al estilo de Jeolla del Sur (Jeollanam-do). Su fama se debe sobre todo a sus guisos de pescado y a sus abundantes surtidos de banchan. Tiene una puntuación de 4.2 sobre 941 reseñas y precios moderados. Conviene ir un día laborable después de las 14:00, cuando ya ha pasado la aglomeración del almuerzo. Calcule entre 45 y 60 minutos y aproveche para pasear después por las calles de mercado cercanas de Jongpo o de Gyodong.
 faq:
   - q: ¿Cómo se llega al Restaurante Bokchun sin coche?
     a: Lo más práctico es tomar un taxi desde la estación Yeosu Expo (Yeosu Expo Station) o desde el centro de Yeosu hasta el barrio de Gyo-dong. Desde las principales terminales de tren y autobús, el trayecto es corto y económico (unos 10–15 minutos). También hay líneas de autobús urbano que llegan al casco antiguo, pero el taxi resulta más sencillo si no sabe leer los rótulos de los autobuses en coreano.
   - q: ¿Cuánto cuesta una comida?
     a: Sus precios son moderados, lo normal en un restaurante coreano de marisco y cocina casera. Lo habitual son menús o platos para compartir con precio por persona, no una carta de platos sueltos cara. Aun así, como los precios pueden variar, conviene confirmarlos al llegar.
   - q: ¿Cuál es el mejor momento para ir sin tener que esperar?
-    a: La franja más tranquila es el almuerzo de los días laborables. Las cenas y los fines de semana suelen ser los momentos de mayor afluencia, sobre todo durante la temporada turística de verano en Yeosu y en las fechas del festival de fuegos artificiales.
+    a: En días laborables, conviene llegar después del ajetreo del almuerzo, que va de 11:00 a 14:00. El almuerzo de los días laborables y los fines de semana suelen ser los momentos de mayor afluencia, sobre todo durante la temporada turística de verano en Yeosu y en las fechas del festival de fuegos artificiales.
   - q: ¿Cuánto tiempo hay que reservar para la comida?
     a: Para una comida completa con banchan, calcule unos 45–60 minutos. Si va en un grupo grande y comparten varios platos, necesitará más tiempo.
   - q: ¿Qué hay cerca para completar la visita?
@@ -44,7 +44,7 @@ Después de comer, nada mejor que dar un paseo por los alrededores de Gyodong y 
 
 ## Cuándo ir
 
-El almuerzo de un día laborable es el momento más sencillo para conseguir mesa sin esperar. Además, permite ver los banchan recién servidos y no ya mermados por el turno de cena anterior. En verano (julio–agosto), Yeosu recibe una gran afluencia de turismo nacional atraído por su paisaje costero y sus vistas nocturnas, y lo mismo ocurre en torno a las fechas del Festival Internacional de Fuegos Artificiales de Yeosu.
+Un día laborable después de las 14:00 es el momento más sencillo para conseguir mesa sin esperar. En verano (julio–agosto), Yeosu recibe una gran afluencia de turismo nacional atraído por su paisaje costero y sus vistas nocturnas, y lo mismo ocurre en torno a las fechas del Festival Internacional de Fuegos Artificiales de Yeosu.
 
 En esas temporadas altas, incluso un restaurante de un barrio antiguo como este puede verse desbordado. La primavera y el otoño son más tranquilos, y su clima suave hace más agradable el paseo de ida y vuelta.
 

@@ -27,10 +27,16 @@ place:
     - 'Friday: 10:30 AM – 9:00 PM'
     - 'Saturday: 10:30 AM – 9:00 PM'
     - 'Sunday: 10:30 AM – 9:00 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [20]
+    weekdayBusy: [12, 13]
+    weekendBusy: [11, 12, 13, 14, 15, 16, 17, 18]
+    venueId: 'ven_736f46686f55677532635352557a6552616936314154524a496843'
 tags:
   - incheon
   - street food
-quickAnswer: Haesong Ssambap is a large, well-known ssambap (leaf-wrap rice) restaurant in Yeongjong-gu, Incheon, near Incheon International Airport, a practical stop before an afternoon or evening flight, or after you land. Expect a spread of banchan, lettuce and perilla leaves, with stone-pot rice, freshwater snails in soybean paste and spicy stir-fried pork in the signature set. Go outside the 12–1pm and 6–7:30pm rush to avoid a wait, and bring an appetite. Portions are meant for sharing.
+quickAnswer: Haesong Ssambap is a large, well-known ssambap (leaf-wrap rice) restaurant in Yeongjong-gu, Incheon, near Incheon International Airport, a practical stop before an afternoon or evening flight, or after you land. Expect a spread of banchan, lettuce and perilla leaves, with stone-pot rice, freshwater snails in soybean paste and spicy stir-fried pork in the signature set. To avoid a wait, skip the 12–2pm rush on weekdays, and on weekends come right at opening or after 7pm. Bring an appetite. Portions are meant for sharing.
 faq:
   - q: How do I get to Haesong Ssambap from Incheon International Airport?
     a: It's roughly a 10–15 minute taxi ride from either terminal, since it's located on Yeongjong Island in Yeongjong-gu without a direct subway stop nearby. Have the Korean address 인천광역시 영종구 공항서로 177 ready for the driver.
@@ -39,7 +45,7 @@ faq:
   - q: How long should I plan to stay?
     a: A full ssambap meal with banchan and stone-pot rice usually takes 45–60 minutes, which fits comfortably into a layover if you allow buffer time for airport security and check-in afterward.
   - q: Is it good for a quick meal before a flight?
-    a: Yes, but avoid the tightest connection windows. Go during off-peak hours (mid-afternoon) rather than the noon or early-evening rush when it's busiest with travelers and locals alike.
+    a: Yes, but avoid the tightest connection windows. On a weekday, go in mid-afternoon rather than at noon, when it's busiest with travelers and locals alike. On weekends it is busy from 11am to about 7pm.
   - q: What's nearby if I have extra time?
     a: Yeongjong Island has beach areas like Eurwangni Beach and the Paradise City resort complex nearby, both reasonable stops if you have a longer layover or are staying near the airport overnight.
 aiGenerated: true
@@ -68,7 +74,7 @@ Portions are generous and clearly designed for sharing across two or more people
 
 ## When to go
 
-Meal times cluster tightly around flight schedules here, so the restaurant sees real spikes around typical Korean lunch hours (roughly noon to 1pm) and dinner hours (around 6 to 7:30pm), especially when flights land or depart in bunches. Arriving just before opening or in the mid-afternoon lull (2–4:30pm, if served) tends to mean less waiting and calmer service. If your itinerary has flexibility, treating this as an early lunch or a late, unhurried dinner works better than trying to fit it into a tight connection window.
+Meal times cluster tightly around flight schedules here, so the restaurant sees real spikes around typical Korean lunch hours (roughly noon to 1pm) and dinner hours (around 6 to 7:30pm), especially when flights land or depart in bunches. Arriving just before opening, or on a weekday in the mid-afternoon lull (2–4:30pm, if served), tends to mean less waiting and calmer service. If your itinerary has flexibility, treating this as an early lunch or a late, unhurried dinner works better than trying to fit it into a tight connection window.
 
 ## How to visit like a local
 

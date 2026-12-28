@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: cebu-fort-san-pedro
-srcHash: '123d4cf54a4a'
+srcHash: '8d438c0e779a'
 title: 'Fuerte San Pedro: Guía de viaje de Cebú'
 description: El Fuerte San Pedro se encuentra en el límite de la Plaza Independencia, en el centro de la ciudad de Cebú, una fortaleza de piedra triangular y baja que se puede recorrer en 30-45 minutos.
-quickAnswer: El Fuerte San Pedro se encuentra en el límite de la Plaza Independencia, en el centro de la ciudad de Cebú, una fortaleza de piedra triangular y baja que se puede recorrer en 30-45 minutos. Es un hito muy visitado (4.2 estrellas, casi 8,000 reseñas), así que procura ir a primera hora de la mañana, justo después de la apertura, o más avanzada la tarde para evitar las aglomeraciones de autobuses turísticos. Combínalo con la cercana Malacañang sa Sugbo y la zona del muelle del puerto de Cebú para pasar medio día de historia colonial española.
+quickAnswer: El Fuerte San Pedro se encuentra en el límite de la Plaza Independencia, en el centro de la ciudad de Cebú, una fortaleza de piedra triangular y baja que se puede recorrer en 30-45 minutos. Es un hito muy visitado (4.2 estrellas, casi 8,000 reseñas), así que procura ir a primera hora de la mañana, justo después de la apertura, para evitar las aglomeraciones de autobuses turísticos. Combínalo con la cercana Malacañang sa Sugbo y la zona del muelle del puerto de Cebú para pasar medio día de historia colonial española.
 faq:
   - q: ¿Cuánto tiempo debería pasar en el Fuerte San Pedro?
     a: 'La mayoría de los visitantes pasa entre 30 y 45 minutos: unos 20 minutos en las pequeñas salas del museo y el resto recorriendo las murallas y el jardín del patio.'
@@ -46,7 +46,7 @@ Hacer las tres cosas en una sola mañana te da un circuito histórico compacto y
 
 ## Cuándo ir
 
-El calor de Cebú sube rápido, así que las mañanas, poco después de la apertura, son notablemente más cómodas para caminar por las murallas expuestas: hay poca sombra una vez que estás arriba en los muros. Como este es uno de los sitios patrimoniales más visitados de la ciudad, espera grupos turísticos y excursiones escolares desde media mañana hasta principios de la tarde; por lo general, la afluencia vuelve a disminuir a última hora de la tarde, antes del cierre.
+El calor de Cebú sube rápido, así que las mañanas, poco después de la apertura, son notablemente más cómodas para caminar por las murallas expuestas: hay poca sombra una vez que estás arriba en los muros. Como este es uno de los sitios patrimoniales más visitados de la ciudad, espera grupos turísticos y excursiones escolares desde media mañana hasta principios de la tarde; la última hora antes del cierre vuelve a llenarse.
 
 La temporada seca, aproximadamente de diciembre a mayo, ofrece las mejores probabilidades de vistas despejadas desde las murallas hacia el puerto, aunque también es más calurosa.
 

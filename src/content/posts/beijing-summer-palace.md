@@ -32,6 +32,13 @@ place:
   lng: 116.27546059999999
   phone: +86 10 6288 1144
   hoursOmitted: The park gates and the ticketed sights keep different hours, and both change with the season (April to October, November to March); the guide lists them.
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [7, 8, 19, 20]
+    weekdayBusy: [14, 15, 16]
+    weekendQuiet: [7, 8, 19, 20]
+    weekendBusy: [14, 15, 16, 17]
+    venueId: 'ven_555532786548544545714d52516a4134666375445f34504a496843'
 tags:
   - beijing
   - Summer Palace

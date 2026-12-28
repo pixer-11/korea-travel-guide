@@ -33,6 +33,13 @@ place:
   lng: -2.9340118
   phone: +34 944 35 90 80
   hoursOmitted: 'Seasonal: Tuesday to Sunday 10am–7pm, until 8pm in Easter week and summer, Mondays only in summer and around holidays, all given in the text; Google shows the holiday week (guggenheim-bilbao.eus)'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [19]
+    weekdayBusy: [12, 13, 14]
+    weekendQuiet: [19]
+    weekendBusy: [11, 12, 13, 14, 15, 16, 17, 18]
+    venueId: 'ven_4146695465627a763257725230675450357433674654744a496843'
 tags:
   - bilbao
   - top attraction

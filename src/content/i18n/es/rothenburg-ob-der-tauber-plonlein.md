@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: rothenburg-ob-der-tauber-plonlein
-srcHash: '0eb284a10ea8'
+srcHash: '841cddd07e69'
 title: 'Plönlein: guía de viaje de Rothenburg ob der Tauber (4.7★)'
 description: 'En el casco antiguo de Rothenburg ob der Tauber, el Plönlein es la esquina donde la calle se divide en dos en torno a una estrecha casa amarilla con entramado de madera: un ramal sube hacia la torre Siebersturm y el otro baja hacia la puerta Kobolzeller Tor. 4.7★ (6,563 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: 'En el casco antiguo de Rothenburg ob der Tauber, el Plönlein es la esquina donde la calle se divide en dos en torno a una estrecha casa amarilla con entramado de madera: un ramal sube hacia la torre Siebersturm y el otro baja hacia la puerta Kobolzeller Tor. Al ser una calle pública sin ninguna puerta que la cierre, puede visitarse a cualquier hora. Si desea una foto sin los grupos organizados del mediodía, acérquese a primera hora de la mañana o al atardecer.'
+quickAnswer: 'En el casco antiguo de Rothenburg ob der Tauber, el Plönlein es la esquina donde la calle se divide en dos en torno a una estrecha casa amarilla con entramado de madera: un ramal sube hacia la torre Siebersturm y el otro baja hacia la puerta Kobolzeller Tor. Al ser una calle pública sin ninguna puerta que la cierre, puede visitarse a cualquier hora. Si desea una foto sin los grupos organizados del mediodía, acérquese a primera hora de la mañana, o al atardecer entre semana.'
 faq:
   - q: ¿Cómo se llega al Plönlein desde la plaza del Mercado (Marktplatz)?
     a: Basta con bajar hacia el sur por la Obere Schmiedgasse, que se prolonga en la Untere Schmiedgasse. El paseo dura unos cinco minutos, todo cuesta abajo y sobre adoquines. Al final de la calle, donde esta se bifurca, se encuentra el Plönlein.
   - q: ¿Se puede visitar el Plönlein de noche?
-    a: Sí. Como se trata de una calle pública sin ninguna puerta que la cierre, se puede ir a cualquier hora. Los grupos que llegan en autocar empiezan a pasar a media mañana, así que la primera hora del día y el atardecer son los momentos más tranquilos para hacer fotos.
+    a: Sí. Como se trata de una calle pública sin ninguna puerta que la cierre, se puede ir a cualquier hora. Los grupos que llegan en autocar empiezan a pasar a media mañana, así que la primera hora del día y el atardecer entre semana son los momentos más tranquilos para hacer fotos. Los fines de semana sigue habiendo gente hasta las 22:00, más o menos.
   - q: ¿Cuánto tiempo hay que dedicarle al Plönlein?
     a: Para hacer fotos bastan unos 15–20 minutos. Si además quiere cruzar la Siebersturm y seguir hasta la Kobolzeller Tor y la Spitaltor, calcule una hora.
   - q: ¿Qué es la casa amarilla del Plönlein?
@@ -36,7 +36,7 @@ Las callejuelas son estrechas y adoquinadas, de modo que conviene estar atento a
 
 ## Cómo hacer la foto sin gente
 
-El Plönlein atrae a muchísimos visitantes. A partir de media mañana, los autocares turísticos dejan a sus grupos en la plaza del Mercado, y buena parte de ellos se dirige directamente hacia aquí. Llegando temprano suele uno adelantarse a ellos. El atardecer también resulta más tranquilo una vez que se marchan los excursionistas de un día, y además es entonces cuando se encienden los faroles de las fachadas.
+El Plönlein atrae a muchísimos visitantes. A partir de media mañana, los autocares turísticos dejan a sus grupos en la plaza del Mercado, y buena parte de ellos se dirige directamente hacia aquí. Llegando temprano suele uno adelantarse a ellos. Entre semana, el atardecer también resulta más tranquilo una vez que se marchan los excursionistas de un día, y además es entonces cuando se encienden los faroles de las fachadas.
 
 Algunos consejos:
 

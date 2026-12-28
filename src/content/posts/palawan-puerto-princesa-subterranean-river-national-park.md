@@ -30,6 +30,12 @@ place:
   businessStatus: OPERATIONAL
   lat: 10.1925595
   lng: 118.92658290000001
+  busyness:
+    updated: '2026-12-28'
+    weekdayBusy: [9, 10, 11, 12, 13]
+    weekendQuiet: [17, 18, 19, 20]
+    weekendBusy: [9, 10, 11, 12, 13]
+    venueId: 'ven_3478796474716b795f4878524d5474524b4551663253324a496843'
 tags:
   - palawan
   - top attraction

@@ -37,6 +37,12 @@ place:
     - "Friday: 9:00 AM – 7:00 PM"
     - "Saturday: 7:00 AM – 5:00 PM"
     - "Sunday: 10:00 AM – 5:00 PM"
+  busyness:
+    updated: '2026-12-28'
+    weekdayBusy: [12, 13, 14, 15]
+    weekendQuiet: [7]
+    weekendBusy: [10, 11, 12, 13, 14, 15, 16]
+    venueId: 'ven_6f7343317961386c61625f526b49314c484474646679574a496843'
 tags:
   - "toronto"
   - "St. Lawrence Market"

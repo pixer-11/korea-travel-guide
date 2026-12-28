@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: new-delhi-india-gate
-srcHash: '08917f04deab'
+srcHash: 'ed4556a3373c'
 title: 'India Gate: Guía de viaje de Nueva Delhi'
 description: India Gate es el monumento de guerra de arenisca de 42 metros de Nueva Delhi en Kartavya Path, que se ve mejor al atardecer o después del anochecer, cuando se encienden las fuentes y los reflectores y baja el calor.
-quickAnswer: India Gate es el monumento de guerra de arenisca de 42 metros de Nueva Delhi en Kartavya Path, que se ve mejor al atardecer o después del anochecer, cuando se encienden las fuentes y los reflectores y baja el calor. Está abierto las 24 horas todos los días, aunque algunas zonas quedan cerradas al público al anochecer. Las noches de fin de semana son las más concurridas, así que, para tener más espacio, ve un día entre semana a primera hora de la mañana o justo después del atardecer. Calcula entre 45 minutos y una hora, más si te quedas un rato en el césped.
+quickAnswer: India Gate es el monumento de guerra de arenisca de 42 metros de Nueva Delhi en Kartavya Path, que se ve mejor al atardecer o después del anochecer, cuando se encienden las fuentes y los reflectores y baja el calor. Está abierto las 24 horas todos los días, aunque algunas zonas quedan cerradas al público al anochecer. Las noches de fin de semana son las más concurridas, así que, para tener más espacio, ve a primera hora de la mañana, o entre semana después de las 20:00. Calcula entre 45 minutos y una hora, más si te quedas un rato en el césped.
 faq:
   - q: ¿Cómo llego a India Gate en metro?
     a: Toma la Línea Amarilla o la Línea Violeta hasta la estación Central Secretariat y camina unos 15-20 minutos, o toma un breve viaje en auto-rickshaw. Khan Market, en la Línea Violeta, y Supreme Court, en la Línea Azul, son alternativas a unos 2 km de distancia.

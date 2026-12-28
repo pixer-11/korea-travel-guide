@@ -40,6 +40,13 @@ place:
     - 'Friday: 7:00 AM – 11:00 PM'
     - 'Saturday: 8:00 AM – 11:00 PM'
     - 'Sunday: 8:00 AM – 10:00 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [7, 8, 9, 22]
+    weekdayBusy: [18, 19, 20]
+    weekendQuiet: [8, 22]
+    weekendBusy: [12, 13, 17, 18, 19, 20]
+    venueId: 'ven_4575354263645a46445639526b3474337162637a38356b4a496843'
 tags:
   - washington dc
   - local restaurant

@@ -50,6 +50,11 @@ place:
     - 'Friday: 5:00 PM – 2:00 AM'
     - 'Saturday: 5:00 PM – 2:00 AM'
     - 'Sunday: 5:00 PM – 1:00 AM'
+  busyness:
+    updated: '2026-12-28'
+    weekendQuiet: [17, 18, 19]
+    weekendBusy: [22]
+    venueId: 'ven_59347a7a2d734c4638624a523453613048793554752d4d4a496843'
 ---
 
 SKYE Bar & Restaurant is a rooftop restaurant and lounge from Ismaya Group Lifestyle. From the 56th floor of Menara BCA, its connected indoor and outdoor spaces overlook the Jakarta skyline.

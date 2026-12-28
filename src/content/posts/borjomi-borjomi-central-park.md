@@ -43,6 +43,12 @@ place:
     - 'Friday: 9:00 AM – 8:00 PM'
     - 'Saturday: 9:00 AM – 8:00 PM'
     - 'Sunday: 9:00 AM – 8:00 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [9, 10, 19]
+    weekendQuiet: [9, 10]
+    weekendBusy: [13, 14, 15, 16, 17, 18]
+    venueId: 'ven_34424e7a466d5159716336524130513563594c794d52584a496843'
 tags:
   - borjomi
   - top attraction

@@ -23,6 +23,12 @@ place:
   address: 115 Hồ Tùng Mậu, Sài Gòn Ward, Ho Chi Minh City, Vietnam
   lat: 10.772852
   lng: 106.703128
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [7, 8, 21, 22]
+    weekendQuiet: [7, 8, 22]
+    weekendBusy: [10, 18, 19, 20, 21]
+    venueId: 'ven_6f792d4a5f6c32314e374e5245546476594531337155364a496843'
 tags:
   - ho chi minh city
   - cafe

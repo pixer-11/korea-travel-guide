@@ -50,6 +50,11 @@ place:
     - 'Friday: 11:00 AM – 11:00 PM'
     - 'Saturday: 11:00 AM – 11:00 PM'
     - 'Sunday: 11:00 AM – 11:00 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [11, 12, 13]
+    weekendBusy: [13, 14, 15, 16, 19, 20, 21, 22]
+    venueId: 'ven_6337777875705f5562345f523067516e67354a4b415f724a496843'
 ---
 
 The room where you eat at Maché once served as a theatre and a gathering place for a union. Look up from the table and you'll see the historic stained glass made by Casa Maumejean.

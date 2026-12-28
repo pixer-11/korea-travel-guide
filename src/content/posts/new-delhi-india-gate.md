@@ -32,10 +32,17 @@ place:
   lat: 28.612911999999998
   lng: 77.2295097
   phone: +91 11 2336 5358
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [7, 8]
+    weekdayBusy: [14, 15, 16, 17, 18, 19]
+    weekendQuiet: [7, 8]
+    weekendBusy: [12, 13, 14, 15, 16, 17, 18, 19, 20]
+    venueId: 'ven_6377465847524a53365458526b444469726471723330434a496843'
 tags:
   - new delhi
   - top attraction
-quickAnswer: India Gate is New Delhi's 42-metre sandstone war memorial on Kartavya Path, best seen at sunset or after dark when the fountains and floodlights come on and the heat breaks. It's open 24 hours daily, though some areas are inaccessible after dark. Weekend evenings are busiest, so aim for a weekday early morning or arrive right after sunset on a weekday for breathing room. Give it 45 minutes to an hour, longer if you linger on the lawns.
+quickAnswer: India Gate is New Delhi's 42-metre sandstone war memorial on Kartavya Path, best seen at sunset or after dark when the fountains and floodlights come on and the heat breaks. It's open 24 hours daily, though some areas are inaccessible after dark. Weekend evenings are busiest, so come early in the morning, or after 8pm on a weekday, for breathing room. Give it 45 minutes to an hour, longer if you linger on the lawns.
 faq:
   - q: How do I get to India Gate by metro?
     a: Take the Yellow or Violet Line to Central Secretariat station, then walk about 15–20 minutes or grab a short auto-rickshaw ride. Khan Market on the Violet Line and Supreme Court on the Blue Line are alternatives about 2 km away.

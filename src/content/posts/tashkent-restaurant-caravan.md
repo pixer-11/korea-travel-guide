@@ -51,6 +51,13 @@ place:
     - 'Friday: 11:00 AM – 2:00 AM'
     - 'Saturday: 11:00 AM – 2:00 AM'
     - 'Sunday: 11:00 AM – 2:00 AM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [11, 12, 13, 14]
+    weekdayBusy: [18, 19, 20, 21, 22]
+    weekendQuiet: [11, 12, 13, 14]
+    weekendBusy: [18, 19, 20, 21, 22]
+    venueId: 'ven_41467858373338706c324f52676a724b792d6d426d63344a496843'
 ---
 
 Restaurant Caravan serves Uzbek food in a former private house in Tashkent. The restaurant describes its speciality as refined Uzbek cooking, a tradition it dates to 1999.

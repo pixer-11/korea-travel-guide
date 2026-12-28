@@ -48,6 +48,10 @@ place:
     - 'Friday: 11:30 AM – 2:00 PM, 2:30 – 4:30 PM, 5:30 – 9:00 PM'
     - 'Saturday: 11:30 AM – 2:00 PM, 2:30 – 4:30 PM, 5:30 – 9:30 PM'
     - 'Sunday: 11:30 AM – 2:00 PM, 2:30 – 4:30 PM, 5:30 – 9:30 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekendBusy: [13, 15, 18, 19, 20]
+    venueId: 'ven_45456c55544d7952704a4a52516a51722d69653361656e4a496843'
 ---
 
 A theatre curtain hides the dining room as you arrive at URBAN PARADISE. Behind it, the 417-ping dining room seats 306 people. Its nine themed stations include a bar specialising in cocktails and craft beer. Taiwan’s 饗賓 restaurant group opened the Xinyi branch in Dream Plaza on 25 July 2025.

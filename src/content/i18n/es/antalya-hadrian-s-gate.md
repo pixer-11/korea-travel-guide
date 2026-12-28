@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: antalya-hadrian-s-gate
-srcHash: '0dc5fae18b22'
+srcHash: '589b8158dd5f'
 title: 'Puerta de Adriano: guía de viaje de Antalya'
 description: 'La Puerta de Adriano (Üçkapılar) se encuentra en Atatürk Caddesi, en el casco antiguo de Antalya, Kaleiçi, justo donde el bulevar moderno se une con las murallas antiguas: una puerta romana de tres arcos construida hacia el año 130 d. C. con motivo de la visita del emperador Adriano.'
-quickAnswer: 'La Puerta de Adriano (Üçkapılar) se encuentra en Atatürk Caddesi, en el casco antiguo de Antalya, Kaleiçi, justo donde el bulevar moderno se une con las murallas antiguas: una puerta romana de tres arcos construida hacia el año 130 d. C. con motivo de la visita del emperador Adriano. Es gratuita, al aire libre, y basta con 15-20 minutos para verla con calma, aunque merece la pena combinarla con un paseo por las callejuelas de Kaleiçi. Ve a primera hora de la mañana o después del atardecer para evitar los grupos turísticos y el calor del mediodía que llenan la puerta a media mañana.'
+quickAnswer: 'La Puerta de Adriano (Üçkapılar) se encuentra en Atatürk Caddesi, en el casco antiguo de Antalya, Kaleiçi, justo donde el bulevar moderno se une con las murallas antiguas: una puerta romana de tres arcos construida hacia el año 130 d. C. con motivo de la visita del emperador Adriano. Es gratuita, al aire libre, y basta con 15-20 minutos para verla con calma, aunque merece la pena combinarla con un paseo por las callejuelas de Kaleiçi. Ve antes de las 11:00 para evitar las multitudes y el calor del mediodía.'
 faq:
   - q: ¿Cuánto cuesta visitar la Puerta de Adriano?
     a: 'Es gratuita y siempre está accesible: la puerta es un arco abierto en plena calle, no un monumento con entrada, así que simplemente se atraviesa caminando.'
   - q: ¿Cuánto tiempo debería dedicarle?
     a: De 15 a 20 minutos para ver bien la puerta y las torres, aunque la mayoría de los visitantes continúan directamente hacia las callejuelas del casco antiguo de Kaleiçi, convirtiéndolo en un paseo más largo.
   - q: ¿Cuál es el momento más tranquilo para visitarla?
-    a: A primera hora de la mañana, justo después del amanecer, o después del atardecer, es cuando hay más calma; los grupos turísticos y los autocares llenan la puerta desde media mañana hasta última hora de la tarde, así que conviene evitar esa franja.
+    a: La mañana, hasta las 11:00 más o menos, es cuando hay más calma; desde media tarde hasta bien entrada la noche la puerta está más llena.
   - q: ¿Cómo llego desde el centro de Antalya?
     a: Toma el tranvía Antray hasta la parada Kalekapısı, que te deja justo en los arcos, o camina por Atatürk Caddesi desde el puerto deportivo o la zona de Konyaaltı.
   - q: ¿Qué más hay cerca?
@@ -42,11 +42,11 @@ Un breve paseo cuesta abajo te lleva hasta el antiguo puerto, y tanto la Torre d
 
 Con una valoración de 4,7 según las reseñas de visitantes en internet, este es uno de los lugares más visitados de Antalya, y se nota: los grupos turísticos suelen desfilar por aquí entre media mañana y última hora de la tarde, sobre todo cuando hay cruceros o excursiones en autocar en la ciudad. La puerta en sí es compacta, así que incluso una afluencia moderada puede hacer que resulte complicado tomar fotos.
 
-A primera hora de la mañana, justo después del amanecer, o durante la hora posterior al atardecer, cuando la piedra se ilumina con una luz cálida, hay mucha más calma y menos calor, especialmente en los meses de verano, cuando el calor del mediodía en Antalya es intenso.
+A primera hora de la mañana, justo después del amanecer, hay mucha más calma y menos calor, especialmente en los meses de verano, cuando el calor del mediodía en Antalya es intenso. Tras el atardecer la piedra se ilumina con una luz cálida, pero a esa hora también sale la gente que pasea de noche por el casco antiguo.
 
 ## Cómo visitarla como un local
 
-No esperes encontrar aquí un rincón tranquilo y poco conocido: es uno de los lugares más fotografiados de la ciudad y atrae multitudes en consecuencia, así que lo inteligente es elegir bien el momento en lugar de buscar un ángulo secreto. Llega antes de las 9:00 o después de la hora de la cena para tener los arcos casi para ti solo y contar con mejor luz para las fotos.
+No esperes encontrar aquí un rincón tranquilo y poco conocido: es uno de los lugares más fotografiados de la ciudad y atrae multitudes en consecuencia, así que lo inteligente es elegir bien el momento en lugar de buscar un ángulo secreto. Llega antes de las 9:00 para tener los arcos casi para ti solo y contar con mejor luz para las fotos.
 
 No hay nada que comprar ni que reservar: simplemente se cruza la puerta, así que no existe ningún sistema de colas, aunque el tránsito peatonal puede embotellarse en el arco central cuando pasa un grupo turístico; en ese caso, apártate a un lado y deja que pase en lugar de intentar abrirte paso. Los locales que van y vienen entre la ciudad nueva y Kaleiçi usan la puerta a diario como atajo, así que mantente hacia los bordes en lugar de detenerte justo en el centro para hacer fotos.
 

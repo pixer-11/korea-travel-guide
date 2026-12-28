@@ -31,6 +31,13 @@ place:
   lat: 37.9372489
   lng: 29.120415800000004
   hoursOmitted: 'hours change with the season: 6:30 AM to 9 PM May to September, 8 AM to 6 PM October to April'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [9, 21]
+    weekdayBusy: [15, 16]
+    weekendQuiet: [8, 9, 10, 19, 20, 21]
+    weekendBusy: [12, 13, 14, 15]
+    venueId: 'ven_73764842467162745a47635251787853557879635877444a496843'
 tags:
   - pamukkale
   - old quarter

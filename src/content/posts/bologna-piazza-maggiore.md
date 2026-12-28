@@ -33,6 +33,13 @@ place:
   businessStatus: OPERATIONAL
   lat: 44.4937544
   lng: 11.3430945
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [7, 8]
+    weekdayBusy: [18, 19]
+    weekendQuiet: [7, 8]
+    weekendBusy: [11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]
+    venueId: 'ven_3444783872704f6d58724852633066555870685758564f4a496843'
 tags:
   - bologna
   - top attraction
@@ -57,7 +64,7 @@ faq:
     a: The Due Torri towers (10-minute walk), the Archiginnasio and its Anatomical Theatre (2 minutes), and the Quadrilatero food market district are all within easy walking distance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
@@ -80,7 +87,7 @@ The piazza sits dead-center in Bologna's historic core, a 15–20 minute walk fr
 
 ## When to go
 
-With over 88,000 reviews and a 4.7 rating, this is Bologna's single most visited spot, so don't expect solitude at midday. Early morning, before the shops and cafés fully open, the square belongs to joggers, pigeons, and delivery bikes, the light rakes low across the brick and the marble on San Petronio's façade glows pink. Evenings after dinner are similarly calm-ish and atmospheric, with the basilica floodlit and students draped over the church's low steps.
+With over 88,000 reviews and a 4.7 rating, this is Bologna's single most visited spot, so don't expect solitude at midday. Early morning, before the shops and cafés fully open, the square belongs to joggers, pigeons, and delivery bikes, the light rakes low across the brick and the marble on San Petronio's façade glows pink. Weekday evenings after dinner are calm-ish and atmospheric too, with the basilica floodlit and students draped over the church's low steps. On weekends the square stays busy all evening.
 
 Midday through early evening is when tour groups, street performers, and lunch crowds peak, if you're here then, treat it as a pass-through rather than a lingering stop, and come back later.
 

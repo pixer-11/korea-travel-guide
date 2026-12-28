@@ -41,6 +41,12 @@ place:
     - 'Friday: 10:00 AM – 8:00 PM'
     - 'Saturday: 10:00 AM – 8:00 PM'
     - 'Sunday: 10:00 AM – 8:00 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [10, 19]
+    weekendQuiet: [10]
+    weekendBusy: [12, 13, 14, 15, 16, 17, 18, 19]
+    venueId: 'ven_776c49703278714674413352557a6546393272595278384a496843'
 tags:
   - seoul
   - Dongdaemun night market

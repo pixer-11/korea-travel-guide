@@ -51,6 +51,11 @@ place:
     - 'Friday: 11:00 AM – 1:30 AM'
     - 'Saturday: 9:00 AM – 1:30 AM'
     - 'Sunday: 9:00 AM – 11:00 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayBusy: [17, 19, 20, 21]
+    weekendBusy: [12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]
+    venueId: 'ven_6f2d495071735370384738524d7a6c4a444a4543647a314a496843'
 ---
 
 At Kariton x Sabi Sounds in Salcedo Village, Makati, you can order a flight of martinis at the same venue that has served corn gelato with grated cheese. Kariton shares the space with Sabi Sounds, a Melbourne café that also serves as a listening lounge and neighbourhood bar.

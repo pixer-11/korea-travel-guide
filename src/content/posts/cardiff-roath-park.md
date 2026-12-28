@@ -31,6 +31,12 @@ place:
   lng: -3.1749462
   phone: +44 29 2087 2087
   hoursOmitted: 'season: 7:30am until 30 minutes before sunset (Outdoor Cardiff)'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [7, 8, 9, 21, 22]
+    weekendQuiet: [7, 8, 21, 22]
+    weekendBusy: [11, 12, 13, 14, 15, 16, 17, 18]
+    venueId: 'ven_416d766e4376725638464b52676b62633059435a6b776e4a496843'
 tags:
   - "cardiff"
   - "park"

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: fremantle-fremantle-markets
-srcHash: '1696bbeba75f'
+srcHash: '58be5721a7c8'
 title: 'Fremantle Markets: guía de viaje (4.4★)'
 description: En la esquina de South Terrace con Henderson Street, a 10 minutos a pie de la estación de Fremantle, el mercado Fremantle Markets ocupa una nave en pie desde 1897. Con 4.4★ (17,841 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: El mercado Fremantle Markets ocupa una nave que se mantiene en pie desde 1897, en la esquina de South Terrace con Henderson Street, en Fremantle. Desde la estación de Fremantle se llega en 10 minutos a pie. Abre de viernes a domingo, de 9am–6pm, y permanece cerrado de lunes a jueves. Conviene reservarle entre una y dos horas y combinar la visita con la prisión de Fremantle (Fremantle Prison) o con los cafés de South Terrace.
@@ -38,7 +38,7 @@ También se puede ir en coche, aunque los fines de semana el aparcamiento en Fre
 
 ## Cómo recorrer los pasillos
 
-Los fines de semana hay mucha gente, porque es cuando casi todo el mundo tiene el día libre. Si llega poco después de la apertura de las 9am, normalmente podrá curiosear con holgura antes de que aparezca el público de la hora del almuerzo. El viernes la nave suele estar más tranquila, ya que la mayoría de la gente está trabajando.
+Los fines de semana hay mucha gente, porque es cuando casi todo el mundo tiene el día libre. El viernes la nave suele estar más tranquila, ya que la mayoría de la gente está trabajando, y si llega poco después de la apertura de las 9am, normalmente podrá curiosear con holgura antes de que aparezca el público de la hora del almuerzo. El sábado y el domingo se llena desde la apertura.
 
 Así funcionan los puestos:
 - **Pago:** lo habitual es pagar con tarjeta sin contacto. Lleve algo de efectivo por si algún puesto pequeño solo acepta billetes.

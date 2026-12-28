@@ -31,6 +31,12 @@ place:
     - 'Saturday: 11:00 AM – 8:00 PM'
     - 'Sunday: 11:00 AM – 8:00 PM'
   priceLevel: 2
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [19]
+    weekendQuiet: [19]
+    weekendBusy: [11, 12, 13, 14, 15, 16, 17]
+    venueId: 'ven_4d654a4e597a516c73384a52556a5a4e6c6b6a612d63384a496843'
 tags:
   - gyeongju
   - trendy cafe

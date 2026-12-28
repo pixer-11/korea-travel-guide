@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: malacca-menara-taming-sari
-srcHash: 'de89feaa1807'
+srcHash: 'd079f669e096'
 title: 'Menara Taming Sari: Guía de Viaje de Malaca'
 description: Menara Taming Sari es la torre giratoria de 80 metros en Jalan Merdeka, en Banda Hilir, justo al lado de la desembocadura del río Malaca y a 5 minutos a pie de A Famosa.
-quickAnswer: Menara Taming Sari es la torre giratoria (gyro tower) de 80 metros en Jalan Merdeka, en Banda Hilir, justo al lado de la desembocadura del río Malaca y a 5 minutos a pie de A Famosa y del Stadthuys. El recorrido dura unos 7 minutos, mientras la cápsula cerrada gira lentamente hacia arriba y vuelve a bajar, ofreciendo una vista de 360 grados sobre el casco antiguo, el estrecho de Malaca y las grúas del puerto a lo lejos. Es extremadamente popular, así que conviene ir en la primera hora tras la apertura o justo antes del atardecer para evitar las peores colas.
+quickAnswer: Menara Taming Sari es la torre giratoria (gyro tower) de 80 metros en Jalan Merdeka, en Banda Hilir, justo al lado de la desembocadura del río Malaca y a 5 minutos a pie de A Famosa y del Stadthuys. El recorrido dura unos 7 minutos, mientras la cápsula cerrada gira lentamente hacia arriba y vuelve a bajar, ofreciendo una vista de 360 grados sobre el casco antiguo, el estrecho de Malaca y las grúas del puerto a lo lejos. Es extremadamente popular, así que conviene ir en la primera hora tras la apertura, o justo antes del atardecer entre semana, para evitar las peores colas.
 faq:
   - q: ¿Cuánto dura el recorrido?
     a: Unos 7 minutos en total, contando la subida, la rotación y el descenso, lo suficiente para completar aproximadamente dos giros de 360 grados.
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
-    a: Ve justo al abrir o en la hora previa al atardecer. Las tardes de fin de semana y las vacaciones escolares en Malasia traen las colas más largas.
+    a: Ve justo al abrir o, entre semana, en la hora previa al atardecer. Las tardes de fin de semana y las vacaciones escolares en Malasia traen las colas más largas.
   - q: ¿Cómo llego desde Jonker Street o Dutch Square?
     a: Es un paseo fácil de 5 a 10 minutos por Banda Hilir, justo enfrente de la puerta de A Famosa, o un breve trayecto en Grab o taxi.
   - q: ¿Cuánto tiempo debería reservar para la visita?
@@ -40,13 +40,13 @@ Después, la zona circundante de Banda Hilir ofrece food trucks, un pequeño esp
 
 ## Cuándo ir
 
-Con más de 24,000 reseñas y una calificación de 4.4, esta es una de las atracciones individuales más visitadas de Malaca, y se nota en la longitud de las colas. Las vacaciones escolares en Malasia y las tardes de fin de semana son lo peor, con esperas que superan con creces la duración del propio recorrido. Temprano por la mañana, justo después de la apertura, suele ser más tranquilo, igual que la hora previa al atardecer, con el beneficio adicional de ver cómo la ciudad pasa de la luz del día al atardecer iluminado durante la misma rotación.
+Con más de 24,000 reseñas y una calificación de 4.4, esta es una de las atracciones individuales más visitadas de Malaca, y se nota en la longitud de las colas. Las vacaciones escolares en Malasia y las tardes de fin de semana son lo peor, con esperas que superan con creces la duración del propio recorrido. Temprano por la mañana, justo después de la apertura, suele ser más tranquilo, igual que la hora previa al atardecer entre semana, con el beneficio adicional de ver cómo la ciudad pasa de la luz del día al atardecer iluminado durante la misma rotación.
 
 El calor del mediodía también hace que la zona de espera al aire libre resulte incómoda, así que si solo puedes ir a esa hora, prepárate para sudar bajo el sol antes de llegar a la cabina.
 
 ## Cómo visitarla como un local
 
-Como se trata de una atracción muy visitada y convencional, más que un lugar poco conocido, la estrategia inteligente es simplemente el momento elegido: ve a la apertura o en la última hora antes del atardecer para evitar tanto a los grupos de turistas en autobús como el calor. Compra tu boleto en el mostrador de la base o a través del servicio de tours de tu hotel; se acepta efectivo y tarjeta habitualmente, y no se espera propina en ningún momento del proceso.
+Como se trata de una atracción muy visitada y convencional, más que un lugar poco conocido, la estrategia inteligente es simplemente el momento elegido: ve a la apertura, o en la última hora antes del atardecer entre semana, para evitar tanto a los grupos de turistas en autobús como el calor. Compra tu boleto en el mostrador de la base o a través del servicio de tours de tu hotel; se acepta efectivo y tarjeta habitualmente, y no se espera propina en ningún momento del proceso.
 
 No existe un sistema de reserva anticipada en el que confíen los locales; es una fila por orden de llegada, así que presentarse ya con el grupo reunido (en lugar de separarse primero para buscar estacionamiento) ahorra tiempo. El error más común de los visitantes es tratar esto como una actividad de medio día: el recorrido en sí es breve, así que planéalo como una parada más dentro de un paseo más largo por Jonker Street, Dutch Square y el río, no como un destino en sí mismo.
 

@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: seoul-cheonggyecheon
-srcHash: 'eb6a857b57c7'
+srcHash: 'f8950bdb02f7'
 title: 'Cheonggyecheon: Guía de viaje de Seúl'
 description: Cheonggyecheon es un arroyo restaurado que discurre por debajo del nivel de la calle, atraviesa el centro de Seúl y continúa más allá de Dongdaemun. A sus orillas hay un paseo gratuito al aire libre con sauces, pasos de piedra y arte público, más adecuado para una caminata de una hora que para pasar allí todo el día.
-quickAnswer: Cheonggyecheon es un arroyo restaurado que discurre por debajo del nivel de la calle, atraviesa el centro de Seúl y continúa más allá de Dongdaemun. A sus orillas hay un paseo gratuito al aire libre con sauces, pasos de piedra y arte público, más adecuado para una caminata de una hora que para pasar allí todo el día. Empieza en la Plaza Cheonggye (Cheonggye Plaza, cerca de la estación Gwanghwamun, Línea 5, Salida 5) y camina hacia el este en dirección a Dongdaemun; ve temprano por la mañana o después del anochecer entre semana para evitar las multitudes que se acumulan las tardes de fin de semana.
+quickAnswer: Cheonggyecheon es un arroyo restaurado que discurre por debajo del nivel de la calle, atraviesa el centro de Seúl y continúa más allá de Dongdaemun. A sus orillas hay un paseo gratuito al aire libre con sauces, pasos de piedra y arte público, más adecuado para una caminata de una hora que para pasar allí todo el día. Empieza en la Plaza Cheonggye (Cheonggye Plaza, cerca de la estación Gwanghwamun, Línea 5, Salida 5) y camina hacia el este en dirección a Dongdaemun; ve antes de las 9:00 entre semana o antes del mediodía en fin de semana para evitar las multitudes.
 faq:
   - q: ¿Cómo llego a Cheonggyecheon?
     a: Camina hasta la Plaza Cheonggye (Cheonggye Plaza), el punto de partida del arroyo, desde la estación Gwanghwamun (Línea 5, Salida 5) o la estación City Hall (Líneas 1/2), ambas a unos 5 minutos a pie. Las estaciones Jonggak y Dongdaemun ofrecen puntos de acceso más adelante en el recorrido.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo debería dedicarle?
     a: La mayoría de los visitantes camina de 1 a 2 km desde la Plaza Cheonggye hasta el puente Gwangtong o el puente Supyo, unos 30-45 minutos. El tramo restaurado tiene una longitud total de 5,84 km y va desde Taepyeong-ro hasta el puente ferroviario de Sindap, pasando por Dongdaemun.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
-    a: Las mañanas entre semana antes de las 10:00 o las noches después de cenar son los momentos más calmados. Las tardes de fin de semana, especialmente cerca de la Plaza Cheonggye, reciben la mayor afluencia de gente.
+    a: Los momentos más calmados son antes de las 9:00 entre semana y antes del mediodía en fin de semana. Las tardes de fin de semana, especialmente cerca de la Plaza Cheonggye, reciben la mayor afluencia de gente.
   - q: ¿Qué hay cerca que valga la pena combinar con la visita?
     a: El mercado Gwangjang (Gwangjang Market), donde puedes probar comida callejera, Insadong, para hacer compras tradicionales, y la Dongdaemun Design Plaza, más al este, están a poca distancia a pie del paseo.
 ---
@@ -46,7 +46,7 @@ Si tienes más tiempo, continuar hasta la Dongdaemun Design Plaza te da un punto
 
 ## Cuándo ir
 
-Este es el espacio público más visitado de Seúl, así que el momento del día importa más que en un parque más tranquilo. Las tardes de fin de semana atraen la mayor cantidad de gente, especialmente desde la Plaza Cheonggye a lo largo del primer kilómetro, así que si quieres tener el arroyo casi para ti solo, ve un día entre semana por la mañana antes de las 10:00 o después de cenar por la noche, cuando se encienden las instalaciones de iluminación de los alrededores y la multitud de oficinistas ya se ha dispersado.
+Este es el espacio público más visitado de Seúl, así que el momento del día importa más que en un parque más tranquilo. Las tardes de fin de semana atraen la mayor cantidad de gente, especialmente desde la Plaza Cheonggye a lo largo del primer kilómetro, así que si quieres tener el arroyo casi para ti solo, ve antes de las 9:00, o entre semana después de las 21:00, cuando las instalaciones de iluminación de los alrededores están encendidas y la multitud de oficinistas ya se ha dispersado.
 
 La primavera (con cerezos en flor y forsitias en las orillas, en abril) y principios de otoño (septiembre-octubre, con aire más fresco y menos mosquitos) son las estaciones más agradables; en pleno verano hay humedad y el arroyo puede oler ligeramente a agua estancada después de lluvias fuertes.
 

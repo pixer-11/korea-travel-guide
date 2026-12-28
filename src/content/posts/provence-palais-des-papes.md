@@ -46,6 +46,12 @@ place:
     - 'Friday: 9:00 AM – 7:00 PM'
     - 'Saturday: 9:00 AM – 7:00 PM'
     - 'Sunday: 9:00 AM – 7:00 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [10, 17]
+    weekendQuiet: [10, 17]
+    weekendBusy: [14, 15, 16]
+    venueId: 'ven_63486a6c585777494b39795249527472626f6a626a5f624a496843'
 tags:
   - provence
   - top attraction

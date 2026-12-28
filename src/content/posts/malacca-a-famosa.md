@@ -31,10 +31,16 @@ place:
     - 'Friday: Open 24 hours'
     - 'Saturday: Open 24 hours'
     - 'Sunday: Open 24 hours'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [7]
+    weekdayBusy: [11, 12, 13]
+    weekendBusy: [9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]
+    venueId: 'ven_494d35617a586f4f4d57745245543078442d6f6e6957484a496843'
 tags:
   - malacca
   - hidden gem
-quickAnswer: A Famosa's surviving Porta de Santiago gate sits on Jalan Kota in Banda Hilir, right beside St Paul's Hill. It's a five-minute walk from the Stadthuys and Christ Church, so pair it with those rather than treating it as a standalone stop. With 19,500+ reviews and a 4.4 rating, it's one of Melaka's most-visited sights, so go at opening time or late afternoon to avoid the worst of the tour-bus crush and the midday heat. Fifteen to twenty minutes is enough at the ruin itself; budget half a day if you're climbing the hill and touring the museums around it.
+quickAnswer: A Famosa's surviving Porta de Santiago gate sits on Jalan Kota in Banda Hilir, right beside St Paul's Hill. It's a five-minute walk from the Stadthuys and Christ Church, so pair it with those rather than treating it as a standalone stop. With 19,500+ reviews and a 4.4 rating, it's one of Melaka's most-visited sights, so go early in the morning, or late in the afternoon on a weekday, to avoid the worst of the tour-bus crush and the midday heat. Fifteen to twenty minutes is enough at the ruin itself; budget half a day if you're climbing the hill and touring the museums around it.
 faq:
   - q: How do I get to A Famosa from Jonker Street?
     a: It's about a 15-20 minute walk along the Malacca River, or a 5-minute Grab ride if you'd rather skip the heat.
@@ -48,7 +54,7 @@ faq:
     a: St Paul's Church sits directly on the hill behind the gate, and the Stadthuys, Christ Church, and Jonker Street are all within a 10-minute walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-15'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
@@ -75,7 +81,7 @@ Melaka's heat builds fast once the sun is up, so mornings before 10am or the cou
 
 ## How to visit like a local
 
-Given how heavily trafficked this site is, the smartest move is timing, not secrecy. There's nothing under-the-radar about A Famosa, and treating it as a "hidden find" would be misleading. Arrive right as the area opens up for the day, before the tour buses from Kuala Lumpur and Singapore roll in, or come back after 5pm when the light softens and the site empties out.
+Given how heavily trafficked this site is, the smartest move is timing, not secrecy. There's nothing under-the-radar about A Famosa, and treating it as a "hidden find" would be misleading. Arrive right as the area opens up for the day, before the tour buses from Kuala Lumpur and Singapore roll in, or come back after 5pm on a weekday, when the light softens and the site empties out.
 
 There's no entry fee or ticket booth at the gate itself, since it's an open-air ruin you can walk straight up to, so there's nothing to book in advance, just budget for parking or your Grab fare. Wear real shoes rather than sandals for the uneven laterite steps up St Paul's Hill, and carry water; there's little shade once you're climbing.
 

@@ -41,6 +41,12 @@ place:
     - 'Friday: 8:00 AM – 6:00 PM'
     - 'Saturday: 8:00 AM – 6:00 PM'
     - 'Sunday: 8:00 AM – 6:00 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [8, 9]
+    weekendQuiet: [8, 9]
+    weekendBusy: [11, 12, 13, 14, 15, 16, 17]
+    venueId: 'ven_34395f4a387a466637376a525949496d47426f463553614a496843'
 tags:
   - new orleans
   - top attraction

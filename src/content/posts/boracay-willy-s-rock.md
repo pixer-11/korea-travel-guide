@@ -41,17 +41,15 @@ place:
     - 'Friday: Open 24 hours'
     - 'Saturday: Open 24 hours'
     - 'Sunday: Open 24 hours'
+  busyness:
+    updated: '2026-12-28'
+    weekdayBusy: [16, 17, 18, 19]
+    weekendBusy: [16, 17, 18, 19]
+    venueId: 'ven_4d364a666155767a364a5a524d54703845784b6169786e4a496843'
 tags:
   - boracay
   - top attraction
-quickAnswer: >-
-  Willy's Rock is the small volcanic-rock islet with its own tiny shrine to the
-  Virgin Mary, planted just offshore on Station 1 of White Beach — Boracay's
-  most photographed landmark. Go at low tide in the early morning or right
-  around sunset to wade out to it without a crowd of arms in your frame; midday
-  is when tour groups and pedicab traffic peak along the boardwalk beside it. It
-  costs nothing to see or photograph, and you only need 15–20 minutes unless
-  you're staying for the sunset.
+quickAnswer: Willy's Rock is the small volcanic-rock islet with its own tiny shrine to the Virgin Mary, planted just offshore on Station 1 of White Beach — Boracay's most photographed landmark. Go at low tide in the early morning to wade out to it without a crowd of arms in your frame; the light is best around sunset, but that is also when the boardwalk beside it is busiest. It costs nothing to see or photograph, and you only need 15–20 minutes unless you're staying for the sunset.
 faq:
   - q: How do I get to Willy's Rock from Caticlan or Cagban Jetty?
     a: From Cagban Jetty Port, take a tricycle or e-trike toward Station 1, White Beach — around 15–20 minutes depending on traffic. From there, walk the beachfront boardwalk north; the rock is directly on the sand and impossible to miss.
@@ -65,7 +63,7 @@ faq:
     a: Most visitors need just 15–20 minutes for photos and a look at the small shrine, though many linger longer at sunset when the surrounding beach bars come alive.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-28'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
@@ -96,7 +94,7 @@ Sunset (roughly 5:30–6:30pm depending on the month) is when the sky turns the 
 
 Come early, before 8am, or accept the sunset crowd and work around it. The rock itself rated 4.6 from over 1,300 reviews precisely because so many people make the pilgrimage, so treating it as a five-minute photo stop rather than a destination in itself is the realistic approach. There's no fee and no vendor stationed at the rock demanding payment for photos, though nearby beach photographers may offer to shoot your picture for a tip, agree on the amount before they start, or just use your own phone.
 
-Dress is casual beachwear; nobody expects modest dress for a quick wade-out, though a few visitors do pause quietly at the shrine ledge out of respect rather than climbing on it for a pose, which locals appreciate. The mistake most first-timers make is showing up at 1 or 2pm in flat high tide, midday sun, and peak boardwalk foot traffic, then wondering why their photo looks washed out and crowded, shift your visit by a few hours and the same spot feels completely different.
+Dress is casual beachwear; nobody expects modest dress for a quick wade-out, though a few visitors do pause quietly at the shrine ledge out of respect rather than climbing on it for a pose, which locals appreciate. The mistake most first-timers make is showing up at 1 or 2pm in flat high tide and midday sun, then wondering why their photo looks washed out. Shift your visit by a few hours and the same spot feels completely different.
 
 Pair it with a slow walk along the rest of Station 1's boardwalk, where the sunset bars start filling chairs on the sand as the light goes gold.
 

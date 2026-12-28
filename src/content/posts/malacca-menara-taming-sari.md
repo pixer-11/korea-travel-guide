@@ -37,41 +37,30 @@ place:
     - 'Friday: 9:00 AM – 11:00 PM'
     - 'Saturday: 9:00 AM – 11:00 PM'
     - 'Sunday: 9:00 AM – 11:00 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [9, 22]
+    weekendQuiet: [9]
+    weekendBusy: [18, 19, 20, 21, 22]
+    venueId: 'ven_38587335486f495076424952455430786665455864584f4a496843'
 tags:
   - malacca
   - top attraction
-quickAnswer: >-
-  Menara Taming Sari is the 80-metre revolving gyro tower on Jalan Merdeka in
-  Banda Hilir, right beside the Malacca River mouth and a 5-minute walk from A
-  Famosa and the Stadthuys. A ride takes about 7 minutes as the enclosed pod
-  slowly spins its way up and back down, giving a full 360-degree view over the
-  old town, the Straits of Malacca and the port cranes beyond. It's extremely
-  popular, so aim for the first hour after opening or just before sunset to
-  avoid the worst queues.
+quickAnswer: Menara Taming Sari is the 80-metre revolving gyro tower on Jalan Merdeka in Banda Hilir, right beside the Malacca River mouth and a 5-minute walk from A Famosa and the Stadthuys. A ride takes about 7 minutes as the enclosed pod slowly spins its way up and back down, giving a full 360-degree view over the old town, the Straits of Malacca and the port cranes beyond. It's extremely popular, so aim for the first hour after opening, or just before sunset on a weekday, to avoid the worst queues.
 faq:
   - q: How long does the ride last?
-    a: >-
-      About 7 minutes for the full rise, rotation, and descent — enough for
-      roughly two full 360-degree turns.
+    a: About 7 minutes for the full rise, rotation, and descent — enough for roughly two full 360-degree turns.
   - q: What's the best time to avoid crowds?
-    a: >-
-      Go right at opening or in the hour before sunset. Weekend afternoons and
-      Malaysian school holidays bring the longest queues.
+    a: Go right at opening, or in the hour before sunset on a weekday. Weekend afternoons and Malaysian school holidays bring the longest queues.
   - q: How do I get there from Jonker Street or Dutch Square?
-    a: >-
-      It's an easy 5-10 minute walk through Banda Hilir, right across from the A
-      Famosa gatehouse, or a short Grab/taxi ride.
+    a: It's an easy 5-10 minute walk through Banda Hilir, right across from the A Famosa gatehouse, or a short Grab/taxi ride.
   - q: How much time should I set aside?
-    a: >-
-      Budget 45 minutes to an hour including queueing, since the ride itself is
-      short but the wait can be long at peak times.
+    a: Budget 45 minutes to an hour including queueing, since the ride itself is short but the wait can be long at peak times.
   - q: What else is nearby to combine with a visit?
-    a: >-
-      A Famosa, the Stadthuys, Christ Church, St Paul's Hill and the Melaka
-      River cruise jetties are all within walking distance.
+    a: A Famosa, the Stadthuys, Christ Church, St Paul's Hill and the Melaka River cruise jetties are all within walking distance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-16'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
@@ -96,13 +85,13 @@ Afterwards, the surrounding Banda Hilir strip has food trucks, a small fountain 
 
 ## When to go
 
-With over 24,000 reviews and a 4.4 rating, this is one of the most visited single attractions in Malacca, and it shows in the queue length. Malaysian school holidays and weekend afternoons are the worst, with waits stretching well past the ride time itself. Early morning, right after opening, tends to be calmer, as does the hour before sunset, you get the added bonus of watching the town shift from daylight to lit-up dusk during the same rotation.
+With over 24,000 reviews and a 4.4 rating, this is one of the most visited single attractions in Malacca, and it shows in the queue length. Malaysian school holidays and weekend afternoons are the worst, with waits stretching well past the ride time itself. Early morning, right after opening, tends to be calmer, as does the hour before sunset on a weekday, when you get the added bonus of watching the town shift from daylight to lit-up dusk during the same rotation.
 
 Midday heat also makes the outdoor queue area uncomfortable, so if you can only go then, expect to sweat it out in the sun before you get near the cabin.
 
 ## How to visit like a local
 
-Because this is a heavily visited, mainstream attraction rather than an under-the-radar spot, the smart move is simply timing: go at opening or in the last hour before sunset to dodge both the tour-bus crowds and the heat. Buy your ticket at the base counter or through your hotel tour desk, cash and card are both commonly accepted, and there's no tipping expected anywhere in the process.
+Because this is a heavily visited, mainstream attraction rather than an under-the-radar spot, the smart move is simply timing: go at opening, or in the last hour before sunset on a weekday, to dodge both the tour-bus crowds and the heat. Buy your ticket at the base counter or through your hotel tour desk, cash and card are both commonly accepted, and there's no tipping expected anywhere in the process.
 
 There's no advance-booking system that locals rely on; it's a walk-up queue, so arriving with a group already assembled (not splitting up to find parking first) saves time. The most common mistake visitors make is treating this as a half-day activity. The ride itself is brief, so plan it as one stop bolted onto a longer walk through Jonker Street, Dutch Square and the river, not as a destination on its own.
 

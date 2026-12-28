@@ -24,6 +24,12 @@ place:
     - 'Friday: 11:00 AM – 10:00 PM'
     - 'Saturday: 11:00 AM – 10:00 PM'
     - 'Sunday: 11:00 AM – 10:00 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [11, 12]
+    weekendQuiet: [11, 12]
+    weekendBusy: [14, 15, 16, 17, 18, 19]
+    venueId: 'ven_556f546c4c735a686d62505241305a476145624f7253614a496843'
 tags:
   - batumi
   - top attraction

@@ -35,6 +35,13 @@ place:
     - 'Friday: Open 24 hours'
     - 'Saturday: Open 24 hours'
     - 'Sunday: Open 24 hours'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [7, 8]
+    weekdayBusy: [11, 12, 13, 14, 16, 17, 18, 19]
+    weekendQuiet: [7, 8, 9, 22]
+    weekendBusy: [11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+    venueId: 'ven_5938627347637a432d6237523051553675617a32455f504a496843'
 tags:
   - san sebastian
   - top attraction
@@ -88,6 +95,6 @@ Midday in July and August brings the heaviest tourist and beach-day traffic, wit
 
 ## How to visit like a local
 
-Because this is a famous, well-visited stretch rather than a secret spot, the smartest move is timing, not discovery. Walk it early in the morning or after 8pm in summer to avoid the thickest tour-group traffic. Locals doing their daily paseo or swim favour those hours too. There's nothing to pay and nothing to book: you just walk on. If you want to swim, look for the changing rooms and showers built into the old balneario structures rather than paying for a private beach club.
+Because this is a famous, well-visited stretch rather than a secret spot, the smartest move is timing, not discovery. Walk it early in the morning or after 9pm in summer to avoid the thickest crowds. Locals doing their daily paseo or swim favour those hours too. There's nothing to pay and nothing to book: you just walk on. If you want to swim, look for the changing rooms and showers built into the old balneario structures rather than paying for a private beach club.
 
 Cyclists and skaters use a marked lane on the sea side, so keep to the outer path if you're on foot with kids. The biggest mistake visitors make is treating La Concha as a quick photo stop from one bench. The real reward is walking the full arc, from the harbor end to Ondarreta, so you feel the curve of the bay rather than just seeing a slice of it.

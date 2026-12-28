@@ -32,10 +32,16 @@ place:
   lng: 29.1232436
   phone: +90 258 241 08 66
   hoursOmitted: 'hours change with the season: 6:30 AM to 9 PM May to September, 8 AM to 6 PM October to April'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [8, 9, 10, 17]
+    weekendQuiet: [8, 9, 17, 20]
+    weekendBusy: [12, 13, 14, 15, 16, 17, 18, 19]
+    venueId: 'ven_515a41584b6d51566c6c4d5251787853414465554554694a496843'
 tags:
   - pamukkale
   - hidden gem
-quickAnswer: 'Hierapolis sits directly above the white travertine terraces of Pamukkale, in Denizli province in southwestern Turkey, and is included in the same ticketed archaeological site — one entry covers both. Go right at opening (6:30am from May to September, 8am from October to April) or in the last two hours before sunset to avoid the tour-bus crush that fills the terraces and the Antique Pool by midday. Budget three to four hours: an hour for the terraces, an hour for the theatre and Plutonium, and the rest for the necropolis and museum.'
+quickAnswer: 'Hierapolis sits directly above the white travertine terraces of Pamukkale, in Denizli province in southwestern Turkey, and is included in the same ticketed archaeological site — one entry covers both. Go right at opening (6:30am from May to September, 8am from October to April) or, on a weekday, in the last two hours before sunset, to avoid the tour-bus crush that fills the terraces and the Antique Pool by midday. Budget three to four hours: an hour for the terraces, an hour for the theatre and Plutonium, and the rest for the necropolis and museum.'
 faq:
   - q: How do I get to Hierapolis and Pamukkale without a tour?
     a: Fly or bus to Denizli, then take a dolmuş minibus (runs roughly every 30 minutes) 20km north to Pamukkale village, where the site's north and south gates are both walkable from the village center.
@@ -44,12 +50,12 @@ faq:
   - q: How long should I spend there?
     a: 'Plan three to four hours minimum: about an hour on the terraces, an hour at the theatre and Plutonium, and the remainder for the necropolis and museum.'
   - q: When is it least crowded?
-    a: The quietest times are right at opening and in the final two hours before closing. The site is open every day from 6:30am to 9pm from May to September and from 8am to 6pm from October to April, when the ticket office shuts at 5pm. Midday, especially in summer, brings both peak heat and peak tour-bus traffic.
+    a: The quietest times are right at opening and, on weekdays, in the final two hours before closing. The site is open every day from 6:30am to 9pm from May to September and from 8am to 6pm from October to April, when the ticket office shuts at 5pm. Midday, especially in summer, brings both peak heat and peak tour-bus traffic.
   - q: Do I need to take my shoes off?
     a: Yes, walking on the white travertine terraces barefoot is required to protect the mineral surface, so bring a bag to carry your shoes and a swimsuit if you plan to wade in the pools.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-28'
 ---
 ## Why Hierapolis, not just Pamukkale
 
@@ -77,6 +83,6 @@ From October to April the site is open from 8am to 6pm, and the ticket office cl
 
 ## How to visit like a local
 
-Wear a swimsuit under your clothes and carry a bag to hold your shoes. You must go barefoot on the travertine terraces to protect the mineral crust, and the walk can take 15–20 minutes over wet, occasionally slippery limestone. This site is never a secret, so the real local knowledge is about timing. Locals and guides alike aim for the first hour after opening or the last two hours of daylight to dodge the main coach-tour surge.
+Wear a swimsuit under your clothes and carry a bag to hold your shoes. You must go barefoot on the travertine terraces to protect the mineral crust, and the walk can take 15–20 minutes over wet, occasionally slippery limestone. This site is never a secret, so the real local knowledge is about timing. Locals and guides alike aim for the first hour after opening, or the last two hours of daylight on a weekday, to dodge the main coach-tour surge.
 
 Bring cash in Turkish lira for small extras like the Antique Pool swim and museum entry, though card payment is increasingly accepted at ticket counters. Pack water and sun protection. There's little shade between the terraces and the theatre. The most common visitor mistake is treating Pamukkale as a 45-minute photo stop and skipping Hierapolis proper; give the ruins real time, since the theatre, necropolis, and Plutonium are as significant as the terraces themselves.

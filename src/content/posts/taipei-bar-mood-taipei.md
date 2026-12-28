@@ -50,6 +50,13 @@ place:
     - 'Friday: 6:00 PM – 2:00 AM'
     - 'Saturday: 6:00 PM – 2:00 AM'
     - 'Sunday: 6:00 PM – 1:00 AM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [18]
+    weekdayBusy: [22]
+    weekendQuiet: [18]
+    weekendBusy: [21, 22]
+    venueId: 'ven_41664f59554142614e544e52516a5172717434677362674a496843'
 ---
 
 Bartender Nick Wu founded Bar Mood Taipei with a bistro in mind, somewhere guests could order a meal alongside their cocktails. The bar opened in September 2017.

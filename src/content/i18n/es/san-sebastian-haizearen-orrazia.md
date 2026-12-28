@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: san-sebastian-haizearen-orrazia
-srcHash: 'd88b6676f3ed'
+srcHash: '8dbe0398a9ba'
 title: 'Haizearen Orrazia: Guía de viaje de San Sebastián'
 description: Haizearen Orrazia ("El Peine del Viento") se encuentra en el extremo occidental de la playa de Ondarreta, donde el paseo marítimo termina en las rocas bajo el Monte Igueldo.
-quickAnswer: 'Haizearen Orrazia ("El Peine del Viento") se encuentra en el extremo occidental de la playa de Ondarreta, donde el paseo marítimo termina en las rocas bajo el Monte Igueldo. Es gratuito, no tiene personal y está abierto todo el día y toda la noche, así que el verdadero truco está en el momento: ve al amanecer o justo antes de la puesta de sol en un día de semana para tener las garras de hierro y el oleaje casi para ti solo, ya que el mediodía y los fines de semana atraen a las multitudes más grandes. Calcula entre 20 y 30 minutos allí, más si caminas todo el recorrido de La Concha y Ondarreta para llegar hasta él.'
+quickAnswer: 'Haizearen Orrazia ("El Peine del Viento") se encuentra en el extremo occidental de la playa de Ondarreta, donde el paseo marítimo termina en las rocas bajo el Monte Igueldo. Es gratuito, no tiene personal y está abierto todo el día y toda la noche, así que el verdadero truco está en el momento: ve antes de las 9:00 para tener las garras de hierro y el oleaje casi para ti solo, ya que el mediodía, el final de la tarde y los fines de semana atraen a las multitudes más grandes. Calcula entre 20 y 30 minutos allí, más si caminas todo el recorrido de La Concha y Ondarreta para llegar hasta él.'
 faq:
   - q: ¿Cómo se llega a Haizearen Orrazia (El Peine del Viento)?
     a: Camina por el paseo marítimo desde la playa de La Concha/Ondarreta —unos 30-40 minutos desde el Casco Viejo— o toma un autobús que vaya hacia Ondarreta/Igueldo, que te deja a pocos minutos a pie. Se encuentra justo en la base del funicular del Monte Igueldo.
@@ -40,7 +40,7 @@ No hay taquilla, ni señalización más allá de una pequeña placa, ni tienda d
 
 ## Cuándo ir
 
-Al ser una escultura pública al aire libre sin verja, se puede visitar las 24 horas del día, todos los días de la semana —realmente no hay una mala hora según las normas, solo una mala hora según las multitudes. El amanecer y la hora antes de la puesta de sol son los momentos más tranquilos y fotogénicos, con una luz suave y rasante sobre el hierro oxidado y mucha menos gente en tu foto.
+Al ser una escultura pública al aire libre sin verja, se puede visitar las 24 horas del día, todos los días de la semana —realmente no hay una mala hora según las normas, solo una mala hora según las multitudes. El amanecer es el momento más tranquilo y fotogénico, con una luz suave y rasante sobre el hierro oxidado y mucha menos gente en tu foto. La luz de antes de la puesta de sol es igual de buena, pero la compartes con quienes salen a pasear por la tarde.
 
 El mediodía en verano, especialmente los fines de semana, trae grupos turísticos caminando por el paseo desde La Concha, así que la pequeña plaza-mirador puede llegar a sentirse realmente abarrotada. La temporada de tormentas (de otoño a invierno) es cuando la escultura se gana su fama, con olas rompiendo de forma espectacular sobre las rocas; eso sí, mantente detrás de las barandillas, ya que el oleaje aquí es más fuerte de lo que parece.
 

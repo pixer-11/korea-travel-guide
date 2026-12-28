@@ -34,6 +34,12 @@ place:
     - 'Friday: 10:00 AM – 6:00 PM'
     - 'Saturday: 10:00 AM – 6:00 PM'
     - 'Sunday: 10:00 AM – 6:00 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [10, 11]
+    weekdayBusy: [16]
+    weekendQuiet: [10]
+    venueId: 'ven_6b35533967776c345179715241455265617157794537594a496843'
 tags:
   - gori
   - historic site

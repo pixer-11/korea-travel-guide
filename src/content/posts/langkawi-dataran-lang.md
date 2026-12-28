@@ -45,6 +45,13 @@ place:
     - 'Friday: Open 24 hours'
     - 'Saturday: Open 24 hours'
     - 'Sunday: Open 24 hours'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [7, 8]
+    weekdayBusy: [17, 18, 19, 20, 21]
+    weekendQuiet: [7]
+    weekendBusy: [15, 16, 17, 18, 19, 20, 21, 22]
+    venueId: 'ven_63644437736d774a77566952417a5341613476585935544a496843'
 tags:
   - langkawi
   - top attraction

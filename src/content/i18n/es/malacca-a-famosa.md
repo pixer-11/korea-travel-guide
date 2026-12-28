@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: malacca-a-famosa
-srcHash: '9d74c924e86c'
+srcHash: '09889a6ba8d9'
 title: 'A Famosa: Guía de viaje de Malaca'
 description: Junto a la colina de San Pablo, en Jalan Kota (Banda Hilir), se alza la puerta de Porta de Santiago, el único vestigio en pie de A Famosa. Queda a solo cinco minutos a pie del Stadthuys y de la Christ Church, así que lo mejor es visitarla junto con ellos en lugar de como parada aislada.
-quickAnswer: Junto a la colina de San Pablo, en Jalan Kota (Banda Hilir), se alza la puerta de Porta de Santiago, el único vestigio en pie de A Famosa. Queda a solo cinco minutos a pie del Stadthuys y de la Christ Church, así que lo mejor es visitarla junto con ellos en lugar de como parada aislada. Con más de 19.500 reseñas y una calificación de 4.4, es uno de los sitios más visitados de Melaka, por lo que conviene ir a la hora de apertura o a última hora de la tarde para evitar tanto la avalancha de autobuses turísticos como el calor del mediodía. Con quince o veinte minutos basta para ver la ruina en sí, pero si se suma la subida a la colina y las visitas a los museos de alrededor, conviene reservar medio día.
+quickAnswer: Junto a la colina de San Pablo, en Jalan Kota (Banda Hilir), se alza la puerta de Porta de Santiago, el único vestigio en pie de A Famosa. Queda a solo cinco minutos a pie del Stadthuys y de la Christ Church, así que lo mejor es visitarla junto con ellos en lugar de como parada aislada. Con más de 19.500 reseñas y una calificación de 4.4, es uno de los sitios más visitados de Melaka, por lo que conviene ir a primera hora de la mañana, o a última hora de la tarde entre semana, para evitar tanto la avalancha de autobuses turísticos como el calor del mediodía. Con quince o veinte minutos basta para ver la ruina en sí, pero si se suma la subida a la colina y las visitas a los museos de alrededor, conviene reservar medio día.
 faq:
   - q: ¿Cómo llego a A Famosa desde Jonker Street?
     a: Son unos 15-20 minutos caminando junto al río Malaca, o un viaje de 5 minutos en Grab si prefieres evitar el calor.
@@ -44,7 +44,7 @@ Las mañanas entre semana ofrecen la mejor oportunidad para fotografiar la puert
 
 ## Cómo visitarlo como un local
 
-Dado lo concurrido que es este sitio, la clave está en elegir bien el horario, no en buscar algún secreto: A Famosa no tiene nada de desconocido, y presentarlo como un "hallazgo oculto" sería engañoso. Conviene llegar justo cuando abre la zona, antes de que lleguen los autobuses turísticos desde Kuala Lumpur y Singapur, o volver después de las 17:00, cuando la luz se suaviza y el lugar se vacía.
+Dado lo concurrido que es este sitio, la clave está en elegir bien el horario, no en buscar algún secreto: A Famosa no tiene nada de desconocido, y presentarlo como un "hallazgo oculto" sería engañoso. Conviene llegar justo cuando abre la zona, antes de que lleguen los autobuses turísticos desde Kuala Lumpur y Singapur, o volver entre semana después de las 17:00, cuando la luz se suaviza y el lugar se vacía.
 
 No hay tarifa de entrada ni taquilla en la puerta misma, ya que se trata de una ruina al aire libre a la que se puede acceder directamente, así que no hace falta reservar nada: solo hay que prever el gasto del estacionamiento o del Grab. Conviene usar calzado cerrado en lugar de sandalias para los escalones irregulares de laterita que suben a la colina de San Pablo, y llevar agua, porque hay poca sombra una vez que se empieza a subir.
 

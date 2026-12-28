@@ -33,6 +33,11 @@ place:
     - 'Friday: Open 24 hours'
     - 'Saturday: Open 24 hours'
     - 'Sunday: Open 24 hours'
+  busyness:
+    updated: '2026-12-28'
+    weekendQuiet: [7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]
+    weekendBusy: [11]
+    venueId: 'ven_514448476e3273544479585249687a426d344e344f2d4a4a496843'
 tags:
   - cannes
   - top attraction

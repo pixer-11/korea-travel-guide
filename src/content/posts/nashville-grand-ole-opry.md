@@ -33,6 +33,12 @@ place:
   businessStatus: OPERATIONAL
   lat: 36.2068571
   lng: -86.69210849999999
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [12, 13, 14, 15, 16]
+    weekendQuiet: [10, 11, 12, 13, 14, 15, 16]
+    weekendBusy: [17, 18, 19, 20, 21]
+    venueId: 'ven_6369666e6a6234387865645267495a70393839677053564a496843'
 tags:
   - nashville
   - old quarter

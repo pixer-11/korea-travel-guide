@@ -33,6 +33,13 @@ place:
     - "Friday: Open 24 hours"
     - "Saturday: Open 24 hours"
     - "Sunday: Open 24 hours"
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [7, 8]
+    weekdayBusy: [13, 14, 15, 16, 17, 18, 19, 20, 21]
+    weekendQuiet: [7, 8]
+    weekendBusy: [11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]
+    venueId: 'ven_4539345f6e617053557434524145584d436675334259634a496843'
 tags:
   - "kutaisi"
   - "top attraction"

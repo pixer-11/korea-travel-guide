@@ -40,6 +40,12 @@ place:
     - 'Friday: 10:00 AM – 5:00 PM'
     - 'Saturday: 10:00 AM – 5:00 PM'
     - 'Sunday: 10:00 AM – 5:00 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [10]
+    weekendQuiet: [10]
+    weekendBusy: [12, 13, 14, 15]
+    venueId: 'ven_45743737396e6d54533773526b343477424950457762344a496843'
 tags:
   - boston
   - top attraction

@@ -44,29 +44,30 @@ place:
     - 'Friday: 9:00 AM – 6:30 PM'
     - 'Saturday: 9:00 AM – 8:00 PM'
     - 'Sunday: 9:00 AM – 6:30 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [9, 10]
+    weekendQuiet: [9]
+    weekendBusy: [11, 12, 13, 14, 15, 16, 17, 18, 19]
+    venueId: 'ven_34327941735667626a35565263456974396d7a686462634a496843'
 tags:
   - turin
   - top attraction
-quickAnswer: >-
-  Museo Egizio, on Via Accademia delle Scienze in central Turin, is the world's
-  oldest Egyptology museum and the largest collection of Egyptian antiquities
-  outside Cairo. Book a timed-entry ticket online, arrive right at opening (9am)
-  or in the last two hours before closing to dodge the tour-group crush, and set
-  aside two to three hours to do it justice.
+quickAnswer: Museo Egizio, on Via Accademia delle Scienze in central Turin, is the world's oldest Egyptology museum and the largest collection of Egyptian antiquities outside Cairo. Book a timed-entry ticket online, arrive right at opening (9am) to dodge the tour-group crush, and set aside two to three hours to do it justice.
 faq:
   - q: How long should I spend at Museo Egizio?
     a: Plan on two to three hours for a proper visit; enthusiasts of Egyptology can easily fill half a day given the depth of the papyrus and tomb collections.
   - q: Do I need to book tickets in advance?
     a: Yes, booking a timed-entry slot online is strongly recommended given how popular the museum is; it lets you bypass the walk-up ticket queue.
   - q: What is the best time of day to avoid crowds?
-    a: Aim for right at opening on a weekday morning or the last couple of hours before closing; late morning through mid-afternoon, especially on weekends, is when it's busiest.
+    a: Aim for right at opening, ideally on a weekday; on weekends it is busy from 11am until closing.
   - q: Is Museo Egizio closed on any particular day?
     a: No, Museo Egizio is open every day of the week, including Mondays. Monday hours are shorter than the rest of the week (9am–2pm rather than into the evening), so plan accordingly, and always confirm current hours on the official website before your trip since they can change seasonally.
   - q: How do I get to Museo Egizio from the train station?
     a: It's about a 15-20 minute walk from either Porta Nuova or Porta Susa station, or a short ride on the GTT bus network into the historic centre near Piazza Castello.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-19'
+updatedDate: '2026-12-28'
 ---
 ## Why go
 
@@ -88,7 +89,7 @@ The papyrus collection includes fragments of the famous "Turin King List" and ea
 
 ## When to go
 
-With a 4.7 rating built on tens of thousands of reviews, this is one of Turin's most visited sights, and it draws serious crowds, tour groups, school trips, and cruise-and-day-trip visitors all funnel through. There's no published quiet-hours data for this specific museum, but the general rule for major European collections holds here too: weekday mornings right at opening and the final couple of hours before closing tend to be calmer than the midday and weekend rush. Avoid arriving between late morning and mid-afternoon on a Saturday if you can help it.
+With a 4.7 rating built on tens of thousands of reviews, this is one of Turin's most visited sights, and it draws serious crowds, tour groups, school trips, and cruise-and-day-trip visitors all funnel through. On weekdays, the first two hours after opening are the quietest. On weekends the rooms are busy from 11am until closing, so come at 9am.
 
 ## How to visit like a local
 

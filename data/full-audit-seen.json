@@ -617,9 +617,9 @@
   "result": null
  },
  "jordan-victoria-peak-garden": {
-  "bodyHash": "6bb7fcd14ec2",
+  "bodyHash": "ac7ebaf5c1ed",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-09-12T20:55:13.505Z",
+  "at": "2026-12-28T11:46:09.737Z",
   "result": null
  },
  "abu-dhabi-middle-east-film-comic-con-mefcc-2026": {
@@ -1063,9 +1063,9 @@
   "result": null
  },
  "yogyakarta-museum-sonobudoyo-unit-i": {
-  "bodyHash": "3bd0f6179504",
+  "bodyHash": "d5a06aeda82f",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-09-12T20:55:27.408Z",
+  "at": "2026-12-28T12:02:23.442Z",
   "result": null
  },
  "jordan-hong-kong-heritage-museum": {
@@ -1176,9 +1176,9 @@
   "result": null
  },
  "al-barsha-dubai-gold-souk": {
-  "bodyHash": "dd749e04fb06",
+  "bodyHash": "b0bf26339178",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-09-12T20:55:29.789Z",
+  "at": "2026-12-28T11:46:09.737Z",
   "result": null
  },
  "sukhothai-sukhothai-historical-park": {
@@ -10049,9 +10049,9 @@
   "result": null
  },
  "cairns-the-chambers": {
-  "bodyHash": "6b7dcbc78236",
+  "bodyHash": "272c5f95ea34",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-03T21:44:57.819Z",
+  "at": "2026-12-28T11:46:09.737Z",
   "result": null
  },
  "gold-coast-cafe-gold-coast": {
@@ -14246,9 +14246,9 @@
   "result": null
  },
  "rothenburg-ob-der-tauber-plonlein": {
-  "bodyHash": "c513aea42a8e",
+  "bodyHash": "d7e6e98f0d8f",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-17T20:54:50.317Z",
+  "at": "2026-12-28T11:46:09.737Z",
   "result": null
  },
  "cardiff-national-museum-cardiff": {
@@ -14310,7 +14310,7 @@
  "frankfurt-romerberg": {
   "bodyHash": "fa6b44428b01",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:42:37.521Z",
+  "at": "2026-12-28T11:46:09.737Z",
   "result": null
  },
  "alice-springs-national-road-transport-museum-and-hall-of-fame": {
@@ -18669,9 +18669,9 @@
   "result": null
  },
  "wellington-museum-of-new-zealand-te-papa-tongarewa": {
-  "bodyHash": "4a2432e7160b",
+  "bodyHash": "248522885f61",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T08:59:22.967Z",
+  "at": "2026-12-28T11:46:09.737Z",
   "result": null
  },
  "taupo-huka-falls": {
@@ -18757,9 +18757,9 @@
   "result": null
  },
  "auckland-sky-tower": {
-  "bodyHash": "48b39f204b12",
+  "bodyHash": "9202600620c8",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T09:00:58.104Z",
+  "at": "2026-12-28T11:50:30.718Z",
   "result": null
  },
  "waitomo-waitomo-glowworm-caves": {
@@ -19122,9 +19122,9 @@
   }
  },
  "bremen-bremen-market-square": {
-  "bodyHash": "4bd095286927",
+  "bodyHash": "631bb72b54d9",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-07T22:16:54.949Z",
+  "at": "2026-12-28T11:46:09.737Z",
   "result": null
  },
  "oxford-the-university-parks": {
@@ -19226,9 +19226,9 @@
   "result": null
  },
  "fremantle-fremantle-markets": {
-  "bodyHash": "5477045cea7a",
+  "bodyHash": "69643847728e",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-24T21:09:39.015Z",
+  "at": "2026-12-28T11:46:09.737Z",
   "result": null
  },
  "liverpool-world-museum": {
@@ -31935,9 +31935,9 @@
   "result": null
  },
  "san-sebastian-haizearen-orrazia": {
-  "bodyHash": "e00c8784aa6a",
+  "bodyHash": "24050a67c051",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-05T18:39:53.005Z",
+  "at": "2026-12-28T11:46:09.737Z",
   "result": null
  },
  "monza-reggia-di-monza": {
@@ -34401,25 +34401,15 @@
   "result": null
  },
  "pamukkale-hierapolis": {
-  "bodyHash": "88e0f1aeaa7b",
+  "bodyHash": "d74bdc3a9ea6",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-12T18:40:35.180Z",
-  "result": {
-   "slug": "pamukkale-hierapolis",
-   "category": "hidden-gem",
-   "region": "Pamukkale",
-   "prose": [
-    {
-     "type": "broken-markdown",
-     "quote": "over 1,200 tombs strung along the road. It's a UNESCO World Heritage Site (inscribed jointly with Pamukkale in 1988), and with a 4.8-star reputation from roughly 17,000 visitor reviews, it's very much on the map) not a quiet find"
-    }
-   ]
-  }
+  "at": "2026-12-28T12:02:23.442Z",
+  "result": null
  },
  "malacca-a-famosa": {
-  "bodyHash": "3814a31ddaa0",
+  "bodyHash": "ffe60ff5cd57",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-12T18:40:35.180Z",
+  "at": "2026-12-28T11:46:09.737Z",
   "result": null
  },
  "boracay-i-love-boracay": {
@@ -34473,15 +34463,15 @@
   }
  },
  "nice-promenade-du-paillon": {
-  "bodyHash": "18a4e16559e2",
+  "bodyHash": "859e0c62976e",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-12T18:40:35.180Z",
+  "at": "2026-12-28T11:46:09.737Z",
   "result": null
  },
  "bodrum-bodrum-castle": {
   "bodyHash": "560458695f90",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T08:59:22.967Z",
+  "at": "2026-12-28T11:50:30.718Z",
   "result": null
  },
  "langkawi-kilim-geoforest-park": {
@@ -34573,9 +34563,9 @@
   }
  },
  "agra-taj-terrace": {
-  "bodyHash": "9090b0eb33c2",
+  "bodyHash": "60d55be8e699",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-12T18:40:35.180Z",
+  "at": "2026-12-28T11:46:09.737Z",
   "result": {
    "slug": "agra-taj-terrace",
    "category": "restaurant",
@@ -34584,10 +34574,6 @@
     {
      "type": "broken-markdown",
      "quote": "arrive as the light goes gold over the sandstone walls of the Eastern Gate complex, and stay as the sky darkens and the monument's silhouette takes over."
-    },
-    {
-     "type": "invented-specifics",
-     "quote": "more than 1,150 reviews"
     }
    ]
   }
@@ -34609,18 +34595,14 @@
   }
  },
  "antalya-hadrian-s-gate": {
-  "bodyHash": "2a095fd45474",
+  "bodyHash": "b24afed862c5",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-12T18:40:35.180Z",
+  "at": "2026-12-28T11:46:09.737Z",
   "result": {
    "slug": "antalya-hadrian-s-gate",
    "category": "hidden-gem",
    "region": "Antalya",
    "prose": [
-    {
-     "type": "invented-specifics",
-     "quote": "over 13,000 reviews"
-    },
     {
      "type": "broken-markdown",
      "quote": "(this is one of the most photographed spots in the city"
@@ -34671,32 +34653,10 @@
   "result": null
  },
  "hangzhou-leifeng-pagoda": {
-  "bodyHash": "eb85c536c11f",
+  "bodyHash": "a94ba3691d72",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-12T18:40:35.180Z",
-  "result": {
-   "slug": "hangzhou-leifeng-pagoda",
-   "category": "attraction",
-   "region": "Hangzhou",
-   "prose": [
-    {
-     "type": "broken-markdown",
-     "quote": "isn't the original (it's a 2002 rebuild standing over the excavated bones of the real thing, and that layering of legend, ruin, and reconstruction is exactly what makes a visit worthwhile."
-    },
-    {
-     "type": "broken-markdown",
-     "quote": "stood for nearly a thousand years before collapsing in 1924)"
-    },
-    {
-     "type": "broken-markdown",
-     "quote": "built around the crumbled brick core of the 10th-century tower (worn, uneven, roped off"
-    },
-    {
-     "type": "broken-markdown",
-     "quote": "retelling the White Snake legend in sequence) worth slowing down"
-    }
-   ]
-  }
+  "at": "2026-12-28T11:46:09.737Z",
+  "result": null
  },
  "gapyeong-garden-of-morning-calm": {
   "bodyHash": "0e66991445db",
@@ -34777,7 +34737,7 @@
  "new-delhi-india-gate": {
   "bodyHash": "29e7797865e8",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T19:16:13.174Z",
+  "at": "2026-12-28T11:50:30.718Z",
   "result": null
  },
  "damyang-juknokwon": {
@@ -34869,26 +34829,16 @@
   }
  },
  "san-sebastian-paseo-de-la-concha": {
-  "bodyHash": "9f164307f1f3",
+  "bodyHash": "f282ad7a7a64",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T17:55:10.193Z",
+  "at": "2026-12-28T11:46:09.737Z",
   "result": null
  },
  "naples-catacombs-of-san-gennaro": {
-  "bodyHash": "b879643a4aaa",
+  "bodyHash": "a361b084172e",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-12T18:40:35.180Z",
-  "result": {
-   "slug": "naples-catacombs-of-san-gennaro",
-   "category": "attraction",
-   "region": "Naples",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "tours have capacity limits and sell out on weekends and holidays. Tickets are typically paid by card at the entrance or already settled at online booking; carrying a bit of cash is still sensible in Naples generally, though not essential here. Dress modestly, as this remains consecrated ground and the tomb of a saint)"
-    }
-   ]
-  }
+  "at": "2026-12-28T11:46:09.737Z",
+  "result": null
  },
  "beijing-temple-of-heaven": {
   "bodyHash": "c3d11372ebe5",
@@ -34899,24 +34849,14 @@
  "penang-chew-jetty": {
   "bodyHash": "48668d6394f4",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-12T18:40:35.180Z",
+  "at": "2026-12-28T11:46:09.737Z",
   "result": null
  },
  "jiufen-jiufen-old-street": {
-  "bodyHash": "9d3ee4c11665",
+  "bodyHash": "0db2be535786",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-12T18:40:35.180Z",
-  "result": {
-   "slug": "jiufen-jiufen-old-street",
-   "category": "attraction",
-   "region": "Jiufen",
-   "prose": [
-    {
-     "type": "broken-markdown",
-     "quote": "(that's when tour buses from Taipei arrive in waves and Jishan Street becomes a single-file crawl. A weekday visit, or a weekend visit before 10am, is dramatically calmer. Most stalls and small shops deal in cash, though larger tea houses increasingly accept cards or mobile payment) carry some New Taiwan dollars in small bills regardless."
-    }
-   ]
-  }
+  "at": "2026-12-28T11:46:09.737Z",
+  "result": null
  },
  "udaipur-saheliyon-ki-bari": {
   "bodyHash": "1b293ce66b8b",
@@ -34947,7 +34887,7 @@
  "bordeaux-tour-pey-berland": {
   "bodyHash": "2f0e795addb0",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-12T18:40:35.180Z",
+  "at": "2026-12-28T11:46:09.737Z",
   "result": null
  },
  "valencia-la-lonja-de-la-seda-de-valencia": {
@@ -34957,20 +34897,10 @@
   "result": null
  },
  "milan-piazza-del-duomo": {
-  "bodyHash": "6e4366c5547c",
+  "bodyHash": "a94e9000d1dc",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-12T18:40:35.180Z",
-  "result": {
-   "slug": "milan-piazza-del-duomo",
-   "category": "attraction",
-   "region": "Milan",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "check the mosaic floor for the bull (Torino's symbol) and spin on its groin with your heel for luck"
-    }
-   ]
-  }
+  "at": "2026-12-28T11:46:09.737Z",
+  "result": null
  },
  "guangzhou-huacheng-square": {
   "bodyHash": "113f2091edce",
@@ -35011,24 +34941,10 @@
   "result": null
  },
  "davao-people-s-park": {
-  "bodyHash": "bb4b700e36bb",
+  "bodyHash": "43d96943896e",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-12T18:40:35.180Z",
-  "result": {
-   "slug": "davao-people-s-park",
-   "category": "attraction",
-   "region": "Davao",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "close to Rizal Park and San Pedro Cathedral, both walkable in under ten minutes"
-    },
-    {
-     "type": "other-glaring",
-     "quote": "Jeepneys running through downtown Davao will drop you within a block or two of J."
-    }
-   ]
-  }
+  "at": "2026-12-28T11:46:09.737Z",
+  "result": null
  },
  "seville-la-giralda": {
   "bodyHash": "4ae7b7211499",
@@ -35069,20 +34985,10 @@
   "result": null
  },
  "siargao-cloud-9-surfing-area": {
-  "bodyHash": "8906e6b6b4ed",
+  "bodyHash": "42104b6f131f",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-12T18:40:35.180Z",
-  "result": {
-   "slug": "siargao-cloud-9-surfing-area",
-   "category": "attraction",
-   "region": "Siargao",
-   "prose": [
-    {
-     "type": "broken-markdown",
-     "quote": "(the smart move is timing, not secrecy. Arrive before 8am"
-    }
-   ]
-  }
+  "at": "2026-12-28T11:46:09.737Z",
+  "result": null
  },
  "yokohama-manchinro": {
   "bodyHash": "185496eebbe4",
@@ -35193,13 +35099,13 @@
  "kaohsiung-kaohsiung-central-park": {
   "bodyHash": "3b40079fb5a0",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T19:16:13.174Z",
+  "at": "2026-12-28T11:46:09.737Z",
   "result": null
  },
  "goa-fort-aguada": {
   "bodyHash": "4d774f610f6f",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T08:59:22.967Z",
+  "at": "2026-12-28T11:50:30.718Z",
   "result": null
  },
  "bohol-bilar-man-made-forest": {
@@ -35245,9 +35151,9 @@
   }
  },
  "lyon-basilica-of-notre-dame-of-fourviere": {
-  "bodyHash": "c291c921880e",
+  "bodyHash": "19090d42fbd0",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T08:59:22.967Z",
+  "at": "2026-12-28T12:02:23.442Z",
   "result": null
  },
  "bilbao-guggenheim-museum-bilbao": {
@@ -35257,32 +35163,10 @@
   "result": null
  },
  "turin-museo-egizio": {
-  "bodyHash": "f2cf31b89afc",
+  "bodyHash": "fb5c7b869c32",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-12T18:40:35.180Z",
-  "result": {
-   "slug": "turin-museo-egizio",
-   "category": "attraction",
-   "region": "Turin",
-   "prose": [
-    {
-     "type": "broken-markdown",
-     "quote": "(this collection rewards slow looking rather than a dash-through."
-    },
-    {
-     "type": "broken-markdown",
-     "quote": "complete with furniture, clothing, food offerings, and cosmetic jars) it's one of the few places"
-    },
-    {
-     "type": "broken-markdown",
-     "quote": "(this is standard practice for Turin's major museums now, and it lets you skip the walk-up ticket line entirely."
-    },
-    {
-     "type": "broken-markdown",
-     "quote": "Note the museum is open every day of the week, including Mondays) though Monday hours differ"
-    }
-   ]
-  }
+  "at": "2026-12-28T11:46:09.737Z",
+  "result": null
  },
  "dumaguete-rizal-boulevard-extension": {
   "bodyHash": "47f002fc4861",
@@ -37032,9 +36916,9 @@
   }
  },
  "malacca-menara-taming-sari": {
-  "bodyHash": "02ccac858f80",
+  "bodyHash": "118656660018",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-19T18:40:30.554Z",
+  "at": "2026-12-28T11:50:30.718Z",
   "result": null
  },
  "taichung-rainbow-village": {
@@ -37044,9 +36928,9 @@
   "result": null
  },
  "jaipur-hawa-mahal": {
-  "bodyHash": "e26603a98eb6",
+  "bodyHash": "f286beeb60a3",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-19T18:40:30.554Z",
+  "at": "2026-12-28T11:46:09.737Z",
   "result": {
    "slug": "jaipur-hawa-mahal",
    "category": "attraction",
@@ -37055,22 +36939,14 @@
     {
      "type": "broken-markdown",
      "quote": "(the salmon-pink lattice wall rising five stories above a pink city street, punctured by 953 tiny windows)"
-    },
-    {
-     "type": "broken-markdown",
-     "quote": "(the *purdah*-observing royal women could watch processions, festivals, and the ordinary chaos of the bazaar below without ever being seen from the street. That single, specific purpose is what makes the building worth understanding before you go, because the \"palace\" itself is startlingly thin) really just a wall"
-    },
-    {
-     "type": "broken-markdown",
-     "quote": "(there isn't one there. Payment is typically cash or card at the counter, and small change helps if you're also tipping a guide. Because this is one of Jaipur's busiest sights, don't expect a quiet, contemplative wander) treat it"
     }
    ]
   }
  },
  "boracay-willy-s-rock": {
-  "bodyHash": "fd6e0af968c3",
+  "bodyHash": "baa31d32a348",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-19T18:40:30.554Z",
+  "at": "2026-12-28T11:46:09.737Z",
   "result": null
  },
  "chuncheon-nami-island": {
@@ -37144,20 +37020,10 @@
   }
  },
  "malaga-alcazaba": {
-  "bodyHash": "4d83fe50ca45",
+  "bodyHash": "0e115e84bf9b",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-19T18:40:30.554Z",
-  "result": {
-   "slug": "malaga-alcazaba",
-   "category": "attraction",
-   "region": "Malaga",
-   "prose": [
-    {
-     "type": "broken-markdown",
-     "quote": "after rain, worn down by centuries of foot traffic. Bring water in summer; there's little shade once you're inside the walls. The mistake most first-time visitors make is treating it as a quick photo stop from the outside) the real reward"
-    }
-   ]
-  }
+  "at": "2026-12-28T11:50:30.718Z",
+  "result": null
  },
  "cannes-mural-cannes-cinema": {
   "bodyHash": "cf6557ee3898",
@@ -37182,22 +37048,14 @@
   }
  },
  "bologna-piazza-maggiore": {
-  "bodyHash": "fc40593f7b28",
+  "bodyHash": "4070b576406d",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-19T18:40:30.554Z",
+  "at": "2026-12-28T11:46:09.737Z",
   "result": {
    "slug": "bologna-piazza-maggiore",
    "category": "attraction",
    "region": "Bologna",
    "prose": [
-    {
-     "type": "broken-markdown",
-     "quote": "a 15–20 minute walk from Bologna Centrale station straight down via dell'Indipendenza (an easy, mostly porticoed walk that's pleasant even in rain. If you'd rather not walk, city buses (lines including 11, 13, 14, 19, Metrobus routes) stop within a couple of minutes of the square; ask for \"Piazza Maggiore\" or \"via Rizzoli.\" There's no parking here) this is pedestrian-only historic center"
-    },
-    {
-     "type": "broken-markdown",
-     "quote": "Nobody \"discovers\" this square (it's the busiest address in Bologna, so plan around the crowds rather than expecting to dodge them."
-    },
     {
      "type": "other-glaring",
      "quote": "With over 88,000 reviews and a 4.7 rating"
@@ -37208,7 +37066,7 @@
  "izmir-clock-tower-of-izmir": {
   "bodyHash": "c98f57340e31",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T08:59:22.967Z",
+  "at": "2026-12-28T11:46:09.737Z",
   "result": null
  },
  "langkawi-dataran-lang": {
@@ -37266,15 +37124,15 @@
   "result": null
  },
  "cebu-fort-san-pedro": {
-  "bodyHash": "3edc03ec33b9",
+  "bodyHash": "0ca3882e8abe",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-19T18:40:30.554Z",
+  "at": "2026-12-28T11:46:09.737Z",
   "result": null
  },
  "seoul-cheonggyecheon": {
-  "bodyHash": "6b98fe71df47",
+  "bodyHash": "02fe440c07cc",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T19:16:13.174Z",
+  "at": "2026-12-28T11:46:09.737Z",
   "result": null
  },
  "rome-sant-eustachio-caffe": {
@@ -37328,9 +37186,9 @@
   }
  },
  "singapore-lau-pa-sat": {
-  "bodyHash": "7aa3b97f7be3",
+  "bodyHash": "e2829f7a6838",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T17:55:10.193Z",
+  "at": "2026-12-28T11:46:09.737Z",
   "result": null
  },
  "andong-talbing-go": {
@@ -37378,9 +37236,9 @@
   }
  },
  "jeju-yongyeon-suspension-bridge": {
-  "bodyHash": "64bb9cd6aa27",
+  "bodyHash": "c3069dcf42a4",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-19T18:40:30.554Z",
+  "at": "2026-12-28T11:46:09.737Z",
   "result": {
    "slug": "jeju-yongyeon-suspension-bridge",
    "category": "hidden-gem",
@@ -37416,37 +37274,15 @@
   "result": null
  },
  "seoul-myeongdong-shopping-street": {
-  "bodyHash": "cbed3ec02a65",
+  "bodyHash": "8180c3e60627",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-19T18:40:30.555Z",
-  "result": {
-   "slug": "seoul-myeongdong-shopping-street",
-   "category": "hidden-gem",
-   "region": "Seoul",
-   "prose": [
-    {
-     "type": "broken-markdown",
-     "quote": "a dense grid of pedestrian lanes lined with Korean cosmetics flagships (Innisfree, Etude, Olive Young, Nature Republic), fast-fashion stores, and duty-free department stores, threaded through with street-food carts. With over 26,000 reviews and a 4.4 rating on Google, it's one of the most consistently visited commercial districts in the city)"
-    },
-    {
-     "type": "invented-specifics",
-     "quote": "Prices are usually cash-friendly small bites in the low thousands of won"
-    },
-    {
-     "type": "invented-specifics",
-     "quote": "weekday afternoon** (roughly 2–5pm)"
-    },
-    {
-     "type": "invented-specifics",
-     "quote": "early evening (around 5–6pm) hits the sweet spot"
-    }
-   ]
-  }
+  "at": "2026-12-28T11:46:09.737Z",
+  "result": null
  },
  "yeosu-bokchun-restaurant": {
-  "bodyHash": "d0cdfe0242f2",
+  "bodyHash": "5ff999c8b7c7",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-28T07:26:55.270Z",
+  "at": "2026-12-28T11:46:09.737Z",
   "result": {
    "slug": "yeosu-bokchun-restaurant",
    "category": "restaurant",
@@ -37465,40 +37301,22 @@
   }
  },
  "incheon-haesong-ssambap": {
-  "bodyHash": "411498770f29",
+  "bodyHash": "141b39789f43",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-28T07:26:55.270Z",
+  "at": "2026-12-28T11:46:09.737Z",
   "result": null
  },
  "gyeongju-donggung-palace-wolji-pond": {
-  "bodyHash": "a1f5dbf3091a",
+  "bodyHash": "30029542e361",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T03:14:35.601Z",
+  "at": "2026-12-28T11:46:09.737Z",
   "result": null
  },
  "busan-namaste-haeundae": {
-  "bodyHash": "74cfcf144ca7",
+  "bodyHash": "d315b910ac3a",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-19T18:40:30.555Z",
-  "result": {
-   "slug": "busan-namaste-haeundae",
-   "category": "restaurant",
-   "region": "Busan",
-   "prose": [
-    {
-     "type": "invented-specifics",
-     "quote": "more than 3,200 reviews"
-    },
-    {
-     "type": "invented-specifics",
-     "quote": "butter chicken, chicken tikka masala, saag paneer"
-    },
-    {
-     "type": "invented-specifics",
-     "quote": "garlic and cheese versions are common crowd-pleasers"
-    }
-   ]
-  }
+  "at": "2026-12-28T11:46:09.737Z",
+  "result": null
  },
  "gangneung-gyeongpo-lake": {
   "bodyHash": "ccc254d858b8",
@@ -37723,9 +37541,9 @@
   "result": null
  },
  "penang-root-house-by-gen": {
-  "bodyHash": "172c733c8fb0",
+  "bodyHash": "51819bbf9a9a",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-19T18:40:30.555Z",
+  "at": "2026-12-28T11:46:09.737Z",
   "result": null
  },
  "seoul-dallas-pizza": {
@@ -37834,9 +37652,9 @@
   }
  },
  "tokyo-smith-wollensky": {
-  "bodyHash": "5c5f194adca6",
+  "bodyHash": "e965404133e1",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-19T18:40:30.555Z",
+  "at": "2026-12-28T11:50:30.718Z",
   "result": null
  },
  "antalya-duden-waterfalls": {

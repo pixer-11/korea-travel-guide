@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: agra-taj-terrace
-srcHash: '0e90055f6c22'
+srcHash: 'b8516b83d8ea'
 title: 'Taj Terrace: dónde comer en Agra'
 description: Taj Terrace es un restaurante en la azotea del Hotel Taj Resorts, justo junto a la Puerta Este del Taj Mahal en Tajganj, Agra — ideal por sus mesas a la luz de las velas, la música en vivo y una vista directa de la cúpula de mármol al atardecer o de noche.
 quickAnswer: Taj Terrace es un restaurante en la azotea del Hotel Taj Resorts, justo junto a la Puerta Este del Taj Mahal en Tajganj, Agra — ideal por sus mesas a la luz de las velas, la música en vivo y una vista directa de la cúpula de mármol al atardecer o de noche. Es un local de alta cocina (valorado con 4.8 sobre más de 1,150 reseñas) que se mantiene relativamente tranquilo pese a estar a pocos pasos del monumento más grande de Agra, así que conviene reservar una mesa para la noche y llegar antes de que la oleada de visitantes del Taj, tras la puesta de sol, invada los restaurantes de Tajganj.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Qué tipo de comida sirve Taj Terrace?
     a: El menú es más bien internacional que estrictamente de cocina india regional, y combina clásicos indios con platos continentales, servidos en una azotea iluminada con velas y música acústica en vivo.
   - q: ¿Cuál es el mejor momento para ir?
-    a: A primera hora de la noche, hacia el atardecer, por la luz y la vista, o un poco más tarde, una vez que el Taj Mahal ha cerrado por el día y los callejones cercanos de Tajganj se han calmado tras el bullicio de los visitantes de un solo día.
+    a: A primera hora de la noche, hacia el atardecer, por la luz y la vista. El restaurante se llena sobre todo hacia las 21:00, y desde las 20:00 los fines de semana, así que conviene llegar antes si se prefiere una mesa más tranquila.
   - q: ¿Es fácil combinar Taj Terrace con una visita al Taj Mahal?
     a: Sí, su ubicación justo junto a la Puerta Este lo convierte en una parada natural para cenar justo después de recorrer el Taj Mahal, sin necesidad de desplazarse a otra zona de Agra.
 ---
@@ -42,12 +42,12 @@ Sin embargo, el verdadero atractivo es tanto el entorno como cualquier plato en 
 
 ## Cuándo ir
 
-El atardecer es la respuesta obvia. Llega mientras la luz se vuelve dorada sobre los muros de arenisca del complejo de la Puerta Este, y quédate mientras el cielo se oscurece y la silueta del monumento toma protagonismo. Como Tajganj se vacía rápidamente en cuanto el propio Taj Mahal cierra al público a última hora de la tarde (suele cerrar alrededor de la puesta de sol, aunque el horario exacto varía según la temporada — conviene confirmarlo antes de ir), reservar la cena un poco más tarde permite esquivar a la multitud de visitantes de un solo día que aún están terminando su visita al monumento y llegando en masa a los restaurantes cercanos.
+El atardecer es la respuesta obvia. Llega mientras la luz se vuelve dorada sobre los muros de arenisca del complejo de la Puerta Este, y quédate mientras el cielo se oscurece y la silueta del monumento toma protagonismo. Tajganj se vacía rápidamente en cuanto el propio Taj Mahal cierra al público a última hora de la tarde (suele cerrar alrededor de la puesta de sol, aunque el horario exacto varía según la temporada; conviene confirmarlo antes de ir). El restaurante se llena más tarde, hacia las 21:00, así que cenar temprano es la opción más tranquila.
 
 ## Cómo visitarlo como un local
 
 Reserva con antelación una mesa para la noche si puedes. Las mesas en la azotea con vista al monumento son las más solicitadas, y este es un restaurante de alta cocina y no una cafetería a la que se entra sin más, así que reservar (por teléfono o a través del conserje del hotel) facilita toda la experiencia. Viste un punto más elegante de lo habitual para el turismo diurno; es un ambiente con velas y música en vivo, no un local para comer algo rápido.
 
-Tanto el efectivo como las tarjetas son habituales en los restaurantes de los hoteles de Agra, y una propina modesta (redondear la cuenta o añadir aproximadamente un 5-10%) es costumbre incluso cuando ya está incluido un cargo por servicio. Conviene revisar la cuenta antes de añadir más. El error que comete la mayoría de los visitantes es tratar Tajganj únicamente como telón de fondo del monumento y salir corriendo de la puerta directo al coche; bajar el ritmo para disfrutar aquí de una cena como es debido, una vez que las multitudes se han dispersado, es justo el ritmo local que vale la pena seguir.
+Tanto el efectivo como las tarjetas son habituales en los restaurantes de los hoteles de Agra, y una propina modesta (redondear la cuenta o añadir aproximadamente un 5-10%) es costumbre incluso cuando ya está incluido un cargo por servicio. Conviene revisar la cuenta antes de añadir más. El error que comete la mayoría de los visitantes es tratar Tajganj únicamente como telón de fondo del monumento y salir corriendo de la puerta directo al coche; bajar el ritmo para disfrutar aquí de una cena como es debido es justo el ritmo local que vale la pena seguir.
 
 Como este lugar todavía no forma parte de todos los circuitos de tours grupales, todavía es posible conseguir una mesa a la luz de las velas con vista al monumento sin el ajetreo que sí afecta a las azoteas de los hoteles más conocidos de Agra.

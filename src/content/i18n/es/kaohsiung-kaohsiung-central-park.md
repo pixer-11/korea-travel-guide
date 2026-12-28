@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: kaohsiung-kaohsiung-central-park
-srcHash: 'e2ed42bd913d'
+srcHash: '9783f429da8d'
 title: 'Parque Central de Kaohsiung: Guía de viaje'
 description: El Parque Central de Kaohsiung (Kaohsiung Central Park) es un gran parque urbano arbolado en el distrito de Qianjin, construido alrededor de un lago, fuentes y senderos circulares para caminar, al que se llega directamente por la estación Central Park (Línea Roja del metro de Kaohsiung, R9).
-quickAnswer: El Parque Central de Kaohsiung (Kaohsiung Central Park) es un gran parque urbano arbolado en el distrito de Qianjin, construido alrededor de un lago, fuentes y senderos circulares para caminar, al que se llega directamente por la estación Central Park (Línea Roja del metro de Kaohsiung, R9). Calcula entre 45 y 90 minutos para dar una vuelta completa y tomar un café; las primeras horas de la mañana o después de la cena son los momentos más agradables, ya que el calor del mediodía y las tardes-noches de fin de semana atraen a las mayores multitudes.
+quickAnswer: El Parque Central de Kaohsiung (Kaohsiung Central Park) es un gran parque urbano arbolado en el distrito de Qianjin, construido alrededor de un lago, fuentes y senderos circulares para caminar, al que se llega directamente por la estación Central Park (Línea Roja del metro de Kaohsiung, R9). Calcula entre 45 y 90 minutos para dar una vuelta completa y tomar un café; las primeras horas de la mañana, o después de la cena entre semana, son los momentos más agradables, ya que a mediodía hace calor y las tardes y noches de fin de semana atraen a las mayores multitudes.
 faq:
   - q: ¿Cómo llego al Parque Central de Kaohsiung?
     a: Toma la Línea Roja del metro de Kaohsiung hasta la estación Central Park (R9) y usa la salida 1, que da directamente al parque, así que no hace falta caminar más ni hacer transbordo.

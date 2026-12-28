@@ -41,41 +41,30 @@ place:
     - 'Friday: Open 24 hours'
     - 'Saturday: Open 24 hours'
     - 'Sunday: Open 24 hours'
+  busyness:
+    updated: '2026-12-28'
+    weekdayBusy: [11, 16, 17, 18]
+    weekendQuiet: [22]
+    weekendBusy: [11, 12, 13, 14, 15, 16, 17, 18, 21, 22]
+    venueId: 'ven_344d7a623471304f7774355251444241594848613337514a496843'
 tags:
   - hong kong
   - park
-quickAnswer: >-
-  Victoria Peak Garden sits at the very top of Mount Austin Road on Hong Kong
-  Island, a short uphill walk past the Peak Tower crowds, and it's open 24 hours
-  with no admission fee. Go early morning or after sunset for the quietest,
-  clearest views over the city and harbour. Give it 30-45 minutes, longer if you
-  bring a picnic.
+quickAnswer: Victoria Peak Garden sits at the very top of Mount Austin Road on Hong Kong Island, a short uphill walk past the Peak Tower crowds, and it's open 24 hours with no admission fee. Go early in the morning for the quietest, clearest views over the city and harbour. Give it 30-45 minutes, longer if you bring a picnic.
 faq:
   - q: How do I get to Victoria Peak Garden?
-    a: >-
-      Take the Peak Tram from Garden Road in Central to the upper terminus, then
-      walk about 15-20 minutes uphill along Mount Austin Road. Buses and taxis
-      to the Peak are alternatives if the tram queue is long.
+    a: Take the Peak Tram from Garden Road in Central to the upper terminus, then walk about 15-20 minutes uphill along Mount Austin Road. Buses and taxis to the Peak are alternatives if the tram queue is long.
   - q: Is there an entry fee for Victoria Peak Garden?
-    a: >-
-      No, the garden is free to enter and open 24 hours a day, unlike the paid
-      viewing decks at the nearby Peak Tower.
+    a: No, the garden is free to enter and open 24 hours a day, unlike the paid viewing decks at the nearby Peak Tower.
   - q: When is the best time to visit?
-    a: >-
-      Clear days between October and December give the best skyline visibility.
-      For fewer crowds, go mid-morning; sunset is popular but busier.
+    a: Clear days between October and December give the best skyline visibility. For fewer crowds, go before 11am; sunset is popular but busier.
   - q: How long should I spend there?
-    a: >-
-      Most people spend 30-45 minutes, longer if you bring a picnic or continue
-      onto the nearby Lugard Road or Harlech Road walking loops.
+    a: Most people spend 30-45 minutes, longer if you bring a picnic or continue onto the nearby Lugard Road or Harlech Road walking loops.
   - q: What's nearby if I want to see more?
-    a: >-
-      The Peak Tower's shops and viewing platforms are a short walk back
-      downhill, and the circular Lugard Road and Harlech Road paths offer more
-      panoramic views around the summit.
+    a: The Peak Tower's shops and viewing platforms are a short walk back downhill, and the circular Lugard Road and Harlech Road paths offer more panoramic views around the summit.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-09'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
@@ -104,7 +93,7 @@ Bring something to eat and treat it as a picnic stop; there are no food stalls u
 
 The garden is open 24 hours, every day, which is rare for a Hong Kong attraction and worth building your plan around. Clear, dry days between October and December give the best visibility, since summer haze and cloud cover often blur the harbour view.
 
-Sunset draws a crowd for obvious reasons, so if you want the view without jostling for a railing spot, aim for mid-morning instead. Night visits are quieter still and reward you with the city's lights spread out below, though the walk up is unlit in places so bring a torch or use your phone.
+Sunset draws a crowd for obvious reasons, so if you want the view without jostling for a railing spot, come before 11am instead. Night visits reward you with the city's lights spread out below, though the walk up is unlit in places so bring a torch or use your phone.
 
 ## How to visit like a local
 

@@ -40,6 +40,12 @@ place:
     - 'Saturday: Open 24 hours'
     - 'Sunday: Open 24 hours'
   hoursSource: https://www.heyri.net/guide/?bmode=view&idx=10777171&q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&t=board
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [8, 9, 18]
+    weekendQuiet: [8, 18]
+    weekendBusy: [11, 12, 13, 14, 15, 16, 17]
+    venueId: 'ven_497473447a6b467865486a525544664c716f43646154634a496843'
 tags:
   - paju
   - Heyri Art Village

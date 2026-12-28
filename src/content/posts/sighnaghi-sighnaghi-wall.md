@@ -37,6 +37,13 @@ place:
     - "Friday: Open 24 hours"
     - "Saturday: Open 24 hours"
     - "Sunday: Open 24 hours"
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [7, 8, 9]
+    weekdayBusy: [13, 14, 15, 16, 17]
+    weekendQuiet: [7, 8, 22]
+    weekendBusy: [12, 13, 14, 15, 16, 17, 18, 19]
+    venueId: 'ven_6372725a714f55494f455f52416b524c4f6d51487057724a496843'
 tags:
   - "sighnaghi"
   - "top attraction"

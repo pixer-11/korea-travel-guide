@@ -30,6 +30,12 @@ place:
   lng: 129.0105921
   phone: +82 51-204-1444
   hoursOmitted: 'visiting hours change with the season: 9 AM to 6 PM March to October, 9 AM to 5 PM November to February'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [9, 17, 18]
+    weekendQuiet: [9, 18]
+    weekendBusy: [11, 12, 13, 14, 15, 16]
+    venueId: 'ven_637066426374494d5a5f6f525544617066376f526f54554a496843'
 tags:
   - busan
   - hidden gem

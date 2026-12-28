@@ -37,6 +37,12 @@ place:
     - 'Friday: 8:00 AM – 5:00 PM'
     - 'Saturday: 8:00 AM – 5:00 PM'
     - 'Sunday: 8:00 AM – 5:00 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [8]
+    weekendQuiet: [8]
+    weekendBusy: [10, 11, 12, 13, 14, 15, 16]
+    venueId: 'ven_6745556855575251414b6b52456a79736e4c72556c52634a496843'
 tags:
   - ipoh
   - top attraction

@@ -39,6 +39,12 @@ place:
     - 'Saturday: 9:30 AM – 5:00 PM'
     - 'Sunday: 9:30 AM – 5:00 PM'
   hoursSource: https://www.cratersofthemoon.co.nz/
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [16]
+    weekendQuiet: [16]
+    weekendBusy: [11, 12, 13, 14]
+    venueId: 'ven_55436a6c525234536255525230326133546844586261624a496843'
 tags:
   - "taupo"
   - "top attraction"

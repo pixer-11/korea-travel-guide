@@ -37,6 +37,12 @@ place:
     - "Friday: 9:00 AM – 10:00 PM"
     - "Saturday: 9:00 AM – 10:00 PM"
     - "Sunday: 9:00 AM – 10:00 PM"
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [9, 21]
+    weekendQuiet: [9, 21]
+    weekendBusy: [12, 13, 14, 15, 16, 17]
+    venueId: 'ven_59642d61725f3171775671524147474c2d6b76516a66674a496843'
 tags:
   - "tokyo"
   - "bookshop"

@@ -31,6 +31,12 @@ place:
   lng: 42.6005189
   phone: +995 577 10 14 17
   hoursOmitted: Hours change with the season, see the guide
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [10, 17]
+    weekendQuiet: [10, 17]
+    weekendBusy: [12, 13, 14, 15]
+    venueId: 'ven_49484a5f5a5532704a615952414558693169314e7456494a496843'
 tags:
   - "tskaltubo"
   - "Prometheus Cave"

@@ -33,6 +33,11 @@ place:
     - "Friday: Open 24 hours"
     - "Saturday: Open 24 hours"
     - "Sunday: Open 24 hours"
+  busyness:
+    updated: '2026-12-28'
+    weekdayBusy: [14, 15, 16, 17, 18]
+    weekendBusy: [16, 17, 18]
+    venueId: 'ven_45656c4a556661626d474a525154413668756c413139534a496843'
 tags:
   - "st. lazarus quarter"
   - "park"

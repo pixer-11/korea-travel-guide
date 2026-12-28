@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: hangzhou-leifeng-pagoda
-srcHash: '9e0b78e7a8ab'
+srcHash: '25b315a45814'
 title: 'Pagoda de Leifeng: guía de viaje de Hangzhou'
 description: 'La Pagoda de Leifeng se alza en Sunset Hill, en el extremo sur del Lago del Oeste (West Lake), en el número 15 de Nan Shan Lu: la torre dorada de cinco pisos que brilla al otro lado del agua en todas las postales clásicas de Hangzhou.'
-quickAnswer: 'La Pagoda de Leifeng se alza en Sunset Hill, en el extremo sur del Lago del Oeste (West Lake), en el número 15 de Nan Shan Lu: la torre dorada de cinco pisos que brilla al otro lado del agua en todas las postales clásicas de Hangzhou. Calcula entre 1,5 y 2 horas: sube en la escalera mecánica a través de las ruinas excavadas de los cimientos originales del año 975 d. C., y luego asciende por la torre moderna para disfrutar de una vista panorámica del Lago del Oeste. Ve temprano por la mañana o en la tarde de un día laborable para evitar los grupos turísticos, ya que, pese a su fama, sigue siendo relativamente poco concurrida en comparación con los otros grandes atractivos del lago.'
+quickAnswer: 'La Pagoda de Leifeng se alza en Sunset Hill, en el extremo sur del Lago del Oeste (West Lake), en el número 15 de Nan Shan Lu: la torre dorada de cinco pisos que brilla al otro lado del agua en todas las postales clásicas de Hangzhou. Calcula entre 1,5 y 2 horas: sube en la escalera mecánica a través de las ruinas excavadas de los cimientos originales del año 975 d. C., y luego asciende por la torre moderna para disfrutar de una vista panorámica del Lago del Oeste. Ve entre las 8:00 y las 10:00 para evitar los grupos turísticos; la mayor afluencia se concentra de 15:00 a 18:00, más o menos.'
 faq:
   - q: ¿Cómo llego a la Pagoda de Leifeng sin coche?
     a: Camina por el sendero de la orilla sur del Lago del Oeste desde la Calzada de Su (Su Causeway) o el Templo Jingci (unos 20-25 minutos), o toma autobuses como el Y2 o el K4 hasta la parada cercana. No hay una estación de metro directa en la entrada.
@@ -40,7 +40,7 @@ Los autobuses públicos (líneas como Y2 y K4) paran a pocos minutos a pie. Si l
 
 ## Cuándo ir
 
-Reserva entre 1,5 y 2 horas, más si quieres detenerte a admirar los relieves tallados de cada piso. Ir a primera hora de la mañana, justo después de la apertura, ofrece la luz más clara para las fotos sobre el lago y las multitudes más reducidas en la cámara de ruinas. Las tardes de días laborables también son notablemente más tranquilas que los fines de semana, cuando los grupos turísticos nacionales tienden a concentrarse al mediodía.
+Reserva entre 1,5 y 2 horas, más si quieres detenerte a admirar los relieves tallados de cada piso. Ir a primera hora de la mañana, justo después de la apertura, ofrece la luz más clara para las fotos sobre el lago y las multitudes más reducidas en la cámara de ruinas. La mayor afluencia se concentra de 15:00 a 18:00, más o menos, tanto entre semana como en fin de semana.
 
 A pesar de su fama de postal, la Pagoda de Leifeng atrae a menos gente que otros grandes atractivos del Lago del Oeste, así que incluso en un día moderadamente concurrido es poco probable que te sientas agobiado por la multitud.
 
@@ -50,4 +50,4 @@ Compra la entrada en la puerta o a través de una aplicación china de venta de 
 
 Usa calzado con buen agarre: las escaleras mecánicas del interior son empinadas y el suelo de piedra de la cámara de ruinas es irregular. El error más habitual entre quienes visitan el lugar por primera vez es tratarlo como una simple foto rápida desde fuera y saltarse el interior por completo; los cimientos excavados y los murales de la leyenda son el verdadero contenido de la visita, no la fachada exterior.
 
-Si quieres disfrutar de la vista sin las multitudes, programa la subida a la terraza superior para última hora de la tarde, cuando la luz se suaviza sobre el lago y los grupos de excursión de un día ya han empezado a volver hacia sus autobuses.
+Si quieres disfrutar de la vista sin las multitudes, sube a la terraza superior por la mañana; la luz más suave sobre el lago llega a última hora de la tarde, pero también es cuando hay más gente arriba.

@@ -44,6 +44,13 @@ place:
     - 'Friday: 12:00 PM – 12:00 AM'
     - 'Saturday: 12:00 PM – 12:00 AM'
     - 'Sunday: 12:00 PM – 12:00 AM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [12, 13]
+    weekdayBusy: [18, 19, 20, 21]
+    weekendQuiet: [12, 13, 14, 15]
+    weekendBusy: [19, 20, 21]
+    venueId: 'ven_6b5065482d6b2d6d3662505251783050563577675757674a496843'
 tags:
   - ankara
   - local restaurant

@@ -34,6 +34,10 @@ place:
     - 'Friday: 7:00 – 11:45 PM'
     - 'Saturday: 7:00 – 11:45 PM'
     - 'Sunday: 7:00 – 11:45 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekendBusy: [20, 21, 22]
+    venueId: 'ven_733743692d496649507949526b5462304b417a646652304a496843'
 tags:
   - jaipur
   - local restaurant

@@ -50,6 +50,13 @@ place:
     - 'Friday: 1:00 PM – 2:00 AM'
     - 'Saturday: 1:00 PM – 2:00 AM'
     - 'Sunday: 1:00 PM – 1:30 AM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [13]
+    weekdayBusy: [20, 21, 22]
+    weekendQuiet: [13, 19, 20, 21, 22]
+    weekendBusy: [15, 16, 20, 21, 22]
+    venueId: 'ven_306d7747524941415241435230675170735473726e635f4a496843'
 ---
 
 One of El Campero's classic stews is *atún de almadraba en tomate con yema frita*. In March 2026, El País described how the restaurant serves the wild bluefin tuna cooked in tomato sauce with a fried egg yolk.

@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: izmir-clock-tower-of-izmir
-srcHash: '67d451fe9721'
+srcHash: 'a9ad945019ad'
 title: 'Torre del Reloj de Esmirna (İzmir): Guía de viaje de Esmirna'
 description: 'La Torre del Reloj (Saat Kulesi) se encuentra en el centro de la plaza Konak, en Esmirna, justo junto al paseo marítimo y la terminal de ferris de Konak İskelesi: es una parada breve que conviene incluir en un paseo más largo por el frente marítimo en lugar de tomarla como destino en sí misma.'
-quickAnswer: 'La Torre del Reloj (Saat Kulesi) se encuentra en el centro de la plaza Konak, en Esmirna, justo junto al paseo marítimo y la terminal de ferris de Konak İskelesi: es una parada breve que conviene incluir en un paseo más largo por el frente marítimo en lugar de tomarla como destino en sí misma. Ve temprano por la mañana o después del atardecer, cuando la plaza se vacía y la torre se ilumina; el mediodía y las tardes de fin de semana traen los grupos turísticos más numerosos y las filas para fotos.'
+quickAnswer: 'La Torre del Reloj (Saat Kulesi) se encuentra en el centro de la plaza Konak, en Esmirna, justo junto al paseo marítimo y la terminal de ferris de Konak İskelesi: es una parada breve que conviene incluir en un paseo más largo por el frente marítimo en lugar de tomarla como destino en sí misma. Ve temprano por la mañana para encontrar la plaza más vacía, o de noche para ver la torre iluminada; la tarde y las primeras horas de la noche traen los grupos turísticos más numerosos y las filas para fotos.'
 faq:
   - q: ¿Cómo llego a la Torre del Reloj de Esmirna?
     a: Toma el tranvía de İzmir (İzmir Tramway) hasta la parada Konak, o llega en ferry a Konak İskelesi; ambas opciones te dejan a un par de minutos a pie. El metro de İzmir también conecta cerca de allí.
   - q: ¿Hay que pagar entrada?
     a: 'No: se encuentra al aire libre, en la plaza pública Konak, y se puede ver y fotografiar en cualquier momento, de forma gratuita.'
   - q: ¿Cuál es el mejor momento para visitarla y evitar las multitudes?
-    a: Ve antes de las 9:00 h o después del atardecer. El mediodía y las tardes de fin de semana atraen a los grupos turísticos más numerosos y las colas para fotos, ya que es uno de los lugares más visitados de Esmirna.
+    a: Ve antes de las 9:00 h. La tarde y las primeras horas de la noche atraen a los grupos turísticos más numerosos y las colas para fotos, ya que es uno de los lugares más visitados de Esmirna.
   - q: ¿Cuánto tiempo debería dedicarle?
     a: Con unos 15-20 minutos en la torre es suficiente; la mayoría de los visitantes lo combinan con una hora o dos explorando el cercano Bazar de Kemeraltı o el paseo marítimo del Kordon.
   - q: ¿Qué más vale la pena ver cerca?

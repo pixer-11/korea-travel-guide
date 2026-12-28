@@ -36,6 +36,12 @@ place:
     - 'Saturday: 9:00 AM – 10:00 PM'
     - 'Sunday: 9:00 AM – 10:00 PM'
   priceLevel: 2
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [21]
+    weekendQuiet: [15, 21]
+    weekendBusy: [11, 12, 14, 15, 16, 17, 18]
+    venueId: 'ven_34507a506965527953796d52516879336169465f42384b4a496843'
 tags:
   - istanbul
   - new & trending

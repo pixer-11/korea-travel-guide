@@ -42,17 +42,17 @@ place:
     - 'Friday: Open 24 hours'
     - 'Saturday: Open 24 hours'
     - 'Sunday: Open 24 hours'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [7, 8]
+    weekdayBusy: [16, 17, 18, 19]
+    weekendQuiet: [7, 8]
+    weekendBusy: [12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]
+    venueId: 'ven_7361726c33746e34686569526355764f5971464979336e4a496843'
 tags:
   - frankfurt
   - local market
-quickAnswer: >-
-  Römerberg is the cobbled main square of Frankfurt's Altstadt, a short walk
-  from Dom/Römer U-Bahn station (U4, U5). It's lined with the stepped gables of
-  the Römer city hall and a row of rebuilt half-timbered houses. The square
-  itself is open around the clock. Plan 1–2 hours to include the Alte
-  Nikolaikirche, the Historisches Museum and the coronation route to the
-  cathedral, and come early in the morning or late in the evening for fewer
-  crowds.
+quickAnswer: Römerberg is the cobbled main square of Frankfurt's Altstadt, a short walk from Dom/Römer U-Bahn station (U4, U5). It's lined with the stepped gables of the Römer city hall and a row of rebuilt half-timbered houses. The square itself is open around the clock. Plan 1–2 hours to include the Alte Nikolaikirche, the Historisches Museum and the coronation route to the cathedral, and come early in the morning for fewer crowds.
 faq:
   - q: How do I get to Römerberg by public transport?
     a: >-
@@ -85,7 +85,7 @@ faq:
       survived.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-16'
+updatedDate: '2026-12-28'
 ---
 Count the gables first. On the west side of the square, three stepped facades rise side by side in shades of rose and sandstone. That is the Römer, Frankfurt's city hall since 1405. Turn around and six half-timbered houses face it, their timber frames painted in dark red and slate, their upper floors jutting out over the cobbles.
 

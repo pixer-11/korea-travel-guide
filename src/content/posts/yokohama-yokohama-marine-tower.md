@@ -37,6 +37,12 @@ place:
     - 'Friday: 10:00 AM – 10:00 PM'
     - 'Saturday: 10:00 AM – 10:00 PM'
     - 'Sunday: 10:00 AM – 10:00 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [18, 19, 20, 21]
+    weekendQuiet: [21]
+    weekendBusy: [11, 12, 13, 14, 15, 16, 17, 18, 19]
+    venueId: 'ven_775044337735716456383952414747643152685652325f4a496843'
 tags:
   - yokohama
   - top attraction

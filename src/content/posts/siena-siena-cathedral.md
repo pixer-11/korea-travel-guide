@@ -36,6 +36,11 @@ place:
   lng: 11.3289071
   phone: +39 0577 286300
   hoursOmitted: Opening hours vary by season and when the marble floor is uncovered.
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [18, 19]
+    weekendQuiet: [10, 18, 19]
+    venueId: 'ven_45565f5a5549585f356452524d684b73734c746d4f36774a496843'
 tags:
   - siena
   - top attraction

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jeju-yongyeon-suspension-bridge
-srcHash: '74d87a8396c0'
+srcHash: 'fdb2dae730c2'
 title: 'Puente colgante de Yongyeon: guía de viaje de Jeju'
 description: El puente colgante de Yongyeon es un pequeño puente peatonal rojo que cruza una angosta ensenada bordeada de acantilados en Jeju City. Está cerrado al paso de peatones por obras de reparación desde el 2 de diciembre de 2026, así que contémplalo desde las orillas, preferiblemente al atardecer, cuando se iluminan los acantilados.
 quickAnswer: El puente colgante de Yongyeon es un pequeño puente peatonal en arco de color rojo que cruza una angosta ensenada bordeada de acantilados en Yongdam-dong, Jeju City. El 2 de diciembre de 2026 se cerró al paso de peatones tras aflojarse uno de los soportes de la baranda, y a finales de diciembre aún no se había anunciado una fecha de reapertura. Al atardecer todavía puedes ver el puente y los acantilados iluminados desde las orillas. Calcula entre 20 y 30 minutos y combina la visita con la Roca Yongduam, a 10 minutos a pie.
@@ -38,13 +38,13 @@ La ensenada en sí es el propio Yongyeon, una poza de marea que, según la tradi
 
 ## Cuándo ir
 
-Yongyeon es conocido sobre todo por sus vistas nocturnas, y este es realmente el momento más recomendable para visitarlo: el puente y el pabellón se iluminan tras el anochecer, proyectando cálidos reflejos sobre el agua tranquila de la ensenada, y el ruido de los grupos turísticos diurnos disminuye considerablemente. Procura llegar alrededor del atardecer y quedarte entre 30 y 45 minutos hasta la hora azul para conseguir la mejor luz y las mejores fotos.
+Yongyeon es conocido sobre todo por sus vistas nocturnas: el puente y el pabellón se iluminan tras el anochecer y proyectan cálidos reflejos sobre el agua tranquila de la ensenada. Entre semana hay menos gente a partir de las 20:00; los fines de semana sigue concurrido hasta las 22:00, más o menos. Procura llegar alrededor del atardecer y quedarte entre 30 y 45 minutos hasta la hora azul para conseguir la mejor luz y las mejores fotos.
 
 Las tardes de primavera y principios de otoño son especialmente agradables en cuanto a temperatura; las visitas en verano también son válidas, aunque más húmedas, y al mediodía de julio-agosto el sol directo sobre las plataformas expuestas puede resultar incómodo. El invierno es aún más tranquilo y la iluminación resulta llamativa contra un cielo más oscuro, aunque los vientos marinos que bajan de los acantilados pueden ser intensos.
 
 ## Cómo visitarlo como un local
 
-Evita la afluencia del mediodía de los autobuses turísticos que paran de camino a Yongduam y ven mejor en la hora posterior al atardecer: es cuando el lugar resulta más fotogénico y menos concurrido. Durante la hora azul, busca un punto con vistas despejadas a la ensenada para tomar fotos. Ten paciencia y respeta el turno de los demás en las plataformas de observación.
+Evita la afluencia del mediodía de los autobuses turísticos que paran de camino a Yongduam y ven mejor entre semana después de las 20:00, cuando las luces están encendidas y queda menos gente. Durante la hora azul, busca un punto con vistas despejadas a la ensenada para tomar fotos. Ten paciencia y respeta el turno de los demás en las plataformas de observación.
 
 Usa calzado con buen agarre, ya que las plataformas de piedra cerca del agua pueden estar resbaladizas por la espuma del mar. Antes de planear cruzar el puente, pregunta en tu hotel o en una oficina de información turística si ya se ha reabierto al paso de peatones. El error más común de los visitantes es tratarlo como una excursión larga: es una parada breve que se disfruta más si te detienes a contemplar la vista. Combina la visita con la Roca Yongduam y un café junto a la costa en lugar de reservar toda una tarde solo para esto.
 

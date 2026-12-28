@@ -35,6 +35,12 @@ place:
   lng: 78.0309808
   phone: +91 522 400 4402
   hoursOmitted: Opening times follow sunrise and sunset throughout the year, see the guide
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [8, 9, 10]
+    weekendQuiet: [8, 9]
+    weekendBusy: [13, 14, 15, 16, 17, 18, 19, 20]
+    venueId: 'ven_4d68393873326e4b524d57526b44647756635f5a61366b4a496843'
 tags:
   - agra
   - top attraction

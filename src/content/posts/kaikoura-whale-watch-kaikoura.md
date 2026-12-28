@@ -38,6 +38,10 @@ place:
     - "Friday: 8:30 AM – 5:00 PM"
     - "Saturday: 8:30 AM – 5:00 PM"
     - "Sunday: 8:30 AM – 5:00 PM"
+  busyness:
+    updated: '2026-12-28'
+    weekendBusy: [10, 11, 12, 13, 14]
+    venueId: 'ven_3856744b2d4e70546943745230324e5774514a4f5a36464a496843'
 tags:
   - "kaikoura"
   - "top attraction"

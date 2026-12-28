@@ -36,6 +36,11 @@ place:
     - 'Friday: 10:00 AM – 7:00 PM'
     - 'Saturday: 11:00 AM – 7:00 PM'
     - 'Sunday: 11:00 AM – 7:00 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [10, 11, 18]
+    weekendBusy: [11, 12, 13, 14, 15, 16, 17]
+    venueId: 'ven_6b752d7745596574453231524145526b7866365531516f4a496843'
 tags:
   - mtskheta
   - historic site

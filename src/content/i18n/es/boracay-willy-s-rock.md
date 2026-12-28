@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: boracay-willy-s-rock
-srcHash: '219ecf445c5f'
+srcHash: '7eed361754e4'
 title: 'La Roca de Willy: Guía de viaje de Boracay'
 description: Willy's Rock es el pequeño islote de roca volcánica con su propio santuario en miniatura dedicado a la Virgen María, situado justo frente a la costa en la Estación 1 de White Beach, el lugar más fotografiado de Boracay.
-quickAnswer: Willy's Rock es el pequeño islote de roca volcánica con su propio santuario en miniatura dedicado a la Virgen María, situado justo frente a la costa en la Estación 1 de White Beach, el punto de referencia más fotografiado de Boracay. Ve a marea baja, temprano por la mañana o justo alrededor del atardecer, para poder acercarte caminando por el agua sin que una multitud de brazos aparezca en tu foto; el mediodía es cuando los grupos turísticos y el tráfico de pedicabs alcanzan su punto máximo en el paseo marítimo junto a la roca. Verla y fotografiarla no cuesta nada, y solo necesitas de 15 a 20 minutos, a menos que te quedes para el atardecer.
+quickAnswer: Willy's Rock es el pequeño islote de roca volcánica con su propio santuario en miniatura dedicado a la Virgen María, situado justo frente a la costa en la Estación 1 de White Beach, el punto de referencia más fotografiado de Boracay. Ve a marea baja, temprano por la mañana, para poder acercarte caminando por el agua sin que una multitud de brazos aparezca en tu foto; la mejor luz llega alrededor del atardecer, pero también es cuando más gente hay en el paseo marítimo junto a la roca. Verla y fotografiarla no cuesta nada, y solo necesitas de 15 a 20 minutos, a menos que te quedes para el atardecer.
 faq:
   - q: ¿Cómo llego a Willy's Rock desde Caticlan o el muelle de Cagban?
     a: Desde el Puerto del Muelle de Cagban (Cagban Jetty Port), toma un triciclo o un e-trike hacia la Estación 1 de White Beach; el trayecto dura entre 15 y 20 minutos, según el tráfico. Desde ahí, camina por el paseo marítimo hacia el norte; la roca está justo en la arena y es imposible pasarla por alto.
@@ -48,6 +48,6 @@ Ve temprano —antes de las 8:00 a.m.— o acepta la multitud del atardecer y or
 
 No hay ninguna tarifa ni ningún vendedor apostado junto a la roca exigiendo pago por fotos, aunque los fotógrafos de playa cercanos pueden ofrecerse a tomarte una foto a cambio de una propina; acuerda el monto antes de que empiecen, o simplemente usa tu propio teléfono. La vestimenta es de playa informal; nadie espera un atuendo recatado para un breve chapuzón, aunque algunos visitantes sí se detienen en silencio junto a la repisa del santuario por respeto, en lugar de subirse a posar, algo que los locales agradecen.
 
-El error que cometen la mayoría de los que visitan por primera vez es llegar a la 1 o 2 de la tarde, con marea alta total, sol de mediodía y máximo tráfico peatonal en el paseo marítimo, para luego preguntarse por qué su foto sale sobreexpuesta y llena de gente; cambia tu visita unas horas y el mismo lugar se sentirá completamente distinto.
+El error que cometen la mayoría de los que visitan por primera vez es llegar a la 1 o 2 de la tarde, con marea alta total y sol de mediodía, para luego preguntarse por qué su foto sale sobreexpuesta; cambia tu visita unas horas y el mismo lugar se sentirá completamente distinto.
 
 Combínalo con un paseo tranquilo por el resto del paseo marítimo de la Estación 1, donde los bares para ver el atardecer empiezan a llenar sus sillas en la arena a medida que la luz se vuelve dorada.

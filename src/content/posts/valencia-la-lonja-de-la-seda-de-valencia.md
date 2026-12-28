@@ -40,6 +40,12 @@ place:
     - 'Friday: 10:00 AM – 7:00 PM'
     - 'Saturday: 10:00 AM – 7:00 PM'
     - 'Sunday: 10:00 AM – 2:00 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [10]
+    weekendQuiet: [10, 14]
+    weekendBusy: [10, 11, 12, 13, 16]
+    venueId: 'ven_6372457871385963754d785230415950316b7772355f384a496843'
 tags:
   - valencia
   - top attraction

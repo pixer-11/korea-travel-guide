@@ -37,6 +37,13 @@ place:
     - "Friday: 9:00 AM – 5:00 PM"
     - "Saturday: 9:00 AM – 5:00 PM"
     - "Sunday: 9:00 AM – 5:00 PM"
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [9, 16]
+    weekdayBusy: [13]
+    weekendQuiet: [9]
+    weekendBusy: [11, 12, 13, 14]
+    venueId: 'ven_6f765a45785247622d337a526b6131505a53683131652d4a496843'
 tags:
   - "wanaka"
   - "Puzzling World"

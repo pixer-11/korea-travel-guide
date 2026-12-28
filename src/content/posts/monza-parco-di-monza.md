@@ -34,6 +34,12 @@ place:
     - 'Friday: 7:00 AM – 8:30 PM'
     - 'Saturday: 7:00 AM – 8:30 PM'
     - 'Sunday: 7:00 AM – 8:30 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [7, 8]
+    weekendQuiet: [7]
+    weekendBusy: [9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    venueId: 'ven_494e6a7673456d6a536b6252636b683669532d4b6131564a496843'
 tags:
   - monza
   - top attraction

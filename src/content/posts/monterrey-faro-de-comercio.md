@@ -33,6 +33,13 @@ place:
     - "Friday: Open 24 hours"
     - "Saturday: Open 24 hours"
     - "Sunday: Open 24 hours"
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [12, 13, 14, 16]
+    weekdayBusy: [8, 9, 10]
+    weekendQuiet: [8, 10, 11, 12, 13, 14, 15, 16, 21, 22]
+    weekendBusy: [7, 12, 13, 14, 18, 19]
+    venueId: 'ven_73543051575f61714b763052596f592d3243317a6879624a496843'
 tags:
   - "monterrey"
   - "old quarter"

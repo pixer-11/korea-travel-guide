@@ -37,6 +37,12 @@ place:
     - 'Friday: 10:00 AM – 8:00 PM'
     - 'Saturday: 8:00 AM – 10:00 PM'
     - 'Sunday: 8:00 AM – 9:00 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [10, 11]
+    weekendQuiet: [8, 9, 10, 21]
+    weekendBusy: [13, 14, 15, 16, 17, 18, 19]
+    venueId: 'ven_5158466754776b55474177525178304f3957556a477a654a496843'
 tags:
   - ankara
   - top attraction

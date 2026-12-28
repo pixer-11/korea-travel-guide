@@ -40,6 +40,11 @@ place:
     - 'Friday: 8:00 AM – 9:00 PM'
     - 'Saturday: 8:00 AM – 9:00 PM'
     - 'Sunday: 8:00 AM – 9:00 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayBusy: [12, 13, 14, 15]
+    weekendBusy: [10, 11, 12, 13, 14, 15, 16, 17]
+    venueId: 'ven_597453714f614b6e58734952557a596d516546673961644a496843'
 tags:
   - chuncheon
   - top attraction

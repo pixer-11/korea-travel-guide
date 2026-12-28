@@ -49,6 +49,12 @@ place:
     - 'Friday: 11:00 AM – 10:00 PM'
     - 'Saturday: 11:00 AM – 10:00 PM'
     - 'Sunday: 11:00 AM – 10:00 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayBusy: [19]
+    weekendQuiet: [21]
+    weekendBusy: [13, 14]
+    venueId: 'ven_554b304c6a6f5464394a6152456a325a514b4949695a714a496843'
 ---
 
 At Hikiniku To Come, the cooks deliver three charcoal-grilled hamburg steaks to the individual grill in front of you, one at a time. Shohei Yamamoto founded the Japanese chain, which specialises in charcoal-grilled hamburg steak. Its Singapore restaurant opened in VivoCity in May 2026.

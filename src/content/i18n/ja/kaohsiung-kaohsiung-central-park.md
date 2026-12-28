@@ -1,10 +1,10 @@
 ---
 lang: ja
 slug: kaohsiung-kaohsiung-central-park
-srcHash: 'e2ed42bd913d'
+srcHash: '9783f429da8d'
 title: 高雄中央公園(Kaohsiung Central Park):旅行ガイド
 description: 高雄中央公園(Kaohsiung Central Park)は前金区(Qianjin District)にある広々とした緑豊かな都市公園で、湖や噴水、ループ状の散策路を中心に整備されています。中央公園駅(高雄MRT・レッドライン、R9)から直接アクセスできます。
-quickAnswer: 高雄中央公園(Kaohsiung Central Park)は前金区(Qianjin District)にある広々とした緑豊かな都市公園で、湖や噴水、ループ状の散策路を中心に整備されています。中央公園駅(高雄MRT・レッドライン、R9)から直接アクセスできます。一周してコーヒー休憩も挟むなら45〜90分ほどを目安にしてください。日中の暑さや週末の夕方は人が最も多くなるため、早朝か夕食後の時間帯が最も快適に過ごせます。
+quickAnswer: 高雄中央公園(Kaohsiung Central Park)は前金区(Qianjin District)にある広々とした緑豊かな都市公園で、湖や噴水、ループ状の散策路を中心に整備されています。中央公園駅(高雄MRT・レッドライン、R9)から直接アクセスできます。一周してコーヒー休憩も挟むなら45〜90分ほどを目安にしてください。日中は暑く、週末の午後から夜は人が最も多くなるため、早朝か平日の夕食後の時間帯が最も快適に過ごせます。
 faq:
   - q: 高雄中央公園へはどうやって行けばいいですか?
     a: 高雄MRTレッドラインで中央公園駅(Central Park Station、R9)まで行き、1番出口を利用してください。公園の敷地に直結しているので、そこからさらに歩いたり乗り換えたりする必要はありません。

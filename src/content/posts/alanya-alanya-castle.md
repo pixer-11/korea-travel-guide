@@ -30,6 +30,12 @@ place:
   lng: 31.990320200000003
   phone: +90 242 513 12 28
   hoursOmitted: The castle has seasonal hours, and summer 2027 hours are unconfirmed.
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [8, 9]
+    weekendQuiet: [8, 9]
+    weekendBusy: [12, 13, 14, 15, 16]
+    venueId: 'ven_7331736d634c536356584f5251423369434b386e4464584a496843'
 tags:
   - alanya
   - hidden gem

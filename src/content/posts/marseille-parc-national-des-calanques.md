@@ -23,6 +23,13 @@ place:
   lng: 5.4430178
   phone: +33 4 20 10 50 00
   hoursOmitted: open all year and free; from 1 June to 30 September the prefecture can close the paths for the day because of fire risk
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [7, 8]
+    weekdayBusy: [18, 19]
+    weekendQuiet: [7]
+    weekendBusy: [10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]
+    venueId: 'ven_6f78746e6d77425041696e5249527934577a7a454853794a496843'
 tags:
   - marseille
   - top attraction

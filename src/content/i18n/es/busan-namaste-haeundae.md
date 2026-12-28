@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: busan-namaste-haeundae
-srcHash: '4400d174089e'
+srcHash: '7d1ff0dcaab6'
 title: 'Namaste Haeundae: dónde comer en Busan'
 description: Namaste Haeundae es un restaurante indio y nepalí escondido a pocos minutos a pie tierra adentro desde la playa de Haeundae (Haeundae Beach), conocido por sus platos tandoori, curries y naan recién horneado a precios moderados (calificación de 4.8 con más de 3,200 reseñas).
-quickAnswer: Namaste Haeundae es un restaurante indio y nepalí escondido a pocos minutos a pie tierra adentro desde la playa de Haeundae (Haeundae Beach), conocido por sus platos tandoori, curries y naan recién horneado a precios moderados (calificación de 4.8 con más de 3,200 reseñas). Ve a almorzar o a cenar temprano (antes de las 6:30pm) para evitar la espera, y combina la visita con un paseo por la playa de Haeundae o por la cercana carretera costera Dalmaji-gil.
+quickAnswer: Namaste Haeundae es un restaurante indio y nepalí escondido a pocos minutos a pie tierra adentro desde la playa de Haeundae (Haeundae Beach), conocido por sus platos tandoori, curries y naan recién horneado a precios moderados (calificación de 4.8 con más de 3,200 reseñas). Ve a almorzar, o a cenar temprano (antes de las 6:30pm) entre semana, para evitar la espera, y combina la visita con un paseo por la playa de Haeundae o por la cercana carretera costera Dalmaji-gil.
 faq:
   - q: ¿Cómo llego a Namaste Haeundae sin auto?
     a: Toma la Línea 2 del metro de Busan hasta la estación Haeundae, salida 5, y luego camina unos 10 a 15 minutos hacia las calles cercanas a la playa, donde se encuentra el restaurante.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Qué debería pedir primero?
     a: El butter chicken o el chicken tikka masala con naan de ajo es una combinación habitual para empezar, y el saag paneer es una buena opción vegetariana.
   - q: ¿Cuál es el mejor horario para evitar la espera?
-    a: Un almuerzo temprano (alrededor del mediodía) o una cena antes de las 6:30pm suele ser más tranquilo que las horas pico de la noche, especialmente en los concurridos meses de verano.
+    a: El almuerzo, o una cena entre semana antes de las 6:30pm, suele ser más tranquilo que las horas pico de la noche, especialmente en los concurridos meses de verano. Los fines de semana la afluencia de la cena empieza hacia las 5pm.
   - q: ¿Qué más puedo hacer cerca?
     a: La playa de Haeundae, el Mercado Tradicional de Haeundae (Haeundae Traditional Market), el Acuario SEA LIFE Busan y la carretera costera Dalmaji-gil están todos a poca distancia a pie o en un corto trayecto en taxi.
 ---
@@ -40,7 +40,7 @@ Con un nivel de precio moderado, queda cómodamente entre la comida callejera ec
 
 ## Cuándo ir
 
-Haeundae está en su punto más concurrido desde media mañana hasta la noche en verano (julio-agosto), cuando las multitudes de la playa se desbordan hacia las calles cercanas en busca de comida. Visitar en temporada media —primavera (abril-mayo) u otoño (septiembre-octubre)— significa esperas más cortas y caminatas al aire libre más agradables entre la playa y el restaurante. Dentro de un mismo día, el almuerzo (aproximadamente de 12 a 2pm) o una cena temprana antes de las 6:30pm suele ser más tranquilo que las horas pico de la cena, cuando el pequeño comedor puede llenarse rápidamente dada su popularidad y su capacidad limitada.
+Haeundae está en su punto más concurrido desde media mañana hasta la noche en verano (julio-agosto), cuando las multitudes de la playa se desbordan hacia las calles cercanas en busca de comida. Visitar en temporada media —primavera (abril-mayo) u otoño (septiembre-octubre)— significa esperas más cortas y caminatas al aire libre más agradables entre la playa y el restaurante. Dentro de un mismo día, el almuerzo (aproximadamente de 12 a 2pm) o, entre semana, una cena temprana antes de las 6:30pm suele ser más tranquilo que las horas pico de la cena, cuando el pequeño comedor puede llenarse rápidamente dada su popularidad y su capacidad limitada.
 
 ## Lugares cercanos para combinar con la comida
 
@@ -50,7 +50,7 @@ Si quieres alargar el día, el mirador Busan X the Sky y el sendero costero de D
 
 ## Cómo visitarlo como un local
 
-Como este restaurante atrae a un público fiel y no solo a turistas de paso, espera que esté genuinamente concurrido en las horas pico de comida; llegar en un horario un poco fuera de lo habitual (almuerzo temprano o cena antes de las 6:30pm) es la forma más sencilla de evitar la cola, en lugar de asumir que estará tranquilo.
+Como este restaurante atrae a un público fiel y no solo a turistas de paso, espera que esté genuinamente concurrido en las horas pico de comida; llegar en un horario un poco fuera de lo habitual (almuerzo, o cena entre semana antes de las 6:30pm) es la forma más sencilla de evitar la cola, en lugar de asumir que estará tranquilo.
 
 El pago con tarjeta y móvil es estándar en los restaurantes de Busan, incluido este, así que no te preocupes por llevar grandes cantidades de efectivo, aunque es buena idea tener algo a mano como respaldo. En Corea del Sur no se espera ni se practica dejar propina, así que puedes omitirla. Si el pequeño comedor está lleno, considera pedir para llevar o a domicilio, ambas opciones habituales para este tipo de local en Haeundae.
 

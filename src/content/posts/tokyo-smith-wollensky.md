@@ -43,17 +43,17 @@ place:
     - 'Saturday: 11:00 AM – 11:00 PM'
     - 'Sunday: 11:00 AM – 11:00 PM'
   priceLevel: 4
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [11]
+    weekdayBusy: [20, 21]
+    weekendQuiet: [11]
+    weekendBusy: [13, 14, 21]
+    venueId: 'ven_734a34425f556a515f564e524147474c437741415959594a496843'
 tags:
   - tokyo
   - new & trending
-quickAnswer: >-
-  Smith & Wollensky, the legendary New York steakhouse, has opened its first
-  Japan location in Ginza, spread across three floors and serving USDA Prime
-  dry-aged steaks with the brand's signature American hospitality. It's a
-  trending, reservation-worthy spot best visited for dinner on a weeknight or
-  for a quieter weekend lunch. Book ahead and confirm current hours before you
-  go, since details can shift in the first months after an opening of this
-  scale.
+quickAnswer: Smith & Wollensky, the legendary New York steakhouse, has opened its first Japan location in Ginza, spread across three floors and serving USDA Prime dry-aged steaks with the brand's signature American hospitality. It's a trending, reservation-worthy spot. For a quieter meal, come right at the 11am opening, or before 8pm on a weeknight. Book ahead and confirm current hours before you go, since details can shift in the first months after an opening of this scale.
 faq:
   - q: Do I need a reservation at Smith & Wollensky Tokyo?
     a: >-
@@ -83,7 +83,7 @@ faq:
       distance, and Hibiya Park, the Imperial Palace grounds, and Tsukiji Outer
       Market are all short trips away for pairing with your meal.
 aiGenerated: true
-updatedDate: '2026-12-26'
+updatedDate: '2026-12-28'
 ---
 
 ## Why Smith & Wollensky in Tokyo Is a Big Deal

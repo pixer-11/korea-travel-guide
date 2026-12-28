@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: malaga-alcazaba
-srcHash: '635710632cdf'
+srcHash: 'a9f736690a66'
 title: 'Alcazaba: Guía de viaje de Málaga'
-description: 'Ve justo a la apertura (normalmente a las 9:00) o en la última hora antes del cierre para evitar las multitudes de los cruceros: la Alcazaba es la fortaleza morisca mejor conservada de Málaga.'
-quickAnswer: 'Ve justo a la apertura (normalmente a las 9:00) o en la última hora antes del cierre para evitar las multitudes de los cruceros: la Alcazaba es la fortaleza morisca mejor conservada de Málaga, encaramada sobre la C/ Alcazabilla con vistas al mar, arcos de herradura y jardines escalonados repletos de buganvillas. Calcula entre 60 y 90 minutos, ponte calzado con buen agarre para las rampas de piedra desgastada, y combínala con el teatro romano a sus pies y el castillo de Gibralfaro en lo alto.'
+description: 'Ve justo a la apertura (normalmente a las 9:00), o en la última hora entre semana, para evitar las multitudes de los cruceros: la Alcazaba es la fortaleza morisca mejor conservada de Málaga.'
+quickAnswer: 'Ve justo a la apertura (normalmente a las 9:00), o en la última hora entre semana, para evitar las multitudes de los cruceros: la Alcazaba es la fortaleza morisca mejor conservada de Málaga, encaramada sobre la C/ Alcazabilla con vistas al mar, arcos de herradura y jardines escalonados repletos de buganvillas. Calcula entre 60 y 90 minutos, ponte calzado con buen agarre para las rampas de piedra desgastada, y combínala con el teatro romano a sus pies y el castillo de Gibralfaro en lo alto.'
 faq:
   - q: ¿Cuánto tiempo hay que dedicarle a la Alcazaba?
     a: Calcula entre 60 y 90 minutos para recorrer por completo los patios, jardines y terrazas superiores; menos si solo buscas la vista y los principales puntos para fotos.
   - q: ¿Cuál es el momento más tranquilo para visitarla?
-    a: Justo a la apertura (normalmente a las 9:00) o en la última hora antes del cierre, ya que es un lugar muy popular y con mucha afluencia que se llena de grupos turísticos y de cruceros a media mañana.
+    a: Justo a la apertura (normalmente a las 9:00) o, entre semana, en la última hora antes del cierre, ya que es un lugar muy popular y con mucha afluencia que se llena de grupos turísticos y de cruceros a media mañana.
   - q: ¿Cómo se llega a la Alcazaba?
     a: Está en C/ Alcazabilla, 2, en el centro de Málaga, a 5 minutos a pie de la Catedral y justo al lado del teatro romano; se llega andando fácilmente desde la mayoría de los hoteles del casco antiguo, o en un breve trayecto en taxi desde la estación de tren o el puerto de cruceros.
   - q: ¿Conviene visitar juntos la Alcazaba y el castillo de Gibralfaro?
@@ -38,7 +38,7 @@ No hay parada de metro en un punto tan céntrico: el casco histórico es lo bast
 
 ## Cuándo ir
 
-Como se trata de un lugar muy popular y con mucha afluencia, elegir bien el momento importa más que casi cualquier otra cosa. Llega a la apertura, normalmente hacia las 9:00, antes de que los grupos turísticos y las excursiones de cruceros llenen las rampas, o ven en la última hora antes del cierre, cuando la luz dorada baña los muros y las multitudes ya han disminuido.
+Como se trata de un lugar muy popular y con mucha afluencia, elegir bien el momento importa más que casi cualquier otra cosa. Llega a la apertura, normalmente hacia las 9:00, antes de que los grupos turísticos y las excursiones de cruceros llenen las rampas, o ven entre semana en la última hora antes del cierre, cuando la luz dorada baña los muros y las multitudes ya han disminuido.
 
 El mediodía en julio y agosto es brutal: apenas hay sombra en los caminos superiores, así que si visitas el lugar en verano, ir por la mañana es innegociable. Las tardes de primavera y otoño son más llevaderas.
 

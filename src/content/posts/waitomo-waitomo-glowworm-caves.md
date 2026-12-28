@@ -38,6 +38,12 @@ place:
     - 'Saturday: 9:00 AM – 5:00 PM'
     - 'Sunday: 9:00 AM – 5:00 PM'
   hoursSource: https://www.waitomo.com/glowworms-and-caves/waitomo-glowworm-caves
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [9, 16]
+    weekendQuiet: [9]
+    weekendBusy: [11, 12, 13, 14]
+    venueId: 'ven_494a4c7847655f7738703852304762333633386a5456664a496843'
 tags:
   - "waitomo"
   - "top attraction"

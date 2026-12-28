@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: auckland-sky-tower
-srcHash: '82c25b818e47'
+srcHash: '611483f4565f'
 title: 'Sky Tower: guía de viaje de Auckland (4.6★)'
 description: 'En Victoria Street West, en pleno centro de Auckland, se alza la Sky Tower: una aguja de 328 metros con miradores de suelo acristalado, un restaurante giratorio y, a 192 metros, el SkyWalk y el SkyJump. Con 4.6★ (22,203 reseñas), aquí encontrará qué dicen los visitantes, el horario y consejos prácticos.'
 quickAnswer: 'En Victoria Street West, en pleno centro de Auckland, se alza la Sky Tower: una aguja de 328 metros con miradores de suelo acristalado, un restaurante giratorio y, a 192 metros, el SkyWalk y el SkyJump. Abre a las 9:30am y cierra entre las 8pm y las 9:30pm, según la temporada y el día de la semana. Conviene comprar las entradas por internet, elegir un día despejado y reservar entre 1–2 horas solo para los miradores.'
@@ -59,7 +59,7 @@ Algunas costumbres facilitan mucho la visita:
 
 - **Compre las entradas por internet con antelación.** Las esperas se producen en la taquilla del vestíbulo. En la web oficial de la Sky Tower figuran los precios vigentes y las posibles ofertas combinadas con el SkyWalk o el SkyJump.
 - **Consulte el tiempo y la altura de las nubes, no solo si hace sol.** Las nubes bajas pueden envolver la cápsula por completo. Si desde Queen Street no se ve la parte alta de la torre, más vale esperar.
-- **Llegue temprano o vaya por la tarde-noche.** Por la manera en que funciona la ciudad, a primera hora suele adelantarse uno a los grupos de cruceros y autocares turísticos. Las noches entre semana tienden a ser más tranquilas que las tardes de fin de semana.
+- **Llegue temprano, o vaya por la noche entre semana.** Por la manera en que funciona la ciudad, a primera hora suele adelantarse uno a los grupos de cruceros y autocares turísticos. Las noches entre semana tienden a ser más tranquilas que las tardes de fin de semana.
 - **Pague con tarjeta.** El pago sin contacto se acepta en todo el complejo. En Nueva Zelanda no se espera propina, aunque en Orbit puede dejar algo si el servicio ha sido excepcional.
 - **Cuente con un control de seguridad** en el SkyWalk y el SkyJump. Para que nada caiga a la calle, los objetos sueltos, como teléfonos, gafas de sol o sombreros, quedan guardados bajo llave.
 

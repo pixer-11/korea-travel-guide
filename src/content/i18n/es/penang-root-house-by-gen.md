@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: penang-root-house-by-gen
-srcHash: 'b8ddad5e9f58'
+srcHash: '1ec1c0c05dda'
 title: Root House by Gēn en Penang
 description: 'Root House by Gēn en Penang, Malasia: un local nuevo y muy comentado. Qué es, dónde está y cómo visitarlo.'
 quickAnswer: Root House by Gēn es un refinado restaurante de cocina chino-malaya instalado dentro del restaurado 1926 Heritage Hotel, en George Town, Penang, y está a cargo del equipo detrás del aclamado restaurante Gēn. La mejor manera de conocerlo es con una cena tranquila que permita apreciar tanto la arquitectura patrimonial como la cocina moderna; y como se trata de un concepto recién inaugurado y muy comentado, conviene reservar con antelación y confirmar el horario vigente antes de ir.
@@ -50,7 +50,7 @@ La noche es el momento natural para un restaurante pensado como una experiencia 
 
 Conviene reservar en lugar de presentarse sin aviso: al ser un concepto recién abierto y del que se habla mucho, es poco probable que Root House by Gēn ofrezca la disponibilidad fácil para clientes sin reserva propia de los restaurantes de barrio más antiguos, y la reserva es la manera habitual en que los comensales de Penang aseguran mesa en las aperturas de moda.
 
-Para disfrutar de un ambiente más tranquilo, lo mejor es optar por una noche entre semana; la cena de fin de semana en cualquier apertura nueva de George Town suele atraer el mayor interés tanto de locales como de visitantes.
+Para disfrutar de un ambiente más tranquilo, lo mejor es optar por una noche entre semana a partir de las 20:00, o por el almuerzo del fin de semana; la cena de fin de semana en cualquier apertura nueva de George Town suele atraer el mayor interés tanto de locales como de visitantes.
 
 Los pagos con tarjeta y móvil (DuitNow, monederos electrónicos) son habituales en toda la escena de restaurantes de Penang, así que no hace falta dar por hecho que se necesita efectivo. Es probable que el código de vestimenta sea de estilo smart-casual, dado el entorno del hotel patrimonial: los pantalones cortos y las chanclas que funcionan bien en un puesto de hawker aquí resultarán fuera de lugar.
 

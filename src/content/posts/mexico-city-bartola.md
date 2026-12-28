@@ -51,6 +51,12 @@ place:
     - 'Friday: 9:00 AM – 12:00 AM'
     - 'Saturday: 9:00 AM – 12:00 AM'
     - 'Sunday: 9:00 AM – 10:00 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [12]
+    weekendQuiet: [9, 10, 11, 12, 22]
+    weekendBusy: [14, 15, 16, 17, 18, 19, 20, 21, 22]
+    venueId: 'ven_5932696f446f2d694a4a74525559305f4477417431576e4a496843'
 ---
 
 At Bartola, diners can watch the chefs at work in the open kitchen. In March 2026, Metro Noticias singled out the kitchen as part of the restaurant's appeal. The chicken parm gets its finishing touch in the dining room, right at your table.

@@ -35,6 +35,11 @@ place:
     - 'Friday: 10:00 AM – 5:30 PM'
     - 'Saturday: 10:00 AM – 5:30 PM'
     - 'Sunday: 10:00 AM – 5:30 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [10]
+    weekendBusy: [11, 12, 13, 14, 15, 16]
+    venueId: 'ven_454c2d3336334d5649787a52736a72576b554b4b5a314e4a496843'
 tags:
   - bengaluru
   - top attraction

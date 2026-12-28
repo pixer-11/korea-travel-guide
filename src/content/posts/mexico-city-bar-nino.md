@@ -50,6 +50,10 @@ place:
     - 'Friday: 1:00 – 10:30 PM'
     - 'Saturday: 1:00 – 10:30 PM'
     - 'Sunday: 1:00 – 8:30 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekendQuiet: [13]
+    venueId: 'ven_777061334d777447596c45525559305f44514d364b54684a496843'
 ---
 
 Bar Nino began serving customers without a name or an Instagram account. It’s an Italian restaurant on a Roma Norte corner, and by October 2026 Eater was strongly recommending a reservation.

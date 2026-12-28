@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: san-sebastian-paseo-de-la-concha
-srcHash: '837510b3f0e7'
+srcHash: 'be376aef0d9f'
 title: 'Paseo de La Concha: guía de viaje de San Sebastián'
 description: El Paseo de La Concha es el gran paseo marítimo curvo de San Sebastián, que va desde el puerto y el Monte Urgull hasta la playa de Ondarreta, al pie del Monte Igueldo.
 quickAnswer: El Paseo de La Concha es el gran paseo marítimo curvo de San Sebastián, que va desde el puerto y el Monte Urgull hasta la playa de Ondarreta, al pie del Monte Igueldo. La mejor luz sobre la bahía de La Concha y la Isla de Santa Clara se da por la mañana o al atardecer, así que conviene recorrerlo en esos momentos. Si solo se trata de pasear, calcule entre 45 y 60 minutos; más si se detiene a nadar o a observar a la gente. Es gratuito, permanece abierto las 24 horas y es muy conocido, por lo que conviene evitar la aglomeración de grupos turísticos del mediodía si quiere disfrutar en solitario de la amplia vista al mar.
@@ -46,7 +46,7 @@ El mediodía de julio y agosto trae el mayor tráfico de turistas y bañistas, c
 
 ## Cómo visitarlo como un local
 
-Al tratarse de un tramo célebre y muy visitado, y no de un rincón secreto, la clave está en elegir bien el momento, no en descubrir nada nuevo. Conviene caminar a primera hora de la mañana o después de las 20:00 en verano para evitar el grueso de los grupos turísticos; esos son también los horarios preferidos por los locales para su paseo diario o su baño.
+Al tratarse de un tramo célebre y muy visitado, y no de un rincón secreto, la clave está en elegir bien el momento, no en descubrir nada nuevo. Conviene caminar a primera hora de la mañana o después de las 21:00 en verano para evitar las mayores aglomeraciones; esos son también los horarios preferidos por los locales para su paseo diario o su baño.
 
 No hay nada que pagar ni que reservar: basta con echarse a andar. Para quienes quieran nadar, es mejor buscar los vestuarios y duchas instalados en las antiguas estructuras de los balnearios en lugar de pagar por un club de playa privado.
 

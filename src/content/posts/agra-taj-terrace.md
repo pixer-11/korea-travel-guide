@@ -34,6 +34,13 @@ place:
     - 'Saturday: 10:00 AM – 11:00 PM'
     - 'Sunday: 10:00 AM – 11:00 PM'
   priceLevel: 2
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [10, 11, 12]
+    weekdayBusy: [21]
+    weekendQuiet: [10, 11]
+    weekendBusy: [14, 15, 16, 20, 21, 22]
+    venueId: 'ven_55444e726978434734706f526b44647870785f783251644a496843'
 tags:
   - agra
   - local restaurant
@@ -46,12 +53,12 @@ faq:
   - q: What kind of food does Taj Terrace serve?
     a: The menu is global rather than strictly regional Indian, mixing Indian classics with continental dishes, served on a candlelit rooftop with live acoustic music.
   - q: When is the best time to visit?
-    a: Early evening around sunset for the light and view, or slightly later once the Taj Mahal has closed for the day and the surrounding Tajganj lanes have quieted down from the day-tripper crowd.
+    a: Early evening around sunset, for the light and view. The restaurant itself is fullest around 9pm, and from 8pm on weekends, so come before that for a calmer table.
   - q: Is Taj Terrace easy to combine with a Taj Mahal visit?
     a: Yes, its location right by the Eastern Gate makes it a natural stop for dinner right after touring the Taj Mahal, without needing to travel elsewhere in Agra.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-21'
+updatedDate: '2026-12-28'
 ---
 You come out of the crush of the Eastern Gate (the ticket queues, the touts selling marble elephants, the cycle-rickshaws jostling for space), and within a few minutes' walk you're climbing a staircase into something entirely different: a rooftop lit by candles, white tablecloths catching the flicker, and somewhere off to the side, a musician working through a set of instrumental ragas on a sitar or harmonium.
 
@@ -75,12 +82,12 @@ The kitchen leans international rather than strictly Mughlai, so expect a menu t
 
 ## When to go
 
-Sunset is the obvious answer. Arrive as the light goes gold over the sandstone walls of the Eastern Gate complex, and stay as the sky darkens and the monument's silhouette takes over. Because Tajganj empties out fast once the Taj Mahal itself closes to visitors in the late afternoon (it typically shuts around sunset, with exact times shifting seasonally; confirm before you go), a slightly later dinner reservation lets you dodge the crowd of day-trippers still finishing their monument visit and settling into nearby restaurants at once.
+Sunset is the obvious answer. Arrive as the light goes gold over the sandstone walls of the Eastern Gate complex, and stay as the sky darkens and the monument's silhouette takes over. Tajganj empties out fast once the Taj Mahal itself closes to visitors in the late afternoon (it typically shuts around sunset, with exact times shifting seasonally; confirm before you go). The restaurant fills up later, around 9pm, so an early dinner is the quieter choice.
 
 ## How to visit like a local
 
 Book ahead for an evening slot if you can, rooftop tables with a monument view are the ones everyone wants, and this is a fine-dining restaurant rather than a walk-in cafe, so reservations (by phone or through your hotel concierge) smooth the whole experience. Dress a notch smarter than typical daytime sightseeing gear; it's a candlelit, live-music setting, not a quick-bite joint.
 
-Cash and cards are both standard practice at Agra hotel restaurants, and a modest tip (rounding up the bill or adding roughly 5-10%) is customary even when a service charge is already included. Check the bill before adding more. The mistake most visitors make is treating Tajganj purely as a monument backdrop and rushing straight from the gate to their car; slowing down for a proper dinner here, after the crowds thin, is exactly the local rhythm worth following.
+Cash and cards are both standard practice at Agra hotel restaurants, and a modest tip (rounding up the bill or adding roughly 5-10%) is customary even when a service charge is already included. Check the bill before adding more. The mistake most visitors make is treating Tajganj purely as a monument backdrop and rushing straight from the gate to their car; slowing down for a proper dinner here is exactly the local rhythm worth following.
 
 Since this spot isn't yet on every group-tour circuit, you can still get a candlelit table with a view without the scramble that hits Agra's better-known hotel rooftops.

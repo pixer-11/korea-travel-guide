@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: yogyakarta-museum-sonobudoyo-unit-i
-srcHash: 'f7dd604128be'
+srcHash: '89b2e9ddd3db'
 title: 'Museo Sonobudoyo Unidad I: guía de viaje de Yogyakarta (4,8★)'
 description: 'El Museo Sonobudoyo Unidad I se encuentra en el lado norte del Alun-Alun Utara de Yogyakarta, justo al lado del complejo del Kraton (Palacio del Sultán), y abre de martes a domingo de 8:00 a 21:00 (cerrado los lunes). 4,8★ (10.646 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Museo Sonobudoyo Unidad I se encuentra en el lado norte del Alun-Alun Utara de Yogyakarta, justo al lado del complejo del Kraton (Palacio del Sultán), y abre de martes a domingo de 8:00 a 21:00 (cerrado los lunes). Conviene reservar entre 60 y 90 minutos para recorrer la colección de máscaras, dagas keris y marionetas wayang, y organizar la visita en torno al espectáculo nocturno de sombras wayang kulit. Se trata de uno de los museos con más reseñas de Yogyakarta, así que llegar justo a la apertura o ir directamente a la función de la tarde ayuda a evitar la avalancha de autobuses turísticos del mediodía.
+quickAnswer: El Museo Sonobudoyo Unidad I se encuentra en el lado norte del Alun-Alun Utara de Yogyakarta, justo al lado del complejo del Kraton (Palacio del Sultán), y abre de martes a domingo de 8:00 a 21:00 (cerrado los lunes). Conviene reservar entre 60 y 90 minutos para recorrer la colección de máscaras, dagas keris y marionetas wayang, y organizar la visita en torno al espectáculo nocturno de sombras wayang kulit. Se trata de uno de los museos con más reseñas de Yogyakarta, así que llegar justo a la apertura, mejor entre semana, ayuda a evitar la avalancha de autobuses turísticos.
 faq:
   - q: ¿Cómo se llega al Museo Sonobudoyo Unidad I?
     a: Está en el lado norte de la plaza Alun-Alun Utara, justo al lado del Kraton de Yogyakarta (Palacio del Sultán), a 5–10 minutos a pie de la entrada del palacio o del extremo sur de la calle Malioboro. Los conductores de becak, andong y las apps de transporte conocen bien el lugar.
@@ -49,7 +49,7 @@ Solo la música del gamelan ya justifica organizar la visita en torno a ella: su
 
 El museo abre de martes a domingo, de 8:00 a 21:00, y permanece cerrado todo el lunes.
 
-Al ser uno de los museos más visitados de la ciudad, entre media mañana y primera hora de la tarde suele llenarse de grupos turísticos que recorren el circuito Kraton-Sonobudoyo-Malioboro. Llegar justo a las 8:00, o bien por la tarde, antes del espectáculo nocturno de marionetas, ofrece notablemente más espacio frente a las vitrinas.
+Al ser uno de los museos más visitados de la ciudad, entre media mañana y primera hora de la tarde suele llenarse de grupos turísticos que recorren el circuito Kraton-Sonobudoyo-Malioboro. Llegar justo a las 8:00, o bien entre semana por la tarde, antes del espectáculo nocturno de marionetas, ofrece notablemente más espacio frente a las vitrinas.
 
 ## Cómo visitarlo como un local
 
@@ -61,4 +61,4 @@ La entrada se compra en una pequeña taquilla justo pasando el acceso: no hace f
 - Combinar la visita con el Kraton y el castillo de agua Taman Sari, ambos a poca distancia caminando, permite dedicar una media jornada completa a explorar el antiguo barrio real de Yogyakarta
 - El error más común entre quienes visitan el museo por primera vez es tratarlo como una parada fotográfica de 20 minutos; las etiquetas y la artesanía merecen un ritmo más pausado, especialmente en las salas de keris y máscaras
 
-El atardecer es un momento especialmente bueno para la visita: la luz del patio se suaviza, las multitudes de excursionistas de un día disminuyen, y queda perfectamente posicionado para quedarse a la función nocturna sin necesidad de cruzar la ciudad por segunda vez.
+Entre semana, el atardecer es un momento especialmente bueno para la visita: la luz del patio se suaviza, las multitudes de excursionistas de un día disminuyen, y queda perfectamente posicionado para quedarse a la función nocturna sin necesidad de cruzar la ciudad por segunda vez. Los fines de semana el museo sigue concurrido hasta la noche.

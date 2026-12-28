@@ -38,6 +38,12 @@ place:
     - "Friday: 7:00 AM – 10:00 PM"
     - "Saturday: 7:00 AM – 9:00 PM"
     - "Sunday: 7:00 AM – 9:00 PM"
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [7, 8, 9]
+    weekendQuiet: [7, 8]
+    weekendBusy: [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    venueId: 'ven_6f355147575332617a694d524145524d305046704b366d4a496843'
 tags:
   - "tbilisi"
   - "top attraction"

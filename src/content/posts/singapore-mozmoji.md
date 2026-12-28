@@ -51,6 +51,11 @@ place:
     - 'Friday: 11:00 AM – 7:00 PM'
     - 'Saturday: 10:00 AM – 7:00 PM'
     - 'Sunday: 10:00 AM – 7:00 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayBusy: [14, 16, 17]
+    weekendBusy: [12, 13, 14, 15, 16, 17, 18]
+    venueId: 'ven_387444333067365353634952456a325a417757657162564a496843'
 ---
 
 At Mozmoji, you can choose the cup for your coffee and the ceramic dish for your cake. Owner Olivia Zhang took up pottery in Jingdezhen, and her Singapore café doubles as a shop selling work by ceramic artists from China.

@@ -45,6 +45,13 @@ place:
     - 'Friday: 1:00 – 10:00 PM'
     - 'Saturday: 1:00 – 10:00 PM'
     - 'Sunday: 1:00 – 10:00 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [20, 21]
+    weekdayBusy: [16, 17]
+    weekendQuiet: [13, 20, 21]
+    weekendBusy: [16, 17]
+    venueId: 'ven_4d3663307a6132553467475249542d745a484d516837664a496843'
 tags:
   - davao
   - top attraction
@@ -62,14 +69,14 @@ faq:
   - q: How long should I spend at People's Park?
     a: Plan on 45 minutes to an hour for a full loop past the sculptures, fountain, and butterfly dome — longer if you're visiting with kids who want time at the splash area.
   - q: What's the quietest time to visit?
-    a: Right after opening (1pm) on weekdays is your best bet for a calm visit; the park gets progressively busier through the afternoon and is at its most crowded on weekend afternoons and evenings.
+    a: Right after opening (1pm) on weekdays is your best bet for a calm visit; the park gets progressively busier through the afternoon and is at its most crowded between 4pm and 6pm.
   - q: How do I get to People's Park from the airport or downtown?
     a: It's about a 20-25 minute Grab or taxi ride from Davao International Airport, or a short walk from most downtown Poblacion hotels. It's on J. Palma Gil St, near Rizal Park and San Pedro Cathedral.
   - q: What else is nearby?
     a: San Pedro Cathedral and Rizal Park are both within a 10-minute walk, making it easy to combine People's Park with a broader downtown Davao stroll.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-26'
+updatedDate: '2026-12-28'
 ---
 The gate itself tells you what kind of park this is: tall, deliberately grand, flanked by tropical planting that makes the downtown traffic on J. Palma Gil Street feel like it belongs to another city entirely. Step through and the noise drops away almost immediately, replaced by the click of cicadas and the splash coming from the central fountain area.
 

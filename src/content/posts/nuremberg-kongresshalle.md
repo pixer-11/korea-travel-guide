@@ -35,6 +35,12 @@ place:
   lat: 49.432381799999995
   lng: 11.1125338
   phone: +49 911 2317538
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [9, 10, 18]
+    weekendQuiet: [18]
+    weekendBusy: [11, 12, 13, 14, 15, 16, 17]
+    venueId: 'ven_34747561554f786b475a745263306e5a68744b6f6f55354a496843'
 tags:
   - nuremberg
   - historic site

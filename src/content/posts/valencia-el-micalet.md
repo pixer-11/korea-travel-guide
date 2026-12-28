@@ -37,6 +37,12 @@ place:
     - "Friday: 10:00 AM – 5:45 PM"
     - "Saturday: 10:00 AM – 5:45 PM"
     - "Sunday: 10:00 AM – 5:45 PM"
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [10]
+    weekendQuiet: [10, 11]
+    weekendBusy: [12, 13, 14, 15]
+    venueId: 'ven_4d5f596a6a7a674c53546852304159503130585a3058354a496843'
 tags:
   - "valencia"
   - "old quarter"

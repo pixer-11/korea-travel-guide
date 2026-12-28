@@ -49,6 +49,12 @@ place:
     - 'Friday: 12:00 – 2:30 PM, 5:00 – 10:30 PM'
     - 'Saturday: 12:00 – 2:30 PM, 5:00 – 10:30 PM'
     - 'Sunday: 12:00 – 2:30 PM, 5:00 – 9:00 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayBusy: [18, 19, 20, 21]
+    weekendQuiet: [12, 13, 17, 18, 21]
+    weekendBusy: [18, 19, 20, 21]
+    venueId: 'ven_737a62526c4e76374c545352676b64464151585a5a2d374a496843'
 ---
 
 Impala cooks over two kinds of fire. A charcoal grill stands in the middle of the dining room, and the kitchen also has a separate wood-fired oven.

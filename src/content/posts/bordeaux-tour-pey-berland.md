@@ -43,46 +43,28 @@ place:
     - 'Friday: 10:00 AM – 12:30 PM, 2:00 – 5:30 PM'
     - 'Saturday: 10:00 AM – 12:30 PM, 2:00 – 5:30 PM'
     - 'Sunday: 10:00 AM – 12:30 PM, 2:00 – 5:30 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekendBusy: [11, 14, 15, 16]
+    venueId: 'ven_633061794959746f516163523051566e514d39665f2d444a496843'
 tags:
   - bordeaux
   - top attraction
-quickAnswer: >-
-  Tour Pey Berland is the freestanding 15th-century Gothic belfry beside
-  Bordeaux Cathedral on Place Pey Berland, and the reason to come is the climb:
-  roughly 230 tight stone steps up to an open-air platform with a 360-degree
-  view over the city's terracotta rooftops and the Garonne. Budget 30-45
-  minutes, go early or late afternoon to dodge tour groups, and check current
-  opening hours and ticket prices online before you go, since the tower closes
-  on certain public holidays and Mondays in low season.
+quickAnswer: 'Tour Pey Berland is the freestanding 15th-century Gothic belfry beside Bordeaux Cathedral on Place Pey Berland, and the reason to come is the climb: roughly 230 tight stone steps up to an open-air platform with a 360-degree view over the city''s terracotta rooftops and the Garonne. Budget 30-45 minutes, go right at opening, or late in the afternoon on a weekday, to dodge tour groups, and check current opening hours and ticket prices online before you go, since the tower closes on certain public holidays and Mondays in low season.'
 faq:
   - q: How many steps are there and how long does the visit take?
-    a: >-
-      Around 230 spiral stone steps with no elevator; most visitors spend 30-45
-      minutes total including the climb, time on the viewing platform, and the
-      descent.
+    a: Around 230 spiral stone steps with no elevator; most visitors spend 30-45 minutes total including the climb, time on the viewing platform, and the descent.
   - q: How do I get to Tour Pey Berland by public transport?
-    a: >-
-      Take Tram Line A or B to the Hôtel de Ville stop, then walk about 2
-      minutes to Place Pey Berland; from Gare Saint-Jean it's roughly a 15-20
-      minute tram ride into the centre.
+    a: Take Tram Line A or B to the Hôtel de Ville stop, then walk about 2 minutes to Place Pey Berland; from Gare Saint-Jean it's roughly a 15-20 minute tram ride into the centre.
   - q: What's the best time of day to avoid crowds?
-    a: >-
-      Go right at opening or in the later afternoon; this is a well-known
-      landmark and tour groups tend to cluster around midday, so early or late
-      visits mean less queuing on the narrow staircase.
+    a: Go right at opening, or later in the afternoon on a weekday; this is a well-known landmark and tour groups tend to cluster around midday, so early or late visits mean less queuing on the narrow staircase.
   - q: Is it suitable for young children or people with mobility issues?
-    a: >-
-      The staircase is steep, narrow, and uneven with no elevator, so it's not
-      accessible for wheelchairs or strollers, and it can be tough for very
-      young children or anyone unsteady on stairs.
+    a: The staircase is steep, narrow, and uneven with no elevator, so it's not accessible for wheelchairs or strollers, and it can be tough for very young children or anyone unsteady on stairs.
   - q: What else is nearby worth combining with the visit?
-    a: >-
-      Bordeaux Cathedral (Cathédrale Saint-André) is right across the square,
-      and it's a short walk to the Grand Théâtre, Place Gambetta, and the
-      shopping street Rue Sainte-Catherine.
+    a: Bordeaux Cathedral (Cathédrale Saint-André) is right across the square, and it's a short walk to the Grand Théâtre, Place Gambetta, and the shopping street Rue Sainte-Catherine.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-28'
+updatedDate: '2026-12-28'
 ---
 
 ## Why this tower, and why alone

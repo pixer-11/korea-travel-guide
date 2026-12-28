@@ -23,6 +23,12 @@ place:
     - 'Friday: Open 24 hours'
     - 'Saturday: Open 24 hours'
     - 'Sunday: Open 24 hours'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [19]
+    weekendQuiet: [11, 12, 14, 20, 21, 22]
+    weekendBusy: [9, 10, 11, 14, 15, 16, 17, 20]
+    venueId: 'ven_417961763643744d7343705241305a466d7650775166364a496843'
 tags:
   - batumi
   - hidden gem

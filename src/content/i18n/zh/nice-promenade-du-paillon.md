@@ -1,10 +1,10 @@
 ---
 lang: zh
 slug: nice-promenade-du-paillon
-srcHash: '98432a191605'
+srcHash: '12e3d4a9c67e'
 title: 帕永大道(Promenade du Paillon):尼斯旅行指南
 description: 帕永大道(Promenade du Paillon)是一座占地20公顷的带状公园，贯穿尼斯市中心，从海边经马塞纳广场(Place Masséna)和现当代艺术博物馆(MAMAC)，一直延伸到尼斯展览宫(Palais des Expositions)。
-quickAnswer: 帕永大道(Promenade du Paillon)是一座占地20公顷的带状公园，贯穿尼斯市中心，从海边经马塞纳广场(Place Masséna)和现当代艺术博物馆(MAMAC)，一直延伸到尼斯展览宫(Palais des Expositions)。建议选择早晨或傍晚前来，以避开放学后及周末时段镜面水池和游乐场周围的人潮，从海边到MAMAC一段建议留出一小时，若带孩子同行则需更久。这里免费开放，每天早上7点开门，10月至3月晚上9点关门，4月至9月晚上11点关门。逛完公园，可以去马塞纳广场喝杯咖啡，或到附近的老城区走走。
+quickAnswer: 帕永大道(Promenade du Paillon)是一座占地20公顷的带状公园，贯穿尼斯市中心，从海边经马塞纳广场(Place Masséna)和现当代艺术博物馆(MAMAC)，一直延伸到尼斯展览宫(Palais des Expositions)。建议选择早晨前来，以避开放学后及周末时段镜面水池和游乐场周围的人潮，从海边到MAMAC一段建议留出一小时，若带孩子同行则需更久。这里免费开放，每天早上7点开门，10月至3月晚上9点关门，4月至9月晚上11点关门。逛完公园，可以去马塞纳广场喝杯咖啡，或到附近的老城区走走。
 faq:
   - q: 如何前往帕永大道?
     a: 乘坐1号有轨电车(Tram 1)到马塞纳站(Masséna),即公园南侧入口所在地;或从尼斯火车站(Gare de Nice-Ville)步行下坡约15分钟即可到达。

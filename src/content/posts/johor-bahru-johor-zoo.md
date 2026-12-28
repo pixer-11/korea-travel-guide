@@ -45,6 +45,10 @@ place:
     - 'Friday: 8:30 AM – 12:30 PM, 2:00 – 6:00 PM, 8:00 – 11:00 PM'
     - 'Saturday: 9:00 AM – 6:00 PM, 8:00 – 11:00 PM'
     - 'Sunday: 9:00 AM – 6:00 PM, 8:00 – 11:00 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekendBusy: [11, 12, 13, 14, 15, 16, 17, 20, 21, 22]
+    venueId: 'ven_6736676a47616c4168417452456a32534173772d4154704a496843'
 tags:
   - johor bahru
   - top attraction

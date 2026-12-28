@@ -50,6 +50,11 @@ place:
     - 'Friday: 5:00 PM – 12:00 AM'
     - 'Saturday: 5:00 PM – 12:00 AM'
     - 'Sunday: 5:00 PM – 12:00 AM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayBusy: [18, 19, 20, 21, 22]
+    weekendBusy: [19, 20, 21, 22]
+    venueId: 'ven_456267656b7761654b307552456a325a6b7a69304455494a496843'
 ---
 
 At Bar Kap (House of Tan Yeok Nee), guests choose a carved wooden object from a storytelling box. As HungryGoWhere explained in July 2026, each object points to one of four sections of the cocktail menu, each with a historical theme.

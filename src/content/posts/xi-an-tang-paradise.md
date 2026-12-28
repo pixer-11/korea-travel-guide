@@ -41,6 +41,13 @@ place:
     - 'Friday: 9:00 AM – 10:00 PM'
     - 'Saturday: 9:00 AM – 10:00 PM'
     - 'Sunday: 9:00 AM – 10:00 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [9, 10, 11]
+    weekdayBusy: [18, 19, 20]
+    weekendQuiet: [9, 10, 11]
+    weekendBusy: [18, 19, 20, 21]
+    venueId: 'ven_4942506241637276674b7852597a597746554f634b34474a496843'
 tags:
   - xi'an
   - top attraction

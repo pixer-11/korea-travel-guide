@@ -45,6 +45,12 @@ place:
     - 'Saturday: 5:00 PM – 12:00 AM'
     - 'Sunday: 12:00 – 9:00 PM'
   priceLevel: 4
+  busyness:
+    updated: '2026-12-28'
+    weekdayBusy: [18, 19, 20, 21]
+    weekendQuiet: [12, 13]
+    weekendBusy: [17, 18, 19, 20, 21, 22]
+    venueId: 'ven_49676f534c722d334b4c5452306930484241626b5130654a496843'
 tags:
   - bali
   - new & trending

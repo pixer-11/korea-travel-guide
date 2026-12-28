@@ -38,6 +38,11 @@ place:
     - 'Friday: 9:30 AM – 5:00 PM'
     - 'Saturday: 9:30 AM – 5:00 PM'
     - 'Sunday: 9:30 AM – 5:00 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayBusy: [10, 11, 12, 13, 14, 15]
+    weekendBusy: [10, 11, 12, 13, 14, 15, 16]
+    venueId: 'ven_456972326f42774d385537524d784f4973484462412d724a496843'
 tags:
   - naples
   - top attraction
@@ -55,7 +60,7 @@ faq:
     a: The Museo di Capodimonte and its royal park sit right next door, making it easy to turn the catacombs into a half-day outing on the Capodimonte hill.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-28'
 ---
 
 You feel the temperature drop before your eyes adjust. Stepping off Via Capodimonte and down into the tufo rock, the noise of Neapolitan traffic falls away almost instantly, replaced by the hush of a space that has been receiving the dead, and the devout, since the 2nd century. This is one of the oldest and largest catacomb complexes in southern Italy, carved directly into the volcanic hillside beneath the Capodimonte district, and it predates the more famous catacombs of Rome in parts of its construction.
@@ -80,7 +85,7 @@ Guides (included in the ticket) point out details easy to miss alone, deliberate
 
 ## When to go
 
-Mornings on weekdays tend to be calmer before tour groups arriving from cruise excursions and school groups build through midday. Given the site's popularity (a 4.7 rating across more than 13,000 reviews) you should expect a genuinely busy attraction rather than a quiet corner of the city, especially April through October. If your schedule allows it, an early slot lets you hear the guide clearly in the vaulted chambers without a crowd's echo competing.
+The catacombs are busy from mid-morning to about 4pm, when tour groups from cruise excursions and school groups come through, so one of the last tours on a weekday is the calmer choice. Given the site's popularity (a 4.7 rating across more than 13,000 reviews) you should expect a genuinely busy attraction rather than a quiet corner of the city, especially April through October. If your schedule allows it, a late slot lets you hear the guide clearly in the vaulted chambers without a crowd's echo competing.
 
 ## How to visit like a local
 

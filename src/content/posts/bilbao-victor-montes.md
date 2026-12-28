@@ -32,6 +32,12 @@ place:
     - 'Friday: 11:00 AM – 12:00 AM'
     - 'Saturday: 11:00 AM – 12:00 AM'
     - 'Sunday: 11:00 AM – 11:00 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [11, 12, 15, 16]
+    weekendQuiet: [11]
+    weekendBusy: [12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]
+    venueId: 'ven_4d694951504632734d43735230675450316331793857664a496843'
 tags:
   - bilbao
   - local restaurant

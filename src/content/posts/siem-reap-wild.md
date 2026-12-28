@@ -50,6 +50,13 @@ place:
     - 'Friday: 11:00 AM – 10:30 PM'
     - 'Saturday: 11:00 AM – 10:30 PM'
     - 'Sunday: 11:00 AM – 10:30 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [11, 15]
+    weekdayBusy: [18, 19, 20]
+    weekendQuiet: [11, 15]
+    weekendBusy: [18, 19, 20]
+    venueId: 'ven_6b4955366768546749794352454445583071752d652d6c4a496843'
 ---
 
 At Wild, a Cambodian salad and a dish of aubergine cooked with meat can arrive at the table in much the same shape. Both are fillings for spring rolls, the dish around which Lorraine and Renaud built their restaurant and cocktail bar. They opened the first Wild in Siem Reap in 2018 and a second in Phnom Penh in 2022.

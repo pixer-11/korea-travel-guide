@@ -41,6 +41,11 @@ place:
     - 'Friday: 11:00 AM – 3:00 PM, 5:00 – 10:00 PM'
     - 'Saturday: 11:00 AM – 10:00 PM'
     - 'Sunday: 11:00 AM – 10:00 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayBusy: [12, 13, 19]
+    weekendBusy: [11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+    venueId: 'ven_7733735953386f775341485241474763522d757a52354e4a496843'
 tags:
   - yokohama
   - local restaurant

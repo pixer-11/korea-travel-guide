@@ -26,6 +26,13 @@ place:
   lat: 41.6429854
   lng: 42.978055
   hoursOmitted: Hours change through the year, see the guide
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [9, 10, 11, 20]
+    weekdayBusy: [17]
+    weekendQuiet: [9, 10, 11, 20]
+    weekendBusy: [15, 16, 17, 18]
+    venueId: 'ven_34524f587134635349425952416b51616659726b5832614a496843'
 tags:
   - "akhaltsikhe"
   - "top attraction"

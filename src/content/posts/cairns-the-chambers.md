@@ -35,6 +35,12 @@ place:
     - "Friday: 7:00 AM – 2:00 PM"
     - "Saturday: 7:00 AM – 2:00 PM"
     - "Sunday: 7:00 AM – 2:00 PM"
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [13]
+    weekdayBusy: [9, 10, 11, 12]
+    weekendBusy: [7, 8, 9, 10, 11, 12]
+    venueId: 'ven_345752694d78524f733374526b47656d4a3533305835734a496843'
 tags:
   - "cairns"
   - "trendy cafe"
@@ -100,7 +106,7 @@ Australian café habits are relaxed, and a few are worth knowing before you sit 
 - **Weekend and public-holiday surcharges:** common in Australian cafés, usually printed on the menu.
 - **Water:** tap water is free and safe to drink. Ask for a jug, especially after sitting out in the tropical heat.
 
-Weekday mornings are generally calmer than weekends at CBD brunch spots. The weekend crowd tends to linger longer over its plates.
+On weekdays it is busiest from 9am to 1pm, so come before 9am or in the last hour. On weekends it is busy from opening until about 1pm. The weekend crowd tends to linger longer over its plates.
 
 ## Getting to 21 Spence St
 

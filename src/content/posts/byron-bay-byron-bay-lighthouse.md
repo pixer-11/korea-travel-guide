@@ -35,6 +35,12 @@ place:
   lng: 153.6362461
   phone: +61 2 6639 8300
   hoursOmitted: Google files the maritime museum (10am-4pm); the headland is open at all hours and the lawn from 8am to sunset
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [15, 16]
+    weekendQuiet: [16]
+    weekendBusy: [11, 12, 13, 14]
+    venueId: 'ven_307a68614631574457444b5273476b6a464e42565335444a496843'
 tags:
   - byron bay
   - historic site

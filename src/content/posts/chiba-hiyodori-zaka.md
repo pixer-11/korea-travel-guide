@@ -37,6 +37,12 @@ place:
     - 'Friday: Open 24 hours'
     - 'Saturday: Open 24 hours'
     - 'Sunday: Open 24 hours'
+  busyness:
+    updated: '2026-12-28'
+    weekdayBusy: [13, 14, 21, 22]
+    weekendQuiet: [7]
+    weekendBusy: [9, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+    venueId: 'ven_6355567278506e3873464d52416d495071695345635a5f4a496843'
 tags:
   - chiba
   - hidden gem

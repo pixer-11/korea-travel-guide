@@ -40,6 +40,11 @@ place:
     - 'Friday: 9:00 AM – 5:00 PM'
     - 'Saturday: 9:00 AM – 5:00 PM'
     - 'Sunday: 9:00 AM – 5:00 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayBusy: [15]
+    weekendBusy: [9, 10, 11, 12, 13, 14, 15, 16]
+    venueId: 'ven_6f4a6932734d6a414d6e4e525154612d63492d6c5535324a496843'
 tags:
   - taichung
   - top attraction

@@ -40,6 +40,10 @@ place:
     - 'Friday: 9:00 AM – 6:00 PM'
     - 'Saturday: 9:00 AM – 6:00 PM'
     - 'Sunday: 9:00 AM – 6:00 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekendBusy: [11, 12, 13, 14, 15, 16, 17]
+    venueId: 'ven_675a784f6531735f34665752556a6238485242675456794a496843'
 tags:
   - jinju
   - top attraction

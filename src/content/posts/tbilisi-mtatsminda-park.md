@@ -37,6 +37,11 @@ place:
     - "Friday: 11:30 AM – 11:00 PM"
     - "Saturday: 11:30 AM – 11:00 PM"
     - "Sunday: 11:30 AM – 11:00 PM"
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [12, 22]
+    weekendBusy: [14, 15, 16, 17, 18, 19, 20]
+    venueId: 'ven_6f497a71364d4c78697755524145524d4173433564616d4a496843'
 tags:
   - "tbilisi"
   - "Mtatsminda Park"

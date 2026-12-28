@@ -50,6 +50,12 @@ place:
     - 'Friday: 8:00 AM – 5:00 PM, 8:00 PM – 1:00 AM'
     - 'Saturday: 8:00 AM – 5:00 PM, 8:00 PM – 1:00 AM'
     - 'Sunday: 8:00 AM – 5:00 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [8, 9, 16]
+    weekendQuiet: [8, 16]
+    weekendBusy: [11, 12, 13, 14]
+    venueId: 'ven_3044786b50556e75386f5052416f7735476e664433326c4a496843'
 ---
 
 Chef Eric Greenspan opened Mish Delicatessen in Beverly Grove on 2 June 2026. His business partner in the contemporary Jewish deli is restaurateur Bill Chait.

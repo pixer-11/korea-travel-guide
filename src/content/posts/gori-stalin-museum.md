@@ -33,6 +33,12 @@ place:
   lng: 44.1136808
   phone: +995 370 27 26 81
   hoursOmitted: closes an hour earlier from November to March
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [10, 18]
+    weekdayBusy: [16]
+    weekendQuiet: [10, 17, 18]
+    venueId: 'ven_30687861504b717934497652414552656136614746544e4a496843'
 tags:
   - gori
   - Joseph Stalin Museum

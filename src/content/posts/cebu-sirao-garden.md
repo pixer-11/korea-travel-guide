@@ -41,6 +41,12 @@ place:
     - 'Friday: 8:00 AM – 5:30 PM'
     - 'Saturday: 8:00 AM – 5:30 PM'
     - 'Sunday: 8:00 AM – 5:30 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [8]
+    weekendQuiet: [8]
+    weekendBusy: [10, 11, 12, 13, 14, 15, 16]
+    venueId: 'ven_6f6c6b66656275652d5263524d5471682d6772462d37484a496843'
 tags:
   - cebu
   - hidden gem

@@ -28,6 +28,13 @@ place:
   lng: 27.1390592
   phone: +90 232 489 07 96
   hoursOmitted: 'closing time changes with the season: 7 PM April to September, 5:30 PM October to March'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [8, 9]
+    weekdayBusy: [14, 15]
+    weekendQuiet: [8, 9, 10, 11]
+    weekendBusy: [13, 14, 15, 16, 17]
+    venueId: 'ven_737a52636947623166307852517875595f4f6b6d7879424a496843'
 tags:
   - izmir
   - hidden gem

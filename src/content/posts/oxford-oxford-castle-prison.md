@@ -40,6 +40,11 @@ place:
     - 'Friday: 10:00 AM – 5:30 PM'
     - 'Saturday: 10:00 AM – 5:30 PM'
     - 'Sunday: 10:00 AM – 5:30 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [10]
+    weekendBusy: [11, 12, 13, 14, 15, 16]
+    venueId: 'ven_7332356f42396e6d78745352676b644754366b753764504a496843'
 tags:
   - oxford
   - historic site

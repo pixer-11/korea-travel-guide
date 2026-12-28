@@ -42,6 +42,11 @@ place:
     - 'Friday: 10:00 AM – 5:00 PM'
     - 'Saturday: 10:00 AM – 5:00 PM'
     - 'Sunday: 10:00 AM – 5:00 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayBusy: [12, 13, 14]
+    weekendBusy: [11, 12, 13, 14, 15, 16]
+    venueId: 'ven_386561467554752d4c514f52673065686f445f705637754a496843'
 tags:
   - liverpool
   - museum

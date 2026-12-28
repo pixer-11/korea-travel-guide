@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: penang-chew-jetty
-srcHash: 'e623a10e7d4a'
+srcHash: '2671746bd49c'
 title: 'Chew Jetty: Guía de viaje de Penang'
 description: Chew Jetty es un asentamiento de casas sobre pilotes del siglo XIX, construido sobre el agua en Georgetown, Penang, y uno de los muelles de clanes (clan jetties) abiertos a los visitantes.
-quickAnswer: 'Chew Jetty es un asentamiento de casas sobre pilotes del siglo XIX construido sobre el agua en Georgetown, Penang, y uno de los muelles de clanes (clan jetties) abiertos a los visitantes: espera encontrar multitudes, así que procura ir temprano por la mañana (antes de las 9am) o después de las 5pm, cuando disminuyen los autobuses de excursiones de un día. Caminar por el lugar es gratis, toma entre 30 y 45 minutos, y se encuentra a solo 10 minutos a pie al sur del núcleo UNESCO de Georgetown.'
+quickAnswer: 'Chew Jetty es un asentamiento de casas sobre pilotes del siglo XIX construido sobre el agua en Georgetown, Penang, y uno de los muelles de clanes (clan jetties) abiertos a los visitantes: espera encontrar multitudes, así que procura ir antes de las 10am, o entre semana después de las 5pm, cuando disminuyen los autobuses de excursiones de un día. Caminar por el lugar es gratis, toma entre 30 y 45 minutos, y se encuentra a solo 10 minutos a pie al sur del núcleo UNESCO de Georgetown.'
 faq:
   - q: ¿Cuánto cuesta visitar Chew Jetty?
     a: 'Es gratis: no hay tarifa de entrada ni portón. Simplemente se entra caminando desde Pengkalan Weld. Es probable que gastes algo de dinero en los puestos si compras bebidas o recuerdos, pero eso es opcional.'
   - q: ¿Cuánto tiempo debería quedarme en Chew Jetty?
     a: La mayoría de los visitantes pasa entre 30 y 45 minutos recorriendo el muelle principal y los callejones laterales, más tiempo si se detienen a comer o tomar fotos.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
-    a: Antes de las 9am o después de las 5pm, cuando disminuyen los grupos de tours de un día y las multitudes de trishaws. El mediodía suele ser el momento más concurrido y caluroso, con poca sombra sobre el agua.
+    a: Cualquier día antes de las 10am, o entre semana después de las 5pm, cuando disminuyen los grupos de tours de un día y las multitudes de trishaws. El mediodía es el momento más caluroso, con poca sombra sobre el agua, y los fines de semana hay mucha gente desde la 1pm hasta el cierre.
   - q: ¿Cómo llego a Chew Jetty desde el centro de Georgetown?
     a: Está a unos 10 minutos a pie desde Fort Cornwallis, siguiendo el paseo marítimo por Pengkalan Weld. Los autobuses de Rapid Penang que circulan por el paseo marítimo paran cerca, y está justo al lado de la terminal de ferris de Weld Quay.
   - q: ¿Qué hay cerca que valga la pena combinar con la visita?

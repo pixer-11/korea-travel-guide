@@ -22,6 +22,12 @@ place:
   lng: -1.2534982
   phone: +44 1865 282040
   hoursOmitted: Closing times change with daylight throughout the year, see the guide
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [7, 17]
+    weekendQuiet: [17]
+    weekendBusy: [8, 9, 10, 11, 12, 13]
+    venueId: 'ven_344771775357475274785752676b64454c4146356737634a496843'
 tags:
   - oxford
   - park

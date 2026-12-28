@@ -52,6 +52,12 @@ place:
     - 'Saturday: 10:00 AM – 12:00 AM'
     - 'Sunday: 10:00 AM – 12:00 AM'
   hoursSource: https://houseoftyn.sg/plan-your-visit/
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [10]
+    weekendQuiet: [10, 11, 12, 13, 14, 19, 20, 21, 22]
+    weekendBusy: [13, 14, 15, 16, 17, 18, 19, 20, 21, 22]
+    venueId: 'ven_4d345f3550724f7635444c52456a325a63706b364a62314a496843'
 ---
 
 House of Tan Yeok Nee is a national monument and the last of Singapore's Four Grand Mansions. The Heritage Gallery is open daily to visitors without advance booking, whether or not they plan to eat or drink at the house.

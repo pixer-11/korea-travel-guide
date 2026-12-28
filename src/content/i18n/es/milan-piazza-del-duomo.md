@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: milan-piazza-del-duomo
-srcHash: '720838e94e88'
+srcHash: 'c5ead7012eef'
 title: 'Piazza del Duomo: Guía de viaje de Milán'
 description: La Piazza del Duomo es la gran plaza central de Milán, dominada por el bosque de agujas de mármol de la catedral y flanqueada por el Palacio Real y la Galería Vittorio Emanuele II, de techo acristalado.
 quickAnswer: La Piazza del Duomo es la gran plaza central de Milán, dominada por el bosque de agujas de mármol de la catedral y flanqueada por el Palacio Real y la Galería Vittorio Emanuele II, de techo acristalado. Es un lugar muy concurrido, así que conviene ir temprano por la mañana (antes de las 9:00) o después de las 19:00 para ver la fachada sin una multitud de turistas delante. Calcula entre 20 y 30 minutos solo para la plaza, más si haces cola para el Duomo o sus terrazas.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuánto tiempo hay que dedicarle a la Piazza del Duomo?
     a: Calcula 20-30 minutos para ver la plaza en sí, más 1-2 horas si también visitas el interior de la catedral, las terrazas de la azotea o las tiendas y cafés de la Galería.
   - q: ¿Cuál es el mejor momento del día para visitarla?
-    a: Temprano por la mañana, antes de las 9:00, o por la tarde-noche, después de las 19:00, son los momentos más tranquilos y ofrecen la mejor luz sobre la fachada; el mediodía y las tardes de fin de semana atraen a las multitudes más grandes.
+    a: Temprano por la mañana, antes de las 10:00, es el momento más tranquilo y el que ofrece la mejor luz sobre la fachada. Entre semana la plaza se llena sobre todo de 17:00 a 22:00; los fines de semana, desde el mediodía.
   - q: ¿Vale la pena comprar las entradas con antelación?
     a: 'Sí: comprar entradas con horario asignado online para el Duomo y sus terrazas con antelación te permite evitar la cola de la taquilla. Reserva tiempo para el control de seguridad, sobre todo a mediodía.'
   - q: ¿Qué más hay cerca de la Piazza del Duomo?
@@ -40,7 +40,7 @@ Arriba, el techo de hierro y cristal de la galería proyecta una luz diagonal so
 
 La Piazza del Duomo tiene una valoración cercana a la máxima entre decenas de miles de reseñas, y se lo merece, pero eso también significa que la plaza rara vez está vacía. El mediodía y la primera tarde, especialmente los fines de semana, es cuando los grupos turísticos se acumulan más frente a las escalinatas de la catedral. La luz de primera hora de la mañana —antes de que lleguen las multitudes y antes de que el sol suba lo suficiente como para aplanar las sombras de la fachada— te da las mejores fotos y el ambiente más tranquilo.
 
-Las tardes-noches después de cenar son casi tan buenas: la fachada iluminada adquiere un tono más cálido, casi dorado, y la plaza se vacía lo suficiente como para que puedas oír tus propios pasos sobre la piedra.
+Por la noche hay más gente, pero la fachada lo merece: iluminada, adquiere un tono más cálido, casi dorado.
 
 ## Cómo visitarla como un local
 

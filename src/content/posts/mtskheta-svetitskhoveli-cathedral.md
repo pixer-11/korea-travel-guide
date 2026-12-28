@@ -41,6 +41,12 @@ place:
     - 'Friday: 8:00 AM – 7:00 PM'
     - 'Saturday: 8:00 AM – 4:45 PM'
     - 'Sunday: 8:00 AM – 7:00 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [8, 9, 10]
+    weekendQuiet: [8, 9, 10]
+    weekendBusy: [12, 13, 14, 15, 16, 17]
+    venueId: 'ven_774f54576e773339686932524145527642484c545f30624a496843'
 tags:
   - mtskheta
   - top attraction

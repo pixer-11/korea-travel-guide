@@ -51,6 +51,11 @@ place:
     - 'Friday: 11:00 AM – 3:00 AM'
     - 'Saturday: 11:00 AM – 4:00 AM'
     - 'Sunday: 11:00 AM – 1:00 AM'
+  busyness:
+    updated: '2026-12-28'
+    weekendQuiet: [12]
+    weekendBusy: [22]
+    venueId: 'ven_4d437a41594d516d4d6b7452456a325a6f4e2d336179784a496843'
 ---
 
 Chef LG Han, bartender Vijay Mudaliar and the team behind Bae's Cocktail Club joined forces at Milli, a restaurant, bar and club lounge serving contemporary Singaporean food and cocktails. It opened at the National Gallery Singapore on 31 May 2026.

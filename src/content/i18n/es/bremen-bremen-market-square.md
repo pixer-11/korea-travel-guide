@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bremen-bremen-market-square
-srcHash: '8a1b35fb2ce5'
+srcHash: '956785a9491b'
 title: 'Plaza del Mercado de Bremen: guía de viaje (4.7★)'
 description: 'En pleno casco antiguo de Bremen, a 15 minutos a pie de la estación central (Hauptbahnhof), se encuentra la Plaza del Mercado (Marktplatz). Valoración de 4.7★ con 6,590 reseñas: opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La Plaza del Mercado (Marktplatz) ocupa el corazón del casco antiguo (Altstadt) de Bremen, a unos 15 minutos a pie de la estación central (Hauptbahnhof). La rodean el Ayuntamiento, declarado Patrimonio de la Humanidad por la UNESCO, la estatua de Roldán, la catedral de San Pedro y la escultura de los Músicos de Bremen. Como espacio público, la plaza permanece abierta a cualquier hora. Si busca fotografías despejadas, acuda a primera hora de la mañana o ya de noche; y si le interesa el mercado navideño, a finales de noviembre o en diciembre.
@@ -51,7 +51,7 @@ Los vecinos atraviesan la plaza para acortar camino, así que procure no obstrui
 - **La Spuckstein:** cerca de la catedral hay un adoquín marcado con una cruz. Señala el lugar donde fue ejecutada en 1831 la envenenadora Gesche Gottfried, y todavía hay vecinos que escupen sobre él. No lo confunda con una piedra de la suerte.
 - **Las patas del asno:** el ritual completo consiste en agarrar ambas patas con las dos manos. Los fines de semana por la tarde suele formarse una pequeña cola.
 
-En la práctica, los momentos más tranquilos son las primeras horas de la mañana, antes de que lleguen los grupos de los cruceros del Weser y de los autocares, y la sobremesa de la noche, cuando las fachadas iluminadas lucen en todo su esplendor.
+En la práctica, los momentos más tranquilos son las primeras horas de la mañana, antes de que lleguen los grupos de los cruceros del Weser y de los autocares, y, entre semana, la noche después de cenar, cuando las fachadas iluminadas lucen en todo su esplendor. Los fines de semana la plaza sigue concurrida hasta tarde.
 
 ## Cuando la plaza se llena de puestos
 

@@ -1,6 +1,6 @@
 ---
 title: 'Chew Jetty: Penang Travel Guide'
-description: Chew Jetty is a 19th-century stilt-house settlement built out over the water in Georgetown, Penang, and one of the clan jetties open to visitors. Expect crowds, so aim for early morning (before 9am) or after 5pm when the day-trip tour buses thin out.
+description: Chew Jetty is a 19th-century stilt-house settlement built out over the water in Georgetown, Penang, and one of the clan jetties open to visitors. Expect crowds, so aim for before 10am, or after 5pm on a weekday when the day-trip tour buses thin out.
 country: Malaysia
 region: Penang
 category: attraction
@@ -34,24 +34,30 @@ place:
     - 'Friday: 9:00 AM – 9:00 PM'
     - 'Saturday: 9:00 AM – 9:00 PM'
     - 'Sunday: 9:00 AM – 9:00 PM'
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [9, 10]
+    weekendQuiet: [9]
+    weekendBusy: [13, 14, 15, 16, 17, 18, 19, 20]
+    venueId: 'ven_456373714d31565971506c52416a5344333444315730354a496843'
 tags:
   - penang
   - top attraction
-quickAnswer: Chew Jetty is a 19th-century stilt-house settlement built out over the water in Georgetown, Penang, and one of the clan jetties open to visitors. Expect crowds, so aim for early morning (before 9am) or after 5pm when the day-trip tour buses thin out. It's free to walk, takes about 30-45 minutes, and sits an easy 10-minute walk south of Georgetown's UNESCO core.
+quickAnswer: Chew Jetty is a 19th-century stilt-house settlement built out over the water in Georgetown, Penang, and one of the clan jetties open to visitors. Expect crowds, so aim for before 10am, or after 5pm on a weekday when the day-trip tour buses thin out. It's free to walk, takes about 30-45 minutes, and sits an easy 10-minute walk south of Georgetown's UNESCO core.
 faq:
   - q: How much does it cost to visit Chew Jetty?
     a: It's free. There's no entrance fee or gate. You just walk in from Pengkalan Weld. You'll likely spend a little money at stalls if you buy drinks or souvenirs, but that's optional.
   - q: How long should I spend at Chew Jetty?
     a: Most visitors spend 30-45 minutes walking the main boardwalk and side lanes, longer if you stop for food or photos.
   - q: When is the quietest time to visit?
-    a: Before 9am or after 5pm, when day-tour groups and trishaw crowds have thinned out. Midday tends to be busiest and hottest, with little shade over the water.
+    a: Before 10am on any day, or after 5pm on a weekday, when day-tour groups and trishaw crowds have thinned out. Midday is hottest, with little shade over the water, and weekends are busy from 1pm until closing.
   - q: How do I get to Chew Jetty from central Georgetown?
     a: It's about a 10-minute walk from Fort Cornwallis along the waterfront on Pengkalan Weld. Rapid Penang buses along the waterfront stop nearby, and it's right next to the Weld Quay ferry terminal.
   - q: What's nearby worth combining with a visit?
     a: Armenian Street's street art and heritage shophouses, Fort Cornwallis, and the Weld Quay ferry to Butterworth are all within a short walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-29'
+updatedDate: '2026-12-28'
 ---
 
 You smell it before you see it (salt, low tide, and creosote off old timber pilings) as you turn off Pengkalan Weld onto a narrow lane marked by a faded signboard reading "Chew Jetty." The ground changes underfoot almost immediately: solid pavement gives way to grey, weathered planks that creak and flex slightly as you walk, and suddenly you're not on land anymore, you're suspended over mudflats and green harbor water on a boardwalk lined with wooden houses.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: gyeongju-donggung-palace-wolji-pond
-srcHash: '8527b6f8df20'
+srcHash: '188af5fad6d4'
 title: 'Palacio Donggung y estanque Wolji: guía de viaje de Gyeongju'
 description: 'El Palacio Donggung y el estanque Wolji son el mejor plan nocturno de Gyeongju: un complejo palaciego de la era Silla (circa 674 d. C.) construido alrededor de un estanque artificial con tres islotes.'
 quickAnswer: 'El Palacio Donggung y el estanque Wolji son el mejor plan nocturno de Gyeongju: un complejo palaciego de la era Silla (circa 674 d. C.) construido alrededor de un estanque artificial con tres islotes, que se disfruta mejor al atardecer, cuando los pabellones reconstruidos y sus reflejos iluminan la superficie del agua. Calcula entre 45 y 90 minutos, ve después de la puesta de sol para las fotos con reflejos, y combínalo con un paseo por la cercana ruta de Wolseong/Gyerim en Gyeongju o una vuelta en bicicleta de alquiler pasando por Cheomseongdae. Con una calificación de 4.5 en más de 20,000 reseñas, es un lugar muy conocido; el truco está en calcular bien el horario de la visita para evitar las horas de más gente, no en buscar una alternativa poco conocida.'
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo debo destinar a la visita?
     a: Calcula entre 45 y 90 minutos para el recorrido del estanque y los pabellones, más 15–20 minutos si visitas el salón de exhibición de reliquias contiguo.
   - q: ¿Hay mucha gente y cuándo debería evitarlo?
-    a: Es uno de los lugares más visitados de Gyeongju, así que las noches de fin de semana y los feriados coreanos se llenan; una visita en día de semana o llegar temprano antes de que oscurezca deja más espacio en las pasarelas.
+    a: 'Es uno de los lugares más visitados de Gyeongju y se llena al caer la noche: de 19:00 a 21:00, más o menos, en días de semana y desde las 17:00 los fines de semana. Llegar antes de que oscurezca en un día de semana deja más espacio en las pasarelas.'
   - q: ¿Qué más hay cerca para combinar con esta visita?
     a: El Observatorio Cheomseongdae, el Bosque Gyerim y la Fortaleza Wolseong están a 15–20 minutos a pie, lo que permite armar un fácil recorrido nocturno a pie o en bicicleta por la Gyeongju de la era Silla.
 ---
@@ -40,11 +40,11 @@ El salón de exhibición contiguo del estanque Wolji (a veces llamado Salón de 
 
 Llega en la última hora antes de la puesta de sol para ver la transición de la luz del día a la iluminación nocturna: es cuando los reflejos son más nítidos y los pabellones resplandecen contra un cielo que se va oscureciendo. Las noches de primavera y otoño son las más agradables en cuanto a temperatura; el verano añade las flores de loto, pero también calor y humedad durante el día.
 
-El lugar suele estar más concurrido las noches de fin de semana y en los feriados coreanos (Chuseok, Año Nuevo Lunar), así que visitarlo en día de semana o llegar al inicio de la tarde, antes de que se acumule la multitud de después de la cena, deja más espacio junto al agua.
+El lugar suele estar más concurrido las noches de fin de semana y en los feriados coreanos (Chuseok, Año Nuevo Lunar), así que llegar en día de semana al caer la tarde, antes de que se acumule la multitud de después de la cena, deja más espacio junto al agua.
 
 ## Cómo visitarlo como un local
 
-Este es uno de los atractivos emblemáticos de Gyeongju, no un secreto, así que conviene planear en torno a las multitudes en lugar de esperar evitarlas por completo. El momento más tranquilo es justo cuando se encienden las luces nocturnas: llega mientras el cielo todavía está azul y no completamente oscuro, ya que es entonces cuando se concentra la mayor cantidad de fotógrafos.
+Este es uno de los atractivos emblemáticos de Gyeongju, no un secreto, así que conviene planear en torno a las multitudes en lugar de esperar evitarlas por completo. Las horas más tranquilas son las de la mañana, de 9:00 a 11:00, más o menos. Para ver las luces, lo más cómodo es llegar justo antes de que se enciendan, con el cielo todavía azul, porque cuando oscurece del todo se concentra la mayor cantidad de fotógrafos.
 
 El ingreso suele ser a través de taquillas cerca de la puerta principal; compra la entrada en el momento en lugar de esperar que solo se venda en línea, y lleva efectivo o tarjeta a mano, ya que ambos se aceptan habitualmente en los sitios culturales de Corea. Rara vez hay un sistema de fila formal, así que el flujo se autoorganiza: simplemente sigue la corriente por la pasarela de madera en lugar de caminar en sentido contrario, que es el principal punto de frición en cuanto a etiqueta.
 

@@ -51,6 +51,13 @@ place:
     - 'Saturday: 12:00 – 9:00 PM'
     - 'Sunday: 12:00 – 9:00 PM'
   hoursSource: https://www.nudake.com/kr/en/store
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [18, 19, 20]
+    weekdayBusy: [15]
+    weekendQuiet: [13, 14, 15]
+    weekendBusy: [16, 18]
+    venueId: 'ven_41647233464177746a4d52525544666c614f2d52337a374a496843'
 ---
 
 NUDAKE Tea House (Seongsu) specialises in scented teas and desserts designed to accompany them. NUDAKE describes a selection of 12 teas served in distinctive teapots. The brand belongs to IICOMBINED, the company behind the eyewear brand Gentle Monster and the fragrance brand Tamburins.

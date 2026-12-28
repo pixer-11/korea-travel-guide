@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: incheon-haesong-ssambap
-srcHash: 'f3bca20737b1'
+srcHash: 'b92973c6defe'
 title: 'Haesong Ssambap: dónde comer en Incheon'
 description: Haesong Ssambap es un restaurante de ssambap (arroz envuelto en hojas) grande y muy conocido en Yeongjong-gu, Incheon, cerca del Aeropuerto Internacional de Incheon, una parada práctica antes de un vuelo de tarde o de noche, o después de aterrizar.
-quickAnswer: Haesong Ssambap es un restaurante de ssambap (arroz envuelto en hojas) grande y muy conocido en Yeongjong-gu, Incheon, cerca del Aeropuerto Internacional de Incheon, una parada práctica antes de un vuelo de tarde o de noche, o después de aterrizar. Puede esperar una mesa llena de banchan y hojas de lechuga y perilla. El set estrella incluye arroz cocido en una olla de piedra, caracoles de agua dulce con pasta de soja y cerdo salteado con salsa picante. Conviene ir fuera del horario punta (12–13 h y 18–19:30 h) para evitar esperas, y llegar con hambre, ya que las raciones están pensadas para compartir.
+quickAnswer: Haesong Ssambap es un restaurante de ssambap (arroz envuelto en hojas) grande y muy conocido en Yeongjong-gu, Incheon, cerca del Aeropuerto Internacional de Incheon, una parada práctica antes de un vuelo de tarde o de noche, o después de aterrizar. Puede esperar una mesa llena de banchan y hojas de lechuga y perilla. El set estrella incluye arroz cocido en una olla de piedra, caracoles de agua dulce con pasta de soja y cerdo salteado con salsa picante. Para evitar esperas, conviene ir fuera del horario punta (12–14 h) entre semana, y justo a la apertura o después de las 19 h los fines de semana. Llegue con hambre, ya que las raciones están pensadas para compartir.
 faq:
   - q: ¿Cómo se llega a Haesong Ssambap desde el Aeropuerto Internacional de Incheon?
     a: El trayecto en taxi desde cualquiera de las dos terminales dura entre 10 y 15 minutos, ya que el restaurante está en la isla de Yeongjong, en Yeongjong-gu, sin parada de metro cercana. Conviene tener a mano la dirección en coreano (인천광역시 영종구 공항서로 177) para mostrársela al conductor.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo hay que reservar para la visita?
     a: Una comida completa de ssambap, con banchan y arroz cocido en una olla de piedra, suele llevar entre 45 y 60 minutos, un tiempo que encaja bien en una escala si se deja margen adicional para el control de seguridad y el check-in del aeropuerto después.
   - q: ¿Es una buena opción para comer rápido antes de un vuelo?
-    a: 'Sí, aunque conviene evitar las conexiones muy ajustadas: lo mejor es ir a media tarde, fuera de las horas punta del mediodía o del principio de la noche, cuando el local se llena tanto de viajeros como de residentes.'
+    a: 'Sí, aunque conviene evitar las conexiones muy ajustadas: lo mejor es ir entre semana a media tarde, y no al mediodía, cuando el local se llena tanto de viajeros como de residentes. Los fines de semana hay mucha gente desde las 11 h hasta las 19 h, más o menos.'
   - q: ¿Qué hay cerca por si sobra tiempo?
     a: La isla de Yeongjong ofrece zonas de playa como Eurwangni y el complejo turístico Paradise City, dos opciones razonables si la escala es larga o si se pasa la noche cerca del aeropuerto.
 ---
@@ -40,7 +40,7 @@ Las raciones son generosas y están claramente pensadas para compartir entre dos
 
 ## Cuándo ir
 
-Los horarios de las comidas aquí están muy condicionados por los horarios de vuelos, así que el restaurante experimenta picos reales durante el almuerzo coreano habitual (aproximadamente de 12 a 13 h) y la cena (de 18 a 19:30 h aproximadamente), sobre todo cuando coinciden varios aterrizajes o despegues seguidos. Llegar justo antes de la apertura o durante el tramo tranquilo de media tarde (de 14 a 16:30 h, si se sirve comida a esa hora) suele significar menos espera y un servicio más relajado.
+Los horarios de las comidas aquí están muy condicionados por los horarios de vuelos, así que el restaurante experimenta picos reales durante el almuerzo coreano habitual (aproximadamente de 12 a 13 h) y la cena (de 18 a 19:30 h aproximadamente), sobre todo cuando coinciden varios aterrizajes o despegues seguidos. Llegar justo antes de la apertura, o entre semana durante el tramo tranquilo de media tarde (de 14 a 16:30 h, si se sirve comida a esa hora), suele significar menos espera y un servicio más relajado.
 
 Si el itinerario lo permite, es mejor plantear la visita como un almuerzo temprano o una cena tardía y sin prisas que intentar encajarla en una conexión muy ajustada.
 

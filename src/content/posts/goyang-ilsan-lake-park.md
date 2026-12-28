@@ -35,6 +35,12 @@ place:
     - 'Saturday: Open 24 hours'
     - 'Sunday: Open 24 hours'
   hoursSource: https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=75425
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [10, 18, 19, 20, 21, 22]
+    weekendQuiet: [20, 21, 22]
+    weekendBusy: [12, 13, 14, 15, 16, 17, 18]
+    venueId: 'ven_492d704b502d6f793652375255446646476b63765255304a496843'
 tags:
   - goyang
   - top attraction

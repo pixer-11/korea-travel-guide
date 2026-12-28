@@ -28,6 +28,13 @@ place:
   lat: 33.514886499999996
   lng: 126.51436840000001
   hoursOmitted: The bridge has been closed to walkers since 2 December 2026, with no reopening date announced
+  busyness:
+    updated: '2026-12-28'
+    weekdayQuiet: [7]
+    weekdayBusy: [11, 12, 13, 14, 15, 16, 17, 18, 19]
+    weekendQuiet: [7, 8]
+    weekendBusy: [10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+    venueId: 'ven_515a4b57726b704a476363525544446b3371426f6d61544a496843'
 tags:
   - jeju
   - hidden gem
@@ -44,7 +51,7 @@ faq:
   - q: What else is nearby?
     a: Yongduam (Dragon Head) Rock is a 10-minute walk along the coast, and central Jeju City with Dongmun Market is about a 10 to 15 minute drive.
 aiGenerated: true
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
@@ -65,13 +72,13 @@ The inlet itself is Yongyeon proper, a tidal pool said in local lore to be where
 
 ## When to go
 
-Yongyeon is best known for its night views, and this is genuinely the smartest time to visit: the bridge and pavilion are illuminated after dark, casting warm reflections on the calm inlet water, and the crowd noise from daytime tour groups thins out considerably. Aim to arrive around sunset and stay 30–45 minutes into blue hour for the best light and photos.
+Yongyeon is best known for its night views: the bridge and pavilion are illuminated after dark, casting warm reflections on the calm inlet water. On weekdays the crowd thins out after 8pm; on weekends it stays until about 10pm. Aim to arrive around sunset and stay 30–45 minutes into blue hour for the best light and photos.
 
 Spring and early autumn evenings are especially comfortable. Summer visits are fine but more humid, and the direct midday sun on the exposed platforms can be uncomfortable in July and August. Winter is quieter still and the lighting looks striking against a darker sky, though sea winds off the cliffs can be sharp.
 
 ## How to visit like a local
 
-Skip the midday rush of tour buses stopping en route to Yongduam and come instead in the hour after sunset. This is when the site is most photogenic and least congested. Look for a clear photo spot overlooking the inlet at blue hour. Be patient and let people take their turn at the viewing platforms.
+Skip the midday rush of tour buses stopping en route to Yongduam and come instead after 8pm on a weekday, when the lights are on and the crowd has thinned. Look for a clear photo spot overlooking the inlet at blue hour. Be patient and let people take their turn at the viewing platforms.
 
 Wear shoes with grip, since the stone platforms near the water can be slick with sea spray. Ask at your hotel or a tourist information desk whether the bridge has reopened before you plan to cross it. The most common visitor mistake is treating this as a long outing. It's a quick, focused stop, best enjoyed by lingering over the view. Combine it with Yongduam Rock and a coastal café rather than budgeting a whole afternoon here alone.
 
