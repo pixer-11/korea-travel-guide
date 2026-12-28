@@ -20,7 +20,7 @@ import './lib/env.mjs';
 import { readFileSync, writeFileSync, existsSync, readdirSync } from 'node:fs';
 import matter from 'gray-matter';
 import { performerCategoryPhotos } from './lib/commons.mjs';
-import { isPerformerPhoto } from './lib/event-file-identity.mjs';
+import { isPerformerPhoto, guideText } from './lib/event-file-identity.mjs';
 import { verifyHeroImage, recordHeroVerdict } from './lib/vision-check.mjs';
 import { editFrontmatter } from './lib/frontmatter-edit.mjs';
 import { isUsedImage, markUsedImage, unmarkUsedImage } from './lib/hero-url.mjs';
@@ -41,19 +41,19 @@ const used = new Set();
 const posts = [];
 for (const f of files) {
   const raw = readFileSync(`${DIR}/${f}`, 'utf8');
-  let data;
-  try { ({ data } = matter(raw)); } catch { continue; }
+  let data, content;
+  try { ({ data, content } = matter(raw)); } catch { continue; }
   if (data.heroImage?.url) markUsedImage(used, data.heroImage.url);
-  posts.push({ f, slug: f.replace(/\.md$/, ''), raw, data });
+  posts.push({ f, slug: f.replace(/\.md$/, ''), raw, data, content });
 }
 
 let swapped = 0, kept = 0, skipped = 0;
-for (const { f, slug, raw, data } of posts) {
+for (const { f, slug, raw, data, content } of posts) {
   const act = data.eventPerformer?.name;
   if (data.category !== 'event' || data.draft === true || !act) continue;
   if (isPinnedHero(HERO_PINS, slug)) continue; // a person chose this one (lib/hero-pins)
   const cur = data.heroImage?.url || '';
-  if (cur && isPerformerPhoto(cur, act, proof[slug])) continue; // already the act
+  if (cur && isPerformerPhoto(cur, act, proof[slug], { context: guideText(data, content) })) continue; // already the act
   if (!cur) continue; // a photoless guide is the photo patrol's — it tries the act first now
   if (tried[slug] === cur) { skipped++; continue; }
   let cands = [];

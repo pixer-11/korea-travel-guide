@@ -24,7 +24,7 @@ import matter from 'gray-matter';
 import { commonsTitle, fetchCommonsMeta, judgeIdentity, judgeFoursquareCredit, loadWorld } from './lib/commons-identity.mjs';
 import { archiveYearProblem } from './lib/commons.mjs';
 import { heroTierReason, fileNamesTheEvent } from './lib/event-hero-tier.mjs';
-import { isPerformerPhoto } from './lib/event-file-identity.mjs';
+import { isPerformerPhoto, guideText } from './lib/event-file-identity.mjs';
 
 // Heroes taken from a Commons category: a performer's, or an event's past editions.
 const PROOF = 'data/performer-category-heroes.json';
@@ -57,7 +57,7 @@ const commonsWanted = new Map(); // title -> [{f, data}]
 const posts = [];
 for (const f of files) {
   let raw; try { raw = readFileSync(`${DIR}/${f}`, 'utf8'); } catch { continue; }
-  let data; try { ({ data } = matter(raw)); } catch { continue; }
+  let data, content; try { ({ data, content } = matter(raw)); } catch { continue; }
   if (data.draft === true) continue;
   posts.push({ f, data });
 
@@ -114,7 +114,7 @@ for (const f of files) {
     // answered this hold by fitting another old photo of the same act, 12 to 75
     // minutes later, on six of ten guides. Only a category named for that act: the
     // proof file also holds event-category finds, which the 15-year rule is for.
-    const performerPhoto = isPerformerPhoto(hero.url, data.eventPerformer?.name, categoryProof[f.replace(/\.md$/, '')]);
+    const performerPhoto = isPerformerPhoto(hero.url, data.eventPerformer?.name, categoryProof[f.replace(/\.md$/, '')], { context: guideText(data, content) });
     if (a && !recurring && !cityTier && !performerPhoto) say('ARCHIVE-PHOTO', f, `이벤트 대표사진이 ${a.replace('archive-', '')}년 사진`);
   }
 

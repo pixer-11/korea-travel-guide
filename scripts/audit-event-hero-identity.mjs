@@ -39,7 +39,7 @@ import { readFileSync, readdirSync, existsSync, writeFileSync, mkdirSync } from 
 import { join } from 'node:path';
 import matter from 'gray-matter';
 import { requireExamined } from './lib/examined.mjs';
-import { fileIdentifiesEvent, titleWordsInFile, geoTokens } from './lib/event-file-identity.mjs';
+import { fileIdentifiesEvent, titleWordsInFile, geoTokens, guideText } from './lib/event-file-identity.mjs';
 import { loadWorld } from './lib/commons-identity.mjs';
 
 // Heroes the patrol took from the performer's own Commons category.
@@ -74,8 +74,8 @@ for (const f of readdirSync(DIR).filter((f) => f.endsWith('.md'))) {
   // `draft: true` made a live post look like a draft. Either way the post was
   // dropped before the parser ever saw it, and a malformed one never reached
   // `unreadable` — so the audit could print its tick over files it had skipped.
-  let fm;
-  try { fm = matter(raw).data; } catch { unreadable.push(slug); continue; }
+  let fm, content;
+  try { ({ data: fm, content } = matter(raw)); } catch { unreadable.push(slug); continue; }
   if (fm?.draft === true) continue;
   if (!/^event/.test(String(fm?.category ?? ''))) continue;
   examined++;
@@ -104,7 +104,7 @@ for (const f of readdirSync(DIR).filter((f) => f.endsWith('.md'))) {
   let name;
   try { name = decodeURIComponent(rawName); } catch { name = rawName; }
   name = name.replace(/^\d+px-/, '');
-  if (fileIdentifiesEvent(url, fm, GEO)) continue;   // the filename settles it; nothing to review
+  if (fileIdentifiesEvent(url, fm, GEO, guideText(fm, content))) continue;   // the filename settles it; nothing to review
   // A photo the patrol took from the act's own Commons category is the act,
   // whatever it is called ("Sunshine Live - Die 90er …" is Haddaway).
   if (performerProof[slug]?.url === url) continue;

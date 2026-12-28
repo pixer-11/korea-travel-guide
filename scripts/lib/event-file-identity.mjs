@@ -247,6 +247,71 @@ const AMBIG_PLACE = new Set(['south', 'north', 'east', 'west', 'new', 'city', 't
 const OTHER_KIND = new Set(['marathon', 'ultramarathon', 'triathlon', 'duathlon', 'wheelchair', 'paralympic', 'paralympics',
   'junior', 'juniors', 'youth', 'masters', 'veterans', 'women', 'womens', 'relay', 'walkathon']);
 
+// A one-word act also stands inside other people's names. "Concert with Lisa
+// Vroman" is an American soprano and hung on LISA's Macau guide, "Fatih Duman at
+// 42nd Istanbul Book Fair" is a writer and hung on the Turkish band's, "Noel
+// Schajris y Camila Cabello" on the Mexican band Camila's (2026-12-28). Vision
+// answers "a concert, yes", and the audit saw the act's word and was content.
+//
+// So the word beside the act is asked whether the two are a stranger's full name.
+// It is one only when it is written like a name, is nothing we can explain (a
+// place, an ordinary word, a word of the guide's own text, a Korean surname: Taemin
+// Lee is Taemin) and the pair ENDS there, before a preposition, a bracket, a digit
+// or the end. "ITZY Amsterdam concert" and "Katseye Beautiful Chaos Tour" go on.
+const NAME_ENDS = new Set(['at', 'in', 'on', 'with', 'and', 'by', 'for', 'from', 'during', 'live', 'performing', 'performs',
+  'singing', 'sings', 'y', 'e', 'et', 'und', 'en', 'im', 'bei', 'mit', 'con', 'avec', 'ile', 've']);
+const STAGE_WORDS_ABROAD = new Set(['konser', 'konseri', 'konzert', 'concierto', 'concerto', 'koncert', 'gira', 'tournee', 'turne',
+  'turnesi', 'festivali', 'grup', 'grubu', 'grupo', 'gruppe', 'gruppo', 'groupe', 'banda', 'orkestra', 'orquesta', 'orchestra', 'orchester']);
+// Cities acts tour through that this site has no guides for, so `geo` lacks them.
+const TOUR_STOPS = new Set(['amsterdam', 'rotterdam', 'utrecht', 'eindhoven', 'brussels', 'antwerp', 'copenhagen', 'stockholm', 'gothenburg',
+  'oslo', 'bergen', 'helsinki', 'warsaw', 'warszawa', 'krakow', 'gdansk', 'prague', 'praha', 'vienna', 'wien', 'zurich', 'geneva', 'lisbon',
+  'lisboa', 'porto', 'athens', 'budapest', 'bucharest', 'sofia', 'belgrade', 'zagreb', 'riga', 'vilnius', 'tallinn', 'dublin', 'kyiv',
+  'moscow', 'hannover', 'rio', 'santiago', 'bogota', 'quito', 'montevideo', 'caracas', 'johannesburg', 'cairo']);
+const SHORT_MONTHS = new Set(['jan', 'feb', 'mar', 'apr', 'jun', 'jul', 'aug', 'sep', 'sept', 'oct', 'nov', 'dec']);
+const KOREAN_SURNAMES = new Set(['kim', 'lee', 'park', 'choi', 'jung', 'jeong', 'kang', 'cho', 'yoon', 'jang', 'lim', 'han', 'oh', 'seo',
+  'shin', 'kwon', 'hwang', 'ahn', 'song', 'yoo', 'hong', 'ryu', 'bae', 'baek', 'moon', 'son', 'yang', 'heo', 'nam', 'noh', 'ha', 'kwak']);
+
+/** What the guide itself says, without its photo block: a group or a real surname named there is no stranger. */
+export const guideText = (fm, body = '') => [fm?.title, fm?.description, fm?.quickAnswer,
+  ...(Array.isArray(fm?.faq) ? fm.faq.flatMap((x) => [x?.q, x?.a]) : []), body].filter(Boolean).join(' ');
+
+let WORLD_GEO = null;
+function worldGeo() {
+  if (!WORLD_GEO) {
+    WORLD_GEO = geoTokens();
+    try {
+      const w = JSON.parse(readFileSync(join(ROOT_DIR, 'data/countries.json'), 'utf8'));
+      WORLD_GEO = geoTokens({ countries: (w.countries || []).map((c) => c.name), regions: (w.countries || []).flatMap((c) => c.regions || []) });
+    } catch {}
+  }
+  return WORLD_GEO;
+}
+
+/** Is the act's one word in this filename part of some other person's full name? Returns that name, or ''. */
+export function namesSomeoneElse(url, act, { known = null, geo = null, context = '' } = {}) {
+  const word = allWords(String(act ?? '')).join('');
+  if (!word) return '';
+  let raw = String(url).split('/').pop() || '';
+  try { raw = decodeURIComponent(raw); } catch {}
+  raw = raw.replace(/^\d+px-/, '').replace(/\.(jpe?g|png|webp)\b.*$/i, '').replace(/_/g, ' ');
+  const places = geo ?? worldGeo();
+  const said = new Set([...(known ?? []), ...allWords(context)]);
+  const parts = [...raw.matchAll(/[\p{L}\p{N}][\p{L}\p{M}\p{N}'’-]*/gu)];
+  const after = (i) => raw.slice(parts[i].index + parts[i][0].length);
+  // Only a single space joins a first name to a surname; a comma or a dash does not.
+  const joined = (i) => i >= 0 && i + 1 < parts.length && parts[i + 1].index === parts[i].index + parts[i][0].length + 1 && raw[parts[i + 1].index - 1] === ' ';
+  const stranger = (i) => /^\p{Lu}[\p{L}\p{M}'’-]+$/u.test(parts[i][0]) && /\p{Ll}/u.test(parts[i][0]) && allWords(parts[i][0]).every((w) =>
+    w.length > 1 && !said.has(w) && !places.has(w) && !SCENE_WORDS.has(w) && !GENERIC_FILE_WORDS.has(w) && !ANCHOR_STOP.has(w)
+    && !isCommonAnchor(w) && !STAGE_WORDS_ABROAD.has(w) && !TOUR_STOPS.has(w) && !KOREAN_SURNAMES.has(w) && !SHORT_MONTHS.has(w));
+  const ends = (i) => /^\s*($|[^\p{L}\s]|\d)/u.test(after(i)) || (joined(i) && NAME_ENDS.has(allWords(parts[i + 1][0]).join('')));
+  for (let i = 0; i < parts.length; i++) {
+    if (allWords(parts[i][0]).join('') !== word) continue;
+    if (joined(i) && stranger(i + 1) && ends(i + 1)) return `${parts[i][0]} ${parts[i + 1][0]}`;
+    if (joined(i - 1) && stranger(i - 1) && ends(i)) return `${parts[i - 1][0]} ${parts[i][0]}`;
+  }
+  return '';
+}
+
 // Does the FILE name the performer (frontmatter eventPerformer.name)? The
 // owner's rule since 09-07: a singer's or band's post may carry ANY photo of
 // that act — another city's show, another year, off stage. Before this the
@@ -258,8 +323,9 @@ const OTHER_KIND = new Set(['marathon', 'ultramarathon', 'triathlon', 'duathlon'
 //     "jason mraz", "avenged sevenfold") — specific on its own;
 //   · one word only when it is a name, not an ordinary word, and 4+ letters
 //     ("babymonster", "joji"); a common first name alone ("Khalid") still
-//     needs the anchor rule's corroboration in foreignInFilename.
-export function fileNamesPerformer(url, performer, { singleWord = true } = {}) {
+//     needs the anchor rule's corroboration in foreignInFilename. And not when
+//     it stands in a stranger's full name (namesSomeoneElse).
+export function fileNamesPerformer(url, performer, { singleWord = true, geo = null, context = '' } = {}) {
   const run = allWords(String(performer ?? '')).filter((t) => !/\d/.test(t));
   if (!run.length) return false;
   const words = fileWords(url).filter((t) => !/\d/.test(t));
@@ -267,7 +333,8 @@ export function fileNamesPerformer(url, performer, { singleWord = true } = {}) {
     const w = run[0];
     // Short acts styled in capitals (BTS, EXO, XG) are names, not words.
     const styledName = /^[A-Z0-9]{2,5}$/.test(String(performer).trim());
-    return singleWord && (styledName || (w.length >= 4 && !isCommonAnchor(w))) && words.includes(w);
+    return singleWord && (styledName || (w.length >= 4 && !isCommonAnchor(w))) && words.includes(w)
+      && !namesSomeoneElse(url, w, { geo, context });
   }
   const contiguous = (r, ws) => {
     for (let i = 0; i + r.length <= ws.length; i++) if (r.every((t, j) => ws[i + j] === t)) return true;
@@ -293,10 +360,10 @@ const actKey = (name) => {
   const bare = String(name ?? '').replace(/\s*\(.*\)\s*$/, '');
   return allWords(bare).join('') || bare.replace(/\s+/g, '').toLowerCase();
 };
-export function isPerformerPhoto(url, performer, proof) {
+export function isPerformerPhoto(url, performer, proof, { geo = null, context = '' } = {}) {
   if (!performer) return false;
   const act = actKey(performer);
-  return (Boolean(act) && proof?.url === url && actKey(proof?.category) === act) || fileNamesPerformer(url, performer);
+  return (Boolean(act) && proof?.url === url && actKey(proof?.category) === act) || fileNamesPerformer(url, performer, { geo, context });
 }
 
 // Returns '' when the file is identity-safe, otherwise the leftover words that
@@ -312,7 +379,7 @@ export function isPerformerPhoto(url, performer, proof) {
 // Vegetarian Festival NN.jpg" were refused as "names another act (face
 // piercing)" until this existed (2026-08-30). See namesTheEvent for why the
 // bare anchor token is not enough.
-export function foreignInFilename(url, { known, anchor = '', via = '', geo = null, name = '', acronym = '', performer = '', country = '', region = '' }) {
+export function foreignInFilename(url, { known, anchor = '', via = '', geo = null, name = '', acronym = '', performer = '', country = '', region = '', context = '' }) {
   // A file that names the act in full is the act, wherever and whenever it
   // was shot (fileNamesPerformer). Multi-word names only here: a lone first
   // name ("Khalid") is too common to clear "State Minister Khalid, Dhaka".
@@ -402,6 +469,12 @@ export function foreignInFilename(url, { known, anchor = '', via = '', geo = nul
   // order is naming it, wherever the shot was taken. "Camille Munro at Miss
   // World 2013 Talent Competition" is Miss World, and no anchor rule can see
   // that, because "miss" is an ordinary word.
+  // Except when the anchor is part of a stranger's name: "Fatih Duman at 42nd
+  // Istanbul Book Fair" also spells "Duman Istanbul" out, small words aside. A
+  // hyphenated anchor (U-Know) is nobody's surname.
+  const anchorIsName = anchor && !isCommonAnchor(anchor);
+  const stranger = anchorIsName && !anchor.includes('-') ? namesSomeoneElse(url, anchor, { known, geo, context }) : '';
+  if (stranger) return leftovers.join(' ') || stranger;
   if (namesTheEvent(ft, name, geo)) return '';
   // Otherwise the anchor needs corroboration, and how much depends on whether
   // it is a name at all. A name may carry a couple of extra words, because the
@@ -410,8 +483,14 @@ export function foreignInFilename(url, { known, anchor = '', via = '', geo = nul
   // the sport-plus-player case this rule was written for ("Snooker table
   // selby"). Place names and scene words are not counted against either: a
   // past edition was held somewhere, and every photo was taken from an angle.
-  const anchorIsName = anchor && !isCommonAnchor(anchor);
   if (anchor && fileNamesAnchor(url, anchor)) {
+    const others = ft.filter((t) => t !== anchor && known.has(t) && !/\d/.test(t) && !ANCHOR_STOP.has(t) && !SCENE_WORDS.has(t));
+    const backed = others.length > 0;
+    // An act of several words is not named by one ordinary word of them: "Nothing
+    // More 2014" is another band than Nothing But Thieves (2026-12-28). A second
+    // word of the event's own name clears it; the city's name does not.
+    const words = allWords(performer).filter((t) => t.length > 2 && !ANCHOR_STOP.has(t) && !/\d/.test(t));
+    if (!anchorIsName && words.length >= 2 && !others.some((t) => !(geo && geo.has(t)))) return leftovers.join(' ') || `only ${anchor}`;
     const rest = leftovers.filter((t) => !SCENE_WORDS.has(t) && !(geo && geo.has(t)));
     if (anchorIsName ? rest.length <= 4 : !rest.length) return '';
     // That one extra word comes AFTER an ordinary anchor. In front of it, it
@@ -422,7 +501,6 @@ export function foreignInFilename(url, { known, anchor = '', via = '', geo = nul
     // clears it ("YoonA at Asia Artist Awards"): the anchor is not alone then.
     if (!anchorIsName && rest.length === 1) {
       const fronted = ft.indexOf(rest[0]) < ft.indexOf(anchor);
-      const backed = ft.some((t) => t !== anchor && known.has(t) && !/\d/.test(t) && !ANCHOR_STOP.has(t) && !SCENE_WORDS.has(t));
       if (!fronted || backed) return '';
     }
   }
@@ -542,14 +620,19 @@ export function fileSpellsEventName(url, title, geo = null) {
  * @param {string} url
  * @param {any} fm    the post's frontmatter
  * @param {Set<string>|null} [geo]
+ * @param {string} [context]  the guide's own text (guideText)
  */
-export function fileIdentifiesEvent(url, fm, geo = null) {
+export function fileIdentifiesEvent(url, fm, geo = null, context = '') {
+  // "Fatih Duman at 42nd Istanbul Book Fair" shares two words with the title
+  // "Duman Istanbul" and is a writer all the same.
+  const act = fm?.eventPerformer?.name;
+  if (act && allWords(act).length === 1 && namesSomeoneElse(url, act, { geo, context })) return false;
   return titleWordsInFile(fm?.title, url, { region: fm?.region }).length >= 2
     || fileSpellsEventName(url, fm?.title, geo)
     // The owner's rule (09-07): any photo of the performer is right for their
     // post. The Weeknd at Coachella 2012 for his Hong Kong date was reported
     // as unreviewed (2026-10-06).
-    || fileNamesPerformer(url, fm?.eventPerformer?.name)
+    || fileNamesPerformer(url, fm?.eventPerformer?.name, { geo, context })
     // A view of the event's own city or venue is the owner's third tier, not
     // another event's photo (2026-10-09: most of the 34 daily lines were these).
     || fileShowsPlace(url, { region: fm?.region, venue: fm?.eventVenue });

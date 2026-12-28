@@ -30,7 +30,7 @@ import matter from 'gray-matter';
 import yaml from 'js-yaml';
 import { loadUsedImageUrls, resolveHero, eventTopic } from './lib/images.mjs';
 import { keyToken, tokens } from './lib/commons.mjs';
-import { foreignInFilename, geoTokens, spelledOutInitials } from './lib/event-file-identity.mjs';
+import { foreignInFilename, geoTokens, spelledOutInitials, guideText } from './lib/event-file-identity.mjs';
 import { candidateBudget } from './lib/candidate-budget.mjs';
 import { eventProperName } from '../src/lib/eventName.mjs';
 import { venuePhotoCandidates } from './lib/photo-sources.mjs';
@@ -154,7 +154,7 @@ for (const slug of SLUGS) {
         });
       } catch {}
       if (!pick?.url || pick.license !== 'wikimedia') break;
-      const foreign = foreignInFilename(pick.url, { known: knownTok, anchor, via: pick.via, geo: geoTokens(), name: properName, performer: data.eventPerformer?.name || '', country: data.country || '', region: data.region || '' });
+      const foreign = foreignInFilename(pick.url, { known: knownTok, anchor, via: pick.via, geo: geoTokens(), name: properName, performer: data.eventPerformer?.name || '', country: data.country || '', region: data.region || '', context: guideText(data, content) });
       if (foreign) { budget.refused(); console.log(`   ${slug}: candidate skipped — filename names another act (${foreign})`); continue; }
       budget.accepted();
       cands.push(pick);

@@ -459,7 +459,7 @@ test('공연자 사진: 증거의 분류가 그 공연자의 것일 때만 인�
   assert.equal(isPerformerPhoto(url, '소지섭', { url }), false, '비교할 글자가 없으면 증거가 아니다');
   assert.equal(isPerformerPhoto(U('Jethro_Tull_-_Warsaw_2009.JPG'), 'Jethro Tull', undefined), true, '파일명이 이름을 쓰면 증거가 없어도 된다');
   // 같은 질문을 하는 다른 경로도 같은 함수를 쓴다
-  assert.match(readFileSync('scripts/upgrade-performer-heroes.mjs', 'utf8'), /isPerformerPhoto\(cur, act, proof\[slug\]\)/);
+  assert.match(readFileSync('scripts/upgrade-performer-heroes.mjs', 'utf8'), /isPerformerPhoto\(cur, act, proof\[slug\],/);
   assert.match(readFileSync('scripts/audit-new-post-identity.mjs', 'utf8'), /isPerformerPhoto\(hero\.url, data\.eventPerformer\?\.name, categoryProof\[/);
 });
 
@@ -471,4 +471,87 @@ test('풀어 쓴 약어는 세 경로 모두 신원 판정에 넘긴다', () => 
     assert.match(set, /\.\.\.spelledOutInitials\(/, file);
     assert.match(src, /known: knownTok/, file);
   }
+});
+
+// 2026-12-28: 한 단어 이름은 남의 성명 안에도 들어 있다. LISA 마카오 공연에 미국 소프라노
+// Lisa Vroman 이, 튀르키예 밴드 Duman 글에 작가 Fatih Duman 이, 멕시코 밴드 Camila 글에
+// Camila Cabello 가 붙어 있었다. 비전은 "공연 사진인가"만 보니 통과시키고, 매일 도는
+// 심사도 파일에 그 단어가 있으면 그 가수라고 보았다.
+const OTHERS = [
+  ['LISA', 'Concert with Lisa Vroman (17106830577).jpg'],
+  ['Duman', 'Fatih Duman at 42nd Istanbul Book Fair 20251220.jpg'],
+  ['Camila', 'Noel Schajris y Camila Cabello.jpg'],
+  ['LISA', 'Lisa_Vroman_-_San_Francisco.jpg'],
+];
+const SAME = [
+  ['ITZY', '20240501 ITZY Amsterdam concert 40.jpg'],
+  ['Yves', '20260420 Yves Amsterdam concert 3.jpg'],
+  ['Yves', 'Yves Rotterdam 2026.jpg'],
+  ['KATSEYE', '2025-12-13 Katseye Beautiful Chaos Tour 08.jpg'],
+  ['EVNNE', 'EVNNE Hot Mess Splatter Ver.jpg'],
+  ['EVNNE', 'EVNNE HMA 2024.jpg'],
+  ['Joji', 'Joji Performing Live in 2018.jpg'],
+  ['Taemin', 'Taemin at SHINee World V in Jakarta 02.jpg'],
+  ['Taemin', 'Taemin Lee and Jonghyun Kim at the SHINee World Concert II in Taiwan 02.jpg'],
+  ['Evanescence', 'Evanescence Madrid 2019.jpg'],
+  ['Duman', 'Duman Konseri 2012.jpg'],
+  ['Duman', 'Duman, Harbiye 2012.jpg'],
+  ['BABYMONSTER', 'BABYMONSTER in Seattle.jpg'],
+  ['BABYMONSTER', "Babymonster Sep'24.png"],
+  ['BABYMONSTER', 'Babymonster Sep 2024.png'],
+];
+test('한 단어 이름: 남의 성명 안에 든 이름은 그 출연자가 아니다', async () => {
+  const { fileNamesPerformer } = await import('./event-file-identity.mjs');
+  for (const [act, file] of OTHERS) assert.equal(fileNamesPerformer(U(file), act), false, file);
+  for (const [act, file] of SAME) assert.equal(fileNamesPerformer(U(file), act), true, file);
+  // 글이 스스로 말하는 이름(그룹 이름, 본명의 성)은 남이 아니다
+  const pink = 'Blackpink Lisa (2023).jpg';
+  assert.equal(fileNamesPerformer(U(pink), 'LISA'), false, '글을 모르면 남의 이름으로 본다');
+  assert.equal(fileNamesPerformer(U(pink), 'LISA', { context: 'LISA is the Thai member of BLACKPINK.' }), true);
+  // 분류로 확인된 사진은 파일 이름이 어떻든 그 가수다
+  assert.equal(isPerformerPhoto(U(pink), 'LISA', { url: U(pink), category: 'Lisa (rapper)' }), true);
+  // 매일 심사도 같은 답을 낸다
+  const fm = { title: 'LISA Viva La Lisa Macao: Dates, Tickets & Venue (Macau)', region: 'Macau', eventVenue: 'Galaxy Arena', eventPerformer: { name: 'LISA' } };
+  assert.equal(fileIdentifiesEvent(U(OTHERS[0][1]), fm, REAL_GEO), false);
+  assert.equal(fileIdentifiesEvent(U(pink), fm, REAL_GEO, 'the Thai member of BLACKPINK'), true);
+  // 제목과 두 단어가 겹쳐도(Duman, Istanbul) 남의 성명이면 아니다
+  const duman = { title: 'Duman Istanbul: Dates, Tickets & Venue (Istanbul)', region: 'Istanbul', eventPerformer: { name: 'Duman' } };
+  assert.equal(fileIdentifiesEvent(U(OTHERS[1][1]), duman, REAL_GEO), false);
+  assert.equal(fileIdentifiesEvent(U('Duman at Istanbul 2014.jpg'), duman, REAL_GEO), true);
+});
+
+test('순찰: 앵커가 남의 성명 안에 있으면 붙이지 않는다', () => {
+  const find = (title, region, country, performer, file, context = '') => foreignInFilename(U(file), {
+    known: known(title, region, country), anchor: keyToken(title, `${region} ${country}`),
+    via: 'act', geo: REAL_GEO, name: eventProperName(title), performer, context,
+  });
+  const lisa = ['LISA Viva La Lisa Macao: Dates, Tickets & Venue (Macau)', 'Macau', 'Macau'];
+  for (const act of ['LISA', '']) assert.notEqual(find(...lisa, act, 'Concert with Lisa Vroman (17106830577).jpg'), '', `출연자 칸 "${act}"`);
+  assert.equal(find(...lisa, 'LISA', 'Blackpink Lisa at Coachella 2023.jpg', 'LISA of BLACKPINK'), '');
+  assert.notEqual(find('Duman Istanbul: Dates, Tickets & Venue (Istanbul)', 'Istanbul', 'Turkey', 'Duman', 'Fatih Duman at 42nd Istanbul Book Fair 20251220.jpg'), '');
+  assert.equal(find('Duman Istanbul: Dates, Tickets & Venue (Istanbul)', 'Istanbul', 'Turkey', 'Duman', 'Duman Rock Fest 2011.jpg'), '');
+});
+
+// Nothing But Thieves 베를린 공연에 다른 밴드 Nothing More 가 붙었다. 평범한 단어 뒤에
+// 한 단어까지는 봐주는 예외("Snooker table selby")가 밴드 이름의 첫 단어에도 걸렸다.
+test('순찰: 여러 단어 이름의 평범한 한 단어만 든 파일은 그 밴드가 아니다', () => {
+  const find = (performer, file) => foreignInFilename(U(file), {
+    known: known('Nothing But Thieves: Dates, Tickets & Venue (Berlin)', 'Berlin', 'Germany'), anchor: 'nothing',
+    via: 'act', geo: REAL_GEO, name: 'Nothing But Thieves', performer,
+  });
+  for (const f of ['Nothing More 2014.jpg', 'Nothing 2014.jpg', 'Nothing Live in Berlin.jpg']) assert.notEqual(find('Nothing But Thieves', f), '', f);
+  assert.equal(find('Nothing But Thieves', 'Nothing But Thieves Rock am Ring 2018.jpg'), '');
+  // 출연자가 없는 종목 행사는 예외가 그대로다
+  assert.equal(foreignInFilename(U('Snooker Selby 2019.jpg'), { known: known('Snooker Masters'), anchor: 'snooker', via: 'act', geo: REAL_GEO, name: 'Snooker Masters' }), '');
+});
+
+test('사진을 고르고 심사하는 자리마다 글의 말을 함께 넘긴다', () => {
+  for (const file of ['scripts/backfill-photos-alt.mjs', 'scripts/discover-events.mjs', 'scripts/upgrade-hero-width.mjs']) {
+    const call = /foreignInFilename\(pick\.url, \{[^\n]*/.exec(readFileSync(file, 'utf8'))?.[0] ?? '';
+    assert.match(call, /context: /, file);
+  }
+  for (const file of ['scripts/upgrade-performer-heroes.mjs', 'scripts/audit-new-post-identity.mjs']) {
+    assert.match(readFileSync(file, 'utf8'), /isPerformerPhoto\([^\n]*context: guideText\(/, file);
+  }
+  assert.match(readFileSync('scripts/audit-event-hero-identity.mjs', 'utf8'), /fileIdentifiesEvent\(url, fm, GEO, guideText\(/);
 });

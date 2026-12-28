@@ -35,7 +35,7 @@ import yaml from 'js-yaml';
 import { loadUsedImageUrls, resolveHero, eventTopic, EVENT_HERO_MIN_WIDTH } from './lib/images.mjs';
 import { probeWidth, upsizeFlickr, widthVerdict, UNUSABLE_WIDTH } from './lib/image-width.mjs';
 import { keyToken, tokens, isCommonAnchor, performerCategoryPhotos, eventCategoryPhotos } from './lib/commons.mjs';
-import { foreignInFilename, geoTokens, fileNamesPerformer, fileIdentifiesEvent, spelledOutInitials } from './lib/event-file-identity.mjs';
+import { foreignInFilename, geoTokens, fileNamesPerformer, fileIdentifiesEvent, spelledOutInitials, guideText } from './lib/event-file-identity.mjs';
 import { candidateBudget, DEAD_END_REFUSALS, SHARED_HERO_WANT } from './lib/candidate-budget.mjs';
 import { eventProperName, eventAcronym } from '../src/lib/eventName.mjs';
 import { venuePhotoCandidates, openversePhotos } from './lib/photo-sources.mjs';
@@ -249,6 +249,7 @@ for (const f of files) {
   // the retroactive sweep already re-audited them at the existing:true bar,
   // and nightly re-judging 50+ performer photos is vision bill, not safety.
   const isEvent = data.category === 'event';
+  const said = isEvent ? guideText(data, content) : ''; // a name the guide itself uses is no stranger's
   // …except a live post with NO hero at all: the released-photoless events
   // (51 on 2026-08-10) matched neither "draft" nor "placeholder" and were
   // invisible to every patrol — the owner kept meeting their blank cards.
@@ -415,7 +416,7 @@ for (const f of files) {
     const budget = candidateBudget(sharedWith ? { want: SHARED_HERO_WANT } : {});
     // The text searches are what kept feeding the audit its near-misses. The
     // category tiers below carry their own proof and stay open.
-    cooling = !ONLY.includes(slug) && auditStripCooling(auditStore, slug, { stillWrong: (u) => !fileIdentifiesEvent(u, data, geoTokens(world)) });
+    cooling = !ONLY.includes(slug) && auditStripCooling(auditStore, slug, { stillWrong: (u) => !fileIdentifiesEvent(u, data, geoTokens(world), said) });
     if (cooling) console.log(`   ${slug}: the identity audit took off two photos lately — text searches rest, night not counted`);
     while (!cooling && budget.keepGoing()) {
       budget.turned();
@@ -428,7 +429,7 @@ for (const f of files) {
         });
       } catch {}
       if (!pick?.url || pick.license !== 'wikimedia') break; // placeholder → no candidates left
-      const foreign = foreignInFilename(pick.url, { known: knownTok, anchor, via: pick.via, geo: geoTokens(world), name: properName, acronym: eventAcronym(venueName), performer: data.eventPerformer?.name || '', country: data.country || '', region: data.region || '' });
+      const foreign = foreignInFilename(pick.url, { known: knownTok, anchor, via: pick.via, geo: geoTokens(world), name: properName, acronym: eventAcronym(venueName), performer: data.eventPerformer?.name || '', country: data.country || '', region: data.region || '', context: said });
       // resolveHero already marked the reject in `seen`, so the next round
       // surfaces a different file rather than this one again.
       if (foreign) { budget.refused(); console.log(`   ${slug}: candidate skipped — filename names another act (${foreign})`); continue; }
@@ -705,7 +706,7 @@ for (const f of files) {
       // A file that names the performer is that act on some other night: the
       // owner's rule is any photo of the singer or band (2026-10-06 — Avenged
       // Sevenfold's Paris shows were refused as "post says Jakarta").
-      : isEvent && (cand.via === 'phrase' || cand.via === 'openverse-act' || cand.via === 'performer-category' || cand.via === 'event-category' || fileNamesPerformer(cand.url, data.eventPerformer?.name))
+      : isEvent && (cand.via === 'phrase' || cand.via === 'openverse-act' || cand.via === 'performer-category' || cand.via === 'event-category' || fileNamesPerformer(cand.url, data.eventPerformer?.name, { context: said }))
         // openverse-act: identity was the act's name in the uploader's title,
         // and a tour photo's PLACE is some past city — place-testing it is
         // wrong by construction, same as the phrase case above.
