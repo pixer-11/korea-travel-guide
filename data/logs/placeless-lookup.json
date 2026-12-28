@@ -6026,5 +6026,3198 @@
     "gate": "ok"
    }
   ]
+ },
+ "hyderabad-baan-phadthai": {
+  "at": "2026-12-28",
+  "query": "Baan Phadthai: Where to Eat Hyderabad",
+  "results": [
+   {
+    "id": "ChIJn0LWBCWTyzsR_VyCpN5hcpI",
+    "name": "Baan Phadthai Knowledge City",
+    "address": "Gate 3, Ground floor, Octave unit 3, SALARPURIA SATTVA KNOWLEDGE CITY, Silpa Gram Craft Village, Madhapur, Hyderabad, Telangana 500032, India",
+    "rating": 4.4,
+    "userRatingsTotal": 462,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=10552604485753134333&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 17.4339965,
+    "lng": 78.38201939999999,
+    "openingHours": [
+     "Monday: 12:00 PM – 12:00 AM",
+     "Tuesday: 12:00 PM – 12:00 AM",
+     "Wednesday: 12:00 PM – 12:00 AM",
+     "Thursday: 12:00 PM – 12:00 AM",
+     "Friday: 12:00 PM – 12:30 AM",
+     "Saturday: 12:00 PM – 12:30 AM",
+     "Sunday: 12:00 PM – 12:30 AM"
+    ],
+    "primaryType": "thai_restaurant",
+    "types": [
+     "thai_restaurant",
+     "restaurant",
+     "point_of_interest",
+     "food",
+     "establishment"
+    ],
+    "phone": "+91 81978 91798",
+    "website": "https://www.baanphadthai.com/hyderabad",
+    "gate": "name mismatch — \"Baan Phadthai: Where to Eat\" vs result name \"Baan Phadthai Knowledge City\""
+   }
+  ]
+ },
+ "istanbul-gron-coffee": {
+  "at": "2026-12-28",
+  "query": "GRŌN Coffee Istanbul",
+  "results": [
+   {
+    "id": "ChIJfSRnKJPHyhQRmKik-yLPW9A",
+    "name": "Grōn Coffee",
+    "address": "Caddebostan, Beyaz Akasya Sk. No:4/A, 34728 Kadıköy/İstanbul, Türkiye",
+    "rating": 4.1,
+    "userRatingsTotal": 1685,
+    "priceLevel": 3,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=15013821531927390360&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 40.967485499999995,
+    "lng": 29.065669299999996,
+    "openingHours": [
+     "Monday: 9:00 AM – 12:00 AM",
+     "Tuesday: 9:00 AM – 12:00 AM",
+     "Wednesday: 9:00 AM – 12:00 AM",
+     "Thursday: 9:00 AM – 12:00 AM",
+     "Friday: 9:00 AM – 12:00 AM",
+     "Saturday: 9:00 AM – 12:00 AM",
+     "Sunday: 9:00 AM – 12:00 AM"
+    ],
+    "primaryType": "coffee_shop",
+    "types": [
+     "coffee_shop",
+     "brunch_restaurant",
+     "cafe",
+     "food_store",
+     "restaurant",
+     "store",
+     "point_of_interest",
+     "food",
+     "establishment"
+    ],
+    "website": "http://www.groncoffee.com/menu.pdf",
+    "gate": "ok"
+   }
+  ]
+ },
+ "istanbul-liminal": {
+  "at": "2026-12-28",
+  "query": "Liminal Istanbul",
+  "results": [
+   {
+    "id": "ChIJez3lDJTHyhQRCxpk7R0FfZQ",
+    "name": "Liminal",
+    "address": "Suadiye, Kazım Özalp Sk. No:60/C, 34740 Kadıköy/İstanbul, Türkiye",
+    "rating": 4.9,
+    "userRatingsTotal": 902,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=10699713915797117451&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 40.9595084,
+    "lng": 29.073015699999996,
+    "openingHours": [
+     "Monday: 4:00 PM – 1:00 AM",
+     "Tuesday: 4:00 PM – 1:00 AM",
+     "Wednesday: 4:00 PM – 1:00 AM",
+     "Thursday: 4:00 PM – 1:00 AM",
+     "Friday: 3:00 PM – 2:00 AM",
+     "Saturday: 3:00 PM – 2:00 AM",
+     "Sunday: 3:00 PM – 1:00 AM"
+    ],
+    "primaryType": "cocktail_bar",
+    "types": [
+     "cocktail_bar",
+     "bar",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+90 532 405 24 22",
+    "website": "https://www.liminalistanbul.com/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "jakarta-de-tiger": {
+  "at": "2026-12-28",
+  "query": "De Tiger Jakarta",
+  "results": [
+   {
+    "id": "ChIJ6SLd35sdai4RhvPeMqSEmb4",
+    "name": "De Tiger Bar - a Far East Speakeasy",
+    "address": "Jl. Kali Besar Barat No.27, RT.7/RW.3, Roa Malaka, Kec. Tambora, Jakarta, Daerah Khusus Ibukota Jakarta 11230, Indonesia",
+    "rating": 5,
+    "userRatingsTotal": 232,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=13734154379406013318&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": -6.1348313,
+    "lng": 106.8111084,
+    "openingHours": [
+     "Monday: Closed",
+     "Tuesday: 4:00 PM – 12:00 AM",
+     "Wednesday: 4:00 PM – 12:00 AM",
+     "Thursday: 4:00 PM – 12:00 AM",
+     "Friday: 5:00 PM – 1:00 AM",
+     "Saturday: 5:00 PM – 1:00 AM",
+     "Sunday: 4:00 PM – 12:00 AM"
+    ],
+    "primaryType": "bar",
+    "types": [
+     "bar",
+     "lounge_bar",
+     "night_club",
+     "cocktail_bar",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+62 811-8711-248",
+    "website": "https://tuguhotels.com/hotels/jakarta/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "jakarta-elio": {
+  "at": "2026-12-28",
+  "query": "Elio: Where to Eat Jakarta",
+  "results": [
+   {
+    "id": "ChIJT4gszPbxaS4R0wv6dIw1M1g",
+    "name": "Elio Jakarta",
+    "address": "Sentral Senayan II, Jl. Asia Afrika, RT.1/RW.3, Gelora, Tanah Abang, Central Jakarta City, Jakarta 10270, Indonesia",
+    "rating": 4.6,
+    "userRatingsTotal": 259,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=6355482376524139475&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": -6.2237852,
+    "lng": 106.7988436,
+    "openingHours": [
+     "Monday: 8:00 AM – 11:00 PM",
+     "Tuesday: 8:00 AM – 11:00 PM",
+     "Wednesday: 8:00 AM – 11:00 PM",
+     "Thursday: 8:00 AM – 11:00 PM",
+     "Friday: 7:00 AM – 12:00 AM",
+     "Saturday: 7:00 AM – 12:00 AM",
+     "Sunday: 7:00 AM – 12:00 AM"
+    ],
+    "primaryType": "mediterranean_restaurant",
+    "types": [
+     "mediterranean_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+62 852-1801-2195",
+    "gate": "ok"
+   }
+  ]
+ },
+ "jakarta-erre-urrechu": {
+  "at": "2026-12-28",
+  "query": "ERRE & URRECHU: Where to Eat Jakarta",
+  "results": [
+   {
+    "id": "ChIJ-3euTPjzaS4RJ8x5NT-A3Xw",
+    "name": "ERRE & Urrechu Jakarta",
+    "address": "Jl. H. R. Rasuna Said No.5 4, RT.5/RW.4, Kuningan Tim., Kecamatan Setiabudi, Jakarta, Daerah Khusus Ibukota Jakarta 12950, Indonesia",
+    "rating": 4.9,
+    "userRatingsTotal": 374,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=8997488639524588583&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": -6.2351344,
+    "lng": 106.8301903,
+    "openingHours": [
+     "Monday: 11:30 AM – 10:00 PM",
+     "Tuesday: 11:30 AM – 10:00 PM",
+     "Wednesday: 11:30 AM – 10:00 PM",
+     "Thursday: 11:30 AM – 10:00 PM",
+     "Friday: 11:30 AM – 10:00 PM",
+     "Saturday: 11:30 AM – 10:00 PM",
+     "Sunday: 11:00 AM – 10:00 PM"
+    ],
+    "primaryType": "spanish_restaurant",
+    "types": [
+     "spanish_restaurant",
+     "european_restaurant",
+     "restaurant",
+     "point_of_interest",
+     "food",
+     "establishment"
+    ],
+    "website": "https://www.melia.com/en/hotels/indonesia/jakarta/gran-melia-jakarta/restaurants/erre-and-urrechu-restaurant",
+    "gate": "ok"
+   }
+  ]
+ },
+ "jakarta-li-lian": {
+  "at": "2026-12-28",
+  "query": "Li Lian: Where to Eat Jakarta",
+  "results": [
+   {
+    "id": "ChIJofIuA-z1aS4RcWxMM9qkP6g",
+    "name": "Li Lian 丽莲",
+    "address": "Park Hyatt Jakarta, Jl. Kebon Sirih No.17-19, RT.15/RW.7, Kb. Sirih, Kec. Menteng, Jakarta, Daerah Khusus Ibukota Jakarta 10340, Indonesia",
+    "rating": 4.9,
+    "userRatingsTotal": 234,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=12123589978975136881&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": -6.1849728,
+    "lng": 106.831564,
+    "openingHours": [
+     "Monday: 11:30 AM – 2:30 PM, 5:30 – 10:30 PM",
+     "Tuesday: 11:30 AM – 2:30 PM, 5:30 – 10:30 PM",
+     "Wednesday: 11:30 AM – 2:30 PM, 5:30 – 10:30 PM",
+     "Thursday: 11:30 AM – 2:30 PM, 5:30 – 10:30 PM",
+     "Friday: 11:30 AM – 2:30 PM, 5:30 – 10:30 PM",
+     "Saturday: 11:00 AM – 2:30 PM, 5:30 – 10:30 PM",
+     "Sunday: 11:00 AM – 2:30 PM, 5:30 – 10:00 PM"
+    ],
+    "primaryType": "chinese_restaurant",
+    "types": [
+     "chinese_restaurant",
+     "restaurant",
+     "point_of_interest",
+     "food",
+     "establishment"
+    ],
+    "phone": "+62 888-8000-006",
+    "website": "https://www.hyatt.com/park-hyatt/en-US/cgkph-park-hyatt-jakarta/dining/li-lian?src=nplk-cgkph-lclb-LiLian",
+    "gate": "ok"
+   },
+   {
+    "id": "ChIJazG2n-P1aS4R8Bd4nK89UPU",
+    "name": "LI LIAN 丽莲 Park Suites",
+    "address": "Park Hyatt Jakarta, Jl. Kebon Sirih No.17-19, RT.15/RW.7, Kb. Sirih, Kec. Menteng, Jakarta, Daerah Khusus Ibukota Jakarta 10340, Indonesia",
+    "rating": 5,
+    "userRatingsTotal": 1,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=17676696361882884080&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": -6.1847875,
+    "lng": 106.8305104,
+    "openingHours": [
+     "Monday: 11:30 AM – 10:30 PM",
+     "Tuesday: 11:30 AM – 10:30 PM",
+     "Wednesday: 11:30 AM – 10:30 PM",
+     "Thursday: 11:30 AM – 10:30 PM",
+     "Friday: 11:30 AM – 10:30 PM",
+     "Saturday: 10:00 AM – 10:00 PM",
+     "Sunday: 10:00 AM – 10:00 PM"
+    ],
+    "primaryType": "family_restaurant",
+    "types": [
+     "family_restaurant",
+     "restaurant",
+     "point_of_interest",
+     "food",
+     "establishment"
+    ],
+    "phone": "+62 888-8000-006",
+    "website": "https://www.hyatt.com/park-hyatt/en-US/cgkph-park-hyatt-jakarta/dining/li-lian?src=nplk-cgkph-lclb-LiLian-suite",
+    "gate": "name mismatch — \"Li Lian: Where to Eat\" vs result name \"LI LIAN 丽莲 Park Suites\""
+   }
+  ]
+ },
+ "jakarta-skye-bar-restaurant": {
+  "at": "2026-12-28",
+  "query": "SKYE Bar & Restaurant Jakarta",
+  "results": [
+   {
+    "id": "ChIJM-uT5yH0aS4RJb8FLs-zz4Y",
+    "name": "SKYE Rooftop Dining & Lounge",
+    "address": "BCA Tower Lt. 56, Jl. M.H. Thamrin No. 1, RT.001 / RW.005, Menteng, RT.1/RW.5, Menteng, Kec. Menteng, Kota Jakarta Pusat, Daerah Khusus Ibukota Jakarta 10350, Indonesia",
+    "rating": 4.6,
+    "userRatingsTotal": 7150,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=9714180623673179941&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": -6.196727999999999,
+    "lng": 106.822582,
+    "openingHours": [
+     "Monday: 5:00 PM – 1:00 AM",
+     "Tuesday: 5:00 PM – 1:00 AM",
+     "Wednesday: 5:00 PM – 1:00 AM",
+     "Thursday: 5:00 PM – 1:00 AM",
+     "Friday: 5:00 PM – 2:00 AM",
+     "Saturday: 5:00 PM – 2:00 AM",
+     "Sunday: 5:00 PM – 1:00 AM"
+    ],
+    "primaryType": "restaurant",
+    "types": [
+     "restaurant",
+     "lounge_bar",
+     "night_club",
+     "fine_dining_restaurant",
+     "bar",
+     "point_of_interest",
+     "food",
+     "establishment"
+    ],
+    "phone": "+62 878-9014-1994",
+    "website": "https://skye56.com/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "kansas-city-1587-prime": {
+  "at": "2026-12-28",
+  "query": "1587 Prime Kansas City",
+  "results": [
+   {
+    "id": "ChIJk4c9GQDxwIcRUfxRhfhruhQ",
+    "name": "1587 Prime",
+    "address": "1500 Baltimore Ave, Kansas City, MO 64108, USA",
+    "rating": 4.6,
+    "userRatingsTotal": 1665,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=1493624941559544913&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 39.0957334,
+    "lng": -94.5850127,
+    "openingHours": [
+     "Monday: 4:30 – 9:00 PM",
+     "Tuesday: 4:30 – 9:00 PM",
+     "Wednesday: 4:30 – 9:00 PM",
+     "Thursday: 4:30 – 9:00 PM",
+     "Friday: 4:30 – 10:00 PM",
+     "Saturday: 4:30 – 10:00 PM",
+     "Sunday: 9:30 AM – 2:00 PM, 4:30 – 9:00 PM"
+    ],
+    "primaryType": "american_restaurant",
+    "types": [
+     "american_restaurant",
+     "steak_house",
+     "live_music_venue",
+     "event_venue",
+     "restaurant",
+     "point_of_interest",
+     "food",
+     "establishment"
+    ],
+    "phone": "+1 913-379-5784",
+    "website": "https://1587prime.com/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "kuala-lumpur-niji-sushi-izakaya": {
+  "at": "2026-12-28",
+  "query": "NIJI Sushi Izakaya: Where to Eat Kuala Lumpur",
+  "results": [
+   {
+    "id": "ChIJ_Tu5ig43zDEROZUlb7LOYM8",
+    "name": "NIJI Sushi Izakaya",
+    "address": "21, Jln Mesui, Bukit Bintang, 50200 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia",
+    "rating": 4.7,
+    "userRatingsTotal": 285,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=14943170829379540281&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 3.1486674999999997,
+    "lng": 101.7084908,
+    "openingHours": [
+     "Monday: Closed",
+     "Tuesday: 5:00 – 11:00 PM",
+     "Wednesday: 5:00 – 11:00 PM",
+     "Thursday: 5:00 – 11:00 PM",
+     "Friday: 5:00 – 11:00 PM",
+     "Saturday: 5:00 – 11:00 PM",
+     "Sunday: 5:00 – 11:00 PM"
+    ],
+    "primaryType": "japanese_izakaya_restaurant",
+    "types": [
+     "japanese_izakaya_restaurant",
+     "sushi_restaurant",
+     "japanese_restaurant",
+     "bar",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+60 3-2011 7366",
+    "website": "https://www.instagram.com/niji.sushi.izakaya",
+    "gate": "ok"
+   }
+  ]
+ },
+ "london-impala": {
+  "at": "2026-12-28",
+  "query": "Impala: Where to Eat London",
+  "results": [
+   {
+    "id": "ChIJ7-ZZXQAFdkgRSTL7vNlRbzs",
+    "name": "Impala",
+    "address": "13-14 Dean St, London W1D 3RS, UK",
+    "rating": 4.6,
+    "userRatingsTotal": 409,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=4282731766272963145&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 51.5147517,
+    "lng": -0.1331213,
+    "openingHours": [
+     "Monday: 12:00 – 2:30 PM, 5:00 – 10:30 PM",
+     "Tuesday: 12:00 – 2:30 PM, 5:00 – 10:30 PM",
+     "Wednesday: 12:00 – 2:30 PM, 5:00 – 10:30 PM",
+     "Thursday: 12:00 – 2:30 PM, 5:00 – 10:30 PM",
+     "Friday: 12:00 – 2:30 PM, 5:00 – 10:30 PM",
+     "Saturday: 12:00 – 2:30 PM, 5:00 – 10:30 PM",
+     "Sunday: 12:00 – 2:30 PM, 5:00 – 9:00 PM"
+    ],
+    "primaryType": "african_restaurant",
+    "types": [
+     "african_restaurant",
+     "mediterranean_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "website": "https://impalasoho.com/",
+    "gate": "ok"
+   },
+   {
+    "id": "ChIJKcg6k9IDdkgRv7zarwJYiA0",
+    "name": "Impala Search",
+    "address": "3 More London Pl, London SE1 2RE, UK",
+    "rating": 4.9,
+    "userRatingsTotal": 243,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=975126087889239231&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 51.5036771,
+    "lng": -0.0801636,
+    "openingHours": [
+     "Monday: 9:00 AM – 6:00 PM",
+     "Tuesday: 9:00 AM – 6:00 PM",
+     "Wednesday: 9:00 AM – 6:00 PM",
+     "Thursday: 9:00 AM – 6:00 PM",
+     "Friday: 9:00 AM – 6:00 PM",
+     "Saturday: Closed",
+     "Sunday: Closed"
+    ],
+    "primaryType": "service",
+    "types": [
+     "service",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+44 20 3927 2692",
+    "website": "https://www.impalasearch.io/",
+    "gate": "name mismatch — \"Impala: Where to Eat\" vs result name \"Impala Search\""
+   }
+  ]
+ },
+ "london-legado": {
+  "at": "2026-12-28",
+  "query": "Legado London",
+  "results": [
+   {
+    "id": "ChIJie6cOxsddkgRwMuFOl3itdI",
+    "name": "Legado Restaurant",
+    "address": "Unit 1C Montacute, Yards, London E1 6HU, UK",
+    "rating": 4.5,
+    "userRatingsTotal": 543,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=15183290608791178176&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 51.52442440000001,
+    "lng": -0.0783523,
+    "openingHours": [
+     "Monday: 5:30 – 10:00 PM",
+     "Tuesday: 12:00 – 2:30 PM, 5:30 – 10:00 PM",
+     "Wednesday: 12:00 – 2:30 PM, 5:30 – 10:00 PM",
+     "Thursday: 12:00 – 2:30 PM, 5:30 – 10:00 PM",
+     "Friday: 12:00 – 2:30 PM, 5:30 – 10:00 PM",
+     "Saturday: 12:00 – 2:30 PM, 5:30 – 10:00 PM",
+     "Sunday: 12:00 – 3:00 PM"
+    ],
+    "primaryType": "spanish_restaurant",
+    "types": [
+     "spanish_restaurant",
+     "fine_dining_restaurant",
+     "european_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+44 20 3962 2700",
+    "website": "https://www.legadorestaurants.com/",
+    "gate": "ok"
+   },
+   {
+    "id": "ChIJ_3XVFmEddkgRnO-0to_ZP-Y",
+    "name": "Legado Taberna",
+    "address": "1C Montacute, Yards, London E1 6HU, UK",
+    "rating": 4.4,
+    "userRatingsTotal": 16,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=16591218763525058460&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 51.524415999999995,
+    "lng": -0.0783818,
+    "openingHours": [
+     "Monday: 5:30 – 11:00 PM",
+     "Tuesday: 12:00 – 11:00 PM",
+     "Wednesday: 12:00 – 11:00 PM",
+     "Thursday: 12:00 – 11:00 PM",
+     "Friday: 12:00 – 11:00 PM",
+     "Saturday: 12:00 – 11:00 PM",
+     "Sunday: 12:00 – 3:00 PM"
+    ],
+    "primaryType": "bar",
+    "types": [
+     "spanish_restaurant",
+     "bar",
+     "european_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+44 20 3962 2700",
+    "website": "https://www.legadorestaurants.com/taberna/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "london-oudh-1722": {
+  "at": "2026-12-28",
+  "query": "Oudh 1722: Where to Eat London",
+  "results": [
+   {
+    "id": "ChIJR7AiWMsFdkgRRYjsKu6-jPA",
+    "name": "Oudh 1722",
+    "address": "66 Union St, London SE1 1TD, UK",
+    "rating": 4.7,
+    "userRatingsTotal": 430,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=17333438995973834821&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 51.5041191,
+    "lng": -0.0949719,
+    "openingHours": [
+     "Monday: 5:30 – 9:30 PM",
+     "Tuesday: 5:30 – 9:30 PM",
+     "Wednesday: 12:00 – 2:30 PM, 5:30 – 9:30 PM",
+     "Thursday: 12:00 – 2:30 PM, 5:30 – 9:30 PM",
+     "Friday: 12:00 – 2:30 PM, 5:30 – 9:30 PM",
+     "Saturday: 12:00 – 2:30 PM, 5:30 – 9:30 PM",
+     "Sunday: 12:00 – 4:30 PM"
+    ],
+    "primaryType": "indian_restaurant",
+    "types": [
+     "indian_restaurant",
+     "lounge_bar",
+     "bar",
+     "night_club",
+     "restaurant",
+     "point_of_interest",
+     "food",
+     "establishment"
+    ],
+    "phone": "+44 20 3179 1722",
+    "website": "http://www.oudh1722.com/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "los-angeles-firstborn": {
+  "at": "2026-12-28",
+  "query": "Firstborn: Where to Eat Los Angeles",
+  "results": [
+   {
+    "id": "ChIJSQ9xYQDHwoARz_yZdvIZ3k8",
+    "name": "firstborn",
+    "address": "978 N Broadway, Los Angeles, CA 90012, USA",
+    "rating": 4.3,
+    "userRatingsTotal": 139,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=5755065902988655823&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 34.066116199999996,
+    "lng": -118.23596,
+    "openingHours": [
+     "Monday: Closed",
+     "Tuesday: Closed",
+     "Wednesday: 5:00 – 8:30 PM",
+     "Thursday: 5:00 – 8:30 PM",
+     "Friday: 5:00 – 9:00 PM",
+     "Saturday: 5:00 – 9:00 PM",
+     "Sunday: 5:00 – 8:30 PM"
+    ],
+    "primaryType": "chinese_restaurant",
+    "types": [
+     "chinese_restaurant",
+     "french_restaurant",
+     "cocktail_bar",
+     "bar",
+     "european_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+1 213-537-0142",
+    "website": "https://firstborn.la/",
+    "gate": "ok"
+   },
+   {
+    "id": "ChIJv4yVGknGwoARC_5zwy3zU5M",
+    "name": "Redbird",
+    "address": "114 E 2nd St, Los Angeles, CA 90012, USA",
+    "rating": 4.6,
+    "userRatingsTotal": 1864,
+    "priceLevel": 1,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=10616096124520627723&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 34.050562,
+    "lng": -118.24407479999998,
+    "openingHours": [
+     "Monday: Closed",
+     "Tuesday: 5:00 – 10:00 PM",
+     "Wednesday: 5:00 – 10:00 PM",
+     "Thursday: 5:00 – 10:00 PM",
+     "Friday: 5:00 – 10:00 PM",
+     "Saturday: 10:00 AM – 2:00 PM, 5:00 – 10:00 PM",
+     "Sunday: 10:00 AM – 2:00 PM, 5:00 – 9:00 PM"
+    ],
+    "primaryType": "restaurant",
+    "types": [
+     "restaurant",
+     "fine_dining_restaurant",
+     "brunch_restaurant",
+     "lounge_bar",
+     "night_club",
+     "american_restaurant",
+     "event_venue",
+     "bar",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+1 213-788-1191",
+    "website": "https://redbird.la/?utm_source=google&utm_medium=organic&utm_campaign=gbp_website",
+    "gate": "name mismatch — \"Firstborn: Where to Eat\" vs result name \"Redbird\""
+   },
+   {
+    "id": "ChIJvVvovUvGwoARYrOMSp23rpQ",
+    "name": "Maccheroni Republic",
+    "address": "332 S Broadway, Los Angeles, CA 90013, USA",
+    "rating": 4.6,
+    "userRatingsTotal": 3203,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=10713702449749472098&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 34.0500306,
+    "lng": -118.24853610000001,
+    "openingHours": [
+     "Monday: 11:00 AM – 2:00 PM, 5:00 – 9:30 PM",
+     "Tuesday: 11:00 AM – 2:00 PM, 5:00 – 9:30 PM",
+     "Wednesday: 11:00 AM – 2:00 PM, 5:00 – 9:30 PM",
+     "Thursday: 11:00 AM – 2:00 PM, 5:00 – 9:30 PM",
+     "Friday: 11:00 AM – 9:30 PM",
+     "Saturday: 11:00 AM – 9:30 PM",
+     "Sunday: 11:00 AM – 9:30 PM"
+    ],
+    "primaryType": "italian_restaurant",
+    "types": [
+     "italian_restaurant",
+     "european_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+1 213-346-9725",
+    "website": "https://maccheronirepublic.com/",
+    "gate": "name mismatch — \"Firstborn: Where to Eat\" vs result name \"Maccheroni Republic\""
+   }
+  ]
+ },
+ "los-angeles-lielle": {
+  "at": "2026-12-28",
+  "query": "Lielle: Where to Eat Los Angeles",
+  "results": [
+   {
+    "id": "ChIJmQOZTgC7woARN-0kvvPBCBw",
+    "name": "Lielle",
+    "address": "9575 W Pico Blvd, Los Angeles, CA 90035, USA",
+    "rating": 4.6,
+    "userRatingsTotal": 81,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=2020077685486972215&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 34.05536440000001,
+    "lng": -118.39756709999999,
+    "openingHours": [
+     "Monday: Closed",
+     "Tuesday: Closed",
+     "Wednesday: 5:30 – 9:00 PM",
+     "Thursday: 5:30 – 9:00 PM",
+     "Friday: 5:30 – 9:00 PM",
+     "Saturday: 5:30 – 9:00 PM",
+     "Sunday: 5:30 – 9:00 PM"
+    ],
+    "primaryType": "californian_restaurant",
+    "types": [
+     "californian_restaurant",
+     "american_restaurant",
+     "restaurant",
+     "point_of_interest",
+     "food",
+     "establishment"
+    ],
+    "phone": "+1 213-376-6574",
+    "website": "http://www.lielle.la/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "los-angeles-mish-delicatessen": {
+  "at": "2026-12-28",
+  "query": "Mish Delicatessen Los Angeles",
+  "results": [
+   {
+    "id": "ChIJl23DfnG5woARPo8unUPkxD0",
+    "name": "Mish Delicatessen",
+    "address": "127 S La Brea Ave, Los Angeles, CA 90036, USA",
+    "rating": 4.3,
+    "userRatingsTotal": 186,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=4450933310799908670&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 34.0727025,
+    "lng": -118.3443402,
+    "openingHours": [
+     "Monday: 8:00 AM – 5:00 PM",
+     "Tuesday: 8:00 AM – 5:00 PM",
+     "Wednesday: 8:00 AM – 5:00 PM",
+     "Thursday: 8:00 AM – 5:00 PM, 8:00 PM – 1:00 AM",
+     "Friday: 8:00 AM – 5:00 PM, 8:00 PM – 1:00 AM",
+     "Saturday: 8:00 AM – 5:00 PM, 8:00 PM – 1:00 AM",
+     "Sunday: 8:00 AM – 5:00 PM"
+    ],
+    "primaryType": "restaurant",
+    "types": [
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+1 213-723-0723",
+    "website": "https://www.mishdeli.com/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "los-angeles-sushisamba": {
+  "at": "2026-12-28",
+  "query": "SushiSamba Los Angeles",
+  "results": [
+   {
+    "id": "ChIJqVYNKQC_woARJYTclb06csI",
+    "name": "SUSHISAMBA Los Angeles",
+    "address": "639 N La Peer Dr, West Hollywood, CA 90069, USA",
+    "rating": 4.4,
+    "userRatingsTotal": 427,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=14011325976640521253&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 34.0819353,
+    "lng": -118.38675389999997,
+    "openingHours": [
+     "Monday: 4:00 PM – 12:00 AM",
+     "Tuesday: 4:00 PM – 12:00 AM",
+     "Wednesday: 12:00 PM – 12:00 AM",
+     "Thursday: 12:00 PM – 12:00 AM",
+     "Friday: 12:00 PM – 1:00 AM",
+     "Saturday: 12:00 PM – 1:00 AM",
+     "Sunday: 12:00 PM – 12:00 AM"
+    ],
+    "primaryType": "restaurant",
+    "types": [
+     "restaurant",
+     "peruvian_restaurant",
+     "sushi_restaurant",
+     "brazilian_restaurant",
+     "japanese_restaurant",
+     "cocktail_bar",
+     "bar",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+1 213-444-0424",
+    "website": "https://www.sushisamba.com/locations/los-angeles",
+    "gate": "ok"
+   }
+  ]
+ },
+ "madrid-el-campero": {
+  "at": "2026-12-28",
+  "query": "El Campero: Where to Eat Madrid",
+  "results": [
+   {
+    "id": "ChIJ_cnrsTspQg0RCARAAIRGwm0",
+    "name": "Restaurante El Campero Madrid",
+    "address": "Calle de Lagasca 148, Calle de María de Molina, 25, Chamartín, 28006 Madrid, Spain",
+    "rating": 4.2,
+    "userRatingsTotal": 545,
+    "priceLevel": 3,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=7908961428369835016&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 40.4379518,
+    "lng": -3.6837292,
+    "openingHours": [
+     "Monday: 1:00 PM – 1:30 AM",
+     "Tuesday: 1:00 PM – 1:30 AM",
+     "Wednesday: 1:00 PM – 1:30 AM",
+     "Thursday: 1:00 PM – 1:30 AM",
+     "Friday: 1:00 PM – 2:00 AM",
+     "Saturday: 1:00 PM – 2:00 AM",
+     "Sunday: 1:00 PM – 1:30 AM"
+    ],
+    "primaryType": "restaurant",
+    "types": [
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+34 919 59 70 50",
+    "website": "https://restauranteelcampero.es/madrid/",
+    "gate": "name mismatch — \"El Campero: Where to Eat\" vs result name \"Restaurante El Campero Madrid\""
+   },
+   {
+    "id": "ChIJBXUn6DUvQg0ReaoCzDB5Bvw",
+    "name": "Asador El Campero",
+    "address": "Tr.ª Virgen de la Roca, 59, Cdad. Lineal, 28027 Madrid, Spain",
+    "rating": 4.3,
+    "userRatingsTotal": 78,
+    "priceLevel": 1,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=18160335797906221689&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 40.4356861,
+    "lng": -3.6580625,
+    "openingHours": [
+     "Monday: 9:00 AM – 4:00 PM",
+     "Tuesday: 9:00 AM – 4:00 PM",
+     "Wednesday: 9:00 AM – 4:00 PM",
+     "Thursday: 9:00 AM – 4:00 PM",
+     "Friday: 9:00 AM – 4:00 PM",
+     "Saturday: Closed",
+     "Sunday: 9:00 AM – 4:00 PM"
+    ],
+    "primaryType": "chicken_restaurant",
+    "types": [
+     "chicken_restaurant",
+     "meal_takeaway",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+34 914 03 94 41",
+    "gate": "name mismatch — \"El Campero: Where to Eat\" vs result name \"Asador El Campero\""
+   },
+   {
+    "id": "ChIJK7WaryMtQg0RXJONNH6fQn8",
+    "name": "El Campero. Restaurante & Take away",
+    "address": "Pl. de Concha Espina, 4, 28702 San Sebastián de los Reyes, Madrid, Spain",
+    "rating": 4.3,
+    "userRatingsTotal": 1019,
+    "priceLevel": 1,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=9170067155676140380&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 40.561091499999996,
+    "lng": -3.6146735,
+    "openingHours": [
+     "Monday: 9:00 AM – 1:00 AM",
+     "Tuesday: 9:00 AM – 1:00 AM",
+     "Wednesday: 8:00 PM – 1:00 AM",
+     "Thursday: 9:00 AM – 1:00 AM",
+     "Friday: 9:00 AM – 1:00 AM",
+     "Saturday: 9:00 AM – 1:00 AM",
+     "Sunday: 10:00 AM – 1:00 AM"
+    ],
+    "primaryType": "restaurant",
+    "types": [
+     "restaurant",
+     "barbecue_restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+34 919 48 65 20",
+    "website": "http://www.laparrilladelcampero.com/",
+    "gate": "name mismatch — \"El Campero: Where to Eat\" vs result name \"El Campero. Restaurante & Take away\""
+   }
+  ]
+ },
+ "madrid-mache": {
+  "at": "2026-12-28",
+  "query": "Maché Madrid",
+  "results": [
+   {
+    "id": "ChIJr_AKJ5gnQg0R_4bU_puxw7c",
+    "name": "Restaurante Maché",
+    "address": "C. de Atocha, 83, Centro, 28012 Madrid, Spain",
+    "rating": 4.5,
+    "userRatingsTotal": 151,
+    "priceLevel": 3,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=13241622612952778495&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 40.4119597,
+    "lng": -3.6974657,
+    "openingHours": [
+     "Monday: 11:00 AM – 11:00 PM",
+     "Tuesday: 11:00 AM – 11:00 PM",
+     "Wednesday: 11:00 AM – 11:00 PM",
+     "Thursday: 11:00 AM – 11:00 PM",
+     "Friday: 11:00 AM – 11:00 PM",
+     "Saturday: 11:00 AM – 11:00 PM",
+     "Sunday: 11:00 AM – 11:00 PM"
+    ],
+    "primaryType": "restaurant",
+    "types": [
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+34 680 25 63 06",
+    "website": "https://www.melia.com/es/hoteles/espana/madrid/casa-de-las-artes-melia-collection/restaurantes",
+    "gate": "ok"
+   }
+  ]
+ },
+ "madrid-osa": {
+  "at": "2026-12-28",
+  "query": "OSA: Where to Eat Madrid",
+  "results": [
+   {
+    "id": "ChIJb8yyUbMpQg0RLtHW6aW7vR0",
+    "name": "OSA",
+    "address": "C. de la Ribera del Manzanares, 123, Moncloa - Aravaca, 28008 Madrid, Spain",
+    "rating": 4.7,
+    "userRatingsTotal": 273,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=2143075318965391662&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 40.428843,
+    "lng": -3.7328183000000004,
+    "openingHours": [
+     "Monday: 8:00 AM – 5:00 PM",
+     "Tuesday: 8:00 AM – 12:30 AM",
+     "Wednesday: 8:00 AM – 12:30 AM",
+     "Thursday: 8:00 AM – 8:00 PM",
+     "Friday: 8:00 AM – 12:30 AM",
+     "Saturday: 9:00 AM – 12:30 AM",
+     "Sunday: Closed"
+    ],
+    "primaryType": "fine_dining_restaurant",
+    "types": [
+     "fine_dining_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+34 670 83 55 07",
+    "website": "https://osarestaurante.com/",
+    "gate": "ok"
+   },
+   {
+    "id": "ChIJL12izKMpQg0RkK_Q3YWAWe4",
+    "name": "La Osa Handmade Burgers",
+    "address": "C. de Ferraz, 43, Moncloa - Aravaca, 28008 Madrid, Spain",
+    "rating": 4.7,
+    "userRatingsTotal": 159,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=17174899966394544016&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 40.4289292,
+    "lng": -3.7202170999999997,
+    "openingHours": [
+     "Monday: 12:30 PM – 12:00 AM",
+     "Tuesday: 12:30 PM – 12:00 AM",
+     "Wednesday: 12:30 PM – 12:00 AM",
+     "Thursday: 12:30 PM – 12:00 AM",
+     "Friday: 12:30 PM – 12:00 AM",
+     "Saturday: 12:30 PM – 12:00 AM",
+     "Sunday: 12:30 PM – 12:00 AM"
+    ],
+    "primaryType": "hamburger_restaurant",
+    "types": [
+     "hamburger_restaurant",
+     "american_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+34 650 89 67 64",
+    "website": "https://laosahandmadeburgers.com/",
+    "gate": "name mismatch — \"OSA: Where to Eat\" vs result name \"La Osa Handmade Burgers\""
+   }
+  ]
+ },
+ "makati-kariton-x-sabi-sounds": {
+  "at": "2026-12-28",
+  "query": "Kariton x Sabi Sounds Makati",
+  "results": [
+   {
+    "id": "ChIJ1zdCEJDJlzMR8G8pSsqPI-o",
+    "name": "Kariton x Sabi Sounds Salcedo",
+    "address": "Tiffany Place, Salcedo Village, 156 L.P. Leviste Street, SALCEDO, Makati City, 1227 Metro Manila, Philippines",
+    "rating": 4,
+    "userRatingsTotal": 171,
+    "priceLevel": 1,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=16871486728050405360&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 14.560001300000001,
+    "lng": 121.02493899999999,
+    "openingHours": [
+     "Monday: 11:00 AM – 11:00 PM",
+     "Tuesday: 11:00 AM – 11:00 PM",
+     "Wednesday: 11:00 AM – 11:00 PM",
+     "Thursday: 11:00 AM – 11:00 PM",
+     "Friday: 11:00 AM – 1:30 AM",
+     "Saturday: 9:00 AM – 1:30 AM",
+     "Sunday: 9:00 AM – 11:00 PM"
+    ],
+    "primaryType": "cafe",
+    "types": [
+     "cafe",
+     "lounge_bar",
+     "bar",
+     "store",
+     "night_club",
+     "point_of_interest",
+     "food",
+     "establishment"
+    ],
+    "phone": "+63 956 075 0224",
+    "website": "https://sabisounds.co/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "mexico-city-bar-nino": {
+  "at": "2026-12-28",
+  "query": "Bar Nino Mexico City",
+  "results": [
+   {
+    "id": "ChIJhTK6MQD_0YURElYGtwM3apw",
+    "name": "Bar nino",
+    "address": "Sinaloa 252, Roma Nte., Cuauhtémoc, 06700 Ciudad de México, CDMX, Mexico",
+    "rating": 4.3,
+    "userRatingsTotal": 141,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=11270881506543162898&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 19.4188497,
+    "lng": -99.17538830000001,
+    "openingHours": [
+     "Monday: 1:00 – 10:30 PM",
+     "Tuesday: 1:00 – 10:30 PM",
+     "Wednesday: 1:00 – 10:30 PM",
+     "Thursday: 1:00 – 10:30 PM",
+     "Friday: 1:00 – 10:30 PM",
+     "Saturday: 1:00 – 10:30 PM",
+     "Sunday: 1:00 – 8:30 PM"
+    ],
+    "primaryType": "restaurant",
+    "types": [
+     "restaurant",
+     "point_of_interest",
+     "food",
+     "establishment"
+    ],
+    "phone": "+52 55 9246 2652",
+    "website": "http://bar-nino.com/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "mexico-city-bartola": {
+  "at": "2026-12-28",
+  "query": "Bartola Mexico City",
+  "results": [
+   {
+    "id": "ChIJnW1tAwD_0YURtJJi-oDoi2Y",
+    "name": "Bartola",
+    "address": "Tabasco 189, Roma Nte., Cuauhtémoc, 06700 Ciudad de México, CDMX, Mexico",
+    "rating": 4.4,
+    "userRatingsTotal": 1079,
+    "priceLevel": 3,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=7389255254285652660&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 19.4189161,
+    "lng": -99.1614889,
+    "openingHours": [
+     "Monday: 12:00 PM – 12:00 AM",
+     "Tuesday: 12:00 PM – 12:00 AM",
+     "Wednesday: 12:00 PM – 12:00 AM",
+     "Thursday: 12:00 PM – 12:00 AM",
+     "Friday: 9:00 AM – 12:00 AM",
+     "Saturday: 9:00 AM – 12:00 AM",
+     "Sunday: 9:00 AM – 10:00 PM"
+    ],
+    "primaryType": "italian_restaurant",
+    "types": [
+     "italian_restaurant",
+     "european_restaurant",
+     "restaurant",
+     "point_of_interest",
+     "food",
+     "establishment"
+    ],
+    "phone": "+52 56 2600 0933",
+    "website": "https://www.instagram.com/bartola.cdmx?igsh=MXgyOW1zcHltYmJwdg==",
+    "gate": "ok"
+   },
+   {
+    "id": "ChIJe8Jn7iEB0oURopDFZFutG3E",
+    "name": "BARTOLA STEAK & GRILL POLANCO",
+    "address": "C. Arquímedes 31, Polanco, Polanco V Secc, Miguel Hidalgo, 11560 Ciudad de México, CDMX, Mexico",
+    "rating": 4.3,
+    "userRatingsTotal": 67,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=8150298558701342882&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 19.4295516,
+    "lng": -99.1912916,
+    "openingHours": [
+     "Monday: 1:00 PM – 5:00 AM",
+     "Tuesday: 1:00 PM – 5:00 AM",
+     "Wednesday: 1:00 PM – 5:00 AM",
+     "Thursday: 1:00 PM – 5:00 AM",
+     "Friday: 1:00 PM – 5:00 AM",
+     "Saturday: Closed",
+     "Sunday: Closed"
+    ],
+    "primaryType": "steak_house",
+    "types": [
+     "steak_house",
+     "restaurant",
+     "point_of_interest",
+     "food",
+     "establishment"
+    ],
+    "phone": "+52 55 3557 8957",
+    "website": "https://bartola.mx/",
+    "gate": "ok"
+   },
+   {
+    "id": "ChIJlVZ5QwL_0YUR5IDPmkboNHw",
+    "name": "BARTOLA STEAK & GRILL REFORMA",
+    "address": "C. Río Elba 10, Cuauhtémoc, 06500 Ciudad de México, CDMX, Mexico",
+    "rating": 4.2,
+    "userRatingsTotal": 62,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=8950033749434663140&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 19.4262326,
+    "lng": -99.1753815,
+    "openingHours": [
+     "Monday: 1:00 PM – 3:00 AM",
+     "Tuesday: 1:00 PM – 3:00 AM",
+     "Wednesday: 1:00 PM – 3:00 AM",
+     "Thursday: 1:00 PM – 3:00 AM",
+     "Friday: 1:00 PM – 3:00 AM",
+     "Saturday: Closed",
+     "Sunday: Closed"
+    ],
+    "primaryType": "restaurant",
+    "types": [
+     "restaurant",
+     "point_of_interest",
+     "food",
+     "establishment"
+    ],
+    "phone": "+52 55 7451 4515",
+    "gate": "ok"
+   }
+  ]
+ },
+ "milan-procaccini": {
+  "at": "2026-12-28",
+  "query": "Procaccini: Where to Eat Milan",
+  "results": [
+   {
+    "id": "ChIJ-wcYPsPBhkcR-HLMSUocJdI",
+    "name": "Ristorante Procaccini Milano",
+    "address": "Via Giulio Cesare Procaccini, 33, 20154 Milano MI, Italy",
+    "rating": 4.4,
+    "userRatingsTotal": 251,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=15142540427494454008&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 45.4833607,
+    "lng": 9.1703839,
+    "openingHours": [
+     "Monday: 12:30 – 3:00 PM, 7:30 – 11:00 PM",
+     "Tuesday: 12:30 – 3:00 PM, 7:30 – 11:00 PM",
+     "Wednesday: 12:30 – 3:00 PM, 7:30 – 11:00 PM",
+     "Thursday: 12:30 – 3:00 PM, 7:30 – 11:00 PM",
+     "Friday: 12:30 – 3:00 PM, 7:30 – 11:00 PM",
+     "Saturday: 7:30 – 11:00 PM",
+     "Sunday: 7:30 – 11:00 PM"
+    ],
+    "primaryType": "italian_restaurant",
+    "types": [
+     "italian_restaurant",
+     "fine_dining_restaurant",
+     "european_restaurant",
+     "restaurant",
+     "point_of_interest",
+     "food",
+     "establishment"
+    ],
+    "phone": "+39 02 7709 1277",
+    "website": "https://procaccini.com/",
+    "gate": "name mismatch — \"Procaccini: Where to Eat\" vs result name \"Ristorante Procaccini Milano\""
+   },
+   {
+    "id": "ChIJMeqXrMXBhkcRmVRg4AF1ccI",
+    "name": "Mama Eat - Gluten-free Restaurant & Pizzeria",
+    "address": "Via Giulio Cesare Procaccini, 32, 20154 Milano MI, Italy",
+    "rating": 4.3,
+    "userRatingsTotal": 3668,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=14011108566646150297&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 45.4834797,
+    "lng": 9.1701268,
+    "openingHours": [
+     "Monday: 11:00 AM – 12:00 AM",
+     "Tuesday: 11:00 AM – 12:00 AM",
+     "Wednesday: 11:00 AM – 12:00 AM",
+     "Thursday: 11:00 AM – 12:00 AM",
+     "Friday: 11:00 AM – 12:00 AM",
+     "Saturday: 11:00 AM – 12:00 AM",
+     "Sunday: 11:00 AM – 12:00 AM"
+    ],
+    "primaryType": "italian_restaurant",
+    "types": [
+     "italian_restaurant",
+     "pizza_restaurant",
+     "european_restaurant",
+     "restaurant",
+     "point_of_interest",
+     "food",
+     "establishment"
+    ],
+    "phone": "+39 02 2416 8335",
+    "website": "http://www.mamaeat.com/",
+    "gate": "name mismatch — \"Procaccini: Where to Eat\" vs result name \"Mama Eat - Gluten-free Restaurant & Pizzeria\""
+   },
+   {
+    "id": "ChIJoRRrBjzBhkcR1iR-apZGLDU",
+    "name": "Trattoria Il Quadrifoglio",
+    "address": "Via Giulio Cesare Procaccini, 21, 20154 Milano MI, Italy",
+    "rating": 4.6,
+    "userRatingsTotal": 630,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=3831514994831140054&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 45.4835437,
+    "lng": 9.172454799999999,
+    "openingHours": [
+     "Monday: 12:00 – 3:00 PM, 7:00 – 11:00 PM",
+     "Tuesday: Closed",
+     "Wednesday: 12:00 – 3:00 PM, 7:00 – 11:30 PM",
+     "Thursday: 12:00 – 3:00 PM, 7:00 – 11:00 PM",
+     "Friday: 12:00 – 3:00 PM, 7:00 – 11:00 PM",
+     "Saturday: 12:00 – 3:00 PM, 7:00 – 11:00 PM",
+     "Sunday: 12:00 – 3:00 PM, 7:00 – 11:00 PM"
+    ],
+    "primaryType": "italian_restaurant",
+    "types": [
+     "italian_restaurant",
+     "european_restaurant",
+     "restaurant",
+     "point_of_interest",
+     "food",
+     "establishment"
+    ],
+    "phone": "+39 02 341758",
+    "website": "https://trattoriailquadrifoglio.base44.app/Home",
+    "gate": "name mismatch — \"Procaccini: Where to Eat\" vs result name \"Trattoria Il Quadrifoglio\""
+   }
+  ]
+ },
+ "mumbai-ammakai": {
+  "at": "2026-12-28",
+  "query": "Ammakai Mumbai",
+  "results": [
+   {
+    "id": "ChIJ_yAXVLHJ5zsRFB1UuQxmeP8",
+    "name": "Bastian Ammakai",
+    "address": "Kamal Building, B/1, Link Rd, Khar, Bandra West, Mumbai, Maharashtra 400050, India",
+    "rating": 3.8,
+    "userRatingsTotal": 243,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=18408575681711840532&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 19.0633767,
+    "lng": 72.83508189999999,
+    "openingHours": [
+     "Monday: 9:00 AM – 1:00 AM",
+     "Tuesday: 9:00 AM – 1:00 AM",
+     "Wednesday: 9:00 AM – 1:00 AM",
+     "Thursday: 9:00 AM – 1:00 AM",
+     "Friday: 9:00 AM – 1:00 AM",
+     "Saturday: 9:00 AM – 1:00 AM",
+     "Sunday: 9:00 AM – 1:00 AM"
+    ],
+    "primaryType": "indian_restaurant",
+    "types": [
+     "south_indian_restaurant",
+     "indian_restaurant",
+     "restaurant",
+     "point_of_interest",
+     "food",
+     "establishment"
+    ],
+    "phone": "+91 70450 83714",
+    "website": "https://www.bastianhospitality.com/ammakai",
+    "gate": "ok"
+   }
+  ]
+ },
+ "mumbai-flint": {
+  "at": "2026-12-28",
+  "query": "Flint Mumbai",
+  "results": [
+   {
+    "id": "ChIJI1OjUNnR5zsRw2LD_K912v0",
+    "name": "Flint",
+    "address": "Ground Floor, No. 2, Gate, NCPA Marg, Nariman Point, Mumbai, Maharashtra 400021, India",
+    "rating": 4.3,
+    "userRatingsTotal": 81,
+    "priceLevel": 4,
+    "businessStatus": "CLOSED_TEMPORARILY",
+    "googleMapsUrl": "https://maps.google.com/?cid=18292062235239080643&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 18.925639999999998,
+    "lng": 72.81933599999999,
+    "primaryType": "european_restaurant",
+    "types": [
+     "breakfast_restaurant",
+     "bar_and_grill",
+     "bar",
+     "european_restaurant",
+     "restaurant",
+     "point_of_interest",
+     "food",
+     "establishment"
+    ],
+    "phone": "+91 88288 68555",
+    "website": "https://stores.abnah.in/flint/best-cafe-and-restaurant-in-mumbai",
+    "gate": "closed (businessStatus=CLOSED_TEMPORARILY)"
+   }
+  ]
+ },
+ "mumbai-mokai": {
+  "at": "2026-12-28",
+  "query": "Mokai Mumbai",
+  "results": [
+   {
+    "id": "ChIJd-G2HwDJ5zsRTrJrA_ESL6U",
+    "name": "Mokai Cafe Pali Hill",
+    "address": "600 hill crest Building Ground floor Ambedkar Rd, Pali Mala Rd, near Arvind store, Bandra West, Mumbai, Maharashtra 400050, India",
+    "rating": 4.3,
+    "userRatingsTotal": 2031,
+    "priceLevel": 3,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=11902753166517318222&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 19.0633484,
+    "lng": 72.8295262,
+    "openingHours": [
+     "Monday: 8:00 AM – 11:30 PM",
+     "Tuesday: 8:00 AM – 11:30 PM",
+     "Wednesday: 8:00 AM – 11:30 PM",
+     "Thursday: 8:00 AM – 11:30 PM",
+     "Friday: 8:00 AM – 11:30 PM",
+     "Saturday: 8:00 AM – 11:30 PM",
+     "Sunday: 8:00 AM – 11:30 PM"
+    ],
+    "primaryType": "cafe",
+    "types": [
+     "cafe",
+     "asian_restaurant",
+     "coffee_shop",
+     "food_store",
+     "restaurant",
+     "store",
+     "point_of_interest",
+     "food",
+     "establishment"
+    ],
+    "phone": "+91 98209 83607",
+    "gate": "ok"
+   }
+  ]
+ },
+ "new-york-lei": {
+  "at": "2026-12-28",
+  "query": "Lei New York",
+  "results": [
+   {
+    "id": "ChIJX97UMwBbwokRIFRlD1YzSRc",
+    "name": "Lei",
+    "address": "15-17 Doyers St, New York, NY 10013, USA",
+    "rating": 4.6,
+    "userRatingsTotal": 193,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=1677928780890723360&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 40.714594999999996,
+    "lng": -73.998267,
+    "openingHours": [
+     "Monday: 5:00 PM – 12:00 AM",
+     "Tuesday: 5:00 PM – 12:00 AM",
+     "Wednesday: 5:00 PM – 12:00 AM",
+     "Thursday: 5:00 PM – 12:00 AM",
+     "Friday: 5:00 PM – 12:00 AM",
+     "Saturday: 5:00 PM – 12:00 AM",
+     "Sunday: 5:00 PM – 12:00 AM"
+    ],
+    "primaryType": "wine_bar",
+    "types": [
+     "wine_bar",
+     "bar",
+     "point_of_interest",
+     "food",
+     "establishment"
+    ],
+    "website": "https://www.leiwine.nyc/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "osaka-bible-club-osaka": {
+  "at": "2026-12-28",
+  "query": "Bible Club Osaka",
+  "results": [
+   {
+    "id": "ChIJdUv-akbnAGARPLxjxHYxbB8",
+    "name": "Bible Club Osaka",
+    "address": "Japan, 〒542-0085 Osaka, Chuo Ward, Shinsaibashisuji, 2-chōme−1−１１ Benyondcool bldg B1F",
+    "rating": 4.6,
+    "userRatingsTotal": 800,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=2264239098831289404&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 34.6711563,
+    "lng": 135.5020254,
+    "openingHours": [
+     "Monday: 6:00 PM – 1:00 AM",
+     "Tuesday: 6:00 PM – 1:00 AM",
+     "Wednesday: 6:00 PM – 1:00 AM",
+     "Thursday: 6:00 PM – 1:00 AM",
+     "Friday: 6:00 PM – 1:00 AM",
+     "Saturday: 6:00 PM – 1:00 AM",
+     "Sunday: 6:00 PM – 1:00 AM"
+    ],
+    "primaryType": "bar",
+    "types": [
+     "bar",
+     "cocktail_bar",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+81 6-4708-1238",
+    "website": "https://bibleclubosaka.jp/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "paris-hando-champs-elysees": {
+  "at": "2026-12-28",
+  "query": "Hando Champs-Élysées Paris",
+  "results": [
+   {
+    "id": "ChIJDxzO6k5v5kcRkDMZxh4sKlk",
+    "name": "Hando Champs-Elysées",
+    "address": "63 Rue Pierre Charron, 75008 Paris, France",
+    "rating": 4.7,
+    "userRatingsTotal": 310,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=6424996329081615248&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 48.8699702,
+    "lng": 2.303867,
+    "openingHours": [
+     "Monday: 12:00 – 5:15 PM, 7:00 – 10:30 PM",
+     "Tuesday: 12:00 – 5:15 PM, 7:00 – 10:30 PM",
+     "Wednesday: 12:00 – 5:15 PM, 7:00 – 10:30 PM",
+     "Thursday: 12:00 – 5:15 PM, 7:00 – 11:00 PM",
+     "Friday: 12:00 – 5:15 PM, 7:00 – 10:30 PM",
+     "Saturday: 12:30 – 5:15 PM, 7:00 – 11:00 PM",
+     "Sunday: 12:30 – 5:15 PM, 7:00 – 10:30 PM"
+    ],
+    "primaryType": "japanese_restaurant",
+    "types": [
+     "japanese_restaurant",
+     "restaurant",
+     "point_of_interest",
+     "food",
+     "establishment"
+    ],
+    "phone": "+33 1 43 59 78 78",
+    "website": "http://www.hando-paris.fr/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "phnom-penh-iza-rosewood-phnom-penh": {
+  "at": "2026-12-28",
+  "query": "Iza (Rosewood Phnom Penh): Where to Eat Phnom Penh",
+  "results": [
+   {
+    "id": "ChIJL37DpkNRCTERa_QyqMXyX_I",
+    "name": "Iza Japanese Restaurant",
+    "address": "Preah Monivong Boulevard, Vattanac Capital Tower, 66 Level 37, Phnom Penh 12202, Cambodia",
+    "rating": 4.4,
+    "userRatingsTotal": 309,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=17464944810710463595&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 11.5736191,
+    "lng": 104.9184056,
+    "openingHours": [
+     "Monday: 11:00 AM – 10:30 PM",
+     "Tuesday: 11:00 AM – 10:30 PM",
+     "Wednesday: 11:00 AM – 10:30 PM",
+     "Thursday: 11:00 AM – 10:30 PM",
+     "Friday: 11:00 AM – 10:30 PM",
+     "Saturday: 11:00 AM – 10:30 PM",
+     "Sunday: 11:00 AM – 10:30 PM"
+    ],
+    "primaryType": "japanese_restaurant",
+    "types": [
+     "japanese_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+855 23 936 860",
+    "website": "https://www.rosewoodhotels.com/en/phnom-penh/dining/iza",
+    "gate": "name mismatch — \"Iza (Rosewood Phnom Penh): Where to Eat\" vs result name \"Iza Japanese Restaurant\""
+   },
+   {
+    "id": "ChIJ5TIJZ0NRCTERuEOUkzBlfsE",
+    "name": "Rosewood Phnom Penh",
+    "address": "Monivong Boulevard, Vattanac Capital Tower, 66, Phnom Penh 12021, Cambodia",
+    "rating": 4.7,
+    "userRatingsTotal": 1367,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=13942692755694437304&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 11.5735371,
+    "lng": 104.9193122,
+    "openingHours": [
+     "Monday: Open 24 hours",
+     "Tuesday: Open 24 hours",
+     "Wednesday: Open 24 hours",
+     "Thursday: Open 24 hours",
+     "Friday: Open 24 hours",
+     "Saturday: Open 24 hours",
+     "Sunday: Open 24 hours"
+    ],
+    "primaryType": "hotel",
+    "types": [
+     "hotel",
+     "wedding_venue",
+     "lodging",
+     "event_venue",
+     "service",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+855 23 936 888",
+    "website": "https://www.rosewoodhotels.com/en/phnom-penh",
+    "gate": "ok"
+   },
+   {
+    "id": "ChIJOTvBzi9RCTERCjNclIeDq-A",
+    "name": "AURA - Phnom Penh",
+    "address": "2nd Floor, Street 29, Street 308, Phnom Penh 12301, Cambodia",
+    "rating": 4.7,
+    "userRatingsTotal": 1012,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=16189177903846273802&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 11.553178899999999,
+    "lng": 104.9297411,
+    "openingHours": [
+     "Monday: 11:30 AM – 1:00 AM",
+     "Tuesday: 11:30 AM – 1:00 AM",
+     "Wednesday: 11:30 AM – 1:00 AM",
+     "Thursday: 11:30 AM – 1:00 AM",
+     "Friday: 11:30 AM – 1:00 AM",
+     "Saturday: 11:30 AM – 1:00 AM",
+     "Sunday: 11:30 AM – 1:00 AM"
+    ],
+    "primaryType": "restaurant",
+    "types": [
+     "restaurant",
+     "lounge_bar",
+     "cocktail_bar",
+     "bar",
+     "night_club",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+855 92 663 389",
+    "website": "https://www.auracambodia.asia/?utm_source=google&utm_medium=organic&utm_campaign=gbp&utm_content=website",
+    "gate": "name mismatch — \"Iza (Rosewood Phnom Penh): Where to Eat\" vs result name \"AURA - Phnom Penh\""
+   }
+  ]
+ },
+ "phnom-penh-sombok-restaurant": {
+  "at": "2026-12-28",
+  "query": "Sombok Restaurant: Where to Eat Phnom Penh",
+  "results": [
+   {
+    "id": "ChIJ05LCRgxRCTER-PYadT4eKCA",
+    "name": "Sombok Restaurant",
+    "address": "No. 1, Street 154, Preah Sisowath Quay Phnom Penh, Phnom Penh 12200, Cambodia",
+    "rating": 4.5,
+    "userRatingsTotal": 341,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=2317135261883627256&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 11.569023399999999,
+    "lng": 104.9302779,
+    "openingHours": [
+     "Monday: 6:30 AM – 10:30 PM",
+     "Tuesday: 6:30 AM – 10:30 PM",
+     "Wednesday: 6:30 AM – 10:30 PM",
+     "Thursday: 6:30 AM – 10:30 PM",
+     "Friday: 6:30 AM – 10:30 PM",
+     "Saturday: 6:30 AM – 10:30 PM",
+     "Sunday: 6:30 AM – 10:30 PM"
+    ],
+    "primaryType": "restaurant",
+    "types": [
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+855 93 575 157",
+    "website": "https://sombok.asia/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "phnom-penh-sora-sky-bar": {
+  "at": "2026-12-28",
+  "query": "Sora Sky Bar Phnom Penh",
+  "results": [
+   {
+    "id": "ChIJzadboUNRCTERDhj1kx5tY2Q",
+    "name": "Sora",
+    "address": "ផ្លូវឡើងជំហៀង, Vattanac Capital Tower, 66 Level 37, Phnom Penh 12202, Cambodia",
+    "rating": 4.6,
+    "userRatingsTotal": 758,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=7233745404585908238&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 11.573427599999999,
+    "lng": 104.91849479999999,
+    "openingHours": [
+     "Monday: 5:00 PM – 12:00 AM",
+     "Tuesday: 5:00 PM – 12:00 AM",
+     "Wednesday: 5:00 PM – 12:00 AM",
+     "Thursday: 5:00 PM – 12:00 AM",
+     "Friday: 5:00 PM – 12:00 AM",
+     "Saturday: 5:00 PM – 12:00 AM",
+     "Sunday: 5:00 PM – 12:00 AM"
+    ],
+    "primaryType": "bar",
+    "types": [
+     "bar",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+855 23 936 860",
+    "website": "https://www.rosewoodhotels.com/en/phnom-penh/dining/sora",
+    "gate": "ok"
+   }
+  ]
+ },
+ "samarkand-emirhan": {
+  "at": "2026-12-28",
+  "query": "EMIRHAN: Where to Eat Samarkand",
+  "results": [
+   {
+    "id": "ChIJm2fuHpcZTT8R7Q-1OzGXdvc",
+    "name": "Emirhan Restaurant",
+    "address": "Махмуджанова 1/18 Самарканд Сиябский, 140100, Samarkand, Samarqand Region, Uzbekistan",
+    "rating": 4.7,
+    "userRatingsTotal": 6537,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=17831606012330971117&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 39.6561796,
+    "lng": 66.9746706,
+    "openingHours": [
+     "Monday: 11:00 AM – 11:00 PM",
+     "Tuesday: 11:00 AM – 11:00 PM",
+     "Wednesday: 11:00 AM – 11:00 PM",
+     "Thursday: 11:00 AM – 11:00 PM",
+     "Friday: 11:00 AM – 11:00 PM",
+     "Saturday: 11:00 AM – 11:00 PM",
+     "Sunday: 11:00 AM – 11:00 PM"
+    ],
+    "primaryType": "restaurant",
+    "types": [
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+998 88 891 60 00",
+    "website": "https://instagram.com/emirhan.restaurant",
+    "gate": "ok"
+   }
+  ]
+ },
+ "san-francisco-the-happy-crane": {
+  "at": "2026-12-28",
+  "query": "The Happy Crane San Francisco",
+  "results": [
+   {
+    "id": "ChIJtxEtPwCBhYARjixit0xj2Ws",
+    "name": "The Happy Crane",
+    "address": "451 Gough St, San Francisco, CA 94102, USA",
+    "rating": 4.4,
+    "userRatingsTotal": 189,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=7771351813149830286&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 37.7774909,
+    "lng": -122.42330030000001,
+    "openingHours": [
+     "Monday: Closed",
+     "Tuesday: 5:00 – 9:00 PM",
+     "Wednesday: 5:00 – 9:00 PM",
+     "Thursday: 5:00 – 9:00 PM",
+     "Friday: 5:00 – 9:00 PM",
+     "Saturday: 5:00 – 9:00 PM",
+     "Sunday: Closed"
+    ],
+    "primaryType": "chinese_restaurant",
+    "types": [
+     "chinese_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+1 415-610-1823",
+    "website": "https://thehappycranesf.com/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "seoul-chipotle-gangnam": {
+  "at": "2026-12-28",
+  "query": "Chipotle Gangnam Seoul",
+  "results": [
+   {
+    "id": "ChIJxy2DKwChfDUR3_pO9aLOM14",
+    "name": "Chipotle Gangnam",
+    "address": "423 Gangnam-daero, Seocho District, Seoul, South Korea",
+    "rating": 4.1,
+    "userRatingsTotal": 59,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=6787996262673087199&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 37.5002511,
+    "lng": 127.0258605,
+    "openingHours": [
+     "Monday: 10:30 AM – 10:00 PM",
+     "Tuesday: 10:30 AM – 10:00 PM",
+     "Wednesday: 10:30 AM – 10:00 PM",
+     "Thursday: 10:30 AM – 10:00 PM",
+     "Friday: 10:30 AM – 10:00 PM",
+     "Saturday: 10:30 AM – 10:00 PM",
+     "Sunday: 10:30 AM – 10:00 PM"
+    ],
+    "primaryType": "burrito_restaurant",
+    "types": [
+     "burrito_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+82 2-3478-5009",
+    "website": "https://chipotle.kr/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "seoul-hakusi": {
+  "at": "2026-12-28",
+  "query": "Hakusi Seoul",
+  "results": [
+   {
+    "id": "ChIJ4xjGiACjfDURRscCvhwkQtw",
+    "name": "Hakusi",
+    "address": "6 Dokseodang-ro 29-gil, Yongsan District, Seoul, South Korea",
+    "rating": 4.2,
+    "userRatingsTotal": 35,
+    "priceLevel": 4,
+    "businessStatus": "CLOSED_PERMANENTLY",
+    "googleMapsUrl": "https://maps.google.com/?cid=15871287742672586566&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 37.536670699999995,
+    "lng": 127.0115718,
+    "primaryType": "japanese_restaurant",
+    "types": [
+     "japanese_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+82 2-792-0811",
+    "gate": "closed (businessStatus=CLOSED_PERMANENTLY)"
+   }
+  ]
+ },
+ "seoul-nudake-tea-house-seongsu": {
+  "at": "2026-12-28",
+  "query": "NUDAKE Tea House (Seongsu) Seoul",
+  "results": [
+   {
+    "id": "ChIJ7z3R-OalfDURRMjtwAF3rdA",
+    "name": "Nudake Teahouse",
+    "address": "South Korea, Seoul, Seongdong-gu, Ttukseom-ro, 433 5층",
+    "rating": 4.7,
+    "userRatingsTotal": 52,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=15036805580275435588&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 37.5381263,
+    "lng": 127.05889780000001,
+    "openingHours": [
+     "Monday: 11:00 AM – 9:00 PM",
+     "Tuesday: 11:00 AM – 9:00 PM",
+     "Wednesday: 11:00 AM – 9:00 PM",
+     "Thursday: 11:00 AM – 9:00 PM",
+     "Friday: 11:00 AM – 9:00 PM",
+     "Saturday: 11:00 AM – 9:00 PM",
+     "Sunday: 11:00 AM – 9:00 PM"
+    ],
+    "primaryType": "tea_house",
+    "types": [
+     "tea_house",
+     "cafe",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+82 70-5147-0772",
+    "gate": "ok"
+   },
+   {
+    "id": "ChIJt-JkdyGjfDURK0w6QkIxal4",
+    "name": "NUDAKE Haus Dosan",
+    "address": "50 Apgujeong-ro 46-gil, Gangnam District, Seoul, South Korea",
+    "rating": 4.3,
+    "userRatingsTotal": 738,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=6803304347745274923&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 37.5254165,
+    "lng": 127.0356387,
+    "openingHours": [
+     "Monday: 11:00 AM – 9:00 PM",
+     "Tuesday: 11:00 AM – 9:00 PM",
+     "Wednesday: 11:00 AM – 9:00 PM",
+     "Thursday: 11:00 AM – 9:00 PM",
+     "Friday: 11:00 AM – 9:00 PM",
+     "Saturday: 11:00 AM – 9:00 PM",
+     "Sunday: 11:00 AM – 9:00 PM"
+    ],
+    "primaryType": "coffee_shop",
+    "types": [
+     "coffee_shop",
+     "bakery",
+     "food_store",
+     "cafe",
+     "store",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+82 70-4128-2125",
+    "website": "https://www.instagram.com/nu_dake/?hl=ru",
+    "gate": "name mismatch — \"NUDAKE Tea House (Seongsu)\" vs result name \"NUDAKE Haus Dosan\""
+   }
+  ]
+ },
+ "shanghai-atelier-kau-lou-opia": {
+  "at": "2026-12-28",
+  "query": "Atelier Kau Lou & Opia Shanghai",
+  "results": [
+   {
+    "id": "ChIJR8pziwpwsjURATf5H_7vnw4",
+    "name": "Speak Low",
+    "address": "579 Fu Xing Zhong Lu, Huang Pu Qu, Shang Hai Shi, China, 200041",
+    "rating": 4.5,
+    "userRatingsTotal": 186,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=1053824712565143297&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 31.214838999999998,
+    "lng": 121.465899,
+    "primaryType": "restaurant",
+    "types": [
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "gate": "name mismatch — \"Atelier Kau Lou & Opia\" vs result name \"Speak Low\""
+   },
+   {
+    "id": "ChIJZSpH9VlwsjUR7zaGKzQLiGE",
+    "name": "Hakkasan",
+    "address": "18 Zhong Shan Dong Yi Lu, Waitan, Huang Pu Qu, Shang Hai Shi, China, 200125",
+    "rating": 4.4,
+    "userRatingsTotal": 275,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=7027879537208080111&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 31.2383985,
+    "lng": 121.48969169999998,
+    "openingHours": [
+     "Monday: 5:00 – 11:00 PM",
+     "Tuesday: 5:00 – 11:00 PM",
+     "Wednesday: 5:00 – 11:00 PM",
+     "Thursday: 5:00 – 11:00 PM",
+     "Friday: 11:00 AM – 2:30 PM, 5:00 – 11:00 PM",
+     "Saturday: 11:00 AM – 2:30 PM, 5:00 – 11:00 PM",
+     "Sunday: 11:00 AM – 2:30 PM, 5:00 – 11:00 PM"
+    ],
+    "primaryType": "cantonese_restaurant",
+    "types": [
+     "cantonese_restaurant",
+     "chinese_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+86 21 6321 5888",
+    "website": "https://hakkasan.com/shanghai/",
+    "gate": "name mismatch — \"Atelier Kau Lou & Opia\" vs result name \"Hakkasan\""
+   },
+   {
+    "id": "ChIJEXX6dfpwsjURDtxmqc_x-AY",
+    "name": "Jade on 36",
+    "address": "33 Fu Cheng Lu, Lujiazui, Pu Dong Xin Qu, Shang Hai Shi, China, 200120",
+    "rating": 4.4,
+    "userRatingsTotal": 47,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=502417232654425102&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 31.236022,
+    "lng": 121.49966299999998,
+    "primaryType": "french_restaurant",
+    "types": [
+     "french_restaurant",
+     "european_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+86 21 6882 8888",
+    "website": "http://www.shangri-la.com/shanghai/pudongshangrila/dining/restaurants/jade-on-36/",
+    "gate": "name mismatch — \"Atelier Kau Lou & Opia\" vs result name \"Jade on 36\""
+   }
+  ]
+ },
+ "shanghai-goodbai-cafe": {
+  "at": "2026-12-28",
+  "query": "Goodbai Cafe Shanghai",
+  "results": [
+   {
+    "id": "ChIJFUKj7FFhsjURVznL1knkae0",
+    "name": "GooD Coffee Bar",
+    "address": "585V+7J4, Minhang District, Shanghai, China, 201101",
+    "rating": 4,
+    "userRatingsTotal": 7,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=17107455665330927959&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 31.158133999999997,
+    "lng": 121.344085,
+    "openingHours": [
+     "Monday: 9:00 AM – 10:00 PM",
+     "Tuesday: 9:00 AM – 10:00 PM",
+     "Wednesday: 9:00 AM – 10:00 PM",
+     "Thursday: 9:00 AM – 10:00 PM",
+     "Friday: 9:00 AM – 10:00 PM",
+     "Saturday: 9:00 AM – 10:00 PM",
+     "Sunday: 9:00 AM – 10:00 PM"
+    ],
+    "primaryType": "coffee_shop",
+    "types": [
+     "coffee_shop",
+     "food_store",
+     "cafe",
+     "store",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "gate": "name mismatch — \"Goodbai Cafe\" vs result name \"GooD Coffee Bar\""
+   },
+   {
+    "id": "ChIJO_6Xk65lsjUREp0KWvMsERo",
+    "name": "Memory Cafe Bar",
+    "address": "91 Shui Cheng Nan Lu, Chang Ning Qu, Shang Hai Shi, China, 200336",
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=1878331943289527570&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 31.198653999999994,
+    "lng": 121.392308,
+    "primaryType": "coffee_shop",
+    "types": [
+     "coffee_shop",
+     "food_store",
+     "cafe",
+     "store",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "gate": "name mismatch — \"Goodbai Cafe\" vs result name \"Memory Cafe Bar\""
+   }
+  ]
+ },
+ "shanghai-ignis-table": {
+  "at": "2026-12-28",
+  "query": "Ignis Table: Where to Eat Shanghai",
+  "results": [
+   {
+    "id": "ChIJEWgMyldwsjURudyJLJlUcT0",
+    "name": "Clavi Shanghai",
+    "address": "China, Shang Hai Shi, Huang Pu Qu, 27, Zhong Shan Dong Yi Lu, 27号8层 邮政编码: 200002",
+    "rating": 5,
+    "userRatingsTotal": 553,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=4427412925535870137&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 31.240363000000002,
+    "lng": 121.48991799999997,
+    "primaryType": "chinese_restaurant",
+    "types": [
+     "chinese_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+86 21 6333 5877",
+    "gate": "name mismatch — \"Ignis Table: Where to Eat\" vs result name \"Clavi Shanghai\""
+   },
+   {
+    "id": "ChIJvyekmVhwsjURklTPmEjsRvE",
+    "name": "Canton Table",
+    "address": "China, Shang Hai Shi, Huang Pu Qu, Waitan, 3号外滩三号5层 CN 上海市 黄浦区 中山东一路 3 邮政编码: 200002",
+    "rating": 4.2,
+    "userRatingsTotal": 42,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=17385843208055903378&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 31.23417,
+    "lng": 121.49076000000001,
+    "primaryType": "chinese_restaurant",
+    "types": [
+     "chinese_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "gate": "name mismatch — \"Ignis Table: Where to Eat\" vs result name \"Canton Table\""
+   },
+   {
+    "id": "ChIJI7hDYvb1sjUR4Lu4az_PYHs",
+    "name": "Renhe Restaurant",
+    "address": "45CP+HW5, Tao Gan Lu, Song Jiang Qu, Shang Hai Shi, China, 201602",
+    "rating": 4.4,
+    "userRatingsTotal": 71,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=8890333535726517216&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 31.1213828,
+    "lng": 121.18736209999999,
+    "openingHours": [
+     "Monday: 10:30 AM – 10:00 PM",
+     "Tuesday: 10:30 AM – 10:00 PM",
+     "Wednesday: 10:30 AM – 10:00 PM",
+     "Thursday: 10:30 AM – 10:00 PM",
+     "Friday: 10:30 AM – 10:00 PM",
+     "Saturday: 10:30 AM – 10:00 PM",
+     "Sunday: 10:30 AM – 10:00 PM"
+    ],
+    "primaryType": "chinese_restaurant",
+    "types": [
+     "chinese_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "gate": "name mismatch — \"Ignis Table: Where to Eat\" vs result name \"Renhe Restaurant\""
+   }
+  ]
+ },
+ "shanghai-the-dome": {
+  "at": "2026-12-28",
+  "query": "The Dome Shanghai",
+  "results": [
+   {
+    "id": "ChIJxblfm1MBBDQRw2QaMVcNRAw",
+    "name": "The Dome Shanghai",
+    "address": "5/f, 1 Yan An Dong Lu, Waitan, Huang Pu Qu, Shang Hai Shi, China, 200120",
+    "rating": 4.9,
+    "userRatingsTotal": 51,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=883846095008588995&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 31.23271,
+    "lng": 121.49161000000001,
+    "openingHours": [
+     "Monday: 6:00 PM – 2:00 AM",
+     "Tuesday: 6:00 PM – 2:00 AM",
+     "Wednesday: 6:00 PM – 2:00 AM",
+     "Thursday: 6:00 PM – 2:00 AM",
+     "Friday: 6:00 PM – 2:00 AM",
+     "Saturday: 6:00 PM – 2:00 AM",
+     "Sunday: 6:00 PM – 2:00 AM"
+    ],
+    "primaryType": "japanese_restaurant",
+    "types": [
+     "japanese_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+39 338 618 8499",
+    "gate": "ok"
+   }
+  ]
+ },
+ "shanghai-vice": {
+  "at": "2026-12-28",
+  "query": "VICE Shanghai",
+  "results": [
+   {
+    "id": "ChIJEWgMyldwsjURudyJLJlUcT0",
+    "name": "Clavi Shanghai",
+    "address": "China, Shang Hai Shi, Huang Pu Qu, 27, Zhong Shan Dong Yi Lu, 27号8层 邮政编码: 200002",
+    "rating": 5,
+    "userRatingsTotal": 553,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=4427412925535870137&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 31.240363000000002,
+    "lng": 121.48991799999997,
+    "primaryType": "chinese_restaurant",
+    "types": [
+     "chinese_restaurant",
+     "restaurant",
+     "point_of_interest",
+     "food",
+     "establishment"
+    ],
+    "phone": "+86 21 6333 5877",
+    "gate": "name mismatch — \"VICE\" vs result name \"Clavi Shanghai\""
+   }
+  ]
+ },
+ "siem-reap-1932-raffles-grand-hotel-d-angkor": {
+  "at": "2026-12-28",
+  "query": "1932 (Raffles Grand Hotel d'Angkor): Where to Eat Siem Reap",
+  "results": [
+   {
+    "id": "ChIJAbIJKRkXEDERdDpKOmjuwJ4",
+    "name": "1932",
+    "address": "Khum, 1 Vithei Preah Sihanouk Ave, Krong Siem Reap 17252, Cambodia",
+    "rating": 4.9,
+    "userRatingsTotal": 18,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=11439405184943012468&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 13.364424999999999,
+    "lng": 103.8598524,
+    "openingHours": [
+     "Monday: 6:30 – 10:30 PM",
+     "Tuesday: 6:30 – 10:30 PM",
+     "Wednesday: 6:30 – 10:30 PM",
+     "Thursday: 6:30 – 10:30 PM",
+     "Friday: 6:30 – 10:30 PM",
+     "Saturday: 6:30 – 10:30 PM",
+     "Sunday: 6:30 – 10:30 PM"
+    ],
+    "primaryType": "restaurant",
+    "types": [
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+855 63 963 888",
+    "website": "https://restaurants.accorhotels.com/en/restaurant-A5D9_R003-1932-siem-reap.shtml?utm_source=google+Maps&utm_medium=seo+maps&utm_campaign=seo+maps",
+    "gate": "ok"
+   },
+   {
+    "id": "ChIJM5gPIHMXEDERI-qw1t4m-24",
+    "name": "Raffles Grand Hotel d'Angkor Siem Reap",
+    "address": "Khum, 1 Vithei Preah Sihanouk Ave, Krong Siem Reap 17252, Cambodia",
+    "rating": 4.7,
+    "userRatingsTotal": 820,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=7997028301852961315&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 13.364345199999999,
+    "lng": 103.8598609,
+    "primaryType": "hotel",
+    "types": [
+     "hotel",
+     "lodging",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+855 63 963 888",
+    "website": "https://www.raffles.com/siem-reap/?goto=fiche_hotel&code_hotel=A5D9&merchantid=seo-maps-KH-A5D9&sourceid=aw-cen&utm_medium=seo%20maps&utm_source=google%20Maps&utm_campaign=seo%20maps",
+    "gate": "ok"
+   },
+   {
+    "id": "ChIJdcCiHnMXEDERRilKrJpF95A",
+    "name": "CAFÉ D'ANGKOR",
+    "address": "Khum, 1 Vithei Preah Sihanouk Ave, Krong Siem Reap 17252, Cambodia",
+    "rating": 4.7,
+    "userRatingsTotal": 17,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=10445894391326976326&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 13.3643922,
+    "lng": 103.85973829999999,
+    "openingHours": [
+     "Monday: 6:00 – 10:30 AM, 12:00 – 2:30 PM, 6:00 – 9:30 PM",
+     "Tuesday: 6:00 – 10:30 AM, 12:00 – 2:30 PM, 6:00 – 9:30 PM",
+     "Wednesday: 6:00 – 10:30 AM, 12:00 – 2:30 PM, 6:00 – 9:30 PM",
+     "Thursday: 6:00 – 10:30 AM, 12:00 – 2:30 PM, 6:00 – 9:30 PM",
+     "Friday: 6:00 – 10:30 AM, 12:00 – 2:30 PM, 6:00 – 9:30 PM",
+     "Saturday: 6:00 – 11:00 AM, 12:00 – 2:30 PM, 6:00 – 9:30 PM",
+     "Sunday: 6:00 – 11:00 AM, 12:00 – 2:30 PM, 6:00 – 9:30 PM"
+    ],
+    "primaryType": "restaurant",
+    "types": [
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+855 63 963 888",
+    "website": "https://restaurants.accorhotels.com/en/restaurant-A5D9_R002-cafe-d-angkor-siem-reap.shtml?utm_source=google+Maps&utm_medium=seo+maps&utm_campaign=seo+maps",
+    "gate": "name mismatch — \"1932 (Raffles Grand Hotel d'Angkor): Where to Eat\" vs result name \"CAFÉ D'ANGKOR\""
+   }
+  ]
+ },
+ "siem-reap-wild": {
+  "at": "2026-12-28",
+  "query": "Wild Siem Reap",
+  "results": [
+   {
+    "id": "ChIJl-e-uq0XEDERCyIgThg6UIk",
+    "name": "WILD Siem Reap",
+    "address": "Wat Damnak, Aleah Road, ក្រុងសៀមរាប 17000, Cambodia",
+    "rating": 4.9,
+    "userRatingsTotal": 2340,
+    "priceLevel": 1,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=9894472257397334539&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 13.3515812,
+    "lng": 103.85462199999999,
+    "openingHours": [
+     "Monday: 11:00 AM – 10:30 PM",
+     "Tuesday: 11:00 AM – 10:30 PM",
+     "Wednesday: 11:00 AM – 10:30 PM",
+     "Thursday: 11:00 AM – 10:30 PM",
+     "Friday: 11:00 AM – 10:30 PM",
+     "Saturday: 11:00 AM – 10:30 PM",
+     "Sunday: 11:00 AM – 10:30 PM"
+    ],
+    "primaryType": "asian_fusion_restaurant",
+    "types": [
+     "asian_fusion_restaurant",
+     "cocktail_bar",
+     "asian_restaurant",
+     "fusion_restaurant",
+     "cafe",
+     "bar",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+855 99 360 579",
+    "website": "https://wild-restaurants.com/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "singapore-bar-kap-house-of-tan-yeok-nee": {
+  "at": "2026-12-28",
+  "query": "Bar Kap (House of Tan Yeok Nee) Singapore",
+  "results": [
+   {
+    "id": "ChIJIUD0izkZ2jERu0KeawkegbE",
+    "name": "BAR KAP - Cocktail Bar in the House of Tan Yeok Nee",
+    "address": "101 Penang Rd, House of Tan Yeok Nee, Singapore 238466",
+    "rating": 4.7,
+    "userRatingsTotal": 80,
+    "priceLevel": 3,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=12790537442517992123&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 1.2987328999999999,
+    "lng": 103.84325849999999,
+    "openingHours": [
+     "Monday: 5:00 PM – 12:00 AM",
+     "Tuesday: 5:00 PM – 12:00 AM",
+     "Wednesday: 5:00 PM – 12:00 AM",
+     "Thursday: 5:00 PM – 12:00 AM",
+     "Friday: 5:00 PM – 12:00 AM",
+     "Saturday: 5:00 PM – 12:00 AM",
+     "Sunday: 5:00 PM – 12:00 AM"
+    ],
+    "primaryType": "cocktail_bar",
+    "types": [
+     "cocktail_bar",
+     "bar",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+65 8896 1035",
+    "website": "https://barkap.sg/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "singapore-bop-bartenders-of-pony": {
+  "at": "2026-12-28",
+  "query": "BOP (Bartenders of Pony) Singapore",
+  "results": [
+   {
+    "id": "ChIJk9RzX8EZ2jERCulUGmWx10o",
+    "name": "BOP (Bartenders of Pony)",
+    "address": "76 Tras St, Singapore 079015",
+    "rating": 4.6,
+    "userRatingsTotal": 156,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=5392974126591043850&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 1.2774891,
+    "lng": 103.8442118,
+    "openingHours": [
+     "Monday: 6:00 PM – 1:00 AM",
+     "Tuesday: 6:00 PM – 1:00 AM",
+     "Wednesday: 6:00 PM – 1:00 AM",
+     "Thursday: 6:00 PM – 1:00 AM",
+     "Friday: 6:00 PM – 2:00 AM",
+     "Saturday: 6:00 PM – 2:00 AM",
+     "Sunday: 6:00 PM – 1:00 AM"
+    ],
+    "primaryType": "bar",
+    "types": [
+     "bar",
+     "asian_grocery_store",
+     "grocery_store",
+     "food_store",
+     "restaurant",
+     "store",
+     "point_of_interest",
+     "food",
+     "establishment"
+    ],
+    "phone": "+65 8985 5876",
+    "website": "https://www.bartendersofpony.com/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "singapore-hi-stranger": {
+  "at": "2026-12-28",
+  "query": "Hi Stranger Singapore",
+  "results": [
+   {
+    "id": "ChIJK1MGJ8YZ2jERHdsEQPtyh_k",
+    "name": "Hi Stranger",
+    "address": "27 Neil Rd, Singapore 088817",
+    "rating": 4.8,
+    "userRatingsTotal": 125,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=17980466460736412445&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 1.2799451,
+    "lng": 103.8432631,
+    "openingHours": [
+     "Monday: Closed",
+     "Tuesday: 6:00 – 11:30 PM",
+     "Wednesday: 6:00 – 11:30 PM",
+     "Thursday: 6:00 – 11:30 PM",
+     "Friday: 6:00 – 11:30 PM",
+     "Saturday: 6:00 – 11:30 PM",
+     "Sunday: Closed"
+    ],
+    "primaryType": "restaurant",
+    "types": [
+     "restaurant",
+     "bar",
+     "food",
+     "point_of_interest",
+     "store",
+     "establishment"
+    ],
+    "website": "https://www.histranger-sg.com/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "singapore-hikiniku-to-come": {
+  "at": "2026-12-28",
+  "query": "Hikiniku To Come: Where to Eat Singapore",
+  "results": [
+   {
+    "id": "ChIJqZiIIKQZ2jERaJ9dTojL0KU",
+    "name": "Hikiniku To Come (VivoCity)",
+    "address": "1 Habourfront Walk #01-102/103 (Lobby, F VivoCity, Singapore 098585",
+    "rating": 4.7,
+    "userRatingsTotal": 93,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=11948273597704675176&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 1.2635250999999998,
+    "lng": 103.82293209999999,
+    "openingHours": [
+     "Monday: 11:00 AM – 10:00 PM",
+     "Tuesday: 11:00 AM – 10:00 PM",
+     "Wednesday: 11:00 AM – 10:00 PM",
+     "Thursday: 11:00 AM – 10:00 PM",
+     "Friday: 11:00 AM – 10:00 PM",
+     "Saturday: 11:00 AM – 10:00 PM",
+     "Sunday: 11:00 AM – 10:00 PM"
+    ],
+    "primaryType": "restaurant",
+    "types": [
+     "restaurant",
+     "japanese_restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "website": "https://hikinikutocome.com/en",
+    "gate": "ok"
+   }
+  ]
+ },
+ "singapore-house-of-tan-yeok-nee": {
+  "at": "2026-12-28",
+  "query": "House of Tan Yeok Nee Singapore",
+  "results": [
+   {
+    "id": "ChIJ1bJ6kpcZ2jERLD5vOrP5_4M",
+    "name": "House of Tan Yeok Nee",
+    "address": "101 Penang Rd, Singapore 238466",
+    "rating": 4.4,
+    "userRatingsTotal": 102,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=9511595486204608044&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 1.2987391,
+    "lng": 103.8433689,
+    "openingHours": [
+     "Monday: 10:00 AM – 12:00 AM",
+     "Tuesday: 10:00 AM – 12:00 AM",
+     "Wednesday: 10:00 AM – 12:00 AM",
+     "Thursday: 10:00 AM – 5:00 PM",
+     "Friday: 10:00 AM – 12:00 AM",
+     "Saturday: 10:00 AM – 12:00 AM",
+     "Sunday: 10:00 AM – 12:00 AM"
+    ],
+    "types": [
+     "monument",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+65 6328 0800",
+    "website": "https://houseoftyn.sg/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "singapore-jiin-omakase": {
+  "at": "2026-12-28",
+  "query": "Jiin Omakase: Where to Eat Singapore",
+  "results": [
+   {
+    "id": "ChIJ-0wkqocZ2jERmiCYm6fV3D4",
+    "name": "Jiin Omakase",
+    "address": "1 Scotts Rd, #01-11 Shaw Centre, Singapore 228208",
+    "rating": 4.4,
+    "userRatingsTotal": 18,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=4529730241074569370&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 1.3063025,
+    "lng": 103.83185420000001,
+    "openingHours": [
+     "Monday: 12:00 – 3:00 PM, 6:30 – 10:00 PM",
+     "Tuesday: 12:00 – 3:00 PM, 6:30 – 10:00 PM",
+     "Wednesday: 12:00 – 3:00 PM, 6:30 – 10:00 PM",
+     "Thursday: 12:00 – 3:00 PM, 6:30 – 10:00 PM",
+     "Friday: 12:00 – 3:00 PM, 6:30 – 10:00 PM",
+     "Saturday: 12:00 – 3:00 PM, 6:30 – 10:00 PM",
+     "Sunday: 12:00 – 3:00 PM, 6:30 – 10:00 PM"
+    ],
+    "primaryType": "japanese_restaurant",
+    "types": [
+     "japanese_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+65 9666 6131",
+    "website": "https://jiinomakase.com.sg/",
+    "gate": "ok"
+   },
+   {
+    "id": "ChIJNSCbd8YZ2jERdqK8eWiLytE",
+    "name": "Sushi Jin",
+    "address": "1 Scotts Rd, #03-07 Shaw Centre, Singapore 228208",
+    "rating": 4.4,
+    "userRatingsTotal": 501,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=15117048380057756278&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 1.3063569,
+    "lng": 103.831581,
+    "openingHours": [
+     "Monday: 11:30 AM – 3:00 PM, 6:00 – 10:00 PM",
+     "Tuesday: 11:30 AM – 3:00 PM, 6:00 – 10:00 PM",
+     "Wednesday: 11:30 AM – 3:00 PM, 6:00 – 10:00 PM",
+     "Thursday: 11:30 AM – 3:00 PM, 6:00 – 10:00 PM",
+     "Friday: 11:30 AM – 3:00 PM, 6:00 – 10:00 PM",
+     "Saturday: 11:30 AM – 3:00 PM, 6:00 – 10:00 PM",
+     "Sunday: 11:30 AM – 3:00 PM, 6:00 – 10:00 PM"
+    ],
+    "primaryType": "japanese_restaurant",
+    "types": [
+     "japanese_restaurant",
+     "sushi_restaurant",
+     "seafood_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+65 8228 7013",
+    "website": "http://www.sushijin.com.sg/",
+    "gate": "name mismatch — \"Jiin Omakase: Where to Eat\" vs result name \"Sushi Jin\""
+   }
+  ]
+ },
+ "singapore-milli": {
+  "at": "2026-12-28",
+  "query": "Milli Singapore",
+  "results": [
+   {
+    "id": "ChIJxya3-NoZ2jERtkMmQMYAzCM",
+    "name": "Milli - Rooftop Dining & Bar | Club Lounge",
+    "address": "1 St Andrew's Rd, #05-02, #06-01 National Gallery Singapore, Singapore 178957",
+    "rating": 4.8,
+    "userRatingsTotal": 975,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=2579437538056225718&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 1.2900372,
+    "lng": 103.8516134,
+    "openingHours": [
+     "Monday: 11:00 AM – 1:00 AM",
+     "Tuesday: 11:00 AM – 1:00 AM",
+     "Wednesday: 11:00 AM – 3:00 AM",
+     "Thursday: 11:00 AM – 3:00 AM",
+     "Friday: 11:00 AM – 3:00 AM",
+     "Saturday: 11:00 AM – 4:00 AM",
+     "Sunday: 11:00 AM – 1:00 AM"
+    ],
+    "primaryType": "restaurant",
+    "types": [
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+65 8242 7357",
+    "website": "http://www.millisingapore.com/",
+    "gate": "ok"
+   },
+   {
+    "id": "ChIJb3DTQAAR2jERx5OGy36YXZA",
+    "name": "Milli",
+    "address": "8 Boon Lay Way, #08-05, Singapore 609969",
+    "rating": 5,
+    "userRatingsTotal": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=10402638384643609543&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 1.3281162,
+    "lng": 103.7523935,
+    "openingHours": [
+     "Monday: 10:00 AM – 6:00 PM",
+     "Tuesday: 10:00 AM – 6:00 PM",
+     "Wednesday: 10:00 AM – 6:00 PM",
+     "Thursday: 10:00 AM – 6:00 PM",
+     "Friday: 10:00 AM – 6:00 PM",
+     "Saturday: Closed",
+     "Sunday: Closed"
+    ],
+    "primaryType": "service",
+    "types": [
+     "service",
+     "point_of_interest",
+     "establishment"
+    ],
+    "website": "http://milli.sg/",
+    "gate": "ok"
+   },
+   {
+    "id": "ChIJ2QJCeFYa2jERa434wdYIjUg",
+    "name": "National University of Singapore",
+    "address": "21 Lower Kent Ridge Rd, University Hall, Singapore 119077",
+    "rating": 4.5,
+    "userRatingsTotal": 2444,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=5227844460917329259&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 1.2976493,
+    "lng": 103.77669159999999,
+    "openingHours": [
+     "Monday: 8:30 AM – 6:00 PM",
+     "Tuesday: 8:30 AM – 6:00 PM",
+     "Wednesday: 8:30 AM – 6:00 PM",
+     "Thursday: 8:30 AM – 6:00 PM",
+     "Friday: 8:30 AM – 5:30 PM",
+     "Saturday: Closed",
+     "Sunday: Closed"
+    ],
+    "primaryType": "university",
+    "types": [
+     "university",
+     "research_institute",
+     "educational_institution",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+65 6516 6666",
+    "website": "http://www.nus.edu.sg/",
+    "gate": "name mismatch — \"Milli\" vs result name \"National University of Singapore\""
+   }
+  ]
+ },
+ "singapore-mozmoji": {
+  "at": "2026-12-28",
+  "query": "Mozmoji Singapore",
+  "results": [
+   {
+    "id": "ChIJVbqeWwAZ2jERIcSS6g03Dt8",
+    "name": "MOZmoji陌迹",
+    "address": "Singapore, S Bridge Rd, 252号#02-01 邮政编码: 058801",
+    "rating": 4.4,
+    "userRatingsTotal": 71,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=16072844653041468449&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 1.2823227,
+    "lng": 103.845047,
+    "openingHours": [
+     "Monday: Closed",
+     "Tuesday: 11:00 AM – 7:00 PM",
+     "Wednesday: 11:00 AM – 7:00 PM",
+     "Thursday: 11:00 AM – 7:00 PM",
+     "Friday: 11:00 AM – 7:00 PM",
+     "Saturday: 10:00 AM – 7:00 PM",
+     "Sunday: 10:00 AM – 7:00 PM"
+    ],
+    "primaryType": "cafe",
+    "types": [
+     "cafe",
+     "home_goods_store",
+     "store",
+     "service",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+65 8930 1779",
+    "gate": "ok"
+   }
+  ]
+ },
+ "taipei-aufglet": {
+  "at": "2026-12-28",
+  "query": "AUFGLET Taipei",
+  "results": [
+   {
+    "id": "ChIJRfVMb6urQjQRQzYeT3TZ7y4",
+    "name": "AUFGLET Taipei",
+    "address": "No. 53號, Section 1, Anhe Rd, Jianlun Village, Da’an District, Taipei City, Taiwan 106",
+    "rating": 3.9,
+    "userRatingsTotal": 345,
+    "priceLevel": 3,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=3382160938745345603&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 25.0383796,
+    "lng": 121.55123770000002,
+    "openingHours": [
+     "Monday: 9:00 AM – 6:00 PM",
+     "Tuesday: 9:00 AM – 6:00 PM",
+     "Wednesday: 9:00 AM – 6:00 PM",
+     "Thursday: 9:00 AM – 6:00 PM",
+     "Friday: 9:00 AM – 10:00 PM",
+     "Saturday: 8:00 AM – 10:00 PM",
+     "Sunday: 8:00 AM – 10:00 PM"
+    ],
+    "primaryType": "cafe",
+    "types": [
+     "cafe",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+886 2 2775 5598",
+    "gate": "ok"
+   }
+  ]
+ },
+ "taipei-bar-mood-taipei": {
+  "at": "2026-12-28",
+  "query": "Bar Mood Taipei: Travel Guide Taipei",
+  "results": [
+   {
+    "id": "ChIJgbsg4tqrQjQRNTNaBAUYOfA",
+    "name": "Bar Mood Taipei",
+    "address": "No. 53號, Lane 160, Section 1, Dunhua S Rd, Guangwu Village, Da’an District, Taipei City, Taiwan 106",
+    "rating": 4.4,
+    "userRatingsTotal": 1859,
+    "priceLevel": 3,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=17309893052602135349&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 25.043701,
+    "lng": 121.54663920000002,
+    "openingHours": [
+     "Monday: 6:00 PM – 1:00 AM",
+     "Tuesday: 6:00 PM – 1:00 AM",
+     "Wednesday: 6:00 PM – 1:00 AM",
+     "Thursday: 6:00 PM – 1:00 AM",
+     "Friday: 6:00 PM – 2:00 AM",
+     "Saturday: 6:00 PM – 2:00 AM",
+     "Sunday: 6:00 PM – 1:00 AM"
+    ],
+    "primaryType": "bar",
+    "types": [
+     "bar",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+886 905 773 621",
+    "website": "https://inline.app/groups/moodtw",
+    "gate": "ok"
+   }
+  ]
+ },
+ "taipei-nobuo": {
+  "at": "2026-12-28",
+  "query": "NOBUO: Where to Eat Taipei",
+  "results": [
+   {
+    "id": "ChIJHXEjL_SpQjQRtPqWK5a_D1w",
+    "name": "NOBUO",
+    "address": "No. 8號, Tai'an St, Wenbei Village, Zhongzheng District, Taipei City, Taiwan 100022",
+    "rating": 4.5,
+    "userRatingsTotal": 345,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=6633731427837344436&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 25.039958799999997,
+    "lng": 121.5279626,
+    "openingHours": [
+     "Monday: Closed",
+     "Tuesday: Closed",
+     "Wednesday: 6:00 – 10:00 PM",
+     "Thursday: 12:00 – 2:30 PM, 6:00 – 10:00 PM",
+     "Friday: 12:00 – 2:30 PM, 6:00 – 10:00 PM",
+     "Saturday: 12:00 – 2:30 PM, 6:00 – 10:00 PM",
+     "Sunday: 12:00 – 2:30 PM, 6:00 – 10:00 PM"
+    ],
+    "primaryType": "fine_dining_restaurant",
+    "types": [
+     "fine_dining_restaurant",
+     "restaurant",
+     "point_of_interest",
+     "food",
+     "establishment"
+    ],
+    "website": "https://nobuo.tw/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "taipei-urban-paradise": {
+  "at": "2026-12-28",
+  "query": "URBAN PARADISE Taipei",
+  "results": [
+   {
+    "id": "ChIJnea3ei-rQjQRJJpRyMTUlEE",
+    "name": "URBAN PARADISE Xinyi Branch",
+    "address": "110, Taiwan, Taipei City, Xinyi District, Xingya Village, Songgao Rd, 11號5樓",
+    "rating": 4.8,
+    "userRatingsTotal": 8344,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=4725635850657962532&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 25.0397197,
+    "lng": 121.5658739,
+    "openingHours": [
+     "Monday: 11:30 AM – 2:00 PM, 2:30 – 4:30 PM, 5:30 – 9:00 PM",
+     "Tuesday: 11:30 AM – 2:00 PM, 2:30 – 4:30 PM, 5:30 – 9:00 PM",
+     "Wednesday: 11:30 AM – 2:00 PM, 2:30 – 4:30 PM, 5:30 – 9:00 PM",
+     "Thursday: 11:30 AM – 2:00 PM, 2:30 – 4:30 PM, 5:30 – 9:00 PM",
+     "Friday: 11:30 AM – 2:00 PM, 2:30 – 4:30 PM, 5:30 – 9:00 PM",
+     "Saturday: 11:30 AM – 2:00 PM, 2:30 – 4:30 PM, 5:30 – 9:30 PM",
+     "Sunday: 11:30 AM – 2:00 PM, 2:30 – 4:30 PM, 5:30 – 9:30 PM"
+    ],
+    "primaryType": "buffet_restaurant",
+    "types": [
+     "buffet_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+886 2 2758 8111",
+    "website": "https://urbanparadise.com.tw/zh-TW/home",
+    "gate": "ok"
+   }
+  ]
+ },
+ "taipei-xiang-se": {
+  "at": "2026-12-28",
+  "query": "Xiang Se Taipei",
+  "results": [
+   {
+    "id": "ChIJI9qVUZ-pQjQRJilzwIDYucI",
+    "name": "Xiang Se",
+    "address": "No. 1-2號, Hukou St, Zhongzheng District, Taipei City, Taiwan 100",
+    "rating": 4.2,
+    "userRatingsTotal": 1685,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=14031484161545677094&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 25.0327865,
+    "lng": 121.51501569999999,
+    "openingHours": [
+     "Monday: Closed",
+     "Tuesday: 5:30 – 10:00 PM",
+     "Wednesday: 5:30 – 10:00 PM",
+     "Thursday: 5:30 – 10:00 PM",
+     "Friday: 5:30 – 10:00 PM",
+     "Saturday: 12:00 – 3:00 PM, 5:30 – 10:00 PM",
+     "Sunday: 12:00 – 3:00 PM, 5:30 – 10:00 PM"
+    ],
+    "primaryType": "european_restaurant",
+    "types": [
+     "european_restaurant",
+     "restaurant",
+     "point_of_interest",
+     "food",
+     "establishment"
+    ],
+    "phone": "+886 2 2358 1819",
+    "website": "https://xsopenhouse.com/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "tashkent-restaurant-caravan": {
+  "at": "2026-12-28",
+  "query": "Restaurant Caravan: Where to Eat Tashkent",
+  "results": [
+   {
+    "id": "ChIJ4cmBm-yKrjgRO2lp837XxFA",
+    "name": "Restaurant Caravan",
+    "address": "Abdulla Kaxxar ko'chasi 22, Тоshkent, Toshkent, Uzbekistan",
+    "rating": 4.4,
+    "userRatingsTotal": 1383,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=5820013558719146299&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 41.2851722,
+    "lng": 69.2575792,
+    "openingHours": [
+     "Monday: 11:00 AM – 2:00 AM",
+     "Tuesday: 11:00 AM – 2:00 AM",
+     "Wednesday: 11:00 AM – 2:00 AM",
+     "Thursday: 11:00 AM – 2:00 AM",
+     "Friday: 11:00 AM – 2:00 AM",
+     "Saturday: 11:00 AM – 2:00 AM",
+     "Sunday: 11:00 AM – 2:00 AM"
+    ],
+    "primaryType": "restaurant",
+    "types": [
+     "family_restaurant",
+     "bar",
+     "restaurant",
+     "point_of_interest",
+     "food",
+     "establishment"
+    ],
+    "phone": "+998 78 150 66 06",
+    "website": "https://caravan.uz/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "tashkent-sette-restaurant-and-bar": {
+  "at": "2026-12-28",
+  "query": "Sette Restaurant and Bar Tashkent",
+  "results": [
+   {
+    "id": "ChIJzRYT0i-LrjgReIOoXv23O90",
+    "name": "Sette Restaurant & Bar",
+    "address": "Navoiy shoh ko'chasi 1, 100017, Тоshkent, Toshkent, Uzbekistan",
+    "rating": 4.6,
+    "userRatingsTotal": 117,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=15941537604850713464&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 41.316534999999995,
+    "lng": 69.277012,
+    "openingHours": [
+     "Monday: 6:00 – 10:30 PM",
+     "Tuesday: 6:00 – 10:30 PM",
+     "Wednesday: 6:00 – 10:30 PM",
+     "Thursday: 6:00 – 10:30 PM",
+     "Friday: 6:00 – 10:30 PM",
+     "Saturday: 6:00 – 10:30 PM",
+     "Sunday: 6:00 – 10:30 PM"
+    ],
+    "primaryType": "italian_restaurant",
+    "types": [
+     "italian_restaurant",
+     "wine_bar",
+     "european_restaurant",
+     "bar",
+     "restaurant",
+     "point_of_interest",
+     "food",
+     "establishment"
+    ],
+    "phone": "+998 71 207 13 71",
+    "website": "https://www.hyattrestaurants.com/en/dining/uzbekistan/tashkent/Italian-restaurant-inHyatt%20Regency%20Tashkent-Sette%20Restaurant%20&%20Bar?utm_campaign=GMB&utm_source=gmblisting_tasrt&utm_medium=sette",
+    "gate": "ok"
+   }
+  ]
+ },
+ "tashkent-shavi-coffee-roasters": {
+  "at": "2026-12-28",
+  "query": "Shavi Coffee Roasters Tashkent",
+  "results": [
+   {
+    "id": "ChIJ2VXC0eKLrjgR3lBi-22eIAw",
+    "name": "Shavi Coffee Roasters",
+    "address": "Ku'cha, Buxoro ko'chasi 26, 100029, Тоshkent, Toshkent, Uzbekistan",
+    "rating": 4.7,
+    "userRatingsTotal": 145,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=873872522916024542&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 41.3104855,
+    "lng": 69.2699452,
+    "openingHours": [
+     "Monday: 8:00 AM – 9:00 PM",
+     "Tuesday: 8:00 AM – 9:00 PM",
+     "Wednesday: 8:00 AM – 9:00 PM",
+     "Thursday: 8:00 AM – 9:00 PM",
+     "Friday: 8:00 AM – 9:00 PM",
+     "Saturday: 8:00 AM – 9:00 PM",
+     "Sunday: 8:00 AM – 9:00 PM"
+    ],
+    "primaryType": "coffee_roastery",
+    "types": [
+     "coffee_roastery",
+     "coffee_shop",
+     "cafe",
+     "food_store",
+     "store",
+     "point_of_interest",
+     "food",
+     "establishment"
+    ],
+    "phone": "+998 91 013 39 64",
+    "gate": "ok"
+   },
+   {
+    "id": "ChIJTao3A16LrjgRCKFLPpuFEZI",
+    "name": "Shavi Coffee Roasters - Rustaveli",
+    "address": "Shota Rustaveli ko'chasi 43, 100059, Тоshkent, Toshkent, Uzbekistan",
+    "rating": 4.8,
+    "userRatingsTotal": 50,
+    "priceLevel": 1,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=10525340705953128712&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 41.2882004,
+    "lng": 69.2573483,
+    "openingHours": [
+     "Monday: 8:00 AM – 9:00 PM",
+     "Tuesday: 8:00 AM – 9:00 PM",
+     "Wednesday: 8:00 AM – 9:00 PM",
+     "Thursday: 8:00 AM – 9:00 PM",
+     "Friday: 8:00 AM – 9:00 PM",
+     "Saturday: 8:00 AM – 9:00 PM",
+     "Sunday: 8:00 AM – 9:00 PM"
+    ],
+    "primaryType": "coffee_shop",
+    "types": [
+     "coffee_shop",
+     "cafe",
+     "food_store",
+     "store",
+     "point_of_interest",
+     "food",
+     "establishment"
+    ],
+    "phone": "+998 91 013 39 65",
+    "gate": "ok"
+   }
+  ]
+ },
+ "tempe-filthy-animal": {
+  "at": "2026-12-28",
+  "query": "Filthy Animal Tempe",
+  "results": [
+   {
+    "id": "ChIJFaCxRNcJK4cR1M7QLlcObA0",
+    "name": "Filthy Animal",
+    "address": "740 S Mill Ave Ste D140, Tempe, AZ 85281, USA",
+    "rating": 4.5,
+    "userRatingsTotal": 862,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=967163787588194004&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 33.4222253,
+    "lng": -111.9403023,
+    "openingHours": [
+     "Monday: 11:00 AM – 9:00 PM",
+     "Tuesday: 11:00 AM – 9:00 PM",
+     "Wednesday: 11:00 AM – 9:00 PM",
+     "Thursday: 11:00 AM – 9:00 PM",
+     "Friday: 11:00 AM – 11:00 PM",
+     "Saturday: 10:00 AM – 11:00 PM",
+     "Sunday: 10:00 AM – 9:00 PM"
+    ],
+    "primaryType": "restaurant",
+    "types": [
+     "restaurant",
+     "point_of_interest",
+     "food",
+     "establishment"
+    ],
+    "phone": "+1 480-397-1046",
+    "website": "https://www.thisisfilthyanimal.com/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "tokyo-chiikawa-ramen-buta": {
+  "at": "2026-12-28",
+  "query": "Chiikawa Ramen Buta Tokyo",
+  "results": [
+   {
+    "id": "ChIJuVMFDwCNGGARCWyqtioNmDY",
+    "name": "ちいかわラーメン 豚 渋谷パルコ",
+    "address": "Japan, 〒150-0042 Tokyo, Shibuya, Udagawachō, 15−１ 渋谷パルコ・ヒューリックビル B1F",
+    "rating": 3.9,
+    "userRatingsTotal": 247,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=3933908751612537865&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 35.6621812,
+    "lng": 139.699131,
+    "openingHours": [
+     "Monday: 11:00 AM – 10:00 PM",
+     "Tuesday: 11:00 AM – 10:00 PM",
+     "Wednesday: 11:00 AM – 10:00 PM",
+     "Thursday: 11:00 AM – 10:00 PM",
+     "Friday: 11:00 AM – 10:00 PM",
+     "Saturday: 11:00 AM – 10:00 PM",
+     "Sunday: 11:00 AM – 10:00 PM"
+    ],
+    "primaryType": "ramen_restaurant",
+    "types": [
+     "ramen_restaurant",
+     "japanese_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+81 3-6416-4511",
+    "gate": "name mismatch — \"Chiikawa Ramen Buta\" vs result name \"ちいかわラーメン 豚 渋谷パルコ\""
+   }
+  ]
+ },
+ "washington-maison-bar-a-vins": {
+  "at": "2026-12-28",
+  "query": "Maison Bar à Vins Washington DC",
+  "results": [
+   {
+    "id": "ChIJUeAfBHq3t4kRfZyXt-9KQmE",
+    "name": "Maison Bar À Vins",
+    "address": "1834 Columbia Rd NW, Washington, DC 20009, USA",
+    "rating": 4.3,
+    "userRatingsTotal": 111,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=7008246363579718781&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 38.9217101,
+    "lng": -77.0431487,
+    "openingHours": [
+     "Monday: Closed",
+     "Tuesday: Closed",
+     "Wednesday: 5:00 PM – 12:00 AM",
+     "Thursday: 5:00 PM – 12:00 AM",
+     "Friday: 5:00 PM – 1:00 AM",
+     "Saturday: 5:00 PM – 1:00 AM",
+     "Sunday: 5:00 PM – 12:00 AM"
+    ],
+    "primaryType": "wine_bar",
+    "types": [
+     "wine_bar",
+     "bar",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "website": "https://www.maisondc.com/",
+    "gate": "ok"
+   }
+  ]
  }
 }

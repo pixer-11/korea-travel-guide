@@ -1,61 +1,66 @@
-ok: hong-kong-il-presidente.md ← Il Presidente · OPERATIONAL · 4.6
-ok: hong-kong-socio.md ← Socio Hong Kong · OPERATIONAL · 4.4
-name mismatch: hong-kong-tanaka.md ← Tanaka HK · OPERATIONAL · 5
-name mismatch: hong-kong-terrace-boulud.md ← Terrace Boulud by Mandarin Oriental · OPERATIONAL · 4.3
-name mismatch: istanbul-araf.md ← Araf İstanbul · OPERATIONAL · 4.7
-name mismatch: istanbul-corvino.md ← Corvino Suadiye · OPERATIONAL · 4.9
-ok: istanbul-lina-anatolian.md ← Lina Anatolian Kitchen · OPERATIONAL · 4.9
-closed: istanbul-little-pika.md ← Little Pika · CLOSED_PERMANENTLY · 4.8
-closed: istanbul-mabou.md ← Restaurant Mabou · CLOSED_PERMANENTLY · 4.7
-ok: istanbul-sakhalin.md ← Sakhalin İstanbul · OPERATIONAL · 4.9
-ok: istanbul-spago-istanbul.md ← Spago Istanbul by Wolfgang Puck · OPERATIONAL · 4
-ok: izmir-scappi.md ← Scappi · OPERATIONAL · 4.3
-name mismatch: jakarta-esa.md ← Café Batavia · OPERATIONAL · 4.5
-ok: kuala-lumpur-bobby-s-burgers.md ← Bobby's Burgers · OPERATIONAL · 4.8
-ok: kuala-lumpur-jalinan.md ← Jalinan · OPERATIONAL · 4.5
-ok: kuala-lumpur-kapitan-s-club.md ← Kapitan's Club · OPERATIONAL · 4.4
-ok: kuala-lumpur-merdeka-grill-park-hyatt-kuala-lumpur.md ← Merdeka Grill · OPERATIONAL · 4.6
-ok: kuala-lumpur-sabato-s-kimpton-naluria-kl.md ← Sabato's at Kimpton Naluria KL · OPERATIONAL · 4.6
-ok: kuala-lumpur-suzie-wong.md ← Suzie Wong - Dinner Party Experience · OPERATIONAL · 4.8
-ok: kuala-lumpur-tangga.md ← Tangga Café · OPERATIONAL · 4.5
-name mismatch: london-kid.md ← KİD Restaurant · OPERATIONAL · 4.7
-ok: los-angeles-broken-mouth.md ← BROKEN MOUTH | Lee's Homestyle · OPERATIONAL · 4.9
-ok: los-angeles-jacaranda.md ← Jacaranda · OPERATIONAL · 4.9
-ok: los-angeles-regalade.md ← Regalade · OPERATIONAL · 4.7
-closed: lyon-ayla.md ← Ayla restaurant Franco Libanais · CLOSED_TEMPORARILY · 4.9
-ok: lyon-lello.md ← Lello · OPERATIONAL · 4.8
-name mismatch: makati-kowloon-station.md ← Kowloon Station by Lucky Dumpling · OPERATIONAL · 4.6
-name mismatch: mandaluyong-pluck.md ← Pluck MNL · OPERATIONAL · 4.2
-ok: marseille-au-bout-du-quai.md ← Au Bout du Quai · OPERATIONAL · 4.6
-name mismatch: mexico-city-cobarde.md ← Los Cocuyos · OPERATIONAL · 4.1
-ok: milan-la-latteria.md ← La Latteria · OPERATIONAL · 4
-ok: milan-langosteria-montenapoleone.md ← Langosteria Montenapoleone · OPERATIONAL · 4.5
-ok: milan-nebbia.md ← Nebbia · OPERATIONAL · 4.4
-ok: milan-sandi.md ← Sandì · OPERATIONAL · 4.7
-ok: milan-sogni.md ← Sogni Milano · OPERATIONAL · 4.3
-ok: milan-yapa.md ← Yapa · OPERATIONAL · 4.5
-ok: mumbai-rameshwaram-cafe.md ← The Rameshwaram Cafe · OPERATIONAL · 4.3
-ok: new-york-city-atomix.md ← ATOMIX · OPERATIONAL · 4.6
-ok: paris-cherry-paris.md ← Cherry · OPERATIONAL · 4
-ok: paris-danico.md ← Danico · OPERATIONAL · 4.6
-ok: paris-kubaba.md ← Kubaba · OPERATIONAL · 4.8
-ok: paris-le-grand-cafe.md ← Le Grand Café · OPERATIONAL · 4.1
-ok: phnom-penh-mara-steak-wok-wine.md ← MARA · OPERATIONAL · 4.5
-ok: phnom-penh-metro-hassakan.md ← Metro Hassakan · OPERATIONAL · 4.4
-ok: rome-terracotta-osteria-con-brace.md ← Terracotta Osteria con Brace · OPERATIONAL · 4.9
-ok: rome-tribuna-campitelli.md ← Via della Tribuna di Campitelli · - · -
-ok: samarkand-sirius-restaurant.md ← Sirius · OPERATIONAL · 4.5
-ok: san-sebastian-lotu.md ← Lotu Jatetxea · OPERATIONAL · 4.4
-name mismatch: shanghai-blossom.md ← Blossom House Shanghai On The Bund · OPERATIONAL · 4.5
-ok: siem-reap-dialogue-26-street-26-dining-strip.md ← Dialogue · OPERATIONAL · 4.7
-ok: singapore-hachi-restaurant.md ← Hachi Restaurant · OPERATIONAL · 4.6
-ok: sydney-watermans.md ← Watermans · OPERATIONAL · 4.5
-ok: taichung-sur.md ← 澀 Sur- · OPERATIONAL · 4.6
-ok: tainan-moonrock-cafe.md ← MOONROCK · OPERATIONAL · 4.6
-ok: tashkent-bon.md ← BON! Café · OPERATIONAL · 4.6
-ok: tashkent-jumanji-restaurant.md ← Jumanji · OPERATIONAL · 4.4
-ok: tashkent-socials.md ← Socials Cafe Shevchenko · OPERATIONAL · 4.7
-ok: tashkent-syrovarnya.md ← Syrovarnya · OPERATIONAL · 4.6
-ok: tokyo-mia-mia-kuramae.md ← MIA MIA Kuramae · OPERATIONAL · 4.9
+name mismatch: hyderabad-baan-phadthai.md ← Baan Phadthai Knowledge City · OPERATIONAL · 4.4
+ok: istanbul-gron-coffee.md ← Grōn Coffee · OPERATIONAL · 4.1
+ok: istanbul-liminal.md ← Liminal · OPERATIONAL · 4.9
+ok: jakarta-de-tiger.md ← De Tiger Bar - a Far East Speakeasy · OPERATIONAL · 5
+ok: jakarta-elio.md ← Elio Jakarta · OPERATIONAL · 4.6
+ok: jakarta-erre-urrechu.md ← ERRE & Urrechu Jakarta · OPERATIONAL · 4.9
+ok: jakarta-li-lian.md ← Li Lian 丽莲 · OPERATIONAL · 4.9
+ok: jakarta-skye-bar-restaurant.md ← SKYE Rooftop Dining & Lounge · OPERATIONAL · 4.6
+ok: kansas-city-1587-prime.md ← 1587 Prime · OPERATIONAL · 4.6
+ok: kuala-lumpur-niji-sushi-izakaya.md ← NIJI Sushi Izakaya · OPERATIONAL · 4.7
+ok: london-impala.md ← Impala · OPERATIONAL · 4.6
+ok: london-legado.md ← Legado Restaurant · OPERATIONAL · 4.5
+ok: london-oudh-1722.md ← Oudh 1722 · OPERATIONAL · 4.7
+ok: los-angeles-firstborn.md ← firstborn · OPERATIONAL · 4.3
+ok: los-angeles-lielle.md ← Lielle · OPERATIONAL · 4.6
+ok: los-angeles-mish-delicatessen.md ← Mish Delicatessen · OPERATIONAL · 4.3
+ok: los-angeles-sushisamba.md ← SUSHISAMBA Los Angeles · OPERATIONAL · 4.4
+name mismatch: madrid-el-campero.md ← Restaurante El Campero Madrid · OPERATIONAL · 4.2
+ok: madrid-mache.md ← Restaurante Maché · OPERATIONAL · 4.5
+ok: madrid-osa.md ← OSA · OPERATIONAL · 4.7
+ok: makati-kariton-x-sabi-sounds.md ← Kariton x Sabi Sounds Salcedo · OPERATIONAL · 4
+ok: mexico-city-bar-nino.md ← Bar nino · OPERATIONAL · 4.3
+ok: mexico-city-bartola.md ← Bartola · OPERATIONAL · 4.4
+name mismatch: milan-procaccini.md ← Ristorante Procaccini Milano · OPERATIONAL · 4.4
+ok: mumbai-ammakai.md ← Bastian Ammakai · OPERATIONAL · 3.8
+closed: mumbai-flint.md ← Flint · CLOSED_TEMPORARILY · 4.3
+ok: mumbai-mokai.md ← Mokai Cafe Pali Hill · OPERATIONAL · 4.3
+ok: new-york-lei.md ← Lei · OPERATIONAL · 4.6
+ok: osaka-bible-club-osaka.md ← Bible Club Osaka · OPERATIONAL · 4.6
+ok: paris-hando-champs-elysees.md ← Hando Champs-Elysées · OPERATIONAL · 4.7
+name mismatch: phnom-penh-iza-rosewood-phnom-penh.md ← Iza Japanese Restaurant · OPERATIONAL · 4.4
+ok: phnom-penh-sombok-restaurant.md ← Sombok Restaurant · OPERATIONAL · 4.5
+ok: phnom-penh-sora-sky-bar.md ← Sora · OPERATIONAL · 4.6
+ok: samarkand-emirhan.md ← Emirhan Restaurant · OPERATIONAL · 4.7
+ok: san-francisco-the-happy-crane.md ← The Happy Crane · OPERATIONAL · 4.4
+ok: seoul-chipotle-gangnam.md ← Chipotle Gangnam · OPERATIONAL · 4.1
+closed: seoul-hakusi.md ← Hakusi · CLOSED_PERMANENTLY · 4.2
+ok: seoul-nudake-tea-house-seongsu.md ← Nudake Teahouse · OPERATIONAL · 4.7
+name mismatch: shanghai-atelier-kau-lou-opia.md ← Speak Low · OPERATIONAL · 4.5
+name mismatch: shanghai-goodbai-cafe.md ← GooD Coffee Bar · OPERATIONAL · 4
+name mismatch: shanghai-ignis-table.md ← Clavi Shanghai · OPERATIONAL · 5
+ok: shanghai-the-dome.md ← The Dome Shanghai · OPERATIONAL · 4.9
+name mismatch: shanghai-vice.md ← Clavi Shanghai · OPERATIONAL · 5
+ok: siem-reap-1932-raffles-grand-hotel-d-angkor.md ← 1932 · OPERATIONAL · 4.9
+ok: siem-reap-wild.md ← WILD Siem Reap · OPERATIONAL · 4.9
+ok: singapore-bar-kap-house-of-tan-yeok-nee.md ← BAR KAP - Cocktail Bar in the House of Tan Yeok Nee · OPERATIONAL · 4.7
+ok: singapore-bop-bartenders-of-pony.md ← BOP (Bartenders of Pony) · OPERATIONAL · 4.6
+ok: singapore-hi-stranger.md ← Hi Stranger · OPERATIONAL · 4.8
+ok: singapore-hikiniku-to-come.md ← Hikiniku To Come (VivoCity) · OPERATIONAL · 4.7
+ok: singapore-house-of-tan-yeok-nee.md ← House of Tan Yeok Nee · OPERATIONAL · 4.4
+ok: singapore-jiin-omakase.md ← Jiin Omakase · OPERATIONAL · 4.4
+ok: singapore-milli.md ← Milli - Rooftop Dining & Bar | Club Lounge · OPERATIONAL · 4.8
+ok: singapore-mozmoji.md ← MOZmoji陌迹 · OPERATIONAL · 4.4
+ok: taipei-aufglet.md ← AUFGLET Taipei · OPERATIONAL · 3.9
+ok: taipei-bar-mood-taipei.md ← Bar Mood Taipei · OPERATIONAL · 4.4
+ok: taipei-nobuo.md ← NOBUO · OPERATIONAL · 4.5
+ok: taipei-urban-paradise.md ← URBAN PARADISE Xinyi Branch · OPERATIONAL · 4.8
+ok: taipei-xiang-se.md ← Xiang Se · OPERATIONAL · 4.2
+ok: tashkent-restaurant-caravan.md ← Restaurant Caravan · OPERATIONAL · 4.4
+ok: tashkent-sette-restaurant-and-bar.md ← Sette Restaurant & Bar · OPERATIONAL · 4.6
+ok: tashkent-shavi-coffee-roasters.md ← Shavi Coffee Roasters · OPERATIONAL · 4.7
+ok: tempe-filthy-animal.md ← Filthy Animal · OPERATIONAL · 4.5
+name mismatch: tokyo-chiikawa-ramen-buta.md ← ちいかわラーメン 豚 渋谷パルコ · OPERATIONAL · 3.9
+ok: washington-maison-bar-a-vins.md ← Maison Bar À Vins · OPERATIONAL · 4.3
 
-GEOCODE RESULT: looked up 59 (ok 46, name mismatch 10, closed 3), 121 on file, room was 69
+GEOCODE RESULT: looked up 64 (name mismatch 9, ok 53, closed 2), 185 on file, room was 75
