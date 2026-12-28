@@ -124,7 +124,7 @@ const verifyParams = (item, country) => ({
   max_tokens: 3000,
   ...(CAN_DISABLE_THINKING ? { thinking: { type: 'disabled' } } : {}),
   tools: [{ type: 'web_search_20250305', name: 'web_search', max_uses: 3 }],
-  messages: [{ role: 'user', content: verifyPrompt(item, country, { directions: true }) }],
+  messages: [{ role: 'user', content: verifyPrompt(item, country, { directions: true, entry: true }) }],
 });
 const listIn = (text) => listInText(text);
 
@@ -388,6 +388,8 @@ function planDiscovered(item, ctx, log = console.log) {
     performer: str(item.performer),
     // Read on the venue's own page by the check above, or absent (lib/event-verify wayThere).
     gettingThere: str(item.gettingThere, 600),
+    // The same, from the organiser, the venue or the official ticket seller (entryRules).
+    entryRules: str(item.entryRules, 700),
   } : {};
   const facts = {
     name: item.name, city: item.city, date: item.date, country, summary: item.summary,

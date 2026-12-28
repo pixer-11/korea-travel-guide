@@ -25,7 +25,7 @@ const RESELLER = named('viagogo|stubhub|seatgeek|vividseats|ticketswap|gigsberg|
 // organiser's. (Our own affiliate partners included: an offer must point at
 // the event, not at us.)
 // A race or concert calendar lists the event; it does not sell it.
-const LISTING = named('tripadvisor|klook|getyourguide|viator|wikipedia|wikidata|wanderatlasguides\\.com|runningcalendar|bandsintown|songkick|allevents\\.in|10times\\.com|worldsmarathons|ahotu|raceraves|kpopofficial|tokyocheapo');
+const LISTING = named('tripadvisor|klook|getyourguide|viator|wikipedia|wikidata|wanderatlasguides\\.com|runningcalendar|bandsintown|songkick|allevents\\.in|10times\\.com|worldsmarathons|ahotu|raceraves|asiaruncalendar|kpopofficial|klconcert|ensei-go|tokyocheapo');
 // A profile is not a ticket page. For an organiser it can be all the web presence
 // there is, but a button that says "official site" should not open one.
 const SOCIAL = named('facebook\\.com|instagram\\.com|tiktok\\.com|twitter\\.com|x\\.com|weibo\\.com|linktr\\.ee|youtube\\.com|youtu\\.be|linkedin\\.com|threads\\.(?:net|com)|vk\\.com');

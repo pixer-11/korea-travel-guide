@@ -24,7 +24,7 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { readFrontmatter, editFrontmatter, splitFrontmatter, DELETE } from './lib/frontmatter-edit.mjs';
 import { bracketsBalanced, endsInAbbreviation } from '../src/lib/sentence-boundary.mjs';
-import { verifyPrompt, parseVerdict, humanDate } from './lib/event-verify.mjs';
+import { verifyPrompt, parseVerdict, humanDate, closedLine } from './lib/event-verify.mjs';
 import { recheck, recheckCandidate, ticketToStore, venueToStore } from './lib/event-recheck.mjs';
 import { checkLink } from './lib/official-link.mjs';
 import { EVENT_GUIDANCE } from './lib/event-guidance.mjs';
@@ -82,7 +82,7 @@ const params = (claim, country) => ({
   model: MODEL, max_tokens: 3000,
   ...(CAN_DISABLE_THINKING ? { thinking: { type: 'disabled' } } : {}),
   tools: [{ type: 'web_search_20250305', name: 'web_search', max_uses: 3 }],
-  messages: [{ role: 'user', content: verifyPrompt(claim, country) }],
+  messages: [{ role: 'user', content: verifyPrompt(claim, country, { access: true }) }],
 });
 let got = new Map();
 try { got = await runBatch(client, asked.map((g) => ({ id: g.slug, params: params(g.claim, g.data.country) })), { waitMin: Number(process.env.BATCH_WAIT_MIN || 40) }); }
@@ -160,6 +160,8 @@ let tickets = 0; // guides that gained a ticket page
 const tally = { stamp: 0, hold: 0, rewrite: 0, report: 0, failed: 0 };
 for (const r of results) {
   const { g, act } = r;
+  const closed = closedLine(r.verdict);
+  if (closed) console.log(`  🎟  ${g.slug} — ${closed}`);
   if (act.action === 'report') {
     tally.report++; console.log(`  ·  ${g.slug} — ${act.why}`);
     // Asked and answered, though not acted on: noted, so the same question is

@@ -10,7 +10,7 @@ const src = readFileSync(new URL('../discover-events.mjs', import.meta.url), 'ut
 
 test('event facts carry venue, organiser, official site, ticket page and performer — only when present', () => {
   const block = src.slice(src.indexOf('const eventFacts = '), src.indexOf('guidance:', src.indexOf('const eventFacts = ')));
-  for (const k of ['venue: str(item.venue, 120)', 'organizer: str(item.organizer)', 'officialSite: officialPage(item.organizerUrl) ?? undefined', 'officialTicketPage: normalizeOffer({ url: item.ticketUrl })?.url', 'performer: str(item.performer)', 'gettingThere: str(item.gettingThere, 600)']) {
+  for (const k of ['venue: str(item.venue, 120)', 'organizer: str(item.organizer)', 'officialSite: officialPage(item.organizerUrl) ?? undefined', 'officialTicketPage: normalizeOffer({ url: item.ticketUrl })?.url', 'performer: str(item.performer)', 'gettingThere: str(item.gettingThere, 600)', 'entryRules: str(item.entryRules, 700)']) {
     assert.ok(block.includes(k), k);
   }
   assert.match(block, /kind === 'event' \?/, 'events only; hotspots unchanged');
@@ -36,7 +36,17 @@ test('nobody asks the writer for the way there from memory', async () => {
   assert.match(writer, /NEVER from memory: an exit number, a compass direction/);
   const { EVENT_GUIDANCE } = await import('./event-guidance.mjs');
   assert.match(EVENT_GUIDANCE, /when facts\.gettingThere is given, the way there comes from it/);
-  assert.match(src, /verifyPrompt\(item, country, \{ directions: true \}\)/, 'discovery asks for it');
+  assert.match(src, /verifyPrompt\(item, country, \{ directions: true, entry: true \}\)/, 'discovery asks for it');
+});
+
+test('what turns people away at the door is written when it was read, and never made up', async () => {
+  const { EVENT_GUIDANCE } = await import('./event-guidance.mjs');
+  assert.match(EVENT_GUIDANCE, /when facts\.entryRules is given, one short paragraph gives those rules.*nothing is added; without it, state no rule about ID, bags, closing doors or kit collection/);
+  // The sentences it is shown are ones the ended-event checks let stand.
+  const { ADVICE_IMPERATIVE, OFFENDING_CLAIM } = await import('../../src/lib/ended-event-claims.mjs');
+  const shown = EVENT_GUIDANCE.match(/when facts\.entryRules is given.*?and nothing is added/)[0].match(/"[^"]+"/g);
+  assert.equal(shown.length, 2);
+  for (const s of shown) { assert.doesNotMatch(s, ADVICE_IMPERATIVE); assert.doesNotMatch(s, OFFENDING_CLAIM); }
 });
 
 test('the guidance tells the writer to use them, and never a price — one copy, shared', async () => {

@@ -75,3 +75,80 @@ export function crowdClaimSupported(quote, busyness) {
   // the direction it claims, and none of them is measured as the opposite.
   return hours.every((h) => want.has(h)) && !hours.some((h) => opposite.has(h));
 }
+
+// ── A guide's own words against a forecast it did not have ─────────────────
+//
+// A guide written without a forecast still says when to come: "go in the evening for
+// fewer crowds". On 2026-12-28 forecasts came in for 218 such guides, and 40 of them now
+// said the opposite of the box on the same page. The daily second question
+// (scripts/backfill-busyness.mjs) reads the guide first and keeps a forecast that
+// contradicts it out until somebody has corrected the words.
+
+const span = (a, b) => Array.from({ length: b - a + 1 }, (_, i) => a + i);
+// The narrower name comes first: "late afternoon" is not all of "afternoon".
+const DAY_PARTS = [
+  [/\b(?:mid-?morning|late morning)s?\b/gi, span(10, 11)],
+  [/\b(?:early mornings?|early in the morning|first thing|sunrise|dawn|(?:just|right|soon|shortly) (?:at|after) (?:the )?opening|at opening(?: time)?|when it opens)\b/gi, span(7, 9)],
+  [/\bmornings?\b/gi, span(8, 10)],
+  [/\b(?:midday|noon|lunch(?:time| hour| rush| service)?)\b/gi, span(12, 13)],
+  [/\bearly afternoons?\b/gi, span(13, 14)],
+  [/\bmid-?afternoons?\b/gi, span(14, 16)],
+  [/\blate afternoons?\b/gi, span(16, 17)],
+  [/\bafternoons?\b/gi, span(14, 16)],
+  [/\b(?:sunset|dusk|golden hour|early evenings?)\b/gi, span(17, 19)],
+  [/\b(?:evenings?|after dinner|after dark|at night|nightfall|dinner(?:time| hour| service)?)\b/gi, span(19, 21)],
+];
+const SAYS_QUIET = /\b(?:quiet(?:er|est)?|calm(?:er|est)?|empt(?:y|ier|iest|ies)|thin(?:s|ner|nest)?(?: out)?|fewer|fewest|lull|less crowded|least crowded|uncrowded|without (?:the |a )?(?:crowds?|wait)|to yourself|(?:more|breathing) (?:space|room)|room to browse|most pleasant time|second-best|(?:beat|dodge|avoid|escape|skip|sidestep|miss) (?:\S+ ){0,6}?(?:crowds?|rush|queues?|lines?|groups|buses|crush|wait|traffic))\b/i;
+const SAYS_BUSY = /\b(?:busy|busier|busiest|(?<!at (?:its|their) )peaks?|packed|crowded|crowds? (?:build|arrive|peak|gather|pour)|thickest|heaviest|biggest crowds|rush(?! you)|fills? up)\b/i;
+// "Quieter than weekend afternoons", "before the lunch rush", "avoid the midday tour
+// groups": the hours in these words are the other side of the comparison.
+const OTHER_SIDE = [
+  /\bthan\b.*$/i,
+  /\b(?:before|avoid(?:s|ing)?|dodg(?:e|es|ing)|beat(?:s|ing)?|skip(?:s|ping)?|miss(?:es|ing)?|escap(?:e|es|ing)|rather than|instead of|ahead of|outside|apart from)\s+(?:the\s+)?(?:\S+\s+){0,3}?(?:midday|noon|lunch|dinner|morning|afternoon|evening|weekend)s?(?:\s+(?:rush|crowds?|peak|heat|tour|groups?|crush|buses))*/gi,
+];
+
+// "Before 9am" speaks of the hours up to nine and "after 5pm" of those from five on. Two
+// times are the range between them (claimedHours), unless an "or" stands there.
+const UP_TO = /\b(?:before|until|till)\s+(?:about\s+|around\s+)?(\d{1,2})(?::\d{2})?\s*(am|pm)\b/gi;
+const FROM = /\b(?:after|from|past)\s+(?:about\s+|around\s+)?(\d{1,2})(?::\d{2})?\s*(am|pm)\b/gi;
+function clockHours(text) {
+  if (hoursIn(text).length > 1) return /(?:am|pm)\b[^.]*?\bor\b[^.]*?\d\s*(?:am|pm)\b/i.test(text) ? text.split(/\bor\b/i).flatMap(clockHours) : claimedHours(text);
+  const [h] = hoursIn(text);
+  if (h === undefined) return [];
+  if (text.search(UP_TO) >= 0) return [h - 2, h - 1];
+  return text.search(FROM) >= 0 ? [h, h + 1] : [h];
+}
+
+/**
+ * Sentences that call an hour quiet which the forecast calls busy, or the reverse.
+ * The clock times and each part of the day are looked at one by one; half of the hours have
+ * to disagree, so that an hour at the edge of a range is no conflict.
+ * @param {string} text  the guide's English words
+ * @param {{weekdayQuiet?: number[], weekdayBusy?: number[], weekendQuiet?: number[], weekendBusy?: number[]}} busyness
+ * @returns {string[]}
+ */
+export function crowdConflicts(text, busyness) {
+  const found = new Set();
+  for (const sentence of new Set(String(text ?? '').split(/(?<=[.!?])\s+|\n+/))) {
+    const weekend = /\b(?:weekends?|saturdays?|sundays?)\b/i;
+    const weekday = /\b(?:weekdays?|weeknights?|midweek|(?:mon|tues|wednes|thurs)days?)\b/i;
+    let days = null; // "On weekdays …, and in the evening …" speaks of weekdays throughout
+    for (const clause of sentence.split(/;| — |, (?:but|while|whereas|though|since|because|when)\b/)) {
+      let said = clause;
+      for (const re of OTHER_SIDE) said = said.replace(re, ' ');
+      const quiet = SAYS_QUIET.test(clause), busy = !quiet && SAYS_BUSY.test(clause);
+      const [end, week] = [weekend.test(said), weekday.test(said)];
+      if (end !== week) days = end ? ['weekend'] : ['weekday'];
+      else if (end) days = null;
+      if (!quiet && !busy) continue;
+      const clock = clockHours(said);
+      const named = clock.length ? [clock] : [];
+      for (const [re, part] of DAY_PARTS) said = said.replace(re, () => { named.push(part); return ' '; });
+      for (const side of days ?? ['weekday', 'weekend']) {
+        const opposite = set(busyness?.[side + (quiet ? 'Busy' : 'Quiet')]);
+        if (named.some((hours) => hours.filter((h) => opposite.has(h)).length * 2 >= hours.length)) found.add(sentence.trim());
+      }
+    }
+  }
+  return [...found];
+}

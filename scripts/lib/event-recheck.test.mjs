@@ -356,7 +356,7 @@ test('second and third questions share one bound, and what is left over is asked
 });
 test('the job sends the question it is given, asks all first questions before any second one, and saves a ticket page only for the dates the guide ends up with', () => {
   const src = readFileSync(new URL('../recheck-upcoming-events.mjs', import.meta.url), 'utf8');
-  assert.match(src, /const params = \(claim, country\) => \(\{[\s\S]*?content: verifyPrompt\(claim, country\)/);
+  assert.match(src, /const params = \(claim, country\) => \(\{[\s\S]*?content: verifyPrompt\(claim, country, \{ access: true \}\)/);
   assert.match(src, /ask: \(blind\) => askNow\(g, blind\), budget/);
   assert.match(src, /replies\[i\] = [^\n]*await askNow\(g, g\.claim\); \}\);\s+const budget = [^\n]*\s+await each\(async \(g, i\) => \{\s+const r = await recheck\(/);
   assert.match(src, /const FROM = process\.env\.FROM \|\| today;/);

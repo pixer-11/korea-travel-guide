@@ -4,7 +4,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { applyVerdict, calledOff, parseVerdict, humanDate, verifyPrompt, wayThere } from './event-verify.mjs';
+import { applyVerdict, calledOff, closedLine, entryRules, parseVerdict, humanDate, verifyPrompt, wayThere } from './event-verify.mjs';
 
 const V = (o) => ({ inClaimedCity: true, inClaimedCountry: true, sourceUrl: 'https://example.org/x', summary: 'The source summary of what, where and when.', ...o });
 
@@ -27,7 +27,61 @@ test('the way to the venue comes with the page it was read on, or not at all', (
   assert.deepEqual(applyVerdict(claim, { ...same, gettingThere: { text, url } }, 'Italy').changed, [], 'not a correction');
 
   assert.match(verifyPrompt(claim, 'Italy', { directions: true }), /"gettingThere":\{.*never from memory/);
-  assert.doesNotMatch(verifyPrompt(claim, 'Italy'), /gettingThere/, 'the re-check of dates does not ask');
+  assert.doesNotMatch(verifyPrompt(claim, 'Italy'), /gettingThere/, 'only asked for when a guide is about to be written');
+});
+
+// Of 43 much-read event guides held against the organisers' pages on 2026-12-28, about
+// twenty left out what turns people away at the door.
+test('what the organiser asks of those who come: from its own page, without prices, or not at all', () => {
+  const text = 'Race kits are handed out on January 16 only, 9am to 7pm, at the city gymnasium. Original photo ID is required.';
+  const url = 'https://www.example-marathon.jp/guide';
+  const pages = ['https://www.example-marathon.jp/2027', null];
+  assert.equal(entryRules({ text, url }, pages), text);
+  assert.equal(entryRules({ text, url: 'https://entry.example-marathon.jp/kit' }, pages), text, 'another part of the same site');
+  assert.equal(entryRules({ text }, pages), null, 'no page, no rule');
+  assert.equal(entryRules({ text, url: 'https://www.viagogo.com/x' }, ['https://www.viagogo.com/x']), null, "a reseller's rules are not the organiser's");
+  assert.equal(entryRules({ text, url: 'https://www.instagram.com/marathon' }, ['https://www.instagram.com/marathon']), null);
+  assert.equal(entryRules({ text: `${text} A lost bib costs ¥1,000.`, url }, pages), text, 'no prices in a guide');
+  for (const none of [null, undefined, 'Bring ID.', { text: 'ID.', url }]) assert.equal(entryRules(none, pages), null);
+
+  // The trial of 2026-12-28: a buying service's advice on Tokyo shows, and a race calendar.
+  assert.equal(entryRules({ text, url: 'https://ensei-go.com/tokyo-dome' }, ['https://metropolisjapan.com/x', 'https://www.livenation.com/y']), null);
+  assert.equal(entryRules({ text, url: 'https://asiaruncalendar.com/ishigaki' }, ['https://asiaruncalendar.com/ishigaki']), null);
+  assert.equal(entryRules({ text, url: 'https://tickets.co.jp/a' }, ['https://other.co.jp/b']), null, '"co.jp" is no site');
+  assert.equal(entryRules({ text, url: 'https://www.galaxymacau.com/f4/rules' }, [null, 'https://www.galaxymacau.com/ticketing/f4']), text, 'the site that sells the tickets');
+
+  const claim = { name: 'A race', city: 'Ishigaki', startDate: '2027-01-17', endDate: '2027-01-17', venue: 'Park' };
+  const same = { ...V({ status: 'confirmed', startDate: '2027-01-17', endDate: '2027-01-17', venue: 'Park' }), sourceUrl: pages[0] };
+  assert.equal(applyVerdict(claim, { ...same, entry: { text, url } }, 'Japan').item.entryRules, text);
+  assert.equal('entryRules' in applyVerdict(claim, { ...same, sourceUrl: 'https://news.example.org/x', entry: { text, url } }, 'Japan').item, false);
+  assert.equal('entryRules' in applyVerdict(claim, same, 'Japan').item, false);
+  assert.deepEqual(applyVerdict(claim, { ...same, entry: { text, url } }, 'Japan').changed, [], 'not a correction');
+});
+
+test('"sold out" is only written to the log, with the page it was read on', () => {
+  const url = 'https://countdownjapan.jp/ticket';
+  assert.equal(closedLine({ access: { closed: 'tickets', words: '全券種 SOLD OUT', url, free: null } }), `tickets closed: "全券種 SOLD OUT" ${url}`);
+  assert.equal(closedLine({ access: { closed: 'entries', words: 'Entries are closed', url, free: 'the course is open to spectators' } }),
+    `entries closed: "Entries are closed" ${url} | without a ticket: the course is open to spectators`);
+  assert.match(closedLine({ access: { closed: 'tickets', words: 'sold out', url: 'https://www.stubhub.com/x' } }), /not an official page/);
+  assert.equal(closedLine({ access: { closed: 'tickets', words: 'sold out', url, free: 'null' } }), `tickets closed: "sold out" ${url}`);
+  for (const access of [null, undefined, 'sold out', { closed: null }, { closed: 'tickets or entries', words: 'x', url }]) assert.equal(closedLine({ access }), null);
+  assert.equal(closedLine(null), null);
+  // Nothing of it reaches the guide or what is done with it.
+  const claim = { name: 'S', city: 'Chiba', startDate: '2026-12-28', endDate: '2026-12-31' };
+  const same = V({ status: 'confirmed', startDate: '2026-12-28', endDate: '2026-12-31' });
+  assert.deepEqual(applyVerdict(claim, { ...same, access: { closed: 'tickets', words: 'SOLD OUT', url } }, 'Japan'), applyVerdict(claim, same, 'Japan'));
+});
+
+test('each caller is asked only what it uses, and the rest of the question stays as it was', () => {
+  const claim = { name: 'A show', city: 'Milan', startDate: '2027-01-16', endDate: '2027-01-16', venue: 'Arena' };
+  const plain = verifyPrompt(claim, 'Italy'), birth = verifyPrompt(claim, 'Italy', { directions: true, entry: true }), again = verifyPrompt(claim, 'Italy', { access: true });
+  for (const k of ['"gettingThere"', '"entry"', '"access"']) assert.ok(!plain.includes(k), k);
+  assert.ok(birth.includes('"entry":{') && birth.includes('"gettingThere":{') && !birth.includes('"access"'));
+  assert.ok(again.includes('"access":{') && !again.includes('"entry"') && !again.includes('"gettingThere"'));
+  const without = (s) => s.replace(/"(?:gettingThere|entry|access)":\{.*?never with a search of its own,/g, '');
+  assert.equal(without(birth), plain);
+  assert.equal(without(again), plain);
 });
 
 test('held in another country is not written (Big Mountain: Pak Chong, Thailand, not Sisophon)', () => {

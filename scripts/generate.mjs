@@ -662,16 +662,11 @@ async function main() {
   // themselves loudly enough that the publish log and the Telegram summary
   // carry them; 'no data' stays quiet because it is normal and expected.
   try {
-    const { busynessDiagnostics } = await import('./lib/besttime.mjs');
-    const bd = busynessDiagnostics();
-    const attempted = Object.values(bd).reduce((a, b) => a + b, 0);
-    if (attempted) {
-      console.log(`📊 busy-times: ${bd.ok} with data, ${bd.noData} none listed` +
-        (bd.noKey ? `, ${bd.noKey} SKIPPED — BESTTIME_API_KEY not set` : '') +
-        (bd.quota ? `, ${bd.quota} BLOCKED — BestTime credits exhausted or rate-limited` : '') +
-        (bd.authFailed ? `, ${bd.authFailed} BLOCKED — BestTime key rejected` : '') +
-        (bd.apiError || bd.network ? `, ${bd.apiError + bd.network} API/network errors` : ''));
-      if (bd.noKey || bd.quota || bd.authFailed) {
+    const { busynessReport } = await import('./lib/besttime.mjs');
+    const bd = busynessReport();
+    if (bd.asked) {
+      console.log(`📊 busy-times: ${bd.line}`);
+      if (bd.lockedOut || bd.away) {
         console.log('⚠️  BUSYTIMES-BLOCKED: new posts shipped WITHOUT quiet-hours data — the one dataset Google Maps does not expose.');
       }
     }
@@ -1371,7 +1366,7 @@ async function buildLivePost(target) {
   if (target.category !== 'event') {
     try {
       const { fetchBusyness } = await import('./lib/besttime.mjs');
-      const bz = await fetchBusyness(place.name, place.address);
+      const bz = await fetchBusyness(place.name, place.address, place);
       if (bz) {
         // Clamp to the venue's real opening hours BEFORE storing — this stored
         // object is what the fact box and BestTimeTool render, and unclamped it
