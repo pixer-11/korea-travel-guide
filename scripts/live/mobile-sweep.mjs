@@ -56,7 +56,14 @@ for (const l of LANGS) for (const p of PATHS) {
         if (!tw.currentNode.nodeValue.trim() || !el || ['SCRIPT', 'STYLE', 'NOSCRIPT', 'TEMPLATE'].includes(el.tagName)) continue;
         // An SVG label's px are drawing units, scaled with the picture.
         if (el.closest('svg') || !el.checkVisibility({ checkOpacity: true, checkVisibilityCSS: true })) continue;
-        const px = parseFloat(getComputedStyle(el).fontSize);
+        let px = parseFloat(getComputedStyle(el).fontSize);
+        // Zero is a word put away on purpose: on the home day scene a closed hour's number
+        // gives way to a dot. What stands in for it is what gets read, so that is measured;
+        // a zero with nothing in its place still fails (2026-12-28).
+        if (px === 0) {
+          const stand = ['::before', '::after'].map((q) => getComputedStyle(el, q)).find((c) => !['none', 'normal', '""'].includes(c.content));
+          if (stand) px = parseFloat(stand.fontSize);
+        }
         if (px < 11.99) small[`${el.tagName.toLowerCase()}.${String(el.className).trim().split(/ +/)[0]}<${String(el.parentElement.className || el.parentElement.tagName).split(' ')[0]}`] = px;
       }
       // Thin tap targets (11-08), by name: a link inside a sentence is exempt, and a scan can't tell.
