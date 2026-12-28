@@ -44077,6 +44077,12 @@
   "reason": "publish gate: Shows mausoleum structures with path, matches venue type",
   "at": "2026-12-22T08:12:15.061Z"
  },
+ "taraz-akyrtas\u0001https://fastly.4sqi.net/img/general/original/34408156_3oJyWzvHmh63yIQ84XdA4EDMmY6NBJ07X3sC9_c-YFk.jpg": {
+  "slug": "taraz-akyrtas",
+  "verdict": "MATCH",
+  "reason": "publish gate: Ancient ruins with modern shelter matching Akyrtas site",
+  "at": "2026-12-28T08:12:38.017Z"
+ },
  "taraz-karakhan-mausoleum\u0001https://upload.wikimedia.org/wikipedia/commons/4/49/Karakhan_Mausoleum_%285522290168%29.jpg": {
   "slug": "taraz-karakhan-mausoleum",
   "verdict": "MATCH",

@@ -59603,5 +59603,33 @@
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T07:29:14.683Z"
+ },
+ "es/taraz-akyrtas": {
+  "hash": "f198a75b6aa2",
+  "score": 0,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-28T08:18:55.140Z"
+ },
+ "ja/taraz-akyrtas": {
+  "hash": "f2767642edd9",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "同時代の都市の多くが粘土で築かれたシルクロードにあって、この点だけでも異彩を放っています。",
+  "at": "2026-12-28T08:18:59.724Z"
+ },
+ "ko/taraz-akyrtas": {
+  "hash": "282ead2de698",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "주변에 마을 하나 없어서, 고요함 자체가 이곳 여행의 큰 부분을 차지합니다.",
+  "at": "2026-12-28T08:19:03.253Z"
+ },
+ "zh/taraz-akyrtas": {
+  "hash": "7b07ed824bcf",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "仅凭这一点，它就显得与众不同。",
+  "at": "2026-12-28T08:19:03.882Z"
  }
 }
