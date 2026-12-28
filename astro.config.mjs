@@ -909,6 +909,7 @@ import rehypeMidCta from './src/lib/rehype-mid-cta.mjs';
 import rehypeLocalizeLinks from './src/lib/rehype-localize-links.mjs';
 import rehypeCjkQuotes from './src/lib/rehype-cjk-quotes.mjs';
 import remarkCjkEmphasis from './src/lib/remark-cjk-emphasis.mjs';
+import remarkBracketNames from './src/lib/remark-bracket-names.mjs';
 
 export default defineConfig({
   site: SITE,
@@ -917,7 +918,7 @@ export default defineConfig({
   // and measured, in the stand-in fonts (2026-12-26).
   vite: { server: { fs: { allow: [__dirname, realpathSync(join(__dirname, 'node_modules'))] } } },
   markdown: {
-    remarkPlugins: [remarkCjkEmphasis],
+    remarkPlugins: [remarkCjkEmphasis, remarkBracketNames],
     rehypePlugins: [rehypeMidCta, rehypeLocalizeLinks, rehypeCjkQuotes],
   },
   integrations: [
