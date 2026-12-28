@@ -75,7 +75,7 @@ faq:
   - q: How do I get to Al Khayma Heritage Restaurant without a car?
     a: Take the Dubai Metro Green Line to Sharaf DG Station, called Al Fahidi until 2020, then walk about 10-15 minutes through the Al Fahidi Historical Neighbourhood, or cross via abra ferry from Deira to a Bur Dubai dock nearby.
   - q: Is it expensive?
-    a: It's mid-range (price level 2 out of 4) — pricier than a casual cafe but well below fine-dining, reflecting its home-style Emirati menu and setting.
+    a: It's mid-range — pricier than a casual cafe but well below fine-dining, reflecting its home-style Emirati menu and setting.
   - q: Do I need a reservation?
     a: It's very popular with nearly 18,000 reviews, so booking ahead or arriving at opening for lunch is strongly recommended, especially for dinner.
   - q: How long should I plan to stay?
@@ -84,7 +84,7 @@ faq:
     a: October through April is more comfortable for the courtyard seating; within the day, lunch or early evening tends to be calmer than peak dinner hours.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: little-india-former-house-of-tan-teng-niah
-srcHash: 'c676c139f3c2'
+srcHash: 'a9741581a055'
 title: 陈东龄故居：新加坡小印度旅行指南
 description: 陈东龄故居（Former House of Tan Teng Niah）位于Kerbau Road 37号，是小印度仅存的一座华人别墅。这座两层大宅建于1900年，如今外墙漆成了鲜亮的马卡龙色。
 quickAnswer: 陈东龄故居（Former House of Tan Teng Niah）位于Kerbau Road 37号，是小印度仅存的一座华人别墅。这座两层大宅建于1900年，如今外墙漆成了鲜亮的马卡龙色。它并非博物馆，而是私人商业建筑，只能在街边免费观赏。2026年底建筑因翻修关闭，不过这里本来就只能看外观，对参观影响不大，15-20分钟就足够了。看完可以顺着Kerbau Road往竹脚中心或实龙岗路方向走走，行程衔接很方便。

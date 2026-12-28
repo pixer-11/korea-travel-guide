@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: incheon-haesong-ssambap
-srcHash: '8bee414e8256'
+srcHash: 'f3bca20737b1'
 title: 'Haesong Ssambap: dónde comer en Incheon'
 description: Haesong Ssambap es un restaurante de ssambap (arroz envuelto en hojas) grande y muy conocido en Yeongjong-gu, Incheon, cerca del Aeropuerto Internacional de Incheon, una parada práctica antes de un vuelo de tarde o de noche, o después de aterrizar.
 quickAnswer: Haesong Ssambap es un restaurante de ssambap (arroz envuelto en hojas) grande y muy conocido en Yeongjong-gu, Incheon, cerca del Aeropuerto Internacional de Incheon, una parada práctica antes de un vuelo de tarde o de noche, o después de aterrizar. Puede esperar una mesa llena de banchan y hojas de lechuga y perilla. El set estrella incluye arroz cocido en una olla de piedra, caracoles de agua dulce con pasta de soja y cerdo salteado con salsa picante. Conviene ir fuera del horario punta (12–13 h y 18–19:30 h) para evitar esperas, y llegar con hambre, ya que las raciones están pensadas para compartir.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo se llega a Haesong Ssambap desde el Aeropuerto Internacional de Incheon?
     a: El trayecto en taxi desde cualquiera de las dos terminales dura entre 10 y 15 minutos, ya que el restaurante está en la isla de Yeongjong, en Yeongjong-gu, sin parada de metro cercana. Conviene tener a mano la dirección en coreano (인천광역시 영종구 공항서로 177) para mostrársela al conductor.
   - q: ¿Cuánto cuesta comer allí?
-    a: El precio se sitúa en un nivel moderado para un restaurante coreano (nivel 2 de 4), y lo habitual es pedir un set para compartir en lugar de platos individuales. Conviene confirmar los precios actuales del menú en el propio local, ya que pueden variar.
+    a: El precio se sitúa en un nivel moderado para un restaurante coreano, y lo habitual es pedir un set para compartir en lugar de platos individuales. Conviene confirmar los precios actuales del menú en el propio local, ya que pueden variar.
   - q: ¿Cuánto tiempo hay que reservar para la visita?
     a: Una comida completa de ssambap, con banchan y arroz cocido en una olla de piedra, suele llevar entre 45 y 60 minutos, un tiempo que encaja bien en una escala si se deja margen adicional para el control de seguridad y el check-in del aeropuerto después.
   - q: ¿Es una buena opción para comer rápido antes de un vuelo?

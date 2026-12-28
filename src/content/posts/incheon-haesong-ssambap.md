@@ -35,7 +35,7 @@ faq:
   - q: How do I get to Haesong Ssambap from Incheon International Airport?
     a: It's roughly a 10–15 minute taxi ride from either terminal, since it's located on Yeongjong Island in Yeongjong-gu without a direct subway stop nearby. Have the Korean address 인천광역시 영종구 공항서로 177 ready for the driver.
   - q: How much does a meal cost?
-    a: It falls in a moderate price bracket for Korean restaurants (price level 2 of 4), typically ordered as a shared set rather than individual dishes. Confirm current menu prices on-site, as they can change.
+    a: It falls in a moderate price bracket for Korean restaurants, typically ordered as a shared set rather than individual dishes. Confirm current menu prices on-site, as they can change.
   - q: How long should I plan to stay?
     a: A full ssambap meal with banchan and stone-pot rice usually takes 45–60 minutes, which fits comfortably into a layover if you allow buffer time for airport security and check-in afterward.
   - q: Is it good for a quick meal before a flight?

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ho-chi-minh-city-ben-nghe-street-food
-srcHash: '7dba12265cf0'
+srcHash: 'ffc8a5cc881a'
 title: 'Ben Nghe Street Food: dónde comer en Ho Chi Minh'
 description: 'Ben Nghe Street Food (134 Nam Kỳ Khởi Nghĩa, Distrito 1) es un extenso patio de comidas al aire libre que reúne decenas de puestos de comida callejera vietnamita en un espacio techado y adaptado para turistas: carnes a la parrilla, mariscos, pho, banh xeo y cocos frescos incluidos.'
 quickAnswer: 'Ben Nghe Street Food (134 Nam Kỳ Khởi Nghĩa, Distrito 1) es un extenso patio de comidas al aire libre que reúne decenas de puestos de comida callejera vietnamita en un espacio techado y adaptado para turistas: carnes a la parrilla, mariscos, pho, banh xeo y cocos frescos incluidos. Es una buena opción si quieres variedad de comida callejera sin tener que ir de puesto en puesto por la calle, aunque los precios son algo más altos que comer en un solo carrito. Ve con hambre, ve en grupo para compartir platos, y prepárate para un ambiente animado, con humo y bancos de plástico, que se disfruta mejor por la noche.'
@@ -9,7 +9,7 @@ faq:
   - q: ¿Dónde está exactamente Ben Nghe Street Food?
     a: En 134 Nam Kỳ Khởi Nghĩa, Distrito 1, Ho Chi Minh City, a poca distancia a pie de la Catedral de Notre-Dame (Notre-Dame Cathedral Basilica) y la Oficina Central de Correos (Central Post Office).
   - q: ¿Cuánto cuesta comer allí?
-    a: Los precios están en el rango económico (nivel de precio 1), aunque un poco más altos que comprar en un solo carrito callejero independiente, ya que los platos se piden a la carta en varios puestos distintos.
+    a: Los precios están en el rango económico, aunque un poco más altos que comprar en un solo carrito callejero independiente, ya que los platos se piden a la carta en varios puestos distintos.
   - q: ¿Cuál es el mejor momento para ir?
     a: A primera hora de la noche, entre las 6 y las 9 pm, cuando las parrillas están encendidas y el ambiente es más animado; entre semana hay menos gente que los fines de semana.
   - q: ¿Cómo llego desde los hoteles del centro?

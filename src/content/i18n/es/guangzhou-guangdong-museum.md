@@ -1,60 +1,59 @@
 ---
 lang: es
 slug: guangzhou-guangdong-museum
-srcHash: '65eea37f40b1'
+srcHash: '464b76e0c181'
 title: 'Museo de Guangdong: Guía de viaje de Guangzhou (4,3★)'
-description: 'El Museo de Guangdong se ubica en el distrito financiero de Zhujiang New Town, justo al lado de la Ópera de Guangzhou y la Biblioteca de Guangzhou. 4,3★ (343 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Museo de Guangdong se ubica en el distrito financiero de Zhujiang New Town, justo al lado de la Ópera de Guangzhou y la Biblioteca de Guangzhou. Abre de martes a domingo, de 9:00 a 17:00 (cerrado los lunes), y la entrada es gratuita, aunque hay que reservar el boleto en línea o en taquilla. Conviene dedicarle entre dos y tres horas para recorrer con calma las salas de cerámica, talla en madera de Chaozhou e historia natural.
+description: El Museo de Guangdong es gratuito, pero hay que reservar hora por WeChat con nombre y documento. Turnos, última entrada y por qué planta empezar. 4,3★ (343 reseñas).
+quickAnswer: El Museo de Guangdong es gratuito, pero todos los visitantes necesitan una reserva nominal con hora, que se hace en la cuenta oficial del museo en WeChat. Los turnos nuevos salen a las 22:00, con siete días de antelación. Abre de martes a domingo de 9:00 a 17:00, con última entrada a las 16:00, y cierra los lunes salvo que sean festivo nacional. Entre por la puerta oeste con el pasaporte que usó para reservar, empiece por la cuarta planta y vaya bajando. Calcule de dos a tres horas.
 faq:
-  - q: ¿La entrada al Museo de Guangdong es gratuita?
-    a: Sí, la entrada es gratuita, pero normalmente hay que reservar un boleto con horario asignado en línea (a través de la cuenta de WeChat o el sitio web del museo) o en taquilla presentando identificación o pasaporte.
-  - q: ¿Cuál es el horario de apertura?
-    a: De martes a domingo, de 9:00 a 17:00. Permanece cerrado todo el día los lunes, así que conviene evitar planear la visita ese día.
-  - q: ¿Cómo llego en metro?
-    a: Tome la Línea 3 o la Línea 5 del metro hasta la estación Zhujiang New Town y camine unos 10-15 minutos, o use la Línea APM hasta la estación Guangzhou Opera House, a unos cinco minutos a pie del museo.
-  - q: ¿Cuánto tiempo debo reservar para la visita?
-    a: Entre dos y tres horas alcanzan para recorrer sin prisas las galerías principales de cerámica, talla en madera e historia natural.
-  - q: ¿Qué hay cerca para aprovechar el día?
-    a: Tanto la Ópera de Guangzhou como la Biblioteca de Guangzhou están a cinco minutos a pie, formando un recorrido cultural sencillo por Zhujiang New Town.
+  - q: ¿Hay que reservar con antelación?
+    a: 'Sí, y los niños también necesitan reserva. Solo se hace en la cuenta oficial del museo en WeChat (广东省博物馆). Si el formulario no acepta su pasaporte, llame al museo: quienes no tienen documento de identidad chino pueden gestionar así la reserva. Los mayores de 65 años pueden registrarse en el momento, con su documento, en el mostrador de grupos.'
+  - q: ¿Cuál es el horario?
+    a: De 9:00 a 17:00 de martes a domingo, con última entrada a las 16:00. Cierra los lunes, excepto cuando coinciden con un festivo nacional.
+  - q: ¿Cómo se llega en metro?
+    a: Tome la línea 3 hasta Zhujiang New Town y salga por la B1, o la línea 5 hasta Liede y salga por la D, a unos 200 metros por la calle Xiancun. En la línea APM, baje en la estación de la Ópera, salga por la B y cruce la plaza Huacheng hasta la puerta oeste del museo.
+  - q: ¿Cuánto dura la visita?
+    a: De dos a tres horas para todo el museo. Si solo dispone de una, elija entre la sala de historia de Guangdong, en la cuarta planta, y los tinteros y las tallas de la tercera.
+  - q: ¿Se puede salir y volver a entrar?
+    a: No. Cada reserva vale para una sola entrada, así que vea todo lo que quiera antes de salir. La cafetería del vestíbulo de la segunda planta está dentro del museo.
 ---
 
-## Por qué ir
+## Un cofre en Zhujiang New Town
 
-Solo el edificio ya justifica el paseo. El exterior del Museo de Guangdong parece una caja tallada con esmero —los arquitectos lo llaman la "Caja de Marfil Tallado"— recubierta de una celosía dorada y perforada que filtra la luz del sol y proyecta patrones geométricos cambiantes sobre el suelo del atrio.
+Por fuera, el museo es una caja oscura con recortes rojos irregulares. El arquitecto hongkonés Rocco Yim la concibió como un cofre lacado y organizó el interior como las bolas de marfil talladas de Guangzhou, con una capa dentro de otra.
 
-En el interior, la colección supera con creces lo que sugiere su modesto número de reseñas. Hay tallas en madera de Chaozhou laqueadas en pan de oro, tinteros de piedra Duan, cerámica histórica procedente de los propios hornos de Guangdong y una sala de textiles y caligrafía con exhibiciones rotativas. Es de esos lugares donde se puede pasear durante una hora sin cruzarse con otro visitante.
+Guarda más de 320.000 piezas y recibe a más de cuatro millones de visitantes al año, así que no cuente con tener las salas para usted solo. Los turnos con reserva limitan la afluencia.
 
-## Cómo llegar
+## Cómo funciona la reserva
 
-El museo se encuentra en el número 2 de Zhujiang Dong Lu, en el distrito de Tianhe, en pleno corazón de Zhujiang New Town. Tome la Línea 3 o la Línea 5 del metro hasta la estación Zhujiang New Town y camine unos 10-15 minutos hacia el sureste, cruzando la plaza del distrito financiero.
+- **Dónde**: solo en la cuenta oficial del museo en WeChat. Ni la página web ni el mostrador dan turnos.
+- **Cuándo**: los turnos aparecen a las 22:00 para el mismo día de la semana siguiente. Para fines de semana y vacaciones escolares, tenga el móvil listo a esa hora.
+- **Quién**: cada visitante con su nombre y su número de documento, niños incluidos. Una cuenta puede reservar para cinco personas como máximo, una vez cada 14 días.
+- **El día de la visita**: llegue dentro de su turno y con el documento de la reserva. Con más de 15 minutos de retraso, la reserva se pierde.
 
-También puede bajarse en la estación Guangzhou Opera House de la Línea APM, que lo deja aún más cerca, a unos cinco minutos a pie. Busque el edificio dorado, bajo y de forma cúbica, cerca de la Ópera de Guangzhou y la Biblioteca de Guangzhou: juntos forman un conjunto cultural que se puede recorrer en una sola tarde.
+## Cómo llegar a la puerta oeste
 
-## Qué ver en el interior
+Los visitantes individuales entran por la puerta oeste, la que da a la plaza Huacheng. El camino más agradable es desde la estación de la Ópera, en la línea APM: salida B y luego la plaza, con la Biblioteca y la Ópera de Guangzhou alrededor. El trayecto a pie más corto es desde Liede, en la línea 5.
 
-Comience por el tercer piso, donde las galerías de cerámica recorren la historia de los hornos de Guangdong, desde el celadón de la dinastía Tang hasta la porcelana de exportación de la dinastía Qing fabricada para el comercio europeo. La sala de talla en madera de Chaozhou es la gran sorpresa: biombos y paneles de altar dorados, tallados con tanta profundidad que parecen tridimensionales vistos desde lejos.
+## Qué ver, de arriba abajo
 
-No se pierda las salas de historia natural y de formaciones geológicas de Danxia en la planta baja; ofrecen un respiro frente a la cerámica y están sorprendentemente bien logradas. Preste atención a:
+El propio museo aconseja empezar por la cuarta planta.
 
-- La porcelana de exportación fabricada específicamente para los mercados europeos del siglo XVIII
-- Los biombos de talla en madera de Chaozhou laqueados en oro
-- Los tinteros de piedra Duan, apreciados por los calígrafos desde hace siglos
-- Las exhibiciones rotativas de caligrafía y pintura en el piso superior
+- **Cuarta planta**: la historia de Guangdong, de los primeros asentamientos al puerto comercial, y la primera sala de historia natural
+- **Entreplanta de la tercera**: la cerámica y la segunda sala de historia natural
+- **Tercera planta**: los tinteros Duan, de una piedra oscura que los calígrafos chinos aprecian desde hace siglos, las tallas doradas de Chaozhou, la última sala de historia natural y las exposiciones temporales
+
+Si va justo de tiempo, quédese con los tinteros y las tallas de Chaozhou. Son artesanías de Guangdong, así que este es el lugar para verlas.
+
+## Datos prácticos
+
+- Se puede alquilar una audioguía en mandarín, cantonés o inglés presentando el pasaporte
+- Se permite hacer fotos, pero sin flash, trípode ni palo de selfi
+- Hay pocas taquillas, así que deje las maletas en el hotel
+- El vestíbulo de la segunda planta tiene una cafetería, y en la entreplanta de encima hay una zona para comer
 
 ## Cuándo ir
 
-El museo abre de martes a domingo, de 9:00 a 17:00, y permanece cerrado todos los lunes, algo que conviene tener en cuenta al organizar el itinerario en Guangzhou. Como todavía es un destino poco conocido en comparación con los grandes museos nacionales, las mañanas de entre semana justo después de la apertura suelen estar casi vacías.
+El turno de las 9:00 entre semana suele ser el más tranquilo. Los de fines de semana y vacaciones escolares se agotan antes.
 
-Los fines de semana llegan más familias locales, sobre todo por la sección de historia natural con niños, pero incluso entonces rara vez se siente concurrido. Calcule entre dos y tres horas si desea leer los carteles con calma en lugar de solo echar un vistazo.
-
-## Cómo visitarlo como un local
-
-Antes de ir, verifique los requisitos para el boleto y lleve una identificación, ya que suele exigirse registro de entrada.
-
-Como todavía no es una parada abarrotada de turistas, no tendrá que pelear por sacar fotos, aunque los propios habitantes de la ciudad lo consideran más bien un paseo tranquilo entre semana que un destino de gran atractivo. Vista ropa cómoda, ya que las galerías se distribuyen en varios pisos con pocos asientos disponibles.
-
-Sáltese el bullicio de la tienda de regalos y diríjase mejor a las ventanas del último piso, con vistas al río Perla: es una de las mejores panorámicas gratuitas del perfil urbano del distrito financiero. La mayoría de los visitantes se la pierde porque sale directamente desde la planta baja.
-
-Complemente la visita con un paseo hasta la Ópera o la Biblioteca de Guangzhou: los tres lugares están a solo cinco minutos a pie entre sí, lo que permite armar un recorrido cultural natural de medio día. Evite llegar justo antes del cierre, ya que el personal de seguridad comienza a cerrar algunas secciones con antelación.
-
-Lleve una botella de agua, ya que las opciones de comida dentro del museo son limitadas y la plaza circundante puede implicar una caminata más larga de lo esperado hasta los restaurantes, algo poco habitual en pleno distrito financiero.
+El museo combina bien con la noche. A la hora del cierre, la gente se reúne en la plaza Huacheng y en la ribera de Haixinsha para ver cómo se ilumina la Torre de Guangzhou al otro lado del agua.

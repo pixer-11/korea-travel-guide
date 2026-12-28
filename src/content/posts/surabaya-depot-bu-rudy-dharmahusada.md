@@ -92,7 +92,7 @@ faq:
   - q: What should I order?
     a: Try the ayam or bebek goreng (fried chicken or duck) with a sambal of your choice, plus rempeyek. The crispy peanut-or-anchovy cracker the depot is best known for. It's also sold pre-packed for takeaway, which most repeat visitors buy in bulk.
 aiGenerated: true
-updatedDate: '2026-11-18'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
@@ -111,7 +111,7 @@ On-site or roadside parking exists but fills up fast during peak hours, so allow
 
 The menu centers on Surabaya/East Javanese comfort food: ayam goreng (fried chicken), and bebek goreng (fried duck), both served with a choice of sambal that ranges from sweetish to fiercely spicy. Empal (fried seasoned beef), and the various sayur (vegetable side dishes) round out a typical plate. The signature item most people mention is rempeyek (the brittle, deep-fried cracker studded with peanuts or tiny anchovies), which is sold in take-away packs precisely because so many diners want to bring it home or give it as oleh-oleh (a travel gift) for family back home.
 
-Portions are generous and pricing sits in the mid-range for Surabaya (price level 2), making it accessible for a full family meal without being a splurge.
+Portions are generous and pricing sits in the mid-range for Surabaya, making it accessible for a full family meal without being a splurge.
 
 ## When to go
 

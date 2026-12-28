@@ -46,7 +46,7 @@ faq:
   - q: How do I order at Sant' Eustachio Caffè?
     a: Pay at the register first, then take your receipt to the bar counter and tell the barista what you want — say "un caffè" for standard espresso or "un caffè speciale" for the sweetened house version. Say "senza zucchero" if you don't want it sweetened, since sweet is the default here.
   - q: Is Sant' Eustachio Caffè expensive?
-    a: It's a mid-range coffee bar (price level 2), so a standing espresso costs roughly the same as other central Rome bars, though sitting at a table, if offered, typically adds a surcharge as is standard across Italy.
+    a: It's a mid-range coffee bar, so a standing espresso costs roughly the same as other central Rome bars, though sitting at a table, if offered, typically adds a surcharge as is standard across Italy.
   - q: What's the best time to avoid crowds?
     a: It's a very popular, well-reviewed stop, so expect lines mid-morning through early afternoon when visitors pass between the Pantheon and Piazza Navona. Going right at opening or in the evening gets you closer to the front of the counter.
   - q: How close is it to the Pantheon?
@@ -55,7 +55,7 @@ faq:
     a: Most visitors are in and out in 10-15 minutes, standing at the counter for a quick espresso. It's a stop on a walking route through the historic center, not a sit-down café.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-08'
+updatedDate: '2026-12-28'
 ---
 
 ## Why this bar, and not another one

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: los-angeles-grand-central-market
-srcHash: 'e3d3aa7757d3'
+srcHash: '6e5973167f39'
 title: 'Grand Central Market: Guía de viaje de Los Ángeles (4.5★)'
 description: Grand Central Market es un mercado gastronómico de 1917 en Broadway, en el centro de Los Ángeles (Downtown LA), repleto de decenas de puestos que van desde tacos hasta ramen y ostras frescas. 4.5★ (37,230 reseñas). Lo que dicen los visitantes, horarios y consejos.
 quickAnswer: Grand Central Market es un mercado gastronómico de 1917 en Broadway, en el centro de Los Ángeles (Downtown LA), repleto de decenas de puestos que van desde tacos hasta ramen y ostras frescas. Abre todos los días de 8am a 9pm, y aunque los fines de semana se llena de 11am a 7pm, una visita temprano por la mañana o a última hora de la tarde te permite sentarte sin problema. A pesar del nombre, hoy en día es un lugar muy popular —no un hallazgo escondido—, así que elegir bien el momento importa más que encontrarlo.
@@ -50,7 +50,7 @@ El mercado abre a las 8am y permanece abierto hasta las 9pm todos los días de l
 
 Los fines de semana se llenan rápido, con la mayor afluencia entre 11am y 7pm. Si puedes, apunta a llegar justo a las 8am, o espera hasta después de las 7pm, cuando la multitud se reduce y los puestos van cerrando pero siguen atendiendo.
 
-Las mañanas de días de semana antes de las 11am son, en general, el momento más tranquilo, tanto en días de semana como en fines de semana. Es tu mejor oportunidad para conseguir asiento sin tener que dar vueltas por la sala primero.
+Las mañanas entre semana, antes de las 11am, son en general el momento más tranquilo. Es tu mejor oportunidad para conseguir asiento sin tener que dar vueltas por la sala primero.
 
 ## Cómo visitarlo como un local
 

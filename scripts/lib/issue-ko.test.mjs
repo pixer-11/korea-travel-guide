@@ -171,6 +171,7 @@ test('every validate-content message shape has Korean of its own', () => {
     `FILLER "A Visitor's Guide" in title (title-rule regression): ${f}`,
     `IMAGE TRACKING-QUERY — hero URL carries utm params (content blockers will hide this photo): ${f}`,
     `LLM-NOTE leaked in posts/${f} — the writer talking to itself: "Here is the repaired markdown body:"`,
+    `FIELD-NAME in posts/${f}: "priceLevel" — a key of our own data stands in a sentence`,
     `BODY-H1 in posts/${f}: "# Eight days, one trophy" gives the page a second <h1> — a section starts with "##"`,
     `STUB-BODY: ${f} — 120-char article ("…end")`,
     `PROMPT-LEAK: ${f} — body opens with model scaffolding ("Here is…")`,

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: varanasi-ramnagar-fort
-srcHash: 'a115baa2752d'
+srcHash: 'a319d8cad920'
 title: 'Fuerte de Ramnagar: guía de viaje de Varanasi (4.2★)'
 description: El Fuerte de Ramnagar se alza en Ramnagar, en la orilla oriental del Ganges, frente al centro de Varanasi. Con una valoración de 4.2★ (37,678 reseñas), le contamos qué opinan los visitantes, cuáles son sus horarios y algunos consejos prácticos.
 quickAnswer: En la orilla oriental del Ganges, justo enfrente del centro de Varanasi, se encuentra Ramnagar, y allí se alza su fuerte. Esta fortaleza de arenisca del siglo XVIII sigue siendo la residencia familiar del maharajá de Benarés, y en su museo se exponen automóviles antiguos, trajes reales y una armería. Abre de 10:00 AM a 5:00 PM. Conviene dedicarle entre 1.5 y 2 horas y llegar por la mañana para recorrer con calma tanto el museo como las murallas que dan al río.
@@ -20,7 +20,7 @@ faq:
 
 ## Al otro lado del río, frente a los ghats
 
-Todos los ghats de Varanasi miran hacia el este, de modo que lo que se contempla desde ellos es la orilla opuesta. En esa ribera, aguas arriba de Assi Ghat, destaca un gran edificio de tono claro: el Fuerte de Ramnagar. Construido con arenisca de Chunar de color crema rojizo, cuenta con patios, balcones tallados y unos muros que descienden en vertical hasta el agua.
+Todos los ghats de Varanasi miran hacia el este, de modo que lo que se contempla desde ellos es la orilla opuesta. En esa ribera, aguas arriba de Assi Ghat, destaca un gran edificio de tono claro: el Fuerte de Ramnagar. Construido con arenisca de Chunar de color crema, cuenta con patios, balcones tallados y unos muros que descienden en vertical hasta el agua.
 
 Su construcción se debe al rajá Balwant Singh, hacia 1750. Hoy sigue siendo la casa solariega del Kashi Naresh, el maharajá hereditario de Benarés, por lo que una parte del fuerte es residencia privada. Los visitantes pueden recorrer el ala del museo, los patios y la terraza que se asoma al río.
 

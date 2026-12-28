@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: seoul-eid-halal-korean-food
-srcHash: 'e27d88de706d'
+srcHash: '0328269acdd3'
 title: 'EID Halal Korean Food: dónde comer en Seúl'
 description: EID Halal Korean Food es un restaurante pequeño y sin pretensiones en la zona de Usadan-ro, en Itaewon (cerca de la Mezquita Central de Seúl), donde se sirven platos coreanos certificados como halal, entre ellos bulgogi halal, dak-galbi y pollo frito coreano.
-quickAnswer: EID Halal Korean Food es un restaurante pequeño y sin pretensiones en la zona de Usadan-ro, en Itaewon (cerca de la Mezquita Central de Seúl), donde se sirven platos coreanos certificados como halal, entre ellos bulgogi halal, dak-galbi y pollo frito coreano. Conviene ir a la hora de comer o a media tarde para cenar temprano; hay que contar con una pequeña espera dada su reputación de 4,5 estrellas en casi 1.200 reseñas. Merece la pena combinar la comida con un paseo hasta la mezquita y la calle del mercado de Islam Central Masjid. Es un local de precio medio para la ciudad (nivel de precio 2).
+quickAnswer: EID Halal Korean Food es un restaurante pequeño y sin pretensiones en la zona de Usadan-ro, en Itaewon (cerca de la Mezquita Central de Seúl), donde se sirven platos coreanos certificados como halal, entre ellos bulgogi halal, dak-galbi y pollo frito coreano. Conviene ir a la hora de comer o a media tarde para cenar temprano; hay que contar con una pequeña espera dada su reputación de 4,5 estrellas en casi 1.200 reseñas. Merece la pena combinar la comida con un paseo hasta la mezquita y la calle del mercado de Islam Central Masjid. Es un local de precio medio para la ciudad.
 faq:
   - q: ¿Cómo se llega a EID Halal Korean Food?
     a: Hay que tomar la Línea 6 hasta la estación de Itaewon, salir por la Salida 3 y caminar cuesta arriba entre 10 y 12 minutos por Usadan-ro en dirección a la Mezquita Central de Seúl; el restaurante está en Usadan-ro 10-gil, justo debajo de la mezquita.
   - q: ¿Cuánto cuesta comer allí?
-    a: Es un local de precio medio (nivel de precio 2) para la ciudad; conviene confirmar los precios actuales del menú en el propio local, ya que pueden variar.
+    a: Es un local de precio medio para la ciudad; conviene confirmar los precios actuales del menú en el propio local, ya que pueden variar.
   - q: ¿Cuál es el mejor momento para ir y evitar las multitudes?
     a: Los días de semana a primera hora de la tarde, entre las 14:30 y las 17:00, suelen ser los momentos más tranquilos. Es mejor evitar los viernes al mediodía, cuando la calle se llena tras la oración del Jummah en la mezquita vecina.
   - q: ¿La comida tiene realmente certificación halal?

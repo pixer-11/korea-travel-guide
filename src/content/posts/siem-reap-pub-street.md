@@ -73,7 +73,7 @@ faq:
       a central-town nightlife strip, not near the temple complex.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-20'
+updatedDate: '2026-12-28'
 ---
 
 Pub Street runs a single short block off Street 08 in the Old Market district, but it packs in more neon and noise per square metre than anywhere else in Cambodia. The road itself closes to cars at night, so the street becomes a walkway wedged between bar fronts, fish-spa tanks and pizza counters. Rated 4.4 stars across more than 7,000 reviews, it's firmly on the well-trodden tourist circuit, not a quiet find.
@@ -87,7 +87,7 @@ Pub Street is short: one main lane plus the alleys feeding into it, all within K
 - Red Piano, a colonial-style corner spot popular for cocktails
 - Side alleys leading into the Old Market night market for food stalls and souvenirs
 
-The whole area runs 24 hours, but the pubs and clubs really only fill up after dark; daytime it's mostly empty tables and shuttered shutters.
+The whole area runs 24 hours, but the pubs and clubs really only fill up after dark; daytime it's mostly empty tables and closed shutters.
 
 ## Night market spillover
 

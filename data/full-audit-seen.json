@@ -2311,19 +2311,10 @@
   "result": null
  },
  "kaohsiung-kaohsiung-city-temple-of-confucius": {
-  "bodyHash": "efb11266078b",
+  "bodyHash": "b98ac0282188",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-09-19T20:59:01.976Z",
-  "result": {
-   "category": "attraction",
-   "region": "Kaohsiung",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "there's no burning incense here, Confucian ritual keeps things spare"
-    }
-   ]
-  }
+  "at": "2026-12-28T07:26:55.270Z",
+  "result": null
  },
  "antalya-perge-ancient-city": {
   "bodyHash": "653578b59304",
@@ -2975,19 +2966,10 @@
   "result": null
  },
  "guangzhou-guangzhou-tv-tower": {
-  "bodyHash": "46f823767b79",
+  "bodyHash": "240c928e34c9",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-09-19T20:59:20.497Z",
-  "result": {
-   "category": "attraction",
-   "region": "Guangzhou",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "since this attraction still flies under the radar compared to bigger-name towers elsewhere in China"
-    }
-   ]
-  }
+  "at": "2026-12-28T07:26:55.270Z",
+  "result": null
  },
  "kolkata-eco-park": {
   "bodyHash": "73c20fc37358",
@@ -3072,19 +3054,10 @@
   }
  },
  "mont-saint-michel-tour-gabriel": {
-  "bodyHash": "6c4bea0d4c68",
+  "bodyHash": "d38f4c7588ce",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-09-19T20:58:40.077Z",
-  "result": {
-   "category": "attraction",
-   "region": "Mont Saint-Michel",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "a Museum-classified site off the main pedestrian spine"
-    }
-   ]
-  }
+  "at": "2026-12-28T07:26:55.270Z",
+  "result": null
  },
  "rishikesh-rajaji-tiger-reserve": {
   "bodyHash": "cb4329475ebc",
@@ -3464,19 +3437,10 @@
   "result": null
  },
  "siem-reap-srah-srang": {
-  "bodyHash": "c01695545353",
+  "bodyHash": "ec9c40325db8",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-09-19T20:58:45.949Z",
-  "result": {
-   "category": "attraction",
-   "region": "Siem Reap",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "built in stages during the Angkor period, with its sandstone terrace added later, which is the era that gives it its current stone terrace"
-    }
-   ]
-  }
+  "at": "2026-12-28T07:26:55.270Z",
+  "result": null
  },
  "siem-reap-preah-khan-temple": {
   "bodyHash": "a34261e56f42",
@@ -4451,19 +4415,10 @@
   "result": null
  },
  "siem-reap-pub-street": {
-  "bodyHash": "fd8fb00465a4",
+  "bodyHash": "ea980676eb7d",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-09-19T20:58:09.675Z",
-  "result": {
-   "category": "attraction",
-   "region": "Siem Reap",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "shuttered shutters"
-    }
-   ]
-  }
+  "at": "2026-12-28T07:26:55.270Z",
+  "result": null
  },
  "chiba-aobanomori-park": {
   "bodyHash": "a995882e1725",
@@ -5084,7 +5039,7 @@
  "hua-hin-mrigadayavan-palace": {
   "bodyHash": "378cec012dd1",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-09-19T20:58:31.056Z",
+  "at": "2026-12-28T07:26:55.270Z",
   "result": {
    "category": "attraction",
    "region": "Hua Hin",
@@ -5287,24 +5242,10 @@
   "result": null
  },
  "harbin-zhaolin-park": {
-  "bodyHash": "597e5adbea23",
+  "bodyHash": "9e68c7bd5ba5",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-14T18:40:34.519Z",
-  "result": {
-   "slug": "harbin-zhaolin-park",
-   "category": "attraction",
-   "region": "Harbin",
-   "prose": [
-    {
-     "type": "invented-specifics",
-     "quote": "Weekends see the heaviest footfall from 7am to 12pm, 2pm to 6pm and 10pm to 11pm"
-    },
-    {
-     "type": "invented-specifics",
-     "quote": "aim for 6pm to 10pm instead"
-    }
-   ]
-  }
+  "at": "2026-12-28T07:26:55.270Z",
+  "result": null
  },
  "bukit-timah-former-ford-factory": {
   "bodyHash": "d6a77c9aa43d",
@@ -5523,27 +5464,10 @@
   "result": null
  },
  "guangzhou-guangdong-museum": {
-  "bodyHash": "11ec0f874cd6",
+  "bodyHash": "6a3f2684c40a",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-09-19T20:59:24.737Z",
-  "result": {
-   "category": "attraction",
-   "region": "Guangzhou",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "Guangzhou Opera House and the Guangzhou Library, they form a cultural cluster"
-    },
-    {
-     "type": "other-glaring",
-     "quote": "Dress comfortably, the galleries span several floors with limited seating."
-    },
-    {
-     "type": "invented-specifics",
-     "quote": "entry registration is typically required"
-    }
-   ]
-  }
+  "at": "2026-12-28T07:26:55.270Z",
+  "result": null
  },
  "hualien-hualien-cultural-and-creative-industries-park": {
   "bodyHash": "77af58621db6",
@@ -6136,9 +6060,9 @@
   "result": null
  },
  "cebu-carbon-market": {
-  "bodyHash": "7ce51fd24423",
+  "bodyHash": "d9be4e7b40e7",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-03T21:45:23.522Z",
+  "at": "2026-12-28T07:26:55.270Z",
   "result": null
  },
  "seville-mercado-de-la-encarnacion": {
@@ -6954,20 +6878,10 @@
   "result": null
  },
  "rome-villa-borghese": {
-  "bodyHash": "39f1382fc1a7",
+  "bodyHash": "e30cb7298ca7",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-03T21:45:31.321Z",
-  "result": {
-   "slug": "rome-villa-borghese",
-   "category": "attraction",
-   "region": "Rome",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "roughly 7am to 11pm outside that midday peak"
-    }
-   ]
-  }
+  "at": "2026-12-28T07:26:55.270Z",
+  "result": null
  },
  "tashkent-amir-temur-xiyoboni": {
   "bodyHash": "53be92e314db",
@@ -7384,26 +7298,16 @@
   "result": null
  },
  "harbin-harbin-ice-snow-world": {
-  "bodyHash": "9ab610e98d5c",
+  "bodyHash": "4901c17ae5c2",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-09-26T21:31:49.988Z",
+  "at": "2026-12-28T07:40:28.727Z",
   "result": null
  },
  "ubud-campuhan-ridge-walk": {
-  "bodyHash": "a6656a408279",
+  "bodyHash": "faf3c0670669",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-09-26T21:31:50.164Z",
-  "result": {
-   "slug": "ubud-campuhan-ridge-walk",
-   "category": "hidden-gem",
-   "region": "Ubud",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "shoulder-to-shoulper"
-    }
-   ]
-  }
+  "at": "2026-12-28T07:26:55.270Z",
+  "result": null
  },
  "samarkand-registan-square": {
   "bodyHash": "13978d608478",
@@ -8558,20 +8462,10 @@
   "result": null
  },
  "london-borough-market": {
-  "bodyHash": "5269858f011a",
+  "bodyHash": "80ea1e5e056c",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-07T22:17:20.025Z",
-  "result": {
-   "slug": "london-borough-market",
-   "category": "restaurant",
-   "region": "London",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "The forecast flags no quiet weekend hour, so your best bet is the 9am Saturday opening, before the busy stretch begins."
-    }
-   ]
-  }
+  "at": "2026-12-28T07:26:55.270Z",
+  "result": null
  },
  "heidelberg-karlsplatz": {
   "bodyHash": "71020a2ab2ba",
@@ -9821,18 +9715,14 @@
   }
  },
  "london-the-british-museum": {
-  "bodyHash": "e774ece03da3",
+  "bodyHash": "57ac636760ad",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-07T22:17:26.532Z",
+  "at": "2026-12-28T07:26:55.270Z",
   "result": {
    "slug": "london-the-british-museum",
    "category": "hidden-gem",
    "region": "London",
    "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "The typical foot-traffic pattern says weekdays are quiet right across the 10am–6pm window."
-    },
     {
      "type": "invented-specifics",
      "quote": "that is the local custom in free UK museums"
@@ -9945,20 +9835,10 @@
   "result": null
  },
  "london-london-eye": {
-  "bodyHash": "ded02f310b43",
+  "bodyHash": "e414c3f05227",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-03T21:44:51.170Z",
-  "result": {
-   "slug": "london-london-eye",
-   "category": "attraction",
-   "region": "London",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "so neither a morning ride nor a summer-evening ride is possible"
-    }
-   ]
-  }
+  "at": "2026-12-28T07:26:55.270Z",
+  "result": null
  },
  "byron-bay-cape-byron": {
   "bodyHash": "fe5c6fca00cb",
@@ -11125,20 +11005,10 @@
   "result": null
  },
  "lyon-les-grands-buffets-lyonnais": {
-  "bodyHash": "d492634ccebb",
+  "bodyHash": "b781e793c502",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-03T21:45:38.808Z",
-  "result": {
-   "slug": "lyon-les-grands-buffets-lyonnais",
-   "category": "restaurant",
-   "region": "Lyon",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "steady, heavy traffic from noon straight through to 10pm on Saturdays and Sundays"
-    }
-   ]
-  }
+  "at": "2026-12-28T07:26:55.270Z",
+  "result": null
  },
  "jeonju-nambu-market": {
   "bodyHash": "692e9bedcad7",
@@ -11239,9 +11109,9 @@
   }
  },
  "los-angeles-grand-central-market": {
-  "bodyHash": "ed3c4ea9d398",
+  "bodyHash": "6429ec06ccd5",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-03T21:45:41.007Z",
+  "at": "2026-12-28T07:26:55.270Z",
   "result": {
    "slug": "los-angeles-grand-central-market",
    "category": "hidden-gem",
@@ -11250,10 +11120,6 @@
     {
      "type": "invented-specifics",
      "quote": "coddled egg over potato purée in a jar"
-    },
-    {
-     "type": "other-glaring",
-     "quote": "Weekday mornings before 11am are the calmest stretch overall, on both weekdays and weekends alike."
     }
    ]
   }
@@ -14498,20 +14364,10 @@
   "result": null
  },
  "ulaanbaatar-turtle-rock": {
-  "bodyHash": "8574a42ac67f",
+  "bodyHash": "dfd5eb446148",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-17T20:54:52.327Z",
-  "result": {
-   "slug": "ulaanbaatar-turtle-rock",
-   "category": "attraction",
-   "region": "Ulaanbaatar",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "With localSignals pointing to a quieter spot than its fame suggests"
-    }
-   ]
-  }
+  "at": "2026-12-28T07:26:55.270Z",
+  "result": null
  },
  "manchester-the-old-wellington": {
   "bodyHash": "687f10a2f8e7",
@@ -16361,20 +16217,10 @@
   }
  },
  "ulaanbaatar-national-museum-of-mongolia": {
-  "bodyHash": "d4f4fa6e4e9b",
+  "bodyHash": "b49326483c5d",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-07T22:17:05.654Z",
-  "result": {
-   "slug": "ulaanbaatar-national-museum-of-mongolia",
-   "category": "attraction",
-   "region": "Ulaanbaatar",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "carrying some tögrög in case the card machine is down"
-    }
-   ]
-  }
+  "at": "2026-12-28T07:26:55.270Z",
+  "result": null
  },
  "ulaanbaatar-choijin-lama-temple-museum": {
   "bodyHash": "229b7f8d5a1b",
@@ -22785,9 +22631,9 @@
   "result": null
  },
  "seattle-biang-biang-noodles": {
-  "bodyHash": "bcc26a07ccf6",
+  "bodyHash": "48b5bef9d3c7",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-31T21:51:46.834Z",
+  "at": "2026-12-28T07:26:55.270Z",
   "result": {
    "slug": "seattle-biang-biang-noodles",
    "category": "restaurant",
@@ -22800,10 +22646,6 @@
     {
      "type": "invented-specifics",
      "quote": "Cumin-dusted chicken wings, crackling-skinned and fried to order"
-    },
-    {
-     "type": "other-glaring",
-     "quote": "If you're weather-permitting and exploring the neighborhood afterward"
     }
    ]
   }
@@ -22875,9 +22717,9 @@
   "result": null
  },
  "washington-dc-old-ebbitt-grill": {
-  "bodyHash": "d84127006525",
+  "bodyHash": "25bb4557e64d",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-31T21:51:49.387Z",
+  "at": "2026-12-28T07:26:55.270Z",
   "result": {
    "slug": "washington-dc-old-ebbitt-grill",
    "category": "restaurant",
@@ -24944,20 +24786,10 @@
   }
  },
  "varanasi-ramnagar-fort": {
-  "bodyHash": "5f762781dfd7",
+  "bodyHash": "df133eeff147",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-07T22:16:39.243Z",
-  "result": {
-   "slug": "varanasi-ramnagar-fort",
-   "category": "hidden-gem",
-   "region": "Varanasi",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "cream-red Chunar sandstone"
-    }
-   ]
-  }
+  "at": "2026-12-28T07:26:55.270Z",
+  "result": null
  },
  "verona-piazza-delle-erbe": {
   "bodyHash": "066762297508",
@@ -30177,20 +30009,10 @@
   "result": null
  },
  "rome-janiculum-hill": {
-  "bodyHash": "617eb52489b8",
+  "bodyHash": "1b9c66872c8b",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-28T18:41:36.080Z",
-  "result": {
-   "slug": "rome-janiculum-hill",
-   "category": "hidden-gem",
-   "region": "Rome",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "they don't always suit walking early hours"
-    }
-   ]
-  }
+  "at": "2026-12-28T07:26:55.270Z",
+  "result": null
  },
  "los-angeles-eggslut": {
   "bodyHash": "45a6b6e19c7e",
@@ -30985,9 +30807,9 @@
   }
  },
  "harbin-taiyangdao-park": {
-  "bodyHash": "cde5b7647a19",
+  "bodyHash": "f73514bce857",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-05T18:37:34.403Z",
+  "at": "2026-12-28T07:41:24.773Z",
   "result": null
  },
  "sydney-elizabeth-s-bookshop": {
@@ -31613,24 +31435,10 @@
   "result": null
  },
  "paris-les-deux-magots": {
-  "bodyHash": "92c25333a9a9",
+  "bodyHash": "9e439ef88fa3",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-05T18:39:53.004Z",
-  "result": {
-   "slug": "paris-les-deux-magots",
-   "category": "trendy",
-   "region": "Paris",
-   "prose": [
-    {
-     "type": "invented-specifics",
-     "quote": "their own hot chocolate, which arrives thick and dark in a small silver pot"
-    },
-    {
-     "type": "other-glaring",
-     "quote": "The menu leans classic French brasserie, and their own hot chocolate, which arrives thick and dark in a small silver pot."
-    }
-   ]
-  }
+  "at": "2026-12-28T07:26:55.270Z",
+  "result": null
  },
  "rome-saint-peter-s-basilica": {
   "bodyHash": "3bcd42f557eb",
@@ -32171,24 +31979,10 @@
   "result": null
  },
  "siena-piazza-del-campo": {
-  "bodyHash": "37c8deb5b9ff",
+  "bodyHash": "9410ba27ddb1",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-05T18:39:53.005Z",
-  "result": {
-   "slug": "siena-piazza-del-campo",
-   "category": "hidden-gem",
-   "region": "Siena",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "built lower than Florence's towers by deliberate civic agreement, Sienese pride runs deep, but so did the old rivalry-management"
-    },
-    {
-     "type": "invented-specifics",
-     "quote": "Rising from it, the Torre del Mangia climbs over 300 feet"
-    }
-   ]
-  }
+  "at": "2026-12-28T07:26:55.270Z",
+  "result": null
  },
  "nice-cascade-du-chateau": {
   "bodyHash": "07af8bd56c46",
@@ -32279,9 +32073,9 @@
   "result": null
  },
  "seattle-jack-s-fish-spot": {
-  "bodyHash": "d34427a2be68",
+  "bodyHash": "014006b70fa6",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-05T18:39:53.006Z",
+  "at": "2026-12-28T07:26:55.270Z",
   "result": {
    "slug": "seattle-jack-s-fish-spot",
    "category": "restaurant",
@@ -32290,10 +32084,6 @@
     {
      "type": "other-glaring",
      "quote": "arriving before 10am solves that problem too"
-    },
-    {
-     "type": "broken-markdown",
-     "quote": "Payment is straightforward (cash or card both work, and there's no real tipping ritual beyond dropping change in the jar if the counter has one, since this is takeout-style service, not a table with a server. Ordering is simple: look at the chalkboard, know roughly what you want before you reach the counter (the line moves fast and staff appreciate a quick decision), and don't be shy about asking what's freshest that day) the answer changes with the tide and the boats."
     }
    ]
   }
@@ -33785,9 +33575,9 @@
   "result": null
  },
  "seville-seville-marathon-zurich-maraton-de-sevilla": {
-  "bodyHash": "2a25707915ae",
+  "bodyHash": "08779a9cd19d",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-26T18:40:25.523Z",
+  "at": "2026-12-28T07:26:55.270Z",
   "result": {
    "slug": "seville-seville-marathon-zurich-maraton-de-sevilla",
    "category": "event",
@@ -33796,10 +33586,6 @@
     {
      "type": "invented-specifics",
      "quote": "All 20,000 bibs for 2027 had been claimed by April 2026."
-    },
-    {
-     "type": "other-glaring",
-     "quote": "Recovery reaches its height of local life with a slow walk."
     }
    ]
   }
@@ -34069,28 +33855,10 @@
   "result": null
  },
  "los-angeles-santa-monica-pier": {
-  "bodyHash": "564737d7f7d0",
+  "bodyHash": "9e0064320a54",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-12T18:40:35.179Z",
-  "result": {
-   "slug": "los-angeles-santa-monica-pier",
-   "category": "attraction",
-   "region": "Los Angeles",
-   "prose": [
-    {
-     "type": "broken-markdown",
-     "quote": "Start at the arch (the pier's illuminated sign is the classic photo, best taken looking east with the mountains behind it."
-    },
-    {
-     "type": "broken-markdown",
-     "quote": "Pacific Park's rides run on separate ticket pricing from general pier admission, which is free) you only pay if you ride or go into the aquarium."
-    },
-    {
-     "type": "other-glaring",
-     "quote": "best taken looking east with the mountains behind it"
-    }
-   ]
-  }
+  "at": "2026-12-28T07:26:55.270Z",
+  "result": null
  },
  "malaga-jardin-botanico-historico-la-concepcion": {
   "bodyHash": "f89d7e8d53e6",
@@ -34727,9 +34495,9 @@
   "result": null
  },
  "langkawi-kilim-geoforest-park": {
-  "bodyHash": "1ca4645cc53d",
+  "bodyHash": "6f9e99580bee",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-19T18:40:30.554Z",
+  "at": "2026-12-28T07:26:55.270Z",
   "result": {
    "slug": "langkawi-kilim-geoforest-park",
    "category": "hidden-gem",
@@ -34871,28 +34639,10 @@
   }
  },
  "jaipur-suvarna-mahal": {
-  "bodyHash": "bb7d1f811ab2",
+  "bodyHash": "5cb230efe79e",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-12T18:40:35.180Z",
-  "result": {
-   "slug": "jaipur-suvarna-mahal",
-   "category": "restaurant",
-   "region": "Jaipur",
-   "prose": [
-    {
-     "type": "broken-markdown",
-     "quote": "(and it has plenty (a 4.7 rating across more than 3,600 reviews)."
-    },
-    {
-     "type": "broken-markdown",
-     "quote": "\"royal cuisine\") dishes"
-    },
-    {
-     "type": "other-glaring",
-     "quote": "Suvarna Mahal sits inside the palace itself, Rambagh was the maharaja's home before it became a Taj hotel, and the dining room was once used for state banquets."
-    }
-   ]
-  }
+  "at": "2026-12-28T07:26:55.270Z",
+  "result": null
  },
  "jinju-jinju-national-museum": {
   "bodyHash": "33437dac6bf0",
@@ -35179,20 +34929,10 @@
   }
  },
  "udaipur-saheliyon-ki-bari": {
-  "bodyHash": "f50a0645704a",
+  "bodyHash": "1b293ce66b8b",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-12T18:40:35.180Z",
-  "result": {
-   "slug": "udaipur-saheliyon-ki-bari",
-   "category": "attraction",
-   "region": "Udaipur",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "more than 23,000 reviews"
-    }
-   ]
-  }
+  "at": "2026-12-28T07:26:55.270Z",
+  "result": null
  },
  "las-vegas-strat-skypod": {
   "bodyHash": "79f896087adf",
@@ -35823,20 +35563,10 @@
   "result": null
  },
  "los-angeles-la-art-show-2027": {
-  "bodyHash": "5b7c5c513b37",
+  "bodyHash": "8a1261526a30",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-19T18:38:02.722Z",
-  "result": {
-   "slug": "los-angeles-la-art-show-2027",
-   "category": "event",
-   "region": "Los Angeles",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "because prices are never printed anywhere else as reliably"
-    }
-   ]
-  }
+  "at": "2026-12-28T07:26:55.270Z",
+  "result": null
  },
  "kinmen-kinmen-marathon": {
   "bodyHash": "39f86b675821",
@@ -37560,32 +37290,14 @@
  "rome-sant-eustachio-caffe": {
   "bodyHash": "69a8f1322f9a",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-19T18:40:30.554Z",
+  "at": "2026-12-28T07:29:14.683Z",
   "result": null
  },
  "taipei-the-who-cafe": {
-  "bodyHash": "2e039bd9f66c",
+  "bodyHash": "77e421526e6d",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-19T18:40:30.554Z",
-  "result": {
-   "slug": "taipei-the-who-cafe",
-   "category": "trendy",
-   "region": "Taipei",
-   "prose": [
-    {
-     "type": "broken-markdown",
-     "quote": "think thick toast, egg dishes, and pasta alongside the coffee list. Portions are generous enough that a single dish plus a drink is a real meal, not a snack. The second-floor seating is the real reason people come back) light pours"
-    },
-    {
-     "type": "broken-markdown",
-     "quote": "Payment is straightforward (cards are widely accepted across Taipei cafes now, though carrying some cash (NT$) is still a sensible habit generally"
-    },
-    {
-     "type": "broken-markdown",
-     "quote": "The most common misstep visitors make is judging the place by its street-level entrance and walking on) look for the stairwell"
-    }
-   ]
-  }
+  "at": "2026-12-28T07:26:55.270Z",
+  "result": null
  },
  "seoul-dongdaemun-design-plaza-ddp": {
   "bodyHash": "3ad4b94f874a",
@@ -37649,9 +37361,9 @@
   }
  },
  "sokcho-manseok-dakgangjeong-deep-fried-and-braised-chicken": {
-  "bodyHash": "590acadbd004",
+  "bodyHash": "c9da498d08f9",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-19T18:40:30.554Z",
+  "at": "2026-12-28T07:41:24.773Z",
   "result": {
    "slug": "sokcho-manseok-dakgangjeong-deep-fried-and-braised-chicken",
    "category": "restaurant",
@@ -37660,10 +37372,6 @@
     {
      "type": "broken-markdown",
      "quote": "no need for elaborate Korean. The most common visitor mistake"
-    },
-    {
-     "type": "broken-markdown",
-     "quote": "Don't skip the pickled radish) it's there specifically"
     }
    ]
   }
@@ -37746,9 +37454,9 @@
   }
  },
  "yeosu-bokchun-restaurant": {
-  "bodyHash": "7a2ac41932ea",
+  "bodyHash": "d0cdfe0242f2",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-19T18:40:30.555Z",
+  "at": "2026-12-28T07:26:55.270Z",
   "result": {
    "slug": "yeosu-bokchun-restaurant",
    "category": "restaurant",
@@ -37762,18 +37470,6 @@
     {
      "type": "broken-markdown",
      "quote": "don't leave extra. If you're unsure what to order, saying \"오늘 뭐가 좋아요?\""
-    },
-    {
-     "type": "broken-markdown",
-     "quote": "(deo juseyo (\"more, please\")"
-    },
-    {
-     "type": "broken-markdown",
-     "quote": "don't expect an English menu or staff) having the address"
-    },
-    {
-     "type": "other-glaring",
-     "quote": "saying \"오늘 뭐가 좋아요?\" (oneul mwoga joayo) \"what's good today?\") to staff"
     }
    ]
   }
@@ -37781,7 +37477,7 @@
  "incheon-haesong-ssambap": {
   "bodyHash": "411498770f29",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T19:16:13.174Z",
+  "at": "2026-12-28T07:26:55.270Z",
   "result": null
  },
  "gyeongju-donggung-palace-wolji-pond": {
@@ -38195,13 +37891,13 @@
  "fujairah-al-meshwar-restaurant": {
   "bodyHash": "16bc53fcc488",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T19:16:13.174Z",
+  "at": "2026-12-28T07:41:24.773Z",
   "result": null
  },
  "ras-al-khaimah-rukn-al-falafel-cafeteria": {
-  "bodyHash": "95c13318e4f7",
+  "bodyHash": "b4e048751957",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-19T18:40:30.556Z",
+  "at": "2026-12-28T07:26:55.270Z",
   "result": {
    "slug": "ras-al-khaimah-rukn-al-falafel-cafeteria",
    "category": "restaurant",
@@ -38211,10 +37907,6 @@
     {
      "type": "invented-specifics",
      "quote": "659 reviews"
-    },
-    {
-     "type": "invented-specifics",
-     "quote": "with a price level of 2 (on a typical 1–4 scale)"
     }
    ]
   }
@@ -38294,25 +37986,25 @@
  "al-ain-al-fanar-restaurant-cafe": {
   "bodyHash": "1c13123c5013",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T19:16:13.174Z",
+  "at": "2026-12-28T07:41:24.773Z",
   "result": null
  },
  "sharjah-arabian-fish-house-restaurant-cafe-al-hirah-beach-sharjah": {
-  "bodyHash": "0d3d7398db39",
+  "bodyHash": "9df234c4abf2",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T19:16:13.174Z",
+  "at": "2026-12-28T07:26:55.270Z",
   "result": null
  },
  "abu-dhabi-flavors-grill-abu-dhabi": {
   "bodyHash": "776d2b9eb6a6",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T19:16:13.174Z",
+  "at": "2026-12-28T07:41:24.773Z",
   "result": null
  },
  "dubai-al-khayma-heritage-restaurant": {
-  "bodyHash": "80a66259f3a3",
+  "bodyHash": "a88d8c030329",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-19T18:40:30.557Z",
+  "at": "2026-12-28T07:26:55.270Z",
   "result": {
    "slug": "dubai-al-khayma-heritage-restaurant",
    "category": "restaurant",
@@ -38321,10 +38013,6 @@
     {
      "type": "invented-specifics",
      "quote": "roughly 17,700 reviews"
-    },
-    {
-     "type": "broken-markdown",
-     "quote": "(treat it like a sought-after restaurant and plan accordingly. Book ahead where possible, or arrive right at opening for lunch to avoid the midday and evening rush. Payment is typically by card or cash, and as with most restaurants in the UAE, a service charge may already be added to the bill) check before adding a separate tip"
     }
    ]
   }
@@ -38428,7 +38116,7 @@
  "little-india-veera-flavours": {
   "bodyHash": "ffa49f803932",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-19T18:40:30.557Z",
+  "at": "2026-12-28T07:41:24.773Z",
   "result": {
    "slug": "little-india-veera-flavours",
    "category": "restaurant",
@@ -38474,24 +38162,10 @@
   }
  },
  "chinatown-chinatown-complex": {
-  "bodyHash": "078e90b59a2b",
+  "bodyHash": "4203af4699ab",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-19T18:40:30.557Z",
-  "result": {
-   "slug": "chinatown-chinatown-complex",
-   "category": "restaurant",
-   "region": "Chinatown",
-   "prose": [
-    {
-     "type": "invented-specifics",
-     "quote": "around 2-4pm, is the easiest window"
-    },
-    {
-     "type": "other-glaring",
-     "quote": "prices climb faster at the famous names"
-    }
-   ]
-  }
+  "at": "2026-12-28T07:26:55.270Z",
+  "result": null
  },
  "clarke-quay-home-dawn-cafe-clarke-quay": {
   "bodyHash": "b8b1882d6aa8",
@@ -38603,7 +38277,7 @@
  "kampong-glam-ayasofya-turkish-restaurant": {
   "bodyHash": "9d3add434012",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-19T18:40:30.557Z",
+  "at": "2026-12-28T07:29:14.683Z",
   "result": {
    "slug": "kampong-glam-ayasofya-turkish-restaurant",
    "category": "restaurant",
@@ -38681,20 +38355,10 @@
   }
  },
  "marina-bay-le-noir": {
-  "bodyHash": "5cd0242c61df",
+  "bodyHash": "3f4c153069ae",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-19T18:40:30.558Z",
-  "result": {
-   "slug": "marina-bay-le-noir",
-   "category": "restaurant",
-   "region": "Marina Bay",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "with a cocktail list built around theatrical presentation, smoke, dry ice, and elaborate garnishes are part of the draw here"
-    }
-   ]
-  }
+  "at": "2026-12-28T07:26:55.270Z",
+  "result": null
  },
  "clarke-quay-cq-clarke-quay": {
   "bodyHash": "729cb6eedb65",
@@ -38721,9 +38385,9 @@
   }
  },
  "kampong-glam-sultan-mosque": {
-  "bodyHash": "afc4951de0f0",
+  "bodyHash": "86298513a8ab",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-19T18:40:30.558Z",
+  "at": "2026-12-28T07:26:55.270Z",
   "result": {
    "slug": "kampong-glam-sultan-mosque",
    "category": "attraction",
@@ -38737,24 +38401,10 @@
   }
  },
  "little-india-former-house-of-tan-teng-niah": {
-  "bodyHash": "463a51e82448",
+  "bodyHash": "44ebf0ae02a1",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-19T18:40:30.558Z",
-  "result": {
-   "slug": "little-india-former-house-of-tan-teng-niah",
-   "category": "attraction",
-   "region": "Little India",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "when both tourists and local photographers, the villa is popular with the wedding and portrait photography crowd, tend to gather for shoots"
-    },
-    {
-     "type": "broken-markdown",
-     "quote": "Aim for a weekday before 10am, when the street is used mainly by residents and delivery traffic rather than tour groups. There's no fee, no queue system, and nothing to book) just walk up"
-    }
-   ]
-  }
+  "at": "2026-12-28T07:26:55.270Z",
+  "result": null
  },
  "orchard-road-ion-sky": {
   "bodyHash": "9c3eda9c909d",
@@ -38777,20 +38427,10 @@
   }
  },
  "chinatown-chinatown-heritage-centre": {
-  "bodyHash": "8f0c98d02104",
+  "bodyHash": "f2203ea19f3c",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-19T18:40:30.558Z",
-  "result": {
-   "slug": "chinatown-chinatown-heritage-centre",
-   "category": "attraction",
-   "region": "Chinatown",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "carrying cash isn't necessary here"
-    }
-   ]
-  }
+  "at": "2026-12-28T07:26:55.270Z",
+  "result": null
  },
  "sentosa-skyline-luge-singapore": {
   "bodyHash": "182ec7d17280",
@@ -38813,25 +38453,15 @@
   }
  },
  "marina-bay-skypark-observation-deck": {
-  "bodyHash": "97f5d1700bd7",
+  "bodyHash": "d1a6c9c839ee",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-19T18:40:30.558Z",
-  "result": {
-   "slug": "marina-bay-skypark-observation-deck",
-   "category": "attraction",
-   "region": "Marina Bay",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "CÉ LA VI SkyBar and restaurant"
-    }
-   ]
-  }
+  "at": "2026-12-28T07:26:55.270Z",
+  "result": null
  },
  "surabaya-depot-bu-rudy-dharmahusada": {
-  "bodyHash": "3b9d227efb2c",
+  "bodyHash": "76f15463195a",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-19T18:40:30.558Z",
+  "at": "2026-12-28T07:26:55.270Z",
   "result": {
    "slug": "surabaya-depot-bu-rudy-dharmahusada",
    "category": "restaurant",
@@ -38855,7 +38485,7 @@
  "labuan-bajo-taman-laut-handayani-seafood-restaurant-labuan-bajo": {
   "bodyHash": "6c01f5270ae7",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-19T18:40:30.558Z",
+  "at": "2026-12-28T07:26:55.270Z",
   "result": {
    "slug": "labuan-bajo-taman-laut-handayani-seafood-restaurant-labuan-bajo",
    "category": "restaurant",
@@ -38886,9 +38516,9 @@
   }
  },
  "bandung-sudirman-street-day-and-night-market": {
-  "bodyHash": "3e5255e92c8d",
+  "bodyHash": "5dd5b7dbdd4e",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-19T18:40:30.558Z",
+  "at": "2026-12-28T07:26:55.270Z",
   "result": {
    "slug": "bandung-sudirman-street-day-and-night-market",
    "category": "restaurant",
@@ -40340,9 +39970,9 @@
   "result": null
  },
  "harbin-harbin-ice-and-snow-festival": {
-  "bodyHash": "ead5bfb059c9",
+  "bodyHash": "23e8a9ea2069",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-26T18:38:27.552Z",
+  "at": "2026-12-28T07:41:24.773Z",
   "result": null
  },
  "hong-kong-hong-kong-brands-and-products-expo": {
@@ -40856,9 +40486,9 @@
   "result": null
  },
  "hue-maison-trang": {
-  "bodyHash": "ec62695cec1b",
+  "bodyHash": "23bfa4c7cafa",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T08:59:22.967Z",
+  "at": "2026-12-28T07:26:55.270Z",
   "result": null
  },
  "nagoya-noritake-garden": {
@@ -40936,7 +40566,7 @@
  "hiroshima-nagataya": {
   "bodyHash": "66cb52833042",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T14:16:54.841Z",
+  "at": "2026-12-28T07:26:55.270Z",
   "result": null
  },
  "pattaya-sheeva-cafe": {
@@ -40948,7 +40578,7 @@
  "bandung-hummingbird-eatery-space": {
   "bodyHash": "c15ca610e929",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T14:18:46.106Z",
+  "at": "2026-12-28T07:26:55.270Z",
   "result": null
  },
  "chengdu-chengdu-research-base-of-giant-panda-breeding": {
@@ -41411,6 +41041,108 @@
   "bodyHash": "0b95713abf0f",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-28T01:48:48.290Z",
+  "result": null
+ },
+ "chiang-mai-garden-to-table-chiangmai": {
+  "bodyHash": "320270d6fb06",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-28T07:26:55.270Z",
+  "result": null
+ },
+ "bali-this-is-bali-balinese-food-desserts": {
+  "bodyHash": "e5a31527da4d",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-28T07:29:14.683Z",
+  "result": null
+ },
+ "chiang-mai-the-baristro-asian-style": {
+  "bodyHash": "f025880cfeb8",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-28T07:26:55.270Z",
+  "result": null
+ },
+ "da-nang-xliii-specialty-coffee": {
+  "bodyHash": "865c9e7ffe70",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-28T07:26:55.270Z",
+  "result": null
+ },
+ "ho-chi-minh-city-ben-nghe-street-food": {
+  "bodyHash": "2381fe8e4ee7",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-28T07:26:55.270Z",
+  "result": null
+ },
+ "jakarta-gajah-mada-food-street": {
+  "bodyHash": "08b3142ba113",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-28T07:26:55.270Z",
+  "result": null
+ },
+ "krabi-into-the-forest": {
+  "bodyHash": "9354d1c9a885",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-28T07:26:55.270Z",
+  "result": null
+ },
+ "krabi-kodam-kitchen-branch-1": {
+  "bodyHash": "efd4de7b4385",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-28T07:41:24.773Z",
+  "result": null
+ },
+ "nha-trang-nha-he-coffee-shop": {
+  "bodyHash": "97e3d56c5fd1",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-28T07:26:55.270Z",
+  "result": null
+ },
+ "osaka-oko-fun-okonomiyaki-bar": {
+  "bodyHash": "1f958680bb0a",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-28T07:26:55.270Z",
+  "result": null
+ },
+ "san-sebastian-bar-txepetxa": {
+  "bodyHash": "a548f3b2948d",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-28T07:26:55.270Z",
+  "result": null
+ },
+ "seoul-eid-halal-korean-food": {
+  "bodyHash": "6b7c926acb81",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-28T07:26:55.270Z",
+  "result": null
+ },
+ "tokyo-fuglen-tokyo": {
+  "bodyHash": "f0138559925f",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-28T07:26:55.270Z",
+  "result": null
+ },
+ "yogyakarta-blanco-coffee-and-books": {
+  "bodyHash": "0c8fca477f03",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-28T07:26:55.270Z",
+  "result": null
+ },
+ "krabi-lan-lek-lek": {
+  "bodyHash": "73bbf893516f",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-28T07:29:14.683Z",
+  "result": null
+ },
+ "lombok-kenza-cafe-restaurant-kuta-lombok": {
+  "bodyHash": "8889193e97a3",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-28T07:29:14.683Z",
+  "result": null
+ },
+ "marina-bay-satay-by-the-bay": {
+  "bodyHash": "3f6b932fac2d",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-28T07:29:14.683Z",
   "result": null
  }
 }

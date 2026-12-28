@@ -1,10 +1,10 @@
 ---
 lang: zh
 slug: kampong-glam-ayasofya-turkish-restaurant
-srcHash: 'a3c6c6cd2db9'
+srcHash: '4de93e9ae397'
 title: Ayasofya土耳其餐厅：在甘榜格南（Kampong Glam）该吃什么
 description: Ayasofya是一家土耳其餐厅，坐落在武吉士街（Bussorah St）51号，这条步行街正是通往甘榜格南苏丹清真寺（Masjid Sultan）的历史街区。
-quickAnswer: Ayasofya是一家土耳其餐厅，位于武吉士街（Bussorah St）51号，这条步行街是甘榜格南（Kampong Glam）通往苏丹清真寺（Masjid Sultan）的历史步行街。比起随便垫一口，这里更适合坐下来好好吃一顿午餐或晚餐，点上烤肉串、阿达纳烤肉（Adana）或土耳其披塔（pide）。凭借4,500多条评价累积出的4.8分好评，这里人气一直很旺，建议开门时段或下午时分前往，可以省去排队等位的时间。消费属于中等水平（价格等级2），好好吃一顿大概需要45到75分钟。
+quickAnswer: Ayasofya是一家土耳其餐厅，位于武吉士街（Bussorah St）51号，这条步行街是甘榜格南（Kampong Glam）通往苏丹清真寺（Masjid Sultan）的历史步行街。比起随便垫一口，这里更适合坐下来好好吃一顿午餐或晚餐，点上烤肉串、阿达纳烤肉（Adana）或土耳其披塔（pide）。凭借4,500多条评价累积出的4.8分好评，这里人气一直很旺，建议开门时段或下午时分前往，可以省去排队等位的时间。消费属于中等水平，好好吃一顿大概需要45到75分钟。
 faq:
   - q: 没有车的话，怎么去Ayasofya土耳其餐厅？
     a: 乘坐地铁到武吉士站（Bugis Station，东西线或滨海市区线），从C出口或D出口出站，向北步行约8到10分钟即可进入甘榜格南。武吉士街是步行街，所以不管你怎么过来，最后一段路都得靠双脚走完。

@@ -78,7 +78,7 @@ faq:
     a: A coffee or hot chocolate takes about 30–45 minutes; a full sit-down meal is closer to 90 minutes given the leisurely brasserie pace.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-27'
+updatedDate: '2026-12-28'
 ---
 ## Why go
 
@@ -92,7 +92,7 @@ The café sits directly on Place Saint-Germain-des-Prés at 6 Place Saint-Germai
 
 ## What to see / eat
 
-The menu leans classic French brasserie, and their own hot chocolate, which arrives thick and dark in a small silver pot. Breakfast here is a ritual in itself, a basket of croissants and the house jam alongside a café crème as the square wakes up around you. Prices sit on the higher end for Paris café culture; you're paying for the location, the history, and the linen as much as the food, so treat it as an experience rather than a bargain meal.
+The menu leans classic French brasserie, and the speciality is the café's own hot chocolate, which arrives thick and dark in a small silver pot. Breakfast here is a ritual in itself: a basket of croissants and the house jam alongside a café crème as the square wakes up around you. Prices sit on the higher end for Paris café culture; you're paying for the location, the history, and the linen as much as the food, so treat it as an experience rather than a bargain meal.
 
 Sit on the heated, glass-enclosed terrace if you want the street theatre (passersby, the church bells marking the hour, tourists photographing the awning) or move inside near the magots statues for a quieter, wood-paneled hush.
 

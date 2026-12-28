@@ -49,7 +49,7 @@ faq:
   - q: How do I get there without a car?
     a: Walk from central Krabi Town (10–15 minutes from Utarakit Road) or take a tuk-tuk/Grab ride; from Ao Nang it's about a 25–30 minute drive.
   - q: Is it expensive?
-    a: No, it's a budget-level Thai eatery (price level 1), with dishes priced for locals and typically well under what riverside tourist restaurants charge.
+    a: No, it's a budget-level Thai eatery, with dishes priced for locals and typically well under what riverside tourist restaurants charge.
   - q: What should I order?
     a: Classic Thai staples like pad kra pao, fried rice, and tom yum are safe bets; ask staff what's freshest or check the display counter for the day's curries.
   - q: Best time to visit to avoid a wait?
@@ -73,7 +73,7 @@ There's no BTS/MRT equivalent here. Krabi Town is compact and taxi/tuk-tuk or a 
 
 ## What to eat
 
-This is a classic Thai "rice-and-curry-shop" style operation. Priced at the lower end (price level 1), meaning dishes are inexpensive by international standards, cash-friendly, and meant to be ordered in multiples for sharing. Expect the backbone of everyday Thai cooking: khao pad (fried rice) variations, pad kra pao (stir-fried minced meat with holy basil, usually served with a fried egg on top), tom yum in either clear (nam sai) or creamy (nam khon) style, and likely a rotating tray of pre-made curries and stir-fries displayed at the counter — a common and efficient setup at beloved local eateries in this price bracket.
+This is a classic Thai "rice-and-curry-shop" style operation. Priced at the lower end, meaning dishes are inexpensive by international standards, cash-friendly, and meant to be ordered in multiples for sharing. Expect the backbone of everyday Thai cooking: khao pad (fried rice) variations, pad kra pao (stir-fried minced meat with holy basil, usually served with a fried egg on top), tom yum in either clear (nam sai) or creamy (nam khon) style, and likely a rotating tray of pre-made curries and stir-fries displayed at the counter — a common and efficient setup at beloved local eateries in this price bracket.
 
 Portions tend to be generous relative to cost, and the kitchen's speed is part of the appeal: this isn't a sit-and-linger tasting menu, it's fast, satisfying, everyday Thai food done well.
 

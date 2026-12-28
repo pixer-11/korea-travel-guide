@@ -1,9 +1,9 @@
 ---
-title: 'Harbin Ice & Snow World: Travel Guide (4.7★)'
-description: Harbin Ice and Snow World is a massive winter-only park of illuminated ice buildings and slides on the Songhua River, usually running roughly late December through February. 4.7★ (183 reviews). What visitors say, hours, and tips.
+title: 'Harbin Ice & Snow World: Travel Guide (4.6★)'
+description: Harbin Ice and Snow World is a winter-only city of lit ice buildings and slides, right by its own stop on Metro Line 2. 4.6★ (72 reviews).
 country: China
 region: Harbin
-category: hidden-gem
+category: attraction
 pubDate: '2026-08-13T09:36:03.784Z'
 heroImage:
   url: >-
@@ -18,83 +18,81 @@ gallery:
     license: wikimedia
     source: 'https://commons.wikimedia.org/wiki/File:Ice_Snow_World.jpg'
 place:
-  id: ChIJq6raXBaAQ14RfdXnDxVFhCc
+  id: ChIJDbL_FK-BQ14RLIXZk1mIafQ
   name: Harbin Ice & Snow World
-  address: 'China, Hei Long Jiang Sheng, Ha Er Bin Shi, Dao Li Qu, 兆麟公园 邮政编码: 150036'
-  rating: 4.7
-  userRatingsTotal: 183
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=2847476821168477565&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  address: West side of Sun Island, Songbei District, Harbin, Heilongjiang, China, 150010
+  rating: 4.6
+  userRatingsTotal: 72
+  googleMapsUrl: https://maps.google.com/?cid=17611757736123008300
   businessStatus: OPERATIONAL
-  lat: 45.7776401
-  lng: 126.6228455
-  phone: +86 451 8468 1337
+  lat: 45.778
+  lng: 126.5630499
+  website: https://ice.hrbicesnow.com/
+  hoursOmitted: 'Open only in winter (mid-December to late February), 10:00-22:00, last entry 21:30: https://ice.hrbicesnow.com/post/detail/30/4880'
+  addressSource: https://ice.hrbicesnow.com/
 tags:
   - harbin
   - hidden gem
-quickAnswer: >-
-  Harbin Ice and Snow World is a massive winter-only park of illuminated ice
-  buildings and slides on the Songhua River, usually running roughly late
-  December through February. Go after dark, ideally on a weeknight, when the
-  colored LEDs inside the ice blocks glow brightest and the crowds thin out.
-  Budget two to three hours and dress for temperatures well below freezing.
+quickAnswer: Harbin Ice and Snow World is a winter-only city of lit ice buildings on the north bank of the Songhua River, just west of Sun Island. The 2026–27 season opened on December 16, 2026, with gates open 10am–10pm and last entry at 9:30pm. Take Metro Line 2 to Ice and Snow World station and bring your passport, because the ticket is tied to it. Arrive around 2–3pm to see the ice by daylight, then stay for the lights. Allow three to four hours.
 faq:
-  - q: How do I get to Harbin Ice and Snow World from central Harbin?
-    a: Take a taxi or ride-hailing car from Zhongyang Street across the Songhua River to Daoli District. It's roughly a 20 to 30 minute drive. Seasonal public buses also run out to the site.
-  - q: What time of day is best to visit?
-    a: Arrive as dusk is settling in rather than in daylight, so you see the ice structures transition into their full illuminated glow. Weeknight evenings are calmer than weekend nights.
-  - q: How long should I plan to spend there?
-    a: Budget two to three hours to walk the full site, ride a few slides, and warm up at a hot drink stall in between. Rushing it in an hour undersells the place.
-  - q: What months is it open?
-    a: It's a seasonal winter attraction, typically running from late December into February depending on that year's weather. Confirm current dates before booking travel, since there's no ice city outside that window.
-  - q: What should I wear?
-    a: 'Full winter layering: thermal base layers, a windproof shell, insulated boots, and ear coverage. Temperatures regularly drop well below freezing, and vendors on-site rent heavier coats and hand warmers if needed.'
+  - q: How do I get to Harbin Ice and Snow World?
+    a: Take Metro Line 2 to Ice and Snow World station (冰雪大世界站), which is close to the entrance. The line runs straight from Harbin Railway Station and Central Street. From Harbin West, take Line 3 and change at Renmin Square. A taxi from Central Street covers about 8 km in around 18 minutes, and takes longer when the park closes.
+  - q: When does the season start and end?
+    a: The 2026–27 season opened on December 16, 2026. The last day depends on the weather. In 2026 warm weather ended the season on February 21, and the year before that it lasted until February 26.
+  - q: What are the opening hours?
+    a: 10am to 10pm every day of the season, with last entry at 9:30pm. The lights come on around sunset, which is just before 4pm in late December.
+  - q: Can I get in with a foreign passport?
+    a: Yes. Tickets are issued in your name and tied to your ID, which for foreign visitors is the passport, so bring the original. You can book on Trip.com or in the park's Alipay and WeChat mini programs, or buy at the ticket hall. Book early for New Year and for the week of Lunar New Year, which falls on February 6, 2027.
+  - q: How do I ride the long ice slide?
+    a: The Super Ice Slide is included in the ticket, but you have to reserve a time in the park's mini program, and that only works once your ticket has been scanned at the gate. Do it as soon as you're inside. In past seasons riders had to be over 15, taller than 160 cm and no older than 60.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-06'
+updatedDate: '2026-12-28'
 ---
 
-## Why go
+## A city that melts every spring
 
-Nowhere else builds an entire city out of frozen river blocks every winter. Harbin Ice and Snow World turns tens of thousands of tons of ice, cut straight from the Songhua River, into towers, bridges, and slides lit from within by colored LED tubes.
+Each December, builders stack blocks cut from the frozen Songhua River into castles, towers and slides, with lights set inside the ice. By March it's gone. The 2026–27 edition is the 28th and the largest so far: 1.25 million square metres, built from about 400,000 cubic metres of ice and snow.
 
-By dusk the whole site starts to glow (cobalt blue, magenta, acid green), and the ice itself creaks and drips faint meltwater even in minus-20 air. It's theatrical, cold, and genuinely strange in the best way.
+Things to look for this time:
 
-## Getting there
+- **Landmarks in ice**: Switzerland's Chillon Castle, Myanmar's Shwedagon Pagoda, the Dazheng Hall of the palace in Shenyang, Hangzhou's West Lake and Nanchang's Tengwang Pavilion
+- **The Frozen area**: almost 20,000 square metres made with Disney, with fireworks above the castle at 7:30 every evening
+- **Slides**: about a hundred, from the 521-metre Super Ice Slide to a new 400-metre run with seven lanes on the west side
+- **The Snowflake Ferris wheel**: 120 metres high, with the whole lit site below you
 
-The park sits north of the Songhua River in Daoli District, across from the older riverside part of the city near Zhaolin Park. Most visitors base themselves in central Harbin, near Zhongyang Street, and take a taxi or ride-hailing car over one of the river bridges.
+## Getting to the right side of the river
 
-Public buses run out to the site during the season, and taxis are cheap enough that most travelers just flag one from downtown. Expect a 20 to 30 minute ride depending on traffic and where you're staying.
+The park is in Songbei District, on the north bank, west of Sun Island. Metro Line 2 is the easiest way there and back. The park's own guide puts the last train at about 10:30pm, so check the time at the station on your way in if you plan to stay until closing.
 
-## What to see and do
+Some map apps put the pin at Zhaolin Park, which is across the river in the old town. For a taxi, show the driver the Chinese name and address: 冰雪大世界, 松北区太阳岛西侧. At closing time the roads around the park jam, and the metro is usually quicker.
 
-This isn't a stroll-through museum. It's a walkable, climbable ice city built fresh each winter. Give yourself real time to wander before the cold sends you looking for a hot drink stall.
+## Tickets and the gate
 
-- Illuminated ice castles and towers, some multiple stories tall
-- Long ice slides you ride down on a mat or sled
-- Elaborate lit sculptures reworked yearly around a different theme
-- Ice bars and stalls selling hot drinks and skewers to warm up between stops
-- Nightly light shows once full darkness sets in
+Tickets carry your name and ID number. Make sure you're booking the outdoor winter park, because the same company also runs an indoor ice hall all year round. Discounts, and free entry for older visitors, are written around Chinese ID cards, so count on a standard ticket with a foreign passport.
 
-Bring or rent proper boots. The ground is packed ice and snow, and slick patches are everywhere. Vendors inside sell hand warmers and rent heavier coats if you underestimate the cold.
+Drones and pets aren't allowed in. Large bags can be left in the park's luggage storage.
+
+## An afternoon that runs into the evening
+
+- **2–3pm**: arrive while it's light, when the ice is blue-white and you can see into it
+- **First thing inside**: reserve the Super Ice Slide and the Ferris wheel in the park's mini program
+- **Around 4pm**: the sun sets and the lights come on
+- **7:30pm**: fireworks over the Frozen area
+- **9:30pm**: last entry, half an hour before the park closes
+
+## Staying warm
+
+January nights in Harbin often drop below minus 20°C (-4°F), and you'll be outside for hours. Wear thermal layers, a windproof coat, a hat that covers your ears and thick-soled boots with grip, because the paths are packed snow and ice. The food hall and several other heated halls have seats, free hot water and power banks to rent.
+
+Keep your phone in an inside pocket. The slide reservation and nearly all payments run on it, and the cold drains batteries fast.
 
 ## When to go
 
-The park only operates in winter, typically opening in late December and running into February, depending on temperatures each year. Outside that window there's simply no ice city to see, so confirm current-year dates before booking flights.
+The first half of January is the safest choice: everything is open and the ice is at its hardest. Weekdays are calmer than weekends.
 
-Evenings are the real draw, since the lighting is the whole point. Arrive as the sky is fading rather than in full daylight, so you catch the transition from a pale ice structure to a glowing one.
+The biggest crowds come around New Year, the festival opening on January 5 and Lunar New Year. On February 19, 2026 more than 120,000 people visited in a single day. The second half of February is a gamble on the weather, so have another plan for those days.
 
-Because this spot isn't yet swamped with the crowds that hit Harbin's more famous festival grounds, you can often find a genuinely quiet pocket even during peak season. That under-the-radar feel is part of the appeal.
+## What to combine it with
 
-## How to visit like a local
-
-Go on a weeknight rather than a Friday or Saturday, locals know weekends draw the biggest crowds and longest queues for slides. A Tuesday or Wednesday evening visit feels noticeably calmer.
-
-Layer like you mean it: thermal base layers, a windproof outer shell, insulated boots, and a hat that covers your ears. Locals dress in full ski gear here, not city coats, because standing still for photos in this cold bites fast.
-
-Payment is almost entirely by mobile, WeChat Pay or Alipay, with cash as a fallback at some stalls. Have a payment app loaded before you arrive rather than hunting for an ATM in the cold.
-
-Don't rush straight to the slides first. Locals walk the perimeter early for photos while the ice is still crisp and uncrowded, then queue for slides once they've warmed up with a hot drink.
-
-The most common tourist mistake is treating this like a quick one-hour photo stop. The site rewards a slower two-to-three-hour visit, letting your eyes adjust as the lighting shifts from dusk into full dark.
-
+Sun Island's snow sculptures are next door and look best by day, so many people see them first and move on to the ice for the evening. On the south bank, Central Street and Zhaolin Park, where the city's ice lantern shows began, make an easy second day.

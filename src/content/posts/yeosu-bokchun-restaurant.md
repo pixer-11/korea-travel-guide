@@ -42,36 +42,19 @@ quickAnswer: >-
   with a stroll through nearby Jongpo or Gyodong market streets.
 faq:
   - q: How do I get to Bokchun Restaurant without a car?
-    a: >-
-      Take a taxi from Yeosu Expo Station or central Yeosu into the Gyo-dong
-      neighborhood; it's a short, inexpensive ride (around 10–15 minutes) from
-      the main train/bus terminals. Public bus routes also serve the older
-      downtown, but a taxi is simplest if you don't read Korean bus signage.
+    a: Take a taxi from Yeosu Expo Station or central Yeosu into the Gyo-dong neighborhood; it's a short, inexpensive ride (around 10–15 minutes) from the main train/bus terminals. Public bus routes also serve the older downtown, but a taxi is simplest if you don't read Korean bus signage.
   - q: How much does a meal cost?
-    a: >-
-      It's priced at a mid-range level (roughly a '2' out of 4 on standard price
-      tiers), typical for a Korean home-style seafood restaurant. Expect set
-      meals or shared dishes priced per person rather than steep à la carte
-      pricing, but confirm current menu prices on arrival since they can shift.
+    a: It's priced at a mid-range level, typical for a Korean home-style seafood restaurant. Expect set meals or shared dishes priced per person rather than steep à la carte pricing, but confirm current menu prices on arrival since they can shift.
   - q: What's the best time to visit to avoid a wait?
-    a: >-
-      Weekday lunch is the quietest window. Dinner service and weekends,
-      especially during Yeosu's summer tourist season and the fireworks festival
-      period, tend to be busiest.
+    a: Weekday lunch is the quietest window. Dinner service and weekends, especially during Yeosu's summer tourist season and the fireworks festival period, tend to be busiest.
   - q: How long should I plan for the meal?
-    a: >-
-      Budget about 45–60 minutes for a full sit-down meal with banchan, longer
-      if you're sharing several dishes across a larger group.
+    a: Budget about 45–60 minutes for a full sit-down meal with banchan, longer if you're sharing several dishes across a larger group.
   - q: What's nearby to combine with a visit?
-    a: >-
-      The Gyodong and Jongpo old market streets are within walking distance, and
-      Yeosu's landmark night views at Dolsan Bridge and Odongdo Island are a
-      short taxi ride away, making this a good early-dinner stop before heading
-      to the waterfront in the evening.
+    a: The Gyodong and Jongpo old market streets are within walking distance, and Yeosu's landmark night views at Dolsan Bridge and Odongdo Island are a short taxi ride away, making this a good early-dinner stop before heading to the waterfront in the evening.
 aiGenerated: true
 draft: false
 photoless: true
-updatedDate: '2026-11-19'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
@@ -88,7 +71,7 @@ Gyodong is a historic residential and market district, so expect narrow streets,
 
 ## What to see / eat
 
-Expect the meal to center on a main fish or seafood-based dish, commonly a stew (jjigae or maeuntang-style) built around whatever is fresh that day, accompanied by a wide array of banchan typical of the region: seasoned greens, pickled vegetables, dried and fresh seafood preparations, and rice. Jeollanam-do restaurants are famous nationally for over-delivering on side dishes, and Bokchun's reputation and price level (mid-range, priced as a "2" on a typical 1–4 scale) suggest a table-filling, home-style experience rather than an à la carte one.
+Expect the meal to center on a main fish or seafood-based dish, commonly a stew (jjigae or maeuntang-style) built around whatever is fresh that day, accompanied by a wide array of banchan typical of the region: seasoned greens, pickled vegetables, dried and fresh seafood preparations, and rice. Jeollanam-do restaurants are famous nationally for over-delivering on side dishes, and Bokchun's reputation and mid-range prices suggest a table-filling, home-style experience rather than an à la carte one.
 
 Because portions and banchan are often meant for sharing, this is a better fit for two or more diners than a solo quick bite.
 

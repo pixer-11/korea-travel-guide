@@ -1,10 +1,6 @@
 ---
 title: 'Flavors Grill: Where to Eat in Abu Dhabi (4.9★)'
-description: >-
-  Flavors Grill Abu Dhabi is a busy, well-rated (4.9-star, 39,000+ reviews)
-  grill house on Mina Street in the Mina Zayed / Free Zone 2 area near the port,
-  known for charcoal-grilled meats and mixed grill platters at mid-range prices
-  (price level ~3).
+description: Flavors Grill Abu Dhabi is a busy, well-rated (4.9-star, 39,000+ reviews) grill house on Mina Street in the Mina Zayed / Free Zone 2 area near the port, known for charcoal-grilled meats and mixed grill platters at mid-range prices.
 country: United Arab Emirates
 region: Abu Dhabi
 category: restaurant
@@ -71,17 +67,12 @@ place:
 tags:
   - abu dhabi
   - local restaurant
-quickAnswer: >-
-  Flavors Grill Abu Dhabi is a busy, well-rated (4.9-star, 39,000+ reviews)
-  grill house on Mina Street in the Mina Zayed / Free Zone 2 area near the port,
-  known for charcoal-grilled meats and mixed grill platters at mid-range prices
-  (price level ~3). Go on a weekday around opening time or mid-afternoon to skip
-  the dinner rush, and expect to share tables or wait if you arrive after 8pm.
+quickAnswer: Flavors Grill Abu Dhabi is a busy, well-rated (4.9-star, 39,000+ reviews) grill house on Mina Street in the Mina Zayed / Free Zone 2 area near the port, known for charcoal-grilled meats and mixed grill platters at mid-range prices. Go on a weekday around opening time or mid-afternoon to skip the dinner rush, and expect to share tables or wait if you arrive after 8pm.
 faq:
   - q: Do I need a reservation at Flavors Grill Abu Dhabi?
     a: Walk-ins are the norm, but arriving around noon for lunch or 6pm for dinner improves your chances of getting a table quickly.
   - q: How much does a meal cost?
-    a: The listed price level is mid-range (roughly level 3 out of 4), suggesting a full platter meal is moderately priced rather than budget or luxury. Confirm current menu prices on the day since these change.
+    a: The listed price level is mid-range, suggesting a full platter meal is moderately priced rather than budget or luxury. Confirm current menu prices on the day since these change.
   - q: How do I get to Mina Street / Mina Zayed without a car?
     a: Abu Dhabi has no metro, so taxis or ride-hailing apps like Careem and Uber are the most practical way to reach the port district from downtown or the Corniche, typically 15–25 minutes.
   - q: What's the best time to avoid crowds?

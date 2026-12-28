@@ -43,7 +43,7 @@ place:
 tags:
   - bandung
   - local restaurant
-quickAnswer: Hummingbird Eatery & Space is a leafy, patio-filled all-day café on Jl. Progo in Bandung's Citarum area, known for a menu that spans Indonesian classics, Western mains, crepes, and fresh juices. With a 4.8 rating from more than 13,000 reviews, it's a genuinely popular, well-visited spot. Go on a weekday morning or mid-afternoon to avoid the weekend crush, and expect mid-range pricing for the city (price level 2).
+quickAnswer: Hummingbird Eatery & Space is a leafy, patio-filled all-day café on Jl. Progo in Bandung's Citarum area, known for a menu that spans Indonesian classics, Western mains, crepes, and fresh juices. With a 4.8 rating from more than 13,000 reviews, it's a genuinely popular, well-visited spot. Go on a weekday morning or mid-afternoon to avoid the weekend crush, and expect mid-range pricing for the city.
 faq:
   - q: How do I get to Hummingbird Eatery & Space without a car?
     a: Use Grab or Gojek (Indonesia's main ride-hailing apps), as the Citarum/Progo area isn't served by rail or metro. The ride typically takes 10–15 minutes from Bandung Station and 5–10 minutes from Dago.
@@ -56,7 +56,7 @@ faq:
   - q: What should I order?
     a: Try one Indonesian classic like nasi goreng or rendang alongside a crepe and a fresh juice to get a sense of the full menu range in one visit.
 aiGenerated: true
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go

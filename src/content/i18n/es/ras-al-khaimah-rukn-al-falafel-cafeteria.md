@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: ras-al-khaimah-rukn-al-falafel-cafeteria
-srcHash: '9a8bf9c75915'
+srcHash: '0c75aa239cf5'
 title: 'Rukn Al Falafel Cafeteria: Dónde comer en Ras Al Khaimah'
 description: Rukn Al Falafel Cafeteria es un local árabe sencillo, de estilo mostrador, en la zona de Sidrow, en Ras Al Khaimah, ideal para un sándwich de falafel o shawarma rápido y económico, más que para una comida sentada.
-quickAnswer: Rukn Al Falafel Cafeteria es un local árabe sencillo, de estilo mostrador, en la zona de Sidrow, en Ras Al Khaimah, ideal para un sándwich de falafel o shawarma rápido y económico, más que para una comida sentada. Con una calificación de 4.3 basada en 659 reseñas y precios accesibles (nivel de precio 2), es una buena opción cuando estás explorando los distritos comerciales más antiguos de RAK y buscas un bocado honesto y sin pretensiones en lugar de un restaurante de hotel. Ve a la hora del almuerzo en un día de semana para probar las tandas de falafel más frescas y con la espera más corta.
+quickAnswer: Rukn Al Falafel Cafeteria es un local árabe sencillo, de estilo mostrador, en la zona de Sidrow, en Ras Al Khaimah, ideal para un sándwich de falafel o shawarma rápido y económico, más que para una comida sentada. Con una calificación de 4.3 basada en 659 reseñas y precios accesibles, es una buena opción cuando estás explorando los distritos comerciales más antiguos de RAK y buscas un bocado honesto y sin pretensiones en lugar de un restaurante de hotel. Ve a la hora del almuerzo en un día de semana para probar las tandas de falafel más frescas y con la espera más corta.
 faq:
   - q: ¿Cómo llego a Rukn Al Falafel Cafeteria sin auto?
     a: Usa un taxi o una app de transporte y busca el Plus Code QWRW+G3C, Sidrow, Ras Al Khaimah; no hay metro en RAK, y la cafetería no está en una calle principal con nombre, así que las coordenadas GPS funcionan mejor que buscar por dirección.
   - q: ¿Cuánto cuesta una comida?
-    a: 'Es un lugar económico (nivel de precio 2), típicamente una parada de bajo costo: un sándwich de falafel o shawarma más una bebida suele salir por un total modesto, muy por debajo de los precios de un restaurante de hotel. Los precios exactos pueden variar, así que toma cualquier cifra como aproximada.'
+    a: 'Es un lugar económico, típicamente una parada de bajo costo: un sándwich de falafel o shawarma más una bebida suele salir por un total modesto, muy por debajo de los precios de un restaurante de hotel. Los precios exactos pueden variar, así que toma cualquier cifra como aproximada.'
   - q: ¿Cuál es el mejor plato para pedir?
     a: Empieza con el sándwich de falafel, recién frito y servido en khubz con tahini y ensalada. El shawarma (de pollo o de res) y el hummus o moutabal son las otras opciones seguras.
   - q: ¿Cuál es el mejor momento para visitar?
@@ -34,7 +34,7 @@ Si te hospedas cerca de la Corniche o del centro de RAK, el trayecto es corto, g
 
 El falafel es el plato que da nombre al lugar y el primero que hay que pedir: recién frito, con un toque de hierbas, y servido normalmente al peso o relleno en khubz (pan plano árabe) fresco con tahini, encurtidos y ensalada. Más allá del falafel, encontrarás la oferta típica de una cafetería levantino-emiratí: shawarma (de pollo o de res), hummus y moutabal (dip ahumado de berenjena), foul medames (habas estofadas) y sándwiches a la parrilla.
 
-Las porciones suelen ser generosas para el precio, y con un nivel de precio 2 (en una escala típica de 1 a 4), una comida completa para una persona por lo general queda muy por debajo de lo que pagarías en la cafetería de un hotel. No es un lugar para comer con calma; es servicio en mostrador o mesas de rotación rápida, pensado tanto para llevar como para comer ahí.
+Las porciones suelen ser generosas para el precio, y una comida completa para una persona por lo general queda muy por debajo de lo que pagarías en la cafetería de un hotel. No es un lugar para comer con calma; es servicio en mostrador o mesas de rotación rápida, pensado tanto para llevar como para comer ahí.
 
 ## Cuándo ir
 

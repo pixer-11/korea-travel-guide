@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: krabi-kodam-kitchen-branch-1
-srcHash: '1aab3364f490'
+srcHash: 'e8c740ee272d'
 title: 'Kodam Kitchen sucursal 1: Dónde comer en Krabi'
 description: Kodam Kitchen sucursal 1 es un restaurante tailandés económico y de alta rotación en Ao Nang, Krabi, conocido sobre todo por platos clásicos como el pad Thai, el tom yum y los curris.
 quickAnswer: 'Kodam Kitchen sucursal 1 es un restaurante tailandés económico y de alta rotación en Ao Nang, Krabi, conocido sobre todo por platos clásicos como el pad Thai, el tom yum y los curris, a precios de comida callejera pero con la comodidad de un local con mesas. Con una calificación de 4.7 sobre más de 10,000 reseñas, es uno de los lugares mejor valorados de forma constante en la zona de Ao Nang: conviene ir a la hora del almuerzo o temprano para la cena para evitar la fila, y hay que esperar un ambiente informal y de rotación rápida en lugar de una experiencia gastronómica refinada.'
@@ -9,7 +9,7 @@ faq:
   - q: ¿Dónde está exactamente Kodam Kitchen sucursal 1?
     a: Está en 228 Moo 3, Thanon Khlong Hang, en Ao Nang, Amphoe Mueang Krabi, un corto trayecto hacia el interior desde la franja principal de la playa de Ao Nang, no directamente frente al mar.
   - q: ¿Cuánto cuesta comer ahí?
-    a: 'Figura en el nivel de precio más bajo (nivel 1), lo que significa que los platos son económicos para los estándares de Ao Nang: hay que esperar precios cercanos a los de la comida callejera local, no tarifas de restaurante de resort.'
+    a: 'Figura en el nivel de precio más bajo, lo que significa que los platos son económicos para los estándares de Ao Nang: hay que esperar precios cercanos a los de la comida callejera local, no tarifas de restaurante de resort.'
   - q: ¿Cómo llego sin auto?
     a: Usa Grab (muy utilizado en el sur de Tailandia) para un viaje con tarifa medida, o toma un songthaew local desde la calle principal de Ao Nang; no hay tren ni sistema de autobús que cubra esta calle en particular.
   - q: ¿Qué debería pedir?
@@ -22,7 +22,7 @@ faq:
 
 Ao Nang no tiene escasez de restaurantes que persiguen al turista de playa con "comida tailandesa para turistas" cara y aguada. Kodam Kitchen sucursal 1 destaca precisamente porque no entra en ese juego. Con un promedio de 4.7 estrellas a partir de más de 10,000 reseñas, ha construido su reputación haciendo platos tailandeses sencillos, baratos y rápidos, en lugar de apoyarse en una vista frente al mar o una decoración llamativa.
 
-El nivel de precio es económico (nivel 1), lo que significa que es un lugar para viajeros que quieren comer como los locales sin el recargo inflado del "menú para farang" común en la franja principal de Ao Nang.
+El nivel de precio es económico, lo que significa que es un lugar para viajeros que quieren comer como los locales sin el recargo inflado del "menú para farang" común en la franja principal de Ao Nang.
 
 ## Cómo llegar
 

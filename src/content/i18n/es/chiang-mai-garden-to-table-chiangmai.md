@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chiang-mai-garden-to-table-chiangmai
-srcHash: '4a06c555a5cb'
+srcHash: '86dcef1be294'
 title: 'Garden to Table Chiang Mai: Reseñas, Menú y Horas Tranquilas (4.9★)'
 description: 'Cocina lanna llena de plantas dentro de las murallas del Casco Antiguo de Chiang Mai: qué dicen las reseñas 4.9★, qué pedir y cuándo el patio está tranquilo.'
 quickAnswer: Garden to Table Chiangmai es un restaurante informal y lleno de plantas dentro de las murallas de la Ciudad Vieja, en Ratchapakhinai Road, valorado por sus platos tailandeses y del norte (Lanna) frescos a precios de comida callejera. Está a poca distancia a pie de Wat Phra Singh y de Thapae Gate, así que puedes combinar una comida aquí con una ruta por los templos. Ve justo a la apertura (14:00) o para una cena temprana, y cuenta con esperar, ya que su calificación de 4.9 con casi 2,000 reseñas lo convierte en una de las mesas más solicitadas del barrio. Ten en cuenta que cierra los domingos.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo llego a Garden to Table Chiangmai sin auto?
     a: 'Usa la aplicación Grab para que te dejen directamente en la puerta, o para una songthaew (camioneta roja): el restaurante está en Ratchapakhinai Road, dentro de la Ciudad Vieja, a poca distancia a pie de Wat Phra Singh y Thapae Gate.'
   - q: ¿Cuánto cuesta una comida?
-    a: 'Está clasificado en el nivel de precio más bajo (priceLevel 1), lo que significa que los platos son económicos según estándares internacionales: espera precios de restaurante tailandés informal, no de alta cocina.'
+    a: 'Es un sitio económico: espera precios de restaurante tailandés informal, no de alta cocina.'
   - q: ¿Cuál es el mejor momento para ir?
     a: Intenta llegar justo a la apertura (14:00) o después del ajetreo de la cena (después de las 20:30) para evitar la espera propia de su reputación de 4.9 estrellas; el restaurante abre todos los días a las 14:00 y cierra los domingos. La temporada fresca (noviembre-febrero) es el momento más agradable para combinarlo con recorridos por la Ciudad Vieja.
   - q: ¿Cuánto tiempo debo planear para una comida?
@@ -22,7 +22,7 @@ faq:
 
 La Ciudad Vieja de Chiang Mai está llena de cafés de guesthouses y puestos de pad thai para turistas, así que un restaurante con una calificación de 4.9 en casi 2,000 reseñas destaca por sí solo. Garden to Table Chiangmai ha construido su reputación exactamente en lo que promete su nombre: platos que se apoyan en productos frescos, a menudo de origen local, en lugar de la comida frita y con salsas pesadas que domina los menús para mochileros.
 
-El nivel de precios es económico (priceLevel 1), así que no es una ocasión para darse un gusto especial: es el tipo de lugar al que puedes ir dos veces en el mismo viaje sin pensarlo, y muchos visitantes lo hacen.
+Los precios son económicos, así que no es una ocasión para darse un gusto especial: es el tipo de lugar al que puedes ir dos veces en el mismo viaje sin pensarlo, y muchos visitantes lo hacen.
 
 ## Cómo llegar
 

@@ -13,6 +13,7 @@
 // back in ONE small request (a few hundred tokens), not the whole guide.
 import { sentencesOf, sentenceList, applySentences } from './sentence-swap.mjs';
 import { doorsTurned } from './door-claims.mjs';
+import { FIELD_NAMES } from './model-remark.mjs';
 
 const NEG = "(?:\\b(?:no|not|none|nothing|never|neither|nor)\\b|n['’]t\\b)";
 const SELF = '(?:guide|article|page|write-?up)';
@@ -48,6 +49,8 @@ const DOOR = '\\b(?:open|opens|opening|clos(?:e|es|ed|ing)|shut|shuts|hours|lock
 const WEEKDAY = '\\b(?:mon|tues|wednes|thurs|fri|satur|sun)days?\\b';
 const WEEK = 'week\\b(?![\'’]s (?:schedule|programme|program|menu|listings?|line-?up|plan|timetable))';
 export const SOURCE_TALK = [
+  // the key instead of what it says: "With localSignals pointing to a quieter spot"
+  FIELD_NAMES,
   '\\beditorial (?:summary|description|note)\\b',
   '\\bBestTime\\b',
   '\\b(?:crowd|foot-?traffic|footfall|visitor)[ -](?:data|forecasts?|patterns?)\\b[^.!?\\n]{0,40}\\b(?:shows?|puts?|says?|suggests?|has|have|marks?|points?)\\b',

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: rome-sant-eustachio-caffe
-srcHash: 'bedac4fbc45f'
+srcHash: '88624703bad2'
 title: 'Sant'' Eustachio Caffè: Guía de viaje de Roma'
 description: Sant' Eustachio Caffè se encuentra en Piazza di Sant'Eustachio, a cinco minutos a pie al sur del Panteón, y es uno de los bares de café históricos más famosos de Roma, así que ve sabiendo que está concurrido, no que es un lugar desconocido.
 quickAnswer: Sant' Eustachio Caffè se encuentra en Piazza di Sant'Eustachio, a cinco minutos a pie al sur del Panteón, y es uno de los bares de café históricos más famosos de Roma, así que ve sabiendo que está concurrido, no que es un lugar desconocido. Pide primero en la caja y luego entrega tu recibo al personal de la barra y pide "un caffè" (asumirán que lo quieres endulzado a menos que digas "senza zucchero"). Quédate de pie en la barra como todo el mundo, bébetelo en dos sorbos y calcula entre 10 y 15 minutos, no un brunch sentado.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo se pide en Sant' Eustachio Caffè?
     a: 'Paga primero en la caja registradora, luego lleva tu recibo a la barra y dile al barista lo que quieres: di "un caffè" para un espresso normal o "un caffè speciale" para la versión endulzada de la casa. Di "senza zucchero" si no lo quieres endulzado, ya que aquí el dulce es lo predeterminado.'
   - q: ¿Es caro Sant' Eustachio Caffè?
-    a: Es un bar de café de gama media (nivel de precio 2), así que un espresso tomado de pie cuesta aproximadamente lo mismo que en otros bares del centro de Roma, aunque sentarse en una mesa, si está disponible, suele llevar un recargo, como es habitual en toda Italia.
+    a: Es un bar de café de gama media, así que un espresso tomado de pie cuesta aproximadamente lo mismo que en otros bares del centro de Roma, aunque sentarse en una mesa, si está disponible, suele llevar un recargo, como es habitual en toda Italia.
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
     a: Es una parada muy popular y bien valorada, así que espera colas desde media mañana hasta primera hora de la tarde, cuando los visitantes pasan entre el Panteón y Piazza Navona. Ir justo a la apertura o por la noche te acerca más al frente de la barra.
   - q: ¿A qué distancia está del Panteón?

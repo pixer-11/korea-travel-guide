@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: marina-bay-le-noir
-srcHash: '163331acccfc'
+srcHash: '7b5ef7858823'
 title: 'Le Noir: dónde comer en Marina Bay'
 description: 'Le Noir es un bar-restaurante de ambiente sofisticado y decoración artística ubicado dentro de The Shoppes at Marina Bay Sands (local #01-84), ideal para reservar antes o después de la cena para tomar un cóctel y probar platos pequeños, más que para una comida sentada completa.'
 quickAnswer: 'Le Noir es un bar-restaurante de ambiente sofisticado y decoración artística ubicado dentro de The Shoppes at Marina Bay Sands (local #01-84), ideal para reservar antes o después de la cena para tomar un cóctel y probar platos pequeños, más que para una comida sentada completa. Con una calificación de 4.8 en más de 3,000 reseñas, se trata de un lugar muy conocido y no de un hallazgo secreto, así que conviene reservar con antelación y, si se busca una mesa más tranquila, apuntar a un horario temprano de la tarde-noche.'

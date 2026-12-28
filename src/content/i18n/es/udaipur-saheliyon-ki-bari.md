@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: udaipur-saheliyon-ki-bari
-srcHash: '020de8f1f0e3'
+srcHash: '74c8359dd326'
 title: 'Saheliyon ki Bari: guía de viaje de Udaipur'
 description: Saheliyon ki Bari ("Jardín de las Doncellas") es un jardín real del siglo XVIII en la zona de Panchwati de Udaipur, compacto y fácil de recorrer a pie, famoso por sus estanques de loto, sus pabellones de mármol, sus fuentes en forma de elefante y un pequeño museo.
 quickAnswer: Saheliyon ki Bari ("Jardín de las Doncellas") es un jardín real del siglo XVIII en la zona de Panchwati de Udaipur, compacto y fácil de recorrer a pie, famoso por sus estanques de loto, sus pabellones de mármol, sus fuentes en forma de elefante y un pequeño museo. Calcula entre 45 y 60 minutos, ve justo a la apertura para adelantarte a los grupos de turistas y combínalo con un paseo junto al cercano lago Fateh Sagar.
@@ -40,7 +40,7 @@ Los pavos reales campan por los jardines y apenas se inmutan ante los visitantes
 
 ## Cuándo ir
 
-Con 4,4 estrellas y más de 23.000 reseñas, este es uno de los lugares más visitados de Udaipur, y se nota: los grupos turísticos llegan en oleadas de media mañana en adelante y durante la tarde. El jardín luce más fotogénico justo tras la apertura al amanecer o en la hora previa a la puesta de sol, cuando la luz incide de forma rasante sobre el mármol y las multitudes se reducen.
+Este es uno de los lugares más visitados de Udaipur, y se nota: los grupos turísticos llegan en oleadas de media mañana en adelante y durante la tarde. El jardín luce más fotogénico justo tras la apertura al amanecer o en la hora previa a la puesta de sol, cuando la luz incide de forma rasante sobre el mármol y las multitudes se reducen.
 
 Las mañanas de invierno (de noviembre a febrero) son agradables para quedarse un rato; en los meses de más calor (de abril a junio) los pabellones de mármol ofrecen una sombra bienvenida, pero el calor del mediodía es intenso, así que conviene ir temprano por la mañana.
 

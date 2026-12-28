@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: sharjah-arabian-fish-house-restaurant-cafe-al-hirah-beach-sharjah
-srcHash: '9cf2300b69dd'
+srcHash: '8371be560e64'
 title: 'Arabian Fish House Restaurant & Cafe - Playa de Al Hirah: Dónde comer en Sharjah'
 description: Arabian Fish House, en la playa de Al Hirah (Al Heera), es un restaurante de mariscos informal frente al mar, conocido por su pescado entero a la parrilla vendido por peso, con precios de rango medio.
-quickAnswer: 'Arabian Fish House, en la playa de Al Hirah (Al Heera), es un restaurante de mariscos informal frente al mar, conocido por su pescado entero a la parrilla vendido por peso, con precios de rango medio (nivel de precio 2) y una calificación excepcional de 4.9 basada en casi 8,000 reseñas. Es realmente popular, así que procura ir a cenar temprano (antes de las 7pm) o a almorzar entre semana para evitar las filas, y ve con hambre: las porciones y el entorno junto al mar son el gran atractivo.'
+quickAnswer: 'Arabian Fish House, en la playa de Al Hirah (Al Heera), es un restaurante de mariscos informal frente al mar, conocido por su pescado entero a la parrilla vendido por peso, con precios de rango medio y una calificación excepcional de 4.9 basada en casi 8,000 reseñas. Es realmente popular, así que procura ir a cenar temprano (antes de las 7pm) o a almorzar entre semana para evitar las filas, y ve con hambre: las porciones y el entorno junto al mar son el gran atractivo.'
 faq:
   - q: ¿Cómo llego a Arabian Fish House desde el centro de Sharjah o desde Dubái?
     a: Está en la playa de Al Hirah (Al Heera), en el suburbio de Al Fisht/Alheera, a unos 15-20 minutos en auto desde el centro de Sharjah y a 20-30 minutos desde el norte de Dubái vía Sheikh Mohammed Bin Zayed o Emirates Road. Un taxi o una app de transporte privado son la forma más fácil de llegar, ya que la cobertura de transporte público en esa zona es limitada.
   - q: ¿Cuánto cuesta una comida?
-    a: Es de rango medio (nivel de precio 2 de 4). El pescado normalmente se cobra por peso y varía según la especie y el precio de mercado del día, así que pide al personal que confirme el precio por kilo antes de ordenar, en lugar de esperar un precio fijo en el menú.
+    a: Es de rango medio. El pescado normalmente se cobra por peso y varía según la especie y el precio de mercado del día, así que pide al personal que confirme el precio por kilo antes de ordenar, en lugar de esperar un precio fijo en el menú.
   - q: ¿Necesito reservar?
     a: Las reservaciones formales para un pescado específico no son una práctica estándar en restaurantes de mariscos que cobran por peso como este. Llegar sin reservar es lo normal, pero conviene llegar temprano para el almuerzo o la cena los fines de semana, ya que es muy popular y puede llenarse.
   - q: ¿Cuál es el mejor momento para visitar?
@@ -22,7 +22,7 @@ faq:
 
 Arabian Fish House se encuentra justo en la playa de Al Hirah (también escrita Al Heera), en el área del suburbio de Al Fisht/Alheera en Sharjah, y su calificación de 4.9 en aproximadamente 7,900 reseñas lo sitúa entre los lugares de mariscos mejor valorados del emirato de manera constante. Es un restaurante de mariscos en el sentido más directo: eliges tu pescado, se pesa, se cocina a la parrilla o frito según tu preferencia, y se sirve con arroz, ensaladas y pan mientras contemplas el Golfo.
 
-El nivel de precio es moderado (nivel 2 de 4), por lo que se ubica cómodamente entre un puesto rápido de comida en la playa y un restaurante formal de alta cocina de mariscos: el tipo de lugar donde una familia o un grupo pequeño puede comer bien sin necesitar un presupuesto de ocasión especial.
+El nivel de precio es moderado, por lo que se ubica cómodamente entre un puesto rápido de comida en la playa y un restaurante formal de alta cocina de mariscos: el tipo de lugar donde una familia o un grupo pequeño puede comer bien sin necesitar un presupuesto de ocasión especial.
 
 ## Cómo llegar
 

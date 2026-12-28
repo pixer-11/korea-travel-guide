@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: seville-seville-marathon-zurich-maraton-de-sevilla
-srcHash: 'c8bebfcf3841'
+srcHash: '1bf34f335a6e'
 title: '세비야 마라톤(Zurich Maratón de Sevilla): 일정, 참가권, 출발·도착 장소(세비야)'
 description: 2027년 세비야 마라톤(Zurich Maratón de Sevilla)의 일정은 2027년 2월 21일 일요일입니다. 오전 8:30에 아베니다 데 마리아 루이사에서 출발해 파세오 데 라스 델리시아스에서 결승선을 통과합니다.
 quickAnswer: 2027년 세비야 마라톤(Zurich Maratón de Sevilla)의 일정은 2027년 2월 21일 일요일입니다. 오전 8:30에 아베니다 데 마리아 루이사에서 출발해 파세오 데 라스 델리시아스에서 결승선을 통과합니다. 배번 20,000개는 2026년 4월에 이미 모두 소진되었습니다. 그래서 남은 참가 방법은 대기자 명단뿐입니다. 참가 신청과 대기자 명단, 대회 정보는 zurichmaratonsevilla.es에서 안내합니다.

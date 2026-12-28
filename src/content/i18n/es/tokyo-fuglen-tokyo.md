@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: tokyo-fuglen-tokyo
-srcHash: 'ca7d89369544'
+srcHash: '6af29f44540a'
 title: 'Fuglen: Guía de viaje de Tokio'
 description: Fuglen Tokyo es un café-bar de importación noruega en la zona de Tomigaya, en Shibuya, cerca del parque Yoyogi, conocido por su café de tercera ola y su repostería nórdica de día, y por sus cócteles originales de noche.
-quickAnswer: Fuglen Tokyo es un café-bar de importación noruega en la zona de Tomigaya, en Shibuya, cerca del parque Yoyogi, conocido por su café de tercera ola y su repostería nórdica de día, y por sus cócteles originales de noche. Ve un día de semana por la mañana para tomar café y bollos de canela sin esperas, o después de las 20:00 para disfrutar de la carta de bar en una sala acogedora amueblada con piezas escandinavas vintage de los años 60. Está a unos 10-12 minutos a pie de las estaciones de Yoyogi-Hachiman o Yoyogi-Koen, acepta efectivo y tarjeta, y tiene precios moderados (nivel de precio 2).
+quickAnswer: Fuglen Tokyo es un café-bar de importación noruega en la zona de Tomigaya, en Shibuya, cerca del parque Yoyogi, conocido por su café de tercera ola y su repostería nórdica de día, y por sus cócteles originales de noche. Ve un día de semana por la mañana para tomar café y bollos de canela sin esperas, o después de las 20:00 para disfrutar de la carta de bar en una sala acogedora amueblada con piezas escandinavas vintage de los años 60. Está a unos 10-12 minutos a pie de las estaciones de Yoyogi-Hachiman o Yoyogi-Koen, acepta efectivo y tarjeta, y tiene precios moderados.
 faq:
   - q: ¿Cómo llego a Fuglen Tokyo en tren?
     a: Camina unos 10-12 minutos desde la estación de Yoyogi-Hachiman (línea Odakyu) o la estación de Yoyogi-Koen (línea Chiyoda). También se puede llegar caminando 15-20 minutos desde la estación de Shibuya pasando por el parque Yoyogi.
   - q: ¿Fuglen Tokyo es un café o un bar?
     a: 'Ambas cosas: funciona como un café de especialidad con repostería escandinava durante el día y se convierte en un bar de cócteles por la noche, normalmente a partir de las 20:00.'
   - q: ¿Cuánto cuesta?
-    a: Tiene precios moderados para Tokio (más o menos de gama media, nivel de precio 2 de 4), que cubre café, repostería y cócteles. Los precios exactos varían, así que conviene consultarlos en el propio local.
+    a: Tiene precios moderados para Tokio (más o menos de gama media), que cubre café, repostería y cócteles. Los precios exactos varían, así que conviene consultarlos en el propio local.
   - q: ¿Cuál es el mejor momento para ir y evitar las aglomeraciones?
     a: Las mañanas de entre semana, entre las 8:00 y las 10:00, son las más tranquilas para tomar café; los fines de semana y las noches, especialmente de jueves a sábado, suelen ser los momentos de más gente.
   - q: ¿Qué hay cerca para combinar con la visita?
@@ -34,7 +34,7 @@ Como está algo escondido en una zona de aire residencial en lugar de estar en p
 
 Las mañanas se inclinan hacia el lado cafetero: café de filtro (pour-over) y espresso de la propia tostaduría de Fuglen, junto con repostería escandinava —los bollos de canela (kanelboller) y los bollos de cardamomo son los favoritos de siempre, mejor disfrutados con un café filtrado en lugar de bebidas a base de leche si quieres apreciar el tueste—. La vitrina de repostería se queda sin los artículos más populares a media mañana los fines de semana, así que quienes madrugan tienen las mejores opciones.
 
-Al caer la noche, el espacio pasa al modo bar, normalmente a partir de las 20:00, con una carta compacta de cócteles que recurre a ingredientes nórdicos como el aquavit, junto con clásicos reinterpretados con jarabes y amargos elaborados en casa. Las raciones y los precios se sitúan en el rango moderado para Tokio (nivel de precio 2), lo que lo hace razonable tanto para una parada de café informal como para una copa nocturna algo más elaborada, aunque los precios exactos varían y conviene comprobarlos en el propio local o en la web del establecimiento antes de ir.
+Al caer la noche, el espacio pasa al modo bar, normalmente a partir de las 20:00, con una carta compacta de cócteles que recurre a ingredientes nórdicos como el aquavit, junto con clásicos reinterpretados con jarabes y amargos elaborados en casa. Las raciones y los precios se sitúan en el rango moderado para Tokio, lo que lo hace razonable tanto para una parada de café informal como para una copa nocturna algo más elaborada, aunque los precios exactos varían y conviene comprobarlos en el propio local o en la web del establecimiento antes de ir.
 
 ## Cuándo ir
 

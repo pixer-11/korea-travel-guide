@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: nha-trang-nha-he-coffee-shop
-srcHash: '4c4cb35fb0d7'
+srcHash: '0e1ac4961d74'
 title: 'Nha He Coffee Shop: Guía de viaje de Nha Trang'
 description: Nha He Coffee Shop es una cafetería relajada y llena de plantas, escondida en un callejón en 120/8 Nguyễn Thiện Thuật, en el centro de Nha Trang, a poca distancia a pie o en un económico trayecto en Grab desde la franja de hoteles frente a la playa.
-quickAnswer: Nha He Coffee Shop es una cafetería relajada y llena de plantas, escondida en un callejón en 120/8 Nguyễn Thiện Thuật, en el centro de Nha Trang, a poca distancia a pie o en un económico trayecto en Grab desde la franja de hoteles frente a la playa. Ve a media mañana entre semana para conseguir un lugar en el patio-jardín, pide un café de huevo al estilo vietnamita o un café de coco, y reserva una hora o dos para disfrutar del ritmo pausado. Aceptan efectivo y tarjeta, es económico (nivel de precio ~2), y cuenta con seguidores fieles reflejados en su calificación de 4.8 con más de 1,250 reseñas.
+quickAnswer: Nha He Coffee Shop es una cafetería relajada y llena de plantas, escondida en un callejón en 120/8 Nguyễn Thiện Thuật, en el centro de Nha Trang, a poca distancia a pie o en un económico trayecto en Grab desde la franja de hoteles frente a la playa. Ve a media mañana entre semana para conseguir un lugar en el patio-jardín, pide un café de huevo al estilo vietnamita o un café de coco, y reserva una hora o dos para disfrutar del ritmo pausado. Aceptan efectivo y tarjeta, es económico, y cuenta con seguidores fieles reflejados en su calificación de 4.8 con más de 1,250 reseñas.
 faq:
   - q: ¿Cómo llego a Nha He Coffee Shop desde la playa?
     a: Está a pocas cuadras tierra adentro de la playa de Tran Phu, en la calle Nguyễn Thiện Thuật. Un auto de Grab o una moto-taxi desde la mayoría de los hoteles frente a la playa tarda menos de 15 minutos; caminando se tardan unos 15-20 minutos. Como la cafetería está dentro de un callejón (120/8), guíate por la dirección exacta marcada en el mapa en lugar de solo el nombre de la calle.

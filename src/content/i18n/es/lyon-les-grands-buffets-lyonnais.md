@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: lyon-les-grands-buffets-lyonnais
-srcHash: '19690f62bc8e'
+srcHash: '43296c2fc6a1'
 title: 'Les Grands Buffets Lyonnais: dónde comer en Lyon (4.3★)'
 description: 'Les Grands Buffets Lyonnais, en Rue du Bœuf, en Vieux Lyon, es un amplio bufet libre de clásicos lyoneses —charcutería, quenelles, quesos, asados y postres— a precio fijo. 4.3★ (5.825 reseñas): qué dicen los visitantes, horarios y consejos.'
-quickAnswer: Les Grands Buffets Lyonnais, en Rue du Bœuf, en Vieux Lyon, es un amplio bufet libre de clásicos lyoneses —charcutería, quenelles, quesos, asados y postres— a precio fijo. Cierra los lunes y martes, y abre para comer y cenar de miércoles a sábado, solo para comer los domingos. Los fines de semana hay mucho movimiento desde el mediodía hasta las 22:00, así que conviene llegar justo a la apertura para conseguir las mesas más tranquilas.
+quickAnswer: Les Grands Buffets Lyonnais, en Rue du Bœuf, en Vieux Lyon, es un amplio bufet libre de clásicos lyoneses —charcutería, quenelles, quesos, asados y postres— a precio fijo. Cierra los lunes y martes, y abre para comer y cenar de miércoles a sábado, solo para comer los domingos. Los fines de semana son los días de más movimiento, así que conviene llegar justo a la apertura para conseguir las mesas más tranquilas.
 faq:
   - q: ¿Necesito reserva?
     a: Se recomienda encarecidamente, sobre todo para la comida o la cena de fin de semana. El restaurante es muy conocido y se llena, especialmente de viernes a domingo.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuándo es el momento más tranquilo para ir?
     a: La comida entre semana, o justo a la apertura del mediodía o de las 19:00, ofrece las mejores probabilidades de evitar espera; los fines de semana hay mucho movimiento desde el mediodía hasta las 22:00.
   - q: ¿Cuánto cuesta?
-    a: Se sitúa en el rango de precio medio-alto para Lyon (nivel de precio 3 de 4), con una tarifa de bufet fija en lugar de carta. Conviene confirmar el precio actual al reservar.
+    a: Se sitúa en el rango de precio medio-alto para Lyon, con una tarifa de bufet fija en lugar de carta. Conviene confirmar el precio actual al reservar.
   - q: ¿Cómo llego sin coche?
     a: Toma la línea D de metro hasta la estación Vieux Lyon–Cathédrale Saint-Jean, y luego camina unos minutos por las calles del casco antiguo hasta Rue du Bœuf.
 ---
@@ -46,7 +46,7 @@ Toma tu tiempo. La sala premia un recorrido pausado en dos tiempos, mejor que un
 
 El restaurante cierra los lunes y martes, así que no conviene planear una visita aquí a principios de semana. De miércoles a sábado sirve la comida de 12:00 a 16:00 y la cena de 19:00 a medianoche; los domingos solo abre para comer, de 12:00 a 16:00.
 
-Los fines de semana son el momento de mayor afluencia: los datos muestran un flujo constante y elevado desde el mediodía hasta las 22:00 los sábados y domingos. Si buscas más tranquilidad en las mesas del bufet, mejor opta por una comida entre semana o llega justo cuando abren las puertas.
+Los fines de semana son el momento de mayor afluencia: la comida y la cena del sábado y la comida del domingo están concurridas de principio a fin. Si buscas más tranquilidad en las mesas del bufet, mejor opta por una comida entre semana o llega justo cuando abren las puertas.
 
 ## Cómo visitarlo como un local
 

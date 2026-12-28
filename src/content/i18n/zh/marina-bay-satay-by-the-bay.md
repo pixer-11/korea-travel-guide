@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: marina-bay-satay-by-the-bay
-srcHash: '6671692178d6'
+srcHash: 'da2f0058bc19'
 title: 滨海湾沙爹：滨海湾用餐指南
 description: '滨海湾沙爹（Satay by the Bay）是滨海湾花园（Gardens by the Bay）内一处露天小贩式美食广场（地址：18 Marina Gardens Dr, #01-19），以烤沙爹闻名，同时也汇聚了中式、马来、印度和西式美食摊位。'
 quickAnswer: '滨海湾沙爹是滨海湾花园内的一处露天小贩式美食广场（地址：18 Marina Gardens Dr, #01-19），最出名的是烤沙爹，此外还有中式、马来、印度和西式等各类美食摊位。建议提早用晚餐（大约下午5:30到6:30之间），避开擎天树丛（Supertree Grove）灯光秀开始前涌入的人潮。这里走的是小贩中心的亲民定价，能在花园环境中轻松吃到一顿饱饭。'

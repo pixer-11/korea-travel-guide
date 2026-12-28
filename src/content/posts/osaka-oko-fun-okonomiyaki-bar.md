@@ -68,14 +68,14 @@ faq:
     a: The Dotonbori canal, Shinsaibashi shopping arcade, and Kuromon Ichiba Market are all within easy walking distance for a broader Osaka food crawl.
 aiGenerated: true
 draft: true
-updatedDate: '2026-10-16'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
 
 Okonomiyaki is Osaka's signature comfort food — a savory pancake of shredded cabbage, batter, and your choice of pork, seafood, or cheese, grilled on a teppan and finished with a lattice of okonomiyaki sauce, mayonnaise, bonito flakes, and dried seaweed. OKO - Fun Okonomiyaki Bar has built a strong reputation among both locals and visitors for doing this well at accessible prices, evidenced by a 4.7 rating across more than 2,500 reviews — an unusually high volume and score for a casual eatery.
 
-It's a low-price-tier spot (priceLevel 1), meaning it's positioned as an easy, wallet-friendly meal rather than a splurge, which makes it a solid choice for a quick dinner or a late-night bite while bar-hopping through Dotonbori.
+It's an easy, inexpensive meal rather than a splurge, which makes it a solid choice for a quick dinner or a late-night bite while bar-hopping through Dotonbori.
 
 ## Getting there
 

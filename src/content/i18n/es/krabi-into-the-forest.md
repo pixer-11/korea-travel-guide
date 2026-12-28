@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: krabi-into-the-forest
-srcHash: 'c3f168103e84'
+srcHash: '3d7fdff71f46'
 title: 'Into the Forest: Guía de viaje de Krabi'
 description: Into the Forest es una cafetería ambientada en la selva y un atractivo muy fotogénico en Khao Thong, a las afueras de la ciudad de Krabi. Lo mejor es visitarla un día laborable por la mañana (antes de las 10:00) o a última hora de la tarde para evitar las multitudes de autobuses turísticos y la luz dura del mediodía.
 quickAnswer: Into the Forest es una cafetería ambientada en la selva y un atractivo muy fotogénico en Khao Thong, a las afueras de la ciudad de Krabi. Lo mejor es visitarla un día laborable por la mañana (antes de las 10:00) o a última hora de la tarde para evitar las multitudes de autobuses turísticos y la luz dura del mediodía. Calcula entre 1 y 2 horas, lleva efectivo para la entrada y las bebidas, y combínala con una parada en el mercado nocturno de la ciudad de Krabi o en Wat Tham Sua, ya que está a unos 15–20 minutos en coche del centro de la ciudad. Es un local de precio moderado (gama media), así que espera precios de cafetería y no de comida callejera.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cómo llego sin coche de alquiler?
     a: La mayoría de los visitantes organizan un Grab, un taxi o un songthaew reservado por el hotel desde la ciudad de Krabi, ya que no hay una ruta de autobús público directa; alquilar una scooter es la opción flexible más económica si te sientes cómodo circulando por las carreteras tailandesas.
   - q: ¿Cuánto cuesta la visita?
-    a: Es una cafetería-atracción de precio moderado (nivel de precio 2) — cuenta con pagar una pequeña entrada o un consumo mínimo, además de los precios de cafetería por bebidas y aperitivos; lleva efectivo, ya que la aceptación de tarjetas puede ser irregular en las zonas rurales de Krabi.
+    a: Es una cafetería-atracción de precio moderado — cuenta con pagar una pequeña entrada o un consumo mínimo, además de los precios de cafetería por bebidas y aperitivos; lleva efectivo, ya que la aceptación de tarjetas puede ser irregular en las zonas rurales de Krabi.
   - q: ¿Cuánto tiempo debería reservar para la visita?
     a: 'Lo habitual es entre una y dos horas: tiempo suficiente para recorrer las pasarelas de la selva, hacer fotos en los puntos más pintorescos y relajarte con una bebida en la cafetería.'
   - q: ¿Qué hay cerca que pueda combinar con esta visita?

@@ -64,32 +64,17 @@ quickAnswer: >-
   through nearby Glodok or Pancoran for dessert.
 faq:
   - q: How do I get to Gajah Mada Food Street without a car?
-    a: >-
-      Take a Gojek or Grab ride-hail directly to Jl. Gajah Mada No. 83, or ride
-      the KRL Commuterline to Jakarta Kota Station and continue by taxi or
-      app-based ride (about 10–15 minutes depending on traffic).
+    a: Take a Gojek or Grab ride-hail directly to Jl. Gajah Mada No. 83, or ride the KRL Commuterline to Jakarta Kota Station and continue by taxi or app-based ride (about 10–15 minutes depending on traffic).
   - q: How much does a meal cost here?
-    a: >-
-      It's listed as mid-range (price level 2 out of 4), so expect moderate
-      food-court pricing — more than a street warung but less than a full
-      sit-down restaurant. Confirm current prices at each stall since vendors
-      set their own menus.
+    a: It's listed as mid-range, so expect moderate food-court pricing — more than a street warung but less than a full sit-down restaurant. Confirm current prices at each stall since vendors set their own menus.
   - q: What's the best time to visit?
-    a: >-
-      Evenings are best, since the open-air seating and beer-drinking crowd make
-      it primarily a dinner spot. Weeknights around 6:30–8 pm offer good energy
-      with shorter waits than weekends.
+    a: Evenings are best, since the open-air seating and beer-drinking crowd make it primarily a dinner spot. Weeknights around 6:30–8 pm offer good energy with shorter waits than weekends.
   - q: How long should I plan to stay?
-    a: >-
-      Most visits run 1 to 1.5 hours, enough time to sample a few stalls and
-      enjoy the communal seating without rushing.
+    a: Most visits run 1 to 1.5 hours, enough time to sample a few stalls and enjoy the communal seating without rushing.
   - q: What else is nearby?
-    a: >-
-      The food street sits at the edge of Jakarta's historic Glodok and Pancoran
-      Chinatown district, walkable for temple visits, old shophouses, and
-      additional street-food stops before or after your meal.
+    a: The food street sits at the edge of Jakarta's historic Glodok and Pancoran Chinatown district, walkable for temple visits, old shophouses, and additional street-food stops before or after your meal.
 aiGenerated: true
-updatedDate: '2026-12-08'
+updatedDate: '2026-12-28'
 ---
 
 ## Why Gajah Mada Food Street Matters

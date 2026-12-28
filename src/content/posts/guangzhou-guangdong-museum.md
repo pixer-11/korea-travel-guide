@@ -1,6 +1,6 @@
 ---
 title: 'Guangdong Museum: Guangzhou Travel Guide (4.3★)'
-description: Guangdong Museum sits in the Zhujiang New Town CBD, right beside the Guangzhou Opera House and Guangzhou Library. 4.3★ (343 reviews). What visitors say, hours, and tips.
+description: Guangdong Museum is free, but every visitor needs a timed real-name booking made on WeChat. Slots, last entry and which floor to start on. 4.3★ (343 reviews).
 country: China
 region: Guangzhou
 category: attraction
@@ -45,59 +45,58 @@ place:
 tags:
   - guangzhou
   - museum
-quickAnswer: Guangdong Museum sits in the Zhujiang New Town CBD, right beside the Guangzhou Opera House and Guangzhou Library. It's open Tuesday to Sunday, 9am–5pm (closed Mondays), and free. You just need to reserve a ticket online or at the counter. Give it two to three hours to properly see the ceramics, Chaozhou woodcarving and natural history floors.
+quickAnswer: Guangdong Museum is free, but every visitor needs a real-name booking for a time slot, made through the museum's WeChat account. New slots are released at 10pm, seven days ahead. It opens Tuesday to Sunday from 9am to 5pm, with last entry at 4pm, and closes on Mondays unless that Monday is a national holiday. Go in through the West Gate with the passport you booked with, start on the fourth floor and work down. Allow two to three hours.
 faq:
-  - q: Is Guangdong Museum free to enter?
-    a: Yes, admission is free, but you typically need to reserve a timed ticket online (via the museum's WeChat account or website) or at the counter with ID/passport.
+  - q: Do I need to book Guangdong Museum in advance?
+    a: 'Yes, and children need a booking too. The museum''s official WeChat account, 广东省博物馆, is the only place to do it. If the form won''t take your passport, phone the museum: visitors without a Chinese ID card can arrange their booking that way. Visitors over 65 can register on the spot with their ID at the group-ticket counter.'
   - q: What are the opening hours?
-    a: Tuesday to Sunday, 9:00 AM to 5:00 PM. It's closed all day Monday, so avoid planning a visit then.
+    a: 9am to 5pm from Tuesday to Sunday, with last entry at 4pm. It closes on Mondays, except when a national holiday falls on one.
   - q: How do I get there by metro?
-    a: Take Metro Line 3 or Line 5 to Zhujiang New Town Station and walk about 10–15 minutes, or use the APM Line to Guangzhou Opera House station, about five minutes away on foot.
-  - q: How much time should I plan for a visit?
-    a: Two to three hours covers the main ceramics, woodcarving, and natural history galleries without rushing.
-  - q: What's nearby if I want to make a day of it?
-    a: The Guangzhou Opera House and Guangzhou Library are both within a five-minute walk, forming an easy cultural loop in Zhujiang New Town.
+    a: Take Line 3 to Zhujiang New Town and leave by Exit B1, or Line 5 to Liede and leave by Exit D, about 200 metres away along Xiancun Road. On the APM line, get off at the Opera House station, take Exit B and cross Huacheng Square to the museum's West Gate.
+  - q: How long does a visit take?
+    a: Two to three hours for the whole museum. If you only have an hour, choose between the Guangdong history hall on the fourth floor and the inkstones and woodcarving on the third.
+  - q: Can I leave and come back in?
+    a: No. A booking is good for one entry, so see everything you want before you walk out. The café in the second-floor lobby is inside the museum.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-28'
 ---
-## Why go
+## A treasure box in Zhujiang New Town
 
-The building alone is worth the walk over. Guangdong Museum's exterior looks like an ornate carved box, architects call it the "Ivory Carving Box", with a perforated golden lattice skin that filters sunlight into shifting geometric patterns across the atrium floor.
+From outside the museum is a dark box with irregular red cut-outs. The Hong Kong architect Rocco Yim modelled it on a lacquered treasure box, and laid out the inside like one of Guangzhou's carved ivory balls, with one layer set within the next.
 
-Inside, the collection punches well above what its modest review count suggests. You get Chaozhou woodcarving lacquered in gold leaf, Duan inkstones, historic ceramics pulled from Guangdong's own kilns, and a rotating textiles and calligraphy hall. It's the kind of place where you can wander for an hour without bumping into another visitor.
+It holds more than 320,000 objects and gets over four million visitors a year, so don't expect to have the galleries to yourself. The booking slots keep the numbers in check.
 
-## Getting there
+## How booking works
 
-The museum sits at 2 Zhujiang Dong Lu in Tianhe District, in the heart of Zhujiang New Town. Take Metro Line 3 or Line 5 to Zhujiang New Town Station, then walk roughly 10–15 minutes south-east through the CBD plaza.
+- **Where**: only on the museum's official WeChat account. Its website and the front desk don't hand out slots.
+- **When**: new slots appear at 10pm for the day one week later. For weekends and school holidays, be on your phone at that moment.
+- **Who**: every visitor by name and ID number, children included. One account can book for up to five people, once every 14 days.
+- **On the day**: come within your slot, with the document you booked with. More than 15 minutes late and the booking lapses.
 
-Alternatively, Guangzhou Opera House station on the APM Line drops you even closer, about five minutes away on foot. Look for the low, boxy gold building near the Guangzhou Opera House and the Guangzhou Library, they form a cultural cluster you can hit in one afternoon.
+## Getting to the West Gate
 
-## What to see inside
+Individual visitors go in through the West Gate, on the Huacheng Square side. The nicest approach is from the Opera House station on the APM line: Exit B, then across the square with Guangzhou Library and the Opera House around you. Line 5 to Liede is the shortest walk.
 
-Start on the third floor, where the ceramics galleries trace Guangdong's kiln history from Tang dynasty celadon through Qing export porcelain made for European trade. The Chaozhou woodcarving room is the sleeper hit, gilded screens and altar panels carved so deeply they look three-dimensional from across the room.
+## What to see, from the top down
 
-Don't skip the natural history and Danxia landform exhibits downstairs; they're a break from ceramics and surprisingly well done. Look out for:
+The museum itself suggests starting on the fourth floor.
 
-- Export porcelain made specifically for 18th-century European markets
-- Gold-lacquered Chaozhou woodcarving screens
-- Duan inkstones, prized by calligraphers for centuries
-- Rotating calligraphy and painting exhibitions on the upper floor
+- **Fourth floor**: the history of Guangdong, from early settlements to the trading port, and the first natural history hall
+- **Third-floor mezzanine**: ceramics and the second natural history hall
+- **Third floor**: Duan inkstones, the dark stone that Chinese calligraphers have valued for centuries, gilded woodcarving from Chaozhou, the last natural history hall, and the temporary exhibitions
+
+If time is short, choose the inkstones and the Chaozhou carving. Both are Guangdong crafts, so this is the place to see them.
+
+## Practical details
+
+- An audio guide in Mandarin, Cantonese or English can be rented with your passport
+- Photos are fine, but not with flash, a tripod or a selfie stick
+- Lockers are limited, so leave suitcases at your hotel
+- The second-floor lobby has a café, and there's an eating area on the mezzanine above it
 
 ## When to go
 
-The museum runs Tuesday through Sunday, 9am to 5pm, and is closed every Monday. Plan your Guangzhou itinerary around that. Because it's still under-the-radar compared to bigger national museums, weekday mornings right after opening tend to be nearly empty.
+A 9am slot on a weekday is usually the calmest. Slots for weekends and school holidays go first.
 
-Weekends bring more local families, especially with kids in tow for the natural history section, but even then it rarely feels crowded. Budget two to three hours if you want to read the placards rather than skim.
-
-## How to visit like a local
-
-Check ticket requirements before you go, and bring identification, as entry registration is typically required.
-
-Because this isn't yet a tourist-clogged stop, you won't need to fight crowds for photos, but locals still treat it as a quiet weekday outing rather than a big-ticket destination. Dress comfortably, the galleries span several floors with limited seating.
-
-Skip the gift shop rush and instead head to the top-floor windows overlooking the Pearl River for one of the best free views of the CBD skyline. Most visitors miss this because they leave straight from the ground floor.
-
-Pair it with a stroll to the Opera House or Guangzhou Library afterward. All three sit within a five-minute walk of each other, making a natural half-day cultural loop. Avoid arriving right before closing, since guards start closing sections early.
-
-Bring a bottle of water; food options inside are limited, and the surrounding plaza can mean a longer walk to restaurants than you'd expect in the CBD.
+The museum fits well with the evening. After closing time, Huacheng Square and the riverfront by Haixinsha are where people gather to see Canton Tower light up across the water.

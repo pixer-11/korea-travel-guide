@@ -51,10 +51,10 @@ faq:
     a: Set aside two to three hours. The menu is served course by course in a grand dining room meant to be savored, not rushed.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-08'
+updatedDate: '2026-12-28'
 ---
 
-You come up the long, floodlit driveway of Rambagh Palace past clipped hedges and a fountain that used to greet Jaipur's royal family, and by the time a turbaned doorman swings open the heavy wooden door, you already understand this isn't going to be a quick curry-and-rice stop. Suvarna Mahal sits inside the palace itself, Rambagh was the maharaja's home before it became a Taj hotel, and the dining room was once used for state banquets.
+You come up the long, floodlit driveway of Rambagh Palace past clipped hedges and a fountain that used to greet Jaipur's royal family, and by the time a turbaned doorman swings open the heavy wooden door, you already understand this isn't going to be a quick curry-and-rice stop. Suvarna Mahal sits inside the palace itself. Rambagh was the maharaja's home before it became a Taj hotel, and the dining room was once used for state banquets.
 
 The ceilings are high and gilded, the chairs are upholstered like a durbar hall, and a small ensemble of musicians often plays live Indian classical music in the corner while you eat, so the room hums rather than clatters.
 

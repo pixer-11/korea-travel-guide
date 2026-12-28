@@ -102,7 +102,7 @@ faq:
       fishing license, so you can cast a line off the end rail for free.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-26'
+updatedDate: '2026-12-28'
 ---
 
 You smell the pier before you see it, funnel cake and salt air, a faint tang of fish from the bait shops under the deck. The wooden boards give slightly under your feet, worn smooth by more than a century of foot traffic, and somewhere below, the Pacific keeps knocking against the pilings. This is Santa Monica Pier, the spot where Route 66 officially ends, and it has the slightly chaotic, layered feel of a place that's been added to, rebuilt, and reinvented since it first opened in 1909.
@@ -121,7 +121,7 @@ Driving in, expect to pay for parking in the pier's own lots or the beach lots j
 
 ## What to see and do
 
-Start at the arch. The pier's illuminated sign is the classic photo, best taken looking east with the mountains behind it. Walk the length of the pier toward the water, where anglers cast lines off the end rail without a fishing license required (California state law exempts public piers). Pacific Park's rides run on separate ticket pricing from general pier admission, which is free. You only pay if you ride or go into the aquarium.
+Start at the arch. The illuminated sign over the entrance on Ocean Avenue is the classic photo, taken from the street side with the pier and the ocean behind it. Walk the length of the pier toward the water, where anglers cast lines off the end rail without a fishing license required (California state law exempts public piers). Pacific Park's rides run on separate ticket pricing from general pier admission, which is free. You only pay if you ride or go into the aquarium.
 
 Budget an hour just to wander, longer if kids want rides or you want to sit with fish tacos or ice cream and watch the surfers below. The aquarium is small, easily done in 30–45 minutes, and a good option if the midday sun gets intense.
 

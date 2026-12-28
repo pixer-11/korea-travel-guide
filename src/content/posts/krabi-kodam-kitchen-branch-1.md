@@ -78,7 +78,7 @@ faq:
   - q: Where exactly is Kodam Kitchen branch 1 located?
     a: It's at 228 Moo 3, Thanon Khlong Hang, in Ao Nang, Amphoe Mueang Krabi — a short ride inland from the main Ao Nang beach strip, not directly on the waterfront.
   - q: How much does a meal cost?
-    a: It's listed at the lowest price tier (level 1), meaning dishes are budget-friendly by Ao Nang standards. Expect local, street-food-adjacent pricing rather than resort-restaurant rates.
+    a: It's listed at the lowest price tier, meaning dishes are budget-friendly by Ao Nang standards. Expect local, street-food-adjacent pricing rather than resort-restaurant rates.
   - q: How do I get there without a car?
     a: Use Grab (widely used in southern Thailand) for a metered ride, or take a local songthaew from Ao Nang's main road; there's no train or bus system serving this specific street.
   - q: What should I order?
@@ -87,14 +87,14 @@ faq:
     a: Budget 45–75 minutes, including possible wait time for a table during lunch and dinner peaks, especially in the November–March high season.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-12'
+updatedDate: '2026-12-28'
 ---
 
 ## Why Kodam Kitchen Is Worth the Trip
 
 Ao Nang has no shortage of restaurants chasing beach-tourist traffic with overpriced, watered-down "tourist Thai food." Kodam Kitchen branch 1 stands out precisely because it doesn't play that game. With a 4.7-star average across more than 10,000 reviews, it's built its reputation on doing simple Thai dishes well, cheaply, and fast, rather than leaning on a beachfront view or gimmicky decor.
 
-The price level is budget (level 1), meaning this is a spot for travelers who want to eat like locals without the inflated "farang menu" markup common along Ao Nang's main strip.
+The price level is budget, meaning this is a spot for travelers who want to eat like locals without the inflated "farang menu" markup common along Ao Nang's main strip.
 
 ## Getting There
 

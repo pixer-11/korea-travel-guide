@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: siem-reap-srah-srang
-srcHash: 'e6ef92506d23'
+srcHash: '2ed325e5e4e4'
 title: 'Srah Srang: Guía de viaje de Siem Reap (4,4★)'
-description: 'Srah Srang es un embalse real del siglo XII situado en el Parque Arqueológico de Angkor, justo al este de Banteay Kdei, conocido sobre todo por sus vistas del amanecer sobre las aguas quietas y su terraza embarcadero de piedra. 4,4★ (878 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Srah Srang es un embalse real del siglo XII situado en el Parque Arqueológico de Angkor, justo al este de Banteay Kdei, conocido sobre todo por sus vistas del amanecer sobre las aguas quietas y su terraza embarcadero de piedra. Abre todos los días a las 5:00 de la mañana, que es justo la hora a la que conviene llegar, mucho antes de que los autobuses turísticos alcancen Angkor Wat. Lleve su pase de Angkor y una linterna para el camino de entrada, y prepárese para tener casi toda la terraza flanqueada por nagas solo para usted.
+description: 'Srah Srang es un embalse real del siglo X situado en el Parque Arqueológico de Angkor, justo al este de Banteay Kdei, conocido sobre todo por sus vistas del amanecer sobre las aguas quietas y su terraza embarcadero de piedra. 4,4★ (878 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: Srah Srang es un embalse real del siglo X situado en el Parque Arqueológico de Angkor, justo al este de Banteay Kdei, conocido sobre todo por sus vistas del amanecer sobre las aguas quietas y su terraza embarcadero de piedra. Abre todos los días a las 5:00 de la mañana, que es justo la hora a la que conviene llegar, mucho antes de que los autobuses turísticos alcancen Angkor Wat. Lleve su pase de Angkor y una linterna para el camino de entrada, y prepárese para tener casi toda la terraza flanqueada por nagas solo para usted.
 faq:
   - q: ¿Cómo llego a Srah Srang desde la ciudad de Siem Reap?
     a: Se encuentra dentro del Parque Arqueológico de Angkor, a unos 20-25 minutos en coche desde el centro de Siem Reap. La mayoría de los visitantes llega en tuk-tuk o coche contratado como parte de la ruta del gran circuito, a menudo combinándolo con Banteay Kdei, justo al otro lado de la carretera.
@@ -36,7 +36,7 @@ Aquí no hay taquilla propia; el pase estándar de Angkor, revisado en las entra
 
 ## Lo que realmente se está observando
 
-El embalse se construyó por etapas durante el período de Angkor, y su terraza de arenisca se añadió más tarde, en la época a la que corresponde la terraza de piedra actual. Los historiadores creen que cumplía tanto funciones prácticas de riego como ceremoniales, y que posiblemente se usaba para rituales reales de baño o como punto de embarque de barcazas durante los festivales.
+El embalse se excavó a mediados del siglo X. Hacia el año 1200, en tiempos de Jayavarman VII, se reformó y se le añadió la terraza embarcadero de piedra que se ve hoy. Los historiadores creen que cumplía tanto funciones prácticas de riego como ceremoniales, y que posiblemente se usaba para rituales reales de baño o como punto de embarque de barcazas durante los festivales.
 
 A diferencia de los fosos que rodean Angkor Wat o Angkor Thom, Srah Srang no tiene ningún templo que se alce en su centro. Lo que se encuentra en su lugar es agua abierta, cielo y un punto de embarque de gran seriedad arquitectónica. Es un sitio que recompensa a quienes disfrutan de las ruinas por su ingeniería y su atmósfera, más que por los relieves narrativos tallados.
 

@@ -23,7 +23,7 @@ import { topicKey, FILLER } from './lib/topic-key.mjs';
 import { liveTwinOf, noteLive, twinDecided } from './lib/live-twin.mjs';
 import { readFrontmatter } from './lib/frontmatter-edit.mjs';
 import { shownEscape } from './lib/stray-asterisks.mjs';
-import { modelRemark } from './lib/model-remark.mjs';
+import { modelRemark, fieldNameIn, fieldNameShown } from './lib/model-remark.mjs';
 import { CONNECTOR_HEAD, lostApostrophe } from './lib/titles.mjs';
 import { CURRENCY_WORDS_AFTER_ADJECTIVE, CURRENCY_WORDS_ALONE, CURRENCY_ADJECTIVES, CODED_AMOUNT_PATTERN, AMOUNT_DIGITS, SYMBOL_AFTER_DIGITS } from './lib/money-claim.mjs';
 import { eventKey, isEventTwin } from './lib/event-twin.mjs';
@@ -1063,6 +1063,9 @@ async function main() {
       // (lib/model-remark.mjs, 2026-12-28).
       const said = modelRemark(body);
       if (said) issues.push(`LLM-NOTE leaked in ${rel}${e.name} — the writer talking to itself: "${said.slice(0, 90)}"`);
+      // The front matter is parsed only when a key's name stands in a value.
+      const key = fieldNameIn(body) || (fieldNameIn(fm.replace(/^[ \t]*(?:- )?[A-Za-z]+:/gm, '')) && fieldNameShown(readFrontmatter(raw)));
+      if (key) issues.push(`FIELD-NAME in ${rel}${e.name}: "${key}" — a key of our own data stands in a sentence`);
     }
   }
   await tildeWalk(CONTENT_ROOT);

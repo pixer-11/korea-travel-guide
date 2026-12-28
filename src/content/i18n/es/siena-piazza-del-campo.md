@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: siena-piazza-del-campo
-srcHash: 'aa25c78492c1'
+srcHash: 'cd19e5b17f15'
 title: 'Piazza del Campo: Guía de viaje de Siena'
 description: La Piazza del Campo es la plaza medieval en forma de concha de Siena, rodeada por el Palazzo Pubblico y la Torre del Mangia, y escenario de la carrera de caballos del Palio cada 2 de julio y 16 de agosto.
 quickAnswer: La Piazza del Campo es la plaza medieval en forma de concha de Siena, rodeada por el Palazzo Pubblico y la Torre del Mangia, y escenario de la carrera de caballos del Palio cada 2 de julio y 16 de agosto. Es muy popular, así que el momento de calma es entre las 7am y las 9am, antes de que la llenen los grupos turísticos; los fines de semana se mantiene concurrida desde las 11am hasta las 11pm. Reserva entre 45 minutos y una hora para una primera visita, más tiempo si subes a la torre o te quedas tomando un café en la pendiente.
@@ -26,7 +26,7 @@ Nueve líneas de travertino blanco recorren el pavimento, irradiando desde la Fo
 
 ## Qué estás viendo en realidad
 
-La nota dominante es el Palazzo Pubblico, el ayuntamiento gótico de Siena, cuya fachada es un ritmo de arcos apuntados y ventanas con parteluz en ese mismo ladrillo cálido. Elevándose desde él, la Torre del Mangia sube más de 300 pies (unos 91 metros), una de las torres medievales más altas de Italia, construida deliberadamente más baja que las torres de Florencia por acuerdo cívico. El orgullo sienés es profundo, pero también lo era la vieja gestión de rivalidades.
+La nota dominante es el Palazzo Pubblico, el ayuntamiento gótico de Siena, cuya fachada es un ritmo de arcos apuntados y ventanas con parteluz en ese mismo ladrillo cálido. Elevándose desde él, la Torre del Mangia alcanza los 87 metros, o 102 si se cuenta el pararrayos, y es una de las torres medievales más altas de Italia. Se construyó para igualar en altura a la catedral, en lo alto de la colina, como señal de que la Iglesia y el gobierno de la ciudad estaban a la par.
 
 Dentro del palazzo, el Museo Civico alberga la Maestà de Simone Martini y la Alegoría del Buen y del Mal Gobierno de Ambrogio Lorenzetti, frescos que por sí solos justifican la entrada. En lo alto de la plaza, la Fonte Gaia es una fuente de mármol del siglo XV (los paneles actuales son copias; los originales renacentistas se encuentran en la logia de Santa Maria della Scala, al otro lado) que aún marca el final del antiguo sistema de acueductos de Siena.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: osaka-oko-fun-okonomiyaki-bar
-srcHash: '4d168004c3d8'
+srcHash: '12ce130bd359'
 title: 'OKO - Fun Okonomiyaki Bar: Dónde comer en Osaka'
 description: OKO - Fun Okonomiyaki Bar es una barra de okonomiyaki económica en Dotonbori, el barrio de ocio junto al canal de Osaka, con una calificación de 4.7 basada en más de 2,500 reseñas.
 quickAnswer: OKO - Fun Okonomiyaki Bar es una barra de okonomiyaki económica en Dotonbori, el barrio de ocio junto al canal de Osaka, con una calificación de 4.7 basada en más de 2,500 reseñas. Ve a probar okonomiyaki y negiyaki preparados al momento en una plancha teppan justo frente a ti, cuenta con una espera corta en las horas pico de la cena, y complementa la visita con un paseo por el canal de Dotonbori después de comer.
@@ -22,7 +22,7 @@ faq:
 
 El okonomiyaki es el plato reconfortante por excelencia de Osaka: una especie de tortita salada de col rallada, masa y el relleno que elijas —cerdo, mariscos o queso—, cocinada en una plancha teppan y rematada con un entramado de salsa okonomiyaki, mayonesa, copos de bonito y alga seca. OKO - Fun Okonomiyaki Bar se ha ganado una sólida reputación tanto entre locales como entre visitantes por hacerlo muy bien y a precios accesibles, algo que respalda su calificación de 4.7 con más de 2,500 reseñas, un volumen y una puntuación inusualmente altos para un local informal.
 
-Se ubica en el nivel de precio más bajo (priceLevel 1), lo que significa que está pensado como una comida sencilla y económica más que como un gasto especial, y por eso resulta una excelente opción para una cena rápida o un bocado nocturno mientras recorres los bares de Dotonbori.
+Es una comida sencilla y económica más que un gasto especial, y por eso resulta una excelente opción para una cena rápida o un bocado nocturno mientras recorres los bares de Dotonbori.
 
 ## Cómo llegar
 

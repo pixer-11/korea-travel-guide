@@ -35,18 +35,19 @@ tags:
   - "viewpoint"
 quickAnswer: "Taiyangdao Park, better known as Sun Island (太阳岛), sits on the north bank of the Songhua River in Harbin's Songbei District, across the water from Central Street. Go in January or February for the snow sculpture expo, or from June to September for green lawns and river views. Allow half a day, and check the official hours before you go because they change with the season."
 faq:
-  - q: "How do I get to Taiyangdao Park from Central Street?"
-    a: "Walk to the Flood Control Memorial Tower at the river end of Central Street. From there, take the Songhua River cable car near Stalin Park, or the ferry in the warmer months. In midwinter you can walk across the frozen river. Harbin Metro Line 2 also crosses into Songbei and has a station named for the island."
-  - q: "When is the best time to visit Sun Island?"
-    a: "For the snow sculpture expo, go in January or early February. From June to September the lawns, lakes and Squirrel Island are at their best and the ferries are running. Spring and late autumn are quieter but less of a spectacle."
-  - q: "How long should I spend there?"
-    a: "Plan three to four hours in summer to cover the Sun Stone, Squirrel Island, the Russian-style villas and the lakes. In winter, two to three hours at the snow sculptures is usually as long as the cold allows."
-  - q: "Is the Sun Island snow sculpture expo the same as Ice and Snow World?"
-    a: "No. They are separate sites, both in Songbei District, with separate tickets. Sun Island has carved snow sculptures that are best seen in daylight. Ice and Snow World has illuminated ice buildings that are best after dark, so many people visit both on the same day."
-  - q: "What are the opening hours?"
-    a: "They change between the summer and winter seasons and during the snow expo. Check the official site or a Chinese booking app before you go. Ticket prices are posted at the gate and on the official booking pages."
+  - q: How do I get to Taiyangdao Park from Central Street?
+    a: Walk to the Flood Control Memorial Tower at the river end of Central Street. From there, take the Songhua River cable car near Stalin Park, or the ferry in the warmer months. In midwinter you can walk across the frozen river. Harbin Metro Line 2 also crosses into Songbei and has a station named for the island.
+  - q: When is the best time to visit Sun Island?
+    a: For the snow sculpture expo, go in January or early February. From June to September the lawns, lakes and Squirrel Island are at their best and the ferries are running. Spring and late autumn are quieter but less of a spectacle.
+  - q: How long should I spend there?
+    a: Plan three to four hours in summer to cover the Sun Stone, Squirrel Island, the Russian-style villas and the lakes. In winter, two to three hours at the snow sculptures is usually as long as the cold allows.
+  - q: Is the Sun Island snow sculpture expo the same as Ice and Snow World?
+    a: No. They are separate sites, both in Songbei District, with separate tickets. Sun Island has carved snow sculptures that are best seen in daylight. Ice and Snow World has illuminated ice buildings that are best after dark, so many people visit both on the same day.
+  - q: What are the opening hours?
+    a: They change with the season. The 39th snow sculpture expo opened on December 27, 2026 and runs from 9am to 5pm, with last entry at 4:30pm. For summer hours, check the official site or a Chinese booking app. Ticket prices are posted at the gate and on the official booking pages.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 ## An island named in a song
@@ -80,7 +81,7 @@ Electric sightseeing carts loop between the main areas. If you have limited time
 
 ## Snow sculptures on Sun Island
 
-In winter the park turns into an open-air gallery. The Harbin Sun Island International Snow Sculpture Art Expo fills the lawns with carved snow, usually from around the turn of the year into February. Some pieces are taller than a house. Others are fine, detailed reliefs made by competing teams of carvers.
+In winter the park turns into an open-air gallery. The Harbin Sun Island International Snow Sculpture Art Expo fills the lawns with carved snow, usually from around the turn of the year into February. Some pieces are taller than a house. Others are fine, detailed reliefs made by competing teams of carvers. The 39th expo opened on December 27, 2026. Its hours are 9am to 5pm, with last entry at 4:30pm. The nearest metro stop is Sun Island on Line 2, Exit 3.
 
 Ice and Snow World is lit-up ice and towers of colour. Sun Island is mostly about packed white snow and sculptural form, and it reads best in daylight. Low winter sun throws long shadows across the carvings, so the detail shows up most clearly.
 

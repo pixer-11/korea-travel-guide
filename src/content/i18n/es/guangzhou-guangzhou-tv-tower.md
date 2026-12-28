@@ -1,66 +1,56 @@
 ---
 lang: es
 slug: guangzhou-guangzhou-tv-tower
-srcHash: 'bb9d9c797c09'
-title: 'Torre de Guangzhou (Canton Tower): Guía de viaje (4,6★)'
-description: 'La Torre de Guangzhou —apodada "Canton Tower" y conocida localmente por su silueta de reloj de arena— se alza en la orilla sur del río de las Perlas, en Haizhu, frente al distrito de Yuexiu. 4,6★ (123 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: La Torre de Guangzhou —apodada "Canton Tower" y conocida localmente por su silueta de reloj de arena— se alza en la orilla sur del río de las Perlas, en Haizhu, frente al distrito de Yuexiu. Conviene ir al atardecer, hasta bien entrada la hora azul, para ver el perfil de la ciudad iluminado y disfrutar también del propio espectáculo de luces de la torre. Sigue siendo un destino poco conocido si se compara con las torres de Shanghái o Shenzhen, así que rara vez hay aglomeraciones importantes, incluso los fines de semana.
+srcHash: '765bd3a1ae28'
+title: 'Torre de Guangzhou (Canton Tower): Guía de viaje (4,7★)'
+description: La Torre de Guangzhou se alza en la orilla sur del río de las Perlas, con un mirador al aire libre a 488 metros. A qué hora subir y dónde ver las luces. 4,7★.
+quickAnswer: La Torre de Guangzhou (Canton Tower) se alza en la orilla sur del río de las Perlas, en el distrito de Haizhu. Mide 604 metros con la antena y se puede subir hasta una plataforma al aire libre a 488 metros. Abre todos los días de 9:30 a 22:30, con última entrada a las 22:00. Se llega con la línea 3 del metro o la línea APM, estación Canton Tower. Lo mejor es subir una hora antes de la puesta de sol, para ver la ciudad de día y después iluminada. La visita lleva unas dos horas, algo más con las atracciones de la azotea.
 faq:
-  - q: ¿Cómo se llega a la Torre de Guangzhou en metro?
-    a: Hay que tomar la Línea 3 o la Línea APM del metro hasta la estación Canton Tower; la salida da directamente a la explanada de la torre.
-  - q: ¿Cuánto tiempo hay que dedicarle?
-    a: Conviene calcular unas dos horas para subir, recorrer los miradores y disfrutar de las vistas; más tiempo si se quiere ver tanto la luz del día como la iluminación nocturna.
-  - q: ¿Cuál es el mejor momento del día para visitarla?
-    a: Desde media tarde hasta el atardecer y las primeras horas de la noche, para ver la ciudad de día y luego contemplar cómo se ilumina el perfil urbano y la torre tras la puesta de sol.
-  - q: ¿Hay mucha gente?
-    a: Sigue siendo un lugar relativamente poco conocido en comparación con otras grandes torres de China, así que las colas suelen ser manejables incluso los fines de semana; las tardes entre semana son las más tranquilas.
-  - q: ¿Qué más hay cerca?
-    a: Los embarcaderos para los cruceros nocturnos por el río de las Perlas quedan a poca distancia a pie de la base de la torre, y las calles más antiguas del distrito de Yuexiu están justo al otro lado del río.
+  - q: ¿Cómo se llega a la Torre de Guangzhou?
+    a: Con la línea 3 del metro o la línea APM hasta la estación Canton Tower (广州塔站), que sale junto a la torre.
+  - q: ¿Cuál es el horario?
+    a: De 9:30 a 22:30 todos los días, con última entrada a las 22:00. Las atracciones de la azotea empiezan a las 10:00 y los lunes, por la tarde.
+  - q: ¿Hasta qué altura se puede subir?
+    a: El punto más alto para el público es la plataforma al aire libre, a 488 metros. Las salas cubiertas quedan algo más abajo, a más de 400 metros. Cada entrada llega a una altura distinta, así que conviene comprobar qué niveles incluye antes de pagar.
+  - q: ¿Merece la pena subir con mal tiempo?
+    a: 'No con nubes bajas o mucha bruma, porque la parte alta desaparece. Basta con mirar la torre desde abajo: si no se ve la punta, desde arriba tampoco se verá gran cosa.'
+  - q: ¿Desde dónde se ve mejor la torre?
+    a: Desde la orilla norte. La plaza Huacheng y la ribera de Haixinsha la tienen justo enfrente, al otro lado del agua, a dos paradas en la línea APM.
 ---
 
-## Por qué vale la pena visitar la Canton Tower
+## Una torre con cintura
 
-Se distingue mucho antes de llegar a ella. Su retorcida estructura de acero se estrecha en el centro, como la cintura de una mujer, y vuelve a ensancharse cerca de la cima; de ahí viene su apodo, "la Cintura Esbelta".
+En Guangzhou la llaman Xiaomanyao, "cintura fina". La celosía de acero gira a medida que sube y alcanza su punto más estrecho un poco por encima de la mitad. Se inauguró en 2010, justo antes de los Juegos Asiáticos, y durante poco tiempo fue la torre más alta del mundo, hasta que la superó la Tokyo Skytree.
 
-Con sus 600 metros de altura, fue durante un tiempo la torre más alta de su tipo en el mundo. Hoy en día sigue siendo una de las estructuras más altas del planeta que cuenta con un mirador abierto al público.
-
-Lo que hace que merezca la visita no es solo la altura, sino la manera en que el río de las Perlas se curva a sus pies: en la orilla opuesta se ven los bloques más antiguos y densos del distrito de Yuexiu, mientras que hacia el oeste se alzan las torres de cristal más nuevas de Zhujiang New Town.
+Está en el distrito de Haizhu, en la orilla sur. Al otro lado del río quedan la isla de Haixinsha y los rascacielos de Zhujiang New Town, que es la vista que se tiene desde el lado norte de los miradores.
 
 ## Cómo llegar
 
-La torre cuenta con su propia parada de metro, la estación Canton Tower, servida por la Línea 3 y la Línea APM. Hay que tomar la salida que da hacia la torre; desde el propio andén ya se ve su base con claridad.
+La estación Canton Tower es el final de la línea APM y una parada de la línea 3. Para ir en taxi, la dirección es 222 Yuejiang West Road (阅江西路222号). Algunas aplicaciones de mapas conservan un marcador antiguo en Yuexiu, en la otra orilla, así que conviene comprobar que el destino esté en Haizhu.
 
-Si se está alojado cerca del distrito de Yuexiu o del casco antiguo, el trayecto en la Línea 3 es corto y directo. Los taxis y las aplicaciones de transporte también dejan a los pasajeros justo en la explanada de entrada, aunque el tráfico junto al río puede complicarse los fines de semana.
+## Qué entrada elegir
 
-Muchos visitantes aprovechan para combinar la torre con un crucero nocturno por el río de las Perlas, ya que los embarcaderos están a poca distancia a pie de la base.
+Hay varias entradas y la diferencia está sobre todo en la altura:
 
-## Qué hacer una vez dentro
+- **Las salas cubiertas**, White Cloud y Starry Sky, a más de 400 metros y con ventanales en todo el contorno
+- **La plataforma de 488 metros**, al aire libre, donde se nota el viento
+- **La noria**, que no es una rueda al uso: 16 cabinas transparentes recorren un raíl inclinado por el borde de la azotea
+- **Sky Drop**, una caída libre en el mástil, sentado o de pie
 
-El principal atractivo son los miradores, distribuidos en distintas alturas y equipados con suelos de cristal y pasarelas exteriores en los niveles superiores. Algunas secciones no son aptas para quienes se sientan incómodos con las alturas: los paneles de cristal en el suelo se encargan de recordar, en todo momento, a cuánta altura se encuentra uno.
+En diciembre de 2026 la noria figuraba como fuera de servicio. Antes de pagar un paquete que la incluya, conviene confirmar que funciona.
 
-- Mirador principal interior: vistas panorámicas de la ciudad y del río
-- Secciones exteriores "Sky Drop" y teleférico de burbujas (según temporada y condiciones climáticas)
-- Cine 4D y elementos de luz y sonido en la base de la torre
-- Noria en la cima de la torre, considerada la más alta de su tipo
+## A qué hora ir
 
-Conviene reservar alrededor de dos horas para subir, recorrer el mirador y disfrutar de las vistas sin prisas. Puede hacer falta más tiempo si se quiere ver tanto la luz del día como la iluminación nocturna.
+Lo ideal es estar en la entrada una hora antes de la puesta de sol. El sol se pone hacia las 17:40 a principios de diciembre y hacia las 19:15 a principios de julio. De noche, la iluminación de la torre va cambiando de color, y eso se ve mejor desde el suelo que desde dentro.
 
-## Cuándo ir
+La última parte de la tarde y la noche son las horas de más público, sobre todo en fines de semana y festivos. Comprar la entrada con antelación ahorra una de las colas. Para disfrutar solo de las vistas, sin las luces, es mejor una mañana entre semana.
 
-El momento ideal va de media tarde a primera hora de la noche. Así se puede ver la ciudad con luz natural y luego observar cómo, al ponerse el sol, se transforma en una retícula de luces, a la que se suma después el propio despliegue de LED que ilumina la estructura de la torre.
+## Antes de subir
 
-Como esta atracción todavía pasa relativamente desapercibida frente a otras torres más famosas de China, suele ser posible conseguir un horario de atardecer sin la avalancha de visitantes que se encuentra en miradores más conocidos de Shanghái o Tokio.
+- No se puede entrar con comida, bebida ni mecheros
+- Las bolsas se pueden dejar en la consigna de la taquilla oeste
+- La plataforma exterior puede cerrar con viento fuerte, lluvia o tormenta, algo habitual en las tardes de verano
 
-Las noches despejadas y secas ofrecen la mejor visibilidad sobre el río; la humedad de Guangzhou puede difuminar las vistas de largo alcance en los días más bochornosos, así que conviene revisar el pronóstico si la fotografía es una prioridad.
+## Verla desde abajo
 
-## Cómo visitarla como un local
-
-Es preferible comprar la entrada por internet con antelación en lugar de hacer cola en la taquilla: ahorra tiempo y es la forma en que hoy en día procede la mayoría de los visitantes, tanto locales como extranjeros.
-
-Dentro de la torre, el pago es casi enteramente digital: predominan WeChat Pay y Alipay, así que conviene tener alguna de estas aplicaciones configurada de antemano, aunque en las taquillas normalmente todavía se acepta efectivo y tarjeta.
-
-El error más común entre quienes visitan la torre por primera vez es llegar al mediodía, bajo un sol alto y sin matices, y perderse por completo la transición de luces. Lo recomendable es estar en el mirador al menos 30 minutos antes de la puesta de sol.
-
-No se espera propina en ningún punto de la torre, como es habitual en las atracciones de toda China continental. Conviene vestirse pensando en los cambios de temperatura: las zonas de pasarela al aire libre pueden resultar frescas incluso en una noche cálida de Guangzhou, y el aire acondicionado en el interior suele ser bastante frío en verano.
-
-Para quienes prefieran una visita más tranquila, las tardes entre semana suelen ser más calmadas que las noches de fin de semana, cuando familias y parejas locales acuden en mayor número para disfrutar del espectáculo de luces.
+Las luces son gratis. Se puede pasear por la ribera al pie de la torre, o ir en la línea APM dos paradas hasta la estación de la Ópera y mirarla desde la plaza Huacheng. Los barcos del crucero nocturno por el río de las Perlas pasan justo por delante.

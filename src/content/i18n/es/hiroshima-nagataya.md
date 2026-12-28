@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hiroshima-nagataya
-srcHash: 'fbe89237ef2b'
+srcHash: 'e2b7fa0644a2'
 title: 'Nagataya: dónde comer en Hiroshima'
 description: Nagataya es un restaurante de okonomiyaki con barra y plancha teppan que lleva décadas abierto en Otemachi, distrito de Naka, a poca distancia del Parque Memorial de la Paz. Aquí se pide el clásico okonomiyaki estilo Hiroshima "soba-iri" con cerdo y huevo, o se pregunta por la versión vegana o vegetariana.
 quickAnswer: Nagataya es un restaurante de okonomiyaki con barra y plancha teppan que lleva décadas abierto en Otemachi, distrito de Naka, a poca distancia del Parque Memorial de la Paz. Aquí se pide el clásico okonomiyaki estilo Hiroshima "soba-iri" con cerdo y huevo, o se pregunta por la versión vegana o vegetariana. Hay que esperar un local modesto y sin lujos, con una plancha caliente justo delante, precios accesibles en efectivo (rango ¥¥) y colas en las horas punta de comida y cena, ya que mantiene una valoración de 4,4 sobre más de 3.300 reseñas.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Nagataya ofrece opciones veganas o vegetarianas?
     a: Sí. Es conocido por ofrecer una versión vegana o vegetariana del okonomiyaki, en la que normalmente se sustituye el cerdo y se ajusta la salsa. Conviene confirmar los detalles con el personal al pedir.
   - q: ¿Cuánto cuesta una comida?
-    a: Se sitúa en un rango de precios moderado (nivel 2 de 4), aproximadamente comparable a un almuerzo informal sentado en el centro de Hiroshima. Conviene confirmar los precios actuales del menú en el propio local, ya que pueden cambiar.
+    a: Se sitúa en un rango de precios moderado, aproximadamente comparable a un almuerzo informal sentado en el centro de Hiroshima. Conviene confirmar los precios actuales del menú en el propio local, ya que pueden cambiar.
   - q: ¿Cuánto tiempo hay que planear pasar allí?
     a: Conviene calcular entre 45 minutos y una hora para una comida en la barra, además de una posible espera durante las horas punta de comida o cena dada su popularidad.
   - q: ¿Qué más hay cerca?

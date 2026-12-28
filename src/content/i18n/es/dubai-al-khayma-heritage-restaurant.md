@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dubai-al-khayma-heritage-restaurant
-srcHash: '2f0a3c522da8'
+srcHash: '3a14986ae18f'
 title: 'Restaurante Al Khayma Heritage: dónde comer en Dubái'
 description: Cerca de Al Souq Al Kabeer, en el Barrio Histórico de Al Fahidi, el restaurante Al Khayma Heritage sirve clásicos emiratíes como el machboos, el harees y el luqaimat en un patio con aire de jaima beduina.
 quickAnswer: Cerca de Al Souq Al Kabeer, en el Barrio Histórico de Al Fahidi, el restaurante Al Khayma Heritage sirve clásicos emiratíes como el machboos, el harees y el luqaimat en un patio con aire de jaima beduina. Es un lugar muy popular y bien valorado (4,9 de nota, con cerca de 18.000 reseñas) y de precio medio, así que conviene llegar temprano o reservar con antelación, sobre todo para la cena. Calcula entre 60 y 90 minutos y combina la visita con un paseo por los callejones de Al Fahidi o con el cercano Museo del Fuerte Al Fahidi (Al Fahidi Fort Museum), que reabrió en noviembre de 2026.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo llego al restaurante Al Khayma Heritage sin coche?
     a: Toma la Línea Verde del Metro de Dubái hasta la estación Sharaf DG, llamada Al Fahidi hasta 2020, y desde allí camina unos 10-15 minutos por el Barrio Histórico de Al Fahidi; también puedes cruzar en abra (ferry tradicional) desde Deira hasta un muelle cercano en Bur Dubái.
   - q: ¿Es caro?
-    a: 'Es de precio medio (nivel 2 de 4): más caro que una cafetería informal, pero muy por debajo de un restaurante de alta cocina, en línea con su carta de cocina emiratí casera y su ambiente.'
+    a: 'Es de precio medio: más caro que una cafetería informal, pero muy por debajo de un restaurante de alta cocina, en línea con su carta de cocina emiratí casera y su ambiente.'
   - q: ¿Necesito reservar?
     a: Es un lugar muy popular, con cerca de 18.000 reseñas, así que se recomienda encarecidamente reservar con antelación o llegar justo a la apertura para el almuerzo, sobre todo si se va a cenar.
   - q: ¿Cuánto tiempo debo reservar para la visita?

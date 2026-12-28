@@ -65,37 +65,20 @@ place:
 tags:
   - yogyakarta
   - trendy cafe
-quickAnswer: Blanco Coffee And Books is a light-filled, minimalist café on Jl. Kranggan in Jetis, just north of Yogyakarta's old city walls near Tugu Jogja monument. Go for well-sourced Indonesian single-origin coffee, a short menu of light bites, and a calm reading-nook atmosphere, best enjoyed on a weekday morning before the lunchtime crowd and Instagram traffic pick up. Budget roughly 45–90 minutes and expect a mid-range, price-level-2 bill for coffee and a snack.
+quickAnswer: Blanco Coffee And Books is a light-filled, minimalist café on Jl. Kranggan in Jetis, just north of Yogyakarta's old city walls near Tugu Jogja monument. Go for well-sourced Indonesian single-origin coffee, a short menu of light bites, and a calm reading-nook atmosphere, best enjoyed on a weekday morning before the lunchtime crowd and Instagram traffic pick up. Budget roughly 45–90 minutes and expect a mid-range bill for coffee and a snack.
 faq:
   - q: How do I get to Blanco Coffee And Books?
-    a: >-
-      It's on Jl. Kranggan No.30 in Jetis, a short walk from the Tugu Jogja
-      monument at the north end of Malioboro. Easiest access is by Grab/Gojek
-      rideshare, becak, or a 10–15 minute ride from Malioboro or a 15–20 minute
-      walk from Tugu train station.
+    a: It's on Jl. Kranggan No.30 in Jetis, a short walk from the Tugu Jogja monument at the north end of Malioboro. Easiest access is by Grab/Gojek rideshare, becak, or a 10–15 minute ride from Malioboro or a 15–20 minute walk from Tugu train station.
   - q: How much should I budget for a visit?
-    a: >-
-      It's a mid-range café (price level 2 of 4), so expect a moderate bill for
-      coffee plus a light bite — similar to other specialty coffee shops in
-      Jogja rather than warung prices. Confirm current menu prices on-site since
-      they can change.
+    a: It's a mid-range café, so expect a moderate bill for coffee plus a light bite — similar to other specialty coffee shops in Jogja rather than warung prices. Confirm current menu prices on-site since they can change.
   - q: What's the best time to visit to avoid crowds?
-    a: >-
-      Weekday mornings shortly after opening or the mid-afternoon lull (around
-      2–4pm) tend to be calmest. Weekends and early evenings are busiest,
-      especially with laptop users and photo-seekers.
+    a: Weekday mornings shortly after opening or the mid-afternoon lull (around 2–4pm) tend to be calmest. Weekends and early evenings are busiest, especially with laptop users and photo-seekers.
   - q: How long should I plan to stay?
-    a: >-
-      A quick coffee takes about 30–45 minutes; if you want to browse the books
-      or work, plan for 60–90 minutes given limited seating during peak hours.
+    a: A quick coffee takes about 30–45 minutes; if you want to browse the books or work, plan for 60–90 minutes given limited seating during peak hours.
   - q: What else is nearby that I can combine with this stop?
-    a: >-
-      Tugu Jogja monument, Jl. Malioboro's shops and street food stalls, and
-      Tugu train station are all within easy walking or short rideshare
-      distance, making Jetis a convenient coffee break before or after exploring
-      the old city.
+    a: Tugu Jogja monument, Jl. Malioboro's shops and street food stalls, and Tugu train station are all within easy walking or short rideshare distance, making Jetis a convenient coffee break before or after exploring the old city.
 aiGenerated: true
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-28'
 ---
 ## Why go
 

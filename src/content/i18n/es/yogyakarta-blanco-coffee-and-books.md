@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: yogyakarta-blanco-coffee-and-books
-srcHash: 'c0a679e3d3a4'
+srcHash: '2330282ebe38'
 title: 'Blanco Coffee And Books: guía de viaje de Yogyakarta'
 description: Blanco Coffee And Books es un café minimalista y luminoso en Jl. Kranggan, en Jetis, justo al norte de la antigua muralla de Yogyakarta y cerca del monumento Tugu Jogja.
-quickAnswer: Blanco Coffee And Books es un café minimalista y luminoso en Jl. Kranggan, en Jetis, justo al norte de la antigua muralla de Yogyakarta y cerca del monumento Tugu Jogja. Vale la pena ir por su café indonesio de origen único y buena procedencia, su breve carta de platos ligeros y su ambiente tranquilo de rincón de lectura; se disfruta mejor un día laborable por la mañana, antes de que lleguen el bullicio del mediodía y el tráfico de instagramers. Calcule entre 45 y 90 minutos de visita y un gasto de nivel medio (nivel de precio 2) por un café y algo para picar.
+quickAnswer: Blanco Coffee And Books es un café minimalista y luminoso en Jl. Kranggan, en Jetis, justo al norte de la antigua muralla de Yogyakarta y cerca del monumento Tugu Jogja. Vale la pena ir por su café indonesio de origen único y buena procedencia, su breve carta de platos ligeros y su ambiente tranquilo de rincón de lectura; se disfruta mejor un día laborable por la mañana, antes de que lleguen el bullicio del mediodía y el tráfico de instagramers. Calcule entre 45 y 90 minutos de visita y un gasto de nivel medio por un café y algo para picar.
 faq:
   - q: ¿Cómo se llega a Blanco Coffee And Books?
     a: Está en Jl. Kranggan No.30, en Jetis, a poca distancia a pie del monumento Tugu Jogja, en el extremo norte de Malioboro. La forma más sencilla de llegar es en Grab/Gojek, en becak, o bien con un trayecto de 10 a 15 minutos desde Malioboro, o caminando de 15 a 20 minutos desde la estación de tren de Tugu.
   - q: ¿Cuánto presupuesto debo calcular para la visita?
-    a: Es un café de gama media (nivel de precio 2 de 4), así que hay que contar con un gasto moderado por un café y algo ligero para picar, similar al de otras cafeterías de especialidad en Jogja y no al de un warung. Conviene confirmar los precios de la carta en el propio local, ya que pueden cambiar.
+    a: Es un café de gama media, así que hay que contar con un gasto moderado por un café y algo ligero para picar, similar al de otras cafeterías de especialidad en Jogja y no al de un warung. Conviene confirmar los precios de la carta en el propio local, ya que pueden cambiar.
   - q: ¿Cuál es el mejor momento para ir y evitar las aglomeraciones?
     a: Las mañanas de días laborables, poco después de la apertura, o el momento de calma a media tarde (entre las 14:00 y las 16:00) suelen ser los más tranquilos. Los fines de semana y al final de la tarde el local se llena más, sobre todo de personas con portátil y de quienes buscan fotos.
   - q: ¿Cuánto tiempo conviene reservar para la visita?

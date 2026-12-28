@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { isModelRemark, modelRemark, dropOpeningRemark } from './model-remark.mjs';
+import { isModelRemark, modelRemark, dropOpeningRemark, fieldNameIn, fieldNameShown } from './model-remark.mjs';
 
 test('the line that stood on the live page for three months is caught', () => {
   const body = 'Here is the repaired markdown body:\n\nYou come down Empress Place with the Singapore River on one side.';
@@ -48,4 +48,28 @@ test('a guide that introduces its own list is not a remark', () => {
   const body = 'Here is what regulars usually do:\n\n- Come early.';
   assert.equal(dropOpeningRemark(body), body);
   assert.equal(dropOpeningRemark(''), '');
+});
+
+test('a key of our own data in a sentence is found in every language', () => {
+  assert.equal(fieldNameIn('With localSignals pointing to a quieter spot, you can often find space.'), 'localSignals');
+  assert.equal(fieldNameIn('価格帯は手頃(priceLevel 1)なので、気軽に立ち寄れます。'), 'priceLevel');
+  assert.equal(fieldNameIn('El nivel de precios es económico (priceLevel 1).'), 'priceLevel');
+  assert.equal(fieldNameIn('The weekendBusy hours run from 11am.'), 'weekendBusy');
+  assert.equal(fieldNameIn("It's mid-range (price level 2 of 4), so expect moderate prices."), 'price level 2');
+  assert.equal(fieldNameIn('Expect a mid-range, price-level-2 bill for coffee and a snack.'), 'price-level-2');
+  assert.equal(fieldNameShown({ title: 'Garden to Table', faq: [{ q: 'How much does a meal cost?', a: 'It has priceLevel 1.' }] }), 'priceLevel');
+  assert.equal(fieldNameShown({ quickAnswer: 'openingHours are not given.' }), 'openingHours');
+});
+
+test('the same words as a person writes them are left alone', () => {
+  for (const s of [
+    'Opening hours are posted at the gate, and the price level is fair.',
+    'Getting there is half the fun. Weekday mornings are quiet, weekends busy.',
+    'The lead photo shows the old bridge.',
+    'There are hotels at every price level, and the price level is mid-range for the Old Town.',
+    'Entry rules: bring the passport you booked with.',
+  ]) assert.equal(fieldNameIn(s), '', s);
+  // The keys themselves stand in every file's front matter; only what is printed counts.
+  assert.equal(fieldNameShown({ title: 'Harbin', place: { openingHours: ['Monday: Closed'], priceLevel: 1 }, faq: [] }), '');
+  assert.equal(fieldNameShown(undefined), '');
 });

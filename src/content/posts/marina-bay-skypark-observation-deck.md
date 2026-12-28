@@ -70,36 +70,18 @@ quickAnswer: >-
   around them rather than expecting solitude.
 faq:
   - q: How do I get to the SkyPark Observation Deck?
-    a: >-
-      Take Bayfront MRT Station (Circle or Downtown Line) and follow the
-      underground link to Marina Bay Sands, then head to the Tower 3 lobby,
-      which has a dedicated entrance for SkyPark ticketing separate from the
-      mall and casino.
+    a: Take Bayfront MRT Station (Circle or Downtown Line) and follow the underground link to Marina Bay Sands, then head to the Tower 3 lobby, which has a dedicated entrance for SkyPark ticketing separate from the mall and casino.
   - q: How much does it cost and do I need to book ahead?
-    a: >-
-      Ticket prices change periodically, so check the official Marina Bay Sands
-      website for current rates before you go. Booking a timed-entry slot online
-      in advance is strongly recommended, especially for sunset visits, since
-      same-day tickets can sell out.
+    a: Ticket prices change periodically, so check the official Marina Bay Sands website for current rates before you go. Booking a timed-entry slot online in advance is strongly recommended, especially for sunset visits, since same-day tickets can sell out.
   - q: What is the best time of day to visit?
-    a: >-
-      Late afternoon through sunset offers the best combination of daylight and
-      skyline views transitioning into night lighting. Weekdays tend to be less
-      crowded than weekends and public holidays.
+    a: Late afternoon through sunset offers the best combination of daylight and skyline views transitioning into night lighting. Weekdays tend to be less crowded than weekends and public holidays.
   - q: How long should I plan to spend there?
-    a: >-
-      Most visitors spend 45 minutes to an hour circling the deck and taking
-      photos; add extra time if you plan to eat or drink at CÉ LA VI on the same
-      level.
+    a: Most visitors spend 45 minutes to an hour circling the deck and taking photos; add extra time if you plan to eat or drink at CÉ LA VI, one level up.
   - q: What's nearby to combine with a visit?
-    a: >-
-      Gardens by the Bay (Supertree Grove and the Flower Dome/Cloud Forest
-      conservatories) sits directly adjacent and is visible from the deck, while
-      the Helix Bridge and Singapore Flyer are a short walk or one MRT stop away
-      via Promenade Station.
+    a: Gardens by the Bay (Supertree Grove and the Flower Dome/Cloud Forest conservatories) sits directly adjacent and is visible from the deck, while the Helix Bridge and Singapore Flyer are a short walk or one MRT stop away via Promenade Station.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-16'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
@@ -114,9 +96,9 @@ The observation deck is accessed through Marina Bay Sands' Tower 3 lobby, separa
 
 ## What to see and do
 
-The main draw is simply the view, but give yourself time to circle the entire deck rather than stopping at the first railing, the perspective changes dramatically from the Gardens by the Bay side to the CBD/Marina Barrage side. Bring a phone or camera with a wide lens; the deck's infinity-edge design (echoing the rooftop pool one level below, which is reserved for hotel guests) makes for the classic shot when timed close to sunset.
+The main draw is simply the view, but give yourself time to walk the whole deck rather than stopping at the first railing. The perspective changes completely between the Gardens by the Bay side and the city side. Bring a phone or camera with a wide lens, and time it close to sunset for the classic skyline shot. The famous infinity pool is one level up, on Level 57, and only hotel guests can use it.
 
-The Level 56 also houses two upscale dining venues, CÉ LA VI SkyBar and restaurant, which some visitors use as an alternative way to reach the view (with a food or drink purchase) without a separate observation deck ticket, worth comparing costs and reservation requirements before deciding which route suits you. Expect to spend roughly 45 minutes to an hour at the top, longer if you're queuing for photos at peak times.
+Some visitors go to CÉ LA VI instead, the restaurant and rooftop bar on Level 57 of the same tower, and take in the view over a drink or a meal. It has its own reception on Level 1, and a deck ticket doesn't get you in. Expect to spend roughly 45 minutes to an hour on the deck, longer if you're queuing for photos at peak times.
 
 ## When to go
 

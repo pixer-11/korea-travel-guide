@@ -89,12 +89,12 @@ faq:
     a: Aim for right at opening or the mid-afternoon lull between lunch and dinner; peak hours (12-1:30pm and 6:30-8pm) can mean a short wait given its popularity.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-07'
+updatedDate: '2026-12-28'
 ---
 
 ## Why Maison Trang Stands Out
 
-Hue's culinary reputation rests on its imperial-era street food, dishes once refined for the Nguyễn court kitchens and now sold on nearly every corner. Maison Trang has become one of the most consistently praised places to try this cuisine in one sitting, without gambling on a random street stall. A 4.8 rating across more than 4,300 reviews is unusually high for a restaurant of any size, let alone one at a budget price point (priceLevel 1), which signals that locals and repeat visitors, not just tour groups, keep coming back.
+Hue's culinary reputation rests on its imperial-era street food, dishes once refined for the Nguyễn court kitchens and now sold on nearly every corner. Maison Trang has become one of the most consistently praised places to try this cuisine in one sitting, without gambling on a random street stall. It has kept a very high rating over thousands of reviews, and prices stay modest.
 
 The restaurant occupies a converted house-and-garden space on Võ Thị Sáu, giving it the feel of eating in a Hue home rather than a commercial dining hall, a format many central Vietnamese restaurants use to reinforce the "home-style royal cuisine" identity Hue is famous for.
 

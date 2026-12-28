@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ulaanbaatar-turtle-rock
-srcHash: '01049e742b8a'
+srcHash: 'd11af662268e'
 title: 'Roca de la Tortuga: guía de viaje de Ulán Bator (4.5★)'
 description: 'En pleno Parque Nacional Gorkhi-Terelj, a una excursión de un día al noreste del centro de Ulán Bator, se alza la Roca de la Tortuga (Melkhii Khad), un afloramiento de granito con forma de tortuga gigante. Valoración de 4.5★ (656 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En pleno Parque Nacional Gorkhi-Terelj, a una excursión de un día al noreste del centro de Ulán Bator, se alza la Roca de la Tortuga (Melkhii Khad), un afloramiento de granito con forma de tortuga gigante. La mayoría de los visitantes llega en coche con conductor o en una excursión organizada, dedica entre 30 y 60 minutos a la roca y aprovecha para conocer también el Templo de Meditación Aryabal. El verano, de junio a agosto, es la estación más cómoda. Aun así, la roca cubierta de nieve resulta igual de impresionante, siempre que se vaya bien abrigado para un frío intenso.
@@ -54,7 +54,7 @@ Otras paradas que caben en la misma jornada:
 - **La Estatua Ecuestre de Gengis Kan en Tsonjin Boldog**, el gigantesco jinete de acero situado al este de la ciudad; aunque queda en otra dirección, muchas excursiones lo incluyen en el mismo recorrido
 - **Las praderas a orillas del río Terelj**, ideales para un pícnic en verano
 
-Según las impresiones de quienes conocen la zona, el lugar es más tranquilo de lo que su fama haría pensar, y a menudo se puede disfrutar de la roca con holgura en cuanto se marchan las furgonetas de los grupos.
+A menudo se puede disfrutar de la roca con holgura en cuanto se marchan las furgonetas de los grupos.
 
 ## Las estaciones en el parque
 

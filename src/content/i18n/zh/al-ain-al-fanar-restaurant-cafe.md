@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: al-ain-al-fanar-restaurant-cafe
-srcHash: '581082531b10'
+srcHash: 'd32452528e00'
 title: Al Fanar Restaurant & Cafe：艾因(Al Ain)美食推荐
 description: Al Fanar Restaurant & Cafe 位于艾因(Al Ain)吉米(Al Jimi)地区的宰法拉纳市场(Souq Al Zafarana)，是一家历史悠久的阿联酋/海湾风味餐厅，以马克布斯(machboos)、哈里斯(harees)和慢炖肉类闻名。
 quickAnswer: Al Fanar Restaurant & Cafe 位于艾因(Al Ain)吉米(Al Jimi)地区的宰法拉纳市场(Souq Al Zafarana)，是一家历史悠久的阿联酋/海湾风味餐厅，以马克布斯(machboos)、哈里斯(harees)和慢炖肉类闻名，凭借超过8000条评价获得了难得的4.8星高分。这里价格中等、气氛随性，在当地极受欢迎，因此建议选择非高峰时段用餐，例如午餐时间约1点到1点半，或晚上8点前用晚餐，以避免排队。完整的坐下用餐建议预留45到75分钟。
@@ -9,7 +9,7 @@ faq:
   - q: 没有车的话，怎么去Al Fanar Restaurant & Cafe？
     a: 直接乘坐出租车或网约车前往吉米(Al Jimi)的宰法拉纳市场(Souq Al Zafarana)，就在Al Khabisi Wedding Hall旁边——艾因(Al Ain)没有地铁，所以陆路交通是抵达这里的标准方式。
   - q: 在这里用餐大概花多少钱？
-    a: 这是一家中档餐厅(价格等级为4级中的第2级)，因此可以期待价格适中、分量丰盛且适合分享，而不是高级餐厅的价位——具体菜单价格可能会有变动，建议到店确认。
+    a: 这是一家中档餐厅，因此可以期待价格适中、分量丰盛且适合分享，而不是高级餐厅的价位——具体菜单价格可能会有变动，建议到店确认。
   - q: 什么时候去可以避开人群？
     a: 建议在工作日中午12点半到1点左右早点吃午餐，或在晚上8点前吃晚餐；周末下午1点到3点以及晚上8点以后是最繁忙的时段。
   - q: 在这里用餐应该预留多长时间？

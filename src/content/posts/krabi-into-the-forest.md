@@ -53,13 +53,13 @@ faq:
   - q: How do I get there without a rental car?
     a: Most visitors arrange a Grab, taxi, or hotel-booked songthaew from Krabi Town since there's no direct public bus route; renting a scooter is the cheapest flexible option if you're comfortable riding on Thai roads.
   - q: How much does it cost to visit?
-    a: It's a moderately priced (price level 2) café-attraction. Expect to pay a small entrance or minimum-spend fee plus café prices for drinks and snacks; bring cash as card acceptance can be inconsistent in rural Krabi.
+    a: It's a moderately priced café-attraction. Expect to pay a small entrance or minimum-spend fee plus café prices for drinks and snacks; bring cash as card acceptance can be inconsistent in rural Krabi.
   - q: How long should I plan to stay?
     a: 'One to two hours is typical: enough time to walk the jungle boardwalks, take photos at the scenic spots, and relax over a drink at the café.'
   - q: What's nearby I can combine with this visit?
     a: Wat Tham Sua (Tiger Cave Temple), the Krabi Town riverside promenade, and the weekend night market are all within a short drive, making it easy to build a half-day loop.
 aiGenerated: true
-updatedDate: '2026-12-12'
+updatedDate: '2026-12-28'
 ---
 ## Why go
 

@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-20'
 eventStartDate: '2027-01-05'
 eventEndDate: '2027-02-28'
-eventVerifiedOn: '2026-12-20'
+eventVerifiedOn: '2026-12-28'
 eventRecurring: true
 eventVenue: Harbin Ice and Snow World
 eventOrganizer:
@@ -29,12 +29,12 @@ gallery:
 tags:
   - harbin
   - event
-quickAnswer: The Harbin Ice and Snow Festival's 2027 dates are January 5 to February 28, with the official opening at Harbin Ice and Snow World and further venues at Sun Island and Zhaolin Park. Each park sells its own tickets and posts its prices at the gate and on its own channels. Visitors usually see the snow sculptures in daylight and spend the evening at Ice and Snow World, when the ice is lit.
+quickAnswer: The Harbin Ice and Snow Festival's 2027 dates are January 5 to February 28, with the official opening at Harbin Ice and Snow World and further venues at Sun Island and Zhaolin Park. Ice and Snow World and Sun Island sell separate tickets, and Zhaolin Park announced free entry to its ice lanterns. Visitors usually see the snow sculptures in daylight and spend the evening at Ice and Snow World, when the ice is lit.
 faq:
   - q: What are the dates of the Harbin Ice and Snow Festival 2027?
     a: The 43rd edition's dates are January 5 to February 28, 2027. The official opening date is January 5, at Harbin Ice and Snow World.
   - q: Where is Harbin Ice and Snow World?
-    a: It's on the north bank of the Songhua River in Songbei District, next to the Sun Island Scenic Area. Most visitors take a taxi or a DiDi ride across the river from the Central Street area.
+    a: It's on the north bank of the Songhua River in Songbei District, next to the Sun Island Scenic Area. Metro Line 2 has a stop there, Ice and Snow World station, on a direct line from Harbin Railway Station and Central Street. A taxi from Central Street covers about 8 km.
   - q: Should I visit during the day or at night?
     a: Both, at different parks. The Sun Island snow sculptures show their detail best in daylight. Ice and Snow World is lit after dark, from around 4pm in January. Many visitors do Sun Island first, then move next door for the evening.
   - q: How many days do I need for the festival?
@@ -43,6 +43,7 @@ faq:
     a: January nights often drop below minus 20°C. Wear thermal layers, a down jacket, an ear-covering hat and snow boots with good grip. Stick-on hand warmers are sold in every convenience store.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 Blocks of ice cut from the frozen Songhua River get stacked into castles, temples and towers several storeys high. Then they're lit from inside in red, blue and green. That's the Harbin International Ice and Snow Sculpture Festival. The 2027 programme is its 43rd edition, and the Harbin Municipal Government organises it.
@@ -53,11 +54,13 @@ The cold is part of what you came for. January nights in Harbin regularly fall b
 
 This edition's dates are January 5 to February 28, 2027. The official opening date is January 5, at Harbin Ice and Snow World. The festival is spread over several sites:
 
-- **Harbin Ice and Snow World**: the largest venue, on the north bank of the Songhua in Songbei District, with lit ice architecture and ice slides
+- **Harbin Ice and Snow World**: the largest venue, on the north bank of the Songhua in Songbei District, with lit ice architecture and ice slides. It opened for the season on December 16, 2026, ahead of the festival
 - **Sun Island Scenic Area**: next door on the north bank, home of the snow sculpture exhibition
 - **Zhaolin Park**: in Daoli District, close to Central Street, where the city's ice lantern tradition began
 
-Each park sells its own tickets. The current price is posted at the gate and on that park's channels.
+Ice and Snow World and Sun Island each sell their own tickets, with prices posted at the gate and on the park’s channels. Tickets carry the visitor’s name and ID number, so foreign visitors need the passport they booked with. Zhaolin Park’s ice lanterns were announced as free.
+
+How long the ice lasts depends on the weather. In 2026 Ice and Snow World closed for the season on February 21.
 
 ## Ice and Snow World after dark
 

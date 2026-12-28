@@ -60,18 +60,12 @@ place:
 tags:
   - seoul
   - halal food Itaewon
-quickAnswer: >-
-  EID Halal Korean Food is a small, no-frills eatery in Itaewon's Usadan-ro area
-  (near the Seoul Central Mosque) serving halal-certified Korean dishes like
-  halal bulgogi, dak-galbi, and Korean fried chicken. Go for lunch or early
-  dinner, expect a short wait given its 4.5-star reputation from nearly 1,200
-  reviews, and pair the meal with a walk up to the mosque and the Islam Central
-  Masjid market street. It's a mid-range spot for the city (price level 2).
+quickAnswer: EID Halal Korean Food is a small, no-frills eatery in Itaewon's Usadan-ro area (near the Seoul Central Mosque) serving halal-certified Korean dishes like halal bulgogi, dak-galbi, and Korean fried chicken. Go for lunch or early dinner, expect a short wait given its 4.5-star reputation from nearly 1,200 reviews, and pair the meal with a walk up to the mosque and the Islam Central Masjid market street. It's a mid-range spot for the city.
 faq:
   - q: How do I get to EID Halal Korean Food?
     a: Take Line 6 to Itaewon Station, use Exit 3, then walk uphill about 10–12 minutes along Usadan-ro toward the Seoul Central Mosque; the restaurant is on Usadan-ro 10-gil just below the mosque.
   - q: How much does a meal cost?
-    a: It's a mid-range spot (price level 2) for the city. Confirm current menu prices on-site since they can shift.
+    a: It's a mid-range spot for the city. Confirm current menu prices on-site since they can shift.
   - q: What's the best time to visit to avoid crowds?
     a: Weekday early afternoons between 2:30 and 5pm tend to be quietest. Avoid Friday around midday, when the street fills up after Jummah prayers at the neighboring mosque.
   - q: Is the food genuinely halal-certified?
@@ -79,7 +73,7 @@ faq:
   - q: What else is nearby worth seeing?
     a: The Seoul Central Mosque is a two-minute walk uphill and open to visitors outside prayer times; the broader Itaewon district with its bars, boutiques, and the Leeum Museum of Art is a short walk or taxi ride away.
 aiGenerated: true
-updatedDate: '2026-11-17'
+updatedDate: '2026-12-28'
 ---
 ## Why go
 

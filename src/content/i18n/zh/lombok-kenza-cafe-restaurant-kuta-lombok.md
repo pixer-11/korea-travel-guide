@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: lombok-kenza-cafe-restaurant-kuta-lombok
-srcHash: '6d8d51e26c22'
+srcHash: '40042b742ce2'
 title: 库塔肯扎咖啡餐厅：龙目岛旅行指南
 description: 肯扎咖啡餐厅（Kenza Cafe & Restaurant）是位于龙目中部（Lombok Tengah）库塔（Kuta）Jl. Raya Kuta No.5B 的一家知名中档餐厅（价位等级2），从库塔海滩步行或骑摩托车过去都很方便。
 quickAnswer: 肯扎咖啡餐厅是位于龙目中部库塔 Jl. Raya Kuta No.5B 的一家知名中档餐厅（价位等级2），从库塔海滩步行或骑摩托车过去都很方便。凭借3,666条以上评价累积的4.6分评分，这里的西式与印尼餐点、思慕雪碗（smoothie bowl）以及咖啡全天供应，环境轻松惬意又适合拍照打卡，是值得信赖的选择。建议把这里当作悠闲的午餐或早餐落脚点，而非正式晚餐预订对象，并做好人多的心理准备。毕竟这是一家人气餐厅，早已不是什么私藏小店。

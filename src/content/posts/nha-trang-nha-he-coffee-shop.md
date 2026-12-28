@@ -63,14 +63,7 @@ place:
 tags:
   - nha trang
   - trendy cafe
-quickAnswer: >-
-  Nha He Coffee Shop is a laid-back, plant-filled café tucked down an alley at
-  120/8 Nguyễn Thiện Thuật in central Nha Trang, a short walk or cheap Grab ride
-  from the beachfront hotel strip. Go mid-morning on a weekday to snag a seat in
-  the garden courtyard, order a Vietnamese-style egg coffee or coconut coffee,
-  and budget an hour or two to enjoy the slow pace. It's cash/card friendly and
-  inexpensive (price level ~2), with a loyal following reflected in its 4.8
-  rating across 1,250+ reviews.
+quickAnswer: Nha He Coffee Shop is a laid-back, plant-filled café tucked down an alley at 120/8 Nguyễn Thiện Thuật in central Nha Trang, a short walk or cheap Grab ride from the beachfront hotel strip. Go mid-morning on a weekday to snag a seat in the garden courtyard, order a Vietnamese-style egg coffee or coconut coffee, and budget an hour or two to enjoy the slow pace. It's cash/card friendly and inexpensive, with a loyal following reflected in its 4.8 rating across 1,250+ reviews.
 faq:
   - q: How do I get to Nha He Coffee Shop from the beach?
     a: It's a few blocks inland from Tran Phu beachfront on Nguyễn Thiện Thuật. A Grab car or motorbike taxi from most beachfront hotels takes under 15 minutes; walking takes about 15-20 minutes. Since the café is down an alley (120/8), navigate using the exact pinned address rather than just the street name.
@@ -83,7 +76,7 @@ faq:
   - q: Is it close to other things to see in Nha Trang?
     a: Yes, it's within easy reach of the central beach strip, Nha Trang Center, and Louisiane Brewhouse, and sits in a residential pocket worth exploring on foot for local eateries away from the main tourist road.
 aiGenerated: true
-updatedDate: '2026-09-26'
+updatedDate: '2026-12-28'
 ---
 ## Why go
 

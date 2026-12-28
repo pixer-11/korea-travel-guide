@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: seville-seville-marathon-zurich-maraton-de-sevilla
-srcHash: 'c8bebfcf3841'
+srcHash: '1bf34f335a6e'
 title: セビリア・マラソン（Zurich Maratón de Sevilla）：日程・エントリー・会場（セビリア）
 description: 2027年のセビリア・マラソン（Zurich Maratón de Sevilla）は2027年2月21日（日）、午前8:30スタートです。スタートはマリア・ルイサ通り、フィニッシュはデリシアス通りです。
 quickAnswer: 2027年のセビリア・マラソン（Zurich Maratón de Sevilla）は2027年2月21日（日）、午前8:30スタートです。スタートはマリア・ルイサ通り、フィニッシュはデリシアス通りです。20,000人分のゼッケンは2026年4月の時点ですべて埋まり、残る出場手段はキャンセル待ちだけになりました。エントリーやキャンセル待ち、大会情報はzurichmaratonsevilla.esに掲載されています。

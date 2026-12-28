@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: sokcho-manseok-dakgangjeong-deep-fried-and-braised-chicken
-srcHash: 'f9cec7a3b0fe'
+srcHash: '729bb24905ca'
 title: 'Manseok Dakgangjeong (pollo frito y braseado): dónde comer en Sokcho'
 description: Cerca del lago Cheongchoho, Manseok Dakgangjeong es toda una institución en Sokcho. Allí se sirve el dakgangjeong, unos bocados de pollo frito envueltos en un glaseado dulce, picante y con mucho ajo.
-quickAnswer: Cerca del lago Cheongchoho, Manseok Dakgangjeong es toda una institución en Sokcho. Allí se sirve el dakgangjeong, unos bocados de pollo frito envueltos en un glaseado dulce, picante y con mucho ajo. Es un local informal de precio moderado (nivel 2) y tiene una valoración de alrededor de 4.0 en más de 2,300 reseñas, así que en las horas punta de las comidas es probable que tenga que esperar. Lo mejor es pedir una ración entera para compartir. Si no se decide, pídala «mitad picante, mitad original». Puede acompañarla con arroz o tomarla como anju (tapa para beber) con una cerveza bien fría.
+quickAnswer: Cerca del lago Cheongchoho, Manseok Dakgangjeong es toda una institución en Sokcho. Allí se sirve el dakgangjeong, unos bocados de pollo frito envueltos en un glaseado dulce, picante y con mucho ajo. Es un local informal de precio moderado y tiene una valoración de alrededor de 4.0 en más de 2,300 reseñas, así que en las horas punta de las comidas es probable que tenga que esperar. Lo mejor es pedir una ración entera para compartir. Si no se decide, pídala «mitad picante, mitad original». Puede acompañarla con arroz o tomarla como anju (tapa para beber) con una cerveza bien fría.
 faq:
   - q: ¿Cómo se llega a Manseok Dakgangjeong sin coche?
     a: Tome un autobús interurbano hasta la Terminal de Autobuses Exprés o la Terminal de Autobuses Interurbanos de Sokcho. Desde allí, un trayecto corto en taxi (unos 10-15 minutos) o un autobús urbano le llevará hacia el lago Cheongchoho. El restaurante está en Cheongchohoban-ro.
   - q: ¿Cuánto cuesta el dakgangjeong aquí?
-    a: El precio es intermedio para la zona (moderado, nivel 2). Una ración para compartir cuesta más que un menú individual de comida rápida, pero resulta razonable si se divide entre 2-3 personas. Los precios son parecidos a los de otros restaurantes coreanos informales de Sokcho.
+    a: El precio es intermedio para la zona. Una ración para compartir cuesta más que un menú individual de comida rápida, pero resulta razonable si se divide entre 2-3 personas. Los precios son parecidos a los de otros restaurantes coreanos informales de Sokcho.
   - q: ¿Cuánto tiempo hay que reservar para la visita?
     a: Calcule entre 45 minutos y una hora, contando con una posible espera en las horas punta. Una vez servida, la comida se come rápido.
   - q: ¿Qué hay cerca para combinar con la comida?

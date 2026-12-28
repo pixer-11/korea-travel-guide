@@ -62,41 +62,21 @@ place:
 tags:
   - london
   - street food
-quickAnswer: >-
-  Borough Market is London's best-known food market, under the railway viaducts
-  beside London Bridge station in Southwark (SE1 9AH). It's open Tuesday to
-  Sunday and closed Mondays, and most people eat from the hot-food stalls
-  standing up. Go on a weekday morning if you can; on weekends, avoid 11am–5pm,
-  and if you must go then, the forecast flags no quiet hour, so aim for Saturday's 9am opening.
+quickAnswer: Borough Market is London's best-known food market, under the railway viaducts beside London Bridge station in Southwark (SE1 9AH). It's open Tuesday to Sunday and closed Mondays, and most people eat from the hot-food stalls standing up. Go on a weekday morning if you can; at weekends, avoid 11am–5pm and aim for Saturday's 9am opening, since no hour is truly quiet.
 faq:
   - q: When is the quietest time to visit Borough Market?
-    a: >-
-      On weekends, the forecast flags no quiet hour. Saturday opens earlier, at 9am,
-      so that's the time to arrive. Avoid 11am–5pm on weekends,
-      which is the busiest stretch. A weekday morning near the 10am opening is
-      usually the easiest time to browse.
+    a: At weekends no hour is truly quiet. Saturday opens earlier, at 9am, so that's the time to arrive. Avoid 11am–5pm on weekends, which is the busiest stretch. A weekday morning near the 10am opening is usually the easiest time to browse.
   - q: Is Borough Market open on Mondays?
-    a: >-
-      No, it's closed on Mondays. It opens 10am–5pm Tuesday to Friday, 9am–5pm
-      on Saturday and 10am–4pm on Sunday.
+    a: No, it's closed on Mondays. It opens 10am–5pm Tuesday to Friday, 9am–5pm on Saturday and 10am–4pm on Sunday.
   - q: What's the nearest Tube station to Borough Market?
-    a: >-
-      London Bridge (Northern and Jubilee lines, plus National Rail) is a couple
-      of minutes' walk away. Borough station on the Northern line is about ten
-      minutes south along Borough High Street.
+    a: London Bridge (Northern and Jubilee lines, plus National Rail) is a couple of minutes' walk away. Borough station on the Northern line is about ten minutes south along Borough High Street.
   - q: Is there anywhere to sit and eat?
-    a: >-
-      There's very little seating. Most people eat standing at the ledges around
-      the stalls or take their food into the grounds of Southwark Cathedral next
-      door.
+    a: There's very little seating. Most people eat standing at the ledges around the stalls or take their food into the grounds of Southwark Cathedral next door.
   - q: How long should I spend at Borough Market?
-    a: >-
-      Allow one to two hours to do a full loop, eat at a few stalls and browse
-      the cheese and bakery counters. Add more time if you're also visiting
-      Southwark Cathedral or walking on to Tate Modern or Tower Bridge.
+    a: Allow one to two hours to do a full loop, eat at a few stalls and browse the cheese and bakery counters. Add more time if you're also visiting Southwark Cathedral or walking on to Tate Modern or Tower Bridge.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-06'
+updatedDate: '2026-12-28'
 ---
 
 ## Lunch beneath the viaducts
@@ -122,7 +102,7 @@ For coffee, Monmouth Coffee's shop on the edge of the market has drawn queues fo
 
 The day matters more than the time. Borough Market is closed on Mondays. From Tuesday to Friday it opens 10am to 5pm. Saturday runs 9am to 5pm, and Sunday 10am to 4pm.
 
-Weekends are hard going. Try not to arrive between 11am and 5pm on a weekend: that's the busiest stretch, and the narrow lanes slow to a shuffle. The forecast flags no quiet weekend hour, so your best bet is the 9am Saturday opening, before the busy stretch begins.
+Weekends are hard going. Try not to arrive between 11am and 5pm on a weekend: that's the busiest stretch, and the narrow lanes slow to a shuffle. No weekend hour is truly quiet, so your best bet is the 9am Saturday opening, before the busy stretch begins.
 
 The catch with arriving late is that some traders sell out or start packing up, so you'll have less to choose from. A weekday is the easier bet. If you arrive near the 10am opening, you'll usually be ahead of the office lunch crowd from London Bridge. Allow one to two hours.
 

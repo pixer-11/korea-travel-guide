@@ -64,7 +64,7 @@ faq:
   - q: What else is nearby?
     a: Sri Veeramakaliamman Temple, Tekka Centre market, and Mustafa Centre are all within a 5-10 minute walk, making it easy to combine into a longer Little India walk.
 aiGenerated: true
-updatedDate: '2026-12-26'
+updatedDate: '2026-12-28'
 draft: false
 ---
 
@@ -90,7 +90,7 @@ Because the building is privately occupied, there's no interior access, so 15-20
 
 ## When to go
 
-Early morning (before 9am) or late afternoon light works best for photography, since the street is narrow and the building can fall into shadow at midday. Weekday mornings are noticeably quieter than weekends, when both tourists and local photographers, the villa is popular with the wedding and portrait photography crowd, tend to gather for shoots. Overcast days actually suit the pastel palette well, since harsh sun can wash out the colors in photos.
+Early morning (before 9am) or late afternoon light works best for photography, since the street is narrow and the building can fall into shadow at midday. Weekday mornings are noticeably quieter than weekends, when tourists and photographers gather, since the villa is popular for wedding and portrait shoots. Overcast days actually suit the pastel palette well, since harsh sun can wash out the colors in photos.
 
 ## How to visit like a local
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chiang-mai-the-baristro-asian-style
-srcHash: '78715cf42df6'
+srcHash: '2591d898dac4'
 title: 'The Baristro Asian Style: guía de viaje de Chiang Mai'
 description: En plena zona universitaria de Chiang Mai, sobre Suthep Road, The Baristro Asian Style es un café-restaurante muy fotogénico. Su fama se debe al comedor repleto de plantas que recuerda a una selva, a sus platos de fusión tailandesa y a un café de especialidad con mucho cuerpo.
 quickAnswer: En plena zona universitaria de Chiang Mai, sobre Suthep Road, The Baristro Asian Style es un café-restaurante muy fotogénico. Su fama se debe al comedor repleto de plantas que recuerda a una selva, a sus platos de fusión tailandesa y a un café de especialidad con mucho cuerpo. Los fines de semana se llena, así que conviene ir entre semana por la mañana o a media tarde. La cuenta es de gama media, razonable para el entorno y la calidad de la comida. Encaja muy bien en un recorrido por la zona de Suthep que incluya Wat Umong y la carretera que sube a Doi Suthep.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo se llega a The Baristro Asian Style sin coche?
     a: Puede pedir un vehículo con la aplicación Grab, muy utilizada en Chiang Mai, o tomar un songthaew rojo. El local está en Suthep Rd, cerca de la Universidad de Chiang Mai, a unos 15–20 minutos del foso del casco antiguo.
   - q: ¿Cuánto cuesta comer allí?
-    a: Para lo que es habitual en Chiang Mai, sus precios son de gama media-alta (nivel 3 de 4). Un café acompañado de un plato de fusión le costará más que en el típico café a pie de calle, y la cuenta subirá si pide varios platos.
+    a: Para lo que es habitual en Chiang Mai, sus precios son de gama media-alta. Un café acompañado de un plato de fusión le costará más que en el típico café a pie de calle, y la cuenta subirá si pide varios platos.
   - q: ¿Cuál es el mejor momento para evitar las aglomeraciones?
     a: Los momentos más tranquilos son las mañanas entre semana (de 9–11 a. m.) y la media tarde de los días laborables. Como el local es muy popular, los fines de semana y la hora punta del almuerzo, de 12–1:30 p. m., suelen concentrar la mayor afluencia.
   - q: ¿Cuánto tiempo conviene reservar para la visita?

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taipei-the-who-cafe
-srcHash: 'c9a308311fde'
+srcHash: '5ac1bc8e7450'
 title: 'The Who Cafe: Guía de viaje de Taipéi'
 description: The Who Cafe es una cafetería de dos plantas repleta de plantas, escondida al subir una escalera en Lishui Street, en el distrito de Da'an, a cinco minutos a pie del metro Dongmen (Salida 5, Líneas Roja y Naranja).
 quickAnswer: The Who Cafe es una cafetería de dos plantas repleta de plantas, escondida al subir una escalera en Lishui Street, en el distrito de Da'an, a cinco minutos a pie del metro Dongmen (Salida 5, Líneas Roja y Naranja). Ve un día de semana a media mañana para conseguir un asiento junto a la ventana y un servicio sin prisas; los fines de semana después del almuerzo se llena bastante, ya que es un local conocido con una calificación de 4.7 basada en más de 1,400 reseñas. Reserva entre 1 y 2 horas, se aceptan tanto efectivo como tarjeta, y espera hacer fila si llegas sin plan un sábado por la tarde.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Las mañanas de días de semana, especialmente justo después de la apertura y antes del mediodía, son las más tranquilas. Las tardes de fin de semana reciben la mayor afluencia de gente para el brunch, así que evita llegar después del mediodía el sábado o el domingo si quieres una mesa sin esperar.
   - q: ¿Cuánto debo presupuestar y cómo se paga?
-    a: Es una cafetería de rango medio (nivel de precio 2 de 4), así que espera pagar aproximadamente lo que pagarías en un buen lugar de brunch de estilo occidental en Taipéi. Por lo general se aceptan tarjetas, pero es aconsejable llevar algo de efectivo como respaldo, como es habitual en las cafeterías pequeñas de Taipéi.
+    a: Es una cafetería de rango medio, así que espera pagar aproximadamente lo que pagarías en un buen lugar de brunch de estilo occidental en Taipéi. Por lo general se aceptan tarjetas, pero es aconsejable llevar algo de efectivo como respaldo, como es habitual en las cafeterías pequeñas de Taipéi.
   - q: ¿Cuánto tiempo debería planear quedarme?
     a: 'La mayoría de las visitas duran entre 1 y 2 horas: es una cafetería para sentarse y disfrutar con calma, con porciones estilo brunch, no una parada rápida para tomar un café, sobre todo considerando que vale la pena tomarse su tiempo en la zona de asientos del segundo piso.'
   - q: ¿Qué hay cerca si quiero hacer de esto toda una mañana?

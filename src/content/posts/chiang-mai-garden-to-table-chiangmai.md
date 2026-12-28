@@ -45,7 +45,7 @@ faq:
   - q: How do I get to Garden to Table Chiangmai without a car?
     a: Use the Grab app for a direct drop-off, or flag a red songthaew truck. The restaurant is on Ratchapakhinai Road inside the Old City, walking distance from Wat Phra Singh and Thapae Gate.
   - q: How much does a meal cost?
-    a: It's listed at the lowest price tier (priceLevel 1), meaning dishes are budget-friendly by international standards. Expect casual Thai restaurant pricing, not fine dining.
+    a: It's a budget-friendly place. Expect what a casual Thai restaurant charges, not fine dining.
   - q: What's the best time to visit?
     a: Aim to arrive right at opening (2pm) or after the dinner rush (after 8:30pm) to avoid the wait that comes with its 4.9-star reputation. The restaurant opens daily at 2pm and is closed on Sundays. Cool season (Nov-Feb) is the most pleasant time to combine it with Old City sightseeing.
   - q: How long should I plan for a meal?
@@ -53,7 +53,7 @@ faq:
   - q: What's nearby to pair with a visit?
     a: Wat Phra Singh, Wat Chedi Luang, and Thapae Gate are all within walking distance, and the Sunday Walking Street market passes close by if your visit falls on a Sunday evening — though note Garden to Table itself is closed on Sundays, so plan your meal here on another day.
 aiGenerated: true
-updatedDate: '2026-11-30'
+updatedDate: '2026-12-28'
 photoless: true
 heroImage:
   url: >-
@@ -70,7 +70,7 @@ heroImage:
 
 Chiang Mai's Old City is packed with guesthouse cafés and tourist-trap pad thai stalls, so a restaurant holding a 4.9 rating across almost 2,000 reviews stands out. Garden to Table Chiangmai has built its reputation on exactly what the name promises: dishes that lean on fresh, often locally grown produce rather than the deep-fried, heavily sauced fare that dominates backpacker menus.
 
-The price level is budget-friendly (priceLevel 1), so this isn't a splurge occasion. It's the kind of place you can eat at twice in one trip without blinking, and many visitors do.
+Prices are easy on the budget, so this isn't a splurge occasion. It's the kind of place you can eat at twice in one trip without blinking, and many visitors do.
 
 ## Getting there
 

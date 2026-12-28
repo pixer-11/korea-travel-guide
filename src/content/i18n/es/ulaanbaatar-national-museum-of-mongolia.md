@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ulaanbaatar-national-museum-of-mongolia
-srcHash: 'e8b90cfb1431'
+srcHash: '06ff04cb3be5'
 title: 'Museo Nacional de Mongolia: guía de viaje de Ulán Bator (4.4★)'
 description: 'En pleno centro de Ulán Bator, sobre la calle Travel (Juulchin), a una manzana de la esquina noroeste de la plaza Sükhbaatar, se alza el Museo Nacional de Mongolia. Valoración de 4.4★ (1,693 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: A una manzana de la esquina noroeste de la plaza Sükhbaatar, en la calle Travel (Juulchin) del centro de Ulán Bator, se encuentra el Museo Nacional de Mongolia. Su recorrido arranca con las herramientas de la Edad de Piedra y continúa con el Imperio mongol y la vida nómada hasta llegar a la revolución democrática de 1990. La mayoría de los visitantes le dedica entre 1.5 y 2 horas. Abre todos los días de 9am a 6pm. Los fines de semana hay poca afluencia durante todo el horario de 9am–6pm.

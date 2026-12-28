@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: surabaya-depot-bu-rudy-dharmahusada
-srcHash: '73b24e232c55'
+srcHash: '035b0d72c24a'
 title: Depot Bu Rudy Dharmahusada：泗水美食指南
 description: Depot Bu Rudy Dharmahusada 坐落于 Jl. Dharmahusada 路，是泗水一家历史悠久的老字号餐厅，以浓郁的东爪哇风味菜肴闻名，尤其是脆炸花生小鱼干饼（rempeyek）、香煎牛肉（empal）和蘸辣椒酱的炸鸡，常客们总是整公斤地买回家。
 quickAnswer: Depot Bu Rudy Dharmahusada 坐落于 Jl. Dharmahusada 路，是泗水一家历史悠久的老字号餐厅，以浓郁的东爪哇风味菜肴闻名，尤其是脆炸花生小鱼干饼（rempeyek）、香煎牛肉（empal）和蘸辣椒酱的炸鸡，常客们总是整公斤地买回家。这里评分高达4.5分，评论数将近17,000条，用餐时段总是人潮拥挤，建议选在午餐较早的时段（上午11:30）或下午的用餐低谷期（下午2:30至4点）前往，能避开人最多的时候。
@@ -34,7 +34,7 @@ Depot Bu Rudy 是泗水最负盛名的东爪哇家常菜餐厅之一，而 Dharm
 
 菜单以泗水／东爪哇家常菜为主：炸鸡（ayam goreng）和炸鸭（bebek goreng）都会配上可供挑选的辣椒酱，口味从微甜到极辣不等。香煎调味牛肉（empal）以及各式蔬菜配菜（sayur）也是常见的搭配。大多数人提到的招牌必点是花生小鱼干脆饼（rempeyek）——一种炸得酥脆、点缀着花生或小鱼干碎的薄饼，因为太多食客想带回家或作为伴手礼（oleh-oleh）送给家人，店家干脆专门包装成外带装出售。
 
-这里的分量很足，价位在泗水属于中等水平（价格等级2），一家人吃一顿丰盛的正餐也不会花费太多，谈不上是奢侈消费。
+这里的分量很足，价位在泗水属于中等水平，一家人吃一顿丰盛的正餐也不会花费太多，谈不上是奢侈消费。
 
 ## 最佳造访时间
 

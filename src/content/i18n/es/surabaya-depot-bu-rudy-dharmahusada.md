@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: surabaya-depot-bu-rudy-dharmahusada
-srcHash: '73b24e232c55'
+srcHash: '035b0d72c24a'
 title: 'Depot Bu Rudy Dharmahusada: Dónde comer en Surabaya'
 description: Depot Bu Rudy Dharmahusada es una institución de larga trayectoria en Surabaya, ubicada en Jl. Dharmahusada.
 quickAnswer: Depot Bu Rudy Dharmahusada es una institución de larga trayectoria en Surabaya, situada en Jl. Dharmahusada, conocida por su cocina javanesa oriental con protagonismo del sambal, especialmente el rempeyek (crocantes de maní/anchoas), el empal y el pollo frito con sambal que los clientes habituales compran por kilo para llevar a casa. Con una calificación de 4.5 en casi 17,000 reseñas, siempre está lleno, así que lo ideal es ir a almorzar temprano (11:30 h) o en la calma de media tarde (14:30–16:00 h) para evitar las peores aglomeraciones.
@@ -34,7 +34,7 @@ Hay estacionamiento en el lugar o en la calle, pero se llena rápido en horas pi
 
 El menú se centra en la comida reconfortante de Surabaya y Java Oriental: ayam goreng (pollo frito) y bebek goreng (pato frito), ambos servidos con una elección de sambal que va de lo dulzón a lo intensamente picante. El empal (carne de res sazonada y frita) y los distintos sayur (guarniciones de verduras) completan un plato típico. El producto estrella que más menciona la gente es el rempeyek, el crocante frito y quebradizo con maní o pequeñas anchoas, que se vende en paquetes para llevar precisamente porque muchos comensales quieren llevárselo a casa o regalarlo como oleh-oleh (un obsequio de viaje) para la familia.
 
-Las porciones son generosas y el precio se ubica en un nivel medio para Surabaya (nivel de precio 2), lo que lo hace accesible para una comida familiar completa sin que sea un gasto elevado.
+Las porciones son generosas y el precio se ubica en un nivel medio para Surabaya, lo que lo hace accesible para una comida familiar completa sin que sea un gasto elevado.
 
 ## Cuándo ir
 

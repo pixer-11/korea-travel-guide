@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jaipur-suvarna-mahal
-srcHash: '056e0c554a01'
+srcHash: '28095d082889'
 title: 'Suvarna Mahal: dónde comer en Jaipur'
 description: Suvarna Mahal es el comedor insignia dentro del Rambagh Palace (antigua residencia del maharajá, hoy un hotel Taj) en Bhawani Singh Road, en Jaipur — ideal para una cena tranquila de platos degustación de la cocina real rajastaní y del norte de la India, en un salón dorado iluminado por candelabros.
 quickAnswer: Suvarna Mahal es el comedor insignia dentro del Rambagh Palace (antigua residencia del maharajá, hoy un hotel Taj) en Bhawani Singh Road, en Jaipur — ideal para una cena tranquila de platos degustación de la cocina real rajastaní y del norte de la India, en un salón dorado iluminado por candelabros. Reserva mesa con al menos unos días de antelación, viste de manera elegante-informal o más formal, y reserva entre dos y tres horas; esto es un lujo ocasional, no una comida rápida.

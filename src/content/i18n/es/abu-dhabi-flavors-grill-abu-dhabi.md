@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: abu-dhabi-flavors-grill-abu-dhabi
-srcHash: '8c8616d4d268'
+srcHash: 'ccbdba5f7ca9'
 title: 'Flavors Grill: dónde comer en Abu Dabi (4,9★)'
-description: Flavors Grill Abu Dabi es una parrilla concurrida y muy bien valorada (4,9 estrellas, más de 39.000 reseñas) situada en Mina Street, en la zona de Mina Zayed / Free Zone 2, cerca del puerto, conocida por sus carnes a la parrilla de carbón y sus fuentes de grill mixto a precios de gama media (nivel de precio ~3).
-quickAnswer: Flavors Grill Abu Dabi es una parrilla concurrida y muy bien valorada (4,9 estrellas, más de 39.000 reseñas) situada en Mina Street, en la zona de Mina Zayed / Free Zone 2, cerca del puerto, conocida por sus carnes a la parrilla de carbón y sus fuentes de grill mixto a precios de gama media (nivel de precio ~3). Conviene ir un día entre semana, cerca de la hora de apertura o a media tarde, para evitar el ajetreo de la cena; si se llega después de las 20:00, es probable tener que compartir mesa o esperar turno.
+description: Flavors Grill Abu Dabi es una parrilla concurrida y muy bien valorada (4,9 estrellas, más de 39.000 reseñas) situada en Mina Street, en la zona de Mina Zayed / Free Zone 2, cerca del puerto, conocida por sus carnes a la parrilla de carbón y sus fuentes de grill mixto a precios de gama media.
+quickAnswer: Flavors Grill Abu Dabi es una parrilla concurrida y muy bien valorada (4,9 estrellas, más de 39.000 reseñas) situada en Mina Street, en la zona de Mina Zayed / Free Zone 2, cerca del puerto, conocida por sus carnes a la parrilla de carbón y sus fuentes de grill mixto a precios de gama media. Conviene ir un día entre semana, cerca de la hora de apertura o a media tarde, para evitar el ajetreo de la cena; si se llega después de las 20:00, es probable tener que compartir mesa o esperar turno.
 faq:
   - q: ¿Hace falta reservar en Flavors Grill Abu Dabi?
     a: Lo habitual es ir sin reserva, pero si llegas hacia el mediodía para almorzar o hacia las 6 de la tarde para cenar, tendrás más probabilidades de conseguir mesa rápido.
   - q: ¿Cuánto cuesta comer allí?
-    a: El nivel de precio indicado corresponde a la gama media (aproximadamente un 3 sobre 4), lo que sugiere que una comida completa con fuente para compartir tiene un precio moderado, ni económico ni de lujo; conviene confirmar los precios vigentes del menú el mismo día, ya que pueden cambiar.
+    a: El nivel de precio indicado corresponde a la gama media, lo que sugiere que una comida completa con fuente para compartir tiene un precio moderado, ni económico ni de lujo; conviene confirmar los precios vigentes del menú el mismo día, ya que pueden cambiar.
   - q: ¿Cómo se llega a Mina Street / Mina Zayed sin coche propio?
     a: Abu Dabi no cuenta con metro, así que los taxis o las aplicaciones de transporte como Careem y Uber son la forma más práctica de llegar al distrito portuario desde el centro o desde la Corniche, con un trayecto de entre 15 y 25 minutos aproximadamente.
   - q: ¿Cuál es el mejor momento para evitar las aglomeraciones?

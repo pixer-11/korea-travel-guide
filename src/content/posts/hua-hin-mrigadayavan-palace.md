@@ -67,8 +67,10 @@ quickAnswer: >-
   walkways and photograph the throne hall.
 faq: []
 aiGenerated: true
-draft: false
+draft: true
 updatedDate: '2026-12-19'
+heldReason: closed
+heldFinal: 'Closed to visitors indefinitely since 26 December 2026 (last day 25 December; no money for repairs, no reopening date), https://www.nationthailand.com/news/general/40075054 . Release only after the palace announces a reopening, with the opening days checked and the text corrected: the three groups are Samosorn Sevakamart, Samutphiman and Pisansakorn; the hall name ''Ruen Rublom'' and the king''s residence are unverified; the zh text calls Cha-am 华欣 (it is 七岩) and Phet Kasem Road 碧差汶路. Decided 2026-12-28.'
 ---
 
 Rama VI built this as a seaside retreat in 1923, and it still reads like a royal beach house rather than a museum. Golden teak buildings stand on hundreds of concrete stilts, strung together by roofed verandas that catch the wind straight off the Gulf of Thailand. No walls separate the halls from the outdoors; louvred shutters and open corridors were the 1920s answer to air conditioning.

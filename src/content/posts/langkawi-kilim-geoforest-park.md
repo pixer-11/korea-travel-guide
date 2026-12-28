@@ -67,7 +67,7 @@ faq:
     a: Yes, you stay on the boat for most of the tour, life jackets are provided and required, and the pace is gentle. The cave stop and fish-feeding are usually the highlights for younger visitors.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-13'
+updatedDate: '2026-12-28'
 ---
 ## Why go
 
@@ -95,7 +95,7 @@ Malaysia's dry season, roughly November through March, generally offers the most
 
 ## How to visit like a local
 
-Because Kilim is genuinely one of the most popular excursions on the island, the jetty gets crowded fast once tour buses arrive mid-morning, booking the first available slot or arriving right at opening keeps you ahead of the main wave of boats jostling for the same fish-feeding and cave spots. Pay for tours and the floating restaurant in cash or by card at the jetty counters; prices vary by operator and boat size, so it's worth comparing two or three booths rather than taking the first offer, and confirming what's included (fish feeding, cave stop, eagle watching) before you pay.
+Because Kilim is genuinely one of the most popular excursions on the island, the jetty gets crowded fast once tour buses arrive mid-morning. Booking the first available slot or arriving right at opening keeps you ahead of the main wave of boats jostling for the same fish-feeding and cave spots. Pay for tours and the floating restaurant in cash or by card at the jetty counters; prices vary by operator and boat size, so it's worth comparing two or three booths rather than taking the first offer, and confirming what's included (fish feeding, cave stop, eagle watching) before you pay.
 
 Life jackets are provided and expected to be worn the whole trip. Don't skip this even in calm water. The most common visitor mistake is treating it as a passive photo cruise: ask your boatman questions about the geology and mangrove ecology, since most are locally trained guides who know the tidal patterns and wildlife intimately and will happily point out things you'd otherwise miss, like camouflaged kingfishers or the different mangrove species by their root structure.
 

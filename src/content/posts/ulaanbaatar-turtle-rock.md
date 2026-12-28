@@ -46,6 +46,7 @@ faq:
     a: "Aryabal Meditation Temple is further into the park and is the classic pairing. Ger camps for lunch or an overnight stay are close by, and many tours also add the Genghis Khan Equestrian Statue at Tsonjin Boldog."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 ## A turtle the size of a building
@@ -84,7 +85,7 @@ Other stops to fit into the same day:
 - **The Genghis Khan Equestrian Statue at Tsonjin Boldog**, the giant steel horseman east of the city, often bundled into the same tour despite lying in a different direction
 - **Riverside meadows along the Terelj River**, good for a picnic in summer
 
-With localSignals pointing to a quieter spot than its fame suggests, you can often find space around the rock once the tour vans move on.
+You can often find space around the rock once the tour vans move on.
 
 ## Seasons in the park
 

@@ -72,7 +72,7 @@ faq:
     a: Photography usually needs a separate permit, which you buy at the ticket desk. Ask there first, where the current prices are posted, because attendants enforce the rule in the galleries.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-28'
 ---
 ## Mongolia's whole timeline, one floor at a time
 
@@ -104,7 +104,7 @@ Ulaanbaatar has no metro, and traffic around the square locks up at rush hour. W
 A few habits make the visit smoother here.
 
 - **Ask about photography first.** Mongolian museums often charge separately for a camera permit. Check at the ticket desk before you raise your phone, because gallery attendants do enforce it.
-- **Check the posted prices at the desk.** Admission and permit rates are listed there. Cards are common in central Ulaanbaatar, but carrying some tögrög in case the card machine is down.
+- **Check the posted prices at the desk.** Admission and permit rates are listed there. Cards are common in central Ulaanbaatar, but carry some tögrög in case the card machine is down.
 - **Dress in layers.** The galleries are heated, and a full winter coat gets heavy over two hours of stairs.
 - **Read the labels selectively.** Many displays have English captions, but they vary in detail. A Mongolian history primer read beforehand adds a lot to the Xiongnu and empire rooms.
 

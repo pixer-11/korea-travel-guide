@@ -1,6 +1,6 @@
 ---
-title: 'Guangzhou TV Tower: Travel Guide (4.6★)'
-description: The Guangzhou TV Tower (nicknamed "Canton Tower" and known locally for its hourglass silhouette) sits on the south bank of the Pearl River in Haizhu, facing Yuexiu District across the water. 4.6★ (123 reviews). What visitors say, hours, and tips.
+title: 'Canton Tower: Guangzhou Travel Guide (4.7★)'
+description: Canton Tower (广州塔) stands on the south bank of the Pearl River with an open-air deck at 488 metres. How to time the climb and the lights. 4.7★ (876 reviews).
 country: China
 region: Guangzhou
 category: attraction
@@ -17,79 +17,79 @@ heroImage:
     'y': 45
 gallery: []
 place:
-  id: ChIJ08Lta8L4AjQR49bC33EUqoI
-  name: Guangzhou TV Tower
-  address: 'Yuexiu District, Guangzhou, China, 510030'
-  rating: 4.6
-  userRatingsTotal: 123
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=9415360450289391331&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  id: ChIJE_JfjHH_AjQRDzxsbbRCH4g
+  name: Canton Tower
+  address: 222 Yuejiang West Road, Haizhu District, Guangzhou, Guangdong, China
+  rating: 4.7
+  userRatingsTotal: 876
+  googleMapsUrl: https://maps.google.com/?cid=9808631856133585935
   businessStatus: OPERATIONAL
-  lat: 23.129163000000002
-  lng: 113.26443499999999
+  lat: 23.10649
+  lng: 113.32449
+  phone: +86 20 8933 8222
+  openingHours:
+    - 'Monday: 9:30 AM – 10:30 PM'
+    - 'Tuesday: 9:30 AM – 10:30 PM'
+    - 'Wednesday: 9:30 AM – 10:30 PM'
+    - 'Thursday: 9:30 AM – 10:30 PM'
+    - 'Friday: 9:30 AM – 10:30 PM'
+    - 'Saturday: 9:30 AM – 10:30 PM'
+    - 'Sunday: 9:30 AM – 10:30 PM'
+  hoursSource: https://www.csair.com/h5/cn/tourism_strategy/guonei_lvyougonglve/Guangzhou2/1c2b8imtad3t1.shtml
+  addressSource: https://www.csair.com/h5/cn/tourism_strategy/guonei_lvyougonglve/Guangzhou2/1c2b8imtad3t1.shtml
 tags:
   - guangzhou
   - viewpoint
-quickAnswer: The Guangzhou TV Tower (nicknamed "Canton Tower" and known locally for its hourglass silhouette) sits on the south bank of the Pearl River in Haizhu, facing Yuexiu District across the water. Go for sunset into blue hour so you catch the skyline lit up and the tower's own light show. It's still under the radar compared with Shanghai or Shenzhen's towers, so you rarely fight real crowds even on weekends.
+quickAnswer: Canton Tower (广州塔) stands on the south bank of the Pearl River in Haizhu District, 604 metres tall with its antenna, and visitors can go up to an open-air platform at 488 metres. It's open daily from 9:30am to 10:30pm, with last entry at 10pm. Take Metro Line 3 or the APM line to Canton Tower station. Go up about an hour before sunset, so you see the city by day and then lit. Allow two hours, more if you want the rides on the roof.
 faq:
-  - q: How do I get to the Guangzhou TV Tower by metro?
-    a: Take Metro Line 3 or Line APM to Canton Tower Station — it exits directly onto the tower's plaza.
-  - q: How long should I spend there?
-    a: Plan for about two hours to go up, explore the observation decks, and enjoy the view; longer if you want both daylight and night lighting.
-  - q: What's the best time of day to visit?
-    a: Late afternoon into sunset and early evening, so you see the city in daylight and then watch the skyline and tower light up after dark.
-  - q: Is it crowded?
-    a: It's still relatively under the radar compared to other major towers in China, so lines are generally manageable even on weekends. Weekday evenings are calmest.
-  - q: What else is nearby?
-    a: Pearl River evening cruise piers are a short walk from the tower's base, and Yuexiu District's older streets sit just across the river.
+  - q: How do I get to Canton Tower?
+    a: Take Metro Line 3 or the APM line to Canton Tower station (广州塔站), which comes out beside the tower.
+  - q: What are the opening hours?
+    a: 9:30am to 10:30pm every day, with last entry at 10pm. The rides on the roof start later, at 10am. On Mondays they start in the afternoon.
+  - q: How high can you go?
+    a: The highest point for visitors is the open-air platform at 488 metres. The enclosed observation halls are a little lower, at more than 400 metres. Tickets differ in how high they take you, so check which levels are included before you pay.
+  - q: Is it worth going up in bad weather?
+    a: Not in low cloud or heavy haze, when the top disappears. Look at the tower from the ground first, because if you can't see its crown, you won't see much from up there either.
+  - q: Where is the best view of the tower itself?
+    a: From the north bank. Huacheng Square and the riverfront by Haixinsha face it straight across the water, two stops away on the APM line.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-04'
+updatedDate: '2026-12-28'
 ---
 
-## Why the Canton Tower is worth your time
+## A tower with a waist
 
-You spot it long before you arrive. The twisted steel lattice narrows in the middle like a woman's waist, then flares out again near the top, a shape that gave it the nickname "Slender Waist."
+Guangzhou calls it Xiaomanyao, "slim waist". The steel lattice twists as it rises and is narrowest a little above the middle. It opened in 2010, just before the Asian Games, and was for a short time the tallest tower in the world, until Tokyo Skytree passed it.
 
-At 600 metres it was, for a time, the tallest tower of its kind in the world. Today it's still one of the tallest structures anywhere with a public observation deck.
-
-What makes it worth the trip isn't just height. It's the way the Pearl River bends beneath it, with the older, denser blocks of Yuexiu District on the far bank and newer Zhujiang New Town glass towers rising to the west.
+It stands in Haizhu District on the south bank. Across the river are Haixinsha island and the towers of Zhujiang New Town, the view you get from the north side of the decks.
 
 ## Getting there
 
-The tower has its own metro stop: Canton Tower Station, served by Line 3 and Line APM. Exit directly toward the tower. You can't miss the base of it from the platform.
+Canton Tower station is the end of the APM line and a stop on Metro Line 3. For a taxi, the address is 222 Yuejiang West Road (阅江西路222号). Some map apps still show an old pin in Yuexiu, on the other side of the river, so check that yours is in Haizhu.
 
-If you're staying near Yuexiu District or the old town, the ride is short and direct on Line 3. Taxis and ride-hailing apps also drop off right at the entrance plaza, though weekend traffic near the riverside can slow things down.
+## Choosing a ticket
 
-Many visitors combine the tower with a Pearl River evening cruise, since boat piers sit a short walk from the base.
+There are several tickets, and the difference is mostly how high they go:
 
-## What to do once inside
+- **The indoor halls**, White Cloud and Starry Sky, more than 400 metres up, with windows all round
+- **The 488-metre platform**, outdoors, where you feel the wind
+- **The Ferris wheel**, which isn't a wheel in the usual sense: 16 clear cabins travel along a sloping rail around the edge of the roof
+- **Sky Drop**, a free-fall ride on the mast, sitting or standing
 
-The main draw is the observation decks, stacked at different heights with glass floors and outdoor sky walks on the upper levels. Some sections aren't for anyone uneasy with heights. The glass floor panels have a way of reminding you exactly how far up you are.
+The Ferris wheel was marked as out of service in December 2026. Check that it's running before you pay for a package that includes it.
 
-- Main indoor observation deck: panoramic city and river views
-- Outdoor "Sky Drop" and bubble tram sections (seasonal/weather-dependent)
-- 4D cinema and light-and-sound elements inside the base
-- Ferris wheel at the tower's summit, reportedly the highest of its kind
+## Timing the visit
 
-Give yourself around two hours to ride up, walk the deck, and take in the view without rushing. Longer if you want to catch both daylight and the night lighting.
+Be at the entrance about an hour before sunset. The sun goes down between about 5:40pm in early December and 7:15pm in early July. After dark the tower's own lights run through their colours, and those look better from the ground than from inside.
 
-## When to go
+Evenings are the busiest time, above all at weekends and on public holidays. Buying a ticket ahead saves one of the queues. If you only want the view and not the lights, come on a weekday morning.
 
-Late afternoon into early evening is the sweet spot. You get the city in daylight, then watch it flip into a grid of lights as the sun drops, followed by the tower's own LED display lighting up the structure itself.
+## Before you go up
 
-Since this attraction still flies under the radar compared to bigger-name towers elsewhere in China, you can often get a sunset slot without the crush of visitors you'd find at more famous observation towers in Shanghai or Tokyo.
+- Food, drinks and lighters aren't allowed inside the tower
+- Bags can be left in the luggage storage of the west ticket hall
+- The outdoor platform can close in strong wind, rain and thunderstorms, which are common on summer afternoons
 
-Clear, dry evenings give the best visibility across the river, Guangzhou's humidity can haze out long-distance views on muggier days, so check the forecast if photos matter to you.
+## Seeing it from the ground
 
-## How to visit like a local
-
-Book your ticket online ahead of time rather than queuing at the counter, it saves time and is how most visitors, local and otherwise, handle it now.
-
-Payment inside is almost entirely digital: WeChat Pay and Alipay dominate, so have one set up if you can, though cash and card are usually still accepted at ticket windows.
-
-The mistake first-timers make is showing up at midday under a flat, bright sun and missing the lighting transition entirely. Aim to be on the deck at least 30 minutes before sunset.
-
-There's no tipping expected anywhere in the tower, standard practice across attractions in mainland China. Dress for temperature swings too: the open-air sky walk sections can be breezy even on a warm Guangzhou evening, and air conditioning indoors runs cold in summer.
-
-If you want a quieter visit, weekday evenings tend to be calmer than weekend nights, when local families and couples turn up in bigger numbers for the light show.
+The lights are free. Walk along the river below the tower, or take the APM line two stops to the Opera House station and look back from Huacheng Square. Boats on the Pearl River night cruise pass right in front of it.

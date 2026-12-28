@@ -94,14 +94,14 @@ faq:
       easy combined half-day loop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-10'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
 
 This is the largest Confucius temple in Taiwan, and the scale shows the moment you pass through the outer wall. Wide stone courtyards open onto red-columned halls roofed in glazed yellow tile, styled after the great Confucian temple in Qufu, China. It's a place built for quiet contemplation rather than spectacle, and that's exactly its appeal.
 
-Unlike Taiwan's incense-heavy folk temples, there's no burning incense here, Confucian ritual keeps things spare. The air smells faintly of lake water and cut grass rather than smoke, and the courtyards feel almost empty of clutter, just red pillars, dark wood beams, and sky.
+Unlike Taiwan's incense-heavy folk temples, there's no burning incense here; Confucian ritual keeps things spare. The air smells faintly of lake water and cut grass rather than smoke, and the courtyards feel almost empty of clutter, just red pillars, dark wood beams, and sky.
 
 ## Getting there
 

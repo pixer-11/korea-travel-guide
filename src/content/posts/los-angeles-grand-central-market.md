@@ -73,7 +73,7 @@ faq:
   - q: Is it good value?
     a: Yes, it's a budget-friendly food hall overall, with most dishes priced like casual street food rather than a sit-down restaurant.
 aiGenerated: true
-updatedDate: '2026-12-14'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
@@ -108,7 +108,7 @@ The market opens at 8am and stays open until 9pm every day of the week, which gi
 
 Weekends get busy fast, with the heaviest crowds between 11am and 7pm. If you can, aim for right at 8am, or wait until after 7pm when the crush thins out and the vendors are winding down but still serving.
 
-Weekday mornings before 11am are the calmest stretch overall, on both weekdays and weekends alike. That's your best shot at grabbing a seat without circling the room first.
+Weekday mornings before 11am are the calmest stretch overall. That's your best shot at grabbing a seat without circling the room first.
 
 ## How to visit like a local
 

@@ -98,7 +98,7 @@ faq:
       the trail's end.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-22'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
@@ -135,7 +135,7 @@ Midday heat is a real factor too. There's almost no shade along most of the trai
 
 ## How to visit like a local
 
-Aim for that 7–8am weekday slot if you can swing it. It's the one stretch when the ridge feels open and quiet rather than shoulder-to-shoulper with fellow walkers. Wear proper shoes; the paving gets uneven and slightly slick after rain.
+Aim for that 7–8am weekday slot if you can swing it. It's the one stretch when the ridge feels open and quiet rather than shoulder to shoulder with fellow walkers. Wear proper shoes; the paving gets uneven and slightly slick after rain.
 
 There's no entry fee and no ticket booth, so there's nothing to pay at the start beyond whatever you spend at the warungs or Karsa Kafe along the way, cash is still the norm at these small stalls. Don't expect much shade or many toilets en route, so go before or after eating rather than mid-walk.
 

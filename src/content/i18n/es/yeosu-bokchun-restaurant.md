@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: yeosu-bokchun-restaurant
-srcHash: '2084c06c4a37'
+srcHash: 'd58a9d3ba604'
 title: 'Restaurante Bokchun: dónde comer en Yeosu'
 description: En el casco antiguo de Yeosu, en la zona de Gyodong, el Restaurante Bokchun lleva años sirviendo una contundente cocina casera al estilo de Jeolla del Sur (Jeollanam-do). Su fama se debe sobre todo a sus guisos de pescado y a sus abundantes surtidos de banchan.
 quickAnswer: 'En el casco antiguo de Yeosu, en la zona de Gyodong, el Restaurante Bokchun lleva años sirviendo una contundente cocina casera al estilo de Jeolla del Sur (Jeollanam-do). Su fama se debe sobre todo a sus guisos de pescado y a sus abundantes surtidos de banchan. Tiene una puntuación de 4.2 sobre 941 reseñas y precios moderados. Conviene ir a almorzar un día laborable: así se evita la aglomeración de la cena y los banchan se sirven en su punto más fresco. Calcule entre 45 y 60 minutos y aproveche para pasear después por las calles de mercado cercanas de Jongpo o de Gyodong.'
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo se llega al Restaurante Bokchun sin coche?
     a: Lo más práctico es tomar un taxi desde la estación Yeosu Expo (Yeosu Expo Station) o desde el centro de Yeosu hasta el barrio de Gyo-dong. Desde las principales terminales de tren y autobús, el trayecto es corto y económico (unos 10–15 minutos). También hay líneas de autobús urbano que llegan al casco antiguo, pero el taxi resulta más sencillo si no sabe leer los rótulos de los autobuses en coreano.
   - q: ¿Cuánto cuesta una comida?
-    a: Sus precios son moderados (aproximadamente un «2» sobre 4 en las escalas de precios habituales), lo normal en un restaurante coreano de marisco y cocina casera. Lo habitual son menús o platos para compartir con precio por persona, no una carta de platos sueltos cara. Aun así, como los precios pueden variar, conviene confirmarlos al llegar.
+    a: Sus precios son moderados, lo normal en un restaurante coreano de marisco y cocina casera. Lo habitual son menús o platos para compartir con precio por persona, no una carta de platos sueltos cara. Aun así, como los precios pueden variar, conviene confirmarlos al llegar.
   - q: ¿Cuál es el mejor momento para ir sin tener que esperar?
     a: La franja más tranquila es el almuerzo de los días laborables. Las cenas y los fines de semana suelen ser los momentos de mayor afluencia, sobre todo durante la temporada turística de verano en Yeosu y en las fechas del festival de fuegos artificiales.
   - q: ¿Cuánto tiempo hay que reservar para la comida?
@@ -36,7 +36,7 @@ Gyodong es un barrio histórico, residencial y de mercados. Sus calles son estre
 
 La comida suele girar en torno a un plato principal de pescado o marisco. Lo habitual es un guiso, al estilo del jjigae o del maeuntang, preparado con el producto fresco del día. Lo acompaña un amplio despliegue de los banchan propios de la región: verduras aliñadas, encurtidos, preparaciones de marisco seco y fresco, y arroz. Los restaurantes de Jeolla del Sur son célebres en todo el país por su generosidad con las guarniciones.
 
-A juzgar por la reputación de Bokchun y por su nivel de precios, que es moderado (un «2» en la escala habitual del 1 al 4), cabe esperar una mesa repleta y una experiencia casera, más que una carta de platos sueltos.
+A juzgar por la reputación de Bokchun y por su nivel de precios, que es moderado, cabe esperar una mesa repleta y una experiencia casera, más que una carta de platos sueltos.
 
 Como las raciones y los banchan suelen estar pensados para compartir, el local es más adecuado para dos o más comensales que para un bocado rápido en solitario.
 

@@ -1,15 +1,15 @@
 ---
 lang: zh
 slug: fujairah-al-meshwar-restaurant
-srcHash: 'd784e835ce6e'
+srcHash: '0e556d60d4e3'
 title: Al Meshwar餐厅：在富查伊拉吃什么、去哪吃
 description: Al Meshwar是一家生意兴隆、朴实无华的黎巴嫩烤肉餐厅，位于富查伊拉市（Fujairah City）Hamad Bin Abdulla Road上，紧邻富查伊拉城市中心购物中心（Fujairah City Centre mall）——是品尝混合烤肉、沙威玛和开胃小菜的实惠之选。
-quickAnswer: Al Meshwar是一家生意兴隆、朴实无华的黎巴嫩烤肉餐厅，位于富查伊拉市（Fujairah City）Hamad Bin Abdulla Road上，紧邻富查伊拉城市中心购物中心（Fujairah City Centre mall）——无论是混合烤肉、沙威玛还是开胃小菜（mezze），价格都很实惠（价格等级为4级中的2级，评分4.1，评论数超过3600条）。建议选在午餐或晚餐早段前往，以避开晚间高峰人潮，点烤肉和新鲜的开胃小菜。这正是这家店人气长盛不衰的原因。
+quickAnswer: Al Meshwar是一家生意兴隆、朴实无华的黎巴嫩烤肉餐厅，位于富查伊拉市（Fujairah City）Hamad Bin Abdulla Road上，紧邻富查伊拉城市中心购物中心（Fujairah City Centre mall）——无论是混合烤肉、沙威玛还是开胃小菜（mezze），价格都很实惠（评分4.1，评论数超过3600条）。建议选在午餐或晚餐早段前往，以避开晚间高峰人潮，点烤肉和新鲜的开胃小菜。这正是这家店人气长盛不衰的原因。
 faq:
   - q: 没有车怎么去Al Meshwar餐厅？
     a: 建议乘坐出租车或使用打车软件，因为富查伊拉没有地铁或电车系统。餐厅位于Hamad Bin Abdulla Road上，紧邻富查伊拉城市中心购物中心（Fujairah City Centre mall），对司机来说是一个很容易识别的上下车地点。
   - q: 在Al Meshwar用餐大概要花多少钱？
-    a: 这里的价格处于中等水平（4级中的2级）——属于休闲实惠型，而非高端餐饮。具体价格会有所变动，建议到店或通过外卖App查看菜单后再点餐。
+    a: 这里的价格处于中等水平——属于休闲实惠型，而非高端餐饮。具体价格会有所变动，建议到店或通过外卖App查看菜单后再点餐。
   - q: 什么时间段来可以避开人群？
     a: 建议下午1点到3点左右的午餐时段，或晚上7点前的傍晚时段前往。晚上8点以后，尤其是周四和周五晚上，餐厅会迎来最热闹的家庭和聚会人潮。
   - q: 在这里用餐大概需要多长时间？

@@ -54,12 +54,12 @@ faq:
     a: October to March has the most comfortable weather. Around Dussehra (September–October), the town hosts the month-long Ramnagar Ramlila, which is the year's biggest event here.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-28'
 ---
 
 ## Across the river from the ghats
 
-Every ghat in Varanasi faces east, so what they look at is the far bank. Ramnagar Fort is the big pale building on that bank, upstream of Assi Ghat. It is built from cream-red Chunar sandstone, with courtyards, carved balconies and walls that go straight down to the water.
+Every ghat in Varanasi faces east, so what they look at is the far bank. Ramnagar Fort is the big pale building on that bank, upstream of Assi Ghat. It is built from cream-coloured Chunar sandstone, with courtyards, carved balconies and walls that go straight down to the water.
 
 Raja Balwant Singh built it around 1750. It is still the ancestral home of the Kashi Naresh, the hereditary Maharaja of Benares, so part of the fort is a private residence. Visitors see the museum wing, the courtyards and the riverside terrace.
 

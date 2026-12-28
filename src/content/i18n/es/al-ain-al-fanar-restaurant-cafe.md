@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: al-ain-al-fanar-restaurant-cafe
-srcHash: '581082531b10'
+srcHash: 'd32452528e00'
 title: 'Al Fanar Restaurant & Cafe: dónde comer en Al Ain'
 description: Al Fanar Restaurant & Cafe, en Souq Al Zafarana (Al Jimi, Al Ain), es un restaurante emiratí/del Golfo de larga trayectoria, conocido por su machboos, harees y carnes cocinadas a fuego lento, respaldado por una inusual calificación de 4.8 estrellas basada en más de 8,000 reseñas.
 quickAnswer: Al Fanar Restaurant & Cafe, en Souq Al Zafarana (Al Jimi, Al Ain), es un restaurante emiratí/del Golfo de larga trayectoria, conocido por su machboos, harees y carnes cocinadas a fuego lento, respaldado por una inusual calificación de 4.8 estrellas basada en más de 8,000 reseñas. Es de precio medio, informal y muy popular entre los locales, así que conviene ir a almorzar en horario tranquilo (alrededor de la 1–1:30 p.m.) o cenar antes de las 8 p.m. para evitar la espera. Calcula entre 45 y 75 minutos para una comida completa sentado a la mesa.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo llego a Al Fanar Restaurant & Cafe sin coche?
     a: Toma un taxi o un servicio de transporte tipo Uber directamente hasta Souq Al Zafarana, en Al Jimi, junto al Al Khabisi Wedding Hall; Al Ain no tiene metro, así que el transporte por carretera es la forma habitual de llegar.
   - q: ¿Cuánto cuesta una comida?
-    a: Es un restaurante de precio medio (nivel de precio 2 de 4), así que puedes esperar precios moderados por porciones generosas y pensadas para compartir, en lugar de costos de alta cocina; confirma los precios actuales del menú en el propio local, ya que pueden variar.
+    a: Es un restaurante de precio medio, así que puedes esperar precios moderados por porciones generosas y pensadas para compartir, en lugar de costos de alta cocina; confirma los precios actuales del menú en el propio local, ya que pueden variar.
   - q: ¿Cuál es el mejor momento para visitarlo y evitar las multitudes?
     a: Procura ir a almorzar temprano, hacia las 12:30–1 p.m. un día entre semana, o a cenar antes de las 8 p.m. Los fines de semana, las horas de mayor afluencia son de 1 a 3 p.m. y después de las 8 p.m.
   - q: ¿Cuánto tiempo debo planear para comer aquí?

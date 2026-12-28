@@ -48,6 +48,22 @@ export function modelRemark(text) {
   return (lines.find(isModelRemark) ?? '').trim();
 }
 
+// The keys of our own data, in a sentence a traveller reads. "With localSignals
+// pointing to a quieter spot" stood in the Turtle Rock guide, "(priceLevel 1)" in
+// two restaurant guides in four languages, until 2026-12-28: the writer is handed
+// its facts as JSON and now and then quotes a key instead of saying what it means.
+// Only keys nobody would type by hand; "rating", "phone" and "website" are words.
+// The value of one key goes with them: "mid-range (price level 2 of 4)" stood in
+// 33 restaurant guides, a rung on a scale the reader has never been shown.
+export const FIELD_NAMES = '\\b(?:localSignals?|crowdData|editorialSummary|leadPhoto|priceLevel|openingHours|userRatingsTotal|businessStatus|googleMapsUrl|gettingThere|entryRules|eventOffers|ticketUrl|(?:weekday|weekend)(?:Quiet|Busy)|price[- ](?:level|tier)[- ](?:of )?~?[1-4])\\b';
+const FIELD = new RegExp(FIELD_NAMES);
+
+/** The key of ours that a text quotes, or ''. */
+export const fieldNameIn = (text) => String(text ?? '').match(FIELD)?.[0] ?? '';
+
+/** The same question for the fields a page prints: title, description, quick answer, FAQ. */
+export const fieldNameShown = (d) => fieldNameIn([d?.title, d?.description, d?.quickAnswer, ...(d?.faq ?? []).flatMap((f) => [f?.q, f?.a])].filter(Boolean).join('\n'));
+
 /** The same text without a remark in front of it. Anything else is left as it is. */
 export function dropOpeningRemark(text) {
   const s = String(text ?? '');

@@ -1,10 +1,10 @@
 ---
 lang: zh
 slug: bandung-hummingbird-eatery-space
-srcHash: 'd76443f86226'
+srcHash: 'df9453c908b4'
 title: Hummingbird Eatery & Space：万隆觅食好去处
 description: Hummingbird Eatery & Space位于万隆Citarum区的Jl. Progo，是一家绿意环绕、设有多处露台座位的全天候咖啡馆。印尼经典菜、西式主菜、可丽饼和鲜榨果汁都能在这里吃到。
-quickAnswer: Hummingbird Eatery & Space位于万隆Citarum区的Jl. Progo，是一家绿意环绕、设有多处露台座位的全天候咖啡馆。印尼经典菜、西式主菜、可丽饼和鲜榨果汁都能在这里吃到。超过13,000条评价给出了4.8的评分，可见人气实打实。周末人多拥挤，建议挑工作日上午或下午三四点前后前往。在万隆，这里的消费属于中档水平（价格等级2）。
+quickAnswer: Hummingbird Eatery & Space位于万隆Citarum区的Jl. Progo，是一家绿意环绕、设有多处露台座位的全天候咖啡馆。印尼经典菜、西式主菜、可丽饼和鲜榨果汁都能在这里吃到。超过13,000条评价给出了4.8的评分，可见人气实打实。周末人多拥挤，建议挑工作日上午或下午三四点前后前往。在万隆，这里的消费属于中档水平。
 faq:
   - q: 不开车怎么去Hummingbird Eatery & Space？
     a: Citarum/Progo一带不通火车或地铁，建议用印尼主要的两款网约车软件Grab或Gojek叫车。从万隆站出发通常需要10–15分钟，从Dago出发则需要5–10分钟。

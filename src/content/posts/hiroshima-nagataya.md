@@ -65,13 +65,13 @@ faq:
   - q: Does Nagataya have vegan or vegetarian options?
     a: Yes, it's known for offering a vegan/vegetarian version of okonomiyaki, typically swapping out the pork and adjusting the sauce. Confirm specifics with staff when ordering.
   - q: How much does a meal cost?
-    a: It falls in the moderate price range (price level 2 out of 4), roughly comparable to a casual sit-down lunch in central Hiroshima. Confirm current menu prices on-site since they can change.
+    a: It falls in the moderate price range, roughly comparable to a casual sit-down lunch in central Hiroshima. Confirm current menu prices on-site since they can change.
   - q: How long should I plan to spend there?
     a: Budget 45 minutes to an hour for a counter meal, plus potential wait time during lunch or dinner peak hours given its popularity.
   - q: What else is nearby?
     a: The Peace Memorial Park and A-Bomb Dome are about a 10-minute walk away, and the Hondori shopping arcade is close by, making it easy to combine with sightseeing.
 aiGenerated: true
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-28'
 ---
 
 ## Why Nagataya

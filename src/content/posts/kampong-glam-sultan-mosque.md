@@ -78,7 +78,7 @@ faq:
       five daily prayer times.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-10'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
@@ -99,7 +99,7 @@ Just beyond the mosque, Bussorah Street offers a pedestrian promenade with cafes
 
 ## When to go
 
-Weekday mornings shortly after opening tend to be calmest, before tour groups and weekend crowds arrive. Fridays are the busiest day of the week by far, since Friday (Jumu'ah) prayers draw large congregations at midday, non-Muslim sightseeing is best avoided for an hour or two around noon on Fridays. During Ramadan, the mosque and surrounding streets take on a different, livelier character in the evenings as the fasting month's night bazaars fill nearby Kampong Glam, though daytime visiting hours may be more restricted. Late afternoon light also flatters the domes for photography, roughly an hour or two before sunset.
+Weekday mornings shortly after opening tend to be calmest, before tour groups and weekend crowds arrive. Fridays are the busiest day of the week by far, since Friday (Jumu'ah) prayers draw large congregations at midday. Non-Muslim sightseeing is best avoided for an hour or two around noon that day. During Ramadan, the mosque and surrounding streets take on a different, livelier character in the evenings as the fasting month's night bazaars fill nearby Kampong Glam, though daytime visiting hours may be more restricted. Late afternoon light also flatters the domes for photography, roughly an hour or two before sunset.
 
 ## How to visit like a local
 

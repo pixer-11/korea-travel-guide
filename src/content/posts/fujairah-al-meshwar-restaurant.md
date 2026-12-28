@@ -1,10 +1,6 @@
 ---
 title: 'Al Meshwar Restaurant: Where to Eat in Fujairah'
-description: >-
-  Al Meshwar is a busy, no-frills Lebanese grill restaurant on Hamad Bin Abdulla
-  Road in Fujairah City, near Fujairah City Centre mall — a solid choice for
-  mixed grills, shawarma, and mezze at moderate prices (price level 2 of 4, 4.1
-  rating from over 3,600 reviews).
+description: Al Meshwar is a busy, no-frills Lebanese grill restaurant on Hamad Bin Abdulla Road in Fujairah City, near Fujairah City Centre mall — a solid choice for mixed grills, shawarma, and mezze at moderate prices (4.1 rating from over 3,600 reviews).
 country: United Arab Emirates
 region: Fujairah
 category: restaurant
@@ -75,39 +71,18 @@ place:
 tags:
   - fujairah
   - street food
-quickAnswer: >-
-  Al Meshwar is a busy, no-frills Lebanese grill restaurant on Hamad Bin Abdulla
-  Road in Fujairah City, near Fujairah City Centre mall — a solid choice for
-  mixed grills, shawarma, and mezze at moderate prices (price level 2 of 4, 4.1
-  rating from over 3,600 reviews). Go for lunch or an early dinner to avoid the
-  peak evening crowd, and stick to the grilled meats and fresh mezze, which is
-  what keeps this place consistently full.
+quickAnswer: Al Meshwar is a busy, no-frills Lebanese grill restaurant on Hamad Bin Abdulla Road in Fujairah City, near Fujairah City Centre mall — a solid choice for mixed grills, shawarma, and mezze at moderate prices (4.1 rating from over 3,600 reviews). Go for lunch or an early dinner to avoid the peak evening crowd, and stick to the grilled meats and fresh mezze, which is what keeps this place consistently full.
 faq:
   - q: How do I get to Al Meshwar Restaurant without a car?
-    a: >-
-      Use a taxi or ride-hailing app, since Fujairah has no metro or tram
-      system. It's located on Hamad Bin Abdulla Road right by Fujairah City
-      Centre mall, making it a straightforward pickup/drop-off point for
-      drivers.
+    a: Use a taxi or ride-hailing app, since Fujairah has no metro or tram system. It's located on Hamad Bin Abdulla Road right by Fujairah City Centre mall, making it a straightforward pickup/drop-off point for drivers.
   - q: How much does a meal cost at Al Meshwar?
-    a: >-
-      It sits at a moderate price level (2 out of 4) — casual and affordable
-      rather than fine dining. Exact prices vary, so check the menu on-site or
-      via a delivery app before ordering.
+    a: It sits at a moderate price level — casual and affordable rather than fine dining. Exact prices vary, so check the menu on-site or via a delivery app before ordering.
   - q: What's the best time to visit to avoid crowds?
-    a: >-
-      Aim for lunch around 1–3pm or early evening before 7pm. After 8pm,
-      especially on Thursday and Friday nights, the restaurant gets busiest with
-      families and groups.
+    a: Aim for lunch around 1–3pm or early evening before 7pm. After 8pm, especially on Thursday and Friday nights, the restaurant gets busiest with families and groups.
   - q: How long should I plan to spend here?
-    a: >-
-      A typical meal with mezze and a grill platter takes about 45 minutes to an
-      hour, though it can run faster if you're getting shawarma to go.
+    a: A typical meal with mezze and a grill platter takes about 45 minutes to an hour, though it can run faster if you're getting shawarma to go.
   - q: What else can I see near the restaurant?
-    a: >-
-      Fujairah City Centre mall is right nearby, and Fujairah Fort, Fujairah
-      Museum, Al Bidyah Mosque, and the Fujairah Corniche are all easy to
-      combine with a meal here.
+    a: Fujairah City Centre mall is right nearby, and Fujairah Fort, Fujairah Museum, Al Bidyah Mosque, and the Fujairah Corniche are all easy to combine with a meal here.
 aiGenerated: true
 updatedDate: '2026-12-28'
 ---

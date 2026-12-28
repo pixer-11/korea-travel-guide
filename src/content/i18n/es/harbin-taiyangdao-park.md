@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: harbin-taiyangdao-park
-srcHash: '1812aa22ccf9'
+srcHash: '9bfbf5b38380'
 title: 'Parque Taiyangdao: guía de viaje de Harbin'
 description: El parque Taiyangdao, más conocido como isla del Sol (太阳岛), se encuentra en la orilla norte del río Songhua, en el distrito de Songbei de Harbin, frente a la calle Central.
 quickAnswer: El parque Taiyangdao, más conocido como isla del Sol (太阳岛), se encuentra en la orilla norte del río Songhua, en el distrito de Songbei de Harbin, justo enfrente de la calle Central. Si le interesa la exposición de esculturas de nieve, la época ideal es enero o febrero; si prefiere el césped verde y las vistas al río, vaya entre junio y septiembre. Reserve medio día para la visita y consulte el horario oficial antes de ir, ya que varía según la temporada.
@@ -15,7 +15,7 @@ faq:
   - q: ¿La exposición de esculturas de nieve de la isla del Sol es lo mismo que el Mundo de Hielo y Nieve?
     a: No. Son recintos distintos, aunque ambos están en el distrito de Songbei, y cada uno tiene su propia entrada. En la isla del Sol se exhiben esculturas talladas en nieve, que se aprecian mejor de día, mientras que el Mundo de Hielo y Nieve presenta construcciones de hielo iluminadas que lucen más al caer la noche. Por eso, muchos visitantes recorren ambos el mismo día.
   - q: ¿Cuál es el horario de apertura?
-    a: Varía entre la temporada de verano y la de invierno, así como durante la exposición de nieve. Consulte la web oficial o una aplicación de reservas china antes de ir. Los precios de las entradas figuran en la taquilla y en las páginas oficiales de reserva.
+    a: Varía según la temporada. La 39.ª exposición de esculturas de nieve se inauguró el 27 de diciembre de 2026 y abre de 9:00 a 17:00, con última entrada a las 16:30. Para el horario de verano, consulte la web oficial o una aplicación de reservas china. Los precios de las entradas figuran en la taquilla y en las páginas oficiales de reserva.
 ---
 
 ## Una isla que nació de una canción
@@ -49,7 +49,7 @@ Entre las zonas principales circulan carritos eléctricos turísticos. Merece la
 
 ## Esculturas de nieve en la isla del Sol
 
-En invierno, el parque se transforma en una galería al aire libre. La Exposición Internacional de Arte de Esculturas de Nieve de la Isla del Sol de Harbin llena las praderas de nieve tallada, normalmente desde finales de año hasta febrero. Algunas obras superan en altura a una casa; otras son relieves finos y minuciosos, realizados por los equipos de escultores que compiten en el certamen.
+En invierno, el parque se transforma en una galería al aire libre. La Exposición Internacional de Arte de Esculturas de Nieve de la Isla del Sol de Harbin llena las praderas de nieve tallada, normalmente desde finales de año hasta febrero. Algunas obras superan en altura a una casa; otras son relieves finos y minuciosos, realizados por los equipos de escultores que compiten en el certamen. La 39.ª edición se inauguró el 27 de diciembre de 2026 y abre de 9:00 a 17:00, con última entrada a las 16:30. La parada de metro más cercana es Sun Island, en la línea 2, salida 3.
 
 Mientras que el Mundo de Hielo y Nieve se basa en hielo iluminado y torres de colores, la isla del Sol apuesta sobre todo por la nieve blanca compactada y la forma escultórica, que se aprecia mejor a la luz del día. El sol bajo del invierno proyecta largas sombras sobre las tallas y hace que los detalles resalten con mayor nitidez.
 

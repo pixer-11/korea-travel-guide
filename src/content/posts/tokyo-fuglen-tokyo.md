@@ -66,41 +66,20 @@ place:
 tags:
   - tokyo
   - trendy cafe
-quickAnswer: >-
-  Fuglen Tokyo is a Norwegian-import café-bar in the Tomigaya area of Shibuya,
-  near Yoyogi Park, known for third-wave coffee and Nordic pastries by day and
-  inventive cocktails by night. Go on a weekday morning for coffee and cinnamon
-  buns without a wait, or after 8pm for the bar menu in a cozy, vintage
-  1960s-Scandinavian-furnished room. It's about a 10-12 minute walk from
-  Yoyogi-Hachiman or Yoyogi-Koen stations, cash and card both accepted,
-  moderately priced (price level 2).
+quickAnswer: Fuglen Tokyo is a Norwegian-import café-bar in the Tomigaya area of Shibuya, near Yoyogi Park, known for third-wave coffee and Nordic pastries by day and inventive cocktails by night. Go on a weekday morning for coffee and cinnamon buns without a wait, or after 8pm for the bar menu in a cozy, vintage 1960s-Scandinavian-furnished room. It's about a 10-12 minute walk from Yoyogi-Hachiman or Yoyogi-Koen stations, cash and card both accepted, moderately priced.
 faq:
   - q: How do I get to Fuglen Tokyo by train?
-    a: >-
-      Walk about 10-12 minutes from Yoyogi-Hachiman Station (Odakyu Line) or
-      Yoyogi-Koen Station (Chiyoda Line). It's also a 15-20 minute walk from
-      Shibuya Station via Yoyogi Park.
+    a: Walk about 10-12 minutes from Yoyogi-Hachiman Station (Odakyu Line) or Yoyogi-Koen Station (Chiyoda Line). It's also a 15-20 minute walk from Shibuya Station via Yoyogi Park.
   - q: Is Fuglen Tokyo a café or a bar?
-    a: >-
-      Both — it operates as a specialty coffee bar with Scandinavian pastries
-      during the day and switches to a cocktail bar in the evening, usually from
-      around 8pm.
+    a: Both — it operates as a specialty coffee bar with Scandinavian pastries during the day and switches to a cocktail bar in the evening, usually from around 8pm.
   - q: How much does it cost?
-    a: >-
-      It's moderately priced for Tokyo (roughly mid-range, price level 2 out of
-      4), covering coffee, pastries, and cocktails. Exact prices fluctuate, so
-      check current pricing on-site.
+    a: It's moderately priced for Tokyo, covering coffee, pastries, and cocktails. Exact prices fluctuate, so check current pricing on-site.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Weekday mornings between 8-10am are quietest for coffee; weekends and
-      evenings, especially Thursday-Saturday nights, tend to be busiest.
+    a: Weekday mornings between 8-10am are quietest for coffee; weekends and evenings, especially Thursday-Saturday nights, tend to be busiest.
   - q: What's nearby to combine with a visit?
-    a: >-
-      Yoyogi Park is a short walk away, and the surrounding Tomigaya
-      neighborhood has quiet boutiques and design shops worth exploring before
-      or after.
+    a: Yoyogi Park is a short walk away, and the surrounding Tomigaya neighborhood has quiet boutiques and design shops worth exploring before or after.
 aiGenerated: true
-updatedDate: '2026-11-18'
+updatedDate: '2026-12-28'
 ---
 
 ## Why Fuglen Tokyo Stands Out
@@ -119,7 +98,7 @@ Because it's tucked into a residential-feeling stretch rather than directly on a
 
 Mornings lean toward the coffee side: pour-overs and espresso from Fuglen's own roastery, alongside Scandinavian baked goods, cinnamon buns (kanelboller) and cardamom buns are the standing favorites, best enjoyed with a filter coffee rather than milk-based drinks if you want to taste the roast. The pastry case sells out of popular items by mid-morning on weekends, so early risers get first pick.
 
-After dark, the space shifts into bar mode, usually from around 8pm, with a compact cocktail list that draws on Nordic ingredients like aquavit, along with classics reworked with house-made syrups and bitters. Portions and prices sit in the moderate range for Tokyo (price level 2), making it reasonable for a casual coffee stop or a slightly more considered evening drink, though exact prices shift and are worth checking on-site or on the venue's own site before visiting.
+After dark, the space shifts into bar mode, usually from around 8pm, with a compact cocktail list that draws on Nordic ingredients like aquavit, along with classics reworked with house-made syrups and bitters. Portions and prices sit in the moderate range for Tokyo, making it reasonable for a casual coffee stop or a slightly more considered evening drink, though exact prices shift and are worth checking on-site or on the venue's own site before visiting.
 
 ## When to Go
 

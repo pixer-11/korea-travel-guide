@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: kampong-glam-ayasofya-turkish-restaurant
-srcHash: 'a3c6c6cd2db9'
+srcHash: '4de93e9ae397'
 title: 'Restaurante turco Ayasofya: dónde comer en Kampong Glam'
 description: Ayasofya es un restaurante turco ubicado en 51 Bussorah St, en la calle histórica peatonal que conduce hasta la Masjid Sultan, en Kampong Glam.
-quickAnswer: Ayasofya es un restaurante turco ubicado en 51 Bussorah St, en la calle histórica peatonal que conduce hasta la Masjid Sultan, en Kampong Glam. Conviene ir pensando en un almuerzo o una cena sentados, con carnes a la parrilla (kebabs, Adana, pide turco), más que en un bocado rápido, y como tiene una calificación de 4.8 con más de 4,500 reseñas, suele haber bastante afluencia de público, así que conviene llegar justo a la apertura o a media tarde para evitar la espera. Hay que contar con un gasto moderado, de nivel medio (nivel de precio 2), y reservar entre 45 y 75 minutos para comer con calma.
+quickAnswer: Ayasofya es un restaurante turco ubicado en 51 Bussorah St, en la calle histórica peatonal que conduce hasta la Masjid Sultan, en Kampong Glam. Conviene ir pensando en un almuerzo o una cena sentados, con carnes a la parrilla (kebabs, Adana, pide turco), más que en un bocado rápido, y como tiene una calificación de 4.8 con más de 4,500 reseñas, suele haber bastante afluencia de público, así que conviene llegar justo a la apertura o a media tarde para evitar la espera. Hay que contar con un gasto moderado, de nivel medio, y reservar entre 45 y 75 minutos para comer con calma.
 faq:
   - q: ¿Cómo llego al restaurante turco Ayasofya sin auto?
     a: Toma el MRT hasta la estación Bugis (línea East-West o Downtown), sal por la Salida C o D y camina unos 8-10 minutos hacia el norte, entrando en Kampong Glam. Bussorah Street es peatonal, así que sea cual sea tu medio de transporte, terminarás el trayecto a pie.

@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: harbin-harbin-ice-and-snow-festival
-srcHash: '5dce7c56fa4f'
+srcHash: 'b65ded88aad1'
 title: 'Festival de Hielo y Nieve de Harbin: fechas, entradas y recinto (Harbin)'
 description: Las fechas de la edición de 2027 del Festival de Hielo y Nieve de Harbin son del 5 de enero al 28 de febrero. La inauguración oficial corresponde al Mundo de Hielo y Nieve de Harbin, y la isla del Sol y el parque Zhaolin completan los recintos.
-quickAnswer: Las fechas de la edición de 2027 del Festival de Hielo y Nieve de Harbin son del 5 de enero al 28 de febrero. La inauguración oficial corresponde al Mundo de Hielo y Nieve de Harbin (Harbin Ice and Snow World), y la isla del Sol (Sun Island) y el parque Zhaolin (Zhaolin Park) completan los recintos. Cada parque vende sus propias entradas y anuncia sus precios tanto en la taquilla como en sus propios canales. Lo habitual es contemplar las esculturas de nieve con luz natural y reservar la noche para el Mundo de Hielo y Nieve, cuando el hielo se ilumina.
+quickAnswer: Las fechas de la edición de 2027 del Festival de Hielo y Nieve de Harbin son del 5 de enero al 28 de febrero. La inauguración oficial corresponde al Mundo de Hielo y Nieve de Harbin (Harbin Ice and Snow World), y la isla del Sol (Sun Island) y el parque Zhaolin (Zhaolin Park) completan los recintos. El Mundo de Hielo y Nieve y la isla del Sol venden entradas por separado, y el parque Zhaolin anunció acceso gratuito a sus faroles de hielo. Lo habitual es contemplar las esculturas de nieve con luz natural y reservar la noche para el Mundo de Hielo y Nieve, cuando el hielo se ilumina.
 faq:
   - q: ¿Cuáles son las fechas del Festival de Hielo y Nieve de Harbin 2027?
     a: Las fechas de la 43.ª edición son del 5 de enero al 28 de febrero de 2027. La inauguración oficial está fijada para el 5 de enero, en el Mundo de Hielo y Nieve de Harbin.
   - q: ¿Dónde está el Mundo de Hielo y Nieve de Harbin?
-    a: Se encuentra en la orilla norte del río Songhua, en el distrito de Songbei, junto al área escénica de la isla del Sol. Desde la zona de la calle Central, la mayoría de los visitantes cruza el río en taxi o en un vehículo de DiDi.
+    a: Se encuentra en la orilla norte del río Songhua, en el distrito de Songbei, junto al área escénica de la isla del Sol. La línea 2 del metro tiene parada propia, Ice and Snow World, con tren directo desde la estación de Harbin y la calle Central. En taxi desde la calle Central son unos 8 km.
   - q: ¿Conviene ir de día o de noche?
     a: Las dos cosas, pero a parques distintos. Los detalles de las esculturas de nieve de la isla del Sol se aprecian mejor con luz natural. El Mundo de Hielo y Nieve, en cambio, se ilumina al caer la noche, que en enero llega hacia las 16:00. Muchos visitantes empiezan por la isla del Sol y por la tarde se trasladan al recinto vecino.
   - q: ¿Cuántos días hacen falta para el festival?
@@ -26,11 +26,13 @@ El frío forma parte de la experiencia. En Harbin, las noches de enero bajan con
 
 Las fechas de esta edición son del 5 de enero al 28 de febrero de 2027. La inauguración oficial está fijada para el 5 de enero, en el Mundo de Hielo y Nieve de Harbin. El festival se reparte entre varios recintos:
 
-- **Mundo de Hielo y Nieve de Harbin (Harbin Ice and Snow World)**: el mayor de todos. Situado en la orilla norte del Songhua, en el distrito de Songbei, reúne arquitectura de hielo iluminada y toboganes helados
+- **Mundo de Hielo y Nieve de Harbin (Harbin Ice and Snow World)**: el mayor de todos. Situado en la orilla norte del Songhua, en el distrito de Songbei, reúne arquitectura de hielo iluminada y toboganes helados. Abrió la temporada el 16 de diciembre de 2026, antes que el festival
 - **Área escénica de la isla del Sol (Sun Island Scenic Area)**: contigua al anterior en la misma orilla norte, acoge la exposición de esculturas de nieve
 - **Parque Zhaolin (Zhaolin Park)**: en el distrito de Daoli y a poca distancia de la calle Central, es la cuna de la tradición de los faroles de hielo de la ciudad
 
-Cada parque vende sus propias entradas. El precio vigente figura en la taquilla y en los canales de cada parque.
+El Mundo de Hielo y Nieve y la isla del Sol venden cada uno sus entradas, con los precios en la taquilla y en los canales de cada parque. Las entradas llevan el nombre y el número de documento, así que los extranjeros necesitan el pasaporte con el que reservaron. Los faroles de hielo del parque Zhaolin se anunciaron como gratuitos.
+
+Cuánto dura el hielo depende del tiempo. En 2026 el Mundo de Hielo y Nieve cerró la temporada el 21 de febrero.
 
 ## El Mundo de Hielo y Nieve al anochecer
 

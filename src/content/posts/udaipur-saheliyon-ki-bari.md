@@ -57,7 +57,7 @@ faq:
     a: Fateh Sagar Lake is an easy walk away, and it pairs well in one loop with Bagore ki Haveli and the City Palace for a fuller half-day itinerary.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-19'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
@@ -68,7 +68,7 @@ Walking in from the gate, the noise of Panchwati's traffic falls away almost imm
 
 ## Getting there
 
-The garden sits in Panchwati, on the northern edge of central Udaipur, about a 15-20 minute walk or a short auto-rickshaw ride from the City Palace and Lake Pichola waterfront. Most autos and cab apps know it by name. If you're staying near Fateh Sagar Lake, it's genuinely walkable, the lake's eastern promenade leads almost directly to the garden entrance.
+The garden sits in Panchwati, on the northern edge of central Udaipur, about a 15-20 minute walk or a short auto-rickshaw ride from the City Palace and Lake Pichola waterfront. Most autos and cab apps know it by name. If you're staying near Fateh Sagar Lake, it's an easy walk; the lake's eastern promenade leads almost directly to the garden entrance.
 
 There's no train or metro link relevant here; Udaipur's airport (Maharana Pratap Airport, roughly 25km away) and railway station both require a taxi or auto into town regardless of where you're headed.
 
@@ -80,7 +80,7 @@ Peacocks wander the grounds and are surprisingly unbothered by visitors, so keep
 
 ## When to go
 
-With 4.4 stars across more than 23,000 reviews, this is one of Udaipur's most visited sights, and it shows, tour groups arrive in waves through the late morning and afternoon. The garden is at its most photogenic just after sunrise opening or in the hour before sunset, when the light rakes low across the marble and the crowds thin out.
+This is one of Udaipur's most visited sights, and it shows: tour groups arrive in waves through the late morning and afternoon. The garden is at its most photogenic just after sunrise opening or in the hour before sunset, when the light rakes low across the marble and the crowds thin out.
 
 Winter mornings (November to February) are pleasant for lingering; in the peak summer months (April-June) the marble kiosks offer welcome shade but midday heat is intense, so aim for early morning instead.
 
@@ -88,7 +88,7 @@ Winter mornings (November to February) are pleasant for lingering; in the peak s
 
 This is a very popular stop on every Udaipur itinerary, so plan around the crowds rather than expecting solitude. Arrive right at opening, the gates typically open early morning, to get a half hour of relatively quiet paths before the tour buses pull in. Entry is via a ticket counter at the gate; there's usually a separate, lower fee for Indian nationals and a higher one for foreign visitors, plus a small additional charge if you're carrying a camera, so keep small cash on hand since card machines aren't always reliable here.
 
-Wear shoes you can walk in on stone paths that get slick near the fountains, and don't try to feed or crowd the peacocks, they roam freely and locals mostly just let them be. The mistake most first-time visitors make is treating this as a half-day outing; it's a tight, self-contained garden, not a palace complex, so pair it in the same trip with Fateh Sagar Lake or the Bagore ki Haveli rather than budgeting an entire morning for it alone.
+Wear shoes you can walk in on stone paths that get slick near the fountains, and don't try to feed or crowd the peacocks; they roam freely and locals mostly just let them be. The mistake most first-time visitors make is treating this as a half-day outing; it's a tight, self-contained garden, not a palace complex, so pair it in the same trip with Fateh Sagar Lake or the Bagore ki Haveli rather than budgeting an entire morning for it alone.
 
 ## Nearby to combine
 

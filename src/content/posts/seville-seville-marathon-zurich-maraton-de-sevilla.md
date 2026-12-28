@@ -42,7 +42,7 @@ faq:
   - q: Is the Seville Marathon a good race for a personal best?
     a: Yes. It is known as one of the flattest big-city marathons in Europe, and February mornings in Seville are usually cool and dry. That combination is why runners chasing fast times fill the field so early.
 aiGenerated: true
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-28'
 ---
 
 ## Avenida de María Luisa at 8:30am
@@ -113,4 +113,4 @@ Supporters usually agree on a meeting point away from the finish area, such as a
 
 Spaniards have lunch late, usually from around 2pm. That leaves finishers time to shower before sitting down. Tapas bars in Triana, El Arenal and around the cathedral fill up with medal-wearing runners on race afternoon.
 
-Recovery reaches its height of local life with a slow walk. The Real Alcázar and the Cathedral with its Giralda tower are both close to the centre. The riverside path along the Guadalquivir is flat and easy on tired legs. Many visiting runners stay an extra day or two, since an afternoon is not long enough for Seville.
+The most local way to recover is a slow walk. The Real Alcázar and the Cathedral with its Giralda tower are both close to the centre. The riverside path along the Guadalquivir is flat and easy on tired legs. Many visiting runners stay an extra day or two, since an afternoon is not long enough for Seville.

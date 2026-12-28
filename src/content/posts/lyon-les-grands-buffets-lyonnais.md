@@ -47,7 +47,7 @@ place:
 tags:
   - lyon
   - grill
-quickAnswer: Les Grands Buffets Lyonnais, on Rue du Bœuf in Vieux Lyon, is a sprawling all-you-can-eat spread of Lyonnais classics (charcuterie, quenelles, cheese, roasts and desserts) at a set price. It's closed Monday and Tuesday, and open for lunch and dinner Wednesday to Saturday, lunch-only on Sunday. Weekends run busy from noon straight through to 10pm, so arrive right at opening for the calmest seating.
+quickAnswer: Les Grands Buffets Lyonnais, on Rue du Bœuf in Vieux Lyon, is a sprawling all-you-can-eat spread of Lyonnais classics (charcuterie, quenelles, cheese, roasts and desserts) at a set price. It's closed Monday and Tuesday, and open for lunch and dinner Wednesday to Saturday, lunch-only on Sunday. Weekends are the busiest, so arrive right at opening for the calmest seating.
 faq:
   - q: Do I need a reservation?
     a: It's strongly recommended, especially for weekend lunch or dinner. The restaurant is well-known and fills up, particularly Friday through Sunday.
@@ -56,12 +56,12 @@ faq:
   - q: When is the quietest time to visit?
     a: Weekday lunch, or right at the noon/7pm opening, gives you the best shot at avoiding a wait. Weekends run busy from noon to 10pm.
   - q: How much does it cost?
-    a: It sits in the mid-to-upper price range for Lyon dining (price level 3 of 4), a fixed buffet rate rather than à la carte. Confirm current pricing when booking.
+    a: It sits in the mid-to-upper price range for Lyon dining, a fixed buffet rate rather than à la carte. Confirm current pricing when booking.
   - q: How do I get there without a car?
     a: Take metro Line D to Vieux Lyon–Cathédrale Saint-Jean station, then walk a few minutes through the old town streets to Rue du Bœuf.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-14'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
@@ -92,7 +92,7 @@ Pace yourself. The room rewards a slow, two-course approach rather than a single
 
 The restaurant is closed Mondays and Tuesdays, so don't build a Lyon itinerary around an early-week visit here. Wednesday through Saturday it runs lunch from noon to 4pm and dinner from 7pm to midnight; Sunday is lunch-only, noon to 4pm.
 
-Weekends are the crunch point, the data shows steady, heavy traffic from noon straight through to 10pm on Saturdays and Sundays. If you want breathing room around the buffet tables, aim for a weekday lunch instead, or get there the moment doors open.
+Weekends are the crunch point: lunch and dinner on Saturday and lunch on Sunday all stay busy throughout. If you want breathing room around the buffet tables, aim for a weekday lunch instead, or get there the moment the doors open.
 
 ## How to visit like a local
 

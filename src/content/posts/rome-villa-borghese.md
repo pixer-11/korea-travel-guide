@@ -102,7 +102,7 @@ faq:
       walk from the historic center with no gate or entry fee.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-11'
+updatedDate: '2026-12-28'
 ---
 Rome doesn't have many places where the traffic noise just stops. Climb the path up from Piazzale Flaminio or the top of the Spanish Steps and within a few minutes the city gives way to gravel avenues, umbrella pines and the kind of quiet you don't expect two minutes from Via del Corso.
 
@@ -128,7 +128,7 @@ Piazza di Siena itself is a wide grass amphitheater used for Rome's internationa
 
 ## When to go to avoid the crowds
 
-Villa Borghese draws heavy weekend traffic, with the busiest stretch running from about 10am to 8pm on Saturdays and Sundays. Both weekdays and weekends stay quietest in the early morning and evening hours, roughly 7am to 11pm outside that midday peak.
+Villa Borghese draws heavy weekend traffic, with the busiest stretch running from about 10am to 8pm on Saturdays and Sundays. Whatever the day, it is quietest in the early morning and again later in the evening.
 
 Getting there right at opening, before the tour groups and family outings arrive, is the simplest way to have the avenues near the lake to yourself. If you're set on the Borghese Gallery, book the earliest available slot; the museum's own rhythm empties out later in the day as day-trippers move on to other sights.
 

@@ -67,7 +67,7 @@ faq:
   - q: How do I get to Sudirman Street Day and Night Market?
     a: It's on Jl. Sudirman No.107 in Astanaanyar, about 10–15 minutes by taxi or Gojek/Grab from Stasiun Bandung. There's no direct rail link, so ride-hailing apps are the easiest option.
   - q: How much does food cost there?
-    a: It's a budget-to-moderate street food spot (price level 2 of 4). Most items are inexpensive per stall, and the strategy is ordering several small dishes across different vendors rather than one large meal.
+    a: It's a budget-to-moderate street food spot. Most items are inexpensive per stall, and the strategy is ordering several small dishes across different vendors rather than one large meal.
   - q: What's the best time to visit to avoid crowds?
     a: Weeknight early evenings, roughly 5–7pm, are calmer than Friday and Saturday nights, which draw the biggest crowds. The market runs day and night, but night is when most stalls are in full swing.
   - q: Is halal food available?
@@ -75,7 +75,7 @@ faq:
   - q: How long should I plan to spend there?
     a: An hour to 90 minutes is enough to walk the row, sample a few stalls, and grab a drink. It's a graze-and-move market rather than a sit-down, multi-course dinner venue.
 aiGenerated: true
-updatedDate: '2026-12-22'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go

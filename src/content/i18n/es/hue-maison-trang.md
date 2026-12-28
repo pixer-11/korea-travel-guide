@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hue-maison-trang
-srcHash: '43f0c8a5417f'
+srcHash: 'baaba89c224f'
 title: 'Maison Trang: Dónde comer en Hue'
 description: Maison Trang es un local económico y muy querido por los habitantes de Hue, ubicado en 24-26 Võ Thị Sáu, en el distrito de Thuận Hóa, conocido por sus auténticos platos del centro de Vietnam como el bún bò Huế.
 quickAnswer: Maison Trang es un local económico y muy querido por los habitantes de Hue, ubicado en 24-26 Võ Thị Sáu, en el distrito de Thuận Hóa, conocido por sus auténticos platos del centro de Vietnam como el bún bò Huế y el bánh khoái, servidos en un ambiente informal tipo casa-jardín. Con una calificación de 4.8 basada en más de 4,300 reseñas, vale la pena visitarlo para almorzar o cenar temprano, idealmente llegando antes de las 12pm o después de las 7pm para evitar la hora punta. En temporada alta, hay que contar con 15-30 minutos de espera si no se reserva o no se llega temprano.
@@ -22,7 +22,7 @@ faq:
 
 La reputación culinaria de Hue se basa en su comida callejera de la era imperial: platos que alguna vez se refinaron en las cocinas de la corte Nguyễn y que hoy se venden en casi cualquier esquina. Maison Trang se ha convertido en uno de los lugares más elogiados de forma constante para probar esta cocina en una sola sentada, sin arriesgarse con un puesto callejero al azar.
 
-Una calificación de 4.8 basada en más de 4,300 reseñas es inusualmente alta para un restaurante de cualquier tamaño, y más aún para uno con un nivel de precio económico (priceLevel 1), lo que indica que tanto los locales como los visitantes recurrentes —no solo los grupos turísticos— siguen volviendo.
+Mantiene una valoración muy alta a lo largo de miles de reseñas, y sus precios son moderados.
 
 El restaurante ocupa una casa con jardín reconvertida en Võ Thị Sáu, lo que da la sensación de comer en un hogar de Hue en lugar de en un comedor comercial, un formato que muchos restaurantes del centro de Vietnam utilizan para reforzar la identidad de "cocina real casera" por la que Hue es famosa.
 

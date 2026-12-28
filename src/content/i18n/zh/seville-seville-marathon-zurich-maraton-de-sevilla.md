@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: seville-seville-marathon-zurich-maraton-de-sevilla
-srcHash: 'c8bebfcf3841'
+srcHash: '1bf34f335a6e'
 title: 塞维利亚马拉松（Zurich Maratón de Sevilla）：日期、报名与起终点（塞维利亚）
 description: 2027年塞维利亚马拉松（Zurich Maratón de Sevilla）比赛日期为2027年2月21日（星期日），上午8:30从玛丽亚·路易莎大道起跑，终点设在德利西亚斯大道。
 quickAnswer: 2027年塞维利亚马拉松（Zurich Maratón de Sevilla）比赛日期为2027年2月21日（星期日），上午8:30从玛丽亚·路易莎大道起跑，终点设在德利西亚斯大道。全部20,000个参赛名额在2026年4月前已经报满，目前只能通过候补名单参赛。报名、候补名单和赛事信息均见官网zurichmaratonsevilla.es。

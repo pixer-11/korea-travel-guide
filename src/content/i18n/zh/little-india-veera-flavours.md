@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: little-india-veera-flavours
-srcHash: 'a18be85945b0'
+srcHash: 'cddc18a7243c'
 title: Veera Flavours：小印度美食指南
 description: Veera Flavours 是位于小印度中心地带 Kerbau Road 41 号的一家南印度素食餐厅，评分高达4.7星，近2000条评价，深受食客好评。
 quickAnswer: Veera Flavours 是一家评分极高(4.7星，近2000条评价)的南印度素食餐厅，位于小印度中心地带的 Kerbau Road 41 号，以蕉叶餐(banana-leaf meal)、多萨(dosa)和塔利套餐(thali set)闻名，价格中等偏亲民。建议在工作日上午11:30左右或下午2:30以后前往，可避开午餐高峰。用餐之余，不妨沿 Kerbau Road 和 Campbell Lane 走走逛逛。从小印度地铁站(Little India MRT)A出口或E出口步行仅需5分钟即可到达。
@@ -9,7 +9,7 @@ faq:
   - q: 如何乘坐公共交通前往 Veera Flavours？
     a: 乘坐地铁至小印度站（Little India Station，东北线或滨海市区线均可到达）,从A出口或E出口出站，步行约5分钟即可到达 Kerbau Road 41号。
   - q: 在这里用餐大概需要多少钱？
-    a: 以新加坡的物价水平来说属于中等价位（价格等级为4级中的第2级）,一份蕉叶餐或多萨价格亲民实惠，塔利套餐则视菜品丰富程度略贵一些。
+    a: 以新加坡的物价水平来说属于中等价位，一份蕉叶餐或多萨价格亲民实惠，塔利套餐则视菜品丰富程度略贵一些。
   - q: 最推荐点什么菜？
     a: 蕉叶餐是招牌之选——米饭配上多种咖喱、参巴酱、拉萨姆汤和腌菜。多萨则是更快捷、同样广受欢迎的选择。
   - q: 什么时段人最少？

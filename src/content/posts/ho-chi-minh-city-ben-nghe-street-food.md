@@ -66,31 +66,18 @@ quickAnswer: >-
   enjoyed in the evening.
 faq:
   - q: Where exactly is Ben Nghe Street Food located?
-    a: >-
-      At 134 Nam Kỳ Khởi Nghĩa in District 1, Ho Chi Minh City — an easy walk
-      from the Notre-Dame Cathedral Basilica and Central Post Office.
+    a: At 134 Nam Kỳ Khởi Nghĩa in District 1, Ho Chi Minh City — an easy walk from the Notre-Dame Cathedral Basilica and Central Post Office.
   - q: How much does eating there cost?
-    a: >-
-      It's priced at the budget end (price level 1), though slightly more than
-      buying from a single independent street cart, since dishes are ordered a
-      la carte across multiple stalls.
+    a: It's priced at the budget end, though slightly more than buying from a single independent street cart, since dishes are ordered a la carte across multiple stalls.
   - q: What's the best time to visit?
-    a: >-
-      Early evening, around 6–9 pm, when the grills are running and the
-      atmosphere is liveliest; weeknights are less crowded than weekends.
+    a: Early evening, around 6–9 pm, when the grills are running and the atmosphere is liveliest; weeknights are less crowded than weekends.
   - q: How do I get there from central hotels?
-    a: >-
-      Most District 1 hotels are within a 10–15 minute walk, or you can take a
-      short Grab (ride-hailing app) ride, which is cheaper and more predictable
-      than hailing a street taxi.
+    a: Most District 1 hotels are within a 10–15 minute walk, or you can take a short Grab (ride-hailing app) ride, which is cheaper and more predictable than hailing a street taxi.
   - q: What should I order first?
-    a: >-
-      Start with grilled seafood or skewers and a banh xeo crepe, then add pho
-      or hu tieu if you want something lighter; fresh coconut water is the
-      classic drink pairing.
+    a: Start with grilled seafood or skewers and a banh xeo crepe, then add pho or hu tieu if you want something lighter; fresh coconut water is the classic drink pairing.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-06'
+updatedDate: '2026-12-28'
 heroImage:
   url: >-
     https://fastly.4sqi.net/img/general/original/12371256_ttwhGMxnHnhMPtYEvtKHy9sXgUbT1zYpvgnacpivNV4.jpg

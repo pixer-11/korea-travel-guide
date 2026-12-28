@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: cebu-carbon-market
-srcHash: '3df2d5287b4d'
+srcHash: 'c135524efef5'
 title: 'Mercado Carbon: Guía de Viaje de Cebú (4.2★)'
 description: 'El Mercado Carbon es el mercado al aire libre más antiguo y grande de la ciudad de Cebú, ubicado en la calle M. C. Briones, en el centro de Cebú, a poca distancia de la calle Colón y de la Basílica del Santo Niño. 4.2★ (7,582 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: 'El Mercado Carbon es el mercado al aire libre más antiguo y grande de la ciudad de Cebú, ubicado en la calle M. C. Briones, en el centro de Cebú, a poca distancia de la calle Colón y de la Basílica del Santo Niño. Conviene ir por la mañana, y antes conviene revisar el día: los viernes cierra a las 10:30 a.m. y los sábados a las 3:30 p.m. Es mejor evitar las tardes de fin de semana entre las 3 p.m. y las 7 p.m., cuando la afluencia es mayor.'
+quickAnswer: El Mercado Carbon es el mercado al aire libre más antiguo y grande de la ciudad de Cebú, ubicado en la calle M. C. Briones, en el centro de Cebú, a poca distancia de la calle Colón y de la Basílica del Santo Niño. Los productos de las tierras altas se descargan y se venden durante toda la noche, así que conviene ir temprano por la mañana, cuando están más frescos y todavía no aprieta el calor. La mayor afluencia es entre las 3 p.m. y las 7 p.m. El mercado se está reconstruyendo por etapas, y algunos puestos han cambiado de lugar.
 faq:
   - q: ¿Cuándo hay más gente en el Mercado Carbon?
-    a: Las tardes de fin de semana, entre las 3 p.m. y las 7 p.m., son el momento de mayor afluencia. Como el sábado cierra a las 3:30 p.m., la mayor aglomeración se traslada al domingo por la tarde. Las mañanas de días laborables son una mejor opción.
-  - q: ¿Abre el Mercado Carbon los viernes?
-    a: Sí, pero solo de 12:30 a.m. a 10:30 a.m. El sábado cierra a las 3:30 p.m. y el jueves abre a las 5:00 a.m. El resto de los días funciona de medianoche a 7:00 p.m.
+    a: Las tardes, entre las 3 p.m. y las 7 p.m., tanto entre semana como en fin de semana. Es mejor ir temprano por la mañana, con los productos recién llegados y sin tanto calor.
+  - q: ¿Qué horario tiene el Mercado Carbon?
+    a: No hay una hora en la que cierre todo el mercado. Los productos de las tierras altas llegan después del anochecer y se venden durante toda la noche en las calles de alrededor, y algunos vendedores trabajan de 1 a.m. a 6 p.m. Para recorrerlo y comprar, lo mejor es ir temprano por la mañana. Para cenar está Pusô Village, el parque de comidas situado detrás del Senior Citizens Park.
   - q: ¿Cómo se llega al Mercado Carbon?
     a: Se puede tomar un Grab o un taxi con taxímetro hasta la calle M. C. Briones, en el centro de la ciudad de Cebú, o abordar un jeepney con el letrero "Carbon". Queda a poca distancia a pie de la calle Colón, la Basílica del Santo Niño y la Cruz de Magallanes.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -20,20 +20,22 @@ faq:
 
 ## Verduras de las tierras altas y marisco sobre hielo
 
-El Mercado Carbon funciona con horario de agricultores. La mayoría de los días abre a medianoche, mientras los camiones que bajan de las tierras altas de Cebú todavía están descargando. Los puestos se extienden por pasillos techados y se desbordan hacia la acera alrededor de la calle M. C. Briones. Allí se encuentra:
+El Mercado Carbon funciona con horario de agricultores. Al anochecer descargan los camiones que bajan de las tierras altas de Cebú, y los productos se venden durante toda la noche alrededor de las calles Manalili y Plaridel. Los puestos se extienden por pasillos techados y se desbordan hacia la acera alrededor de la calle M. C. Briones. Allí se encuentra:
 
 - Productos frescos: mangos, bananas, verduras de las tierras altas, atados de hierbas
 - Mariscos sobre hielo, vendidos por peso
 - Abarrotes: arroz por saco, pescado seco, especias, azúcar
 - Artículos para el hogar, como canastos, tinas de plástico y utensilios de cocina
 
-El nombre del mercado viene del carbón que antes se almacenaba allí para el antiguo ferrocarril de Cebú. Es uno de los lugares con más reseñas de la ciudad, así que hay que esperar bastante concurrencia.
+El nombre del mercado viene del carbón que antes se almacenaba allí para el antiguo ferrocarril de Cebú. Es uno de los lugares más concurridos de la ciudad, así que hay que contar con bastante gente.
+
+El mercado se está reconstruyendo. Los puestos de comida se mudaron en julio de 2025 a Pusô Village, un parque de comidas situado detrás del Senior Citizens Park, junto al edificio Compañia Maritima. La apertura del nuevo edificio principal está prevista para abril de 2027, con el mercado de productos frescos en la planta inferior y las flores, la artesanía local y los artículos para el hogar en la de arriba. Hasta entonces habrá grúas y puestos cambiados de lugar.
 
 ## Cómo llegar al centro
 
 La dirección es 59 M. C. Briones St., en el antiguo distrito portuario de la ciudad de Cebú. La forma más sencilla de llegar es en Grab o en taxi con taxímetro. Basta con pedir que lo dejen a uno en el Mercado Carbon, porque todos los conductores lo conocen.
 
-Los jeepneys con el letrero "Carbon" terminan allí su recorrido. Son baratos y circulan todo el tiempo, aunque se llenan rápido. El mercado queda a poca distancia a pie del resto del casco histórico:
+Los jeepneys con el letrero "Carbon" terminan allí su recorrido, entre ellos los de las rutas 04B, 13B, 17B, 60 y 62B. Son baratos y circulan todo el tiempo, aunque se llenan rápido. El mercado queda a poca distancia a pie del resto del casco histórico:
 
 - La calle Colón, considerada a menudo la calle más antigua de Filipinas
 - La Basílica Menor del Santo Niño y la Cruz de Magallanes
@@ -43,14 +45,14 @@ Conviene planear una hora en el mercado y luego recorrer a pie el circuito patri
 
 ## Cómo elegir el horario
 
-Los horarios cambian bastante según el día de la semana, así que conviene revisarlos antes de ir:
+El mercado en su conjunto no llega a cerrar, así que conviene elegir la hora según lo que se quiera ver:
 
-- Lunes a miércoles y domingo: 12:00 a.m. a 7:00 p.m.
-- Jueves: 5:00 a.m. a 6:30 p.m.
-- Viernes: solo de 12:30 a.m. a 10:30 a.m.
-- Sábado: 12:00 a.m. a 3:30 p.m.
+- **Temprano por la mañana:** es el mejor momento para comprar. Lo que llegó por la noche ya está en los puestos y todavía no aprieta el calor.
+- **De 3 p.m. a 7 p.m.:** es cuando hay más gente, tanto entre semana como en fin de semana, y los pasillos se convierten en un lento avanzar.
+- **Después del anochecer:** llegan los camiones con los productos de la montaña, y la venta sigue hasta la mañana alrededor de las calles Manalili y Plaridel. Es sobre todo venta al por mayor, más para mirar que para comprar.
+- **Para cenar:** Pusô Village reúne puestos de parrilla y de lechón, con una terraza que mira al canal de Mactán.
 
-Los fines de semana, conviene evitar el horario entre las 3 p.m. y las 7 p.m. Ese es el tramo de mayor afluencia, cuando los pasillos se convierten en un lento avanzar entre la gente. Como el sábado cierra a las 3:30 p.m., la aglomeración de la tarde recae principalmente en el domingo. Entre semana, lo mejor es llegar temprano por la mañana, poco después de las entregas nocturnas, cuando los productos están más frescos y todavía no aprieta el calor.
+Los artículos antiguos hablan de un mercado nocturno de viernes a domingo. Desde principios de 2023 no hay noticias de que se celebre, así que no conviene organizar una noche en torno a él.
 
 ## Cómo regatear en cebuano
 

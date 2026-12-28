@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seville-seville-marathon-zurich-maraton-de-sevilla
-srcHash: 'c8bebfcf3841'
+srcHash: '1bf34f335a6e'
 title: 'Maratón de Sevilla (Zurich Maratón de Sevilla): fechas, inscripción y recorrido (Sevilla)'
 description: La edición de 2027 del Zurich Maratón de Sevilla es el domingo 21 de febrero de 2027. La salida es a las 8:30 en la avenida de María Luisa y la meta está en el paseo de las Delicias.
 quickAnswer: La edición de 2027 del Zurich Maratón de Sevilla es el domingo 21 de febrero de 2027. La salida es a las 8:30 en la avenida de María Luisa y la meta está en el paseo de las Delicias. Los 20.000 dorsales se agotaron en abril de 2026, de modo que ya solo queda la lista de espera. En zurichmaratonsevilla.es están la inscripción, la lista de espera y la información de la carrera.

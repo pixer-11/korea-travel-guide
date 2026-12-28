@@ -1,63 +1,66 @@
 ---
 lang: es
 slug: harbin-harbin-ice-snow-world
-srcHash: '25827c13a00a'
-title: 'Harbin Ice and Snow World: Guía de viaje (4,7★)'
-description: 'Harbin Ice and Snow World es un enorme parque de temporada invernal con edificios de hielo iluminados y toboganes junto al río Songhua, que suele funcionar aproximadamente desde finales de diciembre hasta febrero. 4,7★ (183 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Harbin Ice and Snow World es un enorme parque de temporada invernal con edificios de hielo iluminados y toboganes junto al río Songhua, que suele funcionar aproximadamente desde finales de diciembre hasta febrero. Ve después de que anochezca, idealmente en un día entre semana, cuando los LED de colores dentro de los bloques de hielo brillan más intensamente y las multitudes disminuyen. Calcula entre dos y tres horas y vístete para temperaturas muy por debajo de cero.
+srcHash: '003715862a3b'
+title: 'Harbin Ice and Snow World: Guía de viaje (4,6★)'
+description: Harbin Ice and Snow World es una ciudad de hielo iluminada que solo existe en invierno, con parada propia en la línea 2 del metro. 4,6★ (72 reseñas).
+quickAnswer: Harbin Ice and Snow World es una ciudad de edificios de hielo iluminados que solo existe en invierno, en la orilla norte del río Songhua, justo al oeste de la isla del Sol. La temporada 2026-27 abrió el 16 de diciembre de 2026, con horario de 10:00 a 22:00 y última entrada a las 21:30. Toma la línea 2 del metro hasta la estación Ice and Snow World y lleva el pasaporte, porque la entrada va asociada a él. Llega hacia las 14:00 o 15:00 para ver el hielo con luz natural y quédate hasta que se ilumine. Reserva de tres a cuatro horas.
 faq:
-  - q: ¿Cómo llego a Harbin Ice and Snow World desde el centro de Harbin?
-    a: Toma un taxi o un coche de app desde la calle Zhongyang (Zhongyang Street) cruzando el río Songhua hacia el distrito de Daoli (Daoli District); son unos 20 a 30 minutos en coche. También circulan autobuses públicos de temporada hasta el recinto.
-  - q: ¿Cuál es la mejor hora del día para visitarlo?
-    a: Llega cuando esté cayendo el atardecer en lugar de en pleno día, para ver cómo las estructuras de hielo pasan a su brillo iluminado completo. Las noches entre semana son más tranquilas que las de fin de semana.
-  - q: ¿Cuánto tiempo debería planear pasar allí?
-    a: Calcula entre dos y tres horas para recorrer todo el recinto, subirte a algunos toboganes y calentarte de vez en cuando en algún puesto de bebidas calientes. Hacerlo con prisas en una hora no le hace justicia al lugar.
-  - q: ¿En qué meses está abierto?
-    a: Es una atracción invernal de temporada que suele funcionar desde finales de diciembre hasta febrero, según el clima de cada año. Confirma las fechas vigentes antes de reservar el viaje, ya que fuera de ese periodo no existe la ciudad de hielo.
-  - q: ¿Qué debería ponerme?
-    a: 'Ropa de invierno por capas completa: capas térmicas base, una capa exterior cortavientos, botas aislantes y protección para las orejas. Las temperaturas suelen bajar bien por debajo de cero, y los vendedores del lugar alquilan abrigos más gruesos y calentadores de manos si los necesitas.'
+  - q: ¿Cómo se llega a Harbin Ice and Snow World?
+    a: En la línea 2 del metro, hasta la estación Ice and Snow World (冰雪大世界站), que queda cerca de la entrada. La línea llega directa desde la estación de tren de Harbin y desde la calle Central. Desde Harbin Oeste, toma la línea 3 y haz transbordo en Renmin Square. En taxi desde la calle Central son unos 8 km y 18 minutos, algo más a la hora del cierre.
+  - q: ¿Cuándo empieza y termina la temporada?
+    a: La temporada 2026-27 abrió el 16 de diciembre de 2026. El último día depende del tiempo. En 2026 el calor adelantó el final de la temporada al 21 de febrero, y el año anterior el parque aguantó hasta el 26 de febrero.
+  - q: ¿Cuál es el horario?
+    a: De 10:00 a 22:00 todos los días de la temporada, con última entrada a las 21:30. Las luces se encienden al ponerse el sol, que a finales de diciembre es poco antes de las 16:00.
+  - q: ¿Se puede entrar con un pasaporte extranjero?
+    a: Sí. Las entradas son nominales y van asociadas a un documento, que para los extranjeros es el pasaporte, así que lleva el original. Se compran en Trip.com, en los miniprogramas del parque en Alipay y WeChat o en las taquillas. Reserva con tiempo para Año Nuevo y para la semana del Año Nuevo Lunar, que en 2027 cae el 6 de febrero.
+  - q: ¿Cómo se sube al tobogán de hielo largo?
+    a: El Super Ice Slide está incluido en la entrada, pero hay que reservar hora en el miniprograma del parque, y solo se puede cuando ya te han escaneado la entrada en la puerta. Hazlo nada más entrar. En temporadas anteriores había que tener más de 15 años, medir más de 160 cm y no pasar de los 60 años.
 ---
 
-## Por qué ir
+## Una ciudad que se derrite cada primavera
 
-En ningún otro lugar se construye una ciudad entera con bloques de río congelado cada invierno. Harbin Ice and Snow World transforma decenas de miles de toneladas de hielo, cortado directamente del río Songhua, en torres, puentes y toboganes iluminados desde dentro por tubos LED de colores.
+Cada diciembre se apilan bloques cortados del río Songhua helado para levantar castillos, torres y toboganes, con las luces dentro del hielo. En marzo ya no queda nada. La edición 2026-27 es la 28.ª y la más grande hasta ahora: 1,25 millones de metros cuadrados y unos 400.000 metros cúbicos de hielo y nieve.
 
-Al caer la noche, todo el recinto empieza a brillar —azul cobalto, magenta, verde ácido— y el propio hielo cruje y gotea un tenue deshielo incluso con temperaturas de 20 grados bajo cero. Es teatral, gélido y genuinamente extraño, en el mejor sentido.
+Lo que conviene buscar esta temporada:
 
-## Cómo llegar
+- **Monumentos de hielo**: el castillo suizo de Chillon, la pagoda Shwedagon de Myanmar, el salón Dazheng del palacio de Shenyang, el lago del Oeste de Hangzhou y el pabellón Tengwang de Nanchang
+- **La zona de Frozen**: casi 20.000 metros cuadrados hechos con Disney, con fuegos artificiales sobre el castillo todas las noches a las 19:30
+- **Los toboganes**: alrededor de cien, desde el Super Ice Slide, de 521 metros, hasta uno nuevo de 400 metros y siete carriles en el lado oeste
+- **La noria del copo de nieve**: 120 metros de altura, con todo el recinto iluminado a tus pies
 
-El parque se encuentra al norte del río Songhua, en el distrito de Daoli (Daoli District), frente a la parte más antigua de la ciudad junto al río, cerca del parque Zhaolin (Zhaolin Park). La mayoría de los visitantes se alojan en el centro de Harbin, cerca de la calle Zhongyang (Zhongyang Street), y toman un taxi o un coche de app para cruzar uno de los puentes del río.
+## Cómo llegar a la orilla correcta
 
-Durante la temporada circulan autobuses públicos hasta el recinto, y los taxis son lo bastante baratos como para que la mayoría de los viajeros simplemente paren uno desde el centro. Cuenta con un trayecto de 20 a 30 minutos, según el tráfico y dónde te alojes.
+El parque está en el distrito de Songbei, en la orilla norte, al oeste de la isla del Sol. La línea 2 del metro es lo más cómodo para ir y volver. La guía del propio parque sitúa el último tren hacia las 22:30, así que mira la hora en la estación al llegar si piensas quedarte hasta el cierre.
 
-## Qué ver y hacer
+Algunas aplicaciones de mapas ponen el marcador en el parque Zhaolin, que está al otro lado del río, en el casco antiguo. Si vas en taxi, enséñale al conductor el nombre y la dirección en chino: 冰雪大世界, 松北区太阳岛西侧. A la hora del cierre se atascan las calles de alrededor y el metro suele ser más rápido.
 
-Esto no es un museo para recorrer paseando: es una ciudad de hielo transitable y hasta escalable, construida de nuevo cada invierno. Date tiempo de verdad para explorarla antes de que el frío te empuje a buscar un puesto de bebidas calientes.
+## Entradas y acceso
 
-- Castillos y torres de hielo iluminados, algunos de varios pisos de altura
-- Largos toboganes de hielo por los que bajas sobre una esterilla o trineo
-- Elaboradas esculturas iluminadas que se renuevan cada año en torno a un tema distinto
-- Bares y puestos de hielo que venden bebidas calientes y brochetas para entrar en calor entre parada y parada
-- Espectáculos de luces nocturnos una vez que cae la oscuridad total
+La entrada lleva tu nombre y tu número de documento. Comprueba que reservas el parque de invierno al aire libre, porque la misma empresa tiene también un pabellón de hielo cubierto que abre todo el año. Los descuentos y la entrada gratuita para mayores están pensados para el documento de identidad chino, así que con pasaporte extranjero cuenta con la entrada normal.
 
-Lleva o alquila botas adecuadas: el suelo es de hielo y nieve compactados, y hay tramos resbaladizos por todas partes. Dentro, los vendedores venden calentadores de manos y alquilan abrigos más gruesos por si subestimaste el frío.
+No se admiten drones ni mascotas. El equipaje grande se puede dejar en la consigna del parque.
+
+## Una tarde que se alarga hasta la noche
+
+- **14:00-15:00**: llega con luz, cuando el hielo es blanco azulado y se ve a través de él
+- **Nada más entrar**: reserva el Super Ice Slide y la noria en el miniprograma del parque
+- **Hacia las 16:00**: se pone el sol y se encienden las luces
+- **19:30**: fuegos artificiales en la zona de Frozen
+- **21:30**: última entrada, media hora antes del cierre
+
+## Cómo no pasar frío
+
+Las noches de enero en Harbin bajan a menudo de los 20 °C bajo cero (-4 °F), y vas a pasar horas fuera. Lleva ropa térmica, un abrigo cortavientos, un gorro que tape las orejas y botas de suela gruesa que agarren, porque los caminos son de nieve y hielo pisados. El pabellón de comidas y otras salas con calefacción tienen asientos, agua caliente gratis y baterías externas de alquiler.
+
+Guarda el móvil en un bolsillo interior. La reserva del tobogán y casi todos los pagos se hacen con él, y el frío agota la batería enseguida.
 
 ## Cuándo ir
 
-El parque solo funciona en invierno, normalmente abre a finales de diciembre y continúa hasta febrero, según las temperaturas de cada año. Fuera de ese periodo simplemente no hay ciudad de hielo que ver, así que confirma las fechas del año en curso antes de reservar los vuelos.
+La primera quincena de enero es la apuesta más segura: todo está abierto y el hielo, en su punto más duro. Entre semana hay menos gente que el fin de semana.
 
-Las noches son el verdadero atractivo, ya que la iluminación lo es todo. Llega cuando el cielo empieza a apagarse en lugar de en pleno día, para captar la transición de una estructura de hielo pálida a una resplandeciente.
+Las mayores aglomeraciones son en Año Nuevo, el 5 de enero, cuando se inaugura el festival, y en el Año Nuevo Lunar. El 19 de febrero de 2026 entraron más de 120.000 personas en un solo día. La segunda mitad de febrero depende del tiempo, así que ten un plan alternativo.
 
-Como este lugar todavía no está desbordado por las multitudes que reciben los recintos festivos más famosos de Harbin, muchas veces se puede encontrar un rincón genuinamente tranquilo incluso en temporada alta. Ese aire de lugar poco conocido forma parte de su encanto.
+## Con qué combinarlo
 
-## Cómo visitarlo como un local
-
-Ve un día entre semana en lugar de viernes o sábado: los locales saben que los fines de semana atraen a las mayores multitudes y las colas más largas para los toboganes. Una visita un martes o miércoles por la noche se siente notablemente más tranquila.
-
-Vístete en capas de verdad: capas térmicas base, una capa exterior cortavientos, botas aislantes y un gorro que cubra las orejas. Aquí los locales se visten con equipo de esquí completo, no con abrigos de ciudad, porque quedarse quieto para hacer fotos con este frío cala rápido.
-
-El pago es casi todo a través del móvil —WeChat Pay o Alipay—, con efectivo como opción de respaldo en algunos puestos. Ten una aplicación de pago cargada antes de llegar, en lugar de buscar un cajero con este frío.
-
-No corras directo a los toboganes. Los locales recorren primero el perímetro para hacer fotos mientras el hielo aún está nítido y sin gente, y luego hacen cola para los toboganes una vez que ya se han calentado con una bebida caliente.
-
-El error más común de los turistas es tratar esto como una parada rápida de fotos de una hora. El lugar recompensa una visita más pausada de dos a tres horas, dejando que la vista se adapte a medida que la iluminación pasa del atardecer a la oscuridad total.
+Las esculturas de nieve de la isla del Sol están al lado y lucen más de día, por eso mucha gente las ve primero y pasa al hielo por la noche. En la orilla sur, la calle Central y el parque Zhaolin, donde nacieron los faroles de hielo de la ciudad, dan para un segundo día tranquilo.

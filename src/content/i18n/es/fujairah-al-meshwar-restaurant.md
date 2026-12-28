@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: fujairah-al-meshwar-restaurant
-srcHash: 'd784e835ce6e'
+srcHash: '0e556d60d4e3'
 title: 'Restaurante Al Meshwar: dónde comer en Fujairah'
-description: Al Meshwar es un concurrido restaurante libanés de parrilla, sin lujos, ubicado en Hamad Bin Abdulla Road en Fujairah City, cerca del centro comercial Fujairah City Centre. Es una opción segura para probar parrilladas mixtas, shawarma y mezze a precios moderados (nivel de precio 2 de 4, calificación de 4.1 con más de 3,600 reseñas).
-quickAnswer: Al Meshwar es un concurrido restaurante libanés de parrilla, sin lujos, ubicado en Hamad Bin Abdulla Road en Fujairah City, cerca del centro comercial Fujairah City Centre. Es una opción segura para probar parrilladas mixtas, shawarma y mezze a precios moderados (nivel de precio 2 de 4, calificación de 4.1 con más de 3,600 reseñas). Conviene ir a almorzar o cenar temprano para evitar la hora pico de la noche, y lo mejor es concentrarse en las carnes a la parrilla y el mezze fresco, que es justamente lo que mantiene a este lugar siempre lleno.
+description: Al Meshwar es un concurrido restaurante libanés de parrilla, sin lujos, ubicado en Hamad Bin Abdulla Road en Fujairah City, cerca del centro comercial Fujairah City Centre. Es una opción segura para probar parrilladas mixtas, shawarma y mezze a precios moderados (calificación de 4.1 con más de 3,600 reseñas).
+quickAnswer: Al Meshwar es un concurrido restaurante libanés de parrilla, sin lujos, ubicado en Hamad Bin Abdulla Road en Fujairah City, cerca del centro comercial Fujairah City Centre. Es una opción segura para probar parrilladas mixtas, shawarma y mezze a precios moderados (calificación de 4.1 con más de 3,600 reseñas). Conviene ir a almorzar o cenar temprano para evitar la hora pico de la noche, y lo mejor es concentrarse en las carnes a la parrilla y el mezze fresco, que es justamente lo que mantiene a este lugar siempre lleno.
 faq:
   - q: ¿Cómo llego al restaurante Al Meshwar sin auto?
     a: Lo mejor es usar un taxi o una aplicación de viajes, ya que Fujairah no cuenta con sistema de metro ni tranvía. Está ubicado en Hamad Bin Abdulla Road, justo al lado del centro comercial Fujairah City Centre, lo que lo convierte en un punto de recogida y bajada muy sencillo para los conductores.
   - q: ¿Cuánto cuesta comer en Al Meshwar?
-    a: 'El nivel de precios es moderado (2 de 4): un ambiente casual y accesible, no de alta cocina. Los precios exactos varían, así que conviene revisar el menú en el lugar o a través de una aplicación de entrega antes de pedir.'
+    a: 'El nivel de precios es moderado: un ambiente casual y accesible, no de alta cocina. Los precios exactos varían, así que conviene revisar el menú en el lugar o a través de una aplicación de entrega antes de pedir.'
   - q: ¿Cuál es el mejor horario para evitar las multitudes?
     a: Conviene apuntar al almuerzo, entre la 1 y las 3pm, o a la noche temprano, antes de las 7pm. Después de las 8pm, sobre todo los jueves y viernes por la noche, el restaurante alcanza su mayor afluencia de familias y grupos.
   - q: ¿Cuánto tiempo debería planear pasar aquí?

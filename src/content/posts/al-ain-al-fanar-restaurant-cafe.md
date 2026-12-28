@@ -86,7 +86,7 @@ faq:
   - q: How do I get to Al Fanar Restaurant & Cafe without a car?
     a: Take a taxi or rideshare directly to Souq Al Zafarana in Al Jimi, next to Al Khabisi Wedding Hall. Al Ain has no metro, so road transport is the standard way to reach it.
   - q: How much does a meal cost?
-    a: It's a mid-range restaurant (price level 2 of 4), so expect moderate prices for generous, shareable portions rather than fine-dining costs. Confirm current menu prices on-site since they can shift.
+    a: It's a mid-range restaurant, so expect moderate prices for generous, shareable portions rather than fine-dining costs. Confirm current menu prices on-site since they can shift.
   - q: What's the best time to visit to avoid crowds?
     a: Aim for an early lunch around 12:30–1pm on a weekday, or a dinner before 8pm; weekend 1–3pm and post-8pm slots are the busiest.
   - q: How long should I plan for a meal here?

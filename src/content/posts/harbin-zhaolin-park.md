@@ -1,9 +1,6 @@
 ---
 title: 'Zhaolin Park: Harbin Travel Guide'
-description: >-
-  Zhaolin Park in Harbin's Daoli District is a small lakeside garden best known
-  for its winter ice-lantern displays and, in warmer months, its quiet boating
-  lake and flower beds.
+description: Zhaolin Park, a block from Harbin's Central Street, is where the city's ice lantern shows began in 1963. What to expect in winter and the rest of the year.
 country: China
 region: Harbin
 category: attraction
@@ -29,120 +26,61 @@ gallery:
 place:
   id: ChIJbyFdXRaAQ14RlDSifHC3768
   name: Zhaolin Park
-  address: >-
-    377 Sen Lin Jie, Dao Li Qu, Ha Er Bin Shi, Hei Long Jiang Sheng, China,
-    150020
+  address: 377 Sen Lin Jie, Dao Li Qu, Ha Er Bin Shi, Hei Long Jiang Sheng, China, 150020
   rating: 4.2
   userRatingsTotal: 76
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=12677553169826460820&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=12677553169826460820&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 45.777671
   lng: 126.622982
-  busyness:
-    updated: 2026-09-13T00:00:00.000Z
-    weekdayBusy:
-      - 10
-    weekendQuiet:
-      - 17
-      - 18
-      - 19
-      - 20
-      - 21
-    weekendBusy:
-      - 7
-      - 8
-      - 9
-      - 10
-      - 11
-      - 14
-      - 15
-      - 16
-      - 17
-      - 22
-    venueId: ven_383637334348666953446c5234315141615258644679624a496843
 tags:
   - harbin
   - park
-quickAnswer: >-
-  Zhaolin Park in Harbin's Daoli District is a small lakeside garden best known
-  for its winter ice-lantern displays and, in warmer months, its quiet boating
-  lake and flower beds. It's an easy add-on to Zhongyang Street or the Flood
-  Control Monument, and it stays genuinely under-the-radar compared to Ice and
-  Snow World. Weekends are calmest from 6pm to 10pm; avoid the 7am–12pm, 2pm–6pm
-  and 10pm–11pm stretches when crowds build.
+quickAnswer: Zhaolin Park is a small old park in Harbin's Daoli District, a block from Central Street, and the place where the city's ice lantern shows began in 1963. The 53rd show is planned to open on December 30, 2026 with free entry; the park has been closed since December 17 while it's built, so check that it has opened before you go. Come after dark, when the ice is lit from inside, and give it about an hour. The nearest metro stop is Zhaolin Park on Line 3.
 faq:
-  - q: Where exactly is Zhaolin Park?
-    a: >-
-      At 377 Sen Lin Jie in Daoli District, Harbin, a short walk from the
-      southern end of Zhongyang Street's pedestrian shopping area.
-  - q: When is the quietest time to visit?
-    a: >-
-      Weekends between 6pm and 10pm are calmest. Weekends from 7am to 12pm, 2pm
-      to 6pm and 10pm to 11pm see the heaviest foot traffic, so avoid those
-      windows if you want space to yourself.
-  - q: Is Zhaolin Park worth it if I'm already visiting Ice and Snow World?
-    a: >-
-      Yes as a shorter add-on. It's smaller in scale with backlit ice lanterns
-      rather than massive ice-block structures, and takes under an hour to walk
-      through.
-  - q: What's there to do in summer?
-    a: >-
-      The lake used for winter ice lanterns becomes a boating pond with
-      paddleboat and rowboat rentals, plus flower beds and shaded paths good for
-      a short walk.
-  - q: How much time should I budget?
-    a: >-
-      About 45 minutes to an hour. It works best as a detour between Zhongyang
-      Street and the Flood Control Monument rather than a standalone
-      destination.
+  - q: Where is Zhaolin Park?
+    a: At 377 Senlin Street (森林街) in Daoli District, on the south bank of the river. It is a short walk from Central Street, and Zhaolin Park station on Metro Line 3 is close by.
+  - q: When do the ice lanterns open?
+    a: The city announced December 30, 2026 as the planned opening day. The park closed on December 17 for building work, and the final date was still to be confirmed on December 22. The show normally runs until the ice softens in February.
+  - q: Do I need a ticket for the ice lanterns?
+    a: No ticket is planned for this edition, which is announced as free. On very busy holidays the organisers can limit how many people come in, so allow some extra time.
+  - q: Should I see this or Harbin Ice and Snow World?
+    a: If you only have one evening, Ice and Snow World is the bigger spectacle. Zhaolin Park is the original, on a human scale, and it's easy to add to a walk along Central Street.
+  - q: Is it worth a visit outside winter?
+    a: As a quiet break, yes. There's a small lake with old wooden footbridges, and shade in summer. It isn't worth a special trip.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-18'
+updatedDate: '2026-12-28'
 ---
 
-Most visitors to Harbin funnel straight to Ice and Snow World and never notice this smaller park a short walk from Zhongyang Street. That's a mistake in winter, because Zhaolin Park was staging ice lantern displays before the giant ice-block megaparks existed, and it does so at a fraction of the scale, crowd, and price.
+## Where Harbin's ice lanterns began
 
-## What the park actually is
+The park was laid out in 1906, when Harbin was a young railway town. It took its present name in 1946, after General Li Zhaolin, who fought the Japanese occupation and is buried here.
 
-Zhaolin Park is a compact riverside garden in Daoli District, built around a small boating lake. In spring and summer it functions as an ordinary neighborhood park: paved paths, flower beds, willows along the water, older residents doing tai chi or playing cards on benches.
+In 1963 the park held its first ice lantern show, with lamps set inside blocks and figures of ice. That idea grew into the winter festival Harbin is now known for. The giant ice buildings have since moved across the river to Ice and Snow World, while Zhaolin Park has kept the older tradition of carved figures, small pavilions and lanterns among the trees.
 
-Come winter, the lake and paths fill with ice lantern sculptures, illuminated from within, ranging from folk-tale figures to animals and pagodas. It's Harbin's original ice-lantern showcase, older in concept than the newer ice parks the city is now famous for.
+## This winter's show
 
-## Getting there and timing your visit
+The 53rd ice lantern garden party is planned to start on December 30, 2026, and entry is announced as free. The park has been closed since December 17 while the carvers work. If you're in Harbin around New Year, ask your hotel whether it has opened, or walk past the gate from Central Street.
 
-The address is 377 Sen Lin Jie, Daoli District, close enough to Zhongyang Street's pedestrian shopping strip to fold into the same walk. Most visitors combine it with Zhongyang Street, the Flood Control Monument, or a stroll along the Songhua River embankment.
+Last winter the show was open from 10am to 9pm. By day you can see the carving. The lamps go on as it gets dark, which is just before 4pm around New Year, and that's when most people come.
 
-Weekends see the heaviest footfall from 7am to 12pm, 2pm to 6pm and 10pm to 11pm, so if you want the paths to yourself, aim for 6pm to 10pm instead. That evening window has the added benefit of catching the ice lanterns lit up after dark in winter, which is when they're actually worth seeing.
+## Getting there
 
-Plan on 45 minutes to an hour here. It's not a full-day destination, more a quiet detour between bigger sights.
+- **On foot**: about five minutes from Central Street
+- **Metro**: Zhaolin Park station on Line 3
+- **Taxi**: show the driver 兆麟公园, 道里区森林街
 
-## Ice lanterns versus the big ice parks
+Some map apps mix this park up with Harbin Ice and Snow World, which is on the other side of the river. If you want the big ice city, take Metro Line 2 to its own station.
 
-If you're choosing between Zhaolin Park and Ice and Snow World or the Sun Island ice sculpture grounds, know what each one offers:
+## An evening around the park
 
-- Zhaolin Park: smaller ice lanterns, backlit rather than built from massive ice blocks, walkable in under an hour, far fewer visitors
-- Ice and Snow World: huge illuminated ice-block architecture, higher ticket price, long queues, best for scale and photos
-- Sun Island: daytime snow sculptures, more spread out, requires more walking
+Start with the riverfront at the Flood Control Monument while it's light, walk down Central Street, and turn off to the park once the lamps are on. An hour is enough for the lanterns, and Central Street has plenty of places to warm up afterwards.
 
-Many visitors do both a big ice park and Zhaolin Park on the same trip, treating this one as the low-key, unhurried counterpart.
+Dress for standing still. January evenings are often below minus 20°C (-4°F), and there is less heated space here than at the big ice park. Shoes need grip, because the paths are packed snow.
 
-## Boating on the lake in warmer months
+## The rest of the year
 
-From spring through early autumn, the same lake that hosts winter's ice lanterns turns into a small boating pond. Paddleboats and rowboats are available for rent by the hour, a low-key way to spend twenty minutes if you're walking off a meal from Zhongyang Street's bakeries nearby.
+From spring to autumn this is an ordinary neighbourhood park. People do tai chi in the morning, play cards on the benches and walk around the lake. Three wooden footbridges by a Russian engineer have survived from the early years.
 
-The flower beds along the paths peak in late spring, and the willows over the water give the whole park a shaded, unhurried feel compared to the open plazas of Harbin's bigger attractions.
-
-## Finding your footing without a tour guide
-
-There's no ticket booth drama here and no need to book ahead. Entry has historically been low-cost or free for the park itself, though winter ice-lantern events sometimes carry a small separate admission; check current signage or ask at the gate since this can change season to season.
-
-Cash and mobile payment (WeChat Pay or Alipay) both work for boat rentals and any vendor carts near the entrance, as they do everywhere in Harbin. Locals treat this as a place to pass through rather than linger over souvenirs, so don't expect much beyond a few snack stalls.
-
-If you're visiting for the ice lanterns, wear the same serious winter layers you'd bring to any outdoor Harbin attraction. Temperatures here regularly drop well below freezing, and unlike the bigger ice parks there's less indoor shelter to duck into if you get cold.
-
-## Why it's worth the detour
-
-Zhaolin Park won't anchor a Harbin itinerary on its own, and it isn't trying to. What it offers is a low-pressure, low-crowd counterpoint to the city's bigger, pricier ice attractions, plus a genuinely pleasant lakeside walk once the snow melts.
-
-Pair it with Zhongyang Street for the architecture and food, add the Flood Control Monument for the river view, and use Zhaolin Park as the quiet interval between the two.
+It suits a half-hour pause between Central Street and Saint Sophia Cathedral.

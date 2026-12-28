@@ -66,7 +66,7 @@ quickAnswer: >-
   11am–4pm on weekends is when the line backs up into the market aisle.
 faq:
   - q: What's the best time to visit Jack's Fish Spot?
-    a: Go between 8am and 10am, or from 5pm to 6pm on weekdays and Saturday. The forecast flags no standout busy hour on weekdays, but weekends between 11am and 4pm see the longest lines, so avoid that stretch if you can.
+    a: Go between 8am and 10am, or from 5pm to 6pm on weekdays and Saturday. Weekdays have no standout busy hour, but weekends between 11am and 4pm see the longest lines, so avoid that stretch if you can.
   - q: How do I get there by public transit?
     a: The nearest major stop is Westlake Station on Link light rail, about a 10-minute walk through downtown to Pike Place Market. The stall is at 1514 Pike Pl, inside the main market arcade.
   - q: Is it expensive?
@@ -77,7 +77,7 @@ faq:
     a: The clam chowder is the signature order, but a fresh crab cocktail or a dozen oysters shucked to order are the better choice if you want to taste what's actually fresh that day.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-20'
+updatedDate: '2026-12-28'
 ---
 ## Why go
 
@@ -87,23 +87,23 @@ You order at the counter, someone in an apron and rubber boots hands you a paper
 
 ## Getting there
 
-The stall sits at 1514 Pike Pl, right in the thick of the market's main arcade, a few doors down from the original Starbucks and across from the fish-throwing stand everyone photographs. The closest transit stop is Westlake Station (Link light rail and the downtown bus tunnel), about a 10-minute walk downhill through Westlake Park and Pike Street. If you're coming by car, the Pike Place Market Garage on Western Ave is the most practical option, though on weekends it fills fast, arriving before 10am solves that problem too.
+The stall sits at 1514 Pike Pl, right in the thick of the market's main arcade, a few doors down from the original Starbucks and across from the fish-throwing stand everyone photographs. The closest transit stop is Westlake Station (Link light rail and the downtown bus tunnel), about a 10-minute walk downhill through Westlake Park and Pike Street. If you're coming by car, the Pike Place Market Garage on Western Ave is the most practical option, though on weekends it fills fast; arriving before 10am solves that problem too.
 
 ## What to eat
 
-The clam chowder is the anchor order: a thick, cream-based bowl studded with real clams, served in a bread bowl if you want the extra carbs. From there, the fun is in the shellfish, a crab cocktail with lump Dungeness meat, a dozen oysters shucked to order, or a smoked salmon sandwich that leans more savory than sweet. If you're feeling adventurous, the tanks up front hold live geoduck and spot prawns, and the staff will steam a whole crab for you to pick apart at one of the few stand-up counters nearby.
+The clam chowder is the anchor order: a thick, cream-based bowl studded with real clams, served in a bread bowl if you want the extra carbs. From there, the fun is in the shellfish: a crab cocktail with lump Dungeness meat, a dozen oysters shucked to order, or a smoked salmon sandwich that leans more savory than sweet. If you're feeling adventurous, the tanks up front hold live geoduck and spot prawns, and the staff will steam a whole crab for you to pick apart at one of the few stand-up counters nearby.
 
 Portions are sized for a market lunch, not a sit-down dinner. This is a stop between browsing produce stalls, not a leisurely meal.
 
 ## When to go
 
-Jack's keeps consistent hours, opening early in the morning and closing in the early evening most days. The typical foot traffic backs this up. Both weekdays and weekends are calmest earlier in the day, but crowds build fast once the cruise-ship and tour-bus crowd arrives. On weekends specifically, 11am to 4pm is the peak crush, with lines spilling into the market's main aisle and the counter staff working at full tilt just to keep pace.
+Jack's keeps consistent hours, opening early in the morning and closing in the early evening most days. Both weekdays and weekends are calmest early in the day, but crowds build fast once the cruise-ship and tour-bus crowd arrives. On weekends specifically, 11am to 4pm is the peak crush, with lines spilling into the market's main aisle and the counter staff working at full tilt just to keep pace.
 
 If you want to actually see the fish being cut rather than just the backs of other tourists' heads, get there within the first hour or two of opening.
 
 ## How to visit like a local
 
-This is a well-known market stop, not a hidden find, plenty of regulars and market workers eat here, but so does most of Pike Place's daily foot traffic, so don't expect to have the counter to yourself. The trick locals use is timing: come at opening, before the tour groups arrive, order quickly, and eat standing at the market's outdoor rail rather than waiting for a seat that doesn't really exist.
+This is a well-known market stop, not a hidden find: plenty of regulars and market workers eat here, but so does most of Pike Place's daily foot traffic, so don't expect to have the counter to yourself. The trick locals use is timing: come at opening, before the tour groups arrive, order quickly, and eat standing at the market's outdoor rail rather than waiting for a seat that doesn't really exist.
 
 Payment is straightforward. Cash or card both work, and there's no real tipping ritual beyond dropping change in the jar if the counter has one, since this is takeout-style service, not a table with a server. Ordering is simple: look at the chalkboard, know roughly what you want before you reach the counter (the line moves fast and staff appreciate a quick decision), and don't be shy about asking what's freshest that day. The answer changes with the tide and the boats.
 

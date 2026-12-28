@@ -71,7 +71,7 @@ faq:
       The ArtScience Museum, the Sands SkyPark, and the nightly Spectra light
       show along the waterfront are all within walking distance.
 aiGenerated: true
-updatedDate: '2026-12-16'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
@@ -88,7 +88,7 @@ If you're coming from the Marina Bay financial district or Gardens by the Bay, i
 
 ## What to see and eat
 
-The menu blends European small plates with a cocktail list built around theatrical presentation, smoke, dry ice, and elaborate garnishes are part of the draw here, not just the drinks themselves. Expect a mix of shareable bites suited to grazing over a few hours: charcuterie-style boards, seafood small plates, and a selection of steaks and pastas for those wanting a fuller meal.
+The menu blends European small plates with a cocktail list built around theatrical presentation: smoke, dry ice and elaborate garnishes are part of the draw here, not just the drinks themselves. Expect a mix of shareable bites suited to grazing over a few hours: charcuterie-style boards, seafood small plates, and a selection of steaks and pastas for those wanting a fuller meal.
 
 The bar program is the headline act, with signature cocktails often built to be visually striking as well as well-balanced. Because Le Noir is inside the Marina Bay Sands complex, it pairs naturally with a night that also includes the Sands SkyPark, the casino floor, or a stroll along the waterfront promenade toward the Merlion and the Helix Bridge.
 

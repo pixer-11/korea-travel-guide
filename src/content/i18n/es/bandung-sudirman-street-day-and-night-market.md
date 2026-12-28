@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bandung-sudirman-street-day-and-night-market
-srcHash: '991db1f2421a'
+srcHash: '6040152ceb5d'
 title: 'Mercado Diurno y Nocturno de la Calle Sudirman: dónde comer en Bandung'
 description: El Mercado Diurno y Nocturno de la Calle Sudirman (Jl. Sudirman No.107, Karanganyar, Astanaanyar) es un extenso y muy popular patio de comidas en el oeste de Bandung, donde los bocados callejeros chino-indonesios convivan con puestos halal.
 quickAnswer: El Mercado Diurno y Nocturno de la Calle Sudirman (Jl. Sudirman No.107, Karanganyar, Astanaanyar) es un extenso y muy popular patio de comidas en el oeste de Bandung, donde los bocados callejeros chino-indonesios convivan con puestos halal. Conviene ir un día de semana, entre las 17:00 y las 19:00, para evitar la avalancha del fin de semana; conviene llevar efectivo en billetes pequeños y probar un poco de varios puestos en lugar de sentarse a comer un solo plato grande, ya que la idea es ir picando de aquí y de allá. Basta con reservar entre una hora y noventa minutos, y conviene combinar la visita con un paseo previo por las antiguas casas-tienda de Jl. Sudirman.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo se llega al Mercado Diurno y Nocturno de la Calle Sudirman?
     a: Se encuentra en Jl. Sudirman No.107, en Astanaanyar, a unos 10-15 minutos en taxi o en Gojek/Grab desde la Estación de Bandung (Stasiun Bandung). No hay conexión ferroviaria directa, así que las aplicaciones de transporte con conductor son la opción más práctica.
   - q: ¿Cuánto cuesta comer allí?
-    a: 'Es un lugar de comida callejera de precio económico a moderado (nivel 2 de 4): la mayoría de los platos son baratos en cada puesto, y la estrategia recomendada es pedir varias porciones pequeñas en distintos vendedores en lugar de una sola comida grande.'
+    a: 'Es un lugar de comida callejera de precio económico a moderado: la mayoría de los platos son baratos en cada puesto, y la estrategia recomendada es pedir varias porciones pequeñas en distintos vendedores en lugar de una sola comida grande.'
   - q: ¿Cuál es el mejor momento para ir y evitar las multitudes?
     a: Las primeras horas de la noche entre semana, aproximadamente de 17:00 a 19:00, son más tranquilas que las noches de viernes y sábado, cuando se concentra la mayor cantidad de gente. El mercado funciona de día y de noche, pero es por la noche cuando la mayoría de los puestos están en pleno apogeo.
   - q: ¿Hay comida halal disponible?

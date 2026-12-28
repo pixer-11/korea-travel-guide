@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: marina-bay-skypark-observation-deck
-srcHash: 'c3613f40688f'
+srcHash: 'affcdcafd5d9'
 title: 'SkyPark Observation Deck: Guía de viaje de Marina Bay'
 description: 'El SkyPark Observation Deck se encuentra en lo alto de la Torre 3 de Marina Bay Sands, a 56 pisos de altura, y ofrece el panorama emblemático de Singapur: los Supertrees de Gardens by the Bay, el Singapore Flyer y el horizonte del centro de la ciudad en una sola vista panorámica.'
 quickAnswer: 'El SkyPark Observation Deck se encuentra en lo alto de la Torre 3 de Marina Bay Sands, a 56 pisos de altura, y ofrece el panorama emblemático de Singapur: los Supertrees de Gardens by the Bay, el Singapore Flyer y el horizonte del centro de la ciudad en una sola vista panorámica. Compra las entradas con horario asignado en línea con antelación, llega entre 30 y 45 minutos antes del atardecer, y calcula unos 45–60 minutos en la parte superior. Es una de las atracciones más visitadas de la ciudad (4.6 estrellas, casi 14,000 reseñas), así que espera encontrar aglomeraciones y planifica en consecuencia en lugar de esperar tranquilidad.'
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuál es la mejor hora del día para visitarlo?
     a: El final de la tarde hasta el atardecer ofrece la mejor combinación de luz diurna y vistas del horizonte que se transforman en la iluminación nocturna. Los días laborables suelen tener menos aglomeraciones que los fines de semana y días festivos.
   - q: ¿Cuánto tiempo debería planear pasar allí?
-    a: La mayoría de los visitantes pasa entre 45 minutos y una hora recorriendo la plataforma y tomando fotos; suma tiempo extra si planeas comer o beber en CÉ LA VI, en el mismo nivel.
+    a: La mayoría de los visitantes pasa entre 45 minutos y una hora recorriendo la plataforma y tomando fotos; suma tiempo extra si planeas comer o beber en CÉ LA VI, un nivel más arriba.
   - q: ¿Qué hay cerca para combinar con la visita?
     a: Gardens by the Bay (el Supertree Grove y los invernaderos Flower Dome/Cloud Forest) está justo al lado y es visible desde la plataforma, mientras que el Helix Bridge y el Singapore Flyer están a un corto paseo o a una parada de MRT a través de la estación Promenade.
 ---
@@ -32,11 +32,11 @@ Se accede a la plataforma de observación a través del vestíbulo de la Torre 3
 
 ## Qué ver y hacer
 
-El principal atractivo es simplemente la vista, pero tómate el tiempo de recorrer toda la plataforma en lugar de quedarte en la primera barandilla: la perspectiva cambia drásticamente entre el lado de Gardens by the Bay y el lado del CBD/Marina Barrage. Lleva un teléfono o una cámara con lente gran angular; el diseño de borde infinito de la plataforma (que recuerda a la piscina en la azotea un nivel más abajo, reservada para huéspedes del hotel) permite conseguir la foto clásica si se hace cerca del atardecer.
+El principal atractivo es simplemente la vista, pero tómate el tiempo de recorrer toda la plataforma en lugar de quedarte en la primera barandilla: la perspectiva cambia por completo entre el lado de Gardens by the Bay y el de la ciudad. Lleva un teléfono o una cámara con lente gran angular y ve cerca del atardecer para conseguir la foto clásica del horizonte. La famosa piscina infinita está un nivel más arriba, en el 57, y solo pueden usarla los huéspedes del hotel.
 
-El Nivel 56 también alberga dos locales gastronómicos de categoría, el SkyBar y restaurante CÉ LA VI, que algunos visitantes utilizan como una forma alternativa de acceder a la vista (con la compra de comida o bebida) sin necesidad de una entrada independiente al observatorio; vale la pena comparar costos y requisitos de reserva antes de decidir qué opción te conviene más.
+Hay quien va directamente a CÉ LA VI, el restaurante y bar de azotea del nivel 57 de la misma torre, y disfruta de la vista con una copa o una comida. Tiene su propia recepción en el nivel 1, y la entrada de la plataforma no da acceso.
 
-Calcula pasar entre 45 minutos y una hora en la parte superior, más tiempo si hay cola para hacer fotos en horas punta.
+Calcula pasar entre 45 minutos y una hora en la plataforma, más tiempo si hay cola para hacer fotos en horas punta.
 
 ## Cuándo ir
 

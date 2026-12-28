@@ -79,7 +79,7 @@ Taxis and ride-hail apps can drop off directly at Marina Gardens Drive, close to
 
 As the name promises, satay is the headline act. Look for stalls grilling skewered chicken, mutton, and beef over charcoal, served with the classic sides of pressed rice cakes (ketupat), cucumber, raw onion, and peanut sauce. Beyond satay, expect the standard hawker repertoire: char kway teow, Hainanese chicken rice, laksa, oyster omelette, roti prata, and fresh coconuts, alongside international counters serving Western grills, Japanese, and Thai food.
 
-It's a graze-and-share format, order a few dishes from different stalls, grab a shared table, and eat under the open sky with views toward the Supertree structures. Portions and pricing sit in the mid-range hawker bracket (price level 2), so a casual meal for one typically runs cheaper than sit-down restaurants elsewhere in Marina Bay, though exact prices vary by stall and should be checked at the counter.
+It's a graze-and-share format, order a few dishes from different stalls, grab a shared table, and eat under the open sky with views toward the Supertree structures. Portions and pricing sit in the mid-range hawker bracket, so a casual meal for one typically runs cheaper than sit-down restaurants elsewhere in Marina Bay, though exact prices vary by stall and should be checked at the counter.
 
 ## When to go
 

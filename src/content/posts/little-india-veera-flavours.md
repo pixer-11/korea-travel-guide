@@ -78,30 +78,17 @@ quickAnswer: >-
   5-minute walk from Little India MRT (Exits A or E).
 faq:
   - q: How do I get to Veera Flavours by public transport?
-    a: >-
-      Take the MRT to Little India Station (North East Line or Downtown Line),
-      leave via Exit A or Exit E, and walk about 5 minutes to 41 Kerbau Road.
+    a: Take the MRT to Little India Station (North East Line or Downtown Line), leave via Exit A or Exit E, and walk about 5 minutes to 41 Kerbau Road.
   - q: How much does a meal cost?
-    a: >-
-      It's mid-range for Singapore (price level 2 of 4), so expect an affordable
-      banana-leaf meal or dosa, with thali sets costing a bit more depending on
-      the spread.
+    a: It's mid-range for Singapore, so expect an affordable banana-leaf meal or dosa, with thali sets costing a bit more depending on the spread.
   - q: What's the best dish to order?
-    a: >-
-      The banana-leaf meal is the signature order — rice with a variety of
-      curries, sambar, rasam, and pickle. Dosas are a quicker, equally popular
-      option.
+    a: The banana-leaf meal is the signature order — rice with a variety of curries, sambar, rasam, and pickle. Dosas are a quicker, equally popular option.
   - q: When is it least crowded?
-    a: >-
-      Weekday early lunch (just after opening) or after 2:30pm tends to be
-      quieter. Avoid weekday noon-1:30pm and Sunday evenings, when Little India
-      is busiest.
+    a: Weekday early lunch (just after opening) or after 2:30pm tends to be quieter. Avoid weekday noon-1:30pm and Sunday evenings, when Little India is busiest.
   - q: What else is nearby?
-    a: >-
-      Campbell Lane's flower stalls, the Sri Veeramakaliamman Temple, and Tekka
-      Centre hawker market are all within a 5-10 minute walk.
+    a: Campbell Lane's flower stalls, the Sri Veeramakaliamman Temple, and Tekka Centre hawker market are all within a 5-10 minute walk.
 aiGenerated: true
-updatedDate: '2026-12-14'
+updatedDate: '2026-12-28'
 ---
 
 ## Why Veera Flavours

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: seattle-biang-biang-noodles
-srcHash: 'f86fdd5d3996'
+srcHash: 'f9cdf60cc7f1'
 title: Biang Biang Noodles：西雅图美食指南（4.5★）
 description: 来国会山（Capitol Hill）E Pike St 上的Biang Biang Noodles，尝尝手工摔打的宽面裹满辣椒油，再配上饺子和包子，坐在热闹的工业风餐厅里大快朵颐。4.5★（1,638条评价）。看看食客怎么说、营业时间和实用建议。
 quickAnswer: 来国会山（Capitol Hill）E Pike St 上的Biang Biang Noodles，尝尝手工摔打的宽面裹满辣椒油，再配上饺子和包子，坐在热闹的工业风餐厅里大快朵颐。工作日上午11:30–下午3:00或周末刚开门的上午11:30前来最为清静——尽量避开周五、周六的下午4点–晚上9点，这段时间排队会很长。

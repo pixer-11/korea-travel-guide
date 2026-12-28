@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: los-angeles-santa-monica-pier
-srcHash: '6d5fca1e0916'
+srcHash: '5ef4e4239c4a'
 title: 'Muelle de Santa Mónica: Guía de Viaje de Los Ángeles'
 description: El Muelle de Santa Mónica (Santa Monica Pier) es el icónico muelle de madera situado en el extremo oeste de la Ruta 66, sede de la noria de Pacific Park, una sala de juegos, un pequeño acuario y una hilera de puestos de comida frente al mar.
 quickAnswer: El Muelle de Santa Mónica (Santa Monica Pier) es el icónico muelle de madera situado en el extremo oeste de la Ruta 66, sede de la noria de Pacific Park, una sala de juegos, un pequeño acuario y una hilera de puestos de comida frente al mar. Caminar por él es gratis (las atracciones y el acuario tienen costo aparte), y los fines de semana se llena de verdad después del mediodía; llega antes de las 11 a.m. para verlo como lo hacen los locales, en las horas tranquilas de la mañana antes de que lleguen las multitudes.
@@ -34,7 +34,7 @@ Si vas en auto, prepárate para pagar estacionamiento en los propios lotes del m
 
 ## Qué ver y hacer
 
-Comienza en el arco: el letrero iluminado del muelle es la foto clásica, mejor tomada mirando hacia el este con las montañas de fondo. Camina a lo largo del muelle hacia el agua, donde los pescadores lanzan sus cañas desde la baranda del extremo sin necesidad de licencia de pesca (la ley estatal de California exime a los muelles públicos).
+Comienza en el arco: el letrero iluminado de la entrada, en Ocean Avenue, es la foto clásica, tomada desde la calle con el muelle y el mar de fondo. Camina a lo largo del muelle hacia el agua, donde los pescadores lanzan sus cañas desde la baranda del extremo sin necesidad de licencia de pesca (la ley estatal de California exime a los muelles públicos).
 
 Las atracciones de Pacific Park tienen un precio de entrada separado del acceso general al muelle, que es gratuito; solo se paga si te subes a una atracción o entras al acuario. Calcula una hora solo para pasear, más tiempo si los niños quieren subirse a las atracciones o si quieres sentarte a comer tacos de pescado o un helado mientras observas a los surfistas abajo.
 

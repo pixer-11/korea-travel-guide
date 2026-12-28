@@ -58,13 +58,7 @@ place:
 tags:
   - da nang
   - trendy cafe
-quickAnswer: >-
-  XLIII Specialty Coffee is a sprawling, design-forward café in the Ngũ Hành Sơn
-  district of Da Nang, close to the Marble Mountains and a short ride from My
-  Khe Beach. Go on a weekday morning to beat the crowds and claim a spot in its
-  photogenic seating areas, budget a bit more than a typical Vietnamese cà phê
-  stop (priceLevel 3), and plan on staying at least an hour to actually enjoy
-  the space rather than just snap photos.
+quickAnswer: XLIII Specialty Coffee is a sprawling, design-forward café in the Ngũ Hành Sơn district of Da Nang, close to the Marble Mountains and a short ride from My Khe Beach. Go on a weekday morning to beat the crowds and claim a spot in its photogenic seating areas, budget a bit more than a typical Vietnamese cà phê stop, and plan on staying at least an hour to actually enjoy the space rather than just snap photos.
 faq:
   - q: How do I get to XLIII Specialty Coffee from central Da Nang?
     a: Use Grab or a taxi for a straightforward 10–15 minute ride to Ngũ Hành Sơn district; motorbike is also common if you're comfortable riding in Vietnamese traffic.
@@ -77,7 +71,7 @@ faq:
   - q: Can I combine this with other Da Nang attractions?
     a: Yes, it's close to the Marble Mountains and a short ride from My Khe Beach, making it an easy midday stop between the two.
 aiGenerated: true
-updatedDate: '2026-12-02'
+updatedDate: '2026-12-28'
 draft: true
 ---
 

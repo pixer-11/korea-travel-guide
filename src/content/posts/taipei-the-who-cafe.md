@@ -46,13 +46,13 @@ faq:
   - q: When is the quietest time to visit?
     a: Weekday mornings, especially right after opening and before noon, are calmest. Weekend afternoons see the heaviest brunch crowds, so avoid arriving after midday on Saturday or Sunday if you want a table without waiting.
   - q: How much should I budget and how do I pay?
-    a: It's a mid-range cafe (price level 2 of 4), so expect to pay roughly what you would at a good Western-style brunch spot in Taipei. Cards are generally accepted, but it's wise to carry some cash as backup, as is common practice across Taipei's smaller cafes.
+    a: It's a mid-range cafe, so expect to pay roughly what you would at a good Western-style brunch spot in Taipei. Cards are generally accepted, but it's wise to carry some cash as backup, as is common practice across Taipei's smaller cafes.
   - q: How long should I plan to stay?
     a: Most visits run 1–2 hours. This is a sit-and-linger cafe with brunch-style portions, not a quick coffee stop, especially given the second-floor seating is worth taking your time in.
   - q: What's nearby if I want to make a morning of it?
     a: Da'an Forest Park and Yongkang Street's food stalls and dessert shops are both within easy walking distance, making this a good anchor for a slower-paced Da'an District morning.
 aiGenerated: true
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-28'
 ---
 ## Why go
 

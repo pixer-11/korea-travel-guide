@@ -85,7 +85,7 @@ faq:
     a: The Duomo di Siena and its striped bell tower are a short walk away, as is the Piazza Salimbeni and the winding shopping streets of Via di Città and Banchi di Sopra.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-20'
+updatedDate: '2026-12-28'
 ---
 
 ## Why the Campo still stops you
@@ -96,7 +96,7 @@ Nine white travertine lines run down through the paving, radiating from the Font
 
 ## What you're actually looking at
 
-The dominant note is the Palazzo Pubblico, Siena's Gothic town hall, its facade a rhythm of pointed arches and mullioned windows in that same warm brick. Rising from it, the Torre del Mangia climbs over 300 feet, one of the tallest medieval towers in Italy, built lower than Florence's towers by deliberate civic agreement, Sienese pride runs deep, but so did the old rivalry-management.
+The dominant note is the Palazzo Pubblico, Siena's Gothic town hall, its facade a rhythm of pointed arches and mullioned windows in that same warm brick. Rising from it, the Torre del Mangia climbs 87 metres (285 feet), or 102 with its lightning rod, which makes it one of the tallest medieval towers in Italy. It was built to reach the same height as the cathedral up the hill, a sign that church and city government were equals.
 
 Inside the palazzo, the Museo Civico holds Simone Martini's Maestà and Ambrogio Lorenzetti's Allegory of Good and Bad Government, frescoes worth the ticket on their own. At the top of the square, the Fonte Gaia is a 15th-century marble fountain (the current panels are copies; the Renaissance originals live in the loggia of Santa Maria della Scala across the way) that still marks the end of Siena's old aqueduct system.
 

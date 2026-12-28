@@ -49,13 +49,13 @@ faq:
   - q: What should I order?
     a: Anchovy pintxos are the whole point. Try a mix of toppings like cream cheese and seaweed, foie gras, or spider crab, paired with a glass of txakoli.
   - q: How much does it cost?
-    a: It's mid-range for the Old Town (price level 2 of 4), not the cheapest pintxos bar, but reasonable given the quality of the anchovies.
+    a: It's mid-range for the Old Town, not the cheapest pintxos bar, but reasonable given the quality of the anchovies.
   - q: Is there seating?
     a: Mainly standing room at the bar; it's designed for a quick stop rather than a long sit-down meal.
   - q: What's the best time to visit?
     a: Arrive right at opening for lunch (around 1pm) or dinner (around 8pm) to beat the crowds, since it fills up quickly with locals and visitors alike.
 aiGenerated: true
-updatedDate: '2026-11-15'
+updatedDate: '2026-12-28'
 ---
 ## Why Bar Txepetxa matters
 

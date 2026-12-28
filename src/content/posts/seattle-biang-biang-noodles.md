@@ -66,7 +66,7 @@ heroImage:
   focus:
     x: 50
     'y': 25
-updatedDate: '2026-11-21'
+updatedDate: '2026-12-28'
 ---
 
 You smell the chili oil before you see the door. On E Pike St in Capitol Hill, Biang Biang Noodles sits behind a wide storefront window, steam fogging the glass even in summer.
@@ -113,4 +113,4 @@ Biang Biang Noodles is known well beyond Capitol Hill regulars, so weekend dinne
 
 The most common mistake newcomers make is treating this like a quick grab-and-go stop. The noodles take a few minutes to hand-pull and slap fresh, and the room is built for lingering over several small plates. Budget 45 minutes to an hour, not a rushed 15-minute bowl.
 
-If you're weather-permitting and exploring the neighborhood afterward, Capitol Hill's Pike-Pine corridor has bars, record shops, and Cal Anderson Park within a few blocks, an easy way to walk off a spicy, garlicky bowl of biangbiang noodles before heading back downtown.
+If the weather is good and you want to explore the neighborhood afterward, Capitol Hill's Pike-Pine corridor has bars, record shops, and Cal Anderson Park within a few blocks, an easy way to walk off a spicy, garlicky bowl of biangbiang noodles before heading back downtown.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: san-sebastian-bar-txepetxa
-srcHash: '0afa7817f382'
+srcHash: 'c8d8386996a2'
 title: 'Bar Txepetxa: dónde comer en San Sebastián'
 description: 'Bar Txepetxa, en Arrandegi Kalea 5, en la Parte Vieja de San Sebastián, es un bar de pintxos construido en torno a una única especialidad: las anchoas, servidas de una docena de maneras distintas.'
 quickAnswer: 'Bar Txepetxa, en Arrandegi Kalea 5, en la Parte Vieja de San Sebastián, es un bar de pintxos construido en torno a una única especialidad: las anchoas, servidas de una docena de maneras distintas. Ve temprano (a la 1pm o a las 8pm) para hacerte con un hueco en la barra, pide 3-4 pintxos de anchoa con una copa de txakoli, y calcula unos 20-30 minutos de pie en la barra: es una parada dentro de un recorrido de pintxos, no una comida para sentarse con calma.'
@@ -11,7 +11,7 @@ faq:
   - q: ¿Qué debería pedir?
     a: 'Los pintxos de anchoa son la razón de ser del lugar: prueba una variedad de coberturas como queso crema y algas, foie gras o txangurro (centollo), acompañados de una copa de txakoli.'
   - q: ¿Cuánto cuesta?
-    a: 'Es de precio medio para la Parte Vieja (nivel de precio 2 de 4): no es el bar de pintxos más barato, pero resulta razonable dada la calidad de las anchoas.'
+    a: 'Es de precio medio para la Parte Vieja: no es el bar de pintxos más barato, pero resulta razonable dada la calidad de las anchoas.'
   - q: ¿Hay sitio para sentarse?
     a: Principalmente se come de pie en la barra; está pensado para una parada rápida y no para una comida larga sentado.
   - q: ¿Cuál es el mejor momento para ir?

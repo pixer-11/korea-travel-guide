@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: rome-villa-borghese
-srcHash: 'bcc45905a0f7'
+srcHash: '35e631a15acd'
 title: 'Villa Borghese: Guía de viaje de Roma (4,6★)'
 description: 'Villa Borghese es el gran parque central de Roma, extendido sobre la colina que va desde la Escalinata de la Plaza de España y la Piazza del Popolo hasta la Galería Borghese y el zoo. 4,6★ (96.807 opiniones): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Villa Borghese es el gran parque central de Roma, extendido sobre la colina que va desde la Escalinata de la Plaza de España y la Piazza del Popolo hasta la Galería Borghese y el zoo. La entrada al parque es gratuita y permanece abierto desde primera hora de la mañana hasta las 23:00, siendo las horas más tranquilas, tanto entre semana como los fines de semana, antes de las 10:00. Si solo va a pasear por los jardines, calcule medio día; si además visita la Galería Borghese, para la que se necesita entrada con horario reservado con antelación, resérvese el día completo.
@@ -42,7 +42,7 @@ La propia Piazza di Siena es un amplio anfiteatro de césped que en mayo acoge e
 
 ## Cuándo ir para evitar las aglomeraciones
 
-Villa Borghese recibe una gran afluencia los fines de semana, con el tramo de mayor actividad entre las 10:00 y las 20:00 los sábados y domingos. Tanto entre semana como los fines de semana, las horas más tranquilas son las primeras de la mañana y las últimas de la tarde, dentro del horario general de 7:00 a 23:00, fuera de ese pico del mediodía.
+Villa Borghese recibe una gran afluencia los fines de semana, con el tramo de mayor actividad entre las 10:00 y las 20:00 los sábados y domingos. Tanto entre semana como los fines de semana, las horas más tranquilas son las primeras de la mañana y las de la noche.
 
 Llegar justo a la apertura, antes de que aparezcan los grupos turísticos y las familias, es la manera más sencilla de tener para uno solo las avenidas cercanas al lago. Si su prioridad es la Galería Borghese, reserve la franja horaria más temprana posible: el propio ritmo del museo hace que se vacíe más avanzado el día, a medida que los visitantes de un solo día se desplazan hacia otros puntos de interés.
 

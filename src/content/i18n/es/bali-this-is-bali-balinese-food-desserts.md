@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: bali-this-is-bali-balinese-food-desserts
-srcHash: '39d84069068f'
+srcHash: 'badf19520d2a'
 title: 'This Is Bali - Comida y postres balineses: dónde comer'
 description: This Is Bali es un restaurante indonesio informal y muy bien valorado en Jl.
-quickAnswer: This Is Bali es un restaurante indonesio informal y muy bien valorado en Jl. Goutama, en el centro de Ubud, conocido por sus clásicos balineses asequibles como el babi guling, el nasi campur y postres tradicionales como el dadar gulung y el bubur injin. Con una valoración de 4.9 basada en más de 18,000 opiniones y precios de rango medio (nivel de precio 2), es extremadamente popular, así que hay que contar con esperar en las horas punta de almuerzo y cena. Lo mejor es ir temprano o a media tarde, pedir una combinación de platos salados y dulces para compartir, y rematar la comida con un paseo por la calle de cafés y librerías de Jl. Goutama.
+quickAnswer: This Is Bali es un restaurante indonesio informal y muy bien valorado en Jl. Goutama, en el centro de Ubud, conocido por sus clásicos balineses asequibles como el babi guling, el nasi campur y postres tradicionales como el dadar gulung y el bubur injin. Con una valoración de 4.9 basada en más de 18,000 opiniones y precios de rango medio, es extremadamente popular, así que hay que contar con esperar en las horas punta de almuerzo y cena. Lo mejor es ir temprano o a media tarde, pedir una combinación de platos salados y dulces para compartir, y rematar la comida con un paseo por la calle de cafés y librerías de Jl. Goutama.
 faq:
   - q: ¿Necesito reservar en This Is Bali en Ubud?
     a: No suele ser necesario, pero dada su popularidad (valoración de 4.9, más de 18,000 opiniones), llegar fuera de las horas punta de almuerzo (12–2pm) y cena (7–8:30pm) es la mejor manera de evitar la espera sin reservar.
   - q: ¿Cuánto cuesta una comida?
-    a: Tiene precios de rango medio para Ubud (nivel de precio 2 de 4), lo que lo hace asequible o moderado según estándares internacionales. Conviene revisar los precios exactos en el menú al llegar, ya que pueden cambiar.
+    a: Tiene precios de rango medio para Ubud, lo que lo hace asequible o moderado según estándares internacionales. Conviene revisar los precios exactos en el menú al llegar, ya que pueden cambiar.
   - q: ¿Cómo se llega a This Is Bali desde el centro de Ubud?
     a: Está en Jl. Goutama No. 2, a solo 5–15 minutos caminando desde la mayoría de los alojamientos del centro de Ubud, cerca de Ubud Palace y Ubud Market.
   - q: ¿Qué debería pedir en una primera visita?

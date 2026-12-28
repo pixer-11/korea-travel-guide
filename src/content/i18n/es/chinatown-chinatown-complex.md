@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chinatown-chinatown-complex
-srcHash: '02cec72d9e0f'
+srcHash: 'c764ccefb29b'
 title: 'Chinatown Complex: dónde comer'
 description: En Smith Street, Chinatown Complex es el hawker centre más grande de Singapur, con cientos de puestos en el segundo piso sobre un mercado húmedo.
 quickAnswer: En Smith Street, Chinatown Complex es el hawker centre más grande de Singapur, con cientos de puestos en el segundo piso sobre un mercado húmedo. Para evitar el ajetreo del almuerzo, conviene ir un día de semana por la mañana (antes de las 11am) o a media tarde (2-4pm). Lleva efectivo en billetes pequeños y apunta a nombres célebres como Liao Fan Hawker Chai Tow Kway o el puesto de Hong Kong Soya Sauce Chicken Rice, famoso por sus largas colas. Calcula entre 45 y 90 minutos, y no te sorprendas si tienes que compartir mesa.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo llego a Chinatown Complex en MRT?
     a: Toma la línea North-East o la Downtown Line hasta Chinatown Station, sal por la Salida A y camina unos 5-8 minutos por Pagoda Street hasta Smith Street. Outram Park Station queda un poco más lejos, pero funciona bien si vienes desde las líneas East-West o Thomson-East Coast.
   - q: ¿Cuánto debería presupuestar para una comida aquí?
-    a: 'Los precios corresponden a un hawker centre típico (nivel de precio 2 de 4): la mayoría de los platos individuales son baratos, y una comida satisfactoria probando dos o tres puestos suele costar bastante menos de lo que pagarías en un restaurante con servicio de mesa. Los precios exactos varían según el puesto, así que revisa los menús exhibidos.'
+    a: 'Los precios corresponden a un hawker centre típico: la mayoría de los platos individuales son baratos, y una comida satisfactoria probando dos o tres puestos suele costar bastante menos de lo que pagarías en un restaurante con servicio de mesa. Los precios exactos varían según el puesto, así que revisa los menús exhibidos.'
   - q: ¿Cuál es el mejor momento para ir y evitar las multitudes?
     a: Las mañanas de días de semana antes de las 11am o la media tarde (2-4pm) son los momentos más tranquilos. Evita el almuerzo entre semana (12-1:30pm) y las mañanas tardías de fin de semana, cuando tanto el mercado como los puestos de comida están en su punto más concurrido.
   - q: ¿Cuánto tiempo debería planear pasar allí?

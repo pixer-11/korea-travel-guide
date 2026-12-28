@@ -28,6 +28,9 @@ test('sentences about the guide, its gaps or its sources are caught', () => {
     'It opens 10am–6pm every day this week.',
     "This week's hours are 9am to 5pm.",
     'The current week shows it closed on Tuesday.',
+    'With localSignals pointing to a quieter spot than its fame suggests, you can often find space.',
+    'The price level is budget-friendly (priceLevel 1).',
+    "It's a mid-range cafe (price level 2 of 4), so expect to pay a little more.",
   ]) assert.ok(selfTalkMatch(s), s);
 });
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: little-india-veera-flavours
-srcHash: 'a18be85945b0'
+srcHash: 'cddc18a7243c'
 title: 'Veera Flavours: dónde comer en Little India'
 description: Veera Flavours es un restaurante vegetariano del sur de la India muy bien valorado (4.7 estrellas, casi 2.000 reseñas) ubicado en 41 Kerbau Road, en pleno corazón de Little India.
 quickAnswer: Veera Flavours es un restaurante vegetariano del sur de la India muy bien valorado (4.7 estrellas, casi 2.000 reseñas) ubicado en 41 Kerbau Road, en pleno corazón de Little India, conocido sobre todo por sus banana-leaf meals (comidas servidas sobre hoja de plátano), dosas y thalis a precios medios. Ve un día de semana alrededor de las 11:30am o después de las 2:30pm para evitar el ajetreo del almuerzo, y combina la comida con un paseo por Kerbau Road y Campbell Lane. Está a solo 5 minutos a pie de la estación Little India MRT (salidas A o E).
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo llego a Veera Flavours en transporte público?
     a: Toma el MRT hasta la estación Little India (North East Line o Downtown Line), sal por la Salida A o la Salida E, y camina unos 5 minutos hasta 41 Kerbau Road.
   - q: ¿Cuánto cuesta una comida?
-    a: Es de precio medio para Singapur (nivel de precio 2 de 4), así que puedes esperar una comida asequible de banana-leaf o una dosa, mientras que los thalis cuestan un poco más según la variedad de platos.
+    a: Es de precio medio para Singapur, así que puedes esperar una comida asequible de banana-leaf o una dosa, mientras que los thalis cuestan un poco más según la variedad de platos.
   - q: ¿Cuál es el mejor plato para pedir?
     a: 'La banana-leaf meal es el plato estrella: arroz con una variedad de curries, sambar, rasam y encurtidos. Las dosas son una opción más rápida y también muy popular.'
   - q: ¿Cuándo hay menos gente?
