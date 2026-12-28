@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jeju-yongyeon-suspension-bridge
-srcHash: 'fdb2dae730c2'
+srcHash: '3038ccf30221'
 title: 'Puente colgante de Yongyeon: guía de viaje de Jeju'
 description: El puente colgante de Yongyeon es un pequeño puente peatonal rojo que cruza una angosta ensenada bordeada de acantilados en Jeju City. Está cerrado al paso de peatones por obras de reparación desde el 2 de diciembre de 2026, así que contémplalo desde las orillas, preferiblemente al atardecer, cuando se iluminan los acantilados.
 quickAnswer: El puente colgante de Yongyeon es un pequeño puente peatonal en arco de color rojo que cruza una angosta ensenada bordeada de acantilados en Yongdam-dong, Jeju City. El 2 de diciembre de 2026 se cerró al paso de peatones tras aflojarse uno de los soportes de la baranda, y a finales de diciembre aún no se había anunciado una fecha de reapertura. Al atardecer todavía puedes ver el puente y los acantilados iluminados desde las orillas. Calcula entre 20 y 30 minutos y combina la visita con la Roca Yongduam, a 10 minutos a pie.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo debo planear para la visita?
     a: Entre 20 y 30 minutos son suficientes para recorrer la ensenada, visitar el pabellón y echar un vistazo al puente. Suma otros 20 a 30 minutos si además recorres el sendero costero hasta la Roca Yongduam.
   - q: ¿Cuál es el mejor momento del día para visitarlo?
-    a: Desde el atardecer hasta el anochecer, cuando el puente y el pabellón se iluminan y se reflejan en el agua tranquila de la ensenada; además, a esa hora ya han disminuido las multitudes de los tours diurnos.
+    a: Desde el atardecer hasta el anochecer, cuando el puente y el pabellón se iluminan y se reflejan en el agua tranquila de la ensenada. Si prefieres verlo con menos gente, ve entre semana después de las 20:00.
   - q: ¿Qué más hay cerca?
     a: La Roca Yongduam (Cabeza de Dragón) está a 10 minutos a pie por la costa, y el centro de Jeju City, donde se encuentra el Mercado Dongmun, está a unos 10-15 minutos en coche.
 ---

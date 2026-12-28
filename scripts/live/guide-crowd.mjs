@@ -3,13 +3,16 @@
 //
 // One guide of every shape the forecast comes in, a different one each day, in five
 // languages: weekdays and weekend apart, a single group of days, three or more
-// groups, a place that never closes, one open for a few hours. On each:
+// groups, a place that never closes, one open for a few hours, one whose hours the
+// guide leaves out because they change with the season. On each:
 //   · the people stand (the shared drawing answered) and are fewer at the quiet
 //     hour than at the busy one;
 //   · the label names an hour, the arrow keys move it, a tap moves it;
 //   · every group of days has a button, or its name in words when it is the only
 //     one and not the whole week — "weekends only" must not read as "every day";
 //   · exactly one pair of answers shows, and it changes with the button;
+//   · where the hours are left out, people stand only at the hours the forecast speaks
+//     for, and the note sends the reader to the times in the guide (2026-12-28);
 //   · nothing runs out of the page at 360 px, and no script error.
 // The guides come from the checkout, so a retired one cannot fail the run.
 //
@@ -21,7 +24,8 @@ import { readFrontmatter } from '../lib/frontmatter-edit.mjs';
 import { weekRows } from '../../src/lib/crowd-chart.mjs';
 
 const dir = path.join(ROOT, 'src', 'content', 'posts');
-const shapes = { '평일·주말 둘': [], '한 줄뿐': [], '셋 이상': [], '24시간': [], '짧게 여는 곳': [] };
+const shapes = { '평일·주말 둘': [], '한 줄뿐': [], '셋 이상': [], '24시간': [], '짧게 여는 곳': [], '시간을 비워 둔 곳': [] };
+const told = new Map(); // for the last shape: how many hours the forecast speaks for
 const recent = new Date(Date.now() - 3 * 86_400_000).toISOString().slice(0, 10);
 for (const f of readdirSync(dir)) {
   if (!f.endsWith('.md')) continue;
@@ -34,12 +38,14 @@ for (const f of readdirSync(dir)) {
   if (!rows.length) continue;
   const id = f.slice(0, -3);
   const longest = Math.max(...rows.map((r) => r.cells.length));
-  if (rows.length === 1 && rows[0].days.length < 7) shapes['한 줄뿐'].push(id);
+  if (d.place.hoursOmitted && !d.place.openingHours?.length) { shapes['시간을 비워 둔 곳'].push(id); told.set(id, longest); }
+  else if (rows.length === 1 && rows[0].days.length < 7) shapes['한 줄뿐'].push(id);
   else if (rows.length >= 3) shapes['셋 이상'].push(id);
   else if (longest === 24) shapes['24시간'].push(id);
   else if (longest <= 6) shapes['짧게 여는 곳'].push(id);
   else if (rows.length === 2) shapes['평일·주말 둘'].push(id);
 }
+const askHours = [...readFileSync(path.join(ROOT, 'src', 'i18n', 'post-strings.ts'), 'utf8').matchAll(/'ps\.crowdHours': '([^']+)'/g)].map((m) => m[1]);
 const day = Math.floor(Date.now() / 86_400_000);
 const { lag } = await deployLag();
 const b = await launch();
@@ -71,6 +77,7 @@ async function look(l, shape, id) {
         only: box.querySelector('.pcrowd-only')?.textContent.trim() ?? '',
         answers: [...box.querySelectorAll('.pcrowd-say')].filter((e) => e.checkVisibility()).map((e) => e.innerText.trim()),
         days: JSON.parse(box.dataset.days),
+        note: box.querySelector('.pcrowd-note')?.textContent ?? '',
         over: document.documentElement.scrollWidth - innerWidth,
       };
     });
@@ -82,6 +89,11 @@ async function look(l, shape, id) {
     const at = (k) => r.people.filter((_, i) => r.rows[row][i] === k);
     if (at('q').length && at('b').length && Math.max(...at('q')) >= Math.min(...at('b'))) problems.push(`한산한 시간에 사람이 더 많다 ${r.people.join(',')}`);
     if (at('c').some((x) => x > 0)) problems.push('문 닫은 시간에 사람이 서 있다');
+    if (told.has(id)) {
+      const drawn = r.people.filter((x) => x > 0).length;
+      if (drawn !== told.get(id)) problems.push(`예측은 ${told.get(id)}시간인데 사람은 ${drawn}시간에 서 있다`);
+      if (!askHours.some((s) => r.note.includes(s))) problems.push('이용 시간을 확인하라는 말이 없다');
+    }
     if (!r.people.some((x) => x > 0)) problems.push('서 있는 사람이 없다');
     if (!r.tag || !r.level) problems.push('시각 표시가 비었다');
     if (r.days.length > 1 ? r.buttons.length !== r.days.length || r.buttons.some(([t]) => !t) : r.days[0].length < 7 && !r.only) problems.push('어느 요일인지 안 적혀 있다');
@@ -135,7 +147,7 @@ Object.entries(shapes).forEach(([shape, ids], s) => {
   if (!ids.length) fails.push(`${shape}: 고를 글이 없다`);
   else ['', '/ko', '/ja', '/es', '/zh'].forEach((l, k) => jobs.push([l, shape, ids[(day * 5 + k + s * 7) % ids.length]]));
 });
-// Three pages at a time: 25 pages one after the other took over two minutes.
+// Three pages at a time: one after the other they took over two minutes.
 await Promise.all(Array.from({ length: 3 }, async () => {
   for (let j = jobs.shift(); j; j = jobs.shift()) {
     const [l, shape, id] = j;

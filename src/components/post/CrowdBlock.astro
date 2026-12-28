@@ -13,7 +13,7 @@
 import DayScene from '../DayScene.astro';
 import { weekRows } from '../../lib/crowd-chart.mjs';
 import { dayGroupKind, dayGroupText } from '../../lib/busyness.mjs';
-import { formatHour, formatHourRanges } from '../../lib/hours.mjs';
+import { formatHour, formatHourRanges, openHourSetsByDay } from '../../lib/hours.mjs';
 import { backdropFor, dayScene, firstHour } from '../../lib/day-scene.mjs';
 import { buildToday } from '../../lib/buildDay.mjs';
 import { WEEK } from '../../lib/open-now.mjs';
@@ -25,6 +25,7 @@ import { siteHref } from '../../lib/urls.mjs';
 interface Props {
   busyness: any;
   openingHours?: string[];
+  hoursVary?: boolean; // left out of the guide's box on purpose (place.hoursOmitted); the text has them
   lang: Lang;
   postId: string;
   placeName?: string;
@@ -35,10 +36,12 @@ interface Props {
   tags?: string[];
   climate?: any[] | null; // twelve months, the city's own where we have a station
 }
-const { busyness, openingHours, lang, postId, placeName = '', timeZone, lat, lng, category = '', tags = [], climate } = Astro.props;
+const { busyness, openingHours, hoursVary = false, lang, postId, placeName = '', timeZone, lat, lng, category = '', tags = [], climate } = Astro.props;
 const t = useTranslations(lang);
 const ps = usePostStrings(lang);
 const rows = weekRows(busyness, openingHours);
+// Without readable hours an empty column means "the forecast says nothing", not "shut".
+const hoursKnown = !!openHourSetsByDay(openingHours);
 
 const clock = { am: t('post.am'), pm: t('post.pm'), lang };
 const ranges = (hours: number[]) => formatHourRanges(hours, clock);
@@ -61,7 +64,7 @@ const answer = (r: any, key: 'quiet' | 'busy') =>
   ranges(key === 'quiet' ? r.come : r.busy) ?? ps(key === 'quiet' && r.quiet.length ? 'ps.quietLate' : 'ps.noStandout');
 
 const words = {
-  quiet: t('tool.quiet'), mid: t('tool.normal'), busy: t('tool.busy'), closed: ps('ps.crowdShut'), now: ps('ps.crowdNow'),
+  quiet: t('tool.quiet'), mid: t('tool.normal'), busy: t('tool.busy'), closed: ps(hoursKnown ? 'ps.crowdShut' : 'ps.crowdNone'), now: ps('ps.crowdNow'),
 };
 
 // The day the forecast was fetched (2026-11-02). Each venue's forecast is taken
@@ -111,7 +114,7 @@ const embedTitle = `${placeName.replace(/"/g, '&quot;')} busy times — Wander A
       </dl>
     ))}
 
-    <p class="pcrowd-note">{ps('ps.chartNote')}{scene.sun && `${lang === 'ja' || lang === 'zh' ? '' : ' '}${ps('ps.crowdSky').replace('{month}', month)}`}</p>
+    <p class="pcrowd-note">{ps('ps.chartNote')}{hoursVary && !hoursKnown && `${lang === 'ja' || lang === 'zh' ? '' : ' '}${ps('ps.crowdHours')}`}{scene.sun && `${lang === 'ja' || lang === 'zh' ? '' : ' '}${ps('ps.crowdSky').replace('{month}', month)}`}</p>
     <p class="pcrowd-foot">
       <span>{`${t('post.footTraffic')} `}<a href="https://besttime.app" target="_blank" rel="noopener nofollow">BestTime.app</a>{asOf && ' · '}{asOf && <span class="pcrowd-asof">{asOf}</span>}</span>
       {/* The crowd tool is the site's #2 page; a reader looking at one venue's

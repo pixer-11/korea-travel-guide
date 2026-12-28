@@ -21,9 +21,18 @@ const DAY_START = 5;
 const order = (h) => (h - DAY_START + 24) % 24;
 const byClock = (a, b) => order(a) - order(b);
 
-// Used only when the opening hours are unknown or unreadable — the same
-// 7am–10pm window /tools/best-time/ draws, so the two never disagree.
-const FALLBACK_HOURS = Array.from({ length: 16 }, (_, i) => i + 7);
+// Opening hours unknown, or left out of the guide because they change with the
+// season: all we know of is the stretch the forecast itself speaks for, from its
+// first quiet or busy hour to its last. The bar was 7am to 10pm for these until
+// 2026-12-28, and stood people on the London Eye at 9pm in winter and in Pompeii
+// after dark (241 guides). /tools/best-time/ still draws 7am to 10pm for them and
+// says on the card that the hours are not confirmed.
+function toldHours(r) {
+  const at = [r.weekdayQuiet, r.weekdayBusy, r.weekendQuiet, r.weekendBusy].flat().map(order);
+  if (!at.length) return new Set();
+  const first = Math.min(...at);
+  return new Set(Array.from({ length: Math.max(...at) - first + 1 }, (_, i) => (first + i + DAY_START) % 24));
+}
 
 const WEEKDAYS = DAY_NAMES.slice(0, 5);
 const WEEKENDS = DAY_NAMES.slice(5);
@@ -34,7 +43,7 @@ const WEEKENDS = DAY_NAMES.slice(5);
  *   `quiet` is what the bar shows, `come` what a sentence may recommend
  */
 
-/** Cells from the first open hour to the last, in venue-day order. */
+/** Cells from the first open hour to the last, in venue-day order. `open`: open, or spoken for. */
 function cellsFor(open, quiet, busy) {
   const hours = [...open].sort(byClock);
   if (!hours.length) return [];
@@ -66,7 +75,7 @@ export function crowdRows(busyness, openingHours) {
       const quiet = weekend ? r.weekendQuiet : r.weekdayQuiet;
       const busy = weekend ? r.weekendBusy : r.weekdayBusy;
       if (!quiet.length && !busy.length) return [];
-      return [{ days: [...days], quiet, come: quietToCome(quiet, null), busy, cells: cellsFor(new Set(FALLBACK_HOURS), quiet, busy) }];
+      return [{ days: [...days], quiet, come: quietToCome(quiet, null), busy, cells: cellsFor(toldHours(r), quiet, busy) }];
     }
     const groups = new Map();
     for (const day of days) {

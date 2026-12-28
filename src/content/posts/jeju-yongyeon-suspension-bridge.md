@@ -28,13 +28,6 @@ place:
   lat: 33.514886499999996
   lng: 126.51436840000001
   hoursOmitted: The bridge has been closed to walkers since 2 December 2026, with no reopening date announced
-  busyness:
-    updated: '2026-12-28'
-    weekdayQuiet: [7]
-    weekdayBusy: [11, 12, 13, 14, 15, 16, 17, 18, 19]
-    weekendQuiet: [7, 8]
-    weekendBusy: [10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
-    venueId: 'ven_515a4b57726b704a476363525544446b3371426f6d61544a496843'
 tags:
   - jeju
   - hidden gem
@@ -47,7 +40,7 @@ faq:
   - q: How much time should I plan for a visit?
     a: 20 to 30 minutes is enough for the inlet, the pavilion and a look at the bridge. Add another 20 to 30 minutes if you walk the coastal path to Yongduam Rock as well.
   - q: What's the best time of day to visit?
-    a: Sunset into early evening, when the bridge and pavilion are lit up and reflected in the calm inlet water. This is also when crowds from daytime tours have thinned out.
+    a: Sunset into early evening, when the bridge and pavilion are lit up and reflected in the calm inlet water. For fewer people around, come after 8pm on a weekday.
   - q: What else is nearby?
     a: Yongduam (Dragon Head) Rock is a 10-minute walk along the coast, and central Jeju City with Dongmun Market is about a 10 to 15 minute drive.
 aiGenerated: true

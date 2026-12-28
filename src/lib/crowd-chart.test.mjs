@@ -71,10 +71,17 @@ test('closed days get no row', () => {
   assert.deepEqual(r.weekday[0].days, ['Tuesday', 'Wednesday', 'Thursday', 'Friday']);
 });
 
-test('unknown opening hours fall back to the 7am–10pm window', () => {
-  const r = crowdRows({ weekdayQuiet: [8], weekdayBusy: [12], weekendQuiet: [], weekendBusy: [] }, undefined);
-  assert.equal(r.weekday[0].cells.length, 16);
-  assert.equal(r.weekday[0].cells[0].h, 7);
+// 2026-12-28: the London Eye's guide leaves the hours out because they change with the
+// date, and the picture stood people there from 7am to 10pm.
+test('unknown opening hours: only the stretch the forecast speaks for, the same for both halves of the week', () => {
+  const r = crowdRows({ weekdayQuiet: [11, 18], weekdayBusy: [], weekendQuiet: [18], weekendBusy: [13, 14, 15, 16, 17] }, undefined);
+  assert.deepEqual(r.weekday[0].cells.map((c) => c.h), [11, 12, 13, 14, 15, 16, 17, 18]);
+  assert.deepEqual(r.weekend[0].cells.map((c) => c.h), [11, 12, 13, 14, 15, 16, 17, 18]);
+  assert.equal(r.weekend[0].cells[0].level, 'mid');
+  const night = crowdRows({ weekdayQuiet: [19], weekdayBusy: [23, 0], weekendQuiet: [], weekendBusy: [] }, undefined);
+  assert.deepEqual(night.weekday[0].cells.map((c) => c.h), [19, 20, 21, 22, 23, 0]);
+  const one = crowdRows({ weekdayQuiet: [9], weekdayBusy: [], weekendQuiet: [], weekendBusy: [] }, undefined);
+  assert.deepEqual(one.weekday[0].cells, [{ h: 9, level: 'quiet' }]);
 });
 
 test('the week as one list: a weekend like the weekdays is one row, a different one its own', () => {
