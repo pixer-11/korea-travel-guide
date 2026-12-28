@@ -1043,7 +1043,11 @@
     "rome-trevi-fountain": "1103100502535627138",
     "paris-louvre-museum": "1103100502535627139",
     "new-york-central-park": "1103100502535627142",
-    "paris-arc-de-triomphe": "1103100502535627144"
+    "paris-arc-de-triomphe": "1103100502535627144",
+    "rome-pantheon": "1103100502535675565",
+    "new-delhi-india-gate": "1103100502535675566",
+    "mexico-city-bosque-de-chapultepec": "1103100502535675568",
+    "new-york-times-square": "1103100502535675572"
   },
   "magnetPinned": {
     "magnet:itinerary:bangkok-3-days": "1103100502524165822",
@@ -1088,6 +1092,10 @@
     "rome-trevi-fountain": "2026-12-28",
     "paris-louvre-museum": "2026-12-28",
     "new-york-central-park": "2026-12-28",
-    "paris-arc-de-triomphe": "2026-12-28"
+    "paris-arc-de-triomphe": "2026-12-28",
+    "rome-pantheon": "2026-12-28",
+    "new-delhi-india-gate": "2026-12-28",
+    "mexico-city-bosque-de-chapultepec": "2026-12-28",
+    "new-york-times-square": "2026-12-28"
   }
 }
