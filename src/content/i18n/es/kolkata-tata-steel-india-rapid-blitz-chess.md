@@ -1,46 +1,48 @@
 ---
 lang: es
 slug: kolkata-tata-steel-india-rapid-blitz-chess
-srcHash: '8205e1edfe53'
+srcHash: '62456dc9d5e0'
 title: 'Tata Steel India Rapid & Blitz Chess: fechas, entradas y sede (Calcuta)'
-description: Las fechas del Tata Steel India Rapid & Blitz Chess en Calcuta son del 7 al 10 de enero de 2027.
-quickAnswer: Las fechas del Tata Steel India Rapid & Blitz Chess en Calcuta (Kolkata) son del 7 al 10 de enero de 2027. En esta octava edición del torneo hay cuatro jornadas de partidas rápidas y relámpago. La sede, los datos sobre las entradas y la lista de jugadores los publica Tata Steel, la organizadora, en su web oficial Tata Steel Chess India.
+description: Ajedrez rápido y relámpago en el Dhono Dhanyo Auditorium de Calcuta, del 7 al 10 de enero de 2027, con Anand, Erigaisi, Nepomniachtchi y el joven Faustino Oro.
+quickAnswer: 'La octava edición del Tata Steel Chess India tiene cuatro jornadas de partidas rápidas y relámpago, del 7 al 10 de enero de 2027, en el Dhono Dhanyo Auditorium de Alipore, en Calcuta (Kolkata). Según el registro de la FIDE, las rápidas son el 7 y el 8 de enero y las relámpago, el 9 y el 10. En el torneo abierto figuran Viswanathan Anand, Arjun Erigaisi, Ian Nepomniachtchi y el argentino Faustino Oro, de 13 años. En 2026 no se vendieron entradas: los pases se repartieron en la sede cada día de juego, por orden de llegada.'
 faq:
   - q: ¿Cuándo es el Tata Steel Chess India 2027?
-    a: Las fechas de la octava edición son del 7 al 10 de enero de 2027, en Calcuta. Tata Steel hizo públicas estas fechas el 26 de noviembre de 2026.
+    a: Del jueves 7 al domingo 10 de enero de 2027. Según el registro de la FIDE, la federación internacional de ajedrez, los dos primeros días son para las rápidas y los dos últimos, para las relámpago.
   - q: ¿Dónde se juega el torneo?
-    a: La ciudad anfitriona es Calcuta. Las últimas ediciones se disputaron en el Dhono Dhanyo Auditorium, situado en Alipore, al sur de la ciudad. La sede de 2027 figura en la web oficial Tata Steel Chess India.
+    a: En el Dhono Dhanyo Auditorium, en el número 1 de Thackeray Road, en Alipore, al sur de Calcuta. La edición de 2026 se jugó en la misma sala.
   - q: ¿Qué jugadores participan?
-    a: En el cuadro conviven grandes maestros internacionales de primer nivel con los mejores jugadores de la India. Por ediciones anteriores pasaron Viswanathan Anand, Wesley So y Nihal Sarin. La lista de participantes de 2027 aparece en la web oficial del torneo.
-  - q: ¿Cuánto tiempo suele quedarse el público?
-    a: Muchos espectadores asisten a una sola sesión de unas pocas horas. En las jornadas de rápidas hay menos partidas, pero más largas; en las de relámpago, cada sesión concentra numerosas rondas breves.
+    a: En el torneo abierto figuran Viswanathan Anand, Arjun Erigaisi, Nihal Sarin, Vidit Gujrathi, Aravindh Chithambaram, Pranesh M, Faustino Oro, Daniil Dubov, Hans Niemann e Ian Nepomniachtchi. En el femenino están, entre otras, Kateryna Lagno, Aleksandra Goryachkina, Harika Dronavalli, Vantika Agrawal y Carissa Yip, y Koneru Humpy solo en las relámpago. Es la lista anunciada en diciembre de 2026.
+  - q: ¿Hace falta entrada para ver las partidas?
+    a: En 2026 no se vendieron entradas. Los pases se repartieron en la sede cada día de juego, por orden de llegada. A 28 de diciembre de 2026, la organización no había publicado cómo se accede en 2027.
   - q: ¿Qué más hay cerca de la sede, en el sur de Calcuta?
     a: Desde Alipore se llega en poco tiempo, en taxi o en metro, al zoológico de Alipore (Alipore Zoological Garden), al templo de Kali en Kalighat (Kalighat Kali Temple), al Victoria Memorial y a los restaurantes de Park Street.
 ---
 
 ## Cuatro días de ajedrez rápido en Calcuta
 
-Las fechas de la octava edición son del 7 al 10 de enero de 2027, según anunció Tata Steel el 26 de noviembre de 2026. El torneo comparte el calendario de enero con su hermano mayor, mucho más veterano: el Tata Steel Chess de ajedrez clásico, que se juega en Wijk aan Zee, en los Países Bajos.
+Las fechas de la octava edición son del 7 al 10 de enero de 2027. Según el registro de la FIDE, las rápidas son el jueves 7 y el viernes 8, y las relámpago, el sábado 9 y el domingo 10. El torneo comparte el calendario de enero con su hermano mayor, mucho más veterano: el Tata Steel Chess de ajedrez clásico, que se juega en Wijk aan Zee, en los Países Bajos.
 
-Ambas modalidades son veloces. Una partida rápida dura bastante menos de una hora y una relámpago se resuelve en pocos minutos. En una sola tarde pueden verse terminar decenas de partidas, muchas veces con apuros de tiempo en los que el reloj pesa tanto como el tablero.
+Ambas modalidades son veloces. Una partida rápida dura bastante menos de una hora y una relámpago se resuelve en pocos minutos. En una sola tarde pueden verse terminar decenas de partidas, muchas veces con apuros de tiempo en los que el reloj pesa tanto como el tablero. En 2026, cada jugador tuvo 15 minutos más 10 segundos por jugada en las rápidas, y 3 minutos más 2 segundos por jugada en las relámpago.
 
 ## Quién juega y cómo se organizan las jornadas
 
-En el cuadro se mezclan grandes maestros extranjeros de élite y los jugadores más fuertes de la India. En ediciones anteriores participaron Viswanathan Anand, Wesley So y Nihal Sarin. Anand, cinco veces campeón del mundo, fue quien situó el ajedrez indio en el mapa; Sarin es uno de los mejores jóvenes del país.
+En el cuadro se mezclan grandes maestros extranjeros de élite y los jugadores más fuertes de la India. La lista del torneo abierto, anunciada en diciembre de 2026, reúne a los indios Viswanathan Anand, Arjun Erigaisi, Nihal Sarin, Vidit Gujrathi, Aravindh Chithambaram y Pranesh M con Faustino Oro, Daniil Dubov, Hans Niemann e Ian Nepomniachtchi. Anand, cinco veces campeón del mundo, fue quien situó el ajedrez indio en el mapa; Sarin ganó las rápidas en 2026. A Oro, gran maestro argentino de 13 años, lo llaman el Messi del ajedrez.
 
-Las ediciones previas siguieron siempre el mismo esquema:
+En el torneo femenino figuran las ganadoras de 2026, Kateryna Lagno (rápidas) y Carissa Yip (relámpago), además de Aleksandra Goryachkina y Harika Dronavalli.
 
-- **Primero, las rápidas:** las jornadas iniciales se reservan para las partidas más largas.
-- **Las relámpago, al final:** en los últimos días cada sesión concentra muchas rondas breves.
-- **Torneo abierto y femenino:** en los últimos años ambos se jugaron en paralelo, cada uno con su propia bolsa de premios.
+El formato sigue el esquema de las ediciones anteriores:
 
-La lista de participantes de 2027, los emparejamientos y los horarios de cada ronda figuran en la web oficial Tata Steel Chess India. Las últimas ediciones también se retransmitieron por internet con comentarios en directo.
+- **Primero, las rápidas:** nueve rondas, una partida contra cada rival.
+- **Las relámpago, al final:** 18 rondas breves, dos partidas contra cada rival.
+- **Torneo abierto y femenino:** ambos se juegan en paralelo, cada uno con su propia bolsa de premios.
+
+En 2026 el juego empezó cada día a las 15:00. Las rondas de rápidas comenzaron a las 15:00, las 16:15 y las 17:30, y las de relámpago, cada 20 minutos hasta las 17:40. El calendario y los resultados se publican en la web oficial, tatasteelchess.in. Las últimas ediciones también se retransmitieron por internet con comentarios en directo.
 
 ## Desde la sala de juego
 
 El público del ajedrez es silencioso. Los teléfonos se ponen en silencio, no se usa el flash y solo se conversa en el vestíbulo o en la zona de comentarios. Entre ronda y ronda, a veces los jugadores pasan muy cerca de los espectadores. Los aficionados suelen esperar a que un jugador haya terminado su jornada para pedirle un autógrafo o una foto, y nunca lo hacen en mitad de una ronda.
 
-Las últimas ediciones se disputaron en el Dhono Dhanyo Auditorium, un moderno complejo de auditorios situado en Alipore, al sur de Calcuta. En la web del torneo se indican la sede de 2027 y la forma de acceder.
+La sede es el Dhono Dhanyo Auditorium, un moderno complejo de auditorios en el número 1 de Thackeray Road, en Alipore, al sur de Calcuta. En 2026 se pudo asistir sin comprar entrada: los pases se repartieron en la propia sede los días de juego, por orden de llegada.
 
 Los taxis amarillos Ambassador, tan típicos de Calcuta, son cada vez más escasos. Hoy la mayoría de los visitantes recurre a aplicaciones de transporte como Uber y Ola o a la Línea Azul del metro, que atraviesa la ciudad de norte a sur. Es habitual que el público acuda a una sola sesión y no a la jornada completa. Durante las relámpago, la sala se llena de ruido entre ronda y ronda y enmudece en cuanto se reanuda el juego.
 

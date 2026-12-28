@@ -28054,20 +28054,10 @@
   "result": null
  },
  "luxor-egyptian-marathon-luxor-marathon": {
-  "bodyHash": "23f9f56b5276",
+  "bodyHash": "c3af0c019099",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:39:48.580Z",
-  "result": {
-   "slug": "luxor-egyptian-marathon-luxor-marathon",
-   "category": "event",
-   "region": "Luxor",
-   "prose": [
-    {
-     "type": "template-chatter",
-     "quote": "Here is what visitors usually do"
-    }
-   ]
-  }
+  "at": "2026-12-28T05:27:43.912Z",
+  "result": null
  },
  "quezon-city-gong-yoo-asia-fanmeeting-tour-the-long-take-in-manila": {
   "bodyHash": "b81c403e3c3c",
@@ -29327,20 +29317,10 @@
   "result": null
  },
  "kolkata-tata-steel-india-rapid-blitz-chess": {
-  "bodyHash": "fc3f3510f39f",
+  "bodyHash": "fbcf26db8194",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-05T18:38:14.550Z",
-  "result": {
-   "slug": "kolkata-tata-steel-india-rapid-blitz-chess",
-   "category": "event",
-   "region": "Kolkata",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "Tata Steel announced the dates on 26 November 2026"
-    }
-   ]
-  }
+  "at": "2026-12-28T05:27:43.912Z",
+  "result": null
  },
  "kuala-lumpur-comic-fiesta": {
   "bodyHash": "1e3d50c215e3",
@@ -33049,20 +33029,10 @@
   }
  },
  "ruhpolding-biathlon-world-cup-ruhpolding": {
-  "bodyHash": "20fa060aaac9",
+  "bodyHash": "39de4bda443e",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-12T18:38:26.926Z",
-  "result": {
-   "slug": "ruhpolding-biathlon-world-cup-ruhpolding",
-   "category": "event",
-   "region": "Ruhpolding",
-   "prose": [
-    {
-     "type": "template-chatter",
-     "quote": "Here is what regular fans usually carry"
-    }
-   ]
-  }
+  "at": "2026-12-28T05:27:43.912Z",
+  "result": null
  },
  "istanbul-international-istanbul-furniture-fair-iiff": {
   "bodyHash": "7c5a643fa251",
@@ -33381,9 +33351,9 @@
   "result": null
  },
  "wellington-race-of-champions-new-zealand": {
-  "bodyHash": "fb880b969912",
+  "bodyHash": "d65d68ee67fb",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-12T18:38:40.048Z",
+  "at": "2026-12-28T05:30:03.074Z",
   "result": null
  },
  "zapopan-charros-korima-run": {
@@ -33463,9 +33433,9 @@
   "result": null
  },
  "garmisch-partenkirchen-four-hills-tournament-vierschanzentournee-oberstdorf-garm": {
-  "bodyHash": "a9c86d65bacd",
+  "bodyHash": "1b45decd2f7b",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-26T18:40:23.541Z",
+  "at": "2026-12-28T05:27:43.912Z",
   "result": null
  },
  "hong-kong-t-coliseum-live-2027-aaron-kwok-various-cantopop-acts": {

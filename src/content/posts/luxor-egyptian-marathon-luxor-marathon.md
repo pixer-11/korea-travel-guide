@@ -1,6 +1,6 @@
 ---
 title: 'Egyptian Marathon (Luxor Marathon): Dates, Tickets & Venue (Luxor)'
-description: The Egyptian Marathon (Luxor Marathon) takes place on January 8, 2027, starting at dawn beside the Temple of Hatshepsut on Luxor's West Bank.
+description: The Egyptian Marathon in Luxor is on January 8, 2027. All four races start at 7am beside the Temple of Hatshepsut; race packs are given out the day before.
 country: Egypt
 region: Luxor
 category: event
@@ -13,7 +13,7 @@ eventOrganizer:
   name: Egyptian Marathon Events
   url: https://egyptianmarathon.com
 eventOffers:
-  url: https://egyptianmarathon.com
+  url: https://www.egyptianmarathon.com/events/EgyptianLuxorMarathon2027
 eventFactsAsked: true
 heroImage:
   url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Templo_funerario_de_Hatshepsut%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_118.jpg/3840px-Templo_funerario_de_Hatshepsut%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_118.jpg'
@@ -27,45 +27,48 @@ gallery: []
 tags:
   - luxor
   - event
-quickAnswer: The Egyptian Marathon (Luxor Marathon) takes place on January 8, 2027, starting at dawn beside the Temple of Hatshepsut on Luxor's West Bank. This 34th edition offers 5K, 12K, half marathon and full marathon distances, and it is recognised as an Abbott World Marathon Majors Age Qualifying race. Dates, entry and ticket details are published on the race's official website.
+quickAnswer: The 34th Egyptian Marathon is on Friday, January 8, 2027, on Luxor's West Bank. The 5K, 12K, half marathon and marathon all start at 7am beside the Temple of Hatshepsut. Race packs are given out on Thursday, January 7, from 4pm to 8pm at the Hilton Luxor Resort & Spa. The organisers sell a separate bus pass for the ride to the start, with buses leaving at 5:30am. The minimum age is 8 for the 5K, 10 for the 12K, 16 for the half and 21 for the marathon.
 faq:
   - q: When is the 2027 Egyptian Marathon in Luxor?
-    a: The 34th Egyptian Marathon takes place on January 8, 2027. It starts at dawn.
+    a: On Friday, January 8, 2027. All four races start at 7am, shortly after sunrise, and the awards ceremony is at 11:30am in front of the Temple of Hatshepsut.
   - q: Where does the Luxor Marathon start?
-    a: It starts beside the Temple of Hatshepsut at Deir el-Bahari on Luxor's West Bank. That is across the Nile from the Corniche hotels, reached by the bridge south of town or the public ferry.
+    a: It starts beside the Temple of Hatshepsut at Deir el-Bahari on Luxor's West Bank. That is across the Nile from the Corniche hotels, reached by the bridge south of town or the public ferry. For runners with a bus pass, the organisers' buses leave four places on the East Bank at 5:30am.
   - q: What distances can I run?
-    a: 'There are four: 5K, 12K, half marathon and full marathon. The race is recognised as an Abbott World Marathon Majors Age Qualifying race.'
+    a: 'There are four: 5K from age 8, 12K from age 10, the half marathon from age 16 and the marathon from age 21, going by year of birth. No qualifying time is needed. The cut-off is 5 hours 30 minutes for the marathon and 4 hours for the other three.'
   - q: Where do runners usually stay?
-    a: Most stay in the East Bank hotels along the Corniche and arrange a car to the start through their hotel. Some pick West Bank guesthouses to be closer to Deir el-Bahari.
+    a: Most stay in the East Bank hotels along the Corniche. The official hotel is the Hilton Luxor Resort & Spa, which is also where race packs are collected. Some pick West Bank guesthouses to be closer to Deir el-Bahari.
   - q: What else is there to see near the start?
     a: The Valley of the Kings, the Valley of the Queens, the Tombs of the Nobles, Medinet Habu, the Ramesseum and the Colossi of Memnon are all on the West Bank. Karnak and Luxor Temple are on the East Bank.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-23'
+eventVerifiedOn: '2026-12-28'
+updatedDate: '2026-12-28'
 ---
 
 ## A start line cut into the cliffs
 
-The marathon starts under a wall of limestone. The Temple of Hatshepsut sits in the bay of Deir el-Bahari, three terraces of pale colonnades set into a sheer cliff on Luxor's West Bank. Its ramps run straight up the middle. The 34th Egyptian Marathon starts beside it at dawn on January 8, 2027.
+The marathon starts under a wall of limestone. The Temple of Hatshepsut sits in the bay of Deir el-Bahari, three terraces of pale colonnades set into a sheer cliff on Luxor's West Bank. Its ramps run straight up the middle. The 34th Egyptian Marathon starts beside it at 7am on January 8, 2027.
 
-The setting decides the timing. The West Bank's tombs and temples are lit from the east, and a dawn start means the first kilometres run in low, flat light across the desert edge. Runners finish before the midday sun takes over the valley floor.
+The setting decides the timing. The West Bank's tombs and temples are lit from the east. In early January the sun rises a little after 6:30am, so a 7am start means the first kilometres run in low, flat light across the desert edge. Most runners finish before the midday sun takes over the valley floor.
 
 ## Distances and what the race counts for
 
 There are four ways in, so mixed-ability groups can travel together:
 
-- **5K**, a short fun-run distance
-- **12K**, for runners who want more than a jog but less than a half
-- **Half marathon**
-- **Full marathon**
+- **5K**, a short fun-run distance, from age 8
+- **12K**, for runners who want more than a jog but less than a half, from age 10
+- **Half marathon**, from age 16
+- **Full marathon**, from age 21, on an AIMS-measured course
 
-The race is an Abbott World Marathon Majors Age Qualifying race. That matters to anyone chasing an age-group place at one of the Majors such as Boston, London, Berlin or Tokyo. A result here can count toward that, and it is a big part of why some international runners fly to Upper Egypt in January.
+Age goes by year of birth, and nobody needs a qualifying time. The cut-off is 5 hours 30 minutes for the marathon and 4 hours for the other three. The entry includes a race T-shirt, and every finisher gets a medal.
+
+The race is an Abbott World Marathon Majors Age Qualifying race. Results here earn points in the Abbott world rankings, which can lead to a qualifying place. The Egyptian Marathon goes back to 1992.
 
 ## Running the West Bank
 
 The course stays on the West Bank, the side of the Nile the pharaohs kept for the dead. Here the green strip of irrigated fields, canals and mud-brick villages runs right up to the desert. It is open, flat country with the Theban hills behind it, and the monuments are scattered across it.
 
-The Colossi of Memnon, the two seated statues of Amenhotep III, stand by the road through the fields. Medinet Habu and the Ramesseum are a short distance away. Runners usually find there is not much shade anywhere on this side of the river. The dawn start is the race's main protection against heat.
+The course leads past the Colossi of Memnon, the two seated statues of Amenhotep III by the road through the fields, then the remains of that king's temple behind them and Medinet Habu. The Ramesseum is a short distance away. Runners usually find there is not much shade anywhere on this side of the river. The early start is the race's main protection against heat.
 
 ## Reaching the start in the dark
 
@@ -73,9 +76,20 @@ Most visitors fly into Luxor International Airport, east of the city on the East
 
 There are two ways over. Road traffic uses the bridge south of town, and the public ferry crosses from the Corniche to the West Bank landing. Runners staying on the East Bank usually arrange a car through their hotel the evening before. Others base themselves in West Bank guesthouses to shorten the trip to Deir el-Bahari.
 
+The organisers also run buses for runners with a bus pass, which is sold alongside the race entries. They leave at 5:30am from four places on the East Bank: the Hilton Luxor, the Go Bus station near the railway station, the Philippe Hotel and the Sonesta St. George. Runners are asked to be there 15 minutes early. The buses go back at 1pm.
+
+The organisers' timetable for race morning:
+
+- **6am to 6:30am:** arrival at the Temple of Hatshepsut
+- **6:45am:** warm-up and final announcements
+- **7am:** start of all four races
+- **11:30am:** awards ceremony in front of the temple
+
 January mornings in Luxor are cold before sunrise and warm by late morning. Runners tend to wait at the start in a throwaway layer and leave it behind once they are moving.
 
 ## Handling race week in Luxor
+
+Race packs are given out on Thursday, January 7, from 4pm to 8pm at the official hotel, the Hilton Luxor Resort & Spa on the East Bank.
 
 Luxor works on cash and conversation. Here is what visitors usually do:
 
@@ -93,4 +107,4 @@ Most runners build a few days around the race, and Luxor rewards it. Before the 
 
 After the finish, the West Bank opens up. The Valley of the Kings is in the hills behind Hatshepsut's temple, the Valley of the Queens is to the south, and the tomb-chapels of the Tombs of the Nobles sit in between. A felucca on the Nile at sunset is the usual way to rest tired legs. Three or four days covers the race and the main sites without rushing.
 
-The race organisers publish the dates, distances and entry details on the official Egyptian Marathon website.
+Race entries are sold on egyptianmarathon.com, where the last registration phase is listed until January 5, 2027.
