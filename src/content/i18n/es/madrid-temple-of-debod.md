@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: madrid-temple-of-debod
-srcHash: '92a2e2468d2c'
+srcHash: 'bb955b6a99f5'
 title: 'Templo de Debod: Guía de viaje de Madrid (4,4★)'
-description: 'El Templo de Debod es un auténtico templo egipcio de 2.200 años de antigüedad, regalado a España en 1968 y reconstruido en una colina del Parque del Oeste, cerca de Príncipe Pío y Plaza de España. 4,4★ (71.664 reseñas): opiniones de los visitantes, horarios y consejos.'
+description: 'El Templo de Debod es un auténtico templo egipcio de 2.200 años de antigüedad, regalado a España en 1968 y reconstruido en una colina del Parque del Oeste, cerca de Príncipe Pío y Plaza de España. 4,4★ (71.849 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Templo de Debod es un auténtico templo egipcio de 2.200 años de antigüedad, regalado a España en 1968 y reconstruido en una colina del Parque del Oeste, cerca de Príncipe Pío y Plaza de España. El interior es gratuito y abre de martes a domingo, de 10:00 a 20:00, o hasta las 19:00 del 15 de junio al 15 de septiembre (cerrado los lunes). El exterior se puede recorrer gratis a cualquier hora. Lo mejor es visitarlo una hora antes de la puesta de sol, procurando llegar antes de que empiece la avalancha de gente de los fines de semana, entre las 15:00 y las 20:00.
 faq:
   - q: ¿Es gratis visitar el Templo de Debod?

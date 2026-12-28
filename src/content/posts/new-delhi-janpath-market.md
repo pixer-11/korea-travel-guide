@@ -1,6 +1,10 @@
 ---
 title: 'Janpath Market: New Delhi Travel Guide (4.2★)'
-description: Janpath Market is an open-air shopping street on Janpath Road in Connaught Place, New Delhi, lined with stalls selling clothing, home accessories, Tibetan and Kashmiri crafts, and souvenirs. 4.2★ (74,661 reviews). What visitors say, hours, and tips.
+description: >-
+  Janpath Market is an open-air shopping street on Janpath Road in Connaught
+  Place, New Delhi, lined with stalls selling clothing, home accessories,
+  Tibetan and Kashmiri crafts, and souvenirs. 4.2★ (75,755 reviews). What
+  visitors say, hours, and tips.
 country: India
 region: New Delhi
 category: hidden-gem
@@ -30,7 +34,7 @@ place:
     J6H9+JGJ, Janpath Rd, Janpath, Connaught Place, New Delhi, Delhi 110001,
     India
   rating: 4.2
-  userRatingsTotal: 74661
+  userRatingsTotal: 75755
   googleMapsUrl: >-
     https://maps.google.com/?cid=12918749321749380815&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -59,22 +63,40 @@ place:
       - 18
       - 19
     venueId: ven_4d4c53652d51797734377a526b444439587a6376555f684a496843
-  phone: '+91 72899 87769'
+  phone: +91 72899 87769
 tags:
   - new delhi
   - local market
-quickAnswer: Janpath Market is an open-air shopping street on Janpath Road in Connaught Place, New Delhi, lined with stalls selling clothing, home accessories, Tibetan and Kashmiri crafts, and souvenirs. It's open from 11am to 8pm, though many of the shops close on Sundays. The calmest times are 11am–1pm on weekdays and 11am–2pm on weekends, and weekends between 4pm and 8pm are worth avoiding.
+quickAnswer: >-
+  Janpath Market is an open-air shopping street on Janpath Road in Connaught
+  Place, New Delhi, lined with stalls selling clothing, home accessories,
+  Tibetan and Kashmiri crafts, and souvenirs. It's open from 11am to 8pm, though
+  many of the shops close on Sundays. The calmest times are 11am–1pm on weekdays
+  and 11am–2pm on weekends, and weekends between 4pm and 8pm are worth avoiding.
 faq:
   - q: When is the quietest time to visit Janpath Market?
-    a: On weekdays it's calmest from 11am to 1pm, and on weekends from 11am to 2pm. Weekends between 4pm and 8pm are the busiest, so avoid them if you can.
+    a: >-
+      On weekdays it's calmest from 11am to 1pm, and on weekends from 11am to
+      2pm. Weekends between 4pm and 8pm are the busiest, so avoid them if you
+      can.
   - q: What are Janpath Market's opening hours?
-    a: It's open from 11am to 8pm. Many of the shops close on Sundays, so come from Monday to Saturday for the full choice.
+    a: >-
+      It's open from 11am to 8pm. Many of the shops close on Sundays, so come
+      from Monday to Saturday for the full choice.
   - q: Which metro station is closest to Janpath Market?
-    a: Janpath Metro Station on the Violet Line is at the southern end of the street. Rajiv Chowk (Yellow and Blue Lines) under Connaught Place is a short walk from the northern end.
+    a: >-
+      Janpath Metro Station on the Violet Line is at the southern end of the
+      street. Rajiv Chowk (Yellow and Blue Lines) under Connaught Place is a
+      short walk from the northern end.
   - q: Do I need to bargain at Janpath Market?
-    a: Yes, at most stalls. To get a sense of fair value before you haggle, check fixed prices at the Central Cottage Industries Emporium on Janpath or the state emporiums on Baba Kharak Singh Marg.
+    a: >-
+      Yes, at most stalls. To get a sense of fair value before you haggle, check
+      fixed prices at the Central Cottage Industries Emporium on Janpath or the
+      state emporiums on Baba Kharak Singh Marg.
   - q: What else is near Janpath Market?
-    a: Connaught Place, Palika Bazaar, Jantar Mantar, Agrasen ki Baoli and Hanuman Mandir are all within walking distance.
+    a: >-
+      Connaught Place, Palika Bazaar, Jantar Mantar, Agrasen ki Baoli and
+      Hanuman Mandir are all within walking distance.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-28'

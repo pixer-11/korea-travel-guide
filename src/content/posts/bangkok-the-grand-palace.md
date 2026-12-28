@@ -28,7 +28,7 @@ place:
   name: The Grand Palace
   address: 'Phra Borom Maha Ratchawang, Phra Nakhon, Bangkok 10200, Thailand'
   rating: 4.6
-  userRatingsTotal: 81539
+  userRatingsTotal: 82427
   googleMapsUrl: >-
     https://maps.google.com/?cid=3056950040631135297&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -59,18 +59,40 @@ quickAnswer: >-
   River, and a ticket typically also covers a few nearby royal museums.
 faq:
   - q: How much does it cost to enter the Grand Palace?
-    a: Foreign visitors pay a set entrance fee, which is on the pricier side for a Bangkok attraction, and it usually bundles entry to Wat Phra Kaew and a couple of nearby royal museums. You can buy the ticket on the official palace website up to a month ahead or at the ticket office on the day. Online tickets can't be refunded or moved to another date.
+    a: >-
+      Foreign visitors pay a set entrance fee, which is on the pricier side for
+      a Bangkok attraction, and it usually bundles entry to Wat Phra Kaew and a
+      couple of nearby royal museums. You can buy the ticket on the official
+      palace website up to a month ahead or at the ticket office on the day.
+      Online tickets can't be refunded or moved to another date.
   - q: What's the nearest station to the Grand Palace?
-    a: MRT Blue Line to Sanam Chai station, then about a 10-15 minute walk, is the most direct rail option. The Chao Phraya Express Boat to Tha Chang Pier (N9) followed by a short walk is the classic river route and pairs well with sightseeing along the water.
+    a: >-
+      MRT Blue Line to Sanam Chai station, then about a 10-15 minute walk, is
+      the most direct rail option. The Chao Phraya Express Boat to Tha Chang
+      Pier (N9) followed by a short walk is the classic river route and pairs
+      well with sightseeing along the water.
   - q: How long should I plan to spend there?
-    a: Most visitors need 2-3 hours to see Wat Phra Kaew, the throne halls, and the surrounding galleries at a comfortable pace. Add extra time if you're combining it with Wat Pho and Wat Arun, which are within easy walking or ferry distance.
+    a: >-
+      Most visitors need 2-3 hours to see Wat Phra Kaew, the throne halls, and
+      the surrounding galleries at a comfortable pace. Add extra time if you're
+      combining it with Wat Pho and Wat Arun, which are within easy walking or
+      ferry distance.
   - q: What should I wear?
-    a: Cover your shoulders and knees and wear closed or secure footwear; sleeveless tops, shorts, and flip-flops can get you turned away or asked to rent cover-up clothing at the gate. Bringing a light scarf or sarong of your own saves time versus queuing for a loaner.
+    a: >-
+      Cover your shoulders and knees and wear closed or secure footwear;
+      sleeveless tops, shorts, and flip-flops can get you turned away or asked
+      to rent cover-up clothing at the gate. Bringing a light scarf or sarong of
+      your own saves time versus queuing for a loaner.
   - q: Is the Grand Palace ever closed to visitors?
-    a: Parts of it do close for state functions and royal ceremonies, since it's an active royal site. The schedule page of the official palace website shows what is open on each day, so check it before you go, and be skeptical of anyone outside the gates claiming it's closed as a pretext to redirect you elsewhere.
+    a: >-
+      Parts of it do close for state functions and royal ceremonies, since it's
+      an active royal site. The schedule page of the official palace website
+      shows what is open on each day, so check it before you go, and be
+      skeptical of anyone outside the gates claiming it's closed as a pretext to
+      redirect you elsewhere.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go

@@ -1,41 +1,62 @@
 ---
 title: 'Rameshwaram Cafe: Mumbai Travel Guide'
-description: Rameshwaram Cafe in Mumbai serves South Indian vegetarian food. Eat standing downstairs or sit upstairs for ghee podi idli and filter coffee.
+description: >-
+  Rameshwaram Cafe in Mumbai serves South Indian vegetarian food. Eat standing
+  downstairs or sit upstairs for ghee podi idli and filter coffee.
 country: India
 region: Mumbai
 category: trendy
 pubDate: '2026-08-19'
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Rameshwaram_Cafe_Dosa.jpg/3840px-Rameshwaram_Cafe_Dosa.jpg
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Rameshwaram_Cafe_Dosa.jpg/3840px-Rameshwaram_Cafe_Dosa.jpg
   credit: 'Photo: Asamboi / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Rameshwaram_Cafe_Dosa.jpg
+  source: 'https://commons.wikimedia.org/wiki/File:Rameshwaram_Cafe_Dosa.jpg'
 gallery: []
 tags:
   - mumbai
   - local restaurant
-quickAnswer: Rameshwaram Cafe is a South Indian vegetarian restaurant in Unit 4-A of the Cambata Building, 42 Maharshi Karve Road, near Churchgate station in Mumbai. Downstairs you take a token, collect your food and eat standing. For a table with full service, go upstairs. In March 2026, the menu included ghee podi idli and open butter masala dosa.
+quickAnswer: >-
+  Rameshwaram Cafe is a South Indian vegetarian restaurant in Unit 4-A of the
+  Cambata Building, 42 Maharshi Karve Road, near Churchgate station in Mumbai.
+  Downstairs you take a token, collect your food and eat standing. For a table
+  with full service, go upstairs. In March 2026, the menu included ghee podi
+  idli and open butter masala dosa.
 faq:
   - q: Where exactly is Rameshwaram Cafe in Mumbai?
-    a: It's in Unit 4-A of the Cambata Building at 42 Maharshi Karve Road, Churchgate. Churchgate railway station is nearby.
+    a: >-
+      It's in Unit 4-A of the Cambata Building at 42 Maharshi Karve Road,
+      Churchgate. Churchgate railway station is nearby.
   - q: Can I sit down to eat?
-    a: Yes. The first floor has tables and full service. On the ground floor, you collect your own food and eat standing.
+    a: >-
+      Yes. The first floor has tables and full service. On the ground floor, you
+      collect your own food and eat standing.
   - q: Do both floors start serving at the same time?
-    a: No. The ground floor starts serving before the upstairs dining room, so the earliest customers eat standing.
+    a: >-
+      No. The ground floor starts serving before the upstairs dining room, so
+      the earliest customers eat standing.
   - q: What's in the ghee podi idli?
-    a: In March 2026, the café served soft idlis generously coated in ghee and tossed in a spiced chutney powder called podi.
+    a: >-
+      In March 2026, the café served soft idlis generously coated in ghee and
+      tossed in a spiced chutney powder called podi.
   - q: What else is there besides dosa?
-    a: The March 2026 menu included pongal, bisi bele bath and curd rice. Filter coffee is another of the café's specialities.
+    a: >-
+      The March 2026 menu included pongal, bisi bele bath and curd rice. Filter
+      coffee is another of the café's specialities.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-28'
 place:
   id: ChIJv4fadUXR5zsRGa9SgjotY8Y
   name: The Rameshwaram Cafe
-  address: Gnosis Food Ventures LLP Unit No 4-A Cambata Building, Church gate, Maharshi Karve Rd, Churchgate, Mumbai, Maharashtra 400020, India
+  address: >-
+    Gnosis Food Ventures LLP Unit No 4-A Cambata Building, Church gate, Maharshi
+    Karve Rd, Churchgate, Mumbai, Maharashtra 400020, India
   rating: 4.3
-  userRatingsTotal: 4456
-  googleMapsUrl: https://maps.google.com/?cid=14295319371521896217&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 4478
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=14295319371521896217&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 18.9319812
   lng: 72.8275719

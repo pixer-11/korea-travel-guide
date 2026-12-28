@@ -1,43 +1,62 @@
 ---
 title: 'Kariton x Sabi Sounds: Makati Travel Guide'
-description: Kariton x Sabi Sounds in Makati puts a gelateria and a listening café and bar under one roof. Try corn gelato with cheese, or banana with jackfruit.
+description: >-
+  Kariton x Sabi Sounds in Makati puts a gelateria and a listening café and bar
+  under one roof. Try corn gelato with cheese, or banana with jackfruit.
 country: Philippines
 region: Makati
 category: trendy
 pubDate: '2026-07-29'
 heroImage:
-  url: https://fastly.4sqi.net/img/general/original/54083569_FFg2tJdCVHEDLynQGEi16OuqkMndkmi-fOBfg0HEPis.jpg
+  url: >-
+    https://fastly.4sqi.net/img/general/original/54083569_FFg2tJdCVHEDLynQGEi16OuqkMndkmi-fOBfg0HEPis.jpg
   credit: 'Photo: Foursquare user content (Kariton x Sabi Sounds)'
   license: foursquare
-  source: https://foursquare.com/v/6a0e8e4281d650359f0e76ee
+  source: 'https://foursquare.com/v/6a0e8e4281d650359f0e76ee'
   focus:
     x: 45
-    y: 35
+    'y': 35
 tags:
   - makati
   - local restaurant
-quickAnswer: Kariton x Sabi Sounds brings a gelateria and a Melbourne listening café and bar together at Tiffany Place, 156 L.P. Leviste Street, Salcedo Village, Makati. The gelato flavours change monthly, and Tatler reported weekend DJ sets in June 2026. For enquiries about a table, contact the Salcedo branch by phone or email.
+quickAnswer: >-
+  Kariton x Sabi Sounds brings a gelateria and a Melbourne listening café and
+  bar together at Tiffany Place, 156 L.P. Leviste Street, Salcedo Village,
+  Makati. The gelato flavours change monthly, and Tatler reported weekend DJ
+  sets in June 2026. For enquiries about a table, contact the Salcedo branch by
+  phone or email.
 faq:
   - q: Where is Kariton x Sabi Sounds?
-    a: At Tiffany Place, 156 L.P. Leviste Street, in Makati’s Salcedo Village.
+    a: 'At Tiffany Place, 156 L.P. Leviste Street, in Makati’s Salcedo Village.'
   - q: Which gelato flavours should I look for?
-    a: Cornstar pairs corn with two forms of cheese, while Turon combines banana and jackfruit with a candied sesame spring roll wrapper. The selection changes monthly.
+    a: >-
+      Cornstar pairs corn with two forms of cheese, while Turon combines banana
+      and jackfruit with a candied sesame spring roll wrapper. The selection
+      changes monthly.
   - q: Can I take gelato home?
     a: Yes. The Salcedo shop sells takeaway tubs by the pint.
   - q: What is there to do besides eating gelato?
-    a: Sabi Sounds hosts listening sessions, workshops and a running club. In June 2026, Tatler also reported weekend DJ sets and recommended the martini tasting selection.
+    a: >-
+      Sabi Sounds hosts listening sessions, workshops and a running club. In
+      June 2026, Tatler also reported weekend DJ sets and recommended the
+      martini tasting selection.
   - q: How can I pay or enquire about a table?
-    a: The branch accepts cash, cards and GCash. You can contact it by phone or email about seating.
+    a: >-
+      The branch accepts cash, cards and GCash. You can contact it by phone or
+      email about seating.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-28'
 place:
   id: ChIJ1zdCEJDJlzMR8G8pSsqPI-o
   name: Kariton x Sabi Sounds
-  address: Tiffany Place, Salcedo Village, 156 L.P. Leviste Street, SALCEDO, Makati City, 1227 Metro Manila, Philippines
+  address: >-
+    Tiffany Place, Salcedo Village, 156 L.P. Leviste Street, SALCEDO, Makati
+    City, 1227 Metro Manila, Philippines
   rating: 4
-  userRatingsTotal: 171
-  googleMapsUrl: https://maps.google.com/?cid=16871486728050405360&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 172
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=16871486728050405360&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 14.560001300000001
   lng: 121.02493899999999
@@ -53,9 +72,24 @@ place:
     - 'Sunday: 9:00 AM – 11:00 PM'
   busyness:
     updated: '2026-12-28'
-    weekdayBusy: [17, 19, 20, 21]
-    weekendBusy: [12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]
-    venueId: 'ven_6f2d495071735370384738524d7a6c4a444a4543647a314a496843'
+    weekdayBusy:
+      - 17
+      - 19
+      - 20
+      - 21
+    weekendBusy:
+      - 12
+      - 13
+      - 14
+      - 15
+      - 16
+      - 17
+      - 18
+      - 19
+      - 20
+      - 21
+      - 22
+    venueId: ven_6f2d495071735370384738524d7a6c4a444a4543647a314a496843
 ---
 
 At Kariton x Sabi Sounds in Salcedo Village, Makati, you can order a flight of martinis at the same venue that has served corn gelato with grated cheese. Kariton shares the space with Sabi Sounds, a Melbourne café that also serves as a listening lounge and neighbourhood bar.

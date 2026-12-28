@@ -1,6 +1,8 @@
 ---
 title: 'Isabel Mayfair: Abu Dhabi Travel Guide'
-description: Isabel Mayfair in Abu Dhabi serves seasonal Mediterranean food at The Galleria. Dress rules apply, and one dessert takes half an hour.
+description: >-
+  Isabel Mayfair in Abu Dhabi serves seasonal Mediterranean food at The
+  Galleria. Dress rules apply, and one dessert takes half an hour.
 country: United Arab Emirates
 region: Abu Dhabi
 category: trendy
@@ -8,35 +10,56 @@ pubDate: '2026-08-27'
 tags:
   - abu dhabi
   - local restaurant
-quickAnswer: Isabel Mayfair is a Mediterranean restaurant and bar on Level 2 of the Luxury Collection at The Galleria on Al Maryah Island, Abu Dhabi. It serves lunch and dinner, with a separate Sunday Social. Choose the service you want when arranging a table and check the dress code, as the restaurant can refuse entry. Drivers should use parking section D.
+quickAnswer: >-
+  Isabel Mayfair is a Mediterranean restaurant and bar on Level 2 of the Luxury
+  Collection at The Galleria on Al Maryah Island, Abu Dhabi. It serves lunch and
+  dinner, with a separate Sunday Social. Choose the service you want when
+  arranging a table and check the dress code, as the restaurant can refuse
+  entry. Drivers should use parking section D.
 faq:
   - q: Where is Isabel Mayfair inside The Galleria?
-    a: It's on Level 2 in the Luxury Collection area. If you're driving, head for section D of the car park.
+    a: >-
+      It's on Level 2 in the Luxury Collection area. If you're driving, head for
+      section D of the car park.
   - q: Can I go during the day?
-    a: Yes. There's lunch from Monday to Saturday and a separate Sunday Social on Sundays.
+    a: >-
+      Yes. There's lunch from Monday to Saturday and a separate Sunday Social on
+      Sundays.
   - q: Does the dress code matter?
-    a: Yes. The restaurant reserves the right to turn guests away if their clothes don't meet its dress code.
+    a: >-
+      Yes. The restaurant reserves the right to turn guests away if their
+      clothes don't meet its dress code.
   - q: What fish dishes might I find?
-    a: In October 2026, Condé Nast Traveller Middle East featured roast hammour with fennel, garlic sauce and makrut lime. The restaurant changes its menus with the seasons.
+    a: >-
+      In October 2026, Condé Nast Traveller Middle East featured roast hammour
+      with fennel, garlic sauce and makrut lime. The restaurant changes its
+      menus with the seasons.
   - q: How long should I allow for dessert?
-    a: In October 2026, Condé Nast Traveller Middle East reported that the large pistachio madeleine for sharing took about 30 minutes to prepare. Ask about preparation time when ordering if you have a fixed departure time.
+    a: >-
+      In October 2026, Condé Nast Traveller Middle East reported that the large
+      pistachio madeleine for sharing took about 30 minutes to prepare. Ask
+      about preparation time when ordering if you have a fixed departure time.
 aiGenerated: true
 heroImage:
-  url: https://fastly.4sqi.net/img/general/original/1296389_TTk0I3yd9XSqlrrgKBA_18bIzI-hKfHCmOo-44HylGo.jpg
+  url: >-
+    https://fastly.4sqi.net/img/general/original/1296389_TTk0I3yd9XSqlrrgKBA_18bIzI-hKfHCmOo-44HylGo.jpg
   credit: 'Photo: Foursquare user content (Isabel Mayfair)'
   license: foursquare
-  source: https://foursquare.com/v/6a783ef76782ff1a7fba7c7c
+  source: 'https://foursquare.com/v/6a783ef76782ff1a7fba7c7c'
   focus:
     x: 55
     'y': 65
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-28'
 place:
   id: ChIJJw1OrDhnXj4RfVz3PUlM1b0
   name: Isabel Mayfair Abu Dhabi
-  address: The Galleria - 107 Hamouda Bin Ali Al Dhaheri St - Al Maryah Island - MI10 - Abu Dhabi - United Arab Emirates
+  address: >-
+    The Galleria - 107 Hamouda Bin Ali Al Dhaheri St - Al Maryah Island - MI10 -
+    Abu Dhabi - United Arab Emirates
   rating: 4.7
-  userRatingsTotal: 180
-  googleMapsUrl: https://maps.google.com/?cid=13678923320663694461&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 182
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=13678923320663694461&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 24.5020948
   lng: 54.3882371

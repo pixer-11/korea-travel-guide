@@ -1,44 +1,51 @@
 ---
-title: "Historic Sanctuary of Machu Picchu: Aguas Calientes Travel Guide"
-description: The Historic Sanctuary of Machu Picchu sits on a ridge above Aguas Calientes, the Peruvian town where the train from Cusco and Ollantaytambo ends. 4.8★ (85,572 reviews). What visitors say, hours, and tips.
-country: "Peru"
-region: "Aguas Calientes"
-category: "attraction"
-pubDate: "2026-10-22T14:56:15.271Z"
+title: 'Historic Sanctuary of Machu Picchu: Aguas Calientes Travel Guide'
+description: >-
+  The Historic Sanctuary of Machu Picchu sits on a ridge above Aguas Calientes,
+  the Peruvian town where the train from Cusco and Ollantaytambo ends. 4.8★
+  (85,856 reviews). What visitors say, hours, and tips.
+country: Peru
+region: Aguas Calientes
+category: attraction
+pubDate: '2026-10-22T14:56:15.271Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/205_View_from_Sun_Gate_Machu_Picchu_Peru_2471_%2815164217895%29.jpg/1920px-205_View_from_Sun_Gate_Machu_Picchu_Peru_2471_%2815164217895%29.jpg"
-  credit: "Photo: bobistraveling / Wikimedia Commons (CC BY 2.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:205_View_from_Sun_Gate_Machu_Picchu_Peru_2471_(15164217895).jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/205_View_from_Sun_Gate_Machu_Picchu_Peru_2471_%2815164217895%29.jpg/1920px-205_View_from_Sun_Gate_Machu_Picchu_Peru_2471_%2815164217895%29.jpg
+  credit: 'Photo: bobistraveling / Wikimedia Commons (CC BY 2.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:205_View_from_Sun_Gate_Machu_Picchu_Peru_2471_(15164217895).jpg
   focus:
     x: 50
-    y: 50
+    'y': 50
 gallery:
-  - url: "https://fastly.4sqi.net/img/general/original/1389444033_K1bc6R562DYvlZB4PCJdxkABgcZtoVyxJgueZ0tqLZM.jpg"
-    credit: "Photo: Foursquare user content (Machu Picchu)"
-    license: "foursquare"
-    source: "https://foursquare.com/v/4be22195f07b0f47b8def443"
+  - url: >-
+      https://fastly.4sqi.net/img/general/original/1389444033_K1bc6R562DYvlZB4PCJdxkABgcZtoVyxJgueZ0tqLZM.jpg
+    credit: 'Photo: Foursquare user content (Machu Picchu)'
+    license: foursquare
+    source: 'https://foursquare.com/v/4be22195f07b0f47b8def443'
 place:
-  id: "ChIJVVVViV-abZERJxqgpA43EDo"
-  name: "Historic Sanctuary of Machu Picchu"
-  address: "08680, Peru"
+  id: ChIJVVVViV-abZERJxqgpA43EDo
+  name: Historic Sanctuary of Machu Picchu
+  address: '08680, Peru'
   rating: 4.8
-  userRatingsTotal: 85572
-  googleMapsUrl: "https://maps.google.com/?cid=4183904589858216487&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 85856
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=4183904589858216487&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: -13.1631988
   lng: -72.5452621
-  phone: "+51 84 582030"
+  phone: +51 84 582030
   openingHours:
-    - "Monday: 6:30 AM – 3:45 PM"
-    - "Tuesday: 6:30 AM – 3:45 PM"
-    - "Wednesday: 6:30 AM – 3:45 PM"
-    - "Thursday: 6:30 AM – 3:45 PM"
-    - "Friday: 6:30 AM – 3:45 PM"
-    - "Saturday: 6:30 AM – 3:45 PM"
-    - "Sunday: 6:30 AM – 3:45 PM"
+    - 'Monday: 6:30 AM – 3:45 PM'
+    - 'Tuesday: 6:30 AM – 3:45 PM'
+    - 'Wednesday: 6:30 AM – 3:45 PM'
+    - 'Thursday: 6:30 AM – 3:45 PM'
+    - 'Friday: 6:30 AM – 3:45 PM'
+    - 'Saturday: 6:30 AM – 3:45 PM'
+    - 'Sunday: 6:30 AM – 3:45 PM'
   busyness:
-    updated: 2026-10-22
+    updated: 2026-10-22T00:00:00.000Z
     weekdayQuiet:
       - 7
     weekdayBusy:
@@ -51,24 +58,47 @@ place:
       - 12
       - 13
       - 14
-    venueId: "ven_6f4445333441706771784a52455a62612d5669565656564a496843"
+    venueId: ven_6f4445333441706771784a52455a62612d5669565656564a496843
 tags:
-  - "aguas calientes"
-  - "Machu Picchu"
-quickAnswer: The Historic Sanctuary of Machu Picchu sits on a ridge above Aguas Calientes, the Peruvian town where the train from Cusco and Ollantaytambo ends. From town you take the shuttle bus up the Hiram Bingham road or climb the stairs on foot. Gates open 6:30am–3:45pm, and the quietest window is 7am–8am every day of the week, so book an early timed ticket and stay away from weekends between 12pm and 3pm.
+  - aguas calientes
+  - Machu Picchu
+quickAnswer: >-
+  The Historic Sanctuary of Machu Picchu sits on a ridge above Aguas Calientes,
+  the Peruvian town where the train from Cusco and Ollantaytambo ends. From town
+  you take the shuttle bus up the Hiram Bingham road or climb the stairs on
+  foot. Gates open 6:30am–3:45pm, and the quietest window is 7am–8am every day
+  of the week, so book an early timed ticket and stay away from weekends between
+  12pm and 3pm.
 faq:
   - q: How do I get from Aguas Calientes up to Machu Picchu?
-    a: Take the shuttle bus up the Hiram Bingham road, which takes around 25 minutes, or walk the steep staircase from Puente Ruinas, about an hour and a half for fit walkers. Aguas Calientes itself can only be reached by train from Ollantaytambo or Cusco (Poroy), or on foot.
+    a: >-
+      Take the shuttle bus up the Hiram Bingham road, which takes around 25
+      minutes, or walk the steep staircase from Puente Ruinas, about an hour and
+      a half for fit walkers. Aguas Calientes itself can only be reached by
+      train from Ollantaytambo or Cusco (Poroy), or on foot.
   - q: When is the quietest time to visit Machu Picchu?
-    a: 7am–8am, on weekdays and weekends alike. The busiest stretch is 12pm–3pm on weekends, so avoid it if you can. Gates open at 6:30am, but hours can shift with the season.
+    a: >-
+      7am–8am, on weekdays and weekends alike. The busiest stretch is 12pm–3pm
+      on weekends, so avoid it if you can. Gates open at 6:30am, but hours can
+      shift with the season.
   - q: How long should I spend at the site?
-    a: Plan on three to four hours for your assigned circuit. Add more if you have a Huayna Picchu or Machu Picchu Mountain ticket, both of which are steep climbs.
+    a: >-
+      Plan on three to four hours for your assigned circuit. Add more if you
+      have a Huayna Picchu or Machu Picchu Mountain ticket, both of which are
+      steep climbs.
   - q: Do I need to book tickets in advance?
-    a: Yes. Entry is capped, timed and tied to a fixed circuit. Book through the Ministry of Culture's official site or a licensed agency, especially for May to September, and bring the passport you booked with.
+    a: >-
+      Yes. Entry is capped, timed and tied to a fixed circuit. Book through the
+      Ministry of Culture's official site or a licensed agency, especially for
+      May to September, and bring the passport you booked with.
   - q: What else is there to do near Aguas Calientes?
-    a: Soak in the town's thermal baths, or walk to the Manuel Chávez Ballón Site Museum and the botanical garden near Puente Ruinas, both a short walk along the river.
+    a: >-
+      Soak in the town's thermal baths, or walk to the Manuel Chávez Ballón Site
+      Museum and the botanical garden near Puente Ruinas, both a short walk
+      along the river.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 ## The town at the end of the line

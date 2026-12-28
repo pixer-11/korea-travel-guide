@@ -1,6 +1,10 @@
 ---
 title: 'The Metropolitan Museum of Art: New York Travel Guide (4.8★)'
-description: The Met, on Fifth Avenue at 82nd Street, is best tackled by picking two or three wings rather than trying to "see everything" — the collection spans 5,000 years and simply can't be done in one pass. 4.8★ (95,092 reviews). What visitors say, hours, and tips.
+description: >-
+  The Met, on Fifth Avenue at 82nd Street, is best tackled by picking two or
+  three wings rather than trying to "see everything" — the collection spans
+  5,000 years and simply can't be done in one pass. 4.8★ (96,242 reviews). What
+  visitors say, hours, and tips.
 country: United States
 region: New York
 category: attraction
@@ -18,7 +22,7 @@ place:
   name: The Metropolitan Museum of Art
   address: '1000 5th Ave, New York, NY 10028, USA'
   rating: 4.8
-  userRatingsTotal: 95092
+  userRatingsTotal: 96242
   googleMapsUrl: >-
     https://maps.google.com/?cid=4264808743088595450&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -56,21 +60,45 @@ place:
 tags:
   - new york
   - Metropolitan Museum of Art
-quickAnswer: The Met, on Fifth Avenue at 82nd Street, is best tackled by picking two or three wings rather than trying to "see everything" — the collection spans 5,000 years and simply can't be done in one pass. Go on a Friday or Saturday, when the museum stays open until 9pm. Friday is calmest from 5pm to 6pm, and on Saturday the daytime crush eases after 7pm. It's closed Wednesdays, so plan around that.
+quickAnswer: >-
+  The Met, on Fifth Avenue at 82nd Street, is best tackled by picking two or
+  three wings rather than trying to "see everything" — the collection spans
+  5,000 years and simply can't be done in one pass. Go on a Friday or Saturday,
+  when the museum stays open until 9pm. Friday is calmest from 5pm to 6pm, and
+  on Saturday the daytime crush eases after 7pm. It's closed Wednesdays, so plan
+  around that.
 faq:
   - q: How do I get to the Met by subway?
-    a: Take the 4, 5, or 6 train to 86th Street, then walk about six blocks west and south to Fifth Avenue and 82nd Street. It's roughly a 10-minute walk from the station.
+    a: >-
+      Take the 4, 5, or 6 train to 86th Street, then walk about six blocks west
+      and south to Fifth Avenue and 82nd Street. It's roughly a 10-minute walk
+      from the station.
   - q: What's the quietest time to visit?
-    a: Friday from 5pm to 6pm; on most other days the museum has closed by then. On weekends the busy stretch runs from noon to 7pm, so come at 10am, or after 7pm on a Saturday, when the doors stay open until 9pm.
+    a: >-
+      Friday from 5pm to 6pm; on most other days the museum has closed by then.
+      On weekends the busy stretch runs from noon to 7pm, so come at 10am, or
+      after 7pm on a Saturday, when the doors stay open until 9pm.
   - q: Is the Met open every day?
-    a: No, it's closed Wednesdays. Monday, Tuesday, Thursday, and Sunday it's open 10am–5pm; Friday and Saturday it's open later, until 9pm. It also closes on 1 January, the first Monday in May, Thanksgiving and 25 December.
+    a: >-
+      No, it's closed Wednesdays. Monday, Tuesday, Thursday, and Sunday it's
+      open 10am–5pm; Friday and Saturday it's open later, until 9pm. It also
+      closes on 1 January, the first Monday in May, Thanksgiving and 25
+      December.
   - q: How much time should I budget?
-    a: Two to three hours lets you cover a couple of wings properly (say, Egyptian art plus European paintings); a full day is more realistic if you want to see the collection broadly, and most visitors return more than once rather than trying to see it all at once.
+    a: >-
+      Two to three hours lets you cover a couple of wings properly (say,
+      Egyptian art plus European paintings); a full day is more realistic if you
+      want to see the collection broadly, and most visitors return more than
+      once rather than trying to see it all at once.
   - q: What's nearby if I want to combine visits?
-    a: The museum sits right on Central Park, so a walk through the park is the obvious pairing. The Guggenheim is about a 10-minute walk north on Fifth Avenue, and the American Museum of Natural History is across the park on the West Side.
+    a: >-
+      The museum sits right on Central Park, so a walk through the park is the
+      obvious pairing. The Guggenheim is about a 10-minute walk north on Fifth
+      Avenue, and the American Museum of Natural History is across the park on
+      the West Side.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-28'
 ---
 ## Why go
 

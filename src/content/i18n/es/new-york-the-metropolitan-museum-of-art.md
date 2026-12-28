@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: new-york-the-metropolitan-museum-of-art
-srcHash: '2b9fe69ce041'
+srcHash: '4455986736ec'
 title: 'El Museo Metropolitano de Arte: Guía de Viaje de Nueva York (4.8★)'
-description: 'El Met, en la Quinta Avenida con la calle 82, se disfruta mejor eligiendo dos o tres alas en lugar de intentar "verlo todo": la colección abarca 5.000 años y sencillamente no se puede recorrer de una sola vez. 4.8★ (95.092 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'El Met, en la Quinta Avenida con la calle 82, se disfruta mejor eligiendo dos o tres alas en lugar de intentar "verlo todo": la colección abarca 5.000 años y sencillamente no se puede recorrer de una sola vez. 4.8★ (96.242 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'El Met, en la Quinta Avenida con la calle 82, se disfruta mejor eligiendo dos o tres alas en lugar de intentar "verlo todo": la colección abarca 5.000 años y sencillamente no se puede recorrer de una sola vez. Ve un viernes o sábado, cuando el museo permanece abierto hasta las 21:00. Los viernes, el momento más tranquilo es de 17:00 a 18:00, y los sábados las aglomeraciones del día disminuyen después de las 19:00. Cierra los miércoles, así que organiza tu visita teniendo esto en cuenta.'
 faq:
   - q: ¿Cómo llego al Met en metro?

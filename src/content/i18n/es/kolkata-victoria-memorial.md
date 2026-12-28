@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: kolkata-victoria-memorial
-srcHash: 'd18ecf780224'
+srcHash: '40baa5c92d15'
 title: 'Victoria Memorial: guía de viaje de Calcuta (4,6★)'
-description: 'El Victoria Memorial es el gran monumento de mármol blanco de Calcuta, situado en el Maidan y convertido en museo, cuyas salas abren de martes a domingo de 10:00 a 18:00. 4,6★ (93.423 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'El Victoria Memorial es el gran monumento de mármol blanco de Calcuta, situado en el Maidan y convertido en museo, cuyas salas abren de martes a domingo de 10:00 a 18:00. 4,6★ (93.862 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Victoria Memorial es el gran monumento de mármol blanco de Calcuta (Kolkata), situado en el Maidan y convertido en museo, cuyas salas abren de martes a domingo de 10:00 a 18:00. Es realmente popular, así que lo mejor es ir temprano de martes a viernes y evitar las tardes de fin de semana, cuando la afluencia es máxima entre las 11:00 y las 18:00. Calcula entre 2 y 3 horas para recorrer las salas del museo y dar una vuelta tranquila por los jardines.
 faq:
   - q: ¿Cuál es el horario de apertura?

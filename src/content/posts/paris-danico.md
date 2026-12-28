@@ -1,6 +1,8 @@
 ---
 title: 'Danico: Paris Travel Guide'
-description: Danico is a walk-in cocktail bar behind Daroco Bourse in Paris. Its December 2026 menu had drinks inspired by mooncake and made with iced Pu Erh tea.
+description: >-
+  Danico is a walk-in cocktail bar behind Daroco Bourse in Paris. Its December
+  2026 menu had drinks inspired by mooncake and made with iced Pu Erh tea.
 country: France
 region: Paris
 category: trendy
@@ -8,35 +10,51 @@ pubDate: '2026-08-19'
 tags:
   - paris
   - cocktail bar
-quickAnswer: Danico is a cocktail bar at 6 Rue Vivienne in Paris’s second arrondissement, inside the former Jean Paul Gaultier flagship shop. Go through the Italian restaurant Daroco Bourse to reach the bar. Its December 2026 menu included a cocktail inspired by Chinese mooncakes and another combining baijiu with iced Pu Erh tea. There are no reservations, so just walk in.
+quickAnswer: >-
+  Danico is a cocktail bar at 6 Rue Vivienne in Paris’s second arrondissement,
+  inside the former Jean Paul Gaultier flagship shop. Go through the Italian
+  restaurant Daroco Bourse to reach the bar. Its December 2026 menu included a
+  cocktail inspired by Chinese mooncakes and another combining baijiu with iced
+  Pu Erh tea. There are no reservations, so just walk in.
 faq:
   - q: How do I find Danico?
-    a: Go to 6 Rue Vivienne and enter through the Italian restaurant Daroco Bourse. The bar is behind the restaurant. Bourse is the Métro station to look for.
+    a: >-
+      Go to 6 Rue Vivienne and enter through the Italian restaurant Daroco
+      Bourse. The bar is behind the restaurant. Bourse is the Métro station to
+      look for.
   - q: Can I reserve a table?
-    a: No. Danico takes walk-ins only, every evening.
+    a: 'No. Danico takes walk-ins only, every evening.'
   - q: Which cocktails were on the December 2026 menu?
-    a: Message in a Cake took its inspiration from Chinese mooncakes. Yuan Yang combined baijiu, St-Germain and iced Pu Erh tea.
+    a: >-
+      Message in a Cake took its inspiration from Chinese mooncakes. Yuan Yang
+      combined baijiu, St-Germain and iced Pu Erh tea.
   - q: What does the bar look like inside?
-    a: There’s a marble-topped bar, velvet seating and gold detailing. The room has high ceilings and patterned wallpaper.
+    a: >-
+      There’s a marble-topped bar, velvet seating and gold detailing. The room
+      has high ceilings and patterned wallpaper.
   - q: Which awards did Danico win in 2026?
-    a: It came first at the French Bar Awards. In the 50 Best Bars rankings it placed 26th worldwide and 19th in Europe.
+    a: >-
+      It came first at the French Bar Awards. In the 50 Best Bars rankings it
+      placed 26th worldwide and 19th in Europe.
 aiGenerated: true
 heroImage:
-  url: https://fastly.4sqi.net/img/general/original/79897552_zPnBp7PcsUfoOBYUD0jaNJcjy7kM6b_P5uvGUAFZPqU.jpg
+  url: >-
+    https://fastly.4sqi.net/img/general/original/79897552_zPnBp7PcsUfoOBYUD0jaNJcjy7kM6b_P5uvGUAFZPqU.jpg
   credit: 'Photo: Foursquare user content (Danico)'
   license: foursquare
-  source: https://foursquare.com/v/575c8192498e3c8b2f8487cf
+  source: 'https://foursquare.com/v/575c8192498e3c8b2f8487cf'
   focus:
     x: 50
     'y': 45
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-28'
 place:
   id: ChIJP-sdWztu5kcRmKJqBJVhzfw
   name: Danico
-  address: 6 Rue Vivienne, 75002 Paris, France
+  address: '6 Rue Vivienne, 75002 Paris, France'
   rating: 4.6
-  userRatingsTotal: 1283
-  googleMapsUrl: https://maps.google.com/?cid=18216323360435643032&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 1286
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=18216323360435643032&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 48.8671334
   lng: 2.3393262

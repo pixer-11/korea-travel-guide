@@ -1,6 +1,8 @@
 ---
 title: 'SKYE Bar & Restaurant: Jakarta Travel Guide'
-description: SKYE Bar & Restaurant overlooks Jakarta from level 56 of Menara BCA. Choose the grill or the lounge, where guests must be at least 17.
+description: >-
+  SKYE Bar & Restaurant overlooks Jakarta from level 56 of Menara BCA. Choose
+  the grill or the lounge, where guests must be at least 17.
 country: Indonesia
 region: Jakarta
 category: trendy
@@ -8,35 +10,53 @@ pubDate: '2026-08-27'
 tags:
   - jakarta
   - rooftop bar
-quickAnswer: SKYE Bar & Restaurant is a rooftop restaurant and lounge on level 56 of Menara BCA, Jalan M.H. Thamrin No. 1, Menteng, Central Jakarta. SKYE Dining serves contemporary Western grills, while SKYE Lounge admits guests aged 17 and over. Dress smart casual or smarter, and allow for a two-hour limit at your table. For reservations, contact SKYE on WhatsApp.
+quickAnswer: >-
+  SKYE Bar & Restaurant is a rooftop restaurant and lounge on level 56 of Menara
+  BCA, Jalan M.H. Thamrin No. 1, Menteng, Central Jakarta. SKYE Dining serves
+  contemporary Western grills, while SKYE Lounge admits guests aged 17 and over.
+  Dress smart casual or smarter, and allow for a two-hour limit at your table.
+  For reservations, contact SKYE on WhatsApp.
 faq:
   - q: Where exactly is SKYE Bar & Restaurant?
-    a: On level 56 of Menara BCA, also called BCA Tower, at Jalan M.H. Thamrin No. 1 in Menteng, Central Jakarta.
+    a: >-
+      On level 56 of Menara BCA, also called BCA Tower, at Jalan M.H. Thamrin
+      No. 1 in Menteng, Central Jakarta.
   - q: Can someone under 17 go to the lounge?
     a: No. SKYE Lounge has a minimum age of 17.
   - q: What should I wear?
-    a: The minimum dress standard is smart casual. Flip-flops and worn-out trainers are expressly prohibited.
-  - q: How do I book, and what if I’m late?
-    a: Contact SKYE on WhatsApp. The venue holds your reservation for 15 minutes if you’re delayed.
+    a: >-
+      The minimum dress standard is smart casual. Flip-flops and worn-out
+      trainers are expressly prohibited.
+  - q: 'How do I book, and what if I’m late?'
+    a: >-
+      Contact SKYE on WhatsApp. The venue holds your reservation for 15 minutes
+      if you’re delayed.
   - q: How long can I keep the table?
-    a: Up to two hours from the time you sit down. After that, staff may move you to another table.
+    a: >-
+      Up to two hours from the time you sit down. After that, staff may move you
+      to another table.
 aiGenerated: true
 heroImage:
-  url: https://fastly.4sqi.net/img/general/original/541552950_dlLYfgTSRnR5Qh1dkCJ-nothpVDU4oBB_zV9rnMvDR4.jpg
+  url: >-
+    https://fastly.4sqi.net/img/general/original/541552950_dlLYfgTSRnR5Qh1dkCJ-nothpVDU4oBB_zV9rnMvDR4.jpg
   credit: 'Photo: Foursquare user content (SKYE Bar & Restaurant)'
   license: foursquare
-  source: https://foursquare.com/v/6a2896bd976a555380723a71
+  source: 'https://foursquare.com/v/6a2896bd976a555380723a71'
   focus:
     x: 50
     'y': 50
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-28'
 place:
   id: ChIJM-uT5yH0aS4RJb8FLs-zz4Y
   name: SKYE Rooftop Dining & Lounge
-  address: BCA Tower Lt. 56, Jl. M.H. Thamrin No. 1, RT.001 / RW.005, Menteng, RT.1/RW.5, Menteng, Kec. Menteng, Kota Jakarta Pusat, Daerah Khusus Ibukota Jakarta 10350, Indonesia
+  address: >-
+    BCA Tower Lt. 56, Jl. M.H. Thamrin No. 1, RT.001 / RW.005, Menteng,
+    RT.1/RW.5, Menteng, Kec. Menteng, Kota Jakarta Pusat, Daerah Khusus Ibukota
+    Jakarta 10350, Indonesia
   rating: 4.6
-  userRatingsTotal: 7150
-  googleMapsUrl: https://maps.google.com/?cid=9714180623673179941&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 7151
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=9714180623673179941&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: -6.196727999999999
   lng: 106.822582
@@ -52,9 +72,13 @@ place:
     - 'Sunday: 5:00 PM – 1:00 AM'
   busyness:
     updated: '2026-12-28'
-    weekendQuiet: [17, 18, 19]
-    weekendBusy: [22]
-    venueId: 'ven_59347a7a2d734c4638624a523453613048793554752d4d4a496843'
+    weekendQuiet:
+      - 17
+      - 18
+      - 19
+    weekendBusy:
+      - 22
+    venueId: ven_59347a7a2d734c4638624a523453613048793554752d4d4a496843
 ---
 
 SKYE Bar & Restaurant is a rooftop restaurant and lounge from Ismaya Group Lifestyle. From the 56th floor of Menara BCA, its connected indoor and outdoor spaces overlook the Jakarta skyline.

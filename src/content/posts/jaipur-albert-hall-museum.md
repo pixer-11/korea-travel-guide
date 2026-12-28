@@ -1,6 +1,8 @@
 ---
 title: 'Albert Hall Museum: Jaipur Travel Guide (4.5★)'
-description: Albert Hall Museum sits inside Ram Niwas Garden in central Jaipur, open daily 9am–8pm. 4.5★ (74,304 reviews). What visitors say, hours, and tips.
+description: >-
+  Albert Hall Museum sits inside Ram Niwas Garden in central Jaipur, open daily
+  9am–8pm. 4.5★ (74,685 reviews). What visitors say, hours, and tips.
 country: India
 region: Jaipur
 category: attraction
@@ -27,7 +29,7 @@ place:
     Ram Niwas Garden, Ashok Nagar, Jaipur, Jaipur Nagar Nigam Area, Rajasthan
     302004, India
   rating: 4.5
-  userRatingsTotal: 74304
+  userRatingsTotal: 74685
   googleMapsUrl: >-
     https://maps.google.com/?cid=412997677479651688&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -62,21 +64,40 @@ place:
 tags:
   - jaipur
   - museum
-quickAnswer: Albert Hall Museum sits inside Ram Niwas Garden in central Jaipur, open daily 9am–8pm. Go right at opening (weekdays 9–11am or weekends 9–10am are the calmest) and budget 1–1.5 hours to see the Egyptian mummy and miniature paintings. Come back after dark for the illuminated facade. A long closure for renovation is planned, so check that it's open before you go. It's the city's busiest museum, so avoid rolling up after 11am on weekends.
+quickAnswer: >-
+  Albert Hall Museum sits inside Ram Niwas Garden in central Jaipur, open daily
+  9am–8pm. Go right at opening (weekdays 9–11am or weekends 9–10am are the
+  calmest) and budget 1–1.5 hours to see the Egyptian mummy and miniature
+  paintings. Come back after dark for the illuminated facade. A long closure for
+  renovation is planned, so check that it's open before you go. It's the city's
+  busiest museum, so avoid rolling up after 11am on weekends.
 faq:
   - q: What are the opening hours?
-    a: The museum has been open every day from 9am to 8pm. A closure for renovation, expected to last 21 months, is planned, but no dates have been announced, so check before you go.
+    a: >-
+      The museum has been open every day from 9am to 8pm. A closure for
+      renovation, expected to last 21 months, is planned, but no dates have been
+      announced, so check before you go.
   - q: When is the quietest time to visit?
-    a: When the museum is open, weekdays are calmest between 9am and 11am. On weekends the quiet window is shorter, just 9am to 10am, before crowds build for the rest of the day.
+    a: >-
+      When the museum is open, weekdays are calmest between 9am and 11am. On
+      weekends the quiet window is shorter, just 9am to 10am, before crowds
+      build for the rest of the day.
   - q: How long should I plan to spend there?
-    a: Most visitors spend 60 to 90 minutes, longer if you linger in the miniature painting and textile galleries or wait to see the mummy.
+    a: >-
+      Most visitors spend 60 to 90 minutes, longer if you linger in the
+      miniature painting and textile galleries or wait to see the mummy.
   - q: How do I get there from the old city?
-    a: It's inside Ram Niwas Garden on the southern edge of the Pink City — a short auto-rickshaw or cab ride from Hawa Mahal, and easily combined with a City Palace visit.
+    a: >-
+      It's inside Ram Niwas Garden on the southern edge of the Pink City — a
+      short auto-rickshaw or cab ride from Hawa Mahal, and easily combined with
+      a City Palace visit.
   - q: Is it worth visiting at night?
-    a: Yes, the building is floodlit after dark and is one of Jaipur's most photographed sights from outside the gates, even if you don't go in.
+    a: >-
+      Yes, the building is floodlit after dark and is one of Jaipur's most
+      photographed sights from outside the gates, even if you don't go in.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go

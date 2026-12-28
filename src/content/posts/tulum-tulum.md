@@ -1,59 +1,85 @@
 ---
-title: "Tulum: Travel Guide (4.7★)"
-description: The Tulum ruins sit on a limestone bluff above the Caribbean at the north end of Tulum's Zona Hotelera, and the best time to visit is right at the 8:00 AM opening, before the day-trip coaches from Cancún and Playa del Carmen arrive. 4.7★ (71,898 reviews). What visitors say, hours, and tips.
-country: "Mexico"
-region: "Tulum"
-category: "attraction"
-pubDate: "2026-10-04T07:42:41.182Z"
+title: 'Tulum: Travel Guide (4.7★)'
+description: >-
+  The Tulum ruins sit on a limestone bluff above the Caribbean at the north end
+  of Tulum's Zona Hotelera, and the best time to visit is right at the 8:00 AM
+  opening, before the day-trip coaches from Cancún and Playa del Carmen arrive.
+  4.7★ (72,495 reviews). What visitors say, hours, and tips.
+country: Mexico
+region: Tulum
+category: attraction
+pubDate: '2026-10-04T07:42:41.182Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Tulum_2.jpg/1920px-Tulum_2.jpg"
-  credit: "Photo: Popo le Chien / Wikimedia Commons (CC BY-SA 3.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Tulum_2.jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Tulum_2.jpg/1920px-Tulum_2.jpg
+  credit: 'Photo: Popo le Chien / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Tulum_2.jpg'
   focus:
     x: 55
-    y: 55
+    'y': 55
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/6/69/Tulum_-_01.jpg"
-    credit: "Photo: Carlos Delgado / Wikimedia Commons (CC BY-SA 3.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Tulum_-_01.jpg"
+  - url: 'https://upload.wikimedia.org/wikipedia/commons/6/69/Tulum_-_01.jpg'
+    credit: 'Photo: Carlos Delgado / Wikimedia Commons (CC BY-SA 3.0)'
+    license: wikimedia
+    source: 'https://commons.wikimedia.org/wiki/File:Tulum_-_01.jpg'
 place:
-  id: "ChIJZTIpFn3RT48RY8mSpPzWaP8"
-  name: "Tulum"
-  address: "Zona Hotelera Tulum, 77765 Tulum, Quintana Roo, Mexico"
+  id: ChIJZTIpFn3RT48RY8mSpPzWaP8
+  name: Tulum
+  address: 'Zona Hotelera Tulum, 77765 Tulum, Quintana Roo, Mexico'
   rating: 4.7
-  userRatingsTotal: 71898
-  googleMapsUrl: "https://maps.google.com/?cid=18404196257830717795&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 72495
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=18404196257830717795&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 20.2149504
   lng: -87.4294212
-  phone: "+52 983 837 2411"
+  phone: +52 983 837 2411
   openingHours:
-    - "Monday: 8:00 AM – 5:00 PM"
-    - "Tuesday: 8:00 AM – 5:00 PM"
-    - "Wednesday: 8:00 AM – 5:00 PM"
-    - "Thursday: 8:00 AM – 5:00 PM"
-    - "Friday: 8:00 AM – 5:00 PM"
-    - "Saturday: 8:00 AM – 5:00 PM"
-    - "Sunday: 8:00 AM – 5:00 PM"
+    - 'Monday: 8:00 AM – 5:00 PM'
+    - 'Tuesday: 8:00 AM – 5:00 PM'
+    - 'Wednesday: 8:00 AM – 5:00 PM'
+    - 'Thursday: 8:00 AM – 5:00 PM'
+    - 'Friday: 8:00 AM – 5:00 PM'
+    - 'Saturday: 8:00 AM – 5:00 PM'
+    - 'Sunday: 8:00 AM – 5:00 PM'
 tags:
-  - "tulum"
-  - "top attraction"
-quickAnswer: "The Tulum ruins sit on a limestone bluff above the Caribbean at the north end of Tulum's Zona Hotelera, and the best time to visit is right at the 8:00 AM opening, before the day-trip coaches from Cancún and Playa del Carmen arrive. The site is open daily from 8:00 AM to 5:00 PM. Plan on 1.5 to 2 hours, and bring a swimsuit in case the beach steps are open."
+  - tulum
+  - top attraction
+quickAnswer: >-
+  The Tulum ruins sit on a limestone bluff above the Caribbean at the north end
+  of Tulum's Zona Hotelera, and the best time to visit is right at the 8:00 AM
+  opening, before the day-trip coaches from Cancún and Playa del Carmen arrive.
+  The site is open daily from 8:00 AM to 5:00 PM. Plan on 1.5 to 2 hours, and
+  bring a swimsuit in case the beach steps are open.
 faq:
-  - q: "What time do the Tulum ruins open and close?"
-    a: "Every day of the week, 8:00 AM to 5:00 PM. Gates close before sunset for most of the year, so sunset visits aren't possible."
-  - q: "How long do I need at the Tulum ruins?"
-    a: "About 1.5 to 2 hours covers the walk from the car park, the loop past El Castillo and the frescoes, and photos from the bluff. Add time if the beach below is open."
-  - q: "Can I swim at the beach below the ruins?"
-    a: "Sometimes. A staircase leads down to a cove under El Castillo, but it closes in rough seas or heavy sargassum. If it's shut, go to Playa Paraíso just to the south."
-  - q: "How do I get to the Tulum ruins from Tulum town?"
-    a: "The site is about 4 km north of Tulum Pueblo, off Highway 307. Bike, taxi or colectivo all work. From the car park, walk about a kilometre or take the trolley to the entrance."
-  - q: "Can I climb the pyramids at Tulum?"
-    a: "No. Every structure, including El Castillo, is roped off and seen from the paths. Cobá, about 45 km inland, is where you can still climb its main pyramid."
+  - q: What time do the Tulum ruins open and close?
+    a: >-
+      Every day of the week, 8:00 AM to 5:00 PM. Gates close before sunset for
+      most of the year, so sunset visits aren't possible.
+  - q: How long do I need at the Tulum ruins?
+    a: >-
+      About 1.5 to 2 hours covers the walk from the car park, the loop past El
+      Castillo and the frescoes, and photos from the bluff. Add time if the
+      beach below is open.
+  - q: Can I swim at the beach below the ruins?
+    a: >-
+      Sometimes. A staircase leads down to a cove under El Castillo, but it
+      closes in rough seas or heavy sargassum. If it's shut, go to Playa Paraíso
+      just to the south.
+  - q: How do I get to the Tulum ruins from Tulum town?
+    a: >-
+      The site is about 4 km north of Tulum Pueblo, off Highway 307. Bike, taxi
+      or colectivo all work. From the car park, walk about a kilometre or take
+      the trolley to the entrance.
+  - q: Can I climb the pyramids at Tulum?
+    a: >-
+      No. Every structure, including El Castillo, is roped off and seen from the
+      paths. Cobá, about 45 km inland, is where you can still climb its main
+      pyramid.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 ## A walled city at the edge of the sea
