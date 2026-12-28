@@ -40,6 +40,15 @@ place:
   businessStatus: OPERATIONAL
   lat: 35.155262
   lng: 129.060141
+  phone: '+82 50-71498-0581'
+  openingHours:
+    - 'Monday: 6:30 PM – 5:00 AM'
+    - 'Tuesday: 6:30 PM – 5:00 AM'
+    - 'Wednesday: 4:00 PM – 5:00 AM'
+    - 'Thursday: 4:00 PM – 6:00 AM'
+    - 'Friday: 4:00 PM – 6:00 AM'
+    - 'Saturday: 4:00 PM – 6:00 AM'
+    - 'Sunday: 4:00 PM – 6:00 AM'
 ---
 
 Billie Jean in Seomyeon operates as a lounge bar and pub until 10pm, serving drinks such as highballs. After 10pm the same 330-square-metre space becomes a nightclub. The club says its guests include local Koreans, foreign residents and travellers.

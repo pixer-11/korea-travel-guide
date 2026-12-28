@@ -26,6 +26,14 @@ place:
   lat: 25.270023499999997
   lng: 55.2981361
   phone: +971 800 900
+  openingHours:
+    - 'Monday: 9:00 AM – 9:30 PM'
+    - 'Tuesday: 9:00 AM – 9:30 PM'
+    - 'Wednesday: 9:00 AM – 9:30 PM'
+    - 'Thursday: 9:00 AM – 9:30 PM'
+    - 'Friday: 9:00 AM – 12:30 PM, 2:00 – 9:30 PM'
+    - 'Saturday: 9:00 AM – 9:30 PM'
+    - 'Sunday: 9:00 AM – 9:30 PM'
 tags:
   - deira
   - local market
