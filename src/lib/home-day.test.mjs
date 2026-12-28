@@ -21,6 +21,15 @@ test('only a place open every day with something to show takes a turn', () => {
   assert.ok(!showsWell(weekRows({ ...busy, weekdayQuiet: [20, 21, 22], weekendQuiet: [20, 21, 22] }, daily('Open 24 hours'))), 'a park at ten at night is no hour to send anybody to');
 });
 
+test('without opening hours the forecast has to cover the whole picture, or its end would read as closing time', () => {
+  const gate = { ...busy, weekdayQuiet: [7, 8], weekendBusy: [12, 13, 14, 20] };
+  const rows = weekRows(gate, undefined);
+  assert.deepEqual([rows[0].cells[0].h, rows[0].cells.at(-1).h], [7, 20]);
+  assert.ok(showsWell(rows), 'enough hours, were they opening hours');
+  assert.ok(!showsWell(rows, false));
+  assert.ok(showsWell(weekRows({ ...gate, weekendBusy: [12, 13, 14, 22] }, undefined), false), 'Times Square: 7am to 10pm');
+});
+
 const POOL = ['JP', 'IT', 'US', 'EG', 'VN', 'ES', 'IN', 'TR'].flatMap((country, c) => [0, 1, 2, 3, 4, 5].map((i) => ({ id: `${country}-${i}`, country, reviews: 90000 - c * 1000 - i * 10 })));
 test('five places in five countries, the reader\'s own neighbourhood first, others next week', () => {
   const weeks = [0, 1, 2, 3, 52].map((week) => pickPlaces(POOL, { week, near: ['KR', 'JP', 'VN'] }));

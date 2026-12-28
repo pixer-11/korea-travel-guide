@@ -6,7 +6,7 @@ import DayScene from '../DayScene.astro';
 import { HOURS, backdropFor, dayTurns, pickPlaces, showsWell } from '../../lib/home-day.mjs';
 import { weekRows } from '../../lib/crowd-chart.mjs';
 import { dayGroupText } from '../../lib/busyness.mjs';
-import { formatHour, formatHourRanges } from '../../lib/hours.mjs';
+import { formatHour, formatHourRanges, openHourSetsByDay } from '../../lib/hours.mjs';
 import { guideClimate } from '../../lib/city-climate';
 import { venueTimeZone } from '../../lib/venue-tz.mjs';
 import { WEEK } from '../../lib/open-now.mjs';
@@ -44,7 +44,7 @@ for (const p of posts) {
   if (!timeZone || !Number.isFinite(place.lat) || !Number.isFinite(place.lng)) continue;
   const rows = weekRows(place.busyness, place.openingHours);
   const name = nameOf(p);
-  if (!showsWell(rows) || width(name) > 26) continue;
+  if (!showsWell(rows, !!openHourSetsByDay(place.openingHours)) || width(name) > 26) continue;
   const climate = await guideClimate(country, p.data.region, p.id, place);
   if (!climate) continue; // the line under the picture says the clothes follow the weather there
   pool.push({

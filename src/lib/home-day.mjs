@@ -7,12 +7,18 @@ import { backdropFor, dayScene, firstHour, lightInk } from './day-scene.mjs';
 export const HOURS = Array.from({ length: 16 }, (_, i) => i + 7);
 const shown = (hours) => hours.filter((h) => HOURS.includes(h)).length;
 
-/** Open every day and most of it, with an hour to recommend and hours to avoid. */
-export function showsWell(rows) {
+/**
+ * Open every day and most of it, with an hour to recommend and hours to avoid.
+ * The picture calls an empty column closed. Where the opening hours are not known, a column
+ * is empty because the forecast ends there, so it has to speak for every hour we draw
+ * (2026-12-28: India Gate, which never closes, would have been "closed" from 9pm).
+ */
+export function showsWell(rows, hoursKnown = true) {
+  const least = hoursKnown ? 10 : HOURS.length;
   return rows.length > 0 && rows.length <= 3
     && new Set(rows.flatMap((r) => r.days)).size === 7
     && rows.every((r) => shown(r.come) >= 1 && shown(r.quiet) >= 2 && shown(r.busy) >= 3
-      && r.cells.filter((c) => c.level !== 'closed' && HOURS.includes(c.h)).length >= 10);
+      && r.cells.filter((c) => c.level !== 'closed' && HOURS.includes(c.h)).length >= least);
 }
 
 /**
