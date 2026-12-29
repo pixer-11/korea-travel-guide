@@ -12103,6 +12103,12 @@
   "reason": "patrol reject: Different restaurant name shown, and it's a sign/map photo",
   "at": "2026-09-24T22:40:47.408Z"
  },
+ "dubai-ramen-hisa\u0001https://fastly.4sqi.net/img/general/original/32232404_SRAu2BCJ9IXkPt_-_vG-258D-kDGC4hCAS4eEvmLxIg.jpg": {
+  "slug": "dubai-ramen-hisa",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: audit: Upscale lounge, not ramen restaurant interior",
+  "at": "2026-12-29T19:36:15.411Z"
+ },
  "dubai-ramen-hisa\u0001https://fastly.4sqi.net/img/general/original/65839548_M31JVv6z8DH1iBFNthBbRtaqNSr_PbsGGuKeiDAX658.jpg": {
   "slug": "dubai-ramen-hisa",
   "verdict": "MISMATCH",
