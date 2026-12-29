@@ -4521,7 +4521,6 @@
   "berlin-nothing-but-thieves-berlin\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Nothing_but_Thieves_-_Southside_Festival_2022_-_IMG_5209_-_1.jpg/3840px-Nothing_but_Thieves_-_Southside_Festival_2022_-_IMG_5209_-_1.jpg": 3840,
   "castellon-de-la-plana-castellon-marathon-marato-bp-castello\u0001https://upload.wikimedia.org/wikipedia/commons/2/27/Castell%C3%B3n_de_la_Plana%2C_Castell%C3%B3n%2C_Spain_-_panoramio_%2818%29.jpg": 2048,
   "bangkok-bangkok-music-city-2027\u0001https://upload.wikimedia.org/wikipedia/commons/1/19/Bangkok_Skyline_from_Movenpick_Hotel%2C_Asok%2C_Bangkok.jpg": 2048,
-  "astana-scriptonite-concert-astana\u0001https://upload.wikimedia.org/wikipedia/commons/7/7e/Kazakhstan%2C_Aqmola%2C_Astana_-_Chubary_microdistrict_WMID8669636.jpg": 1280,
   "giza-ramses-ii-sun-alignment-at-grand-egyptian-museum\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/75_Tonnen_wiegt_die_Kolossalstatue_des_Ramses_II_im_Gro%C3%9Fen_%C3%84gyptischen_Museum._04.jpg/3840px-75_Tonnen_wiegt_die_Kolossalstatue_des_Ramses_II_im_Gro%C3%9Fen_%C3%84gyptischen_Museum._04.jpg": 3840,
   "fukuoka-mt-sarakura-observation-deck-hobashira-park\u0001https://fastly.4sqi.net/img/general/original/1974743_5KtgFIrWNF4vkK2D76oVlubK0oDvUmvztcpITfjTjvI.jpg": 1920,
   "hong-kong-gareth-t-coliseum-live-2027\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/2024%E5%B9%B45%E6%9C%88-%E9%A6%99%E6%B8%AF%E9%AB%94%E8%82%B2%E9%A4%A8.jpg/3840px-2024%E5%B9%B45%E6%9C%88-%E9%A6%99%E6%B8%AF%E9%AB%94%E8%82%B2%E9%A4%A8.jpg": 3840,
@@ -4539,7 +4538,10 @@
   "macau-lisa-viva-la-lisa-macao\u0001https://upload.wikimedia.org/wikipedia/commons/9/93/BLACKPINK%27s_Lisa_for_BULGARI_June_2023_01.jpg": 2227,
   "mexico-city-camila-concert-arena-cdmx\u0001https://upload.wikimedia.org/wikipedia/commons/7/72/Camila_band_2.jpg": 1000,
   "vadodara-mg-vadodara-international-marathon\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Lakshmi_Vilas_Palace_2.jpg/3840px-Lakshmi_Vilas_Palace_2.jpg": 3840,
-  "taraz-akyrtas\u0001https://fastly.4sqi.net/img/general/original/34408156_3oJyWzvHmh63yIQ84XdA4EDMmY6NBJ07X3sC9_c-YFk.jpg": 1920
+  "taraz-akyrtas\u0001https://fastly.4sqi.net/img/general/original/34408156_3oJyWzvHmh63yIQ84XdA4EDMmY6NBJ07X3sC9_c-YFk.jpg": 1920,
+  "astana-scriptonite-concert-astana\u0001https://upload.wikimedia.org/wikipedia/commons/d/d7/Scriptonite.jpg": 1280,
+  "shanghai-waibaidu-bridge\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Waibaidu_Bridge_Shanghai.jpg/1920px-Waibaidu_Bridge_Shanghai.jpg": 1920,
+  "sydney-observatory-hill-lookout\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Observatory_Hill_Sydney.jpg/3840px-Observatory_Hill_Sydney.jpg": 3840
  },
  "queue": {
   "abu-dhabi-art-house-cafe": {
@@ -5109,5 +5111,5 @@
    "flaggedAt": "2026-12-28"
   }
  },
- "updated": "2026-12-28T19:37:14.009Z"
+ "updated": "2026-12-29T07:37:29.165Z"
 }
