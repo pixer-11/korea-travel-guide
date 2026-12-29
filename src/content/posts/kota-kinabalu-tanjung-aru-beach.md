@@ -27,6 +27,7 @@ place:
   lat: 5.9473842
   lng: 116.0455771
   hoursOmitted: public beach that is open at all times; the listed 10:00-23:00 is not a closing time for the beach
+  phone: '+60 16-833 0678'
 tags:
   - kota kinabalu
   - hidden gem
