@@ -40097,6 +40097,12 @@
   "reason": "Shanghai restaurant, but wrong venue entirely",
   "at": "2026-07-25T02:49:28.617Z"
  },
+ "shanghai-waibaidu-bridge\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Waibaidu_Bridge_Shanghai.jpg/1920px-Waibaidu_Bridge_Shanghai.jpg": {
+  "slug": "shanghai-waibaidu-bridge",
+  "verdict": "MATCH",
+  "reason": "publish gate: Shows Waibaidu Bridge with Shanghai skyline, representative view",
+  "at": "2026-12-29T07:27:02.885Z"
+ },
  "shanghai-yu-garden\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Shanghai_-_Yu_Garden_-_0035.jpg/1920px-Shanghai_-_Yu_Garden_-_0035.jpg": {
   "slug": "shanghai-yu-garden",
   "verdict": "MATCH",
@@ -42774,6 +42780,12 @@
   "verdict": "MATCH",
   "reason": "event publish gate: Performers holding microphones, concert setting, representative of tour",
   "at": "2026-10-08T01:27:39.332Z"
+ },
+ "sydney-observatory-hill-lookout\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Observatory_Hill_Sydney.jpg/3840px-Observatory_Hill_Sydney.jpg": {
+  "slug": "sydney-observatory-hill-lookout",
+  "verdict": "MATCH",
+  "reason": "publish gate: View from lookout showing Sydney skyline and Harbour Bridge",
+  "at": "2026-12-29T07:27:02.942Z"
  },
  "sydney-ph-1-live-in-sydney\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/PH1_SXSW_2018.jpg/1920px-PH1_SXSW_2018.jpg": {
   "slug": "sydney-ph-1-live-in-sydney",

@@ -1,5 +1,5 @@
 
-Seoul, South Korea — 28 qualifying post(s), variants: 3, 5
+Seoul, South Korea — 30 qualifying post(s), variants: 3, 5
   = Seoul 3d — unchanged, skipping
   = Seoul 5d — unchanged, skipping
 
@@ -67,10 +67,10 @@ Hong Kong, Hong Kong — 107 qualifying post(s), variants: 3, 5
   = Hong Kong 3d — unchanged, skipping
   = Hong Kong 5d — unchanged, skipping
 
-Istanbul, Turkey — 17 qualifying post(s), variants: 3
+Istanbul, Turkey — 19 qualifying post(s), variants: 3
   = Istanbul 3d — unchanged, skipping
 
-Los Angeles, United States — 18 qualifying post(s), variants: 3
+Los Angeles, United States — 22 qualifying post(s), variants: 3
   = Los Angeles 3d — unchanged, skipping
 
 Macau, Macau — 57 qualifying post(s), variants: 3, 5
@@ -80,20 +80,20 @@ Macau, Macau — 57 qualifying post(s), variants: 3, 5
 New Orleans, United States — 17 qualifying post(s), variants: 3
   = New Orleans 3d — unchanged, skipping
 
-New York, United States — 18 qualifying post(s), variants: 3
+New York, United States — 19 qualifying post(s), variants: 3
   = New York 3d — unchanged, skipping
 
-Paris, France — 18 qualifying post(s), variants: 3
+Paris, France — 19 qualifying post(s), variants: 3
   = Paris 3d — unchanged, skipping
 
-Siem Reap, Cambodia — 17 qualifying post(s), variants: 3
+Siem Reap, Cambodia — 19 qualifying post(s), variants: 3
   = Siem Reap 3d — unchanged, skipping
 
-Singapore, Singapore — 85 qualifying post(s), variants: 3, 5
+Singapore, Singapore — 93 qualifying post(s), variants: 3, 5
   = Singapore 3d — unchanged, skipping
   = Singapore 5d — unchanged, skipping
 
-Taipei, Taiwan — 16 qualifying post(s), variants: 3
+Taipei, Taiwan — 20 qualifying post(s), variants: 3
   = Taipei 3d — unchanged, skipping
 
 Ulaanbaatar, Mongolia — 14 qualifying post(s), variants: 3
@@ -103,19 +103,23 @@ SKIP new city "Toronto" — weekly new-city cap (2/7d) reached
 SKIP new city "Abu Dhabi" — weekly new-city cap (2/7d) reached
 SKIP new city "Almaty" — weekly new-city cap (2/7d) reached
 SKIP new city "Glasgow" — weekly new-city cap (2/7d) reached
+SKIP new city "Jakarta" — weekly new-city cap (2/7d) reached
 SKIP new city "Kolkata" — weekly new-city cap (2/7d) reached
 SKIP new city "Kuala Lumpur" — weekly new-city cap (2/7d) reached
 SKIP new city "Kyoto" — weekly new-city cap (2/7d) reached
 SKIP new city "London" — weekly new-city cap (2/7d) reached
 SKIP new city "Luxor" — weekly new-city cap (2/7d) reached
 SKIP new city "Lyon" — weekly new-city cap (2/7d) reached
+SKIP new city "Madrid" — weekly new-city cap (2/7d) reached
 SKIP new city "Milan" — weekly new-city cap (2/7d) reached
 SKIP new city "Montreal" — weekly new-city cap (2/7d) reached
+SKIP new city "Phnom Penh" — weekly new-city cap (2/7d) reached
 SKIP new city "Phuket" — weekly new-city cap (2/7d) reached
 SKIP new city "Quebec City" — weekly new-city cap (2/7d) reached
 SKIP new city "Rome" — weekly new-city cap (2/7d) reached
 SKIP new city "San Francisco" — weekly new-city cap (2/7d) reached
 SKIP new city "Seattle" — weekly new-city cap (2/7d) reached
+SKIP new city "Tashkent" — weekly new-city cap (2/7d) reached
 SKIP new city "Vancouver" — weekly new-city cap (2/7d) reached
 SKIP new city "Victoria" — weekly new-city cap (2/7d) reached
 SKIP new city "Washington DC" — weekly new-city cap (2/7d) reached

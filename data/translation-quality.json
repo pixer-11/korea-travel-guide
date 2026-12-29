@@ -59813,5 +59813,61 @@
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T11:50:30.718Z"
+ },
+ "es/shanghai-waibaidu-bridge": {
+  "hash": "75d47a44d7c3",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Quien recorra el paseo hacia el norte desde los antiguos bancos... verá cómo la ribera gira",
+  "at": "2026-12-29T07:33:21.445Z"
+ },
+ "es/sydney-observatory-hill-lookout": {
+  "hash": "ff350acb4e82",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Casi todo el mundo sube a pie desde The Rocks. El parque corona Millers Point y lo bordea Watson Road.",
+  "at": "2026-12-29T07:33:22.578Z"
+ },
+ "ja/shanghai-waibaidu-bridge": {
+  "hash": "1bd253c053a1",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "この橋は、外灘の北端に打たれた「句点」のような存在です。",
+  "at": "2026-12-29T07:33:23.408Z"
+ },
+ "ja/sydney-observatory-hill-lookout": {
+  "hash": "2a39b946c441",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "橋に面した低い塀沿いには三脚がずらりと並びます。場所を確保したいなら、光が金色に変わる前に着いておくことです。",
+  "at": "2026-12-29T07:33:24.613Z"
+ },
+ "ko/shanghai-waibaidu-bridge": {
+  "hash": "8ed0f9591766",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-29T07:33:28.473Z"
+ },
+ "ko/sydney-observatory-hill-lookout": {
+  "hash": "0a886fd8770b",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "오르막길은 짧지만 경사가 가파릅니다.",
+  "at": "2026-12-29T07:33:29.355Z"
+ },
+ "zh/shanghai-waibaidu-bridge": {
+  "hash": "df1cab50fc54",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "为了找个好角度在桥中段横穿车道，既危险，又会招来交警的哨声。",
+  "at": "2026-12-29T07:33:30.270Z"
+ },
+ "zh/sydney-observatory-hill-lookout": {
+  "hash": "1b5d8ce241e5",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "这段上坡路不长，但很陡。",
+  "at": "2026-12-29T07:33:31.066Z"
  }
 }
