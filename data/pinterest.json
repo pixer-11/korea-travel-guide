@@ -1047,7 +1047,11 @@
     "rome-pantheon": "1103100502535675565",
     "new-delhi-india-gate": "1103100502535675566",
     "mexico-city-bosque-de-chapultepec": "1103100502535675568",
-    "new-york-times-square": "1103100502535675572"
+    "new-york-times-square": "1103100502535675572",
+    "barcelona-casa-batllo": "1103100502535712067",
+    "barcelona-mercat-de-la-boqueria": "1103100502535712069",
+    "amritsar-sri-harmandir-sahib": "1103100502535712071",
+    "london-london-eye": "1103100502535712072"
   },
   "magnetPinned": {
     "magnet:itinerary:bangkok-3-days": "1103100502524165822",
@@ -1096,6 +1100,10 @@
     "rome-pantheon": "2026-12-28",
     "new-delhi-india-gate": "2026-12-28",
     "mexico-city-bosque-de-chapultepec": "2026-12-28",
-    "new-york-times-square": "2026-12-28"
+    "new-york-times-square": "2026-12-28",
+    "barcelona-casa-batllo": "2026-12-29",
+    "barcelona-mercat-de-la-boqueria": "2026-12-29",
+    "amritsar-sri-harmandir-sahib": "2026-12-29",
+    "london-london-eye": "2026-12-29"
   }
 }
