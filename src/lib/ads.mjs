@@ -45,9 +45,22 @@ export function adsTxtLines(ads) {
 // publisher content", 2026-12-22).
 const NO_AD_PATH = /^\/(?:(?:ko|ja|es|zh)\/)?(?:privacy|terms|contact|about|methodology|newsletter|my-trip|free)(?:\/|$)/;
 
+// Tools are boxes to fill in, and Auto ads looks for room inside them: the
+// AdSense preview offered slots in the eSIM chooser, between the date fields and
+// their answer, and between two rows of the month table (2026-12-29). The eSIM
+// and flight pages also earn by their own links. What is read like a guide keeps
+// its ads: a country, or one month of it, under when-to-go. A tool added later
+// starts without ads.
+const NO_AD_TOOL = /^\/(?:(?:ko|ja|es|zh)\/)?(?:flights(?:\/|$)|tools(?:\/(?!when-to-go\/[^/])|$))/;
+
+// Index pages only lead elsewhere, and the same policy names screens "used for
+// navigation". The home page keeps the loader: that is where AdSense looks for it.
+const NO_AD_INDEX = /^\/(?:(?:ko|ja|es|zh)\/)?(?:continents(?:\/[^/]+)?|destinations|regions|essentials|itinerary)\/?$/;
+
 /** False on pages that must not load the ad script. */
 export function adsAllowedOn(pathname) {
-  return !NO_AD_PATH.test(String(pathname ?? ''));
+  const p = String(pathname ?? '');
+  return ![NO_AD_PATH, NO_AD_TOOL, NO_AD_INDEX].some((re) => re.test(p));
 }
 
 /** The AdSense loader URL for the page head, or '' when off. */

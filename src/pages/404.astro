@@ -56,8 +56,8 @@ const langs = (['en', 'ko', 'ja', 'es', 'zh'] as const).map((code) => {
   </section>
 </BaseLayout>
 
+{/* Runs before the search box's own (deferred) script, which reads data-index once. */}
 <script is:inline>
-  // Runs before the search box's own (deferred) script, which reads data-index once.
   (() => {
     const root = document.querySelector('[data-nf]');
     const mine = root?.querySelector(`.nf-one[lang="${root.dataset.lang}"]`);

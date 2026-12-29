@@ -192,10 +192,10 @@ const orgLd = {
 <html lang={htmlLang}>
   <head>
     <meta charset="utf-8" />
-    <!-- Bing reads the document language from this (and the Content-Language
+    {/* Bing reads the document language from this (and the Content-Language
          header in public/_headers), not from hreflang; Naver reads lang/meta,
          not hreflang either. Google keeps hreflang below. (Research 2026-10-10:
-         Bing is the one search engine sending clicks, so it gets its own signal.) -->
+         Bing is the one search engine sending clicks, so it gets its own signal.) */}
     <meta http-equiv="content-language" content={htmlLang} />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     {/* Pinterest domain verification (business account "wander atlas") — enables
@@ -278,20 +278,20 @@ const orgLd = {
     <title>{title.includes(siteName) ? title : (fitsWidth(`${title} · ${siteName}`, 60) ? `${title} · ${siteName}` : title)}</title>
     <meta name="description" content={description} />
     {!isNotFound && <link rel="canonical" href={canonical} />}
-    <!-- Search-engine ownership tokens (data/site-verification.json). Empty
+    {/* Search-engine ownership tokens (data/site-verification.json). Empty
          values render nothing. Naver is the one that matters: Korean readers
-         are the site's largest real audience and Naver is where they search. -->
+         are the site's largest real audience and Naver is where they search. */}
     {siteVerification.naver && <meta name="naver-site-verification" content={siteVerification.naver} />}
     {siteVerification.google && <meta name="google-site-verification" content={siteVerification.google} />}
     {siteVerification.bing && <meta name="msvalidate.01" content={siteVerification.bing} />}
     {alternates.map((a) => <link rel="alternate" hreflang={a.hreflang} href={a.href} />)}
     {localized && <link rel="alternate" hreflang="x-default" href={siteHref(localizePath(canonicalPath, 'en'), Astro.site)} />}
-    <!-- Allow large image previews (required for Google Discover cards) -->
+    {/* Allow large image previews (required for Google Discover cards) */}
     <meta name="robots" content={noindex ? 'noindex, follow, max-image-preview:large' : 'max-image-preview:large'} />
     {googleNoindex && <meta name="googlebot" content="noindex, follow" />}
     <link rel="alternate" type="application/rss+xml" title={siteName} href="/rss.xml" />
 
-    <!-- Open Graph -->
+    {/* Open Graph */}
     <meta property="og:type" content={article ? 'article' : 'website'} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
@@ -305,8 +305,8 @@ const orgLd = {
     {usesDefaultOg && <meta property="og:image:width" content="1200" />}
     {usesDefaultOg && <meta property="og:image:height" content="630" />}
 
-    <!-- Twitter — explicit tags rather than relying on the OG fallback, so the
-         large-image card renders reliably on X and in link unfurlers. -->
+    {/* Twitter — explicit tags rather than relying on the OG fallback, so the
+         large-image card renders reliably on X and in link unfurlers. */}
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
@@ -316,25 +316,29 @@ const orgLd = {
 
     <script type="application/ld+json" set:html={JSON.stringify(orgLd)} />
 
-    <!-- Privacy-friendly analytics by Plausible (cookieless, no consent banner).
-         Our `Affiliate click` custom events fire via window.plausible() below. -->
+    {/* Privacy-friendly analytics by Plausible (cookieless, no consent banner).
+         Our `Affiliate click` custom events fire via window.plausible() below. */}
     {!noAnalytics && <script is:inline async src="https://plausible.io/js/pa-8beY2XpeZiWKI7EzsoQ6f.js"></script>}
     <script is:inline>
       window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};
       plausible.init()
     </script>
 
-    <!-- Google Analytics 4 (G-PV49V3BZWT since 2026-12-01; first G-P6WETF9HNF
+    {/* Google Analytics 4 (G-PV49V3BZWT since 2026-12-01; first G-P6WETF9HNF
          from 2026-10-01, a property in a Google account no longer reachable from
          the owner's browser, so none of its data could be read — the new property
          "Wander Atlas" sits in the account the owner signs in with). Added because Journey by
          Mediavine — the first ad network in reach — requires a GA4 property;
-         Plausible stays the primary dashboard. Three rules:
+         Plausible stays the primary dashboard. Four rules:
          · The owner's own visits are skipped by the same flag /ignore-me sets
            for Plausible (78% of pageviews were the owner's — see that page).
          · EEA/UK/CH default to consent DENIED: no cookies, cookieless pings
-           only. Everywhere, ad storage is denied — the site shows no ads yet.
-         · gtag.js is async, so it never blocks rendering. -->
+           only. Everywhere, ad storage is denied. Consent mode speaks to GA4
+           alone: outside Europe the ad request carries no npa mark (seen
+           2026-12-29), and inside it Google's own message asks the reader.
+         · gtag.js is async, so it never blocks rendering.
+         · It is injected at once: waiting for `load` lost the page_view of every
+           reader who left before the images finished (codex review 10-01). */}
     {!noAnalytics && <script is:inline>
       (function () {
         try { if (localStorage.getItem('plausible_ignore') === 'true') return; } catch (_) {}
@@ -348,8 +352,6 @@ const orgLd = {
         gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'granted' });
         gtag('js', new Date());
         gtag('config', ID);
-        // Injected now, async: waiting for `load` lost the page_view of every
-        // reader who left before the images finished (codex review 10-01).
         var s = document.createElement('script');
         s.async = true;
         s.src = 'https://www.googletagmanager.com/gtag/js?id=' + ID;
@@ -357,13 +359,11 @@ const orgLd = {
       })();
     </script>}
 
-    <!-- Ad network loader (data/ads.json, src/lib/ads.mjs). Renders nothing
+    {/* Ad network loader (data/ads.json, src/lib/ads.mjs). Renders nothing
          until a publisher id is set there; then AdSense Auto ads on every
-         indexable page, never on noindex pages, the 404, or policy and form
-         pages (adsAllowedOn). async, so it never
-         blocks. Consent defaults above are unchanged: ad storage stays denied,
-         so ads serve non-personalised until the owner revisits the privacy
-         policy together with that default. -->
+         indexable page that is read, never on noindex pages, the 404, or
+         policy, form, tool and index pages (adsAllowedOn). async, so it never
+         blocks. */}
     {!noAnalytics && !noindex && !isNotFound && adsAllowedOn(Astro.url.pathname) && adsEnabled(adsData) && (
       <script is:inline async src={adsenseLoaderSrc(adsData)} crossorigin="anonymous"></script>
     )}
@@ -418,16 +418,17 @@ const orgLd = {
     </main>
     <Footer />
     {!suppressPopup && <NewsletterPopup region={popupRegion} country={popupCountry} />}
+    {/* PORTRAIT-AWARE CROPPING, site-wide. Eight places crop photos with
+        object-fit:cover (hero, cards, featured, cover, wall, story, spotlight,
+        gallery), all centre-on by default — and a portrait's face is in the
+        top third, so The Weeknd's hero showed a chin, Post Malone's a torso,
+        and Bruno Mars' CARD a suit with no head (owner, 2026-08-15). Fixing
+        one component would have left seven; this tags every portrait <img>
+        on load and one CSS rule crops them toward the top. Images that
+        already carry an inline object-position (the vision gate's stored
+        focal point) are left alone — the stored point wins. Cards injected
+        later (search results, load-more) get the same rule. */}
     <script is:inline>
-      // PORTRAIT-AWARE CROPPING, site-wide. Eight places crop photos with
-      // object-fit:cover (hero, cards, featured, cover, wall, story, spotlight,
-      // gallery), all centre-on by default — and a portrait's face is in the
-      // top third, so The Weeknd's hero showed a chin, Post Malone's a torso,
-      // and Bruno Mars' CARD a suit with no head (owner, 2026-08-15). Fixing
-      // one component would have left seven; this tags every portrait <img>
-      // on load and one CSS rule crops them toward the top. Images that
-      // already carry an inline object-position (the vision gate's stored
-      // focal point) are left alone — the stored point wins.
       (function () {
         function tag(img) {
           if (img.style && img.style.objectPosition) return;
@@ -440,18 +441,29 @@ const orgLd = {
           });
         }
         scan(document);
-        // Cards injected later (search results, load-more) get the same rule.
         if (window.MutationObserver) new MutationObserver(function (ms) {
           ms.forEach(function (m) { m.addedNodes.forEach(function (n) { if (n.nodeType === 1) scan(n); }); });
         }).observe(document.body, { childList: true, subtree: true });
       })();
     </script>
+    {/* Two listeners for affiliate links.
+        1. Stamp /go/klook links the moment a reader presses one (worker/index.mjs
+        freshClickStamp, 2026-12-12): the relay only records an affiliate
+        click for a stamped link, so hrefs replayed by bots straight from the
+        HTML no longer count as Klook clicks. pointerdown covers mouse and touch
+        (long-press "open in new tab" too), keydown covers Enter.
+        2. Outbound click tracking, to whatever analytics is present: which
+        widget, on which page. The event used to carry only the destination,
+        and every hotel CTA on the site builds the identical /go/klook link, so
+        the 94 recorded clicks could not be traced to a placement or a page
+        type, which is half of why "clicks up, bookings zero" stayed
+        undiagnosable. Booking-side attribution is a separate problem: it needs
+        a partner-supported sub_id, and Travelpayouts' short link drops the one
+        we tried (verified 2026-08-06). BOTH gtag and Plausible, not either:
+        until 2026-10-01 this was `if gtag … else plausible`, so adding GA4 would
+        have silently zeroed Plausible's click history. gtag reads the
+        dataLayer itself, so the old extra push is gone too. */}
     <script is:inline>
-      // Stamp /go/klook links the moment a reader presses one (worker/index.mjs
-      // freshClickStamp, 2026-12-12): the relay only records an affiliate
-      // click for a stamped link, so hrefs replayed by bots straight from the
-      // HTML no longer count as Klook clicks. pointerdown covers mouse and touch
-      // (long-press "open in new tab" too), keydown covers Enter.
       (function () {
         function stamp(e) {
           var a = e.target && e.target.closest && e.target.closest('a[href*="/go/klook"]');
@@ -467,21 +479,11 @@ const orgLd = {
           document.addEventListener(type, stamp, true);
         });
       })();
-      // Outbound affiliate-click tracking. Fires to whatever analytics is present
-      // (GA4/gtag, Plausible, or dataLayer) — a harmless no-op until one is added,
-      // so we can measure which CTAs/widgets actually drive booking clicks.
       document.addEventListener('click', function (e) {
         var t = e.target;
         var a = t && t.closest && t.closest('a[rel~="sponsored"], a[href*="klook"], a[href*="hotellook"], a[href*="tp.media"], a[href*="tpx.lv"], a[href*="aviasales"]');
         if (!a) return;
         var label = (a.textContent || '').trim().slice(0, 60) || a.href;
-        // WHICH widget, on WHICH page. The event used to carry only the
-        // destination, and every hotel CTA on the site builds the identical
-        // /go/klook link — so the 94 recorded clicks could not be traced to a
-        // placement or a page type, which is half of why "clicks up, bookings
-        // zero" stayed undiagnosable. Booking-side attribution is a separate
-        // problem: it needs a partner-supported sub_id, and Travelpayouts'
-        // short link drops the one we tried (verified 2026-08-06).
         var holder = a.closest && a.closest('[data-affiliate-placement]');
         var props = {
           url: a.href,
@@ -490,9 +492,6 @@ const orgLd = {
           partner: /tiqets\.com/.test(a.href) ? 'tiqets' : /[?&]p=5867\b/.test(a.href) ? 'radical-storage' : /sub_id=hotel_/.test(a.href) ? 'klook-hotels' : /klook/.test(a.href) ? 'klook' : /hotellook/.test(a.href) ? 'hotellook' : 'other',
         };
         try {
-          // BOTH, not either: until 2026-10-01 this was `if gtag … else plausible`,
-          // so adding GA4 would have silently zeroed Plausible's click history.
-          // gtag reads the dataLayer itself, so the old extra push is gone too.
           if (window.gtag) window.gtag('event', 'affiliate_click', { link_url: a.href, link_text: label, placement: props.placement, partner: props.partner });
           if (window.plausible) window.plausible('Affiliate click', { props: props });
         } catch (_) {}

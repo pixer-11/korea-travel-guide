@@ -28,6 +28,7 @@ fs.mkdirSync(OUT, { recursive: true });
 const CHECKS = [
   ['analytics-silence.mjs', '검사가 방문자 통계에 안 잡히는지'],
   ['country-coverage.mjs', '나라별 허브 데이터(경고만)'],
+  ['ads-code.mjs', '광고 코드가 읽는 화면에는 있고 도구·목록·약관에는 없다, ads.txt 가 우리 번호를 댄다'],
   ['header-nav.mjs', '상단 메뉴'],
   ['home-v3.mjs', '홈 v3(사진 벽·3갈래 선택기·연휴·나라 사진)×5개 언어'],
   ['home-wall-click.mjs', '홈 사진 벽 클릭이 겨냥한 글을 연다'],

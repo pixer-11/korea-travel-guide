@@ -105,7 +105,6 @@ for (const pl of places) {
         `<p style="font-size:12px"><a href="${guide}">${name}: crowd-hour forecast — Wander Atlas</a></p>`;
       prev.src = `/embed/crowd/${slug}/`;
     };
-    // Deep link from guide pages: /tools/widget/?place=<slug> preselects.
     const want = new URLSearchParams(location.search).get('place');
     if (want && [...sel.options].some((o) => o.value === want)) sel.value = want;
     sel.addEventListener('change', render);

@@ -407,7 +407,7 @@ const jsonLd = {
   <div class="ep">
     <AboutNav lang={lang} current="about" />
 
-    <!-- 1. Hero -->
+    {/* 1. Hero */}
     <section class="ep-hero">
       <div class="ep-hero-copy">
         <span class="ep-pill">{t.eyebrow}</span>
@@ -438,7 +438,7 @@ const jsonLd = {
     </section>
     <p class="ep-strip">✓ {t.strip(nf.format(totalGuides), countriesCovered)}</p>
 
-    <!-- 2. Four promises -->
+    {/* 2. Four promises */}
     <section class="ep-promises">
       {t.p.map(([h, b], i) => (
         <article class={`ep-promise ep-promise-${i}`}>
@@ -449,7 +449,7 @@ const jsonLd = {
       ))}
     </section>
 
-    <!-- 3. Editor + visited places -->
+    {/* 3. Editor + visited places */}
     <section class="ep-editor" id="visited">
       <div class="ep-editor-who">
         <span class="ep-avatar ep-avatar-lg" aria-hidden="true">P</span>
@@ -488,7 +488,7 @@ const jsonLd = {
       </div>
     </section>
 
-    <!-- 4. Pipeline -->
+    {/* 4. Pipeline */}
     <section class="ep-pipe" data-pipe>
       <h2 class="ep-h2">{t.pipeTitle}</h2>
       <p class="ep-sub">{t.pipeDek}</p>
@@ -523,7 +523,7 @@ const jsonLd = {
       </div>
     </section>
 
-    <!-- 5. Images -->
+    {/* 5. Images */}
     <section class="ep-images">
       <div class="ep-images-copy">
         <span class="ep-pill ep-pill-dark">{t.imgEyebrow}</span>
@@ -546,7 +546,7 @@ const jsonLd = {
       )}
     </section>
 
-    <!-- 6. Corrections -->
+    {/* 6. Corrections */}
     <section class="ep-fix" id="corrections">
       <div class="ep-fix-copy">
         <span class="ep-kicker">{t.fixEyebrow}</span>
@@ -570,7 +570,7 @@ const jsonLd = {
       </form>
     </section>
 
-    <!-- 7. FAQ -->
+    {/* 7. FAQ */}
     <section class="ep-faq">
       <div>
         <h2 class="ep-h2">{t.faqTitle}</h2>
@@ -583,7 +583,7 @@ const jsonLd = {
       </div>
     </section>
 
-    <!-- 8. Newsletter -->
+    {/* 8. Newsletter */}
     <section class="ep-nl">
       <Newsletter lang={lang} heading={t.nlHeading} dek={t.nlDek} cta={t.nlCta} />
     </section>

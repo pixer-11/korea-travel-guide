@@ -33,7 +33,13 @@ test('extra ads.txt lines pass through trimmed, blanks dropped', () => {
   assert.deepEqual(adsTxtLines(ads), ['example.com, 42, RESELLER']);
 });
 
-test('policy, form and own-list pages carry no ad script; articles and tools do', () => {
+test('policy, form and own-list pages carry no ad script; what is read does', () => {
   for (const p of ['/privacy/', '/ko/terms/', '/zh/contact/', '/my-trip/', '/ja/my-trip', '/free/trip-checklist/', '/es/newsletter/confirmed/']) assert.equal(adsAllowedOn(p), false, p);
   for (const p of ['/', '/ko/', '/posts/privacy-museum/', '/ja/posts/x/', '/tools/when-to-go/peru/', '/regions/free-town/', '/freedom/']) assert.equal(adsAllowedOn(p), true, p);
+});
+
+test('tools and index pages carry no ad script; the pages they lead to do', () => {
+  for (const p of ['/tools/esim/', '/ko/tools/esim/japan/', '/tools/best-time/', '/ja/tools/whats-closed/', '/tools/holiday-overlap', '/tools/widget/', '/es/tools/when-to-go/', '/tools/when-to-go', '/tools/', '/zh/flights/', '/tools/a-tool-not-built-yet/']) assert.equal(adsAllowedOn(p), false, p);
+  for (const p of ['/destinations/', '/ko/regions/', '/ja/essentials', '/itinerary/', '/es/continents/asia/', '/continents/']) assert.equal(adsAllowedOn(p), false, p);
+  for (const p of ['/ko/tools/when-to-go/japan/', '/tools/when-to-go/japan/april/', '/destinations/japan/', '/ko/regions/tokyo/', '/regions/tokyo/things-to-do/', '/ja/essentials/japan/', '/itinerary/bali-3-days/', '/events/', '/es/events/japan/', '/day-trips/tokyo/', '/toolshed/', '/posts/tools/']) assert.equal(adsAllowedOn(p), true, p);
 });

@@ -464,7 +464,7 @@ const cellCls = { q: 'quiet', b: 'busy', m: 'mid', x: 'closed' } as const;
   <section class="bt" data-bt data-page={PAGE}>
     <nav class="bt-crumb" aria-label={t('a11y.breadcrumb')}><a href={localizePath('/', lang)}>{t('post.home')}</a><span aria-hidden="true">·</span><span>{T.crumbTools}</span><span aria-hidden="true">·</span><span>{t('tool.h1')}</span></nav>
 
-    <!-- Hero: search + the "quiet right now" widget -->
+    {/* Hero: search + the "quiet right now" widget */}
     <div class="bt-hero">
       <div class="bt-hero-copy">
         <span class="bt-pill">{T.badge}</span>
@@ -490,7 +490,7 @@ const cellCls = { q: 'quiet', b: 'busy', m: 'mid', x: 'closed' } as const;
       </aside>
     </div>
 
-    <!-- Filters: "where & what" and "when" (owner's mock-up 한산한 시간 섹션 수정안) -->
+    {/* Filters: "where & what" and "when" (owner's mock-up 한산한 시간 섹션 수정안) */}
     <h2 class="bt-h2">{T.listTitle}</h2>
     <div class="bt-fcard">
       <h3 class="bt-ftitle">{T.whereTitle}</h3>
@@ -576,8 +576,8 @@ const cellCls = { q: 'quiet', b: 'busy', m: 'mid', x: 'closed' } as const;
       </div>
     </div>
 
-    <!-- Cards: rendered here, at build time. Assistants and crawlers do not run
-         JavaScript; the hours in words and the bars are in the HTML. -->
+    {/* Cards: rendered here, at build time. Assistants and crawlers do not run
+         JavaScript; the hours in words and the bars are in the HTML. */}
     <div class="bt-results" data-results>
       {index.map((d, i) => (
         <article class:list={['bt-card', { 'is-more': i >= PAGE }]} data-s={d.s} data-c={d.c} data-r={d.r} data-cat={d.cat}
@@ -612,7 +612,7 @@ const cellCls = { q: 'quiet', b: 'busy', m: 'mid', x: 'closed' } as const;
     <button type="button" class="bt-more" data-more hidden></button>
     </div>
 
-    <!-- Timed tickets -->
+    {/* Timed tickets */}
     <div class="bt-tickets">
       {bandPhoto && <img src={bandPhoto} alt="" loading="lazy" width="320" height="180" />}
       <div>
@@ -625,8 +625,8 @@ const cellCls = { q: 'quiet', b: 'busy', m: 'mid', x: 'closed' } as const;
       </div>
     </div>
 
-    <!-- Crowd data report (owner's mock-up ②): numbers a journalist can quote,
-         the city table, how it is measured, and a one-click citation. -->
+    {/* Crowd data report (owner's mock-up ②): numbers a journalist can quote,
+         the city table, how it is measured, and a one-click citation. */}
     <section class="bt-report" aria-labelledby="findings-h">
       <div class="bt-report-head">
         <div>
@@ -723,7 +723,7 @@ const cellCls = { q: 'quiet', b: 'busy', m: 'mid', x: 'closed' } as const;
       <p class="bt-foot">ⓘ {t('tool.foot')}</p>
     </section>
 
-    <!-- FAQ -->
+    {/* FAQ */}
     <section class="bt-faq">
       <div>
         <h2 class="bt-h2">{T.faqTitle}</h2>
@@ -732,7 +732,7 @@ const cellCls = { q: 'quiet', b: 'busy', m: 'mid', x: 'closed' } as const;
       <div class="bt-faq-list">{T.faq.map(([q, a], i) => <details open={i === 0}><summary><HeadlineText text={q} lang={lang} /></summary><p>{a}</p></details>)}</div>
     </section>
 
-    <!-- Day plan: bottom bar + dialog -->
+    {/* Day plan: bottom bar + dialog */}
     <div class="bt-planbar" data-planbar hidden>
       <span>♥ <b data-plan-n></b></span>
       <button type="button" class="bt-btn bt-btn-ghost bt-sm" data-plan-clear>{T.clear}</button>
