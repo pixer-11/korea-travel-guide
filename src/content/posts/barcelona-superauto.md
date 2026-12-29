@@ -1,6 +1,8 @@
 ---
 title: 'Superauto: Barcelona Travel Guide'
-description: Superauto in Barcelona's Eixample uses local, seasonal produce, offers a changing menu, favours low-intervention wines and has a separate coffee menu.
+description: >-
+  Superauto in Barcelona's Eixample uses local, seasonal produce, offers a
+  changing menu, favours low-intervention wines and has a separate coffee menu.
 country: Spain
 region: Barcelona
 category: trendy
@@ -8,35 +10,51 @@ pubDate: '2026-09-09'
 tags:
   - barcelona
   - local restaurant
-quickAnswer: Superauto is a restaurant at Carrer del Rosselló 182 in Barcelona's Eixample, about two minutes on foot from Provença-Diagonal station. It took over from Auto Rossellón and serves a changing menu of local, seasonal produce. In April 2026, El País particularly recommended the breads. For a group booking, contact the restaurant by email or on its reservations WhatsApp.
+quickAnswer: >-
+  Superauto is a restaurant at Carrer del Rosselló 182 in Barcelona's Eixample,
+  about two minutes on foot from Provença-Diagonal station. It took over from
+  Auto Rossellón and serves a changing menu of local, seasonal produce. In April
+  2026, El País particularly recommended the breads. For a group booking,
+  contact the restaurant by email or on its reservations WhatsApp.
 faq:
   - q: Where is Superauto?
-    a: At Carrer del Rosselló 182 in Barcelona's Eixample. Provença-Diagonal station is about two minutes away on foot.
+    a: >-
+      At Carrer del Rosselló 182 in Barcelona's Eixample. Provença-Diagonal
+      station is about two minutes away on foot.
   - q: Is this the former Auto Rossellón?
-    a: Yes. The restaurant Auto Rossellón became Superauto, as El País reported in April 2026.
+    a: >-
+      Yes. The restaurant Auto Rossellón became Superauto, as El País reported
+      in April 2026.
   - q: What sort of food has been on the menu?
-    a: In April 2026, El País described prawn and chicken dumplings with black vinegar and crisp cauliflower with celeriac cream and chimichurri. Dishes can disappear and return in a different form.
+    a: >-
+      In April 2026, El País described prawn and chicken dumplings with black
+      vinegar and crisp cauliflower with celeriac cream and chimichurri. Dishes
+      can disappear and return in a different form.
   - q: Is there an English menu?
-    a: The menu called Non Brunch is available in English. Coffee has a menu of its own.
+    a: >-
+      The menu called Non Brunch is available in English. Coffee has a menu of
+      its own.
   - q: How do I arrange a group booking?
     a: Send an email or contact the restaurant through its reservations WhatsApp.
 aiGenerated: true
 heroImage:
-  url: https://fastly.4sqi.net/img/general/original/1406284961__sjpTu64E9ZMkKcgZyGaHbNY9tiwrL33uW8_GzMAzLI.jpg
+  url: >-
+    https://fastly.4sqi.net/img/general/original/1406284961__sjpTu64E9ZMkKcgZyGaHbNY9tiwrL33uW8_GzMAzLI.jpg
   credit: 'Photo: Foursquare user content (Superauto)'
   license: foursquare
-  source: https://foursquare.com/v/69bda11f492d146f616f626d
+  source: 'https://foursquare.com/v/69bda11f492d146f616f626d'
   focus:
     x: 55
     'y': 35
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-29'
 place:
   id: ChIJ17kpdrWjpBIRGnw9km3ioqU
   name: Superauto
-  address: Carrer del Rosselló, 182, Eixample, 08008 Barcelona, Spain
+  address: 'Carrer del Rosselló, 182, Eixample, 08008 Barcelona, Spain'
   rating: 4.3
-  userRatingsTotal: 407
-  googleMapsUrl: https://maps.google.com/?cid=11935350922718051354&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 411
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=11935350922718051354&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 41.3924264
   lng: 2.1565505

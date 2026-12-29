@@ -1,6 +1,9 @@
 ---
 title: 'Romo: Where to Eat in Barcelona'
-description: Romo in Barcelona's Eixample makes thin, crisp Roman-style pizza with dough fermented for 48 hours. Toppings have included porchetta with crisps and aioli.
+description: >-
+  Romo in Barcelona's Eixample makes thin, crisp Roman-style pizza with dough
+  fermented for 48 hours. Toppings have included porchetta with crisps and
+  aioli.
 country: Spain
 region: Barcelona
 category: restaurant
@@ -8,35 +11,53 @@ pubDate: '2026-09-09'
 tags:
   - barcelona
   - local restaurant
-quickAnswer: Romo is a Roman-style pizzeria at Carrer de Buenos Aires 28 in Barcelona's Eixample, near Plaça de Francesc Macià. It's about four minutes on foot from Francesc Macià station. Rafa Panatieri and Jorge Sastre opened it in April 2026 with thin, crisp pizzas made from dough fermented for 48 hours. In July 2026, El País described one topped with porchetta, crisps, aioli and mozzarella.
+quickAnswer: >-
+  Romo is a Roman-style pizzeria at Carrer de Buenos Aires 28 in Barcelona's
+  Eixample, near Plaça de Francesc Macià. It's about four minutes on foot from
+  Francesc Macià station. Rafa Panatieri and Jorge Sastre opened it in April
+  2026 with thin, crisp pizzas made from dough fermented for 48 hours. In July
+  2026, El País described one topped with porchetta, crisps, aioli and
+  mozzarella.
 faq:
   - q: What kind of pizza does Romo make?
-    a: Thin, crisp Roman-style pizza. In April 2026, La Vanguardia reported that the dough fermented for 48 hours.
+    a: >-
+      Thin, crisp Roman-style pizza. In April 2026, La Vanguardia reported that
+      the dough fermented for 48 hours.
   - q: Where is the pizzeria?
-    a: At Carrer de Buenos Aires 28, near Plaça de Francesc Macià in the Eixample. Francesc Macià station is about four minutes away on foot.
+    a: >-
+      At Carrer de Buenos Aires 28, near Plaça de Francesc Macià in the
+      Eixample. Francesc Macià station is about four minutes away on foot.
   - q: Who opened it?
-    a: Rafa Panatieri and Jorge Sastre, the pair behind Sartoria Panatieri. Romo is the third pizzeria they've opened together.
+    a: >-
+      Rafa Panatieri and Jorge Sastre, the pair behind Sartoria Panatieri. Romo
+      is the third pizzeria they've opened together.
   - q: Which pizza comes with crisps?
-    a: In July 2026, El País described a pizza with porchetta, crisps, aioli and mozzarella.
+    a: >-
+      In July 2026, El País described a pizza with porchetta, crisps, aioli and
+      mozzarella.
   - q: Does the tiramisu contain alcohol?
-    a: El País reported in July 2026 that the kitchen made its tiramisu without alcohol.
+    a: >-
+      El País reported in July 2026 that the kitchen made its tiramisu without
+      alcohol.
 aiGenerated: true
 heroImage:
-  url: https://fastly.4sqi.net/img/general/original/11572176_Rp6QFipU158_LrzLEG7d8vmipDInwUDDMvMko3yrWp4.jpg
+  url: >-
+    https://fastly.4sqi.net/img/general/original/11572176_Rp6QFipU158_LrzLEG7d8vmipDInwUDDMvMko3yrWp4.jpg
   credit: 'Photo: Foursquare user content (Romo)'
   license: foursquare
-  source: https://foursquare.com/v/69eca096987dc95202d198c4
+  source: 'https://foursquare.com/v/69eca096987dc95202d198c4'
   focus:
     x: 45
     'y': 55
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-29'
 place:
   id: ChIJ01mm2dujpBIRqIid6jKhHtk
   name: Romo
-  address: Carrer de Buenos Aires, 28, Eixample, 08036 Barcelona, Spain
+  address: 'Carrer de Buenos Aires, 28, Eixample, 08036 Barcelona, Spain'
   rating: 4.7
-  userRatingsTotal: 938
-  googleMapsUrl: https://maps.google.com/?cid=15645119395588311208&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 942
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=15645119395588311208&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 41.391867
   lng: 2.1465056

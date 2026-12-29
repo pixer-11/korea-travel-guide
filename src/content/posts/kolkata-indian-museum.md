@@ -1,6 +1,9 @@
 ---
 title: 'Indian Museum: Kolkata Travel Guide (4.5★)'
-description: The Indian Museum on Jawaharlal Nehru Road is Asia's oldest and largest museum, worth two to three hours for its Egyptian mummy, meteorite collection and whale skeleton. 4.5★ (58,654 reviews). What visitors say, hours, and tips.
+description: >-
+  The Indian Museum on Jawaharlal Nehru Road is Asia's oldest and largest
+  museum, worth two to three hours for its Egyptian mummy, meteorite collection
+  and whale skeleton. 4.5★ (58,904 reviews). What visitors say, hours, and tips.
 country: India
 region: Kolkata
 category: attraction
@@ -29,7 +32,7 @@ place:
     27, Jawaharlal Nehru Rd, Colootola, New Market Area, Dharmatala, Taltala,
     Kolkata, West Bengal 700016, India
   rating: 4.5
-  userRatingsTotal: 58654
+  userRatingsTotal: 58904
   googleMapsUrl: >-
     https://maps.google.com/?cid=11517681280649857964&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -65,21 +68,34 @@ place:
 tags:
   - kolkata
   - museum
-quickAnswer: The Indian Museum on Jawaharlal Nehru Road is Asia's oldest and largest museum, worth two to three hours for its Egyptian mummy, meteorite collection and whale skeleton. It's open 10am–6pm every day except Monday. Arrive right at opening, especially on weekends, since crowds build fast between 12pm and 6pm. The calmest window is 10am–11am.
+quickAnswer: >-
+  The Indian Museum on Jawaharlal Nehru Road is Asia's oldest and largest
+  museum, worth two to three hours for its Egyptian mummy, meteorite collection
+  and whale skeleton. It's open 10am–6pm every day except Monday. Arrive right
+  at opening, especially on weekends, since crowds build fast between 12pm and
+  6pm. The calmest window is 10am–11am.
 faq:
   - q: How much time should I set aside for the Indian Museum?
-    a: Plan on two to three hours to see the main galleries properly, including the mummy, whale skeleton and geology hall.
+    a: >-
+      Plan on two to three hours to see the main galleries properly, including
+      the mummy, whale skeleton and geology hall.
   - q: What are the opening hours?
-    a: It's open 10am–6pm Tuesday through Sunday, and closed all day Monday.
+    a: 'It''s open 10am–6pm Tuesday through Sunday, and closed all day Monday.'
   - q: When is it least crowded?
-    a: On weekends, the quietest window is 10am–11am right after opening. Crowds build steadily from noon and stay heavy until closing at 6pm.
+    a: >-
+      On weekends, the quietest window is 10am–11am right after opening. Crowds
+      build steadily from noon and stay heavy until closing at 6pm.
   - q: How do I get there by public transport?
-    a: Take the Blue Line to Esplanade Metro Station, then walk about 10-15 minutes to Jawaharlal Nehru Road.
+    a: >-
+      Take the Blue Line to Esplanade Metro Station, then walk about 10-15
+      minutes to Jawaharlal Nehru Road.
   - q: What's within walking distance afterward?
-    a: New Market and Park Street are both a short walk away for food and shopping, while the Victoria Memorial is a quick cab ride south.
+    a: >-
+      New Market and Park Street are both a short walk away for food and
+      shopping, while the Victoria Memorial is a quick cab ride south.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-29'
 ---
 
 ## Why go

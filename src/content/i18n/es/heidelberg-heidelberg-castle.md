@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: heidelberg-heidelberg-castle
-srcHash: '94063fe1ddff'
+srcHash: 'e4e5674be20a'
 title: 'Castillo de Heidelberg: guía de viaje (4.7★)'
-description: 'Las ruinas de arenisca roja del Castillo de Heidelberg se alzan en la ladera boscosa que domina el casco antiguo (Altstadt) y suelen abrir de 9am a 6pm. Valoración de 4.7★ (66,001 reseñas): opiniones de los visitantes, horarios y consejos.'
+description: 'Las ruinas de arenisca roja del Castillo de Heidelberg se alzan en la ladera boscosa que domina el casco antiguo (Altstadt) y suelen abrir de 9am a 6pm. Valoración de 4.7★ (66,993 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En la ladera boscosa que domina el casco antiguo (Altstadt) de Heidelberg se alzan las ruinas de arenisca roja de su castillo, que suele abrir de 9am a 6pm. Vaya entre semana, cuando hay poca gente de 9am a 5pm, o llegue a las 9am si va en fin de semana, antes de la mayor afluencia de 11am–6pm. Para subir puede tomar el funicular Bergbahn desde Kornmarkt o recorrer a pie el empinado Burgweg, algo que lleva unos 15–20 minutos. Del 4 de octubre de 2027 al 7 de abril de 2028, un autobús sustituye al funicular.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Castillo de Heidelberg?

@@ -1,6 +1,10 @@
 ---
 title: 'Catedral de Sevilla: Seville Travel Guide'
-description: Seville's Catedral is the largest Gothic cathedral in the world, built atop the old Almohad mosque, and it's worth a couple of hours. Climb the Giralda for rooftop-and-city views, then find Columbus's tomb held aloft by four bronze kings.
+description: >-
+  Seville's Catedral is the largest Gothic cathedral in the world, built atop
+  the old Almohad mosque, and it's worth a couple of hours. Climb the Giralda
+  for rooftop-and-city views, then find Columbus's tomb held aloft by four
+  bronze kings.
 country: Spain
 region: Seville
 category: attraction
@@ -24,7 +28,7 @@ place:
   name: Catedral de Sevilla
   address: 'Av. de la Constitución, s/n, Casco Antiguo, 41004 Sevilla, Spain'
   rating: 4.8
-  userRatingsTotal: 61266
+  userRatingsTotal: 61772
   googleMapsUrl: >-
     https://maps.google.com/?cid=16473499337161076197&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -41,26 +45,46 @@ place:
     - 'Sunday: 2:30 – 7:00 PM'
   busyness:
     updated: '2026-12-28'
-    weekendQuiet: [18]
-    venueId: 'ven_51656e67323135653057355230674573645256316555674a496843'
+    weekendQuiet:
+      - 18
+    venueId: ven_51656e67323135653057355230674573645256316555674a496843
 tags:
   - seville
   - Seville Cathedral and Giralda
-quickAnswer: Seville's Catedral is the largest Gothic cathedral in the world, built atop the old Almohad mosque, and it's worth a couple of hours. Climb the Giralda for rooftop-and-city views, then find Columbus's tomb held aloft by four bronze kings. Book a timed-entry ticket online in advance. This is one of Seville's most visited sites, so arriving right at opening or in the last two hours before closing makes a real difference.
+quickAnswer: >-
+  Seville's Catedral is the largest Gothic cathedral in the world, built atop
+  the old Almohad mosque, and it's worth a couple of hours. Climb the Giralda
+  for rooftop-and-city views, then find Columbus's tomb held aloft by four
+  bronze kings. Book a timed-entry ticket online in advance. This is one of
+  Seville's most visited sites, so arriving right at opening or in the last two
+  hours before closing makes a real difference.
 faq:
   - q: How much time should I plan for the visit?
-    a: Budget 1.5–2 hours for the whole visit, including around 30–45 minutes for the Giralda tower climb if you want to linger at the viewing gallery.
+    a: >-
+      Budget 1.5–2 hours for the whole visit, including around 30–45 minutes for
+      the Giralda tower climb if you want to linger at the viewing gallery.
   - q: When is the quietest time to visit?
-    a: Right at opening is calmest, and the last two hours before closing are the other reliable low-crowd window. Midday, especially May–October, is busiest.
+    a: >-
+      Right at opening is calmest, and the last two hours before closing are the
+      other reliable low-crowd window. Midday, especially May–October, is
+      busiest.
   - q: How do I get to the cathedral by public transport?
-    a: Take the T1 tram to Puerta de Jerez or Prado de San Sebastián, both about a 5–10 minute walk away, or walk roughly 25 minutes from Santa Justa train station.
+    a: >-
+      Take the T1 tram to Puerta de Jerez or Prado de San Sebastián, both about
+      a 5–10 minute walk away, or walk roughly 25 minutes from Santa Justa train
+      station.
   - q: Do I need to book tickets in advance?
-    a: It's strongly recommended. A timed-entry ticket bought online lets you skip the walk-up line, and this is one of Spain's most-visited attractions.
+    a: >-
+      It's strongly recommended. A timed-entry ticket bought online lets you
+      skip the walk-up line, and this is one of Spain's most-visited
+      attractions.
   - q: What else is nearby?
-    a: The Real Alcázar, Archivo de Indias, and Plaza de España are all within easy walking distance, making this area a natural full-day itinerary.
+    a: >-
+      The Real Alcázar, Archivo de Indias, and Plaza de España are all within
+      easy walking distance, making this area a natural full-day itinerary.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-29'
 ---
 You feel the scale before you understand it. Walking down Avenida de la Constitución, the cathedral's flying buttresses and pinnacles rise over the orange trees of the Patio de los Naranjos, and the sheer footprint of the building, officially the largest Gothic cathedral in the world by volume, makes the surrounding plaza feel small. Locals still call the bell tower "la Giralda," a name that gives away the building's real history: this was the minaret of the Almohad mosque that stood here before the Christian reconquest, and the cathedral that replaced it in the 15th century was built specifically, according to the chapter's own founding statement, so grand that "those who see it built will think we were mad."
 

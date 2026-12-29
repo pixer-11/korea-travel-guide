@@ -1,6 +1,8 @@
 ---
 title: 'ERRE & URRECHU: Where to Eat in Jakarta'
-description: ERRE & URRECHU brings Basque grilling to Gran Meliá Jakarta. Its signature Wagyu steak comes with grilled vegetables.
+description: >-
+  ERRE & URRECHU brings Basque grilling to Gran Meliá Jakarta. Its signature
+  Wagyu steak comes with grilled vegetables.
 country: Indonesia
 region: Jakarta
 category: restaurant
@@ -8,35 +10,52 @@ pubDate: '2026-09-02'
 tags:
   - jakarta
   - local restaurant
-quickAnswer: ERRE & URRECHU is a Basque restaurant on the lobby floor of Gran Meliá Jakarta, Jalan H.R. Rasuna Said Kav. X-0, Kuningan. The June 2026 anniversary menu included grilled barramundi with gnocchi. A signature main is Spanish-style Wagyu steak. The dress code is casual, and there are two private dining rooms. You can reserve a table by phone.
+quickAnswer: >-
+  ERRE & URRECHU is a Basque restaurant on the lobby floor of Gran Meliá
+  Jakarta, Jalan H.R. Rasuna Said Kav. X-0, Kuningan. The June 2026 anniversary
+  menu included grilled barramundi with gnocchi. A signature main is
+  Spanish-style Wagyu steak. The dress code is casual, and there are two private
+  dining rooms. You can reserve a table by phone.
 faq:
   - q: Where is ERRE & URRECHU in Jakarta?
-    a: On the lobby floor of Gran Meliá Jakarta, at Jalan H.R. Rasuna Said Kav. X-0 in Kuningan.
+    a: >-
+      On the lobby floor of Gran Meliá Jakarta, at Jalan H.R. Rasuna Said Kav.
+      X-0 in Kuningan.
   - q: How do I book a table?
-    a: Book by phone. If you prefer a private room, ask whether either of the two is available.
+    a: >-
+      Book by phone. If you prefer a private room, ask whether either of the two
+      is available.
   - q: Do I need to dress up?
     a: No. Gran Meliá specifies a casual dress code for the restaurant.
   - q: Is there a fish option alongside the steaks?
-    a: In June 2026 the anniversary menu included a fillet of barramundi cooked on the grill and served with gnocchi.
+    a: >-
+      In June 2026 the anniversary menu included a fillet of barramundi cooked
+      on the grill and served with gnocchi.
   - q: What does the name mean?
-    a: Erre means to burn in Basque. Urrechu is the surname of Íñigo Urrechu, the Basque chef behind the restaurant.
+    a: >-
+      Erre means to burn in Basque. Urrechu is the surname of Íñigo Urrechu, the
+      Basque chef behind the restaurant.
 aiGenerated: true
 heroImage:
-  url: https://fastly.4sqi.net/img/general/original/1529286_cCUuFtOS202qHQvy4DPn4-Rit93r1FBvAl_XGzpdzB4.jpg
+  url: >-
+    https://fastly.4sqi.net/img/general/original/1529286_cCUuFtOS202qHQvy4DPn4-Rit93r1FBvAl_XGzpdzB4.jpg
   credit: 'Photo: Foursquare user content (Erre & Urrechu)'
   license: foursquare
-  source: https://foursquare.com/v/6834239d1bd92124cb9e8dad
+  source: 'https://foursquare.com/v/6834239d1bd92124cb9e8dad'
   focus:
     x: 50
     'y': 50
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-29'
 place:
   id: ChIJ-3euTPjzaS4RJ8x5NT-A3Xw
   name: ERRE & Urrechu Jakarta
-  address: Jl. H. R. Rasuna Said No.5 4, RT.5/RW.4, Kuningan Tim., Kecamatan Setiabudi, Jakarta, Daerah Khusus Ibukota Jakarta 12950, Indonesia
+  address: >-
+    Jl. H. R. Rasuna Said No.5 4, RT.5/RW.4, Kuningan Tim., Kecamatan Setiabudi,
+    Jakarta, Daerah Khusus Ibukota Jakarta 12950, Indonesia
   rating: 4.9
-  userRatingsTotal: 374
-  googleMapsUrl: https://maps.google.com/?cid=8997488639524588583&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 377
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=8997488639524588583&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: -6.2351344
   lng: 106.8301903

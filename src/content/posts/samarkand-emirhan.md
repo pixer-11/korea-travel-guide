@@ -1,6 +1,8 @@
 ---
 title: 'EMIRHAN: Where to Eat in Samarkand'
-description: EMIRHAN in Samarkand has a rooftop overlooking the Registan madrasas, two indoor dining floors and a menu centred on Uzbek and Russian cooking.
+description: >-
+  EMIRHAN in Samarkand has a rooftop overlooking the Registan madrasas, two
+  indoor dining floors and a menu centred on Uzbek and Russian cooking.
 country: Uzbekistan
 region: Samarkand
 category: restaurant
@@ -8,35 +10,52 @@ pubDate: '2026-08-27'
 tags:
   - samarkand
   - local restaurant
-quickAnswer: EMIRHAN is an Uzbek and Russian restaurant at 1/18 Mahmudjanov Street in Samarkand, roughly 200 metres from Registan Square in a straight line. Its open-air rooftop overlooks the madrasas, and there are two floors of indoor dining. Travel writer Eva Phan recommends reserving a rooftop table in advance, especially in peak tourist season.
+quickAnswer: >-
+  EMIRHAN is an Uzbek and Russian restaurant at 1/18 Mahmudjanov Street in
+  Samarkand, roughly 200 metres from Registan Square in a straight line. Its
+  open-air rooftop overlooks the madrasas, and there are two floors of indoor
+  dining. Travel writer Eva Phan recommends reserving a rooftop table in
+  advance, especially in peak tourist season.
 faq:
   - q: How close is EMIRHAN to Registan Square?
-    a: The restaurant is roughly 200 metres from the square in a straight line. Its rooftop looks out over the madrasas.
+    a: >-
+      The restaurant is roughly 200 metres from the square in a straight line.
+      Its rooftop looks out over the madrasas.
   - q: Do I need to reserve a rooftop table?
-    a: Eva Darling's Eva Phan recommends booking ahead for the rooftop. She reports that the restaurant can fill up in peak tourist season.
+    a: >-
+      Eva Darling's Eva Phan recommends booking ahead for the rooftop. She
+      reports that the restaurant can fill up in peak tourist season.
   - q: Can I eat indoors?
-    a: Yes. There are two floors of indoor dining in addition to the open-air terrace.
+    a: >-
+      Yes. There are two floors of indoor dining in addition to the open-air
+      terrace.
   - q: Which dishes are worth ordering?
-    a: Eva Phan recommends baqlajon urama gazak, salty aubergine rolls, and binzhak, crisp rolls filled with cheese.
+    a: >-
+      Eva Phan recommends baqlajon urama gazak, salty aubergine rolls, and
+      binzhak, crisp rolls filled with cheese.
   - q: Can I pay by card?
     a: Yes. The restaurant accepts bank cards and also provides free Wi-Fi.
 aiGenerated: true
 heroImage:
-  url: https://fastly.4sqi.net/img/general/original/536616927_elGr_mXwpysa9FljhAqxqQdmrFUaGgBjLsJ9UhIBLW0.jpg
+  url: >-
+    https://fastly.4sqi.net/img/general/original/536616927_elGr_mXwpysa9FljhAqxqQdmrFUaGgBjLsJ9UhIBLW0.jpg
   credit: 'Photo: Foursquare user content (Emirhan)'
   license: foursquare
-  source: https://foursquare.com/v/64382b48615ea6079b04262e
+  source: 'https://foursquare.com/v/64382b48615ea6079b04262e'
   focus:
     x: 50
     'y': 40
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-29'
 place:
   id: ChIJm2fuHpcZTT8R7Q-1OzGXdvc
   name: Emirhan Restaurant
-  address: Махмуджанова 1/18 Самарканд Сиябский, 140100, Samarkand, Samarqand Region, Uzbekistan
+  address: >-
+    Махмуджанова 1/18 Самарканд Сиябский, 140100, Samarkand, Samarqand Region,
+    Uzbekistan
   rating: 4.7
-  userRatingsTotal: 6537
-  googleMapsUrl: https://maps.google.com/?cid=17831606012330971117&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 6595
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=17831606012330971117&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 39.6561796
   lng: 66.9746706
@@ -52,11 +71,28 @@ place:
     - 'Sunday: 11:00 AM – 11:00 PM'
   busyness:
     updated: '2026-12-28'
-    weekdayQuiet: [11, 12, 13]
-    weekdayBusy: [18, 19, 20, 21]
-    weekendQuiet: [11, 12, 13, 14, 15, 16]
-    weekendBusy: [18, 19, 20, 21]
-    venueId: 'ven_63766458477a4f312d5137523854545a6370487566326d4a496843'
+    weekdayQuiet:
+      - 11
+      - 12
+      - 13
+    weekdayBusy:
+      - 18
+      - 19
+      - 20
+      - 21
+    weekendQuiet:
+      - 11
+      - 12
+      - 13
+      - 14
+      - 15
+      - 16
+    weekendBusy:
+      - 18
+      - 19
+      - 20
+      - 21
+    venueId: ven_63766458477a4f312d5137523854545a6370487566326d4a496843
 ---
 
 EMIRHAN's open-air rooftop terrace overlooks the madrasas of Registan Square in Samarkand. The restaurant also has two floors of indoor dining. Musicians perform in the evenings.

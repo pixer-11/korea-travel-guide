@@ -1,6 +1,9 @@
 ---
 title: 'Motel Mexicola Uluwatu: Where to Eat in Bali'
-description: Motel Mexicola Uluwatu is a 350-seat Mexican restaurant on Bali's Bukit Peninsula, with a wood-fired grill, handmade tortillas and two bars in a bell tower.
+description: >-
+  Motel Mexicola Uluwatu is a 350-seat Mexican restaurant on Bali's Bukit
+  Peninsula, with a wood-fired grill, handmade tortillas and two bars in a bell
+  tower.
 country: Indonesia
 region: Bali
 category: restaurant
@@ -8,35 +11,53 @@ pubDate: '2026-09-09'
 tags:
   - bali
   - local restaurant
-quickAnswer: Motel Mexicola Uluwatu is a Mexican restaurant at Jl. Pantai Bingin No. 08 in Pecatu, on the cliffs of Bali's Bukit Peninsula. It seats 350 and has two bars inside a 21-metre bell tower. The kitchen presses tortillas by hand and grills whole snapper. Book online through Motel Mexicola and select Uluwatu.
+quickAnswer: >-
+  Motel Mexicola Uluwatu is a Mexican restaurant at Jl. Pantai Bingin No. 08 in
+  Pecatu, on the cliffs of Bali's Bukit Peninsula. It seats 350 and has two bars
+  inside a 21-metre bell tower. The kitchen presses tortillas by hand and grills
+  whole snapper. Book online through Motel Mexicola and select Uluwatu.
 faq:
   - q: Where exactly is Motel Mexicola Uluwatu?
-    a: The address is Jl. Pantai Bingin No. 08, Pecatu, Uluwatu, Bali. The restaurant stands on the limestone cliffs of the Bukit Peninsula.
+    a: >-
+      The address is Jl. Pantai Bingin No. 08, Pecatu, Uluwatu, Bali. The
+      restaurant stands on the limestone cliffs of the Bukit Peninsula.
   - q: How do I reserve a table?
-    a: Use Motel Mexicola's online booking page and choose Uluwatu as the location.
+    a: >-
+      Use Motel Mexicola's online booking page and choose Uluwatu as the
+      location.
   - q: What comes with the whole fish?
-    a: Pescado Los Cabos is a whole chargrilled snapper. It comes with red and green salsas, herb salad, pickles, Mexican rice and guajillo tortillas.
+    a: >-
+      Pescado Los Cabos is a whole chargrilled snapper. It comes with red and
+      green salsas, herb salad, pickles, Mexican rice and guajillo tortillas.
   - q: Are there seafood dishes without batter?
-    a: The classic ceviche is snapper cured in lime with cucumber and avocado. The red aguachile uses lime-cured prawns with mango and guajillo chilli.
+    a: >-
+      The classic ceviche is snapper cured in lime with cucumber and avocado.
+      The red aguachile uses lime-cured prawns with mango and guajillo chilli.
   - q: Is there a bar or space for music?
-    a: There are two bars in the bell tower, a stage for live music and a DJ booth.
+    a: >-
+      There are two bars in the bell tower, a stage for live music and a DJ
+      booth.
 aiGenerated: true
 heroImage:
-  url: https://fastly.4sqi.net/img/general/original/1792583_F_XwD41gJggCtGWR3R5fVLzARY0V_Zt23O-WVNttE9I.jpg
+  url: >-
+    https://fastly.4sqi.net/img/general/original/1792583_F_XwD41gJggCtGWR3R5fVLzARY0V_Zt23O-WVNttE9I.jpg
   credit: 'Photo: Foursquare user content (Motel Mexicola)'
   license: foursquare
-  source: https://foursquare.com/v/50fe2aa0e4b0a8ccadee6832
+  source: 'https://foursquare.com/v/50fe2aa0e4b0a8ccadee6832'
   focus:
     x: 35
     'y': 55
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-29'
 place:
   id: ChIJ09M4LXNF0i0RIAFFu0bVZbE
   name: Motel Mexicola Uluwatu
-  address: Jl. Pantai Bingin No.8, Pecatu, Kec. Kuta Sel., Kabupaten Badung, Bali 80361, Indonesia
+  address: >-
+    Jl. Pantai Bingin No.8, Pecatu, Kec. Kuta Sel., Kabupaten Badung, Bali
+    80361, Indonesia
   rating: 4.7
-  userRatingsTotal: 374
-  googleMapsUrl: https://maps.google.com/?cid=12782857617127309600&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 382
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=12782857617127309600&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: -8.8148127
   lng: 115.1129608

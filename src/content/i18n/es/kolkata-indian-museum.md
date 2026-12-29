@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: kolkata-indian-museum
-srcHash: 'f95916c63ab7'
+srcHash: '32ea0d13e6ff'
 title: 'Museo Indio: Guía de viaje de Calcuta (4,5★)'
-description: 'El Museo Indio, en Jawaharlal Nehru Road, es el museo más antiguo y más grande de Asia, y merece dos o tres horas de visita por su momia egipcia, su colección de meteoritos y su esqueleto de ballena. 4,5★ (58.654 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'El Museo Indio, en Jawaharlal Nehru Road, es el museo más antiguo y más grande de Asia, y merece dos o tres horas de visita por su momia egipcia, su colección de meteoritos y su esqueleto de ballena. 4,5★ (58.904 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Museo Indio, en Jawaharlal Nehru Road, es el museo más antiguo y más grande de Asia, y merece dos o tres horas de visita por su momia egipcia, su colección de meteoritos y su esqueleto de ballena. Abre de 10:00 a 18:00 todos los días excepto los lunes. Conviene llegar justo a la apertura, sobre todo los fines de semana, ya que las aglomeraciones aumentan rápido entre las 12:00 y las 18:00; el momento más tranquilo es entre las 10:00 y las 11:00.
 faq:
   - q: ¿Cuánto tiempo debo reservar para el Museo Indio?

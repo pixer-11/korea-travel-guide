@@ -1,6 +1,8 @@
 ---
 title: 'El Campero: Where to Eat in Madrid'
-description: El Campero in Madrid specialises in wild almadraba bluefin tuna. Book the dining room or terrace, or try the outdoor bar without a reservation.
+description: >-
+  El Campero in Madrid specialises in wild almadraba bluefin tuna. Book the
+  dining room or terrace, or try the outdoor bar without a reservation.
 country: Spain
 region: Madrid
 category: restaurant
@@ -8,35 +10,54 @@ pubDate: '2026-08-27'
 tags:
   - madrid
   - local restaurant
-quickAnswer: El Campero specialises in wild bluefin tuna caught by the almadraba method. The restaurant occupies a restored nineteenth-century mansion at Calle de María de Molina 25 in Madrid's Salamanca district. You can book à la carte lunch or dinner online in the restaurant or on the terrace. La Voz del Sur also reported that the outdoor bar with high tables takes walk-ins.
+quickAnswer: >-
+  El Campero specialises in wild bluefin tuna caught by the almadraba method.
+  The restaurant occupies a restored nineteenth-century mansion at Calle de
+  María de Molina 25 in Madrid's Salamanca district. You can book à la carte
+  lunch or dinner online in the restaurant or on the terrace. La Voz del Sur
+  also reported that the outdoor bar with high tables takes walk-ins.
 faq:
   - q: Where is El Campero in Madrid?
-    a: It's at Calle de María de Molina 25 in the Salamanca district, in a restored nineteenth-century mansion.
+    a: >-
+      It's at Calle de María de Molina 25 in the Salamanca district, in a
+      restored nineteenth-century mansion.
   - q: What tuna dish should I look for?
-    a: In March 2026, El País described one of the house classics, almadraba tuna cooked in tomato sauce and served with a fried egg yolk.
+    a: >-
+      In March 2026, El País described one of the house classics, almadraba tuna
+      cooked in tomato sauce and served with a fried egg yolk.
   - q: Can I go without a booking?
-    a: La Voz del Sur reported that the outdoor bar, which has high tables, accepts walk-ins. The dining room and terrace take reservations.
+    a: >-
+      La Voz del Sur reported that the outdoor bar, which has high tables,
+      accepts walk-ins. The dining room and terrace take reservations.
   - q: What sort of meal can I reserve?
-    a: The Madrid restaurant takes online bookings for à la carte lunch and dinner, both indoors and on the terrace.
+    a: >-
+      The Madrid restaurant takes online bookings for à la carte lunch and
+      dinner, both indoors and on the terrace.
   - q: How do I book for more than ten people?
-    a: Parties of 11 or more need to write to the restaurant by email. The address is on its website.
+    a: >-
+      Parties of 11 or more need to write to the restaurant by email. The
+      address is on its website.
 aiGenerated: true
 heroImage:
-  url: https://fastly.4sqi.net/img/general/original/31673230_AHXnvr38pIUYSAjq7bUD5LkWwdrdyX3IvIL_5tjtlAo.jpg
+  url: >-
+    https://fastly.4sqi.net/img/general/original/31673230_AHXnvr38pIUYSAjq7bUD5LkWwdrdyX3IvIL_5tjtlAo.jpg
   credit: 'Photo: Foursquare user content (El Campero)'
   license: foursquare
-  source: https://foursquare.com/v/69bf14e2e22df815835d6130
+  source: 'https://foursquare.com/v/69bf14e2e22df815835d6130'
   focus:
     x: 50
     'y': 80
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-29'
 place:
   id: ChIJ_cnrsTspQg0RCARAAIRGwm0
   name: Restaurante El Campero Madrid
-  address: Calle de Lagasca 148, Calle de María de Molina, 25, Chamartín, 28006 Madrid, Spain
+  address: >-
+    Calle de Lagasca 148, Calle de María de Molina, 25, Chamartín, 28006 Madrid,
+    Spain
   rating: 4.2
-  userRatingsTotal: 545
-  googleMapsUrl: https://maps.google.com/?cid=7908961428369835016&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 547
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=7908961428369835016&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 40.4379518
   lng: -3.6837292
@@ -52,11 +73,25 @@ place:
     - 'Sunday: 1:00 PM – 1:30 AM'
   busyness:
     updated: '2026-12-28'
-    weekdayQuiet: [13]
-    weekdayBusy: [20, 21, 22]
-    weekendQuiet: [13, 19, 20, 21, 22]
-    weekendBusy: [15, 16, 20, 21, 22]
-    venueId: 'ven_306d7747524941415241435230675170735473726e635f4a496843'
+    weekdayQuiet:
+      - 13
+    weekdayBusy:
+      - 20
+      - 21
+      - 22
+    weekendQuiet:
+      - 13
+      - 19
+      - 20
+      - 21
+      - 22
+    weekendBusy:
+      - 15
+      - 16
+      - 20
+      - 21
+      - 22
+    venueId: ven_306d7747524941415241435230675170735473726e635f4a496843
 ---
 
 One of El Campero's classic stews is *atún de almadraba en tomate con yema frita*. In March 2026, El País described how the restaurant serves the wild bluefin tuna cooked in tomato sauce with a fried egg yolk.

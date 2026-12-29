@@ -1,6 +1,9 @@
 ---
 title: 'Panthéon: Paris Travel Guide (4.6★)'
-description: The Panthéon sits at the top of the Latin Quarter on Place du Panthéon in Paris's 5th arrondissement. 4.6★ (70,497 reviews). What visitors say, hours, and tips.
+description: >-
+  The Panthéon sits at the top of the Latin Quarter on Place du Panthéon in
+  Paris's 5th arrondissement. 4.6★ (71,397 reviews). What visitors say, hours,
+  and tips.
 country: France
 region: Paris
 category: hidden-gem
@@ -26,20 +29,20 @@ place:
   name: Panthéon
   address: 'Pl. du Panthéon, 75005 Paris, France'
   rating: 4.6
-  userRatingsTotal: 70497
+  userRatingsTotal: 71397
   googleMapsUrl: >-
     https://maps.google.com/?cid=64716156227004248&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 48.846221799999995
   lng: 2.3464138
   openingHours:
-    - 'Monday: 10:00 AM – 6:30 PM'
-    - 'Tuesday: 10:00 AM – 6:30 PM'
-    - 'Wednesday: 10:00 AM – 6:30 PM'
-    - 'Thursday: 10:00 AM – 6:30 PM'
-    - 'Friday: 10:00 AM – 6:30 PM'
-    - 'Saturday: 10:00 AM – 6:30 PM'
-    - 'Sunday: 10:00 AM – 6:30 PM'
+    - 'Monday: 10:00 AM – 6:00 PM'
+    - 'Tuesday: 10:00 AM – 6:00 PM'
+    - 'Wednesday: 10:00 AM – 6:00 PM'
+    - 'Thursday: 10:00 AM – 6:00 PM'
+    - 'Friday: 10:00 AM – 6:00 PM'
+    - 'Saturday: 10:00 AM – 6:00 PM'
+    - 'Sunday: 10:00 AM – 6:00 PM'
   busyness:
     updated: 2026-09-28T00:00:00.000Z
     weekdayQuiet:
@@ -56,40 +59,21 @@ place:
 tags:
   - paris
   - old quarter
-quickAnswer: >-
-  The Panthéon sits at the top of the Latin Quarter on Place du Panthéon in
-  Paris's 5th arrondissement. It's open daily from 10am to 6:30pm, and the
-  quietest time is 10am–11am on both weekdays and weekends. Try not to come
-  between 1pm and 6pm at weekends, when it's busiest. Give it about 90 minutes
-  to see the nave, Foucault's pendulum and the crypt where Voltaire, Victor Hugo
-  and Marie Curie are buried.
+quickAnswer: The Panthéon sits at the top of the Latin Quarter on Place du Panthéon in Paris's 5th arrondissement. It's open daily from 10am to 6pm, and the quietest time is 10am–11am on both weekdays and weekends. Try not to come between 1pm and 6pm at weekends, when it's busiest. Give it about 90 minutes to see the nave, Foucault's pendulum and the crypt where Voltaire, Victor Hugo and Marie Curie are buried.
 faq:
   - q: When is the quietest time to visit the Panthéon?
-    a: >-
-      It's quietest from 10am to 11am, on weekdays and weekends alike. Try not
-      to come between 1pm and 6pm at weekends, which is the busiest period.
+    a: It's quietest from 10am to 11am, on weekdays and weekends alike. Try not to come between 1pm and 6pm at weekends, which is the busiest period.
   - q: What are the Panthéon's opening hours?
-    a: >-
-      It's open every day from 10am to 6:30pm. Last entry is before closing
-      time, so arrive well before 6:30pm.
+    a: It's open every day from 10am to 6pm. Last entry is a while before the 6pm close, so plan to arrive well ahead of it.
   - q: How do I get to the Panthéon?
-    a: >-
-      Take RER B to Luxembourg and walk about five minutes up rue Soufflot. On
-      Metro Line 10, the nearest stops are Cardinal Lemoine and
-      Maubert–Mutualité.
+    a: Take RER B to Luxembourg and walk about five minutes up rue Soufflot. On Metro Line 10, the nearest stops are Cardinal Lemoine and Maubert–Mutualité.
   - q: Who is buried in the Panthéon?
-    a: >-
-      The crypt holds Voltaire, Rousseau, Victor Hugo, Émile Zola, Alexandre
-      Dumas, Marie and Pierre Curie and Jean Moulin. Josephine Baker's cenotaph
-      was added in 2021.
+    a: The crypt holds Voltaire, Rousseau, Victor Hugo, Émile Zola, Alexandre Dumas, Marie and Pierre Curie and Jean Moulin. Josephine Baker's cenotaph was added in 2021.
   - q: Can you climb the Panthéon dome?
-    a: >-
-      Between spring and autumn, a guided climb goes up to the colonnade around
-      the dome. Slots are limited, so check dates and booking on the Centre des
-      monuments nationaux website.
+    a: Between spring and autumn, a guided climb goes up to the colonnade around the dome. Slots are limited, so check dates and booking on the Centre des monuments nationaux website.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-28'
+updatedDate: '2026-12-29'
 ---
 
 ## A church that became a tomb
@@ -112,7 +96,7 @@ The crypt is below, reached by stairs at the back of the nave. It's a cool maze 
 
 ## Timing your visit around the crowds
 
-The doors open at 10am every day, and the hour until 11am is the quietest window all week. At that time the crypt corridors are easy to walk through without stopping. On Saturdays and Sundays, stay away from 1pm to 6pm. That's the busiest stretch, and queues build at the security check outside. Last entry comes before the 6:30pm closing, so a late-afternoon visit leaves you less time than you might think.
+The doors open at 10am every day, and the hour until 11am is the quietest window all week. At that time the crypt corridors are easy to walk through without stopping. On Saturdays and Sundays, stay away from 1pm to 6pm. That's the busiest stretch, and queues build at the security check outside. Last entry is before closing, so a late-afternoon visit leaves you less time than you might think.
 
 Allow about 90 minutes: half an hour in the nave, the rest in the crypt. Between spring and autumn there's also a guided climb to the colonnade around the dome, which looks out over the rooftops of Paris. It runs only in season and has limited slots, so check the Centre des monuments nationaux website for dates and prices before you go.
 

@@ -1,6 +1,10 @@
 ---
 title: 'Smithsonian National Museum of Natural History: Washington DC Travel Guide'
-description: The Smithsonian National Museum of Natural History sits on the National Mall at 10th Street and Constitution Avenue NW in Washington DC. It's free to enter and open from 10am to 5:30pm every day except 25 December. 4.8★ (59,362 reviews). What visitors say, hours, and tips.
+description: >-
+  The Smithsonian National Museum of Natural History sits on the National Mall
+  at 10th Street and Constitution Avenue NW in Washington DC. It's free to enter
+  and open from 10am to 5:30pm every day except 25 December. 4.8★ (59,606
+  reviews). What visitors say, hours, and tips.
 country: United States
 region: Washington DC
 category: attraction
@@ -27,7 +31,7 @@ place:
   name: Smithsonian National Museum of Natural History
   address: '10th St. & Constitution Ave. NW, Washington, DC 20560, USA'
   rating: 4.8
-  userRatingsTotal: 59362
+  userRatingsTotal: 59606
   googleMapsUrl: >-
     https://maps.google.com/?cid=14406435510458217903&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -58,21 +62,42 @@ place:
 tags:
   - washington dc
   - museum
-quickAnswer: The Smithsonian National Museum of Natural History sits on the National Mall at 10th Street and Constitution Avenue NW in Washington DC. It's free to enter and open from 10am to 5:30pm every day except 25 December. It's one of the most visited museums in the country, so the calmest window is right at opening, 10am–11am, before tour groups and school buses fill the halls by noon. Plan for two to three hours to cover the dinosaurs, the Hope Diamond, and the Ocean Hall without rushing.
+quickAnswer: >-
+  The Smithsonian National Museum of Natural History sits on the National Mall
+  at 10th Street and Constitution Avenue NW in Washington DC. It's free to enter
+  and open from 10am to 5:30pm every day except 25 December. It's one of the
+  most visited museums in the country, so the calmest window is right at
+  opening, 10am–11am, before tour groups and school buses fill the halls by
+  noon. Plan for two to three hours to cover the dinosaurs, the Hope Diamond,
+  and the Ocean Hall without rushing.
 faq:
   - q: Is the Smithsonian National Museum of Natural History free?
-    a: Yes, general admission is free, and the museum is open every day except 25 December.
+    a: >-
+      Yes, general admission is free, and the museum is open every day except 25
+      December.
   - q: What time is the museum least crowded?
-    a: Data shows 10am–11am is the quietest window, both on weekdays and weekends. Avoid weekend afternoons from noon to 5pm, which are consistently the busiest.
+    a: >-
+      Data shows 10am–11am is the quietest window, both on weekdays and
+      weekends. Avoid weekend afternoons from noon to 5pm, which are
+      consistently the busiest.
   - q: How do I get there by Metro?
-    a: Take the Blue, Orange, or Silver line to Smithsonian station and walk about ten minutes east, or to Federal Triangle station, a block closer to the museum entrance on Constitution Avenue.
+    a: >-
+      Take the Blue, Orange, or Silver line to Smithsonian station and walk
+      about ten minutes east, or to Federal Triangle station, a block closer to
+      the museum entrance on Constitution Avenue.
   - q: How long should I plan to spend inside?
-    a: Budget two to three hours for the highlights — Fossil Hall, Hope Diamond, and Ocean Hall. Families or those wanting a full look at every wing should allow four hours or more.
+    a: >-
+      Budget two to three hours for the highlights — Fossil Hall, Hope Diamond,
+      and Ocean Hall. Families or those wanting a full look at every wing should
+      allow four hours or more.
   - q: What's nearby if I want to combine museums?
-    a: The National Museum of American History and the National Gallery of Art's Sculpture Garden are both immediate neighbors on the Mall, easy to add to the same day.
+    a: >-
+      The National Museum of American History and the National Gallery of Art's
+      Sculpture Garden are both immediate neighbors on the Mall, easy to add to
+      the same day.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-29'
 ---
 You feel the scale of this place before you even read a label. Under the rotunda, a 13-foot African bush elephant faces the entrance, tusks curved, standing on a base that's been there since 1959. It's the kind of first impression that tells you exactly what the Smithsonian National Museum of Natural History is about: big, old, and unapologetically full of stuff.
 

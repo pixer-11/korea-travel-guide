@@ -1,6 +1,9 @@
 ---
 title: 'National Museum of Scotland: Edinburgh Travel Guide (4.8★)'
-description: The National Museum of Scotland sits on Chambers Street in Edinburgh's Old Town, a short walk from the Royal Mile, and general admission is free. 4.8★ (60,143 reviews). What visitors say, hours, and tips.
+description: >-
+  The National Museum of Scotland sits on Chambers Street in Edinburgh's Old
+  Town, a short walk from the Royal Mile, and general admission is free. 4.8★
+  (61,448 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Edinburgh
 category: attraction
@@ -17,16 +20,17 @@ heroImage:
     x: 50
     'y': 45
 gallery:
-  - url: "https://fastly.4sqi.net/img/general/original/1664351_m93eqfOxFq07iDy4fTl4vsEQAwulqGTAsc8yVupOIi0.jpg"
-    credit: "Photo: Foursquare user content (National Museum of Scotland)"
-    license: "foursquare"
-    source: "https://foursquare.com/v/4b090909f964a520fd1323e3"
+  - url: >-
+      https://fastly.4sqi.net/img/general/original/1664351_m93eqfOxFq07iDy4fTl4vsEQAwulqGTAsc8yVupOIi0.jpg
+    credit: 'Photo: Foursquare user content (National Museum of Scotland)'
+    license: foursquare
+    source: 'https://foursquare.com/v/4b090909f964a520fd1323e3'
 place:
   id: ChIJIeS60YTHh0gRw7W-8gMnzIg
   name: National Museum of Scotland
   address: 'Chambers St, Edinburgh EH1 1JF, UK'
   rating: 4.8
-  userRatingsTotal: 60143
+  userRatingsTotal: 61448
   googleMapsUrl: >-
     https://maps.google.com/?cid=9857296582318142915&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -56,21 +60,39 @@ place:
 tags:
   - edinburgh
   - museum
-quickAnswer: 'The National Museum of Scotland sits on Chambers Street in Edinburgh''s Old Town, a short walk from the Royal Mile, and general admission is free. Arrive at 10am: 10am–11am is the quietest hour every day, and weekends get crowded from 12pm to 4pm. Allow two to three hours. It opens 10am–5pm, but check the official site before you go.'
+quickAnswer: >-
+  The National Museum of Scotland sits on Chambers Street in Edinburgh's Old
+  Town, a short walk from the Royal Mile, and general admission is free. Arrive
+  at 10am: 10am–11am is the quietest hour every day, and weekends get crowded
+  from 12pm to 4pm. Allow two to three hours. It opens 10am–5pm, but check the
+  official site before you go.
 faq:
   - q: When is the quietest time to visit the National Museum of Scotland?
-    a: 10am–11am is the quietest hour on weekdays and on weekends. Weekends are busiest between 12pm and 4pm, so arrive at opening if you can.
+    a: >-
+      10am–11am is the quietest hour on weekdays and on weekends. Weekends are
+      busiest between 12pm and 4pm, so arrive at opening if you can.
   - q: How long should I spend there?
-    a: Allow two to three hours for the highlights, such as Dolly the sheep, the Lewis Chessmen and the Grand Gallery. Covering every floor properly takes most of a day.
+    a: >-
+      Allow two to three hours for the highlights, such as Dolly the sheep, the
+      Lewis Chessmen and the Grand Gallery. Covering every floor properly takes
+      most of a day.
   - q: How do I get there from Edinburgh Waverley?
-    a: It's roughly a 15-minute walk uphill through the Old Town to Chambers Street (EH1 1JF). Lothian buses also stop nearby on South Bridge and George IV Bridge.
+    a: >-
+      It's roughly a 15-minute walk uphill through the Old Town to Chambers
+      Street (EH1 1JF). Lothian buses also stop nearby on South Bridge and
+      George IV Bridge.
   - q: What are the opening hours?
-    a: It opens 10am–5pm every day. Hours can change around holidays, so check the official website before your visit.
+    a: >-
+      It opens 10am–5pm every day. Hours can change around holidays, so check
+      the official website before your visit.
   - q: What is nearby?
-    a: Greyfriars Bobby and Greyfriars Kirkyard are around the corner. The Royal Mile is a few minutes north, and the Grassmarket is just downhill below Edinburgh Castle.
+    a: >-
+      Greyfriars Bobby and Greyfriars Kirkyard are around the corner. The Royal
+      Mile is a few minutes north, and the Grassmarket is just downhill below
+      Edinburgh Castle.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-12'
+updatedDate: '2026-12-29'
 ---
 
 ## Two buildings, one ticketless door

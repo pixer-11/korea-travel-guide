@@ -1,6 +1,8 @@
 ---
 title: 'Pluck: Where to Eat in Mandaluyong'
-description: Pluck in Mandaluyong serves rotisserie chicken brined overnight and marinated in shio koji, with house-made flatbread and natural wines.
+description: >-
+  Pluck in Mandaluyong serves rotisserie chicken brined overnight and marinated
+  in shio koji, with house-made flatbread and natural wines.
 country: Philippines
 region: Mandaluyong
 category: restaurant
@@ -8,35 +10,54 @@ pubDate: '2026-09-02'
 tags:
   - mandaluyong
   - local restaurant
-quickAnswer: Pluck is a rotisserie and wine bar in Mandaluyong, Philippines, with an open kitchen. In January 2026, Tatler previewed the signature rotisserie chicken with charred cabbage, chimichurri and chicken jus. The kitchen brines the chicken overnight before marinating it in shio koji and roasting it on a spit. The wine list includes natural wines.
+quickAnswer: >-
+  Pluck is a rotisserie and wine bar in Mandaluyong, Philippines, with an open
+  kitchen. In January 2026, Tatler previewed the signature rotisserie chicken
+  with charred cabbage, chimichurri and chicken jus. The kitchen brines the
+  chicken overnight before marinating it in shio koji and roasting it on a spit.
+  The wine list includes natural wines.
 faq:
   - q: What kind of restaurant is Pluck in Mandaluyong?
-    a: It combines a rotisserie with a wine bar. The dining room has steel seating, warm orange lighting and an open kitchen.
+    a: >-
+      It combines a rotisserie with a wine bar. The dining room has steel
+      seating, warm orange lighting and an open kitchen.
   - q: How is the roast chicken prepared?
-    a: In January 2026, Supernatural Wine described how the kitchen brines the chicken overnight and marinates it in shio koji before roasting. Tatler's preview listed charred cabbage, chicken jus and chimichurri alongside it.
+    a: >-
+      In January 2026, Supernatural Wine described how the kitchen brines the
+      chicken overnight and marinates it in shio koji before roasting. Tatler's
+      preview listed charred cabbage, chicken jus and chimichurri alongside it.
   - q: What else was on the menu?
-    a: In January 2026, Tatler previewed house-made flatbread with bonito butter and a cake of radish and potato with nduja salsa. Dessert included burnt-honey panna cotta with granita.
+    a: >-
+      In January 2026, Tatler previewed house-made flatbread with bonito butter
+      and a cake of radish and potato with nduja salsa. Dessert included
+      burnt-honey panna cotta with granita.
   - q: Does Pluck serve natural wine?
-    a: Natural wines were on the list in January 2026. Butz Tenchavez put together the drinks selection for the opening.
+    a: >-
+      Natural wines were on the list in January 2026. Butz Tenchavez put
+      together the drinks selection for the opening.
   - q: Who was behind the opening menu?
-    a: Tatler's January 2026 preview named Pat Curitana of Los Tacos and Ralph Sy as the chefs.
+    a: >-
+      Tatler's January 2026 preview named Pat Curitana of Los Tacos and Ralph Sy
+      as the chefs.
 aiGenerated: true
 heroImage:
-  url: https://fastly.4sqi.net/img/general/original/2777214_efj_7sp7H-K3GwUSNOWh7bzjGEvDxGxbabhZIsFgNKI.jpg
+  url: >-
+    https://fastly.4sqi.net/img/general/original/2777214_efj_7sp7H-K3GwUSNOWh7bzjGEvDxGxbabhZIsFgNKI.jpg
   credit: 'Photo: Foursquare user content (Pluck)'
   license: foursquare
-  source: https://foursquare.com/v/69a05b423dcde5583a2e33aa
+  source: 'https://foursquare.com/v/69a05b423dcde5583a2e33aa'
   focus:
     x: 55
     'y': 50
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-29'
 place:
   id: ChIJm9VD3m7JlzMRJOKsKIVRraI
   name: Pluck
-  address: 125 Pioneer St, Mandaluyong City, 1550 Metro Manila, Philippines
+  address: '125 Pioneer St, Mandaluyong City, 1550 Metro Manila, Philippines'
   rating: 4.2
-  userRatingsTotal: 150
-  googleMapsUrl: https://maps.google.com/?cid=11722115037470188068&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 151
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=11722115037470188068&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 14.572047
   lng: 121.053462

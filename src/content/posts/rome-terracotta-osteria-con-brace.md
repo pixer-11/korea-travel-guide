@@ -1,6 +1,8 @@
 ---
 title: 'Terracotta Osteria con Brace: Rome Travel Guide'
-description: Terracotta Osteria con Brace in Rome cooks over a charcoal fire in the dining room, with grilled meat and pasta with tomatoes from the embers.
+description: >-
+  Terracotta Osteria con Brace in Rome cooks over a charcoal fire in the dining
+  room, with grilled meat and pasta with tomatoes from the embers.
 country: Italy
 region: Rome
 category: trendy
@@ -8,28 +10,41 @@ pubDate: '2026-09-02'
 tags:
   - rome
   - local restaurant
-quickAnswer: Terracotta Osteria con Brace is a Roman osteria at 44 Maresciallo Pilsudski, with a charcoal fire burning in the dining room. The opening menu featured pasta with ember-cooked tomatoes as well as grilled meat. There's outdoor seating and the restaurant serves lunch at weekends. Book on the restaurant's website or contact the team directly on WhatsApp.
+quickAnswer: >-
+  Terracotta Osteria con Brace is a Roman osteria at 44 Maresciallo Pilsudski,
+  with a charcoal fire burning in the dining room. The opening menu featured
+  pasta with ember-cooked tomatoes as well as grilled meat. There's outdoor
+  seating and the restaurant serves lunch at weekends. Book on the restaurant's
+  website or contact the team directly on WhatsApp.
 faq:
   - q: Where is Terracotta Osteria con Brace?
     a: It's at number 44 on Maresciallo Pilsudski in Rome.
   - q: Is the charcoal grill in the kitchen?
-    a: The charcoal fire is in the dining room itself. The restaurant also has outdoor seating.
+    a: >-
+      The charcoal fire is in the dining room itself. The restaurant also has
+      outdoor seating.
   - q: What does the kitchen cook over the embers apart from meat?
-    a: In April 2026, Puntarella Rossa described a cannellone made with tomatoes cooked over the embers. Another pasta had a smoked filling inspired by chicken cacciatore.
+    a: >-
+      In April 2026, Puntarella Rossa described a cannellone made with tomatoes
+      cooked over the embers. Another pasta had a smoked filling inspired by
+      chicken cacciatore.
   - q: Can I go for lunch?
     a: The restaurant serves lunch at weekends.
   - q: How do I get a table?
-    a: The restaurant's website takes online reservations and offers direct contact through WhatsApp.
+    a: >-
+      The restaurant's website takes online reservations and offers direct
+      contact through WhatsApp.
 aiGenerated: true
 photoless: true
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-29'
 place:
   id: ChIJTXrJBXBhLxMRG_kKGYRKuRI
   name: Terracotta Osteria con Brace
-  address: Viale Maresciallo Pilsudski, 44, 00197 Roma RM, Italy
+  address: 'Viale Maresciallo Pilsudski, 44, 00197 Roma RM, Italy'
   rating: 4.9
-  userRatingsTotal: 182
-  googleMapsUrl: https://maps.google.com/?cid=1349191494590462235&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 185
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=1349191494590462235&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 41.9281885
   lng: 12.476533

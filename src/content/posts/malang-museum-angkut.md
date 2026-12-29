@@ -1,6 +1,10 @@
 ---
 title: 'Museum Angkut: Malang Travel Guide (4.7★)'
-description: Museum Angkut in Batu, near Malang, is a transport-and-movie-set theme museum where classic cars, tanks and mopeds sit inside full-scale Hollywood, European and Las Vegas-style backdrops. 4.7★ (58,706 reviews). What visitors say, hours, and tips.
+description: >-
+  Museum Angkut in Batu, near Malang, is a transport-and-movie-set theme museum
+  where classic cars, tanks and mopeds sit inside full-scale Hollywood, European
+  and Las Vegas-style backdrops. 4.7★ (58,774 reviews). What visitors say,
+  hours, and tips.
 country: Indonesia
 region: Malang
 category: attraction
@@ -27,7 +31,7 @@ place:
     Jl. Sultan Agung No.2, Ngaglik, Kec. Batu, Kota Batu, Jawa Timur 65314,
     Indonesia
   rating: 4.7
-  userRatingsTotal: 58706
+  userRatingsTotal: 58774
   googleMapsUrl: >-
     https://maps.google.com/?cid=3644823376783744312&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -72,18 +76,30 @@ quickAnswer: >-
   neon-lit Vegas Land section.
 faq:
   - q: How long should I spend at Museum Angkut?
-    a: Plan on three to four hours to cover the vehicle halls and the themed movie-set zones like Hollywood and Las Vegas Land without rushing.
+    a: >-
+      Plan on three to four hours to cover the vehicle halls and the themed
+      movie-set zones like Hollywood and Las Vegas Land without rushing.
   - q: What is the quietest time to visit?
-    a: Weekdays are calm across the whole noon-to-8pm opening window. On weekends, arrive at noon to beat the afternoon crowds or stay for the quietest stretch from 7pm to 8pm. If you need to redeem a ticket, arrive before 7pm.
+    a: >-
+      Weekdays are calm across the whole noon-to-8pm opening window. On
+      weekends, arrive at noon to beat the afternoon crowds or stay for the
+      quietest stretch from 7pm to 8pm. If you need to redeem a ticket, arrive
+      before 7pm.
   - q: When should I avoid going?
-    a: Skip weekend afternoons between 2pm and 7pm if possible; that's when tour groups and families create the longest waits at photo spots.
+    a: >-
+      Skip weekend afternoons between 2pm and 7pm if possible; that's when tour
+      groups and families create the longest waits at photo spots.
   - q: How do I get there from Malang city?
-    a: It's about 20 to 25 minutes by car or ride-hail app (Grab/Gojek) from central Malang to the museum's address in Ngaglik, Kota Batu.
+    a: >-
+      It's about 20 to 25 minutes by car or ride-hail app (Grab/Gojek) from
+      central Malang to the museum's address in Ngaglik, Kota Batu.
   - q: Is there anything else to combine it with nearby?
-    a: Yes, Jatim Park 1 and 2 and the Selecta gardens are all in Batu, close enough to fold into the same day trip.
+    a: >-
+      Yes, Jatim Park 1 and 2 and the Selecta gardens are all in Batu, close
+      enough to fold into the same day trip.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-29'
 ---
 
 Most museums ask you to look at vehicles behind rope. This one drops a full-size Boeing fuselage, a New York fire truck and a Batmobile replica into painted street sets, then lets you walk right up and pose. Museum Angkut in Batu, just outside Malang, is built for photographs first and history second, and it owns that completely.

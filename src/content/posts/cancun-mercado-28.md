@@ -1,6 +1,9 @@
 ---
 title: 'Mercado 28: Cancun Travel Guide (4.3★)'
-description: Mercado 28 is a long-running souvenir and crafts market in downtown Cancún (El Centro), a short bus or taxi ride from the Hotel Zone, open daily 9am to 7pm. 4.3★ (59,988 reviews). What visitors say, hours, and tips.
+description: >-
+  Mercado 28 is a long-running souvenir and crafts market in downtown Cancún (El
+  Centro), a short bus or taxi ride from the Hotel Zone, open daily 9am to 7pm.
+  4.3★ (60,699 reviews). What visitors say, hours, and tips.
 country: Mexico
 region: Cancun
 category: hidden-gem
@@ -28,7 +31,7 @@ place:
   name: Mercado 28
   address: 'Xel-ha Supermanzana 28 Manzana 13, 77509 Cancún, Q.R., Mexico'
   rating: 4.3
-  userRatingsTotal: 59988
+  userRatingsTotal: 60699
   googleMapsUrl: >-
     https://maps.google.com/?cid=28163521105014988&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -81,7 +84,7 @@ faq:
       cocktails. Check prices on the printed menu before you order.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-08'
+updatedDate: '2026-12-29'
 ---
 
 ## Downtown Cancún, Not the Hotel Zone

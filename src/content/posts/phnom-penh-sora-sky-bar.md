@@ -1,6 +1,8 @@
 ---
 title: 'Sora Sky Bar: Phnom Penh Travel Guide'
-description: Sora Sky Bar at Rosewood Phnom Penh has a projecting 37th-floor terrace and an indoor whisky lounge. Try the Cambodian take on a Negroni Sour.
+description: >-
+  Sora Sky Bar at Rosewood Phnom Penh has a projecting 37th-floor terrace and an
+  indoor whisky lounge. Try the Cambodian take on a Negroni Sour.
 country: Cambodia
 region: Phnom Penh
 category: trendy
@@ -8,36 +10,56 @@ pubDate: '2026-08-27'
 tags:
   - phnom penh
   - rooftop bar
-quickAnswer: Sora Sky Bar is Rosewood Phnom Penh's rooftop cocktail bar on level 37 of Vattanac Capital Tower, 66 Monivong Boulevard, Wat Phnom, Daun Penh district. The outdoor terrace projects from the tower, and there's a whisky lounge inside. Dress smart casual and leave flip-flops and beachwear behind. Reserve through the hotel's website or contact the hotel by phone.
+quickAnswer: >-
+  Sora Sky Bar is Rosewood Phnom Penh's rooftop cocktail bar on level 37 of
+  Vattanac Capital Tower, 66 Monivong Boulevard, Wat Phnom, Daun Penh district.
+  The outdoor terrace projects from the tower, and there's a whisky lounge
+  inside. Dress smart casual and leave flip-flops and beachwear behind. Reserve
+  through the hotel's website or contact the hotel by phone.
 faq:
   - q: Where exactly is Sora Sky Bar?
-    a: It's on level 37 of Rosewood Phnom Penh in Vattanac Capital Tower, 66 Monivong Boulevard, in Wat Phnom, Daun Penh district.
+    a: >-
+      It's on level 37 of Rosewood Phnom Penh in Vattanac Capital Tower, 66
+      Monivong Boulevard, in Wat Phnom, Daun Penh district.
   - q: Is all the seating outdoors?
-    a: No. There's an indoor lounge with a whisky library as well as the outdoor terrace.
+    a: >-
+      No. There's an indoor lounge with a whisky library as well as the outdoor
+      terrace.
   - q: What should I order?
-    a: Bar manager Nimol Leourng makes a Cambodian version of the Negroni Sour. Whisky drinkers have a dedicated bar with an extensive collection of single malts.
+    a: >-
+      Bar manager Nimol Leourng makes a Cambodian version of the Negroni Sour.
+      Whisky drinkers have a dedicated bar with an extensive collection of
+      single malts.
   - q: Can I bring children?
-    a: The minimum age is normally 18. Children staying at the hotel may visit with an adult until 6pm.
+    a: >-
+      The minimum age is normally 18. Children staying at the hotel may visit
+      with an adult until 6pm.
   - q: Can I wear flip-flops?
-    a: No. The dress code is smart casual, and the bar explicitly excludes flip-flops and beachwear.
+    a: >-
+      No. The dress code is smart casual, and the bar explicitly excludes
+      flip-flops and beachwear.
 aiGenerated: true
 heroImage:
-  url: https://fastly.4sqi.net/img/general/original/53396075_ku9FgJPaS17IK_AflrRfZfDEB7-DsHPbEBnJ3DY0neo.jpg
+  url: >-
+    https://fastly.4sqi.net/img/general/original/53396075_ku9FgJPaS17IK_AflrRfZfDEB7-DsHPbEBnJ3DY0neo.jpg
   credit: 'Photo: Foursquare user content (Sora Sky Bar)'
   license: foursquare
-  source: https://foursquare.com/v/59f30d6fb9ac386c15b4573e
+  source: 'https://foursquare.com/v/59f30d6fb9ac386c15b4573e'
   focus:
     x: 50
     'y': 55
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-29'
 place:
   id: ChIJzadboUNRCTERDhj1kx5tY2Q
   name: Sora
-  address: Level 37, Vattanac Capital Tower, 66 Monivong Boulevard, Phnom Penh, Cambodia
-  addressSource: https://www.rosewoodhotels.com/en/phnom-penh/dining/sora
+  address: >-
+    Level 37, Vattanac Capital Tower, 66 Monivong Boulevard, Phnom Penh,
+    Cambodia
+  addressSource: 'https://www.rosewoodhotels.com/en/phnom-penh/dining/sora'
   rating: 4.6
-  userRatingsTotal: 758
-  googleMapsUrl: https://maps.google.com/?cid=7233745404585908238&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 761
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=7233745404585908238&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 11.573427599999999
   lng: 104.91849479999999

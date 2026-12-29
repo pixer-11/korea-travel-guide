@@ -1,6 +1,10 @@
 ---
 title: 'Galleria dell''Accademia di Firenze: Florence Travel Guide'
-description: The Accademia's main draw is Michelangelo's David, standing at the end of a long gallery lined with his unfinished "Prisoners" statues. The whole visit takes about 60–90 minutes. 4.6★ (59,470 reviews). What visitors say, hours, and tips.
+description: >-
+  The Accademia's main draw is Michelangelo's David, standing at the end of a
+  long gallery lined with his unfinished "Prisoners" statues. The whole visit
+  takes about 60–90 minutes. 4.6★ (59,814 reviews). What visitors say, hours,
+  and tips.
 country: Italy
 region: Florence
 category: attraction
@@ -18,7 +22,7 @@ place:
   name: Galleria dell’Accademia di Firenze
   address: 'Via Ricasoli, 58/60, 50129 Firenze FI, Italy'
   rating: 4.6
-  userRatingsTotal: 59470
+  userRatingsTotal: 59814
   googleMapsUrl: >-
     https://maps.google.com/?cid=7875942179259130567&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -56,21 +60,40 @@ place:
 tags:
   - florence
   - museum
-quickAnswer: The Accademia's main draw is Michelangelo's David, standing at the end of a long gallery lined with his unfinished "Prisoners" statues. The whole visit takes about 60–90 minutes. Book a timed-entry ticket online in advance to skip the notorious walk-up queue on Via Ricasoli, and if you're going on a weekend, aim for the 8:15am–9am opening window, since crowds build steadily from 10am through 6pm.
+quickAnswer: >-
+  The Accademia's main draw is Michelangelo's David, standing at the end of a
+  long gallery lined with his unfinished "Prisoners" statues. The whole visit
+  takes about 60–90 minutes. Book a timed-entry ticket online in advance to skip
+  the notorious walk-up queue on Via Ricasoli, and if you're going on a weekend,
+  aim for the 8:15am–9am opening window, since crowds build steadily from 10am
+  through 6pm.
 faq:
   - q: Do I need to book tickets in advance?
-    a: It isn't compulsory, but this is one of Florence's busiest museums, and booking a timed-entry slot online ahead of your visit avoids a walk-up queue that can exceed an hour, especially in spring and summer.
+    a: >-
+      It isn't compulsory, but this is one of Florence's busiest museums, and
+      booking a timed-entry slot online ahead of your visit avoids a walk-up
+      queue that can exceed an hour, especially in spring and summer.
   - q: How long should I plan to spend there?
-    a: Budget 60 to 90 minutes to see David, the Prisoners hall, the painting galleries, and the Russian icon collection without rushing.
+    a: >-
+      Budget 60 to 90 minutes to see David, the Prisoners hall, the painting
+      galleries, and the Russian icon collection without rushing.
   - q: When is the quietest time to visit?
-    a: On weekends, the calmest window is right at opening, 8:15am to 9am. Crowds build steadily after that and stay heavy from 10am to 6pm.
+    a: >-
+      On weekends, the calmest window is right at opening, 8:15am to 9am. Crowds
+      build steadily after that and stay heavy from 10am to 6pm.
   - q: Is the David at the Accademia the original?
-    a: Yes. The statues of David outdoors at Piazza della Signoria and Piazzale Michelangelo are both replicas; the original carved by Michelangelo is housed here.
+    a: >-
+      Yes. The statues of David outdoors at Piazza della Signoria and Piazzale
+      Michelangelo are both replicas; the original carved by Michelangelo is
+      housed here.
   - q: What else is nearby worth combining with the visit?
-    a: Piazza San Marco and the Museo di San Marco (Fra Angelico frescoes) are a few minutes' walk away, and the Duomo is about eight minutes on foot down Via Ricasoli.
+    a: >-
+      Piazza San Marco and the Museo di San Marco (Fra Angelico frescoes) are a
+      few minutes' walk away, and the Duomo is about eight minutes on foot down
+      Via Ricasoli.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-29'
 ---
 ## Why go
 

@@ -1,6 +1,9 @@
 ---
 title: 'Heidelberg Castle: Travel Guide (4.7★)'
-description: Heidelberg Castle is a red sandstone ruin on the wooded slope above Heidelberg's Altstadt, usually open 9am to 6pm. 4.7★ (66,001 reviews). What visitors say, hours, and tips.
+description: >-
+  Heidelberg Castle is a red sandstone ruin on the wooded slope above
+  Heidelberg's Altstadt, usually open 9am to 6pm. 4.7★ (66,993 reviews). What
+  visitors say, hours, and tips.
 country: Germany
 region: Heidelberg
 category: attraction
@@ -26,7 +29,7 @@ place:
   name: Heidelberg Castle
   address: 'Schlosshof 1, 69117 Heidelberg, Germany'
   rating: 4.7
-  userRatingsTotal: 66001
+  userRatingsTotal: 66993
   googleMapsUrl: >-
     https://maps.google.com/?cid=7883320483438493418&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -61,21 +64,46 @@ place:
 tags:
   - heidelberg
   - top attraction
-quickAnswer: Heidelberg Castle is a red sandstone ruin on the wooded slope above Heidelberg's Altstadt, usually open 9am to 6pm. Go on a weekday, when it's quiet from 9am to 5pm, or arrive at 9am on a weekend before the 11am–6pm rush. Take the Bergbahn funicular from Kornmarkt, or walk up the steep Burgweg in about 15–20 minutes. A replacement bus runs instead of the funicular from 4 October 2027 to 7 April 2028.
+quickAnswer: >-
+  Heidelberg Castle is a red sandstone ruin on the wooded slope above
+  Heidelberg's Altstadt, usually open 9am to 6pm. Go on a weekday, when it's
+  quiet from 9am to 5pm, or arrive at 9am on a weekend before the 11am–6pm rush.
+  Take the Bergbahn funicular from Kornmarkt, or walk up the steep Burgweg in
+  about 15–20 minutes. A replacement bus runs instead of the funicular from 4
+  October 2027 to 7 April 2028.
 faq:
   - q: When is the quietest time to visit Heidelberg Castle?
-    a: On weekdays it stays quiet all day, so aim to arrive between 9am and 5pm. On weekends only 9am to 10am is calm, so try not to arrive after 11am on a Saturday or Sunday. From 11am to 6pm is the busiest stretch.
+    a: >-
+      On weekdays it stays quiet all day, so aim to arrive between 9am and 5pm.
+      On weekends only 9am to 10am is calm, so try not to arrive after 11am on a
+      Saturday or Sunday. From 11am to 6pm is the busiest stretch.
   - q: What are Heidelberg Castle's opening hours?
-    a: The courtyard, viewing terrace and barrel cellar normally open daily from 9am to 6pm. The ticket office closes at 5:15pm and last admission is at 5:30pm. Interior guided tours run at set times within those hours, so ask at the ticket desk when you arrive.
+    a: >-
+      The courtyard, viewing terrace and barrel cellar normally open daily from
+      9am to 6pm. The ticket office closes at 5:15pm and last admission is at
+      5:30pm. Interior guided tours run at set times within those hours, so ask
+      at the ticket desk when you arrive.
   - q: How do I get up to Heidelberg Castle?
-    a: Take the Bergbahn funicular from its lower station next to Kornmarkt in the Altstadt. From 4 October 2027 to 7 April 2028 the whole line is closed for bridge repairs, and a replacement bus connects Kornmarkt, Schloss and Molkenkur. You can also walk up the steep, cobbled Burgweg in about 15–20 minutes. From the main station, bus 33 runs to the Bergbahn and Rathaus stops.
+    a: >-
+      Take the Bergbahn funicular from its lower station next to Kornmarkt in
+      the Altstadt. From 4 October 2027 to 7 April 2028 the whole line is closed
+      for bridge repairs, and a replacement bus connects Kornmarkt, Schloss and
+      Molkenkur. You can also walk up the steep, cobbled Burgweg in about 15–20
+      minutes. From the main station, bus 33 runs to the Bergbahn and Rathaus
+      stops.
   - q: How long should I spend at the castle?
-    a: Allow two to three hours for the courtyard, the Heidelberg Tun, the German Pharmacy Museum and the Scheffel Terrace view. Add another hour if you take the funicular on to the Königstuhl, when it's running.
+    a: >-
+      Allow two to three hours for the courtyard, the Heidelberg Tun, the German
+      Pharmacy Museum and the Scheffel Terrace view. Add another hour if you
+      take the funicular on to the Königstuhl, when it's running.
   - q: What else is nearby?
-    a: The Old Bridge, the Church of the Holy Spirit and the Hauptstraße shopping street are all a short walk below the castle. Across the Neckar, the Philosophers' Walk looks straight back at the castle.
+    a: >-
+      The Old Bridge, the Church of the Holy Spirit and the Hauptstraße shopping
+      street are all a short walk below the castle. Across the Neckar, the
+      Philosophers' Walk looks straight back at the castle.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-29'
 ---
 
 ## A ruin that turns pink in the afternoon

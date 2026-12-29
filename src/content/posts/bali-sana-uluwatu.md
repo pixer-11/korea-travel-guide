@@ -1,6 +1,8 @@
 ---
 title: 'SANA Uluwatu: Where to Eat in Bali'
-description: SANA Uluwatu serves modern Australian food with Asian influences by the pool at Nuju in Pecatu. You can book even if you aren't staying there.
+description: >-
+  SANA Uluwatu serves modern Australian food with Asian influences by the pool
+  at Nuju in Pecatu. You can book even if you aren't staying there.
 country: Indonesia
 region: Bali
 category: restaurant
@@ -8,35 +10,53 @@ pubDate: '2026-09-02'
 tags:
   - bali
   - local restaurant
-quickAnswer: SANA Uluwatu is an all-day Australian restaurant with Asian influences at Nuju Uluwatu on Jl. Buana Sari in Pecatu, Bali. Breakfast includes eggs on crisp paratha, and DJs play at the bar around sunset. You can eat here without staying at the resort and reserve a table on the restaurant's own website.
+quickAnswer: >-
+  SANA Uluwatu is an all-day Australian restaurant with Asian influences at Nuju
+  Uluwatu on Jl. Buana Sari in Pecatu, Bali. Breakfast includes eggs on crisp
+  paratha, and DJs play at the bar around sunset. You can eat here without
+  staying at the resort and reserve a table on the restaurant's own website.
 faq:
   - q: Can I eat at SANA Uluwatu without staying at Nuju?
     a: Yes. The restaurant welcomes visitors as well as resort guests.
   - q: Where is the restaurant and how do I book?
-    a: It's at Nuju Uluwatu on Jl. Buana Sari in Pecatu, South Kuta, Badung. You can book directly on the restaurant's website.
+    a: >-
+      It's at Nuju Uluwatu on Jl. Buana Sari in Pecatu, South Kuta, Badung. You
+      can book directly on the restaurant's website.
   - q: What's the difference between the two egg dishes on paratha?
-    a: The Sana Benny has eggs coated in panko breadcrumbs and a sriracha hollandaise. The scrambled eggs are made with white miso and come with spring onion relish and crisp shallots.
+    a: >-
+      The Sana Benny has eggs coated in panko breadcrumbs and a sriracha
+      hollandaise. The scrambled eggs are made with white miso and come with
+      spring onion relish and crisp shallots.
   - q: Can I sit outside?
-    a: Yes. There are outdoor tables and a poolside area, as well as an indoor dining room. DJs play at the bar around sunset.
+    a: >-
+      Yes. There are outdoor tables and a poolside area, as well as an indoor
+      dining room. DJs play at the bar around sunset.
   - q: What are the desserts like?
-    a: The pineapple pie comes hot with vanilla ice cream and butterscotch. The coconut panna cotta comes with a watermelon and mint ice, berry sherbet and lemongrass syrup.
+    a: >-
+      The pineapple pie comes hot with vanilla ice cream and butterscotch. The
+      coconut panna cotta comes with a watermelon and mint ice, berry sherbet
+      and lemongrass syrup.
 aiGenerated: true
 heroImage:
-  url: https://fastly.4sqi.net/img/general/original/45468284_RaahXtHL6CxY7HNxTaRuA28qeUwaR77pzEMBlq6HGzU.jpg
+  url: >-
+    https://fastly.4sqi.net/img/general/original/45468284_RaahXtHL6CxY7HNxTaRuA28qeUwaR77pzEMBlq6HGzU.jpg
   credit: 'Photo: Foursquare user content (Sana Uluwatu)'
   license: foursquare
-  source: https://foursquare.com/v/6ab3d6e0c2e1f47ff3142954
+  source: 'https://foursquare.com/v/6ab3d6e0c2e1f47ff3142954'
   focus:
     x: 58
     'y': 55
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-29'
 place:
   id: ChIJsbo0bWZF0i0RKmEDZTQnhqg
   name: Sana Uluwatu
-  address: Jl. Buana Sari, Pecatu, Kec. Kuta Sel., Kabupaten Badung, Bali 80361, Indonesia
+  address: >-
+    Jl. Buana Sari, Pecatu, Kec. Kuta Sel., Kabupaten Badung, Bali 80361,
+    Indonesia
   rating: 4.9
-  userRatingsTotal: 178
-  googleMapsUrl: https://maps.google.com/?cid=12143436551237624106&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 180
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=12143436551237624106&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: -8.813839800000002
   lng: 115.1168416

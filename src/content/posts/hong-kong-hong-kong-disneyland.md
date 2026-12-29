@@ -25,7 +25,7 @@ place:
   name: Hong Kong Disneyland
   address: 'Lantau Island, New Territories, Hong Kong'
   rating: 4.5
-  userRatingsTotal: 67286
+  userRatingsTotal: 67708
   googleMapsUrl: >-
     https://maps.google.com/?cid=3869629387062596613&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -42,9 +42,13 @@ place:
     - 'Sunday: 10:00 AM – 8:30 PM'
   busyness:
     updated: '2026-12-28'
-    weekendQuiet: [10]
-    weekendBusy: [15, 16, 17]
-    venueId: 'ven_557a73767947354852564252517a41385f795554585a504a496843'
+    weekendQuiet:
+      - 10
+    weekendBusy:
+      - 15
+      - 16
+      - 17
+    venueId: ven_557a73767947354852564252517a41385f795554585a504a496843
 tags:
   - hong kong
   - top attraction
@@ -57,18 +61,34 @@ quickAnswer: >-
   busiest attractions the moment you arrive.
 faq:
   - q: How do I get to Hong Kong Disneyland from the city center?
-    a: Take the MTR Tung Chung Line to Sunny Bay Station, then transfer to the Disneyland Resort Line for a short ride directly to Disneyland Resort Station. From Central, the full trip takes about 45 minutes to an hour.
+    a: >-
+      Take the MTR Tung Chung Line to Sunny Bay Station, then transfer to the
+      Disneyland Resort Line for a short ride directly to Disneyland Resort
+      Station. From Central, the full trip takes about 45 minutes to an hour.
   - q: How long should I plan to spend at the park?
-    a: Plan for a full day, roughly 9-10 hours, to comfortably cover all seven themed lands, a stage show, and the evening fireworks/projection show on the castle.
+    a: >-
+      Plan for a full day, roughly 9-10 hours, to comfortably cover all seven
+      themed lands, a stage show, and the evening fireworks/projection show on
+      the castle.
   - q: What's the best time to visit to avoid crowds?
-    a: Go on a weekday outside Hong Kong and mainland Chinese school holidays (avoid Chinese New Year, summer break, and Christmas week), and arrive right at opening. This park is very popular, so lines build quickly after mid-morning.
+    a: >-
+      Go on a weekday outside Hong Kong and mainland Chinese school holidays
+      (avoid Chinese New Year, summer break, and Christmas week), and arrive
+      right at opening. This park is very popular, so lines build quickly after
+      mid-morning.
   - q: Do I need to book tickets in advance?
-    a: Yes, book a date-specific ticket online before you go. Walk-up tickets aren't always available, especially on weekends and holidays.
+    a: >-
+      Yes, book a date-specific ticket online before you go. Walk-up tickets
+      aren't always available, especially on weekends and holidays.
   - q: What's nearby if I want to extend my visit?
-    a: The Hong Kong Disneyland Hotel and Disney Explorers Lodge are both within walking distance for an overnight stay, and Sunny Bay Station connects back easily to Tung Chung and Lantau's other sights, including Ngong Ping 360, if you want to combine attractions.
+    a: >-
+      The Hong Kong Disneyland Hotel and Disney Explorers Lodge are both within
+      walking distance for an overnight stay, and Sunny Bay Station connects
+      back easily to Tung Chung and Lantau's other sights, including Ngong Ping
+      360, if you want to combine attractions.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-06'
+updatedDate: '2026-12-29'
 ---
 
 The moment you step off the train at Sunny Bay and transfer onto the Disneyland Resort Line, you already know you've left ordinary Hong Kong behind. The carriage windows are shaped like Mickey's ears, the handrails are gold-topped with the same silhouette, and the whole two-minute ride feels like a warm-up act before the curtain rises. When the train pulls into Disneyland Resort Station, the building itself, all copper domes and manicured topiary, sets the tone for what's ahead.

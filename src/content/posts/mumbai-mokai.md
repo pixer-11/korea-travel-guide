@@ -1,6 +1,8 @@
 ---
 title: 'Mokai: Mumbai Travel Guide'
-description: Mokai in Mumbai’s Pali Hill has pour-over coffee downstairs and a matcha bar upstairs, where you can grind tea leaves in a stone mill.
+description: >-
+  Mokai in Mumbai’s Pali Hill has pour-over coffee downstairs and a matcha bar
+  upstairs, where you can grind tea leaves in a stone mill.
 country: India
 region: Mumbai
 category: trendy
@@ -8,35 +10,58 @@ pubDate: '2026-09-02'
 tags:
   - mumbai
   - trendy cafe
-quickAnswer: Mokai is an all-day café at units 600, 601 and 602 on the ground floor of Hill Crest Building, Ambedkar Road, Pali Naka, Bandra West, Mumbai. Downstairs there’s a pour-over coffee station, while upstairs the matcha bar is surrounded by water and moss. You can grind tea leaves in a stone mill, and the food ranges from mushroom banh mi to a fried chicken burger with hot honey.
+quickAnswer: >-
+  Mokai is an all-day café at units 600, 601 and 602 on the ground floor of Hill
+  Crest Building, Ambedkar Road, Pali Naka, Bandra West, Mumbai. Downstairs
+  there’s a pour-over coffee station, while upstairs the matcha bar is
+  surrounded by water and moss. You can grind tea leaves in a stone mill, and
+  the food ranges from mushroom banh mi to a fried chicken burger with hot
+  honey.
 faq:
   - q: Where is Mokai in Pali Hill?
-    a: Look for units 600, 601 and 602 on the ground floor of Hill Crest Building, Ambedkar Road, Pali Naka, Bandra West. Mokai reopened in Pali Hill on 19 March 2026.
+    a: >-
+      Look for units 600, 601 and 602 on the ground floor of Hill Crest
+      Building, Ambedkar Road, Pali Naka, Bandra West. Mokai reopened in Pali
+      Hill on 19 March 2026.
   - q: Which floor should I choose for coffee?
-    a: The pour-over coffee station is on the ground floor. The matcha bar is upstairs.
+    a: >-
+      The pour-over coffee station is on the ground floor. The matcha bar is
+      upstairs.
   - q: Can I grind my own matcha?
-    a: Yes. The café has an ishiusu, a traditional stone mill you can use to grind tencha tea leaves.
+    a: >-
+      Yes. The café has an ishiusu, a traditional stone mill you can use to
+      grind tencha tea leaves.
   - q: Which matcha drink should I try?
-    a: In April 2026, The Free Press Journal’s Anita Philip Aikara described the raspberry matcha with mochi as a bestseller. Outlook Traveller also mentioned blueberry matcha in March.
+    a: >-
+      In April 2026, The Free Press Journal’s Anita Philip Aikara described the
+      raspberry matcha with mochi as a bestseller. Outlook Traveller also
+      mentioned blueberry matcha in March.
   - q: Is there enough savoury food for a meal?
-    a: Reviews published in March and April 2026 featured a fried chicken burger with hot honey, chilli garlic noodles and a mushroom banh mi with pickled vegetables.
+    a: >-
+      Reviews published in March and April 2026 featured a fried chicken burger
+      with hot honey, chilli garlic noodles and a mushroom banh mi with pickled
+      vegetables.
 aiGenerated: true
 heroImage:
-  url: https://fastly.4sqi.net/img/general/original/1378677409_BIPtceEJaXTn_gF5hEHZJcKs4jBoFinwcE8NOQZvKQw.jpg
+  url: >-
+    https://fastly.4sqi.net/img/general/original/1378677409_BIPtceEJaXTn_gF5hEHZJcKs4jBoFinwcE8NOQZvKQw.jpg
   credit: 'Photo: Foursquare user content (Mokai)'
   license: foursquare
-  source: https://foursquare.com/v/6a27883b4e3cb17df74f0304
+  source: 'https://foursquare.com/v/6a27883b4e3cb17df74f0304'
   focus:
     x: 50
     'y': 55
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-29'
 place:
   id: ChIJd-G2HwDJ5zsRTrJrA_ESL6U
   name: Mokai Cafe Pali Hill
-  address: 600 hill crest Building Ground floor Ambedkar Rd, Pali Mala Rd, near Arvind store, Bandra West, Mumbai, Maharashtra 400050, India
+  address: >-
+    600 hill crest Building Ground floor Ambedkar Rd, Pali Mala Rd, near Arvind
+    store, Bandra West, Mumbai, Maharashtra 400050, India
   rating: 4.3
-  userRatingsTotal: 2031
-  googleMapsUrl: https://maps.google.com/?cid=11902753166517318222&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 2037
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=11902753166517318222&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 19.0633484
   lng: 72.8295262
