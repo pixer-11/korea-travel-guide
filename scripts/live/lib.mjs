@@ -97,9 +97,28 @@ if (!globalThis.fetch.__waRetry) {
 // CLOSED joined RESET on 11-05 (the eSIM check, see below).
 const isBlip = (e) => /ERR_HTTP_RESPONSE_CODE_FAILURE|ERR_CONNECTION_(?:RESET|CLOSED)|ERR_EMPTY_RESPONSE/.test(e?.message || '');
 
+// "networkidle" says the wire has been quiet for half a second, not that the page has
+// run. On a busy machine its scripts are still waiting for their turn, and a check that
+// clicks right away clicks nothing: eSIM twice and the regions finder once in the 12-30
+// rehearsals; at a sixth of this PC's speed the document was still "loading". "load"
+// comes after the page's own scripts, so both are waited for.
+export function runsBeforeIdle(page) {
+  for (const name of ['goto', 'reload']) {
+    const go = page[name].bind(page);
+    page[name] = async (...args) => {
+      const res = await go(...args);
+      const opts = args.at(-1);
+      if (opts?.waitUntil === 'networkidle') await page.waitForLoadState('load', { timeout: opts.timeout });
+      return res;
+    };
+  }
+  return page;
+}
+
 function retrySlowGoto(page) {
   if (page.__waRetry) return page;
   page.__waRetry = true;
+  runsBeforeIdle(page);
   const goto = page.goto.bind(page);
   page.goto = async (url, opts = {}) => {
     try {

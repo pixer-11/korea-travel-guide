@@ -84,3 +84,20 @@ test('LIVE_ONLY with a name no check has fails: nothing looked at is not a pass'
   assert.equal(r.status, 1);
   assert.match(r.stderr, /matches no check/);
 });
+
+test('a quiet wire is not a page that has run: networkidle also waits for load', async () => {
+  const { runsBeforeIdle } = await import('./live/lib.mjs');
+  const calls = [];
+  const page = runsBeforeIdle({
+    goto: async (url, o) => { calls.push(`goto ${o?.waitUntil ?? '-'}`); return 'answer'; },
+    reload: async (o) => { calls.push(`reload ${o?.waitUntil ?? '-'}`); },
+    waitForLoadState: async (state) => { calls.push(state); },
+  });
+  assert.equal(await page.goto('x', { waitUntil: 'networkidle' }), 'answer');
+  await page.reload({ waitUntil: 'networkidle' });
+  await page.goto('x', { waitUntil: 'domcontentloaded' });
+  await page.goto('x');
+  await page.reload();
+  assert.deepEqual(calls, ['goto networkidle', 'load', 'reload networkidle', 'load', 'goto domcontentloaded', 'goto -', 'reload -']);
+  assert.match(readFileSync(DIR + 'lib.mjs', 'utf8'), /\n  runsBeforeIdle\(page\);/, 'every page of launch() must get it');
+});
