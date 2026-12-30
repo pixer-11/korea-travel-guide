@@ -161,29 +161,30 @@
     "christchurch-world-buskers-festival",
     "istanbul-fenerbahce-beko-vs-real-madrid-euroleague",
     "tokyo-the-tale-of-genji-radiant-culture-of-the-japanese-imperial-court-exhibitio",
-    "taipei-ive-world-tour-2026-show-what-i-am-taipei"
+    "taipei-ive-world-tour-2026-show-what-i-am-taipei",
+    "dubai-dubai-duty-free-tennis-championships"
   ],
-  "lastSentDay": "2026-12-30",
+  "lastSentDay": "2026-12-31",
   "material": {
-    "day": "2026-12-30",
-    "slug": "taipei-ive-world-tour-2026-show-what-i-am-taipei",
-    "title": "IVE World Tour 2026 \"SHOW WHAT I AM\" – Taipei: What to Know (Taipei)",
+    "day": "2026-12-31",
+    "slug": "dubai-dubai-duty-free-tennis-championships",
+    "title": "Dubai Duty Free Tennis Championships: Dates, Tickets & Venue (Dubai)",
     "urls": [
-      "https://wanderatlasguides.com/og/social/2026-12-30-taipei-ive-world-tour-2026-show-what-i-am-taipei-1.jpg",
-      "https://wanderatlasguides.com/og/social/2026-12-30-taipei-ive-world-tour-2026-show-what-i-am-taipei-2.jpg",
-      "https://wanderatlasguides.com/og/social/2026-12-30-taipei-ive-world-tour-2026-show-what-i-am-taipei-3.jpg",
-      "https://wanderatlasguides.com/og/social/2026-12-30-taipei-ive-world-tour-2026-show-what-i-am-taipei-4.jpg"
+      "https://wanderatlasguides.com/og/social/2026-12-31-dubai-dubai-duty-free-tennis-championships-1.jpg",
+      "https://wanderatlasguides.com/og/social/2026-12-31-dubai-dubai-duty-free-tennis-championships-2.jpg",
+      "https://wanderatlasguides.com/og/social/2026-12-31-dubai-dubai-duty-free-tennis-championships-3.jpg",
+      "https://wanderatlasguides.com/og/social/2026-12-31-dubai-dubai-duty-free-tennis-championships-4.jpg"
     ],
-    "igCaption": "IVE brings SHOW WHAT I AM to Taipei Arena for three nights — September 11-13, 2026 — with \"After Like\" and \"Love Dive\" expected to anchor the setlist. From the MRT-connected venue to the Raohe Street Night Market nearby, here's what to know before you go.\n\n#Taipei #Taiwan #events #IVE #TaipeiArena\n📷 Photo: Qhairy / Wikimedia Commons (CC BY 4.0) (edited)\n📷 Photo: Chensiyuan, edit by DXR / Wikimedia Commons (CC BY-SA 4.0) (edited)\n📷 Photo: CEphoto, Uwe Aranas / Wikimedia Commons (CC BY-SA 3.0) (edited)",
-    "thOption": "IVE's three-night Taipei run puts the city alongside the tour's biggest Asian stops. Would you brave all three nights, or just pick one?",
-    "link": "https://wanderatlasguides.com/posts/taipei-ive-world-tour-2026-show-what-i-am-taipei/"
+    "igCaption": "Centre court beside the runways — the Dubai Duty Free Tennis Championships bring WTA and ATP stars to a stadium so compact you can watch footwork from the back row. Pair it with a Creek morning and an Irish Village evening for the full Garhoud experience.\n\n#Dubai #UnitedArabEmirates #events #DubaiTennisChampionships #AlGarhoud\n📷 Photo: Royalty-Free Photos / Wikimedia Commons (CC BY 2.0) (edited)\n📷 Photo: Foursquare user content (Dubai Tennis Stadium) (edited)",
+    "thOption": "Day session for the relaxed practice-court vibe, or night session for the big-name finals under the lights — which would you pick at the Dubai Tennis Stadium?",
+    "link": "https://wanderatlasguides.com/posts/dubai-dubai-duty-free-tennis-championships/"
   },
   "social": {
-    "thDay": "2026-12-30",
-    "thId": "18120693173120432",
+    "thDay": "2026-12-31",
+    "thId": "18087013910557750",
     "igDay": "2026-12-30",
     "igId": "17964454935015259",
-    "thSlug": "taipei-ive-world-tour-2026-show-what-i-am-taipei",
+    "thSlug": "dubai-dubai-duty-free-tennis-championships",
     "igSlug": "taipei-ive-world-tour-2026-show-what-i-am-taipei",
     "history": [
       {
@@ -1602,7 +1603,17 @@
       {
         "day": "2026-12-24",
         "slug": "lorne-lorne-pier-to-pub-mountain-to-surf-running-events",
-        "thId": "18134806543873255"
+        "thId": "18134806543873255",
+        "insights": {
+          "at": "2026-12-31",
+          "th": {
+            "views": 16,
+            "likes": 0,
+            "replies": 0,
+            "reposts": 0,
+            "quotes": 0
+          }
+        }
       },
       {
         "day": "2026-12-25",
@@ -1636,6 +1647,11 @@
         "slug": "taipei-ive-world-tour-2026-show-what-i-am-taipei",
         "thId": "18120693173120432",
         "igId": "17964454935015259"
+      },
+      {
+        "day": "2026-12-31",
+        "slug": "dubai-dubai-duty-free-tennis-championships",
+        "thId": "18087013910557750"
       }
     ]
   }
