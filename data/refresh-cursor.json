@@ -583,7 +583,7 @@
     "khiva-itchan-kala.md": "2026-12-11",
     "khiva-juma-mosque.md": "2026-12-11",
     "khiva-kalta-minor-minaret.md": "2026-12-11",
-    "khiva-khiva-ichan-kala.md": "2026-09-07",
+    "khiva-khiva-ichan-kala.md": "2026-12-30",
     "khiva-kuhna-ark.md": "2026-12-11",
     "khiva-toshhovli-palace.md": "2026-12-11",
     "kobe-kobe-harborland.md": "2026-12-11",
@@ -2697,5 +2697,8 @@
     "valencia-central-market-of-valencia.md": "2026-12-27",
     "mumbai-flint.md": "2026-12-28"
   },
-  "moved": {}
+  "moved": {},
+  "gone": {
+    "khiva-khiva-ichan-kala.md": "2026-12-30"
+  }
 }

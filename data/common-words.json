@@ -1,7 +1,7 @@
 {
  "_comment": "Ordinary English words, measured from our own guides (mid-sentence lower case >= threshold). Rebuild with scripts/build-common-words.mjs — do not hand-edit.",
  "threshold": 4,
- "posts": 4972,
+ "posts": 4974,
  "words": [
   "aarti",
   "abalone",
@@ -7428,6 +7428,7 @@
   "noting",
   "notorious",
   "notoriously",
+  "nouveau",
   "nova",
   "novel",
   "novelists",
