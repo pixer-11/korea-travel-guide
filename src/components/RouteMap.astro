@@ -33,7 +33,8 @@ const bar = show ? scaleBar(frame) : null;
 const barText = bar ? (bar.km < 1 ? `${bar.km * 1000}${lang === 'zh' ? '米' : ' m'}` : `${bar.km}${lang === 'zh' ? '公里' : ' km'}`) : '';
 const pct = (v: number, of: number) => `${((v / of) * 100).toFixed(2)}%`;
 const curves = at.slice(1).map((b, i) => legCurve(at[i], b));
-const spots: ({ x: number; y: number } | null)[] = labelSpots(curves.map((c, i) => (stops[i].walkToNext && !stops[i].walkToNext.transit ? c : null)), at);
+const minText = curves.map((_, i) => TXT.min.replace('{n}', String(stops[i].walkToNext?.minutes)));
+const spots: ({ x: number; y: number } | null)[] = labelSpots(curves.map((c, i) => (stops[i].walkToNext && !stops[i].walkToNext.transit ? c : null)), at, minText);
 ---
 
 {show && (
@@ -53,7 +54,7 @@ const spots: ({ x: number; y: number } | null)[] = labelSpots(curves.map((c, i) 
         })}
       </svg>
       <div aria-hidden="true">
-        {curves.map((_, i) => { const leg = stops[i].walkToNext; const p = spots[i]; return p && <span class="rm-min" data-min-of={i} style={`left:${pct(p.x, 1000)};top:${pct(p.y, ROUTE_H)};--i:${i}`}>{TXT.min.replace('{n}', String(leg.minutes))}</span>; })}
+        {curves.map((_, i) => { const p = spots[i]; return p && <span class="rm-min" data-min-of={i} style={`left:${pct(p.x, 1000)};top:${pct(p.y, ROUTE_H)};--i:${i}`}>{minText[i]}</span>; })}
         {at.map((p, i) => <a class="rm-pin" data-pin={i} href={`#day-${day}-stop-${i + 1}`} tabindex="-1" style={`left:${pct(p.x, 1000)};top:${pct(p.y, ROUTE_H)};--i:${i}`}>{i + 1}</a>)}
       </div>
       {bar && <span class="rm-bar" style={`width:${bar.pct.toFixed(1)}%`} aria-hidden="true">{barText}</span>}

@@ -6,7 +6,19 @@ import { longWeekends, homeGroup, bandString, diverseNewest, roundRobinByCountry
 import { HOME_STRINGS, homeT } from '../i18n/home-strings.ts';
 
 const facts = JSON.parse(readFileSync(new URL('../../data/country-facts.json', import.meta.url), 'utf8'));
-const KR = (facts.countries ?? facts)['South Korea'].holidays;
+// The Korean rows of that file as they stood in December 2026. Written out here:
+// the file itself drops a year every January, and these dates with it.
+const KR = [
+  ['2026-10-03', 'National Foundation Day', '개천절'],
+  ['2026-10-05', 'Alternative holiday for National Foundation Day', '개천절 대체 휴일'],
+  ['2026-10-09', 'Hangul Day', '한글날'],
+  ['2026-12-25', 'Christmas Day', '기독탄신일'],
+  ['2027-01-01', "New Year's Day", '신정연휴'],
+  ['2027-02-06', 'The day preceding Korean New Year', '설날 전날'],
+  ['2027-02-07', 'Korean New Year', '설날'],
+  ['2027-02-08', 'The second day of Korean New Year', '설날 다음날'],
+  ['2027-02-09', 'Alternative holiday for Korean New Year', '설날 대체 휴일'],
+].map(([date, name, localName]) => ({ date, name, localName }));
 
 test('Korean long weekends from 2026-10-04 match the calendar', () => {
   const w = longWeekends(KR, { fromISO: '2026-10-04', limit: 10 });

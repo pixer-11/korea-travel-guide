@@ -99,7 +99,7 @@ export async function searchPlaces(query, { max = 5, fields = 'full' } = {}) {
 // Re-fetch a single place by its stored id — used by the freshness job to
 // detect rating changes and closures without re-running a text search.
 // `fields` names one of DETAILS_FIELDS; a field that is not in it comes back undefined.
-export async function getPlaceById(placeId, { throwOnQuota = false, throwOnError = false, languageCode, fields = 'full' } = {}) {
+export async function getPlaceById(placeId, { throwOnQuota = false, throwOnError = false, reportGone = false, languageCode, fields = 'full' } = {}) {
   if (!DETAILS_FIELDS[fields]) throw new Error(`unknown Details fields "${fields}"`);
   if (!KEY || !placeId) return null;
   // languageCode forces the response language — pass 'en' to get an English
@@ -116,6 +116,8 @@ export async function getPlaceById(placeId, { throwOnQuota = false, throwOnError
   // Let callers that backfill in bulk stop cleanly on quota; default stays lenient
   // (returns null) so the freshness job is unaffected.
   if (res.status === 429 && throwOnQuota) throw new Error(`Places details 429: ${await res.text()}`);
+  // Google answered, and it has no place under this id any more (lib/relisted-place.mjs).
+  if (res.status === 404 && reportGone) return { gone: true };
   if (!res.ok) {
     if (throwOnError) throw new Error(`Places details ${res.status}: ${(await res.text()).slice(0, 200)}`);
     return null;

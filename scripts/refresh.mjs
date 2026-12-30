@@ -22,7 +22,8 @@
 //      (refreshQueue in lib/refresh-order.mjs); `hoursTried` is the day a venue
 //      answered without a whole week. Its `moved` map holds the table a guide was
 //      written from until fix-hours-claims.mjs has read the text against the new
-//      one (noteMoved in lib/hours-recheck.mjs).
+//      one (noteMoved in lib/hours-recheck.mjs). `gone` is the day Google was found
+//      to have dropped a post's place id with no listing to take its place.
 //    • A 429 stops the run immediately (throwOnQuota) instead of burning
 //      the rest of the list on doomed calls; so do three requests in a row
 //      that never reached Google.
@@ -40,6 +41,7 @@ import { hoursAreOurs, addressIsOurs } from './lib/hours-owner.mjs';
 import { noteArrived, noteMoved, readableWeek, recheckHours } from './lib/hours-recheck.mjs';
 import { holidayWeekdays } from './lib/holiday-week.mjs';
 import { lastLooked, refreshQueue } from './lib/refresh-order.mjs';
+import { relisted } from './lib/relisted-place.mjs';
 import './lib/env.mjs';
 import { readFile, writeFile, readdir } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
@@ -69,7 +71,7 @@ const LIMIT = Number(process.env.REFRESH_LIMIT) > 0 ? Number(process.env.REFRESH
 // Closure detection is the only path that unpublishes a venue that has shut
 // down, so it was effectively off. It now draws a reserved share of the daily
 // budget (plus whatever earlier jobs left unspent) instead of racing for scraps.
-const { claim: claimPlaces, record: recordPlaces, describe: describePlaces } = await import('./lib/places-budget.mjs');
+const { claim: claimPlaces, record: recordPlaces, describe: describePlaces, claimSearch, recordSearch } = await import('./lib/places-budget.mjs');
 const placesBudget = await claimPlaces('refresh');
 const EFFECTIVE_LIMIT = Math.min(LIMIT, placesBudget.allowance);
 console.log(describePlaces('refresh', placesBudget));
@@ -94,7 +96,7 @@ async function main() {
     if (process.env.GITHUB_ACTIONS) process.exitCode = 1; // the scheduled run without its key is a failure
     return;
   }
-  const { getPlaceById } = await import('./lib/places.mjs');
+  const { getPlaceById, searchPlaces } = await import('./lib/places.mjs');
   if (SLUG_TARGETS.size) console.log(`🎯 targeted run — ${[...SLUG_TARGETS].join(", ")}`);
   const cursor = await loadCursor();
 
@@ -102,9 +104,11 @@ async function main() {
   // re-check, or the publication date where there has been none — the clock
   // the STALE-RECHECK alarm reads. See lib/refresh-order.mjs.
   const candidates = [];
+  const ownerOf = new Map(); // place id → the post that has it, whatever this run is aimed at
   for (const file of files) {
     const full = join(POSTS_DIR, file);
     const parsed = matter(await readFile(full, 'utf8'));
+    if (parsed.data.place?.id) ownerOf.set(parsed.data.place.id, file);
     if (!isTargeted(file, SLUG_TARGETS)) continue;
     const { place, pubDate, category, draft } = parsed.data;
     if (place?.id) {
@@ -117,6 +121,23 @@ async function main() {
   cursor.hours ??= {};
   cursor.hoursTried ??= {};
   cursor.moved ??= {};
+  cursor.gone ??= {};
+  if (!SLUG_TARGETS.size) for (const f of Object.keys(cursor.gone)) if (!candidates.some((c) => c.file === f)) delete cursor.gone[f];
+  const searches = await claimSearch('other');
+  let searched = 0;
+  // The listing a dropped place id belongs to today, or null (lib/relisted-place.mjs).
+  const findAgain = async (file, { place, region, country }) => {
+    if (searched >= searches.allowance) return null;
+    searched++;
+    let found;
+    try { found = await searchPlaces([place.name, region, country].filter(Boolean).join(', '), { max: 5, fields: 'lookup' }); }
+    catch (e) { console.log(`  ⏭️   ${file} — search failed (${e.message.slice(0, 80)})`); return null; }
+    const hit = relisted(place, found, region);
+    const twin = hit && ownerOf.get(hit.id);
+    if (twin) console.log(`  👯  ${file} — Google's listing for it is the one ${twin} has`);
+    else if (!hit) console.log(`  👻  ${file} — nothing of that name on the spot; the search showed: ${found.map((f) => f.name).join(' | ') || 'nothing'}`);
+    return twin ? null : hit;
+  };
   const queue = refreshQueue(candidates, cursor, EFFECTIVE_LIMIT, today);
 
   let updated = 0, unpublished = 0, checked = 0, read = 0, withHours = 0, quotaStop = false, unanswered = 0;
@@ -130,7 +151,7 @@ async function main() {
     let fresh;
     try {
       // English weekday names, or no hours reader on the site understands them.
-      fresh = await getPlaceById(place.id, { throwOnQuota: true, languageCode: 'en', fields: 'recheck' });
+      fresh = await getPlaceById(place.id, { throwOnQuota: true, reportGone: true, languageCode: 'en', fields: 'recheck' });
     } catch (e) {
       // Quota is a run-level condition, not a per-post one: every further call
       // would fail the same way, so stop and let next week resume from the
@@ -149,11 +170,21 @@ async function main() {
     if (!fresh) { console.log(`  ⏭️   ${file} — could not fetch (left untouched, will retry next run)`); continue; }
     read++;
     cursor.checked[file] = today;
+    let changed = false;
+    if (fresh.gone) {
+      fresh = await findAgain(file, parsed.data);
+      if (!fresh) { cursor.gone[file] ??= today; continue; }
+      console.log(`  🔁  new place id: ${file} — "${place.name}" is listed as "${fresh.name}"`);
+      place.id = fresh.id;
+      ownerOf.set(fresh.id, file);
+      if (fresh.googleMapsUrl) place.googleMapsUrl = fresh.googleMapsUrl;
+      changed = true;
+    }
+    delete cursor.gone[file];
     const hoursReadOn = cursor.hours[file] ?? lastLooked({ file, pubDate }, {});
     const wholeWeek = readableWeek(fresh.openingHours);
     if (wholeWeek) withHours++;
 
-    let changed = false;
     for (const key of ['rating', 'userRatingsTotal', 'priceLevel', 'address', 'businessStatus']) {
       if (key === 'address' && addressIsOurs(place)) continue;
       if (fresh[key] !== undefined && fresh[key] !== place[key]) { place[key] = fresh[key]; changed = true; }
@@ -217,6 +248,7 @@ async function main() {
     // Tell the ledger what was actually spent, so tomorrow's chain divides the
     // budget from a real number rather than an assumption.
     await recordPlaces('refresh', checked);
+    await recordSearch('other', searched);
   }
 
   console.log(`\nHOURS_RECHECK read=${read} with_hours=${withHours} ${Object.entries(hoursSeen).map(([k, n]) => `${k.replace(/ /g, '_')}=${n}`).join(' ')}`);

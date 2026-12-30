@@ -402,10 +402,11 @@ const jsonLd = {
     .wtg .wtg-table table { table-layout: fixed; }
     .wtg .wtg-table th, .wtg .wtg-table td { padding-inline: .15rem; }
     .wtg-table th:first-child { width: 4.4em; }
-    .wtg-table th:nth-child(3) { width: 6.9em; }
+    .wtg-table th:nth-child(3) { width: 5.9em; }
     .wtg-table th:nth-child(2) { overflow-wrap: anywhere; }
     .wtg-table th:nth-child(3) { text-align: right; }
-    .yr-t { grid-template-columns: 2.1em minmax(0, 1fr) 2em; gap: .35rem; }
+    /* Ulaanbaatar's January is "-26°" to "-15°", and the longest figures set the width. */
+    .yr-t { grid-template-columns: 2.5em minmax(0, 1fr) 2.45em; gap: .35rem; font-variant-numeric: proportional-nums; }
     .yr-r { grid-template-columns: minmax(0, 1fr); gap: 2px; }
     .yr-r i { order: -1; }
     .yr-rain { width: 4.4em; margin-left: auto; }

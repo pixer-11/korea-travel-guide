@@ -201,6 +201,7 @@ h1, h2, h3, h4 {
   line-height: 1.08;
   letter-spacing: -0.018em;
   font-optical-sizing: auto;
+  overflow-wrap: break-word; /* "Ratchawaramahawihan" ran 69px off a 360px phone, and so did ten more titles (2026-12-30) */
 }
 /* A headline that wraps splits evenly: "699 places. / Where first?", never one word left alone (2026-12-24). */
 h1, h2 { text-wrap: balance; }
@@ -700,7 +701,7 @@ main { flex: 1; width: 100%; }
    BaseLayout tags every portrait <img> data-portrait on load; heroes with a
    stored focal point carry an inline object-position that wins over this. */
 img[data-portrait] { object-position: 50% 20%; }
-.article-hero figcaption { padding: 0.6rem 1rem; font-size: 0.8125rem; color: var(--muted); background: var(--surface-2); }
+.article-hero figcaption { padding: 0.6rem 1rem; font-size: 0.8125rem; color: var(--muted); background: var(--surface-2); overflow-wrap: break-word; } /* a credit can be one long file name */
 
 /* Image lightbox: article photos open enlarged in a native <dialog>. */
 .article-hero img, .gallery img { cursor: zoom-in; }

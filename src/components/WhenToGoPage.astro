@@ -421,6 +421,10 @@ const onThisMonth: { name: string; region: string; href: string; at: number; whe
   .wtg-cities thead th { font-size: 0.8125rem; font-weight: 600; color: var(--muted); vertical-align: bottom; }
   .wtg-cities a { color: var(--ink); text-decoration: none; font-weight: 700; margin-right: 0.7rem; }
   .wtg-cities a:hover { text-decoration: underline; }
+  /* ナコーンラーチャシーマー is one word to the browser, and on a 360px phone it pushed the
+     wet days out of the card. A name longer than seven characters may break. */
+  .wtg-cities tbody th { min-width: 7em; }
+  .wtg-cities tbody th a { overflow-wrap: anywhere; line-break: strict; text-wrap: balance; }
   /* A phone keeps the wet days and drops the millimetres. */
   @media (max-width: 40rem) { .wtg-cities .cm-mm { display: none; } }
   @media (max-width: 30rem) { .wtg-cities th:not(:first-child), .wtg-cities td { padding-left: 0.5rem; } .wtg-cities td { font-size: 0.9375rem; } }

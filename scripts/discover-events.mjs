@@ -244,7 +244,7 @@ const eventRules = (count, extraField = '') => (
 
 const discoverHotspots = (country) =>
   searchJson(
-    `Search the web for newly-opened or currently TRENDING, buzzworthy restaurants, cafés, bars, or hotspots across ${country}'s major cities in 2026 — places travelers and locals are talking about right now. ` +
+    `Search the web for newly-opened or currently TRENDING, buzzworthy restaurants, cafés, bars, or hotspots across ${country}'s major cities as of ${new Date().toLocaleString('en-US', { month: 'long', year: 'numeric' })} — places travelers and locals are talking about right now. ` +
     `Only REAL, currently-open venues (not permanently closed). ` +
     `Respond with ONLY a JSON array (no prose, no code fence) of up to 4 items: ` +
     `[{"name":"...","city":"...",${PLACE_FIELDS}"category":"restaurant","summary":"1-2 factual sentences: what it is, where, why it's notable"}] ` +

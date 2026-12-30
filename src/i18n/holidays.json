@@ -365,6 +365,12 @@
     "es": "Año Nuevo",
     "zh": "元旦"
   },
+  "Canada|New Year's Day (observed)": {
+    "ko": "신정 대체 휴일",
+    "ja": "元日（振替）",
+    "es": "Año Nuevo (observado)",
+    "zh": "元旦（顺延）"
+  },
   "Canada|Thanksgiving Day": {
     "ko": "추수감사절",
     "ja": "感謝祭",
@@ -437,6 +443,12 @@
     "zh": "端午节",
     "es": "Fiesta del Bote del Dragón"
   },
+  "China|Dragon Boat Festival (observed)": {
+    "ko": "단오절 대체 휴일",
+    "ja": "端午節（振替）",
+    "es": "Fiesta del Bote del Dragón (observada)",
+    "zh": "端午节（顺延）"
+  },
   "China|Labor Day": {
     "ko": "노동절",
     "ja": "労働節",
@@ -479,6 +491,12 @@
     "zh": "元旦",
     "es": "Año Nuevo"
   },
+  "China|New Year's Day (observed)": {
+    "ko": "신정 대체 휴일",
+    "ja": "元旦（振替）",
+    "es": "Año Nuevo (observado)",
+    "zh": "元旦（顺延）"
+  },
   "China|Tomb-Sweeping Day": {
     "ko": "청명절",
     "ja": "清明節",
@@ -490,6 +508,12 @@
     "ja": "清明節（振替）",
     "es": "Festival Qingming (observado)",
     "zh": "清明节（顺延）"
+  },
+  "Egypt|Armed Forces Day": {
+    "ko": "국군의 날",
+    "ja": "軍隊記念日",
+    "es": "Día de las Fuerzas Armadas",
+    "zh": "军队节"
   },
   "Egypt|Armed Forces Day (observed)": {
     "ko": "국군의 날",
@@ -527,6 +551,12 @@
     "es": "Eid al-Fitr",
     "zh": "开斋节"
   },
+  "Egypt|Islamic New Year (estimated)": {
+    "ko": "이슬람력 신년",
+    "ja": "イスラム暦新年",
+    "es": "Año Nuevo islámico",
+    "zh": "伊斯兰新年"
+  },
   "Egypt|Islamic New Year (observed, estimated)": {
     "ko": "이슬람력 신년",
     "ja": "イスラム暦新年",
@@ -545,6 +575,18 @@
     "es": "Día de la Revolución del 23 de Julio",
     "zh": "7月23日革命日"
   },
+  "Egypt|July 23 Revolution Day (observed)": {
+    "ko": "7월 23일 혁명 기념일 대체공휴일",
+    "ja": "7月23日革命記念日(振替休日)",
+    "es": "Día de la Revolución del 23 de Julio (trasladado)",
+    "zh": "7月23日革命日(顺延)"
+  },
+  "Egypt|June 30 Revolution Day": {
+    "ko": "6월 30일 혁명 기념일",
+    "ja": "6月30日革命記念日",
+    "es": "Día de la Revolución del 30 de Junio",
+    "zh": "6月30日革命日"
+  },
   "Egypt|June 30 Revolution Day (observed)": {
     "ko": "6월 30일 혁명 기념일",
     "ja": "6月30日革命記念日",
@@ -556,6 +598,12 @@
     "ja": "メーデー",
     "es": "Día del Trabajo",
     "zh": "劳动节"
+  },
+  "Egypt|Labor Day (observed)": {
+    "ko": "노동절 대체공휴일",
+    "ja": "メーデー(振替休日)",
+    "es": "Día del Trabajo (trasladado)",
+    "zh": "劳动节(顺延)"
   },
   "Egypt|Prophet's Birthday (estimated)": {
     "ko": "이슬람 예언자 탄신일",
@@ -977,6 +1025,12 @@
     "es": "Día siguiente al Festival de Chong Yang",
     "zh": "重阳节翌日"
   },
+  "Hong Kong|The day following Dragon Boat Festival": {
+    "ko": "단오절 다음 날",
+    "ja": "端午節の翌日",
+    "es": "Día siguiente al Festival del Barco del Dragón",
+    "zh": "端午节翌日"
+  },
   "Hong Kong|The day following Easter Monday": {
     "ko": "부활절 월요일 다음 날",
     "ja": "イースターマンデーの翌日",
@@ -988,6 +1042,12 @@
     "ja": "聖金曜日の翌日",
     "es": "Día siguiente al Viernes Santo",
     "zh": "耶稣受难节翌日"
+  },
+  "Hong Kong|The day following National Day": {
+    "ko": "중국 국경절 다음 날",
+    "ja": "国慶節の翌日",
+    "es": "Día siguiente al Día Nacional de China",
+    "zh": "国庆日翌日"
   },
   "Hong Kong|The day following Tomb-Sweeping Day": {
     "ko": "청명절 다음 날",
@@ -1571,7 +1631,19 @@
     "es": "Año Nuevo islámico",
     "zh": "伊斯兰新年"
   },
+  "Indonesia|Islamic New Year (estimated)": {
+    "ko": "이슬람력 신년",
+    "ja": "イスラム暦新年",
+    "es": "Año Nuevo islámico",
+    "zh": "伊斯兰新年"
+  },
   "Indonesia|Isra' and Mi'raj": {
+    "ko": "이스라 미라지",
+    "ja": "イスラーとミラージュ",
+    "es": "Isra y Mi'raj",
+    "zh": "登霄夜"
+  },
+  "Indonesia|Isra' and Mi'raj (estimated)": {
     "ko": "이스라 미라지",
     "ja": "イスラーとミラージュ",
     "es": "Isra y Mi'raj",
@@ -1584,6 +1656,12 @@
     "es": "Día del Trabajo"
   },
   "Indonesia|Lunar New Year": {
+    "ko": "음력설",
+    "ja": "旧正月",
+    "es": "Año Nuevo Chino",
+    "zh": "农历新年"
+  },
+  "Indonesia|Lunar New Year (estimated)": {
     "ko": "음력설",
     "ja": "旧正月",
     "es": "Año Nuevo Chino",
@@ -1607,7 +1685,19 @@
     "es": "Mawlid",
     "zh": "先知穆罕默德诞辰"
   },
+  "Indonesia|Prophet's Birthday (estimated)": {
+    "ko": "무함마드 탄신일",
+    "ja": "預言者生誕祭（マウリド）",
+    "es": "Mawlid",
+    "zh": "先知穆罕默德诞辰"
+  },
   "Indonesia|Vesak Day": {
+    "ko": "베삭절",
+    "ja": "ウェーサク祭",
+    "es": "Vesak",
+    "zh": "卫塞节"
+  },
+  "Indonesia|Vesak Day (estimated)": {
     "ko": "베삭절",
     "ja": "ウェーサク祭",
     "es": "Vesak",
@@ -1877,6 +1967,12 @@
     "es": "Día del Defensor de la Patria",
     "zh": "祖国保卫者日"
   },
+  "Kazakhstan|Defender of the Fatherland Day (observed)": {
+    "ko": "조국 수호자의 날 대체 공휴일",
+    "ja": "祖国防衛の日(振替休日)",
+    "es": "Día del Defensor de la Patria (trasladado)",
+    "zh": "祖国保卫者日(顺延假期)"
+  },
   "Kazakhstan|Eid al-Adha (estimated)": {
     "ko": "이드 알아드하(잠정)",
     "ja": "イード・アル=アドハー（暫定）",
@@ -1888,6 +1984,12 @@
     "ja": "独立記念日",
     "es": "Día de la Independencia",
     "zh": "独立日"
+  },
+  "Kazakhstan|Independence Day (observed)": {
+    "ko": "독립기념일 대체 공휴일",
+    "ja": "独立記念日(振替休日)",
+    "es": "Día de la Independencia (trasladado)",
+    "zh": "独立日(顺延假期)"
   },
   "Kazakhstan|International Women's Day": {
     "ko": "세계 여성의 날",
@@ -2129,11 +2231,23 @@
     "es": "Segundo día del Año Nuevo chino",
     "zh": "农历新年初二"
   },
+  "Malaysia|Chinese New Year (Second Day) (estimated)": {
+    "ko": "설날 둘째 날",
+    "ja": "旧正月(2日目)",
+    "es": "Segundo día del Año Nuevo chino",
+    "zh": "农历新年初二"
+  },
   "Malaysia|Chinese New Year (Second Day) (observed)": {
     "ko": "춘절 둘째 날",
     "ja": "旧正月(2日目)",
     "es": "Año Nuevo Chino (segundo día)",
     "zh": "农历新年初二"
+  },
+  "Malaysia|Chinese New Year (estimated)": {
+    "ko": "설날",
+    "ja": "旧正月",
+    "es": "Año Nuevo chino",
+    "zh": "农历新年"
   },
   "Malaysia|Christmas Day": {
     "ko": "크리스마스",
@@ -2142,6 +2256,12 @@
     "zh": "圣诞节"
   },
   "Malaysia|Eid al-Adha": {
+    "ko": "이드 알아드하",
+    "ja": "イド・アル=アドハー",
+    "es": "Eid al-Adha",
+    "zh": "哈芝节"
+  },
+  "Malaysia|Eid al-Adha (estimated)": {
     "ko": "이드 알아드하",
     "ja": "イド・アル=アドハー",
     "es": "Eid al-Adha",
@@ -2159,6 +2279,12 @@
     "es": "Segundo día del Eid al-Fitr",
     "zh": "开斋节第二天"
   },
+  "Malaysia|Eid al-Fitr (Second Day) (estimated)": {
+    "ko": "이드 알피트르 둘째 날",
+    "ja": "イード・アル=フィトル(2日目)",
+    "es": "Segundo día del Eid al-Fitr",
+    "zh": "开斋节第二天"
+  },
   "Malaysia|Eid al-Fitr (Second Day) (observed)": {
     "ko": "이드 알피트르 둘째 날",
     "ja": "イド・アル=フィトル(2日目)",
@@ -2170,6 +2296,18 @@
     "ja": "イード・アル=フィトル",
     "es": "Eid al-Fitr",
     "zh": "开斋节"
+  },
+  "Malaysia|Eid al-Fitr (estimated)": {
+    "ko": "이드 알피트르",
+    "ja": "イード・アル=フィトル",
+    "es": "Eid al-Fitr",
+    "zh": "开斋节"
+  },
+  "Malaysia|Eid al-Fitr (observed, estimated)": {
+    "ko": "이드 알피트르 대체공휴일",
+    "ja": "イード・アル=フィトル(振替休日)",
+    "es": "Eid al-Fitr (trasladado)",
+    "zh": "开斋节(补假)"
   },
   "Malaysia|Hari Ahad Easter": {
     "ko": "부활절",
@@ -2333,6 +2471,12 @@
     "es": "Año Nuevo Islámico",
     "zh": "伊斯兰新年"
   },
+  "Malaysia|Islamic New Year (estimated)": {
+    "ko": "이슬람 신년",
+    "ja": "イスラム暦新年",
+    "es": "Año Nuevo Islámico",
+    "zh": "伊斯兰新年"
+  },
   "Malaysia|Israk & Mikraj (cuti serantau)": {
     "ko": "이스라 미라지",
     "ja": "イスラーとミラージュ",
@@ -2423,6 +2567,12 @@
     "es": "Mawlid",
     "zh": "圣纪节"
   },
+  "Malaysia|Prophet Muhammad's Birthday (estimated)": {
+    "ko": "마울리드",
+    "ja": "預言者生誕祭（マウリド）",
+    "es": "Mawlid",
+    "zh": "圣纪节"
+  },
   "Malaysia|Prophet Muhammad's Birthday (observed)": {
     "es": "Mawlid",
     "zh": "先知穆罕默德诞辰",
@@ -2448,6 +2598,12 @@
     "es": "Año Nuevo Chino (segundo día)"
   },
   "Malaysia|Vesak Day": {
+    "ko": "부처님 오신 날",
+    "ja": "ウェーサク祭",
+    "es": "Vesak",
+    "zh": "卫塞节"
+  },
+  "Malaysia|Vesak Day (estimated)": {
     "ko": "부처님 오신 날",
     "ja": "ウェーサク祭",
     "es": "Vesak",
@@ -2638,6 +2794,12 @@
     "ja": "元日",
     "es": "Año Nuevo",
     "zh": "元旦"
+  },
+  "New Zealand|New Year's Day (observed)": {
+    "ko": "신정 대체 공휴일",
+    "ja": "元日(振替休日)",
+    "es": "Año Nuevo (trasladado)",
+    "zh": "元旦(顺延假期)"
   },
   "New Zealand|Waitangi Day": {
     "ko": "와이탕이 데이",
@@ -2921,6 +3083,12 @@
     "es": "Año Nuevo Chino",
     "zh": "农历新年"
   },
+  "Singapore|Chinese New Year (estimated)": {
+    "ko": "구정",
+    "ja": "旧正月",
+    "es": "Año Nuevo Chino",
+    "zh": "农历新年"
+  },
   "Singapore|Chinese New Year (observed)": {
     "ko": "설날",
     "ja": "旧正月",
@@ -2957,11 +3125,29 @@
     "es": "Eid al-Adha",
     "zh": "宰牲节"
   },
+  "Singapore|Eid al-Adha (estimated)": {
+    "ko": "하리 라야 하지",
+    "ja": "ハリラヤ・ハジ",
+    "es": "Eid al-Adha",
+    "zh": "宰牲节"
+  },
   "Singapore|Eid al-Fitr": {
     "ko": "하리 라야 푸아사",
     "ja": "ハリラヤ・プアサ",
     "es": "Eid al-Fitr",
     "zh": "开斋节"
+  },
+  "Singapore|Eid al-Fitr (estimated)": {
+    "ko": "하리 라야 푸아사",
+    "ja": "ハリラヤ・プアサ",
+    "es": "Eid al-Fitr",
+    "zh": "开斋节"
+  },
+  "Singapore|Eid al-Fitr (observed, estimated)": {
+    "ko": "하리 라야 푸아사 대체공휴일",
+    "ja": "ハリラヤ・プアサ(振替休日)",
+    "es": "Eid al-Fitr (trasladado)",
+    "zh": "开斋节(补假)"
   },
   "Singapore|Good Friday": {
     "ko": "성금요일",
@@ -3017,6 +3203,12 @@
     "es": "Vesak",
     "zh": "卫塞节"
   },
+  "Singapore|Vesak Day (estimated)": {
+    "ko": "베삭 데이",
+    "ja": "ウェサック祭",
+    "es": "Vesak",
+    "zh": "卫塞节"
+  },
   "Singapore|Vesak Day (observed)": {
     "ko": "부처님 오신 날",
     "ja": "ウェサック・デー",
@@ -3034,6 +3226,12 @@
     "ja": "クリスマスの代替公休日",
     "es": "Feriado alternativo de Navidad",
     "zh": "圣诞节替代假日"
+  },
+  "South Korea|Alternative holiday for Chuseok": {
+    "ko": "추석 대체공휴일",
+    "ja": "秋夕の代替休日",
+    "es": "Día festivo sustitutivo de Chuseok",
+    "zh": "中秋节替代假日"
   },
   "South Korea|Alternative holiday for Constitution Day": {
     "ko": "제헌절 대체공휴일",
@@ -3160,6 +3358,12 @@
     "ja": "顕忠日（戦没者追悼の日）",
     "zh": "显忠日",
     "es": "Día de los Caídos"
+  },
+  "South Korea|National Assembly Election Day": {
+    "ko": "국회의원 선거일",
+    "ja": "国会議員選挙日",
+    "es": "Día de las Elecciones a la Asamblea Nacional",
+    "zh": "国会议员选举日"
   },
   "South Korea|National Foundation Day": {
     "ko": "개천절",
@@ -3406,6 +3610,12 @@
     "ja": "端午節",
     "es": "Festival del Bote del Dragón",
     "zh": "端午节"
+  },
+  "Taiwan|Dragon Boat Festival (observed)": {
+    "ko": "단오절 대체공휴일",
+    "ja": "端午節（振替休日）",
+    "es": "Festival del Bote del Dragón (observado)",
+    "zh": "端午节补假"
   },
   "Taiwan|Dōngzhì Festival": {
     "ko": "동지",
@@ -3665,6 +3875,12 @@
     "es": "Día de la Constitución",
     "zh": "宪法纪念日"
   },
+  "Thailand|Constitution Day (in lieu)": {
+    "ko": "제헌절 대체공휴일",
+    "ja": "憲法記念日(振替休日)",
+    "es": "Día de la Constitución (día sustituto)",
+    "zh": "宪法纪念日(补假)"
+  },
   "Thailand|Coronation Day": {
     "ko": "국왕 대관식 기념일",
     "ja": "戴冠記念日",
@@ -3725,11 +3941,23 @@
     "es": "Cumpleaños de la Reina Madre Sirikit",
     "zh": "诗丽吉王太后诞辰"
   },
+  "Thailand|HM Queen Sirikit The Queen Mother's Birthday (in lieu)": {
+    "ko": "시리낏 왕대비 탄신일 대체공휴일",
+    "ja": "シリキット王太后陛下誕生日(振替休日)",
+    "es": "Cumpleaños de la Reina Madre Sirikit (día sustituto)",
+    "zh": "诗丽吉王太后诞辰(补假)"
+  },
   "Thailand|HM Queen Suthida's Birthday": {
     "ko": "수티다 왕비 탄신일",
     "ja": "スティダー王妃誕生日",
     "es": "Cumpleaños de la Reina Suthida",
     "zh": "苏提达王后诞辰"
+  },
+  "Thailand|HM Queen Suthida's Birthday (in lieu)": {
+    "ko": "수티다 왕비 탄신일 대체공휴일",
+    "ja": "スティダー王妃誕生日(振替休日)",
+    "es": "Cumpleaños de la Reina Suthida (día sustituto)",
+    "zh": "苏提达王后诞辰(补假)"
   },
   "Thailand|King Bhumibol's Birthday": {
     "ko": "라마 9세 국왕 탄신일",
@@ -3821,6 +4049,12 @@
     "es": "Día de la Madre",
     "zh": "泰国母亲节"
   },
+  "Thailand|National Mother's Day (in lieu)": {
+    "ko": "어머니의 날 대체공휴일",
+    "ja": "母の日(振替休日)",
+    "es": "Día de la Madre (día sustituto)",
+    "zh": "泰国母亲节(补假)"
+  },
   "Thailand|New Year Special Holiday": {
     "ko": "신정 연휴",
     "ja": "正月特別休暇",
@@ -3832,6 +4066,12 @@
     "ja": "元日",
     "es": "Año Nuevo",
     "zh": "元旦"
+  },
+  "Thailand|New Year's Day (in lieu)": {
+    "ko": "신정 대체공휴일",
+    "ja": "元日(振替休日)",
+    "es": "Año Nuevo (día sustituto)",
+    "zh": "元旦(补假)"
   },
   "Thailand|New Year's Eve": {
     "ko": "새해 전야",
@@ -3868,6 +4108,12 @@
     "ja": "ソンクラーン",
     "es": "Songkran",
     "zh": "宋干节"
+  },
+  "Thailand|Songkran Festival (in lieu)": {
+    "ko": "송끄란 대체공휴일",
+    "ja": "ソンクラーン(振替休日)",
+    "es": "Songkran (día sustituto)",
+    "zh": "宋干节(补假)"
   },
   "Thailand|Songkran Holiday": {
     "ko": "송크란 연휴",
@@ -4313,6 +4559,12 @@
     "es": "Año Nuevo",
     "zh": "元旦"
   },
+  "United Kingdom|New Year's Day (observed)": {
+    "ko": "새해 첫날 대체 공휴일",
+    "ja": "元日(振替休日)",
+    "es": "Año Nuevo (trasladado)",
+    "zh": "元旦(顺延假期)"
+  },
   "United Kingdom|Spring Bank Holiday": {
     "ko": "스프링 뱅크 홀리데이",
     "ja": "スプリング・バンク・ホリデー",
@@ -4421,6 +4673,12 @@
     "es": "Día de los Veteranos",
     "zh": "退伍军人节"
   },
+  "United States|Veterans Day (observed)": {
+    "ko": "재향군인의 날 (대체공휴일)",
+    "ja": "退役軍人の日(振替休日)",
+    "es": "Día de los Veteranos (trasladado)",
+    "zh": "退伍军人节（补假）"
+  },
   "United States|Washington's Birthday": {
     "ko": "워싱턴 탄생일",
     "ja": "ワシントン誕生日",
@@ -4475,6 +4733,12 @@
     "es": "Eid al-Fitr (estimado)",
     "zh": "开斋节(预计)"
   },
+  "Uzbekistan|Eid al-Fitr (observed, estimated)": {
+    "ko": "라마단 종료제 (대체휴일)",
+    "ja": "イード・アル=フィトル(振替休日)",
+    "es": "Eid al-Fitr (día no laborable trasladado)",
+    "zh": "开斋节(顺延,预计)"
+  },
   "Uzbekistan|Independence Day": {
     "ko": "독립기념일",
     "ja": "独立記念日",
@@ -4486,6 +4750,12 @@
     "ja": "元日",
     "es": "Año Nuevo",
     "zh": "元旦"
+  },
+  "Uzbekistan|New Year's Day (observed)": {
+    "ko": "신정 대체공휴일",
+    "ja": "元日(振替休日)",
+    "es": "Año Nuevo (observado)",
+    "zh": "元旦(顺延)"
   },
   "Uzbekistan|Nowruz": {
     "ko": "나브루즈",
@@ -4504,6 +4774,12 @@
     "ja": "教師の日",
     "es": "Día de los Maestros y Educadores",
     "zh": "教师节"
+  },
+  "Uzbekistan|Teachers and Instructors Day (observed)": {
+    "ko": "교사의 날 대체공휴일",
+    "ja": "教師の日(振替休日)",
+    "es": "Día de los Maestros y Educadores (observado)",
+    "zh": "教师节(顺延)"
   },
   "Uzbekistan|Women's Day": {
     "ko": "여성의 날",
@@ -4565,6 +4841,12 @@
     "es": "Día de la Reunificación",
     "zh": "解放统一日"
   },
+  "Vietnam|Liberation Day/Reunification Day (observed)": {
+    "ko": "해방기념일 대체공휴일",
+    "ja": "解放記念日(振替休日)",
+    "es": "Día de la Reunificación (observado)",
+    "zh": "解放统一日（顺延）"
+  },
   "Vietnam|Lunar New Year": {
     "ko": "뗏 (베트남 설날)",
     "ja": "テト",
@@ -4589,11 +4871,23 @@
     "zh": "越南国庆日",
     "es": "Día Nacional de Vietnam"
   },
+  "Vietnam|National Day (observed)": {
+    "ko": "베트남 국경일 대체공휴일",
+    "ja": "ベトナム建国記念日(振替休日)",
+    "es": "Día Nacional de Vietnam (observado)",
+    "zh": "越南国庆日（顺延）"
+  },
   "Vietnam|New Year's Day": {
     "ko": "양력설",
     "ja": "元日",
     "zh": "元旦",
     "es": "Año Nuevo"
+  },
+  "Vietnam|New Year's Day (observed)": {
+    "ko": "양력설 대체공휴일",
+    "ja": "元日(振替休日)",
+    "es": "Año Nuevo (observado)",
+    "zh": "元旦（顺延）"
   },
   "Vietnam|Reunification Day": {
     "ko": "남부 해방·통일 기념일",

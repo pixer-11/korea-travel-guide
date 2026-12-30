@@ -354,6 +354,24 @@ export function vetFacts(raw, body) {
 }
 
 /**
+ * The summary cards a new draft still lacks after its repair round, taken from the set
+ * the page showed until now. The guide is updated, not rewritten, so most of last month's
+ * cards are still what it says; each goes through the same vetting against the NEW text
+ * and drops out where a number, name or month is no longer there.
+ *
+ * On 11-01 and 12-02 the monthly refresh came back with every line a few characters too
+ * long and left Japan with no summary at all and Singapore with one card, while the cards
+ * of the day before were still true.
+ */
+export function carrySummary(facts, previous, body) {
+  const have = new Set(facts.summary.map((c) => c.key));
+  const missing = list(previous?.summary, true).filter((c) => c?.key && !have.has(c.key));
+  if (!missing.length) return facts;
+  const cards = [...facts.summary, ...vetFacts({ summary: missing }, body).facts.summary];
+  return { ...facts, summary: SUMMARY_KEYS.flatMap((k) => cards.find((c) => c.key === k) ?? []) };
+}
+
+/**
  * A translated copy of the vetted facts must carry the same shape and the same
  * numbers. Anything else — a dropped card, a "3개월" that became "6개월" — and
  * that language keeps no facts at all (the page shows its prose instead).

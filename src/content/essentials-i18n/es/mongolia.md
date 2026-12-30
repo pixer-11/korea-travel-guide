@@ -1,22 +1,22 @@
 ---
 lang: es
 slug: mongolia
-srcHash: 1aee50b08299
+srcHash: 8587dd3e5b46
 title: 'Lo esencial para viajar a Mongolia: visado, transporte y más'
 description: 'Lo que debes saber antes de viajar a Mongolia: visado y entrada actuales, cómo moverte, dinero, mejor época para visitar y números de emergencia, con fuentes oficiales.'
 ---
 
-**Respuesta rápida:** La mayoría de los viajeros occidentales, incluidos los estadounidenses, la mayoría de los europeos, los australianos y los neozelandeses, actualmente pueden entrar a Mongolia sin visado durante 30 a 90 días bajo exenciones temporales vigentes hasta finales de 2026, pero las normas dependen de la nacionalidad y cambian de un año a otro, así que confirma tu situación exacta en los sitios oficiales de la Agencia de Inmigración y del e-visado antes de reservar.
+**Respuesta rápida:** La mayoría de los viajeros occidentales, incluidos los estadounidenses, la mayoría de los europeos, los australianos y los neozelandeses, pueden entrar a Mongolia sin visado durante 30 a 90 días, muchos de ellos gracias a una exención temporal vigente hasta finales de 2028. Los surcoreanos pueden quedarse hasta 90 días por turismo hasta finales de 2027. Las normas dependen de la nacionalidad, así que confirma tu situación exacta en los sitios oficiales de la Agencia de Inmigración y del e-visado antes de reservar.
 
 ## Visado y entrada
 
-La lista de países exentos de visado de Mongolia se ha reducido en 2026, así que no des por hecho que la antigua cifra de "60 países" sigue vigente. Desde 2023, Mongolia exime del visado de turista a ciudadanos de 34 países para estancias de hasta 30 días, y se confirma que esta exención estará vigente hasta 2026, cubriendo la mayor parte de Europa además de Australia y Nueva Zelanda. Esta ventana de 30 días es exclusivamente para turismo, y se aplica únicamente a fines turísticos, permite una estancia máxima de 30 días y rige del 1 de enero al 31 de diciembre de 2026, por lo que se trata realmente de una política temporal, no de una norma permanente.
+La lista de países exentos de visado de Mongolia se redujo en 2026, así que no des por hecho que la antigua cifra de "60 países" sigue vigente. Desde 2023, Mongolia exime del visado de turista a ciudadanos de 34 países, la mayor parte de Europa además de Australia y Nueva Zelanda, para estancias de hasta 30 días. El 16 de diciembre de 2026 el gobierno prorrogó esta exención hasta el 31 de diciembre de 2028. Solo vale para turismo y es una política temporal, no una norma permanente.
 
-A los estadounidenses les va mejor: Estados Unidos está exento de visado hasta por 90 días, un acuerdo de larga data, y Corea del Sur está exenta de visado hasta por 90 días para turismo bajo la exención actual, ampliada junto con el programa Visit Mongolia. Los titulares de pasaporte de la Región Administrativa Especial de Hong Kong (Hong Kong SAR) reciben un permiso más corto, de 14 días.
+A los estadounidenses les va mejor: Estados Unidos está exento de visado hasta por 90 días, un acuerdo de larga data. Los surcoreanos también pueden quedarse hasta 90 días por turismo, gracias a una exención aparte vigente hasta el 31 de diciembre de 2027. Los titulares de pasaporte de la Región Administrativa Especial de Hong Kong (Hong Kong SAR) reciben un permiso más corto, de 14 días.
 
 Si tu nacionalidad no figura en ninguna lista de exención, como India, Filipinas, Vietnam o Sudáfrica, necesitarás el e-visado de Mongolia. Los ciudadanos de países elegibles pueden solicitar un e-visado mongol desde cualquier parte del mundo, con las categorías de turista (K2), participante en competiciones culturales y deportivas (K4), y tránsito (K6) disponibles. Ten en cuenta que la duración de la estancia varía según el tipo: el visado de turista K2 permite hasta 30 días, el visado cultural y deportivo K4 hasta 30 días, y el visado de tránsito K6 hasta 10 días; además, el eVisa es de entrada única, y no es prorrogable ni convertible en otro tipo de visado una vez que estés en el país. El trámite es rápido: las solicitudes se procesan en 3 días hábiles, o 72 horas, y la aprobación se envía como una Autorización Electrónica de Viaje (Electronic Travel Authorization) imprimible; tu pasaporte debe tener una vigencia mínima de 180 días al solicitar el e-visado.
 
-Independientemente de la categoría de entrada, cualquier persona que permanezca en Mongolia más de 30 días debe registrarse ante la Agencia de Inmigración de Mongolia (Mongolia Immigration Agency) en Ulán Bator dentro de los primeros siete días desde su llegada. Los agentes fronterizos también suelen pedir billetes de continuación o de regreso y comprobante de alojamiento. Dado que estas exenciones están vinculadas a acuerdos bilaterales que se renuevan anualmente, verifica siempre las normas vigentes para tu nacionalidad directamente en immigration.gov.mn y evisa.mn antes de volar.
+Independientemente de la categoría de entrada, cualquier persona que permanezca en Mongolia más de 30 días debe registrarse ante la Agencia de Inmigración de Mongolia (Mongolia Immigration Agency) en Ulán Bator dentro de los primeros siete días desde su llegada. Los agentes fronterizos también suelen pedir billetes de continuación o de regreso y comprobante de alojamiento. Dado que la mayoría de estas exenciones tienen fecha de fin, verifica siempre las normas vigentes para tu nacionalidad directamente en immigration.gov.mn y evisa.mn antes de volar.
 
 ## Cómo moverte
 
@@ -30,7 +30,7 @@ La moneda de Mongolia es el tugrik (MNT, símbolo ₮), y el efectivo sigue sien
 
 ## Mejor época para viajar
 
-El verano, de junio a agosto, es temporada alta y la época más fácil para viajar gracias al clima cálido y a las rutas del campo abiertas. El plato fuerte es el Naadam: el Naadam nacional de Mongolia se celebrará del 11 al 13 de julio de 2026 en Ulán Bator, con la ceremonia de apertura el 11 de julio en el Estadio Nacional de Deportes (National Sports Stadium) y las carreras en Khui Doloon Khudag hasta el 13 de julio. El alojamiento en Ulán Bator se agota casi por completo con tres semanas de antelación al festival, así que reserva con mucha anticipación si quieres estar en la capital para esas fechas. Si prefieres menos aglomeraciones, el otoño trae los colores dorados de la estepa y el Festival del Águila Dorada (Golden Eagle Festival) en Bayan-Ölgii, en el extremo occidental. El invierno es solo para viajeros muy experimentados dado el clima extremadamente continental de Mongolia, mientras que el Gobi puede volverse brutalmente caluroso en pleno verano, así que empaca y planifica según la región.
+El verano, de junio a agosto, es temporada alta y la época más fácil para viajar gracias al clima cálido y a las rutas del campo abiertas. El plato fuerte es el Naadam: el Naadam nacional de Mongolia se celebra cada año del 11 al 13 de julio en Ulán Bator, con la ceremonia de apertura el 11 de julio en el Estadio Nacional de Deportes (National Sports Stadium) y las carreras en Khui Doloon Khudag hasta el 13 de julio. El alojamiento en Ulán Bator se agota casi por completo con tres semanas de antelación al festival, así que reserva con mucha anticipación si quieres estar en la capital para esas fechas. Si prefieres menos aglomeraciones, el otoño trae los colores dorados de la estepa y el Festival del Águila Dorada (Golden Eagle Festival) en Bayan-Ölgii, en el extremo occidental. El invierno es solo para viajeros muy experimentados dado el clima extremadamente continental de Mongolia, mientras que el Gobi puede volverse brutalmente caluroso en pleno verano, así que empaca y planifica según la región.
 
 ## Emergencias y seguridad
 
@@ -40,6 +40,7 @@ Mongolia utiliza números de tres dígitos independientes en lugar de una única
 
 - [Agencia de Inmigración de Mongolia (Immigration Agency of Mongolia)](https://immigration.gov.mn/en/) — normas de entrada, listas de países exentos de visado, registro y prórrogas
 - [Portal de e-visado de Mongolia (evisa.mn)](https://www.evisa.mn/) — solicitud oficial de e-visado en línea (K2 turista, K4 cultural/deportivo, K6 tránsito)
+- [Resolución del Gobierno n.º 498, 16 de diciembre de 2026](https://legalinfo.mn/mn/detail?lawId=17977881221482) — prorroga la exención de 34 países hasta 2028 (en mongol)
 - [Ministerio de Asuntos Exteriores de Mongolia, Servicios Consulares](https://en.consul.mn/) — información consular sobre visados y ubicación de embajadas
 - [Discover Mongolia — portal oficial de turismo (gomongolia.gov.mn)](https://www.gomongolia.gov.mn/know-before-you-go/) — información esencial de viaje, números de emergencia, línea de ayuda para turistas
 - [Consejos de viaje del FCDO del Reino Unido: Mongolia](https://www.gov.uk/foreign-travel-advice/mongolia) — números de emergencia y actualizaciones de seguridad para visitantes

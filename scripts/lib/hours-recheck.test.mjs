@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import matter from 'gray-matter';
 import { hoursArrived, hoursMoved, noteArrived, noteMoved, oldTables, readableWeek, recheckHours, sameHours } from './hours-recheck.mjs';
 import { holidayWeekdays } from './holiday-week.mjs';
@@ -183,9 +184,16 @@ test('a holiday is not a weekly closing day', () => {
 });
 
 test('which weekdays a holiday falls on', () => {
-  assert.deepEqual([...holidayWeekdays('France', '2026-07-13')], ['Tuesday'], 'Bastille Day 2026');
-  assert.equal(holidayWeekdays('France', '2026-07-15').has('Tuesday'), true, 'the day after still sees it');
-  assert.equal(holidayWeekdays('France', '2026-07-16').size, 0);
+  // Every year the holiday file holds: each January it drops the older one.
+  const facts = JSON.parse(readFileSync(new URL('../../data/country-facts.json', import.meta.url), 'utf8'));
+  const years = new Set(facts.countries.France.holidays.map((h) => h.date.slice(0, 4)));
+  assert.ok(years.size > 0);
+  for (const y of years) {
+    const on = DAYS[(new Date(`${y}-07-14T00:00:00Z`).getUTCDay() + 6) % 7];
+    assert.deepEqual([...holidayWeekdays('France', `${y}-07-13`)], [on], `Bastille Day ${y}`);
+    assert.equal(holidayWeekdays('France', `${y}-07-15`).has(on), true, 'the day after still sees it');
+    assert.equal(holidayWeekdays('France', `${y}-07-16`).size, 0);
+  }
   assert.equal(holidayWeekdays('Japan', '2026-12-28').has('Wednesday'), true, 'museums shut from 29 December');
   assert.equal(holidayWeekdays('Nowhere', '2026-12-25').has('Friday'), true);
   assert.equal(holidayWeekdays('Nowhere', '2026-07-13').size, 0);

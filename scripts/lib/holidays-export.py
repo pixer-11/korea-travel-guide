@@ -154,7 +154,8 @@ def main():
     for day in sorted(local.keys()):
         lo_list = local.get_list(day)
         en_list = english.get_list(day) if english is not local else lo_list
-        for i, lo in enumerate(lo_list):
+        today = []
+        for lo in lo_list:
             # Pair names by TRANSLATION, not by position: each language sorts a
             # shared day's names on its own, so position swapped Italy's
             # 1 November (All Saints' Day beside "Giorno dell'unità nazionale" —
@@ -163,11 +164,17 @@ def main():
             en = english.tr(lo) if hasattr(english, "tr") else lo
             if en not in en_list:
                 en = composed(lo, en_list, base_names, english)
-            if en not in en_list:
-                # With one name that day position is unambiguous; otherwise
-                # keep the local name rather than guess.
-                en = en_list[0] if len(lo_list) == 1 and en_list else lo
-            en, lo = RELABEL.get((iso2, lo), (en, lo))
+            today.append([en if en in en_list else None, lo])
+        # One name without a partner and one English name left over belong to each
+        # other: Egypt's 4 May 2028 is the observed Labour Day and the Day of Arafah,
+        # and the second went out in Arabic as its own English name (2026-12-30).
+        # Two or more stay in the local language rather than be guessed at.
+        alone = [r for r in today if r[0] is None]
+        left = [e for e in en_list if e not in [r[0] for r in today]]
+        if len(alone) == 1 and len(left) == 1:
+            alone[0][0] = left[0]
+        for en, lo in today:
+            en, lo = RELABEL.get((iso2, lo), (en or lo, lo))
             rows.append({"date": day.isoformat(), "name": en, "localName": lo})
     if iso2 == "TW":
         relabel_taiwan(rows)

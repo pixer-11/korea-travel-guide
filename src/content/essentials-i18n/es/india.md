@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: india
-srcHash: 0da26bf37ce9
+srcHash: 9a9b614efaa2
 title: 'Información esencial para viajar a India: visado, transporte y más'
 description: 'Todo lo que debes saber antes de viajar a India: visado y requisitos de entrada vigentes, cómo moverte por el país, dinero, la mejor época para viajar y números de emergencia, con fuentes oficiales.'
 ---

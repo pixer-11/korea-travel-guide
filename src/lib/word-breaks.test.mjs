@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { headlineWords, dotPieces, longWord, nameIndex, breakHeadings, joinStart } from './word-breaks.mjs';
 
 test('Chinese headlines break between words and keep their marks', () => {
@@ -33,6 +34,9 @@ test('the other languages are left alone, and a Korean dot stays with its word',
   assert.deepEqual(dotPieces('눈축제 일정·입장권·장소'), ['눈축제 일', '정·', '입장', '권·', '장소']);
   assert.deepEqual(dotPieces('경복궁'), ['경복궁']);
   assert.deepEqual(dotPieces('방콕 · 6편'), ['방', '콕 ·', ' 6편'], '줄이 " · "으로 시작하지 않는다');
+  // In a flex row every loose piece becomes a column of its own, so they come in one element.
+  const src = readFileSync(new URL('../components/HeadlineText.astro', import.meta.url), 'utf8');
+  assert.match(src, /<head-words>\{dotPieces\(text\)\.map\(.*\)\}<\/head-words>/);
   for (const l of ['zh', 'ja']) assert.ok(!headlineWords('席琳·迪翁巴黎驻演', l).some((x) => x.startsWith('·')), l);
 });
 

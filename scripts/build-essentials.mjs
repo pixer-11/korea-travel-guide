@@ -21,7 +21,7 @@ import './lib/claude-meter.mjs'; // counts this file's Claude spend into the cos
 import { slugify } from './lib/slugify.mjs';
 import { HOUSE_STYLE } from './lib/prose-style.mjs';
 import { editFrontmatter, readFrontmatter } from './lib/frontmatter-edit.mjs';
-import { REQUIRED_H2, carryExtraSections, requiredOnly } from './lib/essentials-sections.mjs';
+import { REQUIRED_H2, carryExtraSections, datedSentences, keepQuotedSection, requiredOnly } from './lib/essentials-sections.mjs';
 import { runBatch } from './lib/claude-batch.mjs';
 import { withArticle } from '../src/i18n/country-article.mjs';
 
@@ -35,6 +35,11 @@ const MODEL = process.env.WRITER_MODEL || 'claude-sonnet-5';
 const REFRESH_DAYS = Number(process.env.REFRESH_DAYS ?? 25);
 const FORCE = process.env.FORCE === '1';
 const ONLY_MISSING = process.env.ONLY_MISSING === '1';
+// Room, not length: only what is written is billed. At 8000 the same guides ran out of
+// it every month (Taiwan and Macau on 11-01 and 12-02, Argentina on 12-02), so each was
+// paid for, thrown away, and stood unrefreshed since September. The SDK refuses a plain
+// (not streamed) request above 21,333.
+const MAX_TOKENS = 16000;
 
 function recentlyReviewed(md) {
   const m = md.match(/^lastReviewed:\s*"?(\d{4}-\d{2}-\d{2})/m);
@@ -52,12 +57,15 @@ function researchParams(country, baseline) {
   // guides were checked against official pages and found wrong (Japan's visa
   // list at 68 countries, not 74; Indonesia's ambulance at 118, not 119), and a
   // blank-page rewrite would simply roll the dice again.
+  const dated = baseline ? datedSentences(baseline.body, now) : [];
   const base = baseline
-    ? `\n\nCURRENT GUIDE (last updated ${baseline.reviewed}; it may still contain errors). Update it rather than starting over: check its specific facts (numbers, fees, country lists, dates, phone numbers) with your searches, correct anything an official source contradicts, drop a specific you cannot confirm rather than repeat it, and add anything important that is missing. Keep its wording where it is still right.\n\n<current_guide>\n${baseline.body}\n</current_guide>\n`
+    ? `\n\nCURRENT GUIDE (last updated ${baseline.reviewed}; it may still contain errors). Update it rather than starting over: check its specific facts (numbers, fees, country lists, dates, phone numbers) with your searches, correct anything an official source contradicts, drop a specific you cannot confirm rather than repeat it, and add anything important that is missing. Keep its wording where it is still right.\n\n<current_guide>\n${baseline.body}\n</current_guide>\n${dated.length
+      ? `\nSearch for these first. Each hangs on a date that has come or is about to, so find out what holds now (extended, ended, replaced, started, or still open) and write that with its new date:\n${dated.map((s) => `- ${s}`).join('\n')}\n`
+      : ''}`
     : '';
   const prompt =
     `You are writing a factual "Know Before You Go" travel essentials guide for international visitors to ${country}, current as of ${monthYear}. ` +
-    `Use web search to confirm CURRENT (2026) entry/visa rules, public transport, money/cards, best time to visit, and emergency numbers.${base}\n\n` +
+    `Use web search to confirm CURRENT (${now.getUTCFullYear()}) entry/visa rules, public transport, money/cards, best time to visit, and emergency numbers.${base}\n\n` +
     `Write a well-structured GitHub-flavored Markdown guide of about 700–1000 words with EXACTLY these H2 sections in order:\n` +
     `## Visa & entry\n## Getting around\n## Money & costs\n## Best time to visit\n## Emergencies & safety\n## Official sources\n\n` +
     `Rules:\n` +
@@ -77,7 +85,7 @@ function researchParams(country, baseline) {
     // because all six H2s were present and only the tail was missing. Five
     // languages of each then shipped that cut sentence: the gate checks that
     // the sections exist, not that the writing finished.
-    max_tokens: 8000,
+    max_tokens: MAX_TOKENS,
     tools: [{ type: 'web_search_20250305', name: 'web_search', max_uses: 6 }],
     messages: [{ role: 'user', content: prompt }],
   };
@@ -91,7 +99,7 @@ async function research(country, baseline, reply = null) {
   // ran out of room, and a guide cut off mid-sentence must never be written to
   // disk, whatever the ceiling happens to be that day.
   if (msg.stop_reason === 'max_tokens') {
-    throw new Error(`output hit the ${8000}-token ceiling and was cut mid-sentence`);
+    throw new Error(`output hit the ${MAX_TOKENS}-token ceiling and was cut mid-sentence`);
   }
   return msg.content.filter((b) => b.type === 'text').map((b) => b.text).join('').trim();
 }
@@ -101,6 +109,7 @@ const esc = (s) => String(s).replace(/"/g, '\\"');
 async function main() {
   if (!existsSync(OUT_DIR)) await mkdir(OUT_DIR, { recursive: true });
   const { countries } = JSON.parse(await readFile(COUNTRIES_FILE, 'utf8'));
+  const seasonRows = JSON.parse(await readFile(join(ROOT, 'data', 'season-regions.json'), 'utf8'));
   const only = process.env.COUNTRY;
   const active = countries.filter((c) => c.active && (!only || c.name === only));
 
@@ -167,6 +176,12 @@ async function main() {
         console.log(`  ⚠️  ${c.name} — incomplete (${missing.length ? 'missing: ' + missing.join(', ') : 'too thin'})`); failed++; continue;
       }
       if (existing) body = carryExtraSections(oldBody, body);
+      const quotes = seasonRows[c.name]?.quotes;
+      if (existing && quotes) {
+        const kept = keepQuotedSection(oldBody, body, '## Best time to visit', quotes);
+        if (kept !== body) console.log(`  ${c.name} — "Best time to visit" kept as it was: the season rows quote it`);
+        body = kept;
+      }
       const today = new Date().toISOString().slice(0, 10);
       const fm =
         `---\n` +

@@ -69,18 +69,28 @@ export function legCurve(a, b) {
   return { d: `M${n(a.x)} ${n(a.y)}Q${n(cx)} ${n(cy)} ${n(b.x)} ${n(b.y)}`, at: (t) => ({ x: n((1 - t) ** 2 * a.x + 2 * t * (1 - t) * cx + t * t * b.x), y: n((1 - t) ** 2 * a.y + 2 * t * (1 - t) * cy + t * t * b.y) }) };
 }
 
+const PX = VIEW_W / 310; // a pixel on the smallest map, a 360px phone's
+
+/**
+ * How wide "22 min" is drawn there, in map units: the digits as broad as any machine of
+ * ours has drawn them. One width for all, a Korean "22분", let "20 min" and "20分钟" lie on
+ * the number beside them (Buenos Aires, Brighton and Macau, 2026-12-30).
+ */
+export const labelWide = (text) => PX * (14 + 13 * [...text].reduce((w, c) => w + (c.charCodeAt(0) > 0x2fff ? 1 : { m: 0.9, i: 0.3, ' ': 0.3 }[c] ?? 0.7), 0));
+
 /**
  * Where each leg's "22 min" goes: on its line, nearest the middle, clear of the
  * numbers and of the labels already placed. Null when there is no such spot —
- * the card under the map says it anyway. Sizes are a phone's (340px map).
+ * the card under the map says it anyway.
  */
-export function labelSpots(curves, pins) {
+export function labelSpots(curves, pins, texts) {
   const put = [];
-  return curves.map((c) => {
+  return curves.map((c, i) => {
     if (!c) return null;
+    const half = labelWide(texts[i]) / 2 + PX;
     for (const t of [0.5, 0.42, 0.58, 0.34, 0.66]) {
       const p = c.at(t);
-      if (pins.every((q) => Math.abs(q.x - p.x) > 108 || Math.abs(q.y - p.y) > 80) && put.every((q) => Math.abs(q.x - p.x) > 128 || Math.abs(q.y - p.y) > 78)) { put.push(p); return p; }
+      if (pins.every((q) => Math.abs(q.x - p.x) > half + 14 * PX || Math.abs(q.y - p.y) > 80) && put.every((q) => Math.abs(q.x - p.x) > half + q.half || Math.abs(q.y - p.y) > 78)) { put.push({ ...p, half }); return p; }
     }
     return null;
   });

@@ -8174,13 +8174,13 @@
       }
     },
     "India": {
-      "srcHash": "fe4535ba883f",
+      "srcHash": "4730826a5c54",
       "en": {
         "summary": [
           {
             "key": "entry",
             "title": "e-Visa plus e-Arrival Card",
-            "sub": "e-Visa online + e-Arrival Card within 72 hours"
+            "sub": "e-Visa + e-Arrival Card in the 72 hours before arrival"
           },
           {
             "key": "money",
@@ -8356,7 +8356,7 @@
         "summary": [
           {
             "title": "전자비자 + 전자입국카드",
-            "sub": "온라인 e-Visa + 입국 72시간 이내 e-Arrival Card",
+            "sub": "온라인 e-Visa + 입국 전 72시간 이내 e-Arrival Card",
             "key": "entry"
           },
           {
@@ -8533,7 +8533,7 @@
         "summary": [
           {
             "title": "eビザ + 入国カード(e-Arrival Card)",
-            "sub": "オンラインeビザ + 入国72時間以内のe-Arrival Card",
+            "sub": "オンラインeビザ + 到着前72時間以内のe-Arrival Card",
             "key": "entry"
           },
           {
@@ -8710,7 +8710,7 @@
         "summary": [
           {
             "title": "e-Visa más tarjeta e-Arrival",
-            "sub": "e-Visa en línea + e-Arrival Card dentro de las 72 horas",
+            "sub": "e-Visa en línea + e-Arrival Card en las 72 horas previas a la llegada",
             "key": "entry"
           },
           {
@@ -14505,13 +14505,13 @@
       }
     },
     "Mongolia": {
-      "srcHash": "37f283efcf29",
+      "srcHash": "4fe7616c1e14",
       "en": {
         "summary": [
           {
             "key": "entry",
             "title": "Visa-free for most",
-            "sub": "30–90 days depending on nationality, through 2026"
+            "sub": "30–90 days, depending on nationality"
           },
           {
             "key": "money",
@@ -14521,7 +14521,7 @@
           {
             "key": "season",
             "title": "Summer is peak",
-            "sub": "June–August best; Naadam 11–13 July 2026"
+            "sub": "June–August best; Naadam 11–13 July every year"
           },
           {
             "key": "transport",
@@ -14537,7 +14537,7 @@
               "who": "Citizens of 34 exempt countries incl. most of Europe, Australia, New Zealand",
               "cost": "Free",
               "stay": "30 days",
-              "note": "Tourism only, runs 1 Jan–31 Dec 2026"
+              "note": "Tourism only, runs until 31 Dec 2028"
             },
             {
               "name": "United States exemption",
@@ -14546,6 +14546,14 @@
               "cost": "Free",
               "stay": "90 days",
               "note": "Long-standing arrangement"
+            },
+            {
+              "name": "South Korea exemption",
+              "code": "",
+              "who": "South Korean citizens",
+              "cost": "Free",
+              "stay": "90 days",
+              "note": "Tourism only, runs until 31 Dec 2027"
             }
           ],
           "warnings": [
@@ -14554,8 +14562,8 @@
               "text": "Anyone staying over 30 days must register with the Immigration Agency in Ulaanbaatar within 7 days of arrival."
             },
             {
-              "title": "Rules change yearly",
-              "text": "Visa exemptions are tied to annually renewed bilateral agreements, so confirm current rules before flying."
+              "title": "Exemptions have end dates",
+              "text": "The 34-country exemption runs until 31 December 2028 and South Korea's until 31 December 2027, so confirm current rules before flying."
             },
             {
               "title": "Onward ticket checks",
@@ -14657,7 +14665,7 @@
         "summary": [
           {
             "title": "대부분 무비자",
-            "sub": "국적에 따라 30~90일, 2026년까지 유효",
+            "sub": "국적에 따라 30~90일",
             "key": "entry"
           },
           {
@@ -14667,7 +14675,7 @@
           },
           {
             "title": "여름이 성수기",
-            "sub": "6~8월이 최적, 나담 축제는 2026년 7월 11~13일",
+            "sub": "6~8월이 최적, 나담 축제는 매년 7월 11~13일",
             "key": "season"
           },
           {
@@ -14684,7 +14692,7 @@
               "who": "유럽 대부분, 호주, 뉴질랜드 등 면제 대상 34개국 국민",
               "cost": "무료",
               "stay": "30일",
-              "note": "관광 목적만 해당, 2026년 1월 1일~12월 31일 시행"
+              "note": "관광 목적만 해당, 2028년 12월 31일까지 시행"
             },
             {
               "name": "미국 면제",
@@ -14693,6 +14701,14 @@
               "cost": "무료",
               "stay": "90일",
               "note": "오래된 협정"
+            },
+            {
+              "name": "한국 면제",
+              "code": "",
+              "who": "한국 국민",
+              "cost": "무료",
+              "stay": "90일",
+              "note": "관광 목적만 해당, 2027년 12월 31일까지 시행"
             }
           ],
           "warnings": [
@@ -14701,8 +14717,8 @@
               "text": "30일 이상 체류하는 경우 입국 후 7일 이내에 울란바토르 이민청에 등록해야 합니다."
             },
             {
-              "title": "규정은 매년 변경",
-              "text": "비자 면제는 매년 갱신되는 양자 협정에 따른 것이므로, 출국 전 최신 규정을 확인하세요."
+              "title": "면제에는 기한이 있음",
+              "text": "34개국 면제는 2028년 12월 31일까지, 한국 면제는 2027년 12월 31일까지이므로 출국 전 최신 규정을 확인하세요."
             },
             {
               "title": "출국 항공권 확인",
@@ -14804,7 +14820,7 @@
         "summary": [
           {
             "title": "多くの国がビザ免除",
-            "sub": "国籍により30〜90日、2026年まで有効",
+            "sub": "国籍により30〜90日",
             "key": "entry"
           },
           {
@@ -14814,7 +14830,7 @@
           },
           {
             "title": "夏がピークシーズン",
-            "sub": "6〜8月が最適、ナーダムは2026年7月11〜13日",
+            "sub": "6〜8月が最適、ナーダムは毎年7月11〜13日",
             "key": "season"
           },
           {
@@ -14831,7 +14847,7 @@
               "who": "ヨーロッパの大半、オーストラリア、ニュージーランドなど免除対象34カ国の国民",
               "cost": "無料",
               "stay": "30日間",
-              "note": "観光目的のみ、2026年1月1日〜12月31日まで実施"
+              "note": "観光目的のみ、2028年12月31日まで実施"
             },
             {
               "name": "米国の免除",
@@ -14840,6 +14856,14 @@
               "cost": "無料",
               "stay": "90日間",
               "note": "長年続く取り決め"
+            },
+            {
+              "name": "韓国の免除",
+              "code": "",
+              "who": "韓国国民",
+              "cost": "無料",
+              "stay": "90日間",
+              "note": "観光目的のみ、2027年12月31日まで実施"
             }
           ],
           "warnings": [
@@ -14848,8 +14872,8 @@
               "text": "30日を超えて滞在する場合は、入国から7日以内にウランバートルの出入国管理局に登録する必要があります。"
             },
             {
-              "title": "規定は毎年変更",
-              "text": "ビザ免除は毎年更新される二国間協定に基づくため、渡航前に最新の規定を確認してください。"
+              "title": "免除には期限あり",
+              "text": "34カ国の免除は2028年12月31日まで、韓国の免除は2027年12月31日までなので、渡航前に最新の規定を確認してください。"
             },
             {
               "title": "復路航空券の確認",
@@ -14951,7 +14975,7 @@
         "summary": [
           {
             "title": "Exento de visado para la mayoría",
-            "sub": "30–90 días según la nacionalidad, vigente hasta 2026",
+            "sub": "30–90 días según la nacionalidad",
             "key": "entry"
           },
           {
@@ -14961,7 +14985,7 @@
           },
           {
             "title": "El verano es temporada alta",
-            "sub": "Junio–agosto es lo mejor; Naadam del 11 al 13 de julio de 2026",
+            "sub": "Junio–agosto es lo mejor; Naadam, cada año del 11 al 13 de julio",
             "key": "season"
           },
           {
@@ -14978,7 +15002,7 @@
               "who": "Ciudadanos de 34 países exentos, incluida la mayor parte de Europa, Australia y Nueva Zelanda",
               "cost": "Gratis",
               "stay": "30 días",
-              "note": "Solo turismo, válido del 1 de enero al 31 de diciembre de 2026"
+              "note": "Solo turismo, vigente hasta el 31 de diciembre de 2028"
             },
             {
               "name": "Exención de Estados Unidos",
@@ -14987,6 +15011,14 @@
               "cost": "Gratis",
               "stay": "90 días",
               "note": "Acuerdo de larga data"
+            },
+            {
+              "name": "Exención de Corea del Sur",
+              "code": "",
+              "who": "Ciudadanos surcoreanos",
+              "cost": "Gratis",
+              "stay": "90 días",
+              "note": "Solo turismo, vigente hasta el 31 de diciembre de 2027"
             }
           ],
           "warnings": [
@@ -14995,8 +15027,8 @@
               "text": "Quien permanezca más de 30 días debe registrarse en la Agencia de Inmigración de Ulán Bator dentro de los 7 días posteriores a la llegada."
             },
             {
-              "title": "Las normas cambian cada año",
-              "text": "Las exenciones de visado dependen de acuerdos bilaterales renovados anualmente, así que confirme las normas vigentes antes de viajar."
+              "title": "Las exenciones tienen fecha de fin",
+              "text": "La exención de 34 países vale hasta el 31 de diciembre de 2028 y la de Corea del Sur hasta el 31 de diciembre de 2027, así que confirme las normas vigentes antes de viajar."
             },
             {
               "title": "Control de billete de continuación",
@@ -15098,7 +15130,7 @@
         "summary": [
           {
             "title": "大多数国家免签",
-            "sub": "根据国籍停留30–90天，政策持续到2026年",
+            "sub": "根据国籍停留30–90天",
             "key": "entry"
           },
           {
@@ -15108,7 +15140,7 @@
           },
           {
             "title": "夏季为旺季",
-            "sub": "6月至8月最佳；那达慕大会为2026年7月11–13日",
+            "sub": "6月至8月最佳；那达慕大会为每年7月11–13日",
             "key": "season"
           },
           {
@@ -15125,7 +15157,7 @@
               "who": "34个免签国家的公民，包括大部分欧洲国家、澳大利亚、新西兰",
               "cost": "免费",
               "stay": "30天",
-              "note": "仅限旅游，适用于2026年1月1日至12月31日"
+              "note": "仅限旅游，有效期至2028年12月31日"
             },
             {
               "name": "美国免签",
@@ -15134,6 +15166,14 @@
               "cost": "免费",
               "stay": "90天",
               "note": "长期存在的安排"
+            },
+            {
+              "name": "韩国免签",
+              "code": "",
+              "who": "韩国公民",
+              "cost": "免费",
+              "stay": "90天",
+              "note": "仅限旅游，有效期至2027年12月31日"
             }
           ],
           "warnings": [
@@ -15142,8 +15182,8 @@
               "text": "停留超过30天者须在入境后7天内前往乌兰巴托移民局登记。"
             },
             {
-              "title": "规则每年变化",
-              "text": "免签政策依据每年续签的双边协定而定，出发前请确认最新规定。"
+              "title": "免签设有截止日期",
+              "text": "34国免签有效期至2028年12月31日，韩国免签至2027年12月31日，出发前请确认最新规定。"
             },
             {
               "title": "查验后续机票",
@@ -18744,13 +18784,13 @@
       }
     },
     "South Korea": {
-      "srcHash": "08523016d71a",
+      "srcHash": "561edf4fe50b",
       "en": {
         "summary": [
           {
             "key": "entry",
-            "title": "K-ETA exempt till 2026",
-            "sub": "e-Arrival Card still required within 3 days of arrival"
+            "title": "K-ETA exempt through 2027",
+            "sub": "File the e-Arrival Card in the 3 days before arrival"
           },
           {
             "key": "money",
@@ -18776,7 +18816,7 @@
               "who": "Nationals of 67 countries/territories, incl. GCC states, Canada, during exemption window",
               "cost": "Free",
               "stay": "30 to 90 days",
-              "note": "Must still file free e-Arrival Card within 3 days of arrival; exemption ends Dec 31, 2026"
+              "note": "Must still file the free e-Arrival Card in the 3 days before arrival; exemption ends Dec 31, 2027"
             },
             {
               "name": "K-ETA",
@@ -18801,8 +18841,8 @@
               "text": "Some blog posts claim only 22 or 24 countries are exempt, but these cover only a partial list; use the official K-ETA portal."
             },
             {
-              "title": "Exemption may end 2027",
-              "text": "As of October 11, 2026, no extension had been announced, so the K-ETA requirement could return January 1, 2027 for currently exempt nationals."
+              "title": "Exemption is temporary",
+              "text": "It runs until December 31, 2027. Nothing has been announced for 2028, so check again if you travel after that."
             }
           ]
         },
@@ -18910,8 +18950,8 @@
       "ko": {
         "summary": [
           {
-            "title": "2026년까지 K-ETA 면제",
-            "sub": "입국 후 3일 이내 e-Arrival Card는 여전히 필수",
+            "title": "2027년까지 K-ETA 면제",
+            "sub": "도착 전 3일 이내에 e-Arrival Card 제출 필수",
             "key": "entry"
           },
           {
@@ -18938,7 +18978,7 @@
               "who": "GCC 국가, 캐나다 등 67개국/지역 국민, 면제 기간 중",
               "cost": "무료",
               "stay": "30~90일",
-              "note": "입국 후 3일 이내 무료 e-Arrival Card 제출 필수; 면제는 2026년 12월 31일 종료"
+              "note": "도착 전 3일 이내에 무료 e-Arrival Card 제출 필수; 면제는 2027년 12월 31일 종료"
             },
             {
               "name": "K-ETA",
@@ -18963,8 +19003,8 @@
               "text": "일부 블로그는 22개국 또는 24개국만 면제 대상이라고 주장하지만 이는 일부 목록만 다룬 것; 공식 K-ETA 포털을 확인하세요."
             },
             {
-              "title": "면제가 2027년 종료될 수 있음",
-              "text": "2026년 10월 11일 기준 연장 발표가 없어, 현재 면제 대상 국민에게 2027년 1월 1일부터 K-ETA 의무가 재도입될 수 있습니다."
+              "title": "면제는 한시적",
+              "text": "2027년 12월 31일까지이며 2028년부터는 아직 발표된 것이 없으므로, 그 뒤에 여행한다면 다시 확인하세요."
             }
           ]
         },
@@ -19072,8 +19112,8 @@
       "ja": {
         "summary": [
           {
-            "title": "2026年までK-ETA免除",
-            "sub": "入国後3日以内のe-Arrival Cardは引き続き必須",
+            "title": "2027年までK-ETA免除",
+            "sub": "到着前3日以内にe-Arrival Cardの提出が必須",
             "key": "entry"
           },
           {
@@ -19100,7 +19140,7 @@
               "who": "GCC諸国、カナダなど67カ国・地域の国民、免除期間中",
               "cost": "無料",
               "stay": "30~90日",
-              "note": "入国後3日以内に無料のe-Arrival Card提出が必須；免除は2026年12月31日に終了"
+              "note": "到着前3日以内に無料のe-Arrival Card提出が必須；免除は2027年12月31日に終了"
             },
             {
               "name": "K-ETA",
@@ -19125,8 +19165,8 @@
               "text": "一部のブログでは22カ国または24カ国のみが免除対象と記載されているが、これは一部のリストのみを示している；公式K-ETAポータルを確認すること。"
             },
             {
-              "title": "免除が2027年に終了する可能性",
-              "text": "2026年10月11日時点で延長の発表はなく、現在免除対象の国民に対し2027年1月1日からK-ETA義務が復活する可能性がある。"
+              "title": "免除は一時的",
+              "text": "2027年12月31日までで、2028年以降はまだ発表されていないため、その後に渡航する場合は改めて確認してください。"
             }
           ]
         },
@@ -19234,8 +19274,8 @@
       "es": {
         "summary": [
           {
-            "title": "Exención de K-ETA hasta 2026",
-            "sub": "Aún se requiere la e-Arrival Card dentro de los 3 días posteriores a la llegada",
+            "title": "Exención de K-ETA hasta 2027",
+            "sub": "La e-Arrival Card se presenta en los 3 días anteriores a la llegada",
             "key": "entry"
           },
           {
@@ -19262,7 +19302,7 @@
               "who": "Nacionales de 67 países/territorios, incl. estados del CCG, Canadá, durante el período de exención",
               "cost": "Gratis",
               "stay": "30 a 90 días",
-              "note": "Aún se debe presentar la e-Arrival Card gratuita dentro de los 3 días posteriores a la llegada; la exención termina el 31 de diciembre de 2026"
+              "note": "Aún se debe presentar la e-Arrival Card gratuita en los 3 días anteriores a la llegada; la exención termina el 31 de diciembre de 2027"
             },
             {
               "name": "K-ETA",
@@ -19287,8 +19327,8 @@
               "text": "Algunos blogs afirman que solo 22 o 24 países están exentos, pero esto cubre solo una lista parcial; usa el portal oficial de K-ETA."
             },
             {
-              "title": "La exención podría terminar en 2027",
-              "text": "Al 11 de octubre de 2026 no se había anunciado ninguna extensión, por lo que el requisito de K-ETA podría volver el 1 de enero de 2027 para los nacionales actualmente exentos."
+              "title": "La exención es temporal",
+              "text": "Vale hasta el 31 de diciembre de 2027. Aún no se ha anunciado nada para 2028, así que vuelve a comprobarlo si viajas después."
             }
           ]
         },
@@ -19396,8 +19436,8 @@
       "zh": {
         "summary": [
           {
-            "title": "K-ETA豁免至2026年",
-            "sub": "抵达后3天内仍需提交电子入境卡（e-Arrival Card）",
+            "title": "K-ETA豁免至2027年",
+            "sub": "抵达前3天内须提交电子入境卡（e-Arrival Card）",
             "key": "entry"
           },
           {
@@ -19424,7 +19464,7 @@
               "who": "67个国家/地区国民，包括海湾合作委员会成员国、加拿大，适用于豁免期内",
               "cost": "免费",
               "stay": "30至90天",
-              "note": "抵达后3天内仍须提交免费的电子入境卡；豁免于2026年12月31日结束"
+              "note": "抵达前3天内仍须提交免费的电子入境卡；豁免于2027年12月31日结束"
             },
             {
               "name": "K-ETA",
@@ -19449,8 +19489,8 @@
               "text": "部分博客文章声称只有22或24个国家获得豁免，但这只是部分名单；请以官方K-ETA门户网站为准。"
             },
             {
-              "title": "豁免可能于2027年结束",
-              "text": "截至2026年10月11日，尚未宣布延长，因此对目前豁免国民而言，K-ETA要求可能自2027年1月1日起恢复。"
+              "title": "豁免是临时性的",
+              "text": "有效期至2027年12月31日，2028年起的安排尚未公布，如在此之后出行请再次确认。"
             }
           ]
         },

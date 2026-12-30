@@ -2,7 +2,7 @@
 // 양방향: 본문에 있는 사실은 통과, 지어낸 숫자·이름·달은 탈락.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { vetFacts, factsScore, betterFacts, chooseSections, applyRepair, repairNote, monthRuns, unsupportedMonths, translationProblems, withStructureFrom, textView, sectionsOf, bodyHash } from './essentials-facts.mjs';
+import { vetFacts, factsScore, betterFacts, chooseSections, applyRepair, repairNote, carrySummary, monthRuns, unsupportedMonths, translationProblems, withStructureFrom, textView, sectionsOf, bodyHash } from './essentials-facts.mjs';
 
 const BODY = `**Quick answer:** Most visitors need an ETA or eVisitor before departure.
 
@@ -355,9 +355,28 @@ test('수리 결정: 실패·악화는 첫 초안 그대로, 나아지면 남은
   assert.match(applyRepair(first, stillLong).dropped.join(' '), /summary\.entry: too long/);
 });
 
+test('그래도 모자란 요약 칸은 지난달 것으로 채운다: 새 본문에 없는 숫자·이름이 든 칸은 빼고', () => {
+  const last = vetFacts(RAW, BODY).facts;
+  const short = structuredClone(last);
+  short.summary = short.summary.filter((c) => c.key === 'transport');
+  // 본문이 그대로면 네 칸이 정해진 순서로 돌아온다
+  assert.deepEqual(carrySummary(short, last, BODY).summary.map((c) => c.key), ['entry', 'money', 'season', 'transport']);
+  // 수수료가 바뀌었으면 옛 금액이 든 칸은 돌아오지 않는다
+  assert.deepEqual(carrySummary(short, last, BODY.replace('AUD20', 'AUD35')).summary.map((c) => c.key), ['money', 'season', 'transport']);
+  // 새 초안에 있는 칸은 건드리지 않고, 지난달 것이 없으면 초안 그대로
+  const own = structuredClone(last);
+  own.summary[0].title = 'Get an ETA first';
+  assert.equal(carrySummary(own, last, BODY).summary[0].title, 'Get an ETA first');
+  assert.equal(carrySummary(short, null, BODY), short);
+  assert.equal(short.summary.length, 1, '넘겨받은 것은 바꾸지 않는다');
+});
+
 test('생성 스크립트는 수리 결정을 lib 에 맡긴다', async () => {
   const { readFileSync } = await import('node:fs');
   const src = readFileSync(new URL('../build-essentials-facts.mjs', import.meta.url), 'utf8');
   assert.match(src, /repairNote\(extracted, dropped\)/);
   assert.match(src, /\(\{ facts, dropped \} = applyRepair\(\{ facts, dropped \}, second\)\);/);
+  // 지난달 카드는 "읽지 못한 답" 판정 뒤에 채운다. 앞에 두면 빈 답이 옛 카드 네 장으로 통과한다.
+  const refused = src.indexOf('unreadable extraction'), carried = src.indexOf('carrySummary(facts, have?.en, body)');
+  assert.ok(refused > 0 && carried > refused);
 });

@@ -266,9 +266,14 @@ const hasFacts = !!(p && (statusData || hourGroups || hoursAllDay || rawHours.le
       return head ? [{ a, li: a.parentElement as HTMLElement, head }] : [];
     });
     if (!pin || !stops.length) return;
+    const TOP = 65; // under the header, which stays
     const place = () => {
       const line = innerHeight * 0.4;
-      const at = stops.findLastIndex((s) => s.head.getBoundingClientRect().top <= line);
+      const spots = stops.map((s) => s.head.getBoundingClientRect());
+      // The topmost heading on the screen; with none there, the last one passed. A short
+      // section ends above the line, and pressing its name marked the next one (2026-12-30).
+      const first = spots.findIndex((r) => r.bottom > TOP && r.top <= line);
+      const at = first >= 0 ? first : spots.findLastIndex((r) => r.top <= line);
       stops.forEach((s, i) => {
         s.li.classList.toggle('is-past', i < at);
         if (i === at) s.a.setAttribute('aria-current', 'location'); else s.a.removeAttribute('aria-current');
@@ -277,9 +282,12 @@ const hasFacts = !!(p && (statusData || hourGroups || hoursAllDay || rawHours.le
       if (at >= 0) pin.style.transform = `translateY(${stops[at].li.offsetTop}px)`;
     };
     // Everything above the line counts as "in", however far up: a jump from one
-    // section to another then still reports each heading it passed.
-    const seen = new IntersectionObserver(place, { rootMargin: '99999px 0px -60% 0px' });
-    stops.forEach((s) => seen.observe(s.head));
+    // section to another then still reports each heading it passed. The second look
+    // is for a heading that leaves the screen at the top.
+    for (const up of [99999, -TOP]) {
+      const seen = new IntersectionObserver(place, { rootMargin: `${up}px 0px -60% 0px` });
+      stops.forEach((s) => seen.observe(s.head));
+    }
     addEventListener('resize', place, { passive: true });
     // The web font arrives after the first look and breaks a stop's lines elsewhere.
     new ResizeObserver(place).observe(stops[0].li.parentElement as HTMLElement);

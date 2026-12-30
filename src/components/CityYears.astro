@@ -74,11 +74,13 @@ const rows = cities.map((c) => {
   @media (max-width: 47.99rem) {
     .cy, .cy tbody { display: block; }
     .cy thead { display: none; }
-    .cy tr { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 2px; margin-bottom: 1rem; }
+    /* Twelve cells of 20px on a 360px phone: "-12" and "-10" ran into each other in
+       Pavlodar's row. A little of the card's padding and closer figures give them room. */
+    .cy tr { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 2px; margin: 0 -.4rem 1rem; }
     .cy tr:last-child { margin-bottom: 0; }
-    .cy tbody th { grid-column: 1 / -1; display: flex; align-items: baseline; justify-content: space-between; gap: .8rem; width: auto; padding: 0 0 .25rem; }
+    .cy tbody th { grid-column: 1 / -1; display: flex; align-items: baseline; justify-content: space-between; gap: .8rem; width: auto; padding: 0 .4rem .25rem; }
     .cy small { margin: 0; text-align: right; }
-    .cy tbody td { display: flex; flex-direction: column; align-items: center; justify-content: center; height: 2.75rem; border-radius: 5px; font-size: .8125rem; line-height: 1.25; }
+    .cy tbody td { display: flex; flex-direction: column; align-items: center; justify-content: center; height: 2.75rem; border-radius: 5px; font-size: .8125rem; line-height: 1.25; font-variant-numeric: proportional-nums; letter-spacing: -.04em; }
     .cy-m { display: block; font-weight: 500; }
     /* The header row is gone here; J is January, June and July. */
     .cy-full { display: block; position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }

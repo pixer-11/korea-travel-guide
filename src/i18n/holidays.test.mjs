@@ -29,6 +29,18 @@ test('every holiday in the data has a translation row', () => {
   assert.deepEqual([...missing], [], `untranslated holidays: ${[...missing].join(', ')}`);
 });
 
+// An English page prints `name`. Egypt's 4 May 2028 would have arrived there as
+// "وقفة عيد الأضحى المبارك" with the January refresh, one of two names on that day the
+// package could not pair (holidays-export.py, found 2026-12-30 by asking for the
+// new years before their time).
+test('the English name of a holiday is written in Latin letters', () => {
+  const other = /[^\p{Script=Latin}\p{N}\p{P}\p{Zs}\p{S}\p{M}]/u;
+  const bad = Object.entries(FACTS.countries ?? FACTS)
+    .flatMap(([country, v]) => (v.holidays ?? []).filter((h) => other.test(h.name)).map((h) => `${country} ${h.date} ${h.name}`));
+  assert.deepEqual(bad, []);
+  assert.ok(other.test('وقفة عيد الأضحى المبارك') && !other.test('Isra’ and Mi‘raj (Día 1)'));
+});
+
 test('every row covers all four localized languages', () => {
   const gaps = [];
   for (const [key, row] of Object.entries(TABLE)) {

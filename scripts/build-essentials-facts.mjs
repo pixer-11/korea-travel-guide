@@ -19,7 +19,7 @@ import { existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import yaml from 'js-yaml';
 import { findToolSpill } from './lib/tool-spill.mjs';
-import { vetFacts, bodyHash, translationProblems, withStructureFrom, textView, normalizeToolOutput, pruneProblems, factsScore, applyRepair, repairNote } from './lib/essentials-facts.mjs';
+import { vetFacts, bodyHash, translationProblems, withStructureFrom, textView, normalizeToolOutput, pruneProblems, factsScore, applyRepair, repairNote, carrySummary } from './lib/essentials-facts.mjs';
 
 const SRC = fileURLToPath(new URL('../src/content/essentials/', import.meta.url));
 const OUT = fileURLToPath(new URL('../data/essentials-facts.json', import.meta.url));
@@ -141,7 +141,8 @@ async function main() {
     });
     return writing;
   };
-  const one = async (f) => {
+  const broken = [];
+  const one = async (f, lastTry = false) => {
     const slug = f.replace(/\.md$/, '');
     if (ONLY.length && !ONLY.includes(slug)) return;
     const raw = (await readFile(SRC + f, 'utf8')).replace(/\r\n/g, '\n');
@@ -185,6 +186,11 @@ async function main() {
         throw new Error(`unreadable extraction (top-level keys: ${Object.keys(extracted || {}).join(', ') || 'none'})`);
       }
       if (!current) {
+      // Still short of a card after the repair: last month's, where the new text bears it
+      // out. After the refusal above, or old cards would pass off an unreadable reply.
+      const drafted = facts.summary.length;
+      facts = carrySummary(facts, have?.en, body);
+      if (facts.summary.length > drafted) console.log(`  ${fm.country}: ${facts.summary.length - drafted} summary card(s) kept from the last set`);
       const kept = [facts.summary.length, facts.visa.cards.length, facts.transport.rows.length, facts.money.budget ? 1 : 0, facts.season.rows.length, facts.emergency.numbers.length];
       console.log(`  ${fm.country}: summary ${kept[0]} · visa ${kept[1]} · transit ${kept[2]} · budget ${kept[3]} · season ${kept[4]} · emergency ${kept[5]}${dropped.length ? ` · dropped ${dropped.length}` : ''}`);
       for (const d of dropped) console.log(`     ✗ ${fm.country} ${d}`);
@@ -220,14 +226,17 @@ async function main() {
       await save();
       built++;
     } catch (e) {
-      failed++;
-      console.log(`  ⚠️  ${fm.country}: ${e.message}`);
+      if (lastTry) failed++; else broken.push(f);
+      console.log(`  ⚠️  ${fm.country}: ${e.message}${lastTry ? '' : ' (once more at the end)'}`);
       if (e.stack) console.log(e.stack.split('\n').slice(1, 3).join('\n'));
     }
   };
   // Four countries at a time: one by one, 21 guides took over 40 minutes.
   const queue = [...files];
   await Promise.all(Array.from({ length: CONCURRENCY }, async () => { while (queue.length) await one(queue.shift()); }));
+  // A reply that broke off or was not JSON: asked again now, or the country's five pages
+  // stand without cards until somebody notices. What was built before it broke is kept.
+  for (const f of broken) await one(f, true);
   await save();
   console.log(`ESSENTIALS_FACTS built=${built} skipped=${skipped} failed=${failed}${DRY ? ' (dry)' : ''}`);
   if (failed) process.exitCode = 1;

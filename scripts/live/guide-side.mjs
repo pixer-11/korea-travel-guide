@@ -57,8 +57,10 @@ async function look(id, n) {
       };
       const side = document.querySelector('.post-side'); const last = [...side.querySelectorAll('.side-box')].filter((e) => e.checkVisibility()).at(-1);
       const line = innerHeight * 0.4; const heads = [...side.querySelectorAll('.side-toc a')].map((a) => document.getElementById(decodeURIComponent(a.hash.slice(1))));
-      let at = -1; heads.forEach((h, i) => { if (h && h.getBoundingClientRect().top <= line) at = i; });
-      const near = heads.some((h) => h && Math.abs(h.getBoundingClientRect().top - line) < 12);
+      // The topmost heading between the header and the line, else the last one passed (post/PostSidebar.astro).
+      const spots = heads.map((h) => h?.getBoundingClientRect());
+      let at = spots.findIndex((r) => r && r.bottom > 65 && r.top <= line); if (at < 0) at = spots.findLastIndex((r) => r && r.top <= line);
+      const near = spots.some((r) => r && (Math.abs(r.top - line) < 12 || Math.abs(r.bottom - 65) < 12));
       const now = [...side.querySelectorAll('.side-toc a')].findIndex((a) => a.hasAttribute('aria-current'));
       const pin = side.querySelector('.toc-pin')?.getBoundingClientRect(); const stop = side.querySelectorAll('.side-toc li')[now]?.getBoundingClientRect();
       return {
@@ -70,9 +72,19 @@ async function look(id, n) {
       };
     });
     const body = await pg.evaluate(() => { const r = document.querySelector('.post-body').getBoundingClientRect(); return { top: r.top + scrollY, h: r.height }; });
+    // The pin glides for 0.38s, and on a busy machine it sets off late: read it once it has stood
+    // still. Three of 65 days read ahead caught it on its way (2026-12-30).
+    const settled = async (least) => {
+      await pg.waitForTimeout(least);
+      for (let last = '', same = 0, i = 0; same < 3 && i < 20; i++) {
+        const now = await pg.evaluate(() => `${scrollY} ${document.querySelector('.toc-pin')?.getBoundingClientRect().top}`);
+        same = now === last ? same + 1 : 0; last = now; await pg.waitForTimeout(150);
+      }
+      return read();
+    };
     const at = async (y, what) => {
-      await pg.evaluate((v) => scrollTo({ top: v, behavior: 'instant' }), Math.round(y)); await pg.waitForTimeout(700);
-      const r = await read();
+      await pg.evaluate((v) => scrollTo({ top: v, behavior: 'instant' }), Math.round(y));
+      const r = await settled(500);
       if (r.card !== null && r.card < 0.99) problems.push(`${what}: 예약 카드가 ${Math.round(r.card * 100)}%만 보인다`);
       if (r.toc !== null && r.toc < 0.85) problems.push(`${what}: 차례가 ${Math.round(r.toc * 100)}%만 보인다`);
       if (r.scrolls.length) problems.push(`곁칸 안에 따로 스크롤이 있다: ${r.scrolls[0]}`);
@@ -87,8 +99,8 @@ async function look(id, n) {
     // A jump far down and back: headings pass the reading line without stopping on it.
     await at(body.top + body.h * 0.85 - height, '끝에서'); await at(body.top + body.h * 0.25, '되돌아와서');
     if (await pg.locator('.side-toc a').count() > 2) {
-      await pg.locator('.side-toc a').nth(2).click(); await pg.waitForTimeout(1200);
-      const r = await read(); if (r.now !== 2 && !r.near) problems.push(`차례 3번째를 눌렀는데 핀은 ${r.now + 1}번째`);
+      await pg.locator('.side-toc a').nth(2).click();
+      const r = await settled(900); if (r.now !== 2 && !r.near) problems.push(`차례 3번째를 눌렀는데 핀은 ${r.now + 1}번째`);
     }
   } catch (e) { problems.push(e.message.split('\n')[0]); } finally { await pg.close(); }
   return [name, [...new Set(problems)].concat(errs.length ? [`스크립트 오류: ${errs[0]}`] : [])];
@@ -107,7 +119,9 @@ async function lost(l) {
     const seen = await pg.evaluate(() => [...document.querySelectorAll('.nf-one')].filter((e) => e.checkVisibility()).map((e) => e.lang));
     if (seen.join() !== lang) problems.push(`없는 주소 화면의 언어가 [${seen}] (기대 ${lang})`);
     const shift = await pg.evaluate(() => window.__shift);
-    if (shift > 0.05) problems.push(`없는 주소 화면이 뜨면서 흔들린다(${shift.toFixed(2)})`);
+    // All five languages drawn and then one kept was 0.42. The checking machine has neither Arial nor
+    // Georgia to stand in for our fonts: 0.043 there, 0.091 when both arrive in one frame (2026-12-30).
+    if (shift > 0.1) problems.push(`없는 주소 화면이 뜨면서 흔들린다(${shift.toFixed(2)})`);
     const box = pg.locator('[data-site-search] input').first(); await box.fill(q);
     await pg.waitForFunction(() => [...document.querySelectorAll('.search-results a')].some((e) => e.checkVisibility()), null, { timeout: 15000 }).catch(() => {});
     const hits = await pg.evaluate(() => [...document.querySelectorAll('.search-results a')].map((e) => e.getAttribute('href')));

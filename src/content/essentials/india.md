@@ -6,7 +6,7 @@ lastReviewed: 2026-12-02
 draft: false
 ---
 
-**Quick answer:** Most visitors need an e-Visa (Electronic Travel Authorisation) applied for online before travel, plus a mandatory e-Arrival Card submitted within 72 hours of arrival; the rupee is best obtained via ATM once you land, and October through March is the most comfortable season for most of the country.
+**Quick answer:** Most visitors need an e-Visa (Electronic Travel Authorisation) applied for online before travel, plus a mandatory e-Arrival Card submitted in the 72 hours before arrival; the rupee is best obtained via ATM once you land, and October through March is the most comfortable season for most of the country.
 
 ## Visa & entry
 

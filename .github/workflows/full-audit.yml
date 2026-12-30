@@ -207,6 +207,9 @@ jobs:
             # 글의 문장이 예측과 반대라서 넣지 못한 혼잡 예측. 문장을 고치면 다음 날 저절로 들어간다(scripts/backfill-busyness.mjs).
             kept=$(node -p 'Object.values(JSON.parse(require("fs").readFileSync("data/busyness-asked.json", "utf8"))).filter((a) => a.forecast).length' 2>/dev/null || echo '확인 못 한')
             [ "$kept" = 0 ] || echo "혼잡 예측 보류: ${kept}편 (글의 문장이 예측과 달라 기다리는 것, 문장을 고치면 저절로 들어갑니다)"
+            # 구글이 장소 번호를 없앴고 같은 자리에 같은 이름도 없는 글(scripts/lib/relisted-place.mjs). 합쳐졌으면 같은 곳을 다룬 글이 둘이라는 뜻이다.
+            gone=$(node -p 'Object.keys(JSON.parse(require("fs").readFileSync("data/refresh-cursor.json", "utf8")).gone ?? {}).length' 2>/dev/null || echo '확인 못 한')
+            [ "$gone" = 0 ] || echo "구글 지도에서 번호가 없어진 장소: ${gone}곳 (글은 그대로 보입니다. 목록은 data/refresh-cursor.json 의 gone)"
             if [ -s /tmp/homeless-failed.txt ]; then
               echo
               tail -c 1200 /tmp/homeless.log

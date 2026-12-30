@@ -18,6 +18,7 @@ import { execSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { isAnalyticsRequest, CF_RUM_SOURCE } from '../lib/live-analytics-block.mjs';
 import { notShipped } from '../lib/reaches-site.mjs';
+import { shiftClock } from '../lib/shift-clock.cjs';
 
 /** The repository root, wherever it is checked out (a Windows desk or the Linux runner). */
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
@@ -201,6 +202,8 @@ export async function launch() {
     // load resource" in the console, which the checks read as a page error
     // (first scheduled run, 10-01: two checks red for our own blocking).
     await ctx.route(BLOCK, (r) => r.fulfill({ status: 204, body: '', headers: { 'access-control-allow-origin': '*' } }));
+    // A rehearsal of another day: the page's clock moves with this process's own.
+    if (globalThis.__waClock) await ctx.addInitScript(shiftClock, globalThis.__waClock);
     // GA4's snippet also honours this flag (BaseLayout), a second lock.
     await ctx.addInitScript(() => { try { localStorage.setItem('plausible_ignore', 'true'); } catch {} });
     // Cloudflare's beacon reports with sendBeacon as the page is hidden or left,

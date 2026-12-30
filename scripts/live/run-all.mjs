@@ -11,13 +11,14 @@
 // Writes, for the workflow's Telegram step:
 //   $LIVE_OUT/summary.txt — one line per check, ✓/✗, and every ✗ line it printed;
 //   $LIVE_OUT/warn.txt    — WARN lines (country data gaps): reported, never failing.
-// Exit code 1 when any check failed. No AI, no paid API: a headless browser
+// Exit code 1 when any check failed twice (lib/second-look.mjs). No AI, no paid API: a headless browser
 // with the analytics endpoints blocked (lib.mjs).
 import { spawn } from 'node:child_process';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { withSecondLook } from '../lib/second-look.mjs';
 
 const DIR = path.dirname(fileURLToPath(import.meta.url));
 const BASE = process.argv[2] || process.env.LIVE_BASE || 'https://wanderatlasguides.com';
@@ -87,12 +88,16 @@ function run(file) {
 const summary = [];
 const warns = [];
 let failed = 0;
-for (const [file, label] of TODO) {
-  console.log(`\n### ${file} (${label})`);
-  const r = await run(file);
+const results = await withSecondLook(TODO, ([file, label], again) => {
+  console.log(`\n### ${file} (${label})${again ? ' — once more' : ''}`);
+  return run(file);
+});
+for (const [check, r] of results) {
+  const [file, label] = check;
   const bad = r.code !== 0;
   if (bad) failed++;
-  summary.push(`${bad ? '✗' : '✓'} ${label} (${r.secs}s)`);
+  if (r.again && !bad) console.log(`::warning::${file} failed once and passed on the second look`);
+  summary.push(`${bad ? '✗' : '✓'} ${label} (${r.secs}s${r.again && !bad ? ', 한 번 실패한 뒤 다시 보니 통과' : ''})`);
   if (bad) {
     // The check's own failure lines; a crash prints none, so keep its last lines.
     const lines = r.out.split('\n').filter((l) => /✗|FAIL|Error|problems [1-9]/.test(l)).slice(0, 8);

@@ -48,9 +48,13 @@ test('no holiday shift → only ranges change the weekday list', () => {
   assert.equal(closedOn('2026-12-31', plain, JP), true);
 });
 
-test('Japan holidays come from data/country-facts.json and include 2026-11-23', () => {
+test('Japan holidays come from data/country-facts.json and include Labour Thanksgiving Day', () => {
   const facts = JSON.parse(readFileSync(new URL('../../data/country-facts.json', import.meta.url), 'utf8'));
-  assert.ok(holidaySet(facts, 'Japan').has('2026-11-23'));
+  const jp = holidaySet(facts, 'Japan');
+  // 23 November every year; the file holds two years and drops the older one in January.
+  const years = [...new Set([...jp].map((d) => d.slice(0, 4)))];
+  assert.equal(years.length, 2);
+  for (const y of years) assert.ok(jp.has(`${y}-11-23`), y);
   assert.equal(holidaySet(facts, 'Nowhere').size, 0);
 });
 

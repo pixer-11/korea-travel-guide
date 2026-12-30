@@ -15,10 +15,14 @@ import { pastBy, wordsPastCell, creditCut, monthStripProblems } from '../lib/pho
 
 // This month's list is the one that holds two years at once, so its dates are the longest.
 const THIS_MONTH = `tools/when-to-go/italy/${monthSlug(new Date().getUTCMonth() + 1)}`;
+// The longest thing each template has to hold. On 2026-12-30 all 34,098 pages were opened once, and what
+// stuck out was always one of these: the coldest figures (Ulaanbaatar, -26°), the longest city name
+// (ナコーンラーチャシーマー), the longest button (Spanish) and the longest word in a title.
+const LONGEST = ['tools/when-to-go/mongolia', 'tools/when-to-go/thailand/may', 'essentials/best-time-to-visit', 'posts/bangkok-wat-arun-ratchawararam-ratchawaramahawihan'];
 const PATHS = chosen(['', 'destinations', 'destinations/japan', 'destinations/spain', 'regions', 'regions/seoul', 'regions/ho-chi-minh-city', 'regions/barcelona',
   'continents/europe', 'posts/seoul-gyeongbokgung-palace', 'posts/nara-nara-park', 'itinerary', 'itinerary/tokyo-3-days', 'events', 'events/japan', 'essentials', 'essentials/visa',
   'essentials/japan', 'tools/best-time', 'tools/when-to-go', 'tools/when-to-go/japan', 'tools/when-to-go/japan/march', THIS_MONTH, 'tools/holiday-overlap', 'tools/whats-closed', 'tools/esim', 'tools/esim/japan',
-  'my-trip', 'free/trip-checklist', 'flights', 'newsletter', 'about', 'privacy', 'contact', 'methodology', 'terms', 'day-trips/seoul', ...eventGuides()]);
+  'my-trip', 'free/trip-checklist', 'flights', 'newsletter', 'about', 'privacy', 'contact', 'methodology', 'terms', 'day-trips/seoul', ...LONGEST, ...eventGuides()]);
 const LANGS = ['', '/ko', '/ja', '/es', '/zh'];
 const PHONES = [360, 390];
 // The narrowest two-column desktop, where the side column is tightest: the same Spanish label ran
@@ -89,7 +93,8 @@ function collect() {
     let right = Math.max(...[...range.getClientRects()].map((r) => r.right));
     // A kept space at the end of a line hangs past the box, and nobody sees a space
     // (the credit line on /ja/tools/best-time, 3.4px, 2026-12-26): word by word there.
-    if (/pre-wrap|break-spaces/.test(getComputedStyle(el).whiteSpace)) {
+    // So does the wide space between the names in a Japanese title, 5.9px (2026-12-30).
+    if (/pre-wrap|break-spaces/.test(getComputedStyle(el).whiteSpace) || node.nodeValue.includes('\u3000')) {
       right = -Infinity;
       for (const w of node.nodeValue.matchAll(/\S+/g)) {
         range.setStart(node, w.index); range.setEnd(node, w.index + w[0].length);
