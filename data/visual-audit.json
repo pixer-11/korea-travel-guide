@@ -28603,6 +28603,12 @@
   "reason": "event publish gate: NASCAR race car on track, event-relevant",
   "at": "2026-10-25T23:02:10.473Z"
  },
+ "mexico-city-nivel-40-skybar\u0001https://fastly.4sqi.net/img/general/original/1402028527_gWhd0PDKZhew0NxRjuZ6ciUjZIDKp9IYw2MVfUSxS6k.jpg": {
+  "slug": "mexico-city-nivel-40-skybar",
+  "verdict": "MATCH",
+  "reason": "publish gate: Interior seating area with ambiance matches skybar venue",
+  "at": "2026-12-30T07:23:09.936Z"
+ },
  "mexico-city-palacio-de-bellas-artes\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Bellas_Artes_01.jpg/1920px-Bellas_Artes_01.jpg": {
   "slug": "mexico-city-palacio-de-bellas-artes",
   "verdict": "MATCH",
@@ -40252,6 +40258,12 @@
   "verdict": "MATCH",
   "reason": "event publish gate: Shows Shirakawa-go village venue, snowy daytime, no light-up visible",
   "at": "2026-12-09T20:54:17.655Z"
+ },
+ "shymkent-independence-park\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Independence_park_%28Shymkent%29_06.jpg/3840px-Independence_park_%28Shymkent%29_06.jpg": {
+  "slug": "shymkent-independence-park",
+  "verdict": "MATCH",
+  "reason": "publish gate: Night park scene with lit landmark, plausible for park",
+  "at": "2026-12-30T07:23:10.014Z"
  },
  "shymkent-istanbul-cafe\u0001https://fastly.4sqi.net/img/general/original/32285223_nPnSo31huqbIMq9P-TR3s88387yuHRyirpTmOhi1igw.jpg": {
   "slug": "shymkent-istanbul-cafe",

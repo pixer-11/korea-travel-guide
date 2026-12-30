@@ -59869,5 +59869,89 @@
   "registerBreak": false,
   "worst": "这段上坡路不长，但很陡。",
   "at": "2026-12-29T07:33:31.066Z"
+ },
+ "es/paris-pantheon": {
+  "hash": "6a5508468afc",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Como el último acceso se permite antes del cierre, una visita a última hora de la",
+  "at": "2026-12-30T07:29:46.587Z"
+ },
+ "ja/paris-pantheon": {
+  "hash": "d1d37b514c7e",
+  "score": 0,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-30T07:29:47.194Z"
+ },
+ "ko/paris-pantheon": {
+  "hash": "3fe71f7506c5",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "공간이 무척 넓고 대부분 비어 있습니다.",
+  "at": "2026-12-30T07:29:50.160Z"
+ },
+ "zh/paris-pantheon": {
+  "hash": "d90b6fe97b6d",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "柱顶之上用大写字母刻着一行铭文：*伟人们，祖国感谢你们*。",
+  "at": "2026-12-30T07:29:51.194Z"
+ },
+ "es/mexico-city-nivel-40-skybar": {
+  "hash": "97e01c833115",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Es el momento ideal para elegir mesa y contemplar la Alameda con luz natural.",
+  "at": "2026-12-30T07:29:52.091Z"
+ },
+ "es/shymkent-independence-park": {
+  "hash": "daec87511ce9",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Julio a mediodía es el peor momento para recorrer cualquier parque abierto de la ciudad.",
+  "at": "2026-12-30T07:32:52.453Z"
+ },
+ "ja/mexico-city-nivel-40-skybar": {
+  "hash": "83c370063a78",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "メキシコシティの地下に広がる、柔らかく動きやすい湖底の地盤に建てられた本格的な超高層ビルとしては、最初期のひとつでした。",
+  "at": "2026-12-30T07:29:57.837Z"
+ },
+ "ja/shymkent-independence-park": {
+  "hash": "996d6e75bbf8",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "最初に昼間に訪れたなら、夜にもう一度足を運ぶ価値はここにあります。",
+  "at": "2026-12-30T07:30:04.561Z"
+ },
+ "ko/mexico-city-nivel-40-skybar": {
+  "hash": "b1c665e0ae57",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "바는 실내 좌석에 앉아 즐기는 방식이며 가격대는 중간 수준입니다.",
+  "at": "2026-12-30T07:30:12.301Z"
+ },
+ "ko/shymkent-independence-park": {
+  "hash": "b1fbd76d0d41",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "낮게 비치는 햇살 덕분에 기념비도 한결 아름답게 보입니다.",
+  "at": "2026-12-30T07:30:13.215Z"
+ },
+ "zh/mexico-city-nivel-40-skybar": {
+  "hash": "034e2a347157",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "这座大楼本身和窗外的风景同样值得一说。",
+  "at": "2026-12-30T07:30:16.349Z"
+ },
+ "zh/shymkent-independence-park": {
+  "hash": "c20532126820",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "7月的中午，在这里的任何露天公园散步都是最受罪的。",
+  "at": "2026-12-30T07:30:17.154Z"
  }
 }

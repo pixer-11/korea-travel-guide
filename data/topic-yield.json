@@ -10,8 +10,8 @@
    "hits": 72
   },
   "park": {
-   "attempts": 149,
-   "hits": 82
+   "attempts": 150,
+   "hits": 83
   },
   "viewpoint": {
    "attempts": 137,
@@ -22,8 +22,8 @@
    "hits": 41
   },
   "night view": {
-   "attempts": 131,
-   "hits": 61
+   "attempts": 132,
+   "hits": 62
   },
   "waterfront": {
    "attempts": 65,
@@ -1574,5 +1574,5 @@
    "hits": 1
   }
  },
- "updated": "2026-12-29T07:27:02.968Z"
+ "updated": "2026-12-30T07:23:10.048Z"
 }

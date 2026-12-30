@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: paris-pantheon
-srcHash: '82e9708b5eda'
+srcHash: 'b91ffd0e699b'
 title: 'Panteón de París: guía de viaje (4.6★)'
 description: En lo alto del Barrio Latino, sobre la Plaza del Panteón (Place du Panthéon) del distrito 5 de París, se alza el Panteón. Con 4.6★ y 69,926 reseñas, aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: En lo alto del Barrio Latino, sobre la Plaza del Panteón (Place du Panthéon) del distrito 5 de París, se alza el Panteón. Abre todos los días de 10:00 a 18:30. La hora más tranquila es de 10:00 a 11:00, tanto entre semana como en fin de semana. Conviene evitar los sábados y domingos de 13:00 a 18:00, cuando se concentra la mayor afluencia. Para recorrer la nave, ver el péndulo de Foucault y bajar a la cripta donde reposan Voltaire, Victor Hugo y Marie Curie, calcule unos 90 minutos.
+quickAnswer: En lo alto del Barrio Latino, sobre la Plaza del Panteón (Place du Panthéon) del distrito 5 de París, se alza el Panteón. Abre todos los días de 10:00 a 18:00. La hora más tranquila es de 10:00 a 11:00, tanto entre semana como en fin de semana. Conviene evitar los sábados y domingos de 13:00 a 18:00, cuando se concentra la mayor afluencia. Para recorrer la nave, ver el péndulo de Foucault y bajar a la cripta donde reposan Voltaire, Victor Hugo y Marie Curie, calcule unos 90 minutos.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Panteón?
     a: La franja de 10:00 a 11:00 es la más tranquila, sea entre semana o en fin de semana. Los sábados y domingos es mejor no acudir de 13:00 a 18:00, que es cuando más gente hay.
   - q: ¿Qué horario tiene el Panteón?
-    a: Abre todos los días de 10:00 a 18:30. El último acceso se permite antes del cierre, así que conviene llegar con bastante antelación a las 18:30.
+    a: Abre todos los días de 10:00 a 18:00. El último acceso se permite un buen rato antes del cierre de las 18:00, así que conviene llegar con bastante antelación.
   - q: ¿Cómo se llega al Panteón?
     a: Tome el RER B hasta Luxembourg y suba a pie por la rue Soufflot durante unos cinco minutos. Si viaja en la línea 10 del metro, las paradas más cercanas son Cardinal Lemoine y Maubert–Mutualité.
   - q: ¿Quién está enterrado en el Panteón?
@@ -40,7 +40,7 @@ A la cripta se baja por unas escaleras situadas al fondo de la nave. Es un laber
 
 Las puertas abren a diario a las 10:00, y la primera hora, hasta las 11:00, es la más tranquila de toda la semana. A esas horas se recorren los pasillos de la cripta sin necesidad de detenerse. Los sábados y domingos, en cambio, conviene evitar la franja de 13:00 a 18:00: es la de mayor afluencia y se forman colas en el control de seguridad exterior.
 
-Como el último acceso se permite antes del cierre de las 18:30, una visita a última hora de la tarde deja menos tiempo del que cabría esperar.
+Como el último acceso se permite antes del cierre, una visita a última hora de la tarde deja menos tiempo del que cabría esperar.
 
 Calcule unos 90 minutos: media hora para la nave y el resto para la cripta. De primavera a otoño se ofrece además una subida guiada a la columnata que rodea la cúpula, desde donde se contemplan los tejados de París. Solo funciona en temporada y con plazas limitadas, así que antes de ir consulte fechas y precios en la web del Centre des monuments nationaux.
 
