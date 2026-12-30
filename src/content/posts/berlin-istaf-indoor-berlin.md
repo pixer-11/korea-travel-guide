@@ -10,7 +10,7 @@ eventEndDate: '2027-02-05'
 eventRecurring: true
 eventVenue: Uber Arena
 eventOffers:
-  url: https://www.berlin.de/en/tickets/sport/snooker-german-masters-2027-a6d8a6de-e60f-47be-aa44-5e333fa8cec7/
+  url: https://www.istaf-indoor.de/tickets/
 eventFactsAsked: true
 heroImage:
   url: https://upload.wikimedia.org/wikipedia/commons/1/16/Gesa_Felicitas_Krause%2C_ISTAF_Berlin_2019.png
@@ -40,7 +40,7 @@ faq:
     a: The East Side Gallery is directly across Mühlenstraße. The Oberbaumbrücke leads into Kreuzberg, and Karl-Marx-Allee and Boxhagener Platz are a short walk north.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-30'
 updatedDate: '2026-12-24'
 ---
 

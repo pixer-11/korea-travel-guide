@@ -13,7 +13,7 @@ eventOrganizer:
   name: Venture Lifestyle
   url: https://venturelifestyle.me
 eventOffers:
-  url: https://ticketegypt.venflare.com/events/6f9c1782-c4d5-4f9a-b2b1-29372e2bdda9
+  url: https://ticketegypt.venflare.com/en/events/shakira-6f9c1782
 eventPerformer:
   name: Shakira
   kind: person
@@ -44,6 +44,7 @@ faq:
     a: Early April days in Giza are usually warm and dry. The desert cools noticeably after dark, so many fans carry a light layer and wear closed shoes for the sandy, uneven ground.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-30'
 ---
 ## A stage that has stood for 4,500 years
 
