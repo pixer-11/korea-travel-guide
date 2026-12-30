@@ -1924,6 +1924,12 @@
   "reason": "event-mode back-audit: Shows Nebuta float lanterns, representative of the festival",
   "at": "2026-08-07T13:02:39.692Z"
  },
+ "arequipa-alejandro-sanz-in-arequipa\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Alejandro_Sanz_2008.05.28_003.jpg/3840px-Alejandro_Sanz_2008.05.28_003.jpg": {
+  "slug": "arequipa-alejandro-sanz-in-arequipa",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Performer singing at mic, correct event subject",
+  "at": "2026-12-30T20:58:30.908Z"
+ },
  "arequipa-basilica-cathedral-of-arequipa\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Catedral_Arequipa%2C_Peru.jpg/1920px-Catedral_Arequipa%2C_Peru.jpg": {
   "slug": "arequipa-basilica-cathedral-of-arequipa",
   "verdict": "MATCH",
@@ -7046,6 +7052,12 @@
   "reason": "event publish gate: Performer photo, valid hero for her tour event",
   "at": "2026-12-06T21:02:58.016Z"
  },
+ "buenos-aires-laura-pausini-argentina-2027\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Io_canto_World_Tour_2026-2027%2C_Rockhal%2C_Esch-sur-Alzette%2C_Luxembourg%2C_27.10.2026_-_01.jpg/3840px-Io_canto_World_Tour_2026-2027%2C_Rockhal%2C_Esch-sur-Alzette%2C_Luxembourg%2C_27.10.2026_-_01.jpg": {
+  "slug": "buenos-aires-laura-pausini-argentina-2027",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Performer singing on concert stage, valid event hero",
+  "at": "2026-12-30T20:59:02.333Z"
+ },
  "buenos-aires-levitation-festival-argentina\u0001https://upload.wikimedia.org/wikipedia/commons/3/30/Levitation_%2893635549%29.jpeg": {
   "slug": "buenos-aires-levitation-festival-argentina",
   "verdict": "MISMATCH",
@@ -11646,6 +11658,12 @@
   "reason": "event publish gate: Traditional jukung boats at Sanur beach, festival venue",
   "at": "2026-10-21T23:48:10.652Z"
  },
+ "dobbiaco-fis-cross-country-world-cup-tour-de-ski-dobbiaco-toblach\u0001https://upload.wikimedia.org/wikipedia/commons/8/81/Martti_Jylh%C3%A4_FIS_Cross-Country_World_Cup_2012_Quebec.jpg": {
+  "slug": "dobbiaco-fis-cross-country-world-cup-tour-de-ski-dobbiaco-toblach",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Cross-country skier athlete at World Cup event, valid hero",
+  "at": "2026-12-30T20:54:50.943Z"
+ },
  "downtown-dubai-at-the-top-burj-khalifa\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Downtown_view_from_Burj_Khalifa_at_the_top_124_floor_-_Dubai_-_panoramio.jpg/3840px-Downtown_view_from_Burj_Khalifa_at_the_top_124_floor_-_Dubai_-_panoramio.jpg": {
   "slug": "downtown-dubai-at-the-top-burj-khalifa",
   "verdict": "MATCH",
@@ -11944,6 +11962,12 @@
   "verdict": "MISMATCH",
   "reason": "patrol reject: Airplane photo unrelated to Dubai Summer Surprises event",
   "at": "2026-08-20T20:00:33.420Z"
+ },
+ "dubai-dubai-tennis-championships-wta\u0001https://upload.wikimedia.org/wikipedia/commons/4/45/Sloane_Stephens_Dubai_2014.jpg": {
+  "slug": "dubai-dubai-tennis-championships-wta",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Tennis player athlete photo, valid for WTA event hero",
+  "at": "2026-12-30T20:55:21.281Z"
  },
  "dubai-emaar-dubai-premier-padel-p1\u0001https://upload.wikimedia.org/wikipedia/commons/6/6f/View_of_Emaar_Square_from_At_The_Top_Burj_Khalifa.jpg": {
   "slug": "dubai-emaar-dubai-premier-padel-p1",
@@ -14269,6 +14293,12 @@
   "reason": "patrol replace: Concert crowd with phone lights, large stadium venue",
   "at": "2026-08-16T04:10:39.985Z"
  },
+ "goyang-bruno-mars-live-in-korea\u0001https://upload.wikimedia.org/wikipedia/commons/3/3f/Bruno_Mars_Doowops.jpg": {
+  "slug": "goyang-bruno-mars-live-in-korea",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Bruno Mars performing live on stage with guitar",
+  "at": "2026-12-30T20:53:35.061Z"
+ },
  "goyang-bukhansanseong-fortress\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Korea-Bukhansan-04.jpg/1920px-Korea-Bukhansan-04.jpg": {
   "slug": "goyang-bukhansanseong-fortress",
   "verdict": "MATCH",
@@ -16561,6 +16591,12 @@
   "reason": "patrol replace: Band at event venue backdrop, plausible act photo",
   "at": "2026-11-22T21:09:41.146Z"
  },
+ "hong-kong-bruce-liu-with-the-orchestre-symphonique-de-montreal\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Bruce_Liu004_%2853897036108%29.jpg/3840px-Bruce_Liu004_%2853897036108%29.jpg": {
+  "slug": "hong-kong-bruce-liu-with-the-orchestre-symphonique-de-montreal",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Pianist with orchestra on stage, matches event",
+  "at": "2026-12-30T20:57:02.892Z"
+ },
  "hong-kong-brunch-club\u0001https://upload.wikimedia.org/wikipedia/commons/d/de/HK_Central_%E4%B8%AD%E7%92%B0_%E5%8D%91%E5%88%A9%E8%A1%97_70_Peel_Street_Brunch_Club_cafe_Nov-2010.jpg": {
   "slug": "hong-kong-brunch-club",
   "verdict": "MATCH",
@@ -16855,6 +16891,12 @@
   "verdict": "MISMATCH",
   "reason": "patrol reject: Close-up of Garmin watch, not event or venue",
   "at": "2026-11-02T00:50:49.465Z"
+ },
+ "hong-kong-hk50-west\u0001https://upload.wikimedia.org/wikipedia/commons/0/07/Shing_Mun_Reservoir%2C_Hong_Kong.JPG": {
+  "slug": "hong-kong-hk50-west",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Shows Shing Mun Reservoir, the event venue",
+  "at": "2026-12-30T20:57:15.445Z"
  },
  "hong-kong-hong-kong-brands-and-products-expo\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Entrance_of_Hong_Kong_Brands_and_Products_Expo_2023.jpg/3840px-Entrance_of_Hong_Kong_Brands_and_Products_Expo_2023.jpg": {
   "slug": "hong-kong-hong-kong-brands-and-products-expo",
@@ -22914,6 +22956,12 @@
   "reason": "patrol replace: NCT 127 performance on stage with concert lighting",
   "at": "2026-11-29T21:19:07.870Z"
  },
+ "kuala-lumpur-new-year-festival-2027-semangat-malaysia\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Chinese_New_Year_Festival%2C_Nakhon_Phanom_Province.jpg/3840px-Chinese_New_Year_Festival%2C_Nakhon_Phanom_Province.jpg": {
+  "slug": "kuala-lumpur-new-year-festival-2027-semangat-malaysia",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Fireworks celebration event at night, matches festival theme",
+  "at": "2026-12-30T20:55:56.915Z"
+ },
  "kuala-lumpur-niji-sushi-izakaya\u0001https://fastly.4sqi.net/img/general/original/2416267_LTEDUS1qtY_QRRb8GUKcOBbeeeew4h6LilLcNYMp4Os.jpg": {
   "slug": "kuala-lumpur-niji-sushi-izakaya",
   "verdict": "MISMATCH",
@@ -25708,6 +25756,12 @@
   "reason": "hand-reviewed: the Santa Monica branch; this guide is the Arts District branch (owner photo review 2026-11-13)",
   "at": "2026-11-12T16:37:39.540Z"
  },
+ "los-angeles-wayv-us-tour\u0001https://upload.wikimedia.org/wikipedia/commons/a/a7/WayV_during_fanmeeting_in_December_2019_01.jpg": {
+  "slug": "los-angeles-wayv-us-tour",
+  "verdict": "MATCH",
+  "reason": "event publish gate: WayV group photo from fanmeeting tour, valid performer image",
+  "at": "2026-12-30T20:54:26.221Z"
+ },
  "los-angeles-wilmington-waterfront-park\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Wilmington_Waterfront_Park_Fountains.jpg/3840px-Wilmington_Waterfront_Park_Fountains.jpg": {
   "slug": "los-angeles-wilmington-waterfront-park",
   "verdict": "MATCH",
@@ -26422,6 +26476,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Exterior entrance with restaurant signage, representative storefront view",
   "at": "2026-10-08T14:48:27.153Z"
+ },
+ "macau-placido-domingo-jose-carreras-legends-united-opera-gala\u0001https://upload.wikimedia.org/wikipedia/commons/b/bd/14-05-05-placido-domingo-RalfR-3.jpg": {
+  "slug": "macau-placido-domingo-jose-carreras-legends-united-opera-gala",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Plácido Domingo, performer of this opera gala event",
+  "at": "2026-12-30T20:58:17.661Z"
  },
  "macau-red-market\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Red_Market%2C_Macau_-_interior.jpg/3840px-Red_Market%2C_Macau_-_interior.jpg": {
   "slug": "macau-red-market",
@@ -27967,6 +28027,12 @@
   "reason": "event publish gate: Performer singing at mic, matches concert event",
   "at": "2026-10-21T23:51:41.302Z"
  },
+ "melbourne-f1-australian-grand-prix\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/2026_Australian_Grand_Prix_%28IMG_0158%29.jpg/3840px-2026_Australian_Grand_Prix_%28IMG_0158%29.jpg": {
+  "slug": "melbourne-f1-australian-grand-prix",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Albert Park Circuit screen showing event content, venue signage",
+  "at": "2026-12-30T20:57:21.420Z"
+ },
  "melbourne-fitzroy-gardens\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/AUS_Melbourne%2C_Melbourne%2C_Fitzroy_Gardens_006.jpg/1920px-AUS_Melbourne%2C_Melbourne%2C_Fitzroy_Gardens_006.jpg": {
   "slug": "melbourne-fitzroy-gardens",
   "verdict": "MATCH",
@@ -28470,6 +28536,12 @@
   "verdict": "MATCH",
   "reason": "event publish gate: Hayley Williams performing live, valid for event hero",
   "at": "2026-12-16T21:02:46.050Z"
+ },
+ "mexico-city-hilary-duff-in-mexico\u0001https://upload.wikimedia.org/wikipedia/commons/2/22/Hilary_Duff_%28Small_Rooms_Big_Nerves_tour_-_February_15_2026%29_%283%29.png": {
+  "slug": "mexico-city-hilary-duff-in-mexico",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Performer singing on stage, valid event hero photo",
+  "at": "2026-12-30T20:58:03.104Z"
  },
  "mexico-city-hybe-cine-fest-2026\u0001https://upload.wikimedia.org/wikipedia/commons/f/f7/Mexico_City_Reforma_skyline_%28cropped2%29.jpg": {
   "slug": "mexico-city-hybe-cine-fest-2026",
@@ -30194,6 +30266,12 @@
   "reason": "event publish gate: Performer singing on stage with microphone at event",
   "at": "2026-10-12T00:08:27.600Z"
  },
+ "nagasaki-nagasaki-lantern-festival\u0001https://upload.wikimedia.org/wikipedia/commons/a/a6/Lanterns_in_Nagasaki.jpg": {
+  "slug": "nagasaki-nagasaki-lantern-festival",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Lanterns match lantern festival event imagery",
+  "at": "2026-12-30T20:54:06.869Z"
+ },
  "nagoya-asian-games-2026\u0001https://upload.wikimedia.org/wikipedia/commons/0/09/Asian_Games_Hangzhou_2023_-_19.jpg": {
   "slug": "nagoya-asian-games-2026",
   "verdict": "MISMATCH",
@@ -31481,6 +31559,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Aerial cityscape view consistent with observation deck panorama",
   "at": "2026-08-23T08:02:19.288Z"
+ },
+ "new-taipei-pingxi-sky-lantern-festival\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/%E5%B9%B3%E6%BA%AA%E5%A4%A9%E7%87%88%E7%AF%80.JPG/3840px-%E5%B9%B3%E6%BA%AA%E5%A4%A9%E7%87%88%E7%AF%80.JPG": {
+  "slug": "new-taipei-pingxi-sky-lantern-festival",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Sky lanterns with crowd, matches festival event",
+  "at": "2026-12-30T20:55:28.181Z"
  },
  "new-taipei-shilin-residence-park\u0001https://upload.wikimedia.org/wikipedia/commons/3/3c/Shilin_Residence_Park_%E5%A3%AB%E6%9E%97%E5%AE%98%E9%82%B8%E5%85%AC%E5%9C%92_-_panoramio.jpg": {
   "slug": "new-taipei-shilin-residence-park",
@@ -38821,6 +38905,12 @@
   "reason": "patrol reject: width: 405px < 640",
   "at": "2026-09-24T22:47:30.817Z"
  },
+ "seoul-cnblue-live-ebdd-keep-dreamin-keep-runnin\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/CNBLUE_at_Korea_Sale_Festa.jpg/3840px-CNBLUE_at_Korea_Sale_Festa.jpg": {
+  "slug": "seoul-cnblue-live-ebdd-keep-dreamin-keep-runnin",
+  "verdict": "MATCH",
+  "reason": "event publish gate: CNBLUE performing live on stage at concert",
+  "at": "2026-12-30T20:53:18.304Z"
+ },
  "seoul-dallas-pizza\u0001https://fastly.4sqi.net/img/general/original/29102979_JJbZKxvJNdp-CWsst1CkR_qOFNEyNoy89Y07kD3_ys8.jpg": {
   "slug": "seoul-dallas-pizza",
   "verdict": "MISMATCH",
@@ -39499,6 +39589,12 @@
   "reason": "Chinese pagoda, flowers, pond at Yeouido Park",
   "reasonKo": "여의도공원의 중국정자, 꽃, 연못",
   "at": "2026-08-04T12:23:20.647Z"
+ },
+ "seoul-zerobaseone-world-tour-into-the-v\u0001https://upload.wikimedia.org/wikipedia/commons/0/06/ZEROBASEONE_Showcase_on_20250224_02.png": {
+  "slug": "seoul-zerobaseone-world-tour-into-the-v",
+  "verdict": "MATCH",
+  "reason": "event publish gate: ZEROBASEONE group photo at official event",
+  "at": "2026-12-30T20:53:11.932Z"
  },
  "seoul-zest\u0001https://fastly.4sqi.net/img/general/original/1231643_ddEgSxUkieniEp6JKc6tFKNPXg4LoIPboAyVPmv3zQM.jpg": {
   "slug": "seoul-zest",
@@ -41424,6 +41520,12 @@
   "verdict": "MATCH",
   "reason": "event-mode back-audit: Photo of MAMAMOO members at an event, valid performer image",
   "at": "2026-08-07T13:04:49.506Z"
+ },
+ "singapore-maroon-5-asia-tour-2027\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Maroon_5_at_JIS.jpg/3840px-Maroon_5_at_JIS.jpg": {
+  "slug": "singapore-maroon-5-asia-tour-2027",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Concert stage and crowd, valid event venue photo",
+  "at": "2026-12-30T20:56:44.500Z"
  },
  "singapore-merlion-park\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Singapore_Merlion_BCT.jpg/1920px-Singapore_Merlion_BCT.jpg": {
   "slug": "singapore-merlion-park",
