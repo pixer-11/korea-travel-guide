@@ -41,7 +41,7 @@ faq:
     a: Most take MRT-3 or LRT-2, whose last trains usually leave Cubao well before midnight on Saturdays. Others stay at a hotel in Araneta City, such as Novotel, or wait out the post-show ride-hail surge in the malls.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-30'
 updatedDate: '2026-12-24'
 ---
 

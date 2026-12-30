@@ -42,7 +42,7 @@ faq:
     a: Chinatown's street light-up and festive market are a short MRT ride away. You can explore Gardens by the Bay before the lanterns come on or walk along the waterfront to the Merlion.
 aiGenerated: true
 draft: false
-eventCheckedOn: '2026-12-01'
+eventCheckedOn: '2026-12-30'
 updatedDate: '2026-12-24'
 ---
 

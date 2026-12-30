@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-06'
 eventStartDate: '2027-01-22'
 eventEndDate: '2027-01-24'
-eventVerifiedOn: '2026-12-06'
+eventVerifiedOn: '2026-12-30'
 eventRecurring: false
 eventVenue: KSPO DOME
 eventPerformer:
@@ -43,6 +43,8 @@ faq:
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-24'
+eventOffers:
+  url: https://ticket.melon.com/performance/index.htm?prodId=213943
 ---
 
 ## Three nights under a 1988 Olympic roof

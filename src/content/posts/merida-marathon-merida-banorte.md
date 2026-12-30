@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-09'
 eventStartDate: '2027-01-10'
 eventEndDate: '2027-01-10'
-eventVerifiedOn: '2026-12-09'
+eventVerifiedOn: '2026-12-30'
 eventRecurring: true
 eventVenue: Monumento a la Patria, Paseo de Montejo
 eventFactsAsked: true
@@ -37,6 +37,8 @@ heroImage:
     x: 50
     'y': 35
 updatedDate: '2026-12-24'
+eventOffers:
+  url: https://www.merida.gob.mx/marathon/
 ---
 
 ## A finish line carved in stone

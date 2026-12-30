@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: valencia-torres-de-serranos
-srcHash: '9dea3c8b1395'
+srcHash: '250cd72c42d1'
 title: 'Torres de Serranos: guía para visitarlas en Valencia (4.6★)'
 description: 'Las Torres de Serranos, puerta gótica del siglo XIV, custodiaban la antigua entrada a la Valencia medieval. Merece la pena dedicarles una hora: tras subir su escalera de caracol, la azotea ofrece una panorámica de los jardines del antiguo cauce del Turia y de las cúpulas de azulejos del casco antiguo. 4.6★ (52,173 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: 'Las Torres de Serranos, puerta gótica del siglo XIV, custodiaban la antigua entrada a la Valencia medieval. Merece la pena dedicarles una hora: tras subir su escalera de caracol, la azotea ofrece una panorámica de los jardines del antiguo cauce del Turia y de las cúpulas de azulejos del casco antiguo. La franja más tranquila es de 10am a 11am todos los días (y los sábados, también de 2pm a 3pm). Las aglomeraciones llegan los sábados entre el mediodía y las 2pm y de 3pm a 6pm, y los domingos entre el mediodía y el cierre de las 2pm, así que el fin de semana conviene ir a primera hora (o a última, si es sábado). La entrada es económica y algunos días suele ser gratuita, aunque es mejor confirmar el horario y el precio vigentes antes de ir. Entre la subida y el rato en lo alto, la visita lleva unos 45–60 minutos.'
+quickAnswer: 'Las Torres de Serranos, puerta gótica del siglo XIV, custodiaban la antigua entrada a la Valencia medieval. Merece la pena dedicarles una hora: tras subir su escalera de caracol, la azotea ofrece una panorámica de los jardines del antiguo cauce del Turia y de las cúpulas de azulejos del casco antiguo. La franja más tranquila es de 10am a 11am todos los días (y los sábados, también de 2pm a 3pm). Las aglomeraciones llegan los sábados entre el mediodía y las 2pm y de 3pm a 6pm, y los domingos entre el mediodía y el cierre de la 1:30pm, así que conviene ir a primera hora o, si es sábado, aprovechar la calma de 2pm a 3pm. La entrada es económica y algunos días es gratuita, aunque es mejor confirmar el horario y el precio vigentes antes de ir. Entre la subida y el rato en lo alto, la visita lleva unos 45–60 minutos.'
 faq:
   - q: ¿Cuánto tiempo hay que dedicar a las Torres de Serranos?
     a: Calcule unos 45–60 minutos. Subir a las dos torres por la escalera de caracol lleva unos 20, y a eso hay que sumar el rato que querrá pasar en las terrazas de la azotea contemplando los jardines del Turia y el casco antiguo.
   - q: ¿Cuál es el momento más tranquilo para ir?
-    a: Entre semana, la franja más tranquila es de 10am a 11am. Lo mismo ocurre el fin de semana de 10am a 11am y los sábados de 2pm a 3pm. Conviene evitar los sábados de 12 a 2pm y de 3pm a 6pm, y los domingos de 12 al cierre de las 2pm, cuando coinciden los grupos organizados y los excursionistas de un día.
+    a: Todos los días, la franja más tranquila es de 10am a 11am, y los sábados también hay calma de 2pm a 3pm. Conviene evitar los sábados de 12 a 2pm y de 3pm a 6pm, y los domingos de 12 al cierre de la 1:30pm, cuando coinciden los grupos organizados y los excursionistas de un día.
   - q: ¿Cómo se llega a las Torres de Serranos?
     a: Lo más cómodo es atravesar a pie los jardines del antiguo cauce del Turia y cruzar el Puente de Serranos, que desemboca justo en la entrada. En metro, la estación de Alameda (líneas 3/5) queda a unos 15 minutos andando.
   - q: ¿Hay que pagar entrada?
@@ -40,7 +40,7 @@ Varias líneas de autobús urbano paran cerca, en Torres dels Serrans - Les Cort
 
 ## Cuándo ir
 
-Los momentos de mayor afluencia son los sábados entre el mediodía y las 2pm y de 3pm a 6pm, y los domingos entre el mediodía y el cierre de las 2pm, cuando a los grupos organizados y los excursionistas de un día se suma el público de la sobremesa. Si quiere tener la escalera y la azotea para usted solo, evite esas franjas. Entre semana, la franja más tranquila es de 10am a 11am (recuerde que los domingos las torres cierran a las 2pm).
+Los momentos de mayor afluencia son los sábados entre el mediodía y las 2pm y de 3pm a 6pm, y los domingos entre el mediodía y el cierre de la 1:30pm, cuando a los grupos organizados y los excursionistas de un día se suma el público de la sobremesa. Si quiere tener la escalera y la azotea para usted solo, evite esas franjas. Todos los días, la franja más tranquila es de 10am a 11am (los sábados, también hay calma de 2pm a 3pm).
 
 Además, a primera y a última hora la luz favorece las fotografías: el sol temprano roza en diagonal la piedra y, al final de la tarde, la terraza orientada al oeste se tiñe de dorado.
 

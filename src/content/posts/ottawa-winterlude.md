@@ -46,7 +46,7 @@ faq:
     a: Most use O-Train Line 1. Rideau and Parliament stations are both a short walk from the canal and the downtown sculpture sites. Gatineau is reached on foot or by bus over the Portage or Alexandra bridges.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-30'
 updatedDate: '2026-12-28'
 ---
 

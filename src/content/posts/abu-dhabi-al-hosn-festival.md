@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-09'
 eventStartDate: '2027-01-15'
 eventEndDate: '2027-01-30'
-eventVerifiedOn: '2026-12-09'
+eventVerifiedOn: '2026-12-30'
 eventRecurring: true
 eventVenue: Al Hosn Cultural Site
 eventFactsAsked: true
@@ -40,6 +40,8 @@ draft: false
 eventOrganizer:
   name: Department of Culture and Tourism – Abu Dhabi (DCT Abu Dhabi)
   url: https://dct.gov.ae
+eventOffers:
+  url: https://abu-dhabi.platinumlist.net/event-tickets/al-hosn-festival
 ---
 
 A white fort sits among glass office towers, and for a little over two weeks its forecourt fills with Emirati crafts, music and food. That is the Al Hosn Festival: an annual celebration of Emirati heritage, staged around the building where modern Abu Dhabi began.

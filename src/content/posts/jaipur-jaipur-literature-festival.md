@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-09'
 eventStartDate: '2027-01-14'
 eventEndDate: '2027-01-18'
-eventVerifiedOn: '2026-12-09'
+eventVerifiedOn: '2026-12-30'
 eventRecurring: true
 eventVenue: Hotel Clarks Amer
 eventOrganizer:

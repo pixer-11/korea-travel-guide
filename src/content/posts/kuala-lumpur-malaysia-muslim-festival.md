@@ -36,7 +36,7 @@ faq:
     a: Sunway Putra Mall is directly across the road. Chow Kit market and Kampung Baru are a short walk or ride away. Masjid Jamek, Masjid Negara and the Islamic Arts Museum Malaysia are a few stops south and make a good follow-on visit.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-30'
 updatedDate: '2026-12-24'
 ---
 

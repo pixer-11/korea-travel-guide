@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-09'
 eventStartDate: '2027-01-17'
 eventEndDate: '2027-02-07'
-eventVerifiedOn: '2026-12-09'
+eventVerifiedOn: '2026-12-30'
 eventRecurring: true
 eventVenue: Multiple venues across Melbourne and Victoria
 eventOrganizer:
@@ -44,6 +44,8 @@ faq:
     a: Walk from Flinders Street Station across Princes Bridge to the south bank of the Yarra. The gardens run along the river beside Boathouse Drive.
 aiGenerated: true
 draft: false
+eventOffers:
+  url: https://www.midsumma.org.au
 ---
 
 ## Three weeks, 130-plus venues

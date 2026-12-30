@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-09'
 eventStartDate: '2027-01-03'
 eventEndDate: '2027-01-03'
-eventVerifiedOn: '2026-12-09'
+eventVerifiedOn: '2026-12-30'
 eventRecurring: false
 eventVenue: Resorts World Convention Centre (Resorts World Ballroom)
 eventPerformer:
@@ -43,6 +43,8 @@ eventOrganizer:
   name: Biz Trends
   url: https://www.biztmgp.com/
 updatedDate: '2026-12-24'
+eventOffers:
+  url: https://www.sistic.com.sg/events/eric0127
 ---
 
 ## One night, one ballroom, four decades

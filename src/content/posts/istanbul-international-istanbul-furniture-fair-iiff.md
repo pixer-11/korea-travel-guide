@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-09'
 eventStartDate: '2027-01-19'
 eventEndDate: '2027-01-23'
-eventVerifiedOn: '2026-12-09'
+eventVerifiedOn: '2026-12-30'
 eventRecurring: true
 eventVenue: Tüyap Fair and Congress Center & Istanbul Expo Center (İFM)
 eventOrganizer:

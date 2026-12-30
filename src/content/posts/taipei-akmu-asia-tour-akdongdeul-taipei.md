@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-09'
 eventStartDate: '2027-01-16'
 eventEndDate: '2027-01-17'
-eventVerifiedOn: '2026-12-09'
+eventVerifiedOn: '2026-12-30'
 eventRecurring: false
 eventVenue: Taipei Music Center Performance Hall
 eventPerformer:
@@ -41,6 +41,8 @@ faq:
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-24'
+eventOffers:
+  url: https://ticket.ibon.com.tw/ActivityInfo/Details/40093
 ---
 
 Taipei hears it first. The Akdongdeul tour opens in Nangang, so the crowd at Taipei Music Center sees the staging, the arrangements and the running order before any other city on the route.

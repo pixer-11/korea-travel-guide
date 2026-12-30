@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-09'
 eventStartDate: '2027-01-09'
 eventEndDate: '2027-01-09'
-eventVerifiedOn: '2026-12-09'
+eventVerifiedOn: '2026-12-30'
 eventRecurring: false
 eventVenue: Broadway Macau
 eventOrganizer:
@@ -45,6 +45,8 @@ faq:
     a: Photography and recording rules are set by the organiser and printed in the ticket terms. Professional camera equipment is normally not allowed at K-pop concerts.
 aiGenerated: true
 draft: false
+eventOffers:
+  url: https://www.galaxyticketing.com/
 ---
 
 ## One night, one band, one Cotai stage

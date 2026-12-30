@@ -40,7 +40,9 @@ faq:
     a: You can swim between the flags at Ngarunui Beach or watch the surfers at Manu Bay. Wairēinga (Bridal Veil Falls) is about 20 minutes away, and Mt Karioi has a steep summit track. Bow Street and the wharf have food and the harbour.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-30'
+eventOffers:
+  url: https://soundsplash.flicket.co.nz/
 ---
 
 ## Three days at the end of the road

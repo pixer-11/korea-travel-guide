@@ -1,80 +1,81 @@
 ---
 lang: es
 slug: auckland-dinosaur-jr-auckland
-srcHash: 'f1cfbadda1a8'
+srcHash: '6d27b72521d1'
 title: 'Dinosaur Jr. en Auckland: fechas, entradas y recinto (Auckland)'
-description: El trío estadounidense de rock alternativo Dinosaur Jr. encabeza un concierto en Auckland el sábado 16 de enero de 2027. El escenario es el Gran Salón del Auckland Town Hall, en Queen Street, junto a la plaza Aotea.
-quickAnswer: El trío estadounidense de rock alternativo Dinosaur Jr. encabeza un concierto en Auckland el sábado 16 de enero de 2027. El escenario es el Gran Salón del Auckland Town Hall, en Queen Street, junto a la plaza Aotea (Aotea Square). La ficha del evento y las entradas están publicadas en ticketmaster.co.nz. El grupo tiene fama de tocar a un volumen descomunal, de modo que la mayoría de sus seguidores habituales lleva tapones para los oídos.
+description: El concierto de Dinosaur Jr. en Auckland es el jueves 16 de septiembre de 2027 en Powerstation, sala situada en Mount Eden Road, dentro del barrio céntrico de Mount Eden.
+quickAnswer: El concierto de Dinosaur Jr. en Auckland es el jueves 16 de septiembre de 2027 en Powerstation, sala situada en Mount Eden Road, dentro del barrio céntrico de Mount Eden. Inicialmente estaba previsto para el sábado 16 de enero de 2027 en el Auckland Town Hall, pero se trasladó. Lo que ocurre con las entradas compradas para aquella fecha depende de la ticketera que las vendió.
 faq:
-  - q: ¿Cuándo y dónde toca Dinosaur Jr. en Auckland?
-    a: La fecha en Auckland es el sábado 16 de enero de 2027. El concierto tiene lugar en el Gran Salón del Auckland Town Hall, situado en el 301–317 de Queen Street, junto a la plaza Aotea.
-  - q: ¿Dónde se venden las entradas?
-    a: La venta corre a cargo de Ticketmaster Nueva Zelanda, en ticketmaster.co.nz. En la ficha del evento figuran las categorías de entrada, los precios vigentes y el horario de apertura de puertas.
-  - q: ¿Cómo se llega al Auckland Town Hall en transporte público?
-    a: Para llegar al Town Hall en tren, bájese en Te Waihorotiu y tome la salida de Wellesley Street West. Además, muchos autobuses paran en Queen Street y en Wellesley Street, a pocos minutos de la entrada.
-  - q: ¿Hacen falta tapones para los oídos en un concierto de Dinosaur Jr.?
-    a: Así lo cree la mayoría de sus seguidores habituales. El grupo es célebre por tocar a un volumen altísimo, y la forma alargada y elevada del Gran Salón, en caja de zapatos, proyecta el sonido con mucha fuerza. Los tapones con filtro para músicos reducen el volumen sin apagar el sonido de las guitarras.
-  - q: ¿Dónde se puede comer o tomar algo antes o después del concierto?
-    a: En lo alto de Queen Street, Karangahape Road (K Road) reúne bares independientes y cocinas que cierran tarde. Las calles que rodean la plaza Aotea y Lorne Street ofrecen locales informales donde comer algo rápido, y cuesta abajo, en Britomart y el Viaduct, hay restaurantes frente al mar.
+  - q: ¿Cuándo y dónde es el concierto de Dinosaur Jr. en Auckland?
+    a: La fecha es el jueves 16 de septiembre de 2027, y el recinto es Powerstation, en Mount Eden Road (Mount Eden). Antes estaba programado para el sábado 16 de enero de 2027 en el Auckland Town Hall.
+  - q: ¿Sirven en Powerstation las entradas compradas para el Town Hall?
+    a: Depende de la ticketera que vendió la entrada original. Son sus condiciones para el concierto reprogramado las que determinan si la entrada se mantiene válida o si procede un reembolso.
+  - q: ¿Cómo se llega a Powerstation?
+    a: La sala está en Mount Eden Road, a poca distancia del centro de Auckland. Por esa calle circulan autobuses, y el planificador de viajes de Auckland Transport muestra las rutas vigentes. Como apenas hay aparcamiento en los alrededores, muchos asistentes optan por un taxi o un VTC.
+  - q: ¿Qué tiempo hace en Auckland en septiembre?
+    a: Es el comienzo de la primavera. Las máximas diurnas suelen rondar los 15 °C, y por la noche refresca y son frecuentes los chubascos, así que conviene llevar una prenda ligera impermeable.
+  - q: ¿Hay algo que hacer cerca de la sala antes del concierto?
+    a: Subiendo por Mount Eden Road se llega a Mount Eden Village, con cafeterías, restaurantes y pubs. Si aún es de día, se puede ascender al cono volcánico de Maungawhau / Mount Eden para contemplar el cráter y las vistas de la ciudad.
 ---
 
-## Un sábado por la noche bajo la torre del reloj
+## Un jueves cualquiera en Mount Eden Road
 
-Cuesta creer que solo tres personas armen semejante estruendo. La cita en Auckland es el sábado 16 de enero de 2027, en el Gran Salón (Great Hall) del Auckland Town Hall, el edificio eduardiano coronado por una torre con reloj que se alza en Queen Street.
+Ha cambiado la fecha y también la sala. El concierto de Dinosaur Jr. en Auckland es ahora el jueves 16 de septiembre de 2027 en Powerstation. En un principio se había anunciado para el sábado 16 de enero de 2027 en el Auckland Town Hall.
 
-Dinosaur Jr. encabeza el cartel, así que la noche es enteramente suya. A mediados de enero Auckland vive en pleno verano: cuando el público se reúne en la escalinata todavía suele quedar luz, y el centro de la ciudad bulle con el ambiente de las vacaciones escolares.
+Con ese cambio, la noche es prácticamente otra. Ya no se trata de un sábado de verano en Queen Street, sino de un concierto entre semana, en plena primavera, en Mount Eden. Y en lugar de un solemne salón municipal, el escenario es una de las salas de rock con más solera de la ciudad. Tratándose de una banda tan ruidosa, no pocos seguidores dirían que el segundo espacio le sienta mejor.
 
-## Tres músicos y una muralla de amplificadores
+## Del Town Hall a Powerstation
 
-Dinosaur Jr. nació en 1984 en Amherst, Massachusetts. J Mascis se encarga de la guitarra y la voz; Lou Barlow, del bajo, y Murph, de la batería. Este trío original se separó a finales de los ochenta y volvió a reunirse en 2005. Desde entonces no ha dejado de grabar ni de salir de gira.
+Cuesta imaginar dos edificios más distintos. El Auckland Town Hall, inaugurado en 1911 en Queen Street, es una construcción eduardiana con un auditorio de corte formal y un gigantesco órgano de tubos. Por su escenario pasan tantas orquestas como bandas de guitarras.
 
-La fama del grupo descansa en el volumen y en la distorsión. Mascis es conocido por sus largos y melódicos solos de guitarra, que salen de torres de amplificadores y se imponen a una voz que suena medio dormida. Estas son las canciones que el público suele conocer mejor:
+Powerstation, en cambio, se encuentra a unos pocos kilómetros, en Mount Eden Road. Desde hace décadas es parada habitual de grupos de indie, punk y metal que giran por clubes. Es una sala oscura y recogida, donde el escenario nunca queda lejos.
 
-- «Freak Scene» y «Just Like Heaven» (versión de The Cure), ambas de la etapa en SST de finales de los ochenta
-- «The Wagon» y «Start Choppin'», de los años con una gran discográfica a principios de los noventa
-- «Feel the Pain», el sencillo más conocido de la banda en los noventa
+Para quien tenía entrada para la cita de enero, el resumen práctico es sencillo:
 
-El repertorio no se publica con antelación. En sus giras recientes, el grupo ha combinado temas nuevos con una tanda de aquellos clásicos. Aunque el salón sea solemne, cabe esperar la energía sudorosa propia de un concierto de pie.
+- **Otro día:** jueves en vez de sábado
+- **Otra estación:** principios de primavera en lugar de pleno verano
+- **Otro barrio:** Mount Eden en vez de la zona de Queen Street, en el centro
+- **Otra escala:** una sala de club en lugar de un auditorio
 
-## Distorsión en una sala inspirada en la Gewandhaus
+## Por qué aquí importa el volumen
 
-Que una banda tan ruidosa toque en el Gran Salón resulta curioso, y precisamente ahí reside buena parte de su atractivo. El Auckland Town Hall se inauguró en 1911, y su Gran Salón se diseñó a imagen de la sala de conciertos de la Gewandhaus de Leipzig. Es una sala alta y estrecha, con la clásica forma de caja de zapatos que favorece la acústica orquestal.
+Si por algo es famoso Dinosaur Jr., es por su volumen. J Mascis levantó el sonido del grupo sobre muros de guitarra, y las torres de amplificadores que tiene a su espalda forman parte de la leyenda desde hace mucho. En una sala pequeña, ese sonido tiene menos espacio por donde escapar.
 
-En su interior hay una larga platea rectangular, un anfiteatro en herradura que la rodea por tres lados y una decoración de yesería ornamental. Tras el escenario, un imponente órgano de tubos ocupa toda la pared. Un espacio pensado para que una sección de cuerda llegue lejos hace exactamente lo mismo con la distorsión de las guitarras: el sonido llega enseguida y se queda flotando en la sala.
+El grupo se formó en 1984 en Amherst (Massachusetts). Sus primeros discos contribuyeron a definir el rock alternativo estadounidense: *You're Living All Over Me* (1987) y *Bug* (1988), seguidos de *Green Mind* y *Where You Been* a comienzos de los noventa. En 2005 volvió a reunirse el trío clásico formado por Mascis, Lou Barlow y Murph, que desde entonces no ha dejado de grabar.
 
-La experiencia cambia según dónde se esté. En la platea, el público recibe de lleno la descarga de los amplificadores. Desde el anfiteatro se domina la escena por encima de las cabezas y queda algo más de aire entre el espectador y el escenario.
+El repertorio no se conoce hasta la misma noche. Aun así, estas son las canciones de las que suelen hablar los seguidores veteranos:
 
-## Entradas y la ficha de Ticketmaster
+- «Freak Scene», el tema más querido de *Bug*
+- «Feel the Pain» y «Start Choppin'», sus éxitos radiofónicos de los noventa
+- Su versión del «Just Like Heaven» de The Cure
+- Largos solos de guitarra que se alargan mucho más allá de lo que duran en disco
 
-Las entradas para Dinosaur Jr. en Auckland se venden a través de Ticketmaster Nueva Zelanda, en ticketmaster.co.nz. En la página del evento figuran las categorías, los precios y el horario de apertura de puertas. Cada entrada indica la zona del salón a la que corresponde.
+## Cómo llegar a Mount Eden Road
 
-En recintos de este aforo es habitual la reventa en webs no oficiales. La ficha de Ticketmaster es la que coincide con lo que el personal escanea en la puerta. Quienes vienen del extranjero o de fuera de Auckland suelen llevar la entrada descargada en el móvil, porque la cobertura dentro de un edificio de piedra abarrotado puede fallar.
+Powerstation está en el tramo de Mount Eden Road que va desde los límites del centro hacia Mount Eden Village. Desde el centro de la ciudad, los autobuses recorren la calle en ambos sentidos. En el planificador de viajes de Auckland Transport aparecen las rutas y paradas vigentes desde cualquier alojamiento.
 
-## Cómo llegar a Queen Street
+Las obras del City Rail Link han transformado la red ferroviaria de esta parte de la ciudad, de modo que resulta más útil el planificador que un plano antiguo. Como el trayecto desde el centro es corto, muchos asistentes se limitan a tomar un taxi o un VTC. Apenas hay aparcamiento en la calle por la zona, y buena parte del público deja el coche en casa.
 
-El Town Hall se encuentra en Queen Street, junto a la plaza Aotea. Esta calle, la principal arteria comercial de Auckland, sube desde el puerto hasta el edificio.
+En Auckland, septiembre marca el inicio de la primavera. Las máximas diurnas suelen rondar los 15 °C; por la noche refresca y los chubascos son frecuentes. La mayoría de los locales lleva una prenda ligera impermeable, fácil de atarse a la cintura cuando la sala se caldea.
 
-- **Tren:** bájese en Te Waihorotiu y tome la salida de Wellesley Street West hacia la plaza Aotea y el Town Hall.
-- **Autobús:** numerosas líneas del centro recorren Queen Street, Wellesley Street y Symonds Street, todas a pocos minutos a pie.
-- **Coche:** el aparcamiento Civic está bajo la zona de la plaza Aotea. Un sábado por la noche lo comparten también los asistentes al Aotea Centre y al Civic Theatre.
-- **Ferri:** quienes se alojan en North Shore o en Waiheke suelen llegar por la terminal de ferris Downtown, cerca de Britomart.
+## Entradas para la nueva fecha
 
-Los vehículos con conductor suelen dejar a los pasajeros en la propia Queen Street o en Wellesley Street, lo que resulta más rápido que intentar entrar en la plaza.
+El destino de las entradas ya vendidas depende de la reprogramación. Para quien tenga entrada para el concierto del 16 de enero en el Town Hall, las condiciones las fija la ticketera que la vendió. Es habitual que, cuando un concierto cambia de fecha, las entradas se mantengan válidas o se ofrezca su reembolso, pero lo que cuenta son las condiciones del vendedor.
 
-## Puertas, tapones y el ambiente de la plaza Aotea
+Las nuevas entradas para Powerstation se venden a través del promotor del concierto y de los canales propios de la sala. Conviene desconfiar de las ofertas de reventa en redes sociales: cuando un grupo conocido toca en una sala pequeña, es ahí donde suelen aparecer las entradas falsas.
 
-Un concierto tan ruidoso tiene sus propios rituales. Para los habituales de Dinosaur Jr., los tapones forman parte del equipo básico, igual que el móvil y la entrada. El volumen es parte de la leyenda del grupo, y no se trata de una estrategia publicitaria. Los tapones de espuma o con filtro para músicos suavizan el impacto sin que las guitarras suenen apagadas.
+## Tapones, EFTPOS y la cola de la barra
 
-Antes de que abran las puertas, el público suele concentrarse en la plaza Aotea y en la escalinata del Town Hall, y entra cuando la cola empieza a avanzar. Se tiende a llevar bolsos pequeños, ya que el personal de seguridad los revisa en la entrada. La mayoría de quienes quieren un sitio en las primeras filas de la platea hace cola con bastante antelación.
+Algunas costumbres locales facilitan la noche. Los seguidores curtidos de esta banda casi nunca olvidan los tapones para los oídos, y muchos usan los filtrados de músico para seguir oyendo la música con nitidez. En las primeras filas de una sala de club, los amplificadores de Mascis serán para muchos lo más ruidoso que escuchen en todo el año.
 
-En las barras del interior se paga casi siempre con tarjeta o con el móvil, como en casi toda Nueva Zelanda, y no se espera propina. El público neozelandés de los conciertos suele ser tranquilo: se charla entre canción y canción, muchos se acercan a la barra durante los temas nuevos más pausados y luego se abren paso hacia delante cuando suenan los grandes éxitos.
+En Nueva Zelanda casi todo se paga sin contacto. En prácticamente cualquier barra se aceptan EFTPOS y tarjetas contactless. La propina no es costumbre, así que nadie se queda esperándola junto al mostrador.
 
-Al encenderse las luces, la sala se vacía deprisa. En cuestión de minutos se llenan el tramo de Queen Street frente al Town Hall y las paradas de autobús de Wellesley Street. Quienes vuelven a la zona del puerto suelen bajar andando hasta Britomart en lugar de esperar.
+En los conciertos de aquí, las colas de la barra son más bien informales. Cada cual espera su turno a lo largo del mostrador y busca la mirada del camarero sin agitar billetes. El momento de mayor ajetreo es el intervalo entre el telonero y el grupo principal, por lo que muchos piden su bebida durante la actuación teloneira para no perder después su sitio.
 
-## Antes y después: de K Road al puerto
+Al ser jueves, la mayor parte del público trabaja o estudia a la mañana siguiente. Lo normal es marcharse nada más terminar los bises, de modo que se forma una avalancha de peticiones de VTC en Mount Eden Road.
 
-El Town Hall ocupa un punto estratégico entre dos zonas muy distintas de la ciudad. Cuesta arriba, en lo alto de Queen Street, Karangahape Road, a la que los locales llaman K Road, recorre la loma. Es la calle de Auckland de los bares independientes, las cocinas que cierran tarde y las pequeñas salas de música, y allí acaba buena parte del público tras los conciertos.
+## Mount Eden antes de abrir puertas
 
-Cuesta abajo, los restaurantes de Britomart, el Viaduct y Wynyard Quarter se prestan a cenas más pausadas junto al agua antes del concierto. Más cerca, las calles en torno a la plaza Aotea y Lorne Street cuentan con abundantes locales asiáticos, informales y rápidos, ideales para quien quiere comer sin alejarse mucho del salón.
+El barrio ofrece mucho que hacer antes del concierto. Subiendo por Mount Eden Road, Mount Eden Village reúne un buen puñado de cafeterías, restaurantes y pubs donde la gente suele cenar antes de los conciertos. Predominan las antiguas villas de madera y los pequeños comercios, y el ambiente es más tranquilo que en el centro.
 
-Para quien convierta la visita en una escapada de fin de semana, Auckland luce a mediados de enero su mejor cara veraniega. Los ferris por el golfo de Hauraki, las playas de Takapuna o Mission Bay y la subida a Maungawhau / Mount Eden caben sin problemas en la jornada previa al concierto.
+Sobre todo ello se alza Maungawhau / Mount Eden, el cono volcánico inactivo que alberga el cráter más conocido de Auckland. La cima es un paseo para hacer de día, no de noche. Quien pasa el día en la ciudad suele subir por la tarde y bajar después a cenar. Kingsland, justo enfrente de Eden Park, tiene más bares a poca distancia.

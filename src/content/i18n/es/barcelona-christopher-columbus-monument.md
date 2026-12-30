@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: barcelona-christopher-columbus-monument
-srcHash: '71288a750b07'
+srcHash: '543b49a01a3b'
 title: 'Monumento a Cristóbal Colón: Guía de viaje de Barcelona (4,5★)'
 description: 'El Monumento a Colón se alza en el extremo marítimo de La Rambla, donde la calle más famosa de Barcelona se encuentra con el mar: una columna de hierro fundido y piedra de 60 metros erigida en 1888, con una estatua de Cristóbal Colón en la cima, con un brazo extendido hacia el agua. 4,5★ (54.134 reseñas): qué dicen los visitantes, horarios y consejos.'
-quickAnswer: 'El Monumento a Colón se alza en el extremo marítimo de La Rambla, donde la calle más famosa de Barcelona se encuentra con el mar: una columna de hierro fundido y piedra de 60 metros erigida en 1888, con una estatua de Cristóbal Colón en la cima, con un brazo extendido hacia el agua. Es gratis admirarlo desde la plaza, pero si quieres subir en el pequeño ascensor hasta la plataforma mirador, ve justo a las 8:30 de la mañana, cuando abre, ya que es una parada muy popular y la última entrada suele ser a la 1:30 de la tarde. Reserva de 20 a 30 minutos, salvo que tengas que hacer cola para el ascensor, lo cual puede llevar más tiempo.'
+quickAnswer: 'El Monumento a Colón se alza en el extremo marítimo de La Rambla, donde la calle más famosa de Barcelona se encuentra con el mar: una columna de hierro fundido y piedra de 60 metros erigida en 1888, con una estatua de Cristóbal Colón en la cima, con un brazo extendido hacia el agua. Es gratis admirarlo desde la plaza, pero si quieres subir en el pequeño ascensor hasta la plataforma mirador, ve justo a las 8:30 de la mañana, cuando abre, ya que es una parada muy popular y la última entrada es antes del cierre. Reserva de 20 a 30 minutos, salvo que tengas que hacer cola para el ascensor, lo cual puede llevar más tiempo.'
 faq:
   - q: ¿Cuál es el horario de la plataforma mirador?
-    a: Normalmente abre todos los días de 8:30 a 14:30, con la última entrada a las 13:30 y el último ascensor a las 14:00. El mirador cierra el 1 y el 6 de enero, el 11 de septiembre y el 24 y el 25 de diciembre, y adelanta la hora de cierre en fechas próximas a las fiestas navideñas. La plaza y el exterior del monumento pueden verse a cualquier hora.
+    a: Normalmente abre todos los días de 8:30 a 13:30, con la última entrada antes del cierre. El mirador cierra el 1 y el 6 de enero, el 11 de septiembre y el 24 y el 25 de diciembre, y adelanta la hora de cierre en fechas próximas a las fiestas navideñas. La plaza y el exterior del monumento pueden verse a cualquier hora.
   - q: ¿Cómo llego en metro?
     a: 'Toma la Línea 3 (verde) hasta la estación de Drassanes: son unos dos minutos a pie desde la salida hasta la Plaça Portal de la Pau, justo en el extremo marítimo de La Rambla.'
   - q: ¿Cuánto tiempo debo dedicarle?
@@ -34,7 +34,7 @@ Los barcos de las Golondrinas para paseos por el puerto salen de los muelles jus
 
 De cerca, la base merece un recorrido lento a pie: los relieves de bronce representan escenas de los viajes de Colón, y las cuatro esquinas están vigiladas por leones sentados sobre los que generaciones de visitantes se han fotografiado montados a horcajadas. En el interior de la base de la columna hay un pequeño ascensor que sube a los visitantes hasta una plataforma mirador justo debajo de los pies de la estatua: la recompensa es una vista panorámica de La Rambla hacia atrás por un lado y de los barcos de pesca y los atracaderos de cruceros de Port Vell por el otro.
 
-Es un trayecto corto y una plataforma reducida, no una visita larga, pero el mirador ofrece una perspectiva única en esta parte de la ciudad, ya que casi ningún otro lugar cercano permite ver el puerto desde arriba. Puedes ver y fotografiar la plaza y la estatua a cualquier hora, pero el interior suele cerrar a las 14:30 y la última entrada es a las 13:30.
+Es un trayecto corto y una plataforma reducida, no una visita larga, pero el mirador ofrece una perspectiva única en esta parte de la ciudad, ya que casi ningún otro lugar cercano permite ver el puerto desde arriba. Puedes ver y fotografiar la plaza y la estatua a cualquier hora, pero el interior suele cerrar a las 13:30 y la última entrada es antes de esa hora.
 
 ## Cuándo ir
 

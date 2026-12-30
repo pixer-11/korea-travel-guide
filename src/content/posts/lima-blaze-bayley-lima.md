@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-09'
 eventStartDate: '2027-01-17'
 eventEndDate: '2027-01-17'
-eventVerifiedOn: '2026-12-09'
+eventVerifiedOn: '2026-12-30'
 eventRecurring: false
 eventVenue: Centro de Convenciones Festiva
 eventPerformer:
@@ -45,6 +45,8 @@ draft: false
 eventOrganizer:
   name: Blaze Bayley Recording Ltd and Dragon Productions
   url: https://dragon-productions.com
+eventOffers:
+  url: https://www.ticketmaster.pe/event/blaze-bayley
 ---
 
 Five years. Two studio albums. One of the most argued-about stretches in heavy metal history. Blaze Bayley fronted Iron Maiden between Bruce Dickinson's departure and his return, and the songs from that era have since gained the following they were denied at the time. In Lima, the people who defended them all along fill the room.

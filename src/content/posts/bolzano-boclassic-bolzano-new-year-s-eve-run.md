@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-09'
 eventStartDate: '2026-12-31'
 eventEndDate: '2026-12-31'
-eventVerifiedOn: '2026-12-09'
+eventVerifiedOn: '2026-12-30'
 eventRecurring: true
 eventVenue: Piazza Walther
 eventFactsAsked: true
@@ -43,6 +43,8 @@ eventOrganizer:
   name: Läufer Club Bozen Raiffeisen
   url: https://www.boclassic.it
 updatedDate: '2026-12-24'
+eventOffers:
+  url: https://www.endu.net/it/events/boclassic
 ---
 ## The last race of the year, run past a cathedral
 

@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-09'
 eventStartDate: '2027-01-08'
 eventEndDate: '2027-01-10'
-eventVerifiedOn: '2026-12-09'
+eventVerifiedOn: '2026-12-30'
 eventRecurring: false
 eventVenue: Korea University Hwajeong Tiger Dome (Hwajeong Gymnasium)
 eventOrganizer:
@@ -44,6 +44,8 @@ faq:
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-24'
+eventOffers:
+  url: https://tkglobal.melon.com/performance/index.htm?langCd=JP&prodId=214310
 ---
 
 ## Three nights at the Tiger Dome

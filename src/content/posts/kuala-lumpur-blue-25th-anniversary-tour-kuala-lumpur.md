@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-06'
 eventStartDate: '2027-01-24'
 eventEndDate: '2027-01-24'
-eventVerifiedOn: '2026-12-06'
+eventVerifiedOn: '2026-12-30'
 eventRecurring: false
 eventVenue: Zepp KL
 eventPerformer:
@@ -43,6 +43,8 @@ eventOrganizer:
   name: Live Nation Malaysia
   url: https://www.livenation.my/event/blue-25th-anniversary-tour-kuala-lumpur-tickets-edp1630573
 updatedDate: '2026-12-24'
+eventOffers:
+  url: https://www.livenation.my/event/blue-25th-anniversary-tour-kuala-lumpur-tickets-edp1630573
 ---
 
 ## A Sunday night date in January

@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-09'
 eventStartDate: '2027-01-07'
 eventEndDate: '2027-01-08'
-eventVerifiedOn: '2026-12-09'
+eventVerifiedOn: '2026-12-30'
 eventRecurring: false
 eventVenue: Tokyo Dome
 eventPerformer:
@@ -45,6 +45,8 @@ draft: false
 eventOrganizer:
   name: HYBE JAPAN
   url: https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan
+eventOffers:
+  url: https://tickets.kyodotokyo.com/txt2701
 ---
 
 ## Two January nights under the Big Egg

@@ -44,10 +44,13 @@ faq:
     a: It's the cool, dry season. Evenings are warm but comfortable outside, and indoor arenas are heavily air-conditioned.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-30'
 eventOrganizer:
   name: Live Nation Tero
   url: https://www.livenationtero.co.th/en/event/westlife-25-the-anniversary-world-tour-bangkok-tickets-edp1686411
+eventOffers:
+  url: https://www.livenationtero.co.th/en/event/westlife-25-the-anniversary-world-tour-bangkok-tickets-edp1686411
+eventVenue: Impact Arena, Muang Thong Thani
 ---
 
 ## A Monday night of key changes

@@ -11,6 +11,7 @@ eventRecurring: true
 eventOffers:
   free: true
   currency: PHP
+  url: https://iloilodirectory.com/dinagyang-2027-tickets/
 eventFactsAsked: true
 heroImage:
   url: https://upload.wikimedia.org/wikipedia/commons/1/1c/Kasadyahan.jpg
@@ -44,7 +45,7 @@ faq:
     a: Most stay in Iloilo Business Park or Smallville in Mandurriao, or downtown near Calle Real (J.M. Basa Street). Rooms fill fast on Dinagyang weekend.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-30'
 ---
 
 ## Saturday belongs to the towns

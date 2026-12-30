@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-09'
 eventStartDate: '2027-01-13'
 eventEndDate: '2027-01-13'
-eventVerifiedOn: '2026-12-09'
+eventVerifiedOn: '2026-12-30'
 eventRecurring: false
 eventVenue: The Novo
 eventOrganizer:
@@ -45,6 +45,8 @@ faq:
     a: L.A. LIVE has restaurants and bars on its plaza. Many K-pop fans head about three miles west to Koreatown on Wilshire Boulevard for late Korean barbecue, fried chicken and karaoke.
 aiGenerated: true
 draft: false
+eventOffers:
+  url: https://www.axs.com/events/1688807/wonho-2027-world-tour-noche-tickets
 ---
 
 ## A Wednesday night on Olympic Boulevard

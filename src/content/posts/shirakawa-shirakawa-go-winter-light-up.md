@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-09'
 eventStartDate: '2027-01-11'
 eventEndDate: '2027-01-31'
-eventVerifiedOn: '2026-12-09'
+eventVerifiedOn: '2026-12-30'
 eventRecurring: true
 eventVenue: 白川村荻町地区 (Ogimachi district, Shirakawa village)
 eventFactsAsked: true
@@ -40,6 +40,8 @@ draft: false
 eventOrganizer:
   name: 白川郷ライトアップ委員会 (Shirakawa-go Light-Up Committee), within the Shirakawa-go Tourist Association (白川郷観光協会)
   url: https://shirakawa-go.gr.jp/
+eventOffers:
+  url: https://shirakawa-go.gr.jp/en/events/142/
 ---
 
 ## Thatch, snow and two hours of light

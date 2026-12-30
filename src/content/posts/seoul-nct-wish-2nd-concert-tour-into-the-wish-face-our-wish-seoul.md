@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-09'
 eventStartDate: '2027-01-14'
 eventEndDate: '2027-01-16'
-eventVerifiedOn: '2026-12-09'
+eventVerifiedOn: '2026-12-30'
 eventRecurring: false
 eventVenue: Gocheok Sky Dome
 eventOrganizer:
@@ -50,6 +50,8 @@ faq:
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-24'
+eventOffers:
+  url: https://tkglobal.melon.com/
 ---
 
 ## Three nights under one roof

@@ -1,15 +1,15 @@
 ---
 title: 'Dinosaur Jr. Auckland: Dates, Tickets & Venue (Auckland)'
-description: Dinosaur Jr. Auckland is a headline show by the American alt-rock trio on Saturday, January 16, 2027, in the Great Hall of Auckland Town Hall on Queen Street, beside Aotea Square.
+description: The Dinosaur Jr. Auckland date is Thursday 16 September 2027, and the venue is Powerstation on Mount Eden Road, in the inner-city suburb of Mount Eden.
 country: New Zealand
 region: Auckland
 category: event
 pubDate: '2026-12-09'
-eventStartDate: '2027-01-16'
-eventEndDate: '2027-01-16'
-eventVerifiedOn: '2026-12-09'
+eventStartDate: '2027-09-16'
+eventEndDate: '2027-09-16'
+eventVerifiedOn: '2026-12-30'
 eventRecurring: false
-eventVenue: Great Hall, Auckland Town Hall
+eventVenue: Powerstation
 eventOffers:
   url: https://www.ticketmaster.co.nz
 eventPerformer:
@@ -34,82 +34,83 @@ gallery:
 tags:
   - auckland
   - event
-quickAnswer: Dinosaur Jr. Auckland is a headline show by the American alt-rock trio on Saturday, January 16, 2027, in the Great Hall of Auckland Town Hall on Queen Street, beside Aotea Square. Tickets and the event listing are published on ticketmaster.co.nz. This band is famously loud, so most regulars bring earplugs.
+quickAnswer: The Dinosaur Jr. Auckland date is Thursday 16 September 2027, and the venue is Powerstation on Mount Eden Road, in the inner-city suburb of Mount Eden. The show was moved from Saturday 16 January 2027 at Auckland Town Hall. What happens to tickets bought for the Town Hall date depends on the ticket seller that sold them.
 faq:
-  - q: When and where is Dinosaur Jr. playing in Auckland?
-    a: The Auckland date is Saturday, January 16, 2027. The venue is the Great Hall of Auckland Town Hall at 301–317 Queen Street, beside Aotea Square.
-  - q: Where are tickets sold?
-    a: Tickets are sold through Ticketmaster New Zealand at ticketmaster.co.nz. The event listing there shows the ticket categories, current prices and door times.
-  - q: How do I get to Auckland Town Hall by public transport?
-    a: For the Town Hall, take the train to Te Waihorotiu and use the Wellesley Street West exit. Many buses also stop on Queen Street and Wellesley Street, a few minutes from the entrance.
-  - q: Do I need earplugs for a Dinosaur Jr. show?
-    a: Most regular fans think so. The band is famous for playing at very high volume, and the Great Hall's tall shoebox shape carries sound strongly. Filtered musicians' earplugs cut the volume without muffling the guitars.
-  - q: Where can I eat or drink before or after the show?
-    a: Karangahape Road (K Road), at the top of Queen Street, has independent bars and late kitchens. The streets around Aotea Square and Lorne Street have quick casual eateries, and Britomart and the Viaduct offer waterfront dining downhill.
+  - q: When and where is Dinosaur Jr.'s Auckland show?
+    a: The date is Thursday 16 September 2027, and the venue is Powerstation on Mount Eden Road, Mount Eden. It was rescheduled from Saturday 16 January 2027 at Auckland Town Hall.
+  - q: Are tickets for the Town Hall date valid at Powerstation?
+    a: That depends on the ticket seller that sold the original ticket. Its terms for the rescheduled show decide whether tickets carry over or can be refunded.
+  - q: How do I get to Powerstation?
+    a: It is on Mount Eden Road, a short trip from Auckland's city centre. Buses run along the road, and Auckland Transport's journey planner shows the current routes. Many gig-goers take a taxi or rideshare because nearby parking is limited.
+  - q: What is the weather like in Auckland in September?
+    a: It is early spring. Daytime highs are usually around 15°C (59°F), and evenings are cooler and often showery, so a light waterproof layer is useful.
+  - q: Is there anything to do near the venue before the show?
+    a: Mount Eden Village, further up Mount Eden Road, has cafés, restaurants and pubs. In daylight, you can walk up the volcanic cone of Maungawhau / Mount Eden to see the crater and city views.
 aiGenerated: true
 draft: false
 eventOrganizer:
   name: Frontier Touring
   url: https://www.frontiertouring.com
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-30'
 ---
-## Saturday night under the clock tower
+## A school night on Mount Eden Road
 
-Three people make this much noise. The Auckland date is Saturday, January 16, 2027, and the venue is the Great Hall inside Auckland Town Hall. That's the Edwardian building with the clock tower on Queen Street.
+The date has moved, and so has the room. Dinosaur Jr.'s Auckland show is now on Thursday 16 September 2027 at Powerstation. It was first billed for Saturday 16 January 2027 at Auckland Town Hall.
 
-It's a headline show, so the night belongs to Dinosaur Jr. Mid-January is high summer in Auckland. The evening is usually still light when people gather on the steps, and the city centre is busy with the school-holiday crowd.
+That swap changes almost everything about the night. You trade a summer Saturday on Queen Street for a spring midweek gig in Mount Eden. You also trade a grand civic hall for one of the city's longest-running rock venues. For a band this loud, plenty of fans would say the second room suits them better.
 
-## Three people, a wall of amplifiers
+## From Town Hall to Powerstation
 
-Dinosaur Jr. formed in Amherst, Massachusetts, in 1984. J Mascis plays guitar and sings, Lou Barlow plays bass and Murph plays drums. That original trio split in the late 1980s and reunited in 2005. They have kept recording and touring together ever since.
+The two buildings could hardly be more different. Auckland Town Hall opened in 1911 on Queen Street. It is an Edwardian building with a formal auditorium and a huge pipe organ. It hosts orchestras as often as it hosts guitar bands.
 
-The band's reputation rests on volume and fuzz. Mascis is known for long, melodic guitar solos played through stacks of amplifiers, over vocals that sound half-asleep. Fans tend to know these songs best:
+Powerstation sits a few kilometres away on Mount Eden Road. For decades it has been a stop for touring indie, punk and metal acts at club scale. It is a dark, close room where the stage is never far away.
 
-- "Freak Scene" and "Just Like Heaven" (the Cure cover), both from the late-1980s SST years
-- "The Wagon" and "Start Choppin'", from the early-1990s major-label run
-- "Feel the Pain", the band's best-known 1990s single
+For anyone who bought into the January show, the practical upshot is simple:
 
-No setlist is published in advance. On recent tours the band has mixed newer material with a run of those older songs. Expect a sweaty, standing-room kind of energy even in a formal hall.
+- **New day:** a Thursday, not a Saturday
+- **New season:** early spring rather than midsummer
+- **New district:** Mount Eden rather than the Queen Street end of the city centre
+- **New scale:** a club-sized room instead of a concert hall
 
-## Fuzz in a Gewandhaus-shaped room
+## Why the volume matters here
 
-The Great Hall is an odd home for a band this loud. That's a big part of the appeal. Auckland Town Hall opened in 1911, and the Great Hall was modelled on the Gewandhaus concert hall in Leipzig. It's a tall, narrow "shoebox", the classic shape for orchestral acoustics.
+Dinosaur Jr. are famous for being loud. J Mascis built the band's sound on walls of guitar, and the stacks of amplifiers behind him have long been part of the legend. In a smaller room, that sound has fewer places to go.
 
-Inside, you get a long rectangular floor, a horseshoe balcony on three sides and ornate plaster detailing. A towering concert pipe organ fills the wall behind the stage. A room built to carry a string section a long way does the same thing to guitar distortion. Sound arrives fast and stays in the room.
+The band formed in Amherst, Massachusetts, in 1984. Their early records helped shape American alternative rock: *You're Living All Over Me* (1987), *Bug* (1988), and then *Green Mind* and *Where You Been* in the early 1990s. The classic trio of Mascis, Lou Barlow and Murph reunited in 2005 and has kept recording since then.
 
-How the night feels depends on where you stand or sit. The floor puts you in the full blast from the amplifiers. The balcony gives you a sightline over the crowd and a little more air between you and the stage.
+No setlist exists until the night itself. Still, these are the songs older fans tend to talk about:
 
-## Tickets and the Ticketmaster listing
+- "Freak Scene", the most-loved track from *Bug*
+- "Feel the Pain" and "Start Choppin'", the band's 1990s radio songs
+- Their cover of The Cure's "Just Like Heaven"
+- Long guitar solos that drift well past the length of the recorded versions
 
-Tickets for Dinosaur Jr. Auckland are sold through Ticketmaster New Zealand at ticketmaster.co.nz. The event page there carries the ticket categories, prices and door times for the night. The ticket itself shows which part of the hall it covers.
+## Getting to Mount Eden Road
 
-Resale through unofficial sites is common for shows in a hall this size. Ticketmaster's own listing is the source that matches what staff scan at the door. Fans coming from overseas or from outside Auckland usually keep the mobile ticket downloaded, because phone signal inside a packed stone building can be patchy.
+Powerstation is on Mount Eden Road, on the stretch running from the city fringe towards Mount Eden Village. Buses run up and down the road from the city centre. Auckland Transport's journey planner shows the current routes and stops from wherever you are staying.
 
-## Getting to Queen Street
+Rail around this part of the city has been rebuilt as part of the City Rail Link works. So it pays to use the journey planner rather than an old map. Lots of concertgoers simply take a taxi or rideshare, because the trip from the central city is short. Street parking nearby is limited, and many gig-goers leave the car at home.
 
-The Town Hall is on Queen Street next to Aotea Square. Auckland's main shopping street climbs uphill from the harbour to the building.
+September is early spring in Auckland. Daytime highs are usually in the mid-teens, around 15°C (59°F), and evenings are cooler and often showery. A light waterproof layer is what most locals carry, because it is easy to tie round your waist once the room heats up.
 
-- **Train:** Get off at Te Waihorotiu and take the Wellesley Street West exit for Aotea Square and the Town Hall.
-- **Bus:** Many city-centre routes run along Queen Street, Wellesley Street and Symonds Street, all within a few minutes' walk.
-- **Car:** The Civic car park sits beneath the Aotea Square area. On a Saturday night it shares demand with the Aotea Centre and the Civic Theatre.
-- **Ferry:** Visitors staying on the North Shore or Waiheke usually come in through the Downtown Ferry Terminal near Britomart.
+## Tickets for the moved date
 
-Rideshare drop-offs usually happen on Queen Street itself or on Wellesley Street. That's quicker than trying to turn into the square.
+The rescheduling decides what happens to existing tickets. Anyone holding a ticket for the 16 January Town Hall show has the terms set by the ticket seller that sold it. Rescheduled shows often carry tickets over or offer refunds, but the seller's terms are the ones that count.
 
-## Doors, earplugs and the Aotea Square crowd
+New tickets for the Powerstation date come through the show's promoter and the venue's own channels. Treat resale offers on social media with care. They are where counterfeit tickets usually turn up for a well-known act in a small room.
 
-A show this loud has its own routines. Regulars at Dinosaur Jr. gigs treat earplugs as standard kit, the same as a phone and a ticket. The band's volume is part of its legend, and that's not marketing. Musicians' foam or filtered plugs take the edge off without making the guitars sound muffled.
+## Earplugs, EFTPOS and the bar queue
 
-People usually gather in Aotea Square and on the Town Hall steps before doors open. They head in once the queue starts moving. Bags tend to be kept small, since venue security checks them at the entrance. Most fans who want a spot near the front of the floor are in the queue well before the doors open.
+A few local habits make the night easier. Seasoned fans of this band nearly always bring earplugs, and plenty use the filtered musician's kind so the music stays clear. Near the front of a club room, Mascis's amps will be the loudest thing many people hear all year.
 
-Payment at the bars inside is almost entirely by card or phone, as it is across most of New Zealand. Tipping isn't expected at the bar. Kiwi gig crowds are generally relaxed: people chat between songs, and many drift toward the bar during the quieter newer material, then push forward for the big songs.
+Paying in New Zealand is mostly contactless. EFTPOS and tap-to-pay cards work at nearly every bar. Tipping isn't expected, so nobody hovers at the counter waiting for it.
 
-The crowd leaves fast once the lights come up. Queen Street outside the Town Hall and the bus stops on Wellesley Street fill within minutes. Visitors heading back to the waterfront usually walk downhill to Britomart rather than wait.
+Bar queues at gigs here are loose rather than strict lines. People wait their turn along the counter and catch the bartender's eye without waving cash. Between the support act and the headliner is when the bar gets busiest. Lots of people buy their drink during the support set to keep their spot later on.
 
-## Before and after: K Road to the waterfront
+On a Thursday, most of the crowd has work or study the next morning. Gig-goers usually leave straight after the encore, so expect a rush for rideshares on Mount Eden Road.
 
-The Town Hall sits at a useful spot between two very different parts of town. Uphill, Karangahape Road, known locally as K Road, runs along the ridge at the top of Queen Street. It's Auckland's strip of independent bars, late kitchens and small music venues, and it's where much of a gig crowd ends up afterwards.
+## Mount Eden before the doors
 
-Downhill, the restaurants around Britomart, the Viaduct and Wynyard Quarter make for slower pre-show dinners by the water. Closer in, the streets around Aotea Square and Lorne Street have plenty of quick, casual Asian eateries. They suit anyone who wants food without walking far from the hall.
+The suburb gives you plenty to do before the show. Further up Mount Eden Road, Mount Eden Village has a cluster of cafés, restaurants and pubs that people use for a meal before a gig. The neighbourhood is mostly old wooden villas and small shopfronts, and it feels calmer than the central city.
 
-If you're making a weekend of it, Auckland in mid-January is at its summer best. The Hauraki Gulf ferries, the beaches at Takapuna or Mission Bay and the walk up Maungawhau / Mount Eden all fit comfortably into the day before the show.
+Above it all rises Maungawhau / Mount Eden, the dormant volcanic cone with Auckland's best-known crater. The summit is a walk in daylight, not after dark. Anyone in town for the day often climbs it in the afternoon and comes back down for dinner. Kingsland, just across from Eden Park, has more bars within a short ride.

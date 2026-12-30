@@ -41,7 +41,9 @@ faq:
     a: The tour organiser and the Copernicus Center are the official sources for ticket links, seating plans and door times for the Chicago date.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-09'
+eventVerifiedOn: '2026-12-30'
+eventOffers:
+  url: https://copernicuscenter.org/evnne-fan-concert-one-take-north-america-at-the-gateway-theater-at-copernicus-center/
 ---
 
 ## A Friday night on Lawrence Avenue

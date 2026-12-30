@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-06'
 eventStartDate: '2027-01-24'
 eventEndDate: '2027-01-24'
-eventVerifiedOn: '2026-12-06'
+eventVerifiedOn: '2026-12-30'
 eventRecurring: false
 eventVenue: Dubai Opera
 eventOffers:

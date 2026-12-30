@@ -36,8 +36,10 @@ faq:
     a: 'Late January is dry season: cool, dry mornings and hot, sunny afternoons, with rain unusual. The course is flat, so heat and dust are the main challenges, not climbing.'
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-30'
 updatedDate: '2026-12-24'
+eventOffers:
+  url: https://ultratrail-angkor.com/?page_id=8359&lang=en
 ---
 
 Red dust, sandstone and still water. Those are the three surfaces that define a run through Angkor. The park's dirt tracks are packed laterite, the colour of rust, and they cut through forest and rice paddies. Wide moats sit around twelfth-century temple walls.

@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-06'
 eventStartDate: '2027-01-29'
 eventEndDate: '2027-01-30'
-eventVerifiedOn: '2026-12-06'
+eventVerifiedOn: '2026-12-30'
 eventRecurring: false
 eventVenue: SM Mall of Asia Arena
 eventOrganizer:
@@ -46,6 +46,8 @@ faq:
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-24'
+eventOffers:
+  url: https://www.livenation.ph/sm-mall-of-asia-arena-tickets-vdp764214
 ---
 
 ## Two nights on Manila Bay

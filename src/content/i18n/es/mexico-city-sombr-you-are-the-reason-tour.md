@@ -1,69 +1,70 @@
 ---
 lang: es
 slug: mexico-city-sombr-you-are-the-reason-tour
-srcHash: '5da11ffd0f6a'
-title: 'Sombr: You Are the Reason Tour: fechas, entradas y recinto (Ciudad de México)'
-description: La gira You Are the Reason Tour de Sombr llega el 29 de enero de 2027 al Pepsi Center WTC, en la colonia Nápoles de la Ciudad de México.
-quickAnswer: La gira You Are the Reason Tour de Sombr llega el 29 de enero de 2027 al Pepsi Center WTC, en la colonia Nápoles de la Ciudad de México. Esta arena cubierta forma parte del complejo World Trade Center, sobre la avenida Insurgentes Sur. La estación Poliforum de la Línea 1 del Metrobús queda a pocos pasos.
+srcHash: 'a7335a7732f2'
+title: 'Sombr: You Are the Reason Tour en Ciudad de México: fechas, boletos y recinto'
+description: Las fechas del You Are the Reason Tour de Sombr en Ciudad de México son el 29 y el 30 de enero de 2027. El recinto es el Pepsi Center WTC y Florence Road es el grupo telonero.
+quickAnswer: Las fechas del You Are the Reason Tour de Sombr en Ciudad de México son el 29 y el 30 de enero de 2027. El recinto es el Pepsi Center WTC y Florence Road es el grupo telonero. Se trata de una sala cubierta situada dentro del complejo del World Trade Center, sobre la avenida Insurgentes Sur, en la colonia Nápoles. En su sitio oficial, el artista publica las fechas de la gira junto con los enlaces para comprar boletos.
 faq:
-  - q: ¿Cuándo y dónde actúa Sombr en la Ciudad de México?
-    a: Su gira mundial You Are the Reason lo lleva al Pepsi Center WTC el 29 de enero de 2027. La arena se encuentra dentro del complejo World Trade Center, sobre la avenida Insurgentes Sur, en la colonia Nápoles.
-  - q: ¿Cuál es la parada de transporte público más cercana al Pepsi Center WTC?
-    a: 'La estación Poliforum de la Línea 1 del Metrobús, en Insurgentes Sur, prácticamente frente al complejo del WTC. El Metrobús no admite efectivo: se paga con la Tarjeta de Movilidad Integrada, que es recargable.'
-  - q: ¿Cómo suele volver el público a casa después del concierto?
-    a: Muchos toman la Línea 1 del Metrobús de regreso hacia el norte por Insurgentes. Quienes prefieren Uber o DiDi suelen caminar unas cuadras hacia el interior de Nápoles o de Del Valle antes de pedir el coche. Así evitan el atasco y las tarifas dinámicas de la salida de la arena.
-  - q: ¿Dónde conviene alojarse para el concierto?
-    a: Los visitantes suelen hospedarse en la Roma Norte o en la Condesa. En ambas colonias abundan los sitios para comer y tomar algo, y las dos están sobre el recorrido de la Línea 1 del Metrobús, que baja directamente hasta el recinto.
-  - q: ¿Qué ropa conviene llevar a un concierto en enero en la Ciudad de México?
-    a: 'Aunque los días de enero son templados, por la altitud de la ciudad las noches resultan frías. La mayoría del público lleva una prenda ligera de abrigo: dentro de la arena hace calor, pero a la salida el aire de la noche se nota.'
+  - q: ¿Cuáles son las fechas y el recinto de Sombr en Ciudad de México?
+    a: Las fechas son el 29 y el 30 de enero de 2027. Ambas noches tienen como recinto el Pepsi Center WTC, que se encuentra dentro del complejo del World Trade Center, sobre la avenida Insurgentes Sur, en la colonia Nápoles.
+  - q: ¿Quién abre el concierto?
+    a: En el You Are the Reason Tour, el grupo telonero es Florence Road. Su actuación precede a la de Sombr, que es el artista principal.
+  - q: ¿Cómo se suele llegar al Pepsi Center WTC?
+    a: La mayoría del público se desplaza en Uber, DiDi o taxi. Otra opción es el Metrobús, que recorre la avenida Insurgentes y pasa frente al WTC. Su carril exclusivo sigue avanzando aunque el tráfico del viernes por la tarde esté detenido.
+  - q: ¿Dónde se venden los boletos?
+    a: En el sitio oficial del artista figuran todas las fechas de la gira, cada una con un enlace a la boletera correspondiente. Los precios y las categorías de boletos aparecen en la página del evento de dicha boletera.
+  - q: ¿Qué más hay cerca del recinto?
+    a: En los terrenos del WTC se alza el Polyforum Siqueiros, que alberga un enorme mural de David Alfaro Siqueiros. Más abajo, sobre Insurgentes Sur, está el Parque Hundido. Para comer o tomar algo, las colonias Roma y Condesa quedan a un breve trayecto hacia el norte.
 ---
 
-## Una noche en Insurgentes Sur
+## Dos noches sobre Insurgentes
 
-La cita es el viernes 29 de enero de 2027. Sombr, el cantautor neoyorquino cuyas desgarradoras canciones de desamor, envueltas en sintetizadores, conquistaron teléfonos y listas de reproducción, trae al Pepsi Center WTC su gira mundial You Are the Reason. Es su única parada en la Ciudad de México.
+La gira hace en Ciudad de México una parada de dos noches. Las fechas son el 29 y el 30 de enero de 2027, y en ambas el recinto es el Pepsi Center WTC. Florence Road acompaña la gira como grupo telonero.
 
-Lo previsible es una sala repleta de gente que se sabe cada letra. Temas como "back to friends" y "undressed" crecieron al calor de los videos cortos, de modo que el público suele corear los estribillos por encima del propio equipo de sonido.
+Detrás del nombre artístico de Sombr está Shane Boose, cantautor neoyorquino. Sus canciones, grabadas en su propia habitación, se difundieron por TikTok antes de llegar a la radio; sobre todo "back to friends" y "undressed". Son precisamente esas dos las que buena parte del público capitalino suele saberse de memoria, y el coro colectivo acostumbra a sonar en inglés, pero con acento chilango.
 
-## Dentro del complejo del WTC
+Cuando un artista suma una segunda fecha en una ciudad, normalmente es porque la primera se agotó deprisa. Eso también significa que muchos amigos que se quedaron sin entrada para el viernes terminan yendo el sábado.
 
-El Pepsi Center WTC es una arena cubierta integrada en el World Trade Center de México, esa alta torre de cristal que domina el perfil de la colonia Nápoles, en la alcaldía Benito Juárez. En lugar de alzarse como un edificio independiente, la arena ocupa la base del complejo y queda encajada en la manzana del centro de convenciones.
+## Así es el Pepsi Center WTC
 
-Justo al lado se levanta el Polyforum Cultural Siqueiros. Sus muros exteriores, de múltiples caras, están cubiertos de murales de David Alfaro Siqueiros, y en su interior alberga su monumental "La Marcha de la Humanidad". Muchos asistentes quedan de verse frente a este edificio pintado: es imposible no verlo.
+El Pepsi Center WTC es una sala de conciertos cubierta integrada en el World Trade Center de la Ciudad de México. Hablamos de la alta torre de Insurgentes Sur que lleva décadas dominando el horizonte de la colonia Nápoles. Como la sala ocupa la base del complejo, al público no le toca cruzar una explanada abierta: el acceso discurre junto a los salones de convenciones y las rampas del estacionamiento de la torre.
 
-En el interior hay una pista general frente al escenario, rodeada de gradas escalonadas. Para tratarse de una arena, desde las gradas se ve el escenario bastante de cerca.
+Para lo que se estila en la capital, es un recinto de tamaño medio. Supera con creces a cualquier club, aunque queda muy lejos de las dimensiones de estadio del Palacio de los Deportes. Esa escala le sienta bien a un artista cuyas canciones se sostienen en una voz y una guitarra, y desde casi cualquier punto de la pista el escenario queda lo bastante cerca como para distinguir las caras.
 
-## Cómo llegar a la colonia Nápoles
+En los mismos terrenos del WTC se levanta el Polyforum Siqueiros, cubierto por paneles pintados de colores vivos. En su interior se encuentra *La marcha de la humanidad*, el enorme mural de David Alfaro Siqueiros. Quienes llegan con luz de día suelen rodear el edificio antes de dirigirse a las puertas.
 
-Lo más sencillo es bajar en línea recta por Insurgentes Sur. La **Línea 1 del Metrobús**, la de los autobuses articulados rojos que circulan por su propio carril central, para en la estación **Poliforum**, prácticamente frente al complejo. Desde la Roma, la Condesa o la Zona Rosa basta con un trayecto directo hacia el sur, sin transbordos.
+## Cómo llegar a Nápoles
 
-El público también recurre a otras opciones:
+El WTC está en la alcaldía Benito Juárez, sobre la avenida Insurgentes Sur, en la zona de la ciudad que queda entre la Condesa y Coyoacán. Por el centro de Insurgentes corre el corredor del Metrobús, que pasa justo frente al complejo. Desde la Roma, la Condesa y la Zona Rosa, es la conexión en transporte público más sencilla.
 
-- **Línea 1 del Metrobús desde el norte**: las estaciones Insurgentes, Glorieta de Insurgentes y las de la Roma conectan sin cambios.
-- **Viajes por aplicación**: Uber y DiDi tienen mucha presencia en toda la ciudad. Eso sí, cerca de la hora del concierto los descensos sobre la propia avenida Insurgentes se complican.
-- **A pie**: desde el sur de la Condesa o desde Del Valle, el paseo es llano y transcurre por calles laterales arboladas.
+La mayoría de los asistentes recurre a aplicaciones de transporte como Uber y DiDi, o bien a los taxis con taxímetro de la ciudad. El tráfico de Insurgentes un viernes por la tarde tiene fama de ser lentísimo. Por eso muchos de quienes vienen del centro prefieren el Metrobús: su carril exclusivo sigue avanzando cuando los coches ya no se mueven.
 
-Al sur del WTC, en la colonia Ciudad de los Deportes, se encuentran la Plaza México, la enorme plaza de toros, y el Estadio Ciudad de los Deportes. Algo más al sur por Insurgentes queda el Parque Hundido, un parque a desnivel poblado de árboles centenarios.
+## Boletos y orden del espectáculo
 
-## Cómo salir de Nápoles después del bis
+En su sitio oficial, el artista publica las fechas del You Are the Reason Tour con un enlace a la boletera de cada ciudad, Ciudad de México incluida. Las categorías de boletos, los precios y la hora de apertura de puertas figuran en la página del evento de la boletera y en el propio boleto.
 
-Aquí el verdadero arte está en volver a casa. Miles de personas desembocan a la vez en Insurgentes y los precios de los viajes por aplicación se disparan. Los habituales suelen caminar dos o tres cuadras hacia el interior de Nápoles o de Del Valle antes de pedir el coche, porque en las calles residenciales, más tranquilas, la recogida es mucho más rápida que a las puertas de la arena.
+La noche sigue el orden habitual de este tipo de conciertos:
 
-El Metrobús funciona con la Tarjeta de Movilidad Integrada, la tarjeta recargable del transporte de la ciudad, y a bordo no se acepta efectivo. Los capitalinos la recargan con antelación en las máquinas de las estaciones para no acabar haciendo fila frente a una de ellas al terminar el concierto.
+- Apertura de puertas en la pista y en las zonas con asiento
+- Actuación de Florence Road como teloneros
+- Cierre de la noche a cargo de Sombr
 
-Otras costumbres locales que vale la pena imitar:
+## La vuelta a casa tras el bis
 
-- **Vocabulario**: en México las entradas se llaman *boletos* y la ventanilla de venta, *taquilla*.
-- **Comida callejera**: las noches de concierto suelen instalarse puestos de tacos y de *esquites* alrededor de los grandes recintos. En ellos lo habitual es pagar con billetes y monedas pequeños, mientras que los viajes por aplicación y la mayoría de los restaurantes aceptan tarjeta.
-- **Mercancía**: en la banqueta de afuera se venden camisetas no oficiales; el puesto oficial está dentro.
+A medianoche, Insurgentes se llena de gente con el teléfono en alto. En cuanto termina la última canción, las tarifas de los viajes por aplicación se disparan y los puntos de recogida alrededor del WTC se saturan. Muchos asistentes caminan unas cuadras por Insurgentes o se meten en las calles más tranquilas de Nápoles antes de pedir el coche, y así suelen conseguir que los recojan antes.
 
-## Qué ponerse en una noche de enero a gran altitud
+Algunas costumbres que facilitan una noche de concierto en la capital:
 
-La Ciudad de México se encuentra a unos 2,240 metros de altitud. Enero cae en plena temporada seca, con días despejados y noches francamente frías. Dentro, la arena se caldea enseguida en cuanto se llena la pista, pero afuera, pasada la medianoche, el termómetro puede bajar de los diez grados.
+- **Pagos:** en las barras y en los puestos de mercancía del recinto se aceptan tarjetas, pero los vendedores ambulantes de afuera y muchos puestos de tacos solo cobran en efectivo, en pesos.
+- **Vocabulario:** la boletería se llama *la taquilla*, y a los puestos de mercancía oficial se les suele decir simplemente *merch*.
+- **Clima:** las noches de enero en la capital son frescas y con frecuencia bajan hasta unos 6 °C. Aunque dentro de la sala hace calor, lo normal es llevar una chamarra para la salida.
+- **Mercancía:** las filas en los puestos suelen ser más cortas durante la actuación de los teloneros.
 
-La mayoría del público lleva una prenda ligera que pueda atarse a la cintura durante el concierto. La altitud, además, sorprende a muchos visitantes: un día entero caminando seguido de una noche de saltos y gritos pasa factura, y los viajeros con experiencia beben más agua de lo que beberían a nivel del mar.
+El público mexicano es famoso por cantar a todo pulmón y por corear consignas entre canción y canción. Sumarse forma parte de la experiencia.
 
-## Para aprovechar el fin de semana
+## Antes y después, sobre Insurgentes Sur
 
-Al ser viernes, el fin de semana queda libre. Como Nápoles es una colonia sobre todo residencial, los visitantes suelen instalarse en la Roma Norte o en la Condesa. Ambas quedan a un trayecto directo en Metrobús por Insurgentes y están llenas de cafés, bares y taquerías abiertas hasta tarde.
+Alrededor del WTC abundan los locales que cierran tarde. Antes del concierto, lo habitual es comer en las taquerías y fondas de Insurgentes o de la cuadrícula de calles de la colonia Nápoles. El clásico son los *tacos al pastor*, asados en trompo vertical, seguidos muy de cerca por las *quesadillas* y las *tortas*.
 
-El sábado, los murales del Polyforum merecen una visita con calma a la luz del día. Las plazas de Coyoacán están a un corto trayecto hacia el sureste. En cuanto al resto de la gira, los canales oficiales de Sombr recogen todas las ciudades con sus enlaces de venta de entradas.
+Más al sur por Insurgentes se encuentra el Parque Hundido, un parque a desnivel con réplicas de esculturas prehispánicas. Si se aloja cerca, es una parada tranquila para hacer de día. La mayoría de los visitantes pasa la semana en la Roma y la Condesa, a un breve trayecto hacia el norte. En sus calles arboladas hay bares que siguen llenos cuando termina el concierto.

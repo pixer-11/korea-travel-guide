@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-09'
 eventStartDate: '2027-01-06'
 eventEndDate: '2027-01-06'
-eventVerifiedOn: '2026-12-09'
+eventVerifiedOn: '2026-12-30'
 eventRecurring: false
 eventPerformer:
   name: ONEWE
@@ -44,6 +44,9 @@ draft: false
 eventOrganizer:
   name: Leo Presents
   url: https://www.leopresents.com/
+eventOffers:
+  url: https://www.ticketweb.com/event/2027-onewe-6th-live-concert-kaye-playhouse-at-hunter-college-tickets/15093983
+eventVenue: Kaye Playhouse at Hunter College
 ---
 
 ## Opening night of a 15-city run

@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-06'
 eventStartDate: '2027-01-26'
 eventEndDate: '2027-01-26'
-eventVerifiedOn: '2026-12-06'
+eventVerifiedOn: '2026-12-30'
 eventRecurring: true
 eventVenue: Sydney Harbour
 eventOrganizer:

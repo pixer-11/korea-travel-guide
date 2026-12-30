@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-06'
 eventStartDate: '2027-01-23'
 eventEndDate: '2027-01-24'
-eventVerifiedOn: '2026-12-06'
+eventVerifiedOn: '2026-12-30'
 eventRecurring: true
 eventVenue: Tokyo Dome
 eventOrganizer:
@@ -40,6 +40,8 @@ faq:
     a: Tokyo Dome City surrounds the stadium, with shops, restaurants and amusement rides. Koishikawa Korakuen, a 17th-century landscape garden, sits just west of the dome.
 aiGenerated: true
 draft: false
+eventOffers:
+  url: https://lapone.jp/feature/laposta2027
 ---
 
 ## Two nights, one label

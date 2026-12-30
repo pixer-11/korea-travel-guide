@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-09'
 eventStartDate: '2027-01-24'
 eventEndDate: '2027-01-24'
-eventVerifiedOn: '2026-12-09'
+eventVerifiedOn: '2026-12-30'
 eventRecurring: true
 eventVenue: Arcos de Zapopan 2a. Sección
 eventOrganizer:
@@ -40,6 +40,8 @@ faq:
     a: The Basílica de Zapopan is a few stops south on Line 3 at Zapopan Centro, and the plaza in front of it is lively on Sundays. Central Guadalajara, with the cathedral and the Hospicio Cabañas, is further along the same line.
 aiGenerated: true
 draft: false
+eventOffers:
+  url: https://www.asdeporte.com/eventos
 ---
 
 ## A Sunday distance for everyone

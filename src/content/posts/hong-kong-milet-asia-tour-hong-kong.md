@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-09'
 eventStartDate: '2027-01-24'
 eventEndDate: '2027-01-24'
-eventVerifiedOn: '2026-12-09'
+eventVerifiedOn: '2026-12-30'
 eventRecurring: false
 eventVenue: AsiaWorld-Arena
 eventPerformer:
@@ -40,6 +40,8 @@ faq:
     a: 'No setlist is published in advance. Her best-known songs include "Kizuna no Kiseki" with MAN WITH A MISSION (Demon Slayer), "Anytime Anywhere" (Frieren: Beyond Journey''s End) and her debut EP "inside you".'
 aiGenerated: true
 draft: false
+eventOffers:
+  url: https://www.ticketflap.com/
 ---
 
 ## A Sunday night out by the runway

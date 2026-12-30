@@ -7,12 +7,13 @@ category: event
 pubDate: '2026-12-09'
 eventStartDate: '2027-01-13'
 eventEndDate: '2027-01-14'
-eventVerifiedOn: '2026-12-09'
+eventVerifiedOn: '2026-12-30'
 eventRecurring: true
 eventVenue: InterContinental Citystars Cairo
 eventOffers:
   free: true
   currency: EGP
+  url: https://egypt.denimsandjeans.com/invite.php
 eventFactsAsked: true
 heroImage:
   url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Cairo_skyline_%2814609334379%29.jpg/3840px-Cairo_skyline_%2814609334379%29.jpg'

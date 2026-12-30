@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-09'
 eventStartDate: '2027-01-29'
 eventEndDate: '2027-01-31'
-eventVerifiedOn: '2026-12-09'
+eventVerifiedOn: '2026-12-30'
 eventRecurring: true
 eventFactsAsked: true
 heroImage:
@@ -35,6 +35,8 @@ faq:
     a: Cold, often rainy and occasionally snowy. A warm waterproof layer is useful for getting between the venue, ferries and the sights.
 aiGenerated: true
 draft: false
+eventOffers:
+  url: https://www.wkf.net/karate-one/championship/!/449/2027-karate-one-premier-league-istanbul
 ---
 
 ## Three days on the mats

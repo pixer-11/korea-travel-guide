@@ -38,7 +38,7 @@ faq:
     a: January is in the dry season, so rain is rare. Afternoons on the outdoor courts are still hot, so day-session spectators usually bring hats, sunscreen and water.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-30'
 updatedDate: '2026-12-28'
 ---
 

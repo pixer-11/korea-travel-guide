@@ -19867,5 +19867,59 @@
       "getting": "距离最近的机场是比萨机场，约25公里（15英里）外。旅客通常先乘火车抵达比萨中央车站（Pisa Centrale），再换乘沿海岸行驶的区域列车前往维亚雷焦。小城同时也坐落在比萨至拉斯佩齐亚及热那亚的主干铁路线上，自己的火车站距市中心仅几步之遥。",
       "days": "这座小城的主要看点——沙滩、海滨大道与历史中心——大约两到三天便可轻松游览完毕。"
     }
+  },
+  "Angoulême": {
+    "en": {
+      "blurb": "Angoulême is a fortified hilltop town in southwestern France, perched above a bend in the Charente River in the Charente department of Nouvelle-Aquitaine. Known as \"the city of image\" for its deep ties to illustrated art, it combines ramparts, cathedrals and steep stone streets with a long-standing reputation as a centre of print and graphic culture.",
+      "getting": "Angoulême sits directly on the Paris to Bordeaux main rail line, with direct high-speed trains from Paris taking an average of 2h 50m to travel from Angoulême to Paris by train, over a distance of around 244 miles (392 km), about 392km (244 miles). Travellers flying in typically connect through Bordeaux airport, then continue by train or road, as the nearest airport with substantial commercial service to Angoulême is Bordeaux-Mérignac, roughly 113km (70 miles) away.",
+      "days": "Two to three days is enough to explore the old town's ramparts, museums and riverside quarters at an easy pace."
+    },
+    "ko": {
+      "blurb": "앙굴렘은 프랑스 남서부에 위치한 성채 도시로, 누벨아키텐 지역 샤랑트 주의 샤랑트 강이 굽이치는 지점 위 언덕에 자리하고 있습니다. 삽화 예술과의 깊은 인연으로 \"이미지의 도시\"라 불리는 이곳은 성벽과 대성당, 가파른 돌길이 어우러져 있으며, 오랫동안 인쇄 및 그래픽 문화의 중심지로 명성을 쌓아 왔습니다.",
+      "getting": "앙굴렘은 파리와 보르도를 잇는 주요 철도 노선 위에 바로 위치해 있으며, 파리에서 출발하는 고속열차를 이용하면 약 244마일(392km) 거리를 평균 2시간 50분 만에 주파할 수 있습니다. 항공편을 이용하는 여행객은 보통 보르도 공항을 경유한 뒤 기차나 도로로 이동하게 되는데, 앙굴렘과 가장 가까우면서 상업 노선이 충실한 공항은 약 113km(70마일) 떨어진 보르도-메리냑(Bordeaux-Mérignac) 공항입니다.",
+      "days": "구시가지의 성벽과 박물관, 강변 지구를 여유롭게 둘러보기에는 2~3일이면 충분합니다."
+    },
+    "ja": {
+      "blurb": "アングレームは、フランス南西部、ヌーヴェル＝アキテーヌ地域圏シャラント県に位置する、丘の上に築かれた城塞都市です。シャラント川の蛇行を見下ろす高台に広がり、「イメージの街」として知られるとおり、挿絵芸術との深い結びつきを持っています。城壁や大聖堂、急な石畳の坂道が、印刷・グラフィック文化の中心地としての長い伝統と見事に調和しています。",
+      "getting": "アングレームは、パリとボルドーを結ぶ幹線鉄道の沿線上に位置しており、パリから直通の高速列車（TGV）をご利用いただけます。アングレーム・パリ間は約392km（244マイル）の距離があり、所要時間は平均して2時間50分ほどです。飛行機でお越しの場合は、通常ボルドー空港で乗り継ぎ、その後は鉄道または陸路でアングレームへ向かうことになります。アングレームから本格的な商業便が利用できる最寄りの空港はボルドー＝メリニャック空港で、距離にして約113km（70マイル）離れています。",
+      "days": "旧市街の城壁や美術館、川沿いの地区をゆったりと巡るには、2〜3日あれば十分です。"
+    },
+    "es": {
+      "blurb": "Angulema es una localidad fortificada erigida sobre una colina en el suroeste de Francia, asomada a un meandro del río Charente, en el departamento de Charente, dentro de la región de Nueva Aquitania. Conocida como \"la ciudad de la imagen\" por su estrecha vinculación con el arte ilustrado, combina murallas, catedrales y empinadas calles de piedra con una larga tradición como centro de la cultura impresa y gráfica.",
+      "getting": "Angulema se encuentra directamente sobre la línea ferroviaria principal que une París con Burdeos. Los trenes de alta velocidad directos desde París tardan, en promedio, 2 h 50 min en cubrir el trayecto entre Angulema y París, a lo largo de unos 392 km (244 millas). Quienes viajan en avión suelen hacer escala en el aeropuerto de Burdeos y continuar después en tren o por carretera, ya que el aeropuerto con mayor oferta comercial más cercano a Angulema es el de Burdeos-Mérignac, situado a unos 113 km (70 millas) de distancia.",
+      "days": "Con dos o tres días es suficiente para recorrer con calma las murallas del casco antiguo, sus museos y los barrios junto al río."
+    },
+    "zh": {
+      "blurb": "昂古莱姆是法国西南部一座建在山丘上的古城堡小城，坐落在新阿基坦大区夏朗德省夏朗德河的一处河湾之上。它素有“图像之都”的美誉，与插画艺术渊源深厚，古老的城墙、大教堂与陡峭的石板街道交相辉映，长久以来一直是印刷与平面艺术文化的重镇。",
+      "getting": "昂古莱姆正位于巴黎至波尔多的铁路干线上，从巴黎乘坐高速列车可直达昂古莱姆，全程约244英里（392公里），平均耗时2小时50分钟。如选择乘飞机前往，旅客通常需先飞抵波尔多机场，再转乘火车或汽车前往，因为距离昂古莱姆最近、拥有主要商业航班的机场是波尔多－梅里尼亚克机场（Bordeaux-Mérignac），两地相距约113公里（70英里）。",
+      "days": "安排两到三天时间，便可从容漫步于老城的城墙、博物馆与沿河街区之间，尽情领略昂古莱姆的风情。"
+    }
+  },
+  "Dobbiaco": {
+    "en": {
+      "blurb": "Dobbiaco (Toblach) is a small South Tyrolean town at around 1,241m (4,071ft) where the Puster Valley meets the Dolomites, its pastel Tyrolean facades set against pale limestone peaks to the south and darker Alpine ridges to the north. Once a Belle Époque summer retreat for Viennese aristocracy, drawn by the railway and the grand hotels it spawned, it is now better known as a year-round base for cross-country skiing, cycling and hiking into the Fanes-Sennes-Braies Natural Park and towards the Tre Cime di Lavaredo.",
+      "getting": "Dobbiaco has its own railway station on the Puster Valley line, which connects east to San Candido and Lienz in Austria, and west via a change at Fortezza to the main Bolzano-Innsbruck route; the nearest airport is Bolzano, with Innsbruck, Venice and Treviso also used for onward rail or road transfers.",
+      "days": "Two to three days is enough to settle into the town and take in the nearby lakes and trailheads, though many stay longer to explore the wider Alta Pusteria region and the Dolomites beyond."
+    },
+    "ko": {
+      "blurb": "도비아코(독일어명 토블라흐)는 해발 약 1,241m에 자리한 작은 남티롤의 마을로, 푸스터 계곡이 돌로미티와 만나는 지점에 위치합니다. 파스텔 톤의 티롤풍 건물들이 남쪽으로는 옅은 석회암 봉우리들과, 북쪽으로는 더 짙은 색의 알프스 산등성이와 대비를 이루며 자리하고 있습니다. 한때는 철도와 그로 인해 생겨난 대형 호텔들에 이끌려 빈의 귀족들이 찾던 벨 에포크 시대의 여름 휴양지였지만, 지금은 크로스컨트리 스키와 자전거 여행, 그리고 파네스-센네스-브라이에스 자연공원과 트레 치메 디 라바레도로 향하는 하이킹의 사계절 거점으로 더 잘 알려져 있습니다.",
+      "getting": "도비아코에는 자체 기차역이 있으며, 푸스터 계곡 노선을 통해 동쪽으로는 산 칸디도와 오스트리아의 리엔츠로 연결되고, 서쪽으로는 포르테차에서 환승하여 볼차노-인스브루크 간선 노선으로 이어집니다. 가장 가까운 공항은 볼차노이며, 인스브루크, 베네치아, 트레비소 공항도 이후 기차나 차량으로 이동할 때 함께 이용됩니다.",
+      "days": "마을에 머물며 인근 호수와 하이킹 들머리를 둘러보기에는 2~3일이면 충분하지만, 더 넓은 알타 푸스테리아 지역과 그 너머의 돌로미티까지 탐방하기 위해 더 오래 머무는 여행자도 많습니다."
+    },
+    "ja": {
+      "blurb": "ドッビアーコ(トブラッハ)は、標高約1,241メートルの地点に位置する南チロルの小さな町で、プスター渓谷とドロミテ山群が出会う場所にあります。パステルカラーのチロル風ファサードが、南に広がる淡い色合いの石灰岩の峰々と、北にそびえる色濃いアルプスの稜線を背景に佇んでいます。かつては鉄道の開通とともに建てられた豪華ホテルに惹かれ、ウィーンの貴族たちがベル・エポック期に夏を過ごした保養地でしたが、現在ではクロスカントリースキーやサイクリング、そしてファネス・セネス・ブライエス自然公園やトレ・チメ・ディ・ラヴァレードへのハイキングの拠点として、一年を通じて親しまれています。",
+      "getting": "ドッビアーコにはプスター渓谷線の駅があり、東へはサン・カンディドやオーストリアのリエンツと結ばれ、西へはフォルテッツァで乗り換えることでボルツァーノ・インスブルック間の幹線ルートにアクセスできます。最寄り空港はボルツァーノで、インスブルック、ヴェネツィア、トレヴィーゾも鉄道や車での乗り継ぎ先として利用されています。",
+      "days": "町に腰を落ち着けて近隣の湖やハイキングの起点を巡るには、2〜3日あれば十分です。ただし、より広いアルタ・プステリア地方やその先に広がるドロミテ山群まで足を延ばすため、長めに滞在する方も少なくありません。"
+    },
+    "es": {
+      "blurb": "Dobbiaco (Toblach) es una pequeña localidad del Tirol del Sur situada a unos 1.241 m (4.071 pies), en el punto donde el valle de Pusteria se encuentra con las Dolomitas. Sus fachadas tirolesas de tonos pastel contrastan con los pálidos picos calcáreos que se alzan al sur y las crestas alpinas, más oscuras, que la flanquean por el norte. Antiguo retiro estival de la aristocracia vienesa en la Belle Époque, atraída por el ferrocarril y los grandes hoteles que este hizo surgir, hoy es más conocida como base de todo el año para el esquí de fondo, el ciclismo y el senderismo hacia el Parque Natural Fanes-Sennes-Braies y en dirección a las Tre Cime di Lavaredo.",
+      "getting": "Dobbiaco cuenta con su propia estación de ferrocarril en la línea del valle de Pusteria, que conecta hacia el este con San Candido y Lienz, en Austria, y hacia el oeste, con cambio de tren en Fortezza, con la línea principal Bolzano-Innsbruck. El aeropuerto más cercano es el de Bolzano, aunque también se utilizan los de Innsbruck, Venecia y Treviso para continuar el trayecto en tren o por carretera.",
+      "days": "Con dos o tres días es suficiente para familiarizarse con la localidad y visitar los lagos y puntos de inicio de senderos cercanos, aunque muchos viajeros optan por quedarse más tiempo para explorar la región de la Alta Pusteria y las Dolomitas en general."
+    },
+    "zh": {
+      "blurb": "多比亚科（德语：Toblach）是南蒂罗尔的一座小镇，海拔约1,241米（4,071英尺），坐落在普斯特河谷与多洛米蒂山脉的交汇处。镇上色调柔和的蒂罗尔式建筑，与南面浅色的石灰岩山峰、北面深色的阿尔卑斯山脊相映成趣。这里曾是美好年代（Belle Époque）维也纳贵族钟爱的避暑胜地，铁路的开通带动了一批豪华酒店的兴建；如今，它则更以四季皆宜的户外基地而闻名，是开展越野滑雪、骑行与徒步的理想起点，可通往法奈斯—塞内斯—布拉伊斯自然公园（Fanes-Sennes-Braies Natural Park），并眺望三峰山（Tre Cime di Lavaredo）。",
+      "getting": "多比亚科设有自己的火车站，位于普斯特河谷铁路线上：向东可连接圣坎迪多（San Candido）以及奥地利的利恩茨（Lienz）；向西则需在福尔泰扎（Fortezza）换乘，接入博尔扎诺—因斯布鲁克（Bolzano-Innsbruck）主干线路。距离最近的机场是博尔扎诺机场，此外因斯布鲁克、威尼斯和特雷维索机场也常被用作转乘火车或公路前往此地的中转站。",
+      "days": "在多比亚科停留两到三天，便足以细细感受小镇风情，并游览附近的湖泊与徒步起点；不过，许多游客会选择住得更久，以便深入探索更广阔的上普斯特里亚（Alta Pusteria）地区，以及更远处的多洛米蒂山脉。"
+    }
   }
 }

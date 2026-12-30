@@ -41,7 +41,7 @@ faq:
     a: Three days is a common shape. Give one day to Marina Bay and the fairs, one to the Civic District and Bras Basah, and an afternoon to Gillman Barracks, which sits away from the centre.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-09'
+eventVerifiedOn: '2026-12-30'
 updatedDate: '2026-12-24'
 ---
 

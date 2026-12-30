@@ -8,8 +8,6 @@ pubDate: '2026-10-21'
 eventStartDate: '2027-02-28'
 eventEndDate: '2027-02-28'
 eventRecurring: true
-eventOffers:
-  url: https://www.osaka-marathon.com/2027/
 eventFactsAsked: true
 tags:
   - osaka
@@ -41,9 +39,7 @@ heroImage:
 eventVenue: Osaka Castle Park
 eventOrganizer:
   name: Osaka Marathon Foundation
-  url: https://www.osaka-marathon.com/
 updatedDate: '2026-12-22'
-eventVerifiedOn: '2026-12-22'
 ---
 ## A city race at the end of February
 

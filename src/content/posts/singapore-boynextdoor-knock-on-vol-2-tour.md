@@ -39,11 +39,13 @@ faq:
     a: Kallang Wave Mall, next to the stadium, has a food court and casual restaurants. Old Airport Road Food Centre, a short taxi ride east, is one of Singapore's best-known hawker centres.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-30'
 eventOrganizer:
   name: iMe
   url: https://ime.co/blog/tour/boynextdoor-tour-knock-on-vol-2-in-singapore/
 updatedDate: '2026-12-25'
+eventOffers:
+  url: https://help.ticketmaster.sg/hc/en-us/articles/18966351291153-BOYNEXTDOOR-TOUR-KNOCK-ON-VOL-2-IN-SINGAPORE
 ---
 
 Kallang on a concert Saturday runs on two colours: the green-and-grey concrete of the stadium complex and the glow of a few thousand lightsticks waiting to be switched on. BoyNextDoor bring their 'Knock On Vol.2' tour to the **Singapore Indoor Stadium on January 23, 2027**. That's one night under the arena's pagoda-style roof, beside the Kallang Basin.

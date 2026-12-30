@@ -41,10 +41,12 @@ faq:
     a: January is rainy season in Jakarta, so fans usually pack a compact poncho, water where it is allowed, a power bank for ride-hailing apps and the official lightstick. Umbrellas are impractical in the crowd.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-30'
 eventOrganizer:
   name: PK Entertainment
   url: https://www.pk-ent.com/whats-on/enhypen-world-tour-blood-saga-in-jakarta
+eventOffers:
+  url: https://enhypeninjakarta.com/
 ---
 
 ## A stadium night on the north coast

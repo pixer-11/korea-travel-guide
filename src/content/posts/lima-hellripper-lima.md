@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-09'
 eventStartDate: '2027-01-21'
 eventEndDate: '2027-01-21'
-eventVerifiedOn: '2026-12-09'
+eventVerifiedOn: '2026-12-30'
 eventRecurring: false
 eventVenue: Vichama Conciertos
 eventPerformer:
@@ -42,6 +42,8 @@ faq:
     a: The show's promoter and Vichama Conciertos announce the support acts and door times. Lima metal bills often include local bands before the headliner.
 aiGenerated: true
 draft: false
+eventOffers:
+  url: https://www.plugmusix.com/evento/lima-hellripper-96829
 ---
 
 Picture a stage lit red, a wall of battle jackets in front of it, and a riff moving faster than anyone in the room can headbang. That's a Hellripper set: blackened speed metal with songs built to start a pit early and keep it going. The Lima date is **Thursday, January 21, 2027**, and the venue is **Vichama Conciertos**.

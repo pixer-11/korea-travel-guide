@@ -45,11 +45,13 @@ faq:
     a: Yes. Most of Wonho's fans, known as Wenee, carry his official lightstick. They also learn the fan chants, and many trade free photo cards and slogans in the queue.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-30'
 eventOrganizer:
   name: Live Nation
   url: https://www.livenation.com/event/vv17FZ_4GkHLdzBq/wonho-2027-world-tour-noche
 updatedDate: '2026-12-26'
+eventOffers:
+  url: https://www.livenation.com/artist/K8vZ917Qnif/wonho-events
 ---
 
 ## Wonho's night in Philadelphia

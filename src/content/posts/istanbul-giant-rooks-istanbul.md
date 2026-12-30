@@ -45,8 +45,10 @@ faq:
     a: Zorlu Center has its own restaurants and cafés. Nişantaşı is two M2 stops south at Osmanbey, and Beşiktaş and Ortaköy are a short taxi ride down toward the Bosphorus.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-09'
+eventVerifiedOn: '2026-12-30'
 updatedDate: '2026-12-24'
+eventOffers:
+  url: https://www.passo.com.tr/en/event/giant-rooks-zorlu-psm-studio-konser-bilet-passo/13207320
 ---
 
 ## A Friday night in Zincirlikuyu

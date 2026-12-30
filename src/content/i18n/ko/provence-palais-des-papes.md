@@ -1,15 +1,15 @@
 ---
 lang: ko
 slug: provence-palais-des-papes
-srcHash: '5247848f28cb'
+srcHash: '0959065a7ece'
 title: '교황청(Palais des Papes): 프로방스 여행 가이드'
 description: 교황청(Palais des Papes)은 아비뇽(Avignon) 구시가지 중심 팔레 광장(Place du Palais)에 위치하며, 생베네제 다리(Pont Saint-Bénézet)와 기차역에서 포르트 드 라 레퓌블리크(Porte de la République)를 지나 도보 5분 거리에 있습니다.
-quickAnswer: 교황청(Palais des Papes)은 아비뇽(Avignon) 구시가지 중심 팔레 광장(Place du Palais)에 위치하며, 생베네제 다리(Pont Saint-Bénézet)와 기차역에서 포르트 드 라 레퓌블리크(Porte de la République)를 지나 도보 5분 거리에 있습니다. 관광버스 인파를 피하려면 개장 직후(보통 오전 9시)나 폐장 전 마지막 두 시간대에 방문하는 것이 좋고, 개방된 25개 방을 둘러보는 데 90분에서 2시간 정도 여유를 두는 것이 좋습니다. 세계에서 가장 큰 고딕 양식 궁전으로 5만 2천 개 이상의 리뷰에서 평점 4.5를 기록하고 있으니, 상당한 인파는 각오해야 합니다. 완전히 피하려 하기보다는 인파를 감안해 일정을 짜는 편이 낫습니다.
+quickAnswer: 교황청(Palais des Papes)은 아비뇽(Avignon) 구시가지 중심 팔레 광장(Place du Palais)에 위치하며, 생베네제 다리(Pont Saint-Bénézet)와 기차역에서 포르트 드 라 레퓌블리크(Porte de la République)를 지나 도보 5분 거리에 있습니다. 관광버스 인파를 피하려면 가장 한산한 시간대인 오전 10시 개장 직후에 방문하는 것이 좋고, 개방된 25개 방을 둘러보는 데 90분에서 2시간 정도 여유를 두는 것이 좋습니다. 세계에서 가장 큰 고딕 양식 궁전으로 5만 2천 개 이상의 리뷰에서 평점 4.5를 기록하고 있으니, 상당한 인파는 각오해야 합니다. 완전히 피하려 하기보다는 인파를 감안해 일정을 짜는 편이 낫습니다.
 faq:
   - q: 교황청(Palais des Papes)에서는 얼마나 시간을 보내야 하나요?
     a: 오디오 가이드와 함께 여유 있는 속도로 개방된 25개 방을 둘러보려면 90분에서 2시간 정도 잡으세요.
   - q: 가장 한산한 시간대는 언제인가요?
-    a: 개장 직후(보통 오전 9시)나 폐장 전 마지막 두 시간대가 가장 한산한 편이며, 한낮과 주말에는 관광 단체 방문이 가장 몰립니다.
+    a: 주말에는 관광 단체 방문이 가장 몰립니다.
   - q: 기차역에서 어떻게 가나요?
     a: 아비뇽 상트르(Avignon Centre) 역에서는 레퓌블리크 거리(Rue de la République)를 따라 팔레 광장(Place du Palais)까지 도보로 약 15분이 걸립니다. 아비뇽 TGV(Avignon TGV) 역에서는 먼저 셔틀버스를 타거나 짧게 택시를 타고 성벽 안 시내로 들어와야 합니다.
   - q: 티켓을 미리 예매해야 하나요?

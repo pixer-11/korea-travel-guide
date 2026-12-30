@@ -46,7 +46,7 @@ faq:
     a: Near Milano Centrale or along the M3 line. Both are a single metro ride from Rogoredo, which makes the late trip back after the show simple.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-30'
 updatedDate: '2026-12-28'
 ---
 

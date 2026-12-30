@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-09'
 eventStartDate: '2027-01-23'
 eventEndDate: '2027-01-23'
-eventVerifiedOn: '2026-12-09'
+eventVerifiedOn: '2026-12-30'
 eventRecurring: true
 eventVenue: Ellerslie Racecourse
 eventOrganizer:
@@ -41,6 +41,8 @@ faq:
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-24'
+eventOffers:
+  url: https://aucklandthoroughbredracing.flicket.co.nz/events/6535bc3c-9255-493a-8e41-5690c2bd059c/reservation
 ---
 
 ## A race day built on a sale ring

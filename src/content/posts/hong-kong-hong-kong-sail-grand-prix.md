@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-09'
 eventStartDate: '2027-01-23'
 eventEndDate: '2027-01-24'
-eventVerifiedOn: '2026-12-09'
+eventVerifiedOn: '2026-12-30'
 eventRecurring: true
 eventVenue: Kai Tak Cruise Terminal
 eventOrganizer:
@@ -40,6 +40,8 @@ faq:
     a: January in Hong Kong is usually cool and dry, with steady northeast monsoon winds. It feels cold on the exposed waterfront, so spectators commonly bring a windproof layer.
 aiGenerated: true
 draft: false
+eventOffers:
+  url: https://sailgp.com/races/2027/hong-kong-sail-grand-prix/overview/
 ---
 
 ## Foiling boats on the old runway

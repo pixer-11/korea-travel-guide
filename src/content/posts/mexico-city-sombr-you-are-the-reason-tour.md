@@ -1,12 +1,12 @@
 ---
 title: 'Sombr: You Are the Reason Tour: Dates, Tickets & Venue (Mexico City)'
-description: 'Sombr: You Are the Reason Tour plays Pepsi Center WTC in Mexico City''s Colonia Nápoles on January 29, 2027.'
+description: 'The Mexico City dates of Sombr: You Are the Reason Tour are January 29 and 30, 2027, the venue is Pepsi Center WTC, and Florence Road is the support act.'
 country: Mexico
 region: Mexico City
 category: event
 pubDate: '2026-11-05'
 eventStartDate: '2027-01-29'
-eventEndDate: '2027-01-29'
+eventEndDate: '2027-01-30'
 eventRecurring: false
 eventVenue: Pepsi Center WTC
 eventPerformer:
@@ -27,73 +27,76 @@ gallery: []
 tags:
   - mexico city
   - event
-quickAnswer: 'Sombr: You Are the Reason Tour plays Pepsi Center WTC in Mexico City''s Colonia Nápoles on January 29, 2027. The venue is an indoor arena inside the World Trade Center complex on Avenida Insurgentes Sur, and the Metrobús Line 1 Poliforum stop is a short walk away.'
+quickAnswer: 'The Mexico City dates of Sombr: You Are the Reason Tour are January 29 and 30, 2027, the venue is Pepsi Center WTC, and Florence Road is the support act. The venue is an indoor hall inside the World Trade Center complex on Avenida Insurgentes Sur in Colonia Nápoles. The artist publishes the tour dates and ticket links on his official site.'
 faq:
-  - q: When and where does Sombr play in Mexico City?
-    a: Sombr plays Pepsi Center WTC on January 29, 2027, as part of his You Are the Reason world tour. The arena is inside the World Trade Center complex on Avenida Insurgentes Sur in Colonia Nápoles.
-  - q: What is the nearest public transport stop to Pepsi Center WTC?
-    a: The Metrobús Line 1 Poliforum stop on Insurgentes Sur, almost directly in front of the WTC complex. Metrobús is paid with the rechargeable Tarjeta de Movilidad Integrada, not cash.
-  - q: How do people usually get home after the show?
-    a: Many ride Metrobús Line 1 back up Insurgentes. Those using Uber or DiDi usually walk a few blocks into Nápoles or Del Valle before requesting a car, which avoids the jam and surge right outside the arena.
-  - q: Where should I stay for the concert?
-    a: Visitors usually stay in Roma Norte or Condesa. Both have plenty of places to eat and drink and sit on the Metrobús Line 1 route straight down to the venue.
-  - q: What should I wear to a January concert in Mexico City?
-    a: January nights at Mexico City's altitude get cold even though days are mild. Most attendees bring a light layer, because the arena gets warm inside but the walk out after the show is chilly.
+  - q: What are the dates and venue for Sombr in Mexico City?
+    a: The dates are January 29 and January 30, 2027, and the venue for both nights is Pepsi Center WTC, inside the World Trade Center complex on Avenida Insurgentes Sur in Colonia Nápoles.
+  - q: Who is the opening act?
+    a: Florence Road is the support act on the You Are the Reason Tour. Their set comes before Sombr's headline set.
+  - q: How do people usually get to Pepsi Center WTC?
+    a: Most fans use Uber, DiDi or a taxi, or take the Metrobús that runs down Avenida Insurgentes past the WTC. The bus lane keeps moving when Friday-evening traffic does not.
+  - q: Where are tickets sold?
+    a: The artist's official site carries every tour date with a link to the ticket seller. Prices and ticket categories appear on the seller's event page.
+  - q: What else is near the venue?
+    a: The Polyforum Siqueiros, with its huge mural by David Alfaro Siqueiros, stands on the WTC grounds. Parque Hundido is further down Insurgentes Sur, and Roma and Condesa are a short ride north for food and bars.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-30'
 eventOrganizer:
   name: OCESA
   url: https://www.ocesa.com.mx/todos-los-eventos/sombr-boletos-ae1552721
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-30'
+eventOffers:
+  url: https://www.ticketmaster.com.mx/sombr-tickets/artist/3144534?language=en-mx
 ---
 
-## One night on Insurgentes Sur
+## Two nights on Insurgentes
 
-The date is Friday, January 29, 2027. Sombr, the New York singer-songwriter whose aching, synth-washed breakup songs took over phones and playlists, brings his You Are the Reason world tour to Pepsi Center WTC. This is his Mexico City stop.
+The Mexico City stop covers two nights. The dates are January 29 and January 30, 2027, and Pepsi Center WTC is the venue for both nights. Florence Road is the support act on the tour.
 
-Expect a room full of people who know every word. Songs like "back to friends" and "undressed" grew up on short-form video, so the crowd tends to sing the hooks back louder than the PA.
+Sombr is the stage name of New York singer-songwriter Shane Boose. His bedroom-recorded songs spread through TikTok before they reached radio, "back to friends" and "undressed" above all. Those two are the songs most of a Mexico City crowd usually knows word for word, and the sing-along tends to come in English with a Chilango accent.
 
-## Inside the WTC complex
+A second date in a city usually means the first one filled fast. It also means friends who missed the Friday often end up at the Saturday instead.
 
-Pepsi Center WTC is an indoor arena built into the World Trade Center Mexico. That's the tall glass tower that dominates the skyline of Colonia Nápoles in Benito Juárez borough. The arena sits at the base of the complex, so it's tucked into the convention-centre block rather than standing on its own.
+## Inside Pepsi Center WTC
 
-Next door is the Polyforum Cultural Siqueiros. Its faceted outer walls are covered in David Alfaro Siqueiros murals, and inside it holds his enormous "La Marcha de la Humanidad". Plenty of concertgoers use that painted building as their meeting point. Nobody misses it.
+Pepsi Center WTC is an indoor concert hall built into the World Trade Center Mexico City. That is the tall tower on Insurgentes Sur that has marked the skyline of the Nápoles neighbourhood for decades. The hall sits at the base of the complex, so you walk in past the tower's convention halls and parking ramps rather than across an open plaza.
 
-Inside, the layout is a general-admission floor facing the stage, with tiered seating rising around it. Sightlines from the stands are close by arena standards.
+The hall is mid-sized by Mexico City standards. It is bigger than a club and far smaller than the stadium-scale Palacio de los Deportes. That scale suits an artist whose songs are built on a voice and a guitar, and from most of the floor the stage is close enough to see faces.
 
-## Getting to Colonia Nápoles
+Painted panels in bright colours cover the Polyforum Siqueiros, which stands on the same WTC grounds. David Alfaro Siqueiros's huge interior mural, *The March of Humanity*, is inside. Fans who come in during daylight often walk around the outside before heading to the doors.
 
-The easiest route runs straight down Insurgentes Sur. **Metrobús Line 1**, the red articulated buses in their own centre lane, stops at **Poliforum**, almost directly in front of the complex. From Roma, Condesa or Zona Rosa, it's a straight ride south with no transfers.
+## Getting to Nápoles
 
-Other options people use:
+The WTC is in the Benito Juárez borough, on Avenida Insurgentes Sur between the Condesa and Coyoacán side of the city. The Metrobús corridor runs down the middle of Insurgentes past the complex. It is the simplest public-transport link from Roma, Condesa and the Zona Rosa.
 
-- **Metrobús Line 1 from the north**: Insurgentes, Glorieta de Insurgentes and the Roma stops all feed directly in.
-- **Rideshare**: Uber and DiDi are both widely used across the city. Drop-offs on Insurgentes itself get tangled near show time.
-- **Walking**: from southern Condesa or Del Valle, it's a flat walk along leafy side streets.
+Most concertgoers use ride-hailing apps such as Uber and DiDi, or the city's metered taxis. Traffic on Insurgentes on a Friday evening is famously slow. Many fans from the centre ride the Metrobús in, because the bus lane keeps moving when the cars do not.
 
-South of the WTC, in Colonia Ciudad de los Deportes, are Plaza México, the huge bullring, and Estadio Ciudad de los Deportes. Parque Hundido, a sunken park full of old trees, sits further south along Insurgentes.
+## Tickets and the running order
 
-## Leaving Nápoles after the encore
+The artist publishes the You Are the Reason Tour dates on his official site, with a link to the ticket seller for each city, Mexico City included. Ticket categories, prices and door times are printed on the seller's event page and on the ticket itself.
 
-The real skill here is getting home. Thousands of people spill onto Insurgentes at the same moment, and ride-hailing prices jump. Regulars usually walk two or three blocks into Nápoles or Del Valle before requesting a car. Pickups on the quieter residential streets move far faster than ones at the arena doors.
+The order of the night is the usual one for this kind of show:
 
-The Metrobús runs on the rechargeable Tarjeta de Movilidad Integrada (the city's transit card), and you can't pay cash on board. Locals load it in advance at station machines so they don't end up queueing at a machine after the show.
+- Doors open on the floor and in the seated sections
+- Florence Road's support set
+- Sombr's headline set to close the night
 
-A few more habits worth copying:
+## Getting home after the encore
 
-- **Ticket language**: tickets are *boletos*, and the box office is the *taquilla*.
-- **Street food**: taco and *esquites* stands usually set up around big venues on show nights. Small cash is the norm there, while rideshares and most restaurants take cards.
-- **Merch**: unofficial shirts are sold on the pavement outside. The official stand is inside.
+At midnight, Insurgentes is where everyone stands with a phone held up. After the last song, ride-hailing prices jump and the pickup zones around the WTC jam. Many fans walk a few blocks along Insurgentes or into the quieter streets of Nápoles before they request a car, which usually gets them a faster pickup.
 
-## Dressing for a January night at altitude
+Some habits that help on a Mexico City show night:
 
-Mexico City sits at about 2,240 metres. January falls in the dry season, with clear days and noticeably cold nights. Inside, the arena warms up fast once the floor fills. Outside after midnight, the temperature can drop to single digits Celsius.
+- **Paying:** cards work at the venue bars and merch stands, but street vendors outside and many taco stands take cash in pesos only.
+- **Language:** the box office is *la taquilla*, and the merch tables are usually just called *merch*.
+- **Weather:** January nights in the capital are cool, often dropping to around 6°C (43°F). A jacket for the walk out is standard, even though the hall itself gets warm.
+- **Merch:** queues at the tables are usually shortest during the support act.
 
-Most concertgoers wear a light layer they can tie around their waist during the set. The altitude also catches visitors out. A day of walking plus an evening of jumping and shouting adds up, and seasoned travellers drink more water than they would at sea level.
+Mexican crowds are known for singing loudly and for chanting between songs. Joining in is part of the night.
 
-## Making a weekend of it
+## Before and after on Insurgentes Sur
 
-A Friday show leaves the weekend open. Nápoles is mostly residential, so visitors usually base themselves in Roma Norte or Condesa. Both are a straight Metrobús ride up Insurgentes and full of cafés, bars and late-night taquerías.
+The streets around the WTC are full of places that stay open late. Fans usually eat before the show at the taquerías and fondas along Insurgentes and in the grid of Colonia Nápoles. *Tacos al pastor* cooked on the vertical spit are the classic choice, with *quesadillas* and *tortas* close behind.
 
-On Saturday, the Polyforum murals deserve a proper look in daylight. Coyoacán's plazas are a short ride south-east. For anything else on the tour, Sombr's official channels list every city and its ticket links.
+Parque Hundido, a sunken park with replicas of pre-Hispanic sculpture, is further south along Insurgentes. It makes a calm daytime stop if you are staying nearby. Roma and Condesa, a short ride north, are where most visitors stay for the week. Their tree-lined streets have bars that are still busy when the concert lets out.

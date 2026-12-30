@@ -39,6 +39,7 @@ faq:
     a: No. Many runners wear green, face paint or ogre ears, and plenty run in ordinary kit. On the 15K, most costumed runners choose light outfits so they don't overheat.
 aiGenerated: true
 draft: false
+eventCheckedOn: '2026-12-30'
 ---
 
 ## A green race on a January Sunday

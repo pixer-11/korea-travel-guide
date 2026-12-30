@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-09'
 eventStartDate: '2027-01-17'
 eventEndDate: '2027-01-17'
-eventVerifiedOn: '2026-12-09'
+eventVerifiedOn: '2026-12-30'
 eventRecurring: true
 eventVenue: Ishigaki Central Sports Park Athletic Field
 eventFactsAsked: true
@@ -41,6 +41,8 @@ eventOrganizer:
   name: Ishigaki Island Marathon Executive Committee
   url: https://www.ishigakijima-marathon.jp/
 updatedDate: '2026-12-28'
+eventOffers:
+  url: https://www.ishigakijima-marathon.jp/
 ---
 
 ## A marathon at the edge of Japan

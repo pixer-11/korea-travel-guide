@@ -48,8 +48,10 @@ faq:
     a: It is usually cold, often around freezing. Fans queuing outside for standing areas typically wear warm layers and check their coats inside.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-30'
 updatedDate: '2026-12-24'
+eventOffers:
+  url: https://www.uber-arena.de/en/events/detail/aespa/
 ---
 ## One night on the Spree
 

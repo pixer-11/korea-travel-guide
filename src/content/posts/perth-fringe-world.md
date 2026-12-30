@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-09'
 eventStartDate: '2027-01-20'
 eventEndDate: '2027-02-14'
-eventVerifiedOn: '2026-12-09'
+eventVerifiedOn: '2026-12-30'
 eventRecurring: true
 eventVenue: Multiple venues across Perth (including The Pleasure Garden and Subiaco Arts Centre)
 eventOrganizer:
@@ -44,6 +44,8 @@ faq:
     a: Most shows run around an hour. That is why audiences usually pair two or three in one evening, often within the same hub.
 aiGenerated: true
 draft: false
+eventOffers:
+  url: https://fringeworld.com.au
 ---
 
 ## Four weeks of shows, one ticket at a time

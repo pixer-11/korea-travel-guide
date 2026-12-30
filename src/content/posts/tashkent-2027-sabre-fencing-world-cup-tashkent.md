@@ -37,7 +37,7 @@ faq:
     a: Most use the Tashkent Metro and the Yandex Go taxi app. Tashkent International Airport is a short taxi ride south of the centre.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-30'
 eventOrganizer:
   name: International Fencing Federation (FIE)
   url: https://fie.org/tournaments/2027/173
