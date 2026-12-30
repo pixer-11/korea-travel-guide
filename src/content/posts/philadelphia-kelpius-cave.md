@@ -33,6 +33,7 @@ place:
   lat: 40.0240314
   lng: -75.20141430000001
   hoursOmitted: outdoor site on a city park trail, open from dawn to dusk; the listed 9:00-20:00 is not a real closing time
+  phone: '+1 856-684-8982'
 tags:
   - philadelphia
   - hidden gem
