@@ -7,6 +7,11 @@ on:
   # schedule: woken by the Cloudflare alarm at the times in scripts/lib/cron-manifest.mjs (GitHub ran it hours late). Old lines kept for their notes:
     # was: '55 16 * * 2' # Tue 16:55 UTC = Wed 01:55 KST (after the link check)
   workflow_dispatch:
+    inputs:
+      quiet:
+        description: 'true = a verification run (after a fix): no Telegram, read the log'
+        required: false
+        default: 'false'
 
 jobs:
   a11y:
@@ -24,9 +29,14 @@ jobs:
           # [hidden] controls the checklist fills in only when it shows them,
           # and Cloudflare's invisible 1x1 bot-check iframe on every page were
           # 18 of the first 126 findings — noise that buried the real ones.
+          # host-resolver-rules (2026-12-30): this Chrome is not a reader, so it
+          # must reach neither the ad network nor the analytics — the reasons are
+          # in scripts/lib/live-analytics-block.mjs, whose list this is (its test
+          # compares the two). From the day AdSense went on (12-12) Google's two
+          # invisible helper frames were 12 to 18 "errors" every week.
           cat > /tmp/pa11y.json <<'CFG'
           {
-            "defaults": { "standard": "WCAG2AA", "timeout": 45000, "chromeLaunchConfig": { "args": ["--no-sandbox"] },
+            "defaults": { "standard": "WCAG2AA", "timeout": 45000, "chromeLaunchConfig": { "args": ["--no-sandbox", "--host-resolver-rules=MAP *plausible.io ~NOTFOUND, MAP *googletagmanager.com ~NOTFOUND, MAP *google-analytics.com ~NOTFOUND, MAP *cloudflareinsights.com ~NOTFOUND, MAP *doubleclick.net ~NOTFOUND, MAP *googlesyndication.com ~NOTFOUND, MAP *googleadservices.com ~NOTFOUND, MAP *adtrafficquality.google ~NOTFOUND, MAP *fundingchoicesmessages.google.com ~NOTFOUND"] },
               "hideElements": "[aria-hidden=\"true\"], [hidden], iframe[style*=\"visibility: hidden\"]" },
             "urls": [
               "https://wanderatlasguides.com/",
@@ -53,12 +63,26 @@ jobs:
           node -e '
             const r = JSON.parse(require("fs").readFileSync("/tmp/a11y.json","utf8"));
             const errs = r.errors ?? 0, total = r.total ?? 0, passes = r.passes ?? 0;
-            let lines = [];
+            // The alert: one Korean line per kind of finding with the pages it is on
+            // (the scanner words its messages in English, cut off here at 90 letters,
+            // and repeated one kind ten times). The run log: every finding with its
+            // element, which the alert never says and a fix cannot start without.
+            const KIND = [["H64", "제목 없는 끼워 넣은 화면(iframe)"], ["H91", "이름 없는 단추·링크·입력 칸"], ["F68", "이름 없는 입력 칸"], ["H37", "설명 없는 사진"], ["G145", "바탕과 구별이 잘 안 되는 큰 글자"], ["G18", "바탕과 구별이 잘 안 되는 글자"]];
+            const kinds = new Map();
             for (const [url, issues] of Object.entries(r.results || {})) {
-              for (const i of (issues || []).slice(0, 2)) {
-                if (i.type === "error") lines.push(`- ${url.replace("https://wanderatlasguides.com","")}: ${i.message.slice(0, 90)}`);
+              const page = url.replace("https://wanderatlasguides.com","");
+              for (const i of issues || []) {
+                if (i.type !== "error") continue;
+                console.log([page, i.code, i.selector, (i.context || "").slice(0, 200)].join(" | "));
+                const kind = KIND.find(([k]) => (i.code || "").includes("." + k))?.[1] ?? (i.message || "").slice(0, 90);
+                const k = kinds.get(kind) ?? { n: 0, pages: new Set() };
+                k.n++; k.pages.add(page); kinds.set(kind, k);
               }
             }
+            const lines = [...kinds].sort((a, b) => b[1].n - a[1].n).map(([kind, k]) => {
+              const p = [...k.pages];
+              return `- ${kind} ${k.n}건: ${p.slice(0, 3).join(", ")}${p.length > 3 ? ` 외 ${p.length - 3}쪽` : ""}`;
+            });
             const fs = require("fs");
             fs.writeFileSync("/tmp/summary.txt", `errors=${errs}\npages=${total}\n`);
             // TRAILING NEWLINE IS LOAD-BEARING. join("\n") leaves the last line
@@ -88,7 +112,7 @@ jobs:
           { echo "list<<EOF_LIST"; cat /tmp/list.txt; echo "EOF_LIST"; } >> "$GITHUB_OUTPUT"
 
       - name: Notify Telegram
-        if: always()
+        if: always() && inputs.quiet != 'true'
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}

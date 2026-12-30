@@ -37,8 +37,14 @@
 // carries Access-Control-Allow-Origin (launch() in scripts/live/lib.mjs);
 // without it the browser prints a CORS error instead.
 
-/** Third-party analytics and ad hosts: every request to them is answered empty. */
-const HOSTS = /^https?:\/\/([^/]+\.)?(plausible\.io|googletagmanager\.com|google-analytics\.com|doubleclick\.net|googlesyndication\.com|googleadservices\.com|adtrafficquality\.google|fundingchoicesmessages\.google\.com)\//;
+/**
+ * Third-party analytics and ad hosts: every request to them is answered empty.
+ * The weekly pa11y scan starts its own Chrome (a11y-check.yml, no checkout), so
+ * it carries this list as a launch switch; the test beside this file holds the
+ * two together.
+ */
+export const BLOCKED_HOSTS = ['plausible.io', 'googletagmanager.com', 'google-analytics.com', 'doubleclick.net', 'googlesyndication.com', 'googleadservices.com', 'adtrafficquality.google', 'fundingchoicesmessages.google.com'];
+const HOSTS = new RegExp(`^https?://([^/]+\\.)?(${BLOCKED_HOSTS.map((h) => h.replaceAll('.', '\\.')).join('|')})/`);
 /** Cloudflare Web Analytics' report endpoint, on any host. */
 const CF_RUM = /^https?:\/\/[^/]+\/cdn-cgi\/rum(?:[/?#]|$)/;
 /** The same pattern as text, for the in-page lock (an init script cannot close over a RegExp). */

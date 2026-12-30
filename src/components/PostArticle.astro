@@ -1234,7 +1234,7 @@ const saveExtra = tripExtra(post);
       it large. Dependency-free <dialog> (ESC/backdrop close come built in);
       the credit line rides along because CC BY-SA attribution must stay with
       the image wherever it is shown, enlarged included. */}
-  <dialog id="img-lightbox" aria-label={t('a11y.enlargedPhoto')}>
+  <dialog id="img-lightbox" aria-label={t('a11y.enlargedPhoto')} data-enlarge={t('a11y.enlargePhoto')}>
     <button type="button" class="lb-close" aria-label={t('a11y.close')}><Emoji name="close" /></button>
     {/* A src-less <img> is invalid HTML, and it shipped on 1,485 pages — the
         lightbox fills it on click, so nobody ever saw the empty one. A 1x1
@@ -1260,6 +1260,10 @@ const saveExtra = tripExtra(post);
         // Reachable by keyboard too: Enter or Space opens it like a click.
         img.tabIndex = 0;
         img.setAttribute('role', 'button');
+        // A button is announced by its name, so the name says what a press does and
+        // keeps the photo's own description behind it (this replaces alt for a
+        // screen reader, never for a search engine reading the HTML).
+        img.setAttribute('aria-label', (box.dataset.enlarge || '{alt}').replace('{alt}', () => img.alt));
         img.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); img.click(); } });
         img.addEventListener('click', () => {
           // Foursquare has no /NNNpx- rung to raise: width1200 is what the page

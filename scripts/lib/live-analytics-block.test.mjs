@@ -1,7 +1,8 @@
 // The live checks' analytics block — it must stop every counter, and nothing else.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { isAnalyticsRequest } from './live-analytics-block.mjs';
+import { readFileSync } from 'node:fs';
+import { isAnalyticsRequest, BLOCKED_HOSTS } from './live-analytics-block.mjs';
 
 test('Cloudflare Web Analytics reports are stopped, on the site and on the old host', () => {
   // What the injected beacon (data-cf-beacon version 2024.11.0) actually posts to.
@@ -26,6 +27,18 @@ test('the ad network is stopped too — the checks are not readers to show ads t
   assert.equal(isAnalyticsRequest('https://ep1.adtrafficquality.google/getconfig/sodar?sv=200'), true);
   assert.equal(isAnalyticsRequest('https://fundingchoicesmessages.google.com/i/pub-5622935093030406'), true);
   assert.equal(isAnalyticsRequest('https://googleads.g.doubleclick.net/pagead/ads'), true);
+});
+
+// 12-15 to 12-30: the weekly accessibility scan is the one browser that does not
+// go through launch(). It loaded the real ad code, and Google's two invisible
+// helper frames came back as "14 accessibility errors" three weeks running.
+test('the weekly accessibility scan keeps its own Chrome off the same hosts', () => {
+  const yml = readFileSync(new URL('../../.github/workflows/a11y-check.yml', import.meta.url), 'utf8');
+  const rules = /"--host-resolver-rules=([^"]+)"/.exec(yml)?.[1].split(/\s*,\s*/) ?? [];
+  const off = rules.map((r) => /^MAP \*(\S+) ~NOTFOUND$/.exec(r)?.[1]);
+  assert.ok(!off.includes(undefined), `a rule Chrome would not read: ${rules[off.indexOf(undefined)]}`);
+  // Cloudflare's report goes to the site's own origin, which no host rule can stop: its script is.
+  assert.deepEqual(off.toSorted(), [...BLOCKED_HOSTS, 'cloudflareinsights.com'].toSorted());
 });
 
 test('the beacon SCRIPT is let through — an emptied one fails its integrity hash and reds the check', () => {
