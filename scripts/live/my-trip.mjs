@@ -1,13 +1,13 @@
 // Live check, ported from the hand-run mtfunc.mjs (scratchpad, week of 2026-09-28).
 // Run: node scripts/live/my-trip.mjs [base]  — default base is the live site (lib.mjs).
 // Functional checks for /my-trip, acting like a reader.   node mtfunc.mjs [base]
-import { launch, BASE, verdict } from './lib.mjs';
+import { launch, BASE, verdict, pageError } from './lib.mjs';
 const base = BASE;
 const b = await launch();
 let pass = 0, fail = 0;
 const ok = (c, m) => { if (c) pass++; else { fail++; console.log('FAIL', m); } };
 const errs = [];
-const newPage = async (ctx) => { const pg = await ctx.newPage(); pg.on('pageerror', (e) => errs.push(e.message)); pg.on('console', (m) => m.type() === 'error' && !/Failed to load resource/.test(m.text()) && errs.push(m.text())); return pg; };
+const newPage = async (ctx) => { const pg = await ctx.newPage(); pg.on('pageerror', (e) => errs.push(e.message)); pg.on('console', (m) => pageError(m) && !/Failed to load resource/.test(m.text()) && errs.push(m.text())); return pg; };
 const vis = (pg, sel) => pg.$$eval(sel, (els) => els.filter((e) => !e.closest('[hidden]') && getComputedStyle(e).display !== 'none').length);
 const stored = (pg) => pg.evaluate(() => JSON.parse(localStorage.getItem('wa_trip_v1') || '[]'));
 

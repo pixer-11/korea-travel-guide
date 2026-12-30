@@ -97,6 +97,18 @@ if (!globalThis.fetch.__waRetry) {
 // CLOSED joined RESET on 11-05 (the eSIM check, see below).
 const isBlip = (e) => /ERR_HTTP_RESPONSE_CODE_FAILURE|ERR_CONNECTION_(?:RESET|CLOSED)|ERR_EMPTY_RESPONSE/.test(e?.message || '');
 
+// Cloudflare puts its visitor counter into every page it serves, and it serves that
+// file too. On 2026-12-30 (17:45 and 18:07 KST) the file reached some of the runner's
+// browsers without its CORS header: two checks red on both looks, three others that
+// count the same lines green in between, and 104 right answers of 104 on a runner a few
+// minutes later. A page whose counter does not load works as before, so a line about
+// that one file, however it failed, is not an error of the page.
+// analytics-silence.mjs opens the file itself and says when it did not come.
+const COUNTER = 'https://static.cloudflareinsights.com/';
+export const aboutCounter = (m) => m.text().includes(COUNTER) || String(m.location()?.url ?? '').startsWith(COUNTER);
+/** A console line the checks may count: an error, and the page's own. */
+export const pageError = (m) => m.type() === 'error' && !aboutCounter(m);
+
 // "networkidle" says the wire has been quiet for half a second, not that the page has
 // run. On a busy machine its scripts are still waiting for their turn, and a check that
 // clicks right away clicks nothing: eSIM twice and the regions finder once in the 12-30

@@ -6,14 +6,14 @@
 //  - no page errors.
 // Pages: the global hub in five languages plus every country hub /events/ links.
 // Run: node scripts/live/events-now.mjs [base]
-import { launch, BASE, verdict } from './lib.mjs';
+import { launch, BASE, verdict, pageError } from './lib.mjs';
 
 const ENDED = /^(Ended|종료|終了|Terminado|已结束)$/;
 const b = await launch();
 const pg = await b.newPage({ viewport: { width: 1375, height: 900 } });
 const errs = [];
 pg.on('pageerror', (e) => errs.push(`${pg.url()} ${e.message}`));
-pg.on('console', (m) => { if (m.type() === 'error' && !/Failed to load resource/.test(m.text())) errs.push(`${pg.url()} ${m.text()}`); });
+pg.on('console', (m) => { if (pageError(m) && !/Failed to load resource/.test(m.text())) errs.push(`${pg.url()} ${m.text()}`); });
 
 await pg.goto(`${BASE}/events/`, { waitUntil: 'networkidle' });
 // The global hub lists the country hubs in its foot (EventsFoot); the chip row

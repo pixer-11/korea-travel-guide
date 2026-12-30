@@ -15,7 +15,7 @@
 //   · nothing arrived.
 // It opens no page of the real site — the tag is read with a plain fetch.
 import http from 'node:http';
-import { BASE, launch, verdict } from './lib.mjs';
+import { BASE, launch, verdict, pageError, aboutCounter } from './lib.mjs';
 import { listenOpen } from '../lib/listen-open.mjs';
 
 const html = await (await fetch(`${BASE}/`, { headers: { Accept: 'text/html', 'User-Agent': 'Mozilla/5.0 (WanderAtlas live check; tag fetch, no JS)' } })).text();
@@ -37,7 +37,8 @@ if (!tag) {
   const b = await launch();
   const page = await b.newPage();
   const errors = [];
-  page.on('console', (m) => { if (m.type() === 'error') errors.push(m.text().slice(0, 140)); });
+  const refused = []; // the counter's own file did not come (lib.mjs, COUNTER)
+  page.on('console', (m) => { if (pageError(m)) errors.push(m.text().slice(0, 140)); else if (aboutCounter(m)) refused.push(m.text().slice(0, 140)); });
   page.on('pageerror', (e) => errors.push(String(e).slice(0, 140)));
   let tried = 0;
   // Two documents: the beacon reports on load and again as each page is left.
@@ -55,8 +56,15 @@ if (!tag) {
   await new Promise((r) => setTimeout(r, 800));
   server.close();
 
-  if (arrived.length) console.log(`✗ ${arrived.length} Cloudflare report(s) got past launch() (${arrived.join(', ')}) — the checks are being counted as visitors again`);
-  if (!tried) console.log('✗ the beacon never tried to report through sendBeacon/XHR — Cloudflare may have changed how it sends; the in-page lock in lib.mjs is no longer proven');
-  if (errors.length) console.log(`✗ blocking printed console errors: ${errors.join(' | ')}`);
-  verdict(`analytics silence: beacon tried ${tried}, arrived ${arrived.length}, console errors ${errors.length}`, arrived.length > 0 || tried === 0 || errors.length > 0);
+  if (refused.length && !tried && !arrived.length && !errors.length) {
+    // A counter that never ran cannot report: nothing to silence, nothing proven.
+    console.log(`(${refused[0]})`);
+    console.log('WARN 방문 집계: 클라우드플레어가 주는 집계 파일이 이번 검사 때 열리지 않았습니다. 사이트 화면은 정상이고, 그동안 방문자 수가 적게 잡힐 수 있습니다');
+    verdict('analytics silence: the counter file did not come (not verified)', false);
+  } else {
+    if (arrived.length) console.log(`✗ ${arrived.length} Cloudflare report(s) got past launch() (${arrived.join(', ')}) — the checks are being counted as visitors again`);
+    if (!tried) console.log('✗ the beacon never tried to report through sendBeacon/XHR — Cloudflare may have changed how it sends; the in-page lock in lib.mjs is no longer proven');
+    if (errors.length) console.log(`✗ blocking printed console errors: ${errors.join(' | ')}`);
+    verdict(`analytics silence: beacon tried ${tried}, arrived ${arrived.length}, console errors ${errors.length}`, arrived.length > 0 || tried === 0 || errors.length > 0);
+  }
 }

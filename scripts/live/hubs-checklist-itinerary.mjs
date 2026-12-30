@@ -4,7 +4,7 @@
 // base URL (dev server or live). Every check prints PASS/FAIL with a reason;
 // the run ends with a summary and the list of failures.
 //   node func.mjs https://wanderatlasguides.com
-import { launch, BASE, verdict } from './lib.mjs';
+import { launch, BASE, verdict, pageError } from './lib.mjs';
 
 const results = [];
 const ok = (name, cond, info = '') => { results.push({ name, pass: !!cond, info }); console.log(`${cond ? 'PASS' : 'FAIL'}  ${name}${info ? '  — ' + info : ''}`); };
@@ -17,7 +17,7 @@ async function open(path, width) {
   if (width) await p.setViewportSize({ width, height: 850 });
   const errs = [];
   p.on('pageerror', (e) => errs.push(e.message));
-  p.on('console', (m) => { if (m.type() === 'error' && !/favicon|Failed to load resource.*(plausible|googletag)/i.test(m.text())) errs.push(m.text()); });
+  p.on('console', (m) => { if (pageError(m) && !/favicon|Failed to load resource.*(plausible|googletag)/i.test(m.text())) errs.push(m.text()); });
   const r = await p.goto(BASE + path, { waitUntil: 'networkidle', timeout: 180000 });
   errors.set(path, errs);
   return { p, status: r.status(), errs };

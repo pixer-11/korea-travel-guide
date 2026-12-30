@@ -2,7 +2,7 @@
 // Run: node scripts/live/essentials-topics.mjs [base]  — default base is the live site (lib.mjs).
 // Functional checks for the six essentials topic pages, acting like a reader.
 //   node tpfunc.mjs [base]
-import { launch, BASE, verdict } from './lib.mjs';
+import { launch, BASE, verdict, pageError } from './lib.mjs';
 import fs from 'node:fs';
 const base = BASE;
 const b = await launch();
@@ -10,7 +10,7 @@ const ctx = await b.newContext({ viewport: { width: 1300, height: 900 }, acceptD
 const pg = await ctx.newPage();
 const errs = [];
 pg.on('pageerror', (e) => errs.push(`${pg.url()} ${e.message}`));
-pg.on('console', (m) => { if (m.type() === 'error') errs.push(`${pg.url()} console: ${m.text()}`); });
+pg.on('console', (m) => { if (pageError(m)) errs.push(`${pg.url()} console: ${m.text()}`); });
 let pass = 0, fail = 0;
 const ok = (cond, msg) => { if (cond) pass++; else { fail++; console.log('FAIL', msg); } };
 const go = async (p) => { const r = await pg.goto(base + p, { waitUntil: 'networkidle', timeout: 120000 }); return r.status(); };

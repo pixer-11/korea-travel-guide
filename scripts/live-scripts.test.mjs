@@ -101,3 +101,32 @@ test('a quiet wire is not a page that has run: networkidle also waits for load',
   assert.deepEqual(calls, ['goto networkidle', 'load', 'reload networkidle', 'load', 'goto domcontentloaded', 'goto -', 'reload -']);
   assert.match(readFileSync(DIR + 'lib.mjs', 'utf8'), /\n  runsBeforeIdle\(page\);/, 'every page of launch() must get it');
 });
+
+test('Cloudflare\'s counter file failing is not an error of the page', async () => {
+  const { pageError } = await import('./live/lib.mjs');
+  const line = (text, url = 'https://wanderatlasguides.com/ko/events/', type = 'error') => ({ type: () => type, text: () => text, location: () => ({ url }) });
+  const FILE = 'https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092';
+  // The browser's own words for each way that file can fail (12-30).
+  for (const m of [
+    line(`Access to script at '${FILE}' from origin 'https://wanderatlasguides.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.`),
+    line('Failed to load resource: net::ERR_FAILED', FILE),
+    line('Failed to load resource: the server responded with a status of 503 (Service Unavailable)', FILE),
+    line(`Failed to find a valid digest in the 'integrity' attribute for resource '${FILE}' with computed SHA-512 integrity '6SBS'. The resource has been blocked.`),
+  ]) assert.equal(pageError(m), false, m.text());
+  // The same complaints about anything else still count.
+  for (const m of [
+    line('Uncaught TypeError: x is not a function'),
+    line('Failed to load resource: the server responded with a status of 404 ()', 'https://wanderatlasguides.com/_astro/a.js'),
+    line("Access to script at 'https://wanderatlasguides.com/_astro/a.js' from origin 'null' has been blocked by CORS policy"),
+    line('Failed to load resource: net::ERR_FAILED', 'https://static.cloudflareinsights.com.example.org/a.js'),
+    { type: () => 'error', text: () => 'no place given', location: () => undefined },
+  ]) assert.equal(pageError(m), true, m.text());
+  assert.equal(pageError(line('just a note', undefined, 'warning')), false);
+});
+
+test('every live check that counts console errors asks pageError()', () => {
+  const counting = files.filter((f) => f !== 'lib.mjs' && /\.on\(\s*['"]console['"]/.test(readFileSync(DIR + f, 'utf8')));
+  assert.ok(counting.length >= 5, `only ${counting.length} checks listen to the console: is the pattern still right?`);
+  const bad = counting.filter((f) => /type\(\)\s*===?\s*['"]error['"]/.test(readFileSync(DIR + f, 'utf8')));
+  assert.deepEqual(bad, [], 'these count a line of Cloudflare\'s counter as the page\'s own error');
+});
