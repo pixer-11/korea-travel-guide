@@ -4674,8 +4674,8 @@
   },
   "nagoya-asian-games-2026": {
    "width": 960,
-   "attempts": 17,
-   "nextTry": "2026-12-30",
+   "attempts": 18,
+   "nextTry": "2027-01-06",
    "flaggedAt": "2026-09-02",
    "lastResult": "no-wider"
   },
@@ -4744,8 +4744,8 @@
   },
   "hiroshima-hiroshima-botanical-garden": {
    "width": 800,
-   "attempts": 14,
-   "nextTry": "2026-12-30",
+   "attempts": 15,
+   "nextTry": "2027-01-06",
    "flaggedAt": "2026-09-19",
    "lastResult": "no-wider"
   },
@@ -4779,8 +4779,8 @@
   },
   "barcelona-chambacu": {
    "width": 1103,
-   "attempts": 12,
-   "nextTry": "2026-12-30",
+   "attempts": 13,
+   "nextTry": "2027-01-06",
    "flaggedAt": "2026-09-24",
    "lastResult": "no-wider"
   },
@@ -5113,5 +5113,5 @@
    "flaggedAt": "2026-12-28"
   }
  },
- "updated": "2026-12-30T08:07:55.236Z"
+ "updated": "2026-12-30T19:37:30.163Z"
 }
