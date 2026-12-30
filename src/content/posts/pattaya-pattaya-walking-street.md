@@ -1,6 +1,9 @@
 ---
 title: 'Pattaya Walking Street: Travel Guide (4.3★)'
-description: Pattaya Walking Street is South Pattaya's pedestrian nightlife strip, closed to traffic from 7pm to 3am every night between the Beach Road arch and Bali Hai Pier. 4.3★ (53,612 reviews). What visitors say, hours, and tips.
+description: >-
+  Pattaya Walking Street is South Pattaya's pedestrian nightlife strip, closed
+  to traffic from 7pm to 3am every night between the Beach Road arch and Bali
+  Hai Pier. 4.3★ (54,225 reviews). What visitors say, hours, and tips.
 country: Thailand
 region: Pattaya
 category: hidden-gem
@@ -30,7 +33,7 @@ place:
     Walking St, Muang Pattaya, Amphoe Bang Lamung, Chang Wat Chon Buri 20150,
     Thailand
   rating: 4.3
-  userRatingsTotal: 53612
+  userRatingsTotal: 54225
   googleMapsUrl: >-
     https://maps.google.com/?cid=6302742672557827565&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -93,7 +96,7 @@ faq:
       viewpoint over the bay.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-28'
+updatedDate: '2026-12-30'
 ---
 
 ## Neon from the arch to the pier

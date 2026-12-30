@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: salta-san-bernardo-s-hill
-srcHash: '82cff1a3e554'
+srcHash: '6c472a785c7d'
 title: 'Cerro San Bernardo: guía de viaje de Salta (4.7★)'
-description: 'El Cerro San Bernardo se alza de golpe en el este de Salta. A su mirador de la cumbre se sube en teleférico desde el Parque San Martín o por una larga escalinata de piedra que nace detrás del Monumento a Güemes. 4.7★ (53,283 reseñas): opiniones de los visitantes, horarios y consejos.'
+description: 'El Cerro San Bernardo se alza de golpe en el este de Salta. A su mirador de la cumbre se sube en teleférico desde el Parque San Martín o por una larga escalinata de piedra que nace detrás del Monumento a Güemes. 4.7★ (53,504 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'El Cerro San Bernardo se alza de golpe en el este de Salta. A su mirador de la cumbre se llega en teleférico desde el Parque San Martín o a pie, por una larga escalinata de piedra que nace detrás del Monumento a Güemes. Conviene reservar entre 2 y 3 horas: subida, una hora arriba y bajada a pie. El teleférico funciona todos los días de 9:00 AM a 7:00 PM, pero consulte el horario antes de ir, ya que puede cambiar a lo largo del año.'
 faq:
   - q: ¿Cómo se llega a la cima del Cerro San Bernardo?

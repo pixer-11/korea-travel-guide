@@ -1,6 +1,8 @@
 ---
 title: 'Sakhalin: Istanbul Travel Guide'
-description: Sakhalin at Istanbul's Zorlu Center combines Mediterranean and Asian seafood cooking. Its raw bar has an aquarium, and online bookings need confirmation.
+description: >-
+  Sakhalin at Istanbul's Zorlu Center combines Mediterranean and Asian seafood
+  cooking. Its raw bar has an aquarium, and online bookings need confirmation.
 country: Turkey
 region: Istanbul
 category: trendy
@@ -8,35 +10,54 @@ pubDate: '2026-09-16'
 tags:
   - istanbul
   - local restaurant
-quickAnswer: Sakhalin is a seafood restaurant in Zorlu Center, 2 Koru Sokak, in the Levazım neighbourhood of Beşiktaş, Istanbul. Its kitchen brings Mediterranean and Asian cooking together, and the raw bar has an aquarium and chilled seafood display. In November 2025, OGGUSTO found the vegetarian and gluten-free choices limited. Request a table on the restaurant's website and wait for the team to confirm.
+quickAnswer: >-
+  Sakhalin is a seafood restaurant in Zorlu Center, 2 Koru Sokak, in the Levazım
+  neighbourhood of Beşiktaş, Istanbul. Its kitchen brings Mediterranean and
+  Asian cooking together, and the raw bar has an aquarium and chilled seafood
+  display. In November 2025, OGGUSTO found the vegetarian and gluten-free
+  choices limited. Request a table on the restaurant's website and wait for the
+  team to confirm.
 faq:
   - q: Where is Sakhalin in Istanbul?
-    a: It's in Zorlu Center at 2 Koru Sokak, in the Levazım neighbourhood of Beşiktaş.
+    a: >-
+      It's in Zorlu Center at 2 Koru Sokak, in the Levazım neighbourhood of
+      Beşiktaş.
   - q: Is my table booked once I submit the online form?
-    a: The form sends a request. The restaurant will contact you to confirm the reservation.
+    a: >-
+      The form sends a request. The restaurant will contact you to confirm the
+      reservation.
   - q: What seafood can two people share?
-    a: In November 2025, the lobster spaghetti in tomato sauce was served for two. The menu also included crab linguine with bisque.
+    a: >-
+      In November 2025, the lobster spaghetti in tomato sauce was served for
+      two. The menu also included crab linguine with bisque.
   - q: What was on the tasting menu?
-    a: In November 2025, OGGUSTO's Başak Güsar tried six savoury courses and two desserts. Her highlights were langoustine with sturgeon caviar and prawn ravioli with bisque.
+    a: >-
+      In November 2025, OGGUSTO's Başak Güsar tried six savoury courses and two
+      desserts. Her highlights were langoustine with sturgeon caviar and prawn
+      ravioli with bisque.
   - q: Are there vegetarian and gluten-free dishes?
-    a: OGGUSTO reported a limited choice of both in November 2025. If either matters for your meal, ask about the selection when requesting a table.
+    a: >-
+      OGGUSTO reported a limited choice of both in November 2025. If either
+      matters for your meal, ask about the selection when requesting a table.
 aiGenerated: true
 heroImage:
-  url: https://fastly.4sqi.net/img/general/original/1406201890_zEbR0IJLAg-0i0_8RYtamlRJCuxYmf-7LDA-sdC7qUA.jpg
+  url: >-
+    https://fastly.4sqi.net/img/general/original/1406201890_zEbR0IJLAg-0i0_8RYtamlRJCuxYmf-7LDA-sdC7qUA.jpg
   credit: 'Photo: Foursquare user content (Sakhalin)'
   license: foursquare
-  source: https://foursquare.com/v/6540d43cdb2b6d4ca401b619
+  source: 'https://foursquare.com/v/6540d43cdb2b6d4ca401b619'
   focus:
     x: 47
     'y': 60
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-30'
 place:
   id: ChIJPxnFK-m3yhQRafVlOfjVppo
   name: Sakhalin Istanbul
-  address: Levazım, Koru Sk., 34340 Beşiktaş/İstanbul, Türkiye
+  address: 'Levazım, Koru Sk., 34340 Beşiktaş/İstanbul, Türkiye'
   rating: 4.9
-  userRatingsTotal: 2369
-  googleMapsUrl: https://maps.google.com/?cid=11143829590066460009&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 2371
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=11143829590066460009&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 41.0673901
   lng: 29.0177008

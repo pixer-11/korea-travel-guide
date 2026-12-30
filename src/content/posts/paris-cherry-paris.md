@@ -1,6 +1,8 @@
 ---
 title: 'Cherry: Paris Travel Guide'
-description: Cherry in Paris serves Italian-American food and cocktails. The first sitting has a jazz feel, the second is livelier, and the bar takes walk-ins.
+description: >-
+  Cherry in Paris serves Italian-American food and cocktails. The first sitting
+  has a jazz feel, the second is livelier, and the bar takes walk-ins.
 country: France
 region: Paris
 category: trendy
@@ -8,35 +10,48 @@ pubDate: '2026-09-09'
 tags:
   - paris
   - local restaurant
-quickAnswer: Cherry is an Italian-American restaurant and cocktail bar at 1 Rue du Sabot in the sixth arrondissement of Paris. The first sitting has a jazz atmosphere and the second is livelier. Dress smartly, as the restaurant has an explicit dress code. Reserve dinner through the restaurant's website, or drop in for a drink at the bar, where seats are limited.
+quickAnswer: >-
+  Cherry is an Italian-American restaurant and cocktail bar at 1 Rue du Sabot in
+  the sixth arrondissement of Paris. The first sitting has a jazz atmosphere and
+  the second is livelier. Dress smartly, as the restaurant has an explicit dress
+  code. Reserve dinner through the restaurant's website, or drop in for a drink
+  at the bar, where seats are limited.
 faq:
   - q: Where is Cherry in Paris?
     a: It's at 1 Rue du Sabot in the sixth arrondissement.
   - q: Which sitting should I choose?
-    a: The first has a jazz atmosphere. Choose the second if you prefer a livelier room.
+    a: >-
+      The first has a jazz atmosphere. Choose the second if you prefer a
+      livelier room.
   - q: Can I come just for a cocktail without booking?
-    a: Yes. The bar welcomes people without a reservation for drinks, although it has few seats.
+    a: >-
+      Yes. The bar welcomes people without a reservation for drinks, although it
+      has few seats.
   - q: Is there a dress code?
-    a: Yes. The restaurant requires smart, elegant clothes.
+    a: 'Yes. The restaurant requires smart, elegant clothes.'
   - q: What does the kitchen recommend?
-    a: The house highlights pasta with vodka sauce, cacio e pepe and a New York-style Caesar salad. The meatballs are made in-house.
+    a: >-
+      The house highlights pasta with vodka sauce, cacio e pepe and a New
+      York-style Caesar salad. The meatballs are made in-house.
 aiGenerated: true
 heroImage:
-  url: https://fastly.4sqi.net/img/general/original/514034313_7EvZAVPngbb6bbbz_rxXDkKr3LoBXcfe2xRJ8lisXMU.jpg
+  url: >-
+    https://fastly.4sqi.net/img/general/original/514034313_7EvZAVPngbb6bbbz_rxXDkKr3LoBXcfe2xRJ8lisXMU.jpg
   credit: 'Photo: Foursquare user content (Cherry)'
   license: foursquare
-  source: https://foursquare.com/v/68ce6747dc8f3b3c946efaa5
+  source: 'https://foursquare.com/v/68ce6747dc8f3b3c946efaa5'
   focus:
     x: 50
     'y': 55
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-30'
 place:
   id: ChIJNY2rw0Zx5kcRBP6tXIx1pug
   name: Cherry Paris
-  address: 1 Rue du Sabot, 75006 Paris, France
+  address: '1 Rue du Sabot, 75006 Paris, France'
   rating: 4
-  userRatingsTotal: 187
-  googleMapsUrl: https://maps.google.com/?cid=16764215908644027908&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 192
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=16764215908644027908&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 48.8530971
   lng: 2.3314779999999997
@@ -49,6 +64,7 @@ place:
     - 'Friday: 7:00 PM – 2:00 AM'
     - 'Saturday: 7:00 PM – 2:00 AM'
     - 'Sunday: 12:00 – 4:00 PM, 7:00 PM – 2:00 AM'
+  priceLevel: 4
 ---
 
 Cherry Paris is Indie Group's Italian-American restaurant and cocktail bar in Saint-Germain-des-Prés. Designer Sarita Posada furnished the dining room with banquettes and used dark wood, velvet and subdued lighting throughout the space.

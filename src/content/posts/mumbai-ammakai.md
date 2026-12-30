@@ -1,6 +1,8 @@
 ---
 title: 'Ammakai: Mumbai Travel Guide'
-description: Ammakai brings Mangalorean home cooking to Mumbai’s New Link Road. The dosa is made for sharing, and reservations have a two-hour limit.
+description: >-
+  Ammakai brings Mangalorean home cooking to Mumbai’s New Link Road. The dosa is
+  made for sharing, and reservations have a two-hour limit.
 country: India
 region: Mumbai
 category: hidden-gem
@@ -8,35 +10,53 @@ pubDate: '2026-09-09'
 tags:
   - mumbai
   - hidden gem
-quickAnswer: Ammakai is a Mangalorean restaurant at B/1, Kamal Building, New Link Road, Mumbai. The kitchen team learnt recipes in village homes around Mangaluru, and the Ammakai Dosa is designed for sharing. Book under Bastian Ammakai on Bastian Hospitality’s website, where a deposit may apply. Tables are yours for two hours, and there’s no lift.
+quickAnswer: >-
+  Ammakai is a Mangalorean restaurant at B/1, Kamal Building, New Link Road,
+  Mumbai. The kitchen team learnt recipes in village homes around Mangaluru, and
+  the Ammakai Dosa is designed for sharing. Book under Bastian Ammakai on
+  Bastian Hospitality’s website, where a deposit may apply. Tables are yours for
+  two hours, and there’s no lift.
 faq:
   - q: Where exactly is Ammakai?
-    a: It’s at B/1, Kamal Building, on New Link Road in Mumbai. Look for the name Bastian Ammakai when booking.
+    a: >-
+      It’s at B/1, Kamal Building, on New Link Road in Mumbai. Look for the name
+      Bastian Ammakai when booking.
   - q: What should we order to share?
-    a: In January 2026, Outlook Traveller highlighted the family-sized Ammakai Dosa. The Indian Express also recommended soft, paper-thin neer dosas for soaking up sauces.
+    a: >-
+      In January 2026, Outlook Traveller highlighted the family-sized Ammakai
+      Dosa. The Indian Express also recommended soft, paper-thin neer dosas for
+      soaking up sauces.
   - q: How do I reserve a table?
-    a: Select Bastian Ammakai on Bastian Hospitality’s reservations page. The booking process will tell you if a deposit is required.
+    a: >-
+      Select Bastian Ammakai on Bastian Hospitality’s reservations page. The
+      booking process will tell you if a deposit is required.
   - q: How long can we keep the table?
-    a: Reservations are limited to two hours. If you’re late, the restaurant holds your table for 20 minutes after the booked time.
+    a: >-
+      Reservations are limited to two hours. If you’re late, the restaurant
+      holds your table for 20 minutes after the booked time.
   - q: Is there a lift?
     a: No. There’s no lift access to the restaurant.
 aiGenerated: true
 heroImage:
-  url: https://fastly.4sqi.net/img/general/original/1378677409_AUi-I9rV9dyI9Y2my96KwLwOlZqHRKuR6SDIhQazcMY.jpg
+  url: >-
+    https://fastly.4sqi.net/img/general/original/1378677409_AUi-I9rV9dyI9Y2my96KwLwOlZqHRKuR6SDIhQazcMY.jpg
   credit: 'Photo: Foursquare user content (Ammakai By Bastian)'
   license: foursquare
-  source: https://foursquare.com/v/6968de463a2a5b12e9426584
+  source: 'https://foursquare.com/v/6968de463a2a5b12e9426584'
   focus:
     x: 50
     'y': 45
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-30'
 place:
   id: ChIJ_yAXVLHJ5zsRFB1UuQxmeP8
   name: Bastian Ammakai
-  address: Kamal Building, B/1, Link Rd, Khar, Bandra West, Mumbai, Maharashtra 400050, India
+  address: >-
+    Kamal Building, B/1, Link Rd, Khar, Bandra West, Mumbai, Maharashtra 400050,
+    India
   rating: 3.8
-  userRatingsTotal: 243
-  googleMapsUrl: https://maps.google.com/?cid=18408575681711840532&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 245
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=18408575681711840532&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 19.0633767
   lng: 72.83508189999999

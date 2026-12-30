@@ -27,7 +27,7 @@ place:
   name: Meiji Jingu
   address: '1-1 Yoyogikamizonochō, Shibuya, Tokyo 151-8557, Japan'
   rating: 4.7
-  userRatingsTotal: 54828
+  userRatingsTotal: 56077
   googleMapsUrl: >-
     https://maps.google.com/?cid=10361244767556222835&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -77,7 +77,7 @@ faq:
       Omotesando's boutiques are a five-minute walk from the shrine's main
       entrance.
 aiGenerated: true
-updatedDate: '2026-11-17'
+updatedDate: '2026-12-30'
 ---
 
 ## Why go

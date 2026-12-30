@@ -1,44 +1,51 @@
 ---
-title: "Mercedes-Benz Museum: Stuttgart Travel Guide (4.8★)"
-description: The Mercedes-Benz Museum sits at Mercedesstraße 100 in Stuttgart-Bad Cannstatt, beside MHPArena Stuttgart, and is open Tuesday to Sunday from 9am to 6pm. 4.8★ (57,134 reviews). What visitors say, hours, and tips.
-country: "Germany"
-region: "Stuttgart"
-category: "attraction"
-pubDate: "2026-10-02T14:12:26.600Z"
+title: 'Mercedes-Benz Museum: Stuttgart Travel Guide (4.8★)'
+description: >-
+  The Mercedes-Benz Museum sits at Mercedesstraße 100 in Stuttgart-Bad
+  Cannstatt, beside MHPArena Stuttgart, and is open Tuesday to Sunday from 9am
+  to 6pm. 4.8★ (58,473 reviews). What visitors say, hours, and tips.
+country: Germany
+region: Stuttgart
+category: attraction
+pubDate: '2026-10-02T14:12:26.600Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Mercedes-Benz_Museum_201312_08_blue_hour.jpg/1920px-Mercedes-Benz_Museum_201312_08_blue_hour.jpg"
-  credit: "Photo: Julian Herzog (Website) / Wikimedia Commons (CC BY 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_Museum_201312_08_blue_hour.jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Mercedes-Benz_Museum_201312_08_blue_hour.jpg/1920px-Mercedes-Benz_Museum_201312_08_blue_hour.jpg
+  credit: 'Photo: Julian Herzog (Website) / Wikimedia Commons (CC BY 4.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:Mercedes-Benz_Museum_201312_08_blue_hour.jpg
   focus:
     x: 55
-    y: 45
+    'y': 45
 gallery:
-  - url: "https://fastly.4sqi.net/img/general/original/758197_yf_LcmBHAm_LhOWOXyhuP_AXtJfAxaBHKNMitx8aLco.jpg"
-    credit: "Photo: Foursquare user content (Mercedes-Benz Museum)"
-    license: "foursquare"
-    source: "https://foursquare.com/v/4b1d7ff5f964a520591124e3"
+  - url: >-
+      https://fastly.4sqi.net/img/general/original/758197_yf_LcmBHAm_LhOWOXyhuP_AXtJfAxaBHKNMitx8aLco.jpg
+    credit: 'Photo: Foursquare user content (Mercedes-Benz Museum)'
+    license: foursquare
+    source: 'https://foursquare.com/v/4b1d7ff5f964a520591124e3'
 place:
-  id: "ChIJkd8d2v7EmUcRlEv7v_H0ZsE"
-  name: "Mercedes-Benz Museum"
-  address: "Mercedesstraße 100, 70372 Stuttgart-Bad Cannstatt, Germany"
+  id: ChIJkd8d2v7EmUcRlEv7v_H0ZsE
+  name: Mercedes-Benz Museum
+  address: 'Mercedesstraße 100, 70372 Stuttgart-Bad Cannstatt, Germany'
   rating: 4.8
-  userRatingsTotal: 57134
-  googleMapsUrl: "https://maps.google.com/?cid=13936095416089791380&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 58473
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=13936095416089791380&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 48.7881453
   lng: 9.233982
-  phone: "+49 711 1730000"
+  phone: +49 711 1730000
   openingHours:
-    - "Monday: Closed"
-    - "Tuesday: 9:00 AM – 6:00 PM"
-    - "Wednesday: 9:00 AM – 6:00 PM"
-    - "Thursday: 9:00 AM – 6:00 PM"
-    - "Friday: 9:00 AM – 6:00 PM"
-    - "Saturday: 9:00 AM – 6:00 PM"
-    - "Sunday: 9:00 AM – 6:00 PM"
+    - 'Monday: Closed'
+    - 'Tuesday: 9:00 AM – 6:00 PM'
+    - 'Wednesday: 9:00 AM – 6:00 PM'
+    - 'Thursday: 9:00 AM – 6:00 PM'
+    - 'Friday: 9:00 AM – 6:00 PM'
+    - 'Saturday: 9:00 AM – 6:00 PM'
+    - 'Sunday: 9:00 AM – 6:00 PM'
   busyness:
-    updated: 2026-10-02
+    updated: 2026-10-02T00:00:00.000Z
     weekdayBusy:
       - 13
       - 14
@@ -49,25 +56,47 @@ place:
       - 14
       - 15
       - 16
-    venueId: "ven_45735a30485f763776456c5263556d453776326438646b4a496843"
+    venueId: ven_45735a30485f763776456c5263556d453776326438646b4a496843
 tags:
-  - "stuttgart"
-  - "top attraction"
-quickAnswer: The Mercedes-Benz Museum sits at Mercedesstraße 100 in Stuttgart-Bad Cannstatt, beside MHPArena Stuttgart, and is open Tuesday to Sunday from 9am to 6pm. It is closed on Mondays. Weekends are busiest between 11am and 5pm, so on a Saturday or Sunday get there at 9am, or come on a weekday and allow three to four hours.
+  - stuttgart
+  - top attraction
+quickAnswer: >-
+  The Mercedes-Benz Museum sits at Mercedesstraße 100 in Stuttgart-Bad
+  Cannstatt, beside MHPArena Stuttgart, and is open Tuesday to Sunday from 9am
+  to 6pm. It is closed on Mondays. Weekends are busiest between 11am and 5pm, so
+  on a Saturday or Sunday get there at 9am, or come on a weekday and allow three
+  to four hours.
 faq:
   - q: What are the opening hours of the Mercedes-Benz Museum?
-    a: It's open Tuesday to Sunday, 9am to 6pm, and closed on Mondays. The ticket counter closes at 5pm and last admission is at 5:20pm, even if you already have a ticket. Arrive with at least three hours to spare before closing, because the one-way route makes it hard to rush the lower floors.
+    a: >-
+      It's open Tuesday to Sunday, 9am to 6pm, and closed on Mondays. The ticket
+      counter closes at 5pm and last admission is at 5:20pm, even if you already
+      have a ticket. Arrive with at least three hours to spare before closing,
+      because the one-way route makes it hard to rush the lower floors.
   - q: When is the best time to avoid crowds?
-    a: Avoid weekends between 11am and 5pm, which is the busiest stretch. If you're visiting on a Saturday or Sunday, arrive at the 9am opening. A weekday visit is usually the easier choice.
+    a: >-
+      Avoid weekends between 11am and 5pm, which is the busiest stretch. If
+      you're visiting on a Saturday or Sunday, arrive at the 9am opening. A
+      weekday visit is usually the easier choice.
   - q: How do I get to the Mercedes-Benz Museum by public transport?
-    a: Take the S1 S-Bahn from Stuttgart Hauptbahnhof to Neckarpark station, then follow the signs for a walk of about ten minutes through the NeckarPark area in Bad Cannstatt.
+    a: >-
+      Take the S1 S-Bahn from Stuttgart Hauptbahnhof to Neckarpark station, then
+      follow the signs for a walk of about ten minutes through the NeckarPark
+      area in Bad Cannstatt.
   - q: How long does a visit take?
-    a: Plan on three to four hours to follow the Legend rooms, step into the Collection rooms and spend time with the Silver Arrows display. A fast walk-through takes about two hours.
+    a: >-
+      Plan on three to four hours to follow the Legend rooms, step into the
+      Collection rooms and spend time with the Silver Arrows display. A fast
+      walk-through takes about two hours.
   - q: What else is nearby?
-    a: MHPArena Stuttgart is next door, and the Cannstatter Wasen festival grounds are just beyond it. Bad Cannstatt's old town and mineral springs are a short ride away, and the Porsche Museum in Zuffenhausen is across the city.
+    a: >-
+      MHPArena Stuttgart is next door, and the Cannstatter Wasen festival
+      grounds are just beyond it. Bad Cannstatt's old town and mineral springs
+      are a short ride away, and the Porsche Museum in Zuffenhausen is across
+      the city.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-30'
 ---
 
 A silver lift pod carries you up through a bare concrete shaft and opens at the top of the building. You walk out into a dim room with a horse standing in it. That's where the story of the car starts here: with the thing it replaced. From that point everything runs downhill, one gentle ramp at a time, for nine levels and more than 130 years of engineering.

@@ -1,6 +1,9 @@
 ---
 title: 'Supertree Grove: Marina Bay Travel Guide (4.7★)'
-description: Supertree Grove sits in Gardens by the Bay, on the Marina Bay waterfront next to Marina Bay Sands. 4.7★ (55,329 reviews). What visitors say, hours, and tips.
+description: >-
+  Supertree Grove sits in Gardens by the Bay, on the Marina Bay waterfront next
+  to Marina Bay Sands. 4.7★ (55,496 reviews). What visitors say, hours, and
+  tips.
 country: Singapore
 region: Marina Bay
 category: attraction
@@ -19,7 +22,7 @@ place:
   name: Supertree Grove
   address: '18 Marina Gardens Dr, Singapore 018953'
   rating: 4.7
-  userRatingsTotal: 55329
+  userRatingsTotal: 55496
   googleMapsUrl: >-
     https://maps.google.com/?cid=14516408273722441878&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -37,21 +40,43 @@ place:
 tags:
   - marina bay
   - top attraction
-quickAnswer: Supertree Grove sits in Gardens by the Bay, on the Marina Bay waterfront next to Marina Bay Sands. It's open 5am–2am daily, but the reason to go is the free Garden Rhapsody light-and-sound show, nightly at 7:45pm and 8:45pm. Arrive by 7pm to claim a spot on the grass before the crowds pack in. During Christmas Wonderland, from late November to early January, you need an event ticket to enter the grove in the evening.
+quickAnswer: >-
+  Supertree Grove sits in Gardens by the Bay, on the Marina Bay waterfront next
+  to Marina Bay Sands. It's open 5am–2am daily, but the reason to go is the free
+  Garden Rhapsody light-and-sound show, nightly at 7:45pm and 8:45pm. Arrive by
+  7pm to claim a spot on the grass before the crowds pack in. During Christmas
+  Wonderland, from late November to early January, you need an event ticket to
+  enter the grove in the evening.
 faq:
   - q: How do I get to Supertree Grove from Bugis?
-    a: Take the MRT from Bugis station to Bayfront station (two stops via Downtown/Circle Line), then follow the covered walkway into Gardens by the Bay. On foot along the waterfront, allow about 40 minutes.
+    a: >-
+      Take the MRT from Bugis station to Bayfront station (two stops via
+      Downtown/Circle Line), then follow the covered walkway into Gardens by the
+      Bay. On foot along the waterfront, allow about 40 minutes.
   - q: Is Supertree Grove free to visit?
-    a: Yes, walking through the grove and watching the Garden Rhapsody light show are free. The exception is Christmas Wonderland, from late November to early January, when the grove is open only to ticket holders in the evening. Add-ons like the OCBC Skyway, Flower Dome, and Cloud Forest always require separate paid tickets.
+    a: >-
+      Yes, walking through the grove and watching the Garden Rhapsody light show
+      are free. The exception is Christmas Wonderland, from late November to
+      early January, when the grove is open only to ticket holders in the
+      evening. Add-ons like the OCBC Skyway, Flower Dome, and Cloud Forest
+      always require separate paid tickets.
   - q: What time is the light show?
-    a: Garden Rhapsody runs nightly at 7:45pm and 8:45pm. Arrive by 7pm to get a good spot on the lawn before it fills up. If you don't have a ticket during Christmas Wonderland, watch it from the nearby World of Plants instead.
+    a: >-
+      Garden Rhapsody runs nightly at 7:45pm and 8:45pm. Arrive by 7pm to get a
+      good spot on the lawn before it fills up. If you don't have a ticket
+      during Christmas Wonderland, watch it from the nearby World of Plants
+      instead.
   - q: How long should I spend at Supertree Grove?
-    a: Budget 45 minutes to an hour for the grove alone, or two to three hours if you're combining it with the Skyway and conservatories.
+    a: >-
+      Budget 45 minutes to an hour for the grove alone, or two to three hours if
+      you're combining it with the Skyway and conservatories.
   - q: What's the best time of day to visit?
-    a: Late afternoon from around 5pm onward, so you avoid the midday heat and are already settled in before the evening light shows begin.
+    a: >-
+      Late afternoon from around 5pm onward, so you avoid the midday heat and
+      are already settled in before the evening light shows begin.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-30'
 ---
 ## Why go
 

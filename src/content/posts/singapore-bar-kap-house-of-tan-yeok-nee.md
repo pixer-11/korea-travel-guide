@@ -1,6 +1,8 @@
 ---
 title: 'Bar Kap (House of Tan Yeok Nee): Singapore Travel Guide'
-description: Bar Kap (House of Tan Yeok Nee) is a Singapore cocktail bar and tea house with a Y-shaped counter, a wooden storytelling box and a strict dress code.
+description: >-
+  Bar Kap (House of Tan Yeok Nee) is a Singapore cocktail bar and tea house with
+  a Y-shaped counter, a wooden storytelling box and a strict dress code.
 country: Singapore
 region: Singapore
 category: trendy
@@ -8,35 +10,53 @@ pubDate: '2026-09-09'
 tags:
   - singapore
   - cocktail bar
-quickAnswer: Bar Kap (House of Tan Yeok Nee) is a cocktail bar and tea house on the ground floor of a historic Singapore mansion. From Dhoby Ghaut MRT, take Exit C and walk through Istana Park for about seven minutes. Guests must be at least 18, and the bar prohibits open footwear and sportswear. Reserve a table for two hours through TableCheck. For groups of seven or more, contact the bar on WhatsApp.
+quickAnswer: >-
+  Bar Kap (House of Tan Yeok Nee) is a cocktail bar and tea house on the ground
+  floor of a historic Singapore mansion. From Dhoby Ghaut MRT, take Exit C and
+  walk through Istana Park for about seven minutes. Guests must be at least 18,
+  and the bar prohibits open footwear and sportswear. Reserve a table for two
+  hours through TableCheck. For groups of seven or more, contact the bar on
+  WhatsApp.
 faq:
   - q: How do I get to Bar Kap (House of Tan Yeok Nee)?
-    a: Leave Dhoby Ghaut MRT by Exit C and walk through Istana Park. It takes about seven minutes to reach the bar on the mansion's ground floor.
+    a: >-
+      Leave Dhoby Ghaut MRT by Exit C and walk through Istana Park. It takes
+      about seven minutes to reach the bar on the mansion's ground floor.
   - q: What can I wear?
-    a: The bar prohibits singlets, sportswear and open footwear. Flip-flops, Birkenstocks and Crocs are specifically excluded.
+    a: >-
+      The bar prohibits singlets, sportswear and open footwear. Flip-flops,
+      Birkenstocks and Crocs are specifically excluded.
   - q: Can I book a particular seat at the counter?
-    a: The bar allocates seats according to availability and management's discretion. A reservation doesn't guarantee a particular spot.
-  - q: How long can we stay, and can we bring children?
-    a: Standard reservations are for two hours, and everyone must be at least 18. Groups of seven or more should contact the bar on WhatsApp.
+    a: >-
+      The bar allocates seats according to availability and management's
+      discretion. A reservation doesn't guarantee a particular spot.
+  - q: 'How long can we stay, and can we bring children?'
+    a: >-
+      Standard reservations are for two hours, and everyone must be at least 18.
+      Groups of seven or more should contact the bar on WhatsApp.
   - q: Is the bar wheelchair accessible?
-    a: No. Although it occupies the ground floor, the venue cannot accommodate wheelchairs.
+    a: >-
+      No. Although it occupies the ground floor, the venue cannot accommodate
+      wheelchairs.
 aiGenerated: true
 heroImage:
-  url: https://fastly.4sqi.net/img/general/original/13010698_5Y6pLXS4DInpkgZ4PTs_rH1lLXg9WhAC_7dvA7V2xzA.jpg
+  url: >-
+    https://fastly.4sqi.net/img/general/original/13010698_5Y6pLXS4DInpkgZ4PTs_rH1lLXg9WhAC_7dvA7V2xzA.jpg
   credit: 'Photo: Foursquare user content (Bar Kap)'
   license: foursquare
-  source: https://foursquare.com/v/6a103a9b1f5c827b0ccbeeb0
+  source: 'https://foursquare.com/v/6a103a9b1f5c827b0ccbeeb0'
   focus:
     x: 45
     'y': 65
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-30'
 place:
   id: ChIJIUD0izkZ2jERu0KeawkegbE
   name: BAR KAP
-  address: 101 Penang Rd, House of Tan Yeok Nee, Singapore 238466
+  address: '101 Penang Rd, House of Tan Yeok Nee, Singapore 238466'
   rating: 4.7
-  userRatingsTotal: 80
-  googleMapsUrl: https://maps.google.com/?cid=12790537442517992123&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 83
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=12790537442517992123&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 1.2987328999999999
   lng: 103.84325849999999
@@ -52,9 +72,18 @@ place:
     - 'Sunday: 5:00 PM – 12:00 AM'
   busyness:
     updated: '2026-12-28'
-    weekdayBusy: [18, 19, 20, 21, 22]
-    weekendBusy: [19, 20, 21, 22]
-    venueId: 'ven_456267656b7761654b307552456a325a6b7a69304455494a496843'
+    weekdayBusy:
+      - 18
+      - 19
+      - 20
+      - 21
+      - 22
+    weekendBusy:
+      - 19
+      - 20
+      - 21
+      - 22
+    venueId: ven_456267656b7761654b307552456a325a6b7a69304455494a496843
 ---
 
 At Bar Kap (House of Tan Yeok Nee), guests choose a carved wooden object from a storytelling box. As HungryGoWhere explained in July 2026, each object points to one of four sections of the cocktail menu, each with a historical theme.

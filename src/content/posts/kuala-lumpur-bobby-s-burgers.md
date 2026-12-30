@@ -1,6 +1,8 @@
 ---
 title: 'Bobby''s Burgers: Kuala Lumpur Travel Guide'
-description: Bobby's Burgers at The Exchange TRX in Kuala Lumpur serves Angus smash burgers and beef-tallow fries in a small shop with about 15 seats.
+description: >-
+  Bobby's Burgers at The Exchange TRX in Kuala Lumpur serves Angus smash burgers
+  and beef-tallow fries in a small shop with about 15 seats.
 country: Malaysia
 region: Kuala Lumpur
 category: trendy
@@ -8,35 +10,57 @@ pubDate: '2026-09-16'
 tags:
   - kuala lumpur
   - local restaurant
-quickAnswer: Bobby's Burgers is a small Indonesian burger shop near the food court at The Exchange TRX in Kuala Lumpur. A pedestrian link leads straight into the mall from Tun Razak Exchange MRT station. In April 2026, TheSmartLocal found Angus smash burgers and fries cooked in pure beef tallow on the menu. There were about 15 seats, including two at the counter where you could watch the burgers being made, though it could get smoky.
+quickAnswer: >-
+  Bobby's Burgers is a small Indonesian burger shop near the food court at The
+  Exchange TRX in Kuala Lumpur. A pedestrian link leads straight into the mall
+  from Tun Razak Exchange MRT station. In April 2026, TheSmartLocal found Angus
+  smash burgers and fries cooked in pure beef tallow on the menu. There were
+  about 15 seats, including two at the counter where you could watch the burgers
+  being made, though it could get smoky.
 faq:
   - q: How do I get to Bobby's Burgers by MRT?
-    a: Get off at Tun Razak Exchange and take the pedestrian link straight into The Exchange TRX. The shop is near the food court.
+    a: >-
+      Get off at Tun Razak Exchange and take the pedestrian link straight into
+      The Exchange TRX. The shop is near the food court.
   - q: What's in the double burger?
-    a: In April 2026, TheSmartLocal described Bobby’s Double Burger as two smashed Angus beef patties with thinly sliced onions, American cheese and pickles.
+    a: >-
+      In April 2026, TheSmartLocal described Bobby’s Double Burger as two
+      smashed Angus beef patties with thinly sliced onions, American cheese and
+      pickles.
   - q: Are the plain fries cooked in vegetable oil?
-    a: No. TheSmartLocal reported in April 2026 that the restaurant used pure beef tallow for its fries.
+    a: >-
+      No. TheSmartLocal reported in April 2026 that the restaurant used pure
+      beef tallow for its fries.
   - q: Is there room to sit down?
-    a: In April 2026, TheSmartLocal reported seating for about 15 people. Two counter seats overlook the burger preparation, though the reviewer warned that it could get smoky there.
+    a: >-
+      In April 2026, TheSmartLocal reported seating for about 15 people. Two
+      counter seats overlook the burger preparation, though the reviewer warned
+      that it could get smoky there.
   - q: How busy is it at lunch?
-    a: In an April 2026 review, TheSmartLocal reported that lunch was busy but orders came out relatively quickly.
+    a: >-
+      In an April 2026 review, TheSmartLocal reported that lunch was busy but
+      orders came out relatively quickly.
 aiGenerated: true
 heroImage:
-  url: https://fastly.4sqi.net/img/general/original/8599841_upXMZHY0r9YnaZ0p7pHD_KEmc3CyeQ24XhvHfuMZia0.jpg
+  url: >-
+    https://fastly.4sqi.net/img/general/original/8599841_upXMZHY0r9YnaZ0p7pHD_KEmc3CyeQ24XhvHfuMZia0.jpg
   credit: 'Photo: Foursquare user content (Bobby’s Burgers)'
   license: foursquare
-  source: https://foursquare.com/v/69bb7d69ec64fd25b6471608
+  source: 'https://foursquare.com/v/69bb7d69ec64fd25b6471608'
   focus:
     x: 50
     'y': 65
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-30'
 place:
   id: ChIJAZgPdvs3zDERA6KnouHpRUw
   name: Bobby's Burgers
-  address: C.59.0 Level Concourse, The Exchange TRX, Tun Razak Exchange, Persiaran TRX, Imbi, 55188 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia
-  rating: 4.8
-  userRatingsTotal: 1970
-  googleMapsUrl: https://maps.google.com/?cid=5496056075581366787&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  address: >-
+    C.59.0 Level Concourse, The Exchange TRX, Tun Razak Exchange, Persiaran TRX,
+    Imbi, 55188 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia
+  rating: 4.7
+  userRatingsTotal: 1973
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=5496056075581366787&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 3.1426493
   lng: 101.7179938

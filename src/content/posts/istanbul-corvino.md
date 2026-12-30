@@ -1,6 +1,9 @@
 ---
 title: 'Corvino: Where to Eat in Istanbul'
-description: Corvino in Istanbul serves fresh pasta and pizza, with a separate pastry kitchen and traditional gelato. Despite the Suadiye name, its address is in Bostancı.
+description: >-
+  Corvino in Istanbul serves fresh pasta and pizza, with a separate pastry
+  kitchen and traditional gelato. Despite the Suadiye name, its address is in
+  Bostancı.
 country: Turkey
 region: Istanbul
 category: restaurant
@@ -8,35 +11,51 @@ pubDate: '2026-09-16'
 tags:
   - istanbul
   - local restaurant
-quickAnswer: Corvino is an Italian restaurant at 492 Bağdat Caddesi in Bostancı, Kadıköy, Istanbul, despite the Suadiye name. Alongside fresh pasta and pizza, it has a separate pastry department and serves traditionally made gelato. You can enquire about a table by phone. If you're driving, the valet team meets you outside another restaurant, Sekizdeyiz.
+quickAnswer: >-
+  Corvino is an Italian restaurant at 492 Bağdat Caddesi in Bostancı, Kadıköy,
+  Istanbul, despite the Suadiye name. Alongside fresh pasta and pizza, it has a
+  separate pastry department and serves traditionally made gelato. You can
+  enquire about a table by phone. If you're driving, the valet team meets you
+  outside another restaurant, Sekizdeyiz.
 faq:
   - q: Is Corvino in Suadiye or Bostancı?
-    a: The restaurant uses the name Corvino Suadiye. Its street address is 492 Bağdat Caddesi, Bostancı, in Istanbul's Kadıköy district.
+    a: >-
+      The restaurant uses the name Corvino Suadiye. Its street address is 492
+      Bağdat Caddesi, Bostancı, in Istanbul's Kadıköy district.
   - q: Where do I leave the car with the valet?
-    a: Look for the valet team outside Sekizdeyiz restaurant on the street behind Corvino. Tell them you're going to Corvino and they'll point out the short walk to the restaurant.
+    a: >-
+      Look for the valet team outside Sekizdeyiz restaurant on the street behind
+      Corvino. Tell them you're going to Corvino and they'll point out the short
+      walk to the restaurant.
   - q: What can we order to share?
-    a: In November 2026, the Italian starters were intended for sharing. The menu also included fresh pasta and a choice of pizzas.
+    a: >-
+      In November 2026, the Italian starters were intended for sharing. The menu
+      also included fresh pasta and a choice of pizzas.
   - q: What does the pastry kitchen make?
-    a: Corvino has a separate pastry department, with daily bread and desserts among the offerings. There's also gelato made using traditional methods.
+    a: >-
+      Corvino has a separate pastry department, with daily bread and desserts
+      among the offerings. There's also gelato made using traditional methods.
   - q: How can I ask about a table?
     a: Contact Corvino directly by phone.
 aiGenerated: true
 heroImage:
-  url: https://fastly.4sqi.net/img/general/original/29607265_BO7NTY1SOnVgG96S_GDUp0gpOZsxB-JRLUfuNA1JMak.jpg
+  url: >-
+    https://fastly.4sqi.net/img/general/original/29607265_BO7NTY1SOnVgG96S_GDUp0gpOZsxB-JRLUfuNA1JMak.jpg
   credit: 'Photo: Foursquare user content (Corvino)'
   license: foursquare
-  source: https://foursquare.com/v/58396e726431e579a8a49877
+  source: 'https://foursquare.com/v/58396e726431e579a8a49877'
   focus:
     x: 50
     'y': 60
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-30'
 place:
   id: ChIJOUj69sXHyhQRU2Uu7dA-WrQ
   name: Corvino Suadiye
-  address: Bostancı, Bağdat Cad. No:492, 34744 Kadıköy/İstanbul, Türkiye
+  address: 'Bostancı, Bağdat Cad. No:492, 34744 Kadıköy/İstanbul, Türkiye'
   rating: 4.9
-  userRatingsTotal: 347
-  googleMapsUrl: https://maps.google.com/?cid=12995768741784347987&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 348
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=12995768741784347987&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 40.955678899999995
   lng: 29.0898368

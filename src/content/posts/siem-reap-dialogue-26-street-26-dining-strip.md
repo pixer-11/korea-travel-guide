@@ -1,6 +1,8 @@
 ---
 title: 'Dialogue 26: Siem Reap Travel Guide'
-description: Dialogue 26 in Siem Reap serves speciality coffee and brunch by day and turns into a softly lit bar at night, with a games room and a rooftop bar.
+description: >-
+  Dialogue 26 in Siem Reap serves speciality coffee and brunch by day and turns
+  into a softly lit bar at night, with a games room and a rooftop bar.
 country: Cambodia
 region: Siem Reap
 category: trendy
@@ -8,39 +10,54 @@ pubDate: '2026-09-09'
 tags:
   - siem reap
   - local restaurant
-quickAnswer: Dialogue 26 is a speciality café and bar at 26 Wat Bo Road, on the corner of Street 26 in Siem Reap's Wat Bo Village. By day there's brunch and a space to work. In the evening the lights go down for drinks and fusion cooking, with a separate Sky Bar on the roof.
+quickAnswer: >-
+  Dialogue 26 is a speciality café and bar at 26 Wat Bo Road, on the corner of
+  Street 26 in Siem Reap's Wat Bo Village. By day there's brunch and a space to
+  work. In the evening the lights go down for drinks and fusion cooking, with a
+  separate Sky Bar on the roof.
 faq:
   - q: Where is Dialogue 26 in Siem Reap?
-    a: At 26 Wat Bo Road, on the corner of Street 26 in Wat Bo Village.
+    a: 'At 26 Wat Bo Road, on the corner of Street 26 in Wat Bo Village.'
   - q: Can I go for breakfast?
-    a: Area Cambodia described breakfast service in September 2023, and SilverKris featured the café as a brunch spot in July 2024.
+    a: >-
+      Area Cambodia described breakfast service in September 2023, and
+      SilverKris featured the café as a brunch spot in July 2024.
   - q: Is there somewhere to work?
-    a: There's a dedicated coworking space. Area Cambodia also described an air-conditioned interior in September 2023.
+    a: >-
+      There's a dedicated coworking space. Area Cambodia also described an
+      air-conditioned interior in September 2023.
   - q: What changes in the evening?
-    a: The café takes on the feel of a dimly lit speakeasy. SilverKris also mentions fusion dishes in its July 2024 account.
+    a: >-
+      The café takes on the feel of a dimly lit speakeasy. SilverKris also
+      mentions fusion dishes in its July 2024 account.
   - q: Is the bar on the roof?
-    a: There's a separate rooftop Sky Bar as well as the café that turns into a bar at night. The premises also include a games room.
+    a: >-
+      There's a separate rooftop Sky Bar as well as the café that turns into a
+      bar at night. The premises also include a games room.
 aiGenerated: true
 heroImage:
-  url: https://fastly.4sqi.net/img/general/original/571217209_wGid35x6nS8LLDLSwwh-IwPdU6GABCzgZ_D4EWXOf1U.jpg
+  url: >-
+    https://fastly.4sqi.net/img/general/original/571217209_wGid35x6nS8LLDLSwwh-IwPdU6GABCzgZ_D4EWXOf1U.jpg
   credit: 'Photo: Foursquare user content (Dialogue Siem Reap)'
   license: foursquare
-  source: https://foursquare.com/v/5dde351366a0e00008db1b93
+  source: 'https://foursquare.com/v/5dde351366a0e00008db1b93'
   focus:
     x: 50
     'y': 35
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-30'
 place:
   id: ChIJyXm79D4XEDERgY2X_CzpqlU
   name: Dialogue 26
-  address: 26 Wat Bo Road, corner of Street 26, Wat Bo Village, Siem Reap, Cambodia
+  address: '26 Wat Bo Road, corner of Street 26, Wat Bo Village, Siem Reap, Cambodia'
   rating: 4.7
-  userRatingsTotal: 691
-  googleMapsUrl: https://maps.google.com/?cid=6173002618690309505&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 693
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=6173002618690309505&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 13.353895099999999
   lng: 103.85867209999999
-  addressSource: https://www.silverkris.com/inspiration/food-drink/coffee-tea/7-of-the-best-new-cafes-in-siem-reap/
+  addressSource: >-
+    https://www.silverkris.com/inspiration/food-drink/coffee-tea/7-of-the-best-new-cafes-in-siem-reap/
   priceLevel: 1
   phone: +855 81 725 518
   openingHours:

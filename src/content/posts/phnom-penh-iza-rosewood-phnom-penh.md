@@ -1,6 +1,8 @@
 ---
 title: 'Iza (Rosewood Phnom Penh): Where to Eat'
-description: Iza at Rosewood Phnom Penh has three Japanese kitchens. Choose between the charcoal grill, sushi and noodles, or leave seven or ten courses to the chef.
+description: >-
+  Iza at Rosewood Phnom Penh has three Japanese kitchens. Choose between the
+  charcoal grill, sushi and noodles, or leave seven or ten courses to the chef.
 country: Cambodia
 region: Phnom Penh
 category: restaurant
@@ -8,35 +10,52 @@ pubDate: '2026-09-09'
 tags:
   - phnom penh
   - local restaurant
-quickAnswer: Iza is a Japanese izakaya on the 37th floor of Rosewood Phnom Penh in Vattanac Capital Tower, 66 Monivong Boulevard, Wat Phnom, Daun Penh district. Three kitchens turn out charcoal-grilled dishes, sushi and sashimi, and noodles. You can order à la carte or have a seven-course or ten-course omakase. Book through the hotel's website or by phone. The dress code is smart casual.
+quickAnswer: >-
+  Iza is a Japanese izakaya on the 37th floor of Rosewood Phnom Penh in Vattanac
+  Capital Tower, 66 Monivong Boulevard, Wat Phnom, Daun Penh district. Three
+  kitchens turn out charcoal-grilled dishes, sushi and sashimi, and noodles. You
+  can order à la carte or have a seven-course or ten-course omakase. Book
+  through the hotel's website or by phone. The dress code is smart casual.
 faq:
   - q: Where exactly is Iza at Rosewood Phnom Penh?
-    a: It's on the 37th floor of Vattanac Capital Tower, 66 Monivong Boulevard, in Wat Phnom, Daun Penh district.
+    a: >-
+      It's on the 37th floor of Vattanac Capital Tower, 66 Monivong Boulevard,
+      in Wat Phnom, Daun Penh district.
   - q: Do I have to order omakase?
-    a: No. You can order à la carte from the grill, sushi counter or noodle kitchen. The omakase comes in seven or ten courses.
+    a: >-
+      No. You can order à la carte from the grill, sushi counter or noodle
+      kitchen. The omakase comes in seven or ten courses.
   - q: Where can I sit to watch the cooking?
-    a: The open kitchen has seats at a counter around the charcoal grill. There's a separate sushi counter too.
+    a: >-
+      The open kitchen has seats at a counter around the charcoal grill. There's
+      a separate sushi counter too.
   - q: How do I reserve a table?
-    a: Use the reservation button on Rosewood's Iza page, which takes you to SevenRooms, or book by phone.
+    a: >-
+      Use the reservation button on Rosewood's Iza page, which takes you to
+      SevenRooms, or book by phone.
   - q: What should I wear?
     a: The restaurant specifies smart casual.
 aiGenerated: true
 heroImage:
-  url: https://fastly.4sqi.net/img/general/original/8638618_ZB3Abytalk1DztcE4X4bOxqg-xNS9TW_n4Hf4dAlIbI.jpg
+  url: >-
+    https://fastly.4sqi.net/img/general/original/8638618_ZB3Abytalk1DztcE4X4bOxqg-xNS9TW_n4Hf4dAlIbI.jpg
   credit: 'Photo: Foursquare user content (Iza)'
   license: foursquare
-  source: https://foursquare.com/v/5aa668c79e0d545558633eaf
+  source: 'https://foursquare.com/v/5aa668c79e0d545558633eaf'
   focus:
     x: 50
     'y': 55
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-30'
 place:
   id: ChIJL37DpkNRCTERa_QyqMXyX_I
   name: Iza Japanese Restaurant
-  address: Preah Monivong Boulevard, Vattanac Capital Tower, 66 Level 37, Phnom Penh 12202, Cambodia
+  address: >-
+    Preah Monivong Boulevard, Vattanac Capital Tower, 66 Level 37, Phnom Penh
+    12202, Cambodia
   rating: 4.4
-  userRatingsTotal: 309
-  googleMapsUrl: https://maps.google.com/?cid=17464944810710463595&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 310
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=17464944810710463595&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 11.5736191
   lng: 104.9184056

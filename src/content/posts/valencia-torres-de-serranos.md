@@ -1,6 +1,11 @@
 ---
 title: 'Torres de Serranos: Valencia Travel Guide (4.6★)'
-description: Torres de Serranos is a 14th-century Gothic gate-tower guarding the old entrance to Valencia's medieval city, and it's worth an hour to climb the spiral stairs for the rooftop panorama over the Turia riverbed gardens and the old town's tiled domes. 4.6★ (51,818 reviews). What visitors say, hours, and tips.
+description: >-
+  Torres de Serranos is a 14th-century Gothic gate-tower guarding the old
+  entrance to Valencia's medieval city, and it's worth an hour to climb the
+  spiral stairs for the rooftop panorama over the Turia riverbed gardens and the
+  old town's tiled domes. 4.6★ (52,173 reviews). What visitors say, hours, and
+  tips.
 country: Spain
 region: Valencia
 category: attraction
@@ -16,10 +21,11 @@ gallery: []
 place:
   id: ChIJJ5T9FVNPYA0RRavjAQjSpS4
   name: Torres de Serranos
-  address: C. de la Blanqueria, 1, Ciutat Vella, 46003 València, Valencia, Spain
+  address: 'C. de la Blanqueria, 1, Ciutat Vella, 46003 València, Valencia, Spain'
   rating: 4.6
-  userRatingsTotal: 51818
-  googleMapsUrl: https://maps.google.com/?cid=3361323628735212357&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 52173
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=3361323628735212357&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 39.4793333
   lng: -0.3759652
@@ -39,22 +45,22 @@ place:
     venueId: ven_345370536a51416a76615252304159504e56463954354a4a496843
   phone: +34 960 70 44 63
   openingHours:
-    - 'Monday: 10:00 AM – 7:00 PM'
-    - 'Tuesday: 10:00 AM – 7:00 PM'
-    - 'Wednesday: 10:00 AM – 7:00 PM'
-    - 'Thursday: 10:00 AM – 7:00 PM'
-    - 'Friday: 10:00 AM – 7:00 PM'
-    - 'Saturday: 10:00 AM – 7:00 PM'
-    - 'Sunday: 10:00 AM – 2:00 PM'
+    - 'Monday: 10:00 AM – 6:30 PM'
+    - 'Tuesday: 10:00 AM – 6:30 PM'
+    - 'Wednesday: 10:00 AM – 6:30 PM'
+    - 'Thursday: 10:00 AM – 6:30 PM'
+    - 'Friday: 10:00 AM – 6:30 PM'
+    - 'Saturday: 10:00 AM – 6:30 PM'
+    - 'Sunday: 10:00 AM – 1:30 PM'
 tags:
   - valencia
   - historic site
-quickAnswer: Torres de Serranos is a 14th-century Gothic gate-tower guarding the old entrance to Valencia's medieval city, and it's worth an hour to climb the spiral stairs for the rooftop panorama over the Turia riverbed gardens and the old town's tiled domes. It's calmest from 10am to 11am all week (and 2pm–3pm on Saturdays); the crush comes on Saturdays between noon and 2pm and from 3pm to 6pm, and on Sundays from noon to the 2pm closing, so aim for an early slot then, or a late one on Saturday. Entry is inexpensive and often free on certain days, so confirm current hours and price before you go. The climb itself takes 45–60 minutes including time at the top.
+quickAnswer: Torres de Serranos is a 14th-century Gothic gate-tower guarding the old entrance to Valencia's medieval city, and it's worth an hour to climb the spiral stairs for the rooftop panorama over the Turia riverbed gardens and the old town's tiled domes. It's calmest from 10am to 11am every day (and 2pm–3pm on Saturdays); the crush comes on Saturdays between noon and 2pm and from 3pm to 6pm, and on Sundays from noon to the 1:30pm closing, so aim for an early slot, or the 2pm–3pm lull on Saturday. Entry is inexpensive and free on certain days, so confirm current hours and price before you go. Allow 45–60 minutes for the climb and your time at the top.
 faq:
   - q: How long should I spend at Torres de Serranos?
     a: 'Plan on 45–60 minutes: about 20 minutes to climb both towers via the spiral stairs, plus time to linger on the rooftop terraces for the view over the Turia gardens and old town.'
   - q: What's the quietest time to visit?
-    a: Weekdays between 10am and 11am are the calmest, as are weekend mornings from 10am to 11am and Saturdays from 2pm to 3pm. Avoid Saturdays from noon to 2pm and 3pm to 6pm, and Sundays from noon to the 2pm closing, when it's busiest with tour groups and day-trippers.
+    a: Every day between 10am and 11am is the calmest time, and on Saturdays 2pm to 3pm is quiet as well. Avoid Saturdays from noon to 2pm and 3pm to 6pm, and Sundays from noon to the 1:30pm closing, when it's busiest with tour groups and day-trippers.
   - q: How do I get to Torres de Serranos?
     a: Walk through the Turia riverbed gardens and cross the Puente de Serranos bridge, which puts you right at the entrance. By metro, Alameda station (Lines 3/5) is about a 15-minute walk away.
   - q: Is there an admission fee?
@@ -63,7 +69,7 @@ faq:
     a: No, the only way up is a narrow stone spiral staircase with no elevator, so it's not suitable for wheelchairs, strollers, or anyone unsteady on uneven steps.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-30'
 ---
 
 ## Why go
@@ -86,7 +92,7 @@ Several city bus routes stop nearby at Torres dels Serrans - Les Corts or Blanqu
 
 ## When to go
 
-The towers are busiest on Saturdays between noon and 2pm and from 3pm to 6pm, and on Sundays from noon to the 2pm closing, when tour groups and day-trippers converge with the after-lunch crowd. Those are the windows to avoid if you want the staircase and rooftop to yourself. On weekdays, 10am to 11am is the calmest stretch (note that on Sundays the towers close at 2pm), and the early and late hours are when the light is better for photos too: early sun raking across the stonework, or late-afternoon gold hitting the west-facing terrace.
+The towers are busiest on Saturdays between noon and 2pm and from 3pm to 6pm, and on Sundays from noon to the 1:30pm closing, when tour groups and day-trippers converge with the after-lunch crowd. Those are the windows to avoid if you want the staircase and rooftop to yourself. Every day, 10am to 11am is the calmest stretch (on Saturdays, 2pm to 3pm is quiet as well), and the early and late hours are when the light is better for photos: early sun raking across the stonework, or late-afternoon gold hitting the west-facing terrace.
 
 Spring and autumn evenings are especially good, since the Mediterranean heat has eased but there's still enough daylight to see the view properly.
 

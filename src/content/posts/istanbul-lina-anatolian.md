@@ -1,6 +1,8 @@
 ---
 title: 'Lina Anatolian: Istanbul Travel Guide'
-description: Lina Anatolian serves seasonal Anatolian cooking on an Istanbul hotel rooftop, with a large Bosphorus terrace and a choice of seafood and meat dishes.
+description: >-
+  Lina Anatolian serves seasonal Anatolian cooking on an Istanbul hotel rooftop,
+  with a large Bosphorus terrace and a choice of seafood and meat dishes.
 country: Turkey
 region: Istanbul
 category: trendy
@@ -8,28 +10,49 @@ pubDate: '2026-09-16'
 tags:
   - istanbul
   - local restaurant
-quickAnswer: Lina Anatolian is a contemporary Anatolian restaurant on the rooftop of The Maestro Hotel at 45 Meclis-i Mebusan Caddesi in Beyoğlu, Istanbul. The restaurant calls the area Karaköy, and Fındıklı tram station is about three minutes away on foot. There's an indoor dining room and a large terrace overlooking the Bosphorus. Book online through Reztoran or Rezervem, or by phone.
+quickAnswer: >-
+  Lina Anatolian is a contemporary Anatolian restaurant on the rooftop of The
+  Maestro Hotel at 45 Meclis-i Mebusan Caddesi in Beyoğlu, Istanbul. The
+  restaurant calls the area Karaköy, and Fındıklı tram station is about three
+  minutes away on foot. There's an indoor dining room and a large terrace
+  overlooking the Bosphorus. Book online through Reztoran or Rezervem, or by
+  phone.
 faq:
   - q: Where exactly is Lina Anatolian?
-    a: On the terrace floor of The Maestro Hotel at 45 Meclis-i Mebusan Caddesi in Beyoğlu. Galataport is about three minutes away on foot.
+    a: >-
+      On the terrace floor of The Maestro Hotel at 45 Meclis-i Mebusan Caddesi
+      in Beyoğlu. Galataport is about three minutes away on foot.
   - q: Which tram stop should I use?
-    a: Get off at Fındıklı. The hotel puts the walk from the stop at about three minutes.
+    a: >-
+      Get off at Fındıklı. The hotel puts the walk from the stop at about three
+      minutes.
   - q: Can I eat indoors?
-    a: Yes. There's an indoor dining room as well as a large outdoor terrace facing the Bosphorus.
+    a: >-
+      Yes. There's an indoor dining room as well as a large outdoor terrace
+      facing the Bosphorus.
   - q: What can I order besides seafood?
-    a: Options include kitel, boiled meatballs with a filling, and lamb chops with aubergine purée and marrow sauce. The beef marrow broth also contains lamb trotters.
+    a: >-
+      Options include kitel, boiled meatballs with a filling, and lamb chops
+      with aubergine purée and marrow sauce. The beef marrow broth also contains
+      lamb trotters.
   - q: How do I reserve a table?
-    a: Book through Reztoran or Rezervem on the restaurant's website, or call. The restaurant also takes bookings for private celebrations and corporate dinners.
+    a: >-
+      Book through Reztoran or Rezervem on the restaurant's website, or call.
+      The restaurant also takes bookings for private celebrations and corporate
+      dinners.
 aiGenerated: true
 photoless: true
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-30'
 place:
   id: ChIJWVuihkK3yhQRLA7jTgFO8PY
   name: Lina Anatolian
-  address: 'The Maestro Hotel, Pürtelaş Hasan Efendi, Meclis-i Mebusan Cd. No: 45 Teras Kat, 34427 Beyoğlu/İstanbul, Türkiye'
+  address: >-
+    The Maestro Hotel, Pürtelaş Hasan Efendi, Meclis-i Mebusan Cd. No: 45 Teras
+    Kat, 34427 Beyoğlu/İstanbul, Türkiye
   rating: 4.9
-  userRatingsTotal: 48
-  googleMapsUrl: https://maps.google.com/?cid=17793807895266266668&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 50
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=17793807895266266668&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 41.030223
   lng: 28.988325000000003

@@ -1,6 +1,8 @@
 ---
 title: 'Sutēki: Where to Eat in Dubai'
-description: Sutēki is a wagyu supper club overlooking Dubai Harbour. The menu ranges from raw beef to grilled cuts, and dinner comes with a dress code.
+description: >-
+  Sutēki is a wagyu supper club overlooking Dubai Harbour. The menu ranges from
+  raw beef to grilled cuts, and dinner comes with a dress code.
 country: United Arab Emirates
 region: Dubai
 category: restaurant
@@ -8,35 +10,53 @@ pubDate: '2026-09-09'
 tags:
   - dubai
   - local restaurant
-quickAnswer: Sutēki is a wagyu restaurant on the first floor of Bay Marina in Dubai Harbour, next to Iris. The dining room has the feel of a supper club, with low lighting and views across the harbour. Dinner calls for smart dress, and families with children over 14 can book only the first sitting, until 9pm. Reserve on the restaurant's website or by email.
+quickAnswer: >-
+  Sutēki is a wagyu restaurant on the first floor of Bay Marina in Dubai
+  Harbour, next to Iris. The dining room has the feel of a supper club, with low
+  lighting and views across the harbour. Dinner calls for smart dress, and
+  families with children over 14 can book only the first sitting, until 9pm.
+  Reserve on the restaurant's website or by email.
 faq:
   - q: Where exactly is Sutēki?
-    a: On the first floor of Bay Marina on Marina Promenade in Dubai Harbour. Sutēki is next to Iris.
+    a: >-
+      On the first floor of Bay Marina on Marina Promenade in Dubai Harbour.
+      Sutēki is next to Iris.
   - q: What should I order to try several wagyu dishes?
-    a: The Director's Cut is a sharing menu built around the restaurant's signature dishes. The main menu also gives you a choice of raw, cured, seared and grilled wagyu.
+    a: >-
+      The Director's Cut is a sharing menu built around the restaurant's
+      signature dishes. The main menu also gives you a choice of raw, cured,
+      seared and grilled wagyu.
   - q: What can I wear to dinner?
-    a: The restaurant asks for smart, elegant clothes. Men cannot wear shorts, and everyone is asked to leave sportswear, caps and flip-flops at home.
+    a: >-
+      The restaurant asks for smart, elegant clothes. Men cannot wear shorts,
+      and everyone is asked to leave sportswear, caps and flip-flops at home.
   - q: Can I bring my children?
-    a: The restaurant welcomes families with children over 14 at the first sitting only. Their meal must finish by 9pm.
-  - q: How do I book, and what happens if I'm late?
-    a: Book on the restaurant's website or email reservations@sutekidubai.com. The restaurant holds your table for 15 minutes after the booked time.
+    a: >-
+      The restaurant welcomes families with children over 14 at the first
+      sitting only. Their meal must finish by 9pm.
+  - q: 'How do I book, and what happens if I''m late?'
+    a: >-
+      Book on the restaurant's website or email reservations@sutekidubai.com.
+      The restaurant holds your table for 15 minutes after the booked time.
 aiGenerated: true
 heroImage:
-  url: https://fastly.4sqi.net/img/general/original/516067332_AghEPh9eMR1hDo-kvU2cCqnh20ACLUe1I3xVJQOm3Uo.jpg
+  url: >-
+    https://fastly.4sqi.net/img/general/original/516067332_AghEPh9eMR1hDo-kvU2cCqnh20ACLUe1I3xVJQOm3Uo.jpg
   credit: 'Photo: Foursquare user content (Sutēki)'
   license: foursquare
-  source: https://foursquare.com/v/6a075e15f4b9073c5d7c6fdf
+  source: 'https://foursquare.com/v/6a075e15f4b9073c5d7c6fdf'
   focus:
     x: 20
     'y': 50
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-30'
 place:
   id: ChIJc0GKQN5rXz4R0iw8Ad2BryU
   name: Sutēki
   address: Bay Marina - Marina Promenade - Dubai Harbour - Dubai - United Arab Emirates
   rating: 4.7
-  userRatingsTotal: 104
-  googleMapsUrl: https://maps.google.com/?cid=2715531886536174802&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 105
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=2715531886536174802&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 25.096861600000004
   lng: 55.143678099999995

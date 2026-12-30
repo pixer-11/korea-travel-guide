@@ -1,6 +1,10 @@
 ---
 title: 'Christopher Columbus monument: Barcelona Travel Guide (4.5★)'
-description: The Columbus Monument sits at the harbor end of La Rambla, where Barcelona's most famous street meets the sea — a 60-metre cast-iron and stone column from 1888 with a statue of Christopher Columbus on top, one arm outstretched toward the water. 4.5★ (53,938 reviews). What visitors say, hours, and tips.
+description: >-
+  The Columbus Monument sits at the harbor end of La Rambla, where Barcelona's
+  most famous street meets the sea — a 60-metre cast-iron and stone column from
+  1888 with a statue of Christopher Columbus on top, one arm outstretched toward
+  the water. 4.5★ (54,134 reviews). What visitors say, hours, and tips.
 country: Spain
 region: Barcelona
 category: attraction
@@ -21,7 +25,7 @@ place:
   name: Christopher Columbus monument
   address: 'Plaça Portal de la Pau, s/n, Ciutat Vella, 08002 Barcelona, Spain'
   rating: 4.5
-  userRatingsTotal: 53938
+  userRatingsTotal: 54134
   googleMapsUrl: >-
     https://maps.google.com/?cid=3088355323810639031&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -29,20 +33,20 @@ place:
   lng: 2.1777606000000005
   phone: +34 932 85 38 32
   openingHours:
-    - 'Monday: 8:30 AM – 2:30 PM'
-    - 'Tuesday: 8:30 AM – 2:30 PM'
-    - 'Wednesday: 8:30 AM – 2:30 PM'
-    - 'Thursday: 8:30 AM – 2:30 PM'
-    - 'Friday: 8:30 AM – 2:30 PM'
-    - 'Saturday: 8:30 AM – 2:30 PM'
-    - 'Sunday: 8:30 AM – 2:30 PM'
+    - 'Monday: 8:30 AM – 1:30 PM'
+    - 'Tuesday: 8:30 AM – 1:30 PM'
+    - 'Wednesday: 8:30 AM – 1:30 PM'
+    - 'Thursday: 8:30 AM – 1:30 PM'
+    - 'Friday: 8:30 AM – 1:30 PM'
+    - 'Saturday: 8:30 AM – 1:30 PM'
+    - 'Sunday: 8:30 AM – 1:30 PM'
 tags:
   - barcelona
   - historic site
-quickAnswer: The Columbus Monument sits at the harbor end of La Rambla, where Barcelona's most famous street meets the sea — a 60-metre cast-iron and stone column from 1888 with a statue of Christopher Columbus on top, one arm outstretched toward the water. It's free to admire from the plaza, but if you want to ride the tiny lift up to the viewing platform, go right at 8:30am when it opens, since it's a very popular stop and last admission is normally at 1:30pm. Budget 20–30 minutes unless you queue for the lift, which can take longer.
+quickAnswer: 'The Columbus Monument sits at the harbor end of La Rambla, where Barcelona''s most famous street meets the sea: a 60-metre cast-iron and stone column from 1888 with a statue of Christopher Columbus on top, one arm outstretched toward the water. It''s free to admire from the plaza, but if you want to ride the tiny lift up to the viewing platform, go right at 8:30am when it opens, since it''s a very popular stop and last entry is before closing. Budget 20–30 minutes unless you queue for the lift, which can take longer.'
 faq:
   - q: What are the opening hours for the viewing platform?
-    a: Normally 8:30am to 2:30pm every day, with last admission at 1:30pm and the last lift at 2pm. The viewpoint closes on 1 and 6 January, 11 September and 24 and 25 December, and it closes early around the Christmas holidays. The plaza and monument exterior can be viewed at any time.
+    a: Normally 8:30am to 1:30pm every day, with last entry before closing. The viewpoint closes on 1 and 6 January, 11 September and 24 and 25 December, and it closes early around the Christmas holidays. The plaza and monument exterior can be viewed at any time.
   - q: How do I get there by metro?
     a: Take Line 3 (green) to Drassanes station. It's about a two-minute walk from the exit to Plaça Portal de la Pau, right at the harbor end of La Rambla.
   - q: How long should I plan to spend here?
@@ -53,7 +57,7 @@ faq:
     a: Port Vell marina and the Rambla de Mar footbridge to Maremagnum and the Barcelona Aquarium are steps away, and Golondrinas harbor-tour boats depart from the adjacent dock.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-30'
 ---
 ## Why it's here
 
@@ -71,7 +75,7 @@ The Golondrinas harbor-tour boats depart from docks right beside the monument, a
 
 Up close, the base rewards a slow circle on foot: bronze reliefs depict scenes from Columbus's voyages, and the four corners are guarded by seated lion figures that generations of visitors have posed astride for photos. Inside the column's base is a small lift that carries visitors up to a viewing platform just beneath the statue's feet. The payoff is a wide-angle look back up La Rambla on one side and out over the fishing boats and cruise-ship berths of Port Vell on the other.
 
-It's a short ride and a tight platform, not a long visit, but the vantage point is unlike anything else in this part of the city since almost nothing else nearby lets you look down on the harbor. The plaza and statue can be seen and photographed at any hour, but the inside normally closes at 2:30pm, and the last visitors are let in at 1:30pm.
+It's a short ride and a tight platform, not a long visit, but the vantage point is unlike anything else in this part of the city since almost nothing else nearby lets you look down on the harbor. The plaza and statue can be seen and photographed at any hour, but the inside normally closes at 1:30pm, and the last visitors are let in before that.
 
 ## When to go
 

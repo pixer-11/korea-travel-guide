@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: bugis-supertree-grove
-srcHash: '97831ede5e5c'
+srcHash: '80ac6d30715a'
 title: 滨海湾擎天树丛（Supertree Grove）旅行指南（4.7★）
-description: 擎天树丛位于滨海湾花园（Gardens by the Bay）内，坐落在滨海湾水岸边，紧邻滨海湾金沙酒店。4.7★（55,329条评价）。游客怎么说、开放时间与实用建议，一文看懂。
+description: 擎天树丛位于滨海湾花园（Gardens by the Bay）内，坐落在滨海湾水岸边，紧邻滨海湾金沙酒店。4.7★（55,496条评价）。游客怎么说、开放时间与实用建议，一文看懂。
 quickAnswer: 擎天树丛位于滨海湾花园内，就在滨海湾水岸边，紧邻滨海湾金沙酒店。这里每天早上5点–凌晨2点开放，但真正值得专程前来的理由，是每晚7:45和晚上8:45上演的免费声光秀“花园交响曲”（Garden Rhapsody）。建议晚上7点前抵达，趁人群还没涌入时先占一块草坪。11月下旬至1月上旬举办圣诞奇幻乐园（Christmas Wonderland）期间，晚上进入擎天树丛需要持有活动门票。
 faq:
   - q: 从武吉士（Bugis）怎么去擎天树丛？

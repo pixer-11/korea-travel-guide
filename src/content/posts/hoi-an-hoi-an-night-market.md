@@ -20,7 +20,7 @@ place:
   name: Hoi An Night Market
   address: '3 Nguyễn Hoàng, An Hội, Hội An, Đà Nẵng, Vietnam'
   rating: 4.4
-  userRatingsTotal: 50392
+  userRatingsTotal: 50465
   googleMapsUrl: >-
     https://maps.google.com/?cid=739909871252957407&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -37,20 +37,40 @@ place:
 tags:
   - hoi an
   - hidden gem
-quickAnswer: Hoi An Night Market runs every evening along Nguyễn Hoàng Street on the An Hội islet, just across the wooden/pedestrian bridge from the Old Town's riverside strip. Arrive around 6-7pm as lanterns switch on, budget 1.5-2 hours, and go hungry. The real draw is street food (banh mi, che, grilled skewers) plus silk lanterns and souvenirs. It's touristy but genuinely photogenic, especially with a floating candle lantern on the Thu Bon River afterward.
+quickAnswer: >-
+  Hoi An Night Market runs every evening along Nguyễn Hoàng Street on the An Hội
+  islet, just across the wooden/pedestrian bridge from the Old Town's riverside
+  strip. Arrive around 6-7pm as lanterns switch on, budget 1.5-2 hours, and go
+  hungry. The real draw is street food (banh mi, che, grilled skewers) plus silk
+  lanterns and souvenirs. It's touristy but genuinely photogenic, especially
+  with a floating candle lantern on the Thu Bon River afterward.
 faq:
   - q: How do I get to Hoi An Night Market?
-    a: Walk across the An Hội pedestrian bridge from the Old Town's Japanese Covered Bridge area. It's about 5-10 minutes on foot from most Old Town hotels. From An Bang Beach or outside the center, a taxi or Grab ride takes 15-20 minutes.
+    a: >-
+      Walk across the An Hội pedestrian bridge from the Old Town's Japanese
+      Covered Bridge area. It's about 5-10 minutes on foot from most Old Town
+      hotels. From An Bang Beach or outside the center, a taxi or Grab ride
+      takes 15-20 minutes.
   - q: Is there an entrance fee?
-    a: No, entry to the market is free. You only pay for food, souvenirs, and optional extras like floating river lanterns, which cost only a small amount.
+    a: >-
+      No, entry to the market is free. You only pay for food, souvenirs, and
+      optional extras like floating river lanterns, which cost only a small
+      amount.
   - q: What time should I visit?
-    a: The market runs daily from about 9am to 10pm. Go early (around 6-7pm) for easier browsing, or after 8pm for the fullest lantern-lit atmosphere.
+    a: >-
+      The market runs daily from about 9am to 10pm. Go early (around 6-7pm) for
+      easier browsing, or after 8pm for the fullest lantern-lit atmosphere.
   - q: How much time should I plan for?
-    a: Most visitors spend 1.5-2 hours, including food stops and a river lantern release, plus extra time if combining it with a walk through the Old Town.
+    a: >-
+      Most visitors spend 1.5-2 hours, including food stops and a river lantern
+      release, plus extra time if combining it with a walk through the Old Town.
   - q: What food should I try there?
-    a: Look for chè (sweet dessert soup), grilled skewers, and bánh mì at the stalls; for Hoi An's signature cao lầu noodles, check sit-down shops just off the main market street.
+    a: >-
+      Look for chè (sweet dessert soup), grilled skewers, and bánh mì at the
+      stalls; for Hoi An's signature cao lầu noodles, check sit-down shops just
+      off the main market street.
 aiGenerated: true
-updatedDate: '2026-12-06'
+updatedDate: '2026-12-30'
 ---
 
 ## Why go

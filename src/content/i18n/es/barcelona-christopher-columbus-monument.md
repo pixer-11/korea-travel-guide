@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: barcelona-christopher-columbus-monument
-srcHash: '0691db3df999'
+srcHash: '71288a750b07'
 title: 'Monumento a Cristóbal Colón: Guía de viaje de Barcelona (4,5★)'
-description: 'El Monumento a Colón se alza en el extremo marítimo de La Rambla, donde la calle más famosa de Barcelona se encuentra con el mar: una columna de hierro fundido y piedra de 60 metros erigida en 1888, con una estatua de Cristóbal Colón en la cima, con un brazo extendido hacia el agua. 4,5★ (53.938 reseñas): qué dicen los visitantes, horarios y consejos.'
+description: 'El Monumento a Colón se alza en el extremo marítimo de La Rambla, donde la calle más famosa de Barcelona se encuentra con el mar: una columna de hierro fundido y piedra de 60 metros erigida en 1888, con una estatua de Cristóbal Colón en la cima, con un brazo extendido hacia el agua. 4,5★ (54.134 reseñas): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: 'El Monumento a Colón se alza en el extremo marítimo de La Rambla, donde la calle más famosa de Barcelona se encuentra con el mar: una columna de hierro fundido y piedra de 60 metros erigida en 1888, con una estatua de Cristóbal Colón en la cima, con un brazo extendido hacia el agua. Es gratis admirarlo desde la plaza, pero si quieres subir en el pequeño ascensor hasta la plataforma mirador, ve justo a las 8:30 de la mañana, cuando abre, ya que es una parada muy popular y la última entrada suele ser a la 1:30 de la tarde. Reserva de 20 a 30 minutos, salvo que tengas que hacer cola para el ascensor, lo cual puede llevar más tiempo.'
 faq:
   - q: ¿Cuál es el horario de la plataforma mirador?

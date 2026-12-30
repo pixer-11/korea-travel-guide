@@ -31,7 +31,7 @@ place:
     Domaine Notre Dame de la Garde, Rue Fort du Sanctuaire, 13006 Marseille,
     France
   rating: 4.8
-  userRatingsTotal: 52959
+  userRatingsTotal: 53059
   googleMapsUrl: >-
     https://maps.google.com/?cid=9882392461755428333&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -67,20 +67,37 @@ place:
 tags:
   - marseille
   - Notre-Dame de la Garde
-quickAnswer: Notre-Dame de la Garde is the neo-Byzantine basilica atop Marseille's highest hill (154m), topped by a 9.5m gilded statue of the Virgin Mary. It's free to enter, open daily from 7am to 6pm, and best visited in the early morning for panoramic views over the Vieux-Port and Mediterranean. Plan on 45–90 minutes, and walk or take bus 60 up. The climb is steep.
+quickAnswer: >-
+  Notre-Dame de la Garde is the neo-Byzantine basilica atop Marseille's highest
+  hill (154m), topped by a 9.5m gilded statue of the Virgin Mary. It's free to
+  enter, open daily from 7am to 6pm, and best visited in the early morning for
+  panoramic views over the Vieux-Port and Mediterranean. Plan on 45–90 minutes,
+  and walk or take bus 60 up. The climb is steep.
 faq:
   - q: Is Notre-Dame de la Garde free to visit?
-    a: Yes, entry to both the basilica and the terrace is free, though donation boxes are available for upkeep of the site.
+    a: >-
+      Yes, entry to both the basilica and the terrace is free, though donation
+      boxes are available for upkeep of the site.
   - q: How do I get to Notre-Dame de la Garde without a car?
-    a: Take bus 60 from the Vieux-Port area directly to the entrance, ride the Petit Train de la Bonne Mère, or walk uphill from the Vieux-Port in about 25–35 minutes. It's a steep climb, so wear comfortable shoes.
+    a: >-
+      Take bus 60 from the Vieux-Port area directly to the entrance, ride the
+      Petit Train de la Bonne Mère, or walk uphill from the Vieux-Port in about
+      25–35 minutes. It's a steep climb, so wear comfortable shoes.
   - q: How much time should I plan for the visit?
-    a: Budget 45–90 minutes to see the crypt and upper basilica and to circle the terrace for views. Allow extra time in summer for crowds.
+    a: >-
+      Budget 45–90 minutes to see the crypt and upper basilica and to circle the
+      terrace for views. Allow extra time in summer for crowds.
   - q: What's the best time of day to visit?
-    a: Early morning from 7am offers the best light, clearest views over the Vieux-Port and Calanques, and fewer crowds than midday. The sanctuary closes at 6pm daily, even in summer.
+    a: >-
+      Early morning from 7am offers the best light, clearest views over the
+      Vieux-Port and Calanques, and fewer crowds than midday. The sanctuary
+      closes at 6pm daily, even in summer.
   - q: Is there a dress code?
-    a: Yes, the basilica is an active place of worship, so visitors are expected to cover their shoulders and knees when entering.
+    a: >-
+      Yes, the basilica is an active place of worship, so visitors are expected
+      to cover their shoulders and knees when entering.
 aiGenerated: true
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-30'
 ---
 
 ## Why go

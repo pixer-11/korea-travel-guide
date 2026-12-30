@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: bugis-supertree-grove
-srcHash: '97831ede5e5c'
+srcHash: '80ac6d30715a'
 title: 'Supertree Grove: Guía de viaje de Marina Bay (4,7★)'
-description: 'Supertree Grove se encuentra en Gardens by the Bay, junto al malecón de Marina Bay, al lado de Marina Bay Sands. 4,7★ (55.329 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'Supertree Grove se encuentra en Gardens by the Bay, junto al malecón de Marina Bay, al lado de Marina Bay Sands. 4,7★ (55.496 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Supertree Grove se encuentra en Gardens by the Bay, junto al malecón de Marina Bay, al lado de Marina Bay Sands. Abre de 5:00 a 2:00 todos los días, pero el verdadero motivo para ir es el espectáculo gratuito de luz y sonido Garden Rhapsody, que tiene lugar cada noche a las 19:45 y a las 20:45. Conviene llegar a más tardar a las 19:00 para hacerse con un buen sitio en el césped antes de que se llene de gente. Durante Christmas Wonderland, de finales de noviembre a principios de enero, necesitas una entrada del evento para acceder al bosquecillo al caer la tarde.
 faq:
   - q: ¿Cómo llego a Supertree Grove desde Bugis?

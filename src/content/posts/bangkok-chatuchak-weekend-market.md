@@ -22,7 +22,7 @@ place:
     587, 10 Kamphaeng Phet 2 Rd, Khwaeng Chatuchak, Khet Chatuchak, Krung Thep
     Maha Nakhon 10900, Thailand
   rating: 4.4
-  userRatingsTotal: 57003
+  userRatingsTotal: 57373
   googleMapsUrl: >-
     https://maps.google.com/?cid=10516346959717498187&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -40,7 +40,13 @@ place:
 tags:
   - bangkok
   - Chatuchak Weekend Market
-quickAnswer: Chatuchak Weekend Market (locally "JJ Market") sprawls across 27 sections and over 15,000 stalls in northern Bangkok, open mainly Saturday and Sunday, roughly 9am–6pm. Take the MRT to Kamphaeng Phet station (Exit 1 leads straight into the market) or Chatuchak Park station, or take the BTS to Mo Chit station. Grab a printed section map at an information kiosk and budget at least 3–4 hours to make a real dent in the market.
+quickAnswer: >-
+  Chatuchak Weekend Market (locally "JJ Market") sprawls across 27 sections and
+  over 15,000 stalls in northern Bangkok, open mainly Saturday and Sunday,
+  roughly 9am–6pm. Take the MRT to Kamphaeng Phet station (Exit 1 leads straight
+  into the market) or Chatuchak Park station, or take the BTS to Mo Chit
+  station. Grab a printed section map at an information kiosk and budget at
+  least 3–4 hours to make a real dent in the market.
 faq:
   - q: How do I get to Chatuchak Weekend Market by public transport?
     a: >-
@@ -67,7 +73,7 @@ faq:
       Yes, at most clothing, antique, and craft stalls — starting around 20–30%
       below the asking price is normal. Food stalls typically have fixed prices.
 aiGenerated: true
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-30'
 ---
 
 ## Why go

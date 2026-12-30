@@ -1,6 +1,8 @@
 ---
 title: 'Baan Phadthai: Where to Eat in Hyderabad'
-description: Baan Phadthai is a Thai restaurant in Hyderabad's Sattva Knowledge City. Enter through Gate 3 and book a table by phone.
+description: >-
+  Baan Phadthai is a Thai restaurant in Hyderabad's Sattva Knowledge City. Enter
+  through Gate 3 and book a table by phone.
 country: India
 region: Hyderabad
 category: restaurant
@@ -8,35 +10,53 @@ pubDate: '2026-09-09'
 tags:
   - hyderabad
   - local restaurant
-quickAnswer: Baan Phadthai is a Thai restaurant in ground-floor Octave Unit 3 at Sattva Knowledge City, Hitech City, Hyderabad. Use Gate 3. In a July 2026 review for Indulge, Anshula Udayraj Dhulekar described the Esaan-style chargrilled chicken and Thai milk tea. The restaurant also serves pork. Food writer Atulmaharaj recommends booking ahead. The restaurant takes reservations by phone.
+quickAnswer: >-
+  Baan Phadthai is a Thai restaurant in ground-floor Octave Unit 3 at Sattva
+  Knowledge City, Hitech City, Hyderabad. Use Gate 3. In a July 2026 review for
+  Indulge, Anshula Udayraj Dhulekar described the Esaan-style chargrilled
+  chicken and Thai milk tea. The restaurant also serves pork. Food writer
+  Atulmaharaj recommends booking ahead. The restaurant takes reservations by
+  phone.
 faq:
   - q: Which entrance should I use for Baan Phadthai?
-    a: Use Gate 3 at Sattva Knowledge City in Hitech City. The restaurant is on the ground floor in Octave Unit 3.
+    a: >-
+      Use Gate 3 at Sattva Knowledge City in Hitech City. The restaurant is on
+      the ground floor in Octave Unit 3.
   - q: Should I reserve a table?
-    a: Food writer Atulmaharaj recommended booking before going in his July 2026 review for SocialMaharaj. The restaurant takes reservations by phone.
+    a: >-
+      Food writer Atulmaharaj recommended booking before going in his July 2026
+      review for SocialMaharaj. The restaurant takes reservations by phone.
   - q: What is Gai Yang Vichainburi?
-    a: It's Esaan-style chargrilled chicken, one of the dishes Anshula Udayraj Dhulekar reviewed for Indulge in July 2026.
+    a: >-
+      It's Esaan-style chargrilled chicken, one of the dishes Anshula Udayraj
+      Dhulekar reviewed for Indulge in July 2026.
   - q: Does the restaurant serve pork?
-    a: Yes. If you avoid pork, check that the menu suits you before visiting.
+    a: 'Yes. If you avoid pork, check that the menu suits you before visiting.'
   - q: How generous are the portions?
-    a: In July 2026, Atulmaharaj wrote in SocialMaharaj that he would have liked slightly larger portions.
+    a: >-
+      In July 2026, Atulmaharaj wrote in SocialMaharaj that he would have liked
+      slightly larger portions.
 aiGenerated: true
 heroImage:
-  url: https://fastly.4sqi.net/img/general/original/11209416_N9YlOQCSVjRtIFsUHYQ1pTVGzIr6KVTW-pF5nFhtj_s.jpg
+  url: >-
+    https://fastly.4sqi.net/img/general/original/11209416_N9YlOQCSVjRtIFsUHYQ1pTVGzIr6KVTW-pF5nFhtj_s.jpg
   credit: 'Photo: Foursquare user content (Baan Phadthai)'
   license: foursquare
-  source: https://foursquare.com/v/6a4fbc255d445532c501e0f4
+  source: 'https://foursquare.com/v/6a4fbc255d445532c501e0f4'
   focus:
     x: 50
     'y': 50
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-30'
 place:
   id: ChIJn0LWBCWTyzsR_VyCpN5hcpI
   name: Baan Phadthai
-  address: Gate 3, Ground floor, Octave unit 3, SALARPURIA SATTVA KNOWLEDGE CITY, Silpa Gram Craft Village, Madhapur, Hyderabad, Telangana 500032, India
+  address: >-
+    Gate 3, Ground floor, Octave unit 3, SALARPURIA SATTVA KNOWLEDGE CITY, Silpa
+    Gram Craft Village, Madhapur, Hyderabad, Telangana 500032, India
   rating: 4.4
-  userRatingsTotal: 462
-  googleMapsUrl: https://maps.google.com/?cid=10552604485753134333&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 471
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=10552604485753134333&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 17.4339965
   lng: 78.38201939999999
@@ -51,10 +71,21 @@ place:
     - 'Sunday: 12:00 PM – 12:30 AM'
   busyness:
     updated: '2026-12-28'
-    weekdayQuiet: [12, 16, 17]
-    weekendQuiet: [12]
-    weekendBusy: [14, 15, 18, 19, 20, 21, 22]
-    venueId: 'ven_49706368354e704379565f52737a7954574342574c306e4a496843'
+    weekdayQuiet:
+      - 12
+      - 16
+      - 17
+    weekendQuiet:
+      - 12
+    weekendBusy:
+      - 14
+      - 15
+      - 18
+      - 19
+      - 20
+      - 21
+      - 22
+    venueId: ven_49706368354e704379565f52737a7954574342574c306e4a496843
 ---
 
 At Baan Phadthai in Hyderabad, diners assemble their own sausage wraps at the table. They wrap the sausage in cabbage leaves and add the condiments served alongside it. Anshula Udayraj Dhulekar described the dish in her July 2026 review for Indulge. She also tried Gai Yang Vichainburi, an Esaan-style chicken dish cooked over charcoal.

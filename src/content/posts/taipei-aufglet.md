@@ -1,6 +1,8 @@
 ---
 title: 'AUFGLET: Taipei Travel Guide'
-description: AUFGLET in Taipei serves Seoul-style croffles with maple fried chicken or ice cream. The café also serves brunch and dinner and takes reservations online.
+description: >-
+  AUFGLET in Taipei serves Seoul-style croffles with maple fried chicken or ice
+  cream. The café also serves brunch and dinner and takes reservations online.
 country: Taiwan
 region: Taipei
 category: trendy
@@ -8,35 +10,55 @@ pubDate: '2026-09-09'
 tags:
   - taipei
   - trendy cafe
-quickAnswer: AUFGLET is a Seoul café brand with a Taipei branch at 53 Anhe Road, Section 1, in Taipei’s Da’an District, about five minutes on foot from Xinyi Anhe MRT station. Its specialities include freshly baked croffles with maple fried chicken or ice cream. The Taipei branch also serves full meals, from breakfast to dinner. Book online or join the waiting list at the café.
+quickAnswer: >-
+  AUFGLET is a Seoul café brand with a Taipei branch at 53 Anhe Road, Section 1,
+  in Taipei’s Da’an District, about five minutes on foot from Xinyi Anhe MRT
+  station. Its specialities include freshly baked croffles with maple fried
+  chicken or ice cream. The Taipei branch also serves full meals, from breakfast
+  to dinner. Book online or join the waiting list at the café.
 faq:
   - q: Where is AUFGLET in Taipei?
-    a: It’s on the ground floor at 53 Anhe Road, Section 1, in Da’an District. The walk from Xinyi Anhe MRT station takes about five minutes.
+    a: >-
+      It’s on the ground floor at 53 Anhe Road, Section 1, in Da’an District.
+      The walk from Xinyi Anhe MRT station takes about five minutes.
   - q: Can I get a table without booking?
-    a: Yes, the café runs a waiting list on site alongside its online reservations.
+    a: >-
+      Yes, the café runs a waiting list on site alongside its online
+      reservations.
   - q: Which croffles should I try?
-    a: The November 2026 menu featured a savoury version with fried chicken and maple syrup and a sweet one with ice cream. Croissant balls were another house speciality.
+    a: >-
+      The November 2026 menu featured a savoury version with fried chicken and
+      maple syrup and a sweet one with ice cream. Croissant balls were another
+      house speciality.
   - q: Can I have a full meal here?
-    a: Yes. The November 2026 menu included kimchi fried rice and pasta, and the December brunch menu featured omelettes and a salmon breakfast plate.
+    a: >-
+      Yes. The November 2026 menu included kimchi fried rice and pasta, and the
+      December brunch menu featured omelettes and a salmon breakfast plate.
   - q: Can I pay by credit card?
-    a: Yes. In November 2026, Wun-Wei also reported a 10% service charge for eating in.
+    a: >-
+      Yes. In November 2026, Wun-Wei also reported a 10% service charge for
+      eating in.
 aiGenerated: true
 heroImage:
-  url: https://fastly.4sqi.net/img/general/original/583591750_SFRUlYL976Cowj0UsF51GSoiuasn3tsd7WASr__rmo0.jpg
+  url: >-
+    https://fastly.4sqi.net/img/general/original/583591750_SFRUlYL976Cowj0UsF51GSoiuasn3tsd7WASr__rmo0.jpg
   credit: 'Photo: Foursquare user content (AUFGLET Taipei)'
   license: foursquare
-  source: https://foursquare.com/v/699a8844f004db14c2e2b868
+  source: 'https://foursquare.com/v/699a8844f004db14c2e2b868'
   focus:
     x: 50
     'y': 45
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-30'
 place:
   id: ChIJRfVMb6urQjQRQzYeT3TZ7y4
   name: AUFGLET Taipei
-  address: No. 53號, Section 1, Anhe Rd, Jianlun Village, Da’an District, Taipei City, Taiwan 106
+  address: >-
+    No. 53號, Section 1, Anhe Rd, Jianlun Village, Da’an District, Taipei City,
+    Taiwan 106
   rating: 3.9
-  userRatingsTotal: 345
-  googleMapsUrl: https://maps.google.com/?cid=3382160938745345603&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 349
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=3382160938745345603&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 25.0383796
   lng: 121.55123770000002

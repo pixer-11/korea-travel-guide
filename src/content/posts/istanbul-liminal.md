@@ -1,6 +1,8 @@
 ---
 title: 'Liminal: Istanbul Travel Guide'
-description: Liminal in Istanbul's Suadiye serves cocktails with Anatolian flavours. Everyone who serves you is a bartender, so ask them what to order.
+description: >-
+  Liminal in Istanbul's Suadiye serves cocktails with Anatolian flavours.
+  Everyone who serves you is a bartender, so ask them what to order.
 country: Turkey
 region: Istanbul
 category: hidden-gem
@@ -8,35 +10,48 @@ pubDate: '2026-09-16'
 tags:
   - istanbul
   - cocktail bar
-quickAnswer: Liminal is a cocktail bar at Kazım Özalp Sokak 60/C in Suadiye, in Istanbul's Kadıköy district. Bartender Semih Cebecioğlu created the bar, where the cocktail menu runs from floral aperitifs to drinks with much stronger flavours. Everyone serving you is a bartender. For a table enquiry, contact the bar by phone.
+quickAnswer: >-
+  Liminal is a cocktail bar at Kazım Özalp Sokak 60/C in Suadiye, in Istanbul's
+  Kadıköy district. Bartender Semih Cebecioğlu created the bar, where the
+  cocktail menu runs from floral aperitifs to drinks with much stronger
+  flavours. Everyone serving you is a bartender. For a table enquiry, contact
+  the bar by phone.
 faq:
   - q: Where exactly is Liminal?
-    a: At Kazım Özalp Sokak 60/C in Suadiye, in Istanbul's Kadıköy district.
+    a: 'At Kazım Özalp Sokak 60/C in Suadiye, in Istanbul''s Kadıköy district.'
   - q: Which part of the menu should I try for a lighter cocktail?
-    a: Start with Prelude, the section for lighter, floral aperitifs. Interlude moves towards sweet and sour, while Echo has more intense flavours.
+    a: >-
+      Start with Prelude, the section for lighter, floral aperitifs. Interlude
+      moves towards sweet and sour, while Echo has more intense flavours.
   - q: Can I talk to the person making my drink?
-    a: Yes. The whole service team consists of bartenders, and you can discuss your cocktail directly with the people preparing it.
+    a: >-
+      Yes. The whole service team consists of bartenders, and you can discuss
+      your cocktail directly with the people preparing it.
   - q: Is there food with the cocktails?
-    a: There are Asian-inspired snacks. In June 2026, Vogue Türkiye reported that the food came from KEN Sushi.
+    a: >-
+      There are Asian-inspired snacks. In June 2026, Vogue Türkiye reported that
+      the food came from KEN Sushi.
   - q: Is it quiet in the evening?
     a: The music gets louder and the pace picks up as the evening progresses.
 aiGenerated: true
 heroImage:
-  url: https://fastly.4sqi.net/img/general/original/127885974__pLTsliQ-JfuR-HXE-5X3y7hwwtA7MJi1_yTKfef7u8.jpg
+  url: >-
+    https://fastly.4sqi.net/img/general/original/127885974__pLTsliQ-JfuR-HXE-5X3y7hwwtA7MJi1_yTKfef7u8.jpg
   credit: 'Photo: Foursquare user content (Liminal)'
   license: foursquare
-  source: https://foursquare.com/v/69b5c6b9f46f2a03fd8598f2
+  source: 'https://foursquare.com/v/69b5c6b9f46f2a03fd8598f2'
   focus:
     x: 50
     'y': 45
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-30'
 place:
   id: ChIJez3lDJTHyhQRCxpk7R0FfZQ
   name: Liminal
-  address: Suadiye, Kazım Özalp Sk. No:60/C, 34740 Kadıköy/İstanbul, Türkiye
+  address: 'Suadiye, Kazım Özalp Sk. No:60/C, 34740 Kadıköy/İstanbul, Türkiye'
   rating: 4.9
-  userRatingsTotal: 902
-  googleMapsUrl: https://maps.google.com/?cid=10699713915797117451&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 903
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=10699713915797117451&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 40.9595084
   lng: 29.073015699999996
@@ -51,10 +66,19 @@ place:
     - 'Sunday: 3:00 PM – 1:00 AM'
   busyness:
     updated: '2026-12-28'
-    weekdayQuiet: [16, 17]
-    weekendQuiet: [15, 16, 21]
-    weekendBusy: [19, 20, 21, 22]
-    venueId: 'ven_515a66463052376b7078435251687948544a446c337a654a496843'
+    weekdayQuiet:
+      - 16
+      - 17
+    weekendQuiet:
+      - 15
+      - 16
+      - 21
+    weekendBusy:
+      - 19
+      - 20
+      - 21
+      - 22
+    venueId: ven_515a66463052376b7078435251687948544a446c337a654a496843
 ---
 
 Everyone on Liminal's service team is a bartender. You can talk directly to the person making your cocktail about the flavours you like or the ingredients in a particular drink.

@@ -1,6 +1,10 @@
 ---
 title: 'San Bernardo''s Hill: Salta Travel Guide (4.7★)'
-description: San Bernardo's Hill (Cerro San Bernardo) rises straight out of eastern Salta, and you can reach the summit viewpoint by cable car from Parque San Martín or by a long stone stairway that starts behind the Güemes Monument. 4.7★ (53,283 reviews). What visitors say, hours, and tips.
+description: >-
+  San Bernardo's Hill (Cerro San Bernardo) rises straight out of eastern Salta,
+  and you can reach the summit viewpoint by cable car from Parque San Martín or
+  by a long stone stairway that starts behind the Güemes Monument. 4.7★ (53,504
+  reviews). What visitors say, hours, and tips.
 country: Argentina
 region: Salta
 category: attraction
@@ -27,7 +31,7 @@ place:
   name: San Bernardo's Hill
   address: 'Cam. Cerro San Bernardo, A4400 Salta, Argentina'
   rating: 4.7
-  userRatingsTotal: 53283
+  userRatingsTotal: 53504
   googleMapsUrl: >-
     https://maps.google.com/?cid=16742034511018974119&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -44,21 +48,41 @@ place:
 tags:
   - salta
   - top attraction
-quickAnswer: 'San Bernardo''s Hill (Cerro San Bernardo) rises straight out of eastern Salta, and you can reach the summit viewpoint by cable car from Parque San Martín or by a long stone stairway that starts behind the Güemes Monument. Plan on 2–3 hours: ride up, spend an hour at the top, walk down. The cable car runs 9am to 7pm daily, but check before you go because the hours can change through the year.'
+quickAnswer: >-
+  San Bernardo's Hill (Cerro San Bernardo) rises straight out of eastern Salta,
+  and you can reach the summit viewpoint by cable car from Parque San Martín or
+  by a long stone stairway that starts behind the Güemes Monument. Plan on 2–3
+  hours: ride up, spend an hour at the top, walk down. The cable car runs 9am to
+  7pm daily, but check before you go because the hours can change through the
+  year.
 faq:
   - q: How do I get to the top of San Bernardo's Hill?
-    a: Take the cable car from Parque San Martín on Avenida Hipólito Yrigoyen, or climb the stairway that starts behind the Güemes Monument at the top of Paseo Güemes. A paved road also lets taxis drive to the summit.
+    a: >-
+      Take the cable car from Parque San Martín on Avenida Hipólito Yrigoyen, or
+      climb the stairway that starts behind the Güemes Monument at the top of
+      Paseo Güemes. A paved road also lets taxis drive to the summit.
   - q: How long does the stair climb take?
-    a: Most people need 45 minutes to an hour to climb more than a thousand steps. The altitude makes it harder than it looks. Walking down is quicker but hard on the knees.
+    a: >-
+      Most people need 45 minutes to an hour to climb more than a thousand
+      steps. The altitude makes it harder than it looks. Walking down is quicker
+      but hard on the knees.
   - q: How much time should I set aside for the visit?
-    a: 'Allow 2–3 hours: the ride or climb up, an hour at the summit lookouts, gardens and café, and the walk down.'
+    a: >-
+      Allow 2–3 hours: the ride or climb up, an hour at the summit lookouts,
+      gardens and café, and the walk down.
   - q: What are the opening hours?
-    a: The cable car runs from 9am to 7pm daily, and the staircase behind the Güemes monument is open from 7am to 8pm. Hours can change with the season, so confirm on the official site or at the base station before you go.
+    a: >-
+      The cable car runs from 9am to 7pm daily, and the staircase behind the
+      Güemes monument is open from 7am to 8pm. Hours can change with the season,
+      so confirm on the official site or at the base station before you go.
   - q: What else is nearby?
-    a: Parque San Martín sits at the cable car base. Plaza 9 de Julio, the cathedral and the Museo de Arqueología de Alta Montaña are about a 20-minute walk west along Paseo Güemes.
+    a: >-
+      Parque San Martín sits at the cable car base. Plaza 9 de Julio, the
+      cathedral and the Museo de Arqueología de Alta Montaña are about a
+      20-minute walk west along Paseo Güemes.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-30'
 ---
 
 ## A green wall at the end of the street

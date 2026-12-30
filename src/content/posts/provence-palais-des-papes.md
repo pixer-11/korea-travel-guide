@@ -31,7 +31,7 @@ place:
   name: Palais des Papes
   address: 'Pl. du Palais, 84000 Avignon, France'
   rating: 4.5
-  userRatingsTotal: 53775
+  userRatingsTotal: 53988
   googleMapsUrl: >-
     https://maps.google.com/?cid=8614512412454343371&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -39,28 +39,46 @@ place:
   lng: 4.8076970999999995
   phone: +33 4 32 74 32 74
   openingHours:
-    - 'Monday: 9:00 AM – 7:00 PM'
-    - 'Tuesday: 9:00 AM – 7:00 PM'
-    - 'Wednesday: 9:00 AM – 7:00 PM'
-    - 'Thursday: 9:00 AM – 7:00 PM'
-    - 'Friday: 9:00 AM – 7:00 PM'
-    - 'Saturday: 9:00 AM – 7:00 PM'
-    - 'Sunday: 9:00 AM – 7:00 PM'
+    - 'Monday: 10:00 AM – 5:00 PM'
+    - 'Tuesday: 10:00 AM – 5:00 PM'
+    - 'Wednesday: 10:00 AM – 5:00 PM'
+    - 'Thursday: 10:00 AM – 5:00 PM'
+    - 'Friday: 10:00 AM – 5:00 PM'
+    - 'Saturday: 10:00 AM – 5:00 PM'
+    - 'Sunday: 10:00 AM – 5:00 PM'
   busyness:
     updated: '2026-12-28'
-    weekdayQuiet: [10, 17]
-    weekendQuiet: [10, 17]
-    weekendBusy: [14, 15, 16]
-    venueId: 'ven_63486a6c585777494b39795249527472626f6a626a5f624a496843'
+    weekdayQuiet:
+      - 10
+    weekendQuiet:
+      - 10
+    weekendBusy:
+      - 14
+      - 15
+      - 16
+    venueId: ven_63486a6c585777494b39795249527472626f6a626a5f624a496843
+  busynessAll:
+    updated: '2026-12-28'
+    weekdayQuiet:
+      - 10
+      - 17
+    weekendQuiet:
+      - 10
+      - 17
+    weekendBusy:
+      - 14
+      - 15
+      - 16
+    venueId: ven_63486a6c585777494b39795249527472626f6a626a5f624a496843
 tags:
   - provence
   - top attraction
-quickAnswer: The Palais des Papes sits at Place du Palais in the heart of old Avignon, a five-minute walk from the Pont Saint-Bénézet and the train station via Porte de la République. Go right at opening (usually 9am) or in the last two hours before closing to dodge the tour-bus crush, and budget 90 minutes to two hours for the 25 rooms open to visitors. It's the world's largest Gothic palace, rated 4.5 from over 52,000 reviews, so expect real crowds. Plan around them rather than hoping to avoid them entirely.
+quickAnswer: The Palais des Papes sits at Place du Palais in the heart of old Avignon, a five-minute walk from the Pont Saint-Bénézet and the train station via Porte de la République. Come right at the 10am opening, the quietest hour, to dodge the tour-bus crush, and budget 90 minutes to two hours for the 25 rooms open to visitors. It's the world's largest Gothic palace, rated 4.5 from over 52,000 reviews, so expect real crowds. Plan around them rather than hoping to avoid them entirely.
 faq:
   - q: How long should I spend at the Palais des Papes?
     a: Plan on 90 minutes to two hours to walk the 25 open rooms at a comfortable pace with the audio guide.
   - q: What's the quietest time to visit?
-    a: Right at opening (typically 9am) or in the last two hours before closing tend to be calmest; midday and weekends see the heaviest tour-group traffic.
+    a: Weekends see the heaviest tour-group traffic.
   - q: How do I get there from the train station?
     a: From Avignon Centre station it's about a 15-minute walk up Rue de la République to Place du Palais. From Avignon TGV station, take a shuttle bus or short taxi into the walled town first.
   - q: Should I book tickets in advance?
@@ -69,7 +87,7 @@ faq:
     a: The Pont Saint-Bénézet (Pont d'Avignon), the Rocher des Doms garden, and the Petit Palais museum are all within a five-minute walk and pair well with the palace.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-05'
+updatedDate: '2026-12-30'
 ---
 
 ## Why go
