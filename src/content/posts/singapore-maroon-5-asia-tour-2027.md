@@ -17,13 +17,15 @@ eventPerformer:
   kind: group
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Maroon_5_at_JIS.jpg/3840px-Maroon_5_at_JIS.jpg
-  credit: 'Photo: Netaholic13 / Wikimedia Commons (CC BY-SA 4.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Maroon_5_live.jpg/3840px-Maroon_5_live.jpg
+  credit: 'Photo: Cucamelon / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Maroon_5_at_JIS.jpg
+  source: https://commons.wikimedia.org/wiki/File:Maroon_5_live.jpg
   focus:
-    x: 50
-    'y': 40
+    x: 65
+    'y': 20
+    top: 15
+    bottom: 25
 gallery: []
 tags:
   - singapore

@@ -10,6 +10,14 @@ eventEndDate: '2027-02-07'
 eventVerifiedOn: '2026-12-30'
 eventRecurring: true
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/e/ef/Omkareshwar_Temple%2C_Pune_illuminated_on_the_occasion_of_Mahashivratri_2026.jpg'
+  credit: 'Photo: DesiBoy101 / Wikimedia Commons (CC BY 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Omkareshwar_Temple,_Pune_illuminated_on_the_occasion_of_Mahashivratri_2026.jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - pune

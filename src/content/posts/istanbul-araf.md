@@ -22,12 +22,12 @@ faq:
     a: Follow the reservation link on Araf's website. You can also enquire about a booking by phone.
 aiGenerated: true
 heroImage:
-  url: https://fastly.4sqi.net/img/general/original/70527721_LFGxDHoKG99PeO3iIdlTYWyMnTxK2jSI9WJGEp2qIVU.jpg
-  credit: 'Photo: Foursquare user content (Araf Coffee LAB)'
+  url: https://fastly.4sqi.net/img/general/original/23650009_KNz1PMVi9YnwYixYvwF0gI9E7BtYVxzA7MO_v58qfxQ.jpg
+  credit: 'Photo: Foursquare user content (Araf İstanbul)'
   license: foursquare
-  source: https://foursquare.com/v/53134cc4498e35b77755cc10
+  source: https://foursquare.com/v/6441896b060a096d6b2cfd7b
   focus:
-    x: 45
+    x: 50
     'y': 45
 updatedDate: '2026-12-27'
 place:

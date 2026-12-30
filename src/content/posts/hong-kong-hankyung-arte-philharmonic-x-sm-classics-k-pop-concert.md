@@ -13,6 +13,14 @@ eventVenue: Concert Hall, Hong Kong Cultural Centre
 eventOffers:
   url: https://www.hk.artsfestival.org/en/programme/Hankyung-arte-Philharmonic-X-SM-Classics-K-pop-Concert/index.html
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Hong_Kong_Observation_wheel_%28Ank_Kumar%29_06.jpg/3840px-Hong_Kong_Observation_wheel_%28Ank_Kumar%29_06.jpg'
+  credit: 'Photo: Ank Kumar / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Hong_Kong_Observation_wheel_(Ank_Kumar)_06.jpg'
+  focus:
+    x: 35
+    y: 35
 gallery: []
 tags:
   - hong kong

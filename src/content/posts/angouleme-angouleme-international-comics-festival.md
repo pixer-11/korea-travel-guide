@@ -12,7 +12,6 @@ eventRecurring: true
 eventOffers:
   url: https://www.angouleme-bandedessinee.com/
 eventFactsAsked: true
-gallery: []
 tags:
   - angoulême
   - event
@@ -30,6 +29,16 @@ faq:
     a: Artists sign and sketch in albums at their publisher's stand at set sessions. Queues form ahead of popular names, and some publishers limit the number of places. Fans usually bring the artist's own album to be signed.
 aiGenerated: true
 draft: false
+heroImage:
+  url: https://upload.wikimedia.org/wikipedia/commons/3/3a/FIBD2023RyoichiIkegami_01.jpg
+  credit: 'Photo: Selbymay / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:FIBD2023RyoichiIkegami_01.jpg
+  focus:
+    x: 52
+    'y': 20
+    top: 7
+    bottom: 33
 ---
 
 ## A hilltop town given over to comics

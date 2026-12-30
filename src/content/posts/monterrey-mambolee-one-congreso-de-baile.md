@@ -11,6 +11,14 @@ eventVerifiedOn: '2026-12-30'
 eventRecurring: true
 eventVenue: Pabellón M
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Early_Spring_blossom%2C_Parque_Fundidora%2C_Monterrey.jpg/3840px-Early_Spring_blossom%2C_Parque_Fundidora%2C_Monterrey.jpg'
+  credit: 'Photo: Vaucouleurs21 / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Early_Spring_blossom,_Parque_Fundidora,_Monterrey.jpg'
+  focus:
+    x: 50
+    y: 50
 gallery: []
 tags:
   - monterrey

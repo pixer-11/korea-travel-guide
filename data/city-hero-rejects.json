@@ -374,5 +374,49 @@
  "Mexico City\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Ciudad_de_M%C3%A9xico_-_Bosque_de_Chapultepec_0398.jpg/3840px-Ciudad_de_M%C3%A9xico_-_Bosque_de_Chapultepec_0398.jpg": {
   "reason": "Close-up of lion statue, not a city view",
   "at": "2026-12-27T21:18:15.260Z"
+ },
+ "Kolkata\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Eco_park-5-new_town_smart_city-kolkata-India.jpg/3840px-Eco_park-5-new_town_smart_city-kolkata-India.jpg": {
+  "reason": "Generic park fountain, not a recognizable Kolkata landmark view",
+  "at": "2026-12-30T21:29:51.289Z"
+ },
+ "Kolkata\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Eco_park-27-new_town_smart_city-kolkata-India.jpg/3840px-Eco_park-27-new_town_smart_city-kolkata-India.jpg": {
+  "reason": "People-focused foreground, not a Kolkata landmark view",
+  "at": "2026-12-30T21:29:52.710Z"
+ },
+ "Kolkata\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Eco_park-1-new_town_smart_city-kolkata-India.jpg/3840px-Eco_park-1-new_town_smart_city-kolkata-India.jpg": {
+  "reason": "This is a plant wall with an advertising banner, not a landmark",
+  "at": "2026-12-30T21:29:54.993Z"
+ },
+ "Kolkata\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Eco_park-12-new_town_smart_city-kolkata-India.jpg/3840px-Eco_park-12-new_town_smart_city-kolkata-India.jpg": {
+  "reason": "Generic small building, not a recognizable Kolkata landmark",
+  "at": "2026-12-30T21:29:56.428Z"
+ },
+ "Pune\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Khandoba_temple_Pune.jpg/3840px-Khandoba_temple_Pune.jpg": {
+  "reason": "Massive crowd scene dominates, not a Pune landmark view",
+  "at": "2026-12-30T21:30:17.866Z"
+ },
+ "Rome\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/San_Carlo_al_Corso_in_Rome_%284%29.jpg/3840px-San_Carlo_al_Corso_in_Rome_%284%29.jpg": {
+  "reason": "Interior ceiling fresco, not a city view",
+  "at": "2026-12-30T21:30:22.977Z"
+ },
+ "Tbilisi\u0001https://upload.wikimedia.org/wikipedia/commons/c/cf/03_-_Rustaveli_-_Tbilisi.jpg": {
+  "reason": "Old archival street photo, not present-day city view",
+  "at": "2026-12-30T21:30:28.112Z"
+ },
+ "Tbilisi\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Mtatsminda_Park%2C_Tbilisi_%2850496429908%29.jpg/3840px-Mtatsminda_Park%2C_Tbilisi_%2850496429908%29.jpg": {
+  "reason": "Man walking dominates foreground, not representative city view",
+  "at": "2026-12-30T21:30:32.069Z"
+ },
+ "Wellington\u0001https://upload.wikimedia.org/wikipedia/commons/9/9d/Wellington_Provincial_Council_Buildings_Temple.jpg": {
+  "reason": "Historical painting, not a present-day photo",
+  "at": "2026-12-30T21:30:38.297Z"
+ },
+ "Wellington\u0001https://upload.wikimedia.org/wikipedia/commons/3/39/529_Wellington%2C_2002.jpg": {
+  "reason": "Ordinary house, not a Wellington landmark view",
+  "at": "2026-12-30T21:30:39.234Z"
+ },
+ "Wellington\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/1-35%2C_Wellington_Square_Sw3.jpg/3840px-1-35%2C_Wellington_Square_Sw3.jpg": {
+  "reason": "This shows London architecture, not Wellington, New Zealand",
+  "at": "2026-12-30T21:30:42.752Z"
  }
 }

@@ -19,6 +19,14 @@ eventPerformer:
   name: Anson Lo
   kind: person
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/7/71/Kun_Iam_Temple_%28Macau%29_02.JPG'
+  credit: 'Photo: Abasaa / Wikimedia Commons (Public domain)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Kun_Iam_Temple_(Macau)_02.JPG'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - macau

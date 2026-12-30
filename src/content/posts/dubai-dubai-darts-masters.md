@@ -13,6 +13,14 @@ eventVenue: Coca-Cola Arena
 eventOffers:
   url: https://coca-cola-arena.com/sports/2258/world-series-of-darts-dubai-darts-masters
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Coca-Cola_Arena_-_15_Nov_2019_.jpg/3840px-Coca-Cola_Arena_-_15_Nov_2019_.jpg'
+  credit: 'Photo: Ninoksha Maria / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Coca-Cola_Arena_-_15_Nov_2019_.jpg'
+  focus:
+    x: 50
+    y: 40
 gallery: []
 tags:
   - dubai

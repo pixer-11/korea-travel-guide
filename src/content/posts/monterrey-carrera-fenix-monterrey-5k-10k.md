@@ -11,6 +11,14 @@ eventVerifiedOn: '2026-12-30'
 eventRecurring: false
 eventVenue: Plaza Zaragoza
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Zona_Universitaria%2C_Tec_de_Monterrey_Campus_Saltillo%2C_Desde_el_Mirador_del_Cristo_de_las_Galeras%2C_Saltillo_Coahuila_-_panoramio.jpg/3840px-Zona_Universitaria%2C_Tec_de_Monterrey_Campus_Saltillo%2C_Desde_el_Mirador_del_Cristo_de_las_Galeras%2C_Saltillo_Coahuila_-_panoramio.jpg'
+  credit: 'Photo: urbanomafia / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Zona_Universitaria,_Tec_de_Monterrey_Campus_Saltillo,_Desde_el_Mirador_del_Cristo_de_las_Galeras,_Saltillo_Coahuila_-_panoramio.jpg'
+  focus:
+    x: 50
+    y: 50
 gallery: []
 tags:
   - monterrey

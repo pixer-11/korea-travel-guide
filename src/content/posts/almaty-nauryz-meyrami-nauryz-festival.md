@@ -14,6 +14,14 @@ eventOffers:
   free: true
   currency: KZT
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Almaty_K%C3%B6k_T%C3%B6be.jpg/3840px-Almaty_K%C3%B6k_T%C3%B6be.jpg'
+  credit: 'Photo: Dauren Nabijan / Wikimedia Commons (CC0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Almaty_K%C3%B6k_T%C3%B6be.jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - almaty

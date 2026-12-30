@@ -4560,7 +4560,11 @@
   "macau-placido-domingo-jose-carreras-legends-united-opera-gala\u0001https://upload.wikimedia.org/wikipedia/commons/b/bd/14-05-05-placido-domingo-RalfR-3.jpg": 1200,
   "nagasaki-nagasaki-lantern-festival\u0001https://upload.wikimedia.org/wikipedia/commons/a/a6/Lanterns_in_Nagasaki.jpg": 3008,
   "seoul-zerobaseone-world-tour-into-the-v\u0001https://upload.wikimedia.org/wikipedia/commons/0/06/ZEROBASEONE_Showcase_on_20250224_02.png": 1920,
-  "singapore-maroon-5-asia-tour-2027\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Maroon_5_at_JIS.jpg/3840px-Maroon_5_at_JIS.jpg": 3840
+  "singapore-maroon-5-asia-tour-2027\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Maroon_5_at_JIS.jpg/3840px-Maroon_5_at_JIS.jpg": 3840,
+  "bengaluru-davis-cup-qualifiers-india-vs-canada\u0001https://upload.wikimedia.org/wikipedia/commons/d/df/Carlos_Alcaraz_Coppa_Davis_2026.jpg": 3064,
+  "angouleme-angouleme-international-comics-festival\u0001https://upload.wikimedia.org/wikipedia/commons/3/3a/FIBD2023RyoichiIkegami_01.jpg": 3000,
+  "ha-long-yen-tu-spring-festival\u0001https://upload.wikimedia.org/wikipedia/commons/4/43/Yen_Tu_Mountain.jpg": 1280,
+  "mexico-city-pitbull-i-m-back-tour\u0001https://upload.wikimedia.org/wikipedia/commons/3/36/Pitbull_in_Concert_in_Las_Vegas_%2826904123617%29.jpg": 2086
  },
  "queue": {
   "abu-dhabi-art-house-cafe": {
@@ -4826,13 +4830,6 @@
    "attempts": 0,
    "nextTry": "2026-10-01",
    "flaggedAt": "2026-10-01"
-  },
-  "istanbul-araf": {
-   "width": 1080,
-   "attempts": 10,
-   "nextTry": "2026-12-30",
-   "flaggedAt": "2026-10-01",
-   "lastResult": "no-wider"
   },
   "kuala-lumpur-the-weeknd-after-hours-til-dawn-tour": {
    "width": 1015,
@@ -5130,5 +5127,5 @@
    "flaggedAt": "2026-12-28"
   }
  },
- "updated": "2026-12-30T21:23:21.118Z"
+ "updated": "2026-12-30T21:28:15.141Z"
 }

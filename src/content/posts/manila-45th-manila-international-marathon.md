@@ -16,6 +16,14 @@ eventOrganizer:
 eventOffers:
   url: https://raceroster.com/events/2027/169610/45th-manila-international-marathon
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/4/4c/Quirino_Grandstand_%28Manila%3B_12-30-2019%29.jpg'
+  credit: 'Photo: patrickroque01 / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Quirino_Grandstand_(Manila;_12-30-2019).jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - manila

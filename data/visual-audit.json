@@ -1655,6 +1655,12 @@
   "reason": "hand-picked: the festival itself, not a garden gate — Giant higante puppet shown at festival, representative hero image",
   "at": "2026-12-26T02:49:42.315Z"
  },
+ "angouleme-angouleme-international-comics-festival\u0001https://upload.wikimedia.org/wikipedia/commons/3/3a/FIBD2023RyoichiIkegami_01.jpg": {
+  "slug": "angouleme-angouleme-international-comics-festival",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Award recipient at comics festival event",
+  "at": "2026-12-30T21:24:33.519Z"
+ },
  "ankara-an-tkabir\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Ataturk%27s_Mausoleum_%286225341313%29.jpg/1920px-Ataturk%27s_Mausoleum_%286225341313%29.jpg": {
   "slug": "ankara-an-tkabir",
   "verdict": "MATCH",
@@ -5638,6 +5644,12 @@
   "verdict": "MATCH",
   "reason": "hand-reviewed: Chet Faker performing at Positivus 2014 — the act own photo (first tier). The corner text vision read as a watermark is the CC BY photographer credit.",
   "at": "2026-09-13T16:18:38.517Z"
+ },
+ "bengaluru-davis-cup-qualifiers-india-vs-canada\u0001https://upload.wikimedia.org/wikipedia/commons/d/df/Carlos_Alcaraz_Coppa_Davis_2026.jpg": {
+  "slug": "bengaluru-davis-cup-qualifiers-india-vs-canada",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Tennis player serving at professional court",
+  "at": "2026-12-30T21:24:42.764Z"
  },
  "bengaluru-dj-snake-india-tour-bengaluru\u0001https://upload.wikimedia.org/wikipedia/commons/0/03/DJ_Snake_2015.jpg": {
   "slug": "bengaluru-dj-snake-india-tour-bengaluru",
@@ -11921,6 +11933,12 @@
   "reason": "event-mode back-audit: Photo of the band Def Leppard, valid for concert article",
   "at": "2026-08-07T13:03:07.732Z"
  },
+ "dubai-dubai-darts-masters\u0001https://upload.wikimedia.org/wikipedia/commons/3/3f/Coca-Cola_Arena.png": {
+  "slug": "dubai-dubai-darts-masters",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: This is a logo, not a photo of venue",
+  "at": "2026-12-30T21:24:49.295Z"
+ },
  "dubai-dubai-duty-free-tennis-championships\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Lucie_Safarova_Dubai_2014.jpg/3840px-Lucie_Safarova_Dubai_2014.jpg": {
   "slug": "dubai-dubai-duty-free-tennis-championships",
   "verdict": "MATCH",
@@ -15150,6 +15168,12 @@
   "reason": "Cave interior with stalactites, tourists, Ha Long Bay",
   "at": "2026-07-25T02:43:34.668Z"
  },
+ "ha-long-yen-tu-spring-festival\u0001https://upload.wikimedia.org/wikipedia/commons/4/43/Yen_Tu_Mountain.jpg": {
+  "slug": "ha-long-yen-tu-spring-festival",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Yen Tu Mountain landscape, forested peaks visible",
+  "at": "2026-12-30T21:25:01.950Z"
+ },
  "hac-sa-hac-sa-beach\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Hac_Sa_Beach_and_Grand_Coloane_Resort_Macau_10-02-2023.jpg/1920px-Hac_Sa_Beach_and_Grand_Coloane_Resort_Macau_10-02-2023.jpg": {
   "slug": "hac-sa-hac-sa-beach",
   "verdict": "MATCH",
@@ -17209,6 +17233,24 @@
   "reason": "patrol replace: Concert venue interior, red seats, stage setup",
   "at": "2026-10-01T23:27:03.312Z"
  },
+ "hong-kong-katseye-the-wildworld-tour\u0001https://upload.wikimedia.org/wikipedia/commons/4/42/2025-12-13_Katseye_Beautiful_Chaos_Tour_06.jpg": {
+  "slug": "hong-kong-katseye-the-wildworld-tour",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Overlaid text caption/watermark on performance photo",
+  "at": "2026-12-30T21:25:27.158Z"
+ },
+ "hong-kong-katseye-the-wildworld-tour\u0001https://upload.wikimedia.org/wikipedia/commons/b/b4/2025-12-13_Katseye_Beautiful_Chaos_Tour_03.jpg": {
+  "slug": "hong-kong-katseye-the-wildworld-tour",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Watermark overlay present on photo",
+  "at": "2026-12-30T21:25:25.972Z"
+ },
+ "hong-kong-katseye-the-wildworld-tour\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Gap_%26_Old_Navy_Times_Square_NYC_landscape.jpg/3840px-Gap_%26_Old_Navy_Times_Square_NYC_landscape.jpg": {
+  "slug": "hong-kong-katseye-the-wildworld-tour",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: audit: Times Square NYC, not Hong Kong venue",
+  "at": "2026-12-30T21:25:24.383Z"
+ },
  "hong-kong-khalid-asia-tour-hong-kong\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Khalid_World_Pride_DC_01.jpg/1920px-Khalid_World_Pride_DC_01.jpg": {
   "slug": "hong-kong-khalid-asia-tour-hong-kong",
   "verdict": "MATCH",
@@ -18630,6 +18672,12 @@
   "verdict": "MISMATCH",
   "reason": "patrol reject: Photo of a menu, not the venue itself",
   "at": "2026-10-01T23:27:20.119Z"
+ },
+ "istanbul-araf\u0001https://fastly.4sqi.net/img/general/original/23650009_KNz1PMVi9YnwYixYvwF0gI9E7BtYVxzA7MO_v58qfxQ.jpg": {
+  "slug": "istanbul-araf",
+  "verdict": "MATCH",
+  "reason": "width upgrade: Shows restaurant interior, counter, kitchen staff at work",
+  "at": "2026-12-30T21:28:15.110Z"
  },
  "istanbul-araf\u0001https://fastly.4sqi.net/img/general/original/4396428_YzGaNmVdqu_6ZXU6sRwOHAkAWDNH8fq7aTFQAhCBg74.jpg": {
   "slug": "istanbul-araf",
@@ -28687,6 +28735,12 @@
   "reason": "publish gate: Iconic exterior view of Palacio de Bellas Artes, Mexico City",
   "at": "2026-10-05T07:50:10.329Z"
  },
+ "mexico-city-pitbull-i-m-back-tour\u0001https://upload.wikimedia.org/wikipedia/commons/3/36/Pitbull_in_Concert_in_Las_Vegas_%2826904123617%29.jpg": {
+  "slug": "mexico-city-pitbull-i-m-back-tour",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Performer on stage, plausibly Pitbull at concert",
+  "at": "2026-12-30T21:26:19.362Z"
+ },
  "mexico-city-rock-n-roll-mexico-city-half-marathon\u0001https://upload.wikimedia.org/wikipedia/commons/1/17/Rock_and_Roll_Bassline.png": {
   "slug": "mexico-city-rock-n-roll-mexico-city-half-marathon",
   "verdict": "MISMATCH",
@@ -35057,6 +35111,24 @@
   "reason": "patrol reject: Random person with clock, unrelated to Joji concert",
   "at": "2026-11-15T21:16:47.788Z"
  },
+ "petaling-jaya-one-love-asia-festival-2027\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Jaya_One_%28221023%29.jpg/3840px-Jaya_One_%28221023%29.jpg": {
+  "slug": "petaling-jaya-one-love-asia-festival-2027",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Generic street/buildings, not event venue or performance",
+  "at": "2026-12-30T21:26:32.528Z"
+ },
+ "petaling-jaya-one-love-asia-festival-2027\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Interior_of_Jaya_One_%28220525%29_02.jpg/3840px-Interior_of_Jaya_One_%28220525%29_02.jpg": {
+  "slug": "petaling-jaya-one-love-asia-festival-2027",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Mall interior unrelated to music festival venue",
+  "at": "2026-12-30T21:26:29.775Z"
+ },
+ "petaling-jaya-one-love-asia-festival-2027\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Jaya_One_-_Apr_2022.jpg/3840px-Jaya_One_-_Apr_2022.jpg": {
+  "slug": "petaling-jaya-one-love-asia-festival-2027",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Office buildings, unrelated to music festival event",
+  "at": "2026-12-30T21:26:30.971Z"
+ },
  "petaling-jaya-wave-to-earth-the-pieces-tour\u0001https://upload.wikimedia.org/wikipedia/commons/4/48/Wave_form.png": {
   "slug": "petaling-jaya-wave-to-earth-the-pieces-tour",
   "verdict": "MISMATCH",
@@ -38862,6 +38934,18 @@
   "reason": "patrol reject: audit: Traditional Korean architecture, not a café interior",
   "at": "2026-09-24T22:47:21.890Z"
  },
+ "seoul-catyouve-katseye-solo-concert-korea-debut\u0001https://upload.wikimedia.org/wikipedia/commons/4/42/2025-12-13_Katseye_Beautiful_Chaos_Tour_06.jpg": {
+  "slug": "seoul-catyouve-katseye-solo-concert-korea-debut",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Overlaid text/caption watermark on image",
+  "at": "2026-12-30T21:27:15.222Z"
+ },
+ "seoul-catyouve-katseye-solo-concert-korea-debut\u0001https://upload.wikimedia.org/wikipedia/commons/b/b4/2025-12-13_Katseye_Beautiful_Chaos_Tour_03.jpg": {
+  "slug": "seoul-catyouve-katseye-solo-concert-korea-debut",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Overlaid watermark text on photo",
+  "at": "2026-12-30T21:27:13.205Z"
+ },
  "seoul-cheonggyecheon\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Cheonggyecheon_stream_at_sunrise_with_trees_in_Seoul.jpg/1920px-Cheonggyecheon_stream_at_sunrise_with_trees_in_Seoul.jpg": {
   "slug": "seoul-cheonggyecheon",
   "verdict": "MATCH",
@@ -41520,6 +41604,12 @@
   "verdict": "MATCH",
   "reason": "event-mode back-audit: Photo of MAMAMOO members at an event, valid performer image",
   "at": "2026-08-07T13:04:49.506Z"
+ },
+ "singapore-maroon-5-asia-tour-2027\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Maroon_5_live.jpg/3840px-Maroon_5_live.jpg": {
+  "slug": "singapore-maroon-5-asia-tour-2027",
+  "verdict": "MATCH",
+  "reason": "performer upgrade: Band on stage performing, valid concert event photo",
+  "at": "2026-12-30T21:29:08.821Z"
  },
  "singapore-maroon-5-asia-tour-2027\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Maroon_5_at_JIS.jpg/3840px-Maroon_5_at_JIS.jpg": {
   "slug": "singapore-maroon-5-asia-tour-2027",
@@ -48927,6 +49017,24 @@
   "verdict": "MATCH",
   "reason": "patrol replace: Iron Maiden performers on stage with concert backdrop",
   "at": "2026-10-01T23:40:01.925Z"
+ },
+ "yokohama-katseye-the-wildworld-tour-yokohama\u0001https://upload.wikimedia.org/wikipedia/commons/4/42/2025-12-13_Katseye_Beautiful_Chaos_Tour_06.jpg": {
+  "slug": "yokohama-katseye-the-wildworld-tour-yokohama",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Overlaid text/watermark on photo",
+  "at": "2026-12-30T21:27:30.086Z"
+ },
+ "yokohama-katseye-the-wildworld-tour-yokohama\u0001https://upload.wikimedia.org/wikipedia/commons/b/b4/2025-12-13_Katseye_Beautiful_Chaos_Tour_03.jpg": {
+  "slug": "yokohama-katseye-the-wildworld-tour-yokohama",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Watermark and overlaid caption text present",
+  "at": "2026-12-30T21:27:27.870Z"
+ },
+ "yokohama-katseye-the-wildworld-tour-yokohama\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Gap_%26_Old_Navy_Times_Square_NYC_landscape.jpg/3840px-Gap_%26_Old_Navy_Times_Square_NYC_landscape.jpg": {
+  "slug": "yokohama-katseye-the-wildworld-tour-yokohama",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: audit: Times Square NYC, not Yokohama Arena venue",
+  "at": "2026-12-30T21:27:26.174Z"
  },
  "yokohama-manchinro\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Manchinro.JPG/1920px-Manchinro.JPG": {
   "slug": "yokohama-manchinro",

@@ -16,6 +16,14 @@ eventPerformer:
   name: 1VERSE
   kind: group
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/3/33/National_Gallery_%2C_Trafalgar_Square%2C_London_%28_Ank_Kumar_%2C_Infosys_Limited%29_01.jpg'
+  credit: 'Photo: Ank Kumar / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:National_Gallery_,_Trafalgar_Square,_London_(_Ank_Kumar_,_Infosys_Limited)_01.jpg'
+  focus:
+    x: 50
+    y: 40
 gallery: []
 tags:
   - london

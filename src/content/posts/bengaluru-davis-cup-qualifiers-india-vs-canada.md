@@ -13,7 +13,6 @@ eventVenue: S.M. Krishna Tennis Stadium
 eventOffers:
   url: https://www.daviscup.com/en/qualifiers-1st-round-tickets
 eventFactsAsked: true
-gallery: []
 tags:
   - bengaluru
   - event
@@ -31,6 +30,16 @@ faq:
     a: It is usually dry and sunny. Afternoons are around 28–30°C (82–86°F) and mornings are cooler, near 16°C (61°F), so a cap, sunscreen and a light layer all come in handy.
 aiGenerated: true
 draft: false
+heroImage:
+  url: https://upload.wikimedia.org/wikipedia/commons/d/df/Carlos_Alcaraz_Coppa_Davis_2026.jpg
+  credit: 'Photo: Asdalol / Wikimedia Commons (CC0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_Coppa_Davis_2026.jpg
+  focus:
+    x: 50
+    'y': 37
+    top: 33
+    bottom: 40
 ---
 
 ## Two days of national tennis beside Cubbon Park

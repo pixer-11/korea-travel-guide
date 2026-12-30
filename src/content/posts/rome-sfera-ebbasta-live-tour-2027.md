@@ -16,6 +16,14 @@ eventPerformer:
   name: Sfera Ebbasta
   kind: person
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Monument_Mazzini%2C_Rome%2C_Italie.jpg/3840px-Monument_Mazzini%2C_Rome%2C_Italie.jpg'
+  credit: 'Photo: Jebulon / Wikimedia Commons (CC0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Monument_Mazzini,_Rome,_Italie.jpg'
+  focus:
+    x: 50
+    y: 40
 gallery: []
 tags:
   - rome

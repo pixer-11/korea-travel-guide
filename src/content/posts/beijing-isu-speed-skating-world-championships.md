@@ -14,6 +14,14 @@ eventOrganizer:
   name: International Skating Union
   url: https://isu.org
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/1/1e/Beijing_national_stadium.jpg'
+  credit: 'Photo: Peter23 / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Beijing_national_stadium.jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - beijing

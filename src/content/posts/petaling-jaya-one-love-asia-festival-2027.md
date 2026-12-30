@@ -16,6 +16,14 @@ eventOrganizer:
 eventOffers:
   url: https://www.etix.my/Event/OLMYD27
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/1/11/Petaling_Jaya_Square.JPG'
+  credit: 'Photo: Chongkian / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Petaling_Jaya_Square.JPG'
+  focus:
+    x: 50
+    y: 50
 gallery: []
 tags:
   - petaling jaya

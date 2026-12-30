@@ -11,6 +11,14 @@ eventVerifiedOn: '2026-12-30'
 eventRecurring: true
 eventVenue: Gymnastics Venue Digomi
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Mtatsminda_Park%2C_Tbilisi_%2850497139346%29.jpg/3840px-Mtatsminda_Park%2C_Tbilisi_%2850497139346%29.jpg'
+  credit: 'Photo: Andrew Milligan sumo / Wikimedia Commons (CC BY 2.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Mtatsminda_Park,_Tbilisi_(50497139346).jpg'
+  focus:
+    x: 50
+    y: 40
 gallery: []
 tags:
   - tbilisi

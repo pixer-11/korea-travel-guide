@@ -16,7 +16,6 @@ eventPerformer:
   name: Pitbull
   kind: person
 eventFactsAsked: true
-gallery: []
 tags:
   - mexico city
   - event
@@ -34,6 +33,16 @@ faq:
     a: Most out-of-town fans stay in Roma, Condesa or the Centro Histórico. These areas have plenty of hotels and late-night food, and they are a short Metro or taxi ride from the venue.
 aiGenerated: true
 draft: false
+heroImage:
+  url: https://upload.wikimedia.org/wikipedia/commons/3/36/Pitbull_in_Concert_in_Las_Vegas_%2826904123617%29.jpg
+  credit: 'Photo: slgckgc / Wikimedia Commons (CC BY 2.0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:Pitbull_in_Concert_in_Las_Vegas_(26904123617).jpg
+  focus:
+    x: 52
+    'y': 10
+    top: 2
+    bottom: 17
 ---
 
 ## A Wednesday under the copper dome

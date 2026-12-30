@@ -14,7 +14,6 @@ eventOffers:
   free: true
   currency: VND
 eventFactsAsked: true
-gallery: []
 tags:
   - ha long
   - event
@@ -32,6 +31,14 @@ faq:
     a: Wear covered shoulders and knees for the pagodas, shoes with grip for wet stone steps, and a warm layer. The summit is cool and often misty in spring.
 aiGenerated: true
 draft: false
+heroImage:
+  url: https://upload.wikimedia.org/wikipedia/commons/4/43/Yen_Tu_Mountain.jpg
+  credit: 'Photo: Hanoifun / Wikimedia Commons (CC BY 4.0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:Yen_Tu_Mountain.jpg
+  focus:
+    x: 50
+    'y': 50
 ---
 
 ## Bronze at the summit, stone steps below

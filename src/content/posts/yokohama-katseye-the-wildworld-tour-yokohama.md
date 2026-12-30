@@ -16,6 +16,14 @@ eventPerformer:
   name: KATSEYE
   kind: group
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Fountain_in_Harbor_View_Park_in_Yokohama.jpg/3840px-Fountain_in_Harbor_View_Park_in_Yokohama.jpg'
+  credit: 'Photo: Insightwm / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Fountain_in_Harbor_View_Park_in_Yokohama.jpg'
+  focus:
+    x: 50
+    y: 50
 gallery: []
 tags:
   - yokohama
