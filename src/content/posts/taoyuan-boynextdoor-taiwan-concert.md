@@ -41,9 +41,9 @@ heroImage:
     top: 10
     bottom: 30
 updatedDate: '2026-12-24'
-eventVerifiedOn: '2026-12-23'
+eventVerifiedOn: '2026-12-30'
 eventOffers:
-  url: https://tixify.insidelab.tw/2026/08/boynextdoor-tour-knock-on-vol2-in-taipei.html
+  url: https://tixcraft.com/activity/detail/27_bnd
 ---
 
 ## Three nights on the Linkou plateau
