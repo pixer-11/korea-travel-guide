@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: koh-phi-phi-hat-noppharat-thara-mu-ko-phi-phi-national-park
-srcHash: 'd542d25439d9'
+srcHash: 'fb4416994310'
 title: 'Parque Nacional Hat Noppharat Thara-Mu Ko Phi Phi: guía de viaje a Koh Phi Phi'
 description: 'El Parque Nacional Hat Noppharat Thara-Mu Ko Phi Phi reúne una playa tranquila en tierra firme, cerca de Ao Nang, y las islas Phi Phi, a unos 35 km mar adentro. Maya Bay forma parte de él y cierra todos los años en agosto y septiembre. 4.7★ (2.267 reseñas): opiniones de los visitantes, horarios y consejos prácticos.'
 quickAnswer: 'El Parque Nacional Hat Noppharat Thara-Mu Ko Phi Phi reúne dos lugares muy distintos: una playa larga y tranquila en tierra firme, cerca de Ao Nang, donde está la oficina del parque, y las islas Phi Phi, a unos 35 km mar adentro. La playa queda junto a la carretera; a las islas se va en barco desde Krabi, Ao Nang o Phuket. Maya Bay cierra del 1 de agosto al 30 de septiembre de cada año, y allí está prohibido nadar incluso cuando está abierta.'
@@ -64,4 +64,4 @@ Para las islas, los ferris van al muelle de Tonsai, en Phi Phi Don, desde Krabi 
 
 De noviembre a abril llueve poco y el mar está en calma. De mayo a octubre, más o menos, el monzón hace más movidas las travesías y se cancelan algunos barcos. En agosto y septiembre, además, Maya Bay está cerrada.
 
-En las islas, lo que más se nota es madrugar. Los barcos de excursión llegan todos juntos a partir de media mañana, y de 10:00 a 14:00 es cuando hay más gente.
+En las islas, lo que más se nota es madrugar. Los barcos de excursión llegan todos juntos a partir de media mañana.

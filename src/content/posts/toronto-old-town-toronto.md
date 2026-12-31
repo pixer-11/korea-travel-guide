@@ -48,7 +48,7 @@ faq:
     a: The Distillery District is a 15-minute walk east. Union Station and the waterfront are about 10 minutes southwest along Front Street.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## The ten blocks that started Toronto
@@ -82,7 +82,7 @@ Parking downtown is in paid municipal lots and garages. Transit is simpler.
 
 Plan the walk around the market. The South Market hall opens Tuesday to Friday from 9am to 7pm, Saturday from 7am to 5pm and Sunday from 10am to 5pm. It is closed on Mondays.
 
-Saturday is the day to come. The farmers' market runs from 5am to 3pm, and turning up early usually means shorter lines at the busiest counters.
+Saturday is the day to come. The farmers' market runs from 5am to 3pm, and turning up early usually means shorter lines at the popular counters.
 
 At the market:
 

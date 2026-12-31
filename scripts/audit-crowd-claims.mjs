@@ -119,6 +119,16 @@ const clockWindowClaim = (text) => {
   return null;
 };
 
+// Two guides keep a window that WAS measured (BestTime, August) although the box
+// itself is gone since 12-28: the beach is only reached by day boat and the
+// street has no opening time of its own, so the forecast's night hours made no
+// sense there. Exactly these windows pass; any other claim in the same guide is
+// still reported.
+const MEASURED = {
+  'komodo-pink-beach.md': /\b8am(?: to |–)1pm\b/g,
+  'causeway-bay-fashion-walk-food-street.md': /\b1pm to 9pm\b/g,
+};
+
 let findings = 0;
 let postsRead = 0;
 for (const f of readdirSync(DIR)) {
@@ -151,7 +161,12 @@ for (const f of readdirSync(DIR)) {
   // Body AND the frontmatter prose: 9 of the 12 invented windows found on
   // 2026-09-02 sat in quickAnswer or an FAQ answer, which render on the page
   // and in the FAQ rich result. audit-hours-claims already reads all of it.
-  const prose = `${body}\n${fm}`;
+  // 2026-12-31: the parsed values, not the YAML around them. YAML folds a long
+  // sentence over several lines, both patterns stop at a line break, and a claim
+  // in Cappadocia's FAQ stayed unseen until an edit happened to unfold it.
+  const said = [data?.title, data?.description, data?.quickAnswer, ...(Array.isArray(data?.faq) ? data.faq : []).flatMap((x) => [x?.q, x?.a])]
+    .filter((x) => typeof x === 'string').map((x) => x.replace(/\s+/g, ' '));
+  const prose = `${body}\n${data ? said.join('\n') : fm}`.replace(MEASURED[f] ?? /$^/, '');
   // A sentence that SAYS WE DO NOT HAVE the measurement is the opposite of an
   // invented claim, and this blocked one for it on 2026-09-12:
   //   "With no published crowd data yet for a bar this new, go by structure

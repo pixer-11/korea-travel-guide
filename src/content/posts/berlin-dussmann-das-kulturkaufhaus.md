@@ -26,23 +26,14 @@ gallery:
 place:
   id: ChIJwTaiW8NRqEcRKa55CQBhVP0
   name: Dussmann das KulturKaufhaus
-  address: 'Friedrichstraße 90, 10117 Berlin, Germany'
+  address: Friedrichstraße 90, 10117 Berlin, Germany
   rating: 4.8
   userRatingsTotal: 22930
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=18254321842426326569&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=18254321842426326569&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 52.5183386
   lng: 13.3888971
   phone: +49 30 20251111
-  openingHours:
-    - 'Monday: 9:00 AM – 12:00 AM'
-    - 'Tuesday: 9:00 AM – 12:00 AM'
-    - 'Wednesday: 9:00 AM – 12:00 AM'
-    - 'Thursday: 9:00 AM – 12:00 AM'
-    - 'Friday: 9:00 AM – 12:00 AM'
-    - 'Saturday: 9:00 AM – 11:30 PM'
-    - 'Sunday: 1:00 – 8:00 PM'
   busyness:
     updated: 2026-11-08T00:00:00.000Z
     weekdayQuiet:
@@ -65,6 +56,15 @@ place:
       - 19
       - 20
     venueId: ven_305056684251433535614b52634571524e3857696154774a496843
+  openingHours:
+    - 'Monday: 9:00 AM – 12:00 AM'
+    - 'Tuesday: 9:00 AM – 12:00 AM'
+    - 'Wednesday: 9:00 AM – 12:00 AM'
+    - 'Thursday: 9:00 AM – 12:00 AM'
+    - 'Friday: 9:00 AM – 12:00 AM'
+    - 'Saturday: 9:00 AM – 11:30 PM'
+    - 'Sunday: Closed'
+  hoursSource: https://www.kulturkaufhaus.de/en/service/location
 tags:
   - berlin
   - bookshop

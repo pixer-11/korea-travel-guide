@@ -61,3 +61,13 @@ test('a length of time, a score or a date is not a clock time', () => {
   assert.deepEqual(translatedTimes('需要2点钟头，评分4.5分，1.5小时。', 'zh').map((t) => t.text), []);
   assert.deepEqual(translatedTimes('Son 12 euros y 5 minutos a pie.', 'es'), []);
 });
+
+test('"the next day" says which day, not which half of it', () => {
+  // Bariloche, 2026-12-31: the road is open both ways from 7:30pm to 9am, and
+  // 翌9:00 was read as nine in the evening.
+  assert.deepEqual(flippedTimes({ body: 'Both ways from 7:30pm to 9am.' }, { body: '19:30〜翌9:00は双方向に通行できます。' }, 'ja'), []);
+  assert.deepEqual(flippedTimes({ body: 'Open from 6pm to 2am.' }, { body: '18:00から翌2時まで営業しています。' }, 'ja'), []);
+  assert.deepEqual(flippedTimes({ body: 'Open from 10pm to 9am.' }, { body: '晚上10点到次日9点开放。' }, 'zh'), []);
+  // A half that is said still counts, next day or not.
+  assert.deepEqual(flippedTimes({ body: 'Both ways from 7:30pm to 9am.' }, { body: '午後7時30分から翌日の午後9時まで通行できます。' }, 'ja').length, 1);
+});

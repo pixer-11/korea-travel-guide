@@ -27,22 +27,13 @@ gallery:
 place:
   id: ChIJ42tqxz1RCTER36bOGZOA8fg
   name: Royal Palace of Cambodia
-  address: 'Samdach Sothearos Blvd (3), Phnom Penh, Cambodia'
+  address: Samdach Sothearos Blvd (3), Phnom Penh, Cambodia
   rating: 4.3
   userRatingsTotal: 13883
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=17938260160074917599&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=17938260160074917599&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 11.563877000000002
   lng: 104.9312521
-  openingHours:
-    - 'Monday: 8:00 AM – 5:00 PM'
-    - 'Tuesday: 8:00 AM – 5:00 PM'
-    - 'Wednesday: 8:00 AM – 5:00 PM'
-    - 'Thursday: 8:00 AM – 5:00 PM'
-    - 'Friday: 8:00 AM – 5:00 PM'
-    - 'Saturday: 8:00 AM – 5:00 PM'
-    - 'Sunday: 8:00 AM – 5:00 PM'
   busyness:
     updated: 2026-08-22T00:00:00.000Z
     weekendQuiet:
@@ -52,6 +43,7 @@ place:
       - 15
       - 16
     venueId: ven_676638414f5a474f6236335245544352317a78717432344a496843
+  hoursOmitted: The palace closes over midday, see the guide
 tags:
   - phnom penh
   - Royal Palace

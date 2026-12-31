@@ -77,7 +77,7 @@ The Patio de la Acequia, the long rectangular pool lined with arching water jets
 
 The Generalife sits at the top of the Alhambra hill, reached by the same entrance as the rest of the complex, off Calle Real de la Alhambra. If you're walking from Plaza Nueva in the city center, it's a steep 20–25 minute climb through the Cuesta de Gomérez and the Alhambra woods. Wear shoes with grip, since the paths are cobbled and uneven in places.
 
-Alternatively, the C30 minibus runs from Plaza Isabel la Católica up to the Alhambra ticket area about every ten minutes and saves your legs for the gardens themselves. Taxis will drop you at the main gate. There's no separate entrance for the Generalife. It's included in the general Alhambra ticket and reached via a signposted path from the ticket office, a 10–15 minute walk past the Alhambra's outer walls.
+Alternatively, the C30 minibus runs from Plaza Isabel la Católica up to the Alhambra ticket area and saves your legs for the gardens themselves. Taxis will drop you at the main gate. There's no separate entrance for the Generalife. It's included in the general Alhambra ticket and reached via a signposted path from the ticket office, a 10–15 minute walk past the Alhambra's outer walls.
 
 ## What to see
 

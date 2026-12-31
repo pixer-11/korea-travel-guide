@@ -17,18 +17,21 @@
 import { clockTimes } from './clock-times.mjs';
 
 const HALF = 720;
+// "The next day" names the day, not the half of it: 19:30〜翌9:00 ends at nine in
+// the morning, and was read as nine at night (Bariloche, 2026-12-31).
+const NEXT_DAY = /^(翌|翌日|次日)$/;
 
 // Minutes after midnight for "<word> h:mm". `word` decides the half of the day.
 function said(word, h, m, lang) {
   const min = Number(m || 0);
   const hour = Number(h);
   if (hour > 24 || min > 59) return null;
-  if (!word || hour > 12) return hour >= 13 || hour === 0 || lang === 'es' ? [hour % 24 * 60 + min] : [hour % 12 * 60 + min, hour % 12 * 60 + min + HALF];
+  if (!word || hour > 12 || NEXT_DAY.test(word)) return hour >= 13 || hour === 0 || lang === 'es' ? [hour % 24 * 60 + min] : [hour % 12 * 60 + min, hour % 12 * 60 + min + HALF];
   const w = word.toLowerCase();
   if (w === 'mañana' && hour === 12) return [HALF + min]; // "las 12 de la mañana" is noon
   if (/^(오전|아침|午前|朝|早朝|上午|早上|清晨|a|mañana)$/.test(w)) return [hour % 12 * 60 + min];
   // The small hours and the late evening share these words: 深夜11時, 深夜1時, 밤 12시.
-  if (/^(새벽|深夜|未明|翌|翌日|凌晨|次日|半夜|madrugada)$/.test(w)) return [(hour >= 9 && hour < 12 ? hour + 12 : hour % 12) * 60 + min];
+  if (/^(새벽|深夜|未明|凌晨|半夜|madrugada)$/.test(w)) return [(hour >= 9 && hour < 12 ? hour + 12 : hour % 12) * 60 + min];
   if (/^(밤|夜|夜里|noche)$/.test(w)) return [(hour >= 5 && hour < 12 ? hour + 12 : hour % 12) * 60 + min];
   if (w === '中午') return [(hour >= 10 ? hour : hour + 12) * 60 + min];
   return [(hour % 12 + 12) * 60 + min]; // 오후 · 낮 · 저녁 · 午後 · 夕方 · 下午 · 傍晚 · 晚上 · p · tarde

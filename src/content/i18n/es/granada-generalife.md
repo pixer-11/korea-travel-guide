@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: granada-generalife
-srcHash: 'd1c5b120fb78'
+srcHash: '111eccc87b8a'
 title: 'Generalife: Guía de viaje de Granada'
 description: El Generalife, que comprende el palacio de verano y los jardines de la Alhambra, está a un corto paseo cuesta arriba desde los Palacios Nazaríes principales y abre a las 8:30.
 quickAnswer: El Generalife, que comprende el palacio de verano y los jardines de la Alhambra, está a un corto paseo cuesta arriba desde los Palacios Nazaríes principales y abre a las 8:30. Los jardines cierran a las 20:00 del 1 de abril al 14 de octubre y a las 18:00 del 15 de octubre al 31 de marzo. Compra la entrada general de la Alhambra o la de los jardines con bastante antelación y llega a la hora de apertura, ya que la afluencia aumenta de forma constante entre las 11:00 y las 14:00, especialmente los fines de semana. Calcula entre 45 y 60 minutos solo para los jardines, más si te detienes junto a la Escalera del Agua.
@@ -30,7 +30,7 @@ El Patio de la Acequia, el largo estanque rectangular bordeado de chorros de agu
 
 El Generalife se encuentra en la parte alta de la colina de la Alhambra, al que se accede por la misma entrada que el resto del complejo, en Calle Real de la Alhambra. Si caminas desde Plaza Nueva, en el centro de la ciudad, es una subida empinada de 20 a 25 minutos por la Cuesta de Gomérez y el bosque de la Alhambra: lleva calzado con buen agarre, ya que los caminos son empedrados e irregulares en algunos tramos.
 
-Como alternativa, el minibús C30 sale de la Plaza Isabel la Católica hacia la zona de taquillas de la Alhambra aproximadamente cada diez minutos y te permite reservar fuerzas para recorrer los jardines. Los taxis te dejarán en la puerta principal. No hay una entrada separada para el Generalife: está incluido en la entrada general de la Alhambra y se llega por un camino señalizado desde la taquilla, un paseo de 10 a 15 minutos junto a las murallas exteriores de la Alhambra.
+Como alternativa, el minibús C30 sale de la Plaza Isabel la Católica hacia la zona de taquillas de la Alhambra y te permite reservar fuerzas para recorrer los jardines. Los taxis te dejarán en la puerta principal. No hay una entrada separada para el Generalife: está incluido en la entrada general de la Alhambra y se llega por un camino señalizado desde la taquilla, un paseo de 10 a 15 minutos junto a las murallas exteriores de la Alhambra.
 
 ## Qué ver
 

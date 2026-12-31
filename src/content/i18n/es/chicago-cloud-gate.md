@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chicago-cloud-gate
-srcHash: '6c103576fd3f'
+srcHash: '0faddc3287c7'
 title: 'Cloud Gate: Guía de Viaje de Chicago'
 description: Cloud Gate —conocida universalmente como "The Bean" (el frijol)— se encuentra en AT&T Plaza, en la esquina noroeste de Millennium Park, 201 E Randolph St.
 quickAnswer: Cloud Gate —conocida universalmente como "The Bean" (el frijol)— se encuentra en AT&T Plaza, en la esquina noroeste de Millennium Park, 201 E Randolph St. Es gratuita y está abierta de 6 a.m. a 11 p.m., al igual que el resto de Millennium Park. Para evitar las multitudes, lo mejor es visitarla temprano por la mañana o después del atardecer. Dedícale entre 20 y 30 minutos, más si quieres tomar fotos bajo la parte cóncava inferior, el "omphalos".
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo debería planear pasar allí?
     a: La mayoría de los visitantes pasan entre 20 y 30 minutos rodeando y fotografiando la escultura; deja más tiempo si también vas a recorrer el resto de Millennium Park.
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
-    a: Los momentos más tranquilos son las mañanas entre semana, de 6 a.m. a 9 a.m., o las horas cercanas al atardecer. El mediodía y los fines de semana de verano son los más concurridos.
+    a: Los momentos más tranquilos son las primeras horas de la mañana entre semana, poco después de que el parque abra a las 6 a.m. El mediodía y los fines de semana de verano son los más concurridos.
   - q: ¿Qué más hay cerca que valga la pena combinar con la visita?
     a: La Crown Fountain, el Jay Pritzker Pavilion, el Lurie Garden y el Art Institute of Chicago (a través del Nichols Bridgeway) están todos a pocos minutos a pie.
 ---
@@ -42,7 +42,7 @@ El ala moderna del Art Institute of Chicago está justo enfrente, cruzando Monro
 
 ## Cuándo ir
 
-Cloud Gate es de acceso gratuito y tiene el mismo horario que Millennium Park, de 6 a.m. a 11 p.m. todos los días, así que elige el momento de la visita según la afluencia de gente y la luz. De jueves a domingo, después de las 6 p.m., los menores de 18 años solo pueden entrar al parque acompañados de un adulto de 21 años o más. La franja más tranquila es de 6 a.m. a 9 a.m. entre semana. Al mediodía y los fines de semana, especialmente en verano, se congregan numerosos grupos turísticos y fotógrafos. Las visitas en invierno implican menos gente y un reflejo más frío y austero de un cielo gris de Chicago, mientras que la primavera y el otoño traen un clima más suave y buena luz natural sin la congestión propia del pico del verano.
+Cloud Gate es de acceso gratuito y tiene el mismo horario que Millennium Park, de 6 a.m. a 11 p.m. todos los días, así que elige el momento de la visita según la afluencia de gente y la luz. De jueves a domingo, después de las 6 p.m., los menores de 18 años solo pueden entrar al parque acompañados de un adulto de 21 años o más. Cuando menos gente hay es a primera hora de la mañana entre semana, poco después de la apertura. Al mediodía y los fines de semana, especialmente en verano, se congregan numerosos grupos turísticos y fotógrafos. Las visitas en invierno implican menos gente y un reflejo más frío y austero de un cielo gris de Chicago, mientras que la primavera y el otoño traen un clima más suave y buena luz natural sin la congestión propia del pico del verano.
 
 Si te importa conseguir una foto concreta sin obstáculos, llegar justo cuando abre el parque a las 6 a.m. o poco antes del atardecer te da las mejores probabilidades de tener el primer plano despejado.
 

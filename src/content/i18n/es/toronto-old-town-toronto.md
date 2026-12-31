@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: toronto-old-town-toronto
-srcHash: 'b7e728e5709c'
+srcHash: 'df3d056555fa'
 title: 'Old Town: guía de viaje de Toronto'
 description: Al este de Yonge Street, en torno al mercado St. Lawrence, se extienden las diez manzanas de la antigua Town of York, el núcleo original de Toronto. Sus calles del siglo XIX, el mercado y la catedral se recorren a pie en unas dos horas.
 quickAnswer: 'Old Town es el barrio donde nació Toronto: las diez manzanas de la antigua Town of York, al este de Yonge Street y en torno al mercado St. Lawrence. No hay puerta ni entrada que pagar: se viene por las calles, el mercado y la catedral, y el paseo lleva unas dos horas. El edificio del mercado cierra los lunes, y el mejor momento es el sábado por la mañana, cuando también están los puestos de los agricultores.'
@@ -49,7 +49,7 @@ En el centro hay estacionamientos y garajes municipales de pago, pero el transpo
 
 Organice el paseo en torno al mercado. El edificio South Market abre de martes a viernes de 9am–7pm, los sábados de 7am–5pm y los domingos de 10am–5pm. Los lunes cierra.
 
-El mejor día es el sábado. El mercado de agricultores funciona de 5am a 3pm, y quien llega temprano suele encontrar menos cola en los mostradores más concurridos.
+El mejor día es el sábado. El mercado de agricultores funciona de 5am a 3pm, y quien llega temprano suele encontrar menos cola en los mostradores más populares.
 
 En el mercado:
 

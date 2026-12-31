@@ -24,28 +24,18 @@ gallery:
 place:
   id: ChIJk6jwxNwpC18RCNdmWzXijew
   name: Hokkaido Jingu
-  address: '474 Miyagaoka, Chuo Ward, Sapporo, Hokkaido 064-0959, Japan'
+  address: 474 Miyagaoka, Chuo Ward, Sapporo, Hokkaido 064-0959, Japan
   rating: 4.6
   userRatingsTotal: 17068
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=17045528883461805832&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=17045528883461805832&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 43.054333
   lng: 141.3077928
   phone: +81 11-611-0261
-  openingHours:
-    - 'Monday: 6:00 AM – 5:00 PM'
-    - 'Tuesday: 6:00 AM – 5:00 PM'
-    - 'Wednesday: 6:00 AM – 5:00 PM'
-    - 'Thursday: 6:00 AM – 5:00 PM'
-    - 'Friday: 6:00 AM – 5:00 PM'
-    - 'Saturday: 6:00 AM – 5:00 PM'
-    - 'Sunday: 6:00 AM – 5:00 PM'
   busyness:
     updated: 2026-09-02T00:00:00.000Z
     weekdayQuiet:
       - 7
-      - 16
     weekdayBusy:
       - 10
       - 11
@@ -60,6 +50,7 @@ place:
       - 14
       - 15
     venueId: ven_77656a69587a576d644e435238314370774e78776a366b4a496843
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - sapporo
   - historic site

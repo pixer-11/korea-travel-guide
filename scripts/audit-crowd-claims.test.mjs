@@ -144,3 +144,21 @@ test('겨울 시간표에 잘려 나간 예비 목록(busynessAll)은 실측으�
   const kept = runOn({ 'e.md': post(`draft: false\nplace:\n  name: "T"\n  busyness:\n    updated: "2026-07-23"\n    weekdayQuiet: [9]\n${all}`, claim) });
   assert.equal(kept.code, 0, kept.out);
 });
+
+test('앞머리에서 줄이 접힌 문장도 한 문장으로 읽는다 (2026-12-31 카파도키아 피죤 밸리)', () => {
+  // YAML 은 긴 문장을 여러 줄로 접는다. 날 글자로 읽으면 줄바꿈에서 문장이 끊겨
+  // 이 주장이 넉 달 동안 안 보였고, 글을 한 번 고쳐 줄이 펴진 날에야 걸렸다.
+  const claim = 'faq:\n  - q: When should I go?\n    a: >-\n      Early morning (after the balloons land, around 7:30-8:30am) or the\n      last two hours before sunset are quietest and coolest.\n';
+  const r = runOn({ 'f.md': post(`draft: false\n${claim}`, 'A valley walk.') });
+  assert.equal(r.code, 1);
+  assert.match(r.out, /INVENTED-CROWD-CLAIM:\s*f\.md/);
+  const measured = runOn({ 'g.md': post(`draft: false\n${claim}place:\n  busyness:\n    weekdayQuiet: [8]\n`, 'A valley walk.') });
+  assert.equal(measured.code, 0, measured.out);
+});
+
+test('8월에 잰 시각을 글에만 남긴 두 편은 그 시각만 통과한다', () => {
+  const said = 'Weekends are busiest from 8am to 1pm, so go on a weekday.';
+  assert.equal(runOn({ 'komodo-pink-beach.md': post('draft: false\n', said) }).code, 0);
+  assert.equal(runOn({ 'other-beach.md': post('draft: false\n', said) }).code, 1, '다른 글의 같은 문장은 잡는다');
+  assert.equal(runOn({ 'komodo-pink-beach.md': post('draft: false\n', 'Weekdays are calmest from 2pm to 4pm.') }).code, 1, '같은 글의 다른 시각도 잡는다');
+});

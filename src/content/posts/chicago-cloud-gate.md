@@ -48,12 +48,12 @@ faq:
   - q: How long should I plan to spend there?
     a: Most visitors spend 20–30 minutes circling and photographing the sculpture; allow more time if you're also touring the rest of Millennium Park.
   - q: What's the best time to avoid crowds?
-    a: Weekday mornings from 6am to 9am or around sunset are quietest. Midday and summer weekends are the busiest.
+    a: Early weekday mornings, soon after the park opens at 6am, are the quietest. Midday and summer weekends are the busiest.
   - q: What else is nearby worth combining with a visit?
     a: The Crown Fountain, Jay Pritzker Pavilion, Lurie Garden, and the Art Institute of Chicago (via the Nichols Bridgeway) are all within a few minutes' walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-31'
 ---
 ## Why go
 
@@ -79,7 +79,7 @@ The Art Institute of Chicago's modern wing is directly across Monroe Street, con
 
 ## When to go
 
-Cloud Gate charges no admission and keeps the hours of Millennium Park, 6am to 11pm daily, so timing is about crowds and light. After 6pm from Thursday to Sunday, under-18s are only let into the park with an adult aged 21 or over. Weekday mornings from 6am to 9am are the quietest window. Midday and weekends, especially in summer, draw dense crowds of tour groups and photographers. Winter visits mean fewer people and a starker, colder-toned reflection of a grey Chicago sky, while spring and fall bring milder weather and good natural light without peak summer congestion.
+Cloud Gate charges no admission and keeps the hours of Millennium Park, 6am to 11pm daily, so timing is about crowds and light. After 6pm from Thursday to Sunday, under-18s are only let into the park with an adult aged 21 or over. Early weekday mornings, soon after opening, are the quietest. Midday and weekends, especially in summer, draw dense crowds of tour groups and photographers. Winter visits mean fewer people and a starker, colder-toned reflection of a grey Chicago sky, while spring and fall bring milder weather and good natural light without peak summer congestion.
 
 If a specific unobstructed photo matters to you, arriving when the park opens at 6am or shortly before sunset gives the best odds of empty foreground.
 

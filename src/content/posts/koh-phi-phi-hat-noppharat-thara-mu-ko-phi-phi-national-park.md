@@ -53,7 +53,7 @@ faq:
     a: The office on the mainland is open from 8am to 4:30pm every day. The beach and the islands have no gate. Maya Bay takes visitors in the daytime only, in turns of about an hour.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-26'
+updatedDate: '2026-12-31'
 ---
 ## One park, two places
 
@@ -101,4 +101,4 @@ For the islands, ferries go to Tonsai pier on Phi Phi Don from Krabi (about 90 m
 
 November to April is dry and the sea is calm. From about May to October the monsoon makes crossings rougher, and some boats are cancelled. August and September also mean no Maya Bay.
 
-On the islands, an early start makes the biggest difference. The day boats arrive together from mid-morning, and 10am to 2pm is the busiest stretch.
+On the islands, an early start makes the biggest difference. The day boats arrive together from mid-morning.
