@@ -62,41 +62,27 @@ quickAnswer: >-
   busy from 11am on, so an early or late slot on a weekday is the calmer bet.
 faq:
   - q: What are the opening hours for MAMCS Strasbourg?
-    a: >-
-      Closed Mondays. Tuesday to Friday it's 10am–1pm and 2pm–6pm, with a midday
-      break. Saturday and Sunday it runs straight through, 10am to 6pm, no
-      break.
+    a: Closed Mondays. Tuesday to Friday it's 10am–1pm and 2pm–6pm, with a midday break. Saturday and Sunday it runs straight through, 10am to 6pm, no break.
   - q: When is the museum least crowded?
-    a: >-
-      Weekend afternoons from 11am to 6pm are the busiest stretch, so arrive
-      right at 10am on a Saturday or Sunday, or aim for a weekday morning, to
-      beat the crowds.
+    a: Weekend afternoons from 11am to 6pm are the busiest stretch, so arrive right at 10am on a Saturday or Sunday, or aim for a weekday morning, to beat the crowds.
   - q: How do I get to the Strasbourg Museum of Modern and Contemporary Art?
-    a: >-
-      It's at 1 Place Hans-Jean-Arp, about a 15-minute walk south from the
-      cathedral along the Ill river. The nearest tram stops are Porte de
-      l'Hôpital and Musée d'Art Moderne.
+    a: It's at 1 Place Hans-Jean-Arp, about a 15-minute walk west of the cathedral. Take tram B to the Musée d'Art Moderne stop.
   - q: How much time should I plan for a visit?
-    a: >-
-      Around two hours covers the permanent collection at a comfortable pace.
-      Add more time if a temporary photography or video exhibition is running.
+    a: Around two hours covers the permanent collection at a comfortable pace. Add more time if a temporary photography or video exhibition is running.
   - q: Is there anything nearby worth combining with the visit?
-    a: >-
-      Yes. The riverside walk connects easily to Petite France and the covered
-      bridges to the north, or the Barrage Vauban to the south, both 20-30
-      minutes on foot.
+    a: Yes. The Barrage Vauban is right next to the museum, and the riverside walk carries on to the covered bridges and Petite France.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-21'
+updatedDate: '2027-01-01'
 ---
 
-Strasbourg's cathedral gets all the postcards, but the city's real collection of Monet, Picasso and Kandinsky lives in a glass box on the river, a fifteen-minute walk south of the old town. The Musée d'Art Moderne et Contemporain de Strasbourg, usually shortened to MAMCS, occupies a building designed by Adrien Fainsilber and opened in 1998, its facade almost entirely glass so the galleries inside shift with the daylight over the Ill.
+Strasbourg's cathedral gets all the postcards, but the city's real collection of Monet, Picasso and Kandinsky lives in a glass box on the river, a fifteen-minute walk west of the cathedral. The Musée d'Art Moderne et Contemporain de Strasbourg, usually shortened to MAMCS, occupies a building designed by Adrien Fainsilber and opened in 1998, its facade almost entirely glass so the galleries inside shift with the daylight over the Ill.
 
 ## Finding Place Hans-Jean-Arp
 
 The museum's address, 1 Place Hans-Jean-Arp, is a clue in itself: Arp was a Strasbourg-born sculptor and one of the founders of Dada, and the square outside carries his name and several of his biomorphic bronzes.
 
-Coming from the cathedral or Petite France, walk south along the Ill and you'll see the building's glass front before you reach the square. There's no metro stop directly outside, so most visitors arrive on foot or by tram to Porte de l'Hôpital or Musée d'Art Moderne, both a short walk away.
+Coming from the cathedral or Petite France, head west to the Ill and you'll see the building's glass front before you reach the square. There's no metro stop directly outside, so most visitors arrive on foot or by tram B to Musée d'Art Moderne, a short walk away.
 
 ## What's actually on the walls
 
@@ -110,7 +96,7 @@ Strasbourg's own Hans Arp and his wife Sophie Taeuber-Arp get a dedicated presen
 
 ## The hours that trip people up
 
-Monday is a full closure, which catches out anyone building Strasbourg into a two-day weekend around a Monday flight.
+Monday is a full closure, which catches out anyone building Strasbourg into a two-day weekend around a Monday flight. The museum also closes on 1 January, Good Friday, 1 May, 1 and 11 November and 25 December.
 
 Tuesday through Friday the museum splits its day: open 10am to 1pm, closed for an hour, then open again 2pm to 6pm. Arriving at 1:15pm on a weekday means waiting outside.
 
@@ -120,13 +106,13 @@ Saturday and Sunday there's no midday break at all, just one continuous 10am to 
 
 This is one of Strasbourg's most-visited museums, and it shows on weekend afternoons.
 
-The museum's own data flags 11am to 6pm on weekends as the busiest stretch, so if you're coming on a Saturday or Sunday, getting there right at 10am buys you a quieter run through the main galleries before the crowds build. On weekdays, the 10am opening or the 2pm reopening after lunch are both calmer than midday.
+The busiest stretch is 11am to 6pm on weekends, so if you're coming on a Saturday or Sunday, getting there right at 10am buys you a quieter run through the main galleries before the crowds build. On weekdays, the 10am opening or the 2pm reopening after lunch are both calmer than midday.
 
 Because this is a well-known stop for both tourists and school groups, don't expect an empty room even off-peak; just expect fewer people between you and the paintings.
 
 ## Buying tickets and getting around inside
 
-Ticketing works the standard museum way here: buy at the desk on arrival or online in advance through the museum's official site, and note that combined passes covering several Strasbourg museums (this one plus the Musée Alsacien, the Musée des Beaux-Arts and others) are usually available and worth it if you're museum-hopping over a couple of days.
+Ticketing works the standard museum way here: buy at the desk on arrival or online in advance through the museum's official site, and note that combined passes covering several Strasbourg museums (this one plus the Musée des Beaux-Arts and others) are usually available and worth it if you're museum-hopping over a couple of days.
 
 Bag and coat check is at the entrance. The layout is straightforward: galleries are arranged more or less chronologically as you move through the floors, so starting at the bottom and working up follows the collection's own timeline from Impressionism toward the contemporary end.
 
@@ -142,6 +128,6 @@ Because the building sits directly on the Ill, the terrace looks across the wate
 
 The museum's location on the Ill means it slots naturally into a longer walk rather than standing alone.
 
-From Place Hans-Jean-Arp you can follow the river north back toward Petite France and the covered bridges, or continue to the Barrage Vauban for a view over the old fortifications. Either direction is flat, shaded in parts, and takes twenty to thirty minutes on foot.
+From Place Hans-Jean-Arp you can head to the Barrage Vauban, right next door, for a view over the old fortifications, then carry on to the covered bridges and Petite France. The walk is flat and shaded in parts.
 
-If you're planning a museum day, pairing MAMCS with the Musée Alsacien or the Musée des Beaux-Arts in the old town makes sense logistically, since a combined ticket often covers both and they're a fifteen-minute walk from each other along the water.
+If you're planning a museum day, pairing MAMCS with the Musée des Beaux-Arts in the old town makes sense logistically, since a combined ticket often covers both. The Musée Alsacien is closed for works until 2028.

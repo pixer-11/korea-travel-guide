@@ -1974,7 +1974,7 @@
   "at": "2026-08-15T03:18:29.046Z"
  },
  "es/colmar-musee-unterlinden": {
-  "hash": "372691bf408c",
+  "hash": "479b6a895dd4",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -4144,7 +4144,7 @@
   "at": "2026-08-15T03:27:12.146Z"
  },
  "es/lyon-basilica-of-notre-dame-of-fourviere": {
-  "hash": "0b454897d879",
+  "hash": "94cdc8d90c84",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -4172,14 +4172,14 @@
   "at": "2026-08-15T03:27:14.648Z"
  },
  "es/lyon-jardin-des-curiosites": {
-  "hash": "abfa23b608f6",
+  "hash": "c67f5a38f2a4",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T17:00:47.783Z"
  },
  "es/lyon-les-grands-buffets-lyonnais": {
-  "hash": "229e423b116f",
+  "hash": "5ccf388f1bd8",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -4242,7 +4242,7 @@
   "at": "2026-12-27T17:00:47.783Z"
  },
  "es/lyon-vieux-lyon": {
-  "hash": "af148e9972ad",
+  "hash": "877f8a792699",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -9247,7 +9247,7 @@
   "at": "2026-08-15T02:49:43.283Z"
  },
  "ja/colmar-musee-unterlinden": {
-  "hash": "46aefe99452b",
+  "hash": "1b41c1737410",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -11333,7 +11333,7 @@
   "at": "2026-08-15T02:58:44.012Z"
  },
  "ja/lyon-basilica-of-notre-dame-of-fourviere": {
-  "hash": "30d801212ef4",
+  "hash": "6c8616403bcf",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -11361,14 +11361,14 @@
   "at": "2026-08-15T06:27:37.841Z"
  },
  "ja/lyon-jardin-des-curiosites": {
-  "hash": "9bd4c371f1b7",
+  "hash": "e52b91626ff3",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/lyon-les-grands-buffets-lyonnais": {
-  "hash": "67093e11d0f9",
+  "hash": "0109ec75777a",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -11431,7 +11431,7 @@
   "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/lyon-vieux-lyon": {
-  "hash": "4de96cbccfec",
+  "hash": "6406a6c456f6",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -16611,7 +16611,7 @@
   "at": "2026-09-21T14:27:08.788Z"
  },
  "ko/colmar-musee-unterlinden": {
-  "hash": "5792fbed310f",
+  "hash": "23db35a44fe0",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -18445,7 +18445,7 @@
   "at": "2026-08-15T02:24:57.277Z"
  },
  "ko/lyon-basilica-of-notre-dame-of-fourviere": {
-  "hash": "ddb585eb185e",
+  "hash": "a158b0466e78",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -18473,14 +18473,14 @@
   "at": "2026-08-15T02:25:04.411Z"
  },
  "ko/lyon-jardin-des-curiosites": {
-  "hash": "f100a89aa0aa",
+  "hash": "0e8f59f84429",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/lyon-les-grands-buffets-lyonnais": {
-  "hash": "3c49af524769",
+  "hash": "dbc5afd29ee7",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -18543,7 +18543,7 @@
   "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/lyon-vieux-lyon": {
-  "hash": "ccd50f7997e1",
+  "hash": "b411096c8f40",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -25235,7 +25235,7 @@
   "at": "2026-08-15T04:02:07.754Z"
  },
  "zh/lyon-basilica-of-notre-dame-of-fourviere": {
-  "hash": "37efaf954749",
+  "hash": "c5777bf74a68",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -25263,14 +25263,14 @@
   "at": "2026-08-15T04:02:11.763Z"
  },
  "zh/lyon-jardin-des-curiosites": {
-  "hash": "3235a70c0ee8",
+  "hash": "ad0800481754",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/lyon-les-grands-buffets-lyonnais": {
-  "hash": "dac66ed46392",
+  "hash": "e0f7ec453c59",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -25333,7 +25333,7 @@
   "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/lyon-vieux-lyon": {
-  "hash": "1da679ce866f",
+  "hash": "cc9196c0e04b",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -29666,7 +29666,7 @@
   "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/adelaide-south-australian-museum": {
-  "hash": "f51e97a7a7eb",
+  "hash": "94be5dbe66fb",
   "score": 0,
   "registerBreak": false,
   "worst": "",
@@ -40509,7 +40509,7 @@
   "at": "2026-11-23T07:43:37.508Z"
  },
  "ko/adelaide-art-gallery-of-south-australia": {
-  "hash": "96ca60d7c7f0",
+  "hash": "cfc4433405c0",
   "score": 1,
   "registerBreak": false,
   "worst": "이 건물은 미리 동선을 짜 두고 갈수록 얻는 것이 많습니다.",
@@ -50022,7 +50022,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "zh/colmar-musee-unterlinden": {
-  "hash": "a801aacf51ce",
+  "hash": "678ddeac601e",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -53186,28 +53186,28 @@
   "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/heidelberg-schlossgarten-heidelberg": {
-  "hash": "43b78e16100f",
+  "hash": "6bc282aec206",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T05:37:53.144Z"
  },
  "ja/heidelberg-schlossgarten-heidelberg": {
-  "hash": "fcf6c8c9e9e2",
+  "hash": "901f64e9ce93",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T05:37:53.144Z"
  },
  "es/heidelberg-schlossgarten-heidelberg": {
-  "hash": "c15eff4a300f",
+  "hash": "ebdab97c314a",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T05:37:53.144Z"
  },
  "zh/heidelberg-schlossgarten-heidelberg": {
-  "hash": "d80ae00dc177",
+  "hash": "6e52b6e1c222",
   "score": 1,
   "registerBreak": false,
   "worst": "",

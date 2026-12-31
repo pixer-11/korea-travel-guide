@@ -65,18 +65,19 @@ tags:
   - "night view"
 quickAnswer: "Ogden Point is the granite breakwater and waterfront at 211 Dallas Rd in Victoria's James Bay neighbourhood, with a walk out to a small lighthouse and an interactive sundial where your own body casts the shadow. It's open 24 hours. The quietest window is usually 7am–9am on weekdays and 7am–8am on weekends; avoid 10am–11pm on weekends, when it's busiest."
 faq:
-  - q: "When is the quietest time to visit Ogden Point?"
-    a: "Early morning. It's typically quietest 7am–9am on weekdays and 7am–8am on weekends. Avoid 10am–11pm on weekends, the busiest stretch."
-  - q: "How long does it take to walk the Ogden Point breakwater?"
-    a: "The breakwater is roughly 800 metres each way. Allow 30–45 minutes for the return walk to the lighthouse, plus time at the sundial and for photos."
-  - q: "How do I get to Ogden Point from downtown Victoria?"
-    a: "Walk about 25–30 minutes south through James Bay from the Inner Harbour to 211 Dallas Rd, passing Fisherman's Wharf. BC Transit buses serve James Bay, and there's paid parking near the cruise terminal, with rates posted at the lot."
-  - q: "How does the Ogden Point sundial work?"
-    a: "It's an 18-foot-wide interactive sundial installed in 2009. You stand on the marked spot and your shadow acts as the gnomon, pointing to the hour. It needs sunshine to work."
-  - q: "Is the breakwater safe in bad weather?"
-    a: "Most of the breakwater has no railings, and waves can top the outer edge when wind comes off the strait. On rough days stay in the middle of the path, keep off the slippery blocks, and turn back if waves are breaking over the deck."
+  - q: When is the quietest time to visit Ogden Point?
+    a: Early morning. It's typically quietest 7am–9am on weekdays and 7am–8am on weekends. Avoid 10am–11pm on weekends, the busiest stretch.
+  - q: How long does it take to walk the Ogden Point breakwater?
+    a: The breakwater is roughly 800 metres each way. Allow 30–45 minutes for the return walk to the lighthouse, plus time at the sundial and for photos.
+  - q: How do I get to Ogden Point from downtown Victoria?
+    a: Walk about 25–30 minutes south through James Bay from the Inner Harbour to 211 Dallas Rd, passing Fisherman's Wharf. BC Transit buses serve James Bay, and there's paid parking near the cruise terminal, with rates posted at the lot.
+  - q: How does the Ogden Point sundial work?
+    a: It's an 18-foot-wide interactive sundial installed in 2009. You stand on the marked spot and your shadow acts as the gnomon, pointing to the hour. It needs sunshine to work.
+  - q: Is the breakwater safe in bad weather?
+    a: The breakwater has railings, but waves can top the outer edge when wind comes off the strait. On rough days stay in the middle of the path, keep off the slippery blocks, and turn back if waves are breaking over the deck.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## A road of stone into the strait
@@ -104,7 +105,7 @@ It's a good thing to do with kids before the breakwater walk. It also explains w
 
 ## Walking the breakwater
 
-Allow 30–45 minutes for the return walk at an easy pace, longer if you stop for photos. The surface is concrete laid over the granite. Most of it has no railings, and the drop onto the blocks is real.
+Allow 30–45 minutes for the return walk at an easy pace, longer if you stop for photos. The surface is concrete laid over the granite. Wire railings run along it, but the drop onto the blocks is real.
 
 What to watch for along the way:
 

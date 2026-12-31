@@ -50,20 +50,21 @@ place:
 tags:
   - "darwin"
   - "museum"
-quickAnswer: "The Museum and Art Gallery of the Northern Territory sits at 19 Conacher St in The Gardens, Darwin, on the harbour-front strip between the city centre and Fannie Bay. It opens 10am to 4pm every day. Weekdays are quietest from 3pm to 4pm, and weekends are busiest from 10am to 2pm, so leave yourself two to three hours on a weekday afternoon."
+quickAnswer: The Museum and Art Gallery of the Northern Territory sits at 19 Conacher St in The Gardens, Darwin, on the harbour-front strip between the city centre and Fannie Bay. It opens 10am to 4pm daily, except New Year's Day, Good Friday and Christmas Day. Weekdays are quietest from 3pm to 4pm, and weekends are busiest from 10am to 2pm, so leave yourself two to three hours on a weekday afternoon.
 faq:
-  - q: "When is the quietest time to visit the Museum and Art Gallery of the Northern Territory?"
-    a: "Weekdays are quietest between 3pm and 4pm, the last hour before closing. Weekends are busiest from 10am to 2pm, so avoid that window if you can."
-  - q: "What are the opening hours?"
-    a: "It's open 10am to 4pm every day of the week, Monday to Sunday."
-  - q: "How long should I spend there?"
-    a: "Two to three hours covers the Indigenous art collections, the Cyclone Tracy gallery, Sweetheart the crocodile and the maritime displays."
-  - q: "How do I get there from Darwin city?"
-    a: "It's at 19 Conacher St in The Gardens, about four kilometres north of the CBD. Drive in about ten minutes and use the on-site car park, cycle the foreshore path past Mindil Beach, or catch a bus towards Fannie Bay. Check current bus timetables before you go."
-  - q: "What's nearby to combine with a visit?"
-    a: "Mindil Beach for sunset, plus its Sunset Market on Thursday and Sunday evenings in the dry season. The George Brown Darwin Botanic Gardens, Fannie Bay Gaol and East Point Reserve are all a short drive away."
+  - q: When is the quietest time to visit the Museum and Art Gallery of the Northern Territory?
+    a: Weekdays are quietest between 3pm and 4pm, the last hour before closing. Weekends are busiest from 10am to 2pm, so avoid that window if you can.
+  - q: What are the opening hours?
+    a: It's open 10am to 4pm, Monday to Sunday, except New Year's Day, Good Friday and Christmas Day.
+  - q: How long should I spend there?
+    a: Two to three hours covers the Indigenous art collections, the Cyclone Tracy gallery, Sweetheart the crocodile and the maritime displays.
+  - q: How do I get there from Darwin city?
+    a: It's at 19 Conacher St in The Gardens, about four kilometres north of the CBD. Drive in about ten minutes and use the on-site car park, cycle the foreshore path past Mindil Beach, or catch a bus towards Fannie Bay. Check current bus timetables before you go.
+  - q: What's nearby to combine with a visit?
+    a: Mindil Beach for sunset, plus its Sunset Market on Thursday and Sunday evenings in the dry season. The George Brown Darwin Botanic Gardens, Fannie Bay Gaol and East Point Reserve are all a short drive away.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 Low buildings sit on a grassy headland above the Arafura Sea, with the water visible across the lawn. The Museum and Art Gallery of the Northern Territory, usually called MAGNT, covers the Top End in one building. Its collections run from Aboriginal bark paintings and rock art to fossils, natural science and the boats that crossed the seas north of Darwin.
 
@@ -88,7 +89,7 @@ Public buses run from the city towards Fannie Bay. Routes and timetables change,
 
 ## Indigenous art first, Cyclone Tracy later
 
-The doors open at 10am and close at 4pm, seven days a week. The day is short, so plan around it. Two to three hours is about right. That covers the Indigenous art, Cyclone Tracy, Sweetheart and a walk through the maritime gallery without rushing.
+The doors open at 10am and close at 4pm. The day is short, so plan around it. Two to three hours is about right. That covers the Indigenous art, Cyclone Tracy, Sweetheart and a walk through the maritime gallery without rushing.
 
 The typical foot traffic is clear. On weekdays the calmest hour is 3pm to 4pm. Try not to arrive between 10am and 2pm on a weekend, because that's when the galleries fill up.
 

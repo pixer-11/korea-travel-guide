@@ -47,7 +47,7 @@ faq:
     a: A light jacket or sweater — at roughly 1,800 meters, Genting Highlands is noticeably cooler and mistier than Kuala Lumpur, even in tropical Malaysia.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -60,7 +60,7 @@ Don't expect a quiet retreat. This is one of the most-visited resort complexes i
 
 The Genting SkyWay departs from Gohtong Sentral near Gohtong Jaya, about a 45-minute drive from Kuala Lumpur, and normally runs from 9am to 7pm. The ride to Resorts World Station takes around 15 minutes and climbs through cloud forest, with views back down over the valley on clear days.
 
-You can also drive straight up the mountain road if you'd rather skip the cable car, though the SkyWay is the more scenic and often faster option once you factor in parking at the summit. Direct buses from KL Sentral run to Genting Highlands Premium Outlets Terminal. From Sky Sentral beside the outlets, the Awana SkyWay takes about ten minutes to Genting Highlands Station. Maintenance closes the Genting SkyWay from January 11 to 15, 2027 and the Awana SkyWay from January 18 to 22, 2027, and the other line runs on those days. Cable car passengers aged 16 or under must travel with a supervising companion.
+You can also drive straight up the mountain road if you'd rather skip the cable car, though the SkyWay is the more scenic and often faster option once you factor in parking at the summit. Direct buses from KL Sentral run to Genting Highlands Premium Outlets Terminal. From Sky Sentral beside the outlets, the Awana SkyWay takes about ten minutes to Genting Highlands Station. Each line closes for a few days of maintenance at a time (in 2027 the Genting SkyWay from January 11 to 15 and the Awana SkyWay from January 18 to 22), and the other line runs on those days. Cable car passengers aged 16 or under must travel with a supervising companion.
 
 ## What to see and do
 

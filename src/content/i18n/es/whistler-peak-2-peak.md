@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: whistler-peak-2-peak
-srcHash: '02cca8d3700f'
+srcHash: 'fc965f3337ba'
 title: 'Peak 2 Peak: guía de viaje de Whistler (4.8★)'
 description: Sobre Whistler Village, en la Columbia Británica, la telecabina Peak 2 Peak une las montañas Whistler y Blackcomb. Tiene una valoración de 4.8★ (3,982 reseñas). Aquí encontrará las opiniones de los visitantes, los horarios y varios consejos.
-quickAnswer: Sobre Whistler Village, en la Columbia Británica, la telecabina Peak 2 Peak une las montañas Whistler y Blackcomb. El trayecto entre Roundhouse Lodge y Rendezvous Lodge dura unos 11 minutos. En invierno se incluye en el forfait y en verano, en la entrada panorámica. Como para llegar al punto de salida hay que subir antes en otra telecabina, conviene reservar entre media jornada y un día completo para disfrutar de las montañas.
+quickAnswer: Sobre Whistler Village, en la Columbia Británica, la telecabina Peak 2 Peak une las montañas Whistler y Blackcomb. El trayecto entre Roundhouse Lodge y Rendezvous Lodge dura unos 11 minutos. En invierno se incluye en el forfait y en verano, en la entrada panorámica. Entre ambas temporadas, en primavera y otoño, la telecabina permanece cerrada. Como para llegar al punto de salida hay que subir antes en otra telecabina, conviene reservar entre media jornada y un día completo para disfrutar de las montañas.
 faq:
   - q: ¿Cómo se llega a la telecabina Peak 2 Peak?
     a: Suba en la Whistler Village Gondola hasta Roundhouse Lodge, de donde sale la Peak 2 Peak. También puede subir a Blackcomb desde Upper Village y embarcar en Rendezvous Lodge. Whistler está a unas dos horas al norte de Vancouver por la Highway 99.
@@ -43,7 +43,7 @@ Así funcionan las estaciones:
 - **Billetes**: en invierno basta con el forfait o el Epic Pass. En verano se necesita la entrada panorámica. Los precios figuran en la web oficial de Whistler Blackcomb y, por lo general, sale más a cuenta comprar por internet con antelación que en taquilla.
 - **Esquiadores**: en invierno, los esquís y las tablas viajan con usted dentro de la cabina. Colóquelos en vertical y no obstruya la puerta.
 - **Viento**: con viento fuerte la línea se detiene. Consulte la página de estado de los remontes de la estación la misma mañana de la visita y no la noche anterior.
-- **Horarios**: varían según la estación del año y no son los mismos en la temporada de esquí que en la de excursiones de verano. Confírmelos en la web oficial antes de subir.
+- **Horarios**: varían según la estación del año, y la telecabina cierra entre la temporada de esquí y la de excursiones de verano, en primavera y otoño (del 19 de abril al 16 de mayo en 2027). Confírmelos en la web oficial antes de subir.
 
 ## Cómo combinarla con las cumbres
 

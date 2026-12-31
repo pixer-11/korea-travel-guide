@@ -44,6 +44,7 @@ faq:
     a: "Yes. The Parks Canada connector shuttle runs between the two lakes, so most visitors do both in a single day without returning to the Park and Ride."
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## Ten Peaks Above the Water
@@ -67,7 +68,7 @@ The best ledges fill quickly. Benches and flat rocks along the upper loop give y
 Moraine Lake Road has been closed to personal vehicles since 2023. The small lot couldn't cope, and cars used to queue back down the switchbacks before dawn. Plan around one of these options:
 
 - **Parks Canada shuttle** from the Park and Ride at the Lake Louise Ski Resort, with a connector running between Lake Louise and Moraine Lake
-- **Roam Transit**, the regional bus, which has routes from Banff town
+- **Roam Transit**, the regional bus from Banff town to the Lake Louise Lakeshore, where a Roam Reservable Super Pass lets you change to the Parks Canada Lake Connector for Moraine Lake
 - **Commercial operators**, including early-morning sunrise buses
 - **Cycling** the road while it's open to traffic, which means about 14 km of steady climbing from Lake Louise
 
@@ -84,7 +85,7 @@ On the shore, a few habits keep things easy:
 - **At the Rockpile**, take your photo and move aside. Groups waiting for the front ledge is the main bottleneck.
 - **Don't feed or approach wildlife.** Ground squirrels and birds hang around the snack areas, and the valley is grizzly country.
 - **Carry bear spray** on any trail beyond the shoreline, and know how to use it.
-- **Canoe rentals at the dock** are first come, first served and depend on the weather. Calm mornings are the usual paddling window, before wind picks up off the peaks.
+- **Canoe rentals at the dock** run from mid-June to mid-September, first come, first served, and depend on the weather. Calm mornings are the usual paddling window, before wind picks up off the peaks.
 
 Without a car, getting stranded is the real risk. Check the time of the last return shuttle before you head out on a long hike.
 

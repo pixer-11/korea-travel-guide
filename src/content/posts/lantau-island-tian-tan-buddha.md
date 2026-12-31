@@ -67,7 +67,7 @@ faq:
     a: Yes. Po Lin Monastery is near the foot of the steps, and Ngong Ping Village is within walking distance of both.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -80,7 +80,7 @@ Take the MTR to Tung Chung station, the western end of the Tung Chung Line.
 
 From there, two options:
 
-- **Ngong Ping 360 cable car** takes about 25 minutes. It normally runs from 10am to 6pm on weekdays and 9am to 6:30pm on weekends and public holidays. Check for maintenance before travelling. The cable car will close from 12 to 15 January 2027, while the village stays open.
+- **Ngong Ping 360 cable car** takes about 25 minutes. It normally runs from 10am to 6pm on weekdays and 9am to 6:30pm on weekends and public holidays. Check for maintenance before travelling. The cable car doesn't run on its scheduled servicing days (12 to 15 January in 2027), while the village stays open.
 - **Bus 23** leaves from Tung Chung Tat Tung Road Bus Terminus and follows a winding mountain road to Ngong Ping. Check the timetable and allow for a wait.
 
 The cable car arrives beside Ngong Ping Village, while bus 23 stops at Ngong Ping bus terminus. Follow signs for the Big Buddha from either arrival point.

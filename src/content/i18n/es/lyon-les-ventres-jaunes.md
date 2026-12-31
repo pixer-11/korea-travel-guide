@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: lyon-les-ventres-jaunes
-srcHash: '43d1607def76'
+srcHash: 'e6e95d49d5f8'
 title: 'Les Ventres Jaunes: dónde comer en Lyon (4,6★)'
 description: 'Les Ventres Jaunes es un restaurante estilo "bouchon" en la Place Neuve Saint-Jean, en Vieux Lyon, que sirve generosa cocina casera francesa (quenelles, andouillette, gratinados) en un comedor rústico de tonos amarillos con vigas vistas. 4,6★ (4.151 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: Les Ventres Jaunes es un restaurante estilo "bouchon" en la Place Neuve Saint-Jean, en Vieux Lyon, que sirve generosa cocina casera francesa (quenelles, andouillette, gratinados) en un comedor rústico de tonos amarillos con vigas vistas. Abre todos los días de 11:30 a 14:30 y de 18:30 a 22:30, es muy conocido y suele estar siempre lleno, así que conviene reservar con antelación o llegar justo a la apertura, tanto para el almuerzo como para la cena. Cuenta con precios de gama media y espera encontrarlo lleno todo el fin de semana, desde el mediodía hasta las 22:00 sin pausa.
+quickAnswer: Les Ventres Jaunes es un restaurante estilo "bouchon" en la Place Neuve Saint-Jean, en Vieux Lyon, que sirve generosa cocina casera francesa (quenelles, andouillette, gratinados) en un comedor rústico de tonos amarillos con vigas vistas. Abre todos los días de 11:30 a 14:30 y de 18:30 a 22:00, es muy conocido y suele estar siempre lleno, así que conviene reservar con antelación o llegar justo a la apertura, tanto para el almuerzo como para la cena. Cuenta con precios de gama media y espera encontrarlo lleno todo el fin de semana, desde el mediodía hasta las 22:00 sin pausa.
 faq:
   - q: ¿Necesito reserva?
     a: 'No es estrictamente obligatoria, pero se recomienda encarecidamente, sobre todo para la cena y los fines de semana: es un local muy conocido de Vieux Lyon y las mesas se llenan rápido.'
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cómo llego en transporte público?
     a: Toma la línea D del metro hasta la estación Vieux Lyon–Cathédrale Saint-Jean; el restaurante está a unos dos minutos a pie dentro del casco antiguo.
   - q: ¿Qué debería pedir?
-    a: La quenelle de brochet en salsa nantua y la andouillette son las opciones estrella, junto con un gratin dauphinois para compartir.
+    a: La quenelle de brochet en salsa nantua y la andouillette son las opciones estrella.
 ---
 
 ## Primeras impresiones
@@ -38,7 +38,7 @@ Si vienes desde la Presqu'île, es un paseo sencillo cruzando el Saona por la pa
 
 ## Cuándo ir
 
-El restaurante mantiene el mismo horario todos los días de la semana: almuerzo de 11:30 a 14:30, cena de 18:30 a 22:30, sin día de cierre semanal, un dato útil en un barrio donde muchos locales cierran los lunes. Esa constancia es en parte la razón de que esté siempre lleno: los fines de semana reciben un flujo constante de clientes desde el mediodía hasta las 22:00, sin apenas pausa entre medias.
+El restaurante mantiene el mismo horario todos los días de la semana: almuerzo de 11:30 a 14:30, cena de 18:30 a 22:00, sin día de cierre semanal, un dato útil en un barrio donde muchos locales cierran los lunes. Esa constancia es en parte la razón de que esté siempre lleno: los fines de semana reciben un flujo constante de clientes desde el mediodía hasta las 22:00, sin apenas pausa entre medias.
 
 Si esperas conseguir mesa sin espera, apunta a un almuerzo entre semana justo a las 11:30, o a una cena entre semana que empiece a las 18:30, antes de que se llene la sala.
 
@@ -46,10 +46,10 @@ Si esperas conseguir mesa sin espera, apunta a un almuerzo entre semana justo a 
 
 Es una dirección muy conocida, no un secreto: atrae a una clientela fiel y variada, entre habituales y visitantes, y claramente se ha corrido la voz, así que no esperes entrar sin más en horas punta. Reserva con antelación, especialmente para la cena de viernes y sábado, ya que presentarse sin reserva puede suponer una larga espera en la puerta.
 
-Si no has reservado, tu mejor opción es llegar justo cuando abre el servicio, a las 11:30 o a las 18:30. Pide como lo hacen los habituales: evita cualquier cosa que parezca un menú de atajo y ve directo a la quenelle nantua o la andouillette, comparte un gratin dauphinois de acompañamiento, y tómate tu tiempo, ya que las comidas lionesas aquí se sirven por etapas, sin prisas.
+Si no has reservado, tu mejor opción es llegar justo cuando abre el servicio, a las 11:30 o a las 18:30. Pide como lo hacen los habituales: evita cualquier cosa que parezca un menú de atajo y ve directo a la quenelle nantua o la andouillette y tómate tu tiempo, ya que las comidas lionesas aquí se sirven por etapas, sin prisas.
 
 El pago se hace con tarjeta o efectivo, como es habitual en los restaurantes franceses; el servicio ya está incluido por ley en la restauración francesa, así que la propina es solo un pequeño redondeo opcional y no una expectativa. El código de vestimenta es informal: este es un lugar para comer bien, no para arreglarse.
 
 ## Qué ver cerca para complementar tu visita
 
-Vieux Lyon merece que te quedes un rato tras la comida. La Cathédrale Saint-Jean-Baptiste está a cinco minutos a pie, y cerca de allí empieza el funicular que sube a Fourvière, con su basílica y sus ruinas romanas que dominan la ciudad. Pasea por las traboules que serpentean entre la Rue du Bœuf y la Rue Saint-Jean de vuelta, y entenderás bien por qué este antiguo barrio de tejedores de seda merece esa hora extra antes o después de comer.
+Vieux Lyon merece que te quedes un rato tras la comida. La Cathédrale Saint-Jean-Baptiste está a cinco minutos a pie, y cerca de allí empieza el funicular que sube a Fourvière, con su basílica y sus ruinas romanas que dominan la ciudad, aunque el funicular está cerrado por obras del 12 de abril al 14 de junio de 2027. Pasea por las traboules que serpentean entre la Rue du Bœuf y la Rue Saint-Jean de vuelta, y entenderás bien por qué este antiguo barrio de tejedores de seda merece esa hora extra antes o después de comer.

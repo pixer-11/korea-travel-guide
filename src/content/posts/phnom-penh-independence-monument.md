@@ -46,31 +46,25 @@ place:
 tags:
   - phnom penh
   - hidden gem
-quickAnswer: >-
-  Independence Monument in Phnom Penh sits at the intersection of Norodom
-  Boulevard and Sihanouk Boulevard, right in the heart of the city's diplomatic
-  quarter. It's open 24 hours and free to view from outside, so the best time to
-  visit is dusk when the tower is lit red-orange and the surrounding roundabout
-  traffic calms slightly. Give it 15-20 minutes on foot, then continue to nearby
-  riverside spots for a fuller evening.
+quickAnswer: Independence Monument in Phnom Penh sits at the intersection of Norodom Boulevard and Sihanouk Boulevard, right in the heart of the city's diplomatic quarter. It's open 24 hours and free to view from outside, so the best time to visit is dusk when the tower is lit in red, blue and white and the surrounding roundabout traffic calms slightly. Give it 15-20 minutes on foot, then continue to nearby riverside spots for a fuller evening.
 faq:
   - q: Where exactly is Independence Monument located?
     a: It stands at the roundabout where Norodom Boulevard meets Sihanouk Boulevard in central Phnom Penh, a short walk south of the Royal Palace and Wat Botum Park.
   - q: Is there an entrance fee or set opening hours?
     a: No, it's a public monument on a traffic circle, open 24 hours with no ticket or entrance fee. You view it from outside rather than going in.
   - q: What's the best time to visit for photos?
-    a: Just after sunset, when floodlights turn the tower a deep orange-red. Midday visits are hot, noisy, and less photogenic.
+    a: Just after sunset, when floodlights turn the tower red, blue and white. Midday visits are hot, noisy, and less photogenic.
   - q: How much time should I plan for the visit?
     a: 15-20 minutes is enough to walk around and photograph it, or longer if you combine it with a stroll through adjacent Wat Botum Park.
   - q: How do I get there without a car?
     a: Tuk-tuks and ride-hailing apps like Grab or PassApp are the easiest options in Phnom Penh. Tell your driver "Vimean Ekareach," the Khmer name for the monument.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-31'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
-The Independence Monument isn't a museum you tour. It's a landmark you circle, photograph, and use as a compass point. Built in 1958, its lotus-bud silhouette rises 20 meters over a roundabout where Norodom and Sihanouk Boulevards cross, and it marks the moment Cambodia shook off French colonial rule.
+The Independence Monument isn't a museum you tour. It's a landmark you circle, photograph, and use as a compass point. Built in 1958, its lotus-bud silhouette rises 37 meters over a roundabout where Norodom and Sihanouk Boulevards cross, and it marks the moment Cambodia shook off French colonial rule.
 
 You don't walk inside it. What you do is approach on foot from one of the surrounding sidewalks, watch the sandstone-red tower catch the evening light, and feel the city's traffic swirl around this one still, symbolic point.
 
@@ -78,9 +72,8 @@ You don't walk inside it. What you do is approach on foot from one of the surrou
 
 Up close, the monument's tiers of naga heads and lotus motifs reveal themselves, details easy to miss from a passing tuk-tuk. The design borrows heavily from Angkor-era temple carving, reinterpreted in a modern, almost sculptural form.
 
-At night, floodlights turn the whole structure a deep orange-red, and it's genuinely one of the more photogenic sights in central Phnom Penh after dark. During the day, the effect is more architectural than dramatic, worth a quick look if you're already in the area, less so as a dedicated daytime trip.
+At night, floodlights wash the whole structure in red, blue and white, and it's genuinely one of the more photogenic sights in central Phnom Penh after dark. During the day, the effect is more architectural than dramatic, worth a quick look if you're already in the area, less so as a dedicated daytime trip.
 
-- Best angle: from the southwest corner near Wat Botum park
 - Best light: just after sunset, when floodlights kick in
 - Time needed: 15-20 minutes, longer if you linger in the park
 
@@ -112,4 +105,4 @@ Because this is one of the city's most visited landmarks, expect other visitors 
 
 ## Nearby to continue your walk
 
-From the monument, it's an easy extension to the Royal Palace and the riverside promenade to the north, or south toward the Naga World area if you want river views and restaurants. Most visitors fold this into a broader half-day loop through central Phnom Penh rather than making it a standalone destination.
+From the monument, it's an easy extension to the Royal Palace and the riverside promenade to the north, or east toward the NagaWorld area if you want river views and restaurants. Most visitors fold this into a broader half-day loop through central Phnom Penh rather than making it a standalone destination.

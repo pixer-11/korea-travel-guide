@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mount-bromo-mount-bromo
-srcHash: '536fac146ed0'
+srcHash: '75998b3e0872'
 title: 'Monte Bromo: guía de viaje (4.7★)'
 description: En el Parque Nacional de Bromo Tengger Semeru, en Java Oriental, se alza el monte Bromo, un volcán activo.
 quickAnswer: 'El monte Bromo es un volcán activo situado en el Parque Nacional de Bromo Tengger Semeru, en Java Oriental. La mayoría de los viajeros se aloja en Cemoro Lawang, una aldea asomada al borde de la caldera por el lado de Probolinggo. La excursión clásica empieza antes del alba: un todoterreno lleva al mirador de Penanjakan para ver amanecer y, después, se cruza el Mar de Arena. La escalera que sube al cráter está cerrada por ahora: desde la erupción del 5 de noviembre de 2026 nadie puede acercarse a menos de 1 km. Entre mayo y octubre, aproximadamente, la estación seca ofrece más posibilidades de cielo despejado. Antes de ir, consulte siempre el nivel de alerta vigente del volcán.'
@@ -76,4 +76,4 @@ Aunque esté en el ecuador, prepare la maleta como si fuera invierno. Antes del 
 
 Si se le olvida algo, los vendedores ambulantes de los miradores venden gorros y guantes.
 
-Los amaneceres más despejados se dan en la estación seca, más o menos de mayo a octubre, mientras que los meses de lluvias traen nubes y barro. No obstante, el Bromo es un volcán activo y las autoridades cierran a veces el cráter o delimitan una zona de exclusión a su alrededor. Antes de viajar, consulte el nivel de alerta vigente y los avisos del parque. Toda la caldera se cierra también durante el ritual tengger de Wulan Kapitu: el próximo cierre va de las 17:00 del 6 de enero de 2027 hasta el final del día siguiente.
+Los amaneceres más despejados se dan en la estación seca, más o menos de mayo a octubre, mientras que los meses de lluvias traen nubes y barro. No obstante, el Bromo es un volcán activo y las autoridades cierran a veces el cráter o delimitan una zona de exclusión a su alrededor. Antes de viajar, consulte el nivel de alerta vigente y los avisos del parque. Toda la caldera se cierra también durante el ritual tengger de Wulan Kapitu (en 2027, de las 17:00 del 6 de enero hasta el final del día siguiente).

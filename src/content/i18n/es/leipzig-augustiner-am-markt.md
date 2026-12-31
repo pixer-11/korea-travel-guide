@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: leipzig-augustiner-am-markt
-srcHash: '8597efc02396'
+srcHash: '98514440e7e3'
 title: 'Augustiner Am Markt: dónde comer en Leipzig (4.3★)'
 description: En plena plaza del Mercado de Leipzig, frente al Antiguo Ayuntamiento, el restaurante bávaro Augustiner Am Markt (Markt 5-6) sirve salchichas, tablas de fiambres, cerveza y bollería. Con una valoración de 4.3★ (5,318 reseñas), recogemos aquí la opinión de los visitantes, el horario y algunos consejos.
 quickAnswer: En plena plaza del Mercado de Leipzig, frente al Antiguo Ayuntamiento, se encuentra el Augustiner Am Markt (Markt 5-6). Este restaurante bávaro sirve salchichas, tablas de fiambres, cerveza y bollería. Abre todos los días de 10am a medianoche. Los días laborables, entre las 10am y las 12pm, es cuando hay más tranquilidad. Conviene evitar los fines de semana entre la 1pm y las 10pm, que es cuando más gente acude.
 faq:
   - q: ¿A qué hora hay menos gente en el Augustiner Am Markt?
-    a: Entre semana, la franja más tranquila va de las 10am a las 12pm. Procure no llegar en fin de semana entre la 1pm y las 10pm, porque es cuando más se llena. Si su visita cae en sábado o domingo, lo mejor es presentarse a las 10am, nada más abrir.
+    a: Entre semana, la franja más tranquila va de las 10am a las 12pm. Procure no llegar en fin de semana entre la 1pm y las 10pm, porque es cuando más se llena. Si su visita cae en sábado o domingo, lo mejor es presentarse a las 10am, nada más abrir, aunque la comida caliente empieza a las 12pm.
   - q: ¿Cuál es el horario?
     a: Abre todos los días, de lunes a domingo, de 10am a medianoche. No cierra ningún día de la semana.
   - q: ¿Cómo se llega en transporte público?
@@ -22,11 +22,11 @@ faq:
 
 Basta con mirar al otro lado de la plaza desde la puerta. La vista la ocupa por completo la larga fachada renacentista del Antiguo Ayuntamiento (Altes Rathaus), levantado en la década de 1550, con su torre del reloj desplazada del centro. El Augustiner Am Markt se encuentra en Markt 5-6, en la zona más concurrida del casco antiguo de Leipzig.
 
-El comedor no es la cueva de madera oscura que un nombre bávaro haría imaginar. Al contrario, es luminoso y está lleno de color. La carta se limita a lo que mejor hacen las cervecerías tradicionales: salchichas, tablas de fiambres, cerveza y bollería. Es uno de los restaurantes de la plaza con más reseñas, y sus precios son moderados.
+El comedor no es la cueva de madera oscura que un nombre bávaro haría imaginar. Al contrario, es luminoso y está lleno de color. La carta se ciñe a lo que mejor hacen las cervecerías tradicionales, desde salchichas y tablas de fiambres hasta especialidades sajonas y clásicos de cervecería, además de cerveza y bollería. Es uno de los restaurantes de la plaza con más reseñas, y sus precios son moderados.
 
 ## Qué pedir
 
-La cocina trabaja con una carta breve. Aquí no hay largos menús de degustación, sino platos para compartir con una cerveza delante. Estos son los pilares sobre los que organizar la comida:
+La cocina prepara comida de taberna bávara, especialidades sajonas y clásicos de cervecería. Aquí no hay largos menús de degustación, sino platos para compartir con una cerveza delante. Estos son los pilares sobre los que organizar la comida:
 
 - **Salchichas.** Son la base de la carta y la opción más segura si no sabe qué elegir.
 - **Una tabla de fiambres.** En Baviera se llama *Brotzeit*: un surtido de platos fríos para picar sin prisa entre ronda y ronda.
@@ -37,7 +37,7 @@ Para dos personas funciona bien una tabla acompañada de una ronda de salchichas
 
 ## Cuándo reservar mesa
 
-Abre todos los días a las 10am y cierra a medianoche, sin excepción. Con un horario tan amplio, resulta fácil encontrar un momento tranquilo.
+Abre todos los días a las 10am y cierra a medianoche, sin excepción. Con un horario tan amplio, resulta fácil encontrar un momento tranquilo, y la comida caliente se sirve desde las 12pm.
 
 Entre semana, la franja con menos gente va de las 10am a las 12pm. Es la hora perfecta para tomar un café con un dulce mientras se contempla la plaza sin obstáculos. Procure no llegar en fin de semana entre la 1pm y las 10pm: es cuando el local está más lleno y cuesta más conseguir mesa. Si solo puede ir en sábado, preséntese a las 10am, a la hora de apertura, y se adelantará a la avalancha del mediodía.
 

@@ -54,7 +54,7 @@ faq:
     a: The Tian Tan Buddha and Po Lin Monastery are both within walking distance. The Lantau Peak trail starts nearby.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2027-01-01'
 ---
 
 ## Where the cable car sets you down
@@ -71,7 +71,7 @@ From Tung Chung, the two main ways up are by cable car and bus. From Mui Wo, bus
 - **Crystal cabins:** These have glass floors, so you look straight down onto the hiking trails below.
 - **New Lantao Bus route 23:** It leaves from the Tung Chung Town Centre bus terminus and climbs the winding mountain road. It's slower, but it keeps running when the cable car is shut.
 
-The cable car will close for maintenance from 12 to 15 January 2027, but the village will remain open. Check the Ngong Ping 360 website before travelling for other maintenance dates and weather-related suspensions.
+The cable car closes for scheduled maintenance (12 to 15 January in 2027), but the village stays open. Check the Ngong Ping 360 website before travelling for other maintenance dates and weather-related suspensions.
 
 ## What's around the village
 

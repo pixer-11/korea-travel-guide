@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lantau-island-scenic-hill-pavilion
-srcHash: '61a582842329'
+srcHash: '6eb8e205fd8c'
 title: 'Pabellón de Scenic Hill: guía de viaje de la isla de Lantau'
 description: En la cima de Scenic Hill, en Chek Lap Kok, la isla del aeropuerto frente a Lantau, se alza el pabellón de Scenic Hill (Scenic Hill Pavilion).
 quickAnswer: En la cima de Scenic Hill, en Chek Lap Kok, la isla del aeropuerto frente a Lantau, se alza el pabellón de Scenic Hill (Scenic Hill Pavilion). Tras una breve subida se llega a un mirador con vistas sobre las pistas del Aeropuerto Internacional de Hong Kong, sobre Tung Chung y sobre las montañas de Lantau. El mirador está abierto las 24 horas. Los fines de semana suele haber menos gente de 7:00 a 8:00. Procure evitar las horas punta, de 9:00 a 14:00 y de 17:00 a 18:00.
@@ -78,7 +78,7 @@ Entre la primavera y el otoño, lleve protección solar y repelente de insectos.
 
 ## Cómo combinarlo con el resto de Lantau
 
-Scenic Hill encaja sin dificultad en una jornada más larga por Lantau. Suba temprano, vuelva a Tung Chung y tome el Ngong Ping 360 hasta el Buda Tian Tan y el monasterio Po Lin. Viajará en el mismo teleférico que contempló desde el pabellón. Empieza a funcionar a las 10:00 entre semana y a las 9:00 los fines de semana y festivos. Del 12 al 15 de enero de 2027 cierra por mantenimiento; esos días, tome el autobús 23.
+Scenic Hill encaja sin dificultad en una jornada más larga por Lantau. Suba temprano, vuelva a Tung Chung y tome el Ngong Ping 360 hasta el Buda Tian Tan y el monasterio Po Lin. Viajará en el mismo teleférico que contempló desde el pabellón. Empieza a funcionar a las 10:00 entre semana y a las 9:00 los fines de semana y festivos. Cierra por mantenimiento programado (en 2027, del 12 al 15 de enero); esos días, tome el autobús 23.
 
 También es una buena opción durante una escala o para pasar unas horas antes de un vuelo nocturno desde el Aeropuerto Internacional de Hong Kong. Deje el equipaje en la consigna de la terminal, suba a la colina y baje a tiempo para facturar.
 

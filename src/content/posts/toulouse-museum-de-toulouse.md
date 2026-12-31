@@ -1,6 +1,6 @@
 ---
 title: 'Muséum de Toulouse: Travel Guide (4.5★)'
-description: The Muséum de Toulouse is a full morning or afternoon out — a 19th-century natural history museum with a taxidermy-filled main hall, dinosaur bones, and a botanical garden (Jardin des Plantes) right next door. 4.5★ (5,165 reviews). What visitors say, hours, and tips.
+description: The Muséum de Toulouse is a full morning or afternoon out — a 19th-century natural history museum with a long glass wall of skeletons, dinosaur bones, and the Jardin des Plantes park right next door. 4.5★ (5,165 reviews). What visitors say, hours, and tips.
 country: France
 region: Toulouse
 category: attraction
@@ -53,54 +53,41 @@ place:
 tags:
   - toulouse
   - top attraction
-quickAnswer: >-
-  The Muséum de Toulouse is a full morning or afternoon out — a 19th-century
-  natural history museum with a taxidermy-filled main hall, dinosaur bones, and
-  a botanical garden (Jardin des Plantes) right next door. It's open Tuesday to
-  Sunday, 10am–6pm, closed Monday. Weekends run busy all day, so arrive right at
-  opening if you want the galleries to yourself.
+quickAnswer: The Muséum de Toulouse is a full morning or afternoon out — a 19th-century natural history museum with a long glass wall of skeletons, dinosaur bones, and the Jardin des Plantes park right next door. It's open Tuesday to Sunday, 10am–6pm, closed Monday. Weekends run busy all day, so arrive right at opening if you want the galleries to yourself.
 faq:
   - q: How much time should I budget for the Muséum de Toulouse?
-    a: >-
-      Plan on at least two hours for the permanent galleries; families with kids
-      or anyone adding a temporary exhibition should allow closer to three.
+    a: Plan on at least two hours for the permanent galleries; families with kids or anyone adding a temporary exhibition should allow closer to three.
   - q: What are the opening hours?
-    a: 'Tuesday through Sunday, 10am to 6pm. It''s closed all day Monday.'
+    a: Tuesday through Sunday, 10am to 6pm. It's closed all day Monday, every year from 1 to 14 September, and on 1 January, 1 May and 25 December.
   - q: What's the closest metro station?
-    a: >-
-      Palais de Justice on Line B, roughly a 10-minute walk along the Allées
-      Jules Guesde.
+    a: Palais de Justice on Line B, roughly a 10-minute walk along the Allées Jules Guesde.
   - q: When is it least crowded?
-    a: >-
-      Weekends stay busy the entire 10am–6pm window with no quiet lull. A
-      weekday morning right at opening is your best bet for smaller crowds.
-  - q: Is the botanical garden included with the museum ticket?
-    a: >-
-      No, the Jardin des Plantes behind the museum is a public park and free to
-      enter on its own, separate from the museum's paid galleries.
+    a: Weekends stay busy the entire 10am–6pm window with no quiet lull. A weekday morning right at opening is your best bet for smaller crowds.
+  - q: Is the Jardin des Plantes included with the museum ticket?
+    a: No, the Jardin des Plantes behind the museum is a public park and free to enter on its own, separate from the museum's paid galleries. The museum's own botanical garden, the Jardin botanique Henri Gaussen, is inside the museum grounds.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-21'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
 
-Toulouse's Muséum sits inside a former Jesuit college, and the building itself is half the draw. Wooden galleries stacked with glass cases climb around a central atrium, the kind of layout that makes you crane your neck upward before you've even read a single label.
+Toulouse's Muséum sits inside a former convent of the Discalced Carmelites, and the building itself is half the draw. The cloister of the brick building is now a large atrium that serves as the entrance hall, and a curved glass wing added in 2008 runs along the garden side.
 
-It's one of France's oldest natural history museums, and it shows in the best way. Cabinets of minerals, birds, and skeletons feel curated by generations rather than assembled for Instagram, though the newer dinosaur and biodiversity halls are genuinely modern and interactive.
+It's one of France's oldest natural history museums, opened in 1865. Its architecture and displays were completely redesigned in 2008, so long-held collections of minerals, birds, and skeletons now sit in a modern, interactive setting.
 
 ## What you'll see inside
 
 The permanent collection is enormous, so it helps to know what to prioritize:
 
-- The "Grande Galerie de l'Évolution"-style taxidermy hall, wall after wall of mounted animals under original wood-and-glass cases
+- The curved glass wing, where the skeletons can be seen from inside and from outside
 - A well-regarded dinosaur and paleontology section, popular with kids but detailed enough for adults
 - Rotating temporary exhibitions, often tied to ecology, space, or regional natural history
 - A dedicated children's discovery zone with hands-on, tactile displays
 
 Budget at least two hours if you want to see the whole building without rushing. Families with young kids often stretch that to three.
 
-## The botanical garden next door
+## The park next door
 
 Behind the museum, the Jardin des Plantes spreads out as a genuine city park, not just a museum annex. It's free to wander even if you skip the museum itself.
 
@@ -114,7 +101,7 @@ By metro, the closest station is Palais de Justice on Line B, about a 10-minute 
 
 ## When to go
 
-The museum is open Tuesday through Sunday, 10am to 6pm, and closed all day Monday. Plan around that if you're building a tight itinerary. Weekends stay busy from opening to close, so there's no real quiet window to aim for on a Saturday or Sunday.
+The museum is open Tuesday through Sunday, 10am to 6pm, and closed all day Monday. It also closes from 1 to 14 September every year, on 1 January, 1 May and 25 December, and at 4pm on 24 and 31 December. Plan around that if you're building a tight itinerary. Weekends stay busy from opening to close, so there's no real quiet window to aim for on a Saturday or Sunday.
 
 If your schedule allows a weekday, mornings right after the 10am opening tend to be calmer than afternoons, especially once school groups and family outings pick up later in the day. Rainy days in Toulouse also push more visitors indoors here, so a sunny weekday can work in your favor.
 
@@ -126,7 +113,7 @@ This museum draws a genuinely large crowd year-round, so don't expect a hidden-g
 - Buy tickets at the counter or check the museum's official site in advance for any timed-entry or online booking options, since policies shift seasonally
 - Payment is standard card or cash at the desk; no special local payment quirks here
 - Combine the visit with the free Jardin des Plantes rather than treating them as separate trips
-- The common mistake: rushing the ground-floor taxidermy hall to get to the dinosaurs. Slow down there. It's the most distinctive part of the collection
+- The common mistake: rushing past the long wall of skeletons to get to the dinosaurs. Slow down there. It's one of the most distinctive parts of the museum
 - Labels are primarily in French; if you don't read French, a translation app on your phone helps with the denser exhibit text
 
-Wear comfortable shoes for the wooden gallery floors, and check current opening hours on the museum's website before you go, since seasonal adjustments and occasional exhibition closures do happen.
+Wear comfortable shoes, and check current opening hours on the museum's website before you go, since seasonal adjustments and occasional exhibition closures do happen.

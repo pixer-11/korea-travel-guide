@@ -66,12 +66,12 @@ faq:
   - q: How long should I spend there?
     a: Plan for 45 minutes to an hour, including a guided walkthrough of the main rooms, courtyard, and small document gallery.
   - q: How do I get there?
-    a: It's in Kesawan on Jalan Jend. Ahmad Yani No.105, an easy walk from Merdeka Walk and the old Medan train station. Most visitors arrive by Grab, Gojek, or taxi, since street parking is limited.
+    a: It's in Kesawan on Jalan Jend. Ahmad Yani No.105, an easy walk from Lapangan Merdeka (the main square) and the old Medan train station. Most visitors arrive by Grab, Gojek, or taxi, since street parking is limited.
   - q: Is it worth doing with other nearby sights?
-    a: Yes, pair it with a stroll past Kesawan's colonial shophouses and the old Medan train station, then finish at Merdeka Walk for food or coffee.
+    a: Yes, pair it with a stroll past Kesawan's colonial shophouses and the old Medan train station, then finish at Tip Top, an old restaurant on the same street, for food or coffee.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-16'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -95,7 +95,7 @@ Notice the mix of dragon motifs and European stained glass in the same doorway, 
 
 ## Getting there
 
-The mansion sits in Kesawan, Medan's old colonial trading quarter, on Jalan Jend. Ahmad Yani No.105. It's an easy walk from Merdeka Walk and the old Medan train station, both just a few minutes away on foot.
+The mansion sits in Kesawan, Medan's old colonial trading quarter, on Jalan Jend. Ahmad Yani No.105. It's an easy walk from Lapangan Merdeka, the city's main square, and the old Medan train station, both just a few minutes away on foot.
 
 Most visitors arrive by ride-hailing app (Grab or Gojek), taxi, or on foot if staying downtown. Parking is limited right on the street, so factor in a short walk if you drive.
 
@@ -117,7 +117,7 @@ This is a well-known stop on Medan's heritage trail, not a hidden find, so plan 
 - **Dress:** Wear something you can slip shoes off in if asked near the altar room, and keep voices low there. It's still an active family shrine.
 - **Etiquette:** Photography is generally fine in public rooms, but ask before photographing the altar or any staff/guides directly.
 - **Common mistake:** Rushing through in 15 minutes. The value here is in the stories your guide tells, not just the architecture, so slow down and ask questions.
-- **Pair it with:** A walk down Jalan Ahmad Yani to see Kesawan's other colonial-era shophouses, or a stop at nearby Merdeka Walk for food afterward.
+- **Pair it with:** A walk down Jalan Ahmad Yani to see Kesawan's other colonial-era shophouses, or a stop at the old Tip Top restaurant on the same street for food afterward.
 
 Since hours and ticket details can shift, it's worth a quick check before you go, especially around local holidays when many Medan attractions adjust their schedules.
 
@@ -125,4 +125,4 @@ Since hours and ticket details can shift, it's worth a quick check before you go
 
 Kesawan rewards a slow stroll once you're done inside. The old Medan train station and London Sumatra building are both within easy walking distance, giving you a fuller picture of the city's colonial-era commercial district.
 
-Merdeka Walk, a few minutes away, is a reliable spot for a coffee or meal to unwind after the tour, especially in the early afternoon once you've beaten the mansion's busier hours.
+Tip Top Restaurant, on the same street since 1934, is a good spot for a coffee or meal to unwind after the tour, especially in the early afternoon once you've beaten the mansion's busier hours. Merdeka Walk, the food street that older guidebooks mention, closed in 2022.

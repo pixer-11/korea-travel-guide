@@ -1,6 +1,6 @@
 ---
 title: 'Musée d''Aquitaine: Bordeaux Travel Guide (4.5★)'
-description: Musée d'Aquitaine sits on Cours Pasteur in Bordeaux, on the university side of the city centre near the botanical garden. 4.5★ (4,946 reviews). What visitors say, hours, and tips.
+description: Musée d'Aquitaine sits on Cours Pasteur in Bordeaux, on the university side of the city centre. 4.5★ (4,946 reviews). What visitors say, hours, and tips.
 country: France
 region: Bordeaux
 category: attraction
@@ -55,18 +55,12 @@ place:
 tags:
   - bordeaux
   - museum
-quickAnswer: >-
-  Musée d'Aquitaine sits on Cours Pasteur in Bordeaux, on the university side of
-  the city centre near the botanical garden. It's closed Mondays, open 11am–6pm
-  the rest of the week, and busiest on weekends between 1pm and 6pm, so a
-  weekday morning entry is your best bet. Budget two hours to cover 25,000 years
-  of regional history, from prehistoric tools to the transatlantic slave trade
-  and 18th-century Bordeaux wine wealth.
+quickAnswer: Musée d'Aquitaine sits on Cours Pasteur in Bordeaux, on the university side of the city centre. It's open 11am–6pm from Tuesday to Sunday, closed on most public holidays, and busiest on weekends between 1pm and 6pm, so a weekday morning entry is your best bet. Budget two hours to cover 400,000 years of regional history, from prehistoric tools to the transatlantic slave trade and 18th-century Bordeaux wine wealth.
 faq:
   - q: How do I get to Musée d'Aquitaine?
     a: It's at 20 Cours Pasteur in central Bordeaux, right by the Musée d'Aquitaine stop on tram line B.
   - q: What are the opening hours?
-    a: Tuesday to Sunday, 11am to 6pm. Closed all day Monday.
+    a: Tuesday to Sunday, 11am to 6pm. Closed all day Monday and on public holidays, except July 14 and August 15.
   - q: When is it least crowded?
     a: Weekday mornings shortly after the 11am opening. Weekends get busy from 1pm to 6pm, so arrive at opening if visiting Saturday or Sunday.
   - q: How long should I plan for a visit?
@@ -75,7 +69,7 @@ faq:
     a: It works well for older kids and teens interested in history; the slavery and colonial galleries include frank content worth discussing beforehand with younger visitors.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-01'
 ---
 
 ## What's actually inside
@@ -90,10 +84,10 @@ A separate ethnography wing holds artifacts from Africa, Oceania and the America
 
 The museum sits at 20 Cours Pasteur, right by the Musée d'Aquitaine stop on tram line B and under ten minutes' walk from Place de la Victoire. It's inside a former university building, so the entrance is grander than a typical museum front door: expect a stone courtyard before you reach the ticket desk.
 
-- Closed Monday
+- Closed Monday and most public holidays
 - Open Tuesday to Sunday, 11am to 6pm
 - Busiest on weekends between 1pm and 6pm
-- Permanent collection has historically been free in French municipal museums of this type; confirm current pricing for temporary exhibitions before you go
+- The museum charges admission, and entry is free on the first Sunday of the month
 
 ## Timing your visit
 

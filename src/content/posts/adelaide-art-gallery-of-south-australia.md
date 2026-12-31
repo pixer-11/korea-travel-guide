@@ -58,7 +58,7 @@ faq:
   - q: When is the quietest time to visit the Art Gallery of South Australia?
     a: BestTime's forecast shows the quietest periods are 10am–11am and 4pm–5pm on both weekdays and weekends. Avoid weekends between 12pm and 3pm, when it's usually busiest.
   - q: How do I get to the Art Gallery of South Australia?
-    a: It's at 490 North Terrace, about a ten-minute walk north of Rundle Mall. The free city tram runs along North Terrace, and Adelaide Railway Station is roughly 15 minutes' walk west.
+    a: It's at 490 North Terrace, about a ten-minute walk north of Rundle Mall. The free city tram runs along North Terrace, and Adelaide Railway Station is about five minutes' walk west.
   - q: How long should I spend there?
     a: Allow two to three hours to see the Australian and Aboriginal collections properly. Allow more if there's a special exhibition or Tarnanthi is on.
   - q: What are the opening hours?
@@ -67,6 +67,7 @@ faq:
     a: The South Australian Museum is next door. The State Library of South Australia is a short walk west, and the Adelaide Botanic Garden is at the eastern end of North Terrace.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 ## A Colonnade on the Boulevard
 
@@ -101,7 +102,7 @@ The gallery is in the city centre, so you can easily walk there from most CBD ho
 
 - **On foot from Rundle Mall:** walk north up Pulteney Street or along the arcades to North Terrace, about ten minutes.
 - **By tram:** the North Terrace tram line runs along the boulevard in front of the gallery, and city tram travel is free.
-- **By train:** Adelaide Railway Station is at the western end of North Terrace. From there it's a flat walk of roughly 15 minutes east past Parliament House and the State Library.
+- **By train:** Adelaide Railway Station is at the western end of North Terrace. From there it's a flat walk of about five minutes east past Parliament House and the State Library.
 - **By bus:** the free City Connector loop serves North Terrace.
 
 Driving is the least convenient option. Street parking nearby is tight and metered, and city car parks are the realistic choice.

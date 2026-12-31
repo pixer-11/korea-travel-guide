@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: banff-banff-gondola
-srcHash: '3a182294167d'
+srcHash: '60d76e890d1d'
 title: 'Teleférico de Banff (Banff Gondola): guía de viaje (4.7★)'
 description: Desde el 100 Mountain Avenue, a poca distancia al sur del centro de Banff, el teleférico de Banff sube en unos ocho minutos hasta la cresta de la montaña Sulphur, donde le esperan una pasarela, restaurantes y un museo interpretativo. Con 4.7★ (17,404 reseñas), aquí encontrará la opinión de los visitantes, el horario y consejos prácticos.
 quickAnswer: Desde el 100 Mountain Avenue, a poca distancia al sur del centro de Banff, el teleférico de Banff (Banff Gondola) sube en unos ocho minutos hasta la cresta de la montaña Sulphur. Arriba hay una pasarela, restaurantes y un museo interpretativo. Conviene reservar con antelación por internet las entradas con franja horaria. Abre a las 10am en invierno y a las 8am en pleno verano, funciona hasta la noche y cierra casi dos semanas en enero por mantenimiento, así que consulte la web oficial para la fecha de su visita.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo hay que dedicar a la visita?
     a: Cada trayecto dura unos ocho minutos. La mayoría de los visitantes pasa en total entre dos y tres horas, contando el paseo de aproximadamente 1 km por la pasarela hasta el pico Sanson (Sanson's Peak), la visita al museo y una parada para comer.
   - q: ¿Cuál es el horario?
-    a: Cambia con la temporada. De mediados de octubre a finales de abril abre a las 10am y suele cerrar a las 9pm, algo más tarde los viernes y sábados y en las fiestas de Navidad. De mayo a mediados de octubre funciona de 9am a 10pm, y del 19 de junio al 6 de septiembre de 2027 abre a las 8am. La última subida sale al menos 90 minutos antes del cierre. Cierra por mantenimiento anual del 4 al 15 de enero de 2027 y puede detenerse si hay vientos fuertes.
+    a: Cambia con la temporada. De mediados de octubre a finales de abril abre a las 10am y suele cerrar a las 9pm, algo más tarde los viernes y sábados y en las fiestas de Navidad. De mayo a mediados de octubre funciona de 9am a 10pm, y del 19 de junio al 6 de septiembre de 2027 abre a las 8am. La última subida sale al menos 90 minutos antes del cierre. Cierra una vez al año por mantenimiento (del 4 al 15 de enero en 2027) y puede detenerse si hay vientos fuertes.
   - q: ¿Qué ropa conviene llevar para la cima?
     a: Lleve una prenda de abrigo y una chaqueta cortavientos. La cima está a unos 2,281 metros y hace mucho más frío que en el pueblo; fuera de pleno verano, la pasarela puede tener hielo o nieve.
 ---

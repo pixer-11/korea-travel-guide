@@ -67,7 +67,7 @@ faq:
 aiGenerated: true
 draft: false
 galleryAddedOn: '2026-11-28'
-updatedDate: '2026-12-24'
+updatedDate: '2027-01-01'
 ---
 
 ## A hill the airport left standing
@@ -130,7 +130,7 @@ Bring sun protection and insect repellent from spring to autumn. Hong Kong's hum
 
 ## Pairing it with the rest of Lantau
 
-Scenic Hill fits easily into a longer Lantau day. Go up early, then head back to Tung Chung and take Ngong Ping 360 to the Tian Tan Buddha and Po Lin Monastery. You'll be riding the same cable car you watched from the pavilion. It starts at 10am on weekdays and 9am at weekends and on public holidays. From 12 to 15 January 2027 it closes for maintenance, so take bus 23 on those days.
+Scenic Hill fits easily into a longer Lantau day. Go up early, then head back to Tung Chung and take Ngong Ping 360 to the Tian Tan Buddha and Po Lin Monastery. You'll be riding the same cable car you watched from the pavilion. It starts at 10am on weekdays and 9am at weekends and on public holidays. It closes for scheduled maintenance (12 to 15 January in 2027), so take bus 23 on those days.
 
 It also works on a layover, or as somewhere to spend a few hours before an evening flight from Hong Kong International Airport. Leave your bags at the terminal's left-luggage service, climb the hill, and come back down in time to check in.
 

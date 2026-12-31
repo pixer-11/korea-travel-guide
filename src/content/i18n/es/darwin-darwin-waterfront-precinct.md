@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: darwin-darwin-waterfront-precinct
-srcHash: '9ad654838092'
+srcHash: '2a844aee8f7f'
 title: 'Darwin Waterfront Precinct: guía de viaje (4.6★)'
-description: A pocos minutos cuesta abajo del Smith Street Mall, en Kitchener Drive (Darwin City), el Darwin Waterfront Precinct reúne una laguna de baño protegida con redes, una laguna de olas de pago y una hilera de restaurantes y bares frente al puerto. Con 4.6★ (4,501 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos.
-quickAnswer: A pocos minutos cuesta abajo del Smith Street Mall, en Kitchener Drive (Darwin City), el Darwin Waterfront Precinct reúne una laguna de baño protegida con redes, una laguna de olas de pago y una hilera de restaurantes y bares frente al puerto. Los fines de semana, entre las 11am y las 11pm, es cuando más gente acude, así que conviene evitar esa franja. Para bañarse con más tranquilidad y conseguir mesa sin esperar, lo mejor es ir entre semana o durante la estación seca, más fresca, de mayo a octubre.
+description: A pocos minutos cuesta abajo del Smith Street Mall, en Kitchener Drive (Darwin City), el Darwin Waterfront Precinct reúne una laguna de baño resguardada tras un dique, una laguna de olas de pago y una hilera de restaurantes y bares frente al puerto. Con 4.6★ (4,501 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos.
+quickAnswer: A pocos minutos cuesta abajo del Smith Street Mall, en Kitchener Drive (Darwin City), el Darwin Waterfront Precinct reúne una laguna de baño resguardada tras un dique, una laguna de olas de pago y una hilera de restaurantes y bares frente al puerto. Los fines de semana, entre las 11am y las 11pm, es cuando más gente acude, así que conviene evitar esa franja. Para bañarse con más tranquilidad y conseguir mesa sin esperar, lo mejor es ir entre semana o durante la estación seca, más fresca, de mayo a octubre.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Darwin Waterfront Precinct?
     a: 'La previsión no marca ninguna franja tranquila, solo las de mayor afluencia: entre semana de 6pm a 8pm y los fines de semana de 11am a 11pm. Para evitarlas, vaya entre semana antes de las 6pm o, si tiene que ir en fin de semana, llegue antes de las 11am.'
   - q: ¿Es seguro bañarse en el Darwin Waterfront?
-    a: Sí. La laguna recreativa (Recreation Lagoon) es una zona de playa separada del puerto por redes, y la laguna de olas (Wave Lagoon) es una piscina vigilada. En ambas estará a salvo de las cubomedusas y los cocodrilos que habitan en mar abierto.
+    a: Sí. La laguna recreativa (Recreation Lagoon) es una zona de playa separada del puerto por un dique, y la laguna de olas (Wave Lagoon) es una piscina vigilada. La laguna de olas está libre de medusas y cocodrilos, mientras que la laguna recreativa está a salvo de los cocodrilos, y en ella se vigila la presencia de medusas.
   - q: ¿Cómo se llega desde el centro de la ciudad?
     a: Desde Smith Street se puede ir a pie y bajar hasta el paseo marítimo en ascensor y por el Sky Bridge. Desde el Smith Street Mall se tarda unos diez minutos. También es posible ir en coche y aparcar en Kitchener Drive.
   - q: ¿La laguna de olas es gratuita?
@@ -18,11 +18,11 @@ faq:
     a: El Stokes Hill Wharf, el Royal Flying Doctor Service Tourist Facility y los WWII Oil Storage Tunnels se encuentran a poca distancia a pie, siguiendo el paseo marítimo y Kitchener Drive.
 ---
 
-## Un baño sin medusas
+## Dónde bañarse
 
 En el puerto de Darwin no se puede uno dar un chapuzón sin más. Las cubomedusas y los cocodrilos de agua salada hacen del mar abierto una pésima idea, y precisamente por eso el Waterfront está tan concurrido. El recinto ofrece dos zonas de baño seguras, una junto a la otra.
 
-- **Recreation Lagoon (laguna recreativa):** playa de arena con una zona de baño cerrada y separada del puerto mediante redes. Su acceso es público y la bordean césped y zonas de sombra.
+- **Recreation Lagoon (laguna recreativa):** playa de arena con una zona de baño, separada del puerto por un dique. Su acceso es público y la bordean césped y zonas de sombra.
 - **Wave Lagoon (laguna de olas):** piscina independiente en la que las olas se generan de forma mecánica. Es de pago y cuenta con vigilancia. Los horarios de las sesiones y los precios de entrada figuran en la puerta y en la web oficial del Waterfront.
 
 Las familias ocupan temprano el césped que rodea la laguna recreativa. No olvide el sombrero: el sol tropical se refleja con fuerza en el agua y en el pavimento claro.
@@ -50,4 +50,4 @@ Los fines de semana, la mayor afluencia se concentra entre las 11am y las 11pm, 
 - **La estación húmeda (noviembre–abril)** es calurosa y bochornosa, con tormentas por la tarde. Cuando hay rayos, las zonas de baño pueden cerrarse, así que conviene estar atento a los carteles de la laguna.
 - **Pagos:** en todos los locales del recinto se acepta habitualmente tarjeta y pago sin contacto. En Australia la propina es opcional y nadie cuenta con ella.
 
-Los socorristas vigilan las zonas de baño; siga sus banderas e indicaciones. Aun así, bañarse en el Waterfront significa hacerlo sin medusas, algo poco común en las aguas saladas del Top End.
+Los socorristas vigilan las zonas de baño; siga sus banderas e indicaciones. Para bañarse sin medusas, elija la laguna de olas.

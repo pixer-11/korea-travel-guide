@@ -67,39 +67,24 @@ quickAnswer: >-
   and 6pm.
 faq:
   - q: When is the quietest time to visit Museum Kunstpalast?
-    a: >-
-      On weekdays, 6pm–7pm is the quietest window. The museum only stays open
-      past 6pm on Thursdays (until 9pm), so a Thursday evening visit is the way
-      to use it. Avoid weekends between 12pm and 6pm, which is the busiest
-      stretch.
+    a: On weekdays, 6pm–7pm is the quietest window. The museum only stays open past 6pm on Thursdays (until 9pm), so a Thursday evening visit is the way to use it. Avoid weekends between 12pm and 6pm, which is the busiest stretch.
   - q: What days is Museum Kunstpalast open?
-    a: >-
-      It's open Tuesday to Sunday from 11am to 6pm, with a late opening on
-      Thursdays until 9pm. It is closed on Mondays.
+    a: It's open Tuesday to Sunday from 11am to 6pm, with a late opening on Thursdays until 9pm. It is closed on Mondays.
   - q: How do I get to Museum Kunstpalast by public transport?
-    a: >-
-      Take U-Bahn line U78 or U79 to Tonhalle/Ehrenhof, which leaves you right
-      by the museum's brick courtyard. From the Altstadt, it's also an easy
-      15–20 minute walk north along the Rhine promenade.
+    a: Take U-Bahn line U75, U76 or U77 to Tonhalle/Ehrenhof, which leaves you right by the museum's brick courtyard. From the Altstadt, it's also an easy 15–20 minute walk north along the Rhine promenade.
   - q: How long should I spend at Museum Kunstpalast?
-    a: >-
-      Allow two to three hours for the permanent collection: Rubens, the
-      Düsseldorf School of Painting, the ZERO artists and the glass collection.
-      Add about an hour if you're also seeing a temporary exhibition.
+    a: 'Allow two to three hours for the permanent collection: Rubens, the Düsseldorf School of Painting, the ZERO artists and the glass collection. Add about an hour if you''re also seeing a temporary exhibition.'
   - q: What is there to see near Museum Kunstpalast?
-    a: >-
-      The NRW-Forum shares the Ehrenhof complex and the domed Tonhalle stands
-      next door. The Hofgarten park borders the museum, and the Rhine promenade
-      leads south to the Altstadt and K20 at Grabbeplatz.
+    a: The NRW-Forum shares the Ehrenhof complex and the domed Tonhalle stands next door. The Hofgarten park borders the museum, and the Rhine promenade leads south to the Altstadt and K20 at Grabbeplatz.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-04'
+updatedDate: '2027-01-01'
 ---
 ## Brick, river and a courtyard built for a fair
 
 The Ehrenhof sets the scene before you get to any painting. Its buildings are red-brown brick, arranged around a long courtyard that opens toward the Rhine. They were designed by Wilhelm Kreis for the 1926 GeSoLei exhibition, a huge fair on health, social welfare and physical exercise.
 
-That exhibition architecture is now Düsseldorf's main art museum. The domed building at the courtyard's north end is the Tonhalle, a former planetarium that is now a concert hall. The NRW-Forum shares the same complex. On a clear afternoon, the courtyard works as a forecourt to the river promenade.
+That exhibition architecture is now Düsseldorf's main art museum. The domed building at the courtyard's south end is the Tonhalle, a former planetarium that is now a concert hall. The NRW-Forum shares the same complex. On a clear afternoon, the courtyard works as a forecourt to the river promenade.
 
 ## What's actually on the walls
 
@@ -124,7 +109,7 @@ Weekends are the opposite. Between 12pm and 6pm on Saturday and Sunday is the bu
 
 ## Getting to the Ehrenhof
 
-The nearest U-Bahn stop is **Tonhalle/Ehrenhof**, served by lines U78 and U79. These lines run from Düsseldorf Hauptbahnhof and through Heinrich-Heine-Allee, so a ride from the main station is short and direct. Once you're above ground, the brick courtyard is right there.
+The nearest U-Bahn stop is **Tonhalle/Ehrenhof**, served by lines including U75, U76 and U77. The neighbouring station is Heinrich-Heine-Allee, so the ride from the city centre is short. Once you're above ground, the brick courtyard is right there.
 
 On foot from the Altstadt, follow the Rhine promenade north. It's a flat walk of roughly 15–20 minutes along the river. Alternatively, cut through the Hofgarten, the city's old court garden, which borders the museum to the east.
 

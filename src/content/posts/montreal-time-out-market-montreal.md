@@ -78,14 +78,14 @@ faq:
   - q: How do I get to Time Out Market Montréal?
     a: Take the Green Line to McGill metro station. Indoor passages connect it to Centre Eaton at 705 Rue Sainte-Catherine Ouest, and the market is inside the mall.
   - q: Is it open late or on Sundays?
-    a: It opens at 11:30am every day. It closes at 9pm Monday and Tuesday, 10pm Wednesday to Saturday, and 6pm on Sunday.
+    a: It opens at 11:30am, but not on December 25, January 1, Easter Sunday, June 24, July 1 or Labour Day. It closes at 9pm Monday and Tuesday, 10pm Wednesday to Saturday, and 6pm on Sunday.
   - q: Do I need a reservation?
     a: No. It's a food hall with shared seating, so you order at each counter and sit wherever there's room. Getting there early or on a weekday afternoon is the way to avoid waiting.
   - q: What else is nearby?
     a: Christ Church Cathedral is right next to Centre Eaton. Place Ville Marie, the McGill campus, the McCord Stewart Museum and the Quartier des Spectacles are all within walking distance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-12'
+updatedDate: '2027-01-01'
 galleryAddedOn: '2026-11-14'
 ---
 
@@ -108,7 +108,7 @@ If you'd like to make a half day of it, these are all close by:
 
 ## Timing your table
 
-The market opens every day at 11:30am. Monday and Tuesday it closes at 9pm. Wednesday through Saturday it stays open until 10pm. Sunday is the short day, with doors shutting at 6pm, so don't plan a Sunday dinner here.
+The market opens at 11:30am. It stays shut on December 25, January 1, Easter Sunday, June 24, July 1 and Labour Day, and closes at 5pm on December 24. Monday and Tuesday it closes at 9pm. Wednesday through Saturday it stays open until 10pm. Sunday is the short day, with doors shutting at 6pm, so don't plan a Sunday dinner here.
 
 Weekends are when it gets hard. From 12pm to 8pm on Saturday and Sunday, the seating fills and the lines at popular counters stretch out. On weekdays it's usually calmest between 12pm and 4pm. Late evenings from 9pm to 10pm are quiet too, but only Wednesday to Friday, since Monday and Tuesday close at 9.
 

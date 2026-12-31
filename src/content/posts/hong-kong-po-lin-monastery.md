@@ -59,7 +59,7 @@ tags:
 quickAnswer: Po Lin Monastery on Lantau Island opens daily from 9am to 6pm. For a quieter visit, take bus 23 from Tung Chung and visit the monastery before the Big Buddha opens at 10am. Weekends between 10am and 4pm are packed with tour groups. Come early, or start up the steps soon after 4pm, because the Buddha closes at 5:30pm. Budget half a day including the cable car ride and the 268 steps up to the Tian Tan Buddha.
 faq:
   - q: What are the opening hours for Po Lin Monastery?
-    a: The monastery opens daily from 9am to 6pm. Ngong Ping 360 normally runs from 10am to 6pm on weekdays and 9am to 6:30pm on weekends and public holidays. Check for maintenance before travelling. The cable car will close from 12 to 15 January 2027, while the village stays open.
+    a: The monastery opens daily from 9am to 6pm. Ngong Ping 360 normally runs from 10am to 6pm on weekdays and 9am to 6:30pm on weekends and public holidays. Check for maintenance before travelling. The cable car doesn't run on its scheduled servicing days (12 to 15 January in 2027), while the village stays open.
   - q: When is the quietest time to visit?
     a: The site stays comparatively calm 9am–11am and 5pm–6pm on weekdays and 9am–10am and 5pm–6pm on weekends, as long as you avoid the 10am–4pm weekend peak when tour groups converge.
   - q: How do I get to Po Lin Monastery from central Hong Kong?
@@ -69,7 +69,7 @@ faq:
   - q: Is there anywhere to eat nearby?
     a: Yes, the monastery runs an on-site vegetarian restaurant serving set meals, and Ngong Ping Village has tea shops and casual food stalls.
 aiGenerated: true
-updatedDate: '2026-12-24'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 

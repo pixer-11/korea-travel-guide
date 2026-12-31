@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lake-louise-moraine-lake
-srcHash: '8c71e51e83d5'
+srcHash: '3d69d36822d7'
 title: 'Lago Moraine: guía de viaje de Lake Louise (4.8★)'
 description: 'A unos 14 km por encima de la localidad de Lake Louise, en el Parque Nacional Banff, se encuentra el lago Moraine. Como su carretera de acceso ya está cerrada a los coches particulares, solo se llega en el lanzadera de Parks Canada, con Roam Transit, en autobús turístico o en bicicleta. 4.8★ (4,334 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'A unos 14 km por encima de la localidad de Lake Louise, en el Parque Nacional Banff, se encuentra el lago Moraine (Moraine Lake). Su carretera de acceso ya no admite coches particulares, de modo que se llega en el autobús lanzadera de Parks Canada, con Roam Transit, en un autobús turístico o en bicicleta. Conviene reservar plaza con antelación y planear la visita entre julio y principios de octubre: en esos meses la carretera está abierta y el agua de deshielo glaciar luce su tono verdeazulado más intenso.'
@@ -39,7 +39,7 @@ Los mejores salientes se llenan enseguida. En el circuito superior hay bancos y 
 Desde 2023, la carretera Moraine Lake Road está cerrada a los vehículos particulares. El pequeño aparcamiento no daba abasto y, antes del amanecer, las colas de coches se extendían ya por las curvas de la subida. Organice su visita con alguna de estas opciones:
 
 - **Lanzadera de Parks Canada** desde el aparcamiento disuasorio (Park and Ride) de la estación de esquí de Lake Louise, con un servicio de conexión entre el lago Louise y el lago Moraine
-- **Roam Transit**, el autobús regional, con líneas que salen de la localidad de Banff
+- **Roam Transit**, el autobús regional desde la localidad de Banff hasta la orilla del lago Louise (Lake Louise Lakeshore), donde el Roam Reservable Super Pass permite hacer transbordo al Lake Connector de Parks Canada hacia el lago Moraine
 - **Empresas de autobuses turísticos**, que ofrecen incluso salidas de madrugada para ver el amanecer
 - **Bicicleta**, mientras la carretera esté abierta al tráfico; supone unos 14 km de subida constante desde Lake Louise
 
@@ -56,7 +56,7 @@ Ya en la orilla, unas cuantas costumbres facilitan la visita:
 - **En el Rockpile**, haga su foto y deje el sitio libre. Los grupos que esperan su turno en el saliente delantero son el principal tapón.
 - **No dé de comer a los animales ni se acerque a ellos.** Las ardillas de tierra y los pájaros merodean por las zonas donde la gente come, y el valle es territorio de osos grizzly.
 - **Lleve espray antiosos** en cualquier sendero que vaya más allá de la orilla, y sepa cómo utilizarlo.
-- **El alquiler de canoas en el embarcadero** funciona por orden de llegada y depende del tiempo. Lo habitual es remar por la mañana, con el agua en calma, antes de que se levante el viento que baja de las cumbres.
+- **El alquiler de canoas en el embarcadero** funciona de mediados de junio a mediados de septiembre, por orden de llegada, y depende del tiempo. Lo habitual es remar por la mañana, con el agua en calma, antes de que se levante el viento que baja de las cumbres.
 
 Sin coche, el verdadero peligro es quedarse sin forma de volver. Antes de emprender una caminata larga, compruebe a qué hora sale el último lanzadera de regreso.
 

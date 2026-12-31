@@ -58,40 +58,21 @@ place:
 tags:
   - siem reap
   - Phnom Bakheng
-quickAnswer: >-
-  Phnom Bakheng Temple is the hilltop pyramid shrine in Angkor Archaeological
-  Park, Siem Reap, famous as the park's main sunset viewpoint. It's open daily
-  5am–7pm, and the calmest time to climb is around 1pm–2pm on weekdays; avoid
-  the 4pm–7pm weekend crush unless you're prepared to share the summit with a
-  crowd. Budget 45–60 minutes for the climb and the view, more if you arrive
-  early to claim a spot.
+quickAnswer: Phnom Bakheng Temple is the hilltop pyramid shrine in Angkor Archaeological Park, Siem Reap, famous as the park's main sunset viewpoint. It's open daily 5am–7pm, and the calmest time to climb is around 1pm–2pm on weekdays; avoid the 4pm–7pm weekend crush unless you're prepared to share the summit with a crowd. Budget 45–60 minutes for the climb and the view, more if you arrive early to claim a spot. Children under 12 and pregnant women aren't allowed up to the top of the pyramid.
 faq:
   - q: What are the opening hours for Phnom Bakheng?
-    a: >-
-      It's open daily from 5:00 AM to 7:00 PM, which covers both sunrise and
-      sunset visits.
+    a: It's open daily from 5:00 AM to 7:00 PM, which covers both sunrise and sunset visits.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Weekdays between 1pm and 2pm are the quietest. Weekends from 4pm to 7pm,
-      during the sunset rush, are the busiest and worth avoiding if you dislike
-      crowds.
+    a: Weekdays between 1pm and 2pm are the quietest. Weekends from 4pm to 7pm, during the sunset rush, are the busiest and worth avoiding if you dislike crowds.
   - q: Do I need a separate ticket for Phnom Bakheng?
-    a: >-
-      No separate ticket; access is included with the standard Angkor
-      Archaeological Park pass, checked at the base of the hill.
+    a: No separate ticket; access is included with the standard Angkor Archaeological Park pass, checked at the base of the hill.
   - q: How long does the climb take?
-    a: >-
-      About 20 minutes uphill on a dirt path, plus a steep final stone staircase
-      to the summit. Budget 45–60 minutes total for the round trip and time at
-      the top.
+    a: About 20 minutes uphill on a dirt path, plus a steep final stone staircase to the summit. Budget 45–60 minutes total for the round trip and time at the top.
   - q: Is Phnom Bakheng good for sunrise or only sunset?
-    a: >-
-      It's best known for sunset views over Angkor Wat, but visiting midday or
-      even at sunrise avoids the crowds entirely while still offering the same
-      panoramic view.
+    a: It's best known for sunset, with the sun going down in the west and Angkor Wat to the southeast, but visiting midday or even at sunrise avoids the crowds entirely while still offering the same panoramic view.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-15'
+updatedDate: '2027-01-01'
 ---
 
 Every visitor to Angkor eventually ends up walking the same sandy path off the road between Angkor Wat and Angkor Thom, following signs toward a low forested hill that doesn't look like much from the base. Phnom Bakheng sits about 65 metres above the plain, and the climb is the point: this is Angkor's original state temple, built by King Yasovarman I between 889 and 910 CE, decades before Angkor Wat existed.
@@ -102,11 +83,11 @@ The temple itself is a stepped pyramid, five tiers of sandstone and laterite rin
 
 You can walk the dirt path to the summit in about 20 minutes, a moderate uphill trek on packed earth and stone steps that gets slippery after rain. There used to be elephant rides to the top; these have been discontinued in recent years, so plan on your own legs.
 
-The final approach involves steep, narrow stone stairs up the temple structure itself, and access to the upper tiers is sometimes restricted or capped in numbers to manage the crowd and protect the stone. Wear shoes with grip, not sandals.
+The final approach involves steep, narrow stone stairs up the temple structure itself, and access to the upper tiers is sometimes restricted or capped in numbers to manage the crowd and protect the stone. Children under 12 and pregnant women aren't allowed up to the top. Wear shoes with grip, not sandals.
 
 ## Why everyone comes at sunset
 
-Phnom Bakheng's reputation rests almost entirely on one thing: the western-facing summit gives a wide, unobstructed view over the jungle canopy toward Angkor Wat's towers in the distance, and it's the classic Angkor sunset spot. Because the summit platform is small and the whole park knows this, it fills up fast.
+Phnom Bakheng's reputation rests almost entirely on one thing: the summit gives a wide, unobstructed view over the jungle canopy, with Angkor Wat's towers to the southeast and the sun going down over the Western Baray, and it's the classic Angkor sunset spot. Because the summit platform is small and the whole park knows this, it fills up fast.
 
 Crowd data for the site shows the busiest window on weekends runs from around 4pm to 7pm, exactly when everyone converges for the light show. If you're set on sunset, get there well before 4pm to secure a stair-step or ledge with a clear sightline.
 

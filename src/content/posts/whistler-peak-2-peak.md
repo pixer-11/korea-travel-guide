@@ -32,7 +32,7 @@ place:
 tags:
   - "whistler"
   - "Peak 2 Peak Gondola"
-quickAnswer: "Peak 2 Peak is the gondola linking Whistler and Blackcomb mountains above Whistler Village, BC. The crossing between Roundhouse Lodge and Rendezvous Lodge takes about 11 minutes. It is included with a lift ticket in winter or a sightseeing ticket in summer, and most visitors should plan on half a day to a full day on the mountains, since getting up to the start takes a separate gondola ride."
+quickAnswer: Peak 2 Peak is the gondola linking Whistler and Blackcomb mountains above Whistler Village, BC. The crossing between Roundhouse Lodge and Rendezvous Lodge takes about 11 minutes. It is included with a lift ticket in winter or a sightseeing ticket in summer, and it shuts between those seasons in spring and autumn. Most visitors should plan on half a day to a full day on the mountains, since getting up to the start takes a separate gondola ride.
 faq:
   - q: "How do I get to the Peak 2 Peak Gondola?"
     a: "Take the Whistler Village Gondola up to Roundhouse Lodge, where Peak 2 Peak departs. You can also go up Blackcomb from the Upper Village and board at Rendezvous Lodge. Whistler is about two hours north of Vancouver on Highway 99."
@@ -46,6 +46,7 @@ faq:
     a: "Strong wind can stop the gondola, and low cloud can hide the views. Check the resort's lift status and the forecast on the morning of your visit."
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## Across the gap
@@ -73,7 +74,7 @@ Here's how the stations work:
 - **Tickets**: a winter lift ticket or Epic Pass covers it, and in summer you need a sightseeing ticket. Prices are posted on the official Whistler Blackcomb site. Buying ahead online usually works out better than buying at the window.
 - **Skiers**: in winter you carry your skis and boards into the cabin with you, so stand them upright and keep the doorway clear.
 - **Wind**: the line stops in strong wind. Check the resort's lift status page on the morning you go, not the night before.
-- **Hours**: these change with the season and between the ski and summer sightseeing periods. Confirm on the official site before you head up.
+- **Hours**: these change with the season, and the gondola shuts between the ski and summer sightseeing periods in spring and autumn (April 19 to May 16 in 2027). Confirm on the official site before you head up.
 
 ## Pairing it with the summits
 

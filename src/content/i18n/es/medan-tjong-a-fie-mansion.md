@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: medan-tjong-a-fie-mansion
-srcHash: 'cd4721fb2d90'
+srcHash: 'dac71745d9a9'
 title: 'Casa Tjong A Fie: Guía de Viaje de Medan (4.6★)'
 description: La Casa Tjong A Fie es la mansión de un comerciante de 1895 bellamente restaurada en el antiguo distrito de Kesawan de Medan, abierta todos los días de 9am a 5pm con recorridos guiados por sus patios, salón de baile y altar familiar. 4.6★ (3,688 reseñas). Lo que dicen los visitantes, horarios y consejos.
 quickAnswer: La Casa Tjong A Fie es la mansión de un comerciante de 1895 bellamente restaurada en el antiguo distrito de Kesawan de Medan, abierta todos los días de 9am a 5pm con recorridos guiados por sus patios, salón de baile y altar familiar. Es más tranquila justo a la apertura entre semana (9–10am); los fines de semana se mantiene concurrida de 11am a 4pm. Calcula entre 45 y 60 minutos.
@@ -13,9 +13,9 @@ faq:
   - q: ¿Cuánto tiempo debería quedarme?
     a: Calcula entre 45 minutos y una hora, incluyendo un recorrido guiado por las salas principales, el patio y la pequeña galería de documentos.
   - q: ¿Cómo llego hasta allí?
-    a: Está en Kesawan, en Jalan Jend. Ahmad Yani No.105, a poca distancia a pie de Merdeka Walk y de la antigua estación de tren de Medan. La mayoría de los visitantes llegan en Grab, Gojek o taxi, ya que el estacionamiento en la calle es limitado.
+    a: Está en Kesawan, en Jalan Jend. Ahmad Yani No.105, a poca distancia a pie de Lapangan Merdeka (la plaza principal) y de la antigua estación de tren de Medan. La mayoría de los visitantes llegan en Grab, Gojek o taxi, ya que el estacionamiento en la calle es limitado.
   - q: ¿Vale la pena combinarlo con otros lugares cercanos?
-    a: Sí, combínalo con un paseo por las casas-tienda coloniales de Kesawan y la antigua estación de tren de Medan, y termina en Merdeka Walk para comer o tomar un café.
+    a: Sí, combínalo con un paseo por las casas-tienda coloniales de Kesawan y la antigua estación de tren de Medan, y termina en Tip Top, un restaurante antiguo de la misma calle, para comer o tomar un café.
 ---
 
 ## Por qué ir
@@ -39,7 +39,7 @@ Fíjate en la mezcla de motivos de dragón y vitrales europeos en un mismo marco
 
 ## Cómo llegar
 
-La mansión se encuentra en Kesawan, el antiguo barrio comercial colonial de Medan, en Jalan Jend. Ahmad Yani No.105. Está a poca distancia a pie de Merdeka Walk y de la antigua estación de tren de Medan, ambos a solo unos minutos caminando.
+La mansión se encuentra en Kesawan, el antiguo barrio comercial colonial de Medan, en Jalan Jend. Ahmad Yani No.105. Está a poca distancia a pie de Lapangan Merdeka, la plaza principal de la ciudad, y de la antigua estación de tren de Medan, ambas a solo unos minutos caminando.
 
 La mayoría de los visitantes llegan mediante aplicaciones de transporte (Grab o Gojek), en taxi, o a pie si se alojan en el centro. El estacionamiento justo en la calle es limitado, así que ten en cuenta una breve caminata si vas en auto.
 
@@ -61,7 +61,7 @@ Esta es una parada bien conocida en la ruta patrimonial de Medan, no un descubri
 - **Vestimenta:** Usa algo de lo que puedas quitarte fácilmente si te piden descalzarte cerca de la sala del altar, y mantén la voz baja allí, ya que sigue siendo un santuario familiar activo.
 - **Etiqueta:** Por lo general, se permite fotografiar en las salas públicas, pero pide permiso antes de fotografiar el altar o directamente al personal/guías.
 - **Error común:** Recorrer todo en 15 minutos. El valor está en las historias que cuenta tu guía, no solo en la arquitectura, así que tómate tu tiempo y haz preguntas.
-- **Combínalo con:** Un paseo por Jalan Ahmad Yani para ver otras casas-tienda de la época colonial en Kesawan, o una parada cerca en Merdeka Walk para comer después.
+- **Combínalo con:** Un paseo por Jalan Ahmad Yani para ver otras casas-tienda de la época colonial en Kesawan, o una parada para comer después en el antiguo restaurante Tip Top, en la misma calle.
 
 Dado que los horarios y detalles de las entradas pueden cambiar, conviene verificarlos rápidamente antes de ir, especialmente en torno a festivos locales, cuando muchas atracciones de Medan ajustan sus horarios.
 
@@ -69,4 +69,4 @@ Dado que los horarios y detalles de las entradas pueden cambiar, conviene verifi
 
 Kesawan recompensa un paseo tranquilo una vez que termines la visita interior. La antigua estación de tren de Medan y el edificio London Sumatra están a poca distancia caminando, lo que te da una imagen más completa del distrito comercial de la época colonial de la ciudad.
 
-Merdeka Walk, a unos minutos de distancia, es un lugar confiable para tomar un café o comer algo y relajarte después del recorrido, especialmente a primera hora de la tarde, una vez que hayas evitado las horas más concurridas de la mansión.
+El restaurante Tip Top, en la misma calle desde 1934, es un buen lugar para tomar un café o comer algo y relajarte después del recorrido, especialmente a primera hora de la tarde, una vez que hayas evitado las horas más concurridas de la mansión. Merdeka Walk, la calle de comida que mencionan las guías antiguas, cerró en 2022.

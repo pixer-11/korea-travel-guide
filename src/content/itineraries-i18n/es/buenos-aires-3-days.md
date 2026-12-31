@@ -2,7 +2,7 @@
 lang: es
 slug: buenos-aires-3-days
 sourceHash: ac7f07a2040b992248576f6a7817318e3d9bffd8
-sourceText: 6c1e07a835eaf25baf241752f5aee1b73eec02cc
+sourceText: d4ade0b55350f44b0deb5d7ddd27e943fae83c91
 title: 'Itinerario de 3 días por Buenos Aires: el centro, los parques de Palermo y de La Boca a Plaza de Mayo'
 description: Recorra a pie el centro de Buenos Aires desde una librería instalada en un antiguo teatro hasta el Palacio Barolo. Explore los jardines y parques de Palermo y dedique el último día a las casas de colores de La Boca, el Mercado San Telmo y la Plaza de Mayo.
 quickAnswer: Empiece en El Ateneo Grand Splendid, visite el Teatro Colón y el Obelisco y haga una pausa en el Café Tortoni antes de la visita guiada al Palacio Barolo al anochecer. Pase la segunda mañana en el jardín botánico de Palermo y el Parque Tres de Febrero y dedique la tarde al arte decorativo. El tercer día recorra Caminito, curiosee en el Mercado San Telmo y siga hasta la Plaza de Mayo y la Casa Rosada.
@@ -14,7 +14,7 @@ faq:
   - q: ¿Me conviene visitar Buenos Aires entre semana o el fin de semana?
     a: Entre semana hay menos gente en El Ateneo Grand Splendid, los jardines y parques de Palermo y el Mercado San Telmo. Procure visitar el Museo Nacional de Arte Decorativo de miércoles a viernes. Los domingos el mercado se llena.
   - q: ¿Qué visitas tengo que reservar con antelación?
-    a: Reserve con antelación las visitas guiadas al Teatro Colón y al Palacio Barolo en sus respectivas webs oficiales. Si quiere entrar en la Casa Rosada, reserve también la visita en su web y lleve el pasaporte.
+    a: Reserve con antelación las visitas guiadas al Teatro Colón y al Palacio Barolo en sus respectivas webs oficiales. Las visitas al interior de la Casa Rosada son solo para grupos escolares, así que cuente con ver el palacio desde la plaza.
   - q: ¿Qué hacer si llueve durante el viaje?
     a: Consulte el plan del día. Si hay algún lugar bajo techo al que pueda ir en caso de lluvia, lo encontrará indicado allí.
 days:
@@ -36,6 +36,6 @@ whys:
   buenos-aires-caminito: Dedique una hora por la mañana a esta calle peatonal de colores de La Boca. Podrá recorrer el museo callejero con luz de día y llegar al Mercado San Telmo antes del mediodía.
   buenos-aires-mercado-san-telmo: Bajo el techo de hierro y vidrio de este mercado de 1897, recorra los puestos de frutas y verduras, los anticuarios y las barras de comida. Si puede, vaya una mañana entre semana, porque los domingos la feria llena la calle Defensa.
   buenos-aires-plaza-de-mayo: Junto a la Pirámide de Mayo, mire hacia el Cabildo blanco y después hacia la fachada rosada de la Casa Rosada, al otro lado de la plaza. Los jueves por la tarde también puede ver la ronda de las Madres de Plaza de Mayo.
-  buenos-aires-casa-rosada: Desde la plaza, mire hacia el este y busque el balcón de Evita en la fachada rosada del palacio presidencial. Para entrar, reserve una visita guiada con antelación y lleve el pasaporte.
+  buenos-aires-casa-rosada: Desde la plaza, mire hacia el este y busque el balcón de Evita en la fachada rosada del palacio presidencial. Las visitas al interior son solo para grupos escolares, así que disfrute de la vista desde la plaza.
 rainWhys: {}
 ---

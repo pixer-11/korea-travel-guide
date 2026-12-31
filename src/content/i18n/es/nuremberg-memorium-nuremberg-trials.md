@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: nuremberg-memorium-nuremberg-trials
-srcHash: 'a126bb9c873b'
+srcHash: 'f658f3e38fc7'
 title: 'Memorium Juicios de Núremberg: guía de visita (4.6★)'
 description: En Bärenschanzstraße 72, dentro del Palacio de Justicia de Núremberg, el Memorium Juicios de Núremberg reúne la exposición y el acceso de visitantes a la Sala 600. Se encuentra en la zona de Gostenhof/Bärenschanze, al oeste de la ciudad, y se llega a pie en pocos minutos desde la estación de metro Bärenschanze (U1). Con una valoración de 4.6★ (6,509 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
-quickAnswer: El Memorium Juicios de Núremberg (Memorium Nürnberger Prozesse) alberga la exposición y la entrada de visitantes a la Sala 600 del Palacio de Justicia de Núremberg. Su dirección es Bärenschanzstraße 72, en la zona de Gostenhof/Bärenschanze, al oeste de la ciudad, y queda a pocos minutos a pie de la estación de metro Bärenschanze (U1). Abre de 9:00 a 18:00 los lunes y de miércoles a viernes, y de 10:00 a 18:00 los fines de semana. Los martes permanece cerrado. La mayor afluencia se registra los fines de semana entre las 11:00 y las 17:00, por lo que conviene ir entre semana o, si va en fin de semana, llegar a las 10:00, cuando abren las puertas.
+quickAnswer: El Memorium Juicios de Núremberg (Memorium Nürnberger Prozesse) alberga la exposición y la entrada de visitantes a la Sala 600 del Palacio de Justicia de Núremberg. Su dirección es Bärenschanzstraße 72, en la zona de Gostenhof/Bärenschanze, al oeste de la ciudad, y queda a pocos minutos a pie de la estación de metro Bärenschanze (U1). De noviembre a marzo abre de 10:00 a 18:00 de miércoles a lunes, y de abril a octubre, de 9:00 a 18:00 los lunes y de miércoles a viernes, y de 10:00 a 18:00 los fines de semana. Los martes permanece cerrado. La mayor afluencia se registra los fines de semana entre las 11:00 y las 17:00, por lo que conviene ir entre semana o, si va en fin de semana, llegar a las 10:00, cuando abren las puertas.
 faq:
   - q: ¿Cómo se llega al Memorium Juicios de Núremberg?
     a: En la estación central (Nürnberg Hauptbahnhof) tome la línea U1 en dirección a Fürth y bájese en Bärenschanze. Desde allí, un breve paseo le lleva hasta la entrada de Bärenschanzstraße 72, situada en un lateral del Palacio de Justicia.
   - q: ¿Cuál es el momento más tranquilo para la visita?
-    a: Si puede, evite los fines de semana entre las 11:00 y las 17:00, que es la franja de mayor afluencia. Lo más recomendable es ir entre semana (el lunes o de miércoles a viernes, a partir de las 9:00) o, en fin de semana, llegar a las 10:00, en el momento de la apertura.
+    a: Si puede, evite los fines de semana entre las 11:00 y las 17:00, que es la franja de mayor afluencia. Lo más recomendable es ir entre semana (el lunes o de miércoles a viernes, desde la hora de apertura) o, en fin de semana, llegar a las 10:00, en el momento de la apertura.
   - q: ¿Abre todos los días?
-    a: No, los martes está cerrado. El horario es de 9:00 a 18:00 el lunes y de miércoles a viernes, y de 10:00 a 18:00 el sábado y el domingo.
+    a: No, los martes está cerrado. De noviembre a marzo, el horario es de 10:00 a 18:00 de miércoles a lunes. De abril a octubre es de 9:00 a 18:00 el lunes y de miércoles a viernes, y de 10:00 a 18:00 el sábado y el domingo.
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: Calcule entre una hora y media y dos horas. Así tendrá tiempo de recorrer la exposición de la planta superior y de detenerse en la propia Sala 600.
   - q: ¿Se puede entrar realmente en la Sala 600?
@@ -47,13 +47,13 @@ La forma más sencilla es la línea U1. En la estación central (Nürnberg Haupt
 
 También puede ir andando desde el casco antiguo en dirección oeste, pasando por Plärrer, en una media hora. El trayecto atraviesa una zona corriente de viviendas y comercios sin especial atractivo, por lo que casi todo el mundo opta por el metro.
 
-Si desea dedicar una jornada completa a este periodo histórico, combine el Memorium con el Centro de Documentación del Recinto de Congresos del Partido Nazi (Dokumentationszentrum Reichsparteitagsgelände), en el sureste de la ciudad. Como ha estado sometido a una importante renovación, compruebe su situación antes de ir.
+Si desea dedicar una jornada completa a este periodo histórico, combine el Memorium con el Centro de Documentación del Recinto de Congresos del Partido Nazi (Dokumentationszentrum Reichsparteitagsgelände), en el sureste de la ciudad. Su nueva exposición permanente ya está abierta y todo el centro vuelve a ser accesible para los visitantes.
 
 ## Cuándo ir para evitar las aglomeraciones
 
 Al tratarse de uno de los lugares históricos más visitados de Núremberg, conviene organizar la visita teniendo en cuenta la afluencia. Según la previsión, el periodo de mayor actividad son los fines de semana de 11:00 a 17:00. A esas horas la sala se llena de grupos y ante los paneles de la exposición se forman tres filas de gente.
 
-- **Entre semana:** abre a las 9:00 el lunes, el miércoles, el jueves y el viernes.
+- **Entre semana:** llegue a la hora de apertura el lunes, el miércoles, el jueves o el viernes.
 - **Fines de semana:** abre a las 10:00, así que, si llega a la hora de apertura, se adelantará a la franja más concurrida.
 - **Martes:** cerrado todo el día. Es un error frecuente, porque muchos viajeros dan por hecho que el día de cierre es el lunes.
 

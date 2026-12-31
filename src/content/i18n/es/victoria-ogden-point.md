@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: victoria-ogden-point
-srcHash: '47947f776661'
+srcHash: 'a3be73fbcfa1'
 title: 'Ogden Point: guía de viaje de Victoria (4.6★)'
 description: En el barrio de James Bay, en Victoria, Ogden Point reúne un rompeolas de granito y un paseo marítimo en 211 Dallas Rd. Desde allí se camina hasta un pequeño faro y hay un reloj de sol interactivo en el que la sombra la proyecta su propio cuerpo. Con 4.6★ (3,870 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En el barrio de James Bay, en Victoria, Ogden Point reúne un rompeolas de granito y un paseo marítimo en 211 Dallas Rd. Desde allí se camina hasta un pequeño faro y hay un reloj de sol interactivo en el que la sombra la proyecta su propio cuerpo. Abre las 24 horas. Suele haber menos gente entre las 7am–9am los días laborables y entre las 7am–8am los fines de semana. Conviene evitar la franja de 10am–11pm de los fines de semana, que es cuando más se llena.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cómo funciona el reloj de sol de Ogden Point?
     a: Es un reloj de sol interactivo de 5,5 metros de ancho, instalado en 2009. Al colocarse sobre el punto marcado, su sombra hace de gnomon y señala la hora. Para que funcione tiene que hacer sol.
   - q: ¿Es seguro el rompeolas cuando hace mal tiempo?
-    a: En la mayor parte del rompeolas no hay barandillas, y cuando el viento sopla desde el estrecho las olas pueden saltar por encima del borde exterior. Los días de temporal, camine por el centro del sendero, no pise los bloques resbaladizos y dé media vuelta si las olas rompen sobre la plataforma.
+    a: El rompeolas tiene barandillas, pero cuando el viento sopla desde el estrecho las olas pueden saltar por encima del borde exterior. Los días de temporal, camine por el centro del sendero, no pise los bloques resbaladizos y dé media vuelta si las olas rompen sobre la plataforma.
 ---
 
 ## Un camino de piedra que se adentra en el estrecho
@@ -43,7 +43,7 @@ Es una actividad estupenda para hacer con niños antes de recorrer el rompeolas.
 
 ## El paseo por el rompeolas
 
-A paso tranquilo, la ida y vuelta lleva entre 30 y 45 minutos, y algo más si se detiene a hacer fotos. El firme es de hormigón colocado sobre el granito. En la mayor parte del recorrido no hay barandillas, y la caída sobre los bloques es considerable.
+A paso tranquilo, la ida y vuelta lleva entre 30 y 45 minutos, y algo más si se detiene a hacer fotos. El firme es de hormigón colocado sobre el granito. A lo largo del recorrido hay barandillas de cable, pero la caída sobre los bloques es considerable.
 
 Durante el trayecto merece la pena fijarse en lo siguiente:
 

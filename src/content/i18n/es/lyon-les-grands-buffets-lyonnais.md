@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lyon-les-grands-buffets-lyonnais
-srcHash: '43296c2fc6a1'
+srcHash: '20201c9ffb88'
 title: 'Les Grands Buffets Lyonnais: dónde comer en Lyon (4.3★)'
 description: 'Les Grands Buffets Lyonnais, en Rue du Bœuf, en Vieux Lyon, es un amplio bufet libre de clásicos lyoneses —charcutería, quenelles, quesos, asados y postres— a precio fijo. 4.3★ (5.825 reseñas): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: Les Grands Buffets Lyonnais, en Rue du Bœuf, en Vieux Lyon, es un amplio bufet libre de clásicos lyoneses —charcutería, quenelles, quesos, asados y postres— a precio fijo. Cierra los lunes y martes, y abre para comer y cenar de miércoles a sábado, solo para comer los domingos. Los fines de semana son los días de más movimiento, así que conviene llegar justo a la apertura para conseguir las mesas más tranquilas.
@@ -26,7 +26,7 @@ Cochonnaille, terrinas, quenelles de brochet, carnes asadas cortadas al momento,
 
 ## Cómo llegar
 
-La dirección es 22 Rue du Bœuf, en pleno corazón de Vieux Lyon, en la orilla occidental de la Presqu'île. Es terreno de calles adoquinadas: traboules, fachadas renacentistas y la silueta de la basílica de Fourvière asomando en la colina.
+La dirección es 22 Rue du Bœuf, en pleno corazón de Vieux Lyon, en la orilla derecha del Saona. Es terreno de calles adoquinadas: traboules, fachadas renacentistas y la silueta de la basílica de Fourvière asomando en la colina.
 
 La parada de metro más cercana es Vieux Lyon–Cathédrale Saint-Jean, en la línea D; desde ahí es un corto paseo por las calles estrechas del casco antiguo. Si vienes desde Bellecour o Part-Dieu, el metro es más rápido que lidiar con el aparcamiento en este barrio tan peatonal.
 
@@ -66,6 +66,6 @@ Vieux Lyon invita a demorarse, así que conviene organizar el día en torno a la
 
 - **Catedral de Saint-Jean-Baptiste**: a pocos minutos a pie, con detalles góticos y románicos que merecen veinte minutos
 - **Traboules**: los pasajes cubiertos que serpentean entre los edificios; varios accesibles están cerca de Rue du Bœuf
-- **Funicular de Fourvière**: súbelo hasta la basílica y las ruinas del teatro romano para disfrutar de la vista sobre el Saona
+- **Funicular de Fourvière**: súbelo hasta la basílica y las ruinas del teatro romano para disfrutar de la vista sobre el Saona (cerrado por obras del 12 de abril al 14 de junio de 2027)
 
 Ven con un plan de paseo antes y después de la comida: este bufet llena tanto que apetecerá caminar tanto antes como después.

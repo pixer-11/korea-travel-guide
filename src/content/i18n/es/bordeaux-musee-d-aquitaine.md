@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: bordeaux-musee-d-aquitaine
-srcHash: '7c682b316e89'
+srcHash: '43101944272a'
 title: 'Museo de Aquitania: Guía de viaje de Burdeos (4,5★)'
-description: 'El Museo de Aquitania se encuentra en el Cours Pasteur de Burdeos, en el lado universitario del centro, cerca del jardín botánico. 4,5★ (4.946 opiniones): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Museo de Aquitania se encuentra en el Cours Pasteur de Burdeos, en el lado universitario del centro, cerca del jardín botánico. Cierra los lunes y el resto de la semana abre de 11:00 a 18:00, con más afluencia los fines de semana entre las 13:00 y las 18:00, así que lo mejor es visitarlo un día de semana por la mañana. Conviene reservar dos horas para recorrer 25.000 años de historia regional, desde las herramientas prehistóricas hasta la trata transatlántica de esclavos y la riqueza vinícola de Burdeos en el siglo XVIII.
+description: 'El Museo de Aquitania se encuentra en el Cours Pasteur de Burdeos, en el lado universitario del centro. 4,5★ (4.946 opiniones): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El Museo de Aquitania se encuentra en el Cours Pasteur de Burdeos, en el lado universitario del centro. Abre de 11:00 a 18:00 de martes a domingo, cierra la mayoría de los festivos y tiene más afluencia los fines de semana entre las 13:00 y las 18:00, así que lo mejor es visitarlo un día de semana por la mañana. Conviene reservar dos horas para recorrer 400.000 años de historia regional, desde las herramientas prehistóricas hasta la trata transatlántica de esclavos y la riqueza vinícola de Burdeos en el siglo XVIII.
 faq:
   - q: ¿Cómo se llega al Museo de Aquitania?
     a: Está en el número 20 del Cours Pasteur, en el centro de Burdeos, justo al lado de la parada Musée d'Aquitaine de la línea B del tranvía.
   - q: ¿Cuál es el horario de apertura?
-    a: De martes a domingo, de 11:00 a 18:00. Cierra todo el día los lunes.
+    a: De martes a domingo, de 11:00 a 18:00. Cierra todo el día los lunes y los festivos, excepto el 14 de julio y el 15 de agosto.
   - q: ¿Cuándo hay menos gente?
     a: Los días de semana por la mañana, poco después de la apertura a las 11:00. Los fines de semana hay mucha afluencia entre las 13:00 y las 18:00, así que conviene llegar a la apertura si se visita en sábado o domingo.
   - q: ¿Cuánto tiempo hay que reservar para la visita?
@@ -30,10 +30,10 @@ Una sección independiente de etnografía reúne objetos de África, Oceanía y 
 
 El museo está en el número 20 del Cours Pasteur, justo al lado de la parada Musée d'Aquitaine de la línea B del tranvía y a menos de diez minutos a pie de la Place de la Victoire. Ocupa un antiguo edificio universitario, por lo que la entrada resulta más solemne que la de un museo convencional: antes de llegar a la taquilla se atraviesa un patio de piedra.
 
-- Cerrado los lunes
+- Cerrado los lunes y la mayoría de los festivos
 - Abierto de martes a domingo, de 11:00 a 18:00
 - Mayor afluencia los fines de semana entre las 13:00 y las 18:00
-- La colección permanente ha sido tradicionalmente gratuita en este tipo de museos municipales franceses; conviene confirmar el precio vigente para las exposiciones temporales antes de ir
+- El museo cobra entrada, y el acceso es gratuito el primer domingo de cada mes
 
 ## Cómo elegir el mejor momento para la visita
 

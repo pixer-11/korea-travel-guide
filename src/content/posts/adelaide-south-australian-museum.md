@@ -68,6 +68,7 @@ faq:
     a: "The Art Gallery of South Australia and the State Library of South Australia are on either side. The Adelaide Botanic Garden is a short walk east, and Rundle Mall is a few blocks south."
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## Five floors on Adelaide's cultural boulevard
@@ -92,7 +93,7 @@ The science floors cover deep time. Look out for these:
 - **Opal Fossils gallery:** shells and bones where the original material was replaced by opal, a South Australian speciality.
 - **Megafauna:** skeletons of Australia's giant extinct animals, including the wombat-like Diprotodon.
 - **The Mawson collection:** gear and stories from Sir Douglas Mawson's Antarctic expeditions. Mawson was an Adelaide geologist.
-- **Pacific Cultures Gallery:** timber-and-glass cases in a Victorian-era display hall, one of the few of its kind still in use.
+- **Pacific Cultures Gallery:** closed since August 2026 while a conservation program runs.
 
 The mammal and bird galleries are packed with taxidermy. Children tend to stall in front of these for a long time.
 

@@ -1,13 +1,13 @@
 ---
 lang: zh
 slug: heidelberg-schlossgarten-heidelberg
-srcHash: '3a477ae7fbf8'
+srcHash: '2ba337eba319'
 title: 海德堡城堡花园（Schlossgarten）旅行指南（4.7★）
 description: 海德堡城堡花园坐落在老城上方的山坡上，层层台地环绕着海德堡城堡。评分4.7★（1,477条评价），本文汇总游客评价、开放时间与游览建议。
 quickAnswer: 海德堡城堡花园（Schlossgarten）坐落在老城（Altstadt）上方的山坡上，层层台地环绕着海德堡城堡。上山可从谷物市场（Kornmarkt）站乘登山缆车（Bergbahn），也可以沿陡峭的城堡路（Burgweg）步行约15分钟。建议留出一到两个小时，到舍费尔平台俯瞰内卡河。花园全年在白天开放。
 faq:
   - q: 怎样前往海德堡城堡花园？
-    a: 在老城的谷物市场（Kornmarkt）站乘登山缆车（Bergbahn）到城堡（Schloss）站；也可以从谷物市场出发，沿陡峭的石板路城堡路（Burgweg）步行上山，约需15分钟。
+    a: 在老城的谷物市场（Kornmarkt）站乘登山缆车（Bergbahn）到城堡（Schloss）站；也可以从谷物市场出发，沿陡峭的石板路城堡路（Burgweg）步行上山，约需15分钟。2027年10月4日至2028年4月7日，登山缆车改由接驳巴士代替。
   - q: 开放时间是什么时候？
     a: 花园每天从日出到日落开放。因此，夏天比冬天有更充裕的时间逛花园。
   - q: 游览需要多长时间？

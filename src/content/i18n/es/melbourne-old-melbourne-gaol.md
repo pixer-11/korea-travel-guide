@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: melbourne-old-melbourne-gaol
-srcHash: 'd5cd9c24cf45'
+srcHash: '7671602a95b0'
 title: 'Antigua cárcel de Melbourne (Old Melbourne Gaol): guía de viaje (4.5★)'
 description: En el 377 de Russell St, en pleno centro de Melbourne y a poca distancia de la estación Melbourne Central, se encuentra la antigua cárcel de Melbourne (Old Melbourne Gaol). Con una valoración de 4.5★ (3,835 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: La antigua cárcel de Melbourne (Old Melbourne Gaol) se encuentra en el 377 de Russell St, en el centro de la ciudad (CBD), a pocos minutos a pie de la estación Melbourne Central. Este museo penitenciario de piedra azul fue el escenario de la ejecución de Ned Kelly, ahorcado en 1880, y puede recorrerse por libre o con guía. Abre de 10am–5pm. Entre semana, la franja más tranquila es de 4pm–5pm; los fines de semana, de 10am–11am o de 3pm–5pm. Conviene evitar los fines de semana entre las 12pm y las 3pm.
+quickAnswer: La antigua cárcel de Melbourne (Old Melbourne Gaol) se encuentra en el 377 de Russell St, en el centro de la ciudad (CBD), a pocos minutos a pie de la estación Melbourne Central. Este museo penitenciario de piedra azul fue el escenario de la ejecución de Ned Kelly, ahorcado en 1880, y puede recorrerse por libre o con guía. Abre de 10am–5pm, excepto el Viernes Santo y el día de Navidad, y la cárcel recomienda llegar como muy tarde a las 3:30pm. Entre semana, la franja más tranquila es de 4pm–5pm; los fines de semana, de 10am–11am o de 3pm–5pm. Conviene evitar los fines de semana entre las 12pm y las 3pm.
 faq:
   - q: ¿Cuál es el mejor momento para visitar la antigua cárcel de Melbourne sin aglomeraciones?
-    a: 'Entre semana, la hora más tranquila va de 4pm a 5pm. Los fines de semana hay dos franjas despejadas: de 10am–11am y de 3pm–5pm. Es mejor evitar los fines de semana entre las 12pm y las 3pm, cuando las estrechas pasarelas de las celdas se llenan de gente.'
+    a: 'Entre semana, la hora más tranquila va de 4pm a 5pm, así que entre antes de las 3:30pm y quédese durante esa franja. Los fines de semana hay dos franjas despejadas: de 10am–11am y de 3pm–5pm. Es mejor evitar los fines de semana entre las 12pm y las 3pm, cuando las estrechas pasarelas de las celdas se llenan de gente.'
   - q: ¿Cómo se llega a la antigua cárcel de Melbourne?
     a: La cárcel está en el 377 de Russell St, en el centro (CBD). La estación Melbourne Central, en la línea circular City Loop, queda unas dos manzanas al oeste. Los tranvías que circulan por La Trobe Street, entre ellos el tranvía gratuito City Circle, tienen parada cerca de Russell Street.
   - q: ¿Cuánto tiempo hace falta para la visita?
-    a: Calcule unas dos horas para recorrer el pabellón de celdas de tres plantas, las exposiciones sobre Ned Kelly con sus máscaras mortuorias y la comisaría contigua, la City Watch House.
+    a: Calcule unas dos horas para recorrer el pabellón de celdas de tres plantas, las exposiciones sobre Ned Kelly con sus máscaras mortuorias y la comisaría contigua, la City Watch House, que requiere reserva aparte.
   - q: ¿Cuál es el horario de apertura?
-    a: Abre todos los días de 10am–5pm. Como el horario puede variar según la temporada y en días festivos, consulte la web del National Trust of Australia (Victoria) antes de ir.
+    a: Abre todos los días de 10am–5pm, excepto el Viernes Santo y el día de Navidad. Como el horario puede variar según la temporada y en días festivos, consulte la web del National Trust of Australia (Victoria) antes de ir.
   - q: ¿Qué hay para ver en los alrededores?
     a: A pocos minutos a pie hacia el oeste por La Trobe Street se encuentra la Biblioteca Estatal de Victoria (State Library Victoria), donde se expone la armadura de Ned Kelly. También quedan cerca el centro comercial Melbourne Central y el antiguo Tribunal de Magistrados (Magistrates' Court). El mercado Queen Victoria está a un corto trayecto en dirección noroeste.
 ---
@@ -36,7 +36,7 @@ Contemplarlas resulta inquietante, pero también revela una cara de la justicia 
 
 ## Detenido en la comisaría de al lado
 
-La visita no termina en el pabellón de celdas. Justo al lado se encuentra la City Watch House, el calabozo policial de Melbourne, que albergó detenidos hasta 1994 y hoy forma parte del recorrido. Allí se «acusa» a los visitantes y se les somete a una ficha de detención teatralizada en los calabozos auténticos, que todavía conservan las marcas que dejaron sus ocupantes de finales del siglo XX.
+La visita no termina en el pabellón de celdas. Justo al lado se encuentra la City Watch House, el calabozo policial de Melbourne, que albergó detenidos hasta 1994. Hoy es una experiencia aparte con plazas limitadas, así que reserve con antelación. Allí se «acusa» a los visitantes y se les somete a una ficha de detención teatralizada en los calabozos auténticos, que todavía conservan las marcas que dejaron sus ocupantes de finales del siglo XX.
 
 La experiencia es ruidosa, ágil y algo teatral. Niños y adolescentes suelen recordarla más tiempo que las exposiciones victorianas. Además, sirve de puente entre dos épocas: del patíbulo y las máscaras de yeso se pasa a un calabozo policial que muchas personas vivas recuerdan en funcionamiento.
 
@@ -46,9 +46,9 @@ La afluencia de público sigue un patrón fácil de prever. Entre semana, la hor
 
 Evite los fines de semana entre las 12pm y las 3pm. A esas horas las estrechas pasarelas se llenan y acaba haciendo cola para asomarse a una celda. Como los rellanos son angostos, la multitud altera el ambiente del lugar mucho más de lo que lo haría en una galería de arte.
 
-El inconveniente es que la franja de 4pm–5pm corresponde a la última hora antes del cierre. Si va entre semana, llegue a media tarde para que esa hora final, sin prisas, coincida con el momento más tranquilo. Para ver bien el pabellón de celdas y completar la experiencia de la Watch House, cuente con unas dos horas.
+El inconveniente es que la franja de 4pm–5pm corresponde a la última hora antes del cierre. La cárcel recomienda llegar como muy tarde a las 3:30pm. Si va entre semana, llegue hacia las 3pm y esa hora final, sin prisas, coincidirá con el momento más tranquilo. Para ver bien el pabellón de celdas y completar la experiencia de la Watch House, cuente con unas dos horas.
 
-La cárcel abre todos los días de 10am–5pm. El horario puede cambiar a lo largo del año y en torno a los festivos, así que conviene consultar la web oficial del National Trust antes de ir.
+La cárcel abre todos los días de 10am–5pm, excepto el Viernes Santo y el día de Navidad. El horario puede cambiar a lo largo del año y en torno a los festivos, así que conviene consultar la web oficial del National Trust antes de ir.
 
 ## Cómo llegar a Russell Street
 

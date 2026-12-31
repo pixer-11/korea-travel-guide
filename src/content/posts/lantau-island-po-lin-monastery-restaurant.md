@@ -51,7 +51,7 @@ faq:
   - q: What are the opening hours for Po Lin Monastery Restaurant?
     a: The restaurant opens daily from 11:30am to 4:30pm and serves lunch only.
   - q: How do you get to Po Lin Monastery Restaurant?
-    a: Take the MTR to Tung Chung, then the Ngong Ping 360 cable car (about 25 minutes) or bus 23 (about 45 minutes) to Ngong Ping. Allow another 10 minutes to walk from the village to the monastery. Check for maintenance before travelling. The cable car will close from 12 to 15 January 2027, while the village stays open.
+    a: Take the MTR to Tung Chung, then the Ngong Ping 360 cable car (about 25 minutes) or bus 23 (about 45 minutes) to Ngong Ping. Allow another 10 minutes to walk from the village to the monastery. Check for maintenance before travelling. The cable car doesn't run on its scheduled servicing days (12 to 15 January in 2027), while the village stays open.
   - q: Is the food good, and what should I order?
     a: It's a mostly set-menu vegetarian meal — mock meats, tofu, seasonal greens, rice and soup, served family-style. It's simple, filling and mid-range in price rather than a fine-dining experience.
   - q: When is the best time to visit to avoid crowds?
@@ -60,7 +60,7 @@ faq:
     a: Climb the 268 steps to the Tian Tan Buddha, explore the monastery courtyards and browse Ngong Ping Village for snacks.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2027-01-01'
 ---
 ## Why eat at a monastery
 

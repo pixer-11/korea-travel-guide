@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: frankfurt-frankfurter-romer
-srcHash: 'f9913be514c5'
+srcHash: 'f352100b9cb7'
 title: 'Frankfurter Römer: guía de viaje de Fráncfort (4.7★)'
 description: El Römer es el ayuntamiento medieval de Fráncfort. Se alza en la plaza del Römerberg, en pleno casco antiguo (Innenstadt, Altstadt), a dos minutos a pie de la estación de metro Dom/Römer (U4, U5). Tiene una valoración de 4.7★ (4,341 reseñas); aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos.
 quickAnswer: El Römer es el ayuntamiento medieval de Fráncfort. Se encuentra en la plaza del Römerberg, en el casco antiguo (Innenstadt, Altstadt), y desde la estación de metro Dom/Römer (U4, U5) se llega a pie en dos minutos. Contemplar la fachada y la plaza es gratis y se puede hacer a cualquier hora del día o de la noche. Entre semana, la franja más tranquila va de 7am a 8am. Los fines de semana, en cambio, la mayor afluencia se concentra de 11am a 11pm, así que le conviene madrugar.
@@ -38,7 +38,7 @@ El Römer solo se entiende del todo junto con la plaza que lo rodea. Si se coloc
 
 - **Gerechtigkeitsbrunnen**, la Fuente de la Justicia, coronada por una Justitia con su balanza. No lleva los ojos vendados.
 - **La Ostzeile**, una hilera de seis casas con entramado de madera en el lado este. Se reconstruyeron en los años ochenta a partir de planos y fotografías antiguas.
-- **Alte Nikolaikirche**, la pequeña iglesia gótica de arenisca roja que ocupa el lado sur.
+- **Alte Nikolaikirche**, la pequeña iglesia gótica que ocupa el lado sur.
 - **Historisches Museum Frankfurt**, en la esquina que da al río.
 
 Dentro del edificio está el registro civil, así que es fácil encontrarse con cortejos nupciales en la escalinata del Römer. A partir de finales de noviembre, la plaza se llena de puestos del mercado navideño de Fráncfort, uno de los más antiguos de Alemania.

@@ -51,7 +51,7 @@ tags:
 quickAnswer: Perched above Lyon's Old Town, the Basilica of Notre-Dame de Fourvière is a free-to-enter, richly decorated 19th-century church best visited early in the morning (before 10am), or at sunset on a weekday, to avoid the tour-bus crush and catch the light over the city and the Alps. Take the funicular ("Ficelle") from Vieux Lyon métro station up to Fourvière stop. It's a two-minute ride and saves you a steep climb. Budget 45–60 minutes for the interior and terrace, more if you add the small museum of sacred art or the Roman theatres next door.
 faq:
   - q: How do I get to the Basilica of Fourvière from central Lyon?
-    a: Take the métro to Vieux Lyon (Line D), then ride the funicular ('la Ficelle') up to the Fourvière stop, about a two-minute climb. A standard TCL transit ticket covers the funicular.
+    a: Take the métro to Vieux Lyon (Line D), then ride the funicular ('la Ficelle') up to the Fourvière stop, about a two-minute climb. A standard TCL transit ticket covers the funicular. It is closed for works from April 12 to June 14, 2027.
   - q: Is it free to enter the basilica?
     a: Yes, entry to the basilica's nave and crypt is free. The attached Musée d'Art Sacré may charge a small admission. Check current pricing before you go, as it can change.
   - q: When is the best time to visit to avoid crowds?
@@ -62,7 +62,7 @@ faq:
     a: The Théâtres Romains de Fourvière (Roman amphitheater ruins) are a short walk downhill, and Vieux Lyon's Renaissance streets are easily reached back down via the funicular or the stairways.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -93,5 +93,5 @@ Entry to the basilica itself is free, so there's no ticket queue to plan around.
 
 If you plan to see the crypt, the art museum, and the Roman ruins as well, treat it as a half-day hillside outing rather than a quick photo stop. Most visitors underestimate how much there is to see once you're actually up there. Cash isn't really needed for the basilica itself, though the museum and any gift shop items may involve a small entry or purchase, so it's worth carrying a card or a little cash regardless.
 
-The funicular runs on the same ticketing system as Lyon's metro and buses (TCL), so a standard transit ticket or Lyon City Card covers it. Don't pay a separate cash fare at the base station if you already have transit tickets.
+The funicular runs on the same ticketing system as Lyon's metro and buses (TCL), so a standard transit ticket or Lyon City Card covers it. It is closed for works from April 12 to June 14, 2027. Don't pay a separate cash fare at the base station if you already have transit tickets.
 

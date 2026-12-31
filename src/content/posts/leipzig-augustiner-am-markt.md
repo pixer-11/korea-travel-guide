@@ -76,44 +76,29 @@ quickAnswer: >-
   10pm, when it is at its busiest.
 faq:
   - q: When is the quietest time to visit Augustiner Am Markt?
-    a: >-
-      On weekdays it is calmest between 10am and 12pm. Try not to arrive on a
-      weekend between 1pm and 10pm, which is its busiest stretch. If you are
-      visiting on a Saturday or Sunday, arriving when it opens at 10am is your
-      best bet.
+    a: On weekdays it is calmest between 10am and 12pm. Try not to arrive on a weekend between 1pm and 10pm, which is its busiest stretch. If you are visiting on a Saturday or Sunday, arriving when it opens at 10am is your best bet, though warm food starts at noon.
   - q: What are the opening hours?
-    a: >-
-      It is open daily from 10am to midnight, Monday through Sunday, with no
-      closing day.
+    a: It is open daily from 10am to midnight, Monday through Sunday, with no closing day.
   - q: How do I get there by public transport?
-    a: >-
-      Take the S-Bahn through the City-Tunnel to Leipzig Markt station, which
-      comes up onto the square. From Leipzig Hauptbahnhof it is about a
-      ten-minute walk south through the old town.
+    a: Take the S-Bahn through the City-Tunnel to Leipzig Markt station, which comes up onto the square. From Leipzig Hauptbahnhof it is about a ten-minute walk south through the old town.
   - q: What kind of food does it serve?
-    a: >-
-      It is a Bavarian-style restaurant serving traditional sausages, cold snack
-      boards, beer and pastries. Expect hearty food meant for sharing, at
-      mid-range prices.
+    a: It is a Bavarian-style restaurant serving traditional sausages, cold snack boards, beer and pastries. Expect hearty food meant for sharing, at mid-range prices.
   - q: What else is nearby?
-    a: >-
-      The Altes Rathaus is directly across the square. Mädler-Passage with
-      Auerbachs Keller, the Thomaskirche and the Nikolaikirche are all within
-      about five minutes on foot.
+    a: The Altes Rathaus is directly across the square. Mädler-Passage with Auerbachs Keller, the Thomaskirche and the Nikolaikirche are all within about five minutes on foot.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-05'
+updatedDate: '2027-01-01'
 ---
 
 ## A Munich beer hall facing Leipzig's Old Town Hall
 
 Look across the square from the door. The long Renaissance front of the Altes Rathaus, built in the 1550s, fills the view, with its clock tower set off-centre. Augustiner Am Markt sits at Markt 5-6, on the busiest stretch of Leipzig's old centre.
 
-Inside, the room is colourful and bright, not the dark wood cave you might expect from a Bavarian name. The menu keeps to what the beer-hall tradition does well: sausages, cold snack boards, beer and pastries. It is one of the most-reviewed places to eat on the square, and prices are mid-range.
+Inside, the room is colourful and bright, not the dark wood cave you might expect from a Bavarian name. The menu sticks to what the beer-hall tradition does well, from sausages and cold snack boards to Saxon specialities and brewhouse classics, with beer and pastries too. It is one of the most-reviewed places to eat on the square, and prices are mid-range.
 
 ## What to put on the table
 
-The kitchen keeps to a short list. This is food for sharing over a beer, not a long tasting menu. Here is what to build a meal around:
+The kitchen cooks Bavarian tavern food, Saxon specialities and brewhouse classics. This is food for sharing over a beer, not a long tasting menu. Here is what to build a meal around:
 
 - **Sausages.** These are the core of the menu and the easiest thing to order if you are unsure.
 - **A cold snack board.** In Bavaria this is called a *Brotzeit*, a plate of cold things meant to be picked at slowly between rounds.
@@ -124,7 +109,7 @@ A board plus a round of sausages works well for two people. Order a second round
 
 ## Timing your table
 
-The doors open at 10am every day and close at midnight, seven days a week. Those long hours make it easy to come at an off moment.
+The doors open at 10am every day and close at midnight, seven days a week. Those long hours make it easy to come at an off moment, with warm food served from noon.
 
 The quietest stretch on weekdays runs from 10am to 12pm. That is the time for a coffee and pastry with a clear view of the square. Try not to arrive on a weekend between 1pm and 10pm, when the place is at its busiest and finding a table gets harder. If a Saturday is your only option, come at 10am opening and you will beat the lunch rush.
 

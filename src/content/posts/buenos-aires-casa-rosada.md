@@ -36,39 +36,21 @@ place:
 tags:
   - buenos aires
   - Casa Rosada and Plaza de Mayo
-quickAnswer: >-
-  Casa Rosada is Argentina's presidential palace, on the east side of Plaza de
-  Mayo in Buenos Aires' Monserrat district, at Balcarce 78. You can see the pink
-  façade and the Evita balcony from the square at any time. Getting inside means
-  a guided tour booked through the official Casa Rosada website, so reserve
-  ahead and bring your passport.
+quickAnswer: Casa Rosada is Argentina's presidential palace, on the east side of Plaza de Mayo in Buenos Aires' Monserrat district, at Balcarce 78. You can see the pink façade and the Evita balcony from the square at any time. The official Casa Rosada website offers guided tours of the palace to school groups and shows no booking for individual visitors. What everybody can enter is the Museo Casa Rosada behind the palace, open Wednesday to Sunday.
 faq:
   - q: Can you go inside Casa Rosada?
-    a: >-
-      Yes, but only on a guided tour. Book a slot through the official Casa
-      Rosada website and bring the passport or ID that matches your booking.
+    a: 'Not on an individual booking: the official website offers guided tours of the palace to school groups. Everybody can enter the Museo Casa Rosada behind the palace, from Av. Paseo Colón 100, Wednesday to Sunday.'
   - q: How do I get to Casa Rosada by Subte?
-    a: >-
-      Take Line A to Plaza de Mayo, Line D to Catedral or Line E to Bolívar. All
-      three stations come up on Plaza de Mayo, right across from the palace.
+    a: Take Line A to Plaza de Mayo, Line D to Catedral or Line E to Bolívar. All three stations come up on Plaza de Mayo, right across from the palace.
   - q: How long should I spend there?
-    a: >-
-      The guided tour takes about an hour. Add another hour or two if you want
-      to see the Museo Casa Rosada behind the palace, plus the cathedral and the
-      Cabildo on the square.
+    a: Half an hour is plenty for the façade from the square. Allow an hour or two for the Museo Casa Rosada behind the palace, and more if you add the cathedral and the Cabildo on the square.
   - q: Why is Casa Rosada pink?
-    a: >-
-      There are two popular stories. One says it mixes Federalist red with
-      Unitarian white as a sign of unity. The other says the old whitewash was
-      mixed with ox blood.
+    a: There are two popular stories. One says it mixes Federalist red with Unitarian white as a sign of unity. The other says the old whitewash was mixed with ox blood.
   - q: What else is nearby?
-    a: >-
-      The Catedral Metropolitana, the Cabildo and the Pirámide de Mayo are all
-      on Plaza de Mayo. Avenida de Mayo and Café Tortoni are to the west, and
-      Puerto Madero is a few blocks east.
+    a: The Catedral Metropolitana, the Cabildo and the Pirámide de Mayo are all on Plaza de Mayo. Avenida de Mayo and Café Tortoni are to the west, and Puerto Madero is a few blocks east.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-26'
+updatedDate: '2027-01-01'
 ---
 
 ## A pink palace that still runs the country
@@ -77,25 +59,23 @@ Casa Rosada is a working office. The president of Argentina governs from here, s
 
 The colour has two popular explanations. One is political: red for the Federalists, white for the Unitarians, mixed as a gesture of unity. The other is practical: whitewash cut with ox blood. The current building dates to the late 19th century, when architect Francesco Tamburini joined two older structures behind one façade.
 
-## Inside on a guided tour
+## The halls and the museum
 
-The interior is open only on guided tours. The route covers the ceremonial halls:
+Inside the palace are the ceremonial halls:
 
 - **Salón de los Bustos**: marble busts of past presidents
 - **Salón Blanco**: the white-and-gold room used for swearing-in ceremonies
 - **Patio de las Palmeras**: a palm-lined courtyard at the centre of the building
 - **The balcony**: where Juan and Eva Perón addressed the crowds below, later recreated for the film *Evita*
 
-Plan on about an hour. Tour days and slots change, so check the official site for current times. Behind the palace, the Museo Casa Rosada sits in the excavated brick vaults of the old Taylor Customs House. Its centrepiece is David Alfaro Siqueiros' mural *Ejercicio Plástico*.
+Behind the palace, the Museo Casa Rosada sits in the excavated brick vaults of the old Taylor Customs House. Its centrepiece is David Alfaro Siqueiros' mural *Ejercicio Plástico*.
 
-## Getting past the gate
+## Good to know before you go
 
 Security here works like a government building, because that is what it is.
 
-- **Book online**: reserve through the official Casa Rosada website before you go. Slots fill fast, especially at weekends.
-- **Carry your passport**: the name on the booking has to match your ID.
-- **Pack light**: you'll go through a bag check, and large bags cause delays.
-- **Expect closures**: official events can cancel tours with little warning, so check the site the morning of your visit.
+- **Go in at Paseo Colón**: the museum entrance is at Av. Paseo Colón 100, and admission is free.
+- **Pack light**: small bags are recommended in the museum.
 - **Watch the guard**: the Granaderos a Caballo stand at the entrances in uniforms modelled on those of General San Martín's regiment.
 
 On Thursday afternoons the Madres de Plaza de Mayo walk their circle around the Pirámide de Mayo, as they have since 1977. Watch quietly and keep your camera lowered. Expect the square to be fenced off on demonstration days.

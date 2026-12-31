@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: lyon-basilica-of-notre-dame-of-fourviere
-srcHash: '1c4b1a74c00d'
+srcHash: '65f9f33101de'
 title: 'Basílica de Notre-Dame de Fourvière: Guía de viaje de Lyon'
 description: Encaramada sobre el casco antiguo de Lyon, la Basílica de Notre-Dame de Fourvière es una iglesia del siglo XIX de entrada gratuita y ricamente decorada, que se disfruta mejor temprano por la mañana (antes de las 10h), o al atardecer entre semana, para evitar la avalancha de autocares turísticos y disfrutar de la luz sobre la ciudad y los Alpes.
 quickAnswer: 'Encaramada sobre el casco antiguo de Lyon, la Basílica de Notre-Dame de Fourvière es una iglesia del siglo XIX de entrada gratuita y ricamente decorada, que se disfruta mejor temprano por la mañana (antes de las 10h), o al atardecer entre semana, para evitar la avalancha de autocares turísticos y disfrutar de la luz sobre la ciudad y los Alpes. Toma el funicular ("la Ficelle") desde la estación de metro Vieux Lyon hasta la parada Fourvière: el trayecto dura dos minutos y te ahorra una subida empinada. Calcula entre 45 y 60 minutos para el interior y la terraza, más si añades el pequeño museo de arte sacro o los teatros romanos de al lado.'
 faq:
   - q: ¿Cómo se llega a la Basílica de Fourvière desde el centro de Lyon?
-    a: Toma el metro hasta Vieux Lyon (Línea D) y luego sube en el funicular ('la Ficelle') hasta la parada Fourvière, un trayecto de unos dos minutos. Un billete de transporte TCL estándar cubre el funicular.
+    a: Toma el metro hasta Vieux Lyon (Línea D) y luego sube en el funicular ('la Ficelle') hasta la parada Fourvière, un trayecto de unos dos minutos. Un billete de transporte TCL estándar cubre el funicular. El funicular está cerrado por obras del 12 de abril al 14 de junio de 2027.
   - q: ¿Es gratis entrar en la basílica?
     a: Sí, la entrada a la nave y a la cripta de la basílica es gratuita. El Musée d'Art Sacré anexo puede tener una entrada con un pequeño coste; conviene comprobar el precio actual antes de ir, ya que puede cambiar.
   - q: ¿Cuál es el mejor momento para visitarla y evitar las multitudes?
@@ -50,4 +50,4 @@ La entrada a la basílica en sí es gratuita, así que no hay cola de taquilla q
 
 Dado lo firmemente que forma parte del circuito turístico, la jugada más inteligente no es buscar una entrada secreta, sino simplemente ajustar el horario: ve a primera hora de la mañana o hacia el atardecer en lugar del pico del mediodía, cuando descargan los autocares. Si planeas ver también la cripta, el museo de arte y las ruinas romanas, trátalo como una excursión de medio día en la colina en lugar de una parada rápida para fotos; la mayoría de los visitantes subestima cuánto hay por ver una vez que estás allí arriba.
 
-No hace falta llevar efectivo para la basílica en sí, aunque el museo o algún artículo de la tienda de regalos pueden requerir una pequeña entrada o compra, así que conviene llevar tarjeta o algo de efectivo de todos modos. El funicular funciona con el mismo sistema de billetaje que el metro y los autobuses de Lyon (TCL), así que un billete de transporte estándar o la Lyon City Card lo cubren; no pagues una tarifa aparte en efectivo en la estación base si ya tienes billetes de transporte.
+No hace falta llevar efectivo para la basílica en sí, aunque el museo o algún artículo de la tienda de regalos pueden requerir una pequeña entrada o compra, así que conviene llevar tarjeta o algo de efectivo de todos modos. El funicular funciona con el mismo sistema de billetaje que el metro y los autobuses de Lyon (TCL), así que un billete de transporte estándar o la Lyon City Card lo cubren; no pagues una tarifa aparte en efectivo en la estación base si ya tienes billetes de transporte. El funicular está cerrado por obras del 12 de abril al 14 de junio de 2027.

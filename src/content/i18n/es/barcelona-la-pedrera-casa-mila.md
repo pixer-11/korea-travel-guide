@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: barcelona-la-pedrera-casa-mila
-srcHash: '18063b2c3564'
+srcHash: 'ddba4710cd91'
 title: 'La Pedrera - Casa Milà: Guía de viaje de Barcelona (4.6★)'
 description: La Pedrera (Casa Milà) es el edificio de apartamentos de Gaudí con fachada ondulante de piedra situado en Passeig de Gràcia 92. Abre de 9:00 a 18:30 en invierno y de 9:00 a 20:30 desde finales de febrero hasta principios de noviembre. Ve a la hora de apertura para ver la terraza de la azotea y el ático antes de que lleguen las multitudes del fin de semana. 4.6★ (116.868 reseñas). Qué dicen los visitantes, horarios y consejos.
 quickAnswer: La Pedrera (Casa Milà) es el edificio de apartamentos de Gaudí con fachada ondulante de piedra situado en Passeig de Gràcia 92. Abre de 9:00 a 18:30 en invierno y de 9:00 a 20:30 desde finales de febrero hasta principios de noviembre. Ve a la hora de apertura para ver la terraza de la azotea y el ático antes de que lleguen las multitudes del fin de semana. Calcula entre 1,5 y 2 horas, y reserva tu entrada con hora fija en línea antes de ir, ya que es uno de los lugares más visitados de Barcelona, no un hallazgo escondido.
 faq:
   - q: ¿Cuál es el horario de La Pedrera?
-    a: Desde principios de noviembre hasta finales de febrero, el horario diurno es de 9:00 a 18:30, con visitas nocturnas aparte de 19:00 a 23:00. Desde finales de febrero hasta principios de noviembre, el horario diurno es de 9:00 a 20:30 y el de las visitas nocturnas, de 20:40 a 22:20. La Pedrera está cerrada del 11 al 17 de enero de 2027, ambos inclusive.
+    a: Desde principios de noviembre hasta finales de febrero, el horario diurno es de 9:00 a 18:30, con visitas nocturnas aparte de 19:00 a 23:00. Desde finales de febrero hasta principios de noviembre, el horario diurno es de 9:00 a 20:30 y el de las visitas nocturnas, de 20:40 a 22:20. La Pedrera cierra una semana en enero (en 2027, del 11 al 17 de enero).
   - q: ¿Cuál es el momento más tranquilo para visitarla?
     a: Los momentos más tranquilos son justo a la apertura y por la tarde-noche cuando hay visitas nocturnas. El tramo más concurrido, sobre todo los fines de semana, es de 11:00 a 19:00, así que merece la pena reservar a primera hora.
   - q: ¿Cómo llego a La Pedrera en metro?
@@ -38,7 +38,7 @@ Ambas te dejan justo en la calle comercial más elegante de Barcelona, así que 
 
 ## Cuándo ir
 
-La Pedrera no tiene día de cierre semanal, lo que ofrece más flexibilidad que la mayoría de los monumentos de Barcelona. Está cerrada del 11 al 17 de enero de 2027, ambos inclusive. El patrón de afluencia habitual es constante: hay calma justo a la apertura y de nuevo por la tarde-noche, mientras que la avalancha se instala de 11:00 a 19:00 los fines de semana —justamente la franja que conviene evitar si es posible.
+La Pedrera no tiene día de cierre semanal, lo que ofrece más flexibilidad que la mayoría de los monumentos de Barcelona. Cierra una semana en enero (en 2027, del 11 al 17 de enero). El patrón de afluencia habitual es constante: hay calma justo a la apertura y de nuevo por la tarde-noche, mientras que la avalancha se instala de 11:00 a 19:00 los fines de semana —justamente la franja que conviene evitar si es posible.
 
 A primera hora también puedes disfrutar de una luz matutina más suave en la terraza. La visita guiada Night Experience, que se ofrece por separado, termina con un espectáculo audiovisual en la azotea, con un ambiente totalmente distinto al del mediodía.
 

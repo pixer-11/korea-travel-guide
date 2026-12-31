@@ -51,30 +51,18 @@ quickAnswer: >-
   early in the morning or after dark if you want it nearly to yourself.
 faq:
   - q: Where exactly is Kornmarkt in Heidelberg?
-    a: >-
-      It is in the Altstadt, one short block east of the Marktplatz and the
-      Heiliggeistkirche, directly below Heidelberg Castle. The Old Bridge is
-      about a five-minute walk north.
+    a: It is in the Altstadt, one short block east of the Marktplatz and the Heiliggeistkirche, directly below Heidelberg Castle. The Old Bridge is about a five-minute walk north.
   - q: Is Kornmarkt open at night?
-    a: >-
-      Yes. It is a public square and open 24 hours. After dark the castle above
-      is usually floodlit, which makes it a good evening photo spot.
+    a: Yes. It is a public square and open 24 hours. After dark the castle above is usually floodlit, which makes it a good evening photo spot.
   - q: How do I get from Kornmarkt up to the castle?
-    a: >-
-      Take the Bergbahn funicular from its Kornmarkt station on the edge of the
-      square, or walk up the steep Burgweg footpath, which starts nearby. Check
-      the official Bergbahn site for current fares and times.
+    a: Take the Bergbahn funicular from its Kornmarkt station on the edge of the square, or walk up the steep Burgweg footpath, which starts nearby. From 4 October 2027 to 7 April 2028 a replacement bus runs instead of the funicular. Check the official Bergbahn site for current fares and times.
   - q: How long should I spend at Kornmarkt?
-    a: >-
-      About 15–30 minutes for the Madonna column and the castle view. Most
-      people combine it with the Marktplatz and a castle visit.
+    a: About 15–30 minutes for the Madonna column and the castle view. Most people combine it with the Marktplatz and a castle visit.
   - q: What is the statue in the middle of Kornmarkt?
-    a: >-
-      It is the Kornmarkt Madonna, an early-18th-century Baroque statue of Mary
-      standing on a column above a fountain.
+    a: It is the Kornmarkt Madonna, an early-18th-century Baroque statue of Mary standing on a column above a fountain.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-13'
+updatedDate: '2027-01-01'
 ---
 
 ## A square tilted toward the castle

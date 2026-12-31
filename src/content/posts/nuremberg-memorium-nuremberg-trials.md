@@ -25,23 +25,14 @@ gallery:
 place:
   id: ChIJ_d3zJlpWn0cRvHffruH1lvo
   name: Memorium Nuremberg Trials
-  address: 'Bärenschanzstraße 72, 90429 Nürnberg, Germany'
+  address: Bärenschanzstraße 72, 90429 Nürnberg, Germany
   rating: 4.6
   userRatingsTotal: 6509
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=18056890105638909884&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=18056890105638909884&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 49.454393599999996
   lng: 11.0482094
   phone: +49 911 23128614
-  openingHours:
-    - 'Monday: 9:00 AM – 6:00 PM'
-    - 'Tuesday: Closed'
-    - 'Wednesday: 9:00 AM – 6:00 PM'
-    - 'Thursday: 9:00 AM – 6:00 PM'
-    - 'Friday: 9:00 AM – 6:00 PM'
-    - 'Saturday: 10:00 AM – 6:00 PM'
-    - 'Sunday: 10:00 AM – 6:00 PM'
   busyness:
     updated: 2026-10-02T00:00:00.000Z
     weekdayBusy:
@@ -58,46 +49,25 @@ place:
       - 15
       - 16
     venueId: ven_6f766c31487572666648765263306e57706c4a7a33645f4a496843
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - nuremberg
   - hidden gem
-quickAnswer: >-
-  Memorium Nuremberg Trials is the exhibition and visitor entrance for Courtroom
-  600 in Nuremberg's Palace of Justice, at Bärenschanzstraße 72 in the city's
-  western Gostenhof/Bärenschanze area, a short walk from Bärenschanze U-Bahn
-  station (U1). It opens 9am–6pm Monday and Wednesday to Friday and 10am–6pm on
-  weekends, and it is closed on Tuesdays. Weekends between 11am and 5pm are the
-  busiest stretch, so come on a weekday or be there when the doors open at 10am
-  on a weekend.
+quickAnswer: Memorium Nuremberg Trials is the exhibition and visitor entrance for Courtroom 600 in Nuremberg's Palace of Justice, at Bärenschanzstraße 72 in the city's western Gostenhof/Bärenschanze area, a short walk from Bärenschanze U-Bahn station (U1). From November to March it opens 10am–6pm Wednesday to Monday, and from April to October 9am–6pm Monday and Wednesday to Friday and 10am–6pm on weekends. It is closed on Tuesdays. Weekends between 11am and 5pm are the busiest stretch, so come on a weekday or be there when the doors open at 10am on a weekend.
 faq:
   - q: How do I get to the Memorium Nuremberg Trials?
-    a: >-
-      Take the U1 from Nürnberg Hauptbahnhof towards Fürth and get off at
-      Bärenschanze. From there it is a short walk to the entrance at
-      Bärenschanzstraße 72, on the side of the Palace of Justice.
+    a: Take the U1 from Nürnberg Hauptbahnhof towards Fürth and get off at Bärenschanze. From there it is a short walk to the entrance at Bärenschanzstraße 72, on the side of the Palace of Justice.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekends between 11am and 5pm are the busiest stretch, so avoid those
-      hours if you can. Your best options are a weekday visit (Monday or
-      Wednesday to Friday, from 9am) or arriving at 10am when the doors open on
-      a weekend.
+    a: Weekends between 11am and 5pm are the busiest stretch, so avoid those hours if you can. Your best options are a weekday visit (Monday or Wednesday to Friday, from opening time) or arriving at 10am when the doors open on a weekend.
   - q: Is it open every day?
-    a: >-
-      No. It is closed on Tuesdays. It opens 9am–6pm on Monday and Wednesday to
-      Friday, and 10am–6pm on Saturday and Sunday.
+    a: No. It is closed on Tuesdays. From November to March it opens 10am–6pm Wednesday to Monday. From April to October it opens 9am–6pm on Monday and Wednesday to Friday, and 10am–6pm on Saturday and Sunday.
   - q: How long should I spend there?
-    a: >-
-      Plan on about one and a half to two hours. That covers the exhibition on
-      the upper floor and time in Courtroom 600 itself.
+    a: Plan on about one and a half to two hours. That covers the exhibition on the upper floor and time in Courtroom 600 itself.
   - q: Can I actually go into Courtroom 600?
-    a: >-
-      Usually, yes. The courtroom stopped hosting regular trials in 2020 and is
-      now part of the memorial. Occasional closures for official events are
-      announced on the Museen der Stadt Nürnberg website, so check before you
-      go.
+    a: Usually, yes. The courtroom stopped hosting regular trials in 2020 and is now part of the memorial. Occasional closures for official events are announced on the Museen der Stadt Nürnberg website, so check before you go.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-13'
+updatedDate: '2027-01-01'
 ---
 
 ## A courtroom that changed international law
@@ -129,13 +99,13 @@ The U1 is the simplest route. From Nürnberg Hauptbahnhof, take the U1 towards F
 
 From the Old Town you can also walk west out past Plärrer, which takes about half an hour. It is an ordinary residential and commercial stretch, not a scenic one, so most people take the train.
 
-If you want a full day on this period of history, pair the Memorium with the Documentation Center Nazi Party Rally Grounds in the southeast of the city. Check its current status before you go, because it has been undergoing major renovation.
+If you want a full day on this period of history, pair the Memorium with the Documentation Center Nazi Party Rally Grounds in the southeast of the city. Its new permanent exhibition is open, and the whole centre is accessible to visitors again.
 
 ## Timing your visit around the crowds
 
 This is one of Nuremberg's most visited historic sites, so plan around the crowds. Weekends from 11am to 5pm are the forecast busy period. That is when the courtroom fills with groups and the exhibition panels have people three deep in front of them.
 
-- **Weekdays:** doors open at 9am on Monday, Wednesday, Thursday and Friday.
+- **Weekdays:** come at opening time on Monday, Wednesday, Thursday or Friday.
 - **Weekends:** doors open at 10am, so arriving at opening gets you in ahead of the busy window.
 - **Tuesday:** closed all day. This is the mistake that catches people, because many travellers assume a Monday closure instead.
 

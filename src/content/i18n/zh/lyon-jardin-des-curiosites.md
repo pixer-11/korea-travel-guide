@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: lyon-jardin-des-curiosites
-srcHash: '0fb1de8d1b05'
+srcHash: 'e00e5e9dd001'
 title: 奇趣花园(Jardin des Curiosités):里昂旅行指南 (4.7★)
 description: 奇趣花园(Jardin des Curiosités)是位于里昂富维耶区(Fourvière)山顶的一座小花园(8 Pl. de l'Abbé Larue,69005)。4.7★(2,166条评价)。游客怎么说、开放时间与实用建议。
 quickAnswer: 奇趣花园(Jardin des Curiosités)是里昂富维耶区(Fourvière)山顶的一座小花园(地址:8 Pl. de l'Abbé Larue,69005),可俯瞰索恩河(Saône)与全城屋顶的壮阔景色。花园每天8:00开放，5月至9月22:00关闭，其余月份19:00关闭。无论哪天，8:00–12:00都是最清静的时段。周末从下午1点起会变得热闹起来。建议带上野餐食物，坐在层层叠叠的草坪上，顺路再逛一逛旧里昂(Vieux Lyon)。
@@ -28,7 +28,7 @@ faq:
 
 花园位于Place de l'Abbé Larue 8号，坐落在旧里昂(Vieux Lyon)与富维耶圣母大教堂(Fourvière basilica)之间的山坡上。大多数游客会从旧里昂地铁站(Vieux Lyon metro station,D线)出发，穿过老城狭窄的街巷步行上山。
 
-也可以选择从旧里昂站(Vieux Lyon station)搭乘富维耶缆车(Fourvière funicular)直达大教堂，再沿着穿廊(traboules)和阶梯小巷一路下行。从旧里昂(Vieux Lyon)步行上山需要15–20分钟，坡度相当陡，建议穿一双好走的鞋。
+也可以选择从旧里昂站(Vieux Lyon station)搭乘富维耶缆车(Fourvière funicular)直达大教堂，再沿着穿廊(traboules)和阶梯小巷一路下行。缆车在2027年4月12日至6月14日因施工停运。从旧里昂(Vieux Lyon)步行上山需要15–20分钟，坡度相当陡，建议穿一双好走的鞋。
 
 ## 你会看到什么
 

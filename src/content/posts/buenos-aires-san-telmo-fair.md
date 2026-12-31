@@ -31,20 +31,21 @@ place:
   lng: -58.371905
   phone: +54 9 11 6201-1871
   openingHours:
-    - "Monday: Closed"
-    - "Tuesday: Closed"
-    - "Wednesday: Closed"
-    - "Thursday: Closed"
-    - "Friday: Closed"
-    - "Saturday: Closed"
-    - "Sunday: 9:00 AM – 6:30 PM"
+    - 'Monday: Closed'
+    - 'Tuesday: Closed'
+    - 'Wednesday: Closed'
+    - 'Thursday: Closed'
+    - 'Friday: Closed'
+    - 'Saturday: Closed'
+    - 'Sunday: 10:00 AM – 5:00 PM'
+  hoursSource: https://buenosaires.gob.ar/cultura/museos/buenos-aires-museo/ferias-permanentes-de-san-pedro-telmo
 tags:
   - buenos aires
   - local market
-quickAnswer: San Telmo Fair (Feria de San Telmo) is a Sunday-only street market on Calle Defensa in San Telmo, Buenos Aires, with stalls of antiques, handicrafts, vintage clothing and knick-knacks stretching down from near Plaza de Mayo to Plaza Dorrego and beyond. It runs Sundays 9:00 AM – 6:30 PM and is closed the rest of the week. Give it three to four hours, start at the Plaza de Mayo end, and walk south.
+quickAnswer: San Telmo Fair (Feria de San Telmo) is a Sunday-only street market on Calle Defensa in San Telmo, Buenos Aires, with stalls of antiques, handicrafts, vintage clothing and knick-knacks stretching down from near Plaza de Mayo to Plaza Dorrego and beyond. The antiques fair on Plaza Dorrego runs Sundays 10:00 AM – 5:00 PM, and the stalls along Defensa keep their own hours. Give it three to four hours, start at the Plaza de Mayo end, and walk south.
 faq:
   - q: What days is the San Telmo Fair open?
-    a: Only Sundays. It runs 9:00 AM – 6:30 PM on Sunday and is closed Monday to Saturday. Hours can change, so check before you go.
+    a: Only Sundays. The antiques fair on Plaza Dorrego runs 10:00 AM – 5:00 PM, and the stalls along Defensa keep their own hours. The fair is closed Monday to Saturday. Hours can change, so check before you go.
   - q: How do I get to the San Telmo Fair by Subte?
     a: Take Line A to Perú or Line D to Catedral, both at Plaza de Mayo, and walk to the north end of Calle Defensa. Line E (Belgrano or Independencia) and Line C (San Juan) leave you closer to the middle and south of the fair.
   - q: How long should I spend at the fair?
@@ -55,7 +56,7 @@ faq:
     a: The Mercado de San Telmo (1897), El Zanjón de Granados at Defensa 755, Parque Lezama, the Museo de Arte Moderno on Avenida San Juan, and Plaza de Mayo with the Casa Rosada.
 aiGenerated: true
 draft: false
-updatedDate: "2026-10-27"
+updatedDate: '2027-01-01'
 ---
 ## A street that only exists on Sundays
 

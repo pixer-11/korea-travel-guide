@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: heidelberg-vetter-s-alt-heidelberger-brauhaus
-srcHash: '6fa70fcf2fc5'
+srcHash: 'c20233c982c8'
 title: 'Vetter''s Alt Heidelberger Brauhaus: dónde comer en Heidelberg'
 description: 'En el número 9 de la Steingasse, en pleno casco antiguo (Altstadt) de Heidelberg y a pocos pasos del Puente Viejo, la tradicional cervecería Vetter''s Alt Heidelberger Brauhaus sirve cerveza de barril de elaboración propia con salchichas, escalopes y pretzels a precios moderados. Valoración de 4.6★ (6,676 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En el número 9 de la Steingasse, en pleno casco antiguo (Altstadt) de Heidelberg y a pocos pasos del Puente Viejo, se encuentra Vetter's Alt Heidelberger Brauhaus, una cervecería tradicional que sirve su propia cerveza de barril con salchichas, escalopes y pretzels a precios moderados. Abre todos los días a las 11am. Entre semana resulta más fácil conseguir mesa. Conviene evitar el fin de semana entre la 1pm y las 11pm, cuando registra su máxima afluencia.
+quickAnswer: En el número 9 de la Steingasse, en pleno casco antiguo (Altstadt) de Heidelberg y a pocos pasos del Puente Viejo, se encuentra Vetter's Alt Heidelberger Brauhaus, una cervecería tradicional que sirve su propia cerveza de barril con salchichas, escalopes y pretzels a precios moderados. Abre todos los días a las 11:30am. Entre semana resulta más fácil conseguir mesa. Conviene evitar el fin de semana entre la 1pm y las 11pm, cuando registra su máxima afluencia.
 faq:
   - q: ¿Cuándo hay menos gente en Vetter's Alt Heidelberger Brauhaus?
-    a: Las franjas más tranquilas van de 11am a 1pm y de 10pm a 11pm entre semana, y de 11am a 12pm en fin de semana. Lo mejor es evitar el sábado y el domingo entre la 1pm y las 11pm, el periodo de mayor afluencia. Si solo puede ir en fin de semana, llegue a la apertura de las 11am y se adelantará a la avalancha.
+    a: Las franjas más tranquilas van de 11:30am a 1pm y de 10pm a 11pm entre semana, y de 11:30am a 12pm en fin de semana. Lo mejor es evitar el sábado y el domingo entre la 1pm y las 11pm, el periodo de mayor afluencia. Si solo puede ir en fin de semana, llegue a la apertura de las 11:30am y se adelantará a la avalancha.
   - q: ¿Cuál es el horario de apertura?
-    a: Abre todos los días a las 11am. De domingo a jueves cierra a medianoche, y los viernes y sábados, a la 1am.
+    a: Abre todos los días a las 11:30am. De domingo a jueves cierra a medianoche, y los viernes y sábados, a la 1am.
   - q: ¿Cómo se llega desde Bismarckplatz?
     a: Camine hacia el este por la Hauptstraße hasta la plaza del Mercado (Marktplatz) y, una vez allí, tome la Steingasse en dirección al río. El número 9 queda más o menos a mitad de la calle, cerca del Puente Viejo (Alte Brücke). A pie se tarda entre 15 y 20 minutos. Otra opción es el autobús hasta la parada Rathaus/Bergbahn, a un corto paseo del local.
   - q: ¿Qué conviene pedir?
@@ -54,11 +54,11 @@ Si va en grupo un fin de semana por la noche, procure reservar con antelación. 
 
 ## Elegir la hora
 
-Vetter's abre todos los días a las 11am. De domingo a jueves cierra a medianoche, y los viernes y sábados, a la 1am. Con un horario tan amplio, la elección depende sobre todo del bullicio que esté dispuesto a soportar.
+Vetter's abre todos los días a las 11:30am. De domingo a jueves cierra a medianoche, y los viernes y sábados, a la 1am. Con un horario tan amplio, la elección depende sobre todo del bullicio que esté dispuesto a soportar.
 
-Lo más sencillo es ir entre semana: las franjas de 11am a 1pm y de 10pm a 11pm son las más tranquilas. Lo que hay que evitar son las horas punta del fin de semana. Los sábados y domingos, entre la 1pm y las 11pm, el local se llena y encontrar sitio para un grupo se complica.
+Lo más sencillo es ir entre semana: las franjas de 11:30am a 1pm y de 10pm a 11pm son las más tranquilas. Lo que hay que evitar son las horas punta del fin de semana. Los sábados y domingos, entre la 1pm y las 11pm, el local se llena y encontrar sitio para un grupo se complica.
 
-Si el fin de semana es su única oportunidad, almuerce a las 11am, nada más abrir, y se adelantará a la avalancha de la 1pm. Los viernes y sábados, la ampliación del horario hasta la 1am permite tomar la última copa después de haber cenado en otro sitio.
+Si el fin de semana es su única oportunidad, almuerce a las 11:30am, nada más abrir, y se adelantará a la avalancha de la 1pm. Los viernes y sábados, la ampliación del horario hasta la 1am permite tomar la última copa después de haber cenado en otro sitio.
 
 ## Cómo llegar y qué hay cerca
 
@@ -70,5 +70,5 @@ Hacer un alto aquí para tomar una cerveza encaja fácilmente en la visita a los
 
 - **Puente Viejo (Alte Brücke)**, al pie de la Steingasse, con vistas al otro lado del Néckar
 - **Iglesia del Espíritu Santo y plaza del Mercado**, en lo alto de la calle
-- **Castillo de Heidelberg**, al que se sube en el funicular Bergbahn desde Kornmarkt, justo al sur de la plaza
+- **Castillo de Heidelberg**, al que se sube en el funicular Bergbahn desde Kornmarkt, justo al sur de la plaza (el funicular está cerrado del 4 de octubre de 2027 al 7 de abril de 2028)
 - **Camino de los Filósofos (Philosophenweg)**, el sendero de ladera al otro lado del puente, desde donde se obtiene la mejor vista del casco antiguo

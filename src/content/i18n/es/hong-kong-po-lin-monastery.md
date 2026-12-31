@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: hong-kong-po-lin-monastery
-srcHash: 'f6ab0fcba62c'
+srcHash: 'a903de7ed7b1'
 title: 'Monasterio Po Lin: Guía de viaje de Hong Kong (4,5★)'
 description: 'El Monasterio Po Lin, en la isla de Lantau, abre todos los días de 9:00 a 18:00. Para visitarlo con calma, tome el autobús 23 desde Tung Chung y recorra el monasterio antes de que el Gran Buda abra a las 10:00. 4,5★ (10.605 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Monasterio Po Lin, en la isla de Lantau, abre todos los días de 9:00 a 18:00. Los fines de semana hay más grupos de 10:00 a 16:00. Tome el autobús 23 desde Tung Chung para visitar primero el monasterio y subir al Gran Buda a las 10:00. Si va por la tarde, empiece la subida hacia las 16:00, ya que el acceso cierra a las 17:30. Reserve medio día para el trayecto en teleférico y la subida de los 268 escalones hasta el Buda Tian Tan.
 faq:
   - q: ¿Cuál es el horario del Monasterio Po Lin?
-    a: El monasterio abre todos los días de 9:00 a 18:00. El teleférico suele funcionar de 10:00 a 18:00 entre semana y de 9:00 a 18:30 los fines de semana y festivos. Consulte el calendario de mantenimiento antes de viajar. Del 12 al 15 de enero de 2027 no habrá servicio de teleférico, aunque la aldea seguirá abierta.
+    a: El monasterio abre todos los días de 9:00 a 18:00. El teleférico suele funcionar de 10:00 a 18:00 entre semana y de 9:00 a 18:30 los fines de semana y festivos. Consulte el calendario de mantenimiento antes de viajar. En los días de revisión programada (del 12 al 15 de enero en 2027) no hay servicio de teleférico, aunque la aldea sigue abierta.
   - q: ¿Cuándo es el momento más tranquilo para visitarlo?
     a: Entre semana suele haber menos gente de 9:00 a 11:00 y de 17:00 a 18:00. Los fines de semana, las horas más tranquilas son de 9:00 a 10:00 y de 17:00 a 18:00.
   - q: ¿Cómo llego al Monasterio Po Lin desde el centro de Hong Kong?

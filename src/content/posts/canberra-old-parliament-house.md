@@ -58,37 +58,21 @@ place:
 tags:
   - canberra
   - historic site
-quickAnswer: >-
-  Old Parliament House in Parkes, Canberra, is the white 1927 building that held
-  Australia's Federal Parliament for 61 years and now houses the Museum of
-  Australian Democracy. It is open daily 9am to 5pm. Weekdays are calm all day;
-  on weekends, try not to arrive between 12pm and 3pm, when it is busiest.
+quickAnswer: Old Parliament House in Parkes, Canberra, is the white 1927 building that held Australia's Federal Parliament for 61 years and now houses the Museum of Australian Democracy. It is open daily 9am to 5pm, except Christmas Day. Weekdays are calm all day; on weekends, try not to arrive between 12pm and 3pm, when it is busiest.
 faq:
   - q: When is the quietest time to visit Old Parliament House?
-    a: >-
-      Weekdays are quiet right through opening hours, 9am to 5pm. Weekends are
-      generally calm too, but 12pm to 3pm is the busiest window, so arrive at
-      9am on a Saturday or Sunday.
+    a: Weekdays are quiet right through opening hours, 9am to 5pm. Weekends are generally calm too, but 12pm to 3pm is the busiest window, so arrive at 9am on a Saturday or Sunday.
   - q: What are the opening hours?
-    a: 'Every day of the week, 9am to 5pm, with the same hours on weekends.'
+    a: Every day except Christmas Day, 9am to 5pm, with the same hours on weekends.
   - q: How long should I spend there?
-    a: >-
-      Two to three hours covers the House of Representatives, the Senate, King's
-      Hall, the Prime Minister's suite and the main exhibitions. Allow longer if
-      you join a guided tour.
+    a: Two to three hours covers the House of Representatives, the Senate, King's Hall, the Prime Minister's suite and the main exhibitions. Allow longer if you join a guided tour.
   - q: How do I get to Old Parliament House from the city centre?
-    a: >-
-      Walk about 30 to 40 minutes across Commonwealth Avenue Bridge to Parkes,
-      or take a Transport Canberra bus from the City interchange toward the
-      Parliamentary Triangle. Paid parking is available nearby if you drive.
+    a: Walk about 30 to 40 minutes across Commonwealth Avenue Bridge to Parkes, or take a Transport Canberra bus from the City interchange toward the Parliamentary Triangle. Paid parking is available nearby if you drive.
   - q: What else is nearby?
-    a: >-
-      The Aboriginal Tent Embassy is on the lawns opposite. The National
-      Portrait Gallery, National Gallery of Australia, Questacon, the National
-      Library and today's Parliament House are all within walking distance.
+    a: The Aboriginal Tent Embassy is on the lawns opposite. The National Portrait Gallery, National Gallery of Australia, Questacon, the National Library and today's Parliament House are all within walking distance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-01'
+updatedDate: '2027-01-01'
 ---
 ## The steps where a government ended
 
@@ -118,7 +102,7 @@ Seeing the two together is the point. One side holds the formal machinery of gov
 
 ## Timing your visit
 
-The doors open at 9am and close at 5pm every day of the week, with the same hours on weekends. Most people need two to three hours to see the chambers and the main exhibitions properly. Allow longer if you join a guided tour or have children who stop at every interactive display.
+The doors open at 9am and close at 5pm, with the same hours on weekends. Most people need two to three hours to see the chambers and the main exhibitions properly. Allow longer if you join a guided tour or have children who stop at every interactive display.
 
 Weekdays are quiet right through opening hours, from 9am to 5pm. Weekends are mostly calm too, with one exception: **12pm to 3pm is the busiest window**. Arrive at opening on a Saturday or Sunday and you will have seen the chambers before the lunchtime crowd fills them.
 
@@ -138,7 +122,7 @@ Within walking distance:
 
 ## Getting the most from King's Hall onward
 
-This is one of Canberra's most visited museums, and it rewards a plan. Admission details and tour times are on the Museum of Australian Democracy's official website. Check the prices there before you go.
+This is one of Canberra's most visited museums, and it rewards a plan. Entry is free. Tour times are on the Museum of Australian Democracy's official website.
 
 A few habits help:
 

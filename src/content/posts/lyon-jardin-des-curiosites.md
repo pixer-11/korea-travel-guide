@@ -63,7 +63,7 @@ faq:
   - q: What's nearby?
     a: It sits right on the slope between Vieux Lyon and the Fourvière basilica, making it an easy add-on to a traboules walk or a basilica visit.
 aiGenerated: true
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -76,7 +76,7 @@ This isn't a grand formal park. It's a modest, terraced garden wedged into the h
 
 The garden sits at 8 Place de l'Abbé Larue, on the slope between Vieux Lyon and the Fourvière basilica. Most visitors walk up from the Vieux Lyon metro station (Line D) through the old town's narrow lanes.
 
-Alternatively, take the Fourvière funicular from Vieux Lyon station up to the basilica, then work your way down through the traboules and stepped streets. The walk up from Vieux Lyon takes 15–20 minutes and involves a real climb, so wear shoes you can walk in.
+Alternatively, take the Fourvière funicular from Vieux Lyon station up to the basilica, then work your way down through the traboules and stepped streets. The funicular is closed for works from 12 April to 14 June 2027. The walk up from Vieux Lyon takes 15–20 minutes and involves a real climb, so wear shoes you can walk in.
 
 ## What you'll find
 

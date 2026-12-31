@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dusseldorf-museum-kunstpalast
-srcHash: '339cad321e40'
+srcHash: '475672d0171c'
 title: 'Museum Kunstpalast: guía de viaje de Düsseldorf (4.6★)'
 description: El Museum Kunstpalast se encuentra en Ehrenhof 4-5, en el barrio de Pempelfort de Düsseldorf, junto al Rin y a pocos minutos a pie al norte del casco antiguo (Altstadt). Con 4.6★ (5,775 reseñas), le contamos qué opinan los visitantes, cuáles son los horarios y qué conviene saber antes de ir.
 quickAnswer: 'El Museum Kunstpalast se encuentra en Ehrenhof 4-5, en el barrio de Pempelfort de Düsseldorf, junto al Rin y a pocos minutos a pie al norte del casco antiguo (Altstadt). Su colección abarca desde Rubens hasta los artistas del grupo ZERO e incluye además una gran colección de vidrio. Abre de martes a domingo y cierra los lunes. Lo ideal es ir el jueves por la tarde: ese día el horario se alarga hasta las 9pm, y la franja de 6pm–7pm es la más tranquila entre semana. Los fines de semana conviene evitar las horas entre las 12pm y las 6pm.'
@@ -11,7 +11,7 @@ faq:
   - q: ¿Qué días abre el Museum Kunstpalast?
     a: Abre de martes a domingo, de 11am a 6pm, y los jueves amplía su horario hasta las 9pm. Los lunes permanece cerrado.
   - q: ¿Cómo se llega al Museum Kunstpalast en transporte público?
-    a: Las líneas U78 y U79 del metro (U-Bahn) paran en Tonhalle/Ehrenhof, justo al lado del patio de ladrillo del museo. Desde el casco antiguo (Altstadt) también se llega cómodamente a pie en 15–20 minutos, caminando hacia el norte por el paseo junto al Rin.
+    a: Las líneas U75, U76 y U77 del metro (U-Bahn) paran en Tonhalle/Ehrenhof, justo al lado del patio de ladrillo del museo. Desde el casco antiguo (Altstadt) también se llega cómodamente a pie en 15–20 minutos, caminando hacia el norte por el paseo junto al Rin.
   - q: ¿Cuánto tiempo hace falta para visitar el Museum Kunstpalast?
     a: Para la colección permanente, que reúne a Rubens, la Escuela de Pintura de Düsseldorf, los artistas de ZERO y la colección de vidrio, calcule entre dos y tres horas. Si además quiere ver alguna exposición temporal, añada aproximadamente una hora más.
   - q: ¿Qué se puede ver cerca del Museum Kunstpalast?
@@ -22,7 +22,7 @@ faq:
 
 Antes incluso de llegar a los cuadros, el Ehrenhof ya impresiona. Sus edificios de ladrillo rojizo rodean un largo patio que se abre hacia el Rin. Los proyectó Wilhelm Kreis para la GeSoLei de 1926, una enorme feria dedicada a la salud, la asistencia social y el ejercicio físico.
 
-Aquella arquitectura expositiva alberga hoy el principal museo de arte de Düsseldorf. En el extremo norte del patio se levanta la Tonhalle, un edificio coronado por una cúpula que fue planetario y que hoy funciona como sala de conciertos. El NRW-Forum ocupa también parte del conjunto. En una tarde despejada, el patio hace las veces de antesala del paseo fluvial.
+Aquella arquitectura expositiva alberga hoy el principal museo de arte de Düsseldorf. En el extremo sur del patio se levanta la Tonhalle, un edificio coronado por una cúpula que fue planetario y que hoy funciona como sala de conciertos. El NRW-Forum ocupa también parte del conjunto. En una tarde despejada, el patio hace las veces de antesala del paseo fluvial.
 
 ## Qué cuelga realmente de sus paredes
 
@@ -47,7 +47,7 @@ Los fines de semana ocurre justo lo contrario. Sábados y domingos, entre las 12
 
 ## Cómo llegar al Ehrenhof
 
-La parada de metro (U-Bahn) más cercana es **Tonhalle/Ehrenhof**, donde paran las líneas U78 y U79. Ambas salen de la estación central (Düsseldorf Hauptbahnhof) y pasan por Heinrich-Heine-Allee, de modo que el trayecto desde la estación es corto y directo. Nada más salir a la superficie, tendrá el patio de ladrillo delante.
+La parada de metro (U-Bahn) más cercana es **Tonhalle/Ehrenhof**, donde paran líneas como la U75, la U76 y la U77. La estación contigua es Heinrich-Heine-Allee, de modo que el trayecto desde el centro de la ciudad es corto. Nada más salir a la superficie, tendrá el patio de ladrillo delante.
 
 Desde el casco antiguo (Altstadt) puede ir a pie siguiendo hacia el norte el paseo junto al Rin; es un recorrido llano de unos 15–20 minutos a orillas del río. Otra opción es atravesar el Hofgarten, el antiguo jardín de la corte, que linda con el museo por el este.
 

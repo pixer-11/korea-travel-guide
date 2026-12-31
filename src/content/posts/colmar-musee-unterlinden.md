@@ -63,16 +63,11 @@ place:
 tags:
   - colmar
   - museum
-quickAnswer: >-
-  Musée Unterlinden in Colmar is the city's big art and history museum, built
-  into a 13th-century Dominican convent just off Place des Unterlinden in the
-  town centre. It's open daily except Tuesday, 9am to 6pm, and it's genuinely
-  popular, so aim for the 9am–10am weekend window before the 11am crush. Budget
-  at least two hours; the Issenheim Altarpiece alone is worth the trip.
+quickAnswer: Musée Unterlinden in Colmar is the city's big art and history museum, built into a 13th-century Dominican convent just off Place des Unterlinden in the town centre. It's open daily except Tuesday, 9am to 6pm, apart from a few holidays, and it's genuinely popular, so aim for the 9am–10am weekend window before the 11am crush. Budget at least two hours; the Issenheim Altarpiece alone is worth the trip.
 faq: []
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-14'
+updatedDate: '2027-01-01'
 ---
 
 The building itself tells you what kind of museum this is before you've bought a ticket. Musée Unterlinden occupies a former Dominican convent founded in 1232, and the cloister at its centre, a square of stone arcades around a plain garden, still has the hush of an enclosed religious space even with a few hundred visitors passing through on a Saturday.
@@ -85,7 +80,7 @@ The crucifixion panel is not a polite image: distorted limbs, grey-green flesh, 
 
 ## Old convent, new wing
 
-In 2015 the museum roughly doubled in size with a modern extension by Herzog & de Meuron, built partly underground and linked to the old convent by a footbridge over the Quai des Bateaux. The contrast is deliberate: bare stone vaults and pointed Gothic arches give way to concrete galleries with better climate control and space for the museum's post-war and contemporary collection.
+In 2015 the museum roughly doubled in size with a modern extension by Herzog & de Meuron, built partly underground and linked to the old convent by an underground gallery that passes beneath the square and the canal. The contrast is deliberate: bare stone vaults and pointed Gothic arches give way to concrete galleries with better climate control and space for the museum's post-war and contemporary collection.
 
 Don't skip the new wing because the altarpiece already delivered your money's worth. It's where the collection moves from Rhenish religious art into Alsatian folk objects, Picasso, and a run of 20th-century works that most day-trippers walk past because they've already spent their attention upstairs.
 
@@ -117,6 +112,6 @@ Photography without flash is generally tolerated in the permanent collection, th
 
 Give the museum a minimum of two hours if you only want the highlights, closer to three if you're working through the new wing's temporary exhibition as well. It sits directly on Place des Unterlinden, an easy walk from the canals of Petite Venise and the half-timbered houses of the old town, which makes it simple to fold into a single day on foot.
 
-Remember the museum is closed on Tuesdays, a detail that catches visitors mid-week trip planning more than any other. If Tuesday is your only free day in Colmar, this has to shift to another slot, since the closure isn't partial, it's the full day.
+Remember the museum is closed on Tuesdays, a detail that catches visitors mid-week trip planning more than any other. If Tuesday is your only free day in Colmar, this has to shift to another slot, since the closure isn't partial, it's the full day. The museum also closes on January 1, May 1, November 1 and December 25, and shuts at 4pm on December 24 and 31.
 
 Late afternoon, after the weekend crowds have thinned from their midday peak, is a reasonable fallback if a 9am start doesn't fit your schedule. The light in the cloister changes noticeably by then, and the later hour tends to filter out the tour groups working strictly to a bus timetable.

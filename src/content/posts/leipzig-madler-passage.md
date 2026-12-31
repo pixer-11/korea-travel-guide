@@ -20,26 +20,18 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Leipzig_-_M%C3%A4dler_Passage_(1).jpg"
 place:
-  id: "ChIJIZsSeCL4pkcRDaTprbtmex8"
-  name: "Mädler-Passage"
-  address: "Grimmaische Str. 2-4, 04109 Leipzig, Germany"
+  id: ChIJIZsSeCL4pkcRDaTprbtmex8
+  name: Mädler-Passage
+  address: Grimmaische Str. 2-4, 04109 Leipzig, Germany
   rating: 4.7
   userRatingsTotal: 4414
-  googleMapsUrl: "https://maps.google.com/?cid=2268519793573864461&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=2268519793573864461&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 51.3393977
   lng: 12.3755844
-  phone: "+49 341 216340"
-  openingHours:
-    - "Monday: 10:00 AM – 7:00 PM"
-    - "Tuesday: 10:00 AM – 7:00 PM"
-    - "Wednesday: 10:00 AM – 7:00 PM"
-    - "Thursday: 10:00 AM – 7:00 PM"
-    - "Friday: 10:00 AM – 7:00 PM"
-    - "Saturday: 10:00 AM – 6:00 PM"
-    - "Sunday: Closed"
+  phone: +49 341 216340
   busyness:
-    updated: 2026-10-15
+    updated: 2026-10-15T00:00:00.000Z
     weekdayBusy:
       - 17
     weekendBusy:
@@ -50,7 +42,8 @@ place:
       - 15
       - 16
       - 17
-    venueId: "ven_3878656d7462727054614452636b70344c436553735a494a496843"
+    venueId: ven_3878656d7462727054614452636b70344c436553735a494a496843
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - "leipzig"
   - "local market"
@@ -59,7 +52,7 @@ faq:
   - q: When is the quietest time to visit Mädler-Passage?
     a: The forecast shows no quiet window. The data does show that Saturdays from 11am to 6pm are the busiest, so a weekday visit soon after the 10am opening is the safer bet.
   - q: What are the opening hours?
-    a: The shops open 10am–7pm Monday to Friday and 10am–6pm on Saturdays. The passage is closed on Sundays. Auerbachs Keller keeps its own hours, so check its website.
+    a: The shops open 10am–7pm Monday to Friday and 10am–6pm on Saturdays. The shops are closed on Sundays, while Auerbachs Keller inside the arcade opens from noon. Auerbachs Keller keeps its own hours, so check its website.
   - q: How do I get to Mädler-Passage?
     a: The address is Grimmaische Str. 2-4, just off the Markt. The nearest rail stop is Leipzig Markt on the City-Tunnel S-Bahn, a short walk away. You can also enter from Neumarkt.
   - q: Do I need to book Auerbachs Keller?
@@ -68,6 +61,7 @@ faq:
     a: The Altes Rathaus is on the Markt, a few steps from the entrance. Nikolaikirche and Thomaskirche are each a few minutes' walk away, and Specks Hof is another historic passage close by.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## A Milanese arcade on Grimmaische Straße
@@ -95,7 +89,7 @@ What to look for:
 
 Timing matters more here than almost anywhere in the old town. On Saturdays, 11am to 6pm is the busiest stretch, with shoppers and tour groups crowding the rotunda. Avoid it if you want photos without strangers in them.
 
-The shops open 10am–7pm Monday to Friday and close an hour earlier on Saturdays, at 6pm. The passage is closed on Sundays. A weekday visit soon after 10am gives you the clearest view down the arcade.
+The shops open 10am–7pm Monday to Friday and close an hour earlier on Saturdays, at 6pm. They are closed on Sundays, while Auerbachs Keller inside the arcade opens from noon. A weekday visit soon after 10am gives you the clearest view down the arcade.
 
 Some etiquette:
 

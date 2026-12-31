@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: provence-musee-granet
-srcHash: '1cdf0df0fa8b'
+srcHash: '64470670737d'
 title: 'Museo Granet: guía de viaje de Provenza (4,4★)'
 description: 'El Museo Granet ocupa un antiguo priorato de los Caballeros de Malta del siglo XVII en la Place Saint-Jean de Malte, en Aix-en-Provence, y reúne desde lienzos de Cézanne hasta un autorretrato de Rembrandt. 4,4★ (5030 opiniones): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Museo Granet ocupa un antiguo priorato de los Caballeros de Malta del siglo XVII en la Place Saint-Jean de Malte, en Aix-en-Provence, y reúne desde lienzos de Cézanne hasta un autorretrato de Rembrandt. Conviene dedicarle entre dos y tres horas, e ir justo a la apertura de las 10 de la mañana entre semana si se quieren las salas casi para uno solo, ya que los fines de semana la afluencia aumenta desde el mediodía hasta las 18h. Se puede combinar con un paseo por el barrio Mazarin, pues el museo está a pocos pasos de la antigua ruta del taller de Cézanne.
+quickAnswer: El Museo Granet ocupa un antiguo priorato de los Caballeros de Malta del siglo XVII en la Place Saint-Jean de Malte, en Aix-en-Provence, y reúne desde lienzos de Cézanne hasta un autorretrato de Rembrandt. Hasta el 18 de junio de 2027 abre a las 12h, de martes a domingo. Conviene dedicarle entre dos y tres horas, e ir justo a la apertura entre semana si se quieren las salas casi para uno solo, ya que los fines de semana la afluencia aumenta a lo largo de la tarde. Se puede combinar con un paseo por el barrio Mazarin, pues el museo está a pocos pasos de la antigua ruta del taller de Cézanne.
 faq:
   - q: ¿Cuánto tiempo conviene reservar para visitar el Museo Granet?
-    a: Dos horas bastan para recorrer con calma la colección principal; conviene añadir otra hora si interesa el ala de exposiciones temporales o se quiere leer la mayoría de las cartelas.
+    a: Dos horas bastan para recorrer con calma la colección principal; conviene añadir otra hora si interesan las exposiciones temporales o se quiere leer la mayoría de las cartelas.
   - q: ¿Cuál es el momento más tranquilo para la visita?
-    a: Tanto entre semana como los fines de semana, el momento más tranquilo es justo después de la apertura, a las 10 de la mañana. Los fines de semana conviene evitar llegar entre las 12h y las 18h, cuando la afluencia alcanza su punto máximo.
+    a: Hasta el 18 de junio de 2027 el museo abre a las 12h, y tanto entre semana como los fines de semana el momento más tranquilo es justo después de la apertura. Los fines de semana la afluencia va en aumento a lo largo de la tarde.
   - q: ¿Cómo llegar al Museo Granet sin coche?
     a: Se encuentra en la Place Saint-Jean de Malte, en el barrio Mazarin, a 10-15 minutos a pie de la estación de autobuses del centro de Aix o del casco antiguo. Desde la estación Aix-en-Provence TGV, el trayecto en taxi o en autobús lanzadera dura unos 15-20 minutos, más un breve paseo a pie.
   - q: ¿Cuáles son las obras imprescindibles del interior?
@@ -38,13 +38,13 @@ No conviene saltarse el sótano, donde los hallazgos arqueológicos de la regió
 
 ## Cuándo ir
 
-La afluencia aquí sigue patrones muy previsibles. Tanto entre semana como en fin de semana, el momento más tranquilo es justo después de la apertura: llegar cerca de las 10 de la mañana garantiza salas prácticamente vacías, antes de que se acumulen los grupos turísticos y los visitantes de un día. Los fines de semana en particular conviene evitar la franja del mediodía, cuando el museo se llena de familias y grupos en autocar que incluyen Aix en una excursión de un día desde Marsella o desde el aeropuerto de Marsella-Provenza. Si el horario lo permite, una mañana entre semana es, sin duda, la mejor opción.
+La afluencia aquí sigue patrones muy previsibles. Tanto entre semana como en fin de semana, el momento más tranquilo es justo después de la apertura, así que llegar en cuanto se abren las puertas garantiza salas prácticamente vacías, antes de que se acumulen los grupos turísticos y los visitantes de un día. Los fines de semana en particular, hay que contar con que el museo se llene de familias y grupos en autocar que incluyen Aix en una excursión de un día desde Marsella o desde el aeropuerto de Marsella-Provenza. Si el horario lo permite, visitarlo entre semana justo a la apertura es, sin duda, la mejor opción.
 
 ## Cómo visitarlo como un local
 
 Conviene comprar la entrada en línea con antelación siempre que sea posible: así se evita la cola que se forma en recepción en cuanto llegan los autocares turísticos, y de hecho es justo lo que suelen hacer los habitantes de Aix que visitan el museo con regularidad, en vez de arriesgarse a esperar. Conviene vestirse y comportarse como en cualquier edificio religioso reconvertido: esto fue un priorato, y esa historia sigue presente en los techos abovedados y en el silencio casi de capilla que se respira en las alas más antiguas, así que hay que mantener la voz baja incluso donde ningún cartel lo pida.
 
-El pago funciona con el estándar europeo de tarjeta y contactless, por lo que no hace falta llevar efectivo. Las fotografías sin flash suelen estar permitidas en la colección permanente, aunque conviene revisar la señalización en cualquier exposición temporal, donde las obras prestadas suelen tener normas más estrictas. El error más habitual entre quienes visitan el museo por primera vez es tratarlo como una parada rápida dedicada solo a Cézanne entre la comida y la siguiente visita: el ala de exposiciones temporales (instalada por separado, en el antiguo edificio de la capilla anexo al museo) suele merecer media hora aparte, y saltársela significa perderse algunas de las muestras mejor comisariadas de Aix.
+El pago funciona con el estándar europeo de tarjeta y contactless, por lo que no hace falta llevar efectivo. Las fotografías sin flash suelen estar permitidas en la colección permanente, aunque conviene revisar la señalización en cualquier exposición temporal, donde las obras prestadas suelen tener normas más estrictas. El error más habitual entre quienes visitan el museo por primera vez es tratarlo como una parada rápida dedicada solo a Cézanne entre la comida y la siguiente visita. Granet XXe, el anexo del museo en una capilla independiente de la Place Jean-Boyer, requiere su propia entrada y merece media hora aparte.
 
 Después, lo que hacen los habituales es subir de nuevo hacia el Cours Mirabeau para tomar un café bajo los plátanos, en lugar de comer justo a la puerta del museo, donde los cafés están más orientados al turista de paso.
 

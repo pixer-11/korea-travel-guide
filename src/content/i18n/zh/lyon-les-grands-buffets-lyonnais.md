@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: lyon-les-grands-buffets-lyonnais
-srcHash: '43296c2fc6a1'
+srcHash: '20201c9ffb88'
 title: 里昂大餐台（Les Grands Buffets Lyonnais）：里昂美食指南（4.3★）
 description: 里昂大餐台（Les Grands Buffets Lyonnais）位于老里昂（Vieux Lyon）的布夫街（Rue du Bœuf），是一家自助餐厅，汇集熟食冷盘、法式鱼肉丸、奶酪、烤肉和甜点等里昂经典菜式，统一定价。4.3★（5,825条评价）。看看游客怎么说，以及营业时间和实用建议。
 quickAnswer: 里昂大餐台（Les Grands Buffets Lyonnais）位于老里昂（Vieux Lyon）的布夫街（Rue du Bœuf），是一家分量十足的自助餐厅，网罗了熟食冷盘、法式鱼肉丸、奶酪、烤肉和甜点等里昂经典菜式，统一定价，畅吃畅享。周一、周二不营业，周三至周六午晚两餐都开，周日只供应午餐。周末最忙，想要清静一些，最好赶在开门那一刻就到。
@@ -26,7 +26,7 @@ faq:
 
 ## 交通方式
 
-餐厅地址是22 Rue du Bœuf，坐落在老里昂（Vieux Lyon）的核心地带，紧邻半岛（Presqu'île）西岸。这一带遍布鹅卵石街道和穿廊（traboules），文艺复兴风格的建筑立面随处可见，抬头还能望见山丘上富维耶大教堂（Fourvière basilica）的轮廓。
+餐厅地址是22 Rue du Bœuf，坐落在老里昂（Vieux Lyon）的核心地带，位于索恩河（Saône）右岸。这一带遍布鹅卵石街道和穿廊（traboules），文艺复兴风格的建筑立面随处可见，抬头还能望见山丘上富维耶大教堂（Fourvière basilica）的轮廓。
 
 最近的地铁站是D线的老里昂圣让主教座堂站（Vieux Lyon–Cathédrale Saint-Jean），出站后穿过老城狭窄的街巷步行几分钟即可到达。如果从贝勒库尔（Bellecour）或部分市（Part-Dieu）方向过来，比起在这片以步行为主的街区里找车位，坐地铁要快得多。
 
@@ -66,6 +66,6 @@ faq:
 
 - **圣让洗礼堂大教堂（Cathédrale Saint-Jean-Baptiste）**，步行几分钟即达，哥特式与罗马式建筑细节值得花二十分钟细看
 - **穿廊（Traboules）**，穿梭于建筑之间的有顶通道，布夫街（Rue du Bœuf）附近就有几条可以进入参观
-- **富维耶缆车（Fourvière funicular）**，乘车上山可到大教堂和古罗马剧场遗址，俯瞰索恩河（Saône）沿岸风光
+- **富维耶缆车（Fourvière funicular）**，乘车上山可到大教堂和古罗马剧场遗址，俯瞰索恩河（Saône）沿岸风光（2027年4月12日至6月14日因施工停运）
 
 不妨在用餐前后都安排一段步行，这顿自助餐的分量足以让你想在饭前饭后都出去走走消化一下。

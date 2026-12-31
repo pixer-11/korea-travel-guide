@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: buenos-aires-caminito
-srcHash: 'fe29c247c638'
+srcHash: '84a1afabe51f'
 title: 'Caminito: guía de viaje de Buenos Aires (4.5★)'
 description: En pleno barrio de La Boca, en Buenos Aires, Caminito es una breve calle peatonal de colores vivos que debe su nombre al tango de 1926 y funciona como museo a cielo abierto desde 1959. Con una valoración de 4.5★ (6,398 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: En pleno barrio de La Boca, en Buenos Aires, Caminito es una breve calle peatonal de colores vivos que debe su nombre al tango de 1926 y se conserva como museo a cielo abierto desde 1959. Bastan una o dos horas para recorrerla. Conviene sumar a la visita el Museo Benito Quinquela Martín o el estadio de La Bombonera, ambos a pocas cuadras, y abandonar la zona turística antes de que anochezca.
@@ -39,7 +39,7 @@ Fue el pintor del barrio Benito Quinquela Martín quien impulsó su transformaci
 
 La Boca está en el sur de la ciudad, a orillas del Riachuelo. Ninguna línea de Subte llega hasta allí, de modo que la mayoría de los visitantes viene en colectivo (autobús urbano) o en taxi desde San Telmo, Plaza de Mayo o Puerto Madero. Antes de salir, consulte el recorrido en la aplicación municipal BA Cómo Llego. Para el colectivo necesitará una tarjeta SUBE.
 
-Los taxis y los vehículos por aplicación dejan al pasajero en el extremo de la calle que da al río, junto al recodo de la Vuelta de Rocha, que es justamente el mejor punto de partida. Desde allí se divisa, río arriba, el antiguo puente transbordador: el Puente Transbordador Nicolás Avellaneda.
+Los taxis y los vehículos por aplicación dejan al pasajero en el extremo de la calle que da al río, junto al recodo de la Vuelta de Rocha, que es justamente el mejor punto de partida. Desde allí se divisa, río abajo, el antiguo puente transbordador: el Puente Transbordador Nicolás Avellaneda.
 
 ## Fotos, bailarines y captadores de clientes
 

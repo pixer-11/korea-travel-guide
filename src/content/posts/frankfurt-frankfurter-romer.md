@@ -80,6 +80,7 @@ faq:
     a: "The Paulskirche, the Neue Altstadt (Dom-Römer quarter), Kaiserdom St. Bartholomäus, the Historisches Museum and the Eiserner Steg footbridge over the Main are all within a few minutes' walk."
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## Three gables, one town hall
@@ -102,7 +103,7 @@ The Römer only makes full sense with the square around it. Stand with your back
 
 - **Gerechtigkeitsbrunnen**, the Fountain of Justice, with Justitia holding her scales. She isn't blindfolded.
 - **The Ostzeile**, a row of six half-timbered houses on the east side. They were reconstructed in the 1980s from old plans and photographs.
-- **Alte Nikolaikirche**, the small red sandstone Gothic church on the south side.
+- **Alte Nikolaikirche**, the small Gothic church on the south side.
 - **Historisches Museum Frankfurt**, at the corner towards the river.
 
 Expect wedding parties on the Römer steps, since the civil registry office is inside. From late November the square fills with the stalls of the Frankfurt Christmas Market, one of the oldest in Germany.

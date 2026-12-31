@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: adelaide-south-australian-museum
-srcHash: 'c4adce5b6eba'
+srcHash: '624473db1365'
 title: 'Museo de Australia Meridional: guía de viaje de Adelaida (4.6★)'
 description: En pleno centro de Adelaida, sobre North Terrace, el Museo de Australia Meridional comparte manzana con la Galería de Arte de Australia Meridional y la Biblioteca Estatal. Con 4.6★ y 5,436 reseñas, aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: El Museo de Australia Meridional (South Australian Museum) se levanta sobre North Terrace, en el centro de Adelaida, junto a la Galería de Arte de Australia Meridional y la Biblioteca Estatal. Abre todos los días de 10am a 5pm y, desde hace mucho tiempo, la entrada general a las salas permanentes es gratuita. Conviene reservar entre dos y tres horas para la visita. Las salas están más tranquilas entre semana de 3pm a 5pm, mientras que los fines de semana de 12pm a 4pm se registra la mayor afluencia, por lo que es mejor evitar esa franja.
@@ -40,7 +40,7 @@ Las plantas científicas invitan a recorrer el tiempo geológico. No se pierda l
 - **Galería de Fósiles de Ópalo:** conchas y huesos cuyo material original fue sustituido por ópalo, una especialidad de Australia Meridional.
 - **Megafauna:** esqueletos de los gigantescos animales extintos de Australia, entre ellos el diprotodonte, un pariente del wombat.
 - **La colección Mawson:** equipo e historias de las expediciones antárticas de sir Douglas Mawson, geólogo de Adelaida.
-- **Galería de Culturas del Pacífico:** vitrinas de madera y cristal instaladas en una sala de exposiciones de época victoriana, una de las pocas de su tipo que siguen en uso.
+- **Galería de Culturas del Pacífico:** cerrada desde agosto de 2026 mientras se lleva a cabo un programa de conservación.
 
 Las galerías de mamíferos y aves están repletas de ejemplares disecados, y los niños suelen quedarse un buen rato delante de ellos.
 

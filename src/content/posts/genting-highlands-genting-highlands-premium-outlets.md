@@ -79,7 +79,7 @@ faq:
     a: Sky Sentral, the boarding station for the Awana SkyWay, is right beside the outlets. The cable car stops at Chin Swee Caves Temple and then continues up to SkyAvenue at Resorts World Genting.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 ---
 
 ## An outlet mall on the side of a mountain
@@ -146,7 +146,7 @@ Partway up, the line stops at Chin Swee Caves Temple. This Taoist temple complex
 A route that works well:
 
 1. Shop the outlets in the morning while you're fresh.
-2. Take the Awana SkyWay up, stopping at Chin Swee on the way. The Awana SkyWay is closed for maintenance from January 18 to 22, 2027, and the Genting SkyWay runs instead on those days.
+2. Take the Awana SkyWay up, stopping at Chin Swee on the way. The Awana SkyWay closes for maintenance (January 18 to 22 in 2027), and the Genting SkyWay runs instead on those days.
 3. Explore SkyAvenue and the resort at the top.
 4. Ride back down, collect any bags you left in the car, and head home.
 

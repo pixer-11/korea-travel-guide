@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: genting-highlands-genting-highlands-premium-outlets
-srcHash: '48142c8fa118'
+srcHash: '3e20989ebf88'
 title: 'Genting Highlands Premium Outlets: Guía de viaje (4,4★)'
 description: Genting Highlands Premium Outlets es un centro de tiendas outlet al aire libre situado a media montaña, en el KM13 de Genting Highlands, junto a la estación Sky Sentral del teleférico Awana SkyWay.
 quickAnswer: Genting Highlands Premium Outlets es un centro de tiendas outlet al aire libre situado a media montaña, en el KM13 de Genting Highlands, junto a la estación Sky Sentral del teleférico Awana SkyWay. Abre todos los días de 10:00 a 22:00. Entre semana la afluencia es baja durante todo el día, pero los fines de semana el momento de mayor actividad va de 12:00 a 20:00, así que conviene venir un día laborable o después de las 21:00 en sábado o domingo.
@@ -82,7 +82,7 @@ A mitad de camino, la línea se detiene en el templo de las Cuevas Chin Swee (Ch
 Una ruta que funciona bien:
 
 1. Recorrer los outlets por la mañana, con energías frescas.
-2. Subir en el Awana SkyWay, haciendo parada en Chin Swee por el camino. Del 18 al 22 de enero de 2027, el Awana SkyWay cierra por mantenimiento y en su lugar funciona el Genting SkyWay.
+2. Subir en el Awana SkyWay, haciendo parada en Chin Swee por el camino. El Awana SkyWay cierra por mantenimiento (en 2027, del 18 al 22 de enero) y esos días funciona en su lugar el Genting SkyWay.
 3. Explorar SkyAvenue y el complejo turístico en la cima.
 4. Bajar de nuevo, recoger cualquier bolsa que se haya dejado en el coche, y volver a casa.
 

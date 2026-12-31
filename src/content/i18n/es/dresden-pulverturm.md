@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: dresden-pulverturm
-srcHash: 'f1b02e628a5c'
+srcHash: '48d463656015'
 title: 'Pulverturm: dónde comer en Dresde (4.6★)'
-description: 'En An der Frauenkirche 12, en pleno Dresden-Altstadt, el Pulverturm sirve cocina internacional con servicio en mesa. Ocupa un edificio de varios siglos situado a pocos pasos de la Frauenkirche, en el Neumarkt. 4.6★ (5,085 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En An der Frauenkirche 12, en pleno Dresden-Altstadt, el Pulverturm sirve cocina internacional con servicio en mesa. Ocupa un edificio de varios siglos situado a pocos pasos de la Frauenkirche, en el Neumarkt. Sus precios son algo elevados y tiene muchísima demanda, así que conviene reservar. Los fines de semana, entre las 14:00 y las 22:00, se llena más que nunca, por lo que es mejor evitar esa franja. Tenga en cuenta también que los miércoles cierra.
+description: 'En An der Frauenkirche 12, en pleno Dresden-Altstadt, el Pulverturm sirve contundentes platos sajones con servicio en mesa. Ocupa las bóvedas de un edificio de varios siglos situado a pocos pasos de la Frauenkirche, en el Neumarkt. 4.6★ (5,085 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: En An der Frauenkirche 12, en pleno Dresden-Altstadt, el Pulverturm sirve contundentes platos sajones con servicio en mesa. Ocupa las bóvedas de un edificio de varios siglos situado a pocos pasos de la Frauenkirche, en el Neumarkt. Sus precios son algo elevados y tiene muchísima demanda, así que conviene reservar. Los fines de semana, entre las 14:00 y las 22:00, se llena más que nunca, por lo que es mejor evitar esa franja. Tenga en cuenta también que los miércoles cierra.
 faq:
   - q: ¿Cuál es el momento más tranquilo para ir al Pulverturm?
     a: La previsión no marca ninguna franja tranquila; la de mayor afluencia es la de los fines de semana de 14:00 a 22:00 (entre semana, de 18:00 a 21:00), así que procure evitarla. Los sábados y domingos el restaurante abre a las 11:00, de modo que un almuerzo a última hora de la mañana se adelanta a ese pico. Otra alternativa para esquivarlo es comer entre semana a partir del mediodía, ya sea lunes, martes o jueves.
@@ -26,7 +26,7 @@ El nombre, que significa «torre de la pólvora», remite a las antiguas fortifi
 
 ## Qué se sirve en la mesa
 
-En lugar de ceñirse a una sola tradición regional, la cocina apuesta por platos internacionales. Por eso es una buena elección para grupos variados en los que alguien quiera cocina casera sajona y otro prefiera algo distinto. Como la carta va cambiando, antes de ir le conviene consultar la versión vigente en la web del propio restaurante.
+La cocina prepara contundentes platos sajones, como el Sauerbraten y el cochinillo, junto a especialidades de temporada. Se trata de una cena temática bajo bóvedas, con personajes de la corte de Augusto el Fuerte, así que encaja con grupos que quieran un poco de teatro con la comida. Como la carta va cambiando, antes de ir le conviene consultar la versión vigente en la web del propio restaurante.
 
 Para lo que es habitual en el centro de Dresde, los precios son algo elevados. No es un lugar para reponer fuerzas a toda prisa entre museo y museo, sino para sentarse a comer como es debido. Lo lógico es tomar entrante, plato principal, postre y bebida, así que calcule entre 90 minutos y dos horas de sobremesa.
 
@@ -77,7 +77,7 @@ Gracias a su emplazamiento, el Pulverturm encaja con facilidad entre una visita 
 - **Frauenkirche:** puede entrar en la iglesia reconstruida, situada justo al lado, o subir a la cúpula para contemplar las vistas sobre el Elba.
 - **Fürstenzug:** este extenso desfile de soberanos sajones, realizado con azulejos de porcelana, recorre la Augustusstraße.
 - **Terraza de Brühl (Brühlsche Terrasse):** este paseo elevado a orillas del río, asomado al Elba, es perfecto para caminar después de cenar.
-- **Albertinum:** al final de la terraza, este museo reúne arte romántico y moderno.
+- **Albertinum:** al final de la terraza, este museo reúne arte romántico y moderno (sus salas permanentes están cerradas del 18 de enero al 19 de febrero de 2027).
 - **Zwinger y Semperoper:** quedan a un corto paseo hacia el oeste, pasando por el Palacio Real (Residenzschloss).
 
 Entre semana, un buen plan consiste en dedicar la mañana al Zwinger y almorzar aquí a partir del mediodía. Por la tarde, puede recorrer la Terraza de Brühl mientras cae la luz sobre el río.

@@ -60,9 +60,9 @@ faq:
   - q: What's the best time of year to visit?
     a: Spring and early autumn for comfortable walking weather; early December for the Fête des Lumières, when the district is illuminated at night, though it's also the most crowded period.
   - q: Is Vieux Lyon walkable or do I need the funicular?
-    a: The quarter itself is fully walkable, though hilly and cobbled. The funicular near the Vieux Lyon metro stop is only needed if you're heading up to Fourvière basilica and want to skip the 20-25 minute uphill walk.
+    a: The quarter itself is fully walkable, though hilly and cobbled. The funicular near the Vieux Lyon metro stop is only needed if you're heading up to Fourvière basilica and want to skip the 20-25 minute uphill walk. It is closed for works from 12 April to 14 June 2027.
 aiGenerated: true
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go

@@ -101,7 +101,7 @@
   "brighton-tofu-vegan-brighton": {"best":["afternoon","evening"],"bad":["morning"]},
   "buenos-aires-cafe-tortoni": {"best":["morning","evening"],"bad":[]},
   "buenos-aires-caminito": {"best":["morning"],"bad":["evening"]},
-  "buenos-aires-casa-rosada": {"best":["evening"],"bad":[]},
+  "buenos-aires-casa-rosada": {"best":["evening"],"bad":[],"stay":"Half an hour is plenty for the façade from the square"},
   "buenos-aires-don-julio-parrilla": {"best":["morning"],"bad":[]},
   "buenos-aires-el-ateneo-grand-splendid": {"best":["morning"],"bad":[]},
   "buenos-aires-jardin-botanico-carlos-thays": {"best":["morning"],"bad":["evening"]},

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lyon-vieux-lyon
-srcHash: '311868199195'
+srcHash: '4bc6df1c23ab'
 title: 'Vieux Lyon: Guía de viaje'
 description: 'Vieux Lyon es el barrio renacentista en la orilla oeste del Saona, ideal para recorrer a pie en medio día: pasea por las traboules (pasajes ocultos), sube a la basílica de Fourvière en funicular y termina con una cena en un bouchon.'
 quickAnswer: 'Vieux Lyon es el barrio renacentista en la orilla oeste del Saona, ideal para recorrer a pie en medio día: pasea por las traboules (pasajes ocultos), sube a la basílica de Fourvière en funicular y termina con una cena en un bouchon. Ve un día laborable por la mañana para evitar las multitudes, y usa calzado plano: los adoquines y las escaleras son implacables.'
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuál es la mejor época del año para visitarlo?
     a: La primavera y principios de otoño ofrecen un clima agradable para caminar; a principios de diciembre se celebra la Fête des Lumières, cuando el barrio se ilumina por la noche, aunque también es la época de mayor afluencia.
   - q: ¿Se puede recorrer Vieux Lyon a pie o hace falta el funicular?
-    a: El barrio en sí se recorre íntegramente a pie, aunque con cuestas y adoquines. El funicular cerca de la parada de metro Vieux Lyon solo es necesario si vas a subir a la basílica de Fourvière y quieres evitarte la caminata cuesta arriba de 20-25 minutos.
+    a: El barrio en sí se recorre íntegramente a pie, aunque con cuestas y adoquines. El funicular cerca de la parada de metro Vieux Lyon solo es necesario si vas a subir a la basílica de Fourvière y quieres evitarte la caminata cuesta arriba de 20-25 minutos. Está cerrado por obras del 12 de abril al 14 de junio de 2027.
 ---
 
 ## Por qué ir

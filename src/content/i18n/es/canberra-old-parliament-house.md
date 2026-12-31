@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: canberra-old-parliament-house
-srcHash: 'dd01b83c714f'
+srcHash: '02f2ec1aa588'
 title: 'Antiguo Parlamento (Old Parliament House): guía de viaje de Canberra (4.6★)'
 description: En el barrio de Parkes, en Canberra, se alza el Antiguo Parlamento (Old Parliament House). Este edificio blanco de 1927 acogió durante 61 años el Parlamento Federal de Australia y hoy alberga el Museo de la Democracia Australiana. Tiene una valoración de 4.6★ (5,513 reseñas). Aquí encontrará las opiniones de los visitantes, el horario y varios consejos.
-quickAnswer: El Antiguo Parlamento (Old Parliament House) es un edificio blanco de 1927 situado en Parkes, en Canberra. Durante 61 años fue la sede del Parlamento Federal de Australia y hoy alberga el Museo de la Democracia Australiana (Museum of Australian Democracy). Abre todos los días de 9am a 5pm. Entre semana hay poca gente durante toda la jornada. Los fines de semana conviene no llegar entre las 12pm y las 3pm, que es cuando hay más afluencia.
+quickAnswer: El Antiguo Parlamento (Old Parliament House) es un edificio blanco de 1927 situado en Parkes, en Canberra. Durante 61 años fue la sede del Parlamento Federal de Australia y hoy alberga el Museo de la Democracia Australiana (Museum of Australian Democracy). Abre todos los días de 9am a 5pm, excepto el día de Navidad. Entre semana hay poca gente durante toda la jornada. Los fines de semana conviene no llegar entre las 12pm y las 3pm, que es cuando hay más afluencia.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Antiguo Parlamento?
     a: Entre semana hay poca gente durante todo el horario de apertura, de 9am a 5pm. Los fines de semana también suelen ser tranquilos, aunque la franja de 12pm a 3pm es la de mayor afluencia. Por eso, si va un sábado o un domingo, conviene llegar a las 9am.
   - q: ¿Cuál es el horario?
-    a: Abre todos los días de la semana de 9am a 5pm. Los fines de semana el horario es el mismo.
+    a: Abre todos los días excepto el día de Navidad, de 9am a 5pm. Los fines de semana el horario es el mismo.
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: Con dos o tres horas da tiempo a ver la Cámara de Representantes, el Senado, King's Hall, el despacho del primer ministro y las exposiciones principales. Si se apunta a una visita guiada, calcule más tiempo.
   - q: ¿Cómo se llega al Antiguo Parlamento desde el centro de la ciudad?
@@ -46,7 +46,7 @@ Lo que da sentido a la visita es contemplar ambos lugares juntos. De un lado est
 
 ## Cuándo ir
 
-El museo abre a las 9am y cierra a las 5pm todos los días de la semana, incluidos los fines de semana. La mayoría de los visitantes necesita entre dos y tres horas para recorrer con calma las cámaras y las exposiciones principales. Calcule más tiempo si se apunta a una visita guiada o si va con niños que querrán detenerse en cada pantalla interactiva.
+El museo abre a las 9am y cierra a las 5pm, también los fines de semana. La mayoría de los visitantes necesita entre dos y tres horas para recorrer con calma las cámaras y las exposiciones principales. Calcule más tiempo si se apunta a una visita guiada o si va con niños que querrán detenerse en cada pantalla interactiva.
 
 Entre semana hay poca gente durante todo el horario de apertura, de 9am a 5pm. Los fines de semana suelen ser tranquilos también, con una salvedad: **la franja de 12pm a 3pm es la de mayor afluencia**. Si llega a la hora de apertura un sábado o un domingo, habrá visto las cámaras antes de que se llenen con el gentío del mediodía.
 
@@ -66,7 +66,7 @@ A poca distancia a pie se encuentran:
 
 ## Cómo aprovechar la visita desde King's Hall
 
-Este es uno de los museos más visitados de Canberra, y merece la pena llegar con un plan. La información sobre las entradas y los horarios de las visitas guiadas figura en la web oficial del Museo de la Democracia Australiana. Consulte los precios en la web oficial antes de ir.
+Este es uno de los museos más visitados de Canberra, y merece la pena llegar con un plan. La entrada es gratuita. Los horarios de las visitas guiadas figuran en la web oficial del Museo de la Democracia Australiana.
 
 Algunas costumbres le serán útiles:
 

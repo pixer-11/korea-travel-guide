@@ -16,18 +16,18 @@ heroImage:
     y: 60
 gallery: []
 place:
-  id: "ChIJXXsvj7wOvUcR7Bw75UXlMo8"
-  name: "Bethmann Park"
-  address: "Friedberger Landstraße 8, 60316 Frankfurt am Main-Innenstadt III, Germany"
+  id: ChIJXXsvj7wOvUcR7Bw75UXlMo8
+  name: Bethmann Park
+  address: Friedberger Landstraße 8, 60316 Frankfurt am Main-Innenstadt III, Germany
   rating: 4.6
   userRatingsTotal: 5228
-  googleMapsUrl: "https://maps.google.com/?cid=10318561784620588268&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=10318561784620588268&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 50.118887
   lng: 8.6909481
-  phone: "+49 69 247455400"
+  phone: +49 69 247455400
   busyness:
-    updated: 2026-10-06
+    updated: 2026-10-06T00:00:00.000Z
     weekdayQuiet:
       - 7
     weekdayBusy:
@@ -50,24 +50,26 @@ place:
       - 17
       - 18
       - 19
-    venueId: "ven_386f4d6c58553537774237526355764f77376a767358584a496843"
+    venueId: ven_386f4d6c58553537774237526355764f77376a767358584a496843
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - "frankfurt"
   - "park"
-quickAnswer: "Bethmann Park sits at Friedberger Landstraße 8 in Frankfurt, where the Innenstadt meets the Nordend and Bornheim. It's a fenced 3-hectare park, and its main draw is a Chinese garden with a waterside pavilion and bridges. Weekdays are calmest from 7am to 8am. On weekends, avoid 12pm–8pm, when it's at its busiest."
+quickAnswer: Bethmann Park sits at Friedberger Landstraße 8 in Frankfurt, where the Innenstadt meets the Nordend and Bornheim. It's a fenced 3-hectare park, and its main draw is a Chinese garden with a waterside pavilion and bridges. Weekdays are calmest from 7am to 8am. At weekends and on public holidays the Chinese garden opens at 10am, and it's busiest from 12pm to 8pm.
 faq:
-  - q: "When is the quietest time to visit Bethmann Park?"
-    a: "On weekdays it's calmest from 7am to 8am. On weekends, avoid 12pm–8pm, which is the busiest stretch, and go in the morning before noon."
-  - q: "How do I get to Bethmann Park by public transport?"
-    a: "Merianplatz on the U4 is the nearest U-Bahn station, a short walk down Berger Straße. Konstablerwache is about ten minutes away on foot."
-  - q: "How long should I spend there?"
-    a: "Allow 30 minutes to an hour. Most of that time goes on the Chinese garden around the pond and pavilion."
-  - q: "Is the park open all the time?"
-    a: "No. It's fenced and locked at night, and the hours vary by season. Check the times posted at the gate or on the City of Frankfurt's website before you go."
-  - q: "What else is nearby?"
-    a: "Berger Straße, lined with cafés and shops, starts right outside. The Anlagenring green belt, the Zeil and Konstablerwache are all within walking distance."
+  - q: When is the quietest time to visit Bethmann Park?
+    a: On weekdays it's calmest from 7am to 8am. At weekends, go between 10am, when the Chinese garden opens, and noon, ahead of the busiest stretch.
+  - q: How do I get to Bethmann Park by public transport?
+    a: Merianplatz on the U4 is the nearest U-Bahn station, a short walk down Berger Straße. Konstablerwache is about ten minutes away on foot.
+  - q: How long should I spend there?
+    a: Allow 30 minutes to an hour. Most of that time goes on the Chinese garden around the pond and pavilion.
+  - q: Is the park open all the time?
+    a: No. It's fenced and locked at night, and the hours vary by season. Check the times posted at the gate or on the City of Frankfurt's website before you go.
+  - q: What else is nearby?
+    a: Berger Straße, lined with cafés and shops, starts right outside. The Anlagenring green belt, the Zeil and Konstablerwache are all within walking distance.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 ## A walled garden on the ring
 
@@ -97,7 +99,7 @@ Berger Straße starts right outside. It's one of Frankfurt's best-known streets 
 
 This is a popular park, so treat it like one. On weekdays the quietest window is 7am–8am. That's when you're most likely to have the pond and pavilion to yourself, or close to it.
 
-Weekends follow a clear pattern. From 12pm to 8pm the paths fill and the benches by the water get taken. The early morning, 7am–9am, is the quiet window before the crowds arrive, so that's your best chance for a calm visit.
+Weekends follow a clear pattern. From 12pm to 8pm the paths fill and the benches by the water get taken. The time before noon is the quiet window before the crowds arrive, so that's your best chance for a calm visit.
 
 How to behave inside:
 

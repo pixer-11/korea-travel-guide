@@ -75,7 +75,7 @@ faq:
     a: The Jellurgal Aboriginal Cultural Centre is at the creek end. The Burleigh Heads beachfront and shops are just north of Goodwin Terrace, and Tallebudgera Creek is good for a calmer swim.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2027-01-01'
 ---
 
 ## A volcanic headland between two beaches
@@ -90,8 +90,8 @@ The Yugambeh people call the headland Jellurgal. It remains a place of cultural 
 
 The park has two main walks. Both start near Goodwin Terrace and finish near Tallebudgera Creek.
 
-- **Oceanview track:** a paved, mostly flat path along the seaward face, under the basalt columns. It reaches Tumgun Lookout above the creek mouth.
-- **Rainforest circuit:** climbs over the top of the headland under the canopy. It's steeper and shadier, and the sea is mostly out of sight.
+- **Oceanview track:** a paved, mostly flat path along the seaward face, under the basalt columns. It follows the headland round to Tallebudgera Creek.
+- **Rainforest circuit:** climbs over the top of the headland under the canopy. It's steeper and shadier, and the sea is mostly out of sight until you reach Tumgun Lookout at the top.
 
 Go out on one and back on the other. The full loop takes about an hour at a steady pace, longer if you stop at the lookouts. Rockfalls sometimes close the Oceanview track, so check the Queensland Parks and Wildlife Service park alerts before you go.
 
@@ -101,7 +101,7 @@ Watch for brush turkeys scratching through the leaf litter and lace monitors on 
 
 The northern entrance is on Goodwin Terrace, just past the Burleigh Heads shops and the beachfront park. The southern access is off the Gold Coast Highway at Tallebudgera Creek.
 
-Parking on Goodwin Terrace fills early on sunny weekends. The creek end often has more room. By public transport, Translink buses along the Gold Coast Highway stop within walking distance. The G:link light rail doesn't reach Burleigh.
+Parking on Goodwin Terrace fills early on sunny weekends. The creek end often has more room. By public transport, Translink buses along the Gold Coast Highway stop within walking distance. The G:link light rail also runs to Burleigh Heads.
 
 Bring water, because there's nowhere to buy it along the tracks. Dogs aren't allowed in the national park.
 

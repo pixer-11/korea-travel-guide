@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: genting-highlands-chin-swee-caves-temple
-srcHash: '52c539b06c9a'
+srcHash: '4b460bb0b3e5'
 title: 'Templo de las Cuevas Chin Swee: guía de viaje de Genting Highlands'
 description: 'El Templo de las Cuevas Chin Swee es un complejo budista de 11 hectáreas aferrado a una ladera a 1.400 metros de altitud, justo debajo de Genting Highlands, abierto todos los días de 7:00 a 19:00. 4,6★ (11.413 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'El Templo de las Cuevas Chin Swee es un complejo budista de 11 hectáreas aferrado a una ladera a 1.400 metros de altitud, justo debajo de Genting Highlands, abierto todos los días de 7:00 a 19:00. Conviene reservar entre 45 y 90 minutos para recorrerlo: la pagoda escalonada, el arqueado Puente del Arcoíris y los empinados tramos de escaleras que pasan junto a santuarios y estanques de koi son lo más destacado. Los fines de semana, entre las 10:00 y las 18:00, se llena de verdad, así que llegar temprano o al final del horario de apertura es la mejor forma de disfrutar de una visita más tranquila.'
@@ -28,7 +28,7 @@ Aquí el entorno lo es todo. La niebla envuelve las colinas de los alrededores d
 
 El templo se encuentra junto a la salida 68, cerca de Genting Sempah, en la antigua carretera que sube a Genting Highlands, en Bentong, Pahang. La mayoría de los visitantes lo incluyen como parada de camino a la zona turística o de vuelta, ya sea en coche de alquiler, taxi o Grab.
 
-Quienes ya se alojan en Genting pueden pedir en la recepción del hotel o a algún taxista que lo añadan como un breve desvío en lugar de organizarlo como una salida aparte. No hay una línea de autobús público específica que llegue directamente hasta la puerta del templo, pero puedes tomar el teleférico Genting Highlands Premium Outlets Cable Car desde el complejo turístico o Awana hasta la estación de Chin Swee. Las escaleras mecánicas llevan directamente al recinto del templo. El teleférico permanece cerrado por mantenimiento del 18 al 22 de enero de 2027.
+Quienes ya se alojan en Genting pueden pedir en la recepción del hotel o a algún taxista que lo añadan como un breve desvío en lugar de organizarlo como una salida aparte. No hay una línea de autobús público específica que llegue directamente hasta la puerta del templo, pero puedes tomar el teleférico Genting Highlands Premium Outlets Cable Car desde el complejo turístico o Awana hasta la estación de Chin Swee. Las escaleras mecánicas llevan directamente al recinto del templo. El teleférico cierra en los días de mantenimiento (del 18 al 22 de enero en 2027).
 
 ## Qué ver
 

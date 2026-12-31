@@ -15,7 +15,7 @@ faq:
   - q: Should I visit Buenos Aires during the week or at the weekend?
     a: Weekdays are quieter at El Ateneo Grand Splendid, Palermo's gardens and parks and Mercado San Telmo. Aim for Wednesday to Friday for the decorative arts museum, and expect crowds at the market on Sundays.
   - q: What do I need to book in advance?
-    a: Book guided tours of Teatro Colón and Palacio Barolo in advance through their official websites. If you want to go inside Casa Rosada, book a tour on its website too and bring your passport.
+    a: Book guided tours of Teatro Colón and Palacio Barolo in advance through their official websites. Casa Rosada's own tours are only for school groups, so plan on seeing the palace from the square.
   - q: What should I do if it rains during the trip?
     a: Check the plan for the day. Where there's an indoor alternative, you'll see it listed so you can swap it in if it rains.
 itinerary:
@@ -114,8 +114,8 @@ itinerary:
           transit: false
       - slug: buenos-aires-casa-rosada
         slot: evening
-        why: From the square, look east for Evita's balcony on the pink presidential palace. If you want to see inside, book a guided tour in advance and bring your passport.
-        dwellMin: 60
+        why: From the square, look east for Evita's balcony on the pink presidential palace. Tours inside are only for school groups, so the view from the square is the one to come for.
+        dwellMin: 30
         walkToNext: null
     rainSwapSlug: null
 aiGenerated: true

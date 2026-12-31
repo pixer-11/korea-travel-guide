@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kep-angkor-national-museum
-srcHash: '1d189aedfb7c'
+srcHash: '0f8b1d5099c6'
 title: 'Museo Nacional de Angkor: guía de viaje de Siem Reap (4.5★)'
 description: El Museo Nacional de Angkor se encuentra en Siem Reap, en la Vithei Preah Sihanouk Ave, a un corto paseo o trayecto en tuk-tuk del centro, y abre todos los días de 8:30am–6pm. Con una valoración de 4.5★ (6,574 reseñas), aquí encontrará la opinión de los visitantes, los horarios y consejos útiles.
 quickAnswer: El Museo Nacional de Angkor se encuentra en Siem Reap, en la Vithei Preah Sihanouk Ave. Desde el centro se llega con un corto paseo o en tuk-tuk, y abre todos los días de 8:30am–6pm. El momento más tranquilo es justo después de la apertura, entre las 9am y las 10am, antes de que lleguen los autobuses de excursiones; los fines de semana conviene evitar la franja de 1pm–6pm, cuando la afluencia alcanza su punto máximo. Reserve unas dos horas y visítelo antes del Parque Arqueológico de Angkor, no después.
@@ -35,7 +35,7 @@ Las demás salas están dedicadas a:
 - El propio Angkor Wat, con una sala dedicada a su construcción y a su simbolismo
 - La historia preangkoriana, que repasa los reinos anteriores al gran auge de la construcción de templos
 
-La mayoría de los paneles están en inglés y en jemer, y en el mostrador de la entrada se puede alquilar una audioguía disponible en varios idiomas. Por lo general, dentro no se permite hacer fotos, así que guarde la cámara en la bolsa y limítese a contemplar.
+La mayoría de los paneles están en inglés y en jemer, y en el mostrador de la entrada se puede alquilar una audioguía disponible en varios idiomas. Dentro puede hacer fotos con el teléfono, siempre que no use el flash.
 
 ## Cómo llegar y cuándo ir
 
@@ -56,7 +56,7 @@ Las entradas suelen comprarse en taquilla al llegar. Se acepta ampliamente el pa
 El error más habitual es considerarlo un complemento prescindible y saltárselo o, peor aún, dejarlo para después de los templos, cuando ya se llega cansado y sin ganas. Quienes trabajan en el sector turístico de la zona recomiendan justo el orden inverso: primero el museo, y así los relieves de los monumentos cobran sentido.
 
 - Alquile la audioguía, porque de lo contrario las salas de escultura apenas ofrecen textos en inglés
-- Olvídese por completo de la fotografía con flash: en la mayor parte del museo no se permiten cámaras
+- Desactive el flash: sin él, las fotos con el teléfono no son ningún problema
 - Lleve varias capas de ropa ligera, ya que el aire acondicionado es intenso en comparación con el calor de Siem Reap
 - Al terminar, aproveche para tomar un café en alguna de las cafeterías de la misma avenida
 

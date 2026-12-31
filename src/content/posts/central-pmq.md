@@ -20,28 +20,18 @@ gallery:
     license: "foursquare"
     source: "https://foursquare.com/v/51f788118bbdc0a9b76d5189"
 place:
-  id: "ChIJq6q6jXsABDQRstiV2TVhFpE"
-  name: "PMQ"
-  address: "35號 Aberdeen St, Central, Hong Kong Island, Hong Kong"
+  id: ChIJq6q6jXsABDQRstiV2TVhFpE
+  name: PMQ
+  address: 35號 Aberdeen St, Central, Hong Kong Island, Hong Kong
   rating: 4.2
   userRatingsTotal: 5313
-  googleMapsUrl: "https://maps.google.com/?cid=10454650468898822322&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=10454650468898822322&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 22.2834497
   lng: 114.1517343
-  phone: "+852 2870 2335"
-  openingHours:
-    - "Monday: 12:00 – 10:00 PM"
-    - "Tuesday: 12:00 – 10:00 PM"
-    - "Wednesday: 12:00 – 10:00 PM"
-    - "Thursday: 12:00 – 10:00 PM"
-    - "Friday: 12:00 – 10:00 PM"
-    - "Saturday: 12:00 – 10:00 PM"
-    - "Sunday: 12:00 – 10:00 PM"
+  phone: +852 2870 2335
   busyness:
-    updated: 2026-11-27
-    weekdayQuiet:
-      - 21
+    updated: 2026-11-27T00:00:00.000Z
     weekendBusy:
       - 13
       - 14
@@ -49,18 +39,19 @@ place:
       - 16
       - 17
       - 18
-    venueId: "ven_4570466856543256697473525144424173586a367136714a496843"
+    venueId: ven_4570466856543256697473525144424173586a367136714a496843
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - "central"
   - "art gallery"
-quickAnswer: PMQ is a design and craft hub on Aberdeen Street in Central, Hong Kong, set in two former police quarters blocks between Hollywood Road and Staunton Street. It opens 12pm–10pm daily, and weekdays between 9pm and 10pm are usually the quietest time. Avoid weekends between 1pm and 7pm, the forecast busiest stretch.
+quickAnswer: PMQ is a design and craft hub on Aberdeen Street in Central, Hong Kong, set in two former police quarters blocks between Hollywood Road and Staunton Street. Its studios and shops open noon–7pm, and its cafes and restaurants 9am–11pm. Weekends between 1pm and 7pm are the forecast busiest stretch.
 faq:
   - q: When is the quietest time to visit PMQ?
-    a: Weekdays between 9pm and 10pm are typically the quietest. On weekends, avoid 1pm–7pm, the forecast busiest window.
+    a: Weekdays are the better choice. On weekends, 1pm–7pm is the forecast busiest window.
   - q: How do I get to PMQ by MTR?
-    a: Take Exit D2 at Central Station and ride the Central–Mid-Levels Escalator up to Hollywood Road or Staunton Street. From there it's a short walk west to Aberdeen Street. Sheung Wan Station is the other option, with a steeper walk along Hollywood Road.
+    a: Take Exit C or D2 at Central Station and ride the Central–Mid-Levels Escalator up to Hollywood Road or Staunton Street. From there it's a short walk west to Aberdeen Street. Sheung Wan Station is the other option, with a steeper walk along Hollywood Road.
   - q: What are PMQ's opening hours?
-    a: The complex opens 12pm–10pm daily. Individual studios set their own hours, so some open later or close earlier. Check the official site before you go.
+    a: Studios and shops open noon–7pm, and cafes and restaurants 9am–11pm. Individual studios set their own hours, so some open later or close earlier. Check the official site before you go.
   - q: How long should I spend at PMQ?
     a: One to two hours covers both blocks and the courtyard. Allow longer if there's an exhibition or market on.
   - q: What is near PMQ?
@@ -68,13 +59,14 @@ faq:
 aiGenerated: true
 draft: false
 galleryAddedOn: '2026-11-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Two blocks, one courtyard, dozens of studios
 
 You walk through a gap off Aberdeen Street and the walls rise on both sides. Two long, mid-century blocks face each other across an open courtyard: Staunton on one side, Hollywood on the other. Studios line the open-air corridors on every floor, and a bridge links the two blocks up top.
 
-The buildings were the Police Married Quarters, flats for police officers and their families. Before that, the site held the Central School, where Sun Yat-sen studied. Foundations of the old school were uncovered on the site and are kept on view. Look for them near ground level before you start climbing.
+The buildings were the Police Married Quarters, flats for police officers and their families. Before that, the site held the Central School. Sun Yat-sen studied at the school in 1884, before it moved here from Gough Street in 1889. Foundations of the old school were uncovered on the site and are kept on view. Look for them near ground level before you start climbing.
 
 ## What fills the corridors
 
@@ -91,15 +83,15 @@ Plan on one to two hours if you browse properly. The units are small, so you tak
 
 ## Getting up the hill
 
-PMQ sits in the Mid-Levels slopes above Central, so every route climbs. From Central MTR Station (Island and Tsuen Wan lines), take Exit D2 and walk to the Central–Mid-Levels Escalator. Get off at Hollywood Road or Staunton Street and walk a few minutes west.
+PMQ sits in the Mid-Levels slopes above Central, so every route climbs. From Central MTR Station (Island and Tsuen Wan lines), take Exit C or D2 and walk to the Central–Mid-Levels Escalator. Get off at Hollywood Road or Staunton Street and walk a few minutes west.
 
 From Sheung Wan Station (Island Line), the walk is steeper but takes you along Hollywood Road. On the way you pass the antique shops and Man Mo Temple. Tai Kwun, the old Central Police Station compound, is a short walk east, so the two pair well in one afternoon. SoHo's restaurants start right outside the gates.
 
 ## Timing your loop of the floors
 
-PMQ opens 12pm–10pm every day, but individual studios set their own hours. Many shopfronts open later than the gates or close earlier. A visit right at noon may find some shutters still down.
+Plan your visit around the shops, and remember that individual studios set their own hours. Some shops open later or close earlier. A visit right at noon may find some shutters still down.
 
-On weekends, don't arrive between 1pm and 7pm unless you want to share narrow corridors with a crowd. This is one of the city's best-known design spots, and those are its busiest hours. Weekdays between 9pm and 10pm are typically the calmest. The courtyard is quieter and the lit corridors are easy to photograph, though some shops will already be closing.
+On weekends, expect to share narrow corridors with a crowd between 1pm and 7pm. This is one of the city's best-known design spots, and those are its busiest hours. Weekdays are the calmer choice. Just leave yourself enough time before the shops close.
 
 A few habits help here:
 

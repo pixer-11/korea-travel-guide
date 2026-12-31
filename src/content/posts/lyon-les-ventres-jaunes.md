@@ -22,24 +22,15 @@ gallery:
 place:
   id: ChIJ1VHV6Krr9EcRPRK4PD9725k
   name: Les Ventres Jaunes
-  address: '1 Pl. Neuve Saint-Jean, 69005 Lyon, France'
+  address: 1 Pl. Neuve Saint-Jean, 69005 Lyon, France
   rating: 4.6
   userRatingsTotal: 4151
   priceLevel: 2
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=11086590419234460221&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=11086590419234460221&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 45.7626466
   lng: 4.8272106
   phone: +33 9 79 57 02 65
-  openingHours:
-    - 'Monday: 11:30 AM – 2:30 PM, 6:30 – 10:30 PM'
-    - 'Tuesday: 11:30 AM – 2:30 PM, 6:30 – 10:30 PM'
-    - 'Wednesday: 11:30 AM – 2:30 PM, 6:30 – 10:30 PM'
-    - 'Thursday: 11:30 AM – 2:30 PM, 6:30 – 10:30 PM'
-    - 'Friday: 11:30 AM – 2:30 PM, 6:30 – 10:30 PM'
-    - 'Saturday: 11:30 AM – 2:30 PM, 6:30 – 10:30 PM'
-    - 'Sunday: 11:30 AM – 2:30 PM, 6:30 – 10:30 PM'
   busyness:
     updated: 2026-08-03T00:00:00.000Z
     weekendBusy:
@@ -49,17 +40,19 @@ place:
       - 20
       - 21
     venueId: ven_6b353237394450344b52505263453972724b36564856314a496843
+  openingHours:
+    - 'Monday: 11:30 AM – 2:30 PM, 6:30 – 10:00 PM'
+    - 'Tuesday: 11:30 AM – 2:30 PM, 6:30 – 10:00 PM'
+    - 'Wednesday: 11:30 AM – 2:30 PM, 6:30 – 10:00 PM'
+    - 'Thursday: 11:30 AM – 2:30 PM, 6:30 – 10:00 PM'
+    - 'Friday: 11:30 AM – 2:30 PM, 6:30 – 10:00 PM'
+    - 'Saturday: 11:30 AM – 2:30 PM, 6:30 – 10:00 PM'
+    - 'Sunday: 11:30 AM – 2:30 PM, 6:30 – 10:00 PM'
+  hoursSource: https://lesventresjaunes.fr
 tags:
   - lyon
   - street food
-quickAnswer: >-
-  Les Ventres Jaunes is a "bouchon"-style restaurant on Place Neuve Saint-Jean
-  in Vieux Lyon, serving generous homestyle French cooking (quenelles,
-  andouillette, gratins) in a rustic yellow-toned dining room with exposed
-  rafters. It's open daily 11:30am–2:30pm and 6:30–10:30pm, is well-known and
-  consistently full, so book ahead or arrive right at opening for lunch or
-  dinner. Budget mid-range prices and expect a full house all weekend, from noon
-  straight through to 10pm.
+quickAnswer: Les Ventres Jaunes is a "bouchon"-style restaurant on Place Neuve Saint-Jean in Vieux Lyon, serving generous homestyle French cooking (quenelles, andouillette, gratins) in a rustic yellow-toned dining room with exposed rafters. It's open daily 11:30am–2:30pm and 6:30–10pm, is well-known and consistently full, so book ahead or arrive right at opening for lunch or dinner. Budget mid-range prices and expect a full house all weekend, from noon straight through to 10pm.
 faq:
   - q: Do I need a reservation?
     a: It's not strictly required but strongly recommended, especially for dinner and weekends. This is a well-known spot in Vieux Lyon and tables fill fast.
@@ -70,10 +63,10 @@ faq:
   - q: How do I get there by public transport?
     a: Take Metro Line D to Vieux Lyon–Cathédrale Saint-Jean station; the restaurant is about a two-minute walk into the old town.
   - q: What should I order?
-    a: The quenelle de brochet in nantua sauce and the andouillette are the signature choices, alongside a gratin dauphinois to share.
+    a: The quenelle de brochet in nantua sauce and the andouillette are the signature choices.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-14'
+updatedDate: '2027-01-01'
 ---
 
 ## First impressions
@@ -94,7 +87,7 @@ Because the streets here are narrow and cobbled, don't count on driving. This is
 
 ## When to go
 
-The restaurant keeps the same rhythm every day of the week: lunch from 11:30am to 2:30pm, dinner from 6:30 to 10:30pm, with no weekly closing day, useful to know in a neighborhood where plenty of places shut on Mondays. That consistency is part of why it's busy: weekends see a steady crowd from noon straight through to 10pm, with no real lull in between.
+The restaurant keeps the same rhythm every day of the week: lunch from 11:30am to 2:30pm, dinner from 6:30 to 10pm, with no weekly closing day, useful to know in a neighborhood where plenty of places shut on Mondays. That consistency is part of why it's busy: weekends see a steady crowd from noon straight through to 10pm, with no real lull in between.
 
 If you're hoping for a table without a wait, aim for a weekday lunch right at 11:30am, or a weeknight dinner service starting at 6:30, before the room fills.
 
@@ -102,8 +95,8 @@ If you're hoping for a table without a wait, aim for a weekday lunch right at 11
 
 This is a well-known address, not a hidden one, it draws a loyal, mixed crowd of regulars and visitors, and word has clearly gotten around, so don't expect to slip in on a whim during peak hours. Reserve ahead, especially for Friday and Saturday dinner, since walk-ins can mean a long wait in the doorway. If you didn't book, your best shot is showing up the moment service opens at 11:30am or 6:30pm.
 
-Order the way regulars do: skip anything resembling a shortcut menu and go straight for the quenelle nantua or the andouillette, share a gratin dauphinois on the side, and pace yourself. Lyonnais meals here are built in courses, not rushed. Payment is by card or cash as usual in French restaurants; a service charge is already included in French dining by law, so tipping is a small optional rounding-up rather than an expectation. Dress is casual. This is a place for eating well, not for dressing up.
+Order the way regulars do: skip anything resembling a shortcut menu and go straight for the quenelle nantua or the andouillette, and pace yourself. Lyonnais meals here are built in courses, not rushed. Payment is by card or cash as usual in French restaurants; a service charge is already included in French dining by law, so tipping is a small optional rounding-up rather than an expectation. Dress is casual. This is a place for eating well, not for dressing up.
 
 ## Nearby to pair with your visit
 
-Vieux Lyon rewards lingering after your meal. The Cathédrale Saint-Jean-Baptiste is a five-minute walk, and the funicular up to Fourvière, with its basilica and Roman ruins overlooking the city, starts nearby. Wander the traboules threading between Rue du Bœuf and Rue Saint-Jean on your way back, and you'll get a proper sense of why this old silk-weavers' quarter is worth the extra hour before or after eating.
+Vieux Lyon rewards lingering after your meal. The Cathédrale Saint-Jean-Baptiste is a five-minute walk, and the funicular up to Fourvière, with its basilica and Roman ruins overlooking the city, starts nearby, though it is closed for works from 12 April to 14 June 2027. Wander the traboules threading between Rue du Bœuf and Rue Saint-Jean on your way back, and you'll get a proper sense of why this old silk-weavers' quarter is worth the extra hour before or after eating.

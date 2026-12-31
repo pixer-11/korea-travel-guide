@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: genting-highlands-resorts-world-genting
-srcHash: '309cb8711180'
+srcHash: '8b0006b372fb'
 title: 云顶世界(Resorts World Genting)：云顶高原(Genting Highlands)旅行指南（4.5★）
 description: 云顶世界（Resorts World Genting）是马来西亚坐落在云顶高原（Genting Highlands）山顶的云端赌场与主题乐园度假区，从靠近Gohtong Jaya的Gohtong Sentral搭乘云顶缆车（Genting SkyWay），15分钟即可到达。
 quickAnswer: 云顶世界（Resorts World Genting）是马来西亚坐落在云顶高原（Genting Highlands）山顶的云端赌场与主题乐园度假区，从靠近Gohtong Jaya的Gohtong Sentral搭乘云顶缆车（Genting SkyWay），15分钟即可到达。建议安排一整天或在山上住一晚，一早就乘缆车上山，记得穿暖一些。室外主题乐园云顶天城世界（Genting SkyWorlds）每周二闭园，马来西亚公共假期和学校假期除外。
@@ -28,7 +28,7 @@ faq:
 
 云顶缆车（Genting SkyWay）从靠近Gohtong Jaya的Gohtong Sentral出发，该站距吉隆坡（Kuala Lumpur）约45分钟车程，缆车通常从上午9点运营至晚上7点。到云顶世界站（Resorts World Station）约需15分钟，缆车一路穿越云雾森林向上攀升，天气晴朗时还能俯瞰山谷景色。
 
-如果不想乘坐缆车，也可以直接沿山路开车上山，不过若把山顶停车的时间也算进去，缆车通常景色更美、速度也更快。从KL Sentral有直达巴士开往云顶高原名牌折扣购物中心巴士总站（Genting Highlands Premium Outlets Terminal）。从奥特莱斯旁的Sky Sentral搭乘云顶天空缆车（Awana SkyWay），约10分钟即可到达云顶高原站（Genting Highlands Station）。云顶缆车因维护于2027年1月11日至15日停运，云顶天空缆车因维护于2027年1月18日至22日停运，各自停运期间由另一条线路运行。16岁及以下的乘客搭乘缆车时必须有同行人员陪同并照看。
+如果不想乘坐缆车，也可以直接沿山路开车上山，不过若把山顶停车的时间也算进去，缆车通常景色更美、速度也更快。从KL Sentral有直达巴士开往云顶高原名牌折扣购物中心巴士总站（Genting Highlands Premium Outlets Terminal）。从奥特莱斯旁的Sky Sentral搭乘云顶天空缆车（Awana SkyWay），约10分钟即可到达云顶高原站（Genting Highlands Station）。两条线路会各自停运几天进行维护（2027年云顶缆车为1月11日至15日，云顶天空缆车为1月18日至22日），停运期间由另一条线路运行。16岁及以下的乘客搭乘缆车时必须有同行人员陪同并照看。
 
 ## 游玩看点
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lyon-jardin-des-curiosites
-srcHash: '0fb1de8d1b05'
+srcHash: 'e00e5e9dd001'
 title: 'Jardin des Curiosités: guía de viaje de Lyon (4,7★)'
 description: 'El Jardin des Curiosités es un pequeño jardín en lo alto del barrio de Fourvière, en Lyon (8 Pl. de l''Abbé Larue, 69005), con vistas amplias sobre el Saona y los tejados de la ciudad. 4,7★ (2.166 reseñas): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: El Jardin des Curiosités es un pequeño jardín en lo alto del barrio de Fourvière, en Lyon (8 Pl. de l'Abbé Larue, 69005), con vistas amplias sobre el Saona y los tejados de la ciudad. Abre todos los días a las 8:00 y cierra a las 22:00 de mayo a septiembre y a las 19:00 el resto del año. El momento más tranquilo para visitarlo es de 8:00 a 12:00, cualquier día de la semana. Los fines de semana se llena bastante a partir de las 13:00. Lleva un picnic, siéntate en el césped escalonado y aprovecha para bajar después a pasear por Vieux Lyon.
@@ -28,7 +28,7 @@ No se trata de un gran parque formal, sino de un jardín modesto y escalonado, e
 
 El jardín está en el 8 Place de l'Abbé Larue, en la ladera que separa Vieux Lyon de la basílica de Fourvière. La mayoría de los visitantes sube andando desde la estación de metro Vieux Lyon (línea D), atravesando las calles estrechas del casco antiguo.
 
-Otra opción es tomar el funicular de Fourvière desde la estación Vieux Lyon hasta la basílica y luego bajar poco a poco por las traboules y las calles escalonadas. La subida a pie desde Vieux Lyon lleva entre 15 y 20 minutos y es bastante empinada, así que lleva zapatos cómodos para caminar.
+Otra opción es tomar el funicular de Fourvière desde la estación Vieux Lyon hasta la basílica y luego bajar poco a poco por las traboules y las calles escalonadas. El funicular está cerrado por obras del 12 de abril al 14 de junio de 2027. La subida a pie desde Vieux Lyon lleva entre 15 y 20 minutos y es bastante empinada, así que lleva zapatos cómodos para caminar.
 
 ## Qué encontrarás
 

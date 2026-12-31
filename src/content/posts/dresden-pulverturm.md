@@ -1,6 +1,6 @@
 ---
 title: 'Pulverturm: Where to Eat in Dresden (4.6★)'
-description: Pulverturm is a sit-down restaurant at An der Frauenkirche 12 in Dresden-Altstadt, serving international dishes inside a centuries-old building a few steps from the Frauenkirche on Neumarkt. 4.6★ (5,085 reviews). What visitors say, hours, and tips.
+description: Pulverturm is a sit-down restaurant at An der Frauenkirche 12 in Dresden-Altstadt, serving hearty Saxon dishes in the vaults of a centuries-old building a few steps from the Frauenkirche on Neumarkt. 4.6★ (5,085 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Dresden
 category: restaurant
@@ -57,7 +57,7 @@ place:
 tags:
   - dresden
   - local restaurant
-quickAnswer: Pulverturm is a sit-down restaurant at An der Frauenkirche 12 in Dresden-Altstadt, serving international dishes inside a centuries-old building a few steps from the Frauenkirche on Neumarkt. It is on the pricier side and very popular, so book ahead. Avoid weekends from 2pm to 10pm, the busiest stretch, and note it is closed on Wednesdays.
+quickAnswer: Pulverturm is a sit-down restaurant at An der Frauenkirche 12 in Dresden-Altstadt, serving hearty Saxon dishes in the vaults of a centuries-old building a few steps from the Frauenkirche on Neumarkt. It is on the pricier side and very popular, so book ahead. Avoid weekends from 2pm to 10pm, the busiest stretch, and note it is closed on Wednesdays.
 faq:
   - q: When is the quietest time to visit Pulverturm?
     a: 'The forecast flags no standout quiet hour; the busiest stretch is 2pm to 10pm on weekends (6pm to 9pm on weekdays). Try to avoid it. On Saturday and Sunday the restaurant opens at 11am, so a late-morning lunch arrives before that peak. Weekday lunch from noon on Monday, Tuesday or Thursday is another option outside it.'
@@ -70,7 +70,7 @@ faq:
   - q: What is there to see nearby?
     a: The Frauenkirche is next door. The Fürstenzug, Brühlsche Terrasse and Albertinum are a few minutes' walk away. The Residenzschloss, Zwinger and Semperoper are around 10 minutes west on foot.
 aiGenerated: true
-updatedDate: '2026-10-03'
+updatedDate: '2027-01-01'
 ---
 ## A table beside the Frauenkirche
 
@@ -80,7 +80,7 @@ The name points back to the city's old fortifications, where a powder tower once
 
 ## What lands on the table
 
-The kitchen cooks international dishes rather than sticking to one regional style. That makes it an easy choice for a mixed group where one person wants Saxon comfort food and another does not. The menu changes, so check the current version on the restaurant's own site before you go.
+The kitchen cooks hearty Saxon dishes such as Sauerbraten and suckling pig, alongside seasonal specials. This is themed dining in vaults, with characters from the court of Augustus the Strong, so it suits a group that wants some theatre with dinner. The menu changes, so check the current version on the restaurant's own site before you go.
 
 Price level sits on the higher side for central Dresden. Treat it as a proper sit-down meal, not a quick refuel between museums. Starters, mains and dessert with drinks is the natural pace, so plan around 90 minutes to two hours at the table.
 
@@ -131,7 +131,7 @@ The location makes Pulverturm easy to slot between sights. Before or after your 
 - **Frauenkirche:** step inside the rebuilt church next door, or climb the dome for views over the Elbe.
 - **Fürstenzug:** the long porcelain-tile procession of Saxon rulers on Augustusstraße.
 - **Brühlsche Terrasse:** the raised riverside promenade, a good after-dinner walk above the Elbe.
-- **Albertinum:** modern and Romantic art at the end of the terrace.
+- **Albertinum:** modern and Romantic art at the end of the terrace (its permanent galleries are closed from 18 January to 19 February 2027).
 - **Zwinger and Semperoper:** a short walk west, past the Residenzschloss.
 
 A sensible rhythm on a weekday is a morning at the Zwinger, then lunch here from noon. Spend the afternoon on the Brühlsche Terrasse as the light drops over the river.

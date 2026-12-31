@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: gold-coast-burleigh-head-national-park
-srcHash: '9b23db2c5ff1'
+srcHash: '6def6e3a1b41'
 title: 'Parque Nacional Burleigh Head: guía de viaje de la Gold Coast (4.8★)'
 description: En el promontorio que cierra por el sur Burleigh Heads, en la Gold Coast, se encuentra el Parque Nacional Burleigh Head, con acceso desde Goodwin Terrace. Tiene una valoración de 4.8★ (4,008 reseñas). Aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos.
 quickAnswer: El Parque Nacional Burleigh Head ocupa el promontorio del extremo sur de Burleigh Heads, en la Gold Coast, y se accede a él desde Goodwin Terrace. Abre las 24 horas, pero los fines de semana hay mucha gente entre las 8am–7pm, así que es mejor elegir un día laborable. Para hacer el recorrido completo, salga antes de las 11am y evite así las horas de mayor afluencia entre semana, que suelen ser de 11am a 2pm.
@@ -30,8 +30,8 @@ Para el pueblo yugambeh, este promontorio se llama Jellurgal. Sigue siendo un lu
 
 El parque cuenta con dos rutas principales. Las dos arrancan cerca de Goodwin Terrace y terminan junto al arroyo Tallebudgera.
 
-- **Sendero Oceanview:** camino pavimentado y casi llano que recorre la vertiente que da al mar, bajo las columnas de basalto. Llega hasta el mirador Tumgun (Tumgun Lookout), sobre la desembocadura del arroyo.
-- **Circuito de la selva (Rainforest circuit):** asciende hasta lo alto del promontorio bajo la cubierta del bosque. Es más empinado y tiene más sombra, y desde él apenas se ve el mar.
+- **Sendero Oceanview:** camino pavimentado y casi llano que recorre la vertiente que da al mar, bajo las columnas de basalto. Rodea el promontorio hasta el arroyo Tallebudgera.
+- **Circuito de la selva (Rainforest circuit):** asciende hasta lo alto del promontorio bajo la cubierta del bosque. Es más empinado y tiene más sombra, y apenas se ve el mar hasta llegar al mirador Tumgun (Tumgun Lookout), en lo alto.
 
 Lo ideal es ir por uno y volver por el otro. A paso constante, el circuito completo lleva alrededor de una hora, algo más si se detiene en los miradores. Como los desprendimientos de rocas obligan a veces a cerrar el sendero Oceanview, conviene consultar los avisos del Servicio de Parques y Fauna de Queensland (Queensland Parks and Wildlife Service) antes de salir.
 
@@ -41,7 +41,7 @@ Fíjese en los talégalos, que escarban entre la hojarasca, y en los varanos de 
 
 La entrada norte está en Goodwin Terrace, poco después de las tiendas de Burleigh Heads y del parque del paseo marítimo. Al acceso sur se llega desde la Gold Coast Highway, a la altura del arroyo Tallebudgera.
 
-Los fines de semana soleados, el aparcamiento de Goodwin Terrace se llena temprano, mientras que en el extremo del arroyo suele haber más sitio. En transporte público, los autobuses de Translink que circulan por la Gold Coast Highway paran a poca distancia a pie. El tranvía G:link no llega hasta Burleigh.
+Los fines de semana soleados, el aparcamiento de Goodwin Terrace se llena temprano, mientras que en el extremo del arroyo suele haber más sitio. En transporte público, los autobuses de Translink que circulan por la Gold Coast Highway paran a poca distancia a pie. El tranvía G:link también llega hasta Burleigh Heads.
 
 Lleve agua, ya que en los senderos no hay dónde comprarla. No se admiten perros en el parque nacional.
 

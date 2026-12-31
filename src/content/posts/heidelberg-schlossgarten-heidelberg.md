@@ -37,7 +37,7 @@ tags:
 quickAnswer: The Schlossgarten Heidelberg is the terraced garden on the hillside around Heidelberg Castle, above the Altstadt. You reach it by the Bergbahn funicular from Kornmarkt or by a steep 15-minute walk up the Burgweg. Plan an hour or two for the Scheffel Terrace view over the Neckar. The garden is open during daylight hours throughout the year.
 faq:
   - q: How do I get to the Schlossgarten Heidelberg?
-    a: Take the Bergbahn funicular from Kornmarkt station in the Altstadt to the Schloss stop, or walk up the steep, cobbled Burgweg from Kornmarkt in about 15 minutes.
+    a: Take the Bergbahn funicular from Kornmarkt station in the Altstadt to the Schloss stop, or walk up the steep, cobbled Burgweg from Kornmarkt in about 15 minutes. From 4 October 2027 to 7 April 2028 a replacement bus runs instead of the funicular.
   - q: What are the opening hours?
     a: The garden is open during daylight hours every day. That gives you longer to explore in summer than in winter.
   - q: How long should I spend there?
@@ -48,7 +48,7 @@ faq:
     a: Heidelberg Castle itself, Kornmarkt and the Hauptstraße at the bottom of the hill, and the Philosophenweg across the Old Bridge for the reverse view.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 Start with the stone. The terraces under your feet are carved straight into the slope of the Königstuhl, held up by retaining walls of the same red sandstone as the castle ruins behind you. In front of you the hillside drops away: rooftops, the Old Bridge, the Neckar curving west toward the Rhine plain. This is the Schlossgarten, and it was meant to be much more than it is.

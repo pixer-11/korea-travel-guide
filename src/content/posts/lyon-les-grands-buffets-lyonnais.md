@@ -61,7 +61,7 @@ faq:
     a: Take metro Line D to Vieux Lyon–Cathédrale Saint-Jean station, then walk a few minutes through the old town streets to Rue du Bœuf.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -72,7 +72,7 @@ Cochonnaille, terrines, quenelles de brochet, roast meats carved to order, a che
 
 ## Getting there
 
-The address is 22 Rue du Bœuf, right in the heart of Vieux Lyon on the Presqu'île's western bank. This is cobblestone territory, traboules, Renaissance facades, the silhouette of Fourvière basilica up on the hill above you.
+The address is 22 Rue du Bœuf, right in the heart of Vieux Lyon, on the right bank of the Saône. This is cobblestone territory, traboules, Renaissance facades, the silhouette of Fourvière basilica up on the hill above you.
 
 The closest metro stop is Vieux Lyon–Cathédrale Saint-Jean on Line D; from there it's a short walk through the old town's narrow lanes. If you're coming from Bellecour or Part-Dieu, the metro is faster than fighting for parking in this pedestrian-heavy quarter.
 
@@ -112,6 +112,6 @@ Vieux Lyon rewards lingering, so build your day around the meal rather than trea
 
 - **Cathédrale Saint-Jean-Baptiste**, a few minutes' walk, Gothic and Romanesque details worth twenty minutes
 - **Traboules**, the covered passageways threading between buildings; several accessible ones are near Rue du Bœuf
-- **Fourvière funicular**, catch it up to the basilica and Roman theatre ruins for the view over the Saône
+- **Fourvière funicular**, catch it up to the basilica and Roman theatre ruins for the view over the Saône (closed for works from 12 April to 14 June 2027)
 
 Come with a walking plan either side of the meal, this buffet is filling enough that you'll want the stroll before and after.

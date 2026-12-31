@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lantau-island-ngong-ping-village
-srcHash: "37ef0170c9eb"
+srcHash: '076f3313baf1'
 title: 'Ngong Ping Village: guía de viaje de la isla de Lantau (4,3★)'
 description: 'Ngong Ping Village se encuentra en la meseta de Ngong Ping, en la isla de Lantau (Hong Kong), en la estación superior del teleférico Ngong Ping 360 desde Tung Chung. 4,3★ (2.879 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Ngong Ping Village se encuentra en la meseta de Ngong Ping, en la isla de Lantau (Hong Kong), en la estación superior del teleférico Ngong Ping 360 desde Tung Chung. Este recinto peatonal al aire libre ocupa 1,5 hectáreas y cuenta con tiendas, restaurantes y espectáculos culturales. El horario habitual es de 10:00 a 18:00, aunque puede variar durante las festividades. Utilícela como puerta de entrada al Buda Tian Tan y al Monasterio Po Lin, y calcule medio día para toda la visita.
@@ -32,7 +32,7 @@ Desde Tung Chung puede subir en teleférico o en autobús. Desde Mui Wo, el auto
 - **Cabinas de cristal:** cuentan con suelo transparente, por lo que se puede mirar directamente hacia los senderos de excursionismo que quedan abajo.
 - **Autobús New Lantao, línea 23:** sale de la terminal de autobuses del centro de Tung Chung y asciende por la sinuosa carretera de montaña. Es más lento, pero sigue funcionando cuando el teleférico está cerrado.
 
-El teleférico estará cerrado por mantenimiento del 12 al 15 de enero de 2027, ambos inclusive, pero el pueblo seguirá abierto. Antes de salir, consulte la web de Ngong Ping 360 por si hay otras paradas de mantenimiento o suspensiones por mal tiempo.
+El teleférico cierra por mantenimiento programado (en 2027, del 12 al 15 de enero), pero el pueblo sigue abierto. Antes de salir, consulte la web de Ngong Ping 360 por si hay otras paradas de mantenimiento o suspensiones por mal tiempo.
 
 ## Qué hay alrededor del pueblo
 

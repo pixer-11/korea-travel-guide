@@ -47,12 +47,12 @@ faq:
   - q: How long does a visit take?
     a: The ride takes about eight minutes each way. Most people spend two to three hours in total, including the roughly 1 km boardwalk to Sanson's Peak, the museum and a stop to eat.
   - q: What are the opening hours?
-    a: They change with the season. From mid-October to the end of April it opens at 10am and usually closes at 9pm, a little later on Fridays and Saturdays and over the Christmas holidays. From May to mid-October it runs 9am–10pm, opening at 8am from 19 June to 6 September 2027. The last ride up leaves at least 90 minutes before closing. It closes for annual maintenance from 4 to 15 January 2027 and can pause in high winds.
+    a: They change with the season. From mid-October to the end of April it opens at 10am and usually closes at 9pm, a little later on Fridays and Saturdays and over the Christmas holidays. From May to mid-October it runs 9am–10pm, opening at 8am from 19 June to 6 September 2027. The last ride up leaves at least 90 minutes before closing. It closes once a year for maintenance (4 to 15 January in 2027) and can pause in high winds.
   - q: What should I wear at the top?
     a: Bring a warm layer and a windproof jacket. The summit is around 2,281 metres, much colder than town, and the boardwalk can be icy or snowy outside high summer.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-01'
 ---
 
 Four people, a glass box, and a cable that climbs steeply up the forested face of Sulphur Mountain. The town of Banff shrinks below you to a grid of rooftops beside the Bow River. Mount Rundle's tilted slab fills the window opposite. About eight minutes later the cabin slides into the upper terminal, and you step out onto a ridge at roughly 2,281 metres.

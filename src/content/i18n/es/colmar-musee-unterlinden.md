@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: colmar-musee-unterlinden
-srcHash: 'b814124f2eb7'
+srcHash: '7e83492f637b'
 title: 'Museo Unterlinden: guía de viaje de Colmar (4,6★)'
 description: 'El Museo Unterlinden, en Colmar, es el gran museo de arte e historia de la ciudad, instalado en un convento dominico del siglo XIII muy cerca de la Place des Unterlinden, en pleno centro. 4,6★ (5.496 opiniones): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Museo Unterlinden, en Colmar, es el gran museo de arte e historia de la ciudad, instalado en un convento dominico del siglo XIII muy cerca de la Place des Unterlinden, en pleno centro. Abre todos los días excepto los martes, de 9:00 a 18:00, y es realmente popular, así que conviene aprovechar la franja de 9:00 a 10:00 los fines de semana antes de la avalancha de las 11:00. Hay que reservar al menos dos horas; solo el Retablo de Issenheim ya justifica la visita.
+quickAnswer: El Museo Unterlinden, en Colmar, es el gran museo de arte e historia de la ciudad, instalado en un convento dominico del siglo XIII muy cerca de la Place des Unterlinden, en pleno centro. Abre todos los días excepto los martes y algunos festivos, de 9:00 a 18:00, y es realmente popular, así que conviene aprovechar la franja de 9:00 a 10:00 los fines de semana antes de la avalancha de las 11:00. Hay que reservar al menos dos horas; solo el Retablo de Issenheim ya justifica la visita.
 faq: []
 ---
 
@@ -18,7 +18,7 @@ El panel de la crucifixión no es una imagen amable: miembros deformados, carne 
 
 ## Convento antiguo, ala nueva
 
-En 2015 el museo prácticamente duplicó su tamaño con una ampliación moderna de Herzog & de Meuron, construida en parte bajo tierra y conectada con el convento antiguo mediante una pasarela sobre el Quai des Bateaux. El contraste es intencionado: las bóvedas de piedra desnuda y los arcos ojivales góticos dan paso a galerías de hormigón con mejor control climático y espacio para la colección de posguerra y arte contemporáneo del museo.
+En 2015 el museo prácticamente duplicó su tamaño con una ampliación moderna de Herzog & de Meuron, construida en parte bajo tierra y conectada con el convento antiguo mediante una galería subterránea que pasa por debajo de la plaza y el canal. El contraste es intencionado: las bóvedas de piedra desnuda y los arcos ojivales góticos dan paso a galerías de hormigón con mejor control climático y espacio para la colección de posguerra y arte contemporáneo del museo.
 
 No te saltes el ala nueva pensando que el retablo ya justificó el precio de la entrada. Es allí donde la colección pasa del arte religioso renano a los objetos populares alsacianos, a Picasso y a una serie de obras del siglo XX que la mayoría de los visitantes de un día se pierde porque ya ha agotado su atención en el piso de arriba.
 
@@ -50,6 +50,6 @@ La fotografía sin flash suele estar permitida en la colección permanente, aunq
 
 Si solo quieres ver lo más destacado, reserva un mínimo de dos horas; si además recorres la exposición temporal del ala nueva, calcula cerca de tres. El museo está justo en la Place des Unterlinden, a poca distancia a pie de los canales de la Petite Venise y de las casas con entramado de madera del casco antiguo, lo que facilita incluirlo en un solo día explorando la ciudad a pie.
 
-Conviene recordar que el museo cierra los martes, un detalle que sorprende a más visitantes de lo que cabría esperar al planificar una escapada de mitad de semana. Si el martes es tu único día libre en Colmar, tendrás que reorganizar la visita para otro momento, ya que el cierre no es parcial, sino de todo el día.
+Conviene recordar que el museo cierra los martes, un detalle que sorprende a más visitantes de lo que cabría esperar al planificar una escapada de mitad de semana. Si el martes es tu único día libre en Colmar, tendrás que reorganizar la visita para otro momento, ya que el cierre no es parcial, sino de todo el día. El museo también cierra el 1 de enero, el 1 de mayo, el 1 de noviembre y el 25 de diciembre, y los días 24 y 31 de diciembre cierra a las 16:00.
 
 A última hora de la tarde, una vez que la multitud del fin de semana ha disminuido tras el pico del mediodía, es una alternativa razonable si empezar a las 9:00 no encaja con tu agenda. La luz del claustro cambia notablemente a esa hora, y lo avanzado del día suele filtrar a los grupos turísticos que siguen estrictamente el horario del autocar.

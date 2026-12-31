@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lantau-island-po-lin-monastery-restaurant
-srcHash: "42abd3f348d6"
+srcHash: 'ab7d2e2c7dfc'
 title: 'Restaurante del Monasterio Po Lin: dónde comer en la isla de Lantau'
 description: 'El restaurante del Monasterio Po Lin, junto al Buda Tian Tan en Ngong Ping, sirve almuerzos vegetarianos, principalmente de menú fijo, todos los días de 11:30 a 16:30. 4.0★ (848 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El restaurante del Monasterio Po Lin, junto al Buda Tian Tan en Ngong Ping, sirve almuerzos vegetarianos, principalmente de menú fijo, todos los días de 11:30 a 16:30. Compre su ticket de comida en el mostrador cercano a la entrada, antes o después de visitar al Buda, y si puede, vaya entre semana, ya que los fines de semana llegan multitudes en el teleférico. Calcule un par de horas en total entre el monasterio y la comida.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el horario del restaurante del Monasterio Po Lin?
     a: Abre todos los días de 11:30 a 16:30 y solo sirve almuerzos.
   - q: ¿Cómo se llega al restaurante del Monasterio Po Lin?
-    a: Tome el MTR hasta Tung Chung y continúe hasta Ngong Ping en teleférico (unos 25 minutos) o en el autobús 23 (unos 45 minutos). Desde la aldea hay unos 10 minutos a pie hasta el monasterio. Consulte las fechas de mantenimiento antes de viajar. Del 12 al 15 de enero de 2027 el teleférico estará fuera de servicio, aunque la aldea seguirá abierta.
+    a: Tome el MTR hasta Tung Chung y continúe hasta Ngong Ping en teleférico (unos 25 minutos) o en el autobús 23 (unos 45 minutos). Desde la aldea hay unos 10 minutos a pie hasta el monasterio. Consulte las fechas de mantenimiento antes de viajar. En los días de revisión programada (del 12 al 15 de enero en 2027) no hay servicio de teleférico, aunque la aldea sigue abierta.
   - q: ¿Se come bien y qué se recomienda pedir?
     a: Es una comida vegetariana servida principalmente en menú fijo, con imitaciones de carne, tofu, verduras de temporada, arroz y sopa, para compartir al estilo familiar. Es sencilla, contundente y de precio medio, más que una experiencia gastronómica refinada.
   - q: ¿Cuál es el mejor momento para evitar las multitudes?

@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: frankfurt-bethmann-park
-srcHash: 'd78e2bdf1db3'
+srcHash: '508aafa63df4'
 title: 'Bethmannpark: guía de viaje de Fráncfort (4.6★)'
 description: El Bethmannpark se encuentra en Friedberger Landstraße 8, en Fráncfort, justo donde el centro (Innenstadt) linda con los barrios de Nordend y Bornheim. Con una valoración de 4.6★ (5,228 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos.
-quickAnswer: El Bethmannpark se encuentra en Friedberger Landstraße 8, en Fráncfort, justo donde el centro (Innenstadt) linda con los barrios de Nordend y Bornheim. Este parque vallado de 3 hectáreas debe su atractivo principal a un jardín chino con puentes y un pabellón a orillas del agua. Entre semana, la franja más tranquila va de 7am a 8am. Los fines de semana conviene evitar el intervalo de 12pm–8pm, cuando la afluencia alcanza su punto máximo.
+quickAnswer: El Bethmannpark se encuentra en Friedberger Landstraße 8, en Fráncfort, justo donde el centro (Innenstadt) linda con los barrios de Nordend y Bornheim. Este parque vallado de 3 hectáreas debe su atractivo principal a un jardín chino con puentes y un pabellón a orillas del agua. Entre semana, la franja más tranquila va de 7am a 8am. Los fines de semana y festivos, el jardín chino abre a las 10am, y la mayor afluencia se da de 12pm a 8pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Bethmannpark?
-    a: Entre semana, la franja más tranquila va de 7am a 8am. Los fines de semana, lo mejor es ir a primera hora de la mañana, de 7am a 9am, y evitar el intervalo de 12pm–8pm, que es el de mayor afluencia.
+    a: Entre semana, la franja más tranquila va de 7am a 8am. Los fines de semana, lo mejor es ir entre las 10am, cuando abre el jardín chino, y las 12pm, antes de las horas de mayor afluencia.
   - q: ¿Cómo se llega al Bethmannpark en transporte público?
     a: La estación de U-Bahn más cercana es Merianplatz, en la línea U4, a un breve paseo por la Berger Straße. Konstablerwache queda a unos diez minutos a pie.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -46,7 +46,7 @@ Justo a la salida arranca la Berger Straße, una de las calles más conocidas de
 
 Se trata de un parque muy concurrido, y conviene planificar la visita en consecuencia. Entre semana, la franja más tranquila es la de 7am–8am: a esa hora es más probable disfrutar del estanque y del pabellón en solitario, o casi.
 
-Los fines de semana siguen una pauta muy marcada. De 12pm a 8pm los senderos se llenan y los bancos junto al agua se ocupan. La primera hora de la mañana, de 7am a 9am, es la franja tranquila antes de que lleguen las multitudes, de modo que ofrece la mejor ocasión para una visita sosegada.
+Los fines de semana siguen una pauta muy marcada. De 12pm a 8pm los senderos se llenan y los bancos junto al agua se ocupan. Las horas antes del mediodía son la franja tranquila antes de que lleguen las multitudes, de modo que ofrece la mejor ocasión para una visita sosegada.
 
 Normas de comportamiento en el recinto:
 

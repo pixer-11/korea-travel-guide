@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: genting-highlands-resorts-world-genting
-srcHash: '309cb8711180'
+srcHash: '8b0006b372fb'
 title: 'Resorts World Genting: Guía de viaje de Genting Highlands (4.5★)'
 description: Resorts World Genting es el resort de casino y parque temático de Malasia situado entre las nubes, en lo alto de Genting Highlands, al que se llega en 15 minutos en el Genting SkyWay desde Gohtong Sentral, cerca de Gohtong Jaya.
 quickAnswer: Resorts World Genting es el resort de casino y parque temático de Malasia situado entre las nubes, en lo alto de Genting Highlands, al que se llega en 15 minutos en el Genting SkyWay desde Gohtong Sentral, cerca de Gohtong Jaya. Planifica una visita de un día completo o una escapada con una noche de estancia, sube temprano en el SkyWay y abrígate bien. El parque temático al aire libre Genting SkyWorlds cierra los martes, excepto los días festivos y durante las vacaciones escolares de Malasia.
@@ -30,7 +30,7 @@ No esperes un retiro tranquilo. Este es uno de los complejos turísticos más vi
 
 El Genting SkyWay parte de Gohtong Sentral, cerca de Gohtong Jaya, a unos 45 minutos en coche desde Kuala Lumpur, y normalmente funciona de 9:00 a 19:00. El trayecto hasta Resorts World Station dura unos 15 minutos y atraviesa un bosque de niebla en el ascenso, con vistas al valle en los días despejados.
 
-También puedes subir directamente por la carretera de montaña si prefieres evitar el teleférico, aunque el SkyWay es la opción más panorámica y, considerando el aparcamiento en la cima, a menudo también la más rápida. Desde KL Sentral salen autobuses directos a Genting Highlands Premium Outlets Terminal. Desde Sky Sentral, junto a los outlets, el Awana SkyWay tarda unos diez minutos en llegar a Genting Highlands Station. Por mantenimiento, el Genting SkyWay cierra del 11 al 15 de enero de 2027 y el Awana SkyWay del 18 al 22 de enero de 2027. En cada uno de esos períodos funciona la otra línea. Los pasajeros de 16 años o menos deben viajar en el teleférico con un acompañante que se haga cargo de ellos.
+También puedes subir directamente por la carretera de montaña si prefieres evitar el teleférico, aunque el SkyWay es la opción más panorámica y, considerando el aparcamiento en la cima, a menudo también la más rápida. Desde KL Sentral salen autobuses directos a Genting Highlands Premium Outlets Terminal. Desde Sky Sentral, junto a los outlets, el Awana SkyWay tarda unos diez minutos en llegar a Genting Highlands Station. Cada línea cierra unos días por mantenimiento (en 2027, el Genting SkyWay del 11 al 15 de enero y el Awana SkyWay del 18 al 22 de enero). En cada uno de esos períodos funciona la otra línea. Los pasajeros de 16 años o menos deben viajar en el teleférico con un acompañante que se haga cargo de ellos.
 
 ## Qué ver y hacer
 

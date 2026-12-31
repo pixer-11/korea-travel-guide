@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lantau-island-tian-tan-buddha
-srcHash: '5cd9baeca4b0'
+srcHash: '25b65f8494ed'
 title: 'Buda Tian Tan: guía de viaje de la isla de Lantau (4.6★)'
 description: 'El Buda Tian Tan se alza sobre la meseta de Ngong Ping, en la isla de Lantau (Lantau Island), a la que se llega en teleférico o autobús desde la estación de metro de Tung Chung. 4.6★ (19,986 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Buda Tian Tan se alza sobre la meseta de Ngong Ping, en la isla de Lantau (Lantau Island), a la que se llega en teleférico o autobús desde la estación de metro de Tung Chung. Abre todos los días de 10:00 a 17:30. Para evitar las aglomeraciones, procure llegar entre las 10:00 y las 11:00, preferiblemente entre semana. Reserve medio día para el trayecto en teleférico, la subida de los 268 escalones y la visita al cercano Monasterio Po Lin.
@@ -28,7 +28,7 @@ Tome la línea Tung Chung del metro (MTR) hasta su terminal occidental, la estac
 
 Desde allí dispone de dos opciones:
 
-- **Teleférico Ngong Ping 360**. El trayecto dura unos 25 minutos. El horario habitual es de 10:00 a 18:00 entre semana y de 9:00 a 18:30 los fines de semana y festivos. Consulte las fechas de mantenimiento antes de viajar. Del 12 al 15 de enero de 2027 no habrá servicio de teleférico, aunque la aldea seguirá abierta.
+- **Teleférico Ngong Ping 360**. El trayecto dura unos 25 minutos. El horario habitual es de 10:00 a 18:00 entre semana y de 9:00 a 18:30 los fines de semana y festivos. Consulte las fechas de mantenimiento antes de viajar. En los días de revisión programada (del 12 al 15 de enero en 2027) no hay servicio de teleférico, aunque la aldea sigue abierta.
 - **Autobús 23**. Sale de la terminal de autobuses de Tat Tung Road, en Tung Chung, y sube por una carretera de montaña hasta Ngong Ping. Consulte los horarios y prevea posibles esperas.
 
 El teleférico llega junto a la aldea de Ngong Ping y el autobús 23, a la terminal de autobuses de Ngong Ping. Desde cualquiera de las dos terminales, siga las indicaciones hacia el Gran Buda.

@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: darwin-museum-and-art-gallery-of-the-northern-territory
-srcHash: 'bbbf5142f466'
+srcHash: 'bc0c38e499a4'
 title: 'Museo y Galería de Arte del Territorio del Norte: guía de viaje de Darwin'
 description: En el 19 Conacher St de The Gardens, en Darwin, se encuentra el Museo y Galería de Arte del Territorio del Norte, junto al puerto y entre el centro de la ciudad y Fannie Bay. Tiene una valoración de 4.6★ (4035 reseñas). Aquí encontrará lo que opinan los visitantes, además de horarios y consejos.
-quickAnswer: En el 19 Conacher St de The Gardens, en Darwin, se encuentra el Museo y Galería de Arte del Territorio del Norte, junto al puerto y entre el centro de la ciudad y Fannie Bay. Abre todos los días de 10am a 4pm. Entre semana, la franja más tranquila va de 3pm a 4pm. Los fines de semana, en cambio, la mayor afluencia se da de 10am a 2pm. Lo ideal es dedicarle entre dos y tres horas una tarde entre semana.
+quickAnswer: En el 19 Conacher St de The Gardens, en Darwin, se encuentra el Museo y Galería de Arte del Territorio del Norte, junto al puerto y entre el centro de la ciudad y Fannie Bay. Abre todos los días de 10am a 4pm, excepto el día de Año Nuevo, el Viernes Santo y el día de Navidad. Entre semana, la franja más tranquila va de 3pm a 4pm. Los fines de semana, en cambio, la mayor afluencia se da de 10am a 2pm. Lo ideal es dedicarle entre dos y tres horas una tarde entre semana.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Museo y Galería de Arte del Territorio del Norte?
     a: Entre semana, la franja más tranquila va de 3pm a 4pm, la última hora antes del cierre. Los fines de semana hay más afluencia entre las 10am y las 2pm, así que conviene evitar ese horario si es posible.
   - q: ¿Cuál es el horario de apertura?
-    a: Abre de 10am a 4pm todos los días de la semana, de lunes a domingo.
+    a: Abre de 10am a 4pm, de lunes a domingo, excepto el día de Año Nuevo, el Viernes Santo y el día de Navidad.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Con dos o tres horas hay tiempo para ver las colecciones de arte indígena, la sala de Ciclón Tracy, el cocodrilo Sweetheart y las exposiciones marítimas.
   - q: ¿Cómo se llega desde el centro de Darwin?
@@ -41,7 +41,7 @@ Hay autobuses urbanos que salen de la ciudad en dirección a Fannie Bay. Las lí
 
 ## Primero el arte indígena y después el ciclón Tracy
 
-El museo abre de 10am a 4pm los siete días de la semana. Como la jornada es corta, conviene planificarse. Lo adecuado son entre dos y tres horas. Es tiempo suficiente para ver sin prisas el arte indígena, Ciclón Tracy y Sweetheart, y para recorrer la sala marítima.
+El museo abre de 10am a 4pm. Como la jornada es corta, conviene planificarse. Lo adecuado son entre dos y tres horas. Es tiempo suficiente para ver sin prisas el arte indígena, Ciclón Tracy y Sweetheart, y para recorrer la sala marítima.
 
 La afluencia habitual sigue un patrón claro. Entre semana, la hora más tranquila va de 3pm a 4pm. El fin de semana, procure no llegar entre las 10am y las 2pm, porque es cuando las salas se llenan.
 

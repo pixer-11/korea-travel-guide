@@ -26,35 +26,21 @@ gallery:
 place:
   id: ChIJ39nTSwbBl0cRXRiKZqByNfk
   name: Vetter's Alt Heidelberger Brauhaus
-  address: 'Steingasse 9, 69117 Heidelberg-Altstadt, Germany'
+  address: Steingasse 9, 69117 Heidelberg-Altstadt, Germany
   rating: 4.6
   userRatingsTotal: 6676
   priceLevel: 2
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=17957385122450380893&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=17957385122450380893&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 49.4126062
   lng: 8.7096851
   phone: +49 6221 165850
-  openingHours:
-    - 'Monday: 11:00 AM – 12:00 AM'
-    - 'Tuesday: 11:00 AM – 12:00 AM'
-    - 'Wednesday: 11:00 AM – 12:00 AM'
-    - 'Thursday: 11:00 AM – 12:00 AM'
-    - 'Friday: 11:00 AM – 1:00 AM'
-    - 'Saturday: 11:00 AM – 1:00 AM'
-    - 'Sunday: 11:00 AM – 12:00 AM'
   busyness:
     updated: 2026-10-03T00:00:00.000Z
-    weekdayQuiet:
-      - 11
-      - 12
-      - 22
+    weekdayQuiet: [12, 22]
     weekdayBusy:
       - 19
-    weekendQuiet:
-      - 11
-      - 22
+    weekendQuiet: [22]
     weekendBusy:
       - 13
       - 14
@@ -67,20 +53,24 @@ place:
       - 21
       - 22
     venueId: ven_6b664e7942715a4b6952585263306c42627753546e39334a496843
+  openingHours:
+    - 'Monday: 11:30 AM – 12:00 AM'
+    - 'Tuesday: 11:30 AM – 12:00 AM'
+    - 'Wednesday: 11:30 AM – 12:00 AM'
+    - 'Thursday: 11:30 AM – 12:00 AM'
+    - 'Friday: 11:30 AM – 1:00 AM'
+    - 'Saturday: 11:30 AM – 1:00 AM'
+    - 'Sunday: 11:30 AM – 12:00 AM'
+  hoursSource: https://brauhaus-vetter.de/kontakt
 tags:
   - heidelberg
   - local restaurant
-quickAnswer: >-
-  Vetter's Alt Heidelberger Brauhaus is a traditional beer hall at Steingasse 9
-  in Heidelberg's Altstadt, a few steps from the Old Bridge, serving its own
-  draft beers with sausages, schnitzels and pretzels at mid-range prices. It
-  opens at 11am every day. Weekdays are the steadiest time to get a table, and
-  you should avoid weekends between 1pm and 11pm, when it is at its busiest.
+quickAnswer: Vetter's Alt Heidelberger Brauhaus is a traditional beer hall at Steingasse 9 in Heidelberg's Altstadt, a few steps from the Old Bridge, serving its own draft beers with sausages, schnitzels and pretzels at mid-range prices. It opens at 11:30am every day. Weekdays are the steadiest time to get a table, and you should avoid weekends between 1pm and 11pm, when it is at its busiest.
 faq:
   - q: When is the quietest time to visit Vetter's Alt Heidelberger Brauhaus?
-    a: The quietest stretches are 11am–1pm and 10pm–11pm on weekdays, and 11am–12pm on weekends. Avoid weekends between 1pm and 11pm, which is the busiest period. For a weekend visit, arriving at the 11am opening gets you in before the rush.
+    a: The quietest stretches are 11:30am–1pm and 10pm–11pm on weekdays, and 11:30am–12pm on weekends. Avoid weekends between 1pm and 11pm, which is the busiest period. For a weekend visit, arriving at the 11:30am opening gets you in before the rush.
   - q: What are the opening hours?
-    a: It opens at 11am every day. It closes at midnight from Sunday to Thursday and at 1am on Friday and Saturday.
+    a: It opens at 11:30am every day. It closes at midnight from Sunday to Thursday and at 1am on Friday and Saturday.
   - q: How do I get there from Bismarckplatz?
     a: Walk east along Hauptstraße to the Marktplatz, then turn towards the river onto Steingasse. Number 9 is about halfway down, near the Alte Brücke. The walk takes around 15 to 20 minutes. Alternatively, take a bus to the Rathaus/Bergbahn stop, which is a short walk away.
   - q: What should I order?
@@ -89,7 +79,7 @@ faq:
     a: The Alte Brücke is at the end of Steingasse, and the Heiliggeistkirche and Marktplatz are at the other end. The Bergbahn funicular up to Heidelberg Castle leaves from Kornmarkt, a short walk away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-03'
+updatedDate: '2027-01-01'
 ---
 ## Steingasse, between the bridge and the church
 
@@ -127,11 +117,11 @@ For a group on a weekend evening, try to book ahead. Check the official website 
 
 ## Picking your hour
 
-Vetter's opens at 11am every day. It closes at midnight from Sunday to Thursday and at 1am on Friday and Saturday. That gives you plenty of choice, so the question is mostly how much noise you want.
+Vetter's opens at 11:30am every day. It closes at midnight from Sunday to Thursday and at 1am on Friday and Saturday. That gives you plenty of choice, so the question is mostly how much noise you want.
 
-Weekdays are the easy option: 11am–1pm and 10pm–11pm are the quietest stretches. The weekend crunch is what to avoid. Between 1pm and 11pm on Saturdays and Sundays the hall fills up, and finding seats for a group gets harder.
+Weekdays are the easy option: 11:30am–1pm and 10pm–11pm are the quietest stretches. The weekend crunch is what to avoid. Between 1pm and 11pm on Saturdays and Sundays the hall fills up, and finding seats for a group gets harder.
 
-If a weekend is your only chance, an 11am lunch right at opening lets you get in before the 1pm rush. On a Friday or Saturday, the late hours until 1am are good for a nightcap after dinner elsewhere.
+If a weekend is your only chance, an 11:30am lunch right at opening lets you get in before the 1pm rush. On a Friday or Saturday, the late hours until 1am are good for a nightcap after dinner elsewhere.
 
 ## Getting there and what's around it
 
@@ -143,5 +133,5 @@ A beer here is easy to fit around the main sights:
 
 - **Alte Brücke**, at the bottom of Steingasse, with views across the Neckar
 - **Heiliggeistkirche and Marktplatz**, at the top of the street
-- **Heidelberg Castle**, reached by the Bergbahn funicular from Kornmarkt, just south of the square
+- **Heidelberg Castle**, reached by the Bergbahn funicular from Kornmarkt, just south of the square (the funicular is closed from 4 October 2027 to 7 April 2028)
 - **Philosophenweg**, the hillside path across the bridge and the best view back over the old town

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: frankfurt-frankfurter-romer
-srcHash: 'f9913be514c5'
+srcHash: 'f352100b9cb7'
 title: 法兰克福罗马厅（Frankfurter Römer）旅行指南（4.7★）
 description: 法兰克福罗马厅是一座中世纪市政厅，坐落在内城区（老城）的罗马广场（Römerberg）上，从地铁Dom/Römer站（U4、U5）步行2分钟即到。评分4.7★（4,341条评价）。本文介绍游客评价、开放时间和游览建议。
 quickAnswer: 法兰克福罗马厅是法兰克福的中世纪市政厅，坐落在内城区（老城）的罗马广场（Römerberg）上，从地铁Dom/Römer站（U4、U5）步行2分钟即到。建筑外立面和广场全天开放，参观免费。工作日早上7点至8点游客最少；周末上午11点至晚上11点人最多，建议早点来。
@@ -38,7 +38,7 @@ faq:
 
 - **正义女神喷泉（Gerechtigkeitsbrunnen）**：手持天平的正义女神并没有蒙住双眼。
 - **东排屋（Ostzeile）**：广场东侧的六栋木桁架房屋，20世纪80年代依据旧图纸和老照片重建。
-- **老尼古拉教堂（Alte Nikolaikirche）**：广场南侧那座红砂岩小型哥特式教堂。
+- **老尼古拉教堂（Alte Nikolaikirche）**：广场南侧那座小型哥特式教堂。
 - **法兰克福历史博物馆（Historisches Museum Frankfurt）**：位于广场靠河一侧的转角。
 
 罗马厅里设有婚姻登记处，台阶上常能碰到婚礼队伍。每年11月下旬起，法兰克福圣诞市场的摊位便会摆满广场，这是德国历史最悠久的圣诞市场之一。

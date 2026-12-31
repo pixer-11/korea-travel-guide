@@ -70,7 +70,7 @@ faq:
       museum, named after the 1926 tango song "Caminito".
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-25'
+updatedDate: '2027-01-01'
 ---
 
 ## A street painted like a ship
@@ -94,7 +94,7 @@ Local painter Benito Quinquela Martín pushed to turn it into a *museo a cielo a
 
 La Boca sits in the south of the city, on the Riachuelo river. No Subte line reaches it, so most visitors come by colectivo (city bus) or taxi from San Telmo, Plaza de Mayo or Puerto Madero. Before you leave, check the route in the city's BA Cómo Llego app. You will need a SUBE card for the bus.
 
-A taxi or app ride drops you at the river end, by the Vuelta de Rocha bend. That's the right place to start. From there the old transporter bridge, the Puente Transbordador Nicolás Avellaneda, is visible upriver.
+A taxi or app ride drops you at the river end, by the Vuelta de Rocha bend. That's the right place to start. From there the old transporter bridge, the Puente Transbordador Nicolás Avellaneda, is visible downriver.
 
 ## Photos, dancers and the restaurant touts
 

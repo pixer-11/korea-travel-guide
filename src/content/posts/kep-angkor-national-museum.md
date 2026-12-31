@@ -68,7 +68,7 @@ faq:
   - q: Should I visit before or after the temples?
     a: Before. The galleries explain the history and symbolism behind Angkor Wat and the other temples, so seeing the museum first makes the ruins easier to understand.
 aiGenerated: true
-updatedDate: '2026-12-11'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go before the temples
@@ -88,7 +88,7 @@ Other rooms cover:
 - Angkor Wat itself, with a dedicated gallery on its construction and symbolism
 - Pre-Angkorian history, tracing the kingdoms that came before the temple-building boom
 
-Most panels are in English and Khmer, with an audio guide available in several languages at the entrance desk. Photography is generally restricted inside, so leave the camera in your bag and just look.
+Most panels are in English and Khmer, with an audio guide available in several languages at the entrance desk. You can take pictures with your phone inside, as long as you don't use the flash.
 
 ## Getting there and timing your visit
 
@@ -109,7 +109,7 @@ Tickets are usually bought at the counter on arrival; card payment is widely acc
 The mistake most visitors make is treating this as an optional add-on and skipping it, or worse, visiting it after the temples as a tired afterthought. Locals working in the tourism trade will tell you the opposite order works better: see the museum first, then the carvings on the actual monuments make sense.
 
 - Rent the audio guide. The sculpture galleries have minimal English text otherwise
-- Skip flash photography galleries entirely; most of the museum bans cameras
+- Turn your flash off; phone photos are fine without it
 - Wear light layers. The AC is strong compared to Siem Reap's heat outside
 - Pair the visit with a coffee at one of the cafés along the same avenue afterward
 
