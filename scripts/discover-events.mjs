@@ -489,7 +489,7 @@ async function writeDiscovered(item, ctx) {
     const performer = typeof item.performer === 'string' ? item.performer.trim() : '';
     const pool = [];
     try { if (performer) pool.push(...await performerCategoryPhotos(performer, { limit: 6, context: `${item.name} ${item.summary || ''} ${body}` })); } catch {}
-    try { pool.push(...await eventCategoryPhotos(item.name, { region: item.city || '', limit: 6 })); } catch {}
+    try { pool.push(...await eventCategoryPhotos(item.name, { region: item.city || '', country, limit: 6 })); } catch {}
     let tried = 0;
     for (const c of pool) {
       if (tried >= 3) break;
@@ -583,7 +583,7 @@ async function writeDiscovered(item, ctx) {
       const why = [];
       const performer = typeof item.performer === 'string' ? item.performer.trim() : '';
       const picked = await pickFirstPassing(
-        eventInBodyCandidates({ name: item.name, region: item.city || '', performer, heroUrl: heroImage.url, context: `${item.name} ${item.summary || ''} ${body}` }, why),
+        eventInBodyCandidates({ name: item.name, region: item.city || '', country, performer, heroUrl: heroImage.url, context: `${item.name} ${item.summary || ''} ${body}` }, why),
         {
           used: ctx.usedImages, why, allowed: isImageAllowed,
           verify: (c) => verifyGalleryImage({

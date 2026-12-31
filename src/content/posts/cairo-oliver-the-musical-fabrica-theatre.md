@@ -14,20 +14,14 @@ eventOrganizer:
   url: https://fabricatheatre.com/
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/9/90/Oliver_in_Nederland_tijdens_repetitie_Gerard_Walters_%2C_Jan_Nelissen_en_Peter_Pos%2C_Bestanddeelnr_915-5826.jpg
-  credit: 'Photo: Winfried Walta for Anefo / Wikimedia Commons (CC0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Late_evening_in_Cairo.jpg/3840px-Late_evening_in_Cairo.jpg
+  credit: 'Photo: Frank Schulenburg / Wikimedia Commons (CC BY-SA 3.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Oliver_in_Nederland_tijdens_repetitie_Gerard_Walters_,_Jan_Nelissen_en_Peter_Pos,_Bestanddeelnr_915-5826.jpg
+  source: https://commons.wikimedia.org/wiki/File:Late_evening_in_Cairo.jpg
   focus:
-    x: 39
-    'y': 24
-    top: 15
-    bottom: 33
-gallery:
-  - url: https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Theatrical_props_from_%22Oliver%22.jpg/3840px-Theatrical_props_from_%22Oliver%22.jpg
-    credit: 'Photo: Amadscientist / Wikimedia Commons (CC BY-SA 3.0)'
-    license: wikimedia
-    source: https://commons.wikimedia.org/wiki/File:Theatrical_props_from_%22Oliver%22.jpg
+    x: 55
+    'y': 52
+gallery: []
 tags:
   - cairo
   - event

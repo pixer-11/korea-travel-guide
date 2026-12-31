@@ -18,10 +18,10 @@ eventOffers:
   currency: AUD
 eventFactsAsked: true
 gallery:
-  - url: https://upload.wikimedia.org/wikipedia/commons/c/c6/Australia_Day_exhibit_2014%2C_near_Brisbane%2C_Australia_-_panoramio.jpg
-    credit: 'Photo: zpunout / Wikimedia Commons (CC BY-SA 3.0)'
+  - url: https://upload.wikimedia.org/wikipedia/commons/4/4e/Tall_ships_Australia_Day_2025.jpg
+    credit: 'Photo: Dicklyon / Wikimedia Commons (CC BY-SA 4.0)'
     license: wikimedia
-    source: https://commons.wikimedia.org/wiki/File:Australia_Day_exhibit_2014,_near_Brisbane,_Australia_-_panoramio.jpg
+    source: https://commons.wikimedia.org/wiki/File:Tall_ships_Australia_Day_2025.jpg
 tags:
   - sydney
   - event

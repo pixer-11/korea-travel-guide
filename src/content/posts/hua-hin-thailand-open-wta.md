@@ -14,15 +14,13 @@ eventOrganizer:
   url: https://www.wtatennis.com
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Gilles_Simon_With_Cup.jpg/3840px-Gilles_Simon_With_Cup.jpg
-  credit: 'Photo: Government of Thailand / Wikimedia Commons (CC BY 2.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/3/30/Hua_Hin_Railway_Station_20160805.jpg
+  credit: 'Photo: Rsa / Wikimedia Commons (CC BY-SA 3.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Gilles_Simon_With_Cup.jpg
+  source: https://commons.wikimedia.org/wiki/File:Hua_Hin_Railway_Station_20160805.jpg
   focus:
-    x: 44
-    'y': 15
-    top: 10
-    bottom: 20
+    x: 50
+    'y': 50
 gallery: []
 tags:
   - hua hin

@@ -15,13 +15,13 @@ eventOrganizer:
   url: https://www.onelovefestival.co.nz
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/One_Love_Festival_2016-1.jpg/3840px-One_Love_Festival_2016-1.jpg
-  credit: 'Photo: Alexey Komarov / Wikimedia Commons (CC BY-SA 4.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Navigation_Homes_Stadium.jpg/3840px-Navigation_Homes_Stadium.jpg
+  credit: 'Photo: N475P / Wikimedia Commons (CC BY-SA 3.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:One_Love_Festival_2016-1.jpg
+  source: https://commons.wikimedia.org/wiki/File:Navigation_Homes_Stadium.jpg
   focus:
-    x: 50
-    'y': 45
+    x: 55
+    'y': 55
 gallery: []
 tags:
   - pukekohe

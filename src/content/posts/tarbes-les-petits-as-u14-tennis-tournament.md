@@ -12,15 +12,13 @@ eventRecurring: true
 eventVenue: Parc des Expositions de Tarbes
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/7/7c/Andy_Murray_%26_mascots_%2822630187689%29.jpg
-  credit: 'Photo: Carine06 from UK / Wikimedia Commons (CC BY-SA 2.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/All%C3%A9e%2C_jardin_Massey%2C_Tarbes.jpg/3840px-All%C3%A9e%2C_jardin_Massey%2C_Tarbes.jpg
+  credit: 'Photo: Jean-no / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Andy_Murray_%26_mascots_(22630187689).jpg
+  source: https://commons.wikimedia.org/wiki/File:All%C3%A9e,_jardin_Massey,_Tarbes.jpg
   focus:
-    x: 64
-    'y': 16
-    top: 7
-    bottom: 24
+    x: 50
+    'y': 55
 gallery: []
 tags:
   - tarbes

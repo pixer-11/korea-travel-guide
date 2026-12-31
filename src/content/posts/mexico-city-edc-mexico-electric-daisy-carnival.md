@@ -17,13 +17,13 @@ eventOffers:
   url: https://www.ticketmaster.com.mx/electric-daisy-carnival-boletos/artist/1329224?language=en-mx
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/EDC2024_Ferris_wheel.jpg/3840px-EDC2024_Ferris_wheel.jpg
-  credit: 'Photo: Eric Polk / Wikimedia Commons (CC BY-SA 4.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/EDC_Mainstage_2018.jpg/3840px-EDC_Mainstage_2018.jpg
+  credit: 'Photo: DiegoVigueras / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:EDC2024_Ferris_wheel.jpg
+  source: https://commons.wikimedia.org/wiki/File:EDC_Mainstage_2018.jpg
   focus:
-    x: 50
-    'y': 45
+    x: 42
+    'y': 52
 gallery: []
 tags:
   - mexico city

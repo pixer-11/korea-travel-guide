@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { commonsTitle, judgeIdentity, judgeCandidate, loadWorld, cleanRecordText } from './commons-identity.mjs';
+import { commonsTitle, judgeIdentity, judgeCandidate, loadWorld, cleanRecordText, fromAnotherEvent } from './commons-identity.mjs';
 
 // judgeCandidate 의 Foursquare 경로는 world 를 쓰지 않는다 — 빈 것으로 충분하다.
 const EMPTY_WORLD = { countries: [], regions: [], regionCountry: new Map() };
@@ -392,4 +392,25 @@ test('역방향: from 구 안에서 in·at 으로 자리를 밝히면 그건 위
     const r = judgeIdentity({ description, categories: [] }, DAEGU, WORLD_WITH_EGYPT);
     assert.equal(r.verdict, 'contradicts', `${description}: ${r.why}`);
   }
+});
+
+// ── fromAnotherEvent: 이름은 같은데 다른 나라에서 열린 행사 ────────────────
+// 아래 기록은 모두 2026-12-31 에 실제 글에 붙어 있던 사진의 위키미디어 설명·분류다.
+test('fromAnotherEvent: 같은 이름의 다른 행사는 막고, 제자리 사진과 모르는 사진은 통과', async () => {
+  const world = await loadWorld();
+  const at = (description, categories, country, region) => fromAnotherEvent({ description, categories }, { country, region }, world);
+  for (const [d, c, country, region] of [
+    ['Ferris Wheel at Electric Daisy Carnival at the Las Vegas Speedway in Las Vegas, Nevada, USA', ['Electric Daisy Carnival 2024'], 'Mexico', 'Mexico City'],
+    ['One Love Festival 2016', ['London photographs taken on 2016-09-03', 'One Love Festival 2016'], 'New Zealand', 'Pukekohe'],
+    ['Before his match with Tommy Robredo. Coupe Rogers, Montreal 2015.', ['2015 Rogers Cup', 'Les Petits As'], 'France', 'Tarbes'],
+    ['Oliver in Nederland tijdens repetitie', ['Oliver!', 'Rehearsals (musicals) in the Netherlands'], 'Egypt', 'Cairo'],
+    ['Viseu, Portugal', ['Christmas'], 'New Zealand', 'Auckland'],
+  ]) assert.equal(at(d, c, country, region), true, d);
+  for (const [d, c, country, region] of [
+    ['Yonex All England Open Badminton Championships 2026', ['2026 All England', 'Sport in Birmingham, England'], 'United Kingdom', 'Birmingham'],
+    ['Tsagaan Sar', ['Tsagaan Sar'], 'Mongolia', 'Ulaanbaatar'],
+    ['Sinulog dancers from Russia at the Cebu grandstand', ['Sinulog 2026', 'Festivals in Cebu City'], 'Philippines', 'Cebu City'],
+    ['', [], 'Spain', 'Malaga'],
+  ]) assert.equal(at(d, c, country, region), false, d || '빈 기록');
+  assert.equal(at('Viseu, Portugal', [], '', 'Auckland'), false, '글의 나라를 모르면 견줄 것이 없다');
 });

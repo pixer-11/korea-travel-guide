@@ -474,7 +474,7 @@ for (const f of files) {
     if (isEvent) {
       try {
         const picked = [];
-        for (const o of await eventCategoryPhotos(venueName, { region: data.region || '', limit: 10 })) {
+        for (const o of await eventCategoryPhotos(venueName, { region: data.region || '', country: data.country || '', limit: 10 })) {
           if (picked.length >= 3) break;
           if (judgedWrong(slug, o.url, data.category)) continue;
           if (isUsedImage(used, o.url)) continue;
@@ -698,7 +698,8 @@ for (const f of files) {
     // Hangzhou 2023" for the Nagoya 2026 guide was refused here twice as
     // "Commons places this in Hangzhou, post says Nagoya" (2026-08-23). The
     // place test is for venues; for a name-confirmed event it is wrong by
-    // construction. Venue finds and act finds keep the gate.
+    // construction. Venue finds and act finds keep the gate. Category finds were held
+    // against the event's country before they got here (eventCategoryPhotos, 2026-12-31).
     const ident = cand.cityscape
       // The cityscape tier's identity IS the place: judge against the city,
       // not the event name (a Dubai skyline can never "name" DSS).

@@ -613,9 +613,27 @@ export function fileSpellsEventName(url, title, geo = null) {
   return namesTheEvent(fileTokens(url), name, geo);
 }
 
+// Words that say what KIND of event it is, or when in the year. Every event of
+// that kind has them, so two of them name none: "Deal Half Marathon" stood on the
+// Barcelona half, New York's "Lunar New Year parade" on Phnom Penh's, a 2015 KCON
+// ("Japan × M COUNTDOWN") on Countdown Japan (2026-12-31, eight live guides). A
+// country's name is no better. The event's own city is: Mexico City Marathon.
+const KIND_WORDS = new Set(['half', 'marathon', 'marathons', 'ultra', 'race', 'races', 'running', 'runners', 'trail',
+  'triathlon', 'lunar', 'chinese', 'year', 'years', 'countdown', 'parade', 'celebration', 'celebrations', 'lantern',
+  'lanterns', 'market', 'markets', 'christmas', 'fireworks', 'championship', 'championships', 'open', 'international',
+  'national', 'annual', 'exhibition', 'expo', 'fair', 'fashion', 'week', 'film', 'jazz', 'rock', 'food', 'winter',
+  'summer', 'spring', 'autumn', 'fall', 'night', 'grand', 'final', 'finals', 'carnival', 'tennis', 'football',
+  'cricket', 'golf', 'chess', 'rugby', 'skating', 'speed', 'swimming', 'boxing', 'basketball', 'volleyball',
+  'badminton', 'cycling', 'meeting', 'asia', 'asian', 'europe', 'european', 'temple', 'culture', 'cultural', 'opera',
+  'orchestra', 'symphony', 'ballet', 'comedy', 'photo', 'book', 'days']);
+const wordsNameThisEvent = (hit, fm) => {
+  const city = new Set(allWords(fm?.region).map(samePlace)), country = new Set(allWords(fm?.country).map(samePlace));
+  return hit.length >= 2 && hit.some((w) => w.includes(' ') || city.has(w) || (!KIND_WORDS.has(w) && !country.has(w)));
+};
+
 /**
- * Everything the daily audit accepts from the filename alone: two title words,
- * the event's whole name, the act, or the event's own city or venue. One
+ * Everything the daily audit accepts from the filename alone: two title words
+ * (one of them this event's own), the whole name, the act, or its city or venue. One
  * function, so the patrol's cooldown cannot drift from what the audit removes.
  * @param {string} url
  * @param {any} fm    the post's frontmatter
@@ -627,7 +645,7 @@ export function fileIdentifiesEvent(url, fm, geo = null, context = '') {
   // "Duman Istanbul" and is a writer all the same.
   const act = fm?.eventPerformer?.name;
   if (act && allWords(act).length === 1 && namesSomeoneElse(url, act, { geo, context })) return false;
-  return titleWordsInFile(fm?.title, url, { region: fm?.region }).length >= 2
+  return wordsNameThisEvent(titleWordsInFile(fm?.title, url, { region: fm?.region }), fm)
     || fileSpellsEventName(url, fm?.title, geo)
     // The owner's rule (09-07): any photo of the performer is right for their
     // post. The Weeknd at Coachella 2012 for his Hong Kong date was reported

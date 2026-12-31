@@ -424,6 +424,32 @@ export async function loadWorld(path = 'data/countries.json') {
   return { countries: data.countries.map((c) => c.name), regions: [...regionCountry.keys()], regionCountry };
 }
 
+// Countries the site has no guides for, so data/countries.json does not know them. A photo
+// can still say it was taken there. Left out on purpose: names that are also an ordinary word
+// or a person (Jordan, Chad, Jersey, Israel, Palau as in Palau Sant Jordi).
+const OTHER_COUNTRIES = ['Portugal', 'Netherlands', 'Belgium', 'Austria', 'Switzerland', 'Poland', 'Czech Republic',
+  'Hungary', 'Romania', 'Bulgaria', 'Serbia', 'Croatia', 'Slovenia', 'Slovakia', 'Ukraine', 'Russia', 'Belarus',
+  'Lithuania', 'Latvia', 'Estonia', 'Finland', 'Sweden', 'Norway', 'Denmark', 'Iceland', 'Ireland', 'Greece',
+  'Armenia', 'Azerbaijan', 'Iran', 'Iraq', 'Pakistan', 'Bangladesh', 'Sri Lanka', 'Nepal', 'Bhutan', 'Myanmar',
+  'Laos', 'Brunei', 'Saudi Arabia', 'Qatar', 'Kuwait', 'Bahrain', 'Morocco', 'Algeria', 'Tunisia', 'Nigeria',
+  'Kenya', 'Ethiopia', 'Ghana', 'Tanzania', 'Uganda', 'South Africa', 'Chile', 'Colombia', 'Ecuador', 'Bolivia',
+  'Paraguay', 'Uruguay', 'Venezuela', 'Costa Rica', 'Guatemala', 'Honduras', 'Puerto Rico', 'Dominican Republic'];
+
+/**
+ * Is this photo, found in a category that carries the event's name, from ANOTHER event of
+ * that name? One Love Festival 2016 is London's and the guide is Pukekohe's; Electric Daisy
+ * Carnival 2024 is Las Vegas, the guide Mexico City; "Oliver!" was a 1963 Dutch rehearsal for
+ * a play in Cairo; the Rolex 24 at Daytona got a wristwatch in a Manila shop (2026-12-31).
+ * Vision approved them all. Measured on the 145 live covers found this way: it refuses the
+ * five wrong ones it can read and one right one (a Davis Cup tie naming two teams). A
+ * travelling event loses its editions abroad here; the text search still offers them.
+ */
+export function fromAnotherEvent(meta, { country = '', region = '' } = {}, world) {
+  if (!country) return false; // nothing to compare with is not a contradiction
+  const wide = { ...world, countries: [...new Set([...world.countries, ...OTHER_COUNTRIES])] };
+  return judgeIdentity(meta, { country, region }, wide).verdict === 'contradicts';
+}
+
 /**
  * Would the identity audit reject this candidate if it were attached?
  *

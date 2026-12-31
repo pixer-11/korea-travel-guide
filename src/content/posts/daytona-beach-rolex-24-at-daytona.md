@@ -25,10 +25,10 @@ heroImage:
     x: 60
     'y': 55
 gallery:
-  - url: https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Manila_Pen_December_13_2026_Rolex_Oyster_Perpetual_04.jpg/3840px-Manila_Pen_December_13_2026_Rolex_Oyster_Perpetual_04.jpg
-    credit: 'Photo: P1898 / Wikimedia Commons (CC BY 4.0)'
+  - url: https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/2022_24_Hours_of_Daytona_Pit_Lane.jpg/3840px-2022_24_Hours_of_Daytona_Pit_Lane.jpg
+    credit: 'Photo: United Autosports / Wikimedia Commons (CC BY-SA 2.0)'
     license: wikimedia
-    source: https://commons.wikimedia.org/wiki/File:Manila_Pen_December_13_2026_Rolex_Oyster_Perpetual_04.jpg
+    source: https://commons.wikimedia.org/wiki/File:2022_24_Hours_of_Daytona_Pit_Lane.jpg
 tags:
   - daytona beach
   - event

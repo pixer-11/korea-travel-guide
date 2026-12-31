@@ -63,3 +63,47 @@ test('namesSiblingEvent: this event\'s own name with one word inside it changed'
     ['', isu, 'no name'],
   ]) assert.equal(namesSiblingEvent(file, name), false, why);
 });
+
+// 2026-12-31: Category:Exhibitions gave Malaga's Munch and Picasso guide a sculpture show in Yerevan,
+// Category:Christmas gave Auckland's Christmas in the Park a street light in Portugal.
+test('eventCategoryFits: exhibitions and Christmas are kinds, not events', async () => {
+  const { eventCategoryFits } = await import('./commons.mjs');
+  assert.equal(eventCategoryFits('Exhibitions', 'Exhibition', 'Malaga'), false);
+  assert.equal(eventCategoryFits('Christmas', 'Christmas in the Park Auckland', 'Auckland'), false);
+  assert.ok(eventCategoryFits('Christmas in Auckland', 'Christmas in the Park Auckland', 'Auckland'));
+  assert.ok(eventCategoryFits('Striezelmarkt', 'Dresden Striezelmarkt (Dresden Christmas Market)', 'Dresden'));
+});
+
+test('eventCategoryPhotos: another country\'s event of the same name is left out, without a second request', async () => {
+  const { eventCategoryPhotos } = await import('./commons.mjs');
+  const page = (id, title, desc, cats) => [id, { title: `File:${title}`, imageinfo: [{ mime: 'image/jpeg', width: 4000, height: 2600, thumbwidth: 2400, thumbheight: 1560,
+    url: `https://upload.wikimedia.org/wikipedia/commons/a/ab/${encodeURIComponent(title)}`, descriptionurl: `https://commons.wikimedia.org/wiki/File:${encodeURIComponent(title)}`,
+    extmetadata: { LicenseShortName: { value: 'CC BY-SA 4.0' }, Artist: { value: 'Someone' }, ImageDescription: { value: desc }, Categories: { value: cats } } }] }];
+  const real = globalThis.fetch; const asked = [];
+  globalThis.fetch = async (url) => {
+    asked.push(String(url)); const q = new URL(url).searchParams;
+    const body = q.get('list') === 'search' ? { query: { search: [] } } : q.get('list') === 'categorymembers' ? { query: { categorymembers: [] } }
+      : { query: { pages: Object.fromEntries([
+        page(1, 'EDC2024 Ferris wheel.jpg', 'Ferris Wheel at Electric Daisy Carnival at the Las Vegas Speedway in Las Vegas, Nevada, USA', 'Electric Daisy Carnival 2024'),
+        page(2, 'EDC crowd by day.jpg', 'Electric Daisy Carnival at the Autódromo Hermanos Rodríguez', 'Electric Daisy Carnival|2018 in Mexico City'),
+        page(3, 'EDC stage detail.jpg', 'Main stage', 'Electric Daisy Carnival'),
+      ]) } };
+    return new Response(JSON.stringify(body), { status: 200, headers: { 'content-type': 'application/json' } });
+  };
+  try {
+    const names = async (where) => (await eventCategoryPhotos('Electric Daisy Carnival', where)).map((c) => c.title).sort();
+    assert.deepEqual(await names({ region: 'Mexico City', country: 'Mexico' }), ['EDC crowd by day', 'EDC stage detail'], 'a record that names no place is not refused');
+    const calls = asked.length;
+    assert.equal((await names({ region: 'Mexico City' })).length, 3, 'without a country there is nothing to compare with');
+    assert.equal(asked.length, calls * 2, 'the place test costs no request');
+  } finally { globalThis.fetch = real; }
+});
+
+test('every caller of the category search says which country the event is in', async () => {
+  const { readFileSync } = await import('node:fs');
+  for (const f of ['scripts/backfill-photos-alt.mjs', 'scripts/discover-events.mjs', 'scripts/backfill-gallery.mjs', 'scripts/lib/inbody-candidates.mjs']) {
+    const calls = readFileSync(f, 'utf8').match(/(?<!function\*? )\b(?:eventCategoryPhotos|eventInBodyCandidates)\((?!\))[^\n]*/g) ?? [];
+    assert.ok(calls.length, f);
+    for (const c of calls) assert.match(c, /\bcountry\b/, `${f}: ${c.slice(0, 80)}`);
+  }
+});

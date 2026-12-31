@@ -13,15 +13,13 @@ eventOffers:
   url: https://www.istaf-indoor.de/tickets/
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/1/16/Gesa_Felicitas_Krause%2C_ISTAF_Berlin_2019.png
-  credit: 'Photo: Martin Rulsch, Wikimedia Commons / Wikimedia Commons (CC BY-SA 4.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Uber_Arena_20260910_%282%29.JPG/3840px-Uber_Arena_20260910_%282%29.JPG
+  credit: 'Photo: User:Zafer / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Gesa_Felicitas_Krause,_ISTAF_Berlin_2019.png
+  source: https://commons.wikimedia.org/wiki/File:Uber_Arena_20260910_(2).JPG
   focus:
-    x: 51
-    'y': 15
-    top: 10
-    bottom: 20
+    x: 50
+    'y': 45
 gallery: []
 tags:
   - berlin

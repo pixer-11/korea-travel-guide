@@ -10,15 +10,13 @@ eventEndDate: '2026-11-29'
 eventRecurring: true
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Primavera2025_%2858_of_182%29_%2854574517302%29.jpg/3840px-Primavera2025_%2858_of_182%29_%2854574517302%29.jpg
-  credit: 'Photo: Raph_PH / Wikimedia Commons (CC BY 2.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Avenida_9_de_Julio%2C_Buenos_Aires_%2840089810910%29.jpg/3840px-Avenida_9_de_Julio%2C_Buenos_Aires_%2840089810910%29.jpg
+  credit: 'Photo: leonardo samrani from rosario, argentina / Wikimedia Commons (CC BY 2.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Primavera2025_(58_of_182)_(54574517302).jpg
+  source: https://commons.wikimedia.org/wiki/File:Avenida_9_de_Julio,_Buenos_Aires_(40089810910).jpg
   focus:
-    x: 45
-    'y': 21
-    top: 15
-    bottom: 27
+    x: 48
+    'y': 50
 gallery: []
 tags:
   - buenos aires

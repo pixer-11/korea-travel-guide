@@ -555,3 +555,23 @@ test('사진을 고르고 심사하는 자리마다 글의 말을 함께 넘긴�
   }
   assert.match(readFileSync('scripts/audit-event-hero-identity.mjs', 'utf8'), /fileIdentifiesEvent\(url, fm, GEO, guideText\(/);
 });
+
+// 2026-12-31: 앞으로 열리는 행사 700여 편의 사진을 위키미디어 설명과 대조했더니 다른 나라·다른 도시
+// 사진이 스물한 장 나왔다. 여덟은 파일 이름이 제목과 '행사 종류' 낱말 둘만 같아서 통과한 것이었다.
+test('심사: 행사 종류를 말하는 낱말만 같은 파일은 그 행사가 아니다', () => {
+  const ok = (file, title, region, country) => fileIdentifiesEvent(U(file), { title, region, country }, REAL_GEO);
+  for (const [file, title, region, country] of [
+    ['Deal_Half_Marathon_2018_FUNK4719_(25357024847).jpg', 'Barcelona Half Marathon: Dates, Tickets & Venue (Barcelona)', 'Barcelona', 'Spain'],
+    ['NYC_Lunar_New_Year_parade_(52182).jpg', 'Lunar New Year (Chinese New Year) Phnom Penh: Dates, Tickets & Venue (Phnom Penh)', 'Phnom Penh', 'Cambodia'],
+    ['20150422_KCON_2015_Japan_×_M_COUNTDOWN_06.jpg', 'Countdown Japan 26/27: Dates, Tickets & Venue (Chiba)', 'Chiba', 'Japan'],
+    ['Grand_2_Grand_Ultra_Marathon_2012_(38052843696).jpg', 'Kaş Ultra Marathon (Kaş Ultra Maratonu): Dates, Tickets & Venue (Kaş)', 'Kas', 'Turkey'],
+  ]) assert.equal(ok(file, title, region, country), false, file);
+  // 도시 이름이 함께 있거나, 그 행사만의 낱말이 하나라도 있으면 지난 회차다
+  for (const [file, title, region, country] of [
+    ['Barcelona_Half_Marathon_2019.jpg', 'Barcelona Half Marathon: Dates, Tickets & Venue (Barcelona)', 'Barcelona', 'Spain'],
+    ['Mexico_City_Marathon_2018.jpg', "Rock 'n' Roll Mexico City Half Marathon: Dates, Tickets & Venue (Mexico City)", 'Mexico City', 'Mexico'],
+    ['25th_Macau_Food_Festival_food_30-11-2025.jpg', '26th Macau Food Festival: Dates, Tickets & Venue (Macau)', 'Macau', 'Macau'],
+    ['Köln_Marathon_2017-10-01_00015_(37501340381).jpg', 'Cologne Marathon (Carnival Marathon): Dates, Tickets & Venue (Cologne)', 'Cologne', 'Germany'],
+    ['Edinburgh_Jazz_Carnival_Fringe_2014.jpg', 'Edinburgh Fringe Carnival: Dates, Tickets & Venue (Edinburgh)', '', 'United Kingdom'],
+  ]) assert.equal(ok(file, title, region, country), true, file);
+});

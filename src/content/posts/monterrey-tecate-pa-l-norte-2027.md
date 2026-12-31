@@ -25,10 +25,10 @@ heroImage:
     x: 50
     'y': 30
 gallery:
-  - url: https://upload.wikimedia.org/wikipedia/commons/e/e6/XA-VAY_JFK_Landing_13L_VB_A32_232_Tecate_Pa%27l_Norte_2022_Beacon_Small.png
-    credit: 'Photo: Mark Bess / Wikimedia Commons (CC BY-SA 2.0)'
+  - url: https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Pa%27l_Norte_-_Elefante_%2802%29.jpg/3840px-Pa%27l_Norte_-_Elefante_%2802%29.jpg
+    credit: 'Photo: Jolly Flowers / Wikimedia Commons (CC BY-SA 4.0)'
     license: wikimedia
-    source: https://commons.wikimedia.org/wiki/File:XA-VAY_JFK_Landing_13L_VB_A32_232_Tecate_Pa%27l_Norte_2022_Beacon_Small.png
+    source: https://commons.wikimedia.org/wiki/File:Pa%27l_Norte_-_Elefante_(02).jpg
 tags:
   - monterrey
   - event

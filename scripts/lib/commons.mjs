@@ -757,7 +757,7 @@ export async function performerCategoryPhotos(name, { limit = 8, context = '' } 
 // can also hold a series' old venues (United States Grand Prix → Watkins
 // Glen). A category is accepted only when every word of its title, years
 // aside, is in the event's name or region, and one of them is the event's.
-const singular = (w) => w.replace(/(?<=\w{3})s$/, '');
+const singular = (w) => (w === 'christmas' ? w : w.replace(/(?<=\w{3})s$/, ''));
 const fileQuery = (title) => 'https://commons.wikimedia.org/w/api.php?action=query&format=json' +
   '&generator=categorymembers&gcmtype=file&gcmlimit=50&gcmtitle=' + encodeURIComponent(title) +
   '&prop=imageinfo&iiprop=url|extmetadata|mime|size&iiurlwidth=2400&origin=*';
@@ -770,7 +770,9 @@ async function commonsJson(url) {
 // "Marathons in Bangkok" for the Bangkok Marathon all fitted.
 const EVENT_KIND = new Set(['music', 'festival', 'fest', 'marathon', 'maratona', 'half', 'race', 'run', 'grand', 'prix',
   'concert', 'tour', 'world', 'international', 'internazionale', 'game', 'cup', 'championship', 'fair', 'show', 'live',
-  'open', 'master', 'super', 'night', 'event', 'parade', 'carnival', 'expo', 'fan', 'meeting', 'art', 'film', 'day', 'week', 'light']);
+  'open', 'master', 'super', 'night', 'event', 'parade', 'carnival', 'expo', 'fan', 'meeting', 'art', 'film', 'day', 'week', 'light',
+  // 2026-12-31: Category:Exhibitions put a Yerevan sculpture show on a Malaga guide, Category:Christmas a street in Portugal on Auckland's.
+  'exhibition', 'christmas']);
 const EDITION_QUALIFIER = new Set(['indoor', 'outdoor', 'women', 'womens', 'junior', 'youth', 'half', 'kids', 'para', 'paralympic', 'senior']);
 const CAT_GLUE = new Set(['the', 'of', 'in', 'and', 'at', 'de', 'di', 'la', 'le', 'del', 'du', 'des', 'el']);
 export function eventCategoryFits(title, name, region = '') {
@@ -819,9 +821,16 @@ export function namesSiblingEvent(file, name) {
   }
   return false;
 }
-export async function eventCategoryPhotos(name, { region = '', limit = 8 } = {}) {
+export async function eventCategoryPhotos(name, { region = '', country = '', limit = 8 } = {}) {
   const n = String(name ?? '').trim();
   if (!n) return [];
+  // Imported here: commons-identity reads this file's helpers, so a top-level import would be a circle.
+  const { fromAnotherEvent, loadWorld } = await import('./commons-identity.mjs');
+  const world = country ? await loadWorld() : null;
+  const elsewhere = (p) => {
+    const em = p.imageinfo?.[0]?.extmetadata ?? {};
+    return Boolean(world) && fromAnotherEvent({ description: em.ImageDescription?.value, categories: String(em.Categories?.value ?? '').split('|') }, { country, region }, world);
+  };
   const bare = n.replace(/\s*\([^)]*\)\s*/g, ' ').replace(/\b7s\b/gi, 'Sevens').replace(/\s+/g, ' ').trim();
   const exact = [...new Set([n, bare, n.replace(/\band\b/gi, '&'), bare.replace(/\band\b/gi, '&'), bare.replace(/^(?:F1|Formula 1|Formula One)\s+/i, '')])];
   // Commons names an event its own way ("Dubai Sevens", "Deepavali in
@@ -842,7 +851,7 @@ export async function eventCategoryPhotos(name, { region = '', limit = 8 } = {})
     const out = [];
     for (const t of [...years, `Category:${cat}`]) {
       const pages = (await commonsJson(fileQuery(t)))?.query?.pages ?? {};
-      out.push(...Object.values(pages).map(pageToCandidate).filter(Boolean).filter(usableFile)
+      out.push(...Object.values(pages).filter((p) => !elsewhere(p)).map(pageToCandidate).filter(Boolean).filter(usableFile)
         .filter((c) => !namesSiblingEvent(c.title, n))
         .sort((a, b) => (b.w || 0) - (a.w || 0))
         .map((c) => ({ ...c, via: 'event-category', category: t.replace(/^Category:/, '') })));

@@ -15,13 +15,13 @@ eventOffers:
   url: https://evaairrun.com
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/a/a6/Eva_Sky_Jet_Center_20131031.jpg
-  credit: 'Photo: Solomon203 / Wikimedia Commons (CC BY-SA 3.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/9/95/ROC_Presidential_Building_East_Side_Birdview.jpg
+  credit: 'Photo: 玄史生 / Wikimedia Commons (CC BY-SA 3.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Eva_Sky_Jet_Center_20131031.jpg
+  source: https://commons.wikimedia.org/wiki/File:ROC_Presidential_Building_East_Side_Birdview.jpg
   focus:
-    x: 60
-    'y': 40
+    x: 52
+    'y': 50
 gallery: []
 tags:
   - taipei

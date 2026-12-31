@@ -17,13 +17,13 @@ eventPerformer:
   kind: group
 eventFactsAsked: true
 heroImage:
-  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Magazzini_Generali_%283%29.jpg/3840px-Magazzini_Generali_%283%29.jpg'
-  credit: 'Photo: Andrea Bertozzi / Wikimedia Commons (CC BY-SA 4.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/3/3f/2022-11-16_JUST_B_Neun_showcase_16.jpg
+  credit: 'Photo: 티비텐 TV10 / Wikimedia Commons (CC BY 4.0)'
   license: wikimedia
-  source: 'https://commons.wikimedia.org/wiki/File:Magazzini_Generali_(3).jpg'
+  source: https://commons.wikimedia.org/wiki/File:2022-11-16_JUST_B_Neun_showcase_16.jpg
   focus:
-    x: 35
-    y: 35
+    x: 50
+    'y': 50
 gallery: []
 tags:
   - milan

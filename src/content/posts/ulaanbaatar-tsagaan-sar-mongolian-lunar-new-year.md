@@ -13,13 +13,13 @@ eventOffers:
   currency: MNT
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/d/dc/Tsagaan_Sar_%2839414770395%29.jpg
-  credit: 'Photo: Vladimir from Chita, Russia / Wikimedia Commons (CC BY-SA 2.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Ger_in_S%C3%BCkhbaatar_Square_2023.jpg/3840px-Ger_in_S%C3%BCkhbaatar_Square_2023.jpg
+  credit: 'Photo: ノボホショコロトソ / Wikimedia Commons (CC BY-SA 3.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Tsagaan_Sar_(39414770395).jpg
+  source: https://commons.wikimedia.org/wiki/File:Ger_in_S%C3%BCkhbaatar_Square_2023.jpg
   focus:
     x: 50
-    'y': 45
+    'y': 62
 gallery: []
 tags:
   - ulaanbaatar

@@ -13,13 +13,13 @@ eventOrganizer:
   url: https://cityofsanfernando.gov.ph/
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/5/5e/Giant_Lantern_%2846793732%29.jpeg
-  credit: 'Photo: Victor Kong / Wikimedia Commons (CC BY 3.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/GLFjf1388_08.JPG/3840px-GLFjf1388_08.JPG
+  credit: 'Photo: Ramon FVelasquez / Wikimedia Commons (CC BY-SA 3.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Giant_Lantern_(46793732).jpeg
+  source: https://commons.wikimedia.org/wiki/File:GLFjf1388_08.JPG
   focus:
-    x: 50
-    'y': 90
+    x: 48
+    'y': 52
 gallery: []
 tags:
   - san fernando

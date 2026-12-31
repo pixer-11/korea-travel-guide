@@ -2338,9 +2338,15 @@
  },
  "auckland-christmas-in-the-park-auckland\u0001https://upload.wikimedia.org/wikipedia/commons/d/d5/Christmas_street_light_decorations_%284195980503%29.jpg": {
   "slug": "auckland-christmas-in-the-park-auckland",
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: the old hero was a street light in Viseu, Portugal",
+  "at": "2026-12-31T02:06:50.633Z"
+ },
+ "auckland-christmas-in-the-park-auckland\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Auckland%2C_the_domain%2C_veduta_verso_la_sky_tower.jpg/3840px-Auckland%2C_the_domain%2C_veduta_verso_la_sky_tower.jpg": {
+  "slug": "auckland-christmas-in-the-park-auckland",
   "verdict": "MATCH",
-  "reason": "patrol replace: Christmas in the Park Auckland festive light display",
-  "at": "2026-10-25T23:20:38.186Z"
+  "reason": "hand-reviewed: the Auckland Domain with the Sky Tower behind",
+  "at": "2026-12-31T02:06:50.731Z"
  },
  "auckland-cornwall-park\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Cornwall_Park_%281521027609%29.jpg/3840px-Cornwall_Park_%281521027609%29.jpg": {
   "slug": "auckland-cornwall-park",
@@ -5929,9 +5935,15 @@
  },
  "berlin-istaf-indoor-berlin\u0001https://upload.wikimedia.org/wikipedia/commons/1/16/Gesa_Felicitas_Krause%2C_ISTAF_Berlin_2019.png": {
   "slug": "berlin-istaf-indoor-berlin",
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: the old hero was the open-air ISTAF of 2019, a different meet",
+  "at": "2026-12-31T02:09:18.749Z"
+ },
+ "berlin-istaf-indoor-berlin\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Uber_Arena_20260910_%282%29.JPG/3840px-Uber_Arena_20260910_%282%29.JPG": {
+  "slug": "berlin-istaf-indoor-berlin",
   "verdict": "MATCH",
-  "reason": "event publish gate: Athlete at ISTAF event holding world record sign",
-  "at": "2026-10-15T00:15:42.912Z"
+  "reason": "hand-reviewed: the front of the Uber Arena in Berlin",
+  "at": "2026-12-31T02:09:18.785Z"
  },
  "berlin-k-pop-forever-tribute-show\u0001https://upload.wikimedia.org/wikipedia/commons/8/84/Uber_Arena_Berlin_2024.jpg": {
   "slug": "berlin-k-pop-forever-tribute-show",
@@ -7234,9 +7246,15 @@
  },
  "buenos-aires-primavera-sound-buenos-aires\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Primavera2025_%2858_of_182%29_%2854574517302%29.jpg/3840px-Primavera2025_%2858_of_182%29_%2854574517302%29.jpg": {
   "slug": "buenos-aires-primavera-sound-buenos-aires",
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: the old hero was the Barcelona edition of 2025",
+  "at": "2026-12-31T02:06:55.206Z"
+ },
+ "buenos-aires-primavera-sound-buenos-aires\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Avenida_9_de_Julio%2C_Buenos_Aires_%2840089810910%29.jpg/3840px-Avenida_9_de_Julio%2C_Buenos_Aires_%2840089810910%29.jpg": {
+  "slug": "buenos-aires-primavera-sound-buenos-aires",
   "verdict": "MATCH",
-  "reason": "event publish gate: Concert stage performance, fits music festival event type",
-  "at": "2026-11-02T00:14:04.420Z"
+  "reason": "hand-reviewed: the Obelisco on Avenida 9 de Julio",
+  "at": "2026-12-31T02:06:55.252Z"
  },
  "buenos-aires-reik-buenos-aires\u0001https://upload.wikimedia.org/wikipedia/commons/0/04/Reik_live_at_Laredo_Energy_Arena_in_Laredo%2C_Texas.JPG": {
   "slug": "buenos-aires-reik-buenos-aires",
@@ -8252,9 +8270,21 @@
  },
  "cairo-oliver-the-musical-fabrica-theatre\u0001https://upload.wikimedia.org/wikipedia/commons/9/90/Oliver_in_Nederland_tijdens_repetitie_Gerard_Walters_%2C_Jan_Nelissen_en_Peter_Pos%2C_Bestanddeelnr_915-5826.jpg": {
   "slug": "cairo-oliver-the-musical-fabrica-theatre",
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: the old hero was a Dutch rehearsal of 1963",
+  "at": "2026-12-31T01:50:29.430Z"
+ },
+ "cairo-oliver-the-musical-fabrica-theatre\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Late_evening_in_Cairo.jpg/3840px-Late_evening_in_Cairo.jpg": {
+  "slug": "cairo-oliver-the-musical-fabrica-theatre",
   "verdict": "MATCH",
-  "reason": "event publish gate: Performers from Oliver stage show, acceptable event photo",
-  "at": "2026-12-02T21:02:39.457Z"
+  "reason": "hand-reviewed: the Nile and Cairo Tower at dusk",
+  "at": "2026-12-31T01:50:29.570Z"
+ },
+ "cairo-oliver-the-musical-fabrica-theatre\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Theatrical_props_from_%22Oliver%22.jpg/3840px-Theatrical_props_from_%22Oliver%22.jpg": {
+  "slug": "cairo-oliver-the-musical-fabrica-theatre",
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: stage props of a 2011 Oliver in California, another production",
+  "at": "2026-12-31T02:07:17.712Z"
  },
  "cairo-saladin-citadel\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Flickr_-_HuTect_ShOts_-_Citadel_of_Salah_El.Din_and_Masjid_Muhammad_Ali_%D9%82%D9%84%D8%B9%D8%A9_%D8%B5%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D8%A3%D9%8A%D9%88%D8%A8%D9%8A_%D9%88%D9%85%D8%B3%D8%AC%D8%AF_%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D9%84%D9%8A_-_Cairo_-_Egypt_-_17_04_2010_%284%29.jpg/1920px-thumbnail.jpg": {
   "slug": "cairo-saladin-citadel",
@@ -11502,11 +11532,23 @@
   "reason": "event publish gate: Rolex watch commemorating event, relevant to Rolex 24 Daytona",
   "at": "2026-12-20T20:51:42.346Z"
  },
+ "daytona-beach-rolex-24-at-daytona\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Manila_Pen_December_13_2026_Rolex_Oyster_Perpetual_04.jpg/3840px-Manila_Pen_December_13_2026_Rolex_Oyster_Perpetual_04.jpg": {
+  "slug": "daytona-beach-rolex-24-at-daytona",
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: wristwatches in a Manila shop, not the race",
+  "at": "2026-12-31T02:07:08.401Z"
+ },
  "daytona-beach-rolex-24-at-daytona\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/CadillacVLMDhwithPorsche963s_%28cropped%29.jpg/3840px-CadillacVLMDhwithPorsche963s_%28cropped%29.jpg": {
   "slug": "daytona-beach-rolex-24-at-daytona",
   "verdict": "MATCH",
   "reason": "hand-picked: the race itself, not the back of a watch — Race cars on track, representative of Rolex 24 event",
   "at": "2026-12-26T02:43:15.392Z"
+ },
+ "daytona-beach-rolex-24-at-daytona\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/2022_24_Hours_of_Daytona_Pit_Lane.jpg/3840px-2022_24_Hours_of_Daytona_Pit_Lane.jpg": {
+  "slug": "daytona-beach-rolex-24-at-daytona",
+  "verdict": "MATCH",
+  "reason": "hand-reviewed: the pit lane during the 24 Hours of Daytona 2022",
+  "at": "2026-12-31T02:07:04.311Z"
  },
  "deira-abra-dubai\u0001https://upload.wikimedia.org/wikipedia/commons/9/91/Dubai_Creek_from_an_abra_5.jpg": {
   "slug": "deira-abra-dubai",
@@ -17820,11 +17862,17 @@
   "reasonKo": "후아힌 라자박티공원 동상 기념비",
   "at": "2026-08-18T13:26:51.413Z"
  },
- "hua-hin-thailand-open-wta\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Gilles_Simon_With_Cup.jpg/3840px-Gilles_Simon_With_Cup.jpg": {
+ "hua-hin-thailand-open-wta\u0001https://upload.wikimedia.org/wikipedia/commons/3/30/Hua_Hin_Railway_Station_20160805.jpg": {
   "slug": "hua-hin-thailand-open-wta",
   "verdict": "MATCH",
-  "reason": "event publish gate: Tennis trophy ceremony, plausible Thailand Open event photo",
-  "at": "2026-12-23T20:53:45.401Z"
+  "reason": "hand-reviewed: the old wooden railway station of Hua Hin",
+  "at": "2026-12-31T01:50:12.826Z"
+ },
+ "hua-hin-thailand-open-wta\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Gilles_Simon_With_Cup.jpg/3840px-Gilles_Simon_With_Cup.jpg": {
+  "slug": "hua-hin-thailand-open-wta",
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: the old hero was the men's Thailand Open of 2009 in Bangkok",
+  "at": "2026-12-31T01:50:12.748Z"
  },
  "hua-hin-wat-hua-hin\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Hua_Hin%2C_Wat_Isukato_-_panoramio.jpg/3840px-Hua_Hin%2C_Wat_Isukato_-_panoramio.jpg": {
   "slug": "hua-hin-wat-hua-hin",
@@ -27169,6 +27217,12 @@
   "reason": "Alcazaba fortress walls, Malaga, Spain clearly visible",
   "at": "2026-07-27T12:49:43.401Z"
  },
+ "malaga-exhibition-munch-picasso\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/MuseoPicassoMalaga.jpg/3840px-MuseoPicassoMalaga.jpg": {
+  "slug": "malaga-exhibition-munch-picasso",
+  "verdict": "MATCH",
+  "reason": "hand-reviewed: the name sign on the wall of the Museo Picasso Malaga",
+  "at": "2026-12-31T01:50:01.572Z"
+ },
  "malaga-exhibition-munch-picasso\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Begin_W3.jpg/3840px-Begin_W3.jpg": {
   "slug": "malaga-exhibition-munch-picasso",
   "verdict": "MISMATCH",
@@ -27177,9 +27231,9 @@
  },
  "malaga-exhibition-munch-picasso\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Bronze_Age_of_Benik_Petrosyan_retrospective_exhibition.jpg/3840px-Bronze_Age_of_Benik_Petrosyan_retrospective_exhibition.jpg": {
   "slug": "malaga-exhibition-munch-picasso",
-  "verdict": "MATCH",
-  "reason": "patrol replace: Museum interior with display cases, artifacts, visitors",
-  "at": "2026-12-23T21:32:34.054Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: the old hero was a sculpture show in Yerevan",
+  "at": "2026-12-31T01:50:01.454Z"
  },
  "malaga-generali-malaga-marathon\u0001https://upload.wikimedia.org/wikipedia/commons/4/43/Generali_%2827%29.jpg": {
   "slug": "malaga-generali-malaga-marathon",
@@ -28593,9 +28647,15 @@
  },
  "mexico-city-edc-mexico-electric-daisy-carnival\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/EDC2024_Ferris_wheel.jpg/3840px-EDC2024_Ferris_wheel.jpg": {
   "slug": "mexico-city-edc-mexico-electric-daisy-carnival",
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: the old hero was EDC Las Vegas 2024",
+  "at": "2026-12-31T01:49:55.747Z"
+ },
+ "mexico-city-edc-mexico-electric-daisy-carnival\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/EDC_Mainstage_2018.jpg/3840px-EDC_Mainstage_2018.jpg": {
+  "slug": "mexico-city-edc-mexico-electric-daisy-carnival",
   "verdict": "MATCH",
-  "reason": "event publish gate: Festival lasers, ferris wheel, crowd - typical EDC scene",
-  "at": "2026-12-27T20:53:08.709Z"
+  "reason": "hand-reviewed: the main stage of EDC Mexico in 2018",
+  "at": "2026-12-31T01:49:55.878Z"
  },
  "mexico-city-firstkhaotung-1st-fan-meeting-in-mexico\u0001https://upload.wikimedia.org/wikipedia/commons/4/43/Teatro_Metropolitan.jpg": {
   "slug": "mexico-city-firstkhaotung-1st-fan-meeting-in-mexico",
@@ -29057,6 +29117,18 @@
   "verdict": "MATCH",
   "reason": "event publish gate: Performer Jay Park on stage, valid tour hero",
   "at": "2026-10-12T00:02:18.151Z"
+ },
+ "milan-justb-k-pop-rave-europe-tour-milan\u0001https://upload.wikimedia.org/wikipedia/commons/3/3f/2022-11-16_JUST_B_Neun_showcase_16.jpg": {
+  "slug": "milan-justb-k-pop-rave-europe-tour-milan",
+  "verdict": "MATCH",
+  "reason": "hand-reviewed: the six members of JUST B on stage at a 2022 showcase",
+  "at": "2026-12-31T01:50:23.930Z"
+ },
+ "milan-justb-k-pop-rave-europe-tour-milan\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Magazzini_Generali_%283%29.jpg/3840px-Magazzini_Generali_%283%29.jpg": {
+  "slug": "milan-justb-k-pop-rave-europe-tour-milan",
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: the old hero was the Magazzini Generali of Verona, not the club in Milan",
+  "at": "2026-12-31T01:50:23.829Z"
  },
  "milan-k-pop-the-live-experience\u0001https://upload.wikimedia.org/wikipedia/commons/5/57/J%C3%B3venes_bailando_K-pop.jpg": {
   "slug": "milan-k-pop-the-live-experience",
@@ -29630,11 +29702,23 @@
   "reason": "publish gate: Shows Paseo Santa Lucía canal, fountains, and skyline landmark",
   "at": "2026-10-04T13:27:43.709Z"
  },
+ "monterrey-tecate-pa-l-norte-2027\u0001https://upload.wikimedia.org/wikipedia/commons/e/e6/XA-VAY_JFK_Landing_13L_VB_A32_232_Tecate_Pa%27l_Norte_2022_Beacon_Small.png": {
+  "slug": "monterrey-tecate-pa-l-norte-2027",
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: an airliner in festival paint landing in New York",
+  "at": "2026-12-31T02:07:12.977Z"
+ },
  "monterrey-tecate-pa-l-norte-2027\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/PLNT2018_0420_175038-8769_JMM.jpg/3840px-PLNT2018_0420_175038-8769_JMM.jpg": {
   "slug": "monterrey-tecate-pa-l-norte-2027",
   "verdict": "MATCH",
   "reason": "event publish gate: Crowd and stage sign show event itself, valid hero",
   "at": "2026-12-23T21:02:04.493Z"
+ },
+ "monterrey-tecate-pa-l-norte-2027\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Pa%27l_Norte_-_Elefante_%2802%29.jpg/3840px-Pa%27l_Norte_-_Elefante_%2802%29.jpg": {
+  "slug": "monterrey-tecate-pa-l-norte-2027",
+  "verdict": "MATCH",
+  "reason": "hand-reviewed: Elefante on stage at Pa'l Norte 2026",
+  "at": "2026-12-31T02:07:08.876Z"
  },
  "montpellier-open-sud-de-france-atp-montpellier\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Gare_de_Montpellier_-_Sud_de_France_04.jpg/3840px-Gare_de_Montpellier_-_Sud_de_France_04.jpg": {
   "slug": "montpellier-open-sud-de-france-atp-montpellier",
@@ -36458,11 +36542,17 @@
   "reason": "publish gate: Table of tacos and salsas, representative restaurant dish photo",
   "at": "2026-10-05T16:27:38.508Z"
  },
- "pukekohe-one-love-festival\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/One_Love_Festival_2016-1.jpg/3840px-One_Love_Festival_2016-1.jpg": {
+ "pukekohe-one-love-festival\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Navigation_Homes_Stadium.jpg/3840px-Navigation_Homes_Stadium.jpg": {
   "slug": "pukekohe-one-love-festival",
   "verdict": "MATCH",
-  "reason": "event publish gate: Festival stage with crowd, matches event type",
-  "at": "2026-12-13T21:02:26.703Z"
+  "reason": "hand-reviewed: Navigation Homes Stadium in Pukekohe",
+  "at": "2026-12-31T01:49:50.232Z"
+ },
+ "pukekohe-one-love-festival\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/One_Love_Festival_2016-1.jpg/3840px-One_Love_Festival_2016-1.jpg": {
+  "slug": "pukekohe-one-love-festival",
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: the old hero was another One Love Festival, held in London in 2016",
+  "at": "2026-12-31T01:49:50.150Z"
  },
  "pune-bajaj-pune-marathon\u0001https://upload.wikimedia.org/wikipedia/commons/f/ff/Bajaj_Pune_Marathon_2025.jpg": {
   "slug": "pune-bajaj-pune-marathon",
@@ -37766,9 +37856,15 @@
  },
  "san-fernando-giant-lantern-festival-ligligan-parul\u0001https://upload.wikimedia.org/wikipedia/commons/5/5e/Giant_Lantern_%2846793732%29.jpeg": {
   "slug": "san-fernando-giant-lantern-festival-ligligan-parul",
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: the old hero was a Mid-Autumn display in Hong Kong",
+  "at": "2026-12-31T01:49:44.664Z"
+ },
+ "san-fernando-giant-lantern-festival-ligligan-parul\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/GLFjf1388_08.JPG/3840px-GLFjf1388_08.JPG": {
+  "slug": "san-fernando-giant-lantern-festival-ligligan-parul",
   "verdict": "MATCH",
-  "reason": "event publish gate: Shows giant illuminated lantern, representative of festival event",
-  "at": "2026-10-15T00:06:05.000Z"
+  "reason": "hand-reviewed: a giant lantern lit up at the Ligligan Parul in San Fernando",
+  "at": "2026-12-31T01:49:44.715Z"
  },
  "san-francisco-alcatraz-island\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Alcatraz_2021.jpg/1920px-Alcatraz_2021.jpg": {
   "slug": "san-francisco-alcatraz-island",
@@ -42949,6 +43045,12 @@
   "reason": "patrol replace: Stadium crowd, Australian flag balloon, celebration scene",
   "at": "2026-12-08T19:37:14.576Z"
  },
+ "sydney-australia-day\u0001https://upload.wikimedia.org/wikipedia/commons/4/4e/Tall_ships_Australia_Day_2025.jpg": {
+  "slug": "sydney-australia-day",
+  "verdict": "MATCH",
+  "reason": "hand-reviewed: tall ships on Sydney Harbour, Australia Day 2025",
+  "at": "2026-12-31T02:07:13.475Z"
+ },
  "sydney-australia-day\u0001https://upload.wikimedia.org/wikipedia/commons/5/54/Fine_Dining_%288416389858%29_%282%29.jpg": {
   "slug": "sydney-australia-day",
   "verdict": "MISMATCH",
@@ -42960,6 +43062,12 @@
   "verdict": "MISMATCH",
   "reason": "hand-reviewed: filename shares only \"australia\" with the event title (audit-event-hero-identity --reject)",
   "at": "2026-12-07T21:06:14.748Z"
+ },
+ "sydney-australia-day\u0001https://upload.wikimedia.org/wikipedia/commons/c/c6/Australia_Day_exhibit_2014%2C_near_Brisbane%2C_Australia_-_panoramio.jpg": {
+  "slug": "sydney-australia-day",
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: a flag near Brisbane, not Sydney",
+  "at": "2026-12-31T02:07:17.582Z"
  },
  "sydney-australia-day\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Australia_Day_2013_Perth_39.jpg/3840px-Australia_Day_2013_Perth_39.jpg": {
   "slug": "sydney-australia-day",
@@ -43703,11 +43811,17 @@
   "reasonKo": "황혼의 타이페이 스카이라인, 높은 곳에서 촬영",
   "at": "2026-08-03T14:40:06.042Z"
  },
- "taipei-eva-air-marathon-taipei\u0001https://upload.wikimedia.org/wikipedia/commons/a/a6/Eva_Sky_Jet_Center_20131031.jpg": {
+ "taipei-eva-air-marathon-taipei\u0001https://upload.wikimedia.org/wikipedia/commons/9/95/ROC_Presidential_Building_East_Side_Birdview.jpg": {
   "slug": "taipei-eva-air-marathon-taipei",
   "verdict": "MATCH",
-  "reason": "event publish gate: EVA Sky Jet building, sponsor's venue, no marathon runners shown",
-  "at": "2026-10-21T23:47:30.831Z"
+  "reason": "hand-reviewed: the Presidential Office Building and central Taipei from above",
+  "at": "2026-12-31T02:06:59.804Z"
+ },
+ "taipei-eva-air-marathon-taipei\u0001https://upload.wikimedia.org/wikipedia/commons/a/a6/Eva_Sky_Jet_Center_20131031.jpg": {
+  "slug": "taipei-eva-air-marathon-taipei",
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: the old hero was the sponsor's business jet terminal",
+  "at": "2026-12-31T02:06:59.737Z"
  },
  "taipei-fifty-fifty-concert\u0001https://upload.wikimedia.org/wikipedia/commons/a/a7/20240920_FIFTY_FIFTY_Showcase_Love_Tune.jpg": {
   "slug": "taipei-fifty-fifty-concert",
@@ -44391,9 +44505,15 @@
  },
  "tarbes-les-petits-as-u14-tennis-tournament\u0001https://upload.wikimedia.org/wikipedia/commons/7/7c/Andy_Murray_%26_mascots_%2822630187689%29.jpg": {
   "slug": "tarbes-les-petits-as-u14-tennis-tournament",
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: the old hero was Andy Murray in Montreal",
+  "at": "2026-12-31T01:50:07.141Z"
+ },
+ "tarbes-les-petits-as-u14-tennis-tournament\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/All%C3%A9e%2C_jardin_Massey%2C_Tarbes.jpg/3840px-All%C3%A9e%2C_jardin_Massey%2C_Tarbes.jpg": {
+  "slug": "tarbes-les-petits-as-u14-tennis-tournament",
   "verdict": "MATCH",
-  "reason": "event publish gate: Shows Petits As tournament with ballkids and player on court",
-  "at": "2026-12-13T20:54:33.782Z"
+  "reason": "hand-reviewed: the Jardin Massey in Tarbes",
+  "at": "2026-12-31T01:50:07.245Z"
  },
  "taroko-gorge-lushui-trail\u0001https://upload.wikimedia.org/wikipedia/commons/8/81/Lushui_-_Wenshan_trail%2C_Taiwan_%2850653413188%29.jpg": {
   "slug": "taroko-gorge-lushui-trail",
@@ -47690,9 +47810,15 @@
  },
  "ulaanbaatar-tsagaan-sar-mongolian-lunar-new-year\u0001https://upload.wikimedia.org/wikipedia/commons/d/dc/Tsagaan_Sar_%2839414770395%29.jpg": {
   "slug": "ulaanbaatar-tsagaan-sar-mongolian-lunar-new-year",
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: the old hero was taken in Chita, Russia",
+  "at": "2026-12-31T01:50:18.302Z"
+ },
+ "ulaanbaatar-tsagaan-sar-mongolian-lunar-new-year\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Ger_in_S%C3%BCkhbaatar_Square_2023.jpg/3840px-Ger_in_S%C3%BCkhbaatar_Square_2023.jpg": {
+  "slug": "ulaanbaatar-tsagaan-sar-mongolian-lunar-new-year",
   "verdict": "MATCH",
-  "reason": "event publish gate: Traditional dress and fire ritual depict Tsagaan Sar celebration",
-  "at": "2026-10-29T00:37:42.555Z"
+  "reason": "hand-reviewed: gers on Sukhbaatar Square in Ulaanbaatar",
+  "at": "2026-12-31T01:50:18.363Z"
  },
  "ulaanbaatar-turtle-rock\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Turtle_Rock%2C_Terelj_National_Park%2C_Mongolia_%2848810749331%29.jpg/3840px-Turtle_Rock%2C_Terelj_National_Park%2C_Mongolia_%2848810749331%29.jpg": {
   "slug": "ulaanbaatar-turtle-rock",

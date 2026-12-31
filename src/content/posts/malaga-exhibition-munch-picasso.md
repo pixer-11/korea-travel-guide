@@ -31,13 +31,13 @@ faq:
 aiGenerated: true
 draft: false
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Bronze_Age_of_Benik_Petrosyan_retrospective_exhibition.jpg/3840px-Bronze_Age_of_Benik_Petrosyan_retrospective_exhibition.jpg
-  credit: 'Photo: Armineaghayan / Wikimedia Commons (CC BY-SA 4.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/MuseoPicassoMalaga.jpg/3840px-MuseoPicassoMalaga.jpg
+  credit: 'Photo: Llecco / Wikimedia Commons (CC BY-SA 3.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Bronze_Age_of_Benik_Petrosyan_retrospective_exhibition.jpg
+  source: https://commons.wikimedia.org/wiki/File:MuseoPicassoMalaga.jpg
   focus:
-    x: 50
-    'y': 50
+    x: 60
+    'y': 38
 ---
 
 ## Two painters, one Andalusian palace
