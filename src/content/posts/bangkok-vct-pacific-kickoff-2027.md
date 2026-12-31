@@ -29,29 +29,29 @@ tags:
 quickAnswer: VCT Pacific Kickoff 2027 is the opening Valorant Champions Tour event for the Pacific region, at centralwOrld LIVE in Bangkok's Ratchaprasong district, with dates January 11–31, 2027. Riot Games publishes the schedule and ticket links on valorantesports.com. The venue sits inside the centralwOrld mall, a short skywalk from BTS Chit Lom.
 faq:
   - q: When and where is VCT Pacific Kickoff 2027?
-    a: The dates are January 11–31, 2027, and the venue is centralwOrld LIVE inside the centralwOrld mall at Ratchaprasong, Bangkok.
+    a: The match days are January 11–17, 19–21, 23–24 and 27–31, 2027, and the venue is centralwOrld LIVE inside the centralwOrld mall at Ratchaprasong, Bangkok. Doors open at 3:30pm and matches start at 5pm Bangkok time.
   - q: Where are tickets and the match schedule published?
-    a: Riot Games, the organiser, publishes the schedule, results and ticket links on valorantesports.com.
+    a: Riot Games, the organiser, publishes the schedule, results and ticket links on valorantesports.com. The official ticket seller is Ticketmelon.
   - q: What is the nearest BTS station to centralwOrld LIVE?
     a: BTS Chit Lom on the Sukhumvit Line. The Ratchaprasong Skywalk connects the station directly to centralwOrld. BTS Siam is a slightly longer covered walk.
   - q: How many teams play?
-    a: The field is 12 Pacific region teams, the opening event of the Valorant Champions Tour Pacific season.
+    a: Twelve teams from the Pacific region compete in this opening event of the Valorant Champions Tour Pacific season.
   - q: What is near the venue between matches?
     a: The Erawan Shrine is across the street. Gaysorn Village and Central Chidlom are on the skywalk, and Pratunam Market and Platinum Fashion Mall are a short walk north.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## Three weeks of Pacific Valorant
 
-This is the season's first stop. The dates for VCT Pacific Kickoff 2027 are January 11–31, 2027, and the venue for the whole event is centralwOrld LIVE in Bangkok. The field is 12 Pacific region teams.
+This is the season's first stop. The dates for VCT Pacific Kickoff 2027 are January 11–31, 2027, and the venue for the whole event is centralwOrld LIVE in Bangkok. There are no matches on January 18, 22, 25 or 26. The field is 12 Pacific region teams.
 
 Kickoff opens each Valorant Champions Tour season. It is the first time the year's Pacific rosters meet on stage, so new signings and role swaps get their first real test here. Riot Games organises the event, and valorantesports.com carries the match schedule, results and ticket links.
 
 ## centralwOrld LIVE, Ratchaprasong
 
-The venue is inside a shopping mall. centralwOrld LIVE is the event hall within centralwOrld, one of Bangkok's largest malls, at the Ratchaprasong intersection. Getting in means walking through retail floors and taking escalators up to the hall.
+The venue is inside a shopping mall. centralwOrld LIVE is the event hall within centralwOrld, one of Bangkok's largest malls, at the Ratchaprasong intersection. Getting in means walking through retail floors and taking escalators up to the hall. Ticket checks begin on Level 7 before the escalator to Level 8, and each person needs their own valid QR code.
 
 Transport is simple:
 
@@ -65,7 +65,7 @@ January falls in Bangkok's cool, dry season. Days are still warm, but the skywal
 
 Fans attending Bangkok esports events usually pay for food and merch the local way. Cards work across centralwOrld, and Thai visitors lean heavily on PromptPay QR codes. Small Thai baht notes speed things up at street stalls outside. Tipping is not expected at food courts or counters.
 
-Ticket and entry details sit with Riot Games on valorantesports.com. For multi-match days, attendees typically eat in the mall between series rather than leaving the area. Expect security screening at the hall entrance, and staff often limit large bags and outside food.
+Ticket and entry details sit with Riot Games on valorantesports.com. For multi-match days, attendees typically eat in the mall between series rather than leaving the area. The wristband given at check-in is needed for both first entry and re-entry to the hall. Expect security screening at the hall entrance, and staff often limit large bags and outside food.
 
 A few local habits help:
 

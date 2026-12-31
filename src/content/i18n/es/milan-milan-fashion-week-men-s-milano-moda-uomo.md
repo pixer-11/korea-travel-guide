@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: milan-milan-fashion-week-men-s-milano-moda-uomo
-srcHash: 'f9fae9b2e7fb'
+srcHash: '884fd2e2640d'
 title: 'Milan Fashion Week Men''s (Milano Moda Uomo): fechas, entradas y sedes en Milán'
 description: Las fechas de la Milan Fashion Week Men's (Milano Moda Uomo) de 2027 son del 15 al 19 de enero. Durante esos días, las firmas de moda masculina presentan sus colecciones de otoño-invierno 2027-28 en distintas sedes de los barrios de la moda de Milán.
-quickAnswer: Las fechas de la Milan Fashion Week Men's (Milano Moda Uomo) de 2027 son del 15 al 19 de enero. Las colecciones masculinas de otoño-invierno 2027-28 se presentan en sedes repartidas por los barrios de la moda de Milán. A los desfiles solo se accede con invitación y no hay entradas a la venta para el público. Quien no tiene invitación suele contentarse con ver las llegadas de los invitados y la moda callejera a las puertas de las sedes y por el Quadrilatero della Moda.
+quickAnswer: Las fechas de la Milan Fashion Week Men's (Milano Moda Uomo) de 2027 son del 15 al 19 de enero. Las colecciones masculinas de otoño-invierno 2027-28 se presentan en sedes repartidas por los barrios de la moda de Milán. A los desfiles solo se accede con invitación y no hay entradas a la venta para el público. Quien no tiene invitación suele contentarse con ver las llegadas de los invitados y la moda callejera a las puertas de las sedes y por el Quadrilatero della Moda. Los desfiles presenciales son del 15 al 18 de enero y los del 19 de enero son digitales.
 faq:
   - q: ¿Cuáles son las fechas de la Milan Fashion Week Men's 2027?
-    a: Las fechas de la edición de 2027 son del 15 al 19 de enero, con las colecciones masculinas de otoño-invierno 2027-28.
+    a: Las fechas de la edición de 2027 son del 15 al 19 de enero, con las colecciones masculinas de otoño-invierno 2027-28. Los desfiles presenciales son del 15 al 18 de enero y los digitales, el 19 de enero.
   - q: ¿Puede el público comprar entradas para los desfiles?
     a: No. Los desfiles son eventos profesionales a los que solo acceden con invitación compradores, prensa e invitados, y no existe taquilla para el público. La parte abierta a todos es la moda callejera a las puertas de las sedes y los escaparates del Quadrilatero della Moda.
   - q: ¿Dónde tienen lugar los desfiles?
@@ -18,7 +18,7 @@ faq:
     a: Pitti Uomo, en Florencia, suele programarse justo antes de la semana masculina de Milán, y a esta le siguen los desfiles masculinos de París. En la propia Milán, el Duomo, la Galleria Vittorio Emanuele II y el barrio de Brera quedan a poca distancia a pie del Quadrilatero.
 ---
 
-## Cinco días de otoño-invierno 2027-28
+## Cuatro días de desfiles presenciales y un cierre digital
 
 Las fechas de la Milan Fashion Week Men's de 2027 son del 15 al 19 de enero. Durante esos días, las casas de moda masculina presentan sus colecciones de otoño-invierno 2027-28 ante compradores internacionales, prensa y aficionados. La Camera Nazionale della Moda Italiana, la cámara nacional de la moda de Italia, es la encargada de coordinar el calendario.
 
@@ -30,13 +30,13 @@ Los desfiles son eventos profesionales. Las butacas se reservan para compradores
 
 Lo que sí está al alcance del público es gratuito y al aire libre:
 
-- Ver llegar a los invitados a las sedes de los desfiles, donde los fotógrafos se concentran en la acera
+- Ver llegar a los invitados a las puertas de las sedes de los desfiles del 15 al 18 de enero, cuando los fotógrafos se concentran en la acera
 - Recorrer el Quadrilatero della Moda, cuyos escaparates de las tiendas insignia suelen renovarse con la temporada
 - Acudir a las presentaciones o actividades abiertas al público que algunas firmas organizan en paralelo a los desfiles
 
 ## El espectáculo de la acera
 
-La moda callejera es la cara pública de la semana. Los fotógrafos suelen agolparse ante la entrada de cada sede un rato antes de que empiece el desfile, y los invitados se detienen a posar antes de entrar. Los milaneses acostumbran a mantenerse a cierta distancia de la puerta: quien bloquea el acceso no tarda en ser apartado por el personal de seguridad.
+La moda callejera es la cara pública de la semana. El programa de desfiles del 19 de enero es digital, así que las llegadas de los invitados se concentran del 15 al 18 de enero. Los fotógrafos suelen agolparse ante la entrada de cada sede un rato antes de que empiece el desfile, y los invitados se detienen a posar antes de entrar. Los milaneses acostumbran a mantenerse a cierta distancia de la puerta: quien bloquea el acceso no tarda en ser apartado por el personal de seguridad.
 
 El Quadrilatero es el punto de partida más cómodo. La Via Montenapoleone, la Via della Spiga, la Via Sant'Andrea y la Via Borgospesso trazan una cuadrícula compacta de tiendas insignia. La estación de Montenapoleone, en la línea M3 (amarilla), queda justo en uno de sus extremos, y la de San Babila, en la línea M1 (roja), está a pocos pasos. Hasta el Duomo hay unos diez minutos a pie.
 

@@ -28,16 +28,16 @@ gallery: []
 tags:
   - tokyo
   - event
-quickAnswer: 'The Tokyo dates for TXT (Tomorrow X Together) World Tour: Steal the Wind - Tokyo Dome are January 7 and 8, 2027, at Tokyo Dome in Tokyo''s Bunkyo ward. The organiser publishes ticket information, and Japanese concert tickets usually go through lotteries with named, ID-checked entry. Most fans travel by train to Suidobashi Station (JR Chuo-Sobu Line or Toei Mita Line) or Korakuen Station (Marunouchi and Namboku lines).'
+quickAnswer: 'The Tokyo dates for TXT (Tomorrow X Together) World Tour: Steal the Wind - Tokyo Dome are January 7 and 8, 2027, at Tokyo Dome in Tokyo''s Bunkyo ward. Doors open at 4pm and both shows start at 6pm. Ticket collection depends on how you booked, and everyone with a premium seat must pass an identity check. Most fans travel by train to Suidobashi Station (JR Chuo-Sobu Line or Toei Mita Line) or Korakuen Station (Marunouchi and Namboku lines).'
 faq:
   - q: What are the dates and venue for TXT's Steal the Wind tour in Tokyo?
-    a: The Tokyo dates are January 7 and 8, 2027, and the venue for both nights is Tokyo Dome, in the Tokyo Dome City complex in Bunkyo ward.
+    a: The Tokyo dates are January 7 and 8, 2027, and the venue for both nights is Tokyo Dome, in the Tokyo Dome City complex in Bunkyo ward. Doors open at 4pm and both shows start at 6pm.
   - q: Which station is closest to Tokyo Dome?
     a: Suidobashi Station (JR Chuo-Sobu Line and Toei Mita Line) and Korakuen Station (Tokyo Metro Marunouchi and Namboku lines) are both a few minutes' walk away. Kasuga Station on the Toei Oedo Line also connects underground to Korakuen.
   - q: How do tickets work for a K-pop show at Tokyo Dome?
-    a: Japanese dome concerts usually sell through lotteries, with the official fan club drawing first and public rounds after that. Tickets are often digital and registered to a name, seat details may appear only on show day, and staff can check photo ID at entry. The organiser publishes the ticket links and prices.
+    a: Japanese dome concerts usually sell through lotteries, with the official fan club drawing first and public rounds after that. Japanese membership lottery winners must collect tickets at a Lawson or Ministop in Japan by the 6pm start of their show. Global and US membership raffle winners exchange tickets at the venue entrance from 4pm on show day. Everyone with a premium seat must pass an identity check and receive a wristband.
   - q: Can I take photos or videos during the concert?
-    a: Filming and photographing the performance is generally prohibited at Japanese concerts, and staff enforce it. Fans usually take their pictures before the show starts and after it ends.
+    a: Photography and recording are prohibited inside Tokyo Dome, including on phones. Staff can require you to delete the recording and leave immediately.
   - q: Why does it take so long to leave Tokyo Dome after the show?
     a: Japanese stadiums commonly use a regulated exit, called kisei taishutsu, where staff release the audience block by block to stop the stations being overwhelmed. Depending on where you sit, it can take twenty minutes or more before your block is called.
 aiGenerated: true
@@ -47,6 +47,7 @@ eventOrganizer:
   url: https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan
 eventOffers:
   url: https://tickets.kyodotokyo.com/txt2701
+updatedDate: '2026-12-31'
 ---
 
 ## Two January nights under the Big Egg
@@ -55,7 +56,7 @@ Tokyo Dome is a stadium with a soft white roof. Locals call it the Big Egg, and 
 
 The Tokyo dates on Tomorrow X Together's Steal the Wind world tour are January 7 and 8, 2027, and Tokyo Dome is the venue for both nights. Soobin, Yeonjun, Beomgyu, Taehyun and Hueningkai debuted under Big Hit in 2019. Playing this dome puts the group in the small club of K-pop acts that can fill Japan's best-known concert hall twice.
 
-The organiser publishes the setlist decisions, start times and ticket links.
+Doors open at 4pm and both performances begin at 6pm.
 
 ## How Japanese tickets work for TXT
 
@@ -63,8 +64,8 @@ Japan does not usually sell concert tickets on a first-come basis. Dome tours ge
 
 A few things surprise overseas MOA:
 
-- **Seats often stay hidden until the day.** Digital tickets in Japan commonly show the block and row only on show day, so nobody knows in advance if they are in the arena or the upper stand.
-- **Names and ID matter.** Tickets are usually registered to a person. Staff may check photo ID at the gate, and a passport is what international visitors normally carry.
+- **Ticket collection depends on how you booked.** Japanese membership lottery winners can collect tickets at a Lawson or Ministop in Japan from 1pm on December 28, 2026, until the 6pm start of their show. Global and US membership raffle winners exchange tickets at the venue entrance from 4pm on show day.
+- **Names and ID matter.** Bring the original photo ID and membership credentials matching your ticket. If your ID was issued outside Japan, bring your passport. Everyone with a premium seat, including accompanying guests, must pass an identity check and receive a wristband. Advance checks run from 2pm to 4pm on both days. Other membership ticket holders may be checked at random.
 - **Resale is tightly controlled.** Japan restricts the resale of concert tickets at inflated prices. Official trade-in or resale schemes, when a tour has one, are the safe route.
 
 Prices appear only on the organiser's sales pages.
@@ -85,21 +86,21 @@ Concert layouts change from tour to tour, but the bones of the building stay the
 
 Seats far up the stand look at the stage from a long way off. That's why so many Japanese fans bring compact binoculars, and why the giant screens do a lot of the work. Wide stages, side extensions and carts or moving stages are common at K-pop dome shows. A seat in the stands can sometimes end up closer to a pass-by than one deep on the arena floor.
 
-The dome is heated, but early January in Tokyo is cold and dry. Most people arrive in coats and wish they had somewhere to put them. Coin lockers at the stations and around Tokyo Dome City fill fast on concert days.
+The dome is heated, but early January in Tokyo is cold and dry. Most people arrive in coats and wish they had somewhere to put them. Coin lockers at the stations and around Tokyo Dome City fill fast on concert days. There is no luggage storage inside the venue, so leave suitcases elsewhere before entry.
 
 ## The block-by-block exit
 
 The ending has its own ritual, and it is particular to Japanese stadium shows. Once the encore finishes, staff usually hold the crowd in place and announce the exit block by block. This is the *kisei taishutsu*, or regulated exit. It keeps tens of thousands of people from hitting Suidobashi at once.
 
-Arena seats and the stand seats nearest the doors often leave in a different order from the upper deck. Some fans wait twenty minutes or more before their block is called. Attendees generally treat it as part of the show: photos of the empty stage, trading fan-made slogan towels, the post-show chatter.
+Fans on the arena floor and in the stands nearest the doors often leave in a different order from those on the upper deck. Some fans wait twenty minutes or more before their block is called. Attendees generally treat it as part of the show, trading fan-made slogan towels and chatting about the concert.
 
-Anyone with a late train or a hotel far out of town tends to go for Korakuen or Kasuga instead of Suidobashi. The JR platforms there take the heaviest load.
+Anyone with a late train or a hotel far out of town tends to go for Korakuen or Kasuga instead of Suidobashi. The JR platforms at Suidobashi take the heaviest load.
 
 ## Concert manners at Tokyo Dome
 
 Japanese venues run on quiet rules, and K-pop crowds here keep them closely.
 
-- **Phones and cameras:** Filming and photographing the performance is generally prohibited at Japanese concerts, and staff do step in. Fans usually save their photos for before the show and after the lights come up.
+- **Phones and cameras:** Photography and recording are prohibited inside the venue, including on phones. Staff can require you to delete the recording and leave immediately.
 - **Lightsticks:** The official TXT lightstick is standard. Many tours sync them by Bluetooth, and the colours are then controlled from the venue. Homemade signs held above head height tend to be frowned on because they block the view behind.
 - **Fan chants:** Japanese MOA learn the Korean fanchants, and the dome joins in on the familiar songs. Shouting between songs is common. Standing on chairs is not.
 - **Merchandise:** Tour goods are usually sold from booths outside the dome, often with long lines and limits per person. Online pre-orders through official channels are a common way around the line.

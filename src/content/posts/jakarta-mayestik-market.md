@@ -76,13 +76,13 @@ faq:
       you intend to buy.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-24'
+updatedDate: '2026-12-31'
 ---
-## Ten floors of cloth
+## Fabric and tailoring at Mayestik
 
-Mayestik is a fabric market that fills a whole building. Its modern, 10-story block on Jl. Tebah III in Kebayoran Baru holds thousands of stalls. Textiles are why most people come: bolts stacked to the ceiling, lengths of batik folded over rails, rolls of lace and brocade standing upright in narrow shopfronts.
+Mayestik is a mixed market with fabric sellers and tailors on the second floor. Its modern, 10-story block on Jl. Tebah III in Kebayoran Baru holds thousands of stalls. Textiles are why most people come: bolts stacked to the ceiling, lengths of batik folded over rails, rolls of lace and brocade standing upright in narrow shopfronts.
 
-It is also one of the most-reviewed markets in Jakarta, and it is consistently well rated. Don't expect a quiet corner. This is where the city buys cloth for weddings, office uniforms, school events and Eid outfits, and on a normal day the aisles are busy with people doing exactly that.
+ Don't expect a quiet corner. This is where the city buys cloth for weddings, office uniforms, school events and Eid outfits, and on a normal day the aisles are busy with people doing exactly that.
 
 ## Buying by the metre
 

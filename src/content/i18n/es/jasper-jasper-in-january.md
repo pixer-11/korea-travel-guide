@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jasper-jasper-in-january
-srcHash: 'f99e11dbc1b5'
+srcHash: 'ad7ebc613c97'
 title: 'Jasper in January: fechas, entradas y sede (Jasper)'
 description: Jasper in January es un festival de invierno anual del pueblo de Jasper, en Alberta. Las fechas de la edición de 2027 son del 15 al 31 de enero.
 quickAnswer: Jasper in January es un festival de invierno anual del pueblo de Jasper, en Alberta. Las fechas de la edición de 2027 son del 15 al 31 de enero. Su programa incluye música en directo, un concurso de poutine y una fiesta callejera, con actividades repartidas por todo el pueblo, dentro del Parque Nacional Jasper (Jasper National Park). En su web oficial, la organización publica el calendario y, cuando los hay, los enlaces para comprar entradas de cada actividad.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Dónde se consultan las entradas y el calendario?
     a: La organización publica en su web oficial el programa, los espacios y la venta de entradas de cada actividad. Algunas requieren entrada; a otras se accede libremente.
   - q: ¿Qué actividades ofrece el festival?
-    a: El programa incluye música en directo, un concurso de poutine y una fiesta callejera en el centro de Jasper. Durante el día, los visitantes suelen esquiar en Marmot Basin o apuntarse a una caminata sobre el hielo del cañón Maligne (Maligne Canyon).
+    a: El programa incluye música en directo, un concurso de poutine y una fiesta callejera en el centro de Jasper. Durante el día, los visitantes suelen esquiar en Marmot Basin. El cañón Maligne (Maligne Canyon), en su día un clásico de las caminatas sobre el hielo, está cerrado por daños en sus infraestructuras.
   - q: ¿Cómo se llega a Jasper en enero?
     a: Desde Edmonton hay unas cuatro horas de coche por la autopista 16 (Highway 16); también puede llegarse en el tren Canadian de VIA Rail hasta la estación de Jasper. Desde Banff, la Icefields Parkway exige en invierno neumáticos de invierno o cadenas, y en todo el trayecto no hay gasolineras. Los vehículos que se detienen en el parque necesitan un pase de Parks Canada.
   - q: ¿Qué frío hace y qué ropa conviene llevar?
@@ -22,11 +22,11 @@ faq:
 
 Jasper in January da vida a la época más tranquila del año en la montaña. Las fechas de la edición de 2027 son del 15 al 31 de enero, y el festival es una cita fija de cada enero en el pueblo de Jasper, en Alberta.
 
-El programa combina tres ingredientes: música en directo, un concurso de poutine y una fiesta callejera. A su alrededor transcurre el invierno habitual de Jasper. A pocos minutos en coche de la calle principal se encuentran las pistas de esquí de Marmot Basin, las cascadas heladas del cañón Maligne (Maligne Canyon) y algunos de los cielos nocturnos más oscuros de las Montañas Rocosas.
+El programa combina tres ingredientes: música en directo, un concurso de poutine y una fiesta callejera. A su alrededor transcurre el invierno habitual de Jasper. A pocos minutos en coche de la calle principal se encuentran las pistas de esquí de Marmot Basin y algunos de los cielos nocturnos más oscuros de las Montañas Rocosas.
 
 ## Dónde transcurre y cómo funcionan las entradas
 
-No se trata de un evento concentrado en un único recinto, sino de un festival que ocupa todo el pueblo. La fiesta callejera se desarrolla al aire libre en el pequeño centro de Jasper, una cuadrícula de pocas manzanas en torno a Connaught Drive y Patricia Street. Los conciertos y las actividades gastronómicas tienen como escenario los bares, restaurantes y salones del pueblo.
+No se trata de un evento concentrado en un único recinto, sino de un festival que ocupa todo el pueblo. La fiesta callejera al aire libre es el sábado 30 de enero, de 18:00 a 21:00, en Patricia Street, en el centro de Jasper. Los conciertos y las actividades gastronómicas tienen como escenario los bares, restaurantes y salones del pueblo.
 
 En su web oficial, la organización publica el programa completo, los espacios y la venta de entradas de cada actividad. Algunas requieren entrada y a otras se accede libremente, por lo que los asistentes suelen organizar sus noches a partir del calendario publicado.
 
@@ -44,7 +44,7 @@ En enero los días son cortos, con unas ocho horas de luz. Quienes llegan en coc
 
 Para los vecinos, el festival es la excusa perfecta para alargar las largas noches de invierno. Los visitantes suelen aprovechar las horas de luz durante el día y reservar las noches para las actividades del festival.
 
-- **De día:** Marmot Basin queda a unos 30 minutos en coche al sur del pueblo. A unos 11 km del centro arranca la caminata sobre el hielo del cañón Maligne, que recorre el desfiladero helado en visitas guiadas con crampones.
+- **De día:** Marmot Basin queda a unos 30 minutos en coche al sur del pueblo. La caminata sobre el hielo del cañón Maligne está suspendida porque Parks Canada mantiene cerrado el cañón mientras persistan los daños en sus infraestructuras.
 - **De noche:** Jasper es una reserva de cielo oscuro reconocida oficialmente, de modo que los asistentes suelen alejarse unos minutos del pueblo entre actividad y actividad para contemplar las estrellas.
 - **El concurso de poutine:** la poutine es un plato de patatas fritas con queso fresco en grano, que cruje al morderlo, y salsa de carne caliente. El sistema de valoración y el formato cambian de una edición a otra y se detallan en el programa oficial.
 - **Ropa para la fiesta callejera:** en enero, las temperaturas nocturnas de Jasper bajan con frecuencia muy por debajo de cero. La gente acude con botas aislantes, varias capas de ropa y gorro, y lleva calentadores de manos.

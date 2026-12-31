@@ -49,32 +49,15 @@ quickAnswer: >-
   paths.
 faq:
   - q: How do I get to Floating Market Lembang from Bandung city?
-    a: >-
-      It's on Jl. Grand Hotel in Lembang, roughly 20-30 minutes north of central
-      Bandung by car or ride-hail, depending on traffic on the Bandung-Lembang
-      road. Public transport options are limited, so most visitors drive or hire
-      a car.
+    a: It's on Jl. Grand Hotel in Lembang, roughly 20-30 minutes north of central Bandung by car or ride-hail, depending on traffic on the Bandung-Lembang road. Public transport options are limited, so most visitors drive or hire a car.
   - q: What's the best time to visit to avoid crowds?
-    a: >-
-      Weekday mornings right at opening (9:00 AM) are calmer than weekends.
-      Saturdays run the longest hours of the week (8:00 AM to 9:00 PM) and draw
-      the biggest crowds, so if you want more space at the docks, aim for a
-      weekday.
+    a: Weekday mornings right at opening (9:00 AM) are calmer than weekends. Saturdays run the longest hours of the week (8:00 AM to 9:00 PM) and draw the biggest crowds, so if you want more space at the docks, aim for a weekday.
   - q: How does ordering food from the boats actually work?
-    a: >-
-      You browse from the shoreline or a dock, flag down a vendor's boat, and
-      they hand your order across once they pull up. It runs on foot traffic
-      rather than a fixed line, so bring small cash and a bit of patience.
+    a: You browse from the shoreline or a dock, walk up to one of the boats lined up on the lake and collect your order directly from the vendor. Exchange money for market coins before ordering, as the boats don't accept cash.
   - q: How much time should I set aside for a visit?
-    a: >-
-      Plan on two to three hours if you want to eat, walk the full lakeside
-      path, and see the garden and animal areas. Families with kids often need
-      more time given the extra attractions beyond the lake.
+    a: Plan on two to three hours if you want to eat, walk the full lakeside path, and see the garden and animal areas. Families with kids often need more time given the extra attractions beyond the lake.
   - q: Are the opening hours the same every day?
-    a: >-
-      No. Monday to Friday it's 9:00 AM to 6:00 PM, Saturday it extends to 8:00
-      AM to 9:00 PM, and Sunday it's 8:00 AM to 7:00 PM, so check the day you're
-      going.
+    a: No. Monday to Friday it's 9:00 AM to 6:00 PM, Saturday it extends to 8:00 AM to 9:00 PM, and Sunday it's 8:00 AM to 7:00 PM, so check the day you're going.
 aiGenerated: true
 draft: false
 heroImage:
@@ -86,14 +69,14 @@ heroImage:
   focus:
     x: 55
     'y': 55
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-31'
 ---
 
 ## What you're actually walking into
 
 Floating Market Lembang is not a market that happens to be near water. The water is the point.
 
-A lake sits at the center of the complex, ringed by a paved walkway, and vendors paddle wooden boats along its edge selling food, drinks and snacks. You don't wander between stalls here so much as flag down a boat, order, and wait for it to come to the dock in front of you. It's a genuinely different rhythm from a typical Bandung market, which is why the format itself is the draw as much as any single dish.
+A lake sits at the centre of the complex, ringed by a paved walkway, and vendors sell food, drinks and snacks from wooden boats lined up along its edge. You walk along the dock, choose a boat and order directly from the vendor. It's a genuinely different rhythm from a typical Bandung market, which is why the format itself is the draw as much as any single dish.
 
 The complex sprawls beyond the lake too, with gardens, photo spots and a small animal area, so plan for more than just a meal stop.
 
@@ -107,13 +90,13 @@ Lembang itself is a highland town known for cooler air than Bandung proper, so t
 
 This is the section worth understanding before you arrive, because it changes how you order compared to a normal food court.
 
-- Vendors paddle pre-set routes or wait near docking points around the lake's edge
-- You typically browse from the shore, catch a vendor's attention, and either wave them over or walk to a dock where boats cluster
+- Vendors sell from boats arranged in rows along the lake's edge
+- Exchange money for market coins, then browse from the shore and walk up to the boat you want
 - Food is handed across from boat to hand rather than carried to a table
 - Menus lean toward Indonesian market classics: noodle dishes, grilled snacks, fried snacks, sweet drinks, and traditional kue (cakes)
-- Seating areas along the shore let you eat while watching the boats keep circulating
+- Seating areas along the shore let you eat overlooking the rows of boats
 
-Because everything runs on foot traffic and boat availability rather than a fixed queue, patience matters more here than at a normal stall. Give yourself time rather than rushing between vendors.
+Because visitors walk up to the boats to order, the docks can get crowded. Give yourself time rather than rushing between vendors.
 
 ## Beyond the water
 
@@ -121,7 +104,7 @@ The floating market complex is bigger than the lake itself, and a lot of visitor
 
 There's a garden area good for photos, a small area with rabbits and other animals that's popular with kids, and various themed corners built for pictures. None of this is a quick add-on; if you're traveling with children, factor in real time here, not just a walk-through.
 
-The lakeside path itself is worth doing at a slow pace regardless. It's the simplest way to see the boats working the water without fighting a crowd at any single dock.
+The lakeside path itself is worth doing at a slow pace regardless. It's the simplest way to see the rows of food boats without fighting a crowd at any single dock.
 
 ## Quieter days at the floating market
 
@@ -131,20 +114,20 @@ The opening hours here genuinely shift depending on the day, and it's worth chec
 - Saturday: 8:00 AM to 9:00 PM, the longest window of the week
 - Sunday: 8:00 AM to 7:00 PM
 
-Saturdays run three hours longer than weekdays, which tells you a lot about when the crowds concentrate. If you're trying to avoid the heaviest weekend traffic, a weekday visit inside the shorter 9-to-6 window is the calmer option, since this is a genuinely well-visited spot rather than a quiet local secret.
+Saturdays run four hours longer than weekdays, opening an hour earlier and closing three hours later. If you're trying to avoid the heaviest weekend traffic, a weekday visit inside the shorter 9-to-6 window is the calmer option, since this is a genuinely well-visited spot rather than a quiet local secret.
 
 ## Ordering and moving through the crowd
 
-With well over 50,000 reviews behind it, this is one of the most-visited attractions in the Lembang area, and the flow of people is part of the experience to plan around, not fight.
+This is one of the most-visited attractions in the Lembang area, so plan around the crowds.
 
-Cash in small denominations makes boat transactions faster, since vendors are handling orders on the water rather than at a register with a card machine. Arriving right when a weekday opens tends to beat the worst of the midday crowd, since tour groups and family outings tend to build through the late morning and peak around lunch.
+Exchange money for market coins before you order, as the boat vendors don't accept cash. Arriving when the market opens on a weekday tends to beat the worst of the midday crowd, since tour groups and families arrive through the late morning and numbers peak around lunch.
 
 If you're visiting on a Saturday, know you're stepping into the longest, busiest day of the week by design, not by accident, so temper expectations for how much personal space you'll have at the dock.
 
-Wear shoes you don't mind getting a little wet or muddy near the shoreline, and keep valuables zipped up if you're leaning over a dock to take a boat's order.
+Wear shoes you don't mind getting a little wet or muddy near the shoreline, and keep valuables zipped up if you're leaning over a dock to collect your order from a boat.
 
 ## Why this one earns the detour
 
-Bandung and Lembang have no shortage of photogenic food spots, but the boat-vendor format here is specific enough that it doesn't really have a direct substitute nearby. It's less about any single legendary dish and more about the mechanics of eating: flagging a boat, waiting for it to glide over, and eating shoreside while the next one is already approaching.
+Bandung and Lembang have no shortage of photogenic food spots, but the boat-vendor format here is specific enough that it doesn't really have a direct substitute nearby. It's less about any single legendary dish and more about the experience of browsing the rows of boats, ordering straight from a vendor and eating by the shore.
 
 That novelty, combined with the garden and animal areas tacked onto the same ticketed complex, is why it pulls a genuinely broad crowd, families, day-trippers from Jakarta, and Bandung locals looking for a change of scenery from the city's cafe strip.

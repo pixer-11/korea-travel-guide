@@ -1,6 +1,6 @@
 ---
 title: 'Nikkō Tōshōgū: Nikko Travel Guide (4.5★)'
-description: Nikkō Tōshōgū is the lavishly gilded 17th-century shrine complex honoring shogun Tokugawa Ieyasu, open daily 9am–4pm. 4.5★ (34,433 reviews). What visitors say, hours, and tips.
+description: Nikkō Tōshōgū is the lavishly gilded 17th-century shrine complex honoring shogun Tokugawa Ieyasu, open daily from 9am. 4.5★ (34,433 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Nikko
 category: attraction
@@ -22,23 +22,14 @@ gallery:
 place:
   id: ChIJNSAhU8WmH2ARlA7wenFbUKs
   name: Nikkō Tōshōgū
-  address: '2301 Sannai, Nikko, Tochigi 321-1431, Japan'
+  address: 2301 Sannai, Nikko, Tochigi 321-1431, Japan
   rating: 4.5
   userRatingsTotal: 34433
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=12344467121574514324&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=12344467121574514324&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 36.7580878
   lng: 139.5987466
   phone: +81 288-54-0560
-  openingHours:
-    - 'Monday: 9:00 AM – 4:00 PM'
-    - 'Tuesday: 9:00 AM – 4:00 PM'
-    - 'Wednesday: 9:00 AM – 4:00 PM'
-    - 'Thursday: 9:00 AM – 4:00 PM'
-    - 'Friday: 9:00 AM – 4:00 PM'
-    - 'Saturday: 9:00 AM – 4:00 PM'
-    - 'Sunday: 9:00 AM – 4:00 PM'
   busyness:
     updated: 2026-08-13T00:00:00.000Z
     weekdayQuiet:
@@ -51,41 +42,25 @@ place:
       - 13
       - 14
     venueId: ven_734b5562466e657737416c524132486d5738556841534e4a496843
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - nikko
   - top attraction
-quickAnswer: >-
-  Nikkō Tōshōgū is the lavishly gilded 17th-century shrine complex honoring
-  shogun Tokugawa Ieyasu, open daily 9am–4pm. Budget 90 minutes to two hours to
-  see the Three Wise Monkeys, the sleeping cat carving, and the gold-leafed
-  Yomeimon Gate. It's very popular, so aim for right at 9am opening on a
-  weekday, since weekends fill fast between 10am and 3pm.
+quickAnswer: Nikkō Tōshōgū is the lavishly gilded 17th-century shrine complex honoring shogun Tokugawa Ieyasu, open daily from 9am. The shrine closes at 5pm from April through October and 4pm from November through March, with last admission 30 minutes before closing. Budget 90 minutes to two hours to see the Three Wise Monkeys, the sleeping cat carving, and the gold-leafed Yomeimon Gate. It's very popular, so aim for right at 9am opening on a weekday, since weekends fill fast between 10am and 3pm.
 faq:
   - q: How do I get to Nikkō Tōshōgū from Tokyo?
-    a: >-
-      Take the Tobu Nikko Line from Asakusa Station (about two hours) to Tobu
-      Nikko Station, then walk 25-30 minutes uphill or take a local bus toward
-      the Shrines and Temples area.
+    a: Take the Tobu Nikko Line from Asakusa Station (about two hours) to Tobu Nikko Station, then walk 25-30 minutes uphill or take a local bus toward the Shrines and Temples area.
   - q: What are the opening hours?
-    a: >-
-      The shrine is open daily from 9:00 AM to 4:00 PM, with no weekly closure
-      day. Always confirm before visiting in case of seasonal changes.
+    a: From April through October, the shrine opens daily from 9am to 5pm, with last admission at 4:30pm. From November through March, it opens daily from 9am to 4pm, with last admission at 3:30pm.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays are calm throughout the full 9am-4pm window. Avoid weekends
-      between 10am and 3pm, when tour buses arrive and paths near the main gate
-      get congested.
+    a: Weekdays are generally calm, especially at the 9am opening. Avoid weekends between 10am and 3pm, when tour buses arrive and paths near the main gate get congested.
   - q: How long should I spend at Tōshōgū?
-    a: >-
-      Plan for 90 minutes to two hours to see the main carvings, the Sleeping
-      Cat passage, Ieyasu's tomb, and the Honji-do Hall's crying dragon ceiling.
+    a: Plan for 90 minutes to two hours to see the main carvings, the Sleeping Cat passage, Ieyasu's tomb, and the Honji-do Hall's crying dragon ceiling.
   - q: What else is nearby?
-    a: >-
-      Tōshōgū sits within Nikko's World Heritage shrine and temple cluster,
-      alongside Rinno-ji Temple and Futarasan Shrine, both an easy walk away.
+    a: Tōshōgū sits within Nikko's World Heritage shrine and temple cluster, alongside Rinno-ji Temple and Futarasan Shrine, both an easy walk away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-27'
+updatedDate: '2026-12-31'
 ---
 
 ## Why Tōshōgū stops you in your tracks
@@ -110,11 +85,11 @@ Budget close to two hours if you want to see it properly rather than rush throug
 - **Three Wise Monkeys**, "see no evil, hear no evil, speak no evil," carved on the sacred stable
 - **Honji-do Hall**, stand beneath the ceiling's "crying dragon" painting and hear a monk demonstrate its odd echo
 
-Climb the stone steps beyond the Sleeping Cat if you want to reach Ieyasu's quiet, tree-shaded tomb itself. Most tour groups skip this part, so it thins out fast.
+The stone steps beyond the Sleeping Cat lead up to Ieyasu's quiet, tree-shaded tomb. From December 14, 2026 until about late January 2027, the walkway around the tomb monument and near the Kanaesugi cedar is closed while it is replaced.
 
 ## When to go
 
-The shrine runs 9am to 4pm every day of the week, with no weekly closure. Crowd data shows weekdays stay manageable across the entire 9am–4pm window, making any weekday hour a reasonably safe bet.
+The shrine opens daily from 9am to 5pm from April through October and from 9am to 4pm from November through March. Last admission is at 4:30pm and 3:30pm respectively. Weekdays are generally manageable, with the 9am opening a good bet for a quiet visit.
 
 Weekends are a different story. Between 10am and 3pm on Saturdays and Sundays, tour buses arrive in waves and the approach to Yomeimon Gate can bottleneck. If a weekend is your only option, arrive right at 9am opening, before the buses catch up.
 
@@ -122,7 +97,7 @@ Autumn (early-to-mid November) brings crowds for the maple foliage in the surrou
 
 ## How to visit like a local
 
-This is one of Japan's most-visited shrine complexes, not a hidden find, so plan around the crowds rather than expecting solitude. Arrive at opening on a weekday if your schedule allows it; that's the calm window the crowd data confirms.
+This is one of Japan's most-visited shrine complexes, not a hidden find, so plan around the crowds rather than expecting solitude. Arrive at 9am on a weekday if your schedule allows it.
 
 Buy your entry ticket at the booth near the Omotemon Gate rather than online. There's rarely a long line for tickets themselves, even when the paths beyond get crowded. Most visitors pay cash at the counter.
 

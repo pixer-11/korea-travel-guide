@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: mexico-city-firstkhaotung-1st-fan-meeting-in-mexico
-srcHash: '9aa0c4dc01f7'
+srcHash: 'f02446981a09'
 title: 'Primer encuentro con fans de FirstKhaotung en México: fecha, boletos y recinto (Ciudad de México)'
 description: El primer encuentro con fans de FirstKhaotung en México tiene fecha el 8 de enero de 2027, en el Teatro Metropólitan de la avenida Independencia, en el Centro de la Ciudad de México.
 quickAnswer: El primer encuentro con fans de FirstKhaotung en México tiene fecha el 8 de enero de 2027, y el recinto es el Teatro Metropólitan, sobre la avenida Independencia, en el Centro de la Ciudad de México. El dúo tailandés First Khaotung es el protagonista de la noche. Desde la estación Juárez de la Línea 3 del Metro hasta las puertas del teatro hay una caminata corta.
 faq:
   - q: ¿Cuándo y dónde es el primer encuentro con fans de FirstKhaotung en México?
-    a: La fecha es el 8 de enero de 2027. El recinto es el Teatro Metropólitan, en la avenida Independencia del Centro de la Ciudad de México, a una cuadra al sur de la Alameda Central.
+    a: El encuentro con fans es el 8 de enero de 2027 a las 21:00. El recinto es el Teatro Metropólitan, en la avenida Independencia del Centro de la Ciudad de México, a una cuadra al sur de la Alameda Central.
   - q: ¿Cuál es la estación del Metro más cercana al Teatro Metropólitan?
     a: La más próxima es Juárez, de la Línea 3, a pocos minutos a pie. También se puede llegar caminando desde Hidalgo (Líneas 2 y 3) y desde San Juan de Letrán (Línea 8).
   - q: ¿Dónde se venden los boletos?
-    a: Los boletos, las categorías de asiento y los posibles beneficios para fans se ofrecen a través de la venta oficial del organizador del evento. Quien compra en reventa fuera de ese canal se arriesga a recibir códigos QR inválidos o duplicados. Los precios y los detalles de cada categoría se publican junto con la venta oficial.
+    a: Los boletos, las categorías de asiento y los posibles beneficios para fans se ofrecen a través de la venta oficial del organizador del evento. Quien compra en reventa fuera de ese canal se arriesga a recibir códigos QR inválidos o duplicados. El boleto para la firma de autógrafos se vende por separado y no da acceso al encuentro con fans.
   - q: ¿En qué se diferencia un encuentro con fans de un concierto?
-    a: En los encuentros con fans de GMMTV suelen alternarse charlas con intérprete, juegos sobre el escenario, algunas canciones y mensajes dirigidos al público. Es frecuente que ciertas categorías de boleto incluyan extras, como choque de manos o fotos grupales. El programa concreto depende del organizador.
+    a: En los encuentros con fans de GMMTV suelen alternarse charlas con intérprete, juegos sobre el escenario, algunas canciones y mensajes dirigidos al público. El boleto para la firma de autógrafos se vende por separado. El programa concreto depende del organizador.
   - q: ¿Qué se puede hacer cerca del recinto?
     a: A poca distancia a pie se encuentran la Alameda Central, el Palacio de Bellas Artes, la Torre Latinoamericana y la calle peatonal Madero. Para comer antes o después del espectáculo resulta práctico el Barrio Chino de la calle Dolores, a dos cuadras.
 ---
@@ -42,7 +42,7 @@ Un encuentro con fans no es un concierto. Aunque el orden del programa lo decide
 
 Lo habitual son charlas con presentador e intérprete, juegos sobre el escenario, algunas canciones y mensajes leídos al público. En muchas giras, además, ciertas categorías de boleto incluyen extras como filas de choque de manos, fotos grupales o acceso a la prueba de sonido. Qué extras corresponden a cada categoría en esta fecha lo establecen las condiciones de venta del organizador, no el recinto.
 
-Las categorías de asiento y sus beneficios están ligados a la venta oficial. Los boletos de reventa adquiridos fuera de ella conllevan los riesgos de siempre: códigos QR duplicados o inválidos.
+Las categorías de asiento y sus beneficios están ligados a la venta oficial. Para entrar al encuentro con fans se necesita un boleto para el evento principal, incluso si se cuenta con un boleto para la firma de autógrafos. Los boletos adquiridos fuera de la venta oficial conllevan los riesgos de siempre: códigos QR duplicados o inválidos.
 
 ## Cómo llegar a la avenida Independencia
 

@@ -25,10 +25,10 @@ gallery: []
 tags:
   - hong kong
   - event
-quickAnswer: 'BABYMONSTER World Tour: CHOOM (Hong Kong) plays AsiaWorld-Arena at AsiaWorld-Expo, beside Hong Kong International Airport on Lantau Island, on three nights, January 8 to 10, 2027. The easiest way there is the MTR Airport Express to AsiaWorld-Expo station, which stops at the venue''s door. Most fans base themselves in Tung Chung or the airport hotels so the late ride home is short.'
+quickAnswer: 'BABYMONSTER World Tour: CHOOM (Hong Kong) plays AsiaWorld-Arena at AsiaWorld-Expo, beside Hong Kong International Airport on Lantau Island, on three nights, January 8 to 10, 2027. The easiest way there is the MTR Airport Express to AsiaWorld-Expo station, right beside the venue. Most fans base themselves in Tung Chung or the airport hotels so the late ride home is short.'
 faq:
   - q: When and where is BABYMONSTER's CHOOM concert in Hong Kong?
-    a: There are three shows at AsiaWorld-Arena, on Friday, January 8, 2027 at 20:00 and on Saturday, January 9 and Sunday, January 10 at 18:00. The arena is the largest hall at AsiaWorld-Expo on Chek Lap Kok, next to Hong Kong International Airport.
+    a: There are three shows at AsiaWorld-Arena, on Friday, January 8, 2027 at 8pm and on Saturday, January 9 and Sunday, January 10 at 6pm. The arena is the largest hall at AsiaWorld-Expo on Chek Lap Kok, next to Hong Kong International Airport.
   - q: How do I get to AsiaWorld-Arena?
     a: Take the MTR Airport Express to AsiaWorld-Expo station, right beside the halls. The cheaper option is the Tung Chung Line to Tung Chung, then a short bus or taxi ride to the airport island.
   - q: Where are tickets sold?
@@ -43,7 +43,7 @@ eventVerifiedOn: '2026-12-22'
 eventOrganizer:
   name: Live Nation (HK) Limited
   url: https://www.livenation.hk/
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 eventOffers:
   url: https://shows.cityline.com/en/2027/babymonsterworldtour.html
 ---
@@ -58,9 +58,9 @@ The tour name is itself a hint. *Choom* (춤) is the Korean word for dance, and 
 
 The arena is a single huge rectangular hall. It has a flat floor and raised seating blocks on the sides, with no upper balconies stacked overhead. That layout shapes your night.
 
-- **Floor tickets** are seats this time. AsiaWorld-Expo lists every ticket for these shows as seated.
+- **Floor tickets** are seats this time. All tickets for these shows are seated, and children under three cannot enter.
 - **Side seats** sit on raked blocks. They give a clear view of the whole formation, which suits a dance-focused group.
-- **The concourse** runs around the hall's outer edge. This is where merchandise, toilets and food stalls cluster.
+- **The concourse** runs around the hall's outer edge. This is where merchandise, toilets and food stalls cluster. If you leave the hall, get a re-entry token and keep your original ticket to get back in.
 
 The hall was built for trade fairs, not opera. Sound is loud and physical rather than delicate, and the room goes properly dark once the house lights drop.
 
@@ -74,7 +74,7 @@ The cheaper route is the Tung Chung Line to Tung Chung station, then a bus or ta
 
 ## Where the Tickets Live
 
-Tickets for the three Hong Kong shows are sold on Cityline, and sales opened on September 25, 2026. Seating plans, zone names and entry rules come from that seller, not from AsiaWorld-Expo itself.
+Tickets for the three Hong Kong shows are sold on Cityline, and sales opened on September 25, 2026. Seating plans and zone names come from Cityline. Bags are checked at the entrance, and items larger than 38 × 30 × 20 cm, long umbrellas, professional cameras and recording equipment are not allowed in the hall.
 
 Resale is where fans most often get burned. Screenshots of QR codes, transfers through social media and "spare" tickets sold outside the venue are the usual scams at Hong Kong arena shows. Fans who pay through the official platform's own resale or transfer system avoid the problem.
 
@@ -84,7 +84,7 @@ A few local habits make the night smoother.
 
 - **Pay with an Octopus card.** It covers the MTR, buses, convenience stores and most food stalls. Contactless bank cards also work at MTR gates, and Alipay HK and WeChat Pay are common at kiosks.
 - **Bring the official lightstick if you have one.** BABYMONSTER fans, called MONSTIEZ, use the group's official lightstick. At many K-pop shows these sync to the stage lighting, which only works with the genuine article.
-- **Expect freebies outside.** Fans often hand out photocards, stickers and small fan-made gifts near the entrances. Accepting politely is normal, and many people bring a few items of their own to swap.
+- **Know the rules on freebies.** AsiaWorld-Expo prohibits handing out photocards, stickers and other items anywhere in the complex without permission.
 - **Stand still on escalators.** Hold the handrail on either side.
 
 Cantonese is the local language, but English signage covers the whole MTR and the expo halls. Staff at the arena gates usually switch to English without fuss.

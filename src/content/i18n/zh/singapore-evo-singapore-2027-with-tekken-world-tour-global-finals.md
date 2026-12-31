@@ -1,15 +1,15 @@
 ---
 lang: zh
 slug: singapore-evo-singapore-2027-with-tekken-world-tour-global-finals
-srcHash: 'dc514ae59313'
+srcHash: '38180aa0bb8c'
 title: 2027新加坡Evo格斗大赛（同期举办铁拳世界巡回赛全球总决赛）：日期、门票与场馆（新加坡）
-description: 2027新加坡Evo格斗大赛（同期举办铁拳世界巡回赛全球总决赛）日程为2027年1月15日至17日，场馆是位于新加坡滨海湾区的滨海湾金沙会展中心。
-quickAnswer: 2027新加坡Evo格斗大赛（同期举办铁拳世界巡回赛全球总决赛）日程为2027年1月15日至17日，场馆是位于新加坡滨海湾区的滨海湾金沙会展中心（Marina Bay Sands Expo and Convention Centre）。门票与赛程由主办方RTS在evosingapore.gg/tickets公布。离场馆最近的地铁站是海湾舫站（Bayfront），环线和滨海市区线均在此停靠。
+description: 2027新加坡Evo格斗大赛日程为1月15日至17日，场馆是位于新加坡滨海湾区的滨海湾金沙会展中心。铁拳世界巡回赛全球总决赛的首个比赛日为1月14日。
+quickAnswer: 2027新加坡Evo格斗大赛日程为1月15日至17日，场馆是位于新加坡滨海湾区的滨海湾金沙会展中心（Marina Bay Sands Expo and Convention Centre）。铁拳世界巡回赛全球总决赛的首个比赛日为1月14日。门票与赛程由主办方RTS在evosingapore.gg/tickets公布。离场馆最近的地铁站是海湾舫站（Bayfront），环线和滨海市区线均在此停靠。
 faq:
   - q: 2027新加坡Evo的举办时间和地点是什么？
-    a: 日程为2027年1月15日至17日，场馆是滨海湾金沙会展中心，地址为新加坡10 Bayfront Avenue。2026铁拳世界巡回赛全球总决赛也在这届赛事期间同场举行。
+    a: Evo的日程为2027年1月15日至17日，场地为滨海湾金沙会展中心E厅和F厅，地址为新加坡10 Bayfront Avenue。2026铁拳世界巡回赛全球总决赛的日程为1月14日至17日。
   - q: 新加坡Evo的门票在哪里出售？
-    a: 主办方RTS在evosingapore.gg/tickets公布各类票种。参赛票和观赛票的档位及现行价格都列在这个页面上。
+    a: Evo通行证通过Trip.com出售，凭预订二维码在场馆售票处领取入场证。参赛选手还须在start.gg/evosingapore报名参加所选的各项赛事。
   - q: 离场馆最近的地铁站是哪个？
     a: 海湾舫站（Bayfront），属于环线（CE1）和滨海市区线（DT16）。车站有地下通道直通滨海湾金沙购物商城（The Shoppes at Marina Bay Sands）和会展中心，一路都不用淋雨晒太阳。
   - q: 新加坡1月的天气怎么样？
@@ -20,7 +20,7 @@ faq:
 
 会展大厅的天花板下，一排排显示器整齐排开。摇杆咔嗒作响，隔着三排，有人完成翻盘，人群随即爆发出欢呼。这就是Evo格斗大赛（Evolution Championship Series）公开赛区的日常景象。2027新加坡Evo则是这项赛事首次落地东南亚。
 
-本届日程为2027年1月15日至17日，三天比赛都在滨海湾金沙会展中心（Marina Bay Sands Expo and Convention Centre）进行。同一个周末，这里也是2026铁拳世界巡回赛全球总决赛的赛场。
+Evo的日程为2027年1月15日至17日，场馆为滨海湾金沙会展中心（Marina Bay Sands Expo and Convention Centre）。2026铁拳世界巡回赛全球总决赛的首个比赛日比Evo早一天，为1月14日，首项赛程是地区排行榜小组赛（Regional Leaderboard Group Stage）。
 
 ## 这届Evo有何不同
 
@@ -34,13 +34,16 @@ faq:
 
 关键信息不多，列出如下：
 
-- **日期**：2027年1月15日至17日（周五至周日）
-- **场馆**：滨海湾金沙会展中心，10 Bayfront Avenue
+- **Evo日期**：2027年1月15日（周五）至17日（周日）
+- **铁拳全球总决赛**：2027年1月14日（周四）至17日（周日）
+- **Evo场地**：滨海湾金沙会展中心E厅和F厅，10 Bayfront Avenue
 - **主办方**：RTS
 - **门票**：在evosingapore.gg/tickets公布
 - **赛程及项目列表**：evosingapore.gg
 
-Evo向来有两种入场方式：持参赛证可以报名打比赛，持观赛证则可以现场看比赛。购票页面列明了有哪些档位、各含哪些权益以及现行价格。具体金额以主办方页面为准。
+持观赛证可以现场看比赛。参赛则需要Evo三日通行证，还须在start.gg/evosingapore逐项报名。1月16日铁拳最后机会资格赛（Last Chance Qualifier）的报名截止日期为2027年1月2日。选手须在自己所在的小组开赛前向负责该组对阵的裁判报到，否则可能被取消参赛资格。
+
+未满18岁者须提供父母一方或法定监护人出具的、可核实的书面同意书。
 
 ## 走进滨海湾金沙会展大厅
 

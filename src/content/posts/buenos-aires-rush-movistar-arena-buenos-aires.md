@@ -34,9 +34,9 @@ faq:
   - q: When and where is the Rush concert in Buenos Aires?
     a: Rush play Movistar Arena in Buenos Aires on January 15, 2027. The arena is an indoor venue on Humboldt street in Villa Crespo, next to Palermo.
   - q: Where are tickets sold?
-    a: Movistar Arena publishes its event dates and ticket links on its official site. Fans who want to be sure their ticket is genuine stick to those official channels rather than street resellers.
+    a: Movistar Arena publishes its event dates and ticket links on its official site. Children under three cannot enter, and those aged three to 13 must enter with an adult over 18. Fans who want to be sure their ticket is genuine stick to those official channels rather than street resellers.
   - q: How do I get to Movistar Arena by public transport?
-    a: Take subte Line B to Dorrego station on Avenida Corrientes. From there it's a walk of under ten minutes to Humboldt street. Colectivos along Corrientes also stop nearby, and the subte and buses both take the SUBE card.
+    a: Take subte Line B to Dorrego station on Avenida Corrientes. From there it's a walk of under ten minutes to the arena. The ticket shows which entrance to use, Humboldt 450 or Avenida Corrientes 6094. Colectivos along Corrientes also stop nearby, and the subte and buses both take the SUBE card.
   - q: What is the weather like in Buenos Aires in January?
     a: It's midsummer, so expect hot, humid days and warm nights. The arena itself is indoors, so the heat mostly matters for the walk in and out.
   - q: What is there to do near the arena before the show?
@@ -47,11 +47,11 @@ eventVerifiedOn: '2026-12-27'
 eventOrganizer:
   name: DF Entertainment
   url: https://dfentertainment.com/
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 eventOffers:
   url: https://www.movistararena.com.ar
 ---
-## A trio from Toronto, a roof in Villa Crespo
+## A band from Toronto, a roof in Villa Crespo
 
 Rush play Movistar Arena in Buenos Aires on January 15, 2027. It's an indoor show in the middle of an Argentine summer. Inside, the arena is a closed bowl. Seating rises steeply on every side of the floor, so even the upper rows look down onto the stage rather than across a field.
 
@@ -70,9 +70,9 @@ Their best-known songs make it easy to see why South American audiences took to 
 
 Treat this list as the band's history, not a setlist for this date.
 
-## Reaching Humboldt street
+## Reaching the arena
 
-The arena sits at the Villa Crespo end of Humboldt street. Palermo is close by and Avenida Corrientes runs a few blocks away. The usual route is **subte Line B** to **Dorrego** station on Corrientes, then a walk of under ten minutes through low-rise residential blocks.
+The arena sits at the Villa Crespo end of Humboldt street. Palermo is close by and Avenida Corrientes runs a few blocks away. Some sections enter from Avenida Corrientes 6094 instead of Humboldt 450, and the ticket says which. The usual route is **subte Line B** to **Dorrego** station on Corrientes, then a walk of under ten minutes through low-rise residential blocks.
 
 Colectivos (city buses) along Corrientes and Avenida Warnes also stop nearby. Both the subte and the buses take the rechargeable **SUBE card**, sold at kiosks and stations. Taxis and ride-hailing apps such as Uber and Cabify work across the city. After a big show, though, the streets around the arena clog with cars.
 
@@ -87,11 +87,11 @@ A few local habits shape the evening:
 - **Tipping.** A *propina* of about ten percent is normal in sit-down restaurants. It's usually left in cash, because many card machines can't add a tip.
 - **Ordering.** A *birra* is a beer, a *choripán* is a sausage roll, and *agua sin gas* is still water.
 
-On the street, ticket resellers and unofficial merchandise stalls usually show up around big arena dates. Fans who want to be sure their ticket is genuine buy only through the arena's official channels.
+On the street, ticket resellers and unofficial merchandise stalls usually show up around big arena dates. Fans who want to be sure their ticket is genuine buy only through the arena's official channels. Children under three cannot enter, and those aged three to 13 must come with an adult over 18.
 
 ## Heat, humidity and the walk home
 
-January is high summer in Buenos Aires. Days are hot and the humidity often stays heavy after dark. Fans usually dress for the walk in and the walk out: light clothes and a refillable bottle where the venue allows one. The air-conditioned bowl is the coolest part of the evening.
+January is high summer in Buenos Aires. Days are hot and the humidity often stays heavy after dark. Fans usually wear light clothes for the walk in and the walk out. The arena bans glass, cardboard and plastic containers, and bags or backpacks larger than 35 × 35 × 15 cm. The air-conditioned bowl is the coolest part of the evening.
 
 After the encore, the crowd splits three ways. Some walk back toward Dorrego on Corrientes. Some flag down colectivos, which run through the night in Buenos Aires. Others walk into Palermo and pick up a ride a few blocks from the arena, where the traffic thins out.
 

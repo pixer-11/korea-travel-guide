@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: paris-nba-paris-game-2027
-srcHash: '1d50f640b985'
+srcHash: '296625742c65'
 title: 'NBA Paris Game 2027: fechas, entradas y recinto (París)'
-description: 'NBA Paris Game 2027: San Antonio Spurs contra New Orleans Pelicans el jueves 14 de enero a las 20:00 en el Accor Arena. Las entradas de venta general están agotadas.'
-quickAnswer: En el NBA Paris Game 2027 se enfrentan los San Antonio Spurs y los New Orleans Pelicans el jueves 14 de enero de 2027, a las 20:00, en el Accor Arena del barrio parisino de Bercy. Las entradas de venta general están agotadas; la NBA ofrece aparte paquetes prémium oficiales. El pabellón se alza justo encima de la estación de metro Bercy (líneas 6 y 14).
+description: 'NBA Paris Game 2027: San Antonio Spurs contra New Orleans Pelicans el jueves 14 de enero a las 20:00 en el Accor Arena.'
+quickAnswer: En el NBA Paris Game 2027 se enfrentan los San Antonio Spurs y los New Orleans Pelicans el jueves 14 de enero de 2027, a las 20:00, en el Accor Arena del barrio parisino de Bercy. NBA Experiences gestiona los paquetes prémium oficiales. El pabellón se alza justo encima de la estación de metro Bercy (líneas 6 y 14).
 faq:
   - q: ¿Cuándo y dónde es el NBA Paris Game 2027?
     a: La fecha es el jueves 14 de enero de 2027, con el salto inicial a las 20:00. El escenario es el Accor Arena, en Bercy, dentro del distrito XII de París, y el duelo enfrenta a los San Antonio Spurs con los New Orleans Pelicans.
-  - q: ¿Están agotadas las entradas del NBA Paris Game 2027?
-    a: Las de venta general sí, según la web de eventos de la NBA (nbaevents.nba.com/paris). Esa misma web vende paquetes prémium oficiales, que añaden ventajas a la localidad. Quienes compran en reventa suelen recurrir al canal autorizado por la liga y no a los revendedores que rondan el pabellón.
+  - q: ¿Dónde puedo conseguir entradas para el NBA Paris Game 2027?
+    a: La web de eventos de la NBA es nbaevents.nba.com/paris. NBA Experiences gestiona los paquetes prémium oficiales, que incluyen otras ventajas además de la localidad. Quienes compran en reventa suelen recurrir al canal autorizado por la liga y no a los revendedores que rondan el pabellón.
   - q: ¿Cómo se llega al Accor Arena?
     a: Basta con tomar la línea 6 o la 14 del metro hasta la estación Bercy, contigua al pabellón. La Gare de Lyon (RER A y D) está a una sola parada por la línea 14, o a 10–15 minutos a pie.
   - q: ¿Cuánto dura el partido?
@@ -30,7 +30,7 @@ La franquicia tampoco es nueva en este pabellón. En enero de 2025 disputó aqu�
 
 ## Fecha, cartel y entradas
 
-La NBA organiza el partido y vende las entradas en su propia web de eventos, **nbaevents.nba.com/paris**. Las de venta general están agotadas. Aparte, la web ofrece paquetes prémium oficiales, que añaden ventajas a la localidad.
+La web de eventos de la NBA es **nbaevents.nba.com/paris**. NBA Experiences gestiona los paquetes prémium oficiales, que incluyen otras ventajas además de la localidad.
 
 Los partidos anteriores en París despertaron una demanda enorme, de modo que las ofertas de reventa aparecen enseguida. Quienes compran de segunda mano suelen ceñirse al canal de reventa autorizado por la liga. Las entradas que ofrecen los revendedores en la explanada de Bercy suponen un riesgo real, porque algunas resultan no válidas al pasar por el lector.
 
@@ -54,7 +54,7 @@ Al terminar el partido, la estación Bercy se llena de gente. Muchos aficionados
 
 ## El acceso al pabellón
 
-En los recintos parisinos, los controles de seguridad son minuciosos. En las entradas se registran los bolsos y se cachea al público. Para este partido, el Accor Arena obliga a dejar las mochilas en el guardarropa y no admite maletas, bolsas de viaje, cámaras profesionales ni comida o bebida de fuera, por lo que la mayoría de los habituales lleva un bolso pequeño o ninguno.
+En los recintos parisinos, los controles de seguridad son minuciosos. En las entradas se registran los bolsos y se cachea al público. A los menores de 16 años que acudan sin un adulto se les puede denegar el acceso si no cuentan con autorización de sus padres. Para este partido, el Accor Arena obliga a dejar las mochilas en el guardarropa y no admite maletas, bolsas de viaje, cámaras profesionales ni comida o bebida de fuera, por lo que la mayoría de los habituales lleva un bolso pequeño o ninguno.
 
 Conviene conocer estas palabras:
 

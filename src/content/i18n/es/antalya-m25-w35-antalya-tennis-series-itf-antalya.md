@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: antalya-m25-w35-antalya-tennis-series-itf-antalya
-srcHash: '11a990c19bea'
+srcHash: '17b8767cf905'
 title: 'M25/W35 Antalya Tennis Series (ITF Antalya): fechas, entradas y sede (Antalya)'
 description: Las fechas del M25/W35 Antalya Tennis Series (ITF Antalya) son del 11 al 17 de enero de 2027, en Antalya (Turquía). Es una semana de tenis profesional masculino y femenino sobre tierra batida.
 quickAnswer: Las fechas del M25/W35 Antalya Tennis Series (ITF Antalya) son del 11 al 17 de enero de 2027, en Antalya (Turquía). Es una semana de tenis profesional masculino y femenino sobre tierra batida. En esta categoría del ITF World Tennis Tour, la entrada suele ser gratuita. En las páginas del torneo en itftennis.com, la ITF publica la sede, los cuadros, el orden de juego y los resultados.
 faq:
   - q: ¿Cuáles son las fechas del M25/W35 Antalya Tennis Series de enero de 2027?
-    a: Las fechas son del 11 al 17 de enero de 2027, de lunes a domingo. Los primeros días de la semana corresponden a la fase previa y después llegan las rondas del cuadro principal.
+    a: Las fechas son del 11 al 17 de enero de 2027, de lunes a domingo. La primera jornada de la fase previa de individuales es un día antes, el domingo 10 de enero, y la de los cuadros principales de individuales es el martes 12 de enero.
   - q: ¿Hacen falta entradas para el ITF Antalya?
     a: En la categoría M25 y W35 del ITF World Tennis Tour, el público suele entrar gratis y no existe un sistema de venta de entradas. Los detalles del torneo se publican en su página de itftennis.com.
   - q: ¿Dónde está la sede y cómo se llega?
-    a: Los torneos del Antalya Series suelen disputarse en los centros de tenis de complejos turísticos situados a las afueras de la ciudad. La sede de cada semana figura en la página del torneo en itftennis.com. Como los autobuses que recorren la franja hotelera son lentos, la mayoría de los espectadores va en taxi o en coche de alquiler.
+    a: La sede es el Club Megasaray Hotel, en Kadriye, Belek, en la costa al este de Antalya. Como los autobuses que recorren la franja hotelera son lentos, la mayoría de los espectadores va en taxi o en coche de alquiler.
   - q: ¿Quién juega en un torneo M25/W35?
     a: 'Son profesionales en busca de puntos para los rankings ATP y WTA: jóvenes promesas recién salidas de la categoría júnior, jugadores que van ascendiendo desde categorías inferiores y profesionales veteranos que regresan tras una lesión. Las listas de inscritos y los cuadros están en itftennis.com.'
   - q: ¿Qué más se puede hacer en Antalya en enero?
@@ -33,17 +33,17 @@ Muchos buscan sumar los puntos de ranking que les abran la puerta a los cuadros 
 Las letras y los números describen cómo está organizada la semana:
 
 - **M25**: es el torneo masculino, encuadrado en la categoría de premios M25 del ITF World Tennis Tour
-- **W35**: es el torneo femenino, un escalón por encima de los W15 y W25
+- **W35**: es el torneo femenino, un escalón por encima de los W15
 - **Puntos**: cada victoria otorga puntos para los rankings ATP y WTA, de modo que los partidos cuentan
-- **Formato**: hay individuales y dobles, y la fase previa ocupa los primeros días de la semana
+- **Formato**: individuales y dobles, con la fase previa de individuales a partir del 10 de enero y los cuadros principales de individuales a partir del 12 de enero
 
 El organizador es la Federación Internacional de Tenis (ITF). En las páginas de cada semana de Antalya en itftennis.com publica las listas de inscritos, los cuadros, el orden de juego diario y los resultados.
 
 ## Dónde están las pistas
 
-El Antalya Series no suele jugarse en un estadio, sino en los centros de tenis de complejos turísticos situados a las afueras de la ciudad. Estas instalaciones cuentan a menudo con una docena de pistas de tierra batida o más, dispuestas en hileras tras vallas bajas. Para sentarse hay poco más que algunos bancos o pequeñas gradas junto a las pistas principales.
+La sede de esta edición es el Club Megasaray Hotel, en Kadriye, Belek, un complejo turístico a las afueras de la ciudad y no un estadio. Los centros de tenis de complejos turísticos como este cuentan a menudo con una docena de pistas de tierra batida o más, dispuestas en hileras tras vallas bajas. Para sentarse hay poco más que algunos bancos o pequeñas gradas junto a las pistas principales.
 
-La sede concreta de cada semana figura en la página del torneo en itftennis.com. Muchos de los complejos que acogen tenis se encuentran en la costa al este de la ciudad, en dirección a Belek, sobre la misma carretera que lleva al aeropuerto de Antalya (AYT). Lo habitual es ir en taxi o en coche de alquiler. Aunque hay autobuses públicos que recorren la franja hotelera, son más lentos y resultan poco prácticos para una jornada de tenis.
+Belek está en la costa al este de la ciudad, pasado el aeropuerto de Antalya (AYT). Lo habitual es ir en taxi o en coche de alquiler. Aunque hay autobuses públicos que recorren la franja hotelera, son más lentos y resultan poco prácticos para una jornada de tenis.
 
 ## Normas de cortesía junto a la pista en un torneo ITF
 

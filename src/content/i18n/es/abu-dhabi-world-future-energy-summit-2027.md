@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: abu-dhabi-world-future-energy-summit-2027
-srcHash: '4737c4390ae2'
+srcHash: '0324128968fc'
 title: 'World Future Energy Summit 2027: fechas, entradas y sede (Abu Dabi)'
 description: Las fechas de la edición de 2027 del World Future Energy Summit son del 12 al 14 de enero de 2027, y su sede en Abu Dabi es el ADNEC Centre Abu Dhabi.
 quickAnswer: Las fechas de la edición de 2027 del World Future Energy Summit son del 12 al 14 de enero de 2027, y su sede en Abu Dabi es el ADNEC Centre Abu Dhabi. Durante tres jornadas, de martes a jueves, el programa gira en torno a la energía limpia, la sostenibilidad y la innovación tecnológica. Los visitantes suelen alojarse en los hoteles conectados al recinto o situados junto a él, y para desplazarse recurren al taxi o a las aplicaciones de transporte con conductor.
 faq:
   - q: ¿Cuáles son las fechas del World Future Energy Summit 2027?
-    a: Del 12 al 14 de enero de 2027, de martes a jueves.
+    a: Del 12 al 14 de enero de 2027, de martes a jueves. El horario de la cumbre es de 7:30 a 17:00 el martes y de 9:00 a 17:00 el miércoles y el jueves.
   - q: ¿Cuál es la sede del World Future Energy Summit 2027?
     a: La cumbre tiene como sede el ADNEC Centre Abu Dhabi, en la calle Al Khaleej Al Arabi, junto a la inclinada torre Capital Gate.
   - q: ¿Cómo se llega al ADNEC desde el aeropuerto?
     a: Desde el Aeropuerto Internacional Zayed hay unos 25–30 minutos en coche. Los visitantes utilizan los taxis con taxímetro de Abu Dabi o bien Uber y Careem.
   - q: ¿Dónde se obtienen las entradas y la acreditación?
-    a: Las modalidades de inscripción y los distintos tipos de pase figuran en la web oficial de la cumbre, donde los publica el organizador. Las acreditaciones se recogen en los mostradores de registro situados dentro del ADNEC.
+    a: Las modalidades de inscripción y los distintos tipos de pase figuran en la web oficial de la cumbre, donde los publica el organizador. El acceso requiere inscripción previa y cada asistente debe recoger personalmente su acreditación en los mostradores de registro situados dentro del ADNEC. Los menores de 18 años necesitan autorización previa por escrito del organizador para asistir.
   - q: ¿Qué ropa conviene llevar?
     a: Lo habitual es la etiqueta formal de negocios. Las mujeres suelen llevar hombros y rodillas cubiertos, y en los pabellones, con el aire acondicionado, se agradece una chaqueta ligera.
 ---
@@ -26,10 +26,10 @@ Por dentro funciona como una feria profesional. Hay largos pabellones de exposic
 
 ## Entradas y acreditaciones
 
-El acceso no se consigue comprando una entrada en taquilla el mismo día, sino mediante inscripción. Las opciones para visitantes y delegados figuran en la web oficial de la cumbre, donde las publica el organizador. En ediciones pasadas, los pases de pago para las conferencias y la entrada gratuita a la zona de exposición solían ser categorías distintas; aquí no se indican precios.
+Para acceder se necesita inscripción previa y una acreditación personal. No se puede comprar una entrada en taquilla el mismo día. Los menores de 18 años necesitan autorización previa por escrito del organizador. Las opciones para visitantes y delegados figuran en la web oficial de la cumbre, donde las publica el organizador. En ediciones pasadas, los pases para las conferencias solían ser independientes de la entrada gratuita a la zona de exposición.
 
 - **Acreditación:** se imprime o se recoge en los mostradores de registro del vestíbulo del recinto y se lleva colgada de una cinta durante toda la jornada.
-- **Documentación:** para recoger la acreditación, los asistentes suelen llevar el pasaporte o el documento de identidad emiratí (Emirates ID).
+- **Documentación:** durante toda la cumbre, los asistentes deben llevar un documento de identidad con fotografía en el que figure el mismo nombre que en su acreditación. Si no pueden mostrarlo cuando se les solicite, se les puede pedir que abandonen el recinto.
 - **Tarjetas de visita o contacto por código QR:** en la zona de exposición todo gira en torno al intercambio de datos en los estands.
 
 ## Cómo llegar al ADNEC Centre Abu Dhabi

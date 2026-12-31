@@ -46,7 +46,7 @@ draft: false
 eventOrganizer:
   name: Glasgow Life
   url: https://www.glasgowlife.org.uk
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## Eighteen nights of folk in a Glasgow winter
@@ -59,7 +59,7 @@ The festival started in 1994 as a way to fill the Glasgow Royal Concert Hall in 
 
 The 2027 dates are 14–31 January. That makes eighteen days, which covers three full weekends.
 
-The programme covers many venues across Glasgow, and the hub for the whole festival is the Glasgow Royal Concert Hall. The organiser publishes the full schedule, venue details and ticket links on the official Celtic Connections site. Each concert is ticketed separately. You won't find a single festival wristband.
+The programme covers many venues across Glasgow, and the hub for the whole festival is the Glasgow Royal Concert Hall. The organiser publishes the full schedule, venue details and ticket links on the official Celtic Connections site. Each concert is ticketed separately. You won't find a single festival wristband. Under-16s must come with an adult to the opening concert on 14 January.
 
 The headline shows in the main auditorium are usually the first to sell through. Smaller rooms tend to have seats for longer, and those intimate gigs are where many regulars spend most of their festival.
 
@@ -88,7 +88,7 @@ A few habits regulars tend to share:
 - **Payment:** venue bars take cards and phones, and tipping bar staff is not expected in Scotland.
 - **Coats:** gigs are warm and the streets aren't. People dress in layers they can carry, because cloakroom queues at the end of a sold-out night are slow.
 - **Free music:** the Danny Kyle Open Stage, named after a much-loved Glasgow folk figure, has long given emerging acts a free showcase. It is often the place where people first hear an act they follow for years.
-- **After hours:** the festival has a tradition of late-night club sessions, where musicians drop in to play once the scheduled concerts end. They regularly run past midnight.
+- **After hours:** the festival has a tradition of late-night club sessions, where musicians drop in to play once the scheduled concerts end. They regularly run past midnight. The Festival Club at The Art School on Friday 22 January is for those aged 18 and over.
 
 ## Shaping a January trip around it
 

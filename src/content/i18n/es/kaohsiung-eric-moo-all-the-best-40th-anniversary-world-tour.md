@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: kaohsiung-eric-moo-all-the-best-40th-anniversary-world-tour
-srcHash: '69036de3ae13'
+srcHash: '5d53709bfaec'
 title: 'Gira mundial ALL THE BEST por el 40.º aniversario de Eric Moo: fecha, entradas y recinto (Kaohsiung)'
 description: La fecha de Kaohsiung de la gira mundial ALL THE BEST por el 40.º aniversario de Eric Moo es el 9 de enero de 2027. El recinto es el Hi-Music Hall del Kaohsiung Music Center, en el frente portuario donde el río del Amor (Love River) desemboca en el puerto de Kaohsiung.
 quickAnswer: La fecha de Kaohsiung de la gira mundial ALL THE BEST por el 40.º aniversario de Eric Moo es el 9 de enero de 2027. El recinto es el Hi-Music Hall del Kaohsiung Music Center, situado en el frente portuario donde el río del Amor (Love River) se une al puerto de Kaohsiung. Según el cartel, se trata del primer concierto en solitario de Eric Moo en Kaohsiung desde su debut. Para llegar a la sala, el público suele tomar el tren ligero Circular (Circular Light Rail) o la línea Naranja del metro (MRT Orange Line).
 faq:
   - q: ¿Cuándo y dónde es el concierto de Eric Moo en Kaohsiung?
-    a: El 9 de enero de 2027 es la fecha de Kaohsiung de la gira mundial ALL THE BEST por el 40.º aniversario. El recinto es el Hi-Music Hall del Kaohsiung Music Center, en el frente portuario de la desembocadura del río del Amor.
+    a: El concierto de Kaohsiung de la gira mundial ALL THE BEST por el 40.º aniversario es el sábado 9 de enero de 2027 a las 19:30. El recinto es el Hi-Music Hall del Kaohsiung Music Center, en el frente portuario de la desembocadura del río del Amor.
   - q: ¿Cómo se llega al Hi-Music Hall del Kaohsiung Music Center?
     a: Junto a la sala se encuentra la parada Zhen'ai Pier del tren ligero Circular. La estación de Yanchengpu (O2), en la línea Naranja del metro, queda a unos 15 minutos a pie. Desde la estación de alta velocidad de Zuoying, hay que tomar la línea Roja y hacer transbordo a la línea Naranja en Formosa Boulevard.
   - q: ¿Ha dado Eric Moo algún concierto en solitario en Kaohsiung anteriormente?
@@ -20,7 +20,7 @@ faq:
 
 ## Cuarenta años de baladas en una noche junto al puerto
 
-La fecha de Kaohsiung es el 9 de enero de 2027. El escenario elegido es el Hi-Music Hall, la principal sala cubierta del Kaohsiung Music Center, y el concierto forma parte de ALL THE BEST, la gira mundial de grandes éxitos con la que Eric Moo conmemora su 40.º aniversario.
+El concierto de Kaohsiung es el 9 de enero de 2027 a las 19:30. El escenario elegido es el Hi-Music Hall, la principal sala cubierta del Kaohsiung Music Center, y el concierto forma parte de ALL THE BEST, la gira mundial de grandes éxitos con la que Eric Moo conmemora su 40.º aniversario.
 
 Para el público local, lo más importante es lo que anuncia el cartel: se trata del primer concierto en solitario de Eric Moo en Kaohsiung desde su debut. Tras cuatro décadas de giras por todo el mundo de habla china, es un estreno muy esperado.
 
@@ -28,7 +28,7 @@ Para el público local, lo más importante es lo que anuncia el cartel: se trata
 
 Nacido en Malasia, Eric Moo (巫啟賢) es cantante y compositor de mandopop. Se labró su fama con grandes baladas desgarradas, interpretadas con una voz de timbre rugoso y auténtico. En Taiwán se le conoce sobre todo por «太傻» (Demasiado tonto) y «思念誰», dos canciones que todavía suenan en las salas de karaoke de toda la isla.
 
-El nombre de la gira, Golden Hits, ya anticipa el carácter de la velada: más que la presentación de un disco nuevo, es un repaso a toda su trayectoria. Ni el repertorio ni la duración se han hecho públicos, así que lo previsible es un recorrido por su catálogo, sin un orden concreto. En conciertos como este predomina un público que creció escuchando estas canciones en casete y que a menudo acude acompañado de sus hijos ya adultos.
+El programa de Golden Hits es un repaso a toda su trayectoria, no la presentación de un disco nuevo. Ni el repertorio ni la duración se han hecho públicos, así que lo previsible es un recorrido por su catálogo, sin un orden concreto. En conciertos como este predomina un público que creció escuchando estas canciones en casete y que a menudo acude acompañado de sus hijos ya adultos.
 
 ## El Hi-Music Hall, frente al mar
 
@@ -48,9 +48,11 @@ Quienes llegan en tren de alta velocidad bajan en Zuoying y toman allí la líne
 
 ## La noche del concierto, al estilo de Kaohsiung
 
+Para comprar por internet a través de KKTIX es necesario verificar tanto el número de móvil como la dirección de correo electrónico. Hay que recoger la entrada física en FamilyMart antes de ir a la sala.
+
 Aquí casi todo se paga acercando una tarjeta. Con una sola tarjeta recargable, como iPASS o EasyCard, se puede usar el tren ligero y el metro, y también pagar en las tiendas de conveniencia. Así se evitan apuros ante las máquinas expendedoras cuando la sala se vacía y todo el mundo se dirige al mismo andén.
 
-El público de los conciertos en Taiwán es ordenado. Hay personal atendiendo las puertas y las filas, y la gente hace cola sin apenas empujones. Corear los estribillos más célebres es bienvenido. Los móviles suelen reservarse para los bises, en lugar de mantenerse en alto durante todo el concierto.
+El público de los conciertos en Taiwán es ordenado. Hay personal atendiendo las puertas y las filas, y la gente hace cola sin apenas empujones. Corear los estribillos más célebres es bienvenido. No se permite entrar con cámaras ni equipos de grabación. Incluso durante los bises se necesita permiso del organizador para hacer fotos o grabar vídeo o audio.
 
 No es costumbre dejar propina ni en los taxis ni en los puestos de comida. Como los vagones del tren ligero se llenan enseguida al terminar el concierto, muchos seguidores prefieren ir a pie hasta la estación de Yanchengpu. Otros dejan pasar la aglomeración tomando algo en el Pier-2.
 

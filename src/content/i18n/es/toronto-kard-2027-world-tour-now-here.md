@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: toronto-kard-2027-world-tour-now-here
-srcHash: '2aba921db693'
+srcHash: '3662dff6d77a'
 title: 'Gira mundial 2027 de KARD ''Now Here'' en Toronto: fechas, entradas y recinto'
 description: KARD actúa en Toronto el 14 de enero de 2027 dentro de su gira mundial 'Now Here'. El escenario es The Opera House, en el 735 de Queen Street East, en el este de la ciudad.
 quickAnswer: KARD actúa en Toronto el 14 de enero de 2027 dentro de su gira mundial 'Now Here'. El escenario es The Opera House, en el 735 de Queen Street East, en el este de la ciudad. La organización publica las entradas y el calendario de la gira en envolprod.com. Esa misma semana, el tramo canadiense pasa también por Calgary y Vancouver.
 faq:
   - q: ¿Cuándo y dónde es el concierto de KARD en Toronto?
-    a: La fecha de Toronto de la gira mundial 'Now Here' es el 14 de enero de 2027. El recinto es The Opera House, en el 735 de Queen Street East.
+    a: La fecha de Toronto de la gira mundial 'Now Here' es el 14 de enero de 2027. El recinto es The Opera House, en el 735 de Queen Street East. La apertura de puertas es a las 19:00 y el inicio del concierto, a las 20:00.
   - q: ¿Dónde se venden las entradas para ver a KARD en Toronto?
     a: En envolprod.com, la página oficial de venta de la gira, se publican las entradas y el calendario completo.
   - q: ¿Cómo se llega a The Opera House en transporte público?
-    a: Tome la Línea 1 hasta la estación King (King Station) y suba al tranvía 501 Queen en dirección este en Adelaide Street West, a la altura de Yonge Street. Su parada queda a pocos pasos del recinto, justo después del puente sobre el río Don.
+    a: Tome la Línea 1 hasta la estación King (King Station) y suba al tranvía 501 Queen en dirección este en Adelaide Street West, a la altura de Yonge Street. Bájese en Broadview Avenue, justo después del puente sobre el río Don, y camine hacia el este hasta el recinto.
   - q: ¿En The Opera House se está sentado o de pie?
     a: La platea es en su mayor parte de pie y con entrada general. Este antiguo teatro de vodevil de 1909 cuenta además con una galería que da al escenario.
   - q: ¿Actúa KARD en otras ciudades canadienses durante esta gira?
@@ -38,13 +38,13 @@ La platea es casi toda de pie, y desde la galería se ve el escenario justo deba
 
 ## Cómo llegar a Queen y Broadview
 
-El tranvía 501 Queen recorre Queen Street East y para a pocos pasos de la entrada. Desde el centro, tome la Línea 1 hasta la estación King (King Station) y suba al 501 en dirección este en Adelaide Street West, a la altura de Yonge Street. Antes de llegar al recinto, el tranvía cruza el puente sobre el río Don.
+El tranvía 501 Queen para en el cruce de Queen y Broadview, a pocos pasos al oeste de la entrada. Allí se desvía de Queen Street por las obras en las vías, que se prolongan hasta marzo de 2027. Desde el centro, tome la Línea 1 hasta la estación King (King Station) y suba al 501 en dirección este en Adelaide Street West, a la altura de Yonge Street. Antes de llegar al recinto, el tranvía cruza el puente sobre el río Don.
 
 Las manzanas de alrededor pertenecen a Riverside, barrio que se prolonga hasta Leslieville. A lo largo de la calle abundan los bares, los locales de desayunos y almuerzos y los restaurantes pequeños. Las noches de concierto, los seguidores suelen cenar en esta zona en lugar de hacerlo en el centro. En Queen East casi todo el aparcamiento es en la calle y de pago con parquímetro, por lo que resulta mucho más cómodo llegar en tranvía.
 
 ## Normas de cola en invierno para un concierto de pie
 
-A mediados de enero en Toronto hace un frío considerable, y la cola se forma en la acera de Queen Street. Para la espera, los asistentes suelen ponerse el abrigo más grueso que tienen y entrar con lo mínimo imprescindible. En una pista abarrotada, un bolso voluminoso resulta un estorbo.
+A mediados de enero en Toronto hace un frío considerable, y la cola se forma en la acera de Queen Street. Para la espera, los asistentes suelen ponerse el abrigo más grueso que tienen y entrar con lo mínimo imprescindible. The Opera House no admite mochilas y el tamaño máximo permitido para los bolsos es de 30 × 15 × 30 cm.
 
 Así suele funcionar la sala:
 

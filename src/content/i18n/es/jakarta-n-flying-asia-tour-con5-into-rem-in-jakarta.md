@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: jakarta-n-flying-asia-tour-con5-into-rem-in-jakarta
-srcHash: 'c9bdbb9d8e2d'
+srcHash: 'b741c32e1d82'
 title: 'N.Flying en Yakarta con su gira asiática ''&CON5: into REM'': fechas, entradas y recinto'
 description: 'La gira asiática ''&CON5: into REM'' de N.Flying tiene una sola fecha en Yakarta, el 10 de enero de 2027, en el GBK Basket Hall del complejo Gelora Bung Karno, en Senayan.'
-quickAnswer: 'La gira asiática ''&CON5: into REM'' de N.Flying tiene una sola fecha en Yakarta, el 10 de enero de 2027, y el recinto es el GBK Basket Hall, situado en el complejo Gelora Bung Karno, en Senayan. Las entradas y el horario de apertura de puertas del concierto de 2027 dependen de la empresa local de venta de entradas asociada a la gira. El paso por Indonesia incluye además Surabaya, el 8 de enero de 2027.'
+quickAnswer: 'La gira asiática ''&CON5: into REM'' de N.Flying tiene una sola fecha en Yakarta, el 10 de enero de 2027, y el recinto es el GBK Basket Hall, situado en el complejo Gelora Bung Karno, en Senayan. Hora de inicio del concierto: 19:00. La web oficial de venta de entradas es nflyingjakarta2027.com. El concierto de Surabaya del 8 de enero de 2027 se canceló.'
 faq:
   - q: '¿Cuándo y dónde es el concierto &CON5: into REM de N.Flying en Yakarta?'
-    a: La fecha de Yakarta es el 10 de enero de 2027. El recinto es el GBK Basket Hall, dentro del complejo Gelora Bung Karno, en Senayan (Yakarta Central).
+    a: El concierto de Yakarta es el 10 de enero de 2027 a las 19:00 en el GBK Basket Hall, dentro del complejo Gelora Bung Karno, en Senayan (Yakarta Central).
   - q: ¿Tiene la gira otra fecha en Indonesia?
-    a: Sí. Surabaya tiene concierto el 8 de enero de 2027, dos días antes que Yakarta.
+    a: No. El concierto de Surabaya previsto para el 8 de enero de 2027 se canceló.
   - q: ¿Cuál es la forma más sencilla de llegar al GBK Basket Hall?
     a: Lo más cómodo es la línea Norte-Sur del MRT hasta las estaciones de Istora o Senayan, en Jalan Sudirman, o bien un autobús del Corredor 1 de TransJakarta. Los vehículos de Gojek y Grab dejan a los pasajeros en los accesos del complejo, aunque al terminar el concierto conseguir uno resulta lento.
   - q: ¿Hay que canjear la entrada electrónica en el recinto?
@@ -18,9 +18,9 @@ faq:
     a: Para comer, Senayan City, Plaza Senayan y FX Sudirman quedan muy cerca del GBK. Los hoteles de Senayan y de la avenida Sudirman están a poca distancia a pie o a un breve trayecto, y Blok M se encuentra unas pocas estaciones de MRT más al sur.
 ---
 
-## Dos noches en Indonesia, una de ellas en la capital
+## Una noche en la capital de Indonesia
 
-La fecha de Yakarta es el 10 de enero de 2027. El título completo del espectáculo es '2027 N.Flying LIVE &CON5: into REM', y la cita en Yakarta forma parte de la gira asiática de N.Flying. La otra fecha indonesia corresponde a Surabaya, el 8 de enero de 2027. Entre ambos conciertos median dos días, de modo que algunos seguidores asisten a los dos.
+El concierto de Yakarta es el 10 de enero de 2027 a las 19:00. El título completo del espectáculo es '2027 N.Flying LIVE &CON5: into REM', y la cita en Yakarta forma parte de la gira asiática de N.Flying. El otro concierto en Indonesia, previsto para el 8 de enero de 2027 en Surabaya, se canceló.
 
 N.Flying es una banda surcoreana de la agencia FNC Entertainment. Sus integrantes tocan sus propios instrumentos, con guitarras, bajo y batería en lugar de pistas pregrabadas. Su gran despegue en Corea llegó con «Rooftop», una canción que escaló en las listas del país mucho tiempo después de su lanzamiento. Los conciertos &CON constituyen su serie periódica de directos.
 
@@ -48,6 +48,6 @@ En los conciertos de K-pop y de bandas coreanas en Indonesia, es habitual cambia
 
 ## Entradas y alojamiento en la zona
 
-La venta de entradas corre a cargo de la empresa asociada a la gira, que también fija las categorías de localidades, el horario de apertura de puertas y las restricciones de edad. Que haya pista de pie o asientos depende de cómo se configure el pabellón para este concierto. Los canales oficiales de reventa son la única vía segura para conseguir entradas de segunda mano, pues los anuncios fraudulentos proliferan tras agotarse las entradas de los conciertos de K-pop en Yakarta.
+La web oficial de venta de entradas para el concierto de Yakarta es nflyingjakarta2027.com. Que haya pista de pie o asientos depende de cómo se configure el pabellón para este concierto. Los canales oficiales de reventa son la única vía segura para conseguir entradas de segunda mano, pues los anuncios fraudulentos proliferan tras agotarse las entradas de los conciertos de K-pop en Yakarta.
 
-En cuanto al alojamiento, los visitantes suelen hospedarse en la avenida Sudirman o en el propio Senayan. Desde los hoteles de Senayan se puede volver a pie tras el bis, sin necesidad de pelear por un vehículo. Blok M, unas pocas estaciones de MRT más al sur, ofrece habitaciones más económicas y puestos de comida abiertos hasta tarde.
+En cuanto al alojamiento, los visitantes suelen hospedarse en la avenida Sudirman o en el propio Senayan. Tras el bis, se puede volver a pie desde el recinto al hotel en Senayan, sin tener que disputarse un taxi con los demás asistentes. Blok M, unas pocas estaciones de MRT más al sur, ofrece habitaciones más económicas y puestos de comida abiertos hasta tarde.

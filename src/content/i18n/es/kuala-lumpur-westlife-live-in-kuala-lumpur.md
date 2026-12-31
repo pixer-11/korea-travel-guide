@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kuala-lumpur-westlife-live-in-kuala-lumpur
-srcHash: '1d96ace9dd39'
+srcHash: '14ef5ee2dd03'
 title: 'Westlife Live in Kuala Lumpur: fechas, entradas y recinto (Kuala Lumpur)'
 description: 'Las fechas de Westlife Live in Kuala Lumpur, dentro de la gira Westlife 25: The Anniversary World Tour, son el 13 y el 14 de enero de 2027 en el Unifi Arena de Bukit Jalil. Las entradas se venden a través de la plataforma oficial autorizada por el promotor.'
 quickAnswer: 'Las fechas de Westlife Live in Kuala Lumpur, dentro de la gira Westlife 25: The Anniversary World Tour, son el 13 y el 14 de enero de 2027 en el Unifi Arena de Bukit Jalil. Las entradas se venden a través de la plataforma oficial autorizada por el promotor. El concierto del 13 de enero se añadió debido a la gran demanda. A pocos minutos a pie del recinto se encuentra la estación de Bukit Jalil, en la línea Sri Petaling del LRT, que es el medio que utiliza la mayoría del público para ir y volver.'
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cómo se llega al Unifi Arena en transporte público?
     a: Hay que tomar la línea Sri Petaling del LRT hasta la estación de Bukit Jalil, situada junto al Complejo Deportivo Nacional. Desde allí, el recinto queda a un corto paseo. Quien sale del centro de la ciudad puede enlazar con esta línea en Hang Tuah o en Chan Sow Lin.
   - q: ¿Dónde se venden las entradas y cuánto cuestan?
-    a: La venta se realiza a través de la plataforma oficial autorizada por el promotor de la gira, donde figuran los precios de cada categoría de asiento. La mayoría de las entradas falsas proceden de reventas en redes sociales o en páginas no oficiales.
+    a: GoLive Asia es el único punto de venta autorizado para las dos noches. La mayoría de las entradas falsas proceden de reventas en redes sociales o en páginas no oficiales.
   - q: ¿El Unifi Arena es un recinto cubierto?
     a: Sí. Se trata de un pabellón cerrado y climatizado, con gradas escalonadas en torno a una pista central, de modo que ni el calor ni la lluvia de enero llegan al interior. Como el aire acondicionado está bastante fuerte, muchos asistentes llevan una prenda ligera de abrigo.
   - q: ¿Cómo es la vuelta a casa después del concierto?
@@ -55,7 +55,7 @@ Para la ida, Grab, la aplicación de vehículos con conductor más extendida en 
 
 ## Entradas y asientos
 
-Las entradas para las dos noches se venden a través de la plataforma oficial autorizada por el promotor de la gira, que es también donde se consultan el plano del recinto y el desglose de categorías. Los precios varían según la categoría y figuran en esa página de venta, por lo que aquí no se aventura ninguna cifra.
+GoLive Asia es el único punto de venta autorizado para las dos noches. Los menores de 6 años no pueden asistir y los menores de 16 deben ir acompañados de un tutor legal de 18 años o más que también tenga entrada. En la página de GoLive Asia también se pueden consultar el plano de asientos y el desglose de categorías.
 
 Cada noche requiere su propia entrada, y el concierto añadido del 13 de enero cuenta con un cupo independiente. En Malasia, las entradas falsas suelen aparecer en las reventas de redes sociales y de páginas no oficiales, de modo que la plataforma autorizada es la fuente segura.
 
@@ -68,7 +68,7 @@ Para el público malasio de Westlife, las baladas son una experiencia colectiva.
 Algunas costumbres que facilitan la noche:
 
 - **Pago:** en los alrededores del complejo y en los centros comerciales de Bukit Jalil se aceptan ampliamente las tarjetas y los monederos electrónicos como Touch 'n Go eWallet y GrabPay. En los puestos más pequeños viene bien algo de efectivo.
-- **Bolsos:** en los recintos de Malasia es habitual revisar las bolsas en la entrada, y con un bolso pequeño se pasa más rápido.
+- **Cámaras y equipos de grabación:** se permiten los teléfonos móviles. No se permiten cámaras, otros dispositivos de grabación, palos para selfis ni trípodes, y se puede denegar la entrada a quienes los lleven.
 - **Idioma:** en todos los lugares a los que irá se habla inglés. Un "terima kasih" (gracias, en malayo) dirigido al personal siempre se agradece.
 - **Productos oficiales:** las colas más largas en los puestos de la gira se forman durante la hora previa al concierto y justo después del bis.
 

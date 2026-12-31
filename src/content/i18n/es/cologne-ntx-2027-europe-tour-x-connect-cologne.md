@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: cologne-ntx-2027-europe-tour-x-connect-cologne
-srcHash: 'd851844650dd'
+srcHash: 'd3cef677ebc6'
 title: 'NTX 2027 Europe Tour X:CONNECT - Cologne: fechas, entradas y recinto (Colonia)'
 description: El concierto NTX 2027 Europe Tour X:CONNECT - Cologne es el 15 de enero de 2027 en Kantine, una sala de conciertos situada en el norte de Colonia.
-quickAnswer: El concierto NTX 2027 Europe Tour X:CONNECT - Cologne es el 15 de enero de 2027 en Kantine, una sala de conciertos situada en el norte de Colonia. Es una de las dos paradas alemanas de la gira europea X:Connect de este grupo masculino de K-pop; la otra ciudad alemana del recorrido es Múnich. El promotor de la gira y la propia sala publican la información sobre las entradas y los horarios en sus respectivas agendas de conciertos.
+quickAnswer: El concierto NTX 2027 Europe Tour X:CONNECT - Cologne es el 15 de enero de 2027 en Kantine, una sala de conciertos situada en el norte de Colonia. Es una de las dos paradas alemanas de la gira europea X:Connect de este grupo masculino de K-pop; la otra ciudad alemana del recorrido es Múnich. La apertura de puertas es a las 19:00 y el inicio del concierto, a las 19:30.
 faq:
   - q: ¿Cuándo y dónde es el concierto X:CONNECT de NTX en Colonia?
-    a: La fecha de Colonia es el 15 de enero de 2027 y el recinto es Kantine, una sala de conciertos de la Neusser Landstraße, en el norte de la ciudad.
+    a: La fecha de Colonia es el 15 de enero de 2027 y el recinto es Kantine, una sala de conciertos de la Neusser Landstraße, en el norte de la ciudad. La apertura de puertas es a las 19:00 y el inicio del concierto, a las 19:30.
   - q: ¿Cómo se llega a Kantine desde la estación central de Colonia?
     a: Desde la estación central (Köln Hauptbahnhof) salen tranvías y autobuses de la KVB en dirección norte, hacia Nippes y Niehl. El planificador de rutas de la KVB y la aplicación DB Navigator indican el trayecto hasta la Neusser Landstraße. Como los tranvías nocturnos pasan con menos frecuencia, muchos aficionados comparten taxi al salir de los conciertos.
   - q: ¿Actúa NTX en alguna otra ciudad alemana durante esta gira?
@@ -30,7 +30,7 @@ En una sala de estas dimensiones, el público está mucho más cerca del escenar
 
 Kantine se encuentra en la Neusser Landstraße, al norte del centro y alejada tanto del casco antiguo (Altstadt) como de la catedral. Por esta sala pasan con regularidad bandas en gira y sesiones de club, de modo que cuenta ya con una programación de conciertos muy activa.
 
-Conviene tener presente que se trata de una sala de conciertos, no de un teatro. Los planos de ubicación y las categorías de entradas para la noche de NTX figuran en la página de venta del concierto, que es la única fuente fiable al respecto.
+Conviene tener presente que se trata de una sala de conciertos, no de un teatro. Los paquetes VIP y los extras para actividades con los fans requieren una entrada general aparte para el concierto de Colonia. Los menores de 6 años no pueden asistir y los de 6 a 13 años deben ir acompañados de un adulto responsable y llevar protección auditiva y su propia entrada. Los asistentes de 14 o 15 años necesitan una autorización por escrito de sus padres y una copia del documento de identidad de uno de ellos.
 
 ## Cómo llegar a la zona norte en enero
 
@@ -46,7 +46,7 @@ A mediados de enero, Colonia suele estar fría, gris y húmeda, y las colas al a
 
 ## Colas, bastones luminosos y las costumbres de los conciertos en Alemania
 
-En los conciertos de K-pop en salas pequeñas, los aficionados más decididos a conseguir las primeras filas suelen ponerse a la cola horas antes de la apertura de puertas, sobre todo con entrada de pie. Normalmente son los propios fans quienes organizan la fila. En Alemania se espera que cada uno respete su sitio, así que colarse provoca comentarios enseguida.
+En los conciertos de K-pop en salas pequeñas, los aficionados más decididos a conseguir las primeras filas suelen ponerse a la cola horas antes de la apertura de puertas, sobre todo con entrada de pie. Normalmente son los propios fans quienes organizan la fila. En Alemania se espera que cada uno respete su sitio, así que colarse provoca comentarios enseguida. Para el acceso VIP solo cuenta el número que figura en el pase VIP oficial.
 
 Algunas costumbres que facilitan la noche:
 

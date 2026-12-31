@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: tokyo-hatsu-basho-january-grand-sumo-tournament
-srcHash: '04c6bfc85175'
+srcHash: 'bad813292d49'
 title: 'Hatsu Basho (Gran Torneo de Sumo de Enero): fechas, entradas y sede (Tokio)'
-description: El Hatsu Basho (Gran Torneo de Sumo de Enero) es del 10 al 24 de enero de 2027 en el Ryogoku Kokugikan de Tokio. Las entradas de los 15 días están agotadas.
-quickAnswer: El Hatsu Basho, el Gran Torneo de Sumo de Enero, es del 10 al 24 de enero de 2027 en el Ryogoku Kokugikan de Tokio. Las entradas de los 15 días están agotadas y no se venden entradas en el mismo día. Las puertas abren a las 8:45 casi todos los días, los combates principales empiezan hacia las 14:00 y el último termina hacia las 18:00. La estación de Ryogoku, de la línea JR Sobu, queda justo al lado del pabellón.
+description: El Hatsu Basho (Gran Torneo de Sumo de Enero) es del 10 al 24 de enero de 2027 en el Ryogoku Kokugikan de Tokio. El torneo dura 15 días.
+quickAnswer: El Hatsu Basho, el Gran Torneo de Sumo de Enero, es del 10 al 24 de enero de 2027 en el Ryogoku Kokugikan de Tokio. Si todas las localidades se reservan con antelación, no se venden entradas el mismo día. Las puertas abren a las 8:45 casi todos los días, los combates principales empiezan hacia las 14:00 y el último termina hacia las 18:00. La estación de Ryogoku, de la línea JR Sobu, queda justo al lado del pabellón.
 faq:
   - q: ¿Cuándo es el Hatsu Basho de 2027?
     a: Son 15 días de competición, del domingo 10 al domingo 24 de enero de 2027. Es el primero de los seis Grandes Torneos de Sumo que se disputan cada año en Japón.
   - q: ¿Dónde se disputa el torneo de sumo de enero y cómo se llega?
     a: La sede es el Ryogoku Kokugikan, en el barrio tokiota de Ryogoku. Desde la salida oeste de la estación de Ryogoku, en la línea JR Sobu, el pabellón está a un corto paseo. La estación de Ryogoku de la línea Toei Oedo también queda a pocos minutos a pie.
   - q: ¿Quién vende las entradas del Hatsu Basho?
-    a: 'Las vende la Asociación Japonesa de Sumo, organizadora del torneo, en su web oficial de venta de entradas. Las de los 15 días de enero de 2027 están agotadas y en la taquilla no se vende nada en el mismo día. Hay tres tipos de localidad: junto al ring (tamari-seki), palcos en el suelo para cuatro personas (masu-seki) y sillas en la grada superior (isu-seki).'
+    a: 'Las vende la Asociación Japonesa de Sumo, organizadora del torneo, en su web oficial de venta de entradas. Si todas las localidades se reservan con antelación, la taquilla no vende entradas el mismo día. Las entradas compradas a través del servicio en inglés Ticket Oosumo solo se pueden imprimir en un Seven-Eleven de Japón. Hay tres tipos de localidad: junto al ring (tamari-seki), palcos en el suelo para cuatro personas (masu-seki) y sillas en la grada superior (isu-seki).'
   - q: ¿Cuánto tiempo conviene quedarse ese día?
     a: Las puertas abren a las 8:45; el 22 y el 23 de enero, a las 10:30, y el 24, a las 10:00. Los combates terminan hacia las 18:00. Muchos visitantes entran después de comer y se quedan hasta ver la ceremonia de entrada al ring de la máxima división y sus combates, que llenan el final de la tarde.
   - q: ¿Se puede comer en el asiento?
@@ -22,7 +22,7 @@ faq:
 
 El tejado parece flotar sobre el ring. Dentro del Ryogoku Kokugikan, sobre el dohyo (la plataforma elevada de arcilla compactada), cuelga de unos cables un tejado de estilo sintoísta. De sus cuatro esquinas penden otras tantas borlas de colores, una por cada estación del año. Todo lo demás en el pabellón, desde los palcos cuadrados con cojines hasta la empinada grada superior de sillas, mira hacia abajo, hacia ese pequeño círculo.
 
-El año del sumo arranca con el Hatsu Basho, el primero de los seis Grandes Torneos de Sumo que se disputan cada año en Japón. Las fechas de la edición de 2027 son del domingo 10 al domingo 24 de enero: 15 días, todos ellos con el programa completo. Cada luchador, desde los rangos más bajos hasta el yokozuna, combate una vez al día en las divisiones superiores; en las inferiores, por lo general, lo hace en días alternos.
+El año del sumo arranca con el Hatsu Basho, el primero de los seis Grandes Torneos de Sumo que se disputan cada año en Japón. Las fechas de la edición de 2027 son del domingo 10 al domingo 24 de enero: 15 días, todos ellos con el programa completo. Los luchadores de las divisiones superiores suelen combatir una vez al día, mientras que los de las inferiores lo hacen en días alternos.
 
 ## Del tambor matinal al último combate
 
@@ -42,11 +42,11 @@ El combate en sí suele durar apenas unos segundos. Casi todo el tiempo se va en
 
 Hay tres tipos de localidad, y la elección marca toda la jornada. El torneo lo organiza la Asociación Japonesa de Sumo (Nihon Sumo Kyokai), que vende las entradas en su web oficial de venta de entradas. Allí se publican también las fechas del torneo y los planos de las localidades. Los niños necesitan entrada propia a partir de los cuatro años.
 
-- **Tamari-seki (junto al ring):** cojines en el suelo pegados al dohyo. La vista es cercanísima y existe una posibilidad muy real de que un luchador acabe cayéndole encima. Aquí no se permite comer, beber ni hacer fotos.
+- **Tamari-seki (junto al ring):** cojines en el suelo pegados al dohyo. La vista es cercanísima y existe una posibilidad muy real de que un luchador acabe cayéndole encima. Para sentarse aquí hay que tener al menos 16 años. No se permite comer, beber ni hacer fotos.
 - **Masu-seki (palcos):** recintos cuadrados en el suelo con cojines, que se venden enteros, normalmente para cuatro personas. Para quien tenga las piernas largas resultan estrechos, pero es donde más se come, se bebe y se conversa.
 - **Isu-seki (sillas):** gradas escalonadas en el nivel superior. Las últimas filas quedan lejos del ring, pero ofrecen una vista completa del tejado suspendido.
 
-**Las entradas de enero de 2027 están agotadas para los 15 días** y, cuando eso ocurre, la taquilla no vende ninguna en el mismo día. Las webs de reventa son una lotería. Se permite ceder una entrada a familiares o amigos sin ganar dinero, pero la reventa sin permiso de la asociación está prohibida, y a quien comercia con entradas se le puede negar el acceso.
+Si todas las localidades se reservan con antelación, la taquilla no vende entradas el mismo día. Las webs de reventa son una lotería. Se permite ceder una entrada a familiares o amigos sin ganar dinero, pero la reventa sin permiso de la asociación está prohibida, y a quien comercia con entradas se le puede negar el acceso.
 
 El calendario de 2027 tiene otros cinco torneos. El siguiente es en Osaka, del 14 al 28 de marzo, con venta desde el 6 de febrero. En el Kokugikan, las próximas fechas son del 9 al 23 de mayo (venta desde el 10 de abril) y del 12 al 26 de septiembre (venta desde el 7 de agosto).
 

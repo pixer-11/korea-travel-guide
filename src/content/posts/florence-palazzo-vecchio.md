@@ -52,34 +52,28 @@ place:
 tags:
   - florence
   - top attraction
-quickAnswer: >-
-  Palazzo Vecchio, on Piazza della Signoria, is Florence's fortified
-  13th-century town hall turned museum, famous for its crenellated tower, the
-  vast Salone dei Cinquecento, and rooms frescoed by Vasari and Ghirlandaio.
-  Budget 1.5–2 hours for the main rooms, longer if you climb the tower or
-  descend to the Roman-era foundations. Arrive right at opening or in the last
-  two hours before closing to avoid the worst of the crowds that build midday.
+quickAnswer: Palazzo Vecchio, on Piazza della Signoria, is Florence's fortified 13th-century town hall turned museum, famous for its crenellated tower, the vast Salone dei Cinquecento, and rooms frescoed by Vasari and Ghirlandaio. Budget 1.5–2 hours for the main rooms, longer if you climb the tower. Arrive right at opening to avoid the worst of the crowds that build midday. Late afternoon also works for the museum, but the tower normally closes at 5pm, two hours before it.
 faq:
   - q: How much time should I budget for Palazzo Vecchio?
-    a: Plan on 1.5–2 hours for the main museum rooms and courtyard. Add 30–45 minutes if you climb the tower, and another 30 minutes for the archaeological excavations beneath the building, since both require separate tickets and entry queues.
+    a: Plan on 1.5–2 hours for the main museum rooms and courtyard. Add 30–45 minutes if you climb the tower, which needs its own ticket. The excavations beneath the building open only for guided tours of up to 15 people, at 12pm and 12:45pm on Saturdays and Sundays.
   - q: Do I need to book tickets in advance?
     a: Yes, it's strongly recommended. Palazzo Vecchio is one of Florence's most visited sights, and online timed-entry booking lets you skip the walk-up line that often forms across Piazza della Signoria, especially in peak season.
   - q: What's the best time of day to visit to avoid crowds?
-    a: Aim for right at opening or within the last two hours before closing. Midday, particularly in high season from April to September, is when tour groups converge on the square and the museum feels busiest.
+    a: Aim for right at opening, or late afternoon if you only want the museum, because the tower normally closes at 5pm. On Thursdays both close at 2pm. Midday, particularly in high season from April to September, is when tour groups converge on the square and the museum feels busiest.
   - q: How do I get to Palazzo Vecchio?
     a: It's in Piazza della Signoria in central Florence, a 12–15 minute walk from Firenze Santa Maria Novella train station, and immediately next to the Uffizi Gallery. The historic center is pedestrianized, so there's no metro or tram stop right at the door.
   - q: Is the tower worth the extra ticket?
-    a: If you're comfortable with narrow stairs and tight spaces, yes. It offers one of the best close-up views of Brunelleschi's Duomo dome. It's a separate, limited-capacity ticket, so book it alongside your main entry if you want to guarantee a slot.
+    a: If you're comfortable with narrow stairs and tight spaces, yes. It offers one of the best close-up views of Brunelleschi's Duomo dome. It's a separate, limited-capacity ticket, so book it alongside your main entry. The tower closes when it rains, children under six aren't allowed up, and anyone under 18 needs an adult with them.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-03'
+updatedDate: '2026-12-31'
 ---
 
 You see it before you reach the square: a rough-hewn stone tower punching 94 meters into the Florentine sky, off-center and asymmetrical in a way that no modern architect would allow. That crookedness is the point. Palazzo Vecchio wasn't built to be pretty. It was built to survive, a fortress for a government that genuinely feared being overthrown. Notice the machicolations along the top, the small windows, the sheer defensive bulk of it, and the whole building starts to read less like a museum and more like a bunker with frescoes inside.
 
 ## Why go
 
-This is still Florence's city hall. The mayor's office is in here, alongside some of the most important interiors of the Renaissance. The Salone dei Cinquecento alone justifies the ticket: a room the length of a football pitch, built in 1494 for a 500-member republican council, later reworked by Giorgio Vasari with wall-sized battle frescoes and a coffered ceiling stacked with gilded panels glorifying the Medici.
+This is still Florence's city hall. The mayor's office is in here, alongside some of the most important interiors of the Renaissance. The Salone dei Cinquecento alone justifies the ticket: a room 54 metres long, built in the 1490s for a 500-member republican council, later reworked by Giorgio Vasari with wall-sized battle frescoes and a coffered ceiling stacked with gilded panels glorifying the Medici.
 
 Michelangelo's Genius of Victory statue stands at one end. Somewhere under Vasari's paint, art historians have spent decades hunting for a lost Leonardo da Vinci mural, the Battle of Anghiari, nobody's found it yet, but the hunt itself tells you how much history is layered into these walls.
 
@@ -87,7 +81,7 @@ Michelangelo's Genius of Victory statue stands at one end. Somewhere under Vasar
 
 Beyond the Salone, climb to the apartments of Eleonora of Toledo, Cosimo I de' Medici's wife, where her private chapel is frescoed floor to ceiling by Bronzino in jewel-toned blues and reds that have barely faded in 470 years. The Sala dei Gigli (Room of the Lilies) is stamped with the fleur-de-lis of the French-allied Florentine Republic and holds Donatello's bronze Judith and Holofernes.
 
-Push further and you can descend into the Roman and Etruscan foundations beneath the building, excavated remains of the original Roman theater of Florentia, accessible on a separate ticket. If you're not fazed by tight stairwells, the climb up the Torre d'Arnolfo rewards you with the single best rooftop view of the Duomo's dome and the terracotta roofscape of the historic center; it requires its own timed ticket and isn't for anyone with claustrophobia or mobility issues, since the passages narrow considerably near the top.
+Beneath the building lie the excavated remains of the Roman theater of Florentia. They open only for guided tours of up to 15 people, at 12pm and 12:45pm on Saturdays and Sundays. If you're not fazed by tight stairwells, the climb up the Torre d'Arnolfo rewards you with the single best rooftop view of the Duomo's dome and the terracotta roofscape of the historic center; it requires its own timed ticket and isn't for anyone with claustrophobia or mobility issues, since the passages narrow considerably near the top. The tower closes when it rains, and children under six aren't allowed up.
 
 ## Getting there
 
@@ -97,11 +91,11 @@ You'll recognize it by the copy of Michelangelo's David standing guard at the pa
 
 ## When to go
 
-With a 4.7 rating from nearly 26,000 reviews, this is one of the most visited sights in Florence, and Piazza della Signoria functions as a natural bottleneck for tour groups moving between the Uffizi and the Duomo. Expect the museum and the square outside to feel genuinely packed at midday in high season (April to September). The tower ticket, sold separately and in limited slots per hour, sells out on busy afternoons.
+This is one of the most visited sights in Florence, and Piazza della Signoria functions as a natural bottleneck for tour groups moving between the Uffizi and the Duomo. Expect the museum and the square outside to feel genuinely packed at midday in high season (April to September). The tower ticket, sold separately and in limited slots per hour, sells out on busy afternoons.
 
 ## How to visit like a local
 
-Book tickets online in advance rather than queuing at the door, the museum sells timed-entry slots, and walk-up lines snake across the piazza for much of the day. Go right at opening or during the last two hours before closing, when tour groups have thinned and the light through the Salone's high windows is at its best. Tickets, audio guides, and the excavation/tower add-ons are best purchased together online since combining them at the counter can mean a second wait.
+Book tickets online in advance rather than queuing at the door, the museum sells timed-entry slots, and walk-up lines snake across the piazza for much of the day. Go right at opening or late in the afternoon, when tour groups have thinned and the light through the Salone's high windows is at its best. The tower normally closes at 5pm, two hours before the museum, and on Thursdays both close at 2pm. Museum and tower tickets are best bought together online, since combining them at the counter can mean a second wait.
 
 Italians visiting rarely dress up for this, comfortable shoes matter more than anything, since the stone stairs to the tower and the excavations are uneven and there's no elevator to either. Don't skip the courtyard just past the entrance: it's often overlooked by visitors rushing to the Salone, but its columns, decorated by Vasari for a Medici wedding in 1565, are free to see even without lingering, and it's where most people take their first real photo inside.
 

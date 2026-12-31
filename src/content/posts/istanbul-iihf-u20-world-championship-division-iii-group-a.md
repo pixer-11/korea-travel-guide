@@ -27,20 +27,22 @@ gallery: []
 tags:
   - istanbul
   - event
-quickAnswer: The IIHF U20 World Championship Division III Group A dates in Istanbul are January 15-21, 2027, with the International Ice Hockey Federation (IIHF) as organiser. The IIHF lists the schedule, venue, results and ticketing information for its championships on iihf.com. The event is a week of junior national-team hockey in a city where the sport is still small, and crowds at this level are usually modest.
+quickAnswer: The IIHF U20 World Championship Division III Group A dates in Istanbul are January 15-21, 2027, with the International Ice Hockey Federation (IIHF) as organiser. All games are at Zeytinburnu Ice Rink on the European side of the city, and the gold medal game is at 8pm on January 21. The event is a week of junior national-team hockey in a city where the sport is still small, and crowds at this level are usually modest.
 faq:
   - q: When is the IIHF U20 World Championship Division III Group A in Istanbul?
-    a: The dates are January 15-21, 2027. The IIHF lists the day-by-day game schedule on iihf.com.
+    a: The dates are January 15-21, 2027. There are games on January 15, 16, 18, 20 and 21, at 1pm, 4:30pm and 8pm each day. January 17 and 19 are rest days.
   - q: Where are the venue and ticket details published?
-    a: The International Ice Hockey Federation (IIHF) is the organiser. It lists the venue, schedule and ticketing information for its championships on iihf.com.
+    a: The venue is Zeytinburnu Ice Rink, on Istanbul's European side. The organiser is the International Ice Hockey Federation (IIHF), which carries the schedule and results on iihf.com.
   - q: Which airport is better for the tournament?
-    a: Istanbul Airport (IST) serves the European side and Sabiha Gökçen (SAW) serves the Asian side. Choose the one on the same side of the Bosphorus as the rink, because crossing the city in traffic can take more than an hour.
+    a: Istanbul Airport (IST) serves the European side and Sabiha Gökçen (SAW) serves the Asian side. The rink is on the European side, so Istanbul Airport is the easier choice. Crossing the Bosphorus from Sabiha Gökçen in traffic can take more than an hour.
   - q: What is the weather like in Istanbul in January?
     a: It is cold, damp and often windy, with occasional snow. Fans usually bring a waterproof outer layer and keep a warm layer on inside the rink.
   - q: What can I do between games?
     a: On rest days, fans usually visit Sultanahmet (Hagia Sophia, the Blue Mosque, the Basilica Cistern), the covered Grand Bazaar, or take a ferry to Kadıköy. All of these are reachable with an Istanbulkart transit card.
 aiGenerated: true
 draft: false
+eventVenue: Zeytinburnu Ice Rink
+updatedDate: '2026-12-31'
 ---
 
 ## Junior hockey on the Bosphorus
@@ -53,11 +55,11 @@ These players are the future senior squads of smaller hockey nations. Games foll
 
 The dates are January 15-21, 2027, and the host city is Istanbul. The organiser is the International Ice Hockey Federation (IIHF). It publishes game times, the full schedule and live scores for each of its championships on iihf.com.
 
-Lower-division IIHF tournaments are usually a round-robin, with each team playing every other team once. That means games on most days of the week, often two or three in a single day. Rest days fall between them. The final day usually decides the medals and promotion. Because the table counts every point, a mid-week game between two lower-ranked teams can change the outcome as much as the closing game.
+Six teams take part: Belgium, Bulgaria, Iceland, Kyrgyzstan, Thailand and Türkiye. The preliminary round is on January 15, 16 and 18, with games at 1pm, 4:30pm and 8pm. January 17 and 19 are rest days. The semifinals are at 4:30pm and 8pm on January 20. On January 21 the bronze medal game is at 4:30pm and the gold medal game at 8pm. A relegation game opens both of those last two days at 1pm.
 
 ## Tickets and the venue
 
-The IIHF's tournament page on iihf.com lists the venue and the ticketing arrangements for this championship. Istanbul has only a few ice rinks, and they are small. Expect a compact arena where you can sit close to the glass, not a large stadium bowl.
+All games are at Zeytinburnu Ice Rink, on the European side. Istanbul has only a few ice rinks, and they are small. Expect a compact arena where you can sit close to the glass, not a large stadium bowl.
 
 Division III crowds are usually small. Most fans in the stands are:
 
@@ -69,7 +71,7 @@ That keeps the atmosphere close and informal. You can usually hear the coaches o
 
 ## Getting around Istanbul in mid-January
 
-Most international visitors fly into Istanbul Airport (IST) on the European side. A smaller number land at Sabiha Gökçen (SAW) on the Asian side. Before deciding which airport suits you, look at where the rink is: crossing the city between continents in traffic can take well over an hour.
+Most international visitors fly into Istanbul Airport (IST) on the European side. A smaller number land at Sabiha Gökçen (SAW) on the Asian side. Zeytinburnu is on the European side, so Istanbul Airport avoids the crossing between continents, which can take well over an hour in traffic.
 
 Visitors usually buy an Istanbulkart, the city's reloadable transit card. It works on the metro, trams, Marmaray rail, buses and the public ferries. The ferries are the most pleasant way to cross the Bosphorus, and on a grey winter day they are warm inside.
 

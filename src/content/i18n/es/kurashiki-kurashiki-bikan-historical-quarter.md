@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kurashiki-kurashiki-bikan-historical-quarter
-srcHash: '4167b850693c'
+srcHash: '32e316d69623'
 title: 'Barrio histórico de Bikan, en Kurashiki: guía de viaje'
 description: A unos 15 minutos a pie al sur de la estación JR de Kurashiki, en la prefectura de Okayama, el barrio histórico de Bikan conserva el antiguo distrito comercial que se extiende junto a su canal. Con 4.4★ (27,962 reseñas), aquí encontrará qué opinan los visitantes, los horarios y consejos prácticos.
 quickAnswer: El barrio histórico de Bikan es el antiguo distrito comercial de Kurashiki, en la prefectura de Okayama, y se extiende a orillas de un canal a unos 15 minutos a pie al sur de la estación JR de Kurashiki. Sus calles pueden recorrerse a cualquier hora del día o de la noche. Durante el fin de semana conviene evitar la franja de 10am–7pm, que es cuando más gente hay. Si llega entre las 7am y las 10am, o bien después de las 7pm, podrá contemplar los sauces y los almacenes de paredes blancas sin aglomeraciones.
@@ -22,7 +22,7 @@ faq:
 
 Entre dos orillas de piedra bordeadas de sauces llorones discurre un estrecho canal. Tras los árboles se alinean almacenes cuyos muros de yeso blanco se asientan sobre una retícula de tejas negras. Se trata del río Kurashiki, y las pocas manzanas que lo rodean forman el barrio histórico de Bikan. Durante el período Edo, esta localidad estaba bajo control directo del shogunato: aquí se reunían el arroz y otras mercancías antes de enviarlos por vía fluvial.
 
-Hoy los antiguos almacenes acogen tiendas, cafeterías y galerías, y varios puentes de piedra cruzan el agua en arco. Al ser uno de los lugares con más reseñas de toda la prefectura de Okayama, no cuente con tenerlo para usted solo. Lo que sí está en su mano es elegir bien la hora.
+Hoy los antiguos almacenes acogen tiendas, cafeterías y galerías, y varios puentes de piedra cruzan el agua en arco. Es un lugar muy popular, así que no cuente con tenerlo para usted solo. Lo que sí está en su mano es elegir bien la hora.
 
 ## De la estación de Okayama al canal
 
@@ -67,14 +67,14 @@ Tiendas y cafeterías fijan sus propios horarios, mucho más cortos que el de un
 
 ## Cómo esquivar las multitudes del fin de semana junto al río Kurashiki
 
-El momento de la visita importa sobre todo en fin de semana, y los datos de afluencia no dejan lugar a dudas: sábados y domingos la máxima concurrencia se da de 10am a 7pm. Es entonces cuando llegan los grupos organizados y la gente se agolpa en los puentes para hacerse fotos.
+El momento de la visita importa sobre todo en fin de semana. Los sábados y domingos la máxima concurrencia se da de 10am a 7pm. Es entonces cuando llegan los grupos organizados y la gente se agolpa en los puentes para hacerse fotos.
 
-Según la previsión, las franjas más tranquilas son de 7am a 8am y de 10pm a 11pm, tanto entre semana como en fin de semana. Dentro de ese margen, los momentos de mayor calma son antes de las 10am y después de las 7pm. Si pasa la noche en el barrio, podrá recorrer el canal a las 7am, cuando las persianas aún siguen bajadas.
+Según la previsión, las franjas más tranquilas son de 7am a 8am y de 10pm a 11pm, tanto entre semana como en fin de semana. Los fines de semana, procure llegar antes de las 10am o después de las 7pm para evitar las horas de mayor afluencia. Si pasa la noche en el barrio, podrá recorrer el canal a las 7am, cuando las persianas aún siguen bajadas.
 
 Algunas costumbres le facilitarán la visita:
 
 - **Barcas**: un barquero las impulsa con una pértiga por el río Kurashiki. Los billetes se venden en la taquilla próxima al Kurashiki-kan y, los días de mucha afluencia, las salidas se completan. Compre el suyo antes de empezar a explorar.
-- **Comida**: aquí está mal visto comer mientras se camina. Termínese el helado de melocotón junto al puesto donde lo haya comprado.
+- **Comida**: muchas tiendas de la calle Honmachi venden tentempiés para llevar que puede disfrutar mientras pasea.
 - **Pagos**: en muchos establecimientos se aceptan tarjetas y tarjetas IC de transporte, aunque es posible que los pequeños puestos de artesanía prefieran el efectivo.
 - **Vecinos**: algunas de estas casas siguen habitadas. Hable en voz baja a primera y a última hora, y no se meta en los portales para hacer fotos.
 - **Rickshaws**: ceda el paso a estos carritos en los estrechos caminos que bordean el canal.

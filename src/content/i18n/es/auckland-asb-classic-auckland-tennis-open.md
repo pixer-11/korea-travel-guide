@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: auckland-asb-classic-auckland-tennis-open
-srcHash: '9a5dc2bb1884'
+srcHash: 'cb14f256ca55'
 title: 'ASB Classic (Abierto de Tenis de Auckland): fechas, entradas y sede (Auckland)'
 description: 'El ASB Classic 2027 es en el Manuka Doctor Arena, Auckland: mujeres del 4 al 10 de enero y hombres del 11 al 16. Autobuses y trenes gratis con la entrada.'
-quickAnswer: El ASB Classic 2027 (Abierto de Tenis de Auckland) se juega en el Manuka Doctor Arena, en el barrio de Parnell (Auckland). La semana femenina es del 4 al 10 de enero y la masculina, del 11 al 16. Las sesiones diurnas empiezan a las 11:00 y casi todas las nocturnas, a las 17:30. La final masculina está agotada, y solo valen las entradas compradas en Flicket. La entrada incluye el viaje gratuito hasta el recinto en autobuses y trenes de Auckland Transport. Las pistas quedan a unos 10 minutos a pie de la estación de Parnell.
+quickAnswer: El ASB Classic 2027 (Abierto de Tenis de Auckland) se juega en el Manuka Doctor Arena, en el barrio de Parnell (Auckland). La semana femenina es del 4 al 10 de enero y la masculina, del 11 al 16. Las sesiones diurnas empiezan a las 11:00 y casi todas las nocturnas, a las 17:30. Solo valen las entradas compradas en Flicket. La entrada incluye el viaje gratuito hasta el recinto en autobuses y trenes de Auckland Transport. Las pistas quedan a unos 10 minutos a pie de la estación de Parnell.
 faq:
   - q: ¿Cuándo se celebra el ASB Classic 2027?
     a: Las fechas de la edición de 2027 son del 4 al 16 de enero en el Manuka Doctor Arena, en Parnell (Auckland). La semana femenina (WTA) es del 4 al 10 y la masculina (ATP), del 11 al 16. La fase previa es el 2 y el 3 de enero para las mujeres y el 9 y el 10 para los hombres.
@@ -45,7 +45,7 @@ Si llega en ferri desde Devonport o Waiheke a la terminal Downtown, puede camina
 
 **Con la entrada, los autobuses y los trenes son gratis.** La del ASB Classic cubre la ida y la vuelta al recinto en los servicios adheridos de Auckland Transport. Los autobuses InnerLink y OuterLink paran en Parnell cada 10 o 15 minutos, y las líneas 76, 774 y 775, en The Strand, a poca distancia a pie de las pistas.
 
-Durante el torneo hay obras ferroviarias que alteran algunos trenes. Del 4 al 10 de enero rige el horario de día festivo, salvo el 8 y el 9, con horario de sábado y trenes hasta más tarde. Esa semana la línea South City está cortada entre Puhinui y Pukekohe, y la East West, entre Kingsland y Swanson, con autobuses sustitutorios. Del 11 al 16 rige el horario normal, pero algunos tramos cierran por la noche: el 12 y el 13, a partir de las 23:00, y el 14, desde las 21:30 entre Ōtāhuhu y Waitematā. La organización pide a quienes van a las sesiones nocturnas que consulten su último tren o autobús.
+Durante el torneo hay obras ferroviarias que alteran algunos trenes. Del 4 al 10 de enero rige el horario de día festivo, salvo el 8 y el 9, con horario de sábado y trenes hasta más tarde. Esa semana hay cortes en la línea South City entre Puhinui y Pukekohe, en la East West entre Kingsland y Swanson y en la Onehunga West entre Maungawhau y Henderson, con autobuses sustitutorios. Del 11 al 16 de enero rige el horario normal, pero entre Ōtāhuhu y Waitematā no hay trenes a partir de las 23:00 del 12 y el 13 ni a partir de las 21:30 del 14. El 14 de enero tampoco hay trenes entre Pukekohe y Papakura después de las 21:30. La organización pide a quienes van a las sesiones nocturnas que consulten el horario de su último tren o autobús. No hay autobuses ni trenes adicionales a altas horas de la noche con motivo del torneo.
 
 ## Cambios de lado y buenos modales en la grada
 
@@ -64,7 +64,7 @@ Otras costumbres que comparten los habituales:
 
 ## Sol de verano y chaparrones de Auckland
 
-Enero es pleno verano en Nueva Zelanda, y quien viene por primera vez suele subestimar el sol. En Auckland, el índice ultravioleta de mediados de verano figura entre los más altos del mundo, y una tarde en una grada descubierta quema enseguida. Los habituales llevan sombrero, gafas de sol y un protector solar que se reaplican a lo largo de la sesión.
+Enero es pleno verano en Nueva Zelanda, y quien viene por primera vez suele subestimar el sol. En Auckland, el índice ultravioleta de mediados de verano figura entre los más altos del mundo, y en una grada descubierta uno puede quemarse enseguida. Los habituales llevan sombrero, gafas de sol y un protector solar que se reaplican a lo largo de la sesión.
 
 El recinto no tiene techo, y el tiempo en Auckland es variable incluso en verano. Basta un chaparrón para que se interrumpa el juego mientras el personal de pista despliega las lonas y seca las líneas. Estos retrasos forman parte de la historia del torneo y pueden alterar el orden de juego. Por eso los vecinos de la ciudad suelen llevar, junto al protector solar, un chubasquero ligero. El dinero solo se devuelve por lluvia si en la sesión de la entrada se jugó menos de una hora.
 
@@ -82,14 +82,14 @@ Otras visitas fáciles de combinar desde el recinto:
 
 ## Entradas, orden de juego y dónde consultarlo todo
 
-Solo valen las entradas compradas en **Flicket**; con las de otras webs pueden denegarle el acceso. La final masculina se había agotado a finales de noviembre, y en muchas otras sesiones quedaban pocos asientos.
+Solo valen las entradas compradas en **Flicket**; con las de otras webs pueden denegarle el acceso.
 
 - **Sesiones diurnas:** empiezan a las 11:00 en las dos semanas.
 - **Sesiones nocturnas:** empiezan a las 17:30, y los cuartos de final masculinos, a las 18:30.
 - **Sesiones «twilight»:** son las semifinales y la final femeninas, con inicio entre las 15:00 y las 17:00.
 - **Puertas:** abren una hora antes del juego. El orden de juego aparece en la web oficial la noche anterior.
 
-El **pase de recinto** (grounds pass) da acceso a las pistas exteriores (Grandstand Court y Court 2) y a las zonas de comida y pantallas gigantes, pero no a un asiento en la pista central. En los dos últimos días de cada torneo no hay partidos en las pistas exteriores.
+El **pase de recinto** (grounds pass) da acceso a las pistas exteriores (Grandstand Court y Court 2) y a las zonas de comida y pantallas gigantes, pero no a un asiento en la pista central. Las semifinales y la final femeninas coinciden con la fase previa masculina los días 9 y 10 de enero. En los dos últimos días del torneo masculino no hay partidos en las pistas exteriores.
 
 Muchos aficionados organizan su visita en torno a los dos últimos días de cada semana, cuando se disputan las semifinales y las finales. La final femenina cae en domingo, 10 de enero, y la masculina, en sábado, 16 de enero. Son las sesiones que más público atraen en toda la quincena. Los primeros días, en cambio, ofrecen más partidos repartidos en más pistas, algo ideal para quien prefiera la cantidad a la emoción.
 

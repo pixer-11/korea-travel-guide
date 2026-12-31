@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: new-york-onewe-6th-live-concert-o-new-e-volution-vi-us-tour
-srcHash: '71e739a7bf3f'
+srcHash: 'ab89d9ef2098'
 title: 'ONEWE, gira por Estados Unidos de su sexto concierto en directo ''O! NEW E!volution VI'': fecha, entradas y recinto en Nueva York'
 description: La fecha neoyorquina de la gira estadounidense del sexto concierto en directo de ONEWE, 'O! NEW E!volution VI', es el 6 de enero de 2027.
-quickAnswer: La fecha neoyorquina de la gira estadounidense del sexto concierto en directo de ONEWE, 'O! NEW E!volution VI', es el 6 de enero de 2027. Con esa noche arranca un recorrido por 15 ciudades de Estados Unidos, y el recinto de Nueva York y las entradas figuran en los listados de venta de la gira. Para moverse por la ciudad en pleno frío de enero, los fans suelen recurrir al metro, y eligen la ropa por capas pensando en la larga espera a la intemperie.
+quickAnswer: La fecha neoyorquina de la gira estadounidense del sexto concierto en directo de ONEWE, 'O! NEW E!volution VI', es el 6 de enero de 2027. Esa noche es la primera de una gira por 15 ciudades de Estados Unidos. Para moverse por la ciudad en pleno frío de enero, los fans suelen recurrir al metro, y eligen la ropa por capas pensando en la larga espera a la intemperie.
 faq:
   - q: ¿Cuándo es el concierto de ONEWE en Nueva York dentro de la gira O! NEW E!volution VI?
-    a: La fecha de Nueva York es el 6 de enero de 2027. Es el primer concierto de la gira de la banda por 15 ciudades de Estados Unidos.
+    a: La fecha de Nueva York es el 6 de enero de 2027. La apertura de puertas es a las 18:00 y el inicio del concierto, a las 19:00. Se pide a quienes tengan entradas VIP, VVIP o Everything que lleguen a las 16:00 como muy tarde para las actividades incluidas en su paquete. Es el primer concierto de la gira de la banda por 15 ciudades de Estados Unidos.
   - q: ¿Dónde aparecen las entradas y el recinto?
     a: En los listados de venta de la gira figuran el recinto de Nueva York, la distribución de la sala y los precios vigentes. Los anuncios de la gira que publica la propia banda se encuentran en las redes sociales oficiales de ONEWE.
   - q: ¿Cómo es un concierto de ONEWE para quien no conoce a la banda?
@@ -36,9 +36,9 @@ Quien solo conozca a la banda por sus videoclips descubrirá en directo un sonid
 
 ## Entradas, recinto y dónde consultar los detalles
 
-Los listados de venta de la gira indican el recinto de Nueva York junto con los de las otras 14 ciudades. En ellos también aparecen la distribución de asientos o de pista y el horario de apertura de puertas. Las noticias de la gira y los anuncios de cada ciudad los publica la propia banda en las redes sociales oficiales de ONEWE.
+Nueva York es la primera de las 15 ciudades de la gira estadounidense. En los listados de venta de la gira también aparece la distribución de asientos o de pista. La apertura de puertas es a las 18:00. Las noticias de la gira y los anuncios de cada ciudad los publica la propia banda en las redes sociales oficiales de ONEWE.
 
-Sobre los precios, mejor no hacer conjeturas. La página de venta muestra las categorías vigentes y, cuando la gira los ofrece, los paquetes VIP con extras como un choque de manos con los integrantes o una foto de grupo.
+Se pide a quienes tengan entradas VIP, VVIP o Everything que lleguen a las 16:00 como muy tarde, dos horas antes de la apertura de puertas para el público general. Los extras de foto You+ y Skip The Line requieren una entrada aparte para el concierto.
 
 ## La noche del concierto: colas, cánticos y el puesto de productos oficiales
 
@@ -68,4 +68,4 @@ Quienes viajan en avión para el concierto inaugural aterrizan en JFK, LaGuardia
 - **Times Square y el Rockefeller Center**, donde a veces la decoración navideña se mantiene hasta principios de enero.
 - **El East Village y el Lower East Side**, que reúnen los clubes de rock más veteranos de la ciudad y numerosas tiendas de discos.
 
-Los fans que siguen la gira más allá de Nueva York recurren a esos mismos listados de venta para organizar las otras 14 fechas.
+Los fans que siguen la gira más allá de Nueva York tienen otras 14 ciudades entre las que elegir.

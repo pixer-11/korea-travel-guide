@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jakarta-candlelight-musik-k-pop-terbaik-jakarta
-srcHash: '68e78beb7381'
+srcHash: '88c35e02da95'
 title: 'Candlelight: Musik K-Pop Terbaik (Yakarta): fechas, entradas y recinto'
 description: 'Candlelight: Musik K-Pop Terbaik (Jakarta) es un concierto homenaje al K-pop a la luz de las velas en el Soehanna Hall, situado en SCBD, el distrito de negocios de Yakarta. Su fecha es el viernes 15 de enero de 2027.'
 quickAnswer: 'Candlelight: Musik K-Pop Terbaik (Jakarta) es un concierto homenaje al K-pop a la luz de las velas en el Soehanna Hall, situado en SCBD, el distrito de negocios de Yakarta. Su fecha es el viernes 15 de enero de 2027. Candlelight Concerts vende las entradas y publica las zonas de asientos a través de Fever, la plataforma que está detrás de la serie. El concierto dura alrededor de una hora y ofrece grandes éxitos del K-pop en versiones para un pequeño conjunto acústico.'
@@ -9,7 +9,7 @@ faq:
   - q: '¿Cuándo y dónde es Candlelight: Musik K-Pop Terbaik en Yakarta?'
     a: La fecha es el viernes 15 de enero de 2027. El recinto es el Soehanna Hall, dentro de The Energy Building, en SCBD, a un paso de Jalan Jenderal Sudirman.
   - q: ¿Dónde se venden las entradas?
-    a: Fever organiza Candlelight Concerts, y en su aplicación y su sitio web figuran las entradas, las zonas de asientos y los precios vigentes.
+    a: Fever organiza Candlelight Concerts y las entradas se venden exclusivamente a través de su aplicación y su sitio web. No hay venta en el recinto.
   - q: ¿Cómo suele llegar el público al Soehanna Hall?
     a: La mayoría toma la línea Norte-Sur del MRT hasta la estación Istora Mandiri y desde allí sigue a pie o hace un trayecto corto hasta The Energy Building. Otros recurren a Grab o Gojek, una opción que además evita caminar bajo la lluvia, frecuente en enero por ser temporada húmeda.
   - q: ¿Cuánto dura el concierto?
@@ -31,7 +31,7 @@ La fecha de Yakarta es el viernes 15 de enero de 2027. Organiza Candlelight Conc
 - **Fecha:** 15 de enero de 2027 (viernes)
 - **Recinto:** Soehanna Hall, Yakarta
 - **Organizador:** Candlelight Concerts (Fever)
-- **Precios:** indicados por zona de asientos en la página del evento en Fever
+- **Entradas:** a la venta únicamente a través de Fever, sin venta en el recinto
 
 En los conciertos Candlelight los asientos suelen venderse por zonas, y las primeras filas son más caras que las del fondo. Los intérpretes y el repertorio completo de cada velada aparecen en la página del evento en Fever, no en los carteles de la ciudad.
 
@@ -51,7 +51,7 @@ Antes del concierto, los centros comerciales y restaurantes de SCBD quedan muy c
 
 ## Cómo suele transcurrir una hora de Candlelight
 
-El público es aquí más silencioso que en un concierto de fans. Los conciertos Candlelight suelen durar alrededor de una hora, sin descanso. Las puertas se abren poco antes de la hora de inicio que figura en la entrada, y el público suele llegar con margen para encontrar su zona y fotografiar el escenario iluminado por las velas antes de que empiece la música.
+El público es aquí más silencioso que en un concierto de fans. Los conciertos Candlelight suelen durar alrededor de una hora, sin descanso. La apertura de puertas es 30 minutos antes de la hora de inicio que figura en la entrada, y el público suele llegar con margen para encontrar su zona y fotografiar el escenario iluminado por las velas. Una vez iniciado el concierto, no se permite el acceso.
 
 Algunas costumbres se repiten en toda la serie:
 
@@ -63,6 +63,6 @@ Algunas costumbres se repiten en toda la serie:
 
 ## A quién le gustará
 
-Este concierto es ideal para los aficionados al K-pop que quieran escuchar canciones conocidas en una versión completamente distinta. También agradará a quienes prefieran una velada tranquila y sentados antes que el bullicio de un público de pie. No sustituye a un concierto en directo de ídolos del K-pop: ningún miembro de los grupos aparece en el escenario y los arreglos son instrumentales.
+Este concierto es ideal para los aficionados al K-pop que quieran escuchar canciones conocidas en una versión completamente distinta. También es ideal para quienes prefieren pasar una velada tranquila sentados antes que estar de pie entre la multitud. Los menores de 16 años deben ir acompañados de un adulto. No sustituye a un concierto en directo de ídolos del K-pop: ningún miembro de los grupos aparece en el escenario y los arreglos son instrumentales.
 
 Como plan para una cita en pareja en Yakarta o como regalo para un fan, ofrece una velada breve y bien definida en una auténtica sala de conciertos, con la cena en SCBD a un paso. Ahí reside buena parte de su atractivo.

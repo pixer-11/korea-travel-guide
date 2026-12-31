@@ -1,17 +1,17 @@
 ---
 lang: zh
 slug: toronto-evnne-concert
-srcHash: '16ed77d5d0a1'
+srcHash: 'dd5d892f7921'
 title: EVNNE多伦多演唱会：日期、门票与场馆
-description: EVNNE「ONE TAKE」粉丝演唱会巡演多伦多站的演出时间为2027年1月15日（星期五）晚上6:30，地点为位于735 Queen Street East的The Opera House。
-quickAnswer: EVNNE「ONE TAKE」粉丝演唱会巡演多伦多站的演出时间为2027年1月15日（星期五）晚上6:30，地点为位于735 Queen Street East的The Opera House。演出日期和购票链接由Live Nation在livenation.com上公布。乘501路Queen有轨电车在附近下车，步行不远即可到达场馆门口。
+description: EVNNE「ONE TAKE」粉丝演唱会巡演多伦多站的演出时间为2027年1月15日（星期五）晚上7:30，地点为位于735 Queen Street East的The Opera House。
+quickAnswer: EVNNE「ONE TAKE」粉丝演唱会巡演多伦多站的演出时间为2027年1月15日（星期五）晚上7:30，地点为位于735 Queen Street East的The Opera House。演出日期和购票链接由Live Nation在livenation.com上公布。从市中心出发，乘501路Queen有轨电车到Broadview Avenue下车，再向东步行至场馆。
 faq:
   - q: EVNNE多伦多演唱会的时间和地点是什么？
-    a: 这是「ONE TAKE」粉丝演唱会巡演的一站，演出时间为2027年1月15日（星期五）晚上6:30，地点为位于735 Queen Street East的The Opera House。
+    a: 这是「ONE TAKE」粉丝演唱会巡演的一站，日期为2027年1月15日（星期五），入场时间为晚上6:30，开演时间为晚上7:30，地点为位于735 Queen Street East的The Opera House。
   - q: 门票在哪里出售？
     a: 购票链接和巡演日期由Live Nation公布在livenation.com的EVNNE艺人页面上。
   - q: 乘坐公共交通如何前往The Opera House？
-    a: 可以乘坐501路Queen有轨电车，下车后步行不远即到场馆。也可以乘坐地铁Line 2至Broadview站，再换乘504路King有轨电车向南行驶至Queen Street。
+    a: 从市中心出发，乘坐501路Queen有轨电车到Broadview Avenue，由于电车在这里改道，需下车沿Queen Street向东步行。也可以乘坐地铁Line 2至Broadview站，再换乘504路King有轨电车向南行驶至Queen Street。
   - q: The Opera House是坐席还是站席？
     a: 大多数演唱会的一楼主场地为站席，楼座则从高处俯瞰主场地。这座场馆是20世纪初的杂耍剧场改建而来，容量不足一千人。本场演出的票种由Live Nation列出。
   - q: 什么是粉丝演唱会？
@@ -20,7 +20,7 @@ faq:
 
 ## ONE TAKE巡演来到Queen East
 
-多伦多站的演出安排在周五晚上。根据Live Nation官网上的EVNNE艺人页面，「ONE TAKE」粉丝演唱会巡演多伦多站的时间为2027年1月15日（星期五）晚上6:30，地点为The Opera House。巡演日期和购票链接均由Live Nation在livenation.com上公布。
+多伦多站的演出安排在周五晚上。EVNNE「ONE TAKE」粉丝演唱会巡演多伦多站的日期为2027年1月15日（星期五），地点为The Opera House，入场时间为晚上6:30，开演时间为晚上7:30。巡演日期和购票链接均由Live Nation在livenation.com上公布。
 
 EVNNE是Jellyfish Entertainment旗下的男子组合，成员来自Mnet选秀节目《Boys Planet》，于2023年组建出道。与常规巡演相比，粉丝演唱会的形式更加轻松随意。韩流团体通常会在演唱主打歌之余穿插谈话环节和游戏，还有专门围绕台下观众设计的互动环节。
 
@@ -34,7 +34,7 @@ EVNNE是Jellyfish Entertainment旗下的男子组合，成员来自Mnet选秀节
 
 场馆位于Riverside街区，就在唐河（Don River）东边。大多数观众乘坐TTC公共交通前往：
 
-- **501路Queen有轨电车**：沿Queen Street行驶，下车后步行不远即到入口。
+- **501路Queen有轨电车**：Broadview至Coxwell之间的路段绕行Gerrard Street East。从市中心出发，在Broadview下车，沿Queen Street向东步行。预计2027年3月恢复正常运营。
 - **地铁Line 2（Bloor–Danforth线）至Broadview站**：换乘504路King有轨电车，沿Broadview向南行驶至Queen Street，下车后向东步行片刻即到。
 - **地标**：位于Queen与Broadview交叉口的转角处有一栋红砖建筑，那就是Broadview Hotel，从那里向东步行几分钟即可到达场馆。
 - **自驾**：Queen East沿街的路边停车位有限，因此大多数外地粉丝会选择公共交通或网约车。
@@ -43,7 +43,7 @@ Queen East步行范围内餐厅和咖啡馆众多，粉丝们通常会在开场�
 
 ## 一月演出的排队攻略
 
-站席形式的韩流演出往往排起长队。想抢到护栏前位置的粉丝，通常会在开门前几个小时就到Queen Street的人行道上排队。一月中旬的多伦多，夜间气温经常在零度以下。有经验的粉丝会穿上保暖内衣，带好暖宝宝，并轮流替彼此占位。
+站席形式的韩流演出往往排起长队。想抢到护栏前位置的粉丝，通常会在开门前几个小时就到Queen Street的人行道上排队。一月中旬的多伦多，夜间气温经常在零度以下。有经验的粉丝会穿上保暖内衣，带好暖宝宝，并轮流替彼此占位。场馆禁止携带双肩背包入场，允许带入的包袋最大尺寸为30×15×30厘米。
 
 排队时也有一些约定俗成的习惯：
 
@@ -52,4 +52,4 @@ Queen East步行范围内餐厅和咖啡馆众多，粉丝们通常会在开场�
 - **周边**：周边售卖台前通常单独排起一条长队，许多粉丝入场后第一件事就是去买周边。
 - **付款**：在多伦多，几乎所有地方都支持刷卡支付，场馆酒吧也不例外。在加拿大，给调酒师小费是惯例。
 
-散场后，最方便的返回市中心的方式是乘坐Queen Street上的501路有轨电车。网约车上车点则大多集中在Queen Street两侧的小街上。
+散场后，向西步行至Queen与Broadview交叉口，乘501路有轨电车返回市中心。网约车上车点则大多集中在Queen Street两侧的小街上。

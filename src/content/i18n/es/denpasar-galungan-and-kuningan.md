@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: denpasar-galungan-and-kuningan
-srcHash: 'efe67be1f690'
+srcHash: 'c77d9a3479c7'
 title: 'Galungan y Kuningan: fechas, entradas y lugar (Denpasar)'
 description: 'Las fechas de Galungan y Kuningan en Denpasar son del 13 al 23 de enero de 2027: Galungan corresponde al miércoles 13 de enero y Kuningan cierra el ciclo el sábado 23 de enero.'
 quickAnswer: 'Las fechas de Galungan y Kuningan en Denpasar son del 13 al 23 de enero de 2027: Galungan corresponde al miércoles 13 de enero y Kuningan cierra el ciclo el sábado 23 de enero. No hay entradas ni un recinto único. La fiesta transcurre en los complejos familiares y en los templos de toda la ciudad. Entre los lugares donde más suelen presenciarla los visitantes figuran Pura Jagatnatha, junto a la plaza Puputan Badung, y Pura Sakenan, en la isla de Serangan.'
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuál es el mejor lugar de Denpasar para ver la fiesta?
     a: En Galungan, Pura Jagatnatha, situado en la plaza Puputan Badung junto al Museo de Bali, se llena de fieles. En torno a Kuningan, Pura Sakenan, en la isla de Serangan, acoge una gran ceremonia. Durante todo el ciclo, las callejuelas residenciales de Sanur y Renon aparecen flanqueadas de penjor.
   - q: ¿Qué ropa hay que llevar para entrar en un templo durante Galungan?
-    a: Un sarong (kamen) y una faja (selendang) anudada a la cintura, con los hombros cubiertos. Algunos de los templos más grandes los prestan en la entrada, aunque la mayoría de los visitantes lleva los suyos.
+    a: Un sarong (kamen) y una faja (selendang) anudada a la cintura, con los hombros cubiertos. Algunos de los templos más grandes los prestan en la entrada, aunque la mayoría de los visitantes lleva los suyos. De los visitantes extranjeros, solo pueden entrar en los recintos sagrados interior e intermedio los fieles que vistan el atuendo tradicional balinés.
   - q: ¿Abren las tiendas y los restaurantes durante Galungan?
     a: Muchos siguen abiertos, sobre todo en las zonas turísticas, pero algunos warungs familiares, tiendas y oficinas cierran en torno a Galungan y Umanis Galungan. Tanto el día de preparativos como el de las visitas, las carreteras soportan más tráfico de lo habitual.
 ---
@@ -43,12 +43,12 @@ En el sur de Denpasar, **Pura Sakenan**, en la isla de Serangan, acoge una gran 
 
 ## Normas de comportamiento en los templos durante Galungan
 
-Las reglas son sencillas, y los fieles balineses se dan cuenta cuando los visitantes las respetan.
+Las reglas son sencillas, y los fieles balineses se dan cuenta cuando los visitantes las respetan. De los visitantes extranjeros, solo pueden entrar en los recintos sagrados interior e intermedio los fieles que vistan el atuendo tradicional balinés.
 
 - **Vestimenta:** dentro del recinto del templo es obligatorio llevar un sarong (*kamen*) y una faja (*selendang*) anudada a la cintura. Los hombros deben ir cubiertos. En ocasiones, los templos más grandes los prestan en la entrada; la mayoría de los visitantes lleva los suyos.
 - **Desplazamientos:** se evita pasar justo por delante de quien está rezando, y nunca hay que situarse más alto que el sacerdote (*pemangku*).
 - **Ofrendas:** las pequeñas bandejas de *canang sari* que hay en el suelo se rodean; jamás se pisan.
-- **Fotografías:** lo habitual es disparar desde el borde del patio, sin flash, y pedir permiso antes de retratar a alguien de cerca.
+- **Fotografías:** los visitantes toman fotos desde las zonas abiertas al turismo, sin flash, y piden permiso antes de retratar a alguien de cerca.
 
 Por tradición, las mujeres que están menstruando no entran en el recinto de los templos, y se espera que las visitantes también lo respeten.
 

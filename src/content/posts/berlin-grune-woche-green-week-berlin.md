@@ -30,7 +30,7 @@ faq:
   - q: Which station is closest to Grüne Woche?
     a: S-Bahn Messe Süd (S3, S9) is closest to the south entrance at Jafféstraße. Messe Nord/ICC on the Ringbahn (S41/S42, S46) and the U2 stations Kaiserdamm and Theodor-Heuss-Platz serve the north side.
   - q: Where can I find tickets and opening hours?
-    a: The organiser, Messe Berlin, publishes ticket types, current prices and daily opening hours on its official Grüne Woche site. The box offices at the entrances also sell tickets.
+    a: The organiser, Messe Berlin, sells tickets on its Grüne Woche site. The box offices at the entrances also sell tickets but do not accept cash. The fair opens daily from 10am to 6pm, except on Friday, January 22, when it closes at 8pm.
   - q: How long should I spend at Grüne Woche?
     a: Most visitors spend a full day. The grounds are huge, so many people choose three or four halls, such as a few German state halls, the animal hall and an international hall, instead of trying to see everything.
   - q: Is Grüne Woche open to the public or only to the trade?
@@ -39,6 +39,7 @@ aiGenerated: true
 draft: false
 eventOffers:
   url: https://www.gruenewoche.de/en/visit/tickets
+updatedDate: '2026-12-31'
 ---
 
 ## Ten Days of Eating Indoors
@@ -53,7 +54,7 @@ Berliners have a nickname for it: the *Fressmeile*, roughly "the gorging mile". 
 
 The 2027 dates are January 15–24, and the venue for all ten days is Messe Berlin. The grounds are in Westend, in the Charlottenburg-Wilmersdorf district. The steel lattice Funkturm, Berlin's old radio tower from 1926, stands over the site and works as a landmark from almost any car park or platform nearby.
 
-Messe Berlin organises the fair and publishes the dates, opening times, hall plan and ticket links on its official site. Daily opening hours come from that site too. The fair is open to the general public as well as the trade, so the programme covers both business days and a family day out.
+Messe Berlin organises the fair and publishes the dates, opening times, hall plan and ticket links on its official site. The fair runs from 10am to 6pm daily, with a later closing time of 8pm on Friday, January 22. The fair is open to the general public as well as the trade, so the programme covers both business days and a family day out.
 
 ## Reaching the Westend Halls
 
@@ -67,9 +68,9 @@ From Berlin Hauptbahnhof, the quickest route is usually the S-Bahn west via West
 
 ## Tickets Without the Guesswork
 
-Messe Berlin sells tickets through the ticket shop on its Grüne Woche site and publishes the ticket types and current prices there. The box offices at the entrances also sell them. Day tickets are the usual buy. Families and groups usually compare the categories in the ticket shop, since the options change from year to year.
+Messe Berlin sells tickets through the ticket shop on its Grüne Woche site and publishes the ticket types and current prices there. The box offices at the entrances also sell them but do not accept cash. Day tickets are the usual buy. Families and groups usually compare the categories in the ticket shop, since the options change from year to year.
 
-There are no prices here on purpose: the official ticket shop is the only reliable source. Many visitors buy online and walk straight past the box-office queue to the turnstiles with a code on their phone.
+ Many visitors buy online and walk straight past the box-office queue to the turnstiles with a code on their phone.
 
 ## The Fressmeile, Hall by Hall
 

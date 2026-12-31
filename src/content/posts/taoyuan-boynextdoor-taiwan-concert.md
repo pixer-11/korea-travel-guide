@@ -19,7 +19,7 @@ tags:
 quickAnswer: The BOYNEXTDOOR Taiwan Concert takes place on January 8-10, 2027 at the Linkou Arena, the Multipurpose Gymnasium of National Taiwan Sport University (NTSU Arena), in Guishan District, Taoyuan. The nearest rail stop is A7 National Taiwan Sport University Station on the Taoyuan Airport MRT, served by blue commuter trains. Ticket sales and seat maps sit with the tour's promoter and its ticketing platform, which also print the prices.
 faq:
   - q: When and where is the BOYNEXTDOOR Taiwan concert?
-    a: It runs on January 8, 9 and 10, 2027 at the Linkou Arena, the Multipurpose Gymnasium of National Taiwan Sport University (NTSU Arena), in Guishan District, Taoyuan.
+    a: It runs on January 8, 9 and 10, 2027 at the Linkou Arena, the Multipurpose Gymnasium of National Taiwan Sport University (NTSU Arena), in Guishan District, Taoyuan. The shows start at 7pm on Friday, 6pm on Saturday and 5pm on Sunday.
   - q: What is the nearest MRT station to NTSU Arena?
     a: Take a blue commuter train on the Taoyuan Airport MRT to A7 National Taiwan Sport University Station. Express riders change at A8 Chang Gung Memorial Hospital.
   - q: How long does it take from Taipei Main Station?
@@ -40,7 +40,7 @@ heroImage:
     'y': 20
     top: 10
     bottom: 30
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 eventVerifiedOn: '2026-12-30'
 eventOffers:
   url: https://tixcraft.com/activity/detail/27_bnd

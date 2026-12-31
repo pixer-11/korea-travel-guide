@@ -30,12 +30,12 @@ gallery: []
 tags:
   - beijing
   - event
-quickAnswer: Kim Ji-won Fan Meeting 'Beyond the Wonederland' Beijing is dated January 16, 2027, and tickets are sold through UUTIX and WeChat. HighZium Studio organises the Beijing date, which follows her 7-city Asia tour of the same name. The ticketing channels list the venue name, seat map and price tiers.
+quickAnswer: Kim Ji-won Fan Meeting 'Beyond the Wonederland' Beijing is dated January 16, 2027, and tickets are sold through UUTIX and WeChat. HighZium Studio organises the Beijing date, which follows her 7-city Asia tour of the same name. UUTIX and WeChat carry the venue name, seat map and price tiers.
 faq:
   - q: When is Kim Ji-won's 'Beyond the Wonederland' fan meeting in Beijing?
-    a: The Beijing date is January 16, 2027, a Saturday. It follows her 7-city Asia tour under the same title.
+    a: The Beijing fan meeting starts at 5pm local time on Saturday, January 16, 2027. It follows her 7-city Asia tour under the same title.
   - q: Where are tickets sold?
-    a: Tickets are sold through UUTIX and WeChat. Tickets sold anywhere else are not official sales.
+    a: Tickets are sold through UUTIX and WeChat. On WeChat, the ticket service is 秀场GO.
   - q: Who organises the Beijing fan meeting?
     a: HighZium Studio is the organiser of the Beijing date.
   - q: Can foreign fans buy tickets and get in?
@@ -44,6 +44,7 @@ faq:
     a: It is cold and dry, and nights regularly drop below freezing. Attendees usually wear heavy coats in the entry queue.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## Queen of Tears' lead in Beijing
@@ -56,12 +57,12 @@ Many people in the seats know her as Hong Hae-in, the department-store heiress s
 
 These are the details that matter.
 
-- **Date:** January 16, 2027 (Saturday)
+- **Date:** Saturday, January 16, 2027, at 5pm Beijing time
 - **City:** Beijing, China
 - **Organiser:** HighZium Studio
 - **Ticket channels:** UUTIX and WeChat
 
-The ticket channels hold the venue, seating plan, start time and price tiers. Tickets sold anywhere outside UUTIX and WeChat are not official sales.
+UUTIX and WeChat hold the venue, seating plan and price tiers. On WeChat, the ticket service is 秀场GO.
 
 ## What happens in the room
 

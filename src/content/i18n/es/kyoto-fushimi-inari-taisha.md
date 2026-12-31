@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: kyoto-fushimi-inari-taisha
-srcHash: 'e72c8fb8963c'
+srcHash: 'ca6304c3dcc5'
 title: 'Fushimi Inari Taisha: Guía de viaje de Kioto'
-description: El Fushimi Inari Taisha es el emblemático santuario de Kioto con sus torii bermellón, fundado en el año 711 d.C. a los pies del monte Inari, en el barrio de Fushimi.
-quickAnswer: 'El Fushimi Inari Taisha es el emblemático santuario de Kioto con sus torii bermellón, fundado en el año 711 d.C. a los pies del monte Inari, en el barrio de Fushimi. Es gratuito, está abierto las 24 horas y lo mejor es visitarlo al amanecer o al atardecer para evitar las multitudes; calcula entre 1,5 y 3 horas según lo lejos que quieras llegar en la ruta de montaña. Toma un tren local de la línea JR Nara hasta la estación de Inari (dos paradas, unos 5 minutos, desde la estación de Kioto): la entrada del santuario está justo enfrente, cruzando la calle.'
+description: El Fushimi Inari Taisha es el emblemático santuario de Kioto con sus torii bermellón, fundado en el año 711 d.C. en el monte Inari, en el barrio de Fushimi.
+quickAnswer: 'El Fushimi Inari Taisha es el emblemático santuario de Kioto con sus torii bermellón, fundado en el año 711 d.C. en el monte Inari, en el barrio de Fushimi. Es gratuito, está abierto las 24 horas y lo mejor es visitarlo al amanecer o al atardecer para evitar las multitudes; calcula entre 1,5 y 3 horas según lo lejos que quieras llegar en la ruta de montaña. Toma un tren local de la línea JR Nara hasta la estación de Inari (dos paradas, unos 5 minutos, desde la estación de Kioto): la entrada del santuario está justo enfrente, cruzando la calle.'
 faq:
   - q: ¿Cómo llego al Fushimi Inari Taisha desde la estación de Kioto?
     a: Toma un tren local de la línea JR Nara hasta la estación de Inari, dos paradas (unos 5 minutos); la puerta principal del santuario está justo enfrente, cruzando la calle. Como alternativa, la estación Fushimi-Inari de la línea Keihan Main queda a 5 minutos a pie.
@@ -20,9 +20,9 @@ faq:
 
 ## Por qué ir
 
-El Fushimi Inari Taisha es el santuario principal dedicado a Inari, la deidad sintoísta del arroz, el sake y la prosperidad, y se alza a los pies del monte Inari desde el año 711 d.C., lo que lo convierte en uno de los emplazamientos de culto activos más antiguos de Japón. Lo que atrae a más de 89.000 reseñas y a millones de visitantes al año no es solo su antigüedad, sino el Senbon Torii, un corredor formado por miles de puertas bermellón que asciende por la ladera de la montaña en una sucesión estrecha y muy fotogénica.
+El Fushimi Inari Taisha es el santuario principal dedicado a Inari, la deidad sintoísta del arroz, el sake y la prosperidad. Según la tradición, sus orígenes se remontan al año 711 d.C., cuando se consagraron tres deidades en las tres cumbres del monte Inari. Cada año, millones de visitantes acuden a ver el Senbon Torii, un corredor de miles de puertas bermellón que se suceden muy juntas ladera arriba.
 
-Cada puerta fue donada por una persona o negocio con la esperanza de obtener buena fortuna, y esta práctica continúa hoy en día: verás los nombres de los donantes y las fechas pintados en tinta negra en la parte trasera de casi todos los postes. Con una calificación de 4,6 sobre casi 90.000 reseñas, se mantiene constantemente entre las atracciones individuales más visitadas de Kioto.
+Cada puerta fue donada por una persona o negocio con la esperanza de obtener buena fortuna, y esta práctica continúa hoy en día: verás los nombres de los donantes y las fechas pintados en tinta negra en la parte trasera de casi todos los postes.
 
 ## Cómo llegar
 
@@ -32,7 +32,7 @@ Como alternativa, la estación Fushimi-Inari de la línea Keihan Main queda a 5 
 
 ## Qué ver y hacer
 
-Comienza en el gran torii exterior y en la puerta Romon (1589), luego pasa por el salón principal antes de llegar al gran atractivo: el Senbon Torii, dos túneles paralelos de puertas que se separan y se vuelven a unir cerca de Okusha Okumiya. La mayoría de los visitantes de un día se detienen aquí, toman fotos y regresan, un recorrido de ida y vuelta de aproximadamente 45 minutos a una hora.
+Comienza en el gran torii exterior y en la puerta Romon, de 1589, y pasa por el salón principal antes de llegar al Senbon Torii, dos túneles paralelos de puertas que se separan y vuelven a unirse cerca del pabellón de oración Okusha Hohaisho, también llamado Okuno-in. La mayoría de los visitantes de un día se detienen aquí, toman fotos y regresan, un recorrido de ida y vuelta de aproximadamente 45 minutos a una hora.
 
 Pero el secreto mejor guardado del santuario es que el propio monte Inari es un circuito de senderismo de 4 kilómetros salpicado de santuarios secundarios más pequeños, estatuas de zorros (los kitsune son los mensajeros de Inari, y verás zorros de piedra con llaves, joyas y pergaminos en la boca por todo el complejo) y túneles de puertas cada vez más silenciosos y llenos de atmósfera a medida que subes.
 
@@ -42,10 +42,10 @@ A lo largo del sendero y cerca de la entrada, pequeños puestos venden inari-zus
 
 ## Cuándo ir
 
-El santuario está al aire libre, sin vigilancia y abierto las 24 horas, algo inusual para un gran atractivo de Kioto y que vale la pena aprovechar. Temprano por la mañana (antes de las 8 a.m.) o después del atardecer hay muchas menos multitudes en el Senbon Torii, además de mejor luz para las fotos: las puertas brillan bajo la luz de los faroles por la noche, aunque los senderos de la parte alta de la montaña están poco iluminados, así que lleva la linterna del teléfono si subes después del anochecer.
+El santuario está al aire libre, sin vigilancia y abierto las 24 horas, algo inusual para un gran atractivo de Kioto y que vale la pena aprovechar. Visita el Senbon Torii antes de las 8 a.m. o después de la puesta de sol para encontrar menos gente y mejor luz para las fotos. Por la noche, las puertas brillan a la luz de los faroles, pero los senderos de la parte alta de la montaña están poco iluminados, así que lleva un teléfono con linterna si subes después del anochecer.
 
 Al mediodía, sobre todo los fines de semana y durante las temporadas de follaje de primavera y otoño, los túneles de puertas de la parte baja pueden llenarse realmente hombro con hombro. Las mañanas lluviosas entre semana son, de forma algo contraintuitiva, uno de los mejores momentos para una visita sin aglomeraciones.
 
 ## Cerca de allí y consejos
 
-La entrada es gratuita y no hay taquilla, lo que también significa que no hay un horario de cierre fijo que tener en cuenta. Lleva calzado adecuado si piensas caminar más allá de Yotsutsuji, ya que los escalones de piedra se vuelven irregulares y pueden resbalar después de la lluvia. Fushimi también es conocido por sus fábricas de sake: el distrito de sake de Fushimi, cerca de la estación de Chushojima, a un corto trayecto en tren hacia el sur, es una buena forma de complementar la visita si dispones de tiempo extra en la zona.
+La entrada es gratuita y no hay taquilla, lo que también significa que no hay un horario de cierre fijo que tener en cuenta. Lleva calzado adecuado si piensas caminar más allá de Yotsutsuji, ya que los escalones de piedra se vuelven irregulares y pueden resbalar después de la lluvia. Fushimi también es conocido por sus fábricas de sake. Si te sobra tiempo, el distrito del sake, cerca de la estación de Chushojima, a un corto trayecto en tren hacia el sur, es una buena parada para la tarde.

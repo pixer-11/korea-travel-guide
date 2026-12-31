@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mumbai-gateway-of-india-mumbai
-srcHash: 'e76e0afd5ae2'
+srcHash: 'b59869f6ffd9'
 title: 'Puerta de la India: guía de viaje de Bombay (4.6★)'
 description: 'Frente al hotel Taj Mahal Palace, en el paseo marítimo de Apollo Bandar, se alza la Puerta de la India (Gateway of India), en el barrio de Colaba, al sur de Bombay. 4.6★ (388,817 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Frente al hotel Taj Mahal Palace, en el paseo marítimo de Apollo Bandar, se alza la Puerta de la India (Gateway of India), en el barrio de Colaba, al sur de Bombay. Es uno de los monumentos más visitados del país. Conviene llegar a primera hora o viajar en los meses frescos, de octubre a febrero. Para ver el arco bastan entre 45 minutos y una hora. Si piensa tomar el ferri a las cuevas de Elefanta desde los embarcaderos contiguos, reserve media jornada.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuál es la mejor época para ir?
     a: Entre octubre y febrero el clima es más agradable. Quien llega a primera hora suele adelantarse a los grupos organizados. El ambiente más animado se vive al atardecer, sobre todo los fines de semana, cuando el sol bajo caldea el tono de la piedra amarilla.
   - q: ¿Se puede tomar aquí el ferri a las cuevas de Elefanta?
-    a: Sí. Los ferris a Elefanta zarpan de los embarcaderos situados junto a la Puerta. Compre el billete en las taquillas oficiales y confirme la hora del último barco de regreso. Entre junio y septiembre, con el mar agitado por el monzón, lo normal es que el servicio se suspenda.
+    a: Sí. Los ferris a Elefanta zarpan de los embarcaderos situados junto a la Puerta. Las cuevas cierran los lunes. Compre el billete en las taquillas oficiales y confirme la hora del último barco de regreso. Entre junio y septiembre, con el mar agitado por el monzón, lo normal es que el servicio se suspenda.
   - q: ¿Qué hay en los alrededores?
     a: Justo enfrente se encuentra el hotel Taj Mahal Palace. A pocos pasos quedan el mercado de Colaba Causeway y el Leopold Cafe. Algo más al norte están el museo Chhatrapati Shivaji Maharaj Vastu Sangrahalaya y el barrio artístico de Kala Ghoda.
 ---
@@ -24,7 +24,7 @@ El arco no se abre hacia la ciudad, sino hacia el puerto, y en eso consistía pr
 
 Conmemora el desembarco del rey Jorge V y la reina María en Apollo Bandar en diciembre de 1911. Lo diseñó el arquitecto George Wittet y se inauguró en 1924. Construido en basalto amarillo, alcanza 26 metros de altura. Su arco central es tan grande que las multitudes que pasan por debajo parecen diminutas.
 
-Basta alzar la vista para reconocer el estilo indosarraceno. Los arcos apuntados de tradición islámica conviven con celosías de piedra y torrecillas angulares inspiradas en la arquitectura de Guyarat. El mismo arco que dio la bienvenida a un rey presenció también el final del imperio: en 1948, las últimas tropas británicas abandonaron la India desfilando bajo él.
+Basta alzar la vista para reconocer el estilo indosarraceno. Los arcos apuntados de tradición islámica conviven con celosías de piedra y torrecillas angulares inspiradas en la arquitectura de Guyarat. El arco construido para conmemorar la visita real también presenció el final del imperio cuando, en 1948, las últimas tropas británicas abandonaron la India desfilando bajo él.
 
 ## La explanada, el hotel y las estatuas
 
@@ -56,7 +56,7 @@ Algunas costumbres facilitan la visita.
 - **Primero, la seguridad:** a la explanada se accede por controles donde se revisan las bolsas. Lleve un bolso pequeño y cuente con breves esperas en los momentos de más afluencia.
 - **Fotógrafos:** hombres con cámara e impresora portátil ofrecen retratos al instante. Acuerde el precio antes de que disparen; un «no, gracias» claro se respeta sin problema.
 - **Selfis:** es habitual que las familias pidan a los visitantes extranjeros posar con ellas. Aceptar es un gesto amable, y declinar con cortesía también lo es.
-- **Billetes de ferri:** cómprelos en las taquillas oficiales junto a los embarcaderos, no a los intermediarios de la explanada. La travesía a Elefanta dura cerca de una hora en cada sentido, así que consulte el horario de regreso antes de embarcar.
+- **Billetes de ferri:** cómprelos en las taquillas oficiales junto a los embarcaderos, no a los intermediarios de la explanada. La travesía a Elefanta dura cerca de una hora en cada sentido, así que consulte el horario de regreso antes de embarcar. Las cuevas de Elefanta cierran los lunes.
 - **Pagos:** la mayoría de los indios paga con el móvil mediante UPI. Si su tarjeta no está vinculada a este sistema, lleve algo de efectivo en billetes pequeños para los puestos de tentempiés.
 
 En la ciudad casi todos la llaman simplemente «Gateway», y los taxistas sabrán exactamente adónde quiere ir.

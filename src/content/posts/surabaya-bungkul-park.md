@@ -60,42 +60,28 @@ quickAnswer: >-
   through the street food stalls.
 faq:
   - q: Where exactly is Bungkul Park located?
-    a: >-
-      On Jalan Taman Bungkul, off the main Jalan Raya Darmo, in the Wonokromo
-      district south of central Surabaya. It's a well-known landmark, so any
-      taxi or ride-hailing driver can find it.
+    a: On Jalan Raya Darmo in the Wonokromo district south of central Surabaya. It's a well-known landmark, so any taxi or ride-hailing driver can find it.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekday mornings offer the most breathing room. Weekend crowds run steady
-      from 7am to 11pm with no quiet window, so avoid Saturday and Sunday if you
-      want open space.
+    a: Weekday mornings offer the most breathing room. Weekend crowds run steady from 7am to 11pm with no quiet window, so avoid Saturday and Sunday if you want open space.
   - q: How much time should I budget?
-    a: >-
-      One to two hours covers the park, the tomb of Mbah Bungkul, and a browse
-      through the food stalls. Add extra time in the evening if you plan to eat
-      there.
+    a: One to two hours covers the park, the tomb of Mbah Bungkul, and a browse through the food stalls. Add extra time in the evening if you plan to eat there.
   - q: Is there an entrance fee?
-    a: >-
-      Bungkul Park is a free public city park with no admission charge. Bring
-      cash only for food and parking, not for entry.
+    a: Bungkul Park is a free public city park with no admission charge. Bring cash only for food and parking, not for entry.
   - q: What's nearby if I have more time?
-    a: >-
-      The park sits along Jalan Raya Darmo, a short ride from Surabaya's Gubeng
-      Station and the Tunjungan shopping and heritage district, both worth
-      combining with a visit.
+    a: The park sits along Jalan Raya Darmo, a short ride from Surabaya's Gubeng Station and the Tunjungan shopping and heritage district, both worth combining with a visit.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-25'
+updatedDate: '2026-12-31'
 ---
 ## Why Bungkul Park matters
 
-Taman Bungkul is Surabaya's living room. It's a compact city park on Jalan Raya Darmo that somehow holds a skate ramp, a jogging loop, a historic tomb, playground equipment and a nightly food market without feeling like it's trying too hard.
+Taman Bungkul is Surabaya's living room. It's a compact city park on Jalan Raya Darmo that somehow holds a skate ramp, a jogging loop, playground equipment and a nightly food market without feeling like it's trying too hard.
 
 Locals just call it Bungkul. It's won international urban park awards for good reason: this is genuinely well-used public space, not a manicured showpiece nobody visits.
 
 ## What you'll actually see
 
-At the center of the park sits the grave of Ki Ageng Supo, also known as Mbah Bungkul, a revered Islamic figure and one of the reasons this ground has been considered sacred for centuries. Pilgrims still stop by to pay respects, so keep voices low near the shrine itself.
+Behind the park sits the grave of Ki Ageng Supo, also known as Mbah Bungkul, a revered Islamic figure and one of the reasons this ground has been considered sacred for centuries. Pilgrims still stop by to pay respects, so keep voices low near the shrine itself.
 
 Beyond that, the park splits into zones:
 
@@ -116,7 +102,7 @@ If you're coming from Gubeng Station or the Tunjungan area, expect a short ride 
 
 Weekends are the crush point. The park draws large crowds throughout the day on Saturdays and Sundays, with little real lull.
 
-Weekday mornings are your best shot at open lawn space and empty benches. If you want the food stalls and the buzz, go anyway on a weekend evening, just accept you'll be sharing the grass with half of Surabaya.
+Weekday mornings are your best shot at open lawn space and empty benches. If you want the food stalls and the buzz, go on a weekend evening. Just accept you'll be sharing the grass with half of Surabaya.
 
 Late afternoon light, around 4 to 6pm, is when the park photographs best: long shadows through the trees, families arriving, vendors setting up.
 
@@ -132,7 +118,7 @@ Prices are budget-friendly across the board; this is street food, not a sit-down
 
 ## How to visit like a local
 
-Visit on a weekday morning if quiet matters to you; by midmorning on weekends the paths and lawns are already full. Since this is one of Surabaya's most visited public spaces, don't expect a hidden-gem experience, instead plan around the crowd rather than against it.
+Visit on a weekday morning if quiet matters to you; by midmorning on weekends the paths and lawns are already full. Since this is one of Surabaya's most visited public spaces, don't expect a hidden-gem experience. Plan around the crowd.
 
 Cash is king at the food stalls; small bills make transactions faster. Dress modestly if you plan to approach the tomb of Mbah Bungkul, and remove footwear if signage asks you to.
 

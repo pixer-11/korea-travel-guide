@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: harbin-harbin-ice-and-snow-festival
-srcHash: 'b65ded88aad1'
+srcHash: 'fc58a4a9ea1e'
 title: 'Festival de Hielo y Nieve de Harbin: fechas, entradas y recinto (Harbin)'
 description: Las fechas de la edición de 2027 del Festival de Hielo y Nieve de Harbin son del 5 de enero al 28 de febrero. La inauguración oficial corresponde al Mundo de Hielo y Nieve de Harbin, y la isla del Sol y el parque Zhaolin completan los recintos.
 quickAnswer: Las fechas de la edición de 2027 del Festival de Hielo y Nieve de Harbin son del 5 de enero al 28 de febrero. La inauguración oficial corresponde al Mundo de Hielo y Nieve de Harbin (Harbin Ice and Snow World), y la isla del Sol (Sun Island) y el parque Zhaolin (Zhaolin Park) completan los recintos. El Mundo de Hielo y Nieve y la isla del Sol venden entradas por separado, y el parque Zhaolin anunció acceso gratuito a sus faroles de hielo. Lo habitual es contemplar las esculturas de nieve con luz natural y reservar la noche para el Mundo de Hielo y Nieve, cuando el hielo se ilumina.
@@ -30,7 +30,7 @@ Las fechas de esta edición son del 5 de enero al 28 de febrero de 2027. La inau
 - **Área escénica de la isla del Sol (Sun Island Scenic Area)**: contigua al anterior en la misma orilla norte, acoge la exposición de esculturas de nieve
 - **Parque Zhaolin (Zhaolin Park)**: en el distrito de Daoli y a poca distancia de la calle Central, es la cuna de la tradición de los faroles de hielo de la ciudad
 
-El Mundo de Hielo y Nieve y la isla del Sol venden cada uno sus entradas, con los precios en la taquilla y en los canales de cada parque. Las entradas llevan el nombre y el número de documento, así que los extranjeros necesitan el pasaporte con el que reservaron. Los faroles de hielo del parque Zhaolin se anunciaron como gratuitos.
+El Mundo de Hielo y Nieve y la isla del Sol venden cada uno sus entradas, con los precios en la taquilla y en los canales de cada parque. Las entradas llevan el nombre y el número de documento, así que los extranjeros necesitan el pasaporte con el que reservaron. En el Mundo de Hielo y Nieve, los niños de 6 años o menos o que midan 1,2 metros o menos deben entrar acompañados de un adulto con entrada. La mayoría de quienes tienen derecho a entrar gratis deben reservar con antelación en la tienda del parque en WeChat y presentar los documentos originales que acrediten ese derecho. Los niños y los guías turísticos con derecho a entrada gratuita están exentos de la reserva previa. Los faroles de hielo del parque Zhaolin se anunciaron como gratuitos.
 
 Cuánto dura el hielo depende del tiempo. En 2026 el Mundo de Hielo y Nieve cerró la temporada el 21 de febrero.
 

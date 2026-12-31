@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: seoul-taeyeon-concert-f-l-y-in-seoul
-srcHash: '545743b2d9c2'
+srcHash: 'b293c2063f4d'
 title: 'Concierto de Taeyeon – F.L.Y. in Seoul: fechas, entradas y recinto (Seúl)'
 description: Las fechas de Taeyeon Concert – F.L.Y. in Seoul son del 15 al 17 de enero de 2027, en el KSPO Dome del Parque Olímpico de Seúl. SM Entertainment publica las fechas y los enlaces de venta de entradas en sus canales oficiales.
 quickAnswer: Las fechas de Taeyeon Concert – F.L.Y. in Seoul son del 15 al 17 de enero de 2027, y el escenario es el KSPO Dome, en el Parque Olímpico (Olympic Park) de Seúl. SM Entertainment publica las fechas y los enlaces de venta de entradas en sus canales oficiales. La parada de metro más próxima es la estación de Olympic Park, en la línea 5, a pocos minutos a pie del recinto.
 faq:
   - q: ¿Cuándo y dónde es Taeyeon Concert – F.L.Y. in Seoul?
-    a: Las fechas son del 15 al 17 de enero de 2027, en el KSPO Dome del Parque Olímpico, en Songpa-gu (Seúl). La organización corre a cargo de SM Entertainment.
+    a: Las fechas son del 15 al 17 de enero de 2027, en el KSPO Dome del Parque Olímpico, en Songpa-gu (Seúl). La hora de inicio es a las 19:00 el viernes y a las 17:00 el sábado y el domingo. La organización corre a cargo de SM Entertainment.
   - q: ¿Qué estación de metro queda más cerca del KSPO Dome?
     a: La estación de Olympic Park, en la línea 5. La mayoría de los fans utiliza la salida 3. Las estaciones de Mongchontoseong (línea 8) y Hanseong Baekje (línea 9) también dan servicio al parque y, al terminar el concierto, están menos concurridas.
   - q: ¿Dónde se publican las entradas y la información del concierto?
-    a: SM Entertainment, la empresa organizadora, publica las fechas, el recinto y los enlaces de venta de entradas en sus canales oficiales.
+    a: SM Entertainment, la empresa organizadora, publica los avisos en sus canales oficiales y la venta de entradas corre a cargo de Melon Ticket. Para comprar desde el extranjero se necesita una cuenta con el pasaporte verificado. La edad mínima para asistir es de 7 años, es decir, pueden entrar los nacidos en 2020 o antes.
   - q: ¿El concierto de Seúl forma parte de una gira más amplia?
     a: Sí. Seúl abre F.L.Y., el séptimo concierto en solitario de Taeyeon, y la gira continúa por Macao, Bangkok, Hong Kong, Taipéi y Tokio.
   - q: ¿Qué suelen llevar los fans?
@@ -52,4 +52,4 @@ En las horas previas a la apertura de puertas, el Parque Olímpico invita a pase
 
 Para comer, los fans suelen acudir a las calles gastronómicas de Bangi-dong o a los restaurantes y cafeterías cercanos a la estación de Olympic Park. Quienes se alojan varias noches suelen elegir Jamsil, a un corto trayecto en taxi del parque. Allí están la Lotte World Tower y el lago Seokchon, y las líneas 2 y 8 lo conectan rápidamente con el resto de la ciudad.
 
-SM Entertainment publica las fechas, el recinto y los enlaces de venta de entradas en sus canales oficiales. Las fechas de Seúl son el 15, el 16 y el 17 de enero, y las tres noches son en el KSPO Dome.
+SM Entertainment publica las fechas, el recinto y los enlaces de venta de entradas en sus canales oficiales. Las fechas de Seúl son el 15, el 16 y el 17 de enero, y las tres noches son en el KSPO Dome. La hora de inicio es a las 19:00 el viernes y a las 17:00 el sábado y el domingo.

@@ -29,7 +29,7 @@ tags:
 quickAnswer: The Doh Kyung Soo [DAY OFF] Tour Singapore date is January 9, 2027, and the venue is the Singapore Indoor Stadium in Kallang, beside the National Stadium. Stadium MRT (Circle Line) is the nearest station. Tickets come only through the promoter's authorised seller, never from fan resale posts.
 faq:
   - q: When and where is Doh Kyung Soo's [DAY OFF] concert in Singapore?
-    a: The Singapore date is January 9, 2027, and the venue is the Singapore Indoor Stadium at The Kallang.
+    a: The Singapore date is January 9, 2027, and the venue is the Singapore Indoor Stadium at The Kallang. General doors open at 5:30pm and the concert starts at 7pm. The VIP soundcheck starts at 4:45pm, with last admission at 5pm.
   - q: What is the nearest MRT station to the Singapore Indoor Stadium?
     a: Stadium MRT (CC6) on the Circle Line, a short walk across the concourse at The Kallang. Kallang MRT (EW10) on the East-West Line is about 10–15 minutes on foot, and many fans use it after the show to avoid the queue at Stadium.
   - q: Where are tickets sold?
@@ -40,7 +40,7 @@ faq:
     a: Kallang Wave Mall, next to the arena, has quick options. Leisure Park Kallang is across the road, and Old Airport Road Food Centre, a well-known hawker centre, is a short taxi ride away and best for a pre-show meal.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 eventOffers:
   url: https://ticketmaster.sg/activity/detail/27sg_dohkyungsoo
 ---
@@ -51,19 +51,17 @@ EXO fans know the voice before the face. Doh Kyung Soo, D.O. to most of the fand
 
 [DAY OFF] is his solo concert tour. It follows his album *Dopamine*, so a large share of the room has spent months with those songs on repeat. He is also a working actor, and plenty of people in the seats first found him through his screen roles, not EXO.
 
-What follows is a practical guide to the Singapore stop: where it sits, how people get there and how the crowd behaves.
-
 ## Date, venue and the ticket question
 
 The Singapore date is January 9, 2027. The venue is the Singapore Indoor Stadium, the domed arena at The Kallang, the precinct known until 2025 as the Singapore Sports Hub.
 
-Seat maps, price tiers and the authorised ticket seller all come from the concert promoter. The official announcement names the platform, and that is the only safe place to buy. Fake tickets for K-pop shows usually circulate through Telegram groups, X replies and Carousell listings. Buyers who pay strangers by bank transfer have little comeback when the QR code fails at the gate.
+Check the promoter's announcement for the seating plan and authorised ticket seller. The official announcement names the platform, and that is the only safe place to buy. Fake tickets for K-pop shows usually circulate through Telegram groups, X replies and Carousell listings. Buyers who pay strangers by bank transfer have little comeback when the QR code fails at the gate.
 
-Ticket prices appear on the promoter's sales page, not here. Start times, door times and any bag rules are printed in the ticket terms and the event notice.
+General doors open at 5:30pm and the concert starts at 7pm. The VIP soundcheck starts at 4:45pm and entry closes at 5pm. There is no re-entry, so VIP soundcheck guests must stay inside until the concert.
 
 ## Stadium MRT and the Kallang walk
 
-This section is about getting in and out. Stadium MRT station (CC6) on the Circle Line is the closest stop. You exit onto a wide concourse, and the Indoor Stadium is the low, silver-roofed building facing the Kallang Basin, with the National Stadium's dome rising behind it.
+ Stadium MRT station (CC6) on the Circle Line is the closest stop. You exit onto a wide concourse, and the Indoor Stadium is the low, silver-roofed building facing the Kallang Basin, with the National Stadium's dome rising behind it.
 
 Your other options:
 

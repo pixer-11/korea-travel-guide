@@ -34,10 +34,10 @@ faq:
   - q: Who organises the festival?
     a: The Necessary Stage, which founded the Fringe in 2005, presents it in collaboration with Esplanade – Theatres on the Bay.
   - q: Are the shows suitable for children?
-    a: Not always. Fringe work is often contemporary and confrontational, and some performances carry age advisories under Singapore's classification rules. The advisory for each show appears in the programme listing and is enforced at entry.
+    a: Not always. Fringe work is often contemporary and confrontational, and some performances carry age advisories under Singapore's classification rules. The minimum admission age can differ from the content advisory. Best Of Us and Jamil Sekadar Nama admit audiences aged 13 and over, while Second Class Queer is restricted to those aged 18 and over.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## Twelve days of contemporary work
@@ -65,11 +65,11 @@ Bugis Street market and the National Museum of Singapore are close by for the ga
 
 ## Fringe-night etiquette in Singapore
 
-Singapore theatres are strict about timing. Latecomers are often held outside until a suitable break, and in small studios that can mean not getting in at all. Regulars usually collect tickets and find the studio entrance with time to spare. Inside Esplanade, the signage is clearer than the building's curves suggest.
+Singapore theatres are strict about timing. Latecomers are often held outside until a suitable break, and in small studios that can mean not getting in at all. Regulars usually collect tickets and find the studio entrance with time to spare. Registration is required for the Devising with Emerging Actors showcases on January 23. Inside Esplanade, the signage is clearer than the building's curves suggest.
 
 A few habits worth knowing:
 
-- **Advisories matter.** Singapore classifies performances by age, and some Fringe works carry mature-content ratings. Programme listings show these, and they are enforced at the door.
+- **Admission ages matter.** Singapore classifies performances by age, and some Fringe works carry mature-content ratings. Best Of Us and Jamil Sekadar Nama admit audiences from age 13, even though Jamil Sekadar Nama carries an Advisory 16 rating. Second Class Queer is restricted to audiences aged 18 and over.
 - **Payment is cashless.** Cards and mobile wallets are standard at box offices and Esplanade's cafés.
 - **Air-conditioning is cold.** Studio theatres run chilly, so locals typically carry a light layer.
 - **Stay for the talk.** Some productions hold post-show dialogues with the artists. Audiences treat these as part of the evening, not an optional extra.

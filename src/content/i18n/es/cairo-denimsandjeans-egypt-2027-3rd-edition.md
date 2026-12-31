@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: cairo-denimsandjeans-egypt-2027-3rd-edition
-srcHash: 'b5dfb5efba40'
+srcHash: 'd8ce6aee8b69'
 title: 'Denimsandjeans Egypt 2027 (3.ª edición): fechas, entradas y sede en El Cairo'
 description: Denimsandjeans Egypt 2027 (3.ª edición) es una feria profesional B2B del sector del denim con sede en El Cairo.
 quickAnswer: Denimsandjeans Egypt 2027 (3.ª edición) es una feria profesional B2B dedicada al denim, con sede en El Cairo. Las fechas de esta edición son el 13 y el 14 de enero de 2027, y el recinto es el InterContinental Citystars Cairo, en el distrito de Heliópolis. No está abierta al público general, sino a visitantes profesionales. El organizador, Denimsandjeans, publica en su propia web el registro de visitantes y la información para expositores.
 faq:
   - q: ¿Cuándo y dónde es Denimsandjeans Egypt 2027?
-    a: Las fechas son el 13 y el 14 de enero de 2027, miércoles y jueves. La sede es el InterContinental Citystars Cairo, integrado en el complejo Citystars, entre Heliópolis y Ciudad Nasr (Nasr City), en el este de El Cairo.
+    a: Las fechas son el 13 y el 14 de enero de 2027, miércoles y jueves. El horario de visita para compradores es de 9:30 a 18:00 ambos días, pero los proveedores que acuden como visitantes solo pueden entrar después de las 16:00 del jueves. La sede es el InterContinental Citystars Cairo, integrado en el complejo Citystars, entre Heliópolis y Ciudad Nasr (Nasr City), en el este de El Cairo.
   - q: ¿Puede asistir el público general?
-    a: Se trata de una feria B2B del sector del denim, pensada para expositores y visitantes profesionales como marcas, compradores, agentes de aprovisionamiento y fabricantes. El organizador, Denimsandjeans, publica en su web la información sobre el registro de visitantes.
+    a: Se trata de una feria B2B del sector del denim, pensada para expositores y visitantes profesionales como marcas, compradores, agentes de aprovisionamiento y fabricantes. El organizador, Denimsandjeans, publica en su web la información sobre el registro de visitantes. El formulario solicita una dirección de correo electrónico corporativa.
   - q: ¿Cómo se llega desde el aeropuerto de El Cairo hasta la sede?
     a: 'Citystars es una de las grandes zonas hoteleras más próximas al Aeropuerto Internacional de El Cairo. La mayoría de los visitantes se desplaza en Uber, en Careem o en un coche del hotel. La duración del trayecto depende mucho del tráfico de la ciudad: un recorrido breve fuera de las horas punta puede alargarse considerablemente en los momentos de mayor congestión.'
   - q: ¿Cuánto tiempo suelen pasar los visitantes en la feria?
-    a: El programa abarca dos días. Muchos visitantes profesionales dedican entre una jornada y jornada y media a recorrer los pasillos, y aprovechan el resto del viaje para visitar fábricas. Estas visitas suelen caer en domingo, ya que en Egipto el fin de semana corresponde al viernes y al sábado.
+    a: El programa abarca dos días. Muchos compradores dedican entre una jornada y jornada y media a recorrer los pasillos, y aprovechan el resto del viaje para visitar fábricas. Estas visitas suelen caer en domingo, ya que en Egipto el fin de semana corresponde al viernes y al sábado. Los proveedores que acuden como visitantes solo pueden entrar después de las 16:00 del 14 de enero.
   - q: ¿Qué se puede hacer cerca de la sede?
     a: El centro comercial Citystars forma parte del mismo complejo. En la vecina Heliópolis se encuentran el Palacio del Barón Empain y los cafés del barrio de Korba. Las Pirámides de Guiza y el Gran Museo Egipcio quedan en el otro extremo de la ciudad, y su visita suele requerir un día completo.
 ---
@@ -69,7 +69,7 @@ El inglés es la lengua por defecto del comercio internacional del denim, y los 
 - **Shukran**: gracias
 - **Inshallah**: «si Dios quiere», expresión que se oye constantemente al hablar de planes y entregas
 
-Entre hombres, lo normal es darse la mano. Con una mujer, la costumbre es esperar a que sea ella quien la tienda primero. En las ferias egipcias se siguen intercambiando tarjetas de visita, y los visitantes suelen llevar muchas. También conviene tener a mano los datos de contacto en formato digital para WhatsApp, ya que en Egipto buena parte del seguimiento comercial pasa por esa aplicación.
+Entre hombres, lo normal es darse la mano. Al saludar a una mujer, la costumbre es esperar a que sea ella quien tienda la mano primero. En las ferias egipcias se siguen intercambiando tarjetas de visita, y los visitantes suelen llevar muchas. También conviene tener a mano los datos de contacto en formato digital para WhatsApp, ya que en Egipto buena parte del seguimiento comercial pasa por esa aplicación.
 
 Al terminar la feria en jueves, los acuerdos que requieren visitar una fábrica suelen trasladarse al domingo siguiente. Los compradores que alargan su estancia acostumbran a programar las visitas a tejedurías y plantas para el comienzo de la semana laboral siguiente.
 
@@ -85,6 +85,6 @@ Más lejos, al oeste del Nilo y en el extremo opuesto de la ciudad, se encuentra
 
 El acceso no funciona como en un evento abierto al público. Al tratarse de una feria profesional, los asistentes son expositores y visitantes del sector del denim y la confección: marcas, compradores, agentes de aprovisionamiento, diseñadores y fabricantes.
 
-El organizador, Denimsandjeans, publica en su web el registro de visitantes, la información para expositores y el horario de la feria. Allí figuran también la lista de expositores, el plano y, en su caso, el programa de seminarios de esta edición.
+El organizador, Denimsandjeans, publica en su web el registro de visitantes, la información para expositores y el horario de la feria. Para registrarse como visitante se necesita una dirección de correo electrónico corporativa. Allí figuran también la lista de expositores, el plano y, en su caso, el programa de seminarios de esta edición.
 
-El programa completo ocupa dos días. La mayoría de quienes acuden solo por la feria calcula jornada y media de recorrido por los pasillos y deja el tiempo restante para reuniones de seguimiento en el hotel o en otros puntos de la ciudad.
+El horario de visita para compradores es de 9:30 a 18:00 ambos días. Muchos compradores que acuden solo por la feria calculan jornada y media para recorrer los pasillos y reservan el tiempo restante para reuniones de seguimiento en el hotel o en otros puntos de la ciudad. Los proveedores que acuden como visitantes solo pueden entrar después de las 16:00 del jueves 14 de enero.

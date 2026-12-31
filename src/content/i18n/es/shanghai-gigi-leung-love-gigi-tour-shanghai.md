@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: shanghai-gigi-leung-love-gigi-tour-shanghai
-srcHash: 'dac097e9c56d'
+srcHash: 'a5160d0ce9d9'
 title: 'Gigi Leung LOVE GiGi Tour en Shanghái: fechas, entradas y recinto (Shanghái)'
 description: El LOVE GiGi Tour de Gigi Leung hace parada en Shanghái una sola noche, el 9 de enero de 2027. El escenario es el Mercedes-Benz Cultural Center, más conocido como Mercedes-Benz Arena, situado en el antiguo recinto de la Expo 2010 de Pudong.
 quickAnswer: El LOVE GiGi Tour de Gigi Leung tiene una única fecha en Shanghái, el 9 de enero de 2027. El concierto es en el Mercedes-Benz Cultural Center, que casi todo el mundo llama Mercedes-Benz Arena, en el antiguo recinto de la Expo 2010 de Pudong. Se trata de la escala shanghainesa de la gira con la que la cantante conmemora sus 30 años de carrera. La parada de metro más cercana es la estación China Art Museum, en la línea 8. En China, las entradas para conciertos de este tamaño son nominativas.
 faq:
   - q: ¿Cuándo y dónde es el LOVE GiGi Tour de Gigi Leung en Shanghái?
-    a: La fecha de Shanghái es el 9 de enero de 2027. El recinto es el Mercedes-Benz Cultural Center, también llamado Mercedes-Benz Arena, que se encuentra en el 1200 de la avenida Shibo, en Pudong, dentro del antiguo recinto de la Expo 2010.
+    a: El concierto de Shanghái es el 9 de enero de 2027 a las 19:00. El recinto es el Mercedes-Benz Cultural Center, también llamado Mercedes-Benz Arena, que se encuentra en el 1200 de la avenida Shibo, en Pudong, dentro del antiguo recinto de la Expo 2010.
   - q: ¿Cuál es la estación de metro más cercana al Mercedes-Benz Arena?
     a: La más próxima es China Art Museum, en la línea 8. Las estaciones de Yaohua Road (líneas 7 y 8) y Expo Avenue (línea 13) quedan a un paseo más largo.
   - q: ¿Pueden comprar entradas los visitantes extranjeros? ¿Qué documento necesitan?
-    a: Sí. En la China continental, las entradas de los grandes conciertos son nominativas y cada una va vinculada a un documento de identidad. Los visitantes extranjeros acceden al recinto con su pasaporte. Lo habitual es que la venta se haga en plataformas nacionales como Damai, y muchos aficionados de fuera del país compran a través de algún conocido en China o de un agente autorizado.
+    a: Sí. Cada entrada debe reservarse a nombre del asistente y los datos no se pueden modificar después. Para entrar, los visitantes extranjeros deben presentar su propio documento de identidad en vigor, cuyos datos deben coincidir con los de la reserva. Lo habitual es que la venta se haga en plataformas nacionales como Damai, y muchos aficionados de fuera del país compran a través de algún conocido en China o de un agente autorizado.
   - q: ¿Cantará Gigi Leung en cantonés o en mandarín?
     a: Su repertorio abarca ambos idiomas, y una gira de aniversario suele recorrer toda la trayectoria de la artista. El repertorio lo decide la organización. En los grandes recintos chinos es frecuente proyectar las letras en pantalla, de modo que quien no habla esas lenguas puede seguir las canciones.
   - q: ¿Qué más hay cerca del recinto?
@@ -20,11 +20,11 @@ faq:
 
 ## Treinta años de carrera y una noche en Pudong
 
-Shanghái tiene una sola fecha: el 9 de enero de 2027, en el Mercedes-Benz Cultural Center. Con LOVE GiGi, Gigi Leung celebra su 30.º aniversario sobre los escenarios. Han pasado tres décadas desde que debutó en Hong Kong a mediados de los años noventa.
+El único concierto de Shanghái es el 9 de enero de 2027 a las 19:00 en el Mercedes-Benz Cultural Center. Con LOVE GiGi, Gigi Leung celebra su 30.º aniversario sobre los escenarios. Han pasado tres décadas desde que debutó en Hong Kong a mediados de los años noventa.
 
 Para buena parte del público, este aniversario tiene algo personal. Son personas que crecieron con sus discos de cantopop y la siguieron después en su salto al mandarín. Otros la descubrieron en el cine, donde protagonizó *Tempting Heart* y *Okinawa Rendez-vous* junto a Takeshi Kaneshiro. Como las giras de aniversario suelen repasar una carrera entera, cabe esperar un público muy variado en edad, con universitarios y también con padres de familia.
 
-Tanto el repertorio como los horarios del espectáculo dependen de la organización. Esta página no da nada por supuesto sobre el orden de las canciones.
+Tanto el repertorio como los horarios del espectáculo dependen de la organización.
 
 ## La concha plateada a orillas del Huangpu
 
@@ -36,7 +36,7 @@ El edificio no se reduce a la sala principal. En sus plantas inferiores hay rest
 
 ## Las entradas y el nombre que figura en ellas
 
-En la China continental, las entradas de los conciertos en grandes recintos son nominativas. Cada una va asociada al documento de identidad del comprador o del asistente. En el acceso, el público local presenta su documento nacional de identidad y los visitantes extranjeros, su pasaporte.
+En la China continental, las entradas de los conciertos en grandes recintos son nominativas. Cada entrada debe reservarse a nombre del asistente y los datos no se pueden modificar después. En el acceso, cada asistente debe presentar su propio documento de identidad en vigor, cuyos datos deben coincidir con los de la reserva.
 
 La mayoría de los grandes conciertos en China se venden a través de plataformas nacionales como Damai, que funcionan mejor con un número de teléfono chino y una aplicación de pago local. Por eso muchos aficionados de fuera del país recurren a algún amigo en China o a un agente internacional autorizado. El sistema nominativo limita mucho la reventa, y una entrada comprada a un desconocido puede no servir para pasar el torniquete.
 
@@ -58,7 +58,7 @@ Gigi Leung graba tanto en cantonés como en mandarín, y el público de Shanghá
 
 Algunas costumbres de la sala:
 
-- **Luces en alto, no móviles para grabar.** En las baladas, las barras luminosas y las pantallas encendidas de los teléfonos se balancean al unísono. Grabar con el móvil está muy extendido, pero en los controles de seguridad de los recintos chinos se suelen rechazar las cámaras profesionales y los objetivos intercambiables.
+- **Barras luminosas y pantallas de móviles.** En las baladas, las barras luminosas y las pantallas encendidas de los teléfonos se balancean al unísono. Grabar con el móvil está muy extendido, pero en los controles de seguridad de los recintos chinos se suelen rechazar las cámaras profesionales y los objetivos intercambiables.
 - **Registro minucioso de bolsos.** Mecheros, aerosoles y paraguas grandes son los objetos que más se suelen retirar, por lo que el público tiende a llevar lo mínimo.
 - **Los bises se ganan a gritos.** Lo habitual para que la cantante vuelva al escenario es corear su nombre, en este caso «Gigi» o su nombre chino, 梁詠琪 (Liáng Yǒngqí).
 - **Las colas de merchandising se forman en el exterior**, y muchos aficionados compran antes del concierto para no hacer cola con frío a la salida.

@@ -45,9 +45,12 @@ faq:
   - q: Where can I eat near Howler before the show?
     a: Sydney Road, a few minutes' walk away, is lined with Lebanese and Turkish bakeries, grill houses and bars. Lygon Street in East Brunswick is a short tram ride or a longer walk east.
 aiGenerated: true
-draft: false
+draft: true
 eventOffers:
   url: https://www.moshtix.com.au/v2/event/kara-foundations-records-uk/201883
+heldReason: content
+heldFinal: 'the January 16, 2027 night at Howler is the UK drum and bass / jungle DJ Kara (Foundations Records), presented by Overtake and Blackout Frequency (moshtix.com.au event 201883, ra.co/events/2563829). It is not the South Korean girl group KARA this guide is about. Do not release: the whole text, the hero and the gallery describe a different artist. Decided 2026-12-31.'
+updatedDate: '2026-12-31'
 ---
 
 ## A girl group in a band room

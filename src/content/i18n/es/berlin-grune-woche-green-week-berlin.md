@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: berlin-grune-woche-green-week-berlin
-srcHash: '9c71b9aa85ed'
+srcHash: 'b5c3446a5bd7'
 title: 'Grüne Woche (Semana Verde) de Berlín: fechas, entradas y recinto (Berlín)'
 description: Las fechas de la Grüne Woche (Semana Verde) de Berlín en 2027 son del 15 al 24 de enero, y el recinto es Messe Berlin, el gran complejo ferial situado a los pies de la torre de radio Funkturm, en el barrio berlinés de Westend.
 quickAnswer: Las fechas de la Grüne Woche (Semana Verde) de Berlín en 2027 son del 15 al 24 de enero, y el recinto es Messe Berlin, el gran complejo ferial situado a los pies de la torre de radio Funkturm, en el barrio berlinés de Westend. Messe Berlin, que organiza la feria, publica en su web oficial las entradas y el plano de los pabellones. La mayoría de los visitantes le dedica un día entero, y entre semana suele haber bastante menos gente que el fin de semana.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es la estación más cercana a la Grüne Woche?
     a: La más próxima a la entrada sur, en Jafféstraße, es la estación de S-Bahn Messe Süd (S3, S9). Al lado norte se llega desde Messe Nord/ICC, en la línea circular Ringbahn (S41/S42, S46), y desde Kaiserdamm y Theodor-Heuss-Platz, ambas de la U2.
   - q: ¿Dónde se consultan las entradas y el horario?
-    a: Messe Berlin, entidad organizadora, publica en la web oficial de la Grüne Woche los tipos de entrada, los precios vigentes y el horario de cada día. También pueden comprarse entradas en las taquillas de los accesos.
+    a: Messe Berlin, entidad organizadora, vende entradas en la web de la Grüne Woche. También pueden comprarse entradas en las taquillas de los accesos, pero no se admite efectivo. El horario de la feria es de 10:00 a 18:00 todos los días, salvo el viernes 22 de enero, cuando el cierre es a las 20:00.
   - q: ¿Cuánto tiempo conviene dedicar a la Grüne Woche?
     a: 'La mayoría de los visitantes pasa allí el día entero. Como el recinto es enorme, mucha gente renuncia a verlo todo y se centra en tres o cuatro pabellones: por ejemplo, algunos de los estados federados alemanes, el de los animales y uno internacional.'
   - q: ¿La Grüne Woche está abierta al público general o solo a profesionales?
@@ -30,7 +30,7 @@ Los berlineses la llaman cariñosamente *Fressmeile*, algo así como «la milla 
 
 Las fechas de la edición de 2027 son del 15 al 24 de enero, y los diez días transcurren en Messe Berlin. El recinto está en Westend, dentro del distrito de Charlottenburg-Wilmersdorf. Sobre él se alza la Funkturm, la antigua torre de radio de Berlín, una estructura de celosía de acero de 1926 que sirve de referencia desde casi cualquier aparcamiento o andén de los alrededores.
 
-Messe Berlin organiza la feria y publica en su web oficial las fechas, el horario, el plano de los pabellones y los enlaces para comprar entradas. Allí figura también el horario de cada día. Como la feria está abierta tanto al público general como a los profesionales, el programa combina jornadas de negocios con una propuesta pensada para pasar el día en familia.
+Messe Berlin organiza la feria y publica en su web oficial las fechas, el horario, el plano de los pabellones y los enlaces para comprar entradas. El horario de la feria es de 10:00 a 18:00 todos los días, con cierre a las 20:00 el viernes 22 de enero. Como la feria está abierta tanto al público general como a los profesionales, el programa combina jornadas de negocios con una propuesta pensada para pasar el día en familia.
 
 ## Cómo llegar a los pabellones de Westend
 
@@ -44,9 +44,9 @@ Desde la estación central, Berlin Hauptbahnhof, lo más rápido suele ser tomar
 
 ## Entradas sin complicaciones
 
-Messe Berlin vende las entradas en la tienda online de la web de la Grüne Woche, donde también publica los tipos de entrada y los precios vigentes. Las taquillas de los accesos también las venden. Lo habitual es comprar la entrada de un día. Como la oferta cambia de un año a otro, las familias y los grupos suelen comparar las distintas categorías en la tienda online.
+Messe Berlin vende las entradas en la tienda online de la web de la Grüne Woche, donde también publica los tipos de entrada y los precios vigentes. Las taquillas de los accesos también las venden, pero no aceptan efectivo. Lo habitual es comprar la entrada de un día. Como la oferta cambia de un año a otro, las familias y los grupos suelen comparar las distintas categorías en la tienda online.
 
-Aquí no se indican precios de forma deliberada: la única fuente fiable es la tienda oficial. Muchos visitantes compran por internet y, con el código en el móvil, pasan de largo ante la cola de las taquillas y van directos a los tornos.
+ Muchos visitantes compran por internet y, con el código en el móvil, pasan de largo ante la cola de las taquillas y van directos a los tornos.
 
 ## La Fressmeile, pabellón a pabellón
 

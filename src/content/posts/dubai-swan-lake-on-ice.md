@@ -39,6 +39,7 @@ faq:
     a: The Dubai Fountain plays on Burj Lake right outside, and Burj Khalifa is across the water. Souk Al Bahar and The Dubai Mall's restaurants are a short walk away.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## Swan Lake, re-skated
@@ -53,7 +54,7 @@ If you know the stage version, the fun lies in spotting how the big set pieces a
 
 The dates are January 14–17, 2027, Thursday to Sunday, and the venue for all four days is Dubai Opera. Dubai Opera publishes the performance times, seating plan and ticket links on its own event page at dubaiopera.com. That page is the official source for the schedule and for prices.
 
-The run spans two kinds of evening. Thursday and Friday are working days in the UAE, where the weekend falls on Saturday and Sunday. Families and visitors on short trips often favour the weekend shows. Weeknight audiences tend to come straight from offices in Downtown and DIFC.
+The run spans two kinds of evening. Thursday and Friday are working days in the UAE, where the weekend falls on Saturday and Sunday. Families and visitors on short trips often favour the weekend shows. Children under four cannot enter the auditorium, and those aged four to 18 must come with an adult aged 18 or over. Weeknight audiences tend to come straight from offices in Downtown and DIFC.
 
 January is also the coolest stretch of Dubai's year. The evenings are mild enough to walk around outside, a big part of the appeal of a night in this part of the city.
 
@@ -81,7 +82,7 @@ Metro users need a Nol card, sold from the machines and counters in every statio
 
 A night at Dubai Opera has its own small rituals. Most audiences dress smart-casual or a notch above. Expect jackets, dresses and some national dress, though black tie is rare. Since Dubai is a conservative city, people usually keep shoulders and knees covered in public spaces.
 
-Theatres of this size usually hold latecomers at the door until a suitable break in the performance. That is why regulars tend to be in the foyer well before the overture. Photography and filming during the show are generally not allowed. Phones go dark once the house lights drop.
+The auditorium doors open 30 minutes before the performance. Latecomers can enter only during the interval, if there is one. That is why regulars tend to be in the foyer well before the overture. Photography and filming during the show are generally not allowed. Phones go dark once the house lights drop.
 
 Applause follows ballet custom. Audiences clap after the showpiece solos and the big pas de deux, not just at the final curtain. On ice, the major lifts and spins often draw a round on their own. Tickets bought through dubaiopera.com are the straightforward route. Resale sites are where problems with fake or overpriced tickets tend to come from.
 

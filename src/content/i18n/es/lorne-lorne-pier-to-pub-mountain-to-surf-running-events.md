@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: lorne-lorne-pier-to-pub-mountain-to-surf-running-events
-srcHash: 'ba99327c4054'
-title: 'Pier to Pub y Mountain to Surf de Lorne: fechas, entradas y sede (Lorne)'
-description: Las pruebas Pier to Pub y Mountain to Surf tienen como escenario Lorne, en el estado de Victoria, junto a la Great Ocean Road. La carrera popular de 8 km Powercor Lorne Mountain to Surf corresponde al viernes 8 de enero de 2027.
-quickAnswer: Las pruebas Pier to Pub y Mountain to Surf tienen como escenario Lorne, en el estado de Victoria, junto a la Great Ocean Road. La fecha de la carrera popular de 8 km Powercor Lorne Mountain to Surf en la edición de 2027 es el viernes 8 de enero de 2027. La salida está en el pueblo de Lorne y la meta, en el club de salvamento y socorrismo de la playa (Lorne Surf Life Saving Club). Las inscripciones y los detalles del recorrido corresponden a los canales oficiales del organizador.
+srcHash: '8e5667077294'
+title: 'Travesía a nado Pier to Pub y carrera Mountain to Surf de Lorne: fechas, entradas y sede (Lorne)'
+description: Las pruebas Pier to Pub y Mountain to Surf tienen como escenario Lorne, en el estado de Victoria, junto a la Great Ocean Road. La carrera popular Powercor Lorne Mountain to Surf, de unos 7,5 km, es el viernes 8 de enero de 2027.
+quickAnswer: Las pruebas Pier to Pub y Mountain to Surf tienen como escenario Lorne, en el estado de Victoria, junto a la Great Ocean Road. La fecha de la carrera popular Powercor Lorne Mountain to Surf, de unos 7,5 km, es el viernes 8 de enero de 2027. La salida está en el campo deportivo de William Street y la meta, en el club de salvamento y socorrismo de la playa (Lorne Surf Life Saving Club). Las inscripciones y los detalles del recorrido corresponden a los canales oficiales del organizador.
 faq:
   - q: ¿Qué día es la Mountain to Surf de Lorne en 2027?
-    a: En la edición de 2027, la carrera popular de 8 km Powercor Lorne Mountain to Surf es el viernes 8 de enero de 2027, en Lorne (Victoria).
+    a: La carrera popular Powercor Lorne Mountain to Surf, de unos 7,5 km, es el viernes 8 de enero de 2027 en Lorne (Victoria). La salida del primer grupo es a las 8:30, hora a la que también termina la recogida de dorsales.
   - q: ¿Dónde están la salida y la meta de la Mountain to Surf?
-    a: La salida está en el pueblo de Lorne. La meta se sitúa en el club de salvamento y socorrismo (Lorne Surf Life Saving Club), en el paseo marítimo de la bahía de Louttit.
+    a: La salida está en el campo deportivo de William Street. La meta se sitúa en el club de salvamento y socorrismo (Lorne Surf Life Saving Club), en el paseo marítimo de la bahía de Louttit.
   - q: ¿Qué distancia tiene la Mountain to Surf?
-    a: Es una carrera popular de 8 km, apta tanto para corredores federados como para aficionados ocasionales y familias. La página de inscripción del organizador recoge el detalle de las categorías.
+    a: Es una carrera popular de unos 7,5 km, apta tanto para corredores federados como para aficionados ocasionales y familias. La página de inscripción del organizador recoge el detalle de las categorías.
   - q: ¿Cómo se llega a Lorne sin coche?
     a: Desde Melbourne hay que tomar el tren hasta Geelong y, desde allí, el autocar de V/Line en dirección a Apollo Bay, que para en Lorne. Como hay pocos servicios, la mayoría de la gente pasa allí la noche.
   - q: ¿Qué es la Pier to Pub?
@@ -26,11 +26,11 @@ Esa semana tiene dos grandes protagonistas. La Pier to Pub es una travesía a na
 
 ## La Mountain to Surf de 2027: fecha y recorrido
 
-La fecha de la Powercor Lorne Mountain to Surf en esta edición es el **viernes 8 de enero de 2027**. Se trata de una carrera popular de 8 km con salida en el pueblo de Lorne y meta en el club de salvamento y socorrismo (**Lorne Surf Life Saving Club**).
+La fecha de la Powercor Lorne Mountain to Surf en esta edición es el **viernes 8 de enero de 2027**. Se trata de una carrera popular de unos 7,5 km con salida en el campo deportivo de William Street y meta en el club de salvamento y socorrismo (**Lorne Surf Life Saving Club**). Las salidas por grupos son cada dos minutos a partir de las 8:30, así que procure llegar al campo 15 minutos antes de su hora de salida.
 
-Que sea una carrera popular no es un detalle menor. Entre los participantes suelen convivir corredores de club que persiguen una marca con familias, veraneantes y gente que solo quiere cruzar la meta en la playa. La mayoría de quienes salen a correr con regularidad pueden completar ocho kilómetros, y al llegar al paseo marítimo todos reciben el mismo premio: la bahía a dos pasos.
+Que sea una carrera popular no es un detalle menor. Entre los participantes suelen convivir corredores de club que persiguen una marca con familias, veraneantes y gente que solo quiere cruzar la meta en la playa. La mayoría de quienes salen a correr con regularidad pueden completar el recorrido de unos 7,5 km y, al cruzar la meta en el paseo marítimo, todos reciben el mismo premio, la bahía a dos pasos.
 
-Los horarios de salida, las categorías de inscripción y los mapas del recorrido son competencia del organizador, que gestiona las pruebas desde el Lorne Surf Life Saving Club. Las cuotas de inscripción figuran en la página oficial de inscripción.
+Los horarios de salida, las categorías de inscripción y los mapas del recorrido son competencia del organizador, que gestiona las pruebas desde el Lorne Surf Life Saving Club. Recoja su dorsal el jueves 7 de enero de 16:00 a 18:00 o el viernes 8 de enero de 7:00 a 8:30.
 
 ## De la montaña al mar, del muelle al bar: el porqué de los nombres
 

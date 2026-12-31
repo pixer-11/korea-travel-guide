@@ -32,7 +32,7 @@ gallery:
 tags:
   - cancún
   - event
-quickAnswer: Out of the Blue Festival (Noah Kahan) is a destination music festival in Cancún, with dates of January 7-10, 2027, and Moon Palace Cancun as the venue. Noah Kahan headlines, and Hayley Williams is among the guests. The organiser publishes ticket links and the full schedule on its official site.
+quickAnswer: Out of the Blue Festival (Noah Kahan) is a destination music festival in Cancún, with dates of January 7-10, 2027, and Moon Palace Cancun as the venue. Noah Kahan headlines, and Hayley Williams is among the guests. Concert admission requires an official festival accommodation package. A separate hotel booking does not include entry.
 faq:
   - q: When and where is Out of the Blue Festival?
     a: The dates are January 7-10, 2027, and the venue for all four days is Moon Palace Cancun, a large all-inclusive resort on the coast south of Cancún International Airport.
@@ -49,10 +49,11 @@ draft: false
 eventOrganizer:
   name: 100x Hospitality
   url: https://www.100xhospitality.com
+updatedDate: '2026-12-31'
 ---
 ## Folk-pop at a beach resort
 
-Picture Noah Kahan's Vermont songs played on the Caribbean coast in January. That's the idea behind the Out of the Blue Festival. It's a destination festival, so the music, the beds and the beach are all inside one resort. Fans don't drive home after the encore. They walk back to their rooms.
+Picture Noah Kahan's Vermont songs played on the Caribbean coast in January. That's the idea behind the Out of the Blue Festival. It's a destination festival, with the music and beach at Moon Palace Cancun. Fans staying there can walk back to their rooms after the encore. Packages at Sun Palace and Belmond Maroma include continuous transport from 11am to 2am each concert day.
 
 Kahan grew up in Strafford, Vermont. His 2022 album *Stick Season* made him one of the biggest singer-songwriters in folk-pop, and his songs are full of small towns, long winters and family. Hearing those songs while the sea rolls in nearby is the whole joke of the event, and most of its appeal.
 
@@ -64,7 +65,7 @@ The dates are January 7-10, 2027. That's four days, beginning on a Thursday and 
 - **Guests:** Hayley Williams, plus other acts
 - **Venue for all four days:** Moon Palace Cancun
 
-Hayley Williams fronts Paramore and also has her own solo records, so her set adds a sharper, louder edge to the bill. The organiser publishes the dates, venue and ticket links on its official site. Set times and the rest of the guest list are posted there too, not here.
+Hayley Williams fronts Paramore and also has her own solo records, so her set adds a sharper, louder edge to the bill. Concert admission comes only with an official festival accommodation package, and you must be at least 18 to book one. Sun Palace is adults-only.
 
 ## Moon Palace Cancun, south of the airport
 
@@ -84,7 +85,7 @@ Most fans fly in on the Wednesday or Thursday and leave on the Monday. That way 
 
 ## How a resort festival works
 
-Resort festivals have their own habits. A typical all-inclusive gives you a wristband at check-in. You show it at bars, restaurants and venue entrances, so people keep it on all week, even in the pool.
+The lead guest registers all other guests in the Guest Dashboard before arrival, including anyone arriving separately. Everyone in the group needs a passport, and children also need a copy of their birth certificate. Festival wristbands are handed out at resort check-in, because the barcode in the Tixr email does not give admission.
 
 - **Tipping:** it's normal at Mexican all-inclusives, even though food and drinks are covered. Guests tip bartenders, housekeeping and waiters in pesos or US dollars, and small notes are the most useful.
 - **Money:** cards work at the front desk and resort shops. Pesos are best for taxis and anything outside the gates.

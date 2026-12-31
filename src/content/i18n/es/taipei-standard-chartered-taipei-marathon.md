@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taipei-standard-chartered-taipei-marathon
-srcHash: '2063ce2ddefd'
+srcHash: '9d0fae3054cb'
 title: 'Maratón Standard Chartered de Taipéi: fechas, inscripciones y sede (Taipéi)'
 description: El Maratón Standard Chartered de Taipéi 2027 es el domingo 10 de enero. El maratón sale a las 5:00, antes del primer metro. Inscripciones cerradas desde octubre.
 quickAnswer: El Maratón Standard Chartered de Taipéi de 2027 es el domingo 10 de enero. El maratón sale a las 5:00; el medio maratón, a las 5:20, y la prueba de 12 km, a las 6:15, todos desde la Plaza de la Oficina Presidencial (Presidential Office Square), en el bulevar Ketagalan. La meta está en el Parque Ribereño de Dajia (Dajia Riverside Park), a orillas del río Keelung, de donde sale a las 9:30 una carrera de 3 km. Las inscripciones se cerraron el 30 de octubre de 2026. El metro no abre antes por la carrera, así que la organización aconseja ir en taxi a la salida. El día de la prueba no se entregan bolsas del corredor.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Dónde están la salida y la meta?
     a: El maratón, el medio maratón y los 12 km salen de la Plaza de la Oficina Presidencial (Presidential Office Square), sobre el bulevar Ketagalan, en el distrito de Zhongzheng. Terminan en el Parque Ribereño de Dajia (Dajia Riverside Park), a orillas del río Keelung, en el distrito de Zhongshan. Los 3 km salen y acaban dentro del parque. La parada de metro más cercana a la salida es NTU Hospital, en la línea Roja, pero los trenes no circulan antes por la carrera, así que la organización aconseja ir en taxi.
   - q: ¿Están cerradas las inscripciones y cómo se recoge la bolsa del corredor?
-    a: 'Sí. El plazo fue del 26 de agosto al 30 de octubre de 2026, y no hay lista de espera. La bolsa se recoge en NOKE (3F, 200 Lequn 3rd Road, distrito de Zhongshan): el 7 y el 8 de enero, de 12:00 a 20:00, y el 9, de 11:00 a 18:00. Se necesitan un documento de identidad y el resguardo que llega por correo electrónico alrededor de una semana antes. Otra persona puede recogerla con el documento del corredor o una copia. El día de la carrera no se entrega nada, y sin bolsa no se puede salir.'
+    a: 'Sí. El plazo de inscripción general fue del 2 de septiembre al 30 de octubre de 2026 y no hay lista de espera. La bolsa se recoge en NOKE (3F, 200 Lequn 3rd Road, distrito de Zhongshan): el 7 y el 8 de enero, de 12:00 a 20:00, y el 9, de 11:00 a 18:00. Se necesitan un documento de identidad y el resguardo que llega por correo electrónico alrededor de una semana antes. Otra persona puede recogerla con el documento del corredor o una copia. El día de la carrera no se entrega nada, y sin bolsa no se puede salir.'
   - q: ¿Está homologado el recorrido para obtener marcas oficiales?
     a: El recorrido está certificado por AIMS y World Athletics. La organización advierte, no obstante, de que los resultados aún no entran en la homologación de marcas de la asociación de atletismo de Taiwán.
   - q: ¿Qué tiempo suele hacer el día de la carrera?
@@ -28,7 +28,7 @@ En la edición de 2027, el maratón, el medio maratón y los 12 km salen de la P
 
 El metro no abre antes por la carrera. Por eso la organización aconseja a los participantes del maratón, del medio maratón y de los 12 km que vayan a la salida **en taxi**. Quienes corren los 3 km pueden ir en metro hasta la estación Yuanshan y tomar en la salida 1 un autobús lanzadera, que circula de 7:30 a 8:30.
 
-El equipaje solo se traslada a la meta en la bolsa oficial o en otra del mismo tamaño, con cremallera completa y bolsillo transparente. Se entrega ante la Oficina Presidencial: de 3:30 a 4:30 el del maratón, de 3:50 a 4:50 el del medio maratón y de 4:45 a 5:45 el de los 12 km. Se recupera en Dajia a partir de las 7:00. La organización pide llevar encima el documento de identidad durante la carrera.
+El equipaje solo se traslada a la meta en la bolsa oficial o en otra del mismo tamaño, con cremallera completa y bolsillo transparente. Se entrega ante la Oficina Presidencial: de 3:30 a 4:30 el del maratón, de 3:50 a 4:50 el del medio maratón y de 4:45 a 5:45 el de los 12 km. Los participantes del maratón recogen el equipaje bajo el puente Dazhi, en el parque ribereño de Dajia, de 7:00 a 11:30. Hay que pedir que sellen el dorsal tanto al entregar el equipaje como al recogerlo. La organización pide llevar encima el documento de identidad durante la carrera.
 
 ## Cuatro distancias en un mismo domingo
 

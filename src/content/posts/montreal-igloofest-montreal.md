@@ -25,19 +25,20 @@ tags:
 quickAnswer: Igloofest Montreal's 19th edition is dated January 14 to February 6, 2027, and the venue is the Jacques-Cartier Pier in Montreal's Old Port. The night-by-night programme and ticket links are on Igloofest's official site. The 2027 lineup includes deadmau5, Kaytranada and Fatboy Slim, and the nearest metro is Champ-de-Mars on the Orange Line.
 faq:
   - q: What are the Igloofest Montreal 2027 dates?
-    a: The 19th edition's dates are January 14 to February 6, 2027. Igloofest is traditionally spread over several weekends of nights within that window, and the night-by-night programme is on Igloofest's official site.
+    a: The 19th edition's dates are January 14 to February 6, 2027. Festival nights are January 14–16, 21–23 and 28–30, and February 4–6. Thursdays run from 7:30pm to 11pm, and Fridays and Saturdays from 7:30pm to 12:30am.
   - q: Where is Igloofest held and how do I get there?
     a: The venue is the Jacques-Cartier Pier in the Old Port of Montreal. The nearest metro stations are Champ-de-Mars and Place-d'Armes, both on the Orange Line, and each is roughly a ten-minute walk away. Most people walk down Place Jacques-Cartier and cross Rue de la Commune to reach the entrance.
   - q: Who is in the 2027 lineup?
     a: The 2027 lineup includes deadmau5, Kaytranada and Fatboy Slim, along with other artists. Each act plays a specific night. The full schedule and ticket links are on Igloofest's official site.
   - q: Is there an age limit?
-    a: Yes. Igloofest is an 18-and-over event and photo ID is checked at the door. International visitors usually bring a passport.
+    a: Yes. The minimum age is 18 except on Thursday February 4, when it is 16. Photo ID is checked at the door. International visitors usually bring a passport.
   - q: What should I wear to Igloofest?
     a: Dress for several hours outdoors in deep cold beside the river. Thermal base layers, insulated thick-soled boots, mitts, a neck warmer and hand warmers are standard. Many attendees add the festival's signature retro one-piece snowsuit on top.
 aiGenerated: true
 eventOrganizer:
   name: Multicolore
   url: https://www.multicolore.ca
+updatedDate: '2026-12-31'
 ---
 
 ## A dance floor at minus twenty
@@ -48,7 +49,7 @@ The music is electronic, from house and techno to the heavier, bass-driven end o
 
 ## The 2027 dates and lineup
 
-This is the 19th edition. The dates are January 14 to February 6, 2027, and every night of it is on the Jacques-Cartier Pier. Igloofest is traditionally spread across several weekends of nights rather than one solid block. Treat the date range as a window you pick nights from.
+This is the 19th edition. The dates are January 14 to February 6, 2027, and every night of it is on the Jacques-Cartier Pier. The festival runs Thursday to Saturday over four weekends, from 7:30pm to 11pm on Thursdays and from 7:30pm to 12:30am on Fridays and Saturdays. Treat the date range as a window you pick nights from.
 
 Names on the 2027 lineup include:
 
@@ -58,7 +59,7 @@ Names on the 2027 lineup include:
 
 A longer list of other artists fills the remaining nights. Each headliner plays a particular night, not the whole run. The night-by-night programme and the ticket links are on Igloofest's official site.
 
-Igloofest is an 18-and-over event, and door staff check photo ID. A passport or a driver's licence with your date of birth covers it for international visitors.
+The minimum age is 18 except on Thursday February 4, when it is 16, and door staff check photo ID. A passport or a driver's licence with your date of birth covers it for international visitors. Backpacks, cooler bags, sports bags, camping bags and framed bags are not allowed in, and there is no cloakroom or storage on site.
 
 ## Getting down to the pier
 

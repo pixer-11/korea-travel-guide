@@ -29,17 +29,18 @@ tags:
 quickAnswer: The date for the FirstKhaotung 1st Fan Meeting in Mexico is January 8, 2027, and the venue is Teatro Metropólitan on Avenida Independencia in Mexico City's Centro. The Thai duo First Khaotung headline the night, and Juárez station on Metro Line 3 is a short walk from the theatre's doors.
 faq:
   - q: When and where is the FirstKhaotung 1st Fan Meeting in Mexico?
-    a: The date is January 8, 2027, and the venue is Teatro Metropólitan on Avenida Independencia in Mexico City's Centro, a block south of the Alameda Central.
+    a: The fan meeting starts at 9pm on January 8, 2027, at Teatro Metropólitan on Avenida Independencia in Mexico City's Centro, a block south of the Alameda Central.
   - q: What is the nearest Metro station to Teatro Metropólitan?
     a: Juárez on Line 3 is the closest, a few minutes' walk away. Hidalgo (Lines 2 and 3) and San Juan de Letrán (Line 8) are also within walking distance.
   - q: Where are tickets sold?
-    a: Tickets, seat categories and any fan benefits come through the event organiser's official sale. Resale from outside that channel risks invalid or duplicated QR codes. Prices and tier details are posted with the official sale.
+    a: Tickets, seat categories and any fan benefits come through the event organiser's official sale. Resale from outside that channel risks invalid or duplicated QR codes. The separate fansign ticket does not give you admission to the fan meeting.
   - q: What happens at a fan meeting compared with a concert?
-    a: GMMTV fan meetings usually mix talk segments with an interpreter, on-stage games, a few songs and messages to fans. Some ticket tiers often include extras such as hi-touch or group photos. The exact programme is up to the organiser.
+    a: GMMTV fan meetings usually mix talk segments with an interpreter, on-stage games, a few songs and messages to fans. The fansign has a separate ticket. The exact programme is up to the organiser.
   - q: What is there to do near the venue?
     a: The Alameda Central, Palacio de Bellas Artes, Torre Latinoamericana and pedestrian Calle Madero are all within walking distance. Barrio Chino on Calle Dolores, two blocks away, is handy for food before or after the show.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## A Thai pair on a Centro marquee
@@ -66,11 +67,11 @@ A fan meeting is not a concert. The running order is the promoter's to set, but 
 
 Expect talk segments with an MC and interpreter, games played on stage, a few songs, and messages read to the audience. Many tours also attach extras to certain ticket tiers, such as hi-touch lines, group photos or soundcheck access. Exactly which extras come with which tier for this date sits with the organiser's ticketing terms, not with the venue.
 
-Seat categories and benefits are tied to the official sale. Resale bought outside it carries the usual risks of duplicate or invalid QR codes.
+Seat categories and benefits are tied to the official sale. You need a main-event ticket to enter the fan meeting, even if you have a fansign ticket. Tickets bought outside the official sale carry the usual risks of duplicate or invalid QR codes.
 
 ## Getting to Avenida Independencia
 
-The theatre sits a block south of the Alameda Central, in the Centro Histórico's western edge. You have three easy options:
+The theatre sits a block south of the Alameda Central, on the western edge of the Centro Histórico. You have three easy options:
 
 - **Metro Juárez (Line 3):** the closest station, a few minutes' walk east along Independencia.
 - **Metro Hidalgo (Lines 2 and 3):** a little further, and it puts you right at the Alameda's northwest corner.

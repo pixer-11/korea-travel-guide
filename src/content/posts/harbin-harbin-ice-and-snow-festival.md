@@ -43,7 +43,7 @@ faq:
     a: January nights often drop below minus 20°C. Wear thermal layers, a down jacket, an ear-covering hat and snow boots with good grip. Stick-on hand warmers are sold in every convenience store.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-31'
 ---
 
 Blocks of ice cut from the frozen Songhua River get stacked into castles, temples and towers several storeys high. Then they're lit from inside in red, blue and green. That's the Harbin International Ice and Snow Sculpture Festival. The 2027 programme is its 43rd edition, and the Harbin Municipal Government organises it.
@@ -58,7 +58,7 @@ This edition's dates are January 5 to February 28, 2027. The official opening da
 - **Sun Island Scenic Area**: next door on the north bank, home of the snow sculpture exhibition
 - **Zhaolin Park**: in Daoli District, close to Central Street, where the city's ice lantern tradition began
 
-Ice and Snow World and Sun Island each sell their own tickets, with prices posted at the gate and on the park’s channels. Tickets carry the visitor’s name and ID number, so foreign visitors need the passport they booked with. Zhaolin Park’s ice lanterns were announced as free.
+Ice and Snow World and Sun Island each sell their own tickets, with prices posted at the gate and on the park’s channels. Tickets carry the visitor’s name and ID number, so foreign visitors need the passport they booked with. At Ice and Snow World, children aged six or younger or measuring 1.2 metres or less must enter with a ticketed adult. Most visitors eligible for free admission must book in advance through the park’s WeChat shop and bring original supporting documents. Eligible children and tour guides are exempt from advance booking. Zhaolin Park’s ice lanterns were announced as free.
 
 How long the ice lasts depends on the weather. In 2026 Ice and Snow World closed for the season on February 21.
 

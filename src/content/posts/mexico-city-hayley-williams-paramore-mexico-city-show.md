@@ -28,12 +28,12 @@ gallery: []
 tags:
   - mexico city
   - event
-quickAnswer: The Hayley Williams (Paramore) Mexico City Show is on Wednesday, January 13, 2027, at Auditorio Nacional on Paseo de la Reforma in Chapultepec. It's a solo show from the Paramore frontwoman, and tickets come through the venue's own sales channels; auditorio.com.mx carries its events calendar. The nearest Metro is Auditorio on Line 7, a short walk from the entrance.
+quickAnswer: The Hayley Williams (Paramore) Mexico City Show is on Wednesday, January 13, 2027, at Auditorio Nacional on Paseo de la Reforma in Chapultepec. It's a solo show from the Paramore frontwoman, and tickets are sold through Ticketmaster México. The venue's events calendar is on auditorio.com.mx. The nearest Metro is Auditorio on Line 7, a short walk from the entrance.
 faq:
   - q: When and where is the Hayley Williams Mexico City show?
     a: The date is Wednesday, January 13, 2027, and the venue is Auditorio Nacional, Paseo de la Reforma 50, inside Bosque de Chapultepec in the Miguel Hidalgo borough.
   - q: Is this a Paramore concert?
-    a: No. It is a solo show by Hayley Williams, Paramore's frontwoman. The setlist is hers, and nothing published says which Paramore songs, if any, she plays.
+    a: No. It is a solo show by Hayley Williams, Paramore's frontwoman. The setlist is hers, so there is no guarantee you'll hear any Paramore songs.
   - q: How do I get to Auditorio Nacional by public transport?
     a: Take Metro Line 7 (orange) to Auditorio station, a few minutes' walk from the entrance. Line 7 connects with Line 1 at Tacubaya and Line 2 at Tacuba.
   - q: Where are tickets and event details published?
@@ -45,6 +45,7 @@ draft: false
 eventOrganizer:
   name: OCESA
   url: https://www.ocesa.com.mx/todos-los-eventos/hayley-williams-boletos-ae1307552
+updatedDate: '2026-12-31'
 ---
 
 ## A solo night on Reforma
@@ -61,7 +62,7 @@ The Mexico City date sits on that solo side. It is a Hayley Williams show, not a
 - **Format:** solo performance by Hayley Williams
 - **Event information:** the venue's calendar and ticket links are on auditorio.com.mx
 
-The ticket listing gives door and start times, support acts and prices.
+Tickets are sold through Ticketmaster México. For concerts aimed at adults, the venue's general rule is that children must be over three and have a ticket.
 
 ## Inside the Auditorio Nacional
 

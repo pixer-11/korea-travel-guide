@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hwacheon-hwacheon-sancheoneo-ice-festival
-srcHash: 'f6033efb83b8'
+srcHash: '631e0aa8004a'
 title: 'Festival del Hielo Sancheoneo de Hwacheon: fechas, entradas y recinto (Hwacheon)'
 description: Las fechas de la edición de 2027 del Festival del Hielo Sancheoneo de Hwacheon son del 9 al 31 de enero, sobre el río Hwacheon helado, en Hwacheon-eup (provincia de Gangwon). Las entradas para la pesca en hielo y la captura de truchas con las manos se venden en la web oficial del festival y en el propio recinto.
 quickAnswer: Las fechas de la edición de 2027 del Festival del Hielo Sancheoneo de Hwacheon son del 9 al 31 de enero, sobre el río Hwacheon helado, en Hwacheon-eup (provincia de Gangwon). Las entradas para la pesca en hielo y la captura de truchas con las manos se venden en la web oficial del festival y en el propio recinto. La mayoría de los visitantes llega en autobús desde la Terminal de Autobuses de Dong Seoul (Dong Seoul Bus Terminal) o pasando por Chuncheon, pasa el día sobre el hielo y asa a la brasa lo que haya pescado.
@@ -46,7 +46,7 @@ La otra ruta pasa por Chuncheon. Desde las estaciones de Yongsan y Cheongnyangni
 
 ## Señuelos, calentadores de manos y el truco del vale
 
-En la web oficial del festival figuran las modalidades de entrada y la información sobre las zonas de pesca; en las taquillas del recinto también se venden entradas. Por lo general, una parte del precio de la entrada de pesca se devuelve en forma de vale de regalo local de Hwacheon. Los asiduos lo gastan en los puestos del mercado y en los restaurantes del pueblo en lugar de marcharse sin usarlo. Los precios vigentes se publican en la web oficial y en las taquillas.
+En la web oficial del festival figuran las modalidades de entrada y la información sobre las zonas de pesca. En las taquillas del recinto también se venden entradas. En el caso de las reservas anticipadas de pesca, quien haya hecho la reserva debe recoger la entrada en el mostrador de reservas el día reservado, previa comprobación de la reserva y de su identidad. Por lo general, una parte del precio de la entrada de pesca se devuelve en forma de vale de regalo local de Hwacheon. Los asiduos lo gastan en los puestos del mercado y en los restaurantes del pueblo en lugar de marcharse sin usarlo. Los precios vigentes se publican en la web oficial y en las taquillas.
 
 Las familias coreanas acuden bien pertrechadas:
 

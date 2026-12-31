@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: singapore-light-to-night-singapore-2027
-srcHash: '9556c2e4bc6d'
+srcHash: '6c00b1a9cd00'
 title: 'Light to Night Singapore 2027: fechas, entradas y sede (Singapur)'
 description: Las fechas de Light to Night Singapore 2027 son del 15 al 31 de enero de 2027. Su sede es la Galería Nacional de Singapur (National Gallery Singapore), junto con el Distrito Cívico que la rodea, con instalaciones de luz, música y arte gratuitas bajo el lema «Pop. Power. Play.».
 quickAnswer: Las fechas de Light to Night Singapore 2027 son del 15 al 31 de enero de 2027. La sede es la Galería Nacional de Singapur (National Gallery Singapore), junto con el Distrito Cívico que la rodea, y el programa reúne instalaciones de luz, música y arte gratuitas bajo el lema «Pop. Power. Play.». La propia Galería Nacional de Singapur publica en nationalgallery.sg el calendario, el mapa del recinto y las actividades de pago, si las hay. La estación más cercana es la de City Hall, en la red de metro MRT.
 faq:
   - q: ¿Cuáles son las fechas de Light to Night Singapore 2027?
-    a: Las fechas son del 15 al 31 de enero de 2027. El festival es una cita anual que vuelve cada mes de enero al Distrito Cívico de Singapur.
+    a: Las fechas son del 15 al 31 de enero de 2027. El festival es una cita anual que vuelve cada mes de enero al Distrito Cívico de Singapur. El horario de la National Gallery Singapore de lunes a jueves es de 10am a 7pm. De viernes a domingo, el horario es de 10am a 11pm en el interior y de 10am a medianoche en las zonas exteriores.
   - q: ¿Dónde es y cuál es la estación de MRT más cercana?
     a: La sede es la Galería Nacional de Singapur (National Gallery Singapore), en 1 St Andrew's Road, junto con el Distrito Cívico que la rodea. La estación City Hall MRT (líneas Norte-Sur y Este-Oeste) queda a unos cinco minutos a pie, y la de Esplanade MRT (Línea Circular, Circle Line) también está cerca.
   - q: ¿Hace falta entrada?
@@ -34,7 +34,7 @@ La Galería Nacional de Singapur está en 1 St Andrew's Road. Desde allí, el fe
 - **Esplanade MRT** (Línea Circular, Circle Line) queda a un corto paseo por el lado opuesto, bordeando el Padang.
 - **A poca distancia a pie:** el Victoria Theatre and Concert Hall, The Arts House, instalado en el antiguo Parlamento (Old Parliament House), el Museo de las Civilizaciones Asiáticas (Asian Civilisations Museum), a orillas del río Singapur, y los teatros de la Esplanade, al otro lado del agua.
 
-El distrito es llano y compacto, y se recorre entero en menos de una hora. La mayoría de los visitantes dedica a las instalaciones entre dos y tres horas, con una pausa para cenar o tomar algo junto al río.
+El distrito es lo bastante compacto como para recorrerlo a pie en menos de una hora. Las personas en silla de ruedas no pueden acceder al Padang, a The Arts House Front Lawn, a Empress Lawn ni al Asian Civilisations Museum Green. La mayoría de los visitantes dedica a las instalaciones entre dos y tres horas, con una pausa para cenar o tomar algo junto al río.
 
 ## Entradas y programa
 
@@ -46,7 +46,7 @@ En esa misma página aparecen también los artistas, la música y las charlas de
 
 Para los singapurenses, Light to Night es más un paseo de sobremesa que un gran espectáculo. Lo habitual es cenar primero en los patios de comidas de Raffles City o de Funan, ambos junto a la estación de City Hall, y después dejarse guiar por las luces cuesta abajo, hacia la galería y el río.
 
-- **Horario:** Singapur se encuentra muy cerca del ecuador, de modo que anochece hacia las 7:30pm durante todo el año. Es entonces cuando las obras de luz lucen de verdad. Los fines de semana acuden muchas familias con carritos de bebé; entre semana, por lo general, se circula con más holgura.
+- **Horario:** Singapur se encuentra muy cerca del ecuador, de modo que anochece hacia las 7:30pm durante todo el año. Es entonces cuando las obras de luz lucen de verdad. Los fines de semana acuden muchas familias con carritos de bebé y, entre semana, las zonas exteriores suelen estar más tranquilas por la noche. Para visitar el interior de la galería después de anochecer, lo mejor es ir de viernes a domingo, cuando el horario de visita se prolonga hasta las 11pm en el interior y hasta medianoche en las zonas exteriores. De lunes a jueves, la hora de cierre de la galería es a las 7pm. Cada instalación tiene su propio horario.
 - **Clima:** enero cae en plena temporada del monzón del nordeste, y son frecuentes los chaparrones breves pero intensos. Los singapurenses llevan siempre por costumbre un paraguas plegable. Para guarecerse, la gente busca las columnatas cubiertas de la galería.
 - **Pagos y transporte:** las tarjetas bancarias sin contacto sirven tanto en los tornos del MRT como en casi todos los puestos de comida de la zona, así que pocos se molestan en recargar una tarjeta de transporte aparte.
 - **Normas de cortesía:** el público se aglomera ante las obras más fotografiadas. Lo normal es hacer la foto y apartarse, sin quedarse plantado delante. Los céspedes son públicos y sentarse en la hierba es lo más corriente.

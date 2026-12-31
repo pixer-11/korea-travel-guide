@@ -66,43 +66,21 @@ place:
 tags:
   - rome
   - park
-quickAnswer: >-
-  Villa Borghese is Rome's big central park, spread across the ridge between the
-  Spanish Steps and Piazza del Popolo on one side and the Borghese Gallery and
-  zoo on the other. Entry to the park is free and it stays open from early
-  morning until 11pm, with the calmest hours on both weekdays and weekends
-  before 10am. Budget half a day if you're just walking the grounds, or a full
-  day if you're adding the Borghese Gallery, which requires a timed, pre-booked
-  ticket.
+quickAnswer: Villa Borghese is Rome's big central park, spread across the ridge between the Spanish Steps and Piazza del Popolo on one side and the Borghese Gallery and zoo on the other. Entry to the park is free. The gates open early in the morning and close in the evening, between 5pm and 7pm in winter and between 8pm and 10pm in high summer. The calmest hours on both weekdays and weekends are before 10am. Budget half a day if you're just walking the grounds, or a full day if you're adding the Borghese Gallery, which requires a timed, pre-booked ticket.
 faq:
   - q: Is it free to enter Villa Borghese?
-    a: >-
-      Yes, the park grounds are free and open roughly 7am to 11pm daily. Only
-      specific attractions inside, like the Borghese Gallery, Bioparco zoo, and
-      boat rentals, charge admission.
+    a: Yes, the park grounds are free. The gates are opened between 6:30am and 8:30am. They are closed between 5pm and 7pm from November to February, between 7pm and 9pm in March, April, September and October, and between 8pm and 10pm from May to August. Only specific attractions inside, like the Borghese Gallery, Bioparco zoo, and boat rentals, charge admission.
   - q: Do I need to book the Borghese Gallery in advance?
-    a: >-
-      Yes, entry is by timed two-hour slot and tickets commonly sell out days or
-      weeks ahead, especially in spring and summer. Book online rather than
-      hoping for walk-up availability.
+    a: Yes, entry is by timed slot, with up to two hours inside, and tickets commonly sell out days or weeks ahead, especially in spring and summer. Tickets carry the visitor's name, so bring matching ID. Book online rather than hoping for walk-up availability.
   - q: When is Villa Borghese least crowded?
-    a: >-
-      Both weekdays and weekends are calmest in the early morning and evening,
-      outside the busy 10am to 8pm weekend window. Arriving right at opening is
-      the easiest way to beat tour groups and families.
+    a: Both weekdays and weekends are calmest in the early morning and evening, outside the busy 10am to 8pm weekend window. Arriving right at opening is the easiest way to beat tour groups and families.
   - q: How long should I plan to spend there?
-    a: >-
-      Budget about two to three hours for a walk covering the lake, Pincio
-      terrace, and Piazza di Siena. Add two to three more hours if you're
-      visiting the Borghese Gallery or Bioparco zoo.
+    a: Budget about two to three hours for a walk covering the lake, Pincio terrace, and Piazza di Siena. Add two to three more hours if you're visiting the Borghese Gallery or Bioparco zoo.
   - q: What's the easiest way in from central Rome?
-    a: >-
-      Walk up from the top of the Spanish Steps to the Pincio terrace, or enter
-      from Piazzale Flaminio near Piazza del Popolo. Both are a short, uphill
-      walk from the historic center with no gate or entry fee.
+    a: Walk up from the top of the Spanish Steps to the Pincio terrace, or enter from Piazzale Flaminio near Piazza del Popolo. Both are a short, uphill walk from the historic center with no gate or entry fee.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-31'
 ---
 Rome doesn't have many places where the traffic noise just stops. Climb the path up from Piazzale Flaminio or the top of the Spanish Steps and within a few minutes the city gives way to gravel avenues, umbrella pines and the kind of quiet you don't expect two minutes from Via del Corso.
 
@@ -114,9 +92,10 @@ Inside, paths wind past the Galleria Borghese, the Globe Theatre, a small boatin
 
 ## The Borghese Gallery, the reason many people come
 
-The Galleria Borghese sits inside the park in a 17th-century villa built for Cardinal Scipione Borghese, and it holds Bernini sculptures like Apollo and Daphne alongside paintings by Caravaggio and Titian. Visits run in strict two-hour timed slots and tickets sell out days or weeks ahead in high season.
+The Galleria Borghese sits inside the park in a 17th-century villa built for Cardinal Scipione Borghese, and it holds Bernini sculptures like Apollo and Daphne alongside paintings by Caravaggio and Titian. Visits run in timed slots of up to two hours and tickets sell out days or weeks ahead in high season.
 
 - Book online in advance; walk-up tickets are rare
+- Bring ID that matches the name on your ticket
 - Arrive 20-30 minutes before your slot for the bag check
 - Only ticket holders enter the villa itself, but the grounds around it are open to everyone
 

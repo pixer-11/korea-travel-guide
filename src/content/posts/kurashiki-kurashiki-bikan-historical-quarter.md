@@ -105,14 +105,14 @@ faq:
       Japan Rural Toy Museum are all within walking distance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-12'
+updatedDate: '2026-12-31'
 ---
 
 ## Willows, stone and black-and-white walls
 
 A narrow canal runs between stone banks lined with weeping willows. Behind them stand rows of storehouses with white plaster walls set over a grid of black tiles. This is the Kurashiki River, and the few blocks around it make up the Bikan Historical Quarter. In the Edo period this was a shogunate-controlled town where rice and goods were collected and shipped out by water.
 
-Today the storehouses hold shops, cafés and galleries, and stone bridges arch over the water. It's one of the most-reviewed sights in Okayama Prefecture, so don't expect to have it to yourself. What you can do is pick your hours well.
+Today the storehouses hold shops, cafés and galleries, and stone bridges arch over the water. It's a popular sight, so don't expect to have it to yourself. What you can do is pick your hours well.
 
 ## From Okayama Station to the canal
 
@@ -157,14 +157,14 @@ Shops and cafés keep their own hours, which are much shorter than the 24-hour s
 
 ## Beating the weekend crush on the Kurashiki River
 
-Timing matters most on weekends, and the foot-traffic data is clear. Weekends are busiest from 10am to 7pm. That's when tour groups arrive and people bunch up on the bridges for photos.
+Timing matters most on weekends. Weekends are busiest from 10am to 7pm. That's when tour groups arrive and people bunch up on the bridges for photos.
 
-The quietest windows in the forecast are 7am–8am and 10pm–11pm on both weekdays and weekends. Within it, the stretches before 10am and after 7pm are the calmest. Stay overnight and you can walk the canal at 7am while the shutters are still down.
+The quietest windows in the forecast are 7am–8am and 10pm–11pm on both weekdays and weekends. On weekends, aim for before 10am or after 7pm to avoid the busiest hours. Stay overnight and you can walk the canal at 7am while the shutters are still down.
 
 A few habits help:
 
 - **Boats**: the flat-bottomed Kurashiki River boats are steered by a boatman with a pole. Tickets are sold at the counter near Kurashiki-kan, and departures fill up on busy days. Buy yours first, then explore.
-- **Eating**: snacking while you walk is frowned on here. Finish your peach soft-serve beside the stall where you bought it.
+- **Eating**: many shops on Honmachi Street sell takeaway snacks you can enjoy as you walk.
 - **Paying**: cards and IC transit cards work in many places. Small craft stalls may still prefer cash.
 - **Neighbours**: people live in some of these townhouses. Keep your voice down early and late, and don't step into doorways for photos.
 - **Rickshaws**: give way to them on the narrow canal paths.

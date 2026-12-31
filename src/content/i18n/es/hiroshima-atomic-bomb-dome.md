@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: hiroshima-atomic-bomb-dome
-srcHash: '3ef036ab26d7'
+srcHash: 'ee371f8ced5b'
 title: 'Cúpula de la Bomba Atómica: Guía de viaje de Hiroshima'
 description: La Cúpula de la Bomba Atómica se encuentra a orillas del río Motoyasu, en el barrio de Naka, a dos minutos a pie del Parque Memorial de la Paz. Ve a primera hora de la mañana o justo antes del atardecer.
-quickAnswer: La Cúpula de la Bomba Atómica se encuentra a orillas del río Motoyasu (Motoyasu River), en el barrio de Naka (Naka Ward), a dos minutos a pie del Parque Memorial de la Paz (Peace Memorial Park). Ve a primera hora de la mañana o justo antes del atardecer para evitar aglomeraciones y disfrutar de mejor luz. La visita exterior es gratuita (no se puede acceder al interior), y la mayoría de los visitantes dedica entre 15 y 30 minutos a la Cúpula antes de continuar hacia el Parque y el Museo Memorial de la Paz. La parada más cercana es la parada de tranvía Genbaku Dome-mae, justo al otro lado del río.
+quickAnswer: La Cúpula de la Bomba Atómica se encuentra a orillas del río Motoyasu (Motoyasu River), en el barrio de Naka (Naka Ward), a dos minutos a pie del Parque Memorial de la Paz (Peace Memorial Park). Ve a primera hora de la mañana o justo antes del atardecer para evitar aglomeraciones y disfrutar de mejor luz. La visita exterior es gratuita (no se puede acceder al interior), y la mayoría de los visitantes dedica entre 15 y 30 minutos a la Cúpula antes de continuar hacia el Parque y el Museo Memorial de la Paz. La parada más cercana es la de tranvía Genbaku Dome-mae, a un minuto a pie aproximadamente.
 faq:
   - q: ¿Se puede entrar en la Cúpula de la Bomba Atómica?
     a: No. La estructura está vallada y solo puede observarse desde el camino que la rodea y desde la orilla opuesta del río; la entrada está prohibida para preservar la ruina.
   - q: ¿Cómo se llega a la Cúpula de la Bomba Atómica?
-    a: Toma un tranvía de Hiroshima hasta la parada Genbaku Dome-mae, justo enfrente del sitio al otro lado del río Motoyasu, o camina 5 minutos desde el Parque Memorial de la Paz.
+    a: Desde la estación JR de Hiroshima, toma el tranvía 2 o 6 hasta la parada Genbaku Dome-mae, a un minuto a pie aproximadamente de la Cúpula. También puedes llegar en 5 minutos a pie desde el Parque Memorial de la Paz.
   - q: ¿Hay que pagar entrada?
     a: No, ver la Cúpula desde fuera es gratuito. El cercano Museo Memorial de la Paz cobra una pequeña tarifa de admisión, que conviene consultar en línea antes de la visita.
   - q: ¿Cuánto tiempo hay que reservar para la visita?
@@ -26,9 +26,9 @@ Desde entonces se ha dejado deliberadamente intacto —sin restauración, solo c
 
 ## Cómo llegar
 
-La Cúpula se encuentra en 1-chōme-1-10 Ōtemachi, en el barrio de Naka (Naka Ward), justo en la orilla este del río Motoyasu. La forma más sencilla de llegar es en tranvía: la icónica red de tranvías eléctricos de Hiroshima, que sigue en funcionamiento. Toma cualquier tranvía en dirección a las líneas de Hiroshima Station/Eba/Hatchobori y bájate en la parada Genbaku Dome-mae, que queda justo enfrente de la ruina, al otro lado del río.
+La Cúpula se encuentra en 1-chōme-1-10 Ōtemachi, en el barrio de Naka (Naka Ward), justo en la orilla este del río Motoyasu. La forma más sencilla de llegar es en tranvía: la icónica red de tranvías eléctricos de Hiroshima, que sigue en funcionamiento. Desde la estación de Hiroshima (Hiroshima Station), toma el tranvía 2 o 6 y bájate en la parada Genbaku Dome-mae, a un minuto a pie aproximadamente de la ruina.
 
-Desde la estación de Hiroshima (Hiroshima Station), el trayecto en tranvía dura unos 15 minutos. Si vienes a pie desde el Parque Memorial de la Paz (Peace Memorial Park), cruzando el puente Motoyasu-gawa Peace Bridge o el puente Motoyasu, son 5 minutos caminando. La red de autobuses de Hiroshima y las bicicletas de alquiler (muchos hoteles y la estación tienen estaciones de bike-share) también llegan fácilmente a la zona. No hay estacionamiento propio en el lugar, por lo que ir en coche es la opción menos conveniente.
+El trayecto completo dura unos 17 minutos. Si vienes a pie desde el Parque Memorial de la Paz (Peace Memorial Park), cruzando el puente Motoyasu-gawa Peace Bridge o el puente Motoyasu, son 5 minutos caminando. La red de autobuses de Hiroshima y las bicicletas de alquiler (muchos hoteles y la estación tienen estaciones de bike-share) también llegan fácilmente a la zona. No hay estacionamiento propio en el lugar, por lo que ir en coche es la opción menos conveniente.
 
 ## Qué ver
 

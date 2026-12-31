@@ -29,7 +29,7 @@ tags:
 quickAnswer: The Eric Moo ALL THE BEST 40th Anniversary World Tour Kaohsiung date is January 9, 2027, and the venue is Hi-Music Hall at Kaohsiung Music Center, on the harbourfront where the Love River meets Kaohsiung Port. The night is billed as Eric Moo's first solo concert in Kaohsiung since his debut. Concertgoers usually reach the hall on the Circular Light Rail or the MRT Orange Line.
 faq:
   - q: When and where is Eric Moo's Kaohsiung concert?
-    a: The Kaohsiung date of the ALL THE BEST 40th Anniversary World Tour is January 9, 2027. The venue is Hi-Music Hall at Kaohsiung Music Center, on the harbourfront at the mouth of the Love River.
+    a: The Kaohsiung date of the ALL THE BEST 40th Anniversary World Tour is Saturday, January 9, 2027, and the show starts at 7:30pm. The venue is Hi-Music Hall at Kaohsiung Music Center, on the harbourfront at the mouth of the Love River.
   - q: How do I get to Kaohsiung Music Center Hi-Music Hall?
     a: Zhen'ai Pier stop on the Circular Light Rail is next to the hall. Yanchengpu Station (O2) on the MRT Orange Line is about a 15-minute walk away. From High Speed Rail Zuoying, take the Red Line and change to the Orange Line at Formosa Boulevard.
   - q: Has Eric Moo played a solo show in Kaohsiung before?
@@ -43,12 +43,12 @@ draft: false
 eventOrganizer:
   name: 卡司娛樂有限公司 (Casa Entertainment Co., Ltd.)
   url: https://casagroup.asia/
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## Forty years of ballads, one harbour night
 
-The Kaohsiung date is January 9, 2027. The venue is Hi-Music Hall, the main indoor hall at Kaohsiung Music Center, and the show sits within Eric Moo's 40th Anniversary Golden Hits World Tour, titled ALL THE BEST.
+The Kaohsiung show starts at 7:30pm on January 9, 2027. The venue is Hi-Music Hall, the main indoor hall at Kaohsiung Music Center, and the show sits within Eric Moo's 40th Anniversary Golden Hits World Tour, titled ALL THE BEST.
 
 The billing is the part that matters most to local fans. This is Eric Moo's first solo concert in Kaohsiung since his debut. For a singer who has toured the Chinese-speaking world for four decades, that is a long-awaited first.
 
@@ -56,7 +56,7 @@ The billing is the part that matters most to local fans. This is Eric Moo's firs
 
 Eric Moo (巫啟賢) is a Malaysian-born Mandopop singer and songwriter. He built his name on big, aching ballads sung in a voice with real grain to it. Taiwanese audiences know him best for "太傻" (Too Foolish) and "思念誰", songs that still show up in KTV rooms across the island.
 
-The tour name, Golden Hits, tells you the shape of the evening: a career retrospective, not a new-album showcase. The setlist and running time are not public, so expect the catalogue rather than a particular order. The crowd at shows like this skews toward people who grew up with these songs on cassette, often with grown children beside them.
+The Golden Hits programme is a career retrospective, not a new-album showcase. The setlist and running time are not public, so expect the catalogue rather than a particular order. The crowd at shows like this skews toward people who grew up with these songs on cassette, often with grown children beside them.
 
 ## Hi-Music Hall on the waterfront
 
@@ -76,9 +76,11 @@ Visitors coming by High Speed Rail arrive at Zuoying and change to the Red Line 
 
 ## Concert night, Kaohsiung style
 
+To buy online through KKTIX, you must verify both your mobile number and email address. Collect your physical ticket at FamilyMart before heading to the hall.
+
 Payment here is almost entirely tap-based. One stored-value card, such as an iPASS or EasyCard, covers the light rail, MRT and convenience stores. That saves fumbling at ticket machines when the hall empties out and everyone heads for the same platform.
 
-Taiwanese concert crowds are orderly. Doors and queues are staffed, and people line up without much pushing. Sing-alongs are welcome on the famous choruses. Phones usually come out for the encore rather than the whole set.
+Taiwanese concert crowds are orderly. Doors and queues are staffed, and people line up without much pushing. Sing-alongs are welcome on the famous choruses. Cameras and recording equipment are not allowed inside, and you need the organiser's permission to take photos or make video or audio recordings, even during the encore.
 
 Tipping isn't customary in taxis or at food stalls. After the show, light rail cars fill fast, so many fans walk to Yanchengpu Station instead. Others wait out the rush with a drink at Pier-2.
 

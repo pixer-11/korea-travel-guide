@@ -30,7 +30,7 @@ tags:
 quickAnswer: The KINO Tribute Concert (Viktor Tsoi) takes place at Coca-Cola Arena in City Walk, Dubai, on January 6, 2027. KINO's band plays live around Viktor Tsoi's original recorded vocals. The arena sits beside the City Walk outdoor mall in Al Wasl, and most concertgoers get there by taxi or ride-hail.
 faq:
   - q: When and where is the KINO Tribute Concert in Dubai?
-    a: It takes place on January 6, 2027, at Coca-Cola Arena, the indoor arena attached to City Walk in the Al Wasl district of Dubai.
+    a: It takes place on January 6, 2027, at Coca-Cola Arena, the indoor arena attached to City Walk in the Al Wasl district of Dubai. Doors open at 7pm and the concert starts at 8pm.
   - q: Is Viktor Tsoi's voice really in the show?
     a: Yes. The concert is built around Tsoi's original recorded vocals, and KINO plays live alongside them. No singer impersonates him.
   - q: How do I get to Coca-Cola Arena by public transport?
@@ -44,11 +44,12 @@ draft: false
 eventVerifiedOn: '2026-12-23'
 eventOffers:
   url: https://coca-cola-arena.com/music/2129/kino-band
+updatedDate: '2026-12-31'
 ---
 
-## A voice from 1990, a band on stage tonight
+## A voice from 1990, a band on stage
 
-Viktor Tsoi died in 1990, and his voice still leads this show. KINO's concert is built around his original recorded vocals, and the band plays live underneath them. On January 6, 2027, that format comes to Coca-Cola Arena in Dubai.
+Viktor Tsoi died in 1990, and his voice still leads this show. KINO's concert is built around his original recorded vocals, and the band plays live underneath them. On January 6, 2027, that format comes to Coca-Cola Arena in Dubai. Doors open at 7pm and the concert starts at 8pm.
 
 That makes the night stranger and more moving than an ordinary tribute act. Nobody impersonates Tsoi. The baritone you hear is his, with that flat, unhurried delivery, and the guitars and drums around it are happening in the room.
 
@@ -80,8 +81,10 @@ This crowd knows every word. People sing along from the first chorus, often loud
 
 A few things are typical of concerts at this venue:
 
-- **Security screening** at the entrance, with bag checks. Large bags and professional cameras are generally not allowed.
+- **Security screening** at the entrance, with bag checks. Backpacks are banned, and other bags must be no larger than 30cm by 30cm. 
 - **Digital tickets** on phones are the norm, so attendees keep their battery charged for the gate.
+- **Children under 16** must be accompanied by an adult aged 18 or over.
+- **Re-entry** is not allowed once you leave the arena.
 - **Card and phone payments** work at the food and drink counters. Dubai is a near-cashless city for this kind of spending.
 - **Dress** is casual. Black band T-shirts with Tsoi's face are the unofficial uniform.
 

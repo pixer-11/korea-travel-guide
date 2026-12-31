@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: manila-fiesta-senor-feast-of-the-black-nazarene-traslacion
-srcHash: 'a17a2c3ea68d'
-title: 'Fiesta Señor / Fiesta del Nazareno Negro (Traslación): fechas, entradas y lugar (Manila)'
-description: La Fiesta Señor o Fiesta del Nazareno Negro (Traslación) es el 9 de enero de 2027 en Quiapo (Manila). Ese día, los devotos acompañan al Nazareno Negro por las calles hasta la Iglesia de Quiapo.
-quickAnswer: La Fiesta Señor o Fiesta del Nazareno Negro (Traslación) es el 9 de enero de 2027 en Quiapo (Manila). Ese día, los devotos acompañan al Nazareno Negro por las calles hasta la Iglesia de Quiapo. No hay entradas, porque se trata de una procesión católica gratuita que recorre la vía pública. Lo habitual es que dure desde primera hora de la mañana hasta bien entrada la noche, entre multitudes muy compactas.
+srcHash: 'cfad72d38cfe'
+title: 'Fiesta del Nazareno Negro (Traslación): fechas, entradas y lugar (Manila)'
+description: La Fiesta del Nazareno Negro (Traslación) es el 9 de enero de 2027 en Quiapo (Manila). Ese día, los devotos acompañan al Nazareno Negro por las calles hasta la Iglesia de Quiapo.
+quickAnswer: La Fiesta del Nazareno Negro (Traslación) es el 9 de enero de 2027 en Quiapo (Manila). Ese día, los devotos acompañan al Nazareno Negro por las calles hasta la Iglesia de Quiapo. No hay entradas, porque se trata de una procesión católica gratuita que recorre la vía pública. Lo habitual es que dure desde primera hora de la mañana hasta bien entrada la noche, entre multitudes muy compactas.
 faq:
   - q: ¿Cuándo es la Traslación del Nazareno Negro en 2027?
     a: La fecha de la edición de 2027 es el 9 de enero, día de la fiesta del Nazareno Negro. La procesión suele arrancar a primera hora de la mañana y prolongarse hasta bien entrada la noche.
@@ -24,7 +24,7 @@ La Traslación es una procesión de devotos a pie que se prolonga durante toda u
 
 En el centro de todo está la propia imagen: un Cristo de piel oscura, arrodillado bajo el peso de la cruz. Viaja sobre unas *andas* con ruedas, de las que la multitud tira mediante dos largas sogas. Los devotos lanzan toallas y pañuelos a los hombres que van subidos en el carro; estos los frotan contra la imagen y se los devuelven.
 
-Los frailes agustinos recoletos trajeron la imagen desde México a comienzos del siglo XVII. La procesión rememora su traslado en 1787 desde Bagumbayan, el actual Parque Rizal, hasta Quiapo. De ese cambio de lugar procede el nombre de *traslación*.
+Los frailes agustinos recoletos trajeron la imagen desde México a comienzos del siglo XVII. La procesión conmemora el traslado de la imagen desde la iglesia de los agustinos recoletos en Intramuros hasta la Iglesia de Quiapo, entre 1767 y 1787. De ese cambio de lugar procede el nombre de *traslación*.
 
 ## De la Luneta a la Iglesia de Quiapo
 

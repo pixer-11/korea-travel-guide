@@ -1,6 +1,6 @@
 ---
 title: 'JEONGHAN X JOSHUA (SEVENTEEN) Taipei: Dates, Tickets & Venue (Taipei)'
-description: 'JEONGHAN X JOSHUA (SEVENTEEN) Taipei dates are January 8, 9 and 10, 2027, at Taipei Arena, and tickets were in heavy demand: the January 8 show was added after the January 9–10 tickets sold out immediately.'
+description: JEONGHAN X JOSHUA (SEVENTEEN) Taipei dates are January 8, 9 and 10, 2027, at Taipei Arena, with January 8 added to the original two dates.
 country: Taiwan
 region: Taipei
 category: event
@@ -28,24 +28,24 @@ gallery: []
 tags:
   - taipei
   - event
-quickAnswer: 'JEONGHAN X JOSHUA (SEVENTEEN) Taipei dates are January 8, 9 and 10, 2027, at Taipei Arena, and tickets were in heavy demand: the January 8 show was added after the January 9–10 tickets sold out immediately. The tour name is ''JOURNEY INTO [DREAMING] - TAIPEI'', and the arena is beside Exit 2 of Taipei Arena MRT Station on the green Songshan–Xindian Line.'
+quickAnswer: JEONGHAN X JOSHUA (SEVENTEEN) Taipei dates are January 8, 9 and 10, 2027, at Taipei Arena, with January 8 added to the original two dates. The tour name is 'JOURNEY INTO [DREAMING] - TAIPEI', and the arena is beside Exit 2 of Taipei Arena MRT Station on the green Songshan–Xindian Line.
 faq:
   - q: What are the JEONGHAN X JOSHUA Taipei dates?
-    a: The dates are January 8, 9 and 10, 2027, all at Taipei Arena. January 8 was added after the January 9–10 tickets sold out immediately.
+    a: The dates are January 8, 9 and 10, 2027, all at Taipei Arena. The extra show on January 8 starts at 7pm, the January 9 show at 6pm and the January 10 show at 5pm. Doors open 90 minutes before each show.
   - q: How do I get to Taipei Arena by MRT?
     a: Take the green Songshan–Xindian Line to Taipei Arena Station (G17). Exit 2 comes up beside the arena. Nanjing Fuxing Station, on the Brown and Green lines, is about a 10-minute walk away.
   - q: What should I bring to the concert?
-    a: Most fans bring the official SEVENTEEN lightstick, an EasyCard for the MRT, and a printed or digital ticket. The organiser sets the bag and camera rules for the show.
+    a: Most fans bring the official SEVENTEEN lightstick and an EasyCard for the MRT. If you booked through Ticket Plus, collect your paper ticket at a 7-Eleven ibon kiosk and bring matching original photo ID. Overseas visitors must bring the original passport matching the name and number on their ticket. The organiser sets the bag and camera rules for the show.
   - q: Where do fans usually stay for Taipei Arena shows?
     a: Visitors commonly stay along the green MRT line or around Zhongshan. Both give a direct ride to Taipei Arena Station and back after the encore.
   - q: What is near Taipei Arena?
-    a: Songshan Airport is a short ride north. Raohe Night Market is a short taxi east. The streets around Minsheng and Fuxing North Road have plenty of late-opening food and drink spots.
+    a: Songshan Airport is a short ride north. Raohe Night Market is a short taxi ride east. The streets around Minsheng and Fuxing North Road have plenty of late-opening food and drink spots.
 aiGenerated: true
 draft: false
 eventOrganizer:
   name: iMe
   url: https://ime.co/blog/tour/jeonghan-x-joshua-journey-into-dreaming-taipei/
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 eventOffers:
   url: https://weverse.io/seventeen/notice/40396
 ---
@@ -54,7 +54,7 @@ eventOffers:
 
 The dates are January 8, 9 and 10, 2027. The show is 'JOURNEY INTO [DREAMING] - TAIPEI', a unit stage from SEVENTEEN's Jeonghan and Joshua. All three nights are at Taipei Arena.
 
-Taipei originally had two dates, January 9 and 10. Those tickets sold out immediately, so a third show on January 8 was added. That tells you the demand. Every night is a full house of CARATs, not a casual crowd that wandered in.
+Taipei originally had two dates, January 9 and 10. A third show was added on January 8. Doors open at 5:30pm on January 8, 4:30pm on January 9 and 3:30pm on January 10. The shows start at 7pm, 6pm and 5pm respectively.
 
 ## Inside Taipei Arena
 
@@ -69,7 +69,7 @@ Getting there is simple:
 
 ## How CARAT nights run in Taipei
 
-Most fans pay for the MRT with an EasyCard. It also works at 7-Eleven and FamilyMart, where you can grab a pre-show onigiri or drink. Taiwanese ticket platforms commonly let buyers print paper tickets at convenience-store kiosks such as 7-Eleven's ibon. Plenty of fans carry a printed ticket even when they have a digital one.
+Most fans pay for the MRT with an EasyCard. It also works at 7-Eleven and FamilyMart, where you can grab a pre-show onigiri or drink. Taiwanese ticket platforms commonly let buyers print paper tickets at convenience-store kiosks such as 7-Eleven's ibon. For these shows, Ticket Plus customers must collect their paper tickets at a 7-Eleven ibon kiosk. Collection opens at 9am on January 3, 4 and 5 for the January 8, 9 and 10 shows respectively.
 
 At K-pop shows in Taipei, fans tend to:
 - Bring the official SEVENTEEN lightstick (the CARAT bong), which usually syncs to the stage lighting during the show.
@@ -83,4 +83,4 @@ The organiser publishes door times, entry rules and the bag policy. Running time
 
 When the show ends, roughly 15,000 people head for Exit 2 at once. Many fans let the first wave clear by walking ten minutes to Nanjing Fuxing instead. Others wait it out in the Minsheng and Fuxing North Road area, where late-opening noodle shops and bubble tea counters stay busy after arena nights.
 
-Visitors from out of town usually stay along the green line or near Zhongshan Station. Both areas give a quick, direct ride back after the show. Raohe Night Market is a short taxi east and makes an easy stop on the free daytime before or between shows.
+Visitors from out of town usually stay along the green line or near Zhongshan Station. Both areas give a quick, direct ride back after the show. Raohe Night Market is a short taxi ride east and makes an easy stop if you have a free evening.

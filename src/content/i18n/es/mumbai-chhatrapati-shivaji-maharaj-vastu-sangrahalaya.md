@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: mumbai-chhatrapati-shivaji-maharaj-vastu-sangrahalaya
-srcHash: 'e74e20ec696b'
+srcHash: 'c34688ffb519'
 title: 'Chhatrapati Shivaji Maharaj Vastu Sangrahalaya: guía de viaje de Bombay'
 description: En el barrio de Fort, a unos 10 minutos a pie de la estación de metro Hutatma Chowk, se alza el Chhatrapati Shivaji Maharaj Vastu Sangrahalaya (antiguo Prince of Wales Museum), instalado en un edificio de cúpula indosarraceno.
-quickAnswer: En el barrio de Fort, a unos 10 minutos a pie de la estación de metro Hutatma Chowk, se alza el Chhatrapati Shivaji Maharaj Vastu Sangrahalaya (antiguo Prince of Wales Museum), instalado en un edificio de cúpula indosarraceno. Para recorrer con calma las galerías de escultura, artes decorativas e historia natural conviene reservar entre 1,5 y 2,5 horas. Como se trata de uno de los museos más visitados de Bombay y no de un rincón escondido, lo mejor es ir un día laborable por la mañana para evitar las multitudes de los autobuses turísticos. Antes de ir, conviene confirmar los horarios y el precio de la entrada, ya que ambos cambian de vez en cuando.
+quickAnswer: En el barrio de Fort, a unos 10 minutos a pie de la estación de metro Hutatma Chowk, se alza el Chhatrapati Shivaji Maharaj Vastu Sangrahalaya (antiguo Prince of Wales Museum), instalado en un edificio de cúpula indosarraceno. Para recorrer con calma las galerías de escultura, artes decorativas e historia natural conviene reservar entre 1,5 y 2,5 horas. Como se trata de uno de los museos más visitados de Bombay y no de un rincón escondido, lo mejor es ir un día laborable por la mañana para evitar las multitudes de los autobuses turísticos. El museo abre de 10:15 a 18:00 y la taquilla cierra a las 17:45.
 faq:
   - q: ¿Cómo se llega al museo en tren?
     a: La estación de metro más cercana es Hutatma Chowk, en la línea 3, a unos 10 minutos a pie. Si se llega en tren suburbano o de larga distancia a Chhatrapati Shivaji Maharaj Terminus (CSMT, aún conocida como CST), hay que caminar entre 20 y 25 minutos hacia el sur por Mahatma Gandhi Road hasta Lion Gate, en Fort.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
     a: Conviene calcular entre 1,5 y 2,5 horas, tiempo suficiente para recorrer sin prisas las galerías de escultura de la planta baja y las salas de pintura en miniatura del piso superior.
   - q: ¿Cuál es el momento menos concurrido para visitarlo?
-    a: Las mañanas de los días laborables, poco después de la apertura, son las más tranquilas; por las tardes y los fines de semana aumenta la afluencia de grupos turísticos y familias, ya que se trata de uno de los museos más visitados de Bombay.
+    a: Las mañanas de los días laborables, poco después de la apertura, son las más tranquilas. Por las tardes y los fines de semana aumenta la afluencia de grupos turísticos y familias, ya que se trata de uno de los museos más visitados de Bombay.
   - q: ¿Cuánto cuesta la entrada?
-    a: El precio de la entrada se revisa periódicamente, así que conviene confirmarlo en la taquilla o en las listas oficiales del museo antes de ir, en lugar de fiarse de fuentes antiguas.
+    a: El precio actual de la entrada se puede consultar en la taquilla o en la web del museo.
   - q: ¿Qué más hay cerca?
     a: La Puerta de la India (Gateway of India), Colaba Causeway y el barrio artístico de Kala Ghoda quedan todos a poca distancia a pie, lo que convierte a este museo en un buen punto de partida para una caminata cultural de medio día por el sur de Bombay.
 ---
@@ -30,20 +30,20 @@ La colección se organiza, de manera flexible, en tres grandes secciones temáti
 
 Las galerías de escultura de la planta baja son, sin duda, el motivo principal para visitar el museo: figuras talladas y fragmentos de templos dispuestos de forma que se puede caminar alrededor de ellos, observando cómo la luz de los altos ventanales va cambiando las sombras sobre la piedra.
 
-En el piso superior, las salas de pintura en miniatura premian a quien se toma su tiempo: son obras de formato pequeño, pensadas para observarse de cerca, casi pegado al cristal, y no para verse de un vistazo desde lejos. Si se es selectivo, basta con calcular entre 1,5 y 2 horas; para leer los textos de sala en cada ala, conviene acercarse más a las 2,5 horas.
+En el piso superior, las salas de pintura en miniatura premian a quien se toma su tiempo: son obras de formato pequeño, pensadas para observarse de cerca, casi pegado al cristal, y no para verse de un vistazo desde lejos. Si se elige de antemano qué ver, basta con calcular entre 1,5 y 2 horas. Para leer los textos de sala de cada ala, conviene reservar cerca de 2,5 horas. Es posible que algunas galerías estén cerradas por obras durante la visita.
 
 ## Por qué atrae tantas visitas
-Con una calificación de 4,6 sobre casi 40.000 reseñas, este museo se ha consolidado como uno de los grandes referentes culturales de Bombay, no como un secreto bien guardado. Por eso conviene contar con compartir las salas con grupos escolares, excursiones turísticas internacionales y familias que aprovechan el fin de semana. Y esa popularidad está bien ganada: la combinación de arquitectura, profundidad de la colección y ubicación céntrica lo convierte en una parada casi obligada durante el primer o segundo día de visita a la ciudad.
+Este es uno de los espacios culturales más populares de Bombay. Por eso conviene contar con compartir las salas con grupos escolares, excursiones turísticas internacionales y familias que aprovechan el fin de semana. Y esa popularidad está bien ganada: la combinación de arquitectura, profundidad de la colección y ubicación céntrica lo convierte en una parada casi obligada durante el primer o segundo día de visita a la ciudad.
 
 No hay que esperar tranquilidad ni soledad en las galerías, pero sí una calidad y una escala que justifican de sobra la afluencia.
 
 ## Cuándo ir
-Las mañanas, justo después de la apertura, son sistemáticamente más tranquilas que las tardes, cuando suelen llegar en grupo los autobuses turísticos procedentes de los hoteles de Marine Drive y Colaba. Los días laborables tienen menos afluencia que los fines de semana. Los meses más frescos de Bombay, de noviembre a febrero, hacen mucho más agradable tanto la caminata desde la CST como la espera en el patio exterior, sin sombra, en comparación con la humedad de abril a junio o las fuertes lluvias de julio y agosto.
+Las mañanas, justo después de la apertura, son sistemáticamente más tranquilas que las tardes, cuando suelen llegar en grupo los autobuses turísticos procedentes de los hoteles de Marine Drive y Colaba. Los días laborables tienen menos afluencia que los fines de semana. El museo cierra el 26 de enero, el 1 de mayo, el 15 de agosto y el 2 de octubre. El resto de los días, la taquilla cierra a las 17:45, quince minutos antes que el museo. Los meses más frescos de Bombay, de noviembre a febrero, hacen mucho más agradable tanto la caminata desde la CST como la espera en el patio exterior, sin sombra, en comparación con la humedad de abril a junio o las fuertes lluvias de julio y agosto.
 
 ## Cómo visitarlo como un local
-Conviene comprar la entrada directamente en la taquilla en lugar de entretenerse en la puerta de acceso, ya que las colas se forman muy rápido en cuanto llega un autobús turístico; llegar dentro de la primera hora tras la apertura es, sin duda, la mejor forma de evitar aglomeraciones tanto en la ventanilla como en la primera galería. La mayoría de los locales y visitantes habituales pagan en la taquilla con tarjeta o UPI, sin llevar grandes sumas en efectivo, aunque conviene tener algunos billetes pequeños para el guardarropa, donde suele ser obligatorio dejar bolsos y mochilas grandes antes de entrar.
+Conviene comprar la entrada directamente en la taquilla en lugar de entretenerse en la puerta de acceso. En cuanto bajan los pasajeros de un autobús turístico, las colas se forman muy rápido, así que llegar durante la primera hora tras la apertura es la mejor forma de evitar aglomeraciones tanto en la ventanilla como en la primera galería. La mayoría de los locales y visitantes habituales pagan en la taquilla con tarjeta o UPI, sin llevar grandes sumas en efectivo, aunque conviene tener algunos billetes pequeños para el guardarropa, donde es obligatorio dejar las mochilas, los maletines para portátiles, los bolsos grandes y el equipaje antes de entrar.
 
-Las normas sobre fotografía y las tarifas por uso de cámara han cambiado varias veces a lo largo de los años, así que es mejor preguntar en el mostrador y no dar nada por sentado; lo mismo ocurre con el precio de la entrada, que conviene confirmar el mismo día en lugar de fiarse de una entrada de blog antigua.
+Conviene preguntar en el mostrador por las normas vigentes sobre fotografía, las tarifas por el uso de la cámara y el precio de la entrada.
 
 El error más común entre los visitantes es tratar este lugar como una foto rápida de 20 minutos solo por su fachada: el verdadero valor está en las galerías de escultura y de pintura en miniatura, que necesitan tiempo sin prisas para apreciarse de verdad.
 

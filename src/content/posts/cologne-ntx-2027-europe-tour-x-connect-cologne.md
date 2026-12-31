@@ -26,10 +26,10 @@ gallery: []
 tags:
   - cologne
   - event
-quickAnswer: NTX 2027 Europe Tour X:CONNECT - Cologne is on January 15, 2027, at Kantine, a concert venue on the north side of Cologne. It is one of the German stops on the K-pop boy group's X:Connect European run, and Munich is the other German city on the tour. The tour promoter and the venue publish ticket information and show times in their event listings.
+quickAnswer: NTX 2027 Europe Tour X:CONNECT - Cologne is on January 15, 2027, at Kantine, a concert venue on the north side of Cologne. It is one of the German stops on the K-pop boy group's X:Connect European run, and Munich is the other German city on the tour. Doors open at 7pm and the concert starts at 7:30pm.
 faq:
   - q: When and where is the NTX X:CONNECT concert in Cologne?
-    a: The Cologne date is January 15, 2027, and the venue is Kantine, a concert hall on Neusser Landstraße in the north of the city.
+    a: The Cologne date is January 15, 2027, and the venue is Kantine, a concert hall on Neusser Landstraße in the north of the city. Doors open at 7pm and the concert starts at 7:30pm.
   - q: How do I get to Kantine from Cologne's main station?
     a: From Köln Hauptbahnhof, KVB trams and buses run north towards Nippes and Niehl. The KVB journey planner and DB Navigator app show the route to Neusser Landstraße. After shows, many fans share taxis because late trams run less often.
   - q: Is NTX playing anywhere else in Germany on this tour?
@@ -43,6 +43,7 @@ draft: false
 eventOrganizer:
   name: Q:U Entertainment
   url: https://www.qu-entertainment.com
+updatedDate: '2026-12-31'
 ---
 
 ## A club-sized night for NTX in Cologne
@@ -57,7 +58,7 @@ A room this size puts you much closer to the stage than a K-pop arena show would
 
 Kantine is on Neusser Landstraße, north of the city centre and away from the Altstadt and the cathedral. The venue regularly hosts touring bands and club nights, so it already runs a busy concert calendar.
 
-Expect a concert hall and not a theatre. Seating plans and ticket categories for the NTX night are set out on the ticket listing for the show, and that listing is the only reliable source for them.
+Expect a concert hall and not a theatre. VIP packages and fan-event add-ons require a separate general admission ticket for the Cologne show. Children under six cannot attend, and those aged 6 to 13 need a guardian, hearing protection and their own ticket. Visitors aged 14 or 15 need written parental consent and a copy of a parent's ID.
 
 ## Getting to the north side in January
 
@@ -73,7 +74,7 @@ Mid-January in Cologne is usually cold, grey and damp, and outdoor queues feel l
 
 ## Queueing, lightsticks and the German concert routine
 
-At club-sized K-pop shows, the fans most set on the front rows usually join the queue hours before doors, especially for standing tickets. Fans tend to organise the line among themselves, and in Germany people expect you to keep your place, so cutting in draws comments quickly.
+At club-sized K-pop shows, the fans most set on the front rows usually join the queue hours before doors, especially for standing tickets. Fans tend to organise the line among themselves, and in Germany people expect you to keep your place, so cutting in draws comments quickly. For VIP entry, only the number on the official VIP pass counts.
 
 Some habits that make the night smoother:
 

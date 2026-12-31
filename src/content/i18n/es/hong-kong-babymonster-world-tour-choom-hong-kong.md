@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: hong-kong-babymonster-world-tour-choom-hong-kong
-srcHash: '99f185b06310'
+srcHash: 'e7ea1e97c67c'
 title: 'BABYMONSTER World Tour: CHOOM (Hong Kong): fechas, entradas y recinto (Hong Kong)'
 description: 'Del 8 al 10 de enero de 2027, BABYMONSTER World Tour: CHOOM (Hong Kong) llega al AsiaWorld-Arena, dentro del AsiaWorld-Expo, junto al Aeropuerto Internacional de Hong Kong, en la isla de Lantau.'
-quickAnswer: 'Del 8 al 10 de enero de 2027, BABYMONSTER World Tour: CHOOM (Hong Kong) llega al AsiaWorld-Arena, dentro del AsiaWorld-Expo, junto al Aeropuerto Internacional de Hong Kong, en la isla de Lantau. Para llegar, lo más cómodo es el Airport Express del MTR hasta la estación AsiaWorld-Expo, que deja al público a las puertas del recinto. La mayoría de los fans se aloja en Tung Chung o en los hoteles del aeropuerto, así el regreso de madrugada es corto.'
+quickAnswer: 'Del 8 al 10 de enero de 2027, BABYMONSTER World Tour: CHOOM (Hong Kong) llega al AsiaWorld-Arena, dentro del AsiaWorld-Expo, junto al Aeropuerto Internacional de Hong Kong, en la isla de Lantau. Para llegar, lo más cómodo es tomar el Airport Express del MTR hasta la estación AsiaWorld-Expo, justo al lado del recinto. La mayoría de los fans se aloja en Tung Chung o en los hoteles del aeropuerto, así el regreso de madrugada es corto.'
 faq:
   - q: ¿Cuándo y dónde es el concierto CHOOM de BABYMONSTER en Hong Kong?
-    a: Son tres conciertos, el viernes 8 de enero de 2027 a las 20:00, y el sábado 9 y el domingo 10 a las 18:00. Se celebran en el AsiaWorld-Arena, el pabellón más grande del AsiaWorld-Expo, situado en Chek Lap Kok, junto al Aeropuerto Internacional de Hong Kong.
+    a: Los tres conciertos son en el AsiaWorld-Arena, el viernes 8 de enero de 2027 a las 20:00 y el sábado 9 y el domingo 10 a las 18:00. Es el pabellón más grande del AsiaWorld-Expo, situado en Chek Lap Kok, junto al Aeropuerto Internacional de Hong Kong.
   - q: ¿Cómo se llega al AsiaWorld-Arena?
     a: Tome el Airport Express del MTR hasta la estación AsiaWorld-Expo, justo al lado de los pabellones. La opción más económica es la línea Tung Chung hasta la estación de Tung Chung y, desde allí, un breve trayecto en autobús o en taxi hasta la isla del aeropuerto.
   - q: ¿Dónde se venden las entradas?
@@ -28,9 +28,9 @@ El propio nombre de la gira ya da una pista. En coreano, *choom* (춤) significa
 
 El recinto es un único pabellón rectangular de enormes dimensiones. Tiene una pista llana y gradas elevadas en los laterales, sin anfiteatros superpuestos. Esta distribución condiciona mucho la experiencia.
 
-- **Las entradas de pista** son aquí con asiento. AsiaWorld-Expo indica que todas las localidades de estos conciertos son de asiento.
+- **Las entradas de pista** son aquí con asiento. Todas las localidades de estos conciertos son de asiento y los menores de tres años no pueden entrar.
 - **Los asientos laterales** están en gradas inclinadas. Desde ahí se aprecia con claridad toda la formación, algo muy adecuado para un grupo centrado en el baile.
-- **El vestíbulo** rodea el perímetro exterior del pabellón. Allí se concentran los puestos de merchandising y de comida, además de los aseos.
+- **El vestíbulo** rodea el perímetro exterior del pabellón. Allí se concentran los puestos de merchandising y de comida, además de los aseos. Si sale del pabellón, solicite una ficha de reingreso y conserve su entrada original para poder volver a entrar.
 
 El pabellón se concibió para ferias comerciales, no para la ópera. El sonido es potente y se siente en el cuerpo más que en los matices, y en cuanto se apagan las luces de sala, el recinto queda completamente a oscuras.
 
@@ -44,7 +44,7 @@ La alternativa más económica es tomar la línea Tung Chung hasta la estación 
 
 ## Dónde se venden las entradas
 
-Las entradas para los tres conciertos de Hong Kong se venden en Cityline, y la venta se abrió el 25 de septiembre de 2026. Es ese vendedor, y no el propio AsiaWorld-Expo, quien publica los planos de asientos, los nombres de las zonas y las normas de acceso.
+Las entradas para los tres conciertos de Hong Kong se venden en Cityline, y la venta se abrió el 25 de septiembre de 2026. Cityline publica los planos de asientos y los nombres de las zonas. En la entrada se revisan los bolsos y las mochilas, y no se permite acceder al pabellón con objetos de más de 38 × 30 × 20 cm, paraguas largos, cámaras profesionales ni equipos de grabación.
 
 La reventa es donde los fans suelen llevarse los peores disgustos. Las capturas de pantalla de códigos QR, las transferencias a través de redes sociales y las supuestas entradas «sobrantes» que se ofrecen a la puerta del recinto son las estafas habituales en los conciertos de Hong Kong. Quienes pagan mediante el sistema de reventa o transferencia de la propia plataforma oficial se ahorran el problema.
 
@@ -54,7 +54,7 @@ Algunas costumbres locales hacen la noche más llevadera.
 
 - **Pague con la tarjeta Octopus.** Sirve para el MTR, los autobuses, las tiendas de conveniencia y la mayoría de los puestos de comida. En los torniquetes del MTR también se aceptan tarjetas bancarias sin contacto, y en los quioscos es habitual pagar con Alipay HK y WeChat Pay.
 - **Si tiene el lightstick oficial, llévelo.** Los fans de BABYMONSTER, conocidos como MONSTIEZ, usan el lightstick oficial del grupo. En muchos conciertos de K-pop estos dispositivos se sincronizan con la iluminación del escenario, algo que solo funciona con el modelo auténtico.
-- **Cuente con recibir regalos a la entrada.** Junto a los accesos, los fans suelen repartir photocards, pegatinas y pequeños obsequios hechos a mano. Lo normal es aceptarlos con amabilidad, y mucha gente lleva algunos detalles propios para intercambiar.
+- **Infórmese sobre las normas para repartir regalos.** AsiaWorld-Expo prohíbe repartir photocards, pegatinas y otros artículos sin permiso en todo el recinto.
 - **No camine por las escaleras mecánicas.** Quédese a cualquiera de los dos lados y sujétese al pasamanos.
 
 El idioma local es el cantonés, pero toda la señalización del MTR y de los pabellones del recinto ferial está también en inglés. El personal de los accesos suele pasar al inglés sin ningún problema.

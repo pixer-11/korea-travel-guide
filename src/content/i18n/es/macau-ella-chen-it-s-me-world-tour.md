@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: macau-ella-chen-it-s-me-world-tour
-srcHash: '7f1e6b83d393'
+srcHash: 'c7214b76a1bc'
 title: 'Ella Chen - It''s Me World Tour en Macao: fechas, entradas y recinto'
 description: La gira It's Me World Tour de Ella Chen llega a The Venetian Arena, en The Venetian Macao, el 9 y el 10 de enero de 2027. Las entradas para ambas noches se venden en cotaiticketing.com.
 quickAnswer: La gira It's Me World Tour de Ella Chen llega a The Venetian Arena, en The Venetian Macao, el 9 y el 10 de enero de 2027. Las entradas para ambas noches de 2027 se venden en cotaiticketing.com. El pabellón está dentro de The Venetian, en el Cotai Strip, así que la mayoría del público aprovecha para cenar en las Grand Canal Shoppes antes del concierto. Para ir y volver de los pasos fronterizos y de las terminales marítimas, lo habitual es usar los autobuses lanzadera de Sands.
 faq:
   - q: ¿Cuándo y dónde actúa Ella Chen con su It's Me World Tour en Macao?
-    a: Las fechas de la parada en Macao son el 9 y el 10 de enero de 2027. El escenario es The Venetian Arena, dentro de The Venetian Macao, en el Cotai Strip.
+    a: Las fechas de la parada en Macao son el 9 y el 10 de enero de 2027. El escenario es The Venetian Arena, dentro de The Venetian Macao, en el Cotai Strip. El concierto del sábado es a las 20:00 y el del domingo a las 19:00.
   - q: ¿Dónde se venden las entradas?
-    a: La venta corre a cargo de Cotai Ticketing, tanto en cotaiticketing.com como en sus taquillas dentro del complejo. The Venetian Macao también incluye el espectáculo en su página de ocio de venetianmacao.com. Los planos de asientos y las categorías de precios figuran en cotaiticketing.com.
+    a: Compra las entradas a través de Cotai Ticketing en cotaiticketing.com y recógelas en sus taquillas dentro del complejo. The Venetian Macao también incluye el espectáculo en su página de ocio de venetianmacao.com. Puedes consultar el plano de asientos en cotaiticketing.com.
   - q: ¿Cómo se llega a The Venetian Arena desde Hong Kong?
     a: Los ferris de Cotai Water Jet llegan hasta la Terminal Marítima de Taipa (Taipa Ferry Terminal), y también hay autobuses que cruzan el puente Hong Kong-Zhuhai-Macao hasta el puesto fronterizo de Macao. Desde cualquiera de los dos puntos, un autobús lanzadera de Sands o un taxi le dejan en The Venetian. Al taxista basta con decirle 威尼斯人.
   - q: ¿Actúa Ella Chen junto a S.H.E?
@@ -20,7 +20,7 @@ faq:
 
 ## Dos noches con Ella en el Cotai Strip
 
-Macao acoge durante dos noches la gira en solitario de Ella Chen. Las fechas de It's Me World Tour en The Venetian Arena son el 9 y el 10 de enero de 2027. La organización de esta parada corresponde a The Venetian Macao, que la vende dentro de su propia programación de ocio.
+Macao acoge durante dos noches la gira en solitario de Ella Chen. Las citas de It's Me World Tour en The Venetian Arena son el sábado 9 de enero de 2027 a las 20:00 y el domingo 10 de enero a las 19:00. La organización de esta parada corresponde a The Venetian Macao, que la vende dentro de su propia programación de ocio.
 
 Para quienes crecieron escuchando el mandopop de los años 2000, su nombre pesa. Ella es la tercera integrante de S.H.E, el trío taiwanés que formó con Selina y Hebe. El grupo debutó en 2001 y regaló al mundo de habla china canciones como «Super Star» y «Chinese» (中國話). Su carrera en solitario arrancó en 2015 con el álbum *Why Not*.
 
@@ -36,7 +36,7 @@ El público suele mezclar a residentes de Macao, gente de Hong Kong y seguidores
 
 The Venetian Macao incluye el espectáculo en su página de ocio de venetianmacao.com. Las entradas para las dos noches se venden a través de Cotai Ticketing, en cotaiticketing.com. Se trata de la taquilla oficial del grupo Sands para los conciertos de todos sus complejos de Cotai.
 
-En cotaiticketing.com y en las taquillas del complejo figuran los planos de asientos, las categorías de precios, el horario de apertura de puertas y las normas del recinto sobre bolsos y grabaciones. Las entradas de reventa que se ofrecen en otros sitios no garantizan el acceso. Por ese motivo, quienes compran desde el extranjero suelen limitarse a la plataforma oficial.
+Consulta el plano de asientos, el horario de apertura de puertas y las normas sobre bolsos y grabaciones en cotaiticketing.com o en las taquillas del complejo. Las entradas de reventa que se ofrecen en otros sitios no garantizan el acceso. Por ese motivo, quienes compran desde el extranjero suelen limitarse a la plataforma oficial.
 
 ## Cómo llegar a The Venetian Macao
 
@@ -60,7 +60,7 @@ Para cambiar de aires durante el día, el pueblo de Taipa (Taipa Village) queda 
 
 En los recintos de Sands, la noche sigue sus propias rutinas, y los habituales las cumplen casi sin pensarlo.
 
-- **Acceso:** quienes tienen entradas físicas suelen recogerlas en las taquillas de Cotai Ticketing del complejo y luego hacen cola ante las puertas del pabellón. Los bolsos se revisan en la entrada.
+- **Acceso:** quienes tienen entradas físicas suelen recogerlas en las taquillas de Cotai Ticketing del complejo y luego hacen cola ante las puertas del pabellón. Los bolsos se revisan en la entrada y las normas generales del pabellón prohíben las mochilas, los bolsos grandes, los maletines y los paraguas. Si sales durante el concierto, el organizador y el recinto pueden impedirte volver a entrar.
 - **Pagos:** en todo el complejo se aceptan tanto la pataca de Macao como el dólar de Hong Kong, y en restaurantes y puestos de merchandising se puede pagar con tarjeta.
 - **Idioma:** la lengua local es el cantonés, aunque el personal pasa sin dificultad al mandarín y al inglés. El público de Ella grita y canta en mandarín.
 - **Merchandising:** los puestos oficiales están en el vestíbulo del pabellón. Los seguidores suelen acudir antes del concierto, porque después quedan pocas existencias.

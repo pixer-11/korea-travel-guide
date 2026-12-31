@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: kobe-jun-k-made-in-january-fan-concert-kobe
-srcHash: 'a831496ed40f'
+srcHash: '03faaa7394dd'
 title: '«Made in January», concierto para fans de JUN. K en Kobe: fechas, entradas y recinto'
-description: El concierto para fans «Made in January» de JUN. K en Kobe consta de dos funciones el 15 de enero de 2027 en el Kobe Bunka Hall (Hyogo Kobe Culture Hall). JYP Entertainment gestiona las entradas y los anuncios.
-quickAnswer: El concierto para fans «Made in January» de JUN. K en Kobe consta de dos funciones el 15 de enero de 2027 en el Kobe Bunka Hall (Hyogo Kobe Culture Hall). De las entradas y los anuncios se encarga JYP Entertainment. Esa fecha coincide con el cumpleaños de JUN. K. La sala se encuentra junto al parque Okurayama, a pocos pasos de la estación de Okurayama del metro municipal de Kobe.
+description: El concierto para fans «Made in January» de JUN. K en Kobe consta de dos funciones el 15 de enero de 2027 en el Kobe Bunka Hall (Hyogo Kobe Culture Hall). La organización corre a cargo de HUB JAPAN y la planificación, de JYP Entertainment.
+quickAnswer: El concierto para fans «Made in January» de JUN. K en Kobe consta de dos funciones el 15 de enero de 2027 en el Kobe Bunka Hall (Hyogo Kobe Culture Hall). La organización corre a cargo de HUB JAPAN y la planificación, de JYP Entertainment. Esa fecha coincide con el cumpleaños de JUN. K. La sala se encuentra junto al parque Okurayama, a pocos pasos de la estación de Okurayama del metro municipal de Kobe.
 faq:
   - q: ¿Cuándo y dónde es el concierto para fans «Made in January» de JUN. K en Kobe?
-    a: Son dos funciones el 15 de enero de 2027, día del cumpleaños de JUN. K, en el Kobe Bunka Hall (Hyogo Kobe Culture Hall), en el distrito de Chuo de Kobe.
+    a: Son dos funciones el 15 de enero de 2027, día del cumpleaños de JUN. K, en el Kobe Bunka Hall (Hyogo Kobe Culture Hall), en el distrito de Chuo de Kobe. La apertura de puertas es a las 13:30 para la función de las 14:30 y a las 17:15 para la de las 18:00.
   - q: ¿Quién organiza el concierto y dónde se publican los anuncios?
-    a: El organizador es JYP Entertainment, que anunció las funciones a través de las redes sociales oficiales de JUN. K y de un comunicado de prensa.
+    a: HUB JAPAN organiza el concierto y JYP Entertainment se encarga de la planificación. Las funciones se anunciaron a través de las redes sociales oficiales de JUN. K y de un comunicado de prensa.
   - q: ¿Cuál es la estación más cercana al Kobe Bunka Hall?
     a: La estación de Okurayama, de la línea Seishin-Yamate del metro municipal de Kobe, está a pocos minutos a pie. La estación JR de Kobe y la estación Kosoku Kobe quedan a unos 10 minutos andando.
   - q: ¿Hay otras fechas además de la de Kobe?
@@ -20,7 +20,7 @@ faq:
 
 ## Un cumpleaños sobre un escenario de Kobe
 
-Las dos funciones son el 15 de enero de 2027. Ese día JUN. K cumple años, de modo que a Kobe le corresponde la noche inaugural de «Made in January». Los conciertos los anunció JYP Entertainment, su agencia desde el debut de 2PM, mediante sus redes sociales oficiales y un comunicado de prensa.
+Las dos funciones son el 15 de enero de 2027, a las 14:30 y a las 18:00. La apertura de puertas es a las 13:30 y a las 17:15, respectivamente. Ese día JUN. K cumple años, de modo que a Kobe le corresponde la noche inaugural de «Made in January». Los conciertos los anunció JYP Entertainment, su agencia desde el debut de 2PM, mediante sus redes sociales oficiales y un comunicado de prensa.
 
 La gira sigue después en Tokio, con otras dos funciones el 30 de enero de 2027. En Kansai no hay más parada que Kobe, y por eso los seguidores de Osaka, Kioto y el oeste de Japón suelen considerarla su cita.
 
@@ -28,7 +28,7 @@ Un concierto para fans no equivale a una fecha de gira convencional. En los encu
 
 ## El Kobe Bunka Hall y cómo llegar
 
-El recinto es el Kobe Bunka Hall (Hyogo Kobe Culture Hall), una sala de conciertos municipal situada en el distrito de Chuo. Desde hace muchos años es parada habitual de los artistas de J-pop y K-pop que recorren Kansai. Cuenta con una sala principal de gran aforo y otra intermedia más pequeña, ambas con butacas fijas y numeradas.
+El recinto es el Kobe Bunka Hall (Hyogo Kobe Culture Hall), una sala de conciertos municipal situada en el distrito de Chuo. Desde hace muchos años es parada habitual de los artistas de J-pop y K-pop que recorren Kansai. Cuenta con una sala principal de gran aforo y otra intermedia más pequeña, ambas con butacas fijas y numeradas. Los niños de 4 años en adelante necesitan su propia entrada, al igual que los menores de esa edad que necesiten una butaca aparte.
 
 Cómo llegar:
 

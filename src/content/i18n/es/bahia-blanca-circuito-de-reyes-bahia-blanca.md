@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: bahia-blanca-circuito-de-reyes-bahia-blanca
-srcHash: '0841be84e0b6'
+srcHash: '88306557db68'
 title: 'Circuito de Reyes (Bahía Blanca): fechas, entradas y lugar (Bahía Blanca)'
 description: El Circuito de Reyes es una carrera nocturna de Bahía Blanca. Su 69.ª edición corresponde al 5 de enero de 2027, víspera del Día de Reyes en la Argentina.
-quickAnswer: El Circuito de Reyes es una carrera nocturna que recorre las calles de Bahía Blanca. La fecha de su 69.ª edición es el 5 de enero de 2027, víspera del Día de Reyes en la Argentina. No hay una distancia única, sino varias categorías. Se puede correr como participante o mirar gratis desde la vereda, así que no hace falta comprar ninguna entrada.
+quickAnswer: El Circuito de Reyes es una carrera nocturna que recorre las calles de Bahía Blanca. La fecha de su 69.ª edición es el 5 de enero de 2027, víspera del Día de Reyes en la Argentina. Todas las categorías comparten un recorrido de entre 8,5 y 8,75 km aproximadamente. Se puede correr como participante o mirar gratis desde la vereda, así que no hace falta comprar ninguna entrada.
 faq:
   - q: ¿Cuándo es el Circuito de Reyes de Bahía Blanca?
-    a: La 69.ª edición corresponde a la noche del 5 de enero de 2027. Es la víspera del Día de Reyes (la Epifanía), festividad de la que la carrera toma su nombre.
+    a: La largada de la 69.ª edición es el martes 5 de enero de 2027 a las 22:00, con largada y llegada frente al Teatro Municipal. Es la víspera del Día de Reyes (la Epifanía), festividad de la que la carrera toma su nombre.
   - q: ¿Hace falta entrada para ver la carrera?
-    a: No. El público mira gratis desde las veredas del recorrido. Solo los corredores se inscriben, y lo hacen a través del organizador, cuya información de inscripción detalla el costo, si lo hubiera.
+    a: No. El público mira gratis desde las veredas del recorrido. Solo los corredores necesitan inscribirse, a través de Bahía Corre, hasta las 19:00 del domingo 3 de enero.
   - q: ¿Pueden participar principiantes o niños?
-    a: La carrera tiene varias categorías, lo que suele significar opciones para distintas edades y niveles. Las categorías y distancias exactas figuran en la información que difunde el organizador.
+    a: Las categorías por edad comienzan a los 16 años. Todos los corredores hacen el mismo recorrido, de entre 8,5 y 8,75 km aproximadamente.
   - q: ¿Cómo se llega a Bahía Blanca?
     a: 'Hay tres opciones: volar al Aeropuerto Comandante Espora (BHI), viajar en micro de larga distancia hasta la terminal principal de la ciudad (desde Buenos Aires suele hacerse de noche) o recorrer en auto unos 650 km desde la capital por la Ruta Nacional 3.'
   - q: ¿Qué se puede hacer en los alrededores después de la carrera?
@@ -26,11 +26,11 @@ El Circuito de Reyes se corre justamente esa noche. Bahía Blanca mantiene la tr
 
 ## Cómo es la 69.ª edición
 
-Los datos son sencillos. La carrera corresponde a la noche del 5 de enero de 2027, en Bahía Blanca, y se divide en varias categorías.
+Los datos son sencillos. La largada es el 5 de enero de 2027 a las 22:00 en Bahía Blanca. Tanto la largada como la llegada son frente al Teatro Municipal.
 
-Esa estructura importa a la hora de decidir si participar. Una carrera nocturna con varias categorías suele contemplar distintas edades y niveles, de modo que no está reservada a los atletas federados. Las categorías, las distancias, los horarios de largada y el recorrido exactos los define el organizador, y es él quien los da a conocer.
+Las categorías por edad comienzan a los 16 años. La distancia es la misma para todas las categorías, de entre 8,5 y 8,75 km aproximadamente.
 
-La palabra «circuito» sugiere un trazado en vuelta, y ese tipo de carreras suele resultar muy cómodo para el público. Como los corredores pasan más de una vez por el mismo tramo, desde un solo punto de la vereda es posible verlos varias veces.
+Para ver tanto la largada como la llegada, párese frente al Teatro Municipal.
 
 ## Correr de noche en pleno enero bahiense
 
@@ -47,9 +47,9 @@ Correr bajo el alumbrado público también modifica lo que conviene llevar, tant
 
 ## Inscripción, categorías y la cuestión de las entradas
 
-Aunque la mayoría de las búsquedas mencionen entradas, no se trata de un espectáculo con boletería. En la Argentina, ver una carrera callejera no cuesta nada: basta con pararse en la vereda y alentar.
+No hace falta entrada para ver la carrera. En la Argentina, ver una carrera callejera no cuesta nada: basta con pararse en la vereda y alentar.
 
-Participar es otra cosa. Los corredores se inscriben en una categoría a través del organizador, y de ese trámite dependen el arancel, si lo hay, el lugar de retiro del kit y la fecha de cierre de inscripciones. La fuente autorizada sobre costos y plazos es la información de inscripción del propio organizador.
+Participar es otra cosa. Los corredores se inscriben a través de Bahía Corre hasta las 19:00 del domingo 3 de enero. El retiro del kit es en Ferreira, en Paseo del Sol, los días 2, 3 y 4 de enero de 11:00 a 19:00.
 
 Para los corredores locales, el retiro del kit suele ser parte del evento. Allí se entregan los dorsales y los chips de cronometraje, y allí también se comenta qué calles se cortan y a qué hora.
 

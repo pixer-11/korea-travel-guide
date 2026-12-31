@@ -26,7 +26,7 @@ tags:
 quickAnswer: The Al Hosn Festival dates are January 15–30, 2027, and the venue is the Al Hosn Cultural Site in downtown Abu Dhabi, around Qasr Al Hosn, the city's oldest stone building. It is an annual Emirati heritage and culture festival. Most visitors give it an evening of two to three hours and reach it by taxi, since Abu Dhabi has no metro.
 faq:
   - q: When is the Al Hosn Festival 2027?
-    a: The dates are January 15–30, 2027. It is an annual Emirati heritage and culture festival.
+    a: The dates are January 15–30, 2027. The festival runs from 4pm to 11pm on weekdays and from 4pm to midnight at weekends. The box office closes and last admission is at 10:30pm on weekdays and 11:30pm at weekends. It is an annual Emirati heritage and culture festival.
   - q: Where is the festival held?
     a: It's at the Al Hosn Cultural Site in downtown Abu Dhabi, around Qasr Al Hosn, between Sheikh Zayed the First Street and Sheikh Rashid Bin Saeed Street. The Cultural Foundation and the House of Artisans are on the same site.
   - q: How do I get to Al Hosn?
@@ -42,6 +42,7 @@ eventOrganizer:
   url: https://dct.gov.ae
 eventOffers:
   url: https://abu-dhabi.platinumlist.net/event-tickets/al-hosn-festival
+updatedDate: '2026-12-31'
 ---
 
 A white fort sits among glass office towers, and for a little over two weeks its forecourt fills with Emirati crafts, music and food. That is the Al Hosn Festival: an annual celebration of Emirati heritage, staged around the building where modern Abu Dhabi began.
@@ -102,6 +103,6 @@ The Corniche makes an easy follow-on for a walk by the water. To the west, Emira
 
 ## Tickets, schedule and where the details live
 
-The Department of Culture and Tourism – Abu Dhabi runs the Al Hosn Cultural Site and is the body behind the festival. The festival publishes entry arrangements, ticket prices and daily opening times for the 2027 edition through the official Al Hosn and Visit Abu Dhabi channels.
+The Department of Culture and Tourism – Abu Dhabi runs the Al Hosn Cultural Site and is the body behind the festival. Everyone needs a valid ticket to enter, and children aged 11 and under need a parent or guardian with them. The festival opens at 4pm and closes at 11pm on weekdays and midnight at weekends. The box office and admission close half an hour before the festival ends. Visitors who want to come back the same day pick up a wristband at the exit.
 
 What stays fixed is simple. The dates are January 15–30, 2027, and the venue is the Al Hosn Cultural Site, downtown, around the fort the city grew from.

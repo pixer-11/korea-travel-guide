@@ -31,14 +31,14 @@ gallery: []
 tags:
   - macau
   - event
-quickAnswer: 2027 FTISLAND CONCERT 'FTSODE' in Macau is a one-night show on January 9, 2027, at Broadway Macau on the Cotai side of Macau. The organiser is Broadway Macau, which also handles ticketing. Most fans reach the venue on the free Galaxy hotel shuttles from the ferry terminals, the border gate or the Hong Kong-Zhuhai-Macao Bridge port.
+quickAnswer: 2027 FTISLAND CONCERT 'FTSODE' in Macau is a one-night show on January 9, 2027, at Broadway Macau on the Cotai side of Macau. The show starts at 6pm at Broadway Theatre inside Broadway Macau. Most fans reach the venue on the free Galaxy hotel shuttles from the ferry terminals, the border gate or the Hong Kong-Zhuhai-Macao Bridge port.
 faq:
   - q: When and where is the FTISLAND 'FTSODE' concert in Macau?
-    a: The date is January 9, 2027, and the venue is Broadway Macau on Cotai, next to Galaxy Macau. Broadway Macau is also the organiser.
+    a: The show starts at 6pm on Saturday, January 9, 2027, at Broadway Theatre inside Broadway Macau on Cotai, next to Galaxy Macau.
   - q: How do I get to Broadway Macau from Hong Kong?
-    a: Most fans take the Hong Kong-Zhuhai-Macao Bridge shuttle bus or a ferry to Taipa Ferry Terminal. From either, free Galaxy resort shuttles run to Galaxy Macau, a short walk from Broadway. A passport is required to enter Macau.
+    a: Most fans take the Hong Kong-Zhuhai-Macao Bridge shuttle bus or a ferry to Taipa Ferry Terminal. From either, free Galaxy resort shuttles run to Galaxy Macau, a short walk from Broadway. Visitors need a passport to enter Macau, though Hong Kong permanent residents can use a valid Hong Kong smart identity card instead.
   - q: Where are tickets sold?
-    a: Ticketing is handled by the organiser, Broadway Macau. Seat maps and entry rules come from the organiser.
+    a: The organiser is WanXing Entertainment, and seat maps and entry rules come from there.
   - q: Where can I eat before the show?
     a: Broadway Food Street, the open-air row of Macanese and Asian street-food stalls on the ground floor of Broadway Macau, is the closest option. Taipa Village's Rua do Cunha is a short walk away.
   - q: Can I bring a camera?
@@ -47,11 +47,12 @@ aiGenerated: true
 draft: false
 eventOffers:
   url: https://www.galaxyticketing.com/
+updatedDate: '2026-12-31'
 ---
 
 ## One night, one band, one Cotai stage
 
-There is only one date. The 2027 FTISLAND CONCERT 'FTSODE' in Macau is on January 9, 2027. The venue is Broadway Macau, which is also the organiser.
+There is only one date. The 2027 FTISLAND CONCERT 'FTSODE' in Macau starts at 6pm on January 9, 2027. The venue is Broadway Theatre inside Broadway Macau.
 
 That makes the trip easy to plan around: a single evening, a single address. It also means fans flying in from Hong Kong, the mainland and further afield all arrive in the same few hours. On K-pop concert nights in Cotai, the shuttle stops typically fill with lightstick-carrying fans well before doors.
 
@@ -65,7 +66,7 @@ The fandom calls itself Primadonna. Many of them have followed the band for well
 
 Broadway Macau sits on Cotai, the reclaimed strip between Taipa and Coloane. It belongs to the Galaxy group and stands right beside Galaxy Macau, linked to it on foot. It is a smaller, lower-key property than the giant resorts across the road.
 
-Its performance space is the Broadway Theatre, a seated indoor hall within the complex. Outside, Broadway Food Street runs along the ground floor: an open-air row of Macanese, Cantonese and other Asian street-food stalls. Fans often eat there before the show, because it is the quickest food to the theatre doors.
+Its performance space is the Broadway Theatre, a seated indoor hall within the complex. Outside, Broadway Food Street runs along the ground floor: an open-air row of Macanese, Cantonese and other Asian street-food stalls. Fans often eat there before the show because it is so close to the theatre doors.
 
 ## Getting to Cotai on show day
 
@@ -76,7 +77,7 @@ Most visitors use the free shuttle buses run by the Galaxy resorts. They connect
 - **Border Gate** (Portas do Cerco), for arrivals from Zhuhai
 - **Hong Kong-Zhuhai-Macao Bridge Macau port**, for the bridge buses from Hong Kong
 
-From Hong Kong, fans usually take either the bridge shuttle bus or a ferry to Taipa. Macau is a separate immigration zone, so a passport is needed even for a day trip from Hong Kong.
+From Hong Kong, fans usually take either the bridge shuttle bus or a ferry to Taipa. Macau is a separate immigration zone, so a passport is needed even for a day trip from Hong Kong, unless you are a Hong Kong permanent resident with a valid smart identity card.
 
 Taxis queue at the Galaxy taxi ranks after the show, but the line after a full-house concert is long. Many fans walk to Galaxy Macau and pick up a shuttle from there instead.
 
@@ -90,7 +91,7 @@ A Macau K-pop crowd has its own rhythm. These are the things that usually help:
 - **Language.** Cantonese is the local language, but English works in the resorts and at the box office.
 - **Merchandise.** Official merch queues at K-pop shows form long before doors, and fans who want specific items usually join them first and eat afterwards.
 
-Ticket sales, seat maps and entry rules come from the organiser, Broadway Macau.
+Ticket sales, seat maps and entry rules come from the organiser, WanXing Entertainment.
 
 ## Staying on after the encore
 

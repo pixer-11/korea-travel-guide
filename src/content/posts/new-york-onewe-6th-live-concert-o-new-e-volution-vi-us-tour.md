@@ -27,10 +27,10 @@ gallery: []
 tags:
   - new york
   - event
-quickAnswer: ONEWE 6th Live Concert 'O! NEW E!volution VI' US Tour has its New York date on January 6, 2027. That night opens a 15-city US run, and the tour's ticket listings carry the New York venue and tickets. Fans usually get around the city by subway in the January cold and plan their layers around a long wait outside.
+quickAnswer: ONEWE 6th Live Concert 'O! NEW E!volution VI' US Tour has its New York date on January 6, 2027. That night opens a 15-city US run. Fans usually get around the city by subway in the January cold and plan their layers around a long wait outside.
 faq:
   - q: When is ONEWE's New York concert on the O! NEW E!volution VI tour?
-    a: The New York date is January 6, 2027. It is the first show of the band's 15-city US tour.
+    a: The New York date is January 6, 2027. Doors open at 6pm and the concert starts at 7pm. VIP, VVIP and Everything ticket holders are asked to be there by 4pm for their package activities. It is the first show of the band's 15-city US tour.
   - q: Where are tickets and the venue listed?
     a: The tour's ticket listings show the New York venue, the layout and the current prices. ONEWE's official social media accounts carry the band's own tour announcements.
   - q: What is a ONEWE concert like if I'm new to the band?
@@ -47,6 +47,7 @@ eventOrganizer:
 eventOffers:
   url: https://www.ticketweb.com/event/2027-onewe-6th-live-concert-kaye-playhouse-at-hunter-college-tickets/15093983
 eventVenue: Kaye Playhouse at Hunter College
+updatedDate: '2026-12-31'
 ---
 
 ## Opening night of a 15-city run
@@ -67,9 +68,9 @@ If you only know the band from music videos, the live sound is heavier. Many fan
 
 ## Tickets, venue and where the details live
 
-The tour's ticket listings name the New York venue alongside the other 14 cities. They also show the seating or standing layout and the door times. ONEWE's official social media accounts are where the band itself posts tour news and city-by-city announcements.
+New York is the first of 15 cities on the US tour. They also show the seating or standing layout. Doors open at 6pm. ONEWE's official social media accounts are where the band itself posts tour news and city-by-city announcements.
 
-Prices are not something to guess at. The ticket page shows the current tiers, including any VIP packages with extras such as a hi-touch or a group photo, when the tour offers them.
+VIP, VVIP and Everything ticket holders are asked to be there by 4pm, two hours before doors open for general admission. The You+ photo and Skip The Line upgrades require a separate concert ticket.
 
 ## The night itself: queues, chants and the merch table
 
@@ -99,4 +100,4 @@ Coming for one night? The city around the show is worth a day. Fans heading in f
 - **Times Square and Rockefeller Center**, where the holiday decorations sometimes linger into early January.
 - **The East Village and Lower East Side**, with the city's longest-running rock clubs and record shops.
 
-Fans following the tour beyond New York use the same ticket listings to map out the other 14 dates.
+Fans following the tour beyond New York have another 14 cities to choose from.

@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: sydney-ph-1-live-in-sydney
-srcHash: 'e0b62adea340'
-title: 'pH-1 Live in Sydney: fecha, entradas y recinto (Sídney)'
-description: pH-1 Live in Sydney es un concierto único en el Liberty Hall de Moore Park, en Sídney, con fecha del 15 de enero de 2027.
-quickAnswer: pH-1 Live in Sydney es un concierto único en el Liberty Hall de Moore Park, en Sídney, con fecha del 15 de enero de 2027. El recinto forma parte del Entertainment Quarter, junto a Disney Studios Australia, y queda a pocos minutos a pie de la parada de tren ligero de Moore Park. Los datos sobre entradas, apertura de puertas y edad mínima figuran en la página de venta del concierto.
+srcHash: '844d3c41502f'
+title: 'pH-1 en H1GHR SEASON IN AUSTRALIA 2027: fecha, entradas y recinto (Sídney)'
+description: H1GHR SEASON IN AUSTRALIA 2027, con pH-1 en el cartel, es el 15 de enero de 2027 en el Liberty Hall de Moore Park, en Sídney.
+quickAnswer: H1GHR SEASON IN AUSTRALIA 2027, con pH-1 en el cartel, es el 15 de enero de 2027 en el Liberty Hall de Moore Park, en Sídney. El recinto forma parte del Entertainment Quarter, junto a Disney Studios Australia, y queda a pocos minutos a pie de la parada de tren ligero de Moore Park. El cartel de H1GHR MUSIC incluye a pH-1, lIlBOI y Woodie Gochild. La edad mínima para el concierto es de 18 años cumplidos.
 faq:
-  - q: ¿Cuándo y dónde es pH-1 Live in Sydney?
+  - q: ¿Cuándo y dónde es H1GHR SEASON IN AUSTRALIA 2027 en Sídney?
     a: La fecha es el 15 de enero de 2027 y el recinto es el Liberty Hall, en el Entertainment Quarter de Moore Park, en Sídney.
   - q: ¿Cómo se llega al Liberty Hall en transporte público?
     a: Las líneas de tren ligero L2 Randwick y L3 Kingsford llevan hasta la parada de Moore Park, en Anzac Parade; desde allí hay unos pocos minutos a pie hasta el Entertainment Quarter. Se puede pagar con la tarjeta Opal o con una tarjeta bancaria sin contacto.
   - q: ¿Hay aparcamiento cerca del Liberty Hall?
     a: Sí. El Entertainment Quarter cuenta con su propio aparcamiento de varias plantas. Cuando hay un evento en el Sydney Cricket Ground, las calles cercanas se llenan con rapidez.
   - q: ¿Hace falta identificación para el concierto?
-    a: En los locales de Sídney con licencia para servir alcohol es habitual que pidan un documento con fotografía en la barra y en la entrada. Los visitantes extranjeros suelen llevar el pasaporte. La política de edad del concierto figura en su página de venta.
+    a: En los locales de Sídney con licencia para servir alcohol es habitual que pidan un documento con fotografía en la barra y en la entrada. Los visitantes extranjeros suelen llevar el pasaporte. Para entrar hay que tener 18 años cumplidos y presentar un documento de identidad válido.
   - q: ¿Dónde se puede comer cerca del recinto?
     a: El propio Entertainment Quarter tiene restaurantes y bares, algunos en Bent Street. En Surry Hills, a un corto paseo o trayecto en tren ligero, la oferta es mucho mayor e incluye locales coreanos, tailandeses y japoneses.
 ---
@@ -22,7 +22,7 @@ faq:
 
 La fecha de Sídney es el 15 de enero de 2027. El escenario es el Liberty Hall, situado dentro del Entertainment Quarter de Moore Park, a pocos kilómetros al sureste del centro financiero de la ciudad.
 
-Se trata de una sola noche. Para el público aficionado al hip-hop coreano de Sídney es, por tanto, la única oportunidad de escuchar a pH-1 en directo en una sala pensada para conciertos de formato club. El precio de las entradas, la hora de apertura de puertas y la política de edad aparecen en la página de venta del concierto.
+H1GHR SEASON IN AUSTRALIA 2027 reúne a pH-1, lIlBOI y Woodie Gochild en un concierto del sello H1GHR MUSIC en una sala pensada para conciertos de formato club. La apertura de puertas es a las 20:00 y Moshtix es el único punto de venta de entradas autorizado por el Liberty Hall.
 
 ## El rapero detrás del nombre
 
@@ -51,11 +51,11 @@ En el tren ligero de Sídney se puede pagar tanto con la tarjeta Opal como con u
 
 En los conciertos de Sídney apenas se usa efectivo. Lo habitual es pagar con tarjeta o con el móvil tanto en la barra como en el puesto de artículos oficiales. En Australia no se acostumbra a dejar propina, así que nadie en la barra la espera.
 
-En los locales de Sídney con licencia para servir alcohol, pedir la identificación forma parte de la rutina. Tanto el personal de barra como la seguridad de la entrada solicitan un documento con fotografía a cualquiera que parezca joven. Los visitantes extranjeros suelen llevar el pasaporte o un permiso de conducir reconocido en Australia. La política de edad del concierto figura en su página de venta.
+En los locales de Sídney con licencia para servir alcohol, pedir la identificación forma parte de la rutina. Tanto el personal de barra como la seguridad de la entrada solicitan un documento con fotografía a cualquiera que parezca joven. Los visitantes extranjeros suelen llevar el pasaporte o un permiso de conducir reconocido en Australia. Para entrar hay que tener 18 años cumplidos y presentar un documento de identidad válido.
 
 En los conciertos de hip-hop coreano en Sídney, la cola suele formarse mucho antes de que se abran las puertas, porque el público quiere un sitio junto a la valla. Las colas del puesto de artículos oficiales crecen igual de deprisa, por lo que muchos seguidores se dirigen allí primero y compran antes de la actuación del telonero. Es normal oír cánticos de los fans y letras coreadas en coreano, y sumarse a los estribillos en inglés siempre es bienvenido.
 
-Enero es pleno verano en Sídney. Las noches suelen ser cálidas y la mayoría de la gente va con ropa ligera. El guardarropa, cuando lo hay, se llena en las noches de mayor afluencia.
+Enero es pleno verano en Sídney. Las noches suelen ser cálidas y la mayoría de la gente va con ropa ligera. El Liberty Hall no permite el acceso con mochilas ni otros bolsos de más de 30 cm de alto por 30 cm de largo.
 
 ## Antes y después del concierto
 

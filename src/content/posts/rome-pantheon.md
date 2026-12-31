@@ -1,9 +1,6 @@
 ---
 title: 'Pantheon: Rome Travel Guide (4.8★)'
-description: >-
-  The Pantheon in Rome sits on Piazza della Rotonda in the historic centre, open
-  daily 9am to 7pm, and it's free to walk in. 4.8★ (294,907 reviews). What
-  visitors say, hours, and tips.
+description: The Pantheon in Rome sits on Piazza della Rotonda in the historic centre. It's normally open daily from 9am to 7pm, and most visitors need a paid, timed ticket. 4.8★ (294,907 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Rome
 category: attraction
@@ -54,40 +51,21 @@ place:
 tags:
   - rome
   - historic site
-quickAnswer: >-
-  The Pantheon in Rome sits on Piazza della Rotonda in the historic centre, open
-  daily 9am to 7pm, and it's free to walk in. This is one of the most visited
-  sites in Italy, so arrive right at 9am or after 5pm to dodge the worst of the
-  crowds. Give it 30-45 minutes, plus time to linger in the piazza outside.
+quickAnswer: The Pantheon in Rome sits on Piazza della Rotonda in the historic centre. It's normally open daily from 9am to 7pm, with last entry at 6:30pm, and most visitors need a paid ticket for a set time. This is one of the most visited sites in Italy, so arrive right at 9am or after 5pm to dodge the worst of the crowds. Give it 30-45 minutes, plus time to linger in the piazza outside.
 faq:
   - q: Is the Pantheon free to visit?
-    a: >-
-      Entry has historically been free, but Italy has periodically introduced a
-      small admission fee for tourists. Confirm current pricing on the official
-      site or at the door before you go.
+    a: No. Tourist visits have needed a paid ticket since July 3, 2023. Under-18s get in free, and so does everyone on the first Sunday of the month. Tickets carry your name and a time slot, so bring matching ID. They are sold online through Musei Italiani and at the desks and machines on site.
   - q: What's the best time to avoid crowds?
-    a: >-
-      Given how heavily visited this site is, aim for right at 9am opening on a
-      weekday or the last hour before 7pm closing. Late morning through
-      mid-afternoon draws the longest lines.
+    a: Given how heavily visited this site is, aim for right at 9am opening on a weekday, or late afternoon before last entry at 6:30pm. The ticket desk closes at 6pm. Late morning through mid-afternoon draws the longest lines.
   - q: How long should I plan to spend there?
-    a: >-
-      Most visitors spend 30-45 minutes inside. Add extra time to sit in Piazza
-      della Rotonda outside, which is worth lingering in on its own.
+    a: Most visitors spend 30-45 minutes inside. Add extra time to sit in Piazza della Rotonda outside, which is worth lingering in on its own.
   - q: How do I get to the Pantheon by public transport?
-    a: >-
-      There's no metro stop within easy walking distance; the nearest useful hub
-      is Largo di Torre Argentina, about 400 metres away, served by several bus
-      routes. Most visitors simply walk from Piazza Navona or the Trevi
-      Fountain, both under 10 minutes away.
+    a: There's no metro stop within easy walking distance; the nearest useful hub is Largo di Torre Argentina, about 400 metres away, served by several bus routes. Most visitors simply walk from Piazza Navona or the Trevi Fountain, both under 10 minutes away.
   - q: What else is nearby?
-    a: >-
-      Piazza Navona and the Trevi Fountain are each about a 10-minute walk.
-      Piazza Sant'Eustachio, a few streets behind the Pantheon, is a better bet
-      for an affordable coffee than the cafés directly on the square.
+    a: Piazza Navona and the Trevi Fountain are each about a 10-minute walk. Piazza Sant'Eustachio, a few streets behind the Pantheon, is a better bet for an affordable coffee than the cafés directly on the square.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 Nothing else standing from ancient Rome does what this building does: it still has its original roof. The dome, poured in unreinforced concrete around 118-125 AD under Hadrian, remains the world's largest unreinforced concrete dome. At its centre is the oculus, a nine-metre circular opening that is the only source of light and, when it rains, the only source of water hitting the marble floor below.
@@ -102,9 +80,11 @@ The building was consecrated as a church in 609 AD, which is the only reason it 
 
 ## Getting there and timing it right
 
-The Pantheon sits on Piazza della Rotonda in Rome's centro storico, a 10-minute walk from both the Trevi Fountain and Piazza Navona. Nearest transit is bus routes to Largo di Torre Argentina, about 400 metres south; there's no metro station within easy walking distance. It's open daily, 9am to 7pm, with entry free as of recent years, though a small fee has been introduced in the past for the interior, so check the current policy before going.
+The Pantheon sits on Piazza della Rotonda in Rome's centro storico, a 10-minute walk from both the Trevi Fountain and Piazza Navona. Nearest transit is bus routes to Largo di Torre Argentina, about 400 metres south; there's no metro station within easy walking distance. It's normally open daily from 9am to 7pm, with last entry at 6:30pm and the ticket desk closing at 6pm. December 25 and January 1 are normally closing days unless a special opening is announced.
 
-Because this is one of the most-reviewed landmarks in Italy, expect a line at any hour between late morning and mid-afternoon. Weekday mornings right at opening, or the last hour before 7pm closing, are your best windows.
+Most visitors need a paid ticket with a name and a time slot, and staff can turn you away if your ID doesn't match it. Under-18s get in free, and so does everyone on the first Sunday of the month.
+
+Expect a line at any hour between late morning and mid-afternoon. Weekday mornings right at opening, or the hour before last entry at 6:30pm, are your best windows.
 
 ## Reading the piazza before you go in
 

@@ -23,16 +23,16 @@ gallery: []
 tags:
   - kolkata
   - event
-quickAnswer: 'The eighth Tata Steel Chess India has four days of rapid and blitz, from 7 to 10 January 2027, at Dhono Dhanyo Auditorium in Alipore, Kolkata. FIDE lists the rapid for 7 and 8 January and the blitz for 9 and 10 January. The Open line-up includes Viswanathan Anand, Arjun Erigaisi, Ian Nepomniachtchi and 13-year-old Faustino Oro. In 2026 no tickets were sold: passes were given out at the hall on each day of play, first come, first served.'
+quickAnswer: The eighth Tata Steel Chess India has four days of rapid and blitz, from 7 to 10 January 2027, at Dhono Dhanyo Auditorium in Alipore, Kolkata. The rapid starts at 2pm on 7 and 8 January and the blitz at 3pm on 9 and 10 January. The Open line-up includes Viswanathan Anand, Arjun Erigaisi, Ian Nepomniachtchi and 13-year-old Faustino Oro. Entry is free, with passes given out at the hall on each day of play, first come, first served.
 faq:
   - q: When is Tata Steel Chess India 2027?
-    a: From Thursday 7 to Sunday 10 January 2027. FIDE, the world chess federation, lists the rapid for the first two days and the blitz for the last two.
+    a: From Thursday 7 to Sunday 10 January 2027. The rapid starts at 2pm on the first two days and the blitz at 3pm on the last two.
   - q: Where is the tournament held?
     a: At Dhono Dhanyo Auditorium, 1 Thackeray Road, in Alipore, south Kolkata. The 2026 edition was played in the same hall.
   - q: Which players take part?
-    a: The Open section has Viswanathan Anand, Arjun Erigaisi, Nihal Sarin, Vidit Gujrathi, Aravindh Chithambaram, Pranesh M, Faustino Oro, Daniil Dubov, Hans Niemann and Ian Nepomniachtchi. The women's section includes Kateryna Lagno, Aleksandra Goryachkina, Harika Dronavalli, Vantika Agrawal and Carissa Yip, with Koneru Humpy in the blitz only. This is the line-up announced in December 2026.
+    a: The Open section has Viswanathan Anand, Arjun Erigaisi, Nihal Sarin, Aydin Suleymanli, Aravindh Chithambaram, Pranesh M, Faustino Oro, Daniil Dubov, Hans Niemann and Ian Nepomniachtchi. The women's section includes Kateryna Lagno, Aleksandra Goryachkina, Harika Dronavalli, Vantika Agrawal and Carissa Yip, with Koneru Humpy in the blitz only. This is the line-up announced in December 2026.
   - q: Do spectators need a ticket?
-    a: In 2026 no tickets were sold. Passes were given out at the hall on each day of play, first come, first served. By 28 December 2026 the organisers had not published the arrangement for 2027.
+    a: Entry is free. Pick up a pass at the hall on the day of play, first come, first served.
   - q: What else is near the venue in south Kolkata?
     a: Alipore Zoological Garden, Kalighat Kali Temple, Victoria Memorial and Park Street's restaurants are all a short taxi or Metro ride from Alipore.
 aiGenerated: true
@@ -42,18 +42,18 @@ eventOrganizer:
   name: Tata Steel Chess India
   url: https://tatasteelchess.in/
 eventVenue: Dhono Dhanyo Auditorium
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-31'
 ---
 
 ## Four days of fast chess in Kolkata
 
-The eighth edition runs from 7 to 10 January 2027. FIDE lists the rapid for Thursday and Friday, 7 and 8 January, and the blitz for Saturday and Sunday, 9 and 10 January. The event sits on the same January calendar as its much older sibling, the classical Tata Steel Chess tournament in Wijk aan Zee in the Netherlands.
+The eighth edition runs from 7 to 10 January 2027. The rapid is on Thursday and Friday, 7 and 8 January, and the blitz on Saturday and Sunday, 9 and 10 January. The event sits on the same January calendar as its much older sibling, the classical Tata Steel Chess tournament in Wijk aan Zee in the Netherlands.
 
 The two formats are quick. Rapid games last well under an hour, and blitz games are over in minutes. In one afternoon you can watch dozens of games finish, often in time scrambles where the clock decides as much as the board. In 2026 each player had 15 minutes plus 10 seconds a move in the rapid, and 3 minutes plus 2 seconds a move in the blitz.
 
 ## Who plays, and how the days run
 
-The field mixes elite foreign grandmasters with India's strongest players. The Open line-up announced in December 2026 has Viswanathan Anand, Arjun Erigaisi, Nihal Sarin, Vidit Gujrathi, Aravindh Chithambaram and Pranesh M from India, with Faustino Oro, Daniil Dubov, Hans Niemann and Ian Nepomniachtchi from abroad. Anand is the five-time world champion who put Indian chess on the map, and Sarin won the rapid in 2026. Oro, an Argentine grandmaster aged 13, is nicknamed the Messi of chess.
+The field mixes elite foreign grandmasters with India's strongest players. The Open line-up has Viswanathan Anand, Arjun Erigaisi, Nihal Sarin, Aravindh Chithambaram and Pranesh M from India, with Aydin Suleymanli, Faustino Oro, Daniil Dubov, Hans Niemann and Ian Nepomniachtchi from abroad. Anand is the five-time world champion who put Indian chess on the map, and Sarin won the rapid in 2026. Oro, an Argentine grandmaster aged 13, is nicknamed the Messi of chess.
 
 The women's section has the 2026 winners, Kateryna Lagno (rapid) and Carissa Yip (blitz), along with Aleksandra Goryachkina and Harika Dronavalli.
 
@@ -63,13 +63,13 @@ The format follows the pattern of earlier years:
 - **Blitz to finish:** 18 short rounds, with two games against each opponent.
 - **Open and women's sections:** the two are played side by side, each with its own prize fund.
 
-In 2026 play began at 3pm each day. The rapid rounds started at 3pm, 4:15pm and 5:30pm, and the blitz rounds every 20 minutes until 5:40pm. The official site, tatasteelchess.in, posts the schedule and results. Recent editions were also streamed online with live commentary.
+Rapid play starts at 2pm on both days, with rounds 1 to 5 on 7 January and rounds 6 to 9 on 8 January. Blitz play starts at 3pm on both days, with rounds 1 to 9 on 9 January and rounds 10 to 18 on 10 January. The official site, tatasteelchess.in, posts the schedule and results. Recent editions were also streamed online with live commentary.
 
 ## Watching from the hall
 
 Chess crowds keep quiet. Phones go on silent, there is no flash photography, and people only talk out in the lobby or in the commentary area. Players sometimes pass close to spectators between rounds. Fans usually save autograph and selfie requests until a player has finished for the day, never in the middle of a round.
 
-The venue is Dhono Dhanyo Auditorium, a modern auditorium complex at 1 Thackeray Road in Alipore, south Kolkata. In 2026 spectators could watch without buying a ticket: passes were given out at the hall on the days of play, first come, first served.
+The venue is Dhono Dhanyo Auditorium, a modern auditorium complex at 1 Thackeray Road in Alipore, south Kolkata. Spectators can watch free of charge, with passes given out at the hall on the days of play, first come, first served.
 
 Kolkata's yellow Ambassador taxis are thinning out. Most visitors now use app cabs such as Uber and Ola, or the Metro's Blue Line, which runs north to south through the city. Spectators often come for a single session rather than a full day. During blitz, the hall gets loud between rounds and goes silent the moment play resumes.
 

@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: shirakawa-shirakawa-go-winter-light-up
-srcHash: 'b63e894da140'
+srcHash: '5f4663b88feb'
 title: 'Iluminación invernal de Shirakawa-go: fechas, entradas y lugar (Shirakawa)'
 description: Las fechas de la edición de 2027 de la iluminación invernal de Shirakawa-go son el 11, el 17, el 24 y el 31 de enero, con horario de 17:30 a 19:30 cada tarde, en el distrito de Ogimachi, en la aldea de Shirakawa.
-quickAnswer: Las fechas de la edición de 2027 de la iluminación invernal de Shirakawa-go son el 11, el 17, el 24 y el 31 de enero, con horario de 17:30 a 19:30 cada tarde, en el distrito de Ogimachi, en la aldea de Shirakawa. Solo se accede con reserva en cualquiera de las cuatro tardes. La organización corre a cargo de la Asociación de Turismo de Shirakawa-go (Shirakawa-go Tourism Association), que también fija las normas de reserva. La mayoría de los visitantes llega en autobús desde Takayama o Kanazawa, o bien pasa la noche en la aldea.
+quickAnswer: Las fechas de la edición de 2027 de la iluminación invernal de Shirakawa-go son el 11, el 17, el 24 y el 31 de enero, con horario de 17:30 a 19:30 cada tarde, en el distrito de Ogimachi, en la aldea de Shirakawa. Solo se accede con reserva en cualquiera de las cuatro tardes. La organización corre a cargo de la Asociación de Turismo de Shirakawa-go (Shirakawa-go Tourism Association), que también fija las normas de reserva. La mayoría de los visitantes llega en autobús desde Takayama o Kanazawa, o bien pasa la noche en la aldea. Una vez terminada la iluminación, no hay autobuses regulares de regreso.
 faq:
   - q: ¿Cuáles son las fechas y el horario de la iluminación invernal de Shirakawa-go en 2027?
     a: 'La 41.ª edición consta de cuatro tardes: el 11, el 17, el 24 y el 31 de enero de 2027. En todas ellas la iluminación dura de 17:30 a 19:30 y tiene lugar en el distrito de Ogimachi, en la aldea de Shirakawa.'
   - q: ¿Se puede acudir sin reserva?
-    a: No. Para cualquiera de las tardes de iluminación hace falta reserva. El evento lo organiza la Asociación de Turismo de Shirakawa-go, y en su web se detallan las modalidades de reserva y sus condiciones, entre ellas los viajes organizados, las opciones de transporte y el alojamiento en la aldea.
+    a: No. Para cualquiera de las tardes de iluminación hace falta reserva. Cada visitante necesita una entrada para la fecha elegida. El evento lo organiza la Asociación de Turismo de Shirakawa-go, y en su web se detallan las modalidades de reserva y sus condiciones, entre ellas los viajes organizados, las opciones de transporte y el alojamiento en la aldea.
   - q: ¿Dónde se encuentra exactamente la iluminación?
-    a: En el distrito de Ogimachi (白川村荻町地区), la mayor aldea de casas gassho-zukuri de Shirakawa. Se entra a pie por el puente colgante Deai-bashi, y la clásica vista panorámica se obtiene desde el mirador de Shiroyama, situado en lo alto, sobre la aldea.
+    a: En el distrito de Ogimachi (白川村荻町地区), la mayor aldea de casas gassho-zukuri de Shirakawa. Se entra a pie por el puente colgante Deai-bashi, y la clásica vista panorámica se obtiene desde el mirador de Shiroyama, situado en lo alto, sobre la aldea. Solo pueden acceder al mirador quienes tengan una reserva que incluya el acceso.
   - q: ¿Cómo se llega a Shirakawa-go en invierno?
-    a: No hay tren. Los autobuses de largo recorrido que salen de Takayama, Kanazawa y Toyama llegan a la terminal de autobuses de Shirakawa-go, en Ogimachi. Takayama es la base más cercana, a una hora aproximada por carretera. Muchos de quienes acuden a la iluminación lo hacen con un viaje organizado.
+    a: No hay tren. Los autobuses de largo recorrido que salen de Takayama, Kanazawa y Toyama llegan a la terminal de autobuses de Shirakawa-go, en Ogimachi. Los días de iluminación, quienes viajen en autobús regular deben llegar a más tardar a las 15:20. Una vez apagadas las luces, no hay autobuses regulares de regreso. Takayama es la base más cercana, a una hora aproximada por carretera. Muchos de quienes acuden a la iluminación lo hacen con un viaje organizado.
   - q: ¿Qué ropa conviene llevar a la iluminación?
     a: Botas con buen agarre y varias capas de abrigo. Los caminos están cubiertos de nieve compacta y hielo, y al caer la noche el valle queda bajo cero. Con guantes y gorro, las dos horas resultan mucho más llevaderas.
 ---
@@ -39,17 +39,17 @@ Cada tarde, la iluminación dura de 17:30 a 19:30. A mediados de enero, a las 17
 
 El escenario es el distrito de Ogimachi (白川村荻町地区), en la aldea de Shirakawa. Se trata del mayor de los núcleos de casas gassho, con decenas de viviendas repartidas a lo largo del río Sho. Entre ellas se extienden arrozales que en invierno quedan lisos y blancos bajo la nieve.
 
-Casi todos los visitantes entran a pie por el Deai-bashi, un puente colgante que cruza el río. Al otro lado, los caminos pasan junto al templo Myozenji y ante grandes casas conservadas, como la casa Wada (Wada House). La clásica vista panorámica se contempla desde el mirador de Shiroyama, en la ladera que domina la aldea. Desde allí arriba, los tejados iluminados componen un único dibujo sobre el fondo del valle.
+Casi todos los visitantes entran a pie por el Deai-bashi, un puente colgante que cruza el río. Al otro lado, los caminos pasan junto al templo Myozenji y ante grandes casas conservadas, como la casa Wada (Wada House). La clásica vista panorámica se contempla desde el mirador de Shiroyama, en la ladera que domina la aldea. Hace falta una reserva que incluya el acceso al mirador. Desde allí arriba, los tejados iluminados componen un único dibujo sobre el fondo del valle.
 
 ## Cómo funciona el sistema de reservas
 
-Solo se puede asistir con reserva, sea cual sea la tarde. La organización corresponde a la Asociación de Turismo de Shirakawa-go (Shirakawa-go Tourism Association), cuya web expone las modalidades de reserva y las condiciones de cada fecha. No es una fiesta a la que uno se presenta sin más: sin reserva no se entra.
+Solo se puede asistir con reserva, sea cual sea la tarde. La entrada se entrega en una funda que hay que llevar colgada del cuello durante toda la visita. La organización corresponde a la Asociación de Turismo de Shirakawa-go (Shirakawa-go Tourism Association), cuya web expone las modalidades de reserva y las condiciones de cada fecha. No es una fiesta a la que uno se presenta sin más: sin reserva no se entra.
 
 Los visitantes suelen acudir de una de estas tres maneras:
 
 - con un viaje organizado que incluye la iluminación
-- con una modalidad de llegada que cubre el transporte o el aparcamiento
-- alojándose esa noche en la aldea
+- con el transporte organizado de antemano o una reserva de aparcamiento, en un vehículo con neumáticos de invierno sin clavos
+- con una reserva de alojamiento ya confirmada para pasar la noche en la aldea
 
 Las plazas en las casas de huéspedes son las más codiciadas. Muchos minshuku ocupan casas gassho con irori, el hogar hundido en el suelo, y la cena suele servirse alrededor del fuego.
 
@@ -60,7 +60,7 @@ Ogimachi no es un decorado de museo, sino una aldea viva. La mayoría de las cas
 Algunas costumbres hacen la tarde más agradable para todos:
 
 - **Calzado:** Los caminos están cubiertos de nieve compacta y hielo. Quien lleva botas con verdadero agarre pasa la tarde mirando hacia arriba y no al suelo.
-- **Fotografía:** El flash sirve de poco frente a la nieve iluminada por focos. La mayoría de los fotógrafos no planta el trípode en los caminos concurridos y se aparta para dejar paso.
+- **Fotografía:** El flash sirve de poco frente a la nieve iluminada por focos. La mayoría de los fotógrafos no planta el trípode en los caminos concurridos y se aparta para dejar paso. En el mirador está prohibido usar trípodes.
 - **Basura:** Apenas hay papeleras en los caminos. La gente se lleva consigo los envoltorios y los sobres de los calentadores de manos.
 - **Abrigo:** Al anochecer, el valle está bajo cero. Más que un único abrigo grueso, lo que cuenta son las capas, los guantes y el gorro.
 
@@ -68,7 +68,7 @@ En el mirador de Shiroyama lo habitual es hacer las fotos y dejar el sitio a otr
 
 ## Cómo llegar y dónde alojarse
 
-Shirakawa-go no tiene estación de tren. Los autobuses de largo recorrido, con líneas desde Takayama, Kanazawa y Toyama, llegan a la terminal de autobuses de Shirakawa-go, en Ogimachi. Takayama es la base importante más cercana, a una hora aproximada por carretera; Kanazawa queda algo más lejos.
+Shirakawa-go no tiene estación de tren. Los autobuses de largo recorrido, con líneas desde Takayama, Kanazawa y Toyama, llegan a la terminal de autobuses de Shirakawa-go, en Ogimachi. Los días de iluminación, quienes viajen en autobús regular deben estar allí a más tardar a las 15:20. Una vez apagadas las luces, no hay autobuses regulares de regreso. Takayama es la base importante más cercana, a una hora aproximada por carretera; Kanazawa queda algo más lejos.
 
 Muchos visitantes pasan el día en el casco antiguo de Takayama o en el jardín Kenroku-en de Kanazawa y llegan a la aldea por la tarde con un viaje organizado. Otros prefieren dormir en Ogimachi, lo que les permite ver la aldea cuando el gentío de la iluminación ya se ha marchado y volver a contemplarla por la mañana, bajo la nieve.
 

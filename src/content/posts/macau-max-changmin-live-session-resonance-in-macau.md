@@ -35,11 +35,11 @@ tags:
 quickAnswer: 'Max Changmin Live Session: Resonance in Macau takes place on January 9, 2027 at The Londoner Theatre, inside The Londoner Macao on the Cotai Strip. Tickets are sold through cotaiticketing.com, and The Londoner Macao lists the show on its events page at londonermacao.com. Most fans fly or ferry into Macau, stay in Cotai and walk to the theatre through the connected resort complex.'
 faq:
   - q: 'When and where is Max Changmin Live Session: Resonance in Macau?'
-    a: It takes place on January 9, 2027 at The Londoner Theatre, inside The Londoner Macao on the Cotai Strip.
+    a: It starts at 6pm on Saturday, January 9, 2027 at The Londoner Theatre, inside The Londoner Macao on the Cotai Strip.
   - q: Where are tickets sold?
-    a: Tickets are sold through cotaiticketing.com. The Londoner Macao, the organiser, also lists the show on its events page at londonermacao.com, and seat categories and door times appear on the ticketing page.
+    a: Tickets are sold through cotaiticketing.com. Wan Xing Entertainment organises the show. Check londonermacao.com for the event and the ticketing page for seat categories and door times.
   - q: How do I get to The Londoner Macao from Hong Kong?
-    a: Most fans take a ferry to Taipa Ferry Terminal, or cross the Hong Kong–Zhuhai–Macao Bridge by bus. From either arrival point, a taxi or the Taipa line of the Macau Light Rapid Transit reaches Cotai.
+    a: Most fans take a ferry to Taipa Ferry Terminal, or cross the Hong Kong–Zhuhai–Macao Bridge by bus. From Taipa Ferry Terminal, take a taxi or the Taipa line of the Macau Light Rapid Transit to Cotai. From the bridge's Macau port, continue by taxi or take bus 101X or 102X.
   - q: Where do fans usually stay?
     a: Many stay in the Cotai resorts, including The Londoner, The Venetian and The Parisian. Indoor walkways connect them to the theatre, so no taxi is needed on show night.
   - q: What else is nearby?
@@ -47,6 +47,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-27'
+updatedDate: '2026-12-31'
 ---
 
 ## A solo night for TVXQ's younger half
@@ -57,7 +58,7 @@ He debuted with TVXQ in 2003. Since the group became a duo, he has stood alongsi
 
 ## The Londoner Theatre and its setting
 
-The show is held at The Londoner Theatre, part of The Londoner Macao resort. The organiser is The Londoner Macao itself, so the concert sits inside a property where the hotel, the dining and the venue all belong to the same operator.
+The show is held at The Londoner Theatre, part of The Londoner Macao resort. Wan Xing Entertainment organises the concert, and The Londoner Macao hosts it.
 
 The Londoner's look is unmistakable. It has a Big Ben-style clock tower out front, plus red phone boxes and Victorian-themed interiors. It shares the Cotai Strip with:
 
@@ -69,7 +70,7 @@ Indoor walkways join much of this stretch. On a January night, that means fans c
 
 ## Dates, tickets and where they live
 
-The date is January 9, 2027. Tickets are sold on cotaiticketing.com, the platform the Cotai resorts use for their shows. The Londoner Macao publishes the event on its shows page at londonermacao.com, alongside its other entertainment listings.
+The show starts at 6pm on January 9, 2027. Tickets are sold on cotaiticketing.com, the platform the Cotai resorts use for their shows. The Londoner Macao publishes the event on its shows page at londonermacao.com, alongside its other entertainment listings.
 
 Seat categories, door times and any purchase limits appear on the cotaiticketing.com event page. Fans who travel from overseas usually buy directly there rather than through resellers. Doing so keeps the ticket name and the buyer's ID matched for entry.
 

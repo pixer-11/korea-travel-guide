@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mexico-city-la-adictiva-haciendo-historia-tour
-srcHash: '66bed026ab18'
+srcHash: 'c26c6435cb8f'
 title: 'Gira Haciendo Historia de La Adictiva: fechas, boletos y recinto (Ciudad de México)'
 description: La fecha de la gira Haciendo Historia de La Adictiva en la Ciudad de México es el 15 de enero de 2027. El recinto es el Auditorio Nacional, sobre Paseo de la Reforma, entre Chapultepec y Polanco.
 quickAnswer: La fecha de la gira Haciendo Historia de La Adictiva en la Ciudad de México es el 15 de enero de 2027. El concierto corresponde al Auditorio Nacional, sobre Paseo de la Reforma, entre Chapultepec y Polanco. La estación de Metro más cercana es Auditorio, de la Línea 7. El recinto publica en auditorio.com.mx su calendario de conciertos y los enlaces para la compra de boletos.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cómo se llega al Auditorio Nacional en transporte público?
     a: La Línea 7 del Metro lleva hasta la estación Auditorio, a poca distancia a pie de la explanada del recinto. La Línea 7 del Metrobús, que circula por Reforma, también tiene una parada cercana.
   - q: ¿Dónde se publican los boletos y el horario de inicio?
-    a: El Auditorio Nacional publica en auditorio.com.mx su calendario de eventos y los enlaces de venta de boletos, junto con los mapas de asientos y la lista de precios vigente.
+    a: El concierto es a las 20:30. Los boletos se pueden comprar en la taquilla del Auditorio Nacional y a través de Ticketmaster México.
   - q: ¿El concierto es con asientos o de pie?
     a: El Auditorio Nacional es una sala con unas 10,000 butacas numeradas. Aun así, es habitual que el público se ponga de pie para cantar las baladas más conocidas.
   - q: ¿Dónde suelen hospedarse o comer los visitantes en la zona?
@@ -20,7 +20,7 @@ faq:
 
 ## Una banda sinaloense en Reforma
 
-La Adictiva es una banda sinaloense, es decir, una agrupación de instrumentos de metal. Es originaria de Mesillas, en el municipio de Mocorito (Sinaloa), y ese pueblo sigue presente en su nombre completo: La Adictiva Banda San José de Mesillas. Su sonido responde al formato clásico de Sinaloa. La tuba lleva la línea del bajo, los clarinetes y las trompetas se superponen en armonía y los trombones completan la sección de metales, mientras la tambora impulsa todo desde abajo.
+La Adictiva es una banda sinaloense, es decir, una agrupación de instrumentos de metal. Es originaria de Mesillas, en el municipio de Concordia (Sinaloa), y el nombre del pueblo figura en el antiguo nombre de la agrupación, La Adictiva Banda San José de Mesillas. Su sonido responde al formato clásico de Sinaloa. La tuba lleva la línea del bajo, los clarinetes y las trompetas se superponen en armonía y los trombones completan la sección de metales, mientras la tambora impulsa todo desde abajo.
 
 Buena parte del público se sabe de memoria las baladas románticas, y «Después de ti, ¿quién?» más que ninguna. Lo habitual es un auditorio que canta incluso más fuerte que el vocalista, en lugar de escuchar en silencio.
 
@@ -28,7 +28,7 @@ Buena parte del público se sabe de memoria las baladas románticas, y «Despué
 
 La fecha del Haciendo Historia Tour 2027 en la Ciudad de México es el viernes 15 de enero de 2027. El recinto es el Auditorio Nacional, en Paseo de la Reforma 50. Se trata de la sala de conciertos techada de mayor prestigio de la ciudad: cuenta con unas 10,000 butacas, distribuidas en gradas empinadas que ascienden desde la luneta, a ras de piso, hasta los balcones.
 
-Al tratarse de un auditorio con butacas y no de una arena, la visibilidad es buena desde casi cualquier punto de la sala. Aun así, desde los balcones superiores el escenario queda bastante lejos. El recinto publica su calendario de eventos y los enlaces de venta de boletos en auditorio.com.mx. Allí, y en la página de venta, figuran los horarios de inicio, los precios y los mapas de asientos; esta guía no los incluye.
+Al tratarse de un auditorio con butacas y no de una arena, la visibilidad es buena desde casi cualquier punto de la sala. Aun así, desde los balcones superiores el escenario queda bastante lejos. El recinto publica su calendario de eventos y los enlaces de venta de boletos en auditorio.com.mx. El concierto es a las 20:30. Los niños mayores de 3 años necesitan su propio boleto.
 
 ## Cómo llegar al Auditorio Nacional
 
@@ -43,7 +43,7 @@ Quienes vienen de fuera de la ciudad suelen hospedarse en Polanco o sobre Reform
 
 ## Cómo transcurre la noche en el Auditorio
 
-La explanada se llena mucho antes de que se abran las puertas. Los grupos suelen reunirse junto a la gran escalinata de la fachada, que es también donde los vendedores ofrecen mercancía no oficial. En la entrada se revisan las bolsas. La lista de objetos permitidos aparece en el sitio web del Auditorio, y es habitual que no se deje pasar con bolsas grandes ni con bebidas traídas de fuera.
+La explanada se llena mucho antes de que se abran las puertas. Los grupos suelen reunirse junto a la gran escalinata de la fachada, que es también donde los vendedores ofrecen mercancía no oficial. En la entrada se revisan las bolsas. Las mochilas, las maletas, las carriolas y cualquier otro objeto que estorbe a los demás asistentes deben dejarse en el guardarropa.
 
 - **Asientos:** cada boleto corresponde a una butaca numerada, de modo que no hace falta hacer fila para ganar lugar.
 - **Dentro:** en los vestíbulos se venden bebidas y botanas, y la mayoría de los asistentes compra una ronda antes de que salga la banda.

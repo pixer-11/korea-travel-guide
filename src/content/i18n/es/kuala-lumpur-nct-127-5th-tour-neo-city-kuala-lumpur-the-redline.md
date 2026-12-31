@@ -1,26 +1,26 @@
 ---
 lang: es
 slug: kuala-lumpur-nct-127-5th-tour-neo-city-kuala-lumpur-the-redline
-srcHash: 'e66d7d3df4f2'
+srcHash: 'a98d64a38fba'
 title: 'NCT 127 5th Tour: NEO CITY - Kuala Lumpur (The Redline): fechas, entradas y recinto (Kuala Lumpur)'
 description: 'La fecha de NCT 127 5th Tour: NEO CITY - Kuala Lumpur (The Redline) es el 9 de enero de 2027. El escenario es el Unifi Arena, que muchos siguen llamando Axiata Arena, dentro del Complejo Deportivo Nacional (National Sports Complex) de Bukit Jalil, en Kuala Lumpur.'
 quickAnswer: 'La fecha de NCT 127 5th Tour: NEO CITY - Kuala Lumpur (The Redline) es el 9 de enero de 2027. El escenario es el Unifi Arena, todavía conocido por muchos como Axiata Arena, situado dentro del Complejo Deportivo Nacional (National Sports Complex) de Bukit Jalil, en Kuala Lumpur. La parada de tren más próxima es la estación Bukit Jalil, de la línea LRT Sri Petaling, a poca distancia a pie del pabellón. Las categorías y los precios de las entradas figuran en la plataforma oficial de venta del espectáculo.'
 faq:
   - q: '¿Cuándo y dónde es NEO CITY: THE REDLINE de NCT 127 en Kuala Lumpur?'
-    a: La fecha es el 9 de enero de 2027, en el Unifi Arena, también conocido como Axiata Arena, dentro del Complejo Deportivo Nacional de Bukit Jalil, en Kuala Lumpur.
+    a: El concierto es el sábado 9 de enero de 2027 a las 16:00 en el Unifi Arena, también conocido como Axiata Arena, dentro del Complejo Deportivo Nacional de Bukit Jalil, en Kuala Lumpur. Quienes lleguen tarde solo podrán entrar en las pausas que lo permitan.
   - q: ¿Cuál es la estación más cercana al Unifi Arena?
     a: La estación Bukit Jalil, de la línea LRT Sri Petaling. Desde Bukit Bintang, se toma el KL Monorail hasta Hang Tuah y allí se cambia a la línea Sri Petaling en dirección sur.
   - q: ¿Dónde se venden las entradas?
-    a: La distribución de asientos, las categorías y los precios del concierto de Kuala Lumpur corresponden a la plataforma oficial de venta del promotor. Los fans suelen evitar la reventa no oficial por el riesgo de que las entradas no sean válidas.
+    a: La plataforma oficial de venta del promotor vende entradas con asiento numerado y entradas de pie para el concierto de Kuala Lumpur. Los fans suelen evitar la reventa no oficial por el riesgo de que las entradas no sean válidas.
   - q: ¿Cómo se vuelve a casa después del concierto?
     a: La mayoría toma el LRT en la estación Bukit Jalil, que se llena muchísimo justo al terminar. Muchos fans esperan entre 30 y 45 minutos antes de salir, o se alejan unas cuantas calles del pabellón para pedir un Grab desde allí.
   - q: ¿Dónde suelen alojarse los asistentes?
     a: En Bukit Jalil, a poca distancia a pie del pabellón, o en Bukit Bintang, con más oferta gastronómica y de ocio nocturno y conexión ferroviaria a través de Hang Tuah.
 ---
 
-## La noche en que NEO CITY aterriza en Bukit Jalil
+## La tarde en que NEO CITY aterriza en Bukit Jalil
 
-NCT 127 lleva a Kuala Lumpur su quinta gira. La fecha de NEO CITY: THE REDLINE en el Unifi Arena es el 9 de enero de 2027. Con ella prosigue la serie de conciertos NEO CITY, el nombre que el grupo de SM Entertainment da a sus giras desde THE ORIGIN.
+NCT 127 lleva a Kuala Lumpur su quinta gira. La cita con NEO CITY: THE REDLINE en el Unifi Arena es el 9 de enero de 2027 a las 16:00. Con ella prosigue la serie de conciertos NEO CITY, el nombre que el grupo de SM Entertainment da a sus giras desde THE ORIGIN.
 
 El público lo forman los NCTzens, que acuden vestidos para la ocasión. Cabe esperar un pabellón repleto de pancartas, de conjuntos coordinados y del lightstick oficial del grupo, que ilumina cada grada con bloques de color sincronizados. El repertorio de NCT 127 abarca desde «Cherry Bomb» y «Kick It» hasta «Sticker» y «Fact Check», aunque la lista de canciones solo la desvela el grupo sobre el escenario.
 
@@ -44,7 +44,9 @@ Con una tarjeta recargable Touch 'n Go se puede viajar en el LRT y en el monorra
 
 ## Dónde se venden las entradas
 
-La distribución de asientos, las categorías y los precios del concierto de Kuala Lumpur corresponden a la plataforma oficial de venta del promotor. Solo los precios publicados en esa plataforma sirven de referencia.
+La plataforma oficial de venta del promotor ofrece entradas con asiento numerado y entradas de pie. Los niños de tres años o menos no pueden entrar en el pabellón. Los niños de 12 años o menos y las embarazadas no pueden acceder a la zona de pie.
+
+En la entrada no se aceptan capturas de pantalla ni archivos de imagen. Cada entrada permite el acceso de una sola persona una sola vez, sin posibilidad de volver a entrar.
 
 En Malasia, los conciertos de K-pop en pabellones suelen venderse sobre un plano de asientos. Las zonas de pista, de pie o con asiento, quedan más cerca del escenario, y las gradas se elevan a su alrededor. Los fans suelen desconfiar de la reventa no oficial: basta un nombre que no coincida o un código QR duplicado para quedarse fuera esa noche.
 
@@ -62,6 +64,6 @@ La verdadera prueba llega a la salida. Al encenderse las luces, miles de persona
 
 ## Un fin de semana completo
 
-Los visitantes suelen repartirse entre dos zonas. En Bukit Jalil hay hoteles y apartamentos con servicios a poca distancia a pie del pabellón, lo que evita el agobio de buscar transporte a altas horas. Bukit Bintang ofrece más restaurantes, más vida nocturna y más opciones en general, y tras el concierto se vuelve en tren sin demasiada complicación.
+Los visitantes suelen repartirse entre dos zonas. En Bukit Jalil hay hoteles y apartamentos con servicios a poca distancia a pie del pabellón, lo que evita el agobio de buscar transporte al terminar el concierto. Bukit Bintang ofrece más restaurantes, más vida nocturna y más opciones en general, y tras el concierto se vuelve en tren sin demasiada complicación.
 
 Muchos fans comen antes del concierto y se refugian del calor de la tarde en Pavilion Bukit Jalil, un gran centro comercial situado más al oeste, en Bukit Jalil. Para una auténtica comida de Kuala Lumpur, en Jalan Alor, en pleno Bukit Bintang, sirven satay a la parrilla, char kway teow y alitas de pollo hasta bien entrada la noche. Muchos visitantes dedican el día anterior o el siguiente a las Torres Petronas y al parque KLCC, o hacen una excursión matinal a las Cuevas de Batu (Batu Caves).

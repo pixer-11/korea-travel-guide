@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tokyo-hakone-ekiden
-srcHash: '0636a1be83b7'
+srcHash: '506272f15480'
 title: 'Ekiden de Hakone: fechas, entradas y recorrido (Tokio)'
 description: Las fechas de la edición de 2027 del Ekiden de Hakone son el 2 y el 3 de enero. Esta carrera universitaria masculina por relevos va de Otemachi, en el centro de Tokio, al lago Ashi (Hakone) y vuelve, en 10 tramos y 217.1km.
 quickAnswer: Las fechas de la edición de 2027 del Ekiden de Hakone son el 2 y el 3 de enero. En esta carrera universitaria masculina por relevos, los equipos recorren 217.1km en 10 tramos, desde Otemachi, en pleno centro de Tokio, hasta el lago Ashi, en Hakone, y de vuelta. No hace falta entrada para ver la carrera desde la acera, pero el 3 de enero puede haber restricciones de acceso en las inmediaciones de la meta de Otemachi. La primera jornada corresponde a los tramos de ida hacia la montaña. En la segunda, los corredores regresan a Otemachi.
@@ -34,7 +34,7 @@ En Tokio, el público se agolpa en varias filas a lo largo de Shinagawa y de la 
 
 ## Cómo llegar al recorrido
 
-El extremo de Tokio es fácil de alcanzar en metro. Por la estación de Otemachi pasan las líneas Marunouchi, Tozai, Chiyoda y Hanzomon, además de la línea Toei Mita. La estación de Tokio queda a un corto paseo.
+El extremo de Tokio es fácil de alcanzar en metro. Por la estación de Otemachi pasan las líneas Marunouchi, Tozai, Chiyoda y Hanzomon, además de la línea Toei Mita. La estación de Tokio queda a un corto paseo. El plan de 2027 incluye el cierre temporal de algunas salidas de la estación de Otemachi. El 2 de enero es la C3, desde el primer tren hasta las 9:00 aproximadamente. El 3 de enero son la E1 y la E2, de 9:00 a 13:00 aproximadamente; la A4, la C7 y la C8, de 9:00 a 14:30 aproximadamente; y la C3, de 9:00 a 15:00 aproximadamente.
 
 Para ir a Hakone, la mayoría de los aficionados toma la línea Odakyu desde Shinjuku hasta Odawara o Hakone-Yumoto. El expreso limitado Romancecar hace ese trayecto sin transbordos. Más allá de Yumoto, los trenes y autobuses de Hakone Tozan comparten el espacio con la carrera. Además, los cortes de tráfico en la Ruta 1 detienen los autobuses mientras pasan los corredores.
 

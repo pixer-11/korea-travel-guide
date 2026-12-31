@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: florence-piazzale-michelangelo
-srcHash: '48236c9b1572'
+srcHash: '87bf210e37a8'
 title: 'Piazzale Michelangelo: guía de viaje de Florencia (4.8★)'
 description: 'En lo alto de una colina del Oltrarno florentino, justo encima del barrio de San Niccolò, se encuentra la terraza panorámica del Piazzale Michelangelo, desde donde se domina toda la ciudad: el Duomo, el Palazzo Vecchio y los puentes del Arno. 4.8★ (115,456 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'En lo alto de una colina del Oltrarno florentino, justo encima del barrio de San Niccolò, se encuentra la terraza panorámica del Piazzale Michelangelo, desde donde se domina toda la ciudad: el Duomo, el Palazzo Vecchio y los puentes del Arno. Lo ideal es ir entre las 7am y las 8am, la hora más tranquila tanto entre semana como en fin de semana. Conviene evitar la franja de 10am a 8pm los fines de semana, cuando la terraza suele registrar más afluencia.'
@@ -79,6 +79,6 @@ Detrás del piazzale, unas escaleras conducen a San Salvatore al Monte, una sobr
 
 San Miniato sigue siendo un monasterio en activo. Los monjes entonan canto gregoriano en las vísperas, pero el horario varía, así que consulte el tablón de anuncios o la página web de la basílica. Cúbrase los hombros y guarde silencio en el interior. El cementerio contiguo a la iglesia merece un paseo sosegado.
 
-Por debajo del piazzale, en la ladera que baja hacia San Niccolò, se encuentra el Giardino delle Rose, una rosaleda escalonada que luce en todo su esplendor a finales de la primavera. Muy cerca, el Jardín de los Lirios (Giardino dell'Iris) abre brevemente hacia mayo, cuando florece la flor emblema de Florencia. Ambos abren solo en temporada, por lo que conviene consultar la información oficial del ayuntamiento antes de organizar la visita en torno a ellos.
+Por debajo del piazzale, en la ladera que baja hacia San Niccolò, se encuentra el Giardino delle Rose, una rosaleda escalonada que luce en todo su esplendor a finales de la primavera. Muy cerca, el Jardín de los Lirios (Giardino dell'Iris) abre brevemente hacia mayo, cuando florece la flor emblema de Florencia. La rosaleda abre todo el año y cierra a las 17:00 en invierno y más tarde en los meses cálidos.
 
 Para la terraza basta con una hora, aproximadamente. Con dos o tres horas podrá añadir San Miniato, los jardines y un tranquilo paseo de vuelta hasta el río.

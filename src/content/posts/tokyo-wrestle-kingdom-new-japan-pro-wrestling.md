@@ -1,6 +1,6 @@
 ---
 title: 'Wrestle Kingdom (New Japan Pro-Wrestling): Dates, Tickets & Venue (Tokyo)'
-description: Wrestle Kingdom 21, New Japan Pro-Wrestling's biggest show of the year, takes place at Tokyo Dome on Monday, January 4, 2027. Doors open at 2:30pm and the first match starts at 4:30pm.
+description: Wrestle Kingdom 21, New Japan Pro-Wrestling's biggest show of the year, takes place at Tokyo Dome on Monday, January 4, 2027. Doors open at 2:30pm and the first match starts at 3:15pm.
 country: Japan
 region: Tokyo
 category: event
@@ -25,12 +25,12 @@ gallery: []
 tags:
   - tokyo
   - event
-quickAnswer: Wrestle Kingdom 21, the 2027 edition, takes place at Tokyo Dome on Monday, January 4, 2027. Doors open at 2:30pm and the first match starts at 4:30pm. It is New Japan Pro-Wrestling's biggest show of the year, and the promotion lists ticket links on its official site. The Dome is a short walk from JR Suidobashi Station and Korakuen Station on the Marunouchi and Namboku lines.
+quickAnswer: Wrestle Kingdom 21, the 2027 edition, takes place at Tokyo Dome on Monday, January 4, 2027. Doors open at 2:30pm and the first match starts at 3:15pm. It is New Japan Pro-Wrestling's biggest show of the year, and the promotion lists ticket links on its official site. The Dome is a short walk from JR Suidobashi Station and Korakuen Station on the Marunouchi and Namboku lines.
 faq:
   - q: When and where is Wrestle Kingdom 2027?
-    a: On Monday, January 4, 2027, at Tokyo Dome. Doors open at 2:30pm and the first match starts at 4:30pm. The show is traditionally held on January 4th, which is why Japanese fans call it "Ittenyon" (1.4).
+    a: On Monday, January 4, 2027, at Tokyo Dome. Doors open at 2:30pm and the first match starts at 3:15pm. The show is traditionally held on January 4th, which is why Japanese fans call it "Ittenyon" (1.4).
   - q: Where are Wrestle Kingdom tickets sold?
-    a: New Japan Pro-Wrestling publishes ticket links for Wrestle Kingdom on its official site, and prices are listed there by seat category. Seats range from the arena floor around the ring up to the upper stands of the Dome.
+    a: New Japan Pro-Wrestling publishes ticket links for Wrestle Kingdom on its official site, and prices are listed there by seat category. Seats range from the arena floor around the ring up to the upper stands of the Dome. Special tickets for primary, junior high and high school pupils are available only on the day and require ID.
   - q: What is the nearest station to Tokyo Dome?
     a: JR Suidobashi Station on the Chuo-Sobu Line is the closest, and its West Exit faces the Dome. Korakuen Station on the Tokyo Metro Marunouchi and Namboku lines, Toei Suidobashi on the Mita Line and Kasuga on the Oedo Line are also within a short walk.
   - q: What is the crowd etiquette at a New Japan show?
@@ -42,7 +42,7 @@ draft: false
 eventVerifiedOn: '2026-12-27'
 eventOffers:
   url: https://l-tike.com/sports/mevent/?mid=793980
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-31'
 ---
 
 A ring sits under the white fabric roof of Tokyo Dome. Every seat around it points toward a long entrance ramp. For New Japan Pro-Wrestling, this is the night the whole year builds toward. The 2027 show, Wrestle Kingdom 21, takes place at Tokyo Dome on January 4, and it draws fans from across Asia and well beyond.
@@ -53,7 +53,7 @@ The scale is the reason people make the trip. A wrestling show that usually fill
 
 Japanese fans call the show "Ittenyon," meaning "one-four." The name comes from January 4th, the date New Japan has held its Tokyo Dome show on for decades. For a Japanese wrestling fan, "1.4" means this event and nothing else.
 
-The date falls at the tail of the New Year holidays, when offices are reopening and the country is going back to work. So the show became a ritual of its own: the last big night out of the holiday season. In some recent years New Japan has stretched it over more than one night. In 2027 it is a single night, Monday, January 4.
+The date falls at the tail of the New Year holidays, when offices are reopening and the country is going back to work. So the show became a ritual of its own: the last big night out of the holiday season. In some recent years New Japan has stretched it over more than one night. In 2027 it is a single night, Monday, January 4. The New Japan Ranbo starts at 3:15pm and the main card begins at 4:30pm.
 
 The card also has a long build. Since the 2010s, the winner of the G1 Climax, New Japan's summer tournament, has traditionally earned a title shot at the Dome. By January, many of the main matches carry months of story behind them.
 
@@ -68,7 +68,7 @@ The building stands in Bunkyo ward, in the Korakuen area north of the Imperial P
 - **Korakuen Station** (Tokyo Metro Marunouchi and Namboku lines): opens onto the Tokyo Dome City side.
 - **Kasuga Station** (Toei Oedo and Mita lines): an underground connection to Korakuen.
 
-The Dome has entry gates on several sides, each with its own number, and every ticket shows which gate to use. The walk around the building is long, so regulars usually head straight for their gate number from the station.
+The Dome has entry gates on several sides, each with its own number, and every ticket shows which gate to use. Luggage that won't fit within your seating space must be stored elsewhere before you enter. The walk around the building is long, so regulars usually head straight for their gate number from the station.
 
 ## Getting a seat at the Dome
 

@@ -29,7 +29,7 @@ faq:
   - q: Where do I find tickets and the schedule?
     a: The organiser publishes the programme, venues and ticketing for individual events on its official site. Some events are ticketed and others are walk-in.
   - q: What is there to do at the festival?
-    a: The programme covers live music, a poutine competition and a street party in downtown Jasper. In the daytime, visitors usually ski at Marmot Basin or join a Maligne Canyon icewalk.
+    a: The programme covers live music, a poutine competition and a street party in downtown Jasper. In the daytime, visitors usually ski at Marmot Basin. Maligne Canyon, once the classic icewalk, is closed because of damaged infrastructure.
   - q: How do I get to Jasper in January?
     a: It's about four hours' drive from Edmonton on Highway 16, or you can take VIA Rail's Canadian to Jasper station. From Banff, the Icefields Parkway needs winter tires or chains in winter and has no fuel along the way. Vehicles stopping in the park need a Parks Canada pass.
   - q: How cold is it, and what should I wear?
@@ -39,17 +39,18 @@ draft: false
 eventOrganizer:
   name: Tourism Jasper
   url: https://www.jasper.travel
+updatedDate: '2026-12-31'
 ---
 
 ## Seventeen days of Jasper in the deep cold
 
 Jasper in January fills the quietest stretch of the mountain year. The 2027 dates are January 15–31, and the festival is held every January in the town of Jasper, Alberta.
 
-The programme mixes three things: live music, a poutine competition and a street party. Around them sits the ordinary Jasper winter. Ski runs at Marmot Basin, frozen waterfalls in Maligne Canyon and some of the darkest night skies in the Rockies all sit within a short drive of the main street.
+The programme mixes three things: live music, a poutine competition and a street party. Around them sits the ordinary Jasper winter. Ski runs at Marmot Basin and some of the darkest night skies in the Rockies are within a short drive of the main street.
 
 ## Where it happens and how tickets work
 
-This is a town festival, not a one-hall event. The street party is outdoors in Jasper's compact downtown, a grid of a few blocks along Connaught Drive and Patricia Street. Music and food events use the town's bars, restaurants and halls.
+This is a town festival, not a one-hall event. The outdoor street party is on Patricia Street in downtown Jasper on Saturday, January 30, from 6pm to 9pm. Music and food events use the town's bars, restaurants and halls.
 
 The organiser publishes the full programme, venues and ticketing for individual events on its official site. Some events are ticketed and others are walk-in, so attendees usually plan their evenings around the published schedule.
 
@@ -67,7 +68,7 @@ January daylight is short, around eight hours. Most visitors who drive in time i
 
 Locals treat the festival as a reason to stay out through the long evenings. Visitors usually build their days around daylight and save the nights for festival events.
 
-- **Days:** Marmot Basin is about a 30-minute drive south of town. The Maligne Canyon icewalk, through the frozen gorge on guided tours with ice cleats, starts about 11 km from downtown.
+- **Days:** Marmot Basin is about a 30-minute drive south of town. The Maligne Canyon icewalk is not running, because Parks Canada keeps the canyon closed while its infrastructure is damaged.
 - **Nights:** Jasper is a designated Dark Sky Preserve, so attendees often step a few minutes out of town between events to see the stars.
 - **The poutine competition:** poutine is fries, squeaky cheese curds and hot gravy. Judging style and format vary by edition and are set out in the official programme.
 - **Dressing for the street party:** January nights in Jasper regularly fall well below freezing. People come in insulated boots, layers and a hat, and carry hand warmers.

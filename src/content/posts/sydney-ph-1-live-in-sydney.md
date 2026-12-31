@@ -1,6 +1,6 @@
 ---
-title: 'pH-1 Live in Sydney: Dates, Tickets & Venue (Sydney)'
-description: pH-1 Live in Sydney is a single show at Liberty Hall in Moore Park, Sydney, dated January 15, 2027.
+title: 'pH-1 at H1GHR SEASON IN AUSTRALIA 2027: Dates, Tickets & Venue (Sydney)'
+description: H1GHR SEASON IN AUSTRALIA 2027, with pH-1 on the bill, is at Liberty Hall in Moore Park, Sydney, on January 15, 2027.
 country: Australia
 region: Sydney
 category: event
@@ -28,30 +28,30 @@ gallery: []
 tags:
   - sydney
   - event
-quickAnswer: pH-1 Live in Sydney is a single show at Liberty Hall in Moore Park, Sydney, dated January 15, 2027. The venue sits inside the Entertainment Quarter beside Disney Studios Australia, a short walk from the Moore Park light rail stop. The show's ticket listing includes ticket details, door times and age restrictions.
+quickAnswer: H1GHR SEASON IN AUSTRALIA 2027, with pH-1 on the bill, is at Liberty Hall in Moore Park, Sydney, on January 15, 2027. The venue sits inside the Entertainment Quarter beside Disney Studios Australia, a short walk from the Moore Park light rail stop. The H1GHR MUSIC line-up includes pH-1, lIlBOI and Woodie Gochild. The show is for ages 18 and over.
 faq:
-  - q: When and where is pH-1 Live in Sydney?
+  - q: When and where is H1GHR SEASON IN AUSTRALIA 2027 in Sydney?
     a: The date is January 15, 2027, and the venue is Liberty Hall in the Entertainment Quarter, Moore Park, Sydney.
   - q: How do I get to Liberty Hall by public transport?
     a: Take the L2 Randwick or L3 Kingsford light rail to the Moore Park stop on Anzac Parade, then walk a few minutes to the Entertainment Quarter. Opal cards and contactless bank cards both work.
   - q: Is there parking near Liberty Hall?
     a: Yes. The Entertainment Quarter has its own multi-storey car park. Streets nearby fill up fast when there's an event at the Sydney Cricket Ground.
   - q: Do I need ID for the show?
-    a: Licensed Sydney venues routinely check photo ID at the bar and door. Overseas visitors usually carry a passport. The show's age policy is printed on its ticket listing.
+    a: Licensed Sydney venues routinely check photo ID at the bar and door. Overseas visitors usually carry a passport. Entry is for ages 18 and over, with valid ID.
   - q: Where can I eat near the venue?
     a: The Entertainment Quarter has restaurants and bars on site, including along Bent Street. Surry Hills, a short walk or light rail ride away, has many more options, including Korean, Thai and Japanese places.
 aiGenerated: true
 draft: false
 eventOffers:
   url: https://moshtix.com.au/v2/event/h1ghr-season-in-australia-2027/202964
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## One night in Moore Park
 
 The Sydney date is January 15, 2027. The venue is Liberty Hall, inside the Entertainment Quarter in Moore Park, a few kilometres south-east of the CBD.
 
-It's a single night. That makes it the one chance for Sydney's K-hip-hop crowd to hear pH-1 live in a room built for club-sized gigs. Ticket prices, door times and the age policy appear on the show's ticket listing.
+H1GHR SEASON IN AUSTRALIA 2027 brings pH-1, lIlBOI and Woodie Gochild together for a H1GHR MUSIC label show in a room built for club-sized gigs. Doors open at 8pm, and Moshtix is Liberty Hall's only authorised ticket seller.
 
 ## The rapper behind the name
 
@@ -80,11 +80,11 @@ Opal cards and contactless bank cards both work on Sydney's light rail. Tap on a
 
 Sydney gigs run largely cashless. Fans typically pay at the bar and merch desk by card or phone. Tipping isn't expected in Australia, so nobody at the bar is waiting for one.
 
-ID is part of the routine at licensed Sydney venues. Bar staff and door security ask for photo ID from anyone who looks young. Overseas visitors usually carry a passport or an Australian-recognised licence. The show's age policy is printed on its ticket listing.
+ID is part of the routine at licensed Sydney venues. Bar staff and door security ask for photo ID from anyone who looks young. Overseas visitors usually carry a passport or an Australian-recognised licence. Entry is for ages 18 and over, with valid ID.
 
 At K-hip-hop shows in Sydney, the queue tends to form well before doors. People want a spot near the barrier. Merch lines often grow just as fast, so a lot of fans head there first and buy before the support act. Fan chants and lyrics shouted back in Korean are normal. Joining in on the English hooks is welcome.
 
-January is the height of Sydney summer. Evenings are usually warm, so most people wear light clothes. The cloakroom, where there is one, fills up on busy nights.
+January is the height of Sydney summer. Evenings are usually warm, so most people wear light clothes. Liberty Hall does not allow backpacks or other bags larger than 30 cm high by 30 cm long.
 
 ## Before and after the show
 

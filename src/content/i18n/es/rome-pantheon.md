@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: rome-pantheon
-srcHash: '9771d2a27348'
+srcHash: '7403307e04af'
 title: 'Panteón de Roma: guía de viaje (4,8★)'
-description: 'El Panteón de Roma está en la Piazza della Rotonda, en pleno centro histórico, abierto todos los días de 9:00 a 19:00, y la entrada es gratuita. 4,8★ (294.907 reseñas): lo que opinan los visitantes, horarios y consejos.'
-quickAnswer: El Panteón de Roma está en la Piazza della Rotonda, en pleno centro histórico, abierto todos los días de 9:00 a 19:00, y la entrada es gratuita. Se trata de uno de los monumentos más visitados de Italia, así que conviene llegar justo a las 9:00 o después de las 17:00 para esquivar lo peor de las aglomeraciones. Calcule entre 30 y 45 minutos para la visita, más el tiempo que quiera dedicar a disfrutar de la plaza.
+description: 'El Panteón de Roma está en la Piazza della Rotonda, en pleno centro histórico. Normalmente abre todos los días de 9:00 a 19:00 y la mayoría de los visitantes necesita una entrada de pago con horario asignado. 4,8★ (294.907 reseñas): lo que opinan los visitantes, horarios y consejos.'
+quickAnswer: El Panteón de Roma está en la Piazza della Rotonda, en pleno centro histórico. Normalmente abre todos los días de 9:00 a 19:00, con último acceso a las 18:30, y la mayoría de los visitantes necesita una entrada de pago con horario asignado. Se trata de uno de los monumentos más visitados de Italia, así que conviene llegar justo a las 9:00 o después de las 17:00 para esquivar lo peor de las aglomeraciones. Calcule entre 30 y 45 minutos para la visita, más el tiempo que quiera dedicar a disfrutar de la plaza.
 faq:
   - q: ¿Es gratis visitar el Panteón?
-    a: Históricamente la entrada ha sido gratuita, pero Italia ha introducido en algunos periodos una pequeña tarifa para turistas. Conviene confirmar el precio vigente en la web oficial o directamente en la puerta antes de ir.
+    a: No. Desde el 3 de julio de 2023, las visitas turísticas requieren una entrada de pago. Los menores de 18 años entran gratis, al igual que todo el mundo el primer domingo de cada mes. Las entradas llevan el nombre del visitante y una franja horaria, así que lleve un documento de identidad que coincida con el nombre de la entrada. Se venden por internet a través de Musei Italiani y en las taquillas y máquinas expendedoras del recinto.
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
-    a: Dado lo concurrido que es este lugar, lo ideal es acudir justo a la apertura, a las 9:00 en un día laborable, o durante la última hora antes del cierre, a las 19:00. Desde media mañana hasta media tarde es cuando se forman las colas más largas.
+    a: Dado lo concurrido que es este lugar, lo ideal es acudir justo a la apertura, a las 9:00 de un día laborable, o a última hora de la tarde, antes del último acceso a las 18:30. La taquilla cierra a las 18:00. Desde media mañana hasta media tarde es cuando se forman las colas más largas.
   - q: ¿Cuánto tiempo conviene dedicarle a la visita?
     a: La mayoría de los visitantes pasa entre 30 y 45 minutos en el interior. Conviene añadir tiempo extra para sentarse en la Piazza della Rotonda, que merece la pena disfrutar por sí sola.
   - q: ¿Cómo se llega al Panteón en transporte público?
@@ -34,9 +34,11 @@ El edificio fue consagrado como iglesia en el año 609 d.C., y esa es precisamen
 
 El Panteón se encuentra en la Piazza della Rotonda, en pleno centro histórico (centro storico) de Roma, a 10 minutos a pie tanto de la Fontana di Trevi como de la Piazza Navona. La conexión de transporte público más cercana son las líneas de autobús que llegan a Largo di Torre Argentina, unos 400 metros al sur; no hay ninguna estación de metro a poca distancia a pie.
 
-Abre todos los días de 9:00 a 19:00, y la entrada ha sido gratuita en los últimos años, aunque en el pasado se ha introducido puntualmente una pequeña tarifa para acceder al interior, así que conviene comprobar la política vigente antes de ir.
+Normalmente abre todos los días de 9:00 a 19:00, con último acceso a las 18:30 y cierre de taquilla a las 18:00. El 25 de diciembre y el 1 de enero suele estar cerrado, salvo que se anuncie una apertura especial.
 
-Al tratarse de uno de los monumentos con más reseñas de toda Italia, es normal encontrar cola a cualquier hora entre media mañana y media tarde. Las mejores franjas son las mañanas de días laborables justo a la apertura, o la última hora antes del cierre a las 19:00.
+La mayoría de los visitantes necesita una entrada de pago nominativa con horario asignado. El personal puede denegarle el acceso si el nombre de su documento de identidad no coincide con el de la entrada. Los menores de 18 años entran gratis, al igual que todo el mundo el primer domingo de cada mes.
+
+Es normal encontrar cola a cualquier hora entre el final de la mañana y media tarde. Los mejores momentos para la visita son justo a la apertura por la mañana en días laborables o durante la hora previa al último acceso, a las 18:30.
 
 ## Leer la plaza antes de entrar
 

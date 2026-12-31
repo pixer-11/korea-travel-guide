@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: turin-piazza-san-carlo
-srcHash: '2211f24130e4'
+srcHash: 'a877472863b8'
 title: 'Piazza San Carlo: guía de viaje de Turín (4.7★)'
 description: En pleno centro de Turín, sobre la Via Roma, se abre Piazza San Carlo, una plaza barroca del siglo XVII rodeada de soportales. Con 4.7★ y 30,691 reseñas, reunimos aquí las opiniones de los visitantes, el horario y varios consejos.
 quickAnswer: En pleno centro de Turín, sobre la Via Roma, se abre Piazza San Carlo, una plaza barroca del siglo XVII rodeada de soportales. Está abierta las 24 horas y se llega caminando unos cinco minutos hacia el norte desde la estación de Porta Nuova. Si quiere encontrarla casi vacía, vaya entre las 7am y las 8am entre semana, o entre las 7am y las 9am el fin de semana. Conviene evitar los fines de semana de 11am a 11pm, porque la afluencia no afloja en todo el día.
@@ -28,14 +28,14 @@ La plaza nunca cierra, y no tiene verjas ni se paga entrada. Figura además entr
 
 Recórrala como quien lee un decorado teatral, por orden.
 
-- **El caballo de bronce.** En el centro se alza Manuel Filiberto de Saboya, que a caballo envaina la espada. Carlo Marochetti fundió la estatua en 1838, y los vecinos aún la llaman *'l Caval 'd Brons* en piamontés.
+- **El caballo de bronce.** En el centro se alza Manuel Filiberto de Saboya, que a caballo envaina la espada. Carlo Marochetti realizó la estatua, que se inauguró en 1838, y los vecinos aún la llaman *'l Caval 'd Brons* en piamontés.
 - **Las iglesias gemelas.** En el extremo sur, Santa Cristina y San Carlo Borromeo se presentan ante usted como una pareja perfecta. La fachada de Santa Cristina, la que luce estatuas a lo largo de la cornisa, es obra de Filippo Juvarra.
 - **El toro de latón.** Bajo el soportal occidental, frente al Caffè Torino, mire al suelo: en el pavimento hay incrustado un pequeño toro, emblema de Turín. Según la tradición, girar el talón sobre él da buena suerte, y por eso una parte de la figura brilla de tan pulida.
 - **La perspectiva.** Colóquese junto a las iglesias y mire hacia el norte. Los soportales enmarcan la Via Roma, que continúa en dirección a Piazza Castello.
 
 ## Un café bajo los pórticos
 
-Si la gente se queda más de diez minutos es por los cafés históricos de los soportales. El Caffè Torino y el Caffè San Carlo sirven aquí desde el siglo XIX, y bajo esos mismos arcos tiene sus escaparates la chocolatería Stratta.
+Si la gente se queda más de diez minutos es por los cafés históricos de los soportales. El Caffè San Carlo data de 1822 y el Caffè Torino de 1903, y bajo esos mismos arcos tiene sus escaparates la chocolatería Stratta.
 
 Rigen las costumbres de los bares italianos:
 

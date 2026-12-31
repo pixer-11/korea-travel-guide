@@ -23,23 +23,14 @@ gallery:
 place:
   id: ChIJcWc7SyHjDDkRs8yyCmF5khM
   name: Purana Qila
-  address: 'Mathura Rd, near Delhi Zoo, Pragati Maidan, New Delhi, Delhi 110001, India'
+  address: Mathura Rd, near Delhi Zoo, Pragati Maidan, New Delhi, Delhi 110001, India
   rating: 4.2
   userRatingsTotal: 33521
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=1410323091018665139&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=1410323091018665139&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 28.6095744
   lng: 77.24373709999999
   phone: +91 11 2336 3607
-  openingHours:
-    - 'Monday: 7:00 AM – 5:00 PM'
-    - 'Tuesday: 7:00 AM – 5:00 PM'
-    - 'Wednesday: 7:00 AM – 5:00 PM'
-    - 'Thursday: 7:00 AM – 5:00 PM'
-    - 'Friday: 7:00 AM – 5:00 PM'
-    - 'Saturday: 7:00 AM – 5:00 PM'
-    - 'Sunday: 7:00 AM – 5:00 PM'
   busyness:
     updated: 2026-09-29T00:00:00.000Z
     weekdayQuiet:
@@ -58,38 +49,25 @@ place:
       - 15
       - 16
     venueId: ven_4d686b35466d4379793873526b44446a487953376357634a496843
+  hoursOmitted: Hours change during the India Biennale, see the guide
 tags:
   - new delhi
   - old quarter
-quickAnswer: >-
-  Purana Qila sits on Mathura Road in Pragati Maidan, New Delhi, next to Delhi
-  Zoo. It's a 16th-century stone fort with Sher Shah Suri's mosque, the
-  octagonal Sher Mandal and a 2km circuit of ramparts. It opens daily from 7am
-  to 5pm and is quietest from 7am to 10am on weekdays and 7am to 9am on
-  weekends; on weekends it is crowded from 10am until closing.
+quickAnswer: Purana Qila sits on Mathura Road in Pragati Maidan, New Delhi, next to Delhi Zoo. It's a 16th-century stone fort with Sher Shah Suri's mosque, the octagonal Sher Mandal and a 2km circuit of ramparts. It normally opens daily from 7am to 6pm. During the India Biennale, from December 4, 2026 through March 21, 2027, it opens from 7am to 9pm and you need a Biennale Pass to get in. It's quietest from 7am to 10am on weekdays and 7am to 9am on weekends.
 faq:
   - q: When is the quietest time to visit Purana Qila?
-    a: >-
-      It's quietest from 7am to 10am on weekdays and 7am to 9am on weekends. On
-      weekends it's busiest from 10am until the 5pm close.
+    a: It's quietest from 7am to 10am on weekdays and 7am to 9am on weekends. On weekends it's busiest from 10am onwards.
   - q: What are Purana Qila's opening hours?
-    a: It's open every day from 7am to 5pm. There is no weekly closing day.
+    a: The fort normally opens every day from 7am to 6pm. During the India Biennale, from December 4, 2026 through March 21, 2027, it opens from 7am to 9pm and admission requires a Biennale Pass. The site museum normally opens from 10am to 5pm and is closed on Fridays.
   - q: What is the nearest metro station?
-    a: >-
-      Supreme Court station on the Blue Line, formerly called Pragati Maidan.
-      From there it's a walk of about 15 minutes along Mathura Road to the Bara
-      Darwaza entrance.
+    a: Supreme Court station on the Blue Line, formerly called Pragati Maidan. From there it's a walk of about 15 minutes along Mathura Road to the Bara Darwaza entrance.
   - q: How long should I spend at Purana Qila?
-    a: >-
-      Allow 1.5 to 2 hours to see the Qila-i-Kuhna Mosque, the Sher Mandal and
-      the site museum and walk part of the ramparts.
+    a: Allow 1.5 to 2 hours for the Qila-i-Kuhna Mosque, the Sher Mandal and part of the ramparts. To include the site museum, make sure you're there between 10am and 5pm on a day other than Friday.
   - q: What can I combine with a visit?
-    a: >-
-      Delhi Zoo is right next door. The Sher Shah Suri Gate and Khairul Manazil
-      mosque are across Mathura Road, and Humayun's Tomb is a short ride south.
+    a: Delhi Zoo is right next door. The Sher Shah Suri Gate and Khairul Manazil mosque are across Mathura Road, and Humayun's Tomb is a short ride south.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-13'
+updatedDate: '2026-12-31'
 ---
 
 ## Walls older than the city around them
@@ -110,13 +88,13 @@ There are only a few standing monuments, so walk the whole enclosure:
 
 ## Timing your visit around the crowds
 
-The fort opens daily from 7am to 5pm, with the same hours every day. The early hours are the real advantage. It's calmest between 7am and 10am on weekdays, and between 7am and 9am on weekends, while the stone is still cool and the lawns are empty.
+The fort normally opens daily from 7am to 6pm. For the India Biennale, from December 4, 2026 through March 21, 2027, the hours are 7am to 9pm. The early hours are the real advantage. It's calmest between 7am and 10am on weekdays, and between 7am and 9am on weekends, while the stone is still cool and the lawns are empty.
 
-Try not to arrive after 10am on a Saturday or Sunday. From then until the 5pm close is the busiest stretch, with families, school groups and couples filling the lawns. Budget 1.5 to 2 hours for the monuments, the museum and part of the rampart walk. Winter mornings, from November to February, are the most comfortable time. In May and June, the midday sun on open stone is punishing.
+Try not to arrive after 10am on a Saturday or Sunday. From then on is the busiest stretch, with families, school groups and couples filling the lawns. Budget 1.5 to 2 hours for the monuments and part of the rampart walk. If you arrive at 7am and want to see the museum too, stay until it opens at 10am. It's closed on Fridays. Winter mornings, from November to February, are the most comfortable time. In May and June, the midday sun on open stone is punishing.
 
 ## Tickets, the metro and what to pair it with
 
-Entry is run by the Archaeological Survey of India. The current fee is posted at the ticket window by the Bara Darwaza and on the ASI's online booking portal. Booking online and showing the QR code at the gate saves time on a weekend. At the counter, UPI payment is widely used in Delhi alongside cash.
+Entry is run by the Archaeological Survey of India. From December 4, 2026 through March 21, 2027 the fort is the main venue of the India Biennale, and only an India Biennale Pass gets you in. The pass is sold online and at counters at the venues, and it also covers Humayun's Tomb and Safdarjung Tomb. Ordinary tickets return on March 22, 2027. Outside the Biennale, the fee is posted at the ticket window by the Bara Darwaza and on the ASI's online booking portal, and showing a QR code booked online saves time on a weekend. At the counter, UPI payment is widely used in Delhi alongside cash.
 
 The nearest metro stop is Supreme Court station on the Blue Line, formerly called Pragati Maidan. From there it's a walk of roughly 15 minutes along Mathura Road. An auto-rickshaw or ride-hail car can drop you at the gate. Security checks bags at the entrance, so carry little.
 

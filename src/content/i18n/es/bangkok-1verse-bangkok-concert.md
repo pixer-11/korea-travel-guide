@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: bangkok-1verse-bangkok-concert
-srcHash: 'fd5af0084143'
+srcHash: '3311eca66322'
 title: 'Concierto de 1VERSE en Bangkok: fechas, entradas y recinto (Bangkok)'
 description: El concierto de 1VERSE en Bangkok tiene fecha el 10 de enero de 2027, y el recinto elegido es Mr. Fox Livehouse, en Bangkok.
-quickAnswer: El concierto de 1VERSE en Bangkok tiene fecha el 10 de enero de 2027, y el recinto es Mr. Fox Livehouse, en Bangkok. Para este grupo masculino de K-pop supone su primera actuación en el Sudeste Asiático y la parada inaugural de su segunda gira mundial. En Tailandia, las entradas para los conciertos de K-pop suelen venderse a través de plataformas locales. Para llegar, los fans recurren habitualmente a las líneas ferroviarias de Bangkok y a las aplicaciones de transporte con conductor, en lugar de parar taxis en la calle.
+quickAnswer: El concierto de 1VERSE en Bangkok tiene fecha el 10 de enero de 2027, y el recinto es Mr. Fox Livehouse, en Bangkok. Para este grupo masculino de K-pop supone su primera actuación en el Sudeste Asiático y la parada inaugural de su segunda gira mundial. Las entradas para este espectáculo se compran y se guardan en la aplicación Moiio. Para llegar, los fans recurren habitualmente a las líneas ferroviarias de Bangkok y a las aplicaciones de transporte con conductor, en lugar de parar taxis en la calle.
 faq:
   - q: ¿Cuándo y dónde es el concierto de 1VERSE en Bangkok?
-    a: La fecha es el 10 de enero de 2027 y el recinto es Mr. Fox Livehouse, en Bangkok. Con este concierto, 1VERSE debuta en el Sudeste Asiático y abre su segunda gira mundial.
+    a: El concierto es el 10 de enero de 2027, de 19:00 a 21:00, en Mr. Fox Livehouse, en Bangkok. La hora de acceso para el público general es a las 18:20. Con este concierto, 1VERSE debuta en el Sudeste Asiático y abre su segunda gira mundial.
   - q: ¿Dónde se venden las entradas?
-    a: En Tailandia, las entradas para conciertos de K-pop suelen venderse en plataformas locales como ThaiTicketMajor y The Concert, y los promotores publican los detalles de la venta en sus redes sociales. Los fans suelen evitar la reventa no oficial en grupos de redes sociales, donde las estafas son frecuentes.
+    a: Las entradas para este concierto se compran y se guardan en la aplicación Moiio. Los padres o tutores que acompañen a los asistentes deben comprar su propia entrada general. Los fans suelen evitar la reventa no oficial en grupos de redes sociales, donde las estafas son frecuentes.
   - q: ¿Cómo se suele llegar al recinto?
     a: La mayoría de los fans locales se acercan todo lo posible en BTS Skytrain o en MRT y recorren el último tramo con Grab o Bolt. Al terminar el concierto, muchos se alejan una o dos manzanas a pie y piden el coche desde allí para esquivar la aglomeración.
   - q: ¿Qué tiempo hace en Bangkok en enero?
@@ -20,7 +20,7 @@ faq:
 
 ## Una noche, una sala y un estreno para la región
 
-La fecha es el 10 de enero de 2027. El recinto es Mr. Fox Livehouse, en Bangkok, y se trata de una única función.
+La fecha es el 10 de enero de 2027. El recinto es Mr. Fox Livehouse, en Bangkok, y se trata de una única función. El acceso general es a partir de las 18:20 y el horario del concierto es de 19:00 a 21:00. Quienes lleguen tarde no podrán participar en las actividades para fans.
 
 Para 1VERSE, la cita tiene un doble significado. Este emergente grupo masculino de K-pop debuta con ella en el Sudeste Asiático, y Bangkok es además la primera parada de su segunda gira mundial. Será, por tanto, la primera ciudad de este recorrido en descubrir el repertorio, la puesta en escena y los cánticos de los fans de la gira.
 
@@ -32,7 +32,7 @@ Los grupos en ascenso suelen tocar en salas así durante sus primeras giras. Muc
 
 ## Entradas y puntos de venta
 
-En Tailandia, las entradas para conciertos de K-pop se venden normalmente en plataformas locales como ThaiTicketMajor y The Concert. Los promotores también publican los detalles de la venta en sus páginas de redes sociales. Los fans tailandeses están acostumbrados a que las entradas vuelen: tienen sus cuentas en las plataformas ya creadas y preparan móviles y portátiles para el primer minuto de la venta.
+Las entradas para este concierto se compran y se guardan en la aplicación Moiio. Los promotores también publican los detalles de la venta en sus páginas de redes sociales. Los fans tailandeses están acostumbrados a que las entradas vuelen: tienen sus cuentas en las plataformas ya creadas y preparan móviles y portátiles para el primer minuto de la venta.
 
 La reventa en grupos de fans de X y Facebook es habitual, y las estafas también. Los fans con experiencia se limitan a la plataforma oficial o a un método de transferencia autorizado por el organizador. Nunca pagan por transferencia bancaria a un desconocido a cambio de una captura de pantalla de una entrada.
 

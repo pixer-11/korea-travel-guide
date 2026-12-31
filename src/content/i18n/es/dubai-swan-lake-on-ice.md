@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dubai-swan-lake-on-ice
-srcHash: 'e707bfe5e084'
+srcHash: '8403f576163a'
 title: 'El lago de los cisnes sobre hielo en Dubái: fechas, entradas y recinto'
 description: Las funciones de El lago de los cisnes sobre hielo en Dubái son en Dubai Opera, en Downtown Dubai, del jueves 14 al domingo 17 de enero de 2027.
 quickAnswer: Las funciones de El lago de los cisnes sobre hielo en Dubái son en Dubai Opera, en Downtown Dubai, del jueves 14 al domingo 17 de enero de 2027. Las entradas y el horario de las funciones se publican en dubaiopera.com. Para llegar en metro, la parada más cercana es Burj Khalifa/Dubai Mall, en la Línea Roja.
@@ -30,7 +30,7 @@ Quien conozca la versión escénica disfrutará descubriendo cómo se han trasla
 
 Las fechas de esta edición son del 14 al 17 de enero de 2027, de jueves a domingo, y los cuatro días el recinto es Dubai Opera. En su propia página del espectáculo, en dubaiopera.com, Dubai Opera publica los horarios de las funciones, el plano de la sala y los enlaces de compra. Esa página es la fuente oficial tanto del calendario como de los precios.
 
-Las funciones abarcan dos tipos de velada. En los Emiratos Árabes Unidos el fin de semana cae en sábado y domingo, así que el jueves y el viernes son días laborables. Las familias y los visitantes de estancia corta suelen preferir las funciones del fin de semana, mientras que entre semana el público tiende a llegar directamente desde las oficinas de Downtown y del DIFC.
+Las funciones abarcan dos tipos de velada. En los Emiratos Árabes Unidos el fin de semana cae en sábado y domingo, así que el jueves y el viernes son días laborables. Las familias y los visitantes de estancia corta suelen preferir las funciones del fin de semana. Los menores de 4 años no pueden entrar en la sala y quienes tengan entre 4 y 18 años, ambos inclusive, deben ir acompañados de un adulto de 18 años o más. Entre semana el público tiende a llegar directamente desde las oficinas de Downtown y del DIFC.
 
 Además, enero es la época más fresca del año en Dubái. Por la noche la temperatura es lo bastante agradable para pasear al aire libre, algo que explica buena parte del atractivo de salir por esta zona de la ciudad.
 
@@ -58,7 +58,7 @@ Para usar el metro se necesita la tarjeta Nol, que se vende en las máquinas y t
 
 Una noche en Dubai Opera tiene sus pequeños rituales. La mayor parte del público viste de manera elegante informal o un poco más arreglada: abundan las chaquetas, los vestidos y algunos trajes tradicionales, aunque la etiqueta rigurosa es rara. Al tratarse de una ciudad conservadora, en los espacios públicos se suelen llevar cubiertos los hombros y las rodillas.
 
-En los teatros de estas dimensiones es habitual que a quienes llegan tarde se les haga esperar en la puerta hasta una pausa adecuada de la función. Por eso los asiduos suelen estar en el vestíbulo mucho antes de la obertura. Por lo general, no se permite hacer fotos ni grabar durante la representación, y los móviles se apagan en cuanto bajan las luces de la sala.
+La apertura de puertas de la sala es 30 minutos antes de la función. Quienes lleguen tarde solo pueden entrar durante el entreacto, si lo hay. Por eso los asiduos suelen estar en el vestíbulo mucho antes de la obertura. Por lo general, no se permite hacer fotos ni grabar durante la representación, y los móviles se apagan en cuanto bajan las luces de la sala.
 
 Los aplausos siguen la tradición del ballet: el público aplaude tras los grandes solos y los principales pas de deux, no solo al caer el telón. Sobre el hielo, además, los portés y giros más espectaculares suelen arrancar ovaciones propias. La vía más sencilla para conseguir entradas es dubaiopera.com, mientras que los problemas con entradas falsas o a precios inflados suelen venir de las webs de reventa.
 

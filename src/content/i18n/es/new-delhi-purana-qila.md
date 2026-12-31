@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: new-delhi-purana-qila
-srcHash: '25ab81ff25d5'
+srcHash: '00a15c7b4d2b'
 title: 'Purana Qila: guía de viaje de Nueva Delhi (4.2★)'
 description: El Purana Qila se encuentra en Mathura Road, en Pragati Maidan (Nueva Delhi), junto al Zoológico de Delhi. Tiene una valoración de 4.2★ con 33,476 reseñas. Aquí encontrará las opiniones de los visitantes, el horario y varios consejos.
-quickAnswer: El Purana Qila se alza en Mathura Road, en Pragati Maidan (Nueva Delhi), al lado del Zoológico de Delhi. Esta fortaleza de piedra del siglo XVI alberga la mezquita de Sher Shah Suri y el Sher Mandal, una torre octogonal, además de un recorrido de 2km por las murallas. Abre todos los días de 7am a 5pm. Entre semana, las horas más tranquilas van de 7am a 10am, y los fines de semana, de 7am a 9am. Los sábados y domingos se llena de gente desde las 10am hasta el cierre.
+quickAnswer: El Purana Qila se alza en Mathura Road, en Pragati Maidan (Nueva Delhi), al lado del Zoológico de Delhi. Esta fortaleza de piedra del siglo XVI alberga la mezquita de Sher Shah Suri y el Sher Mandal, una torre octogonal, además de un recorrido de 2km por las murallas. Normalmente abre todos los días de 7am a 6pm. Durante la Bienal de la India, del 4 de diciembre de 2026 al 21 de marzo de 2027, el horario es de 7am a 9pm y se necesita un pase de la Bienal para entrar. Entre semana, las horas más tranquilas van de 7am a 10am, y los fines de semana, de 7am a 9am.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Purana Qila?
-    a: Entre semana, la franja más tranquila va de 7am a 10am, y los fines de semana, de 7am a 9am. Los sábados y domingos, la mayor afluencia se concentra entre las 10am y el cierre de las 5pm.
+    a: Entre semana, la franja más tranquila va de 7am a 10am, y los fines de semana, de 7am a 9am. Los sábados y domingos, la mayor afluencia se registra a partir de las 10am.
   - q: ¿Cuál es el horario del Purana Qila?
-    a: Abre todos los días de 7am a 5pm y no tiene ningún día de cierre semanal.
+    a: La fortaleza normalmente abre todos los días de 7am a 6pm. Durante la Bienal de la India, del 4 de diciembre de 2026 al 21 de marzo de 2027, el horario es de 7am a 9pm y se necesita un pase de la Bienal para entrar. El museo del recinto normalmente abre de 10am a 5pm y cierra los viernes.
   - q: ¿Cuál es la estación de metro más cercana?
     a: La más cercana es Supreme Court, en la Línea Azul (Blue Line), que antes se llamaba Pragati Maidan. Desde allí hay unos 15 minutos a pie por Mathura Road hasta la entrada de Bara Darwaza.
   - q: ¿Cuánto tiempo conviene dedicar al Purana Qila?
-    a: Calcule entre 1.5 y 2 horas. Así podrá ver la mezquita Qila-i-Kuhna, el Sher Mandal y el museo del recinto, y además recorrer parte de las murallas.
+    a: Calcule entre 1.5 y 2 horas para ver la mezquita Qila-i-Kuhna y el Sher Mandal y recorrer parte de las murallas. Si también quiere visitar el museo del recinto, asegúrese de estar allí entre las 10am y las 5pm cualquier día salvo el viernes.
   - q: ¿Qué otras visitas se pueden combinar?
     a: El Zoológico de Delhi queda justo al lado. Al otro lado de Mathura Road se encuentran la Puerta de Sher Shah Suri y la mezquita de Khairul Manazil. La Tumba de Humayun está a poca distancia en coche hacia el sur.
 ---
@@ -36,13 +36,13 @@ Quedan en pie pocos monumentos, así que merece la pena recorrer el recinto ente
 
 ## Cuándo ir para evitar las aglomeraciones
 
-La fortaleza abre de 7am a 5pm con el mismo horario todos los días. La verdadera ventaja está en madrugar. Entre semana, la calma reina de 7am a 10am, y los fines de semana, de 7am a 9am. A esas horas la piedra todavía está fresca y los jardines, vacíos.
+La fortaleza normalmente abre todos los días de 7am a 6pm. Durante la Bienal de la India, del 4 de diciembre de 2026 al 21 de marzo de 2027, el horario es de 7am a 9pm. La verdadera ventaja está en madrugar. Entre semana, la calma reina de 7am a 10am, y los fines de semana, de 7am a 9am. A esas horas la piedra todavía está fresca y los jardines, vacíos.
 
-Procure no llegar después de las 10am en sábado o domingo. Desde esa hora hasta el cierre de las 5pm se vive el momento de mayor afluencia, con los jardines llenos de familias, grupos escolares y parejas. Reserve entre 1.5 y 2 horas para los monumentos, el museo y parte del paseo por las murallas. Las mañanas de invierno, de noviembre a febrero, son las más agradables. En mayo y junio, en cambio, el sol del mediodía cae implacable sobre la piedra al descubierto.
+Procure no llegar después de las 10am en sábado o domingo. A partir de esa hora se registra la mayor afluencia, con los jardines llenos de familias, grupos escolares y parejas. Reserve entre 1.5 y 2 horas para los monumentos y parte del paseo por las murallas. Si llega a las 7am y también quiere ver el museo, quédese hasta que abra a las 10am. El museo cierra los viernes. Las mañanas de invierno, de noviembre a febrero, son las más agradables. En mayo y junio, en cambio, el sol del mediodía cae implacable sobre la piedra al descubierto.
 
 ## Entradas, metro y visitas complementarias
 
-El acceso lo gestiona el Servicio Arqueológico de la India. La tarifa vigente figura en la taquilla junto a la Bara Darwaza y en el portal de reservas en línea del ASI. Si compra la entrada por internet y muestra el código QR en la puerta, ahorrará tiempo los fines de semana. En la taquilla se acepta efectivo y también el pago por UPI, muy extendido en Delhi.
+El acceso lo gestiona el Servicio Arqueológico de la India. Del 4 de diciembre de 2026 al 21 de marzo de 2027, la fortaleza es la sede principal de la Bienal de la India y solo se puede entrar con un pase de la Bienal de la India. El pase se vende por internet y en las taquillas de las sedes, y también da acceso a la Tumba de Humayun y a la Tumba de Safdarjung. Las entradas ordinarias vuelven a estar disponibles el 22 de marzo de 2027. Fuera de las fechas de la Bienal, la tarifa figura en la taquilla junto a la Bara Darwaza y en el portal de reservas en línea del ASI. Los fines de semana, ahorrará tiempo si reserva por internet y muestra el código QR en la puerta. En la taquilla se acepta efectivo y también el pago por UPI, muy extendido en Delhi.
 
 La parada de metro más cercana es Supreme Court, en la Línea Azul (Blue Line), antes llamada Pragati Maidan. Desde allí se tarda unos 15 minutos a pie por Mathura Road. También puede llegar hasta la misma puerta en autorrickshaw o en un coche de una aplicación de transporte. En la entrada hay un control de seguridad que revisa los bolsos, así que conviene llevar poco equipaje.
 

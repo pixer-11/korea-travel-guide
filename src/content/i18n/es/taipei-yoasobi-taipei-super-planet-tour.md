@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: taipei-yoasobi-taipei-super-planet-tour
-srcHash: 'f62ba57d6029'
+srcHash: '0152914cdcdf'
 title: 'YOASOBI en Taipéi (Super Planet Tour): fechas, entradas y recinto'
 description: 'Las entradas de YOASOBI en Taipéi (Super Planet Tour) corresponden a dos noches de 2027: las fechas son el 9 y el 10 de enero de 2027, y ambas tienen como escenario el Taipei Dome, en el distrito de Xinyi.'
 quickAnswer: 'Las entradas de YOASOBI en Taipéi (Super Planet Tour) corresponden a dos noches de 2027: las fechas son el 9 y el 10 de enero de 2027, y el recinto de ambas es el Taipei Dome, en el distrito de Xinyi. La parada de metro más próxima es la estación Salón Conmemorativo de Sun Yat-sen (Sun Yat-sen Memorial Hall), en la línea azul (Bannan); una parada más al este se encuentra la estación Ayuntamiento de Taipéi (Taipei City Hall).'
 faq:
   - q: ¿Cuándo y dónde es el concierto de YOASOBI en Taipéi?
-    a: Las fechas son el 9 y el 10 de enero de 2027, y el recinto de ambas noches es el Taipei Dome, situado en la sección 4 de la avenida Zhongxiao Este (Zhongxiao East Road Section 4), en el distrito de Xinyi.
+    a: 'Las fechas son el 9 y el 10 de enero de 2027, y el recinto de ambas noches es el Taipei Dome, situado en la sección 4 de la avenida Zhongxiao Este (Zhongxiao East Road Section 4), en el distrito de Xinyi. Hora de inicio de ambos conciertos: 18:00.'
   - q: ¿Qué estación de metro queda más cerca del Taipei Dome?
     a: La más próxima es la estación Salón Conmemorativo de Sun Yat-sen (Sun Yat-sen Memorial Hall), en la línea azul (Bannan). Para salir después del concierto, muchos optan por la estación Ayuntamiento de Taipéi (Taipei City Hall), una parada más al este, porque suele estar menos concurrida.
   - q: ¿Dónde se consultan los precios de las entradas y los planos de asientos?
-    a: Las categorías de precios, los planos de asientos y los horarios figuran en la página de venta del promotor.
+    a: El plano de asientos y los horarios de los conciertos se pueden consultar en Ticket Plus.
   - q: ¿Qué hay cerca del Taipei Dome para visitar antes del concierto?
     a: El Parque Cultural y Creativo de Songshan está en la misma manzana; el parque del Salón Conmemorativo de Sun Yat-sen queda a un corto paseo hacia el sur (el edificio está cerrado por reforma), y los centros comerciales de Xinyi, en torno al Taipei 101, están a diez minutos a pie en dirección sudeste.
   - q: ¿Qué tiempo hace en Taipéi en enero?
@@ -20,9 +20,9 @@ faq:
 
 ## Dos noches en el Taipei Dome
 
-La etapa de Taipéi consta de dos noches. Las fechas son el 9 y el 10 de enero de 2027, y en ambas el recinto es el Taipei Dome. Son las paradas en Taiwán de la gira mundial Super Planet de YOASOBI.
+La etapa de Taipéi consta de dos noches. Las fechas son el 9 y el 10 de enero de 2027, y ambos conciertos son a las 18:00 en el Taipei Dome. Son las paradas en Taiwán de la gira mundial Super Planet de YOASOBI.
 
-Las categorías de entradas, los planos de asientos y los horarios figuran en la página de venta del promotor. Quienes tienen entrada para una sola noche suelen aprovechar la otra para comprar productos oficiales o para reunirse con otros fans en los alrededores.
+Las entradas son nominativas e intransferibles. Los visitantes extranjeros deben llevar el pasaporte original, con el mismo nombre y número de pasaporte que figuran en la entrada. Es obligatorio recoger la entrada física de Ticket Plus en una máquina ibon de 7-Eleven a partir de siete días antes del concierto. Quienes tienen entrada para una sola noche suelen aprovechar la otra para comprar productos oficiales o para reunirse con otros fans en los alrededores.
 
 ## El dúo detrás de las canciones
 

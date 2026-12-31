@@ -70,32 +70,21 @@ place:
 tags:
   - hiroshima
   - hidden gem
-quickAnswer: The Atomic Bomb Dome sits on the bank of the Motoyasu River in Naka Ward, a two-minute walk from Peace Memorial Park. Go early morning or just before sunset for the smallest crowds and best light. It's free to view from outside (there's no interior access), and most visitors spend 15-30 minutes at the Dome itself before continuing into the Park and Peace Memorial Museum. Nearest stop is the Genbaku Dome-mae tram stop, right across the river.
+quickAnswer: The Atomic Bomb Dome sits on the bank of the Motoyasu River in Naka Ward, a two-minute walk from Peace Memorial Park. Go early morning or just before sunset for the smallest crowds and best light. It's free to view from outside (there's no interior access), and most visitors spend 15-30 minutes at the Dome itself before continuing into the Park and Peace Memorial Museum. Nearest stop is the Genbaku Dome-mae tram stop, about a minute's walk away.
 faq:
   - q: Can you go inside the Atomic Bomb Dome?
-    a: >-
-      No. The structure is fenced off and viewed only from the surrounding path
-      and the opposite riverbank; entry is prohibited to preserve the ruin.
+    a: No. The structure is fenced off and viewed only from the surrounding path and the opposite riverbank; entry is prohibited to preserve the ruin.
   - q: How do I get to the Atomic Bomb Dome?
-    a: >-
-      Take a Hiroshima tram to the Genbaku Dome-mae stop, directly across the
-      Motoyasu River from the site, or walk 5 minutes from Peace Memorial Park.
+    a: From JR Hiroshima Station, take tram 2 or 6 to the Genbaku Dome-mae stop, about a minute's walk from the Dome. It's also a 5-minute walk from Peace Memorial Park.
   - q: Is there an entrance fee?
-    a: >-
-      No, viewing the Dome from outside is free. The nearby Peace Memorial
-      Museum charges a small admission fee, which is worth checking online
-      before your visit.
+    a: No, viewing the Dome from outside is free. The nearby Peace Memorial Museum charges a small admission fee, which is worth checking online before your visit.
   - q: How much time should I plan for a visit?
-    a: >-
-      15-30 minutes at the Dome itself; add 1-2 hours if combining it with the
-      Peace Memorial Museum and a walk through Peace Memorial Park.
+    a: 15-30 minutes at the Dome itself; add 1-2 hours if combining it with the Peace Memorial Museum and a walk through Peace Memorial Park.
   - q: What's the best time of day to visit?
-    a: >-
-      Early morning or the hour before sunset for fewer crowds and better light;
-      the Dome is also illuminated at night for atmospheric evening viewing.
+    a: Early morning or the hour before sunset for fewer crowds and better light; the Dome is also illuminated at night for atmospheric evening viewing.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-06'
+updatedDate: '2026-12-31'
 ---
 
 ## Why go
@@ -106,7 +95,7 @@ It's been left deliberately untouched since (no restoration, just structural rei
 
 ## Getting there
 
-The Dome is at 1-chōme-1-10 Ōtemachi, Naka Ward, right on the east bank of the Motoyasu River. The easiest approach is by tram (streetcar), Hiroshima's iconic, still-running electric tram network. Take any tram heading toward Hiroshima Station/Eba/Hatchobori lines and get off at the Genbaku Dome-mae stop, which puts you directly across the river from the ruin. From Hiroshima Station, it's roughly a 15-minute tram ride.
+The Dome is at 1-chōme-1-10 Ōtemachi, Naka Ward, right on the east bank of the Motoyasu River. The easiest approach is by tram (streetcar), Hiroshima's iconic, still-running electric tram network. From Hiroshima Station, take tram 2 or 6 and get off at the Genbaku Dome-mae stop, about a minute's walk from the ruin. The whole trip takes about 17 minutes.
 
 If you're coming on foot from Peace Memorial Park (just across the Motoyasu-gawa Peace Bridge or Motoyasu Bridge), it's a 5-minute walk. Hiroshima's bus network and rental bicycles (many hotels and the station have bike-share docks) also reach the area easily. There's no dedicated parking at the site itself, so driving is the least convenient option.
 

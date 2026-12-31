@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: adana-adana-half-marathon-17-adana-yar-maratonu
-srcHash: '1f4c9307f2e4'
+srcHash: 'efdd6ad31870'
 title: 'Media Maratón de Adana (17. Adana Yarı Maratonu): fechas, inscripciones y sede (Adana)'
 description: La Media Maratón de Adana (17. Adana Yarı Maratonu) es el 10 de enero de 2027 en Adana (Turquía), sobre la distancia oficial de 21.1 km en ruta.
 quickAnswer: La Media Maratón de Adana (17. Adana Yarı Maratonu) es el 10 de enero de 2027 en Adana (Turquía), sobre la distancia oficial de 21.1 km en ruta. Forma parte del circuito invernal de carreras en ruta de Turquía, y su gran atractivo es correr una mañana templada de enero en una ciudad donde el calor del verano impide competir. La zona de salida, el mapa del recorrido y las condiciones de inscripción figuran en la página oficial que publica la organización.
 faq:
   - q: ¿Cuándo es la 17.ª Media Maratón de Adana?
-    a: La 17. Adana Yarı Maratonu corresponde al domingo 10 de enero de 2027, en Adana. Los horarios de salida y el programa del día de la carrera figuran en la página oficial de la organización.
+    a: La 17. Adana Yarı Maratonu corresponde al domingo 10 de enero de 2027, en Adana. La salida de la media maratón está prevista para las 9:15 de la mañana, pero conviene estar preparado antes de las 9 de la mañana porque los horarios de salida publicados no coinciden. Es obligatorio recoger el dorsal y el chip de cronometraje antes del día de la carrera.
   - q: ¿Dónde está la salida y cómo es el recorrido?
     a: La zona de salida y el mapa del recorrido aparecen en la página oficial de la organización. Adana se asienta sobre un terreno llano a ambas orillas del río Seyhan, por lo que los recorridos urbanos en ruta suelen ser planos y rápidos.
   - q: ¿Qué tiempo hace en Adana en enero?
@@ -46,11 +46,11 @@ En el invierno mediterráneo puede llover, aunque rara vez durante todo el día.
 
 ## Recorrido, zona de salida e inscripciones
 
-El mapa del recorrido, la ubicación de la salida y la meta y la información sobre la inscripción aparecen en la página oficial de la organización.
+El mapa del recorrido, la ubicación de la salida y la meta y la información sobre la inscripción aparecen en la página oficial de la organización. Para participar en la media maratón hay que haber nacido en 2009 o antes. El plazo de inscripción termina el miércoles 6 de enero de 2027 a las 6 de la tarde, o antes si se agotan las plazas. Los corredores extranjeros deben presentar el pasaporte al inscribirse.
 
 Lo que sí puede decirse de Adana en general es que es llana. El centro se extiende por terrenos bajos a ambas orillas del Seyhan, por lo que sus carreras en ruta suelen favorecer a quien busca una buena marca. Los paseos ribereños, el Puente de Piedra (Taşköprü) y la Mezquita Central Sabancı son las referencias que usan casi todos los corredores para orientarse.
 
-En las carreras en ruta de Turquía, lo habitual es recoger la bolsa del corredor y el dorsal (göğüs numarası) en un punto de entrega (kit dağıtımı) antes del día de la prueba. Los detalles de esta edición corresponden a la organización.
+Los corredores deben recoger el dorsal y el chip de cronometraje antes del día de la prueba y entregar una fotocopia de su documento de identidad y el justificante bancario del pago. El domingo 10 de enero no se admiten inscripciones ni se pueden recoger dorsales ni chips.
 
 ## Cómo llegar a Adana y moverse por la ciudad
 

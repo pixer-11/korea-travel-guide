@@ -70,14 +70,14 @@ faq:
       are a short downhill walk along Via Cesario Console.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-05'
+updatedDate: '2026-12-31'
 ---
 
 ## A semicircle built for a king
 
 The colonnade wraps around you like two open arms. Curving Doric columns sweep out from the Basilica of San Francesco di Paola, whose dome and portico copy Rome's Pantheon. Across a wide, empty stretch of grey paving stands the long red-and-grey front of the Palazzo Reale.
 
-Joachim Murat began the project. After the Bourbons returned in 1815, Ferdinand I finished it as a church, built between 1816 and 1846. The square takes its name from the plebiscite of October 1860, when Neapolitans voted to join the Kingdom of Italy.
+Joachim Murat began the project. After the Bourbons returned in 1815, Ferdinand I finished it as a church, built between 1816 and 1846. The square takes its name from the plebiscite of October 1860, when Neapolitans voted to join the Kingdom of Sardinia.
 
 Two bronze horsemen stand between the church and the palace. The figure of Charles III is by Antonio Canova. Ferdinand I was begun by Canova and finished by Antonio Calì. For years the piazza served as a car park, and it was cleared for the 1994 G7 summit. The open paving you walk on today dates from that clean-up.
 

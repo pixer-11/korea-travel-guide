@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: tokyo-txt-tomorrow-x-together-world-tour-steal-the-wind-tokyo-dome
-srcHash: '0885a4562929'
+srcHash: 'f2bf7e3d421b'
 title: 'TXT (Tomorrow X Together) World Tour: Steal the Wind - Tokyo Dome: fechas, entradas y recinto (Tokio)'
 description: 'Las fechas en Tokio de TXT (Tomorrow X Together) World Tour: Steal the Wind - Tokyo Dome son el 7 y el 8 de enero de 2027, en el Tokyo Dome, situado en el barrio tokiota de Bunkyo.'
-quickAnswer: 'Las fechas en Tokio de TXT (Tomorrow X Together) World Tour: Steal the Wind - Tokyo Dome son el 7 y el 8 de enero de 2027, en el Tokyo Dome, situado en el barrio tokiota de Bunkyo. El organizador publica la información sobre las entradas. En Japón, las entradas de conciertos suelen adjudicarse por sorteo, son nominativas y se comprueba la identidad en el acceso. La mayoría de los fans llega en tren hasta la estación de Suidobashi (línea JR Chuo-Sobu o línea Toei Mita) o hasta la de Korakuen (líneas Marunouchi y Namboku).'
+quickAnswer: 'Las fechas en Tokio de TXT (Tomorrow X Together) World Tour: Steal the Wind - Tokyo Dome son el 7 y el 8 de enero de 2027, en el Tokyo Dome, situado en el barrio tokiota de Bunkyo. Ambos días, la apertura de puertas es a las 16:00 y el inicio del concierto, a las 18:00. La recogida de las entradas depende de cómo se hayan reservado, y todos los asistentes con asiento prémium deben pasar un control de identidad. La mayoría de los fans llega en tren hasta la estación de Suidobashi (línea JR Chuo-Sobu o línea Toei Mita) o hasta la de Korakuen (líneas Marunouchi y Namboku).'
 faq:
   - q: ¿Cuáles son las fechas y el recinto de la gira Steal the Wind de TXT en Tokio?
-    a: Las fechas en Tokio son el 7 y el 8 de enero de 2027. Ambas noches tienen como escenario el Tokyo Dome, dentro del complejo Tokyo Dome City, en el barrio de Bunkyo.
+    a: Las fechas en Tokio son el 7 y el 8 de enero de 2027. Ambas noches tienen como escenario el Tokyo Dome, dentro del complejo Tokyo Dome City, en el barrio de Bunkyo. Ambos días, la apertura de puertas es a las 16:00 y el inicio del concierto, a las 18:00.
   - q: ¿Cuál es la estación más cercana al Tokyo Dome?
     a: Tanto la estación de Suidobashi (línea JR Chuo-Sobu y línea Toei Mita) como la de Korakuen (líneas Marunouchi y Namboku de Tokyo Metro) quedan a pocos minutos a pie. La estación de Kasuga, de la línea Toei Oedo, también comunica con Korakuen por un paso subterráneo.
   - q: ¿Cómo funcionan las entradas para un concierto de K-pop en el Tokyo Dome?
-    a: 'En Japón, las entradas para los conciertos en estadios cubiertos suelen venderse mediante sorteos: primero participa el club de fans oficial y después llegan las rondas abiertas al público. Con frecuencia son digitales y van a nombre del comprador; es posible que la ubicación del asiento no aparezca hasta el mismo día del concierto, y el personal puede pedir un documento de identidad con fotografía en la entrada. El organizador publica los enlaces de venta y los precios.'
+    a: 'En Japón, las entradas para los conciertos en estadios cubiertos suelen venderse mediante sorteos: primero participa el club de fans oficial y después llegan las rondas abiertas al público. Los ganadores del sorteo para miembros del club de fans de Japón deben recoger las entradas en un Lawson o un Ministop de Japón a más tardar a las 18:00 del día de su concierto, hora de inicio del espectáculo. Los ganadores de los sorteos para miembros del club de fans global y del de Estados Unidos canjean las entradas en el acceso al recinto a partir de las 16:00 del día del concierto. Todos los asistentes con asiento prémium deben pasar un control de identidad y recibir una pulsera.'
   - q: ¿Se pueden hacer fotos o grabar vídeos durante el concierto?
-    a: En los conciertos japoneses suele estar prohibido fotografiar o grabar la actuación, y el personal hace cumplir la norma. Los fans acostumbran a sacar sus fotos antes de que empiece el espectáculo y una vez terminado.
+    a: Dentro del Tokyo Dome está prohibido hacer fotos y grabar audio o vídeo, incluso con el móvil. El personal puede exigir que se borre la grabación y se abandone el recinto de inmediato.
   - q: ¿Por qué se tarda tanto en salir del Tokyo Dome al acabar el concierto?
     a: 'En los estadios japoneses es habitual la salida regulada, llamada kisei taishutsu: el personal va dando paso al público por bloques para que las estaciones no se colapsen. Según la ubicación del asiento, pueden pasar veinte minutos o más hasta que llamen a su bloque.'
 ---
@@ -24,7 +24,7 @@ El Tokyo Dome es un estadio coronado por un suave techo blanco. Los tokiotas lo 
 
 Dentro de la gira mundial Steal the Wind de Tomorrow X Together, las fechas en Tokio son el 7 y el 8 de enero de 2027, y el Tokyo Dome es el recinto de ambas noches. Soobin, Yeonjun, Beomgyu, Taehyun y Hueningkai debutaron con Big Hit en 2019. Actuar en este estadio sitúa al grupo en el reducido círculo de artistas de K-pop capaces de llenar dos veces la sala de conciertos más célebre de Japón.
 
-El organizador da a conocer el repertorio, los horarios de inicio y los enlaces de venta de entradas.
+Ambos días, la apertura de puertas es a las 16:00 y el inicio del concierto, a las 18:00.
 
 ## Así funcionan las entradas japonesas para TXT
 
@@ -32,8 +32,8 @@ En Japón no es habitual vender las entradas de un concierto por orden de llegad
 
 Hay algunos detalles que sorprenden a las MOA del extranjero:
 
-- **El asiento suele desvelarse el mismo día.** Las entradas digitales japonesas muestran a menudo el bloque y la fila solo el día del concierto, de modo que nadie sabe de antemano si estará en la pista o en la grada superior.
-- **El nombre y la identificación cuentan.** Por lo general, las entradas van a nombre de una persona. El personal puede pedir un documento con fotografía en el acceso, y los visitantes internacionales suelen llevar el pasaporte.
+- **La recogida de las entradas depende de cómo se hayan reservado.** Los ganadores del sorteo para miembros del club de fans de Japón pueden recoger las entradas en un Lawson o un Ministop de Japón desde las 13:00 del 28 de diciembre de 2026 hasta las 18:00 del día de su concierto, hora de inicio del espectáculo. Los ganadores de los sorteos para miembros del club de fans global y del de Estados Unidos canjean las entradas en el acceso al recinto a partir de las 16:00 del día del concierto.
+- **El nombre y la identificación cuentan.** Hay que llevar el documento de identidad original con fotografía y la acreditación de miembro del club de fans, ambos a nombre del titular de la entrada. Si el documento se expidió fuera de Japón, hay que llevar el pasaporte. Todos los asistentes con asiento prémium, incluidos los acompañantes, deben pasar un control de identidad y recibir una pulsera. El horario del control previo es de 14:00 a 16:00 ambos días. Los demás titulares de entradas del club de fans pueden estar sujetos a controles aleatorios de identidad.
 - **La reventa está muy controlada.** Japón limita la reventa de entradas de conciertos a precios inflados. Cuando una gira dispone de un sistema oficial de intercambio o reventa, esa es la vía segura.
 
 Los precios figuran únicamente en las páginas de venta del organizador.
@@ -54,13 +54,13 @@ La disposición para los conciertos varía de una gira a otra, pero la estructur
 
 Desde lo alto de la grada, el escenario se ve muy lejano. Por eso tantos fans japoneses llevan unos prismáticos compactos, y por eso las pantallas gigantes cobran tanto protagonismo. En los conciertos de K-pop en estadios son frecuentes los escenarios anchos, las pasarelas laterales y las plataformas o carros móviles, así que un asiento en la grada puede acabar quedando más cerca del paso de los artistas que otro situado al fondo de la pista.
 
-El estadio tiene calefacción, pero a principios de enero Tokio está frío y seco. La mayoría del público llega con abrigo y luego echa en falta un lugar donde dejarlo. Las taquillas de monedas de las estaciones y de los alrededores de Tokyo Dome City se ocupan enseguida los días de concierto.
+El estadio tiene calefacción, pero a principios de enero Tokio está frío y seco. La mayoría del público llega con abrigo y luego echa en falta un lugar donde dejarlo. Las taquillas de monedas de las estaciones y de los alrededores de Tokyo Dome City se ocupan enseguida los días de concierto. Dentro del recinto no hay consigna, así que hay que dejar las maletas en otro lugar antes de entrar.
 
 ## La salida por bloques
 
 El final tiene su propio ritual, característico de los conciertos en estadios japoneses. Al terminar los bises, el personal suele pedir al público que permanezca en su sitio y va anunciando la salida bloque a bloque. Es el *kisei taishutsu*, o salida regulada, que evita que decenas de miles de personas lleguen a la vez a Suidobashi.
 
-Los asientos de pista y los de la grada más próximos a las puertas suelen salir en un orden distinto al del anfiteatro superior. Hay fans que esperan veinte minutos o más hasta que llaman a su bloque. En general, el público lo vive como parte del espectáculo: se fotografía el escenario vacío, se intercambian toallas con lemas hechas por los propios fans y se comenta el concierto.
+Los fans de la pista y de las zonas de la grada más próximas a las puertas suelen salir en un orden distinto al de los fans del anfiteatro superior. Hay fans que esperan veinte minutos o más hasta que llaman a su bloque. En general, los asistentes lo viven como parte del espectáculo e intercambian toallas con lemas hechas por los propios fans mientras comentan el concierto.
 
 Quien tiene que coger un tren tardío o se aloja en un hotel alejado suele optar por Korakuen o Kasuga en lugar de Suidobashi, cuyos andenes de JR soportan la mayor afluencia.
 
@@ -68,7 +68,7 @@ Quien tiene que coger un tren tardío o se aloja en un hotel alejado suele optar
 
 Los recintos japoneses se rigen por normas tácitas, y el público del K-pop las respeta con esmero.
 
-- **Teléfonos y cámaras:** en los conciertos japoneses suele estar prohibido fotografiar o grabar la actuación, y el personal interviene cuando alguien lo hace. Los fans reservan sus fotos para antes del espectáculo y para cuando vuelven a encenderse las luces.
+- **Teléfonos y cámaras:** dentro del recinto está prohibido hacer fotos y grabar audio o vídeo, incluso con el móvil. El personal puede exigir que se borre la grabación y se abandone el recinto de inmediato.
 - **Varitas luminosas:** lo habitual es llevar la varita luminosa oficial de TXT. En muchas giras se sincronizan por Bluetooth y sus colores se controlan desde el propio recinto. Los carteles caseros levantados por encima de la cabeza no están bien vistos, porque tapan la visión a quienes están detrás.
 - **Cánticos de los fans:** las MOA japonesas se aprenden los cánticos en coreano, y todo el estadio los corea en las canciones más conocidas. Gritar entre canción y canción es normal; subirse a las sillas, no.
 - **Artículos oficiales:** los productos de la gira suelen venderse en puestos situados fuera del estadio, a menudo con largas colas y un límite por persona. Muchos fans evitan la cola reservándolos en línea a través de los canales oficiales.

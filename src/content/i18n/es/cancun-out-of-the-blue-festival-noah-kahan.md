@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: cancun-out-of-the-blue-festival-noah-kahan
-srcHash: '7dacb8ce879b'
+srcHash: '04e7bc509d1e'
 title: 'Out of the Blue Festival (Noah Kahan): fechas, entradas y recinto en Cancún'
 description: Out of the Blue Festival (Noah Kahan) es un festival de música con viaje incluido en Cancún. Las fechas son del 7 al 10 de enero de 2027 y el recinto es el Moon Palace Cancun.
-quickAnswer: Out of the Blue Festival (Noah Kahan) es un festival de música con viaje incluido en Cancún. Las fechas son del 7 al 10 de enero de 2027 y el recinto es el Moon Palace Cancun. Noah Kahan encabeza el cartel y entre los invitados figura Hayley Williams. En su web oficial, el organizador publica los enlaces de venta de entradas y la programación completa.
+quickAnswer: Out of the Blue Festival (Noah Kahan) es un festival de música con viaje incluido en Cancún. Las fechas son del 7 al 10 de enero de 2027 y el recinto es el Moon Palace Cancun. Noah Kahan encabeza el cartel y entre los invitados figura Hayley Williams. Para acceder a los conciertos se necesita un paquete oficial de alojamiento del festival. Una reserva de hotel por separado no incluye la entrada.
 faq:
   - q: ¿Cuándo y dónde es Out of the Blue Festival?
     a: Las fechas son del 7 al 10 de enero de 2027. Durante los cuatro días, el recinto es el Moon Palace Cancun, un gran complejo con todo incluido situado en la costa, al sur del Aeropuerto Internacional de Cancún.
@@ -20,7 +20,7 @@ faq:
 
 ## Folk pop en un complejo de playa
 
-Imagine las canciones de Noah Kahan, tan ligadas a Vermont, sonando en enero junto al Caribe. Esa es la propuesta de Out of the Blue Festival. Al tratarse de un festival con viaje incluido, la música, el alojamiento y la playa están dentro del mismo complejo. Tras el bis, nadie tiene que coger el coche para volver a casa: basta con caminar hasta la habitación.
+Imagine las canciones de Noah Kahan, tan ligadas a Vermont, sonando en enero junto al Caribe. Esa es la propuesta de Out of the Blue Festival. Es un festival en un destino vacacional, con la música y la playa en el Moon Palace Cancun. Los fans que se alojan allí pueden volver a pie a sus habitaciones después del bis. Los paquetes del Sun Palace y del Belmond Maroma incluyen un servicio continuo de transporte de 11:00 a 2:00 de la madrugada siguiente cada día de concierto.
 
 Kahan se crió en Strafford, Vermont. Con su álbum *Stick Season*, de 2022, se convirtió en uno de los cantautores más destacados del folk pop. Sus letras hablan de pueblos pequeños, de inviernos largos y de la familia. Escucharlas con el rumor del mar de fondo es toda la gracia del festival y buena parte de su encanto.
 
@@ -32,7 +32,7 @@ Las fechas son del 7 al 10 de enero de 2027: cuatro días, de jueves a domingo.
 - **Invitados:** Hayley Williams y otros artistas
 - **Recinto durante los cuatro días:** Moon Palace Cancun
 
-Hayley Williams, vocalista de Paramore, cuenta también con discos en solitario, y su actuación aporta al cartel un tono más afilado y potente. En su web oficial, el organizador publica las fechas, el recinto y los enlaces de venta de entradas. Allí, y no en esta página, figuran también los horarios y el resto de los invitados.
+Hayley Williams, vocalista de Paramore, cuenta también con discos en solitario, y su actuación aporta al cartel un tono más afilado y potente. El acceso a los conciertos solo está incluido en los paquetes oficiales de alojamiento del festival, y para reservar uno debe tener al menos 18 años. El Sun Palace es exclusivo para adultos.
 
 ## Moon Palace Cancun, al sur del aeropuerto
 
@@ -52,7 +52,7 @@ La mayoría de los asistentes llega en avión el miércoles o el jueves y se mar
 
 ## Cómo funciona un festival en un complejo turístico
 
-Los festivales en complejos turísticos tienen sus propias costumbres. En un hotel típico con todo incluido, al registrarse se entrega una pulsera que hay que mostrar en bares, restaurantes y accesos al recinto. Por eso la gente no se la quita en toda la semana, ni siquiera en la piscina.
+Antes de la llegada, el titular de la reserva debe registrar en el Guest Dashboard a todos los demás huéspedes, incluidos quienes lleguen por separado. Todos los integrantes del grupo necesitan pasaporte y los niños, además, una copia de su certificado de nacimiento. Las pulseras del festival se entregan al registrarse en el complejo, ya que el código de barras del correo de Tixr no da acceso a los conciertos.
 
 - **Propinas:** en los complejos mexicanos con todo incluido son habituales, aunque la comida y la bebida estén cubiertas. Los huéspedes dejan propina a camareros, personal de barra y de limpieza, en pesos o en dólares estadounidenses; los billetes pequeños son los más prácticos.
 - **Dinero:** en la recepción y en las tiendas del complejo se aceptan tarjetas. Para los taxis y cualquier gasto fuera del recinto, lo mejor son los pesos.

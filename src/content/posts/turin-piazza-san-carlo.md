@@ -79,6 +79,7 @@ faq:
     a: "Piazza Castello, Palazzo Madama and the Royal Palace are a five-minute walk north up Via Roma. The Museo Egizio and Palazzo Carignano are two blocks east."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## Turin's drawing room
@@ -91,14 +92,14 @@ There is no gate and no ticket, and the square never closes. It is also one of t
 
 Take it in the order you would read a stage set.
 
-- **The bronze horse.** In the centre, Emanuele Filiberto of Savoy sheathes his sword on horseback. Carlo Marochetti cast the statue in 1838, and locals still call it *'l Caval 'd Brons* in Piedmontese.
+- **The bronze horse.** In the centre, Emanuele Filiberto of Savoy sheathes his sword on horseback. Carlo Marochetti made the statue, which was unveiled in 1838, and locals still call it *'l Caval 'd Brons* in Piedmontese.
 - **The twin churches.** At the south end, Santa Cristina and San Carlo Borromeo face you like a matched pair. Santa Cristina's façade, the one with statues along the roofline, is by Filippo Juvarra.
 - **The brass bull.** Look down outside Caffè Torino under the western arcade. A small bull, Turin's emblem, is set into the pavement. Tradition says grinding your heel on it brings luck, and that's why one part of it is polished bright.
 - **The sightline.** Stand by the churches and look north. The arcades frame Via Roma running on towards Piazza Castello.
 
 ## Coffee under the porticoes
 
-The historic cafés along the arcades are the reason people stay longer than ten minutes. Caffè Torino and Caffè San Carlo have been serving here since the 19th century, and the chocolatier Stratta has windows under the same arches.
+The historic cafés along the arcades are the reason people stay longer than ten minutes. Caffè San Carlo dates from 1822 and Caffè Torino from 1903, and the chocolatier Stratta has windows under the same arches.
 
 Italian bar rules apply:
 

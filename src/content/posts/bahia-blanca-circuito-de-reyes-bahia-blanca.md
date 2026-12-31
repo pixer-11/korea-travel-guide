@@ -20,14 +20,14 @@ heroImage:
 tags:
   - bahía blanca
   - event
-quickAnswer: The Circuito de Reyes (Bahía Blanca) is a night-time running race in the city of Bahía Blanca, and its 69th edition takes place on January 5, 2027, the eve of Argentina's Día de Reyes. It has several race categories rather than a single distance, and it is a race you enter as a runner or watch for free from the kerb. No traditional ticket is involved.
+quickAnswer: The Circuito de Reyes (Bahía Blanca) is a night-time running race in the city of Bahía Blanca, and its 69th edition takes place on January 5, 2027, the eve of Argentina's Día de Reyes. All categories share a course of about 8.5 to 8.75km, and it is a race you enter as a runner or watch for free from the kerb. No traditional ticket is involved.
 faq:
   - q: When is the Circuito de Reyes in Bahía Blanca?
-    a: The 69th edition takes place on the night of January 5, 2027. That is the eve of Día de Reyes (Epiphany), and the race is named after the holiday.
+    a: The 69th edition starts at 10pm on Tuesday, January 5, 2027, with the start and finish outside Teatro Municipal. That is the eve of Día de Reyes (Epiphany), and the race is named after the holiday.
   - q: Do I need a ticket to watch the race?
-    a: No. Spectators watch for free from the pavement along the course. Only runners register, through the organiser, and the organiser's registration information sets out any entry cost.
+    a: No. Spectators watch for free from the pavement along the course. Only runners need to register, through Bahía Corre by 7pm on Sunday, January 3.
   - q: Can beginners or children take part?
-    a: The race has multiple categories, which usually means options for different ages and abilities. The exact categories and distances come from the organiser's race information.
+    a: The age categories start at 16. All runners follow the same course of about 8.5 to 8.75km.
   - q: How do visitors get to Bahía Blanca?
     a: You can fly into Aeropuerto Comandante Espora (BHI), take a long-distance bus to the city's main terminal (often overnight from Buenos Aires), or drive about 650 km from the capital on Ruta Nacional 3.
   - q: What is there to do nearby after the race?
@@ -37,6 +37,7 @@ draft: false
 eventVerifiedOn: '2026-12-23'
 eventOffers:
   url: https://inscripciones.bahiacorre.com.ar/V5/
+updatedDate: '2026-12-31'
 ---
 ## A race timed to the night before the Kings
 
@@ -46,11 +47,11 @@ The Circuito de Reyes runs on that same night. Bahía Blanca has kept the tradit
 
 ## What the 69th edition looks like
 
-The facts are simple. The race takes place on the night of January 5, 2027, in Bahía Blanca, and it is split into multiple race categories.
+The facts are simple. The race starts at 10pm on January 5, 2027, in Bahía Blanca, with the start and finish outside Teatro Municipal.
 
-That structure matters if you are deciding whether to take part. A multi-category night race usually covers different ages and abilities, so it is not only for club athletes. The organiser decides the exact categories, distances, start times and course, and those are the details to get from them directly.
+The age categories start at 16. All categories cover the same distance of about 8.5 to 8.75km.
 
-"Circuito" suggests a loop, and loop races tend to work well for spectators. The runners come past the same stretch more than once, so a single spot on the pavement can give you several looks at the field.
+Stand outside Teatro Municipal to see both the start and the finish.
 
 ## Running after dark in a Bahía Blanca January
 
@@ -67,9 +68,9 @@ Running under streetlights also changes the kit list for spectators as much as f
 
 ## Entries, categories and the ticket question
 
-Despite the word in most searches, this isn't a ticketed show. Watching a street race in Argentina costs nothing: you stand on the pavement and cheer.
+You don't need a ticket to watch the race. Watching a street race in Argentina costs nothing: you stand on the pavement and cheer.
 
-Taking part is different. Runners register for a category through the organiser, and any entry fee, kit collection point and closing date for entries belong to that process. The organiser's own registration information is the authoritative source for cost and timing.
+Taking part is different. Runners register through Bahía Corre by 7pm on Sunday, January 3. Race kits are collected at Ferreira in Paseo del Sol from 11am to 7pm on January 2, 3 and 4.
 
 Local runners usually treat kit pickup as part of the event. It is where bibs and timing chips change hands, and where you will hear which streets close and when.
 

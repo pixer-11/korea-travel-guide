@@ -54,36 +54,25 @@ quickAnswer: >-
   over from Pisa San Rossore station, the closest stop.
 faq:
   - q: What is the closest train station to Piazza del Duomo in Pisa?
-    a: >-
-      Pisa San Rossore, a few minutes' walk from the western gate. From Pisa
-      Centrale it is about 2 km, roughly a 25-minute walk north across the Arno.
+    a: Pisa San Rossore, a few minutes' walk from the western gate. From Pisa Centrale it is about 2 km, roughly a 25-minute walk north across the Arno.
   - q: Is Piazza del Duomo open at night?
-    a: >-
-      Yes, the square is open 24 hours every day. The tower, cathedral,
-      Baptistery and Camposanto keep their own shorter hours, so check the
-      official Opera della Primaziale Pisana site.
+    a: Yes, the square is open 24 hours every day. The tower, cathedral, Baptistery and Camposanto keep their own shorter hours, so check the official Opera della Primaziale Pisana site.
   - q: Do I need to book the Leaning Tower in advance?
-    a: >-
-      It is strongly advised. Entry is by timed slot with limited places. Bags
-      must go into the cloakroom, and children under eight cannot climb.
+    a: It is strongly advised. Entry is by timed slot with limited places. Bags must go into the cloakroom, and children can climb from the calendar year they turn eight. Anyone under 18 must be accompanied by an adult.
   - q: How long should I spend at Piazza del Duomo?
-    a: >-
-      About two hours covers the tower climb and the cathedral. Allow half a day
-      for all four monuments plus the museums and a walk on the city walls.
+    a: About two hours covers the tower climb and the cathedral. Allow half a day for all four monuments plus the museums and a walk on the city walls.
   - q: Can I walk on the grass?
-    a: >-
-      No. The lawns are roped off and guards enforce it, so take photos from the
-      paved paths.
+    a: No. The lawns are roped off and guards enforce it, so take photos from the paved paths.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-02'
+updatedDate: '2026-12-31'
 ---
 
 ## Four buildings on one lawn
 
-Everything here is white Carrara-type marble set on flat green grass. It sits inside the medieval city walls, and the walls run along the square's northern edge. UNESCO listed the whole ensemble in 1987. The name Piazza dei Miracoli comes from the writer Gabriele D'Annunzio.
+The monuments stand on flat green grass, with white marble from nearby San Giuliano Terme. The cathedral also uses marble from other sources. It sits inside the medieval city walls, and the walls run along the square's northern edge. UNESCO listed the whole ensemble in 1987. The name Piazza dei Miracoli comes from the writer Gabriele D'Annunzio.
 
-Walk the lawn from west to east and you pass through three centuries of Pisan Romanesque:
+Follow the paved paths from west to east and you pass through three centuries of Pisan Romanesque:
 
 - **Baptistery**: begun in 1152 by Diotisalvi, and the largest baptistery in Italy. Staff regularly sing a few notes inside to show off the echo under the dome.
 - **Cathedral**: begun in 1063 by Buscheto and paid for with spoils from a naval raid on Palermo. Its facade is stacked with arcaded galleries and the flanks carry grey-and-white stripes.
@@ -98,7 +87,7 @@ From Galileo Galilei airport, take the PisaMover shuttle to Centrale and continu
 
 ## Tickets, the tower and the lawn
 
-The tower runs on timed entry with a small group per slot. Slots sell out in summer, so book online in advance. Bags go into the cloakroom before you climb, and children under eight are not admitted.
+The tower runs on timed entry with a small group per slot. Slots sell out in summer, so book online in advance. Bags go into the cloakroom before you climb, and children are admitted from the calendar year they turn eight. Anyone under 18 must climb with an adult.
 
 The stairs spiral up worn marble for roughly 250 steps. Because of the lean, you can feel the climb pull you towards one wall and then the other.
 
@@ -106,7 +95,7 @@ The cathedral also needs a ticket or timed pass from the ticket office on the sq
 
 ## Getting the shot without the scrum
 
-This is among the most-reviewed squares in Italy, and the strip in front of the tower fills with people doing the "holding it up" pose. A few habits help:
+The strip in front of the tower fills with people doing the "holding it up" pose. A few habits help:
 
 - Stay off the grass. Guards whistle at anyone who crosses the roped lawns, so photograph from the paths.
 - Early morning and evening, when the day-trip coaches from Florence and the cruise port at Livorno have gone, are the calmest times in the square. It stays open all night, so a late walk around the floodlit marble costs nothing.

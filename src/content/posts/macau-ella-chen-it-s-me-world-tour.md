@@ -39,9 +39,9 @@ tags:
 quickAnswer: Ella Chen - It's Me World Tour plays The Venetian Arena at The Venetian Macao in Macau on January 9-10, 2027, and tickets for both 2027 nights are sold through cotaiticketing.com. The arena sits inside The Venetian on the Cotai Strip, so most fans pair the show with dinner in the Grand Canal Shoppes and use the Sands shuttle buses to and from the border and ferry terminals.
 faq:
   - q: When and where does Ella Chen's It's Me World Tour play in Macau?
-    a: The Macau stop takes place on January 9 and 10, 2027, at The Venetian Arena inside The Venetian Macao on the Cotai Strip.
+    a: The Macau stop takes place on January 9 and 10, 2027, at The Venetian Arena inside The Venetian Macao on the Cotai Strip. The Saturday show starts at 8pm and the Sunday show at 7pm.
   - q: Where are tickets sold?
-    a: Tickets are sold through Cotai Ticketing at cotaiticketing.com and at Cotai Ticketing counters inside the resort. The Venetian Macao also lists the show on its entertainment page at venetianmacao.com. Seat maps and price tiers are posted on cotaiticketing.com.
+    a: Buy tickets through Cotai Ticketing at cotaiticketing.com and collect them at its box offices inside the resort. The Venetian Macao also lists the show on its entertainment page at venetianmacao.com. You can check the seating plan at cotaiticketing.com.
   - q: How do I get to The Venetian Arena from Hong Kong?
     a: Cotai Water Jet ferries run to Taipa Ferry Terminal, and buses cross the Hong Kong–Zhuhai–Macao Bridge to the Macau port. From either one, a Sands shuttle bus or a taxi gets you to The Venetian. Ask the driver for 威尼斯人.
   - q: Is Ella Chen performing with S.H.E?
@@ -51,11 +51,12 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-27'
+updatedDate: '2026-12-31'
 ---
 
 ## Two nights of Ella on the Cotai Strip
 
-Ella Chen brings her solo tour to Macau for two nights. The It's Me World Tour plays The Venetian Arena on January 9 and 10, 2027. The Venetian Macao organises the stop and sells it as part of its own entertainment programme.
+Ella Chen brings her solo tour to Macau for two nights. The It's Me World Tour plays The Venetian Arena at 8pm on Saturday, January 9, 2027, and at 7pm on Sunday, January 10. The Venetian Macao organises the stop and sells it as part of its own entertainment programme.
 
 For anyone who grew up on Mandopop in the 2000s, the name carries weight. Ella is the third member of S.H.E, the Taiwanese trio she formed with Selina and Hebe. They debuted in 2001 and gave the Chinese-speaking world "Super Star" and "Chinese" (中國話). She also has a solo career, starting with the 2015 album *Why Not*.
 
@@ -71,7 +72,7 @@ Expect the crowd to be a mix of Macau locals, Hongkongers and fans who have trav
 
 The Venetian Macao lists the show on its entertainment page at venetianmacao.com. Tickets for both nights are sold through Cotai Ticketing at cotaiticketing.com, the Sands group's official box office for concerts across its Cotai properties.
 
-Seat maps, price tiers, door times and the venue's rules on bags and recording all appear on cotaiticketing.com and at the box office counters inside the resort. Resale listings elsewhere carry no guarantee of entry. Fans buying from overseas usually stick to the official platform for that reason.
+Check the seating plan, door times and rules on bags and recording at cotaiticketing.com or at the box office counters inside the resort. Resale listings elsewhere carry no guarantee of entry. Fans buying from overseas usually stick to the official platform for that reason.
 
 ## Getting to The Venetian Macao
 
@@ -95,7 +96,7 @@ For a daytime change of scene, Taipa Village is a short taxi ride away. Its narr
 
 At Sands venues, the night has its own routines, and regulars follow them without thinking.
 
-- **Getting in:** fans usually collect any physical tickets from the Cotai Ticketing counters inside the resort, then queue at the arena doors. Bags are checked at entry.
+- **Getting in:** fans usually collect any physical tickets from the Cotai Ticketing counters inside the resort, then queue at the arena doors. Bags are checked at entry, and the arena's standard rules prohibit backpacks, large bags, briefcases and umbrellas. If you leave during the show, the organiser and venue can refuse re-entry.
 - **Paying:** Macau's pataca and the Hong Kong dollar both work across the resort, and cards are accepted at restaurants and merchandise stands.
 - **Language:** Cantonese is the local language, but staff switch easily to Mandarin and English. Ella's crowd shouts and sings in Mandarin.
 - **Merchandise:** official stands sit on the arena concourse. Fans typically head there before the show, since stock runs thin afterwards.

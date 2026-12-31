@@ -33,11 +33,11 @@ tags:
 quickAnswer: Taeyeon Concert - F.L.Y. in Seoul takes place at KSPO Dome in Olympic Park, Seoul, from January 15 to 17, 2027, and SM Entertainment publishes the dates and ticket links on its official channels. The nearest subway stop is Olympic Park Station on Line 5, a short walk from the dome.
 faq:
   - q: When and where is Taeyeon Concert - F.L.Y. in Seoul?
-    a: It takes place January 15–17, 2027, at KSPO Dome in Olympic Park, Songpa-gu, Seoul. SM Entertainment organises it.
+    a: It takes place January 15–17, 2027, at KSPO Dome in Olympic Park, Songpa-gu, Seoul. The concert starts at 7pm on Friday and at 5pm on Saturday and Sunday. SM Entertainment organises it.
   - q: Which subway station is closest to KSPO Dome?
     a: Olympic Park Station on Line 5. Most fans use Exit 3. Mongchontoseong (Line 8) and Hanseong Baekje (Line 9) also serve the park and are less crowded after the show.
   - q: Where are tickets and show details published?
-    a: SM Entertainment, the organiser, publishes the dates, venue and ticket links on its official channels.
+    a: SM Entertainment, the organiser, publishes the notices on its official channels, and Melon Ticket is the ticket seller. Buying from abroad takes an account with a verified passport. The concert is for ages 7 and over, meaning born in 2020 or earlier.
   - q: Is the Seoul show part of a wider tour?
     a: Yes. Seoul opens F.L.Y., Taeyeon's seventh solo concert, and the tour continues to Macau, Bangkok, Hong Kong, Taipei and Tokyo.
   - q: What do fans usually bring?
@@ -45,7 +45,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-27'
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 eventOffers:
   url: https://ticket.melon.com
 ---
@@ -84,4 +84,4 @@ Olympic Park is good for walking in the hours before doors open. The Mongchontos
 
 For food, fans usually head to Bangi-dong's food alleys or the restaurants and cafés near Olympic Park Station. Visitors staying several nights usually pick Jamsil, one stop from the park by taxi. It has Lotte World Tower and Seokchon Lake, plus quick Line 2 and Line 8 connections to the rest of the city.
 
-SM Entertainment publishes the dates, venue and ticket links on its official channels. The Seoul dates are 15, 16 and 17 January, and KSPO Dome hosts all three nights.
+SM Entertainment publishes the dates, venue and ticket links on its official channels. The Seoul dates are January 15, 16 and 17, and KSPO Dome hosts all three nights. The start is 7pm on the Friday and 5pm on the Saturday and Sunday.

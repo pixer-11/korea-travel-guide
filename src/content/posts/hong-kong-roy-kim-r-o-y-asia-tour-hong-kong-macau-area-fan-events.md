@@ -37,7 +37,7 @@ faq:
   - q: Where is the venue?
     a: MacPherson Stadium (麥花臣場館), 38 Nelson Street, Mong Kok, Kowloon. It is an indoor hall. Mong Kok Stadium, the football ground by the Flower Market, is a different place.
   - q: Where are tickets sold?
-    a: Cityline (cityline.com) and the Damai app. General sale opened on October 21, 2026. All tickets are for seats, with no standing area.
+    a: Cityline (cityline.com) and the Damai app. General sale opened on October 21, 2026. All tickets are for seats, with no standing area. Everyone attending must be at least three years old.
   - q: How do I get there by MTR?
     a: For the shorter walk, use Mong Kok Exit E2, or walk from Mong Kok East on the East Rail Line. Mong Kok East has direct trains from Lo Wu and Lok Ma Chau.
   - q: Which other cities are on the Asia tour?
@@ -45,7 +45,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVenue: MacPherson Stadium
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 eventVerifiedOn: '2026-12-24'
 ---
 
@@ -62,7 +62,7 @@ Two sellers handle this show:
 - **Cityline**, online at cityline.com
 - **Damai** (大麥), through its app
 
-General sale opened on October 21, 2026, more than two months ahead of the show, so a flight booked without a ticket in hand is a gamble. Every ticket is for a seat and there is no standing area. A ticket bought on the resale market can turn out to be invalid at the door.
+General sale opened on October 21, 2026, more than two months ahead of the show, so a flight booked without a ticket in hand is a gamble. Every ticket is for a seat and there is no standing area. Children under three cannot enter. Tickets cannot be transferred to another person.
 
 ## MacPherson Stadium and Mong Kok Stadium are two places
 

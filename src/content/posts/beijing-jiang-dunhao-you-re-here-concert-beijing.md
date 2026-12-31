@@ -31,7 +31,7 @@ faq:
   - q: When and where is Jiang Dunhao's "You're Here" concert in Beijing?
     a: The date is Saturday, January 9, 2027, with a 19:00 start. The venue is the Bloomage Biotech BIOHYALUX ECM Center (华熙生物·润百颜ECM中心), the indoor arena at Wukesong in Haidian District.
   - q: Where are tickets sold?
-    a: Damai is the ticketing platform, and its sale date was December 4 at 10:00. Tickets are real-name, so foreign fans register with their passport and bring that passport to the venue. The current price tiers are shown on the Damai listing.
+    a: Damai is the ticketing platform, and its first sale opened on December 4, 2026 at 10am. Tickets are real-name, so foreign fans register with their passport and bring that passport to the venue.
   - q: How do I get to the venue by metro?
     a: Take Line 1 to Wukesong Station, right beside the arena. Line 1 runs along Chang'an Avenue, so you can ride straight there from Tiananmen, Wangfujing, Xidan or Guomao without changing lines. For a taxi or DiDi, the area name 五棵松 (Wǔkēsōng) is the one every driver knows.
   - q: What should I wear in January?
@@ -40,7 +40,7 @@ faq:
     a: Wukesong Station is very crowded for a while after a big arena show. Many fans eat in the complex first, or walk a few blocks away from the plaza and call a ride-hailing car from there.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 eventOffers:
   url: https://www.damai.cn/
 ---
@@ -75,13 +75,13 @@ Fans from other cities usually stay along Line 1. If you're staying near Gongzhu
 
 ## Damai, ID cards and the door
 
-Damai is the ticketing platform for this concert, and its listing carries several price tiers. Large Chinese arena concerts run on real-name ticketing. Each ticket is linked to one person's ID, and staff at the gate may match the ticket to that document.
+Damai is the ticketing platform for this concert. Large Chinese arena concerts run on real-name ticketing. Each ticket is linked to one person's ID, and staff at the gate may match the ticket to that document.
 
 For a foreign fan, the document is the passport. Visitors without a Chinese ID usually register on Damai with their passport details and bring that same passport to the venue. A screenshot or a photocopy is a risk not worth taking. Resale through unofficial channels is the usual way people end up with a ticket in someone else's name, and that ticket can be refused at the door.
 
 A few habits you will see at the gate:
 
-- **Security screening** works like a metro check: bags go through an X-ray and a staff member waves a wand over you.
+- **Security screening** works like a metro check, with bags going through an X-ray and a staff member waving a wand over you. Metal items are not allowed inside.
 - **Professional cameras** with detachable lenses are commonly refused at Chinese arenas. Phones are the norm.
 - **Lightsticks and banners** are a big part of the fan culture. Fans often swap small handmade souvenirs outside before the doors open.
 - **Payment around the venue** runs almost entirely on Alipay and WeChat Pay. Foreign cards can now be linked to both apps, and visitors who set this up at home have the easiest evening.

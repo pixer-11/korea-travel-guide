@@ -1,6 +1,6 @@
 ---
 title: 'Cadbury Marathon: Dates, Tickets & Venue (Hobart)'
-description: The Cadbury Marathon is on Sunday, January 3, 2027, at the Cadbury factory in Claremont, Hobart. All distances are sold out; the marathon starts at 6am.
+description: The Cadbury Marathon is on Sunday, January 3, 2027, at the Cadbury factory in Claremont, Hobart. The marathon starts at 6am.
 country: Australia
 region: Hobart
 category: event
@@ -22,7 +22,7 @@ gallery: []
 tags:
   - hobart
   - event
-quickAnswer: The 2027 Cadbury Marathon takes place on Sunday, January 3, with start and finish at the Cadbury Chocolate Factory, 100 Cadbury Road, Claremont, on the northern edge of Hobart. The marathon starts at 6am, the half marathon at 6:45am, the 1km at 8:45am, the 5km at 9:20am and the 10km at 9:30am. Every distance is sold out. A free race bus, booked online, runs from Brook Street Pier in central Hobart.
+quickAnswer: The 2027 Cadbury Marathon takes place on Sunday, January 3, with start and finish at the Cadbury Chocolate Factory, 100 Cadbury Road, Claremont, on the northern edge of Hobart. The marathon starts at 6am, the half marathon at 6:45am, the 1km at 8:45am, the 5km at 9:20am and the 10km at 9:30am. The closing date for marathon entries is January 1. A free race bus, booked online, runs from Brook Street Pier in central Hobart.
 faq:
   - q: When and where is the Cadbury Marathon held?
     a: It takes place on Sunday, January 3, 2027. All events start and finish at the Cadbury Chocolate Factory, 100 Cadbury Road, Claremont, on the River Derwent north of central Hobart. The marathon starts at 6am, the half marathon at 6:45am, the 1km at 8:45am, the 5km at 9:20am and the 10km at 9:30am.
@@ -30,8 +30,8 @@ faq:
     a: 'There are five events: the marathon, half marathon, 10km, 5km and 1km. The minimum age is 18 for the marathon, 16 for the half, 13 for the 10km and 10 for the 5km. The 1km is for children up to 12, and adults run it only alongside a child.'
   - q: How do I get from central Hobart to the start?
     a: A free race bus, booked online, leaves Brook Street Pier on the Hobart waterfront between 4:30am and 8:30am and takes about 20 minutes. Buses back run from 9:30am to 12:15pm. Drivers take the Brooker Highway north. Parking on the Cadbury Estate is restricted, so the race car park is at Claremont Village Green, less than 1km on foot from the start.
-  - q: Are entries closed, and where are bibs collected?
-    a: Yes. The entry site lists every distance as sold out, the virtual runs included. Bibs are handed out at The Running Edge, 73 Murray Street, Hobart, from 10am to 4pm on December 30 and 31 and January 2. Bibs not picked up by then are in the Admin building at the factory on race morning, and the organiser asks for another 30 minutes for that. They are not mailed.
+  - q: When do entries close, and where are bibs collected?
+    a: The closing date for marathon entries is January 1. Bibs are handed out at The Running Edge, 73 Murray Street, Hobart, from 10am to 4pm on December 30 and 31 and January 2. Bibs not picked up by then are in the Admin building at the factory on race morning, and the organiser asks for another 30 minutes for that. They are not mailed.
   - q: What else is near the race venue?
     a: MONA (Museum of Old and New Art) is in Berriedale, the neighbouring suburb towards Hobart. Salamanca Place, the waterfront and kunanyi / Mount Wellington are all an easy drive away.
 aiGenerated: true
@@ -42,20 +42,20 @@ eventOrganizer:
   url: https://www.tasathletics.org.au/
 eventOffers:
   url: https://raceroster.com/events/2027/130484/2027-cadbury-marathon
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-31'
 ---
 
 ## A start line at a chocolate factory
 
 The race begins at the factory gate. Cadbury has made chocolate at Claremont since the early 1920s. The works sit on a low point of land jutting into the River Derwent, about 15km upstream from central Hobart.
 
-On Sunday, January 3, 2027, the Cadbury Marathon uses that factory as both its start and its finish. The address runners give the taxi driver is 100 Cadbury Road, Claremont. Every distance on the programme comes back to the same place, so the factory grounds hold the whole event, from the first warm-up jog to the last medal.
+On Sunday, January 3, 2027, the Cadbury Marathon uses that factory as both its start and its finish. The address runners give the taxi driver is 100 Cadbury Road, Claremont. Every distance on the programme comes back to the same place, so the factory grounds are the hub of the event, from the first warm-up jog to the last medal.
 
 It is an odd and fitting place for a race. The buildings are working industrial sheds rather than a stadium, and the water is close on most sides. Behind the river, the hills of Hobart's western shore climb towards kunanyi / Mount Wellington.
 
 ## Five distances, one finish chute
 
-The programme spans five events, and all of them are sold out for 2027:
+The 2027 programme spans five events:
 
 - **Marathon** (42.2km): starts at 6am, six-hour limit, minimum age 18
 - **Half marathon** (21.1km): starts at 6:45am, four-hour limit, minimum age 16

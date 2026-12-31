@@ -19,11 +19,11 @@ tags:
 quickAnswer: 'NCT 127 5th Tour: NEO CITY - Kuala Lumpur (The Redline) takes place on January 9, 2027 at Unifi Arena, still widely called Axiata Arena, inside the National Sports Complex in Bukit Jalil, Kuala Lumpur. The closest rail stop is Bukit Jalil station on the LRT Sri Petaling Line, a short walk from the arena. The show''s official ticketing platform lists ticket categories and prices.'
 faq:
   - q: 'When and where is NCT 127''s NEO CITY: THE REDLINE in Kuala Lumpur?'
-    a: It takes place on January 9, 2027 at Unifi Arena, also known as Axiata Arena, in the National Sports Complex at Bukit Jalil, Kuala Lumpur.
+    a: It starts at 4pm on Saturday, January 9, 2027 at Unifi Arena, also known as Axiata Arena, in the National Sports Complex at Bukit Jalil, Kuala Lumpur. Latecomers are admitted only at suitable intervals.
   - q: What is the nearest station to Unifi Arena?
     a: Bukit Jalil station on the LRT Sri Petaling Line. From Bukit Bintang, riders take the KL Monorail to Hang Tuah and change to the Sri Petaling Line heading south.
   - q: Where are tickets sold?
-    a: Seating, categories and prices are held by the promoter's official ticketing platform for the Kuala Lumpur show. Fans generally avoid unofficial resale because of the risk of invalid tickets.
+    a: The promoter's official ticketing platform sells numbered seats and standing tickets for the Kuala Lumpur show. Fans generally avoid unofficial resale because of the risk of invalid tickets.
   - q: How do people get home after the concert?
     a: Most take the LRT from Bukit Jalil station, which is very crowded straight after the show. Many fans wait 30–45 minutes before leaving, or walk a few streets away from the arena and request a Grab from there.
   - q: Where do concertgoers usually stay?
@@ -46,12 +46,12 @@ eventOrganizer:
   url: https://starplanet.com.my/show/nct127kl2027/
 eventOffers:
   url: https://my.bookmyshow.com
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
-## The night NEO CITY reaches Bukit Jalil
+## The afternoon NEO CITY reaches Bukit Jalil
 
-NCT 127 brings its fifth tour to Kuala Lumpur. NEO CITY: THE REDLINE plays Unifi Arena on January 9, 2027, continuing the NEO CITY concert series the SM Entertainment group has used for its tours since THE ORIGIN.
+NCT 127 brings its fifth tour to Kuala Lumpur. NEO CITY: THE REDLINE plays Unifi Arena at 4pm on January 9, 2027, continuing the NEO CITY concert series the SM Entertainment group has used for its tours since THE ORIGIN.
 
 The crowd is NCTzens, and they come dressed for it. Expect a hall full of fan banners, coordinated outfits and the group's official lightstick glowing in synchronised colour blocks across every tier. The group's catalogue runs from "Cherry Bomb" and "Kick It" to "Sticker" and "Fact Check", though the setlist is the group's to reveal on the night.
 
@@ -75,7 +75,9 @@ A stored-value Touch 'n Go card works on the LRT and Monorail and saves queuing 
 
 ## Where the tickets live
 
-Seating, ticket categories and prices for the Kuala Lumpur show sit with the promoter's official ticketing platform. Only prices listed on that platform are authoritative.
+The promoter's official ticketing platform offers numbered seats and standing tickets. Children aged three and under cannot enter the arena. Children aged 12 and under and pregnant concertgoers cannot enter the standing area.
+
+Screenshots and image files are not accepted at the door. Each ticket admits one person once, with no re-entry.
 
 K-pop arena shows in Malaysia usually sell on a seating map. Floor standing or seated pens sit nearest the stage, and the tiers rise around them. Fans generally treat unofficial resale with caution, because a mismatched name or a duplicated QR code means you stay outside on the night.
 
@@ -93,6 +95,6 @@ The exit is the real test. When the lights come up, thousands of people head for
 
 ## Making a weekend of it
 
-Visitors usually split between two bases. Bukit Jalil has hotels and serviced apartments within walking distance of the arena, which takes the late-night transport scramble out of the evening. Bukit Bintang has more food, nightlife and choice, with a reasonable rail ride back after the show.
+Visitors usually split between two bases. Bukit Jalil has hotels and serviced apartments within walking distance of the arena, which takes the post-show transport scramble out of the evening. Bukit Bintang has more food, nightlife and choice, with a reasonable rail ride back after the show.
 
 Pavilion Bukit Jalil, a large mall farther west in Bukit Jalil, is where many fans eat before the show and shelter from the afternoon heat. For a proper KL meal, Jalan Alor in Bukit Bintang serves grilled satay, char kway teow and chicken wings late into the night. Many visitors spend the day before or after at the Petronas Twin Towers and KLCC Park, or take a morning trip to Batu Caves.

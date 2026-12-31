@@ -38,12 +38,7 @@ place:
 tags:
   - new delhi
   - hidden gem
-quickAnswer: >-
-  Humayun's Tomb is one of Delhi's great Mughal monuments — the red-sandstone
-  forerunner to the Taj Mahal, set in a walled Persian-style garden off Mathura
-  Road in Nizamuddin. It's very popular, so aim for opening time on a weekday to
-  beat the tour buses and midday heat. Budget 1.5–2 hours, and combine it with
-  the nearby Nizamuddin Dargah or Sunder Nursery for a fuller half-day.
+quickAnswer: Humayun's Tomb is one of Delhi's great Mughal monuments — the red-sandstone forerunner to the Taj Mahal, set in a walled Persian-style garden off Mathura Road in Nizamuddin. It's very popular, so aim for opening time on a weekday to beat the tour buses and midday heat. Budget 1.5 to 2 hours, and combine it with the nearby Nizamuddin Dargah or Sunder Nursery for a fuller half-day. From December 4, 2026 through March 21, 2027 you need an India Biennale Pass to get in.
 faq:
   - q: How do I get to Humayun's Tomb by metro?
     a: Take the Violet Line to Jawaharlal Nehru Stadium station, then it's a 15–20 minute walk or a short auto-rickshaw ride to the entrance on Mathura Road.
@@ -54,10 +49,10 @@ faq:
   - q: What else is nearby worth visiting?
     a: Sunder Nursery is a short walk away, and the Nizamuddin Dargah, especially for Thursday evening qawwali, is a few minutes by auto-rickshaw.
   - q: Do I need to book tickets in advance?
-    a: It's not essential but booking online ahead saves time queuing at the counter, especially given how busy the site gets.
+    a: It's not essential, but booking online ahead saves time queuing at the counter, especially given how busy the site gets. From December 4, 2026 through March 21, 2027 ordinary tickets are suspended and you need an India Biennale Pass, sold online and at venue counters.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-31'
 ---
 
 ## Why go
@@ -84,7 +79,7 @@ Late afternoon, an hour or two before closing, is the other good window, when th
 
 ## How to visit like a local
 
-This is one of Delhi's most-visited monuments, not a quiet secret, so plan around that rather than expecting solitude. Buy your ticket online in advance where possible. It saves time at the counter and lets you walk straight to security. Arrive right at opening if you can; by mid-morning on weekends and holidays the plinth and main chamber fill with tour groups and school trips, and the reflecting-pool view gets crowded with people angling for photos.
+This is one of Delhi's most-visited monuments, not a quiet secret, so plan around that rather than expecting solitude. Buy your ticket online in advance where possible. It saves time at the counter and lets you walk straight to security. From December 4, 2026 through March 21, 2027 ordinary tickets are suspended and only an India Biennale Pass gets you in. It's sold online and at venue counters, and it also covers Purana Qila and Safdarjung Tomb. Arrive right at opening if you can; by mid-morning on weekends and holidays the plinth and main chamber fill with tour groups and school trips, and the reflecting-pool view gets crowded with people angling for photos.
 
 Carry a bottle of water and a hat. There's little shade once you're past the garden treeline. Modest dress is appreciated, as it's a mausoleum complex adjoining an active dargah, though there's no formal dress code enforced at the tomb itself. Payment at the ticket counter is generally by card or UPI as well as cash. Once inside, resist the urge to just photograph the main dome and leave. The quieter corners, like the Isa Khan enclosure just past the entrance, are where you get the building almost to yourself even at busy times.
 

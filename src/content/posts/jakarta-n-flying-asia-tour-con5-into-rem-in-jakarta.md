@@ -28,12 +28,12 @@ gallery: []
 tags:
   - jakarta
   - event
-quickAnswer: 'N.Flying Asia Tour ''&CON5: into REM'' in Jakarta has one date, January 10, 2027, and the venue is GBK Basket Hall in the Gelora Bung Karno complex, Senayan. The tour''s local ticketing partner handles tickets and door times for the 2027 show. The Indonesian leg also includes Surabaya on January 8, 2027.'
+quickAnswer: 'N.Flying Asia Tour ''&CON5: into REM'' in Jakarta has one date, January 10, 2027, and the venue is GBK Basket Hall in the Gelora Bung Karno complex, Senayan. The show starts at 7pm and the official ticket site is nflyingjakarta2027.com. The Surabaya show on January 8, 2027, was cancelled.'
 faq:
   - q: 'When and where is N.Flying''s &CON5: into REM concert in Jakarta?'
-    a: The Jakarta date is January 10, 2027, and the venue is GBK Basket Hall in the Gelora Bung Karno complex, Senayan, Central Jakarta.
+    a: The Jakarta concert starts at 7pm on January 10, 2027, at GBK Basket Hall in the Gelora Bung Karno complex, Senayan, Central Jakarta.
   - q: Does the tour have another date in Indonesia?
-    a: Yes. Surabaya has a date on January 8, 2027, two days before Jakarta.
+    a: No. The Surabaya show scheduled for January 8, 2027, was cancelled.
   - q: What's the easiest way to get to GBK Basket Hall?
     a: Take the MRT North–South Line to Istora or Senayan station on Jalan Sudirman, or a TransJakarta Corridor 1 bus. Gojek and Grab drop off at the complex gates, but pickups after the show are slow.
   - q: Do I need to exchange my e-ticket at the venue?
@@ -45,11 +45,12 @@ draft: false
 eventOrganizer:
   name: Karalas Live
   url: https://nflyingjakarta2027.com/
+updatedDate: '2026-12-31'
 ---
 
-## Two nights in Indonesia, one in the capital
+## One night in the Indonesian capital
 
-The Jakarta date is January 10, 2027. The full title is '2027 N.Flying LIVE &CON5: into REM', and the Jakarta show is a stop on N.Flying's Asia tour. Surabaya gets the other Indonesian date, January 8, 2027. That leaves two days between the shows, so some fans attend both.
+The Jakarta concert starts at 7pm on January 10, 2027. The full title is '2027 N.Flying LIVE &CON5: into REM', and the Jakarta show is a stop on N.Flying's Asia tour. The other Indonesian show, scheduled for January 8, 2027, in Surabaya, was cancelled.
 
 N.Flying are a Korean band under FNC Entertainment. They play their own instruments: guitars, bass and drums, not backing tracks. They first broke through at home with "Rooftop", a song that climbed the Korean charts long after its release. The &CON shows are their recurring concert series.
 
@@ -77,6 +78,6 @@ At Indonesian K-pop and K-band concerts, the e-ticket is often exchanged for a p
 
 ## Tickets and staying nearby
 
-The tour's ticketing partner sells the tickets and sets the seating categories, door times and age rules. Standing pit or seated, the floor plan depends on how the hall is configured for this show. Official resale channels are the only safe route for second-hand tickets, and scam listings often follow sold-out K-pop dates in Jakarta.
+The official ticket site for the Jakarta show is nflyingjakarta2027.com. Standing pit or seated, the floor plan depends on how the hall is configured for this show. Official resale channels are the only safe route for second-hand tickets, and scam listings often follow sold-out K-pop dates in Jakarta.
 
-For hotels, visitors usually stay along Sudirman or in Senayan itself. You can walk from Senayan hotels to the hall after the encore, without fighting for a ride. Blok M, a few MRT stops south, has cheaper rooms and late-night food stalls.
+For hotels, visitors usually stay along Sudirman or in Senayan itself. You can walk from the hall back to your hotel in Senayan after the encore, without fighting for a ride. Blok M, a few MRT stops south, has cheaper rooms and late-night food stalls.

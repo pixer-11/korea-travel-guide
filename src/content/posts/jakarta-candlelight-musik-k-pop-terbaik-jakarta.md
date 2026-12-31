@@ -22,7 +22,7 @@ faq:
   - q: 'When and where is Candlelight: Musik K-Pop Terbaik in Jakarta?'
     a: The date is Friday, January 15, 2027, and the venue is Soehanna Hall in The Energy Building, SCBD, just off Jalan Jenderal Sudirman.
   - q: Where are tickets sold?
-    a: Candlelight Concerts is run by Fever, and tickets, seating zones and current prices are on the Fever app and website.
+    a: Candlelight Concerts is run by Fever, and tickets are sold only through the Fever app and website, not at the venue.
   - q: How do people usually get to Soehanna Hall?
     a: Most take the MRT North–South Line to Istora Mandiri station and walk or take a short ride to The Energy Building. Others use Grab or Gojek, which also avoids a walk if it's raining in the January wet season.
   - q: How long is the concert?
@@ -43,6 +43,7 @@ heroImage:
     bottom: 42
 eventOffers:
   url: https://feverup.com/en/jakarta-indonesia/venue/soehanna-hall
+updatedDate: '2026-12-31'
 ---
 
 ## A pop concert played by candlelight
@@ -58,7 +59,7 @@ The Jakarta date is Friday, January 15, 2027. The organiser is Candlelight Conce
 - **Date:** January 15, 2027 (a Friday)
 - **Venue:** Soehanna Hall, Jakarta
 - **Organiser:** Candlelight Concerts (Fever)
-- **Prices:** shown per seating zone on the Fever event page
+- **Tickets:** sold only through Fever, not at the venue
 
 Candlelight seating is usually sold in zones, and the front rows cost more than the back. The performers and the full track list for a given night sit on the Fever event page, not on posters around town.
 
@@ -78,7 +79,7 @@ Before the show, the malls and restaurants of SCBD are close by: Pacific Place a
 
 ## How a Candlelight hour usually goes
 
-The audience here is quieter than at a fan concert. Candlelight concerts usually last about an hour with no interval. Doors open a little before the start time printed on the ticket, and fans typically arrive with time to find their zone and take photos of the candlelit stage before it begins.
+The audience here is quieter than at a fan concert. Candlelight concerts usually last about an hour with no interval. Doors open 30 minutes before the start time printed on the ticket, and fans typically arrive with time to find their zone and take photos of the candlelit stage. There is no late admission once the concert begins.
 
 A few habits are common across the series:
 
@@ -90,6 +91,6 @@ A few habits are common across the series:
 
 ## Who it suits
 
-This concert suits K-pop fans who want to hear familiar songs in a completely different form. It also suits people who prefer a seated, unhurried night out to a standing crowd. It isn't a replacement for a live idol concert. No members appear, and the arrangements are instrumental.
+This concert suits K-pop fans who want to hear familiar songs in a completely different form. It also suits people who prefer a seated, unhurried night out to a standing crowd. Anyone under 16 must come with an adult. It isn't a replacement for a live idol concert. No members appear, and the arrangements are instrumental.
 
 For a Jakarta date night or a gift for a fan, the format is a fixed, short evening in a proper concert hall, close to dinner in SCBD. That's most of its appeal.

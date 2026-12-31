@@ -14,16 +14,16 @@ eventFactsAsked: true
 tags:
   - pyeongchang
   - event
-quickAnswer: The PyeongChang Trout Festival dates for 2027 are January 8 to February 9, on the frozen Odaecheon Stream in Jinbu-myeon, Pyeongchang. The opening day depends on the ice, and the festival committee posts any change on its official site. Expect ice fishing through holes in the stream, tent fishing and bare-hand trout catching, from 9am to 5pm. Most visitors come by KTX to Jinbu (Odaesan) Station and spend half a day on the ice.
+quickAnswer: The PyeongChang Trout Festival dates for 2027 are January 8 to February 9, on the frozen Odaecheon Stream in Jinbu-myeon, Pyeongchang. The opening day depends on the ice, and the festival committee posts any change on its official site. Ice fishing and tent fishing run from 9am to 5pm, finishing at 4pm on February 9. Bare-hand trout catching runs in separate sessions. Most visitors come by KTX to Jinbu (Odaesan) Station and spend half a day on the ice.
 faq:
   - q: When is the 2027 PyeongChang Trout Festival?
-    a: The 2027 dates are January 8 (Friday) to February 9 (Tuesday), from 9am to 5pm, with a 2pm finish on the last day. When the committee published them on December 18, 2026, the stream had not frozen yet, so it called the opening day provisional. Changes are posted on its official site.
+    a: The 2027 dates are Friday, January 8 to Tuesday, February 9, from 9am to 5pm, with a 4pm finish on the last day. When the committee published them on December 18, 2026, the stream had not frozen yet, so it called the opening day provisional. Changes are posted on its official site.
   - q: How do I get there from Seoul?
     a: KTX trains on the Gangneung Line run from Seoul Station and Cheongnyangni to Jinbu (Odaesan) Station in under two hours. From there it is a short taxi or bus ride to the stream. Express buses also run to Jinbu's intercity terminal.
   - q: How long do people usually spend at the festival?
     a: 'Most visitors spend two to four hours: an hour or two ice fishing, watching or joining the bare-hand catching, and having their catch cooked on site.'
   - q: How do tickets work?
-    a: Tickets for ice fishing, bare-hand catching and the rides are sold at the site, and the ticket desk closes at 4pm. Only tent fishing is booked online, on the committee's official site; visitors from abroad are asked to phone +82-33-336-4000 instead. Children below school age get in free with an adult.
+    a: Tickets for ice fishing, bare-hand catching and the rides are sold at the site, and the ticket desk closes at 4pm. Only tent fishing is booked online, on the committee's official site, and visitors from abroad are asked to phone +82-33-336-4000 instead. Reservations close two days before the visit. Children below school age get in free with an adult.
   - q: What else is nearby?
     a: Odaesan National Park and Woljeongsa Temple are just north of Jinbu, and the Pyeongchang ski resorts are a short drive away.
 aiGenerated: true
@@ -40,21 +40,21 @@ eventOrganizer:
   name: Pyeongchang Trout Festival Committee
   url: https://festival700.or.kr
 eventCheckedOn: '2026-12-27'
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-31'
 ---
 
 ## A month on the frozen Odaecheon
 
 The stream becomes the festival grounds. Each January the Odaecheon in Jinbu-myeon freezes into a white sheet dotted with hundreds of small, round fishing holes. Families sit hunched over them on low stools, jigging short rods and watching the black water for a flash of trout.
 
-The 2027 dates are January 8 (Friday) to February 9 (Tuesday), and the venue is Odaecheon Stream, Jinbu-myeon, Pyeongchang. Hours are 9am to 5pm, with a 2pm finish on February 9. The opening was put back a week from January 1 because the stream was slow to freeze. In Korean the event is 평창송어축제 (Pyeongchang Songeo Chukje), and the Pyeongchang Trout Festival Committee's official site carries the programme and any change of date.
+The 2027 dates are January 8 (Friday) to February 9 (Tuesday), and the venue is Odaecheon Stream, Jinbu-myeon, Pyeongchang. Hours are 9am to 5pm, with a 4pm finish on February 9. The opening was put back a week from January 1 because the stream was slow to freeze. In Korean the event is 평창송어축제 (Pyeongchang Songeo Chukje), and the Pyeongchang Trout Festival Committee's official site carries the programme and any change of date.
 
 ## What happens on the ice
 
 Trout are stocked into the stream, so catches are common rather than lucky. The main activities:
 
 - **Ice fishing**: lines dropped through pre-cut holes on the frozen stream. A ticket covers one hole, and you can leave and come back in.
-- **Tent fishing**: the same thing out of the wind, on a chair inside a tent. It's the one activity that is booked ahead.
+- **Tent fishing**: the same thing out of the wind, on a chair inside a tent. Reservations close two days before your visit.
 - **Bare-hand catching (맨손잡기)**: participants wade into a cold pool and grab trout by hand, a crowd favourite to watch.
 - **Cooking the catch**: on-site areas where visitors usually have their trout grilled or sliced as raw fish, for a separate fee.
 - **Snow and ice play**: sledding and other winter rides, popular with children.
@@ -73,7 +73,7 @@ Odaesan National Park lies just north, with Woljeongsa Temple and its fir-lined 
 
 The ice works on simple courtesies. Each hole belongs to whoever is sitting at it, and people do not crowd a neighbour's spot even when theirs goes quiet. You bring your own rod or buy one at the festival's tackle stall. Live bait isn't allowed, and each person can take two trout away per day.
 
-Weekends in January draw the heaviest crowds, especially from Seoul and Gyeonggi-do. Visitors after a freer choice of holes tend to favour weekdays. The bare-hand pool runs in scheduled sessions, so spectators gather along its edge before each one starts.
+Weekends in January draw the heaviest crowds, especially from Seoul and Gyeonggi-do. Visitors after a freer choice of holes tend to favour weekdays. Bare-hand catching starts at 11am and 2pm on weekdays and at 11am, 1pm and 3pm on weekends, so spectators gather along the pool's edge before each session. The first 30 people can join each session, which may be cancelled if ten or fewer sign up.
 
 Conditions rest on the ice itself. The organisers manage the stream's safety and open or close zones according to ice thickness, and staff direct where people can walk. Fishing happens only in the marked areas. Fishing needs ice at least 20 cm thick, which takes about ten days with lows of -10°C or colder. Food, heaters and pets are kept out of the fishing areas.
 

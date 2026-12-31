@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: naples-piazza-del-plebiscito
-srcHash: 'eae4305c9d42'
+srcHash: '8ef46bd0a9a6'
 title: 'Plaza del Plebiscito: guía de viaje de Nápoles (4.7★)'
 description: La Plaza del Plebiscito (Piazza del Plebiscito) es la mayor de Nápoles. Se encuentra en el centro histórico, entre el Palacio Real y la basílica de San Francisco de Paula con su gran cúpula, a pocos minutos a pie de las estaciones Municipio y Toledo de la Línea 1 del metro. Tiene una valoración de 4.7★ (92,038 reseñas). Aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: La Plaza del Plebiscito (Piazza del Plebiscito) es la mayor de Nápoles. Ocupa un lugar central en el casco histórico, entre el Palacio Real y la basílica de San Francisco de Paula, coronada por una cúpula. Las estaciones Municipio y Toledo, ambas de la Línea 1 del metro, quedan a un corto paseo. Es un espacio peatonal y abierto, y la entrada es gratuita. Para recorrer la plaza bastan entre 30 y 45 minutos. Si además visita el palacio o se detiene a tomar un café en la esquina del Gambrinus, necesitará algo más de tiempo.
@@ -22,7 +22,7 @@ faq:
 
 Al entrar en la plaza, la columnata le envuelve como si fueran dos brazos abiertos. Sus columnas dóricas se despliegan en curva a ambos lados de la basílica de San Francisco de Paula, cuya cúpula y cuyo pórtico imitan los del Panteón de Roma. Al otro lado de una amplia explanada de adoquines grises, vacía, se alza la larga fachada roja y gris del Palacio Real (Palazzo Reale).
 
-El proyecto lo inició Joaquín Murat. Tras el regreso de los Borbones en 1815, Fernando I lo concluyó convertido en iglesia, cuyas obras se prolongaron de 1816 a 1846. El nombre de la plaza recuerda el plebiscito de octubre de 1860, en el que los napolitanos votaron a favor de unirse al Reino de Italia.
+El proyecto lo inició Joaquín Murat. Tras el regreso de los Borbones en 1815, Fernando I lo concluyó convertido en iglesia, cuyas obras se prolongaron de 1816 a 1846. El nombre de la plaza recuerda el plebiscito de octubre de 1860, en el que los napolitanos votaron a favor de unirse al Reino de Cerdeña.
 
 Entre la iglesia y el palacio se levantan dos jinetes de bronce. La estatua de Carlos III es obra de Antonio Canova. La de Fernando I la comenzó Canova y la terminó Antonio Calì. Durante años la plaza sirvió de aparcamiento, hasta que se despejó con motivo de la cumbre del G7 de 1994. A esa remodelación se debe el pavimento diáfano que hoy pisan los visitantes.
 

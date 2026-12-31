@@ -1,13 +1,13 @@
 ---
 lang: ja
 slug: taoyuan-boynextdoor-taiwan-concert
-srcHash: '6ace369a9d5a'
+srcHash: '308a400c9310'
 title: BOYNEXTDOOR台湾公演：日程・チケット・会場（桃園）まとめ
 description: BOYNEXTDOOR台湾公演の日程は2027年1月8日〜10日です。会場は桃園市亀山区にある国立体育大学綜合体育館（林口アリーナ／NTSU Arena）です。
 quickAnswer: BOYNEXTDOOR台湾公演の日程は2027年1月8日〜10日、会場は桃園市亀山区の国立体育大学綜合体育館（林口アリーナ／NTSU Arena）です。最寄り駅は桃園空港MRTのA7体育大学駅（National Taiwan Sport University Station）で、青色の普通車を利用します。チケットの販売と座席表はツアーの主催者とそのチケット販売サイトが担当しており、価格もそちらに掲載されています。
 faq:
   - q: BOYNEXTDOOR台湾公演の日程と会場は？
-    a: 日程は2027年1月8日・9日・10日、会場は桃園市亀山区の国立体育大学綜合体育館（林口アリーナ／NTSU Arena）です。
+    a: 日程は2027年1月8日・9日・10日、会場は桃園市亀山区の国立体育大学綜合体育館（林口アリーナ／NTSU Arena）です。開演は金曜日が午後7時、土曜日が午後6時、日曜日が午後5時です。
   - q: NTSU Arenaの最寄りのMRT駅は？
     a: 桃園空港MRTのA7体育大学駅です。青色の普通車が停車するので、急行に乗った場合はA8長庚医院駅で乗り換えます。
   - q: 台北駅からの所要時間は？

@@ -33,14 +33,14 @@ faq:
   - q: Where does the race start and finish?
     a: The marathon, half marathon and 12K start at Presidential Office Square on Ketagalan Boulevard in Zhongzheng District and finish at Dajia Riverside Park beside the Keelung River in Zhongshan District. The 3K starts and finishes inside the park. NTU Hospital Station on the Red line is the closest MRT stop to the start, but trains do not run early for the race, so the organiser advises a taxi.
   - q: Are entries closed, and how are race packs collected?
-    a: Yes. Entries ran from August 26 to October 30, 2026, and there is no waiting list. Race packs are collected at NOKE (3F, 200 Lequn 3rd Road, Zhongshan District) on January 7 and 8 from noon to 8pm and on January 9 from 11am to 6pm. Runners bring ID and the receipt that arrives by e-mail about a week before the race. Someone else can collect with the runner's ID or a copy of it. Nothing is handed out on race day, and nobody starts without a race pack.
+    a: Yes. General registration ran from September 2 to October 30, 2026, and there is no waiting list. Race packs are collected at NOKE (3F, 200 Lequn 3rd Road, Zhongshan District) on January 7 and 8 from noon to 8pm and on January 9 from 11am to 6pm. Runners bring ID and the receipt that arrives by e-mail about a week before the race. Someone else can collect with the runner's ID or a copy of it. Nothing is handed out on race day, and nobody starts without a race pack.
   - q: Is the course certified for official times?
     a: The course is certified by AIMS and World Athletics. The organiser points out, however, that results do not yet count in the result certification of Taiwan's own athletics association.
   - q: What is the weather like for the race?
     a: January is Taipei's coolest month. Mornings are typically in the low-to-mid teens Celsius and humid, with drizzle common. Many runners wear a disposable poncho or layers in the start pens.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-31'
 ---
 
 ## A start line under a clock tower
@@ -53,7 +53,7 @@ For the 2027 edition, the marathon, half marathon and 12K start at Presidential 
 
 The MRT does not open early for the race. The organiser therefore advises marathon, half marathon and 12K runners to come to the start **by taxi**. 3K runners can take the MRT to Yuanshan Station and a shuttle bus from exit 1, which runs between 7:30am and 8:30am.
 
-Bags travel to the finish only in the official race bag or in one of the same size with a full zip and a clear pocket. They are handed in at the Presidential Office from 3:30am to 4:30am for the marathon, from 3:50am to 4:50am for the half marathon and from 4:45am to 5:45am for the 12K. Dajia gives them back from 7am. The organiser asks runners to carry ID during the race.
+Bags travel to the finish only in the official race bag or in one of the same size with a full zip and a clear pocket. They are handed in at the Presidential Office from 3:30am to 4:30am for the marathon, from 3:50am to 4:50am for the half marathon and from 4:45am to 5:45am for the 12K. Marathon runners collect their bags under Dazhi Bridge at Dajia Riverside Park from 7am to 11:30am. Get your bib stamped at both drop-off and collection. The organiser asks runners to carry ID during the race.
 
 ## Four distances on one Sunday
 

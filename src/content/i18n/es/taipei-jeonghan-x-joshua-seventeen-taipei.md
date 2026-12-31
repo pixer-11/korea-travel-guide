@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: taipei-jeonghan-x-joshua-seventeen-taipei
-srcHash: '550ac7eeff7a'
+srcHash: '1601496cbd98'
 title: 'JEONGHAN X JOSHUA (SEVENTEEN) en Taipéi: fechas, entradas y recinto (Taipéi)'
-description: 'JEONGHAN X JOSHUA (SEVENTEEN) actúa en el Taipei Arena los días 8, 9 y 10 de enero de 2027. La demanda de entradas fue enorme: las del 9 y el 10 de enero se agotaron al instante y por eso se añadió la función del 8 de enero.'
-quickAnswer: 'Las fechas de JEONGHAN X JOSHUA (SEVENTEEN) en Taipéi son el 8, el 9 y el 10 de enero de 2027, en el Taipei Arena. Las entradas tuvieron una demanda altísima: como las del 9 y el 10 de enero se agotaron al instante, se sumó la función del 8 de enero. La gira lleva el nombre de ''JOURNEY INTO [DREAMING] - TAIPEI''. El pabellón está junto a la salida 2 de la estación de metro Taipei Arena, en la línea verde Songshan–Xindian.'
+description: Las fechas de JEONGHAN X JOSHUA (SEVENTEEN) en Taipéi son el 8, el 9 y el 10 de enero de 2027, en el Taipei Arena. La función del 8 de enero se añadió a las dos fechas originales.
+quickAnswer: Las fechas de JEONGHAN X JOSHUA (SEVENTEEN) en Taipéi son el 8, el 9 y el 10 de enero de 2027, en el Taipei Arena. La función del 8 de enero se añadió a las dos fechas originales. La gira lleva el nombre de 'JOURNEY INTO [DREAMING] - TAIPEI'. El pabellón está junto a la salida 2 de la estación de metro Taipei Arena, en la línea verde Songshan–Xindian.
 faq:
   - q: ¿Cuáles son las fechas de JEONGHAN X JOSHUA en Taipéi?
-    a: Las tres funciones son el 8, el 9 y el 10 de enero de 2027, todas en el Taipei Arena. La del 8 de enero se añadió después de que las entradas del 9 y el 10 se agotaran al instante.
+    a: Las tres funciones son el 8, el 9 y el 10 de enero de 2027, todas en el Taipei Arena. La función adicional del 8 de enero es a las 19:00, la del 9 de enero a las 18:00 y la del 10 de enero a las 17:00. La apertura de puertas es 90 minutos antes de cada función.
   - q: ¿Cómo se llega en metro al Taipei Arena?
     a: Hay que tomar la línea verde Songshan–Xindian hasta la estación Taipei Arena (G17). La salida 2 desemboca junto al pabellón. A unos 10 minutos a pie queda también la estación Nanjing Fuxing, donde paran las líneas marrón y verde.
   - q: ¿Qué conviene llevar al concierto?
-    a: La mayoría de los fans acude con el bastón luminoso oficial de SEVENTEEN, una tarjeta EasyCard para el metro y la entrada impresa o en formato digital. Las normas sobre bolsos y cámaras de cada función las fija el organizador.
+    a: La mayoría de los fans acude con el bastón luminoso oficial de SEVENTEEN y una tarjeta EasyCard para el metro. Si reservó a través de Ticket Plus, recoja su entrada en papel en un terminal ibon de 7-Eleven y lleve un documento de identidad original con fotografía cuyos datos coincidan con los de la entrada. Los visitantes extranjeros deben llevar el pasaporte original, cuyo nombre y número deben coincidir con los que figuran en la entrada. Las normas sobre bolsos y cámaras de cada función las fija el organizador.
   - q: ¿Dónde suelen alojarse los fans que van a conciertos en el Taipei Arena?
     a: Lo habitual es buscar alojamiento a lo largo de la línea verde del metro o en los alrededores de Zhongshan. Desde ambas zonas hay trayecto directo hasta la estación Taipei Arena, y también para volver tras el bis.
   - q: ¿Qué hay cerca del Taipei Arena?
@@ -22,7 +22,7 @@ faq:
 
 Las fechas son el 8, el 9 y el 10 de enero de 2027. Con 'JOURNEY INTO [DREAMING] - TAIPEI', Jeonghan y Joshua, miembros de SEVENTEEN, suben juntos al escenario como dúo. Las tres noches tienen lugar en el Taipei Arena.
 
-En un principio, Taipéi contaba solo con dos fechas: el 9 y el 10 de enero. Al agotarse esas entradas al instante, se añadió una tercera función el 8 de enero, lo que da una idea clara de la demanda. Cada noche el aforo lo llenan CARATs entregados, no un público de paso que entra por curiosidad.
+En un principio, Taipéi contaba solo con dos fechas: el 9 y el 10 de enero. Se añadió una tercera función el 8 de enero. La apertura de puertas es a las 17:30 el 8 de enero, a las 16:30 el 9 de enero y a las 15:30 el 10 de enero. Las horas de inicio son las 19:00, las 18:00 y las 17:00, respectivamente.
 
 ## El interior del Taipei Arena
 
@@ -37,7 +37,7 @@ Llegar no tiene complicación:
 
 ## Así se viven las noches CARAT en Taipéi
 
-Para el metro, la mayoría de los fans usa la tarjeta EasyCard, que también sirve en 7-Eleven y FamilyMart para comprar una bola de arroz o una bebida antes del concierto. Las plataformas de venta de entradas taiwanesas suelen permitir imprimirlas en los terminales de las tiendas de conveniencia, como el ibon de 7-Eleven. Muchos fans llevan la entrada en papel aunque también la tengan en formato digital.
+Para el metro, la mayoría de los fans usa la tarjeta EasyCard, que también sirve en 7-Eleven y FamilyMart para comprar una bola de arroz o una bebida antes del concierto. Las plataformas de venta de entradas taiwanesas suelen permitir imprimirlas en los terminales de las tiendas de conveniencia, como el ibon de 7-Eleven. Para estos conciertos, quienes hayan comprado a través de Ticket Plus deben recoger la entrada en papel en un terminal ibon de 7-Eleven. La recogida está disponible a partir de las 9:00 del 3 de enero para la función del 8, del 4 de enero para la del 9 y del 5 de enero para la del 10.
 
 En los conciertos de K-pop en Taipéi, lo habitual entre los fans es:
 - Llevar el bastón luminoso oficial de SEVENTEEN (el CARAT bong), que durante el espectáculo suele sincronizarse con la iluminación del escenario.
@@ -51,4 +51,4 @@ El organizador da a conocer el horario de apertura de puertas, las condiciones d
 
 Al terminar el concierto, unas 15,000 personas se dirigen a la vez hacia la salida 2. Para esquivar la primera oleada, muchos fans prefieren caminar diez minutos hasta Nanjing Fuxing. Otros dejan pasar el tiempo por la zona de Minsheng y la avenida Fuxing Norte, donde las casas de fideos y los puestos de té de burbujas que cierran tarde no paran después de cada noche de concierto.
 
-Quienes vienen de fuera suelen alojarse a lo largo de la línea verde o cerca de la estación Zhongshan, dos zonas desde las que se vuelve tras el concierto en un trayecto rápido y directo. Hacia el este, a poca distancia en taxi, el mercado nocturno de Raohe es una parada cómoda para el tiempo libre durante el día, antes de los conciertos o entre una función y otra.
+Quienes vienen de fuera suelen alojarse a lo largo de la línea verde o cerca de la estación Zhongshan, dos zonas desde las que se vuelve tras el concierto en un trayecto rápido y directo. El mercado nocturno de Raohe queda a un breve trayecto en taxi hacia el este y es una parada cómoda si tiene una noche libre.

@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: singapore-jay-chou-carnival-ii-world-tour
-srcHash: '70bddf13db2a'
+srcHash: '480cf07a7198'
 title: 'Jay Chou Carnival II World Tour en Singapur: fechas, entradas y recinto'
 description: La gira Carnival II World Tour de Jay Chou llega al Estadio Nacional de Singapur, en Kallang, durante tres noches, del 8 al 10 de enero de 2027. La etapa singapurense lleva por título «Sunny Day».
 quickAnswer: La gira Carnival II World Tour de Jay Chou llega al Estadio Nacional (National Stadium) de Singapur, en Kallang, durante tres noches, del 8 al 10 de enero de 2027. La etapa singapurense lleva por título «Sunny Day». Las entradas de las tres funciones se venden a través del organizador del concierto. La parada de tren más cercana es la estación Stadium del MRT, en la línea Circle.
 faq:
   - q: ¿Cuándo y dónde se celebra Jay Chou Carnival II en Singapur?
-    a: Habrá tres funciones, del 8 al 10 de enero de 2027, en el Estadio Nacional, en The Kallang. Los conciertos de Singapur llevan por título «Sunny Day».
+    a: Las tres noches de concierto son del 8 al 10 de enero de 2027 en el Estadio Nacional, en The Kallang. El viernes, la apertura de puertas es a las 18:30 y el inicio del concierto, a las 20:00. El sábado y el domingo, la apertura de puertas es a las 18:00 y el inicio de los conciertos, a las 19:30. Los conciertos de Singapur llevan por título «Sunny Day».
   - q: ¿Cuál es la estación de MRT más cercana al Estadio Nacional?
     a: La estación Stadium, en la línea Circle (CC6), desemboca directamente en The Kallang. A unos 10–15 minutos a pie se encuentra la estación Kallang, en la línea East-West (EW10), que muchos asistentes eligen para volver a casa.
   - q: ¿Quién vende las entradas para los conciertos de Singapur?
-    a: El organizador del concierto se encarga de la venta de entradas para las tres funciones en el Estadio Nacional.
+    a: El organizador del concierto se encarga de la venta de entradas para las tres funciones en el Estadio Nacional. El estadio no admite entradas de reventa.
   - q: ¿Puede la lluvia afectar al concierto?
     a: En Singapur, enero es temporada de monzón. Sin embargo, el Estadio Nacional cuenta con una cubierta retráctil en forma de cúpula que protege todas las gradas.
   - q: ¿Dónde se puede comer cerca del estadio antes del concierto?
@@ -36,7 +36,7 @@ Los taxis y los vehículos de VTC esperan en los puntos de recogida habilitados 
 
 ## Noche de concierto en The Kallang
 
-El organizador del concierto vende las entradas de las tres funciones, con localidades repartidas por los distintos niveles de gradas del estadio. Las noches de concierto, en los alrededores se oye hablar mandarín tanto como inglés.
+El organizador del concierto vende las entradas de las tres funciones, con localidades repartidas por los distintos niveles de gradas del estadio. En los accesos no se admiten entradas de reventa y los menores de seis años no pueden entrar. Los bolsos y las mochilas no deben superar los 35 × 20 × 30 cm. Las noches de concierto, en los alrededores se oye hablar mandarín tanto como inglés.
 
 Lo habitual es que el público llegue con bastante antelación y cene antes. Junto al estadio, el Kallang Wave Mall tiene restaurantes de cadena y locales de comida rápida. Está en obras hasta 2028, así que algunos locales están cerrados. Para comer en Old Airport Road Food Centre, tome la línea Circle una parada hasta Mountbatten y camine unos cinco minutos.
 

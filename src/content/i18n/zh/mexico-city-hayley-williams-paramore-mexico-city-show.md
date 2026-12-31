@@ -1,15 +1,15 @@
 ---
 lang: zh
 slug: mexico-city-hayley-williams-paramore-mexico-city-show
-srcHash: 'da5ede0cdf28'
+srcHash: 'ae721065a9fa'
 title: 海莉·威廉姆斯（帕拉摩尔乐队）墨西哥城演出：日期、门票与场馆（墨西哥城）
 description: 海莉·威廉姆斯（帕拉摩尔乐队）墨西哥城演出的日期为2027年1月13日（星期三），地点是查普尔特佩克改革大道旁的国家礼堂（Auditorio Nacional）。
-quickAnswer: 海莉·威廉姆斯（帕拉摩尔乐队）墨西哥城演出的日期为2027年1月13日（星期三），地点是查普尔特佩克改革大道旁的国家礼堂（Auditorio Nacional）。这是帕拉摩尔主唱的个人专场，门票通过场馆自有渠道发售，场馆演出日程公布在 auditorio.com.mx 上。离场馆最近的地铁站是7号线的 Auditorio 站，出站步行到入口很近。
+quickAnswer: 海莉·威廉姆斯（帕拉摩尔乐队）墨西哥城演出的日期为2027年1月13日（星期三），地点是查普尔特佩克改革大道旁的国家礼堂（Auditorio Nacional）。这是帕拉摩尔主唱的个人专场，门票通过 Ticketmaster México 发售。场馆演出日程公布在 auditorio.com.mx 上。离场馆最近的地铁站是7号线的 Auditorio 站，出站步行到入口很近。
 faq:
   - q: 海莉·威廉姆斯墨西哥城演出的时间和地点是？
     a: 演出日期为2027年1月13日（星期三），场馆是国家礼堂（Auditorio Nacional），地址为 Paseo de la Reforma 50，位于米格尔·伊达尔戈区（Miguel Hidalgo）的查普尔特佩克森林公园（Bosque de Chapultepec）内。
   - q: 这是帕拉摩尔乐队的演唱会吗？
-    a: 不是。这是帕拉摩尔主唱海莉·威廉姆斯的个人专场，曲目由她本人决定。至于会不会唱帕拉摩尔的歌、唱哪几首，目前没有任何公开信息。
+    a: 不是。这是帕拉摩尔主唱海莉·威廉姆斯的个人专场。曲目由她本人决定，所以不保证能听到帕拉摩尔的歌。
   - q: 怎样乘公共交通前往国家礼堂？
     a: 乘地铁7号线（橙色线）到 Auditorio 站，出站步行几分钟即到入口。7号线在 Tacubaya 站可换乘1号线，在 Tacuba 站可换乘2号线。
   - q: 门票和演出信息在哪里发布？
@@ -32,7 +32,7 @@ faq:
 - **演出形式：** 海莉·威廉姆斯个人专场
 - **演出信息：** 场馆演出日程及购票链接见 auditorio.com.mx
 
-入场时间、开演时间、暖场嘉宾和票价都公布在票务页面上。
+门票通过 Ticketmaster México 发售。对于面向成人的演唱会，场馆的一般规定是儿童须超过3岁并持有门票才能入场。
 
 ## 走进国家礼堂
 

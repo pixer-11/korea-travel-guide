@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: incheon-kenshi-yonezu-world-tour
-srcHash: '1f0b23277388'
+srcHash: '1b8218732314'
 title: 'Gira mundial de Kenshi Yonezu: fechas, entradas y recinto (Incheon)'
 description: La gira mundial de Kenshi Yonezu tiene tres fechas en Incheon, el 14, el 16 y el 17 de enero de 2027, en el NAVER Arena at INSPIRE, antes llamado INSPIRE Arena.
-quickAnswer: 'La gira mundial de Kenshi Yonezu tiene tres fechas en el NAVER Arena at INSPIRE de Incheon: el 14 de enero de 2027 a las 19:30, y el 16 y el 17 a las 19:00. El recinto se llamó INSPIRE Arena hasta diciembre de 2026. Las entradas salieron a la venta en NOL Ticket el 22 de octubre y se agotaron ese mismo día. El recinto forma parte del complejo INSPIRE, en la isla de Yeongjong, a poca distancia del Aeropuerto Internacional de Incheon. Por eso la mayoría de los seguidores llega desde Seúl en AREX, el tren del aeropuerto.'
+quickAnswer: 'La gira mundial de Kenshi Yonezu tiene tres fechas en el NAVER Arena at INSPIRE de Incheon: el 14 de enero de 2027 a las 19:30, y el 16 y el 17 a las 19:00. El recinto se llamó INSPIRE Arena hasta diciembre de 2026. NOL Ticket gestiona las reservas para las tres fechas. El recinto forma parte del complejo INSPIRE, en la isla de Yeongjong, a poca distancia del Aeropuerto Internacional de Incheon. Por eso la mayoría de los seguidores llega desde Seúl en AREX, el tren del aeropuerto.'
 faq:
   - q: ¿Cuándo y dónde actúa Kenshi Yonezu en Incheon con su gira mundial?
-    a: 'La gira tiene tres fechas en el NAVER Arena at INSPIRE, dentro del INSPIRE Entertainment Resort, en la isla de Yeongjong: el 14 de enero de 2027 a las 19:30, y el 16 y el 17 a las 19:00. El 15 no hay concierto. Hasta diciembre de 2026 el recinto se llamaba INSPIRE Arena, y la página de venta conserva ese nombre.'
+    a: 'La gira tiene tres fechas en el NAVER Arena at INSPIRE, dentro del INSPIRE Entertainment Resort, en la isla de Yeongjong: el 14 de enero de 2027 a las 19:30, y el 16 y el 17 a las 19:00. El 15 no hay concierto. Hasta diciembre de 2026 el recinto se llamaba INSPIRE Arena y NOL Ticket utiliza el nuevo nombre.'
   - q: ¿Cómo se llega al NAVER Arena at INSPIRE desde Seúl?
-    a: Lo más habitual es tomar en la estación de Seúl el AREX, el tren del aeropuerto, hasta las terminales del Aeropuerto Internacional de Incheon. Desde allí, el autobús lanzadera del complejo o un taxi cubren en poco tiempo el tramo final hasta el recinto. Quien vaya en coche desde Seúl tendrá que cruzar un puente de peaje para llegar a la isla de Yeongjong.
+    a: El autobús lanzadera del concierto sale de la salida 2 de la estación Airport Cargo Terminal del AREX, el tren del aeropuerto que parte de la estación de Seúl. La otra opción es tomar el AREX hasta las terminales de pasajeros del aeropuerto y hacer el corto trayecto hasta el recinto en taxi. Quien vaya en coche desde Seúl tendrá que cruzar un puente de peaje para llegar a la isla de Yeongjong.
   - q: ¿Se puede volver a Seúl después del concierto?
-    a: 'El AREX no funciona toda la noche y el trayecto hasta el centro de Seúl dura alrededor de una hora. Por ese motivo, muchos seguidores prefieren alojarse en la propia isla de Yeongjong: en los hoteles de INSPIRE, en los alrededores de la estación de Unseo o en Paradise City.'
+    a: 'El autobús lanzadera de vuelta desde el recinto va a la terminal 2 del Aeropuerto Internacional de Incheon y la última salida es, como muy tarde, a las 23:30. El AREX no funciona toda la noche y el trayecto hasta el centro de Seúl dura alrededor de una hora. Por ese motivo, muchos seguidores prefieren alojarse en la propia isla de Yeongjong: en los hoteles de INSPIRE, en los alrededores de la estación de Unseo o en Paradise City.'
   - q: ¿Hace falta documentación para entrar?
     a: En Corea, las entradas de conciertos suelen ser nominativas. Lo normal es mostrar un documento con fotografía al recogerlas o en el acceso; los asistentes extranjeros utilizan el pasaporte. Se espera que el nombre del documento coincida con el de la reserva.
   - q: ¿Qué tiempo hace en Incheon a mediados de enero?
@@ -22,7 +22,7 @@ faq:
 
 Incheon cuenta con tres fechas en enero: el jueves 14 de enero de 2027 a las 19:30, y el sábado 16 y el domingo 17 a las 19:00, en el NAVER Arena at INSPIRE. Para el público coreano supone una oportunidad poco frecuente: ver a uno de los cantautores más importantes de Japón sin necesidad de subirse a un avión.
 
-Las entradas salieron a la venta en NOL Ticket el 22 de octubre de 2026 y se agotaron ese mismo día. Sus primeros conciertos en Corea, dos noches en el mismo recinto en marzo de 2025, reunieron a unas 22.000 personas.
+NOL Ticket gestiona las reservas para los tres conciertos. Sus primeros conciertos en Corea, dos noches en el mismo recinto en marzo de 2025, reunieron a unas 22.000 personas.
 
 A quien viene de fuera, la ubicación le resulta especialmente cómoda. El recinto se encuentra en la isla de Yeongjong, un terreno ganado al mar donde también está el Aeropuerto Internacional de Incheon. Es posible aterrizar, hacer un breve traslado y plantarse ante las puertas del recinto el mismo día.
 
@@ -46,7 +46,7 @@ En enero, que sea cubierto no es un detalle menor. Yeongjong es un terreno llano
 
 ## Cómo llegar a la isla
 
-La mayoría del público viene desde Seúl en AREX, el tren del aeropuerto, que une la estación de Seúl con las terminales del Aeropuerto Internacional de Incheon. Desde las terminales hasta el complejo hay un trayecto corto por carretera, que los asistentes suelen completar en el autobús lanzadera del complejo o en taxi.
+La mayoría del público viene desde Seúl en AREX, el tren del aeropuerto, que une la estación de Seúl con las terminales del Aeropuerto Internacional de Incheon. Desde las terminales hasta el complejo hay un trayecto corto por carretera. El autobús lanzadera exclusivo para los conciertos sale de la salida 2 de la estación Airport Cargo Terminal y el servicio comienza cinco horas antes de cada actuación.
 
 Algunos datos prácticos:
 
@@ -54,7 +54,7 @@ Algunos datos prácticos:
 - La estación de Unseo, dos paradas antes de la terminal 1 y tres antes de la terminal 2 en el servicio de AREX que para en todas las estaciones, se encuentra en plena zona hotelera de la isla.
 - Para llegar en coche desde Seúl hay que cruzar uno de los largos puentes sobre el mar que conducen a Yeongjong, y todos ellos son de peaje.
 
-El verdadero problema es la hora de salida. El AREX no funciona toda la noche y el trayecto de vuelta al centro de Seúl dura alrededor de una hora. Por eso muchos seguidores optan por quedarse en la isla, ya sea en los hoteles de INSPIRE, en los alrededores de Unseo o en Paradise City, el otro gran complejo turístico cercano al aeropuerto.
+El verdadero problema es que el concierto termine tarde. El autobús lanzadera de vuelta desde el recinto va a la terminal 2 del Aeropuerto Internacional de Incheon y la última salida es, como muy tarde, a las 23:30. El AREX no funciona toda la noche y el trayecto de vuelta al centro de Seúl dura alrededor de una hora. Por eso muchos seguidores optan por quedarse en la isla, ya sea en los hoteles de INSPIRE, en los alrededores de Unseo o en Paradise City, el otro gran complejo turístico cercano al aeropuerto.
 
 ## Acceso, productos oficiales y el ambiente de los conciertos en Corea
 
@@ -68,4 +68,4 @@ En los conciertos de Yonezu, el público suele escuchar con mucha atención las 
 
 Las fechas de los conciertos encajan sin problema con un vuelo, por lo que muchos seguidores extranjeros pasan todo el viaje en la isla. El complejo tiene suficientes restaurantes y cafeterías para llenar las horas previas a la apertura de puertas sin salir de él.
 
-Si sobra un día, en la costa oeste de la isla está la playa de Eulwangni, una franja de arena muy tranquila en invierno con restaurantes de marisco a sus espaldas. Ya en tierra firme, tanto el barrio chino de Incheon (Chinatown) como el paseo marítimo de Wolmido quedan a un trayecto en taxi cruzando el puente. Seúl, por su parte, está lo bastante cerca como para dedicarle un día entero entre concierto y concierto.
+Si le sobra un día, acérquese a la playa de Eulwangni, en la costa oeste de la isla, una franja de arena tranquila en invierno con restaurantes de marisco a sus espaldas. Ya en tierra firme, tanto el barrio chino de Incheon (Chinatown) como el paseo marítimo de Wolmido quedan a un trayecto en taxi cruzando el puente. Seúl, por su parte, está lo bastante cerca como para dedicarle un día entero entre concierto y concierto.

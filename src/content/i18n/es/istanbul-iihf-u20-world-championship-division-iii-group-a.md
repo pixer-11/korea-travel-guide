@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: istanbul-iihf-u20-world-championship-division-iii-group-a
-srcHash: 'f53f8e3b9427'
+srcHash: '2018208d896c'
 title: 'Campeonato Mundial Sub-20 de la IIHF, División III, Grupo A: fechas, entradas y sede (Estambul)'
 description: Las fechas del Campeonato Mundial Sub-20 de la IIHF, División III, Grupo A, en Estambul son del 15 al 21 de enero de 2027. La organización corre a cargo de la Federación Internacional de Hockey sobre Hielo (IIHF).
-quickAnswer: Las fechas del Campeonato Mundial Sub-20 de la IIHF, División III, Grupo A, en Estambul son del 15 al 21 de enero de 2027. La organización corre a cargo de la Federación Internacional de Hockey sobre Hielo (IIHF), que publica en iihf.com el calendario, la sede, los resultados y la información sobre entradas de sus campeonatos. Durante una semana compiten selecciones nacionales juveniles en una ciudad donde este deporte todavía tiene poca presencia, y en esta categoría el público suele ser escaso.
+quickAnswer: Las fechas del Campeonato Mundial Sub-20 de la IIHF, División III, Grupo A, en Estambul son del 15 al 21 de enero de 2027. La organización corre a cargo de la Federación Internacional de Hockey sobre Hielo (IIHF). Todos los partidos son en la pista de hielo de Zeytinburnu (Zeytinburnu Ice Rink), en la parte europea de la ciudad, y el partido por el oro es el 21 de enero a las 20:00. Durante una semana compiten selecciones nacionales juveniles en una ciudad donde este deporte todavía tiene poca presencia, y en esta categoría el público suele ser escaso.
 faq:
   - q: ¿Cuándo es el Campeonato Mundial Sub-20 de la IIHF, División III, Grupo A, en Estambul?
-    a: Las fechas son del 15 al 21 de enero de 2027. En iihf.com, la IIHF publica el calendario de partidos día por día.
+    a: Las fechas son del 15 al 21 de enero de 2027. Los días de partido son el 15, el 16, el 18, el 20 y el 21 de enero, con encuentros a las 13:00, las 16:30 y las 20:00 cada día. El 17 y el 19 de enero son días de descanso.
   - q: ¿Dónde se publican los datos de la sede y de las entradas?
-    a: El organizador es la Federación Internacional de Hockey sobre Hielo (IIHF). En iihf.com publica la sede, el calendario y la información sobre entradas de sus campeonatos.
+    a: La sede es la pista de hielo de Zeytinburnu (Zeytinburnu Ice Rink), en la parte europea de Estambul. La organización corre a cargo de la Federación Internacional de Hockey sobre Hielo (IIHF), que publica el calendario y los resultados en iihf.com.
   - q: ¿Qué aeropuerto conviene más para el torneo?
-    a: El Aeropuerto de Estambul (IST) da servicio a la parte europea, y el de Sabiha Gökçen (SAW), a la asiática. Lo más práctico es elegir el que esté en la misma orilla del Bósforo que la pista, ya que atravesar la ciudad con tráfico puede llevar más de una hora.
+    a: El Aeropuerto de Estambul (IST) da servicio a la parte europea, y el de Sabiha Gökçen (SAW), a la asiática. La pista está en la parte europea, por lo que el Aeropuerto de Estambul es la opción más cómoda. Con tráfico, cruzar el Bósforo desde Sabiha Gökçen puede llevar más de una hora.
   - q: ¿Qué tiempo hace en Estambul en enero?
     a: Hace frío y humedad, a menudo sopla el viento y de vez en cuando nieva. Los aficionados suelen llevar una prenda exterior impermeable y no se quitan la ropa de abrigo dentro de la pista.
   - q: ¿Qué se puede hacer entre partido y partido?
@@ -28,13 +28,13 @@ En la pista estarán quienes formarán en el futuro las selecciones absolutas de
 
 Las fechas son del 15 al 21 de enero de 2027, con Estambul como ciudad anfitriona. El torneo lo organiza la Federación Internacional de Hockey sobre Hielo (IIHF), que publica en iihf.com los horarios, el calendario completo y los resultados en directo de cada uno de sus campeonatos.
 
-Los torneos de las divisiones inferiores de la IIHF suelen jugarse por el sistema de liguilla, en el que cada equipo se enfrenta una vez a todos los demás. Por eso hay partidos casi todos los días de la semana, a menudo dos o tres en una misma jornada, intercalados con días de descanso. Normalmente, las medallas y el ascenso se deciden en la última jornada.
+Las seis selecciones participantes son Bélgica, Bulgaria, Islandia, Kirguistán, Tailandia y Turquía. La fase preliminar es el 15, el 16 y el 18 de enero, con partidos a las 13:00, las 16:30 y las 20:00. El 17 y el 19 de enero son días de descanso.
 
-Como en la tabla cuenta cada punto, un partido entre dos equipos de la zona baja disputado a mitad de semana puede influir en el desenlace tanto como el último encuentro.
+Las semifinales son el 20 de enero a las 16:30 y a las 20:00. El 21 de enero, el partido por el bronce es a las 16:30 y el partido por el oro, a las 20:00. El primer encuentro de cada una de esas dos últimas jornadas es un partido por la permanencia a las 13:00.
 
 ## Entradas y sede
 
-En la página del torneo en iihf.com, la IIHF indica la sede y la forma de conseguir entradas para este campeonato. En Estambul hay muy pocas pistas de hielo y todas son pequeñas. No espere un gran estadio. Lo normal es un pabellón compacto donde es posible sentarse muy cerca del cristal.
+Todos los partidos son en la pista de hielo de Zeytinburnu (Zeytinburnu Ice Rink), en la parte europea. En Estambul hay muy pocas pistas de hielo y todas son pequeñas. No espere un gran estadio. Lo normal es un pabellón compacto donde es posible sentarse muy cerca del cristal.
 
 En la División III suele acudir poco público. En las gradas predominan:
 
@@ -46,7 +46,7 @@ Gracias a ello, el ambiente resulta cercano e informal. Por lo general, se oye a
 
 ## Cómo moverse por Estambul a mediados de enero
 
-La mayoría de los visitantes extranjeros llegan en avión al Aeropuerto de Estambul (IST), situado en la parte europea. Son menos los que aterrizan en Sabiha Gökçen (SAW), en la parte asiática. A la hora de elegir aeropuerto, conviene tener en cuenta dónde está la pista, porque cruzar de un continente a otro con tráfico puede llevar bastante más de una hora.
+La mayoría de los visitantes extranjeros llegan en avión al Aeropuerto de Estambul (IST), situado en la parte europea. Son menos los que aterrizan en Sabiha Gökçen (SAW), en la parte asiática. Zeytinburnu está en la parte europea, por lo que llegar al Aeropuerto de Estambul evita el trayecto de un continente a otro, que con tráfico puede llevar bastante más de una hora.
 
 Los visitantes suelen comprar la Istanbulkart, la tarjeta recargable de transporte de la ciudad. Sirve para el metro, el tranvía, el tren Marmaray, los autobuses y los ferris públicos. El ferri es la forma más agradable de cruzar el Bósforo y, en un día gris de invierno, se agradece la calefacción del interior.
 

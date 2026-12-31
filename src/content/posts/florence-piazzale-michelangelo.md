@@ -95,7 +95,7 @@ faq:
       hill.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-13'
+updatedDate: '2026-12-31'
 ---
 
 ## A terrace built to look back at Florence
@@ -159,6 +159,6 @@ Steps behind the piazzale lead to San Salvatore al Monte, a plain Renaissance ch
 
 San Miniato is still a working monastery. The monks sing Gregorian chant at vespers, and the times vary, so check the basilica's notice board or website. Cover your shoulders and stay silent inside. The cemetery beside the church is quietly worth a wander.
 
-Below the piazzale, on the slope towards San Niccolò, is the Giardino delle Rose, a terraced rose garden that is at its best in late spring. Nearby, the Iris Garden opens briefly around May, when Florence's emblem flower is in bloom. Both open seasonally, so check the city's official listings before you plan around them.
+Below the piazzale, on the slope towards San Niccolò, is the Giardino delle Rose, a terraced rose garden that is at its best in late spring. Nearby, the Iris Garden opens briefly around May, when Florence's emblem flower is in bloom. The rose garden stays open all year, closing at 5pm in winter and later in the warmer months.
 
 Allow about an hour for the terrace alone. Two to three hours lets you add San Miniato, the gardens and a slow walk back down to the river.

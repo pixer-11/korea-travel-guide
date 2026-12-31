@@ -46,34 +46,18 @@ quickAnswer: >-
   it.
 faq:
   - q: How do I get to the Gateway Of India?
-    a: >-
-      Take a local train to Churchgate (Western line) or CSMT (Central and
-      Harbour lines), then a short metered taxi or app cab to Apollo Bandar in
-      Colaba. From CSMT, it's also a walk of roughly half an hour south through
-      Kala Ghoda.
+    a: Take a local train to Churchgate (Western line) or CSMT (Central and Harbour lines), then a short metered taxi or app cab to Apollo Bandar in Colaba. From CSMT, it's also a walk of roughly half an hour south through Kala Ghoda.
   - q: How long should I spend there?
-    a: >-
-      Give the arch and plaza 45 minutes to an hour. If you add the ferry to
-      Elephanta Caves, which takes about an hour each way, plan on half a day.
+    a: Give the arch and plaza 45 minutes to an hour. If you add the ferry to Elephanta Caves, which takes about an hour each way, plan on half a day.
   - q: When is the best time to visit?
-    a: >-
-      October to February has the most comfortable weather. Arriving early in
-      the day usually beats the tour groups. Evenings, especially at weekends,
-      are the liveliest, when the low sun warms the yellow stone.
+    a: October to February has the most comfortable weather. Arriving early in the day usually beats the tour groups. Evenings, especially at weekends, are the liveliest, when the low sun warms the yellow stone.
   - q: Can I take the Elephanta Caves ferry from here?
-    a: >-
-      Yes. Ferries to Elephanta leave from the jetties right beside the Gateway.
-      Buy tickets at the official booths, confirm the last boat back, and expect
-      services to be suspended in rough monsoon seas between June and September.
+    a: Yes. Ferries to Elephanta leave from the jetties right beside the Gateway. The caves are closed on Mondays. Buy tickets at the official booths, confirm the last boat back, and expect services to be suspended in rough monsoon seas between June and September.
   - q: What is nearby?
-    a: >-
-      The Taj Mahal Palace hotel stands directly opposite. Colaba Causeway
-      market and Leopold Cafe are a short walk away, and the Chhatrapati Shivaji
-      Maharaj Vastu Sangrahalaya and the Kala Ghoda arts district are a little
-      further north.
+    a: The Taj Mahal Palace hotel stands directly opposite. Colaba Causeway market and Leopold Cafe are a short walk away, and the Chhatrapati Shivaji Maharaj Vastu Sangrahalaya and the Kala Ghoda arts district are a little further north.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-11'
+updatedDate: '2026-12-31'
 ---
 
 ## An arch built to face the water
@@ -82,7 +66,7 @@ The arch opens onto the harbour, not the city. That was the whole idea. The Gate
 
 It marks the landing of King George V and Queen Mary at Apollo Bandar in December 1911. The architect George Wittet designed it, and the finished arch opened in 1924. It rises 26 metres, built in yellow basalt with a central arch big enough to make the crowds underneath look small.
 
-Look up and the Indo-Saracenic style shows itself. Pointed Islamic arches sit alongside latticed stonework and corner turrets drawn from Gujarati building traditions. The arch that welcomed a king also saw the empire out: the last British troops left India by marching through it in 1948.
+Look up and the Indo-Saracenic style shows itself. Pointed Islamic arches sit alongside latticed stonework and corner turrets drawn from Gujarati building traditions. The arch built to commemorate the royal visit also saw the empire out when the last British troops left India by marching through it in 1948.
 
 ## The plaza, the hotel and the statues
 
@@ -114,7 +98,7 @@ A few habits make the plaza smoother.
 - **Security first:** the plaza is entered through checkpoints with bag screening. Carry a small bag and expect short waits when it's busy.
 - **Photographers:** men with cameras and portable printers offer instant portraits. Agree on the deal before they shoot; a clear "no, thank you" is accepted.
 - **Selfie requests:** foreign visitors often get asked to pose with families. Saying yes is friendly, and so is politely declining.
-- **Ferry tickets:** buy these at the official booths by the jetties rather than from touts on the plaza. The crossing to Elephanta takes about an hour each way, so check the return schedule before you board.
+- **Ferry tickets:** buy these at the official booths by the jetties rather than from touts on the plaza. The crossing to Elephanta takes about an hour each way, so check the return schedule before you board. Elephanta Caves are closed on Mondays.
 - **Paying:** most Indians pay by UPI on their phones. Carry some small cash for snack sellers if your card isn't linked to UPI.
 
 Locals mostly just call it "Gateway," and taxi drivers will know exactly where you mean.

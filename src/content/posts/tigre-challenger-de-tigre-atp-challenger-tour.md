@@ -1,11 +1,11 @@
 ---
 title: 'Challenger de Tigre (ATP Challenger Tour): Dates, Tickets & Venue (Tigre)'
-description: The Challenger de Tigre (ATP Challenger Tour) dates are January 11-16, 2027, and the venue in Tigre, Argentina, is the Hacoaj Nautical Club.
+description: The Challenger de Tigre (ATP Challenger Tour) dates are January 10-16, 2027, and the venue in Tigre, Argentina, is the Hacoaj Nautical Club.
 country: Argentina
 region: Tigre
 category: event
 pubDate: '2026-11-25'
-eventStartDate: '2027-01-11'
+eventStartDate: '2027-01-10'
 eventEndDate: '2027-01-16'
 eventRecurring: true
 eventOrganizer:
@@ -24,12 +24,12 @@ gallery: []
 tags:
   - tigre
   - event
-quickAnswer: The Challenger de Tigre (ATP Challenger Tour) dates are January 11-16, 2027, and the venue in Tigre, Argentina, is the Hacoaj Nautical Club. It's a six-day professional tournament on the river town's edge of the Paraná Delta, and Challenger draws, order of play and live scores appear on atptour.com. Most spectators come out from Buenos Aires on the Mitre line train to Tigre.
+quickAnswer: The Challenger de Tigre (ATP Challenger Tour) dates are January 10-16, 2027, and the venue in Tigre, Argentina, is the Hacoaj Nautical Club. It's a seven-day professional tournament on the river town's edge of the Paraná Delta, and Challenger draws, order of play and live scores appear on atptour.com. Tickets are only for members of the Argentine Tennis Association (AAT), and the Mitre line's Tigre branch is closed throughout the tournament.
 faq:
   - q: When and where is the Challenger de Tigre in 2027?
-    a: The dates are January 11-16, 2027, and the venue is the Hacoaj Nautical Club in Tigre, in the Paraná Delta just outside Buenos Aires.
+    a: The dates are January 10-16, 2027, and the venue is the Hacoaj Nautical Club in Tigre, in the Paraná Delta just outside Buenos Aires.
   - q: How do I get to Tigre from Buenos Aires?
-    a: The Mitre line train runs from Retiro station to Tigre, its last stop, beside the river and the town centre. From there, taxis and app cars go to the club. Driving via the Panamericana also works, though summer weekend traffic towards the delta can be slow.
+    a: The Mitre line's Tigre branch is closed from January 4 to February 9, 2027, inclusive. Driving via the Panamericana works, though summer weekend traffic towards the delta can be slow.
   - q: Where can I find the draw and match times?
     a: The ATP publishes Challenger draws, the daily order of play and live scores on atptour.com. Usually only the first match on each court has a set start time, and the others follow on.
   - q: What is the weather like during the tournament?
@@ -38,7 +38,7 @@ faq:
     a: Puerto de Frutos market, the Museo de Arte Tigre, the Paseo Victorica riverside promenade and boat trips into the delta islands all pair easily with an afternoon or evening at the tennis.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-31'
 eventVenue: Hacoaj Nautical Club
 eventVerifiedOn: '2026-12-27'
 ---
@@ -47,7 +47,7 @@ Tigre sits where Buenos Aires stops and the Paraná Delta takes over. Brown wate
 
 ## The week at a glance
 
-The dates are January 11-16, 2027. The venue for the whole programme is the Hacoaj Nautical Club in Tigre. The programme covers six days and follows the usual Challenger format:
+The full tournament runs from January 10 to 16, 2027, with the main tournament from January 11 to 16. The venue for the whole programme is the Hacoaj Nautical Club in Tigre. The programme covers seven days and follows the usual Challenger format:
 
 - **Qualifying** in the first days, when the main-draw places still open go to players coming through the rounds
 - **Main draw singles and doubles** through the middle of the week
@@ -63,15 +63,15 @@ The players are mostly ranked somewhere between the top 100 and the top 300. You
 
 ## Hacoaj and the river
 
-Hacoaj is an established sports and rowing club on Tigre's waterways. Outside tournament week it's a private members' club, built around water sports as much as tennis. For the tournament, spectators come in through the club's gates as guests of the event.
+Hacoaj is an established sports and rowing club on Tigre's waterways. Outside tournament week it's a private members' club, built around water sports as much as tennis. For the tournament, tickets are only for members of the Argentine Tennis Association (AAT).
 
 Being beside the river shapes the day. January is high summer, with highs typically around 30°C (86°F) and heavy humidity coming off the delta. Regulars bring a hat and sunscreen, refill water bottles between matches and look for whatever shade the stands give. Evening sessions are usually more comfortable than the middle of the afternoon.
 
 ## Getting to Tigre
 
-Most visitors come by train. The Mitre line runs from Retiro station in central Buenos Aires to Tigre, its terminus, and it's the simplest way in. The ride ends right beside the river and the town centre. Taxis and app cars connect the station with the club.
+The Mitre line's Tigre branch is closed from January 4 to February 9, 2027, inclusive. That rules out the train from Retiro for the whole tournament. Taxis and app cars connect Tigre town centre with the club.
 
-Driving works too, along the Panamericana from the capital. Traffic towards the delta gets heavy on summer weekends, when porteños head out to the islands. For the walk or ride from the station, the club's address works in any map app.
+Drivers can take the Panamericana from the capital. Traffic towards the delta gets heavy on summer weekends, when porteños head out to the islands. For the ride to the club, its address works in any map app.
 
 ## Courtside manners, Argentine style
 

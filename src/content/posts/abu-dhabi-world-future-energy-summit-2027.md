@@ -26,19 +26,20 @@ tags:
 quickAnswer: The World Future Energy Summit 2027 dates are January 12-14, 2027, and the venue in Abu Dhabi is ADNEC Centre Abu Dhabi. The three days, Tuesday to Thursday, cover clean energy, sustainability and technological innovation. Visitors usually stay in the hotels attached to or beside ADNEC and get around by taxi or ride-hailing app.
 faq:
   - q: What are the dates of the World Future Energy Summit 2027?
-    a: January 12-14, 2027, Tuesday to Thursday.
+    a: January 12-14, 2027, Tuesday to Thursday. The summit runs from 7:30am to 5pm on Tuesday and from 9am to 5pm on Wednesday and Thursday.
   - q: Where is the World Future Energy Summit 2027 held?
     a: The venue is ADNEC Centre Abu Dhabi on Al Khaleej Al Arabi Street, beside the leaning Capital Gate tower.
   - q: How do I get to ADNEC from the airport?
     a: It is roughly a 25–30 minute drive from Zayed International Airport. Visitors use metered Abu Dhabi taxis or Uber and Careem.
   - q: Where do tickets and registration come from?
-    a: The organiser publishes registration options and pass tiers on the summit's official site. Badges are collected at registration desks inside ADNEC.
+    a: The organiser publishes registration options and pass tiers on the summit's official site. Entry is by advance registration, and everyone collects their own badge at the registration desks inside ADNEC. Anyone under 18 needs the organiser's prior written approval to attend.
   - q: What should I wear?
     a: Business formal is the norm. Women usually cover shoulders and knees, and a light jacket helps in the air-conditioned halls.
 aiGenerated: true
 draft: false
 eventOffers:
   url: https://register.worldfutureenergysummit.com/reed_shop/WFE--27
+updatedDate: '2026-12-31'
 ---
 
 ## Three days at ADNEC
@@ -49,10 +50,10 @@ Inside, the format is a trade show: long exhibition halls of company stands, plu
 
 ## Tickets and badges
 
-Entry works through registration, not a gate ticket bought on the day. The organiser publishes the visitor and delegate options on the summit's official site. Paid conference passes and free exhibition-floor entry have usually been separate tiers at past editions, with no figures here.
+Entry works through advance registration and a personal badge, not a gate ticket bought on the day. Anyone under 18 needs the organiser's prior written approval. The organiser publishes the visitor and delegate options on the summit's official site. At past editions, conference passes have usually been separate from free entry to the exhibition floor.
 
 - **Badge:** printed or collected at registration desks in the venue foyer, then worn on a lanyard all day.
-- **ID:** attendees typically carry a passport or Emirates ID for badge pickup.
+- **ID:** attendees need photo ID matching their badge throughout the summit, and can be asked to leave if they cannot show it on request.
 - **Business cards or a QR contact:** the floor runs on exchanging details at stands.
 
 ## Reaching ADNEC Centre Abu Dhabi

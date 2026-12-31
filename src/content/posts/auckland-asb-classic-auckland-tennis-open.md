@@ -33,7 +33,7 @@ gallery:
 tags:
   - auckland
   - event
-quickAnswer: The 2027 ASB Classic (Auckland Tennis Open) is at the Manuka Doctor Arena in Parnell, Auckland. The women's week is January 4 to 10 and the men's week January 11 to 16. Day sessions start at 11am and most night sessions at 5:30pm. The men's final is sold out, and only tickets bought through Flicket are valid. A ticket includes free travel to the arena on Auckland Transport buses and trains. The courts are a 10-minute walk from Parnell Station.
+quickAnswer: The 2027 ASB Classic (Auckland Tennis Open) is at the Manuka Doctor Arena in Parnell, Auckland. The women's week is January 4 to 10 and the men's week January 11 to 16. Day sessions start at 11am and most night sessions at 5:30pm. Only tickets bought through Flicket are valid. A ticket includes free travel to the arena on Auckland Transport buses and trains. The courts are a 10-minute walk from Parnell Station.
 faq:
   - q: When is the ASB Classic 2027?
     a: The 2027 ASB Classic runs from January 4 to 16 at the Manuka Doctor Arena in Parnell, Auckland. The women's (WTA) week is January 4 to 10 and the men's (ATP) week January 11 to 16. Qualifying is on January 2 and 3 for the women and January 9 and 10 for the men.
@@ -48,7 +48,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-28'
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-31'
 ---
 
 ## The fortnight on Stanley Street
@@ -78,7 +78,7 @@ Ferry passengers arriving at the Downtown terminal from Devonport or Waiheke can
 
 **Buses and trains are free with a ticket.** An ASB Classic ticket covers the trip to and from the arena on eligible Auckland Transport services. InnerLink and OuterLink buses stop in Parnell every 10 to 15 minutes, and routes 76, 774 and 775 stop at The Strand, a short walk from the courts.
 
-Rail works change some trains during the tournament. From January 4 to 10 trains follow a public-holiday timetable, except on January 8 and 9, which have a Saturday timetable with later trains. That week the South City line is closed between Puhinui and Pukekohe and the East West line between Kingsland and Swanson, with replacement buses. From January 11 to 16 the normal timetable applies, but some sections close at night: from 11pm on January 12 and 13, and from 9:30pm on January 14 between Ōtāhuhu and Waitematā. The organiser asks people at evening sessions to look up their last train or bus.
+Rail works change some trains during the tournament. From January 4 to 10 trains follow a public-holiday timetable, except on January 8 and 9, which have a Saturday timetable with later trains. That week the South City line is closed between Puhinui and Pukekohe, the East West line between Kingsland and Swanson and the Onehunga West line between Maungawhau and Henderson, with replacement buses. From January 11 to 16 the normal timetable applies, but trains stop running between Ōtāhuhu and Waitematā from 11pm on January 12 and 13 and from 9:30pm on January 14. Trains also stop running between Pukekohe and Papakura after 9:30pm on January 14. The organiser asks people at evening sessions to look up their last train or bus. There are no extra late-night buses or trains for the tournament.
 
 ## Changeovers and court manners
 
@@ -97,7 +97,7 @@ A few other habits regulars share:
 
 ## Summer sun, Auckland showers
 
-January is high summer in New Zealand, and the sun is the thing first-time visitors underestimate. The UV index in Auckland in midsummer is among the highest anywhere, and an afternoon in an open-air stand burns quickly. Regulars come with a hat, sunglasses and sunscreen they top up through the session.
+January is high summer in New Zealand, and the sun is the thing first-time visitors underestimate. The UV index in Auckland in midsummer is among the highest anywhere, and you can burn quickly in an open-air stand. Regulars come with a hat, sunglasses and sunscreen they top up through the session.
 
 The arena is open to the sky, and Auckland weather is changeable even in summer. A passing shower stops play while the ground staff pull covers and dry the lines. Delays like this are part of the tournament's history, and they can shuffle the order of play. Locals tend to pack a light rain jacket alongside the sunscreen. Rain refunds apply only when less than one hour was played in the session on the ticket.
 
@@ -115,14 +115,14 @@ Other easy add-ons from the arena:
 
 ## Tickets, order of play and where it all lives
 
-Only tickets bought through **Flicket** are valid, and tickets from other sites can be refused at the gate. The men's final had sold out by the end of November, and many other sessions had few seats left.
+Only tickets bought through **Flicket** are valid, and tickets from other sites can be refused at the gate. 
 
 - **Day sessions** start at 11am in both weeks.
 - **Night sessions** start at 5:30pm, the men's quarter-finals at 6:30pm.
 - **Twilight sessions** are the women's semi-finals and final, with a start between 3pm and 5pm.
 - **Gates** open an hour before play. The order of play appears on the official site the evening before.
 
-A **grounds pass** covers the outer courts (Grandstand Court and Court 2) and the food and big-screen areas, but not a seat on centre court. There are no matches on the outer courts on the last two days of each tournament.
+A **grounds pass** covers the outer courts (Grandstand Court and Court 2) and the food and big-screen areas, but not a seat on centre court. The women's semi-finals and final coincide with men's qualifying on January 9 and 10. There are no outer-court matches on the last two days of the men's tournament.
 
 Many tennis fans plan around the last two days of each week, when the semi-finals and finals are played. The women's final falls on Sunday, January 10, and the men's on Saturday, January 16. Those sessions draw the biggest crowds of the fortnight. The early days have more matches across more courts, which suits anyone who wants volume over drama.
 

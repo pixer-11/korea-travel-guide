@@ -1,24 +1,24 @@
 ---
 lang: es
 slug: hong-kong-day6-hong-kong-concert
-srcHash: '5a7b53ca3057'
-title: 'Concierto de DAY6 en Hong Kong: fecha, entradas y recinto (Hong Kong)'
-description: El concierto de DAY6 en Hong Kong tiene fecha el 15 de enero de 2027 en el Hall 3 de AsiaWorld-Expo, junto al Aeropuerto Internacional de Hong Kong.
-quickAnswer: La fecha del concierto de DAY6 en Hong Kong es el 15 de enero de 2027, y el escenario es el Hall 3 de AsiaWorld-Expo, junto al Aeropuerto Internacional de Hong Kong. No se trata de un concierto de la banda al completo, sino de un espectáculo en solitario anunciado como «Young K Solo Tour <YOUNGEST> in HONG KONG». El recinto cuenta con su propia estación del Airport Express, AsiaWorld-Expo, que es la última de la línea.
+srcHash: '16479ba5fd9d'
+title: 'Concierto en solitario de Young K (DAY6) en Hong Kong: fecha, entradas y recinto (Hong Kong)'
+description: El concierto en solitario de Young K, miembro de DAY6, en Hong Kong es el 15 de enero de 2027 en el Hall 3 de AsiaWorld-Expo, junto al Aeropuerto Internacional de Hong Kong.
+quickAnswer: La fecha del concierto en solitario de Young K, miembro de DAY6, en Hong Kong es el 15 de enero de 2027, y el escenario es el Hall 3 de AsiaWorld-Expo, junto al Aeropuerto Internacional de Hong Kong. No se trata de un concierto de la banda al completo, sino de un espectáculo en solitario anunciado como «Young K Solo Tour <YOUNGEST> in HONG KONG». El recinto cuenta con su propia estación del Airport Express, AsiaWorld-Expo, que es la última de la línea.
 faq:
   - q: ¿Es el concierto del 15 de enero de 2027 en Hong Kong un concierto de DAY6 al completo?
     a: No. Es el espectáculo en solitario de Young K, anunciado como «Young K Solo Tour <YOUNGEST> in HONG KONG». La última vez que la banda completa actuó en AsiaWorld-Expo fue el 17 y el 18 de enero de 2026, dentro de su gira del 10.º aniversario.
   - q: ¿Dónde está el Hall 3 de AsiaWorld-Expo y cómo se llega?
     a: AsiaWorld-Expo se encuentra en Chek Lap Kok, en la isla de Lantau, al lado del Aeropuerto Internacional de Hong Kong. Basta con tomar el Airport Express del MTR hasta su última parada, la estación AsiaWorld-Expo, que comunica directamente con los pabellones. Está una parada más allá de la estación Airport.
   - q: ¿Dónde puede encontrarse la información sobre entradas y localidades?
-    a: El plano de asientos, las categorías de entrada y la hora de apertura de puertas figuran en la página de venta del promotor.
+    a: Cityline es el punto de venta oficial de entradas para este concierto con todas las localidades de asiento. La recogida personal de las entradas es posible a partir de las 12:00 del mediodía del 4 de enero de 2027. Los menores de 3 años no pueden asistir.
   - q: ¿Cómo vuelve el público a la ciudad después del concierto?
     a: La mayoría regresa en el Airport Express hasta la estación Kowloon o la estación Hong Kong. Tras los grandes conciertos, el personal suele organizar una cola en la estación AsiaWorld-Expo. La alternativa es el taxi, aunque la parada avanza con lentitud las noches de concierto.
   - q: ¿Dónde suele alojarse el público del concierto?
     a: Entre las opciones más habituales están los hoteles del aeropuerto, como el Hong Kong SkyCity Marriott, contiguo al recinto, y Tung Chung, con habitaciones de gama media. Quienes prefieren disfrutar de las noches de la ciudad se alojan cerca de la estación Kowloon o de la estación Hong Kong, ambas en la línea del Airport Express.
 ---
 
-## Una noche de DAY6 con un solo integrante en el cartel
+## Una noche con Young K en solitario en Hong Kong
 
 Conviene leer bien el cartel. El concierto del 15 de enero de 2027 en Hong Kong lleva por título «Young K Solo Tour <YOUNGEST> in HONG KONG», y en él no participa la banda al completo.
 
@@ -28,9 +28,9 @@ El grupo completo pasó por aquí hace poco: DAY6 actuó en AsiaWorld-Expo el 17
 
 ## La fecha y el pabellón
 
-El concierto tiene fecha el 15 de enero de 2027 en el Hall 3 de AsiaWorld-Expo. Este gran complejo de exposiciones y eventos se encuentra en Chek Lap Kok, en la isla de Lantau, justo al lado del Aeropuerto Internacional de Hong Kong.
+El concierto es el 15 de enero de 2027 a las 19:00 en el Hall 3 de AsiaWorld-Expo. Este gran complejo de exposiciones y eventos se encuentra en Chek Lap Kok, en la isla de Lantau, justo al lado del Aeropuerto Internacional de Hong Kong.
 
-El Hall 3 es uno de los pabellones de exposición del complejo y se acondiciona como sala de conciertos para espectáculos de este tipo. Hay que imaginarse una nave alargada y diáfana, no un graderío de estadio. El plano de asientos, las categorías de entrada y la hora de apertura de puertas figuran en la página de venta del promotor.
+El Hall 3 es uno de los pabellones de exposición del complejo y se acondiciona como sala de conciertos para espectáculos de este tipo. Hay que imaginarse una nave alargada y diáfana, no un graderío de estadio. No se permite introducir en la sala objetos de más de 38 × 30 × 20 cm. Para volver a entrar después de salir hacen falta tanto la ficha de reingreso como la entrada original del concierto.
 
 A mediados de enero, Hong Kong suele tener un tiempo fresco y seco, con temperaturas que por la noche rondan a menudo los quince grados. Una chaqueta ligera resulta útil durante la espera en el exterior y en el paseo al aire libre de vuelta a la estación.
 

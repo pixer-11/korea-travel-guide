@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: macau-max-changmin-live-session-resonance-in-macau
-srcHash: 'a76df2e57078'
+srcHash: '05187705438a'
 title: 'Max Changmin Live Session: Resonance en Macao: fechas, entradas y recinto (Macao)'
 description: 'La fecha de Max Changmin Live Session: Resonance en Macao es el 9 de enero de 2027, en The Londoner Theatre, dentro del complejo The Londoner Macao, en el Cotai Strip.'
 quickAnswer: 'La fecha de Max Changmin Live Session: Resonance en Macao es el 9 de enero de 2027, y el escenario es The Londoner Theatre, dentro del complejo The Londoner Macao, en el Cotai Strip. Las entradas se venden en cotaiticketing.com, y The Londoner Macao incluye el espectáculo en su página de eventos de londonermacao.com. La mayoría de los fans llega a Macao en avión o en ferri, se aloja en Cotai y va a pie hasta el teatro a través de los pasillos interiores que unen los complejos.'
 faq:
   - q: '¿Cuándo y dónde es Max Changmin Live Session: Resonance en Macao?'
-    a: La fecha es el 9 de enero de 2027, en The Londoner Theatre, dentro del complejo The Londoner Macao, en el Cotai Strip.
+    a: El concierto es el sábado 9 de enero de 2027 a las 18:00 en The Londoner Theatre, dentro del complejo The Londoner Macao, en el Cotai Strip.
   - q: ¿Dónde se venden las entradas?
-    a: Las entradas se venden en cotaiticketing.com. The Londoner Macao, que es el organizador, también incluye el espectáculo en su página de eventos de londonermacao.com. Las categorías de asiento y el horario de apertura de puertas figuran en la página de venta.
+    a: Las entradas se venden en cotaiticketing.com. El organizador del espectáculo es Wan Xing Entertainment. Consulta la información del evento en londonermacao.com y las categorías de asiento y el horario de apertura de puertas en la página de venta.
   - q: ¿Cómo se llega a The Londoner Macao desde Hong Kong?
-    a: La mayoría de los fans viaja en ferri hasta la Terminal Marítima de Taipa (Taipa Ferry Terminal) o cruza en autobús el puente Hong Kong-Zhuhai-Macao. Desde cualquiera de los dos puntos de llegada, a Cotai se llega en taxi o con la línea de Taipa del Metro Ligero de Macao (Macau Light Rapid Transit).
+    a: La mayoría de los fans viaja en ferri hasta la Terminal Marítima de Taipa (Taipa Ferry Terminal) o cruza en autobús el puente Hong Kong-Zhuhai-Macao. Desde la Terminal Marítima de Taipa, toma un taxi o la línea de Taipa del Metro Ligero de Macao (Macau Light Rapid Transit) hasta Cotai. Desde el puesto fronterizo del puente en Macao, continúa en taxi o toma el autobús 101X o 102X.
   - q: ¿Dónde suelen alojarse los fans?
     a: Muchos eligen los complejos de Cotai, como The Londoner, The Venetian o The Parisian. Todos están unidos al teatro por pasillos interiores, de modo que la noche del concierto no hace falta tomar un taxi.
   - q: ¿Qué más hay cerca?
@@ -26,7 +26,7 @@ Su debut con TVXQ fue en 2003. Desde que el grupo quedó reducido a dúo, ha com
 
 ## The Londoner Theatre y su entorno
 
-El escenario es The Londoner Theatre, que forma parte del complejo The Londoner Macao. El propio The Londoner Macao organiza el concierto, así que el hotel, los restaurantes y el recinto pertenecen al mismo operador.
+El escenario es The Londoner Theatre, que forma parte del complejo The Londoner Macao. Wan Xing Entertainment es el organizador del concierto y The Londoner Macao es la sede.
 
 La estética de The Londoner es inconfundible: una torre del reloj al estilo del Big Ben preside la entrada, y por dentro abundan las cabinas telefónicas rojas y los interiores de inspiración victoriana. Comparte el Cotai Strip con otros complejos:
 
@@ -38,7 +38,7 @@ Gran parte de este tramo está unido por pasillos interiores. En una noche de en
 
 ## Fechas, entradas y dónde encontrarlas
 
-La fecha es el 9 de enero de 2027. Las entradas se venden en cotaiticketing.com, la plataforma que utilizan los complejos de Cotai para sus espectáculos. The Londoner Macao publica el evento en su página de espectáculos de londonermacao.com, junto al resto de su programación.
+El concierto es el 9 de enero de 2027 a las 18:00. Las entradas se venden en cotaiticketing.com, la plataforma que utilizan los complejos de Cotai para sus espectáculos. The Londoner Macao publica el evento en su página de espectáculos de londonermacao.com, junto al resto de su programación.
 
 En la página del evento de cotaiticketing.com figuran las categorías de asiento, el horario de apertura de puertas y los posibles límites de compra. Quienes viajan desde el extranjero suelen comprar allí directamente y no a través de reventa, porque así el nombre de la entrada coincide con el documento de identidad del comprador en el acceso.
 

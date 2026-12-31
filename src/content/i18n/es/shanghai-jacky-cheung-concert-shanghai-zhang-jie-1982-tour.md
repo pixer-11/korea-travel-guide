@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: shanghai-jacky-cheung-concert-shanghai-zhang-jie-1982-tour
-srcHash: '7238eb54f73a'
-title: 'Concierto de Jacky Cheung en Shanghái: la gira 1982 de Zhang Jie, con fechas, entradas y recinto (Shanghái)'
-description: Bajo el anuncio «Concierto de Jacky Cheung en Shanghái» se encuentra en realidad la gira 1982 de Zhang Jie. Los conciertos de Año Nuevo Lunar «1982 Departing to Wei·LIVE» del cantante de mandopop Zhang Jie (张杰, también conocido como Jason Zhang) tienen lugar en el Mercedes-Benz Arena Shanghai del 14 al 16 y del 22 al 24 de enero de 2027.
-quickAnswer: Bajo el anuncio «Concierto de Jacky Cheung en Shanghái» se encuentra en realidad la gira 1982 de Zhang Jie. Los conciertos de Año Nuevo Lunar «1982 Departing to Wei·LIVE» del cantante de mandopop Zhang Jie (张杰, también conocido como Jason Zhang) tienen lugar en el Mercedes-Benz Arena Shanghai del 14 al 16 y del 22 al 24 de enero de 2027. El pabellón está junto al río, en Pudong, dentro del antiguo recinto de la Expo, y el público suele llegar en las líneas 8 o 13 del metro.
+srcHash: '8b4406a47927'
+title: 'Gira 1982 de Jason Zhang (Zhang Jie) en Shanghái: fechas, entradas y recinto (Shanghái)'
+description: 'Las fechas de la gira «FUTURE·LIVE: Since 1982 Concert Tour» del cantante de mandopop Zhang Jie (张杰), también conocido como Jason Zhang, en el Mercedes-Benz Arena Shanghai son del 15 al 17 y del 22 al 24 de enero de 2027.'
+quickAnswer: 'Las fechas de la gira «FUTURE·LIVE: Since 1982 Concert Tour» del cantante de mandopop Zhang Jie (张杰), también conocido como Jason Zhang, en el Mercedes-Benz Arena Shanghai son del 15 al 17 y del 22 al 24 de enero de 2027. El pabellón está junto al río, en Pudong, dentro del antiguo recinto de la Expo, y el público suele llegar en las líneas 8 o 13 del metro.'
 faq:
-  - q: ¿Se trata de verdad de un concierto de Jacky Cheung?
-    a: No. Quien actúa es Zhang Jie (张杰, también conocido como Jason Zhang), cantante de mandopop nacido en Chengdu en 1982. Entre los nombres chinos asociados al anuncio figuran también los de Jacky Cheung (张学友) y Andy Lau (刘德华), pero ninguno de los dos está en el cartel.
+  - q: ¿Quién actúa en los conciertos de la gira 1982 en Shanghái?
+    a: El artista es Zhang Jie (张杰), también conocido como Jason Zhang, cantante de mandopop nacido en Chengdu en 1982.
   - q: ¿Cuándo y dónde son los conciertos de la gira 1982 de Zhang Jie en Shanghái?
-    a: 'Son seis: el 14, el 15 y el 16 de enero de 2027, y después el 22, el 23 y el 24. Las seis noches tienen lugar en el Mercedes-Benz Arena Shanghai, situado en la avenida Shibo (Shibo Avenue), dentro del antiguo Parque de la Expo, en Pudong.'
+    a: Los seis conciertos son el 15, el 16 y el 17 de enero de 2027, y después el 22, el 23 y el 24. Las seis noches tienen lugar en el Mercedes-Benz Arena Shanghai, situado en la avenida Shibo (Shibo Avenue), dentro del antiguo Parque de la Expo, en Pudong.
   - q: ¿Cuál es la estación de metro más cercana al Mercedes-Benz Arena?
     a: La más próxima es Museo de Arte de China (China Art Museum), en la línea 8. También puede ir a pie desde Expo Avenue, en la línea 13, o desde Yaohua Road, en la línea 8. En Yaohua Road se puede hacer transbordo a la línea 7.
   - q: ¿Pueden los extranjeros comprar entradas para conciertos en China?
@@ -18,21 +18,19 @@ faq:
     a: A poca distancia a pie se encuentran el Museo de Arte de China (el antiguo Pabellón de China, de color rojo), el paseo comercial y gastronómico del Eje de la Expo (Expo Axis) y el paseo fluvial del Huangpu. Lujiazui queda a pocas paradas de metro.
 ---
 
-## Tres nombres y un solo cantante
+## El cantante detrás de la gira
 
-Antes de nada, conviene aclarar el nombre del titular. Los caracteres chinos que acompañan a este anuncio remiten a tres personas distintas: 张学友 es Jacky Cheung, 刘德华 es Andy Lau y 张杰 es Zhang Jie. Solo uno de ellos figura en el cartel.
+El cantante es **Zhang Jie**, que también publica discos con el nombre de Jason Zhang. Su nombre en chino se escribe 张杰. Nació en 1982 en Chengdu, en la provincia de Sichuan, y ese año da nombre a la gira. Se dio a conocer en el concurso de talentos *My Show* (我型我秀) de 2004 y, desde entonces, ha reunido a uno de los públicos más numerosos del pop de la China continental.
 
-Se trata de **Zhang Jie**, que también publica discos con el nombre de Jason Zhang. Nació en 1982 en Chengdu, en la provincia de Sichuan, y ese año da nombre a la gira. Se dio a conocer en el concurso de talentos *My Show* (我型我秀) de 2004 y, desde entonces, ha reunido a uno de los públicos más numerosos del pop de la China continental.
-
-Quien busque el repertorio cantonés del «Dios de las Canciones» Jacky Cheung no lo encontrará aquí. Lo que ofrece este espectáculo es un concierto en mandarín a cargo de un tenor de enorme potencia, famoso por sus notas agudas y sus grandes baladas. Entre sus canciones figuran «这就是爱» («Esto es amor»), «他不懂» («Él no lo entiende») y «逆战» («Contra la guerra»).
+Cabe esperar un repertorio en mandarín a cargo de un tenor de enorme potencia, famoso por sus notas agudas y sus grandes baladas. Entre sus canciones figuran «这就是爱» («Esto es amor»), «他不懂» («Él no lo entiende») y «逆战» («Contra la guerra»).
 
 ## Las fechas de 1982 y el calendario del Año Nuevo
 
-En Shanghái hay seis noches, en dos bloques: el 14, el 15 y el 16 de enero de 2027, y después el 22, el 23 y el 24. Las seis tienen lugar en el Mercedes-Benz Arena Shanghai. El título completo de la gira es «1982 Departing to Wei·LIVE», y estos conciertos se presentan como sus actuaciones de Año Nuevo Lunar.
+Las seis noches de Shanghái se reparten entre dos fines de semana, el 15, el 16 y el 17 de enero de 2027 y, después, el 22, el 23 y el 24. Las seis tienen lugar en el Mercedes-Benz Arena Shanghai. El título completo de la gira es «FUTURE·LIVE: Since 1982 Concert Tour».
 
 Para quien viaje desde fuera, el calendario es importante. La Fiesta de la Primavera de 2027 cae el 6 de febrero, de modo que estas noches coinciden con las semanas previas. Por esas fechas, las calles de Shanghái se llenan de farolillos rojos y los centros comerciales se engalanan. También suele empezar entonces el *chunyun*, la gran migración de viajeros por todo el país, y los trenes y vuelos que salen de Shanghái se agotan con rapidez.
 
-La licencia de la oficina de cultura y turismo de Shanghái fija el inicio de todas las noches a las 19:00. En los grandes conciertos de la China continental, los promotores imprimen la hora del espectáculo en cada entrada.
+La hora de inicio de los conciertos es a las 19:00 todas las noches. En los grandes conciertos de la China continental, los promotores imprimen la hora del espectáculo en cada entrada.
 
 ## El platillo volante del Huangpu
 

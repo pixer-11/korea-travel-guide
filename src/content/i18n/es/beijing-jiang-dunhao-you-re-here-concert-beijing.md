@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: beijing-jiang-dunhao-you-re-here-concert-beijing
-srcHash: '014d8ddca8b3'
+srcHash: 'b3197a2ba1b0'
 title: 'Concierto «You''re Here» de Jiang Dunhao en Pekín: fecha, entradas y recinto'
 description: El concierto «You're Here» de Jiang Dunhao en Pekín es el sábado 9 de enero de 2027 a las 19:00. El recinto es el Bloomage Biotech BIOHYALUX ECM Center (华熙生物·润百颜ECM中心).
 quickAnswer: El concierto «You're Here» de Jiang Dunhao en Pekín es el sábado 9 de enero de 2027 a las 19:00, en el Bloomage Biotech BIOHYALUX ECM Center (华熙生物·润百颜ECM中心). Las entradas se venden en Damai con sistema nominativo. Por eso los seguidores extranjeros suelen comprarlas con el mismo pasaporte que llevarán encima esa noche.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo y dónde es el concierto «You're Here» de Jiang Dunhao en Pekín?
     a: La fecha es el sábado 9 de enero de 2027 y el comienzo, a las 19:00. El recinto es el Bloomage Biotech BIOHYALUX ECM Center (华熙生物·润百颜ECM中心), el pabellón cubierto de Wukesong, en el distrito de Haidian.
   - q: ¿Dónde se venden las entradas?
-    a: 'La plataforma de venta es Damai. Las entradas son nominativas: los seguidores extranjeros se registran con su pasaporte y lo presentan en el recinto. Los precios vigentes de cada categoría figuran en la ficha de Damai.'
+    a: 'La plataforma de venta es Damai y la fecha de inicio de la primera venta es el 4 de diciembre de 2026 a las 10:00. Las entradas son nominativas: los seguidores extranjeros se registran con su pasaporte y lo presentan en el recinto.'
   - q: ¿Cómo se llega al recinto en metro?
     a: Con la línea 1 hasta la estación de Wukesong, situada justo al lado del pabellón. Como la línea 1 recorre la avenida Chang'an, desde Tiananmen, Wangfujing, Xidan o Guomao se llega sin hacer transbordo. Si va en taxi o en DiDi, el nombre de la zona que conocen todos los conductores es 五棵松 (Wǔkēsōng).
   - q: ¿Qué ropa conviene llevar en enero?
@@ -49,13 +49,13 @@ Los seguidores de otras ciudades suelen alojarse a lo largo de la línea 1. Si s
 
 ## Damai, documentos de identidad y control de acceso
 
-La venta de entradas de este concierto corre a cargo de Damai, con varias categorías de precio. Los grandes conciertos en pabellones chinos funcionan con entradas nominativas: cada una está vinculada al documento de identidad de una persona, y en la puerta el personal puede cotejar ambos.
+La plataforma de venta de entradas de este concierto es Damai. Los grandes conciertos en pabellones chinos funcionan con entradas nominativas: cada una está vinculada al documento de identidad de una persona, y en la puerta el personal puede cotejar ambos.
 
 Para un seguidor extranjero, ese documento es el pasaporte. Quienes no tienen documento de identidad chino suelen registrarse en Damai con los datos del pasaporte y llevar ese mismo pasaporte al recinto. No merece la pena arriesgarse con una captura de pantalla o una fotocopia. La reventa por canales no oficiales es el motivo más habitual por el que alguien acaba con una entrada a nombre de otra persona, y en ese caso pueden negarle el acceso.
 
 Algunas costumbres habituales en la entrada:
 
-- **El control de seguridad** se parece al del metro: los bolsos pasan por rayos X y un empleado le revisa con un detector manual.
+- **El control de seguridad** se parece al del metro. Los bolsos pasan por rayos X y un empleado le pasa un detector manual por el cuerpo. No se permite entrar con objetos metálicos.
 - **Las cámaras profesionales** de objetivos intercambiables suelen estar prohibidas en los pabellones chinos. Lo normal es usar el móvil.
 - **Las barras de luz y las pancartas** tienen un papel central en la cultura fan. Antes de que abran las puertas, es frecuente que los seguidores intercambien pequeños recuerdos hechos a mano.
 - **Los pagos en los alrededores** se hacen casi exclusivamente con Alipay y WeChat Pay. Ambas aplicaciones ya admiten tarjetas extranjeras, y quienes las configuran antes de viajar son los que disfrutan de la velada con menos complicaciones.

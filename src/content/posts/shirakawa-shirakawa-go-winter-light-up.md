@@ -23,16 +23,16 @@ gallery: []
 tags:
   - shirakawa
   - event
-quickAnswer: The Shirakawa-go Winter Light-up 2027 dates are January 11, 17, 24 and 31, each evening from 17:30 to 19:30, in Ogimachi district, Shirakawa village. All four evenings are reservation-only, and the Shirakawa-go Tourism Association organises the event and sets the reservation rules. Most visitors come by bus from Takayama or Kanazawa, or stay overnight in the village.
+quickAnswer: The Shirakawa-go Winter Light-up 2027 dates are January 11, 17, 24 and 31, each evening from 17:30 to 19:30, in Ogimachi district, Shirakawa village. All four evenings are reservation-only, and the Shirakawa-go Tourism Association organises the event and sets the reservation rules. Most visitors come by bus from Takayama or Kanazawa, or stay overnight in the village. There are no regular return buses after the light-up.
 faq:
   - q: What are the Shirakawa-go Winter Light-up 2027 dates and times?
     a: 'The 41st light-up has four evenings: January 11, 17, 24 and 31, 2027. Each one runs from 17:30 to 19:30 in Ogimachi district, Shirakawa village.'
   - q: Can I just show up without a reservation?
-    a: No. Every light-up evening is reservation-only. The Shirakawa-go Tourism Association organises the event, and its website sets out the reservation categories and conditions, including tours, transport arrangements and overnight stays.
+    a: No. Every light-up evening is reservation-only. Everyone needs an admission ticket for their chosen date. The Shirakawa-go Tourism Association organises the event, and its website sets out the reservation categories and conditions, including tours, transport arrangements and overnight stays.
   - q: Where exactly is the light-up held?
-    a: In Ogimachi district (白川村荻町地区), the largest gassho-zukuri village in Shirakawa. Visitors walk in over the Deai-bashi suspension bridge, and the classic overhead view comes from the Shiroyama observation point above the village.
+    a: In Ogimachi district (白川村荻町地区), the largest gassho-zukuri village in Shirakawa. Visitors walk in over the Deai-bashi suspension bridge, and the classic overhead view comes from the Shiroyama observation point above the village. Access to the observation deck is limited to visitors whose reservation includes it.
   - q: How do people get to Shirakawa-go in winter?
-    a: There is no train. Highway buses from Takayama, Kanazawa and Toyama arrive at the Shirakawa-go Bus Terminal in Ogimachi. Takayama is the closest base, about an hour away by road. Many light-up visitors come on tour packages.
+    a: There is no train. Highway buses from Takayama, Kanazawa and Toyama arrive at the Shirakawa-go Bus Terminal in Ogimachi. On light-up days, visitors on regular buses have to arrive by 3:20pm, and none of those buses run back after the lights go out. Takayama is the closest base, about an hour away by road. Many light-up visitors come on tour packages.
   - q: What should I wear for the light-up?
     a: Boots with good grip and warm layers. The lanes are packed snow and ice, and the valley is below freezing after dark. Gloves and a hat make the two hours far more comfortable.
 aiGenerated: true
@@ -42,6 +42,7 @@ eventOrganizer:
   url: https://shirakawa-go.gr.jp/
 eventOffers:
   url: https://shirakawa-go.gr.jp/en/events/142/
+updatedDate: '2026-12-31'
 ---
 
 ## Thatch, snow and two hours of light
@@ -65,17 +66,17 @@ Each evening's light-up lasts from 17:30 to 19:30. By 17:30 in mid-January the v
 
 The venue is 白川村荻町地区, Ogimachi district in Shirakawa village. It is the largest of the gassho settlements, with dozens of farmhouses spread along the Sho River. Rice paddies sit between them, flat and white under the snow in winter.
 
-Most visitors enter on foot across the Deai-bashi, a suspension bridge over the river. The lanes beyond it pass Myozenji Temple and the large preserved farmhouses such as Wada House. The classic overhead view comes from the Shiroyama observation point on the hillside above the village. From there the lit roofs read as a single pattern across the valley floor.
+Most visitors enter on foot across the Deai-bashi, a suspension bridge over the river. The lanes beyond it pass Myozenji Temple and the large preserved farmhouses such as Wada House. The classic overhead view comes from the Shiroyama observation point on the hillside above the village. You need a reservation that includes the observation deck. From there the lit roofs read as a single pattern across the valley floor.
 
 ## How the reservation system works
 
-Every evening of the light-up is reservation-only. The Shirakawa-go Tourism Association organises the event, and its website lays out the reservation categories and conditions for each date. It does not work like a festival where you just turn up: no reservation, no entry.
+Every evening of the light-up is reservation-only. Admission tickets come in a holder that is worn around the neck for the whole visit. The Shirakawa-go Tourism Association organises the event, and its website lays out the reservation categories and conditions for each date. It does not work like a festival where you just turn up: no reservation, no entry.
 
 Visitors usually come in one of three ways:
 
 - on a tour package that includes the light-up
-- on an arrival arrangement that covers transport or parking
-- by staying overnight in the village
+- with transport arranged in advance or a parking reservation, in a vehicle with studless winter tyres
+- with an overnight stay already confirmed in the village
 
 The guesthouse stays are the most sought-after option. Many minshuku occupy gassho houses with an irori sunken hearth, and dinner is often served around the fire.
 
@@ -86,7 +87,7 @@ Ogimachi is a working village, not a museum set. Most of the farmhouses are priv
 A few habits make the evening easier for everyone:
 
 - **Footwear:** The lanes are packed snow and ice. Visitors who come in boots with real grip spend the evening looking up rather than down.
-- **Photography:** Flash does little against floodlit snow. Most photographers keep tripods out of busy lanes and step aside when others pass.
+- **Photography:** Flash does little against floodlit snow. Most photographers keep tripods out of busy lanes and step aside when others pass. Tripods are banned on the observation deck.
 - **Rubbish:** There are few bins in the lanes. People carry their wrappers and hand-warmer packets back out with them.
 - **Warmth:** Valley temperatures sit below freezing after dark. Layers, gloves and a hat matter more than a heavy coat alone.
 
@@ -94,7 +95,7 @@ At the Shiroyama viewpoint, people typically take their photos and then make roo
 
 ## Getting there and where people stay
 
-Shirakawa-go has no railway station. The Shirakawa-go Bus Terminal in Ogimachi is the arrival point for highway buses, with routes from Takayama, Kanazawa and Toyama. Takayama is the closest major base, about an hour away by road. Kanazawa is a little farther.
+Shirakawa-go has no railway station. The Shirakawa-go Bus Terminal in Ogimachi is the arrival point for highway buses, with routes from Takayama, Kanazawa and Toyama. On light-up days, visitors on regular buses have to be there by 3:20pm, and none of those buses run back after the lights go out. Takayama is the closest major base, about an hour away by road. Kanazawa is a little farther.
 
 Many visitors spend the day in Takayama's old town or Kanazawa's Kenroku-en garden, then come to the village for the evening on a tour. Others stay in Ogimachi for the night. That means seeing the village after the light-up crowd leaves, and again under morning snow.
 

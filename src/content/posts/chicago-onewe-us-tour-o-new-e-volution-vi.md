@@ -28,16 +28,16 @@ gallery: []
 tags:
   - chicago
   - event
-quickAnswer: The ONEWE US Tour (O! NEW E!volution VI) Chicago date is Friday, January 15, 2027, and the venue is the Studebaker Theater inside the Fine Arts Building on South Michigan Avenue in the Loop. Chicago is the 15-city tour's early-January stop, nine days after the January 6 New York opener and well before the February 4 finale in Seattle. The nearest L stops are Adams/Wabash, Harold Washington Library and Jackson.
+quickAnswer: The ONEWE US Tour (O! NEW E!volution VI) Chicago date is Friday, January 15, 2027, and the venue is the Studebaker Theater inside the Fine Arts Building on South Michigan Avenue in the Loop. Chicago comes early in the 15-city tour, nine days after the January 6 New York opener and well before the February 4 finale in Seattle. The nearest L stops are Adams/Wabash, Harold Washington Library and Jackson.
 faq:
   - q: When and where is the ONEWE Chicago show?
-    a: The Chicago date is Friday, January 15, 2027. The venue is the Studebaker Theater, inside the Fine Arts Building at 410 South Michigan Avenue in the Loop.
+    a: The Chicago date is Friday, January 15, 2027. Doors open at 6pm and the show starts at 7pm Central time. The venue is the Studebaker Theater, inside the Fine Arts Building at 410 South Michigan Avenue in the Loop.
   - q: Which L station is closest to the Studebaker Theater?
     a: Adams/Wabash is about a five-minute walk, and the Brown, Green, Orange, Pink and Purple lines stop there. Harold Washington Library–State/Van Buren and Jackson (Red and Blue lines) are also close. The Blue Line runs direct from O'Hare to Jackson, and the Orange Line runs from Midway into the Loop.
   - q: How does the Chicago show fit into the rest of the tour?
     a: O! NEW E!volution VI is a 15-city North American tour. It starts in New York on January 6 and ends in Seattle on February 4, 2027, so Chicago comes early in the run.
   - q: What is the Studebaker Theater like?
-    a: It's a compact historic theater with a balcony and numbered seats, inside a building that started out as the Studebaker company's carriage showroom. Because the room is small, even seats in the balcony are fairly close to the stage.
+    a: It's a compact historic theater with a balcony, inside a building that started out as the Studebaker company's carriage showroom. General admission is first come, first served. Because the room is small, even seats in the balcony are fairly close to the stage.
   - q: What should I wear for a January concert in Chicago?
     a: Wear a full winter coat, hat and gloves. The merch line and the entrance queue face the open wind off Grant Park and Lake Michigan. Many fans also carry hand warmers and a spare phone battery.
 aiGenerated: true
@@ -45,7 +45,7 @@ draft: false
 eventOrganizer:
   name: Leo Presents
   url: https://www.leopresents.com/
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## A band, not a backing track
@@ -56,7 +56,7 @@ The tour is called O! NEW E!volution VI. The numeral marks the sixth chapter of 
 
 ## The Chicago date and where it sits on the tour
 
-The Chicago date is Friday, January 15, 2027. The venue is the Studebaker Theater. The tour covers 15 cities, starting in New York on January 6 and ending in Seattle on February 4.
+The Chicago date is Friday, January 15, 2027. Doors open at 6pm and the show starts at 7pm Central time. The venue is the Studebaker Theater. The tour covers 15 cities, starting in New York on January 6 and ending in Seattle on February 4.
 
 That puts Chicago early in the routing, nine days after the opener. For Midwest fans it is often the closest stop. People drive in from Milwaukee, Indianapolis, Detroit and the Twin Cities for a Friday show like this one, and many of them stay the weekend.
 
@@ -90,7 +90,7 @@ Fans who know the city come prepared for the wait:
 
 - A real winter coat, plus a hat and gloves you can take off inside.
 - Hand warmers for the queue.
-- A small bag, since a bulky coat already takes up space at your seat.
+- A small bag, since a bulky coat already takes up space at your seat. The theater prohibits bags and other items larger than 14 by 20 by 8 inches (about 35 by 50 by 20 cm) and has no coat or bag check.
 - A charged phone. The cold drains batteries quickly, and you'll want it for transit and fancams.
 
 If your flight lands the same day, keep in mind that January snow sometimes delays flights in and out of O'Hare. Many out-of-town fans fly in on Thursday for this reason.
@@ -101,11 +101,11 @@ K-pop concerts have their own customs, and a historic theater adds a few more. H
 
 - **Merch first.** Tour merchandise lines usually form well before doors open, and popular sizes go fast. Fans often send one person to hold a place while the rest of the group waits somewhere warm.
 - **Lightsticks and slogans.** Fans bring lightsticks and printed slogan banners, and many learn the fan chants for the singles beforehand. ONEWE fans also cheer for the solos and the instrumental breaks, which isn't part of every K-pop show.
-- **Seats are numbered.** Your ticket names a specific seat in a theater with a balcony. There's no point pushing toward the stage, because your spot is already set.
+- **General admission is first come, first served.** The order people arrive in decides how close to the stage they sit, so fans who care about the view come early.
 - **Filming manners.** Holding a phone up for a whole song blocks the people behind you in a raked room like this one. Most fans film a clip or two and then put the phone down.
 - **Freebies and trades.** Fans often hand out free photo cards and stickers near the entrance. It's polite to take one and say thanks.
 
-The ticket seller's checkout page shows the current price tiers and seating map.
+The ticket seller's checkout page shows the current price tiers.
 
 ## Before and after the show
 

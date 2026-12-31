@@ -31,11 +31,11 @@ tags:
 quickAnswer: Gigi Leung LOVE GiGi Tour Shanghai is a single night, January 9, 2027, at the Mercedes-Benz Cultural Center (widely known as Mercedes-Benz Arena) on the former Expo 2010 site in Pudong. It is the Shanghai stop of her 30th-anniversary tour. China Art Museum Station on Metro Line 8 is the closest station, and in China tickets for an arena show like this are sold on a real-name basis.
 faq:
   - q: When and where is Gigi Leung's LOVE GiGi Tour in Shanghai?
-    a: The Shanghai date is January 9, 2027, and the venue is the Mercedes-Benz Cultural Center, also known as Mercedes-Benz Arena, at 1200 Shibo Avenue in Pudong on the former Expo 2010 site.
+    a: The Shanghai show starts at 7pm on January 9, 2027, and the venue is the Mercedes-Benz Cultural Center, also known as Mercedes-Benz Arena, at 1200 Shibo Avenue in Pudong on the former Expo 2010 site.
   - q: What is the nearest metro station to Mercedes-Benz Arena?
     a: China Art Museum Station on Line 8 is the closest. Yaohua Road (Lines 7 and 8) and Expo Avenue (Line 13) are a longer walk.
   - q: Can international visitors buy tickets, and what ID do they need?
-    a: Yes. Large concerts in mainland China use real-name ticketing, so each ticket is tied to an ID, and overseas visitors use their passport at entry. Domestic platforms such as Damai are the usual sellers, and many overseas fans buy through a contact in China or an authorised agent.
+    a: Yes. Each ticket must be booked in the attendee's name, and the details cannot be changed afterwards. Overseas visitors must present their own valid ID matching the booking at entry. Domestic platforms such as Damai are the usual sellers, and many overseas fans buy through a contact in China or an authorised agent.
   - q: Will Gigi Leung sing in Cantonese or Mandarin?
     a: Her catalogue covers both languages, and an anniversary tour usually spans the whole career. The organiser controls the setlist. Lyric screens are common at Chinese arena shows, so non-speakers can follow along.
   - q: What else is near the venue?
@@ -44,16 +44,16 @@ aiGenerated: true
 draft: false
 eventOffers:
   url: https://detail.damai.cn/item.htm?id=1092970698942
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## Thirty years, one night in Pudong
 
-There is one Shanghai date. It is January 9, 2027, and the venue is the Mercedes-Benz Cultural Center. LOVE GiGi is Gigi Leung's 30th-anniversary tour, marking three decades since her debut in Hong Kong in the mid-1990s.
+There is one Shanghai date. The show starts at 7pm on January 9, 2027, and the venue is the Mercedes-Benz Cultural Center. LOVE GiGi is Gigi Leung's 30th-anniversary tour, marking three decades since her debut in Hong Kong in the mid-1990s.
 
 For many people in the seats, the anniversary is personal. They grew up with her Cantopop records and then her Mandarin crossover. Others know her first from the screen, as the lead opposite Takeshi Kaneshiro in *Tempting Heart* and *Okinawa Rendez-vous*. An anniversary tour usually spreads across a whole career, so expect a crowd whose ages run from university students to parents.
 
-The setlist and stage timings belong to the organiser. Nothing about the running order is assumed here.
+The setlist and stage timings belong to the organiser. 
 
 ## The silver shell by the Huangpu
 
@@ -65,7 +65,7 @@ The building is more than the main hall. Its lower levels hold restaurants, a ci
 
 ## Tickets and the name on them
 
-Mainland Chinese arena shows run on real-name ticketing. Each ticket is linked to the buyer's or attendee's ID. At the gate that means a national ID card for local fans and a passport for international visitors.
+Mainland Chinese arena shows run on real-name ticketing. Each ticket must be booked in the attendee's name, and the details cannot be changed afterwards. At the gate, each attendee must present their own valid ID matching the booking.
 
 Large concerts in China are mostly sold through domestic platforms such as Damai, which work best with a Chinese phone number and a local payment app. That is why overseas fans often go through a friend in China or an authorised international agent. Resale is tightly restricted under the real-name system, and tickets bought from strangers can fail at the turnstile.
 
@@ -87,7 +87,7 @@ Gigi Leung records in both Cantonese and Mandarin, and a Shanghai audience knows
 
 A few habits of the room:
 
-- **Lights up, not phones up.** Light sticks and glowing phone screens wave together on the ballads. Phone filming is widespread, but professional cameras and detachable lenses are typically refused at Chinese arena security.
+- **Light sticks and phone screens.** Light sticks and glowing phone screens wave together on the ballads. Phone filming is widespread, but professional cameras and detachable lenses are typically refused at Chinese arena security.
 - **Bag screening is thorough.** Lighters, aerosols and large umbrellas are the usual items confiscated, so concertgoers tend to bring very little.
 - **Encores are earned loudly.** Chanting the singer's name, here "Gigi" or her Chinese name 梁詠琪 (Liáng Yǒngqí), is the standard way to call her back.
 - **Merchandise lines form outside**, and fans often buy before the show rather than queue in the cold afterwards.

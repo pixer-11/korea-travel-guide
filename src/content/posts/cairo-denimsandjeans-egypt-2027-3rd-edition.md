@@ -30,13 +30,13 @@ tags:
 quickAnswer: Denimsandjeans Egypt 2027 (3rd Edition) is a B2B denim trade show in Cairo. The dates are January 13–14, 2027, and the venue is the InterContinental Citystars Cairo in the Heliopolis district. It is aimed at trade visitors rather than the public, and the organiser, Denimsandjeans, publishes visitor registration and exhibitor details on its own website.
 faq:
   - q: When and where is Denimsandjeans Egypt 2027?
-    a: The dates are January 13–14, 2027, a Wednesday and Thursday. The venue is the InterContinental Citystars Cairo, part of the Citystars complex on the Heliopolis and Nasr City side of eastern Cairo.
+    a: The dates are January 13–14, 2027, a Wednesday and Thursday. Buyers can visit from 9:30am to 6pm both days, but visiting suppliers can enter only after 4pm on Thursday. The venue is the InterContinental Citystars Cairo, part of the Citystars complex on the Heliopolis and Nasr City side of eastern Cairo.
   - q: Can the general public attend?
-    a: It is a B2B trade show for the denim industry, aimed at exhibitors and trade visitors such as brands, buyers, sourcing agents and manufacturers. The organiser, Denimsandjeans, publishes visitor registration details on its website.
+    a: It is a B2B trade show for the denim industry, aimed at exhibitors and trade visitors such as brands, buyers, sourcing agents and manufacturers. The organiser, Denimsandjeans, publishes visitor registration details on its website. The form asks for a company email address.
   - q: How do I get from Cairo airport to the venue?
     a: Citystars is one of the closer major hotel areas to Cairo International Airport. Most visitors use Uber, Careem or a hotel car. Journey times depend heavily on Cairo traffic, so a short off-peak drive can stretch at rush hour.
   - q: How long do visitors usually spend at the show?
-    a: The programme covers two days. Many trade visitors spend a day to a day and a half on the floor, then use the rest of their trip for factory visits, which usually fall on Sunday because Egypt's weekend is Friday and Saturday.
+    a: The programme covers two days. Many buyers spend a day to a day and a half on the floor, then use the rest of their trip for factory visits, which usually fall on Sunday because Egypt's weekend is Friday and Saturday. Visiting suppliers can enter only after 4pm on January 14.
   - q: What is there to do near the venue?
     a: Citystars mall is part of the same complex. Nearby Heliopolis has the Baron Empain Palace and the cafés of the Korba quarter. The Pyramids of Giza and the Grand Egyptian Museum are across the city and usually need a full day.
 aiGenerated: true
@@ -44,6 +44,7 @@ draft: false
 eventOrganizer:
   name: Denimsandjeans
   url: https://egypt.denimsandjeans.com
+updatedDate: '2026-12-31'
 ---
 
 ## Two days of indigo in Heliopolis
@@ -71,7 +72,7 @@ A show in Cairo puts buyers within reach of the factories themselves. Many garme
 
 The venue for both days is the InterContinental Citystars Cairo. The hotel is part of the Citystars complex on the border of Heliopolis and Nasr City, the same development as Citystars mall, one of the largest shopping centres in Egypt.
 
-That layout shapes the day. Attendees can step from conference rooms into a mall with food courts, cafés, pharmacies and phone shops without leaving the complex. Delegates staying in the hotel itself have nothing to commute at all.
+That layout shapes the day. Attendees can step from conference rooms into a mall with food courts, cafés, pharmacies and phone shops without leaving the complex. Delegates staying in the hotel itself have no commute at all.
 
 Hotel event spaces in Cairo generally run security screening at the entrance, with bags passed through a scanner. Attendees usually allow a few minutes for this when moving between the street and the show.
 
@@ -97,7 +98,7 @@ English is the default language of the international denim trade, and the manage
 - **Shukran**: thank you
 - **Inshallah**: "God willing", heard constantly about future plans and deliveries
 
-Handshakes are the norm between men. With women, the usual practice is to let her offer her hand first. Business cards still change hands at Egyptian trade events, and visitors usually carry plenty, along with digital contact details for WhatsApp, which is how many follow-ups happen in Egypt.
+Handshakes are the norm between men. When greeting a woman, the usual practice is to let her offer her hand first. Business cards still change hands at Egyptian trade events, and visitors usually carry plenty, along with digital contact details for WhatsApp, which is how many follow-ups happen in Egypt.
 
 Because the show ends on a Thursday, deals that need a factory visit tend to roll into the following Sunday. Buyers who extend their trip usually schedule mill and plant visits for the start of the next working week.
 
@@ -113,6 +114,6 @@ Further afield, the Pyramids of Giza and the Grand Egyptian Museum lie on the op
 
 Access works differently from a public event. Denimsandjeans Egypt is a trade show, so attendees are exhibitors and trade visitors from the denim and apparel business: brands, buyers, sourcing agents, designers and manufacturers.
 
-The organiser, Denimsandjeans, publishes visitor registration, exhibitor information and the show schedule on its website. The exhibitor list, floor plan and any seminar programme for this edition are found there as well.
+The organiser, Denimsandjeans, publishes visitor registration, exhibitor information and the show schedule on its website. Visitor registration calls for a company email address. The exhibitor list, floor plan and any seminar programme for this edition are found there as well.
 
-Two days is the whole programme. Most visitors who come purely for the show plan a day and a half on the floor, with the remaining time for follow-up meetings at the hotel or across the city.
+Buyers can visit from 9:30am to 6pm on both days. Many buyers who come purely for the show plan a day and a half on the floor, with the remaining time for follow-up meetings at the hotel or across the city. Visiting suppliers can enter only after 4pm on Thursday January 14.

@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: new-delhi-humayun-s-tomb
-srcHash: 'a9c5f5a43f7f'
+srcHash: 'c0bd4f14e0f5'
 title: 'Tumba de Humayun: Guía de viaje de Nueva Delhi'
 description: 'La Tumba de Humayun es uno de los grandes monumentos mogoles de Delhi: la precursora en arenisca roja del Taj Mahal, situada en un jardín amurallado de estilo persa junto a Mathura Road, en Nizamuddin.'
-quickAnswer: 'La Tumba de Humayun es uno de los grandes monumentos mogoles de Delhi: la precursora en arenisca roja del Taj Mahal, situada en un jardín amurallado de estilo persa junto a Mathura Road, en Nizamuddin. Es muy popular, así que procura llegar a la hora de apertura en un día de semana para evitar los autobuses turísticos y el calor del mediodía. Reserva entre 1,5 y 2 horas, y combínala con la cercana Nizamuddin Dargah o con Sunder Nursery para completar una media jornada más completa.'
+quickAnswer: 'La Tumba de Humayun es uno de los grandes monumentos mogoles de Delhi: la precursora en arenisca roja del Taj Mahal, situada en un jardín amurallado de estilo persa junto a Mathura Road, en Nizamuddin. Es muy popular, así que procura llegar a la hora de apertura en un día de semana para evitar los autobuses turísticos y el calor del mediodía. Reserva entre 1,5 y 2 horas y combina la visita con la cercana Nizamuddin Dargah o con Sunder Nursery para aprovechar mejor la media jornada. Del 4 de diciembre de 2026 al 21 de marzo de 2027 necesitas un pase de la Bienal de la India para entrar.'
 faq:
   - q: ¿Cómo llego a la Tumba de Humayun en metro?
     a: Toma la Línea Violeta hasta la estación Jawaharlal Nehru Stadium; desde allí son entre 15 y 20 minutos a pie, o un breve trayecto en auto-rickshaw hasta la entrada en Mathura Road.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Qué otros lugares cercanos merece la pena visitar?
     a: Sunder Nursery está a poca distancia a pie, y la Nizamuddin Dargah, especialmente para el qawwali de los jueves por la tarde, queda a pocos minutos en auto-rickshaw.
   - q: ¿Necesito reservar entradas con antelación?
-    a: No es imprescindible, pero reservar en línea con antelación ahorra tiempo de cola en la taquilla, sobre todo teniendo en cuenta lo concurrido que suele estar el lugar.
+    a: No es imprescindible, pero reservar en línea con antelación te ahorra tiempo de espera en la taquilla, sobre todo teniendo en cuenta lo concurrido que suele estar el lugar. Del 4 de diciembre de 2026 al 21 de marzo de 2027 se suspende la venta de entradas ordinarias y necesitas un pase de la Bienal de la India, que se vende en línea y en las taquillas de las sedes.
 ---
 
 ## Por qué ir
@@ -44,7 +44,7 @@ La tarde, una o dos horas antes del cierre, es la otra buena franja horaria, cua
 
 ## Cómo visitarla como un local
 
-Este es uno de los monumentos más visitados de Delhi, no un secreto tranquilo, así que planifica en consecuencia y no esperes soledad. Compra tu entrada en línea con antelación cuando sea posible: ahorra tiempo en la taquilla y te permite ir directo al control de seguridad. Llega justo a la hora de apertura si puedes; a media mañana, los fines de semana y días festivos, el podio y la cámara principal se llenan de grupos turísticos y excursiones escolares, y la vista del estanque reflectante se llena de gente buscando la foto perfecta.
+Este es uno de los monumentos más visitados de Delhi, no un secreto tranquilo, así que planifica en consecuencia y no esperes soledad. Compra tu entrada en línea con antelación cuando sea posible. Así ahorras tiempo en la taquilla y puedes ir directo al control de seguridad. Del 4 de diciembre de 2026 al 21 de marzo de 2027 se suspende la venta de entradas ordinarias y solo puedes entrar con un pase de la Bienal de la India. Se vende en línea y en las taquillas de las sedes, y también da acceso al Purana Qila y a la Tumba de Safdarjung. Llega justo a la hora de apertura si puedes; a media mañana, los fines de semana y días festivos, el podio y la cámara principal se llenan de grupos turísticos y excursiones escolares, y la vista del estanque reflectante se llena de gente buscando la foto perfecta.
 
 Lleva una botella de agua y un sombrero: hay poca sombra una vez que pasas la línea de árboles del jardín. Se aprecia una vestimenta modesta, ya que es un complejo funerario contiguo a una dargah activa, aunque no hay un código de vestimenta formal exigido en la tumba misma. El pago en la taquilla suele aceptarse tanto en tarjeta o UPI como en efectivo.
 

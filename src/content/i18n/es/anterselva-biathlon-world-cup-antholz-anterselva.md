@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: anterselva-biathlon-world-cup-antholz-anterselva
-srcHash: 'dcc21e2f2644'
+srcHash: '7de7ec6b2b68'
 title: 'Copa del Mundo de Biatlón de Antholz-Anterselva: fechas, entradas y sede (Anterselva)'
 description: Las fechas de la Copa del Mundo de Biatlón de Antholz-Anterselva son del 14 al 17 de enero de 2027. La sede es el Anterselva Biathlon Arena, en lo alto del valle de Antholz, en el Tirol del Sur (Italia).
 quickAnswer: Las fechas de la Copa del Mundo de Biatlón de Antholz-Anterselva son del 14 al 17 de enero de 2027. Las pruebas se disputan en el Anterselva Biathlon Arena, situado en lo alto del valle de Antholz, en el Tirol del Sur (Italia). Este mismo estadio acogió las pruebas de biatlón de los Juegos Olímpicos de Invierno de 2026. En su web oficial, el organizador publica el calendario de carreras y los enlaces para comprar entradas.
 faq:
   - q: ¿Cuáles son las fechas de la Copa del Mundo de Biatlón de Antholz-Anterselva en 2027?
-    a: Las fechas son del jueves 14 al domingo 17 de enero de 2027, en el Anterselva Biathlon Arena. En la web oficial del organizador figuran el programa de cada jornada y los horarios de salida.
+    a: Las fechas son del jueves 14 al domingo 17 de enero de 2027, en el Anterselva Biathlon Arena. La prueba individual masculina es el jueves y la femenina, el viernes, ambas a las 14:15. El sábado, el relevo mixto por parejas es a las 11:45 y el relevo mixto, a las 14:30. El domingo son las salidas en masa masculina y femenina.
   - q: ¿Cómo se llega al Anterselva Biathlon Arena?
-    a: El estadio se encuentra cerca de la cabecera del valle de Antholz, que se abre desde el Val Pusteria (Pustertal), en el Tirol del Sur. Lo habitual entre los aficionados es tomar el tren de la línea del Val Pusteria hasta Olang/Valdaora o Bruneck/Brunico y subir después por el valle en lanzadera o por carretera. Los días de carrera, el aparcamiento junto al estadio es muy escaso. En invierno, el paso de Staller Sattel hacia Austria permanece cerrado.
+    a: El estadio se encuentra cerca de la cabecera del valle de Antholz, que se abre desde el Val Pusteria (Pustertal), en el Tirol del Sur. Lo habitual entre los aficionados es tomar el tren de la línea del Val Pusteria hasta Olang/Valdaora o Bruneck/Brunico y subir después por el valle en lanzadera o por carretera. El aparcamiento del organizador está en Antholz Mittertal (Anterselva di Mezzo), desde donde hay una lanzadera gratuita hasta el estadio. En invierno, el paso de Staller Sattel hacia Austria permanece cerrado.
   - q: ¿Qué ropa conviene llevar para ver biatlón en Anterselva?
     a: El estadio está a unos 1.600 metros de altitud y en enero las temperaturas suelen mantenerse bajo cero. Además, las laderas del valle tapan buena parte del sol. Para pasar horas de pie sobre la nieve, los habituales llevan botas aislantes, ropa por capas, guantes de abrigo y gafas de sol.
   - q: ¿Cuántos días merece la pena asistir?
-    a: Con una sola jornada ya se vive el ambiente, pero la mayoría de los aficionados que viajan hasta allí se quedan tres o cuatro noches y ven al menos dos días de competición. Así pueden comprobar cómo la persecución y la salida en masa dependen de los resultados de las pruebas anteriores.
+    a: Con una sola jornada ya se vive el ambiente, pero la mayoría de los aficionados que viajan hasta allí se quedan tres o cuatro noches y ven al menos dos días de competición. Así pueden ver tanto las pruebas individuales como los relevos y las salidas en masa del fin de semana.
   - q: ¿Qué más se puede hacer cerca de Anterselva?
     a: Justo por encima del estadio está el lago de Anterselva (Antholzer See), con un sendero que bordea la orilla. Entre los pueblos de Antholz discurren pistas de esquí de fondo, y sobre Bruneck/Brunico se alza la estación de Kronplatz. Bruneck/Brunico es, además, la principal localidad de la zona para cenar y alojarse.
 ---
@@ -34,13 +34,13 @@ El valle tiene una larga trayectoria en la élite. Acogió los Campeonatos del M
 
 ## Fechas, entradas y dónde se publica la información
 
-Las fechas de la Copa del Mundo de 2027 en Anterselva son del jueves 14 al domingo 17 de enero. En una semana de Copa del Mundo suelen combinarse pruebas de salida individual, persecuciones, salidas en masa y relevos. El programa exacto y los horarios de salida de esta edición figuran en la web oficial del organizador, junto con los enlaces para comprar entradas.
+Las fechas de la Copa del Mundo de 2027 en Anterselva son del jueves 14 al domingo 17 de enero. Según el programa, la prueba individual masculina es el jueves y la femenina, el viernes, ambas a las 14:15. El sábado, el relevo mixto por parejas es a las 11:45 y el relevo mixto, a las 14:30. El domingo son las salidas en masa masculina y femenina. Los enlaces para comprar entradas figuran en la web oficial del organizador.
 
-Las entradas suelen venderse por jornada. Los asientos de tribuna con vistas al campo de tiro y las zonas de pie a lo largo del recorrido tienen precios distintos. La web del organizador recoge las categorías y tarifas vigentes. Las jornadas de fin de semana, cuando se disputan los formatos de enfrentamiento directo, suelen ser las que más público reúnen.
+Para los asientos GOLD y SILVER solo hay abonos de cuatro días. Para la tribuna L hay abonos de cuatro y de dos días, mientras que para la tribuna M y las zonas a lo largo del recorrido también hay entradas de un día. La web del organizador recoge las categorías y tarifas vigentes. Las jornadas de fin de semana, cuando se disputan los formatos de enfrentamiento directo, suelen ser las que más público reúnen.
 
 ## Cómo subir por el valle
 
-Muy pocos aficionados llegan en coche hasta el mismo estadio. Los días de carrera, el aparcamiento cercano es muy limitado, y lo habitual es dejar el vehículo más abajo, en el propio valle o en el Val Pusteria, y subir en lanzadera. El ferrocarril del Val Pusteria, que une Fortezza/Franzensfeste con San Candido/Innichen, para en Olang/Valdaora y en Bruneck/Brunico, dos puntos de partida muy frecuentes.
+Muy pocos aficionados llegan en coche hasta el mismo estadio. El aparcamiento del organizador está en Antholz Mittertal (Anterselva di Mezzo), desde donde sale una lanzadera gratuita hasta el estadio. Desde la estación de Olang/Valdaora, que también dispone de aparcamiento, se puede subir en otra lanzadera gratuita, con transbordo en Mittertal. El ferrocarril del Val Pusteria, que une Fortezza/Franzensfeste con San Candido/Innichen, para en Olang/Valdaora y en Bruneck/Brunico, dos puntos de partida muy frecuentes.
 
 Los visitantes suelen alojarse en estas zonas:
 
@@ -84,6 +84,6 @@ Más abajo, entre los pueblos de Antholz, discurren las clásicas pistas de esqu
 
 ## Cuánto tiempo dedicarle
 
-La mayoría de quienes viajan para ver la Copa del Mundo se quedan tres o cuatro noches y asisten al menos a dos jornadas de competición. Un solo día basta para empaparse del ambiente. Con dos o más se aprecia cómo la persecución y la salida en masa se construyen sobre los resultados anteriores, y es entonces cuando los recién llegados terminan de entender este deporte.
+La mayoría de quienes viajan para ver la Copa del Mundo se quedan tres o cuatro noches y asisten al menos a dos jornadas de competición. Un solo día basta para empaparse del ambiente. Con dos o más se pueden comparar las pruebas individuales con los relevos y las salidas en masa, y es entonces cuando los recién llegados terminan de entender este deporte.
 
 Las fechas de la edición de 2027 son del 14 al 17 de enero, en el Anterselva Biathlon Arena. La web oficial del organizador recoge el calendario completo de carreras, las categorías de entradas y la información sobre las lanzaderas.

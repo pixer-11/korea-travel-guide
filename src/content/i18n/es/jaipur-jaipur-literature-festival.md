@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: jaipur-jaipur-literature-festival
-srcHash: 'f6fd886cd22a'
+srcHash: '92e00e3ecb51'
 title: 'Festival de Literatura de Jaipur: fechas, entradas y sede (Jaipur)'
 description: Las entradas del Festival de Literatura de Jaipur 2027 corresponden a la 20.ª edición, cuyas fechas son del 14 al 18 de enero de 2027, en el Hotel Clarks Amer de JLN Marg, al sur de Jaipur.
-quickAnswer: Las entradas del Festival de Literatura de Jaipur (Jaipur Literature Festival) para 2027 corresponden a su 20.ª edición. Las fechas son del 14 al 18 de enero de 2027, y la sede es el Hotel Clarks Amer, en JLN Marg, al sur de Jaipur. El acceso general es gratuito previa inscripción en línea. La organizadora, Teamwork Arts, publica en jaipurliteraturefestival.org el programa, la lista de ponentes y los enlaces de inscripción.
+quickAnswer: Las entradas del Festival de Literatura de Jaipur (Jaipur Literature Festival) para 2027 corresponden a su 20.ª edición. Las fechas son del 14 al 18 de enero de 2027, y la sede es el Hotel Clarks Amer, en JLN Marg, al sur de Jaipur. Para el acceso general se necesita una entrada para un día concreto o para los cinco días. La organizadora, Teamwork Arts, publica en jaipurliteraturefestival.org el programa, la lista de ponentes y los enlaces de inscripción.
 faq:
   - q: ¿Cuáles son las fechas y la sede del Festival de Literatura de Jaipur 2027?
     a: Las fechas son del 14 al 18 de enero de 2027, y la sede es el Hotel Clarks Amer, en JLN Marg, al sur de Jaipur. Se trata de la 20.ª edición del festival.
   - q: ¿Hace falta entrada para asistir?
-    a: El acceso general es gratuito, pero requiere inscribirse en línea en jaipurliteraturefestival.org. Para recoger el pase de delegado se presentan la confirmación y un documento de identidad con fotografía. En ese mismo sitio figuran los paquetes de pago que ofrecen acceso adicional, si los hay.
+    a: 'Sí. Para el acceso general hay que inscribirse en jaipurliteraturefestival.org para un día concreto o para los cinco días. Para entrar se necesita un documento de identidad válido con fotografía y uno de los siguientes justificantes: una entrada, un pase, la confirmación de inscripción impresa o el código de inscripción. Cada visitante debe inscribirse por separado y la inscripción es, por lo general, intransferible.'
   - q: ¿Cómo se llega al Hotel Clarks Amer?
     a: El metro de Jaipur no llega a JLN Marg, de modo que la mayoría de los asistentes recurre a Uber, a Ola o a un autorrickshaw. El hotel queda a poca distancia en coche del Aeropuerto Internacional de Jaipur. Desde la ciudad vieja, en cambio, el trayecto se alarga por el tráfico.
   - q: ¿Qué días hay más afluencia?
@@ -22,7 +22,7 @@ faq:
 
 Imagine el jardín de un hotel repleto de gente con la acreditación colgada al cuello y un libro de bolsillo en la mano. Por todo el recinto de un gran hotel funcionan varios escenarios a la vez. Los micrófonos llevan al aire libre debates sobre castas, clima, poesía y geopolítica. Cuando termina cada sesión, unos cuantos cientos de personas se levantan al unísono y se encaminan sin prisa hacia el escenario siguiente.
 
-Así es el Festival de Literatura de Jaipur, que se presenta como el mayor festival literario gratuito del mundo. Lo fundaron el escritor William Dalrymple y la novelista Namita Gokhale, y lo produce Teamwork Arts. Desde hace años, su programa sienta a ganadores del Nobel y del Booker junto a novelistas primerizos, científicos, políticos y músicos. Con una sola entrada se accede a todo, y ninguna sesión es de pago.
+Así es el Festival de Literatura de Jaipur. Lo fundaron el escritor William Dalrymple y la novelista Namita Gokhale, y lo produce Teamwork Arts. Desde hace años, su programa sienta a ganadores del Nobel y del Booker junto a novelistas primerizos, científicos, políticos y músicos. La entrada general de un día es válida para la jornada del festival elegida. La Heritage Evening, el Writers’ Ball y el Jaipur Music Stage tienen condiciones de acceso propias.
 
 ## Las fechas de 2027 y la 20.ª edición
 
@@ -32,13 +32,13 @@ Teamwork Arts publica en jaipurliteraturefestival.org el calendario completo, la
 
 Muchos de quienes repiten recuerdan el Diggi Palace, la antigua haveli que acogió el festival durante la mayor parte de su historia. Su sede actual es el Clarks Amer, un gran hotel moderno cuyos jardines y salones tienen cabida para el público del festival.
 
-## Inscribirse en lugar de comprar
+## Entradas e inscripción
 
-El acceso general es gratuito. Basta con inscribirse en línea, recibir la confirmación y mostrarla en la entrada para recoger el pase de delegado. El formulario de inscripción está en jaipurliteraturefestival.org, donde también aparecen los paquetes de pago que incluyen acceso adicional u hospitalidad, si los hay. Fuera de ese sitio no existe ninguna otra información sobre precios.
+Para el acceso general se necesita una entrada para un día concreto o para los cinco días. Cada visitante debe inscribirse por separado y la inscripción es, por lo general, intransferible. Los enlaces de inscripción están en jaipurliteraturefestival.org, donde también figuran los paquetes que incluyen acceso adicional o servicios de hospitalidad.
 
 Esto es lo que los visitantes suelen llevar consigo cada día:
 
-- La confirmación de inscripción en el móvil y un documento de identidad con fotografía
+- Un documento de identidad válido con fotografía y uno de los siguientes justificantes: una entrada, un pase, la confirmación de inscripción impresa o el código de inscripción
 - Una chaqueta ligera, porque en enero las mañanas y las noches de Jaipur son frías
 - Gafas de sol y sombrero para las sesiones al aire libre de mediodía, cuando el sol aprieta
 - Una bolsa de tela, ya que casi nadie se marcha sin comprar libros en la librería del festival

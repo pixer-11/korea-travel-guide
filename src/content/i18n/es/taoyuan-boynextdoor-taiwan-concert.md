@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: taoyuan-boynextdoor-taiwan-concert
-srcHash: '6ace369a9d5a'
+srcHash: '308a400c9310'
 title: 'Concierto de BOYNEXTDOOR en Taiwán: fechas, entradas y recinto (Taoyuan)'
 description: Las fechas del concierto de BOYNEXTDOOR en Taiwán son del 8 al 10 de enero de 2027, en el Linkou Arena. Se trata del Gimnasio Polivalente de la Universidad Nacional del Deporte de Taiwán (NTSU Arena), en el distrito de Guishan (Taoyuan).
 quickAnswer: Las fechas del concierto de BOYNEXTDOOR en Taiwán son del 8 al 10 de enero de 2027, y el escenario es el Linkou Arena. Este recinto es el Gimnasio Polivalente de la Universidad Nacional del Deporte de Taiwán (NTSU Arena) y está en el distrito de Guishan (Taoyuan). La parada más cercana es la estación A7 National Taiwan Sport University, en la línea del metro del Aeropuerto de Taoyuan, donde paran los trenes de cercanías de color azul. La venta de entradas, los planos de asientos y los precios corren a cargo del promotor de la gira y de su plataforma de venta.
 faq:
   - q: ¿Cuándo y dónde es el concierto de BOYNEXTDOOR en Taiwán?
-    a: Los conciertos son el 8, el 9 y el 10 de enero de 2027 en el Linkou Arena, que es el Gimnasio Polivalente de la Universidad Nacional del Deporte de Taiwán (NTSU Arena). El recinto está en el distrito de Guishan (Taoyuan).
+    a: Los conciertos son el 8, el 9 y el 10 de enero de 2027 en el Linkou Arena, que es el Gimnasio Polivalente de la Universidad Nacional del Deporte de Taiwán (NTSU Arena). El recinto está en el distrito de Guishan (Taoyuan). La hora de inicio es a las 19:00 el viernes, a las 18:00 el sábado y a las 17:00 el domingo.
   - q: ¿Cuál es la estación de metro más cercana al NTSU Arena?
     a: La más cercana es la estación A7 National Taiwan Sport University, en la línea del metro del Aeropuerto de Taoyuan, donde paran los trenes de cercanías azules. Quien viaje en el exprés debe hacer transbordo en A8 Chang Gung Memorial Hospital.
   - q: ¿Cuánto se tarda desde la estación central de Taipéi?

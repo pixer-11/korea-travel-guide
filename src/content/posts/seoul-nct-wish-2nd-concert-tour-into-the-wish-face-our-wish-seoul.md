@@ -38,18 +38,18 @@ tags:
 quickAnswer: 'NCT WISH 2nd Concert Tour: Into the WISH – Face Our WISH (Seoul) has three nights at Gocheok Sky Dome in Seoul: January 14, 15 and 16, 2027. The January 14 show is an added date, created after presale demand cleared the original two nights. Organiser SM Entertainment carries the schedule and ticket notices on its official channels, and the dome is a short walk from Guil Station on Seoul Subway Line 1.'
 faq:
   - q: What are the dates of the NCT WISH Seoul concerts?
-    a: The Seoul dates are January 14, 15 and 16, 2027. January 14 is an added show, created after presale demand cleared the original January 15 and 16 nights.
+    a: The Seoul dates are January 14, 15 and 16, 2027. The shows start at 7pm on Thursday, 6pm on Friday and 5pm on Saturday. January 14 is an added show, created after presale demand cleared the original January 15 and 16 nights.
   - q: Where is the venue?
     a: All three nights are at Gocheok Sky Dome in Guro-gu, southwest Seoul. It is a covered baseball stadium and the home ground of the Kiwoom Heroes.
   - q: What is the nearest subway station to Gocheok Sky Dome?
     a: Guil Station on Seoul Subway Line 1. From Exit 2 the dome is about a three-minute walk straight ahead. Coming from Line 2, change at Sindorim.
   - q: Who organises the tour and where do ticket notices appear?
-    a: SM Entertainment, NCT WISH's agency, is the organiser and carries the schedule and ticket notices on its official channels.
+    a: SM Entertainment, NCT WISH's agency, is the organiser and carries the notices on its official channels. Melon Ticket is the ticket seller. The concerts are for ages 7 and over, meaning born in 2020 or earlier.
   - q: Do I need ID to collect concert tickets in Korea?
     a: Usually, yes. Korean concert tickets are normally tied to the buyer's name, and staff often ask for photo ID that matches the booking. International fans typically bring their passport.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 eventOffers:
   url: https://tkglobal.melon.com/
 ---
@@ -58,7 +58,7 @@ eventOffers:
 
 The Seoul dates are January 14, 15 and 16, 2027. All three are at Gocheok Sky Dome, the covered baseball stadium in Guro-gu, southwest Seoul. Organiser SM Entertainment carries the schedule and ticket notices on its official channels.
 
-The original plan was two nights, January 15 and 16. Presale demand cleared both of them, so January 14 was added in front. That makes this a three-night stand in one of the largest indoor concert venues in the city. A dome booking like this is a step up in scale for a group that is still young.
+The original plan was two nights, January 15 and 16. Presale demand cleared both of them, so January 14 was added in front. The start times are 7pm on Thursday, 6pm on Friday and 5pm on Saturday. That makes this a three-night stand in one of the largest indoor concert venues in the city. A dome booking like this is a step up in scale for a group that is still young.
 
 NCT WISH is the SM Entertainment unit of NCT built around Korean and Japanese members. *Into the WISH : Face Our WISH* is the group's second concert tour. SM does not publish setlists ahead of time, and fans generally piece them together from the opening night.
 

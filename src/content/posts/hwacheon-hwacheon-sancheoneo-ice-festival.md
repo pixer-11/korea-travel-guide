@@ -42,6 +42,7 @@ eventOrganizer:
   url: https://www.ihc.go.kr/www/selectBbsNttView.do?bbsNo=11&key=2338&nttNo=187602
 eventOffers:
   url: https://www.narafestival.com/01_icenara/?wr_id=15
+updatedDate: '2026-12-31'
 ---
 
 ## A town that fishes through the floor
@@ -72,7 +73,7 @@ The other route goes through Chuncheon. The ITX-Cheongchun train runs from Yongs
 
 ## Lures, hand warmers and the voucher trick
 
-The festival's official site carries the ticket options and fishing-zone details, and on-site booths sell entry at the grounds. Part of a fishing ticket usually comes back as a Hwacheon local gift voucher. Regulars spend it at the market stalls and restaurants in town rather than leaving with it unused. Current prices are posted on the official site and at the ticket booths.
+The festival's official site carries the ticket options and fishing-zone details, and on-site booths sell entry at the grounds. For advance fishing bookings, the person who booked must collect the ticket at the reservation desk on the booked day after a booking and identity check. Part of a fishing ticket usually comes back as a Hwacheon local gift voucher. Regulars spend it at the market stalls and restaurants in town rather than leaving with it unused. Current prices are posted on the official site and at the ticket booths.
 
 Korean families come equipped:
 

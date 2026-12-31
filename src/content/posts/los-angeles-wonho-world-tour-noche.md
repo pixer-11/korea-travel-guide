@@ -31,12 +31,12 @@ gallery: []
 tags:
   - los angeles
   - event
-quickAnswer: WONHO World Tour 'NOCHE' in Los Angeles has one date, January 13, 2027, at The Novo, a mid-sized concert hall in the L.A. LIVE complex in downtown LA. The tour organiser, Starship Entertainment, publishes ticket links through its official channels. Most fans travel by Metro to Pico station or park in the L.A. LIVE garages.
+quickAnswer: WONHO World Tour 'NOCHE' in Los Angeles has one date, January 13, 2027, at The Novo, a mid-sized concert hall in the L.A. LIVE complex in downtown LA. Tickets for the Los Angeles show are sold through The Novo's AXS page. Most fans travel by Metro to Pico station or park in the L.A. LIVE garages.
 faq:
   - q: When and where is WONHO's 'NOCHE' show in Los Angeles?
-    a: The Los Angeles date is January 13, 2027, a Wednesday. The venue is The Novo, inside the L.A. LIVE complex on West Olympic Boulevard in downtown Los Angeles.
+    a: The Los Angeles date is January 13, 2027, a Wednesday. Doors open at 7pm and the show starts at 8pm. The venue is The Novo, inside the L.A. LIVE complex on West Olympic Boulevard in downtown Los Angeles.
   - q: Where are tickets sold?
-    a: The tour organiser, Starship Entertainment, carries the tour schedule and ticket links through its official channels. Price tiers and whether a section is standing or seated appear on the ticketing listing itself.
+    a: Tickets for the January 13 concert are sold through The Novo's AXS page. Price tiers and whether a section is standing or seated appear on the AXS listing itself.
   - q: How do I get to The Novo without a car?
     a: Pico station, on Metro's light-rail line, is a short walk east of L.A. LIVE. 7th St/Metro Center is a few blocks north and connects to more lines. Many fans also stay in the hotels on the L.A. LIVE block and walk.
   - q: Is there parking at The Novo?
@@ -47,6 +47,7 @@ aiGenerated: true
 draft: false
 eventOffers:
   url: https://www.axs.com/events/1688807/wonho-2027-world-tour-noche-tickets
+updatedDate: '2026-12-31'
 ---
 
 ## A Wednesday night on Olympic Boulevard
@@ -57,14 +58,14 @@ January 13, 2027 falls on a Wednesday. That puts Wonho's 'NOCHE' show among offi
 
 ## Dates, tickets and who's behind the tour
 
-The facts are short. The Los Angeles date is January 13, 2027, and the venue is The Novo. The show is part of Wonho's 2027 World Tour 'NOCHE', a multi-city North American run that opens in January 2027.
+The facts are short. The Los Angeles date is January 13, 2027, and the venue is The Novo. Doors open at 7pm and the show starts at 8pm. The show is part of Wonho's 2027 World Tour 'NOCHE', a multi-city North American run that opens in January 2027.
 
 - **Performer:** Wonho, the Korean solo artist
 - **Organiser:** Starship Entertainment
 - **Venue:** The Novo, L.A. LIVE, downtown Los Angeles
-- **Where tickets live:** Starship Entertainment's official channels carry the tour schedule and ticket links
+- **Where tickets live:** The Novo's AXS page carries the January 13 concert
 
-The ticketing page is the place for price tiers and section types. Fans who buy from resale sites outside the official links take a risk that is common at K-pop shows.
+ Fans who buy from resale sites outside the official links take a risk that is common at K-pop shows.
 
 ## Who you're there to see
 
@@ -76,9 +77,9 @@ His fandom, Wenee, is famously loyal. A North American run gives overseas fans a
 
 The Novo is a theatre-sized venue, not an arena. That's the appeal. Even the back of the room feels close to the stage compared with the arena next door, and the sound is built for amplified concerts rather than sport.
 
-The layout changes from show to show. The ticket listing shows whether a section is general-admission standing or assigned. For standing tickets, the floor fills from the front, and fans who want the barrier usually queue outside L.A. LIVE well before doors.
+The layout changes from show to show. The ticket shows whether a place is general-admission standing or an assigned seat. For standing tickets, fans who want the barrier usually queue outside L.A. LIVE well before doors. If general-admission floor tickets are sold without separate pit tickets, The Novo issues a limited number of pit wristbands on a first come, first served basis.
 
-Inside you'll find bars and a coat area. The usual concert security applies, with bag screening at the entrance. Small bags speed you through. The venue's own website sets out its bag policy and the items it doesn't allow.
+Inside you'll find bars and a coat area. The usual concert security applies, with bag screening at the entrance. Bags, including backpacks and luggage, must be no larger than 14 by 14 inches (about 35 by 35 cm). The venue's own website sets out its bag policy and the items it doesn't allow. Once your ticket is scanned, you cannot leave and come back in.
 
 ## Getting to L.A. LIVE
 
@@ -95,9 +96,9 @@ K-pop concerts run on rituals, and showing up without knowing them is the main w
 
 **The merch line comes first.** At K-pop tour stops, fans commonly start queuing for official merchandise hours before doors. Popular items can sell out on the night. Cards are widely accepted at US venues, but card readers slow down when the line is long.
 
-**Fan chants are real.** Wenee shout set chants during particular songs, usually the member's name or key lyrics on the beat. Fandom accounts share chant guides before tours. Learning one or two makes the night feel very different.
+**Fan chants are real.** Wenee shout set chants during particular songs, usually Wonho's name or key lyrics on the beat. Fandom accounts share chant guides before tours. Learning one or two makes the night feel very different.
 
-**Banners and slogans.** Fans often hand out free printed slogans or banners in the queue, sometimes with a planned moment for everyone to hold them up. Taking one costs nothing and puts you inside the event.
+**Banners and slogans.** Fans often hand out free printed slogans or banners in the queue, sometimes with a planned moment for everyone to hold them up. Signs, flags, banners and posters must be no larger than 11 by 17 inches (about 28 by 43 cm) and cannot be attached to poles or sticks.
 
 **Freebies trade hands.** Small fan-made gifts such as stickers, photocards and keychains get swapped in line. Bringing a few of your own is optional but common, and generous.
 
@@ -115,4 +116,4 @@ For a calmer meal before the show, Grand Central Market on Broadway has a long r
 
 Wonho's North American run covers several cities, so some fans plan a West Coast trip around it. A downtown hotel makes the evening simple, and LAX connects to the city by shuttle, rideshare or a Metro transfer.
 
-With a spare day, Crypto.com Arena's neighbour, the GRAMMY Museum, sits right at L.A. LIVE, with exhibits on recorded music. It's an easy daytime visit before a night of K-pop.
+If you have a spare day, visit the GRAMMY Museum next to Crypto.com Arena at L.A. LIVE for its exhibits on recorded music. It's an easy daytime visit before a night of K-pop.

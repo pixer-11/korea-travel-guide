@@ -28,18 +28,18 @@ tags:
 quickAnswer: 'The M25/W35 Antalya Tennis Series (ITF Antalya) dates are January 11-17, 2027, in Antalya, Turkey: one week of professional men''s and women''s tennis on clay. Entry at this level of the ITF World Tennis Tour is usually free. The ITF''s tournament pages on itftennis.com carry the venue, draws, order of play and results.'
 faq:
   - q: What are the dates of the M25/W35 Antalya Tennis Series in January 2027?
-    a: The dates are January 11-17, 2027, Monday to Sunday. Qualifying matches come at the start of the week and the main-draw rounds follow.
+    a: The dates are January 11-17, 2027, Monday to Sunday. Singles qualifying starts a day earlier, on Sunday, January 10, and the singles main draws start on Tuesday, January 12.
   - q: Do I need tickets for ITF Antalya?
     a: At the M25 and W35 level of the ITF World Tennis Tour, spectator entry is usually free and there is no ticketing system. The ITF's tournament page on itftennis.com is where the event's details are posted.
   - q: Where is the venue and how do people get there?
-    a: Antalya Series events are usually played at resort tennis centres outside the city centre. The week's venue appears on the tournament's itftennis.com page. Most spectators go by taxi or hire car, since buses along the resort strip are slow.
+    a: The venue is the Club Megasaray Hotel in Kadriye, Belek, on the coast east of Antalya. Most spectators go by taxi or hire car, since buses along the resort strip are slow.
   - q: Who plays at an M25/W35 event?
     a: 'You''ll see professionals chasing ATP and WTA ranking points: rising juniors, players working their way up from lower tiers and experienced pros coming back from injury. The entry lists and draws are on itftennis.com.'
   - q: What else is there to do in Antalya in January?
     a: The old town, Kaleiçi, has Hadrian's Gate and the old harbour, and Konyaaltı beach is good for a winter walk. The Düden Waterfalls and the ruins of Perge are both easy half-day trips.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## A winter week of clay-court tennis
@@ -55,17 +55,17 @@ Watching here is nothing like a Grand Slam. You sit a few metres from the baseli
 The letters and numbers tell you how the week is built:
 
 - **M25**: the men's event, in the ITF World Tennis Tour's M25 prize-money tier
-- **W35**: the women's event, one tier above the W15 and W25 events
+- **W35**: the women's event, one tier above W15
 - **Points**: wins earn ATP and WTA ranking points, so the matches count
-- **Format**: singles and doubles, with qualifying matches at the start of the week
+- **Format**: singles and doubles, with singles qualifying from January 10 and the singles main draws from January 12
 
 The organiser is the International Tennis Federation (ITF). Its tournament pages on itftennis.com carry the entry lists, draws, daily order of play and results for each Antalya week.
 
 ## Where the courts are
 
-The Antalya Series is usually played at resort tennis centres outside the city centre, not in a stadium. These complexes often have a dozen or more clay courts laid out in rows behind low fences. Seating is mostly a few benches or small stands beside the show courts.
+This edition's venue is the Club Megasaray Hotel in Kadriye, Belek, a resort outside the city centre rather than a stadium. Resort tennis complexes like this often have a dozen or more clay courts laid out in rows behind low fences. Seating is mostly a few benches or small stands beside the show courts.
 
-The specific venue for each week appears on the tournament's itftennis.com page. Many resorts that host tennis are along the coast east of the city, towards Belek, on the same road as Antalya Airport (AYT). Visitors usually go by taxi or hire car. Public buses do serve the resort strip, but they are slower and tricky for a day of tennis.
+Belek is on the coast east of the city, past Antalya Airport (AYT). Visitors usually go by taxi or hire car. Public buses do serve the resort strip, but they are slower and tricky for a day of tennis.
 
 ## Courtside manners at an ITF week
 

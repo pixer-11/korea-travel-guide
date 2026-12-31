@@ -32,7 +32,7 @@ faq:
   - q: Where is the Adelaide International held?
     a: At Memorial Drive Tennis Centre, known as The Drive, on War Memorial Drive in North Adelaide. It sits beside Adelaide Oval on the north bank of the River Torrens.
   - q: How do I get to Memorial Drive Tennis Centre?
-    a: Most fans take the train to Adelaide Railway Station on North Terrace, then cross the Riverbank footbridge toward Adelaide Oval. From there it is about a 15-minute walk along the river.
+    a: Most fans take the train to Adelaide Railway Station on North Terrace, then cross the Riverbank footbridge toward Adelaide Oval. The whole walk from the station takes about 15 minutes.
   - q: Where are tickets and the order of play published?
     a: Tickets are sold through tennis.com.au. The ATP posts the men's draw, order of play and results on atptour.com.
   - q: Is it men's or women's tennis?
@@ -42,6 +42,7 @@ draft: false
 eventVerifiedOn: '2026-12-27'
 eventOffers:
   url: https://www.tennis.com.au/adelaide-international
+updatedDate: '2026-12-31'
 ---
 
 ## Six days on the riverbank
@@ -62,13 +63,13 @@ Elder Park, the Adelaide Festival Centre and the Torrens riverside paths sit bet
 
 ## Tickets and the draw
 
-Tickets are sold through Tennis Australia's site, tennis.com.au, which lists session options for each day. The ATP Tour posts the men's draw, order of play and results on atptour.com, and the WTA does the same for the women's event.
+Tickets are sold through Tennis Australia's site, tennis.com.au, which lists session options for each day. Children aged 11 or younger must be accompanied and supervised throughout the event by a parent or guardian aged 18 or over. The ATP Tour posts the men's draw, order of play and results on atptour.com, and the WTA does the same for the women's event.
 
 The order of play is set the evening before each day's matches. Players are never guaranteed to show up, because withdrawals are common in the week before a Grand Slam.
 
 ## Courtside in an Adelaide January
 
-January in Adelaide is high summer, and day sessions on the hard courts can be fiercely hot. Regulars treat sun protection as part of the ticket.
+January in Adelaide is high summer, and day sessions on the hard courts can be fiercely hot. Regulars treat sun protection as part of the ticket. The venue won't store large bags or suitcases.
 
 - **Shade and sun:** broad-brimmed hats, sunscreen and refillable water bottles are standard kit among day-session crowds.
 - **Seating etiquette:** spectators stay in their seats during points. People move only at changeovers, which come after odd-numbered games and at set breaks, and ushers hold latecomers at the aisle until then.

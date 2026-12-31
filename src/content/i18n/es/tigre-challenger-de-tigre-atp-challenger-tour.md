@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: tigre-challenger-de-tigre-atp-challenger-tour
-srcHash: '01fd23fb2abe'
+srcHash: 'e4b112501152'
 title: 'Challenger de Tigre (ATP Challenger Tour): fechas, entradas y sede (Tigre)'
-description: Las fechas del Challenger de Tigre (ATP Challenger Tour) son del 11 al 16 de enero de 2027, y su sede es el Club Náutico Hacoaj, en Tigre (Argentina).
-quickAnswer: Las fechas del Challenger de Tigre (ATP Challenger Tour) son del 11 al 16 de enero de 2027, y su sede es el Club Náutico Hacoaj, en Tigre (Argentina). Se trata de un torneo profesional de seis días en esta ciudad ribereña, situada a las puertas del delta del Paraná. Los cuadros, el orden de juego y los resultados en directo de los Challenger aparecen en atptour.com. La mayoría del público llega desde Buenos Aires en el tren de la línea Mitre hasta Tigre.
+description: Las fechas del Challenger de Tigre (ATP Challenger Tour) son del 10 al 16 de enero de 2027, y su sede es el Club Náutico Hacoaj, en Tigre (Argentina).
+quickAnswer: Las fechas del Challenger de Tigre (ATP Challenger Tour) son del 10 al 16 de enero de 2027, y su sede es el Club Náutico Hacoaj, en Tigre (Argentina). Se trata de un torneo profesional de siete días en esta ciudad ribereña, situada a las puertas del delta del Paraná. Los cuadros, el orden de juego y los resultados en directo de los Challenger aparecen en atptour.com. Las entradas son exclusivas para socios de la Asociación Argentina de Tenis (AAT) y el ramal Tigre de la línea Mitre permanece cerrado durante todo el torneo.
 faq:
   - q: ¿Cuándo y dónde es el Challenger de Tigre en 2027?
-    a: Las fechas son del 11 al 16 de enero de 2027, y la sede es el Club Náutico Hacoaj, en Tigre, en el delta del Paraná, muy cerca de Buenos Aires.
+    a: Las fechas son del 10 al 16 de enero de 2027, y la sede es el Club Náutico Hacoaj, en Tigre, en el delta del Paraná, muy cerca de Buenos Aires.
   - q: ¿Cómo se llega a Tigre desde Buenos Aires?
-    a: El tren de la línea Mitre va desde la estación de Retiro hasta Tigre, su última parada, junto al río y al centro de la ciudad. Desde allí, taxis y vehículos de aplicaciones llevan hasta el club. También se puede ir en coche por la Panamericana, aunque los fines de semana de verano el tráfico hacia el delta puede ser lento.
+    a: El periodo de cierre del ramal Tigre de la línea Mitre es del 4 de enero al 9 de febrero de 2027, ambos inclusive. Se puede ir en coche por la Panamericana, aunque los fines de semana de verano el tráfico hacia el delta puede ser lento.
   - q: ¿Dónde se consultan el cuadro y los horarios de los partidos?
     a: La ATP publica en atptour.com los cuadros de los Challenger, el orden de juego de cada día y los resultados en directo. Por lo general, solo el primer partido de cada pista tiene una hora de inicio fija, y los demás se juegan a continuación.
   - q: ¿Qué tiempo hace durante el torneo?
@@ -22,7 +22,7 @@ En Tigre termina Buenos Aires y empieza el delta del Paraná. Por la ciudad corr
 
 ## La semana de un vistazo
 
-Las fechas son del 11 al 16 de enero de 2027. Todo el programa se disputa en el Club Náutico Hacoaj de Tigre. Son seis días con el formato habitual de los Challenger:
+Las fechas del torneo completo son del 10 al 16 de enero de 2027 y las del cuadro principal, del 11 al 16 de enero. Todo el programa se disputa en el Club Náutico Hacoaj de Tigre. Son siete días con el formato habitual de los Challenger:
 
 - **Fase previa** en las primeras jornadas, en la que los jugadores que superan las rondas se reparten las plazas del cuadro principal que siguen libres
 - **Cuadro principal de individuales y dobles** durante la mitad de la semana
@@ -38,15 +38,15 @@ La mayoría de los jugadores ocupa un puesto entre el top 100 y el top 300. Hay 
 
 ## Hacoaj y el río
 
-Hacoaj es un club deportivo y de remo de larga trayectoria, situado junto a las vías fluviales de Tigre. Fuera de la semana del torneo funciona como club privado para socios, centrado tanto en los deportes náuticos como en el tenis. Durante el torneo, el público cruza sus puertas en calidad de invitado del evento.
+Hacoaj es un club deportivo y de remo de larga trayectoria, situado junto a las vías fluviales de Tigre. Fuera de la semana del torneo funciona como club privado para socios, centrado tanto en los deportes náuticos como en el tenis. Las entradas para el torneo son exclusivas para socios de la Asociación Argentina de Tenis (AAT).
 
 La cercanía del río marca la jornada. Enero es pleno verano: las máximas rondan normalmente los 30 °C y desde el delta llega una humedad intensa. Los asiduos llevan sombrero y protector solar, rellenan sus botellas de agua entre partido y partido y buscan la sombra que ofrezcan las gradas. Las sesiones nocturnas suelen resultar más llevaderas que las horas centrales de la tarde.
 
 ## Cómo llegar a Tigre
 
-La mayoría de los visitantes viaja en tren. La línea Mitre une la estación de Retiro, en el centro de Buenos Aires, con Tigre, su terminal, y es la forma más sencilla de llegar. El trayecto acaba justo al lado del río y del centro de la ciudad. Entre la estación y el club hay taxis y vehículos de aplicaciones.
+El periodo de cierre del ramal Tigre de la línea Mitre es del 4 de enero al 9 de febrero de 2027, ambos inclusive. Esto descarta el tren desde Retiro durante todo el torneo. Entre el centro de Tigre y el club hay taxis y vehículos de aplicaciones.
 
-También es posible ir en coche desde la capital por la Panamericana. Los fines de semana de verano, cuando los porteños se escapan a las islas, el tráfico hacia el delta se vuelve denso. Para el trayecto desde la estación, a pie o en vehículo, basta con introducir la dirección del club en cualquier aplicación de mapas.
+Quienes viajan en coche pueden tomar la Panamericana desde la capital. Los fines de semana de verano, cuando los porteños se escapan a las islas, el tráfico hacia el delta se vuelve denso. Para ir en vehículo hasta el club, basta con introducir su dirección en cualquier aplicación de mapas.
 
 ## Normas en la grada, al estilo argentino
 

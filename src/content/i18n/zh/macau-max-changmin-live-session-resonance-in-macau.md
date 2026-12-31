@@ -1,17 +1,17 @@
 ---
 lang: zh
 slug: macau-max-changmin-live-session-resonance-in-macau
-srcHash: 'a76df2e57078'
+srcHash: '05187705438a'
 title: '沈昌珉（Max Changmin）Live Session: Resonance澳门站：日期、门票与场馆（澳门）'
 description: '沈昌珉（Max Changmin）Live Session: Resonance澳门站的演出日期为2027年1月9日，地点是路氹金光大道上澳门伦敦人（The Londoner Macao）内的伦敦人剧院（The Londoner Theatre）。'
 quickAnswer: '沈昌珉（Max Changmin）Live Session: Resonance澳门站的演出日期为2027年1月9日，地点是路氹金光大道上澳门伦敦人（The Londoner Macao）内的伦敦人剧院（The Londoner Theatre）。门票通过cotaiticketing.com发售，澳门伦敦人也在官网londonermacao.com的活动页面上刊登了这场演出。大多数歌迷搭飞机或渡轮抵达澳门，入住路氹的酒店，再经由互相连通的度假区步行前往剧院。'
 faq:
   - q: '沈昌珉（Max Changmin）Live Session: Resonance澳门站的时间和地点是？'
-    a: 演出日期为2027年1月9日，地点是路氹金光大道上澳门伦敦人内的伦敦人剧院。
+    a: 开演时间为2027年1月9日（星期六）晚上6点，地点是路氹金光大道上澳门伦敦人内的伦敦人剧院。
   - q: 门票在哪里发售？
-    a: 门票通过cotaiticketing.com发售。主办方澳门伦敦人也在官网londonermacao.com的活动页面上刊登了这场演出，座位分区和入场时间则列在售票页面上。
+    a: 门票通过cotaiticketing.com发售。本场演出的主办方为Wan Xing Entertainment。你可以在londonermacao.com查看演出信息，在售票页面查看座位分区和入场时间。
   - q: 从香港怎么去澳门伦敦人？
-    a: 大多数歌迷会乘渡轮到氹仔客运码头，或搭巴士经港珠澳大桥过境。无论从哪里抵达，都可以打车或乘澳门轻轨氹仔线前往路氹。
+    a: 大多数歌迷会乘渡轮到氹仔客运码头，或搭巴士经港珠澳大桥过境。从氹仔客运码头出发，你可以打车或乘澳门轻轨氹仔线前往路氹。从港珠澳大桥澳门口岸出发，可转乘出租车或搭乘101X路或102X路巴士。
   - q: 歌迷一般住在哪里？
     a: 不少人入住路氹的度假区酒店，比如伦敦人、威尼斯人和巴黎人。这些酒店与剧院之间有室内连廊相通，演出当晚无需打车。
   - q: 附近还有什么好去处？
@@ -26,7 +26,7 @@ faq:
 
 ## 伦敦人剧院及周边环境
 
-演出场地伦敦人剧院（The Londoner Theatre）隶属澳门伦敦人度假区。主办方正是澳门伦敦人本身，因此酒店、餐饮和演出场馆都由同一家运营方经营，整场演唱会就办在这片物业之中。
+演出场地伦敦人剧院（The Londoner Theatre）隶属澳门伦敦人度假区。演唱会由Wan Xing Entertainment主办，澳门伦敦人提供演出场地。
 
 澳门伦敦人的外观辨识度极高：门前矗立着仿大本钟的钟楼，还有红色电话亭和维多利亚风格的室内装潢。与它同处路氹金光大道的还有：
 
@@ -38,7 +38,7 @@ faq:
 
 ## 日期、门票与发售渠道
 
-演出日期为2027年1月9日。门票在cotaiticketing.com发售，这是路氹各大度假区演出共用的售票平台。澳门伦敦人也在官网londonermacao.com的演出页面上刊登了这场活动，与其他娱乐节目一并列出。
+开演时间为2027年1月9日晚上6点。门票在cotaiticketing.com发售，这是路氹各大度假区演出共用的售票平台。澳门伦敦人也在官网londonermacao.com的演出页面上刊登了这场活动，与其他娱乐节目一并列出。
 
 座位分区、入场时间以及限购规定，都列在cotaiticketing.com的活动页面上。从海外前来的歌迷通常直接在该平台购票，而不经转售渠道，这样票面姓名与购票人证件才能对得上，入场时不会出问题。
 

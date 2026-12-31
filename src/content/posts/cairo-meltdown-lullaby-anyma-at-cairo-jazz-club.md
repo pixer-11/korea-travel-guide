@@ -39,7 +39,10 @@ faq:
   - q: What do people wear and bring to Cairo Jazz Club?
     a: Smart-casual, often dark, clothing, plus photo ID (a passport or a copy for foreign visitors). People also bring some Egyptian pounds alongside a card, and a jacket, because January nights in Cairo get cold.
 aiGenerated: true
-draft: false
+draft: true
+heldReason: content
+heldFinal: 'the January 9, 2027 night at Cairo Jazz Club 610 is ''Metal Night: Meltdown Lullaby, Mythos, Scarab (20th Anniversary)'', an Egyptian metal bill (kairooo.com, bandsintown.com, oazis.app). Meltdown Lullaby is a band; Anyma, the techno act this guide is about, is not on the bill. Do not release: the whole text describes a different artist. Decided 2026-12-31.'
+updatedDate: '2026-12-31'
 ---
 ## One night, one name on the bill
 

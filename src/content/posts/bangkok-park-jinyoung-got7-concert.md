@@ -1,6 +1,6 @@
 ---
 title: 'Park Jinyoung (GOT7) Concert: Dates, Tickets & Venue (Bangkok)'
-description: The Park Jinyoung (GOT7) Concert in Bangkok has two evening dates, January 9-10, 2027, at IMPACT Arena in Muang Thong Thani, north of the city centre.
+description: The Park Jinyoung (GOT7) Concert in Bangkok starts at 5pm on January 9 and 10, 2027, at IMPACT Arena in Muang Thong Thani, north of the city centre.
 country: Thailand
 region: Bangkok
 category: event
@@ -25,10 +25,10 @@ heroImage:
 tags:
   - bangkok
   - event
-quickAnswer: The Park Jinyoung (GOT7) Concert in Bangkok has two evening dates, January 9-10, 2027, at IMPACT Arena in Muang Thong Thani, north of the city centre. It is his first solo concert tour stop in Bangkok. The tour organiser's official channels carry the ticket links and show times, and most fans reach the arena by Grab or taxi.
+quickAnswer: The Park Jinyoung (GOT7) Concert in Bangkok starts at 5pm on January 9 and 10, 2027, at IMPACT Arena in Muang Thong Thani, north of the city centre. It is his first solo concert tour stop in Bangkok. The tour organiser's official channels carry the ticket links and show times, and most fans reach the arena by Grab or taxi.
 faq:
   - q: When and where is the Park Jinyoung concert in Bangkok?
-    a: The dates are January 9 and 10, 2027, both in the evening, at IMPACT Arena in Muang Thong Thani, Nonthaburi, just north of Bangkok.
+    a: Both shows start at 5pm on January 9 and 10, 2027, at IMPACT Arena in Muang Thong Thani, Nonthaburi, just north of Bangkok.
   - q: How do I get to IMPACT Arena from central Bangkok?
     a: Most fans take a Grab or taxi from BTS Mo Chit or MRT Chatuchak Park. That usually takes 40 minutes or more in evening traffic. The Pink Line monorail along Chaeng Watthana Road is the rail option, with connections at Nonthaburi Civic Center (Purple Line) and Lak Si (SRT Red Line).
   - q: Where are tickets sold?
@@ -41,11 +41,12 @@ aiGenerated: true
 draft: false
 eventOffers:
   url: https://www.allticket.com/event/PARK_JINYOUNG_CODE_NUMBER_IN_BANGKOK
+updatedDate: '2026-12-31'
 ---
 
 ## Two nights at IMPACT Arena
 
-The Bangkok dates are January 9 and 10, 2027. Both shows are evening concerts at IMPACT Arena, and this is Park Jinyoung's first solo concert tour stop in the city. Thai fans know him from GOT7, a group with an unusually close tie to Thailand through Thai member BamBam.
+The Bangkok dates are January 9 and 10, 2027. Both shows start at 5pm at IMPACT Arena, and this is Park Jinyoung's first solo concert tour stop in the city. Thai fans know him from GOT7, a group with an unusually close tie to Thailand through Thai member BamBam.
 
 Many local fans also know him from television. His drama roles include *He Is Psychometric* and *Yumi's Cells*, which explains why the crowd at his solo shows is wider than the core Ahgase fandom.
 
@@ -71,7 +72,7 @@ What fans typically do:
 
 - Carry the official GOT7 light stick, nicknamed the Ahgabong. On some nights fan projects coordinate its colours.
 - Keep photo ID handy, because Thai K-pop promoters often check names against tickets at the gate.
-- Pay for food stalls and merchandise by QR code (PromptPay) or card, with a little cash as backup.
+- Pay for food and merchandise by QR code (PromptPay) or card, with a little cash as backup.
 - Wait in the official merchandise queue, which forms well before doors open and is the longest line of the day.
 
 Fan chants and banner moments are often organised by Thai fan accounts on X. Following those accounts is how attendees learn which song gets which slogan. Professional cameras and recording equipment are generally refused at the entrance.

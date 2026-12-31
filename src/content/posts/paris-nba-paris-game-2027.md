@@ -1,6 +1,6 @@
 ---
 title: 'NBA Paris Game 2027: Dates, Tickets & Venue (Paris)'
-description: San Antonio Spurs against New Orleans Pelicans at Accor Arena, Paris, on January 14, 2027, tip-off 8pm. General-sale tickets have sold out.
+description: San Antonio Spurs against New Orleans Pelicans at Accor Arena, Paris, on January 14, 2027, tip-off 8pm.
 country: France
 region: Paris
 category: event
@@ -28,12 +28,12 @@ gallery: []
 tags:
   - paris
   - event
-quickAnswer: The NBA Paris Game 2027 is the San Antonio Spurs against the New Orleans Pelicans on Thursday, January 14, 2027, at Accor Arena in Bercy, Paris, with tip-off at 8pm. General-sale tickets have sold out, leaving the NBA's official premium packages. The arena sits right above Bercy Métro station (Lines 6 and 14).
+quickAnswer: The NBA Paris Game 2027 is the San Antonio Spurs against the New Orleans Pelicans on Thursday, January 14, 2027, at Accor Arena in Bercy, Paris, with tip-off at 8pm. NBA Experiences handles the official premium packages. The arena sits right above Bercy Métro station (Lines 6 and 14).
 faq:
   - q: When and where is the NBA Paris Game 2027?
     a: The date is January 14, 2027, a Thursday, with tip-off at 8pm. The venue is Accor Arena in Bercy, in Paris's 12th arrondissement, and the matchup is the San Antonio Spurs against the New Orleans Pelicans.
-  - q: Is the NBA Paris Game 2027 sold out?
-    a: General-sale tickets have sold out, according to the NBA's event site (nbaevents.nba.com/paris). The same site sells official premium packages, which come with extras beyond the seat. Fans buying resale usually use the league's authorised route, not touts outside the arena.
+  - q: Where can I find tickets for the NBA Paris Game 2027?
+    a: The NBA's event site is nbaevents.nba.com/paris. NBA Experiences handles official premium packages, which come with extras beyond the seat. Fans buying resale usually use the league's authorised route, not touts outside the arena.
   - q: How do I get to Accor Arena?
     a: Take Métro Line 6 or 14 to Bercy station, which is right next to the arena. Gare de Lyon (RER A and D) is one stop away on Line 14, or a 10–15 minute walk.
   - q: How long does the game last?
@@ -42,7 +42,7 @@ faq:
     a: Bercy Village, a row of old wine warehouses on Cour Saint-Émilion, is the usual pre-game dinner spot. Parc de Bercy, the Cinémathèque française and the Simone-de-Beauvoir footbridge are all a short walk from the arena.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-31'
 ---
 
 From the Seine embankment, Accor Arena looks more like a hill than a stadium. Grass covers its sloping sides, which angle up toward a flat roof. The whole block sits beside Parc de Bercy in Paris's 12th arrondissement. For one January night, that hill belongs to American basketball.
@@ -57,7 +57,7 @@ The club has history in this building too. In January 2025 the Spurs played two 
 
 ## Date, matchup and tickets
 
-The NBA organises the game and sells it through its own event site, **nbaevents.nba.com/paris**. General-sale tickets have sold out. What the site sells besides are official premium packages, which come with extras beyond the seat.
+The NBA's event site is **nbaevents.nba.com/paris**.  NBA Experiences handles official premium packages, which come with extras beyond the seat.
 
 Past Paris games have drawn heavy demand, so resale listings appear quickly. Fans buying secondhand usually stay with the league's authorised resale route. Tickets offered by touts on the Bercy forecourt are a real risk: some turn out to be invalid at the scanner.
 
@@ -81,7 +81,7 @@ After the final buzzer, crowds pack Bercy station. Many fans walk 10–15 minute
 
 ## Getting through the doors at Bercy
 
-Security at a Paris arena is thorough. At the entrances, fans go through bag searches and pat-downs. Accor Arena lists what stays out of the hall for this game. Backpacks have to be checked in at the cloakroom, and suitcases, holdalls, professional cameras and food or drink from outside are not allowed in. Most regulars bring a small bag or none at all.
+Security at a Paris arena is thorough. At the entrances, fans go through bag searches and pat-downs. Under-16s arriving without an adult may be refused entry if they do not have parental authorisation. Accor Arena lists what stays out of the hall for this game. Backpacks have to be checked in at the cloakroom, and suitcases, holdalls, professional cameras and food or drink from outside are not allowed in. Most regulars bring a small bag or none at all.
 
 The phrases worth knowing:
 

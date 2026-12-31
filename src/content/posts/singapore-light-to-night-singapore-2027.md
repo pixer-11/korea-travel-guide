@@ -30,7 +30,7 @@ tags:
 quickAnswer: Light to Night Singapore 2027 dates are January 15–31, 2027, and the venue is National Gallery Singapore and the surrounding Civic District, with free light installations, music and art under the theme "Pop. Power. Play." The schedule, venue map and any ticketed programmes are published by National Gallery Singapore on nationalgallery.sg, and the nearest stop is City Hall MRT.
 faq:
   - q: What are the dates of Light to Night Singapore 2027?
-    a: The dates are January 15–31, 2027. The festival is held every January in Singapore's Civic District.
+    a: The dates are January 15–31, 2027. The festival is held every January in Singapore's Civic District. National Gallery Singapore opens from 10am to 7pm Monday to Thursday. From Friday to Sunday it opens from 10am to 11pm indoors and from 10am to midnight outdoors.
   - q: Where is it held and what is the nearest MRT?
     a: The venue is National Gallery Singapore at 1 St Andrew's Road and the surrounding Civic District. City Hall MRT (North South and East West lines) is about a five-minute walk away, and Esplanade MRT (Circle Line) is also close.
   - q: Do I need a ticket?
@@ -41,6 +41,7 @@ faq:
     a: January brings frequent short monsoon showers. Locals carry a compact umbrella and shelter under the gallery's colonnades until the rain passes, which usually doesn't take long.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## Pop. Power. Play. after dark
@@ -59,7 +60,7 @@ National Gallery Singapore is at 1 St Andrew's Road. The festival spills out fro
 - **Esplanade MRT** (Circle Line) is a short walk from the other side, along the edge of the Padang.
 - **Nearby on foot:** Victoria Theatre and Concert Hall, The Arts House in the Old Parliament House, the Asian Civilisations Museum on the Singapore River, and the Esplanade theatres across the water.
 
-The whole district is flat and compact, and you can walk it in under an hour. Most visitors give the installations two to three hours, with a meal or a riverside drink in between.
+The district is compact enough to walk in under an hour. Wheelchair users cannot access the Padang, The Arts House Front Lawn, Empress Lawn or the Asian Civilisations Museum Green. Most visitors give the installations two to three hours, with a meal or a riverside drink in between.
 
 ## Tickets and the programme
 
@@ -71,7 +72,7 @@ The page also lists the artists, music and talks for each night. The programme c
 
 Locals treat Light to Night as an after-dinner walk, not a set-piece show. The usual routine is to eat first in the food halls at Raffles City or Funan, both beside City Hall MRT, then follow the lights downhill towards the gallery and the river.
 
-- **Timing:** Singapore is near the equator, so it gets dark around 7:30pm all year. That is when the light works come into their own. Weekends draw families with strollers, and weekday evenings are usually easier to move through.
+- **Timing:** Singapore is near the equator, so it gets dark around 7:30pm all year. That is when the light works come into their own. Weekends draw families with strollers, and weekday evenings are usually quieter outdoors. For an indoor visit after dark, Friday to Sunday is the time, when the gallery stays open until 11pm and its outdoor areas until midnight. Monday to Thursday the gallery closes at 7pm. Individual installations have their own hours.
 - **Weather:** January is in the northeast monsoon season, and short, heavy showers are common. Singaporeans carry a compact umbrella as a matter of habit. The gallery's covered colonnades are where people shelter.
 - **Paying and moving:** Contactless bank cards work at the MRT gates and at almost every food stall nearby, so few people bother topping up a separate transit card.
 - **Manners:** Crowds bunch up at the most photographed works. People usually take their photo and step aside rather than setting up camp. The lawns are public, and sitting on the grass is normal.

@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: kolkata-eco-park
-srcHash: '663d73980a91'
+srcHash: '712ecaec388f'
 title: 'Eco Park: Guía de Viaje de Calcuta (4.5★)'
 description: 'Eco Park (oficialmente Prakriti Tirtha), en New Town, es el parque urbano más grande de Calcuta: 190 hectáreas de lagos, jardines, senderos para paseos en bote y ciclismo, además de réplicas en miniatura de monumentos del mundo. 4.5★ (183,580 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: 'Eco Park (oficialmente Prakriti Tirtha), en New Town, es el parque urbano más grande de Calcuta: 190 hectáreas de lagos, jardines, senderos para paseos en bote y ciclismo, además de réplicas en miniatura de monumentos del mundo. Permanece cerrado los lunes; el resto de la semana abre de 11:00 AM a 7:30 PM. Conviene llegar justo a la apertura o después de las 6pm para evitar las mayores aglomeraciones del fin de semana.'
+quickAnswer: 'Eco Park (oficialmente Prakriti Tirtha), en New Town, es el parque urbano más grande de Calcuta: 190 hectáreas de lagos, jardines, senderos para paseos en bote y ciclismo, además de réplicas en miniatura de monumentos del mundo. El horario de acceso para el público general es de martes a domingo de 11:00 AM a 7:30 PM, con un horario aparte para el paseo matutino de los socios todos los días. Conviene llegar justo a la apertura o después de las 6pm para evitar las mayores aglomeraciones del fin de semana.'
 faq:
   - q: ¿Eco Park abre los lunes?
-    a: No, permanece cerrado todos los lunes. De martes a domingo abre de 11:00 AM a 7:30 PM.
+    a: Los lunes permanece cerrado al público general y de martes a domingo abre de 11:00 AM a 7:30 PM. Los socios tienen un horario aparte para el paseo matutino todos los días, incluidos los lunes, de 6:00 AM a 8:00 AM en verano y de 6:30 AM a 8:30 AM en invierno.
   - q: ¿Cómo se llega a Eco Park sin coche?
     a: Se puede tomar la Línea Verde hasta Salt Lake Sector V y recorrer los últimos 7 km aproximadamente en taxi o en un vehículo solicitado por aplicación. La estación Eco Park de la Línea Naranja ya está construida, pero a finales de 2026 aún no se había inaugurado.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
@@ -40,7 +40,8 @@ El parque está dividido en zonas bien diferenciadas, por lo que conviene saber 
 
 - **El lago**: zona central de paseos en bote, con botes de pedal y recorridos más grandes al estilo crucero
 - **Zona de humedales**: senderos que atraviesan juncales y canales de agua, ideales para observar aves en los meses más frescos
-- **Sección de las Siete Maravillas**: réplicas a escala reducida de monumentos mundiales como la Torre Eiffel y la Gran Muralla
+- **Sección de las Siete Maravillas**: cerca de la puerta 4, con réplicas a escala reducida de monumentos como la Gran Muralla, abierta de 12:00 PM a 7:30 PM
+- **Réplica de la Torre Eiffel**: cerca de la puerta 1
 - **Pista de ciclismo**: bicicletas de alquiler en un circuito propio, separado de los senderos peatonales
 - **Jardines**: plantaciones temáticas que incluyen un jardín de mariposas y secciones de topiario
 - **Anfiteatro al aire libre**: utilizado para conciertos y eventos culturales, especialmente durante el Durga Puja y la temporada de festivales de invierno
@@ -49,11 +50,11 @@ La mayoría de los visitantes pasa entre dos y tres horas en el parque, aunque q
 
 ## Cuándo ir
 
-Eco Park permanece cerrado todos los lunes, así que conviene planificar la visita en torno a esto. De martes a domingo abre a las 11:00 AM y cierra a las 7:30 PM.
+Eco Park permanece cerrado al público general todos los lunes, así que conviene tenerlo en cuenta al planificar la visita. De martes a domingo abre a las 11:00 AM y cierra a las 7:30 PM.
 
-Como no hay franja horaria matutina, este no es un parque para caminatas al amanecer, sino más bien una opción para la tarde y el atardecer. La luz de la tarde sobre el lago, seguida de la iluminación nocturna del parque tras la puesta de sol, es cuando el ambiente resulta más especial.
+Los socios tienen un horario aparte para el paseo matutino todos los días, incluidos los lunes, de 6:00 AM a 8:00 AM en verano y de 6:30 AM a 8:30 AM en invierno. La luz de la tarde sobre el lago, seguida de la iluminación nocturna del parque tras la puesta de sol, es cuando el ambiente resulta más especial.
 
-El invierno (de noviembre a febrero) es, en general, la temporada alta en Calcuta, y Eco Park no es la excepción: el aire más fresco hace que caminar y andar en bicicleta resulte mucho más cómodo que durante los meses húmedos del monzón o del verano.
+El invierno (de noviembre a febrero) es, en general, la temporada alta en Calcuta, y Eco Park no es la excepción. Con el aire más fresco, caminar y andar en bicicleta resulta mucho más cómodo que durante los meses húmedos del monzón o del verano.
 
 ## Cómo visitarlo como un local
 
@@ -68,4 +69,4 @@ Algunas notas prácticas:
 - Dentro hay puestos de comida, pero muchos locales prefieren traer un refrigerio ligero y comprar solo bebidas o helado en el lugar.
 - Al tratarse de una atracción muy popular y no de un secreto tranquilo, hay que esperar controles de seguridad y revisión de bolsos en la entrada, así que conviene llegar unos minutos antes para completarlos.
 
-El error más común entre quienes visitan el parque por primera vez es tratarlo como una parada rápida de una hora. Dado su tamaño, ir con prisa significa perderse zonas enteras, así que conviene elegir de antemano dos o tres secciones en lugar de intentar recorrerlo todo en una sola visita.
+El error más común entre quienes visitan el parque por primera vez es tratarlo como una parada rápida de una hora. Dado el tamaño del parque, ir con prisa significa perderse zonas enteras. Conviene elegir de antemano dos o tres secciones en lugar de intentar recorrerlo todo en una sola visita.

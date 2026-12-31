@@ -80,44 +80,44 @@ faq:
   - q: How long should I spend at the Campo?
     a: Budget 45 minutes to an hour just to sit, walk the perimeter, and take in the Palazzo Pubblico's facade. Add an hour or more if you tour the Museo Civico or climb the Torre del Mangia.
   - q: Is it worth visiting during the Palio?
-    a: If your dates align with July 2 or August 16, absolutely, but expect the square to be completely packed, standing-room only in the center, with tickets or reservations needed for seated viewing along the edges. Book accommodation well in advance for these dates.
+    a: If your dates align with July 2 or August 16, absolutely, but expect the square to be completely packed, standing-room only in the center, with tickets or reservations needed for seated viewing along the edges. The central standing area has limited capacity, and children under 10 cannot enter even with an adult. Book accommodation well in advance for these dates.
   - q: What's nearby worth combining with the visit?
-    a: The Duomo di Siena and its striped bell tower are a short walk away, as is the Piazza Salimbeni and the winding shopping streets of Via di Città and Banchi di Sopra.
+    a: The Duomo di Siena and its striped bell tower are a short walk away, as are Piazza Salimbeni and the winding shopping streets of Via di Città and Banchi di Sopra.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-31'
 ---
 
 ## Why the Campo still stops you
 
 You come up one of the narrow, shadowed lanes that thread through Siena's brickwork (Via di Città, Via Banchi di Sotto, one of the little vicoli off the Terzo di San Martino), and then the street just opens. The Campo doesn't announce itself with a gate or a grand approach; it arrives all at once, a fan-shaped basin of rust-red brick tilting gently downhill toward the Palazzo Pubblico.
 
-Nine white travertine lines run down through the paving, radiating from the Fonte Gaia at the top, said to mark the nine-member medieval council that governed Siena and commissioned the square in the late 1200s. Sit on the sloped brick (everyone does, it's practically the design intent), and you notice how the whole space bends around you, buildings pressing shoulder to shoulder in a curve with no straight edges, no right angles fighting the eye.
+White travertine lines converge at the Gavinone drain at the bottom of the square, dividing the paving into nine wedges said to mark the nine-member medieval council that governed Siena and commissioned the square in the late 1200s. Sit on the sloped brick (everyone does, it's practically the design intent), and you notice how the whole space bends around you, buildings pressing shoulder to shoulder in a curve with no straight edges, no right angles fighting the eye.
 
 ## What you're actually looking at
 
 The dominant note is the Palazzo Pubblico, Siena's Gothic town hall, its facade a rhythm of pointed arches and mullioned windows in that same warm brick. Rising from it, the Torre del Mangia climbs 87 metres (285 feet), or 102 with its lightning rod, which makes it one of the tallest medieval towers in Italy. It was built to reach the same height as the cathedral up the hill, a sign that church and city government were equals.
 
-Inside the palazzo, the Museo Civico holds Simone Martini's Maestà and Ambrogio Lorenzetti's Allegory of Good and Bad Government, frescoes worth the ticket on their own. At the top of the square, the Fonte Gaia is a 15th-century marble fountain (the current panels are copies; the Renaissance originals live in the loggia of Santa Maria della Scala across the way) that still marks the end of Siena's old aqueduct system.
+Inside the palazzo, the Museo Civico holds Simone Martini's Maestà and Ambrogio Lorenzetti's Allegory of Good and Bad Government, frescoes worth the ticket on their own. At the top of the square, the Fonte Gaia is a 19th-century copy of Jacopo della Quercia's 15th-century marble fountain and still marks the end of Siena's old aqueduct system.
 
-Twice a year this entire brick bowl becomes something else. On July 2 and August 16, ten horses and bareback riders representing Siena's contrade (city wards) tear three laps around the perimeter in the Palio di Siena, dirt is trucked in and packed over the brick, mattresses padded against the tight corners, and the whole city crowds in for roughly ninety seconds of racing after days of ceremony.
+Twice a year this entire brick bowl becomes something else. On July 2 and August 16, ten horses and bareback riders representing Siena's contrade (city wards) tear three laps around the perimeter in the Palio di Siena. Dirt is brought in and packed over the brick, and mattresses are placed against the tight corners. The whole city crowds in for roughly ninety seconds of racing after days of ceremony.
 
-If you're not there for the Palio itself, look for the stone markers set into the buildings' corners. The same tight turns the horses take.
+If you're not there for the Palio itself, look for the stone markers set into the buildings' corners. These are the same tight turns the horses take.
 
 ## When to go
 
-The square never really closes (it's outdoor, public, always accessible), but its mood swings hard with the hour. Foot traffic is lightest between 7am and 9am, on both weekdays and weekends, when the cafés are just opening shutters and the light comes in low and gold across the brick. From 11am onward on weekends, crowds build steadily and stay heavy until around 11pm, so if you're picturing an empty piazza for photos, that's the window to avoid.
+The square is normally open to everyone, but its mood swings hard with the hour. For the Palio, access is controlled and spectators cannot leave until the race ends. Foot traffic is lightest between 7am and 9am, on both weekdays and weekends, when the cafés are just opening shutters and the light comes in low and gold across the brick. From 11am onward on weekends, crowds build steadily and stay heavy until around 11pm, so if you're picturing an empty piazza for photos, that's the window to avoid.
 
-Midday in high summer also means direct sun with almost no shade, the surrounding buildings offer some shadow along the edges by early afternoon, but the bowl itself bakes.
+Midday in high summer also means direct sun with almost no shade. The surrounding buildings offer some shade along the edges by early afternoon, but the bowl itself bakes.
 
 ## Eating and drinking around the edges
 
-Cafés and restaurants ring the upper curve of the Campo, and yes, you pay for the view. This is prime real estate, priced accordingly, on the higher end for the region. A coffee or Aperol spritz here is less about the drink and more about renting a front-row seat to the square for half an hour. For better value, Sienese classics like panforte (the dense, spiced fruitcake) or a plate of pici pasta are easier on the wallet a few streets back, off the square itself.
+Cafés and restaurants ring the upper curve of the Campo, and yes, you pay for the view.  A coffee or Aperol spritz here is less about the drink and more about renting a front-row seat to the square for half an hour. For better value, Sienese classics like panforte (the dense, spiced fruitcake) or a plate of pici pasta are easier on the wallet a few streets back, off the square itself.
 
 ## How to visit like a local
 
 Skip the cushioned café chairs and do what Sienese students and pigeons alike do: buy a gelato or a bottle of water nearby and sit directly on the sloped brick, facing the Palazzo Pubblico. It's free, it's normal, and it's the best sightline in the square. Go around 7am for the closest thing to solitude you'll get here; by mid-morning on weekends it's shoulder to shoulder and stays that way into the evening.
 
-Cash and card are both fine at the surrounding bars, but a coin tip isn't expected the way it might be elsewhere. The mistake most visitors make is treating the Campo as a five-minute photo stop between sights, it rewards slowing down, especially at dusk when the tower and palazzo floodlights come up and the day-trip crowds thin out.
+Cash and card are both fine at the surrounding bars, but a coin tip isn't expected the way it might be elsewhere. The mistake most visitors make is treating the Campo as a five-minute photo stop between sights. It rewards slowing down, especially at dusk when the tower and palazzo floodlights come up and the day-trip crowds thin out.
 
-If you want the Torre del Mangia view, book or arrive early; the climb is steep, narrow, and ticket lines lengthen through the day.
+If you want the Torre del Mangia view, arrive early to buy tickets in person on the day, as numbers are limited and you can't book ahead. The climb is steep and narrow, and ticket queues lengthen through the day. Children under 14 must climb with an adult.

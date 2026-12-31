@@ -1,15 +1,15 @@
 ---
 title: 'Vietnam Highlands Trail by UTMB: Dates, Tickets & Venue (Da Lat)'
-description: Vietnam Highlands Trail by UTMB is a trail race in Da Lat, and its dates are January 8–10, 2027, with Lam Vien Square as the start venue.
+description: Vietnam Highlands Trail by UTMB runs from January 7 to 10, 2027, in Da Lat, with starts at Lam Vien Square and Clay Tunnel.
 country: Vietnam
 region: Da Lat
 category: event
 pubDate: '2026-12-13'
-eventStartDate: '2027-01-08'
+eventStartDate: '2027-01-07'
 eventEndDate: '2027-01-10'
 eventVerifiedOn: '2026-12-13'
 eventRecurring: true
-eventVenue: Lam Vien Square
+eventVenue: Lam Vien Square and Clay Tunnel
 eventOrganizer:
   name: UTMB World Series
   url: https://utmb.world/
@@ -26,12 +26,12 @@ gallery: []
 tags:
   - da lat
   - event
-quickAnswer: Vietnam Highlands Trail by UTMB is a trail race in Da Lat, and its dates are January 8–10, 2027, with Lam Vien Square as the start venue. Five distances (100K, 50K, 20K, 10K and 5K) head out into the mountains around Langbiang, Bidoup, Pinhatt and Elephant Mountain. The organiser, UTMB World Series, publishes registration and race details on its official site.
+quickAnswer: Vietnam Highlands Trail by UTMB runs from January 7 to 10, 2027, in Da Lat, with starts at Lam Vien Square and Clay Tunnel. Four distances (100K, 50K, 20K and 10K) head out into the mountains around Langbiang, Bidoup, Pinhatt and Elephant Mountain. The organiser, UTMB World Series, publishes registration and race details on its official site.
 faq:
   - q: What are the dates and venue of Vietnam Highlands Trail by UTMB?
-    a: The dates are January 8–10, 2027. The races start from Lam Vien Square on Xuan Huong Lake in central Da Lat.
+    a: The dates are January 7–10, 2027. The 100K and 50K start from Lam Vien Square on Xuan Huong Lake in central Da Lat. The 20K and 10K start at Clay Tunnel, where all four races finish.
   - q: Which race distances are offered?
-    a: 'There are five: 100K, 50K, 20K, 10K and 5K. The courses cross Langbiang, Bidoup, Pinhatt and Elephant Mountain.'
+    a: The four distances are 100K, 50K, 20K and 10K. The courses cross Langbiang, Bidoup, Pinhatt and Elephant Mountain.
   - q: How do I get to Da Lat for the race?
     a: Most visitors fly into Lien Khuong Airport, about 30 km south of the city, then take a taxi or shuttle. Long-distance buses also connect Da Lat with Ho Chi Minh City.
   - q: What is the weather like in Da Lat in January?
@@ -40,19 +40,19 @@ faq:
     a: Xuan Huong Lake is right in front of the square. Da Lat Market and its night market, with grilled rice paper and hot soy milk stalls, are about a ten-minute walk away.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
-## Five distances, one starting square
+## Four distances, two starting points
 
-Picture Da Lat at dawn in January. The air is cold enough for a jacket, and a pine ridge sits above the lake. That is where Vietnam Highlands Trail by UTMB sends its runners. The dates for this first edition are January 8–10, 2027, and Lam Vien Square is the start venue.
+Picture Da Lat at dawn in January. The air is cold enough for a jacket, and a pine ridge sits above the lake. That is where Vietnam Highlands Trail by UTMB sends its runners. The dates for this first edition are January 7–10, 2027. On Saturday, January 9, the 100K starts at 3am and the 50K at 5am from Lam Vien Square. The 20K starts at 7:30am and the 10K at 8:30am from Clay Tunnel, where all four races finish.
 
-The programme covers five distances:
+The programme covers four distances.
 
 - **100K**, the flagship ultra
 - **50K**
 - **20K**
-- **10K**
-- **5K**, the shortest race and the easiest entry into the weekend
+- **10K**, the shortest race
 
 The event belongs to the UTMB World Series. That is the same circuit that leads to the UTMB Finals in Chamonix, so the Da Lat weekend draws runners who are collecting qualifying results alongside first-timers on the short courses.
 
@@ -60,7 +60,7 @@ The event belongs to the UTMB World Series. That is the same circuit that leads 
 
 Lam Vien Square is Da Lat's main public plaza. It is a broad, terraced space on the southern shore of Xuan Huong Lake. Two oversized glass structures are its landmarks: one shaped like an artichoke flower, one like a wild sunflower bud. Both nod to the plateau's crops.
 
-The square has wide open paving and steps facing the water, which is why it suits a start and finish area. Spectators usually line the edges of the plaza and the lakeside road. From there you can walk to Da Lat Market and the old French quarter streets uphill in about ten minutes.
+The square has wide open paving and steps facing the water, which is why it suits the 100K and 50K starts. Spectators usually line the edges of the plaza and the lakeside road. From there you can walk to Da Lat Market and the old French quarter streets uphill in about ten minutes.
 
 ## The mountains on the course
 
@@ -87,7 +87,7 @@ Da Lat runs largely on cash in Vietnamese dong, especially at street stalls and 
 
 When runners pass, the Vietnamese cheer is "Cố lên!", roughly "Keep going!" Local supporters shout it at everyone, front-runners and back-markers alike.
 
-After the races, the city's evening food scene sits right beside the venue. The steps leading down to Da Lat Market turn into a night market after dark. These are the dishes people come for:
+After the races, head back towards Lam Vien Square for the city's evening food scene. The steps leading down to Da Lat Market turn into a night market after dark. These are the dishes people come for:
 
 - **Bánh tráng nướng**, grilled rice paper with egg and toppings, often called "Da Lat pizza"
 - **Sữa đậu nành**, hot soy milk sold from big pots, a cold-night staple
@@ -98,6 +98,8 @@ Leaving no trace counts on the mountain sections, which run through protected fo
 
 ## Where the race details live
 
-UTMB World Series is the organiser, and it publishes registration, course maps, mandatory kit lists and the race schedule on its official site. Runner entries for UTMB-circuit events go through the series' own registration platform rather than third-party ticket sellers.
+UTMB World Series is the organiser, and it publishes registration, course maps, mandatory kit lists and the race schedule on its official site. Runner entries for UTMB-circuit events go through the series' own registration platform rather than third-party ticket sellers. The closing date for this edition's entries was December 25, 2026.
 
-For spectators, the start and finish at Lam Vien Square is an open public plaza. Most people simply walk down to the lakeside to watch. Start times and the order of the races appear in the organiser's race schedule.
+Race packs are collected in person at Lam Vien Square from 8am to 6pm on January 7 or from 8am to 8pm on January 8, with photo ID and registration confirmation. There is no race-morning check-in.
+
+Spectators can watch the 100K and 50K starts at Lam Vien Square, an open public plaza by the lake. Head to Clay Tunnel to watch the shorter races start or any of the four races finish. Start times and the order of the races appear in the organiser's race schedule.

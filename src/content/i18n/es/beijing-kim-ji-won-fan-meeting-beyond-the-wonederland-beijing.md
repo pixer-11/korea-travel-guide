@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: beijing-kim-ji-won-fan-meeting-beyond-the-wonederland-beijing
-srcHash: 'a4bd4181a779'
+srcHash: '9355a18a4017'
 title: 'Encuentro con fans de Kim Ji-won «Beyond the Wonederland» en Pekín: fechas, entradas y recinto (Pekín)'
 description: La fecha del encuentro con fans de Kim Ji-won «Beyond the Wonederland» en Pekín es el 16 de enero de 2027, con entradas a la venta en UUTIX y WeChat.
-quickAnswer: La fecha del encuentro con fans de Kim Ji-won «Beyond the Wonederland» en Pekín es el 16 de enero de 2027, y las entradas se venden en UUTIX y WeChat. HighZium Studio organiza esta cita pekinesa, posterior a la gira asiática homónima de la actriz por 7 ciudades. El nombre del recinto, el plano de asientos y las categorías de precios figuran en los canales de venta.
+quickAnswer: La fecha del encuentro con fans de Kim Ji-won «Beyond the Wonederland» en Pekín es el 16 de enero de 2027, y las entradas se venden en UUTIX y WeChat. HighZium Studio organiza esta cita pekinesa, posterior a la gira asiática homónima de la actriz por 7 ciudades. El nombre del recinto, el plano de asientos y las categorías de precios figuran en UUTIX y WeChat.
 faq:
   - q: ¿Cuándo es en Pekín el encuentro con fans «Beyond the Wonederland» de Kim Ji-won?
-    a: La fecha de Pekín es el sábado 16 de enero de 2027. Llega después de la gira asiática de la actriz por 7 ciudades, que lleva el mismo título.
+    a: El encuentro con fans en Pekín es el sábado 16 de enero de 2027 a las 17:00, hora local. Llega después de la gira asiática de la actriz por 7 ciudades, que lleva el mismo título.
   - q: ¿Dónde se venden las entradas?
-    a: La venta se hace a través de UUTIX y WeChat. Cualquier entrada vendida por otra vía queda fuera de la venta oficial.
+    a: La venta se hace a través de UUTIX y WeChat. En WeChat, el servicio de venta de entradas es 秀场GO.
   - q: ¿Quién organiza el encuentro con fans de Pekín?
     a: La organización de la cita de Pekín corre a cargo de HighZium Studio.
   - q: ¿Pueden los fans extranjeros comprar entradas y acceder al recinto?
@@ -28,12 +28,12 @@ Buena parte del público la conoce como Hong Hae-in, la heredera de unos grandes
 
 Estos son los datos esenciales.
 
-- **Fecha:** 16 de enero de 2027 (sábado)
+- **Fecha:** sábado 16 de enero de 2027 a las 17:00, hora de Pekín
 - **Ciudad:** Pekín (China)
 - **Organización:** HighZium Studio
 - **Canales de venta:** UUTIX y WeChat
 
-En los canales de venta figuran el recinto, el plano de asientos, la hora de inicio y las categorías de precios. Las entradas vendidas fuera de UUTIX y WeChat no forman parte de la venta oficial.
+En UUTIX y WeChat figuran el recinto, el plano de asientos y las categorías de precios. En WeChat, el servicio de venta de entradas es 秀场GO.
 
 ## Qué ocurre en la sala
 

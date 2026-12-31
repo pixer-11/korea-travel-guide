@@ -1,6 +1,6 @@
 ---
-title: 'Lorne Pier to Pub / Mountain to Surf running events: Dates, Tickets & Venue (Lorne)'
-description: The Lorne Pier to Pub / Mountain to Surf running events take place in Lorne, Victoria, on the Great Ocean Road, with the Powercor Lorne Mountain to Surf 8km fun run held on Friday 8 January 2027.
+title: 'Lorne Pier to Pub Swim / Mountain to Surf Run: Dates, Tickets & Venue (Lorne)'
+description: The Lorne Pier to Pub / Mountain to Surf running events take place in Lorne, Victoria, on the Great Ocean Road, with the Powercor Lorne Mountain to Surf fun run of about 7.5 km on Friday 8 January 2027.
 country: Australia
 region: Lorne
 category: event
@@ -22,14 +22,14 @@ gallery: []
 tags:
   - lorne
   - event
-quickAnswer: The Lorne Pier to Pub / Mountain to Surf running events take place in Lorne, Victoria, on the Great Ocean Road, with the Powercor Lorne Mountain to Surf 8km fun run held on Friday 8 January 2027. It starts in the Lorne township and finishes at the Lorne Surf Life Saving Club on the foreshore. The organiser publishes entry and course details through its official channels.
+quickAnswer: The Lorne Pier to Pub / Mountain to Surf running events take place in Lorne, Victoria, on the Great Ocean Road, with the Powercor Lorne Mountain to Surf fun run of about 7.5 km on Friday 8 January 2027. It starts at William Street oval and finishes at the Lorne Surf Life Saving Club on the foreshore. The organiser publishes entry and course details through its official channels.
 faq:
   - q: When is the Lorne Mountain to Surf in 2027?
-    a: The Powercor Lorne Mountain to Surf 8km fun run takes place on Friday 8 January 2027 in Lorne, Victoria.
+    a: The Powercor Lorne Mountain to Surf fun run covers about 7.5 km on Friday 8 January 2027 in Lorne, Victoria. The first wave starts at 8:30am, when bib collection closes.
   - q: Where does the Mountain to Surf start and finish?
-    a: It starts in the Lorne township and finishes at the Lorne Surf Life Saving Club on the foreshore of Louttit Bay.
+    a: It starts at William Street oval and finishes at the Lorne Surf Life Saving Club on the foreshore of Louttit Bay.
   - q: How long is the Mountain to Surf run?
-    a: It's an 8km fun run. It suits club runners and also casual joggers and families. Category details are on the organiser's entry page.
+    a: It's a fun run of about 7.5 km. It suits club runners and also casual joggers and families. Category details are on the organiser's entry page.
   - q: How do I get to Lorne without a car?
     a: Take the train from Melbourne to Geelong, then the V/Line coach towards Apollo Bay, which stops in Lorne. Services are limited, so most people stay overnight.
   - q: What's the Pier to Pub?
@@ -42,6 +42,7 @@ eventOrganizer:
   url: https://lornesurfclub.com.au
 eventOffers:
   url: https://lornesurfclub.com.au/pier-to-pub-events/mountain-to-surf/mountain-to-surf-home/
+updatedDate: '2026-12-31'
 ---
 
 ## A town built around one January weekend
@@ -52,11 +53,11 @@ Two events sit at the centre of that week. The Pier to Pub is the open-water swi
 
 ## The 2027 Mountain to Surf: date and course
 
-The Powercor Lorne Mountain to Surf takes place on **Friday 8 January 2027**. It's an 8km fun run, starting in the Lorne township and finishing at the **Lorne Surf Life Saving Club**.
+The Powercor Lorne Mountain to Surf takes place on **Friday 8 January 2027**. It's a fun run of about 7.5 km, starting at William Street oval and finishing at the **Lorne Surf Life Saving Club**. Waves start every two minutes from 8:30am, so aim to reach the oval 15 minutes before your start.
 
-The "fun run" label matters. The field usually mixes club runners chasing a time with families, holidaymakers and people who simply want to finish on the beach. Eight kilometres is a distance most regular joggers can manage, and the finish line on the foreshore gives everyone the same reward: the bay right there.
+The "fun run" label matters. The field usually mixes club runners chasing a time with families, holidaymakers and people who simply want to finish on the beach. Most regular joggers can manage the roughly 7.5 km course, and the finish line on the foreshore gives everyone the same reward, the bay right there.
 
-Start times, entry categories and course maps belong to the organiser, which runs the events out of the Lorne Surf Life Saving Club. Entry fees are on the official entry page.
+Start times, entry categories and course maps belong to the organiser, which runs the events out of the Lorne Surf Life Saving Club. Collect your bib from 4pm to 6pm on Thursday 7 January or from 7am to 8:30am on Friday 8 January.
 
 ## Mountain to Surf, pier to pub: why the names fit
 

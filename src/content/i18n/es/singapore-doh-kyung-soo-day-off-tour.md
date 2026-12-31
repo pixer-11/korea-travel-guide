@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: singapore-doh-kyung-soo-day-off-tour
-srcHash: 'bc6456fae9d6'
+srcHash: 'ae51a62b776e'
 title: 'Gira [DAY OFF] de Doh Kyung Soo: fechas, entradas y recinto (Singapur)'
 description: La fecha en Singapur de la gira [DAY OFF] de Doh Kyung Soo es el 9 de enero de 2027. El recinto es el Singapore Indoor Stadium, situado en Kallang junto al Estadio Nacional.
 quickAnswer: La fecha en Singapur de la gira [DAY OFF] de Doh Kyung Soo es el 9 de enero de 2027. El recinto es el Singapore Indoor Stadium, situado en Kallang junto al Estadio Nacional (National Stadium). La estación más cercana es Stadium, de la línea Circle del MRT. Las entradas se venden únicamente a través del vendedor autorizado por el promotor y nunca mediante publicaciones de reventa entre fans.
 faq:
   - q: ¿Cuándo y dónde es el concierto [DAY OFF] de Doh Kyung Soo en Singapur?
-    a: La fecha en Singapur es el 9 de enero de 2027. El recinto es el Singapore Indoor Stadium, en The Kallang.
+    a: La fecha en Singapur es el 9 de enero de 2027. El recinto es el Singapore Indoor Stadium, en The Kallang. La apertura de puertas para el público general es a las 17:30 y el inicio del concierto, a las 19:00. La prueba de sonido VIP es a las 16:45, con acceso hasta las 17:00.
   - q: ¿Cuál es la estación de MRT más cercana al Singapore Indoor Stadium?
     a: La estación Stadium (CC6), de la línea Circle, desde la que se llega con un breve paseo por la explanada de The Kallang. Desde Kallang (EW10), en la línea Este-Oeste (East-West Line), hay entre 10 y 15 minutos a pie. Muchos fans la utilizan a la salida del concierto para evitar las colas de Stadium.
   - q: ¿Dónde se venden las entradas?
@@ -24,19 +24,17 @@ Los fans de EXO reconocen su voz antes que su cara. Doh Kyung Soo, a quien la ma
 
 [DAY OFF] es su gira de conciertos en solitario. Llega después de su álbum *Dopamine*, de modo que buena parte del público lleva meses escuchando esas canciones sin parar. Además, D.O. trabaja como actor, y no pocos de los asistentes lo descubrieron por sus papeles en pantalla y no por EXO.
 
-A continuación encontrará una guía práctica de la parada en Singapur: dónde está el recinto, cómo suele llegar la gente y qué ambiente se respira entre el público.
-
 ## Fecha, recinto y la cuestión de las entradas
 
 La fecha en Singapur es el 9 de enero de 2027. El recinto es el Singapore Indoor Stadium, el pabellón abovedado de The Kallang, el complejo que hasta 2025 se llamaba Singapore Sports Hub.
 
-Del promotor del concierto proceden tanto los planos de asientos y las categorías de precios como el nombre del vendedor autorizado. La plataforma figura en el anuncio oficial y es el único sitio seguro para comprar. En los conciertos de K-pop, las entradas falsas suelen circular por grupos de Telegram, respuestas en X y anuncios de Carousell. Quien paga a un desconocido por transferencia bancaria tiene muy poco que reclamar cuando el código QR no funciona en el acceso.
+Consulte el anuncio del promotor para conocer el plano de asientos y el vendedor autorizado. La plataforma figura en el anuncio oficial y es el único sitio seguro para comprar. En los conciertos de K-pop, las entradas falsas suelen circular por grupos de Telegram, respuestas en X y anuncios de Carousell. Quien paga a un desconocido por transferencia bancaria tiene muy poco que reclamar cuando el código QR no funciona en el acceso.
 
-Los precios de las entradas aparecen en la página de venta del promotor, no en esta guía. Los horarios de inicio y de apertura de puertas, así como las posibles normas sobre bolsos, constan en las condiciones de la entrada y en el aviso del evento.
+La apertura de puertas para el público general es a las 17:30 y el inicio del concierto, a las 19:00. La prueba de sonido VIP es a las 16:45 y el cierre del acceso, a las 17:00. No se permite volver a entrar, por lo que los asistentes a la prueba de sonido VIP deben permanecer en el recinto hasta el inicio del concierto.
 
 ## La estación Stadium y el paseo por Kallang
 
-Esta sección trata de cómo llegar y cómo marcharse. La parada más próxima es la estación Stadium (CC6), de la línea Circle del MRT. Al salir se encuentra una amplia explanada. El Indoor Stadium es el edificio bajo de tejado plateado que mira hacia la bahía de Kallang (Kallang Basin), con la cúpula del Estadio Nacional elevándose a su espalda.
+ La parada más próxima es la estación Stadium (CC6), de la línea Circle del MRT. Al salir se encuentra una amplia explanada. El Indoor Stadium es el edificio bajo de tejado plateado que mira hacia la bahía de Kallang (Kallang Basin), con la cúpula del Estadio Nacional elevándose a su espalda.
 
 Hay otras alternativas:
 

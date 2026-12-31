@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hong-kong-roy-kim-r-o-y-asia-tour-hong-kong-macau-area-fan-events
-srcHash: 'd08686e7d26e'
+srcHash: '4c835848a492'
 title: 'Roy Kim Live Tour [R:O:Y] en Hong Kong: fechas, entradas y recinto (Hong Kong)'
 description: El primer concierto de Roy Kim en Hong Kong es el sábado 9 de enero de 2027 a las 18:00, en el MacPherson Stadium de Mong Kok. Entradas en Cityline y Damai.
 quickAnswer: El primer concierto de Roy Kim en Hong Kong es el sábado 9 de enero de 2027 a las 18:00, en el MacPherson Stadium (麥花臣場館), en Nelson Street, Mong Kok. Todas las localidades son de asiento. La venta general empezó el 21 de octubre de 2026 en Cityline y en la aplicación de Damai. Se llega a pie desde las estaciones de MTR Mong Kok y Mong Kok East.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Dónde está el recinto?
     a: El MacPherson Stadium (麥花臣場館) está en el 38 de Nelson Street, Mong Kok, Kowloon. Es una sala cubierta. El Mong Kok Stadium, el campo de fútbol junto al Mercado de las Flores, es otro lugar.
   - q: ¿Dónde se venden las entradas?
-    a: En Cityline (cityline.com) y en la aplicación de Damai. La venta general empezó el 21 de octubre de 2026. Todas las entradas son de asiento; no hay zona de pie.
+    a: En Cityline (cityline.com) y en la aplicación de Damai. La venta general empezó el 21 de octubre de 2026. Todas las entradas son de asiento y no hay zona de pie. La edad mínima para entrar es de tres años.
   - q: ¿Cómo se llega en MTR?
     a: El trayecto a pie es más corto desde la salida E2 de Mong Kok, aunque también puede caminar desde Mong Kok East, en la East Rail Line. A Mong Kok East llegan trenes directos desde Lo Wu y Lok Ma Chau.
   - q: ¿Qué otras ciudades tiene la gira asiática?
@@ -31,7 +31,7 @@ Este concierto tiene dos puntos de venta:
 - **Cityline**, en línea en cityline.com
 - **Damai** (大麥), en su aplicación
 
-La venta general empezó el 21 de octubre de 2026, más de dos meses antes del concierto, así que reservar vuelo u hotel sin tener la entrada es arriesgado. Todas las entradas son de asiento y no hay zona de pie. Una entrada comprada en la reventa puede resultar inválida en la puerta.
+La venta general empezó el 21 de octubre de 2026, más de dos meses antes del concierto, así que reservar vuelo u hotel sin tener la entrada es arriesgado. Todas las entradas son de asiento y no hay zona de pie. Los menores de tres años no pueden entrar. Las entradas son intransferibles.
 
 ## MacPherson Stadium y Mong Kok Stadium son dos sitios distintos
 

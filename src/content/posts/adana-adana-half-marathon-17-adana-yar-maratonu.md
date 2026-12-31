@@ -27,7 +27,7 @@ tags:
 quickAnswer: The Adana Half Marathon (17. Adana Yarı Maratonu) takes place in Adana, Turkey, on January 10, 2027, over the standard 21.1 km road distance. It is part of Turkey's winter road-running circuit, and its main draw is a mild January morning in a city that is too hot to race in summer. The organiser publishes the start area, course map and entry details on its official race page.
 faq:
   - q: When is the 17th Adana Half Marathon?
-    a: The 17. Adana Yarı Maratonu takes place in Adana on Sunday, January 10, 2027. Start times and the race-day schedule are on the organiser's official race page.
+    a: The 17. Adana Yarı Maratonu takes place in Adana on Sunday, January 10, 2027. The half marathon is scheduled for 9:15am, but be ready before 9am because the published start times differ. Bibs and timing chips must be collected before race day.
   - q: Where does the race start and what is the course like?
     a: The start area and course map are on the organiser's official race page. Adana sits on flat ground on both banks of the Seyhan River, so road courses in the city are generally flat and fast.
   - q: What is the weather like for a January race in Adana?
@@ -41,6 +41,7 @@ draft: false
 eventVerifiedOn: '2026-12-23'
 eventOffers:
   url: https://kosu.taf.org.tr/yarisma_detay.php?slug=adana-yari-maratonu-10k&id=194
+updatedDate: '2026-12-31'
 ---
 ## A winter race in a summer city
 
@@ -70,11 +71,11 @@ Rain is possible in a Mediterranean winter, though it rarely lasts all day. A li
 
 ## Course, start area and entries
 
-The organiser's official race page carries the course map, start and finish location, and registration details.
+The organiser's official race page carries the course map, start and finish location, and registration details. Half marathon runners must have been born in 2009 or earlier. Registration closes at 6pm on Wednesday, January 6, 2027, or earlier if the race fills up. Foreign runners must present their passports when registering.
 
 What is general to Adana: it is flat. The city centre spreads across low ground on both banks of the Seyhan, so road races here tend to be friendly to anyone chasing a time. The riverside promenades, the Stone Bridge (Taşköprü) and the Sabancı Central Mosque are the landmarks most runners use to get their bearings.
 
-At Turkish road races, runners usually collect their race kit and bib (göğüs numarası) at a kit distribution point (kit dağıtımı) before race day. Details for this edition sit with the organiser.
+Runners must collect their bib and timing chip before race day and hand in a photocopy of their ID and their bank payment receipt. There is no registration or bib and chip collection on Sunday, January 10.
 
 ## Getting to Adana and finding your way
 

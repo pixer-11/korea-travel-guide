@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: singapore-evo-singapore-2027-with-tekken-world-tour-global-finals
-srcHash: 'dc514ae59313'
+srcHash: '38180aa0bb8c'
 title: 'Evo Singapore 2027 (con las TEKKEN World Tour Global Finals): fechas, entradas y sede en Singapur'
-description: Las fechas de Evo Singapore 2027, sede también de las TEKKEN World Tour Global Finals, son del 15 al 17 de enero de 2027. La sede es el Marina Bay Sands Expo and Convention Centre, en el barrio singapurense de Marina Bay.
-quickAnswer: Las fechas de Evo Singapore 2027, sede también de las TEKKEN World Tour Global Finals, son del 15 al 17 de enero de 2027. La sede es el Marina Bay Sands Expo and Convention Centre, en el barrio singapurense de Marina Bay. RTS, la organizadora, publica las entradas y el programa en evosingapore.gg/tickets. Bayfront, en las líneas Circle y Downtown, es la parada de MRT más cercana.
+description: Las fechas de Evo Singapore 2027 son del 15 al 17 de enero y la sede es el Marina Bay Sands Expo and Convention Centre, en el barrio singapurense de Marina Bay. La primera jornada de las TEKKEN World Tour Global Finals es el 14 de enero.
+quickAnswer: Las fechas de Evo Singapore 2027 son del 15 al 17 de enero y la sede es el Marina Bay Sands Expo and Convention Centre, en el barrio singapurense de Marina Bay. La primera jornada de las TEKKEN World Tour Global Finals es el 14 de enero. RTS, la organizadora, publica las entradas y el programa en evosingapore.gg/tickets. Bayfront, en las líneas Circle y Downtown, es la parada de MRT más cercana.
 faq:
   - q: ¿Cuándo y dónde es Evo Singapore 2027?
-    a: Las fechas son del 15 al 17 de enero de 2027, y la sede es el Marina Bay Sands Expo and Convention Centre, en 10 Bayfront Avenue, Singapur. La cita acoge además las Finales Globales del TEKKEN World Tour 2026.
+    a: Las fechas de Evo son del 15 al 17 de enero de 2027 y la sede son los pabellones E y F del Marina Bay Sands Expo and Convention Centre, en 10 Bayfront Avenue, Singapur. Las Finales Globales del TEKKEN World Tour 2026 son del 14 al 17 de enero.
   - q: ¿Dónde se venden las entradas de Evo Singapore?
-    a: RTS, la organizadora, publica las modalidades de entrada en evosingapore.gg/tickets. En esa página figuran los pases de competidor y de espectador con sus precios vigentes.
+    a: Los pases de Evo se venden a través de Trip.com y las acreditaciones se recogen en la taquilla del recinto con el código QR de la reserva. Los competidores también deben inscribirse en los torneos que elijan en start.gg/evosingapore.
   - q: ¿Cuál es la estación de MRT más cercana a la sede?
     a: La estación de Bayfront, en la línea Circle (CE1) y la línea Downtown (DT16). Unos pasillos subterráneos la comunican con The Shoppes at Marina Bay Sands y con el centro de convenciones, de modo que todo el trayecto a pie es a cubierto.
   - q: ¿Qué tiempo hace en Singapur en enero?
@@ -20,7 +20,7 @@ faq:
 
 Bajo el techo de un gran pabellón de congresos se alinean filas y filas de monitores. Se oye el repiqueteo de los arcade sticks y, tres filas más allá, estalla un grito cuando alguien completa una remontada. Así es la zona de torneos abiertos de un Evolution Championship Series, y con Evo Singapore 2027 la serie desembarca por primera vez en el Sudeste Asiático.
 
-Las fechas son del 15 al 17 de enero de 2027. Durante los tres días, la sede es el Marina Bay Sands Expo and Convention Centre, y ese mismo fin de semana acoge también las Finales Globales del TEKKEN World Tour 2026.
+Las fechas de Evo son del 15 al 17 de enero de 2027 y la sede es el Marina Bay Sands Expo and Convention Centre. La primera jornada de las Finales Globales del TEKKEN World Tour 2026 es un día antes, el 14 de enero, con la fase de grupos de la clasificación regional (Regional Leaderboard Group Stage).
 
 ## Qué distingue a este Evo
 
@@ -34,13 +34,16 @@ La organización corre a cargo de RTS. En su web oficial, evosingapore.gg, figur
 
 Lo esencial cabe en una lista breve:
 
-- **Fechas:** del 15 al 17 de enero de 2027 (de viernes a domingo)
-- **Sede:** Marina Bay Sands Expo and Convention Centre, 10 Bayfront Avenue
+- **Fechas de Evo:** del viernes 15 al domingo 17 de enero de 2027
+- **Finales Globales de TEKKEN:** del jueves 14 al domingo 17 de enero de 2027
+- **Sede de Evo:** pabellones E y F del Marina Bay Sands Expo and Convention Centre, 10 Bayfront Avenue
 - **Organización:** RTS
 - **Entradas:** publicadas en evosingapore.gg/tickets
 - **Programa y lista de juegos:** evosingapore.gg
 
-En Evo siempre ha habido dos formas de entrar. El pase de competidor da acceso a los torneos y el de espectador permite ver las partidas. En la página de entradas se detallan las modalidades disponibles, lo que incluye cada una y sus precios vigentes. La página de la organización es la única fuente oficial de precios.
+En Evo siempre ha habido dos formas de entrar. El pase de espectador permite ver las partidas. Para competir hace falta un pase de tres días de Evo e inscribirse por separado en cada torneo en start.gg/evosingapore. El plazo de inscripción para el torneo de última oportunidad de TEKKEN (Last Chance Qualifier) del 16 de enero vence el 2 de enero de 2027. Los jugadores deben confirmar su presencia ante el árbitro de su cuadro antes de que empiece su grupo o se arriesgan a quedar descalificados.
+
+Los menores de 18 años necesitan el consentimiento por escrito y verificable de uno de sus padres o de su tutor legal.
 
 ## Dentro de los pabellones de Marina Bay Sands
 

@@ -33,16 +33,16 @@ faq:
   - q: What are the dates and venue of the Biathlon World Cup Ruhpolding?
     a: The dates are January 6-10, 2027, and Chiemgau Arena, in the valley south of Ruhpolding village, is the venue for every race. The relays start at 2:15pm on Wednesday (women) and Thursday (men), the women's sprint at 2:15pm on Friday and the men's sprint at 2:30pm on Saturday. Sunday's pursuits start at noon (women) and 2:45pm (men).
   - q: Where are tickets for Ruhpolding sold?
-    a: At the official ticket shop on biathlon-ruhpolding.de and at Reservix outlets. In December 2026 the arena warned about fake tickets on resale platforms. There are places in the main grandstand at the shooting range, on the Sonnentribüne (sun stand) and along the course, for single days, for the first three days or for all five. Children up to 5 get in free.
+    a: At the official ticket shop on biathlon-ruhpolding.de and at Reservix outlets. In December 2026 the arena warned about fake tickets on resale platforms. There are places in the main grandstand at the shooting range, on the Sonnentribüne (sun stand) and along the course, for single days, for the first three days or for all five. Children up to 5 get in free, and those aged 6 to 10 need a child ticket. Anyone with a discounted ticket must show proof of eligibility at the entrance.
   - q: How do I get to Chiemgau Arena?
     a: Take a train on the Munich–Salzburg line to Traunstein, then the regional branch line to Ruhpolding. On the day printed on it, the event ticket covers the BRB regional trains on this route from Munich. Free shuttle buses take 15 to 20 minutes from Ruhpolding station to the stadium. By car, leave the A8 at Traunstein/Siegsdorf and use the signed car parks, because the arena has none.
   - q: Should I choose the grandstand or a place along the course?
     a: The main grandstand faces the shooting range, so you see every shot and every trip to the penalty loop, but you stand there. Seats are sold only for the Sonnentribüne. Places along the forest climbs let you watch skiers up close when they are working hardest. The big screen keeps everyone up to date on the race.
   - q: What else is there to do near Ruhpolding?
-    a: You can visit the baroque St. Georg church above the village, ride the Rauschbergbahn cable car or take a boat to Herrenchiemsee palace on the Chiemsee. Salzburg is also close enough for a day trip.
+    a: You can visit the baroque St. Georg church above the village or take a boat to Herrenchiemsee palace on the Chiemsee. Salzburg is also close enough for a day trip.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-31'
 ---
 
 ## Five days of rifles in the Chiemgau
@@ -53,7 +53,7 @@ The village sits in the Chiemgau Alps of Upper Bavaria, close to the Austrian bo
 
 ## Inside Chiemgau Arena
 
-The stadium is cut into a forested valley floor, with spruce-covered slopes rising on both sides. The shooting range stretches across the front. Thirty targets stand 50 metres from the firing mats, and the grandstand faces them head-on. The penalty loop curls beside the range, so every miss turns into a punishment lap in full view of the crowd.
+The stadium is cut into a forested valley floor, with spruce-covered slopes rising on both sides. The shooting range stretches across the front. Thirty targets stand 50 metres from the firing mats, and the grandstand faces them head-on. The penalty loop curls beside the range, so the crowd can see every penalty lap.
 
 Behind the stadium, the ski trails climb into the woods and loop back. Fans with a course ticket line these climbs, where athletes slow down and the gaps between them become visible. A big screen over the stadium shows the targets and the running order. Spectators out on the course can follow the race even when the skiers are out of sight.
 
@@ -61,7 +61,7 @@ Behind the stadium, the ski trails climb into the woods and loop back. Fans with
 
 Biathlon's drama comes down to a few seconds. An athlete skis in with a heart rate near its limit, unslings the rifle and fires five shots, lying prone or standing. Each hit flips a black target to white. The grandstand reacts to every single one.
 
-Five clean hits bring a roar that rolls down the valley. A miss brings a groan, then a lap of the penalty loop while rivals ski past. Standing shooting is where races swing most, because a tired body sways and wind moves through the valley. Spectators facing the range see the whole contest decided target by target.
+Five clean hits bring a roar that rolls down the valley. A miss brings a groan, and a penalty lap can let rivals ski past. Standing shooting is where races swing most, because a tired body sways and wind moves through the valley. Spectators facing the range see the whole contest decided target by target.
 
 ## Reading the race programme
 
@@ -97,7 +97,7 @@ A day at Chiemgau Arena means hours standing still on snow, and veterans dress f
 - Layers, a warm hat and chemical hand warmers in the pockets
 - Some euros in cash, since many food and drink stalls at German events prefer it
 - A flag or cowbell; the crowd here is loud and nobody minds the noise
-- A thermos of up to one litre, which the arena allows; glass, cans, aluminium bottles and alcohol are not
+- A thermos of up to one litre. The arena does not allow glass, cans, aluminium bottles or alcohol.
 
 Tickets cover three areas: the main grandstand at the shooting range, where people stand; the Sonnentribüne (sun stand), which also has seats; and the course. The stands are best for the shooting, while the course is better for watching the climbs. Many fans pick one spot and keep it, especially for a pursuit.
 
@@ -105,6 +105,6 @@ In Bavaria, "Servus" or "Grüß Gott" is the everyday greeting, and a mug of Gl�
 
 ## Beyond the stadium
 
-Ruhpolding itself rewards a free morning. The baroque parish church of St. Georg stands on a rise above the village centre, and its Romanesque wooden Madonna is the best-known artwork in the valley. On a clear day, the Rauschbergbahn cable car lifts you to the summit of the Rauschberg for wide views over the Chiemgau Alps.
+Ruhpolding itself rewards a free morning. The baroque parish church of St. Georg stands on a rise above the village centre, and its Romanesque wooden Madonna is the best-known artwork in the valley. The Rauschbergbahn cable car is closed for planned reconstruction and no reopening date has been announced.
 
 North of town lies the Chiemsee, Bavaria's largest lake. Boats cross to Herrenchiemsee, the island palace King Ludwig II modelled on Versailles. Salzburg is close enough for a day trip, so many fans combine a race day with an evening in the old town before heading home.

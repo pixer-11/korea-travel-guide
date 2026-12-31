@@ -37,12 +37,13 @@ faq:
   - q: Where is the best place in Denpasar to see the festival?
     a: Pura Jagatnatha on Puputan Badung Square, next to the Bali Museum, is busy with worshippers on Galungan. Pura Sakenan on Serangan Island holds a large ceremony around Kuningan. Residential lanes in Sanur and Renon are lined with penjor poles throughout.
   - q: What should I wear to a temple during Galungan?
-    a: A sarong (kamen) and a sash (selendang) tied at the waist, with shoulders covered. Some larger temples lend them at the entrance, but most visitors bring their own.
+    a: A sarong (kamen) and a sash (selendang) tied at the waist, with shoulders covered. Some larger temples lend them at the entrance, but most visitors bring their own. Foreign visitors may enter the inner and middle sacred areas only if they are worshippers wearing traditional Balinese attire.
   - q: Are shops and restaurants open during Galungan?
     a: Many stay open, especially in tourist areas, but some family-run warungs, shops and offices close around Galungan and Umanis Galungan. Roads are busier than usual on the preparation day and the visiting day.
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-27'
+updatedDate: '2026-12-31'
 ---
 ## Bamboo arches over every street
 
@@ -69,12 +70,12 @@ There is no ticket office, because this is worship, not a staged show. The "venu
 
 ## Temple manners during Galungan
 
-The rules are simple, and Balinese worshippers notice when visitors follow them.
+The rules are simple, and Balinese worshippers notice when visitors follow them. Foreign visitors may enter the inner and middle sacred areas only if they are worshippers wearing traditional Balinese attire.
 
 - **Dress:** a sarong (*kamen*) and a sash (*selendang*) tied at the waist are required inside temple grounds. Shoulders should be covered. Larger temples sometimes lend them at the entrance; most visitors bring their own.
 - **Movement:** people avoid walking directly in front of someone praying, and never stand higher than the priest (*pemangku*).
 - **Offerings:** the small *canang sari* trays on the ground are stepped around, never on.
-- **Photos:** visitors usually shoot from the edge of the courtyard, without flash, and ask before photographing anyone close up.
+- **Photos:** visitors take photos from areas open to sightseers, without flash, and ask before photographing anyone close up.
 
 Women who are menstruating traditionally do not enter temple grounds. Visitors are expected to respect this as well.
 

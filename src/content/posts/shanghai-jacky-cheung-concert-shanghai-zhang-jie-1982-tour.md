@@ -1,11 +1,11 @@
 ---
-title: 'Jacky Cheung Concert Shanghai - Zhang Jie 1982 Tour: Dates, Tickets & Venue (Shanghai)'
-description: 'The Jacky Cheung Concert Shanghai listing is in fact the Zhang Jie 1982 Tour: Mandopop singer Zhang Jie (张杰, also known as Jason Zhang) brings his "1982 Departing to Wei·LIVE" Lunar New Year shows to Mercedes-Benz Arena Shanghai on January 14–16 and 22–24, 2027.'
+title: 'Jason Zhang (Zhang Jie) 1982 Tour Shanghai: Dates, Tickets & Venue (Shanghai)'
+description: 'Mandopop singer Zhang Jie (张杰), also known as Jason Zhang, brings his "FUTURE·LIVE: Since 1982 Concert Tour" to Mercedes-Benz Arena Shanghai on January 15–17 and 22–24, 2027.'
 country: China
 region: Shanghai
 category: event
 pubDate: '2026-12-16'
-eventStartDate: '2027-01-14'
+eventStartDate: '2027-01-15'
 eventEndDate: '2027-01-24'
 eventVerifiedOn: '2026-12-16'
 eventRecurring: false
@@ -26,12 +26,12 @@ gallery: []
 tags:
   - shanghai
   - event
-quickAnswer: 'The Jacky Cheung Concert Shanghai listing is in fact the Zhang Jie 1982 Tour: Mandopop singer Zhang Jie (张杰, also known as Jason Zhang) brings his "1982 Departing to Wei·LIVE" Lunar New Year shows to Mercedes-Benz Arena Shanghai on January 14–16 and 22–24, 2027. The arena is on the Pudong riverfront of the old Expo site, and fans usually reach it on Metro Line 8 or Line 13.'
+quickAnswer: 'Mandopop singer Zhang Jie (张杰), also known as Jason Zhang, brings his "FUTURE·LIVE: Since 1982 Concert Tour" to Mercedes-Benz Arena Shanghai on January 15–17 and 22–24, 2027. The arena is on the Pudong riverfront of the old Expo site, and fans usually reach it on Metro Line 8 or Line 13.'
 faq:
-  - q: Is this actually a Jacky Cheung concert?
-    a: No. The performer is Zhang Jie (张杰, also known as Jason Zhang), a Mandopop singer born in 1982 in Chengdu. The Chinese names attached to the listing also include Jacky Cheung (张学友) and Andy Lau (刘德华), but neither is on this bill.
+  - q: Who performs at the 1982 Tour in Shanghai?
+    a: The performer is Zhang Jie (张杰), also known as Jason Zhang, a Mandopop singer born in 1982 in Chengdu.
   - q: When and where are the Zhang Jie 1982 Tour shows in Shanghai?
-    a: 'There are six: January 14, 15 and 16, then January 22, 23 and 24, 2027. The venue for all six nights is Mercedes-Benz Arena Shanghai, on Shibo Avenue in the former Expo Park in Pudong.'
+    a: The six shows are on January 15, 16 and 17, then January 22, 23 and 24, 2027. The venue for all six nights is Mercedes-Benz Arena Shanghai, on Shibo Avenue in the former Expo Park in Pudong.
   - q: Which metro station is closest to Mercedes-Benz Arena?
     a: China Art Museum station on Line 8 is the closest. You can also walk from Expo Avenue on Line 13 or Yaohua Road on Lines 7 and 8.
   - q: Can foreigners buy tickets for Chinese concerts?
@@ -40,24 +40,22 @@ faq:
     a: The China Art Museum (the red former China Pavilion), the Expo Axis shopping and dining walkway, and the Huangpu riverside promenade are all within walking distance. Lujiazui is a short metro ride away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
-## Three names, one singer
+## The singer behind the tour
 
-The headline name needs untangling first. The Chinese characters attached to this listing point at three different men: 张学友 is Jacky Cheung, 刘德华 is Andy Lau, and 张杰 is Zhang Jie. Only one of them is on this bill.
+The singer is **Zhang Jie**, who also records as Jason Zhang. His name in Chinese is 张杰. He was born in 1982 in Chengdu, Sichuan, and the year gives the tour its name. He came through the 2004 talent show *My Show* (我型我秀) and built one of the biggest live followings in mainland pop.
 
-That singer is **Zhang Jie**, who also records as Jason Zhang. He was born in 1982 in Chengdu, Sichuan, and the year gives the tour its name. He came through the 2004 talent show *My Show* (我型我秀) and built one of the biggest live followings in mainland pop.
-
-If you came looking for Jacky Cheung's "God of Songs" Cantonese repertoire, this is not that show. Expect a Mandarin set from a powerhouse tenor known for climbing high notes and big ballads. His catalogue includes "这就是爱" (This Is Love), "他不懂" (He Doesn't Understand) and "逆战" (Against the War).
+Expect a Mandarin set from a powerhouse tenor known for climbing high notes and big ballads. His catalogue includes "这就是爱" (This Is Love), "他不懂" (He Doesn't Understand) and "逆战" (Against the War).
 
 ## The 1982 run: dates and the New Year timing
 
-There are six Shanghai nights, in two blocks: January 14, 15 and 16, then January 22, 23 and 24, 2027. The venue for all six is Mercedes-Benz Arena Shanghai. The tour's full title is "1982 Departing to Wei·LIVE", and these are billed as its Lunar New Year shows.
+There are six Shanghai nights, over two weekends: January 15, 16 and 17, then January 22, 23 and 24, 2027. The venue for all six is Mercedes-Benz Arena Shanghai. The tour's full title is "FUTURE·LIVE: Since 1982 Concert Tour".
 
 The timing matters if you are travelling in. Spring Festival 2027 falls on February 6, so these nights sit in the weeks of the build-up. Shanghai's streets fill with red lanterns and mall decorations around then. The national travel rush, chunyun, usually starts around this time too, so trains and flights out of Shanghai fill quickly.
 
-The performance permit from Shanghai's culture and tourism bureau lists a 19:00 start for every night. Promoters for mainland arena shows print the show time on each ticket.
+Shows start at 7pm each night. Promoters for mainland arena shows print the show time on each ticket.
 
 ## The saucer on the Huangpu
 

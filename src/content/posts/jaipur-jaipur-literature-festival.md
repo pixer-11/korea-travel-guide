@@ -15,7 +15,7 @@ eventOrganizer:
   url: https://jaipurliteraturefestival.org
 eventOffers:
   url: https://jaipurliteraturefestival.org
-  free: true
+  free: false
   currency: INR
 eventFactsAsked: true
 heroImage:
@@ -32,12 +32,12 @@ gallery: []
 tags:
   - jaipur
   - event
-quickAnswer: Jaipur Literature Festival tickets for 2027 cover the 20th edition, dated January 14-18, 2027, at Hotel Clarks Amer on JLN Marg in south Jaipur. General entry is free with online registration, and organiser Teamwork Arts publishes the programme, speaker list and registration links on jaipurliteraturefestival.org.
+quickAnswer: Jaipur Literature Festival tickets for 2027 cover the 20th edition, dated January 14-18, 2027, at Hotel Clarks Amer on JLN Marg in south Jaipur. General admission requires a ticket for an individual day or all five days, and organiser Teamwork Arts publishes the programme, speaker list and registration links on jaipurliteraturefestival.org.
 faq:
   - q: What are the dates and venue of the Jaipur Literature Festival 2027?
     a: The dates are January 14-18, 2027, and the venue is Hotel Clarks Amer on JLN Marg in south Jaipur. It is the festival's 20th edition.
   - q: Do I need a ticket to attend?
-    a: General entry is free, but you register online on jaipurliteraturefestival.org and show the confirmation and a photo ID to collect a delegate pass. Any paid packages with extra access are listed on the same site.
+    a: Yes. General admission is by registration on jaipurliteraturefestival.org, for an individual day or all five days. Entry needs valid photo ID and a ticket, pass, printed registration confirmation or registration code. Each visitor needs their own registration, which is generally non-transferable.
   - q: How do I get to Hotel Clarks Amer?
     a: Jaipur Metro does not reach JLN Marg, so most attendees use Uber, Ola or an auto-rickshaw. The hotel is a short ride from Jaipur International Airport, and the drive from the old city takes longer because of traffic.
   - q: Which days are the busiest?
@@ -46,13 +46,14 @@ faq:
     a: Many visitors come for two or three days of sessions and add a couple more for Amber Fort, Hawa Mahal, City Palace and Jantar Mantar. Mid-January is peak sightseeing season in Jaipur.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## Five days of argument, mostly outdoors
 
 Picture a hotel garden full of people with lanyards and paperbacks. Several stages run at once across the grounds of a large hotel. Microphones carry debates on caste, climate, poetry and geopolitics into the open air. At the end of each session, a few hundred people stand up together and drift to the next stage.
 
-This is the Jaipur Literature Festival, which bills itself as the world's largest free literary festival. Writer William Dalrymple and novelist Namita Gokhale founded it. Teamwork Arts produces it. Its programmes have long placed Nobel and Booker Prize winners next to debut novelists, scientists, politicians and musicians. One ticket covers all of it, and no session is paywalled.
+This is the Jaipur Literature Festival. Writer William Dalrymple and novelist Namita Gokhale founded it. Teamwork Arts produces it. Its programmes have long placed Nobel and Booker Prize winners next to debut novelists, scientists, politicians and musicians. A general day ticket covers the selected festival day. Separate arrangements apply to the Heritage Evening, the Writers’ Ball and the Jaipur Music Stage.
 
 ## The 2027 dates and the 20th edition
 
@@ -62,13 +63,13 @@ Teamwork Arts publishes the full schedule, speaker list and registration on jaip
 
 Many returning visitors remember Diggi Palace, the old haveli that hosted the festival for most of its history. The current home is Clarks Amer, a large modern hotel with lawns and halls that can hold the festival's crowds.
 
-## Registering instead of buying
+## Tickets and registration
 
-General entry is free. You register online, receive a confirmation, and show it at the gate to collect your delegate pass. The registration form is on jaipurliteraturefestival.org, which also lists any paid packages that bundle extra access or hospitality. No other price information exists outside that site.
+General admission requires a ticket for an individual day or all five days. Each visitor needs their own registration, which is generally non-transferable. Registration links are on jaipurliteraturefestival.org, which also lists packages that bundle extra access or hospitality.
 
 A few things visitors usually carry on the day:
 
-- The registration confirmation on a phone, plus a photo ID
+- Valid photo ID plus a ticket, pass, printed registration confirmation or registration code
 - A light jacket, since January mornings and evenings in Jaipur are cold
 - Sunglasses and a hat for the bright midday sessions outdoors
 - A tote bag, because almost everyone leaves with books from the festival bookstore

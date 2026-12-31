@@ -1,8 +1,6 @@
 ---
 title: 'Fushimi Inari Taisha: Kyoto Travel Guide'
-description: >-
-  Fushimi Inari Taisha is Kyoto's iconic vermilion torii-gate shrine, founded in
-  711 A.D. at the base of Mount Inari in Fushimi Ward.
+description: Fushimi Inari Taisha is Kyoto's iconic vermilion torii-gate shrine, founded in 711 A.D. on Mount Inari in Fushimi Ward.
 country: Japan
 region: Kyoto
 category: attraction
@@ -75,7 +73,7 @@ place:
 tags:
   - kyoto
   - Fushimi Inari Shrine
-quickAnswer: Fushimi Inari Taisha is Kyoto's iconic vermilion torii-gate shrine, founded in 711 A.D. at the base of Mount Inari in Fushimi Ward. It's free, open 24 hours, and best visited at dawn or dusk to beat the crowds; budget 1.5–3 hours depending on how far up the mountain trail you go. Take a local train on the JR Nara Line to Inari Station (two stops, about 5 minutes, from Kyoto Station). The shrine entrance is directly across the street.
+quickAnswer: Fushimi Inari Taisha is Kyoto's iconic vermilion torii-gate shrine, founded in 711 A.D. on Mount Inari in Fushimi Ward. It's free, open 24 hours, and best visited at dawn or dusk to beat the crowds; budget 1.5–3 hours depending on how far up the mountain trail you go. Take a local train on the JR Nara Line to Inari Station (two stops, about 5 minutes, from Kyoto Station). The shrine entrance is directly across the street.
 faq:
   - q: How do I get to Fushimi Inari Taisha from Kyoto Station?
     a: Take a local train on the JR Nara Line two stops to Inari Station (about 5 minutes); the shrine's main gate is directly across the street. The Keihan Main Line's Fushimi-Inari Station is a 5-minute walk away as an alternative.
@@ -89,14 +87,14 @@ faq:
     a: Yes, most visitors turn back after the main Senbon Torii section, so continuing past Yotsutsuji rewards you with quieter paths, smaller sub-shrines, fox statues, and a city view, even if you don't go all the way to the summit.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-31'
 ---
 
 ## Why go
 
-Fushimi Inari Taisha is the head shrine of Inari, the Shinto god of rice, sake, and prosperity, and it has stood at the foot of Mount Inari since 711 A.D., making it one of the oldest continuously active shrine sites in Japan. What draws roughly 89,000+ reviewers and millions of visitors a year isn't just the age; it's the Senbon Torii, a corridor of thousands of vermilion gates that climbs the mountainside in tight, photogenic succession.
+Fushimi Inari Taisha is the head shrine of Inari, the Shinto god of rice, sake and prosperity. Tradition traces its beginnings to the enshrinement of three deities on Mount Inari's three peaks in 711 A.D. Millions of visitors come each year to see the Senbon Torii, a corridor of thousands of vermilion gates climbing the mountainside in tight succession.
 
-Each gate was donated by an individual or business hoping for good fortune, and the practice continues today. You'll see donor names and dates painted in black ink on the back of nearly every post. With a 4.6 rating across nearly 90,000 reviews, it's consistently ranked among the most-visited single attractions in Kyoto.
+Each gate was donated by an individual or business hoping for good fortune, and the practice continues today. You'll see donor names and dates painted in black ink on the back of nearly every post. 
 
 ## Getting there
 
@@ -106,7 +104,7 @@ Alternatively, the Keihan Main Line's Fushimi-Inari Station is a 5-minute walk a
 
 ## What to see and do
 
-Start at the giant outer torii and the Romon Gate (1589), then pass the main hall before reaching the real draw: the Senbon Torii, two parallel tunnels of gates that split and merge near Okusha Okumiya. Most day-trippers stop here, snap photos, and head back down. That's roughly 45 minutes to an hour round trip.
+Start at the giant outer torii and the Romon Gate of 1589, then pass the main hall before reaching the Senbon Torii, two parallel tunnels of gates that split and merge near the Okusha Hohaisho prayer building, also called Okuno-in. Most day-trippers stop here, snap photos, and head back down. That's roughly 45 minutes to an hour round trip.
 
 But the shrine's most rewarding secret is that Mount Inari itself is a 4-kilometer hiking loop dotted with smaller sub-shrines, fox statues (kitsune are Inari's messengers, and you'll see stone foxes with keys, jewels, and scrolls in their mouths throughout the complex), and increasingly quiet, atmospheric gate tunnels as you climb. The Yotsutsuji intersection, about halfway up, offers a genuine viewpoint over Kyoto and is a natural turnaround point for those short on time, around 45 minutes uphill from the entrance.
 
@@ -116,11 +114,11 @@ Along the trail and near the entrance, small stalls sell inari-zushi (sweet frie
 
 ## When to go
 
-The shrine is outdoors, unguarded, and has traditionally been open around the clock (worth confirming if you're planning a very late visit), which is unusual for a major Kyoto sight and worth exploiting. Early morning (before 8 a.m.) or after sunset offers dramatically thinner crowds through the Senbon Torii, plus better light for photos, the gates glow under lantern light at night, though the upper mountain paths are dimly lit, so bring a phone flashlight if climbing after dark.
+The shrine is outdoors, unguarded, and has traditionally been open around the clock (worth confirming if you're planning a very late visit), which is unusual for a major Kyoto sight and worth exploiting. Visit before 8am or after sunset for thinner crowds through the Senbon Torii and better light for photos. The gates glow under lantern light at night, but the upper mountain paths are dimly lit, so bring a phone with a torch if climbing after dark.
 
 Midday, especially on weekends and during spring and autumn foliage seasons, the lower gate tunnels can be genuinely packed shoulder-to-shoulder. Rainy weekday mornings are, counterintuitively, some of the best times for an uncrowded visit.
 
 ## Nearby & tips
 
-Entry has long been free with no ticket booth, which also means no set closing time to plan around. Wear real shoes if you intend to hike beyond Yotsutsuji, since the stone steps get uneven and can be slippery after rain. Fushimi is also known for sake breweries, the Fushimi sake district near Chushojima Station, a short train ride south, makes a good pairing for an afternoon if you've got extra time in the area.
+Entry has long been free with no ticket booth, which also means no set closing time to plan around. Wear real shoes if you intend to hike beyond Yotsutsuji, since the stone steps get uneven and can be slippery after rain. Fushimi is also known for its sake breweries. The sake district near Chushojima Station, a short train ride south, makes a good afternoon stop if you've got extra time.
 

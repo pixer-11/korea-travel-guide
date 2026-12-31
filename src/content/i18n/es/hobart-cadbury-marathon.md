@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: hobart-cadbury-marathon
-srcHash: 'b09888ee75d6'
+srcHash: '1b107b63e5f9'
 title: 'Maratón Cadbury: fechas, inscripciones y sede (Hobart)'
-description: El Maratón Cadbury es el domingo 3 de enero de 2027 en la fábrica Cadbury de Claremont, Hobart. Inscripciones agotadas; el maratón sale a las 6:00.
-quickAnswer: La edición de 2027 del Maratón Cadbury (Cadbury Marathon) es el domingo 3 de enero, con salida y meta en la fábrica de chocolate Cadbury (Cadbury Chocolate Factory), 100 Cadbury Road, Claremont, en el extremo norte de Hobart. El maratón sale a las 6:00; la media maratón, a las 6:45; el 1km, a las 8:45; el 5km, a las 9:20, y el 10km, a las 9:30. Todas las distancias están agotadas. Desde Brook Street Pier, en el centro de Hobart, hay un autobús gratuito de la carrera que se reserva en línea.
+description: El Maratón Cadbury es el domingo 3 de enero de 2027 en la fábrica Cadbury de Claremont, Hobart. La salida del maratón es a las 6:00.
+quickAnswer: La edición de 2027 del Maratón Cadbury (Cadbury Marathon) es el domingo 3 de enero, con salida y meta en la fábrica de chocolate Cadbury (Cadbury Chocolate Factory), 100 Cadbury Road, Claremont, en el extremo norte de Hobart. El maratón sale a las 6:00; la media maratón, a las 6:45; el 1km, a las 8:45; el 5km, a las 9:20, y el 10km, a las 9:30. La fecha límite para inscribirse en el maratón es el 1 de enero. Desde Brook Street Pier, en el centro de Hobart, hay un autobús gratuito de la carrera que se reserva en línea.
 faq:
   - q: ¿Cuándo y dónde es el Maratón Cadbury?
     a: La fecha de esta edición es el domingo 3 de enero de 2027. Todas las pruebas salen y terminan en la fábrica de chocolate Cadbury, en 100 Cadbury Road, Claremont, a orillas del río Derwent y al norte del centro de Hobart. El maratón sale a las 6:00; la media maratón, a las 6:45; el 1km, a las 8:45; el 5km, a las 9:20, y el 10km, a las 9:30.
@@ -12,8 +12,8 @@ faq:
     a: 'El programa consta de cinco pruebas: maratón, media maratón, 10km, 5km y 1km. La edad mínima es de 18 años para el maratón, 16 para la media, 13 para el 10km y 10 para el 5km. El 1km es para niños de hasta 12 años, y los adultos solo pueden correrlo acompañando a un niño.'
   - q: ¿Cómo se llega a la salida desde el centro de Hobart?
     a: Un autobús gratuito de la carrera, que se reserva en línea, sale de Brook Street Pier, en el paseo marítimo de Hobart, entre las 4:30 y las 8:30, y tarda unos 20 minutos. Los autobuses de vuelta circulan de 9:30 a 12:15. En coche se toma la Brooker Highway hacia el norte. Como el aparcamiento en el recinto de Cadbury está restringido, el de la carrera se encuentra en Claremont Village Green, a menos de 1km a pie de la salida.
-  - q: ¿Están cerradas las inscripciones y dónde se recogen los dorsales?
-    a: 'Sí: la web de inscripción marca como agotadas todas las distancias, también las carreras virtuales. Los dorsales se entregan en The Running Edge, 73 Murray Street, Hobart, de 10:00 a 16:00 los días 30 y 31 de diciembre y 2 de enero. Los que no se hayan recogido están la mañana de la carrera en el edificio Admin de la fábrica, y la organización pide contar para ello con 30 minutos más. No se envían por correo.'
+  - q: ¿Cuándo cierran las inscripciones y dónde se recogen los dorsales?
+    a: La fecha límite para inscribirse en el maratón es el 1 de enero. Los dorsales se entregan en The Running Edge, 73 Murray Street, Hobart, de 10:00 a 16:00 los días 30 y 31 de diciembre y 2 de enero. Los que no se hayan recogido están la mañana de la carrera en el edificio Admin de la fábrica, y la organización pide contar para ello con 30 minutos más. No se envían por correo.
   - q: ¿Qué más hay cerca de la sede de la carrera?
     a: En Berriedale, el barrio vecino en dirección a Hobart, se encuentra el MONA (Museo de Arte Antiguo y Nuevo). Salamanca Place, el paseo marítimo y el kunanyi / monte Wellington quedan a poca distancia en coche.
 ---
@@ -22,13 +22,13 @@ faq:
 
 La carrera arranca a las puertas de la fábrica. Cadbury elabora chocolate en Claremont desde principios de la década de 1920. Las instalaciones ocupan una lengua de tierra baja que se adentra en el río Derwent, unos 15km aguas arriba del centro de Hobart.
 
-El domingo 3 de enero de 2027, esa misma fábrica es la salida y la meta del Maratón Cadbury. La dirección que los corredores dan al taxista es 100 Cadbury Road, Claremont. Todas las distancias del programa regresan al mismo punto, de modo que el recinto fabril acoge el evento entero, desde el primer trote de calentamiento hasta la entrega de la última medalla.
+El domingo 3 de enero de 2027, esa misma fábrica es la salida y la meta del Maratón Cadbury. La dirección que los corredores dan al taxista es 100 Cadbury Road, Claremont. Todas las distancias del programa regresan al mismo punto, de modo que el recinto fabril es el centro del evento, desde el primer trote de calentamiento hasta la entrega de la última medalla.
 
 Para una carrera, es un escenario tan curioso como acertado. En lugar de un estadio hay naves industriales en plena actividad, y el agua rodea el lugar casi por todos lados. Al otro lado del río, las colinas de la orilla occidental de Hobart ascienden hacia el kunanyi / monte Wellington.
 
 ## Cinco distancias y una sola meta
 
-El programa reúne cinco pruebas, todas agotadas en 2027:
+El programa de 2027 reúne cinco pruebas:
 
 - **Maratón** (42.2km): salida a las 6:00, límite de seis horas, edad mínima de 18 años
 - **Media maratón** (21.1km): salida a las 6:45, límite de cuatro horas, edad mínima de 16 años

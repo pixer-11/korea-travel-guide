@@ -34,7 +34,7 @@ faq:
   - q: How do I get to Unifi Arena by public transport?
     a: Take the LRT Sri Petaling Line to Bukit Jalil station, which sits beside the National Sports Complex. From there it's a short walk to the arena. From the city centre you can change onto the line at Hang Tuah or Chan Sow Lin.
   - q: Where are tickets sold, and what do they cost?
-    a: Tickets are sold through the tour promoter's authorised ticketing partner, and that platform lists the prices for each seating category. Tickets resold through social media or unofficial pages are the most common source of fakes.
+    a: GoLive Asia is the only authorised ticket seller for both nights. Tickets resold through social media or unofficial pages are the most common source of fakes.
   - q: Is Unifi Arena indoors?
     a: Yes. It's an enclosed, air-conditioned arena with tiered seating around a central floor, so the January heat and rain stay outside. Many fans bring a light layer because the air conditioning runs cold.
   - q: What is getting home after the show like?
@@ -45,7 +45,7 @@ eventVerifiedOn: '2026-12-27'
 eventOrganizer:
   name: Live Nation Malaysia
   url: https://www.livenation.my
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 eventOffers:
   url: https://www.livenation.my/event/westlife-25-the-anniversary-world-tour-kuala-lumpur-tickets-edp1686551
 ---
@@ -87,7 +87,7 @@ Grab, the region's ride-hailing app, works fine for getting there. On the way ho
 
 ## Tickets and seating
 
-Tickets for both nights are sold through the tour promoter's authorised ticketing partner. That is also where the seating plan and category breakdown live. Prices differ by category, and the ticketing page lists them, so nothing here guesses at figures.
+GoLive Asia is the only authorised ticket seller for both nights. Children under six cannot attend, and anyone under 16 must come with a ticket-holding legal guardian aged 18 or over. GoLive Asia's page also has the seating plan and category breakdown. 
 
 Each night is its own ticket, and the added 13 January show has its own allocation. Tickets traded on social media and unofficial resale pages are where fakes in Malaysia usually turn up, so the authorised platform is the safe source.
 
@@ -100,7 +100,7 @@ Malaysian Westlife crowds treat the ballads as a group activity. Expect phone to
 A few habits that help on the night:
 
 - **Payment:** card and e-wallets such as Touch 'n Go eWallet and GrabPay are widely accepted around the complex and at Bukit Jalil's malls. A little cash helps at smaller stalls.
-- **Bags:** arenas in Malaysia usually run bag checks at the entrance, and smaller bags get through faster.
+- **Cameras and recording equipment:** mobile phones are allowed. Cameras, other recording devices, selfie sticks and tripods are not, and visitors who bring them can be refused entry.
 - **Language:** English is spoken everywhere you'll go. A "terima kasih" (thank you) to staff in Malay goes down well.
 - **Merch:** the tour merchandise stands draw their longest queues in the hour before the show starts and straight after the encore.
 

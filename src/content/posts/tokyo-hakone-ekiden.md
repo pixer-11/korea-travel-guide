@@ -65,7 +65,7 @@ In Tokyo, the stretches through Shinagawa and along Hibiya-dori are lined severa
 
 ## Getting to the course
 
-The Tokyo end is easy to reach by subway. Otemachi Station is served by the Marunouchi, Tozai, Chiyoda and Hanzomon lines plus the Toei Mita Line, and Tokyo Station is a short walk away.
+The Tokyo end is easy to reach by subway. Otemachi Station is served by the Marunouchi, Tozai, Chiyoda and Hanzomon lines plus the Toei Mita Line, and Tokyo Station is a short walk away. The 2027 plan closes some Otemachi exits for part of each day. On January 2 it is C3, from the first train to about 9am. On January 3 it is E1 and E2 from 9am to about 1pm, A4, C7 and C8 from 9am to about 2:30pm, and C3 from 9am to about 3pm.
 
 For Hakone, most fans ride the Odakyu Line from Shinjuku to Odawara or Hakone-Yumoto. The Romancecar limited express makes that trip without changes. Beyond Yumoto, the Hakone Tozan trains and buses share space with the race, and road closures along Route 1 stop buses while the runners pass.
 

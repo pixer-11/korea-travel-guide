@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: mexico-city-hayley-williams-paramore-mexico-city-show
-srcHash: 'da5ede0cdf28'
+srcHash: 'ae721065a9fa'
 title: 'Concierto de Hayley Williams (Paramore) en la Ciudad de México: fecha, boletos y recinto (Ciudad de México)'
 description: El concierto de Hayley Williams (Paramore) en la Ciudad de México es el miércoles 13 de enero de 2027, en el Auditorio Nacional, sobre Paseo de la Reforma, en Chapultepec.
-quickAnswer: El concierto de Hayley Williams (Paramore) en la Ciudad de México es el miércoles 13 de enero de 2027, en el Auditorio Nacional, sobre Paseo de la Reforma, en Chapultepec. La vocalista de Paramore se presenta como solista. Los boletos se venden por los canales propios del recinto, cuyo calendario de eventos aparece en auditorio.com.mx. La estación de Metro más cercana es Auditorio, de la Línea 7, a pocos pasos de la entrada.
+quickAnswer: El concierto de Hayley Williams (Paramore) en la Ciudad de México es el miércoles 13 de enero de 2027, en el Auditorio Nacional, sobre Paseo de la Reforma, en Chapultepec. Es un concierto en solitario de la vocalista de Paramore y los boletos se venden a través de Ticketmaster México. El calendario de eventos del recinto está en auditorio.com.mx. La estación de Metro más cercana es Auditorio, de la Línea 7, a pocos pasos de la entrada.
 faq:
   - q: ¿Cuándo y dónde es el concierto de Hayley Williams en la Ciudad de México?
     a: La fecha es el miércoles 13 de enero de 2027 y el recinto es el Auditorio Nacional, en Paseo de la Reforma 50, dentro del Bosque de Chapultepec, en la alcaldía Miguel Hidalgo.
   - q: ¿Se trata de un concierto de Paramore?
-    a: No. Es un concierto en solitario de Hayley Williams, la vocalista de Paramore. El repertorio lo decide ella, y en ningún sitio se ha publicado qué canciones de Paramore interpretará, si es que incluye alguna.
+    a: No. Es un concierto en solitario de Hayley Williams, la vocalista de Paramore. El repertorio lo decide ella, así que no hay garantía de escuchar canciones de Paramore.
   - q: ¿Cómo se llega al Auditorio Nacional en transporte público?
     a: La opción más directa es la Línea 7 del Metro (la naranja) hasta la estación Auditorio, a unos minutos a pie de la entrada. La Línea 7 conecta con la Línea 1 en Tacubaya y con la Línea 2 en Tacuba.
   - q: ¿Dónde se publican los boletos y la información del evento?
@@ -32,7 +32,7 @@ La fecha en la Ciudad de México pertenece a esa faceta solista. Es un concierto
 - **Formato:** concierto en solitario de Hayley Williams
 - **Información del evento:** el calendario y los enlaces de venta del recinto están en auditorio.com.mx
 
-Los horarios de apertura de puertas y de inicio, los teloneros y los precios figuran en la página de venta de boletos.
+Los boletos se venden a través de Ticketmaster México. Para los conciertos dirigidos a adultos, la norma general del recinto es que los niños deben ser mayores de 3 años y tener boleto.
 
 ## Dentro del Auditorio Nacional
 

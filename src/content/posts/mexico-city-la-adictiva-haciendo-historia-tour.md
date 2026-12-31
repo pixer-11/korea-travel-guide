@@ -33,18 +33,19 @@ faq:
   - q: How do I get to Auditorio Nacional by public transport?
     a: Take Metro Line 7 to Auditorio station, which is a short walk from the venue's plaza. Metrobús Line 7 along Reforma also stops nearby.
   - q: Where are tickets and the start time listed?
-    a: Auditorio Nacional publishes its event calendar and ticket links on auditorio.com.mx, including seating maps and the current price list.
+    a: The concert starts at 8:30pm. Tickets are available through the Auditorio Nacional box office and Ticketmaster Mexico.
   - q: Is it a seated or standing concert?
     a: Auditorio Nacional is a seated hall of roughly 10,000 numbered seats. Even so, fans commonly stand and sing through the best-known ballads.
   - q: Where do visitors usually stay or eat nearby?
     a: Polanco, 10–20 minutes' walk north, has the densest cluster of hotels and restaurants. The Museo Nacional de Antropología is just along Reforma for a daytime visit.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## A Sinaloan banda on Reforma
 
-La Adictiva is a banda sinaloense, a brass band. The group comes from Mesillas in the municipality of Mocorito, Sinaloa, and its full name, La Adictiva Banda San José de Mesillas, still carries the village. The sound is the Sinaloan brass format: tuba carrying the bass line, clarinets and trumpets in stacked harmony, trombones, and the tambora drum driving everything underneath.
+La Adictiva is a banda sinaloense, a brass band. The group comes from Mesillas in the municipality of Concordia, Sinaloa, and its former name, La Adictiva Banda San José de Mesillas, carries the village's name. The sound is the Sinaloan brass format: tuba carrying the bass line, clarinets and trumpets in stacked harmony, trombones, and the tambora drum driving everything underneath.
 
 Most of the crowd knows the romantic ballads word for word, "Después de ti, ¿quién?" above all. Expect an auditorium that sings over the vocalist more than it watches quietly.
 
@@ -52,7 +53,7 @@ Most of the crowd knows the romantic ballads word for word, "Después de ti, ¿q
 
 The Mexico City date of the Haciendo Historia Tour 2027 is January 15, 2027, a Friday. The venue is Auditorio Nacional at Paseo de la Reforma 50. It is the city's most prestigious indoor concert hall, with roughly 10,000 seats rising in steep tiers from the floor-level luneta up to the balconies.
 
-Because the room is a seated auditorium rather than an arena, sightlines are good from most of the house. The upper balconies still put you a long way from the stage. The venue publishes its event calendar and ticket links on auditorio.com.mx. Start times, prices and seating maps are listed there and on the ticket page, not here.
+Because the room is a seated auditorium rather than an arena, sightlines are good from most of the house. The upper balconies still put you a long way from the stage. The venue publishes its event calendar and ticket links on auditorio.com.mx. The concert starts at 8:30pm. Children over three need their own ticket.
 
 ## Reaching Auditorio Nacional
 
@@ -67,7 +68,7 @@ Visitors from out of town usually stay in Polanco or along Reforma, so they can 
 
 ## How the night goes at the Auditorio
 
-The plaza fills well before the doors open. Groups usually meet by the large front steps, and that is where vendors sell unofficial merchandise. Bag checks happen at the entrance. The Auditorio's list of permitted items is on its website, and large bags and outside drinks are routinely turned away.
+The plaza fills well before the doors open. Groups usually meet by the large front steps, and that is where vendors sell unofficial merchandise. Bag checks happen at the entrance. Backpacks, suitcases, pushchairs and other items that obstruct fellow concertgoers must be left at the storage counter. 
 
 - **Seats:** tickets are for a numbered seat, so there is no reason to queue for position.
 - **Inside:** drinks and snacks are sold in the lobbies, and most fans buy a round before the band comes on.

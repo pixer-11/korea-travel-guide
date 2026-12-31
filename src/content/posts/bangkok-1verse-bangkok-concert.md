@@ -26,12 +26,12 @@ gallery: []
 tags:
   - bangkok
   - event
-quickAnswer: The 1VERSE Bangkok Concert date is January 10, 2027, and the venue is Mr. Fox Livehouse in Bangkok. It is the K-pop boy group's first show in Southeast Asia and the opening stop of their second world tour. Ticket sales for K-pop shows in Thailand normally go through Thai ticketing platforms. Fans getting there usually rely on Bangkok's rail lines and ride-hailing apps rather than taxis flagged on the street.
+quickAnswer: The 1VERSE Bangkok Concert date is January 10, 2027, and the venue is Mr. Fox Livehouse in Bangkok. It is the K-pop boy group's first show in Southeast Asia and the opening stop of their second world tour. Tickets for this show are bought and held in the Moiio app. Fans getting there usually rely on Bangkok's rail lines and ride-hailing apps rather than taxis flagged on the street.
 faq:
   - q: When and where is the 1VERSE Bangkok Concert?
-    a: The date is January 10, 2027, and the venue is Mr. Fox Livehouse in Bangkok. It is 1VERSE's Southeast Asia debut and the first stop of their second world tour.
+    a: The concert runs from 7pm to 9pm on January 10, 2027, at Mr. Fox Livehouse in Bangkok. General admission opens at 6:20pm. It is 1VERSE's Southeast Asia debut and the first stop of their second world tour.
   - q: Where are tickets sold?
-    a: K-pop concert tickets in Thailand are usually sold through Thai platforms such as ThaiTicketMajor and The Concert, and promoters post sale details on their social channels. Fans usually avoid unofficial resale in social media groups, where scams are common.
+    a: Tickets for this concert are bought and held in the Moiio app. Accompanying parents or guardians must buy their own general admission ticket. Fans usually avoid unofficial resale in social media groups, where scams are common.
   - q: How do people usually get to the venue?
     a: Most local fans take the BTS Skytrain or MRT as close as they can, then use Grab or Bolt for the last stretch. After the show, many walk a block or two away and request a car from there to get clear of the rush.
   - q: What is the weather like in Bangkok in January?
@@ -40,11 +40,12 @@ faq:
     a: Hotels along the BTS Sukhumvit and Silom lines are the usual choice, since they connect to the Airport Rail Link and most of central Bangkok.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## One night, one room, a first for the region
 
-The date is January 10, 2027. The venue is Mr. Fox Livehouse in Bangkok, and it is a single-night show.
+The date is January 10, 2027. The venue is Mr. Fox Livehouse in Bangkok, and it is a single-night show. General admission opens at 6:20pm and the concert runs from 7pm to 9pm. Latecomers cannot join the fan events.
 
 For 1VERSE it matters twice over. This is the rising K-pop boy group's Southeast Asia debut, and the Bangkok date is the first stop of their second world tour. Bangkok is the first city on this run to get the tour's setlist, staging and fan chants.
 
@@ -56,7 +57,7 @@ Rising groups tend to play rooms like this on early tours. Fans often say these 
 
 ## Tickets and where they are sold
 
-In Thailand, K-pop concert tickets are normally sold through local platforms such as ThaiTicketMajor and The Concert. Promoters also post sale details on their social media pages. Thai fans are used to fast sales: they keep platform accounts set up and line up phones and laptops for the opening minute.
+Tickets for this concert are bought and held in the Moiio app. Promoters also post sale details on their social media pages. Thai fans are used to fast sales: they keep platform accounts set up and line up phones and laptops for the opening minute.
 
 Resale in fan groups on X and Facebook is common, and so are scams there. Experienced fans stick to the official platform or to a transfer method the organiser approves. They avoid paying strangers by bank transfer for a screenshot of a ticket.
 

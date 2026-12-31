@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: los-angeles-wonho-world-tour-noche
-srcHash: '7827e383c139'
+srcHash: 'b8d9b93ce06b'
 title: 'WONHO World Tour ''NOCHE'' en Los Ángeles: fecha, entradas y recinto'
 description: 'La gira WONHO World Tour ''NOCHE'' tiene una única fecha en Los Ángeles: el 13 de enero de 2027, en The Novo, una sala de conciertos de tamaño medio situada en el complejo L.A. LIVE, en el centro de la ciudad.'
-quickAnswer: 'La gira WONHO World Tour ''NOCHE'' tiene una única fecha en Los Ángeles: el 13 de enero de 2027, en The Novo, una sala de conciertos de tamaño medio situada en el complejo L.A. LIVE, en el centro de la ciudad. Starship Entertainment, organizadora de la gira, publica los enlaces de venta de entradas en sus canales oficiales. La mayoría de los fans llega en metro hasta la estación Pico o deja el coche en los aparcamientos de L.A. LIVE.'
+quickAnswer: 'La gira WONHO World Tour ''NOCHE'' tiene una única fecha en Los Ángeles: el 13 de enero de 2027, en The Novo, una sala de conciertos de tamaño medio situada en el complejo L.A. LIVE, en el centro de la ciudad. Las entradas para el concierto de Los Ángeles se venden en la página de The Novo en AXS. La mayoría de los fans llega en metro hasta la estación Pico o deja el coche en los aparcamientos de L.A. LIVE.'
 faq:
   - q: ¿Cuándo y dónde es el concierto 'NOCHE' de WONHO en Los Ángeles?
-    a: La fecha de Los Ángeles es el miércoles 13 de enero de 2027. El recinto es The Novo, dentro del complejo L.A. LIVE, en West Olympic Boulevard, en el centro de Los Ángeles.
+    a: La fecha de Los Ángeles es el miércoles 13 de enero de 2027. La apertura de puertas es a las 19:00 y el inicio del concierto, a las 20:00. El recinto es The Novo, dentro del complejo L.A. LIVE, en West Olympic Boulevard, en el centro de Los Ángeles.
   - q: ¿Dónde se venden las entradas?
-    a: Starship Entertainment, organizadora de la gira, difunde el calendario y los enlaces de venta en sus canales oficiales. Los distintos niveles de precio y si cada zona es de pie o con asiento figuran en la propia ficha de venta.
+    a: Las entradas para el concierto del 13 de enero se venden en la página de The Novo en AXS. En la propia ficha de AXS figuran los distintos niveles de precio y se indica si cada zona es de pie o con asiento.
   - q: ¿Cómo se llega a The Novo sin coche?
     a: La estación Pico, en la línea de tren ligero de Metro, queda a pocos minutos a pie al este de L.A. LIVE. Unas cuantas manzanas al norte está 7th St/Metro Center, con conexión a más líneas. Muchos fans se alojan además en los hoteles de la manzana de L.A. LIVE y van andando.
   - q: ¿Hay aparcamiento en The Novo?
@@ -26,14 +26,14 @@ El 13 de enero de 2027 es miércoles. Por eso el concierto 'NOCHE' de Wonho coin
 
 ## Fecha, entradas y organización de la gira
 
-Los datos básicos caben en pocas líneas. La fecha de Los Ángeles es el 13 de enero de 2027 y el recinto es The Novo. El concierto forma parte del 2027 World Tour 'NOCHE' de Wonho, una gira por varias ciudades de Norteamérica que arranca en enero de 2027.
+Los datos básicos caben en pocas líneas. La fecha de Los Ángeles es el 13 de enero de 2027 y el recinto es The Novo. La apertura de puertas es a las 19:00 y el inicio del concierto, a las 20:00. El concierto forma parte del 2027 World Tour 'NOCHE' de Wonho, una gira por varias ciudades de Norteamérica que arranca en enero de 2027.
 
 - **Artista:** Wonho, solista surcoreano
 - **Organización:** Starship Entertainment
 - **Recinto:** The Novo, L.A. LIVE, centro de Los Ángeles
-- **Dónde están las entradas:** los canales oficiales de Starship Entertainment difunden el calendario de la gira y los enlaces de venta
+- **Dónde están las entradas:** el concierto del 13 de enero figura en la página de The Novo en AXS
 
-Los niveles de precio y los tipos de zona aparecen en la página de venta. Comprar en webs de reventa ajenas a los enlaces oficiales supone un riesgo habitual en los conciertos de K-pop.
+ Comprar en webs de reventa ajenas a los enlaces oficiales supone un riesgo habitual en los conciertos de K-pop.
 
 ## A quién va a ver
 
@@ -45,9 +45,9 @@ Su club de fans, Wenee, tiene fama de ser muy fiel. Una gira por Norteamérica p
 
 The Novo es una sala del tamaño de un teatro, no un pabellón, y ahí reside su atractivo. Comparado con el recinto vecino, incluso el fondo de la sala resulta cercano al escenario, y la acústica está pensada para conciertos amplificados y no para el deporte.
 
-La distribución varía según el espectáculo. En la ficha de venta se indica si cada zona es de pie sin numerar o con localidad asignada. En la pista de pie, el público se va colocando desde delante, y quienes quieren estar junto a la valla suelen hacer cola fuera de L.A. LIVE mucho antes de que abran las puertas.
+La distribución varía según el espectáculo. La entrada indica si la localidad es de pie sin numerar o tiene asiento asignado. Entre quienes tienen entrada de pie, los que quieren estar junto a la valla suelen hacer cola fuera de L.A. LIVE mucho antes de que abran las puertas. Si las entradas de pista son de acceso general y no se venden entradas aparte para la zona delantera (pit), The Novo reparte un número limitado de pulseras para esa zona por orden de llegada.
 
-En el interior hay barras y guardarropa. Se aplican las medidas de seguridad habituales en los conciertos, con revisión de bolsos en la entrada; con un bolso pequeño se pasa más deprisa. La web del propio recinto detalla su política de bolsos y los objetos prohibidos.
+En el interior hay barras y guardarropa. Se aplican las medidas de seguridad habituales en los conciertos, con revisión de bolsos en la entrada. Los bolsos, incluidas las mochilas y las maletas, no pueden superar las 14 × 14 pulgadas (unos 35 × 35 cm). La web del propio recinto detalla su política de bolsos y los objetos prohibidos. Una vez escaneada su entrada, si sale del recinto no podrá volver a entrar.
 
 ## Cómo llegar a L.A. LIVE
 
@@ -64,9 +64,9 @@ Los conciertos de K-pop tienen sus rituales, y desconocerlos es lo que más deso
 
 **Primero, la cola del merchandising.** En las paradas de las giras de K-pop es habitual que los fans empiecen a hacer cola para el merchandising oficial horas antes de la apertura de puertas. Los artículos más solicitados pueden agotarse esa misma noche. En los recintos estadounidenses se acepta la tarjeta casi en todas partes, aunque los datáfonos se ralentizan cuando la cola es larga.
 
-**Los cánticos existen de verdad.** Durante determinadas canciones, Wenee corea cánticos fijos, normalmente el nombre del artista o algún verso clave al compás. Las cuentas de fans comparten guías de cánticos antes de cada gira, y aprenderse uno o dos cambia por completo la experiencia.
+**Los cánticos existen de verdad.** Durante determinadas canciones, Wenee corea cánticos fijos, normalmente el nombre de Wonho o algún verso clave al compás. Las cuentas de fans comparten guías de cánticos antes de cada gira, y aprenderse uno o dos cambia por completo la experiencia.
 
-**Pancartas y lemas.** En la cola, los fans suelen repartir gratis lemas impresos o pancartas, a veces con un momento acordado para que todo el público los levante a la vez. Coger uno no cuesta nada y le hace formar parte del evento.
+**Pancartas y lemas.** En la cola, los fans suelen repartir gratis lemas impresos o pancartas, a veces con un momento acordado para que todo el público los levante a la vez. Los letreros, las banderas, las pancartas y los carteles no pueden superar las 11 × 17 pulgadas (unos 28 × 43 cm) ni ir sujetos a astas o palos.
 
 **Intercambio de regalos.** En la fila circulan pequeños obsequios hechos por los propios fans, como pegatinas, photocards o llaveros. Llevar algunos es opcional, pero frecuente, y se agradece.
 
@@ -84,4 +84,4 @@ Para comer con más calma antes del concierto, el Grand Central Market de Broadw
 
 La gira norteamericana de Wonho pasa por varias ciudades, por lo que algunos fans aprovechan para planear un viaje por la Costa Oeste. Un hotel en el centro simplifica la noche, y el aeropuerto LAX está comunicado con la ciudad mediante lanzadera, VTC o transbordo en metro.
 
-Si le sobra un día, el GRAMMY Museum, vecino del Crypto.com Arena, se encuentra en el mismo L.A. LIVE y dedica sus exposiciones a la música grabada. Es una visita diurna sencilla antes de una noche de K-pop.
+Si le sobra un día, visite el GRAMMY Museum, junto al Crypto.com Arena, en L.A. LIVE, para ver sus exposiciones sobre música grabada. Es una visita diurna sencilla antes de una noche de K-pop.

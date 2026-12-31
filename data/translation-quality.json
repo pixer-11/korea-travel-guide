@@ -4781,7 +4781,7 @@
   "at": "2026-08-15T03:29:41.019Z"
  },
  "es/new-delhi-humayun-s-tomb": {
-  "hash": "8ae14eddcc6e",
+  "hash": "60f35cc2ed96",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -6398,7 +6398,7 @@
   "at": "2026-08-15T03:36:06.990Z"
  },
  "es/siena-piazza-del-campo": {
-  "hash": "d49c1db0d313",
+  "hash": "47da4bd504d3",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -11935,7 +11935,7 @@
   "at": "2026-08-15T03:02:03.299Z"
  },
  "ja/new-delhi-humayun-s-tomb": {
-  "hash": "14f37b2cd5fb",
+  "hash": "7faeb7bb872f",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -13482,7 +13482,7 @@
   "at": "2026-08-25T09:20:10.281Z"
  },
  "ja/siena-piazza-del-campo": {
-  "hash": "2b81da1e7102",
+  "hash": "bf61b85c6458",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -19068,7 +19068,7 @@
   "at": "2026-08-15T02:28:23.212Z"
  },
  "ko/new-delhi-humayun-s-tomb": {
-  "hash": "01cf55829efb",
+  "hash": "54b53afcab96",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -20608,7 +20608,7 @@
   "at": "2026-08-25T09:20:17.760Z"
  },
  "ko/siena-piazza-del-campo": {
-  "hash": "c0dad3b22bb5",
+  "hash": "22ac443b8efd",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -25858,7 +25858,7 @@
   "at": "2026-08-15T12:07:35.358Z"
  },
  "zh/new-delhi-humayun-s-tomb": {
-  "hash": "8344ee6ca1dd",
+  "hash": "f083e171c32f",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -27363,7 +27363,7 @@
   "at": "2026-08-25T09:20:24.677Z"
  },
  "zh/siena-piazza-del-campo": {
-  "hash": "d3c936968acd",
+  "hash": "929fed8c7be7",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -31829,7 +31829,7 @@
   "at": "2026-10-12T01:47:41.556Z"
  },
  "es/kurashiki-kurashiki-bikan-historical-quarter": {
-  "hash": "99bcb08b37ae",
+  "hash": "d49c5a53b086",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -31850,7 +31850,7 @@
   "at": "2026-10-12T02:42:25.253Z"
  },
  "ja/kurashiki-kurashiki-bikan-historical-quarter": {
-  "hash": "8bdadeb3d699",
+  "hash": "3bf8b9f08ee5",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -31871,7 +31871,7 @@
   "at": "2026-10-12T02:42:28.991Z"
  },
  "ko/kurashiki-kurashiki-bikan-historical-quarter": {
-  "hash": "ee748cfb59ef",
+  "hash": "c54f7e2a6425",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -31892,7 +31892,7 @@
   "at": "2026-10-12T02:42:48.058Z"
  },
  "zh/kurashiki-kurashiki-bikan-historical-quarter": {
-  "hash": "27e5d27a384e",
+  "hash": "c233fcd17c22",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -36379,7 +36379,7 @@
   "at": "2026-11-02T17:39:59.826Z"
  },
  "ko/auckland-asb-classic-auckland-tennis-open": {
-  "hash": "6dcf1fb59934",
+  "hash": "63ec626517fa",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -39326,7 +39326,7 @@
   "at": "2026-11-16T07:46:39.481Z"
  },
  "ko/adana-adana-half-marathon-17-adana-yar-maratonu": {
-  "hash": "a7e002696edf",
+  "hash": "84e53f1ed7c8",
   "score": 1,
   "registerBreak": false,
   "worst": "아다나라는 도시에 관해 일반적으로 말할 수 있는 점은 평지라는 사실입니다.",
@@ -42364,7 +42364,7 @@
   "at": "2026-12-28T07:39:37.842Z"
  },
  "ko/adelaide-adelaide-international": {
-  "hash": "69d3ab35f578",
+  "hash": "b6727b30ad3e",
   "score": 1,
   "registerBreak": false,
   "worst": "단골 관객들은 자외선 대비를 티켓만큼이나 당연한 준비물로 여깁니다.",
@@ -43190,7 +43190,7 @@
   "at": "2026-12-14T07:49:28.322Z"
  },
  "ko/abu-dhabi-al-hosn-festival": {
-  "hash": "a82ef250d9a2",
+  "hash": "669749fa0d02",
   "score": 1,
   "registerBreak": false,
   "worst": "성벽은 산호석과 바닷돌을 쌓아 회반죽을 바르고 하얗게 칠한 것입니다.",
@@ -43309,7 +43309,7 @@
   "at": "2026-12-14T07:49:41.136Z"
  },
  "ko/bangkok-1verse-bangkok-concert": {
-  "hash": "b77d6346c408",
+  "hash": "78cd2d0a9bfa",
   "score": 1,
   "registerBreak": false,
   "worst": "무대와 관객 사이가 소리치면 닿을 만큼 가까워서, 멤버들이 팬들의 응원 구호를 직접 듣고 화답할 수 있습니다.",
@@ -43932,7 +43932,7 @@
   "at": "2026-12-28T07:39:43.598Z"
  },
  "ko/abu-dhabi-world-future-energy-summit-2027": {
-  "hash": "6b071d49d6d0",
+  "hash": "2acd0aef0176",
   "score": 1,
   "registerBreak": false,
   "worst": "서밋은 오래전부터 매년 1월 아부다비 지속가능성 주간과 같은 시기에 함께 이어져 왔기 때문에",
@@ -43988,7 +43988,7 @@
   "at": "2026-12-21T07:35:19.420Z"
  },
  "ko/berlin-grune-woche-green-week-berlin": {
-  "hash": "5c9cb493ff96",
+  "hash": "11ee26024d30",
   "score": 1,
   "registerBreak": false,
   "worst": "평일, 특히 주중에는 대체로 여유가 있는 편입니다.",
@@ -44555,7 +44555,7 @@
   "at": "2026-12-26T07:26:31.375Z"
  },
  "es/kolkata-eco-park": {
-  "hash": "5ea0cf6c4121",
+  "hash": "0610a758fefd",
   "score": 1,
   "registerBreak": false,
   "worst": "Los fines de semana, después de las 4pm, el parque se satura",
@@ -44576,14 +44576,14 @@
   "at": "2026-12-26T07:26:39.776Z"
  },
  "ja/kolkata-eco-park": {
-  "hash": "58bf19c547b9",
+  "hash": "7180d2b275f2",
   "score": 1,
   "registerBreak": false,
   "worst": "インアでも最大級の計画都市公園のひとつで、中心に広がる巨大な湖「プラクリティ・ティルタ」を核として設計されています。",
   "at": "2026-12-26T07:26:44.537Z"
  },
  "ko/kolkata-eco-park": {
-  "hash": "8aecb965d0c3",
+  "hash": "957adbc1145c",
   "score": 1,
   "registerBreak": false,
   "worst": "이른 아침 시간대 개장이 없다 보니, 해돋이 산책을 즐길 만한 공원은 아닙니다.",
@@ -44597,7 +44597,7 @@
   "at": "2026-12-26T07:28:09.579Z"
  },
  "zh/kolkata-eco-park": {
-  "hash": "29a2ea643926",
+  "hash": "e50b4ad19d6e",
   "score": 1,
   "registerBreak": false,
   "worst": "附近已建成地铁橙线的生态公园站，但截至2026年末仍未开通，打算利用该站出行的话，请先确认是否已经开放",
@@ -56651,28 +56651,28 @@
   "at": "2026-12-27T21:26:47.833Z"
  },
  "ko/tokyo-wrestle-kingdom-new-japan-pro-wrestling": {
-  "hash": "6aee501640f1",
+  "hash": "b671302e6266",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T01:54:08.403Z"
  },
  "ja/tokyo-wrestle-kingdom-new-japan-pro-wrestling": {
-  "hash": "75be87580a01",
+  "hash": "3d6581741b89",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T01:54:08.403Z"
  },
  "es/tokyo-wrestle-kingdom-new-japan-pro-wrestling": {
-  "hash": "a37a42b96078",
+  "hash": "7a0633d8884e",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T01:54:08.403Z"
  },
  "zh/tokyo-wrestle-kingdom-new-japan-pro-wrestling": {
-  "hash": "9c96479b9102",
+  "hash": "c647ad850a26",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -56756,28 +56756,28 @@
   "at": "2026-12-28T01:54:08.403Z"
  },
  "ko/pyeongchang-pyeongchang-trout-festival": {
-  "hash": "ff7fcfa63e68",
+  "hash": "e8fc10724e4f",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T21:26:47.833Z"
  },
  "ja/pyeongchang-pyeongchang-trout-festival": {
-  "hash": "4b757259cb19",
+  "hash": "bdedcdd93ba0",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T21:26:47.833Z"
  },
  "es/pyeongchang-pyeongchang-trout-festival": {
-  "hash": "637d14497346",
+  "hash": "5a088fcfb417",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T21:26:47.833Z"
  },
  "zh/pyeongchang-pyeongchang-trout-festival": {
-  "hash": "85e5c5e329bc",
+  "hash": "84ac685c8a59",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -57512,28 +57512,28 @@
   "at": "2026-12-28T00:15:24.849Z"
  },
  "ko/incheon-kenshi-yonezu-world-tour": {
-  "hash": "bb02a809de69",
+  "hash": "b0627c2e0c4b",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T00:15:24.849Z"
  },
  "ja/incheon-kenshi-yonezu-world-tour": {
-  "hash": "674ae6eec4df",
+  "hash": "a3104629e2a5",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T00:15:24.849Z"
  },
  "es/incheon-kenshi-yonezu-world-tour": {
-  "hash": "c7da977dd559",
+  "hash": "e2dfe6c6007b",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T00:15:24.849Z"
  },
  "zh/incheon-kenshi-yonezu-world-tour": {
-  "hash": "3c27a8c64b21",
+  "hash": "7806e3588426",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -58380,28 +58380,28 @@
   "at": "2026-12-28T02:58:58.337Z"
  },
  "ko/tokyo-hatsu-basho-january-grand-sumo-tournament": {
-  "hash": "752ffaf323a1",
+  "hash": "00b24153eaa6",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T02:58:58.337Z"
  },
  "ja/tokyo-hatsu-basho-january-grand-sumo-tournament": {
-  "hash": "05ef66b1cea4",
+  "hash": "d255b11e671b",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T02:58:58.337Z"
  },
  "es/tokyo-hatsu-basho-january-grand-sumo-tournament": {
-  "hash": "eb25ca228e4d",
+  "hash": "b914cee93333",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T02:58:58.337Z"
  },
  "zh/tokyo-hatsu-basho-january-grand-sumo-tournament": {
-  "hash": "b2b46ba9e135",
+  "hash": "1e851b1bceb2",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -58541,49 +58541,49 @@
   "at": "2026-12-28T03:00:33.445Z"
  },
  "ko/hobart-cadbury-marathon": {
-  "hash": "4b19506b1bd1",
+  "hash": "d9b70d2849b2",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T05:37:53.144Z"
  },
  "ja/hobart-cadbury-marathon": {
-  "hash": "e76f1689fbf4",
+  "hash": "4aa01a5345b4",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T05:37:53.144Z"
  },
  "es/hobart-cadbury-marathon": {
-  "hash": "246ed3cf1e4a",
+  "hash": "98527337ef3a",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T05:37:53.144Z"
  },
  "zh/hobart-cadbury-marathon": {
-  "hash": "09c0b56f3616",
+  "hash": "58493d4a3679",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T05:37:53.144Z"
  },
  "ja/auckland-asb-classic-auckland-tennis-open": {
-  "hash": "7d512adba1b5",
+  "hash": "b077fcd80163",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T04:40:36.890Z"
  },
  "es/auckland-asb-classic-auckland-tennis-open": {
-  "hash": "6055ded4fff3",
+  "hash": "7bae9b59e478",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T04:40:36.890Z"
  },
  "zh/auckland-asb-classic-auckland-tennis-open": {
-  "hash": "61ddec4ef76f",
+  "hash": "96c224aaf9cb",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -58632,56 +58632,56 @@
   "at": "2026-12-28T04:40:36.890Z"
  },
  "ko/taipei-standard-chartered-taipei-marathon": {
-  "hash": "dd7e2b21dfd8",
+  "hash": "2d5de4e05347",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T04:40:36.890Z"
  },
  "ja/taipei-standard-chartered-taipei-marathon": {
-  "hash": "88751cee12ac",
+  "hash": "9bca2b80fdb3",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T04:40:36.890Z"
  },
  "es/taipei-standard-chartered-taipei-marathon": {
-  "hash": "de22ba60aeee",
+  "hash": "be4a7c2ca935",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T04:40:36.890Z"
  },
  "zh/taipei-standard-chartered-taipei-marathon": {
-  "hash": "7c920f9136d9",
+  "hash": "de60859ee5b6",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T04:40:36.890Z"
  },
  "ko/paris-nba-paris-game-2027": {
-  "hash": "44b78c328900",
+  "hash": "85284213d344",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T04:40:36.890Z"
  },
  "ja/paris-nba-paris-game-2027": {
-  "hash": "f49b8a2fe569",
+  "hash": "6b9c11b9b067",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T04:40:36.890Z"
  },
  "es/paris-nba-paris-game-2027": {
-  "hash": "627e9d0a18f7",
+  "hash": "879612f325a3",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T04:40:36.890Z"
  },
  "zh/paris-nba-paris-game-2027": {
-  "hash": "96e0b6c2fc65",
+  "hash": "c5a11b17fbc9",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -58800,28 +58800,28 @@
   "at": "2026-12-28T05:27:43.912Z"
  },
  "ko/kolkata-tata-steel-india-rapid-blitz-chess": {
-  "hash": "af96c52f9889",
+  "hash": "b0d4dcd5d2cb",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T05:27:43.912Z"
  },
  "ja/kolkata-tata-steel-india-rapid-blitz-chess": {
-  "hash": "49513ff24ba9",
+  "hash": "6424da443baa",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T05:27:43.912Z"
  },
  "es/kolkata-tata-steel-india-rapid-blitz-chess": {
-  "hash": "c8c76b3fea32",
+  "hash": "c2e1444a36dd",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T05:27:43.912Z"
  },
  "zh/kolkata-tata-steel-india-rapid-blitz-chess": {
-  "hash": "213c82897b43",
+  "hash": "2f8485bb86b4",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -58856,56 +58856,56 @@
   "at": "2026-12-28T05:37:53.144Z"
  },
  "ko/ruhpolding-biathlon-world-cup-ruhpolding": {
-  "hash": "aee48770e2cc",
+  "hash": "e30c3e889e66",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T05:37:53.144Z"
  },
  "ja/ruhpolding-biathlon-world-cup-ruhpolding": {
-  "hash": "d6b1596e63cc",
+  "hash": "23cbabe012fa",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T05:37:53.144Z"
  },
  "es/ruhpolding-biathlon-world-cup-ruhpolding": {
-  "hash": "48693ceeb420",
+  "hash": "031cba8e887c",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T05:37:53.144Z"
  },
  "zh/ruhpolding-biathlon-world-cup-ruhpolding": {
-  "hash": "22eea92fa84c",
+  "hash": "1acc2c759002",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T05:37:53.144Z"
  },
  "ko/wellington-race-of-champions-new-zealand": {
-  "hash": "a21be280fbb6",
+  "hash": "d9c3b10e5133",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T05:30:03.074Z"
  },
  "ja/wellington-race-of-champions-new-zealand": {
-  "hash": "dc71e08385d2",
+  "hash": "55201a465252",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T05:30:03.074Z"
  },
  "es/wellington-race-of-champions-new-zealand": {
-  "hash": "d5ecb47b5ae7",
+  "hash": "f77efea5c148",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T05:30:03.074Z"
  },
  "zh/wellington-race-of-champions-new-zealand": {
-  "hash": "aec06cecb4b4",
+  "hash": "ef1b996bd770",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -59059,28 +59059,28 @@
   "at": "2026-12-28T07:26:55.270Z"
  },
  "ko/harbin-harbin-ice-and-snow-festival": {
-  "hash": "2a8b310c5168",
+  "hash": "b46c41b2e422",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T07:41:24.773Z"
  },
  "ja/harbin-harbin-ice-and-snow-festival": {
-  "hash": "da5639675025",
+  "hash": "5b87a48e6cb3",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T07:41:24.773Z"
  },
  "es/harbin-harbin-ice-and-snow-festival": {
-  "hash": "132f02a7f6e9",
+  "hash": "9ecee8943c70",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T07:41:24.773Z"
  },
  "zh/harbin-harbin-ice-and-snow-festival": {
-  "hash": "6d6d63370cf1",
+  "hash": "be18530bae64",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -59248,28 +59248,28 @@
   "at": "2026-12-28T07:26:55.270Z"
  },
  "ko/rome-villa-borghese": {
-  "hash": "09d148e1f565",
+  "hash": "52d51d5417a8",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T07:26:55.270Z"
  },
  "ja/rome-villa-borghese": {
-  "hash": "410660937cb3",
+  "hash": "daf8761b3f35",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T07:26:55.270Z"
  },
  "es/rome-villa-borghese": {
-  "hash": "b685ae2e8390",
+  "hash": "1b261c0acacf",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T07:26:55.270Z"
  },
  "zh/rome-villa-borghese": {
-  "hash": "224cc3ffa790",
+  "hash": "099cf4f5dba2",
   "score": 1,
   "registerBreak": false,
   "worst": "",

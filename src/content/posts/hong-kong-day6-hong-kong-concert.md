@@ -1,6 +1,6 @@
 ---
-title: 'DAY6 Hong Kong Concert: Dates, Tickets & Venue (Hong Kong)'
-description: The DAY6 Hong Kong Concert date is January 15, 2027, at AsiaWorld-Expo Hall 3, beside Hong Kong International Airport.
+title: 'Young K (DAY6) Solo Concert Hong Kong: Dates, Tickets & Venue (Hong Kong)'
+description: The date of the Hong Kong solo concert by DAY6 member Young K is January 15, 2027, at AsiaWorld-Expo Hall 3, beside Hong Kong International Airport.
 country: Hong Kong
 region: Hong Kong
 category: event
@@ -32,24 +32,24 @@ gallery:
 tags:
   - hong kong
   - event
-quickAnswer: 'The DAY6 Hong Kong Concert date is January 15, 2027, at AsiaWorld-Expo Hall 3, beside Hong Kong International Airport. It is a solo show, not a full-band DAY6 concert: the billing is "Young K Solo Tour <YOUNGEST> in HONG KONG". The venue has its own Airport Express station, AsiaWorld-Expo, at the end of the line.'
+quickAnswer: 'The date of the Hong Kong solo concert by DAY6 member Young K is January 15, 2027, at AsiaWorld-Expo Hall 3, beside Hong Kong International Airport. It is a solo show, not a full-band DAY6 concert: the billing is "Young K Solo Tour <YOUNGEST> in HONG KONG". The venue has its own Airport Express station, AsiaWorld-Expo, at the end of the line.'
 faq:
   - q: Is the January 15, 2027 Hong Kong show a full DAY6 concert?
     a: No. It is Young K's solo show, billed as "Young K Solo Tour <YOUNGEST> in HONG KONG". The full band last played AsiaWorld-Expo on January 17–18, 2026, on its 10th Anniversary Tour.
   - q: Where is AsiaWorld-Expo Hall 3 and how do I get there?
     a: AsiaWorld-Expo is at Chek Lap Kok on Lantau Island, next to Hong Kong International Airport. Take the MTR Airport Express to its last stop, AsiaWorld-Expo Station, which connects directly to the halls. It is one stop past Airport station.
   - q: Where can I find ticket and seating information?
-    a: The promoter's ticketing listing carries the seat map, ticket tiers and door times.
+    a: Cityline is the official ticket seller for this seated concert, and self-collection of tickets starts at noon on January 4, 2027. Children under three cannot attend.
   - q: How do people get back to the city after the show?
     a: Most take the Airport Express back to Kowloon or Hong Kong Station. Staff usually manage a queue at AsiaWorld-Expo Station after big concerts. Taxis are the alternative, though the rank is slow on concert nights.
   - q: Where do concertgoers usually stay?
     a: Popular choices are the airport hotels, such as Hong Kong SkyCity Marriott next to the venue, and Tung Chung for mid-range rooms. People wanting city nights stay near Kowloon or Hong Kong Station on the Airport Express line.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
-## A DAY6 night, with one member on the bill
+## Young K's solo night in Hong Kong
 
 Read the billing carefully. The January 15, 2027 Hong Kong show is "Young K Solo Tour <YOUNGEST> in HONG KONG", and the full band is not on it.
 
@@ -59,9 +59,9 @@ The full group has played here recently. DAY6 performed at AsiaWorld-Expo on Jan
 
 ## The date and the hall
 
-The date is January 15, 2027, and the venue is AsiaWorld-Expo, Hall 3. AsiaWorld-Expo is a large exhibition and events complex at Chek Lap Kok on Lantau Island, directly next to Hong Kong International Airport.
+The concert starts at 7pm on January 15, 2027, and the venue is AsiaWorld-Expo, Hall 3. AsiaWorld-Expo is a large exhibition and events complex at Chek Lap Kok on Lantau Island, directly next to Hong Kong International Airport.
 
-Hall 3 is one of the complex's exhibition halls, set up as a concert space for shows like this. Expect a long, open room rather than a stadium bowl. The promoter's ticketing page lists seat maps, ticket tiers and door times.
+Hall 3 is one of the complex's exhibition halls, set up as a concert space for shows like this. Expect a long, open room rather than a stadium bowl. Items larger than 38 × 30 × 20 cm are not allowed in the hall. Coming back in after leaving takes both a re-entry token and the original concert ticket.
 
 Mid-January in Hong Kong is usually cool and dry, often in the mid-teens Celsius in the evening. A light jacket is useful for the wait outside and the open-air walk back to the station.
 

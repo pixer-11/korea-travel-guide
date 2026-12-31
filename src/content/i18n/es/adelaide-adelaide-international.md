@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: adelaide-adelaide-international
-srcHash: '60d423d97b0f'
+srcHash: 'b3f32053de70'
 title: 'Adelaide International: fechas, entradas y sede (Adelaida)'
 description: Las fechas del Adelaide International son del lunes 11 al sábado 16 de enero de 2027. Su sede es el Memorial Drive Tennis Centre, conocido como The Drive, a orillas del río Torrens, en North Adelaide.
 quickAnswer: Las fechas del Adelaide International son del lunes 11 al sábado 16 de enero de 2027. Su sede es el Memorial Drive Tennis Centre, conocido como The Drive, a orillas del río Torrens, en North Adelaide. El torneo reúne una prueba WTA 500 y otra ATP 250. Las entradas se venden en tennis.com.au, y la ATP publica el cuadro y los resultados en atptour.com.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es la sede del Adelaide International?
     a: El Memorial Drive Tennis Centre, conocido como The Drive, situado en War Memorial Drive, en North Adelaide. Se encuentra junto al Adelaide Oval, en la orilla norte del río Torrens.
   - q: ¿Cómo se llega al Memorial Drive Tennis Centre?
-    a: La mayoría de los aficionados va en tren hasta la estación de ferrocarril de Adelaida (Adelaide Railway Station), en North Terrace, y cruza después la pasarela Riverbank en dirección al Adelaide Oval. Desde allí quedan unos 15 minutos a pie junto al río.
+    a: La mayoría de los aficionados va en tren hasta la estación de ferrocarril de Adelaida (Adelaide Railway Station), en North Terrace, y cruza después la pasarela Riverbank en dirección al Adelaide Oval. El trayecto completo a pie desde la estación dura unos 15 minutos.
   - q: ¿Dónde se publican las entradas y el orden de juego?
     a: Las entradas se venden en tennis.com.au. La ATP publica en atptour.com el cuadro masculino, el orden de juego y los resultados.
   - q: ¿Es un torneo masculino o femenino?
@@ -36,13 +36,13 @@ Entre la estación y las pistas se encuentran Elder Park, el Adelaide Festival C
 
 ## Entradas y cuadro
 
-Las entradas se venden en tennis.com.au, la web de Tennis Australia, donde figuran las distintas sesiones de cada día. El circuito ATP publica en atptour.com el cuadro masculino, el orden de juego y los resultados, y la WTA hace lo mismo con la prueba femenina.
+Las entradas se venden en tennis.com.au, la web de Tennis Australia, donde figuran las distintas sesiones de cada día. Los niños de 11 años o menos deben estar acompañados y supervisados durante todo el evento por uno de sus progenitores o un tutor, que en ambos casos deberá tener al menos 18 años. El circuito ATP publica en atptour.com el cuadro masculino, el orden de juego y los resultados, y la WTA hace lo mismo con la prueba femenina.
 
 El orden de juego de cada jornada se fija la tarde anterior. La presencia de los jugadores nunca está garantizada, ya que las retiradas son frecuentes en la semana previa a un Grand Slam.
 
 ## A pie de pista en el enero de Adelaida
 
-En Adelaida, enero es pleno verano, y en las sesiones diurnas el calor sobre la pista dura puede ser intenso. Para los asiduos, protegerse del sol forma parte de la entrada.
+En Adelaida, enero es pleno verano, y en las sesiones diurnas el calor sobre la pista dura puede ser intenso. Para los asiduos, protegerse del sol forma parte de la entrada. El recinto no ofrece servicio de consigna para bolsos grandes ni maletas.
 
 - **Sombra y sol:** entre el público de las sesiones de día, el sombrero de ala ancha, la crema solar y la botella de agua rellenable son el equipo habitual.
 - **Normas en las gradas:** durante los puntos, los espectadores permanecen sentados. Solo se cambia de sitio en los descansos, es decir, tras los juegos impares y entre sets; hasta entonces, los acomodadores retienen en el pasillo a quienes llegan tarde.

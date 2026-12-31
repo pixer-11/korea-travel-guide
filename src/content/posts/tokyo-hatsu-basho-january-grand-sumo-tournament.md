@@ -1,6 +1,6 @@
 ---
 title: 'Hatsu Basho (January Grand Sumo Tournament): Dates, Tickets & Venue (Tokyo)'
-description: Hatsu Basho, the January Grand Sumo Tournament, is at Ryogoku Kokugikan, Tokyo, from January 10 to 24, 2027. All 15 days are sold out.
+description: Hatsu Basho, the January Grand Sumo Tournament, is at Ryogoku Kokugikan, Tokyo, from January 10 to 24, 2027. The tournament lasts 15 days.
 country: Japan
 region: Tokyo
 category: event
@@ -27,14 +27,14 @@ gallery: []
 tags:
   - tokyo
   - event
-quickAnswer: Hatsu Basho, the January Grand Sumo Tournament, is at Ryogoku Kokugikan in Tokyo from January 10 to 24, 2027. All 15 days are sold out, and no tickets are sold on the day. Doors open at 8:45am on most days, the main bouts start around 2pm, and the last one ends around 6pm. Ryogoku Station on the JR Sobu Line sits right beside the hall.
+quickAnswer: Hatsu Basho, the January Grand Sumo Tournament, is at Ryogoku Kokugikan in Tokyo from January 10 to 24, 2027. No tickets are sold on the day if all seats have been booked in advance. Doors open at 8:45am on most days, the main bouts start around 2pm, and the last one ends around 6pm. Ryogoku Station on the JR Sobu Line sits right beside the hall.
 faq:
   - q: When is the Hatsu Basho 2027?
     a: It runs for 15 days, from Sunday January 10 to Sunday January 24, 2027. It's the first of Japan's six annual Grand Sumo Tournaments.
   - q: Where is the January sumo tournament held, and how do I get there?
     a: It's held at Ryogoku Kokugikan in Ryogoku, Tokyo. From the west exit of Ryogoku Station on the JR Sobu Line, the hall is a short walk. The Toei Oedo Line's Ryogoku Station is also a few minutes away.
   - q: Who sells Hatsu Basho tickets?
-    a: The Japan Sumo Association, the tournament organiser, sells them through its official ticketing site. All 15 days of January 2027 are sold out, and the box office sells nothing on the day. Seat types are ringside (tamari-seki), floor boxes for four (masu-seki) and upper-tier chairs (isu-seki).
+    a: The Japan Sumo Association, the tournament organiser, sells them through its official ticketing site. The box office sells no tickets on the day if all seats have been booked in advance. Tickets bought through the English Ticket Oosumo service can only be printed at a Seven-Eleven in Japan. Seat types are ringside (tamari-seki), floor boxes for four (masu-seki) and upper-tier chairs (isu-seki).
   - q: How long should I stay on the day?
     a: Doors open at 8:45am, at 10:30am on January 22 and 23, and at 10am on January 24. Bouts finish around 6pm. Many visitors come in after lunch and stay through the top-division ring-entering ceremony and bouts, which take up the late afternoon.
   - q: Can I eat in my seat?
@@ -44,14 +44,14 @@ draft: false
 eventVerifiedOn: '2026-12-28'
 eventOffers:
   url: https://sumo.pia.jp/en/
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-31'
 ---
 
 ## A Shrine Roof Hanging Over a Clay Ring
 
 The roof floats over the ring. Inside Ryogoku Kokugikan, a Shinto-style shrine roof hangs on cables above the dohyo, the raised ring of packed clay. Four coloured tassels drop from its corners, one for each season. Everything else in the hall, from the square cushion boxes to the steep upper tier of chairs, points down at that one small circle.
 
-The Hatsu Basho opens the sumo year. It's the first of Japan's six annual Grand Sumo Tournaments, and in 2027 it runs for 15 days, from Sunday January 10 to Sunday January 24. Every one of those days has a full programme. Wrestlers from the lowest ranks up to the yokozuna each fight once a day, usually in the top divisions, or on alternate days in the lower ones.
+The Hatsu Basho opens the sumo year. It's the first of Japan's six annual Grand Sumo Tournaments, and in 2027 it runs for 15 days, from Sunday January 10 to Sunday January 24. Every one of those days has a full programme. Wrestlers in the top divisions usually fight once a day, while those in the lower divisions fight on alternate days.
 
 ## From Morning Drum to the Final Bout
 
@@ -71,11 +71,11 @@ The fight itself often lasts a few seconds. Nearly all of the time goes on the b
 
 There are three kinds of seat, and the choice decides your day. The organiser is the Japan Sumo Association (Nihon Sumo Kyokai), which sells tickets through its official ticketing site. That's also where the tournament dates and seating plans appear. Children aged four and over need a ticket of their own.
 
-- **Tamari-seki (ringside):** floor cushions right beside the dohyo. You get a close view and a real chance that a wrestler lands in your lap. Eating, drinking and photography aren't allowed here.
+- **Tamari-seki (ringside):** floor cushions right beside the dohyo. You get a close view and a real chance that a wrestler lands in your lap. You must be at least 16 to sit here. Eating, drinking and photography aren't allowed here.
 - **Masu-seki (box seats):** square floor boxes with cushions, sold as whole boxes, usually for four. They're cramped for long legs, but they're where most of the eating, drinking and conversation happens.
 - **Isu-seki (chairs):** tiered seating on the upper level. The back rows are far from the ring, but you get the full view of the hanging roof.
 
-**January 2027 is sold out on all 15 days**, and when that happens the box office sells no tickets on the day. Resale sites are a gamble. Tickets may be passed on to family or friends without profit, but resale without the association's permission is banned, and people who trade in tickets can be refused entry.
+If all seats have been booked in advance, the box office sells no tickets on the day. Resale sites are a gamble. Tickets may be passed on to family or friends without profit, but resale without the association's permission is banned, and people who trade in tickets can be refused entry.
 
 The 2027 calendar has five more tournaments. The next one is in Osaka from March 14 to 28, with tickets on sale from February 6. Sumo returns to the Kokugikan from May 9 to 23, on sale from April 10, and from September 12 to 26, on sale from August 7.
 

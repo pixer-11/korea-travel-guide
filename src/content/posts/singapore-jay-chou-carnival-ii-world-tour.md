@@ -28,11 +28,11 @@ tags:
 quickAnswer: Jay Chou Carnival II World Tour plays Singapore's National Stadium in Kallang for three nights, 8–10 January 2027, and the Singapore leg is themed "Sunny Day". Tickets for all three nights are sold through the concert organiser. Stadium MRT on the Circle Line is the closest train stop.
 faq:
   - q: When and where is Jay Chou Carnival II in Singapore?
-    a: It runs for three nights, 8–10 January 2027, at the National Stadium in The Kallang. The Singapore shows are themed "Sunny Day".
+    a: It runs for three nights, 8–10 January 2027, at the National Stadium in The Kallang. On Friday, doors open at 6:30pm and the show starts at 8pm. On Saturday and Sunday, doors open at 6pm and the shows start at 7:30pm. The Singapore shows are themed "Sunny Day".
   - q: Which MRT station is closest to the National Stadium?
     a: Stadium MRT on the Circle Line (CC6) opens onto The Kallang. Kallang MRT on the East-West Line (EW10) is a 10–15 minute walk away and is a common choice for the trip home.
   - q: Who sells tickets for the Singapore shows?
-    a: Tickets for all three nights at the National Stadium are sold through the concert organiser.
+    a: Tickets for all three nights at the National Stadium are sold through the concert organiser. The stadium refuses resold tickets.
   - q: Will rain affect the concert?
     a: January is monsoon season in Singapore, but the National Stadium has a retractable dome roof that covers the seating bowl.
   - q: Where can I eat near the stadium before the show?
@@ -42,7 +42,7 @@ draft: false
 eventVerifiedOn: '2026-12-23'
 eventOffers:
   url: https://ticketmaster.sg/
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## Three nights under the Kallang dome
@@ -63,7 +63,7 @@ Taxis and ride-hail cars queue at designated pick-up points around The Kallang. 
 
 ## Concert night at The Kallang
 
-Tickets for the three nights are sold through the concert organiser, with seats spread across the stadium's tiered bowl. On show nights, Mandarin is heard as often as English around the stadium.
+Tickets for the three nights are sold through the concert organiser, with seats spread across the stadium's tiered bowl. Resold tickets are refused at the gate, and children under six cannot enter. Bags must be no larger than 35 × 20 × 30 cm. On show nights, Mandarin is heard as often as English around the stadium.
 
 Fans usually arrive well before the show and eat first. Kallang Wave Mall, beside the stadium, has chain restaurants and quick places to eat. Some shops are shut during a renovation that runs until 2028. For hawker food at Old Airport Road Food Centre, take the Circle Line one stop to Mountbatten and walk about five minutes. It is one of Singapore's best-known food centres.
 

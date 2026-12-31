@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: tokyo-wrestle-kingdom-new-japan-pro-wrestling
-srcHash: '64a7f95668cc'
+srcHash: '59ece696d50a'
 title: 'Wrestle Kingdom (New Japan Pro-Wrestling): fechas, entradas y recinto (Tokio)'
-description: Wrestle Kingdom 21, el mayor espectáculo del año de New Japan Pro-Wrestling, es el lunes 4 de enero de 2027 en el Tokyo Dome. Las puertas abren a las 14:30 y el primer combate empieza a las 16:30.
-quickAnswer: Wrestle Kingdom 21, la edición de 2027, es el lunes 4 de enero de 2027 en el Tokyo Dome de Tokio. Las puertas abren a las 14:30 y el primer combate empieza a las 16:30. Se trata del mayor espectáculo del año de New Japan Pro-Wrestling, que publica en su web oficial los enlaces para comprar entradas. Desde la estación JR de Suidobashi y desde la de Korakuen, servida por las líneas Marunouchi y Namboku, se llega al Dome con un breve paseo.
+description: Wrestle Kingdom 21, el mayor espectáculo del año de New Japan Pro-Wrestling, es el lunes 4 de enero de 2027 en el Tokyo Dome. La apertura de puertas es a las 14:30 y el primer combate, a las 15:15.
+quickAnswer: Wrestle Kingdom 21, la edición de 2027, es el lunes 4 de enero de 2027 en el Tokyo Dome de Tokio. La apertura de puertas es a las 14:30 y el primer combate, a las 15:15. Se trata del mayor espectáculo del año de New Japan Pro-Wrestling, que publica en su web oficial los enlaces para comprar entradas. Desde la estación JR de Suidobashi y desde la de Korakuen, servida por las líneas Marunouchi y Namboku, se llega al Dome con un breve paseo.
 faq:
   - q: ¿Cuándo y dónde es Wrestle Kingdom 2027?
-    a: El lunes 4 de enero de 2027, en el Tokyo Dome. Las puertas abren a las 14:30 y el primer combate empieza a las 16:30. Por tradición, la fecha del evento es el 4 de enero, y de ahí que los aficionados japoneses lo llamen «Ittenyon» (1.4).
+    a: El lunes 4 de enero de 2027, en el Tokyo Dome. La apertura de puertas es a las 14:30 y el primer combate, a las 15:15. Por tradición, la fecha del evento es el 4 de enero, y de ahí que los aficionados japoneses lo llamen «Ittenyon» (1.4).
   - q: ¿Dónde se venden las entradas para Wrestle Kingdom?
-    a: Los enlaces de venta de entradas para Wrestle Kingdom aparecen en la web oficial de New Japan Pro-Wrestling, donde los precios figuran según la categoría de asiento. Las localidades van desde la pista que rodea el ring hasta las gradas más altas del Dome.
+    a: Los enlaces de venta de entradas para Wrestle Kingdom aparecen en la web oficial de New Japan Pro-Wrestling, donde los precios figuran según la categoría de asiento. Las localidades van desde la pista que rodea el ring hasta las gradas más altas del Dome. Las entradas especiales para alumnos de primaria, secundaria y bachillerato solo se venden el mismo día y requieren un documento de identidad.
   - q: ¿Cuál es la estación más cercana al Tokyo Dome?
     a: La más próxima es la estación JR de Suidobashi, en la línea Chuo-Sobu, cuya salida oeste da directamente al Dome. También quedan a poca distancia a pie la estación de Korakuen, en las líneas Marunouchi y Namboku del metro de Tokio; la de Suidobashi de la línea Toei Mita, y la de Kasuga, en la línea Oedo.
   - q: ¿Qué normas de comportamiento sigue el público en un evento de New Japan?
@@ -26,7 +26,7 @@ Lo que justifica el viaje es la magnitud. Un espectáculo de lucha libre que nor
 
 Los aficionados japoneses llaman al evento «Ittenyon», que significa «uno-cuatro». El nombre alude al 4 de enero, fecha en la que New Japan lleva décadas organizando su gran noche en el Tokyo Dome. Para cualquier seguidor japonés de la lucha libre, «1.4» designa este evento y ningún otro.
 
-Ese día coincide con el final de las fiestas de Año Nuevo, cuando las oficinas reabren y el país retoma el trabajo. Así, el evento se convirtió en un ritual propio: la última gran salida nocturna de las vacaciones. En algunos años recientes, New Japan lo ha repartido en más de una velada. El de 2027 es una sola noche, la del lunes 4 de enero.
+Ese día coincide con el final de las fiestas de Año Nuevo, cuando las oficinas reabren y el país retoma el trabajo. Así, el evento se convirtió en un ritual propio: la última gran salida nocturna de las vacaciones. En algunos años recientes, New Japan lo ha repartido en más de una velada. El de 2027 es una sola noche, la del lunes 4 de enero. El New Japan Ranbo es a las 15:15 y el inicio de la cartelera principal, a las 16:30.
 
 La cartelera, además, se va construyendo durante mucho tiempo. Desde la década de 2010, quien gana el G1 Climax, el torneo veraniego de New Japan, obtiene por tradición una oportunidad por el título en el Dome. Al llegar enero, muchos de los combates estelares arrastran meses de historia.
 
@@ -41,7 +41,7 @@ El edificio se encuentra en el distrito de Bunkyo, en la zona de Korakuen, al no
 - **Estación de Korakuen** (líneas Marunouchi y Namboku del metro de Tokio): desemboca en el lado de Tokyo Dome City.
 - **Estación de Kasuga** (líneas Toei Oedo y Mita): conectada con Korakuen por un pasaje subterráneo.
 
-El Dome dispone de puertas de acceso numeradas en varios de sus lados, y cada entrada indica cuál corresponde. Rodear el edificio a pie lleva su tiempo, de modo que los habituales suelen dirigirse desde la estación directamente a su puerta.
+El Dome dispone de puertas de acceso numeradas en varios de sus lados, y cada entrada indica cuál corresponde. El equipaje que no quepa en el espacio de la localidad debe dejarse en otro lugar antes de entrar. Rodear el edificio a pie lleva su tiempo, de modo que los habituales suelen dirigirse desde la estación directamente a su puerta.
 
 ## Cómo conseguir asiento en el Dome
 

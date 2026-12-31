@@ -32,13 +32,10 @@ gallery:
 place:
   id: ChIJb1sq4kR1AjoRZefrzpDLKvI
   name: Eco Park
-  address: >-
-    Major Arterial Road(South-East, Biswa Bangla Sarani, AA II, Deshbandhu
-    Nagar, New Town, Kolkata, Ghuni, West Bengal 700161, India
+  address: Action Area II New Town, Kolkata, West Bengal 700156, India
   rating: 4.5
   userRatingsTotal: 183580
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=17449983529007703909&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=17449983529007703909&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 22.600407699999998
   lng: 88.4706037
@@ -53,10 +50,10 @@ place:
 tags:
   - kolkata
   - park
-quickAnswer: 'Eco Park (officially Prakriti Tirtha) in New Town is Kolkata''s biggest urban park: a 480-acre spread of lakes, gardens, boating and cycling trails, plus mini replicas of world landmarks. It''s closed Mondays; other days it runs 11:00 AM – 7:30 PM. Go right at opening or after 6pm to dodge the thickest weekend crowds.'
+quickAnswer: 'Eco Park (officially Prakriti Tirtha) in New Town is Kolkata''s biggest urban park: a 480-acre spread of lakes, gardens, boating and cycling trails, plus mini replicas of world landmarks. General admission runs from 11am to 7:30pm Tuesday to Sunday, with a separate morning walk for members every day. Go right at opening or after 6pm to dodge the thickest weekend crowds.'
 faq:
   - q: Is Eco Park open on Mondays?
-    a: No, it's closed every Monday. Tuesday to Sunday it's open 11:00 AM – 7:30 PM.
+    a: It's closed to general visitors on Mondays and open from 11am to 7:30pm Tuesday to Sunday. The separate morning walk for members runs daily, including Mondays, from 6am to 8am in summer and from 6:30am to 8:30am in winter.
   - q: How do I get to Eco Park without a car?
     a: Take the Green Line to Salt Lake Sector V and a cab or app-cab for the last 7 km or so. An Eco Park station has been built on the Orange Line, but it was still waiting to open in late 2026.
   - q: How long should I plan for a visit?
@@ -67,7 +64,7 @@ faq:
     a: No, boating, cycling, and access to the Seven Wonders section usually carry separate charges on top of the base entry fee, so carry extra cash or a payment card.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-31'
 ---
 
 ## Why Eco Park is worth the trip
@@ -92,7 +89,8 @@ The park is zoned into distinct sections, so it helps to know what you're walkin
 
 - **The Lake** – central boating area with paddle boats and larger cruise-style rides
 - **Wetland zone** – walking trails through reed beds and water channels, good for birdwatching in cooler months
-- **Seven Wonders section** – scaled-down replicas of global landmarks like the Eiffel Tower and Great Wall
+- **Seven Wonders section** near Gate 4, with scaled-down landmarks including the Great Wall, open from noon to 7:30pm
+- **Eiffel Tower replica** near Gate 1
 - **Cycling track** – rentable bikes on a dedicated loop separate from pedestrian paths
 - **Gardens** – themed plantings including a butterfly garden and topiary sections
 - **Open-air amphitheatre** – used for concerts and cultural events, especially around Durga Puja and winter festival season
@@ -101,11 +99,11 @@ Most visitors spend two to three hours here, though if you want to do boating, c
 
 ## When to go
 
-Eco Park is closed every Monday, so plan around that. Tuesday through Sunday it opens at 11:00 AM and runs until 7:30 PM.
+Eco Park is closed to general visitors every Monday, so plan around that. Tuesday through Sunday it opens at 11am and runs until 7:30pm.
 
-Because there's no early-morning slot, this isn't a sunrise-walk kind of park, think afternoon into evening instead. Late afternoon light over the lake, followed by the park's illuminated evening look after dusk, is when it feels most atmospheric.
+A separate morning walk for members runs every day, including Mondays, from 6am to 8am in summer and from 6:30am to 8:30am in winter. Late afternoon light over the lake, followed by the park's illuminated evening look after dusk, is when it feels most atmospheric.
 
-Winter (November to February) is peak season in Kolkata generally, and Eco Park is no exception, cooler air makes walking and cycling far more comfortable than the humid monsoon or summer months.
+Winter (November to February) is peak season in Kolkata generally, and Eco Park is no exception. The cooler air makes walking and cycling far more comfortable than in the humid monsoon or summer months.
 
 ## How to visit like a local
 
@@ -120,5 +118,5 @@ A few practical notes:
 - Food stalls exist inside, but many locals bring a light snack and buy only drinks or ice cream on-site.
 - Because it's a very popular attraction rather than a quiet local secret, expect security checks and bag scans at the entrance. Arrive a few extra minutes early to clear them.
 
-The biggest mistake first-time visitors make is treating this like a quick one-hour stop. Given its scale, rushing means missing entire zones, pick two or three sections in advance rather than trying to cover everything in one visit.
+The biggest mistake first-time visitors make is treating this like a quick one-hour stop. Given the park's scale, rushing means missing entire zones. Pick two or three sections in advance rather than trying to cover everything in one visit.
 

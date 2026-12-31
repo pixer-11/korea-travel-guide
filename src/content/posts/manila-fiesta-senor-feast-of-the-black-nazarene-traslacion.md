@@ -1,6 +1,6 @@
 ---
-title: 'Fiesta Señor / Feast of the Black Nazarene (Traslación): Dates, Tickets & Venue (Manila)'
-description: The Fiesta Señor / Feast of the Black Nazarene (Traslación) takes place in Quiapo, Manila on January 9, 2027, when devotees escort the Black Nazarene through the streets to Quiapo Church.
+title: 'Feast of the Black Nazarene (Traslación): Dates, Tickets & Venue (Manila)'
+description: The Feast of the Black Nazarene (Traslación) takes place in Quiapo, Manila on January 9, 2027, when devotees escort the Black Nazarene through the streets to Quiapo Church.
 country: Philippines
 region: Manila
 category: event
@@ -28,7 +28,7 @@ gallery: []
 tags:
   - manila
   - event
-quickAnswer: 'The Fiesta Señor / Feast of the Black Nazarene (Traslación) takes place in Quiapo, Manila on January 9, 2027, when devotees escort the Black Nazarene through the streets to Quiapo Church. There are no tickets: it is a free, open-street Catholic procession. The procession usually runs from early morning into the night, with very dense crowds.'
+quickAnswer: 'The Feast of the Black Nazarene (Traslación) takes place in Quiapo, Manila on January 9, 2027, when devotees escort the Black Nazarene through the streets to Quiapo Church. There are no tickets: it is a free, open-street Catholic procession. The procession usually runs from early morning into the night, with very dense crowds.'
 faq:
   - q: When is the Traslación of the Black Nazarene in 2027?
     a: It takes place on January 9, 2027, the feast day of the Black Nazarene. The procession usually starts in the early morning and continues well into the night.
@@ -43,6 +43,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-23'
+updatedDate: '2026-12-31'
 ---
 
 ## Barefoot, in maroon, all day
@@ -51,7 +52,7 @@ The Traslación is a day-long procession of devotees on foot. On January 9, 2027
 
 At the centre is the image itself: a dark-skinned, kneeling Christ carrying the cross. It rides an *andas*, a wheeled carriage that the crowd pulls by two long ropes. Devotees throw towels and handkerchiefs to the men on the carriage, who wipe them on the image and throw them back.
 
-The image came from Mexico with Augustinian Recollect friars in the early 1600s. The procession re-enacts its 1787 transfer from Bagumbayan, now Rizal Park, to Quiapo. That move is the meaning of *traslación*.
+The image came from Mexico with Augustinian Recollect friars in the early 1600s. The procession commemorates its transfer from the Recollect church in Intramuros to Quiapo Church between 1767 and 1787. That move is the meaning of *traslación*.
 
 ## Luneta to Quiapo Church
 

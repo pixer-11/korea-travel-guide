@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: glasgow-celtic-connections
-srcHash: '73151241c4a0'
+srcHash: '6bbd003da7c4'
 title: 'Celtic Connections: fechas, entradas y sede principal (Glasgow)'
 description: Las fechas de la edición de 2027 de Celtic Connections, el festival de folk, músicas de raíz y músicas del mundo de Glasgow, son del 14 al 31 de enero. Los conciertos se reparten por distintas salas de la ciudad, y el centro neurálgico es el Glasgow Royal Concert Hall, en Buchanan Street.
 quickAnswer: Las fechas de la edición de 2027 de Celtic Connections, el festival de folk, músicas de raíz y músicas del mundo de Glasgow, son del 14 al 31 de enero. Los conciertos se reparten por distintas salas de la ciudad, y el centro neurálgico es el Glasgow Royal Concert Hall, en Buchanan Street. En su web oficial, el festival publica la programación completa y los enlaces de venta de entradas. Desde la estación de metro de Buchanan Street, basta con subir un tramo de la calle hasta la sede principal.
@@ -28,7 +28,7 @@ El festival nació en 1994 con la idea de llenar el Glasgow Royal Concert Hall d
 
 Las fechas de la edición de 2027 son del 14 al 31 de enero. Son, por tanto, dieciocho días que incluyen tres fines de semana completos.
 
-La programación se reparte por numerosas salas de Glasgow, y el centro neurálgico de todo el festival es el Glasgow Royal Concert Hall. En la web oficial de Celtic Connections, la organización publica el calendario completo, la información sobre cada sala y los enlaces de venta de entradas. Cada concierto tiene su propia entrada; no existe una pulsera única para todo el festival.
+La programación se reparte por numerosas salas de Glasgow, y el centro neurálgico de todo el festival es el Glasgow Royal Concert Hall. En la web oficial de Celtic Connections, la organización publica el calendario completo, la información sobre cada sala y los enlaces de venta de entradas. Cada concierto tiene su propia entrada. No existe una pulsera única para todo el festival. Los menores de 16 años deben ir acompañados de un adulto al concierto inaugural del 14 de enero.
 
 Los grandes conciertos del auditorio principal suelen ser los primeros en agotarse. En las salas más pequeñas las localidades tienden a durar más, y es en esos recitales íntimos donde muchos asiduos pasan la mayor parte del festival.
 
@@ -57,7 +57,7 @@ Estas son algunas costumbres que comparten los habituales:
 - **Pago:** en los bares de las salas se puede pagar con tarjeta o con el móvil, y en Escocia no se espera propina para el personal de barra.
 - **Abrigos:** dentro de las salas hace calor, pero en la calle no. La gente se viste por capas que pueda llevar encima, porque al final de una noche con el aforo completo las colas del guardarropa avanzan despacio.
 - **Música gratuita:** el Danny Kyle Open Stage, que debe su nombre a una figura muy querida del folk de Glasgow, ofrece desde hace años un escaparate gratuito a artistas emergentes. Muchas veces es allí donde el público descubre a un grupo al que luego seguirá durante años.
-- **Después de hora:** el festival tiene la tradición de celebrar sesiones de club a altas horas de la noche, en las que los músicos se suman a tocar una vez terminados los conciertos programados. Es habitual que se prolonguen más allá de la medianoche.
+- **Después de hora:** el festival tiene la tradición de celebrar sesiones de club a altas horas de la noche, en las que los músicos se suman a tocar una vez terminados los conciertos programados. Es habitual que se prolonguen más allá de la medianoche. La sesión del Festival Club del viernes 22 de enero en The Art School está reservada a personas de 18 años o más.
 
 ## Cómo organizar un viaje de enero en torno al festival
 

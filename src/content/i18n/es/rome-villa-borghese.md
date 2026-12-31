@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: rome-villa-borghese
-srcHash: '35e631a15acd'
+srcHash: '9e72332c1c6f'
 title: 'Villa Borghese: Guía de viaje de Roma (4,6★)'
 description: 'Villa Borghese es el gran parque central de Roma, extendido sobre la colina que va desde la Escalinata de la Plaza de España y la Piazza del Popolo hasta la Galería Borghese y el zoo. 4,6★ (96.807 opiniones): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Villa Borghese es el gran parque central de Roma, extendido sobre la colina que va desde la Escalinata de la Plaza de España y la Piazza del Popolo hasta la Galería Borghese y el zoo. La entrada al parque es gratuita y permanece abierto desde primera hora de la mañana hasta las 23:00, siendo las horas más tranquilas, tanto entre semana como los fines de semana, antes de las 10:00. Si solo va a pasear por los jardines, calcule medio día; si además visita la Galería Borghese, para la que se necesita entrada con horario reservado con antelación, resérvese el día completo.
+quickAnswer: Villa Borghese es el gran parque central de Roma, extendido sobre la colina que va desde la Escalinata de la Plaza de España y la Piazza del Popolo hasta la Galería Borghese y el zoo. La entrada al parque es gratuita. Las puertas se abren a primera hora de la mañana y se cierran al caer la tarde o por la noche, entre las 17:00 y las 19:00 en invierno y entre las 20:00 y las 22:00 en pleno verano. Las horas más tranquilas, tanto entre semana como los fines de semana, son las anteriores a las 10:00. Si solo va a pasear por los jardines, calcule medio día; si además visita la Galería Borghese, para la que se necesita entrada con horario reservado con antelación, resérvese el día completo.
 faq:
   - q: ¿Es gratis entrar a Villa Borghese?
-    a: Sí, los jardines del parque son gratuitos y abren, aproximadamente, de 7:00 a 23:00 todos los días. Solo se paga por algunas atracciones concretas dentro del parque, como la Galería Borghese, el zoo Bioparco y el alquiler de barcas.
+    a: Sí, el acceso a los jardines del parque es gratuito. Las puertas se abren entre las 6:30 y las 8:30. Se cierran entre las 17:00 y las 19:00 de noviembre a febrero, entre las 19:00 y las 21:00 en marzo, abril, septiembre y octubre, y entre las 20:00 y las 22:00 de mayo a agosto. Solo se paga por algunas atracciones concretas dentro del parque, como la Galería Borghese, el zoo Bioparco y el alquiler de barcas.
   - q: ¿Hay que reservar con antelación la Galería Borghese?
-    a: Sí, la entrada se organiza por franjas horarias de dos horas, y las entradas suelen agotarse con días o incluso semanas de antelación, sobre todo en primavera y verano. Es mejor reservar en línea que confiar en conseguir entrada en el momento.
+    a: Sí, el acceso se organiza por franjas horarias y la estancia máxima es de dos horas. Las entradas suelen agotarse con días o incluso semanas de antelación, sobre todo en primavera y verano. Las entradas son nominativas, así que lleve un documento de identidad en el que figure el mismo nombre que en su entrada. Es mejor reservar en línea que confiar en conseguir entrada en el momento.
   - q: ¿Cuándo hay menos gente en Villa Borghese?
     a: Tanto entre semana como los fines de semana, los momentos más tranquilos son a primera hora de la mañana y al final de la tarde, fuera de la franja de mayor afluencia de los fines de semana, entre las 10:00 y las 20:00. Llegar justo a la apertura es la forma más sencilla de adelantarse a los grupos turísticos y las familias.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
@@ -28,9 +28,10 @@ En el interior, los caminos serpentean junto a la Galleria Borghese, el Globe Th
 
 ## La Galería Borghese, el motivo de muchas visitas
 
-La Galleria Borghese se encuentra dentro del parque, en una villa del siglo XVII construida para el cardenal Scipione Borghese, y alberga esculturas de Bernini como Apolo y Dafne, junto a pinturas de Caravaggio y Tiziano. Las visitas se organizan en estrictas franjas horarias de dos horas, y en temporada alta las entradas se agotan con días o semanas de antelación.
+La Galleria Borghese se encuentra dentro del parque, en una villa del siglo XVII construida para el cardenal Scipione Borghese, y alberga esculturas de Bernini como Apolo y Dafne, junto a pinturas de Caravaggio y Tiziano. Las visitas se organizan en franjas horarias de hasta dos horas y en temporada alta las entradas se agotan con días o semanas de antelación.
 
 - Reserve en línea con antelación; las entradas sin reserva previa son escasas.
+- Lleve un documento de identidad en el que figure el mismo nombre que en su entrada.
 - Llegue entre 20 y 30 minutos antes de su franja horaria para pasar el control de bolsos.
 - Solo quienes tienen entrada pueden acceder a la villa en sí, pero los jardines que la rodean están abiertos a todo el mundo.
 

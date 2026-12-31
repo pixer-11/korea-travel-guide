@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: kolkata-new-market-kolkata
-srcHash: 'fb1326c30b5c'
+srcHash: '67dc462ac6d2'
 title: 'New Market: guía de viaje de Calcuta (4,4★)'
 description: 'New Market Calcuta es el bazar victoriano cubierto de Lindsay Street, en el barrio de Dharmatala, a unos diez minutos a pie de la estación de metro Esplanade. 4,4★ (44.082 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: New Market Calcuta es el bazar victoriano cubierto de Lindsay Street, en el barrio de Dharmatala, a unos diez minutos a pie de la estación de metro Esplanade. Abre todos los días de 10:30 a 20:30. Para una visita tranquila, conviene ir entre semana de 11:00 a 12:00, y evitar los fines de semana de 14:00 a 20:00, que es cuando hay más gente.
+quickAnswer: New Market Calcuta es el bazar victoriano cubierto de Lindsay Street, en el barrio de Dharmatala, a unos diez minutos a pie de la estación de metro Esplanade. El mercado cubierto suele abrir de lunes a sábado de 10:30 a 20:30 aproximadamente y cierra los domingos, salvo en las semanas previas a las grandes festividades. Para una visita tranquila, conviene ir entre semana de 11:00 a 12:00 y evitar los sábados de 14:00 a 20:00, que es cuando hay más gente.
 faq:
   - q: ¿Cómo se llega a New Market Calcuta en metro?
     a: Hay que tomar la Línea Azul (Línea 1) hasta Esplanade. Desde allí, caminar hacia el sur por Jawaharlal Nehru Road (Chowringhee) y girar hacia Lindsay Street. El trayecto dura unos diez minutos.
   - q: ¿Cuál es el momento más tranquilo para visitar New Market?
-    a: Entre semana, de 11:00 a 12:00, es cuando hay menos gente. Conviene evitar los fines de semana de 14:00 a 20:00, el horario de mayor afluencia. También se llena mucho antes de la Durga Puja, la Navidad y el Eid.
+    a: Entre semana, de 11:00 a 12:00, es cuando hay menos gente. Conviene evitar los sábados de 14:00 a 20:00, el horario de mayor afluencia. También se llena mucho antes de la Durga Puja, la Navidad y el Eid.
   - q: ¿Cuál es el horario de New Market?
-    a: El mercado abre todos los días, domingos incluidos, de 10:30 a 20:30. Algunos puestos pueden abrir más tarde o cerrar antes dentro de ese horario.
+    a: El mercado cubierto suele abrir de lunes a sábado de 10:30 a 20:30 aproximadamente. El domingo es el día habitual de cierre, aunque en las semanas previas a grandes festividades como el Eid también abre los domingos. Algunos puestos abren más tarde o cierran antes.
   - q: ¿Cuánto tiempo conviene dedicar a New Market?
     a: Entre dos y tres horas bastan para recorrer los pasillos principales, pasar por Nahoum and Sons y comprar té o especias. Conviene reservar más tiempo si se va a comprar ropa en serio o si se combina la visita con Park Street o el Museo Indio.
   - q: ¿Conviene aceptar la ayuda de los mozos de carga de la entrada?
@@ -24,7 +24,7 @@ La torre del reloj es la referencia para encontrarlo. Por encima del tráfico de
 
 Se construyó como mercado cubierto para los residentes británicos de Chowringhee. Hoy trabajan allí bastante más de mil vendedores. El edificio se ha ampliado y reconstruido a lo largo de los años, entre otras razones tras un grave incendio en 1985. Bajo el techo, los pasillos se cruzan unos con otros y las tiendas se suceden una junto a otra.
 
-Se trata de uno de los mercados más visitados y con más reseñas del este de la India. No hay que esperar un descubrimiento tranquilo: hay que contar con multitudes, ruido y una forma de comprar muy antigua que, aun así, sigue funcionando.
+Se trata de uno de los mercados más visitados del este de la India. No hay que esperar un descubrimiento tranquilo: hay que contar con multitudes, ruido y una forma de comprar muy antigua que, aun así, sigue funcionando.
 
 ## Qué hay bajo el techo
 
@@ -36,7 +36,7 @@ Los puestos se agrupan de manera informal según el oficio. Basta con doblar una
 - **Quesos y productos refrigerados:** aquí se encuentra el queso de Bandel, el pequeño queso ahumado de Hooghly, junto a productos importados
 - **Nahoum and Sons:** la panadería judía que opera en el mercado desde principios del siglo XX, famosa por su fruitcake y sus macarrones
 
-Nahoum's vive su momento de mayor actividad alrededor de la Navidad, cuando en Calcuta se toman muy en serio el plum cake. Merece una parada aunque no se compre nada más.
+Nahoum's vive su momento de mayor actividad alrededor de la Navidad, cuando en Calcuta se toman muy en serio el plum cake. Merece una parada aunque no se compre nada más, pero la panadería cierra los sábados y los días festivos judíos.
 
 ## Cómo llegar a Lindsay Street
 
@@ -46,11 +46,11 @@ Un taxi amarillo o un coche pedido por aplicación puede dejar al viajero direct
 
 ## Cuándo visitar New Market
 
-El mercado abre a las 10:30 y cierra a las 20:30, los siete días de la semana. Cada puesto fija su propio horario dentro de ese margen, así que a primera hora todavía puede haber algunas persianas bajadas.
+El mercado cubierto suele abrir hacia las 10:30 y cerrar hacia las 20:30, de lunes a sábado. El domingo es el día habitual de cierre, salvo en las semanas previas a las grandes festividades. Cada puesto fija su propio horario dentro de ese margen, así que a primera hora todavía puede haber algunas persianas bajadas.
 
 **Las mañanas entre semana** son el momento más tranquilo. Los pasillos permiten detenerse a mirar sin sentirse empujado, y los comerciantes tienen tiempo de mostrar su mercancía.
 
-**Conviene evitar los fines de semana entre las 14:00 y las 20:00.** Es cuando más gente hay, y caminar por los pasillos estrechos se vuelve lento. La afluencia aumenta todavía más antes de la Durga Puja, en otoño, y en las semanas previas a la Navidad y al Eid.
+**Conviene evitar los sábados entre las 14:00 y las 20:00.** Es cuando más gente hay, y caminar por los pasillos estrechos se vuelve lento. La afluencia aumenta todavía más antes de la Durga Puja, en otoño, y en las semanas previas a la Navidad y al Eid.
 
 ## Regatear, mozos de carga y pagar en los puestos
 
@@ -67,4 +67,4 @@ En los pasillos interiores, más estrechos, conviene llevar el móvil y la carte
 
 New Market está rodeado de otros lugares que merece la pena conocer. **Free School Street**, justo al sur, reúne librerías de libros de segunda mano. **Park Street**, un poco más allá, conserva restaurantes y salones de té de estilo antiguo, herencia de la época colonial y del jazz de la ciudad.
 
-Hacia el norte, el **Museo Indio** (Indian Museum), en Chowringhee, es el museo más antiguo de la India. Si todavía queda luz de día, se puede cruzar el Maidan hasta el **Victoria Memorial** y contemplar su mármol blanco al final de la tarde.
+Hacia el suroeste, el **Museo Indio** (Indian Museum), en Chowringhee, es el museo más antiguo de la India. Si todavía queda luz de día, se puede cruzar el Maidan hasta el **Victoria Memorial** y contemplar su mármol blanco al final de la tarde.

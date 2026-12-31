@@ -65,18 +65,18 @@ quickAnswer: >-
   want to actually walk the trails.
 faq:
   - q: How do I get to Cinque Terre and around the five villages?
-    a: Fly or train into La Spezia or Levanto, then use the local regional train — it connects all five villages in a few minutes each and is far easier than driving, since car access into village centers is restricted.
+    a: Take the train to La Spezia or Levanto, flying into Pisa or Genoa first if needed. Regional trains connect all five villages in a few minutes each and are far easier than driving, since car access to village centres is restricted.
   - q: How much does it cost to visit?
-    a: The park itself is free and open 24 hours, but a Cinque Terre card (sold at train stations) covers trail access fees and unlimited train travel between villages for the day. Check current pricing at the station before you go.
+    a: The park itself is free and open 24 hours. The Cinque Terre Train Card covers trail access and unlimited regional train travel between villages for the day, while the Trekking Card covers trails only. Check current pricing at the station before you go.
   - q: When is the quietest time to visit?
     a: On weekends, it stays calm from 7am to 10am; the crowds build hard at 1pm–2pm, 4pm–6pm and 9pm–11pm as day-trippers pour in, so aim for an early start.
   - q: How long should I spend in Cinque Terre?
     a: A single day lets you see two or three villages comfortably by train; two days gives you time to actually hike sections of the coastal trail and linger over a sunset in Manarola or Vernazza.
   - q: Are the coastal hiking trails open?
-    a: Parts of the Sentiero Azzurro (Blue Trail) have closed periodically due to landslides — the Manarola–Riomaggiore stretch (Via dell'Amore) is usually the first to reopen. Check official park trail status before setting out.
+    a: The coastal stretch of the Sentiero Azzurro (Blue Trail) between Corniglia and Manarola is closed because of landslides. Via dell'Amore runs one way from Riomaggiore to Manarola, and you must reserve a time slot. From late October to late March it opens daily from 9am to 6pm, with last entry at 5:30pm. Check official park trail status before setting out.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-01'
+updatedDate: '2026-12-31'
 ---
 ## Why go
 
@@ -88,9 +88,9 @@ Houses in ochre, salmon and faded turquoise stack up the hillsides above the Lig
 
 Most visitors base themselves in La Spezia or Levanto and ride the local train, which hops between all five villages in a few minutes each.
 
-Driving in isn't really an option, village centers are closed to outside cars, and parking is scarce and expensive. The train is cheap, frequent, and the honest local way to move around.
+Driving in isn't really an option because village centres are closed to outside cars and parking is scarce and expensive. The train is cheap, frequent, and the honest local way to move around.
 
-A Cinque Terre park card (sold at stations) covers trail access and unlimited train travel between villages for the day. Ferries also connect four of the five villages seasonally, weather permitting, and give you the classic cliffs-from-the-water view you won't get from land.
+The Cinque Terre Train Card, sold at stations, covers trail access and unlimited regional train travel between villages for the day. The Trekking Card does not include trains. Ferries also connect four of the five villages seasonally, weather permitting, and give you the classic cliffs-from-the-water view you won't get from land.
 
 ## What to see and do
 
@@ -102,13 +102,13 @@ Each village has its own personality, and you feel the shift the moment you step
 - **Manarola**, famous at sunset, when the cliffside houses glow orange over the water.
 - **Riomaggiore**, the liveliest evening spot, with narrow lanes stacked above the harbor.
 
-The Sentiero Azzurro (Blue Trail) once linked all five villages along the cliffs; parts remain closed after landslides, so check current trail status before setting out. The Manarola–Riomaggiore stretch, known as Via dell'Amore, is the gentlest section and usually reopens first after maintenance closures.
+The Sentiero Azzurro (Blue Trail) once linked all five villages along the cliffs; parts remain closed after landslides, so check current trail status before setting out. The stretch between Corniglia and Manarola is one of them. Via dell'Amore is the gentlest section. It runs one way from Riomaggiore to Manarola, and you must reserve a time slot. From late October to late March it opens daily from 9am to 6pm, with last entry at 5:30pm.
 
 ## When to go
 
 The park itself never closes (it's open every day, all day), but the villages feel completely different depending on the hour.
 
-Crowd patterns are sharp and predictable here. On weekends, things stay manageable until mid-morning, then swell hard from midday through early evening as day-trippers arrive by train and boat. Weekday mornings, even without confirmed quiet-hour data, tend to follow the same early-calm pattern.
+Crowd patterns are sharp and predictable here. On weekends, things stay manageable until mid-morning, then swell hard from midday through early evening as day-trippers arrive by train and boat. Weekday mornings tend to follow the same early-calm pattern.
 
 Come in May, June or September for warm water and thinner crowds than peak July–August. Spring also brings wildflowers along the terraces; autumn brings grape harvest in the vineyards above Manarola and Riomaggiore.
 
@@ -120,7 +120,7 @@ Cinque Terre is unmistakably a heavily visited park now, not a quiet secret, so 
 - **Buy the park card at the station**, not from a reseller.
 - **Pay by card or contactless** where possible; small trattorias and trail-side stands may prefer cash for quick transactions.
 - **Wear real hiking shoes**, even for short trail sections. The paths are uneven stone and gravel, not paved promenades.
-- **Don't try to see all five villages in one rushed day.** Locals and rangers alike will tell you two or three villages, walked slowly, beats a checklist of five.
+- **Don't try to see all five villages in one rushed day.** Locals and rangers alike will tell you that exploring two or three villages slowly beats a checklist of five.
 - **Order the local specialty**, trofie al pesto or anchovies from Monterosso, rather than a generic tourist-menu pasta. It's what the coast is actually known for.
 
 The single biggest mistake visitors make is treating this like a day-trip checklist from a cruise port. Slow down, pick a base village, and let the trains do the rushing for you.

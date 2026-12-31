@@ -37,18 +37,18 @@ tags:
 quickAnswer: The KARD 2027 World Tour 'Now Here' Toronto date is January 14, 2027, at The Opera House, 735 Queen Street East in Toronto's east end. Tickets and the tour schedule are published on envolprod.com, and the same week's Canadian run also includes Calgary and Vancouver.
 faq:
   - q: When and where is KARD's Toronto concert?
-    a: The Toronto date of the 'Now Here' world tour is January 14, 2027. The venue is The Opera House, 735 Queen Street East.
+    a: The Toronto date of the 'Now Here' world tour is January 14, 2027. The venue is The Opera House, 735 Queen Street East. Doors are at 7pm and the show starts at 8pm.
   - q: Where are tickets for KARD in Toronto sold?
     a: Tickets and the full tour schedule are published on envolprod.com, the tour's official ticket page.
   - q: How do I get to The Opera House by transit?
-    a: Take Line 1 to King Station, then board the eastbound 501 Queen streetcar on Adelaide Street West at Yonge Street. It stops a short walk from the venue, just past the Don River bridge.
+    a: Take Line 1 to King Station, then board the eastbound 501 Queen streetcar on Adelaide Street West at Yonge Street. Get off at Broadview Avenue, just past the Don River bridge, and walk east to the venue.
   - q: Is The Opera House seated or standing?
     a: The main floor is mostly general-admission standing. There is also a balcony that overlooks the stage of this 1909 former vaudeville theatre.
   - q: Does KARD play other Canadian cities on this tour?
     a: Yes. The Canadian leg also includes Calgary and Vancouver in the same week as the Toronto show.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## Four voices, one January night on Queen East
@@ -71,13 +71,13 @@ The main floor is mostly standing room, and the balcony looks straight down onto
 
 ## Getting to Queen and Broadview
 
-The 501 Queen streetcar runs along Queen Street East and stops a short walk from the door. From downtown, take Line 1 to King Station and catch the eastbound 501 on Adelaide Street West at Yonge Street. The streetcar crosses the Don River bridge before reaching the venue.
+The 501 Queen streetcar stops at Queen and Broadview, a short walk west of the door. It leaves Queen Street there because of track works that last until March 2027. From downtown, take Line 1 to King Station and catch the eastbound 501 on Adelaide Street West at Yonge Street. The streetcar crosses the Don River bridge before reaching the venue.
 
 The surrounding blocks are Riverside, which runs into Leslieville. The strip is lined with bars, brunch places and small restaurants. On show nights fans usually eat along it rather than downtown. Parking on Queen East is mostly metered on-street spaces, and the venue is far easier to reach by streetcar.
 
 ## Winter queue etiquette at a standing show
 
-Mid-January in Toronto is properly cold, and the line forms on the Queen Street sidewalk. Fans usually wear their heaviest coat for the wait and carry as little as possible inside. A bulky bag is awkward on a packed standing floor.
+Mid-January in Toronto is properly cold, and the line forms on the Queen Street sidewalk. Fans usually wear their heaviest coat for the wait and carry as little as possible inside. The Opera House does not allow backpacks, and the largest bag it accepts is 30 by 15 by 30 cm.
 
 How the room usually works:
 

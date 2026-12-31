@@ -24,10 +24,10 @@ gallery: []
 tags:
   - milan
   - event
-quickAnswer: Milan Fashion Week Men's (Milano Moda Uomo) takes place in Milan from January 15 to 19, 2027, with Fall/Winter 2027-28 menswear collections shown at venues across the city's fashion districts. The runway shows are invitation-only and there are no public tickets. Visitors without an invite usually watch the arrivals and street style outside show venues and around the Quadrilatero della Moda.
+quickAnswer: Milan Fashion Week Men's (Milano Moda Uomo) takes place in Milan from January 15 to 19, 2027, with Fall/Winter 2027-28 menswear collections shown at venues across the city's fashion districts. The runway shows are invitation-only and there are no public tickets. Visitors without an invite usually watch the arrivals and street style outside show venues and around the Quadrilatero della Moda. The in-person runway shows are on January 15 to 18, and the January 19 runway shows are digital.
 faq:
   - q: When is Milan Fashion Week Men's 2027?
-    a: It runs from January 15 to 19, 2027, and shows Fall/Winter 2027-28 menswear collections.
+    a: It runs from January 15 to 19, 2027, and shows Fall/Winter 2027-28 menswear collections. In-person runway shows run from January 15 to 18, with digital runway shows on January 19.
   - q: Can the public buy tickets to the runway shows?
     a: No. The shows are invitation-only trade events for buyers, press and invited guests, and there is no public box office. The public side of the week is the street style outside venues and the shop windows of the Quadrilatero della Moda.
   - q: Where are the shows held?
@@ -39,11 +39,11 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-27'
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 eventVenue: Venues across Milan
 ---
 
-## Five days of Fall/Winter 2027-28
+## Four days of in-person runway shows and a digital finale
 
 Milan Fashion Week Men's runs from January 15 to 19, 2027. Menswear houses present their Fall/Winter 2027-28 collections to international buyers, press and fashion fans. The calendar is coordinated by the Camera Nazionale della Moda Italiana, Italy's national fashion chamber.
 
@@ -55,13 +55,13 @@ Runway shows are trade events. Seats go to buyers, editors, stylists and invited
 
 What the public can do is free and outdoors:
 
-- Watch the arrivals outside show venues, where photographers gather on the pavement
+- Watch the arrivals outside show venues from January 15 to 18, when photographers gather on the pavement
 - Walk the Quadrilatero della Moda, where flagship windows often change for the season
 - Visit brand presentations or events that are open to the public, which some houses run alongside the shows
 
 ## Watching from the pavement
 
-Street style is the public side of the week. Photographers usually cluster at the entrance of each venue some time before a show starts, and guests stop for them on the way in. Locals tend to stand back from the doorway. Blocking the entrance is the quickest way to get moved on by security.
+Street style is the public side of the week. The January 19 runway programme is digital, so the arrivals are on January 15 to 18. Photographers usually cluster at the entrance of each venue some time before a show starts, and guests stop for them on the way in. Locals tend to stand back from the doorway. Blocking the entrance is the quickest way to get moved on by security.
 
 The Quadrilatero is the easiest base. Via Montenapoleone, Via della Spiga, Via Sant'Andrea and Via Borgospesso form a compact grid of flagships. Montenapoleone station on the M3 (yellow) line drops you on the edge of it, and San Babila on the M1 (red) line is a short walk away. The Duomo is about ten minutes on foot.
 
