@@ -1,29 +1,4 @@
-Places 예산: backfill 몫 25회 (오늘 사용 0/100)
+Places 예산: backfill 몫 0회 (오늘 사용 63/100)
 Priority: 436 itinerary stop(s) queued first
-  🚫 mumbai-flint.md: CLOSED_TEMPORARILY — quarantined (draft), not backfilled
-  🚫 belfast-the-dome.md: CLOSED_TEMPORARILY — quarantined (draft), not backfilled
-  – inverness-beauly-priory.md: nothing new (resting 60d)
-  – lake-louise-samson-mall.md: nothing new (resting 60d)
-  – malacca-a-famosa.md: nothing new (resting 60d)
-  – manila-rizal-park.md: nothing new (resting 60d)
-  – mar-del-plata-puerto-de-mar-del-plata.md: nothing new (resting 60d)
-  – mendoza-plaza-pedro-del-castillo.md: nothing new (resting 60d)
-  – merida-mercado-merida.md: nothing new (resting 60d)
-  – mumbai-kanheri-caves.md: nothing new (resting 60d)
-  – new-delhi-humayun-s-tomb.md: nothing new (resting 60d)
-  – new-york-lei.md: nothing new (resting 60d)
-  – niagara-falls-old-stone-chimney.md: nothing new (resting 60d)
-  – oaxaca-yagul.md: nothing new (resting 60d)
-  – ollantaytambo-plaza-de-armas-de-ollantaytambo.md: nothing new (resting 60d)
-  – palawan-secret-lagoon.md: nothing new (resting 60d)
-  – paracas-candelabro-de-paracas.md: nothing new (resting 60d)
-  – paris-rue-mouffetard-market.md: nothing new (resting 60d)
-  – pattaya-pattaya-park-night-market.md: nothing new (resting 60d)
-  – pattaya-pattaya-walking-street.md: nothing new (resting 60d)
-  – penang-penang-street-art.md: nothing new (resting 60d)
-  – perth-perth-makers-market.md: nothing new (resting 60d)
-  ✓ philadelphia-kelpius-cave.md +phone
-  – quebec-city-place-d-armes.md: nothing new (resting 60d)
-  – segovia-murallas-de-segovia.md: nothing new (resting 60d)
 
-BACKFILL RESULT: updated 1, backlog-updated 1, already-complete 990, no-new-data 394, no-place 224, closed-quarantined 2, quota-429 0, api-error 0, api-calls 25, remaining-askable 94 (APPLIED).
+BACKFILL RESULT: updated 0, backlog-updated 0, already-complete 0, no-new-data 0, no-place 0, closed-quarantined 0, quota-429 0, api-error 0, api-calls 0, remaining-askable 107 (APPLIED).
