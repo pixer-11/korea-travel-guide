@@ -23,9 +23,12 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
  * @param {string[]} names
  * @returns {Promise<{ gone: string[], renamed: [string, string][], unasked: string[] }>} in the names given
  */
-export async function askCommons(names, { get = politeFetch, pauseMs = 1500, size = 50 } = {}) {
+export async function askCommons(names, { get = politeFetch, pauseMs = 1500, size = 50, withinMs = 20 * 60_000 } = {}) {
   const gone = [], renamed = [], unasked = [];
+  const until = Date.now() + withinMs;
   for (let i = 0; i < names.length; i += size) {
+    // Five minutes on a good day, hours when every call is throttled. The job has 45 for this and the refill.
+    if (Date.now() > until) { unasked.push(...names.slice(i)); break; }
     const part = names.slice(i, i + size);
     let query = null;
     try {

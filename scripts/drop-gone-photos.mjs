@@ -52,7 +52,7 @@ const { gone, renamed, unasked } = await askCommons(names);
 console.log(`${names.length} Commons photo(s) in use · ${gone.length} deleted · ${renamed.length} renamed · ${unasked.length} not answered`);
 
 const broken = [...gone.map((name) => [name, null]), ...renamed];
-if (broken.length > SANE || unasked.length > names.length / 2) {
+if (broken.length > SANE || unasked.length > names.length / 10) {
   await say(`🖼️ 위키미디어 사진 확인을 이번 주에는 못 했습니다 (${names.length}장 중 답을 못 받은 것 ${unasked.length}장, 없다고 나온 것 ${broken.length}장). 글은 바꾸지 않았고 다음 주에 다시 확인합니다.`);
   process.exit(0);
 }

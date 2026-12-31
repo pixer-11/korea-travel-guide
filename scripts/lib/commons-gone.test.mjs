@@ -45,6 +45,13 @@ test('one lost call does not take the others with it', async () => {
   assert.deepEqual(await askCommons(['1.jpg', '2.jpg', '3.jpg'], { get, pauseMs: 0, size: 2 }), { gone: ['3.jpg'], renamed: [], unasked: ['1.jpg', '2.jpg'] });
 });
 
+test('out of time: the rest is "not asked", and the job after it still gets its turn', async () => {
+  let calls = 0;
+  const get = async () => { calls++; return json({ query: { pages: [] } }); };
+  assert.deepEqual(await askCommons(['A.jpg', 'B.jpg'], { get, pauseMs: 0, withinMs: -1 }), { gone: [], renamed: [], unasked: ['A.jpg', 'B.jpg'] });
+  assert.equal(calls, 0);
+});
+
 test('a cover taken off stays off: the pin that would bring it back goes too', async () => {
   const root = mkdtempSync(join(tmpdir(), 'wa-hero-')).replace(/\\/g, '/') + '/';
   try {
