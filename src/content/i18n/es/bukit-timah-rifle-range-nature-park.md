@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: bukit-timah-rifle-range-nature-park
-srcHash: '352bf68d5cfc'
+srcHash: '8eaa15f88d32'
 title: 'Rifle Range Nature Park: guía de viaje de Bukit Timah (4.7★)'
-description: 'Rifle Range Nature Park se encuentra junto a Rifle Range Road, en Bukit Timah, pegado al borde occidental de la Reserva Natural de Bukit Timah, y abre todos los días de 7am a 7pm. 4.7★ (1,085 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Rifle Range Nature Park se encuentra junto a Rifle Range Road, en Bukit Timah, pegado al borde occidental de la Reserva Natural de Bukit Timah, y abre todos los días de 7am a 7pm. Para los estándares de los parques de Singapur, es realmente tranquilo, sobre todo entre semana de 7am a 8am, así que conviene llegar temprano si se quieren las pasarelas sin nadie más alrededor. Las mañanas de fin de semana, de 8am a 1pm, son cuando llega más gente, en su mayoría corredores y familias que se dirigen hacia la reserva.
+description: 'Rifle Range Nature Park se encuentra junto a Rifle Range Road, en Bukit Timah, en el lado sur de la Reserva Natural de Bukit Timah, y abre todos los días de 7am a 7pm. 4.7★ (1,085 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: Rifle Range Nature Park se encuentra junto a Rifle Range Road, en Bukit Timah, en el lado sur de la Reserva Natural de Bukit Timah, y abre todos los días de 7am a 7pm. Para los estándares de los parques de Singapur, es realmente tranquilo, sobre todo entre semana de 7am a 8am, así que conviene llegar temprano si se quieren las pasarelas sin nadie más alrededor. Las mañanas de fin de semana, de 8am a 1pm, son cuando llega más gente, en su mayoría corredores y familias que se dirigen hacia la reserva.
 faq:
   - q: ¿Cómo llego a Rifle Range Nature Park sin auto?
     a: Hay que tomar la Downtown Line hasta la estación de MRT Beauty World y salir por la salida A. Desde la cuarta planta de Beauty World Centre, un puente peatonal conduce a Rambai Boardwalk, la pasarela elevada que se adentra en el parque.
@@ -18,7 +18,7 @@ faq:
     a: Sí, los senderos del parque se conectan directamente con la reserva principal, así que se puede caminar de un lugar a otro sin necesidad de transporte adicional.
 ---
 
-La mayoría de los visitantes de Bukit Timah se dirige directamente a la entrada principal de la Reserva Natural y a su empinado sendero hacia la cumbre. Rifle Range Nature Park es el vecino más tranquilo: un tramo restaurado de bosque secundario y antiguas canteras que en su momento fue un campo de tiro del ejército británico y, más tarde, una serie de canteras de granito, antes de ser rehabilitado como zona verde.
+La mayoría de los visitantes de Bukit Timah se dirige directamente a la entrada principal de la Reserva Natural y a su empinado sendero hacia la cumbre. Rifle Range Nature Park es el vecino más tranquilo: un tramo restaurado de bosque secundario en la antigua cantera Sin Seng, junto a una carretera que debe su nombre a un campo de tiro construido en 1924 principalmente para las fuerzas voluntarias de Singapur.
 
 Esa historia todavía se puede ver si uno sabe dónde mirar. La antigua cantera se transformó en un humedal recorrido por una pasarela, y el diseño del parque gira en gran parte alrededor del agua: estanques de retención, una serie de piscinas escalonadas y canales diseñados para frenar la escorrentía antes de que llegue a la cuenca del embalse, más abajo.
 
@@ -37,7 +37,7 @@ Conviene estar atento a lo siguiente:
 - Macacos de cola larga, normalmente más interesados entre ellos que en los visitantes
 - Libélulas y caballitos del diablo sobre los estanques del humedal, sobre todo a media mañana
 - Ardillas y, ocasionalmente, algún varano en los senderos más tranquilos del bosque
-- Una torre de madera de tres pisos cerca del borde del parque, construida como mirador sobre el humedal
+- El Colugo Deck, un mirador de unos 31 m de altura en lo alto de la antigua cantera, con vistas al humedal
 
 El parque se conecta directamente con la red de senderos de la Reserva Natural de Bukit Timah, así que quien se sienta con energía puede seguir de frente y enfrentar los senderos más empinados de la reserva sin necesidad de volver al estacionamiento.
 
@@ -49,7 +49,7 @@ Para disfrutar de la pasarela sin compañía, lo mejor es empezar al amanecer un
 
 ## Cómo aprovechar al máximo una visita corta
 
-Un recorrido completo por la pasarela del humedal, de ida y vuelta, toma entre 30 y 45 minutos a paso tranquilo, tiempo suficiente para ver los estanques, la torre mirador y un tramo de bosque regenerado. Conviene calcular entre 1.5 y 2 horas si se piensa continuar hacia los senderos principales de la Reserva Natural de Bukit Timah.
+Un recorrido completo por la pasarela del humedal, de ida y vuelta, toma entre 30 y 45 minutos a paso tranquilo, tiempo suficiente para ver los estanques, la plataforma mirador y un tramo de bosque regenerado. Conviene calcular entre 1.5 y 2 horas si se piensa continuar hacia los senderos principales de la Reserva Natural de Bukit Timah.
 
 Es recomendable usar calzado adecuado para caminar, no sandalias. La pasarela en sí es plana y sencilla, pero cualquier sendero que continúe hacia la reserva tiene raíces expuestas, grava suelta de granito y puede volverse resbaladizo después de la lluvia.
 

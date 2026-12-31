@@ -67,7 +67,7 @@ faq:
   - q: When is the quietest time to visit Miyama Park?
     a: Try a weekday before 10am, as the park tends to be busiest from 10am to 3pm on weekdays. Weekends are busy from 8am to 5pm, so for a calm walk in daylight, go on a weekday.
   - q: How do I get to Miyama Park from Okayama city?
-    a: Take the JR Uno Line from Okayama Station to Tamano, which takes roughly an hour. The park is uphill in the Tai district, so a taxi or car is easiest for the last stretch. Most locals drive.
+    a: Take the bus from Okayama Station to Miyama Koen Iriguchi, right by the park; the ride takes about 45 minutes. By train, it's about a 20-minute walk from Bizen-Tai Station on the JR Uno Line. Most locals drive.
   - q: How long should I spend there?
     a: Allow one to two hours to walk around the duck pond and the tree-lined paths. Add more time if you have children on the playground or if you visit the neighbouring Miyama English Garden.
   - q: Is the park open at night?
@@ -76,7 +76,7 @@ faq:
     a: Uno Port in Tamano is the ferry terminal for Naoshima and the other Setouchi art islands, so the park fits easily into a day trip there. Miyama English Garden is at the park's edge.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2027-01-01'
 ---
 
 ## A pond, a playground and paths under trees
@@ -95,7 +95,7 @@ At the park's edge is Miyama English Garden, which keeps its own hours. Check it
 
 ## Getting up to Tai
 
-The address is 2-chōme-4490 Tai, Tamano. The JR Uno Line runs from Okayama Station down to Uno Station in Tamano, and the trip takes roughly an hour. The park is inland and uphill from the line, so from the station it's easiest to take a taxi or drive.
+The address is 2-chōme-4490 Tai, Tamano. By train, Bizen-Tai Station on the JR Uno Line is about a 20-minute walk away, along Route 30. Buses also stop at the park from Okayama Station (about 45 minutes) and Uno Station (about 10 minutes).
 
 Most local visitors come by car. On busy weekends the car parks fill along with the paths. Make it a half-day by pairing the park with Uno Port's waterfront, or catch a ferry to Naoshima afterwards.
 
@@ -118,6 +118,6 @@ The etiquette is the same as in any Japanese municipal park, and people here fol
 - **Tarps at hanami.** People spread blue sheets under the cherry trees and take their shoes off before stepping onto them. Don't walk across someone else's sheet.
 - **The ducks.** Read the signs by the pond before you feed anything. Rules on feeding wildlife differ from park to park.
 - **Keep the volume down** near the playground and the paths. Speakers playing music get noticed.
-- **Bring supplies.** There are few shops on the hillside, so buy drinks and snacks at a konbini in town on the way up.
+- **Food and drink.** The park has a roadside station with local produce and a bakery, plus two restaurants, and you're welcome to bring your own picnic.
 
 To ask a taxi driver for the park, say "Miyama Kōen made" ("to Miyama Park").

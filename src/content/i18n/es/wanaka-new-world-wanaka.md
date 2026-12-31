@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: wanaka-new-world-wanaka
-srcHash: '2a05a3ddd490'
+srcHash: 'af5596455dfe'
 title: 'New World Wānaka: guía de viaje de Wanaka (4.1★)'
 description: En pleno centro de Wanaka, a pocos pasos del paseo del lago Wānaka, New World Wānaka es el gran supermercado completo de 20 Dunmore Street. Con 4.1★ (2,049 reseñas), le contamos qué opinan los visitantes, su horario y algunos consejos.
 quickAnswer: En el número 20 de Dunmore Street, en pleno centro de Wanaka y a un corto paseo cuesta arriba desde la orilla del lago Wānaka, se encuentra New World Wānaka, el gran supermercado completo del pueblo. Abre de 7am a 10pm, y todos los días hay menos gente entre las 7am y las 10am y de nuevo entre las 8pm y las 10pm. Los fines de semana conviene no ir entre las 11am y las 6pm, que es cuando más se llena.
@@ -86,6 +86,6 @@ Todo lo que rodea la tienda se puede recorrer a pie, y por eso una compra rápid
 - **El paseo del lago y Roys Bay:** a pocos minutos cuesta abajo, con zonas de césped, una playa y el sendero que bordea el lago.
 - **That Wānaka Tree:** el famosísimo sauce que crece dentro del agua en el extremo occidental de Roys Bay, al que se llega con un agradable paseo por la orilla.
 - **El centro de Wanaka:** cafeterías, tiendas de material de montaña y restaurantes en Ardmore Street, Helwick Street y Dunmore Street.
-- **Puzzling World:** la atracción de ilusiones ópticas y laberintos, situada en la carretera que sale del pueblo hacia Cardrona, a pocos minutos en coche.
+- **Puzzling World:** la atracción de ilusiones ópticas y laberintos, situada en la Wanaka-Luggate Highway, a pocos minutos en coche.
 
 Haga la compra, baje paseando hasta el agua y tendrá resuelta la parte más complicada del día.

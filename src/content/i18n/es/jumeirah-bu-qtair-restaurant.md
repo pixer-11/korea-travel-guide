@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jumeirah-bu-qtair-restaurant
-srcHash: 'e2914e002f1d'
+srcHash: '3b73851165f4'
 title: 'Restaurante Bu Qtair: dónde comer en Jumeirah (4,2★)'
 description: 'Bu Qtair es un puesto sencillo junto al puerto pesquero de Umm Suqeim donde uno mismo elige el pescado; es famoso por sus mariscos fritos y al curry, servidos en mesas de plástico junto al agua. 4,2★ (11.602 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Bu Qtair es un puesto sencillo junto al puerto pesquero de Umm Suqeim donde uno mismo elige el pescado; es famoso por sus mariscos fritos y al curry, servidos en mesas de plástico junto al agua. Recibe muchas visitas, así que conviene ir en el tramo más tranquilo, entre las 22:00 y las 23:00 los días laborables, o entre las 12:00 y las 13:00 los fines de semana. Evite los sábados y domingos por la tarde, cuando hay más ajetreo a partir de la 13:00. La cuenta suele ser de gama media, se acepta tanto efectivo como tarjeta, y en horas punta la espera puede ser de 20 a 40 minutos.
@@ -40,7 +40,7 @@ Las porciones se venden por peso, de modo que la cuenta depende del apetito de c
 
 Bu Qtair se encuentra en Old 32B Street, en Umm Suqeim 2, justo detrás del puerto pesquero, a poca distancia en coche de Jumeirah Beach y Kite Beach. No hay ninguna estación de metro a poca distancia a pie, así que lo más práctico es tomar un taxi o pedir un coche por aplicación.
 
-Si se va en coche particular, el estacionamiento es informal: un terreno de grava cerca del puerto se llena rápido los fines de semana, así que conviene reservar unos minutos extra para encontrar sitio. Cerca se encuentran el Burj Al Arab y la Mezquita de Jumeirah, dos lugares que vale la pena combinar con esta visita.
+Si se va en coche particular, el estacionamiento es informal: un terreno de grava cerca del puerto se llena rápido los fines de semana, así que conviene reservar unos minutos extra para encontrar sitio. El Burj Al Arab está a menos de 2 km. El hotel permanece cerrado por obras de restauración y prevé reabrir en octubre de 2027, así que solo se ve por fuera.
 
 ## El ambiente una vez sentado
 

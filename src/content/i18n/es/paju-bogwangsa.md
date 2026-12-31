@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: paju-bogwangsa
-srcHash: '38c74716b512'
+srcHash: '89b49a159edd'
 title: 'Bogwangsa: guía de viaje de Paju (4.5★)'
-description: 'Bogwangsa es un templo budista en activo situado en Gwangtan-myeon, Paju, recostado sobre las laderas boscosas del monte Bobawsan, al norte de Seúl. 4.5★ (1.458 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Bogwangsa es un templo budista en activo situado en Gwangtan-myeon, Paju, recostado sobre las laderas boscosas del monte Bobawsan, al norte de Seúl. Permanece abierto las 24 horas todos los días, aunque la mayoría de los visitantes llega entre las 9:00 y las 18:00, sobre todo los fines de semana, así que una visita a primera hora de la mañana o a última de la tarde permite disfrutar del recinto con mucha menos gente. La entrada es gratuita y conviene reservar entre 45 minutos y una hora para recorrer los pabellones y el patio.
+description: 'Bogwangsa es un templo budista en activo situado en Gwangtan-myeon, Paju, recostado sobre las laderas boscosas del monte Goryeongsan, al norte de Seúl. 4.5★ (1.458 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: Bogwangsa es un templo budista en activo situado en Gwangtan-myeon, Paju, recostado sobre las laderas boscosas del monte Goryeongsan, al norte de Seúl. Los fines de semana son los días de mayor afluencia, así que una visita entre semana permite disfrutar del recinto con mucha menos gente. La entrada es gratuita y conviene reservar entre 45 minutos y una hora para recorrer los pabellones y el patio.
 faq:
   - q: ¿Hay que pagar entrada para visitar Bogwangsa?
     a: No, el acceso al recinto del templo es gratuito; las donaciones son bienvenidas, pero no obligatorias.
   - q: ¿Cuál es el horario de Bogwangsa?
-    a: El recinto del templo permanece abierto las 24 horas todos los días, aunque cada pabellón tiene su propio ritmo, más tranquilo, ligado a los cánticos de la mañana y de la tarde.
+    a: La Organización de Turismo de Corea indica un horario de 9:00 a 17:00, con último acceso a las 16:45, durante todo el año.
   - q: ¿Cuándo hay menos gente en Bogwangsa?
-    a: Los fines de semana de 9:00 a 18:00 son la franja de mayor afluencia. Las mañanas o las primeras horas de la tarde entre semana ofrecen un patio mucho más tranquilo.
+    a: Los fines de semana son los días de mayor afluencia. Una mañana entre semana ofrece un patio mucho más tranquilo.
   - q: ¿Cómo se llega a Bogwangsa desde Seúl?
     a: En coche, el trayecto dura aproximadamente entre 40 y 50 minutos según el tráfico, y hay aparcamiento cerca de la entrada del templo. En transporte público hace falta tomar un autobús desde el centro de Paju y caminar un tramo, así que conviene reservar tiempo extra.
   - q: ¿Cuánto tiempo conviene dedicar a la visita?
@@ -28,17 +28,17 @@ El pabellón principal, el Daeungjeon, alberga la tríada central de Buda y suel
 
 Conviene fijarse en los aleros pintados bajo el tejado del pabellón principal: el trabajo cromático del dancheong es aquí de los más vivos que se pueden ver en un templo de este tamaño, con verdes y rojos que el tránsito turístico no ha llegado a apagar.
 
-## El entorno en el monte Bobawsan
+## El entorno en el monte Goryeongsan
 
-El templo se asienta en las laderas bajas del Bobawsan, y ese emplazamiento en la montaña hace gran parte del trabajo. El bosque se cierra por tres lados, de modo que incluso el patio del templo transmite una sensación de recogimiento, en lugar de abrirse a un aparcamiento o a una carretera.
+El templo se asienta en las laderas bajas del Goryeongsan, y ese emplazamiento en la montaña hace gran parte del trabajo. El bosque se cierra por tres lados, de modo que incluso el patio del templo transmite una sensación de recogimiento, en lugar de abrirse a un aparcamiento o a una carretera.
 
 Desde el recinto del templo parte un corto sendero que continúa monte arriba entre los pinos. No hace falta equipo de senderismo, basta con calzado decente, y es un buen complemento si ya se han visto los pabellones y se busca disfrutar veinte minutos más al aire libre.
 
 ## Cuándo ir
 
-Bogwangsa permanece abierto las 24 horas, todos los días de la semana, algo habitual en un templo activo donde los cánticos del amanecer y del anochecer se celebran durante todo el año. Esto significa que no hay un horario de apertura que planificar.
+La Organización de Turismo de Corea indica un horario de 9:00 a 17:00, con último acceso a las 16:45, durante todo el año.
 
-La franja de mayor afluencia es el fin de semana entre las 9:00 y las 18:00, cuando los excursionistas de Seúl y Paju se suman a los fieles habituales. Para encontrar el patio casi vacío, lo mejor es acudir un día laborable, o llegar antes de media mañana un fin de semana, antes de que lleguen la mayoría de los visitantes.
+El momento de mayor afluencia es el fin de semana, cuando los excursionistas de Seúl y Paju se suman a los fieles habituales. Para encontrar el patio casi vacío, lo mejor es acudir un día laborable, o llegar antes de media mañana un fin de semana, antes de que lleguen la mayoría de los visitantes.
 
 La primavera y el otoño son las estaciones más agradables: la ladera circundante se cubre entonces de flores o de tonos rojizos, y la temperatura hace que el paseo desde el aparcamiento resulte placentero en lugar de una caminata pesada.
 

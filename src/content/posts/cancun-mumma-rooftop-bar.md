@@ -75,6 +75,7 @@ faq:
     a: Parque de las Palapas, Mercado 28 and Avenida Tulum with the ADO bus terminal are all a short taxi ride away in downtown Cancún.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 ## Three floors above Avenida Carlos Nader
 
@@ -94,7 +95,7 @@ Look for the hotel, not a bar sign. The full address is Av Carlos Nader 27, Supe
 
 The doors open at 11am every day. That makes MUMMA a daytime rooftop as much as a nightspot, which is the quirk worth planning around.
 
-On weekends, it's calmest between 11am and 5pm. That is when you are most likely to get a choice of seats and a bartender with time to talk. As the venue type says, it is a bar and grill, so a late lunch with a cold drink up here is a reasonable way to fill a hot downtown afternoon.
+On weekends, it's calmest between 11am and 5pm. That is when you are most likely to get a choice of seats and a bartender with time to talk. It is a bar and grill, so a late lunch with a cold drink up here is a reasonable way to fill a hot downtown afternoon.
 
 It's also a sensible stop on a travel day. Downtown is where the long-distance buses leave from, and a few hours on a roof beats a plastic chair in a terminal.
 

@@ -1,6 +1,6 @@
 ---
 title: 'Harbor View Park: Yokohama Travel Guide (4.4★)'
-description: Harbor View Park (Minato no Mieru Oka Koen) sits on the Yamate bluff in Naka Ward, Yokohama, above the Bashamichi and Motomachi districts. 4.4★ (1,939 reviews). What visitors say, hours, and tips.
+description: Harbor View Park (Minato no Mieru Oka Koen) sits on the Yamate bluff in Naka Ward, Yokohama, above the Motomachi district. 4.4★ (1,939 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Yokohama
 category: attraction
@@ -72,56 +72,39 @@ place:
 tags:
   - yokohama
   - park
-quickAnswer: >-
-  Harbor View Park (Minato no Mieru Oka Koen) sits on the Yamate bluff in Naka
-  Ward, Yokohama, above the Bashamichi and Motomachi districts. It's open 24
-  hours and free, with the best light for the bay view and rose garden in early
-  morning or after 8pm on weekdays, when it's quietest. Weekends from 9am to 6pm
-  draw the heaviest crowds, especially when the roses peak in May and October.
+quickAnswer: Harbor View Park (Minato no Mieru Oka Koen) sits on the Yamate bluff in Naka Ward, Yokohama, above the Motomachi district. It's open 24 hours and free, with the best light for the bay view and rose garden in early morning or after 8pm on weekdays, when it's quietest. Weekends from 9am to 6pm draw the heaviest crowds, especially when the roses are at their best, from mid-May to mid-June and mid-October to mid-November.
 faq:
   - q: How do I get to Harbor View Park?
-    a: >-
-      Walk about 10 minutes uphill from Ishikawachō Station (JR Negishi Line,
-      Yamate exit), or about 15 minutes from Motomachi-Chukagai Station on the
-      Minatomirai Line.
+    a: Walk about 5 minutes from Motomachi-Chukagai Station (exit 6) on the Minatomirai Line, or about 20 minutes from Ishikawachō Station on the JR Negishi Line.
   - q: Is there an entrance fee?
-    a: 'No. It''s a free public park with no gates, open 24 hours every day.'
+    a: No. It's a free public park, open 24 hours every day, though the French Hill (France-yama) section is locked overnight.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays between 8pm and 11pm are calmest. On weekends, only the 10pm–11pm
-      window sees a real dip in visitors.
+    a: Weekdays between 8pm and 11pm are calmest. On weekends, only the 10pm–11pm window sees a real dip in visitors.
   - q: When should I avoid going?
-    a: >-
-      Skip weekends between 9am and 6pm if you want space at the lookout or rose
-      garden; that's the busiest stretch.
+    a: Skip weekends between 9am and 6pm if you want space at the lookout or rose garden; that's the busiest stretch.
   - q: When do the roses bloom?
-    a: >-
-      Peak bloom is mid-to-late May and again in October, when spring and autumn
-      rose varieties flower together.
+    a: 'The roses are at their best twice a year: mid-May to mid-June and mid-October to mid-November.'
   - q: What else is nearby?
-    a: >-
-      The Yamate foreigner's cemetery, British House, and several Western-style
-      heritage homes are within a 10-minute walk, and Yamashita Park lies
-      downhill toward the harbor.
+    a: The Yamate foreigner's cemetery, British House, and several Western-style heritage homes are within a 10-minute walk, and Yamashita Park lies downhill toward the harbor.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-22'
+updatedDate: '2027-01-01'
 ---
 
 ## What you're actually looking at
 
 Harbor View Park caps a bluff in Yamate, Naka Ward, on the site of former British and French military posts from the Meiji era. The observatory deck faces north over Yokohama Bay, taking in the Bay Bridge, Osanbashi Pier and the container cranes working the harbor. An English-style rose garden fills the park's western half, planted in formal beds rather than left to sprawl.
 
-The garden peaks twice a year: mid-to-late May and again in October, when both spring and autumn roses bloom together. Outside those windows the beds are green and structural, still worth a walk but not the photo-op.
+The garden peaks twice a year: mid-May to mid-June and again from mid-October to mid-November. Outside those windows the beds are green and structural, still worth a walk but not the photo-op.
 
 ## Getting there and getting oriented
 
-The park sits at 114 Yamatechō, a 10-minute walk uphill from Ishikawachō Station on the JR Negishi Line (Yamate exit). It's also reachable from Motomachi-Chukagai Station on the Minatomirai Line, roughly 15 minutes on foot through the Yamate foreigner's cemetery district.
+The park sits at 114 Yamatechō, about 5 minutes' walk from exit 6 of Motomachi-Chukagai Station on the Minatomirai Line. It's also reachable from Ishikawachō Station on the JR Negishi Line, roughly 20 minutes on foot.
 
-There's no admission fee and no gate; it's a public park, open 24 hours every day of the week. Expect a 30 to 45 minute visit if you're just doing the lookout and rose garden, longer if you continue into the adjacent Yamate Italian Garden or British House nearby.
+There's no admission fee; it's a public park, open 24 hours every day of the week. Only the French Hill (France-yama) section has gates, which close in the evening, as early as 5pm in December and January. Expect a 30 to 45 minute visit if you're just doing the lookout and rose garden, longer if you step into the British House inside the park or carry on to the Yamate Italian Garden near Ishikawachō Station.
 
-- Nearest station: Ishikawachō (JR Negishi Line), Yamate exit
-- Alternative: Motomachi-Chukagai (Minatomirai Line)
+- Nearest station: Motomachi-Chukagai (Minatomirai Line), exit 6, about 5 minutes
+- Alternative: Ishikawachō (JR Negishi Line), about 20 minutes
 - Cost: free, no ticket needed
 - Typical visit: 30–45 minutes
 
@@ -137,7 +120,7 @@ Early morning on any day also works, before tour groups from the cruise terminal
 
 There's no ticket booth, no vending, and no strict path, so people wander freely between the rose beds and the two main viewing terraces. Bring your own water and snacks; the immediate park has minimal facilities compared to Yamashita Park downhill.
 
-Benches along the bluff edge fill first, especially near sunset, so if you want a bay-facing seat, walk the full terrace rather than settling for the first open spot. Many visitors combine this stop with the historic Western-style houses scattered through Yamate, like the British House and Bluff No.18, all within a 10-minute walk.
+Benches along the bluff edge fill first, especially near sunset, so if you want a bay-facing seat, walk the full terrace rather than settling for the first open spot. Many visitors combine this stop with the historic Western-style houses scattered through Yamate, like the British House inside the park and, farther off in the Italian Garden near Ishikawachō Station, Bluff No.18.
 
 Photography etiquette here is informal: nobody polices angles, but early morning avoids both crowds and the harsher midday glare off the water.
 

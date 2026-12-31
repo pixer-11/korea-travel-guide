@@ -62,7 +62,7 @@ quickAnswer: >-
   dakgalbi is built for sharing.
 faq:
   - q: How do I get to 1.5 Dakgalbi from Seoul?
-    a: Take the ITX-Cheongchun train from Yongsan or Cheongnyangni Station to Chuncheon Station (about 1 to 1.5 hours), then a short taxi ride to 77 Human-ro in the dakgalbi restaurant district.
+    a: Take the ITX-Cheongchun train from Yongsan or Cheongnyangni Station to Chuncheon Station (about 1 to 1.5 hours), then a short taxi ride to 77 Human-ro in the Hupyeong-dong neighborhood.
   - q: When is the quietest time to visit?
     a: Foot-traffic data shows it's calmest from 11am to 5pm on weekdays and from 11am to 12pm on weekends. Just avoid the weekend dinner window of 5pm to 10pm, when it gets busiest.
   - q: How much does dakgalbi cost here?
@@ -73,10 +73,10 @@ faq:
     a: 'Budget at least an hour to 90 minutes: time for the chicken and vegetables to cook and char properly, plus the bokkeumbap fried rice finish most people order afterward.'
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-01'
+updatedDate: '2027-01-01'
 photoless: true
 ---
-You smell Chuncheon's signature dish before you see it, a sweet-hot cloud of gochujang, garlic, and sesame oil drifting out from doorways along the streets near the city's dakgalbi alley. This is the town where dakgalbi was invented, sometime in the 1960s, when cheap cuts of chicken were marinated in chili paste and grilled tableside as an affordable alternative to pork galbi. Every restaurant here claims its own version is the original, and 1.5 Dakgalbi has built a loyal following with its take on the classic.
+You smell Chuncheon's signature dish before you see it, a sweet-hot cloud of gochujang, garlic, and sesame oil drifting out from doorways all over the city. This is the town where dakgalbi was invented, sometime in the 1960s, when cheap cuts of chicken were marinated in chili paste and grilled tableside as an affordable alternative to pork galbi. Every restaurant here claims its own version is the original, and 1.5 Dakgalbi has built a loyal following with its take on the classic.
 
 ## Why go
 
@@ -90,7 +90,7 @@ Order it for two or more. This isn't a solo dish, and portions are built around 
 
 ## Getting there
 
-The restaurant sits at 77 Human-ro in Chuncheon, Gangwon-do, within the cluster of dakgalbi restaurants the city is famous for. Chuncheon is roughly an hour to 90 minutes from Seoul by ITX-Cheongchun train from Yongsan or Cheongnyangni stations, making it an easy day trip or overnight stop. From Chuncheon Station or the bus terminal, taxis are inexpensive and the quickest way to reach the restaurant district; many visitors also walk the dakgalbi street itself, comparing menus and grill setups before choosing where to sit.
+The restaurant sits at 77 Human-ro in Chuncheon, Gangwon-do, in the Hupyeong-dong neighborhood, away from the downtown dakgalbi street. Chuncheon is roughly an hour to 90 minutes from Seoul by ITX-Cheongchun train from Yongsan or Cheongnyangni stations, making it an easy day trip or overnight stop. From Chuncheon Station or the bus terminal, taxis are inexpensive and the quickest way to reach the restaurant.
 
 ## When to go
 
@@ -104,4 +104,4 @@ Don't rush the pan, waiting for the chicken to properly char at the edges before
 
 ## Good to know nearby
 
-Chuncheon's dakgalbi street clusters many similar restaurants within a short walk, so if 1.5 Dakgalbi has a wait, you have backup options nearby. The city is also known for makguksu (buckwheat noodles) as a second local specialty, and Namiseom Island, a popular scenic getaway, is a short bus or taxi ride away, worth combining into a fuller day trip if you have the time.
+Chuncheon's dakgalbi street, with its many similar restaurants, is in another part of town, so it is not a quick fallback if 1.5 Dakgalbi has a wait. The city is also known for makguksu (buckwheat noodles) as a second local specialty, and Namiseom Island, a popular scenic getaway, is reached by ferry from a wharf in neighboring Gapyeong, worth combining into a fuller day trip if you have the time.

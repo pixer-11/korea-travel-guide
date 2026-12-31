@@ -1,6 +1,6 @@
 ---
 title: 'Murugan Hill Temple: Bukit Timah Travel Guide (4.7★)'
-description: Murugan Hill Temple sits on Upper Bukit Timah Road in the Bukit Timah district, tucked against the base of the hill near the nature reserve. 4.7★ (1,342 reviews). What visitors say, hours, and tips.
+description: Murugan Hill Temple sits on Upper Bukit Timah Road. 4.7★ (1,342 reviews). What visitors say, hours, and tips.
 country: Singapore
 region: Bukit Timah
 category: attraction
@@ -51,46 +51,27 @@ place:
 tags:
   - bukit timah
   - historic site
-quickAnswer: >-
-  Murugan Hill Temple sits on Upper Bukit Timah Road in the Bukit Timah
-  district, tucked against the base of the hill near the nature reserve. It's
-  open daily 7:00–11:45am and 6:00–8:45pm only, so plan around those two
-  windows. Weekends between 9am and 8pm draw the biggest crowds, especially
-  around festival dates, so a weekday morning is your quietest bet.
+quickAnswer: Murugan Hill Temple sits on Upper Bukit Timah Road. It's open daily 7:00–11:45am and 6:00–8:45pm only, so plan around those two windows. Weekends between 9am and 8pm draw the biggest crowds, especially around festival dates, so a weekday morning is your quietest bet.
 faq:
   - q: What are the opening hours for Murugan Hill Temple?
-    a: >-
-      It's open daily in two windows: 7:00–11:45am and 6:00–8:45pm. It's closed
-      outside these hours, so avoid planning a midday or late-night visit.
+    a: 'It''s open daily in two windows: 7:00–11:45am and 6:00–8:45pm. It''s closed outside these hours, so avoid planning a midday or late-night visit.'
   - q: How do I get to Murugan Hill Temple?
-    a: >-
-      It's at 931 Upper Bukit Timah Road, on the same stretch as the main
-      entrance to Bukit Timah Nature Reserve. Several bus services run along
-      Upper Bukit Timah Road, and there's roadside parking nearby if driving.
+    a: It's at 931 Upper Bukit Timah Road. Several bus services run along Upper Bukit Timah Road, and there's roadside parking nearby if driving.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekends from 9am to 8pm are the busiest stretch, especially near festival
-      dates. A weekday morning shortly after the 7am opening is your best bet
-      for a quiet visit.
+    a: Weekends from 9am to 8pm are the busiest stretch, especially near festival dates. A weekday morning shortly after the 7am opening is your best bet for a quiet visit.
   - q: Is there an entrance fee?
-    a: >-
-      No, entry is free, though there's usually a donation box near the entrance
-      if you'd like to contribute.
+    a: No, entry is free, though there's usually a donation box near the entrance if you'd like to contribute.
   - q: Can I combine it with other nearby attractions?
-    a: >-
-      Yes, it pairs naturally with a hike up Bukit Timah Hill since the temple
-      sits right by the nature reserve's entrance. Plan to finish your hike
-      before the 11:45am morning cutoff if you want to visit the temple
-      afterward.
+    a: Yes, you can do both on the same day. Check the route between them before you set out, and finish your hike well before the 11:45am morning cutoff if you want to visit the temple afterward.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-18'
+updatedDate: '2027-01-01'
 ---
-Most visitors arrive at Murugan Hill Temple by accident, on their way to or from Bukit Timah Nature Reserve, and end up staying twenty minutes longer than planned. The temple sits low against a slope on Upper Bukit Timah Road, its gopuram (the tiered gateway tower crowded with painted deity figures) visible from the road well before the entrance itself.
+Many visitors end up staying at Murugan Hill Temple longer than planned. The temple sits low against a slope on Upper Bukit Timah Road, its gopuram (the tiered gateway tower crowded with painted deity figures) visible from the road well before the entrance itself.
 
 ## Finding it on Upper Bukit Timah Road
 
-The address is 931 Upper Bukit Timah Road, on the same stretch that runs past the nature reserve's main entrance. If you're coming by bus, several services run along Upper Bukit Timah Road and stop within a short walk. Driving in, there's roadside parking nearby, though it fills up fast when the temple is busy.
+The address is 931 Upper Bukit Timah Road. If you're coming by bus, several services run along Upper Bukit Timah Road and stop within a short walk. Driving in, there's roadside parking nearby, though it fills up fast when the temple is busy.
 
 Look for the tower gate rather than a signboard; it's the easiest landmark from a moving car or bus.
 
@@ -109,13 +90,13 @@ This is the detail that trips people up: Murugan Hill Temple is not open all day
 - 7:00am – 11:45am
 - 6:00pm – 8:45pm
 
-Turn up at 2pm expecting an open door and you'll find it shut. The morning window suits visitors combining the temple with an early hike up Bukit Timah Hill before the heat sets in; the evening window catches the temple lit for prayers, which is worth seeing if you're nearby around dusk.
+Turn up at 2pm expecting an open door and you'll find it shut. The morning window suits visitors who hike Bukit Timah Hill early and then go on to the temple; the evening window catches the temple lit for prayers, which is worth seeing if you're nearby around dusk.
 
 Confirm hours before you go, especially around Hindu festival dates, when timings sometimes shift.
 
 ## Beating the weekend rush
 
-Weekends between 9am and 8pm are the busiest stretch, so if you want the place closer to yourself, aim for a weekday morning session instead. A Tuesday or Wednesday visit right after the 7am opening tends to be the calmest option, before the day's devotees and passing hikers arrive.
+Weekends between 9am and 8pm are the busiest stretch, so if you want the place closer to yourself, aim for a weekday morning session instead. A Tuesday or Wednesday visit right after the 7am opening tends to be the calmest option, before the day's devotees arrive.
 
 If you can only manage a weekend, the very start of the morning window or the tail end of the evening one will still beat the midday and early-evening peak.
 
@@ -133,6 +114,6 @@ There's no entry fee, though a small donation box is usually near the entrance i
 
 ## Pairing it with Bukit Timah Nature Reserve
 
-Because the temple sits so close to Bukit Timah Nature Reserve's entrance, it's a natural bookend to a hike. Many visitors do the reserve's trails to the summit in the morning, then swing past the temple on the way out before the 11:45am cutoff.
+The temple can still make a bookend to a hike in Bukit Timah Nature Reserve. Check the route between them before you set out, and if you walk to the summit in the morning, leave enough time to reach the temple before the 11:45am cutoff.
 
 Budget ten to twenty minutes at the temple itself; it's not a large complex, but the setting rewards a slow walk around rather than a quick photo stop.

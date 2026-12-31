@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: davao-malagos-garden-resort
-srcHash: '06b298ed1200'
+srcHash: '69479a81f5f0'
 title: 'Malagos Garden Resort: Guía de viaje de Davao (4.4★)'
 description: 'Malagos Garden Resort se encuentra en el distrito de Baguio, en las colinas sobre Calinan, a unos 40 minutos o una hora del centro de Davao, y abre todos los días de 6:00 a 21:00. 4.4★ (1,903 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Malagos Garden Resort se encuentra en el distrito de Baguio, en las colinas sobre Calinan, a unos 40 minutos o una hora del centro de Davao, y abre todos los días de 6:00 a 21:00. Vale la pena visitarlo por el santuario de mariposas, el zoológico de contacto, el museo del chocolate y el aire fresco de montaña; conviene planear medio día o el día completo en lugar de una visita rápida. Las mañanas de días laborables, justo después de la apertura, son el mejor momento para recorrer las zonas de animales antes de que lleguen los grupos turísticos y las familias del fin de semana.
@@ -9,9 +9,9 @@ faq:
   - q: ¿A qué distancia está Malagos Garden Resort del centro de Davao?
     a: Unos 35 a 40 kilómetros, lo que suele traducirse en un trayecto de 45 a 90 minutos según el tráfico en Calinan. La mayoría de los visitantes contrata una van privada, un habal-habal o un paquete turístico en lugar de depender del transporte público.
   - q: ¿Cuál es el horario de apertura?
-    a: El resort abre todos los días de 6:00 a 21:00, pero los recorridos del museo, el spa y las zonas de animales suelen funcionar en un horario diurno más reducido, así que conviene llegar a media mañana para alcanzar a verlo todo.
+    a: El resort abre todos los días de 6:00 a 21:00, pero el museo, el spa y las zonas de animales suelen funcionar en un horario diurno más reducido, así que conviene llegar a media mañana para alcanzar a verlo todo.
   - q: ¿Cuánto tiempo debería planear pasar allí?
-    a: Con tres horas alcanza para ver lo más destacado, como el santuario de mariposas y el zoológico de contacto, pero un día completo permite sumar el recorrido del museo del chocolate y un tratamiento de spa sin apuros.
+    a: Con tres horas alcanza para ver lo más destacado, como el santuario de mariposas y el zoológico de contacto, pero un día completo permite sumar el museo del chocolate y un tratamiento de spa sin apuros.
   - q: ¿Es mejor visitarlo un día laborable?
     a: Sí. Al ser una parada muy conocida dentro del circuito turístico de Davao, los fines de semana y los feriados filipinos atraen a más familias y grupos de turistas; los días laborables son más tranquilos, sobre todo en el mostrador de degustación del museo del chocolate.
   - q: ¿Qué más hay cerca?
@@ -42,13 +42,13 @@ Conviene usar calzado cerrado si se va a recorrer juntos el zoológico de contac
 
 ## Cómo planificar el horario de la visita
 
-El resort abre a las 6:00 y cierra a las 21:00 todos los días de la semana, lo que da un margen amplio, aunque no todas las secciones funcionan con ese horario completo. Los recorridos del museo, el spa y las zonas de animales suelen operar en horario diurno, así que conviene cruzar la entrada antes de media mañana si se quiere alcanzar el recorrido del chocolate, las mariposas y el zoológico antes de que llegue el calor de la tarde.
+El resort abre a las 6:00 y cierra a las 21:00 todos los días de la semana, lo que da un margen amplio, aunque no todas las secciones funcionan con ese horario completo. El museo, el spa y las zonas de animales suelen operar en horario diurno, así que conviene cruzar la entrada antes de media mañana si se quiere alcanzar el museo del chocolate, las mariposas y el zoológico antes de que llegue el calor de la tarde.
 
 Como se trata de una parada muy conocida dentro del circuito turístico de Davao y no de un lugar poco explorado, los fines de semana y los feriados filipinos traen notablemente más familias y grupos de turistas. Si el horario lo permite, una visita entre semana reparte mejor las filas en el mostrador de degustación del museo y le da un ambiente más tranquilo al jardín de mariposas.
 
-## Cómo reservar el recorrido del chocolate y el spa
+## Cómo reservar el recorrido por la granja y el spa
 
-El museo del chocolate funciona con recorridos guiados, no con visitas libres, así que conviene preguntar en la entrada por el próximo horario disponible apenas se llega, en lugar de explorar primero otras secciones con la esperanza de alcanzar un turno más tarde. Los tratamientos de spa son lo bastante populares como para que llamar con anticipación o reservar por los canales oficiales del resort antes de subir desde la ciudad evite encontrarse con la tarde completamente reservada.
+El museo del chocolate no necesita reserva propia y abre todos los días, incluidos los feriados, de 8:00 a 17:00. Lo que sí hay que reservar con anticipación a través del resort es el recorrido guiado por la granja de cacao. Los tratamientos de spa son lo bastante populares como para que llamar con anticipación o reservar por los canales oficiales del resort antes de subir desde la ciudad evite encontrarse con la tarde completamente reservada.
 
 En las cafeterías y en las boleterías generalmente se acepta tanto efectivo como tarjeta, pero la electricidad y la conectividad en esta zona rural de Davao pueden ser inestables, así que llevar algo de efectivo como respaldo es más prudente que dar por sentado que los lectores de tarjeta siempre funcionarán.
 

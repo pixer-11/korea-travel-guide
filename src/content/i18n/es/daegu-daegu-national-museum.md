@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: daegu-daegu-national-museum
-srcHash: '86f895be86bd'
+srcHash: '66d020ff5064'
 title: 'Museo Nacional de Daegu: Guía de viaje (4,4★)'
 description: 'El Museo Nacional de Daegu, ubicado en el distrito de Suseong, es un museo patrimonial gratuito dedicado a la antigua historia coreana, las pagodas budistas de piedra y las tradicionales viviendas con forma de cúpula de la región. 4,4★ (1.710 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: El Museo Nacional de Daegu, en el distrito de Suseong, es un museo patrimonial gratuito centrado en la antigua historia coreana, las pagodas budistas de piedra y las tradicionales viviendas con forma de cúpula propias de la región. Abre de martes a domingo (cierra los lunes), y los domingos el horario comienza una hora antes, a las 8:00. El momento más tranquilo para visitarlo es entre las 8:00 y las 9:00 los fines de semana, justo antes de que llegue la oleada de visitantes de 10:00 a 18:00.
+quickAnswer: El Museo Nacional de Daegu, en el distrito de Suseong, es un museo patrimonial gratuito centrado en la antigua historia coreana, las pagodas budistas de piedra y las tradicionales viviendas con forma de cúpula propias de la región. Abre de martes a domingo, de 9:00 a 18:00 (cierra los lunes). Los fines de semana, el momento más tranquilo es justo a la apertura, a las 9:00, antes de que llegue la oleada de visitantes de 10:00 a 18:00.
 faq:
   - q: ¿Cuál es el horario del Museo Nacional de Daegu?
-    a: De martes a sábado abre de 9:00 a 18:00, los domingos de 8:00 a 18:00, y permanece cerrado los lunes.
+    a: De martes a domingo abre de 9:00 a 18:00. Cierra los lunes (el día siguiente si el lunes es festivo), el 1 de enero y los días de Seollal y Chuseok.
   - q: ¿Se cobra entrada?
     a: El acceso a las exposiciones permanentes suele ser gratuito, aunque las muestras especiales pueden tener un pequeño costo; conviene confirmar los precios vigentes al llegar.
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
-    a: Los fines de semana, conviene llegar entre las 8:00 y las 9:00. A partir de esa hora la afluencia aumenta de forma constante y se mantiene alta desde las 10:00 hasta el cierre.
+    a: Los fines de semana, conviene llegar justo a la apertura, a las 9:00. A partir de esa hora la afluencia aumenta de forma constante y se mantiene alta desde las 10:00 hasta el cierre.
   - q: ¿Cómo se llega al museo sin auto?
     a: El museo no está directamente conectado con el metro, así que la mayoría de los visitantes toma un autobús que para cerca del recinto o un taxi desde el centro de Daegu, a unos 15-20 minutos desde zonas como Dongseongno.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
@@ -43,15 +43,15 @@ Los autobuses que llegan al museo paran justo frente al recinto; conviene verifi
 
 ## Cuándo ir
 
-El museo cierra los lunes, así que conviene no planear la visita para el inicio de la semana. De martes a sábado funciona de 9:00 a 18:00; los domingos abre una hora antes, a las 8:00, y cierra también a las 18:00.
+El museo cierra los lunes, el 1 de enero y los días de Seollal y Chuseok. De martes a domingo funciona de 9:00 a 18:00, con último acceso 30 minutos antes del cierre.
 
-Los fines de semana la afluencia crece de forma constante y se mantiene alta desde las 10:00 hasta el cierre. Si la visita es un sábado o domingo, el momento más tranquilo es justo al abrir, entre las 8:00 y las 9:00, antes de que lleguen las familias y los grupos turísticos.
+Los fines de semana la afluencia crece de forma constante y se mantiene alta desde las 10:00 hasta el cierre. Si la visita es un sábado o domingo, el momento más tranquilo es justo a la apertura, a las 9:00, antes de que lleguen las familias y los grupos turísticos.
 
 En general, los días de semana resultan más llevaderos, ya que, aunque el museo es bastante conocido a nivel local, no atrae la avalancha de turistas que sí reciben los museos nacionales de Seúl.
 
 ## Cómo visitarlo como un local
 
-Conviene llegar temprano. Los fines de semana, la franja de 8:00 a 9:00 es notablemente más tranquila que cualquier otra hora, y permite disfrutar casi en soledad de las réplicas de viviendas en cúpula y del patio de pagodas antes de la avalancha de las 10:00.
+Conviene llegar temprano. Los fines de semana, llegar a la apertura, a las 9:00, permite disfrutar casi en soledad de las réplicas de viviendas en cúpula y del patio de pagodas antes de la avalancha de las 10:00.
 
 - El acceso a las galerías permanentes suele ser gratuito, aunque las exposiciones especiales a veces tienen un pequeño costo; conviene confirmar el precio vigente en la entrada.
 - El pago en la cafetería o la tienda de regalos es mayormente con tarjeta; no es imprescindible llevar efectivo, pero tampoco está de más tener un poco a mano.

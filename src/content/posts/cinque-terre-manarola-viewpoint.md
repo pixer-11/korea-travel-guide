@@ -83,7 +83,7 @@ faq:
     a: Keep walking uphill to Punta Bonfiglio, a small park with benches, a playground and sea views, with the village cemetery above it. Higher up are the vineyard terraces. Riomaggiore and Corniglia are each one train stop away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2027-01-01'
 ---
 
 ## The view that sells the Cinque Terre
@@ -127,7 +127,7 @@ If you want a drink with the view, there are bars along the headland path. They 
 
 Most people turn back once they have the picture. Keep walking uphill and the path reaches Punta Bonfiglio, a small park on the point with benches and a children's playground. The village cemetery is just above. From here you look out over open sea toward Corniglia, with the coastline folding away north.
 
-Higher up, footpaths climb into the vine terraces that produce Sciacchetrà, the sweet wine Manarola is known for. Even a short climb gives you a wider, less crowded angle over the rooftops. If you have the legs for it, the trails toward Volastra and Corniglia start nearby. Check the Cinque Terre National Park website for trail closures and whether a hiking pass is needed before you set off.
+Higher up, footpaths climb into the vine terraces that produce Sciacchetrà, the sweet wine Manarola is known for. Even a short climb gives you a wider, less crowded angle over the rooftops. If you have the legs for it, the trail toward Volastra starts nearby. Do not count on walking to Corniglia, though: the low coastal path is closed with no reopening date given, and the high route is also closed for maintenance between Volastra and Corniglia until about mid-February 2027. Check the Cinque Terre National Park website for trail closures and whether a hiking pass is needed before you set off.
 
 ## How long to give it
 

@@ -1,9 +1,6 @@
 ---
 title: 'IMAYA Kyoto &COFFEE: Travel Guide'
-description: >-
-  IMAYA Kyoto &COFFEE is a compact, design-forward café in Nakagyo Ward serving
-  Italian-style espresso drinks, natural wine, beer, and light bites in a
-  stripped-back concrete-and-wood space.
+description: IMAYA Kyoto &COFFEE is a compact, design-forward café in Nakagyo Ward serving Italian-style espresso drinks, Italian beer, sake, and light bites in a stripped-back concrete-and-wood space.
 country: Japan
 region: Kyoto
 category: trendy
@@ -50,41 +47,20 @@ place:
 tags:
   - kyoto
   - trendy cafe
-quickAnswer: >-
-  IMAYA Kyoto &COFFEE is a compact, design-forward café in Nakagyo Ward serving
-  Italian-style espresso drinks, natural wine, beer, and light bites in a
-  stripped-back concrete-and-wood space. It's best visited mid-morning on a
-  weekday to snag a seat, and pairs naturally with a wander through the Nishiki
-  Market/Teramachi shopping arcades a few minutes away. Budget 30-45 minutes for
-  a coffee stop, longer if you're settling in with a snack or drink.
+quickAnswer: IMAYA Kyoto &COFFEE is a compact, design-forward café in Nakagyo Ward serving Italian-style espresso drinks, Italian beer, sake, and light bites in a stripped-back concrete-and-wood space. It's best visited mid-morning on a weekday to snag a seat, and pairs naturally with a visit to Nijo Castle, a few minutes' walk away. Budget 30-45 minutes for a coffee stop, longer if you're settling in with a snack or drink.
 faq:
   - q: How do I get to IMAYA Kyoto &COFFEE by subway?
-    a: >-
-      Take the Karasuma or Tozai subway line to Karasuma Oike Station, or the
-      Tozai Line to Kyoto Shiyakusho-mae Station. Both leave about a 10-15
-      minute walk to the café in Nakagyo Ward.
+    a: Take the Karasuma or Tozai subway line to Karasuma Oike Station, leave by exit 2 and walk about 4 minutes west.
   - q: How long should I plan to spend there?
-    a: >-
-      About 30-45 minutes for a coffee, longer if you order light food or a
-      beer, since the space is small and better suited to a focused stop than a
-      long work session.
+    a: About 30-45 minutes for a coffee, longer if you order light food or a beer, since the space is small and better suited to a focused stop than a long work session.
   - q: What's the best time to visit to avoid crowds?
-    a: >-
-      Weekday mornings or the mid-afternoon lull between lunch and evening are
-      quieter; weekends see heavier foot traffic since the café sits near
-      Nishiki Market.
+    a: Weekday mornings tend to be quieter. Avoid the early afternoon, when the café is shut.
   - q: What should I order?
-    a: >-
-      Go for the Italian-style espresso drinks the café is known for, and pair
-      with one of the light snacks on the menu; it also serves beer if you're
-      stopping by later in the day.
+    a: Go for the Italian-style espresso drinks the café is known for, and pair with one of the light snacks on the menu; it also serves beer if you're stopping by later in the day.
   - q: What else is nearby?
-    a: >-
-      Nishiki Market, the Teramachi and Shinkyogoku shopping arcades, and the
-      Kyoto International Manga Museum are all within easy walking distance in
-      the same downtown Nakagyo district.
+    a: Nijo Castle and the Kyoto International Manga Museum are close by. Nishiki Market, near the Teramachi and Shinkyogoku shopping arcades, is about 1.6 km away.
 aiGenerated: true
-updatedDate: '2026-12-13'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -95,7 +71,7 @@ Alongside coffee, it pours beer and keeps a short list of light food, which make
 
 ## Getting there
 
-The address is 726-4 Shimomatsuyachō, Nakagyo Ward, Kyoto, placing it in the central Nakagyo district, the same general neighborhood as Nishiki Market, the Teramachi and Shinkyogoku covered shopping arcades, and the Kyoto International Manga Museum. This is walkable from Kyoto's main downtown subway stops: Karasuma Oike Station (Karasuma Line and Tozai Line) or Kyoto Shiyakusho-mae Station (Tozai Line) both put you within a roughly 10-15 minute walk.
+The address is 726-4 Shimomatsuyachō, Nakagyo Ward, Kyoto, on Kamanza-dori just north of Oike-dori, about 450 m from Nijo Castle. The closest subway stop is Karasuma Oike Station (Karasuma Line and Tozai Line): leave by exit 2 and walk about 4 minutes west.
 
 If you're coming from Kyoto Station, the Karasuma subway line runs directly north to Karasuma Oike in about 10 minutes, making the transfer straightforward without needing a taxi. Because the café sits on a smaller backstreet rather than a main thoroughfare, it's worth pulling up the exact pin on a map app before setting out, Nakagyo's grid of narrow lanes can be disorienting even for those who've visited Kyoto before.
 
@@ -107,12 +83,12 @@ Because the room is compact, the experience is as much about the design and atmo
 
 ## When to go
 
-Weekday mornings and early afternoons tend to be calmer, since Kyoto's downtown core sees heavy weekend foot traffic from both domestic and international visitors heading to Nishiki Market and the shopping arcades. If the café has limited seating (typical for spaces described as "snug"), arriving right at opening or in the mid-afternoon lull between lunch and evening crowds improves your odds of a table.
+Weekday mornings tend to be calmer. The café is shut from 1pm to 4pm on weekdays, and from 1pm for the rest of the day at weekends. If the café has limited seating (typical for spaces described as "snug"), arriving right at opening improves your odds of a table.
 
-Avoid peak lunch hours if you want to linger, and check current opening hours online before visiting, since small independent cafés in Japan often adjust hours seasonally or on public holidays.
+Come well before 1pm if you want to linger over a morning coffee, and check current opening hours online before visiting, since small independent cafés in Japan often adjust hours seasonally or on public holidays.
 
 ## Nearby & tips
 
-Combine a stop here with a walk through Nishiki Market for Kyoto food stalls, or continue on to the Teramachi/Shinkyogoku arcades for shopping. Both are within easy walking distance in the same Nakagyo district. The Kyoto International Manga Museum is also nearby if you want a cultural stop to bookend the visit. Since the space is small, groups larger than two or three may want to call ahead or be prepared to wait.
+Combine a stop here with a visit to Nijo Castle, or head about 1.6 km to Nishiki Market for Kyoto food stalls and on to the Teramachi/Shinkyogoku arcades. The Kyoto International Manga Museum is also nearby if you want a cultural stop to bookend the visit. Since the space is small, groups larger than two or three may want to call ahead or be prepared to wait.
 
 Cash and card acceptance varies at independent Kyoto cafés, so carrying some yen as backup is sensible. Finally, treat this as a stop on a broader downtown Kyoto itinerary rather than a standalone destination, its strength is convenience and quality in a walkable, attraction-dense pocket of the city, not a single must-see landmark.

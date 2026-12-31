@@ -4,7 +4,7 @@ country: South Korea
 days: 3
 title: '3-Day Busan Itinerary: Markets, Coastline & Hillside Villages'
 description: Look out over Busan's harbour, wander through Gukje Market and climb the lanes of Gamcheon. Follow the coast to Haeundae, then spend the last day between a cliffside temple, Cheongsapo's fishing harbour and Haeundae Traditional Market.
-quickAnswer: Start at Busan Tower and Yongdusan Park, then spend the afternoon at Gukje Market and Gamcheon Culture Village. On day two, walk out over the sea at Oryukdo Skywalk, see contemporary art at MUSEUM 1 and spend the evening by Haeundae Beach. On day three, visit Haedong Yonggungsa Temple, explore Cheongsapo in the afternoon and eat at Haeundae Traditional Market in the evening.
+quickAnswer: Start at Busan Tower and Yongdusan Park, then spend the afternoon at Gukje Market and Gamcheon Culture Village. On day two, walk out over the sea at Oryukdo Skywalk, see media art at MUSEUM 1 and spend the evening by Haeundae Beach. On day three, visit Haedong Yonggungsa Temple, explore Cheongsapo in the afternoon and eat at Haeundae Traditional Market in the evening.
 pubDate: '2026-08-15T09:02:19.918Z'
 stopsHash: e80d25e44719feb98e661173eee40cbe842dae40
 faq:
@@ -53,7 +53,7 @@ itinerary:
         walkToNext: null
     rainSwapSlug: null
   - label: Coastal skywalk to Haeundae's shoreline
-    intro: Walk out over the sea at Oryukdo Skywalk in Nam-gu in the morning. Spend the afternoon looking at contemporary art and design at MUSEUM 1 in Centum City, then stroll along Haeundae Beach and its boardwalk in the evening.
+    intro: Walk out over the sea at Oryukdo Skywalk in Nam-gu in the morning. Spend the afternoon looking at media art at MUSEUM 1 in Centum City, then stroll along Haeundae Beach and its boardwalk in the evening.
     stops:
       - slug: busan-oryukdo-skywalk
         slot: morning

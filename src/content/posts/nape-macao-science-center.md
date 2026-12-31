@@ -40,20 +40,21 @@ place:
 tags:
   - "nape"
   - "museum"
-quickAnswer: "Macao Science Center sits on the waterfront of Avenida Dr. Sun Yat-sen in NAPE, Macau: a slanted silver cone designed by I.M. Pei's practice, with hands-on exhibition halls and a domed planetarium. It opens 10am to 6pm every day except Thursday, when it is closed. Allow two to three hours, and buy any planetarium session first, since shows run on a schedule."
+quickAnswer: 'Macao Science Center sits on the waterfront of Avenida Dr. Sun Yat-sen in NAPE, Macau: a slanted silver cone designed by I.M. Pei''s practice, with hands-on exhibition halls and a domed planetarium. It opens 10am to 6pm and is normally closed on Thursdays. Allow two to three hours, and buy any planetarium session first, since shows run on a schedule.'
 faq:
-  - q: "What day is the Macao Science Center closed?"
-    a: "It is closed on Thursdays. From Friday to Wednesday, it opens 10am to 6pm."
-  - q: "Is the planetarium included with the exhibition halls?"
-    a: "No. Planetarium shows run as separate timed sessions with their own ticket. Current session times and prices are posted at the ticket counter and on the centre's official website."
-  - q: "How do I get to the Macao Science Center?"
-    a: "It is on Avenida Dr. Sun Yat-sen in NAPE, on the Outer Harbour waterfront. You can walk about 20 minutes from the Outer Harbour Ferry Terminal past Fisherman's Wharf, take a short taxi ride (show 澳門科學館), or catch one of the buses through NAPE. There is no light-rail station nearby."
-  - q: "How long should I spend there?"
-    a: "Allow two to three hours for the exhibition spiral plus one planetarium show. Families with young children often stay longer."
-  - q: "What else is nearby?"
-    a: "The Kun Iam Statue, Macao Cultural Centre, Macao Museum of Art and Macau Fisherman's Wharf are all within walking distance along the NAPE waterfront."
+  - q: What day is the Macao Science Center closed?
+    a: It is normally closed on Thursdays and on Lunar New Year's Eve. It does open on Thursdays that are public holidays, and on some others during holiday periods. Opening hours are 10am to 6pm.
+  - q: Is the planetarium included with the exhibition halls?
+    a: No. Planetarium shows run as separate timed sessions with their own ticket. Current session times and prices are posted at the ticket counter and on the centre's official website.
+  - q: How do I get to the Macao Science Center?
+    a: It is on Avenida Dr. Sun Yat-sen in NAPE, on the Outer Harbour waterfront. You can walk about 20 minutes from the Outer Harbour Ferry Terminal past Fisherman's Wharf, take a short taxi ride (show 澳門科學館), or catch one of the buses through NAPE. There is no light-rail station nearby.
+  - q: How long should I spend there?
+    a: Allow two to three hours for the exhibition spiral plus one planetarium show. Families with young children often stay longer.
+  - q: What else is nearby?
+    a: The Kun Iam Statue, Macao Cultural Centre, Macao Museum of Art and Macau Fisherman's Wharf are all within walking distance along the NAPE waterfront.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## A silver cone on the Outer Harbour
@@ -62,7 +63,7 @@ Look for the tilted silver cone at the water's edge. The Macao Science Center st
 
 The complex has three parts. There is the leaning cone of the Exhibition Centre, a low dome that holds the planetarium, and a convention block linking them. The metal cladding reflects whatever the sky is doing, so the building looks different at noon and at 5pm.
 
-The place is well known in Macau but rarely crowded the way the Cotai resorts are. It suits a half-day away from casino carpet and gift-shop lanes, especially if you have children with you.
+The place is well known in Macau but rarely crowded the way the Cotai resorts are. It suits a half-day away from casino carpet and gift-shop lanes, especially if you have children with you. Under-12s must be accompanied by an adult to enter the exhibition halls and planetarium.
 
 ## Down the spiral: how the Exhibition Centre works
 
@@ -87,7 +88,7 @@ A dome session gives you a seated, dark, air-conditioned break between the galle
 
 ## Thursdays, sessions and the ticket counter
 
-The single costly mistake here is turning up on a Thursday. The centre is closed all day Thursday. Every other day, including weekends and Mondays, it opens 10am to 6pm.
+The single costly mistake here is turning up on a Thursday. The centre is normally closed on Thursdays and also on Lunar New Year's Eve. It does open on public holidays and on some holiday Thursdays, and its website lists those dates. Other days, including weekends and Mondays, it opens 10am to 6pm.
 
 A few habits make the visit smoother:
 

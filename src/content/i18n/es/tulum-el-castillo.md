@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: tulum-el-castillo
-srcHash: '5805c65f5bc6'
+srcHash: 'fbbb36e00b63'
 title: 'El Castillo: guía de viaje de Tulum (4.7★)'
-description: 'En lo alto del acantilado, en pleno centro de la zona arqueológica de Tulum, se alza El Castillo, un templo-pirámide situado en la Zona Hotelera, a pocos kilómetros al norte del pueblo de Tulum. Abre todos los días de 9:00 AM a 5:00 PM. 4.7★ (1,075 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En lo alto del acantilado, en pleno centro de la zona arqueológica de Tulum, se alza El Castillo, un templo-pirámide situado en la Zona Hotelera, a pocos kilómetros al norte del pueblo de Tulum. Abre todos los días de 9:00 AM a 5:00 PM. Lo ideal es llegar a las 9:00 AM, antes de que apriete el calor y de que lleguen los autobuses de excursiones, y reservar entre 1.5 y 2 horas para recorrer todo el recinto amurallado.
+description: 'En lo alto del acantilado, en pleno centro de la zona arqueológica de Tulum, se alza El Castillo, un templo-pirámide situado en la Zona Hotelera, a pocos kilómetros al norte del pueblo de Tulum. Abre todos los días de 8:00 AM a 5:00 PM. 4.7★ (1,075 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: En lo alto del acantilado, en pleno centro de la zona arqueológica de Tulum, se alza El Castillo, un templo-pirámide situado en la Zona Hotelera, a pocos kilómetros al norte del pueblo de Tulum. Abre todos los días de 8:00 AM a 5:00 PM. Lo ideal es llegar a las 8:00 AM, antes de que apriete el calor y de que lleguen los autobuses de excursiones, y reservar entre 1.5 y 2 horas para recorrer todo el recinto amurallado. El último acceso es a las 3:30 PM.
 faq:
   - q: ¿Cuál es el horario de El Castillo?
-    a: La zona arqueológica de Tulum, incluido El Castillo, abre todos los días de 9:00 AM a 5:00 PM.
+    a: La zona arqueológica de Tulum, incluido El Castillo, abre todos los días de 8:00 AM a 5:00 PM, con último acceso a las 3:30 PM.
   - q: ¿Se puede subir a El Castillo de Tulum?
     a: No. El templo está acordonado para protegerlo, de modo que solo puede contemplarse y fotografiarse desde la explanada y el sendero del acantilado.
   - q: ¿Cuánto tiempo conviene dedicar a El Castillo y a las ruinas?
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cómo se llega a El Castillo desde el pueblo de Tulum?
     a: Basta un breve trayecto en taxi o en bicicleta hacia el norte por la carretera costera hasta la Zona Hotelera. Desde el estacionamiento puede recorrer a pie el camino de aproximadamente un kilómetro que lleva a la muralla, o bien tomar el trenecito.
   - q: ¿Cuál es el mejor momento del día para la visita?
-    a: Lo mejor es llegar a la apertura, a las 9:00 AM. Hace menos calor y, por lo general, se adelanta a los autobuses de excursiones procedentes de Cancún y Playa del Carmen.
+    a: Lo mejor es llegar a la apertura, a las 8:00 AM. Hace menos calor y, por lo general, se adelanta a los autobuses de excursiones procedentes de Cancún y Playa del Carmen.
 ---
 
 ## Un templo al borde del abismo
@@ -45,6 +45,6 @@ Las iguanas toman el sol en casi todos los muros, y unas cuerdas impiden que los
 
 Está prohibido subir. Desde hace años, El Castillo permanece acordonado para su protección, por lo que la foto clásica se toma desde la explanada o desde el borde norte del acantilado, con el templo recortado contra el mar. Manténgase detrás de las cuerdas: los custodios del sitio sí llaman la atención a quien las traspasa.
 
-Dentro de la muralla apenas hay sombra. Lleve agua y sombrero, y también protector solar biodegradable si piensa bañarse. Llegar justo a la apertura, a las 9:00 AM, suele permitirle adelantarse a los grupos organizados que vienen de Cancún y Playa del Carmen, que acostumbran a llegar más avanzada la mañana.
+Dentro de la muralla apenas hay sombra. Lleve agua y sombrero, y también protector solar biodegradable si piensa bañarse. Llegar justo a la apertura, a las 8:00 AM, suele permitirle adelantarse a los grupos organizados que vienen de Cancún y Playa del Carmen, que acostumbran a llegar más avanzada la mañana.
 
 Las puertas cierran todos los días a las 5:00 PM, y la larga caminata de acceso le restará tiempo si llega tarde. No conviene presentarse después de las 3:00 PM aproximadamente. Los precios de entrada se publican en la taquilla y en el sitio web del INAH de México. Para volar drones se necesita un permiso, de modo que es mejor dejar el suyo en el coche.

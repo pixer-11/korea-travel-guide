@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: pisa-lungarni-di-pisa
-srcHash: '3aea3b826ce9'
+srcHash: 'e009d2a7a8dd'
 title: 'Lungarni de Pisa: guía de viaje (4.7★)'
 description: Los Lungarni de Pisa son las calles que bordean las dos orillas del Arno a su paso por el centro de Pisa. En su punto medio se encuentra el Ponte di Mezzo, a unos 15 minutos a pie de la estación de Pisa Centrale. Con una valoración de 4.7★ (1,295 reseñas), aquí encontrará la opinión de los visitantes, los horarios y consejos prácticos.
 quickAnswer: Los Lungarni de Pisa son las calles ribereñas que acompañan al Arno por ambas orillas en pleno centro de Pisa. Tienen su punto medio en el Ponte di Mezzo, a unos 15 minutos a pie de la estación de Pisa Centrale. Pueden recorrerse gratis a cualquier hora del día o de la noche. Lo ideal es pasear entre semana, desde media tarde hasta el anochecer, ya que según las previsiones la mayor afluencia se concentra los fines de semana de 5pm a 11pm.
@@ -40,7 +40,7 @@ La mayoría de los visitantes recorre este tramo pendiente del siguiente monumen
 
 - **Santa Maria della Spina**, en el Lungarno Gambacorti, es una pequeña iglesia gótica de tejado erizado de pináculos y agujas que se asoma casi al borde del agua.
 - **El Palazzo Blu**, también en el Lungarno Gambacorti, destaca por su intenso color azul. Hoy alberga exposiciones.
-- **El Palazzo Lanfranchi** es otro edificio museístico que mira al río desde la orilla norte.
+- **El Palazzo Lanfranchi** es otro edificio museístico que mira al río desde la orilla sur.
 - **La Cittadella y la Torre Guelfa** se levantan en el extremo occidental, donde las antiguas fortificaciones se encuentran con el Arno.
 - **La Logge di Banchi** es la logia abierta y porticada que se alza al pie sur del Ponte di Mezzo.
 

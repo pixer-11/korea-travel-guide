@@ -56,33 +56,18 @@ quickAnswer: >-
   arrive.
 faq:
   - q: How far is Malagos Garden Resort from Davao City center?
-    a: >-
-      About 35 to 40 kilometers, usually a 45-minute to 90-minute drive
-      depending on traffic through Calinan. Most visitors arrange a private van,
-      habal-habal, or a tour package rather than relying on public transport.
+    a: About 35 to 40 kilometers, usually a 45-minute to 90-minute drive depending on traffic through Calinan. Most visitors arrange a private van, habal-habal, or a tour package rather than relying on public transport.
   - q: What are the opening hours?
-    a: >-
-      The resort is open daily from 6am to 9pm, but the museum tours, spa, and
-      animal areas generally run on shorter daytime hours, so arrive by
-      mid-morning to fit everything in.
+    a: The resort is open daily from 6am to 9pm, but the museum, spa, and animal areas generally run on shorter daytime hours, so arrive by mid-morning to fit everything in.
   - q: How long should I plan to spend there?
-    a: >-
-      Three hours covers the highlights like the butterfly sanctuary and petting
-      zoo, but a full day lets you add the chocolate museum tour and a spa
-      treatment without rushing.
+    a: Three hours covers the highlights like the butterfly sanctuary and petting zoo, but a full day lets you add the chocolate museum and a spa treatment without rushing.
   - q: Is it better to visit on a weekday?
-    a: >-
-      Yes. It's a well-known stop on the Davao tourist circuit, so weekends and
-      Philippine holidays draw more families and tour groups; weekdays are
-      calmer, especially at the chocolate museum's tasting counter.
+    a: Yes. It's a well-known stop on the Davao tourist circuit, so weekends and Philippine holidays draw more families and tour groups; weekdays are calmer, especially at the chocolate museum's tasting counter.
   - q: What else is nearby?
-    a: >-
-      The Philippine Eagle Center is in the same general direction out of the
-      city and is commonly combined with Malagos in a single day trip to save on
-      travel time.
+    a: The Philippine Eagle Center is in the same general direction out of the city and is commonly combined with Malagos in a single day trip to save on travel time.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-19'
+updatedDate: '2027-01-01'
 ---
 
 Davao City sits at sea level and gets hot fast, so the drive up to Malagos Garden Resort feels like a small relief before you've even parked. The resort occupies a stretch of the Baguio District along the Calinan-Baguio-Cadalian Road, high enough above the city that the temperature drops a few noticeable degrees and the air smells more of wet leaves than traffic.
@@ -109,13 +94,13 @@ Wear closed shoes if you're doing the petting zoo and gardens together; the path
 
 ## Timing your visit
 
-The resort opens at 6am and closes at 9pm every day of the week, which gives you a wide window, but not every section runs on that full schedule. The museum tours, spa, and animal areas tend to operate on daytime hours, so aim to be through the gate by mid-morning if you want to fit in the chocolate tour, the butterflies, and the zoo before the afternoon heat sets in.
+The resort opens at 6am and closes at 9pm every day of the week, which gives you a wide window, but not every section runs on that full schedule. The museum, spa, and animal areas tend to operate on daytime hours, so aim to be through the gate by mid-morning if you want to fit in the chocolate museum, the butterflies, and the zoo before the afternoon heat sets in.
 
 Because this is a well-known stop on the Davao tourist circuit rather than an undiscovered spot, weekends and Philippine holidays bring noticeably more families and tour groups. If your schedule allows it, a weekday visit spreads out the lines at the museum tasting counter and gives the butterfly garden a calmer feel.
 
-## Booking the chocolate tour and spa
+## Booking the farm tour and spa
 
-The chocolate museum runs guided walkthroughs rather than free-roam viewing, so ask at the entrance about the next available slot as soon as you arrive instead of exploring other sections first and hoping to catch a later one. Spa treatments are popular enough that calling ahead or booking through the resort's official channels before you travel up from the city saves you from arriving to a fully booked afternoon.
+The chocolate museum needs no booking of its own and is open daily, holidays included, from 8am to 5pm. The guided cacao farm tour is the one you must reserve in advance through the resort. Spa treatments are popular enough that calling ahead or booking through the resort's official channels before you travel up from the city saves you from arriving to a fully booked afternoon.
 
 Cash and cards are both generally accepted at the cafes and ticket counters, but rural power and connectivity in this part of Davao can be inconsistent, so carrying some cash as backup is the safer habit here rather than assuming card machines will always be working.
 

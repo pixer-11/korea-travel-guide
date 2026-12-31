@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: orchard-road-din-tai-fung
-srcHash: '45d61669c5af'
+srcHash: '36c55261d675'
 title: 'Din Tai Fung: dónde comer en Orchard Road (4.4★)'
 description: 'Esta sucursal de Din Tai Fung está en el sótano del centro comercial Paragon, en 290 Orchard Road, abierta todos los días de 11am a 9pm (9:15pm vie-sáb). 4.4★ (2,059 reseñas): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: 'Esta sucursal de Din Tai Fung está en el sótano del centro comercial Paragon, en 290 Orchard Road, abierta todos los días de 11am a 9pm (9:15pm vie-sáb). Ven por los xiao long bao, con su masa finísima y sus pliegues exactos, no por una comida tranquila: es cuando más gente hay entre las 12pm y las 7pm los fines de semana. Apunta a las 8-9pm en día de semana, cuando el comedor realmente se vacía.'
 faq:
   - q: ¿Necesito reserva?
-    a: 'No: esta sucursal funciona con un sistema de cola sin cita previa, con buzzer o llamado por número. No hay reserva telefónica para mesas estándar.'
+    a: No, puedes llegar sin reserva y hacer fila con un número o un buzzer. Esta sucursal también acepta reservas en línea para los días laborables, hechas con al menos un día de antelación; los fines de semana y festivos solo se atiende sin reserva.
   - q: ¿Cuál es el momento más tranquilo para ir?
     a: Entre semana, de 8pm a 9pm, justo antes del cierre, es la franja más tranquila prevista. Los fines de semana el flujo de gente se mantiene bastante constante todo el día.
   - q: ¿Qué horario debo evitar los fines de semana?
     a: 'Evita el mediodía a las 7pm los sábados y domingos: es el tramo con más gente y las colas más largas.'
   - q: ¿Cómo llego en MRT?
-    a: Toma la estación Orchard (Orchard Station) en la línea North-South Line; conecta bajo tierra directamente con el centro comercial Paragon, donde el restaurante está en el sótano (#B1-03).
+    a: Toma el MRT hasta la estación Orchard (Orchard Station, línea North-South Line o Thomson-East Coast Line), sal por la Salida A y sigue las señales subterráneas hacia Orchard Road. Paragon está a unos 5 minutos a pie y el restaurante se encuentra en su sótano (#B1-03).
   - q: ¿Cuánto tiempo debo planear para la comida?
     a: Calcula entre 45 y 75 minutos, incluyendo una posible cola, especialmente en el almuerzo o los fines de semana, cuando las mesas rotan rápido pero los tiempos de espera se acumulan.
 ---
@@ -22,17 +22,17 @@ faq:
 
 Din Tai Fung nació en Taipéi, pero sus locales en Singapur son donde muchos visitantes prueban su primer bocado. La sucursal de Paragon en Orchard Road es una de las más concurridas de la ciudad, y se gana ese tráfico con una cocina que sigue plegando a mano cada canasta bajo pedido.
 
-Verás la cocina abierta antes de ver una mesa libre. A través de una pared de vidrio, cocineros con gorros blancos pesan la masa en pequeñas balanzas, pliegan la piel de los dumplings con dieciséis a dieciocho pliegues, y cargan vaporeras de bambú en estantes que parecen multiplicarse por minuto.
+Verás la cocina abierta antes de ver una mesa libre. A través de una pared de vidrio, cocineros con gorros blancos pesan la masa en pequeñas balanzas, pliegan la piel de los dumplings con dieciocho pliegues, y cargan vaporeras de bambú en estantes que parecen multiplicarse por minuto.
 
 ## Cómo llegar
 
-El restaurante está en el sótano del centro comercial Paragon, dirección 290 Orchard Road, unidad #B1-03. La estación de MRT más cercana es Orchard Station, en la línea North-South Line, conectada con Paragon mediante un pasaje subterráneo, así que apenas sales a la superficie.
+El restaurante está en el sótano del centro comercial Paragon, dirección 290 Orchard Road, unidad #B1-03. La estación de MRT más cercana es Orchard Station, en las líneas North-South Line y Thomson-East Coast Line. Sal por la Salida A y sigue las señales subterráneas hacia Orchard Road; Paragon está a unos 5 minutos a pie.
 
-Si vienes desde Somerset Station, en la misma línea, son diez minutos caminando por Orchard Road pasando los centros comerciales. En cualquier caso, sigue las señales hacia el nivel del sótano de Paragon una vez dentro: Din Tai Fung es fácil de encontrar cerca del grupo de restaurantes (food hall).
+Si vienes desde Somerset Station, en la línea North-South Line, son diez minutos caminando por Orchard Road pasando los centros comerciales. En cualquier caso, sigue las señales hacia el nivel del sótano de Paragon una vez dentro: Din Tai Fung es fácil de encontrar cerca del grupo de restaurantes (food hall).
 
 ## Qué pedir
 
-Los xiao long bao son la razón por la que estás aquí: dumplings al vapor rellenos de caldo, que llegan ocho por canasta, con una masa tan fina que se ve el caldo moviéndose adentro.
+Los xiao long bao son la razón por la que estás aquí: dumplings al vapor rellenos de caldo, que llegan en su canasta de bambú, con una masa tan fina que se ve el caldo moviéndose adentro.
 
 - Xiao long bao original de cerdo: el pedido de referencia
 - Xiao long bao de cangrejo y cerdo: más intenso, ligeramente dulce, vale la pena
@@ -52,7 +52,7 @@ Si solo puedes ir a la hora del almuerzo, llega justo a las 11am. Le ganarás a 
 
 ## La espera, y cómo funciona
 
-Din Tai Fung no acepta reservas telefónicas en la mayoría de sus sucursales en Singapur, incluida esta. Haces fila, tomas un número y esperas a que suene un buzzer o llamen tu nombre.
+Esta sucursal acepta reservas en línea para los días laborables (de 11:00 a 19:30), hechas con al menos un día de antelación. En los demás casos, y los fines de semana y festivos, haces fila, tomas un número y esperas a que suene un buzzer o llamen tu nombre.
 
 Los grupos de dos suelen avanzar más rápido que los grupos de cuatro o más, ya que el comedor está lleno de mesas pequeñas. Si el tablero de espera muestra más de 30 minutos, aprovecha el tiempo para recorrer la planta baja de Paragon en lugar de quedarte parado en la entrada.
 

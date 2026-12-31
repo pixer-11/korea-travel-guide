@@ -42,39 +42,21 @@ place:
 tags:
   - barra
   - Mandarin's House
-quickAnswer: >-
-  Mandarin's House sits on Travessa de António da Silva in Barra, Macau, a short
-  walk from Lilau Square. It is a large, restored Guangdong-style family
-  compound in the UNESCO-listed Historic Centre of Macao, with guided tours on
-  offer. It opens 10am to 6pm every day except Wednesday, when it is closed, so
-  allow one to two hours.
+quickAnswer: Mandarin's House sits on Travessa de António da Silva in Barra, Macau, a short walk from Lilau Square. It is a large, restored Guangdong-style family compound in the UNESCO-listed Historic Centre of Macao, with guided tours in Cantonese. It opens 10am to 6pm (no entry after 5.30pm) every day except Wednesday, when it is closed, so allow one to two hours.
 faq:
   - q: What day is Mandarin's House closed?
-    a: >-
-      It is closed on Wednesdays. Every other day of the week it opens from 10am
-      to 6pm.
+    a: It is closed on Wednesdays. Every other day of the week it opens from 10am to 6pm, with no entry after 5.30pm.
   - q: How do I get to Mandarin's House in Barra?
-    a: >-
-      Take the LRT to Barra Station or a bus to the A-Ma Temple area, then walk
-      uphill about ten minutes to Lilau Square. The house is on Travessa de
-      António da Silva, just off the square. From Senado Square it is a 20 to 25
-      minute walk via St. Lawrence's Church.
+    a: Take the LRT to Barra Station or a bus to the A-Ma Temple area, then walk uphill about ten minutes to Lilau Square. The house is on Travessa de António da Silva, just off the square. From Senado Square it is a 20 to 25 minute walk via St. Lawrence's Church.
   - q: How long should I spend there?
-    a: >-
-      Allow one to two hours. The compound is large, with several courtyards and
-      halls, and a guided tour adds time but explains the layout far better.
+    a: Allow one to two hours. The compound is large, with several courtyards and halls, and a guided tour adds time but explains the layout far better.
   - q: Are guided tours available?
-    a: >-
-      Yes, guided tours are offered. Ask at the entrance or check the Macao
-      Cultural Affairs Bureau website for current times and languages.
+    a: Yes, guided tours are given in Cantonese on scheduled days, and the official Mandarin's House website lists Saturday afternoon sessions. Check there or ask at the entrance for times.
   - q: What else is nearby?
-    a: >-
-      Lilau Square is right outside. The Moorish Barracks, A-Ma Temple, St.
-      Lawrence's Church and St. Joseph's Seminary are all within a short walk,
-      which makes for an easy half-day loop on foot.
+    a: Lilau Square is right outside. The Moorish Barracks, A-Ma Temple, St. Lawrence's Church and St. Joseph's Seminary are all within a short walk, which makes for an easy half-day loop on foot.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-08'
+updatedDate: '2027-01-01'
 ---
 ## A long grey wall on a quiet lane
 
@@ -109,7 +91,7 @@ The layout follows the Chinese rule of a series of courtyards and halls. The fin
 
 The schedule is simple, but one detail catches people out. The house is open 10am to 6pm on Monday, Tuesday, and Thursday through Sunday. **Wednesday it is closed.** If you are building a Barra day, move it to any other day.
 
-Since the doors close at 6pm, the late afternoon light from A-Ma Temple is not something you can extend into a house visit. Do the house first and the temple and waterfront after. Arriving near opening also leaves time for a guided tour without watching the clock.
+Since the doors close at 6pm, the late afternoon light from A-Ma Temple is not something you can extend into a house visit. Do the house first and the temple and waterfront after. Arriving near opening also leaves time to see it without watching the clock.
 
 Admission details and tour times can change, so check the Macao Cultural Affairs Bureau website or ask at the entrance on the day.
 
@@ -125,7 +107,7 @@ Taxis know the house as Casa do Mandarim or Lilau Square. Showing either name in
 
 This is a heritage monument, not a museum with glass cases, and the etiquette follows from that.
 
-- **Join a guided tour if one is running.** The house is hard to read without someone explaining which wing served which generation. Ask at the entrance about the next tour and which languages are available.
+- **Join a guided tour if one is running.** The house is hard to read without someone explaining which wing served which generation. Tours are given in Cantonese, so ask at the entrance about the next one.
 - **Stay on the marked paths.** Old timber floors and thresholds are fragile, and raised door sills are there to step over, not on.
 - **Shoot without flash.** The oyster-shell panes photograph best in natural light anyway.
 - **Go slowly in the inner rooms.** The halls are set out as rooms rather than galleries, so hanging back by the doorway lets others see in.

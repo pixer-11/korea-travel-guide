@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: malang-badut-temple
-srcHash: 'b87807adb014'
+srcHash: '4994e5a90e97'
 title: 'Templo de Badut (Candi Badut): guía de viaje de Malang (4.6★)'
 description: A unos 20 minutos al oeste del centro de Malang (Java), en la aldea de Karangwidoro, distrito de Dau, se alza el templo de Badut. Tiene una valoración de 4.6★ (1,787 reseñas); aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos.
 quickAnswer: 'El templo de Badut (Candi Badut) se encuentra en la aldea de Karangwidoro, en el distrito de Dau, a unos 20 minutos al oeste del centro de Malang, en Java. Figura entre los templos hindúes más antiguos que se conocen en la isla: salió a la luz en 1921 y su restauración concluyó en 1927. La entrada cuesta una cantidad simbólica. Basta con reservar entre 30 y 45 minutos para la visita. Es un lugar tranquilo y discreto que no atrae a grandes multitudes.'
@@ -22,7 +22,7 @@ faq:
 
 El templo de Badut es una construcción de piedra baja y maciza. Su estilo es de transición entre la arquitectura religiosa temprana de Java Central y la que se desarrolló más tarde en Java Oriental. En 1921 unos aldeanos lo descubrieron por casualidad, enterrado bajo tierra, y en 1927 se dieron por terminadas las obras de restauración. Por eso se cuenta entre las primeras excavaciones de templos documentadas en Java Oriental.
 
-Su nombre procede de la palabra javanesa que significa «payaso», y se debe a una leyenda local, no a ninguna inscripción que lo confirme. Algunos historiadores relacionan el lugar con el reino de Kanjuruhan. Esta entidad política hindú del siglo VIII es anterior a las célebres épocas de Singhasari y Majapahit.
+Su nombre suele relacionarse con la palabra javanesa que significa «payaso», aunque se ha propuesto que procede del sánscrito *Bha-dyut*, la estrella Canopus. Algunos historiadores relacionan el lugar con el reino de Kanjuruhan. Esta entidad política hindú del siglo VIII es anterior a las célebres épocas de Singhasari y Majapahit.
 
 La estructura principal es compacta: un templo de una sola cámara orientado hacia el oeste. Antiguamente se guardaba cerca de él una figura de piedra del toro Nandi, señal de que allí se rendía culto a Shiva. Los bloques de andesita muestran el desgaste del tiempo. Los relieves son sencillos en comparación con los de Prambanan o del templo de Singhasari, lo cual encaja con su condición de antecesor más pequeño y antiguo, y no de gran monumento real.
 

@@ -1,6 +1,6 @@
 ---
 title: 'Rifle Range Nature Park: Bukit Timah Travel Guide (4.7★)'
-description: Rifle Range Nature Park sits off Rifle Range Road in Bukit Timah, tucked against the western edge of Bukit Timah Nature Reserve, open daily from 7am to 7pm. 4.7★ (1,085 reviews). What visitors say, hours, and tips.
+description: Rifle Range Nature Park sits off Rifle Range Road in Bukit Timah, on the southern side of Bukit Timah Nature Reserve, open daily from 7am to 7pm. 4.7★ (1,085 reviews). What visitors say, hours, and tips.
 country: Singapore
 region: Bukit Timah
 category: attraction
@@ -55,13 +55,7 @@ place:
 tags:
   - bukit timah
   - park
-quickAnswer: >-
-  Rifle Range Nature Park sits off Rifle Range Road in Bukit Timah, tucked
-  against the western edge of Bukit Timah Nature Reserve, open daily from 7am to
-  7pm. It's genuinely quiet by Singapore park standards, calmest on weekdays
-  between 7am and 8am, so go early if you want the boardwalks to yourself.
-  Weekend mornings from 8am to 1pm draw the biggest crowds, mostly runners and
-  families heading to the reserve beyond.
+quickAnswer: Rifle Range Nature Park sits off Rifle Range Road in Bukit Timah, on the southern side of Bukit Timah Nature Reserve, open daily from 7am to 7pm. It's genuinely quiet by Singapore park standards, calmest on weekdays between 7am and 8am, so go early if you want the boardwalks to yourself. Weekend mornings from 8am to 1pm draw the biggest crowds, mostly runners and families heading to the reserve beyond.
 faq:
   - q: How do I get to Rifle Range Nature Park without a car?
     a: Take the Downtown Line to Beauty World MRT and leave by Exit A. From Level 4 of Beauty World Centre, an overhead bridge leads to the Rambai Boardwalk, the raised walkway into the park.
@@ -75,10 +69,10 @@ faq:
     a: Yes, the park's trails connect directly to the main reserve, so you can walk straight through without needing separate transport between them.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-01'
 ---
 
-Most visitors to Bukit Timah beeline for the main Nature Reserve entrance and its steep summit trail. Rifle Range Nature Park is the quieter cousin next door, a restored patch of secondary forest and old quarry land that used to be a British Army rifle range and later a series of granite quarries before it was rehabilitated into parkland.
+Most visitors to Bukit Timah beeline for the main Nature Reserve entrance and its steep summit trail. Rifle Range Nature Park is the quieter cousin next door, a restored patch of secondary forest on the former Sin Seng Quarry, off a road named after a rifle range built in 1924 mainly for Singapore's volunteer forces.
 
 That history is still visible if you know where to look. The old quarry has been turned into a wetland with a boardwalk running through it, and the park's design leans hard into water: retention ponds, a series of terraced pools, and channels that were engineered to slow runoff before it reaches the reservoir catchment downstream.
 
@@ -97,7 +91,7 @@ Keep an eye out for:
 - Long-tailed macaques, usually more interested in each other than in you
 - Dragonflies and damselflies over the wetland pools, especially mid-morning
 - Squirrels and the occasional monitor lizard along the quieter forest paths
-- A three-storey timber tower structure near the park's edge, built as a lookout over the wetland
+- The Colugo Deck, a lookout about 31 m high at the top of the old quarry, with a view over the wetland
 
 The park connects directly into the Bukit Timah Nature Reserve trail network, so if you're feeling ambitious you can walk straight through and tackle the reserve's hillier paths without backtracking to a car.
 
@@ -109,7 +103,7 @@ If you want the boardwalk without company, a weekday dawn start is the move. Arr
 
 ## Getting the most from a short visit
 
-A loop through the wetland boardwalk and back takes about 30 to 45 minutes at an easy pace, enough to see the ponds, the lookout tower, and a stretch of regenerated forest. Budget 1.5 to 2 hours if you plan to continue on into the main Bukit Timah Nature Reserve trails.
+A loop through the wetland boardwalk and back takes about 30 to 45 minutes at an easy pace, enough to see the ponds, the lookout deck, and a stretch of regenerated forest. Budget 1.5 to 2 hours if you plan to continue on into the main Bukit Timah Nature Reserve trails.
 
 Wear proper walking shoes rather than sandals. The boardwalk itself is flat and easy, but any onward trail into the reserve has exposed roots, loose granite gravel, and can turn slick after rain.
 

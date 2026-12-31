@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: nara-gango-ji-gokurakubo
-srcHash: '2d590486ecbd'
+srcHash: '24f52627a3ed'
 title: 'Gango-ji (Gokurakubo): guía de viaje de Nara (4.2★)'
 description: El templo Gango-ji (Gokurakubo) se encuentra en el barrio de Naramachi, en Nara, a unos 15 minutos a pie al sur de la estación Kintetsu Nara, y abre todos los días de 9:00am a 4:30pm. Con 4.2★ (2,312 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: En pleno barrio de Naramachi, a unos 15 minutos a pie al sur de la estación Kintetsu Nara, se alza el templo Gango-ji (Gokurakubo), abierto a diario de 9:00am a 4:30pm. Tanto entre semana como en fin de semana, la franja más tranquila va de 9am a 10am. Conviene evitar los fines de semana entre las 12pm y las 4pm, cuando se concentra la mayor afluencia de visitantes.
@@ -53,7 +53,7 @@ El último acceso es anterior al cierre de las 4:30pm, así que no lo deje como 
 Desde la estación Kintetsu Nara, camine hacia el sur, pase junto al estanque Sarusawa y adéntrese en las estrechas callejuelas de Naramachi. El trayecto dura unos 15 minutos. Desde la estación JR Nara, calcule unos 20 minutos a pie. El templo no está junto al parque de los ciervos, sino entre antiguas casas de comerciantes, de modo que se llega por calles residenciales flanqueadas de tiendas con fachadas de celosía.
 
 Cerca, y todo a pie:
-- **Naramachi Koshi-no-Ie:** una casa tradicional restaurada que se puede recorrer por dentro, a pocos minutos.
+- **Naramachi Koshi-no-Ie:** una reproducción de una casa tradicional que se puede recorrer por dentro, a pocos minutos.
 - **Estanque Sarusawa:** en el camino de vuelta. La pagoda del Kofuku-ji, que antes se reflejaba en sus aguas, está oculta bajo una estructura que la cubre por obras de restauración hasta marzo de 2034, aproximadamente.
 - **Kofuku-ji:** a unos 10 minutos al norte; la siguiente parada lógica antes del parque de Nara.
 

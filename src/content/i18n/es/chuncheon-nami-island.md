@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chuncheon-nami-island
-srcHash: 'd671e6a6e3b8'
+srcHash: '95bbbd749ee3'
 title: 'Isla Nami: Guía de viaje de Chuncheon'
 description: La isla Nami es un parque con forma de media luna en el río Han, a una hora al este de Seúl, al que se llega en ferry (o tirolina) desde la estación de Gapyeong, no desde Chuncheon.
 quickAnswer: La isla Nami (Nami Island) es un parque con forma de media luna en el río Han, a una hora al este de Seúl, al que se llega en ferry (o tirolina) desde la estación de Gapyeong (Gapyeong Station), no propiamente desde Chuncheon, aunque suele incluirse dentro de los viajes por Gangwon-do. Ve a primera hora de un día laborable para adelantarte a los autobuses turísticos y tener para ti sola las famosas avenidas bordeadas de ginkgos y metasecuoyas; calcula entre 3 y 4 horas.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo se llega a la isla Nami desde Seúl?
     a: Toma el tren de la línea Gyeongchun (el regular o el ITX-Cheongchun) hasta la estación de Gapyeong (Gapyeong Station), y luego un taxi corto o un autobús lanzadera hasta el muelle de Gapyeong (Gapyeong Wharf), donde un ferry (unos 5 minutos) o la tirolina cruzan hasta la isla.
   - q: ¿La isla Nami pertenece a Chuncheon o a Gapyeong?
-    a: Administrativamente pertenece al condado de Gapyeong-gun, en Gyeonggi-do, y no a Chuncheon, pero se encuentra entre ambos y suele visitarse como parte de una excursión de un día a Chuncheon.
+    a: La isla en sí pertenece a Chuncheon, en Gangwon, pero el embarcadero del ferry está en Gapyeong, en Gyeonggi-do, así que hay que dirigirse a Gapyeong para llegar.
   - q: ¿Cuánto tiempo hay que dedicarle a la isla Nami?
     a: Calcula entre 3 y 4 horas para un paseo tranquilo por las avenidas arboladas, las galerías y los cafés junto al lago; es fácil pasar el día entero si recorres el perímetro en bicicleta o te demoras haciendo fotos.
   - q: ¿Cuál es el mejor momento para visitarla con menos gente?
@@ -26,7 +26,7 @@ Esta es la isla que disparó miles de fotos de luna de miel tras rodarse aquí, 
 
 ## Cómo llegar
 
-Administrativamente, la isla Nami está más cerca de Gapyeong, en Gyeonggi-do, que de la propia ciudad de Chuncheon, pero casi siempre se incluye en los itinerarios por la zona de Chuncheon, ya que se encuentra prácticamente a medio camino entre ambas y a menudo se combina con una visita a Chuncheon el mismo día para comer dakgalbi (pollo salteado picante).
+La isla Nami pertenece a Chuncheon, pero se llega desde Gapyeong, en Gyeonggi-do, donde está el embarcadero del ferry. A menudo se combina con una visita a la ciudad de Chuncheon el mismo día para comer dakgalbi (pollo salteado picante).
 
 Desde Seúl, toma el ITX-Cheongchun o el tren de cercanías regular de la línea Gyeongchun hasta la estación de Gapyeong (Gapyeong Station), y luego un taxi corto o un autobús lanzadera hasta el muelle de Gapyeong (Terminal de ferris de Namiseom). La isla en sí no tiene puente para peatones: se llega o bien en un cruce en ferry de cinco minutos, o bien mediante la tirolina (Nami Island Zipwire) que sobrevuela desde el lado de Gapyeong y te deja cerca de la entrada.
 

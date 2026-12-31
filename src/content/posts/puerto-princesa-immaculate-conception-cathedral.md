@@ -37,12 +37,7 @@ place:
 tags:
   - puerto princesa
   - historic site
-quickAnswer: >-
-  Immaculate Conception Cathedral sits right on Rizal Avenue in the heart of
-  Puerto Princesa, easy to fold into a walk around the city center. It's a quick
-  15-20 minute visit unless there's Mass, and the whitewashed twin-tower facade
-  is worth the stop even if you just linger out front. Mornings on weekdays are
-  the calmest time to see it without a service underway.
+quickAnswer: Immaculate Conception Cathedral sits right on Rizal Avenue in the heart of Puerto Princesa, easy to fold into a walk around the city center. It's a quick 15-20 minute visit unless there's Mass, and the twin-tower facade is worth the stop even if you just linger out front. Mornings on weekdays are the calmest time to see it without a service underway.
 faq:
   - q: Is there an entrance fee to visit the cathedral?
     a: No, it's a free, active parish church. Donations are welcome but not required.
@@ -56,14 +51,14 @@ faq:
     a: Modest clothing covering shoulders and knees, as with any active church in the Philippines. Flip-flops are fine, tank tops aren't.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-06'
+updatedDate: '2027-01-01'
 ---
 
-You spot the twin white towers before you spot the street sign. Rizal Avenue curves past a strip of banks, sari-sari stores and jeepney stops, and then the cathedral's facade opens up like a pause button on the city's noise.
+You spot the twin towers before you spot the street sign. Rizal Avenue curves past a strip of banks, sari-sari stores and jeepney stops, and then the cathedral's facade opens up like a pause button on the city's noise.
 
 ## Why go
 
-This isn't a grand cathedral stuffed with gilded altars. It's spare, whitewashed, almost plain, and that's the point. The dual bell towers frame a simple pediment, and a Virgin Mary statue stands out front, weathered by Palawan's sun and salt air.
+This isn't a grand cathedral stuffed with gilded altars. It's spare, almost plain, and that's the point. The dual bell towers frame a simple pediment, and a Virgin Mary statue stands out front, weathered by Palawan's sun and salt air.
 
 Step inside and the drop in temperature hits you first. Thick walls and high ceilings keep the tropical heat out, and the interior's restraint (bare walls, simple pews, light pouring through modest windows) feels more like a place people actually pray than a photo backdrop.
 
@@ -75,7 +70,7 @@ Most travelers combine it with a walk down Rizal Avenue itself, since it runs pa
 
 ## What to see
 
-The facade is the main event: two symmetrical towers, a whitewashed exterior that glows almost blue-white at midday, and understated Baroque-lite lines that hint at the building's Spanish-era church roots common across Palawan.
+The facade is the main event: two symmetrical towers, a light blue exterior and Neo-Gothic lines. The first Mass on this site was said in 1872, and the present church was completed in 1961.
 
 Inside, look for:
 
@@ -99,5 +94,5 @@ If Mass is in session, slip in quietly at the back rather than walking up the ce
 
 There's no entrance fee and no ticket line, so there's nothing to "beat" crowd-wise except Mass times. Weekday mid-mornings tend to be quiet enough that you can wander freely.
 
-Since it's well known but not overrun, you can usually get a peaceful few minutes here even midweek without planning much around it. Pair the visit with a short stroll to nearby Plaza Cuartel, a five-minute walk away, to round out a downtown Puerto Princesa morning.
+Since it's well known but not overrun, you can usually get a peaceful few minutes here even midweek without planning much around it. Pair the visit with Plaza Cuartel, right beside the cathedral, to round out a downtown Puerto Princesa morning.
 

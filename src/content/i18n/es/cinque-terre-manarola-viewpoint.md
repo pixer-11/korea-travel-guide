@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cinque-terre-manarola-viewpoint
-srcHash: '1b7bd89eeed1'
+srcHash: '6ddf459a05de'
 title: 'Mirador de Manarola: guía de viaje de Cinque Terre (4.9★)'
 description: 'En la Via Belvedere de Manarola, en Cinque Terre, un sendero bordea el promontorio y ofrece la imagen clásica del pueblo, con sus casas de colores pastel escalonadas sobre el puerto. Valoración de 4.9★ (1,743 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En la Via Belvedere de Manarola, en Cinque Terre, el mirador es un sendero curvo que rodea el promontorio y desde el que se obtiene la fotografía clásica del pueblo, con sus casas de colores pastel escalonadas hasta el puerto. Se trata de un paseo público y gratuito, sin ningún tipo de acceso controlado. El paseo suele estar más tranquilo de 7am a 9am. Conviene evitar los fines de semana entre las 10am y las 7pm, cuando la barandilla suele estar abarrotada.
@@ -59,7 +59,7 @@ Si le apetece tomar algo con vistas, a lo largo del sendero del promontorio hay 
 
 La mayoría de los visitantes da media vuelta en cuanto consigue su foto. Sin embargo, si sigue cuesta arriba, el sendero le llevará a Punta Bonfiglio, un pequeño parque en la punta del cabo con bancos y una zona de juegos infantiles. Justo encima se halla el cementerio del pueblo. Desde aquí se contempla el mar abierto en dirección a Corniglia, con la costa replegándose hacia el norte.
 
-Más arriba, varios senderos ascienden entre las terrazas de vides de las que sale el Sciacchetrà, el vino dulce que ha dado fama a Manarola. Basta una breve subida para disfrutar de una perspectiva más amplia y menos concurrida sobre los tejados. Si tiene piernas para ello, cerca de aquí arrancan los caminos hacia Volastra y Corniglia. Antes de ponerse en marcha, consulte en la web del Parque Nacional de Cinque Terre si hay senderos cerrados y si se necesita un pase de senderismo.
+Más arriba, varios senderos ascienden entre las terrazas de vides de las que sale el Sciacchetrà, el vino dulce que ha dado fama a Manarola. Basta una breve subida para disfrutar de una perspectiva más amplia y menos concurrida sobre los tejados. Si tiene piernas para ello, cerca de aquí arranca el camino hacia Volastra. Eso sí, no cuente con llegar a pie a Corniglia: el sendero bajo de la costa está cerrado sin fecha de reapertura anunciada, y la ruta alta también está cerrada por mantenimiento entre Volastra y Corniglia hasta aproximadamente mediados de febrero de 2027. Antes de ponerse en marcha, consulte en la web del Parque Nacional de Cinque Terre si hay senderos cerrados y si se necesita un pase de senderismo.
 
 ## Cuánto tiempo dedicarle
 

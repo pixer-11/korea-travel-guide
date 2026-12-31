@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: nape-macao-science-center
-srcHash: 'e0122f2cd4b0'
+srcHash: '9b307a6399bb'
 title: 'Centro de Ciencia de Macao: guía de viaje por NAPE (4.3★)'
 description: A orillas de la Avenida Dr. Sun Yat-sen, en el barrio de NAPE (Macao), se alza el Centro de Ciencia de Macao, un cono plateado e inclinado obra del estudio de I.M. Pei. Con una valoración de 4.3★ (1,321 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
-quickAnswer: El Centro de Ciencia de Macao (Macao Science Center) se levanta junto al agua, en la Avenida Dr. Sun Yat-sen del barrio de NAPE. Este cono plateado e inclinado, proyectado por el estudio de I.M. Pei, alberga salas de exposición interactivas y un planetario bajo cúpula. Abre todos los días de 10am a 6pm, salvo los jueves, cuando permanece cerrado. Calcule entre dos y tres horas de visita y compre antes que nada la entrada al planetario, ya que las proyecciones siguen un horario fijo.
+quickAnswer: El Centro de Ciencia de Macao (Macao Science Center) se levanta junto al agua, en la Avenida Dr. Sun Yat-sen del barrio de NAPE. Este cono plateado e inclinado, proyectado por el estudio de I.M. Pei, alberga salas de exposición interactivas y un planetario bajo cúpula. Abre de 10am a 6pm y normalmente cierra los jueves. Calcule entre dos y tres horas de visita y compre antes que nada la entrada al planetario, ya que las proyecciones siguen un horario fijo.
 faq:
   - q: ¿Qué día cierra el Centro de Ciencia de Macao?
-    a: Cierra los jueves. De viernes a miércoles abre de 10am a 6pm.
+    a: Normalmente cierra los jueves y en la víspera del Año Nuevo Lunar. Sí abre los jueves que son festivos, y algunos otros durante los periodos festivos. El horario es de 10am a 6pm.
   - q: ¿La entrada a las salas de exposición incluye el planetario?
     a: No. Las proyecciones del planetario se organizan en sesiones con horario fijo y tienen su propia entrada. Los horarios y precios vigentes se publican en la taquilla y en la web oficial del centro.
   - q: ¿Cómo se llega al Centro de Ciencia de Macao?
@@ -24,7 +24,7 @@ Busque al borde del agua un cono plateado e inclinado. En el extremo de NAPE que
 
 El conjunto consta de tres piezas: el cono ladeado del Centro de Exposiciones, una cúpula baja que acoge el planetario y un bloque de convenciones que une ambos. Como el revestimiento metálico refleja el cielo en cada momento, el edificio no se ve igual al mediodía que a las 5pm.
 
-Aunque es muy conocido en Macao, rara vez se llena tanto como los complejos turísticos de Cotai. Resulta ideal para pasar media jornada lejos de las moquetas de los casinos y de las calles de tiendas de recuerdos, sobre todo si viaja con niños.
+Aunque es muy conocido en Macao, rara vez se llena tanto como los complejos turísticos de Cotai. Resulta ideal para pasar media jornada lejos de las moquetas de los casinos y de las calles de tiendas de recuerdos, sobre todo si viaja con niños. Los menores de 12 años deben ir acompañados de un adulto para entrar en las salas de exposición y el planetario.
 
 ## Espiral abajo: cómo se recorre el Centro de Exposiciones
 
@@ -49,7 +49,7 @@ Una sesión en la cúpula ofrece un respiro a oscuras, sentado y con aire acondi
 
 ## Jueves, sesiones y taquilla
 
-El único error que sale caro es presentarse un jueves, pues ese día el centro cierra por completo. El resto de la semana, fines de semana y lunes incluidos, abre de 10am a 6pm.
+El único error que sale caro es presentarse un jueves, pues el centro normalmente cierra los jueves, y también en la víspera del Año Nuevo Lunar. Sí abre los días festivos y algunos jueves de periodos festivos, y su sitio web indica esas fechas. Los demás días, fines de semana y lunes incluidos, abre de 10am a 6pm.
 
 Algunas costumbres hacen la visita más llevadera:
 

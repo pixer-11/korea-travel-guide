@@ -68,14 +68,14 @@ faq:
       center's Ijen Boulevard, since Badut itself is a short visit.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-19'
+updatedDate: '2027-01-01'
 ---
 
 ## What you're looking at
 
 Badut Temple is a squat stone structure built in the transitional style bridging early Central Javanese and later East Javanese temple design. Villagers stumbled on it buried under earth in 1921; restoration wrapped in 1927, making it one of the earliest documented temple excavations in East Java.
 
-The name comes from the Javanese word for "clown," tied to local legend rather than confirmed inscription. Some historians link the site to the Kanjuruhan kingdom, an 8th-century Hindu polity that predates the more famous Singhasari and Majapahit eras.
+The name is popularly linked to the Javanese word for "clown," but one suggestion is that it comes from the Sanskrit *Bha-dyut*, the star Canopus. Some historians link the site to the Kanjuruhan kingdom, an 8th-century Hindu polity that predates the more famous Singhasari and Majapahit eras.
 
 The main structure is compact, a single chamber temple facing west, with a stone Nandi bull figure once housed nearby signaling Shiva worship. Weathering shows on the andesite blocks; carving detail is modest compared to Prambanan or Singhasari temple, which fits its status as a smaller, earlier ancestor rather than a grand royal monument.
 

@@ -66,29 +66,18 @@ quickAnswer: >-
   are at their most crowded.
 faq:
   - q: When is the quietest time to visit A-Ma Temple?
-    a: >-
-      Weekdays from 7am to 10am and weekends from 7am to 9am. Avoid weekends
-      between 11am and 5pm, when it is busiest.
+    a: Weekdays from 7am to 10am and weekends from 7am to 9am. Avoid weekends between 11am and 5pm, when it is busiest.
   - q: What are A-Ma Temple's opening hours?
-    a: 'It is open daily, including weekends, from 7am to 6pm.'
+    a: It is open daily, including weekends, from 7am to 6pm.
   - q: How do I get to A-Ma Temple?
-    a: >-
-      Head for Barra, at the southern tip of the Macau Peninsula. The Barra
-      station on the Macau Light Rapid Transit is nearby, many buses end at
-      Barra, and Senado Square is about a 25 to 30 minute walk away through the
-      old quarter.
+    a: Head for Barra, at the southern tip of the Macau Peninsula. The Barra station on the Macau Light Rapid Transit is nearby, many buses end at Barra, and Senado Square is about a 25 to 30 minute walk away through the old quarter.
   - q: How long should I spend there?
-    a: >-
-      Allow 45 minutes to an hour to climb through all the pavilions. Add
-      another hour or so if you visit the Maritime Museum across the square.
+    a: Allow 45 minutes to an hour to climb through all the pavilions. Add another hour or so if you visit the Maritime Museum across the square, which is closed on Tuesdays.
   - q: Is there a dress code or etiquette to follow?
-    a: >-
-      There is no strict dress code, but modest clothing is courteous. Step over
-      the raised thresholds rather than on them, don't point at deity statues,
-      and ask before photographing people who are praying.
+    a: There is no strict dress code, but modest clothing is courteous. Step over the raised thresholds rather than on them, don't point at deity statues, and ask before photographing people who are praying.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-08'
+updatedDate: '2027-01-01'
 ---
 
 ## The goddess who gave Macau its name
@@ -141,8 +130,8 @@ Donation boxes sit near the main shrines. Giving is entirely optional and goes t
 
 ## Lingering at Barra afterwards
 
-Don't head straight back to the casinos. The **Macau Maritime Museum** stands directly across Largo da Barra and tells the seafaring story behind the temple. It covers Chinese junks, Portuguese navigation and the fishing life A-Ma was meant to protect.
+Don't head straight back to the casinos. The **Macau Maritime Museum** (closed Tuesdays) stands directly across Largo da Barra and tells the seafaring story behind the temple. It covers Chinese junks, Portuguese navigation and the fishing life A-Ma was meant to protect.
 
-Walk a few minutes uphill to the **Moorish Barracks**. This pale yellow, arcaded building from the 1870s now houses the Maritime Administration, and you can usually walk along its verandah. Continue on to the **Mandarin's House**, the large courtyard home of the thinker Zheng Guanying.
+Walk a few minutes uphill to the **Moorish Barracks**. This pale yellow, arcaded building from the 1870s now houses the Maritime Administration, and you can usually walk along its verandah. Continue on to the **Mandarin's House** (closed Wednesdays), the large courtyard home of the thinker Zheng Guanying.
 
 Barra is also a good place to eat Macanese food. The streets just back from the square have several Macanese and Portuguese restaurants, so a lunch stop fits in easily after an early temple visit.

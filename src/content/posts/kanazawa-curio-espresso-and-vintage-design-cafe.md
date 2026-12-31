@@ -64,14 +64,7 @@ place:
 tags:
   - kanazawa
   - trendy cafe
-quickAnswer: >-
-  Curio Espresso and Vintage Design Café is a small, design-forward coffee bar
-  in Kanazawa's Yasue-chō district, a short walk from Omicho Market and Kanazawa
-  Station. Go for specialty espresso, pour-over, and hearty brunch plates (think
-  shakshuka-style eggs, house-made granola, thick toast) served on mismatched
-  vintage crockery in a mid-century-styled room. Expect 20–40 minutes for coffee
-  and a snack, longer if you order brunch; arrive before 10am or after 2pm to
-  skip the busiest window.
+quickAnswer: Curio Espresso and Vintage Design Café is a small, design-forward coffee bar in Kanazawa's Yasue-chō district, a short walk from Omicho Market and Kanazawa Station. Go for house-blend espresso, sandwiches, quinoa plates and house-made granola, served on mismatched vintage crockery in a mid-century-styled room. Expect 20–40 minutes for coffee and a snack, longer if you order brunch; arrive before 10am or after 2pm to skip the busiest window.
 faq:
   - q: How do I get to Curio Espresso and Vintage Design Café from Kanazawa Station?
     a: It's about a 15–20 minute walk from the station's east exit, or a short ride on the Kanazawa Loop Bus to the Omicho Market stop followed by a few minutes on foot into Yasuechō.
@@ -84,11 +77,11 @@ faq:
   - q: What's nearby if I want to combine this with sightseeing?
     a: Omicho Market is a couple of minutes away, and Higashi Chaya District, Kanazawa Castle Park, and Kenroku-en Garden are all within a 10–25 minute walk.
 aiGenerated: true
-updatedDate: '2026-12-10'
+updatedDate: '2027-01-01'
 ---
 ## Why Curio Stands Out in Kanazawa
 
-Kanazawa is a city built around lacquerware, gold leaf, and Edo-era teahouses, so a café obsessed with mid-century furniture, single-origin espresso, and analog design feels almost defiantly modern. Curio Espresso and Vintage Design Café has built a loyal following (rated 4.6 from over 1,100 reviews) precisely because it doesn't try to be a traditional Kanazawa experience. It's a deliberate palate and pace change between temple visits and lacquerware shops.
+Kanazawa is a city built around lacquerware, gold leaf, and Edo-era teahouses, so a café obsessed with mid-century furniture, espresso, and analog design feels almost defiantly modern. Curio Espresso and Vintage Design Café has built a loyal following (rated 4.6 from over 1,100 reviews) precisely because it doesn't try to be a traditional Kanazawa experience. It's a deliberate palate and pace change between temple visits and lacquerware shops.
 
 The name is literal: the room is filled with curios (old cameras, retro signage, thrifted armchairs, and turntables) arranged the way a collector's studio might look, not a chain café.
 
@@ -100,9 +93,9 @@ Because the address sits in a quieter residential-commercial pocket rather than 
 
 ## What to Order
 
-Espresso is the anchor here. Expect proper flat whites, cortados, and pour-over options rather than the sweetened, milk-heavy coffee drinks more common in mainstream Japanese cafés. The food menu leans Western brunch: thick-cut toast with seasonal jam, granola bowls with yogurt, and egg-forward plates that rotate seasonally. Portions are generous for a café rather than a full restaurant, and prices sit in the moderate range for Kanazawa, though menus and prices shift, so check current pricing on the menu.
+Espresso is the anchor here. It is made with a house blend from the Kanazawa roaster Ally Caffe, a change from the sweetened, milk-heavy coffee drinks more common in mainstream Japanese cafés. The food menu is American-inspired: sandwiches, including vegetarian ones, a quinoa plate and house-made granola, with vegan options. Portions are generous for a café rather than a full restaurant, and prices sit in the moderate range for Kanazawa, though menus and prices shift, so check current pricing on the menu.
 
-Baked goods (scones, muffins, banana bread) are usually available for a quicker visit if you don't have time for a full brunch sitting.
+Cakes and pastries are there for a quicker visit if you don't have time for a full brunch sitting.
 
 ## The Design Angle
 

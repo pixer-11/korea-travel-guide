@@ -46,28 +46,18 @@ quickAnswer: >-
   walk down Arab Street.
 faq:
   - q: How much time should I budget for the Malay Heritage Centre?
-    a: >-
-      Plan on 60–90 minutes for the permanent galleries; add extra time if a
-      temporary exhibition or courtyard performance is on.
+    a: Plan on 60–90 minutes for the permanent galleries; add extra time if a temporary exhibition or courtyard performance is on.
   - q: What's the nearest MRT station?
-    a: >-
-      Bugis MRT station (East-West and Downtown lines), about a five-minute walk
-      via Exit C and Victoria Street.
+    a: Lavender is about a 10-minute walk. From Bugis (East-West and Downtown lines), allow about 12 minutes via Exit C and Victoria Street.
   - q: Is the Malay Heritage Centre open every day?
-    a: >-
-      It's closed on Mondays. The rest of the week, including weekends, it runs
-      10am to 6pm.
+    a: It's closed on Mondays. The rest of the week, including weekends, it runs 10am to 6pm, with last admission at 5.30pm.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekday mornings shortly after the 10am opening tend to be calmest, before
-      tour groups and school visits arrive.
+    a: Weekday mornings shortly after the 10am opening tend to be calmest, before tour groups and school visits arrive.
   - q: What else is nearby worth combining with the visit?
-    a: >-
-      Sultan Mosque, Haji Lane, and Arab Street's textile shops are all within a
-      five-minute walk, making an easy half-day loop.
+    a: Sultan Mosque, Haji Lane, and Arab Street's textile shops are all within a five-minute walk, making an easy half-day loop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-10'
+updatedDate: '2027-01-01'
 ---
 
 You spot the building before you find the entrance, a pale yellow palace with a low, tiled roof, tucked behind a screen of trees just off Sultan Gate. This is Istana Kampong Gelam, once home to Singapore's Malay royalty, and now the Malay Heritage Centre.
@@ -80,7 +70,7 @@ Expect textiles, model boats, old photographs, and audio-visual displays rather 
 
 ## Getting there
 
-The Centre sits at 85 Sultan Gate, a five-minute walk from Bugis MRT station (East-West and Downtown lines). Take Exit C, head up Victoria Street, and turn onto Sultan Gate once you see the golden dome of Sultan Mosque.
+The Centre sits at 85 Sultan Gate, about a 12-minute walk from Bugis MRT station (East-West and Downtown lines) or 10 minutes from Lavender MRT station. From Bugis, take Exit C, head up Victoria Street, and turn onto Sultan Gate once you see the golden dome of Sultan Mosque.
 
 You'll pass shophouses, textile shops, and the mosque's courtyard on the way. It's a walk worth taking slowly rather than rushing through. Bus services along Victoria Street and North Bridge Road also stop within a few minutes' walk.
 
@@ -94,7 +84,7 @@ Start with the ground-floor galleries tracing the history of the Istana and the 
 
 ## When to go
 
-The Centre is closed Mondays, so plan around that if you're building a Kampong Glam day. It's open 10am to 6pm the rest of the week, including weekends.
+The Centre is closed Mondays, so plan around that if you're building a Kampong Glam day. It's open 10am to 6pm the rest of the week, including weekends, with last admission at 5.30pm.
 
 Weekday mornings, shortly after opening, tend to be the calmest, school groups and tour clusters usually arrive later in the day. Singapore's heat and afternoon showers make an air-conditioned museum stop a natural midday break if you're touring the district on foot.
 

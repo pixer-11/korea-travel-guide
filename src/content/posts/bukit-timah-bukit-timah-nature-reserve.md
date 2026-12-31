@@ -66,7 +66,7 @@ faq:
     a: Keep food and plastic bags out of sight, don't make direct eye contact, and give long-tailed macaques space rather than trying to shoo them away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -85,7 +85,7 @@ Several buses stop on Upper Bukit Timah Road, about a ten-minute walk from the v
 
 ## What to see and do
 
-The main draw is the summit trail, a paved but steadily climbing path that takes about 45–60 minutes to climb at a leisurely pace and around 30 minutes to descend. Along the way you'll pass buttress-rooted dipterocarps and, if you're lucky, a family of long-tailed macaques crossing the canopy overhead.
+The main draw is the summit trail, a paved but steadily climbing path that takes about 45–60 minutes to climb at a leisurely pace and around 30 minutes to descend. NParks lists demolition works at the summit from July 2026 to March 2028, so check its notice before you climb. Along the way you'll pass buttress-rooted dipterocarps and, if you're lucky, a family of long-tailed macaques crossing the canopy overhead.
 
 For an easier walk, take the boardwalk beside the visitor centre into Hindhede Nature Park. Follow the trail to the lookout over the flooded quarry, a good spot for a break.
 

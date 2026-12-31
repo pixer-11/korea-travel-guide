@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: kanazawa-curio-espresso-and-vintage-design-cafe
-srcHash: 'd73a714fab82'
+srcHash: 'e0d62d69f7cb'
 title: 'Curio Espresso and Vintage Design Café: guía de viaje de Kanazawa'
 description: Curio Espresso and Vintage Design Café es un pequeño café de estética cuidada situado en el barrio de Yasue-chō, en Kanazawa, a poca distancia a pie del mercado de Omicho y de la estación de Kanazawa.
-quickAnswer: Curio Espresso and Vintage Design Café es un pequeño café de estética cuidada situado en el barrio de Yasue-chō, en Kanazawa, a poca distancia a pie del mercado de Omicho y de la estación de Kanazawa. Es buena opción para tomar espresso de especialidad, café de filtro y contundentes platos de brunch —huevos al estilo shakshuka, granola casera, tostadas gruesas— servidos en vajilla vintage de piezas distintas dentro de una sala de estilo midcentury. Calcule entre 20 y 40 minutos si solo toma café y algo ligero, más tiempo si pide brunch; llegue antes de las 10:00 o después de las 14:00 para evitar el momento de mayor afluencia.
+quickAnswer: Curio Espresso and Vintage Design Café es un pequeño café de estética cuidada situado en el barrio de Yasue-chō, en Kanazawa, a poca distancia a pie del mercado de Omicho y de la estación de Kanazawa. Es buena opción para tomar espresso de la mezcla de la casa, sándwiches, platos de quinoa y granola casera, servidos en vajilla vintage de piezas distintas dentro de una sala de estilo midcentury. Calcule entre 20 y 40 minutos si solo toma café y algo ligero, más tiempo si pide brunch; llegue antes de las 10:00 o después de las 14:00 para evitar el momento de mayor afluencia.
 faq:
   - q: ¿Cómo se llega a Curio Espresso and Vintage Design Café desde la estación de Kanazawa?
     a: Se llega en unos 15–20 minutos a pie desde la salida este de la estación, o bien en un breve trayecto en el autobús circular de Kanazawa (Kanazawa Loop Bus) hasta la parada del mercado de Omicho, seguido de unos minutos caminando hacia Yasuechō.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué Curio destaca en Kanazawa
 
-Kanazawa es una ciudad construida en torno a la laca, el pan de oro y las casas de té de la era Edo, así que un café obsesionado con el mobiliario midcentury, el espresso de origen único y el diseño analógico resulta casi desafiantemente moderno. Curio Espresso and Vintage Design Café se ha ganado un público fiel (valoración de 4.6 sobre más de 1.100 reseñas) precisamente porque no pretende ofrecer una experiencia tradicional de Kanazawa. Es un cambio deliberado de ritmo y de paladar entre visitas a templos y tiendas de laca.
+Kanazawa es una ciudad construida en torno a la laca, el pan de oro y las casas de té de la era Edo, así que un café obsesionado con el mobiliario midcentury, el espresso y el diseño analógico resulta casi desafiantemente moderno. Curio Espresso and Vintage Design Café se ha ganado un público fiel (valoración de 4.6 sobre más de 1.100 reseñas) precisamente porque no pretende ofrecer una experiencia tradicional de Kanazawa. Es un cambio deliberado de ritmo y de paladar entre visitas a templos y tiendas de laca.
 
 El nombre es literal: la sala está llena de curiosidades —cámaras antiguas, rótulos retro, sillones de segunda mano, tocadiscos— dispuestas como en el estudio de un coleccionista, no como en una cafetería de cadena.
 
@@ -34,11 +34,11 @@ Como la dirección se encuentra en una zona residencial y comercial más tranqui
 
 ## Qué pedir
 
-El espresso es el pilar de la carta. Aquí se encuentran flat whites, cortados y opciones de café de filtro bien hechos, en lugar de las bebidas dulces y cargadas de leche más habituales en los cafés japoneses convencionales. La carta de comida se inclina hacia el brunch occidental: tostadas gruesas con mermelada de temporada, boles de granola con yogur y platos de huevo que cambian según la estación.
+El espresso es el pilar de la carta. Se prepara con una mezcla de la casa del tostador Ally Caffe, de Kanazawa, todo un cambio frente a las bebidas dulces y cargadas de leche más habituales en los cafés japoneses convencionales. La carta de comida es de inspiración estadounidense: sándwiches, también vegetarianos, un plato de quinoa y granola casera, con opciones veganas.
 
 Las raciones son generosas para tratarse de un café, aunque no lleguen al tamaño de un restaurante, y los precios se mantienen en un rango moderado para Kanazawa; aun así, el menú y los precios cambian, por lo que conviene comprobarlos en el propio local.
 
-Para quienes no tengan tiempo de sentarse a un brunch completo, suele haber repostería —scones, muffins, pan de plátano— disponible para una visita más rápida.
+Para quienes no tengan tiempo de sentarse a un brunch completo, hay pasteles y bollería para una visita más rápida.
 
 ## El enfoque de diseño
 

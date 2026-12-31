@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: iquitos-casa-de-fierro
-srcHash: 'a6d5433c1577'
+srcHash: 'daf9509ed207'
 title: 'Casa de Fierro: guía de viaje de Iquitos (4.5★)'
 description: En pleno centro de Iquitos, en la esquina de la Plaza de Armas (Jirón Putumayo 182), se levanta la Casa de Fierro, una casa prefabricada de hierro que suele atribuirse a Gustave Eiffel. Con 4.5★ (1,191 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: En la esquina de la Plaza de Armas, en el centro de Iquitos, se encuentra la Casa de Fierro (Jirón Putumayo 182). Esta casa prefabricada de hierro se atribuye por lo general a Gustave Eiffel. Su fachada metálica atornillada puede contemplarse desde la plaza a cualquier hora. En su interior funciona hoy un restaurante, que abre de lunes a sábado de 11am a 10pm y cierra los domingos. Para ver el exterior bastan unos 20 minutos, aunque la visita se alarga si decide comer en la planta alta.
@@ -9,9 +9,9 @@ faq:
   - q: ¿Dónde se encuentra exactamente la Casa de Fierro en Iquitos?
     a: Se halla en el Jirón Putumayo 182, en la esquina de la Plaza de Armas, en el centro de Iquitos. Queda a una cuadra del Malecón Tarapacá, junto al río, y la catedral, la Iglesia Matriz, se alza al otro lado de la plaza.
   - q: ¿Se puede entrar en la Casa de Fierro?
-    a: Como el edificio alberga hoy un restaurante, entrar suele implicar comer o tomar algo. Abre de lunes a sábado, de 11am a 10pm, y cierra los domingos. La fachada de hierro, en cambio, puede verse desde la plaza en cualquier momento.
+    a: El restaurante está en la planta superior, así que subir suele implicar comer o tomar algo. Abre de lunes a sábado, de 11am a 10pm, y cierra los domingos. La fachada de hierro, en cambio, puede verse desde la plaza en cualquier momento.
   - q: ¿De verdad la diseñó Gustave Eiffel?
-    a: La autoría se atribuye con frecuencia a Eiffel, y así lo cuenta la tradición local. Sin embargo, los historiadores la han puesto en duda y no existe ningún documento fiable que lo vincule personalmente con esta casa. Lo más prudente es describirla como un edificio prefabricado de hierro de la época del caucho cuya autoría se atribuye a Eiffel.
+    a: La autoría se atribuye con frecuencia a Eiffel, y así lo cuenta la tradición local. Sin embargo, los historiadores la han puesto en duda y no existe ningún documento fiable que lo vincule personalmente con esta casa. Investigaciones publicadas desde 2011 sitúan el origen de esta casa de la época del caucho en los talleres belgas de Les Forges d'Aiseau.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Para recorrer el exterior y observar sus paneles de hierro atornillados bastan unos 20 minutos. Si come dentro, reserve una hora o más. Añada otra hora o dos si quiere pasear por el malecón y ver las casonas de azulejos de la época del caucho que hay en los alrededores.
   - q: ¿Cómo se llega?
@@ -30,7 +30,7 @@ Según la versión más difundida, se adquirió en la Exposición Universal de P
 
 ## La cuestión de Eiffel
 
-La fama del edificio descansa en un solo nombre: Gustave Eiffel, el ingeniero de la célebre torre parisina. Carteles, guías y relatos locales atribuyen el diseño a su taller, y esa atribución forma parte de su encanto. Conviene saber, no obstante, que los historiadores llevan mucho tiempo discutiéndola. Ningún documento sólido relaciona a Eiffel personalmente con esta casa, y en torno a otros edificios prefabricados de hierro de la misma época circulan historias parecidas.
+La fama del edificio descansa en un solo nombre: Gustave Eiffel, el ingeniero de la célebre torre parisina. Carteles, guías y relatos locales atribuyen el diseño a su taller, y esa atribución forma parte de su encanto. Conviene saber, no obstante, que los historiadores llevan mucho tiempo discutiéndola. Investigaciones publicadas desde 2011 sitúan el origen de la casa en los talleres belgas de Les Forges d'Aiseau, no en Eiffel.
 
 Lo sensato, por tanto, es tomar el vínculo con Eiffel como la leyenda que acompaña al edificio y no como un hecho comprobado. De todos modos, el verdadero interés está en otra parte: un producto industrial europeo, concebido para montarse con rapidez, levantado a orillas de un río en plena selva. Eso es lo que merece la pena ver de cerca.
 
@@ -47,7 +47,7 @@ Este último detalle no es menor. En Iquitos hace calor y humedad todo el año, 
 
 ## Comer en la Casa de Fierro
 
-Hoy el edificio alberga un restaurante, así que para conocer el interior lo habitual es sentarse a comer o a tomar algo. Abre de lunes a sábado de 11am a 10pm. Como cierra los domingos, quien la visite en fin de semana debería ir el sábado.
+Hoy un restaurante ocupa la planta superior, así que para ver el interior lo habitual es sentarse a comer o a tomar algo. Abre de lunes a sábado de 11am a 10pm. Como cierra los domingos, quien la visite en fin de semana debería ir el sábado.
 
 El almuerzo encaja de forma natural tras una mañana recorriendo la plaza y la ribera. También es buena opción cenar temprano, cuando ya ha pasado lo peor del calor. La carta puede cambiar. Consulte la carta expuesta en la puerta antes de sentarse y no espere encontrar un museo. Tenga presente que lo que le trae es el edificio y la vista de la plaza, y valore la comida por sus propios méritos.
 
@@ -55,7 +55,7 @@ El almuerzo encaja de forma natural tras una mañana recorriendo la plaza y la r
 
 El edificio está abierto a la calle, de modo que lo normal es acercarse y pedir mesa. Algunos consejos útiles:
 
-- **Diga lo que quiere:** con «una mesa para dos» le acomodarán. Si prefiere el lado del balcón, señale y pregunte «¿arriba?».
+- **Diga lo que quiere:** con «una mesa para dos» le acomodarán. Si prefiere el lado del balcón, pida «una mesa en el balcón».
 - **Lleve soles en efectivo:** el pago en efectivo es habitual en todo el centro de Iquitos. En lugar de dar por hecho que aceptan tarjeta, pregúntelo antes de pedir.
 - **Propina:** en los restaurantes con servicio de mesa de Perú, muchos comensales dejan alrededor de un diez por ciento cuando el servicio no viene incluido en la cuenta. Revise antes el recibo.
 - **Fotografías:** puede fotografiar la fachada desde la plaza a cualquier hora. Dentro se encuentra en un comedor en funcionamiento, así que sea considerado con las demás mesas.

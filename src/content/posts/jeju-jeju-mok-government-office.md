@@ -86,7 +86,7 @@ faq:
       both a short taxi ride away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-04'
+updatedDate: '2027-01-01'
 ---
 
 For about five centuries, Jeju was governed from this walled compound. The island's *moksa*, the governor sent from the mainland, held court here, received orders and passed judgement. What you walk through today is a reconstruction. It was built after archaeologists dug the site back out of the modern city and matched it against the original plans.
@@ -121,14 +121,14 @@ The pavilion is free to look at from the square. Many visitors treat it as the p
 
 ## Inside the walls
 
-You enter through the outer gate and then the two-storey gate tower, Jinhaeru. The compound opens into a series of courtyards, and each one sits a little further from the street noise than the last.
+You enter through Jinhaeru, the two-storey outer gate. The compound opens into a series of courtyards, and each one sits a little further from the street noise than the last.
 
 The halls are single-storey timber buildings on raised stone platforms, with curved tiled roofs. Some have their doors open so you can see the wooden floors and paper-screen windows. Others hold small exhibits and mannequin tableaux of the governor's work. There is also a model of how the whole compound once looked.
 
 Buildings worth finding:
 
 - **Hongwhagak:** the governor's main office, the hall at the political centre of the compound.
-- **Yeonhuigak:** a pavilion used for receptions and banquets.
+- **Yeonhuigak:** the hall where the governor conducted the business of government. Banquets were held at Uyeondang.
 - **Mangyeongru:** a two-storey pavilion toward the rear. From its raised level you look over the rooftops of the old town.
 
 Paths are flat and gravelled or paved. An unhurried loop takes about an hour. Allow longer if you read every panel.

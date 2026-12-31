@@ -43,7 +43,7 @@ tags:
 quickAnswer: The Basilica Cathedral of Arequipa fills the entire north side of the Plaza de Armas in Arequipa's historic centre. The church opens 7:00–10:00 AM and 5:00–6:00 PM. Plan your visit inside those windows, and confirm the separate museum and rooftop tour times at the entrance before you go.
 faq:
   - q: When is the Basilica Cathedral of Arequipa open?
-    a: The church opens 7:00–10:00 AM and 5:00–6:00 PM daily. These times are built around Mass and can change on feast days, so check the notice at the door. The museum runs on its own schedule.
+    a: The church opens 7:00–10:00 AM and 5:00–6:00 PM daily. These times are built around Mass and can change on feast days, so check the notice at the door. The museum runs on its own schedule, and its website has listed Sunday as a closed day, so check at its entrance.
   - q: Where exactly is it?
     a: It takes up the whole north side of the Plaza de Armas in central Arequipa. You can walk to it from anywhere in the historic centre, and Santa Catalina Monastery is a few blocks north.
   - q: How long should I spend there?
@@ -54,7 +54,7 @@ faq:
     a: It's a working cathedral, so cover your shoulders and knees, and men should take off their hats. Don't use flash, and don't take photos during Mass.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-01'
 ---
 
 ## A façade the length of the plaza

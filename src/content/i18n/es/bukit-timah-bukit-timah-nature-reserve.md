@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bukit-timah-bukit-timah-nature-reserve
-srcHash: 'a9b7a3ce9cda'
+srcHash: '95e16c114155'
 title: 'Reserva Natural de Bukit Timah: Guía de viaje (4.6★)'
 description: 'La Reserva Natural de Bukit Timah es la colina más alta de Singapur (163 m) y un fragmento de selva primaria a unos 20 minutos de la ciudad. 4.6★ (8.467 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: La Reserva Natural de Bukit Timah es la colina más alta de Singapur (163 m) y un fragmento de selva primaria a unos 20 minutos de la ciudad. Ve un día entre semana por la tarde, de 2pm a 7pm, para evitar las multitudes; las mañanas de fin de semana, de 7am a 1pm, se llenan mucho. Calcula entre 1,5 y 3 horas según elijas el sendero a la cumbre o el paseo más suave hasta el mirador de Hindhede Quarry.
@@ -34,7 +34,7 @@ Varias líneas de autobús paran en Upper Bukit Timah Road, a unos diez minutos 
 
 ## Qué ver y hacer
 
-El principal atractivo es el sendero a la cumbre, un camino pavimentado pero de subida constante que se recorre a paso tranquilo en 45–60 minutos de subida y unos 30 de bajada. En el camino pasarás junto a dipterocarpos con raíces tabulares y, con suerte, verás a una familia de macacos de cola larga cruzando el dosel arriba.
+El principal atractivo es el sendero a la cumbre, un camino pavimentado pero de subida constante que se recorre a paso tranquilo en 45–60 minutos de subida y unos 30 de bajada. NParks anuncia obras de demolición en la cima desde julio de 2026 hasta marzo de 2028, así que consulta su aviso antes de subir. En el camino pasarás junto a dipterocarpos con raíces tabulares y, con suerte, verás a una familia de macacos de cola larga cruzando el dosel arriba.
 
 Para un paseo más tranquilo, entra en Hindhede Nature Park por la pasarela junto al centro de visitantes. Sigue el sendero hasta el mirador de Hindhede Quarry, con vistas a la antigua cantera inundada.
 

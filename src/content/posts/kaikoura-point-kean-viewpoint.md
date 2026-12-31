@@ -71,7 +71,7 @@ place:
 tags:
   - "kaikoura"
   - "viewpoint"
-quickAnswer: Point Kean Viewpoint sits at the very end of Fyffe Quay on the Kaikōura Peninsula, about 4km from Kaikōura town. It's the car park, rock shelf and seal colony where the Peninsula Walkway begins. Weekdays are usually quietest from 7am to 8am. At weekends, arrive before 9am to miss the busiest stretch, 9am–6pm.
+quickAnswer: Point Kean Viewpoint sits at the very end of Fyffe Quay on the Kaikōura Peninsula, about 4km from Kaikōura town. It's the car park, rock shelf and seal colony where the Peninsula Walkway begins, with a lookout platform five minutes up the hill. Weekdays are usually quietest from 7am to 8am. At weekends, arrive before 9am to miss the busiest stretch, 9am–6pm.
 faq:
   - q: When is the quietest time to visit Point Kean Viewpoint?
     a: You'll usually find the fewest people here on weekdays from 7am to 8am. If you're coming at the weekend, aim to get here before 9am. Avoid weekends 9am–6pm, when it's typically busiest.
@@ -82,10 +82,10 @@ faq:
   - q: How long should I spend at Point Kean?
     a: Allow 30–45 minutes for the reef and seal colony. Allow a half-day if you add the Kaikōura Peninsula Walkway along the clifftops toward South Bay.
   - q: Can I walk the shoreline from Point Kean to South Bay?
-    a: Only at low tide, so check tide times first. The clifftop track is the all-tide option and starts near the Point Kean car park.
+    a: It isn't recommended. The shoreline is not a maintained track, and tides or seals can block the way. Use the clifftop track, which starts near the Point Kean car park.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2027-01-01'
 ---
 
 The road just stops. Fyffe Quay runs out along the Kaikōura Peninsula, past the old wharf and the last houses, and ends in a gravel car park. Beyond it are grey limestone reef, kelp and seals lying on the rocks. Behind you, the Seaward Kaikōura Range rises almost straight out of the bay, often with snow on it in winter.
@@ -106,7 +106,7 @@ Seals here are wild animals, and the rules are simple:
 
 - **Keep at least 20 metres away.** The Department of Conservation recommends this distance, and a seal that lifts its head is telling you that you're too close.
 - **Never stand between a seal and the sea.** The water is its escape route, and blocking it is when they charge.
-- **Keep dogs on a lead, or leave them in the car.**
+- **Don't bring a dog.** Dogs are not allowed at the seal colony, in its car park or on the walkway.
 - **Don't feed, touch or pose next to them.** A phone zoom is enough for a good photo.
 - **Watch the grass near the car park and the path edges.** Seals sleep there too, not only on the rocks.
 
@@ -124,7 +124,7 @@ Early morning works especially well. The peninsula looks out over open ocean, an
 
 The Kaikōura Peninsula Walkway starts here. Steps and a path climb from near the car park onto the clifftops. From the top you look down on the reef platforms and across to the mountains, with information panels about the area's Māori and whaling history along the way.
 
-The clifftop track follows the peninsula round toward South Bay. You can turn back at any lookout, or walk the full route in a few hours. A shoreline alternative runs along the rocks below, but only at low tide, so check the tide times before you go.
+The clifftop track follows the peninsula round toward South Bay. You can turn back at any lookout, or walk the full route in a few hours. The Department of Conservation advises against returning along the rocks below: it isn't a maintained track, and tides or seals can block the way.
 
 Bring a windproof layer even on sunny days. The clifftop is exposed and there's no shelter along it.
 

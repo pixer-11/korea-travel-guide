@@ -78,7 +78,7 @@ faq:
     a: From the Johor Bahru CIQ checkpoint, it's about a 15–20 minute walk, or a quick e-hailing ride if you'd rather skip the heat.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-09'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
@@ -94,7 +94,7 @@ Red and gold dominate everywhere you look. Dragons twist along the roof ridge, c
 
 The five deities enshrined here each have their own devotees, so you'll often see worshippers moving between altars rather than clustering at one. Elderly residents shake bamboo fortune sticks (chim) in wooden cylinders, a practice you can watch respectfully from a few steps back.
 
-Look up before you leave. The blackened rafters and faded murals near the roofline are original, untouched by the brighter restoration work lower down.
+Not everything here is as old as the temple itself. Major renovations in 1995 left little of the original masonry, but the temple still houses some genuine antiques.
 
 ## Getting there
 
@@ -119,4 +119,4 @@ This is a functioning place of worship, not a museum, and the etiquette matters.
 - If you see someone shaking fortune sticks or bowing with incense, wait until they've finished before walking past that altar.
 - Remove hats before entering, and don't touch the altar items or offerings.
 
-The most common visitor mistake is treating it like a five-minute photo stop. Slow down, walk the full perimeter, and look at the carved panels near the roofline. That's where the oldest, most detailed work survives. Pair the visit with a wander through the nearby Jalan Trus and Jalan Ibrahim shophouse streets, both a short walk away, to round out a morning in the old town.
+The most common visitor mistake is treating it like a five-minute photo stop. Slow down, walk the full perimeter, and look at the carved panels near the roofline. Pair the visit with a wander through the nearby Jalan Trus and Jalan Ibrahim shophouse streets, both a short walk away, to round out a morning in the old town.

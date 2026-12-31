@@ -14,26 +14,16 @@ heroImage:
 place:
   id: ChIJ-Z4s2Q8T5TQR7ydGC6mwG8I
   name: Zhyvago Coffee Works Okinawa
-  address: >-
-    Japan, 〒904-0115 Okinawa, Nakagami District, Chatan, Mihama, ９−４６
-    ディストーションシーサイドビル 1階
+  address: Japan, 〒904-0115 Okinawa, Nakagami District, Chatan, Mihama, ９−４６ ディストーションシーサイドビル 1階
   rating: 4.6
   userRatingsTotal: 1132
   priceLevel: 1
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=13986967307814316015&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=13986967307814316015&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 26.3158249
   lng: 127.75373710000001
   phone: +81 98-989-5023
-  openingHours:
-    - 'Monday: 7:00 AM – 8:00 PM'
-    - 'Tuesday: 7:00 AM – 8:00 PM'
-    - 'Wednesday: 7:00 AM – 8:00 PM'
-    - 'Thursday: 7:00 AM – 8:00 PM'
-    - 'Friday: 7:00 AM – 9:00 PM'
-    - 'Saturday: 7:00 AM – 9:00 PM'
-    - 'Sunday: 7:00 AM – 8:00 PM'
+  hoursOmitted: Published hours differ, see the guide
 tags:
   - okinawa
   - trendy cafe
@@ -42,7 +32,7 @@ faq:
   - q: How do I get to Zhyvago Coffee Works Okinawa without a car?
     a: There's no train service to this part of Okinawa, so a taxi or bus connection from Naha is needed if you don't rent a car. A taxi from Naha or the airport takes roughly 30-40 minutes; renting a car is the most flexible option for exploring Chatan.
   - q: What's the best time to visit for the ocean view?
-    a: Late afternoon to early evening, timed for sunset over the East China Sea from the terrace. Mornings are calmer if you just want a quiet coffee without crowds.
+    a: 'Late afternoon, timed for sunset over the East China Sea from the terrace. In summer, check the closing time first: a listing supervised by the shop gives 8am to 6pm, with irregular closing days. Mornings are calmer if you just want a quiet coffee without crowds.'
   - q: How long should I plan to stay?
     a: Most visitors spend 30-60 minutes for coffee and a pastry, longer if claiming terrace seating around sunset when it gets busy.
   - q: Is it expensive?
@@ -73,7 +63,7 @@ This isn't a sit-down-for-hours brunch spot as much as a well-executed coffee ba
 
 ## When to go
 
-The terrace is the whole point, so timing matters. Late afternoon into early evening is the sweet spot: the sun drops over the water to the west, and the outdoor seats facing the beach turn into some of the best sunset-watching real estate in Chatan. Mornings are quieter and better if you want actual working space or a calmer coffee without a wait, this being a popular, high-review spot, midday and sunset hours on weekends can mean a queue, especially in peak travel season (spring and summer).
+The terrace is the whole point, so timing matters. Published hours differ, and a listing supervised by the shop gives 8am to 6pm with irregular closing days, so check the closing time before you plan around a summer sunset. Late afternoon into early evening is the sweet spot when the café is open: the sun drops over the water to the west, and the outdoor seats facing the beach turn into some of the best sunset-watching real estate in Chatan. Mornings are quieter and better if you want actual working space or a calmer coffee without a wait, this being a popular, high-review spot, midday and sunset hours on weekends can mean a queue, especially in peak travel season (spring and summer).
 
 Rainy or windy days (Okinawa sees a typhoon season roughly June through October) will push the experience indoors, where the concrete-and-steel interior still holds its own aesthetically.
 

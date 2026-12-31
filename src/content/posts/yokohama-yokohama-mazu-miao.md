@@ -62,7 +62,7 @@ tags:
 quickAnswer: Yokohama Mazu Miao is a small but ornately decorated Chinese temple tucked into a side street in Yokohama Chinatown, dedicated to Mazu, the Taoist sea goddess who protects sailors and travelers. It's free to step into the courtyard and peer inside, takes about 20-30 minutes to appreciate properly, and is calmest in the morning. Weekends get busy from noon to 5pm, so aim for earlier in the day. It pairs naturally with a wander through Chinatown's food stalls and Yamashita Park nearby.
 faq:
   - q: Is there an entrance fee?
-    a: No admission fee is charged to enter the courtyard and view the main hall; if you wish to light incense or make an offering, a small donation is customary.
+    a: No admission fee is charged to enter the courtyard and view the main hall; to worship, you buy incense and joss paper at the reception desk.
   - q: How long should I plan to spend here?
     a: Most visitors spend 20-30 minutes; if you want to study the carvings and roof details closely, an hour is more comfortable.
   - q: When is the quietest time to visit?
@@ -72,7 +72,7 @@ faq:
   - q: Is it worth visiting during Lunar New Year?
     a: Yes, if you don't mind crowds — Yokohama Chinatown's Lunar New Year celebrations (typically late January or February) bring lion dances and drumming right around the temple, though it's the busiest possible time to see it.
 aiGenerated: true
-updatedDate: '2026-11-20'
+updatedDate: '2027-01-01'
 ---
 You smell the incense before you see the gate. Somewhere between the steamed-bun stalls and the souvenir shops selling plastic pandas, the street narrows and the colors shift, reds get deeper, golds get brighter, and suddenly you're standing under a towering ceremonial archway carved with dragons, phoenixes, and gilded lions that look like they've been lifted straight out of a Fujian temple courtyard and dropped into the middle of Yokohama.
 
@@ -84,7 +84,7 @@ Roof tiles curl upward in tiers. Stone lions guard the entrance. Look up at the 
 
 Mazu is the Taoist goddess of the sea, venerated for centuries by sailors and coastal communities across southern China and Taiwan as a protector against storms and shipwreck. It makes sense that a maritime port city like Yokohama, whose Chinatown grew from Qing-dynasty traders who settled here after the port opened in the 1850s, would eventually build her a proper home.
 
-The current temple, rebuilt in the 2000s with support from Yokohama's Chinese community, replaced an older shrine and was constructed with materials and craftsmen brought over specifically to get the details right. Inside, the main altar holds a statue of Mazu flanked by attendant deities, with offerings, incense coils, and paper lanterns strung overhead.
+The current temple, newly built on the site of the former Qing consulate and opened in 2006 with support from Yokohama's Chinese community, was constructed with materials and craftsmen brought over specifically to get the details right. Inside, the main altar holds a statue of Mazu flanked by attendant deities, with offerings, incense coils, and paper lanterns strung overhead.
 
 ## What you'll actually see
 
@@ -100,7 +100,7 @@ The single busiest stretch of the year is Lunar New Year, usually late January o
 
 ## How to visit like a local
 
-Treat it as a working place of worship, not a photo backdrop. Keep your voice down near the altar, and if you see people bowing or lighting incense, give them space and wait rather than stepping in front. You're welcome to look around the courtyard and hall doorway; if you want to make an offering or light incense, small donation boxes are typically on hand, and cash is the only currency that makes sense here.
+Treat it as a working place of worship, not a photo backdrop. Keep your voice down near the altar, and if you see people bowing or lighting incense, give them space and wait rather than stepping in front. You're welcome to look around the courtyard and hall doorway; if you want to make an offering, buy incense and joss paper at the reception desk and the staff will help you. Bring cash.
 
 There's no reservation system and no queue to speak of outside Lunar New Year, you simply walk in. The mistake most visitors make is treating it as a two-minute photo stop on the way to lunch; slow down instead and look at the roof ridge and the gate carvings, which are the real reason this small temple has such a devoted following among Chinatown regulars.
 
@@ -108,4 +108,4 @@ Pair the visit with a walk to nearby Yamashita Park and the harborfront, both a 
 
 ## Getting there
 
-The temple sits within Yokohama's Chinatown, walkable from Ishikawachō Station on the JR Negishi Line (about 5-8 minutes on foot) or from Motomachi-Chūkagai Station on the Minatomirai Line, which drops you closer to the neighborhood's main gates. Either way, once you're inside Chinatown's grid of lanes, the temple's gate and rooftop are visible above the shopfronts well before you reach the entrance.
+The temple sits within Yokohama's Chinatown, walkable from Ishikawachō Station on the JR Negishi Line (about 10 minutes on foot from its Chinatown exit) or from Motomachi-Chūkagai Station on the Minatomirai Line, which drops you closer to the neighborhood's main gates. Either way, once you're inside Chinatown's grid of lanes, the temple's gate and rooftop are visible above the shopfronts well before you reach the entrance.

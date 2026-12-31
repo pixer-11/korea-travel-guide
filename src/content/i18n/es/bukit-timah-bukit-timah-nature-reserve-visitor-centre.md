@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bukit-timah-bukit-timah-nature-reserve-visitor-centre
-srcHash: 'b991c38aaa5d'
+srcHash: '6adcda45d2d4'
 title: 'Centro de Visitantes de la Reserva Natural de Bukit Timah: Guía de viaje'
 description: 'En Hindhede Drive, el Centro de Visitantes de la Reserva Natural de Bukit Timah abre la puerta al mayor bosque primario de Singapur y al sendero que sube hasta la cima de Bukit Timah Hill. 4,5★ (1.052 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En Hindhede Drive, el Centro de Visitantes de la Reserva Natural de Bukit Timah abre la puerta al mayor bosque primario de Singapur y al sendero que sube hasta la cima de Bukit Timah Hill. Abre todos los días de 7am a 7pm; si quieres tener los senderos casi para ti solo, ve un día entre semana de 9am a 11am. Calcula una hora si solo vas a visitar el centro, o media jornada si piensas subir hasta la cima.
@@ -39,7 +39,7 @@ Ven preparado con:
 
 El Centro de Visitantes en sí es pequeño, pero merece unos diez minutos: dioramas y paneles explican el papel de la reserva como cuenca de captación de agua y su sorprendente biodiversidad, que incluye macacos de cola larga, colugos (lémures voladores) y una densa variedad de plantas concentrada en apenas unos pocos kilómetros cuadrados.
 
-Desde aquí se abren varios senderos. La ruta principal asciende de forma constante hasta la cima de Bukit Timah Hill, el punto natural más alto de Singapur con 163 metros. Es un camino pavimentado, pero la pendiente es real: prepárate para sudar.
+Desde aquí se abren varios senderos. La ruta principal asciende de forma constante hasta la cima de Bukit Timah Hill, el punto natural más alto de Singapur con 163 metros. NParks anuncia obras de demolición en la cima desde julio de 2026 hasta marzo de 2028, así que consulta su aviso antes de subir. Es un camino pavimentado, pero la pendiente es real: prepárate para sudar.
 
 Los senderos secundarios, más tranquilos, como el que rodea la cantera de Hindhede (Hindhede Quarry), llevan hasta una antigua cantera inundada y rodeada de acantilados, sin nada de las multitudes que se ven en la cima.
 

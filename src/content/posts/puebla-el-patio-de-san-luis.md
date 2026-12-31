@@ -57,7 +57,7 @@ faq:
     a: Templo de Santo Domingo and the Capilla del Rosario, the Zócalo and cathedral, the Biblioteca Palafoxiana, and El Parián market with the Barrio del Artista. All of them are a short walk away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-26'
+updatedDate: '2027-01-01'
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/3426465_GlhXvs9On6RFH6gZXlPoSV3_pfKKcHMtUaPrHmSHI0Q.jpg
   credit: 'Photo: Foursquare user content (Patio de San Luis)'
@@ -78,7 +78,7 @@ It's a well-known address with plenty of reviews, not a secret. Reviewers rate i
 
 ## Reading a menu in Puebla
 
-The venue is listed simply as a Mexican restaurant, so check the printed menu for what's on today. Puebla is one of Mexico's great food cities, though, and its local dishes turn up on menus all over the old town. These are the names worth knowing:
+The restaurant serves traditional Puebla cooking, including mole poblano, chalupas and seasonal chiles en nogada. Check the printed menu for the rest. Puebla is one of Mexico's great food cities, and its local dishes turn up on menus all over the old town. These are the names worth knowing:
 
 - **Mole poblano**: the dark sauce of chiles, spices and chocolate that Puebla claims as its own, usually served over chicken or turkey.
 - **Chiles en nogada**: a stuffed poblano chile in a walnut cream sauce with pomegranate seeds. It's a seasonal dish, mostly August and September.

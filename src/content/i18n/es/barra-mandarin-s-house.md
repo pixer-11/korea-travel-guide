@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: barra-mandarin-s-house
-srcHash: 'd08248d02cd3'
+srcHash: 'b36a4f6398e4'
 title: 'Casa del Mandarín: guía de viaje por Barra (4.4★)'
 description: La Casa del Mandarín se encuentra en la Travessa de António da Silva, en el barrio de Barra (Macao), a pocos pasos de la plaza de Lilau. Con 4.4★ y 1,105 reseñas, aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: En la Travessa de António da Silva, dentro del barrio de Barra (Macao) y a pocos pasos de la plaza de Lilau, se alza la Casa del Mandarín (Mandarin's House). Este amplio conjunto residencial familiar de estilo cantonés, hoy restaurado, forma parte del Centro Histórico de Macao, declarado Patrimonio de la Humanidad por la UNESCO, y ofrece visitas guiadas. Abre todos los días de 10am a 6pm, salvo los miércoles, en que permanece cerrado. Conviene reservar entre una y dos horas para recorrerlo.
+quickAnswer: En la Travessa de António da Silva, dentro del barrio de Barra (Macao) y a pocos pasos de la plaza de Lilau, se alza la Casa del Mandarín (Mandarin's House). Este amplio conjunto residencial familiar de estilo cantonés, hoy restaurado, forma parte del Centro Histórico de Macao, declarado Patrimonio de la Humanidad por la UNESCO, y ofrece visitas guiadas en cantonés. Abre todos los días de 10am a 6pm (sin acceso después de las 5:30pm), salvo los miércoles, en que permanece cerrado. Conviene reservar entre una y dos horas para recorrerlo.
 faq:
   - q: ¿Qué día cierra la Casa del Mandarín?
-    a: Permanece cerrada los miércoles. El resto de la semana abre de 10am a 6pm.
+    a: Permanece cerrada los miércoles. El resto de la semana abre de 10am a 6pm, sin acceso después de las 5:30pm.
   - q: ¿Cómo se llega a la Casa del Mandarín, en Barra?
     a: Tome el metro ligero (LRT) hasta la estación de Barra o un autobús hasta la zona del templo de A-Ma. Desde allí, suba a pie unos diez minutos hasta la plaza de Lilau. La casa está en la Travessa de António da Silva, junto a la plaza. Desde la plaza del Senado hay un paseo de 20 a 25 minutos pasando por la iglesia de San Lorenzo.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Entre una y dos horas. El recinto es amplio y cuenta con varios patios y salones. Una visita guiada alarga el recorrido, pero ayuda mucho más a entender la distribución.
   - q: ¿Hay visitas guiadas?
-    a: Sí, se organizan visitas guiadas. Pregunte en la entrada o consulte la web del Instituto Cultural de Macao para conocer los horarios y los idiomas disponibles.
+    a: Sí, hay visitas guiadas en cantonés en días programados, y la web oficial de la Casa del Mandarín anuncia pases los sábados por la tarde. Consulte allí los horarios o pregunte en la entrada.
   - q: ¿Qué más se puede ver en los alrededores?
     a: La plaza de Lilau está justo a la salida. El Cuartel de los Moros, el templo de A-Ma, la iglesia de San Lorenzo y el seminario de San José quedan a poca distancia a pie, lo que permite hacer un cómodo circuito de media jornada caminando.
 ---
@@ -51,7 +51,7 @@ La planta obedece a la norma china de encadenar patios y salones. Los acabados, 
 
 El horario es sencillo, aunque hay un detalle que suele pillar desprevenido a más de uno. La casa abre de 10am a 6pm los lunes, los martes y de jueves a domingo. **Los miércoles permanece cerrada.** Si piensa dedicar un día a Barra, elija cualquier otro.
 
-Como las puertas se cierran a las 6pm, no podrá aprovechar la luz del final de la tarde en el templo de A-Ma y visitar la casa después. Lo mejor es empezar por la casa y dejar para más tarde el templo y el paseo marítimo. Si llega poco después de la apertura, además, tendrá tiempo de sobra para una visita guiada sin prisas.
+Como las puertas se cierran a las 6pm, no podrá aprovechar la luz del final de la tarde en el templo de A-Ma y visitar la casa después. Lo mejor es empezar por la casa y dejar para más tarde el templo y el paseo marítimo. Si llega poco después de la apertura, además, tendrá tiempo de sobra para verla sin prisas.
 
 Las condiciones de entrada y el horario de las visitas pueden variar. Consulte la web del Instituto Cultural de Macao (Macao Cultural Affairs Bureau) o pregunte en la entrada el mismo día.
 
@@ -67,7 +67,7 @@ Los taxistas conocen la casa como Casa do Mandarim o por la plaza de Lilau. Ense
 
 No se trata de un museo con vitrinas, sino de un monumento histórico, y eso marca las normas de comportamiento.
 
-- **Únase a una visita guiada si hay alguna programada.** Sin alguien que explique qué ala correspondía a cada generación, la casa resulta difícil de interpretar. Pregunte en la entrada a qué hora sale la próxima visita y en qué idiomas se ofrece.
+- **Únase a una visita guiada si hay alguna programada.** Sin alguien que explique qué ala correspondía a cada generación, la casa resulta difícil de interpretar. Las visitas se hacen en cantonés, así que pregunte en la entrada por la próxima.
 - **No se salga de los recorridos señalizados.** Los suelos y umbrales de madera antigua son frágiles, y los escalones elevados de las puertas están para pasar por encima, no para pisarlos.
 - **Haga las fotos sin flash.** De todos modos, las láminas de concha de ostra lucen más con luz natural.
 - **Avance despacio por las estancias interiores.** Los salones están dispuestos como habitaciones y no como galerías, de modo que quedarse junto a la puerta permite que los demás también puedan asomarse.

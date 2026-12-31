@@ -61,7 +61,7 @@ place:
 tags:
   - nara
   - trendy cafe
-quickAnswer: CHAMI is a specialty coffee roaster in Nara's old town, a short walk from Kintetsu Nara Station and Nara Park, known for single-origin pour-overs and a minimalist, design-forward space. Go on a weekday morning to avoid queues, budget 30-45 minutes, and pair it with a stroll through the nearby Naramachi merchant district. Cash and card are typically both accepted, but confirm hours before visiting since roasters occasionally close for roasting days.
+quickAnswer: CHAMI is a specialty coffee roaster in Nara's old town, a short walk from Kintetsu Nara Station and Nara Park, known for single-origin pour-overs and a minimalist, design-forward space. Go on a weekday morning to avoid queues, budget 30-45 minutes, and pair it with a stroll through the nearby Naramachi merchant district. Cash and card are typically both accepted, and the café opens every day.
 faq:
   - q: How do I get to CHAMI from central Nara?
     a: Walk about 5 minutes from Kintetsu Nara Station to 6-2 Tsunofurishinyachō. From JR Nara Station it's 10 to 15 minutes.
@@ -74,7 +74,7 @@ faq:
   - q: Can I buy the coffee beans to take home?
     a: As a roaster, CHAMI typically sells bagged beans of its rotating single-origin selection, making it a good spot to pick up a distinctive souvenir. Bring a bag or tote if you plan to buy some.
 aiGenerated: true
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-01'
 ---
 
 ## Why CHAMI stands out
@@ -101,6 +101,6 @@ Mornings on weekdays are the safest bet for a relaxed visit, Naramachi cafes in 
 
 ## Nearby & practical tips
 
-Naramachi rewards slow walking, after coffee, look for the koshin-san monkey charms (red cloth dolls called migawari-zaru) hanging outside houses, a local folk tradition unique to this neighborhood. The Naramachi Koshi-no-Ie, a restored merchant house open to the public, is a few minutes' walk away and gives useful context on the district's Edo-period architecture. Since specialty roasters sometimes close for private roasting sessions or adjust hours seasonally, it's worth checking current opening times online the same day.
+Naramachi rewards slow walking, after coffee, look for the koshin-san monkey charms (red cloth dolls called migawari-zaru) hanging outside houses, a local folk tradition unique to this neighborhood. The Naramachi Koshi-no-Ie, a reconstruction of a traditional merchant townhouse farther south in Naramachi, gives useful context on the district's architecture (usually closed Mondays and the day after a holiday, and from 26 December to 5 January). It's still worth checking the café's opening times online before a special trip.
 
 Bring a tote or extra bag if you plan to buy beans, bringing home 100-200g of freshly roasted single-origin coffee is a lighter, more distinctive souvenir than most tourist shop offerings in the area.

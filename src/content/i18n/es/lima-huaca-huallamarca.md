@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: lima-huaca-huallamarca
-srcHash: '9256ef96c9f5'
+srcHash: '9968f0117520'
 title: 'Huaca Huallamarca: guía de viaje de Lima (4.4★)'
 description: En la esquina de la Avenida Nicolás de Ribera con la Avenida El Rosario, en San Isidro (Lima), se alza Huaca Huallamarca, una pirámide de adobe restaurada que alberga un pequeño museo de sitio. Con una valoración de 4.4★ (2,028 reseñas), aquí encontrará la opinión de los visitantes, los horarios y consejos prácticos.
-quickAnswer: 'En la esquina de la Avenida Nicolás de Ribera con la Avenida El Rosario, en el distrito limeño de San Isidro, se encuentra Huaca Huallamarca: una pirámide de adobe restaurada que cuenta con un pequeño museo de sitio. Abre de martes a sábado, de 9am a 5pm, y cierra domingos y lunes. La visita lleva entre 45 minutos y una hora, y combina muy bien con un paseo por el cercano olivar de El Olivar.'
+quickAnswer: 'En la esquina de la Avenida Nicolás de Ribera con la Avenida El Rosario, en el distrito limeño de San Isidro, se encuentra Huaca Huallamarca: una pirámide de adobe restaurada que cuenta con un pequeño museo de sitio. Abre de martes a sábado, de 9am a 5pm, y cierra los lunes y la mayoría de los domingos. La visita lleva entre 45 minutos y una hora, y combina muy bien con un paseo por el cercano olivar de El Olivar.'
 faq:
   - q: ¿Qué días abre Huaca Huallamarca?
-    a: Abre de martes a sábado, de 9am a 5pm, y permanece cerrada domingos y lunes. Como el horario puede variar según la temporada y en días festivos, conviene consultar la información del Ministerio de Cultura antes de ir.
+    a: Abre de martes a sábado y el primer domingo de cada mes, de 9am a 5pm, y permanece cerrada los lunes y los demás domingos. Como el horario puede variar según la temporada y en días festivos, conviene consultar la información del Ministerio de Cultura antes de ir.
   - q: ¿Cuánto tiempo hace falta para visitar Huaca Huallamarca?
     a: Calcule entre 45 minutos y una hora para recorrer el museo de sitio, con sus momias y fardos funerarios, y para subir por la rampa hasta lo alto de la pirámide. Procure llegar con bastante antelación al cierre de las 5pm.
   - q: ¿Cómo se llega a Huaca Huallamarca?
@@ -28,7 +28,7 @@ Se trata de un sitio conocido y con valoraciones constantemente altas, así que 
 
 ## Pan de Azúcar: el montículo y sus pequeños adobes
 
-Los limeños de más edad llaman a veces a la huaca Pan de Azúcar, por su silueta piramidal y achaparrada. La palabra «huaca» procede del quechua y designa un lugar sagrado. En Lima se ha convertido en el término habitual para referirse a los cientos de montículos prehispánicos de adobe repartidos por la ciudad.
+Los limeños de más edad llaman a veces a la huaca Pan de Azúcar, por la hacienda del mismo nombre en cuyas tierras se encontraba. La palabra «huaca» procede del quechua y designa un lugar sagrado. En Lima se ha convertido en el término habitual para referirse a los cientos de montículos prehispánicos de adobe repartidos por la ciudad.
 
 Fíjese bien en los muros. Están hechos con pequeños adobes elaborados a mano, dispuestos en hileras que todavía se distinguen a simple vista. Las plataformas se elevan en niveles sucesivos, y la rampa frontal por la que se sube sigue el trazado del acceso original.
 
@@ -55,7 +55,7 @@ Arriba apenas hay sombra. Aproximadamente entre diciembre y abril, el sol del ve
 
 ## Cómo entrar sin hacer el viaje en vano
 
-Lo que más sorprende a los visitantes son los días de apertura. El sitio abre **de martes a sábado, de 9am a 5pm**, y está **cerrado tanto el domingo como el lunes**. En esto se diferencia de muchas otras visitas de Lima, pensadas para el fin de semana. Los horarios de los museos varían a lo largo del año y en días festivos, por lo que conviene consultar la información del Ministerio de Cultura antes de ir.
+Lo que más sorprende a los visitantes son los días de apertura. El sitio abre **de martes a sábado, de 9am a 5pm**, además del primer domingo de cada mes, y está **cerrado los lunes** y los demás domingos. En esto se diferencia de muchas otras visitas de Lima, pensadas para el fin de semana. Los horarios de los museos varían a lo largo del año y en días festivos, por lo que conviene consultar la información del Ministerio de Cultura antes de ir.
 
 Algunas costumbres prácticas resultan útiles:
 

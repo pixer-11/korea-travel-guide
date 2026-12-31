@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: kuching-kubah-national-park
-srcHash: 'bed19475020a'
+srcHash: '2a215a301f3c'
 title: 'Parque Nacional de Kubah: Guía de viaje de Kuching (4.3★)'
 description: 'El Parque Nacional de Kubah se ubica a unos 20 km al oeste de la ciudad de Kuching, una reserva de selva tropical montañosa con senderos hacia cascadas y miradores. 4.3★ (1.504 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: 'El Parque Nacional de Kubah se ubica a unos 20 km al oeste de la ciudad de Kuching, una reserva de selva tropical montañosa con senderos hacia cascadas y miradores. Ve en la mañana de un día entre semana, entre las 7am y el mediodía, cuando hay menos gente, y calcula entre 3 y 4 horas para hacer un buen sendero y además refrescarte en la cascada. Alquila un coche o toma un taxi/Grab: no hay una ruta de autobús urbano directa en la que puedas confiar.'
+quickAnswer: 'El Parque Nacional de Kubah se ubica a unos 20 km al oeste de la ciudad de Kuching, una reserva de selva tropical montañosa con senderos hacia cascadas y miradores. Ve en la mañana de un día entre semana, entre las 8am y el mediodía, cuando hay menos gente, y calcula entre 3 y 4 horas para hacer un buen sendero y además refrescarte en la cascada. Alquila un coche o toma un taxi/Grab: no hay una ruta de autobús urbano directa en la que puedas confiar.'
 faq:
   - q: ¿Cómo llego al Parque Nacional de Kubah desde la ciudad de Kuching?
     a: No hay autobús público directo, así que la mayoría de los visitantes conduce, alquila un coche o toma un taxi/Grab; el trayecto dura entre 30 y 40 minutos aproximadamente y cubre unos 20 km.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
-    a: Las mañanas entre semana, de 7am a 12pm, son sistemáticamente la franja más calmada. Los fines de semana, sobre todo a partir de las 5pm, se vuelve considerablemente más concurrido.
+    a: Las mañanas entre semana, de 8am a 12pm, son sistemáticamente la franja más calmada. Los fines de semana, sobre todo por la tarde, se vuelve considerablemente más concurrido. El parque cierra a las 5pm.
   - q: ¿Cuánto tiempo debería planear para la visita?
     a: Calcula al menos entre 3 y 4 horas para hacer un sendero como corresponde más el tiempo en la cascada; más si intentas el Summit Trail o conectas hasta Matang por el Rayu Trail.
   - q: ¿Puedo ver orangutanes en Kubah?
@@ -47,9 +47,9 @@ La fauna aquí es esquiva pero real: jabalíes barbudos escarban entre la maleza
 
 ## Cuándo ir
 
-Las mañanas entre semana, de 7am a mediodía, son sistemáticamente el tramo más tranquilo aquí: llega en ese horario y a menudo tendrás largos tramos del sendero solo para ti.
+Las mañanas entre semana, desde la apertura a las 8am hasta el mediodía, son sistemáticamente el tramo más tranquilo aquí: llega en ese horario y a menudo tendrás largos tramos del sendero solo para ti.
 
-Los fines de semana la afluencia aumenta durante la tarde, y el momento de mayor concurrencia suele darse desde las 5pm hasta el anochecer, cuando llegan excursionistas de un día y grupos de picnic. Si buscas soledad en los senderos, evita por completo esa franja horaria.
+Los fines de semana la afluencia aumenta durante la tarde a medida que llegan excursionistas de un día y grupos de picnic, y el parque cierra a las 5pm. Si buscas soledad en los senderos, evita las tardes del fin de semana.
 
 El clima ecuatorial de Sarawak implica calor y humedad todo el año, así que empezar temprano también hace que la subida sea más llevadera. La lluvia puede llegar cualquier tarde, incluso fuera de los meses oficiales de monzón.
 

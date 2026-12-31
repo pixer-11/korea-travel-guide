@@ -60,6 +60,7 @@ faq:
     a: "From Piazza Garibaldi, at the north end of Ponte di Mezzo, it's roughly a 15–20 minute walk through Borgo Stretto's arcades to Piazza dei Miracoli."
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## Pisa's other skyline
@@ -84,7 +85,7 @@ Most visitors walk this stretch looking for the next landmark. The river is what
 
 - **Santa Maria della Spina** is a small Gothic church on Lungarno Gambacorti. Its roof bristles with pinnacles and spires, and it sits almost on the water's edge.
 - **Palazzo Blu** is the palazzo painted a strong blue on Lungarno Gambacorti. It's now an exhibition space.
-- **Palazzo Lanfranchi**, on the north bank, is another museum building facing the river.
+- **Palazzo Lanfranchi**, on the south bank, is another museum building facing the river.
 - **The Cittadella and Torre Guelfa** are at the western end, where the old fortifications meet the Arno.
 - **Logge di Banchi** is the open, arcaded loggia at the south foot of Ponte di Mezzo.
 

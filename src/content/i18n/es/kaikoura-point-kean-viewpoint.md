@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: kaikoura-point-kean-viewpoint
-srcHash: 'd4031cae395e'
+srcHash: '55de718361e9'
 title: 'Mirador de Point Kean: guía de viaje de Kaikoura (4.7★)'
 description: En el extremo de Fyffe Quay, en la península de Kaikōura y a unos 4km del pueblo, se encuentra el mirador de Point Kean. Con una valoración de 4.7★ (1,373 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
-quickAnswer: El mirador de Point Kean se encuentra en el extremo de Fyffe Quay, en la península de Kaikōura, a unos 4km del pueblo de Kaikōura. Allí están el aparcamiento, la plataforma rocosa y la colonia de lobos marinos, y allí comienza también el sendero de la península (Peninsula Walkway). Entre semana suele haber menos gente de 7am a 8am. Los fines de semana, llegue antes de las 9am para evitar las horas de mayor afluencia, de 9am a 6pm.
+quickAnswer: El mirador de Point Kean se encuentra en el extremo de Fyffe Quay, en la península de Kaikōura, a unos 4km del pueblo de Kaikōura. Allí están el aparcamiento, la plataforma rocosa y la colonia de lobos marinos, y allí comienza también el sendero de la península (Peninsula Walkway), con una plataforma mirador a cinco minutos cuesta arriba. Entre semana suele haber menos gente de 7am a 8am. Los fines de semana, llegue antes de las 9am para evitar las horas de mayor afluencia, de 9am a 6pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el mirador de Point Kean?
     a: De lunes a viernes, el mirador suele estar más tranquilo de 7am a 8am. Si va el fin de semana, procure llegar antes de las 9am. Evite los fines de semana de 9am a 6pm, que es cuando suele haber más afluencia.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicar a Point Kean?
     a: Para el arrecife y la colonia de lobos marinos bastan entre 30 y 45 minutos. Si además quiere recorrer el sendero de la península de Kaikōura por lo alto de los acantilados en dirección a South Bay, reserve media jornada.
   - q: ¿Se puede ir por la orilla desde Point Kean hasta South Bay?
-    a: Solo con la marea baja, por lo que conviene consultar antes el horario de mareas. El sendero de los acantilados, practicable con cualquier marea, comienza cerca del aparcamiento de Point Kean.
+    a: No es recomendable. La orilla no es un sendero acondicionado, y las mareas o los lobos marinos pueden cortar el paso. Utilice el sendero de los acantilados, que comienza cerca del aparcamiento de Point Kean.
 ---
 
 Aquí se acaba la carretera, sin más. Fyffe Quay recorre la península de Kaikōura, deja atrás el antiguo muelle y las últimas casas y termina en un aparcamiento de grava. Más allá solo hay un arrecife de caliza gris, algas y lobos marinos tumbados sobre las rocas. A sus espaldas, la cordillera Seaward Kaikōura se alza casi en vertical desde la bahía, a menudo con las cumbres nevadas en invierno.
@@ -36,7 +36,7 @@ Estos lobos marinos son animales salvajes, y las normas son sencillas:
 
 - **Manténgase al menos a 20 metros.** Es la distancia que recomienda el Departamento de Conservación; si un lobo marino levanta la cabeza, le está indicando que se ha acercado demasiado.
 - **Nunca se interponga entre un lobo marino y el mar.** El agua es su vía de escape, y cuando se la bloquean es cuando embisten.
-- **Lleve al perro atado o déjelo en el coche.**
+- **No lleve perro.** No se permiten perros en la colonia de lobos marinos, en su aparcamiento ni en el sendero.
 - **No les dé de comer, no los toque ni pose a su lado.** Con el zoom del móvil basta para sacar una buena foto.
 - **Fíjese en la hierba junto al aparcamiento y en los bordes del camino.** Los lobos marinos no duermen solo en las rocas, sino también allí.
 
@@ -54,7 +54,7 @@ Las primeras horas de la mañana resultan especialmente agradables. La penínsul
 
 Aquí comienza el sendero de la península de Kaikōura (Kaikōura Peninsula Walkway). Cerca del aparcamiento, unos escalones y un camino ascienden hasta lo alto de los acantilados. Desde arriba se divisan las plataformas del arrecife y, al otro lado, las montañas; por el camino, varios paneles informativos explican la historia maorí y ballenera de la zona.
 
-El sendero bordea la península por lo alto de los acantilados en dirección a South Bay. Puede dar media vuelta en cualquiera de los miradores o completar el recorrido entero en unas pocas horas. Por las rocas de abajo discurre una alternativa junto a la orilla, pero solo es practicable con la marea baja, así que consulte el horario de mareas antes de salir.
+El sendero bordea la península por lo alto de los acantilados en dirección a South Bay. Puede dar media vuelta en cualquiera de los miradores o completar el recorrido entero en unas pocas horas. El Departamento de Conservación desaconseja volver por las rocas de abajo: no es un sendero acondicionado, y las mareas o los lobos marinos pueden cortar el paso.
 
 Aunque haga sol, lleve una prenda cortavientos: lo alto del acantilado está muy expuesto y no hay dónde resguardarse en todo el trayecto.
 

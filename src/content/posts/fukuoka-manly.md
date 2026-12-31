@@ -1,9 +1,6 @@
 ---
 title: 'Manly: Fukuoka Travel Guide'
-description: >-
-  Manly is an Australian-themed all-day café in Imaizumi, a short walk south of
-  Tenjin, best known for fluffy ricotta hotcakes, all-day breakfast plates, and
-  meat pies.
+description: Manly is an Australian-themed all-day café in Imaizumi, a short walk south of Tenjin, best known for fluffy ricotta hotcakes, Eggs Benedict lunches, and meat pies.
 country: Japan
 region: Fukuoka
 category: trendy
@@ -64,17 +61,12 @@ place:
 tags:
   - fukuoka
   - trendy cafe
-quickAnswer: >-
-  Manly is an Australian-themed all-day café in Imaizumi, a short walk south of
-  Tenjin, best known for fluffy ricotta hotcakes, all-day breakfast plates, and
-  meat pies. Go on a weekday morning or mid-afternoon to snag one of the small
-  outdoor tables and avoid the weekend brunch queue; it's mid-range for the
-  city, and plan on 45–75 minutes for a relaxed sit-down meal.
+quickAnswer: Manly is an Australian-themed all-day café in Imaizumi, a short walk south of Tenjin, best known for fluffy ricotta hotcakes, Eggs Benedict lunches, and meat pies. Go on a weekday morning or mid-afternoon to snag one of the small outdoor tables and avoid the weekend brunch queue; it's mid-range for the city, and plan on 45–75 minutes for a relaxed sit-down meal.
 faq:
   - q: How do I get to Manly in Fukuoka?
     a: Walk about 6–8 minutes south from Nishitetsu Fukuoka (Tenjin) Station, or about 8 minutes south-west from Tenjin Minami Station (Nanakuma Line), into the Imaizumi shopping streets. From Tenjin Station on the Airport Line, allow 10–12 minutes.
   - q: What is Manly known for?
-    a: It's an Australian-themed café known for ricotta hotcakes, meat pies, and hearty all-day breakfast plates, served in a rustic interior with outdoor seating. A change of pace from Fukuoka's typical souffle-pancake cafés.
+    a: It's an Australian-themed café known for fluffy ricotta hotcakes and meat pies, with Eggs Benedict and omurice at lunch and kangaroo and crocodile dishes at dinner, served in a rustic interior with outdoor seating.
   - q: How much does a meal cost?
     a: It's mid-range for a Fukuoka café; confirm current menu prices on-site as they can change.
   - q: How long should I plan to stay?
@@ -82,11 +74,11 @@ faq:
   - q: When is the best time to visit to avoid crowds?
     a: Weekday mornings right at opening (11am) through noon are calmer; weekend brunch hours, especially Saturday midday, are the busiest given its strong local following.
 aiGenerated: true
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-01'
 ---
 ## Why Manly stands out in Fukuoka's café scene
 
-Fukuoka has no shortage of Instagram-ready pancake cafés, but Manly earns its 4.5-star rating (from nearly 1,500 reviews) by leaning fully into an Australian beach-town identity rather than the softer Japanese-Hawaiian style most local brunch spots chase. The name nods to Sydney's Manly Beach, and the menu backs it up with meat pies, hearty eggs, and stacked hotcakes rather than the ultra-light souffle pancakes Fukuoka is otherwise famous for.
+Fukuoka has no shortage of Instagram-ready pancake cafés, but Manly earns its 4.5-star rating (from nearly 1,500 reviews) by leaning fully into an Australian beach-town identity rather than the softer Japanese-Hawaiian style most local brunch spots chase. The name nods to Sydney's Manly Beach, and the menu backs it up with meat pies, Eggs Benedict and fluffy ricotta hotcakes.
 
 The rustic, timber-heavy interior and handful of outdoor tables give it a laid-back, sun-washed feel that's distinct from the sleek minimalism of most Tenjin cafés. It's a good pick if you want brunch that feels like a destination rather than a quick stop.
 
@@ -98,7 +90,7 @@ Imaizumi itself is known as a slightly more low-key, fashion-and-café district 
 
 ## What to order
 
-The signature dish is the ricotta hotcake stack, thick, custardy pancakes served with butter and syrup, closer to an American-Australian diner style than Japan's jiggly souffle pancakes. Beyond sweets, Manly's savory Australian menu is the real point of difference: expect meat pies with flaky pastry, big all-day breakfast plates with eggs, bacon, and grilled tomato, and brunch classics like avocado toast.
+The signature dish is the ricotta hotcake stack: fluffy, jiggly pancakes made with homemade ricotta. Beyond sweets, Manly's savory Australian menu is the real point of difference: expect meat pies with flaky pastry, Eggs Benedict or omurice at lunch, and kangaroo or crocodile dishes at dinner.
 
 Portions run generous for a Fukuoka café, and the price level is mid-range. Menu prices should be confirmed on-site since they can shift. Coffee and tea are solid but secondary to the food here; this is a café built around a proper sit-down meal, not a quick espresso stop.
 
@@ -106,7 +98,7 @@ Portions run generous for a Fukuoka café, and the price level is mid-range. Men
 
 Weekday mornings tend to be calmer, letting you claim one of the limited outdoor tables, a nice option in spring and autumn when Fukuoka's weather is mild enough to eat al fresco. Weekend brunch hours, especially Saturday late morning through early afternoon, draw the biggest crowds given the café's popularity and strong review count, so arriving right at opening or after 2pm is the better bet if you want to avoid a wait.
 
-Summer in Fukuoka gets hot and humid, so the shaded indoor tables are more comfortable then; winter days are mild enough that the outdoor seating still works with a jacket. As with most independent cafés, always check current opening hours before heading over, since these can change seasonally.
+Summer in Fukuoka gets hot and humid, so the shaded indoor tables are more comfortable then; winter days are mild enough that the outdoor seating still works with a jacket. As with most independent cafés, check opening hours before heading over, since these can change seasonally, and note that the café may be closed on 31 December and 1 January.
 
 ## Nearby & tips
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: okayama-miyama-park
-srcHash: '042d78a44800'
+srcHash: '2763fd239dba'
 title: 'Parque Miyama: guía de viaje de Okayama (4.0★)'
 description: 'En una ladera de Tai, en Tamano, al sur de la ciudad de Okayama, se extiende el amplio parque Miyama, con su estanque de patos, su zona infantil y sus senderos arbolados. 4.0★ (1,600 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En una ladera de Tai, en Tamano, al sur de la ciudad de Okayama, se extiende el amplio parque Miyama, que cuenta con un estanque de patos, una zona infantil y senderos arbolados. El recinto abre las 24 horas. Como los fines de semana hay mucha afluencia de 8am a 5pm, para pasear de día con más calma conviene ir entre semana.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el parque Miyama?
     a: Entre semana, procure llegar antes de las 10am, ya que el parque suele llenarse de 10am a 3pm. Los sábados y domingos hay mucha gente de 8am a 5pm, así que, si busca un paseo tranquilo con luz natural, le conviene ir entre semana.
   - q: ¿Cómo se llega al parque Miyama desde la ciudad de Okayama?
-    a: Desde la estación de Okayama sale la línea JR Uno, que llega a Tamano en aproximadamente una hora. Como el parque queda cuesta arriba, en el distrito de Tai, lo más sencillo es cubrir el último tramo en taxi o en coche. La mayoría de los vecinos de la zona van en coche.
+    a: Desde la estación de Okayama se toma el autobús hasta Miyama Koen Iriguchi, justo al lado del parque; el trayecto dura unos 45 minutos. En tren, el parque queda a unos 20 minutos a pie de la estación de Bizen-Tai, en la línea JR Uno. La mayoría de los vecinos de la zona van en coche.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Para recorrer el contorno del estanque de patos y los senderos arbolados bastan una o dos horas. Si va con niños que quieran jugar en la zona infantil o piensa visitar también el vecino Miyama English Garden, cuente con más tiempo.
   - q: ¿El parque abre por la noche?
@@ -34,7 +34,7 @@ En el límite del parque se encuentra el Miyama English Garden, que tiene su pro
 
 ## Cómo subir a Tai
 
-La dirección es 2-chōme-4490 Tai, Tamano. La línea JR Uno baja desde la estación de Okayama hasta la estación de Uno, en Tamano, en aproximadamente una hora. Puesto que el parque queda en el interior y cuesta arriba respecto a las vías, desde la estación lo más cómodo es ir en taxi o en coche.
+La dirección es 2-chōme-4490 Tai, Tamano. En tren, la estación de Bizen-Tai, en la línea JR Uno, queda a unos 20 minutos a pie, siguiendo la Ruta 30. También paran en el parque autobuses desde la estación de Okayama (unos 45 minutos) y la estación de Uno (unos 10 minutos).
 
 La mayoría de los visitantes locales llegan en coche. Los fines de semana de mucha afluencia se llenan tanto los aparcamientos como los senderos. Si combina el parque con el paseo marítimo del puerto de Uno, tendrá plan para media jornada; también puede tomar después un transbordador a Naoshima.
 
@@ -57,6 +57,6 @@ Aquí rigen las mismas normas de cortesía que en cualquier parque municipal jap
 - **Lonas en el hanami.** Bajo los cerezos se extienden lonas azules, y la gente se descalza antes de pisarlas. No camine sobre la lona de otras personas.
 - **Los patos.** Antes de darles de comer, lea los carteles junto al estanque. Cada parque tiene sus propias normas sobre la alimentación de la fauna.
 - **No haga ruido** cerca de la zona infantil ni en los senderos. Los altavoces con música no pasan desapercibidos.
-- **Vaya bien abastecido.** En la ladera hay pocas tiendas, así que compre bebidas y algo de picar en una tienda de conveniencia (konbini) del centro antes de subir.
+- **Comida y bebida.** El parque cuenta con una estación de carretera (michi-no-eki) con productos locales y una panadería, además de dos restaurantes, y también puede traer su propio pícnic.
 
 Para pedirle al taxista que le lleve al parque, diga «Miyama Kōen made» («al parque Miyama»).

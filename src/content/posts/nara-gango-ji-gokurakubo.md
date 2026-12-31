@@ -86,7 +86,7 @@ faq:
       Ancient Nara World Heritage Site.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2027-01-01'
 ---
 
 ## Roof tiles older than Nara itself
@@ -124,7 +124,7 @@ The last entry is before the 4:30pm close, so don't plan this as a final stop at
 From Kintetsu Nara Station, walk south past Sarusawa Pond into the narrow lanes of Naramachi. It takes about 15 minutes. From JR Nara Station, allow roughly 20 minutes on foot. The temple stands among the old merchant houses rather than beside the deer park, so the approach is along residential streets lined with lattice-fronted shops.
 
 Nearby, all on foot:
-- **Naramachi Koshi-no-Ie:** a restored townhouse you can walk through, a few minutes away.
+- **Naramachi Koshi-no-Ie:** a reproduction of a traditional townhouse you can walk through, a few minutes away.
 - **Sarusawa Pond:** on your route back. The Kofuku-ji pagoda, which used to show in the water, is hidden inside a covering structure for repairs until about March 2034.
 - **Kofuku-ji:** about 10 minutes north, and a natural next stop before Nara Park.
 

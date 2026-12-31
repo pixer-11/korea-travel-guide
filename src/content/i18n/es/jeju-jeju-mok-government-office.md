@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jeju-jeju-mok-government-office
-srcHash: 'f04314ad6d6c'
+srcHash: 'da64c3763202'
 title: 'Antigua sede de gobierno de Jeju-mok: guía de viaje (4.3★)'
 description: En el casco antiguo de la ciudad de Jeju, a pocos minutos a pie del mercado de Dongmun, se encuentra la antigua sede de gobierno de Jeju-mok, en 13 Gwandeok-ro 7-gil. Con 4.3★ (1,660 reseñas), le contamos qué opinan los visitantes, cuál es el horario y qué conviene saber.
 quickAnswer: La antigua sede de gobierno de Jeju-mok (Jeju-mok Government Office) se encuentra en 13 Gwandeok-ro 7-gil, en el casco antiguo de la ciudad de Jeju, a pocos minutos a pie del mercado de Dongmun. Este recinto reconstruido fue el lugar desde el que los gobernadores de la dinastía Joseon administraban la isla, y abre todos los días de 9am a 6pm. Entre semana, lo ideal es llegar entre las 9am y las 10am. El fin de semana, conviene presentarse a las 9am en punto, antes de que llegue la afluencia de 10am–1pm. Calcule alrededor de una hora para la visita, además del tiempo que dedique al pabellón Gwandeokjeong, situado justo delante.
@@ -50,14 +50,14 @@ Contemplar el pabellón desde la plaza es gratis, y muchos visitantes lo conside
 
 ## Tras las murallas
 
-Se accede primero por la puerta exterior y después por Jinhaeru, la torre de entrada de dos plantas. A partir de ahí, el recinto se abre en una sucesión de patios, cada uno algo más alejado del ruido de la calle que el anterior.
+Se accede por Jinhaeru, la puerta exterior de dos plantas. A partir de ahí, el recinto se abre en una sucesión de patios, cada uno algo más alejado del ruido de la calle que el anterior.
 
 Los salones son construcciones de madera de una sola planta con tejados curvos de teja, levantadas sobre plataformas de piedra. Algunos tienen las puertas abiertas y dejan ver sus suelos de madera y sus ventanas con paneles de papel. Otros albergan pequeñas exposiciones y escenas con maniquíes que recrean las tareas del gobernador. También hay una maqueta que muestra el aspecto que tenía antaño el recinto completo.
 
 Edificios que no conviene perderse:
 
 - **Hongwhagak:** el despacho principal del gobernador y centro político del recinto.
-- **Yeonhuigak:** un pabellón destinado a recepciones y banquetes.
+- **Yeonhuigak:** el salón donde el gobernador atendía los asuntos de gobierno. Los banquetes se celebraban en Uyeondang.
 - **Mangyeongru:** un pabellón de dos plantas situado hacia el fondo. Desde su planta elevada se domina el conjunto de tejados del casco antiguo.
 
 Los caminos son llanos, de grava o pavimentados. Un recorrido sin prisas lleva alrededor de una hora, o algo más si se detiene a leer todos los paneles.

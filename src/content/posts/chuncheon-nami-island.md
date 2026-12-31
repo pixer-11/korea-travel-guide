@@ -56,33 +56,18 @@ quickAnswer: >-
   metasequoia-lined avenues to yourself; budget 3-4 hours.
 faq:
   - q: How do you get to Nami Island from Seoul?
-    a: >-
-      Take the Gyeongchun Line (regular or ITX-Cheongchun) train to Gapyeong
-      Station, then a short taxi or shuttle to Gapyeong Wharf, where a ferry
-      (about 5 minutes) or the zip-line crosses to the island.
+    a: Take the Gyeongchun Line (regular or ITX-Cheongchun) train to Gapyeong Station, then a short taxi or shuttle to Gapyeong Wharf, where a ferry (about 5 minutes) or the zip-line crosses to the island.
   - q: Is Nami Island in Chuncheon or Gapyeong?
-    a: >-
-      Technically it's administered under Gapyeong-gun in Gyeonggi-do, not
-      Chuncheon, but it sits between the two and is commonly visited as part of
-      a Chuncheon day trip.
+    a: The island itself belongs to Chuncheon, in Gangwon, but the ferry wharf is in Gapyeong, Gyeonggi-do, so head for Gapyeong to get there.
   - q: How long should you spend on Nami Island?
-    a: >-
-      Plan on 3-4 hours for a relaxed walk of the tree-lined avenues, galleries,
-      and lakeside cafés; a full day is easy if you cycle the perimeter or
-      linger for photos.
+    a: Plan on 3-4 hours for a relaxed walk of the tree-lined avenues, galleries, and lakeside cafés; a full day is easy if you cycle the perimeter or linger for photos.
   - q: When is the best time to visit for fewer crowds?
-    a: >-
-      Go on a weekday and take the first ferry of the morning — tour groups
-      typically arrive mid-morning onward, and weekends plus the mid-October to
-      mid-November foliage peak are the busiest by far.
+    a: Go on a weekday and take the first ferry of the morning — tour groups typically arrive mid-morning onward, and weekends plus the mid-October to mid-November foliage peak are the busiest by far.
   - q: What's the best season to see Nami Island?
-    a: >-
-      Autumn (mid-October to mid-November) for the famous metasequoia and ginkgo
-      colors, and winter (late December to February) for the snow-covered tree
-      lanes, though both are peak-crowd periods.
+    a: Autumn (mid-October to mid-November) for the famous metasequoia and ginkgo colors, and winter (late December to February) for the snow-covered tree lanes, though both are peak-crowd periods.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-01'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -93,7 +78,7 @@ It isn't a hidden find, it's a genuine crowd magnet, but the reason it keeps its
 
 ## Getting there
 
-Nami Island sits administratively closer to Gapyeong, Gyeonggi-do, than to Chuncheon city itself, but it's almost always bundled into Chuncheon-area itineraries since it's roughly midway between the two and often paired with a same-day Chuncheon visit for dakgalbi (spicy stir-fried chicken). From Seoul, take the ITX-Cheongchun or regular commuter train on the Gyeongchun Line to Gapyeong Station, then a short taxi or shuttle bus to Gapyeong Wharf (Namiseom Ferry Terminal).
+Nami Island is part of Chuncheon, but you get there from Gapyeong, Gyeonggi-do, where the ferry wharf is. It's often paired with a same-day visit to Chuncheon city for dakgalbi (spicy stir-fried chicken). From Seoul, take the ITX-Cheongchun or regular commuter train on the Gyeongchun Line to Gapyeong Station, then a short taxi or shuttle bus to Gapyeong Wharf (Namiseom Ferry Terminal).
 
 The island itself has no bridge for pedestrians, you arrive either by a five-minute ferry crossing or by the zip-line (Nami Island Zipwire) that swoops in from the Gapyeong side and drops you near the entrance. Round-trip ferry tickets typically double as your island entry fee; confirm current pricing at the terminal since it's adjusted periodically.
 

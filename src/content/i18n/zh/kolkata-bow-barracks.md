@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: kolkata-bow-barracks
-srcHash: '7bd1e37d8a7d'
+srcHash: '4114332d18a0'
 title: 加尔各答鲍兵营（Bow Barracks）旅行指南（4.5★）
 description: 鲍兵营位于加尔各答市中心的鲍街（Bow Street），是一片小小的英印裔聚居区，从鲍集市（Bowbazar）和Central地铁站步行几分钟即到。评分4.5★（1,557条评价）。本文汇总游客评价、开放时间和实用贴士。
 quickAnswer: 鲍兵营（Bow Barracks）位于加尔各答市中心的鲍街（Bow Street），是一片小小的英印裔聚居区，从鲍集市（Bowbazar）和Central地铁站步行几分钟即到。这里的一排排红砖楼全天都能进去走走。每天早上7点至10点最清静；周末下午1点至晚上11点人最多；最热闹的则是圣诞周。
@@ -29,7 +29,7 @@ faq:
 这片街区夹在本廷克街（Bentinck Street）和吉德伦金大道（Chittaranjan Avenue）之间，紧挨着鲍集市成排的金饰店。坐地铁来最方便：
 
 - **Central**（蓝线）：步行距离最短，途中要穿过鲍集市街。
-- **Chandni Chowk**（蓝线）：往南穿过电子市场，路稍远一些。
+- **Chandni Chowk**（蓝线）：穿过电子市场，路稍远一些。
 - **Esplanade**：步行路程更长，但方便和一天中市中心的其他行程衔接。
 
 慢慢逛完这条巷子需要30到45分钟。往北几条街就是蒂雷蒂集市的老唐人街，那里清早有中式早点摊，上午来鲍兵营时顺道去吃正合适。殖民时期的警察总部拉尔集市（Lalbazar）也在步行范围内。

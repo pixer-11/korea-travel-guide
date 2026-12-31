@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cebu-yap-san-diego-ancestral-house
-srcHash: 'f9aa24410e51'
+srcHash: 'bf040c416cea'
 title: 'Casa Ancestral Yap-San Diego: guía de viaje de Cebú (4.4★)'
 description: En el distrito de Parián de Cebú, en 155 Mabini St, se conserva la Casa Ancestral Yap-San Diego, vivienda de un comerciante de finales del siglo XVII que abre todos los días de 9:00 a 19:00. Tiene 4.4★ (2,022 reseñas). Aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: En 155 Mabini St, dentro del distrito de Parián de la ciudad de Cebú, se levanta la Casa Ancestral Yap-San Diego. Esta vivienda de un comerciante data de finales del siglo XVII y abre todos los días de 9:00 a 19:00. Calcule entre 45 minutos y una hora para recorrerla. Lo ideal es llegar a las 9:00 un día laborable. Si va en fin de semana, evite la franja de 11:00 a 16:00, que es cuando más gente hay.
@@ -44,7 +44,7 @@ La ciudad de Cebú no tiene metro, por lo que la mayoría de los visitantes lleg
 Desde allí se puede recorrer a pie el resto del Cebú antiguo:
 
 - **Monumento al Patrimonio de Cebú (Heritage of Cebu Monument):** la gran escultura de la plaza del Parián, a pocos minutos andando
-- **Museo Casa Gorordo:** otra casa ancestral restaurada, situada muy cerca, en la calle Lopez Jaena
+- **Museo Casa Gorordo:** otra casa ancestral restaurada, situada muy cerca, en la calle Eduardo Aboitiz
 - **Casa Jesuita de 1730 (Jesuit House of 1730):** antigua residencia de los jesuitas de la época colonial, también en la zona del Parián
 - **Calle Colón (Colon Street):** considerada a menudo la calle más antigua de Filipinas, justo al otro lado del barrio
 

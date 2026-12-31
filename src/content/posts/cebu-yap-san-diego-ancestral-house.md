@@ -71,6 +71,7 @@ faq:
     a: "The Heritage of Cebu Monument, Casa Gorordo Museum and the Jesuit House of 1730 are all within walking distance. So is Colon Street, often called the oldest street in the Philippines."
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 ## A house older than most of the city around it
 
@@ -98,7 +99,7 @@ Cebu City has no metro, so most visitors come by taxi, Grab or jeepney. Tell the
 Once you're there, you can walk to the rest of old Cebu:
 
 - **Heritage of Cebu Monument:** the big sculpture in Parian plaza, a few minutes' walk away
-- **Casa Gorordo Museum:** another restored ancestral home, on Lopez Jaena Street nearby
+- **Casa Gorordo Museum:** another restored ancestral home, on Eduardo Aboitiz Street nearby
 - **Jesuit House of 1730:** a Jesuit residence from the colonial era, also in the Parian area
 - **Colon Street:** often called the oldest street in the Philippines, just beyond the district
 

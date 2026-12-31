@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: iloilo-molo-mansion
-srcHash: 'a8a1b9282b38'
+srcHash: 'a5f61cc0db49'
 title: 'Molo Mansion: Guía de Viaje de Iloilo (4.5★)'
-description: 'Molo Mansion es una casa ancestral de principios del siglo XX restaurada en Molo, Iloilo City, que hoy alberga una cafetería y una tienda de recuerdos llena de productos artesanales locales. 4.5★ (1,657 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Molo Mansion es una casa ancestral de principios del siglo XX restaurada en Molo, Iloilo City, que hoy alberga una cafetería y una tienda de recuerdos llena de productos artesanales locales. Abre todos los días (desde las 9am los domingos y las 10am el resto de la semana, hasta las 7pm), y el momento más tranquilo para recorrer sus salones es entre semana por la mañana, de 10am a 1pm. Calcula una hora de visita y luego camina cinco minutos hasta la Iglesia de Molo, justo al lado.
+description: 'Molo Mansion es una casa ancestral de la década de 1920 restaurada en Molo, Iloilo City, que hoy alberga una cafetería y una tienda de recuerdos llena de productos artesanales locales. 4.5★ (1,657 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: Molo Mansion es una casa ancestral de la década de 1920 restaurada en Molo, Iloilo City, que hoy alberga una cafetería y una tienda de recuerdos llena de productos artesanales locales. Abre todos los días (desde las 9am los domingos y las 10am el resto de la semana, hasta las 7pm), y el momento más tranquilo para recorrer sus salones es entre semana por la mañana, de 10am a 1pm. Calcula una hora de visita y luego camina cinco minutos hasta la Iglesia de Molo, muy cerca.
 faq:
   - q: ¿Cómo llego a Molo Mansion desde el centro de Iloilo City?
     a: El trayecto toma unos 15–20 minutos en triciclo, taxi o aplicación de transporte desde el centro de Iloilo City hasta la calle Locsin, en el distrito de Molo.
@@ -15,12 +15,12 @@ faq:
   - q: ¿Cuánto tiempo debería planear pasar ahí?
     a: La mayoría de los visitantes pasa entre 45 minutos y una hora y media, más si deciden comer algo completo en la cafetería.
   - q: ¿Qué más hay cerca?
-    a: La Iglesia de Molo (Parroquia de Sto. Domingo) está a cinco minutos a pie, y la Plaza de Molo también queda cerca, lo que facilita combinar todo en una caminata patrimonial de medio día.
+    a: La Iglesia de Molo (Parroquia de Santa Ana) está a cinco minutos a pie, y la Plaza de Molo también queda cerca, lo que facilita combinar todo en una caminata patrimonial de medio día.
 ---
 
 Antes de llegar hasta ella, ya se distingue la silueta pálida y de aleros anchos que se alza tras una verja baja en la calle Locsin, con sus persianas de madera y ventanas de capiz reflejando el sol de la tarde. Se trata de la Mansión Yusay-Consing, hoy más conocida como Molo Mansion, y cruzar su portón se siente como dejar atrás el bullicio del distrito de Molo para entrar en la sala de estar de una familia de hace un siglo.
 
-El edificio data de principios del siglo XX y fue construido para una destacada familia de comerciantes chino-filipinos. Su estructura conserva el estilo típico del Iloilo de aquella época: pisos de madera dura que crujen al caminar, techos altos pensados para captar la brisa cruzada y una gran escalera que aún domina el vestíbulo de entrada. Las labores de restauración han mantenido casi intactos el armazón y los detalles originales, al tiempo que abrieron la planta baja al público.
+La casa la construyeron en 1926 Petra Lacson y su esposo Estanislao Yusay, abogado y juez oriundo de Molo. Su estructura conserva el estilo puro del Iloilo de los años veinte: pisos de madera dura que crujen al caminar, techos altos pensados para captar la brisa cruzada y una gran escalera que aún domina el vestíbulo de entrada. Las labores de restauración han mantenido casi intactos el armazón y los detalles originales, al tiempo que abrieron la planta baja al público.
 
 ## Lo que realmente encontrarás dentro
 
@@ -34,7 +34,7 @@ La mayoría de los visitantes pasa entre 45 minutos y una hora y media, más si 
 
 ## Cómo llegar
 
-Molo Mansion se encuentra en 2 Locsin St, Katilingban, Molo, a unos 15–20 minutos en triciclo o auto desde el centro de Iloilo City. Molo es uno de los distritos más antiguos de la ciudad, y la mansión combina muy bien con una visita a la Iglesia de Molo (Parroquia de Sto. Domingo), a solo cinco minutos a pie y una de las pocas iglesias de estilo gótico-renacentista del país.
+Molo Mansion se encuentra en 2 Locsin St, Katilingban, Molo, a unos 15–20 minutos en triciclo o auto desde el centro de Iloilo City. Molo es uno de los distritos más antiguos de la ciudad, y la mansión combina muy bien con una visita a la Iglesia de Molo (Parroquia de Santa Ana), a solo cinco minutos a pie y una de las pocas iglesias de estilo gótico-renacentista del país.
 
 Toma un triciclo desde el centro de la ciudad o pide un auto a través de tu hotel: no existe una ruta de jeepney directa que valga la pena memorizar, y los taxis o las aplicaciones de transporte son la opción más sencilla si no te apetece negociar la tarifa con un conductor de triciclo.
 
@@ -48,7 +48,7 @@ Conviene evitar las tardes de fin de semana, de 3pm a 7pm, cuando los grupos tur
 
 ## Por qué vale la pena la parada
 
-Molo en sí tiene una historia con muchas capas: fue en su momento un pueblo independiente con su propia clase mercantil chino-filipina antes de integrarse a Iloilo City, y la mansión es uno de los vestigios más claros que quedan de la riqueza y el gusto de esa época. A diferencia de un museo patrimonial formal, aquí no se pide mirar desde lejos.
+Molo en sí tiene una historia con muchas capas: fue en su momento un pueblo independiente con su propia clase mercantil chino-filipina antes de integrarse a Iloilo City, y la mansión es un buen lugar para hacerse una idea de lo holgadamente que vivía antaño una familia local acomodada. A diferencia de un museo patrimonial formal, aquí no se pide mirar desde lejos.
 
 Pides un café, te sientas en una sala donde una familia alguna vez recibió a sus invitados a cenar, y es la propia casa la que se explica a través de su carpintería.
 

@@ -73,6 +73,7 @@ faq:
 aiGenerated: true
 draft: false
 photoless: true
+updatedDate: '2027-01-01'
 ---
 
 Wanaka is a small town that fills up every ski season and every summer. Nearly everyone staying here needs food at some point. For many of them, the answer is a supermarket on Dunmore Street, a couple of blocks back from the lake.
@@ -143,6 +144,6 @@ Everything near the store is walkable, which is why a quick shop fits so easily 
 - **The lakefront and Roys Bay:** a few minutes downhill, with lawns, a beach and the lakeside path.
 - **That Wānaka Tree:** the much-photographed willow growing in the water at the western end of Roys Bay, a pleasant walk along the shore.
 - **Wanaka town centre:** cafés, outdoor gear shops and restaurants along Ardmore, Helwick and Dunmore streets.
-- **Puzzling World:** the illusion-and-maze attraction on the road out of town towards Cardrona, a short drive away.
+- **Puzzling World:** the illusion-and-maze attraction on the Wanaka-Luggate Highway, a short drive away.
 
 Do your shopping, walk down to the water, and the hard part of the day is already done.

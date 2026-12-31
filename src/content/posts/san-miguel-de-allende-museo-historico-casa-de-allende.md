@@ -19,57 +19,33 @@ gallery: []
 place:
   id: ChIJnRRer7BRK4QRKQ5A2AgiTpU
   name: Museo Histórico Casa de Allende
-  address: 'Cuna de Allende 1, Zona Centro, 37700 San Miguel de Allende, Gto., Mexico'
+  address: Cuna de Allende 1, Zona Centro, 37700 San Miguel de Allende, Gto., Mexico
   rating: 4.5
   userRatingsTotal: 1154
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=10758573981217852969&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=10758573981217852969&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 20.9137772
   lng: -100.7440692
   phone: +52 415 152 2499
-  openingHours:
-    - 'Monday: Closed'
-    - 'Tuesday: Closed'
-    - 'Wednesday: 9:00 AM – 4:15 PM'
-    - 'Thursday: 9:00 AM – 4:15 PM'
-    - 'Friday: 9:00 AM – 4:15 PM'
-    - 'Saturday: 9:00 AM – 4:15 PM'
-    - 'Sunday: 9:00 AM – 4:15 PM'
+  hoursOmitted: Published hours differ, see the guide
 tags:
   - san miguel de allende
   - top attraction
-quickAnswer: >-
-  Museo Histórico Casa de Allende is the birthplace of independence leader
-  Ignacio Allende, on the corner of the Jardín in San Miguel de Allende's Zona
-  Centro, beside the Parroquia. It opens Wednesday to Sunday from 9am to 4:15pm
-  and is closed Monday and Tuesday. Allow an hour to an hour and a half.
+quickAnswer: Museo Histórico Casa de Allende is the birthplace of independence leader Ignacio Allende, on the corner of the Jardín in San Miguel de Allende's Zona Centro, beside the Parroquia. It is closed on Mondays, and a Wednesday to Saturday morning is the safe choice. Allow an hour to an hour and a half.
 faq:
   - q: When is Museo Histórico Casa de Allende open?
-    a: >-
-      Wednesday to Sunday, 9:00am to 4:15pm. It is closed on Mondays and
-      Tuesdays.
+    a: Published hours differ. The culture ministry register of Mexico gives Tuesday to Saturday, 9am to 5pm, but it also mentions free entry on Sundays. Confirm before counting on a Tuesday or Sunday. It is closed on Mondays.
   - q: Where exactly is it?
-    a: >-
-      At Cuna de Allende 1, Zona Centro. It is on the corner of the Jardín (main
-      square), right beside the Parroquia de San Miguel Arcángel.
+    a: At Cuna de Allende 1, Zona Centro. It is on the corner of the Jardín (main square), right beside the Parroquia de San Miguel Arcángel.
   - q: How long should I spend there?
-    a: >-
-      An hour to an hour and a half is enough to see both floors, the courtyard
-      and the history galleries.
+    a: An hour to an hour and a half is enough to see both floors, the courtyard and the history galleries.
   - q: Is the museum in English?
-    a: >-
-      Expect much of the labelling to be in Spanish. A translation app with a
-      camera function helps a lot in the history rooms.
+    a: Expect much of the labelling to be in Spanish. A translation app with a camera function helps a lot in the history rooms.
   - q: What is nearby?
-    a: >-
-      The Parroquia de San Miguel Arcángel is next door, and the Jardín is on
-      the doorstep. For more independence history, Dolores Hidalgo is under an
-      hour's drive away and Guanajuato's Alhóndiga de Granaditas is about 1.5
-      hours away.
+    a: The Parroquia de San Miguel Arcángel is next door, and the Jardín is on the doorstep. For more independence history, Dolores Hidalgo is under an hour's drive away and Guanajuato's Alhóndiga de Granaditas is about 1.5 hours away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-15'
+updatedDate: '2027-01-01'
 ---
 
 ## The house the town is named for
@@ -101,7 +77,7 @@ The centre is all steep cobblestones, so parking is scarce. If you are driving i
 
 ## Planning around the closed days
 
-The museum is closed Monday and Tuesday. If you are only in town early in the week, you will miss it, so plan around that. Wednesday to Sunday the doors open at 9am and close at 4:15pm, earlier than many visitors expect. Don't leave it for a late-afternoon slot.
+The museum is closed on Mondays. Published hours differ for Tuesdays and Sundays, so plan on Wednesday to Saturday, when the doors open at 9am. Don't leave it for a late-afternoon slot.
 
 - **Go early.** A 9am start puts you inside before the day-trippers from Querétaro and Mexico City fill the Jardín.
 - **Expect Spanish.** Much of the labelling is in Spanish. A translation app with camera mode makes the history galleries far more rewarding.

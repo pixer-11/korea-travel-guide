@@ -19,30 +19,23 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Lima_Peru,_Huaca_Huallamarca.jpg"
 place:
-  id: "ChIJHUCgtUTIBZER6CiMU5kxnEk"
-  name: "Huaca Huallamarca"
-  address: "esquina con avenida El Rosario y, Av. Nicolas de Ribera 201, San Isidro 15073, Peru"
+  id: ChIJHUCgtUTIBZER6CiMU5kxnEk
+  name: Huaca Huallamarca
+  address: esquina con avenida El Rosario y, Av. Nicolas de Ribera 201, San Isidro 15073, Peru
   rating: 4.4
   userRatingsTotal: 2028
-  googleMapsUrl: "https://maps.google.com/?cid=5304168995737053416&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=5304168995737053416&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: -12.0973359
   lng: -77.0404501
-  openingHours:
-    - "Monday: Closed"
-    - "Tuesday: 9:00 AM – 5:00 PM"
-    - "Wednesday: 9:00 AM – 5:00 PM"
-    - "Thursday: 9:00 AM – 5:00 PM"
-    - "Friday: 9:00 AM – 5:00 PM"
-    - "Saturday: 9:00 AM – 5:00 PM"
-    - "Sunday: Closed"
+  hoursOmitted: Sunday opening depends on the week, see the guide
 tags:
   - "lima"
   - "historic site"
-quickAnswer: Huaca Huallamarca is a restored adobe pyramid with a small site museum on the corner of Avenida Nicolás de Ribera and Avenida El Rosario in San Isidro, Lima. It's open Tuesday to Saturday, 9am–5pm, and closed Sunday and Monday. Allow 45 minutes to an hour, and pair it with a walk through the nearby El Olivar olive grove.
+quickAnswer: Huaca Huallamarca is a restored adobe pyramid with a small site museum on the corner of Avenida Nicolás de Ribera and Avenida El Rosario in San Isidro, Lima. It's open Tuesday to Saturday, 9am–5pm, and closed on Mondays and most Sundays. Allow 45 minutes to an hour, and pair it with a walk through the nearby El Olivar olive grove.
 faq:
   - q: What days is Huaca Huallamarca open?
-    a: It opens Tuesday to Saturday, 9am–5pm, and is closed on Sunday and Monday. Hours can change with the season and on public holidays, so check the Ministry of Culture listings before you go.
+    a: It opens Tuesday to Saturday and on the first Sunday of each month, 9am–5pm, and is closed on Mondays and other Sundays. Hours can change with the season and on public holidays, so check the Ministry of Culture listings before you go.
   - q: How long do I need at Huaca Huallamarca?
     a: Plan on 45 minutes to an hour to see the site museum, with its mummies and funerary bundles, and to walk the ramp to the top of the pyramid. Arrive well before the 5pm close.
   - q: How do I get to Huaca Huallamarca?
@@ -53,6 +46,7 @@ faq:
     a: Bosque El Olivar, a historic olive grove, is a few minutes' walk away. Huaca Pucllana, a much larger adobe complex in Miraflores, is a short taxi ride and makes a good second stop.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## A pyramid at a city intersection
@@ -65,7 +59,7 @@ The site is well known and consistently well rated, so don't expect to have it t
 
 ## Pan de Azúcar: the sugarloaf and its little bricks
 
-Older Limeños sometimes call the huaca Pan de Azúcar, or Sugarloaf, after its stubby pyramidal profile. The word "huaca" comes from Quechua and refers to a sacred place. In Lima it has become the everyday term for the hundreds of pre-Hispanic adobe mounds scattered through the city.
+Older Limeños sometimes call the huaca Pan de Azúcar, or Sugarloaf, after the hacienda of that name on whose land it lay. The word "huaca" comes from Quechua and refers to a sacred place. In Lima it has become the everyday term for the hundreds of pre-Hispanic adobe mounds scattered through the city.
 
 Look closely at the walls. They're built from small, handmade adobe bricks, laid in courses that you can still pick out by eye. The platforms rise in tiers, and the ramp that takes you up the front follows the line of the original access.
 
@@ -92,7 +86,7 @@ There's little shade up there. From roughly December to April, Lima's summer sun
 
 ## Getting in without wasting a trip
 
-Opening days catch more visitors out than anything else here. The site opens **Tuesday to Saturday, 9am–5pm**, and it's **closed on both Sunday and Monday**. That makes it different from a lot of Lima sightseeing, which is built around weekends. Museum hours shift through the year and on public holidays, so check the Ministry of Culture listings before you go.
+Opening days catch more visitors out than anything else here. The site opens **Tuesday to Saturday, 9am–5pm**, plus the first Sunday of each month, and it's **closed on Mondays** and other Sundays. That makes it different from a lot of Lima sightseeing, which is built around weekends. Museum hours shift through the year and on public holidays, so check the Ministry of Culture listings before you go.
 
 A few practical habits help:
 

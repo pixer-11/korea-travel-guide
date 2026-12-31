@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: san-miguel-de-allende-museo-historico-casa-de-allende
-srcHash: '9128c27095a7'
+srcHash: '3e3b748dd570'
 title: 'Museo Histórico Casa de Allende: guía de viaje de San Miguel de Allende'
 description: 'En una esquina del Jardín, junto a la Parroquia, en la Zona Centro de San Miguel de Allende, se encuentra el Museo Histórico Casa de Allende, casa natal del caudillo de la Independencia Ignacio Allende. 4.5★ (1,154 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En la Zona Centro de San Miguel de Allende, en una esquina del Jardín y junto a la Parroquia, se alza el Museo Histórico Casa de Allende, la casa donde nació el caudillo de la Independencia Ignacio Allende. Abre de miércoles a domingo, de 9am a 4:15pm, y cierra los lunes y martes. Conviene reservar para la visita entre una hora y hora y media.
+quickAnswer: En la Zona Centro de San Miguel de Allende, en una esquina del Jardín y junto a la Parroquia, se alza el Museo Histórico Casa de Allende, la casa donde nació el caudillo de la Independencia Ignacio Allende. Cierra los lunes, y lo más seguro es ir una mañana de miércoles a sábado. Conviene reservar para la visita entre una hora y hora y media.
 faq:
   - q: ¿Qué horario tiene el Museo Histórico Casa de Allende?
-    a: Abre de miércoles a domingo, de 9:00am a 4:15pm. Los lunes y martes permanece cerrado.
+    a: Los horarios publicados no coinciden. El registro de la Secretaría de Cultura de México indica de martes a sábado, de 9:00am a 5:00pm, pero también menciona la entrada gratuita los domingos. Confirme el horario antes de contar con un martes o un domingo. Los lunes permanece cerrado.
   - q: ¿Dónde se encuentra exactamente?
     a: En Cuna de Allende 1, Zona Centro. Ocupa una esquina del Jardín, la plaza principal, justo al lado de la Parroquia de San Miguel Arcángel.
   - q: ¿Cuánto tiempo hace falta para visitarlo?
@@ -47,7 +47,7 @@ Como el centro está formado por empinadas calles empedradas, cuesta mucho encon
 
 ## Cómo organizarse según los días de cierre
 
-El museo cierra los lunes y martes, de modo que si solo va a estar en la ciudad a principios de semana, no podrá visitarlo; téngalo en cuenta al planear el viaje. De miércoles a domingo abre a las 9am y cierra a las 4:15pm, antes de lo que muchos visitantes suponen. No lo deje para última hora de la tarde.
+El museo cierra los lunes. Los horarios publicados para los martes y domingos no coinciden, así que planee la visita de miércoles a sábado, cuando abre a las 9am. No lo deje para última hora de la tarde.
 
 - **Llegue temprano.** Si entra a las 9am, se adelantará a los excursionistas de Querétaro y de la Ciudad de México que llenan el Jardín a lo largo del día.
 - **Cuente con el español.** Gran parte de las cédulas están en español. Con una aplicación de traducción en modo cámara, las salas de historia se aprovechan mucho más.

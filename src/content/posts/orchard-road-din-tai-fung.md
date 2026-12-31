@@ -52,13 +52,13 @@ tags:
 quickAnswer: This branch of Din Tai Fung sits in the basement of Paragon mall at 290 Orchard Road, open daily 11am–9pm (9:15pm Fri–Sat). Come for xiao long bao with the paper-thin, exactly-pleated skins, not for a quiet meal. It's busiest 12pm–7pm on weekends. Aim for 8–9pm on a weekday, when the dining room actually empties out.
 faq:
   - q: Do I need a reservation?
-    a: No, this branch operates on a walk-in queue system with a buzzer or number called out. There's no phone booking for standard tables.
+    a: No, you can walk in and queue with a number or buzzer. This branch also takes online reservations for weekdays, made at least a day ahead; weekends and public holidays are walk-in only.
   - q: When is the quietest time to visit?
     a: Weekdays between 8pm and 9pm, just before closing, is the forecast quiet window. Weekend crowds stay fairly steady all day.
   - q: What time should I avoid on weekends?
     a: Skip noon to 7pm on Saturday and Sunday. That's the busiest stretch, with the longest queues.
   - q: How do I get there by MRT?
-    a: Take Orchard Station on the North-South Line; it connects underground directly to Paragon mall, where the restaurant sits in the basement (#B1-03).
+    a: Take the MRT to Orchard Station (North-South or Thomson-East Coast Line), leave by Exit A and follow the underground signs to Orchard Road. Paragon is about a 5-minute walk, and the restaurant is in its basement (#B1-03).
   - q: How long should I plan for a meal?
     a: Budget 45–75 minutes including a possible queue, especially at lunch or on weekends when tables turn over quickly but wait times add up.
 aiGenerated: true
@@ -71,24 +71,24 @@ heroImage:
   focus:
     x: 25
     'y': 35
-updatedDate: '2026-10-15'
+updatedDate: '2027-01-01'
 ---
 
 ## Why this branch matters
 
 Din Tai Fung was born in Taipei, but its Singapore outposts are where a lot of visitors have their first bite. The Paragon branch on Orchard Road is one of the busiest in the city, and it earns that traffic with a kitchen that still hand-pleats every basket to order.
 
-You'll spot the open kitchen before you spot a table. Through a glass wall, cooks in white caps weigh dough on small scales, fold dumpling skins with sixteen to eighteen pleats, and load bamboo steamers onto racks that seem to multiply by the minute.
+You'll spot the open kitchen before you spot a table. Through a glass wall, cooks in white caps weigh dough on small scales, fold dumpling skins with eighteen pleats, and load bamboo steamers onto racks that seem to multiply by the minute.
 
 ## Getting there
 
-The restaurant is in the basement of Paragon shopping centre, address 290 Orchard Road, unit #B1-03. The closest MRT stop is Orchard Station on the North-South Line, connected to Paragon via underground link so you barely surface into daylight.
+The restaurant is in the basement of Paragon shopping centre, address 290 Orchard Road, unit #B1-03. The closest MRT stop is Orchard Station on the North-South and Thomson-East Coast Lines. Take Exit A and follow the underground signs towards Orchard Road; Paragon is about a 5-minute walk away.
 
-If you're coming from Somerset Station on the same line, it's a ten-minute walk up Orchard Road past the malls. Either way, follow signs for Paragon's basement level once inside, Din Tai Fung is easy to find near the food hall cluster.
+If you're coming from Somerset Station on the North-South Line, it's a ten-minute walk up Orchard Road past the malls. Either way, follow signs for Paragon's basement level once inside, Din Tai Fung is easy to find near the food hall cluster.
 
 ## What to order
 
-The xiao long bao are the reason you're here, steamed soup dumplings that arrive eight to a basket, skins thin enough to see the broth shifting inside.
+The xiao long bao are the reason you're here, steamed soup dumplings that arrive in their bamboo basket, skins thin enough to see the broth shifting inside.
 
 - Original pork xiao long bao, the benchmark order
 - Crab and pork xiao long bao, richer, slightly sweet, worth the upgrade
@@ -108,7 +108,7 @@ If you can only come at lunch, arrive right at 11am. You'll beat the first wave 
 
 ## The wait, and how it works
 
-Din Tai Fung doesn't take phone reservations at most Singapore branches, including this one. You queue, take a number, and wait for a buzzer or your name to be called.
+This branch takes online reservations for weekdays (11am to 7.30pm), made at least a day ahead. Otherwise, and on weekends and public holidays, you queue, take a number, and wait for a buzzer or your name to be called.
 
 Groups of two often move faster than groups of four or more, since the dining room is dense with small tables. If the wait board shows 30+ minutes, use the time to browse Paragon's ground floor rather than stand in the doorway.
 

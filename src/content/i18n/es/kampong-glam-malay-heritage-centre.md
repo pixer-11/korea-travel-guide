@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kampong-glam-malay-heritage-centre
-srcHash: '2553224712b4'
+srcHash: 'a52f60816fbe'
 title: 'Centro del Patrimonio Malayo: guía de viaje de Kampong Glam (4.3★)'
 description: 'El Centro del Patrimonio Malayo, en Kampong Glam, se encuentra en 85 Sultan Gate, dentro del restaurado Istana Kampong Gelam, justo detrás de la Mezquita del Sultán. 4.3★ (1.807 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Centro del Patrimonio Malayo, en Kampong Glam, se encuentra en 85 Sultan Gate, dentro del restaurado Istana Kampong Gelam, justo detrás de la Mezquita del Sultán. Abre todos los días de 10:00 a 18:00 salvo los lunes, y conviene reservar entre 60 y 90 minutos para recorrer bien las galerías. Lo mejor es ir un día laborable por la mañana, cuando las salas están más vacías, y aprovechar para pasear después por Arab Street.
@@ -9,9 +9,9 @@ faq:
   - q: ¿Cuánto tiempo hay que reservar para visitar el Centro del Patrimonio Malayo?
     a: Calcule entre 60 y 90 minutos para las galerías permanentes; sume tiempo extra si hay alguna exposición temporal o actuación en el patio.
   - q: ¿Cuál es la estación de MRT más cercana?
-    a: La estación Bugis MRT (líneas East-West y Downtown), a unos cinco minutos a pie por la salida C y Victoria Street.
+    a: Lavender está a unos 10 minutos a pie. Desde Bugis (líneas East-West y Downtown), calcule unos 12 minutos por la salida C y Victoria Street.
   - q: ¿El Centro del Patrimonio Malayo abre todos los días?
-    a: Cierra los lunes. El resto de la semana, incluidos los fines de semana, funciona de 10:00 a 18:00.
+    a: Cierra los lunes. El resto de la semana, incluidos los fines de semana, funciona de 10:00 a 18:00, con último acceso a las 17:30.
   - q: ¿Cuál es el mejor momento para evitar aglomeraciones?
     a: Las mañanas de días laborables, poco después de la apertura a las 10:00, suelen ser las más tranquilas, antes de que lleguen los grupos turísticos y las visitas escolares.
   - q: ¿Qué más hay cerca para combinar con la visita?
@@ -28,7 +28,7 @@ En lugar de vitrinas con tesoros, encontrará textiles, maquetas de barcos, foto
 
 ## Cómo llegar
 
-El Centro está en el número 85 de Sultan Gate, a cinco minutos a pie de la estación Bugis MRT (líneas East-West y Downtown). Tome la salida C, suba por Victoria Street y gire hacia Sultan Gate en cuanto vea la cúpula dorada de la Mezquita del Sultán.
+El Centro está en el número 85 de Sultan Gate, a unos 12 minutos a pie de la estación Bugis MRT (líneas East-West y Downtown) o a 10 minutos de la estación Lavender MRT. Desde Bugis, tome la salida C, suba por Victoria Street y gire hacia Sultan Gate en cuanto vea la cúpula dorada de la Mezquita del Sultán.
 
 Por el camino pasará junto a shophouses, tiendas de telas y el patio de la mezquita: vale la pena recorrerlo con calma en lugar de apresurarse. Varias líneas de autobús que circulan por Victoria Street y North Bridge Road también paran a pocos minutos a pie.
 
@@ -42,7 +42,7 @@ Empiece por las galerías de la planta baja, que narran la historia del Istana y
 
 ## Cuándo ir
 
-El Centro cierra los lunes, así que conviene tenerlo en cuenta al planear un día en Kampong Glam. El resto de la semana, incluidos los fines de semana, abre de 10:00 a 18:00.
+El Centro cierra los lunes, así que conviene tenerlo en cuenta al planear un día en Kampong Glam. El resto de la semana, incluidos los fines de semana, abre de 10:00 a 18:00, con último acceso a las 17:30.
 
 Las mañanas de días laborables, poco después de la apertura, suelen ser el momento más tranquilo, ya que los grupos escolares y turísticos llegan más tarde. Dado el calor de Singapur y los chubascos vespertinos, una parada en un museo con aire acondicionado resulta un descanso natural a mediodía si se está recorriendo el barrio a pie.
 

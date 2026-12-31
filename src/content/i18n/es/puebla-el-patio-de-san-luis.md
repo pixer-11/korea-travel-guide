@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: puebla-el-patio-de-san-luis
-srcHash: 'e04504ec7375'
+srcHash: '24749e0cb5c9'
 title: 'EL PATIO DE SAN LUIS: dónde comer en Puebla (4.1★)'
 description: EL PATIO DE SAN LUIS es un restaurante mexicano de precio medio en la Av. 10 Ote. 2, en el centro histórico de Puebla, con 4.1★ (1,905 reseñas). Opiniones de los visitantes, horarios y consejos.
 quickAnswer: EL PATIO DE SAN LUIS es un restaurante mexicano de precio medio situado en Av. 10 Ote. 2, en el Centro histórico de Puebla, a unas cinco cuadras al norte del Zócalo y muy cerca de la Calle 5 de Mayo. Abre todos los días de 10am a 8pm, salvo los domingos, cuando cierra a las 7pm. Entre semana hay calma a cualquier hora; los fines de semana, en cambio, se llena entre la 1pm y las 6pm, así que conviene evitar esa franja.
@@ -28,7 +28,7 @@ No es ningún secreto: se trata de una dirección conocida y con abundantes rese
 
 ## Cómo leer una carta en Puebla
 
-El local figura simplemente como restaurante mexicano, así que conviene consultar la carta impresa para saber qué se ofrece cada día. Aun así, Puebla es una de las grandes capitales gastronómicas de México, y sus platos típicos aparecen en las cartas de todo el centro antiguo. Estos son los nombres que vale la pena conocer:
+El restaurante sirve cocina tradicional poblana, con mole poblano, chalupas y chiles en nogada de temporada. Para lo demás, conviene consultar la carta impresa. Puebla es una de las grandes capitales gastronómicas de México, y sus platos típicos aparecen en las cartas de todo el centro antiguo. Estos son los nombres que vale la pena conocer:
 
 - **Mole poblano**: la salsa oscura de chiles, especias y chocolate que Puebla reivindica como propia; suele servirse sobre pollo o guajolote.
 - **Chiles en nogada**: chile poblano relleno, bañado en una salsa cremosa de nuez y adornado con granos de granada. Es un plato de temporada, sobre todo de agosto y septiembre.

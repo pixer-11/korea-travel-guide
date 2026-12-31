@@ -106,7 +106,7 @@ faq:
       look at them from the lane and ask before photographing people.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-05'
+updatedDate: '2027-01-01'
 ---
 
 ## Red brick, green shutters, washing lines
@@ -120,7 +120,7 @@ Today the blocks belong to one of Kolkata's last concentrated Anglo-Indian commu
 The enclave sits between Bentinck Street and Chittaranjan Avenue, close to Bowbazar's rows of gold jewellery shops. The easiest arrival is by metro:
 
 - **Central** (Blue Line): the shortest walk, crossing Bowbazar Street.
-- **Chandni Chowk** (Blue Line): a slightly longer walk south through the electronics market.
+- **Chandni Chowk** (Blue Line): a slightly longer walk through the electronics market.
 - **Esplanade**: a longer walk, but it links easily with the rest of a central Kolkata day.
 
 The lane itself takes 30 to 45 minutes to explore slowly. The old Chinatown at Tiretti Bazaar is only a few streets north, and its early-morning Chinese breakfast stalls pair naturally with a morning visit here. Lalbazar, the colonial-era police headquarters, is also within walking distance.

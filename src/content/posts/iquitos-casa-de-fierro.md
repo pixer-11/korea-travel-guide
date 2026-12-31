@@ -53,15 +53,16 @@ faq:
   - q: Where exactly is Casa de Fierro in Iquitos?
     a: It's at Jirón Putumayo 182, on the corner of the Plaza de Armas in central Iquitos, a block from the Malecón Tarapacá riverfront and across the square from the cathedral, Iglesia Matriz.
   - q: Can I go inside Casa de Fierro?
-    a: The building is now a restaurant, so going inside generally means eating or having a drink there. It opens Monday to Saturday, 11am to 10pm, and is closed on Sundays. The iron facade can be seen from the plaza at any time.
+    a: The restaurant is on the upper floor, so going upstairs generally means eating or having a drink there. It opens Monday to Saturday, 11am to 10pm, and is closed on Sundays. The iron facade can be seen from the plaza at any time.
   - q: Did Gustave Eiffel really design it?
-    a: It's widely attributed to Eiffel, and that's the story told locally. Historians have debated the attribution, though, and there's no firm documentation tying him personally to this house. It's safest to call it an Eiffel-attributed prefabricated iron building from the rubber-boom era.
+    a: It's widely attributed to Eiffel, and that's the story told locally. Historians have debated the attribution, though, and there's no firm documentation tying him personally to this house. Research published since 2011 traces this rubber-boom house to the Belgian workshops of Les Forges d'Aiseau.
   - q: How long should I spend there?
     a: About 20 minutes covers the exterior and its bolted iron panels. Allow an hour or more if you eat inside, and add one to two hours to walk the malecón and the tiled rubber-boom mansions nearby.
   - q: How do I get there?
     a: From most central hotels it's a short walk to the Plaza de Armas. From elsewhere in the city, take a mototaxi and ask for 'Plaza de Armas, Casa de Fierro', agreeing the fare before you set off since there are no meters.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 Stand on the Plaza de Armas in Iquitos and look for the building that doesn't fit. It sits among plaster, stucco and tiled facades, and it is made of metal sheets held together with rows of bolts. That's Casa de Fierro, the Iron House. It's a kit building that crossed an ocean and then travelled up the Amazon, and today it stands at the corner of Jirón Putumayo.
@@ -76,7 +77,7 @@ The usual version of the story is that it was bought at the 1889 Paris Expositio
 
 ## The Eiffel question
 
-The building's fame rests on one name: Gustave Eiffel, the engineer behind the Paris tower. Signs, guidebooks and local tellings credit the design to his workshop, and that attribution is part of the appeal. It's also worth knowing that historians have long debated it. No firm paper trail ties Eiffel personally to this house, and other prefabricated iron buildings of the era carry similar stories.
+The building's fame rests on one name: Gustave Eiffel, the engineer behind the Paris tower. Signs, guidebooks and local tellings credit the design to his workshop, and that attribution is part of the appeal. It's also worth knowing that historians have long debated it. Research published since 2011 traces the house to the Belgian workshops of Les Forges d'Aiseau, not to Eiffel.
 
 So treat the Eiffel connection as the legend the building lives with rather than settled fact. The real interest lies elsewhere anyway. This is an industrial European product, designed for quick assembly, put up on a jungle riverbank. Seeing that up close is what you came for.
 
@@ -93,7 +94,7 @@ That last point matters. Iquitos is hot and humid all year, and a metal skin is 
 
 ## Eating inside the Iron House
 
-Today the building is a restaurant, so seeing the interior usually means sitting down for a meal or a drink. It opens Monday to Saturday from 11am to 10pm. It is closed on Sundays, so a weekend visitor should come on Saturday.
+Today a restaurant occupies the upper floor, so seeing inside usually means sitting down for a meal or a drink. It opens Monday to Saturday from 11am to 10pm. It is closed on Sundays, so a weekend visitor should come on Saturday.
 
 Lunch is a natural fit with a morning spent around the plaza and the riverfront. An early evening table works too, once the worst of the heat has passed. Menus change. Check the posted menu at the door before you sit down, and don't expect a museum. Be clear that you're coming for the building and the view of the square, then judge the food on its own merits.
 
@@ -101,7 +102,7 @@ Lunch is a natural fit with a morning spent around the plaza and the riverfront.
 
 The building is open to the street, so walking up and asking for a table is the normal approach. Here's what helps:
 
-- **Say what you want:** "una mesa para dos" gets you seated. If you'd like the balcony side, point and ask "¿arriba?" (upstairs?).
+- **Say what you want:** "una mesa para dos" gets you seated. If you'd like the balcony side, ask for "una mesa en el balcón".
 - **Carry soles in cash:** cash is common across central Iquitos. Ask before ordering whether cards are accepted that day rather than assuming.
 - **Tipping:** at sit-down restaurants in Peru, many diners leave roughly ten percent when service isn't already on the bill. Check the receipt first.
 - **Photos:** shooting the facade from the plaza is fine at any time. Inside, you're in a working dining room, so be considerate of other tables.

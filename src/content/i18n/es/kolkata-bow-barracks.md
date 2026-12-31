@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kolkata-bow-barracks
-srcHash: '7bd1e37d8a7d'
+srcHash: '4114332d18a0'
 title: 'Bow Barracks: guía de viaje de Calcuta (4.5★)'
 description: En Bow Street, en pleno centro de Calcuta, se esconde Bow Barracks, un pequeño barrio residencial angloindio a pocos minutos a pie de Bowbazar y de la estación de metro Central. Con 4.5★ (1,557 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: En Bow Street, en pleno centro de Calcuta, se encuentra Bow Barracks, un pequeño barrio residencial angloindio situado a pocos minutos a pie de Bowbazar y de la estación de metro Central. Sus bloques de ladrillo rojo pueden recorrerse a cualquier hora. Todos los días, la calma reina entre las 7am y las 10am. La mayor afluencia llega los fines de semana, de 1pm a 11pm, y el ambiente más animado se vive durante la semana de Navidad.
@@ -29,7 +29,7 @@ Hoy en estos bloques vive una de las últimas comunidades angloindias de Calcuta
 El barrio queda entre Bentinck Street y Chittaranjan Avenue, muy cerca de las hileras de joyerías de oro de Bowbazar. Lo más cómodo es llegar en metro:
 
 - **Central** (Línea Azul): desde aquí el paseo es el más corto; basta con cruzar Bowbazar Street.
-- **Chandni Chowk** (Línea Azul): el trayecto es algo más largo y discurre hacia el sur atravesando el mercado de electrónica.
+- **Chandni Chowk** (Línea Azul): el trayecto es algo más largo y discurre atravesando el mercado de electrónica.
 - **Esplanade**: queda más lejos, pero permite enlazar sin dificultad con el resto de una jornada por el centro de Calcuta.
 
 Para recorrer el callejón sin prisas bastan entre 30 y 45 minutos. Apenas unas calles al norte se encuentra el antiguo barrio chino de Tiretti Bazaar, cuyos puestos de desayuno chino madrugadores son el complemento ideal de una visita matinal a Bow Barracks. También puede llegarse a pie a Lalbazar, la sede de la policía de la época colonial.

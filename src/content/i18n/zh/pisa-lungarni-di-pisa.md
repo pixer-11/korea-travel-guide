@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: pisa-lungarni-di-pisa
-srcHash: '3aea3b826ce9'
+srcHash: 'e009d2a7a8dd'
 title: 比萨阿诺河滨河大道（Lungarni di Pisa）旅行指南（4.7★）
 description: 比萨阿诺河滨河大道沿阿诺河两岸穿过比萨市中心，以中桥为中点，从比萨中央火车站步行约15分钟即到。综合评分4.7★（1,295条评价），这里汇总了游客评价、开放时间和实用建议。
 quickAnswer: 比萨阿诺河滨河大道（Lungarni di Pisa）是比萨市中心阿诺河两岸的沿河街道，中点是中桥（Ponte di Mezzo），从比萨中央火车站（Pisa Centrale）步行过来约需15分钟。这里全天开放，散步无需付费。据预测，周末下午5点到晚上11点人最多，所以最好挑工作日，从傍晚一直走到天黑。
@@ -40,7 +40,7 @@ faq:
 
 - **斯皮纳圣母教堂**（Santa Maria della Spina）是甘巴科尔蒂滨河路上的一座哥特式小教堂，几乎紧贴水边，屋顶上尖塔林立。
 - **蓝宫**（Palazzo Blu）同样位于甘巴科尔蒂滨河路，外墙漆成浓烈的蓝色，如今是一处展览空间。
-- **兰弗兰基宫**（Palazzo Lanfranchi）在北岸，也是一座面朝河水的博物馆建筑。
+- **兰弗兰基宫**（Palazzo Lanfranchi）在南岸，也是一座面朝河水的博物馆建筑。
 - **城堡要塞（Cittadella）和圭尔夫塔**（Torre Guelfa）在西端，古老的防御工事就在那里与阿诺河相接。
 - **班基凉廊**位于中桥南端桥头，是一座敞开的拱廊。
 

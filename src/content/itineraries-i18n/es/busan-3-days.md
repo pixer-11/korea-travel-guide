@@ -2,10 +2,10 @@
 lang: es
 slug: busan-3-days
 sourceHash: e80d25e44719feb98e661173eee40cbe842dae40
-sourceText: 6373858ea078f8ff3aa0ebe4d59efb7a274aec2e
+sourceText: 26c83b02b653749f3aedbe9951aade6a8780c752
 title: 'Itinerario de 3 días por Busan: mercados, costa y aldeas de montaña'
 description: Contemple el puerto de Busan, recorra el Mercado Gukje y suba por los callejones de Gamcheon Culture Village. Siga la costa hasta Haeundae y dedique el último día al templo sobre los acantilados, el puerto pesquero de Cheongsapo y el Mercado Tradicional de Haeundae.
-quickAnswer: Empiece en la Torre de Busan y el Parque Yongdusan y pase la tarde en el Mercado Gukje y Gamcheon Culture Village. El segundo día camine sobre el mar en el Mirador Oryukdo Skywalk, vea arte contemporáneo en MUSEUM 1 y pase la tarde-noche en la playa de Haeundae. El tercero visite el Templo Haedong Yonggungsa, recorra Cheongsapo por la tarde y cene en el Mercado Tradicional de Haeundae.
+quickAnswer: Empiece en la Torre de Busan y el Parque Yongdusan y pase la tarde en el Mercado Gukje y Gamcheon Culture Village. El segundo día camine sobre el mar en el Mirador Oryukdo Skywalk, vea arte digital en MUSEUM 1 y pase la tarde-noche en la playa de Haeundae. El tercero visite el Templo Haedong Yonggungsa, recorra Cheongsapo por la tarde y cene en el Mercado Tradicional de Haeundae.
 faq:
   - q: ¿Cómo me conviene moverme por Busan?
     a: Camine desde la Torre de Busan por el Parque Yongdusan hasta el Mercado Gukje. Desde allí, tome transporte público o un taxi hasta Gamcheon Culture Village. Para los trayectos largos del segundo y tercer día, también le conviene usar transporte público o taxi.
@@ -21,7 +21,7 @@ days:
   - label: Vistas al puerto, Mercado Gukje y laderas de Gamcheon
     intro: Contemple el puerto desde la Torre de Busan y pase el resto de la mañana caminando por el Parque Yongdusan. Por la tarde recorra los puestos del Mercado Gukje y siga hasta Gamcheon Culture Village para ver cómo la luz suave ilumina los tejados de la ladera.
   - label: Del Mirador Oryukdo Skywalk a la playa de Haeundae
-    intro: Por la mañana, camine sobre el mar en el Mirador Oryukdo Skywalk, en Nam-gu. Dedique la tarde al arte y al diseño contemporáneos en MUSEUM 1, en Centum City. Al anochecer, pasee por la playa y el paseo marítimo de Haeundae.
+    intro: Por la mañana, camine sobre el mar en el Mirador Oryukdo Skywalk, en Nam-gu. Dedique la tarde al arte digital en MUSEUM 1, en Centum City. Al anochecer, pasee por la playa y el paseo marítimo de Haeundae.
   - label: Templo en el acantilado, Cheongsapo y cena en el mercado
     intro: Empiece la mañana sobre las olas en el Templo Haedong Yonggungsa, en Gijang. Pase la tarde entre el puerto pesquero y la pasarela sobre el mar de Cheongsapo. Por la noche, pruebe la comida callejera del Mercado Tradicional de Haeundae.
 whys:

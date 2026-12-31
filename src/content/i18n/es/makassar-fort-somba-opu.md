@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: makassar-fort-somba-opu
-srcHash: 'b9957ec3ef0d'
+srcHash: 'bde04dea1326'
 title: 'Fuerte Somba Opu: Guía de viaje de Makassar (4,3★)'
-description: 'El Fuerte Somba Opu se encuentra en Barombong, al suroeste de Makassar: una reconstrucción de un fuerte del siglo XVI que fue sede del Sultanato de Gowa. 4,3★ (1.020 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: 'El Fuerte Somba Opu se encuentra en Barombong, al suroeste de Makassar: una reconstrucción de un fuerte del siglo XVI que fue sede del Sultanato de Gowa. Pasa bastante desapercibido en comparación con el Fuerte Rotterdam. Abre todos los días desde las 9:00 (hasta las 22:00 la mayoría de las noches, y hasta medianoche los sábados), y las horas más tranquilas son las mañanas de días laborables, entre las 9:00 y el mediodía. Conviene reservar entre una hora y una hora y media para recorrer las murallas y los terrenos.'
+description: 'El Fuerte Somba Opu se encuentra en Barombong, en el distrito de Gowa, justo al sur de Makassar: una reconstrucción de un fuerte del siglo XVI que fue sede del Sultanato de Gowa. 4,3★ (1.020 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: 'El Fuerte Somba Opu se encuentra en Barombong, en el distrito de Gowa, justo al sur de Makassar: una reconstrucción de un fuerte del siglo XVI que fue sede del Sultanato de Gowa. Pasa bastante desapercibido en comparación con el Fuerte Rotterdam. Abre todos los días desde las 9:00 (hasta las 22:00 la mayoría de las noches, y hasta medianoche los sábados), y las horas más tranquilas son las mañanas de días laborables, entre las 9:00 y el mediodía. Conviene reservar entre una hora y una hora y media para recorrer las murallas y los terrenos.'
 faq:
   - q: ¿Dónde está exactamente el Fuerte Somba Opu?
-    a: Se ubica en Jl. Daeng Tata, en Barombong, en el extremo suroccidental de Makassar, cerca de la playa de Losari y a unos 30-45 minutos en coche o mototaxi desde el centro.
+    a: Se ubica en Jl. Daeng Tata, en Barombong, distrito de Gowa, a unos 7 km al sur del centro de Makassar y a unos 30-45 minutos en coche o mototaxi.
   - q: ¿Cuál es el horario de apertura?
     a: Abre todos los días desde las 9:00 y cierra a las 22:00 la mayoría de las noches, permaneciendo abierto hasta medianoche los sábados. Conviene confirmar el horario antes de ir, especialmente en fechas festivas.
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
@@ -42,7 +42,7 @@ Los fines de semana también suele haber bastante calma durante la mayor parte d
 
 ## Cómo llegar
 
-El Fuerte Somba Opu está en Jl. Daeng Tata, en Barombong, en el extremo suroccidental de Makassar, lo bastante cerca de la playa de Losari y de la costa como para que muchos visitantes combinen ambas visitas en una misma salida. No existe una línea de autobús público directa que resulte práctica para la mayoría de los viajeros, así que la opción más viable desde el centro de Makassar es ir en coche, en mototaxi (Gojek o Grab) o con un conductor contratado.
+El Fuerte Somba Opu está en Jl. Daeng Tata, en Barombong, a unos 7 km al sur del centro de Makassar. No existe una línea de autobús público directa que resulte práctica para la mayoría de los viajeros, así que la opción más viable desde el centro de Makassar es ir en coche, en mototaxi (Gojek o Grab) o con un conductor contratado.
 
 El trayecto desde el centro dura entre 30 y 45 minutos aproximadamente, dependiendo del tráfico, y puede alargarse en hora punta por la Jl. Metro Tanjung Bunga. El estacionamiento es informal pero abundante justo a las afueras de las murallas.
 
@@ -54,4 +54,4 @@ Hay poca sombra una vez que uno se aleja de las casas sobre pilotes y de la lín
 
 No hay restricciones para fotografiar, y las murallas de ladrillo frente al estrecho ofrecen una de las mejores panorámicas de Makassar, sobre todo cerca del atardecer, gracias a que el sitio permanece abierto hasta tarde. Si se visita un sábado por la tarde-noche, lo más probable es encontrar familias locales de picnic sobre el césped en lugar de turistas con cámaras, ya que este sigue siendo un lugar que los habitantes de la zona usan más para el ocio que los visitantes para hacer turismo.
 
-Conviene combinar la visita con una parada en la cercana playa de Losari o en el Trans Studio Mall durante la misma salida hacia el oeste de la ciudad, ya que desplazarse a Barombong solo para esto consume más tiempo del que realmente justifica la visita al fuerte. Es recomendable confirmar el horario antes de salir, sobre todo en fechas festivas, ya que los horarios publicados pueden cambiar.
+Conviene combinar la visita con una parada en la playa de Losari o en el Trans Studio Mall a la ida o a la vuelta, ya que desplazarse a Barombong solo para esto consume más tiempo del que realmente justifica la visita al fuerte. Es recomendable confirmar el horario antes de salir, sobre todo en fechas festivas, ya que los horarios publicados pueden cambiar.

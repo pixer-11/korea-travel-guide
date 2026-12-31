@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: puerto-princesa-immaculate-conception-cathedral
-srcHash: 'e858d2a61bb9'
+srcHash: '764b9bfab1e2'
 title: 'Catedral de la Inmaculada Concepción: guía de viaje de Puerto Princesa'
 description: 'La Catedral de la Inmaculada Concepción se encuentra en plena Rizal Avenue, en el corazón de Puerto Princesa, así que es fácil sumarla a un paseo por el centro. 4.6★ (1,230 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: La Catedral de la Inmaculada Concepción se encuentra en plena Rizal Avenue, en el corazón de Puerto Princesa, así que es fácil sumarla a un paseo por el centro. La visita toma entre 15 y 20 minutos, salvo que haya misa, y la fachada blanca de doble torre bien vale la parada aunque solo te quedes un rato mirándola desde afuera. Las mañanas de días de semana son el momento más tranquilo para verla sin que haya un servicio religioso en curso.
+quickAnswer: La Catedral de la Inmaculada Concepción se encuentra en plena Rizal Avenue, en el corazón de Puerto Princesa, así que es fácil sumarla a un paseo por el centro. La visita toma entre 15 y 20 minutos, salvo que haya misa, y la fachada de doble torre bien vale la parada aunque solo te quedes un rato mirándola desde afuera. Las mañanas de días de semana son el momento más tranquilo para verla sin que haya un servicio religioso en curso.
 faq:
   - q: ¿Hay que pagar entrada para visitar la catedral?
     a: No, es una parroquia activa de entrada gratuita. Las donaciones son bienvenidas, pero no obligatorias.
@@ -18,11 +18,11 @@ faq:
     a: Ropa modesta que cubra hombros y rodillas, como en cualquier iglesia activa de Filipinas. Las chanclas están permitidas, las musculosas no.
 ---
 
-Antes de ver el cartel con el nombre de la calle, ya se distinguen las dos torres blancas. Rizal Avenue serpentea entre bancos, tiendas sari-sari y paradas de jeepney, y de pronto la fachada de la catedral se abre como un botón de pausa en medio del ruido de la ciudad.
+Antes de ver el cartel con el nombre de la calle, ya se distinguen las dos torres. Rizal Avenue serpentea entre bancos, tiendas sari-sari y paradas de jeepney, y de pronto la fachada de la catedral se abre como un botón de pausa en medio del ruido de la ciudad.
 
 ## Por qué ir
 
-No se trata de una catedral imponente repleta de altares dorados. Es austera, blanca, casi sencilla, y precisamente ahí está su encanto. Las dos torres del campanario enmarcan un frontón simple, y frente a ellas se alza una estatua de la Virgen María, curtida por el sol y el aire salado de Palawan.
+No se trata de una catedral imponente repleta de altares dorados. Es austera, casi sencilla, y precisamente ahí está su encanto. Las dos torres del campanario enmarcan un frontón simple, y frente a ellas se alza una estatua de la Virgen María, curtida por el sol y el aire salado de Palawan.
 
 Al entrar, lo primero que se nota es el cambio de temperatura. Los muros gruesos y los techos altos mantienen a raya el calor tropical, y la sobriedad del interior —paredes desnudas, bancos simples, luz que se filtra por ventanas modestas— transmite más la sensación de un lugar donde la gente realmente reza que la de un simple decorado para fotos.
 
@@ -34,7 +34,7 @@ La mayoría de los viajeros la combinan con un paseo por la propia Rizal Avenue,
 
 ## Qué ver
 
-La fachada es la gran protagonista: dos torres simétricas, un exterior blanqueado que a mediodía brilla casi azulado, y líneas de un barroco discreto que remiten a las raíces coloniales españolas comunes en las iglesias de Palawan.
+La fachada es la gran protagonista: dos torres simétricas, un exterior celeste y líneas neogóticas. La primera misa en este lugar se celebró en 1872, y la iglesia actual se terminó en 1961.
 
 En el interior, vale la pena fijarse en:
 
@@ -58,4 +58,4 @@ Si hay misa en curso, entra en silencio por la parte de atrás en lugar de avanz
 
 No hay entrada ni fila de tickets, así que no hay multitudes que "esquivar" salvo los horarios de misa. A media mañana entre semana suele haber tranquilidad suficiente para recorrer el lugar con calma.
 
-Al ser conocida pero no masificada, normalmente se puede disfrutar de unos minutos de paz aquí incluso a mitad de semana, sin necesidad de planear demasiado. Para completar una mañana en el centro de Puerto Princesa, se puede combinar la visita con una caminata corta hasta la cercana Plaza Cuartel, a solo cinco minutos a pie.
+Al ser conocida pero no masificada, normalmente se puede disfrutar de unos minutos de paz aquí incluso a mitad de semana, sin necesidad de planear demasiado. Para completar una mañana en el centro de Puerto Princesa, se puede combinar la visita con la Plaza Cuartel, justo al lado de la catedral.

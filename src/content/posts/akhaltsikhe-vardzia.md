@@ -33,21 +33,21 @@ place:
 tags:
   - akhaltsikhe
   - historic site
-quickAnswer: Vardzia is a 12th-century cave monastery cut into the cliffs of Erusheti Mountain above the Mtkvari River, roughly 1–1.5 hours' drive south of Akhaltsikhe via Aspindza. It opens at 10am and closes at 7pm from May to September, 6pm in March and April and from 1 October to 14 November, and 5pm from 15 November to the end of February. Confirm opening before a Monday visit. Allow 2–3 hours on the cliff, and arrive near opening to get ahead of the tour groups.
+quickAnswer: Vardzia is a 12th-century cave monastery cut into the cliffs of Erusheti Mountain above the Mtkvari River, roughly 1–1.5 hours' drive south of Akhaltsikhe via Aspindza. It opens at 10am and closes at 7pm from May to September, 6pm in March and April and from 1 October to 14 November, and 5pm from 15 November to the end of February. Confirm opening before a Monday visit. The last part of the cliff route closed after a rockfall in May 2026, so ask at the ticket office how far you can go. Allow 2–3 hours for the full route, and arrive near opening to get ahead of the tour groups.
 faq:
   - q: How do I get to Vardzia from Akhaltsikhe?
     a: Drive or take a taxi south through Aspindza along the Mtkvari gorge, roughly 1–1.5 hours. Marshrutkas leave from Akhaltsikhe bus station, but departures are few, so confirm the return time before you set off.
   - q: When is the best time of day to visit Vardzia?
     a: Arrive close to the 10am opening. Day tours from Tbilisi and Borjomi usually arrive later in the morning, and late afternoon tends to thin out as they leave. Hours are from 10am to 7pm from May to September, from 10am to 6pm in March and April and from 1 October to 14 November, and from 10am to 5pm from 15 November to the end of February. Confirm opening before a Monday visit.
   - q: How long should I spend at Vardzia?
-    a: Allow 2–3 hours for the cliff route, the Church of the Dormition and the tunnel descent. Add about 45 minutes if you stop at Khertvisi Fortress on the way.
+    a: Allow 2–3 hours for the full cliff route and the Church of the Dormition, or less if the last part is still closed after the rockfall. Add about 45 minutes if you stop at Khertvisi Fortress on the way.
   - q: Is there a dress code at Vardzia?
     a: Yes. It is still a working monastery. Cover your shoulders and knees, and women should bring a scarf to cover their heads inside the church.
   - q: Is Vardzia physically demanding?
-    a: Moderately. Expect steep, uneven stairs, little shade on the cliff face and a narrow, dark tunnel near the end. Wear shoes with grip, carry water and keep a torch handy.
+    a: Moderately. Expect steep, uneven stairs, little shade on the cliff face and narrow, dark tunnels. Wear shoes with grip, carry water and keep a torch handy.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 ---
 
 ## A city stacked into the rock
@@ -100,13 +100,15 @@ Vardzia is one of the most visited sites in southern Georgia. Plan around the gr
 
 **Buy tickets at the office at the base.** The current price is posted there. Ask at the counter whether audio guides or local guides are available that day; a guide brings the water system and the defensive tunnels to life.
 
-**Pace the climb.** Stairs are steep and uneven, railings are basic, and the cliff path offers little shade. Bring water and wear shoes with grip. The final stretch runs through a tight, low tunnel carved in the rock. It is dark and best taken slowly, so use your phone torch.
+**Pace the climb.** Stairs are steep and uneven, railings are basic, and the cliff path offers little shade. Bring water and wear shoes with grip. The tunnels are tight, low and dark, so take them slowly and use your phone torch.
+
+**Ask how far the route goes.** A rockfall on 27 May 2026 damaged the path near the so-called Secret Tunnel, and the end of the route was closed. In September 2026 the walk stopped shortly after the Church of the Dormition, about halfway, and visitors went back the way they came. No reopening date had been given.
 
 ## Timing your day
 
 The site opens at 10am and closes at 7pm from May to September, 6pm in March and April and from 1 October to 14 November, and 5pm from 15 November to the end of February. Confirm opening before driving out on a Monday.
 
-Allow 2–3 hours to walk the full route, step into the church and come down without rushing. Add travel time and a stop on the way, and Vardzia fills most of a day from Akhaltsikhe.
+Allow 2–3 hours to walk the full route when it is open, step into the church and come down without rushing. Add travel time and a stop on the way, and Vardzia fills most of a day from Akhaltsikhe.
 
 Spring and autumn are the most comfortable seasons for the climb. In high summer, the exposed rock holds the heat, so the morning slot matters more. In winter, ice can make the steps slippery; check conditions locally first.
 
@@ -115,7 +117,7 @@ Spring and autumn are the most comfortable seasons for the climb. In high summer
 Three places make the trip fuller.
 
 - **Khertvisi Fortress** stands on a rocky spur where two rivers meet, right beside the road to Vardzia. It is one of Georgia's oldest surviving fortresses and takes 30–45 minutes to climb and explore.
-- **Vanis Kvabebi** is an older cave monastery a short distance before Vardzia, on the opposite bank of the Mtkvari. It is smaller and steeper, with a defensive wall running across the cliff.
+- **Vanis Kvabebi** is an older cave monastery a short distance before Vardzia, on the opposite bank of the Mtkvari. It is smaller and steeper, with a defensive wall running across the cliff. It has been reported closed to visitors for some years because of the risk of rockfall, so expect to see it from below.
 - **Rabati Castle** in Akhaltsikhe is a heavily restored fortress complex with a mosque, church and synagogue-era quarter inside its walls. It works well as an evening walk once you are back.
 
 If you are staying in Akhaltsikhe for two nights, give Vardzia and Khertvisi one day. Save Rabati and the forested **Sapara Monastery** for the other.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: macau-a-ma-temple
-srcHash: '9596186d4b54'
+srcHash: '01ef3310fecd'
 title: 'Templo de A-Ma: guía de viaje de Macao (4.4★)'
 description: En Barra, en el extremo sur de la península de Macao, se alza el templo de A-Ma, el más antiguo de la ciudad, levantado en 1488 en honor de la diosa del mar A-Ma. Con 4.4★ (1,989 reseñas), le contamos qué opinan los visitantes, cuál es su horario y algunos consejos.
 quickAnswer: En Barra, en el extremo sur de la península de Macao, se alza el templo de A-Ma, el más antiguo de la ciudad, levantado en 1488 en honor de la diosa del mar A-Ma. Abre todos los días de 7am a 6pm. Lo ideal es acudir entre semana de 7am a 10am, o de 7am a 9am los fines de semana. Conviene evitar los fines de semana de 11am a 5pm, cuando sus estrechos senderos de ladera registran la mayor afluencia.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cómo se llega al templo de A-Ma?
     a: Hay que dirigirse a Barra, en el extremo sur de la península de Macao. Cerca se encuentra la estación de Barra del Metro Ligero de Macao, muchos autobuses tienen allí su final de trayecto y, desde la plaza del Senado, se llega a pie en unos 25 a 30 minutos atravesando el barrio antiguo.
   - q: ¿Cuánto tiempo conviene dedicarle?
-    a: Calcule entre 45 minutos y una hora para subir por todos los pabellones. Si además visita el Museo Marítimo, situado al otro lado de la plaza, sume alrededor de una hora más.
+    a: Calcule entre 45 minutos y una hora para subir por todos los pabellones. Si además visita el Museo Marítimo, situado al otro lado de la plaza y cerrado los martes, sume alrededor de una hora más.
   - q: ¿Hay que seguir alguna norma de vestimenta o de comportamiento?
     a: No existe una norma estricta de vestimenta, pero vestir con recato es una muestra de cortesía. Pase por encima de los umbrales elevados en lugar de pisarlos, no señale las estatuas de las deidades y pida permiso antes de fotografiar a las personas que están rezando.
 ---
@@ -68,8 +68,8 @@ Junto a los santuarios principales hay cajas de donativos. Contribuir es totalme
 
 ## Para quedarse un rato más en Barra
 
-No vuelva directamente a los casinos. Justo al otro lado del Largo da Barra se encuentra el **Museo Marítimo de Macao**, que narra la historia marinera que da sentido al templo: los juncos chinos, la navegación portuguesa y la vida de los pescadores a quienes A-Ma debía proteger.
+No vuelva directamente a los casinos. Justo al otro lado del Largo da Barra se encuentra el **Museo Marítimo de Macao** (cierra los martes), que narra la historia marinera que da sentido al templo: los juncos chinos, la navegación portuguesa y la vida de los pescadores a quienes A-Ma debía proteger.
 
-A pocos minutos cuesta arriba se halla el **Cuartel de los Moros**, un edificio porticado de color amarillo pálido de la década de 1870 que hoy alberga la Administración Marítima; por lo general, se puede pasear por su galería. Un poco más adelante está la **Casa del Mandarín**, la gran residencia con patio del pensador Zheng Guanying.
+A pocos minutos cuesta arriba se halla el **Cuartel de los Moros**, un edificio porticado de color amarillo pálido de la década de 1870 que hoy alberga la Administración Marítima; por lo general, se puede pasear por su galería. Un poco más adelante está la **Casa del Mandarín** (cierra los miércoles), la gran residencia con patio del pensador Zheng Guanying.
 
 Barra es, además, un buen sitio para probar la cocina macaense. En las calles situadas justo detrás de la plaza hay varios restaurantes macaenses y portugueses, de modo que resulta fácil parar a almorzar tras una visita matinal al templo.

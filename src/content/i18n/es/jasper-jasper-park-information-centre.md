@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jasper-jasper-park-information-centre
-srcHash: '1a65657a746d'
+srcHash: '41d4ee515f76'
 title: 'Centro de Información del Parque de Jasper: guía de viaje (4.6★)'
 description: En el centro de Jasper (Alberta), en el número 500 de Connaught Drive, se alza un edificio de piedra y madera donde el personal de Parques de Canadá y de la oficina de turismo local informa sobre el estado de los senderos y entrega mapas y pases para el Parque Nacional de Jasper. Con una valoración de 4.6★ (3,066 reseñas), le contamos qué opinan los visitantes, cuáles son los horarios y algunos consejos prácticos.
 quickAnswer: En el centro de Jasper (Alberta), en el número 500 de Connaught Drive, se encuentra el Centro de Información del Parque de Jasper (Jasper Park Information Centre). En este edificio de piedra y madera, el personal de Parques de Canadá y de la oficina de turismo local informa sobre el estado de los senderos y proporciona mapas y pases para el Parque Nacional de Jasper. Tanto entre semana como en fin de semana, la franja más tranquila va de 9am a 10am, mientras que conviene evitar las tardes de los fines de semana, de 12pm a 5pm. De octubre a mediados de mayo abre de 9am a 5pm y de mediados de mayo a septiembre, hasta las 7pm.
@@ -36,7 +36,7 @@ Llegue con preguntas concretas y no solo con la vaga intención de pedir consejo
 - **Acampada y zonas remotas:** permisos y recomendaciones sobre los campings más adecuados para su vehículo
 - **Estado de las carreteras:** merece la pena preguntar antes de conducir hacia el sur, en dirección al Columbia Icefield
 
-Explíqueles de cuántas horas dispone, qué forma física tiene su grupo y si cuenta con coche. Así le propondrán una caminata mucho más acertada que cualquier lista de imprescindibles. Para algo corto y sencillo, lo habitual es el Maligne Canyon o los senderos que rodean el Pyramid Lake. Pregunte también qué zonas están más tranquilas esa semana.
+Explíqueles de cuántas horas dispone, qué forma física tiene su grupo y si cuenta con coche. Así le propondrán una caminata mucho más acertada que cualquier lista de imprescindibles. Para algo corto y sencillo, lo habitual son los senderos que rodean el Pyramid Lake. Pregunte también qué zonas están más tranquilas esa semana.
 
 ## Cómo evitar la cola del mostrador
 
@@ -68,7 +68,7 @@ Desde aquí resulta muy fácil utilizar el pueblo como campamento base:
 - **Patricia Street**, a una manzana, concentra la mayoría de las tiendas y los restaurantes
 - **Jasper-Yellowhead Museum and Archives**, a poca distancia a pie subiendo por Pyramid Lake Road, repasa la historia de los tramperos, del ferrocarril y de los primeros años del parque
 - **Los lagos Pyramid y Patricia** quedan a unos diez minutos en coche hacia el norte
-- **Maligne Canyon**, a un corto trayecto en coche hacia el este, tiene pasarelas sobre un estrecho desfiladero de piedra caliza
+- **Maligne Canyon**, a un corto trayecto en coche hacia el este, está cerrado: Parks Canada lo considera inseguro por los daños del incendio forestal de 2024, así que pregunte en el centro si ha vuelto a abrir
 - **Jasper SkyTram**, al sur del pueblo, sube hasta la Whistlers Mountain
 
 ## Cuándo ir según la época del año

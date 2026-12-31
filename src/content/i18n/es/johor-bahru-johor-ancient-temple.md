@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: johor-bahru-johor-ancient-temple
-srcHash: '5f1bfc6cedde'
+srcHash: '6cf17ecacbe0'
 title: 'Templo Antiguo de Johor: Guía de Viaje de Johor Bahru (4,5★)'
 description: 'El Templo Antiguo de Johor (Johor Old Temple), en Jalan Trus, en pleno centro de Johor Bahru, abre todos los días de 7:30 a 17:30 y su visita completa lleva entre 30 y 45 minutos. 4,5★ (1.962 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Templo Antiguo de Johor (Johor Old Temple), en Jalan Trus, en pleno centro de Johor Bahru, abre todos los días de 7:30 a 17:30 y su visita completa lleva entre 30 y 45 minutos. Conviene llegar justo a la apertura o entre las 8:00 y las 9:00 en día laborable para disfrutar casi en solitario de las vigas talladas y la neblina de incienso, ya que los fines de semana el templo se mantiene concurrido de 9:00 a 16:00.
@@ -32,7 +32,7 @@ El rojo y el dorado dominan la vista en todas direcciones. Dragones serpentean p
 
 Cada una de las cinco deidades veneradas aquí tiene sus propios devotos, por lo que es habitual ver a los fieles moverse entre altares en lugar de concentrarse en uno solo. Los residentes de más edad agitan varillas de bambú para la fortuna (chim) dentro de cilindros de madera, una práctica que se puede observar con respeto desde unos pasos de distancia.
 
-Antes de salir, conviene mirar hacia arriba. Las vigas ennegrecidas y los murales desvaídos cerca del tejado son originales y no han sido tocados por la restauración más luminosa que se aprecia más abajo.
+No todo aquí es tan antiguo como el propio templo. Las grandes reformas de 1995 dejaron poco de la mampostería original, pero el templo todavía conserva algunas antigüedades auténticas.
 
 ## Cómo llegar
 
@@ -57,4 +57,4 @@ Este es un lugar de culto en funcionamiento, no un museo, y las normas de compor
 - Si alguien está agitando varillas de la fortuna o inclinándose con incienso en la mano, hay que esperar a que termine antes de pasar junto a ese altar.
 - Hay que quitarse el sombrero antes de entrar y no tocar los objetos ni las ofrendas de los altares.
 
-El error más común entre los visitantes es tratarlo como una parada fotográfica de cinco minutos. Vale la pena tomarse su tiempo, recorrer todo el perímetro y observar los paneles tallados cerca del tejado, donde sobrevive el trabajo más antiguo y detallado. Para completar una mañana en el casco antiguo, se puede combinar la visita con un paseo por las cercanas calles de Jalan Trus y Jalan Ibrahim, ambas a poca distancia a pie.
+El error más común entre los visitantes es tratarlo como una parada fotográfica de cinco minutos. Vale la pena tomarse su tiempo, recorrer todo el perímetro y observar los paneles tallados cerca del tejado. Para completar una mañana en el casco antiguo, se puede combinar la visita con un paseo por las cercanas calles de Jalan Trus y Jalan Ibrahim, ambas a poca distancia a pie.

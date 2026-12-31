@@ -60,7 +60,7 @@ faq:
     a: "It's a stone-and-timber building from 1913–14, designed by A.M. Calderon as the park's administration building. It's now a National Historic Site of Canada."
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 
 ## Rubble stone and a steep roof
@@ -81,7 +81,7 @@ Bring questions, not just a vague wish for advice. The staff are best at the det
 - **Camping and backcountry:** permits, plus advice on which campgrounds suit your vehicle
 - **Road conditions:** worth asking about before you drive south toward the Columbia Icefield
 
-Tell them how many hours you have, how fit your group is and whether you have a car. They'll match you to a hike far better than a top-ten list would. Short and easy usually means Maligne Canyon or the trails around Pyramid Lake. Ask what's quieter that week.
+Tell them how many hours you have, how fit your group is and whether you have a car. They'll match you to a hike far better than a top-ten list would. Short and easy usually means the trails around Pyramid Lake. Ask what's quieter that week.
 
 ## Beating the line at the counter
 
@@ -113,7 +113,7 @@ From here the town is easy to use as a base:
 - **Patricia Street**, one block back, has most of the shops and places to eat
 - **Jasper-Yellowhead Museum and Archives**, a short walk up Pyramid Lake Road, covers fur traders, railways and early park history
 - **Pyramid and Patricia Lakes**, about a ten-minute drive north
-- **Maligne Canyon**, a short drive east, with footbridges over a narrow limestone gorge
+- **Maligne Canyon**, a short drive east, is closed: Parks Canada calls it unsafe because of infrastructure damaged in the 2024 wildfire, so ask at the centre whether it has reopened
 - **Jasper SkyTram**, south of town, for a ride up Whistlers Mountain
 
 ## Timing your visit through the year

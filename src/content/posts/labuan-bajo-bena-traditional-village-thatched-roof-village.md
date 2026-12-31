@@ -1,6 +1,6 @@
 ---
 title: 'Bena Traditional Village (Thatched Roof Village): Labuan Bajo Travel Guide'
-description: Bena Traditional Village, the thatched-roof village near Bajawa in Ngada regency, sits about 4-5 hours by road from Labuan Bajo, making it a stop on a multi-day Flores overland trip rather than a day trip. 4.6★ (1,489 reviews). What visitors say, hours, and tips.
+description: Bena Traditional Village, the thatched-roof village near Bajawa in Ngada regency, sits at least 7 hours by road from Labuan Bajo, making it a stop on a multi-day Flores overland trip rather than a day trip. 4.6★ (1,489 reviews). What visitors say, hours, and tips.
 country: Indonesia
 region: Labuan Bajo
 category: attraction
@@ -38,55 +38,34 @@ place:
 tags:
   - labuan bajo
   - historic site
-quickAnswer: >-
-  Bena Traditional Village, the thatched-roof village near Bajawa in Ngada
-  regency, sits about 4-5 hours by road from Labuan Bajo, making it a stop on a
-  multi-day Flores overland trip rather than a day trip. Go in the morning for
-  clearer views of Gunung Inerie looming behind the stone-roofed houses, and
-  budget an hour to walk the site plus travel time either side. It's a
-  well-known stop, so a weekday morning beats a weekend afternoon for fewer tour
-  groups clustering the central courtyard.
+quickAnswer: Bena Traditional Village, the thatched-roof village near Bajawa in Ngada regency, sits at least 7 hours by road from Labuan Bajo, making it a stop on a multi-day Flores overland trip rather than a day trip. Go in the morning for clearer views of Gunung Inerie looming behind the houses, and budget an hour to walk the site plus travel time either side. It's a well-known stop, so a weekday morning beats a weekend afternoon for fewer tour groups clustering the central courtyard.
 faq:
   - q: How far is Bena Village from Labuan Bajo?
-    a: >-
-      About 4-5 hours by road, near Bajawa in Ngada regency. It's usually
-      visited as part of a multi-day Flores overland trip, not a day trip from
-      Labuan Bajo.
+    a: It is a full day's drive away, near Bajawa in Ngada regency. It's usually visited as part of a multi-day Flores overland trip, not a day trip from Labuan Bajo.
   - q: Is there an entrance fee?
-    a: >-
-      Expect a small donation or ticket fee collected at a booth near the
-      entrance, payable in cash rupiah. No card facilities are available on
-      site.
+    a: Expect a small donation or ticket fee collected at a booth near the entrance, payable in cash rupiah. No card facilities are available on site.
   - q: Do people actually live in Bena?
-    a: >-
-      Yes. It's an active Ngada clan village, not a museum reconstruction.
-      Residents weave ikat, farm nearby terraces, and maintain the ancestral
-      stone markers themselves.
+    a: Yes. It's an active Ngada clan village, not a museum reconstruction. Residents weave ikat, farm nearby terraces, and maintain the ancestral stone markers themselves.
   - q: Best time of day to visit?
-    a: >-
-      Morning, before clouds typically build around Gunung Inerie in the early
-      afternoon and obscure the mountain behind the village.
+    a: Morning, before clouds typically build around Gunung Inerie in the early afternoon and obscure the mountain behind the village.
   - q: What else is nearby?
-    a: >-
-      Bajawa town for hot springs and markets, plus other traditional villages
-      like Luba and Belaraghi that see fewer visitors but share Bena's
-      stone-roof layout.
+    a: Bajawa town for hot springs and markets, plus other traditional villages like Luba and Belaraghi that see fewer visitors but share a similar layout.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-14'
+updatedDate: '2027-01-01'
 ---
 
 ## Getting there from Labuan Bajo
 
-Bena isn't a Labuan Bajo day trip. It sits in Ngada regency near Bajawa, roughly 4-5 hours east by car on the Trans-Flores highway.
+Bena isn't a Labuan Bajo day trip. It sits in Ngada regency near Bajawa, roughly a full day's drive east by car on the Trans-Flores highway.
 
 Most visitors reach it as part of a multi-day overland route across Flores, often paired with an overnight in Bajawa. Hire a car with driver or join a Flores land tour that includes Bena, Wae Rebo, or the Kelimutu crater lakes further east. The road climbs and winds through volcanic highlands, so factor in rest stops.
 
 ## What's actually there
 
-Bena is a working Ngada village of roughly 40 houses arranged in a long oval, facing the cone of Gunung Inerie. The steep black thatched roofs and wooden megalithic structures inside the compound are burial markers and ancestral shrines, still tended by residents.
+Bena is a working Ngada village of roughly 40 houses arranged in a long oval, facing the cone of Gunung Inerie. Steep black thatched roofs ring a yard of megalithic stones and ancestral shrines, still tended by residents.
 
-Two rows of houses face each other across a central spine lined with stone altars called *ngadhu* and *bhaga*, male and female ancestor markers central to Ngada clan structure. This isn't a reconstruction. People live here, weave ikat cloth on the porches, and farm the surrounding terraces.
+Two rows of houses face each other across a central spine lined with shrines called *ngadhu* (a thatched, parasol-like post for male ancestors) and *bhaga* (a miniature house for female ancestors), central to Ngada clan structure. This isn't a reconstruction. People live here, weave ikat cloth on the porches, and farm the surrounding terraces.
 
 A short walkway and viewing terrace above the village give the classic wide shot: thatched roofs stacked down the ridge with Inerie's cone behind. Photographs taken here define most people's mental image of highland Flores.
 

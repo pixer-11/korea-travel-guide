@@ -1,6 +1,6 @@
 ---
 title: "El Castillo: Tulum Travel Guide (4.7★)"
-description: El Castillo is the cliff-top temple-pyramid at the centre of the Tulum archaeological zone, in the Zona Hotelera a few kilometres north of Tulum town, and it is open daily from 9:00 AM to 5:00 PM. 4.7★ (1,075 reviews). What visitors say, hours, and tips.
+description: El Castillo is the cliff-top temple-pyramid at the centre of the Tulum archaeological zone, in the Zona Hotelera a few kilometres north of Tulum town, and it is open daily from 8:00 AM to 5:00 PM. 4.7★ (1,075 reviews). What visitors say, hours, and tips.
 country: "Mexico"
 region: "Tulum"
 category: "attraction"
@@ -20,40 +20,42 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:El_Castillo_Pyramid,_western_side_-_Tulum_Maya_site_QR_Feb_2020.jpg"
 place:
-  id: "ChIJNS13EH3RT48RXYFTZz6bjPA"
-  name: "El Castillo"
-  address: "Zona Hotelera Tulum, 77765 Tulum, Quintana Roo, Mexico"
+  id: ChIJNS13EH3RT48RXYFTZz6bjPA
+  name: El Castillo
+  address: Zona Hotelera Tulum, 77765 Tulum, Quintana Roo, Mexico
   rating: 4.7
   userRatingsTotal: 1075
-  googleMapsUrl: "https://maps.google.com/?cid=17333399758165999965&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=17333399758165999965&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 20.2146353
   lng: -87.428916
   openingHours:
-    - "Monday: 9:00 AM – 5:00 PM"
-    - "Tuesday: 9:00 AM – 5:00 PM"
-    - "Wednesday: 9:00 AM – 5:00 PM"
-    - "Thursday: 9:00 AM – 5:00 PM"
-    - "Friday: 9:00 AM – 5:00 PM"
-    - "Saturday: 9:00 AM – 5:00 PM"
-    - "Sunday: 9:00 AM – 5:00 PM"
+    - 'Monday: 8:00 AM – 5:00 PM'
+    - 'Tuesday: 8:00 AM – 5:00 PM'
+    - 'Wednesday: 8:00 AM – 5:00 PM'
+    - 'Thursday: 8:00 AM – 5:00 PM'
+    - 'Friday: 8:00 AM – 5:00 PM'
+    - 'Saturday: 8:00 AM – 5:00 PM'
+    - 'Sunday: 8:00 AM – 5:00 PM'
+  hoursSource: https://www.inah.gob.mx/zonas/99-zona-arqueologica-de-tulum
 tags:
   - "tulum"
   - "historic site"
-quickAnswer: "El Castillo is the cliff-top temple-pyramid at the centre of the Tulum archaeological zone, in the Zona Hotelera a few kilometres north of Tulum town, and it is open daily from 9:00 AM to 5:00 PM. Get there at 9:00 AM, before the heat builds and the day-trip coaches arrive, and plan on 1.5 to 2 hours for the whole walled site."
+quickAnswer: El Castillo is the cliff-top temple-pyramid at the centre of the Tulum archaeological zone, in the Zona Hotelera a few kilometres north of Tulum town, and it is open daily from 8:00 AM to 5:00 PM. Get there at 8:00 AM, before the heat builds and the day-trip coaches arrive, and plan on 1.5 to 2 hours for the whole walled site. Last entry is at 3:30 PM.
 faq:
-  - q: "What are El Castillo's opening hours?"
-    a: "The Tulum archaeological zone, El Castillo included, is open every day from 9:00 AM to 5:00 PM."
-  - q: "Can you climb El Castillo in Tulum?"
-    a: "No. The temple is roped off to protect it, so you view and photograph it from the lawn and the cliff path."
-  - q: "How long should I spend at El Castillo and the ruins?"
-    a: "Allow 1.5 to 2 hours for the walled site, plus extra if the beach stairs are open and you want a swim."
-  - q: "How do I get to El Castillo from Tulum town?"
-    a: "Take a short taxi or bike ride north along the coast road into the Zona Hotelera. From the parking area, walk the path of roughly a kilometre to the wall or ride the trolley."
-  - q: "What is the best time of day to visit?"
-    a: "Arrive at the 9:00 AM opening. It is cooler, and you usually get ahead of the day-trip coaches from Cancún and Playa del Carmen."
+  - q: What are El Castillo's opening hours?
+    a: The Tulum archaeological zone, El Castillo included, is open every day from 8:00 AM to 5:00 PM, with last entry at 3:30 PM.
+  - q: Can you climb El Castillo in Tulum?
+    a: No. The temple is roped off to protect it, so you view and photograph it from the lawn and the cliff path.
+  - q: How long should I spend at El Castillo and the ruins?
+    a: Allow 1.5 to 2 hours for the walled site, plus extra if the beach stairs are open and you want a swim.
+  - q: How do I get to El Castillo from Tulum town?
+    a: Take a short taxi or bike ride north along the coast road into the Zona Hotelera. From the parking area, walk the path of roughly a kilometre to the wall or ride the trolley.
+  - q: What is the best time of day to visit?
+    a: Arrive at the 8:00 AM opening. It is cooler, and you usually get ahead of the day-trip coaches from Cancún and Playa del Carmen.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## A temple built on the edge
@@ -83,6 +85,6 @@ Iguanas sun themselves on almost every wall, and ropes keep visitors off the str
 
 Climbing is forbidden. El Castillo has been roped off for years to protect it, so the classic photo is taken from the lawn or the northern cliff edge, looking back at the temple against the sea. Stay behind the ropes, because site custodians do call people back.
 
-There is very little shade inside the walls. Bring water, a hat and reef-safe sunscreen if you plan to swim. Arriving right at the 9:00 AM opening usually puts you ahead of the tour groups from Cancún and Playa del Carmen, who tend to arrive later in the morning.
+There is very little shade inside the walls. Bring water, a hat and reef-safe sunscreen if you plan to swim. Arriving right at the 8:00 AM opening usually puts you ahead of the tour groups from Cancún and Playa del Carmen, who tend to arrive later in the morning.
 
 Gates shut at 5:00 PM every day, and the long approach walk eats into a late start. Do not arrive after about 3:00 PM. Entry prices are posted at the ticket booth and on Mexico's INAH website. Drones need a permit, so leave yours in the car.

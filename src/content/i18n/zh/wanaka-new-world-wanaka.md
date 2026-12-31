@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: wanaka-new-world-wanaka
-srcHash: '2a05a3ddd490'
+srcHash: 'af5596455dfe'
 title: New World Wānaka：瓦纳卡旅行指南（4.1★）
 description: New World Wānaka是瓦纳卡市中心的大型综合超市，位于20 Dunmore Street，从瓦纳卡湖畔步行上坡几分钟即到。评分4.1★（2,049条评价），这里汇总了游客评价、营业时间和实用建议。
 quickAnswer: New World Wānaka是瓦纳卡市中心的大型综合超市，位于20 Dunmore Street，从瓦纳卡湖畔往坡上走几分钟就到。营业时间为早上7点至晚上10点。每天最清静的时段是早上7点到10点，以及晚上8点到10点。周末上午11点到下午6点是客流高峰，尽量别在这个时候去。
@@ -86,6 +86,6 @@ New World门店普遍设有自助结账机。不过在自助机上买酒，仍�
 - **湖滨与罗伊斯湾：** 往坡下走几分钟就到，有草坪、沙滩和湖畔步道。
 - **瓦纳卡孤独树（That Wānaka Tree）：** 这棵长在罗伊斯湾西端水中的柳树是热门拍照点，沿湖岸走过去，一路风景宜人。
 - **瓦纳卡市中心：** Ardmore、Helwick和Dunmore几条街上，咖啡馆、户外用品店和餐厅林立。
-- **迷宫世界（Puzzling World）：** 以错觉和迷宫为主题的景点，位于出镇前往卡德罗纳的路上，开车一会儿就到。
+- **迷宫世界（Puzzling World）：** 以错觉和迷宫为主题的景点，位于Wanaka-Luggate Highway上，开车一会儿就到。
 
 买好东西，散步到湖边，这一天最费劲的事就已经办完了。

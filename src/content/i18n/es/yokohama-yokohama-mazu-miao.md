@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: yokohama-yokohama-mazu-miao
-srcHash: 'a1f29e7662e9'
+srcHash: '98c4eb85d928'
 title: 'Yokohama Mazu Miao: Guía de Viaje (4.2★)'
 description: Yokohama Mazu Miao es un templo chino pequeño pero ricamente decorado, escondido en una calle secundaria del barrio chino de Yokohama (Chinatown), dedicado a Mazu, la diosa taoísta del mar que protege a marineros y viajeros. 4.2★ (1,103 reseñas). Lo que dicen los visitantes, horarios y consejos.
 quickAnswer: Yokohama Mazu Miao es un templo chino pequeño pero ricamente decorado, escondido en una calle secundaria del barrio chino de Yokohama (Chinatown), dedicado a Mazu, la diosa taoísta del mar que protege a marineros y viajeros. Es gratis entrar al patio y asomarse al interior, toma entre 20 y 30 minutos apreciarlo con calma, y es más tranquilo por la mañana. Los fines de semana se llena entre el mediodía y las 5pm, así que conviene ir más temprano. Combina bien con un paseo por los puestos de comida de Chinatown y por el cercano Yamashita Park.
 faq:
   - q: ¿Hay que pagar entrada?
-    a: No se cobra entrada para acceder al patio ni para ver el salón principal; si deseas encender incienso o hacer una ofrenda, es costumbre dejar una pequeña donación.
+    a: No se cobra entrada para acceder al patio ni para ver el salón principal; para rendir culto, se compran incienso y papel votivo en el mostrador de recepción.
   - q: ¿Cuánto tiempo debería planear pasar aquí?
     a: La mayoría de los visitantes pasa entre 20 y 30 minutos; si quieres observar de cerca las tallas y los detalles del techo, una hora es más cómodo.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
@@ -28,7 +28,7 @@ Las tejas del tejado se curvan hacia arriba en varios niveles. Leones de piedra 
 
 Mazu es la diosa taoísta del mar, venerada durante siglos por marineros y comunidades costeras del sur de China y Taiwán como protectora contra tormentas y naufragios. Tiene sentido que una ciudad portuaria como Yokohama —cuyo Chinatown surgió a partir de comerciantes de la dinastía Qing que se establecieron aquí tras la apertura del puerto en la década de 1850— acabara construyéndole un hogar propio.
 
-El templo actual, reconstruido en la década de 2000 con el apoyo de la comunidad china de Yokohama, sustituyó a un santuario más antiguo y se construyó con materiales y artesanos traídos específicamente para lograr que los detalles fueran fieles al original. En el interior, el altar principal alberga una estatua de Mazu flanqueada por deidades acompañantes, con ofrendas, espirales de incienso y farolillos de papel colgando sobre ella.
+El templo actual, levantado de nueva planta en el solar del antiguo consulado de la dinastía Qing e inaugurado en 2006 con el apoyo de la comunidad china de Yokohama, se construyó con materiales y artesanos traídos específicamente para que los detalles fueran los correctos. En el interior, el altar principal alberga una estatua de Mazu flanqueada por deidades acompañantes, con ofrendas, espirales de incienso y farolillos de papel colgando sobre ella.
 
 ## Lo que realmente verás
 
@@ -44,7 +44,7 @@ El período más concurrido del año es, sin duda, el Año Nuevo Lunar, normalme
 
 ## Cómo visitarlo como un local
 
-Trátalo como un lugar de culto en funcionamiento, no como un decorado para fotos. Mantén la voz baja cerca del altar, y si ves a alguien inclinándose o encendiendo incienso, dale espacio y espera en lugar de ponerte delante. Eres bienvenido a mirar el patio y el umbral del salón; si quieres hacer una ofrenda o encender incienso, normalmente hay cajas de donativos pequeñas disponibles, y el efectivo es la única forma de pago que tiene sentido aquí.
+Trátalo como un lugar de culto en funcionamiento, no como un decorado para fotos. Mantén la voz baja cerca del altar, y si ves a alguien inclinándose o encendiendo incienso, dale espacio y espera en lugar de ponerte delante. Eres bienvenido a mirar el patio y el umbral del salón; si quieres hacer una ofrenda, compra incienso y papel votivo en el mostrador de recepción y el personal te ayudará. Lleva efectivo.
 
 No existe sistema de reservas ni fila que valga la pena mencionar, salvo durante el Año Nuevo Lunar — simplemente entras caminando. El error que cometen la mayoría de los visitantes es tratarlo como una parada fotográfica de dos minutos de camino al almuerzo; en lugar de eso, tómate tu tiempo y observa la cumbrera del tejado y las tallas de la puerta, que son la verdadera razón por la que este pequeño templo cuenta con seguidores tan fieles entre los habituales de Chinatown.
 
@@ -52,4 +52,4 @@ Combina la visita con un paseo hasta el cercano Yamashita Park y el paseo marít
 
 ## Cómo llegar
 
-El templo se encuentra dentro del Chinatown de Yokohama, a poca distancia a pie desde la estación de Ishikawachō (línea JR Negishi) (unos 5-8 minutos caminando) o desde la estación Motomachi-Chūkagai (línea Minatomirai), que te deja más cerca de las puertas principales del barrio. En cualquier caso, una vez que estés dentro de la red de callejuelas de Chinatown, la puerta y el tejado del templo son visibles por encima de las fachadas de las tiendas mucho antes de llegar a la entrada.
+El templo se encuentra dentro del Chinatown de Yokohama, a poca distancia a pie desde la estación de Ishikawachō (línea JR Negishi) (unos 10 minutos caminando desde su salida de Chinatown) o desde la estación Motomachi-Chūkagai (línea Minatomirai), que te deja más cerca de las puertas principales del barrio. En cualquier caso, una vez que estés dentro de la red de callejuelas de Chinatown, la puerta y el tejado del templo son visibles por encima de las fachadas de las tiendas mucho antes de llegar a la entrada.

@@ -60,36 +60,21 @@ place:
 tags:
   - okinawa
   - museum
-quickAnswer: The Okinawa Prefectural Peace Memorial Museum sits inside Peace Memorial Park in Mabuni, Itoman City, at the southern tip of Okinawa where the Battle of Okinawa's final fighting took place. It's open daily 9am–5pm, and the quietest window to visit is 9am–11am on any day of the week. Weekends get busy from noon to 4pm. Budget at least two hours, and pair it with the adjacent Cornerstone of Peace monument and the Peace Memorial Hall.
+quickAnswer: The Okinawa Prefectural Peace Memorial Museum sits inside Peace Memorial Park in Mabuni, Itoman City, at the southern tip of Okinawa where the Battle of Okinawa's final fighting took place. It's open 9am–5pm (last entry to the permanent exhibition 4:30pm) but closed every year from December 29 to January 3, and the quietest window to visit is 9am–11am on any day of the week. Weekends get busy from noon to 4pm. Budget at least two hours, and pair it with the adjacent Cornerstone of Peace monument and the Peace Memorial Hall.
 faq:
   - q: How long should I spend at the Okinawa Prefectural Peace Memorial Museum?
-    a: >-
-      Plan for at least 90 minutes for the permanent exhibition, and up to 2.5–3
-      hours if you include the surrounding Peace Memorial Park and Cornerstone
-      of Peace monument.
+    a: Plan for at least 90 minutes for the permanent exhibition, and up to 2.5–3 hours if you include the surrounding Peace Memorial Park and Cornerstone of Peace monument.
   - q: When is the quietest time to visit?
-    a: >-
-      Between 9am and 11am, on both weekdays and weekends. Weekend afternoons
-      from 12pm to 4pm are the busiest, with tour groups and school visits.
+    a: Between 9am and 11am, on both weekdays and weekends. Weekend afternoons from 12pm to 4pm are the busiest, with tour groups and school visits.
   - q: How do I get to the museum without a car?
-    a: >-
-      Take a bus from Naha Bus Terminal toward Itoman/Mabuni, though schedules
-      are limited. A rental car (about 40–50 minutes from Naha) or a half-day
-      organized tour covering southern Okinawa's war sites is more practical.
+    a: Take bus 89 from Naha Bus Terminal to Itoman Bus Terminal, then bus 82 to Heiwa Kinendo Iriguchi, about five minutes' walk from the museum. Bus 82 runs only about once an hour. A rental car (about 40–50 minutes from Naha) or a half-day organized tour covering southern Okinawa's war sites is more practical.
   - q: Is the museum only in Japanese?
-    a: >-
-      No, English-language panels are provided throughout the permanent
-      exhibition, including translated survivor testimonies, though some
-      sections are text-heavy.
+    a: No, English-language panels are provided throughout the permanent exhibition, including translated survivor testimonies, though some sections are text-heavy.
   - q: What else is nearby worth visiting?
-    a: >-
-      The Cornerstone of Peace monument and Peace Memorial Hall are both inside
-      the same park, within a short walk. Himeyuri Peace Museum, covering the
-      story of student nurses conscripted during the battle, is a short drive
-      away and commonly paired with this visit.
+    a: The Cornerstone of Peace monument and Peace Memorial Hall are both inside the same park, within a short walk. Himeyuri Peace Museum, covering the story of student nurses conscripted during the battle, is a short drive away and commonly paired with this visit.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-15'
+updatedDate: '2027-01-01'
 ---
 ## Why this place matters
 
@@ -124,14 +109,14 @@ The museum sits at 614-1 Mabuni, in Itoman, at Okinawa's southern tip, roughly 4
 There's no monorail or train connection this far south, so most visitors arrive one of three ways:
 
 - Rental car, with free on-site parking (the easiest option, and how most visitors get here)
-- A direct or transfer bus from Naha Bus Terminal, which takes longer but is doable without a car
+- A bus from Naha Bus Terminal with a change at Itoman, which takes longer but is doable without a car
 - A half-day organized tour, often combined with other southern Okinawa war sites like Himeyuri Peace Museum
 
 Because of the distance from Naha's main tourist strip, most people build this into a half-day loop covering two or three southern Okinawa memorial sites rather than visiting in isolation.
 
 ## When to go
 
-The museum is open daily, 9am to 5pm, with no weekly closing day listed, but always confirm current hours before you set out, since museums occasionally adjust for holidays.
+The museum is open 9am to 5pm with no weekly closing day, but it closes for the New Year every year, from December 29 to January 3. Entry to the permanent exhibition ends at 4:30pm.
 
 If you want the exhibition halls to yourself, arrive between 9am and 11am. That's the quietest window on both weekdays and weekends. Weekend afternoons, especially 12pm to 4pm, draw the heaviest crowds, including school groups and tour buses. Plan around that window if you can.
 

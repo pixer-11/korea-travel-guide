@@ -82,7 +82,7 @@ faq:
       to book ahead.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-29'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
@@ -105,7 +105,7 @@ Come prepared:
 
 The Visitor Centre itself is small but worth ten minutes, dioramas and displays explain the reserve's role as a water catchment and its surprising biodiversity, including long-tailed macaques, flying lemurs, and a dense variety of plant life packed into a few square kilometres.
 
-From here, trails fan out. The main route climbs steadily to the summit of Bukit Timah Hill, at 163 metres the highest natural point in Singapore. It's a paved path, but the gradient is real. Expect to sweat.
+From here, trails fan out. The main route climbs steadily to the summit of Bukit Timah Hill, at 163 metres the highest natural point in Singapore. NParks lists demolition works at the summit from July 2026 to March 2028, so check its notice before you climb. It's a paved path, but the gradient is real. Expect to sweat.
 
 Quieter side trails, like the one looping past Hindhede Quarry, offer a flooded former quarry pool ringed by cliffs, with none of the summit crowd.
 

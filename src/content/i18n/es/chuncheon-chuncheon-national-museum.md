@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: chuncheon-chuncheon-national-museum
-srcHash: '71da5ac973ff'
+srcHash: 'd59f41690661'
 title: 'Museo Nacional de Chuncheon: Guía de viaje (4.5★)'
-description: 'El Museo Nacional de Chuncheon, ubicado en Useok-ro, en la zona de Geunhwa-dong de Chuncheon, es un museo regional gratuito y muy valorado que recorre la historia de Gangwon-do desde la prehistoria hasta la era Joseon. 4.5★ (1,603 reseñas): qué opinan los visitantes, horarios y consejos.'
-quickAnswer: El Museo Nacional de Chuncheon, ubicado en Useok-ro, en la zona de Geunhwa-dong de Chuncheon, es un museo regional gratuito y muy valorado que recorre la historia de Gangwon-do desde la prehistoria hasta la era Joseon. Abre de martes a domingo, de 9 a 18 horas, permanece cerrado los lunes, y los fines de semana son los días de mayor afluencia, especialmente entre las 10 y las 18 horas. Conviene reservar entre 60 y 90 minutos para la visita; lo ideal es ir un día laborable por la mañana o justo al abrir para evitar las multitudes del fin de semana.
+description: 'El Museo Nacional de Chuncheon, ubicado en Useok-ro, en la zona de Seoksa-dong de Chuncheon, es un museo regional gratuito y muy valorado que recorre la historia de Gangwon-do desde la prehistoria hasta la era Joseon. 4.5★ (1,603 reseñas): qué opinan los visitantes, horarios y consejos.'
+quickAnswer: El Museo Nacional de Chuncheon, ubicado en Useok-ro, en la zona de Seoksa-dong de Chuncheon, es un museo regional gratuito y muy valorado que recorre la historia de Gangwon-do desde la prehistoria hasta la era Joseon. Abre de martes a domingo, de 9 a 18 horas, permanece cerrado los lunes, y los fines de semana son los días de mayor afluencia, especialmente entre las 10 y las 18 horas. Conviene reservar entre 60 y 90 minutos para la visita; lo ideal es ir un día laborable por la mañana o justo al abrir para evitar las multitudes del fin de semana.
 faq:
   - q: ¿Es gratuito el Museo Nacional de Chuncheon?
     a: La colección permanente suele tener entrada gratuita; las exposiciones especiales o itinerantes a veces tienen un costo aparte, así que conviene confirmar los detalles vigentes antes de la visita.
   - q: ¿Cuál es el horario de atención?
-    a: De martes a domingo, de 9 a 18 horas. Permanece cerrado todo el día los lunes.
+    a: De martes a domingo, de 9 a 18 horas, con último acceso a las 17:30. Permanece cerrado todo el día los lunes, el 1 de enero y los días de Seollal y Chuseok.
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
     a: Los fines de semana se llenan entre las 10 y las 18 horas, así que conviene ir en día laborable o llegar justo a la apertura, a las 9 de la mañana, para encontrar las salas más vacías.
   - q: ¿Cuánto tiempo debería dedicarle a la visita?
@@ -28,7 +28,7 @@ Las piezas están rotuladas en coreano y en inglés, y el recorrido es lo bastan
 
 ## Cómo planificar la visita
 
-El museo funciona de martes a domingo, de 9 a 18 horas, y permanece cerrado todo el día los lunes. Los fines de semana concentran la mayor afluencia de visitantes, sobre todo entre las 10 y las 18 horas, por lo que ir en día laborable o llegar temprano un fin de semana permite disfrutar de salas más tranquilas. Conviene reservar entre 60 y 90 minutos para recorrer la colección permanente, y sumar unos 30 minutos más si hay alguna exposición especial.
+El museo funciona de martes a domingo, de 9 a 18 horas (último acceso a las 17:30), y permanece cerrado todo el día los lunes, el 1 de enero y los días de Seollal y Chuseok. Los fines de semana concentran la mayor afluencia de visitantes, sobre todo entre las 10 y las 18 horas, por lo que ir en día laborable o llegar temprano un fin de semana permite disfrutar de salas más tranquilas. Conviene reservar entre 60 y 90 minutos para recorrer la colección permanente, y sumar unos 30 minutos más si hay alguna exposición especial.
 
 La entrada a las salas permanentes suele ser gratuita, aunque las exposiciones especiales a veces tienen un costo adicional, por lo que es recomendable confirmar las condiciones vigentes antes de ir.
 
@@ -44,4 +44,4 @@ Conviene llegar cerca de la apertura, a las 9 de la mañana, en un día laborabl
 
 No existe un código de vestimenta estricto ni fila para comprar boletos: el ingreso a la colección principal es directo y no requiere entrada previa.
 
-Para completar la jornada, vale la pena combinar la visita con otros atractivos de la región, como el lago Uiam o la isla Nami, ambos a una distancia razonable en auto. El personal del mostrador de información puede indicar cuál es la exposición especial del día o si alguna sala en particular permanece cerrada temporalmente. Dado que el museo cierra los lunes, conviene tenerlo en cuenta al organizar el itinerario si se está de paso por Chuncheon durante una visita corta.
+Para completar la jornada, vale la pena combinar la visita con otros atractivos de la región, como el lago Uiam, o la isla Nami (un trayecto en auto y después un ferry desde Gapyeong). El personal del mostrador de información puede indicar cuál es la exposición especial del día o si alguna sala en particular permanece cerrada temporalmente. Dado que el museo cierra los lunes, conviene tenerlo en cuenta al organizar el itinerario si se está de paso por Chuncheon durante una visita corta.

@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: nara-chami-specialty-coffee-roaster-nara-japan
-srcHash: 'f6f9580ac85e'
+srcHash: '2e0d0308e104'
 title: 'CHAMI - Tostador de Café de Especialidad - Nara, JAPÓN: Guía de Viaje'
 description: CHAMI es un tostador de café de especialidad en el casco antiguo de Nara, a poca distancia a pie de la estación de Kintetsu Nara y del Parque de Nara (Nara Park), conocido por sus cafés de origen único preparados en pour-over y por un espacio minimalista y de diseño cuidado.
-quickAnswer: CHAMI es un tostador de café de especialidad en el casco antiguo de Nara, a poca distancia a pie de la estación de Kintetsu Nara y del Parque de Nara (Nara Park), conocido por sus cafés de origen único preparados en pour-over y por un espacio minimalista y de diseño cuidado. Conviene ir un día laborable por la mañana para evitar colas, calcular entre 30 y 45 minutos de visita, y combinarlo con un paseo por el cercano distrito comercial de Naramachi. Normalmente aceptan efectivo y tarjeta, pero conviene confirmar el horario antes de ir, ya que los tostadores a veces cierran por días dedicados al tostado.
+quickAnswer: CHAMI es un tostador de café de especialidad en el casco antiguo de Nara, a poca distancia a pie de la estación de Kintetsu Nara y del Parque de Nara (Nara Park), conocido por sus cafés de origen único preparados en pour-over y por un espacio minimalista y de diseño cuidado. Conviene ir un día laborable por la mañana para evitar colas, calcular entre 30 y 45 minutos de visita, y combinarlo con un paseo por el cercano distrito comercial de Naramachi. Normalmente aceptan efectivo y tarjeta, y la cafetería abre todos los días.
 faq:
   - q: ¿Cómo llego a CHAMI desde el centro de Nara?
     a: Camina unos 5 minutos desde la estación de Kintetsu Nara hasta 6-2 Tsunofurishinyachō. Desde la estación de JR Nara se tarda entre 10 y 15 minutos a pie.
@@ -48,6 +48,6 @@ Si vas principalmente para fotografiar el interior o para charlar con el persona
 
 ## Alrededores y consejos prácticos
 
-Naramachi premia el paseo tranquilo: después del café, busca los amuletos de mono koshin-san (muñecas de tela roja llamadas migawari-zaru) colgadas fuera de las casas, una tradición popular local propia de este barrio. La Naramachi Koshi-no-Ie, una casa de comerciantes restaurada y abierta al público, está a pocos minutos a pie y ofrece un contexto útil sobre la arquitectura del período Edo en el distrito.
+Naramachi premia el paseo tranquilo: después del café, busca los amuletos de mono koshin-san (muñecas de tela roja llamadas migawari-zaru) colgadas fuera de las casas, una tradición popular local propia de este barrio. La Naramachi Koshi-no-Ie, reconstrucción de una casa de comerciantes tradicional situada más al sur en Naramachi, ofrece un contexto útil sobre la arquitectura del distrito (normalmente cierra los lunes y el día siguiente a un festivo, y del 26 de diciembre al 5 de enero).
 
-Dado que los tostadores especializados a veces cierran por sesiones privadas de tostado o ajustan sus horarios según la temporada, vale la pena consultar los horarios de apertura actuales en internet el mismo día de la visita. Lleva una bolsa de tela o una bolsa extra si piensas comprar granos: llevarte a casa entre 100 y 200 g de café recién tostado de origen único es un recuerdo más ligero y distintivo que la mayoría de los productos de las tiendas turísticas de la zona.
+Aun así, vale la pena consultar en internet el horario de la cafetería antes de hacer un viaje expresamente para visitarla. Lleva una bolsa de tela o una bolsa extra si piensas comprar granos: llevarte a casa entre 100 y 200 g de café recién tostado de origen único es un recuerdo más ligero y distintivo que la mayoría de los productos de las tiendas turísticas de la zona.

@@ -74,7 +74,7 @@ faq:
     a: Try the fried pomfret or kingfish, jumbo shrimp done curry-style, and paratha to soak up the tamarind chili sauce.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 ---
 
 ## Why Bu Qtair matters
@@ -99,7 +99,7 @@ Portions are sold by weight, so the bill scales with your appetite. Expect a mid
 
 Bu Qtair sits on Old 32B Street in Umm Suqeim 2, tucked behind the fishing harbour, a short drive from Jumeirah Beach and Kite Beach. There's no metro station within walking distance, so a taxi or ride-hail app is the practical option.
 
-If you're driving, parking is informal, a gravel lot near the harbour fills up fast on weekends, so budget a few extra minutes to find a spot. Landmarks nearby include the Burj Al Arab and Jumeirah Mosque, both worth combining with a visit here.
+If you're driving, parking is informal, a gravel lot near the harbour fills up fast on weekends, so budget a few extra minutes to find a spot. The Burj Al Arab is less than 2km away. The hotel is closed for restoration, with reopening expected in October 2027, so you see it from the outside only.
 
 ## The scene once you're seated
 
