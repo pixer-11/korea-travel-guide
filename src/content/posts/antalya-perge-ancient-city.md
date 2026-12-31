@@ -51,7 +51,7 @@ faq:
     a: Yes, Aspendos and its Roman theater are about 40 minutes further east and commonly paired with Perge on Antalya day tours.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 
 ## Why Perge earns the detour
@@ -76,7 +76,7 @@ You enter through the horseshoe-shaped Hellenistic towers, some of the oldest vi
 
 The colonnaded main street is the centerpiece. Broken columns, carved capitals, and shop fronts line both sides, with the old water channel still running down the middle like a spine. Look for the bath complex near the entrance, its brick arches and marble floor slabs still legible as separate hot, warm, and cold rooms.
 
-Climb the low hill above the theater area (the theater itself is often fenced for restoration, so check on arrival) for a view over the agora and out toward the acropolis mound, the original settlement site. The stadium, just outside the main ticketed area, is worth the extra walk. You can still make out the vaulted shops that once ran beneath the seating.
+Climb the low hill above the theater area (the theater itself is closed to visitors until its restoration is finished) for a view over the agora and out toward the acropolis mound, the original settlement site. The stadium, just outside the main ticketed area, is worth the extra walk. You can still make out the vaulted shops that once ran beneath the seating.
 
 Give yourself two to three hours minimum. There's little shade anywhere, so plan around that rather than the map distances.
 

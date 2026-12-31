@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: andong-hahoe-folk-village
-srcHash: 'd4ab7b10f8f9'
+srcHash: 'b7df65dbe70d'
 title: 'Aldea Folclórica de Hahoe, Andong: Guía de viaje'
 description: La Aldea Folclórica de Hahoe (Andong Hahoe Folk Village) es un pueblo de la era Joseon aún habitado, situado en un meandro en herradura del río Nakdong.
 quickAnswer: La Aldea Folclórica de Hahoe (Andong Hahoe Folk Village) es un pueblo de la era Joseon aún habitado, situado en un meandro en herradura del río Nakdong. Lo mejor es dedicarle medio día para ver las casas tradicionales con tejado de tejas y de paja, el Museo de Máscaras de Hahoe (Hahoe Mask Museum) y, si coincide con el horario, una función de la danza enmascarada Hahoe Byeolsingut. Compra tu entrada en la taquilla de acceso, toma la lanzadera gratuita (shuttle) hasta la aldea y calcula entre 2 y 3 horas para la visita. La función gratuita de danza enmascarada empieza a las 14:00 y se ofrece de martes a domingo de marzo a diciembre y solo los fines de semana en enero y febrero.
@@ -15,7 +15,7 @@ faq:
   - q: ¿La aldea sigue habitada o es una reconstrucción?
     a: 'Es una aldea genuinamente habitada: descendientes del clan Pungsan Ryu todavía viven en muchas de las casas tradicionales, lo cual es, en parte, la razón por la que ostenta la condición de Patrimonio Mundial de la UNESCO.'
   - q: ¿Qué más hay cerca que valga la pena combinar con esta visita?
-    a: El Templo Bongjeongsa (Bongjeongsa Temple), la Presa de Andong (Andong Dam) y el Museo de la Aldea Folclórica de Andong (Andong Folk Village Museum) están a poca distancia en coche, y el centro de Andong merece una parada para probar platos locales como el jjimdak y el heotjesatbap.
+    a: El Templo Bongjeongsa (Bongjeongsa Temple), la Presa de Andong (Andong Dam) y el Museo Folclórico de Andong (Andong Folk Museum) están a poca distancia en coche, y el centro de Andong merece una parada para probar platos locales como el jjimdak y el heotjesatbap.
 ---
 
 ## Por qué ir
@@ -35,7 +35,7 @@ Si llegas desde Seúl, la ruta más habitual es tomar el KTX hasta la Estación 
 - **Las callejuelas de la aldea**: Pasea por los senderos de tapial entre unas 130 casas, una mezcla de residencias yangban (aristócratas) con tejado de tejas y viviendas de plebeyos con techo de paja, varias abiertas para visitar.
 - **Yangjindang y Chunghyodang**: Dos de las casas más importantes desde el punto de vista arquitectónico, ambas designadas bienes culturales, que merece la pena buscar por conservar la distribución típica del período Joseon.
 - **Acantilado de Buyongdae (Buyongdae Cliff)**: Al otro lado del río, este acantilado cubierto de pinos ofrece la clásica vista de postal sobre el meandro en herradura de la aldea; puedes llegar en un breve trayecto en ferry o dar un rodeo a pie o en coche bordeando el río. El servicio de ferry depende del tiempo y del nivel del agua, así que pregunta si está en funcionamiento antes de contar con él.
-- **Museo de Máscaras de Hahoe (Hahoe Mask Museum)**: Justo a las afueras de la entrada de la aldea, este museo exhibe las máscaras originales de Hahoe y otras tradiciones coreanas de máscaras; una buena introducción antes o después de recorrer la aldea.
+- **Museo de Máscaras de Hahoe (Hahoe Mask Museum)**: Justo a las afueras de la entrada de la aldea, este museo exhibe máscaras de la danza enmascarada de Hahoe, junto con otras de Corea y del extranjero; una buena introducción antes o después de recorrer la aldea.
 - **Función de Hahoe Byeolsingut Talnori**: En el centro de enseñanza de danza enmascarada situado junto a la aldea se representa de forma gratuita un drama de danza enmascarada de 14:00 a 15:00. De marzo a diciembre hay funciones de martes a domingo, y en enero y febrero solo los sábados y domingos.
 - **Bosque de pinos junto al río (Mansongjeong)**: Una arboleda tranquila a orillas del río, popular para un paseo relajado tras recorrer la aldea.
 
@@ -47,6 +47,6 @@ La primavera (abril-mayo) y el otoño (octubre-noviembre) traen el mejor clima. 
 
 ## Cerca de allí y consejos
 
-Combina la visita con el **Museo de la Aldea Folclórica de Andong (Andong Folk Village Museum)** y la **Presa de Andong (Andong Dam)**, ambos a poca distancia en coche, o continúa hasta el **Templo Bongjeongsa (Bongjeongsa Temple)**, uno de los edificios de madera más antiguos de Corea, a unos 30-40 minutos. Entre las especialidades locales que vale la pena probar en el pueblo de Andong están el *heotjesatbap* (bibimbap al estilo de los ritos ancestrales) y el *Andong jjimdak* (pollo estofado con fideos y verduras).
+Combina la visita con el **Museo Folclórico de Andong (Andong Folk Museum)** y la **Presa de Andong (Andong Dam)**, ambos a poca distancia en coche, o continúa hasta el **Templo Bongjeongsa (Bongjeongsa Temple)**, uno de los edificios de madera más antiguos de Corea, a unos 30-40 minutos. Entre las especialidades locales que vale la pena probar en el pueblo de Andong están el *heotjesatbap* (bibimbap al estilo de los ritos ancestrales) y el *Andong jjimdak* (pollo estofado con fideos y verduras).
 
 Usa calzado adecuado para senderos sin pavimentar, y ten en cuenta que varias casas son residencias privadas: se espera una visita respetuosa y silenciosa desde los caminos designados, en lugar de entrar sin invitación a los patios.

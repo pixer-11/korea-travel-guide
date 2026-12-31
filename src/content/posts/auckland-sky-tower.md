@@ -51,19 +51,19 @@ faq:
   - q: What are Sky Tower's opening hours?
     a: It opens at 9:30am every day. In December and January it closes at 9:30pm. From April to September it closes at 8pm Monday to Thursday and 8:30pm Friday to Sunday, and in the months between at 8pm Monday to Thursday and 9:30pm Friday to Sunday. Last entry is 45 minutes before closing.
   - q: How long should I spend at Sky Tower?
-    a: Allow 1–2 hours for the main observation level at 186 metres and the Sky Deck at 220 metres. Add a little over an hour for the SkyWalk, or around an hour for the SkyJump including preparation.
+    a: Allow 1–2 hours for the main observation level at 186 metres and the Sky Deck at 220 metres. Add about 90 minutes for the SkyWalk or 45 minutes for the SkyJump, including preparation. Activity hours end at 4pm.
   - q: When is the best time to go up?
     a: Go on a clear day with a high cloud base, because low cloud can hide the view completely. In winter, a late-afternoon visit lets you see daylight, sunset and the city lights in one trip.
   - q: Do I need to book the SkyWalk, SkyJump or Orbit restaurant in advance?
     a: Yes, booking ahead is strongly recommended for all three, especially at weekends and for dinner at Orbit 360° Dining. Prices and availability are listed on the official Sky Tower website.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## A Needle Over the Harbour City
 
-Auckland is a low-slung city, so the tower stands out. From most of the isthmus you can see the concrete shaft and its pod, 328 metres to the tip. It opened in 1997 and is still the tallest freestanding structure in the Southern Hemisphere. Locals use it as a compass: if you can see it, you know which way downtown is.
+Auckland is a low-slung city, so the tower stands out. From most of the isthmus you can see the concrete shaft and its pod, 328 metres to the tip. It opened in 1997 and was the tallest freestanding structure in the Southern Hemisphere until 2022, when Jakarta's Autograph Tower passed it. Locals use it as a compass: if you can see it, you know which way downtown is.
 
 It stands at the corner of Victoria Street West and Federal Street. It belongs to the SkyCity complex, which also holds the casino, hotels and a row of restaurants. You go in at street level through a ground-floor lobby. A lift then carries you up the shaft in well under a minute, and a glass panel in its floor shows the shaft dropping away beneath you.
 
@@ -82,9 +82,9 @@ Above that is the Sky Deck at 220 metres, the highest public level. The standard
 
 ## The Ledge at 192 Metres
 
-This is the part people come back talking about. Two adventure activities run from a level just above the main deck. Both are booked separately from standard entry.
+This is the part people come back talking about. SkyWalk and SkyJump run from a level just above the main deck, and a third activity, SkyRide, lifts you up the outside of the tower and drops you. All are booked separately from standard entry. The activities are open only from 9:30am to 4pm, with the last session 30 minutes before close, and you need valid photo ID to check in.
 
-**SkyWalk** sends you out onto a ledge around the outside of the pod. It is about 1.2 metres wide, with no handrail. You wear a full-body harness clipped to an overhead line, and a guide coaxes you into leaning out over the city. It takes a little over an hour, including kit-up.
+**SkyWalk** sends you out onto a ledge around the outside of the pod. It is about 1.2 metres wide, with no handrail. You wear a full-body harness clipped to an overhead line, and a guide coaxes you into leaning out over the city. Allow about 90 minutes, including kit-up.
 
 **SkyJump** looks like a bungee jump but is a wire-guided base jump: you drop 192 metres on a cable at up to about 85 kilometres per hour. Guide wires keep you from swinging, and you land on a target at the base, beside the street, where friends can watch you come down.
 

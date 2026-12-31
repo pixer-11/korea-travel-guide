@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: singapore-lau-pa-sat
-srcHash: '21edd0269ab4'
+srcHash: '16a2e32089e2'
 title: ラウ・パ・サット(Lau Pa Sat):シンガポール食べ歩きガイド
 description: ラウ・パ・サットはCBD(中心業務地区)の18 Raffles Quayにある八角形の鋳鉄製ヴィクトリア様式マーケットで、ラッフルズ・プレイスMRT駅(出口GまたはH)から徒歩5分、またはダウンタウンMRT駅から近い。
 quickAnswer: ラウ・パ・サットはCBD(中心業務地区)の18 Raffles Quayにある八角形の鋳鉄製ヴィクトリア様式マーケットで、ラッフルズ・プレイスMRT駅(Raffles Place MRT、出口GまたはH)から徒歩5分、もしくはダウンタウンMRT駅(Downtown MRT、出口A)からも近い場所にあります。オフィス街のランチ客で混み合うのを避けるなら、平日の正午前に訪れましょう。ブーンタット・ストリート(Boon Tat Street)のサテー・ストリート(Satay Street)がお目当てなら、平日は午後7時から、週末は午後3時から楽しめます。ほとんどの屋台では現金またはPayNow・モバイルQR決済が使えます。ゆっくり食事を楽しむなら45〜75分ほど見ておきましょう。
@@ -36,7 +36,7 @@ faq:
 
 ラウ・パ・サットは18 Raffles Quayに位置し、ロビンソン・ロード(Robinson Road)とラッフルズ・プレイス(Raffles Place)の金融街に挟まれています。最も簡単な行き方は、ラッフルズ・プレイスMRT駅(Raffles Place MRT、南北線・東西線)の出口GまたはHから、クロス・ストリート(Cross Street)またはチャーチ・ストリート(Church Street)を歩いて平坦な道のり約5分です。ダウンタウンMRT駅(Downtown MRT、ダウンタウン線)の出口Aからも同様に近い距離にあります。
 
-マリーナ・ベイ・サンズ(Marina Bay Sands)やウォーターフロントから来る場合は、川沿いとCBDのタワー群を抜けて北へ徒歩約15分、気持ちの良い散歩道です。
+マリーナ・ベイ・サンズ(Marina Bay Sands)やウォーターフロントから来る場合は、CBDのタワー群を抜けて徒歩約15分、気持ちの良い散歩道です。
 
 ## 訪れるタイミング
 

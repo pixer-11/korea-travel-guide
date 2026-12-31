@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: wellington-wellington-botanic-garden
-srcHash: 'f3d967d62ad5'
+srcHash: 'ad77bccd569c'
 title: 'Jardín Botánico de Wellington: guía de viaje (4.6★)'
 description: En la ladera de Kelburn, entre la estación superior del funicular de Wellington y Thorndon, se extienden las 25 hectáreas del Jardín Botánico de Wellington. Con 4.6★ (10,400 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
 quickAnswer: En la ladera de Kelburn, en Wellington, se extienden las 25 hectáreas del Jardín Botánico, entre la estación superior del funicular (Wellington Cable Car) y el barrio de Thorndon. El jardín abre del amanecer al anochecer y la franja más tranquila es de 7am a 8am, tanto entre semana como en fin de semana. Los fines de semana empieza a llenarse a partir de las 10am. Lo ideal es subir en funicular y recorrer el jardín cuesta abajo.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: De 7am–8am, tanto entre semana como en fin de semana. Los sábados y domingos suele haber mucha gente desde las 10am hasta que el jardín cierra al anochecer.
   - q: ¿Cuánto tiempo conviene dedicarle?
-    a: El descenso desde el funicular hasta la rosaleda lleva aproximadamente una hora. Si además quiere visitar la Begonia House y los senderos de bosque autóctono, calcule dos horas o más.
+    a: El descenso desde el funicular hasta la rosaleda lleva aproximadamente una hora. Si además quiere recorrer los senderos de bosque autóctono, calcule dos horas o más.
   - q: ¿Cuál es la mejor época para visitarlo?
     a: La primavera (septiembre–octubre) es la temporada de los tulipanes y los bulbos, mientras que la Lady Norwood Rose Garden luce mejor desde finales de primavera hasta el verano. El bosque autóctono conserva su verdor todo el año.
   - q: ¿Qué hay en los alrededores?
@@ -29,7 +29,7 @@ El recinto ocupa una ladera empinada de 25 hectáreas. Sus senderos descienden h
 El jardín se plantó en 1868, y así lo delatan sus árboles más antiguos. Las hondonadas están cubiertas de bosque autóctono y altas coníferas, mientras que los parterres formales ocupan el terreno más llano de la parte baja. Estos son los puntos que atraen a la mayoría de los visitantes:
 
 - **Lady Norwood Rose Garden**: cerca del extremo inferior, esta rosaleda dispone sus parterres geométricos en forma de rueda y alcanza su mayor esplendor entre finales de primavera y el verano.
-- **Begonia House**: junto a la rosaleda se alza este invernadero tropical, cálido y húmedo, ideal para resguardarse del viento de Wellington.
+- **Begonia House**: junto a la rosaleda se alza este invernadero tropical. A principios de 2027 las salas de flores y el vestíbulo estaban cerrados por reformas, aunque el Picnic Café seguía abierto.
 - **Senderos de bosque autóctono**: caminos a la sombra del dosel arbóreo donde es más fácil oír a los tūī que llegar a verlos.
 - **Parterres de temporada**: en septiembre y octubre florecen los tulipanes y los bulbos primaverales, y después llegan las plantas de temporada estival.
 - **Estanque de los patos y arroyo**: una zona llana y despejada hacia la que los niños corren nada más llegar.
@@ -40,7 +40,7 @@ Bajar a pie desde el funicular hasta la rosaleda lleva aproximadamente una hora.
 
 El jardín recibe muchísimos visitantes, de modo que el momento elegido importa más que el itinerario. La franja más tranquila es de 7am a 8am, todos los días. A esa hora casi solo se cruzará con corredores y personas paseando al perro, y la rosaleda estará vacía. Los fines de semana suele haber mucha gente a partir de las 10am, así que, si el sábado es su único día disponible, madrugue.
 
-El recinto abre del amanecer al anochecer durante todo el año. La Begonia House y la cafetería, si la hay, tienen sus propios horarios, más reducidos, así que consúltelos en la web de Wellington Gardens antes de organizar la visita en función de ellos.
+El recinto abre del amanecer al anochecer durante todo el año. El Picnic Café abre de 8:30am a 4pm todos los días salvo Navidad. Consulte en la web de Wellington Gardens si la Begonia House ha vuelto a abrir.
 
 Algunos consejos prácticos:
 

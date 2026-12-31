@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: washington-dc-lost-city-books
-srcHash: '13634ab78bcd'
+srcHash: '64e1d0c058d7'
 title: 迷城书店：华盛顿特区旅行指南（4.7★）
 description: 迷城书店（Lost City Books）是一家多层旧书与绝版书店，位于华盛顿特区亚当斯摩根（Adams Morgan）2467 18th St NW，每天10点开门（营业至晚上9点，周日至晚上8点）。4.7★（626条评价）。看看游客怎么说，附营业时间与实用小贴士。
 quickAnswer: 迷城书店（Lost City Books）是一家多层旧书与绝版书店，位于华盛顿特区亚当斯摩根（Adams Morgan）2467 18th St NW，每天10点开门（营业至晚上9点，周日至晚上8点）。工作日全天客流都不多，周末则要避开中午12点到晚上7点这段最拥挤的时间。
@@ -9,18 +9,18 @@ faq:
   - q: 什么时候去迷城书店最清静？
     a: 工作日从早10点到晚9点，全天都比较清静。周末最拥挤的时段是中午12点到晚上7点，所以最好在10点开门时或7点以后前来。周日晚上8点就打烊了。
   - q: 最近的地铁站是哪一个？
-    a: 红线的伍德利公园—动物园/亚当斯摩根站（Woodley Park-Zoo/Adams Morgan）。从那里沿卡尔弗特街（Calvert Street）向东走，过杜克·艾灵顿大桥（Duke Ellington Bridge），再左转进入18th Street NW，全程大约15分钟。
+    a: 红线的伍德利公园—动物园/亚当斯摩根站（Woodley Park-Zoo/Adams Morgan）。从那里沿卡尔弗特街（Calvert Street）向东走，过杜克·艾灵顿大桥（Duke Ellington Bridge），再右转进入18th Street NW，全程大约15分钟。
   - q: 营业时间是怎样的？
     a: 周一至周六上午10点到晚上9点，周日上午10点到晚上8点。
   - q: 大概要逛多久？
     a: 建议至少预留45分钟。店内旧书与绝版书分布在好几层楼，认真淘书的人往往会待得更久。
   - q: 附近还有什么值得一去的地方？
-    a: 向东步行约10分钟可到梅里迪安山公园（Meridian Hill Park，又称马尔科姆·X公园）。18th Street向南延伸至哥伦比亚路（Columbia Road）一带，餐厅酒吧云集；从伍德利公园站出发，国家动物园也近在咫尺。
+    a: 向东步行约10分钟可到梅里迪安山公园（Meridian Hill Park，又称马尔科姆·X公园）。18th Street从哥伦比亚路（Columbia Road）向南，沿街餐厅酒吧云集；从伍德利公园站出发，国家动物园也近在咫尺。
 ---
 
 ## 一家比周边店铺都长寿的书店
 
-亚当斯摩根（Adams Morgan）的18th Street上，店铺招牌换了一茬又一茬，这家书店却从1981年起就一直守在原地。迷城书店（Lost City Books）专营旧书与绝版书，藏书堆满了一栋联排式建筑里的好几层楼，从哥伦比亚路（Columbia Road）街角往上走几步就能到。
+亚当斯摩根（Adams Morgan）的18th Street上，店铺招牌换了一茬又一茬，这家书店却从1981年起就一直守在原地。迷城书店（Lost City Books）专营旧书与绝版书，藏书堆满了一栋联排式建筑里的好几层楼，就在与哥伦比亚路（Columbia Road）交会的街角南面。
 
 不少老住户至今仍习惯叫它旧名——闲时书店（Idle Time Books）。不管叫什么名字，在这条以酒吧和深夜论块卖的披萨闻名的街上，它始终是难得清静的一站。
 
@@ -30,7 +30,7 @@ faq:
 
 - 沿卡尔弗特街（Calvert Street）向东走。
 - 穿过洛克克里克公园（Rock Creek Park）上方的杜克·艾灵顿大桥（Duke Ellington Bridge）。
-- 左转进入18th Street NW，书店就在哥伦比亚路以北的那个街区。
+- 右转进入18th Street NW，书店就在哥伦比亚路南面不远处。
 
 同样在红线上的杜邦环岛站（Dupont Circle），沿18th Street往北走要远一些，穿过卡罗拉玛（Kalorama）街区，大约需要20到25分钟。亚当斯摩根一带的路边停车位很紧张，尤其是周末晚上，所以坐地铁通常更省心。
 

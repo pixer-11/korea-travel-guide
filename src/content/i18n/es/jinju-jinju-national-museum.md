@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jinju-jinju-national-museum
-srcHash: '13d00776ebae'
+srcHash: '3e1ecf3c76e6'
 title: 'Museo Nacional de Jinju: Guía de viaje'
 description: El Museo Nacional de Jinju se encuentra dentro de Jinjuseong (Fortaleza de Jinju), justo a orillas del río Namgang, y es el mejor lugar de Corea para comprender los brutales asedios de Jinju durante la Guerra Imjin de 1592-93.
 quickAnswer: El Museo Nacional de Jinju se encuentra dentro de Jinjuseong (Fortaleza de Jinju), justo a orillas del río Namgang, y es el mejor lugar de Corea para comprender los brutales asedios de Jinju durante la Guerra Imjin de 1592-93. Dedícale entre 90 minutos y dos horas, combínalo con un paseo por las murallas de la fortaleza y el Pabellón Chokseongnu, y visítalo una mañana de martes a viernes si quieres tener las salas para ti solo.
@@ -36,7 +36,7 @@ La exhibición principal es la galería de la Guerra Imjin, y vale la pena deten
 
 Las vitrinas contienen arcabuces de mecha, espadas y armaduras recuperadas de la época, junto con biombos de batalla pintados que representan el humo y el caos del asedio en colores planos y vívidos. Un ala independiente retrocede aún más en el tiempo, recorriendo los artefactos de la era Gaya y prehistóricos de Gyeongsangnam-do: cerámica, objetos funerarios y piezas de bronce que asientan la historia de la región mucho antes de las guerras del siglo XVI.
 
-El propio edificio, diseñado por el arquitecto Kim Swoo-geun, también merece atención: su forma de hormigón oscura, semejante a una fortaleza, y sus patios interiores evocan deliberadamente las murallas de piedra que lo rodean, de modo que la arquitectura nunca se siente en desacuerdo con su entorno.
+El propio edificio, diseñado por el arquitecto Kim Swoo-geun, también merece atención: es una interpretación en piedra de una pagoda tradicional coreana de madera.
 
 Calcula unos 90 minutos para un ritmo normal, o dos horas completas si lees con atención los paneles en inglés y te detienes en la sala de exposiciones especiales, que rota muestras temporales sobre historia y arte regional.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: antalya-perge-ancient-city
-srcHash: '1a719e0fd38b'
+srcHash: '7a0738ae6858'
 title: 'Ciudad antigua de Perge: guía de viaje de Antalya (4.7★)'
 description: 'Perge es una extensa ciudad grecorromana situada a unos 18 km al este de Antalya, abierta todos los días a partir de las 8:00, y bien merece dos o tres horas de visita. 4.7★ (8.653 reseñas): lo que dicen los visitantes, horarios y consejos prácticos.'
 quickAnswer: 'Perge es una extensa ciudad grecorromana situada a unos 18 km al este de Antalya, abierta todos los días a partir de las 8:00, y bien merece dos o tres horas de visita. Conviene ir justo a la apertura o, en verano, después de las 17:00 para esquivar los autobuses turísticos y el peor calor, ya que el yacimiento apenas tiene sombra. De noviembre a abril, el yacimiento cierra a las 17:00. Lleve calzado adecuado: las losas de mármol de la calle porticada son irregulares y se vuelven resbaladizas cuando llueve.'
@@ -40,7 +40,7 @@ La entrada se hace a través de las torres helenísticas en forma de herradura, 
 
 La calle principal porticada es el gran protagonista: columnas rotas, capiteles labrados y fachadas de tiendas bordean ambos lados, mientras el antiguo canal de agua sigue corriendo por el centro como una espina dorsal. Vale la pena buscar el complejo termal cerca de la entrada, donde los arcos de ladrillo y las losas de mármol aún permiten distinguir las salas de agua caliente, templada y fría.
 
-Conviene subir la pequeña colina sobre la zona del teatro (el teatro en sí suele estar vallado por obras de restauración, así que hay que comprobarlo al llegar) para disfrutar de una vista sobre el ágora y hacia el montículo de la acrópolis, el emplazamiento original de la ciudad. El estadio, situado justo fuera de la zona con entrada, merece el paseo extra: todavía se distinguen las tiendas abovedadas que antaño se extendían bajo las gradas.
+Conviene subir la pequeña colina sobre la zona del teatro (el teatro en sí permanece cerrado al público hasta que termine su restauración) para disfrutar de una vista sobre el ágora y hacia el montículo de la acrópolis, el emplazamiento original de la ciudad. El estadio, situado justo fuera de la zona con entrada, merece el paseo extra: todavía se distinguen las tiendas abovedadas que antaño se extendían bajo las gradas.
 
 Conviene reservar al menos dos o tres horas. Como apenas hay sombra en ningún punto, es mejor planificar el tiempo según ese factor y no solo según las distancias del mapa.
 

@@ -54,6 +54,7 @@ faq:
     a: Inside the complex there are the Rabati walls, citadel and mosque. Sapara Monastery is a short drive out of town. Vardzia's cave monastery is about an hour and a half south and makes an easy day trip from Akhaltsikhe.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## A regional archive behind fortress walls
@@ -104,7 +105,7 @@ The museum's Georgian name includes *muzeumi*, which is easy to recognise on sig
 
 Akhaltsikhe is the main town of Samtskhe-Javakheti and a natural base for the region. Marshrutkas (shared minibuses) run from Tbilisi's Didube bus station, and the trip takes around three to four hours. Most visitors come via Borjomi, which is less than an hour's drive to the north-east.
 
-In town, Rabati sits on raised ground on the south bank of the Potskhovi. From the centre you can walk there, or take a short taxi ride if you are carrying bags. The address on maps is JXRG+V9V. Typing "Rabati Castle" into a map app is usually quicker.
+In town, Rabati sits on raised ground on the north bank of the Potskhovi. From the centre you can walk there, or take a short taxi ride if you are carrying bags. The address on maps is JXRG+V9V. Typing "Rabati Castle" into a map app is usually quicker.
 
 ## Building a day around it
 

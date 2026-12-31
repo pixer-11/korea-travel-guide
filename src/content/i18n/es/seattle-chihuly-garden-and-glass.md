@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seattle-chihuly-garden-and-glass
-srcHash: '601877691752'
+srcHash: '2cac61c2dd9e'
 title: 'Chihuly Garden and Glass: Guía de viaje de Seattle'
 description: Chihuly Garden and Glass se encuentra a los pies del Space Needle, en el Seattle Center, y merece dos horas de tu día, hagas o no la visita al Needle en sí.
 quickAnswer: Chihuly Garden and Glass se encuentra a los pies del Space Needle, en el Seattle Center, y merece dos horas de tu día, hagas o no la visita al Needle en sí. Ve justo cuando abran entre semana o antes de las 11:00 los fines de semana para admirar el cristal sin tener que mirar por encima de los hombros de los demás. Cuenta con pagar una entrada de precio medio (consulta las tarifas actuales en línea, y ten en cuenta que las entradas combinadas con el Space Needle suelen salir más económicas).
@@ -50,4 +50,4 @@ Como se encuentra en medio de una de las zonas turísticas más concurridas de l
 
 Ve justo cuando abran entre semana o antes de las 11:00 los fines de semana. Si vas un día en que cierren más tarde, verás cómo el cristal del Jardín exterior brilla con la luz artificial sobre el fondo del cielo que se va oscureciendo. El error que comete la mayoría de los primerizos es apresurarse para llegar a la fila del Space Needle de al lado; en cambio, tómatelo con calma, especialmente en el Glasshouse, donde la pieza cambia de carácter a medida que las nubes se mueven afuera.
 
-El pago es el habitual con tarjeta/sin contacto en las taquillas y en la tienda de regalos; no existe cultura de propinas en un entorno de museo. Si lo vas a combinar con el Space Needle, compra la entrada combinada en lugar de dos por separado: así es como lo hace casi todo el mundo que visita ambas atracciones en un mismo día, y te ahorras una segunda espera en la cola.
+El pago es el habitual con tarjeta/sin contacto en las taquillas y en la tienda de regalos; no existe cultura de propinas en un entorno de museo. No se puede entrar con maletas, bolsos grandes ni cochecitos grandes, pero el guardarropa los guarda gratis. Si lo vas a combinar con el Space Needle, compra la entrada combinada en lugar de dos por separado: así es como lo hace casi todo el mundo que visita ambas atracciones en un mismo día, y te ahorras una segunda espera en la cola.

@@ -1,6 +1,6 @@
 ---
 title: 'Plaza Mayor: Madrid Travel Guide'
-description: Plaza Mayor is Madrid's grand 17th-century arcaded square in the Centro district, a five-minute walk south of Puerta del Sol. Come for the architecture and the equestrian statue of Philip III, but eat elsewhere, since the arcade cafés are priced for tourists.
+description: Plaza Mayor is Madrid's grand 17th-century arcaded square in the Centro district, a five-minute walk southwest of Puerta del Sol. Come for the architecture and the equestrian statue of Philip III, but eat elsewhere, since the arcade cafés are priced for tourists.
 country: Spain
 region: Madrid
 category: attraction
@@ -32,7 +32,7 @@ place:
 tags:
   - madrid
   - top attraction
-quickAnswer: Plaza Mayor is Madrid's grand 17th-century arcaded square in the Centro district, a five-minute walk south of Puerta del Sol. Come for the architecture and the equestrian statue of Philip III, but eat elsewhere, since the arcade cafés are priced for tourists. Arrive early morning or after dark to see it without the crowds; midday is packed.
+quickAnswer: Plaza Mayor is Madrid's grand 17th-century arcaded square in the Centro district, a five-minute walk southwest of Puerta del Sol. Come for the architecture and the equestrian statue of Philip III, but eat elsewhere, since the arcade cafés are priced for tourists. Arrive early morning or after dark to see it without the crowds; midday is packed.
 faq:
   - q: How do I get to Plaza Mayor by metro?
     a: >-
@@ -57,14 +57,14 @@ faq:
       Miguel.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
 
 You come up out of the narrow streets of old Madrid and suddenly the buildings pull back and the sky opens above a vast rectangular square, hemmed in on all four sides by uniform façades of dark red brick and grey slate roofs, three storeys of wrought-iron balconies stacked above a continuous stone arcade. Plaza Mayor was built to impress, and after four centuries it still does.
 
-In the middle sits a bronze equestrian statue of Philip III, the king who ordered the square's construction in the early 1600s, reins in hand, looking out over whatever is happening below, street performers in gold body paint, caricature artists, a small crowd photographing the frescoed Casa de la Panadería on the north side, whose façade is covered in painted mythological figures that were repainted as recently as the 1990s.
+In the middle sits a bronze equestrian statue of Philip III, the king who in 1617 ordered the square to be finished, reins in hand, looking out over whatever is happening below, street performers in gold body paint, caricature artists, a small crowd photographing the frescoed Casa de la Panadería on the north side, whose façade is covered in painted mythological figures that were repainted as recently as the 1990s.
 
 ## Getting there
 

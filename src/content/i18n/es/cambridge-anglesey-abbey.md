@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cambridge-anglesey-abbey
-srcHash: '7daf5706a4ef'
+srcHash: 'aba9ce43b456'
 title: 'Anglesey Abbey: guía de viaje de Cambridge (4.7★)'
 description: 'En el pueblo de Lode, a unos 10 km al noreste de Cambridge por la B1102, Anglesey Abbey reúne una casa amueblada de estilo jacobino, un molino de agua aún en funcionamiento y 40 hectáreas de jardines escultóricos. 4.7★ (8,169 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el pueblo de Lode, a unos 10 km al noreste de Cambridge por la B1102, Anglesey Abbey reúne una casa amueblada de estilo jacobino, un molino de agua aún en funcionamiento y 40 hectáreas de jardines escultóricos. Entre semana, los jardines están más tranquilos de 10am a 11am. Los fines de semana, acuda antes de las 11am para evitar la franja de mayor afluencia.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuál es la mejor época para visitarla?
     a: La estación más célebre es el invierno, por la arboleda de abedules del Jardín de Invierno y las campanillas de febrero. En primavera destaca el Jardín de los Jacintos y, al final del verano, el Jardín de las Dalias. Los fines de semana de febrero son los más concurridos, así que reserve con antelación.
   - q: ¿La casa y los jardines tienen el mismo horario?
-    a: No siempre. Los jardines abren a las 9:30am y cierran a las 4pm en invierno y más tarde en verano. La casa abre más tarde y cierra antes que los jardines. La última entrada a los jardines es una hora antes del cierre y a la casa, media hora antes del cierre. Consulte en la web del National Trust los horarios para la fecha de su visita y los del molino.
+    a: No siempre. Los jardines abren a las 9:30am y cierran a las 4pm en invierno y más tarde en verano. La casa abre más tarde y cierra antes que los jardines. La última entrada a los jardines es una hora antes del cierre y a la casa, media hora antes del cierre. Consulte en la web del National Trust los horarios para la fecha de su visita y los del molino. El 24 y el 25 de diciembre cierra todo el recinto.
 ---
 
 ## De priorato a casa de coleccionista

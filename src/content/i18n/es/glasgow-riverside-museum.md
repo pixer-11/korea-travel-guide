@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: glasgow-riverside-museum
-srcHash: '0945b8d11c07'
+srcHash: '4b56acce480f'
 title: 'Museo Riverside (Riverside Museum): guía de viaje de Glasgow (4.7★)'
 description: 'En el muelle de Pointhouse (Pointhouse Quay), en el barrio de Partick, donde el río Kelvin desemboca en el Clyde, se encuentra el Museo Riverside de Glasgow, a unos 10 o 15 minutos a pie de la estación de Partick. 4.7★ (21,209 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Museo Riverside se levanta en el muelle de Pointhouse (Pointhouse Quay), en el barrio glasgowiano de Partick, justo donde el río Kelvin se une al Clyde. Desde la estación de Partick se llega a pie en unos 10 o 15 minutos. Los días laborables hay poca gente durante todo el horario, de 10am a 5pm (los viernes abre a las 11am). Los fines de semana la mayor afluencia se concentra entre las 11am y las 5pm, así que, si va en sábado, conviene llegar a la apertura de las 10am.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Museo Riverside?
     a: Entre semana hay poca gente durante todo el horario de apertura, de 10am a 5pm. Tenga en cuenta que los viernes abre a las 11am. Los fines de semana se llena más entre las 11am y las 5pm, por lo que, si va en sábado, lo mejor es llegar para la apertura de las 10am.
   - q: ¿Cuál es el horario de apertura?
-    a: De lunes a jueves y los sábados abre de 10am a 5pm; los viernes y domingos, de 11am a 5pm.
+    a: De lunes a jueves y los sábados abre de 10am a 5pm; los viernes y domingos, de 11am a 5pm. Cierra varios días en torno a Navidad y Año Nuevo (del 24 al 26 de diciembre y del 31 de diciembre al 2 de enero en la temporada 2026/27).
   - q: ¿Cómo se llega al Museo Riverside en transporte público?
     a: Tome el metro de Glasgow (Glasgow Subway) o un tren de cercanías hasta Partick. Desde allí hay un paseo de 10 a 15 minutos en dirección sur hasta 100 Pointhouse Rd, a orillas del Clyde. También puede ir caminando desde el centro por el Clyde Walkway, hacia el oeste.
   - q: ¿Cuánto tiempo conviene dedicarle?

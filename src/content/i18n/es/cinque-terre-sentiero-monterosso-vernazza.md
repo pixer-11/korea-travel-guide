@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cinque-terre-sentiero-monterosso-vernazza
-srcHash: 'af4e2887a78a'
+srcHash: '39bee27d5401'
 title: 'Sentiero Monterosso - Vernazza: Guía de viaje de Cinque Terre'
 description: 'El tramo Monterosso–Vernazza es el clásico primer segmento del Sentiero Azzurro (Sendero Azul): unos 3,3 km, 1,5–2 horas subiendo y bajando entre viñedos y vistas al mar desde los acantilados. 4,5★ (1.468 reseñas). Lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'El tramo Monterosso–Vernazza es el clásico primer segmento del Sentiero Azzurro (Sendero Azul): unos 3,3 km, 1,5–2 horas subiendo y bajando entre viñedos y vistas al mar desde los acantilados. No hay barrera de cierre, pero el sendero permanece cerrado mientras haya una alerta meteorológica naranja o roja. Para evitar las aglomeraciones, ve entre semana a primera hora de la mañana o después de las 16:00. Suele exigirse un pase de senderismo (Cinque Terre Card) en temporada alta — comprueba las normas vigentes antes de salir.'
@@ -13,9 +13,9 @@ faq:
   - q: ¿Cuándo hay menos gente en el sendero?
     a: Los días de semana entre las 16:00 y las 17:00 hay notablemente menos gente. Los fines de semana, cuando menos gente hay es entre las 9:00 y las 14:00.
   - q: ¿Es un sendero difícil o apto para niños?
-    a: Es más empinado y pedregoso que otros senderos de Cinque Terre, con tramos estrechos junto al acantilado y escalones de piedra irregulares. Pueden recorrerlo niños y adultos con una forma física razonable, pero no es apto para cochecitos. Es obligatorio llevar calzado cerrado con suela antideslizante y con dibujo.
+    a: Es más empinado y pedregoso que otros senderos de Cinque Terre, con tramos estrechos junto al acantilado y escalones de piedra irregulares. El parque lo clasifica como sendero para excursionistas expertos, así que los niños deben tener paso firme, y no es apto para cochecitos. Es obligatorio llevar calzado cerrado con suela antideslizante y con dibujo.
   - q: ¿Puedo hacer esta caminata en un solo sentido y volver en tren?
-    a: Sí, así es como la hace la mayoría. Los trenes entre Monterosso y Vernazza son frecuentes y tardan unos 4 minutos, lo que facilita hacer la caminata en un solo sentido.
+    a: Sí, así es como la hace la mayoría, y en algunos festivos de primavera de mucha afluencia, como Pascua y el 1 de mayo, el parque convierte el sendero en un recorrido de sentido único de Monterosso a Vernazza. Los trenes entre Monterosso y Vernazza son frecuentes y tardan unos 4 minutos, lo que facilita hacer la caminata en un solo sentido.
 ---
 
 ## Por qué este tramo, y no los otros
@@ -71,7 +71,7 @@ Empieza temprano — no solo por la tranquilidad, sino porque la luz sobre las t
 
 - Muchos tramos del Sentiero Azzurro requieren una Cinque Terre Trekking Card de pago en temporada alta, que se controla en puestos a lo largo de la ruta. Compra o descarga la tuya antes de empezar a subir, no a mitad de camino.
 - Las condiciones del sendero cambian tras las tormentas, con tramos que a veces se cierran por reparaciones de deslizamientos de tierra; consulta la web oficial del parque de Cinque Terre la mañana de tu caminata.
-- Apártate en los tramos estrechos para dejar pasar a excursionistas más rápidos o al tráfico en sentido contrario. Es un sendero de doble dirección con poco espacio para cruzarse.
+- Apártate en los tramos estrechos para dejar pasar a excursionistas más rápidos o al tráfico en sentido contrario. Hay poco espacio para cruzarse y, algunos días de mucha afluencia en primavera, el parque convierte el sendero en un recorrido de sentido único de Monterosso a Vernazza.
 - Lleva efectivo para los pequeños puestos de miel, vino y limonada que algunos vecinos instalan en los tramos más tranquilos.
 - Llévate contigo todo lo que traigas; no hay papeleras en el propio sendero.
 

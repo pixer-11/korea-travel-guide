@@ -49,7 +49,7 @@ faq:
   - q: When is the quietest time to visit the Royal Pavilion?
     a: The quietest window is 10am to 11am on weekdays, early in the visiting day. Weekends from 12pm to 5pm are the busiest, so avoid them if you can.
   - q: What are the Royal Pavilion's opening hours?
-    a: From April to September the palace opens daily from 9:30am to 5:45pm, with last admission at 5pm. From October to March it opens daily from 10am to 5:15pm, with last admission at 4:30pm.
+    a: From April to September the palace opens daily from 9:30am to 5:45pm, with last admission at 5pm. From October to March it opens daily from 10am to 5:15pm, with last admission at 4:30pm. Over the Christmas holidays it closes on 25 and 26 December and 1 January, and at 2:30pm on 24 December.
   - q: How long do I need at the Royal Pavilion?
     a: Plan on about 90 minutes for the state rooms and the Great Kitchen. Add time for the Pavilion Garden and the Brighton Museum next door.
   - q: How do I get to the Royal Pavilion from Brighton station?
@@ -58,7 +58,7 @@ faq:
     a: Brighton Museum & Art Gallery and the Dome share its garden. North Laine and The Lanes are a few minutes' walk away, and Brighton Palace Pier is about ten minutes south.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 ---
 ## Domes Above the Old Steine
 
@@ -102,7 +102,7 @@ The quietest window is 10am to 11am on weekdays, which lines up with opening tim
 - **Leave the garden until last.** It is free to walk through and you can come back to it later. Sections close in turn for restoration until late 2027, with the rest of the garden open.
 - **Check photography rules at the door.** Flash and tripods are generally not welcome around fragile painted surfaces.
 
-From April to September the palace opens daily from 9:30am to 5:45pm, with last admission at 5pm. From October to March it opens daily from 10am to 5:15pm, with last admission at 4:30pm. Children under 14 must be accompanied by someone aged 16 or over.
+From April to September the palace opens daily from 9:30am to 5:45pm, with last admission at 5pm. From October to March it opens daily from 10am to 5:15pm, with last admission at 4:30pm. Over the Christmas holidays it closes on 25 and 26 December and 1 January, and at 2:30pm on 24 December. Children under 14 must be accompanied by someone aged 16 or over.
 
 ## Planning Your Time
 

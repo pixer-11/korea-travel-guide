@@ -1,6 +1,6 @@
 ---
 title: 'Basilica of Saint John: Selcuk Travel Guide (4.7★)'
-description: The Basilica of Saint John in Selcuk sits on Ayasuluk Hill above the town center, open daily from 8:30am. 4.7★ (3,198 reviews). What visitors say, hours, and tips.
+description: The Basilica of Saint John in Selcuk sits on Ayasuluk Hill above the town center, open daily from 8am. 4.7★ (3,198 reviews). What visitors say, hours, and tips.
 country: Turkey
 region: Selcuk
 category: attraction
@@ -36,16 +36,16 @@ place:
 tags:
   - selcuk
   - viewpoint
-quickAnswer: The Basilica of Saint John in Selcuk sits on Ayasuluk Hill above the town center, open daily from 8:30am. It closes at 7pm from April to September and at 5:30pm from October to March. Give it 45–60 minutes to walk the ruined nave and climb toward the fortress views. It pairs easily with Ephesus and the Isa Bey Mosque below, both a short walk or drive away.
+quickAnswer: The Basilica of Saint John in Selcuk sits on Ayasuluk Hill above the town center, open daily from 8am. In winter it closes at 6pm, with last entry at 5:30pm, and in summer it stays open later. Give it 45–60 minutes to walk the ruined nave and climb toward the fortress views. It pairs easily with Ephesus and the Isa Bey Mosque below, both a short walk or drive away.
 faq:
   - q: How much time do I need at the Basilica of Saint John?
     a: Plan on 45 to 60 minutes, or longer if you also climb to the fortress walls above the nave.
   - q: What are the opening hours?
-    a: It opens at 8:30am every day. It closes at 7pm from April to September and at 5:30pm from October to March.
+    a: It opens at 8am every day. In winter it closes at 6pm, with last entry at 5:30pm, and in summer it stays open later.
   - q: Is it close to Ephesus?
     a: Yes, it's about 15 minutes by taxi or dolmuş from Ephesus, or roughly 20 minutes on foot.
   - q: What's the best time of day to visit?
-    a: Right after the 8:30am opening is quietest and coolest; midday sun on the exposed hilltop gets intense, especially in summer.
+    a: Right after the 8am opening is quietest and coolest; midday sun on the exposed hilltop gets intense, especially in summer.
   - q: Can I combine it with other Selcuk sights?
     a: Yes, it's a short walk from the Isa Bey Mosque, which is easy to add to the same visit. The Temple of Artemis ruins are in sight below, but that site has been closed to visitors since 9 December 2026, so you can only see its column from the road.
 aiGenerated: true
@@ -80,7 +80,7 @@ The hilltop position means you also get a panoramic look at the Temple of Artemi
 
 ## When to go
 
-The basilica opens at 8:30am every day. It closes at 7pm from April to September and at 5:30pm from October to March. Early morning, right after opening, is the most comfortable time. The hill has no shade and midday sun on white marble gets intense by late spring.
+The basilica opens at 8am every day. In winter it closes at 6pm, with last entry at 5:30pm, and in summer it stays open later. Early morning, right after opening, is the most comfortable time. The hill has no shade and midday sun on white marble gets intense by late spring.
 
 Spring and autumn are the most forgiving seasons weather-wise. Summer visits are best done before 10am or after 4pm, both to dodge the heat and the tour groups who tend to arrive mid-morning after finishing Ephesus.
 

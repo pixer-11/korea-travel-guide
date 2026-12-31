@@ -76,7 +76,7 @@ faq:
     a: It's on Via Vittorio Emanuele in Palermo's historic center, about a 10-15 minute walk from Palermo Centrale station or the Quattro Canti, with several city bus lines stopping nearby.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -100,7 +100,7 @@ The nave itself is free and open to all visitors during opening hours. Once insi
 - **Crypt**, older stonework beneath the main church, including archbishop tombs
 - **Rooftop terraces**. A climb up narrow stairs for a close-up of the domes and a wide view over Palermo's rooftops to the sea
 
-A combined ticket covers the rooftop terraces, crypt, apses and treasury. Visitors aged 11 to 17 need an adult with them on the roof.
+A combined ticket covers the rooftop terraces, crypt, apses and treasury. Visitors aged 11 to 17 need an adult with them on the roof. At the start of 2027 online tickets for the terraces were on hold because of repair work on part of the roof, so ask at the ticket office whether they're open.
 
 ## When to go
 

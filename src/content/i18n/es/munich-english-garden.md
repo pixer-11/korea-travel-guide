@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: munich-english-garden
-srcHash: '5b6e75c334f3'
+srcHash: '29d4938fdcbf'
 title: 'Jardín Inglés: guía de viaje de Múnich (4.7★)'
 description: Al norte del casco antiguo de Múnich, entre Schwabing y el Isar, se extiende el Jardín Inglés (Englischer Garten), un inmenso parque del siglo XVIII que alberga la ola surfeable del Eisbach, la cervecería al aire libre de la Torre China y el Seehaus, a orillas del lago. Con 4.7★ (69,743 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: Al norte del casco antiguo de Múnich, entre Schwabing y el Isar, se extiende el Jardín Inglés (Englischer Garten), un inmenso parque del siglo XVIII. En su interior se encuentran la ola surfeable del Eisbach, la cervecería al aire libre de la Torre China y el Seehaus, junto al lago. Los fines de semana, la franja más tranquila va de 7am a 8am, mientras que entre las 11am y las 9pm hay mucha afluencia. Conviene, por tanto, madrugar si se quieren disfrutar los senderos y las vistas desde el Monopteros. Para llegar a la zona central del parque, lo más práctico es bajarse en las estaciones Universität o Giselastraße de las líneas U3/U6; al extremo sur se puede ir a pie desde Odeonsplatz.
@@ -42,13 +42,13 @@ Estas praderas son también el lugar donde Múnich toma el sol. En algunas zonas
 
 Más adelante se alza la Torre China (Chinesischer Turm), una pagoda de madera de cinco pisos. A sus pies se encuentra una de las mayores cervecerías al aire libre de Múnich, con miles de asientos a la sombra de los castaños. Los días de mucha afluencia, una banda de música suele tocar desde los balcones de la torre.
 
-Muy cerca, en la parte sur, se encuentra la Casa de Té Japonesa, que la ciudad levantó en una pequeña isla con motivo de los Juegos Olímpicos de 1972.
+De vuelta en el extremo sur, detrás de la Haus der Kunst, está la Casa de Té Japonesa. Se alza en una pequeña isla y fue un regalo a Baviera del maestro de una escuela de té de Kioto con motivo de los Juegos Olímpicos de 1972.
 
 ## El Seehaus y el lago
 
 Al norte de la Torre China aparece el Kleinhesseloher See, un lago con tres islotes por el que navegan barcas de remos. Aquí está la cervecería a orillas del lago que se menciona al describir el parque: el Seehaus, cuyas mesas llegan hasta el borde mismo del agua. Resulta más pequeño y sosegado que la Torre China, y muchos acuden atraídos por las vistas al lago.
 
-Más allá del lago, la autovía Isarring divide el parque en dos. Una vez cruzada, el paisaje se vuelve más agreste: hay menos gente, las praderas son más extensas y a veces se ven ovejas pastando. Los ciclistas continúan hasta las cervecerías al aire libre de Hirschau y Aumeister. Es en esta mitad donde los 78km de senderos muestran todo su valor.
+Más allá del lago, la transitada Isarring, parte de la ronda central de Múnich, divide el parque en dos. Una vez cruzada, el paisaje se vuelve más agreste: hay menos gente, las praderas son más extensas y a veces se ven ovejas pastando. Los ciclistas continúan hasta las cervecerías al aire libre de Hirschau y Aumeister. Es en esta mitad donde los 78km de senderos muestran todo su valor.
 
 ## Fines de semana: la ventana de las siete
 

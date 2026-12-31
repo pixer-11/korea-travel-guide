@@ -80,30 +80,18 @@ quickAnswer: >-
   bronze, and treasure rooms properly.
 faq:
   - q: What are the National Museum of Indonesia's opening hours?
-    a: >-
-      Closed Mondays. Tuesday to Thursday it's open 8am–6pm, and Friday through
-      Sunday it stays open later, until 8pm.
+    a: Closed Mondays. Tuesday to Thursday it's open 8am–6pm, and Friday through Sunday it stays open later, until 8pm.
   - q: When is the quietest time to visit?
-    a: >-
-      On weekends, go between 8am and 9am right at opening. On weekdays, the
-      calmest hour is 6pm–7pm, so a late Friday visit works well since it's open
-      until 8pm.
+    a: On weekends, go between 8am and 9am right at opening. On weekdays, the calmest hour is 6pm–7pm, so a late Friday visit works well since it's open until 8pm.
   - q: How do I get to the museum by public transport?
-    a: >-
-      It's a short walk from Gambir train station, or take TransJakarta to the
-      Monas or Balai Kota busway stop, both a few minutes' walk from the
-      entrance.
+    a: It's a short walk from Gambir station, which serves intercity trains only, or take TransJakarta to the Monas or Balai Kota busway stop, both a few minutes' walk from the entrance.
   - q: How long should I spend at the museum?
-    a: >-
-      Plan for two to three hours to see the bronze and stone sculpture halls,
-      ceramics galleries, ethnographic wing, and the Treasure Room properly.
+    a: Plan for two to three hours to see the bronze and stone sculpture halls, ceramics galleries, ethnographic wing, and the Treasure Room properly.
   - q: What's nearby the museum?
-    a: >-
-      It faces Merdeka Square and sits right across from the National Monument
-      (Monas), making it easy to combine both into one half-day visit.
+    a: It faces Merdeka Square and sits right across from the National Monument (Monas), making it easy to combine both into one half-day visit.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-08'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
@@ -117,7 +105,7 @@ With a 4.7-star rating from over 20,000 reviews, it's consistently one of the be
 
 The museum sits on Jl. Medan Merdeka Barat, directly facing Merdeka Square and the National Monument (Monas), in Gambir, Central Jakarta.
 
-The nearest train stop is Gambir Station, a short walk or quick becak/ojek ride away. If you're using the TransJakarta busway, the Monas or Balai Kota corridor stops drop you within a few minutes' walk.
+Gambir Station is a short walk or quick ojek ride away, but it serves intercity trains only. Commuter trains don't stop there, so get off at Juanda or Gondangdia instead. If you're using the TransJakarta busway, the Monas or Balai Kota corridor stops drop you within a few minutes' walk.
 
 Grab or Gojek rides are cheap and simple if you'd rather skip navigating on foot in the heat.
 

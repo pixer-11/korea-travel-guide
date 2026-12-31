@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: bugis-supertree-grove
-srcHash: '80ac6d30715a'
+srcHash: 'b7cdd55886e9'
 title: 'Supertree Grove: Guía de viaje de Marina Bay (4,7★)'
 description: 'Supertree Grove se encuentra en Gardens by the Bay, junto al malecón de Marina Bay, al lado de Marina Bay Sands. 4,7★ (55.496 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Supertree Grove se encuentra en Gardens by the Bay, junto al malecón de Marina Bay, al lado de Marina Bay Sands. Abre de 5:00 a 2:00 todos los días, pero el verdadero motivo para ir es el espectáculo gratuito de luz y sonido Garden Rhapsody, que tiene lugar cada noche a las 19:45 y a las 20:45. Conviene llegar a más tardar a las 19:00 para hacerse con un buen sitio en el césped antes de que se llene de gente. Durante Christmas Wonderland, de finales de noviembre a principios de enero, necesitas una entrada del evento para acceder al bosquecillo al caer la tarde.
 faq:
   - q: ¿Cómo llego a Supertree Grove desde Bugis?
-    a: Toma el MRT desde la estación Bugis hasta la estación Bayfront (dos paradas por la línea Downtown/Circle) y luego sigue el paseo cubierto que lleva directamente a Gardens by the Bay. Si vas a pie por el malecón, calcula unos 40 minutos.
+    a: Toma el MRT desde la estación Bugis hasta la estación Bayfront (dos paradas por la línea Downtown) y luego sigue el paseo cubierto que lleva directamente a Gardens by the Bay. Si vas a pie por el malecón, calcula unos 40 minutos.
   - q: ¿Es gratis visitar Supertree Grove?
     a: Sí, tanto pasear por el bosquecillo como ver el espectáculo de luces Garden Rhapsody son gratuitos. La excepción es Christmas Wonderland, de finales de noviembre a principios de enero, cuando, al caer la tarde, solo pueden entrar en el bosquecillo quienes tengan entrada para el evento. Las atracciones adicionales, como el OCBC Skyway, el Flower Dome y el Cloud Forest, siempre requieren entradas de pago por separado.
   - q: ¿A qué hora es el espectáculo de luces?
@@ -30,7 +30,7 @@ Esto no es un rincón tranquilo de Singapur. Se trata de una de las atracciones 
 
 Caminar desde Bugis hasta Gardens by the Bay toma unos 40 minutos, bordeando el malecón y pasando por el Esplanade y Marina Bay Sands.
 
-Si prefieres no caminar con el calor, puedes tomar el MRT en la estación Bugis (línea East West/Downtown) hasta la estación Bayfront, en la línea Circle/Downtown: son solo dos paradas, y desde allí un corto paseo cubierto conduce directamente a los jardines.
+Si prefieres no caminar con el calor, puedes tomar el MRT en la estación Bugis (línea East West/Downtown) hasta la estación Bayfront, en la línea Downtown: son solo dos paradas, y desde allí un corto paseo cubierto conduce directamente a los jardines.
 
 Los taxis y las aplicaciones de transporte también son baratos y abundantes para este trayecto corto, algo especialmente útil después del anochecer, cuando termina el espectáculo de luces y todo el mundo sale al mismo tiempo.
 

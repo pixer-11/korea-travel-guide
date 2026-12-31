@@ -52,9 +52,10 @@ faq:
   - q: Why is Burnett House significant?
     a: It is a restored 1938 home and the only remaining two-storey house by architect Beni Burnett. It shows how pre-war Darwin homes used raised floors, louvres and deep eaves to stay cool. It also survived the city's wartime bombing and Cyclone Tracy.
   - q: What is nearby?
-    a: Mindil Beach is just below the headland. The Mindil Beach Sunset Market runs on Thursday evenings in the dry season. The George Brown Darwin Botanic Gardens are also close by.
+    a: Mindil Beach is just below the headland. The Mindil Beach Sunset Market runs on Thursday and Sunday evenings from late April to late October. The George Brown Darwin Botanic Gardens are also close by.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## A house built to beat the heat
@@ -99,6 +100,6 @@ The wet season has its own appeal. When the air is thick and storms build over t
 
 ## After the tour: down the hill
 
-Burnett House closes at 1pm, which leaves you the rest of the day free. Myilly Point sits right above **Mindil Beach**, so you can walk down to the sand easily. During the dry season, the **Mindil Beach Sunset Market** runs on Thursday evenings, and that pairs well with a Thursday morning tour.
+Burnett House closes at 1pm, which leaves you the rest of the day free. Myilly Point sits right above **Mindil Beach**, so you can walk down to the sand easily. From late April to late October, the **Mindil Beach Sunset Market** runs on Thursday and Sunday evenings, and a Thursday pairs well with a morning tour.
 
 The **George Brown Darwin Botanic Gardens** are also close by on Gardens Road, with shady paths for the hottest part of the afternoon. In the other direction, the city centre and the **Bicentennial Park** foreshore are a short drive away, so it is easy to spend a whole morning on Larrakeyah and Darwin's history.

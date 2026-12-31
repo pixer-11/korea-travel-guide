@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: segovia-catedral-de-segovia
-srcHash: '87d0f94fc3b6'
+srcHash: 'd92ffa5cb265'
 title: 'Catedral de Segovia: Guía de viaje (4.7★)'
-description: 'La Catedral de Segovia se alza en lo alto del casco antiguo, junto a la Plaza Mayor, y sus torres de tono dorado se ven desde casi cualquier carretera de acceso a la ciudad. 4.7★ (27.046 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: La Catedral de Segovia se alza en lo alto del casco antiguo, junto a la Plaza Mayor, y sus torres de tono dorado se ven desde casi cualquier carretera de acceso a la ciudad. De finales de abril a mediados de septiembre abre de 9:00 a 21:30 y el resto del año, de 9:30 a 18:30. Los domingos no abre hasta las 13:30. Los fines de semana se llena a partir del mediodía, así que las mañanas entre semana son más tranquilas. Conviene reservar entre 45 minutos y una hora para recorrer la nave, el claustro y las capillas.
+description: 'La Catedral de Segovia se alza en lo alto del casco antiguo, junto a la Plaza Mayor, y sus agujas de tono dorado se ven desde casi cualquier carretera de acceso a la ciudad. 4.7★ (27.046 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: La Catedral de Segovia se alza en lo alto del casco antiguo, junto a la Plaza Mayor, y sus agujas de tono dorado se ven desde casi cualquier carretera de acceso a la ciudad. De finales de abril a mediados de septiembre abre de 9:00 a 21:30 y el resto del año, de 9:30 a 18:30. Los domingos no abre hasta las 13:30. Cierra todo el día el 1 y el 6 de enero, el Viernes Santo y el 25 y el 31 de diciembre. Los fines de semana se llena a partir del mediodía, así que las mañanas entre semana son más tranquilas. Conviene reservar entre 45 minutos y una hora para recorrer la nave, el claustro y las capillas.
 faq:
   - q: ¿Dónde está exactamente la catedral y cuál es el punto de referencia más cercano?
     a: Da a la Plaza Mayor, en el casco antiguo de Segovia, en la calle Marqués del Arco, 1. Se encuentra a poca distancia a pie del Alcázar, en un extremo del casco antiguo, y del acueducto romano, en el otro.
   - q: ¿Cuál es el horario de apertura?
-    a: Desde aproximadamente el 21 de abril hasta el 17 de septiembre, abre de 9:00 a 21:30 de lunes a sábado y de 13:30 a 21:30 los domingos. El resto del año abre de 9:30 a 18:30 y los domingos, de 13:30 a 18:30. El último acceso es 30 minutos antes del cierre y no se permiten las visitas turísticas durante los oficios religiosos.
+    a: Desde aproximadamente el 21 de abril hasta el 17 de septiembre, abre de 9:00 a 21:30 de lunes a sábado y de 13:30 a 21:30 los domingos. El resto del año abre de 9:30 a 18:30 y los domingos, de 13:30 a 18:30. El último acceso es 30 minutos antes del cierre y no se permiten las visitas turísticas durante los oficios religiosos. La catedral cierra el 1 y el 6 de enero, el Viernes Santo y el 25 y el 31 de diciembre, y parte del día en algunas fiestas religiosas.
   - q: ¿Cuándo hay menos gente?
     a: Entre semana, desde la apertura hasta las 11:00 aproximadamente. Los sábados también conviene llegar antes de las 11:00, ya que los fines de semana la afluencia alcanza su punto máximo a partir del mediodía.
   - q: ¿Cuánto tiempo debo reservar para la visita?
@@ -20,7 +20,7 @@ faq:
 
 ## Qué es lo que se ve
 
-Esta es la última gran catedral gótica construida en España, terminada entre los siglos XVI y XVII tras la destrucción de la anterior —más cercana al Alcázar— durante una revuelta. Los lugareños todavía la llaman "la Dama de las Catedrales" por su tamaño y por sus torres de piedra caliza clara, que superan los 88 metros de altura. En el interior, la nave sorprende por ser especialmente alta y estrecha, con una bóveda de crucería que atrae la mirada hacia arriba en lugar de hacia el frente.
+Esta es la última gran catedral gótica construida en España, terminada entre los siglos XVI y XVII tras la destrucción de la anterior —más cercana al Alcázar— durante una revuelta. Los lugareños todavía la llaman "la Dama de las Catedrales" por su tamaño y por su torre de piedra caliza clara, de casi 90 metros de altura. En el interior, la nave sorprende por ser especialmente alta y estrecha, con una bóveda de crucería que atrae la mirada hacia arriba en lugar de hacia el frente.
 
 Las vidrieras son el principal atractivo. Hay 157, la mayoría de los siglos XVI y XVII, y según la hora del día resplandecen en tonos ámbar y azul. Las capillas laterales albergan retablos, sepulcros y pinturas acumulados a lo largo de cinco siglos, de modo que recorrer el deambulatorio se convierte en un pequeño paseo artístico.
 

@@ -50,13 +50,13 @@ faq:
     a: The Bolognina neighborhood has everyday local trattorias and is close to MAMbo (Museum of Modern Art Bologna), making it easy to pair with an evening art stop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 ## What's inside
 
 The centerpiece is the actual wreckage of Itavia Flight 870, a DC-9 that fell into the Tyrrhenian Sea on 27 June 1980, killing all 81 aboard.
 
-Bologna-born artist Christian Boltanski and architect Christian Hauvette reassembled the recovered fragments into the full silhouette of the plane, suspended in a dark hall. Around it hang 81 black mirrors, one per victim, and speakers play whispered phrases expressing everyday thoughts in memory of those who died.
+French artist Christian Boltanski created the installation that surrounds the reassembled wreckage in a dark hall. Around it hang 81 black mirrors, one per victim, and speakers play whispered phrases expressing everyday thoughts in memory of those who died.
 
 The crash itself remains one of Italy's great unsolved cases: decades of investigations have pointed toward a missile strike, but no state has ever admitted responsibility. The museum, opened in 2007, treats the wreckage as memorial rather than forensic exhibit; there's little text, mostly darkness, metal and sound.
 

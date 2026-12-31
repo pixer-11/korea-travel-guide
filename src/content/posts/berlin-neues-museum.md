@@ -65,7 +65,7 @@ faq:
   - q: When is the quietest time to visit the Neues Museum?
     a: Weekends are busiest from 11am to 6pm, so avoid those hours if you can. On a Saturday or Sunday, book the 10am opening slot and see Nefertiti first. A weekday visit (Tuesday to Friday) is a more relaxed choice.
   - q: Is the Neues Museum open on Mondays?
-    a: Usually no. It opens Tuesday to Sunday from 10am to 6pm and on some public holiday Mondays.
+    a: Usually no. It opens Tuesday to Sunday from 10am to 6pm and on some public holiday Mondays. It also closes from 15 to 17 March 2027 for maintenance.
   - q: How do I get to the Neues Museum?
     a: Take the U5 to Museumsinsel and walk north across the Lustgarten. You can also take the S-Bahn (S3, S5, S7, S9) to Hackescher Markt and walk about ten minutes over the Friedrichsbrücke. The entrance is usually through the James-Simon-Galerie.
   - q: How long should I spend there?
@@ -74,7 +74,7 @@ faq:
     a: No. Photography is not allowed in the domed room where the bust is displayed. You can take photos in most other galleries.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 ## A ruin rebuilt around its scars
 

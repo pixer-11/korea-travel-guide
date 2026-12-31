@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: belfast-black-sheep-coffee
-srcHash: '5cfadf2c1950'
+srcHash: 'bc125cfc5b87'
 title: 'Black Sheep Coffee: guía de viaje de Belfast (4.3★)'
 description: En pleno centro de Belfast, entre Cornmarket y el Albert Memorial Clock, se encuentra el Black Sheep Coffee de Ann Street. Con una valoración de 4.3★ (144 reseñas), le contamos qué opinan los visitantes, además de su horario y algunos consejos.
 quickAnswer: El Black Sheep Coffee de Ann Street está en el centro de Belfast, entre Cornmarket y el Albert Memorial Clock. Esta cadena de precios asequibles destaca por servir robusta, cuando la mayoría de las cafeterías de especialidad solo trabajan con arábica. Los fines de semana, la franja más tranquila va de 7am a 9am. Conviene evitarla de 11am a 12pm y de 1pm a 6pm, cuando llega el aluvión de gente que sale de compras.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Black Sheep Coffee de Ann Street?
-    a: Los fines de semana, la mayor calma se da entre las 7am y las 9am. De 11am a 12pm y de 1pm a 6pm, en cambio, llegan los compradores del centro y el local vive sus horas de más ajetreo, así que es mejor evitarlas. Para los días laborables la previsión no muestra ninguna franja tranquila, aunque la cafetería abre temprano, a las 6:45am.
+    a: Los fines de semana, la mayor calma se da entre las 7am y las 9am. De 11am a 12pm y de 1pm a 6pm, en cambio, llegan los compradores del centro y el local vive sus horas de más ajetreo, así que es mejor evitarlas. Para los días laborables la previsión no muestra ninguna franja tranquila, aunque la cafetería abre temprano, a las 6:30am.
   - q: ¿Qué horario tiene?
-    a: De lunes a viernes abre de 6:45am a 7:30pm; los sábados, de 7am a 7:30pm, y los domingos, de 7am a 7pm.
+    a: De lunes a viernes abre de 6:30am a 8:30pm; los sábados, de 7am a 8:30pm, y los domingos, de 7am a 7pm.
   - q: ¿Cómo se llega desde el Ayuntamiento (City Hall)?
     a: Suba hacia el norte por Donegall Place y, a la altura de Castle Place y Cornmarket, gire a la derecha para tomar Ann Street. La cafetería está en el 56-58 Ann St, a unos diez minutos del Ayuntamiento.
   - q: ¿Qué distingue a Black Sheep Coffee de otras cafeterías?
@@ -36,7 +36,7 @@ La gran baza de este local es su horario de apertura en fin de semana. Sábados 
 
 De **11am a 12pm** y de **1pm a 6pm**, el panorama del fin de semana cambia por completo. Quienes van de compras entre Cornmarket, Castle Court y Victoria Square usan Ann Street como calle de paso, y el mostrador se llena durante casi toda la tarde. Si necesita una mesa para trabajar o para organizar el día, no llegue en esas franjas.
 
-Entre semana abre todavía antes, a las **6:45am**. Por eso es una de las paradas tempraneras más prácticas del centro si tiene que coger un tren a primera hora o va a empezar una visita guiada a pie.
+Entre semana abre todavía antes, a las **6:30am**. Por eso es una de las paradas tempraneras más prácticas del centro si tiene que coger un tren a primera hora o va a empezar una visita guiada a pie.
 
 ## Qué pedir en el mostrador
 
@@ -68,7 +68,7 @@ La cafetería se encuentra en el núcleo compacto de la ciudad, de modo que se l
 - **Desde la estación Grand Central:** hay que caminar hasta el Ayuntamiento y seguir después la ruta anterior, unos veinte minutos en total. También puede llegar al centro en un autobús Metro.
 - **En coche:** el aparcamiento de varias plantas más evidente es el de Victoria Square, a la vuelta de la esquina.
 
-De lunes a viernes abre de 6:45am a 7:30pm, y los sábados, de 7am a 7:30pm. El domingo el horario es algo más corto: de 7am a 7pm.
+De lunes a viernes abre de 6:30am a 8:30pm, y los sábados, de 7am a 8:30pm. El domingo el horario es algo más corto: de 7am a 7pm.
 
 ## Paseos desde Ann Street
 

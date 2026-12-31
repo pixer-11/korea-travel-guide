@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: yokohama-yokohama-red-brick-warehouse
-srcHash: 'a1ace709baff'
+srcHash: '2f2788976069'
 title: 'Almacenes de Ladrillo Rojo de Yokohama: Guía de Viaje (4.1★)'
 description: 'Los Almacenes de Ladrillo Rojo de Yokohama (Yokohama Akarenga Soko) se encuentran en el distrito costero de Shinko, en el barrio de Naka, a poca distancia a pie de Minato Mirai y de la estación de Bashamichi. 4.1★ (44.921 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Los Almacenes de Ladrillo Rojo de Yokohama (Yokohama Akarenga Soko) se encuentran en el distrito costero de Shinko, en el barrio de Naka, a poca distancia a pie de Minato Mirai y de la estación de Bashamichi. El Edificio 1 abre todos los días de 10:00 a 19:00 y el Edificio 2 de 11:00 a 20:00. Suele haber bastante gente, así que conviene ir a última hora de la mañana en un día de semana si se quiere recorrer las tiendas sin hacer cola. Conviene reservar unos 90 minutos para visitar los dos almacenes, y algo más si hay algún mercado de temporada en la plaza exterior.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es la estación más cercana a los Almacenes de Ladrillo Rojo?
     a: La más cercana es la estación de Bashamichi, en la línea Minatomirai, a unos 10 minutos a pie en dirección al puerto. La estación de Nihon-odori, en la misma línea, queda a una distancia similar.
   - q: ¿Cuál es el horario de apertura?
-    a: El Edificio 1 abre todos los días de 10:00 a 19:00 y el Edificio 2 de 11:00 a 20:00, sin variaciones según el día de la semana.
+    a: El Edificio 1 abre todos los días de 10:00 a 19:00 y el Edificio 2 de 11:00 a 20:00, sin variaciones según el día de la semana. Ambos edificios cierran de vez en cuando un día por mantenimiento (el 13 de enero en 2027).
   - q: ¿Cuánto tiempo conviene reservar para la visita?
     a: Unos 90 minutos son suficientes para recorrer ambos edificios y la plaza a un ritmo normal. Conviene añadir más tiempo si hay algún mercado de temporada o festival en el exterior.
   - q: ¿Hay mucha gente?

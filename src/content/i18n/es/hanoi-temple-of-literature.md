@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hanoi-temple-of-literature
-srcHash: '46a4580fbfea'
+srcHash: 'ae9e69ae8406'
 title: 'Templo de la Literatura: guía de viaje de Hanói (4,6★)'
 description: 'El Templo de la Literatura, la primera universidad nacional de Vietnam, abre todos los días de 8:00 a 17:00 en el número 58 de la calle Quốc Tử Giám, distrito de Đống Đa. 4,6★ (27.221 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'El Templo de la Literatura, la primera universidad nacional de Vietnam, abre todos los días de 8:00 a 17:00 en el número 58 de la calle Quốc Tử Giám, distrito de Đống Đa. Conviene reservar entre 60 y 90 minutos para recorrer sus cinco patios, y lo mejor es ir temprano: los fines de semana se llena de 10:00 a 16:00, aunque entre las 8:00 y las 9:00 el ambiente es tranquilo. Entre semana hay menos gente durante todo el día.'
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo hay que dedicarle a la visita?
     a: La mayoría de los visitantes necesita entre 60 y 90 minutos para ver los cinco patios; los aficionados a la historia que se detienen a leer cada inscripción de las estelas pueden pasar más de dos horas.
   - q: ¿Cómo se llega desde el Casco Antiguo (Old Quarter)?
-    a: 'El templo está a unos 2 km al suroeste del lago Hoan Kiem: el trayecto en taxi o Grab dura entre 10 y 15 minutos, aunque también se puede ir a pie o en bicicleta, ya que la ruta es llana.'
+    a: 'El templo está a unos 2 km al oeste del lago Hoan Kiem: el trayecto en taxi o Grab dura entre 10 y 15 minutos, aunque también se puede ir a pie o en bicicleta, ya que la ruta es llana.'
   - q: ¿Existe algún código de vestimenta?
     a: 'Sí: al tratarse de un lugar de culto activo, es necesario cubrirse los hombros y las rodillas durante la visita.'
 ---

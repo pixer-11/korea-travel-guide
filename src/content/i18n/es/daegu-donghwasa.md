@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: daegu-donghwasa
-srcHash: '2b0b05a2307e'
+srcHash: '307b3dbc0410'
 title: 'Donghwasa: guía de viaje de Daegu (4,4★)'
 description: 'Donghwasa es un extenso complejo budista situado en las laderas del Palgongsan, en Dong-gu, en el extremo norte de Daegu, célebre por su Buda de la Medicina, de 33 metros de altura incluido el pedestal. 4,4★ (2.435 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Donghwasa es un extenso complejo budista situado en las laderas del Palgongsan, en Dong-gu, en el extremo norte de Daegu, célebre por su Buda de la Medicina, de 33 metros de altura incluido el pedestal. Planifique su visita entre las 9:00 y las 17:00 cualquier día de la semana. Los fines de semana son los días de mayor afluencia, así que, si desea recorrer el recinto con tranquilidad, vaya una mañana entre semana a partir de las 9:00. Conviene reservar entre dos y tres horas para recorrer los pabellones del templo y ver el gran Buda. Si desea subir al Palgongsan en teleférico, reserve algo más de tiempo.
@@ -35,7 +35,7 @@ Si se aloja en el centro, lo más sencillo es ir en coche, y hay un aparcamiento
 El camino de entrada bordea un arroyo y atraviesa el pabellón Bongseoru antes de desembocar en el patio principal, presidido por el pabellón Daeungjeon. No se pierda:
 
 - **El pabellón Daeungjeon**, el salón principal de culto, con intrincadas pinturas dancheong (el tradicional decorado multicolor) en el tejado.
-- **El Tongil Yaksayeoraedaebul**, una estatua de piedra del Buda de la Medicina sentado, erigida como monumento a la reunificación de Corea. Mide 33 metros de altura incluido el pedestal y se ve desde mucho más abajo del templo.
+- **El Tongil Yaksayeoraedaebul**, una estatua de piedra del Buda de la Medicina, erigida como monumento a la reunificación de Corea. Mide 33 metros de altura incluido el pedestal y se ve desde mucho más abajo del templo.
 - **El teleférico del Palgongsan**, a poca distancia a pie del templo, que ofrece vistas de la montaña para quien quiera alargar la visita.
 
 El contraste entre las piedras desgastadas por los siglos y los pabellones reconstruidos más recientemente le da a todo el conjunto una sensación de capas superpuestas: se recorren a la vez varias épocas del budismo coreano, no un instante congelado en el tiempo.

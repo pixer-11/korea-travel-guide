@@ -26,31 +26,27 @@ gallery:
 place:
   id: ChIJD-_f9MQnVQ0RcaQotYIya0c
   name: Tour Pey Berland
-  address: 'Pl. Pey Berland, 33000 Bordeaux, France'
+  address: Pl. Pey Berland, 33000 Bordeaux, France
   rating: 4.5
   userRatingsTotal: 3719
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=5146262536167400561&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=5146262536167400561&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 44.8375651
   lng: -0.5766178
   phone: +33 5 56 81 26 25
-  openingHours:
-    - 'Monday: 10:00 AM – 12:30 PM, 2:00 – 5:30 PM'
-    - 'Tuesday: 10:00 AM – 12:30 PM, 2:00 – 5:30 PM'
-    - 'Wednesday: 10:00 AM – 12:30 PM, 2:00 – 5:30 PM'
-    - 'Thursday: 10:00 AM – 12:30 PM, 2:00 – 5:30 PM'
-    - 'Friday: 10:00 AM – 12:30 PM, 2:00 – 5:30 PM'
-    - 'Saturday: 10:00 AM – 12:30 PM, 2:00 – 5:30 PM'
-    - 'Sunday: 10:00 AM – 12:30 PM, 2:00 – 5:30 PM'
   busyness:
     updated: '2026-12-28'
-    weekendBusy: [11, 14, 15, 16]
-    venueId: 'ven_633061794959746f516163523051566e514d39665f2d444a496843'
+    weekendBusy:
+      - 11
+      - 14
+      - 15
+      - 16
+    venueId: ven_633061794959746f516163523051566e514d39665f2d444a496843
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - bordeaux
   - top attraction
-quickAnswer: 'Tour Pey Berland is the freestanding 15th-century Gothic belfry beside Bordeaux Cathedral on Place Pey Berland, and the reason to come is the climb: roughly 230 tight stone steps up to an open-air platform with a 360-degree view over the city''s terracotta rooftops and the Garonne. Budget 30-45 minutes, go right at opening, or late in the afternoon on a weekday, to dodge tour groups, and check current opening hours and ticket prices online before you go, since the tower closes on certain public holidays and Mondays in low season.'
+quickAnswer: 'Tour Pey Berland is the freestanding 15th-century Gothic belfry beside Bordeaux Cathedral on Place Pey Berland, and the reason to come is the climb: roughly 230 tight stone steps up to an open-air platform with a 360-degree view over the city''s terracotta rooftops and the Garonne. Budget 30-45 minutes, go right at opening, or late in the afternoon on a weekday, to dodge tour groups, and book ahead, because the only way in is with a timed e-ticket reserved in advance. It opens every day except 1 January, 1 May and 25 December, with a midday break outside the summer.'
 faq:
   - q: How many steps are there and how long does the visit take?
     a: Around 230 spiral stone steps with no elevator; most visitors spend 30-45 minutes total including the climb, time on the viewing platform, and the descent.
@@ -64,12 +60,12 @@ faq:
     a: Bordeaux Cathedral (Cathédrale Saint-André) is right across the square, and it's a short walk to the Grand Théâtre, Place Gambetta, and the shopping street Rue Sainte-Catherine.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Why this tower, and why alone
 
-Most bell towers are stuck to the side of their cathedral, but Pey Berland stands apart, literally, a few steps across the square from Bordeaux Cathedral (Cathédrale Saint-André). That separation was deliberate: 15th-century builders worried the cathedral's foundations couldn't support the vibration of heavy bells, so Archbishop Pey Berland ordered a standalone belfry instead. What you're looking at today is a slender Flamboyant Gothic spire, finished around 1500, capped centuries later by a gilded statue of the Virgin Mary that replaced the original spire lost to a lightning strike.
+Most bell towers are stuck to the side of their cathedral, but Pey Berland stands apart, literally, a few steps across the square from Bordeaux Cathedral (Cathédrale Saint-André). That separation was deliberate: 15th-century builders worried the cathedral's foundations couldn't support the vibration of heavy bells, so Archbishop Pey Berland ordered a standalone belfry instead. What you're looking at today is a slender Flamboyant Gothic tower, finished around 1500. A storm cut its spire short in the 18th century, and since 1863 a gilded statue of the Virgin Mary has stood on top.
 
 It's a small footprint of a monument, but it's dense with the kind of layered history (religious, architectural, near-miss disasters) that makes Bordeaux's old quarter worth slowing down for.
 
@@ -97,6 +93,8 @@ Spring and autumn mornings tend to be calmer than summer, and because the stairw
 
 ## How to visit like a local
 
-Buy your ticket at the small entrance kiosk rather than expecting online booking. This is a municipal monument, and hours shift seasonally, sometimes with a midday closure and a weekly closed day, so confirm the current schedule before you cross town for it. Wear shoes you can grip stone stairs in and skip the heavy bag; storage at the base is minimal.
+Book before you come. The tower only lets in visitors with a timed e-ticket reserved in advance, so don't count on buying one at the door. From the start of June to the end of September it opens 10am–6pm every day. The rest of the year it opens 10am–12:30pm and 2pm–5:30pm, also every day. It closes on 1 January, 1 May and 25 December. Entry is free on the first Sunday of the month from November to March, but you have to collect a ticket for your time slot at the ticket office, from the Saturday before.
+
+Wear shoes you can grip stone stairs in and skip the heavy bag; storage at the base is minimal.
 
 Because entry is often capped to manage the narrow spiral, staff may ask you to wait for the next group, treat this as a chance to look around Place Pey Berland itself, with its café tables and view of the cathedral's carved west portal. Don't rush the descent either: the steps are uneven and slick after rain, so let faster visitors pass at the wider landings rather than everyone jostling on the spiral itself.

@@ -63,18 +63,18 @@ faq:
   - q: How do I get there by public transport?
     a: Take tram line 1 to the Duchesse Anne stop, which sits right beside the château's moat. It's also about a 10-minute walk from Nantes train station.
   - q: What's nearby if I want to make a day of it?
-    a: The Passage Pommeraye covered arcade, Nantes Cathedral, and the Machines de l'île mechanical elephant are all within easy walking or tram distance.
+    a: The Passage Pommeraye covered arcade, Nantes Cathedral, and the Machines de l'île are all within easy walking or tram distance. The mechanical elephant there gives no rides from 2 November 2026 to 26 February 2027.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
-You round a corner near the Loire and suddenly there's a moat, ramparts of pale limestone and dark schist, and a castle that looks like it wandered out of a storybook into the middle of a modern French city. This is the seat of the Dukes of Brittany, later home to Anne of Brittany and briefly to a young Louis XIV. It's not a ruin behind a fence. You can walk right into the courtyard for free, which is rare for a monument this significant.
+You round a corner near the Loire and suddenly there's a moat, ramparts of granite and dark schist, and a castle that looks like it wandered out of a storybook into the middle of a modern French city. This is the seat of the Dukes of Brittany, later home to Anne of Brittany and briefly to a young Louis XIV. It's not a ruin behind a fence. You can walk right into the courtyard for free, which is rare for a monument this significant.
 
 ## Getting there
 
-The château sits at 4 Pl. Marc Elder, in the historic heart of Nantes, an easy walk from the cathedral and the old Bouffay quarter. Tram line 1 stops at Duchesse Anne, right beside the moat. If you're coming from the train station, it's about a 10-minute walk or a short tram ride. Either way, you'll see the towers before you arrive.
+The château sits at 4 Pl. Marc Elder, in the historic heart of Nantes, an easy walk from the cathedral and the old Bouffay quarter. Tram line 1 stops at Duchesse Anne, right beside the moat. If you're coming from the train station, it's about a 10-minute walk or a short tram ride. Either way, you'll see the towers before you arrive. Suitcases and bags aren't allowed into the château.
 
 ## What to see and do
 
@@ -82,9 +82,9 @@ The dry moat and ramparts are open to everyone, no ticket required, and you can 
 
 Look for:
 - Scale models showing how the port and city grew over centuries
-- The Grand Logis, the duke's residential wing with restored interiors
+- The Grand Logis, the most imposing building in the castle, with its Flamboyant-style dormer windows
 - The Tour du Fer à Cheval, a horseshoe-shaped tower with sweeping views
-- The Golden Crown building, its rooftop line studded with dormer windows
+- The Golden Crown Tower (tour de la Couronne d'Or), a stair tower with two upper loggias, between the Grand Logis and the Grand Gouvernement
 
 Give yourself 1.5 to 2 hours if you're doing the museum properly. If you're just wandering the courtyard and walls, 30–40 minutes is plenty.
 
@@ -109,4 +109,4 @@ Check the official website before you go, since exhibition tickets and any seaso
 
 ## Nearby to combine with your visit
 
-The Passage Pommeraye, a 19th-century covered shopping arcade with sculpted balustrades, is a short walk away. So is the Cathédrale Saint-Pierre-et-Saint-Paul, with its soaring Gothic nave. If you have kids or love mechanical whimsy, the Machines de l'île, home to the giant mechanical elephant, is a pleasant riverside walk from the château, making this corner of Nantes an easy half-day or full-day loop.
+The Passage Pommeraye, a 19th-century covered shopping arcade with sculpted balustrades, is a short walk away. So is the Cathédrale Saint-Pierre-et-Saint-Paul, with its soaring Gothic nave. If you have kids or love mechanical whimsy, the Machines de l'île, home to the giant mechanical elephant (no rides from 2 November 2026 to 26 February 2027), is a pleasant riverside walk from the château, making this corner of Nantes an easy half-day or full-day loop.

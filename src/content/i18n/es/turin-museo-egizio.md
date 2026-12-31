@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: turin-museo-egizio
-srcHash: 'b0ab9cd0fa39'
+srcHash: '4b23d1dc0f9d'
 title: 'Museo Egizio: guía de viaje de Turín'
 description: El Museo Egizio, en Via Accademia delle Scienze, en pleno centro de Turín, es el museo de egiptología más antiguo del mundo y alberga la mayor colección de antigüedades egipcias fuera de El Cairo.
 quickAnswer: El Museo Egizio, en Via Accademia delle Scienze, en pleno centro de Turín, es el museo de egiptología más antiguo del mundo y alberga la mayor colección de antigüedades egipcias fuera de El Cairo. Reserva una entrada con horario asignado online, llega justo a la apertura (9:00) para evitar la avalancha de grupos turísticos, y calcula entre dos y tres horas para visitarlo como se merece.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuál es la mejor hora del día para evitar las aglomeraciones?
     a: Procura llegar justo a la apertura, mejor entre semana; los fines de semana hay mucha gente desde las 11:00 hasta el cierre.
   - q: ¿Cierra el Museo Egizio algún día en particular?
-    a: 'No: el Museo Egizio abre todos los días de la semana, incluidos los lunes. El horario de los lunes es más corto que el resto de la semana (9:00-14:00 en lugar de hasta la tarde-noche), así que planifica en consecuencia, y confirma siempre el horario vigente en la web oficial antes de tu viaje, ya que puede variar según la temporada.'
+    a: Solo el 25 de diciembre. El resto del año el Museo Egizio abre todos los días de la semana, incluidos los lunes. El horario de los lunes es más corto que el resto de la semana (9:00-14:00 en lugar de hasta la tarde-noche), así que planifica en consecuencia, y confirma siempre el horario vigente en la web oficial antes de tu viaje, ya que puede variar según la temporada.
   - q: ¿Cómo se llega al Museo Egizio desde la estación de tren?
     a: Está a unos 15-20 minutos a pie tanto desde la estación de Porta Nuova como desde la de Porta Susa, o a un corto trayecto en la red de autobuses GTT hasta el centro histórico, cerca de la Piazza Castello.
 ---
@@ -42,7 +42,7 @@ Con una valoración de 4.7 basada en decenas de miles de reseñas, este es uno d
 
 ## Cómo visitarlo como un local
 
-Reserva tu entrada online con antelación con una franja horaria asignada; es la práctica habitual hoy en día en los grandes museos de Turín, y te permite saltarte por completo la cola de compra de entradas en el mismo lugar. Dentro se paga tanto con tarjeta como en efectivo, y no se espera propina en el contexto de un museo estatal o municipal italiano.
+Reserva tu entrada online con antelación con una franja horaria asignada; es la práctica habitual hoy en día en los grandes museos de Turín, y te permite saltarte por completo la cola de compra de entradas en el mismo lugar. Ve ligero de equipaje: no se permite entrar con maletas, bolsas con ruedas ni mochilas grandes, y a principios de 2027 no había guardarropa por obras. Dentro se paga tanto con tarjeta como en efectivo, y no se espera propina en el contexto de un museo estatal o municipal italiano.
 
 Ten en cuenta que el museo abre todos los días de la semana, incluidos los lunes, aunque el horario del lunes difiere del resto de la semana, así que si quieres la experiencia completa, planifica tu visita de martes a domingo, y comprueba siempre los días y horarios de apertura vigentes en la web oficial antes de ir, ya que varían según la temporada.
 

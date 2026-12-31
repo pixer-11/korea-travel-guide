@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cairo-coptic-museum
-srcHash: 'dbae4232f372'
+srcHash: '9bba2799bd1b'
 title: 'Museo Copto: guía de viaje de El Cairo (4.5★)'
 description: En la calle Mari Gerges del Cairo Viejo (el Cairo copto), a pocos pasos de la estación de metro Mar Girgis de la línea 1, se encuentra el Museo Copto. Con 4.5★ (1,707 reseñas), le contamos qué opinan los visitantes, cuál es el horario y qué conviene saber.
 quickAnswer: 'En la calle Mari Gerges del Cairo Viejo (el Cairo copto), a pocos pasos de la estación de metro Mar Girgis de la línea 1, se encuentra el Museo Copto. Alberga la principal colección egipcia de la época cristiana: tejidos, iconos, piedra tallada y manuscritos. Para recorrerla hacen falta entre 1.5 y 2 horas. La hora más tranquila va de 9am a 10am, así que conviene llegar entonces; los fines de semana, en cambio, es mejor no ir entre las 12pm y las 3pm.'
@@ -53,6 +53,6 @@ El resto del recinto se recorre a pie en pocos minutos:
 
 Tome la línea 1 del metro hasta la estación Mar Girgis. Las torres de la fortaleza se alzan justo al lado de la salida del andén, y desde allí basta un corto paseo por la calle Mari Gerges para llegar a la entrada del museo. Los taxis y los vehículos de VTC dejan a los pasajeros en esa misma calle.
 
-A la entrada del recinto hay un control de equipaje similar al de los aeropuertos, que se repite en la puerta del museo. Lleve el pasaporte consigo. El precio vigente de la entrada figura en la taquilla y en la web oficial del ministerio.
+A la entrada del recinto hay un control de equipaje similar al de los aeropuertos, que se repite en la puerta del museo. Los bolsos y paquetes de más de 40 x 40 cm deben dejarse en el guardarropa. Lleve el pasaporte consigo. El precio vigente de la entrada figura en la taquilla y en la web oficial del ministerio.
 
 Las normas sobre fotografía pueden variar de una sala a otra y cambiar con el tiempo, por lo que es mejor preguntar en el mostrador antes de sacar la cámara. Las iglesias cercanas siguen abiertas al culto: cúbrase los hombros y las rodillas y hable en voz baja si se está celebrando un oficio. Junto a la puerta suele haber guías esperando; si contrata a uno, acuerde de antemano qué incluirá la visita.

@@ -36,21 +36,21 @@ place:
 tags:
   - seville
   - top attraction
-quickAnswer: La Giralda is the bell tower of Seville Cathedral, rising over the Casco Antiguo at Av. de la Constitución, s/n. Climb it as part of your cathedral ticket. Go right at opening to dodge the tour-group crush that fills the ramps by midday. Monday to Saturday, doors open at 11am, or 9:30am in July and August. Sunday opening is at 2:30pm, or 12:30pm in July and August. Budget 45–60 minutes for the climb and views, more if you're touring the whole cathedral.
+quickAnswer: La Giralda is the bell tower of Seville Cathedral, rising over the Casco Antiguo at Av. de la Constitución, s/n. Climb it as part of your cathedral ticket. Go right at opening to dodge the tour-group crush that fills the ramps by midday. Monday to Saturday, doors open at 10:45am (11am in some months), or 9:30am in July and August. Sunday opening is at 2:30pm, or 12:30pm in July and August. Budget 45–60 minutes for the climb and views, more if you're touring the whole cathedral.
 faq:
   - q: Do I need a separate ticket for La Giralda?
     a: No, access to the tower is included with your Seville Cathedral admission ticket; there's no standalone entrance fee.
   - q: How long does the climb take?
     a: Plan for 20–30 minutes for the climb and viewpoint itself, and 45–60 minutes if you count waiting on the ramps during busier hours.
   - q: When is the quietest time to visit?
-    a: Right at opening tends to be calmest. From September to June, visiting hours are 11am to 6pm Monday to Saturday and 2:30pm to 6pm on Sundays. In July and August, the cathedral opens at 9:30am Monday to Saturday and 12:30pm on Sundays, with tower access ending at 5pm and the cathedral closing at 6pm.
+    a: Right at opening tends to be calmest. From September to June, visits start at 10:45am or 11am depending on the month and end at 6pm Monday to Saturday, and on Sundays they run from 2:30pm to 6pm or 7pm. In July and August, the cathedral opens at 9:30am Monday to Saturday and 12:30pm on Sundays, with tower access ending at 5pm and the cathedral closing at 6pm.
   - q: How do you get up the tower — stairs or elevator?
     a: You climb 34 gently sloping ramps and 17 steps. The ramps were built wide enough for a horse to climb, though it's still a workout by the top. Pregnant visitors and people with reduced mobility cannot climb the tower. Wheelchairs and pushchairs are not allowed inside.
   - q: What else is nearby?
     a: The Real Alcázar and Archivo de Indias sit right across the same square, and the Barrio Santa Cruz is a short walk away, easy to combine into one half-day loop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -71,7 +71,7 @@ It's an easier climb than a typical bell tower, but at about 80 metres, still en
 
 ## When to go
 
-La Giralda gets very crowded around midday, when tour groups cluster on the ramps. Go as close to opening time as you can manage. From September to June, visiting hours are 11am to 6pm Monday to Saturday and 2:30pm to 6pm on Sundays. In July and August, the cathedral opens at 9:30am Monday to Saturday and 12:30pm on Sundays, with tower access ending at 5pm and the cathedral closing at 6pm.
+La Giralda gets very crowded around midday, when tour groups cluster on the ramps. Go as close to opening time as you can manage. From September to June, visits start at 10:45am or 11am depending on the month and end at 6pm Monday to Saturday, and on Sundays they run from 2:30pm to 6pm or 7pm. In July and August, the cathedral opens at 9:30am Monday to Saturday and 12:30pm on Sundays, with tower access ending at 5pm and the cathedral closing at 6pm.
 
 Spring and autumn afternoons bring the clearest visibility from the top; summer mornings are brutally hot by 11am, and the tower itself has little shade or airflow once you're climbing.
 

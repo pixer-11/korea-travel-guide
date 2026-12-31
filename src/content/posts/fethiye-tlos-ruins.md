@@ -31,12 +31,12 @@ place:
 tags:
   - fethiye
   - museum
-quickAnswer: Tlos is a sprawling Lycian hilltop city about 45 minutes inland from Fethiye, near Saklıkent Gorge. It opens at 8:30am every day and closes at 7:30pm in summer but 5:30pm in winter. Budget 1.5–2 hours to see the rock-face tombs, Roman theatre, and acropolis with views over the Xanthos Valley. In summer, go early in the morning or after 5pm to avoid the heat and the tour buses.
+quickAnswer: Tlos is a sprawling Lycian hilltop city about 45 minutes inland from Fethiye, near Saklıkent Gorge. It opens at 8:30am every day and closes at 7:30pm in summer but 6pm in winter. Budget 1.5–2 hours to see the rock-face tombs, Roman theatre, and acropolis with views over the Xanthos Valley. In summer, go early in the morning or after 5pm to avoid the heat and the tour buses.
 faq:
   - q: How long should I spend at Tlos Ruins?
     a: Plan for 1.5 to 2 hours to walk from the entrance up to the acropolis and back down, more if you linger at the theatre or take photos at the rock tombs.
   - q: What are the opening hours?
-    a: Tlos opens at 8:30am every day. It closes at 7:30pm in summer and at 5:30pm in winter. Arriving in the first couple of hours after opening or the last two before closing avoids both heat and crowds.
+    a: Tlos opens at 8:30am every day. It closes at 7:30pm in summer and at 6pm in winter, when the last entry is at 5:30pm. Arriving in the first couple of hours after opening or the last two before closing avoids both heat and crowds.
   - q: How do I get to Tlos from Fethiye without a car?
     a: A dolmuş (local minibus) toward Kınık or Seydikemer gets you close, but connections are infrequent. A rental car, taxi, or an organized day tour combining Tlos with Saklıkent Gorge is more reliable.
   - q: Can I visit Tlos and Saklıkent Gorge in one day?
@@ -45,7 +45,7 @@ faq:
     a: Shade is limited, especially near the acropolis, and there's no shop past the entrance kiosk, so bring water, a hat, and sun protection.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 
 You spot Tlos long before you reach it. The rock tombs cut into the cliff face above Yakaköy village look like doorways for giants, carved into limestone that glows orange in low light. This is one of the oldest and largest cities in ancient Lycia, and it still feels vast once you're inside.

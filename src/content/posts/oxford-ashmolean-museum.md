@@ -59,12 +59,12 @@ faq:
   - q: How do I get to the Ashmolean from Oxford station?
     a: It's about a 10–15 minute walk east from Oxford railway station via Hythe Bridge Street and George Street to Beaumont Street. Gloucester Green coach station is even closer. Avoid driving, as central parking is scarce, and use the Park & Ride buses instead.
   - q: What are the opening hours?
-    a: It opens 10am–5pm every day. Hours can change for holidays and events, so check the official website before visiting.
+    a: It opens 10am–5pm every day. Hours can change for holidays and events, so check the official website before visiting. It's usually closed on 24, 25 and 26 December and on 1 January.
   - q: What else is near the Ashmolean?
     a: The Martyrs' Memorial and St Giles' are right outside, and the Randolph Hotel is opposite. Broad Street, the Bodleian Library and the Radcliffe Camera are a few minutes' walk away. The Pitt Rivers Museum and the Natural History Museum are up Parks Road.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-18'
+updatedDate: '2027-01-01'
 ---
 
 ## A temple front on Beaumont Street

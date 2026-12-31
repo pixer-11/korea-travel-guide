@@ -49,12 +49,12 @@ place:
 tags:
   - cardiff
   - top attraction
-quickAnswer: Cardiff Castle sits on Castle Street in Cardiff city centre, a short walk from both Cardiff Central and Queen Street stations. It combines Roman walls, a Norman keep and William Burges's lavish Victorian Gothic interiors. It closes at 6pm from March to October and at 5pm from November to February. The calmest times are from 10am to 11am on weekdays and from 9am to 10am at weekends, before the weekend crowds build at 11am.
+quickAnswer: Cardiff Castle sits on Castle Street in Cardiff city centre, a short walk from both Cardiff Central and Queen Street stations. It combines Roman walls, a Norman keep and William Burges's lavish Victorian Gothic interiors. It closes at 6pm from March to October and at 5pm from November to February. It is shut for works from 4 to 10 January 2027. The calmest times are from 10am to 11am on weekdays and from 9am to 10am at weekends, before the weekend crowds build at 11am.
 faq:
   - q: When is the quietest time to visit Cardiff Castle?
     a: On weekdays it is calmest from 10am–11am, just after opening. At weekends the quietest window is 9am–10am. Try not to arrive between 11am and 5pm on Saturday or Sunday, when it is at its busiest.
   - q: What are Cardiff Castle's opening hours?
-    a: It opens at 10am on weekdays and 9am at weekends. From March to October it closes at 6pm, with last admission at 5pm. From November to February it closes at 5pm, with last admission at 4pm. The castle closes on 1 January, 25 December and 26 December. Check the official website for event-day changes before you go.
+    a: It opens at 10am on weekdays and 9am at weekends. From March to October it closes at 6pm, with last admission at 5pm. From November to February it closes at 5pm, with last admission at 4pm. The castle closes on 1 January, 25 December and 26 December, and for works from 4 to 10 January 2027. Check the official website for event-day changes before you go.
   - q: How do I get to Cardiff Castle from the train station?
     a: The castle is on Castle Street, CF10 3RB. From Cardiff Central, walk north up St Mary Street for roughly ten to fifteen minutes. Queen Street station is a similar walk away to the east.
   - q: How long should I spend at Cardiff Castle?
@@ -63,7 +63,7 @@ faq:
     a: You can walk the carved Animal Wall on Castle Street, explore Bute Park behind the castle, or head to National Museum Cardiff and City Hall in Cathays Park. The Victorian arcades and Cardiff Market are just south.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 Cardiff's shopping streets run straight into a stone wall. At the top of St Mary Street, the traffic turns along Castle Street and a long curtain of masonry takes over, broken by a gatehouse and a clock tower. Cardiff Castle is not tucked away somewhere. It is the city's centre of gravity, and you reach it by walking out of a shop door.
 

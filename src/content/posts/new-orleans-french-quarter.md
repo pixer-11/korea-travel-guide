@@ -42,6 +42,7 @@ faq:
     a: Beignets at Café du Monde, a muffuletta from Central Grocery, and Creole classics like gumbo or po'boys are essential; Galatoire's and Antoine's offer a formal sit-down version of the cuisine.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -60,7 +61,7 @@ Once inside the Quarter, skip cars entirely, streets are narrow, one-way, and pa
 
 Start at **Jackson Square**, anchored by the St. Louis Cathedral, the oldest continuously active Catholic cathedral in the U.S., flanked by the Cabildo and Presbytère (both part of the Louisiana State Museum). Artists and tarot readers set up along the square's iron fence most days. From there, walk **Royal Street** rather than Bourbon. It's lined with antique dealers, art galleries, and quieter balcony architecture, and it closes to cars for pedestrian stretches midday. **Frenchmen Street**, just outside the Quarter's edge near Esplanade, is where locals go for live jazz and brass bands in small clubs, generally a better music scene than Bourbon's tourist bars.
 
-For food, the Quarter is the birthplace of the muffuletta (Central Grocery is the classic origin point) and beignets are practically mandatory at Café du Monde on Decatur Street, which has traditionally kept round-the-clock hours (confirm current times) and is always busy. Po'boys, gumbo, and turtle soup show up on menus throughout, Galatoire's and Antoine's are old-guard Creole institutions if you want a sit-down, white-tablecloth version of the cuisine.
+For food, the Quarter is the birthplace of the muffuletta (Central Grocery is the classic origin point) and beignets are practically mandatory at Café du Monde on Decatur Street, which is open daily from 7am to 11pm (midnight on Friday and Saturday) and is always busy. Po'boys, gumbo, and turtle soup show up on menus throughout, Galatoire's and Antoine's are old-guard Creole institutions if you want a sit-down, white-tablecloth version of the cuisine.
 
 Wander into a few open courtyards along Royal or Chartres Street. Many buildings keep gates open during the day, revealing lush interior gardens that are the neighborhood's true architectural signature.
 

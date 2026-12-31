@@ -1,6 +1,6 @@
 ---
 title: 'Lo Pan Temple: Kennedy Town Travel Guide (4.2★)'
-description: Lo Pan Temple in Kennedy Town is a small 1884 shrine on Ching Lin Terrace dedicated to Lo Pan, the patron saint of builders and carpenters, and it's open daily from 9am to 5pm. 4.2★ (150 reviews). What visitors say, hours, and tips.
+description: Lo Pan Temple in Kennedy Town is a small shrine founded in 1884 on Ching Lin Terrace dedicated to Lo Pan, the patron saint of builders and carpenters, and it's open daily from 9am to 5pm. 4.2★ (150 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Kennedy Town
 category: attraction
@@ -38,13 +38,7 @@ place:
 tags:
   - kennedy town
   - historic site
-quickAnswer: >-
-  Lo Pan Temple in Kennedy Town is a small 1884 shrine on Ching Lin Terrace
-  dedicated to Lo Pan, the patron saint of builders and carpenters, and it's
-  open daily from 9am to 5pm. It sits up a quiet staircase above Belcher's
-  Street, well off the usual Hong Kong Island temple circuit, so you'll often
-  have the courtyard to yourself. Budget 20 to 30 minutes, and pair it with a
-  walk down to the Kennedy Town waterfront afterward.
+quickAnswer: Lo Pan Temple in Kennedy Town is a small shrine founded in 1884 on Ching Lin Terrace dedicated to Lo Pan, the patron saint of builders and carpenters, and it's open daily from 9am to 5pm. It sits up a quiet staircase above Belcher's Street, well off the usual Hong Kong Island temple circuit, so you'll often have the courtyard to yourself. Budget 20 to 30 minutes, and pair it with a walk down to the Kennedy Town waterfront afterward.
 faq:
   - q: How do I get to Lo Pan Temple?
     a: >-
@@ -69,16 +63,16 @@ faq:
       lunar month (usually July), when tradespeople visit in larger numbers.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-23'
+updatedDate: '2027-01-01'
 ---
 
 Most visitors to Hong Kong Island hit Man Mo Temple and never hear of this one. Lo Pan Temple sits a few minutes' walk uphill from Kennedy Town's main streets, on a short flight of steps off Ching Lin Terrace, and it's the only temple in Hong Kong dedicated to Lo Pan, the deity worshipped by builders, carpenters and stonemasons.
 
 ## What makes this temple different
 
-Lo Pan Temple was built in 1884 by the Contractors' Guild, funded by the construction trade rather than a village or clan. That origin still shapes the building: it's compact, two halls deep, with a granite front and roof ridges carrying finely detailed ceramic figures rather than the sprawling layout of Hong Kong's larger clan temples.
+Lo Pan Temple was first built in 1884 by the Contractors' Guild, funded by the construction trade rather than a village or clan, and rebuilt on the same spot in 1928. That origin still shapes the building: it's compact, two halls deep, with a granite front and roof ridges carrying finely detailed ceramic figures rather than the sprawling layout of Hong Kong's larger clan temples.
 
-Inside, faded murals and carved wooden beams cover the walls and ceiling, many depicting scenes from construction and craft trades. The main altar holds a statue of Lo Pan himself, flanked by smaller shrines. It rarely takes more than 20 to 30 minutes to see everything.
+Inside, restored murals and carved wooden beams cover the walls and ceiling, many depicting scenes from construction and craft trades. The main altar holds a statue of Lo Pan himself, flanked by smaller shrines. It rarely takes more than 20 to 30 minutes to see everything.
 
 ## Finding Ching Lin Terrace
 

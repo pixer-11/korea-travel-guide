@@ -56,7 +56,7 @@ faq:
   - q: How do I get to SFMOMA by public transit?
     a: The closest stop is Powell Street BART/Muni Metro station, about a 5-minute walk; Montgomery Street station is a similar distance if you're coming from downtown or the Financial District.
   - q: When is SFMOMA least crowded?
-    a: Thursday evening. The museum stays open until 8pm that day, and foot traffic is lightest between 5pm and 6pm. Weekends are busiest from 11am until closing at 5pm, so on a Saturday or Sunday come when the doors open at 10am.
+    a: Thursday evening. The museum stays open until 8pm that day, and foot traffic is lightest between 5pm and 6pm. Weekends are busiest from 11am until closing at 5pm, so on a Saturday or Sunday come when the doors open at 10am. The museum is closed on Wednesdays, Thanksgiving and Christmas Day.
   - q: How long should I plan to spend at the museum?
     a: Two to three hours covers the highlights; budget closer to four if you want to see special exhibitions and photography galleries in depth.
   - q: What's nearby if I want to make a day of it?
@@ -65,7 +65,7 @@ faq:
     a: It's a good idea, especially for weekends, since entry is timed-slot during busy periods. Check SFMOMA's official site for current hours and ticket prices before you go, as both can change seasonally.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go

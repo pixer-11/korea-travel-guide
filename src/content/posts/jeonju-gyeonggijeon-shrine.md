@@ -1,6 +1,6 @@
 ---
 title: 'Gyeonggijeon Shrine: Jeonju Travel Guide (4.3★)'
-description: Gyeonggijeon Shrine sits right in the heart of Jeonju Hanok Village, open daily at 9am, and holds the portrait hall built in 1410 to honor Joseon Dynasty founder King Taejo. 4.3★ (2,062 reviews). What visitors say, hours, and tips.
+description: Gyeonggijeon Shrine sits right in the heart of Jeonju Hanok Village, open daily at 9am, and holds a portrait hall honoring Joseon Dynasty founder King Taejo, first built in 1410 and rebuilt in 1614. 4.3★ (2,062 reviews). What visitors say, hours, and tips.
 country: South Korea
 region: Jeonju
 category: hidden-gem
@@ -45,7 +45,7 @@ place:
 tags:
   - jeonju
   - old quarter
-quickAnswer: Gyeonggijeon Shrine sits right in the heart of Jeonju Hanok Village, open daily at 9am, and holds the portrait hall built in 1410 to honor Joseon Dynasty founder King Taejo. It closes at 6pm from November to February, 7pm from March to May and September to October, and 8pm from June to August. Last admission is an hour before closing. Weekdays are noticeably calmer than weekends, when crowds build steadily from 11am onward. Give it 45 minutes to an hour, and pair it with a walk through the surrounding hanok streets in hanbok rental.
+quickAnswer: Gyeonggijeon Shrine sits right in the heart of Jeonju Hanok Village, open daily at 9am, and holds a portrait hall honoring Joseon Dynasty founder King Taejo, first built in 1410 and rebuilt in 1614. It closes at 6pm from November to February, 7pm from March to May and September to October, and 8pm from June to August. Last admission is an hour before closing. Weekdays are noticeably calmer than weekends, when crowds build steadily from 11am onward. Give it 45 minutes to an hour, and pair it with a walk through the surrounding hanok streets in hanbok rental.
 faq:
   - q: How much time should I plan for Gyeonggijeon Shrine?
     a: About 45 minutes to an hour is enough to see the main hall, portrait exhibit, and side courtyards without rushing.
@@ -59,18 +59,18 @@ faq:
     a: Jeondong Catholic Church and the hanok village's food and craft streets are both within walking distance, making it easy to build a half-day loop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Why Gyeonggijeon matters
 
-You step through the outer gate and the noise of the hanok village drops away. Gravel crunches underfoot instead of pavement. Pine trees, some centuries old, lean over stone paths that lead toward a compound built in 1410 to house a single object: a portrait of King Taejo, founder of the Joseon Dynasty.
+You step through the outer gate and the noise of the hanok village drops away. Gravel crunches underfoot instead of pavement. Pine trees, some centuries old, lean over stone paths that lead toward a compound first built in 1410 to house a single object: a portrait of King Taejo, founder of the Joseon Dynasty.
 
 This isn't a reconstructed stage set. The shrine has been rebuilt and repaired across six centuries, but its purpose never changed, a place to venerate a royal ancestor's image.
 
 ## What you'll actually see
 
-The main hall holds a replica of Taejo's portrait, the original now kept in the National Museum of Korea for preservation. Red-and-white dancheong paintwork covers the eaves in geometric patterns.
+The main hall holds a replica of Taejo's portrait, the original now kept for preservation in the Royal Portrait Museum inside the grounds. Red-and-white dancheong paintwork covers the eaves in geometric patterns.
 
 Side buildings house rotating history exhibits explaining Joseon royal ritual and the shrine's own restorations. Give yourself time to wander past the ancestral tablets hall and the quieter side courtyards, where the crowds thin out fast.
 

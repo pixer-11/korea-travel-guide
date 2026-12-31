@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jakarta-national-museum-of-indonesia
-srcHash: 'c10a7f060842'
+srcHash: 'ac1084cbdf54'
 title: 'Museo Nacional de Indonesia: guía de viaje de Yakarta (4,7★)'
 description: Conocido popularmente como Museo Gajah ("Museo del Elefante") por la estatua de bronce que preside su entrada, el Museo Nacional de Indonesia se encuentra en Jl. Medan Merdeka Barat, en Gambir, Yakarta Centro, frente a la plaza Merdeka. Con 4,7★ (21.228 reseñas), esta guía reúne opiniones de visitantes, horarios y consejos prácticos.
 quickAnswer: Conocido popularmente como Museo Gajah ("Museo del Elefante") por la estatua de bronce que preside su entrada, el Museo Nacional de Indonesia se encuentra en Jl. Medan Merdeka Barat, en Gambir, Yakarta Centro, frente a la plaza Merdeka. Permanece cerrado los lunes; el resto de la semana abre a las 8h, y el momento más tranquilo los fines de semana es entre las 8h y las 9h, antes de que lleguen las multitudes. Conviene reservar entre dos y tres horas para recorrer con calma las salas de cerámica, bronce y el Tesoro.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuándo es el momento menos concurrido para visitarlo?
     a: Los fines de semana, conviene ir justo a la apertura, entre las 8h y las 9h. Entre semana, la hora más tranquila es de 18h a 19h, por lo que una visita el viernes por la tarde funciona bien, ya que ese día el museo permanece abierto hasta las 20h.
   - q: ¿Cómo se llega al museo en transporte público?
-    a: Está a poca distancia a pie de la estación de tren de Gambir. También se puede tomar el TransJakarta hasta las paradas de Monas o Balai Kota, ambas a pocos minutos a pie de la entrada.
+    a: Está a poca distancia a pie de la estación de Gambir, en la que solo paran trenes interurbanos. También se puede tomar el TransJakarta hasta las paradas de Monas o Balai Kota, ambas a pocos minutos a pie de la entrada.
   - q: ¿Cuánto tiempo conviene dedicarle a la visita?
     a: Lo ideal es reservar entre dos y tres horas para recorrer con calma las salas de escultura en bronce y piedra, las galerías de cerámica, el ala etnográfica y la Sala del Tesoro.
   - q: ¿Qué hay cerca del museo?
@@ -30,7 +30,7 @@ Con una calificación de 4,7 estrellas basada en más de 20.000 reseñas, es sis
 
 El museo se encuentra en Jl. Medan Merdeka Barat, justo frente a la plaza Merdeka y al Monumento Nacional (Monas), en el barrio de Gambir, Yakarta Centro.
 
-La estación de tren más cercana es Gambir, a poca distancia a pie o a un breve trayecto en becak u ojek. Si se utiliza el corredor de TransJakarta, las paradas de Monas o Balai Kota dejan al visitante a pocos minutos a pie del museo.
+La estación de Gambir queda a poca distancia a pie o a un breve trayecto en ojek, pero en ella solo paran trenes interurbanos. Los trenes de cercanías no paran allí, así que hay que bajarse en Juanda o en Gondangdia. Si se utiliza el corredor de TransJakarta, las paradas de Monas o Balai Kota dejan al visitante a pocos minutos a pie del museo.
 
 Para quienes prefieran no caminar con el calor, los trayectos en Grab o Gojek son baratos y muy sencillos de gestionar.
 

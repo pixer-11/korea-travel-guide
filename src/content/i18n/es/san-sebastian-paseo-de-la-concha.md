@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: san-sebastian-paseo-de-la-concha
-srcHash: 'be376aef0d9f'
+srcHash: 'd33d0c04fa12'
 title: 'Paseo de La Concha: guía de viaje de San Sebastián'
 description: El Paseo de La Concha es el gran paseo marítimo curvo de San Sebastián, que va desde el puerto y el Monte Urgull hasta la playa de Ondarreta, al pie del Monte Igueldo.
 quickAnswer: El Paseo de La Concha es el gran paseo marítimo curvo de San Sebastián, que va desde el puerto y el Monte Urgull hasta la playa de Ondarreta, al pie del Monte Igueldo. La mejor luz sobre la bahía de La Concha y la Isla de Santa Clara se da por la mañana o al atardecer, así que conviene recorrerlo en esos momentos. Si solo se trata de pasear, calcule entre 45 y 60 minutos; más si se detiene a nadar o a observar a la gente. Es gratuito, permanece abierto las 24 horas y es muy conocido, por lo que conviene evitar la aglomeración de grupos turísticos del mediodía si quiere disfrutar en solitario de la amplia vista al mar.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuál es el mejor momento para visitarlo y evitar las aglomeraciones?
     a: La primera hora de la mañana, antes de las 9:00, es la más tranquila, sobre todo fuera de los meses de verano. El mediodía de julio y agosto es el tramo con más gente, así que conviene ir a primera hora o después del atardecer si se busca más espacio despejado.
   - q: ¿Cómo se llega al Paseo de La Concha desde el centro de la ciudad?
-    a: Desde el Casco Viejo, atravesando los jardines de Alderdi Eder, se llega en unos 5-10 minutos a pie; desde las estaciones principales de autobús y tren, la caminata es de unos 20 minutos. También hay taxis y autobuses urbanos que paran cerca.
+    a: Desde el Casco Viejo, atravesando los jardines de Alderdi Eder, se llega en unos 5-10 minutos a pie; desde las estaciones principales de autobús y tren, la caminata es de unos 20 minutos. También hay taxis y autobuses urbanos que paran cerca, y la estación Kontxa-Zentroa de Euskotren tiene una salida en La Concha.
   - q: ¿Qué otros lugares cercanos merece la pena combinar con el paseo?
     a: En el extremo oriental, el Monte Urgull y su castillo; frente a la costa, la Isla de Santa Clara; en el extremo occidental, la playa de Ondarreta y las esculturas del Peine del Viento; y, más allá, el funicular que sube al Monte Igueldo.
 ---
@@ -34,7 +34,7 @@ A lo largo de todo el recorrido, los bancos, un carril específico para biciclet
 
 ## Cómo llegar
 
-El paseo recorre todo el borde de la ciudad, por lo que no existe una entrada única: se puede acceder desde cualquier punto según convenga a la ruta. Desde el Casco Viejo o el Boulevard, se llega en 5-10 minutos caminando hacia Alderdi Eder y los jardines del ayuntamiento. Desde la estación de autobuses o la estación de tren de Renfe/Amara, el trayecto es de unos 20 minutos a pie, o un breve trayecto en taxi.
+El paseo recorre todo el borde de la ciudad, por lo que no existe una entrada única: se puede acceder desde cualquier punto según convenga a la ruta. Desde el Casco Viejo o el Boulevard, se llega en 5-10 minutos caminando hacia Alderdi Eder y los jardines del ayuntamiento. Desde la estación de autobuses o la estación de tren de Renfe, el trayecto es de unos 20 minutos a pie, o un breve trayecto en taxi. Los trenes de Euskotren paran bajo tierra en la estación Kontxa-Zentroa, que tiene una salida en La Concha.
 
 Quienes se alojen cerca de Ondarreta o el Antiguo probablemente empiecen, en cambio, por el extremo occidental, junto al funicular que sube al Monte Igueldo. No hay entrada ni verjas: es un paseo público junto al mar, abierto las 24 horas.
 

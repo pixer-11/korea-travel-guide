@@ -49,11 +49,11 @@ faq:
     a: Both gates were part of the 1155 Barbarossa walls and share the same design of a single arch between two towers. Porta Soprana guarded the eastern approach. Porta dei Vacca guarded the western coastal approach and is tucked among houses at the working port edge of the old town.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
-Two stone towers rise from the end of a narrow Genoese street, with a pointed arch between them. Via del Campo is barely wide enough for a delivery van, and it runs straight into that arch. Walk through and the medieval city ends. On the far side are the traffic of the port road and the open sky over the harbour.
+Two stone towers rise from the end of a narrow Genoese street, with a pointed arch between them. Via del Campo is barely wide enough for a delivery van, and it runs straight into that arch. Walk through and you step outside the 12th-century walls, where Via di Prè begins and the port road is close by.
 
-That sudden change is the reason to come. Porta dei Vacca gets far less attention than Porta Soprana, its better-known twin up the hill. Its location helps: it sits on the working edge of the old town, not on a postcard piazza.
+That step from one side of the wall to the other is the reason to come. Porta dei Vacca gets far less attention than Porta Soprana, its better-known twin up the hill. Its location helps: it sits on the working edge of the old town, not on a postcard piazza.
 
 ## A gate built against an emperor
 
@@ -61,7 +61,7 @@ The gate belongs to the walls Genoa put up in 1155, when the city feared an atta
 
 Porta Soprana guarded the road from the east. Porta dei Vacca guarded the western approach along the coast. The two gates share the same basic design: rounded flanking towers, a single arch, and battlements along the top. If you see both on the same day, the family resemblance is plain.
 
-The gate was first known as Porta di Santa Fede, after a nearby church. The name it has now is usually traced to the Vacca family, who are linked to collecting tolls at the gate. That name still appears on local street signs and maps.
+The gate was first known as Porta di Santa Fede, after a nearby church. Its usual name, Porta dei Vacca, comes from the Vachero family, who owned many buildings in the area.
 
 ## How the towers sit in the street
 
@@ -69,7 +69,7 @@ Look at the towers from inside Via del Campo first. Later houses were built righ
 
 Then walk under the arch and turn around. From the seaward side you get the classic view:
 
-- both towers standing clear, with the arch framed between them
+- both towers and the arch between them, the seaward tower restored and the uphill one built into Palazzo Serra
 - the height of the gate compared with the street behind it
 - the gap between the caruggi (the old town's alleys) and the modern port road
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: segovia-segovia-aqueduct
-srcHash: '33301650eff7'
+srcHash: 'd14261dfa492'
 title: 'Acueducto de Segovia: Guía de viaje (4.9★)'
 description: 'El Acueducto de Segovia se alza justo en la Plaza del Azoguejo, el corazón natural de la ciudad, y es gratuito y de acceso libre las 24 horas. 4.9★ (121.571 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'El Acueducto de Segovia se alza justo en la Plaza del Azoguejo, el corazón natural de la ciudad, y es gratuito y de acceso libre las 24 horas. Ve al amanecer o justo después para ver cómo los bloques de granito brillan en tonos dorados casi sin nadie alrededor. Es un lugar muy visitado, así que si vas al mediodía, espera encontrar aglomeraciones: calcula entre 20 y 30 minutos para verlo, más si subes a disfrutar de las vistas.'
@@ -39,7 +39,7 @@ Empieza en la Plaza del Azoguejo, al pie de los arcos más altos, y mira hacia a
 Después, sigue el acueducto por la Calle Fernán García o la Calle Teodosio el Grande en dirección a la Plaza de Día Sanz, observando cómo los arcos van bajando de altura a medida que el terreno se eleva hasta alcanzar el nivel original del acueducto.
 
 - Sube las escaleras de piedra junto al acueducto, cerca de la Calle Teodosio el Grande, para obtener una vista elevada de los arcos
-- Busca el pequeño nicho a media altura en uno de los pilares, que en su día albergó una estatua y una inscripción
+- Mira hacia lo alto para localizar los dos nichos, uno a cada lado del acueducto; uno de ellos alberga una réplica de una imagen de la Virgen
 - Cruza hacia el casco antiguo a través de los arcos para llegar al Alcázar y a la catedral, ambos a poca distancia caminando
 
 Como está abierto las 24 horas y no hay barreras, puedes acercarte hasta la base y tocar la piedra, algo que pocos monumentos romanos tan bien conservados permiten.

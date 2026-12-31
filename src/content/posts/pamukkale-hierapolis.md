@@ -44,7 +44,7 @@ tags:
 quickAnswer: 'Hierapolis sits directly above the white travertine terraces of Pamukkale, in Denizli province in southwestern Turkey, and is included in the same ticketed archaeological site — one entry covers both. Go right at opening (6:30am from May to September, 8am from October to April) or, on a weekday, in the last two hours before sunset, to avoid the tour-bus crush that fills the terraces and the Antique Pool by midday. Budget three to four hours: an hour for the terraces, an hour for the theatre and Plutonium, and the rest for the necropolis and museum.'
 faq:
   - q: How do I get to Hierapolis and Pamukkale without a tour?
-    a: Fly or bus to Denizli, then take a dolmuş minibus (runs roughly every 30 minutes) 20km north to Pamukkale village, where the site's north and south gates are both walkable from the village center.
+    a: Fly or bus to Denizli, then take a dolmuş minibus (runs roughly every 30 minutes) 20km north to Pamukkale village. The pedestrian entrance is in the village, at the foot of the terraces. Dolmuşes on to Karahayıt pass the north gate, and for the south gate you'll need a taxi.
   - q: Is one ticket enough for both the terraces and the ruins?
     a: Yes, the travertine terraces and the Hierapolis archaeological site are covered by a single admission ticket; swimming in the Antique Pool (Cleopatra's Pool) usually costs extra.
   - q: How long should I spend there?
@@ -55,7 +55,7 @@ faq:
     a: Yes, walking on the white travertine terraces barefoot is required to protect the mineral surface, so bring a bag to carry your shoes and a swimsuit if you plan to wade in the pools.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 ## Why Hierapolis, not just Pamukkale
 
@@ -67,7 +67,7 @@ Rome later expanded it into a full resort town with a 12,000-seat theatre, a col
 
 Hierapolis-Pamukkale sits about 20km north of Denizli city, which has an airport (DNZ) with regular domestic flights from Istanbul. From Denizli's otogar (bus station), dolmuş minibuses run to Pamukkale village roughly every half hour during the day. If you're coming from Izmir, Selçuk, or the coast, the site is a common stop on Ephesus-Pamukkale multi-day tour circuits, or reachable by intercity bus to Denizli followed by the dolmuş.
 
-There are two main entrances (the north (Hierapolis) gate near the theatre and museum, and the south gate closer to the main travertine terrace climb), and it's worth knowing both exist, because arriving at the quieter north gate and walking downhill through the ruins to the terraces avoids some of the bottleneck at the main entrance.
+There are three ways in. The pedestrian entrance is in Pamukkale village at the foot of the terraces, and from there you climb the travertine barefoot. The south gate, up on the plateau, is the closest to the theatre, the museum and the Antique Pool. The north gate lies on the Karahayıt side, by the necropolis. It's usually quieter, and coming in that way you walk down through the ruins to the terraces. In winter both gates close at 6pm and the pedestrian entrance at 5pm.
 
 ## What to see once you're inside
 

@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: seville-la-giralda
-srcHash: '84b17ec0219c'
+srcHash: '80c0dc81f48f'
 title: 'La Giralda: Guía de viaje de Sevilla'
 description: La Giralda es la torre campanario de la Catedral de Sevilla, que se alza sobre el Casco Antiguo en la Av. de la Constitución, s/n.
-quickAnswer: La Giralda es la torre campanario de la Catedral de Sevilla, que se alza sobre el Casco Antiguo en la Av. de la Constitución, s/n. Sube a ella como parte de tu entrada a la catedral. Ve justo a la apertura para evitar la avalancha de grupos turísticos que llena las rampas hacia el mediodía. De lunes a sábado, las puertas abren a las 11:00, salvo en julio y agosto, cuando abren a las 9:30. Los domingos abren a las 14:30, o a las 12:30 en julio y agosto. Reserva entre 45 y 60 minutos para la subida y las vistas, más si vas a recorrer toda la catedral.
+quickAnswer: La Giralda es la torre campanario de la Catedral de Sevilla, que se alza sobre el Casco Antiguo en la Av. de la Constitución, s/n. Sube a ella como parte de tu entrada a la catedral. Ve justo a la apertura para evitar la avalancha de grupos turísticos que llena las rampas hacia el mediodía. De lunes a sábado, las puertas abren a las 10:45 (a las 11:00 en algunos meses), salvo en julio y agosto, cuando abren a las 9:30. Los domingos abren a las 14:30, o a las 12:30 en julio y agosto. Reserva entre 45 y 60 minutos para la subida y las vistas, más si vas a recorrer toda la catedral.
 faq:
   - q: ¿Necesito una entrada aparte para La Giralda?
     a: 'No: el acceso a la torre está incluido en la entrada a la Catedral de Sevilla; no hay una tarifa de entrada independiente.'
   - q: ¿Cuánto se tarda en subir?
     a: Calcula entre 20 y 30 minutos para la subida y el mirador en sí, y entre 45 y 60 minutos si cuentas la espera en las rampas durante las horas de más afluencia.
   - q: ¿Cuál es el momento más tranquilo para visitarla?
-    a: El momento más tranquilo suele ser justo a la apertura. De septiembre a junio, el horario de visita es de 11:00 a 18:00 de lunes a sábado y de 14:30 a 18:00 los domingos. En julio y agosto, la catedral abre a las 9:30 de lunes a sábado y a las 12:30 los domingos. Durante esos dos meses, el acceso a la torre termina a las 17:00 y la catedral cierra a las 18:00.
+    a: El momento más tranquilo suele ser justo a la apertura. De septiembre a junio, la visita empieza a las 10:45 o a las 11:00, según el mes, y termina a las 18:00 de lunes a sábado; los domingos va de 14:30 a 18:00 o 19:00. En julio y agosto, la catedral abre a las 9:30 de lunes a sábado y a las 12:30 los domingos. Durante esos dos meses, el acceso a la torre termina a las 17:00 y la catedral cierra a las 18:00.
   - q: '¿Cómo se sube a la torre: por escaleras o en ascensor?'
     a: Subes por 34 rampas de suave pendiente y 17 escalones. Las rampas se construyeron con la anchura suficiente para que subiera un caballo, aunque llegar hasta arriba sigue suponiendo un esfuerzo considerable. Las embarazadas y las personas con movilidad reducida no pueden subir a la torre. No se permite entrar con sillas de ruedas ni carritos de bebé.
   - q: ¿Qué más hay cerca?
@@ -40,7 +40,7 @@ Las propias campanas, fundidas a lo largo de siglos, cuelgan justo por encima: m
 
 ## Cuándo ir
 
-La Giralda se llena de gente hacia el mediodía, cuando los grupos turísticos se agolpan en las rampas. Ve lo más cerca posible de la hora de apertura. De septiembre a junio, el horario de visita es de 11:00 a 18:00 de lunes a sábado y de 14:30 a 18:00 los domingos. En julio y agosto, la catedral abre a las 9:30 de lunes a sábado y a las 12:30 los domingos. Durante esos dos meses, el acceso a la torre termina a las 17:00 y la catedral cierra a las 18:00.
+La Giralda se llena de gente hacia el mediodía, cuando los grupos turísticos se agolpan en las rampas. Ve lo más cerca posible de la hora de apertura. De septiembre a junio, la visita empieza a las 10:45 o a las 11:00, según el mes, y termina a las 18:00 de lunes a sábado; los domingos va de 14:30 a 18:00 o 19:00. En julio y agosto, la catedral abre a las 9:30 de lunes a sábado y a las 12:30 los domingos. Durante esos dos meses, el acceso a la torre termina a las 17:00 y la catedral cierra a las 18:00.
 
 Las tardes de primavera y otoño ofrecen la visibilidad más clara desde arriba; las mañanas de verano son brutalmente calurosas ya a las 11h, y la propia torre tiene poca sombra o corriente de aire una vez que empiezas a subir.
 

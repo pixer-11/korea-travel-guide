@@ -45,15 +45,16 @@ faq:
   - q: How long should I spend at Adelaide Gaol?
     a: Allow 90 minutes to two hours for a self-guided visit of the cell blocks, yards and museum. Add more time if you join a guided history tour.
   - q: What are the opening hours?
-    a: It opens 10am–4pm every day. Hours change through the year and on public holidays, so check the official site before you go and don't arrive after mid-afternoon.
+    a: It opens 10am–4pm every day except Christmas Day. Last entry for self-guided tours is 3pm.
   - q: How do I get there from the city centre?
-    a: Walk west along the River Torrens path from North Terrace, which takes about 30 minutes. You can also catch the tram along Port Road towards the Entertainment Centre and walk the last stretch to 18 Gaol Rd.
+    a: Walk west along the River Torrens path from North Terrace, which takes about 30 minutes. You can also catch the tram along Port Road towards the Entertainment Centre and walk the last stretch to 18 Gaol Rd. The entrance is through Bonython Park, from Port Road.
   - q: Are the ghost tours worth it, and do I need to book?
     a: They show the gaol after dark and focus on its execution history, which makes for a very different visit. They run on set evenings only, so book ahead through the official site.
   - q: What's nearby?
     a: Bonython Park and the River Torrens are right beside the gaol. The Adelaide Oval precinct is along the river walk back to the city, and Thebarton's pubs are a short walk west.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 ## Inside the walls
 
@@ -78,13 +79,13 @@ Things to seek out:
 
 The gaol sits in the Park Lands between the city and Thebarton, close to Bonython Park and the River Torrens. From North Terrace it's roughly a 30-minute walk west along the riverbank path. The route is flat, shaded in stretches and passes the Adelaide Oval precinct.
 
-You can also take the tram out along Port Road towards the Entertainment Centre and walk the last stretch. If you're driving, the gaol is just off Port Road.
+You can also take the tram out along Port Road towards the Entertainment Centre and walk the last stretch. The entrance is through Bonython Park, from Port Road.
 
 Afterwards, Bonython Park has open lawns beside the river for a picnic, and Thebarton's pubs are a short walk west.
 
 ## Timing your visit and the tours
 
-The gaol opens 10am–4pm, seven days a week. Museum hours shift through the year and on public holidays, so check the official site before you go. Last entry falls before closing, so arriving too close to closing time means missing the chance to see it properly.
+The gaol opens 10am–4pm every day except Christmas Day. Last entry for self-guided tours is 3pm, so don't leave it late.
 
 Plan on 90 minutes to two hours for a self-guided visit. Get there in the morning or by early afternoon. A first-thing arrival usually beats any school or tour groups that come later in the day.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: boston-boston-tea-party-ships-museum
-srcHash: '116db042586d'
+srcHash: '7dac29b8a126'
 title: 'Barcos y Museo del Motín del Té de Boston: Guía de viaje'
 description: Calcula entre 60 y 90 minutos para el Boston Tea Party Ships & Museum, atracado en 306 Congress St, en el canal Fort Point, justo detrás de South Station.
 quickAnswer: 'Calcula entre 60 y 90 minutos para el Boston Tea Party Ships & Museum, atracado en 306 Congress St, en el canal Fort Point, justo detrás de South Station. Es una experiencia guiada con entrada a hora fija (actores, un cortometraje, dos barcos reconstruidos del siglo XVIII y una sala de té), así que reserva tu turno en línea con antelación: es una de las atracciones más visitadas de Boston y los turnos de mediodía en fin de semana se agotan. Llega justo a la apertura o a última hora de la tarde para evitar la mayor afluencia de grupos turísticos.'
@@ -46,10 +46,10 @@ Los días de semana en invierno son notablemente más tranquilos en todo el casc
 
 Reserva tu entrada con hora fija en línea antes de llegar: la disponibilidad sin reserva en días concurridos es poco fiable, y el personal te derivará al siguiente turno disponible en lugar de dejarte hacer fila indefinidamente. Hoy en día tanto las entradas como las compras en la pequeña tienda de regalos se manejan tanto con tarjeta como en efectivo, así que no te preocupes por llevar billetes.
 
-No se espera propina para los actores, aunque una palabra amable al salir siempre se agradece: muchos son verdaderos apasionados de la historia. El error más grande que cometen los visitantes es tratar esto como una parada fotográfica de cinco minutos de camino al Greenway o al Children's Museum de al lado; como es una experiencia guiada con un arco narrativo fijo, el último recorrido importa más que la hora de cierre. De noviembre a marzo, el último recorrido empieza a las 4 p. m.
+No se espera propina para los actores, aunque una palabra amable al salir siempre se agradece: muchos son verdaderos apasionados de la historia. Dentro del museo no se permite hacer fotos ni grabar vídeo. El error más grande que cometen los visitantes es tratar esto como una parada fotográfica de cinco minutos de camino al Greenway o al Children's Museum de al lado; como es una experiencia guiada con un arco narrativo fijo, el último recorrido importa más que la hora de cierre. De noviembre a marzo, el último recorrido empieza a las 4 p. m.
 
 Combínalo mejor con una mañana tranquila: camina desde el Rose Kennedy Greenway, haz el recorrido completo de los barcos, luego almuerza cerca en el Seaport antes de continuar hacia los sitios del Freedom Trail en el centro.
 
 ## Cercanías y notas prácticas
 
-El Boston Children's Museum está a dos minutos a pie, sobre el mismo canal, útil si viajas con un grupo de edades mixtas. El New England Aquarium y Faneuil Hall quedan ambos a 15-20 minutos a pie hacia el norte. Confirma los horarios de apertura y los precios de las entradas vigentes en el sitio oficial del museo antes de ir, ya que ambos varían según la temporada.
+El Boston Children's Museum está a dos minutos a pie, sobre el mismo canal, útil si viajas con un grupo de edades mixtas. El New England Aquarium y Faneuil Hall quedan ambos a 15-20 minutos a pie hacia el norte. Abre todos los días salvo Acción de Gracias y Navidad. Confirma los horarios de apertura y los precios de las entradas vigentes en el sitio oficial del museo antes de ir, ya que ambos varían según la temporada.

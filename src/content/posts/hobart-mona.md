@@ -71,34 +71,18 @@ quickAnswer: >-
   10am to 5pm, so a Monday, Thursday or Friday gives you the calmest visit.
 faq:
   - q: Which days is MONA open?
-    a: >-
-      It's open 10am to 5pm on Monday, Thursday, Friday, Saturday and Sunday.
-      It's closed Tuesdays and Wednesdays, so check the day before you book a
-      ferry from Hobart.
+    a: It's open 10am to 5pm on Monday, Thursday, Friday, Saturday and Sunday. It's closed Tuesdays and Wednesdays, so check the day before you book a ferry from Hobart.
   - q: When is the quietest time to visit MONA?
-    a: >-
-      Weekends stay busy the whole time it's open, from 10am to 5pm. The best
-      way to avoid crowds is to visit on a Monday, Thursday or Friday. If you
-      have to go on a weekend, take the first ferry of the day.
+    a: Weekends stay busy the whole time it's open, from 10am to 5pm. The best way to avoid crowds is to visit on a Monday, Thursday or Friday. If you have to go on a weekend, take the first ferry of the day.
   - q: How do I get from Hobart to MONA?
-    a: >-
-      The ferry is the easiest way. MONA's own boats leave from Brooke Street
-      Pier on the waterfront and take about 25 minutes up the Derwent. You can
-      also drive about 12km north to 655 Main Rd in Berriedale, where there's
-      parking, or take a Metro bus up Main Road.
+    a: The ferry is the easiest way. MONA's own boats leave from Brooke Street Pier on the waterfront and take about 30 minutes up the Derwent. You can also drive about 12km north to 655 Main Rd in Berriedale, where there's parking, or take a Metro bus up Main Road.
   - q: How long should I spend at MONA?
-    a: >-
-      Allow three to four hours for the underground galleries. With the ferry
-      both ways and time on the Moorilla grounds, it becomes most of a day.
-      Remember the museum closes at 5pm.
+    a: Allow three to four hours for the underground galleries. With the ferry both ways and time on the Moorilla grounds, it becomes most of a day. Remember the museum closes at 5pm.
   - q: What should I bring to MONA?
-    a: >-
-      Bring a fully charged phone and headphones. There are no wall labels, so
-      all the information comes through the O app, which works out where you are
-      and includes audio. Download it before you arrive.
+    a: Bring a fully charged phone and headphones. There are no wall labels, so all the information comes through the O app, which works out where you are and includes audio. Download it before you arrive.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-29'
+updatedDate: '2027-01-01'
 ---
 
 ## Down Into the Sandstone
@@ -113,7 +97,7 @@ This is one of Tasmania's most-visited attractions and one of the most-reviewed 
 
 ## Getting Up the Derwent
 
-The ferry is the classic way in. MONA's own boats leave from Brooke Street Pier on the Hobart waterfront, and the trip upriver takes about 25 minutes. You pass the Tasman Bridge, the docks and the hills of the eastern shore on the way.
+The ferry is the classic way in. MONA's own boats leave from Brooke Street Pier on the Hobart waterfront, and the trip upriver takes about 30 minutes. You pass the Tasman Bridge, the docks and the hills of the eastern shore on the way.
 
 Book your ferry seat together with your museum entry on MONA's official website. Prices and ferry times are posted there too. Sailings fill up on weekends and during festival weeks.
 
@@ -155,7 +139,7 @@ It's only open three weekdays: Monday, Thursday and Friday. Tuesday and Wednesda
 
 A few habits that help:
 
-- **Book ahead** for both entry and the ferry, and keep the booking on your phone.
+- **Book ahead** for both entry and the ferry, and keep the booking on your phone. Bring a card too, because the museum is cashless.
 - **Take the first ferry** of the day if you're stuck with a weekend. You'll get down the spiral staircase before the rooms fill up.
 - **Start at the bottom and don't rush.** Most people go straight for the headline works, so take side rooms first while the main ones are crowded.
 - **Leave the last hour for the grounds.** With a 5pm close, a late-morning start can feel short once you add food and the ferry home.

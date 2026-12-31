@@ -99,7 +99,7 @@ faq:
       of the park.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -118,7 +118,7 @@ If you're coming from Seoul, the trip typically takes 90 minutes to two hours de
 
 The signature activity is the **water taxi**, a small boat that ferries visitors along the canal for a low-cost, breezy tour of the park from water level, a good option if you're short on time or traveling with kids or older relatives. For a more active option, rent a **paddle boat** or a **bicycle** at one of the rental kiosks near the central lake; a full loop of the park's perimeter path takes about 30–40 minutes by bike.
 
-Beyond the water, the park has expansive lawns and meadows that fill with picnicking locals on weekends, a small **saltwater pool/wading area** popular with families in summer, and several sculpture installations scattered along the walking paths. The **First Fire Station Museum** and a preserved fire truck exhibit sit near one entrance, a nod to the site's development history. Photographers gather in the evening near the western edge of the lake, where the NEATT and Songdo's convention center, Convensia, form a dramatic backdrop for skyline shots.
+Beyond the water, the park has expansive lawns and meadows that fill with picnicking locals on weekends, and several sculpture installations scattered along the walking paths, including one made of masks that stand for 120 countries. In the **Strolling Garden** you can see sika deer grazing, and the Songhwajeong pavilion stands on higher ground at the garden's east side. Photographers gather in the evening near the western edge of the lake, where the NEATT and Songdo's convention center, Convensia, form a dramatic backdrop for skyline shots.
 
 Songdo Central Park doesn't have a dense food scene inside its boundaries, but the surrounding district, often called "Central Park" or "Convensia" neighborhood, has cafés with rooftop or lakeside seating, plus casual Korean and international restaurants aimed at the area's large expat and business-traveler population. Grabbing coffee and walking the canal-side promenade is a popular low-key way to spend an hour here.
 

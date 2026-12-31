@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: provence-musee-granet
-srcHash: '64470670737d'
+srcHash: 'db0084e103ee'
 title: 'Museo Granet: guía de viaje de Provenza (4,4★)'
 description: 'El Museo Granet ocupa un antiguo priorato de los Caballeros de Malta del siglo XVII en la Place Saint-Jean de Malte, en Aix-en-Provence, y reúne desde lienzos de Cézanne hasta un autorretrato de Rembrandt. 4,4★ (5030 opiniones): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Museo Granet ocupa un antiguo priorato de los Caballeros de Malta del siglo XVII en la Place Saint-Jean de Malte, en Aix-en-Provence, y reúne desde lienzos de Cézanne hasta un autorretrato de Rembrandt. Hasta el 18 de junio de 2027 abre a las 12h, de martes a domingo. Conviene dedicarle entre dos y tres horas, e ir justo a la apertura entre semana si se quieren las salas casi para uno solo, ya que los fines de semana la afluencia aumenta a lo largo de la tarde. Se puede combinar con un paseo por el barrio Mazarin, pues el museo está a pocos pasos de la antigua ruta del taller de Cézanne.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuánto tiempo conviene reservar para visitar el Museo Granet?
     a: Dos horas bastan para recorrer con calma la colección principal; conviene añadir otra hora si interesan las exposiciones temporales o se quiere leer la mayoría de las cartelas.
   - q: ¿Cuál es el momento más tranquilo para la visita?
-    a: Hasta el 18 de junio de 2027 el museo abre a las 12h, y tanto entre semana como los fines de semana el momento más tranquilo es justo después de la apertura. Los fines de semana la afluencia va en aumento a lo largo de la tarde.
+    a: Hasta el 18 de junio de 2027 el museo abre a las 12h, y tanto entre semana como los fines de semana el momento más tranquilo es justo después de la apertura. Los fines de semana la afluencia va en aumento a lo largo de la tarde. Cierra los lunes y el 1 de enero, el 1 de mayo y el 25 de diciembre.
   - q: ¿Cómo llegar al Museo Granet sin coche?
     a: Se encuentra en la Place Saint-Jean de Malte, en el barrio Mazarin, a 10-15 minutos a pie de la estación de autobuses del centro de Aix o del casco antiguo. Desde la estación Aix-en-Provence TGV, el trayecto en taxi o en autobús lanzadera dura unos 15-20 minutos, más un breve paseo a pie.
   - q: ¿Cuáles son las obras imprescindibles del interior?

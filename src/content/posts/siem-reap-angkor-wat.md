@@ -57,7 +57,7 @@ faq:
     a: Yes, shoulders and knees must be covered, especially to climb to the upper central sanctuary, and guards do enforce it at the stairs.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
@@ -100,13 +100,13 @@ Angkor Wat draws huge numbers of visitors year-round, so the smart move is worki
 - Tip guides and drivers modestly at the end of the day rather than upfront
 - Remove shoes before climbing to the upper sanctuary and keep voices low near monks or active prayer areas. This remains a working Buddhist site, not a museum
 
-The most common tourist mistake is treating Angkor Wat as a quick photo stop. It rewards a slow, full morning, ideally paired with Angkor Thom's Bayon temple in the same trip since they're only about a 20-minute drive apart.
+The most common tourist mistake is treating Angkor Wat as a quick photo stop. It rewards a slow, full morning, ideally paired with Angkor Thom's Bayon temple in the same trip since Angkor Thom's south gate is only 1.7 km north of Angkor Wat's entrance.
 
 ## Nearby stops worth combining
 
 Once inside the park boundary, it's inefficient to visit only Angkor Wat. Consider:
 
-- **Bayon**, in Angkor Thom, famous for its stone faces, about 20 minutes by tuk-tuk
+- **Bayon**, in Angkor Thom, famous for its stone faces, a short tuk-tuk ride north
 - **Ta Prohm**, the jungle-strangled temple made famous by *Tomb Raider*, 15 minutes further
 - **Banteay Srei**, a smaller pink sandstone temple with the finest carving detail, about 40 minutes out
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: genoa-porta-dei-vacca
-srcHash: '802b6a5e5995'
+srcHash: '3da5a8d84624'
 title: 'Porta dei Vacca: guía de viaje de Génova (4.3★)'
 description: 'En el extremo occidental de Via del Campo, en pleno casco antiguo de Génova, se alza Porta dei Vacca, una puerta de la muralla del siglo XII a poca distancia a pie del Porto Antico y de la estación de Genova Principe. 4.3★ (281 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el extremo occidental de Via del Campo, en pleno casco antiguo de Génova, se alza Porta dei Vacca, una puerta de la muralla del siglo XII a poca distancia a pie del Porto Antico y de la estación de Genova Principe. El arco se alza sobre una vía pública, así que puede pasar a pie por debajo cualquier día y a cualquier hora. La puerta en sí requiere entre 20 y 30 minutos; si además recorre Via del Campo y Via Prè, calcule una hora.
@@ -18,9 +18,9 @@ faq:
     a: 'Las dos formaban parte de la muralla de Barbarroja de 1155 y comparten el mismo diseño: un único arco entre dos torres. Porta Soprana defendía el acceso oriental, mientras que Porta dei Vacca protegía la entrada occidental por la costa y queda encajada entre las casas, en el borde portuario del casco antiguo.'
 ---
 
-Al final de una estrecha calle genovesa se levantan dos torres de piedra unidas por un arco apuntado. Via del Campo, por la que apenas cabe una furgoneta de reparto, desemboca justo en ese arco. Basta con cruzarlo para dejar atrás la ciudad medieval: al otro lado aguardan el tráfico de la avenida del puerto y el cielo abierto sobre la dársena.
+Al final de una estrecha calle genovesa se levantan dos torres de piedra unidas por un arco apuntado. Via del Campo, por la que apenas cabe una furgoneta de reparto, desemboca justo en ese arco. Al cruzarlo se sale de las murallas del siglo XII: ahí comienza Via di Prè y la avenida del puerto queda muy cerca.
 
-Ese contraste repentino es lo que justifica la visita. Porta Soprana, su gemela más famosa, situada cuesta arriba, acapara casi toda la atención, y Porta dei Vacca queda en un discreto segundo plano. Su emplazamiento tiene mucho que ver: no preside ninguna plaza de postal, sino el borde portuario y trabajador del casco antiguo.
+Ese paso de un lado al otro de la muralla es lo que justifica la visita. Porta Soprana, su gemela más famosa, situada cuesta arriba, acapara casi toda la atención, y Porta dei Vacca queda en un discreto segundo plano. Su emplazamiento tiene mucho que ver: no preside ninguna plaza de postal, sino el borde portuario y trabajador del casco antiguo.
 
 ## Una puerta levantada frente a un emperador
 
@@ -28,7 +28,7 @@ La puerta formaba parte de la muralla que Génova construyó en 1155 ante el tem
 
 Mientras Porta Soprana vigilaba el camino que llegaba del este, Porta dei Vacca protegía el acceso occidental por la costa. Ambas responden al mismo esquema: dos torres redondeadas a los lados, un único arco y almenas en lo alto. Quien vea las dos en el mismo día notará enseguida el parecido.
 
-En un principio se la conocía como Porta di Santa Fede, por una iglesia cercana. Su nombre actual suele atribuirse a la familia Vacca, vinculada al cobro de los peajes de la puerta, y es el que figura hoy en los mapas y en las placas de las calles.
+En un principio se la conocía como Porta di Santa Fede, por una iglesia cercana. Su nombre habitual, Porta dei Vacca, procede de la familia Vachero, propietaria de muchos edificios de la zona.
 
 ## Las torres y la calle
 
@@ -36,7 +36,7 @@ Conviene contemplar primero las torres desde Via del Campo. Las casas construida
 
 Después, cruce el arco y dese la vuelta. Desde el lado del mar se obtiene la vista clásica:
 
-- las dos torres despejadas, con el arco enmarcado entre ellas
+- las dos torres y el arco que las une: la torre del lado del mar está restaurada y la del lado de la cuesta, integrada en el Palazzo Serra
 - la altura de la puerta en comparación con la calle que queda detrás
 - el contraste entre los caruggi (los callejones del casco antiguo) y la moderna avenida del puerto
 

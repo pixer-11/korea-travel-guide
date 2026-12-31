@@ -54,7 +54,7 @@ faq:
     a: Segovia's Alcázar castle and Gothic cathedral are both a short walk through the old town from the aqueduct, making it easy to combine all three in one visit.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -78,7 +78,7 @@ Start in Plaza del Azoguejo, at the foot of the tallest arches, and look straigh
 Then follow the aqueduct along Calle Fernán García or Calle Teodosio el Grande toward Plaza de Día Sanz, watching how the arches step down in height as the ground rises to meet the old aqueduct's original grade.
 
 - Climb the stone steps beside the aqueduct near Calle Teodosio el Grande for an elevated view over the arches
-- Look for the small niche partway up one pier, which once held a statue and inscription
+- Look high up for the two niches, one on each side of the aqueduct, one of which holds a replica statue of the Virgin
 - Cross into the old town through the arches to reach the Alcázar and cathedral, both a short walk away
 
 Because it's open 24 hours with no barriers, you can walk right up to the base and touch the stone, something few Roman monuments this intact still allow.

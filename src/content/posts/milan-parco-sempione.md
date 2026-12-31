@@ -73,10 +73,10 @@ faq:
     a: A full walking loop takes about an hour; add 30-60 minutes if you want to stop at the aquarium, Triennale, or climb Torre Branca.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
-Parco Sempione is 38.6 hectares of landscaped green wedged between Sforza Castle and the Arco della Pace, laid out by Emilio Alemagna in 1893 on former ducal hunting grounds and parade fields. It's the biggest park in central Milan and one of the most reviewed attractions in the city.
+Parco Sempione is 38.6 hectares of landscaped green wedged between Sforza Castle and the Arco della Pace, laid out by Emilio Alemagna between 1888 and 1894 on former ducal hunting grounds and parade fields. It's the biggest park in central Milan and one of the most reviewed attractions in the city.
 
 ## The layout, gate to gate
 
@@ -84,7 +84,7 @@ Enter from Castello Sforzesco on the south side and you're facing the park's spi
 
 Along the way sit the park's landmarks:
 
-- **Torre Branca**, a 108.6-metre steel observation tower by Gio Ponti (1933), open seasonally for city views
+- **Torre Branca**, a 108.6-metre steel observation tower by Gio Ponti (1933), open on set days for city views (in winter, Wednesday and Friday to Sunday)
 - **Palazzo dell'Arte**, home to the Triennale design museum
 - **Civic Aquarium**, Italy's oldest surviving aquarium building, from the 1906 World Fair
 - **Arena Civica**, a neoclassical amphitheater used for public events

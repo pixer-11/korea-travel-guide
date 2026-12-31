@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: adelaide-adelaide-gaol
-srcHash: '17c1408395c9'
+srcHash: '91d6321c448c'
 title: 'Cárcel de Adelaida (Adelaide Gaol): guía de viaje (4.6★)'
 description: En el 18 Gaol Rd, en el extremo occidental de los Adelaide Park Lands y a poca distancia del centro, se alza la antigua cárcel de Adelaida. Con 4.6★ (185 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En el 18 Gaol Rd, en el extremo occidental de los Adelaide Park Lands y a poca distancia del centro, se encuentra la cárcel de Adelaida (Adelaide Gaol). Acogió presos desde 1841 hasta 1988, lo que la sitúa entre las prisiones australianas que más tiempo funcionaron sin interrupción. Hoy es un museo que ofrece visitas históricas y recorridos de fantasmas. Abre de 10am–4pm. Conviene reservarle unas dos horas y llegar antes de las 2pm para recorrerla sin prisas.
@@ -9,9 +9,9 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicar a la cárcel de Adelaida?
     a: Para recorrer por libre los pabellones de celdas, los patios y el museo, calcule entre 90 minutos y dos horas. Si se apunta a una visita guiada de historia, necesitará algo más.
   - q: ¿Cuál es el horario de apertura?
-    a: Abre de 10am–4pm todos los días. El horario cambia a lo largo del año y en días festivos, por lo que es recomendable consultar la web oficial antes de ir y no llegar más tarde de media tarde.
+    a: Abre de 10am–4pm todos los días excepto el día de Navidad. La última entrada para las visitas por libre es a las 3pm.
   - q: ¿Cómo se llega desde el centro de la ciudad?
-    a: A pie, siguiendo hacia el oeste el sendero del río Torrens desde North Terrace, se tarda unos 30 minutos. Otra opción es tomar el tranvía por Port Road en dirección al Entertainment Centre y recorrer andando el último tramo hasta el 18 Gaol Rd.
+    a: A pie, siguiendo hacia el oeste el sendero del río Torrens desde North Terrace, se tarda unos 30 minutos. Otra opción es tomar el tranvía por Port Road en dirección al Entertainment Centre y recorrer andando el último tramo hasta el 18 Gaol Rd. A la entrada se accede a través de Bonython Park, desde Port Road.
   - q: ¿Merecen la pena los recorridos de fantasmas? ¿Hay que reservar?
     a: Muestran la cárcel de noche y se centran en la historia de sus ejecuciones, lo que ofrece una experiencia muy distinta. Solo se celebran ciertas noches, así que conviene reservar con antelación en la web oficial.
   - q: ¿Qué hay en los alrededores?
@@ -41,13 +41,13 @@ Qué no hay que perderse:
 
 La cárcel se halla en los Park Lands, entre la ciudad y Thebarton, cerca de Bonython Park y del río Torrens. Desde North Terrace se tarda unos 30 minutos a pie hacia el oeste por el sendero de la ribera. El camino es llano, tiene tramos con sombra y pasa junto al recinto del Adelaide Oval.
 
-También puede tomar el tranvía que recorre Port Road en dirección al Entertainment Centre y cubrir a pie el último tramo. Quien vaya en coche encontrará la cárcel justo al lado de Port Road.
+También puede tomar el tranvía que recorre Port Road en dirección al Entertainment Centre y cubrir a pie el último tramo. A la entrada se accede a través de Bonython Park, desde Port Road.
 
 Después de la visita, los amplios céspedes de Bonython Park, junto al río, invitan a un pícnic, y los pubs de Thebarton quedan a un corto paseo hacia el oeste.
 
 ## Horarios y visitas guiadas
 
-La cárcel abre de 10am–4pm, los siete días de la semana. El horario del museo varía a lo largo del año y en días festivos, así que consulte la web oficial antes de ir. La última entrada se admite antes del cierre, de modo que llegar demasiado cerca de la hora de cierre impide verla como merece.
+La cárcel abre de 10am–4pm todos los días excepto el día de Navidad. La última entrada para las visitas por libre es a las 3pm, así que no lo deje para muy tarde.
 
 Para una visita por libre, calcule entre 90 minutos y dos horas. Lo ideal es ir por la mañana o, como tarde, a primera hora de la tarde. Quien llega en cuanto abren suele adelantarse a los grupos escolares y turísticos que aparecen más tarde.
 

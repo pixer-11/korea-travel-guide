@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: manchester-people-s-history-museum
-srcHash: 'e38d70bb2f26'
+srcHash: 'c69895fab92c'
 title: 'People''s History Museum: guía de viaje de Mánchester (4.5★)'
 description: El People's History Museum se encuentra en Left Bank, en el barrio de Spinningfields de Mánchester, a orillas del río Irwell. Con 4.5★ (3,835 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos.
 quickAnswer: El People's History Museum se encuentra en Left Bank, en el barrio de Spinningfields de Mánchester, a orillas del río Irwell. Es el museo nacional de la democracia del Reino Unido y ocupa una antigua estación de bombeo eduardiana. Abre todos los días, salvo los martes, de 10am a 5pm (también cierra del 4 al 15 de enero de 2027). La visita lleva unas dos horas. Los fines de semana conviene llegar a primera hora, ya que la franja de mayor afluencia va de 1pm a 4pm.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el People's History Museum?
     a: Solo disponemos de datos de los fines de semana. Según ellos, la franja de 1pm a 4pm es la más concurrida y, por tanto, la que conviene evitar. Si llega el sábado o el domingo a las 10am, cuando abren las puertas, se adelantará a las horas punta.
   - q: ¿Abre el People's History Museum los martes?
-    a: No. Cierra todos los martes. El resto de los días de la semana abre de 10am a 5pm.
+    a: 'No. Cierra todos los martes. El resto de los días de la semana abre de 10am a 5pm. En Navidad y Año Nuevo cierra más días: en la temporada 2026/27, del 24 al 29 de diciembre, el 1 de enero y del 4 al 15 de enero.'
   - q: ¿Cuánto tiempo necesito para recorrer el museo?
     a: Para ver las dos galerías principales, calcule unas dos horas. Si hay alguna exposición temporal en curso, reserve algo más de tiempo.
   - q: ¿Cómo llego en transporte público?

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: san-francisco-san-francisco-museum-of-modern-art
-srcHash: 'd4067baeed35'
+srcHash: 'eb20e242bd6e'
 title: 旧金山现代艺术博物馆（San Francisco Museum of Modern Art）旅行指南（4.6★）
 description: SFMOMA 位于 SoMa 区的 151 3rd St，距离 Powell St BART/Muni 站步行仅五分钟，七层楼的当代与现代艺术收藏足以让你花上半天时间细细游览。4.6★（16,739 条评价）。游客怎么说、开放时间与实用建议，一并奉上。
 quickAnswer: SFMOMA 位于 SoMa 区的 151 3rd St，距离 Powell St BART/Muni 站步行仅五分钟，七层楼的当代与现代艺术收藏足以让你花上半天时间细细游览。最好选周四去：一周里只有这一天开放到晚上8点，下午5点到6点人最少。周末从上午11点到下午5点闭馆都很拥挤，建议10点一开馆就到。出发前请在网上确认最新开放时间和门票价格，因为两者都会随季节调整。
@@ -9,7 +9,7 @@ faq:
   - q: 如何搭乘公共交通前往 SFMOMA？
     a: 最近的车站是 Powell Street BART/Muni Metro 站，步行大约5分钟即可到达；如果你从市区或金融区（Financial District）出发，Montgomery Street 站的距离也差不多。
   - q: SFMOMA 什么时候人最少？
-    a: 周四傍晚。这一天开放到晚上8点，下午5点到6点人最少。周末从上午11点到下午5点闭馆最拥挤，周六或周日去的话，最好10点一开馆就到。
+    a: 周四傍晚。这一天开放到晚上8点，下午5点到6点人最少。周末从上午11点到下午5点闭馆最拥挤，周六或周日去的话，最好10点一开馆就到。周三、感恩节和圣诞节闭馆。
   - q: 参观这座博物馆应该安排多长时间？
     a: 两到三个小时足以看完主要看点；如果你想深入参观特展和摄影展厅，建议预留接近四个小时。
   - q: 如果想安排一整天的行程，附近有什么可以顺游的地方？

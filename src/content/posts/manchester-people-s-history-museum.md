@@ -63,7 +63,7 @@ faq:
   - q: When is the quietest time to visit the People's History Museum?
     a: 'We only have weekend data: 1pm to 4pm is the busiest window, so it''s the one to avoid. Arriving when the doors open at 10am on Saturday or Sunday gets you ahead of the peak.'
   - q: Is the People's History Museum open on Tuesdays?
-    a: No. It is closed every Tuesday. It opens 10am to 5pm on all other days of the week.
+    a: 'No. It is closed every Tuesday. It opens 10am to 5pm on all other days of the week. Around Christmas and New Year it closes for longer: in the 2026/27 season on 24 to 29 December, 1 January and 4 to 15 January.'
   - q: How long do I need at the museum?
     a: Allow about two hours for both main galleries. Give it longer if a temporary exhibition is running.
   - q: How do I get there by public transport?

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: frankfurt-historical-museum-frankfurt
-srcHash: '6cc385bdab85'
+srcHash: '4b7f16a6e837'
 title: 'Museo Histórico: guía de viaje de Fráncfort (4.3★)'
 description: El Museo Histórico de Fráncfort (Historisches Museum) se encuentra en Saalhof 1, en pleno centro de la ciudad (Innenstadt), entre el Römerberg y la orilla del Meno, a pocos pasos de la estación de metro Dom/Römer (U4, U5). Con una valoración de 4.3★ (2,792 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: En Saalhof 1, entre el Römerberg y la orilla del Meno, se alza el Museo Histórico de Fráncfort (Historisches Museum). Está en pleno centro de la ciudad (Innenstadt), a pocos pasos de la estación de metro Dom/Römer (U4, U5). Su recorrido abarca la historia de Fráncfort desde la Edad Media hasta nuestros días, y la mayoría de los visitantes le dedican 2–3 horas. Abre de martes a domingo a partir de las 11am. Los jueves cierra a las 9pm y los lunes permanece cerrado.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo se llega al Museo Histórico de Fráncfort?
     a: Lo más sencillo es tomar la línea U4 o U5 hasta la estación Dom/Römer y caminar unos minutos hacia el sur, en dirección al río. El museo está en Saalhof 1, entre el Römerberg y el Meno.
   - q: ¿Cuál es el horario del museo?
-    a: Abre de martes a domingo de 11am a 6pm, salvo los jueves, cuando cierra a las 9pm. Los lunes permanece cerrado. Como el horario puede variar en días festivos y según la temporada, conviene consultar la web oficial antes de la visita.
+    a: Abre de martes a domingo de 11am a 6pm, salvo los jueves, cuando cierra a las 9pm. Los lunes permanece cerrado. Como el horario puede variar en días festivos y según la temporada, conviene consultar la web oficial antes de la visita. El 24 y el 31 de diciembre cierra, y el 1 de enero abre.
   - q: ¿Cuánto tiempo hay que reservar para la visita?
     a: Las exposiciones principales requieren 2–3 horas. Si solo dispone de 90 minutos, céntrese en las maquetas del casco antiguo y en las salas de Frankfurt Einst?.
   - q: ¿Cómo se pueden evitar las aglomeraciones?

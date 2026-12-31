@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore-lau-pa-sat
-srcHash: '21edd0269ab4'
+srcHash: '16a2e32089e2'
 title: 'Lau Pa Sat: dónde comer en Singapur'
 description: Lau Pa Sat es el mercado victoriano octogonal de hierro fundido en 18 Raffles Quay, en el CBD, a cinco minutos a pie de la estación MRT Raffles Place (salidas G o H) o Downtown.
 quickAnswer: Lau Pa Sat es el mercado victoriano octogonal de hierro fundido en 18 Raffles Quay, en el CBD, a cinco minutos a pie de la estación MRT Raffles Place (salidas G o H) o de la estación MRT Downtown (salida A). Ve a almorzar entre semana antes del mediodía para evitar a la multitud de oficinistas, o ven a disfrutar de Satay Street en Boon Tat Street a partir de las 7pm entre semana o de las 3pm los fines de semana. Ten en cuenta que la mayoría de los puestos aceptan efectivo o PayNow/código QR móvil, y calcula entre 45 y 75 minutos para comer con calma.
@@ -36,7 +36,7 @@ Pero el verdadero atractivo, y la razón por la que la gente organiza toda una n
 
 Lau Pa Sat se encuentra en 18 Raffles Quay, encajado entre Robinson Road y el conglomerado financiero de Raffles Place. La forma más fácil de llegar es por la estación MRT Raffles Place (líneas North-South y East-West). Toma la salida G o H y son cinco minutos a pie, sin desniveles, por Cross Street o Church Street. La estación MRT Downtown (línea Downtown), salida A, queda igual de cerca.
 
-Si vienes desde Marina Bay Sands o el paseo marítimo, es una agradable caminata de 15 minutos hacia el norte, bordeando el río y atravesando las torres del CBD.
+Si vienes desde Marina Bay Sands o el paseo marítimo, es una agradable caminata de 15 minutos atravesando las torres del CBD.
 
 ## Cuándo ir
 

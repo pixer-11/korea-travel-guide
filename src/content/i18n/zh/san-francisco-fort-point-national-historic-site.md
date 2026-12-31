@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: san-francisco-fort-point-national-historic-site
-srcHash: 'f915964e7abb'
+srcHash: '05cd2e5c5d44'
 title: 堡点国家历史遗迹（Fort Point National Historic Site）：旧金山旅行指南
 description: 堡点（Fort Point）是一座南北战争时期的砖砌堡垒，就藏身在金门大桥（Golden Gate Bridge）南锚地正下方，周四至周一上午10点至下午5点开放。
 quickAnswer: 堡点（Fort Point）是一座南北战争时期的砖砌堡垒，就藏身在金门大桥（Golden Gate Bridge）南锚地正下方，开放时间为周四至周一上午10点至下午5点（周二、周三休息）。入场免费，建议安排45–90分钟游览炮台甲板，赶上一场护林员讲解或大炮演示，感受头顶大桥桥面的低沉震动。如果可以的话，尽量选在风小的晴朗上午前往——堡垒正好位于海湾入口处，到了下午海峡吹来的风会变得非常猛烈。
@@ -9,7 +9,7 @@ faq:
   - q: 参观堡点（Fort Point）需要门票吗？
     a: 不需要，入场免费——它由美国国家公园管理局（National Park Service）管理，是金门国家游憩区（Golden Gate National Recreation Area）的一部分。
   - q: 开放时间是怎样的？
-    a: 周四至周一，上午10点至下午5点。周二和周三休息，所以不要把工作日中段的行程安排在这里。
+    a: 周四至周一，上午10点至下午5点。周二和周三休息，所以不要把工作日中段的行程安排在这里。屋顶下午4:30停止开放。感恩节、圣诞节和元旦也闭馆。
   - q: 没有车的话怎么到堡点（Fort Point）？
     a: 可以从克丽西野地（Crissy Field）沿金门海滨大道（Golden Gate Promenade）步行或骑行前往（步行约20–30分钟），也可以乘坐Muni 28路公交车，再步行最后一段路。你还可以直接从金门大桥（Golden Gate Bridge）的人行步道走一条铺设好的小路下到堡垒。
   - q: 应该安排多长时间参观？

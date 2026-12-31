@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: singapore-lau-pa-sat
-srcHash: '21edd0269ab4'
+srcHash: '16a2e32089e2'
 title: '라우파삿(Lau Pa Sat): 싱가포르 맛집 탐방'
 description: 라우파삿은 CBD 18 Raffles Quay에 위치한 팔각형 주철 구조의 빅토리아식 마켓으로, 래플스 플레이스(Raffles Place) MRT역(G번 또는 H번 출구)이나 다운타운(Downtown) MRT역에서 도보 5분 거리에 있습니다.
 quickAnswer: 라우파삿은 CBD 18 Raffles Quay에 위치한 팔각형 주철 구조의 빅토리아식 마켓으로, 래플스 플레이스(Raffles Place) MRT역(G번 또는 H번 출구)이나 다운타운(Downtown) MRT역(A번 출구)에서 도보 5분 거리에 있습니다. 직장인들로 붐비기 전인 평일 정오 이전에 점심을 즐기러 가거나, 평일에는 오후 7시부터, 주말에는 오후 3시부터 분탓 스트리트(Boon Tat Street)에 열리는 사테이 스트리트(Satay Street)를 방문해 보세요. 대부분의 매장은 현금이나 페이나우(PayNow)/모바일 QR 결제를 받으며, 제대로 식사하려면 45~75분 정도 여유를 두는 것이 좋습니다.
@@ -30,7 +30,7 @@ faq:
 
 ## 가는 방법
 
-라우파삿은 18 Raffles Quay에 위치하며, 로빈슨 로드(Robinson Road)와 래플스 플레이스(Raffles Place) 금융 지구 사이에 자리잡고 있습니다. 가장 쉬운 방법은 래플스 플레이스(Raffles Place) MRT역(North-South 및 East-West 라인)을 이용하는 것으로, G번 또는 H번 출구로 나와 크로스 스트리트(Cross Street)나 처치 스트리트(Church Street)를 따라 평탄하게 5분만 걸으면 됩니다. 다운타운(Downtown) MRT역(Downtown 라인) A번 출구도 비슷하게 가깝습니다. 마리나 베이 샌즈(Marina Bay Sands)나 해안가에서 온다면, 강을 따라 북쪽으로 CBD 빌딩 숲을 지나 15분 정도 걸으면 쾌적하게 도착할 수 있습니다.
+라우파삿은 18 Raffles Quay에 위치하며, 로빈슨 로드(Robinson Road)와 래플스 플레이스(Raffles Place) 금융 지구 사이에 자리잡고 있습니다. 가장 쉬운 방법은 래플스 플레이스(Raffles Place) MRT역(North-South 및 East-West 라인)을 이용하는 것으로, G번 또는 H번 출구로 나와 크로스 스트리트(Cross Street)나 처치 스트리트(Church Street)를 따라 평탄하게 5분만 걸으면 됩니다. 다운타운(Downtown) MRT역(Downtown 라인) A번 출구도 비슷하게 가깝습니다. 마리나 베이 샌즈(Marina Bay Sands)나 해안가에서 온다면, CBD 빌딩 숲을 지나 15분 정도 걸으면 쾌적하게 도착할 수 있습니다.
 
 ## 언제 갈까
 

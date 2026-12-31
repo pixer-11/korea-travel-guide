@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: fremantle-fremantle-prison
-srcHash: '04176be6c4d2'
+srcHash: '67cbabd1fd5f'
 title: 'Prisión de Fremantle: guía de viaje (4.7★)'
 description: En lo alto de la colina que domina el centro de Fremantle, en 1 The Terrace, se alza la antigua prisión de la ciudad. Tiene una valoración de 4.7★ con 4,291 reseñas. Aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: La prisión de Fremantle (Fremantle Prison) se encuentra en 1 The Terrace, en la colina que domina el centro de Fremantle. Los convictos la levantaron en piedra caliza y hoy es Patrimonio de la Humanidad de la UNESCO. Se recorre con visitas guiadas que pasan por las celdas, el patíbulo y los túneles del subsuelo. Los fines de semana, la mayor afluencia se concentra entre las 11am y las 4pm. Si busca visitas más tranquilas, le conviene ir un día laborable.
@@ -15,7 +15,7 @@ faq:
   - q: ¿La visita Tunnels es apta para todo el mundo?
     a: No. Se desciende por un pozo con arnés y se recorren túneles inundados, en parte en barca, por lo que existen requisitos de edad y de forma física. Debe tener al menos 12 años y pesar entre 40 y 140 kg. También debe llegar sobrio y superar una prueba de alcoholemia.
   - q: ¿Qué más hay cerca de la prisión de Fremantle?
-    a: El mercado de Fremantle (Fremantle Markets) está justo cuesta abajo, en South Terrace, junto a la franja de cafés. The Round House y el Centro de Artes de Fremantle también quedan a poca distancia a pie.
+    a: El mercado de Fremantle (Fremantle Markets) está justo cuesta abajo, en South Terrace, junto a la franja de cafés, y abre de viernes a domingo y los lunes festivos. The Round House y el Centro de Artes de Fremantle también quedan a poca distancia a pie.
 ---
 
 ## Una cárcel construida con la piedra de su propia colina
@@ -31,7 +31,7 @@ La prisión se conoce sobre todo mediante visitas guiadas, y cada una de ellas s
 - **Behind Bars** recorre el bloque de celdas, las celdas de aislamiento y el patíbulo en el que el Estado ejecutaba a los condenados a la horca.
 - **Convict Prison** y **True Crime** son las otras dos visitas diurnas. La fuga más célebre de la época en que la prisión albergaba a los deportados fue la de los fenianos en 1876, cuando seis presos irlandeses lograron huir a bordo del ballenero estadounidense *Catalpa*.
 - **Tunnels:** provistos de arnés y casco, los participantes descienden por un pozo hasta los túneles inundados bajo la prisión y recorren parte del trayecto en barca. Hay requisitos de edad y de forma física, así que conviene consultarlos al reservar.
-- **Torchlight:** un paseo nocturno a la luz de las linternas que ahonda en los episodios más sombríos de la prisión.
+- **Torchlight:** un paseo a la luz de las linternas, los miércoles y viernes al anochecer, que ahonda en los episodios más sombríos de la prisión.
 
 Fíjese en las celdas a medida que avanza, porque su tamaño aumenta conforme se suceden las décadas de reforma penitenciaria. En algunas paredes se conservan aún las pinturas que los propios presos dejaron al cerrar la cárcel.
 
@@ -59,7 +59,7 @@ Quienes vayan en coche encontrarán aparcamiento cerca de la prisión. Las tarif
 
 Al salir por la puerta, todo lo demás queda cuesta abajo, y la ciudad se recorre a pie sin dificultad en una sola tarde:
 
-- **Mercado de Fremantle (Fremantle Markets):** se encuentra justo al pie de la pendiente, en South Terrace. Ocupa una nave de época victoriana con puestos de productos frescos y de comida.
+- **Mercado de Fremantle (Fremantle Markets):** se encuentra justo al pie de la pendiente, en South Terrace. Ocupa una nave de época victoriana con puestos de productos frescos y de comida, y abre de viernes a domingo y los lunes festivos.
 - **La franja de cafés de South Terrace:** es la larga hilera de terrazas de Fremantle, conocida a veces como el "Cappuccino Strip". Un buen sitio para sentarse tras una mañana entre celdas.
 - **The Round House:** al final de High Street. Es el edificio público más antiguo que se conserva en Australia Occidental y fue una cárcel anterior a la prisión.
 - **Centro de Artes de Fremantle (Fremantle Arts Centre):** otro edificio de piedra caliza levantado con mano de obra convicta. En sus orígenes fue un manicomio.

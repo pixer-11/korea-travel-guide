@@ -70,12 +70,12 @@ faq:
   - q: How long should I plan to spend there?
     a: Most visitors need 60–90 minutes to see all five courtyards; history enthusiasts reading every stelae inscription can spend over two hours.
   - q: How do I get there from the Old Quarter?
-    a: It's about 2km southwest of Hoan Kiem Lake — a 10–15 minute taxi or Grab ride, or a flat, walkable/cyclable route if you prefer to go on foot.
+    a: It's about 2km west of Hoan Kiem Lake — a 10–15 minute taxi or Grab ride, or a flat, walkable/cyclable route if you prefer to go on foot.
   - q: Is there a dress code?
     a: Yes, as an active place of worship, shoulders and knees should be covered when visiting.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-05'
+updatedDate: '2027-01-01'
 ---
 You pass through the Great Portico first, its curved tile roof and stone dragons framing the noise of Quốc Tử Giám street behind you. Inside, the traffic drops away almost instantly. Five walled courtyards unfold one after another, each gate a little more hushed than the last.
 

@@ -57,7 +57,7 @@ faq:
   - q: When is the quietest time to visit the Royal Tasmanian Botanical Gardens?
     a: Weekdays are quiet all day, from 8am until closing. On weekends, go between 8am and 10am, and avoid 11am to 4pm, which is the busiest stretch.
   - q: What are the opening hours?
-    a: The gardens are open daily from 8am to 5pm from April to September and from 8am to 6:30pm from October to March. Plan to start heading out about half an hour before closing.
+    a: The gardens are open daily from 8am to 5pm from April to September and from 8am to 6:30pm from October to March. Plan to start heading out about half an hour before closing. The shop, kiosk and restaurant close on Christmas Day.
   - q: How do I get there from the Hobart waterfront?
     a: It's about a 25 to 30 minute walk via the Cenotaph and the Queens Domain paths, partly uphill. You can also take a short taxi or rideshare, or drive to the car park on Lower Domain Road. Check the Metro Tasmania journey planner for current bus routes.
   - q: How long should I spend there?
@@ -66,7 +66,7 @@ faq:
     a: Yes, there is a car park beside the main entrance on Lower Domain Road. It fills on weekend afternoons, so arrive before 11am on Saturdays and Sundays or visit on a weekday.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 ## A garden older than most of Hobart
 

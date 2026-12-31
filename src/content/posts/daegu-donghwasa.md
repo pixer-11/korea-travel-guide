@@ -62,7 +62,7 @@ faq:
     a: Don't count on overnight access. Visiting hours run from sunrise to sunset, and it's best to plan your sightseeing between 9am and 5pm daily.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 ## Why Donghwasa is worth the trip
 
@@ -79,7 +79,7 @@ Driving is easiest if you're staying centrally, and there's paid parking near th
 The path in leads past a stream and through Bongseoru Pavilion before opening onto the main courtyard, anchored by Daeungjeon Hall. Look for:
 
 - **Daeungjeon Hall**, the main worship hall, with intricate dancheong (traditional multicolored) roof paintings
-- **Tongil Yaksayeoraedaebul**, the seated stone Medicine Buddha built as a monument to Korean reunification, 33 metres tall including its pedestal and visible from well below the temple
+- **Tongil Yaksayeoraedaebul**, the stone Medicine Buddha built as a monument to Korean reunification, 33 metres tall including its pedestal and visible from well below the temple
 - **Palgongsan cable car**, a short walk from the temple, offering mountain views if you want to extend the visit
 
 The contrast between the weathered, centuries-old stonework and the newer reconstructed halls gives the whole complex a layered feel. You're walking through several eras of Korean Buddhism at once, not a single frozen moment.

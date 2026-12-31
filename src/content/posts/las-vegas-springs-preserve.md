@@ -74,7 +74,7 @@ faq:
   - q: Is Springs Preserve good to visit in summer?
     a: The trails are mostly unshaded, so summer afternoons (often over 38°C/100°F) can be tough going. Spring and fall, or an early-morning summer visit right at opening, make for a far more comfortable walk.
 aiGenerated: true
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
@@ -94,7 +94,7 @@ Indoors, the Nevada State Museum covers natural history and statehood with real 
 
 ## When to go
 
-Springs Preserve opens from 9am to 4pm Thursday to Monday, with last admission to both the Preserve and the Nevada State Museum at 3pm. The whole Preserve closes on Thanksgiving and Christmas Day, and the Nevada State Museum also closes on New Year's Day. On Mondays, Thursdays, and Fridays, arriving right at opening is the single best move: the trails are shaded and cool, the light is soft for photos over the wetlands, and you'll beat the midday crowds through the museum entrances.
+Springs Preserve opens from 9am to 4pm Thursday to Monday, with last admission to both the Preserve and the Nevada State Museum at 3pm. The whole Preserve closes on Thanksgiving and Christmas Day, and the Nevada State Museum also closes on New Year's Day. On Mondays, Thursdays, and Fridays, arriving right at opening is the single best move: the trails are still cool, the light is soft for photos over the wetlands, and you'll beat the midday crowds through the museum entrances.
 
 Because it's outdoors and largely unshaded once the sun climbs, visit in spring or fall if you have the choice. Summer afternoons in the low desert regularly push past 38°C (100°F), and the trails offer little relief from the heat after mid-morning.
 

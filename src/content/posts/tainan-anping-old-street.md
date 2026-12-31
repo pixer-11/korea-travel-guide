@@ -61,7 +61,7 @@ faq:
     a: Fort Zeelandia (Anping Old Fort), the banyan-root-covered Anping Tree House, and Anping Matsu Temple are all a short walk away and pair naturally with the Old Street.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Why Anping Old Street matters
@@ -76,7 +76,7 @@ The street itself is narrow, in places barely wide enough for two people to pass
 
 You'll notice the crowd thickening and thinning as the street narrows and widens; duck into a side alley and the noise drops immediately, replaced by laundry hanging overhead and cats sleeping on stone steps. It's a maze by design, and getting slightly lost for ten minutes is part of the experience.
 
-Food is the main event for most visitors. Look for suncake (太陽餅-style pastries specific to Tainan bakeries here), fresh oyster omelettes, shrimp rolls, and stalls selling jerky and dried fruit that make good take-home snacks. Small shops sell hand-carved seals, tin crafts (Anping has a tinsmithing tradition), and old-style toys alongside modern souvenir T-shirts, so the commercial mix genuinely spans centuries of local trade even if the products have changed.
+Food is the main event for most visitors. Look for fresh oyster omelettes, shrimp rolls, and stalls selling jerky and dried fruit that make good take-home snacks. Small shops sell hand-carved seals, tin crafts (Anping has a tinsmithing tradition), and old-style toys alongside modern souvenir T-shirts, so the commercial mix genuinely spans centuries of local trade even if the products have changed.
 
 ## Getting there
 
@@ -86,7 +86,7 @@ Many visitors combine a Tainan day with renting a scooter, which makes the whole
 
 ## Pairing it with the neighborhood
 
-Anping rewards a half-day rather than a quick in-and-out. Fort Zeelandia, known locally as Anping Old Fort (Anping Guhua/古堡), sits a short walk from the Old Street and is the direct physical remnant of the Dutch era that gives the street its name. From there it's an easy walk to the Anping Tree House, a former warehouse now swallowed by banyan roots, and to Anping Matsu Temple, one of the oldest Matsu temples in Taiwan. Treat the Old Street as the connective tissue between these sights rather than a standalone stop.
+Anping rewards a half-day rather than a quick in-and-out. Fort Zeelandia, known locally as Anping Old Fort (安平古堡), sits a short walk from the Old Street and is the direct physical remnant of the Dutch era. From there it's an easy walk to the Anping Tree House, a former warehouse now swallowed by banyan roots, and to Anping Matsu Temple, one of the oldest Matsu temples in Taiwan. Treat the Old Street as the connective tissue between these sights rather than a standalone stop.
 
 ## How to visit like a local
 
@@ -94,4 +94,4 @@ This is one of Tainan's most visited attractions, so the crowd is the main thing
 
 Cash is still king at most food stalls, though larger shops increasingly take mobile payments or cards. Carry small NT dollar notes for snacking, since vendors often can't break large notes quickly during rushes. There's no formal queue system for the street itself, but individual popular food stalls do form lines; join the one with the most local-looking customers rather than the flashiest signage.
 
-Eat standing up or walking, as locals do. Seating is scarce and mostly reserved for restaurants off the main lane. The most common visitor mistake is trying to "do" Anping Old Street as an isolated attraction and rushing back to central Tainan afterward; give yourself time to walk the extra ten minutes to the Fort and Tree House, since that's where the street's Dutch-era backstory actually becomes visible in brick and stone rather than just a name on a sign.
+Eat standing up or walking, as locals do. Seating is scarce and mostly reserved for restaurants off the main lane. The most common visitor mistake is trying to "do" Anping Old Street as an isolated attraction and rushing back to central Tainan afterward; give yourself time to walk the extra ten minutes to the Fort and Tree House, since that's where the street's Dutch-era backstory actually becomes visible in brick and stone.

@@ -70,6 +70,7 @@ faq:
     a: The gardens at Government House are a short walk away in Rockland and open to the public. Antique Row on Fort Street is on the walk back downtown towards the Inner Harbour.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 A stone tower rises above the rooftops of Rockland, and that is where you're headed. Craigdarroch sits at the top of Joan Crescent, a short curved road climbing off Fort Street. The house is all turrets, steep roofs and heavy stone, more Scottish laird than Canadian banker. Then you step inside and it is wood almost everywhere you look.
@@ -106,7 +107,7 @@ Several BC Transit buses run along Fort Street. Get off near Joan Crescent and w
 The tour is self-guided. You follow a set route through rooms that were built for one family, not a few hundred visitors. Hallways get narrow and staircases bottleneck. On a crowded afternoon you'll shuffle, so let the slow groups go ahead on a landing.
 
 - **Pick your day.** The castle is busiest on weekends from 10am to 4pm, which covers almost all of its open hours. Wednesday to Friday is the better bet.
-- **Mind the closed days.** It closes Mondays and Tuesdays. Hours change through the year, so check the official site for this month's schedule.
+- **Mind the closed days.** It closes on Mondays and Tuesdays, and on 25 and 26 December and 1 January. Hours change through the year, so check the official site for this month's schedule.
 - **Get tickets sorted first.** Current admission is listed on the official website and at the entrance. Booking ahead saves time at the door when it's busy.
 - **Arrive early.** Last entry comes before the 4:30pm close. Turning up near the end means rushing the top floors, and the tower is the best part.
 - **Look up and down.** Ceilings, newel posts and the windows on the stair landings hold some of the finest detail.

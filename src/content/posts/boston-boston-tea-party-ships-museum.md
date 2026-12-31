@@ -63,7 +63,7 @@ faq:
     a: The Boston Children's Museum is two minutes away on the same channel, and the Rose Kennedy Greenway, Faneuil Hall, and the New England Aquarium are all within a 15–20 minute walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -90,10 +90,10 @@ Because this is one of Boston's most-visited historic sites, treat it like a pop
 
 ## How to visit like a local
 
-Book your timed ticket online before you arrive. Walk-up availability on busy days is unreliable, and staff will turn you toward the next open slot rather than let you queue indefinitely. Tickets and the small gift shop purchases are handled by card as much as cash these days, so don't worry about carrying bills. There's no tipping expectation for the reenactors, though a warm word to them on the way out is appreciated. Many are genuinely into the history.
+Book your timed ticket online before you arrive. Walk-up availability on busy days is unreliable, and staff will turn you toward the next open slot rather than let you queue indefinitely. Tickets and the small gift shop purchases are handled by card as much as cash these days, so don't worry about carrying bills. There's no tipping expectation for the reenactors, though a warm word to them on the way out is appreciated. Many are genuinely into the history. Photography and video recording aren't allowed inside the museum.
 
 The single biggest mistake visitors make is treating this as a five-minute photo stop on the way to the Greenway or the Children's Museum next door; because it's a guided experience with a fixed narrative arc, the last tour matters more than the closing time. From November through March the last tour starts at 4pm. Pair it instead with a slow morning: walk over from the Rose Kennedy Greenway, do the full ship tour, then grab lunch nearby in the Seaport before continuing on to the Freedom Trail sites downtown.
 
 ## Nearby and practical notes
 
-The Boston Children's Museum is a two-minute walk along the same channel, useful if you're traveling with a mixed-age group. The New England Aquarium and Faneuil Hall are both within a 15–20 minute walk north. Confirm current opening hours and ticket prices on the museum's official site before you go, since both shift seasonally.
+The Boston Children's Museum is a two-minute walk along the same channel, useful if you're traveling with a mixed-age group. The New England Aquarium and Faneuil Hall are both within a 15–20 minute walk north. It opens every day except Thanksgiving and Christmas Day. Confirm current opening hours and ticket prices on the museum's official site before you go, since both shift seasonally.

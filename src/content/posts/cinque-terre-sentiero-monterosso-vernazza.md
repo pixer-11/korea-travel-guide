@@ -75,12 +75,12 @@ faq:
   - q: When is the trail least crowded?
     a: Weekdays between 4pm and 5pm are noticeably quieter. On weekends, the quietest stretch is from 9am to 2pm.
   - q: Is the trail difficult or suitable for kids?
-    a: It's steeper and rockier than other Cinque Terre paths, with narrow cliffside sections and uneven stone steps. Doable for reasonably fit kids and adults, but unsuitable for strollers. Closed shoes with treaded, slip-resistant soles are compulsory.
+    a: It's steeper and rockier than other Cinque Terre paths, with narrow cliffside sections and uneven stone steps. The park rates it for expert hikers, so children need to be sure-footed, and it is unsuitable for strollers. Closed shoes with treaded, slip-resistant soles are compulsory.
   - q: Can I do this hike in one direction and take the train back?
-    a: Yes, that's how most people do it. Trains between Monterosso and Vernazza run frequently and take about 4 minutes, making a one-way hike easy.
+    a: Yes, that's how most people do it, and on some busy spring holidays, such as Easter and May Day, the park makes the trail one-way from Monterosso to Vernazza. Trains between Monterosso and Vernazza run frequently and take about 4 minutes, making a one-way hike easy.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 ## Why this stretch, and not the others
 
@@ -135,7 +135,7 @@ Start early, not for solitude alone, but because the light on the terraces is so
 
 - Many sections of the Sentiero Azzurro require a paid Cinque Terre Trekking Card in peak season. It's checked at posts along the route, so buy or download yours before you start climbing.
 - Trail conditions change after storms, with sections occasionally closed for landslide repair; check the official Cinque Terre park website the morning of your hike.
-- Step aside on narrow sections to let faster hikers or oncoming traffic pass. It's a two-way trail with tight passing room.
+- Step aside on narrow sections to let faster hikers or oncoming traffic pass. Passing room is tight, and on some busy spring days the park makes the trail one-way from Monterosso to Vernazza.
 - Carry cash for the small honey, wine, and lemonade stands some locals set up along quieter stretches.
 - Pack out anything you carry in; there are no bins on the trail itself.
 

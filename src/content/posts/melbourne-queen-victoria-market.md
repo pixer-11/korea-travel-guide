@@ -72,33 +72,18 @@ quickAnswer: >-
   before 9am.
 faq:
   - q: When is the quietest time to visit Queen Victoria Market?
-    a: >-
-      Weekends are busy from 9am to 4pm, which is the whole of Sunday's opening
-      hours. A Tuesday, Thursday or Friday morning is the better choice. If you
-      have to go on Saturday, arrive soon after the 6am opening and before 9am.
+    a: Weekends are busy from 9am to 4pm, which is the whole of Sunday's opening hours. A Tuesday, Thursday or Friday morning is the better choice. If you have to go on Saturday, arrive soon after the 6am opening and before 9am.
   - q: What days is Queen Victoria Market closed?
-    a: >-
-      It is closed on Monday and Wednesday. It opens 6am–3pm on Tuesday,
-      Thursday and Friday, 6am–4pm on Saturday, and 9am–4pm on Sunday. Seasonal
-      night markets keep their own hours, so check the official website.
+    a: It is closed on Monday and Wednesday. It opens 6am–3pm on Tuesday, Thursday and Friday, 6am–4pm on Saturday, and 9am–4pm on Sunday. Seasonal night markets keep their own hours, so check the official website. Specialty shopping opens at 9am on every market day, and the market is closed on New Year's Day.
   - q: How do I get to Queen Victoria Market by public transport?
-    a: >-
-      Take an Elizabeth Street tram to the Queen Victoria Market stop. The
-      market is inside the Free Tram Zone. Flagstaff Station on the City Loop is
-      also a short walk away.
+    a: Take an Elizabeth Street tram to the Queen Victoria Market stop. The market is inside the Free Tram Zone. Flagstaff Station on the City Loop is also a short walk away.
   - q: How long should I spend at Queen Victoria Market?
-    a: >-
-      Allow 1.5–2 hours to see the Meat Hall, the Deli Hall and the fruit and
-      vegetable sheds. Allow more if you want to browse the general merchandise
-      sheds or eat as you go.
+    a: Allow 1.5–2 hours to see the Meat Hall, the Deli Hall and the fruit and vegetable sheds. Allow more if you want to browse the general merchandise sheds or eat as you go.
   - q: What is Queen Victoria Market known for?
-    a: >-
-      It is known for its fresh food halls, the art deco Deli Hall, hot jam
-      doughnuts from the American Doughnut Kitchen van, and its 19th-century
-      sheds. The site was once part of the Old Melbourne Cemetery.
+    a: It is known for its fresh food halls, the art deco Deli Hall, hot jam doughnuts from the American Doughnut Kitchen van, and its 19th-century sheds. The site was once part of the Old Melbourne Cemetery.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 ---
 
 Melbourne's first settlers are buried under the market. Part of the Old Melbourne Cemetery lies beneath the car park and sheds, and many graves were never moved. Above them, since 1878, the city has been buying its cabbages, lamb shoulders and cheap souvenirs.

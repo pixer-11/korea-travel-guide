@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: san-francisco-fort-point-national-historic-site
-srcHash: 'f915964e7abb'
+srcHash: '05cd2e5c5d44'
 title: 'Fort Point (Fort Point National Historic Site): guía de viaje de San Francisco'
 description: Fort Point es el fuerte de ladrillo de la época de la Guerra Civil escondido justo debajo del anclaje sur del puente Golden Gate, abierto de jueves a lunes, de 10am a 5pm.
 quickAnswer: 'Fort Point es el fuerte de ladrillo de la época de la Guerra Civil escondido justo debajo del anclaje sur del puente Golden Gate, abierto de jueves a lunes, de 10am a 5pm (cerrado martes y miércoles). La entrada es gratuita, así que calcula entre 45 y 90 minutos para recorrer las cubiertas de cañones, ver una charla de un guardabosques o una demostración de artillería, y sentir cómo vibra el tablero del puente sobre tu cabeza. Ve una mañana despejada y con poco viento si puedes: el fuerte se encuentra justo en la boca de la bahía y el viento del estrecho puede ser brutal por la tarde.'
@@ -9,7 +9,7 @@ faq:
   - q: ¿Hay que pagar entrada para visitar Fort Point?
     a: 'No, la entrada es gratuita: lo administra el Servicio de Parques Nacionales (National Park Service) como parte del Área Recreativa Nacional Golden Gate (Golden Gate National Recreation Area).'
   - q: ¿Cuál es el horario de apertura?
-    a: De jueves a lunes, de 10am a 5pm. Está cerrado los martes y miércoles, así que evita planificar una visita a mitad de semana.
+    a: De jueves a lunes, de 10am a 5pm. Está cerrado los martes y miércoles, así que evita planificar una visita a mitad de semana. A la azotea se puede subir hasta las 4:30pm. También cierra en Acción de Gracias, Navidad y Año Nuevo.
   - q: ¿Cómo llego a Fort Point sin auto?
     a: Camina o ve en bicicleta por el Golden Gate Promenade desde Crissy Field (unos 20–30 minutos a pie), o toma el autobús Muni 28 y camina el último tramo. También puedes bajar por un sendero pavimentado directamente desde el paso peatonal del puente Golden Gate.
   - q: ¿Cuánto tiempo debería planear pasar ahí?

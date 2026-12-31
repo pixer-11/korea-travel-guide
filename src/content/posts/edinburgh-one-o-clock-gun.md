@@ -35,19 +35,19 @@ tags:
   - "old quarter"
 quickAnswer: "The One O'Clock Gun is fired from Mills Mount Battery inside Edinburgh Castle, at the top of the Royal Mile in Edinburgh's Old Town, at 1pm every day except Sundays, Good Friday and Christmas Day. To watch it fired you need to be inside the castle with a ticket, and the battery wall fills up before one, so get there early. If you only want to hear it, you can do that free from Princes Street Gardens below."
 faq:
-  - q: "What time is the One O'Clock Gun fired in Edinburgh?"
-    a: "It's fired at exactly 1pm from Mills Mount Battery at Edinburgh Castle. There's no firing on Sundays, Good Friday or Christmas Day. Check the official Edinburgh Castle website for any special closures before you go."
-  - q: "Can I see the One O'Clock Gun without paying for Edinburgh Castle?"
-    a: "You can hear it free from Princes Street Gardens or Calton Hill, but to watch it being fired you have to be inside the castle. Ticket prices are on the official Edinburgh Castle website."
-  - q: "How early should I get to Mills Mount Battery?"
-    a: "Go well before 1pm. People line the parapet early, and anyone who arrives just before the hour usually ends up watching from behind a crowd."
-  - q: "How do I get to Edinburgh Castle from Waverley station?"
-    a: "It's a steep 10–15 minute walk. Go up the Waverley Steps or Cockburn Street to the Royal Mile, then climb Castlehill to the Esplanade."
-  - q: "What's nearby after the gun fires?"
-    a: "The rest of the castle, including the Crown Jewels and the Great Hall. Outside the gates are the Royal Mile, the Camera Obscura, the Scotch Whisky Experience, the Grassmarket and, a little further away, the time ball on Calton Hill."
+  - q: What time is the One O'Clock Gun fired in Edinburgh?
+    a: It's fired at exactly 1pm from Mills Mount Battery at Edinburgh Castle. There's no firing on Sundays, Good Friday or Christmas Day. Check the official Edinburgh Castle website for any special closures before you go.
+  - q: Can I see the One O'Clock Gun without paying for Edinburgh Castle?
+    a: You can hear it free from Princes Street Gardens or Calton Hill, but to watch it being fired you have to be inside the castle. Ticket prices are on the official Edinburgh Castle website.
+  - q: How early should I get to Mills Mount Battery?
+    a: Go well before 1pm. People line the parapet early, and anyone who arrives just before the hour usually ends up watching from behind a crowd.
+  - q: How do I get to Edinburgh Castle from Waverley station?
+    a: It's a steep 10–15 minute walk. Go up Cockburn Street to the Royal Mile, then climb Castlehill to the Esplanade.
+  - q: What's nearby after the gun fires?
+    a: The rest of the castle, including the Crown Jewels and the Great Hall. Outside the gates are the Royal Mile, the Camera Obscura, the Scotch Whisky Experience, the Grassmarket and, a little further away, the time ball on Calton Hill.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-26'
+updatedDate: '2027-01-01'
 ---
 
 ## A cannon that keeps the time

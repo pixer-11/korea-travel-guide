@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bath-the-roman-baths
-srcHash: '3876f214876b'
+srcHash: 'a63b9ef5ce3f'
 title: 'Termas romanas (Roman Baths): guía de viaje de Bath (4.6★)'
 description: En pleno centro de Bath, las termas romanas ocupan Abbey Churchyard, junto a la abadía y a pocos minutos a pie de la estación de Bath Spa. Suelen abrir de 9am a 6pm. Tienen una valoración de 4.6★ (40,841 reseñas); aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: En pleno centro de Bath, las termas romanas (Roman Baths) ocupan Abbey Churchyard, junto a la abadía de Bath (Bath Abbey) y a pocos minutos a pie de la estación de Bath Spa. Suelen abrir de 9am a 6pm. Entre semana el ambiente es tranquilo desde las 9am hasta el último acceso, a las 5pm. En fin de semana, en cambio, solo hay tranquilidad de 9am a 10am, por lo que conviene evitar la franja de 11am a 5pm los sábados y domingos. Lo recomendable es comprar por internet una entrada con hora asignada y reservar unas dos horas para la visita.
@@ -48,6 +48,7 @@ Con la audioguía y a buen ritmo, dos horas bastan para completar el recorrido. 
 
 - **Compre por internet una entrada con hora asignada.** El acceso se organiza por franjas horarias, y en los días de mayor afluencia las entradas en taquilla pueden agotarse. Los precios figuran en la web oficial de las termas.
 - **No toque el agua del Gran Baño.** Al no estar tratada, no es apta ni para beber ni para bañarse. La fuente de degustación del final es la única agua destinada a los visitantes.
+- **Vaya ligero de equipaje.** No se admite equipaje en el recinto, tampoco mochilas grandes ni maletas con ruedas, y no hay consigna dentro. Use alguna de las que hay en la ciudad.
 - **¿Le apetece darse un baño de verdad?** Diríjase a Thermae Bath Spa, en Hot Bath Street, a pocos minutos a pie. Se abastece del mismo manantial termal.
 - **Aproveche para ver lo que hay alrededor.** Frente a la entrada, al otro lado de Abbey Churchyard, se alza la abadía de Bath. El puente Pulteney (Pulteney Bridge) queda a menos de diez minutos a pie en dirección noreste.
 - **Cómo llegar:** la estación de tren de Bath Spa está a unos diez minutos a pie hacia el sur, por Manvers Street y Stall Street. El centro de la ciudad es pequeño y circular en coche resulta lento, por lo que es más práctico llegar en tren o usar los aparcamientos disuasorios con lanzadera (park-and-ride).

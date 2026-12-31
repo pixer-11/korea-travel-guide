@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: brighton-city-books
-srcHash: 'a6ac7df9c153'
+srcHash: 'bfa39281e36e'
 title: 'City Books: guía de viaje de Brighton (4.8★)'
 description: 'En el número 23 de Western Road, en Hove, justo al oeste del límite con Brighton, se encuentra City Books, una librería independiente a dos minutos a pie de Brunswick Square y de los jardines del paseo marítimo. Valoración de 4.8★ (255 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el número 23 de Western Road, en Hove, justo al oeste del límite con Brighton, se encuentra City Books, una librería independiente a dos minutos a pie de Brunswick Square y de los jardines del paseo marítimo. Abre de lunes a sábado de 9:30am a 5:30pm y los domingos de 11am a 4:30pm. Merece media hora de visita sin prisas, que puede completarse con un paseo hasta el paseo marítimo de Hove.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Dónde está City Books y cómo se llega desde la estación de Brighton?
     a: La librería está en 23 Western Road, Hove BN3 1AF, cerca de Brunswick Square y justo al oeste del límite con Brighton. Desde la estación de Brighton, baje por Queen's Road hasta la torre del reloj (Clock Tower) y siga Western Road hacia el oeste durante unos 25 minutos. La estación de Hove queda a unos 15 minutos andando, y por Western Road circulan muchas líneas de autobús locales.
   - q: ¿Cuál es el horario de City Books?
-    a: Abre de lunes a sábado de 9:30am a 5:30pm y los domingos de 11am a 4:30pm. Como el horario puede variar en torno a los festivos, conviene comprobarlo antes de desplazarse expresamente.
+    a: Abre de lunes a sábado de 9:30am a 5:30pm y los domingos de 11am a 4:30pm. La tienda cierra los festivos.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Para curiosear con calma bastan unos 30–45 minutos. Si además quiere recorrer Brunswick Square y pasear por el frente marítimo de Hove, calcule una o dos horas más.
   - q: ¿Puedo encargar un libro que no tengan en las estanterías?
@@ -20,7 +20,7 @@ faq:
 
 ## Una librería donde Brighton se convierte en Hove
 
-A mitad de recorrido, Western Road cambia de carácter. En el extremo de la torre del reloj (Clock Tower) predominan las cadenas comerciales, las tiendas de fundas para móviles y el gentío que se dirige a Churchill Square. A medida que se avanza hacia el oeste, los escaparates se estrechan y el tráfico disminuye, y en algún punto, una vez cruzado el límite municipal, la calle pasa a ser Hove.
+A mitad de recorrido, Western Road cambia de carácter. En el extremo de la torre del reloj (Clock Tower) predominan las cadenas comerciales, las tiendas de fundas para móviles y el gentío que se dirige a Churchill Square. A medida que se avanza hacia el oeste, los escaparates se estrechan y el tráfico disminuye, y en algún punto, una vez cruzado el antiguo límite de Brighton, la calle pasa a ser Hove.
 
 En este tramo más tranquilo, en el número 23, se encuentra City Books. Es una librería sin más, en el sentido más pleno: su nombre no anuncia cafetería ni sección de regalos. Las reseñas le otorgan de forma constante puntuaciones muy altas y, aun así, son relativamente pocos los visitantes de Brighton que caminan lo suficiente hacia el oeste como para descubrirla.
 
@@ -57,7 +57,7 @@ Nadie se molestará si curiosea en silencio ni espera que compre algo en su prim
 
 Entre semana, el horario es amplio: City Books abre de lunes a sábado de 9:30am a 5:30pm. El domingo la jornada es más corta, de 11am a 4:30pm, por lo que una comida tardía junto al mar puede dejarle fácilmente sin tiempo.
 
-Conviene tener en cuenta la apertura temprana de los días laborables. Si llega a las 9:30am, podrá curiosear antes incluso del primer café y bajar luego a la playa mientras el resto de Brighton aún se despereza. Dado que el horario puede variar en torno a los festivos y la Navidad, compruébelo antes de desplazarse expresamente.
+Conviene tener en cuenta la apertura temprana de los días laborables. Si llega a las 9:30am, podrá curiosear antes incluso del primer café y bajar luego a la playa mientras el resto de Brighton aún se despereza. La librería cierra los festivos y el horario puede cambiar en Navidad, así que compruébelo antes de desplazarse expresamente.
 
 ## Brunswick Town, a dos minutos hacia el sur
 

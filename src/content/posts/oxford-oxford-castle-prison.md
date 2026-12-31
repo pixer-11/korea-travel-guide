@@ -48,7 +48,7 @@ place:
 tags:
   - oxford
   - historic site
-quickAnswer: Oxford Castle Prison sits on New Road in central Oxford, about a 10-minute walk from Oxford railway station, and is seen on a guided tour led by costumed guides through the Saxon tower, the 900-year-old crypt and the old prison wing. It opens 10am–5:30pm, though hours change through the year, so check the official site and book ahead. Allow about two hours if you also climb the castle mound.
+quickAnswer: Oxford Castle Prison sits on New Road in central Oxford, about a 10-minute walk from Oxford railway station, and is seen on a guided tour led by costumed guides through the Saxon tower, the 900-year-old crypt and the old prison wing. The tower was closed for maintenance at the start of 2027. The site opens 10am–5:30pm, though hours change through the year, so check the official site and book ahead. Allow about two hours if you also climb the castle mound.
 faq:
   - q: How do I get to Oxford Castle Prison from the train station?
     a: Walk east from Oxford railway station along Park End Street to New Road. It takes about 10 minutes on flat ground. Gloucester Green coach station is a similar distance away.
@@ -62,7 +62,7 @@ faq:
     a: Parts are hard going. St George's Tower has narrow, steep stairs, the crypt is down steps and the mound path is steep. Contact the venue before booking to ask about step-free options.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-21'
+updatedDate: '2027-01-01'
 ---
 
 ## Stone, Mound and Cell Block
@@ -75,7 +75,7 @@ The castle later became a prison, and it held inmates until 1996. Part of the Vi
 
 You can't wander the interior alone. Entry is by guided tour, and the guides stay in character as figures from the castle's past, telling the stories in first person. Expect:
 
-- **St George's Tower:** a climb up narrow, steep stairs to a rooftop view across Oxford's spires.
+- **St George's Tower:** a climb up narrow, steep stairs to a rooftop view across Oxford's spires. It was closed for maintenance at the start of 2027 while the rest of the tour ran as normal, so check the official site if the climb matters to you.
 - **The crypt:** the 900-year-old vaulted chamber of the castle's chapel of St George, low, cool and lit dimly.
 - **The prison wing:** cells, the Debtors' Tower and the story of how Oxford punished its offenders.
 - **Empress Matilda:** the tale of her escape in 1142, when she slipped out during a winter siege dressed in white against the snow.

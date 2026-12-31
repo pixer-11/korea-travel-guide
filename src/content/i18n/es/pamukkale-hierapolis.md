@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: pamukkale-hierapolis
-srcHash: '9ce584ec668f'
+srcHash: 'e2f53aab3e49'
 title: 'Hierápolis: Guía de viaje de Pamukkale'
 description: 'Hierápolis se encuentra justo encima de las terrazas blancas de travertino de Pamukkale, en la provincia de Denizli, en el suroeste de Turquía, y está incluida en el mismo yacimiento arqueológico con entrada única: una sola entrada cubre ambos lugares.'
 quickAnswer: 'Hierápolis se encuentra justo encima de las terrazas blancas de travertino de Pamukkale, en la provincia de Denizli, en el suroeste de Turquía, y está incluida en el mismo yacimiento arqueológico con entrada única: una sola entrada cubre ambos lugares. Ve justo a la apertura (a las 6:30am de mayo a septiembre y a las 8am de octubre a abril) o, entre semana, en las últimas dos horas antes del atardecer, para evitar la avalancha de autobuses turísticos que llena las terrazas y la Piscina Antigua hacia el mediodía. Calcula entre tres y cuatro horas: una hora para las terrazas, una hora para el teatro y el Plutonium, y el resto para la necrópolis y el museo.'
 faq:
   - q: ¿Cómo llego a Hierápolis y Pamukkale sin un tour?
-    a: Vuela o toma un autobús hasta Denizli, y desde allí toma un minibús dolmuş (que circula aproximadamente cada 30 minutos) 20 km al norte hasta el pueblo de Pamukkale, donde tanto la puerta norte como la sur del yacimiento están a poca distancia caminando del centro del pueblo.
+    a: Vuela o toma un autobús hasta Denizli, y desde allí toma un minibús dolmuş (que circula aproximadamente cada 30 minutos) 20 km al norte hasta el pueblo de Pamukkale. La entrada peatonal está en el propio pueblo, al pie de las terrazas. Los dolmuş que siguen hacia Karahayıt pasan por la puerta norte, y para la puerta sur necesitarás un taxi.
   - q: ¿Es suficiente una sola entrada para las terrazas y las ruinas?
     a: 'Sí: las terrazas de travertino y el yacimiento arqueológico de Hierápolis están cubiertos por una única entrada; nadar en la Piscina Antigua (Piscina de Cleopatra) suele tener un costo adicional.'
   - q: ¿Cuánto tiempo debería quedarme allí?
@@ -28,7 +28,7 @@ Roma la expandió más tarde hasta convertirla en una auténtica ciudad balneari
 
 Hierápolis-Pamukkale se encuentra a unos 20 km al norte de la ciudad de Denizli, que cuenta con un aeropuerto (DNZ) con vuelos domésticos regulares desde Estambul. Desde el otogar (estación de autobuses) de Denizli, los minibuses dolmuş circulan hacia el pueblo de Pamukkale aproximadamente cada media hora durante el día. Si vienes desde Esmirna (Izmir), Selçuk o la costa, el yacimiento es una parada habitual en los circuitos de varios días de Éfeso-Pamukkale, o se puede llegar en autobús interurbano hasta Denizli y luego tomar el dolmuş.
 
-Hay dos entradas principales: la puerta norte (Hierápolis), cerca del teatro y el museo, y la puerta sur, más próxima a la subida principal a la terraza de travertino. Vale la pena saber que existen ambas, porque llegar por la puerta norte, más tranquila, y bajar caminando entre las ruinas hasta las terrazas evita parte del cuello de botella en la entrada principal.
+Hay tres accesos. La entrada peatonal está en el pueblo de Pamukkale, al pie de las terrazas, y desde allí se sube descalzo por el travertino. La puerta sur, ya en la meseta, es la más cercana al teatro, al museo y a la Piscina Antigua. La puerta norte queda del lado de Karahayıt, junto a la necrópolis. Suele ser más tranquila, y al entrar por ella bajas entre las ruinas hasta las terrazas. En invierno las dos puertas cierran a las 18:00 y la entrada peatonal, a las 17:00.
 
 ## Qué ver una vez dentro
 

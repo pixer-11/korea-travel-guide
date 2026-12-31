@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tsim-sha-tsui-hong-kong-palace-museum
-srcHash: '63283f014001'
+srcHash: '674584feca2f'
 title: 'Museo del Palacio de Hong Kong: guía de viaje de Tsim Sha Tsui (4,4★)'
 description: 'El Museo del Palacio de Hong Kong se encuentra en el West Kowloon Cultural District, a poca distancia a pie de la estación de Kowloon o del embarcadero del Star Ferry. 4,4★ (5.356 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Museo del Palacio de Hong Kong se encuentra en el West Kowloon Cultural District, a poca distancia a pie de la estación de Kowloon o del embarcadero del Star Ferry. Abre todos los días salvo los martes, con horario extendido hasta las 20:00 los viernes y sábados, así que para una visita más tranquila conviene ir el viernes de 18:00 a 19:00. Conviene reservar entre dos y tres horas, más si se quieren ver las nueve salas de exposición.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Dónde está exactamente el Museo del Palacio de Hong Kong?
     a: Se encuentra en Museum Drive, dentro del West Kowloon Cultural District, junto al M+, a unos 10 o 15 minutos a pie de las estaciones de MTR de Kowloon o Austin.
   - q: ¿Cuál es el horario de apertura?
-    a: De 10:00 a 18:00 los miércoles, jueves y domingos; de 10:00 a 20:00 los viernes y sábados; de 10:00 a 18:00 los lunes; cerrado todo el día los martes.
+    a: De 10:00 a 18:00 los miércoles, jueves y domingos; de 10:00 a 20:00 los viernes y sábados; de 10:00 a 18:00 los lunes; cerrado todo el día los martes. Los festivos abre hasta las 20:00, aunque caigan en martes, y cierra los dos primeros días del Año Nuevo lunar.
   - q: ¿Cuándo hay menos gente?
     a: El viernes de 18:00 a 19:00 es un buen momento para una visita más tranquila. Las horas de mayor afluencia son el sábado desde el mediodía hasta las 19:00 y el domingo desde el mediodía hasta el cierre, a las 18:00, así que conviene evitar esas horas si es posible.
   - q: ¿Cuánto tiempo debería reservar para la visita?

@@ -76,7 +76,7 @@ faq:
       walk northwest.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 Come up the steps from the station and the square opens out flat and grey, paved edge to edge, with the TV tower's concrete shaft standing just west of it. Trams cut across the paving with a warning bell. Berliners call the place "Alex", and most of them are only crossing it on the way somewhere else.
@@ -93,7 +93,7 @@ One more date is worth knowing. On 4 November 1989, hundreds of thousands of peo
 
 ## The tower and the cross on the ball
 
-The Fernsehturm, roughly 365 metres tall, opened in 1969. You can see it from almost everywhere in Berlin. A lift takes you up to the viewing deck and revolving restaurant inside the steel sphere. The tower doesn't admit wheelchair users or anyone unable to manage the roughly 900 steps in an emergency without help or mobility aids.
+The Fernsehturm, roughly 365 metres tall, opened in 1969. You can see it from almost everywhere in Berlin. A lift takes you up to the viewing deck and revolving restaurant inside the steel sphere. The tower doesn't admit wheelchair users or anyone unable to manage the 986 steps in an emergency without help or mobility aids.
 
 Look at the sphere on a sunny afternoon. Sunlight on its faceted panels throws a bright cross onto the ball, a side effect the officially atheist state never intended. Berliners nicknamed it *Rache des Papstes*, the Pope's revenge.
 
@@ -149,6 +149,6 @@ The best way to finish is to walk away from the square. Head under the S-Bahn vi
 - **Neptunbrunnen**: a large bronze fountain on the open ground between the church and the Rotes Rathaus.
 - **Rotes Rathaus**: Berlin's red-brick town hall, home of the city's mayor.
 - **Nikolaiviertel**: the small, rebuilt old-town quarter just south, with narrow lanes along the Spree.
-- **Museum Island**: just over the river, with the Berlin Cathedral and five major museums.
+- **Museum Island**: just over the river, with the Berlin Cathedral and five major museums. The Pergamonmuseum is closed for works, and a large part of it reopens on 4 June 2027.
 
 Taken together, that route covers about seven centuries in less than a kilometre, with Alex as the GDR-era starting point.

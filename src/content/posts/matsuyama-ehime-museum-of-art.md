@@ -43,18 +43,19 @@ tags:
   - "museum"
 quickAnswer: "The Ehime Museum of Art sits in Horinouchi Park in central Matsuyama, at the foot of the hill that Matsuyama Castle stands on, a short walk from the Minami-Horibata tram stop. It opens 9:40am–6pm. It usually closes on Mondays, but on the first Monday of each month and on Monday holidays it opens and closes the next day instead, and it closes from 29 December to 3 January. Give it one to two hours, then walk up to the castle or take the tram to Dogo Onsen."
 faq:
-  - q: "Is the Ehime Museum of Art open on Mondays?"
-    a: "No. It is closed every Monday. From Tuesday to Sunday it opens 9:40am–6pm."
-  - q: "How do I get to the Ehime Museum of Art from Matsuyama Station?"
-    a: "Take an Iyotetsu tram to Minami-Horibata. It is the nearest stop and only a few minutes' walk across Horinouchi Park. Shiyakusho-mae (City Hall) is another option."
-  - q: "How long should I spend there?"
-    a: "About one to two hours covers a special exhibition and the collection galleries. Add time if you plan to walk up to Matsuyama Castle afterwards."
-  - q: "Can I take photos inside?"
-    a: "Photography is generally not allowed in the galleries unless a sign says otherwise. Some special exhibitions name one spot where photos are allowed."
-  - q: "What is near the museum?"
-    a: "Matsuyama Castle and Ninomaru Historical Garden are right above Horinouchi Park. The Okaido arcade is a short walk away, and Dogo Onsen is a direct tram ride east."
+  - q: Is the Ehime Museum of Art open on Mondays?
+    a: Usually not. It closes on Mondays, except on the first Monday of each month and on Monday holidays, when it opens and closes the next day instead. On open days the hours are 9:40am–6pm. It also closes from 29 December to 3 January, and for building work from 13 to 29 January 2027.
+  - q: How do I get to the Ehime Museum of Art from Matsuyama Station?
+    a: Take an Iyotetsu tram to Minami-Horibata. It is the nearest stop and only a few minutes' walk across Horinouchi Park. Shiyakusho-mae (City Hall) is another option.
+  - q: How long should I spend there?
+    a: About one to two hours covers a special exhibition and the collection galleries. Add time if you plan to walk up to Matsuyama Castle afterwards.
+  - q: Can I take photos inside?
+    a: Photography is generally not allowed in the galleries unless a sign says otherwise. Some special exhibitions name one spot where photos are allowed.
+  - q: What is near the museum?
+    a: Matsuyama Castle and Ninomaru Historical Garden are right above Horinouchi Park. The Okaido arcade is a short walk away, and Dogo Onsen is a direct tram ride east.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## Art below the castle walls

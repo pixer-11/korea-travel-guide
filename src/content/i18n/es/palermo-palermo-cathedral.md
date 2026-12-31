@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: palermo-palermo-cathedral
-srcHash: '41b3befaf0e8'
+srcHash: '22fcbd3a8cae'
 title: 'Catedral de Palermo: Guía de viaje (4.7★)'
 description: La Catedral de Palermo, en Via Vittorio Emanuele, en pleno centro histórico, abre a las 7:00, salvo los domingos, cuando abre a las 8:00, y cierra a las 19:00. 4.7★ (52,601 reseñas). Qué dicen los visitantes, horarios y consejos.
 quickAnswer: La Catedral de Palermo, en Via Vittorio Emanuele, en pleno centro histórico, abre a las 7:00, salvo los domingos, cuando abre a las 8:00, y cierra a las 19:00. Ve justo a la apertura, ya que la afluencia aumenta rápidamente entre las 11:00 y las 17:00, especialmente los fines de semana. Las horas más tranquilas son de 7:00 a 9:00 entre semana y antes de las 10:00 los fines de semana. La entrada a la nave es gratuita. Para visitar las tumbas reales, el tesoro, la cripta y las terrazas de la azotea necesitas entrada, y hay una entrada combinada que incluye la azotea, el tesoro y la cripta.
@@ -39,7 +39,7 @@ La nave en sí es gratuita y está abierta a todos los visitantes durante el hor
 - **Cripta**: piedra más antigua bajo la iglesia principal, incluidas tumbas de arzobispos
 - **Terrazas de la azotea**: se sube por escaleras estrechas para ver las cúpulas de cerca y disfrutar de una vista amplia sobre los tejados de Palermo hasta el mar
 
-Hay una entrada combinada que incluye las terrazas de la azotea, la cripta, los ábsides y el tesoro. Los visitantes de 11 a 17 años deben ir acompañados de un adulto en la azotea.
+Hay una entrada combinada que incluye las terrazas de la azotea, la cripta, los ábsides y el tesoro. Los visitantes de 11 a 17 años deben ir acompañados de un adulto en la azotea. A principios de 2027 la venta en línea para las terrazas estaba suspendida por obras en parte del tejado, así que pregunte en la taquilla si están abiertas.
 
 ## Cuándo ir
 

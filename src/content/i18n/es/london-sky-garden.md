@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: london-sky-garden
-srcHash: 'fdcf980064d5'
+srcHash: '491e1784b735'
 title: 'Sky Garden: guía de viaje de Londres (4.6★)'
 description: 'En lo alto de la torre Walkie Talkie, en 1 Sky Garden Walk (City de Londres) y a pocos minutos a pie de la estación de Monument, se encuentra Sky Garden. Para entrar al jardín público hay que reservar con antelación una entrada gratuita con horario en la web oficial. 4.6★ (79,363 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En lo alto de la torre Walkie Talkie, en 1 Sky Garden Walk (City de Londres) y a pocos minutos a pie de la estación de Monument, se encuentra Sky Garden. Para acceder al jardín público hay que reservar con antelación una entrada gratuita con horario en la web oficial. Procure reservar el primer turno de acceso al público, a las 10am entre semana o a las 11am los fines de semana y festivos. La entrada gratuita le permite permanecer una hora en el recinto.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Hay que reservar Sky Garden con antelación?
     a: En la práctica, sí. Para entrar al jardín público se necesita una entrada gratuita con horario, que se publica en la web oficial de Sky Garden, y los turnos más solicitados, como el de la puesta de sol, se agotan enseguida. A veces se puede entrar sin reserva cuando hay poca gente, pero no está garantizado. Una reserva en el restaurante o en el bar también permite el acceso.
   - q: ¿Cuál es el momento más tranquilo para visitar Sky Garden?
-    a: Procure reservar el primer turno de acceso al público, a las 10am entre semana o a las 11am los fines de semana y festivos. El jardín público abre de 10am a 6pm entre semana y de 11am a 9pm los fines de semana y festivos. El primer lunes de cada mes suele permanecer cerrado por mantenimiento hasta las 6:30pm, así que consulte las fechas de cierre antes de reservar.
+    a: Procure reservar el primer turno de acceso al público, a las 10am entre semana o a las 11am los fines de semana y festivos. El jardín público abre de 10am a 6pm entre semana y de 11am a 9pm los fines de semana y festivos. El primer lunes de cada mes suele permanecer cerrado por mantenimiento hasta las 6:30pm, así que consulte las fechas de cierre antes de reservar. El día de Navidad está cerrado.
   - q: ¿Cuál es la estación de metro más cercana?
     a: Monument (líneas District y Circle), a unos cinco minutos a pie. Bank y Tower Hill también quedan cerca, y la estación de tren de Fenchurch Street está a la vuelta de la esquina.
   - q: ¿Cuánto tiempo conviene dedicar a Sky Garden?

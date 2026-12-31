@@ -79,14 +79,14 @@ faq:
   - q: How do I get to Shakespeare and Company?
     a: The address is 37 Rue de la Bûcherie, 75005 Paris. The nearest stops are Saint-Michel (Metro Line 4), Saint-Michel Notre-Dame (RER B and C) and Maubert–Mutualité (Metro Line 10). Each is a few minutes' walk away.
   - q: What are the opening hours?
-    a: It opens from 10am to 8pm Monday to Wednesday, from 10am to 9pm Thursday to Saturday and from noon to 7pm on Sunday. Author events can mean an early closure. Check the shop's website before you go, as hours can change on holidays.
+    a: It opens from 10am to 8pm Monday to Wednesday, from 10am to 9pm Thursday to Saturday and from noon to 7pm on Sunday. Author events can mean an early closure. Check the shop's website before you go, as hours can change on holidays. It's closed on 25 December and on some public holidays in May.
   - q: Can I take photos inside?
     a: Signs inside ask visitors not to take photos. Take your pictures of the shopfront outside instead. If you buy a book, ask at the till to have it stamped with the shop's stamp.
   - q: What else is nearby?
     a: Square René Viviani is right next door. It has a locust tree planted in 1601 and a view of Notre-Dame, which is just across the Pont au Double. The riverside bouquinistes and the Latin Quarter lanes around Rue de la Huchette are also a short walk away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 ---
 
 ## A green front on the quai

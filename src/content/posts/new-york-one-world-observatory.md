@@ -61,7 +61,7 @@ faq:
     a: The 9/11 Memorial & Museum and the Oculus transit hub/shopping center are both immediately adjacent, and Battery Park and the Statue of Liberty ferry terminal are a short walk or bus ride south.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -90,4 +90,4 @@ Weekday mornings in fall and winter are generally the calmest stretch overall, s
 
 New Yorkers who bring visiting family tend to book the timed-entry ticket online days ahead rather than walking up, since walk-up availability on weekends and holidays is unreliable and same-day prices run higher. Tickets are digital, checked by staff scanning a phone screen or printout, and tipping isn't expected anywhere in the building except at the sit-down restaurant, where standard New York restaurant tipping (18-20%) applies.
 
-The mistake most first-timers make is treating this as a quick photo stop. Budget a full 90 minutes to two hours if you want to do the film, both floors, and a slow circuit of the glass without feeling rushed. Dress for a wait outdoors before security even in good weather, since the plaza queue isn't fully covered. If you're deciding between this and the Empire State Building's observatories, know that One World's deck is technically higher and looks south over the harbor and Statue of Liberty, while the Empire State looks north over Central Park. Many visitors choose based on which view matters more to them rather than picking one as objectively better.
+The mistake most first-timers make is treating this as a quick photo stop. Budget a full 90 minutes to two hours if you want to do the film, both floors, and a slow circuit of the glass without feeling rushed. Dress for a wait outdoors before security even in good weather, since the plaza queue isn't fully covered. Luggage, large bags and outside food aren't allowed inside, and the observatory doesn't take cash. If you're deciding between this and the Empire State Building's observatories, know that One World's deck is technically higher and looks south over the harbor and Statue of Liberty, while the Empire State looks north over Central Park. Many visitors choose based on which view matters more to them rather than picking one as objectively better.

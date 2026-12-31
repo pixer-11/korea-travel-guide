@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: berlin-neues-museum
-srcHash: '9cf222d6e497'
+srcHash: 'fe2b3448c486'
 title: 'Neues Museum: guía de viaje de Berlín (4.5★)'
 description: En la Isla de los Museos, dentro del distrito berlinés de Mitte, se encuentra el Neues Museum (Bodestraße 1-3). Tiene una valoración de 4.5★ sobre 15,950 reseñas. Aquí encontrará lo que cuentan los visitantes, además de horarios y consejos.
 quickAnswer: El Neues Museum se alza en la Isla de los Museos (Museumsinsel), en el distrito berlinés de Mitte, en Bodestraße 1-3. Este edificio del siglo XIX quedó dañado en la guerra y fue restaurado por David Chipperfield. Hoy guarda el busto de Nefertiti, además de arte egipcio y hallazgos prehistóricos. Abre de martes a domingo, de 10:00 a 18:00, y suele cerrar los lunes. Los fines de semana registran la mayor afluencia entre las 11:00 y las 18:00, de modo que conviene reservar la franja de las 10:00 o acudir entre semana.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Neues Museum?
     a: Los fines de semana, la mayor afluencia se concentra entre las 11:00 y las 18:00, así que conviene evitar esas horas siempre que sea posible. Si va en sábado o domingo, reserve la franja de apertura de las 10:00 y empiece por Nefertiti. Una visita entre semana, de martes a viernes, resulta más relajada.
   - q: ¿Abre el Neues Museum los lunes?
-    a: Por lo general, no. Abre de martes a domingo, de 10:00 a 18:00, y también algunos lunes festivos.
+    a: Por lo general, no. Abre de martes a domingo, de 10:00 a 18:00, y también algunos lunes festivos. Además, cierra del 15 al 17 de marzo de 2027 por mantenimiento.
   - q: ¿Cómo se llega al Neues Museum?
     a: Tome la U5 hasta Museumsinsel y camine hacia el norte cruzando el Lustgarten. También puede ir en S-Bahn (S3, S5, S7, S9) hasta Hackescher Markt y caminar unos diez minutos por el Friedrichsbrücke. Normalmente se entra por la James-Simon-Galerie.
   - q: ¿Cuánto tiempo conviene dedicarle?

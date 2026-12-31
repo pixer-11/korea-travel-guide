@@ -61,32 +61,17 @@ tags:
 quickAnswer: Tartine Bakery, at the corner of Guerrero and 18th in the Mission District, is one of San Francisco's most-visited bakeries. Go right at opening (7:30am) to beat the line, especially on weekends when 9am–5pm gets packed. Come for the morning bun and country loaf, expect to stand and wait, and budget a mid-range tab for pastries and a hot pressed sandwich. It's open daily from 7:30am to 6pm except on Thanksgiving and Christmas Day, with the calmest weekend window being that first hour after opening.
 faq:
   - q: What's the best time to visit to avoid crowds?
-    a: >-
-      Go right at opening. Weekdays stay fairly steady all day, but on weekends
-      the calmest window is 7:30am–9am — after 9am it gets busy and stays that
-      way until around 5pm.
+    a: Go right at opening. Weekdays stay fairly steady all day, but on weekends the calmest window is 7:30am–9am — after 9am it gets busy and stays that way until around 5pm.
   - q: How do I get to Tartine Bakery without a car?
-    a: >-
-      The closest transit is 16th Street Mission BART (Red, Green, Orange,
-      Yellow lines), about a 10-minute walk. The 22 and 33 Muni bus lines also
-      stop nearby.
+    a: The closest transit is 16th Street Mission BART, about a 10-minute walk. The 22 and 33 Muni bus lines also stop nearby.
   - q: What should I order?
-    a: >-
-      The morning bun (a sugar-and-orange-glazed pastry) and the country loaf
-      are the signature items; for lunch, try one of the hot pressed sandwiches
-      made on that same bread.
+    a: The morning bun (a sugar-and-orange-glazed pastry) and the country loaf are the signature items; for lunch, try one of the hot pressed sandwiches made on that same bread.
   - q: How much should I expect to spend?
-    a: >-
-      It's mid-range for a bakery — a pastry, sandwich, and coffee will run you
-      more than a quick coffee shop stop, but it's not a sit-down restaurant
-      price tag.
-  - q: 'Is there seating, and should I plan to stay?'
-    a: >-
-      There are a handful of tables, but they fill quickly, especially on
-      weekends. Most visitors grab their order to go and eat nearby, such as at
-      Dolores Park a few minutes' walk away.
+    a: It's mid-range for a bakery — a pastry, sandwich, and coffee will run you more than a quick coffee shop stop, but it's not a sit-down restaurant price tag.
+  - q: Is there seating, and should I plan to stay?
+    a: There are a handful of tables, but they fill quickly, especially on weekends. Most visitors grab their order to go and eat nearby, such as at Dolores Park a few minutes' walk away.
 aiGenerated: true
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 ## Why Tartine still pulls a line
 
@@ -96,7 +81,7 @@ This isn't a quiet corner café anymore. With a rating that's held steady at 4.5
 
 ## Getting there
 
-Tartine sits at 600 Guerrero St, on the corner of 18th Street, right in the heart of the Mission. The closest BART stop is 16th Street Mission (on the Red, Green, Orange, and Yellow lines), about a 10-minute walk east through a stretch of Valencia Street lined with record shops, plant stores, and other cafés. If you're coming by Muni, the 22 Fillmore and 33 Ashbury/18th St buses both stop within a block or two.
+Tartine sits at 600 Guerrero St, on the corner of 18th Street, right in the heart of the Mission. The closest BART stop is 16th Street Mission, about a 10-minute walk northeast through a stretch of Valencia Street lined with record shops, plant stores, and other cafés. If you're coming by Muni, the 22 Fillmore and 33 Ashbury/18th St buses both stop within a block or two.
 
 Parking in the Mission is tight and largely metered, so most visitors either walk from Valencia or hop off public transit. Dolores Park is a five-minute stroll away, which makes this a natural pastry-then-picnic combination on a clear afternoon.
 

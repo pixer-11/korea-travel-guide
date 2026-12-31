@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: paris-jardin-du-luxembourg
-srcHash: '65e1094c5d13'
+srcHash: '8921522b0cce'
 title: 'Jardin du Luxembourg: guía de viaje de París (4,7★)'
 description: 'El Jardín de Luxemburgo se encuentra en el distrito 6 de París, entre Saint-Germain-des-Prés y el Barrio Latino, y abre a diario entre las 7:30 y las 8:15, según la época del año. 4,7★ (131.025 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Jardín de Luxemburgo se encuentra en el distrito 6 de París, entre Saint-Germain-des-Prés y el Barrio Latino, y abre a diario entre las 7:30 y las 8:15, según la época del año. En diciembre cierra a las 16:30 y en la segunda quincena de junio puede permanecer abierto hasta las 21:30. Es uno de los jardines más visitados de la ciudad, así que conviene ir a primera hora de la mañana si se quiere disfrutar a solas de los caminos de grava y del estanque octogonal. Para un simple paseo basta con una hora; para reservar una silla verde y quedarse un buen rato, mejor calcular medio día.
@@ -42,7 +42,7 @@ Unas pistas de tenis, un teatro de marionetas (el Théâtre du Luxembourg) y un 
 
 ## Cómo hacerse con una silla
 
-El sello distintivo del parque son sus sillas metálicas verdes, repartidas sin orden fijo y libres de anclaje, que cualquiera puede arrastrar hasta el punto de sol o sombra que prefiera. Tanto los parisinos como los turistas lo consideran una de las pocas actividades verdaderamente espontáneas que ofrece este lugar.
+El sello distintivo del parque son sus sillas metálicas verdes, repartidas sin orden fijo y libres de anclaje, que cualquiera puede arrastrar al sol o a la sombra, siempre que no las meta en el césped. Tanto los parisinos como los turistas lo consideran una de las pocas actividades verdaderamente espontáneas que ofrece este lugar.
 
 - Para la vista clásica, acerque una silla al borde del Grand Bassin.
 - Si el día es caluroso, coloque una bajo los castaños, cerca de las pistas de tenis.
@@ -56,6 +56,6 @@ Si se llega a la hora de apertura o poco después, se comparten los caminos casi
 
 ## Comer y descansar sin salir del jardín
 
-No hace falta salir para comer algo. Varios quioscos dentro de las verjas venden café, crepes y sándwiches, y hay auténticas terrazas de café cerca de las pistas de tenis y junto a la entrada principal del Boulevard Saint-Michel. Está permitido, y es habitual en los días cálidos, hacer picnic sobre el césped abierto (no sobre el ornamental, acordonado y señalizado), así que una baguette con queso comprada en alguna tienda de la Rue de Vaugirard funciona tan bien como una crepe de quiosco.
+No hace falta salir para comer algo. Varios quioscos dentro de las verjas venden café, crepes y sándwiches, y hay auténticas terrazas de café cerca de las pistas de tenis y junto a la entrada principal del Boulevard Saint-Michel. Las normas del jardín prohíben caminar, sentarse o hacer picnic en el césped, aunque una o varias de las tres praderas del Observatoire pueden estar abiertas, según indiquen los carteles situados en sus extremos. Si trae una baguette con queso de alguna tienda de la Rue de Vaugirard, una silla fuera del césped es el lugar seguro para comérsela.
 
-Los aseos están señalizados y bien mantenidos cerca de las entradas principales; suelen tener un pequeño coste, así que conviene llevar alguna moneda a mano.
+Hay aseos públicos gratuitos en pequeños chalés dentro del jardín.

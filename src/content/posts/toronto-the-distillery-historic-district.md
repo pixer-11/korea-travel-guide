@@ -20,26 +20,18 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Panorama_from_a_stroll_through_the_historic_Distillery_District,_2016_07_23_(7).JPG_-_panoramio.jpg"
 place:
-  id: "ChIJZ0jwFfA2K4gRqTyv02J5Io4"
-  name: "The Distillery Historic District"
-  address: "55 Mill St, Toronto, ON M5A 3C4, Canada"
+  id: ChIJZ0jwFfA2K4gRqTyv02J5Io4
+  name: The Distillery Historic District
+  address: 55 Mill St, Toronto, ON M5A 3C4, Canada
   rating: 4.6
   userRatingsTotal: 26898
-  googleMapsUrl: "https://maps.google.com/?cid=10241881967959162025&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=10241881967959162025&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 43.6502455
   lng: -79.3591331
-  phone: "+1 416-364-1177"
-  openingHours:
-    - "Monday: 10:00 AM – 8:00 PM"
-    - "Tuesday: 10:00 AM – 8:00 PM"
-    - "Wednesday: 10:00 AM – 8:00 PM"
-    - "Thursday: 10:00 AM – 9:00 PM"
-    - "Friday: 10:00 AM – 9:00 PM"
-    - "Saturday: 10:00 AM – 9:00 PM"
-    - "Sunday: 11:00 AM – 8:00 PM"
+  phone: +1 416-364-1177
   busyness:
-    updated: 2026-10-22
+    updated: 2026-10-22T00:00:00.000Z
     weekdayQuiet:
       - 10
       - 20
@@ -55,7 +47,16 @@ place:
       - 18
       - 19
       - 20
-    venueId: "ven_346f49354a3230767954715267344b32416646776a305a4a496843"
+    venueId: ven_346f49354a3230767954715267344b32416646776a305a4a496843
+  openingHours:
+    - 'Monday: 10:00 AM – 9:00 PM'
+    - 'Tuesday: 10:00 AM – 9:00 PM'
+    - 'Wednesday: 10:00 AM – 9:00 PM'
+    - 'Thursday: 10:00 AM – 9:00 PM'
+    - 'Friday: 10:00 AM – 10:00 PM'
+    - 'Saturday: 10:00 AM – 10:00 PM'
+    - 'Sunday: 11:00 AM – 9:00 PM'
+  hoursSource: https://www.thedistillerydistrict.com/
 tags:
   - "toronto"
   - "Distillery Historic District"
@@ -73,7 +74,7 @@ faq:
     a: St. Lawrence Market is about 15 minutes' walk west. Corktown Common park and the Canary District are just to the east.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Brick, iron and whisky ghosts
@@ -106,7 +107,7 @@ After your visit, Corktown Common and the newer Canary District are a short walk
 
 ## Beating the weekend crush
 
-This is one of Toronto's most-visited sights, so timing makes the biggest difference. Shops open at 10am Monday to Saturday and at 11am on Sunday. They close at 8pm Monday to Wednesday and on Sunday, and at 9pm Thursday to Saturday. These times can shift, especially in winter-market season.
+This is one of Toronto's most-visited sights, so timing makes the biggest difference. The district opens at 10am Monday to Saturday and at 11am on Sunday. It closes at 9pm from Sunday to Thursday and at 10pm on Friday and Saturday, and it's open every day except Christmas Day. Single shops can keep shorter hours, and times can shift in winter-market season.
 
 - **Weekdays:** it's quietest from 10am to 11am. On Thursday and Friday the 8pm–9pm hour is also calm, which suits dinner and an after-dark walk under the lights.
 - **Saturday:** come at the 10am opening. The lanes stay packed from 1pm to 9pm, which is exactly when most visitors arrive.

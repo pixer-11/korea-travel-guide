@@ -77,17 +77,17 @@ faq:
   - q: How long does it take to walk through?
     a: Each tube is a little over 400 metres long, so it takes about 10 minutes each way. Allow around an hour if you want to look at the tiles and enjoy the skyline view from Steinwerder.
   - q: Is it open at night?
-    a: It's open day and night, every day except New Year's Eve, when it closes from 9pm to 4am. Renovation work sometimes closes one tube or a lift, so check before a late visit.
+    a: It's open day and night, every day except New Year's Eve, when it closes from 9pm to 4am. The big freight lifts keep shorter hours, and outside them you use the stairs or the glass passenger lifts.
   - q: What else can I combine it with?
     a: A HADAG harbour ferry from the Landungsbrücken piers makes a good loop with the tunnel. St. Michaelis, the Rickmer Rickmers museum ship and the Elbphilharmonie are all within walking distance on the north bank.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Down Through the Copper Dome
 
-You enter through a squat stone building on the waterfront at St. Pauli-Landungsbrücken. A green copper dome sits on top. Inside, a big lift cage takes you down roughly 24 metres below the riverbed, or you can take the stairs that spiral around the shaft.
+You enter through a squat stone building on the waterfront at St. Pauli-Landungsbrücken. A green copper dome sits on top. Inside, a big lift cage takes you down roughly 24 metres below ground, or you can take the stairs that spiral around the shaft.
 
 At the bottom, two tiled tubes run side by side under the Elbe. Each is a little over 400 metres long. The walls are glazed white tiles, the lighting is steady and even, and voices echo along the curve of the ceiling.
 
@@ -100,9 +100,9 @@ Most people walk straight through, and in doing so they miss the details. Slow d
 - **The ceramic reliefs** set into the tiles: fish, crabs, mussels and other harbour creatures, plus a few odd extras such as a rat and an old boot.
 - **The lift cages**, built to carry horse carts and later cars down to the tubes.
 - **The waterline sense of it.** Ships pass overhead while you walk, which is a strange thing to think about halfway along.
-- **The Steinwerder entrance hall**, a smaller twin of the north-side building, with its own shaft and stairs.
+- **The Steinwerder entrance hall**, a brick building the same size as the north-side one, flat-roofed since wartime damage, with its own shaft and stairs.
 
-A long renovation has been going on for years, so expect one tube to be closed at times and fenced work areas in the halls.
+The long renovation of the two tubes is finished. While the freight lifts are running, the east tube takes cyclists and pedestrians, and the west tube is for pedestrians only.
 
 ## The View From Steinwerder
 
@@ -128,7 +128,7 @@ A tip for the way back: don't walk the same route twice. The HADAG harbour ferri
 
 ## Getting There and What's Nearby
 
-The north entrance stands beside the Landungsbrücken pier halls. Landungsbrücken station is right across the road. It's served by U-Bahn line U3 and S-Bahn lines S1 and S3, and the platforms overlook the harbour.
+The north entrance stands beside the Landungsbrücken pier halls. Landungsbrücken station is right across the road. It's served by U-Bahn line U3 and S-Bahn lines S1 and S3, and the U-Bahn platforms overlook the harbour.
 
 Plenty sits within walking distance on the north side:
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: auckland-sky-tower
-srcHash: '611483f4565f'
+srcHash: '4e65bb298c24'
 title: 'Sky Tower: guía de viaje de Auckland (4.6★)'
 description: 'En Victoria Street West, en pleno centro de Auckland, se alza la Sky Tower: una aguja de 328 metros con miradores de suelo acristalado, un restaurante giratorio y, a 192 metros, el SkyWalk y el SkyJump. Con 4.6★ (22,203 reseñas), aquí encontrará qué dicen los visitantes, el horario y consejos prácticos.'
 quickAnswer: 'En Victoria Street West, en pleno centro de Auckland, se alza la Sky Tower: una aguja de 328 metros con miradores de suelo acristalado, un restaurante giratorio y, a 192 metros, el SkyWalk y el SkyJump. Abre a las 9:30am y cierra entre las 8pm y las 9:30pm, según la temporada y el día de la semana. Conviene comprar las entradas por internet, elegir un día despejado y reservar entre 1–2 horas solo para los miradores.'
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el horario de la Sky Tower?
     a: Abre todos los días a las 9:30am. En diciembre y enero cierra a las 9:30pm. De abril a septiembre cierra a las 8pm de lunes a jueves y a las 8:30pm de viernes a domingo. El resto de los meses cierra a las 8pm de lunes a jueves y a las 9:30pm de viernes a domingo. El último acceso es 45 minutos antes del cierre.
   - q: ¿Cuánto tiempo conviene dedicar a la Sky Tower?
-    a: Calcule entre 1–2 horas para el mirador principal, a 186 metros, y el Sky Deck, a 220 metros. El SkyWalk añade algo más de una hora, y el SkyJump, preparación incluida, alrededor de una hora.
+    a: Calcule entre 1–2 horas para el mirador principal, a 186 metros, y el Sky Deck, a 220 metros. Añada unos 90 minutos para el SkyWalk o 45 minutos para el SkyJump, preparación incluida. El horario de las actividades termina a las 16:00.
   - q: ¿Cuál es el mejor momento para subir?
     a: Lo ideal es un día despejado y con las nubes altas, ya que las nubes bajas pueden ocultar la vista por completo. En invierno, subir a última hora de la tarde permite ver en una sola visita la luz del día, la puesta de sol y las luces de la ciudad.
   - q: ¿Hay que reservar con antelación el SkyWalk, el SkyJump o el restaurante Orbit?
@@ -20,7 +20,7 @@ faq:
 
 ## Una aguja sobre la ciudad del puerto
 
-Auckland es una ciudad de edificios bajos, de modo que la torre destaca sin esfuerzo. Su fuste de hormigón y la cápsula que lo corona, a 328 metros de altura en la punta, se divisan desde casi cualquier rincón del istmo. Inaugurada en 1997, sigue siendo la estructura exenta más alta del hemisferio sur. Los vecinos la usan como brújula: mientras se vea la torre, se sabe hacia dónde queda el centro.
+Auckland es una ciudad de edificios bajos, de modo que la torre destaca sin esfuerzo. Su fuste de hormigón y la cápsula que lo corona, a 328 metros de altura en la punta, se divisan desde casi cualquier rincón del istmo. Inaugurada en 1997, fue la estructura exenta más alta del hemisferio sur hasta 2022, cuando la Autograph Tower de Yakarta la superó. Los vecinos la usan como brújula: mientras se vea la torre, se sabe hacia dónde queda el centro.
 
 Se levanta en la esquina de Victoria Street West con Federal Street y forma parte del complejo SkyCity, que reúne además el casino, varios hoteles y una hilera de restaurantes. La entrada se encuentra a pie de calle, en un vestíbulo de planta baja. Desde allí, un ascensor sube por el interior del fuste en bastante menos de un minuto; un panel de cristal en su suelo deja ver cómo el hueco se aleja bajo sus pies.
 
@@ -39,9 +39,9 @@ Más arriba, a 220 metros, se encuentra el Sky Deck, el nivel más alto abierto 
 
 ## La cornisa a 192 metros
 
-De esta parte es de la que todo el mundo habla al volver. Justo por encima del mirador principal hay un nivel desde el que parten dos actividades de aventura, que se reservan aparte de la entrada general.
+De esta parte es de la que todo el mundo habla al volver. Justo por encima del mirador principal hay un nivel del que parten el SkyWalk y el SkyJump, y una tercera actividad, el SkyRide, lo eleva por el exterior de la torre y lo deja caer. Todas se reservan aparte de la entrada general. Las actividades solo funcionan de 9:30 a 16:00, con la última sesión 30 minutos antes del cierre, y para registrarse necesita un documento de identidad válido con fotografía.
 
-En el **SkyWalk** se camina por una cornisa que rodea el exterior de la cápsula. Mide alrededor de 1,2 metros de ancho y carece de barandilla. Los participantes llevan un arnés de cuerpo entero sujeto a un cable superior, mientras un guía los anima a inclinarse sobre la ciudad. Contando la preparación del equipo, la experiencia dura algo más de una hora.
+En el **SkyWalk** se camina por una cornisa que rodea el exterior de la cápsula. Mide alrededor de 1,2 metros de ancho y carece de barandilla. Los participantes llevan un arnés de cuerpo entero sujeto a un cable superior, mientras un guía los anima a inclinarse sobre la ciudad. Calcule unos 90 minutos, incluida la preparación del equipo.
 
 El **SkyJump** parece un salto de puenting, pero es un salto base guiado por cables: se desciende 192 metros sujeto a un cable, a velocidades de hasta unos 85 kilómetros por hora. Unos cables guía impiden el balanceo. El aterrizaje se hace sobre una diana situada en la base, junto a la calle, donde los acompañantes pueden ver la llegada.
 

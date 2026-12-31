@@ -55,7 +55,7 @@ faq:
   - q: When is the quietest time to visit the Alte Pinakothek?
     a: Weekends are busy for the whole day, from 10am to 6pm, so avoid Saturdays and Sundays if you can. Go on a weekday instead. Tuesday and Wednesday evenings are the best bet because the museum stays open until 8pm, after most groups have left.
   - q: Is the Alte Pinakothek open on Mondays?
-    a: It's usually closed on Mondays, but opens from 10am to 6pm on Easter Monday and Whit Monday. It opens 10am to 8pm on Tuesdays and Wednesdays and 10am to 6pm from Thursday to Sunday.
+    a: It's usually closed on Mondays, but opens from 10am to 6pm on Easter Monday and Whit Monday. It opens 10am to 8pm on Tuesdays and Wednesdays and 10am to 6pm from Thursday to Sunday. It's closed on Shrove Tuesday, 1 May, 1 November and 24, 25 and 31 December.
   - q: How do I get to the Alte Pinakothek?
     a: Tram 27 stops at Pinakotheken, right outside. You can also take the U2 to Theresienstraße, or the U2 or U8 to Königsplatz, and walk about ten minutes. Bus 100 also stops nearby.
   - q: How long should I spend there?
@@ -64,7 +64,7 @@ faq:
     a: The Pinakothek der Moderne and Museum Brandhorst are both a few minutes' walk away in the Kunstareal. Königsplatz and the Glyptothek are a short walk south.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 ---
 
 ## A long brick palace built for paintings

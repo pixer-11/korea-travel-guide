@@ -69,7 +69,7 @@ The current ball, the Constellation Ball, is a sphere 12.5 feet across. Its surf
 
 The tradition goes back to New Year's Eve 1907, when the first ball, made of iron and wood, came down the pole. That came three years after The New York Times began celebrating New Year on the square. The drop was paused in 1942 and 1943 because of wartime dimouts. Crowds still gathered for a minute of silence and chimes from a sound truck.
 
-Since 2009 the ball has stayed at the top of the tower nearly all year. It glows over the square every night, not just one.
+Since 2009 the ball has stayed at the top of the tower nearly all year. It glows over the square on most nights of the year, not just one.
 
 ## The ball drop and confetti shower
 

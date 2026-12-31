@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: san-francisco-ferry-building
-srcHash: 'eac5feb50ab6'
+srcHash: '36a60257104a'
 title: 'Ferry Building: guía de viaje de San Francisco (4.6★)'
 description: 'El Ferry Building, en el paseo marítimo del Embarcadero de San Francisco, es una antigua terminal de transporte de 1898 restaurada que hoy alberga puestos de productos frescos, quesos y comida preparada, abierta de 6 a 22 h. 4.6★ (38,854 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Ferry Building, en el paseo marítimo del Embarcadero de San Francisco, es una antigua terminal de transporte de 1898 restaurada que hoy alberga puestos de productos frescos, quesos y comida preparada, abierta de 6 a 22 h. Es un lugar muy popular, así que conviene visitarlo temprano, antes de las 9 h, para evitar la aglomeración del fin de semana, que se extiende de 9 a 19 h. Los martes, jueves y sábados, además, se instala el mercado de agricultores en la plaza exterior.
@@ -22,7 +22,7 @@ faq:
 
 El interior del Ferry Building, con forma de nave, se extiende a lo largo de dos campos de fútbol americano y recibe luz de un tragaluz abovedado situado sobre el corredor central. El edificio sobrevivió a los terremotos de 1906 y 1989, y llegó a atender a 50,000 viajeros diarios antes de que se inaugurara el puente de la Bahía (Bay Bridge) en 1936.
 
-Una restauración realizada en 2003 eliminó una conversión de oficinas de mediados de siglo y dejó a la vista las armaduras de acero y el tragaluz originales. La torre del reloj, de 75 metros de altura y orientada hacia Market Street, se inspiró en la Giralda de Sevilla.
+Una restauración realizada en 2003 eliminó una conversión de oficinas de mediados de siglo y dejó a la vista las armaduras de acero y el tragaluz originales. De la torre del reloj, de 75 metros de altura y orientada hacia Market Street, suele decirse que se inspiró en la Giralda de Sevilla, aunque no parece haber pruebas de que esta fuera el modelo.
 
 ## Qué se puede encontrar dentro
 

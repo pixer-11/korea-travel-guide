@@ -60,14 +60,14 @@ faq:
   - q: When is the quietest time to visit?
     a: 7am–8am, on both weekdays and weekends. Weekends are usually busy from 10am until the garden closes at dusk.
   - q: How long should I spend there?
-    a: About an hour for the walk down from the cable car to the rose garden. Give it two hours or more to include the Begonia House and the native bush tracks.
+    a: About an hour for the walk down from the cable car to the rose garden. Give it two hours or more to include the native bush tracks.
   - q: When is the best season to visit?
     a: Spring (September–October) for tulips and bulbs, and late spring into summer for the Lady Norwood Rose Garden. The native bush is green all year round.
   - q: What's nearby?
     a: Space Place at Carter Observatory and the Kelburn lookout are at the top of the garden. Bolton Street Cemetery, Thorndon and Parliament are below it, all within walking distance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 
 ## Starting from the cable car
@@ -81,7 +81,7 @@ The garden takes up a steep 61-acre slope. Paths drop through it to the main ent
 The garden was planted in 1868, and the older trees show it. Native bush and tall conifers fill the gullies, and formal beds sit on the flatter ground lower down. Most people come for these:
 
 - **Lady Norwood Rose Garden**: geometric beds laid out in a wheel near the lower end, at their best from late spring through summer.
-- **Begonia House**: the tropical greenhouse next to the rose garden. It's warm and humid inside, a good place to get out of the Wellington wind.
+- **Begonia House**: the tropical greenhouse next to the rose garden. Its flower displays and foyer were closed for renovation at the start of 2027, while the Picnic Café stayed open.
 - **Native bush tracks**: shaded paths under the canopy, where you'll hear tūī more often than you'll see them.
 - **Seasonal beds**: tulips and spring bulbs in September and October, followed by summer bedding.
 - **Duck pond and stream**: a flat, open stretch that children head straight for.
@@ -92,7 +92,7 @@ You need about an hour to walk from the cable car down to the rose garden. Allow
 
 The garden draws very large numbers, so when you go matters more than where you walk. It's calmest from 7am to 8am every day. At that hour you'll mostly meet joggers and dog walkers, and the rose beds are empty. Weekends are usually busy from 10am on, so if Saturday is your only day, go early.
 
-The grounds are open from dawn to dusk all year. The Begonia House and any café keep shorter hours of their own, so check those on the Wellington Gardens website before you plan around them.
+The grounds are open from dawn to dusk all year. The Picnic Café opens 8:30am–4pm every day except Christmas Day. Check the Wellington Gardens website to see whether the Begonia House has reopened.
 
 Some practical points:
 

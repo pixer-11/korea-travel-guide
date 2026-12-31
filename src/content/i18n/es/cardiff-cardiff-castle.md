@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: cardiff-cardiff-castle
-srcHash: '960beade9498'
+srcHash: '2059881e3ede'
 title: 'Castillo de Cardiff (Cardiff Castle): guía de viaje (4.6★)'
 description: El Castillo de Cardiff se alza en Castle Street, en pleno centro de Cardiff, a pocos minutos a pie de las estaciones de Cardiff Central y Queen Street. Con una valoración de 4.6★ (23,100 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos.
-quickAnswer: El Castillo de Cardiff (Cardiff Castle) se encuentra en Castle Street, en el centro de la ciudad, a poca distancia a pie tanto de la estación de Cardiff Central como de la de Queen Street. En un mismo recinto reúne murallas romanas, una torre del homenaje normanda y los suntuosos interiores neogóticos victorianos de William Burges. De marzo a octubre cierra a las 6 de la tarde y de noviembre a febrero, a las 5 de la tarde. Los momentos más tranquilos son de 10 a 11 de la mañana entre semana y de 9 a 10 de la mañana los fines de semana, antes de que empiece a llegar el gentío a las 11 de la mañana del sábado y el domingo.
+quickAnswer: El Castillo de Cardiff (Cardiff Castle) se encuentra en Castle Street, en el centro de la ciudad, a poca distancia a pie tanto de la estación de Cardiff Central como de la de Queen Street. En un mismo recinto reúne murallas romanas, una torre del homenaje normanda y los suntuosos interiores neogóticos victorianos de William Burges. De marzo a octubre cierra a las 6 de la tarde y de noviembre a febrero, a las 5 de la tarde. Permanece cerrado por obras del 4 al 10 de enero de 2027. Los momentos más tranquilos son de 10 a 11 de la mañana entre semana y de 9 a 10 de la mañana los fines de semana, antes de que empiece a llegar el gentío a las 11 de la mañana del sábado y el domingo.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Castillo de Cardiff?
     a: Entre semana, la franja más tranquila es de 10 a 11 de la mañana, justo después de la apertura. Los fines de semana, es de 9 a 10 de la mañana. Procure no llegar el sábado o el domingo entre las 11 de la mañana y las 5 de la tarde, que es cuando hay más afluencia.
   - q: ¿Cuál es el horario del Castillo de Cardiff?
-    a: Entre semana abre a las 10 de la mañana y los fines de semana, a las 9 de la mañana. De marzo a octubre cierra a las 6 de la tarde y la última entrada es a las 5 de la tarde. De noviembre a febrero cierra a las 5 de la tarde y la última entrada es a las 4 de la tarde. El castillo permanece cerrado el 1 de enero, el 25 de diciembre y el 26 de diciembre. Antes de ir, consulte en la web oficial si hay cambios por algún evento.
+    a: Entre semana abre a las 10 de la mañana y los fines de semana, a las 9 de la mañana. De marzo a octubre cierra a las 6 de la tarde y la última entrada es a las 5 de la tarde. De noviembre a febrero cierra a las 5 de la tarde y la última entrada es a las 4 de la tarde. El castillo permanece cerrado el 1 de enero, el 25 de diciembre y el 26 de diciembre, y por obras del 4 al 10 de enero de 2027. Antes de ir, consulte en la web oficial si hay cambios por algún evento.
   - q: ¿Cómo se llega al Castillo de Cardiff desde la estación de tren?
     a: El castillo está en Castle Street, CF10 3RB. Desde Cardiff Central, basta con subir hacia el norte por St Mary Street durante unos diez o quince minutos. La estación de Queen Street se encuentra a una distancia similar a pie, hacia el este.
   - q: ¿Cuánto tiempo conviene dedicar al Castillo de Cardiff?

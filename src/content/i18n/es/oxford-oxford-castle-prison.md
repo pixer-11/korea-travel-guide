@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: oxford-oxford-castle-prison
-srcHash: '2871882a1451'
+srcHash: 'f6853b3b6362'
 title: 'Prisión del Castillo de Oxford (Oxford Castle Prison): guía de viaje (4.4★)'
 description: 'En pleno centro de Oxford, sobre New Road y a unos 10 minutos a pie de la estación de tren, se encuentra la Prisión del Castillo de Oxford. La visita se hace con guías disfrazados que recorren la torre sajona, la cripta de 900 años y el antiguo pabellón penitenciario. 4.4★ (7,660 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En pleno centro de Oxford, sobre New Road y a unos 10 minutos a pie de la estación de tren, se encuentra la Prisión del Castillo de Oxford. Solo se visita con guías disfrazados, que acompañan al grupo por la torre sajona, la cripta de 900 años y el antiguo pabellón penitenciario. Abre de 10am–5:30pm, aunque el horario varía a lo largo del año, de modo que conviene consultar la web oficial y reservar con antelación. Si además piensa subir al montículo del castillo, calcule unas dos horas.
+quickAnswer: En pleno centro de Oxford, sobre New Road y a unos 10 minutos a pie de la estación de tren, se encuentra la Prisión del Castillo de Oxford. Solo se visita con guías disfrazados, que acompañan al grupo por la torre sajona, la cripta de 900 años y el antiguo pabellón penitenciario. A principios de 2027 la torre estaba cerrada por mantenimiento. El recinto abre de 10am–5:30pm, aunque el horario varía a lo largo del año, de modo que conviene consultar la web oficial y reservar con antelación. Si además piensa subir al montículo del castillo, calcule unas dos horas.
 faq:
   - q: ¿Cómo se llega a la Prisión del Castillo de Oxford desde la estación de tren?
     a: Desde la estación de tren de Oxford, camine hacia el este por Park End Street hasta New Road. Son unos 10 minutos por terreno llano. La estación de autobuses de Gloucester Green está más o menos a la misma distancia.
@@ -28,7 +28,7 @@ Con el tiempo, el castillo se convirtió en cárcel y siguió albergando recluso
 
 El interior no puede recorrerse por libre, ya que solo se accede con visita guiada. Los guías encarnan a personajes del pasado del castillo y, sin salirse en ningún momento del papel, narran las historias en primera persona. El recorrido incluye:
 
-- **La torre de San Jorge:** por una escalera estrecha y empinada se sube hasta la azotea, desde donde se contemplan las agujas de Oxford.
+- **La torre de San Jorge:** por una escalera estrecha y empinada se sube hasta la azotea, desde donde se contemplan las agujas de Oxford. A principios de 2027 la torre estaba cerrada por mantenimiento, mientras que el resto de la visita se hacía con normalidad; si le interesa subir, consulte antes la web oficial.
 - **La cripta:** la cámara abovedada de la capilla de San Jorge del castillo tiene 900 años; es baja y fresca, y la iluminación es tenue.
 - **El pabellón penitenciario:** las celdas, la Torre de los Deudores (Debtors' Tower) y el relato de cómo castigaba Oxford a sus delincuentes.
 - **La emperatriz Matilde:** la historia de su fuga en 1142, cuando, vestida de blanco para confundirse con la nieve, logró escabullirse en pleno asedio invernal.

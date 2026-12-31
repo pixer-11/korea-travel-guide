@@ -62,7 +62,7 @@ faq:
     a: The park opens daily at 6:30am and closes at 8:30pm from 15 October to 14 April and at 10:30pm from 15 April to 14 October. Last admission is at 8:15pm in winter and 10:15pm in summer.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
@@ -82,7 +82,7 @@ Start at the lake, the park's centrepiece, where you can rent a rowboat in the w
 
 The botanical garden, one of the largest in France, has greenhouses worth ducking into for orchids and tropical plants regardless of season. From 15 October to 14 April the garden closes at 5pm and the greenhouses at 4:30pm. From 15 April to 14 October the garden closes at 6pm and the greenhouses at 5:30pm, or 5pm on Sundays and public holidays. The park's free zoo has giraffes and a large aviary, and it's a genuine draw for families rather than an afterthought bolted onto the greenery.
 
-There's a mini-golf course in the grounds too, and the main entrance has a monumental wrought-iron gate, the Porte des Enfants du Rhône, completed in 1902.
+There's a mini-golf course in the grounds too, and the main entrance has a monumental wrought-iron gate, the Porte des Enfants du Rhône, installed in 1901.
 
 ## When to go
 

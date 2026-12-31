@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-york-times-square-ball
-srcHash: '17cf5b850bc8'
+srcHash: 'b2f9b0d2be07'
 title: 'La bola de Times Square: guía de viaje de Nueva York'
 description: En lo alto de One Times Square, en el 1475 de Broadway, en pleno Midtown Manhattan (Nueva York), se encuentra la bola de Times Square, que desciende a medianoche cada Nochevieja.
 quickAnswer: En lo alto de One Times Square, en el 1475 de Broadway, en pleno Midtown Manhattan (Nueva York), se encuentra la bola de Times Square, que desciende a medianoche cada Nochevieja. Durante el resto del año permanece en lo alto de la torre, donde puede contemplarse desde la calle sin necesidad de entrada, aunque a veces se baja para los visitantes de pago de la terraza. La estación de metro más próxima es Times Sq–42 St.
@@ -30,7 +30,7 @@ La bola actual, la Constellation Ball, es una esfera de 12,5 pies (unos 3,8 metr
 
 La tradición se remonta a la Nochevieja de 1907, cuando la primera bola, de hierro y madera, descendió por el mástil. Para entonces, The New York Times llevaba ya tres años celebrando el Año Nuevo en la plaza. En 1942 y 1943 el descenso se suspendió debido a los apagones parciales impuestos por la guerra. Aun así, la multitud acudió para guardar un minuto de silencio y escuchar las campanadas que emitía un camión de sonido.
 
-Desde 2009, la bola permanece casi todo el año en lo alto de la torre. Ya no ilumina la plaza una sola noche, sino todas.
+Desde 2009, la bola permanece casi todo el año en lo alto de la torre. Ya no ilumina la plaza una sola noche, sino casi todas las del año.
 
 ## El descenso de la bola y la lluvia de confeti
 

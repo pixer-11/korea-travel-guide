@@ -66,7 +66,7 @@ faq:
     a: The Nag Hammadi codices, the al-Mudil Psalter, the carved stone from the Bawit and Saqqara monasteries, and the woven Coptic textiles.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 
 ## Through the gate on Mari Gerges
@@ -104,6 +104,6 @@ The rest of the compound is within a few minutes' walk:
 
 Take Metro Line 1 to Mar Girgis station. The fortress towers stand right beside the platform exit, and the museum entrance is a short walk along Mari Gerges Street. Taxis and ride-hail cars drop off on the same road.
 
-Expect airport-style bag screening at the entrance to the compound, and again at the museum door. Carry your passport. The current ticket price is posted at the ticket window and on the ministry's official site.
+Expect airport-style bag screening at the entrance to the compound, and again at the museum door. Bags and parcels larger than 40 x 40 cm have to stay in the cloakroom. Carry your passport. The current ticket price is posted at the ticket window and on the ministry's official site.
 
 Photography rules can differ between galleries and change over time, so ask at the desk before you take your camera out. The churches nearby are working places of worship. Cover your shoulders and knees, and speak quietly if a service is on. Guides wait around the gate. If you hire one, agree on what they will cover before you start.

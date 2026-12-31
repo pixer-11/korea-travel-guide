@@ -75,7 +75,7 @@ faq:
     a: Yes. In traditional Bavarian beer gardens such as those at the Chinese Tower and on the lake, you can bring a picnic to the bare self-service tables. Tables with cloths or table service are for buying from the house, and drinks are bought at the counter.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 
 ## Meadows Where Soldiers Once Drilled
@@ -102,13 +102,13 @@ The meadows here are also where Munich sunbathes, and naked sunbathing has long 
 
 Keep going to the Chinesischer Turm, a five-storey wooden pagoda. It stands over one of Munich's largest beer gardens, thousands of seats under chestnut trees. A brass band often plays from the tower's balconies on busy days.
 
-Nearby, off the southern stretch, is the Japanese Teahouse. Munich built it on a little island for the 1972 Olympics.
+Back at the southern end, behind the Haus der Kunst, is the Japanese Teahouse. It stands on a little island and was a gift to Bavaria from the head of a Kyoto tea school, marking the 1972 Olympics.
 
 ## Seehaus and the Lake
 
 North of the Chinese Tower, the Kleinhesseloher See opens up. It has three small islands and rowing boats out on the water. This is the lakeside beer garden in the park's description: the Seehaus, with tables right down at the water's edge. It feels smaller and calmer than the Chinese Tower, and many people come here for its views of the lake.
 
-North of the lake, the Isarring motorway cuts the park in two. Cross it and the land gets wilder, with fewer people and longer meadows, and sheep grazing at times. Cyclists ride on to the Hirschau and Aumeister beer gardens. This half of the park is where the 78km of trails pays off.
+North of the lake, the busy Isarring, part of Munich's central ring road, cuts the park in two. Cross it and the land gets wilder, with fewer people and longer meadows, and sheep grazing at times. Cyclists ride on to the Hirschau and Aumeister beer gardens. This half of the park is where the 78km of trails pays off.
 
 ## The Seven O'Clock Weekend Window
 

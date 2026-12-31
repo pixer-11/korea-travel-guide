@@ -68,7 +68,7 @@ faq:
     a: Booking a timed slot online is strongly advised, especially on weekends. Current prices and slots are on the official Roman Baths website.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Steam over green water
@@ -101,6 +101,7 @@ Two hours covers the route at a steady pace with the audio guide. Budget more if
 
 - **Book a timed ticket online.** Entry is by time slot, and walk-up slots on busy days can sell out. Prices are listed on the official Roman Baths website.
 - **Don't touch the Great Bath water.** It is untreated and unsafe to drink or bathe in. The tasting fountain at the end is the only water meant for visitors.
+- **Travel light.** Luggage isn't allowed on site, and that includes large rucksacks and pull-along cases. The baths can't store it, so use one of the luggage stores in the city.
 - **Want to actually swim?** Head to Thermae Bath Spa, a few minutes' walk away on Hot Bath Street, which draws on the same thermal source.
 - **Pair it with the neighbours.** Bath Abbey faces the entrance across Abbey Churchyard, and Pulteney Bridge is under ten minutes' walk north-east.
 - **Getting there:** Bath Spa railway station is roughly a ten-minute walk south along Manvers Street and Stall Street. The city centre is compact, and driving in is slow, so park-and-ride or the train makes more sense.

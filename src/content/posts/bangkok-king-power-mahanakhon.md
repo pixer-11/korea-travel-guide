@@ -72,7 +72,7 @@ faq:
     a: Yes, sunset is the most popular window because you see the city shift from daylight haze to a lit-up night skyline, but it's also when it's most crowded, especially on weekends, so book ahead and expect company at the rail.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
@@ -88,7 +88,7 @@ If you're coming from Sathorn or the riverside hotels, it's a short taxi or a pl
 
 ## What to see and do
 
-The main event is Mahanakhon SkyWalk, spread across the top floors. It's open daily from 10am to midnight, with last admission at 11pm. You ride a fast elevator up to the indoor observation floor first, where floor-to-ceiling windows frame the Chao Phraya River snaking through the city and, on a clear day, the sprawl reaching toward Chatuchak and beyond. From there, stairs lead to the open-air rooftop deck near the very top, no glass between you and the wind here, just railings and, underfoot in one section, a reinforced glass floor that lets you look straight down 310 meters to the traffic crawling below. The Peak viewpoint is 314 meters above ground.
+The main event is Mahanakhon SkyWalk, spread across the top floors. It's open daily from 10am to midnight, with last admission at 11pm. You ride a fast elevator up to the indoor observation floor first, where floor-to-ceiling windows frame the Chao Phraya River snaking through the city and, on a clear day, the sprawl reaching toward Chatuchak and beyond. From the 75th floor, a glass elevator takes you up to the open-air rooftop deck near the very top, no glass between you and the wind here, just railings and, underfoot in one section, a reinforced glass floor that lets you look straight down 310 meters to the traffic crawling below. The Peak viewpoint is 314 meters above ground.
 
 It's a genuine test of nerve, and some people refuse to step on it at all. You must wear disposable shoe covers and leave phones, cameras and other loose items off the glass. Take photos from outside the glass tray. There's also a rooftop bar up here for those who want to linger over a drink as the light changes, and the indoor floor has a small retail and photo area if you want a printed souvenir of the view.
 

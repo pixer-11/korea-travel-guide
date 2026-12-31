@@ -75,7 +75,7 @@ faq:
 aiGenerated: true
 draft: false
 photoless: true
-updatedDate: '2026-12-20'
+updatedDate: '2027-01-01'
 ---
 
 Ba Bar Green doesn't look like a destination restaurant from the sidewalk. It occupies a ground-floor corner spot in one of South Lake Union's glassy mid-rise buildings, the kind of block filled with biotech offices and Amazon satellite teams, and the sign is easy to miss if you're not looking for it.
@@ -94,7 +94,7 @@ Ba Bar Green has outdoor seating that the restaurant treats as seasonal, opening
 
 ## Getting there and when to go
 
-South Lake Union sits between downtown Seattle and Capitol Hill, easily reached by the South Lake Union Streetcar or a short walk from the Westlake light rail station. Parking in the area is mostly paid street parking or nearby garages tied to the office buildings, so budget a few extra minutes to find a spot.
+South Lake Union sits between downtown Seattle and Capitol Hill, easily reached by the South Lake Union Streetcar or a short walk from the Westlake light rail station. Ba Bar, at the same address, has free parking in the underground garage behind the restaurant, off Republican; bring your ticket for validation.
 
 - Open Monday through Saturday, 11am to 8:30pm
 - Closed all day Sunday, which catches some visitors off guard

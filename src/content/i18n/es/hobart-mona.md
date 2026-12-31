@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hobart-mona
-srcHash: '4432d40c25fb'
+srcHash: '1c82159611d8'
 title: 'MONA: guía de viaje de Hobart (4.3★)'
 description: El MONA se encuentra en 655 Main Rd, en Berriedale, un barrio del norte de Hobart situado en la península de la bodega Moorilla. Tiene una valoración de 4.3★ (13,835 reseñas). Aquí encontrará lo que opinan los visitantes, además de horarios y consejos.
 quickAnswer: El MONA se encuentra en 655 Main Rd, en Berriedale, un barrio del norte de Hobart situado en la península de la bodega Moorilla. Casi todo el museo está excavado bajo tierra, en la arenisca. Abre de 10am a 5pm los lunes y de jueves a domingo, y cierra martes y miércoles. Los fines de semana hay mucha gente durante todo el horario de apertura, de 10am a 5pm, así que la visita más tranquila es la de un lunes, un jueves o un viernes.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el MONA?
     a: Los fines de semana hay mucha gente durante todo el horario de apertura, de 10am a 5pm. Para evitar las aglomeraciones, lo mejor es ir un lunes, un jueves o un viernes. Si no hay más remedio que ir en fin de semana, tome el primer ferri del día.
   - q: ¿Cómo se llega al MONA desde Hobart?
-    a: Lo más cómodo es el ferri. Los barcos del propio MONA zarpan de Brooke Street Pier, en el paseo marítimo, y tardan unos 25 minutos en remontar el Derwent. También puede ir en coche unos 12km hacia el norte hasta 655 Main Rd, en Berriedale, donde hay aparcamiento, o tomar un autobús de Metro por Main Road.
+    a: Lo más cómodo es el ferri. Los barcos del propio MONA zarpan de Brooke Street Pier, en el paseo marítimo, y tardan unos 30 minutos en remontar el Derwent. También puede ir en coche unos 12km hacia el norte hasta 655 Main Rd, en Berriedale, donde hay aparcamiento, o tomar un autobús de Metro por Main Road.
   - q: ¿Cuánto tiempo hay que dedicar al MONA?
     a: Calcule entre tres y cuatro horas para las salas subterráneas. Si suma el ferri de ida y vuelta y el paseo por la finca de Moorilla, la visita ocupa buena parte del día. Tenga en cuenta que el museo cierra a las 5pm.
   - q: ¿Qué conviene llevar al MONA?
@@ -30,7 +30,7 @@ Se trata de una de las atracciones más visitadas de Tasmania y de uno de los mu
 
 ## Remontando el Derwent
 
-La forma clásica de llegar es en ferri. Los barcos del propio MONA zarpan del muelle de Brooke Street Pier, en el paseo marítimo de Hobart, y tardan unos 25 minutos en remontar el río. Por el camino se pasa bajo el puente de Tasman, junto a los muelles y frente a las colinas de la orilla oriental.
+La forma clásica de llegar es en ferri. Los barcos del propio MONA zarpan del muelle de Brooke Street Pier, en el paseo marítimo de Hobart, y tardan unos 30 minutos en remontar el río. Por el camino se pasa bajo el puente de Tasman, junto a los muelles y frente a las colinas de la orilla oriental.
 
 Conviene reservar a la vez la plaza en el ferri y la entrada al museo en la web oficial del MONA, donde también se publican las tarifas y los horarios de los barcos. Los fines de semana y durante los festivales las salidas se llenan.
 
@@ -72,7 +72,7 @@ Entre semana solo abre tres días: lunes, jueves y viernes. Martes y miércoles 
 
 Algunas costumbres que ayudan:
 
-- **Reserve con antelación** tanto la entrada como el ferri, y lleve la reserva en el móvil.
+- **Reserve con antelación** tanto la entrada como el ferri, y lleve la reserva en el móvil. Lleve también una tarjeta, porque el museo no acepta efectivo.
 - **Tome el primer ferri** del día si no le queda más remedio que ir en fin de semana. Así bajará la escalera de caracol antes de que se llenen las salas.
 - **Empiece por abajo y sin prisas.** La mayoría se dirige directamente a las obras más famosas, así que aproveche para ver primero las salas secundarias mientras las principales están abarrotadas.
 - **Reserve la última hora para los jardines.** Como el museo cierra a las 5pm, si empieza a media mañana el tiempo puede quedarse corto en cuanto sume la comida y el ferri de vuelta.

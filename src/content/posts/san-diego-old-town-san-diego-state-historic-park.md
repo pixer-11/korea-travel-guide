@@ -86,7 +86,7 @@ faq:
       Town, offering views over the district and San Diego River valley.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-14'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -116,7 +116,7 @@ Most of the park's museum buildings are free to enter. Interpretive performances
 
 ## When to go
 
-The park is open daily, 10am to 5pm, every day of the week. Crowds build fast after lunch on weekends, with the busiest stretch running 12pm to 5pm.
+The visitor center and museums open daily, 10am to 5pm, except on Thanksgiving and Christmas Day. Crowds build fast after lunch on weekends, with the busiest stretch running 12pm to 5pm.
 
 Weekdays between 10am and noon are the calmest window. Plan your visit right at opening if you want the plaza and stables to yourself. Mornings also mean softer light for photos and cooler temperatures, useful since there's little shade in the open plaza.
 

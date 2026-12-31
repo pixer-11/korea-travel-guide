@@ -33,12 +33,12 @@ place:
 tags:
   - "konya"
   - "old quarter"
-quickAnswer: Karatay Madrasa is a 13th-century Seljuk college in Konya's Ferhuniye quarter, at the foot of Alaeddin Hill, and today it is a museum of historic ceramics. It opens at 9am (10am on Mondays) and closes at 4:40pm from October to March and at 6:40pm from April to September. 45 minutes to an hour is enough. Pair it with the Alaeddin Mosque across the road and the İnce Minareli Madrasa on the far side of the hill.
+quickAnswer: Karatay Madrasa is a 13th-century Seljuk college in Konya's Ferhuniye quarter, at the foot of Alaeddin Hill, and today it is a museum of historic ceramics. It opens at 9am every day. In winter it closes at 5:30pm, with last entry at 5pm, and in summer it stays open later. 45 minutes to an hour is enough. Pair it with the Alaeddin Mosque across the road and the İnce Minareli Madrasa on the far side of the hill.
 faq:
   - q: Where is Karatay Madrasa and how do I get there?
     a: It is in the Ferhuniye quarter of Selçuklu, Konya, on the north side of Alaeddin Hill and facing the Alaeddin Mosque. Konya's tram stops at Alaaddin, a short walk away, and the Mevlana Museum is about 20 minutes' walk east along Mevlana Caddesi.
   - q: What are the opening hours?
-    a: It opens at 9am from Tuesday to Sunday and at 10am on Monday. It closes at 4:40pm from October to March and at 6:40pm from April to September. Religious holidays can change that, so check the official museum site if your visit falls on one.
+    a: It opens at 9am every day. In winter it closes at 5:30pm, with last entry at 5pm, and in summer it stays open later. Religious holidays can change that, so check the official museum site if your visit falls on one.
   - q: How long should I spend inside?
     a: Allow 45 minutes to an hour. That gives you time under the tiled dome and around the cases of Kubadabad Palace tiles. Add a couple of hours if you're combining it with the Alaeddin Mosque and the İnce Minareli Madrasa on the same hill.
   - q: What is Karatay Madrasa famous for?
@@ -48,7 +48,7 @@ faq:
 aiGenerated: true
 draft: false
 galleryAddedOn: '2026-11-08'
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 
 ## A dome made of night sky
@@ -100,7 +100,7 @@ Konya's tram runs around the hill, with a stop at Alaaddin a short walk from the
 
 This is a well-known stop, and tour groups doing the Seljuk circuit often take it in alongside the Mevlana Museum. The main hall is a single room, so a group of thirty fills it quickly. Arriving right at opening usually puts you ahead of buses that start their day at Mevlana.
 
-It opens at 9am from Tuesday to Sunday and at 10am on Mondays. It closes at 4:40pm from October to March and at 6:40pm from April to September. State museums in Turkey also change their hours on some religious holidays.
+It opens at 9am every day. In winter it closes at 5:30pm, with last entry at 5pm, and in summer it stays open later. State museums in Turkey also change their hours on some religious holidays.
 
 A few things that make the visit smoother:
 

@@ -48,10 +48,10 @@ place:
 tags:
   - fremantle
   - local market
-quickAnswer: Fremantle Markets sits on the corner of South Terrace and Henderson Street in Fremantle, a 10-minute walk from Fremantle Station, inside a market hall that has stood since 1897. It trades Friday to Sunday, 9am–6pm, and stays shut Monday to Thursday. Plan on one to two hours, and pair it with Fremantle Prison or the South Terrace cafés.
+quickAnswer: Fremantle Markets sits on the corner of South Terrace and Henderson Street in Fremantle, a 10-minute walk from Fremantle Station, inside a market hall that has stood since 1897. It trades Friday to Sunday and on public holiday Mondays, 9am–6pm, and stays shut the rest of the week. Plan on one to two hours, and pair it with Fremantle Prison or the South Terrace cafés.
 faq:
   - q: What days is Fremantle Markets open?
-    a: It opens Friday, Saturday and Sunday, 9am–6pm, and is closed Monday to Thursday. Public holidays can change the hours, so check the official site before you go.
+    a: It opens Friday, Saturday, Sunday and public holiday Mondays, 9am–6pm, and is closed the rest of the week. Public holidays can change the hours, so check the official site before you go.
   - q: How do I get to Fremantle Markets from Perth?
     a: Take the Transperth Fremantle line to the end at Fremantle Station, then walk about 10 minutes down Market Street to the corner of South Terrace and Henderson Street. The free Fremantle CAT bus also runs nearby.
   - q: How long should I spend at Fremantle Markets?
@@ -62,7 +62,7 @@ faq:
     a: The South Terrace café strip starts at the door. Fremantle Prison is a short walk uphill. The Fishing Boat Harbour, Esplanade Park and the Round House are all within about 10–15 minutes on foot.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## A Victorian hall that still trades

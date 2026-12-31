@@ -61,7 +61,7 @@ faq:
     a: Walk the Jinjuseong fortress walls along the Namgang River and visit Chokseongnu Pavilion right next to the museum; if you're there in early October, the Jinju Namgang Lantern Festival lights up the riverbank at night.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 
 ## Why Jinju National Museum matters
@@ -78,7 +78,7 @@ The museum sits at 626-35 Namgang-ro, inside Jinjuseong Fortress on the north ba
 
 The core exhibit is the Imjin War gallery, and it's worth slowing down here rather than skimming. Look for the diorama and models reconstructing the 1592 and 1593 sieges of Jinjuseong, the first a stunning Korean victory against overwhelming numbers, the second a catastrophic fall in which most of the city's defenders and civilians died. Cases hold matchlock rifles, swords, and armor recovered from the period, alongside painted battle screens that render the smoke and chaos of the siege in flat, vivid color.
 
-A separate wing steps back further in time, tracing Gyeongsangnam-do's Gaya-era and prehistoric artifacts, pottery, tomb goods, and bronze pieces that ground the region's history long before the 16th-century wars. The building itself, designed by architect Kim Swoo-geun, is worth noticing too: its dark, fortress-like concrete form and internal courtyards deliberately echo the stone walls surrounding it, so the architecture never feels at odds with the setting.
+A separate wing steps back further in time, tracing Gyeongsangnam-do's Gaya-era and prehistoric artifacts, pottery, tomb goods, and bronze pieces that ground the region's history long before the 16th-century wars. The building itself, designed by architect Kim Swoo-geun, is worth noticing too: it is a stone interpretation of a traditional Korean wooden pagoda.
 
 Budget roughly 90 minutes for a normal pace, or a full two hours if you read the English-language panels closely and linger in the special exhibition hall, which rotates temporary shows on regional history and art.
 

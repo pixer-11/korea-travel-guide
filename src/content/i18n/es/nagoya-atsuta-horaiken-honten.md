@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: nagoya-atsuta-horaiken-honten
-srcHash: 'f36e9f1a1d46'
+srcHash: 'a27fff28edeb'
 title: 'Atsuta Hōraiken Honten: dónde comer en Nagoya'
 description: Junto al santuario Atsuta Jingu, en Nagoya, el Atsuta Hōraiken Honten es la cuna del hitsumabushi. El plato consiste en anguila asada y glaseada con soja, servida sobre arroz, que se come de tres maneras distintas.
 quickAnswer: Junto al santuario Atsuta Jingu, en Nagoya, el Atsuta Hōraiken Honten es la cuna del hitsumabushi. El plato consiste en anguila asada y glaseada con soja, servida sobre arroz, que se come de tres maneras distintas. Cuente con hacer cola, porque el local principal no admite reservas de solo mesa ni para el almuerzo ni para la cena. La cuenta será algo elevada para lo habitual en la ciudad, y la comida completa dura entre 45 y 60 minutos. Lo ideal es llegar con apetito y temprano, y completar la visita con un paseo por el Atsuta Jingu.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-A Hōraiken se le atribuye la invención del hitsumabushi, el plato de anguila más emblemático de Nagoya. El honten (local principal) de Atsuta es el establecimiento original. Funciona desde finales del siglo XIX en un edificio tradicional de madera muy cerca del Atsuta Jingu. El hitsumabushi no es un simple unagi-don. La anguila asada y el arroz llegan en un cuenco de madera lacada (ohachi) y se dividen en cuatro porciones, cada una de las cuales se come de una forma distinta.
+A Hōraiken se le atribuye la invención del hitsumabushi, el plato de anguila más emblemático de Nagoya. El honten (local principal) de Atsuta está muy cerca del Atsuta Jingu. El negocio abrió en 1873, y el anterior edificio del local principal ardió en la guerra, en 1945. El hitsumabushi no es un simple unagi-don. La anguila asada y el arroz llegan en un cuenco de madera lacada (ohachi) y se dividen en cuatro porciones, cada una de las cuales se come de una forma distinta.
 
 La primera se toma sola. La segunda se acompaña de condimentos como cebolleta, wasabi y nori. A la tercera se le vierte dashi por encima, como si fuera un caldo. La última se toma como más le haya gustado.
 
@@ -52,4 +52,4 @@ En Japón, la anguila se asocia tradicionalmente al verano, en especial al día 
 
 Aproveche la comida para visitar el Atsuta Jingu, prácticamente pegado al restaurante. Merece al menos una hora por su camino de acceso arbolado, su sala del tesoro y sus santuarios secundarios. Es una de las visitas con más encanto de la zona de Nagoya. El honten es un restaurante tradicional con servicio en mesa, y en parte del edificio se come sentado sobre tatami. Por eso se presta más a un almuerzo sin prisas que a un bocado rápido entre tren y tren.
 
-En los restaurantes consolidados de esta categoría se suele aceptar tanto efectivo como los principales medios de pago. Aun así, conviene llevar algo de dinero en metálico por si falla el sistema. Si la cola le desanima, Hōraiken tiene otros dos restaurantes en Nagoya con el mismo hitsumabushi: uno junto al santuario Atsuta Jingu y otro en los grandes almacenes Matsuzakaya, en Sakae. Aun así, el honten sigue siendo el local con más historia.
+En los restaurantes consolidados de esta categoría se suele aceptar tanto efectivo como los principales medios de pago. Aun así, conviene llevar algo de dinero en metálico por si falla el sistema. Si la cola le desanima, Hōraiken tiene otros dos restaurantes en Nagoya con el mismo hitsumabushi: uno junto al santuario Atsuta Jingu y otro en los grandes almacenes Matsuzakaya, en Sakae. Aun así, el honten sigue siendo el local principal.

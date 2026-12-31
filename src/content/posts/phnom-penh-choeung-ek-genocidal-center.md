@@ -91,7 +91,7 @@ faq:
       children.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-30'
+updatedDate: '2027-01-01'
 ---
 Choeung Ek sits about 15km southwest of central Phnom Penh, past rice paddies and roadside noodle stalls that feel worlds away from what happened here. This was one of more than 300 killing fields across Cambodia, used by the Khmer Rouge between 1975 and 1979. Today it's a memorial, not a museum in the traditional sense, and the quiet is the point.
 
@@ -111,7 +111,7 @@ At the center of the grounds stands the Buddhist memorial stupa, its glass walls
 
 Nearby, a small museum building traces the rise of the Khmer Rouge and the mechanics of what happened at Choeung Ek specifically. A documentary film plays on a loop inside, useful if you want context before or after walking the grounds.
 
-Look for the "killing tree," where loudspeakers once played music to muffle sound. It's marked simply, without embellishment, the plainness of the signage throughout the site is deliberate and, somehow, more affecting than dramatization would be.
+Loudspeakers hung from trees once played Khmer Rouge revolutionary music to cover the screams. Look for the "killing tree," against which infants and young children were killed. It's marked simply, without embellishment, the plainness of the signage throughout the site is deliberate and, somehow, more affecting than dramatization would be.
 
 ## When to go
 

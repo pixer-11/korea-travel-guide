@@ -61,12 +61,12 @@ faq:
   - q: When is the best time to visit to avoid crowds?
     a: Early morning before 9am is quietest, especially outside peak summer months. Midday in July and August is the busiest stretch, so aim for early morning or after sunset if you want more open space.
   - q: How do I get to Paseo de La Concha from the city center?
-    a: It's roughly a 5-10 minute walk from the Old Town via Alderdi Eder gardens, or about 20 minutes on foot from the main bus and train stations; taxis and local buses also stop nearby.
+    a: It's roughly a 5-10 minute walk from the Old Town via Alderdi Eder gardens, or about 20 minutes on foot from the main bus and train stations; taxis and local buses also stop nearby, and Euskotren's Kontxa-Zentroa station has an exit at La Concha.
   - q: What else is nearby worth combining with the walk?
     a: Monte Urgull and its castle at the eastern end, Isla de Santa Clara just offshore, Ondarreta beach and the Peine del Viento sculptures at the western end, and the funicular up Monte Igueldo beyond that.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Why this promenade matters
@@ -85,7 +85,7 @@ Along the whole route, benches, a dedicated cycling and skating lane, and low wa
 
 ## Getting there
 
-The promenade runs along the city's edge, so there's no single entrance. You join it wherever suits your route. From the Old Town or Boulevard, it's a 5-10 minute walk down toward Alderdi Eder and the town hall gardens. From the bus station or Renfe/Amara train station, it's roughly a 20-minute walk or a short taxi ride. If you're staying near Ondarreta or Antiguo, you'll likely start from the western end near the funicular up Monte Igueldo instead. There's no admission and no gate. It's a public seafront path open 24 hours.
+The promenade runs along the city's edge, so there's no single entrance. You join it wherever suits your route. From the Old Town or Boulevard, it's a 5-10 minute walk down toward Alderdi Eder and the town hall gardens. From the bus station or Renfe train station, it's roughly a 20-minute walk or a short taxi ride. Euskotren trains stop underground at Kontxa-Zentroa station, which has an exit at La Concha. If you're staying near Ondarreta or Antiguo, you'll likely start from the western end near the funicular up Monte Igueldo instead. There's no admission and no gate. It's a public seafront path open 24 hours.
 
 ## Best time to walk it
 

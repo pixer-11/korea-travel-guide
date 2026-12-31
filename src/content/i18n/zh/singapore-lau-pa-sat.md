@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: singapore-lau-pa-sat
-srcHash: '21edd0269ab4'
+srcHash: '16a2e32089e2'
 title: 老巴刹：新加坡美食指南
 description: 老巴刹（Lau Pa Sat）是位于中央商务区18 Raffles Quay的八角形铸铁维多利亚市场，从Raffles Place地铁站（G或H出口）或Downtown地铁站（A出口）步行约五分钟即可抵达。
 quickAnswer: 老巴刹（Lau Pa Sat）是位于中央商务区18 Raffles Quay的八角形铸铁维多利亚市场，从Raffles Place地铁站（G或H出口）或Downtown地铁站（A出口）步行约五分钟即可抵达。建议工作日中午前去吃午餐，避开上班族人潮；如果想逛Boon Tat Street上的沙爹街（Satay Street），工作日晚上7点起、周末下午3点起就可以来。大多数摊位接受现金或PayNow/手机扫码支付，好好吃一顿建议预留45到75分钟。
@@ -32,7 +32,7 @@ faq:
 
 ## 如何前往
 
-老巴刹地址为18 Raffles Quay，夹在Robinson Road与Raffles Place金融区之间。最便捷的方式是乘坐Raffles Place地铁站（南北线与东西线）——从G或H出口出站，沿Cross Street或Church Street步行约五分钟，路程平坦。Downtown地铁站（滨海市区线）A出口同样距离很近。如果你是从滨海湾金沙（Marina Bay Sands）或滨水区过来，沿着河边一路向北穿过中央商务区高楼群，步行约15分钟，也是一段惬意的路程。
+老巴刹地址为18 Raffles Quay，夹在Robinson Road与Raffles Place金融区之间。最便捷的方式是乘坐Raffles Place地铁站（南北线与东西线）——从G或H出口出站，沿Cross Street或Church Street步行约五分钟，路程平坦。Downtown地铁站（滨海市区线）A出口同样距离很近。如果你是从滨海湾金沙（Marina Bay Sands）或滨水区过来，穿过中央商务区高楼群，步行约15分钟，也是一段惬意的路程。
 
 ## 什么时候去
 

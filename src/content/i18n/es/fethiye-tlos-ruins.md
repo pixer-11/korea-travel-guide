@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: fethiye-tlos-ruins
-srcHash: '7b2925c95269'
+srcHash: '3c916d354b02'
 title: 'Ruinas de Tlos: Guía de Viaje de Fethiye (4,6★)'
 description: 'Tlos es una extensa ciudad licia asentada en una colina, a unos 45 minutos tierra adentro desde Fethiye y cerca del cañón de Saklıkent, abierta todos los días a partir de las 8:30. 4,6★ (5.026 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: Tlos es una extensa ciudad licia asentada en una colina, a unos 45 minutos tierra adentro desde Fethiye y cerca del cañón de Saklıkent. Abre todos los días a las 8:30 y cierra a las 19:30 en verano y a las 17:30 en invierno. Calcule entre 1,5 y 2 horas para ver las tumbas talladas en la roca, el teatro romano y la acrópolis, con vistas al valle de Xanthos. En verano, vaya temprano por la mañana o después de las 17:00 para evitar el calor y los autobuses turísticos.
+quickAnswer: Tlos es una extensa ciudad licia asentada en una colina, a unos 45 minutos tierra adentro desde Fethiye y cerca del cañón de Saklıkent. Abre todos los días a las 8:30 y cierra a las 19:30 en verano y a las 18:00 en invierno. Calcule entre 1,5 y 2 horas para ver las tumbas talladas en la roca, el teatro romano y la acrópolis, con vistas al valle de Xanthos. En verano, vaya temprano por la mañana o después de las 17:00 para evitar el calor y los autobuses turísticos.
 faq:
   - q: ¿Cuánto tiempo debería dedicar a las Ruinas de Tlos?
     a: Calcule entre 1,5 y 2 horas para caminar desde la entrada hasta la acrópolis y volver a bajar, más tiempo si se detiene en el teatro o hace fotos en las tumbas rupestres.
   - q: ¿Cuál es el horario de apertura?
-    a: Tlos abre todos los días a las 8:30. En verano cierra a las 19:30 y en invierno a las 17:30. Llegar en las primeras horas tras la apertura o en las dos últimas antes del cierre permite evitar tanto el calor como las multitudes.
+    a: Tlos abre todos los días a las 8:30. En verano cierra a las 19:30 y en invierno a las 18:00, con última entrada a las 17:30. Llegar en las primeras horas tras la apertura o en las dos últimas antes del cierre permite evitar tanto el calor como las multitudes.
   - q: ¿Cómo se llega a Tlos desde Fethiye sin coche?
     a: Un dolmuş (minibús local) en dirección a Kınık o Seydikemer acerca bastante, aunque las conexiones son poco frecuentes. Un coche de alquiler, un taxi o un tour organizado que combine Tlos con el cañón de Saklıkent resultan opciones más fiables.
   - q: ¿Se pueden visitar Tlos y el cañón de Saklıkent en un mismo día?

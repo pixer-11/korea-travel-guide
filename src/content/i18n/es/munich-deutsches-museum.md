@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: munich-deutsches-museum
-srcHash: 'f57754e12f00'
+srcHash: '087c6f8fbd47'
 title: 'Deutsches Museum: guía de viaje de Múnich (4.5★)'
 description: En pleno centro de Múnich, el Deutsches Museum ocupa la Museumsinsel, una isla del río Isar de orillas de grava situada a unos diez minutos a pie de la estación de S-Bahn de Isartor. Con 4.5★ y 44,070 reseñas, aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: En pleno centro de Múnich, el Deutsches Museum ocupa la Museumsinsel, una isla del río Isar de orillas de grava situada a unos diez minutos a pie de la estación de S-Bahn de Isartor. Abre todos los días de 9am a 5pm. Entre semana conviene llegar de 9am a 11am, y los fines de semana, de 9am a 10am. Evite los sábados y domingos de 11am a 5pm y reserve como mínimo media jornada para la visita.
@@ -9,13 +9,13 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Deutsches Museum?
     a: Entre semana, la franja más tranquila va de 9am a 11am. Los fines de semana, en cambio, la calma solo dura de 9am a 10am. Procure no acudir en sábado o domingo entre las 11am y las 5pm, que es cuando hay más afluencia.
   - q: ¿Cuál es el horario de apertura?
-    a: El museo abre de lunes a domingo, de 9am a 5pm.
+    a: El museo abre de lunes a domingo, de 9am a 5pm. Cierra el 1 de enero, el Martes de Carnaval (9 de febrero en 2027), el Viernes Santo (26 de marzo en 2027), el 1 de mayo, el 1 de noviembre y los días 24, 25 y 31 de diciembre.
   - q: ¿Cómo se llega al Deutsches Museum?
     a: La entrada de visitantes está junto al puente Corneliusbrücke, en el extremo sur de la isla. La estación de Fraunhoferstraße (U1/U2) queda a unos diez minutos a pie y el autobús 132 para en Corneliusbrücke. También puede tomar el S-Bahn hasta Isartor o el tranvía 17 hasta Deutsches Museum y caminar hacia el sur junto al río unos diez minutos.
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: Para recorrer con calma dos o tres temas bastan de tres a cuatro horas. Si le gusta leer con detenimiento lo que se expone, es preferible dedicarle el día entero. Como cierra a las 5pm, lo mejor es empezar por la mañana.
   - q: ¿Están abiertas todas las exposiciones?
-    a: No. El museo se encuentra en plena renovación, un proceso de largo recorrido, y algunas salas permanecen cerradas. Antes de ir, consulte en la web oficial qué exposiciones pueden visitarse en este momento.
+    a: No. El museo se encuentra en plena renovación, un proceso de largo recorrido, y algunas salas permanecen cerradas. Antes de ir, consulte en la web oficial qué exposiciones pueden visitarse en este momento. Desde principios de 2027, además, cada exposición cierra por turnos de dos a cuatro días por mantenimiento.
 ---
 
 ## Una isla consagrada a las máquinas

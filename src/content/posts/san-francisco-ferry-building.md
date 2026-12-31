@@ -87,12 +87,12 @@ faq:
     a: A quick walk through takes about 20 minutes; most visitors spend closer to an hour browsing and eating.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Inside the 1898 hall
 
-The Ferry Building's nave-like interior runs the length of two football fields, lit by a barrel-vaulted skylight over the central corridor. It survived the 1906 and 1989 earthquakes and served up to 50,000 commuters a day before the Bay Bridge opened in 1936. A 2003 restoration stripped out a mid-century office conversion and exposed the original steel trusses and skylight. The 245-foot clock tower facing Market Street was modeled on Seville's Giralda bell tower.
+The Ferry Building's nave-like interior runs the length of two football fields, lit by a barrel-vaulted skylight over the central corridor. It survived the 1906 and 1989 earthquakes and served up to 50,000 commuters a day before the Bay Bridge opened in 1936. A 2003 restoration stripped out a mid-century office conversion and exposed the original steel trusses and skylight. The 245-foot clock tower facing Market Street is often said to be modeled on Seville's Giralda bell tower, though there appears to be no evidence that it was the model.
 
 ## What's actually inside
 

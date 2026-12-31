@@ -83,7 +83,7 @@ faq:
     a: It opens at 7am every day and stays open into the evening. The temple, where you buy the ticket, closes at 9pm and lets its last visitors in at 8pm.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 ---
 
 ## Sobek's Own Collection
@@ -127,6 +127,7 @@ The museum has a few habits of its own, and knowing them saves time.
 - **Order:** see the temple first. Sobek's reliefs and the Nilometer make the mummies far more interesting afterwards.
 - **Pace:** when a group arrives, step to the side cases and wait. Groups move through in a few minutes.
 - **Photos:** rules can change, so check the sign at the entrance or ask the guard before you raise your camera.
+- **Bags:** anything larger than 40 x 40 cm isn't allowed in, but the cloakroom will store it.
 - **Guides:** temple guides often keep their commentary for outside. If you want the crocodile story, ask them before you go in.
 
 After the museum, walk down to the river terrace below the temple. It looks over the stretch of Nile where these animals once lived.

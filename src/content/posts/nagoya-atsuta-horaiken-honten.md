@@ -67,11 +67,11 @@ faq:
   - q: What's the best time of year to visit?
     a: Spring and autumn tend to have shorter waits; midsummer, especially around the day of the ox in late July, is the traditional eel-eating season and the busiest, priciest time to go.
 aiGenerated: true
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
-Hōraiken is credited with inventing hitsumabushi, Nagoya's signature eel dish, and the Atsuta honten (main shop) is the original location, operating in a traditional wooden building near Atsuta Jingu since the late 19th century. Unlike a standard unagi-don, hitsumabushi divides grilled eel and rice into four portions in a lacquered wooden tub (ohachi), so you eat it a different way each time, first plain, then with condiments like scallion, wasabi and nori, then with dashi poured over as a broth, and finally however you liked it best.
+Hōraiken is credited with inventing hitsumabushi, Nagoya's signature eel dish, and the Atsuta honten (main shop) stands near Atsuta Jingu. The business opened in 1873, and the earlier main shop building burned in the war in 1945. Unlike a standard unagi-don, hitsumabushi divides grilled eel and rice into four portions in a lacquered wooden tub (ohachi), so you eat it a different way each time, first plain, then with condiments like scallion, wasabi and nori, then with dashi poured over as a broth, and finally however you liked it best.
 
 With a 4.5 rating across roughly 7,650 reviews, it's one of the most consistently praised restaurants in the city, and it draws both locals marking special occasions and travelers making a specific pilgrimage for the dish.
 
@@ -95,4 +95,4 @@ The honten closes on Wednesdays and the second and fourth Thursdays of each mont
 
 Combine the meal with Atsuta Jingu, which merits an hour or more for its forested approach, treasure hall, and side shrines. It's one of the most atmospheric shrine visits in the Nagoya area and sits essentially next door. Because the honten is a sit-down, traditional-style restaurant with tatami seating in parts of the building, it's better suited to a leisurely lunch than a quick bite between trains.
 
-Cash and major payment methods are generally accepted at established restaurants of this caliber, but carrying some cash is still a sensible backup in case of system outages. If the wait looks discouraging, Hōraiken has two other restaurants in Nagoya that serve the same hitsumabushi, one beside Atsuta Jingu and one in the Matsuzakaya department store in Sakae. The honten remains the most historic setting.
+Cash and major payment methods are generally accepted at established restaurants of this caliber, but carrying some cash is still a sensible backup in case of system outages. If the wait looks discouraging, Hōraiken has two other restaurants in Nagoya that serve the same hitsumabushi, one beside Atsuta Jingu and one in the Matsuzakaya department store in Sakae. The honten is still the main shop.

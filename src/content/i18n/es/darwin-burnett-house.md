@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: darwin-burnett-house
-srcHash: '61e5400571c8'
+srcHash: '8ea1efaa955a'
 title: 'Burnett House: guía de viaje de Darwin (4.5★)'
 description: 'En lo alto de Myilly Point, sobre Mindil Beach, en el barrio de Larrakeyah (Darwin), se alza Burnett House: una vivienda de 1938 ya restaurada y la única casa de dos plantas del arquitecto Beni Burnett que sigue en pie. Tiene 4.5★ (100 reseñas). Aquí encontrará las opiniones de los visitantes, el horario y algunos consejos.'
 quickAnswer: Burnett House es una vivienda de 1938 ya restaurada que se encuentra en Larrakeyah (Darwin), en lo alto de Myilly Point y sobre Mindil Beach. Es además la única casa de dos plantas del arquitecto Beni Burnett que se conserva. Las visitas se hacen de lunes a sábado, de 10am a 1pm, y los domingos permanece cerrada. Lo ideal es llegar a media mañana y dedicarle aproximadamente una hora. Después puede bajar a pie hasta Mindil Beach.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Por qué es importante Burnett House?
     a: Se trata de una vivienda de 1938 ya restaurada y es la única casa de dos plantas del arquitecto Beni Burnett que sigue en pie. Enseña cómo se mantenían frescas las casas de Darwin antes de la guerra gracias a los suelos elevados, las celosías de lamas y los aleros profundos. Además, sobrevivió tanto a los bombardeos que sufrió la ciudad durante la guerra como al ciclón Tracy.
   - q: ¿Qué hay cerca?
-    a: Justo al pie del promontorio está Mindil Beach, donde los jueves por la tarde de la estación seca se celebra el Mindil Beach Sunset Market. También quedan cerca los jardines botánicos George Brown Darwin Botanic Gardens.
+    a: Justo al pie del promontorio está Mindil Beach, donde de finales de abril a finales de octubre se celebra, los jueves y domingos por la tarde, el Mindil Beach Sunset Market. También quedan cerca los jardines botánicos George Brown Darwin Botanic Gardens.
 ---
 
 ## Una casa pensada para vencer al calor
@@ -60,6 +60,6 @@ La estación húmeda tiene su propio encanto. Cuando el aire se vuelve denso y l
 
 ## Después de la visita: cuesta abajo
 
-Burnett House cierra a la 1pm, de modo que le queda libre el resto del día. Myilly Point está justo encima de **Mindil Beach** y basta un corto paseo para bajar hasta la arena. Los jueves por la tarde de la estación seca se celebra el **Mindil Beach Sunset Market**, que combina muy bien con una visita el jueves por la mañana.
+Burnett House cierra a la 1pm, de modo que le queda libre el resto del día. Myilly Point está justo encima de **Mindil Beach** y basta un corto paseo para bajar hasta la arena. De finales de abril a finales de octubre, el **Mindil Beach Sunset Market** se celebra los jueves y domingos por la tarde, y un jueves combina muy bien con una visita por la mañana.
 
 Muy cerca, en Gardens Road, están también los jardines botánicos **George Brown Darwin Botanic Gardens**, con senderos sombreados para las horas más calurosas de la tarde. En la dirección contraria, el centro de la ciudad y el paseo marítimo de **Bicentennial Park** quedan a pocos minutos en coche. Así resulta fácil dedicar una mañana entera a Larrakeyah y a la historia de Darwin.

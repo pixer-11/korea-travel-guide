@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: hiroshima-hiroshima-museum-of-art
-srcHash: 'afdfaa32b554'
+srcHash: 'a29e8aab4e27'
 title: 'Museo de Arte de Hiroshima: guía de viaje (4.4★)'
 description: En pleno Parque Central de Hiroshima, en Motomachi (distrito de Naka), el Museo de Arte de Hiroshima queda a pocos pasos de la parada de tranvía de Kamiyacho y a unos 10 minutos a pie del Parque Conmemorativo de la Paz. Con 4.4★ (2,956 reseñas), le contamos qué opinan los visitantes, cuáles son sus horarios y algunos consejos útiles.
-quickAnswer: 'En pleno Parque Central de Hiroshima, en Motomachi (distrito de Naka), se encuentra el Museo de Arte de Hiroshima (Hiroshima Museum of Art). Llegar es sencillo: está a pocos pasos de la parada de tranvía de Kamiyacho y a unos 10 minutos a pie del Parque Conmemorativo de la Paz. Su colección recorre el arte francés desde el Romanticismo hasta Picasso, pasando por el Impresionismo, y dedica además un espacio a la pintura japonesa moderna. Para verlo bastan entre 1 y 1,5 horas. El museo suele cerrar los lunes. Para encontrar las salas lo más tranquilas posible, acuda otro día laborable entre las 9am y las 10am o llegue a las 4pm, y evite los fines de semana de 11am a 4pm.'
+quickAnswer: 'En pleno Parque Central de Hiroshima, en Motomachi (distrito de Naka), se encuentra el Museo de Arte de Hiroshima (Hiroshima Museum of Art). Llegar es sencillo: está a pocos pasos de la parada de tranvía de Kamiyacho y a unos 10 minutos a pie del Parque Conmemorativo de la Paz. Su colección recorre el arte francés desde el Romanticismo hasta Picasso, pasando por el Impresionismo, y dedica además un espacio a la pintura japonesa moderna. Para verlo bastan entre 1 y 1,5 horas. El museo suele cerrar los lunes, y tiene previsto cerrar por obras del 1 de agosto de 2027 al 2 de noviembre de 2028. Para encontrar las salas lo más tranquilas posible, acuda otro día laborable entre las 9am y las 10am o llegue a las 4pm, y evite los fines de semana de 11am a 4pm.'
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Museo de Arte de Hiroshima?
     a: Entre semana, suele haber menos público de 9am a 10am y de 4pm a 5pm. En fin de semana, conviene evitar la franja de 11am a 4pm, que es cuando acostumbra a haber más gente.
@@ -53,7 +53,7 @@ Una advertencia: el **Museo de Arte de la Prefectura de Hiroshima (Hiroshima Pre
 
 ## Cómo planificar la visita para evitar aglomeraciones
 
-El museo abre de 9am a 5pm, con última entrada a las 4:30pm. Cierra los lunes o, si el lunes es festivo, el siguiente día laborable, aunque abre algunos lunes durante las exposiciones especiales. También cierra en torno a Año Nuevo y durante los cambios de exposición, así que consulte el calendario en la web oficial antes de salir.
+El museo abre de 9am a 5pm, con última entrada a las 4:30pm. Cierra los lunes o, si el lunes es festivo, el siguiente día laborable, aunque abre algunos lunes durante las exposiciones especiales. También cierra en torno a Año Nuevo y durante los cambios de exposición, así que consulte el calendario en la web oficial antes de salir. Durante las obras previstas del 1 de agosto de 2027 al 2 de noviembre de 2028 cierran también la tienda y la cafetería.
 
 Es preferible ir entre semana. Los momentos más tranquilos suelen ser entre las 9am y las 10am y, de nuevo, entre las 4pm y las 5pm. Procure no acudir en fin de semana entre las 11am y las 4pm, que es cuando las salas suelen estar más concurridas. Si va un día laborable, empiece por el Van Gogh y podrá contemplarlo con menos gente alrededor.
 

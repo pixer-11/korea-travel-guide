@@ -59,7 +59,7 @@ faq:
     a: Peterhouse is next door. The Polar Museum on Lensfield Road is a few minutes away. The Botanic Garden and King's College Chapel are each roughly a 10-minute walk, the garden to the south and the chapel to the north.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 ## Through the lions on Trumpington Street
 
@@ -105,6 +105,6 @@ Street parking nearby is scarce. The city's Park & Ride buses are the practical 
 Nearby, and all walkable:
 
 - **Peterhouse:** Cambridge's oldest college, next door
-- **Polar Museum** (Scott Polar Research Institute): a few minutes away on Lensfield Road
+- **Polar Museum** (Scott Polar Research Institute): a few minutes away on Lensfield Road, open Tuesday to Saturday, but closed for Christmas from 19 December 2026 until it reopens on 9 January 2027
 - **Cambridge University Botanic Garden:** roughly 10 minutes south
 - **King's College Chapel:** about 10 minutes north along King's Parade

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seville-catedral-de-sevilla
-srcHash: 'a5c88f4484f9'
+srcHash: '019229f11c55'
 title: 'Catedral de Sevilla: guía de viaje de Sevilla'
 description: La Catedral de Sevilla, construida sobre la antigua mezquita almohade, es la catedral gótica más grande del mundo y merece que le dediques un par de horas. Sube a la Giralda para contemplar los tejados y la ciudad, y luego busca la tumba de Colón, sostenida en alto por cuatro reyes de bronce.
 quickAnswer: 'La Catedral de Sevilla, construida sobre la antigua mezquita almohade, es la catedral gótica más grande del mundo y merece que le dediques un par de horas. Sube a la Giralda para contemplar los tejados y la ciudad, y luego busca la tumba de Colón, sostenida en alto por cuatro reyes de bronce. Reserva online una entrada con hora asignada con antelación: es uno de los lugares más visitados de Sevilla, así que llegar justo a la apertura o en las últimas dos horas antes del cierre marca una diferencia real.'
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitarla?
     a: El momento más tranquilo es justo a la hora de apertura, y las dos últimas horas antes del cierre también suelen ser una buena opción para evitar las aglomeraciones. El mediodía, especialmente de mayo a octubre, es el momento de mayor afluencia.
   - q: ¿Cómo llego a la catedral en transporte público?
-    a: Toma el tranvía T1 hasta Puerta de Jerez o Prado de San Sebastián, ambas a unos 5–10 minutos a pie, o camina unos 25 minutos desde la estación de tren de Santa Justa.
+    a: Toma el tranvía T1 hasta Archivo de Indias, justo al lado de la catedral, o camina unos 25 minutos desde la estación de tren de Santa Justa.
   - q: ¿Necesito reservar entradas con antelación?
     a: Se recomienda encarecidamente. Comprar online una entrada con hora asignada permite evitar la cola en taquilla, y esta es una de las atracciones más visitadas de España.
   - q: ¿Qué más hay cerca?
@@ -36,19 +36,19 @@ Calcula unos 30–45 minutos solo para la subida a la torre si te entretienes ar
 
 ## Cómo llegar
 
-La catedral se encuentra en el Casco Antiguo, justo al lado del Real Alcázar y a poca distancia a pie de la Plaza de España y el Archivo de Indias, por lo que la mayoría de los visitantes combinan los tres en un solo día en esta zona de la ciudad. No hay ninguna parada de metro justo debajo, pero Puerta de Jerez y Prado de San Sebastián son las paradas de tranvía más cercanas, en la línea T1, ambas a cinco o diez minutos a pie.
+La catedral se encuentra en el Casco Antiguo, justo al lado del Real Alcázar y a poca distancia a pie de la Plaza de España y el Archivo de Indias, por lo que la mayoría de los visitantes combinan los tres en un solo día en esta zona de la ciudad. No hay ninguna parada de metro justo debajo, pero el tranvía T1 para en Archivo de Indias, justo al lado de la catedral.
 
 Si llegas en tren regional o de alta velocidad, la estación de Santa Justa está a unos 25 minutos a pie o a un breve trayecto en taxi.
 
 ## Cuándo ir
 
-El momento más tranquilo para visitar el interior es siempre justo a la hora de apertura. La catedral abre a las 11:00 de lunes a sábado y a las 14:30 los domingos. Si las mañanas no te encajan, las últimas dos horas antes del cierre son la otra franja fiable de calma, una vez que los grupos de excursionistas de un día se han marchado.
+El momento más tranquilo para visitar el interior es siempre justo a la hora de apertura. De septiembre a junio, las visitas empiezan a las 10:45 o a las 11:00, según el mes, y terminan a las 18:00 de lunes a sábado; los domingos van de las 14:30 a las 18:00 o a las 19:00. En julio y agosto las puertas abren a las 9:30 de lunes a sábado y a las 12:30 los domingos. Si las mañanas no te encajan, las últimas dos horas antes del cierre son la otra franja fiable de calma, una vez que los grupos de excursionistas de un día se han marchado.
 
 Evita el mediodía en temporada alta (aproximadamente de mayo a octubre), cuando coinciden el calor exterior y la mayor afluencia de gente en el interior. El calor del verano sevillano es realmente intenso a primera hora de la tarde, una razón más para concentrar la visita a primera hora.
 
 ## Cómo visitarla como un local
 
-Compra tu entrada con hora asignada online con antelación en lugar de hacer cola en la taquilla: es una de las atracciones con más reseñas de España, y la fila en la ventanilla puede hacerte perder entre 30 y 45 minutos que no necesitas perder. La entrada se realiza por el Patio de los Naranjos, en el lado norte, y no por la fachada principal de la Puerta de la Asunción, que da a la plaza.
+Compra tu entrada con hora asignada online con antelación en lugar de hacer cola en la taquilla: es una de las atracciones con más reseñas de España, y la fila en la ventanilla puede hacerte perder entre 30 y 45 minutos que no necesitas perder. Con entrada online se accede por la Puerta del Lagarto, y para comprar en la taquilla se usa la Puerta del Príncipe.
 
 Viste con los hombros y las rodillas cubiertos, ya que sigue siendo una iglesia en activo, y habla en voz baja: aquí todavía se celebran misas y oraciones con regularidad, y algunas capillas cierran al turismo durante las funciones religiosas. Hoy en día el pago de las entradas se hace tanto con tarjeta como en efectivo, y no se espera propina en el interior.
 

@@ -58,23 +58,24 @@ tags:
   - "bookshop"
 quickAnswer: "Lost City Books is a multi-level used and out-of-print bookshop at 2467 18th St NW in Adams Morgan, Washington DC, open daily from 10am (to 9pm, or 8pm on Sundays). Weekdays stay quiet for the whole of opening hours. On weekends, avoid 12pm–7pm, when the shop is at its busiest."
 faq:
-  - q: "When is the quietest time to visit Lost City Books?"
-    a: "Weekdays are quiet throughout opening hours, 10am–9pm. On weekends the busiest stretch is 12pm–7pm, so come at the 10am opening or after 7pm. On Sundays it closes at 8pm."
-  - q: "What is the nearest Metro station?"
-    a: "Woodley Park-Zoo/Adams Morgan on the Red Line. From there it's about a 15-minute walk east on Calvert Street, over the Duke Ellington Bridge, then left onto 18th Street NW."
-  - q: "What are the opening hours?"
-    a: "Monday to Saturday from 10am to 9pm, and Sunday from 10am to 8pm."
-  - q: "How long should I spend there?"
-    a: "Allow at least 45 minutes. The shop is spread over several floors of used and out-of-print stock, and serious browsers can easily spend longer."
-  - q: "What else is nearby?"
-    a: "Meridian Hill (Malcolm X) Park is about 10 minutes' walk east. The restaurants and bars of 18th Street run south toward Columbia Road, and the National Zoo is near Woodley Park station."
+  - q: When is the quietest time to visit Lost City Books?
+    a: Weekdays are quiet throughout opening hours, 10am–9pm. On weekends the busiest stretch is 12pm–7pm, so come at the 10am opening or after 7pm. On Sundays it closes at 8pm.
+  - q: What is the nearest Metro station?
+    a: Woodley Park-Zoo/Adams Morgan on the Red Line. From there it's about a 15-minute walk east on Calvert Street, over the Duke Ellington Bridge, then right onto 18th Street NW.
+  - q: What are the opening hours?
+    a: Monday to Saturday from 10am to 9pm, and Sunday from 10am to 8pm.
+  - q: How long should I spend there?
+    a: Allow at least 45 minutes. The shop is spread over several floors of used and out-of-print stock, and serious browsers can easily spend longer.
+  - q: What else is nearby?
+    a: Meridian Hill (Malcolm X) Park is about 10 minutes' walk east. The restaurants and bars of 18th Street run south from Columbia Road, and the National Zoo is near Woodley Park station.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## A bookshop that outlasted the strip
 
-Adams Morgan's 18th Street changes its storefronts often. This shop has been on it since 1981. Lost City Books deals in used and out-of-print titles, stacked across several floors of a rowhouse-scale building, a short walk up from the corner of Columbia Road.
+Adams Morgan's 18th Street changes its storefronts often. This shop has been on it since 1981. Lost City Books deals in used and out-of-print titles, stacked across several floors of a rowhouse-scale building, just south of the corner with Columbia Road.
 
 Many longtime residents still know it by its old name, Idle Time Books. Whatever you call it, it remains one of the quieter stops on a street known mostly for bars and late-night pizza by the slice.
 
@@ -84,7 +85,7 @@ The nearest Metro is Woodley Park-Zoo/Adams Morgan on the Red Line. From there i
 
 - Head east on Calvert Street.
 - Cross the Duke Ellington Bridge over Rock Creek Park.
-- Turn left onto 18th Street NW. The shop is on the block north of Columbia Road.
+- Turn right onto 18th Street NW. The shop is just south of Columbia Road.
 
 Dupont Circle station, also on the Red Line, is a longer walk north up 18th Street, about 20 to 25 minutes, through Kalorama. Street parking in Adams Morgan is tight, especially on weekend evenings, so the train is usually easier.
 

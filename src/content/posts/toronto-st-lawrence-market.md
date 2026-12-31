@@ -74,33 +74,18 @@ quickAnswer: >-
   farmers' produce or on a Sunday for antiques.
 faq:
   - q: Is St. Lawrence Market open on Mondays?
-    a: >-
-      No. On the current schedule it is closed Mondays. It opens 9am–7pm Tuesday
-      to Friday, 7am–5pm Saturday and 10am–5pm Sunday. Check the official site
-      before a holiday visit.
+    a: No. On the current schedule it is closed Mondays. It opens 9am–7pm Tuesday to Friday, 7am–5pm Saturday and 10am–5pm Sunday. It's also closed on Christmas Day, Boxing Day and New Year's Day. Check the official site before a visit in that season.
   - q: What day is best to visit St. Lawrence Market?
-    a: >-
-      Saturday, if you want the farmers' market in the North Market building as
-      well as the main hall. Sunday is the day for the antiques market. Tuesday
-      to Friday is food only and usually calmer.
+    a: Saturday, if you want the farmers' market in the North Market building as well as the main hall. Sunday is the day for the antiques market. Tuesday to Friday is food only and usually calmer.
   - q: How do I get to St. Lawrence Market by transit?
-    a: >-
-      Take Line 1 to King Station and walk about ten minutes east. You can also
-      take the 504 King streetcar to Jarvis and walk two blocks south to Front
-      Street East. From Union Station it is roughly a fifteen-minute walk east
-      along Front Street.
+    a: Take Line 1 to King Station and walk about ten minutes east. You can also take the 504 King streetcar to Jarvis and walk two blocks south to Front Street East. From Union Station it is roughly a fifteen-minute walk east along Front Street.
   - q: What should I eat at St. Lawrence Market?
-    a: >-
-      The peameal bacon sandwich, Toronto's signature sandwich, is the classic
-      order. After that, browse the bakeries, cheese counters and seafood stalls
-      on the main floor and the dry goods and spices on the lower level.
+    a: The peameal bacon sandwich, Toronto's signature sandwich, is the classic order. After that, browse the bakeries, cheese counters and seafood stalls on the main floor and the dry goods and spices on the lower level.
   - q: How long should I spend at St. Lawrence Market?
-    a: >-
-      About an hour covers both floors and a bite to eat. Allow two hours if you
-      add the Market Gallery and the weekend market across Front Street.
+    a: About an hour covers both floors and a bite to eat. Allow two hours if you add the Market Gallery and the weekend market across Front Street.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 ---
 
 ## A brick hall on Front Street

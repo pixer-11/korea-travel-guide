@@ -57,7 +57,7 @@ faq:
     a: Yes, they're a two-minute walk apart and combo tickets are widely used by visitors doing both in one day, saving a separate ticket line.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 
 The first room does the work of convincing you. You walk in through a darkened corridor and the ceiling above you turns into a river of glass, hundreds of blown-glass shapes in amber, cobalt, and blood-orange, backlit so the whole thing glows like something underwater. It's disorienting in a good way. You crane your neck, you slow down, and you realize the rest of the museum is going to ask the same thing of you the whole way through.
@@ -92,5 +92,5 @@ Because this sits in the middle of one of the city's busiest tourist zones, the 
 
 Go right at opening on a weekday or before 11am on a weekend. If you're visiting on a day with later opening hours, the outdoor Garden glass catches artificial light beautifully against a darkening sky. The mistake most first-timers make is rushing through to get to the Space Needle queue next door. Slow down instead, especially in the Glasshouse, where the piece changes character as clouds move outside.
 
-Payment is standard card/contactless at ticket counters and the gift shop; there's no tipping culture in a museum setting. If you're pairing it with the Space Needle, buy the combo ticket rather than two separate ones. It's the way nearly everyone visiting both attractions in one day does it, and it saves a second wait in line.
+Payment is standard card/contactless at ticket counters and the gift shop; there's no tipping culture in a museum setting. Suitcases, large bags and large strollers aren't allowed in, but the coat check stores them for free. If you're pairing it with the Space Needle, buy the combo ticket rather than two separate ones. It's the way nearly everyone visiting both attractions in one day does it, and it saves a second wait in line.
 

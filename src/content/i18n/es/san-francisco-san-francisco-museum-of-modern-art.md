@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: san-francisco-san-francisco-museum-of-modern-art
-srcHash: 'd4067baeed35'
+srcHash: 'eb20e242bd6e'
 title: 'Museo de Arte Moderno de San Francisco (SFMOMA): Guía de viaje (4.6★)'
 description: El SFMOMA se ubica en 151 3rd St, en SoMa, a cinco minutos a pie de la estación Powell St BART/Muni, y bien merece medio día dado que tiene siete plantas de arte contemporáneo y moderno. 4.6★ (16,739 reseñas). Qué dicen los visitantes, horarios y consejos.
 quickAnswer: 'El SFMOMA se ubica en 151 3rd St, en SoMa, a cinco minutos a pie de la estación Powell St BART/Muni, y bien merece medio día dado que tiene siete plantas de arte contemporáneo y moderno. Ve un jueves si puedes: es el único día que abre hasta las 8pm, y de 5pm a 6pm es cuando hay menos gente. En fin de semana, llega a las 10am, antes de la avalancha de 11am a 5pm. Consulta los horarios y precios de entradas actuales en línea antes de ir, ya que ambos cambian según la temporada.'
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo llego al SFMOMA en transporte público?
     a: La parada más cercana es la estación Powell Street BART/Muni Metro, a unos 5 minutos a pie; la estación Montgomery Street queda a una distancia similar si vienes desde el centro (downtown) o el distrito financiero (Financial District).
   - q: ¿Cuándo hay menos gente en el SFMOMA?
-    a: El jueves por la tarde-noche. Ese día el museo abre hasta las 8pm, y de 5pm a 6pm es cuando hay menos gente. Los fines de semana se llena sobre todo desde las 11am hasta el cierre, a las 5pm, así que un sábado o un domingo conviene llegar a la apertura, a las 10am.
+    a: El jueves por la tarde-noche. Ese día el museo abre hasta las 8pm, y de 5pm a 6pm es cuando hay menos gente. Los fines de semana se llena sobre todo desde las 11am hasta el cierre, a las 5pm, así que un sábado o un domingo conviene llegar a la apertura, a las 10am. Cierra los miércoles, el día de Acción de Gracias y el de Navidad.
   - q: ¿Cuánto tiempo debería planear pasar en el museo?
     a: De dos a tres horas alcanza para ver lo más destacado; calcula cerca de cuatro si quieres ver a fondo las exposiciones especiales y las galerías de fotografía.
   - q: ¿Qué hay cerca si quiero hacer de esto un día completo?

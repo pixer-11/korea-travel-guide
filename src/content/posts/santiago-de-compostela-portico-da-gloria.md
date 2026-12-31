@@ -60,7 +60,7 @@ faq:
     a: Ordinary cathedral entry doesn't include the Pórtico. You'll need a timed ticket or an invitation for an unguided visit between 4pm and 5:30pm daily, subject to closures.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Why the Pórtico da Gloria matters
@@ -75,7 +75,7 @@ Unlike a lot of Romanesque church sculpture, these figures still have traces of 
 
 Stand at the central arch and look up. Christ sits surrounded by the four evangelists and a ring of angels holding instruments of the Passion.
 
-Below him, on the trumeau column, is the seated figure of Saint James himself, welcoming arrivals the way he's done for pilgrims for over 800 years. Tradition holds that touching the base of this column brought good luck, and centuries of hands wore visible grooves into the marble.
+Below him, on the trumeau column, is the seated figure of Saint James himself, welcoming arrivals the way he's done for pilgrims for over 800 years. Pilgrims traditionally placed a hand on the Tree of Jesse carved on this column as they prayed, and centuries of hands wore visible grooves into the marble.
 
 On the reverse side of that same column, look for the crouching figure known as Master Mateo, long thought to be a self-portrait of the sculptor. Locals still nod to the old custom of knocking your forehead gently against his to "borrow" some of his wisdom, though conservation rules now keep visitors from touching the stone directly.
 

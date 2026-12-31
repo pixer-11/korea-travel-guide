@@ -60,10 +60,10 @@ faq:
   - q: Is the village still lived in, or is it a reconstruction?
     a: It's a genuinely inhabited village — descendants of the Pungsan Ryu clan still live in many of the traditional houses, which is part of why it holds UNESCO World Heritage status.
   - q: What else is nearby worth combining with this trip?
-    a: Bongjeongsa Temple, Andong Dam, and the Andong Folk Village Museum are all a short drive away, and downtown Andong is worth a stop for local dishes like jjimdak and heotjesatbap.
+    a: Bongjeongsa Temple, Andong Dam, and the Andong Folk Museum are all a short drive away, and downtown Andong is worth a stop for local dishes like jjimdak and heotjesatbap.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -83,7 +83,7 @@ Once at the entrance area, cars and buses stop at a visitor center, and you tran
 - **The village lanes**: Wander the earthen-walled paths between roughly 130 houses, a mix of tile-roofed yangban (aristocrat) residences and thatched-roof commoner homes, several open for viewing.
 - **Yangjindang and Chunghyodang**: Two of the most architecturally significant houses, both designated cultural properties, worth seeking out for their preserved Joseon-period layouts.
 - **Buyongdae Cliff**: Across the river, this pine-covered cliff offers the classic postcard view down onto the village's horseshoe bend; reach it via a short ferry crossing or a longer walk/drive around. The ferry depends on the weather and the water level, so ask whether it's running before you count on it.
-- **Hahoe Mask Museum**: Just outside the village entrance, this museum displays the original Hahoe masks and other Korean mask traditions, a good primer before or after walking the village.
+- **Hahoe Mask Museum**: Just outside the village entrance, this museum displays masks from the Hahoe mask dance, along with others from Korea and abroad, a good primer before or after walking the village.
 - **Hahoe Byeolsingut Talnori performance**: A free mask dance drama is staged from 2pm to 3pm at the mask dance training hall by the village. It runs Tuesday to Sunday from March to December, and on Saturdays and Sundays only in January and February.
 - **Riverside pine forest (Mansongjeong)**: A quiet grove along the river's edge, popular for a slow walk after the village loop.
 
@@ -95,4 +95,4 @@ Spring (April-May) and autumn (October-November) bring the best weather. Weekend
 
 ## Nearby & tips
 
-Combine the visit with the **Andong Folk Village Museum** and **Andong Dam**, both within a short drive, or continue to **Bongjeongsa Temple**, one of Korea's oldest wooden temple buildings, roughly 30-40 minutes away. Local specialties worth trying in Andong town include *heotjesatbap* (ancestral-rite-style bibimbap) and *Andong jjimdak* (braised chicken with noodles and vegetables). Wear shoes suited to unpaved lanes. Several houses are private residences, so look on quietly from the designated paths and don't enter courtyards uninvited.
+Combine the visit with the **Andong Folk Museum** and **Andong Dam**, both within a short drive, or continue to **Bongjeongsa Temple**, one of Korea's oldest wooden temple buildings, roughly 30-40 minutes away. Local specialties worth trying in Andong town include *heotjesatbap* (ancestral-rite-style bibimbap) and *Andong jjimdak* (braised chicken with noodles and vegetables). Wear shoes suited to unpaved lanes. Several houses are private residences, so look on quietly from the designated paths and don't enter courtyards uninvited.

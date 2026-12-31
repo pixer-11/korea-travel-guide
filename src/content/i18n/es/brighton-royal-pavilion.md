@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: brighton-royal-pavilion
-srcHash: '6c490a55185e'
+srcHash: 'b7efa8e2b0bc'
 title: 'Pabellón Real (Royal Pavilion): guía de viaje de Brighton (4.6★)'
 description: 'Construido para el rey Jorge IV, el Pabellón Real de Brighton es un palacio costero de estilo Regencia que luce cúpulas bulbosas y minaretes en el exterior, mientras que en su interior abundan los dragones y los salones de inspiración china. 4.6★ (13,676 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Construido para el rey Jorge IV, el Pabellón Real (Royal Pavilion) de Brighton es un palacio costero de estilo Regencia que luce cúpulas bulbosas y minaretes en el exterior, mientras que en su interior abundan los dragones y los salones de inspiración china. Abre todos los días de 9:30am a 5:45pm de abril a septiembre y de 10am a 5:15pm de octubre a marzo. Si busca la menor afluencia posible, acuda un día laborable entre las 10am y las 11am y evite los fines de semana de 12pm a 5pm.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Pabellón Real?
     a: La franja de menor afluencia es la de 10am a 11am en días laborables, a primera hora de la jornada de visitas. Los fines de semana entre las 12pm y las 5pm se registra la mayor concurrencia, por lo que conviene evitarlos en la medida de lo posible.
   - q: ¿Cuál es el horario de apertura del Pabellón Real?
-    a: De abril a septiembre, el palacio abre todos los días de 9:30am a 5:45pm, con última entrada a las 5pm. De octubre a marzo, abre todos los días de 10am a 5:15pm, con última entrada a las 4:30pm.
+    a: De abril a septiembre, el palacio abre todos los días de 9:30am a 5:45pm, con última entrada a las 5pm. De octubre a marzo, abre todos los días de 10am a 5:15pm, con última entrada a las 4:30pm. En Navidad cierra el 25 y el 26 de diciembre y el 1 de enero, y el 24 de diciembre cierra a las 2:30pm.
   - q: ¿Cuánto tiempo hace falta para ver el Pabellón Real?
     a: Calcule unos 90 minutos para recorrer los salones de gala y la Gran Cocina. Si quiere conocer también el Pavilion Garden y el Brighton Museum, situado al lado, necesitará algo más de tiempo.
   - q: ¿Cómo se llega al Pabellón Real desde la estación de Brighton?
@@ -60,7 +60,7 @@ La franja más tranquila es la de 10am a 11am en días laborables y, de octubre 
 - **Deje el jardín para el final.** Puede pasearse por él gratuitamente y volver más tarde. Hasta finales de 2027, las distintas zonas se cierran por turnos para su restauración, mientras el resto del jardín permanece abierto.
 - **Infórmese en la entrada sobre las normas para hacer fotografías.** Por lo general, no se admiten ni el flash ni los trípodes cerca de las delicadas superficies pintadas.
 
-De abril a septiembre, el palacio abre todos los días de 9:30am a 5:45pm, con última entrada a las 5pm. De octubre a marzo, abre todos los días de 10am a 5:15pm, con última entrada a las 4:30pm. Los menores de 14 años deben ir acompañados de una persona de 16 años o más.
+De abril a septiembre, el palacio abre todos los días de 9:30am a 5:45pm, con última entrada a las 5pm. De octubre a marzo, abre todos los días de 10am a 5:15pm, con última entrada a las 4:30pm. En Navidad cierra el 25 y el 26 de diciembre y el 1 de enero, y el 24 de diciembre cierra a las 2:30pm. Los menores de 14 años deben ir acompañados de una persona de 16 años o más.
 
 ## Cómo organizar la visita
 

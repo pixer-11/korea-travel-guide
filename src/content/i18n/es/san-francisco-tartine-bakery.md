@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: san-francisco-tartine-bakery
-srcHash: '88eed5f73f9d'
+srcHash: 'd59e35b28833'
 title: 'Tartine Bakery: Guía de viaje de San Francisco (4.5★)'
 description: 'Tartine Bakery, en la esquina de Guerrero y 18th en el Mission District, es una de las panaderías más visitadas de San Francisco: ve justo a la apertura (7:30am) para evitar la fila, sobre todo los fines de semana, cuando de 9am a 5pm se llena mucho. 4.5★ (5,994 reseñas). Qué dicen los visitantes, horarios y consejos.'
 quickAnswer: 'Tartine Bakery, en la esquina de Guerrero y 18th en el Mission District, es una de las panaderías más visitadas de San Francisco: ve justo a la apertura (7:30am) para evitar la fila, sobre todo los fines de semana, cuando de 9am a 5pm se llena mucho. Ve por el morning bun y el country loaf, prepárate para hacer fila de pie, y calcula un gasto de gama media para pastelería y un sándwich caliente prensado. Abre todos los días de 7:30am a 6pm, excepto el Día de Acción de Gracias y el día de Navidad. Los fines de semana, la primera hora tras la apertura es la más tranquila.'
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el mejor momento para visitar y evitar las multitudes?
     a: Ve justo a la apertura. Entre semana el flujo se mantiene bastante estable durante todo el día, pero los fines de semana la ventana más tranquila es de 7:30am a 9am; después de las 9am se llena y sigue así hasta cerca de las 5pm.
   - q: ¿Cómo llego a Tartine Bakery sin auto?
-    a: El transporte público más cercano es la estación 16th Street Mission BART (líneas Roja, Verde, Naranja y Amarilla), a unos 10 minutos caminando. Las líneas de autobús Muni 22 y 33 también paran cerca.
+    a: El transporte público más cercano es la estación 16th Street Mission BART, a unos 10 minutos caminando. Las líneas de autobús Muni 22 y 33 también paran cerca.
   - q: ¿Qué debería pedir?
     a: El morning bun (un pan dulce glaseado con azúcar y naranja) y el country loaf son los productos estrella; para el almuerzo, prueba uno de los sándwiches calientes prensados hechos con ese mismo pan.
   - q: ¿Cuánto debería esperar gastar?
@@ -26,7 +26,7 @@ Esto ya no es un tranquilo café de barrio. Con una calificación que se ha mant
 
 ## Cómo llegar
 
-Tartine está en 600 Guerrero St, en la esquina con 18th Street, justo en el corazón del Mission. La parada de BART más cercana es 16th Street Mission (líneas Roja, Verde, Naranja y Amarilla), a unos 10 minutos caminando hacia el este por un tramo de Valencia Street lleno de tiendas de discos, de plantas y otros cafés. Si vienes en Muni, los autobuses 22 Fillmore y 33 Ashbury/18th St paran a una o dos cuadras.
+Tartine está en 600 Guerrero St, en la esquina con 18th Street, justo en el corazón del Mission. La parada de BART más cercana es 16th Street Mission, a unos 10 minutos caminando hacia el noreste por un tramo de Valencia Street lleno de tiendas de discos, de plantas y otros cafés. Si vienes en Muni, los autobuses 22 Fillmore y 33 Ashbury/18th St paran a una o dos cuadras.
 
 Estacionar en el Mission es difícil y en su mayoría con parquímetro, así que la mayoría de los visitantes camina desde Valencia o llega en transporte público. Dolores Park está a cinco minutos a pie, lo que hace natural la combinación de pastel y luego pícnic en una tarde despejada.
 

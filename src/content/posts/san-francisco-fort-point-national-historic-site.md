@@ -52,7 +52,7 @@ faq:
   - q: Is there an entrance fee for Fort Point?
     a: No, entry is free. It's run by the National Park Service as part of the Golden Gate National Recreation Area.
   - q: What are the opening hours?
-    a: Thursday through Monday, 10am–5pm. It's closed Tuesdays and Wednesdays, so avoid planning a midweek visit around it.
+    a: Thursday through Monday, 10am–5pm. It's closed Tuesdays and Wednesdays, so avoid planning a midweek visit around it. Roof access ends at 4:30pm. The fort is also closed on Thanksgiving, Christmas and New Year's Day.
   - q: How do I get to Fort Point without a car?
     a: Walk or bike the Golden Gate Promenade from Crissy Field (about 20–30 minutes on foot), or take Muni bus 28 and walk the last stretch. You can also walk down a paved path directly from the Golden Gate Bridge's pedestrian walkway.
   - q: How long should I plan to spend there?
@@ -60,7 +60,7 @@ faq:
   - q: What's nearby if I want to make a day of it?
     a: Crissy Field's beach and marsh trails, the Golden Gate Bridge Welcome Center, and the Presidio's forested trails are all within easy walking or biking distance.
 aiGenerated: true
-updatedDate: '2026-11-14'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 

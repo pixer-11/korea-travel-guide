@@ -63,32 +63,18 @@ quickAnswer: >-
   at the 10am opening.
 faq:
   - q: When is the quietest time to visit Riverside Museum?
-    a: >-
-      Weekdays are quietest for the whole of opening, from 10am to 5pm. Note
-      that Friday opens at 11am. Weekends are busiest from 11am to 5pm, so on a
-      Saturday get there for the 10am opening.
+    a: Weekdays are quietest for the whole of opening, from 10am to 5pm. Note that Friday opens at 11am. Weekends are busiest from 11am to 5pm, so on a Saturday get there for the 10am opening.
   - q: What are the opening hours?
-    a: >-
-      It's open 10am to 5pm Monday to Thursday and on Saturday, and 11am to 5pm
-      on Friday and Sunday.
+    a: It's open 10am to 5pm Monday to Thursday and on Saturday, and 11am to 5pm on Friday and Sunday. It closes for several days around Christmas and New Year (24 to 26 December and 31 December to 2 January in the 2026/27 season).
   - q: How do I get to Riverside Museum by public transport?
-    a: >-
-      Take the Glasgow Subway or a suburban train to Partick. From there it's a
-      10 to 15 minute walk south to 100 Pointhouse Rd on the Clyde. You can also
-      walk the Clyde Walkway west from the city centre.
+    a: Take the Glasgow Subway or a suburban train to Partick. From there it's a 10 to 15 minute walk south to 100 Pointhouse Rd on the Clyde. You can also walk the Clyde Walkway west from the city centre.
   - q: How long should I spend there?
-    a: >-
-      Allow about two hours for the main hall. Add around 45 minutes if you
-      board the Tall Ship Glenlee moored outside, and more if you have children
-      with you.
+    a: Allow about two hours for the main hall. Add around 45 minutes if you board the Tall Ship Glenlee moored outside, and more if you have children with you.
   - q: What else is nearby?
-    a: >-
-      The Tall Ship Glenlee is at the back door. Kelvingrove Art Gallery and
-      Museum is about 20 minutes' walk north, and the SEC and OVO Hydro are
-      along the riverside towards the centre.
+    a: The Tall Ship Glenlee is at the back door. Kelvingrove Art Gallery and Museum is about 20 minutes' walk north, and the SEC and OVO Hydro are along the riverside towards the centre.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-30'
+updatedDate: '2027-01-01'
 ---
 ## A zinc roof folded like a pleat
 

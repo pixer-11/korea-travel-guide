@@ -65,7 +65,7 @@ faq:
     a: Many stalls now accept PayNow or card via QR code, but plenty are still cash-preferred, especially smaller family-run stalls. Carry some cash to be safe.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 You smell Lau Pa Sat before you see it properly, a wall of charcoal smoke, chilli, and grilled lemongrass drifting out from under the cast-iron canopy onto Raffles Quay. Then the building itself resolves out of the glass-and-steel skyline around it: an octagonal Victorian market hall, its ironwork painted a deep green-and-cream, looking like it wandered in from another century and got surrounded by bank towers.
@@ -84,7 +84,7 @@ But the real draw, and the reason people plan an evening around this specific bl
 
 ## Getting there
 
-Lau Pa Sat sits at 18 Raffles Quay, wedged between Robinson Road and the Raffles Place financial cluster. The easiest approach is Raffles Place MRT station (North-South and East-West lines). Take Exit G or H and it's a flat five-minute walk down Cross Street or Church Street. Downtown MRT station (Downtown Line), Exit A, is similarly close. If you're coming from Marina Bay Sands or the waterfront, it's a pleasant 15-minute walk north along the river and through the CBD towers.
+Lau Pa Sat sits at 18 Raffles Quay, wedged between Robinson Road and the Raffles Place financial cluster. The easiest approach is Raffles Place MRT station (North-South and East-West lines). Take Exit G or H and it's a flat five-minute walk down Cross Street or Church Street. Downtown MRT station (Downtown Line), Exit A, is similarly close. If you're coming from Marina Bay Sands or the waterfront, it's a pleasant 15-minute walk through the CBD towers.
 
 ## When to go
 

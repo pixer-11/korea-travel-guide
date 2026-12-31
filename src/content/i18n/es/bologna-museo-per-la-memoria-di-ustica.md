@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bologna-museo-per-la-memoria-di-ustica
-srcHash: '8cb976294efe'
+srcHash: '1297ff2ece5d'
 title: 'Museo per la Memoria di Ustica: Guía de Viaje de Bolonia (4.8★)'
 description: 'El Museo per la Memoria di Ustica se encuentra en el barrio de la Bolognina, en Bolonia, dentro de un antiguo depósito de tranvías reconvertido en la Via di Saliceto. 4.8★ (1.849 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Museo per la Memoria di Ustica se encuentra en el barrio de la Bolognina, en Bolonia, dentro de un antiguo depósito de tranvías reconvertido en la Via di Saliceto. Abre los jueves y viernes de 9:30 a 13:30 y los fines de semana de 10:00 a 18:30. En verano tiene un horario reducido de tarde, así que conviene consultar el horario del día de la visita antes de salir. Basta con dedicarle entre 45 minutos y una hora, ya que el fuselaje reconstruido y la instalación sonora y lumínica de Christian Boltanski son el verdadero motivo de la visita.
@@ -22,7 +22,7 @@ faq:
 
 La pieza central es el auténtico fuselaje del vuelo Itavia 870, un DC-9 que cayó al mar Tirreno el 27 de junio de 1980 y causó la muerte de las 81 personas que viajaban a bordo.
 
-El artista bolonés Christian Boltanski, junto con el arquitecto Christian Hauvette, reconstruyó los fragmentos recuperados hasta recomponer la silueta completa del avión, suspendida en una sala oscura. Alrededor cuelgan 81 espejos negros, uno por cada víctima, y por los altavoces se oyen frases susurradas que expresan pensamientos cotidianos en memoria de quienes perdieron la vida.
+El artista francés Christian Boltanski creó la instalación que rodea los restos reensamblados del avión en una sala oscura. Alrededor cuelgan 81 espejos negros, uno por cada víctima, y por los altavoces se oyen frases susurradas que expresan pensamientos cotidianos en memoria de quienes perdieron la vida.
 
 El accidente sigue siendo uno de los grandes casos sin resolver de Italia: décadas de investigaciones apuntan a un misil, aunque ningún Estado ha asumido nunca la responsabilidad. El museo, inaugurado en 2007, presenta los restos como memorial y no como exhibición forense; apenas hay texto, predominan la oscuridad, el metal y el sonido.
 

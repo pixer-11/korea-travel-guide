@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: berlin-alexanderplatz
-srcHash: '4bb4b4aad484'
+srcHash: 'eaeac9c9f601'
 title: 'Alexanderplatz: guía de viaje de Berlín (4.3★)'
 description: Junto a la estación de S-Bahn y U-Bahn del mismo nombre (U2, U5, U8 y varias líneas de S-Bahn), Alexanderplatz es la gran plaza abierta del distrito berlinés de Mitte. Con 4.3★ (246,456 reseñas), aquí encontrará lo que opinan los visitantes, los horarios y consejos prácticos.
 quickAnswer: En pleno distrito de Mitte, junto a la estación de S-Bahn y U-Bahn que lleva su nombre (U2, U5, U8 y varias líneas de S-Bahn), se extiende Alexanderplatz, la gran plaza abierta de Berlín. Bastan entre 30 y 60 minutos para ver el Reloj Mundial, la Fuente de la Amistad entre los Pueblos y las fachadas de la época de la RDA. Si reserva una franja horaria para subir a la torre de televisión, necesitará más tiempo. Desde allí, un corto paseo hacia el oeste le lleva a la iglesia de Santa María, al Ayuntamiento Rojo y a la Isla de los Museos.
@@ -32,7 +32,7 @@ Merece la pena recordar otra fecha. El 4 de noviembre de 1989, cientos de miles 
 
 ## La torre y la cruz de la esfera
 
-Inaugurada en 1969, la torre de televisión (Fernsehturm) mide unos 365 metros y se divisa desde casi cualquier punto de Berlín. Un ascensor sube hasta el mirador y el restaurante giratorio, alojados en el interior de la esfera de acero. La torre no permite el acceso a personas en silla de ruedas ni a quienes, en caso de emergencia, no puedan bajar los aproximadamente 900 escalones sin ayuda de otra persona ni dispositivos de apoyo a la movilidad.
+Inaugurada en 1969, la torre de televisión (Fernsehturm) mide unos 365 metros y se divisa desde casi cualquier punto de Berlín. Un ascensor sube hasta el mirador y el restaurante giratorio, alojados en el interior de la esfera de acero. La torre no permite el acceso a personas en silla de ruedas ni a quienes, en caso de emergencia, no puedan bajar los 986 escalones sin ayuda de otra persona ni dispositivos de apoyo a la movilidad.
 
 Fíjese en la esfera una tarde soleada. Al incidir sobre sus paneles facetados, la luz dibuja en ella una cruz brillante, un efecto que el Estado oficialmente ateo jamás buscó. Los berlineses lo bautizaron como «la venganza del Papa» (*Rache des Papstes*).
 
@@ -88,6 +88,6 @@ La mejor manera de terminar la visita es alejarse de la plaza. Cruce bajo el via
 - **Fuente de Neptuno (Neptunbrunnen)**: una gran fuente de bronce en la explanada que separa la iglesia del Ayuntamiento Rojo.
 - **Ayuntamiento Rojo (Rotes Rathaus)**: el consistorio de ladrillo rojo de Berlín, sede de la alcaldía.
 - **Barrio de San Nicolás (Nikolaiviertel)**: el pequeño casco antiguo reconstruido, justo al sur, con callejuelas a orillas del Spree.
-- **Isla de los Museos**: al otro lado del río, con la Catedral de Berlín y cinco grandes museos.
+- **Isla de los Museos**: al otro lado del río, con la Catedral de Berlín y cinco grandes museos. El Pergamonmuseum está cerrado por obras, y gran parte de él reabre el 4 de junio de 2027.
 
 En conjunto, este recorrido abarca unos siete siglos de historia en menos de un kilómetro, con Alex, herencia de la RDA, como punto de partida.

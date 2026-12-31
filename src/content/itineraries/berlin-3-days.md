@@ -15,7 +15,7 @@ faq:
   - q: Which day of the week should I avoid for the Neues Museum?
     a: Avoid Monday. Go between Tuesday and Friday if you can, as the Neues Museum gets busy at weekends.
   - q: How much time should I set aside at Teufelsberg?
-    a: Set aside two and a half hours at Teufelsberg in the afternoon. Wear shoes with sturdy soles for the uphill walk through the woods from Heerstraße station.
+    a: Set aside two and a half hours at Teufelsberg in the afternoon. Wear shoes with sturdy soles for the uphill walk through the woods from Heerstraße station. In January and February, go between Wednesday and Sunday, as the site takes Mondays and Tuesdays off.
   - q: What if it rains during the trip?
     a: Check the plan for the day. If there’s somewhere indoors you can visit instead, you’ll find it there. Bear in mind that the walk up Teufelsberg takes you through the woods.
 itinerary:

@@ -1,36 +1,36 @@
 ---
 lang: es
 slug: jurong-jurong-lake-gardens
-srcHash: '489cd876c8ab'
+srcHash: '0cd0693a21ea'
 title: 'Jurong Lake Gardens: Guía de viaje (4,6★)'
 description: 'Jurong Lake Gardens es el parque más grande de Singapur fuera del centro de la ciudad y rodea el lago Jurong con un sendero elevado entre humedales, zonas de juego, un área para perros y kayak. 4,6★ (6.528 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: Jurong Lake Gardens es el parque más grande de Singapur fuera del centro de la ciudad y rodea el lago Jurong con un sendero elevado entre humedales, zonas de juego, un área para perros y kayak. El recinto del parque está abierto las 24 horas todos los días, así que la mejor opción para evitar las multitudes es ir temprano por la mañana, antes de las 8:00. No entre en The Grasslands ni en Neram Stream después de que oscurezca. Los fines de semana se llena de 8:00 a 22:00. Calcule medio día para la visita y lleve calzado cerrado para recorrer el sendero del bosque pantanoso.
+quickAnswer: Jurong Lake Gardens es el parque más grande de Singapur fuera del centro de la ciudad y rodea el lago Jurong con un sendero elevado entre humedales, zonas de juego, un área para perros y kayak. Lakeside Garden está abierto las 24 horas todos los días (el Jardín Chino y el Jardín Japonés abren de 5:30 a medianoche), así que la mejor opción para evitar las multitudes es ir temprano por la mañana, antes de las 8:00. No entre en The Grasslands ni en Neram Stream después de que oscurezca. Los fines de semana se llena de 8:00 a 22:00. Calcule medio día para la visita y lleve calzado cerrado para recorrer el sendero del bosque pantanoso.
 faq:
   - q: ¿Cómo llego a Jurong Lake Gardens sin auto?
-    a: Tome la línea East-West Line del MRT hasta la estación Lakeside o Chinese Garden; ambas quedan a unos 10 minutos a pie de los bordes del parque.
+    a: Tome la línea East-West Line del MRT hasta la estación Lakeside, a unos 3 minutos a pie de la entrada de Lakeside Plaza, o hasta la estación Chinese Garden, a unos 5 minutos de Chinese Garden Bridge.
   - q: ¿Cuál es el horario más tranquilo para visitarlo?
     a: Las mañanas entre semana, antes de las 8:00, son las más tranquilas. Los fines de semana el parque se mantiene concurrido de 8:00 a 22:00, así que conviene evitar ese horario si se busca tener espacio para uno mismo.
   - q: ¿Cuánto tiempo debería dedicarle?
     a: Calcule entre dos y tres horas para recorrer bien The Grasslands y el Rasau Boardwalk; sume más tiempo si quiere probar el kayak.
   - q: ¿Hay que pagar entrada?
-    a: No, los jardines son gratuitos y están abiertos las 24 horas del día. Para practicar kayak o navegar en bote dragón, diríjase a PAssion Wave @ Jurong Lake Gardens.
+    a: No, los jardines son gratuitos. Para practicar kayak o navegar en bote dragón, diríjase a PAssion Wave @ Jurong Lake Gardens.
   - q: ¿Vale la pena combinarlo con algo cercano?
-    a: 'Sí: el Jardín Chino y el Jardín Japonés están justo al lado y se pueden añadir fácilmente a la visita con un paseo corto. Una parte del Jardín de Nenúfares del Jardín Japonés está cerrada y se prevé que vuelva a abrir entre abril y junio de 2027.'
+    a: 'Sí: el Jardín Chino y el Jardín Japonés también forman parte de Jurong Lake Gardens y se pueden añadir fácilmente a la visita con un paseo corto. Una parte del Jardín de Nenúfares del Jardín Japonés está cerrada y se prevé que vuelva a abrir entre abril y junio de 2027.'
 ---
 
 ## Por qué vale la pena ir hasta Jurong Lake Gardens
 
 Aquí se viene en busca de espacio, ese que tan difícil es encontrar en el centro de Singapur. Se trata del parque más grande del país fuera del distrito central, construido alrededor de la superficie ancha y quieta del lago Jurong.
 
-Los habitantes de la ciudad traen bicicletas, cometas, perros y niños pequeños. En apenas cinco minutos de caminata verá las cuatro cosas a la vez.
+Los habitantes de la ciudad traen bicicletas, perros y niños pequeños. En apenas cinco minutos de caminata verá las tres cosas. No está permitido volar cometas.
 
 ## Cómo llegar
 
 Los jardines se encuentran junto a Yuan Ching Road, en la región de Jurong, al oeste de la ciudad.
 
-Las estaciones de MRT más cercanas son Lakeside y Chinese Garden, ambas en la línea East-West Line; desde cualquiera de las dos se llega caminando a los bordes del parque en unos 10 minutos. Si prefiere no caminar, hay autobuses que circulan por Yuan Ching Road y Corporation Drive.
+Las estaciones de MRT más cercanas son Lakeside y Chinese Garden, ambas en la línea East-West Line; a pie hasta una entrada se tarda unos 3 minutos desde Lakeside (Lakeside Plaza) o 5 minutos desde Chinese Garden (Chinese Garden Bridge). Si prefiere no caminar, hay autobuses que circulan por Yuan Ching Road, Boon Lay Way y Jurong Town Hall Road.
 
-También se puede llegar en auto: hay estacionamiento cerca de las entradas de Rasau Walk y Neram Streams, aunque los sábados y domingos por la tarde puede costar encontrar un lugar.
+También se puede llegar en auto: hay estacionamientos en Chinese Garden Road y Japanese Garden Road, aunque los sábados y domingos por la tarde puede costar encontrar un lugar.
 
 ## Qué ver y hacer
 
@@ -49,7 +49,7 @@ Otras cosas que vale la pena incluir en la visita:
 
 ## Cuándo ir
 
-El recinto del parque está abierto las 24 horas todos los días, pero no entre en The Grasslands ni en Neram Stream después de que oscurezca. Esa flexibilidad importa más aquí que en la mayoría de las atracciones.
+Lakeside Garden está abierto las 24 horas todos los días, mientras que el Jardín Chino y el Jardín Japonés abren de 5:30 a medianoche. No entre en The Grasslands ni en Neram Stream después de que oscurezca. Poder entrar al amanecer importa más aquí que en la mayoría de las atracciones.
 
 Los fines de semana la afluencia aumenta notablemente respecto a los días de semana; ese es el momento que conviene evitar si se busca disfrutar de los senderos y los prados en soledad. Las mañanas entre semana son, en general, las más tranquilas.
 
@@ -66,4 +66,4 @@ Este es un parque muy querido, no un secreto tranquilo: los habitantes de la zon
 - **Lleve repelente de insectos.** La zona del bosque pantanoso atrae mosquitos, sobre todo al atardecer.
 - **El error habitual de los turistas** es tratarlo como una parada rápida para fotos. El parque premia la calma: completar el recorrido desde The Grasslands hasta el sendero elevado y de vuelta lleva fácilmente entre dos y tres horas a pie.
 
-Los habitantes locales también suelen combinar esta visita con los vecinos y más antiguos Jardín Chino y Jardín Japonés, unidos por un corto paseo que cruza el agua; vale la pena dedicarle esa hora extra si ya se está en la zona.
+Los habitantes locales también suelen combinar esta visita con los más antiguos Jardín Chino y Jardín Japonés, unidos por un corto paseo que cruza el agua; vale la pena dedicarle esa hora extra si ya se está en la zona.

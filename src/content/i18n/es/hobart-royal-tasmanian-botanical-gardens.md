@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hobart-royal-tasmanian-botanical-gardens
-srcHash: '66448afccd2a'
+srcHash: '5223055b4697'
 title: 'Real Jardín Botánico de Tasmania: guía de viaje de Hobart'
 description: El Real Jardín Botánico de Tasmania (Royal Tasmanian Botanical Gardens) ocupa parte del Queens Domain de Hobart, en Lower Domain Road, a unos 2 km del centro de la ciudad, y abre todos los días a las 8am. Con una valoración de 4.7★ (7,810 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: El Real Jardín Botánico de Tasmania (Royal Tasmanian Botanical Gardens) se encuentra en el Queens Domain de Hobart, en Lower Domain Road, a unos 2 km del centro, y abre todos los días a las 8am. Cierra a las 5pm de abril a septiembre y a las 6:30pm de octubre a marzo. Entre semana reina la calma durante toda la jornada. Los fines de semana, en cambio, las horas más tranquilas van de 8am a 10am y la mayor afluencia se concentra entre 11am y 4pm.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Real Jardín Botánico de Tasmania?
     a: Entre semana hay poca gente a cualquier hora, desde las 8am hasta el cierre. Si va en fin de semana, le conviene llegar entre 8am y 10am y evitar la franja de 11am a 4pm, que es la de mayor afluencia.
   - q: ¿Qué horario tiene?
-    a: El jardín abre todos los días de 8am a 5pm de abril a septiembre y de 8am a 6:30pm de octubre a marzo. Prevea empezar a dirigirse a la salida una media hora antes del cierre.
+    a: El jardín abre todos los días de 8am a 5pm de abril a septiembre y de 8am a 6:30pm de octubre a marzo. Prevea empezar a dirigirse a la salida una media hora antes del cierre. El día de Navidad cierran la tienda, el quiosco y el restaurante.
   - q: ¿Cómo se llega desde el puerto de Hobart?
     a: A pie se tarda entre 25 y 30 minutos, con algún tramo cuesta arriba, siguiendo los senderos del Cenotafio y del Queens Domain. Otra opción es un breve trayecto en taxi o en un servicio de VTC, o bien ir en coche hasta el aparcamiento de Lower Domain Road. Para conocer las líneas de autobús vigentes, consulte el planificador de rutas de Metro Tasmania.
   - q: ¿Cuánto tiempo conviene dedicarle?

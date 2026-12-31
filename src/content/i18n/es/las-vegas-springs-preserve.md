@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: las-vegas-springs-preserve
-srcHash: 'ae2df976f0cf'
+srcHash: 'b1f5db5d5f56'
 title: 'Springs Preserve: Guía de viaje de Las Vegas'
 description: Springs Preserve es un oasis desértico de 73 hectáreas ubicado en 333 S Valley View Blvd, a unos 10 minutos del Strip, construido alrededor de los manantiales que le dieron su nombre a Las Vegas.
 quickAnswer: Springs Preserve es un oasis desértico de 73 hectáreas ubicado en 333 S Valley View Blvd, a unos 10 minutos del Strip, construido alrededor de los verdaderos manantiales de agua dulce que le dieron su nombre a Las Vegas. Planea entre 3 y 4 horas para recorrer los senderos, los jardines botánicos y los museos, y llega justo a la apertura, a las 9am; el lugar cierra los martes y miércoles, y los senderos y exhibiciones están concurridos durante todo el día los fines de semana. Es un sitio realmente querido y muy visitado, así que más que un lugar por descubrir, es un lugar bien gestionado que conviene visitar en el momento adecuado.
@@ -42,7 +42,7 @@ Los niños se sienten atraídos por la exhibición interactiva Boomtown 1905 y l
 
 ## Cuándo ir
 
-Springs Preserve abre de jueves a lunes de 9am a 4pm, y la última entrada tanto al Preserve como al Nevada State Museum es a las 3pm. Todo el recinto cierra el Día de Acción de Gracias y el día de Navidad, y el Nevada State Museum también cierra el día de Año Nuevo. Los lunes, jueves y viernes, llegar justo a la apertura es la mejor decisión posible: los senderos están con sombra y frescos, la luz es suave para tomar fotos sobre los humedales, y te adelantarás a las multitudes del mediodía en las entradas de los museos.
+Springs Preserve abre de jueves a lunes de 9am a 4pm, y la última entrada tanto al Preserve como al Nevada State Museum es a las 3pm. Todo el recinto cierra el Día de Acción de Gracias y el día de Navidad, y el Nevada State Museum también cierra el día de Año Nuevo. Los lunes, jueves y viernes, llegar justo a la apertura es la mejor decisión posible: los senderos todavía están frescos, la luz es suave para tomar fotos sobre los humedales, y te adelantarás a las multitudes del mediodía en las entradas de los museos.
 
 Como es un lugar al aire libre y en gran parte sin sombra una vez que el sol sube, esta es también una visita ideal para primavera u otoño si tienes la posibilidad de elegir; las tardes de verano en el desierto bajo suelen superar los 38 °C (100 °F), y los senderos ofrecen poco alivio del calor después de media mañana.
 

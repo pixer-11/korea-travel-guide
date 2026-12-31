@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: incheon-songdo-central-park
-srcHash: '3f47689bb70f'
+srcHash: 'b080bd9a7559'
 title: 'Parque Central de Songdo: Guía de viaje de Incheon'
 description: El Parque Central de Songdo es un espacio verde de 40 hectáreas en el Distrito Internacional de Negocios de Songdo, en Incheon, construido alrededor de un canal de agua marina donde se puede pasear en taxi acuático o alquilar botes de pedales.
 quickAnswer: El Parque Central de Songdo es un espacio verde de 40 hectáreas en el Distrito Internacional de Negocios de Songdo, en Incheon, construido alrededor de un canal de agua marina donde se puede pasear en taxi acuático o alquilar botes de pedales. Para llegar, basta con tomar la Línea 1 del metro de Incheon hasta la estación Central Park (Salida 4), que conduce directamente al parque. Conviene reservar entre 1.5 y 2 horas para el paseo, y algo más si se quiere recorrer en bicicleta el camino perimetral o quedarse a disfrutar de las vistas del horizonte al atardecer.
@@ -34,7 +34,7 @@ Si se viene desde Seúl, el viaje suele tardar entre 90 minutos y dos horas, dep
 
 La actividad estrella es el **taxi acuático**, una pequeña embarcación que lleva a los visitantes a lo largo del canal para un recorrido económico y refrescante del parque a ras de agua; es una buena opción si se dispone de poco tiempo o se viaja con niños o familiares mayores. Para una opción más activa, se puede alquilar un **bote de pedales** o una **bicicleta** en alguno de los quioscos de alquiler cerca del lago central; dar una vuelta completa al camino perimetral del parque en bicicleta toma entre 30 y 40 minutos.
 
-Además del agua, el parque cuenta con amplios prados y praderas que los fines de semana se llenan de vecinos haciendo pícnic, una pequeña **piscina o zona de chapoteo de agua salada** muy popular entre las familias en verano, y varias instalaciones escultóricas repartidas a lo largo de los senderos. Cerca de una de las entradas se encuentran el **Museo de la Primera Estación de Bomberos** y un camión de bomberos conservado como exhibición, en homenaje a la historia del desarrollo del sitio.
+Además del agua, el parque cuenta con amplios prados y praderas que los fines de semana se llenan de vecinos haciendo pícnic, y varias instalaciones escultóricas repartidas a lo largo de los senderos, entre ellas una hecha de máscaras que representan a 120 países. En el **Jardín de Paseo** (Strolling Garden) se pueden ver ciervos sica pastando, y el pabellón Songhwajeong se alza en un terreno más elevado en el lado este del jardín.
 
 Por la noche, los fotógrafos se reúnen cerca del extremo occidental del lago, donde la NEATT y el centro de convenciones Convensia de Songdo forman un telón de fondo espectacular para las fotos del horizonte.
 

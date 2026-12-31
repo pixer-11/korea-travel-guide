@@ -68,10 +68,10 @@ faq:
   - q: Is the Tunnels Tour suitable for everyone?
     a: No. You climb down a shaft in a harness and go through flooded tunnels, partly by boat, so age and fitness rules apply. You must be at least 12 and weigh between 40 and 140 kg. You must also arrive sober and pass a breath test.
   - q: What else is near Fremantle Prison?
-    a: Fremantle Markets are just downhill on South Terrace, next to the café strip. The Round House and Fremantle Arts Centre are both walkable too.
+    a: Fremantle Markets are just downhill on South Terrace, next to the café strip, and open Friday to Sunday and on public holiday Mondays. The Round House and Fremantle Arts Centre are both walkable too.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 ## A jail built from the hill it stands on
 
@@ -86,7 +86,7 @@ Tours are the main way to see the prison, and each one covers a different part o
 - **Behind Bars** covers the cell block, the solitary cells and the gallows, where the state carried out its hangings.
 - **Convict Prison** and **True Crime** are the other two daytime tours. The best-known breakout from the convict years is the 1876 Fenian escape, when six Irish prisoners got out to the American whaling ship *Catalpa*.
 - **Tunnels:** you go down a shaft into the flooded tunnels below the prison, wearing a harness and hard hat, and part of the route is by boat. Age and fitness rules apply, so check them when you book.
-- **Torchlight:** an after-dark walk by torchlight that leans into the prison's grimmer stories.
+- **Torchlight:** a Wednesday and Friday evening walk by torchlight that leans into the prison's grimmer stories.
 
 Look at the cells as you pass. They get bigger as you move through the decades of prison reform. Some walls still carry prisoners' own paintings, left there when the jail closed.
 
@@ -114,7 +114,7 @@ If you're driving, there's parking near the prison. Parking fees are shown on th
 
 When you come out of the gate, the rest of Fremantle is downhill. It's easy to walk the town in one afternoon:
 
-- **Fremantle Markets:** just down the slope on South Terrace. It's a Victorian-era market hall with produce stalls and food vendors.
+- **Fremantle Markets:** just down the slope on South Terrace. It's a Victorian-era market hall with produce stalls and food vendors, open Friday to Sunday and on public holiday Mondays.
 - **South Terrace's café strip:** Fremantle's long run of outdoor tables, sometimes called the "Cappuccino Strip". It's a good place to sit after a morning in the cells.
 - **The Round House:** at the far end of High Street. It's the oldest surviving public building in Western Australia and an earlier jail.
 - **Fremantle Arts Centre:** another limestone building put up by convict labour. It began as an asylum.

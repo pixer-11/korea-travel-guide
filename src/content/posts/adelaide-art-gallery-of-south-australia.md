@@ -62,7 +62,7 @@ faq:
   - q: How long should I spend there?
     a: Allow two to three hours to see the Australian and Aboriginal collections properly. Allow more if there's a special exhibition or Tarnanthi is on.
   - q: What are the opening hours?
-    a: It opens 10am–5pm daily. Hours can change for holidays and events, so check the official website before you go.
+    a: It opens 10am–5pm every day except Christmas Day. Hours can change for holidays and events, so check the official website before you go.
   - q: What else is nearby?
     a: The South Australian Museum is next door. The State Library of South Australia is a short walk west, and the Adelaide Botanic Garden is at the eastern end of North Terrace.
 aiGenerated: true

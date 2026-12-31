@@ -49,34 +49,18 @@ quickAnswer: >-
   enter the grove in the evening.
 faq:
   - q: How do I get to Supertree Grove from Bugis?
-    a: >-
-      Take the MRT from Bugis station to Bayfront station (two stops via
-      Downtown/Circle Line), then follow the covered walkway into Gardens by the
-      Bay. On foot along the waterfront, allow about 40 minutes.
+    a: Take the MRT from Bugis station to Bayfront station (two stops on the Downtown Line), then follow the covered walkway into Gardens by the Bay. On foot along the waterfront, allow about 40 minutes.
   - q: Is Supertree Grove free to visit?
-    a: >-
-      Yes, walking through the grove and watching the Garden Rhapsody light show
-      are free. The exception is Christmas Wonderland, from late November to
-      early January, when the grove is open only to ticket holders in the
-      evening. Add-ons like the OCBC Skyway, Flower Dome, and Cloud Forest
-      always require separate paid tickets.
+    a: Yes, walking through the grove and watching the Garden Rhapsody light show are free. The exception is Christmas Wonderland, from late November to early January, when the grove is open only to ticket holders in the evening. Add-ons like the OCBC Skyway, Flower Dome, and Cloud Forest always require separate paid tickets.
   - q: What time is the light show?
-    a: >-
-      Garden Rhapsody runs nightly at 7:45pm and 8:45pm. Arrive by 7pm to get a
-      good spot on the lawn before it fills up. If you don't have a ticket
-      during Christmas Wonderland, watch it from the nearby World of Plants
-      instead.
+    a: Garden Rhapsody runs nightly at 7:45pm and 8:45pm. Arrive by 7pm to get a good spot on the lawn before it fills up. If you don't have a ticket during Christmas Wonderland, watch it from the nearby World of Plants instead.
   - q: How long should I spend at Supertree Grove?
-    a: >-
-      Budget 45 minutes to an hour for the grove alone, or two to three hours if
-      you're combining it with the Skyway and conservatories.
+    a: Budget 45 minutes to an hour for the grove alone, or two to three hours if you're combining it with the Skyway and conservatories.
   - q: What's the best time of day to visit?
-    a: >-
-      Late afternoon from around 5pm onward, so you avoid the midday heat and
-      are already settled in before the evening light shows begin.
+    a: Late afternoon from around 5pm onward, so you avoid the midday heat and are already settled in before the evening light shows begin.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-30'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
@@ -90,7 +74,7 @@ This isn't a quiet corner of Singapore. It's one of the country's most-visited a
 
 The walk from Bugis to Gardens by the Bay takes about 40 minutes, tracing the waterfront past the Esplanade and Marina Bay Sands.
 
-If you'd rather not walk in the heat, hop on the MRT at Bugis station and ride two stops to Bayfront station on the Circle/Downtown Line. From there, a short covered walkway leads straight into the gardens.
+If you'd rather not walk in the heat, hop on the MRT at Bugis station and ride two stops to Bayfront station on the Downtown Line. From there, a short covered walkway leads straight into the gardens.
 
 Taxis and ride-hail apps are cheap and plentiful for the same short hop, especially useful after dark when the light show ends and everyone's heading out at once.
 

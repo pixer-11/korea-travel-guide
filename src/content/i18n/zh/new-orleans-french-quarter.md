@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: new-orleans-french-quarter
-srcHash: '4c2dbf3e6a6d'
+srcHash: 'b3e33cc78192'
 title: 法国区：新奥尔良旅行指南
 description: 法国区是新奥尔良18世纪最初的街区格局，大致以运河街（Canal Street）、兰帕特街（Rampart Street）、埃斯普拉纳德大道（Esplanade Avenue）和密西西比河为界。
 quickAnswer: 法国区是新奥尔良18世纪最初的街区格局，大致以运河街（Canal Street）、兰帕特街（Rampart Street）、埃斯普拉纳德大道（Esplanade Avenue）和密西西比河为界——一天之内就能走完，但值得住上两晚，好好体验这里的美食与音乐。建议住在杰克逊广场（Jackson Square）附近，全程步行游览（整个区域大约13个街区长、6个街区宽），并选择清晨或工作日前往，避开波旁街（Bourbon Street）的人潮。
@@ -36,7 +36,7 @@ faq:
 
 **法语人街**（Frenchmen Street）就在法国区边缘、靠近埃斯普拉纳德大道的地方，是本地人欣赏爵士乐和铜管乐队现场演出的去处，那里的小俱乐部音乐氛围通常比波旁街的游客酒吧更胜一筹。
 
-说到美食，法国区是墨夫雷塔三明治（muffuletta）的发源地（中央杂货店Central Grocery是公认的正宗起源地），而德凯特街（Decatur Street）上24小时营业、总是人头攒动的杜蒙咖啡馆（Café du Monde）的法式油炸饼（beignets）几乎是必吃项目。炸虾三明治（po'boys）、秋葵浓汤（gumbo）和甲鱼汤（turtle soup）在各家餐厅的菜单上随处可见。如果想体验白桌布、正式坐下用餐的克里奥尔美食，加拉图瓦（Galatoire's）和安托万（Antoine's）是老牌代表。
+说到美食，法国区是墨夫雷塔三明治（muffuletta）的发源地（中央杂货店Central Grocery是公认的正宗起源地），而德凯特街（Decatur Street）上每天早上7点营业至晚上11点（周五、周六至午夜）、总是人头攒动的杜蒙咖啡馆（Café du Monde）的法式油炸饼（beignets）几乎是必吃项目。炸虾三明治（po'boys）、秋葵浓汤（gumbo）和甲鱼汤（turtle soup）在各家餐厅的菜单上随处可见。如果想体验白桌布、正式坐下用餐的克里奥尔美食，加拉图瓦（Galatoire's）和安托万（Antoine's）是老牌代表。
 
 沿着皇家街或查特街（Chartres Street）走走，探访几处敞开的庭院。许多建筑白天会敞开大门，露出郁郁葱葱的内部花园，这正是这一社区最具代表性的建筑特色。
 

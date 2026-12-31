@@ -48,12 +48,12 @@ faq:
   - q: Do I need a guide just to visit headquarters?
     a: No, the lower nature trails around headquarters are open to walk independently. A licensed guide is only compulsory if you're climbing toward the summit.
   - q: What's the best time of day to visit?
-    a: Arrive at 7am for the trails and mountain views. The Botanical Garden opens daily from 9am to 4pm. Cloud typically rolls in by mid-to-late morning and can hide the summit and mist over the trails by afternoon.
+    a: Arrive at 7am for the trails and mountain views. The Botanical Garden opens daily from 9am to 4pm, with last entry at 3pm. Cloud typically rolls in by mid-to-late morning and can hide the summit and mist over the trails by afternoon.
   - q: Is Kinabalu Park Headquarters open every day?
     a: Yes, it's open daily from 7am to 5pm, with no listed weekly closure, but confirm current hours before a long trip out, since schedules can shift seasonally.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -68,7 +68,7 @@ Kinabalu Park Headquarters is roughly 90km from Kota Kinabalu, about a two-hour 
 
 - **Private car or taxi**: easiest option, roughly 2 hours each way.
 - **Minivan/shared transport**: regular services run from Kota Kinabalu's long-distance bus hubs toward Ranau or Sandakan; ask the driver to drop you at the park gate.
-- **Tour operators**: many Kota Kinabalu agencies run day trips combining the park with nearby Poring Hot Springs.
+- **Tour operators**: many Kota Kinabalu agencies run day trips combining the park with Poring Hot Springs.
 
 The park gate and headquarters area are a short walk or shuttle ride apart, so budget extra time once you arrive.
 
@@ -84,7 +84,7 @@ If you're attempting the summit, you need a climbing permit, a registered guide 
 
 ## When to go
 
-The park opens at 7am and closes at 5pm every day of the week. The Botanical Garden opens daily from 9am to 4pm. Mornings are consistently the best window: cloud tends to roll in by mid-to-late morning, hiding the summit and turning the trails misty rather than scenic.
+The park opens at 7am and closes at 5pm every day of the week. The Botanical Garden opens daily from 9am to 4pm, with last entry at 3pm. Mornings are consistently the best window: cloud tends to roll in by mid-to-late morning, hiding the summit and turning the trails misty rather than scenic.
 
 Aim to arrive as close to opening as your transport allows. The dry season, roughly March to August, gives better odds of clear mountain views, though this is rainforest. Expect showers any time of year.
 
@@ -98,5 +98,5 @@ Sabahans treat Kinabalu Park as a working mountain, not a photo backdrop, and th
 - **Move quietly on the trails**: this is a working research and conservation area; loud groups scare off the birds and squirrels that make the boardwalk walks worthwhile.
 - **The common mistake**: tourists show up mid-afternoon expecting mountain views and get fog instead. Locals know the mountain "closes in" by late morning, so front-load your visit.
 
-Give yourself at least half a day even if you're only walking the lower trails, longer if you want to fit in the Botanical Garden and a proper stretch of the Liwagu Trail. Combine it with Poring Hot Springs afterward if you want a hot soak to end the day. It's a further 40 minutes beyond the park gate and a natural pairing for anyone not summiting.
+Give yourself at least half a day even if you're only walking the lower trails, longer if you want to fit in the Botanical Garden and a proper stretch of the Liwagu Trail. Combine it with Poring Hot Springs afterward if you want a hot soak to end the day. The springs are about an hour's drive (42km) from headquarters and make a natural pairing for anyone not summiting.
 

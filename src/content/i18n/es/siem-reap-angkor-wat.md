@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: siem-reap-angkor-wat
-srcHash: '4ecca83c0bec'
+srcHash: '657745b5bbb6'
 title: 'Angkor Wat: Guía de viaje de Siem Reap (4,8★)'
 description: 'Angkor Wat se disfruta mejor madrugando: conviene llegar antes del amanecer (las puertas abren a las 5:00) para evitar tanto el calor como las multitudes de autobuses turísticos, y reservar al menos medio día para recorrer el complejo. 4,8★ (44.238 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'Angkor Wat se disfruta mejor madrugando: conviene llegar antes del amanecer (las puertas abren a las 5:00) para evitar tanto el calor como las multitudes de autobuses turísticos, y reservar al menos medio día para recorrer el complejo. El pase de un día cubre Angkor Wat, Bayon y Ta Prohm si se visitan los tres el mismo día. Se trata del sitio más visitado de Camboya, así que conviene organizar la visita en función de las multitudes en lugar de esperar encontrar soledad.'
@@ -59,13 +59,13 @@ Angkor Wat atrae a un gran número de visitantes durante todo el año, así que 
 - Dar propina moderada a guías y conductores al final del día, en lugar de por adelantado
 - Quitarse los zapatos antes de subir al santuario superior y hablar en voz baja cerca de monjes o zonas activas de oración, ya que este sigue siendo un templo budista en funcionamiento y no un museo
 
-El error más común entre los turistas es tratar Angkor Wat como una parada rápida para hacer fotos. El lugar merece una visita pausada de toda la mañana, idealmente combinada con el templo de Bayon en Angkor Thom durante la misma jornada, ya que están a solo unos 20 minutos en auto el uno del otro.
+El error más común entre los turistas es tratar Angkor Wat como una parada rápida para hacer fotos. El lugar merece una visita pausada de toda la mañana, idealmente combinada con el templo de Bayon en Angkor Thom durante la misma jornada, ya que la puerta sur de Angkor Thom está a solo 1,7 km al norte de la entrada de Angkor Wat.
 
 ## Paradas cercanas que vale la pena combinar
 
 Una vez dentro de los límites del parque, resulta poco eficiente limitarse a visitar solo Angkor Wat. Vale la pena considerar:
 
-- **Bayon**, en Angkor Thom, famoso por sus caras de piedra, a unos 20 minutos en tuk-tuk
+- **Bayon**, en Angkor Thom, famoso por sus caras de piedra, a un corto trayecto en tuk-tuk hacia el norte
 - **Ta Prohm**, el templo devorado por la jungla que hizo famoso *Tomb Raider*, 15 minutos más adelante
 - **Banteay Srei**, un templo más pequeño de arenisca rosa con los tallados más finos de la zona, a unos 40 minutos de distancia
 

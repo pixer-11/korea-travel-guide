@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: washington-dc-lost-city-books
-srcHash: '13634ab78bcd'
+srcHash: '64e1d0c058d7'
 title: 'Lost City Books: guía de viaje de Washington DC (4,7★)'
 description: 'Lost City Books es una librería de libros usados y descatalogados repartida en varios pisos, situada en el 2467 de la calle 18th St NW, en Adams Morgan, Washington DC, abierta todos los días desde las 10:00 (hasta las 21:00, o las 20:00 los domingos). 4,7★ (626 reseñas): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: Lost City Books es una librería de libros usados y descatalogados repartida en varios pisos, situada en el 2467 de la calle 18th St NW, en Adams Morgan, Washington DC, abierta todos los días desde las 10:00 (hasta las 21:00, o las 20:00 los domingos). Entre semana la tienda permanece tranquila durante todo el horario de apertura. Los fines de semana conviene evitar la franja de 12:00 a 19:00, cuando la afluencia es mayor.
@@ -9,18 +9,18 @@ faq:
   - q: ¿Cuál es el mejor momento para visitar Lost City Books sin aglomeraciones?
     a: Entre semana la tienda está tranquila durante todo el horario de apertura, de 10:00 a 21:00. Los fines de semana la franja más concurrida va de 12:00 a 19:00, así que conviene llegar a la apertura, a las 10:00, o después de las 19:00. Los domingos cierra a las 20:00.
   - q: ¿Cuál es la estación de Metro más cercana?
-    a: Woodley Park-Zoo/Adams Morgan, en la línea Roja. Desde allí hay unos 15 minutos caminando hacia el este por Calvert Street, cruzando el puente Duke Ellington, para luego girar a la izquierda hacia la calle 18th Street NW.
+    a: Woodley Park-Zoo/Adams Morgan, en la línea Roja. Desde allí hay unos 15 minutos caminando hacia el este por Calvert Street, cruzando el puente Duke Ellington, para luego girar a la derecha hacia la calle 18th Street NW.
   - q: ¿Cuál es el horario de apertura?
     a: De lunes a sábado, de 10:00 a 21:00, y los domingos, de 10:00 a 20:00.
   - q: ¿Cuánto tiempo conviene dedicarle a la visita?
     a: Hay que reservar al menos 45 minutos. La tienda se extiende por varios pisos repletos de existencias usadas y descatalogadas, y quienes disfrutan explorando a fondo pueden fácilmente quedarse más tiempo.
   - q: ¿Qué más hay para ver en los alrededores?
-    a: El parque Meridian Hill (también llamado Malcolm X Park) está a unos 10 minutos caminando hacia el este. Los restaurantes y bares de la calle 18th Street se extienden hacia el sur, en dirección a Columbia Road, y el Zoológico Nacional se encuentra cerca de la estación de Woodley Park.
+    a: El parque Meridian Hill (también llamado Malcolm X Park) está a unos 10 minutos caminando hacia el este. Los restaurantes y bares de la calle 18th Street se extienden hacia el sur desde Columbia Road, y el Zoológico Nacional se encuentra cerca de la estación de Woodley Park.
 ---
 
 ## Una librería que sobrevivió al paso del tiempo en su calle
 
-La calle 18th Street de Adams Morgan cambia de comercios con frecuencia, pero esta librería lleva allí desde 1981. Lost City Books vende libros usados y descatalogados, distribuidos en varios pisos de un edificio de tamaño modesto, a un corto paseo desde la esquina con Columbia Road.
+La calle 18th Street de Adams Morgan cambia de comercios con frecuencia, pero esta librería lleva allí desde 1981. Lost City Books vende libros usados y descatalogados, distribuidos en varios pisos de un edificio de tamaño modesto, justo al sur de la esquina con Columbia Road.
 
 Muchos vecinos de toda la vida siguen llamándola por su antiguo nombre, Idle Time Books. Se la llame como se la llame, sigue siendo uno de los rincones más tranquilos de una calle conocida sobre todo por sus bares y sus porciones de pizza nocturnas.
 
@@ -30,7 +30,7 @@ La estación de Metro más cercana es Woodley Park-Zoo/Adams Morgan, en la líne
 
 - Camine hacia el este por Calvert Street.
 - Cruce el puente Duke Ellington, sobre Rock Creek Park.
-- Gire a la izquierda hacia la calle 18th Street NW; la librería está en la manzana situada al norte de Columbia Road.
+- Gire a la derecha hacia la calle 18th Street NW; la librería está justo al sur de Columbia Road.
 
 La estación de Dupont Circle, también en la línea Roja, implica una caminata más larga hacia el norte por la calle 18th Street, de unos 20 a 25 minutos, atravesando el barrio de Kalorama. Aparcar en la calle en Adams Morgan resulta complicado, sobre todo las noches de fin de semana, por lo que suele ser más práctico llegar en tren.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: akhaltsikhe-samtskhe-javakheti-history-museum
-srcHash: '296dd694db5f'
+srcHash: '64d77c4e4e2d'
 title: 'Museo de Historia de Samtsje-Yavajeti: guía de viaje de Ajaltsije'
 description: En el interior del restaurado complejo del castillo de Rabati, en Ajaltsije, se encuentra el Museo de Historia de Samtsje-Yavajeti. Con una valoración de 4.7★ (225 reseñas), le contamos qué opinan los visitantes, cuáles son sus horarios y algunos consejos prácticos.
 quickAnswer: En el interior del restaurado complejo del castillo de Rabati, en Ajaltsije, se encuentra el Museo de Historia de Samtsje-Yavajeti. Su recorrido abarca la historia de la región desde los hallazgos de la Edad del Bronce hasta la época de los señores Jakeli y los siglos de dominio otomano. Abre de martes a domingo, de 10am a 6pm, y cierra los lunes. Conviene reservar entre 1 y 1.5 horas para la visita y completarla con un paseo por las murallas de Rabati.
@@ -66,7 +66,7 @@ El nombre georgiano del museo incluye la palabra *muzeumi*, fácil de reconocer 
 
 Ajaltsije es la principal ciudad de Samtsje-Yavajeti y la base natural para explorar la región. Desde la estación de autobuses de Didube, en Tiflis, salen marshrutkas (microbuses compartidos) que tardan entre tres y cuatro horas en hacer el trayecto. La mayoría de los viajeros llega pasando por Borjomi, situada a menos de una hora en coche hacia el nordeste.
 
-Ya en la ciudad, Rabati se alza sobre un terreno elevado en la orilla sur del Potsjovi. Desde el centro se puede ir a pie, aunque si lleva equipaje quizá prefiera un breve trayecto en taxi. En los mapas, la dirección figura como JXRG+V9V, pero suele ser más rápido escribir «Rabati Castle» en la aplicación de mapas.
+Ya en la ciudad, Rabati se alza sobre un terreno elevado en la orilla norte del Potsjovi. Desde el centro se puede ir a pie, aunque si lleva equipaje quizá prefiera un breve trayecto en taxi. En los mapas, la dirección figura como JXRG+V9V, pero suele ser más rápido escribir «Rabati Castle» en la aplicación de mapas.
 
 ## Cómo aprovechar la jornada
 

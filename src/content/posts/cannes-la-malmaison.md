@@ -39,7 +39,7 @@ tags:
 quickAnswer: La Malmaison on La Croisette in Cannes is a municipal art centre in a villa once tied to the Grand Hôtel, open daily from July to September and closed on Mondays the rest of the year. It's a quiet, air-conditioned stop for a rotating solo exhibition rather than a permanent collection, and most visits run 45 minutes to an hour. Go on a weekday morning right after the 10am opening if you want the rooms close to empty.
 faq:
   - q: What are La Malmaison's opening hours?
-    a: From October to June, Tuesday to Sunday, 10am–1pm and 2pm–6pm, closed on Mondays. From July to September it opens every day from 10am to 7pm. Last entry is 30 minutes before closing, and it shuts while exhibitions are being installed or taken down.
+    a: From October to June, Tuesday to Sunday, 10am–1pm and 2pm–6pm, closed on Mondays. From July to September it opens every day from 10am to 7pm. Last entry is 30 minutes before closing, and it shuts while exhibitions are being installed or taken down. It's also closed on 25 December and 1 January.
   - q: Is La Malmaison a permanent museum or a temporary exhibition space?
     a: It hosts a single rotating solo exhibition at a time, usually a 20th- or 21st-century artist, rather than a fixed permanent collection, so what's on view changes every few months.
   - q: How long should I plan to spend there?

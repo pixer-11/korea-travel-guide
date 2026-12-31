@@ -42,7 +42,7 @@ faq:
   - q: Where is City Books and how do I get there from Brighton station?
     a: It's at 23 Western Road, Hove BN3 1AF, just west of the Brighton boundary near Brunswick Square. From Brighton station, walk down Queen's Road to the Clock Tower and follow Western Road west for about 25 minutes. Hove station is about 15 minutes away on foot, and many local buses run along Western Road.
   - q: What are City Books' opening hours?
-    a: It opens 9:30am–5:30pm Monday to Saturday and 11am–4:30pm on Sunday. Hours can change around bank holidays, so check before a special trip.
+    a: It opens 9:30am–5:30pm Monday to Saturday and 11am–4:30pm on Sunday. The shop is closed on bank holidays.
   - q: How long should I spend there?
     a: About 30–45 minutes for an unhurried browse. Add an hour or two if you combine it with a walk through Brunswick Square and along the Hove seafront.
   - q: Can I order a book that isn't on the shelves?
@@ -51,10 +51,11 @@ faq:
     a: Brunswick Square and its Regency terraces are just south. So is the Regency Town House at 13 Brunswick Square, which opens on selected days. Hove Lawns, the seafront promenade, Adelaide Crescent and Palmeira Square are all within a few minutes' walk, and Church Road's shops continue to the west.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 ## A bookshop where Brighton turns into Hove
 
-Western Road changes its mind halfway along. At the Clock Tower end it is all chain shops, phone cases and crowds heading for Churchill Square. Keep walking west and the shopfronts narrow and the traffic eases. Somewhere past the city boundary the street turns into Hove.
+Western Road changes its mind halfway along. At the Clock Tower end it is all chain shops, phone cases and crowds heading for Churchill Square. Keep walking west and the shopfronts narrow and the traffic eases. Somewhere past the old Brighton boundary the street turns into Hove.
 
 City Books sits on this quieter stretch at number 23. It is a bookshop, plainly and completely, with no café or gift range advertised in its name. Reviewers rate it consistently highly, yet relatively few visitors to Brighton ever walk far enough west to find it.
 
@@ -91,7 +92,7 @@ Browsing in silence is fine. Nobody expects you to buy on your first visit, but 
 
 The hours are generous on weekdays. City Books opens at 9:30am Monday to Saturday and closes at 5:30pm. Sunday runs shorter, from 11am to 4:30pm, so a late Sunday lunch on the seafront can easily eat your window.
 
-The early weekday opening is worth knowing about. Get there at 9:30am and you can browse before your first coffee, then walk down to the beach while the rest of Brighton is still waking up. Hours can change around bank holidays and Christmas, so check before a special trip.
+The early weekday opening is worth knowing about. Get there at 9:30am and you can browse before your first coffee, then walk down to the beach while the rest of Brighton is still waking up. The shop is closed on bank holidays, and hours can change at Christmas, so check before a special trip.
 
 ## Brunswick Town, two minutes south
 

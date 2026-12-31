@@ -11,27 +11,19 @@ gallery:
     license: "foursquare"
     source: "https://foursquare.com/v/67a0a819a0992a3be8a1c72b"
 place:
-  id: "ChIJdSThCgAJYUgRiYiCv4Lo-9Q"
-  name: "Black Sheep Coffee"
-  address: "56-58 Ann St, Belfast BT1 4EG, UK"
+  id: ChIJdSThCgAJYUgRiYiCv4Lo-9Q
+  name: Black Sheep Coffee
+  address: 56-58 Ann St, Belfast BT1 4EG, UK
   rating: 4.3
   userRatingsTotal: 144
   priceLevel: 1
-  googleMapsUrl: "https://maps.google.com/?cid=15347115803451492489&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=15347115803451492489&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 54.5993776
   lng: -5.9254035
-  phone: "+44 28 9691 6312"
-  openingHours:
-    - "Monday: 6:45 AM – 7:30 PM"
-    - "Tuesday: 6:45 AM – 7:30 PM"
-    - "Wednesday: 6:45 AM – 7:30 PM"
-    - "Thursday: 6:45 AM – 7:30 PM"
-    - "Friday: 6:45 AM – 7:30 PM"
-    - "Saturday: 7:00 AM – 7:30 PM"
-    - "Sunday: 7:00 AM – 7:00 PM"
+  phone: +44 28 9691 6312
   busyness:
-    updated: 2026-10-01
+    updated: 2026-10-01T00:00:00.000Z
     weekdayBusy:
       - 8
     weekendQuiet:
@@ -44,25 +36,35 @@ place:
       - 15
       - 16
       - 17
-    venueId: "ven_51392d6f4c347643695969526755594a416743685453644a496843"
+    venueId: ven_51392d6f4c347643695969526755594a416743685453644a496843
+  openingHours:
+    - 'Monday: 6:30 AM – 8:30 PM'
+    - 'Tuesday: 6:30 AM – 8:30 PM'
+    - 'Wednesday: 6:30 AM – 8:30 PM'
+    - 'Thursday: 6:30 AM – 8:30 PM'
+    - 'Friday: 6:30 AM – 8:30 PM'
+    - 'Saturday: 7:00 AM – 8:30 PM'
+    - 'Sunday: 7:00 AM – 7:00 PM'
+  hoursSource: https://blacksheepcoffee.co.uk/blogs/locations/ann-street
 tags:
   - "belfast"
   - "trendy cafe"
 quickAnswer: "Black Sheep Coffee on Ann Street sits in Belfast city centre, between Cornmarket and the Albert Memorial Clock. It's a budget-friendly coffee chain known for serving robusta when most specialty cafés pour only arabica. On weekends it's quietest from 7am to 9am, and it's best avoided from 11am to 12pm and from 1pm to 6pm when the shopping crowds pile in."
 faq:
-  - q: "When is the quietest time to visit Black Sheep Coffee on Ann Street?"
-    a: "On weekends it's calmest between 7am and 9am. Avoid 11am to 12pm and 1pm to 6pm, its busiest stretches, when the city-centre shoppers arrive. The forecast shows no quiet window for weekdays, but it opens early, at 6:45am."
-  - q: "What are the opening hours?"
-    a: "6:45am to 7:30pm Monday to Friday, 7am to 7:30pm on Saturday and 7am to 7pm on Sunday."
-  - q: "How do I get there from City Hall?"
-    a: "Walk north up Donegall Place and turn right at Castle Place and Cornmarket onto Ann Street. The café is at 56-58 Ann St, about ten minutes from City Hall."
-  - q: "What makes Black Sheep Coffee different from other cafés?"
-    a: "The chain is known for championing good-quality robusta beans, which most specialty cafés avoid. Robusta has a heavier body and usually more caffeine than arabica, so it works especially well in milk drinks."
-  - q: "What's nearby?"
-    a: "From Ann Street the Entries (Pottinger's and Joy's) take you through to High Street. The Albert Memorial Clock and Victoria Square are a few minutes away, and the Cathedral Quarter and St George's Market are both within a short walk."
+  - q: When is the quietest time to visit Black Sheep Coffee on Ann Street?
+    a: On weekends it's calmest between 7am and 9am. Avoid 11am to 12pm and 1pm to 6pm, its busiest stretches, when the city-centre shoppers arrive. The forecast shows no quiet window for weekdays, but it opens early, at 6:30am.
+  - q: What are the opening hours?
+    a: 6:30am to 8:30pm Monday to Friday, 7am to 8:30pm on Saturday and 7am to 7pm on Sunday.
+  - q: How do I get there from City Hall?
+    a: Walk north up Donegall Place and turn right at Castle Place and Cornmarket onto Ann Street. The café is at 56-58 Ann St, about ten minutes from City Hall.
+  - q: What makes Black Sheep Coffee different from other cafés?
+    a: The chain is known for championing good-quality robusta beans, which most specialty cafés avoid. Robusta has a heavier body and usually more caffeine than arabica, so it works especially well in milk drinks.
+  - q: What's nearby?
+    a: From Ann Street the Entries (Pottinger's and Joy's) take you through to High Street. The Albert Memorial Clock and Victoria Square are a few minutes away, and the Cathedral Quarter and St George's Market are both within a short walk.
 aiGenerated: true
 draft: false
 photoless: true
+updatedDate: '2027-01-01'
 ---
 ## Robusta on Ann Street
 
@@ -82,7 +84,7 @@ The weekend opening hour is this branch's real advantage. Doors open at 7am on S
 
 From **11am to 12pm** and **1pm to 6pm** on weekends the picture changes. Shoppers heading between Cornmarket, Castle Court and Victoria Square treat Ann Street as a through route, and the counter fills up for most of the afternoon. If you need a table to work or plan your day, don't arrive in those windows.
 
-On weekdays the café opens even earlier, at **6:45am**. That makes it one of the more useful early stops in the centre if you're catching a morning train or starting a walking tour.
+On weekdays the café opens even earlier, at **6:30am**. That makes it one of the more useful early stops in the centre if you're catching a morning train or starting a walking tour.
 
 ## What to get at the counter
 
@@ -114,7 +116,7 @@ The café is in the compact core of the city, so you can walk to it from almost 
 - **From Grand Central Station:** it's the walk to City Hall plus the City Hall route above, about twenty minutes in total. Alternatively, take a Metro bus into the centre.
 - **By car:** the Victoria Square car park is the obvious multi-storey, just round the corner.
 
-Hours run 6:45am to 7:30pm Monday to Friday and 7am to 7:30pm on Saturday. Sunday is a little shorter: 7am to 7pm.
+Hours run 6:30am to 8:30pm Monday to Friday and 7am to 8:30pm on Saturday. Sunday is a little shorter: 7am to 7pm.
 
 ## Walking on from Ann Street
 

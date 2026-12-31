@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: madrid-plaza-mayor
-srcHash: 'd030959299bd'
+srcHash: 'e13bb3baebe3'
 title: 'Plaza Mayor: Guía de viaje de Madrid'
-description: 'La Plaza Mayor es la gran plaza porticada del siglo XVII de Madrid, en el distrito de Centro, a cinco minutos a pie al sur de la Puerta del Sol: merece la pena por su arquitectura y la estatua ecuestre de Felipe III, pero conviene comer en otro sitio, ya que los cafés de los soportales tienen precios pensados para turistas.'
-quickAnswer: 'La Plaza Mayor es la gran plaza porticada del siglo XVII de Madrid, en el distrito de Centro, a cinco minutos a pie al sur de la Puerta del Sol: merece la pena por su arquitectura y la estatua ecuestre de Felipe III, pero conviene comer en otro sitio, ya que los cafés de los soportales tienen precios pensados para turistas. Ve a primera hora de la mañana o después del anochecer para verla sin aglomeraciones; al mediodía está abarrotada.'
+description: 'La Plaza Mayor es la gran plaza porticada del siglo XVII de Madrid, en el distrito de Centro, a cinco minutos a pie al suroeste de la Puerta del Sol: merece la pena por su arquitectura y la estatua ecuestre de Felipe III, pero conviene comer en otro sitio, ya que los cafés de los soportales tienen precios pensados para turistas.'
+quickAnswer: 'La Plaza Mayor es la gran plaza porticada del siglo XVII de Madrid, en el distrito de Centro, a cinco minutos a pie al suroeste de la Puerta del Sol: merece la pena por su arquitectura y la estatua ecuestre de Felipe III, pero conviene comer en otro sitio, ya que los cafés de los soportales tienen precios pensados para turistas. Ve a primera hora de la mañana o después del anochecer para verla sin aglomeraciones; al mediodía está abarrotada.'
 faq:
   - q: ¿Cómo se llega a la Plaza Mayor en metro?
     a: Toma la Línea 1, 2 o 3 hasta la estación de Sol y camina unos cinco minutos por la Calle Mayor. Ópera (Líneas 2 y 5) también queda a un paseo corto desde el lado oeste.
@@ -22,7 +22,7 @@ faq:
 
 Sales de las calles estrechas del viejo Madrid y, de pronto, los edificios se apartan y el cielo se abre sobre una amplia plaza rectangular, cerrada por los cuatro costados con fachadas uniformes de ladrillo rojo oscuro y tejados de pizarra gris, tres plantas de balcones de hierro forjado apiladas sobre unos soportales de piedra continuos. La Plaza Mayor se construyó para impresionar, y cuatro siglos después lo sigue consiguiendo.
 
-En el centro se alza una estatua ecuestre de bronce de Felipe III, el rey que ordenó su construcción a principios del siglo XVII, con las riendas en la mano, contemplando todo lo que ocurre abajo: artistas callejeros pintados de dorado, caricaturistas, un pequeño grupo fotografiando la Casa de la Panadería, con sus frescos en el lado norte, cuya fachada está cubierta de figuras mitológicas pintadas que se restauraron tan recientemente como en los años noventa.
+En el centro se alza una estatua ecuestre de bronce de Felipe III, el rey que en 1617 ordenó terminar la plaza, con las riendas en la mano, contemplando todo lo que ocurre abajo: artistas callejeros pintados de dorado, caricaturistas, un pequeño grupo fotografiando la Casa de la Panadería, con sus frescos en el lado norte, cuya fachada está cubierta de figuras mitológicas pintadas que se restauraron tan recientemente como en los años noventa.
 
 ## Cómo llegar
 

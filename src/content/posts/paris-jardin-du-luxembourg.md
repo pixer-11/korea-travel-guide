@@ -49,7 +49,7 @@ faq:
     a: A walking loop past the main statues, the Grand Bassin, and the Medici Fountain takes about an hour. Bring a book or claim a green chair and you can easily spend half a day.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 Sixty acres of formal French garden sit behind the Palais du Luxembourg, laid out in the 1610s for Marie de Medici and still run on the same geometric logic four centuries later. Straight gravel allées converge on a central octagonal basin. Chestnut and lime trees are pruned into pattern, not left to sprawl. It reads less like a park you wander into and more like a plan you walk through.
@@ -76,7 +76,7 @@ Tennis courts, a puppet theatre (the Théâtre du Luxembourg), and a bandstand f
 
 ## Claiming a chair
 
-The park's signature move is its green metal chairs, scattered loosely rather than bolted down, free to drag wherever the sun or shade suits you. Locals and tourists alike treat this as one of the only truly unstructured things you can do here.
+The park's signature move is its green metal chairs, scattered loosely rather than bolted down, free to drag into sun or shade, as long as they stay off the lawns. Locals and tourists alike treat this as one of the only truly unstructured things you can do here.
 
 - Pull a chair to the edge of the Grand Bassin for the classic view.
 - Move one under the chestnut trees near the tennis courts if the day is hot.
@@ -90,7 +90,7 @@ Arrive at or near opening and you'll share the paths mostly with joggers and loc
 
 ## Eating and resting without leaving
 
-There's no need to exit for food. A handful of kiosks inside the gates sell coffee, crepes, and sandwiches, and there are proper cafe terraces near the tennis courts and by the main entrance on Boulevard Saint-Michel. Picnicking on the open lawns (rather than the ornamental ones roped off with signs) is allowed and common on warm days, so a baguette and cheese from a nearby rue de Vaugirard shop works just as well as a kiosk crepe.
+There's no need to exit for food. A handful of kiosks inside the gates sell coffee, crepes, and sandwiches, and there are proper cafe terraces near the tennis courts and by the main entrance on Boulevard Saint-Michel. The garden's rules forbid walking, sitting or picnicking on the lawns, although one or more of the three Observatoire lawns may be open, as the signs at their ends show. If you bring a baguette and cheese from a nearby rue de Vaugirard shop, a chair off the grass is the sure place to eat it.
 
-Restrooms are marked and maintained near the main entrances; there's usually a small fee, so keep a coin or two on hand.
+Free public toilets are available in small chalets in the garden.
 

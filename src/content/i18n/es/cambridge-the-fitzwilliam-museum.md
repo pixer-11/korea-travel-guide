@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cambridge-the-fitzwilliam-museum
-srcHash: '6ebfff51d666'
+srcHash: 'ab55ca2658e3'
 title: 'Museo Fitzwilliam: guía de viaje de Cambridge (4.7★)'
 description: El Museo Fitzwilliam, que alberga el arte y las antigüedades de la Universidad de Cambridge, se encuentra en Trumpington Street, a 10 minutos a pie al sur del King's College. Con una valoración de 4.7★ (9,491 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: En Trumpington Street, a 10 minutos a pie al sur del King's College, se alza el Museo Fitzwilliam (Fitzwilliam Museum), donde la Universidad de Cambridge reúne sus colecciones de arte y antigüedades. Conviene reservar entre dos y tres horas para la visita. Tenga en cuenta que cierra los lunes y que los domingos no abre hasta el mediodía. Los fines de semana, entre las 11am y las 5pm, es cuando más gente acude, así que es mejor evitar esa franja. Las salas están más tranquilas si llega el sábado a las 10am, a la hora de apertura, o si lo visita cualquier día entre martes y viernes.
@@ -62,6 +62,6 @@ En las calles cercanas cuesta mucho aparcar, por lo que, si llega en coche, lo m
 En las inmediaciones, y todo ello a pie:
 
 - **Peterhouse:** el colegio más antiguo de Cambridge, justo al lado
-- **Museo Polar (Polar Museum)**, del Scott Polar Research Institute: a pocos minutos, en Lensfield Road
+- **Museo Polar (Polar Museum)**, del Scott Polar Research Institute: a pocos minutos, en Lensfield Road; abre de martes a sábado, pero cierra por Navidad desde el 19 de diciembre de 2026 hasta su reapertura el 9 de enero de 2027
 - **Jardín Botánico de la Universidad de Cambridge (Cambridge University Botanic Garden):** a unos 10 minutos hacia el sur
 - **Capilla del King's College (King's College Chapel):** a unos 10 minutos hacia el norte por King's Parade

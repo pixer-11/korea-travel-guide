@@ -26,28 +26,20 @@ gallery:
 place:
   id: ChIJgUe1VRdsEg0R5W0e512gneQ
   name: Catedral de Sevilla
-  address: 'Av. de la Constitución, s/n, Casco Antiguo, 41004 Sevilla, Spain'
+  address: Av. de la Constitución, s/n, Casco Antiguo, 41004 Sevilla, Spain
   rating: 4.8
   userRatingsTotal: 61772
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=16473499337161076197&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=16473499337161076197&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 37.3858247
   lng: -5.9931068
   phone: +34 954 21 49 71
-  openingHours:
-    - 'Monday: 11:00 AM – 6:00 PM'
-    - 'Tuesday: 11:00 AM – 6:00 PM'
-    - 'Wednesday: 11:00 AM – 6:00 PM'
-    - 'Thursday: 11:00 AM – 6:00 PM'
-    - 'Friday: 11:00 AM – 6:00 PM'
-    - 'Saturday: 11:00 AM – 6:00 PM'
-    - 'Sunday: 2:30 – 7:00 PM'
   busyness:
     updated: '2026-12-28'
     weekendQuiet:
       - 18
     venueId: ven_51656e67323135653057355230674573645256316555674a496843
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - seville
   - Seville Cathedral and Giralda
@@ -60,31 +52,18 @@ quickAnswer: >-
   hours before closing makes a real difference.
 faq:
   - q: How much time should I plan for the visit?
-    a: >-
-      Budget 1.5–2 hours for the whole visit, including around 30–45 minutes for
-      the Giralda tower climb if you want to linger at the viewing gallery.
+    a: Budget 1.5–2 hours for the whole visit, including around 30–45 minutes for the Giralda tower climb if you want to linger at the viewing gallery.
   - q: When is the quietest time to visit?
-    a: >-
-      Right at opening is calmest, and the last two hours before closing are the
-      other reliable low-crowd window. Midday, especially May–October, is
-      busiest.
+    a: Right at opening is calmest, and the last two hours before closing are the other reliable low-crowd window. Midday, especially May–October, is busiest.
   - q: How do I get to the cathedral by public transport?
-    a: >-
-      Take the T1 tram to Puerta de Jerez or Prado de San Sebastián, both about
-      a 5–10 minute walk away, or walk roughly 25 minutes from Santa Justa train
-      station.
+    a: Take the T1 tram to Archivo de Indias, right by the cathedral, or walk roughly 25 minutes from Santa Justa train station.
   - q: Do I need to book tickets in advance?
-    a: >-
-      It's strongly recommended. A timed-entry ticket bought online lets you
-      skip the walk-up line, and this is one of Spain's most-visited
-      attractions.
+    a: It's strongly recommended. A timed-entry ticket bought online lets you skip the walk-up line, and this is one of Spain's most-visited attractions.
   - q: What else is nearby?
-    a: >-
-      The Real Alcázar, Archivo de Indias, and Plaza de España are all within
-      easy walking distance, making this area a natural full-day itinerary.
+    a: The Real Alcázar, Archivo de Indias, and Plaza de España are all within easy walking distance, making this area a natural full-day itinerary.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-29'
+updatedDate: '2027-01-01'
 ---
 You feel the scale before you understand it. Walking down Avenida de la Constitución, the cathedral's flying buttresses and pinnacles rise over the orange trees of the Patio de los Naranjos, and the sheer footprint of the building, officially the largest Gothic cathedral in the world by volume, makes the surrounding plaza feel small. Locals still call the bell tower "la Giralda," a name that gives away the building's real history: this was the minaret of the Almohad mosque that stood here before the Christian reconquest, and the cathedral that replaced it in the 15th century was built specifically, according to the chapter's own founding statement, so grand that "those who see it built will think we were mad."
 
@@ -100,16 +79,16 @@ Instead of stairs, the tower has a ramp, sloped switchbacks originally built so 
 
 ## Getting there
 
-The cathedral sits in the Casco Antiguo, right next to the Real Alcázar and a short walk from Plaza de España and the Archivo de Indias, so most visitors fold all three into one day in this part of the city. There's no metro stop directly beneath it, but Puerta de Jerez and Prado de San Sebastián are the nearest tram stops on the T1 line, both a five-to-ten-minute walk away.
+The cathedral sits in the Casco Antiguo, right next to the Real Alcázar and a short walk from Plaza de España and the Archivo de Indias, so most visitors fold all three into one day in this part of the city. There's no metro stop directly beneath it, but the T1 tram stops at Archivo de Indias, right by the cathedral.
 
 If you're coming by regional or high-speed train, Santa Justa station is about a 25-minute walk or a short taxi ride.
 
 ## When to go
 
-Right at opening is consistently the calmest time to be inside. The cathedral opens at 11am from Monday to Saturday and at 2:30pm on Sunday. If mornings don't work, the final couple of hours before closing are the other reliable lull, once day-trip groups have moved on. Avoid midday in high season (roughly May through October) when both heat outside and crowds inside peak together. Seville's summer heat is genuinely brutal by early afternoon, which is one more reason to front-load your visit.
+Right at opening is consistently the calmest time to be inside. From September to June, visits start at 10:45am or 11am depending on the month and end at 6pm Monday to Saturday, and on Sundays they run from 2:30pm to 6pm or 7pm. In July and August the doors open at 9:30am Monday to Saturday and 12:30pm on Sundays. If mornings don't work, the final couple of hours before closing are the other reliable lull, once day-trip groups have moved on. Avoid midday in high season (roughly May through October) when both heat outside and crowds inside peak together. Seville's summer heat is genuinely brutal by early afternoon, which is one more reason to front-load your visit.
 
 ## How to visit like a local
 
-Buy your timed-entry ticket online in advance rather than joining the walk-up line at the door. This is one of the most-reviewed attractions in Spain, and the ticket window queue can eat 30–45 minutes you don't need to lose. Entry is via the Patio de los Naranjos on the north side, not through the main Puerta de la Asunción facade facing the plaza.
+Buy your timed-entry ticket online in advance rather than joining the walk-up line at the door. This is one of the most-reviewed attractions in Spain, and the ticket window queue can eat 30–45 minutes you don't need to lose. With an online ticket you go in through the Puerta del Lagarto, and to buy at the ticket office you use the Puerta del Príncipe.
 
 Dress with shoulders and knees covered, as it remains an active church, and speak quietly. Mass and prayer still happen here on a regular schedule, and some chapels close to sightseeing during services. Payment for tickets is by card as much as cash these days, and there's no tipping expected inside. The most common visitor mistake is treating the Giralda and the cathedral as a quick 20-minute stop: the ramp climb alone takes real time, and rushing means missing the choir stalls, the sacristy's Murillo and Zurbarán paintings, and the treasury. Save at least ninety unhurried minutes for the whole complex.

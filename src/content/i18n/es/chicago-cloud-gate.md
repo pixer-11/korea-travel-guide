@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: chicago-cloud-gate
-srcHash: '0faddc3287c7'
+srcHash: '983ee598c00f'
 title: 'Cloud Gate: Guía de Viaje de Chicago'
-description: Cloud Gate —conocida universalmente como "The Bean" (el frijol)— se encuentra en AT&T Plaza, en la esquina noroeste de Millennium Park, 201 E Randolph St.
-quickAnswer: Cloud Gate —conocida universalmente como "The Bean" (el frijol)— se encuentra en AT&T Plaza, en la esquina noroeste de Millennium Park, 201 E Randolph St. Es gratuita y está abierta de 6 a.m. a 11 p.m., al igual que el resto de Millennium Park. Para evitar las multitudes, lo mejor es visitarla temprano por la mañana o después del atardecer. Dedícale entre 20 y 30 minutos, más si quieres tomar fotos bajo la parte cóncava inferior, el "omphalos".
+description: Cloud Gate —conocida universalmente como "The Bean" (el frijol)— se encuentra en Grainger Plaza (antes AT&T Plaza), en la esquina noroeste de Millennium Park, 201 E Randolph St.
+quickAnswer: Cloud Gate —conocida universalmente como "The Bean" (el frijol)— se encuentra en Grainger Plaza (antes AT&T Plaza), en la esquina noroeste de Millennium Park, 201 E Randolph St. Es gratuita y está abierta de 6 a.m. a 11 p.m., al igual que el resto de Millennium Park. Para evitar las multitudes, lo mejor es visitarla temprano por la mañana o después del atardecer. Dedícale entre 20 y 30 minutos, más si quieres tomar fotos bajo la parte cóncava inferior, el "omphalos".
 faq:
   - q: ¿Hay que pagar entrada para ver Cloud Gate?
     a: No. Es una escultura pública gratuita al aire libre en Millennium Park, que abre todos los días de 6 a.m. a 11 p.m.
@@ -26,9 +26,9 @@ La superficie espejada refleja y distorsiona el horizonte de Chicago, incluidos 
 
 ## Cómo llegar
 
-Cloud Gate se encuentra en AT&T Plaza, en la sección noroeste de Millennium Park, justo en 201 E Randolph St, Chicago, IL 60602. La estación de tren de cercanías más cercana es Millennium Station, en la línea Metra Electric, prácticamente debajo del parque, pero para el servicio regular de metro ("L"), toma la línea Red hasta Lake, la Blue hasta Washington o las líneas Brown, Green, Orange, Pink o Purple hasta Washington/Wabash. Desde cualquiera de estas estaciones hay entre cinco y diez minutos a pie hacia el este.
+Cloud Gate se encuentra en Grainger Plaza, en la sección noroeste de Millennium Park, justo en 201 E Randolph St, Chicago, IL 60602. La estación de tren de cercanías más cercana es Millennium Station, en la línea Metra Electric, prácticamente debajo del parque, pero para el servicio regular de metro ("L"), toma la línea Red hasta Lake, la Blue hasta Washington o las líneas Brown, Green, Orange, Pink o Purple hasta Washington/Wabash. Desde cualquiera de estas estaciones hay entre cinco y diez minutos a pie hacia el este.
 
-Varias rutas de autobús del centro circulan por Michigan Avenue y Randolph Street, a una o dos cuadras. Si vas en auto, el Millennium Park Garage, debajo del parque sobre Michigan Avenue, es la opción de estacionamiento más conveniente, con entradas por Columbus Drive y Monroe Street. La escultura se alcanza con una caminata llana y totalmente accesible desde cualquiera de estos puntos: no hay que subir escaleras para llegar a la plaza.
+Varias rutas de autobús del centro circulan por Michigan Avenue y Randolph Street, a una o dos cuadras. Si vas en auto, el Millennium Park Garage, en 5 S. Columbus Drive, y el Grant Park North Garage, en 25 N. Michigan Avenue, son opciones convenientes para estacionar. La escultura se alcanza con una caminata llana y totalmente accesible desde cualquiera de estos puntos: no hay que subir escaleras para llegar a la plaza.
 
 ## Qué ver y hacer
 
@@ -48,6 +48,6 @@ Si te importa conseguir una foto concreta sin obstáculos, llegar justo cuando a
 
 ## Cerca de allí y consejos
 
-Millennium Park es grande, así que usa calzado cómodo para caminar si vas a combinar Cloud Gate con la fuente, el pabellón y el Lurie Garden, justo al sur. Los baños y un centro de visitantes se encuentran en el área de McCormick Tribune Plaza del parque. Como la superficie es de acero pulido, muestra huellas y manchas al instante; por lo general se desaconseja tocarla, y los equipos de mantenimiento la limpian con regularidad, así que no te sorprenda verla acordonada brevemente para su pulido.
+Millennium Park es grande, así que usa calzado cómodo para caminar si vas a combinar Cloud Gate con la fuente, el pabellón y el Lurie Garden, justo al sur. Los baños del edificio Park Shop permanecen abiertos durante el horario del parque, mientras que los situados junto al Jay Pritzker Pavilion están cerrados por obras, sin fecha de reapertura anunciada. El parque cuenta además con un Welcome Center. Como la superficie es de acero pulido, muestra huellas y manchas al instante; por lo general se desaconseja tocarla, y los equipos de mantenimiento la limpian con regularidad, así que no te sorprenda verla acordonada brevemente para su pulido.
 
-Confirma antes de tu visita si hay algún cierre por eventos estacionales en AT&T Plaza, ya que la plaza ocasionalmente alberga pistas de hielo o montajes de festivales que pueden limitar el acceso a la zona inmediata.
+Confirma antes de tu visita si hay algún cierre por eventos estacionales en Grainger Plaza, ya que la plaza ocasionalmente alberga pistas de hielo o montajes de festivales que pueden limitar el acceso a la zona inmediata.

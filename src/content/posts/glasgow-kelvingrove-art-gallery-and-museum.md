@@ -72,7 +72,7 @@ faq:
     a: Kelvingrove Park is right behind it, and the University of Glasgow and its Hunterian Museum are just up the hill. The Finnieston restaurant strip is on Argyle Street, and the Riverside Museum is a walk down the River Kelvin.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 
 ## Red sandstone and a hall full of heads
@@ -95,7 +95,7 @@ The collection mixes art and natural history on purpose. Painting galleries sit 
 
 Timing makes a big difference here. The typical foot-traffic pattern is clear. On weekdays it's calmest from opening until noon, and again from 4pm to 5pm. Try not to arrive on a Saturday or Sunday after 12pm, because from then until the 5pm close the halls fill with families and the Dalí room gets crowded.
 
-Watch the opening times. It opens at 10am Monday to Thursday and on Saturday, but at 11am on Friday and Sunday. That makes a Tuesday or Wednesday at 10am the best slot for an empty Centre Hall. Hours can change around holidays, so check Glasgow Life's official site before you go.
+Watch the opening times. It opens at 10am Monday to Thursday and on Saturday, but at 11am on Friday and Sunday. That makes a Tuesday or Wednesday at 10am the best slot for an empty Centre Hall. It closes for several days around Christmas and New Year (24 to 26 December and 31 December to 2 January in the 2026/27 season), so check Glasgow Life's official site if you're coming then.
 
 ## Moving through Kelvingrove like a regular
 

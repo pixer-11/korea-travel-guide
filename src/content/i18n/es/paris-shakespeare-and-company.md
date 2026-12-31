@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: paris-shakespeare-and-company
-srcHash: '3bfa7213c339'
+srcHash: 'a760f8c5325b'
 title: 'Shakespeare and Company: guía de viaje de París (4.6★)'
 description: En el número 37 de la Rue de la Bûcherie, en el distrito 5 de París, se encuentra Shakespeare and Company, la librería en lengua inglesa que, desde la orilla izquierda, mira a Notre-Dame al otro lado del Sena. Con una valoración de 4.6★ (26,124 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
 quickAnswer: 'En el número 37 de la Rue de la Bûcherie, en el distrito 5 de París, se encuentra Shakespeare and Company, la librería en lengua inglesa que, desde la orilla izquierda, mira a Notre-Dame al otro lado del Sena. Los momentos más tranquilos son las mañanas de entre semana, de 10am a 12pm. Los sábados conviene ir entre las 10am y las 11am. Evite las tardes del fin de semana a partir de la 1pm: es cuando más gente hay y a menudo se forma cola en la puerta.'
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cómo se llega a Shakespeare and Company?
     a: La dirección es 37 Rue de la Bûcherie, 75005 Paris. Las paradas más cercanas son Saint-Michel (línea 4 del metro), Saint-Michel Notre-Dame (RER B y C) y Maubert–Mutualité (línea 10 del metro). Desde cualquiera de ellas se llega a pie en pocos minutos.
   - q: ¿Cuál es el horario?
-    a: Abre de lunes a miércoles de 10am a 8pm, de jueves a sábado de 10am a 9pm y los domingos de 12pm a 7pm. Los encuentros con autores pueden adelantar la hora de cierre. Como el horario puede variar en días festivos, consulte la web de la librería antes de ir.
+    a: Abre de lunes a miércoles de 10am a 8pm, de jueves a sábado de 10am a 9pm y los domingos de 12pm a 7pm. Los encuentros con autores pueden adelantar la hora de cierre. Como el horario puede variar en días festivos, consulte la web de la librería antes de ir. Cierra el 25 de diciembre y algunos festivos de mayo.
   - q: ¿Se pueden hacer fotos en el interior?
     a: Dentro hay carteles que piden a los visitantes que no hagan fotos, así que es mejor fotografiar la fachada desde fuera. Si compra un libro, pida en caja que le pongan el sello de la librería.
   - q: ¿Qué más hay cerca?

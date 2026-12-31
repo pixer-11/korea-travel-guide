@@ -73,32 +73,18 @@ quickAnswer: >-
   justice.
 faq:
   - q: How long should I spend at Museo Egizio?
-    a: >-
-      Plan on two to three hours for a proper visit; enthusiasts of Egyptology
-      can easily fill half a day given the depth of the papyrus and tomb
-      collections.
+    a: Plan on two to three hours for a proper visit; enthusiasts of Egyptology can easily fill half a day given the depth of the papyrus and tomb collections.
   - q: Do I need to book tickets in advance?
-    a: >-
-      Yes, booking a timed-entry slot online is strongly recommended given how
-      popular the museum is; it lets you bypass the walk-up ticket queue.
+    a: Yes, booking a timed-entry slot online is strongly recommended given how popular the museum is; it lets you bypass the walk-up ticket queue.
   - q: What is the best time of day to avoid crowds?
-    a: >-
-      Aim for right at opening, ideally on a weekday; on weekends it is busy
-      from 11am until closing.
+    a: Aim for right at opening, ideally on a weekday; on weekends it is busy from 11am until closing.
   - q: Is Museo Egizio closed on any particular day?
-    a: >-
-      No, Museo Egizio is open every day of the week, including Mondays. Monday
-      hours are shorter than the rest of the week (9am–2pm rather than into the
-      evening), so plan accordingly, and always confirm current hours on the
-      official website before your trip since they can change seasonally.
+    a: Only on 25 December. The rest of the year Museo Egizio is open every day of the week, including Mondays. Monday hours are shorter than the rest of the week (9am–2pm rather than into the evening), so plan accordingly, and always confirm current hours on the official website before your trip since they can change seasonally.
   - q: How do I get to Museo Egizio from the train station?
-    a: >-
-      It's about a 15-20 minute walk from either Porta Nuova or Porta Susa
-      station, or a short ride on the GTT bus network into the historic centre
-      near Piazza Castello.
+    a: It's about a 15-20 minute walk from either Porta Nuova or Porta Susa station, or a short ride on the GTT bus network into the historic centre near Piazza Castello.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-29'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
@@ -124,7 +110,7 @@ With a 4.7 rating built on tens of thousands of reviews, this is one of Turin's 
 
 ## How to visit like a local
 
-Book your ticket online in advance with a timed entry slot. This is standard practice for Turin's major museums now, and it lets you skip the walk-up ticket line entirely. Payment inside is by card as much as cash, and there's no tipping expectation in an Italian state or civic museum context. Note the museum is open every day of the week, including Mondays, though Monday hours differ from the rest of the week, so if you want the full experience, plan your visit for Tuesday through Sunday, and always double-check current opening days and hours on the official site before you go, since these do shift seasonally.
+Book your ticket online in advance with a timed entry slot. This is standard practice for Turin's major museums now, and it lets you skip the walk-up ticket line entirely. Travel light: suitcases, trolley bags and large backpacks aren't allowed in, and at the start of 2027 there was no cloakroom because of building work. Payment inside is by card as much as cash, and there's no tipping expectation in an Italian state or civic museum context. Note the museum is open every day of the week, including Mondays, though Monday hours differ from the rest of the week, so if you want the full experience, plan your visit for Tuesday through Sunday, and always double-check current opening days and hours on the official site before you go, since these do shift seasonally.
 
 The mistake most first-time visitors make is treating this like a quick photo-stop between the Egyptian obelisk outside and Piazza Castello nearby; the collection is dense enough that rushing it means missing the Tomb of Kha, which is easy to overlook if you're moving fast. Wear a layer you can take off. The galleries are climate-controlled and can run cool.
 

@@ -25,25 +25,14 @@ gallery:
 place:
   id: ChIJTfWAeyGKMW0RPleuecV8uAk
   name: Cardboard Cathedral
-  address: >-
-    234 Hereford Street, Christchurch Central City, Christchurch 8011, New
-    Zealand
+  address: 234 Hereford Street, Christchurch Central City, Christchurch 8011, New Zealand
   rating: 4.4
   userRatingsTotal: 2207
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=700446929647982398&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=700446929647982398&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: -43.532340399999995
   lng: 172.6430484
   phone: +64 3 366 0046
-  openingHours:
-    - 'Monday: 9:00 AM – 4:00 PM'
-    - 'Tuesday: 9:00 AM – 4:00 PM'
-    - 'Wednesday: 9:00 AM – 4:00 PM'
-    - 'Thursday: 9:00 AM – 4:00 PM'
-    - 'Friday: 9:00 AM – 4:00 PM'
-    - 'Saturday: 9:00 AM – 4:00 PM'
-    - 'Sunday: 9:00 AM – 3:00 PM'
   busyness:
     updated: 2026-10-22T00:00:00.000Z
     weekendQuiet:
@@ -56,29 +45,25 @@ place:
       - 11
       - 12
     venueId: ven_6b41753856636575656c505230574d4b477965415766544a496843
+  hoursOmitted: Hours depend on the services, see the guide
 tags:
   - christchurch
   - Cardboard Cathedral
-quickAnswer: >-
-  The Cardboard Cathedral sits on Hereford Street in Christchurch Central City,
-  on the edge of Latimer Square, a short walk east of Cathedral Square. It's the
-  interim Anglican cathedral built after the 2011 earthquake, and on weekends
-  it's calmest from 1pm to 4pm (Sunday closes at 3pm). Avoid weekend mornings
-  between 9am and 1pm, its busiest stretch.
+quickAnswer: The Cardboard Cathedral sits on Hereford Street in Christchurch Central City, on the edge of Latimer Square, a short walk east of Cathedral Square. It's the interim Anglican cathedral built after the 2011 earthquake, and on weekends it's calmest from 1pm to 4pm. Avoid weekend mornings between 9am and 1pm, its busiest stretch.
 faq:
   - q: When is the quietest time to visit the Cardboard Cathedral?
-    a: On weekends it's calmest from 1pm to 4pm, though Sunday closes at 3pm. Weekend mornings from 9am to 1pm are the busiest, partly because Sunday services fall then.
+    a: On weekends it's calmest from 1pm to 4pm. Weekend mornings from 9am to 1pm are the busiest, partly because Sunday services fall then.
   - q: How long should I spend there?
     a: Allow 30–45 minutes to see the tube structure, the stained-glass triangle and the nave. Stay longer if a concert or service is on.
   - q: What are the opening hours?
-    a: 9am–4pm Monday to Saturday and 9am–3pm on Sunday. Services and events can change this, so check the official site before you go.
+    a: From Monday to Saturday it opens at 9am and closes at 4pm, or after the evening service if that's later. On Sunday it opens at 7:30am and closes after the 5pm service. Events can change this, so check the official site before you go.
   - q: How do I get to the Cardboard Cathedral?
     a: It's at 234 Hereford Street on Latimer Square, an easy walk east of Cathedral Square along Hereford Street. The central Bus Interchange is about fifteen minutes away on foot.
   - q: What's nearby?
     a: Latimer Square is next door. ChristChurch Cathedral in Cathedral Square, the Canterbury Earthquake National Memorial on Oxford Terrace and the Quake City exhibition are all within walking distance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-01'
 ---
 ## A church you can read from the footpath
 
@@ -96,11 +81,11 @@ Look back toward the entrance for the stained-glass triangle. Its coloured panes
 
 ## Timing your visit around services
 
-It opens 9am–4pm Monday to Saturday, and 9am–3pm on Sunday. Church hours shift for services, special events and holidays, so check the cathedral's official site before you plan around a specific time.
+It opens at 9am from Monday to Saturday and closes at 4pm, or after the evening service if that's later. On Sunday it opens at 7:30am and closes after the 5pm service. Church hours shift for services, special events and holidays, so check the cathedral's official site before you plan around a specific time.
 
 Weekend crowds follow a clear pattern:
 
-- **Quietest:** 1pm–4pm on weekends. On Sunday that window ends at the 3pm close.
+- **Quietest:** 1pm–4pm on weekends.
 - **Busiest:** 9am–1pm on weekends. Sunday worship falls in this window, so expect pews in use.
 - **Weekdays:** no forecast data, so arrive with time to spare.
 

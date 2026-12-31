@@ -66,7 +66,7 @@ faq:
   - q: Where exactly is the Hong Kong Palace Museum?
     a: On Museum Drive in the West Kowloon Cultural District, next to M+, about a 10 to 15 minute walk from Kowloon or Austin MTR stations.
   - q: What are the opening hours?
-    a: 10am to 6pm Wednesday, Thursday and Sunday; 10am to 8pm Friday and Saturday; 10am to 6pm Monday; closed all day Tuesday.
+    a: 10am to 6pm Wednesday, Thursday and Sunday; 10am to 8pm Friday and Saturday; 10am to 6pm Monday; closed all day Tuesday. On public holidays it stays open until 8pm, Tuesdays included, and it closes on the first two days of the Lunar New Year.
   - q: When is it quietest?
     a: Friday from 6pm to 7pm is a good time for a quieter visit. On Saturday the busiest stretch runs from noon to 7pm, and on Sunday from noon until closing time at 6pm, so avoid those hours if you can.
   - q: How long should I plan to spend there?
@@ -74,7 +74,7 @@ faq:
   - q: How do I get there without a car?
     a: Walk 10 to 15 minutes from Kowloon or Austin MTR stations, or take the Star Ferry from Central or Wan Chai and walk or taxi the rest of the way.
 aiGenerated: true
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 
 ## Getting your bearings

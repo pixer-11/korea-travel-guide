@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: edinburgh-one-o-clock-gun
-srcHash: '89ee99c12a1e'
+srcHash: '35f3f7f7c510'
 title: 'El cañonazo de la una (One O''Clock Gun): guía de viaje de Edimburgo (4.6★)'
 description: 'Desde la batería de Mills Mount, dentro del castillo de Edimburgo y en lo alto de la Royal Mile, en el casco antiguo, se dispara el One O''Clock Gun a la 1 de la tarde todos los días salvo los domingos, el Viernes Santo y el día de Navidad. 4.6★ (239 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Todos los días a la 1 de la tarde, salvo los domingos, el Viernes Santo y el día de Navidad, se dispara el One O'Clock Gun desde la batería de Mills Mount (Mills Mount Battery). Está dentro del castillo de Edimburgo, en lo alto de la Royal Mile, en pleno casco antiguo (Old Town). Para presenciar el disparo hay que estar dentro del castillo con entrada, y como el muro de la batería se llena antes de la una, conviene llegar con antelación. Si solo quiere oírlo, puede hacerlo gratis desde los jardines de Princes Street, al pie de la roca.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Con cuánta antelación conviene llegar a la batería de Mills Mount?
     a: Bastante antes de la 1 de la tarde. La gente se apuesta pronto en el parapeto, y quien llega justo antes de la hora suele acabar viéndolo detrás de la multitud.
   - q: ¿Cómo se llega al castillo de Edimburgo desde la estación de Waverley?
-    a: Hay un paseo empinado de 10–15 minutos. Suba por las escaleras de Waverley o por Cockburn Street hasta la Royal Mile y, desde allí, ascienda por Castlehill hasta la explanada.
+    a: Hay un paseo empinado de 10–15 minutos. Suba por Cockburn Street hasta la Royal Mile y, desde allí, ascienda por Castlehill hasta la explanada.
   - q: ¿Qué hay cerca para visitar después del disparo?
     a: El resto del castillo, con las Joyas de la Corona y el Gran Salón. Al otro lado de las puertas se encuentran la Royal Mile, la Camera Obscura, el Scotch Whisky Experience y el Grassmarket, y algo más lejos, la bola horaria de Calton Hill.
 ---

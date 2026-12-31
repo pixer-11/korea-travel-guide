@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: siem-reap-baphuon-temple
-srcHash: 'f3b74e1f3ad7'
+srcHash: '2c60526bfe00'
 title: 'Templo de Baphuon: Guía de Viaje de Siem Reap (4.7★)'
 description: 'El templo de Baphuon se encuentra dentro de Angkor Thom, justo al norte del Bayon y a poca distancia a pie de la Terraza de los Elefantes, abierto todos los días de 7:30 a 17:30. 4.7★ (2,239 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El templo de Baphuon se encuentra dentro de Angkor Thom, justo al norte del Bayon y a poca distancia a pie de la Terraza de los Elefantes, abierto todos los días de 7:30 a 17:30. Recibe menos visitantes que Angkor Wat o el Bayon, así que conviene ir justo a la hora de apertura o al final de la tarde para tener la terraza superior casi para uno solo. Conviene reservar entre 30 y 45 minutos, incluida la empinada subida, y llevar calzado con buen agarre.
@@ -36,7 +36,7 @@ El recinto abre todos los días de 7:30 a 17:30, de modo que aunque se entre tem
 
 La subida es el punto central de la visita. No se permite el acceso a la terraza superior a los menores de 12 años ni a las mujeres embarazadas. Una empinada escalera de madera con pasamanos, añadida por seguridad y notablemente menos exigente que los escalones de piedra originales, conduce hasta la terraza superior por la fachada occidental.
 
-Desde allí, la vista se abre sobre las copas de los árboles de Angkor Thom hacia los rostros de piedra del Bayon, visibles a lo lejos. En el segundo nivel, conviene buscar los relieves del Buda reclinado incorporados en el muro occidental siglos después de la construcción hindú original, un testimonio físico del paso de Angkor del hinduismo al budismo.
+Desde allí, la vista se abre sobre las copas de los árboles de Angkor Thom hacia los rostros de piedra del Bayon, visibles a lo lejos. En el segundo nivel, conviene buscar el enorme Buda reclinado, de unos 70 metros de largo, incorporado en el muro occidental siglos después de la construcción hindú original, un testimonio físico del paso de Angkor del hinduismo al budismo.
 
 Conviene calcular:
 

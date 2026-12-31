@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: new-york-chelsea-market
-srcHash: '269bee25383e'
+srcHash: '8e23080282b2'
 title: 'Chelsea Market: Guía de viaje de Nueva York (4.6★)'
 description: 'Chelsea Market es una antigua fábrica de galletas del siglo XIX en la Novena Avenida de Manhattan, hoy convertida en un pasaje cubierto de puestos de comida, panaderías y pequeñas tiendas que ocupa toda una manzana entre las calles 15 y 16. 4.6★ (52,973 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Chelsea Market es una antigua fábrica de galletas del siglo XIX en la Novena Avenida de Manhattan, hoy convertida en un pasaje cubierto de puestos de comida, panaderías y pequeñas tiendas que ocupa toda una manzana entre las calles 15 y 16. Abre todos los días de 7am a 10pm, y las horas más tranquilas de la mañana son de 7am a 9am entre semana y de 7am a 11am los fines de semana. Los fines de semana se llena mucho entre la 1pm y las 7pm, así que conviene evitar esa franja o llegar después de la cena. Calcula una hora para ir picando de aquí y de allá, o dos si lo combinas con un paseo por la High Line, que puedes empezar cerca del mercado.
 faq:
   - q: ¿Cuál es el horario de Chelsea Market?
-    a: Abre todos los días de 7am a 10pm, sin diferencia entre los horarios de entre semana y de fin de semana, aunque algunos puestos individuales pueden cerrar antes.
+    a: Abre todos los días de 7am a 10pm, sin diferencia entre los horarios de entre semana y de fin de semana, aunque algunos puestos individuales pueden cerrar antes. El mercado cierra el día de Navidad.
   - q: ¿Cuándo es el momento más tranquilo para visitarlo?
     a: Ve entre las 7am y las 9am entre semana o entre las 7am y las 11am los fines de semana. A partir de ahí la afluencia va en aumento, y los fines de semana entre la 1pm y las 7pm son la franja de más gente, así que conviene evitar llegar en ese horario si quieres tener espacio para curiosear.
   - q: ¿Cómo llego a Chelsea Market en metro?

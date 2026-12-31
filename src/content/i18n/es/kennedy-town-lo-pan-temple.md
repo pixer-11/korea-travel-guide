@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: kennedy-town-lo-pan-temple
-srcHash: 'bdcf3d362ed8'
+srcHash: '9a0195c49b4c'
 title: 'Templo de Lo Pan: guía de viaje de Kennedy Town (4,2★)'
-description: 'El Templo de Lo Pan, en Kennedy Town, es un pequeño santuario de 1884 situado en Ching Lin Terrace y dedicado a Lo Pan, patrón de los constructores y carpinteros; abre a diario de 9:00 a 17:00. 4,2★ (150 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: El Templo de Lo Pan, en Kennedy Town, es un pequeño santuario de 1884 situado en Ching Lin Terrace y dedicado a Lo Pan, patrón de los constructores y carpinteros; abre a diario de 9:00 a 17:00. Se encuentra al final de una escalinata tranquila por encima de Belcher's Street, bastante alejado del circuito habitual de templos de la isla de Hong Kong, así que es frecuente tener el patio para uno solo. Calcule entre 20 y 30 minutos de visita y combínela después con un paseo hasta el paseo marítimo de Kennedy Town.
+description: 'El Templo de Lo Pan, en Kennedy Town, es un pequeño santuario fundado en 1884 situado en Ching Lin Terrace y dedicado a Lo Pan, patrón de los constructores y carpinteros; abre a diario de 9:00 a 17:00. 4,2★ (150 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: El Templo de Lo Pan, en Kennedy Town, es un pequeño santuario fundado en 1884 situado en Ching Lin Terrace y dedicado a Lo Pan, patrón de los constructores y carpinteros; abre a diario de 9:00 a 17:00. Se encuentra al final de una escalinata tranquila por encima de Belcher's Street, bastante alejado del circuito habitual de templos de la isla de Hong Kong, así que es frecuente tener el patio para uno solo. Calcule entre 20 y 30 minutos de visita y combínela después con un paseo hasta el paseo marítimo de Kennedy Town.
 faq:
   - q: ¿Cómo se llega al Templo de Lo Pan?
     a: Tome la Línea Island del MTR hasta la estación de Kennedy Town, salga por la Salida B y camine cuesta arriba unos 10-12 minutos hasta la escalinata de Ching Lin Terrace.
@@ -22,9 +22,9 @@ La mayoría de quienes visitan la isla de Hong Kong se detienen en el Templo de 
 
 ## Qué hace especial a este templo
 
-El Templo de Lo Pan fue construido en 1884 por el Gremio de Contratistas, financiado por el sector de la construcción y no por un clan o una aldea, como suele ser habitual. Ese origen sigue definiendo el edificio: es compacto, de apenas dos salas de profundidad, con una fachada de granito y remates en el tejado decorados con figuras de cerámica muy trabajadas, muy lejos de la disposición extensa de los grandes templos clánicos de Hong Kong.
+El Templo de Lo Pan fue construido por primera vez en 1884 por el Gremio de Contratistas, financiado por el sector de la construcción y no por un clan o una aldea, como suele ser habitual, y reconstruido en el mismo lugar en 1928. Ese origen sigue definiendo el edificio: es compacto, de apenas dos salas de profundidad, con una fachada de granito y remates en el tejado decorados con figuras de cerámica muy trabajadas, muy lejos de la disposición extensa de los grandes templos clánicos de Hong Kong.
 
-En el interior, murales desvaídos y vigas de madera talladas cubren paredes y techos; muchos de ellos representan escenas de oficios de la construcción y la artesanía. En el altar principal se encuentra una estatua del propio Lo Pan, flanqueada por altares menores. Rara vez hace falta más de 20 o 30 minutos para verlo todo.
+En el interior, murales restaurados y vigas de madera talladas cubren paredes y techos; muchos de ellos representan escenas de oficios de la construcción y la artesanía. En el altar principal se encuentra una estatua del propio Lo Pan, flanqueada por altares menores. Rara vez hace falta más de 20 o 30 minutos para verlo todo.
 
 ## Cómo llegar a Ching Lin Terrace
 

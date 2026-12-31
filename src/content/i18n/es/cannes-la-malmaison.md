@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: cannes-la-malmaison
-srcHash: '0f3f058043fd'
+srcHash: '220030781d2a'
 title: 'La Malmaison: guía de viaje de Cannes (4,3★)'
 description: 'La Malmaison, en La Croisette de Cannes, es un centro de arte municipal instalado en una villa que en su día estuvo vinculada al Grand Hôtel, abierto a diario de julio a septiembre y cerrado los lunes el resto del año. 4,3★ (505 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La Malmaison, en La Croisette de Cannes, es un centro de arte municipal instalado en una villa que en su día estuvo vinculada al Grand Hôtel, abierto a diario de julio a septiembre y cerrado los lunes el resto del año. Es una parada tranquila y con aire acondicionado dedicada a una exposición individual temporal, no a una colección permanente, y la mayoría de las visitas duran entre 45 minutos y una hora. Conviene ir un día laborable por la mañana, justo después de la apertura a las 10:00, si se quiere disfrutar de las salas casi vacías.
 faq:
   - q: ¿Cuál es el horario de apertura de La Malmaison?
-    a: De octubre a junio, de martes a domingo, de 10:00 a 13:00 y de 14:00 a 18:00, y cierra los lunes. De julio a septiembre abre todos los días de 10:00 a 19:00. El último acceso es 30 minutos antes del cierre, y permanece cerrada mientras se montan o desmontan las exposiciones.
+    a: De octubre a junio, de martes a domingo, de 10:00 a 13:00 y de 14:00 a 18:00, y cierra los lunes. De julio a septiembre abre todos los días de 10:00 a 19:00. El último acceso es 30 minutos antes del cierre, y permanece cerrada mientras se montan o desmontan las exposiciones. También cierra el 25 de diciembre y el 1 de enero.
   - q: ¿La Malmaison es un museo permanente o un espacio de exposiciones temporales?
     a: Alberga una única exposición individual rotativa a la vez, normalmente de un artista del siglo XX o XXI, en lugar de una colección permanente fija, así que lo que se puede ver cambia cada pocos meses.
   - q: ¿Cuánto tiempo debería reservar para la visita?

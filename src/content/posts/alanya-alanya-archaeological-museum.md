@@ -36,12 +36,12 @@ place:
 tags:
   - alanya
   - museum
-quickAnswer: Alanya Archaeological Museum, near the harbor at İsmet Hilmi Balcı Caddesi, is a compact but rewarding stop for Roman-era statuary, mosaics and jewelry pulled from sites across the region. It opens at 8:30am every day. From June to September it stays open until 9:30pm, so evenings after the beach crowds thin out are a good bet. From October to April it closes at 5:30pm. Budget 45–60 minutes; pair it with a walk to the nearby harbor or up to Alanya Castle.
+quickAnswer: Alanya Archaeological Museum, near the harbor at İsmet Hilmi Balcı Caddesi, is a compact but rewarding stop for Roman-era statuary, mosaics and jewelry pulled from sites across the region. It opens at 8:30am every day. From June to September it stays open until 9:30pm, so evenings after the beach crowds thin out are a good bet. Published winter closing times differ, from 5:30pm to 7:30pm, so come before 5pm. Budget 45–60 minutes; pair it with a walk to the nearby harbor or up to Alanya Castle.
 faq:
   - q: How long should I spend at Alanya Archaeological Museum?
     a: Most visitors need 45–60 minutes to see the collection properly; it's compact rather than sprawling.
   - q: What are the opening hours?
-    a: It opens at 8:30am every day of the week. It closes at 9:30pm from June to September and at 5:30pm from October to April.
+    a: It opens at 8:30am every day of the week. It closes at 9:30pm from June to September. Published winter closing times differ, from 5:30pm to 7:30pm, so come before 5pm.
   - q: How do I get there without a car?
     a: It's a 10–15 minute walk from the harbor and Damlataş Beach area; from farther hotels, take a local dolmuş minibus or taxi along the coastal road.
   - q: When is the quietest time to visit?
@@ -50,7 +50,7 @@ faq:
     a: The Red Tower (Kızıl Kule), the old harbor, Alanya Castle's lower walls, and Damlataş Cave are all within easy walking distance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -75,7 +75,7 @@ From farther-flung hotels along Cleopatra Beach or the eastern coast strip, a ta
 
 ## When to go
 
-The museum opens at 8:30am every day of the week. From June to September it stays open until 9:30pm, which is unusually late for a museum. From October to April it closes at 5:30pm. Midday in July and August, the museum works well as an air-conditioned break from the beach heat outside.
+The museum opens at 8:30am every day of the week. From June to September it stays open until 9:30pm, which is unusually late for a museum. Published winter closing times differ, from 5:30pm to 7:30pm, so come before 5pm. Midday in July and August, the museum works well as an air-conditioned break from the beach heat outside.
 
 Summer evenings after 6pm tend to be calmer, since most tour groups build the museum into morning castle-and-harbor itineraries. If you're after a quieter room to actually read the labels, aim later in the day.
 

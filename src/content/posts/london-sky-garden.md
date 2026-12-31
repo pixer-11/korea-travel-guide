@@ -58,7 +58,7 @@ faq:
   - q: Do I need to book Sky Garden in advance?
     a: Yes, in practice. Entry to the public garden uses free timed tickets released on the official Sky Garden website, and popular slots like sunset go quickly. Walk-ups are sometimes allowed when it's quiet, but they aren't guaranteed. A restaurant or bar reservation also gets you in.
   - q: When is the quietest time to visit Sky Garden?
-    a: Aim for the first public slot at 10am on weekdays or 11am at weekends and on bank holidays. The public garden opens from 10am to 6pm on weekdays and from 11am to 9pm at weekends and on bank holidays. It normally closes for maintenance until 6:30pm on the first Monday of each month, so check the closure dates before booking.
+    a: Aim for the first public slot at 10am on weekdays or 11am at weekends and on bank holidays. The public garden opens from 10am to 6pm on weekdays and from 11am to 9pm at weekends and on bank holidays. It normally closes for maintenance until 6:30pm on the first Monday of each month, so check the closure dates before booking. It's closed on Christmas Day.
   - q: What's the nearest Tube station?
     a: Monument (District and Circle lines) is about five minutes' walk away. Bank and Tower Hill are also close, and Fenchurch Street rail station is just around the corner.
   - q: How long should I spend at Sky Garden?
@@ -67,7 +67,7 @@ faq:
     a: Bring photo ID matching your booking, because there's airport-style security at the entrance. Travel light to get through the bag scan faster, and take a lens cloth, since most of your photos will be shot through glass.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 
 ## A glasshouse on top of the City

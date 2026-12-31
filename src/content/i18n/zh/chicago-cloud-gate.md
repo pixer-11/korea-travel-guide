@@ -1,10 +1,10 @@
 ---
 lang: zh
 slug: chicago-cloud-gate
-srcHash: '0faddc3287c7'
+srcHash: '983ee598c00f'
 title: 云门:芝加哥旅行指南
-description: 云门(Cloud Gate)——因其外形而被普遍称为"豆子"(The Bean)——坐落于千禧公园(Millennium Park)西北角的AT&T广场，地址为201 E Randolph St。
-quickAnswer: 云门(Cloud Gate)——因其外形而被普遍称为"豆子"(The Bean)——坐落于千禧公园(Millennium Park)西北角的AT&T广场，地址为201 E Randolph St。它免费开放，开放时间与千禧公园其他区域相同，为早上6点至晚上11点。想避开人群，最好在清晨或日落后前往。建议预留20-30分钟，若想在凹面"omphalos"(脐眼)下方拍照则需更多时间。
+description: 云门(Cloud Gate)——因其外形而被普遍称为"豆子"(The Bean)——坐落于千禧公园(Millennium Park)西北角的Grainger广场（原AT&T广场），地址为201 E Randolph St。
+quickAnswer: 云门(Cloud Gate)——因其外形而被普遍称为"豆子"(The Bean)——坐落于千禧公园(Millennium Park)西北角的Grainger广场（原AT&T广场），地址为201 E Randolph St。它免费开放，开放时间与千禧公园其他区域相同，为早上6点至晚上11点。想避开人群，最好在清晨或日落后前往。建议预留20-30分钟，若想在凹面"omphalos"(脐眼)下方拍照则需更多时间。
 faq:
   - q: 参观云门需要门票吗?
     a: 不需要。这是千禧公园内一座可免费参观的户外公共雕塑，公园每天早上6点至晚上11点开放。
@@ -26,9 +26,9 @@ faq:
 
 ## 如何前往
 
-云门坐落于千禧公园西北区域的AT&T广场内，地址是201 E Randolph St, Chicago, IL 60602。最近的通勤铁路站是几乎就在公园正下方的Metra Electric线Millennium Station站；若要搭乘常规的"L"轻轨，可乘坐红线到湖站、蓝线到华盛顿站，或棕线、绿线、橙线、粉线或紫线到华盛顿／沃巴什站。从这几个站出发，向东步行五到十分钟即可到达。
+云门坐落于千禧公园西北区域的Grainger广场内，地址是201 E Randolph St, Chicago, IL 60602。最近的通勤铁路站是几乎就在公园正下方的Metra Electric线Millennium Station站；若要搭乘常规的"L"轻轨，可乘坐红线到湖站、蓝线到华盛顿站，或棕线、绿线、橙线、粉线或紫线到华盛顿／沃巴什站。从这几个站出发，向东步行五到十分钟即可到达。
 
-市中心有多条公交线路沿密歇根大道(Michigan Avenue)和兰道夫街(Randolph Street)行驶，距离仅一两个街区。如果自驾前往，位于公园地下、密歇根大道旁的千禧公园停车场(Millennium Park Garage)是最方便的停车选择，入口设在哥伦布大道(Columbus Drive)和门罗街(Monroe Street)。从上述任一地点前往雕塑都是平坦、无障碍的步行路线——到达广场本身无需上下楼梯。
+市中心有多条公交线路沿密歇根大道(Michigan Avenue)和兰道夫街(Randolph Street)行驶，距离仅一两个街区。如果自驾前往，位于5 S. Columbus Drive的千禧公园停车场(Millennium Park Garage)和位于25 N. Michigan Avenue的格兰特公园北停车场(Grant Park North Garage)都是方便的停车选择。从上述任一地点前往雕塑都是平坦、无障碍的步行路线——到达广场本身无需上下楼梯。
 
 ## 游览与体验
 
@@ -48,6 +48,6 @@ faq:
 
 ## 周边与小贴士
 
-千禧公园(Millennium Park)面积很大，如果打算把云门与喷泉、音乐厅以及南侧的卢瑞花园(Lurie Garden)一起游览，请穿适合步行的鞋子。公园的McCormick Tribune广场区域设有卫生间和游客中心。由于雕塑表面是抛光钢材，指纹和污渍会立刻显现出来——一般不建议触摸雕塑，维护人员也会定期进行清洁，因此偶尔看到它被短暂围起来进行抛光维护也不必惊讶。
+千禧公园(Millennium Park)面积很大，如果打算把云门与喷泉、音乐厅以及南侧的卢瑞花园(Lurie Garden)一起游览，请穿适合步行的鞋子。Park Shop大楼内的卫生间在公园开放时间内一直开放，而Jay Pritzker Pavilion旁的卫生间因施工关闭，未公布重新开放日期。公园还设有Welcome Center（游客接待中心）。由于雕塑表面是抛光钢材，指纹和污渍会立刻显现出来——一般不建议触摸雕塑，维护人员也会定期进行清洁，因此偶尔看到它被短暂围起来进行抛光维护也不必惊讶。
 
-前往参观前，建议确认AT&T广场是否有季节性活动导致的关闭情况，因为该广场偶尔会举办溜冰或节庆活动，可能会限制该区域的通行。
+前往参观前，建议确认Grainger广场是否有季节性活动导致的关闭情况，因为该广场偶尔会举办溜冰或节庆活动，可能会限制该区域的通行。

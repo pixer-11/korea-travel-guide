@@ -2,7 +2,7 @@
 lang: es
 slug: berlin-3-days
 sourceHash: ae624f43bad0c37a071adfbe8ae2869395bf9bc4
-sourceText: 031a554868ad70f57b549c9a0fb28e1e846d7cb8
+sourceText: c02d23f392d42cdce4e99a72fba6e4694af462a9
 title: 'Berlín en 3 días: itinerario por la Isla de los Museos, el Tiergarten y Teufelsberg'
 description: Dedique tres días en Berlín a explorar la Isla de los Museos, pasear por el Tiergarten y subir a la colina de Kreuzberg. Desde Friedrichstraße y la Puerta de Brandeburgo, adéntrese en el bosque de Grunewald hasta Teufelsberg.
 quickAnswer: El primer día, visite la Catedral de Berlín y el Neues Museum por la mañana y siga a pie hasta Alexanderplatz. El segundo, pasee por el Tiergarten, almuerce un kebab en Kreuzberg y suba por el Viktoria Park por la tarde. Dedique la última mañana a la librería de Friedrichstraße y a la Puerta de Brandeburgo, y la tarde a Teufelsberg, en el bosque de Grunewald.
@@ -14,7 +14,7 @@ faq:
   - q: ¿Qué día de la semana conviene evitar para visitar el Neues Museum?
     a: Evite el lunes. Si puede, vaya de martes a viernes, ya que el Neues Museum se llena los fines de semana.
   - q: ¿Cuánto tiempo debería reservar para Teufelsberg?
-    a: Reserve dos horas y media de la tarde para Teufelsberg. Lleve calzado de suela resistente para subir por el bosque desde la estación de Heerstraße.
+    a: Reserve dos horas y media de la tarde para Teufelsberg. Lleve calzado de suela resistente para subir por el bosque desde la estación de Heerstraße. En enero y febrero descansa los lunes y los martes, así que vaya entre miércoles y domingo.
   - q: ¿Qué pasa si llueve durante el viaje?
     a: Consulte el plan del día. Si hay algún lugar bajo techo que pueda visitar en su lugar, allí lo encontrará. Tenga en cuenta que para subir a Teufelsberg hay que caminar por el bosque.
 days:

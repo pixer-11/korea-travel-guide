@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: bordeaux-tour-pey-berland
-srcHash: '885cdf9d0784'
+srcHash: '7c0a630e1ec8'
 title: 'Torre Pey Berland: Guía de viaje de Burdeos'
 description: 'La Torre Pey Berland (Tour Pey Berland) es el campanario gótico exento del siglo XV situado junto a la Catedral de Burdeos, en la Place Pey Berland, y el motivo para visitarla es la subida: unos 230 estrechos escalones de piedra que llevan hasta una plataforma al aire libre con vistas de 360 grados sobre los tejados de terracota de la ciudad y el río Garona.'
-quickAnswer: 'La Torre Pey Berland (Tour Pey Berland) es el campanario gótico exento del siglo XV situado junto a la Catedral de Burdeos, en la Place Pey Berland, y el motivo para visitarla es la subida: unos 230 estrechos escalones de piedra que llevan hasta una plataforma al aire libre con vistas de 360 grados sobre los tejados de terracota de la ciudad y el río Garona. Calcula entre 30 y 45 minutos, ve justo a la apertura, o a última hora de la tarde entre semana, para evitar los grupos organizados, y consulta online los horarios y precios actuales antes de ir, ya que la torre cierra en ciertos días festivos y los lunes en temporada baja.'
+quickAnswer: 'La Torre Pey Berland (Tour Pey Berland) es el campanario gótico exento del siglo XV situado junto a la Catedral de Burdeos, en la Place Pey Berland, y el motivo para visitarla es la subida: unos 230 estrechos escalones de piedra que llevan hasta una plataforma al aire libre con vistas de 360 grados sobre los tejados de terracota de la ciudad y el río Garona. Calcula entre 30 y 45 minutos, ve justo a la apertura, o a última hora de la tarde entre semana, para evitar los grupos organizados, y reserva antes de ir, porque solo se entra con una entrada electrónica con hora asignada y reservada con antelación. Abre todos los días salvo el 1 de enero, el 1 de mayo y el 25 de diciembre, y fuera del verano cierra a mediodía.'
 faq:
   - q: ¿Cuántos escalones hay y cuánto dura la visita?
     a: Unos 230 escalones de piedra en espiral, sin ascensor; la mayoría de los visitantes dedican entre 30 y 45 minutos en total, incluyendo la subida, el tiempo en la plataforma mirador y la bajada.
@@ -22,7 +22,7 @@ faq:
 
 La mayoría de los campanarios están adosados a su catedral, pero la Torre Pey Berland se alza aparte —literalmente, a pocos pasos, al otro lado de la plaza, de la Catedral de Burdeos (Cathédrale Saint-André)—. Esa separación fue deliberada: los constructores del siglo XV temían que los cimientos de la catedral no pudieran soportar la vibración de campanas pesadas, así que el arzobispo Pey Berland ordenó construir un campanario independiente.
 
-Lo que se ve hoy es una esbelta aguja gótica flamígera, terminada hacia el año 1500, coronada siglos más tarde por una estatua dorada de la Virgen María que sustituyó a la aguja original, perdida tras la caída de un rayo. Es un monumento de dimensiones reducidas, pero está cargado de esa historia en capas —religiosa, arquitectónica, de desastres evitados por poco— que hace que valga la pena tomarse con calma el casco antiguo de Burdeos.
+Lo que se ve hoy es una esbelta torre gótica flamígera, terminada hacia el año 1500. Una tormenta truncó su aguja en el siglo XVIII, y desde 1863 la corona una estatua dorada de la Virgen María. Es un monumento de dimensiones reducidas, pero está cargado de esa historia en capas —religiosa, arquitectónica, de desastres evitados por poco— que hace que valga la pena tomarse con calma el casco antiguo de Burdeos.
 
 ## Cómo es realmente la subida
 
@@ -48,6 +48,8 @@ Las mañanas de primavera y otoño suelen ser más tranquilas que las de verano,
 
 ## Cómo visitarla como un local
 
-Compra la entrada en la pequeña taquilla de acceso en lugar de contar con la reserva online: se trata de un monumento municipal, y el horario cambia según la temporada, a veces con un cierre al mediodía y un día de cierre semanal, así que conviene confirmar el horario vigente antes de cruzar la ciudad para llegar hasta allí. Lleva calzado con buen agarre para escaleras de piedra y evita cargar con bolsas pesadas; el espacio para dejarlas en la base es mínimo.
+Reserva antes de venir. A la torre solo se entra con una entrada electrónica con hora asignada y reservada con antelación, así que no cuentes con comprarla en la puerta. De principios de junio a finales de septiembre abre todos los días de 10:00 a 18:00; el resto del año, también a diario, de 10:00 a 12:30 y de 14:00 a 17:30. Cierra el 1 de enero, el 1 de mayo y el 25 de diciembre. El primer domingo de mes, de noviembre a marzo, la entrada es gratuita, pero hay que recoger en la taquilla, a partir del sábado anterior, un billete con la hora.
+
+Lleva calzado con buen agarre para escaleras de piedra y evita cargar con bolsas pesadas; el espacio para dejarlas en la base es mínimo.
 
 Como el acceso suele estar limitado para controlar el paso por la estrecha espiral, es posible que el personal te pida esperar al siguiente grupo: aprovecha ese rato para curiosear por la propia Place Pey Berland, con sus mesas de café y la vista del portal oeste tallado de la catedral. Tampoco conviene apresurarse en la bajada: los escalones son irregulares y resbaladizos después de la lluvia, así que es mejor dejar pasar a los visitantes más rápidos en los rellanos más amplios en lugar de empujarse todos en la propia espiral.

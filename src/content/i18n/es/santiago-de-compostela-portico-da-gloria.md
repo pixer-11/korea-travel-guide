@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: santiago-de-compostela-portico-da-gloria
-srcHash: '14e7ba04fcfd'
+srcHash: '717c3573f29f'
 title: 'Pórtico da Gloria: Guía de viaje de Santiago de Compostela'
 description: El Pórtico da Gloria es la entrada de piedra tallada del siglo XII dentro de la catedral de Santiago de Compostela, frente a la Praza do Obradoiro. 4.6★ (1,206 reseñas). Lo que dicen los visitantes, horarios y consejos.
 quickAnswer: El Pórtico da Gloria es la entrada de piedra tallada del siglo XII dentro de la catedral de Santiago de Compostela, frente a la Praza do Obradoiro. Necesitas una entrada con hora asignada o una invitación. Para disfrutar de más tranquilidad, procura elegir el primer turno disponible a partir de las 10am entre semana o una franja entre las 11am y las 5pm los fines de semana. Puedes pasar aquí hasta 25 minutos, idealmente con una visita guiada o audioguía, ya que las tallas merecen una mirada atenta.
@@ -30,7 +30,7 @@ A diferencia de gran parte de la escultura románica, estas figuras aún conserv
 
 Sitúate frente al arco central y mira hacia arriba. Cristo aparece rodeado por los cuatro evangelistas y un círculo de ángeles que sostienen los instrumentos de la Pasión.
 
-Debajo de él, en la columna del parteluz, se encuentra la figura sedente del propio Santiago Apóstol, dando la bienvenida a los recién llegados tal como lo ha hecho con los peregrinos durante más de 800 años. Según la tradición, tocar la base de esta columna traía buena suerte, y siglos de manos han dejado surcos visibles en el mármol.
+Debajo de él, en la columna del parteluz, se encuentra la figura sedente del propio Santiago Apóstol, dando la bienvenida a los recién llegados tal como lo ha hecho con los peregrinos durante más de 800 años. Tradicionalmente, los peregrinos posaban una mano sobre el árbol de Jesé tallado en esta columna mientras rezaban, y siglos de manos han dejado surcos visibles en el mármol.
 
 En la cara opuesta de esa misma columna, busca la figura arrodillada conocida como el Maestro Mateo, durante mucho tiempo considerada un autorretrato del escultor. Los lugareños aún recuerdan la vieja costumbre de golpear suavemente la frente contra la suya para "tomar prestada" algo de su sabiduría, aunque las normas de conservación ya impiden que los visitantes toquen la piedra directamente.
 

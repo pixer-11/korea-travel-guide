@@ -62,10 +62,10 @@ faq:
   - q: What is the best season to visit?
     a: Winter is the most famous season, for the Winter Garden's birch grove and February's snowdrops. Spring brings the Hyacinth Garden and late summer the Dahlia Garden. February weekends are the most crowded, so book ahead.
   - q: Are the house and gardens open the same hours?
-    a: Not always. The gardens open at 9:30am and close at 4pm in winter, later in summer. The house opens later in the day and closes earlier. Last entry is an hour before closing for the gardens and half an hour before closing for the house. Check the National Trust website for your date and for the mill's hours.
+    a: Not always. The gardens open at 9:30am and close at 4pm in winter, later in summer. The house opens later in the day and closes earlier. Last entry is an hour before closing for the gardens and half an hour before closing for the house. Check the National Trust website for your date and for the mill's hours. The whole site closes on 24 and 25 December.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## A priory turned collector's house

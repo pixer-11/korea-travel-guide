@@ -72,7 +72,7 @@ tags:
 quickAnswer: Chelsea Market is a converted 19th-century biscuit factory on 9th Avenue in Manhattan, now a covered lane of food stalls, bakeries, and small shops that runs a full block between 15th and 16th Streets. It's open daily from 7am to 10pm, and the calmest morning hours are 7am to 9am on weekdays and 7am to 11am on weekends. Weekends fill up hard from 1pm to 7pm, so beat that window or come after dinner instead. Budget an hour for grazing, two if you're pairing it with a High Line walk, which you can start nearby.
 faq:
   - q: What are Chelsea Market's hours?
-    a: It's open daily from 7am to 10pm, with no difference between weekday and weekend hours, though individual vendors inside may close earlier.
+    a: It's open daily from 7am to 10pm, with no difference between weekday and weekend hours, though individual vendors inside may close earlier. The market is closed on Christmas Day.
   - q: When is the quietest time to visit?
     a: Go between 7am and 9am on weekdays or between 7am and 11am on weekends. Crowds build steadily after that, and weekends from 1pm to 7pm are the busiest window, so avoid arriving then if you want room to browse.
   - q: How do I get to Chelsea Market by subway?
@@ -83,7 +83,7 @@ faq:
     a: It's built for grazing rather than a single sit-down meal — most visitors stack small plates from two or three counters and eat at the shared communal tables in the corridor.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 

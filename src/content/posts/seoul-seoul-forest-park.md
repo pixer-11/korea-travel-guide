@@ -64,12 +64,12 @@ faq:
     a: Two to three hours covers the deer area, rose garden, riverside path and, when it's open, the butterfly garden at a relaxed pace.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## What Seoul Forest actually is
 
-This is a 120-hectare public park in Seongdong-gu, built on former military and golf-course land along the Jungnangcheon stream near the Han River. The park's four zones are Culture and Arts Park, Ecological Forest, Nature Experience Learning Center and a wetland zone with an observation deck. The Ecological Forest is where the deer live, roaming a fenced meadow you can view up close along a boardwalk.
+This is a 120-hectare public park in Seongdong-gu, built on a former golf course and racecourse along the Jungnangcheon stream near the Han River. The park's four zones are Culture and Arts Park, Ecological Forest, Nature Experience Learning Center and a wetland zone with an observation deck. The Ecological Forest is where the deer live, roaming a fenced meadow you can view up close along a boardwalk.
 
 The butterfly garden and insect botanical garden are nearby, along with a small deer-feeding area where feed was sold in past years. Confirm availability before going. The rose garden blooms in a curved bed near the central plaza, peaking in late May and June.
 

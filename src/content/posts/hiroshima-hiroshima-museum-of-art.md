@@ -57,7 +57,7 @@ place:
 tags:
   - hiroshima
   - art gallery
-quickAnswer: The Hiroshima Museum of Art sits in Motomachi, Naka Ward, inside Hiroshima Central Park, a short walk from Kamiyacho tram stop and about 10 minutes on foot from Peace Memorial Park. It holds French art from Romanticism through Impressionism to Picasso, plus modern Japanese painting, and needs about 1–1.5 hours. It usually closes on Mondays. Go on another weekday between 9am and 10am, or arrive at 4pm, for the quietest rooms; avoid weekends from 11am to 4pm.
+quickAnswer: The Hiroshima Museum of Art sits in Motomachi, Naka Ward, inside Hiroshima Central Park, a short walk from Kamiyacho tram stop and about 10 minutes on foot from Peace Memorial Park. It holds French art from Romanticism through Impressionism to Picasso, plus modern Japanese painting, and needs about 1–1.5 hours. It usually closes on Mondays, and it's due to close from 1 August 2027 to 2 November 2028 for building work. Go on another weekday between 9am and 10am, or arrive at 4pm, for the quietest rooms; avoid weekends from 11am to 4pm.
 faq:
   - q: When is the quietest time to visit the Hiroshima Museum of Art?
     a: >-
@@ -85,7 +85,7 @@ faq:
       the river.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 
 ## A round building in a city park
@@ -123,7 +123,7 @@ One warning. The **Hiroshima Prefectural Museum of Art** is a different museum, 
 
 ## Timing your visit around the crowds
 
-The museum is open 9am–5pm, with last entry at 4:30pm. It closes on Mondays, or on the next weekday when Monday is a public holiday, though it opens on some Mondays during special exhibitions. It also closes over New Year and while exhibitions are being changed, so check the calendar on the official site before you set off.
+The museum is open 9am–5pm, with last entry at 4:30pm. It closes on Mondays, or on the next weekday when Monday is a public holiday, though it opens on some Mondays during special exhibitions. It also closes over New Year and while exhibitions are being changed, so check the calendar on the official site before you set off. The shop and the café close with the museum during the building work planned from 1 August 2027 to 2 November 2028.
 
 Weekdays are the better choice. It's usually calmest between 9am and 10am, then again from 4pm to 5pm. Try not to come on a weekend between 11am and 4pm, when the galleries tend to be busiest. On a weekday, go to the Van Gogh first and enjoy it with fewer people around.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: glasgow-kelvingrove-art-gallery-and-museum
-srcHash: '23a83bfb9eb5'
+srcHash: '6a84e09a0319'
 title: 'Kelvingrove Art Gallery and Museum: guía de viaje de Glasgow'
 description: En Argyle Street, en pleno West End de Glasgow, el Kelvingrove Art Gallery and Museum linda con Kelvingrove Park y queda a pocos pasos de la estación de metro de Kelvinhall. Con una valoración de 4.7★ (25,984 reseñas), recogemos aquí la opinión de los visitantes, los horarios y algunos consejos.
 quickAnswer: El Kelvingrove Art Gallery and Museum se encuentra en Argyle Street, en el West End de Glasgow, junto a Kelvingrove Park y a un corto paseo de la estación de metro de Kelvinhall. La entrada general es gratuita y, entre semana, las horas más tranquilas son desde la apertura hasta el mediodía o de 16:00 a 17:00. Las tardes del fin de semana, desde el mediodía hasta las 17:00, son las de mayor afluencia. Conviene reservarle entre dos y tres horas.
@@ -38,7 +38,7 @@ La colección combina arte e historia natural de forma deliberada, de modo que l
 
 Aquí el momento de la visita marca una gran diferencia, y la afluencia habitual sigue un patrón claro. Entre semana, las horas más tranquilas son desde la apertura hasta el mediodía y, de nuevo, de 16:00 a 17:00. Es preferible no llegar un sábado o un domingo después de las 12:00: desde esa hora y hasta el cierre de las 17:00, las salas se llenan de familias y la sala de Dalí se abarrota.
 
-Preste atención también a los horarios de apertura. El museo abre a las 10:00 de lunes a jueves y los sábados, pero a las 11:00 los viernes y domingos. Por eso, la mejor opción para ver el Centre Hall vacío es un martes o un miércoles a las 10:00. Como los horarios pueden variar en torno a los festivos, consulte la web oficial de Glasgow Life antes de ir.
+Preste atención también a los horarios de apertura. El museo abre a las 10:00 de lunes a jueves y los sábados, pero a las 11:00 los viernes y domingos. Por eso, la mejor opción para ver el Centre Hall vacío es un martes o un miércoles a las 10:00. Cierra varios días en torno a Navidad y Año Nuevo (del 24 al 26 de diciembre y del 31 de diciembre al 2 de enero en la temporada 2026/27), así que consulte la web oficial de Glasgow Life si va en esas fechas.
 
 ## Moverse por Kelvingrove como un habitual
 

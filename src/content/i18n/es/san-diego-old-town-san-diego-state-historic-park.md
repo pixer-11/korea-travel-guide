@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: san-diego-old-town-san-diego-state-historic-park
-srcHash: '2d769d5e9da4'
+srcHash: 'b7ca741d38cc'
 title: 'Parque Histórico Estatal Old Town San Diego: guía de viaje (4.7★)'
 description: 'Old Town San Diego State Historic Park es un barrio histórico del siglo XIX, gratuito y al aire libre, con edificios de adobe, museos y restaurantes mexicanos, abierto todos los días de 10:00 a 17:00. 4.7★ (32.014 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Old Town San Diego State Historic Park es un barrio histórico del siglo XIX, gratuito y al aire libre, con edificios de adobe, museos y restaurantes mexicanos, abierto todos los días de 10:00 a 17:00. Conviene ir un día de semana entre las 10:00 y el mediodía para evitar las aglomeraciones, ya que las tardes de fin de semana (de 12:00 a 17:00) se llenan de gente. Calcula entre dos y tres horas para la visita, y aprovecha para comer tacos en San Diego Avenue.
@@ -45,7 +45,7 @@ La mayoría de los edificios museísticos del parque tienen entrada gratuita. La
 
 ## Cuándo ir
 
-El parque abre todos los días de la semana, de 10:00 a 17:00. Las multitudes aumentan rápidamente después del almuerzo los fines de semana, y el tramo de mayor afluencia va de 12:00 a 17:00.
+El centro de visitantes y los museos abren todos los días de 10:00 a 17:00, salvo Acción de Gracias y Navidad. Las multitudes aumentan rápidamente después del almuerzo los fines de semana, y el tramo de mayor afluencia va de 12:00 a 17:00.
 
 Los días de semana entre las 10:00 y el mediodía son el momento más tranquilo: planifica tu visita justo a la hora de apertura si quieres tener la plaza y los establos casi para ti solo. Las mañanas también ofrecen una luz más suave para las fotos y temperaturas más frescas, algo útil porque la plaza abierta apenas tiene sombra.
 

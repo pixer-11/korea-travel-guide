@@ -59,7 +59,7 @@ faq:
     a: The Bayon is a 5-minute walk southeast, and the Terrace of the Elephants and Terrace of the Leper King are just north of Baphuon.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 
 ## Why Baphuon still stands out
@@ -80,7 +80,7 @@ The site is open daily from 7:30am to 5:30pm, so an early entry for sunrise else
 
 The climb is the main event. Children under 12 and pregnant women are not allowed on the summit terrace. A steep wooden staircase with a handrail, added for safety and noticeably less punishing than the original stone steps, takes you up the western face to the top terrace.
 
-From there, the view opens across the treetops of Angkor Thom toward the Bayon's stone faces in the distance. On the second level, look for the reclining Buddha reliefs built into the western wall centuries after the original Hindu construction, a physical record of Angkor's shift from Hinduism to Buddhism.
+From there, the view opens across the treetops of Angkor Thom toward the Bayon's stone faces in the distance. On the second level, look for the huge reclining Buddha, about 70 metres long, built into the western wall centuries after the original Hindu construction, a physical record of Angkor's shift from Hinduism to Buddhism.
 
 Give yourself:
 

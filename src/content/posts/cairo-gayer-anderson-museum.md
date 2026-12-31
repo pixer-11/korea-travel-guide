@@ -55,7 +55,7 @@ faq:
     a: The Mosque of Ibn Tulun shares a wall with the museum. The Sultan Hassan and Al-Rifa'i mosques and the Citadel are a short walk north-east.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 ## Two houses, one wall
 
@@ -88,6 +88,6 @@ Within walking distance you have:
 
 Buy your ticket at the window by the entrance. The current price is posted there. Photography rules change from time to time, so ask at the desk before you take your camera out.
 
-Custodians often guide you through rooms you might miss. They unlock a door, point out the view through a mashrabiya, then expect a small tip. Carry low-denomination Egyptian pound notes, because change is scarce. If you'd rather explore on your own, a polite "la, shukran" (no, thank you) is fine.
+Custodians often guide you through rooms you might miss. They unlock a door, point out the view through a mashrabiya, then expect a small tip. Carry low-denomination Egyptian pound notes, because change is scarce. If you'd rather explore on your own, a polite "la, shukran" (no, thank you) is fine. Bags and parcels larger than 40 x 40 cm aren't allowed in, but the cloakroom will store them.
 
 Plan the day in order: Ibn Tulun first, then this museum, then the mosques at Salah al-Din. Morning light is softest on the mosque courtyard and the stone is cooler underfoot. Dress for a mosque visit, with shoulders and knees covered and a scarf for women, so you don't need to change between stops. Last entry to the museum is at 4pm, or at 2pm during Ramadan, so be there by then.

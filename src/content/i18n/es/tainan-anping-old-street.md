@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tainan-anping-old-street
-srcHash: 'eaf7e8b42a28'
+srcHash: '991066a79c8a'
 title: 'Calle Vieja de Anping: Guía de viaje de Tainan'
 description: La Calle Vieja de Anping (Anping Old Street) es la calle más antigua de Taiwán, un callejón estrecho repleto de tiendas en el distrito de Anping de Tainan que se remonta a la época colonial holandesa.
 quickAnswer: La Calle Vieja de Anping (Anping Old Street) es la calle más antigua de Taiwán, un callejón estrecho repleto de tiendas en el distrito de Anping de Tainan que se remonta a la época colonial holandesa. Calcula entre 1,5 y 2 horas para recorrer los callejones e ir probando bocados por el camino, o medio día si también quieres visitar el Fuerte Zeelandia (Anping Old Fort), la Casa del Árbol de Anping (Anping Tree House) y el Templo de Matsu de Anping, todos ellos muy cerca. Es una parada muy popular, así que ve temprano un día laborable por la mañana o después de cenar para evitar las horas de mayor afluencia.
@@ -30,7 +30,7 @@ La calle en sí es estrecha —en algunos tramos apenas cabe que dos personas pa
 
 Notarás que la multitud se espesa y se dispersa a medida que la calle se estrecha y se ensancha; métete en un callejón lateral y el ruido baja de inmediato, sustituido por ropa tendida sobre tu cabeza y gatos durmiendo en los escalones de piedra. Es un laberinto diseñado como tal, y perderse un poco durante diez minutos forma parte de la experiencia.
 
-Para la mayoría de los visitantes, la comida es el gran protagonista. Busca los pasteles tipo suncake (太陽餅, una especialidad de las panaderías de Tainan), tortillas frescas de ostras, rollitos de camarón y puestos que venden carne seca y fruta deshidratada, ideales para llevar de vuelta a casa. Pequeñas tiendas venden sellos tallados a mano, artesanía de hojalata (Anping tiene una tradición hojalatera) y juguetes de estilo antiguo junto a camisetas de recuerdo modernas, de modo que la mezcla comercial abarca de verdad siglos de comercio local, aunque los productos hayan cambiado.
+Para la mayoría de los visitantes, la comida es el gran protagonista. Busca tortillas frescas de ostras, rollitos de camarón y puestos que venden carne seca y fruta deshidratada, ideales para llevar de vuelta a casa. Pequeñas tiendas venden sellos tallados a mano, artesanía de hojalata (Anping tiene una tradición hojalatera) y juguetes de estilo antiguo junto a camisetas de recuerdo modernas, de modo que la mezcla comercial abarca de verdad siglos de comercio local, aunque los productos hayan cambiado.
 
 ## Cómo llegar
 
@@ -40,7 +40,7 @@ Muchos visitantes combinan un día en Tainan con el alquiler de una moto, lo que
 
 ## Cómo combinarla con el resto del barrio
 
-Anping merece medio día, no una visita rápida de entrada y salida. El Fuerte Zeelandia —conocido localmente como Anping Old Fort (Anping Guhua/古堡)— se encuentra a poca distancia a pie de la Calle Vieja y es el vestigio físico directo de la época holandesa que da nombre a la calle. Desde allí es fácil llegar caminando hasta la Casa del Árbol de Anping (Anping Tree House), un antiguo almacén hoy engullido por raíces de banián, y al Templo de Matsu de Anping (Anping Matsu Temple), uno de los templos de Matsu más antiguos de Taiwán. Conviene ver la Calle Vieja como el tejido conector entre estos lugares, más que como una parada aislada.
+Anping merece medio día, no una visita rápida de entrada y salida. El Fuerte Zeelandia —conocido localmente como Anping Old Fort (安平古堡)— se encuentra a poca distancia a pie de la Calle Vieja y es el vestigio físico directo de la época holandesa. Desde allí es fácil llegar caminando hasta la Casa del Árbol de Anping (Anping Tree House), un antiguo almacén hoy engullido por raíces de banián, y al Templo de Matsu de Anping (Anping Matsu Temple), uno de los templos de Matsu más antiguos de Taiwán. Conviene ver la Calle Vieja como el tejido conector entre estos lugares, más que como una parada aislada.
 
 ## Cómo visitarla como un local
 
@@ -48,4 +48,4 @@ Esta es una de las atracciones más visitadas de Tainan, así que lo principal q
 
 El efectivo sigue siendo el rey en la mayoría de los puestos de comida, aunque las tiendas más grandes aceptan cada vez más el pago móvil o con tarjeta; lleva billetes pequeños de dólares taiwaneses (NT) para picar algo, ya que los vendedores a menudo no pueden cambiar billetes grandes rápidamente en las horas de más ajetreo. No hay un sistema de cola formal para la calle en sí, pero los puestos de comida populares sí forman filas; únete a la que tenga clientes con aspecto más local en lugar de a la que tenga el cartel más llamativo.
 
-Come de pie o caminando, como hacen los locales: los asientos son escasos y están reservados en su mayoría para los restaurantes propiamente dichos, fuera de la calle principal. El error más común de los visitantes es tratar de "hacer" la Calle Vieja de Anping como una atracción aislada y volver corriendo al centro de Tainan después; date tiempo para caminar los diez minutos extra hasta el Fuerte y la Casa del Árbol, ya que ahí es donde la historia de la época holandesa de la calle se hace visible de verdad, en ladrillo y piedra, y no solo como un nombre en un cartel.
+Come de pie o caminando, como hacen los locales: los asientos son escasos y están reservados en su mayoría para los restaurantes propiamente dichos, fuera de la calle principal. El error más común de los visitantes es tratar de "hacer" la Calle Vieja de Anping como una atracción aislada y volver corriendo al centro de Tainan después; date tiempo para caminar los diez minutos extra hasta el Fuerte y la Casa del Árbol, ya que ahí es donde la historia de la época holandesa de la calle se hace visible de verdad, en ladrillo y piedra.

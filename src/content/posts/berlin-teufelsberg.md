@@ -1,6 +1,6 @@
 ---
 title: 'Teufelsberg: Berlin Travel Guide (4.4★)'
-description: Teufelsberg is a former US and British listening station on a rubble hill in Berlin's Grunewald forest, open daily from 11am to sunset. 4.4★ (7,112 reviews). What visitors say, hours, and tips.
+description: Teufelsberg is a former US and British listening station on a rubble hill in Berlin's Grunewald forest, open from 11am, with shorter hours and closing days in winter. 4.4★ (7,112 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Berlin
 category: hidden-gem
@@ -29,25 +29,25 @@ place:
   businessStatus: OPERATIONAL
   lat: 52.4971524
   lng: 13.239678699999999
-  hoursOmitted: Closing time varies with sunset, see the guide
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - berlin
   - hidden gem
-quickAnswer: Teufelsberg is a former US and British listening station on a rubble hill in Berlin's Grunewald forest, open daily from 11am to sunset. The easiest way there is S-Bahn S3 or S9 to Heerstraße, then roughly a half-hour walk uphill through the woods. Give it two to three hours, wear shoes with solid soles and arrive at least an hour before sunset for last admission.
+quickAnswer: Teufelsberg is a former US and British listening station on a rubble hill in Berlin's Grunewald forest, open from 11am, with shorter hours and closing days in winter. The easiest way there is S-Bahn S3 or S9 to Heerstraße, then roughly a half-hour walk uphill through the woods. Give it two to three hours, wear shoes with solid soles and arrive at least an hour before closing time for last admission.
 faq:
   - q: How do I get to Teufelsberg by public transport?
     a: Take the S-Bahn S3 or S9 to Heerstraße, then walk south along Teufelsseechaussee into Grunewald. It's about 30 minutes, mostly uphill. Buses M49 and X34 on Heerstraße drop you a little closer.
   - q: What are Teufelsberg's opening hours?
-    a: It's open every day from 11am to sunset, so closing time varies with the season. Last admission is one hour before sunset. Leave time for the forest walk back before dark, especially in winter.
+    a: It opens at 11am and closing time varies with the season, from 5pm between November and February to 9:30pm in June and July. In winter it also shuts on Mondays and Tuesdays (January and February 2027). Last admission is one hour before closing. Leave time for the forest walk back before dark, especially in winter.
   - q: How long should I spend at Teufelsberg?
     a: Allow two to three hours, including the walk there and back. Add more time if you're stopping at Teufelssee or Drachenberg.
   - q: Is Teufelsberg safe for kids or people with limited mobility?
-    a: The ground is uneven and littered with broken concrete, and some stairs have no railings. Older children in sturdy shoes manage fine. Anyone who can't handle steep climbs and rough surfaces will find it hard.
+    a: The ground is uneven and littered with broken concrete, and some stairs have no railings. Older children in sturdy shoes manage fine, but under-14s must come with an adult. Anyone who can't handle steep climbs and rough surfaces will find it hard.
   - q: What else is near Teufelsberg?
     a: Drachenberg, the neighbouring kite-flying hill, is right next door. So is Teufelssee, a small swimming lake. The trails through Grunewald forest run down to S-Bahn Grunewald.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## A hill made of a destroyed city
@@ -62,7 +62,7 @@ The site is fenced, and you pay at the gate. Past it, every wall is covered in g
 
 The highlights:
 
-- **The tallest tower.** Stairs lead up to the top radome. Inside, the dome sends any sound back at you in strange, long echoes, and visitors queue up to hum, clap or sing into it.
+- **The tallest tower.** For safety reasons it's closed to ordinary visitors, but the winter flashlight tour (Taschenlampen-Tour, in German) climbs to the top radome. Inside, the dome sends any sound back at you in strange, long echoes.
 - **The tower platforms.** The panorama takes in the Grunewald canopy, the Funkturm, Charlottenburg and the Mitte skyline in the distance.
 - **The lower halls.** These are long, empty rooms with murals, blown-out windows and scraps of old installations.
 
@@ -70,7 +70,7 @@ The highlights:
 
 From S-Bahn Heerstraße (S3, S9), go south along Teufelsseechaussee into the forest. It's about a 30-minute walk, and the last stretch is a steady climb on sandy track. Buses M49 and X34 stop on Heerstraße nearer the forest edge, which cuts the walk a little.
 
-Plan around the gate hours, which run from 11am to sunset every day. Last admission is one hour before sunset. You need two to three hours for the walk in, the towers and the walk out.
+Plan around the gate hours, which start at 11am and end between 5pm from November to February and 9:30pm in June and July. Last admission is one hour before closing. You need two to three hours for the walk in, the towers and the walk out.
 
 Nearby spots worth pairing with it:
 
@@ -80,13 +80,13 @@ Nearby spots worth pairing with it:
 
 ## Climbing the towers sensibly
 
-Teufelsberg is one of western Berlin's best-known day trips and sits right on the Instagram circuit, so you won't have it to yourself. The gates open at 11am. Going on a weekday and reaching the gate early usually puts you ahead of the weekend groups who come uphill after lunch.
+Teufelsberg is one of western Berlin's best-known day trips and sits right on the Instagram circuit, so you won't have it to yourself. The gates open at 11am. Going on a weekday (not a Monday or Tuesday in January or February 2027) and reaching the gate early usually puts you ahead of the weekend groups who come uphill after lunch.
 
 A few things that help:
 
 - **Pay at the entrance.** Have cash with you as a backup, and check the official Teufelsberg site for the current price and any guided tours. The tours cover the station's spy history in more detail than the site itself shows.
 - **Wear proper shoes.** Broken glass, open stairwells and missing railings are part of the place. Sandals are a bad idea.
-- **Bring water and food.** There's nothing to buy on the walk up through the forest, and the hilltop is exposed to wind.
-- **Wait your turn in the dome.** The echo only works when it's quiet, so people take turns. Respect a small group's moment before you make your own noise.
+- **Bring water and food, but pack light.** You can bring your own, though glass bottles and bags larger than A4 aren't allowed on the site. There's nothing to buy on the walk up through the forest, and the hilltop is exposed to wind.
+- **Wait your turn in the dome.** If you go up on the flashlight tour, take turns and let others finish, as the echo only works when it's quiet.
 - **Leave the art alone.** The murals are curated, so don't add tags of your own.
 - **Watch the clock.** The forest paths are unlit, so start heading down well before sunset, especially in winter when it gets dark early.

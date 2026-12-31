@@ -52,12 +52,12 @@ place:
 tags:
   - segovia
   - historic site
-quickAnswer: The Catedral de Segovia sits at the top of Segovia's old town on Plaza Mayor, its honey-colored spires visible from most approach roads into the city. From late April to mid-September it's open from 9am to 9:30pm, and for the rest of the year from 9:30am to 6:30pm. On Sundays it doesn't open until 1:30pm. Weekends get busy from noon onward, so a weekday morning is calmer. Budget 45 minutes to an hour for the nave, cloister and chapels.
+quickAnswer: The Catedral de Segovia sits at the top of Segovia's old town on Plaza Mayor, its honey-colored spires visible from most approach roads into the city. From late April to mid-September it's open from 9am to 9:30pm, and for the rest of the year from 9:30am to 6:30pm. On Sundays it doesn't open until 1:30pm. It's closed all day on 1 and 6 January, Good Friday, and 25 and 31 December. Weekends get busy from noon onward, so a weekday morning is calmer. Budget 45 minutes to an hour for the nave, cloister and chapels.
 faq:
   - q: Where exactly is the cathedral and what's the nearest landmark?
     a: It faces Plaza Mayor in Segovia's old town, at C. Marqués del Arco, 1. It's a short walk from the Alcázar at one end of the old town and the Roman aqueduct at the other.
   - q: What are the opening hours?
-    a: From about 21 April to 17 September it's 9am to 9:30pm from Monday to Saturday and 1:30pm to 9:30pm on Sunday. For the rest of the year it's 9:30am to 6:30pm, and 1:30pm to 6:30pm on Sunday. Last entry is 30 minutes before closing, and there's no sightseeing during services.
+    a: From about 21 April to 17 September it's 9am to 9:30pm from Monday to Saturday and 1:30pm to 9:30pm on Sunday. For the rest of the year it's 9:30am to 6:30pm, and 1:30pm to 6:30pm on Sunday. Last entry is 30 minutes before closing, and there's no sightseeing during services. The cathedral is closed on 1 and 6 January, Good Friday, and 25 and 31 December, and for part of the day on some religious feasts.
   - q: When is it quietest?
     a: On weekdays, from opening until about 11am. On Saturday come before 11am too, because the weekend crowds peak from noon onward.
   - q: How long should I plan for the visit?
@@ -66,11 +66,11 @@ faq:
     a: No. The tower is a guided visit with its own ticket. Tours start at 10:30am, 12pm, 1:30pm, 3pm and 4:30pm, and there are later ones in summer.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 ## What you're looking at
 
-This is the last major Gothic cathedral built in Spain, finished in the 1500s and 1600s after the previous one, closer to the Alcázar, was wrecked in a revolt. Locals still call it "the Lady of Cathedrals" for its scale and its pale limestone towers, which top out over 88 meters. Inside, the nave is unusually tall and narrow, with ribbed vaulting that pulls your eye straight up rather than forward.
+This is the last major Gothic cathedral built in Spain, finished in the 1500s and 1600s after the previous one, closer to the Alcázar, was wrecked in a revolt. Locals still call it "the Lady of Cathedrals" for its scale and its pale limestone tower, nearly 90 meters high. Inside, the nave is unusually tall and narrow, with ribbed vaulting that pulls your eye straight up rather than forward.
 
 The stained glass is the headline feature: 157 windows, most of them from the 1500s and 1600s, glowing amber and blue depending on the hour. Side chapels hold retablos, tombs and paintings accumulated over five centuries, so the walk around the ambulatory turns into a small art crawl.
 

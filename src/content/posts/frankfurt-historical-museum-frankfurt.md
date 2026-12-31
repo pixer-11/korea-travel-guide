@@ -50,7 +50,7 @@ faq:
   - q: How do I get to Historical Museum Frankfurt?
     a: Take the U4 or U5 to Dom/Römer station and walk a few minutes south toward the river. The address is Saalhof 1, between the Römerberg and the Main.
   - q: When is the museum open?
-    a: Tuesday to Sunday from 11am to 6pm, with Thursdays open until 9pm. It is closed on Mondays. Hours can change on holidays and between seasons, so check the official site before you go.
+    a: Tuesday to Sunday from 11am to 6pm, with Thursdays open until 9pm. It is closed on Mondays. Hours can change on holidays and between seasons, so check the official site before you go. It's closed on 24 and 31 December and open on 1 January.
   - q: How long should I plan for?
     a: Allow 2–3 hours for the main exhibitions. With 90 minutes, focus on the old town models and the Frankfurt Einst? galleries.
   - q: How can I avoid the crowds?

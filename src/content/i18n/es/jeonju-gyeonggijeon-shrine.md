@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: jeonju-gyeonggijeon-shrine
-srcHash: '9c57c7145d31'
+srcHash: '9eb460288667'
 title: 'Santuario Gyeonggijeon: Guía de viaje de Jeonju (4,3★)'
-description: 'El Santuario Gyeonggijeon se encuentra en pleno corazón de la Aldea Hanok de Jeonju (Jeonju Hanok Village), abre todos los días a las 9:00 y alberga el salón de retratos construido en 1410 para honrar al rey Taejo, fundador de la dinastía Joseon. 4,3★ (2.062 reseñas): qué dicen los visitantes, horarios y consejos.'
-quickAnswer: El Santuario Gyeonggijeon se encuentra en pleno corazón de la Aldea Hanok de Jeonju (Jeonju Hanok Village), abre todos los días a las 9:00 y alberga el salón de retratos construido en 1410 para honrar al rey Taejo, fundador de la dinastía Joseon. Cierra a las 18:00 de noviembre a febrero, a las 19:00 de marzo a mayo y de septiembre a octubre, y a las 20:00 de junio a agosto. La última entrada es una hora antes del cierre. Los días de semana son notablemente más tranquilos que los fines de semana, cuando la afluencia aumenta de forma constante a partir de las 11:00. Dedícale entre 45 minutos y una hora, y combínalo con un paseo por las calles hanok de los alrededores con hanbok alquilado.
+description: 'El Santuario Gyeonggijeon se encuentra en pleno corazón de la Aldea Hanok de Jeonju (Jeonju Hanok Village), abre todos los días a las 9:00 y alberga un salón de retratos en honor al rey Taejo, fundador de la dinastía Joseon, construido por primera vez en 1410 y reconstruido en 1614. 4,3★ (2.062 reseñas): qué dicen los visitantes, horarios y consejos.'
+quickAnswer: El Santuario Gyeonggijeon se encuentra en pleno corazón de la Aldea Hanok de Jeonju (Jeonju Hanok Village), abre todos los días a las 9:00 y alberga un salón de retratos en honor al rey Taejo, fundador de la dinastía Joseon, construido por primera vez en 1410 y reconstruido en 1614. Cierra a las 18:00 de noviembre a febrero, a las 19:00 de marzo a mayo y de septiembre a octubre, y a las 20:00 de junio a agosto. La última entrada es una hora antes del cierre. Los días de semana son notablemente más tranquilos que los fines de semana, cuando la afluencia aumenta de forma constante a partir de las 11:00. Dedícale entre 45 minutos y una hora, y combínalo con un paseo por las calles hanok de los alrededores con hanbok alquilado.
 faq:
   - q: ¿Cuánto tiempo debo planear para el Santuario Gyeonggijeon?
     a: Entre 45 minutos y una hora es suficiente para ver el salón principal, la exhibición de retratos y los patios laterales sin apuros.
@@ -20,13 +20,13 @@ faq:
 
 ## Por qué Gyeonggijeon es importante
 
-Cruzas la puerta exterior y el ruido de la aldea hanok se desvanece. La grava cruje bajo los pies en lugar del pavimento. Pinos, algunos centenarios, se inclinan sobre senderos de piedra que conducen a un recinto construido en 1410 para albergar un solo objeto: un retrato del rey Taejo, fundador de la dinastía Joseon.
+Cruzas la puerta exterior y el ruido de la aldea hanok se desvanece. La grava cruje bajo los pies en lugar del pavimento. Pinos, algunos centenarios, se inclinan sobre senderos de piedra que conducen a un recinto construido por primera vez en 1410 para albergar un solo objeto: un retrato del rey Taejo, fundador de la dinastía Joseon.
 
 Esto no es un decorado reconstruido. El santuario ha sido reconstruido y reparado a lo largo de seis siglos, pero su propósito nunca cambió: un lugar para venerar la imagen de un ancestro real.
 
 ## Lo que realmente verás
 
-El salón principal alberga una réplica del retrato de Taejo; el original se conserva ahora en el Museo Nacional de Corea para su preservación. El colorido dancheong rojo y blanco cubre los aleros con patrones geométricos.
+El salón principal alberga una réplica del retrato de Taejo; el original se guarda para su preservación en el Museo de Retratos Reales (Royal Portrait Museum), dentro del recinto. El colorido dancheong rojo y blanco cubre los aleros con patrones geométricos.
 
 Los edificios laterales albergan exhibiciones históricas rotativas que explican los rituales reales de Joseon y las restauraciones propias del santuario. Tómate tu tiempo para pasear junto al salón de las tablillas ancestrales y los patios laterales más silenciosos, donde las multitudes se disipan rápidamente.
 

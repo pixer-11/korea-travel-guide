@@ -54,7 +54,7 @@ faq:
   - q: How long should I plan to spend at Musée Granet?
     a: Two hours covers the main collection comfortably; add another hour if the temporary exhibitions interest you or you want to read most of the labels.
   - q: When is the quietest time to visit?
-    a: Until 18 June 2027 the museum opens at noon, and both weekdays and weekends are calmest right after opening. On weekends, crowds build through the afternoon.
+    a: Until 18 June 2027 the museum opens at noon, and both weekdays and weekends are calmest right after opening. On weekends, crowds build through the afternoon. It's closed on Mondays and on 1 January, 1 May and 25 December.
   - q: How do I get to Musée Granet without a car?
     a: It's on Place Saint-Jean de Malte in the Mazarin quarter, a 10–15 minute walk from central Aix's bus station or old town. From Aix-en-Provence TGV station, it's about 15–20 minutes by taxi or shuttle bus plus a short walk.
   - q: What are the must-see works inside?

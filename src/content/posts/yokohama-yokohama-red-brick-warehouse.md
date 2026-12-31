@@ -52,7 +52,7 @@ faq:
   - q: What's the nearest station to the Red Brick Warehouse?
     a: Bashamichi Station on the Minatomirai Line is closest, about a 10-minute walk toward the harbor. Nihon-odori Station on the same line is a similar distance.
   - q: What are the opening hours?
-    a: Building 1 is open daily from 10am to 7pm and Building 2 from 11am to 8pm, with no variation by day of the week.
+    a: Building 1 is open daily from 10am to 7pm and Building 2 from 11am to 8pm, with no variation by day of the week. Both buildings close now and then for a day of maintenance (13 January in 2027).
   - q: How long should I plan to spend there?
     a: Around 90 minutes covers both buildings and the plaza at a normal pace. Add extra time if a seasonal market or festival is running outside.
   - q: Is it crowded?
@@ -61,7 +61,7 @@ faq:
     a: Landmark Tower, Cup Noodles Museum, and the Cosmo World ferris wheel are all within a 15-20 minute walk, and Yamashita Park is an easy add to the south.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 
 Two long brick buildings sit end to end on a pier in Yokohama's Shinko district, facing the harbor where cargo ships once tied up. That's the whole premise: this was a customs warehouse for the Port of Yokohama, built in the early twentieth century, and it's now a shopping and event space without having lost the shape of what it was.

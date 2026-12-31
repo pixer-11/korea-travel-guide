@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: oxford-ashmolean-museum
-srcHash: '0a87f5cfe6fe'
+srcHash: 'd14a6b182e3a'
 title: 'Museo Ashmolean: guía de viaje de Oxford (4.7★)'
 description: 'En pleno centro de Oxford, sobre Beaumont Street, se alza el Museo Ashmolean, a pocos minutos a pie de la estación de tren y de la terminal de autobuses de Gloucester Green, con entrada general gratuita. 4.7★ (12,236 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En pleno centro de Oxford, sobre Beaumont Street, se alza el Museo Ashmolean, a pocos minutos a pie de la estación de tren y de la terminal de autobuses de Gloucester Green. La entrada general es gratuita. Abre todos los días de 10am a 5pm, aunque el horario puede variar, por lo que conviene consultar la web oficial antes de ir. Reserve entre dos y tres horas para la visita. Si llega a la hora de apertura y empieza por las plantas superiores, normalmente se adelantará a los grupos escolares.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cómo se llega al Ashmolean desde la estación de Oxford?
     a: Desde la estación de tren de Oxford hay un paseo de unos 10–15 minutos hacia el este por Hythe Bridge Street y George Street hasta Beaumont Street. La terminal de autocares de Gloucester Green queda todavía más cerca. Es mejor no ir en coche, porque en el centro apenas hay aparcamiento; utilice en su lugar los autobuses Park & Ride.
   - q: ¿Cuál es el horario de apertura?
-    a: Abre todos los días de 10am a 5pm. El horario puede variar en festivos y con motivo de eventos, por lo que conviene consultar la web oficial antes de la visita.
+    a: Abre todos los días de 10am a 5pm. El horario puede variar en festivos y con motivo de eventos, por lo que conviene consultar la web oficial antes de la visita. Suele cerrar el 24, el 25 y el 26 de diciembre y el 1 de enero.
   - q: ¿Qué más hay cerca del Ashmolean?
     a: Justo a la salida se encuentran el Martyrs' Memorial y St Giles', y enfrente está el Randolph Hotel. A pocos minutos a pie quedan Broad Street, la Biblioteca Bodleiana y la Radcliffe Camera. Subiendo por Parks Road se llega al Pitt Rivers Museum y al Museo de Historia Natural.
 ---

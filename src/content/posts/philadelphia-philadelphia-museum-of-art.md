@@ -69,32 +69,18 @@ quickAnswer: >-
   collection alone, more if you want the full Rocky staircase experience.
 faq:
   - q: What are the opening hours for the Philadelphia Museum of Art?
-    a: >-
-      10am–5pm Monday, Thursday, Saturday and Sunday; 10am–8:45pm Friday; closed
-      Tuesday and Wednesday.
+    a: 10am–5pm Monday, Thursday, Saturday and Sunday; 10am–8:45pm Friday; closed Tuesday and Wednesday. It's also closed on Christmas Day, and it closes at 3pm on December 24.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekends are busy from 10am to 5pm straight through, so Friday evening
-      after 5pm, or a Monday/Thursday morning right at opening, are your best
-      bets to avoid crowds.
+    a: Weekends are busy from 10am to 5pm straight through, so Friday evening after 5pm, or a Monday/Thursday morning right at opening, are your best bets to avoid crowds.
   - q: Do I need a ticket to see the famous steps and Rocky statue?
-    a: >-
-      No. The steps, plaza, and Rocky statue are outside the ticketed area and
-      accessible whenever the grounds are open, even if the museum itself is
-      closed.
+    a: No. The steps, plaza, and Rocky statue are outside the ticketed area and accessible whenever the grounds are open, even if the museum itself is closed.
   - q: How long should I plan for a visit?
-    a: >-
-      Two to three hours covers the major highlights; art lovers wanting to see
-      everything, including the cloister, armor hall, and modern wing, should
-      plan closer to four hours.
+    a: Two to three hours covers the major highlights; art lovers wanting to see everything, including the cloister, armor hall, and modern wing, should plan closer to four hours.
   - q: What's the easiest way to get there without a car?
-    a: >-
-      SEPTA buses 32 and 38 run along Benjamin Franklin Parkway to the front
-      steps, and the seasonal Phlash purple trolley loop also stops here from
-      Center City.
+    a: SEPTA buses 32 and 38 run along Benjamin Franklin Parkway to the front steps, and the seasonal Phlash purple trolley loop also stops here from Center City.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 ## Why this building stops people on the Parkway
 

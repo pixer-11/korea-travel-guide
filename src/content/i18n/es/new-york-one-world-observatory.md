@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-york-one-world-observatory
-srcHash: '55a54ee8b846'
+srcHash: '1519accad8a4'
 title: 'One World Observatory: Guía de viaje de Nueva York (4.7★)'
 description: One World Observatory se encuentra en los pisos 100-102 de One World Trade Center, en Lower Manhattan, al que se accede mediante un ascensor de alta velocidad que forma parte de la experiencia en sí. 4.7★ (26,316 reseñas). Lo que dicen los visitantes, horarios y consejos.
 quickAnswer: One World Observatory se encuentra en los pisos 100-102 de One World Trade Center, en Lower Manhattan, al que se accede mediante un ascensor de alta velocidad que forma parte de la experiencia en sí. Compra las entradas con horario asignado en línea con antelación, procura ir durante la primera hora tras la apertura o la última hora antes del atardecer para encontrar las filas más cortas y la mejor luz, y reserva entre 1.5 y 2 horas para la visita completa.
@@ -46,6 +46,6 @@ Las mañanas de entre semana en otoño e invierno suelen ser, en general, el mom
 
 Los neoyorquinos que llevan a familiares de visita suelen reservar la entrada con horario asignado en línea con varios días de antelación en lugar de presentarse sin reserva, ya que la disponibilidad de última hora los fines de semana y días festivos es poco fiable y los precios del mismo día suelen ser más altos. Las entradas son digitales, y el personal las verifica escaneando la pantalla del teléfono o un impreso; no se espera propina en ningún lugar del edificio, excepto en el restaurante de comida sentada, donde aplica la propina estándar de los restaurantes neoyorquinos (18-20%).
 
-El error más común entre quienes visitan por primera vez es tratarlo como una parada rápida para fotos: reserva entre 90 minutos y dos horas completas si quieres ver el filme, recorrer ambos pisos y dar una vuelta tranquila por el mirador de cristal sin sentirte apurado. Vístete pensando en una posible espera al aire libre antes del control de seguridad, incluso con buen tiempo, ya que la fila en la plaza no está completamente cubierta.
+El error más común entre quienes visitan por primera vez es tratarlo como una parada rápida para fotos: reserva entre 90 minutos y dos horas completas si quieres ver el filme, recorrer ambos pisos y dar una vuelta tranquila por el mirador de cristal sin sentirte apurado. Vístete pensando en una posible espera al aire libre antes del control de seguridad, incluso con buen tiempo, ya que la fila en la plaza no está completamente cubierta. No se puede entrar con equipaje, bolsos grandes ni comida de fuera, y el mirador no acepta efectivo.
 
 Si estás decidiendo entre esta opción y los observatorios del Empire State Building, ten en cuenta que el mirador de One World está técnicamente más alto y mira hacia el sur, sobre el puerto y la Estatua de la Libertad, mientras que el Empire State mira hacia el norte, sobre Central Park; muchos visitantes eligen según qué vista les importa más, más que considerar una opción objetivamente mejor que la otra.

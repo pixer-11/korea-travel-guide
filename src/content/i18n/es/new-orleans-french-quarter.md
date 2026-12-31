@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-orleans-french-quarter
-srcHash: '4c2dbf3e6a6d'
+srcHash: 'b3e33cc78192'
 title: 'Barrio Francés: Guía de viaje de Nueva Orleans'
 description: El Barrio Francés (French Quarter) es la cuadrícula original de Nueva Orleans del siglo XVIII, delimitada aproximadamente por Canal Street, Rampart Street, Esplanade Avenue y el río Mississippi.
 quickAnswer: 'El Barrio Francés (French Quarter) es la cuadrícula original de Nueva Orleans del siglo XVIII, delimitada aproximadamente por Canal Street, Rampart Street, Esplanade Avenue y el río Mississippi: se puede recorrer en un día, pero vale la pena quedarse dos noches por la comida y la música. Aloja cerca de Jackson Square, recórrelo todo a pie (mide unas 13 manzanas de largo por 6 de ancho) y visítalo temprano por la mañana o entre semana para verlo sin las multitudes de Bourbon Street.'
@@ -34,7 +34,7 @@ Desde los hoteles del centro, se puede cruzar fácilmente a pie por Canal Street
 
 Comienza en **Jackson Square**, presidida por la Catedral de San Luis (St. Louis Cathedral), la catedral católica en funcionamiento continuo más antigua de Estados Unidos, flanqueada por el Cabildo y el Presbytère (ambos parte del Museo Estatal de Luisiana). Artistas y lectores de tarot suelen instalarse junto a la reja de hierro de la plaza casi todos los días. Desde allí, camina por **Royal Street** en lugar de Bourbon: está llena de anticuarios, galerías de arte y una arquitectura de balcones más tranquila, y se cierra al tráfico en algunos tramos durante el mediodía para uso peatonal. **Frenchmen Street**, justo en el límite del Barrio cerca de Esplanade, es adonde van los locales a escuchar jazz en vivo y bandas de metales en clubes pequeños, generalmente con un ambiente musical mejor que el de los bares turísticos de Bourbon.
 
-En cuanto a comida, el Barrio es el lugar de origen de la muffuletta (Central Grocery es el punto de partida clásico), y los beignets son prácticamente obligatorios en Café du Monde, en Decatur Street, abierto las 24 horas y siempre lleno. Los po'boys, el gumbo y la sopa de tortuga aparecen en los menús por todas partes — Galatoire's y Antoine's son instituciones criollas de la vieja guardia si buscas una versión sentada, con mantel blanco, de esta cocina.
+En cuanto a comida, el Barrio es el lugar de origen de la muffuletta (Central Grocery es el punto de partida clásico), y los beignets son prácticamente obligatorios en Café du Monde, en Decatur Street, abierto todos los días de 7am a 11pm (hasta medianoche los viernes y sábados) y siempre lleno. Los po'boys, el gumbo y la sopa de tortuga aparecen en los menús por todas partes — Galatoire's y Antoine's son instituciones criollas de la vieja guardia si buscas una versión sentada, con mantel blanco, de esta cocina.
 
 Entra en algunos de los patios abiertos a lo largo de Royal o Chartres Street: muchos edificios mantienen sus portones abiertos durante el día, revelando frondosos jardines interiores que son el verdadero sello arquitectónico del barrio.
 
