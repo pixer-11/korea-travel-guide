@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: ajman-ajman-museum
-srcHash: '89a73f7fa6b3'
+srcHash: '4b762fa605da'
 title: 'Museo de Ajman: Guía de viaje'
 description: El Museo de Ajman ocupa el restaurado Fuerte de Ajman (Ajman Fort) del siglo XVIII, en la zona de Al Bustan, cerca de la Corniche, y merece 45–60 minutos para ver sus piezas del comercio de perlas, armas tradicionales y las salas reconstruidas de zoco (souq) y majlis.
-quickAnswer: El Museo de Ajman ocupa el restaurado Fuerte de Ajman (Ajman Fort) del siglo XVIII, en la zona de Al Bustan, cerca de la Corniche, y merece 45–60 minutos para ver sus piezas del comercio de perlas, armas tradicionales y las salas reconstruidas de zoco (souq) y majlis. Ve una mañana entre semana para evitar los grupos turísticos y las excursiones escolares, y combínalo después con un paseo por el paseo marítimo de Ajman. Es una parada conocida y sencilla de sumar si estás visitando Dubái o Sharjah, a unos 20–30 minutos en coche desde cualquiera de las dos ciudades.
+quickAnswer: El Museo de Ajman ocupa el restaurado Fuerte de Ajman (Ajman Fort) del siglo XVIII, en la zona de Al Bustan, cerca de la Corniche, y merece 45–60 minutos para ver sus piezas del comercio de perlas, armas tradicionales y las salas reconstruidas de zoco (souq) y majlis. Ve una mañana de lunes a jueves para evitar los grupos turísticos y las excursiones escolares, y combínalo después con un paseo por el paseo marítimo de Ajman. Es una parada conocida y sencilla de sumar si estás visitando Dubái o Sharjah, a unos 20–30 minutos en coche desde cualquiera de las dos ciudades.
 faq:
   - q: ¿Cuánto tiempo debería reservar para visitar el Museo de Ajman?
     a: Entre 45 minutos y una hora es suficiente para la mayoría de los visitantes; suma tiempo extra si lees toda la señalización en inglés o te detienes en las salas de comercio de perlas y armería.
@@ -40,7 +40,7 @@ No te apresures al pasar por las salas tradicionales reconstruidas: los montajes
 
 ## Cuándo ir
 
-La media mañana entre semana es la franja más tranquila, ya que los autobuses turísticos y los grupos escolares tienden a concentrarse alrededor del mediodía y los fines de semana (el fin de semana en Ajman es sábado-domingo, así que el viernes también puede estar concurrido de familias). Como en la mayor parte de los EAU, las zonas exteriores del patio son más agradables de noviembre a marzo; en pleno verano (junio-agosto) el calor hace que las galerías interiores con sombra sean, de todos modos, la parte más placentera de la visita.
+La media mañana entre semana es la franja más tranquila, ya que los autobuses turísticos y los grupos escolares tienden a concentrarse alrededor del mediodía y los fines de semana (el fin de semana en Ajman es sábado-domingo, así que el viernes también puede estar concurrido de familias). Los viernes el museo abre solo a partir de las 14:30. Como en la mayor parte de los EAU, las zonas exteriores del patio son más agradables de noviembre a marzo; en pleno verano (junio-agosto) el calor hace que las galerías interiores con sombra sean, de todos modos, la parte más placentera de la visita.
 
 El museo tiene suficiente espacio cubierto como para funcionar como un buen respiro del sol al mediodía, sea cual sea la temporada.
 

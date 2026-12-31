@@ -65,14 +65,7 @@ place:
 tags:
   - ho chi minh city
   - trendy cafe
-quickAnswer: >-
-  Tonkin Specialty Coffee is a small, design-forward café at 91 Lý Tự Trọng in
-  District 1's Bến Thành ward, a short walk from the Bến Thành Market
-  roundabout. Go for pour-over and Vietnamese-style specialty coffee made from
-  single-origin Vietnamese beans (think Da Lat, Cau Dat) rather than the usual
-  condensed-milk street brew, budget 30-45 minutes, and expect to pay
-  street-food-level prices for café-level craft. It's compact, so aim for a
-  mid-morning weekday visit if you want a seat rather than a takeaway cup.
+quickAnswer: Tonkin Specialty Coffee is a small, design-forward café at 91 Lý Tự Trọng in District 1's Bến Thành ward, a short walk from the Bến Thành Market roundabout. Go for the egg coffee, the house signature, and other Vietnamese coffees built on Robusta, budget 30-45 minutes, and expect to pay street-food-level prices for café-level craft. It's compact, so aim for a mid-morning weekday visit if you want a seat rather than a takeaway cup.
 faq:
   - q: How do I get to Tonkin Specialty Coffee?
     a: It's at 91 Lý Tự Trọng in District 1's Bến Thành ward, about a 5-7 minute walk from Bến Thành Market. Ride-hailing apps like Grab or a metered taxi are the easiest options from elsewhere in the city.
@@ -81,30 +74,30 @@ faq:
   - q: How long should I plan to stay?
     a: 30 to 45 minutes is typical for a sit-down cup, given the small seating area. If it's busy, a takeaway order is quick.
   - q: What should I order?
-    a: Try a single-origin pour-over made from Vietnamese highland beans (Da Lat or Cau Dat are common origins), or a phin-brewed specialty coffee if you want the classic Vietnamese format with higher-grade beans.
+    a: Try the egg coffee, the house signature. There are also Vietnamese coffees and cold brews.
   - q: What's nearby if I want to make a morning of it?
     a: Bến Thành Market is a short walk away, and the Bitexco Financial Tower and Saigon Notre-Dame Cathedral / Central Post Office are both within 10-15 minutes on foot.
 aiGenerated: true
-updatedDate: '2026-12-06'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
 
-Ho Chi Minh City's coffee scene has two tracks: the ubiquitous roadside cà phê sữa đá stalls, and a newer wave of specialty roasters treating Vietnamese beans the way Ethiopia or Colombia treats theirs, with single-origin sourcing, manual brew methods, and tasting notes on the menu. Tonkin Specialty Coffee sits firmly in the second camp. With a 4.8 rating across more than 4,500 reviews, it's one of the most consistently praised specialty spots in District 1, and it's built its reputation on doing one thing carefully (Vietnamese-grown specialty coffee) rather than chasing a sprawling menu.
+Ho Chi Minh City's coffee scene has two tracks: the ubiquitous roadside cà phê sữa đá stalls, and a newer wave of specialty roasters treating Vietnamese beans the way Ethiopia or Colombia treats theirs, with single-origin sourcing, manual brew methods, and tasting notes on the menu. Tonkin Specialty Coffee sits firmly in the second camp. With a 4.8 rating across more than 4,500 reviews, it's one of the most consistently praised specialty spots in District 1, and it's built its reputation on Vietnamese-grown coffee.
 
-The name nods to Tonkin, the old term for northern Vietnam, but the beans on offer typically span the country's coffee highlands, including Arabica and fine Robusta from regions like Da Lat and Cau Dat. That's the real draw: tasting Vietnamese coffee as a specialty product, brewed via pour-over, AeroPress, or cold drip, alongside the classic phin filter.
+The name nods to Tonkin, the old term for northern Vietnam, but the coffee comes from further south, from the house's own farm in the Dak Nong highlands, with fine Robusta up front. That's the real draw: Vietnamese coffee from a named source, served in the local style and as cold brew.
 
 ## Getting there
 
-The café is at 91 Lý Tự Trọng, in Bến Thành ward, District 1, the historic core of Saigon. It's roughly a 5–7 minute walk from Bến Thành Market, making it an easy add-on to a morning market visit or a stroll toward Nguyễn Huệ Walking Street. Landmarks nearby include the Bitexco Financial Tower (about 10–15 minutes on foot) and the Saigon Notre-Dame Cathedral/Central Post Office area (also walkable, roughly 15 minutes).
+The café is upstairs at 91 Lý Tự Trọng, in Bến Thành ward, District 1, the historic core of Saigon. It's roughly a 5–7 minute walk from Bến Thành Market, making it an easy add-on to a morning market visit or a stroll toward Nguyễn Huệ Walking Street. Landmarks nearby include the Bitexco Financial Tower (about 10–15 minutes on foot) and the Saigon Notre-Dame Cathedral/Central Post Office area (also walkable, roughly 15 minutes).
 
-Grab (Vietnam's dominant ride-hailing app) or a metered taxi from anywhere in District 1 will get you there in minutes given the central location; motorbike taxis are the fastest way through midday traffic. There's no metro line serving this exact block yet, so walking or ride-hailing is the practical approach.
+Grab (Vietnam's dominant ride-hailing app) or a metered taxi from anywhere in District 1 will get you there in minutes given the central location; motorbike taxis are the fastest way through midday traffic. Metro Line 1's Bến Thành station, by the market, is another way to get close.
 
 ## What to see and drink
 
-The space itself is small and minimalist. Expect exposed materials, warm wood tones, and a counter where the brewing happens in full view. This is a place to watch technique: baristas here treat pour-over and filter coffee with the same precision you'd see in Melbourne or Seoul specialty cafés, but the raw material is 100% Vietnamese.
+The décor draws on Vietnamese folk culture, with traditional hats, folk masks and Indochine design touches.
 
-Order a single-origin pour-over if you want to taste what Vietnamese Arabica can do outside the condensed-milk formula, or ask for a traditional phin brewed with specialty-grade beans for a familiar format with an elevated result. Cold brew and cà phê sữa đá riffs are usually available too, for those who want the classic flavor profile without sacrificing bean quality.
+Order the egg coffee first. Cold brews, including coconut and citrus versions, are on the menu too.
 
 Given the price level is on the affordable end for a specialty café, this is a rare chance to sample serious third-wave coffee craft at prices well below what similar quality costs in Tokyo, Singapore, or Sydney.
 

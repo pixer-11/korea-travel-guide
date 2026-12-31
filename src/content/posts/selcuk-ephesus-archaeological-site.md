@@ -49,10 +49,10 @@ faq:
   - q: When is Ephesus least crowded?
     a: Right at 8:00 AM opening or, in summer, after 4:00 PM, before and after the main wave of cruise-ship and tour-bus groups from Kuşadası arrive.
   - q: Is the Temple of Artemis worth visiting too?
-    a: It's a quick stop (only a single reconstructed column remains in a field near town), but many visitors combine it with the Ephesus Archaeological Museum in Selçuk, which holds artifacts from the original temple.
+    a: The site has been closed to visitors since 9 December 2026. Only a single reconstructed column remains, and you can see it from the road. The Ephesus Archaeological Museum in Selçuk holds artifacts from the original temple.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 
 ## Why Ephesus still stops people cold
@@ -87,7 +87,7 @@ Bring water. There's little shade once you're past the entrance gate, and the ma
 
 Ephesus isn't an isolated ruin field. The House of the Virgin Mary and the Basilica of St. John are both a short drive away, and the Ephesus Archaeological Museum in central Selçuk holds artifacts pulled straight from the site, including items from the Temple of Artemis.
 
-The temple itself, one of the Seven Wonders of the Ancient World, survives now as a single reconstructed column in a field outside town, worth a quick stop, not a special trip.
+The temple itself, one of the Seven Wonders of the Ancient World, survives now as a single reconstructed column in a field outside town. That site has been closed to visitors since 9 December 2026, but you can see the column from the road.
 
 Give yourself a full day in Selçuk if you want the ruins plus these companion sites without rushing.
 

@@ -54,30 +54,15 @@ tags:
 quickAnswer: Eggslut is the egg-sandwich stall inside Grand Central Market at 317 S Broadway in Downtown LA, open daily 8am–2pm only. This is breakfast/brunch, not an all-day option. Go right at 8am (quietest window on weekdays 8–10am, weekends 8–9am) and avoid the 10am–2pm weekend crush when the line snakes past the neighboring stalls. Order the signature Slut or Fairfax sandwich, grab a market stool, and budget 20-40 minutes total including the queue.
 faq:
   - q: What are Eggslut's hours?
-    a: >-
-      Eggslut is open daily from 8:00 AM to 2:00 PM — every day of the week,
-      with no dinner or late-afternoon service, so plan a breakfast or
-      early-lunch visit.
+    a: Eggslut is open daily from 8:00 AM to 2:00 PM — every day of the week, with no dinner or late-afternoon service, so plan a breakfast or early-lunch visit.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays, 8am–10am is calmest. On weekends the quiet window is even
-      shorter, just 8am–9am, before the brunch crowd fills the market.
+    a: Weekdays, 8am–10am is calmest. On weekends the quiet window is even shorter, just 8am–9am, before the brunch crowd fills the market.
   - q: How do I get to Eggslut / Grand Central Market?
-    a: >-
-      It's at 317 S Broadway in Downtown LA's Historic Core, inside Grand
-      Central Market. The nearest transit stop is Pershing Square Station (Metro
-      B/D Lines), about a 2-minute walk away.
+    a: It's at 317 S Broadway in Downtown LA's Historic Core, inside Grand Central Market. The nearest transit stop is Pershing Square Station (Metro B/D Lines), about a 2-minute walk away.
   - q: How long should I budget for a visit?
-    a: >-
-      Plan for 20–40 minutes including the line — faster right at opening,
-      longer if you arrive on a weekend after 10am when the queue is at its
-      longest.
+    a: Plan for 20–40 minutes including the line — faster right at opening, longer if you arrive on a weekend after 10am when the queue is at its longest.
   - q: What should I order?
-    a: >-
-      The Fairfax sandwich (scrambled egg, cheddar, caramelized onion, sriracha
-      aioli on brioche) is the fastest, most popular order. The signature Slut,
-      a coddled egg over potato purée served in a jar, is the classic
-      sit-and-eat option.
+    a: The Fairfax sandwich (scrambled egg, cheddar, caramelized onion, sriracha mayo on brioche) is the fastest, most popular order. The signature Slut, a coddled egg over potato purée served in a jar, is the classic sit-and-eat option.
 aiGenerated: true
 draft: false
 photoless: true
@@ -90,7 +75,7 @@ heroImage:
   focus:
     x: 50
     'y': 45
-updatedDate: '2026-12-14'
+updatedDate: '2027-01-01'
 ---
 
 ## Why Eggslut is worth the line
@@ -101,7 +86,7 @@ This is a breakfast institution that grew out of a food truck into one of Downto
 
 ## What to order
 
-The menu is short and deliberately so. The signature "Slut" is a coddled egg served in a glass jar over creamy potato purée, chives scattered on top, a small wooden spoon for scraping the bottom. It's rich and a little indulgent for 8am. The "Fairfax" is the sandwich most people actually order: a soft-scrambled egg, cheddar, caramelized onions, and sriracha aioli packed into a brioche bun that gives slightly under the weight of the egg.
+The menu is short and deliberately so. The signature "Slut" is a coddled egg served in a glass jar over creamy potato purée, chives scattered on top, a small wooden spoon for scraping the bottom. It's rich and a little indulgent for 8am. The "Fairfax" is the sandwich most people actually order: a soft-scrambled egg, cheddar, caramelized onions, and sriracha mayo packed into a brioche bun that gives slightly under the weight of the egg.
 
 Both come out fast because the line cooks work in tight, practiced motion behind the counter. You can watch the whole process, egg cracked to sandwich wrapped, in under a minute. Portions are not huge; this is a snack-sized indulgence, not a sit-down brunch, and the price sits in the mid-range for what you get, given the market setting.
 

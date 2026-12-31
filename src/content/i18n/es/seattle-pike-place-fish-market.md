@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: seattle-pike-place-fish-market
-srcHash: 'e5a6ffcf3d86'
+srcHash: '08bfd117c24d'
 title: 'Pike Place Fish Market: guía de viaje de Seattle (4,6★)'
 description: 'Pike Place Fish Market está justo dentro de la galería principal de Pike Place Market, en el centro de Seattle, en la esquina de Pike St y Pike Place. 4,6★ (4.524 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Pike Place Fish Market está justo dentro de la galería principal de Pike Place Market, en el centro de Seattle, en la esquina de Pike St y Pike Place. Conviene ir apenas abre, entre las 7:00 y las 10:00 h en días laborables o entre las 7:00 y las 9:00 h los fines de semana, antes de que lleguen los grupos turísticos y se agolpe la multitud que viene a ver el lanzamiento de pescado, entre las 10:00 y las 17:00 h. Es un puesto de pescado en pleno funcionamiento, no un espectáculo montado para turistas, aunque el espectáculo sea auténtico.
 faq:
   - q: ¿Dónde está exactamente Pike Place Fish Market?
-    a: Está en 86 Pike St, Seattle, justo dentro de la galería principal de Pike Place Market, en la esquina de Pike St y Pike Place.
+    a: Está en 86 Pike Place, Seattle, justo dentro de la galería principal de Pike Place Market, en la esquina de Pike St y Pike Place.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Los días laborables entre las 7:00 y las 10:00 h, o las mañanas de fin de semana entre las 7:00 y las 9:00 h. Conviene evitar los fines de semana entre las 10:00 y las 17:00 h, cuando la afluencia de grupos turísticos alcanza su punto máximo.
   - q: ¿Cuál es el horario de apertura?
@@ -20,7 +20,7 @@ faq:
 
 ## Lo que en realidad se ve
 
-Esto es un mostrador de pescado en pleno funcionamiento, no un decorado de teatro. Desde la década de 1930 vende salmón, cangrejo, halibut y mariscos desde un puesto ubicado en 86 Pike St, justo donde la galería principal de Pike Place Market se encuentra con la calle.
+Esto es un mostrador de pescado en pleno funcionamiento, no un decorado de teatro. Desde la década de 1930 vende salmón, cangrejo, halibut y mariscos desde un puesto ubicado en 86 Pike Place, justo donde la galería principal de Pike Place Market se encuentra con la calle.
 
 El momento célebre ocurre cuando un cliente pide un salmón entero: un vendedor grita el pedido de un extremo al otro del mostrador y otro lo atrapa a mano limpia, sobre la exhibición de hielo. Sucede decenas de veces al día, sin horario fijo. Conviene ubicarse cerca del extremo donde está la balanza, que es donde caen las capturas.
 

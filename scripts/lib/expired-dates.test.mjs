@@ -2,7 +2,7 @@
 // 지난 일의 기록과 아직 맞는 문장은 건드리지 않는다(주간 알림이 헛지적으로 채워지면 아무도 안 읽는다).
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { expiredOn, expiredSentences, datesIn } from './expired-dates.mjs';
+import { expiredOn, expiredSentences, datesIn, readerText } from './expired-dates.mjs';
 
 const LATER = '2040-01-01';
 
@@ -79,4 +79,13 @@ test('해가 없는 날짜는 해마다 되풀이되는 말일 수 있어 보지
 test('글을 문장으로 나눈다: 굵은 글씨로 끝나는 문장이 다음 문장의 날짜를 물려받지 않는다', () => {
   assert.deepEqual(expiredSentences('**The crater is closed for now.** Bromo erupted on 5 November 2026.\n\nThe top is closed for its yearly maintenance from 4 January to 5 February 2027.', LATER),
     [{ day: '2027-02-05', text: 'The top is closed for its yearly maintenance from 4 January to 5 February 2027.' }]);
+});
+
+test('일정표는 날마다의 소개와 들르는 곳 설명까지 읽는다', () => {
+  const page = { description: 'Three days.', faq: [{ q: 'q', a: 'Yes.' }], itinerary: [
+    { intro: 'Start at the temple.', stops: [{ slug: 'a', why: 'The Jadeite Cabbage is on show at the Southern Branch until 7 March 2027.' }] },
+    { intro: 'The gate is covered for restoration until November 2032.', stops: [] }] };
+  assert.deepEqual(expiredSentences(readerText(page), '2027-03-08').map((x) => x.day), ['2027-03-07']);
+  assert.equal(expiredSentences(readerText(page), '2027-03-07').length, 0);
+  assert.equal(expiredSentences(readerText(page), '2032-12-01').length, 2);
 });

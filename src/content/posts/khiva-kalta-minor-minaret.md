@@ -90,12 +90,12 @@ faq:
   - q: When is the quietest time to visit?
     a: Between 7am and 9am on both weekdays and weekends, before tour groups arrive. Weekends stay busy from 10am until 11pm.
   - q: How do I get to Kalta Minor from outside Khiva?
-    a: Fly or take the train to Urgench, then a taxi (about 30-35 minutes) to Khiva's West Gate, Ata Darvoza. The minaret is a two-minute walk inside the gate.
+    a: Khiva has its own railway station, just east of the walled city, with trains from Tashkent, Samarkand and Bukhara. If you fly, you land at Urgench and take a taxi (about 30-35 minutes) to Khiva's West Gate, Ata Darvoza. The minaret is a two-minute walk inside the gate.
   - q: How long should I spend there?
     a: 20-30 minutes at the minaret itself is enough, but pair it with the adjacent Kunya-Ark citadel and Muhammad Amin Khan Madrasa for a fuller hour, or half a day for the whole old town.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 ---
 
 You see it before you reach it, a fat turquoise barrel rising over the mud-brick skyline of Ichan-Qala, looking less like a minaret and more like the base of something that was supposed to keep going.
@@ -112,7 +112,7 @@ What's left is a wide, squat cylinder wrapped entirely in glazed tiles, turquois
 
 Kalta Minor sits inside Ichan-Qala, Khiva's walled inner city, right by the Kunya-Ark citadel and the Muhammad Amin Khan Madrasa.
 
-- If you're arriving by train or shared taxi from Urgench (Khiva's nearest airport and rail hub, about 30-35 minutes away), a taxi drops you at the West Gate (Ata Darvoza) in minutes.
+- Khiva's railway station is just over a kilometer east of the walls, and the nearest airport is at Urgench, about 30-35 minutes away. From either, a taxi can drop you at the West Gate (Ata Darvoza).
 - From there it's a two-minute walk straight in. The minaret is one of the first things you'll see.
 - The whole old town is walkable; once inside, you won't need transport again.
 

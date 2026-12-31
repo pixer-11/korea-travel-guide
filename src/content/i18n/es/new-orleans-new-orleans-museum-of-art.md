@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: new-orleans-new-orleans-museum-of-art
-srcHash: '3ef14c5b5850'
+srcHash: 'ddef0f898691'
 title: 'Museo de Arte de Nueva Orleans (NOMA): Guía de viaje (4.7★)'
 description: 'El NOMA se encuentra al borde de City Park, en Mid-City, un edificio de estilo Beaux-Arts que alberga más de 40,000 obras, desde huevos Fabergé hasta biombos japoneses de la era Edo. 4.7★ (5,480 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El NOMA se encuentra al borde de City Park, en Mid-City, un edificio de estilo Beaux-Arts que alberga más de 40,000 obras, desde huevos Fabergé hasta biombos japoneses de la era Edo. Dedícale entre dos y tres horas, y luego camina directo hacia el contiguo Sydney and Besthoff Sculpture Garden. Cierra los lunes; ve un martes o jueves por la mañana para evitar las multitudes del fin de semana.
+quickAnswer: El NOMA se encuentra al borde de City Park, en Mid-City, un edificio de estilo Beaux-Arts que alberga más de 40,000 obras, desde huevos Fabergé hasta biombos japoneses de la era Edo. Dedícale entre dos y tres horas, y luego camina directo hacia el contiguo Sydney and Walda Besthoff Sculpture Garden. Cierra los lunes; ve un martes o jueves por la mañana para evitar las multitudes del fin de semana.
 faq:
   - q: ¿Cuánto tiempo debería reservar para el NOMA?
     a: Planea entre dos y tres horas para las galerías del museo, más entre 45 minutos y una hora si recorres el contiguo Sydney and Walda Besthoff Sculpture Garden.
   - q: ¿El NOMA abre todos los días?
-    a: Cierra los lunes. Los martes, jueves, viernes, sábado y domingo abre de 10am a 5pm, y los miércoles permanece abierto hasta más tarde, hasta las 7pm.
+    a: Cierra los lunes, además de Año Nuevo, el sábado de Endymion, Lundi Gras, Mardi Gras, Acción de Gracias y Navidad. Los martes, jueves, viernes, sábado y domingo abre de 10am a 5pm, y los miércoles, de 12pm a 7pm.
   - q: ¿Cuál es el mejor momento para ir sin multitudes?
     a: Las mañanas de días de semana, especialmente los martes o jueves justo a la apertura, son más tranquilas que los fines de semana, cuando la popularidad del museo trae multitudes más grandes por la tarde.
   - q: ¿El jardín de esculturas es gratuito?
@@ -30,7 +30,7 @@ Es el tipo de museo donde puedes deambular veinte minutos y toparte con algo ine
 
 El NOMA se ubica dentro de City Park, en 1 Collins Diboll Circle, a pocos minutos a pie de la entrada principal del parque sobre Esplanade Avenue. La línea del tranvía Canal Streetcar de la RTA te deja en la terminal City Park/Museum, a un corto paseo a través del parque hasta las escalinatas de entrada.
 
-Si vas en auto, hay un estacionamiento de pago justo junto al museo —útil, ya que City Park es enorme y la entrada al jardín de esculturas queda a otro trecho de caminata respecto de las demás atracciones del parque.
+Si vas en auto, puedes estacionar gratis en Lelong Drive y en las calles de City Park alrededor del museo —útil, ya que City Park es enorme y la entrada al jardín de esculturas queda a otro trecho de caminata respecto de las demás atracciones del parque.
 
 Bajar de un servicio de transporte privado también es sencillo; solo confirma que te dirigen al circuito del museo y no a otra dirección dentro de City Park.
 
@@ -55,7 +55,7 @@ Lleva buen calzado —los senderos son de grava y a veces irregulares cerca del 
 
 ## Cuándo ir
 
-El NOMA cierra los lunes. Los horarios varían durante el resto de la semana, y por lo general una tarde permanece abierto más tiempo que las demás, lo cual es la mejor ventana si quieres una visita más tranquila y tardía. Verifica los horarios vigentes antes de ir.
+El NOMA cierra los lunes y algunos días festivos, entre ellos Año Nuevo, Mardi Gras, Acción de Gracias y Navidad. Los horarios varían durante el resto de la semana, y por lo general una tarde permanece abierto más tiempo que las demás, lo cual es la mejor ventana si quieres una visita más tranquila y tardía. Verifica los horarios vigentes antes de ir.
 
 Dada su popularidad, los fines de semana traen las mayores multitudes, especialmente a primera hora de la tarde, cuando se superponen los grupos turísticos y las familias. Un martes o jueves por la mañana, justo a la apertura, es tu mejor apuesta para evitar las aglomeraciones.
 

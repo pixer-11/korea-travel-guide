@@ -1,6 +1,6 @@
 ---
 title: 'Elfreth''s Alley Museum: Philadelphia Travel Guide (4.6★)'
-description: Elfreth's Alley Museum sits at 126 Elfreth's Alley in Philadelphia's Old City, on the narrow cobblestone lane known as the oldest continuously inhabited residential street in America. 4.6★ (4,608 reviews). What visitors say, hours, and tips.
+description: Elfreth's Alley Museum sits at 126 Elfreth's Alley in Philadelphia's Old City, on a narrow cobblestone lane known as one of the oldest continuously inhabited residential streets in America. 4.6★ (4,608 reviews). What visitors say, hours, and tips.
 country: United States
 region: Philadelphia
 category: hidden-gem
@@ -23,60 +23,32 @@ gallery:
 place:
   id: ChIJn_0OoojIxokRli62b71uVCo
   name: Elfreth's Alley Museum
-  address: '126 Elfreth''s Alley, Philadelphia, PA 19106, USA'
+  address: 126 Elfreth's Alley, Philadelphia, PA 19106, USA
   rating: 4.6
   userRatingsTotal: 4608
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=3050184607538753174&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=3050184607538753174&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 39.952717799999995
   lng: -75.14243909999999
-  openingHours:
-    - 'Monday: Closed'
-    - 'Tuesday: Closed'
-    - 'Wednesday: Closed'
-    - 'Thursday: Closed'
-    - 'Friday: 12:00 – 4:00 PM'
-    - 'Saturday: 12:00 – 4:00 PM'
-    - 'Sunday: 12:00 – 4:00 PM'
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - philadelphia
   - old quarter
-quickAnswer: >-
-  Elfreth's Alley Museum sits at 126 Elfreth's Alley in Philadelphia's Old City,
-  on the narrow cobblestone lane known as the oldest continuously inhabited
-  residential street in America. The alley is a public street you can walk any
-  day. The museum house is open only Friday to Sunday, 12:00 to 4:00 PM, so plan
-  your visit around that window.
+quickAnswer: Elfreth's Alley Museum sits at 126 Elfreth's Alley in Philadelphia's Old City, on a narrow cobblestone lane known as one of the oldest continuously inhabited residential streets in America. The alley is a public street you can walk any day. The museum house is open from April to November (it reopens on April 2, 2027), Friday to Sunday, 12:00 to 4:00 PM, so plan your visit around that window.
 faq:
   - q: What days is Elfreth's Alley Museum open?
-    a: >-
-      The museum house at 126 Elfreth's Alley is open Friday, Saturday and
-      Sunday from 12:00 to 4:00 PM. It is closed Monday through Thursday. The
-      alley itself is a public street, so you can walk it any day.
+    a: From April to November the museum house at 126 Elfreth's Alley is open Friday, Saturday and Sunday from 12:00 to 4:00 PM (it reopens on April 2, 2027). It is closed Monday through Thursday, and over the winter. The alley itself is a public street, so you can walk it any day.
   - q: How do I get to Elfreth's Alley by public transport?
-    a: >-
-      Take SEPTA's Market-Frankford Line to 2nd Street station. Walk north on
-      2nd Street about three blocks, past Arch Street. The alley runs east off
-      2nd Street toward Front Street.
+    a: Take SEPTA's Market-Frankford Line to 2nd Street station. Walk north on 2nd Street about three blocks, past Arch Street. The alley runs east off 2nd Street toward Front Street.
   - q: How long should I spend at Elfreth's Alley?
-    a: >-
-      Around 30 to 45 minutes covers the museum house and a slow walk along the
-      lane. Most visitors combine it with the Betsy Ross House and Christ Church
-      nearby for a half-day in Old City.
+    a: Around 30 to 45 minutes covers the museum house and a slow walk along the lane. Most visitors combine it with the Betsy Ross House and Christ Church nearby for a half-day in Old City.
   - q: Can I go inside the houses on Elfreth's Alley?
-    a: >-
-      Only the museum house is open regularly. The other houses are private
-      homes. Some open to ticket holders during the residents' annual events,
-      such as Fete Days in early summer and Deck the Alley in December. Check
-      the museum's calendar for dates.
+    a: Only the museum house is open regularly. The other houses are private homes. Some open to ticket holders during the residents' annual events, such as Fete Days in early summer and Deck the Alley in December. Check the museum's calendar for dates.
   - q: Where can I find admission and tour prices?
-    a: >-
-      Current admission and guided tour details are posted on the Elfreth's
-      Alley Museum official website and at the museum house itself.
+    a: Current admission and guided tour details are posted on the Elfreth's Alley Museum official website and at the museum house itself.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-30'
+updatedDate: '2027-01-01'
 ---
 
 ## A street people still live on
@@ -107,11 +79,11 @@ Residents here have spent decades sharing their front steps with visitors. A few
 - **Leave the side courts alone.** Tiny gated passages such as Bladen's Court belong to the residents.
 - **Use the museum as your way in.** Questions about who lived where are best asked at number 126. Knocking on doors is not the way.
 
-Time your visit for the museum's opening days. Monday to Thursday the museum is closed, and you'll only see the outside of the houses. The street is well known and popular with photographers. Arriving right at noon on a Friday gives you the house before weekend sightseers build up through the afternoon.
+Time your visit for the museum's opening days. Monday to Thursday, and through the winter, the museum is closed, and you'll only see the outside of the houses. The street is well known and popular with photographers. Arriving right at noon on a Friday gives you the house before weekend sightseers build up through the afternoon.
 
 ## When to plan around
 
-The museum keeps short hours: **Friday, Saturday and Sunday, 12:00 to 4:00 PM**. It is closed Monday through Thursday. A weekday walk-through still works if you only want the facade and the cobbles.
+The museum keeps short hours from April to November: **Friday, Saturday and Sunday, 12:00 to 4:00 PM**. It is closed Monday through Thursday and over the winter. A weekday walk-through still works if you only want the facade and the cobbles.
 
 The residents' association also runs occasional open-house events. These include **Fete Days** in early summer and **Deck the Alley** in December, when some private homes open to ticket holders. Dates change each year, so check the museum's calendar. Spring and autumn are the best seasons for a comfortable walk. Summer afternoons can be humid between the brick walls.
 

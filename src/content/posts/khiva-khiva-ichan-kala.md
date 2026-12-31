@@ -49,33 +49,18 @@ quickAnswer: >-
   courtyards to yourself.
 faq:
   - q: How long do I need to see Ichan Kala?
-    a: >-
-      Walking the whole walled city takes under 20 minutes, but plan a full day
-      to actually enter the palaces, minarets and museums. Many visitors stay
-      overnight to see it at both sunset and sunrise.
+    a: Walking the whole walled city takes under 20 minutes, but plan a full day to actually enter the palaces, minarets and museums. Many visitors stay overnight to see it at both sunset and sunrise.
   - q: How do I get to Khiva?
-    a: >-
-      Fly into Urgench airport, about 35km away, or take an overnight train or
-      shared taxi from Bukhara. From Urgench, taxis and shuttles run regularly
-      into Khiva.
+    a: Trains from Tashkent, Samarkand and Bukhara run right into Khiva, where the station is just over a kilometer east of Ichan Kala. You can also fly to Urgench airport, about 35km away, and take a taxi from there.
   - q: Is there an entrance fee for Ichan Kala?
-    a: >-
-      Yes, a combined ticket sold at the main gates covers entry to the walled
-      city and most museums inside. Prices and validity periods change, so check
-      current rates locally before buying.
+    a: Yes, a combined ticket sold at the main gates covers entry to the walled city and most museums inside. Prices and validity periods change, so check current rates locally before buying.
   - q: When is the best time to visit?
-    a: >-
-      April-May and September-October offer mild weather and good light. Early
-      morning or the last couple of hours before sunset are best any time of
-      year, both for light and for avoiding tour groups.
+    a: April-May and September-October offer mild weather and good light. Early morning or the last couple of hours before sunset are best any time of year, both for light and for avoiding tour groups.
   - q: Is Ichan Kala crowded?
-    a: >-
-      It's still relatively under-the-radar compared to Samarkand or Bukhara.
-      Arriving through the West Gate (Ota Darvoza) early in the day is the
-      easiest way to get quiet courtyards to yourself.
+    a: It's still relatively under-the-radar compared to Samarkand or Bukhara. Arriving through the West Gate (Ota Darvoza) early in the day is the easiest way to get quiet courtyards to yourself.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-07'
+updatedDate: '2027-01-01'
 ---
 ## Why Ichan Kala is worth the journey
 
@@ -85,7 +70,7 @@ The whole inner town is enclosed by 2.2km of crenellated clay walls, and almost 
 
 ## Getting there and getting in
 
-Khiva is reachable by overnight train or a long shared-taxi ride from Bukhara or Urgench, whose small airport is about 35km away and the usual gateway for visitors flying in.
+Khiva has its own railway station, with trains from Tashkent, Samarkand and Bukhara, and shared taxis make the long drive from Bukhara. Urgench, about 35km away, has a small airport, the usual gateway for visitors flying in.
 
 Ichan Kala has four gates (Ota Darvoza (West), Bog'cha Darvoza (North), Polvon Darvoza (East), and Tosh Darvoza (South)), and most travelers enter through Ota Darvoza, the West Gate, closest to the newer town of Dichan Kala outside the walls.
 

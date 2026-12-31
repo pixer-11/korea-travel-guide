@@ -1,6 +1,6 @@
 ---
 title: 'Texas Capitol: Austin Travel Guide (4.8★)'
-description: The Texas Capitol, at 1100 Congress Ave., is open daily (7am–8pm weekdays, 9am–8pm weekends) and free to enter. 4.8★ (5,299 reviews). What visitors say, hours, and tips.
+description: The Texas Capitol, at 1100 Congress Ave., is open 7am–8pm on weekdays and 9am–8pm on weekends, and is free to enter. 4.8★ (5,299 reviews). What visitors say, hours, and tips.
 country: United States
 region: Austin
 category: attraction
@@ -35,17 +35,12 @@ place:
 tags:
   - austin
   - top attraction
-quickAnswer: >-
-  The Texas Capitol, at 1100 Congress Ave., is open daily (7am–8pm weekdays,
-  9am–8pm weekends) and free to enter. Walk the grounds, stand under the rotunda
-  dome, and join a free guided or self-guided tour of the House and Senate
-  chambers. Arrive right at opening on a weekday to see it before tour groups
-  and school buses arrive.
+quickAnswer: The Texas Capitol, at 1100 Congress Ave., is open 7am–8pm on weekdays and 9am–8pm on weekends, and is free to enter. Walk the grounds, stand under the rotunda dome, and join a free guided or self-guided tour of the House and Senate chambers. Arrive right at opening on a weekday to see it before tour groups and school buses arrive.
 faq:
   - q: Do I need a ticket to visit the Texas Capitol?
     a: No. Entry, the self-guided walk-through, and the guided tours are all free. You just pass through security screening at the entrance.
   - q: What are the opening hours?
-    a: 7am–8pm Monday through Friday, and 9am–8pm on Saturday and Sunday. Confirm current hours before visiting, since government building schedules can shift around holidays or legislative sessions.
+    a: 7am–8pm Monday through Friday, and 9am–8pm on Saturday and Sunday. It is closed on Easter Sunday, Thanksgiving, Christmas Eve, Christmas Day and New Year's Day. Confirm current hours before visiting, since government building schedules can shift around holidays or legislative sessions.
   - q: When is it quietest?
     a: Weekday mornings right at opening tend to be calmest, before school tour groups and midday visitors arrive. Weekend afternoons are the busiest.
   - q: How long should I plan to spend there?
@@ -54,14 +49,14 @@ faq:
     a: Take one of the downtown bus routes along Congress or 11th Street. MetroRail's Red Line ends at Downtown Station on 4th Street, a 15–20 minute walk south of the Capitol.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
 
 You don't need a reason beyond the building itself. Finished in 1888 out of pink Texas granite, it's taller than the U.S. Capitol in Washington. A fact Texans will mention before you can.
 
-Walk up Congress Avenue and the dome catches the light first, a copper-green cap on pale pink stone. Inside, the rotunda opens straight up through the floors, ringed by portraits of Texas governors, footsteps echoing off marble.
+Walk up Congress Avenue and the dome catches the light first, painted metal made to match the pink granite below. Inside, the rotunda opens straight up through the floors, ringed by portraits of Texas governors, footsteps echoing off marble.
 
 ## Getting there
 
@@ -85,13 +80,13 @@ Don't skip the basement extension, a 1990s addition built entirely underground s
 
 The 22-acre grounds are as worth your time as the interior.
 
-Live oaks shade a network of paths dotted with monuments, to Texas Rangers, Confederate soldiers, firefighters, and the USS Texas among others. On a warm afternoon, locals cut through here on lunch breaks, and the lawn out front is a popular spot for photos with the dome as backdrop.
+Live oaks shade a network of paths dotted with monuments to Terry's Texas Rangers, Confederate soldiers, volunteer firemen and the heroes of the Alamo, among others. On a warm afternoon, locals cut through here on lunch breaks, and the lawn out front is a popular spot for photos with the dome as backdrop.
 
-The Capitol also anchors the south end of the University of Texas campus, so it's easy to pair a visit with a walk up Congress or over to the UT Tower a mile north.
+The University of Texas campus lies just to the north, so it's easy to pair a visit with a walk up Congress or over to the UT Tower about a mile away.
 
 ## When to go
 
-The building is open every day: 7am to 8pm Monday through Friday, and 9am to 8pm on weekends. Free guided tours typically run on the half hour during the day. Check the visitor desk when you arrive for the current schedule.
+The building is open 7am to 8pm Monday through Friday and 9am to 8pm on weekends, except Easter Sunday, Thanksgiving, Christmas Eve, Christmas Day and New Year's Day. Free guided tours generally leave every 15 to 30 minutes, with the last at 4:15pm, and start at noon on Sundays. Check the visitor desk when you arrive for the current schedule.
 
 Because it's one of Austin's most-visited attractions, midday and weekend afternoons bring the thickest crowds, especially when school groups are touring. Mornings right at opening, particularly on weekdays, are noticeably calmer.
 

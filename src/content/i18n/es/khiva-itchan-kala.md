@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: khiva-itchan-kala
-srcHash: 'd27a22855429'
+srcHash: 'fa7fc6c2ce51'
 title: 'Itchan Kala: Guía de viaje de Jiva (4.7★)'
 description: 'Itchan Kala, la ciudad amurallada del casco antiguo de Jiva (Khiva), abre todos los días de 9am a 7pm y se disfruta mejor temprano: entre las 9am y las 11am es el momento más tranquilo, incluso los fines de semana, antes de que los grupos turísticos llenen las callejuelas a partir del mediodía. 4.7★ (4,235 reseñas). Qué dicen los visitantes, horarios y consejos.'
 quickAnswer: 'Itchan Kala, la ciudad amurallada del casco antiguo de Jiva (Khiva), abre todos los días de 9am a 7pm y se disfruta mejor temprano: entre las 9am y las 11am es el momento más tranquilo, incluso los fines de semana, antes de que los grupos turísticos llenen las callejuelas a partir del mediodía. Reserva entre medio día y un día completo para ver bien el minarete Kalta Minor, la fortaleza Kunya-Ark y el palacio Tosh Hovli. Compra la entrada combinada en una de las puertas en lugar de pagar por cada sitio por separado.'
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Entre las 9am y las 11am, tanto entre semana como los fines de semana. Las tardes de fin de semana, de mediodía a 7pm, son las más concurridas, ya que los grupos turísticos llegan en oleadas.
   - q: ¿Cómo llego a Itchan Kala desde fuera de Jiva?
-    a: La mayoría de los viajeros vuelan o toman el tren hasta Urgench, y luego conducen unos 35 minutos hasta Jiva. Desde el centro de Jiva, la ciudad amurallada se recorre a pie, y los taxis dejan a los pasajeros en las puertas principales.
+    a: Hay trenes desde Taskent que llegan hasta la propia Jiva, y la estación está a poca distancia al este de Itchan Kala. Si vas en avión, aterrizarás en Urgench, a unos 35 minutos por carretera. Desde el centro de Jiva, la ciudad amurallada se recorre a pie, y los taxis dejan a los pasajeros en las puertas principales.
   - q: ¿Necesito comprar entradas separadas para cada monumento?
     a: 'No: una entrada combinada que se vende en las puertas cubre la mayoría de los sitios principales dentro de Itchan Kala. Conserva el resguardo de tu entrada, ya que algunos monumentos individuales lo verifican al ingresar.'
   - q: ¿Qué debo vestir dentro de Itchan Kala?
@@ -24,7 +24,7 @@ Itchan Kala es el antiguo casco amurallado de Jiva (Khiva), encerrado dentro de 
 
 ## Cómo llegar
 
-Jiva se encuentra en el extremo occidental de Uzbekistán, en la provincia de Khorezm, cerca de la frontera con Turkmenistán. La mayoría de los visitantes llegan a través de Urgench, la ciudad más cercana con aeropuerto y estación de tren, a unos 35 minutos en taxi o auto compartido.
+Jiva se encuentra en el extremo occidental de Uzbekistán, en la provincia de Khorezm, cerca de la frontera con Turkmenistán. Jiva tiene su propia estación de tren, a poca distancia al este de Itchan Kala, con trenes desde Taskent. Si vas en avión, aterrizarás en Urgench, a unos 35 minutos en taxi o auto compartido.
 
 Itchan Kala en sí es compacta y se recorre a pie: una vez que estás en Jiva, todo lo que vale la pena ver está dentro o justo a las afueras de las murallas. Los taxis y los traslados de hotel te dejarán en una de las puertas principales, normalmente la Puerta Oeste (Ota Darvoza).
 

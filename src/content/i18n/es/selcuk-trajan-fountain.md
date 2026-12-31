@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: selcuk-trajan-fountain
-srcHash: '084caba39546'
+srcHash: '77f6b84ebcfe'
 title: 'Fuente de Trajano: guía de viaje de Selçuk (4.8★)'
 description: 'En plena calle de los Curetes, dentro de la antigua Éfeso y a pocos kilómetros de Selçuk, se alza la Fuente de Trajano. 4.8★ (277 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En plena calle de los Curetes, dentro de la antigua ciudad de Éfeso y a pocos kilómetros de Selçuk, se alza la Fuente de Trajano. Esta fachada romana de dos pisos, dedicada al emperador Trajano, es un monumento ante el que casi todo el mundo pasa de largo camino de la Biblioteca de Celso. Resérvele entre 15 y 20 minutos dentro de un recorrido de 2–3 horas por Éfeso y, antes de ir, consulte en la web oficial los horarios y las entradas vigentes.
@@ -81,6 +81,6 @@ Selçuk es pequeña, de modo que el museo puede combinarse a pie con otras visit
 
 - **La Basílica de San Juan**, en la colina de Ayasuluk: la iglesia en ruinas que se levanta sobre la tumba que la tradición atribuye al apóstol
 - **La Mezquita de İsa Bey**, del siglo XIV, al pie de esa misma colina
-- **El emplazamiento del Templo de Artemisa**, antaño una de las Siete Maravillas y hoy reducido a una sola columna reconstruida en medio de un terreno pantanoso
+- **El emplazamiento del Templo de Artemisa**, antaño una de las Siete Maravillas y hoy reducido a una sola columna reconstruida en medio de un terreno pantanoso, cerrado a los visitantes desde el 9 de diciembre de 2026 pero visible desde la carretera
 
 Con un día completo puede dedicar la mañana a Éfeso y la tarde al pueblo. La fuente en sí no exige más de un cuarto de hora, pero es la parada que casi todos se saltan, y esa es una buena razón para concederle ese tiempo.

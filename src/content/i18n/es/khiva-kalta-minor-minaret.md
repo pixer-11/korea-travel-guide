@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: khiva-kalta-minor-minaret
-srcHash: '9e171297b0b0'
+srcHash: '218ad09a068a'
 title: 'Minarete Kalta Minor: Guía de viaje de Jiva (4,8★)'
 description: 'Kalta Minor es el minarete rechoncho de azulejos turquesa que se alza en el casco antiguo de Ichan-Qala, en Jiva; se puede ver desde la calle a cualquier hora y de forma gratuita (la pequeña plaza interior que lo rodea tiene una entrada modesta incluida en el ticket del complejo de Ichan-Qala). 4,8★ (1.678 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Kalta Minor es el minarete rechoncho de azulejos turquesa que se alza en el casco antiguo de Ichan-Qala, en Jiva; se puede ver desde la calle a cualquier hora y de forma gratuita (la pequeña plaza interior que lo rodea tiene una entrada modesta incluida en el ticket del complejo de Ichan-Qala). Conviene ir entre las 7:00 y las 9:00, cuando el patio está casi vacío y el sol bajo resalta los azulejos, y basta con dedicarle entre 20 y 30 minutos antes de seguir explorando el resto del casco antiguo.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Entre las 7:00 y las 9:00, tanto en días de semana como en fin de semana, antes de que lleguen los grupos turísticos. Los fines de semana el lugar permanece concurrido desde las 10:00 hasta las 23:00.
   - q: ¿Cómo llego a Kalta Minor desde fuera de Jiva?
-    a: Lo mejor es volar o tomar el tren hasta Urgench y luego un taxi (unos 30-35 minutos) hasta la Puerta Oeste de Jiva, Ata Darvoza. Desde allí, el minarete queda a dos minutos a pie dentro de la puerta.
+    a: Jiva tiene su propia estación de tren, justo al este de la ciudad amurallada, con trenes desde Taskent, Samarcanda y Bujará. Si vas en avión, aterrizas en Urgench y tomas un taxi (unos 30-35 minutos) hasta la Puerta Oeste de Jiva, Ata Darvoza. Desde allí, el minarete queda a dos minutos a pie dentro de la puerta.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Con 20 a 30 minutos en el propio minarete es suficiente, aunque si se combina con la vecina ciudadela de Kunya-Ark y la madraza de Muhammad Amin Khan, la visita puede extenderse a una hora completa, o incluso a medio día si se quiere recorrer todo el casco antiguo.
 ---
@@ -32,7 +32,7 @@ Lo que queda es un cilindro ancho y achaparrado, recubierto por completo de azul
 
 Kalta Minor se encuentra dentro de Ichan-Qala, la ciudad amurallada interior de Jiva, muy cerca de la ciudadela de Kunya-Ark y de la madraza de Muhammad Amin Khan.
 
-- Si llegas en tren o taxi compartido desde Urgench (el aeropuerto y la estación de tren más cercanos a Jiva, a unos 30-35 minutos), un taxi te dejará en pocos minutos en la Puerta Oeste (Ata Darvoza).
+- La estación de tren de Jiva está a poco más de un kilómetro al este de las murallas, y el aeropuerto más cercano está en Urgench, a unos 30-35 minutos. Desde cualquiera de los dos, un taxi puede dejarte en la Puerta Oeste (Ata Darvoza).
 - Desde allí, basta caminar dos minutos en línea recta hacia el interior: el minarete es una de las primeras construcciones que verás.
 - Todo el casco antiguo se recorre a pie, así que una vez dentro no necesitarás ningún transporte más.
 

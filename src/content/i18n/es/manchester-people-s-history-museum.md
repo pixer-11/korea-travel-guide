@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: manchester-people-s-history-museum
-srcHash: 'd27e80325bb8'
+srcHash: 'e38d70bb2f26'
 title: 'People''s History Museum: guía de viaje de Mánchester (4.5★)'
 description: El People's History Museum se encuentra en Left Bank, en el barrio de Spinningfields de Mánchester, a orillas del río Irwell. Con 4.5★ (3,835 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos.
-quickAnswer: El People's History Museum se encuentra en Left Bank, en el barrio de Spinningfields de Mánchester, a orillas del río Irwell. Es el museo nacional de la democracia del Reino Unido y ocupa una antigua estación de bombeo eduardiana. Abre todos los días, salvo los martes, de 10am a 5pm. La visita lleva unas dos horas. Los fines de semana conviene llegar a primera hora, ya que la franja de mayor afluencia va de 1pm a 4pm.
+quickAnswer: El People's History Museum se encuentra en Left Bank, en el barrio de Spinningfields de Mánchester, a orillas del río Irwell. Es el museo nacional de la democracia del Reino Unido y ocupa una antigua estación de bombeo eduardiana. Abre todos los días, salvo los martes, de 10am a 5pm (también cierra del 4 al 15 de enero de 2027). La visita lleva unas dos horas. Los fines de semana conviene llegar a primera hora, ya que la franja de mayor afluencia va de 1pm a 4pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el People's History Museum?
     a: Solo disponemos de datos de los fines de semana. Según ellos, la franja de 1pm a 4pm es la más concurrida y, por tanto, la que conviene evitar. Si llega el sábado o el domingo a las 10am, cuando abren las puertas, se adelantará a las horas punta.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cómo llego en transporte público?
     a: La estación más cercana es Salford Central, al otro lado del río Irwell. Desde las paradas de Metrolink de Deansgate-Castlefield y St Peter's Square hay un paseo de 10 a 15 minutos.
   - q: ¿Qué más hay cerca?
-    a: A pocos minutos a pie, en Deansgate, se encuentra la John Rylands Library. También quedan cerca el Museo de la Ciencia y la Industria (Science and Industry Museum), en Castlefield, y el monumento a Peterloo de St Peter's Square.
+    a: A pocos minutos a pie, en Deansgate, se encuentra la John Rylands Library. También quedan cerca el Museo de la Ciencia y la Industria (Science and Industry Museum), en Castlefield, y el monumento a Peterloo situado a las puertas de Manchester Central.
 ---
 
 ## Una estación de bombeo llena de protestas
@@ -43,11 +43,11 @@ Para completar la visita, hay varias opciones cercanas:
 
 - **John Rylands Research Institute and Library**, en Deansgate, a pocos minutos, con sus salas de lectura neogóticas.
 - **Museo de la Ciencia y la Industria (Science and Industry Museum)**, en Castlefield, que muestra la vertiente industrial de esta misma historia.
-- **La catedral de Mánchester (Manchester Cathedral)** y **St Peter's Square**, donde hoy se levanta el monumento a Peterloo.
+- **La catedral de Mánchester (Manchester Cathedral)**, al norte, y el monumento a Peterloo a las puertas de Manchester Central, justo más allá de **St Peter's Square**.
 
 ## Cómo esquivar los martes y las tardes de fin de semana
 
-El museo abre de 10am a 5pm los lunes y de miércoles a domingo. **Los martes permanece cerrado**, así que, si su itinerario por Mánchester incluye un martes libre, esta es la visita que conviene cambiar de día. Los fines de semana, procure no llegar entre la 1pm y las 4pm. Es entonces cuando las galerías registran más público, y las vitrinas más estrechas de la planta superior son las primeras en abarrotarse.
+El museo abre de 10am a 5pm los lunes y de miércoles a domingo, salvo durante un cierre del 4 al 15 de enero de 2027. **Los martes permanece cerrado**, así que, si su itinerario por Mánchester incluye un martes libre, esta es la visita que conviene cambiar de día. Los fines de semana, procure no llegar entre la 1pm y las 4pm. Es entonces cuando las galerías registran más público, y las vitrinas más estrechas de la planta superior son las primeras en abarrotarse.
 
 Si llega a las 10am un sábado o un domingo, dispondrá de una hora de tranquilidad en la Galería Uno antes de que se llene. La entrada general es gratuita desde hace tiempo, y en el propio museo hay puntos para hacer donativos. Si piensa organizar la visita en torno a algún evento especial de pago, consulte antes la web oficial.
 

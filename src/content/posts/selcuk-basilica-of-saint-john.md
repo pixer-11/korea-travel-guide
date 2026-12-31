@@ -47,10 +47,10 @@ faq:
   - q: What's the best time of day to visit?
     a: Right after the 8:30am opening is quietest and coolest; midday sun on the exposed hilltop gets intense, especially in summer.
   - q: Can I combine it with other Selcuk sights?
-    a: Yes, it's a short walk from the Isa Bey Mosque and within sight of the Temple of Artemis ruins, both easy to add to the same visit.
+    a: Yes, it's a short walk from the Isa Bey Mosque, which is easy to add to the same visit. The Temple of Artemis ruins are in sight below, but that site has been closed to visitors since 9 December 2026, so you can only see its column from the road.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 
 You climb Ayasuluk Hill on a gravel path lined with fallen marble drums, and before you reach the ticket booth you can already see the brick piers rising against the sky like the ribs of something enormous. This is the Basilica of Saint John, built in the 6th century under Emperor Justinian I on the spot tradition holds is the burial place of the apostle John.

@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: cambridge-cambridge-market-square
-srcHash: '7fcf58df8fbf'
+srcHash: 'e50aef003971'
 title: 'Cambridge Market Square: guía de viaje (4.5★)'
 description: 'En pleno centro de Cambridge, sobre Market Hill, junto a la iglesia de Great St Mary''s y a pocos minutos a pie del King''s College, se encuentra Cambridge Market Square, cuyos puestos abren todos los días de 10am a 4pm. Valoración de 4.5★ (4,052 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En pleno centro de Cambridge, sobre Market Hill, junto a la iglesia de Great St Mary's y a pocos minutos a pie del King's College, se encuentra Cambridge Market Square, cuyos puestos abren todos los días de 10am a 4pm. Los días laborables, entre las 10am y las 11am, es cuando hay más tranquilidad. Conviene evitar el fin de semana entre las 11am y las 4pm, que es cuando la plaza está más llena.
+quickAnswer: En pleno centro de Cambridge, sobre Market Hill, junto a la iglesia de Great St Mary's y a pocos minutos a pie del King's College, se encuentra Cambridge Market Square, cuyos puestos abren todos los días de 10am a 4pm. Desde principios de 2027, los puestos se trasladan a emplazamientos provisionales cercanos mientras se reforma la plaza. Los días laborables, entre las 10am y las 11am, es cuando hay más tranquilidad. Conviene evitar el fin de semana entre las 11am y las 4pm, que es cuando la plaza está más llena.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Cambridge Market Square?
     a: La franja más tranquila es la de los días laborables entre las 10am y las 11am. Los fines de semana, lo mejor es no llegar entre las 11am y las 4pm, cuando la plaza registra su mayor afluencia.
@@ -15,12 +15,12 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicar al mercado?
     a: Para recorrer los puestos bastan de 45 minutos a una hora, algo más si piensa comer allí. Tanto el King's College como Great St Mary's quedan muy cerca, de modo que la visita encaja sin problema en una jornada turística.
   - q: ¿Hay algún sitio para sentarse a comer?
-    a: No existe una zona de asientos propiamente dicha. La gente come en los escalones de la fuente o junto a Great St Mary's, o bien camina diez minutos hasta el césped de Parker's Piece.
+    a: No existe una zona de asientos propiamente dicha. La gente come junto a Great St Mary's o camina diez minutos hasta el césped de Parker's Piece. Los escalones de la fuente son otra opción cuando las obras los dejan abiertos.
 ---
 
 ## Una plaza a los pies de un campanario
 
-Market Hill se extiende junto a la torre de Great St Mary's, la iglesia de la Universidad. El espacio abierto que separa el templo del Guildhall está ocupado por hileras de puestos con toldos de lona, entre los que discurren pasillos estrechos. En el centro se alza una fuente de piedra, y en ella se acomoda la gente con sus bandejas de cartón para almorzar.
+Market Hill se extiende junto a la torre de Great St Mary's, la iglesia de la Universidad. El espacio abierto que separa el templo del Guildhall lo ocupan tradicionalmente hileras de puestos con toldos de lona, entre los que discurren pasillos estrechos, pero entre enero y abril de 2027 los puestos se trasladan poco a poco a emplazamientos provisionales repartidos por el centro de la ciudad, y está previsto que las obras de la plaza terminen para marzo de 2028. En el centro se alza una fuente de piedra, y en ella se acomoda la gente con sus bandejas de cartón para almorzar.
 
 Aquí se comercia desde la Edad Media, y por eso da la impresión de que todas las calles de la ciudad desembocan en este punto. No es ningún secreto: se trata de una de las paradas más conocidas del centro, y cada día recibe un flujo constante de visitantes. La clave está en elegir bien el momento.
 
@@ -39,7 +39,7 @@ Tradicionalmente, los domingos predominan el arte, la artesanía y los productos
 
 Lo ideal es llegar temprano un día laborable. Según la afluencia habitual, la plaza está más tranquila entre las 10am y las 11am de lunes a viernes. Esa franja coincide con la apertura, así que los comerciantes todavía están colocando el género y aún no se forman colas para comprar comida.
 
-El fin de semana la situación cambia por completo. Los sábados y domingos, entre las 11am y las 4pm, los pasillos se llenan, las colas para la comida se alargan y cuesta encontrar un hueco en los escalones de la fuente. Si solo puede ir en fin de semana, llegue a las 10am y termine la visita antes de que empiece el bullicio.
+El fin de semana la situación cambia por completo. Los sábados y domingos, entre las 11am y las 4pm, los pasillos se llenan, las colas para la comida se alargan y cuesta encontrar dónde sentarse. Si solo puede ir en fin de semana, llegue a las 10am y termine la visita antes de que empiece el bullicio.
 
 Tenga en cuenta que el cierre es temprano. El mercado funciona de 10am a 4pm, de modo que si se acerca a última hora de la tarde, después de un paseo en batea, lo normal es que encuentre los puestos recogiendo.
 
@@ -47,7 +47,7 @@ Tenga en cuenta que el cierre es temprano. El mercado funciona de 10am a 4pm, de
 
 Como no hay asientos propiamente dichos, conviene entenderlo como comida callejera en el sentido clásico: se pide en el mostrador, se espera cerca hasta oír el propio nombre o número y luego se busca otro sitio para comer. Los vecinos de la ciudad suelen repartirse por estos lugares:
 
-- Los escalones de la fuente, en el centro de la plaza
+- Los escalones de la fuente, en el centro de la plaza, cuando las obras lo permiten
 - Los muretes que rodean Great St Mary's
 - El césped de Parker's Piece, a diez minutos a pie hacia el sureste, cuando no llueve
 
@@ -65,7 +65,7 @@ Para quienes viajan en coche, el centro resulta angosto y las plazas de aparcami
 
 El mercado es un buen punto de partida, ya que hay muchísimo que ver a poca distancia:
 
-- **Iglesia de Great St Mary's**: desde lo alto de su torre se contemplan a vista de pájaro los toldos de los puestos y, al fondo, la capilla del King's College
+- **Iglesia de Great St Mary's**: desde lo alto de su torre se contempla a vista de pájaro la plaza del mercado y, al fondo, la capilla del King's College
 - **King's Parade y King's College**: a un par de minutos hacia el oeste
 - **El Guildhall**: en el lado sur de la plaza
 - **El Corn Exchange**: a un corto paseo hacia el sur, con espectáculos por la noche

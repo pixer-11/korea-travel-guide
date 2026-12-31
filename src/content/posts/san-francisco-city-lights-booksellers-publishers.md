@@ -71,30 +71,18 @@ quickAnswer: >-
   9pm instead.
 faq:
   - q: When is the quietest time to visit City Lights?
-    a: >-
-      On weekdays it stays calm the whole time it's open, 10am to 10pm. On
-      weekends, avoid 12pm to 9pm, which is the busiest stretch. Come at 10am
-      opening or after 9pm instead.
+    a: On weekdays it stays calm the whole time it's open, 10am to 10pm. On weekends, avoid 12pm to 9pm, which is the busiest stretch. Come at 10am opening or after 9pm instead.
   - q: What are City Lights' opening hours?
-    a: 'It''s open every day from 10am to 10pm, weekends included.'
+    a: It's open every day from 10am to 10pm, weekends included.
   - q: How do I get to City Lights by public transit?
-    a: >-
-      Take Muni's T Third line to Chinatown–Rose Pak station. From there it's a
-      short walk to 261 Columbus Ave at Broadway in North Beach.
+    a: Take Muni's T Third line to Chinatown–Rose Pak station. From there it's a short walk to 261 Columbus Ave at Broadway in North Beach.
   - q: How long should I spend there?
-    a: >-
-      Allow about 45 minutes to see all three floors. Give it longer if you want
-      to read in the upstairs poetry room or add Jack Kerouac Alley and the Beat
-      Museum next door.
+    a: Allow about 45 minutes to see all three floors. Give it longer if you want to read in the upstairs poetry room or add Jack Kerouac Alley next door.
   - q: What's nearby?
-    a: >-
-      Next to the shop are Jack Kerouac Alley and Vesuvio Cafe. A short walk
-      takes you to the Beat Museum on Broadway, Caffe Trieste, Washington
-      Square, Saints Peter and Paul Church and Chinatown's Grant Avenue. Coit
-      Tower is a steeper walk up the hill.
+    a: Next to the shop are Jack Kerouac Alley and Vesuvio Cafe. A short walk takes you to Caffe Trieste, Washington Square, Saints Peter and Paul Church and Chinatown's Grant Avenue. Coit Tower is a steeper walk up the hill.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-14'
+updatedDate: '2027-01-01'
 ---
 
 ## Three floors, one argument about books
@@ -127,6 +115,6 @@ The nearest rail stop is Chinatown–Rose Pak station on Muni's T Third line, a 
 
 ## The block around it
 
-Jack Kerouac Alley runs right alongside the shop. Its paving is set with lines of poetry, and murals cover the walls. Vesuvio Cafe, the Beat-era bar, sits on the other side of the alley. The Beat Museum is a short walk along Broadway.
+Jack Kerouac Alley runs right alongside the shop. Its paving is set with lines of poetry, and murals cover the walls. Vesuvio Cafe, the Beat-era bar, sits on the other side of the alley. The Beat Museum, a short walk along Broadway, is closed for seismic retrofitting and expects to reopen in 2027.
 
-Walk up Columbus and North Beach's Italian side begins. Caffe Trieste has served espresso on Vallejo Street since 1956. Washington Square and the twin spires of Saints Peter and Paul Church are a few blocks further on. From there, Coit Tower on Telegraph Hill is a steep climb that takes about 15 minutes. Chinatown's Grant Avenue runs parallel one block east, so it's easy to fit both neighbourhoods into one afternoon.
+Walk up Columbus and North Beach's Italian side begins. Caffe Trieste has served espresso on Vallejo Street since 1956. Washington Square and the twin spires of Saints Peter and Paul Church are a few blocks further on. From there, Coit Tower on Telegraph Hill is a steep climb that takes about 15 minutes. Chinatown's Grant Avenue is at the west end of Jack Kerouac Alley, so it's easy to fit both neighbourhoods into one afternoon.

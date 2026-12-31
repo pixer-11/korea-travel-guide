@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: hanoi-hidden-gem-cafe-hanoi
-srcHash: '9f264a1322b2'
+srcHash: '8a2f92475d50'
 title: 'Hidden Gem Cafe: Guía de viaje de Hanói'
-description: Hidden Gem Cafe se encuentra en 1 Hàng Mắm, en el Barrio Antiguo (Old Quarter) de Hanói, a poca distancia al sureste del lago Hoàn Kiếm, cerca del acceso al puente Long Biên.
-quickAnswer: Hidden Gem Cafe se encuentra en 1 Hàng Mắm, en el Barrio Antiguo de Hanói, a poca distancia al sureste del lago Hoàn Kiếm, cerca del acceso al puente Long Biên. Vale la pena ir por sus terrazas escalonadas en la azotea, el café de huevo y el té de loto, y las vistas sobre un rincón tranquilo de los tejados de las casas tubo del Barrio Antiguo; conviene reservar entre 45 y 90 minutos, idealmente a media mañana o justo antes del atardecer. Es un lugar popular (4.8 estrellas, más de 4,300 reseñas), así que las tardes de fin de semana puede haber espera para conseguir las mejores mesas en la azotea.
+description: Hidden Gem Cafe se encuentra en 1 Hàng Mắm, en el Barrio Antiguo (Old Quarter) de Hanói, a poca distancia al norte del lago Hoàn Kiếm, cerca del acceso al puente Long Biên.
+quickAnswer: Hidden Gem Cafe se encuentra en 1 Hàng Mắm, en el Barrio Antiguo de Hanói, a poca distancia al norte del lago Hoàn Kiếm, cerca del acceso al puente Long Biên. Vale la pena ir por sus terrazas escalonadas en la azotea, el café de huevo y el té de loto, y las vistas sobre un rincón tranquilo de los tejados de las casas tubo del Barrio Antiguo; conviene reservar entre 45 y 90 minutos, idealmente a media mañana o justo antes del atardecer. Es un lugar popular (4.8 estrellas, más de 4,300 reseñas), así que las tardes de fin de semana puede haber espera para conseguir las mejores mesas en la azotea.
 faq:
   - q: ¿Cómo llego a Hidden Gem Cafe Hanói?
-    a: Está en 1 Hàng Mắm, en el Barrio Antiguo, a 5–7 minutos a pie al sureste del lago Hoàn Kiếm. Todavía no hay estación de metro cerca, así que lo mejor es ir caminando, en Grab o en un taxi corto desde cualquier punto del Barrio Antiguo.
+    a: Está en 1 Hàng Mắm, en el Barrio Antiguo, a 5–7 minutos a pie al norte del lago Hoàn Kiếm. Todavía no hay estación de metro cerca, así que lo mejor es ir caminando, en Grab o en un taxi corto desde cualquier punto del Barrio Antiguo.
   - q: ¿Cuánto tiempo debo planear para la visita?
     a: 'Entre 45 y 90 minutos es lo habitual: suficiente para subir por los distintos pisos, encontrar un asiento en la azotea y disfrutar con calma de un café de huevo o un té de loto mientras se contempla la vista.'
   - q: ¿Cuál es el mejor momento del día para visitar?
@@ -26,7 +26,7 @@ Es un buen antídoto contra el bullicio de Hàng Bạc y Mã Mây, a solo unas c
 
 ## Cómo llegar
 
-La dirección es 1 Hàng Mắm, en el distrito de Hoàn Kiếm, dentro del Barrio Antiguo, a unos 5–7 minutos a pie al sureste del lago Hoàn Kiếm. Desde la esquina noreste del lago, sube por la calle Hàng Mắm (que corre casi paralela a Hàng Bạc, la calle de los plateros) y busca una entrada estrecha de fachada de tienda; como muchos cafés "escondidos" del Barrio Antiguo, la planta baja apenas revela nada, y hay que subir varios tramos de escaleras para llegar a las zonas de mesas y a la azotea.
+La dirección es 1 Hàng Mắm, en el distrito de Hoàn Kiếm, dentro del Barrio Antiguo, a unos 5–7 minutos a pie al norte del lago Hoàn Kiếm. Desde la esquina noreste del lago, camina hacia el norte, adentrándote en el Barrio Antiguo, hasta la calle Hàng Mắm (la continuación hacia el este de Hàng Bạc, la calle de los plateros) y busca una entrada estrecha de fachada de tienda; como muchos cafés "escondidos" del Barrio Antiguo, la planta baja apenas revela nada, y hay que subir varios tramos de escaleras para llegar a las zonas de mesas y a la azotea.
 
 Hanói todavía no tiene una línea de metro que dé servicio a esta parte del Barrio Antiguo, así que las opciones prácticas son ir a pie, en coche o moto por Grab (aplicación de transporte) o en un taxi corto desde cualquier punto del Barrio Antiguo o el Barrio Francés; la mayoría de los trayectos desde el lago Hoàn Kiếm o la zona de la Ópera toman menos de 10 minutos.
 

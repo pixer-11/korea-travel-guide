@@ -5,6 +5,8 @@
 //
 // 영어 원문만 본다. 번역은 원문을 고칠 때 함께 고쳐지고, 날짜가 원문과 어긋나는 번역은 audit-translations 가 잡는다.
 // 행사 글은 보지 않는다: 날짜가 지나는 것이 당연하고, 끝난 뒤에도 맞도록 따로 쓴다(ended-event 규칙).
+// 여행 일정표도 본다: 글과 같은 사실을 되풀이해서, 글만 고치면 일정표에 옛 사실이 남는다(2027-01-01: 새해부터
+// 공사로 닫힌 타이베이 현대미술관이 3일 일정에 그대로 있었다).
 // 나라 안내(essentials)는 매달 1일에 통째로 다시 쓰므로 줄만 적고 실패로 세지 않는다.
 //
 //   node scripts/audit-expired-dates.mjs                지난 문장과 앞으로 8일 안에 지나는 문장
@@ -15,7 +17,7 @@ import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import yaml from 'js-yaml';
 import { splitFrontmatter } from './lib/frontmatter-edit.mjs';
-import { expiredSentences } from './lib/expired-dates.mjs';
+import { expiredSentences, readerText } from './lib/expired-dates.mjs';
 import { requireExamined } from './lib/examined.mjs';
 
 const ahead = Number(process.argv.find((a) => a.startsWith('--ahead='))?.slice(8) ?? 8);
@@ -28,7 +30,7 @@ let looked = 0;
 const past = [];
 const soon = [];
 const country = [];
-for (const dir of ['src/content/posts', 'src/content/essentials']) {
+for (const dir of ['src/content/posts', 'src/content/itineraries', 'src/content/essentials']) {
   for (const f of existsSync(dir) ? readdirSync(dir) : []) {
     if (!f.endsWith('.md')) continue;
     const { fm, body } = splitFrontmatter(readFileSync(join(dir, f), 'utf8'));
@@ -36,9 +38,8 @@ for (const dir of ['src/content/posts', 'src/content/essentials']) {
     if (d.draft || d.eventStartDate) continue;
     looked++;
     const slug = f.replace(/\.md$/, '');
-    const text = [d.description, d.quickAnswer, ...(d.faq ?? []).map((q) => q.a), body].filter(Boolean).join('\n');
     const seen = new Set();
-    for (const x of expiredSentences(text, kst(ahead))) {
+    for (const x of expiredSentences(readerText(d, body), kst(ahead))) {
       if (KNOWN[slug] && x.text.includes(KNOWN[slug])) continue;
       const line = `${slug} (${x.day}) ${x.text.slice(0, 200)}`;
       if (seen.has(line)) continue;
@@ -47,7 +48,7 @@ for (const dir of ['src/content/posts', 'src/content/essentials']) {
     }
   }
 }
-requireExamined(looked, '장소 글과 나라 안내');
+requireExamined(looked, '장소 글과 일정표와 나라 안내');
 
 if (soon.length) console.log(`앞으로 ${ahead}일 안에 때가 지나는 문장:\n${soon.map((l) => `  · ${l}`).join('\n')}`);
 if (country.length) console.log(`나라 안내에서 때가 지났거나 곧 지나는 문장(매달 다시 쓴다):\n${country.map((l) => `  · ${l}`).join('\n')}`);

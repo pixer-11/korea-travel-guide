@@ -1,9 +1,6 @@
 ---
 title: 'Talkin'' Tacos Brickell: Where to Eat in Miami'
-description: >-
-  Talkin' Tacos Brickell is an open-late taco-and-tequila spot at 97 SW 8th St,
-  right on the Brickell/Downtown border a few minutes' walk from the Brickell
-  Metromover station.
+description: Talkin' Tacos Brickell is an open-late halal taco spot at 97 SW 8th St, right on the Brickell/Downtown border a few minutes' walk from the Brickell Metromover station.
 country: United States
 region: Miami
 category: restaurant
@@ -40,45 +37,25 @@ place:
 tags:
   - miami
   - street food
-quickAnswer: >-
-  Talkin' Tacos Brickell is an open-late taco-and-tequila spot at 97 SW 8th St,
-  right on the Brickell/Downtown border a few minutes' walk from the Brickell
-  Metromover station. It's mid-range, open daily 10am–2am, and best visited
-  either for a late lunch (before noon) or after 10pm if you want to dodge the
-  happy-hour and weekend-brunch crush.
+quickAnswer: Talkin' Tacos Brickell is an open-late halal taco spot at 97 SW 8th St, right on the Brickell/Downtown border a few minutes' walk from the Brickell Metromover station. It's mid-range, open daily 10am–2am, and best visited either for an early lunch (before noon) or after 10pm if you want to dodge the early-evening and weekend-brunch crush.
 faq:
   - q: How do I get to Talkin' Tacos Brickell without a car?
-    a: >-
-      It's about a five-to-ten-minute walk from the Brickell Metromover station,
-      which connects to the Brickell Metrorail station — both part of Miami's
-      transit system, with the Metromover being free to ride.
+    a: It's about a five-to-ten-minute walk from the Brickell Metromover station, which connects to the Brickell Metrorail station — both part of Miami's transit system, with the Metromover being free to ride.
   - q: What's the best time to avoid a wait?
-    a: >-
-      Go right after opening on a weekday (10am–12pm) for a quiet meal, or after
-      10pm most nights. Avoid Friday and Saturday from happy hour through
-      midnight, when it's at its busiest.
+    a: Go right after opening on a weekday (10am–12pm) for a quiet meal, or after 10pm most nights. Avoid Friday and Saturday from early evening through midnight, when it's at its busiest.
   - q: Is Talkin' Tacos Brickell expensive?
-    a: >-
-      It's mid-range for Miami — pricier than a street taqueria but well below
-      Brickell's steakhouse and hotel-restaurant tier. Expect to order several
-      small plates per person.
+    a: It's mid-range for Miami — pricier than a street taqueria but well below Brickell's steakhouse and hotel-restaurant tier. Expect to order several small plates per person.
   - q: Do I need a reservation?
-    a: >-
-      Walk-ins are standard and the norm here, though weekend nights often mean
-      a short wait at the door — putting your name down and having a drink at
-      the bar is typical while you wait.
+    a: Walk-ins are standard and the norm here, though weekend nights often mean a short wait at the door, so put your name down.
   - q: What else is nearby?
-    a: >-
-      The location straddles Brickell and Downtown Miami, close to the Brickell
-      financial district's towers, the Miami River, and easy Metromover access
-      to Brickell City Centre for a post-dinner walk.
+    a: The location straddles Brickell and Downtown Miami, close to the Brickell financial district's towers, the Miami River, and easy Metromover access to Brickell City Centre for a post-dinner walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-17'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
-Brickell doesn't lack for slick restaurants with good lighting and mediocre food, so a taco counter that's consistently packed and consistently well rated stands out. Talkin' Tacos Brickell has built its name on exactly that combination: a big, loud, neon-lit room serving tacos, tequila, and mezcal. It's the kind of place where a work happy hour bleeds into a birthday party bleeds into a 1am plate of queso, and nobody at any of those tables looks out of place.
+Brickell doesn't lack for slick restaurants with good lighting and mediocre food, so a taco counter that's consistently packed and consistently well rated stands out. Talkin' Tacos Brickell has built its name on exactly that combination: halal Mexican food made from scratch, with birria a house favorite. It's the kind of place where an after-work bite, a birthday get-together and a 1am plate of queso all make sense.
 
 ## Getting there
 
@@ -88,20 +65,20 @@ Rideshare is simple too, 8th Street is a major east-west artery, so drop-off is 
 
 ## What to eat
 
-The name is the menu, more or less: a long roster of tacos, from classic carne asada and al pastor to Miami-inflected riffs, meant for ordering several at once and sharing across the table. Expect a raw bar and starter section too, think ceviche and guac made table-ready, alongside a tequila and mezcal list long enough to build a whole evening around.
+The name is the menu, more or less: a long roster of tacos, from classic carne asada and al pastor to Miami-inflected riffs, meant for ordering several at once and sharing across the table. Pair your food with a homemade lemonade, horchata or mangonada.
 
 Portions are built for grazing rather than a single neat entrée, so the move is to order in rounds: a couple of tacos each to start, see what the table wants seconds of, then decide if queso or a dessert taco is happening. Price-wise it sits in the mid-range bracket, not a cheap taqueria, but nowhere near Brickell's steakhouse territory either.
 
 ## When to go
 
-Because the kitchen keeps long hours, this is one of the rare Brickell spots that works equally well as a late breakfast-taco stop, a weekday lunch, an after-work bar, or a proper late-night food run after the clubs start clearing out. If you want the room close to yourself, the late-morning-to-early-afternoon window on a weekday is your best bet before the lunch rush builds.
+Because the kitchen keeps long hours, this is one of the rare Brickell spots that works equally well as a late breakfast-taco stop, a weekday lunch, an after-work meal, or a proper late-night food run after the clubs start clearing out. If you want the room close to yourself, the late-morning-to-early-afternoon window on a weekday is your best bet before the lunch rush builds.
 
-The loudest, most packed stretch is Friday and Saturday night, roughly from happy hour through midnight, when Brickell's after-work and bar-hopping crowds converge here at once, if you'd rather talk to the person across the table than shout, aim either side of that window.
+The loudest, most packed stretch is Friday and Saturday night, roughly from early evening through midnight, when Brickell's after-work and bar-hopping crowds converge here at once, if you'd rather talk to the person across the table than shout, aim either side of that window.
 
 ## How to visit like a local
 
-Nobody's going to pretend this is a secret. It's one of the best-known taco rooms in Brickell, and it fills up accordingly, so the smartest move is timing rather than discovery. Walk-ins are the norm, but on weekend nights expect a wait at the door; putting your name in and grabbing a drink at the bar while you wait is standard practice here, not a workaround.
+Nobody's going to pretend this is a secret. It's one of the best-known taco rooms in Brickell, and it fills up accordingly, so the smartest move is timing rather than discovery. Walk-ins are the norm, but on weekend nights expect a wait at the door; putting your name in is standard practice here.
 
-Payment is straightforward card-or-cash like any US restaurant, and tipping the usual 18–20% is expected on the pre-tax total. If you're solo or in a pair, the bar counter is often faster to seat than the dining room and gives you a front-row view of the taco assembly line. The most common visitor mistake is treating this like a quiet sit-down dinner reservation spot. It's built for noise, music, and a rotating crowd, so come ready to share plates, order in rounds, and not expect an early, quiet exit.
+Payment is straightforward card-or-cash like any US restaurant, and tipping the usual 18–20% is expected on the pre-tax total. Solo diners and pairs are usually easier to fit in than big groups. The most common visitor mistake is treating this like a quiet sit-down dinner reservation spot. It's built for noise, music, and a rotating crowd, so come ready to share plates, order in rounds, and not expect an early, quiet exit.
 
-Late night (after 10pm on a weekday, once the office crowd has cleared out) is when the room feels most like a neighborhood bar that happens to serve excellent tacos, rather than a happy-hour scrum.
+Late night (after 10pm on a weekday, once the office crowd has cleared out) is when the room feels most like a neighborhood taco joint, rather than an early-evening scrum.

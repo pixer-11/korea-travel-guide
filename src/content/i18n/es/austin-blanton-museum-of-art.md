@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: austin-blanton-museum-of-art
-srcHash: 'd6110fe70699'
+srcHash: '7d7eece5a246'
 title: 'Museo de Arte Blanton: guía de viaje de Austin (4.7★)'
 description: En pleno campus de la Universidad de Texas en Austin, en la esquina de Martin Luther King Jr Blvd con Congress Avenue, se alza el Museo de Arte Blanton, el mayor museo universitario de arte del estado. Con 4.7★ (3,830 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
-quickAnswer: En pleno campus de la Universidad de Texas en Austin, en la esquina de Martin Luther King Jr Blvd con Congress Avenue, en el centro de la ciudad, se alza el Museo de Arte Blanton (Blanton Museum of Art), el mayor museo universitario de arte del estado. Los fines de semana, el momento más tranquilo es la primera hora tras la apertura de las 10am; a partir de las 11am las salas se llenan y, los sábados, siguen concurridas hasta el cierre de las 8pm. Reserve entre dos y tres horas para la visita y tenga en cuenta que cierra los lunes. Organícese también en función de Austin, el edificio exento que Ellsworth Kelly concibió a modo de capilla y que requiere una entrada distinta de la de las salas principales.
+quickAnswer: En pleno campus de la Universidad de Texas en Austin, en la esquina de Martin Luther King Jr Blvd con Congress Avenue, en el centro de la ciudad, se alza el Museo de Arte Blanton (Blanton Museum of Art), el mayor museo universitario de arte del estado. Los fines de semana, el momento más tranquilo es la primera hora tras la apertura de las 10am; a partir de las 11am las salas se llenan y, los sábados, siguen concurridas hasta el cierre de las 8pm. Reserve entre dos y tres horas para la visita y tenga en cuenta que cierra los lunes. Organícese también en función de Austin, el edificio exento que Ellsworth Kelly concibió a modo de capilla y que está incluido en la entrada general.
 faq:
   - q: ¿Cuánto tiempo conviene dedicar al Museo de Arte Blanton?
     a: Calcule entre dos y tres horas para recorrer las salas principales y dar el breve paseo hasta el edificio Austin; algo más si hay alguna exposición temporal.
@@ -13,18 +13,18 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Los fines de semana, la primera hora tras la apertura de las 10am es la más tranquila. A partir de las 11am aumenta la afluencia y, los sábados, se mantiene hasta el cierre de las 8pm.
   - q: ¿Hace falta una entrada aparte para Austin, el edificio de Ellsworth Kelly?
-    a: Sí. Austin requiere una entrada propia con horario, distinta de la entrada general del museo, y su aforo es limitado, así que conviene reservarla al principio de la visita.
+    a: No. La entrada general incluye Austin, además de las salas de la colección y las exposiciones temporales.
   - q: ¿Dónde se encuentra el Museo de Arte Blanton con respecto al centro de Austin?
     a: Está en 200 E Martin Luther King Jr Blvd, dentro del campus de la Universidad de Texas, a un agradable paseo del Capitolio del Estado de Texas por Congress Avenue.
 ---
 
-Casi todo el mundo llega pensando en un solo edificio y acaba pasando la tarde entre dos. En realidad, el Blanton se compone de dos espacios. Por un lado está el museo principal, repartido en dos edificios con salas dedicadas al Renacimiento, al arte estadounidense, al latinoamericano y a la Antigüedad. Por otro, a pocos pasos hacia el sur, se encuentra Austin, la construcción independiente de Ellsworth Kelly: más que una capilla en sentido religioso, es una obra de arte en la que uno entra.
+Casi todo el mundo llega pensando en un solo edificio y acaba pasando la tarde entre dos. En realidad, el Blanton se compone de dos espacios. Por un lado está el museo principal, repartido en dos edificios con salas dedicadas al Renacimiento, al arte estadounidense, al latinoamericano y a la Antigüedad. Por otro, a pocos pasos hacia el norte, se encuentra Austin, la construcción independiente de Ellsworth Kelly: más que una capilla en sentido religioso, es una obra de arte en la que uno entra.
 
 ## Un museo dentro de un campus, no en una calle cualquiera
 
 Aunque su dirección oficial es 200 E Martin Luther King Jr Blvd, el museo se percibe más como una puerta de entrada a la Universidad de Texas que como un edificio aislado. Ocupa el extremo sureste del campus, a pocos minutos a pie de los jardines del Capitolio del Estado de Texas (Texas State Capitol).
 
-Como Congress Avenue pasa justo por delante, quien ya esté en el centro puede subir caminando desde el Capitolio en menos de quince minutos. En los alrededores hay aparcamiento en la calle con parquímetro, pero entre semana, cuando los estudiantes llenan los estacionamientos del campus, resulta más cómodo dejar el coche en el garaje del propio museo, en Trinity Street.
+Como Congress Avenue pasa justo por delante, quien ya esté en el centro puede subir caminando desde el Capitolio en menos de quince minutos. En los alrededores hay aparcamiento de pago en la calle, pero el lugar más cercano para dejar el coche es el garaje Brazos (Brazos Garage) de la universidad, a una manzana del museo.
 
 ## Qué cuelga realmente de sus paredes
 
@@ -34,11 +34,11 @@ Lo que distingue de verdad al museo a escala nacional es su colección latinoame
 
 ## Austin, el edificio en el que se entra
 
-Ellsworth Kelly diseñó esta construcción exenta en la última etapa de su vida, y se inauguró aquí después de su muerte. Se levanta sobre su propia parcela de césped, a poca distancia de las salas principales. En su interior, las vidrieras de colores de los cuatro muros proyectan franjas de luz cambiantes sobre el suelo de piedra y sobre una escultura totémica de madera.
+Ellsworth Kelly diseñó esta construcción exenta en la última etapa de su vida, y se inauguró aquí después de su muerte. Se levanta sobre su propia parcela de césped, a poca distancia de las salas principales. En su interior, las vidrieras de colores de tres de sus lados (una cuadrícula de cuadrados en la fachada sur y ventanas redondas al este y al oeste) proyectan franjas de luz cambiantes sobre el suelo de piedra y sobre una escultura totémica de madera.
 
 Pese a su planta en forma de cruz, propia de una capilla, no tiene ninguna función religiosa. Se presenta como una obra de arte autónoma que se vive permaneciendo unos minutos en su interior.
 
-- Austin exige una entrada con horario, distinta de la entrada general, así que conviene adquirir ambas al llegar
+- Austin está justo al norte de los edificios principales, así que es fácil añadirlo a la visita
 - Las visitas son breves: la mayoría de la gente pasa dentro entre diez y quince minutos
 - Los días despejados suelen ofrecer la mejor luz, ya que todo el efecto depende de las vidrieras
 
@@ -61,7 +61,7 @@ Algunas zonas de las salas principales reciben abundante luz natural, una decisi
 Con dos o tres horas se recorre sin prisas la colección permanente y queda tiempo para acercarse a Austin. Si hay alguna exposición temporal, añada entre treinta y cuarenta y cinco minutos más, ya que estas muestras suelen ocupar un ala completa.
 
 - Si empieza a formarse cola, comience por la exposición temporal, que suele atraer al público desde primera hora
-- Deje Austin para el final y así no tendrá que apresurarse para llegar a tiempo a su turno
+- Deje Austin para el final y así no tendrá que verlo con prisas
 - Al salir, eche un vistazo a la tienda del museo, junto a la entrada: su oferta relacionada con la colección latinoamericana es mejor de lo habitual
 
 ## Cómo organizarse igual que un estudiante de la casa
@@ -70,4 +70,4 @@ Al tratarse de un museo universitario, su ritmo depende tanto del calendario aca
 
 Dada la popularidad del museo entre el público en general, llegar a la hora de apertura un día laborable es una buena manera de ver las salas principales antes de que los grupos organizados vayan llenándolas hacia el mediodía. Si solo puede ir el sábado, preséntese a la apertura de las 10am, antes de la afluencia que comienza a las 11am y se mantiene hasta el cierre de las 8pm.
 
-Las entradas se venden en la taquilla y, por lo general, también por internet con antelación. Comprarlas por adelantado compensa si quiere asegurarse un turno para Austin, cuyo aforo es limitado por las reducidas dimensiones del edificio. Antes de ir, consulte el horario oficial del museo, sobre todo en periodos de vacaciones universitarias, cuando puede apartarse del horario semanal habitual que aquí se indica.
+Las entradas se venden en el mostrador de Check-In y por internet. Antes de ir, consulte el horario oficial del museo, sobre todo en periodos de vacaciones universitarias, cuando puede apartarse del horario semanal habitual que aquí se indica.

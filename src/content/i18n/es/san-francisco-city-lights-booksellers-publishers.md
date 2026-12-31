@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: san-francisco-city-lights-booksellers-publishers
-srcHash: '2be3e901e5a9'
+srcHash: 'e2c44186dbe3'
 title: 'City Lights Booksellers & Publishers: guía de viaje de San Francisco'
 description: 'City Lights Booksellers & Publishers es la librería independiente de tres plantas situada en el 261 de Columbus Ave, en North Beach (San Francisco), donde se publicó por primera vez a los poetas de la Generación Beat. 4.7★ (4.462 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: City Lights Booksellers & Publishers es la librería independiente de tres plantas situada en el 261 de Columbus Ave, en North Beach (San Francisco), donde se publicó por primera vez a los poetas de la Generación Beat. Abre todos los días de 10:00 a 22:00. Entre semana se mantiene tranquila durante todo ese horario, pero los fines de semana conviene evitar la franja de 12:00 a 21:00 y acudir a la apertura, a las 10:00, o después de las 21:00.
@@ -13,9 +13,9 @@ faq:
   - q: ¿Cómo se llega a City Lights en transporte público?
     a: Toma la línea T Third de Muni hasta la estación Chinatown–Rose Pak. Desde allí hay un corto paseo hasta el 261 de Columbus Ave, junto a Broadway, en North Beach.
   - q: ¿Cuánto tiempo conviene dedicarle a la visita?
-    a: Calcula unos 45 minutos para recorrer las tres plantas. Dedícale más tiempo si quieres leer en la sala de poesía de arriba o si añades a la visita Jack Kerouac Alley y el Beat Museum, justo al lado.
+    a: Calcula unos 45 minutos para recorrer las tres plantas. Dedícale más tiempo si quieres leer en la sala de poesía de arriba o si añades a la visita Jack Kerouac Alley, justo al lado.
   - q: ¿Qué hay cerca?
-    a: Junto a la tienda están Jack Kerouac Alley y Vesuvio Cafe. A poca distancia caminando se encuentran el Beat Museum en Broadway, Caffe Trieste, Washington Square, la iglesia de Saints Peter and Paul y Grant Avenue, en Chinatown. Coit Tower queda algo más lejos, subiendo por una cuesta pronunciada.
+    a: Junto a la tienda están Jack Kerouac Alley y Vesuvio Cafe. A poca distancia caminando se encuentran Caffe Trieste, Washington Square, la iglesia de Saints Peter and Paul y Grant Avenue, en Chinatown. Coit Tower queda algo más lejos, subiendo por una cuesta pronunciada.
 ---
 
 ## Tres plantas y una misma pasión por los libros
@@ -48,6 +48,6 @@ La parada de tren más cercana es Chinatown–Rose Pak, en la línea T Third de 
 
 ## La manzana que la rodea
 
-Jack Kerouac Alley discurre justo al lado de la tienda. Su pavimento lleva versos grabados y sus muros están cubiertos de murales. Al otro lado del callejón se encuentra Vesuvio Cafe, el bar de la época Beat. El Beat Museum está a poca distancia caminando por Broadway.
+Jack Kerouac Alley discurre justo al lado de la tienda. Su pavimento lleva versos grabados y sus muros están cubiertos de murales. Al otro lado del callejón se encuentra Vesuvio Cafe, el bar de la época Beat. El Beat Museum, a poca distancia caminando por Broadway, está cerrado por obras de refuerzo sísmico y prevé reabrir en 2027.
 
-Al subir por Columbus comienza el barrio italiano de North Beach. Caffe Trieste sirve café espresso en Vallejo Street desde 1956. Unas manzanas más adelante están Washington Square y las dos torres gemelas de la iglesia de Saints Peter and Paul. Desde allí, subir hasta Coit Tower, en Telegraph Hill, es una cuesta empinada que lleva unos 15 minutos. Grant Avenue, la calle principal de Chinatown, corre paralela una manzana al este, así que resulta fácil combinar ambos barrios en una misma tarde.
+Al subir por Columbus comienza el barrio italiano de North Beach. Caffe Trieste sirve café espresso en Vallejo Street desde 1956. Unas manzanas más adelante están Washington Square y las dos torres gemelas de la iglesia de Saints Peter and Paul. Desde allí, subir hasta Coit Tower, en Telegraph Hill, es una cuesta empinada que lleva unos 15 minutos. Grant Avenue, la calle principal de Chinatown, está en el extremo oeste de Jack Kerouac Alley, así que resulta fácil combinar ambos barrios en una misma tarde.

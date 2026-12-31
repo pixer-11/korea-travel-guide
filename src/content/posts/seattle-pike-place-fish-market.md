@@ -73,34 +73,22 @@ quickAnswer: >-
   working fish stall, not a show staged for tourists, though the show is real.
 faq:
   - q: Where exactly is Pike Place Fish Market?
-    a: >-
-      It's at 86 Pike St, Seattle, right inside the main arcade of Pike Place
-      Market at the corner of Pike St and Pike Place.
+    a: It's at 86 Pike Place, Seattle, right inside the main arcade of Pike Place Market at the corner of Pike St and Pike Place.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays between 7am and 10am, or weekend mornings between 7am and 9am.
-      Avoid weekends from 10am to 5pm, when tour crowds peak.
+    a: Weekdays between 7am and 10am, or weekend mornings between 7am and 9am. Avoid weekends from 10am to 5pm, when tour crowds peak.
   - q: What are the opening hours?
-    a: >-
-      The stall keeps the same hours every day of the week, 7am to 5pm,
-      including weekends.
+    a: The stall keeps the same hours every day of the week, 7am to 5pm, including weekends.
   - q: Do you have to buy something to watch the fish throwing?
-    a: >-
-      No, but the throw happens when a customer orders a whole fish, not on a
-      timer, so buying something is both the polite move and your best chance to
-      see it up close.
+    a: No, but the throw happens when a customer orders a whole fish, not on a timer, so buying something is both the polite move and your best chance to see it up close.
   - q: What's nearby if I want to make a morning of it?
-    a: >-
-      The stall sits inside Pike Place Market, steps from produce vendors, other
-      food stalls, and the original Starbucks location a block away, so plan for
-      a longer wander, not just a quick stop.
+    a: The stall sits inside Pike Place Market, steps from produce vendors, other food stalls, and the original Starbucks location a block away, so plan for a longer wander, not just a quick stop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2027-01-01'
 ---
 ## What you're actually looking at
 
-This is a working retail fish counter, not a theater set. Since the 1930s it has sold salmon, crab, halibut and shellfish from a stall at 86 Pike St, the corner where Pike Place Market's main arcade meets the street.
+This is a working retail fish counter, not a theater set. Since the 1930s it has sold salmon, crab, halibut and shellfish from a stall at 86 Pike Place, the corner where Pike Place Market's main arcade meets the street.
 
 The famous bit: when a customer orders a whole salmon, a monger yells the order across the counter and another catches it, bare hands, over the ice display. It happens dozens of times a day, not on a schedule. Stand near the scale end of the counter, that's where the catches land.
 

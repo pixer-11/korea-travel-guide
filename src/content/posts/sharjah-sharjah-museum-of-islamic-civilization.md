@@ -55,18 +55,18 @@ quickAnswer: >-
   morning right at opening to beat tour-bus groups.
 faq:
   - q: How long should I spend at the Sharjah Museum of Islamic Civilization?
-    a: Plan on 1.5 to 2 hours to comfortably see both galleries and the central dome hall without rushing.
+    a: Plan on 1.5 to 2 hours to comfortably see the galleries on both floors and the central dome without rushing.
   - q: What are the opening hours?
     a: It's open 8am–8pm Monday through Thursday, Saturday and Sunday. On Fridays it opens later, from 4pm to 8pm only.
   - q: When is the quietest time to visit?
-    a: Weekday mornings soon after the 8am opening (Sunday–Thursday) are typically calmest, before tour groups from Dubai arrive.
+    a: Weekday mornings soon after the 8am opening (Monday to Thursday) are typically calmest, before tour groups from Dubai arrive.
   - q: How do I get there from Dubai?
     a: Taxi or rideshare takes roughly 30-45 minutes depending on traffic. Alternatively, take a bus to Sharjah's Al Jubail station and taxi the rest of the way.
   - q: Is there anything nearby worth combining with the visit?
     a: Yes, the Blue Souk (Souk Al Markazi) and the Sharjah Corniche waterfront are both within easy walking distance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-23'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -83,13 +83,13 @@ If you're staying near Dubai's Deira or Bur Dubai districts, buses run to Sharja
 
 ## What to see inside
 
-The layout unfolds over two floors, organized thematically rather than chronologically, which makes wandering feel natural rather than forced.
+The layout unfolds over two floors, with faith and science on the ground floor and four galleries of Islamic art, arranged in date order, upstairs.
 
 - **Ground floor (Abu Bakr Gallery):** Islamic faith and culture, Quranic manuscripts, calligraphy, and a striking scale model of the Kaaba
-- **Upper floor (Ibn Al Haytham Gallery):** science and innovation, astrolabes, celestial globes, early surgical tools, and navigational instruments that shaped trade routes
-- **Central dome hall:** the museum's visual centerpiece, painted with gold zodiac motifs directly beneath the exterior dome
+- **Ground floor (Ibn Al Haytham Gallery):** science and innovation, reconstructed astrolabes and surgical tools, celestial globes, and navigational instruments that shaped trade routes
+- **Central dome hall:** the museum's visual centerpiece, a mosaic of the zodiac constellations inside the dome
 
-Look for the antique astrolabe collection especially. It's one of the more complete groupings on public display in the Gulf, and the accompanying panels explain how these instruments guided both prayer times and sea navigation.
+Look for the astrolabe displays especially. Those in the science gallery are faithful reconstructions of historical originals, and the accompanying panels explain how these instruments guided both prayer times and sea navigation.
 
 ## When to go
 
@@ -105,9 +105,9 @@ Buy tickets at the counter on arrival. This isn't a venue that requires advance 
 
 Dress modestly, as you would for any religious or cultural site in the UAE, shoulders and knees covered is the safe default, and it's respectful given the museum's subject matter.
 
-Because this is a well-visited, well-reviewed institution rather than a hidden find, your best strategy for a quieter experience is timing, not secrecy. Arrive close to the 8am opening on a Sunday through Thursday, before tour buses start dropping groups from Dubai hotels.
+Because this is a well-visited, well-reviewed institution rather than a hidden find, your best strategy for a quieter experience is timing, not secrecy. Arrive close to the 8am opening on a Monday through Thursday, before tour buses start dropping groups from Dubai hotels.
 
-A common visitor mistake: rushing straight to the ground floor and skipping the upper science gallery, assuming it's secondary. It isn't. The astrolabe and globe collection upstairs is arguably the museum's strongest section, and many visitors regret giving it only a few minutes.
+A common visitor mistake: spending all your time on the ground floor and skipping the art galleries upstairs, assuming they're secondary. They aren't. Four galleries follow Islamic art through the centuries, so give them more than a few minutes.
 
 Free audio guides or included docent-led explanations are sometimes available; ask at the entrance desk when you arrive, as offerings can vary by season. Photography is generally permitted without flash, so bring a phone charged for the dome ceiling shot. It's the image everyone leaves with.
 

@@ -7,7 +7,7 @@ description: 最后书店（The Last Bookstore）坐落在洛杉矶市中心历�
 quickAnswer: 最后书店（The Last Bookstore）坐落在洛杉矶市中心历史核心区（Historic Core）一栋1914年银行大楼改建而成的建筑内，地址为453 S Spring St。不妨来看看螺旋书隧道、由金库改造的恐怖小说房，以及好几层新旧书籍。想清静些，建议选在工作日晚上7-8点前往。
 faq:
   - q: 不开车怎么去最后书店？
-    a: 乘坐地铁B线或D线到珍珠广场站（Pershing Square Station），然后步行约五分钟即可到达453 S Spring St。
+    a: 乘坐地铁B线或D线到潘兴广场站（Pershing Square Station），然后步行约五分钟即可到达453 S Spring St。
   - q: 什么时候人最少？
     a: 工作日晚上7-8点比较清静，适合慢慢逛书店。周末上午11点到下午6点最繁忙，最好避开。
   - q: 应该安排多长时间参观？
@@ -15,7 +15,7 @@ faq:
   - q: 书隧道很难找吗？
     a: 它位于二楼夹层，由层层叠放的精装书搭建成一个螺旋拱门——上楼后跟着举着相机的人群走就能找到。
   - q: 如果想安排半天行程，附近有什么值得一去的地方？
-    a: 大中央市场（Grand Central Market）、布拉德伯里大厦（Bradbury Building）、珍珠广场（Pershing Square），以及百老汇大街（Broadway）的历史剧院街区都在步行可达的范围内。
+    a: 大中央市场（Grand Central Market）、布拉德伯里大厦（Bradbury Building）、潘兴广场（Pershing Square），以及百老汇大街（Broadway）的历史剧院街区都在步行可达的范围内。
 ---
 
 ## 为什么值得一去
@@ -36,7 +36,7 @@ faq:
 
 ## 如何前往
 
-书店位于洛杉矶市中心历史核心区（Historic Core），地址453 S Spring St，一楼。地铁B线和D线的珍珠广场站（Pershing Square Station）距此约五分钟步行路程。
+书店位于洛杉矶市中心历史核心区（Historic Core），地址453 S Spring St，一楼。地铁B线和D线的潘兴广场站（Pershing Square Station）距此约五分钟步行路程。
 
 如果自驾前往，路边停车位有限且需付费；附近4th和5th Streets上的付费停车场是更靠谱的选择。市中心这一带很适合步行。大中央市场（Grand Central Market）和布拉德伯里大厦（Bradbury Building）都只离这里几个街区。
 
@@ -66,7 +66,7 @@ faq:
 
 - 大中央市场（Grand Central Market），步行几分钟即到，适合享用美食广场午餐或喝杯咖啡休息
 - 布拉德伯里大厦（Bradbury Building）的铸铁中庭，是市中心拍照率最高的室内景观之一
-- 珍珠广场（Pershing Square），既是交通枢纽，也是行程间歇休息的绿地
+- 潘兴广场（Pershing Square），既是交通枢纽，也是行程间歇休息的绿地
 - 百老汇（Broadway）历史剧院街区，位于斯普林街（Spring Street）以西、3街与9街之间，可以看看洛杉矶昔日豪华电影院的外立面
 
 去这些地方都不需要太多规划。市中心这一带的景点相距不远，步行就能从一处悠闲地逛到下一处。

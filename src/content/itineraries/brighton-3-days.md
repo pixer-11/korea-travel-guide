@@ -15,7 +15,7 @@ faq:
   - q: What's the best way to pace day one?
     a: Spend an hour at Brighton i360 in the morning and another over lunch. Leave an hour and a half for The Lanes after lunch, then walk to Hove for a quiet browse at City Books.
   - q: Should I check anything before visiting Preston Manor on day three?
-    a: Check the Brighton & Hove Museums website to see which days you can visit the house. Allow four hours in the morning for the manor, the park and The Rookery across the road.
+    a: The house takes visitors only from late March to late November, Friday to Sunday, with extra days in peak season. Check the Brighton & Hove Museums website before you go. Allow four hours in the morning for the manor, the park and The Rockery across the road.
   - q: When can I avoid the crowds at the Royal Pavilion and Snoopers Paradise?
     a: Visit the Royal Pavilion on a weekday morning. At Snoopers Paradise, weekend afternoons get crowded, so try to go on a weekday if you're visiting after lunch.
 itinerary:
@@ -78,11 +78,11 @@ itinerary:
         walkToNext: null
     rainSwapSlug: brighton-meo-brighton
   - label: Preston Manor and park to North Laine's vintage stalls
-    intro: Set aside four hours in the morning for Preston Manor, Preston Park and The Rookery across the road. Walk down to Noodles Street on London Road for lunch, then spend the afternoon browsing vintage finds at Snoopers Paradise in North Laine.
+    intro: Set aside four hours in the morning for Preston Manor, Preston Park and The Rockery across the road. Walk down to Noodles Street on London Road for lunch, then spend the afternoon browsing vintage finds at Snoopers Paradise in North Laine.
     stops:
       - slug: brighton-preston-manor-and-preston-park
         slot: morning
-        why: With four hours in the morning, you can explore the Georgian manor, walk through the park and cross the road to The Rookery. Check the manor's visiting days before you go.
+        why: With four hours in the morning, you can explore the Georgian manor, walk through the park and cross the road to The Rockery. The manor takes visitors only from late March to late November, Friday to Sunday, so on other days give the morning to the park and the rock garden.
         dwellMin: 240
         walkToNext:
           km: 1.8

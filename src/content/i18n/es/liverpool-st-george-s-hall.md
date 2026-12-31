@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: liverpool-st-george-s-hall
-srcHash: 'f75d16fac598'
+srcHash: '6978b4800b74'
 title: 'St George''s Hall: guía de viaje de Liverpool (4.7★)'
-description: 'Justo enfrente de la estación de Lime Street, en St George''s Place, el St George''s Hall le recibe a pocos minutos de bajar del tren, en pleno centro de Liverpool. 4.7★ (4,588 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En pleno centro de Liverpool, el St George's Hall se alza en St George's Place, justo enfrente de la estación de Lime Street, de modo que puede estar dentro a los pocos minutos de bajar del tren. Abre de lunes a sábado desde las 9:30am; cierra a las 4:45pm de lunes a jueves y a las 5pm los viernes y sábados, y permanece cerrado los domingos. Calcule una o dos horas para recorrer el Gran Salón, la Sala de Conciertos Pequeña y los antiguos calabozos del tribunal.
+description: 'Justo enfrente de la estación de Lime Street, en St George''s Place, se llega al St George''s Hall a los pocos minutos de bajar del tren, en pleno centro de Liverpool. 4.7★ (4,588 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: 'En pleno centro de Liverpool, el St George''s Hall se alza en St George''s Place, justo enfrente de la estación de Lime Street, de modo que puede llegar a él a los pocos minutos de bajar del tren. El Centro de Visitantes abre de lunes a sábado, de 9:30am a 5pm (último acceso a las 4:45pm), y cierra los domingos. No es posible recorrer el edificio por libre: se visita en recorridos guiados en fechas concretas, así que consulte antes la página «What''s On».'
 faq:
   - q: ¿Cómo se llega al St George's Hall?
     a: Se encuentra en St George's Place (L1 1JJ), justo enfrente de la estación Liverpool Lime Street, donde paran tanto los trenes de larga distancia como los de Merseyrail. Cruzar la plaza a pie lleva un par de minutos.
   - q: ¿Abre el St George's Hall los domingos?
-    a: Por ahora no. Abre de lunes a sábado desde las 9:30am y cierra a las 4:45pm de lunes a jueves y a las 5pm los viernes y sábados. Como el horario puede variar por eventos y festivos, consulte la web oficial antes de ir.
+    a: No. Abre de lunes a sábado, de 9:30am a 5pm, con último acceso a las 4:45pm. Como el horario puede variar por eventos y festivos, consulte la web oficial antes de ir.
   - q: ¿Se puede ver el suelo de baldosas Minton?
     a: Normalmente no, ya que permanece cubierto para protegerlo durante la mayor parte del año. Solo se descubre en fechas puntuales, que el edificio anuncia con antelación en su web oficial.
   - q: ¿Cuánto tiempo conviene dedicarle?
-    a: Con una o dos horas podrá ver el Gran Salón, la Sala de Conciertos Pequeña, los tribunales, los calabozos y el Centro de Patrimonio. Reserve algo más de tiempo si quiere pasar por la cafetería o apuntarse a una visita guiada, en caso de que la haya.
+    a: La mayoría de las visitas guiadas dura entre 60 y 90 minutos. Los calabozos y los tribunales tienen su propio recorrido, The Clink and The Court. Reserve además tiempo para la cafetería.
   - q: ¿Qué más hay cerca?
     a: Junto al edificio, a lo largo de William Brown Street, se suceden la Walker Art Gallery, el World Museum y la Central Library, y justo detrás quedan los jardines de St John's Gardens.
 ---
@@ -26,7 +26,7 @@ Harvey Lonsdale Elmes ganó el concurso de diseño cuando aún no había cumplid
 
 ## El interior del Gran Salón
 
-Es el Gran Salón lo que lleva a la mayoría de la gente a subir la escalinata. Bajo una inmensa bóveda de cañón y entre columnas de granito pulido, un enorme órgano Willis ocupa uno de sus extremos. Si alza la vista, verá que las yeserías y los artesonados recorren la sala de punta a punta.
+Es el Gran Salón lo que atrae a la mayoría de la gente. Bajo una inmensa bóveda de cañón y entre columnas de granito pulido, un enorme órgano Willis ocupa uno de sus extremos. Si alza la vista, verá que las yeserías y los artesonados recorren la sala de punta a punta.
 
 A sus pies se encuentra el famoso suelo Minton: más de 30,000 baldosas encáusticas que dibujan ninfas marinas, tritones y el escudo de la ciudad. Durante casi todo el año permanece cubierto con tablones para protegerlo. Solo en contadas ocasiones se descubre para que el público pueda contemplarlo, y el edificio anuncia esas fechas con antelación en su web oficial.
 
@@ -34,24 +34,24 @@ A sus pies se encuentra el famoso suelo Minton: más de 30,000 baldosas encáust
 
 Lejos del Gran Salón, el ambiente cambia. Los antiguos tribunales penal y civil conservan sus revestimientos de madera, sus banquillos y sus bancos. Debajo están los calabozos, donde los presos aguardaban antes de subir por las escaleras hasta el banquillo de los acusados.
 
-En la planta superior, la Sala de Conciertos Pequeña es obra de Cockerell. Se trata de un espacio curvo y rodeado de galerías, con balcones profusamente decorados y una escala mucho más íntima. El Centro de Patrimonio (Heritage Centre) repasa la historia del edificio desde su construcción hasta su restauración, por lo que conviene empezar la visita por allí.
+En la planta superior, la Sala de Conciertos Pequeña es obra de Cockerell. Se trata de un espacio curvo y rodeado de galerías, con balcones profusamente decorados y una escala mucho más íntima. El Centro de Patrimonio (Heritage Centre) repasa la historia del edificio desde su construcción hasta su restauración.
 
 - **Gran Salón:** el órgano, la bóveda y el suelo Minton (habitualmente cubierto)
 - **Tribunales y calabozos:** la historia judicial del edificio
 - **Sala de Conciertos Pequeña:** el interior más ornamentado
-- **Centro de Patrimonio:** contexto antes de empezar a curiosear
+- **Centro de Patrimonio:** la historia del edificio
 
 ## Cómo organizarse según el horario
 
-El horario es ajustado, así que planee la visita durante el día. Abre a las 9:30am todos los días salvo el domingo. Cierra a las 4:45pm de lunes a jueves y a las 5pm los viernes y sábados, y no abre los domingos. Como estos horarios pueden variar por eventos y festivos, consulte en la web oficial los de este mes antes de ponerse en camino.
+El horario es ajustado, así que planee la visita durante el día. El Centro de Visitantes abre de lunes a sábado, de 9:30am a 5pm, con último acceso a las 4:45pm, y cierra los domingos. La entrada de visitantes está en St John's Lane. Como estos horarios pueden variar por eventos y festivos, consulte en la web oficial los de este mes antes de ponerse en camino.
 
-Además, el edificio funciona como recinto de eventos, y los conciertos, ceremonias y actos privados obligan a veces a cerrar algunas salas. Si acude por la mañana, dispondrá de más tiempo antes de que empiecen los preparativos. Infórmese también de si hay visitas guiadas, porque los guías le mostrarán rincones por los que, de otro modo, pasaría de largo.
+Además, el edificio funciona como recinto de eventos, y los conciertos, ceremonias y actos privados obligan a veces a cerrar algunas salas. Reserve una visita guiada o compruebe las fechas antes de ir, porque no existen visitas por libre.
 
 ## Descubrir el edificio como un habitual
 
-Empiece por fuera. Recorra la explanada de un extremo a otro y luego rodee el edificio hasta la parte trasera, donde los jardines de St John's Gardens descienden junto a sus muros. Desde allí se aprecian el pórtico oriental y las colosales dimensiones del conjunto. Pocos visitantes dan esta vuelta, y sin embargo cambia por completo la impresión que produce el interior al entrar.
+Empiece por fuera. Recorra la explanada de un extremo a otro y luego rodee el edificio hasta la parte trasera, donde los jardines de St John's Gardens descienden junto a sus muros. Desde allí se aprecian la fachada occidental y las colosales dimensiones del conjunto. Pocos visitantes dan esta vuelta, y sin embargo cambia por completo la impresión que produce el interior al entrar.
 
-Una vez dentro, tómelo como un edificio cívico y no como un museo. Hay salas que pueden cerrarse por bodas o actos, así que, en lugar de darlo por hecho, pregunte en recepción qué está abierto ese día. Si el suelo le interesa especialmente, esté atento a los anuncios oficiales: las semanas en que se descubre se forman colas, y quienes logran verlo sin una larga espera son los que reservaron o llegaron temprano. La cafetería del propio edificio resulta ideal para hacer una pausa entre los tribunales y el Gran Salón.
+Una vez dentro, tómelo como un edificio cívico y no como un museo. Hay salas que pueden cerrarse por bodas o actos, así que, en lugar de darlo por hecho, pregunte en recepción qué incluirá su visita guiada. Si el suelo le interesa especialmente, esté atento a los anuncios oficiales: las semanas en que se descubre se forman colas, y quienes logran verlo sin una larga espera son los que reservaron o llegaron temprano. La cafetería del propio edificio resulta ideal para hacer una pausa entre los tribunales y el Gran Salón.
 
 ## La calle de los museos, al lado
 

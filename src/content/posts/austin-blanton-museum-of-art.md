@@ -59,48 +59,30 @@ place:
 tags:
   - austin
   - museum
-quickAnswer: >-
-  The Blanton Museum of Art sits on the University of Texas at Austin campus,
-  right at the corner of Martin Luther King Jr Blvd and Congress Avenue
-  downtown, and it's the state's largest university art museum. At weekends the
-  calmest time is the first hour after the 10am opening; from 11am the galleries
-  stay busy, on Saturdays right through to the 8pm close. Budget two to three
-  hours, closed Mondays, and plan around Ellsworth Kelly's freestanding chapel
-  building, Austin, which is ticketed separately from the main galleries.
+quickAnswer: The Blanton Museum of Art sits on the University of Texas at Austin campus, right at the corner of Martin Luther King Jr Blvd and Congress Avenue downtown, and it's the state's largest university art museum. At weekends the calmest time is the first hour after the 10am opening; from 11am the galleries stay busy, on Saturdays right through to the 8pm close. Budget two to three hours, closed Mondays, and plan around Ellsworth Kelly's freestanding chapel building, Austin, which is included in general admission.
 faq:
   - q: How much time should I budget for the Blanton Museum of Art?
-    a: >-
-      Plan on two to three hours for the main galleries and the short walk to
-      the Austin building, longer if a special exhibition is on.
+    a: Plan on two to three hours for the main galleries and the short walk to the Austin building, longer if a special exhibition is on.
   - q: Is the Blanton Museum of Art open on Mondays?
-    a: >-
-      No, it's closed Mondays. Tuesday through Sunday it opens at 10am, closing
-      at 5pm most days and 8pm on Saturdays.
+    a: No, it's closed Mondays. Tuesday through Sunday it opens at 10am, closing at 5pm most days and 8pm on Saturdays.
   - q: What is the quietest time to visit?
-    a: >-
-      On weekends, the calmest time is the first hour after the 10am opening;
-      from 11am crowds build, and on Saturdays they hold through the 8pm close.
-  - q: 'Do I need a separate ticket for the Ellsworth Kelly building, Austin?'
-    a: >-
-      Yes, Austin requires its own timed ticket separate from general museum
-      admission, and capacity is limited, so it's worth arranging early in your
-      visit.
+    a: On weekends, the calmest time is the first hour after the 10am opening; from 11am crowds build, and on Saturdays they hold through the 8pm close.
+  - q: Do I need a separate ticket for the Ellsworth Kelly building, Austin?
+    a: No. General admission covers Austin as well as the collection galleries and special exhibitions.
   - q: Where is the Blanton Museum of Art in relation to downtown Austin?
-    a: >-
-      It sits at 200 E Martin Luther King Jr Blvd on the University of Texas
-      campus, an easy walk from the Texas State Capitol along Congress Avenue.
+    a: It sits at 200 E Martin Luther King Jr Blvd on the University of Texas campus, an easy walk from the Texas State Capitol along Congress Avenue.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-15'
+updatedDate: '2027-01-01'
 ---
 
-Most visitors come for one building and end up spending an afternoon in two. The Blanton is really a pair of sites: the main museum, with its two-building campus of Renaissance, American, Latin American and ancient galleries, and a short walk south to Austin, the standalone Ellsworth Kelly structure that functions as a work of art you walk into rather than a chapel in any religious sense.
+Most visitors come for one building and end up spending an afternoon in two. The Blanton is really a pair of sites: the main museum, with its two-building campus of Renaissance, American, Latin American and ancient galleries, and a short walk north to Austin, the standalone Ellsworth Kelly structure that functions as a work of art you walk into rather than a chapel in any religious sense.
 
 ## Finding it on a campus, not a street
 
 The address is 200 E Martin Luther King Jr Blvd, but the museum reads more like a gateway to the University of Texas than a standalone block. It anchors the southeast corner of campus, a few minutes' walk from the Texas State Capitol grounds.
 
-Congress Avenue runs right past it, so if you're already downtown you can walk up from the Capitol in under fifteen minutes. Metered street parking exists nearby, but the museum's own parking garage on Trinity Street is the easier bet on weekdays when campus lots fill with students.
+Congress Avenue runs right past it, so if you're already downtown you can walk up from the Capitol in under fifteen minutes. Paid street parking exists nearby, but the university's Brazos Garage, one block from the museum, is the closest place to park.
 
 ## What's actually on the walls
 
@@ -110,11 +92,11 @@ The Latin American collection is the museum's real point of distinction national
 
 ## Austin, the building you walk into
 
-Ellsworth Kelly designed this freestanding structure late in his life, and it opened here after his death, sited a short walk from the main galleries on its own patch of lawn. Inside, colored glass windows on all four walls throw shifting panels of light across stone floors and a wooden totem sculpture.
+Ellsworth Kelly designed this freestanding structure late in his life, and it opened here after his death, sited a short walk from the main galleries on its own patch of lawn. Inside, colored glass windows on three sides (a square grid on the south front, round windows east and west) throw shifting panels of light across stone floors and a wooden totem sculpture.
 
 There's no religious program attached to it despite the chapel-like cruciform shape; it's presented as a standalone artwork you experience by standing inside it for a few minutes.
 
-- Austin requires a separate timed ticket from general admission, so grab both when you arrive
+- Austin stands just north of the main buildings, so it is easy to add on
 - Visits run short, ten to fifteen minutes is typical for most people
 - Best light tends to be a clear day, since the glass does the work
 
@@ -137,7 +119,7 @@ The main galleries themselves are naturally well lit in sections, a deliberate c
 Two to three hours covers the permanent collection at an unhurried pace, plus the walk over to Austin. If a special exhibition is running, add another thirty to forty-five minutes since these often occupy a full separate wing.
 
 - Start with the special exhibition if there's a line building, since it tends to draw crowds early
-- Save Austin for last so you're not rushing a ticketed time slot
+- Save Austin for last so you're not rushing it
 - The museum store near the entrance is worth a pass on the way out, with a stronger-than-average selection tied to the Latin American collection specifically
 
 ## Timing it like someone who studies here
@@ -146,4 +128,4 @@ Because this is a university museum, its rhythms follow the academic calendar as
 
 Given the popularity of the museum among visitors generally, arriving at opening on a weekday is a reasonable way to see the main galleries before tour groups build through midday. If Saturday is your only option, arrive at the 10am opening, before the crowd that builds from 11am and holds until the 8pm close.
 
-Tickets are sold at the front desk and typically online in advance as well; buying ahead is worth it if you specifically want a slot to see Austin, since capacity there is limited by the building's small interior. Check the museum's official hours before visiting, particularly around university holidays when hours can shift from the standard weekly schedule listed here.
+Tickets are sold at the Check-In desk and online. Check the museum's official hours before visiting, particularly around university holidays when hours can shift from the standard weekly schedule listed here.

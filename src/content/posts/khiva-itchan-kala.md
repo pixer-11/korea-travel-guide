@@ -71,14 +71,14 @@ faq:
   - q: When is the quietest time to visit?
     a: Between 9am and 11am, on both weekdays and weekends. Weekend afternoons from noon to 7pm are the busiest, as tour groups arrive in waves.
   - q: How do I get to Itchan Kala from outside Khiva?
-    a: Most travelers fly or take a train to Urgench, then drive about 35 minutes to Khiva. From central Khiva, the walled city is walkable, with taxis dropping passengers at the main gates.
+    a: Trains run from Tashkent right into Khiva, and the station is a short way east of Itchan Kala. If you fly, you land at Urgench, about 35 minutes away by road. From central Khiva, the walled city is walkable, with taxis dropping passengers at the main gates.
   - q: Do I need to buy separate tickets for each monument?
     a: No, a combined entry ticket sold at the gates covers most major sites inside Itchan Kala. Keep your ticket stub, as some individual monuments check it on entry.
   - q: What should I wear inside Itchan Kala?
     a: Modest clothing covering shoulders and knees, especially near mosques and mausoleums. Comfortable, grippy shoes help for climbing the narrow stairs of the Islom Hoja minaret.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-11'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
@@ -86,7 +86,7 @@ Itchan Kala is the old walled city of Khiva, sealed inside earthen ramparts that
 
 ## Getting there
 
-Khiva sits in Uzbekistan's far west, in Khorazm Province near the Turkmenistan border. Most visitors arrive via Urgench, the nearest city with an airport and train station, about 35 minutes away by taxi or shared car.
+Khiva sits in Uzbekistan's far west, in Khorazm Province near the Turkmenistan border. Khiva has its own railway station, a short way east of Itchan Kala, with trains from Tashkent. If you fly, you'll land at Urgench, about 35 minutes away by taxi or shared car.
 
 Itchan Kala itself is compact and walkable, once you're in Khiva, everything worth seeing is inside or just outside the walls. Taxis and hotel pickups will drop you at one of the main gates, usually the West Gate (Ota Darvoza).
 

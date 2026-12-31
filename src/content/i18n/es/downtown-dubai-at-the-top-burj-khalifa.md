@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: downtown-dubai-at-the-top-burj-khalifa
-srcHash: '1d1e10be07ca'
+srcHash: '0283f42cab1e'
 title: 'At The Top, Burj Khalifa: Guía de viaje de Downtown Dubai (4.2★)'
-description: At The Top, Burj Khalifa abre a diario de 10am a 8pm, con acceso al Nivel 124 y 125 (y al Nivel 148 con entradas premium). 4.2★ (6,062 reseñas). Qué dicen los visitantes, horarios y consejos.
-quickAnswer: At The Top, Burj Khalifa abre a diario de 10am a 8pm, con acceso al Nivel 124 y 125 (y al Nivel 148 con entradas premium). Reserva un horario con hora fija online con antelación —los horarios de atardecer se agotan más rápido— y procura elegir el primer turno de entrada o un horario a media tarde entre semana para evitar las peores aglomeraciones. Calcula entre 60 y 90 minutos para toda la visita, incluyendo el trayecto en ascensor y la salida por la tienda de regalos.
+description: At The Top, Burj Khalifa abre a diario desde la mañana hasta bien entrada la noche, con acceso al Nivel 124 y 125 (y al Nivel 148 con entradas premium). 4.2★ (6,062 reseñas). Qué dicen los visitantes, horarios y consejos.
+quickAnswer: At The Top, Burj Khalifa abre a diario desde la mañana hasta bien entrada la noche, con acceso al Nivel 124 y 125 (y al Nivel 148 con entradas premium). Reserva un horario con hora fija online con antelación —los horarios de atardecer se agotan más rápido— y procura elegir el primer turno de entrada o un horario a media tarde entre semana para evitar las peores aglomeraciones. Calcula entre 60 y 90 minutos para toda la visita, incluyendo el trayecto en ascensor y la salida por la tienda de regalos.
 faq:
   - q: ¿Cuáles son los horarios de apertura de At The Top, Burj Khalifa?
-    a: Abre a diario de 10:00 AM a 8:00 PM, y la última entrada suele ser una hora antes del cierre aproximadamente. Confirma tu horario exacto al reservar.
+    a: Abre a diario hasta bien entrada la noche. El Dubai Mall indica un horario de 9:00 AM a 11:00 PM entre semana y de 5:00 AM a medianoche los fines de semana. El horario puede cambiar, así que confirma tu turno exacto al reservar.
   - q: ¿Cuánto cuesta y cómo puedo reservar?
     a: Los precios varían según el horario (las horas estándar son más económicas que las de atardecer) y según el nivel —Nivel 124/125 frente al complemento premium del Nivel 148. Reserva online con antelación a través del sitio oficial de Burj Khalifa/Emaar en lugar de hacerlo en taquilla.
   - q: ¿Cuál es el mejor momento para visitarlo y evitar multitudes?
-    a: Las mañanas entre semana, poco después de la apertura a las 10am, o un horario a media tarde suelen ser los momentos más tranquilos. Los horarios de atardecer son los más solicitados y se agotan primero, especialmente los fines de semana.
+    a: Las mañanas entre semana o un horario a media tarde suelen ser los momentos más tranquilos. Los horarios de atardecer son los más solicitados y se agotan primero, especialmente los fines de semana.
   - q: ¿Cuánto tiempo debo reservar para la visita?
     a: Calcula entre 60 y 90 minutos en total, incluyendo el control de seguridad, la caminata desde Dubai Mall, el pasillo introductorio multimedia y el tiempo en los miradores.
   - q: ¿Cómo llego en metro?
@@ -36,13 +36,13 @@ Con el boleto en mano, te dirigen a través de un breve recorrido multimedia pre
 
 La terraza exterior del Nivel 124 es donde la mayoría de la gente se instala, cámaras en mano, con un viento notablemente más fuerte que a nivel de calle. El Nivel 125 añade un salón interior con vidrios del suelo al techo y un ambiente más tranquilo, para sentarse.
 
-Quienes tienen boletos premium continúan hasta el Nivel 148, el mirador más alto del mundo, donde la multitud se dispersa y el silencio se nota más que la propia vista.
+Quienes tienen boletos premium continúan hasta el Nivel 148, a 555 metros, donde la multitud se dispersa y el silencio se nota más que la propia vista.
 
 ## Cuándo ir
 
-El mirador abre a diario de 10am a 8pm. Los horarios de atardecer —aproximadamente de 5:30 a 7pm según la temporada— son los más solicitados y los primeros en agotarse, ya que permiten ver la transición de la luz del día a las luces de la ciudad encendiéndose.
+El mirador abre a diario hasta bien entrada la noche. Los horarios de atardecer —aproximadamente de 5:30 a 7pm según la temporada— son los más solicitados y los primeros en agotarse, ya que permiten ver la transición de la luz del día a las luces de la ciudad encendiéndose.
 
-Los horarios del mediodía son más calurosos y con más neblina, pero notablemente más tranquilos. Si quieres fotografías con poco resplandor y menos gente amontonada junto al vidrio, un horario temprano justo después de la apertura a las 10am es tu mejor opción cualquier día de la semana.
+Los horarios del mediodía son más calurosos y con más neblina, pero notablemente más tranquilos. Si quieres fotografías con poco resplandor y menos gente amontonada junto al vidrio, un horario a primera hora de la mañana es tu mejor opción cualquier día de la semana.
 
 ## Qué llevar y qué evitar
 

@@ -41,20 +41,21 @@ place:
 tags:
   - "brighton"
   - "park"
-quickAnswer: "Preston Manor and Preston Park sit on Preston Road in Brighton, roughly a mile and a half north of the seafront, and Preston Park railway station is a short walk away. The park is open 24 hours. The Georgian manor keeps far more limited visiting days, so check the Brighton & Hove Museums website before you go and allow half a day for the house, the park and The Rookery across the road."
+quickAnswer: Preston Manor and Preston Park sit on Preston Road in Brighton, roughly a mile and a half north of the seafront, and Preston Park railway station is a short walk away. The park is open 24 hours. The Georgian manor opens to the public Friday to Sunday from late March to late November (26 March to 28 November in 2027), with extra days in peak season, so check the Brighton & Hove Museums website before you go and allow half a day for the house, the park and The Rockery across the road.
 faq:
-  - q: "How do I get to Preston Park from Brighton station?"
-    a: "Take the train one stop north to Preston Park station, a few minutes' walk from the park. Or walk about half an hour up London Road and Preston Road. Buses along Preston Road also stop beside the park."
-  - q: "Is Preston Manor open every day?"
-    a: "No. The park is open 24 hours, but the manor opens only on selected days and for guided tours. Check the Brighton & Hove Museums website for current dates and tickets."
-  - q: "How long should I spend there?"
-    a: "About an hour inside the manor and another hour walking the park and The Rookery rock garden across Preston Road. Half a day covers everything at an easy pace."
-  - q: "What else is nearby?"
-    a: "The Rookery rock garden is directly across Preston Road. St Peter's Church is next to the manor, and Preston Park Velodrome, Britain's oldest surviving velodrome, is on the park's western edge."
-  - q: "Are there events in the park?"
-    a: "Yes. Preston Park hosts concerts, fairs and circuses, and Brighton Pride's main ticketed event takes place there each August. Parts of the park are fenced off during big events."
+  - q: How do I get to Preston Park from Brighton station?
+    a: Take the train one stop north to Preston Park station, a few minutes' walk from the park. Or walk about half an hour up London Road and Preston Road. Buses along Preston Road also stop beside the park.
+  - q: Is Preston Manor open every day?
+    a: No. The park is open 24 hours, but the manor opens to the public Friday to Sunday from late March to late November, with extra days in peak season, and is closed in winter. Check the Brighton & Hove Museums website for current dates and tickets.
+  - q: How long should I spend there?
+    a: About an hour inside the manor and another hour walking the park and The Rockery rock garden across Preston Road. Half a day covers everything at an easy pace.
+  - q: What else is nearby?
+    a: The Rockery rock garden is directly across Preston Road. St Peter's Church is next to the manor, and Preston Park Velodrome, Britain's oldest surviving velodrome, is in the park's north-east corner.
+  - q: Are there events in the park?
+    a: Yes. Preston Park hosts concerts, fairs and circuses, and Brighton Pride's main ticketed event takes place there each August. Parts of the park are fenced off during big events.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## Brighton's big green lung
@@ -81,11 +82,11 @@ Do a full loop and you pass most of Brighton's park life in under an hour. Near 
 
 Look for the remaining tree of the Preston Twins. These two English elms were long counted among the oldest of their kind in the world, until one was felled in 2019 after Dutch elm disease.
 
-On the western edge sits Preston Park Velodrome. Built in 1877, it is the oldest surviving velodrome in Britain. Its flat concrete track is still used by local cycling clubs.
+In the north-east corner sits Preston Park Velodrome. Built in 1877, it is the oldest surviving velodrome in Britain. Its tarmac track, with two gently banked corners, is still used by local cycling clubs.
 
-## Crossing to The Rookery
+## Crossing to The Rockery
 
-Don't skip the other side of Preston Road. Across from the main park is The Rookery, a terraced rock garden opened in the 1930s and one of the largest municipal rock gardens in the country. Paths zigzag up a slope of stone, water and dense planting. It feels a world away from the flat lawns opposite.
+Don't skip the other side of Preston Road. Across from the main park is The Rockery, a terraced rock garden opened in the 1930s and one of the largest municipal rock gardens in the country. Paths zigzag up a slope of stone, water and dense planting. It feels a world away from the flat lawns opposite.
 
 Cross at the lights rather than trying to dodge the traffic. Preston Road is a main route into the city and the cars are fast.
 
@@ -97,7 +98,7 @@ Plenty of city buses run along Preston Road from the centre and stop beside the 
 
 ## Timing your visit around the manor
 
-The park never closes, but the house is a different matter. Preston Manor opens on selected days and for guided and themed tours, not on a daily schedule. Check the Brighton & Hove Museums website for current dates and ticket details before you go. Admission prices are posted there too.
+The park never closes, but the house is a different matter. Preston Manor opens Friday to Sunday from late March to late November (26 March to 28 November in 2027), with extra days in peak season. In winter it is closed to the general public. Check the Brighton & Hove Museums website for current dates and ticket details before you go. Admission prices are posted there too.
 
 A few habits help:
 
@@ -106,4 +107,4 @@ A few habits help:
 - **Go early on sunny weekends.** The flat lawns fill with picnics and team games, and the playgrounds get busy by midday. Arriving in the morning usually gets you quieter paths and an easier time at the café.
 - **Pair it with the church.** St Peter's sits right beside the manor. When it's open, its medieval wall paintings are worth a few minutes.
 
-Allow about an hour for the manor, an hour for the park and Rookery, and longer if you bring a picnic.
+Allow about an hour for the manor, an hour for the park and Rockery, and longer if you bring a picnic.

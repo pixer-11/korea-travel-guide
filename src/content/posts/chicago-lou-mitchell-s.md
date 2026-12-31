@@ -62,7 +62,7 @@ faq:
   - q: When is the quietest time to visit Lou Mitchell's?
     a: Weekends are busiest for the whole 7am–2pm opening, so skip Saturday and Sunday if you want to avoid the line. Wednesday to Friday mornings, after the 6am commuter rush, are usually your best bet.
   - q: What days is Lou Mitchell's open?
-    a: It's closed Monday and Tuesday. It opens 6am–2pm Wednesday to Friday and 7am–2pm Saturday and Sunday. Check before you go, because hours can change.
+    a: It's closed Monday and Tuesday. It opens 6am–2pm Wednesday to Friday and 7am–2pm Saturday and Sunday. It also closes on Easter, July 4th, Thanksgiving and Christmas.
   - q: How do I get to Lou Mitchell's?
     a: It's at 565 W Jackson Blvd, about a five-minute walk from Union Station. The CTA Blue Line's Clinton stop is a few blocks south, and Willis Tower is just across the river.
   - q: Do I need a reservation?
@@ -71,7 +71,7 @@ faq:
     a: Allow 45 minutes to an hour once you're seated. On weekends, add time for the line outside.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-11'
+updatedDate: '2027-01-01'
 ---
 ## Breakfast at the Start of Route 66
 
@@ -92,7 +92,7 @@ Portions are big. Two people with modest appetites can share a skillet and add t
 
 ## Working the Line on Jackson Boulevard
 
-The schedule decides your morning. It's closed Monday and Tuesday. Wednesday to Friday it runs 6am–2pm, and Saturday and Sunday 7am–2pm. Don't leave lunch too late: the kitchen stops at 2pm every open day.
+The schedule decides your morning. It's closed Monday and Tuesday, and on Easter, July 4th, Thanksgiving and Christmas. Wednesday to Friday it runs 6am–2pm, and Saturday and Sunday 7am–2pm. Don't leave lunch too late: the kitchen stops at 2pm every open day.
 
 Typical foot traffic shows weekends are busiest for the entire 7am–2pm window. There is no lull to aim for on a Saturday or Sunday, and that's when the line runs out the door onto the sidewalk. Your better chance is a weekday. Commuters fill the counter at the 6am opening, but a table usually turns over fast.
 

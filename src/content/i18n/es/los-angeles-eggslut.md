@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: los-angeles-eggslut
-srcHash: '4dc331c6e617'
+srcHash: '7d25afd38faa'
 title: 'Eggslut: dónde comer en Los Ángeles (4,4★)'
 description: Eggslut es el puesto de sándwiches de huevo dentro del Grand Central Market, en el 317 S Broadway del centro de Los Ángeles, abierto todos los días de 8:00 a 14:00 —es una opción de desayuno o brunch, no de todo el día—. Con 4,4★ (4.788 reseñas), aquí va lo que dicen los visitantes, los horarios y algunos consejos.
 quickAnswer: 'Eggslut es el puesto de sándwiches de huevo dentro del Grand Central Market, en el 317 S Broadway del centro de Los Ángeles, abierto todos los días solo de 8:00 a 14:00: una opción de desayuno o brunch, no de todo el día. Conviene ir justo a las 8am (el momento más tranquilo entre semana es de 8 a 10am, y los fines de semana de 8 a 9am) y evitar el tramo de 10am a 2pm los fines de semana, cuando la fila se extiende más allá de los puestos vecinos. Lo mejor es pedir el icónico Slut o el Fairfax, buscar un taburete en el mercado y calcular entre 20 y 40 minutos en total, fila incluida.'
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo debo reservar para la visita?
     a: 'Conviene calcular entre 20 y 40 minutos, fila incluida: es más rápido justo a la apertura, y más lento si se llega un fin de semana después de las 10am, cuando la cola alcanza su punto máximo.'
   - q: ¿Qué debería pedir?
-    a: El sándwich Fairfax (huevo revuelto, cheddar, cebolla caramelizada y alioli de sriracha en pan brioche) es el más rápido y el más pedido. El icónico Slut, un huevo escalfado sobre puré de papa servido en un frasco, es la opción clásica para comer sentado.
+    a: El sándwich Fairfax (huevo revuelto, cheddar, cebolla caramelizada y mayonesa de sriracha en pan brioche) es el más rápido y el más pedido. El icónico Slut, un huevo escalfado sobre puré de papa servido en un frasco, es la opción clásica para comer sentado.
 ---
 
 ## Por qué vale la pena hacer la fila en Eggslut
@@ -26,7 +26,7 @@ Nacido como food truck, este ícono del desayuno se convirtió en uno de los pue
 
 ## Qué pedir
 
-El menú es corto, y lo es a propósito. El icónico "Slut" es un huevo escalfado que se sirve en un frasco de vidrio sobre un cremoso puré de papa, con cebollín espolvoreado por encima y una pequeña cuchara de madera para rebañar el fondo. Es un plato intenso y algo indulgente para las 8 de la mañana. El "Fairfax", en cambio, es el sándwich que la mayoría termina pidiendo: huevo revuelto suave, cheddar, cebolla caramelizada y alioli de sriracha, todo dentro de un pan brioche que cede ligeramente bajo el peso del huevo.
+El menú es corto, y lo es a propósito. El icónico "Slut" es un huevo escalfado que se sirve en un frasco de vidrio sobre un cremoso puré de papa, con cebollín espolvoreado por encima y una pequeña cuchara de madera para rebañar el fondo. Es un plato intenso y algo indulgente para las 8 de la mañana. El "Fairfax", en cambio, es el sándwich que la mayoría termina pidiendo: huevo revuelto suave, cheddar, cebolla caramelizada y mayonesa de sriracha, todo dentro de un pan brioche que cede ligeramente bajo el peso del huevo.
 
 Ambos salen rápido, porque detrás del mostrador los cocineros trabajan con movimientos ajustados y ensayados: se puede ver todo el proceso, desde que rompen el huevo hasta que envuelven el sándwich, en menos de un minuto. Las porciones no son grandes —esto es más un antojo del tamaño justo que un brunch para sentarse con calma— y el precio se ubica en un rango medio, razonable teniendo en cuenta que se trata de un mercado.
 

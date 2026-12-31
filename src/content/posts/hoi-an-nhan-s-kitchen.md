@@ -75,7 +75,7 @@ faq:
   - q: Do I need a reservation?
     a: It's a casual, high-turnover local kitchen, so reservations aren't typical — just be prepared for a short queue at peak meal times given its strong reputation.
 aiGenerated: true
-updatedDate: '2026-12-06'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -86,7 +86,7 @@ Hoi An's Old Town is thick with tourist-trap menus and inflated prices, so a spo
 
 This is the place to work through Hoi An's signature dishes rather than order something generic. Start with **cao lầu**, the town's iconic noodle dish, thick, chewy noodles (traditionally made with water from a specific local well) tossed with pork slices, greens, and crunchy pork crackling, served in a shallow, almost dry broth rather than a soup. Follow it with **white rose dumplings** (bánh bao vạc), delicate steamed shrimp parcels shaped to resemble a flower, a dish that originated in Hoi An and is hard to find done well outside it.
 
-If you want something more filling, **bánh xèo** (a crispy turmeric-yellow rice pancake folded over pork, shrimp, and bean sprouts, eaten wrapped in rice paper with herbs and dipped in fish-sauce dressing) is a reliable order. Spring rolls and a bowl of **mì Quảng** (a turmeric-tinted noodle dish from the neighboring province, with a much smaller amount of broth than a typical noodle soup) round out a good first visit. Portions are sized for casual grazing, so two or three people can comfortably share four or five dishes.
+If you want something more filling, **bánh xèo** (a crispy turmeric-yellow rice pancake folded over pork, shrimp, and bean sprouts, eaten wrapped in rice paper with herbs and dipped in fish-sauce dressing) is a reliable order. Spring rolls and a bowl of **mì Quảng** (a turmeric-tinted noodle dish from the Quảng Nam region around Hoi An, with a much smaller amount of broth than a typical noodle soup) round out a good first visit. Portions are sized for casual grazing, so two or three people can comfortably share four or five dishes.
 
 ## Getting there
 

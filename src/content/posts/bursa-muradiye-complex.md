@@ -58,21 +58,21 @@ place:
 tags:
   - bursa
   - old quarter
-quickAnswer: The Muradiye Complex in Bursa's Muradiye district, west of the city centre, is Sultan Murad II's 15th-century mosque, madrasa and walled garden of royal tombs, and you need 1–1.5 hours for it. The site opens 8am–6pm. It is usually quietest from 8am to 11am on any day, so avoid weekend afternoons between 1pm and 6pm.
+quickAnswer: The Muradiye Complex in Bursa's Muradiye district, west of the city centre, is Sultan Murad II's 15th-century mosque, madrasa and walled garden of royal tombs, and you need 1–1.5 hours for it. The site opens 8am–6pm, but the mosque is closed for restoration, with reopening planned by the start of Ramadan in February 2027, and some tombs have been shut too. It is usually quietest from 8am to 11am on any day, so avoid weekend afternoons between 1pm and 6pm.
 faq:
   - q: When is the quietest time to visit the Muradiye Complex?
     a: It is usually quietest from 8am to 11am on both weekdays and weekends. Avoid weekend afternoons from 1pm to 6pm, which are typically the busiest.
   - q: What are the opening hours?
-    a: The site opens 8am–6pm every day. Hours at historic sites can change with the season and on holidays, so check the official listing for the current month. The mosque also pauses for prayer times.
+    a: The site opens 8am–6pm every day. Hours at historic sites can change with the season and on holidays, so check the official listing for the current month. The mosque is closed for restoration, and the plan is to reopen it by the start of Ramadan in February 2027.
   - q: How long should I spend there?
-    a: Allow 1–1.5 hours to see the mosque and the main tombs of Murad II, Şehzade Mustafa, Cem Sultan and Şehzade Ahmed. Add another hour if you visit the Ottoman House Museum across the square.
+    a: Allow 1–1.5 hours to see the grounds and whichever tombs are open. The main ones are those of Murad II, Şehzade Mustafa, Cem Sultan and Şehzade Ahmed.
   - q: How do I get to Muradiye from central Bursa?
     a: Walk about 20–25 minutes west from the Tophane area, where the tombs of Osman and Orhan are, or take a short taxi ride. City buses and dolmuş minibuses marked Muradiye also go up the hill.
   - q: Is there a dress code?
     a: Yes. Cover your shoulders and knees, women should cover their hair, and you remove your shoes before entering the mosque or any tomb.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-01'
 galleryAddedOn: '2026-11-08'
 ---
 ## A garden full of princes
@@ -87,21 +87,21 @@ Four tombs reward most of your attention. Each has its own personality.
 
 - **Murad II's tomb.** It is the plainest building here. The sultan asked for a simple grave open to the sky, so an opening in the dome lets rain fall straight onto it.
 - **Şehzade Mustafa's tomb.** This is the son of Süleyman the Magnificent, executed in 1553. His tomb is lined with İznik tiles in blues and turquoise.
-- **Cem Sultan's tomb.** Cem was Mehmed II's son, who spent years in exile in Europe. His walls are covered in painted decoration rather than tile.
+- **Cem Sultan's tomb.** Cem was Mehmed II's son, who spent years in exile in Europe. Turquoise hexagonal tiles line the lower walls, with painted decoration above.
 - **Şehzade Ahmed's tomb.** It is another tile-rich interior, and the contrast with Murad's bare dome is the point.
 
-Some tomb doors are kept shut and opened by a custodian. If one is closed, ask at the nearest open tomb rather than assuming it is off limits.
+Some tombs have been shut for restoration work. Other doors are opened by a custodian, so ask at the nearest open tomb.
 
 ## Shoes off, voice down
 
-These are graves and a working mosque, so treat them as sacred space.
+These are graves and a historic mosque, so treat them as sacred space.
 
 - Take off your shoes at the threshold of the mosque and of every tomb. Plastic shoe covers or racks are usually provided at the door.
 - Women should cover their hair, and everyone should cover shoulders and knees. A light scarf in your bag solves this.
 - Photography is generally fine. Skip the flash and step aside for anyone praying at a grave.
-- Stay out of the mosque during prayer times, especially the Friday midday prayer, when the hall fills.
+- Once the mosque reopens, stay out during prayer times, especially the Friday midday prayer, when the hall fills.
 
-Entry to the mosque is free. If there is a ticket for the tomb area, the price is posted at the gate. A donation box near the tombs is a common sight at Turkish religious sites, and giving is optional.
+Entry to the mosque is free when it is open. If there is a ticket for the tomb area, the price is posted at the gate. A donation box near the tombs is a common sight at Turkish religious sites, and giving is optional.
 
 ## When the courtyard is calm
 
@@ -119,8 +119,8 @@ Taxis from the Ulu Camii area are short and cheap. City buses and dolmuş minibu
 
 The streets directly around Muradiye keep some of Bursa's best-preserved Ottoman timber houses. Pair your visit with one of these:
 
-- **The Ottoman House Museum (Osmanlı Evi Müzesi).** It sits on the square just in front of the complex, in a restored 17th-century house.
-- **Hüsnü Züber House.** This is a nearby wooden mansion known for its carved woodwork collection.
+- **The Ottoman House Museum (Osmanlı Evi Müzesi).** It sits on the square just in front of the complex, in a restored 17th-century house, but the museum is closed.
+- **Hüsnü Züber House.** This restored 19th-century house nearby is now a youth centre rather than a museum.
 - **Tophane and the tombs of Osman and Orhan.** Here you can see where the dynasty's founders lie, and it makes a logical first stop on the way.
 - **Çekirge.** The thermal-spa district lies further west if you want a hamam afterwards.
 

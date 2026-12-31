@@ -46,6 +46,7 @@ faq:
     a: "Several sculptures recovered from the fountain are on display at the Ephesus Museum in central Selçuk. It makes a good follow-up visit after the site, along with the Basilica of St John and İsa Bey Mosque nearby."
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## A fountain built to flatter an emperor
@@ -111,6 +112,6 @@ Selçuk is compact, so you can combine the museum with a few other stops on foot
 
 - **The Basilica of St John** on Ayasuluk Hill, the ruined church over the traditional tomb of the apostle
 - **İsa Bey Mosque**, a 14th-century mosque at the foot of the same hill
-- **The Temple of Artemis site**, once one of the Seven Wonders, now a single re-erected column standing in a marshy field
+- **The Temple of Artemis site**, once one of the Seven Wonders, now a single re-erected column in a marshy field, closed to visitors since 9 December 2026 but visible from the road
 
 A full day lets you do Ephesus in the morning and the town in the afternoon. The fountain itself takes only a quarter of an hour, but it's the stop most people skip, and that is a good reason to give it the time.

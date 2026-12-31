@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ankara-ankara-painting-and-sculpture-museum
-srcHash: '3f2ae8ae465b'
+srcHash: 'd91477a6d575'
 title: 'Museo de Pintura y Escultura de Ankara: Guía de viaje (4,7★)'
 description: 'Escondido en el barrio de Hacettepe, cerca de Ulus, el Museo de Pintura y Escultura de Ankara es la colección estatal de arte moderno más antigua de Turquía y abre todos los días excepto los lunes, de 9:00 a 17:30. 4,7★ (3.896 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Escondido en el barrio de Hacettepe, cerca de Ulus, el Museo de Pintura y Escultura de Ankara es la colección estatal de arte moderno más antigua de Turquía y abre todos los días excepto los lunes, de 9:00 a 17:30. Conviene reservar entre 60 y 90 minutos para recorrer las salas de pintura y escultura del tardío periodo otomano y los primeros años de la República. Los fines de semana, entre las 11:00 y las 17:00, el museo se llena, así que lo mejor es ir un día laborable por la mañana si se quiere disfrutar de las salas en tranquilidad.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
     a: Las mañanas de los días laborables, poco después de la apertura, suelen ser tranquilas. Los fines de semana el museo se llena entre las 11:00 y las 17:00, así que conviene evitar esa franja si se busca menos gente.
   - q: ¿Cómo se llega al museo sin coche?
-    a: Se puede tomar el Ankaray o el metro hasta la estación de Ulus y luego caminar unos 10-15 minutos cuesta arriba hasta el barrio de Hacettepe, o bien tomar un taxi para un trayecto corto.
+    a: Se puede tomar el metro hasta la estación de Ulus (desde la línea Ankaray hay que hacer transbordo en Kızılay) y luego caminar unos 10-15 minutos cuesta arriba hasta el barrio de Hacettepe, o bien tomar un taxi para un trayecto corto.
   - q: ¿Qué hay cerca para completar una media jornada?
     a: La Ciudadela de Ankara, la Columna de Juliano y las calles históricas del casco antiguo de Ulus están todas a poca distancia a pie.
 ---
@@ -22,11 +22,11 @@ faq:
 
 Aquí es donde realmente vive la historia del arte turco, y no se trata de una simple parada en una lista de lugares por marcar. El Museo de Pintura y Escultura de Ankara alberga la colección estatal de arte moderno turco más antigua del país, con obras que recorren desde los pintores y escultores del tardío periodo otomano hasta las primeras décadas de la República.
 
-El propio edificio es parte del atractivo: se trata de una imponente construcción de principios del siglo XX que en su día funcionó como escuela, y sus techos altos y largos pasillos le dan a las salas un aire formal, casi académico.
+El propio edificio es parte del atractivo: se trata de una imponente construcción de finales de la década de 1920, diseñada por Arif Hikmet Koyunoğlu como sede de los Hogares Turcos (Turkish Hearths), y sus techos altos y largos pasillos le dan a las salas un aire formal, casi académico.
 
 ## Cómo llegar
 
-El museo se encuentra en Hacettepe, en la calle Türkocağı Sokak, justo debajo del campus principal de la Universidad de Hacettepe y a poca distancia a pie del barrio de Ulus. Si se viene desde Kızılay o desde las zonas más nuevas de la ciudad, basta con tomar el Ankaray o el Metro de Ankara hasta la estación de Ulus, desde donde el museo queda a 10-15 minutos caminando cuesta arriba.
+El museo se encuentra en Hacettepe, en la calle Türkocağı Sokak, justo debajo del campus principal de la Universidad de Hacettepe y a poca distancia a pie del barrio de Ulus. Si se viene desde Kızılay o desde las zonas más nuevas de la ciudad, basta con tomar el metro hasta la estación de Ulus, desde donde el museo queda a 10-15 minutos caminando cuesta arriba.
 
 Los taxis son baratos y una opción sencilla para quien prefiera evitar la cuesta, ya que las calles de la zona son empinadas y en algunos tramos empedradas. Conviene combinar la visita con otros puntos cercanos de Ulus, como la Columna de Juliano o la Ciudadela de Ankara, ambos a poca distancia a pie.
 

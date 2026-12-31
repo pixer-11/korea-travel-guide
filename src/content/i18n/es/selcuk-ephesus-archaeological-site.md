@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: selcuk-ephesus-archaeological-site
-srcHash: 'd0b185a175d0'
+srcHash: '1738f4f086ac'
 title: 'Sitio Arqueológico de Éfeso: Guía de viaje de Selçuk (4,8★)'
 description: 'Éfeso es una de las ciudades antiguas mejor conservadas del Mediterráneo, y con 4,8 estrellas de casi 15.000 reseñas, no es ningún secreto: ve justo a las 8 de la mañana, a la apertura, o, en verano, después de las 16h para evitar la avalancha de autobuses turísticos.'
 quickAnswer: 'Éfeso es una de las ciudades antiguas mejor conservadas del Mediterráneo, y con 4,8 estrellas de casi 15.000 reseñas, no es ningún secreto: ve justo a las 8 de la mañana, a la apertura, o, en verano, después de las 16h para evitar la avalancha de autobuses turísticos. Calcula al menos dos o tres horas, entra por la puerta superior (Magnesia) y camina cuesta abajo hasta la Biblioteca de Celso y el Gran Teatro. Usa calzado adecuado; las calles de mármol son resbaladizas y casi no hay sombra.'
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuándo hay menos gente en Éfeso?
     a: Justo a las 8:00 AM, en la apertura, o, en verano, después de las 4:00 PM, antes y después de la principal oleada de grupos de cruceros y autobuses turísticos procedentes de Kuşadası.
   - q: ¿Vale la pena visitar también el Templo de Artemisa?
-    a: Es una parada rápida —solo queda una columna reconstruida en un campo cerca de la ciudad— pero muchos visitantes la combinan con el Museo Arqueológico de Éfeso en Selçuk, que conserva objetos del templo original.
+    a: El yacimiento del templo está cerrado a los visitantes desde el 9 de diciembre de 2026. Solo queda una columna reconstruida, que se puede ver desde la carretera. El Museo Arqueológico de Éfeso, en Selçuk, conserva objetos del templo original.
 ---
 
 ## Por qué Éfeso sigue dejando a la gente sin palabras
@@ -50,7 +50,7 @@ Lleva agua: hay poca sombra una vez pasada la puerta de entrada, y el mármol ba
 
 Éfeso no es un campo de ruinas aislado. La Casa de la Virgen María y la Basílica de San Juan están a poca distancia en coche, y el Museo Arqueológico de Éfeso, en el centro de Selçuk, conserva objetos extraídos directamente del sitio, incluidas piezas del Templo de Artemisa.
 
-El templo en sí, una de las Siete Maravillas del Mundo Antiguo, sobrevive hoy como una sola columna reconstruida en un campo a las afueras del pueblo. Vale la pena una parada rápida, no un viaje especial.
+El templo en sí, una de las Siete Maravillas del Mundo Antiguo, sobrevive hoy como una sola columna reconstruida en un campo a las afueras del pueblo. Ese yacimiento está cerrado a los visitantes desde el 9 de diciembre de 2026, pero la columna se puede ver desde la carretera.
 
 Resérvate un día completo en Selçuk si quieres ver las ruinas más estos lugares complementarios sin prisas.
 

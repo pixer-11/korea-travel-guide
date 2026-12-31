@@ -60,7 +60,7 @@ faq:
     a: Bodrum Castle (Castle of St. Peter), the ancient theatre of Halicarnassus, and the old town bazaar and harbor are all within a short walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -71,7 +71,7 @@ What you find today is a low, stone-walled pit sunk below street level, ringed b
 
 ## What actually survives
 
-Don't expect marble lions or a stepped pyramid roof. Those pieces and the famous frieze fragments were hauled off centuries ago by the Knights Hospitaller and built straight into the walls of Bodrum Castle (Castle of St. Peter), a fifteen-minute walk toward the harbor. What you can still study on-site is the massive rectangular foundation platform, some vaulted underground chambers believed to be the actual burial vault, a few re-erected column sections, and interpretive panels that reconstruct, in drawings, what the 45-metre stepped tomb with its four-horse marble chariot on top would have looked like.
+Don't expect marble lions or a stepped pyramid roof. Much of the stone, along with carved reliefs, was hauled off centuries ago by the Knights Hospitaller and built into Bodrum Castle (Castle of St. Peter), a fifteen-minute walk toward the harbor; the reliefs were taken out again from 1846 and are in the British Museum. What you can still study on-site is the massive rectangular foundation platform, some vaulted underground chambers believed to be the actual burial vault, a few re-erected column sections, and interpretive panels that reconstruct, in drawings, what the 45-metre stepped tomb with its four-horse marble chariot on top would have looked like.
 
 A handful of the surviving sculptural fragments, including a colossal statue thought to be Mausolus himself, are in the British Museum, so if you've seen those before coming here, the ruin clicks into place much faster.
 
@@ -87,7 +87,7 @@ Bodrum's coastal sun is unforgiving, and this site is essentially an open pit wi
 
 Treat this as a quick, focused stop rather than a half-day excursion. Thirty to forty-five minutes is enough to read the panels, walk the perimeter, and look down into the vaulted chamber. Buy or check tickets at the entrance rather than through a tour desk; it's a straightforward walk-up site with no need to pre-book. Wear a hat and bring water. There's minimal shelter and few facilities right at the ruin itself.
 
-Pair the visit with Bodrum Castle first, since seeing the recycled Mausoleum blocks and sculptural fragments built into the castle's walls will make far more sense of what you're looking at once you get to the excavation site itself. The single biggest mistake visitors make is arriving expecting a reconstructed monument on the scale of the Parthenon. Come instead with the British Museum fragments or a reconstruction drawing in mind, and the empty foundation stones start to feel less like a letdown and more like a genuine archaeological puzzle.
+Pair the visit with Bodrum Castle first, since seeing the recycled Mausoleum blocks built into the castle's walls will make far more sense of what you're looking at once you get to the excavation site itself. The single biggest mistake visitors make is arriving expecting a reconstructed monument on the scale of the Parthenon. Come instead with the British Museum fragments or a reconstruction drawing in mind, and the empty foundation stones start to feel less like a letdown and more like a genuine archaeological puzzle.
 
 Dress is casual, cash and card are both generally accepted for tickets, and there's no particular etiquette beyond staying on the marked paths around the excavated pits.
 

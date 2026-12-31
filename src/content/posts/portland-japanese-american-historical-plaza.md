@@ -68,26 +68,18 @@ tags:
 quickAnswer: "The Japanese American Historical Plaza in Portland sits at the north end of Tom McCall Waterfront Park, beside the Willamette River near the Steel Bridge. It is an open public space from 5am to midnight daily. It's quietest from 7am to 11am on weekdays and 7am to 9am on weekends, and again from 10pm to 11pm, but try to avoid weekends from 11am to 8pm; go in late March or early April if you want the cherry trees in bloom."
 faq:
   - q: Where exactly is the Japanese American Historical Plaza?
-    a: >-
-      It's at the north end of Tom McCall Waterfront Park on the Willamette
-      River, between the Burnside and Steel bridges along Naito Parkway. The
-      nearest MAX stop is Skidmore Fountain on the Blue and Red lines.
+    a: It's at the north end of Tom McCall Waterfront Park on the Willamette River, between the Burnside and Steel bridges along Naito Parkway. The nearest MAX stop is Old Town/Chinatown on the Blue and Red lines.
   - q: When is the quietest time to visit?
-    a: "The quietest windows are 7am to 11am and 10pm to 11pm on weekdays, and 7am to 9am and 9pm to 11pm on weekends. Avoid weekends from 11am to 8pm, which is the busiest period."
+    a: The quietest windows are 7am to 11am and 10pm to 11pm on weekdays, and 7am to 9am and 9pm to 11pm on weekends. Avoid weekends from 11am to 8pm, which is the busiest period.
   - q: When do the cherry trees bloom?
-    a: >-
-      Usually in late March or early April. The exact timing shifts with the
-      weather each year, and the plaza gets busier during peak bloom.
+    a: Usually in late March or early April. The exact timing shifts with the weather each year, and the plaza gets busier during peak bloom.
   - q: How long should I spend there?
-    a: >-
-      Give it 20 to 30 minutes to read every poem stone. Add an hour or more if
-      you continue to Old Town Chinatown and the Japanese American Museum of
-      Oregon.
+    a: Give it 20 to 30 minutes to read every poem stone. Add an hour or more if you continue to Old Town Chinatown and the Japanese American Museum of Oregon.
   - q: What are the plaza's hours?
     a: The plaza is open from 5am to midnight every day.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-04'
+updatedDate: '2027-01-01'
 ---
 
 ## Stones along the Willamette
@@ -100,7 +92,7 @@ Landscape architect Robert Murase designed the plaza, and it was dedicated in 19
 
 It sits in Tom McCall Waterfront Park, on the stretch between the Burnside and Steel bridges along Naito Parkway.
 
-- **MAX light rail:** The Blue and Red lines stop at Skidmore Fountain, a short walk south.
+- **MAX light rail:** The Blue and Red lines stop at Old Town/Chinatown, a short walk west. The Skidmore Fountain stop closed for good in August 2025.
 - **On foot:** Old Town Chinatown, where Nihonmachi (Japantown) stood before the war, is just a few blocks west.
 - **By bike:** The riverside path through the park runs right past the stones.
 - **Hours:** The plaza is open 5am to midnight every day of the week.

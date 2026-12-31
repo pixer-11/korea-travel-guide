@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: austin-texas-capitol
-srcHash: '884b14553bc9'
+srcHash: '92c967f51244'
 title: 'Capitolio de Texas: guía de viaje de Austin (4.8★)'
-description: El Capitolio de Texas, situado en 1100 Congress Ave., abre todos los días (7am–8pm entre semana y 9am–8pm los fines de semana) y la entrada es gratuita. Con una valoración de 4.8★ (5,299 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
-quickAnswer: En 1100 Congress Ave. se encuentra el Capitolio de Texas, que abre todos los días (7am–8pm entre semana y 9am–8pm los fines de semana) y no cobra entrada. Puede pasear por los jardines, contemplar la cúpula desde el centro de la rotonda y recorrer las cámaras de Representantes y del Senado, ya sea por su cuenta o con una visita guiada gratuita. Le conviene llegar justo a la hora de apertura de un día laborable, antes de que aparezcan los grupos organizados y los autobuses escolares.
+description: El Capitolio de Texas, situado en 1100 Congress Ave., abre de 7am a 8pm entre semana y de 9am a 8pm los fines de semana, y la entrada es gratuita. Con una valoración de 4.8★ (5,299 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
+quickAnswer: En 1100 Congress Ave. se encuentra el Capitolio de Texas, que abre de 7am a 8pm entre semana y de 9am a 8pm los fines de semana, y no cobra entrada. Puede pasear por los jardines, contemplar la cúpula desde el centro de la rotonda y recorrer las cámaras de Representantes y del Senado, ya sea por su cuenta o con una visita guiada gratuita. Le conviene llegar justo a la hora de apertura de un día laborable, antes de que aparezcan los grupos organizados y los autobuses escolares.
 faq:
   - q: ¿Hace falta entrada para visitar el Capitolio de Texas?
     a: No. Tanto el acceso como el recorrido por libre y las visitas guiadas son gratuitos. Lo único que debe hacer es pasar el control de seguridad de la entrada.
   - q: ¿Cuál es el horario de apertura?
-    a: De lunes a viernes abre de 7am a 8pm, y los sábados y domingos, de 9am a 8pm. Como los horarios de los edificios gubernamentales pueden variar en días festivos o durante las sesiones legislativas, conviene confirmarlos antes de ir.
+    a: De lunes a viernes abre de 7am a 8pm, y los sábados y domingos, de 9am a 8pm. Cierra el domingo de Pascua, el Día de Acción de Gracias, Nochebuena, Navidad y Año Nuevo. Como los horarios de los edificios gubernamentales pueden variar en días festivos o durante las sesiones legislativas, conviene confirmarlos antes de ir.
   - q: ¿Cuándo hay menos gente?
     a: Lo más tranquilo suelen ser las mañanas de los días laborables, justo a la hora de apertura, antes de que lleguen los grupos escolares y los visitantes del mediodía. Las tardes de fin de semana son el momento de mayor afluencia.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -22,7 +22,7 @@ faq:
 
 El propio edificio ya justifica la visita. Se terminó en 1888 con granito rosa de Texas y supera en altura al Capitolio de Washington, un dato que cualquier texano le recordará antes de que usted tenga ocasión de mencionarlo.
 
-Si sube por Congress Avenue, lo primero que verá brillar al sol es la cúpula: un remate de color verde cobre sobre la piedra de un rosa pálido. Dentro, la rotonda se eleva en vertical a través de todas las plantas, rodeada de retratos de los gobernadores de Texas, mientras los pasos resuenan sobre el mármol.
+Si sube por Congress Avenue, lo primero que verá brillar al sol es la cúpula: metal pintado para igualar el granito rosa de debajo. Dentro, la rotonda se eleva en vertical a través de todas las plantas, rodeada de retratos de los gobernadores de Texas, mientras los pasos resuenan sobre el mármol.
 
 ## Cómo llegar
 
@@ -46,13 +46,13 @@ No se pierda la ampliación del sótano. Se añadió en la década de 1990 y se 
 
 Las 9 hectáreas de jardines merecen tanto la pena como el interior.
 
-Bajo la sombra de las encinas de Virginia se extiende una red de senderos salpicada de monumentos dedicados, entre otros, a los Rangers de Texas, a los soldados confederados, a los bomberos y al acorazado USS Texas. En las tardes templadas, la gente de la ciudad atraviesa el recinto durante la pausa del almuerzo, y el césped de la fachada principal es un lugar muy socorrido para hacerse fotos con la cúpula de fondo.
+Bajo la sombra de las encinas de Virginia se extiende una red de senderos salpicada de monumentos dedicados, entre otros, a los Terry's Texas Rangers, a los soldados confederados, a los bomberos voluntarios y a los héroes de El Álamo. En las tardes templadas, la gente de la ciudad atraviesa el recinto durante la pausa del almuerzo, y el césped de la fachada principal es un lugar muy socorrido para hacerse fotos con la cúpula de fondo.
 
-Como el Capitolio marca además el límite sur del campus de la Universidad de Texas, resulta sencillo combinar la visita con un paseo por Congress o una escapada hasta la torre UT (UT Tower), 1,6 km al norte.
+El campus de la Universidad de Texas queda justo al norte, así que resulta sencillo combinar la visita con un paseo por Congress o una escapada hasta la torre UT (UT Tower), a unos 1,6 km.
 
 ## Cuándo ir
 
-El edificio abre a diario: de lunes a viernes, de 7am a 8pm, y los fines de semana, de 9am a 8pm. Las visitas guiadas gratuitas suelen salir cada media hora durante el día; al llegar, consulte el horario vigente en el mostrador de información.
+El edificio abre de lunes a viernes, de 7am a 8pm, y los fines de semana, de 9am a 8pm, excepto el domingo de Pascua, el Día de Acción de Gracias, Nochebuena, Navidad y Año Nuevo. Las visitas guiadas gratuitas suelen salir cada 15 a 30 minutos, la última a las 4:15pm, y los domingos empiezan a mediodía; al llegar, consulte el horario vigente en el mostrador de información.
 
 Al tratarse de uno de los lugares más visitados de Austin, las mayores aglomeraciones se concentran a mediodía y en las tardes de fin de semana, sobre todo cuando hay grupos escolares. A primera hora, recién abierto y especialmente entre semana, el ambiente es mucho más tranquilo.
 

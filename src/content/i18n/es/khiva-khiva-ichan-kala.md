@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: khiva-khiva-ichan-kala
-srcHash: '5761b65508cd'
+srcHash: '7a6b4d9832ed'
 title: 'Ichan Kala de Jiva: Guía de viaje'
 description: Ichan Kala es la ciudad amurallada del casco antiguo de Jiva, un compacto museo al aire libre de madrasas de adobe, minaretes y palacios de kanes que se puede recorrer de punta a punta en menos de 20 minutos.
 quickAnswer: Ichan Kala es la ciudad amurallada del casco antiguo de Jiva, un compacto museo al aire libre de madrasas de adobe, minaretes y palacios de kanes que se puede recorrer de punta a punta en menos de 20 minutos. Conviene reservarle un día entero (o dos) para ver de verdad todo lo que hay dentro de las murallas, y lo mejor es ir al amanecer o a última hora de la tarde, cuando la luz tiñe de dorado los muros de arcilla y aún no han llegado los autobuses turísticos. Sigue siendo un destino relativamente poco frecuentado si se compara con Samarcanda o Bujará, así que a menudo se pueden tener patios enteros para uno solo.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuánto tiempo necesito para ver Ichan Kala?
     a: Recorrer toda la ciudad amurallada a pie lleva menos de 20 minutos, pero conviene planear un día entero para entrar realmente en los palacios, minaretes y museos. Muchos visitantes pasan la noche allí para verla tanto al atardecer como al amanecer.
   - q: ¿Cómo se llega a Jiva?
-    a: Se puede volar hasta el aeropuerto de Urgench, a unos 35 km de distancia, o tomar un tren nocturno o un taxi compartido desde Bujará. Desde Urgench, hay taxis y traslados regulares hasta Jiva.
+    a: Los trenes desde Taskent, Samarcanda y Bujará llegan directamente a Jiva, donde la estación está a poco más de un kilómetro al este de Ichan Kala. También se puede volar hasta el aeropuerto de Urgench, a unos 35 km, y tomar un taxi desde allí.
   - q: ¿Se paga entrada para visitar Ichan Kala?
     a: Sí, en las puertas principales se vende un billete combinado que cubre el acceso a la ciudad amurallada y a la mayoría de los museos del interior. Los precios y los periodos de validez cambian, así que conviene confirmar las tarifas vigentes antes de comprarlo.
   - q: ¿Cuál es la mejor época para visitarla?
@@ -26,7 +26,7 @@ Toda la ciudad interior está rodeada por 2,2 km de murallas almenadas de arcill
 
 ## Cómo llegar y cómo entrar
 
-Se puede llegar a Jiva en tren nocturno o en un largo trayecto en taxi compartido desde Bujará o desde Urgench, cuyo pequeño aeropuerto se encuentra a unos 35 km y suele ser la puerta de entrada para quienes llegan en avión.
+Jiva tiene su propia estación de tren, con trenes desde Taskent, Samarcanda y Bujará, y desde Bujará también se puede hacer el largo trayecto en taxi compartido. Urgench, a unos 35 km, tiene un pequeño aeropuerto, que suele ser la puerta de entrada para quienes llegan en avión.
 
 Ichan Kala tiene cuatro puertas —Ota Darvoza (oeste), Bog'cha Darvoza (norte), Polvon Darvoza (este) y Tosh Darvoza (sur)—, y la mayoría de los viajeros entra por Ota Darvoza, la Puerta Oeste, la más cercana a la parte nueva de la ciudad, Dichan Kala, situada fuera de las murallas.
 

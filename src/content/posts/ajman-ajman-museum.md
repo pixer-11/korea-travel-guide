@@ -27,8 +27,7 @@ place:
   address: CC7W+96Q - Al Bustan - ليوارة 1 - Ajman - United Arab Emirates
   rating: 4.5
   userRatingsTotal: 4179
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=6208799921047657843&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=6208799921047657843&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 25.413457299999997
   lng: 55.4456037
@@ -57,23 +56,18 @@ place:
     venueId: ven_596c4b574536374532396352347a5858685879685354504a496843
   phone: +971 6 711 6688
   openingHours:
-    - 'Monday: 8:00 AM – 8:00 PM'
-    - 'Tuesday: 8:00 AM – 8:00 PM'
-    - 'Wednesday: 8:00 AM – 8:00 PM'
-    - 'Thursday: 8:00 AM – 8:00 PM'
-    - 'Friday: 8:00 AM – 8:00 PM'
-    - 'Saturday: 8:00 AM – 8:00 PM'
-    - 'Sunday: 8:00 AM – 8:00 PM'
+    - 'Monday: 8:00 AM – 8:00 PM'
+    - 'Tuesday: 8:00 AM – 8:00 PM'
+    - 'Wednesday: 8:00 AM – 8:00 PM'
+    - 'Thursday: 8:00 AM – 8:00 PM'
+    - 'Friday: 2:30 PM – 8:00 PM'
+    - 'Saturday: 8:00 AM – 8:00 PM'
+    - 'Sunday: 8:00 AM – 8:00 PM'
+  hoursSource: https://visit-ajman.ae/en/destinations/ajman-city/ajman-museum
 tags:
   - ajman
   - top attraction
-quickAnswer: >-
-  Ajman Museum occupies the restored 18th-century Ajman Fort in the Al Bustan
-  area near the Corniche, and is well worth 45–60 minutes to see its pearl-trade
-  artifacts, traditional weaponry, and reconstructed souq and majlis rooms. Go
-  on a weekday morning to avoid tour groups and school trips, and pair it with a
-  walk along Ajman's waterfront afterward. It's a well-known, easy add-on if
-  you're visiting Dubai or Sharjah, roughly 20–30 minutes' drive from either.
+quickAnswer: Ajman Museum occupies the restored 18th-century Ajman Fort in the Al Bustan area near the Corniche, and is well worth 45–60 minutes to see its pearl-trade artifacts, traditional weaponry, and reconstructed souq and majlis rooms. Go on a Monday to Thursday morning to avoid tour groups and school trips, and pair it with a walk along Ajman's waterfront afterward. It's a well-known, easy add-on if you're visiting Dubai or Sharjah, roughly 20–30 minutes' drive from either.
 faq:
   - q: How long should I plan to spend at Ajman Museum?
     a: 45 minutes to an hour is enough for most visitors; add extra time if you read the English signage in full or linger in the pearl-trade and armory rooms.
@@ -87,7 +81,7 @@ faq:
     a: The restored 18th-century fort building itself, plus exhibits on pearl-diving history, archaeological finds, and traditional Emirati weaponry and household life.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-21'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
@@ -109,7 +103,7 @@ Don't rush past the reconstructed traditional rooms, the majlis and kitchen setu
 
 ## When to go
 
-Late morning on a weekday is the quietest window, since tour buses and school groups tend to cluster around midday and weekends (Ajman's weekend is Saturday–Sunday, so Friday can also be busy with families). Like most of the UAE, outdoor courtyard areas are more comfortable from November through March; in peak summer (June–August) the heat makes the shaded indoor galleries the more pleasant part of the visit anyway. The museum is indoors-heavy enough that it works as a good midday break from the sun regardless of season.
+Late morning on a weekday is the quietest window, since tour buses and school groups tend to cluster around midday and weekends (Ajman's weekend is Saturday–Sunday, so Friday can also be busy with families). On Fridays the museum opens only from 2.30pm. Like most of the UAE, outdoor courtyard areas are more comfortable from November through March; in peak summer (June–August) the heat makes the shaded indoor galleries the more pleasant part of the visit anyway. The museum is indoors-heavy enough that it works as a good midday break from the sun regardless of season.
 
 ## How to visit like a local
 

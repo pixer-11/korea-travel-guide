@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: portland-japanese-american-historical-plaza
-srcHash: '42a85a4107be'
+srcHash: '373e584d415e'
 title: 'Plaza Histórica Japonesa Estadounidense: guía de viaje de Portland'
 description: 'En el extremo norte del Tom McCall Waterfront Park, a orillas del río Willamette y junto al puente Steel, se encuentra la Plaza Histórica Japonesa Estadounidense de Portland. 4.6★ (258 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La Plaza Histórica Japonesa Estadounidense (Japanese American Historical Plaza) de Portland se encuentra en el extremo norte del Tom McCall Waterfront Park, a orillas del río Willamette y cerca del puente Steel (Steel Bridge). Este espacio público al aire libre abre todos los días de 5am a medianoche. Suele haber más tranquilidad de 7am a 11am entre semana, de 7am a 9am los fines de semana y de nuevo de 10pm a 11pm, aunque conviene evitar los fines de semana de 11am a 8pm. Si quiere ver los cerezos en flor, vaya a finales de marzo o principios de abril.
 faq:
   - q: ¿Dónde se encuentra exactamente la Plaza Histórica Japonesa Estadounidense?
-    a: Se halla en el extremo norte del Tom McCall Waterfront Park, a orillas del río Willamette, en el tramo de Naito Parkway comprendido entre los puentes Burnside y Steel. La parada del MAX más cercana es Skidmore Fountain, en las líneas Azul y Roja (Blue y Red).
+    a: Se halla en el extremo norte del Tom McCall Waterfront Park, a orillas del río Willamette, en el tramo de Naito Parkway comprendido entre los puentes Burnside y Steel. La parada del MAX más cercana es Old Town/Chinatown, en las líneas Azul y Roja (Blue y Red).
   - q: ¿Cuál es el momento más tranquilo para visitarla?
     a: Las franjas más tranquilas son de 7am a 11am y de 10pm a 11pm entre semana, y de 7am a 9am y de 9pm a 11pm los fines de semana. Los fines de semana de 11am a 8pm es cuando más gente hay, así que conviene evitarlos.
   - q: ¿Cuándo florecen los cerezos?
@@ -28,7 +28,7 @@ La plaza, obra del arquitecto paisajista Robert Murase, se inauguró en 1990. Al
 
 Se encuentra dentro del Tom McCall Waterfront Park, en el tramo de Naito Parkway que queda entre los puentes Burnside y Steel.
 
-- **Tren ligero MAX:** las líneas Azul y Roja (Blue y Red) paran en Skidmore Fountain, a pocos minutos a pie hacia el sur.
+- **Tren ligero MAX:** las líneas Azul y Roja (Blue y Red) paran en Old Town/Chinatown, a pocos minutos a pie hacia el oeste. La parada Skidmore Fountain cerró definitivamente en agosto de 2025.
 - **A pie:** a unas pocas manzanas al oeste está Old Town Chinatown, donde se alzaba Nihonmachi (el barrio japonés) antes de la guerra.
 - **En bicicleta:** el carril que atraviesa el parque junto al río pasa justo al lado de las piedras.
 - **Horario:** la plaza abre de 5am a medianoche todos los días de la semana.

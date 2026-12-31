@@ -72,32 +72,18 @@ quickAnswer: >-
   stay busy straight through closing.
 faq:
   - q: What is Baked & Wired known for?
-    a: >-
-      It's a Georgetown bakery and coffeehouse known for oversized cupcakes in
-      rotating flavors and its signature granola, sold both by the bag and in
-      bowls, alongside standard espresso drinks.
+    a: It's a Georgetown bakery and coffeehouse known for oversized cupcakes in rotating flavors and its signature granola, sold both by the bag and in bowls, alongside standard espresso drinks.
   - q: What are the quietest times to visit Baked & Wired?
-    a: >-
-      Weekdays, it's calmest between 8am and 10am right after opening. On
-      weekends the quiet window is shorter, only 8am to 9am, before it gets busy
-      for the rest of the day.
+    a: Weekdays, it's calmest between 8am and 10am right after opening. On weekends the quiet window is shorter, only 8am to 9am, before it gets busy for the rest of the day.
   - q: How do I get to Baked & Wired without a car?
-    a: >-
-      Georgetown has no Metro station of its own. The closest stops are Foggy
-      Bottom-GWU or Rosslyn, both about a 20-minute walk, or you can take the DC
-      Circulator bus along M Street.
+    a: Georgetown has no Metro station of its own. The closest stops are Foggy Bottom-GWU or Rosslyn, both about a 20-minute walk.
   - q: What are the opening hours?
-    a: >-
-      Baked & Wired is open daily from 8am to 4pm, seven days a week, with no
-      late-afternoon or evening hours, so it works best as a morning stop.
+    a: Baked & Wired is open daily from 8am to 4pm, seven days a week, with no late-afternoon or evening hours, so it works best as a morning stop.
   - q: What's nearby if I want to make a morning of it?
-    a: >-
-      The C&O Canal towpath and Georgetown Waterfront Park are both a short walk
-      downhill, and the M Street and Wisconsin Avenue shopping strip is close by
-      if you want to browse afterward.
+    a: The C&O Canal towpath and Georgetown Waterfront Park are both a short walk downhill, and the M Street and Wisconsin Avenue shopping strip is close by if you want to browse afterward.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2027-01-01'
 ---
 Georgetown's main drag is all cobblestone and rowhouses, and Thomas Jefferson Street NW is one of the narrow side streets that drops down toward the Potomac and the C&O Canal. Baked & Wired sits on this quieter stretch, a short walk from the canal towpath and from Georgetown's cluster of boutiques on M Street and Wisconsin Avenue.
 
@@ -113,7 +99,7 @@ Pair it with a drip coffee or a latte and you've got the classic order. The sign
 
 ## Getting there
 
-Georgetown has no Metro station of its own, which trips up a lot of first-time visitors. The nearest stations are Foggy Bottom-GWU (Blue, Orange, Silver lines) or Rosslyn on the Virginia side (Blue, Orange, Silver), both roughly a 20-minute walk, or you can catch the DC Circulator bus that runs along M Street.
+Georgetown has no Metro station of its own, which trips up a lot of first-time visitors. The nearest stations are Foggy Bottom-GWU (Blue, Orange, Silver lines) or Rosslyn on the Virginia side (Blue, Orange, Silver), both roughly a 20-minute walk.
 
 Driving in means hunting for street parking or a garage, since Georgetown's residential streets are metered and tight. If you're already exploring the C&O Canal towpath or the waterfront, Baked & Wired is an easy detour uphill from the water.
 
@@ -139,7 +125,7 @@ If you're set on a specific cupcake flavor, going earlier helps for a second rea
 
 ## What else is nearby
 
-Baked & Wired's location makes it a natural add-on rather than a destination you build a whole day around. The C&O Canal towpath is close enough for a pre- or post-coffee stroll, flat and shaded, running along the water.
+Baked & Wired's location makes it a natural add-on rather than a destination you build a whole day around. The C&O Canal towpath is close enough for a pre- or post-coffee stroll, flat and shaded along the canal, though repair works close parts of it in Georgetown, with detours, expected until spring 2027.
 
 Georgetown University's campus is a short walk uphill, and the shopping strip along M Street and Wisconsin Avenue covers everything from big-name retailers to smaller boutiques. Georgetown Waterfront Park, right on the Potomac, is another easy stop if you want a view of the river and the Kennedy Center across the water in Foggy Bottom.
 

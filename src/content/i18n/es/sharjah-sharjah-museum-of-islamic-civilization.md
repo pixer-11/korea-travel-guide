@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: sharjah-sharjah-museum-of-islamic-civilization
-srcHash: '9199e913253c'
+srcHash: 'a8b1b62e7e6d'
 title: 'Museo de la Civilización Islámica de Sharjah: guía de viaje (4,6★)'
 description: 'El Museo de la Civilización Islámica de Sharjah se encuentra en la Corniche de Al Mujarrah, cerca del Zoco Azul, y abre todos los días de 8:00 a 20:00 (los viernes solo de 16:00 a 20:00). 4,6★ (6.575 reseñas): esto es lo que dicen los visitantes, los horarios y algunos consejos.'
 quickAnswer: El Museo de la Civilización Islámica de Sharjah se encuentra en la Corniche de Al Mujarrah, cerca del Zoco Azul, y abre todos los días de 8:00 a 20:00 (los viernes solo de 16:00 a 20:00). Conviene reservar entre 1,5 y 2 horas para recorrer sus dos plantas de manuscritos, astrolabios y cerámicas bajo la cúpula dorada. Es un museo realmente popular, así que lo ideal es ir un día entre semana justo a la apertura, para adelantarse a los grupos de autobuses turísticos.
 faq:
   - q: ¿Cuánto tiempo hay que dedicar al Museo de la Civilización Islámica de Sharjah?
-    a: Conviene calcular entre 1,5 y 2 horas para ver con calma ambas galerías y la sala central de la cúpula, sin prisas.
+    a: Conviene calcular entre 1,5 y 2 horas para ver con calma las galerías de ambas plantas y la cúpula central, sin prisas.
   - q: ¿Cuál es el horario de apertura?
     a: El museo abre de 8:00 a 20:00 de lunes a jueves, y también sábados y domingos. Los viernes abre más tarde, únicamente de 16:00 a 20:00.
   - q: ¿Cuál es el momento con menos gente para visitarlo?
-    a: Las mañanas entre semana, poco después de la apertura a las 8:00 (de domingo a jueves), suelen ser las más tranquilas, antes de que lleguen los grupos turísticos desde Dubái.
+    a: Las mañanas entre semana, poco después de la apertura a las 8:00 (de lunes a jueves), suelen ser las más tranquilas, antes de que lleguen los grupos turísticos desde Dubái.
   - q: ¿Cómo se llega desde Dubái?
     a: En taxi o servicio de transporte privado el trayecto dura entre 30 y 45 minutos, según el tráfico. También se puede tomar un autobús hasta la estación de Al Jubail, en Sharjah, y continuar el resto del camino en taxi.
   - q: ¿Hay algo cerca que merezca la pena combinar con la visita?
@@ -32,13 +32,13 @@ Quienes se alojen en los distritos de Deira o Bur Dubái, en Dubái, pueden toma
 
 ## Qué ver dentro
 
-El recorrido se distribuye en dos plantas, organizadas por temática y no por orden cronológico, lo que hace que pasear por el museo resulte natural y no forzado.
+El recorrido se distribuye en dos plantas, con la fe y la ciencia en la planta baja y, arriba, cuatro galerías de arte islámico dispuestas por orden cronológico.
 
 - **Planta baja (Galería Abu Bakr):** dedicada a la fe y la cultura islámicas, con manuscritos coránicos, caligrafía y una llamativa maqueta a escala de la Kaaba.
-- **Planta superior (Galería Ibn Al Haytham):** centrada en la ciencia y la innovación, con astrolabios, globos celestes, antiguos instrumentos quirúrgicos y equipos de navegación que dieron forma a las rutas comerciales.
-- **Sala central de la cúpula:** el punto culminante visual del museo, decorada con motivos zodiacales dorados justo debajo de la cúpula exterior.
+- **Planta baja (Galería Ibn Al Haytham):** centrada en la ciencia y la innovación, con reconstrucciones de astrolabios e instrumentos quirúrgicos, globos celestes y equipos de navegación que dieron forma a las rutas comerciales.
+- **Sala central de la cúpula:** el punto culminante visual del museo, con un mosaico de las constelaciones del zodiaco en el interior de la cúpula.
 
-Vale la pena prestar especial atención a la colección de astrolabios antiguos: es una de las agrupaciones más completas que se exhiben al público en el Golfo, y los paneles explicativos detallan cómo estos instrumentos servían tanto para determinar las horas de oración como para la navegación marítima.
+Vale la pena prestar especial atención a las vitrinas de astrolabios: los de la galería de ciencia son reconstrucciones fieles de originales históricos, y los paneles explicativos detallan cómo estos instrumentos servían tanto para determinar las horas de oración como para la navegación marítima.
 
 ## Cuándo ir
 
@@ -54,9 +54,9 @@ Las entradas se compran en taquilla al llegar; no es un lugar que requiera reser
 
 Como en cualquier lugar religioso o cultural de los Emiratos Árabes Unidos, es recomendable vestir de forma modesta: cubrir hombros y rodillas es la opción más segura, y además resulta respetuoso dado el carácter del museo.
 
-Al tratarse de una institución muy visitada y bien valorada, y no de un lugar poco conocido, la mejor estrategia para disfrutarlo con tranquilidad no es buscar secretos, sino elegir bien el momento. Conviene llegar cerca de la apertura de las 8:00, de domingo a jueves, antes de que empiecen a llegar los autobuses turísticos procedentes de los hoteles de Dubái.
+Al tratarse de una institución muy visitada y bien valorada, y no de un lugar poco conocido, la mejor estrategia para disfrutarlo con tranquilidad no es buscar secretos, sino elegir bien el momento. Conviene llegar cerca de la apertura de las 8:00, de lunes a jueves, antes de que empiecen a llegar los autobuses turísticos procedentes de los hoteles de Dubái.
 
-Un error frecuente entre los visitantes es ir directo a la planta baja y saltarse la galería científica de arriba, asumiendo que es secundaria. No lo es: la colección de astrolabios y globos del piso superior es posiblemente la sección más destacada del museo, y muchos visitantes lamentan haberle dedicado solo unos minutos.
+Un error frecuente entre los visitantes es pasar todo el tiempo en la planta baja y saltarse las galerías de arte de arriba, asumiendo que son secundarias. No lo son: cuatro galerías recorren el arte islámico a lo largo de los siglos, así que conviene dedicarles más que unos pocos minutos.
 
 En ocasiones se ofrecen audioguías gratuitas o explicaciones incluidas a cargo de guías del museo; conviene preguntar en el mostrador de entrada al llegar, ya que la disponibilidad puede variar según la temporada. Por lo general, está permitido fotografiar sin flash, así que conviene llevar el teléfono cargado para la foto del techo de la cúpula: es la imagen con la que todo el mundo se va del museo.
 

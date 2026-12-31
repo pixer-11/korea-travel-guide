@@ -76,28 +76,18 @@ quickAnswer: >-
   4pm to 11pm on weekends, when it's at its busiest.
 faq:
   - q: Where exactly is The Piper's Rest?
-    a: >-
-      It's at 3 Hunter Square, Edinburgh EH1 1QW. That's the small square behind
-      the Tron Kirk, where the Royal Mile (High Street) meets North Bridge and
-      South Bridge in the Old Town.
+    a: It's at 3 Hunter Square, Edinburgh EH1 1QW. That's the small square behind the Tron Kirk, where the Royal Mile (High Street) meets North Bridge and South Bridge in the Old Town.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays are calmest from 10am to 1pm, and weekends from 10am to 12pm. Try
-      to avoid weekends between 4pm and 11pm, which is the busiest stretch.
+    a: Weekdays are calmest from 10am to 1pm, and weekends from 10am to 12pm. Try to avoid weekends between 4pm and 11pm, which is the busiest stretch.
   - q: What are the opening hours?
-    a: 'It''s open from 10am to 1am every day, Monday to Sunday.'
+    a: It's open from 10am to 1am every day, Monday to Sunday.
   - q: How do I get there from Waverley station?
-    a: >-
-      Walk up North Bridge toward the Royal Mile. Hunter Square is on your left
-      just before the High Street junction, about 10 minutes uphill from the
-      station.
+    a: Walk up North Bridge and cross the High Street. Hunter Square is just beyond on your right, behind the Tron Kirk, about 10 minutes uphill from the station.
   - q: What does it serve?
-    a: >-
-      Pub plates, Scottish craft beers and cocktails, at mid-range prices, in a
-      room lined with brick and wood. Current prices are on the menu at the bar.
+    a: Pub plates, Scottish craft beers and cocktails, at mid-range prices, in a room lined with brick and wood. Current prices are on the menu at the bar.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-01'
+updatedDate: '2027-01-01'
 ---
 
 ## A pub on the Royal Mile crossroads

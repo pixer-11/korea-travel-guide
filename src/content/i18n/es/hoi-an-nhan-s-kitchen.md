@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hoi-an-nhan-s-kitchen
-srcHash: 'd93f52c543ad'
+srcHash: '9446f5a3e79c'
 title: 'Nhan''s Kitchen: dónde comer en Hoi An'
 description: Nhan's Kitchen es un restaurante económico y de gestión local ubicado en 167 Trần Nhân Tông, en Hoi An, apreciado por su comida vietnamita casera y barata, además de especialidades de Hoi An.
 quickAnswer: 'Nhan''s Kitchen es un restaurante económico y de gestión local ubicado en 167 Trần Nhân Tông, en Hoi An, apreciado por su comida vietnamita casera y barata, además de especialidades de Hoi An (cao lầu, rosas blancas y bánh xèo) servidas rápido y frescas. Con una calificación de 4.9 basada en más de 5,600 reseñas, es uno de los lugares económicos más consistentemente elogiados de la ciudad: ve a almorzar o a cenar temprano y espera una breve fila en temporada alta.'
@@ -30,7 +30,7 @@ Este es el lugar para recorrer los platos emblemáticos de Hoi An en lugar de pe
 
 Sigue con las **rosas blancas** (bánh bao vạc), delicados bocados de camarón al vapor con forma de flor, un plato originario de Hoi An que es difícil encontrar bien hecho fuera de la ciudad. Si buscas algo más contundente, el **bánh xèo** —un panqueque de arroz crujiente y amarillo por la cúrcuma, doblado sobre cerdo, camarones y brotes de soja, que se come envuelto en papel de arroz con hierbas y se moja en una salsa de pescado— es una opción segura.
 
-Los rollitos primavera y un tazón de **mì Quảng** (un plato de fideos teñido de cúrcuma originario de la provincia vecina, con mucho menos caldo que una sopa de fideos típica) completan una buena primera visita. Las porciones están pensadas para picar de manera informal, así que dos o tres personas pueden compartir cómodamente cuatro o cinco platos.
+Los rollitos primavera y un tazón de **mì Quảng** (un plato de fideos teñido de cúrcuma originario de la región de Quảng Nam, en torno a Hoi An, con mucho menos caldo que una sopa de fideos típica) completan una buena primera visita. Las porciones están pensadas para picar de manera informal, así que dos o tres personas pueden compartir cómodamente cuatro o cinco platos.
 
 ## Cómo llegar
 

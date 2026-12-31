@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: washington-dc-baked-wired
-srcHash: '71591868c54a'
+srcHash: '4276e95979c8'
 title: 'Baked & Wired: Guía de viaje de Washington DC (4.5★)'
 description: 'Baked & Wired es una panadería y cafetería en Thomas Jefferson Street NW, en Georgetown, Washington DC, conocida por sus enormes cupcakes y su granola característica. 4.5★ (3,867 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'Baked & Wired es una panadería y cafetería en Thomas Jefferson Street NW, en Georgetown, Washington DC, conocida por sus enormes cupcakes y su granola característica. Abre todos los días de 8am a 4pm, y el momento más tranquilo es justo a la apertura: de 8am a 10am entre semana, y de 8am a 9am los fines de semana. Después de las 9am, los fines de semana se llenan rápido y siguen concurridos hasta el cierre.'
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuáles son los momentos más tranquilos para visitar Baked & Wired?
     a: Entre semana, el momento más tranquilo es entre 8am y 10am, justo después de abrir. Los fines de semana la franja tranquila es más corta, solo de 8am a 9am, antes de que el lugar se llene por el resto del día.
   - q: ¿Cómo llego a Baked & Wired sin auto?
-    a: Georgetown no tiene estación de Metro propia. Las paradas más cercanas son Foggy Bottom-GWU o Rosslyn, ambas a unos 20 minutos a pie, o se puede tomar el autobús DC Circulator que recorre M Street.
+    a: Georgetown no tiene estación de Metro propia. Las paradas más cercanas son Foggy Bottom-GWU o Rosslyn, ambas a unos 20 minutos a pie.
   - q: ¿Cuál es el horario de apertura?
     a: Baked & Wired abre todos los días de 8am a 4pm, los siete días de la semana, sin horario de tarde-noche, por lo que funciona mejor como parada matutina.
   - q: ¿Qué hay cerca si quiero aprovechar la mañana?
@@ -32,7 +32,7 @@ El pedido clásico es acompañarlo con un café de filtro o un latte. La granola
 
 ## Cómo llegar
 
-Georgetown no tiene estación de Metro propia, algo que sorprende a muchos visitantes primerizos. Las estaciones más cercanas son Foggy Bottom-GWU (líneas Blue, Orange, Silver) o Rosslyn, del lado de Virginia (Blue, Orange, Silver), ambas a unos 20 minutos a pie, o bien se puede tomar el autobús DC Circulator que recorre M Street.
+Georgetown no tiene estación de Metro propia, algo que sorprende a muchos visitantes primerizos. Las estaciones más cercanas son Foggy Bottom-GWU (líneas Blue, Orange, Silver) o Rosslyn, del lado de Virginia (Blue, Orange, Silver), ambas a unos 20 minutos a pie.
 
 Ir en auto implica buscar estacionamiento en la calle o en un garaje, ya que las calles residenciales de Georgetown tienen parquímetros y son estrechas. Si ya se está recorriendo el sendero del Canal C&O o el paseo frente al agua, Baked & Wired queda a un breve desvío cuesta arriba desde el río.
 
@@ -58,7 +58,7 @@ Si se tiene en mente un sabor de cupcake en particular, ir temprano ayuda por ot
 
 ## Qué más hay cerca
 
-Por su ubicación, Baked & Wired funciona más como una parada adicional que como un destino en torno al cual planear todo el día. El sendero del Canal C&O queda lo bastante cerca como para dar un paseo antes o después del café, un recorrido llano y con sombra a lo largo del agua.
+Por su ubicación, Baked & Wired funciona más como una parada adicional que como un destino en torno al cual planear todo el día. El sendero del Canal C&O queda lo bastante cerca como para dar un paseo antes o después del café, un recorrido llano y con sombra a lo largo del canal, aunque obras de reparación mantienen cerrados algunos tramos en Georgetown, con desvíos, previsiblemente hasta la primavera de 2027.
 
 El campus de la Universidad de Georgetown está a poca distancia a pie cuesta arriba, y la zona comercial de M Street y Wisconsin Avenue reúne desde grandes cadenas hasta boutiques más pequeñas. El Georgetown Waterfront Park, justo sobre el Potomac, es otra parada sencilla si se busca una vista del río y del Kennedy Center, al otro lado del agua, en Foggy Bottom.
 

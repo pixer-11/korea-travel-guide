@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: nashville-cheekwood
-srcHash: 'ffd3f76f7df9'
+srcHash: '75083bd048c0'
 title: 'Cheekwood: Guía de viaje de Nashville (4.7★)'
-description: 'Cheekwood, la finca de los años 30 con jardín botánico en la zona de Forest Hills en Nashville, abre de martes a domingo, de 9:00 a 17:00, y cierra los lunes. 4.7★ (6,269 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Cheekwood, la finca de los años 30 con jardín botánico en la zona de Forest Hills en Nashville, abre de martes a domingo, de 9:00 a 17:00, y cierra los lunes. Los fines de semana, entre las 10:00 y las 17:00, recibe muchísimas visitas, así que conviene ir un día entre semana justo a la apertura. Para recorrer con calma la mansión, el museo de arte y los jardines, hay que reservar entre dos y cuatro horas.
+description: 'Cheekwood, la finca de los años 30 con jardín botánico en la zona de Forest Hills en Nashville, abre durante el día de martes a domingo a partir de las 9:00, y cierra los lunes. 4.7★ (6,269 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: Cheekwood, la finca de los años 30 con jardín botánico en la zona de Forest Hills en Nashville, abre durante el día de martes a domingo a partir de las 9:00, y cierra los lunes. Los fines de semana, entre las 10:00 y las 17:00, recibe muchísimas visitas, así que conviene ir un día entre semana justo a la apertura. Conviene reservar en línea una entrada con horario antes de ir y calcular entre dos y cuatro horas para recorrer con calma la mansión, el museo de arte y los jardines.
 faq:
   - q: ¿Cuál es el horario de Cheekwood?
-    a: De martes a domingo, de 9:00 a 17:00. Cierra todo el día los lunes.
+    a: De martes a domingo, de 9:00 a 17:00, o de 9:00 a 15:30 en la temporada festiva de invierno (del 3 de noviembre de 2026 al 29 de enero de 2027). Cierra durante el día los lunes, así como el Día de Acción de Gracias, Navidad y Año Nuevo.
   - q: ¿Cuándo hay menos gente en Cheekwood?
     a: Las mañanas entre semana, justo a la apertura de las 9:00, suelen ser más tranquilas. Los fines de semana, de 10:00 a 17:00, es el momento de mayor afluencia, así que conviene evitar ese tramo si es posible.
   - q: ¿Cuánto tiempo debo planear para la visita?
-    a: Entre dos y cuatro horas alcanzan para recorrer sin prisas el museo de arte de la mansión, los jardines principales y el sendero de esculturas.
+    a: Entre dos y cuatro horas alcanzan para recorrer sin prisas el museo de arte de la mansión y los jardines principales.
   - q: ¿Hay estacionamiento en el lugar?
-    a: Sí, el estacionamiento es gratuito y está en la propiedad, aunque puede llenarse durante los fines de semana de mayor demanda en primavera y otoño.
+    a: Sí. Los miembros estacionan gratis y los demás visitantes pagan una tarifa de estacionamiento. El lugar puede llenarse durante los fines de semana de mayor demanda en primavera y otoño.
   - q: ¿Qué hay cerca en Nashville?
     a: Cheekwood se encuentra en la zona de Forest Hills, al suroeste del centro, a unos 20 minutos en auto de Music Row y de las principales atracciones del centro de Nashville.
 ---
@@ -29,26 +29,26 @@ La casa combina salas de época con exposiciones itinerantes de arte contemporá
 Once áreas ajardinadas distintas rodean la mansión, cada una con su propio carácter y esquema de plantación.
 
 - **Herb Study Garden** (jardín de hierbas): plantas de cocina y medicinales cerca de la casa
-- **Japanese Garden** (jardín japonés): estanque de koi, faroles de piedra y arces
+- **Japanese Garden** (jardín japonés): un estanque seco de grava rastrillada y rocas, y un bosque de bambú
 - **Water Garden** (jardín acuático): estanques reflectantes enmarcados por bojes
-- **Woodland Sculpture Trail** (sendero de esculturas en el bosque): esculturas contemporáneas integradas en el bosque, con un recorrido de ida y vuelta de aproximadamente 1,6 km
+- **Carell Sculpture Trail** (sendero de esculturas Carell): esculturas contemporáneas integradas en el bosque; cerrado por obras hasta nuevo aviso
 
-La primavera trae los cornejos en flor y la exhibición de tulipanes de Cheekwood; el otoño convierte el sendero boscoso en un despliegue de color. Ambas temporadas atraen a la mayor cantidad de visitantes, algo a tener en cuenta al planear el horario.
+La primavera trae los cornejos en flor y la exhibición de tulipanes de Cheekwood; el otoño convierte los árboles en un despliegue de color. Ambas temporadas atraen a la mayor cantidad de visitantes, algo a tener en cuenta al planear el horario.
 
 ## Horarios de visita y cómo evitar las aglomeraciones
 
-Cheekwood cierra todos los lunes, un detalle que se pasa por alto fácilmente al planear un itinerario de fin de semana largo en Nashville. De martes a domingo funciona de 9:00 a 17:00, así que no conviene llegar a las 16:45.
+Cheekwood cierra todos los lunes, un detalle que se pasa por alto fácilmente al planear un itinerario de fin de semana largo en Nashville. De martes a domingo funciona de 9:00 a 17:00, y cierra a las 15:30 en la temporada festiva de invierno, así que no conviene dejar la visita para última hora de la tarde.
 
-Los fines de semana, entre las 10:00 y las 17:00, son el tramo de mayor afluencia, sobre todo durante los espectáculos de luces de temporada o las instalaciones florales. Si solo se puede visitar un sábado o domingo, lo mejor es llegar justo a la apertura de las 9:00 para adelantarse a la multitud por al menos una hora. Las mañanas entre semana son la opción más confiable para disfrutar de tranquilidad, si el horario lo permite.
+Los fines de semana, entre las 10:00 y las 17:00, son el tramo de mayor afluencia, sobre todo durante los festivales de flores y otras instalaciones de temporada. Si solo se puede visitar un sábado o domingo, lo mejor es llegar justo a la apertura de las 9:00 para adelantarse a la multitud por al menos una hora. Las mañanas entre semana son la opción más confiable para disfrutar de tranquilidad, si el horario lo permite.
 
-El estacionamiento está en el lugar y es gratuito, pero el predio se llena rápido durante los fines de semana de máxima floración y los eventos festivos, de modo que llegar temprano resuelve dos problemas a la vez.
+El estacionamiento está en el lugar, con una tarifa para quienes no son miembros, y se llena rápido durante los fines de semana de máxima floración y los eventos festivos, así que conviene llegar temprano.
 
 ## Cómo aprovechar al máximo una sola visita
 
-Es recomendable usar calzado apto para caminar. Los senderos de los jardines son de grava y césped, y el sendero de esculturas tiene un terreno boscoso irregular que no se lleva bien con las sandalias.
+Es recomendable usar calzado apto para caminar. Los senderos de los jardines son de grava y césped, con un terreno irregular que no se lleva bien con las sandalias.
 
 Conviene comenzar por el exterior antes de entrar a la mansión, ya que la luz de la mañana y las temperaturas más frescas hacen que recorrer los prados escalonados y el jardín japonés resulte más agradable que a media tarde. Es mejor guardar las galerías del museo, que cuentan con clima controlado, para las horas de más calor.
 
 El café del lugar es una buena opción para un almuerzo informal entre un sector de jardines y el museo, sin necesidad de salir de la propiedad ni perder el lugar de estacionamiento. La tienda de regalos, cerca de la entrada, conviene recorrerla al salir y no al llegar, para no tener que cargar bolsas durante el paseo por los jardines.
 
-Como Cheekwood recibe gran cantidad de visitantes durante todo el año, no se trata de un lugar poco conocido: comprar las entradas en línea antes de una visita de fin de semana evita hacer fila en la puerta de entrada durante las horas de mayor demanda.
+Como Cheekwood recibe gran cantidad de visitantes durante todo el año, no se trata de un lugar poco conocido: todos los visitantes, miembros incluidos, tienen que reservar en línea una entrada con horario antes de ir.

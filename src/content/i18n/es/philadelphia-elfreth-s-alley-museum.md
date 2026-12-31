@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: philadelphia-elfreth-s-alley-museum
-srcHash: 'c131fc5b18a8'
+srcHash: 'f072f7441e60'
 title: 'Elfreth''s Alley Museum: guía de viaje de Filadelfia (4.6★)'
-description: En el número 126 de Elfreth's Alley, en el barrio de Old City de Filadelfia, se encuentra el Elfreth's Alley Museum. Ocupa una casa de este estrecho callejón empedrado, considerado la calle residencial habitada sin interrupción más antigua de Estados Unidos. Con una valoración de 4.6★ (4,608 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: En el número 126 de Elfreth's Alley, en el barrio de Old City de Filadelfia, se encuentra el Elfreth's Alley Museum. Ocupa una casa de este estrecho callejón empedrado, considerado la calle residencial habitada sin interrupción más antigua de Estados Unidos. Al tratarse de una vía pública, el callejón puede recorrerse cualquier día. La casa museo, en cambio, solo abre de viernes a domingo, de 12:00 a 4:00 PM, así que conviene organizar la visita en función de ese horario.
+description: En el número 126 de Elfreth's Alley, en el barrio de Old City de Filadelfia, se encuentra el Elfreth's Alley Museum. Ocupa una casa de este estrecho callejón empedrado, considerado una de las calles residenciales habitadas sin interrupción más antiguas de Estados Unidos. Con una valoración de 4.6★ (4,608 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
+quickAnswer: En el número 126 de Elfreth's Alley, en el barrio de Old City de Filadelfia, se encuentra el Elfreth's Alley Museum. Ocupa una casa de este estrecho callejón empedrado, considerado una de las calles residenciales habitadas sin interrupción más antiguas de Estados Unidos. Al tratarse de una vía pública, el callejón puede recorrerse cualquier día. La casa museo, en cambio, abre de abril a noviembre (reabre el 2 de abril de 2027), de viernes a domingo, de 12:00 a 4:00 PM, así que conviene organizar la visita en función de ese horario.
 faq:
   - q: ¿Qué días abre el Elfreth's Alley Museum?
-    a: La casa museo, en el número 126 de Elfreth's Alley, abre los viernes, sábados y domingos de 12:00 a 4:00 PM y cierra de lunes a jueves. El callejón, en cambio, es una vía pública, así que puede recorrerlo cualquier día.
+    a: De abril a noviembre, la casa museo, en el número 126 de Elfreth's Alley, abre los viernes, sábados y domingos de 12:00 a 4:00 PM (reabre el 2 de abril de 2027). Cierra de lunes a jueves y durante el invierno. El callejón, en cambio, es una vía pública, así que puede recorrerlo cualquier día.
   - q: ¿Cómo se llega a Elfreth's Alley en transporte público?
     a: Tome la línea Market-Frankford de SEPTA hasta la estación 2nd Street. Desde allí, camine unas tres manzanas hacia el norte por 2nd Street hasta pasar Arch Street. El callejón sale de 2nd Street hacia el este, en dirección a Front Street.
   - q: ¿Cuánto tiempo se necesita para visitar Elfreth's Alley?
@@ -46,11 +46,11 @@ Desde hace décadas, los vecinos comparten con los visitantes la entrada de sus 
 - **No entre en los patios laterales.** Los diminutos pasajes con verja, como Bladen's Court, pertenecen a los vecinos.
 - **Acuda al museo para saber más.** Si quiere averiguar quién vivió en cada casa, lo adecuado es preguntar en el número 126, no llamar a las puertas.
 
-Haga coincidir la visita con los días de apertura del museo: de lunes a jueves permanece cerrado y solo podrá ver las casas desde fuera. La calle es muy conocida y atrae a muchos fotógrafos. Si llega el viernes a mediodía en punto, tendrá la casa para usted antes de que, a lo largo de la tarde, vayan llegando los turistas del fin de semana.
+Haga coincidir la visita con los días de apertura del museo: de lunes a jueves, y durante el invierno, permanece cerrado y solo podrá ver las casas desde fuera. La calle es muy conocida y atrae a muchos fotógrafos. Si llega el viernes a mediodía en punto, tendrá la casa para usted antes de que, a lo largo de la tarde, vayan llegando los turistas del fin de semana.
 
 ## Fechas que conviene tener en cuenta
 
-El horario del museo es reducido: **viernes, sábado y domingo, de 12:00 a 4:00 PM**. De lunes a jueves está cerrado. Aun así, si solo le interesan las fachadas y el empedrado, puede pasear por el callejón entre semana.
+El horario del museo, de abril a noviembre, es reducido: **viernes, sábado y domingo, de 12:00 a 4:00 PM**. De lunes a jueves y durante el invierno está cerrado. Aun así, si solo le interesan las fachadas y el empedrado, puede pasear por el callejón entre semana.
 
 La asociación de vecinos organiza además, de vez en cuando, jornadas de puertas abiertas en las que algunas casas particulares reciben a quienes hayan comprado entrada. Entre ellas figuran **Fete Days**, a principios del verano, y **Deck the Alley**, en diciembre. Las fechas varían de un año a otro, así que consulte el calendario del museo. Para pasear con comodidad, las mejores estaciones son la primavera y el otoño, ya que en verano la humedad puede ser agobiante por la tarde entre las paredes de ladrillo.
 

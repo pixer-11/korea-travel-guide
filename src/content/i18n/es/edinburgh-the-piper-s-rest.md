@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: edinburgh-the-piper-s-rest
-srcHash: 'e228d90be3d2'
+srcHash: '757a5bea4a58'
 title: 'The Piper''s Rest: dónde comer en Edimburgo (4.6★)'
 description: En el número 3 de Hunter Square, junto a la Tron Kirk y a un paso de la Royal Mile, en pleno casco antiguo de Edimburgo, The Piper's Rest es un pub de precio medio con platos de pub, cerveza artesanal escocesa y cócteles, abierto todos los días de 10:00 a 1:00. Tiene una valoración de 4.6★ (3,775 reseñas). Aquí encontrará la opinión de los visitantes, los horarios y algunos consejos.
 quickAnswer: En el número 3 de Hunter Square, junto a la Tron Kirk y a un paso de la Royal Mile, en pleno casco antiguo (Old Town) de Edimburgo, se encuentra The Piper's Rest. Este pub de precio medio sirve platos de pub, cerveza artesanal escocesa y cócteles todos los días de 10:00 a 1:00. Si busca tranquilidad, vaya entre semana de 10:00 a 13:00, o bien de 10:00 a 12:00 durante el fin de semana. Le conviene evitar la franja de 16:00 a 23:00 del sábado y el domingo, que es cuando más gente hay.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Qué horario tiene?
     a: Abre de lunes a domingo, de 10:00 a 1:00.
   - q: ¿Cómo se llega desde la estación de Waverley?
-    a: Hay que subir por North Bridge en dirección a la Royal Mile. Justo antes del cruce con High Street verá Hunter Square a mano izquierda. Desde la estación se tarda unos 10 minutos, todo cuesta arriba.
+    a: Hay que subir por North Bridge y cruzar High Street. Hunter Square queda justo después, a mano derecha, detrás de la Tron Kirk. Desde la estación se tarda unos 10 minutos, todo cuesta arriba.
   - q: ¿Qué se puede tomar?
     a: Su oferta incluye platos de pub, cervezas artesanales escocesas y cócteles a precios moderados, en un local de paredes de ladrillo y madera. Los precios vigentes figuran en la carta de la barra.
 ---

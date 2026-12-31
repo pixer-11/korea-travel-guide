@@ -57,7 +57,7 @@ place:
 tags:
   - cambridge
   - local market
-quickAnswer: Cambridge Market Square sits on Market Hill in central Cambridge, beside Great St Mary's Church and a few minutes' walk from King's College, with stalls trading 10am–4pm every day. The calmest time is 10am–11am on weekdays. Try not to arrive between 11am and 4pm at weekends, when the square is at its fullest.
+quickAnswer: Cambridge Market Square sits on Market Hill in central Cambridge, beside Great St Mary's Church and a few minutes' walk from King's College, with stalls trading 10am–4pm every day. From early 2027 the stalls move to temporary sites nearby while the square is rebuilt. The calmest time is 10am–11am on weekdays. Try not to arrive between 11am and 4pm at weekends, when the square is at its fullest.
 faq:
   - q: When is the quietest time to visit Cambridge Market Square?
     a: Weekdays between 10am and 11am are the quietest. At weekends, try not to arrive between 11am and 4pm, when the square is at its busiest.
@@ -68,15 +68,15 @@ faq:
   - q: How long should I spend at the market?
     a: Allow 45 minutes to an hour to walk the stalls, a bit longer if you're eating there. King's College and Great St Mary's are both close by, so it fits easily into a day of sightseeing.
   - q: Is there anywhere to sit and eat?
-    a: There's no dedicated seating. People eat on the fountain steps, by Great St Mary's, or walk ten minutes to the grass at Parker's Piece.
+    a: There's no dedicated seating. People eat by Great St Mary's or walk ten minutes to the grass at Parker's Piece. The fountain steps are another spot when the works leave them open.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-30'
+updatedDate: '2027-01-01'
 ---
 
 ## A square under a church tower
 
-Market Hill sits right beside the tower of Great St Mary's, the University Church. Rows of canvas-roofed stalls fill the open space between the church and the Guildhall. Narrow lanes run between them, and in the middle stands a stone fountain where people perch with paper trays of lunch.
+Market Hill sits right beside the tower of Great St Mary's, the University Church. Rows of canvas-roofed stalls traditionally fill the open space between the church and the Guildhall, but between January and April 2027 they move gradually to temporary sites around the city centre, with work on the square due to finish by March 2028. In the middle stands a stone fountain where people perch with paper trays of lunch.
 
 People have traded on this spot since the Middle Ages, which is why the city's streets all seem to lead here. It isn't a secret. It's one of the best-known stops in the city centre and draws a steady flow of visitors every day. The trick is choosing when you go.
 
@@ -95,7 +95,7 @@ Sundays have usually leaned towards arts, crafts and local produce. If you're af
 
 Get there early on a weekday. Typical foot traffic shows the square is quietest between 10am and 11am on weekdays. That's also right at opening, so traders are still setting out and nobody is queuing for food yet.
 
-Weekends are a different story. Between 11am and 4pm on Saturdays and Sundays the lanes fill up, the food queues get longer and you'll struggle to find space on the fountain steps. If a weekend is your only option, come at 10am and be finished before the rush.
+Weekends are a different story. Between 11am and 4pm on Saturdays and Sundays the lanes fill up, the food queues get longer and you'll struggle to find somewhere to sit. If a weekend is your only option, come at 10am and be finished before the rush.
 
 Note the early close. The market runs 10am–4pm, so a late-afternoon visit after punting will usually mean stalls packing away.
 
@@ -103,7 +103,7 @@ Note the early close. The market runs 10am–4pm, so a late-afternoon visit afte
 
 There's no proper seating, so think of it as street food in the old sense. Order at the stall front, wait close by for your name or number, then take your food somewhere else. Locals spill out to:
 
-- The fountain steps in the middle of the square
+- The fountain steps in the middle of the square, when the works allow
 - The low walls around Great St Mary's
 - The lawns of Parker's Piece, a ten-minute walk south-east, when it's dry
 
@@ -121,7 +121,7 @@ If you're driving, the city centre is tight and parking is limited. Cambridge's 
 
 The market is a good starting point because so much is close by:
 
-- **Great St Mary's Church**: climb the tower for a view straight down over the stall roofs and across to King's College Chapel
+- **Great St Mary's Church**: climb the tower for a view straight down over the market square and across to King's College Chapel
 - **King's Parade and King's College**: a couple of minutes west
 - **The Guildhall**: on the square's southern side
 - **The Corn Exchange**: a short walk south, for evening shows

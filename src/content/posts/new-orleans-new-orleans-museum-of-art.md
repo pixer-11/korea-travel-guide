@@ -39,39 +39,21 @@ place:
 tags:
   - new orleans
   - art gallery
-quickAnswer: >-
-  NOMA sits at the edge of City Park in Mid-City, a Beaux-Arts building holding
-  over 40,000 works from Fabergé eggs to Japanese Edo-era screens. Give it two
-  to three hours, then walk straight into the adjoining Sydom and Besthoff
-  Sculpture Garden. It's closed Mondays; go on a Tuesday or Thursday morning to
-  beat the weekend crowds.
+quickAnswer: NOMA sits at the edge of City Park in Mid-City, a Beaux-Arts building holding over 40,000 works from Fabergé eggs to Japanese Edo-era screens. Give it two to three hours, then walk straight into the adjoining Sydney and Walda Besthoff Sculpture Garden. It's closed Mondays; go on a Tuesday or Thursday morning to beat the weekend crowds.
 faq:
   - q: How much time should I budget for NOMA?
-    a: >-
-      Plan for two to three hours for the museum galleries, plus another 45
-      minutes to an hour if you walk through the adjoining Sydney and Walda
-      Besthoff Sculpture Garden.
+    a: Plan for two to three hours for the museum galleries, plus another 45 minutes to an hour if you walk through the adjoining Sydney and Walda Besthoff Sculpture Garden.
   - q: Is NOMA open every day?
-    a: >-
-      It's closed Mondays. Tuesday, Thursday, Friday, Saturday, and Sunday it
-      runs 10am–5pm, and Wednesday it stays open later, until 7pm.
+    a: It's closed Mondays and on New Year's Day, Endymion Saturday, Lundi Gras, Mardi Gras, Thanksgiving and Christmas. Tuesday, Thursday, Friday, Saturday, and Sunday it runs 10am to 5pm, and Wednesday noon to 7pm.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekday mornings, especially Tuesday or Thursday right at opening, are
-      calmer than weekends, when the museum's popularity brings heavier
-      afternoon crowds.
+    a: Weekday mornings, especially Tuesday or Thursday right at opening, are calmer than weekends, when the museum's popularity brings heavier afternoon crowds.
   - q: Is the sculpture garden free?
-    a: >-
-      Yes, the Besthoff Sculpture Garden behind the museum is free to enter and
-      doesn't require a museum ticket, though the galleries inside NOMA do.
+    a: Yes, the Besthoff Sculpture Garden behind the museum is free to enter and doesn't require a museum ticket, though the galleries inside NOMA do.
   - q: How do I get to NOMA without a car?
-    a: >-
-      Take the RTA Canal Streetcar to the City Park/Museum terminus, then walk a
-      few minutes through City Park to the museum entrance at 1 Collins Diboll
-      Circle.
+    a: Take the RTA Canal Streetcar to the City Park/Museum terminus, then walk a few minutes through City Park to the museum entrance at 1 Collins Diboll Circle.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
@@ -85,7 +67,7 @@ It's the kind of museum where you can wander for twenty minutes and stumble into
 
 NOMA sits inside City Park at 1 Collins Diboll Circle, a few minutes' walk from the park's main entrance off Esplanade Avenue. The RTA's Canal Streetcar line drops you at the City Park/Museum terminus, a short stroll through the park to the front steps.
 
-If you're driving, there's a paid parking lot right by the museum, useful, since City Park is enormous and the sculpture garden entrance is a separate walk from other park attractions.
+If you're driving, parking is free on Lelong Drive and the City Park streets around the museum, useful, since City Park is enormous and the sculpture garden entrance is a separate walk from other park attractions.
 
 Rideshare drop-off is easy too; just confirm you're headed to the museum circle, not another City Park address.
 
@@ -110,7 +92,7 @@ Bring good shoes. The paths are gravel and occasionally uneven near the water.
 
 ## When to go
 
-NOMA is closed Mondays. Hours vary through the rest of the week, with one evening typically staying open later than the others, which is the best window if you want a slower, later visit. Check current hours before you go.
+NOMA is closed Mondays, and on some holidays, including New Year's Day, Mardi Gras, Thanksgiving and Christmas. Hours vary through the rest of the week, with one evening typically staying open later than the others, which is the best window if you want a slower, later visit. Check current hours before you go.
 
 Given its popularity, weekends bring the heaviest crowds, especially early afternoon when tour groups and families overlap. A Tuesday or Thursday morning right at opening is your quietest bet.
 

@@ -89,6 +89,12 @@ export function expiredOn(sentence, today) {
   return null;
 }
 
+/** 읽는 사람이 보는 글 전부. 일정표는 본문이 없고 날마다의 소개와 들르는 곳의 설명에 글이 있다. */
+export function readerText(d, body = '') {
+  const days = (d.itinerary ?? []).flatMap((x) => [x.intro, ...(x.stops ?? []).map((s) => s.why)]);
+  return [d.description, d.quickAnswer, ...(d.faq ?? []).map((q) => q.a), ...days, body].filter(Boolean).join('\n');
+}
+
 /** 글에서 때가 지난 문장: [{ day, text }]. */
 export function expiredSentences(text, today) {
   return String(text || '').split(/(?<=[.!?][*"”’)]*)\s+(?=[A-Z*"“(\[-])|\n+/).map((s) => s.trim()).filter(Boolean)

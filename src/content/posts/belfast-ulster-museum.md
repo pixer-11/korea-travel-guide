@@ -52,38 +52,21 @@ place:
 tags:
   - belfast
   - museum
-quickAnswer: >-
-  The Ulster Museum sits inside Botanic Gardens in south Belfast, a ten-minute
-  walk from Botanic railway station, and covers Irish art, natural history and
-  the story of Northern Ireland. It opens Tuesday to Sunday, 10am to 5pm, and is
-  closed Mondays. Weekends get busiest between 11am and 5pm, so on a Saturday or
-  Sunday aim for the 10am opening.
+quickAnswer: The Ulster Museum sits inside Botanic Gardens in south Belfast, a ten-minute walk from Botanic railway station, and covers Irish art, natural history and the story of Northern Ireland. It opens Tuesday to Sunday, 10am to 5pm, and is closed on Mondays except Northern Ireland public and bank holidays. Weekends get busiest between 11am and 5pm, so on a Saturday or Sunday aim for the 10am opening.
 faq:
   - q: When is the quietest time to visit the Ulster Museum?
-    a: >-
-      We only have data for the busy period: weekends from 11am to 5pm. To avoid
-      that, go on a weekday from Tuesday to Friday. If you have to go at the
-      weekend, arrive at the 10am opening.
+    a: 'We only have data for the busy period: weekends from 11am to 5pm. To avoid that, go on a weekday from Tuesday to Friday. If you have to go at the weekend, arrive at the 10am opening.'
   - q: Is the Ulster Museum open on Mondays?
-    a: 'No. It''s closed on Mondays and open Tuesday to Sunday, 10am to 5pm.'
+    a: Only on Northern Ireland public and bank holidays. Otherwise it's open Tuesday to Sunday, 10am to 5pm.
   - q: How long do I need at the Ulster Museum?
-    a: >-
-      Two to three hours covers the highlights: Takabuti, the Girona treasure,
-      the dinosaur skeleton, the Troubles gallery and the Irish art. If you read
-      everything closely, plan on half a day.
+    a: 'Two to three hours covers the highlights: Takabuti, the Girona treasure, the dinosaur skeleton, the Troubles gallery and the Irish art. If you read everything closely, plan on half a day.'
   - q: How do I get to the Ulster Museum from Belfast city centre?
-    a: >-
-      Take the train to Botanic station and walk about ten minutes through
-      Botanic Gardens. Alternatively, walk about 25 minutes south from City Hall
-      via Botanic Avenue.
+    a: Take the train to Botanic station and walk about ten minutes through Botanic Gardens. Alternatively, walk about 25 minutes south from City Hall via Botanic Avenue.
   - q: What is near the Ulster Museum?
-    a: >-
-      The museum stands at the edge of Botanic Gardens, so the Palm House and
-      Tropical Ravine are steps away. Queen's University's Lanyon Building is
-      close by, and so are the cafés on Botanic Avenue.
+    a: The museum stands at the edge of Botanic Gardens, so the Palm House and Tropical Ravine are steps away. Queen's University's Lanyon Building is close by, and so are the cafés on Botanic Avenue.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-09'
+updatedDate: '2027-01-01'
 ---
 
 ## Two buildings in one
@@ -108,9 +91,9 @@ Allow two to three hours for the highlights. Give it a full afternoon if you pla
 
 This is one of Belfast's most visited attractions, and weekends show it. Weekends are busiest from 11am to 5pm, with families filling the natural history floors. If Saturday or Sunday is your only chance, arrive when the doors open at 10am. You'll get roughly an hour before the 11am build-up.
 
-A weekday is the easier choice, but remember the museum is closed on Mondays. It keeps the same hours every other day, 10am to 5pm. Last entry before closing leaves little time, so don't start after 3pm.
+A weekday is the easier choice, but remember the museum is closed on most Mondays. It keeps the same hours every other day, 10am to 5pm. Last entry before closing leaves little time, so don't start after 3pm.
 
-General admission is free, as it is at all National Museums NI sites. Some temporary exhibitions can be ticketed. Check the National Museums NI website before you go, because prices aren't posted anywhere else ahead of time. Bags are the main thing staff will ask about. Large luggage is awkward in the galleries, so drop it at your hotel first.
+General admission is free, as it is at all National Museums NI sites. Some temporary exhibitions can be ticketed. Check the National Museums NI website before you go, because prices aren't posted anywhere else ahead of time. Bags are the main thing staff will ask about. There are storage lockers on the ground floor, including for large luggage, for a small charge.
 
 ## Getting there and pairing it
 

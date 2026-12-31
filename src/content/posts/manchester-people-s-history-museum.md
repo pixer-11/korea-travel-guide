@@ -58,39 +58,21 @@ place:
 tags:
   - manchester
   - museum
-quickAnswer: >-
-  The People's History Museum sits on Left Bank in Manchester's Spinningfields,
-  beside the River Irwell. It is the UK's national museum of democracy, set in a
-  former Edwardian pumping station, and it is open 10am to 5pm every day except
-  Tuesday. Plan on about two hours, and on weekends get there at opening,
-  because 1pm to 4pm is the busiest stretch.
+quickAnswer: The People's History Museum sits on Left Bank in Manchester's Spinningfields, beside the River Irwell. It is the UK's national museum of democracy, set in a former Edwardian pumping station, and it is open 10am to 5pm every day except Tuesday (it is also closed from 4 to 15 January 2027). Plan on about two hours, and on weekends get there at opening, because 1pm to 4pm is the busiest stretch.
 faq:
   - q: When is the quietest time to visit the People's History Museum?
-    a: >-
-      We only have weekend data: 1pm to 4pm is the busiest window, so it's the
-      one to avoid. Arriving when the doors open at 10am on Saturday or Sunday
-      gets you ahead of the peak.
+    a: 'We only have weekend data: 1pm to 4pm is the busiest window, so it''s the one to avoid. Arriving when the doors open at 10am on Saturday or Sunday gets you ahead of the peak.'
   - q: Is the People's History Museum open on Tuesdays?
-    a: >-
-      No. It is closed every Tuesday. It opens 10am to 5pm on all other days of
-      the week.
+    a: No. It is closed every Tuesday. It opens 10am to 5pm on all other days of the week.
   - q: How long do I need at the museum?
-    a: >-
-      Allow about two hours for both main galleries. Give it longer if a
-      temporary exhibition is running.
+    a: Allow about two hours for both main galleries. Give it longer if a temporary exhibition is running.
   - q: How do I get there by public transport?
-    a: >-
-      Salford Central station is the closest, just over the River Irwell.
-      Deansgate-Castlefield and St Peter's Square Metrolink stops are both a
-      walk of 10 to 15 minutes.
+    a: Salford Central station is the closest, just over the River Irwell. Deansgate-Castlefield and St Peter's Square Metrolink stops are both a walk of 10 to 15 minutes.
   - q: What else is nearby?
-    a: >-
-      The John Rylands Library on Deansgate is a few minutes away on foot.
-      Castlefield's Science and Industry Museum and the Peterloo memorial at St
-      Peter's Square are also close.
+    a: The John Rylands Library on Deansgate is a few minutes away on foot. Castlefield's Science and Industry Museum and the Peterloo memorial outside Manchester Central are also close.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-06'
+updatedDate: '2027-01-01'
 ---
 
 ## A pumping station full of protest
@@ -118,11 +100,11 @@ Easy pairings nearby:
 
 - **John Rylands Research Institute and Library** on Deansgate, a few minutes away, for neo-Gothic reading rooms.
 - **Science and Industry Museum** in Castlefield, for the industrial side of the same story.
-- **Manchester Cathedral** and **St Peter's Square**, where the Peterloo memorial now stands.
+- **Manchester Cathedral** to the north, and the Peterloo memorial outside Manchester Central, just beyond **St Peter's Square**.
 
 ## Timing it around Tuesdays and weekend afternoons
 
-The doors are open from 10am to 5pm on Monday and Wednesday through Sunday. **The museum is closed on Tuesdays**, so this is the stop to move if your Manchester itinerary has a Tuesday gap. On weekends, try not to arrive between 1pm and 4pm. The galleries are busiest then, and the narrower displays upstairs fill up first.
+The doors are open from 10am to 5pm on Monday and Wednesday through Sunday, apart from a closure from 4 to 15 January 2027. **The museum is closed on Tuesdays**, so this is the stop to move if your Manchester itinerary has a Tuesday gap. On weekends, try not to arrive between 1pm and 4pm. The galleries are busiest then, and the narrower displays upstairs fill up first.
 
 Turning up at 10am on Saturday or Sunday gets you a clear hour in Gallery One before the peak. General entry has long been free, with donation points on site. Check the official website for paid special events before you plan around one.
 

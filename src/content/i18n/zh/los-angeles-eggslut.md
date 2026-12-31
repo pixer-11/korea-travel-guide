@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: los-angeles-eggslut
-srcHash: '4dc331c6e617'
+srcHash: '7d25afd38faa'
 title: Eggslut：洛杉矶美食指南(4.4★)
 description: Eggslut 是位于洛杉矶市中心 317 S Broadway 的大中央市场(Grand Central Market)内的鸡蛋三明治摊位，每天只营业上午8点至下午2点。这是一家早餐/早午餐店，并非全天营业。4.4★（4,788条评价）。看看游客怎么说、营业时间及实用建议。
 quickAnswer: Eggslut 是位于洛杉矶市中心 317 S Broadway 的大中央市场(Grand Central Market)内的鸡蛋三明治摊位，每天只营业上午8点至下午2点。这是一家早餐/早午餐店，并非全天营业。建议在早上8点开门时就到（工作日8-10点、周末8-9点是人最少的时段），避开周末上午10点到下午2点的高峰期，那时队伍会一直排到隔壁的摊位。推荐点招牌 Slut 或 Fairfax 三明治，找个市场里的高脚凳坐下，整体（包括排队）预留20-40分钟。
@@ -11,7 +11,7 @@ faq:
   - q: 什么时候去人最少？
     a: 工作日早上8点到10点最为清静。周末的清静时段更短，只有早上8点到9点，之后早午餐人群就会涌入市场。
   - q: 怎么去 Eggslut / 大中央市场（Grand Central Market）？
-    a: 它位于洛杉矶市中心历史核心区（Historic Core）317 S Broadway，在大中央市场内。最近的交通站点是珍珠广场站（Pershing Square Station，地铁 B/D 线），步行约2分钟即可到达。
+    a: 它位于洛杉矶市中心历史核心区（Historic Core）317 S Broadway，在大中央市场内。最近的交通站点是潘兴广场站（Pershing Square Station，地铁 B/D 线），步行约2分钟即可到达。
   - q: 应该预留多长时间参观？
     a: 建议预留20-40分钟，包括排队时间。如果一开门就到会比较快，但如果周末上午10点后才到，排队时间会更长，那时队伍最长。
   - q: 应该点什么？
@@ -30,7 +30,7 @@ faq:
 
 ## 如何前往
 
-Eggslut 位于洛杉矶市中心历史核心区（Historic Core）南百老汇大街（South Broadway）上的大中央市场(Grand Central Market)内。最近的交通站点是珍珠广场站（Pershing Square Station），在地铁 B 线和 D 线上，沿第4街往东步行约两分钟即可到达。如果自驾前往，附近有计时街边停车位和几个付费停车场，不过工作日早上可能需要绕行一两个街区找车位。市场本身有多个入口——百老汇大街入口离 Eggslut 摊位最近，大致位于市场摊位排列的中段。
+Eggslut 位于洛杉矶市中心历史核心区（Historic Core）南百老汇大街（South Broadway）上的大中央市场(Grand Central Market)内。最近的交通站点是潘兴广场站（Pershing Square Station），在地铁 B 线和 D 线上，沿第4街往东步行约两分钟即可到达。如果自驾前往，附近有计时街边停车位和几个付费停车场，不过工作日早上可能需要绕行一两个街区找车位。市场本身有多个入口——百老汇大街入口离 Eggslut 摊位最近，大致位于市场摊位排列的中段。
 
 ## 什么时候去
 

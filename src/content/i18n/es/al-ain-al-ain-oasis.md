@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: al-ain-al-ain-oasis
-srcHash: 'de387bfef55a'
+srcHash: '6cb6c0e01eec'
 title: 'Oasis de Al Ain: Guía de viaje'
 description: El Oasis de Al Ain es una plantación de palmeras en activo, gratuita, de 1200 hectáreas, en pleno centro de la ciudad de Al Ain, surcada por senderos sombreados y canales tradicionales de riego falaj.
-quickAnswer: El Oasis de Al Ain (Al Ain Oasis) es una plantación de palmeras en activo, gratuita, de 1200 hectáreas, en pleno centro de la ciudad de Al Ain, surcada por senderos sombreados y canales tradicionales de riego falaj. Se entra por el Eco-Centre, cerca del Museo Nacional de Al Ain (Al Ain National Museum) y el Fuerte Al Jahili (Al Jahili Fort); calcula entre 1 y 2 horas y ve a primera hora de la mañana o justo antes de la puesta de sol, cuando bajan tanto el calor como la afluencia de gente. Combina de forma natural con una ruta de medio día que incluya también el Fuerte Al Jahili y el Qasr Al Muwaiji.
+quickAnswer: El Oasis de Al Ain (Al Ain Oasis) es una plantación de palmeras en activo, gratuita, de 1200 hectáreas, en pleno centro de la ciudad de Al Ain, surcada por senderos sombreados y canales tradicionales de riego falaj. Se entra por el Eco-Centre; calcula entre 1 y 2 horas y ve a primera hora de la mañana o justo antes de la puesta de sol, cuando bajan tanto el calor como la afluencia de gente. Combina de forma natural con una ruta de medio día que incluya también el Fuerte Al Jahili y el Qasr Al Muwaiji.
 faq:
   - q: ¿Cuánto cuesta visitar el Oasis de Al Ain?
     a: El acceso a los senderos del oasis es gratuito. Algunas atracciones cercanas, como el Museo Nacional de Al Ain, pueden tener entrada aparte, así que conviene confirmar los precios actuales in situ.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cómo llego al Oasis de Al Ain sin coche?
     a: El taxi es la opción más práctica, ya que Al Ain no cuenta con un sistema de autobús turístico ni metro. El oasis está en una ubicación céntrica, cerca del Museo Nacional de Al Ain y del Fuerte Al Jahili, por lo que un taxi puede dejarte a poca distancia a pie de varios puntos de interés a la vez.
   - q: ¿Qué más hay cerca para combinar con el oasis?
-    a: El Fuerte Al Jahili y el Qasr Al Muwaiji están a poca distancia a pie, y otros oasis históricos como Al Qattara y Al Jimi, además del Museo del Palacio de Al Ain (Al Ain Palace Museum), están a poca distancia en coche.
+    a: El Fuerte Al Jahili está a poca distancia a pie. El Qasr Al Muwaiji y otros oasis históricos como Al Qattara y Al Jimi están a poca distancia en coche. El Museo del Palacio de Al Ain (Al Ain Palace Museum), junto al oasis, está cerrado por reformas desde el 1 de julio de 2024.
 ---
 
 ## Por qué ir
@@ -26,7 +26,7 @@ A diferencia de un parque cuidado al detalle, esto es un paisaje agrícola en fu
 
 ## Cómo llegar
 
-El oasis se encuentra en el Distrito Central de Al Ain, en Al Tuhaf Street, prácticamente en el centro de la ciudad. La entrada más práctica para quienes lo visitan por primera vez es la que está junto al Eco-Centre del Oasis de Al Ain, frente al Museo Nacional de Al Ain y justo enfrente del Fuerte Al Jahili, ambos fáciles de combinar en una misma salida.
+El oasis se encuentra en el Distrito Central de Al Ain, en Al Tuhaf Street, prácticamente en el centro de la ciudad. La entrada más práctica para quienes lo visitan por primera vez es la que está junto al Eco-Centre del Oasis de Al Ain, con el Museo Nacional de Al Ain en el lado este del oasis y el Fuerte Al Jahili al oeste, ambos fáciles de combinar en una misma salida.
 
 Al Ain no cuenta con metro ni con una red de autobuses públicos orientada al turista, así que la mayoría de los visitantes llegan en taxi, coche de alquiler o como parte de una excursión de un día desde Abu Dabi (unos 90 minutos) o Dubái (aproximadamente entre 1,5 y 2 horas). Hay aparcamiento cerca de la entrada del Eco-Centre, y las puertas están a poca distancia a pie de los hoteles del centro de Al Ain.
 
@@ -34,7 +34,7 @@ Al Ain no cuenta con metro ni con una red de autobuses públicos orientada al tu
 
 En el interior, senderos señalizados forman circuitos por la plantación, con carteles que explican el sistema de riego falaj y los métodos tradicionales de cultivo del dátil. El Eco-Centre, cerca de la entrada principal, tiene pequeñas exposiciones sobre la ecología del oasis y la historia agrícola de la región; merece la pena dedicarle diez minutos antes o después del paseo.
 
-Busca los propios canales aflaj, estrechas acequias revestidas de piedra que se ramifican en cada parcela según un calendario tradicional de reparto del agua; los paneles informativos a lo largo de los senderos explican cómo funcionaba históricamente esta distribución. Se pueden alquilar bicicletas para cubrir más terreno del que permite caminar, algo útil dado el tamaño del oasis. Fuera de los muros del oasis, el Fuerte Al Jahili (una fortaleza del siglo XIX con una exposición sobre Mubarak bin London) y el Qasr Al Muwaiji (una residencia real restaurada) están ambos a pocos minutos a pie, lo que facilita enlazar medio día de visitas sin necesidad de mover el coche.
+Busca los propios canales aflaj, estrechas acequias revestidas de piedra que se ramifican en cada parcela según un calendario tradicional de reparto del agua; los paneles informativos a lo largo de los senderos explican cómo funcionaba históricamente esta distribución. Se pueden alquilar bicicletas para cubrir más terreno del que permite caminar, algo útil dado el tamaño del oasis. Fuera de los muros del oasis, el Fuerte Al Jahili (una fortaleza del siglo XIX con una exposición sobre Mubarak bin London) está a poca distancia a pie y el Qasr Al Muwaiji (una residencia real restaurada) a un corto trayecto en coche más al oeste, lo que facilita enlazar medio día de visitas.
 
 ## Cuándo ir
 
@@ -52,4 +52,4 @@ Lleva agua incluso en los meses más frescos, ya que largos tramos de la red de 
 
 ## Lugares cercanos para combinar
 
-Además del Fuerte Al Jahili y el Qasr Al Muwaiji, los otros oasis de Al Ain (incluidos Al Qattara y Al Jimi) y el Museo del Palacio de Al Ain están todos a poca distancia en coche, así que quienes dispongan de un día completo pueden construir un itinerario más amplio de oasis y patrimonio en torno a esta única parada.
+Además del Fuerte Al Jahili y el Qasr Al Muwaiji, los otros oasis de Al Ain (incluidos Al Qattara y Al Jimi) están todos a poca distancia en coche, así que quienes dispongan de un día completo pueden construir un itinerario más amplio de oasis y patrimonio en torno a esta única parada.

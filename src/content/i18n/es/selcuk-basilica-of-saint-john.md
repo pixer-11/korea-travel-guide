@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: selcuk-basilica-of-saint-john
-srcHash: '558b4ce6d87b'
+srcHash: 'a48aadeca5c2'
 title: 'Basílica de San Juan: Guía de Viaje de Selçuk (4,7★)'
 description: 'La Basílica de San Juan en Selçuk se alza sobre la colina de Ayasuluk, encima del centro del pueblo, y abre a diario a las 8:30. 4,7★ (3.198 reseñas): lo que dicen los visitantes, horarios y consejos prácticos.'
 quickAnswer: La Basílica de San Juan en Selçuk se alza sobre la colina de Ayasuluk, encima del centro del pueblo, y abre a diario a las 8:30. Cierra a las 19:00 de abril a septiembre y a las 17:30 de octubre a marzo. Conviene reservar entre 45 y 60 minutos para recorrer la nave en ruinas y subir hacia las vistas de la fortaleza. Se combina fácilmente con Éfeso y con la Mezquita de Isa Bey, ambos a poca distancia a pie o en coche.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuál es el mejor momento del día para visitarla?
     a: Justo después de la apertura, a las 8:30, es cuando hay menos gente y hace más fresco; el sol de mediodía sobre la colina, totalmente expuesta, aprieta bastante, sobre todo en verano.
   - q: ¿Puedo combinarla con otros lugares de interés en Selçuk?
-    a: 'Sí: está a poca distancia a pie de la Mezquita de Isa Bey y con vistas a las ruinas del Templo de Artemisa, dos lugares fáciles de sumar a la misma visita.'
+    a: 'Sí: está a poca distancia a pie de la Mezquita de Isa Bey, fácil de sumar a la misma visita. Abajo se divisan las ruinas del Templo de Artemisa, pero ese yacimiento está cerrado a los visitantes desde el 9 de diciembre de 2026, así que su columna solo se puede ver desde la carretera.'
 ---
 
 Se sube por la colina de Ayasuluk por un camino de grava flanqueado por tambores de mármol caídos, y antes de llegar a la taquilla ya se distinguen los pilares de ladrillo recortados contra el cielo, como las costillas de algo colosal. Se trata de la Basílica de San Juan, construida en el siglo VI bajo el emperador Justiniano I en el lugar que la tradición señala como la tumba del apóstol Juan.

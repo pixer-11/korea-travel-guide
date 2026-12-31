@@ -143,7 +143,7 @@
   "result": null
  },
  "phuket-sirinat-national-park": {
-  "bodyHash": "37785063755b",
+  "bodyHash": "6e8413e06415",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-12T20:55:01.650Z",
   "result": null
@@ -1363,7 +1363,7 @@
   }
  },
  "ankara-ankara-painting-and-sculpture-museum": {
-  "bodyHash": "c18db9d332bb",
+  "bodyHash": "a4e109bcd2c1",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-12T20:55:34.803Z",
   "result": null
@@ -1481,7 +1481,7 @@
   "result": null
  },
  "khiva-khiva-ichan-kala": {
-  "bodyHash": "2ec60211d861",
+  "bodyHash": "5c46fc97b64c",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-10T22:00:20.850Z",
   "result": null
@@ -2571,7 +2571,7 @@
   "result": null
  },
  "sharjah-sharjah-museum-of-islamic-civilization": {
-  "bodyHash": "3fd7a21023a5",
+  "bodyHash": "ad3ef2c390c6",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-19T20:59:09.000Z",
   "result": null
@@ -2794,7 +2794,7 @@
   "result": null
  },
  "khiva-kalta-minor-minaret": {
-  "bodyHash": "3c9de4c7f7c2",
+  "bodyHash": "7770a9ca8579",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-19T20:59:14.996Z",
   "result": null
@@ -2837,7 +2837,7 @@
   "result": null
  },
  "austin-museum-of-the-weird": {
-  "bodyHash": "91f9938516ca",
+  "bodyHash": "02b597d94e88",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-19T20:59:16.328Z",
   "result": null
@@ -3330,7 +3330,7 @@
   "result": null
  },
  "austin-blanton-museum-of-art": {
-  "bodyHash": "8cf352fbc754",
+  "bodyHash": "911121865751",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-17T20:56:01.013Z",
   "result": null
@@ -3348,7 +3348,7 @@
   "result": null
  },
  "nashville-cheekwood": {
-  "bodyHash": "e9154383e446",
+  "bodyHash": "5be327aa2086",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-19T20:58:45.634Z",
   "result": {
@@ -3379,7 +3379,7 @@
   "result": null
  },
  "portland-the-grotto": {
-  "bodyHash": "0b73708dca18",
+  "bodyHash": "62ef7f8f7a64",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-19T20:58:46.093Z",
   "result": {
@@ -5725,7 +5725,7 @@
   "result": null
  },
  "selcuk-ephesus-archaeological-site": {
-  "bodyHash": "3837a34d62d7",
+  "bodyHash": "0fd643422b3b",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-19T20:59:33.293Z",
   "result": null
@@ -6780,7 +6780,7 @@
   "result": null
  },
  "seattle-pike-place-fish-market": {
-  "bodyHash": "09f87be144b8",
+  "bodyHash": "53523b31606d",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-03T21:45:30.018Z",
   "result": {
@@ -6820,7 +6820,7 @@
   "result": null
  },
  "washington-dc-baked-wired": {
-  "bodyHash": "4c7d78a87b3f",
+  "bodyHash": "fbf9d35c3838",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-03T21:45:30.744Z",
   "result": {
@@ -7262,7 +7262,7 @@
   "result": null
  },
  "khiva-itchan-kala": {
-  "bodyHash": "6f76302954fc",
+  "bodyHash": "2f947dc95d49",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-10T22:00:23.430Z",
   "result": null
@@ -7772,7 +7772,7 @@
   "result": null
  },
  "selcuk-the-temple-of-artemis": {
-  "bodyHash": "041ee58774a3",
+  "bodyHash": "eac756046c3d",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-17T20:56:05.251Z",
   "result": {
@@ -8014,7 +8014,7 @@
   "result": null
  },
  "downtown-dubai-at-the-top-burj-khalifa": {
-  "bodyHash": "8a972a732a7a",
+  "bodyHash": "be8faa38f842",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-26T21:32:08.783Z",
   "result": null
@@ -8474,7 +8474,7 @@
   "result": null
  },
  "brighton-preston-manor-and-preston-park": {
-  "bodyHash": "9ddec4446a71",
+  "bodyHash": "164418d947cf",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-03T21:43:36.071Z",
   "result": null
@@ -8764,7 +8764,7 @@
   "result": null
  },
  "manchester-people-s-history-museum": {
-  "bodyHash": "ef949f591c97",
+  "bodyHash": "59d6690c0811",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-03T21:43:42.736Z",
   "result": {
@@ -10579,13 +10579,13 @@
   "result": null
  },
  "portland-japanese-american-historical-plaza": {
-  "bodyHash": "4098e0984d6d",
+  "bodyHash": "88212ae07d78",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-11-07T22:17:28.582Z",
   "result": null
  },
  "philadelphia-elfreth-s-alley-museum": {
-  "bodyHash": "bad489d7556d",
+  "bodyHash": "cb9f7e8f46e2",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-03T21:45:16.199Z",
   "result": null
@@ -10809,7 +10809,7 @@
   }
  },
  "san-francisco-city-lights-booksellers-publishers": {
-  "bodyHash": "bc86c1ae236f",
+  "bodyHash": "3c80d412e230",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-03T21:45:19.396Z",
   "result": {
@@ -11303,7 +11303,7 @@
   "result": null
  },
  "belfast-ulster-museum": {
-  "bodyHash": "0a113ac373d5",
+  "bodyHash": "701cc22a36b8",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-10T21:58:50.915Z",
   "result": null
@@ -16441,7 +16441,7 @@
   }
  },
  "chicago-lou-mitchell-s": {
-  "bodyHash": "4b4220215cb7",
+  "bodyHash": "39c23efa09e1",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-11-07T22:17:05.671Z",
   "result": {
@@ -16809,7 +16809,7 @@
   }
  },
  "new-orleans-new-orleans-museum-of-art": {
-  "bodyHash": "9e1b1153f287",
+  "bodyHash": "ec1a7a7f4171",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-17T20:56:10.193Z",
   "result": {
@@ -20271,7 +20271,7 @@
   "result": null
  },
  "cambridge-cambridge-market-square": {
-  "bodyHash": "eff9fccf3a7b",
+  "bodyHash": "3fe630167926",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-11-07T22:16:41.410Z",
   "result": null
@@ -23329,7 +23329,7 @@
   "result": null
  },
  "selcuk-trajan-fountain": {
-  "bodyHash": "1de1de14366b",
+  "bodyHash": "d891a550c375",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-11-07T22:15:42.404Z",
   "result": null
@@ -24826,7 +24826,7 @@
   "result": null
  },
  "liverpool-st-george-s-hall": {
-  "bodyHash": "971580c929c0",
+  "bodyHash": "65a89cad3b9b",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-11-07T22:16:40.168Z",
   "result": {
@@ -31813,7 +31813,7 @@
   "result": null
  },
  "miami-talkin-tacos-brickell": {
-  "bodyHash": "9e3ed8faa5be",
+  "bodyHash": "8fa0acc4571f",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-05T18:39:53.005Z",
   "result": null

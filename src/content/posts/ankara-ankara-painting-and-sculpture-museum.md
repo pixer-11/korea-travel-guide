@@ -62,39 +62,29 @@ quickAnswer: >-
   want the rooms to yourself.
 faq:
   - q: What are the opening hours for the Ankara Painting and Sculpture Museum?
-    a: >-
-      It's open Tuesday through Sunday from 9:00 AM to 5:30 PM, and closed all
-      day Monday.
+    a: It's open Tuesday through Sunday from 9:00 AM to 5:30 PM, and closed all day Monday.
   - q: How long should I spend at the museum?
-    a: >-
-      Most visitors need 60 to 90 minutes for the permanent galleries; add extra
-      time if a temporary exhibition is on.
+    a: Most visitors need 60 to 90 minutes for the permanent galleries; add extra time if a temporary exhibition is on.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekday mornings shortly after opening tend to be calm. Weekends get busy
-      between 11am and 5pm, so avoid that window if you want fewer crowds.
+    a: Weekday mornings shortly after opening tend to be calm. Weekends get busy between 11am and 5pm, so avoid that window if you want fewer crowds.
   - q: How do I get to the museum without a car?
-    a: >-
-      Take the Ankaray or metro to Ulus station, then walk about 10-15 minutes
-      uphill into the Hacettepe district, or take a short taxi ride.
+    a: Take the metro to Ulus station (from the Ankaray line, change at Kızılay), then walk about 10-15 minutes uphill into the Hacettepe district, or take a short taxi ride.
   - q: What's nearby if I want to make a half-day of it?
-    a: >-
-      The Ankara Citadel, the Column of Julian, and old Ulus's historic streets
-      are all within easy walking distance.
+    a: The Ankara Citadel, the Column of Julian, and old Ulus's historic streets are all within easy walking distance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-24'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
 
 This is where Turkish art history actually lives, not just a stop on a checklist. The Ankara Painting and Sculpture Museum holds the country's oldest state-run collection of modern Turkish art, tracing painters and sculptors from the late Ottoman era through the founding decades of the Republic.
 
-The building itself is part of the draw. It's a grand, early-twentieth-century structure that once served as a school, and the high ceilings and long corridors give the galleries a formal, almost academic hush.
+The building itself is part of the draw. It's a grand building from the late 1920s, designed by Arif Hikmet Koyunoğlu as the headquarters of the Turkish Hearths, and the high ceilings and long corridors give the galleries a formal, almost academic hush.
 
 ## Getting there
 
-The museum sits in Hacettepe, on Türkocağı Sokak, just below Hacettepe University's main campus and a short walk from the Ulus district. If you're coming from Kızılay or the newer parts of the city, an Ankaray or Ankara Metro ride to Ulus station puts you within a 10-15 minute walk uphill.
+The museum sits in Hacettepe, on Türkocağı Sokak, just below Hacettepe University's main campus and a short walk from the Ulus district. If you're coming from Kızılay or the newer parts of the city, a metro ride to Ulus station puts you within a 10-15 minute walk uphill.
 
 Taxis are cheap and simple if you'd rather skip the incline. The streets here are steep and cobbled in places. Pair the visit with nearby Ulus landmarks like the Column of Julian or the Ankara Citadel, both an easy walk away.
 

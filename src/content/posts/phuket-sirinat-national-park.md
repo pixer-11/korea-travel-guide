@@ -1,6 +1,6 @@
 ---
 title: 'Sirinat National Park: Phuket Travel Guide (4.4★)'
-description: Sirinat National Park in Phuket's Thalang district strings together Nai Yang, Mai Khao and Nai Thon beaches with mangrove forest and the famous low-flying planes over Mai Khao's northern end, near Phuket Airport. 4.4★ (6,242 reviews). What visitors say, hours, and tips.
+description: Sirinat National Park in Phuket's Thalang district strings together Nai Yang, Mai Khao and Nai Thon beaches with mangrove forest and the famous low-flying planes over Mai Khao's southern end, near Phuket Airport. 4.4★ (6,242 reviews). What visitors say, hours, and tips.
 country: Thailand
 region: Phuket
 category: attraction
@@ -44,47 +44,24 @@ place:
 tags:
   - phuket
   - park
-quickAnswer: >-
-  Sirinat National Park in Phuket's Thalang district strings together Nai Yang,
-  Mai Khao and Nai Thon beaches with mangrove forest and the famous low-flying
-  planes over Mai Khao's northern end, near Phuket Airport. The park office and
-  main beach access are open daily 8:30am–4:30pm; go early on weekdays to beat
-  tour groups and avoid the worst of the midday heat. Budget half a day if you
-  want to combine a beach walk with the plane-spotting stretch and a look at the
-  mangrove boardwalk.
+quickAnswer: Sirinat National Park in Phuket's Thalang district strings together Nai Yang, Mai Khao and Nai Thon beaches with mangrove forest and the famous low-flying planes over Mai Khao's southern end, near Phuket Airport. The park office and main beach access are open daily 8:30am–4:30pm; go early on weekdays to beat tour groups and avoid the worst of the midday heat. Budget half a day if you want to combine a beach walk with the plane-spotting stretch and a look at the mangrove boardwalk.
 faq:
   - q: What are Sirinat National Park's opening hours?
-    a: >-
-      The park operates daily from 8:30am to 4:30pm, with no variation by day of
-      the week. Plan your beach or mangrove walk to finish before closing.
+    a: The park operates daily from 8:30am to 4:30pm, with no variation by day of the week. Plan your beach or mangrove walk to finish before closing.
   - q: Where exactly do you go for the plane-spotting photos?
-    a: >-
-      Head to the northern end of Mai Khao Beach, near the small car parks off
-      the airport perimeter road. There's no formal viewpoint, just open sand
-      along the runway approach path.
+    a: Head to the southern end of Mai Khao Beach, where it meets Nai Yang at the end of the runway, near the small car parks off the airport perimeter road. There's no formal viewpoint, just open sand along the runway approach path.
   - q: How do you get to Sirinat National Park from Phuket Airport?
-    a: >-
-      It's about a 15-20 minute drive by taxi or rented scooter from the
-      airport, since the park's northern boundary sits right against the airport
-      perimeter. Public transport doesn't serve the park directly, so
-      self-driving or a taxi is the practical option.
+    a: It's about a 15-20 minute drive by taxi or rented scooter from the airport, since the park wraps around the airport. Public transport doesn't serve the park directly, so self-driving or a taxi is the practical option.
   - q: When is the best time to visit for turtles or good weather?
-    a: >-
-      November to February is both the dry season and sea turtle nesting season
-      on Mai Khao Beach, making it the most comfortable and eventful time to go.
-      Expect roped-off nesting areas on parts of the sand during these months.
+    a: November to February is both the dry season and sea turtle nesting season on Mai Khao Beach, making it the most comfortable and eventful time to go. Expect roped-off nesting areas on parts of the sand during these months.
   - q: How can I avoid the crowds at Sirinat?
-    a: >-
-      Arrive near the 8:30am opening on a weekday, especially if you want the
-      main plane-spotting fence to yourself before tour groups arrive. For
-      guaranteed quiet, skip the fence entirely and head to Nai Thon Beach or
-      the far southern stretch of Mai Khao.
+    a: Arrive near the 8:30am opening on a weekday, especially if you want the main plane-spotting fence to yourself before tour groups arrive. For guaranteed quiet, skip the fence entirely and head to Nai Thon Beach or the far northern stretch of Mai Khao.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-01'
+updatedDate: '2027-01-01'
 ---
 
-Most people who come to Sirinat National Park are chasing one specific photo: a jetliner passing so low over the sand at Mai Khao Beach that you can read the airline's name on the fuselage. That's a real thing here, and it happens because the northern tip of the park sits directly under the final approach path into Phuket International Airport.
+Most people who come to Sirinat National Park are chasing one specific photo: a jetliner passing so low over the sand at Mai Khao Beach that you can read the airline's name on the fuselage. That's a real thing here, and it happens because the runway of Phuket International Airport ends right behind the park's beach.
 
 But the park itself is bigger and quieter than that one viral shot suggests, a protected strip of coast covering roughly 90 square kilometres of beach, casuarina trees, mangrove forest and shallow reef running along Phuket's northwest coast.
 
@@ -92,7 +69,7 @@ Sirinat combines four beaches under one park designation: Nai Yang, Mai Khao, Na
 
 ## Finding the plane-spotting spot
 
-The runway-end viewing area sits at the northern edge of Mai Khao Beach, a short walk from the small car parks off the airport perimeter road. There's no viewing platform or ticket booth, just sand, a chain-link fence in places, and a crowd checking flight-tracker apps on their phones. Planes come in low enough that you feel the engine noise before you see the aircraft clear the tree line.
+The runway-end viewing area sits at the southern end of Mai Khao Beach, a short walk from the small car parks off the airport perimeter road. There's no viewing platform or ticket booth, just sand, a chain-link fence in places, and a crowd checking flight-tracker apps on their phones. Planes come in low enough that you feel the engine noise before you see the aircraft clear the tree line.
 
 Arrivals bunch up in waves rather than a steady stream, so it pays to check a flight radar app for Phuket Airport before you drive out. Late morning and mid-afternoon tend to have more scheduled landings than the middle of the day. Bring water and a hat: there's no shade at the fence line, and the sand gets hot fast once the sun is high.
 
@@ -114,7 +91,7 @@ November through February, the park's rangers monitor sea turtle nesting sites a
 
 ## Beating the crowds at a well-known spot
 
-Sirinat is not a hidden find. It's one of Phuket's most-reviewed natural attractions, and the plane-spotting stretch in particular draws steady tour traffic, especially on weekends and around midday when tour buses tend to schedule their airport-adjacent stops. If you want the beach to yourself, aim for Nai Thon or the far end of Mai Khao rather than the main viewing point near the fence.
+Sirinat is not a hidden find. It's one of Phuket's most-reviewed natural attractions, and the plane-spotting stretch in particular draws steady tour traffic, especially on weekends and around midday when tour buses tend to schedule their airport-adjacent stops. If you want the beach to yourself, aim for Nai Thon or the northern end of Mai Khao rather than the main viewing point near the fence.
 
 Cash is still the norm at the seafood shacks and beach-chair vendors near Nai Yang; card machines are unreliable this far from the main tourist strips. There's no single ticket booth charging foreign visitors a park entry fee at every access point, so don't be surprised if some entrances feel informal, just be ready to pay a small parking fee at marked lots.
 
