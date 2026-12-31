@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: brisbane-the-commissariat-store-museum
-srcHash: 'b3779ab7f60a'
+srcHash: 'ef0244efd6e0'
 title: 'Museo The Commissariat Store: guía de viaje de Brisbane (4.5★)'
 description: 'En el 115 de William St, en pleno centro de Brisbane, el Museo The Commissariat Store ocupa un almacén de piedra levantado por presidiarios en 1829. Valoración de 4.5★ (166 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En el 115 de William St, en pleno centro de Brisbane (Brisbane City), se encuentra el Museo The Commissariat Store, instalado en un almacén de piedra que levantaron presidiarios en 1829. Sus tres plantas recorren el pasado penal y colonial de la ciudad. Solo abre de martes a viernes, de 10am a 4pm. Conviene reservarle una hora en un día laborable y completar la visita con un paseo junto al río por North Quay.
+quickAnswer: En el 115 de William St, en pleno centro de Brisbane (Brisbane City), se encuentra el Museo The Commissariat Store, instalado en un almacén de piedra que levantaron presidiarios en 1829. Sus tres plantas recorren el pasado penal y colonial de la ciudad. Solo abre de martes a viernes, de 10am a 4pm. Además, hace un descanso de unas tres semanas por Navidad y Año Nuevo (del 19 de diciembre de 2026 al 12 de enero de 2027). Conviene reservarle una hora en un día laborable y completar la visita con un paseo junto al río por North Quay.
 faq:
   - q: ¿Qué horario tiene el Museo The Commissariat Store?
-    a: Abre de martes a viernes, de 10am a 4pm, y cierra sábados, domingos y lunes, así que programe la visita en un día laborable. Los cambios en días festivos se publican en la web de la Royal Historical Society of Queensland.
+    a: Abre de martes a viernes, de 10am a 4pm, y cierra sábados, domingos y lunes, así que programe la visita en un día laborable. También cierra por Navidad y Año Nuevo (del 19 de diciembre de 2026 al 12 de enero de 2027). Los cambios en días festivos se publican en la web de la Royal Historical Society of Queensland.
   - q: ¿Cómo se llega al Museo The Commissariat Store?
     a: Se encuentra en el 115 de William St, en el centro de Brisbane (Brisbane City), cerca de North Quay. La terminal de ferris de North Quay queda a pocos minutos a pie. También puede llegar andando desde South Bank cruzando el Victoria Bridge, o desde Central Station en unos 15 minutos.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -46,7 +46,7 @@ No espere una gran sala interactiva: se trata de un museo compacto, de paneles y
 
 Este detalle del horario sorprende a muchos visitantes. El museo abre de martes a viernes, de 10am a 4pm, y cierra sábados, domingos y lunes. Quien venga a la ciudad solo un fin de semana se quedará sin verlo, salvo que añada un día laborable.
 
-Las 4pm son una hora de cierre inamovible: si quiere recorrer las tres plantas con calma, llegue como muy tarde a las 3pm. Una visita a media mañana encaja perfectamente antes de comer en el centro (CBD). El almacén es la sede de la Royal Historical Society of Queensland; consulte la web de la sociedad antes de ir para conocer los cierres en días festivos y las condiciones de entrada vigentes.
+Las 4pm son una hora de cierre inamovible: si quiere recorrer las tres plantas con calma, llegue como muy tarde a las 3pm. Una visita a media mañana encaja perfectamente antes de comer en el centro (CBD). El almacén es la sede de la Royal Historical Society of Queensland; consulte la web de la sociedad antes de ir para conocer el descanso de Navidad a enero, los cierres en días festivos y las condiciones de entrada vigentes.
 
 ## Cómo llegar a William Street
 

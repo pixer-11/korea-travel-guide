@@ -76,11 +76,11 @@ faq:
   - q: How long should I plan to spend at LiLo?
     a: The space is small and cosy, so 20–40 minutes is typical for a sit-down coffee; grab-and-go visits can be quicker.
   - q: What's the best time to visit to avoid crowds?
-    a: Weekday late mornings (around 10:30–11:30am) tend to be calmer than weekend afternoons, when nearby Amerikamura and Shinsaibashi draw heavy foot traffic.
+    a: The first hour or so after the 11am opening on weekdays tends to be calmer than weekend afternoons, when Amerikamura and Shinsaibashi draw heavy foot traffic.
   - q: What else is nearby worth combining with a visit?
-    a: Amerikamura's shops are a short walk northwest, and the Shinsaibashi-suji arcade and Dotonbori canal area are about 10–15 minutes away on foot.
+    a: The shop is in the middle of Amerikamura, so its shops are right outside, and the Shinsaibashi-suji arcade and Dotonbori canal area are about 10–15 minutes away on foot.
 aiGenerated: true
-updatedDate: '2026-10-16'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
@@ -90,20 +90,20 @@ This is a destination for people who care about how their coffee is sourced and 
 
 ## Getting there
 
-The address is 1-chōme-10-28, Nishishinsaibashi, Chuo Ward, Osaka, on the ground floor of its building. The easiest approach is on foot from **Shinsaibashi Station** (Midosuji Line, M19), which is roughly a 7–8 minute walk; alternatively, **Yotsubashi Station** (Yotsubashi Line, Y14) is about 5–7 minutes away and slightly closer to the western edge of Nishishinsaibashi. Both stations put you within Osaka's central Minami shopping district, so it's easy to fold a coffee stop into a day of browsing Amerikamura or Shinsaibashi-suji arcade, LiLo sits in the quieter residential-commercial pocket just off the main retail strips, so use a map app for the final couple of turns since it's not directly on a major thoroughfare.
+The address is 1-chōme-10-28, Nishishinsaibashi, Chuo Ward, Osaka, on the ground floor of its building. The easiest approach is on foot from **Shinsaibashi Station** (Midosuji Line, M19), which is roughly a 7–8 minute walk; alternatively, **Yotsubashi Station** (Yotsubashi Line, Y14) is about 5–7 minutes away and slightly closer to the western edge of Nishishinsaibashi. Both stations put you within Osaka's central Minami shopping district, so it's easy to fold a coffee stop into a day of browsing Amerikamura or Shinsaibashi-suji arcade, LiLo sits right in the middle of busy Amerikamura, so use a map app for the final couple of turns.
 
 ## What to see and drink
 
 LiLo's core identity is the in-house roasting, beans are roasted on-site or nearby and rotate seasonally, so ask staff what's freshest that week rather than defaulting to a house blend. The espresso-based drinks (latte, cappuccino) are well-balanced and popular with regulars, but the pour-over single origins are where the roasting quality really shows, especially if you're curious about Ethiopian or Central American lots when they're in stock.
 
-Price level sits in the moderate range for specialty coffee in Japan. Exact prices should be confirmed on-site since menus shift with bean availability. The space itself is small and cosy rather than sprawling, so this isn't the spot for a long laptop session during peak hours; mid-morning on a weekday tends to be calmer than weekend afternoons, when local coffee enthusiasts and visitors following review recommendations both show up.
+Price level sits in the moderate range for specialty coffee in Japan. Exact prices should be confirmed on-site since menus shift with bean availability. The space itself is small and cosy rather than sprawling, so this isn't the spot for a long laptop session during peak hours; just after the 11am opening on a weekday tends to be calmer than weekend afternoons, when local coffee enthusiasts and visitors following review recommendations both show up.
 
 ## When to go
 
-Given the tight footprint, aim for off-peak windows, late morning (10:30–11:30am) or mid-afternoon on weekdays, to get a seat without a wait. Weekends, especially early afternoon, draw the heaviest foot traffic since Nishishinsaibashi and neighboring Amerikamura are prime weekend wandering territory for both tourists and Osaka locals. Budget 20–40 minutes for a sit-down coffee, or less if you're grabbing a cup to continue exploring on foot.
+Given the tight footprint, aim for off-peak windows, just after the 11am opening or mid-afternoon on weekdays, to get a seat without a wait. Weekends, especially early afternoon, draw the heaviest foot traffic since Nishishinsaibashi and Amerikamura are prime weekend wandering territory for both tourists and Osaka locals. Budget 20–40 minutes for a sit-down coffee, or less if you're grabbing a cup to continue exploring on foot.
 
 ## Nearby & tips
 
-Nishishinsaibashi rewards walking: Amerikamura's boutiques and street-fashion shops are a short stroll northwest, while the covered Shinsaibashi-suji shopping arcade and the canal-side Dotonbori strip are within about 10–15 minutes on foot to the east, making LiLo a sensible caffeine stop before or after either. Because the café is compact, it's not designed for large groups, solo visitors or pairs will have an easier time finding a seat.
+Nishishinsaibashi rewards walking: Amerikamura's boutiques and street-fashion shops are all around, while the covered Shinsaibashi-suji shopping arcade and the canal-side Dotonbori strip are within about 10–15 minutes on foot to the east, making LiLo a sensible caffeine stop before or after either. Because the café is compact, it's not designed for large groups, solo visitors or pairs will have an easier time finding a seat.
 
 If you're a coffee-focused traveler, consider asking staff about their roasting philosophy or current origin lots; the depth of knowledge behind the counter is part of what has built the loyal following reflected in its review count. As with any small independent business, hours can shift around holidays, so a quick check of current opening times before heading over is worth the extra minute.

@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: fukuoka-ohori-park-japanese-garden
-srcHash: 'de15601eaffc'
+srcHash: '98694f8cb40c'
 title: 'Jardín Japonés de Ohori Park: Guía de viaje de Fukuoka (4,5★)'
 description: 'El Jardín Japonés de Ohori Park es un pequeño jardín amurallado de 0,5 hectáreas ubicado dentro del extenso Ohori Park de Fukuoka, en el distrito de Chuo. Abre de 9:00 a 18:00 de mayo a septiembre y hasta las 17:00 el resto del año. Por lo general, cierra los lunes. 4,5★ (1.353 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Jardín Japonés de Ohori Park es un pequeño jardín amurallado de 0,5 hectáreas ubicado dentro del extenso Ohori Park de Fukuoka, en el distrito de Chuo. Abre de 9:00 a 18:00 de mayo a septiembre y hasta las 17:00 el resto del año. Por lo general, cierra los lunes. Los fines de semana se llena entre las 10:00 y las 17:00, así que si llegas a las 9:00 o, de mayo a septiembre, poco después de las 17:00, disfrutarás de un paseo mucho más tranquilo por los estanques y la casa de té. La entrada es económica y conviene reservar entre 30 y 45 minutos para el recorrido, más si te detienes a tomar matcha en la casa de té.
+quickAnswer: El Jardín Japonés de Ohori Park es un pequeño jardín amurallado de 0,5 hectáreas ubicado dentro del extenso Ohori Park de Fukuoka, en el distrito de Chuo. Abre de 9:00 a 18:00 de mayo a septiembre y hasta las 17:00 el resto del año. Por lo general, cierra los lunes. Después del 31 de marzo de 2027, el jardín cierra por obras de renovación. Los fines de semana se llena entre las 10:00 y las 17:00, así que si llegas a las 9:00 o, de mayo a septiembre, poco después de las 17:00, disfrutarás de un paseo mucho más tranquilo por los estanques y la casa de té. La entrada es económica y conviene reservar entre 30 y 45 minutos para el recorrido, más si te detienes a tomar matcha en la casa de té.
 faq:
   - q: ¿Cuál es el horario del Jardín Japonés de Ohori Park?
     a: De mayo a septiembre, el jardín abre de 9:00 a 18:00 y la última entrada es a las 17:45. De octubre a abril, abre de 9:00 a 17:00 y la última entrada es a las 16:45. Cierra los lunes, o los martes si el lunes es festivo, y del 29 de diciembre al 3 de enero.
@@ -36,7 +36,7 @@ El diseño premia el paseo pausado más que el recorrido rápido. A medida que a
 - Pinos cuidadosamente podados, azaleas y arces que van cambiando la paleta del jardín según la estación
 - Linternas de piedra y una zona de arena rastrillada cerca del rincón más apartado del jardín
 
-En primavera, los senderos se llenan del color de las azaleas; en otoño, los arces cercanos a la casa de té adquieren un intenso rojo. Ambas estaciones atraen a más visitantes, así que conviene combinarlas con una visita temprana.
+En primavera, los senderos se llenan del color de las azaleas; en otoño, los arces cercanos a la casa de té adquieren un intenso rojo. Ambas estaciones atraen a más visitantes, así que conviene combinarlas con una visita temprana. Después del 31 de marzo de 2027, el jardín cierra por renovación, a la vez que se realizan las obras del nuevo museo de arte prefectural contiguo.
 
 ## Cómo llegar
 

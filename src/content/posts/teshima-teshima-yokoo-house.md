@@ -19,33 +19,26 @@ gallery:
     license: "foursquare"
     source: "https://foursquare.com/v/514fda37e4b06eb4c02ed7ed"
 place:
-  id: "ChIJJ2CLznjzUzURbRXEiaNyGxY"
-  name: "Teshima Yokoo House"
-  address: "2359 Teshimaieura, Tonosho, Shozu District, Kagawa 761-4661, Japan"
+  id: ChIJJ2CLznjzUzURbRXEiaNyGxY
+  name: Teshima Yokoo House
+  address: 2359 Teshimaieura, Tonosho, Shozu District, Kagawa 761-4661, Japan
   rating: 4.2
   userRatingsTotal: 573
-  googleMapsUrl: "https://maps.google.com/?cid=1592992939922167149&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=1592992939922167149&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 34.4868634
   lng: 134.0596034
-  phone: "+81 879-68-3555"
-  openingHours:
-    - "Monday: 10:00 AM – 4:00 PM"
-    - "Tuesday: Closed"
-    - "Wednesday: 10:00 AM – 4:00 PM"
-    - "Thursday: 10:00 AM – 4:00 PM"
-    - "Friday: 10:00 AM – 4:00 PM"
-    - "Saturday: 10:00 AM – 4:00 PM"
-    - "Sunday: 10:00 AM – 4:00 PM"
+  phone: +81 879-68-3555
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - "teshima"
   - "hidden gem"
-quickAnswer: Teshima Yokoo House is a former private house in Ieura, the port village on Teshima, turned into a gallery for the artist Tadanori Yokoo. It's a few minutes' walk from Ieura Port and takes about an hour. It opens 10am–4pm and closes on Tuesdays, but the hours shift through the year, so check Benesse Art Site's official page before you book a ferry.
+quickAnswer: Teshima Yokoo House is a former private house in Ieura, the port village on Teshima, turned into a gallery for the artist Tadanori Yokoo. It's a few minutes' walk from Ieura Port and takes about an hour. It opens 10am–5pm from March to September and 10am–4pm from October to February. It closes on Tuesdays, and on Wednesdays and Thursdays too from December to February, so check Benesse Art Site's official page before you book a ferry.
 faq:
   - q: How do I get to Teshima Yokoo House?
     a: Take a boat to Ieura Port on Teshima from Takamatsu, Uno Port, Miyanoura on Naoshima or Tonosho on Shodoshima. The house is a few minutes' walk from the Ieura quay, up into the village lanes. Departures are few, so check the timetable for your travel date.
   - q: Which days is it closed?
-    a: It opens 10am–4pm and closes on Tuesdays. Hours and closing days change through the year, especially in winter and during the Setouchi Triennale, so check the Benesse Art Site Naoshima official website for your month.
+    a: It closes on Tuesdays, and from December to February on Wednesdays and Thursdays too. It opens 10am–5pm from March to September and 10am–4pm from October to February. Hours can also change during the Setouchi Triennale, so check the Benesse Art Site Naoshima official website for your month.
   - q: How long should I spend there?
     a: About 45 minutes to an hour covers the paintings, the garden, the mirrored waterfall-postcard tower and the toilet installation. Leave extra time for the walk back to Ieura Port before your ferry.
   - q: Can I combine it with the Teshima Art Museum in one day?
@@ -54,6 +47,7 @@ faq:
     a: In parts of the house, yes, since it's an old Japanese home. Shoes that slip on and off easily make it simpler. Follow the staff's directions on shoes and photography, as the rules change from room to room.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 Ieura is a working village of narrow lanes, tiled roofs and small fishing boats tied up at the quay. Most people step off the ferry and go straight to the rental counter or the bus stop. A few minutes up the lanes, one old house has been taken apart and put back together as a painter's fever dream. That's Teshima Yokoo House.
@@ -119,6 +113,6 @@ A workable order is Yokoo House on arrival or just before your boat out, since i
 
 ## Days and seasons to watch
 
-It opens 10am to 4pm and closes on Tuesdays. Don't treat that as fixed. Benesse venues on Teshima change their schedules through the year, and in the colder months several close on more weekdays. They also open specially for the Setouchi Triennale.
+It opens 10am to 5pm from March to September and 10am to 4pm from October to February, and it closes on Tuesdays. From December to February it closes on Wednesdays and Thursdays too. They also open specially for the Setouchi Triennale.
 
 Check the official site for the month you're travelling, and line it up with the closing days of the Teshima Art Museum, because a missed closure can waste the whole crossing. Outside Triennale years, the house stays fairly quiet: a low-key stop that many island-hoppers skip on their way somewhere else.

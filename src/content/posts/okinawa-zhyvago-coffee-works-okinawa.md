@@ -40,32 +40,17 @@ tags:
 quickAnswer: Zhyvago Coffee Works Okinawa is an industrial-chic specialty coffee shop in Mihama, Chatan (right by American Village) with a beach-facing terrace and a 4.6 rating from over 1,000 reviews. Go for espresso drinks and pastries in the late afternoon to catch sunset over the East China Sea, and expect a mid-range price tier (¥¥). Pair it with a stroll around American Village's shops and the Sunset Beach boardwalk.
 faq:
   - q: How do I get to Zhyvago Coffee Works Okinawa without a car?
-    a: >-
-      There's no train service to this part of Okinawa, so a taxi or bus
-      connection from Naha is needed if you don't rent a car. A taxi from Naha
-      or the airport takes roughly 30-40 minutes; renting a car is the most
-      flexible option for exploring Chatan.
+    a: There's no train service to this part of Okinawa, so a taxi or bus connection from Naha is needed if you don't rent a car. A taxi from Naha or the airport takes roughly 30-40 minutes; renting a car is the most flexible option for exploring Chatan.
   - q: What's the best time to visit for the ocean view?
-    a: >-
-      Late afternoon to early evening, timed for sunset over the East China Sea
-      from the terrace. Mornings are calmer if you just want a quiet coffee
-      without crowds.
+    a: Late afternoon to early evening, timed for sunset over the East China Sea from the terrace. Mornings are calmer if you just want a quiet coffee without crowds.
   - q: How long should I plan to stay?
-    a: >-
-      Most visitors spend 30-60 minutes for coffee and a pastry, longer if
-      claiming terrace seating around sunset when it gets busy.
+    a: Most visitors spend 30-60 minutes for coffee and a pastry, longer if claiming terrace seating around sunset when it gets busy.
   - q: Is it expensive?
-    a: >-
-      It sits at a moderate price level (¥¥) for Japan — pricier than a
-      convenience-store coffee but in line with specialty café pricing, not a
-      luxury splurge.
+    a: It sits at a moderate price level (¥¥) for Japan — pricier than a convenience-store coffee but in line with specialty café pricing, not a luxury splurge.
   - q: What else is nearby?
-    a: >-
-      American Village (shops, restaurants, the Ferris wheel) is right next
-      door, and Sunset Beach is a short walk away, making it easy to combine
-      coffee with a beach or shopping stop.
+    a: American Village (shops and restaurants) is right next door, and Sunset Beach is a short walk away, making it easy to combine coffee with a beach or shopping stop.
 aiGenerated: true
-updatedDate: '2026-10-15'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -76,7 +61,7 @@ It's the kind of place locals bring visitors precisely because it doesn't feel l
 
 ## Getting there
 
-The shop sits at 9-46 Mihama, Chatan, in the Nakagami District, inside the Distortion Seaside Building on the ground floor. This puts it squarely in and around American Village, Chatan's sprawling waterfront entertainment complex of shops, restaurants, and the landmark Ferris wheel (Sky Max Café). Okinawa has no rail line reaching this part of the island, so a rental car or taxi from Naha is the practical option, figure roughly 30-40 minutes by car from central Naha or Naha Airport depending on traffic, heading north up Route 58.
+The shop sits at 9-46 Mihama, Chatan, in the Nakagami District, inside the Distortion Seaside Building on the ground floor. This puts it squarely in and around American Village, Chatan's sprawling waterfront entertainment complex of shops and restaurants. Okinawa has no rail line reaching this part of the island, so a rental car or taxi from Naha is the practical option, figure roughly 30-40 minutes by car from central Naha or Naha Airport depending on traffic, heading north up Route 58.
 
 If you're staying in the Chatan/Mihama resort strip already, it's a walkable addition to an evening out. Parking is available around American Village, though spots near the water fill up fast on weekends and during sunset hours.
 
@@ -94,7 +79,7 @@ Rainy or windy days (Okinawa sees a typhoon season roughly June through October)
 
 ## Nearby & tips
 
-American Village is immediately around the corner, so a coffee stop pairs naturally with browsing its shops, the Ferris wheel, and its cluster of restaurants and bars. Sunset Beach, a public beach right along the same stretch of coast, is a short walk away and worth combining with your visit if you want to actually get in the water rather than just look at it.
+American Village is immediately around the corner, so a coffee stop pairs naturally with browsing its shops and its cluster of restaurants and bars. Sunset Beach, a public beach right along the same stretch of coast, is a short walk away and worth combining with your visit if you want to actually get in the water rather than just look at it.
 
 Because the café faces the sea directly, ask for terrace seating if it's available. It's the reason to choose this spot over any other coffee bar in Chatan. Cash and card are both generally accepted at cafés of this size in Japan, but carrying some cash is still sensible in case of card system outages, which occasionally happen at smaller Okinawan businesses.
 

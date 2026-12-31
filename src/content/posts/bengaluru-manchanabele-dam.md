@@ -47,7 +47,7 @@ quickAnswer: >-
   public transport doesn't reach the dam itself.
 faq:
   - q: How do I get to Manchanabele Dam from Bengaluru?
-    a: Drive via Magadi Road and Kumbalgodu to SH 85, roughly 40km and 1–1.5 hours from central Bengaluru. There's no direct public transport, so a car, cab, or bike is the practical option.
+    a: Drive via Magadi Road, or via Mysore Road and Kumbalgodu, to SH 85, roughly 40km and 1–1.5 hours from central Bengaluru. There's no direct public transport, so a car, cab, or bike is the practical option.
   - q: Is there an entry fee or fixed timing?
     a: No formal ticket or gate. The site is open 24 hours daily. That also means no lifeguards or facilities, so visit during daylight and bring your own water and snacks.
   - q: When is the best time to visit for views or birdwatching?
@@ -58,7 +58,7 @@ faq:
     a: It's not advisable. Slippery rocks and currents near the reservoir have led to accidents. Enjoy the view from solid ground rather than entering the water.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -69,7 +69,7 @@ It isn't dramatic in the way a big hydroelectric dam is. It's modest, low-key, a
 
 ## Getting there
 
-The dam sits off SH 85 near Manchanabele village, roughly 40km from central Bengaluru, past Kumbalgodu and Magadi Road. Expect around 1 to 1.5 hours by car depending on traffic on the Bengaluru–Magadi stretch.
+The dam sits off SH 85 near Manchanabele village, roughly 40km from central Bengaluru, reached past Kumbalgodu on Mysore Road or by way of Magadi Road. Expect around 1 to 1.5 hours by car depending on traffic on the Bengaluru–Magadi stretch.
 
 There's no direct bus or train to the dam itself, so this is a drive-it-yourself or cab trip. Many visitors combine it with Savandurga hills or Manchinbele village stays, since the roads overlap.
 

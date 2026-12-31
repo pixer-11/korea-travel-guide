@@ -65,7 +65,7 @@ faq:
     a: It stays relatively under-the-radar for tourists. Weekday mornings before 9am are calmest; weekends and Ramadan season bring the biggest crowds.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 ## A market that plays by its own rules
 
@@ -96,7 +96,7 @@ Downstairs, the fabric and spice sections are worth a slow walk even if you're n
 
 The market sits right by Paya Lebar MRT station, a short walk from Exit E or the connected Paya Lebar Quarter mall.
 
-If you're coming from Dempsey Hill, factor in the crosstown trip: a taxi or ride-share is more direct than public transport if you're short on time. Many visitors pair it with a wander through the surrounding Geylang Serai neighbourhood, including the nearby Malay Village site and Wisma Geylang Serai.
+If you're coming from Dempsey Hill, factor in the crosstown trip: a taxi or ride-share is more direct than public transport if you're short on time. Many visitors pair it with a wander through the surrounding Geylang Serai neighbourhood, including the former Malay Village site nearby and Wisma Geylang Serai.
 
 ## When to go
 

@@ -63,7 +63,7 @@ tags:
 quickAnswer: The D.T. Suzuki Museum in Kanazawa's Hondamachi district is dedicated to the Zen Buddhist scholar D.T. Suzuki, who was born in the city. It's usually open Tuesday to Sunday from 9:30am to 5pm, and weekends stay busy from 10am to 5pm, so an early weekday visit gets you the water mirror garden in near-silence. Budget 45–75 minutes; it pairs easily with Kenroku-en and Kanazawa Castle Park nearby.
 faq:
   - q: What are the D.T. Suzuki Museum's opening hours?
-    a: Tuesday to Sunday from 9:30am to 5pm, with last admission at 4:30pm. It's closed on Mondays unless Monday is a public holiday, when it closes on the next weekday instead. The annual New Year break runs from 28 December to 4 January inclusive.
+    a: Tuesday to Sunday from 9:30am to 5pm, with last admission at 4:30pm. It's closed on Mondays unless Monday is a public holiday, when it closes on the next weekday instead. The annual New Year break runs from 28 December to 4 January inclusive. In 2027 the museum also closes to change its displays from 19 April until late April.
   - q: When is the quietest time to visit?
     a: Weekday mornings, especially Wednesday right after the 9:30am opening. Weekends stay busy from 10am to 5pm, so avoid that window if you want the Contemplative Space to yourself.
   - q: How long should I spend at the museum?
@@ -74,7 +74,7 @@ faq:
     a: Daisetsu Teitaro Suzuki was a Kanazawa-born scholar who introduced Zen Buddhism to Western audiences through his writing. The museum, designed by architect Yoshio Taniguchi, was built in his honor near his birthplace.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -99,7 +99,7 @@ It's compact, so allow 45 minutes to an hour inside. Add extra time if you want 
 
 ## When to go
 
-The museum usually opens Tuesday to Sunday from 9:30am to 5pm, with last admission at 4:30pm. If Monday is a public holiday, the museum closes on the next weekday instead. It closes every year from 28 December to 4 January inclusive. Weekends draw the steadiest crowds, especially from 10am to 5pm, so if quiet matters to you, aim for a weekday.
+The museum usually opens Tuesday to Sunday from 9:30am to 5pm, with last admission at 4:30pm. If Monday is a public holiday, the museum closes on the next weekday instead. It closes every year from 28 December to 4 January inclusive, and in 2027 an exhibition change also shuts it from 19 April until late April. Weekends draw the steadiest crowds, especially from 10am to 5pm, so if quiet matters to you, aim for a weekday.
 
 Early morning on a Wednesday, right after opening, is your best shot at having the Contemplative Space nearly to yourself. Overcast days work particularly well here. The flat light makes the water mirror even stiller, and the concrete walls lose their glare.
 

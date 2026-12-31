@@ -53,7 +53,7 @@ faq:
   - q: When is the quietest time to visit Oxford Botanic Garden?
     a: The first hour, 10am–11am, is the quietest on both weekdays and weekends. Try to avoid weekend afternoons from noon, the busiest stretch.
   - q: What are the opening hours?
-    a: The garden normally opens daily at 10am and closes at 4pm from November to February, 5pm in March, April, September and October, and 6pm from May to August. Last admission is one hour before closing.
+    a: The garden normally opens daily at 10am and closes at 4pm from November to February, 5pm in March, April, September and October, and 6pm from May to August. Last admission is one hour before closing. It takes a Christmas and New Year break (23 December 2026 to 1 January 2027).
   - q: How do I get there from Oxford railway station?
     a: Walk about 25–30 minutes east along Queen Street and the High Street to Rose Lane, or take a bus along the High Street to the Magdalen College stop.
   - q: How long should I spend there?
@@ -62,7 +62,7 @@ faq:
     a: Magdalen College is directly opposite and punt hire is at Magdalen Bridge. Christ Church Meadow is across Rose Lane.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Through the Danby Gateway
@@ -83,7 +83,7 @@ Tolkien also walked here. His favourite tree, a black pine, stood in the garden 
 
 ## Timing and getting there
 
-It normally opens daily at 10am and closes at 4pm from November to February, 5pm in March, April, September and October, and 6pm from May to August. Last admission is one hour before closing. The quietest hour, weekday or weekend, is **10am–11am**. Avoid weekend afternoons from **noon** if you can, as that's when the glasshouses fill and the narrow paths between beds slow to single file.
+It normally opens daily at 10am and closes at 4pm from November to February, 5pm in March, April, September and October, and 6pm from May to August. Last admission is one hour before closing. It takes a Christmas and New Year break (23 December 2026 to 1 January 2027). The quietest hour, weekday or weekend, is **10am–11am**. Avoid weekend afternoons from **noon** if you can, as that's when the glasshouses fill and the narrow paths between beds slow to single file.
 
 An unhurried loop takes 60 to 90 minutes, or longer if you read the labels. Getting there:
 

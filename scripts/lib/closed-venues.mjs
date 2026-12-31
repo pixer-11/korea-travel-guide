@@ -14,6 +14,7 @@ export const CLOSED_VENUES = [
   { country: 'Kazakhstan', match: /\b(?:big|great|large|bolshoe|ulken) almat(?:y|insk\w*)(?: \w+)? (?:lake|ozero|kol)\b/i, why: 'the road is closed to private cars and the shore is off limits' },
   { country: 'Kazakhstan', match: /\bfirst president\b.*\bpark\b|\bpark\b.*\bfirst president\b/i, until: '2027-06-01', why: 'the park is closed for rebuilding until spring 2027' },
   { country: 'Kazakhstan', match: /\bnur[- ]?alem\b|\bmuseum of future energy\b|\bfuture energy museum\b/i, why: 'the museum has taken no visitors since December 2024' },
+  { country: 'United Arab Emirates', match: /\bpalm fountain\b|\bfountain at the pointe\b|^the pointe\b/i, why: 'the fountain closed on 15 May 2023 and The Pointe is being redeveloped (gulfnews.com, thenationalnews.com)' },
 ];
 
 /** Why this venue cannot be visited on `today` (YYYY-MM-DD), or null. */

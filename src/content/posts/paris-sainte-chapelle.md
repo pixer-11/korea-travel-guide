@@ -50,14 +50,14 @@ faq:
   - q: When is the quietest time to visit?
     a: It's quietest from 9am to 10am on weekdays and busy from 1pm to 3pm, while weekends get heavy between 1pm and 5pm. From April to September, 5pm on a weekday is also a quiet time to arrive. A weekday morning arrival is the safest bet to avoid the worst of it. Sainte-Chapelle opens daily from 9am to 5pm from 1 October to 31 March and from 9am to 7pm from 1 April to 30 September, with last admission at 4:30pm and 6:30pm respectively. It closes on 1 January, 1 May and 25 December.
   - q: How much does it cost and do I need to book ahead?
-    a: Check current prices on the official site before going, as they change; a combined ticket with the Conciergerie next door is usually available. Booking a timed slot online is strongly recommended over walking up. Groups of eight or more must book in advance.
+    a: Check current prices on the official site before going, as they change; a combined ticket with the Conciergerie next door is usually available, though not while the Conciergerie is closed for works (its reopening is planned for January 2027). Booking a timed slot online is strongly recommended over walking up. Groups of eight or more must book in advance.
   - q: How long should I spend there?
     a: Most visitors need 45 minutes to an hour, including the security check at the shared courtyard entrance with the Palais de Justice.
   - q: What's nearby if I want to combine the visit?
     a: The Conciergerie is next door in the same complex, and Notre-Dame Cathedral is a short walk east across the island.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 ## What you're actually looking at
 
@@ -77,7 +77,7 @@ Sainte-Chapelle shares its courtyard with the Palais de Justice, so there's an a
 - Buy timed tickets online in advance; the on-site queue for walk-ups can run 45+ minutes in season
 - Groups of eight or more must book ahead
 
-A combined ticket with the neighbouring Conciergerie is usually available and worth it if you're visiting both on the same day.
+A combined ticket with the neighbouring Conciergerie is usually available and worth it if you're visiting both on the same day, but it is suspended while the Conciergerie is closed for works (reopening planned for January 2027).
 
 ## When to actually see the glass
 

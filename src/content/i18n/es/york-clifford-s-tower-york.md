@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: york-clifford-s-tower-york
-srcHash: '0b3fdf14b1c2'
+srcHash: 'd18b092f8301'
 title: 'Clifford''s Tower: guía de viaje de York (4.3★)'
 description: Sobre un montículo de hierba junto a Tower Street, en York, se alza Clifford's Tower, torre del homenaje de piedra del siglo XIII situada a pocos minutos a pie de The Shambles y del Jorvik. Con una valoración de 4.3★ (6,178 reseñas), aquí encontrará qué opinan los visitantes, el horario y consejos útiles.
 quickAnswer: Clifford's Tower es una torre del homenaje de piedra del siglo XIII que corona un montículo de hierba junto a Tower Street, en York, a pocos minutos a pie de The Shambles y del Jorvik. Abre todos los días a las 10am y cierra a las 5pm (a las 4pm en invierno). El momento más tranquilo es entre semana, de 10am a 11am. Conviene evitar las tardes de fin de semana, de 12pm a 5pm, que es cuando más gente acude. Calcule alrededor de una hora para subir el montículo, recorrer el interior de la torre y contemplar la ciudad desde la terraza de la azotea.
@@ -67,4 +67,4 @@ La visita puede combinarse con varios lugares cercanos:
 - **York Castle Museum**, justo al otro lado del Eye of York, con reconstrucciones de calles victorianas y la antigua prisión de deudores
 - **Jorvik Viking Centre**, en Coppergate, a un par de minutos a pie
 - **The Shambles**, a unos diez minutos hacia el norte por las callejuelas medievales
-- **Fairfax House**, en Castlegate, una casa georgiana restaurada
+- **Fairfax House**, en Castlegate, una casa georgiana restaurada (cerrada del 4 al 29 de enero de 2027)

@@ -52,7 +52,7 @@ tags:
 quickAnswer: Kyoto National Museum sits in Higashiyama Ward, a short walk from Sanjusangendo and the Toyokuni Shrine, and holds one of Japan's major collections of Buddhist sculpture, calligraphy and metalwork. Collection exhibitions run from 9:30am to 5pm, until 8pm on Fridays, with admission ending half an hour before closing. Special exhibition hours vary, and garden-only days run from 9:30am to 5pm. The museum usually closes on Mondays and is busiest on weekends between 10am and 5pm, so try Friday from 5pm to 6pm during a collection exhibition. Budget two to three hours for the collection or a special exhibition.
 faq:
   - q: What are the opening hours for Kyoto National Museum?
-    a: Collection exhibitions run Tuesday to Sunday from 9:30am to 5pm, with last admission at 4:30pm, and until 8pm on Fridays, with last admission at 7:30pm. Special exhibition hours vary. When Monday is a national holiday, the museum opens on Monday and closes on Tuesday instead. From 24 March to 18 April 2027 only the gardens and outdoor exhibits are open, from 9:30am to 5pm, with last admission at 4:30pm.
+    a: Collection exhibitions run Tuesday to Sunday from 9:30am to 5pm, with last admission at 4:30pm, and until 8pm on Fridays, with last admission at 7:30pm. Special exhibition hours vary. When Monday is a national holiday, the museum opens on Monday and closes on Tuesday instead. It also closes over New Year (28 December 2026 to 1 January 2027). From 24 March to 18 April 2027 only the gardens and outdoor exhibits are open, from 9:30am to 5pm, with last admission at 4:30pm. The exhibition galleries also close for re-installation from 31 May to 7 June 2027.
   - q: When is the quietest time to visit?
     a: Fridays between 5pm and 6pm are calmest during collection exhibitions. The galleries stay open until 8pm on those Fridays.
   - q: When should I avoid going?
@@ -63,7 +63,7 @@ faq:
     a: Sanjusangendo, with its hall of a thousand Kannon statues, is directly across the street. Kiyomizu-dera is a further uphill walk through the Higashiyama district if you have a full day.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 ---
 
 Cross the Shichijo-dori intersection in Higashiyama and the museum announces itself with the red-brick facade of the Meiji Kotokan from 1895, standing beside the newer Heisei Chishinkan Wing where the permanent collection actually lives. The Meiji Kotokan has been closed since 2015 in preparation for seismic upgrades. The contrast is the first thing worth noticing: French Renaissance-style brick on one side, a low glass-and-stone Yoshio Taniguchi building on the other.
@@ -95,7 +95,7 @@ Give yourself ten minutes outside before joining the ticket queue. The garden be
 
 This is a very popular stop on the Higashiyama temple circuit, not a quiet back-street find, and it fills up accordingly on weekends. The museum's own patterns show the crush lands between 10am and 5pm on Saturdays and Sundays, exactly when most tour groups and day-trippers are working through the neighbourhood.
 
-Collection exhibitions run from 9:30am to 5pm, except Friday when hours stretch to 8pm, with last admission half an hour before closing. Friday from 5pm to 6pm is the quietest hour during collection exhibitions. Special exhibition hours vary. The museum closes on Mondays unless Monday is a national holiday, in which case it closes on Tuesday instead. From 24 March to 18 April 2027 only the gardens and outdoor exhibits are open, from 9:30am to 5pm, with last admission at 4:30pm.
+Collection exhibitions run from 9:30am to 5pm, except Friday when hours stretch to 8pm, with last admission half an hour before closing. Friday from 5pm to 6pm is the quietest hour during collection exhibitions. Special exhibition hours vary. The museum closes on Mondays unless Monday is a national holiday, in which case it closes on Tuesday instead. From 24 March to 18 April 2027 only the gardens and outdoor exhibits are open, from 9:30am to 5pm, with last admission at 4:30pm. The exhibition galleries also close for re-installation from 31 May to 7 June 2027.
 
 ## The museum cafe and garden benches
 

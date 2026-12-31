@@ -79,11 +79,11 @@ faq:
     a: It's closed all day Monday. Tuesday through Sunday it's open 9am to 8pm.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-20'
+updatedDate: '2027-01-01'
 ---
 You smell it before you see it: warm sugar, roasted hazelnut, and the faint bitterness of espresso drifting out from under the arcade at Piazza Castello. Step through the door of Baratti & Milano and the noise of the square drops away instantly, replaced by the click of spoons on saucers and the soft murmur of a room that hasn't changed its manners in over a century.
 
-Gilt mirrors run floor to ceiling, brass fittings catch the light from etched-glass lamps, and the marble-topped counter glows under a row of chandeliers. This isn't a café dressed up to look historic, it opened in 1873 and has been serving Torinesi ever since, tucked at the entrance to the Galleria Subalpina, one of the city's great 19th-century glass-roofed arcades.
+Gilt mirrors run floor to ceiling, brass fittings catch the light from etched-glass lamps, and the marble-topped counter glows under a row of chandeliers. This isn't a café dressed up to look historic, it opened in 1875 and has been serving Torinesi ever since, tucked at the entrance to the Galleria Subalpina, one of the city's great 19th-century glass-roofed arcades.
 
 ## Why it's worth your time
 

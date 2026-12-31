@@ -1,24 +1,24 @@
 ---
 lang: es
 slug: makassar-balla-lompoa-museum
-srcHash: '99d9e4aabdf7'
+srcHash: '69b844667383'
 title: 'Museo Balla Lompoa: guía de viaje de Makassar (4.5★)'
-description: 'El Museo Balla Lompoa se encuentra en Sungguminasa, a unos 30-40 minutos al sur del centro de Makassar, en el regencia de Gowa, y abre todos los días de 8:00 a 16:00. 4.5★ (2,324 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: El Museo Balla Lompoa se encuentra en Sungguminasa, a unos 30-40 minutos al sur del centro de Makassar, en el regencia de Gowa, y abre todos los días de 8:00 a 16:00. Conviene reservar una hora para ver las regalías reales de Gowa y el propio palacio de estilo bugis-makassar, construido sobre pilotes. Si prefiere tener las salas para usted solo, vaya un día laborable por la mañana. Puede combinarlo con el cercano cementerio real de Gowa para completar una salida de medio día fuera de la ciudad.
+description: 'El Museo Balla Lompoa se encuentra en Sungguminasa, a unos 30-40 minutos al sur del centro de Makassar, en el regencia de Gowa, y abre de lunes a jueves de 8:00 a 13:00, con horario reducido los viernes y sábados, y cierra los domingos. 4.5★ (2,324 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: El Museo Balla Lompoa se encuentra en Sungguminasa, a unos 30-40 minutos al sur del centro de Makassar, en el regencia de Gowa, y abre de lunes a jueves de 8:00 a 13:00, con horario reducido los viernes y sábados, y cierra los domingos. Conviene reservar una hora para ver las regalías reales de Gowa y el propio palacio de estilo bugis-makassar, construido sobre pilotes. Si prefiere tener las salas para usted solo, vaya un día laborable por la mañana. Puede combinarlo con el cercano cementerio real de Gowa para completar una salida de medio día fuera de la ciudad.
 faq:
   - q: ¿Cómo se llega al Museo Balla Lompoa desde el centro de Makassar?
     a: Se encuentra en Sungguminasa, en el regencia de Gowa, a unos 10-12 km al sur del centro. Un trayecto en Grab o Gojek toma aproximadamente 30-40 minutos según el tráfico. También circulan angkot públicos desde la terminal de Mallengkeri, aunque requieren hacer trasbordo.
   - q: ¿Cuánto tiempo debo reservar para la visita?
     a: Con una hora es suficiente para ver el salón real, la colección de regalías y la vitrina de la corona. Se combina bien con el cercano cementerio real de Gowa para hacer una salida de medio día.
   - q: ¿Cuál es el horario de apertura?
-    a: El museo abre todos los días de 8:00 a 16:00, sin día de cierre indicado, aunque conviene confirmarlo localmente, ya que el horario puede variar en días festivos.
+    a: El portal nacional de turismo de Indonesia indica de 8:00 a 13:00 de lunes a jueves, de 8:00 a 11:00 los viernes y de 8:00 a 12:00 los sábados, con cierre los domingos y festivos nacionales. Otros horarios publicados llegan hasta las 16:00 todos los días, así que lo más seguro es ir un día laborable por la mañana.
   - q: ¿Hay que pagar entrada?
     a: Sí, se cobra una pequeña tarifa de entrada en la puerta, generalmente en efectivo, así que conviene llevar billetes pequeños de rupias.
   - q: ¿Cuál es el mejor momento para visitarlo y evitar aglomeraciones?
-    a: Las mañanas entre semana suelen ser más tranquilas, ya que el museo es bastante conocido localmente y a veces recibe grupos escolares; los fines de semana pueden traer más visitantes.
+    a: Las mañanas entre semana suelen ser más tranquilas, ya que el museo es bastante conocido localmente y a veces recibe grupos escolares; los sábados pueden traer más visitantes.
 ---
 
-Balla Lompoa significa "casa grande" en makasar, y eso es precisamente lo que uno encuentra al llegar: un palacio de madera elevado sobre robustos pilotes de concreto, pintado de amarillo pálido, coronado por un tejado escalonado y pronunciado que delata su origen como arquitectura real bugis-makassar, y no como una construcción pensada de origen para ser museo. Fue la residencia de los últimos reyes y reinas de Gowa antes de convertirse en museo, y el propio edificio constituye una pieza tan importante como cualquiera de las que se exhiben en las vitrinas.
+Balla Lompoa significa "casa grande" en makasar, y eso es precisamente lo que uno encuentra al llegar: un palacio de madera elevado sobre pilotes, pintado de amarillo pálido, coronado por un tejado escalonado y pronunciado que delata su origen como arquitectura real bugis-makassar, y no como una construcción pensada de origen para ser museo. Fue la residencia de los últimos reyes y reinas de Gowa antes de convertirse en museo, y el propio edificio constituye una pieza tan importante como cualquiera de las que se exhiben en las vitrinas.
 
 Se accede a la planta principal subiendo una amplia escalinata central, tal como lo haría tradicionalmente un invitado de la casa real. Debajo, el espacio abierto entre los pilotes se mantiene fresco y ventilado, recordando que se trataba de un hogar en pleno funcionamiento y no de un monumento concebido para ser exhibido.
 
@@ -47,7 +47,7 @@ Esta pieza se trata menos como un artefacto de museo y más como un símbolo tod
 
 Antes de concentrarse en las vitrinas, conviene dar una vuelta pausada por el salón principal. Las vigas de madera, los ensambles y la distribución de las habitaciones siguen los principios tradicionales de la casa bugis-makassar, donde el hogar se organiza en torno a ideas de estatus y cosmología, y no solo por criterios de comodidad.
 
-Los techos son más bajos de lo que uno esperaría de un "palacio", y las habitaciones resultan compactas, a escala humana. Vale la pena detenerse en este punto, ya que la mayoría de los visitantes pasa de largo junto a la arquitectura para llegar directamente a las regalías, y se pierde el hecho de que el edificio es anterior y más significativo que cualquier objeto individual que contenga.
+Los techos son más bajos de lo que uno esperaría de un "palacio", y las habitaciones resultan compactas, a escala humana. Vale la pena detenerse en este punto, ya que la mayoría de los visitantes pasa de largo junto a la arquitectura para llegar directamente a las regalías, y se pierde que la propia casa, construida en 1935 y 1936, importa tanto como cualquier objeto individual que contiene.
 
 **Visitar como invitado, no como turista**
 
@@ -62,4 +62,4 @@ Vista de forma recatada, como en cualquier sitio cultural o religioso de Indones
 
 Balla Lompoa rara vez requiere más de una hora, por lo que combina de manera natural con otros lugares del regencia de Gowa, en lugar de constituir una salida de día completo por sí solo. El cementerio real de los sultanes de Gowa, donde se encuentra la tumba del sultán Hasanuddin, está a poca distancia en coche y aporta contexto a los nombres que se acaban de ver en los rótulos del museo.
 
-Si el tiempo es limitado, una hora en el museo más una parada en el cementerio conforman un ordenado recorrido de medio día antes de regresar a Makassar para almorzar. Lo ideal es ir un día laborable por la mañana: el museo es bastante conocido localmente y reciben visitas de grupos escolares, de modo que las mañanas, antes de que lleguen los autobuses turísticos, suelen ser más tranquilas que las tardes de fin de semana.
+Si el tiempo es limitado, una hora en el museo más una parada en el cementerio conforman un ordenado recorrido de medio día antes de regresar a Makassar para almorzar. Lo ideal es ir un día laborable por la mañana: el museo es bastante conocido localmente y reciben visitas de grupos escolares, de modo que las primeras horas de la mañana, antes de que lleguen los autobuses turísticos, suelen ser las más tranquilas.

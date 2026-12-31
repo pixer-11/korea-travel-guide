@@ -54,33 +54,20 @@ quickAnswer: >-
   transport inside the park itself is minimal.
 faq:
   - q: How do I get to Sai Kung East Country Park without a car?
-    a: >-
-      Take minibus 29R from Sai Kung town to Pak Tam Chung, then a connecting
-      minibus or taxi onward to the East Dam or Wong Shek Pier depending on your
-      destination.
+    a: Take bus 94 or green minibus 7 or 9 from Sai Kung town to Pak Tam Chung; bus 94 carries on to Wong Shek Pier. For the East Dam, change to green minibus 9A (Saturdays, Sundays and public holidays) or take a taxi.
   - q: How long does the Tai Long Wan hike take?
-    a: >-
-      Plan one to two hours each way from Pak Tam Au or Wong Shek to reach Sai
-      Wan or Ham Tin beach, depending on your pace and which beach you choose.
+    a: Plan one to two hours each way from Pak Tam Au or Wong Shek to reach Sai Wan or Ham Tin beach, depending on your pace and which beach you choose.
   - q: When is the best time to visit?
-    a: >-
-      October to March offers the driest, coolest conditions for hiking. Weekday
-      mornings are quieter than weekends, when the East Dam and beach trailheads
-      get crowded.
+    a: October to March offers the driest, coolest conditions for hiking. Weekday mornings are quieter than weekends, when the East Dam and beach trailheads get crowded.
   - q: Is the volcanic rock area accessible without a long hike?
-    a: >-
-      Yes. A short walk from the East Dam car park leads to viewing platforms
-      overlooking the hexagonal rock columns, no serious hiking required.
+    a: Yes. A short walk from the East Dam car park leads to viewing platforms overlooking the hexagonal rock columns, no serious hiking required.
   - q: Can I swim in the reservoir or at the beaches?
-    a: >-
-      The High Island Reservoir is drinking-water supply and off-limits for
-      swimming. Tai Long Wan beaches allow swimming but have no lifeguards
-      outside limited summer hours.
+    a: The High Island Reservoir is drinking-water supply and off-limits for swimming. The Tai Long Wan beaches have no lifeguards at any time, and strong rip currents make swimming there dangerous.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-12'
+updatedDate: '2027-01-01'
 ---
-Sai Kung East Country Park sits on a peninsula of steep granite ridges and volcanic rock east of Sai Kung town, bordered by Port Shelter and the open waters toward the Ninepin Group. It covers roughly 47 square kilometres, making it one of Hong Kong's largest country parks. Inside its boundaries: the High Island Reservoir, sections of the Maclehose Trail, and some of the territory's most photographed coastline.
+Sai Kung East Country Park sits on a peninsula of steep granite ridges and volcanic rock east of Sai Kung town, bordered by Port Shelter and the open waters toward the Ninepin Group. It covers roughly 45 square kilometres, making it one of Hong Kong's largest country parks. Inside its boundaries: the High Island Reservoir, sections of the Maclehose Trail, and some of the territory's most photographed coastline.
 
 The park's headline feature is the Sai Kung Volcanic Rock Region, a UNESCO-recognized geological area on the East Dam of High Island Reservoir. Hexagonal rock columns, shaped by ancient volcanic activity, rise in tilted, folded formations along the shoreline. A short walk from the dam's car park brings you to viewing platforms overlooking them.
 
@@ -90,16 +77,16 @@ Tai Long Wan, a string of four beaches, is the park's other big draw. Reaching S
 
 There's no MTR station nearby; access is by road or trail.
 
-- From Sai Kung town, minibus 29R or hired vans run to Pak Tam Chung, the park's main gateway.
-- From Pak Tam Chung, another minibus or taxi continues to the East Dam for the volcanic rock viewpoints.
-- Hikers doing Maclehose Trail Sections 1 and 2 start at the East Dam and finish near Pak Tam Au.
+- From Sai Kung town, bus 94, green minibus 7 or 9, or hired vans run to Pak Tam Chung, the park's main gateway.
+- From Pak Tam Chung, green minibus 9A (Saturdays, Sundays and public holidays) or a taxi continues to the East Dam for the volcanic rock viewpoints.
+- Hikers doing Maclehose Trail Sections 1 and 2 start at Pak Tam Chung, pass the East Dam and finish near Pak Tam Au.
 - The park is open 24 hours daily, but trails and viewpoints are best tackled in daylight; there's no lighting once you're off the main roads.
 
 ## Hiking Maclehose Trail Section 1
 
-This opening stretch of Hong Kong's 100km trail runs from the East Dam to Pak Tam Au, about 10.6km. It's considered one of the easier sections, mostly paved or graded path, with sea views toward the Ninepin Group for much of the route.
+This opening stretch of Hong Kong's 100km trail runs from Pak Tam Chung to Long Ke, about 10.6km. It's considered one of the easier sections, mostly paved or graded path, with sea views toward the Ninepin Group for much of the route.
 
-Bring more water than you think you'll need. There's little shade and no shops until Pak Tam Au. Given the size and open exposure of the park, sunburn and heat exhaustion are the main risks, not getting lost.
+Bring more water than you think you'll need. There's little shade and no shops on this section. Given the size and open exposure of the park, sunburn and heat exhaustion are the main risks, not getting lost.
 
 ## Timing your visit around the crowds
 
@@ -109,4 +96,4 @@ October through March brings drier air and cooler hiking temperatures, avoiding 
 
 ## Practical notes for the reservoir and beaches
 
-High Island Reservoir has no swimming access; it's a drinking-water supply, so admiring it from the dam and East Dam viewpoints is as close as you'll get. Tai Long Wan beaches have no lifeguards outside limited summer hours, so treat any swimming there as at your own risk. Pack cash for the small noodle shops and drink stalls at Ham Tin and Chek Keng, since card payment is rarely available this far from town.
+High Island Reservoir has no swimming access; it's a drinking-water supply, so admiring it from the dam and East Dam viewpoints is as close as you'll get. Tai Long Wan beaches have no lifeguards and are known for strong rip currents, so treat any swimming there as at your own risk. Pack cash for the small noodle shops and drink stalls at Ham Tin and Chek Keng, since card payment is rarely available this far from town.

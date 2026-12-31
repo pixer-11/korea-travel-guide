@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: siena-palazzo-pubblico
-srcHash: '8fce3e95adec'
+srcHash: '12fc6c61a1c4'
 title: 'Palazzo Pubblico: guía de viaje de Siena (4.7★)'
 description: En la parte baja de la Piazza del Campo se alza el Palazzo Pubblico, el ayuntamiento gótico de Siena, que alberga el Museo Civico y la Torre del Mangia. Con una valoración de 4.7★ (2,179 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos.
-quickAnswer: 'En la parte baja de la Piazza del Campo se alza el Palazzo Pubblico, el ayuntamiento gótico de Siena, sede del Museo Civico y de la Torre del Mangia. Conviene reservarle entre 1.5 y 2 horas: primero los frescos de Lorenzetti y de Simone Martini en las plantas superiores y, si tiene turno reservado, la subida a la torre. Abre de 10am a 6pm, aunque el horario cambia a lo largo del año, así que le recomendamos consultar la web oficial antes de ir.'
+quickAnswer: 'En la parte baja de la Piazza del Campo se alza el Palazzo Pubblico, el ayuntamiento gótico de Siena, sede del Museo Civico y de la Torre del Mangia. Conviene reservarle entre 1.5 y 2 horas: primero los frescos de Lorenzetti y de Simone Martini en las plantas superiores y, después, la subida a la torre, con la entrada comprada ese mismo día. El museo abre a las 10am y cierra a las 6pm de noviembre a febrero y a las 7pm de marzo a octubre; la torre cierra a las 4pm en invierno.'
 faq:
   - q: ¿Cuánto tiempo conviene dedicar al Palazzo Pubblico?
-    a: 'Calcule entre 1.5 y 2 horas: aproximadamente una hora para los frescos del Museo Civico y de 30 a 45 minutos para subir a la Torre del Mangia. Si solo dispone de tiempo para el museo, empiece por la Sala dei Nove, donde se encuentran el Buen y el Mal Gobierno de Lorenzetti.'
+    a: 'Calcule entre 1.5 y 2 horas: aproximadamente una hora para los frescos del Museo Civico y hasta 30 minutos para subir a la Torre del Mangia. Si solo dispone de tiempo para el museo, empiece por la Sala dei Nove, donde se encuentran el Buen y el Mal Gobierno de Lorenzetti.'
   - q: ¿Cuál es el horario de apertura?
-    a: Abre de 10am a 6pm. El horario varía a lo largo del año y en los días festivos, así que consulte en la web oficial del Museo Civico el de este mes.
+    a: El museo abre de 10am a 6pm de noviembre a febrero y de 10am a 7pm de marzo a octubre. La torre cierra a las 4pm en invierno (último acceso a las 3:15pm) y a las 7pm en verano. Ambos cierran el día de Navidad.
   - q: ¿Hay que reservar la subida a la Torre del Mangia?
-    a: Es recomendable. Como solo puede subir a la vez un grupo reducido, el acceso se hace por turnos con hora fija que pueden agotarse. Reserve en línea o en la taquilla del patio y organice la visita al museo en torno a su turno.
+    a: No se puede reservar con antelación. Las entradas para la torre se venden solo el mismo día, en la taquilla del Palazzo Pubblico o en Dear Guests, Via di Città 48. Suben hasta 25 personas cada 45 minutos, así que compre primero la suya y organice la visita al museo en torno a ella.
   - q: ¿Es muy exigente la subida a la torre?
     a: Son unos 400 escalones por una estrecha escalera de ladrillo que se vuelve angosta al acercarse a la cima. No es apta para personas con problemas de movilidad ni para quienes lo pasan mal en espacios reducidos.
   - q: ¿Qué más se puede ver en los alrededores?
@@ -20,7 +20,7 @@ faq:
 
 ## Al pie de la concha
 
-La Piazza del Campo desciende en pendiente. Su abanico de ladrillo rojo está dividido por nueve líneas de piedra clara, una por cada miembro del Consejo de los Nueve, que gobernaba Siena cuando se trazó la plaza. Las nueve confluyen en un único edificio: el Palazzo Pubblico.
+La Piazza del Campo desciende en pendiente. Su abanico de ladrillo rojo está dividido en nueve cuñas por líneas de piedra clara, una cuña por cada miembro del Consejo de los Nueve, que gobernaba Siena cuando se trazó la plaza. Todas las líneas confluyen en un único edificio: el Palazzo Pubblico.
 
 Su construcción comenzó a finales de la década de 1290. La planta baja es de travertino gris, y las superiores, de ladrillo, con hileras de ventanas trilobuladas de arco apuntado. La fachada se curva levemente hacia dentro para acompañar el trazado de la plaza. Sobre las ventanas se repite en la piedra la *balzana* blanca y negra, el escudo de Siena.
 
@@ -66,7 +66,7 @@ Desde el Duomo se tarda menos de diez minutos andando, casi todo cuesta abajo.
 
 ## Entradas, turnos y la cola de la torre
 
-La visita a la torre funciona de otro modo que la del resto del edificio. Como solo puede subir a la vez un número reducido de personas, el acceso se organiza en grupos con hora fija, y en los días de mayor afluencia algunos turnos se agotan. Lo mejor es reservar primero el turno, en línea o en la taquilla del patio, y organizar después la visita al museo en función de esa hora.
+La visita a la torre funciona de otro modo que la del resto del edificio. Como solo puede subir a la vez un número reducido de personas, el acceso se organiza en grupos con hora fija, y las plazas son limitadas y no se pueden reservar con antelación. Compre su entrada el mismo día en la taquilla y organice después la visita al museo en función de ella.
 
 El museo y la torre tienen entradas independientes, aunque a menudo también se venden entradas combinadas. Las modalidades y los precios vigentes figuran en la web oficial del Museo Civico y en la taquilla, así que consúltelos allí.
 
@@ -75,9 +75,9 @@ Conviene saber además lo siguiente:
 - Es posible que deba dejar las bolsas grandes en consigna antes de subir, así que lleve poco equipaje.
 - La escalera es empinada y estrecha, por lo que la torre no es recomendable si le incomodan los espacios reducidos.
 - Las normas sobre fotografía pueden variar según la sala. Si el personal le pide que guarde la cámara, hágale caso.
-- Se abre a las 10am. El horario cambia según la temporada y los días festivos, así que compruébelo antes de ir.
+- Se abre a las 10am. La torre cierra con mal tiempo y el horario de los días festivos es distinto, así que compruébelo antes de ir.
 
-Lo más sensato es empezar por la torre, con las piernas aún descansadas, recorrer después los frescos con calma y terminar en la logia.
+Lo más sensato es empezar por la torre, con las piernas aún descansadas (la entrada combinada lo exige de todos modos), recorrer después los frescos con calma y terminar en la logia.
 
 ## Los días del Palio en la plaza
 

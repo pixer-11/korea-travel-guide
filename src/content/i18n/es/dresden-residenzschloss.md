@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dresden-residenzschloss
-srcHash: '6ada61028be6'
+srcHash: '2ff3d38ffe30'
 title: 'Residenzschloss: guía de viaje de Dresde (4.7★)'
 description: En el número Taschenberg 2 del casco antiguo de Dresde se alza el Residenzschloss, el palacio real reconstruido que alberga los tesoros de la Bóveda Verde, la Armería, la Cámara Turca y el Gabinete Numismático. Con 4.7★ (13,220 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: En el número Taschenberg 2 del casco antiguo (Altstadt) de Dresde se alza el Residenzschloss, el antiguo palacio real, hoy reconstruido. En su interior se guardan los tesoros de la Bóveda Verde, la Armería, la Cámara Turca y el Gabinete Numismático. El horario habitual es de 10am a 5pm todos los días salvo los martes. En enero y febrero de 2027 hay cierres parciales y del 18 al 29 de enero cierran todos los museos. Como los fines de semana se llena de 11am a 5pm, conviene llegar a la apertura de las 10am y reservar con antelación el turno de entrada a la Bóveda Verde Histórica.
@@ -83,4 +83,4 @@ El palacio se encuentra en el casco antiguo, entre el Zwinger, la Semperoper y l
 - **A pie desde la estación central (Dresden Hauptbahnhof):** unos 20 minutos en dirección norte por la Prager Straße, pasando junto al Altmarkt.
 - **Desde el Elba:** suba la escalinata que parte de la Schlossplatz hasta la Terraza de Brühl para disfrutar del paseo junto al río.
 
-Para completar la jornada, dedique la mañana al Residenzschloss y la tarde a la Galería de Maestros Antiguos del Zwinger o a cruzar el Puente de Augusto hasta la Neustadt. Justo enfrente de la entrada, en Taschenberg, se levanta el Taschenbergpalais, el palacio barroco que Augusto mandó construir para su amante y que hoy es un hotel.
+Para completar la jornada, dedique la mañana al Residenzschloss y la tarde a la Galería de Maestros Antiguos del Zwinger (cerrada del 22 de febrero al 5 de marzo de 2027) o a cruzar el Puente de Augusto hasta la Neustadt. Justo enfrente de la entrada, en Taschenberg, se levanta el Taschenbergpalais, el palacio barroco que Augusto mandó construir para su amante y que hoy es un hotel.

@@ -52,8 +52,10 @@ faq:
   - q: How long should I plan to stay?
     a: Most visitors spend 45 minutes to an hour, watching one or two show cycles and walking the promenade. Add extra time if you're eating dinner at one of The Pointe's restaurants first.
 aiGenerated: true
-draft: false
-updatedDate: '2026-10-18'
+draft: true
+updatedDate: '2027-01-01'
+heldReason: closed
+heldFinal: The fountain ran for the last time on 14 May 2023 and closed on 15 May 2023; its developer Nakheel is redeveloping The Pointe and gave every tenant 12 months to leave (gulfnews.com 1.95799964, thenationalnews.com 2023-05-13). Google still lists it as operating. Do not release. Decided 2027-01-01.
 ---
 ## Why go
 

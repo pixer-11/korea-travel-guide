@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: dresden-dresden-zwinger
-srcHash: '8524cb110c30'
+srcHash: '5afbcdb8d653'
 title: 'Zwinger de Dresde: guía de viaje (4.7★)'
 description: 'En la Sophienstraße, dentro del casco antiguo (Altstadt) de Dresde y junto a la Theaterplatz y la Semperoper, se alza el Zwinger, un conjunto palaciego barroco cuyo patio abre todos los días de 8am a 7pm. 4.7★ (57,245 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En la Sophienstraße, dentro del casco antiguo (Altstadt) de Dresde y junto a la Theaterplatz y la Semperoper, se alza el Zwinger, un conjunto palaciego barroco cuyo patio abre todos los días de 8am a 7pm. Entre semana el ambiente es tranquilo durante toda la jornada, de 8am a 7pm. El fin de semana conviene llegar entre las 8am y las 11am, antes de que empiece a aglomerarse la gente.
+quickAnswer: En la Sophienstraße, dentro del casco antiguo (Altstadt) de Dresde y junto a la Theaterplatz y la Semperoper, se alza el Zwinger, un conjunto palaciego barroco cuyo patio abre todos los días de 8am a 7pm. Entre semana el ambiente es tranquilo durante toda la jornada, de 8am a 7pm. El fin de semana conviene llegar entre las 8am y las 11am, antes de que empiece a aglomerarse la gente. La Galería de Maestros Antiguos permanece cerrada del 22 de febrero al 5 de marzo de 2027, y las colecciones de porcelana y de instrumentos, del 22 de febrero al 19 de marzo de 2027.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Zwinger de Dresde?
     a: Entre semana se mantiene tranquilo de 8am a 7pm. El fin de semana, en cambio, la mayor afluencia se registra desde las 11am hasta el cierre, así que lo mejor es llegar antes de las 11am. El patio abre a las 8am todos los días.
@@ -45,7 +45,7 @@ La **Porzellansammlung** nació de la obsesión de Augusto por la porcelana. Con
 
 El **Mathematisch-Physikalischer Salon** expone relojes históricos, globos terráqueos e instrumentos científicos en uno de los pabellones del Zwinger.
 
-Cada colección tiene su propio horario, independiente del del patio, y las tres cierran los lunes. Una de las alas de la colección de porcelana, la Langgalerie N, permanecerá cerrada por obras hasta aproximadamente la primavera de 2028. Antes de organizar la visita en torno a alguna de ellas, consulte la web de las SKD.
+Cada colección tiene su propio horario, independiente del del patio, y las tres cierran los lunes. En 2027, la Galería de Maestros Antiguos cierra además del 22 de febrero al 5 de marzo, y las colecciones de porcelana y de instrumentos, del 22 de febrero al 19 de marzo. Una de las alas de la colección de porcelana, la Langgalerie N, permanecerá cerrada por obras hasta aproximadamente la primavera de 2028. Antes de organizar la visita en torno a alguna de ellas, consulte la web de las SKD.
 
 ## Cuándo recorrerlo
 

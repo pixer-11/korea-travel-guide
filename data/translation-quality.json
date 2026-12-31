@@ -1022,7 +1022,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "es/bengaluru-manchanabele-dam": {
-  "hash": "8d50fe4a0a3f",
+  "hash": "1279cc9365c6",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -2317,7 +2317,7 @@
   "at": "2026-08-15T03:19:56.820Z"
  },
  "es/fukuoka-ohori-park": {
-  "hash": "7788417c7a12",
+  "hash": "382b64e63841",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -3206,7 +3206,7 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "es/jaipur-suvarna-mahal": {
-  "hash": "c83b8deb0ad8",
+  "hash": "1f353ba2a9e9",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -8316,7 +8316,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ja/bengaluru-manchanabele-dam": {
-  "hash": "2b8c25844afa",
+  "hash": "f02383fcdc9a",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -9583,7 +9583,7 @@
   "at": "2026-08-15T06:24:55.151Z"
  },
  "ja/fukuoka-ohori-park": {
-  "hash": "1d3261648847",
+  "hash": "f9f8e811baaf",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -10444,7 +10444,7 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "ja/jaipur-suvarna-mahal": {
-  "hash": "db3f08a61915",
+  "hash": "ade39fbf23b1",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -15484,7 +15484,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ko/bengaluru-manchanabele-dam": {
-  "hash": "5644c304b636",
+  "hash": "cdaaaf989504",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -16926,7 +16926,7 @@
   "at": "2026-09-28T17:14:48.706Z"
  },
  "ko/fukuoka-ohori-park": {
-  "hash": "d623205cbe0f",
+  "hash": "515f962a8f53",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -17591,7 +17591,7 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "ko/jaipur-suvarna-mahal": {
-  "hash": "0987eb049ffd",
+  "hash": "dae027d830a8",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -22435,7 +22435,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "zh/bengaluru-manchanabele-dam": {
-  "hash": "fd2aaf2693dd",
+  "hash": "06122b210243",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -23548,7 +23548,7 @@
   "at": "2026-08-15T03:50:22.001Z"
  },
  "zh/fukuoka-ohori-park": {
-  "hash": "bbe83edd726c",
+  "hash": "a79a192db61f",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -24360,7 +24360,7 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "zh/jaipur-suvarna-mahal": {
-  "hash": "89896e9da4e2",
+  "hash": "ee55f039951b",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -28238,7 +28238,7 @@
   "at": "2026-09-22T00:46:56.112Z"
  },
  "es/tokyo-shinjuku-golden-gai": {
-  "hash": "348334a05c48",
+  "hash": "908dac5638e4",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -28259,7 +28259,7 @@
   "at": "2026-09-22T00:47:07.196Z"
  },
  "ja/tokyo-shinjuku-golden-gai": {
-  "hash": "af995cf6bddb",
+  "hash": "c89360cfe353",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -28280,7 +28280,7 @@
   "at": "2026-09-22T00:47:16.782Z"
  },
  "ko/tokyo-shinjuku-golden-gai": {
-  "hash": "a20cc96e8deb",
+  "hash": "42e96f9be208",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -32011,7 +32011,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ko/dresden-dresden-zwinger": {
-  "hash": "68d638b0df1f",
+  "hash": "a23620a28b4b",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -32347,7 +32347,7 @@
   "at": "2026-10-12T03:40:45.768Z"
  },
  "ko/fukuoka-ohori-park-japanese-garden": {
-  "hash": "ea8f6029011e",
+  "hash": "7d7741dd4e9d",
   "score": 1,
   "registerBreak": false,
   "worst": "정성껏 다듬은 소나무들이 계산된 각도로 비스듬히 서 있습니다.",
@@ -33530,7 +33530,7 @@
   "at": "2026-10-12T09:17:55.846Z"
  },
  "ko/hualien-farglory-ocean-park": {
-  "hash": "1c6b2a3e3eff",
+  "hash": "1a3f1a611bb9",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -34139,7 +34139,7 @@
   "at": "2026-10-12T12:40:58.583Z"
  },
  "ko/kanazawa-d-t-suzuki-museum": {
-  "hash": "deaae812b26b",
+  "hash": "ebabc698f43c",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -48167,21 +48167,21 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ja/kanazawa-d-t-suzuki-museum": {
-  "hash": "599d21b63124",
+  "hash": "20c0edfad0ee",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "es/kanazawa-d-t-suzuki-museum": {
-  "hash": "62ece982e568",
+  "hash": "7861486bb328",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "zh/kanazawa-d-t-suzuki-museum": {
-  "hash": "02712fc3dfaf",
+  "hash": "88b1a5bfb113",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -49434,7 +49434,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "zh/tokyo-shinjuku-golden-gai": {
-  "hash": "5c2ac6623fd7",
+  "hash": "5eb137274e9b",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -53144,21 +53144,21 @@
   "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/fukuoka-ohori-park-japanese-garden": {
-  "hash": "42ac222bde61",
+  "hash": "3f961bdb16f6",
   "score": 1,
   "registerBreak": false,
   "worst": "茶室の床が求める場合は靴を脱ぎ、池のそばでは声を控えめにしましょう。",
   "at": "2026-12-28T07:33:20.783Z"
  },
  "es/fukuoka-ohori-park-japanese-garden": {
-  "hash": "bd26be48bd4f",
+  "hash": "12cbdf3355ad",
   "score": 1,
   "registerBreak": false,
   "worst": "...no un decorado fotográfico para gritar de un lado a otro.",
   "at": "2026-12-28T07:33:12.044Z"
  },
  "zh/fukuoka-ohori-park-japanese-garden": {
-  "hash": "15833897cdaa",
+  "hash": "1ecd9f3132aa",
   "score": 1,
   "registerBreak": false,
   "worst": "这里的布局奖励慢慢闲逛的人，而不适合走马观花。",
@@ -53319,21 +53319,21 @@
   "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/hualien-farglory-ocean-park": {
-  "hash": "446d35d37cb3",
+  "hash": "28e1f10a3b95",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T05:37:53.144Z"
  },
  "es/hualien-farglory-ocean-park": {
-  "hash": "c197b8ba0857",
+  "hash": "d7cb9456c3b8",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T05:37:53.144Z"
  },
  "zh/hualien-farglory-ocean-park": {
-  "hash": "46eb1f2b6250",
+  "hash": "9538fb84c911",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -53753,28 +53753,28 @@
   "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/oxford-oxford-botanic-garden": {
-  "hash": "16f47a489f62",
+  "hash": "b2e84df11628",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/oxford-oxford-botanic-garden": {
-  "hash": "07e0ed7e49a6",
+  "hash": "cd9e509cb743",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T17:00:47.783Z"
  },
  "es/oxford-oxford-botanic-garden": {
-  "hash": "0b252f9ff1d1",
+  "hash": "73df97fb477a",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/oxford-oxford-botanic-garden": {
-  "hash": "a4325607837a",
+  "hash": "83c5a7536077",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -54355,28 +54355,28 @@
   "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/york-clifford-s-tower-york": {
-  "hash": "df6d520a13aa",
+  "hash": "51409e22bd38",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/york-clifford-s-tower-york": {
-  "hash": "71ea6d092949",
+  "hash": "fed397004be2",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T17:00:47.783Z"
  },
  "es/york-clifford-s-tower-york": {
-  "hash": "7069bdae8348",
+  "hash": "3814c825cbef",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/york-clifford-s-tower-york": {
-  "hash": "f1654a42613a",
+  "hash": "2ea28b6890f5",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -54474,21 +54474,21 @@
   "at": "2026-12-27T17:55:10.193Z"
  },
  "ja/dresden-dresden-zwinger": {
-  "hash": "ed6bdd5ad0cb",
+  "hash": "5a4a00031147",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T17:55:10.193Z"
  },
  "es/dresden-dresden-zwinger": {
-  "hash": "8a31602511cb",
+  "hash": "480c0f4c88fb",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T17:55:10.193Z"
  },
  "zh/dresden-dresden-zwinger": {
-  "hash": "7188e2f1540f",
+  "hash": "3aaea32fc6dd",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -55468,28 +55468,28 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "ko/paris-sainte-chapelle": {
-  "hash": "419b9106a1b9",
+  "hash": "836e5dbfe4e8",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T19:16:13.174Z"
  },
  "ja/paris-sainte-chapelle": {
-  "hash": "cbf01288c738",
+  "hash": "3cce038c2a63",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T19:16:13.174Z"
  },
  "es/paris-sainte-chapelle": {
-  "hash": "b8e15a2a8d3c",
+  "hash": "128f3a225c51",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T19:16:13.174Z"
  },
  "zh/paris-sainte-chapelle": {
-  "hash": "c4c9da4949f4",
+  "hash": "956b00c218d2",
   "score": 1,
   "registerBreak": false,
   "worst": "",

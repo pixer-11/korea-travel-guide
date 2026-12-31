@@ -1,6 +1,6 @@
 ---
 title: 'Tjong A Fie Mansion: Medan Travel Guide (4.6★)'
-description: Tjong A Fie Mansion is a beautifully restored 1895 merchant's house in Medan's old Kesawan district, open daily 9am–5pm with guided walk-throughs of its courtyards, ballroom and family altar. 4.6★ (3,688 reviews). What visitors say, hours, and tips.
+description: Tjong A Fie Mansion is a beautifully restored 1895 merchant's house in Medan's old Kesawan district, open 9am–5pm with guided walk-throughs of its courtyards, ballroom and family altar. 4.6★ (3,688 reviews). What visitors say, hours, and tips.
 country: Indonesia
 region: Medan
 category: attraction
@@ -52,15 +52,10 @@ place:
 tags:
   - medan
   - top attraction
-quickAnswer: >-
-  Tjong A Fie Mansion is a beautifully restored 1895 merchant's house in Medan's
-  old Kesawan district, open daily 9am–5pm with guided walk-throughs of its
-  courtyards, ballroom and family altar. It's calmest right at opening on
-  weekdays (9–10am); weekends stay busy from 11am to 4pm. Budget about 45–60
-  minutes.
+quickAnswer: Tjong A Fie Mansion is a beautifully restored 1895 merchant's house in Medan's old Kesawan district, open 9am–5pm with guided walk-throughs of its courtyards, ballroom and family altar. It's calmest right at opening on weekdays (9–10am); weekends stay busy from 11am to 4pm. Budget about 45–60 minutes.
 faq:
   - q: What are the opening hours?
-    a: Tjong A Fie Mansion is open every day of the week, 9:00 AM to 5:00 PM. Confirm before visiting, as hours can shift around public holidays.
+    a: Tjong A Fie Mansion is open from 9:00 AM to 5:00 PM every day except Chinese New Year Day, with no entry after 4:30 PM. Confirm before visiting, as hours can shift around public holidays.
   - q: When is the quietest time to visit?
     a: Weekday mornings between 9am and 10am are the calmest. On weekends, crowds build steadily and stay busy from 11am to 4pm, so aim for the moment it opens if you're going on a Saturday or Sunday.
   - q: How long should I spend there?
@@ -101,7 +96,7 @@ Most visitors arrive by ride-hailing app (Grab or Gojek), taxi, or on foot if st
 
 ## When to go
 
-The mansion is open daily from 9am to 5pm. Foot-traffic data shows weekday mornings between 9am and 10am are the quietest window all week.
+The mansion is open from 9am to 5pm every day but Chinese New Year Day, with last entry at 4:30pm. Foot-traffic data shows weekday mornings between 9am and 10am are the quietest window all week.
 
 On weekends, expect a steadier flow of visitors, with the busiest stretch between 11am and 4pm. If you want the courtyards to yourself for photos, an early weekday visit is your best bet.
 

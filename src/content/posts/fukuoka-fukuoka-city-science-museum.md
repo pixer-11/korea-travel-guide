@@ -26,23 +26,14 @@ gallery:
 place:
   id: ChIJZ1_ff6mTQTURELAWq3kZr5o
   name: Fukuoka City Science Museum
-  address: '4-chōme-2-1 Ropponmatsu, Chuo Ward, Fukuoka, 810-0044, Japan'
+  address: 4-chōme-2-1 Ropponmatsu, Chuo Ward, Fukuoka, 810-0044, Japan
   rating: 4.2
   userRatingsTotal: 3574
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=11146155613117394960&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=11146155613117394960&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 33.5774099
   lng: 130.37823129999998
   phone: +81 92-731-2525
-  openingHours:
-    - 'Monday: 9:30 AM – 9:30 PM'
-    - 'Tuesday: Closed'
-    - 'Wednesday: 9:30 AM – 9:30 PM'
-    - 'Thursday: 9:30 AM – 9:30 PM'
-    - 'Friday: 9:30 AM – 9:30 PM'
-    - 'Saturday: 9:30 AM – 9:30 PM'
-    - 'Sunday: 9:30 AM – 9:30 PM'
   busyness:
     updated: 2026-08-25T00:00:00.000Z
     weekdayBusy:
@@ -64,42 +55,25 @@ place:
       - 18
       - 19
     venueId: ven_6f35725a6b337157414c4552555451546d3666665f315a4a496843
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - fukuoka
   - museum
-quickAnswer: >-
-  The Fukuoka City Science Museum in Ropponmatsu, Chuo Ward, is a hands-on
-  museum and planetarium covering space, life sciences and the environment
-  across several floors. It's open 9:30am–9:30pm daily except Tuesdays, and
-  weekends stay busy from 11am to 8pm, so aim for a morning visit right at
-  opening. Budget two to three hours if you want to catch a planetarium show
-  along with the exhibit floors.
+quickAnswer: The Fukuoka City Science Museum in Ropponmatsu, Chuo Ward, is a hands-on museum and planetarium covering space, life sciences and the environment across several floors. The building is open 9:30am to 9:30pm and closed most Tuesdays, but the exhibit room shuts at 6pm; weekends stay busy from 11am to 8pm, so aim for a morning visit right at opening. Budget two to three hours if you want to catch a planetarium show along with the exhibit floors.
 faq:
   - q: What are the opening hours?
-    a: >-
-      Open 9:30am–9:30pm every day except Tuesday, when the museum is closed
-      entirely.
+    a: The building opens 9:30am to 9:30pm, but the exhibit room closes at 6pm. It's closed on Tuesdays (the following weekday if Tuesday is a holiday), except in school holidays, and from 28 December to 1 January.
   - q: How do I get to the Fukuoka City Science Museum?
-    a: >-
-      It's a walk from Ropponmatsu Station on the Nanakuma subway line, in Chuo
-      Ward's Ropponmatsu neighborhood, easily reached from Tenjin or Hakata
-      Station.
+    a: It's a walk from Ropponmatsu Station on the Nanakuma subway line, in Chuo Ward's Ropponmatsu neighborhood, easily reached from Tenjin or Hakata Station.
   - q: How long should I plan to spend there?
-    a: >-
-      Two to three hours covers both the exhibit floors and a planetarium show;
-      check showtimes on arrival since screenings run on a set schedule.
+    a: Two to three hours covers both the exhibit floors and a planetarium show; check showtimes on arrival since screenings run on a set schedule.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Weekends stay busy from 11am to 8pm, so go on a weekday morning or arrive
-      right at 9:30am opening on weekends.
+    a: Weekends stay busy from 11am to 8pm, so go on a weekday morning or arrive right at 9:30am opening on weekends.
   - q: Is the museum good for kids?
-    a: >-
-      Yes, the hands-on physics, environment, and space exhibits are designed
-      for interaction and hold kids' attention well, alongside a well-regarded
-      planetarium.
+    a: Yes, the hands-on physics, environment, and space exhibits are designed for interaction and hold kids' attention well, alongside a well-regarded planetarium.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-03'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
@@ -128,11 +102,11 @@ If you're coming from Tenjin or Hakata Station, the trip is straightforward on t
 
 ## When to go
 
-The museum runs 9:30am to 9:30pm every day except Tuesday, when it's closed entirely. That long window is unusual for a Japanese museum and gives you real flexibility, including evening visits after a full day of sightseeing elsewhere.
+The building runs 9:30am to 9:30pm and is closed on Tuesdays, apart from spring, Golden Week, summer and winter holidays, when it opens daily outside the New Year break. The exhibit room closes much earlier, at 6pm (7pm in the summer holidays), so don't save it for the evening.
 
 Weekends get busy. If you can, visit on a weekday morning shortly after opening, or aim for a weekend visit right when doors open at 9:30am, before the late-morning rush builds.
 
-Evenings on weekdays tend to be calmer too, since the extended hours mean the after-work and after-school crowd spreads out rather than clustering at midday.
+Don't arrive late in the afternoon, as the galleries shut well before the building does.
 
 ## How to visit like a local
 
@@ -144,4 +118,4 @@ Since this is a well-known, well-visited museum rather than an under-the-radar s
 
 Signage leans toward Japanese, though many interactive displays are visual enough to follow without translation. If you're visiting with kids, the environment and physics floors tend to hold their attention longest, so save the denser space-science panels for a slower browse near the end of your visit.
 
-Remember it's closed all day Tuesday, a schedule quirk that catches out plenty of visitors who assume standard weekday hours apply.
+Remember it's closed on most Tuesdays, a schedule quirk that catches out plenty of visitors.

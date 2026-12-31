@@ -41,12 +41,12 @@ place:
 tags:
   - jaipur
   - local restaurant
-quickAnswer: Suvarna Mahal is the flagship dining room inside Rambagh Palace (once the maharaja's residence, now a Taj hotel) on Bhawani Singh Road in Jaipur. Go for a leisurely dinner of royal Rajasthani and North Indian tasting courses in a gilded, chandelier-lit hall. Book a table at least a few days ahead, dress smart-casual or better, and set aside two to three hours; this is a splurge, not a quick meal.
+quickAnswer: Suvarna Mahal is the flagship dining room inside Rambagh Palace (once the maharaja's residence, now a Taj hotel) on Bhawani Singh Road in Jaipur. Go for a leisurely dinner of royal Rajasthani and North Indian tasting courses in a gilded, chandelier-lit hall. Book a table at least a few days ahead, wear smart elegant dress with closed shoes, and set aside two to three hours; this is a splurge, not a quick meal.
 faq:
   - q: Do I need a reservation at Suvarna Mahal?
     a: Yes, book ahead, ideally a few days in advance, and earlier during Jaipur's peak winter season (November-February) or wedding season, since it's a well-known dining room inside a busy palace hotel.
   - q: What should I wear?
-    a: Smart-casual to smart dress is expected — collared shirts for men, no shorts or flip-flops. It's a formal palace dining room, not a casual eatery.
+    a: Smart elegant dress with closed shoes is required — collared shirts for men, no shorts or flip-flops. It's a formal palace dining room, not a casual eatery.
   - q: How much does dinner cost?
     a: It sits at a mid-range to higher price point for Jaipur — pricier than typical local restaurants, in line with fine dining at a heritage five-star hotel. Confirm current menu pricing directly with the hotel before booking.
   - q: How do I get to Rambagh Palace?
@@ -55,7 +55,7 @@ faq:
     a: Set aside two to three hours. The menu is served course by course in a grand dining room meant to be savored, not rushed.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 You come up the long, floodlit driveway of Rambagh Palace past clipped hedges and a fountain that used to greet Jaipur's royal family, and by the time a turbaned doorman swings open the heavy wooden door, you already understand this isn't going to be a quick curry-and-rice stop. Suvarna Mahal sits inside the palace itself. Rambagh was the maharaja's home before it became a Taj hotel, and the dining room was once used for state banquets.
@@ -88,7 +88,7 @@ Take a few minutes before your food arrives to actually look around. The ceiling
 
 Suvarna Mahal is well-known well beyond Jaipur, it draws hotel guests, visiting dignitaries, and travelers who've read about it long before landing in Rajasthan, so don't expect an undiscovered find; expect a polished, popular room that rewards planning. Book your table in advance, ideally a few days ahead and earlier for weekends or wedding season (October to March), rather than walking in.
 
-Dress smart: collared shirts or equivalent for men and smart evening wear are the norm, and shorts or flip-flops will feel out of place. Payment is by card as standard at this level, carrying cash isn't necessary. A service charge is often built into the bill, so tipping beyond that is a personal gesture rather than an expectation; ask your server if you're unsure.
+Dress smart, with closed shoes: collared shirts or equivalent for men and smart evening wear are the norm, and shorts or flip-flops will feel out of place. Payment is by card as standard at this level, carrying cash isn't necessary. A service charge is often built into the bill, so tipping beyond that is a personal gesture rather than an expectation; ask your server if you're unsure.
 
 The most common mistake visitors make is treating this like a quick tourist stop between sightseeing. Arrive relaxed, plan on two to three hours, and let the courses come at their own pace rather than rushing the kitchen.
 

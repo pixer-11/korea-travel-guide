@@ -80,32 +80,18 @@ quickAnswer: >-
   the lines for the lifts are longest.
 faq:
   - q: When is the quietest time to visit Skylon Tower?
-    a: >-
-      It's usually quietest from 9am to 11am every day. In the evening, the calm
-      stretch is 9pm–11pm on weekdays and 10pm–11pm on weekends. Avoid weekends
-      between 12pm and 10pm, when the elevator lines are busiest.
+    a: It's usually quietest from 9am to 11am every day. In the evening, the calm stretch is 9pm–11pm on weekdays and 10pm–11pm on weekends. Avoid weekends between 12pm and 10pm, when the elevator lines are busiest.
   - q: How long should I spend at Skylon Tower?
-    a: >-
-      Allow 45 minutes to an hour for the observation deck. If you're eating at
-      the Revolving Dining Room or the Summit Suite buffet, allow about two
-      hours.
+    a: Allow 45 minutes to an hour for the observation deck. If you're eating at the Revolving Dining Room or the Summit Suite buffet (seasonal, reopening in mid May in 2027), allow about two hours.
   - q: Can I see the falls illumination or fireworks from the tower?
-    a: >-
-      Yes. The falls are lit after dark every night, and summer fireworks are
-      launched over the gorge. The deck is directly above both. Check the
-      official site for current closing times and the fireworks schedule.
+    a: Yes. The falls are lit after dark every night, and summer fireworks are launched over the gorge. The deck is directly above both. Check the official site for current closing times and the fireworks schedule.
   - q: How do I get to Skylon Tower from Clifton Hill or Table Rock?
-    a: >-
-      From Clifton Hill it's about a ten-minute walk up to 5200 Robinson St.
-      From Table Rock, you can take the Falls Incline Railway up to the
-      Fallsview ridge. The WEGO visitor bus also serves the Fallsview area.
+    a: From Clifton Hill it's about a ten-minute walk up to 5200 Robinson St. From Table Rock, you can take the Falls Incline Railway up to the Fallsview ridge. The WEGO visitor bus also serves the Fallsview area.
   - q: Do I need a separate ticket if I eat in the revolving restaurant?
-    a: >-
-      Usually not. A dining reservation includes the elevator ride up. Confirm
-      when you book, and book ahead for sunset tables on summer weekends.
+    a: Usually not. A dining reservation includes the elevator ride up. Confirm when you book, and book ahead for sunset tables on summer weekends.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-14'
+updatedDate: '2027-01-01'
 ---
 
 ## The view from 520 feet
@@ -138,7 +124,7 @@ The late slot pays off. The falls are lit with coloured lights every night after
 
 ## Eating in the clouds, and how locals play it
 
-Two restaurants sit above the deck. The Revolving Dining Room turns a full circle about once an hour, so the view moves past your table during a sit-down meal. The Summit Suite, one floor up, is the buffet option. The tower is very popular, so book ahead for sunset tables, particularly on summer weekends.
+Two restaurants sit above the deck. The Revolving Dining Room turns a full circle about once an hour, so the view moves past your table during a sit-down meal. The Summit Suite, one floor up, is the buffet option; it is seasonal and reopens in mid May in 2027. The tower is very popular, so book ahead for sunset tables, particularly on summer weekends.
 
 Some practical points:
 

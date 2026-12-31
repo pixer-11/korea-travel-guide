@@ -41,20 +41,21 @@ place:
 tags:
   - "brisbane"
   - "old quarter"
-quickAnswer: "The Commissariat Store Museum sits at 115 William St in Brisbane City, inside a stone store that convicts built in 1829. It is a three-floor museum of Brisbane's penal and colonial past, and it opens only Tuesday to Friday, 10am to 4pm. Plan an hour on a weekday and pair it with a walk along the river at North Quay."
+quickAnswer: The Commissariat Store Museum sits at 115 William St in Brisbane City, inside a stone store that convicts built in 1829. It is a three-floor museum of Brisbane's penal and colonial past, and it opens only Tuesday to Friday, 10am to 4pm. It also takes a Christmas and New Year break of about three weeks (19 December 2026 to 12 January 2027). Plan an hour on a weekday and pair it with a walk along the river at North Quay.
 faq:
-  - q: "When is The Commissariat Store Museum open?"
-    a: "Tuesday to Friday, 10am to 4pm. It is closed Saturday, Sunday and Monday, so plan a weekday visit. Check the Royal Historical Society of Queensland website for public holiday changes."
-  - q: "How do I get to The Commissariat Store Museum?"
-    a: "It is at 115 William St in Brisbane City, near North Quay. The North Quay ferry terminal is a short walk away. You can also walk across Victoria Bridge from South Bank, or about 15 minutes from Central Station."
-  - q: "How long should I spend there?"
-    a: "Allow 45 minutes to an hour for the three floors. If you read every panel or talk with the staff, you may want longer. Arrive by 3pm so you are not rushed before the 4pm close."
-  - q: "Why is the building historically important?"
-    a: "Convicts of the Moreton Bay penal settlement built it in 1829 as the settlement's supply store. It is one of only two convict-built structures still standing in Queensland. The other is the Old Windmill on Wickham Terrace."
-  - q: "What else is nearby?"
-    a: "The Queens Wharf precinct and Treasury Building, Queens Gardens, and across Victoria Bridge, South Bank with the Queensland Museum, Queensland Art Gallery and GOMA."
+  - q: When is The Commissariat Store Museum open?
+    a: Tuesday to Friday, 10am to 4pm. It is closed Saturday, Sunday and Monday, so plan a weekday visit. It also closes over Christmas and New Year (19 December 2026 to 12 January 2027). Check the Royal Historical Society of Queensland website for public holiday changes.
+  - q: How do I get to The Commissariat Store Museum?
+    a: It is at 115 William St in Brisbane City, near North Quay. The North Quay ferry terminal is a short walk away. You can also walk across Victoria Bridge from South Bank, or about 15 minutes from Central Station.
+  - q: How long should I spend there?
+    a: Allow 45 minutes to an hour for the three floors. If you read every panel or talk with the staff, you may want longer. Arrive by 3pm so you are not rushed before the 4pm close.
+  - q: Why is the building historically important?
+    a: Convicts of the Moreton Bay penal settlement built it in 1829 as the settlement's supply store. It is one of only two convict-built structures still standing in Queensland. The other is the Old Windmill on Wickham Terrace.
+  - q: What else is nearby?
+    a: The Queens Wharf precinct and Treasury Building, Queens Gardens, and across Victoria Bridge, South Bank with the Queensland Museum, Queensland Art Gallery and GOMA.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## A convict building among the towers
@@ -85,7 +86,7 @@ Expect a compact, text-and-object museum rather than a large interactive gallery
 
 This is the timing quirk that catches visitors out. The museum opens Tuesday to Friday, 10am to 4pm, and is closed Saturday, Sunday and Monday. A weekend city break will miss it entirely unless you build in a weekday.
 
-Treat 4pm as a hard stop and arrive by 3pm at the latest if you want time on all three floors. A mid-morning visit fits neatly before lunch in the CBD. The store is the home of the Royal Historical Society of Queensland, so check the society's website before you go for public holiday closures and current admission details.
+Treat 4pm as a hard stop and arrive by 3pm at the latest if you want time on all three floors. A mid-morning visit fits neatly before lunch in the CBD. The store is the home of the Royal Historical Society of Queensland, so check the society's website before you go for the Christmas to January break, public holiday closures and current admission details.
 
 ## Getting to William Street
 

@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: bengaluru-manchanabele-dam
-srcHash: '8076cb3e1bb3'
+srcHash: '0ffe0b1c44ed'
 title: 'Represa de Manchanabele: Guía de Viaje de Bengaluru (4.1★)'
 description: 'La represa de Manchanabele se ubica sobre el río Arkavathy, unos 40 km al suroeste de Bengaluru, un embalse rodeado de colinas cubiertas de matorral, popular por sus atardeceres, los picnics de fin de semana y la observación de aves. 4.1★ (3.020 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'La represa de Manchanabele se ubica sobre el río Arkavathy, unos 40 km al suroeste de Bengaluru: un embalse rodeado de colinas cubiertas de matorral, muy popular por sus atardeceres, los picnics de fin de semana y la observación de aves. Al no tener portón ni caseta de boletos, permanece abierta las 24 horas, así que usted mismo puede planear su visita según la luz de la mañana temprana o de la tarde. Conviene reservar medio día, incluyendo el trayecto, y llegar en auto o moto, ya que el transporte público no llega hasta la represa.'
 faq:
   - q: ¿Cómo se llega a la represa de Manchanabele desde Bengaluru?
-    a: Se llega en auto por Magadi Road y Kumbalgodu hasta la carretera SH 85, un trayecto de unos 40 km y entre 1 y 1.5 horas desde el centro de Bengaluru. No hay transporte público directo, así que lo más práctico es ir en auto, taxi o moto.
+    a: Se llega en auto por Magadi Road, o bien por Mysore Road y Kumbalgodu, hasta la carretera SH 85, un trayecto de unos 40 km y entre 1 y 1.5 horas desde el centro de Bengaluru. No hay transporte público directo, así que lo más práctico es ir en auto, taxi o moto.
   - q: ¿Hay costo de entrada u horario fijo?
     a: 'No existe boleto ni portón formal: el sitio permanece abierto las 24 horas todos los días. Esto también significa que no hay salvavidas ni instalaciones, así que conviene visitarlo con luz de día y llevar agua y comida propias.'
   - q: ¿Cuál es el mejor momento para ir por las vistas o la observación de aves?
@@ -26,7 +26,7 @@ No es imponente como una gran represa hidroeléctrica. Es modesta, discreta, cas
 
 ## Cómo llegar
 
-La represa se encuentra cerca del pueblo de Manchanabele, junto a la carretera SH 85, a unos 40 km del centro de Bengaluru, pasando Kumbalgodu y Magadi Road. El trayecto en auto toma entre 1 y 1.5 horas, según el tráfico en el tramo entre Bengaluru y Magadi.
+La represa se encuentra cerca del pueblo de Manchanabele, junto a la carretera SH 85, a unos 40 km del centro de Bengaluru; se llega pasando Kumbalgodu por Mysore Road o bien por Magadi Road. El trayecto en auto toma entre 1 y 1.5 horas, según el tráfico en el tramo entre Bengaluru y Magadi.
 
 No existe autobús ni tren directo hasta la represa, por lo que la opción es conducir por cuenta propia o tomar un taxi. Muchos visitantes lo combinan con las colinas de Savandurga o con una estadía en el pueblo de Manchinbele, ya que las rutas se cruzan.
 

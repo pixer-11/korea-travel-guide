@@ -64,7 +64,7 @@ tags:
 quickAnswer: Genting SkyWorlds is a Hollywood-themed park atop Genting Highlands, reachable by cable car from Awana Skyway station. It's open from 10am to 6pm and closes on Tuesdays except during Malaysian national public holidays and school holidays. It gets slammed from 11am to 6pm on weekends. Book a 10am entry slot or go on a weekday for shorter queues. Budget a full day, roughly 6 to 7 hours, to cover its nine themed worlds properly.
 faq:
   - q: How do I get to Genting SkyWorlds from Kuala Lumpur?
-    a: Take a bus or drive to Awana station, then ride the Awana SkyWay cable car up to Genting Highlands in about 10 minutes. Direct buses from KL Sentral or Gombak often include the cable car ticket.
+    a: Take a bus or drive to Awana station, then ride the Awana SkyWay cable car up to Genting Highlands in about 10 minutes (it is closed for maintenance from January 18 to 22 in 2027). Direct buses from KL Sentral or Gombak often include the cable car ticket.
   - q: What days is the park open?
     a: The park opens from 10am to 6pm and closes on Tuesdays except during Malaysian national public holidays and school holidays. Last admission is one hour before closing, normally 5pm.
   - q: When is it least crowded?
@@ -75,14 +75,14 @@ faq:
     a: Yes, alongside the bigger coasters, there are gentler rides suited to younger children. Under-18s must be accompanied and supervised by an adult throughout their visit.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 ---
 
 The clouds are the first thing you notice. Genting Highlands sits at roughly 1,800 metres, and as your cable car climbs out of the jungle canopy toward the resort, mist often rolls across the ridgeline below you. By the time you step off at the top, the air has that cool, damp mountain bite, a jolt after the tropical heat of Kuala Lumpur an hour and a half down the road.
 
 ## Getting there
 
-Most visitors reach Genting Highlands via the Awana SkyWay, also called the Genting Highlands Premium Outlets Cable Car, one of the fastest gondola systems in the world, linking Awana station near the highway to the resort complex in about 10 minutes.
+Most visitors reach Genting Highlands via the Awana SkyWay, also called the Genting Highlands Premium Outlets Cable Car, one of the fastest gondola systems in the world, linking Awana station near the highway to the resort complex in about 10 minutes. It is closed for maintenance from January 18 to 22 in 2027.
 
 Buses run directly from KL Sentral and Gombak, some bundling a cable car ticket into the fare. Driving is possible too, but parking near the summit fills fast on weekends.
 

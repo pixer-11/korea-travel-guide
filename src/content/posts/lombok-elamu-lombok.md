@@ -1,6 +1,6 @@
 ---
 title: 'Elamu: Where to Eat in Lombok (4.8★)'
-description: Elamu Lombok is a Greek restaurant near Kuta Beach in South Lombok, a short drive from the main strip of Jalan Pariwisata Pantai Kuta. 4.8★ (2,821 reviews). What visitors say, hours, and tips.
+description: Elamu Lombok is a Greek restaurant near Kuta Beach in South Lombok, on Jalan Pariwisata Pantai Kuta. 4.8★ (2,821 reviews). What visitors say, hours, and tips.
 country: Indonesia
 region: Lombok
 category: restaurant
@@ -71,7 +71,7 @@ place:
 tags:
   - lombok
   - local restaurant
-quickAnswer: Elamu Lombok is a Greek restaurant near Kuta Beach in South Lombok, a short drive from the main strip of Jalan Pariwisata Pantai Kuta. It's built a strong reputation (4.8 stars from over 2,400 reviews) for Mediterranean plates (think grilled meats, fresh salads, and dips) in a relaxed, tropical setting. Go for an early dinner, book ahead in peak season, and pair it with a sunset stop at Kuta Beach or Tanjung Aan just before.
+quickAnswer: Elamu Lombok is a Greek restaurant near Kuta Beach in South Lombok, on Jalan Pariwisata Pantai Kuta. It's built a strong reputation (4.8 stars from over 2,400 reviews) for Mediterranean plates (think grilled meats, fresh salads, and dips) in a relaxed, tropical setting. Go for an early dinner, book ahead in peak season, and pair it with a sunset stop at Kuta Beach or Tanjung Aan just before.
 faq:
   - q: How do I get to Elamu Lombok without a car?
     a: >-
@@ -99,7 +99,7 @@ faq:
       are all within a short scooter ride, making it easy to build a half-day
       itinerary around the meal.
 aiGenerated: true
-updatedDate: '2026-12-14'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -132,4 +132,4 @@ The most common misstep tourists make here is treating it as a quick bite betwee
 
 ## Nearby to pair with your visit
 
-Kuta Beach itself is a short walk or drive and worth a sunset stroll before or after eating. For a fuller day, combine the meal with the dramatic clifftop viewpoint at Bukit Merese, a short scooter ride away, or extend westward to the turquoise water and white sand of Tanjung Aan Beach. Surfers often base a day around Kuta's breaks (Gerupuk and Are Guling are both reachable by short boat trips from Kuta harbor) before winding down with dinner back in the village.
+Kuta Beach itself is a short walk or drive and worth a sunset stroll before or after eating. For a fuller day, combine the meal with the dramatic clifftop viewpoint at Bukit Merese, a short scooter ride away, or head east to the turquoise water and white sand of Tanjung Aan Beach. Surfers often base a day around the nearby breaks (Gerupuk's are a short boat ride from Gerupuk village, and Are Guling is about 20 minutes west of Kuta) before winding down with dinner back in the village.

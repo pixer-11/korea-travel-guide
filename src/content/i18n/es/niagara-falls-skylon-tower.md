@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: niagara-falls-skylon-tower
-srcHash: '1dbc979f6f65'
+srcHash: '4e711ec22ea2'
 title: 'Skylon Tower: guía de viaje de Niagara Falls (4.4★)'
 description: Situada en 5200 Robinson St, en Niagara Falls (Ontario), la Skylon Tower es la torre mirador que domina el barrio de Fallsview. Desde su plataforma, en parte cubierta y en parte al aire libre, se contemplan de frente el desfiladero y las cataratas de la Herradura y Americanas. Con 4.4★ (14,766 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos.
 quickAnswer: La Skylon Tower se encuentra en 5200 Robinson St, en Niagara Falls (Ontario). Esta torre mirador domina el barrio de Fallsview y cuenta con una plataforma, en parte cubierta y en parte al aire libre, desde la que se ve de frente el desfiladero con las cataratas de la Herradura (Horseshoe Falls) y las cataratas Americanas (American Falls). Cualquier día de la semana suele haber menos gente de 9am a 11am. Por la noche, la franja más tranquila va de 9pm a 11pm entre semana y de 10pm a 11pm los fines de semana. Los fines de semana conviene evitar la franja de 12pm a 10pm, que es cuando más se alargan las colas de los ascensores.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar la Skylon Tower?
     a: Todos los días suele haber menos afluencia de 9am a 11am. Por la noche, la calma llega de 9pm a 11pm entre semana y de 10pm a 11pm los fines de semana. Los fines de semana es mejor no ir de 12pm a 10pm, ya que es entonces cuando las colas de los ascensores están más concurridas.
   - q: ¿Cuánto tiempo conviene dedicar a la Skylon Tower?
-    a: Para la plataforma de observación basta con calcular entre 45 minutos y una hora. Si piensa comer en el Revolving Dining Room o en el bufé del Summit Suite, reserve unas dos horas.
+    a: Para la plataforma de observación basta con calcular entre 45 minutos y una hora. Si piensa comer en el Revolving Dining Room o en el bufé del Summit Suite (de temporada; en 2027 reabre a mediados de mayo), reserve unas dos horas.
   - q: ¿Se puede ver desde la torre la iluminación de las cataratas o los fuegos artificiales?
     a: Sí. Las cataratas se iluminan todas las noches cuando oscurece y en verano se lanzan fuegos artificiales sobre el desfiladero. Ambos espectáculos quedan justo debajo de la plataforma. Consulte en la web oficial el horario de cierre vigente y el calendario de fuegos artificiales.
   - q: ¿Cómo se llega a la Skylon Tower desde Clifton Hill o Table Rock?
@@ -48,7 +48,7 @@ Ir a última hora merece la pena. Todas las noches, cuando oscurece, las catarat
 
 ## Comer entre las nubes y los trucos de los vecinos
 
-Por encima de la plataforma hay dos restaurantes. El Revolving Dining Room da una vuelta completa aproximadamente cada hora, así que el paisaje va desfilando junto a su mesa mientras come con calma. Un piso más arriba se encuentra el Summit Suite, que funciona como bufé. La torre tiene muchísima demanda, por lo que conviene reservar con antelación las mesas a la hora del atardecer, sobre todo los fines de semana de verano.
+Por encima de la plataforma hay dos restaurantes. El Revolving Dining Room da una vuelta completa aproximadamente cada hora, así que el paisaje va desfilando junto a su mesa mientras come con calma. Un piso más arriba se encuentra el Summit Suite, que funciona como bufé; es de temporada y en 2027 reabre a mediados de mayo. La torre tiene muchísima demanda, por lo que conviene reservar con antelación las mesas a la hora del atardecer, sobre todo los fines de semana de verano.
 
 Algunos consejos prácticos:
 

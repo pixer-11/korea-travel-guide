@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: okinawa-junkudo-naha
-srcHash: 'cba2d2726fa5'
+srcHash: 'f8607454e9ae'
 title: 'JUNKUDO Naha: guía de viaje de Okinawa (4.4★)'
-description: En pleno Kokusai-dori, en el barrio de Makishi (Naha), JUNKUDO Naha ocupa desde el sótano 1 hasta la 3.ª planta del edificio D-NAHA, a pocos pasos de la estación de Makishi del monorraíl Yui Rail. Con 4.4★ (3,545 reseñas), le contamos qué opinan los visitantes, cuál es su horario y algunos consejos.
-quickAnswer: En pleno Kokusai-dori, en el barrio de Makishi (Naha), se encuentra JUNKUDO Naha, una gran librería que se reparte entre el sótano 1 y la 3.ª planta del edificio D-NAHA. Queda a un breve paseo de la estación de Makishi, en el monorraíl Yui Rail. Abre todos los días de la semana de 10am–9pm, de modo que resulta muy cómodo pasarse al caer la tarde o refugiarse en ella del calor y la lluvia. Merece la pena por sus libros sobre Okinawa, sus mapas y su papelería japonesa; conviene reservarle una hora.
+description: En Okiei-dori, muy cerca de Kokusai-dori, en el barrio de Makishi (Naha), JUNKUDO Naha ocupa desde el sótano 1 hasta la 3.ª planta del edificio D-NAHA, a unos 3 minutos a pie de la estación de Miebashi del monorraíl Yui Rail. Con 4.4★ (3,545 reseñas), le contamos qué opinan los visitantes, cuál es su horario y algunos consejos.
+quickAnswer: En Okiei-dori, muy cerca de Kokusai-dori, en el barrio de Makishi (Naha), se encuentra JUNKUDO Naha, una gran librería que se reparte entre el sótano 1 y la 3.ª planta del edificio D-NAHA. Queda a unos 3 minutos a pie de la estación de Miebashi, en el monorraíl Yui Rail. Abre todos los días de la semana de 10am–9pm, de modo que resulta muy cómodo pasarse al caer la tarde o refugiarse en ella del calor y la lluvia. Merece la pena por sus libros sobre Okinawa, sus mapas y su papelería japonesa; conviene reservarle una hora.
 faq:
   - q: ¿Cómo se llega a JUNKUDO Naha?
-    a: Hay que tomar el monorraíl Yui Rail hasta la estación de Makishi y caminar desde allí hasta el edificio D-NAHA, situado en Makishi 1-chome, junto a Kokusai-dori. La librería ocupa desde el sótano 1 hasta la 3.ª planta. El monorraíl llega directamente desde el aeropuerto de Naha.
+    a: Hay que tomar el monorraíl Yui Rail hasta la estación de Miebashi y caminar unos 3 minutos por Okiei-dori hasta el edificio D-NAHA, situado en Makishi 1-chome. La librería ocupa desde el sótano 1 hasta la 3.ª planta. El monorraíl llega directamente desde el aeropuerto de Naha.
   - q: ¿Cuál es el horario?
     a: Abre todos los días, de lunes a domingo, de 10am–9pm. En torno a los días festivos el horario puede variar, así que conviene comprobarlo si piensa ir tarde.
   - q: ¿Hay libros en inglés o sobre Okinawa?
@@ -15,10 +15,10 @@ faq:
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: Con una hora basta para recorrer las estanterías sobre Okinawa y un par de plantas. Si busca manga o artículos de papelería, calcule algo más.
   - q: ¿Qué hay cerca?
-    a: Kokusai-dori está justo a la salida. Las galerías cubiertas de Heiwa-dori e Ichiba-hondori conducen al Mercado Público de Makishi y, un poco más allá, a pocos minutos a pie, se encuentra el barrio alfarero de Tsuboya.
+    a: Kokusai-dori queda a un breve paseo por Okiei-dori. Las galerías cubiertas de Heiwa-dori e Ichiba-hondori conducen al Mercado Público de Makishi y, un poco más allá, a pocos minutos a pie, se encuentra el barrio alfarero de Tsuboya.
 ---
 
-En Kokusai-dori abundan las tiendas de recuerdos, las figuras de shisa y las botellas de awamori. Pero basta con cruzar las puertas del edificio D-NAHA para encontrarse con cuatro plantas de libros, desde el sótano hasta la 3.ª planta. JUNKUDO Naha es una de las librerías más conocidas de la ciudad, y quienes la frecuentan le otorgan siempre muy buenas valoraciones.
+En Kokusai-dori abundan las tiendas de recuerdos, las figuras de shisa y las botellas de awamori. Pero basta con doblar por Okiei-dori y cruzar las puertas del edificio D-NAHA para encontrarse con cuatro plantas de libros, desde el sótano hasta la 3.ª planta. JUNKUDO Naha es una de las librerías más conocidas de la ciudad, y quienes la frecuentan le otorgan siempre muy buenas valoraciones.
 
 No se trata de ningún secreto: muchos vecinos y visitantes ya la conocen. Su atractivo es más sencillo. En un barrio pensado para comprar recuerdos, aquí uno puede bajar el ritmo y salir con algo que de verdad vaya a leer.
 
@@ -48,11 +48,11 @@ Esta sección es la que justifica la visita. Okinawa cuenta con un mundo editori
 
 Además, un libro de fotografías con los azules de Kerama o una guía de los estampados textiles de Ryukyu pesan bastante menos como recuerdo que otra caja de tartaletas de beni-imo.
 
-## Cómo llegar a Makishi
+## Cómo llegar a la librería
 
-La estación más próxima es la de Makishi, en el monorraíl Yui Rail, que une el aeropuerto de Naha con Shuri. Desde allí, baje en dirección a Kokusai-dori y busque el edificio D-NAHA, en Makishi 1-chome. Desde el aeropuerto el trayecto es directo, sin transbordos.
+La estación más próxima es la de Miebashi, en el monorraíl Yui Rail, que va del aeropuerto de Naha a Tedako-Uranishi pasando por Shuri. Desde allí, camine unos 3 minutos por Okiei-dori en dirección a Kokusai-dori y busque el edificio D-NAHA, en Makishi 1-chome. Desde el aeropuerto el trayecto es directo, sin transbordos.
 
-También es muy fácil llegar a pie desde cualquier otro punto de Kokusai-dori. La calle tiene unos 1.6km de longitud y el extremo más cercano a la librería es el de Makishi; en el opuesto se encuentra la estación de Prefectural Office.
+También es muy fácil llegar a pie desde Kokusai-dori. La calle tiene unos 1.6km de longitud, y Okiei-dori parte de ella en dirección a la librería.
 
 ## Curiosear y pagar a la japonesa
 
@@ -76,6 +76,6 @@ La librería abre todos los días, domingos incluidos, de 10am–9pm. Es un hora
 - **Tarde de lluvia o de mucho calor:** pase una hora a cubierto antes de volver a las galerías.
 - **Noche:** acérquese después de cenar, cuando la mayoría de las visitas turísticas ya han terminado pero las estanterías siguen abiertas.
 
-Desde aquí, las galerías cubiertas de Heiwa-dori e Ichiba-hondori parten de Kokusai-dori en dirección al Mercado Público de Makishi. En la planta superior del mercado le cocinan el pescado que haya comprado abajo. Si sigue caminando, llegará al barrio alfarero de Tsuboya y a sus talleres de yachimun. Una bolsa de libros sobre Okinawa y una taza de Tsuboya forman una buena pareja para llevarse a casa.
+Desde aquí, vuelva a Kokusai-dori, donde las galerías cubiertas de Heiwa-dori e Ichiba-hondori parten en dirección al Mercado Público de Makishi. En la planta superior del mercado le cocinan el pescado que haya comprado abajo. Si sigue caminando, llegará al barrio alfarero de Tsuboya y a sus talleres de yachimun. Una bolsa de libros sobre Okinawa y una taza de Tsuboya forman una buena pareja para llevarse a casa.
 
 Compruebe el horario antes de ir, porque puede variar en torno a los días festivos.

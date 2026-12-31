@@ -1,6 +1,6 @@
 ---
 title: 'Jogeshwari Caves: Mumbai Travel Guide (4.4★)'
-description: Jogeshwari Caves, tucked in Jogeshwari East in Mumbai's northern suburbs, are among the oldest rock-cut cave temples in India, dating to the mid-1st century. 4.4★ (3,297 reviews). What visitors say, hours, and tips.
+description: Jogeshwari Caves, tucked in Jogeshwari East in Mumbai's northern suburbs, are among the oldest Hindu cave temples in the region, dating to the 6th century. 4.4★ (3,297 reviews). What visitors say, hours, and tips.
 country: India
 region: Mumbai
 category: attraction
@@ -58,12 +58,7 @@ place:
 tags:
   - mumbai
   - historic site
-quickAnswer: >-
-  Jogeshwari Caves, tucked in Jogeshwari East in Mumbai's northern suburbs, are
-  among the oldest rock-cut cave temples in India, dating to the mid-1st
-  century. They're open daily 6am–1pm and 4:30–9pm, and the calmest window to
-  visit is 7am–8am on any day of the week. Skip weekend evenings between 5pm and
-  9pm, when the temple crowd peaks.
+quickAnswer: Jogeshwari Caves, tucked in Jogeshwari East in Mumbai's northern suburbs, are among the oldest Hindu cave temples in the region, dating to the 6th century. They're open daily 6am–1pm and 4:30–9pm, and the calmest window to visit is 7am–8am on any day of the week. Skip weekend evenings between 5pm and 9pm, when the temple crowd peaks.
 faq:
   - q: What are the opening hours for Jogeshwari Caves?
     a: >-
@@ -90,7 +85,7 @@ faq:
       donation at the shrine. Keep small denomination notes or coins on hand.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-19'
+updatedDate: '2027-01-01'
 ---
 You'd walk past the entrance without knowing it's there. Jogeshwari Caves sit below street level, reached down a narrow lane off the main road in Jogeshwari East, hemmed in on all sides by apartment blocks that have crept right up to the cave mouth over the decades.
 
@@ -98,7 +93,7 @@ That's the first thing that hits you: this isn't a fenced-off monument on a hill
 
 ## Why Jogeshwari Caves matter
 
-These caves predate Elephanta and the Ajanta-Ellora complexes further inland, among the oldest rock-cut cave sites in the Mumbai area. They were originally both Hindu and Buddhist in use, which shows in the mix of carvings inside.
+These caves were a forerunner of Elephanta and are among the oldest rock-cut cave sites in the Mumbai area. Craftsmen are thought to have moved here from Ajanta. They are Hindu cave temples, though some of the sculpture and pillars follow Mahayana Buddhist architecture.
 
 The main hall centers on a shrine to Jogeshwari, a form of the goddess Durga, still actively worshipped today. Massive stone pillars hold up a ceiling blackened by centuries of oil lamps and incense smoke.
 
@@ -106,13 +101,13 @@ Look for the weathered dvarapala guardian figures flanking the entrances and the
 
 ## Getting there
 
-The nearest station is Jogeshwari on the Western Railway suburban line, about a 10-15 minute walk or a short auto-rickshaw ride from the caves. From the station, head east and ask for "Gupha Tekdi", locals know it by that name even if a map doesn't.
+The nearest station is Jogeshwari (East) on Metro Line 7. Jogeshwari on the Western Railway suburban line is about a 10-15 minute walk or a short auto-rickshaw ride from the caves. From the station, head east and ask for "Gupha Tekdi", locals know it by that name even if a map doesn't.
 
 If you're coming from South Mumbai or the airport, a taxi or app-cab is easiest, though the last stretch is narrow and you'll likely finish on foot. There's no dedicated parking lot, so plan to park on a side street or arrive by train.
 
 ## What you'll actually see inside
 
-The caves are compact compared to Elephanta, and you can cover the main hall and shrine in 30-45 minutes. Bring a small torch or use your phone light. The interior lighting is dim and uneven in places.
+This is one of the biggest Hindu cave temples, but you can cover the main hall and shrine in 30-45 minutes. Bring a small torch or use your phone light. The interior lighting is dim and uneven in places.
 
 Things worth noticing:
 

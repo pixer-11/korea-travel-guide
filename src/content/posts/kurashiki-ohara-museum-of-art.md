@@ -26,23 +26,14 @@ gallery:
 place:
   id: ChIJVVXFlUdWUTUR0eP250FshZ0
   name: Ōhara Museum of Art
-  address: '1-chōme-1-15 Chūō, Kurashiki, Okayama 710-8575, Japan'
+  address: 1-chōme-1-15 Chūō, Kurashiki, Okayama 710-8575, Japan
   rating: 4.4
   userRatingsTotal: 3382
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=11350597466177594321&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=11350597466177594321&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 34.596100799999995
   lng: 133.7706557
   phone: +81 86-422-0005
-  openingHours:
-    - 'Monday: Closed'
-    - 'Tuesday: 9:00 AM – 5:00 PM'
-    - 'Wednesday: 9:00 AM – 5:00 PM'
-    - 'Thursday: 9:00 AM – 5:00 PM'
-    - 'Friday: 9:00 AM – 5:00 PM'
-    - 'Saturday: 9:00 AM – 5:00 PM'
-    - 'Sunday: 9:00 AM – 5:00 PM'
   busyness:
     updated: 2026-10-11T00:00:00.000Z
     weekdayBusy:
@@ -56,24 +47,25 @@ place:
       - 14
       - 15
     venueId: ven_305a687346303532506530525554555764556c465856564a496843
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - okayama
   - old quarter
-quickAnswer: The Ōhara Museum of Art sits in Kurashiki's Bikan Historical Quarter, about a 15-minute walk from JR Kurashiki Station, and it was Japan's first private museum centred on Western art, open since 1930. Plan 2–3 hours for the main building and the craft and Asian galleries; the Annex is closed long-term. It opens 9am–5pm Tuesday to Sunday and is closed Mondays; on weekends, steer clear of the 10am–4pm crush by arriving right at 9am.
+quickAnswer: The Ōhara Museum of Art sits in Kurashiki's Bikan Historical Quarter, about a 15-minute walk from JR Kurashiki Station, and it was Japan's first private museum centred on Western art, open since 1930. Plan 2–3 hours for the main building and the craft and Asian galleries; the Annex is closed long-term. It opens 9am–5pm from March to November and 9am–3pm from December to February, and is closed Mondays except public holidays and in August; on weekends, steer clear of the 10am–4pm crush by arriving right at 9am.
 faq:
   - q: How do I get to the Ōhara Museum of Art from Okayama?
     a: Take the JR San'yō Line from Okayama Station to Kurashiki Station, a short ride. Then walk about 15 minutes from the south exit down Chūō-dōri to the canal in the Bikan Historical Quarter. The museum is at 1-chōme-1-15 Chūō.
   - q: When is the quietest time to visit?
-    a: Weekends are busiest from 10am to 4pm, so on a Saturday or Sunday arrive at the 9am opening and see the main building first. A weekday visit, Tuesday to Friday, is the better choice if you have it. The museum is closed on Mondays.
+    a: Weekends are busiest from 10am to 4pm, so on a Saturday or Sunday arrive at the 9am opening and see the main building first. A weekday visit, Tuesday to Friday, is the better choice if you have it. The museum is closed on most Mondays.
   - q: How long should I spend there?
     a: Allow about an hour for the main building's Western collection. Plan 2–3 hours if you also want the Craft Art Gallery and the Asiatic Art Gallery, which share the same ticket. The Annex is closed long-term.
   - q: What are the must-see works?
-    a: El Greco's Annunciation and Monet's Water Lilies are in the main building, along with Gauguin, Matisse, Modigliani and Rodin. Across the canal, the Craft Art Gallery holds ceramics by Hamada Shōji, Kawai Kanjirō and Bernard Leach, plus prints by Munakata Shikō.
+    a: El Greco's Annunciation and Monet's Water Lilies are in the main building, along with Gauguin, Matisse, Modigliani and Rodin. Next to the main building, the Craft Art Gallery holds ceramics by Hamada Shōji, Kawai Kanjirō and Bernard Leach, plus prints by Munakata Shikō.
   - q: What else is nearby?
-    a: The museum sits on the canal in the Bikan Historical Quarter. Café El Greco is next door, the red-brick Ivy Square is across the river, and the Ōhashi House merchant residence is a short walk south.
+    a: The museum sits on the canal in the Bikan Historical Quarter. Café El Greco is next door, the red-brick Ivy Square is across the river, and the Ōhashi House merchant residence is a short walk back towards the station.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-12'
+updatedDate: '2027-01-01'
 ---
 
 Stone columns rise above a canal lined with willows. That is the façade of the Ōhara Museum of Art: a Greek-temple front with Ionic columns, set down among the white-walled storehouses of Kurashiki. Two Rodin bronzes stand guard by the entrance. The building looks like it was shipped in from another century and another continent, and in a sense the collection was.
@@ -99,7 +91,7 @@ Japanese readers know this as the place where they first saw an El Greco in thei
 
 ## Rice granaries turned craft rooms
 
-Most visitors do the main building and leave. That is a mistake: the ticket covers the other galleries too, and the best of them is the Craft Art Gallery, set in old storehouses across the canal.
+Most visitors do the main building and leave. That is a mistake: the ticket covers the other galleries too, and the best of them is the Craft Art Gallery, set in old storehouses next to the main building.
 
 Here the dark timber beams and thick walls frame the Japanese folk-craft (mingei) movement. You will find ceramics by Hamada Shōji, Kawai Kanjirō and Bernard Leach, and woodblock prints by Munakata Shikō. The Asiatic Art Gallery sits in the same complex with older pieces from across Asia.
 
@@ -120,13 +112,13 @@ This is one of Kurashiki's best-known sights, and weekends show it. The busiest 
 How to work around it:
 
 - **On weekends, be at the door at 9am.** Do the main building first, while it is still quiet.
-- **Go on a weekday if you can.** The museum is open Tuesday to Sunday, 9am–5pm.
-- **Don't come on a Monday.** It is closed then. Japanese museums often change this when a Monday is a public holiday, and hours can shift through the year, so check the official site for this month's schedule.
+- **Go on a weekday if you can.** The museum is open Tuesday to Sunday, 9am–5pm from March to November and 9am–3pm from December to February.
+- **Don't come on an ordinary Monday.** It is closed then, though it opens on public holidays and in August. It can also shut for a few extra days in winter (12 to 15 January in 2027). Hours can shift through the year, so check the official site for this month's schedule.
 - **Weekend afternoons**: the last hour before closing is your other option. You will have to choose between the main building and the craft galleries.
 
 ## Inside the galleries: the house rules
 
-Buy one ticket at the entrance, then keep it with you. You will show it again at the craft galleries across the canal. The current price is posted at the ticket window and on the museum's official site.
+Buy one ticket at the entrance, then keep it with you. You will show it again at the craft galleries next door. The current price is posted at the ticket window and on the museum's official site.
 
 A few things that are standard here:
 
@@ -139,4 +131,4 @@ A few things that are standard here:
 
 Leave by the front steps and you are already on the canal path. Right next to the museum is Café El Greco, the ivy-covered building named after the painting you just saw, and a long-standing stop for museum visitors.
 
-From there, walk along the Kurashiki River past the white-walled kura storehouses, or cross a bridge to the red-brick Ivy Square. The Ōhashi House, a preserved merchant residence, is a short walk south. All of it is within ten minutes on foot, so the museum fits neatly into a full day in Kurashiki.
+From there, walk along the Kurashiki River past the white-walled kura storehouses, or cross a bridge to the red-brick Ivy Square. The Ōhashi House, a preserved merchant residence, is a short walk back towards the station. All of it is within ten minutes on foot, so the museum fits neatly into a full day in Kurashiki.

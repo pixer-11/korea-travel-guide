@@ -49,12 +49,12 @@ place:
 tags:
   - hualien
   - park
-quickAnswer: Farglory Ocean Park, in Shoufeng Township just north of Hualien City, is a combined aquarium, animal-show theme park and gondola ride built around a mock 19th-century British pier. Standard hours are from 9:30am to 5pm, with different weekday and weekend hours in summer, so plan on a full day rather than a half-day stop. Crowds are heaviest on weekends, so a weekday visit gives you more room to move between the aquarium halls and rides.
+quickAnswer: Farglory Ocean Park, in Shoufeng Township just north of Hualien City, is a combined aquarium, animal-show theme park and gondola ride built around a mock 19th-century British pier. Standard hours are from 9:30am to 5pm, with different weekday and weekend hours in summer, and in 2027 the park closes on some Wednesdays outside the holidays, so plan on a full day rather than a half-day stop. Crowds are heaviest on weekends, so a weekday visit gives you more room to move between the aquarium halls and rides.
 faq:
   - q: How do I get to Farglory Ocean Park from Hualien City?
     a: It's about a 20-minute drive north along the coast road to Shoufeng Township. There's no direct train station nearby, so most visitors use a rental car, scooter, or a pre-booked shuttle or tour bus.
   - q: What are the opening hours?
-    a: Standard hours are daily from 9:30am to 5pm, but summer hours differ between weekdays and weekends, so check the official calendar for your date. Ticket sales and admission end two hours before closing, at 3pm on standard days.
+    a: Standard hours are from 9:30am to 5pm, but in 2027 the park closes on some Wednesdays outside the holidays, and summer hours differ between weekdays and weekends, so check the official calendar for your date. Ticket sales and admission end two hours before closing, at 3pm on standard days.
   - q: When is the quietest time to visit?
     a: Weekdays are calmer than weekends, so aim to arrive at 10am on a standard weekday. Weekends are busiest from 10am to 5pm, so avoid Saturday and Sunday if you can.
   - q: How long should I plan to spend there?
@@ -63,7 +63,7 @@ faq:
     a: The gondola that lifts visitors up the hillside from the pier-front entrance is the park's best-known feature, offering wide views over the coast and the park's mock-Victorian buildings below.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 Farglory Ocean Park sits on the coast road between Hualien City and Hualien Airport, close enough to the sea that the theme park's Victorian-pier design reads as a deliberate joke on English seaside resorts, transplanted to a stretch of Taiwan's east coast backed by the Coastal Mountain Range. It's a full day out, not a quick stop: the park combines an aquarium, a gondola ride up the hillside, animal shows and a handful of rides, and 28,000-plus reviews put it among the most visited attractions on this coast.

@@ -66,14 +66,14 @@ faq:
     a: Shivala Ghat and Dashashwamedh Ghat are a short boat ride away, and Assi Ghat, a common starting point for hiring boats, sits just upstream.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-20'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
 
 Long before you reach it, Chet Singh Ghat announces itself: a squat, fortress-like mass of ochre and rose-washed stone rising straight out of the Ganges, its corner turrets rounded like bastions rather than the flat-faced havelis around it. This is the one stretch of the Varanasi waterfront that looks less like a temple town and more like a citadel under siege from the river itself.
 
-Built in the 18th century as a residence for Raja Chet Singh of Benares, it's remembered locally for the 1781 uprising against Warren Hastings, the British Governor-General, who nearly lost his life here when the raja's forces rose up against a punitive tax demand. Hastings escaped by night down a rope from the fort walls, a story every boatman on this stretch of river seems to know a version of.
+Built in the 18th century by Raja Balwant Singh, father of Raja Chet Singh of Benares, it's remembered locally for the 1781 uprising against Warren Hastings, the British Governor-General, who nearly lost his life here when the raja's forces rose up against a punitive tax demand. Chet Singh escaped down a rope of knotted turbans into a boat on the Ganges, a story every boatman on this stretch of river seems to know a version of.
 
 ## What you'll see
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kyoto-arashiyama
-srcHash: 'b7d5e0fdfb79'
+srcHash: '58c1a01d3ac8'
 title: 'Arashiyama: guía de viaje de Kioto (4.5★)'
 description: 'Arashiyama, en el oeste de Kioto, se extiende por los distritos de Ukyo y Nishikyo y es famoso por el bosque de bambú de Sagano, el templo Tenryu-ji, el puente Togetsukyo y los macacos en libertad del parque de monos de Iwatayama. 4.5★ (7,771 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el oeste de Kioto, Arashiyama se extiende por los distritos de Ukyo y Nishikyo y es famoso por el bosque de bambú de Sagano, el templo Tenryu-ji, el puente Togetsukyo y los macacos en libertad del parque de monos de Iwatayama. Figura entre los lugares más concurridos de la ciudad, por lo que conviene ir a primera hora de la mañana y, a ser posible, entre semana. El recorrido principal requiere media jornada; si se suman los templos del norte o una excursión por el río, hará falta el día entero.
@@ -83,6 +83,6 @@ La calle principal está llena de puestos de comida. Coma junto al puesto donde 
 
 La mejor época para la visita depende del río. A principios de abril, los cerezos florecen a lo largo de las orillas. En noviembre, los arces tiñen de rojo las laderas y el sendero del bosque registra las mayores aglomeraciones del año. Las noches de verano traen la pesca con cormoranes (ukai), con las barcas iluminadas por cestas de fuego. El invierno es la estación más tranquila.
 
-La mejor forma de llegar es por el agua. El **tren panorámico de Sagano** remonta el desfiladero hasta Kameoka. Los vagones del 1 al 4 tienen ventanas y solo el vagón 5 está abierto por los lados. Desde allí, las **barcas del río Hozugawa** devuelven al viajero a Arashiyama bajando por los rápidos, impulsadas con pértiga por los barqueros. Para embarcar hay que medir al menos 80 cm. Ambos servicios funcionan por temporadas y en otoño se agotan, así que reserve con antelación.
+La mejor forma de llegar es por el agua. El **tren panorámico de Sagano** remonta el desfiladero hasta Kameoka. Los vagones del 1 al 4 tienen ventanas y solo el vagón 5 está abierto por los lados. Desde allí, las **barcas del río Hozugawa** devuelven al viajero a Arashiyama bajando por los rápidos, impulsadas con pértiga por los barqueros. Para embarcar hay que medir al menos 80 cm. El tren no circula en enero ni en febrero (en 2027 vuelve el 1 de marzo). Ambos se agotan en otoño, así que reserve con antelación.
 
 Para comer, la zona de Saga es conocida por el **yudofu**, tofu que se cuece en la propia mesa en una olla de caldo de kombu. Dentro del recinto del Tenryu-ji, el restaurante Shigetsu sirve shojin ryori, la cocina vegetariana budista. Ambos exponen sus precios en la entrada y en sus webs oficiales.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: turin-baratti-milano
-srcHash: '02e7c688dd2e'
+srcHash: '252416c161a4'
 title: 'Baratti & Milano: Guía de viaje de Turín'
 description: Baratti & Milano es un café dorado y forrado de espejos del siglo XIX en Piazza Castello, justo debajo de la Galleria Subalpina, famoso por sus chocolates gianduiotto, el bicerin (la bebida de capas de café, chocolate y crema típica de Turín) y su interior Belle Époque de mármol y latón.
 quickAnswer: Baratti & Milano es un café dorado y forrado de espejos del siglo XIX en Piazza Castello, justo debajo de la Galleria Subalpina, famoso por sus chocolates gianduiotto, el bicerin (la bebida de capas de café, chocolate y crema típica de Turín) y su interior Belle Époque de mármol y latón. Abre todos los días excepto los lunes, de 9 a 20h; ve justo a la apertura (9-10h) en día de semana para conseguir mesa sin esperar, y evita si puedes la avalancha de fin de semana, de 10h a 20h.
@@ -20,7 +20,7 @@ faq:
 
 Lo hueles antes de verlo: azúcar caliente, avellana tostada y el amargor tenue del espresso que se filtra desde debajo de los arcos de Piazza Castello. Al cruzar la puerta de Baratti & Milano, el ruido de la plaza desaparece de golpe, sustituido por el tintineo de las cucharillas sobre los platillos y el murmullo suave de una sala que no ha cambiado de modales en más de un siglo.
 
-Espejos dorados suben del suelo al techo, los herrajes de latón recogen la luz de las lámparas de vidrio grabado, y el mostrador de mármol brilla bajo una hilera de arañas de luces. Esto no es un café decorado para parecer histórico: abrió en 1873 y ha estado sirviendo a los torineses desde entonces, encajado en la entrada de la Galleria Subalpina, una de las grandes galerías comerciales de techo acristalado del siglo XIX de la ciudad.
+Espejos dorados suben del suelo al techo, los herrajes de latón recogen la luz de las lámparas de vidrio grabado, y el mostrador de mármol brilla bajo una hilera de arañas de luces. Esto no es un café decorado para parecer histórico: abrió en 1875 y ha estado sirviendo a los torineses desde entonces, encajado en la entrada de la Galleria Subalpina, una de las grandes galerías comerciales de techo acristalado del siglo XIX de la ciudad.
 
 ## Por qué merece la pena
 

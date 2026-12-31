@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: fukuoka-ohori-park
-srcHash: 'e01124256a35'
+srcHash: 'ea40c52c2c28'
 title: 'Parque Ohori: Guía de viaje de Fukuoka'
 description: El parque Ohori (大濠公園) es un gran parque junto al lago en el distrito de Chuo de Fukuoka, construido alrededor de un lago tipo laguna inspirado en el Lago del Oeste de Hangzhou, China.
-quickAnswer: El parque Ohori (大濠公園) es un gran parque junto al lago en el distrito de Chuo de Fukuoka, construido alrededor de un lago tipo laguna inspirado en el Lago del Oeste de Hangzhou, China. Ven a caminar o trotar en un circuito de 1,5-2 km alrededor del agua, a pasear en bote de pedales y a visitar el Jardín Japonés del Parque Ohori o el Museo de Arte de Fukuoka justo al lado. Calcula entre 1,5 y 2 horas, más si te demoras en el café junto al lago.
+quickAnswer: El parque Ohori (大濠公園) es un gran parque junto al lago en el distrito de Chuo de Fukuoka, construido alrededor de un lago tipo laguna inspirado en el Lago del Oeste de Hangzhou, China. Ven a caminar o trotar en un circuito de 1,5-2 km alrededor del agua, a pasear en bote de pedales y a visitar el Jardín Japonés del Parque Ohori (cerrado por renovación después del 31 de marzo de 2027) o el Museo de Arte de Fukuoka justo al lado. Calcula entre 1,5 y 2 horas, más si te demoras en el café junto al lago.
 faq:
   - q: ¿Cómo llego al parque Ohori desde el centro de Fukuoka?
     a: Toma la línea Kuko (Airport) del metro municipal de Fukuoka hasta la estación Ohorikoen, a poca distancia a pie del lago. Para ir al lado oeste, te conviene bajar en Tojinmachi, una parada más adelante. Desde Tenjin son unos 10 minutos en metro o entre 20 y 25 minutos caminando por la zona de las ruinas del castillo.
@@ -38,7 +38,7 @@ La actividad principal es el **camino circular junto al lago**, un recorrido pla
 
 El **alquiler de botes** es otro de los grandes atractivos del parque: los botes de pedales y de remo te permiten salir al agua en lugar de solo bordearla, y es una opción muy popular tanto entre niños como entre parejas. Los botes suelen operar en horario diurno con buen clima; espera pagar una tarifa modesta por cada 30 minutos, aunque conviene confirmar el precio actual en el sitio, ya que puede variar según la temporada.
 
-No te pierdas el **Jardín Japonés del Parque Ohori**, un jardín paisajístico tradicional con entrada pagada aparte, ubicado en una esquina del parque. Es compacto pero está muy bien cuidado, con una casa de té, un estanque de carpas koi y detalles de grava rastrillada que recompensan un recorrido pausado de unos 20 minutos.
+No te pierdas el **Jardín Japonés del Parque Ohori**, un jardín paisajístico tradicional con entrada pagada aparte, ubicado en una esquina del parque. Cierra por renovación después del 31 de marzo de 2027. Es compacto pero está muy bien cuidado, con una casa de té, un estanque de carpas koi y detalles de grava rastrillada que recompensan un recorrido pausado de unos 20 minutos.
 
 Para los amantes de la cultura, el **Museo de Arte de Fukuoka**, en el lado sur del parque, alberga obras de arte moderno y contemporáneo junto a piezas de Salvador Dalí y Joan Miró. Si te interesan los museos, es fácil incluirlo en tu recorrido. Los visitantes más aficionados a la historia pueden continuar hacia las **ruinas del Castillo de Fukuoka**, en el vecino Parque Maizuru, donde aún se conservan murallas de piedra y cimientos de torreones, además de buenas vistas elevadas sobre el lago.
 

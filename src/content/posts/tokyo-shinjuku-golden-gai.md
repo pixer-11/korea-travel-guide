@@ -87,7 +87,7 @@ faq:
     a: Omoide Yokocho, another postwar alley cluster known for yakitori, is on the opposite side of Shinjuku Station. Hanazono Shrine is a short walk east of Golden-Gai.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 ---
 
 Six alleys, roughly 280 bars, most of them fitting five or six people if everyone breathes in. That's Golden-Gai in one sentence, and it's the reason the district feels like nowhere else in Shinjuku.
@@ -129,6 +129,6 @@ Sticking to one or two bars for the whole night, rather than alley-hopping, also
 
 ## What's around it
 
-Hanazono Shrine borders Golden-Gai to the east, a working Shinto shrine with a small night market on shrine festival days. Kabukicho's main strip, with its arcades, izakaya towers and the Robot Restaurant building, is a few minutes' walk southwest.
+Hanazono Shrine borders Golden-Gai to the east, a working Shinto shrine with a small night market on shrine festival days. Kabukicho's main strip, with its arcades and izakaya towers, is a few minutes' walk southwest.
 
 If Golden-Gai's tiny seats feel too tight, Omoide Yokocho, another postwar alley cluster known for yakitori skewers, sits on the opposite side of Shinjuku Station and makes a good comparison stop on the same night.

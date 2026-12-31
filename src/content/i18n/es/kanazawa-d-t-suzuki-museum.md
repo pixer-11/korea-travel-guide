@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: kanazawa-d-t-suzuki-museum
-srcHash: '1e9a8488bedb'
+srcHash: 'db6a060f1619'
 title: 'Museo D.T. Suzuki: Guía de viaje de Kanazawa (4,5★)'
 description: 'El Museo D.T. Suzuki, situado en el distrito de Hondamachi de Kanazawa, está dedicado al erudito budista zen D.T. Suzuki, nacido en esta ciudad. 4,5★ (2.462 reseñas): opiniones de los visitantes, horarios y consejos prácticos.'
 quickAnswer: El Museo D.T. Suzuki, en el distrito de Hondamachi de Kanazawa, está dedicado al erudito budista zen D.T. Suzuki, nacido en esta ciudad. Suele abrir de martes a domingo, de 9:30 a 17:00, y los fines de semana se mantiene concurrido de 10:00 a 17:00, así que una visita a primera hora entre semana permite disfrutar del jardín del espejo de agua en un silencio casi absoluto. Conviene reservar entre 45 y 75 minutos, y combina fácilmente con el Kenroku-en y el Parque del Castillo de Kanazawa, que están cerca.
 faq:
   - q: ¿Cuál es el horario del Museo D.T. Suzuki?
-    a: Abre de martes a domingo, de 9:30 a 17:00, con último acceso a las 16:30. Cierra los lunes, salvo cuando el lunes es festivo, en cuyo caso el cierre se traslada al siguiente día laborable. Todos los años cierra por Año Nuevo del 28 de diciembre al 4 de enero, ambos inclusive.
+    a: Abre de martes a domingo, de 9:30 a 17:00, con último acceso a las 16:30. Cierra los lunes, salvo cuando el lunes es festivo, en cuyo caso el cierre se traslada al siguiente día laborable. Todos los años cierra por Año Nuevo del 28 de diciembre al 4 de enero, ambos inclusive. En 2027, el museo también cierra para cambiar las exposiciones desde el 19 de abril hasta finales de abril.
   - q: ¿Cuál es el mejor momento para visitarlo sin aglomeraciones?
     a: Las mañanas entre semana, sobre todo los miércoles justo después de la apertura a las 9:30. Los fines de semana se mantiene concurrido de 10:00 a 17:00, así que conviene evitar ese horario si se quiere disfrutar en soledad del Espacio de Contemplación.
   - q: ¿Cuánto tiempo conviene dedicar a la visita del museo?
@@ -40,7 +40,7 @@ Al tratarse de un espacio compacto, basta con calcular entre 45 minutos y una ho
 
 ## Cuándo ir
 
-El museo suele abrir de martes a domingo, de 9:30 a 17:00, con último acceso a las 16:30. Si el lunes es festivo, el cierre se traslada al siguiente día laborable. Cada año cierra del 28 de diciembre al 4 de enero, ambos inclusive. Los fines de semana concentran la mayor afluencia, especialmente entre las 10:00 y las 17:00, así que quienes busquen tranquilidad deberían optar por un día entre semana.
+El museo suele abrir de martes a domingo, de 9:30 a 17:00, con último acceso a las 16:30. Si el lunes es festivo, el cierre se traslada al siguiente día laborable. Cada año cierra del 28 de diciembre al 4 de enero, ambos inclusive, y en 2027 un cambio de exposición también lo mantiene cerrado desde el 19 de abril hasta finales de abril. Los fines de semana concentran la mayor afluencia, especialmente entre las 10:00 y las 17:00, así que quienes busquen tranquilidad deberían optar por un día entre semana.
 
 El mejor momento para disfrutar casi en soledad del Espacio de Contemplación es el miércoles a primera hora de la mañana, justo después de la apertura. Los días nublados funcionan especialmente bien: la luz uniforme hace que el espejo de agua parezca aún más quieto y suaviza el reflejo en los muros de hormigón.
 

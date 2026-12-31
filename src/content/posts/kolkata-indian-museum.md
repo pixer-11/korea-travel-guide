@@ -95,7 +95,7 @@ faq:
       shopping, while the Victoria Memorial is a quick cab ride south.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-29'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -111,7 +111,7 @@ The building itself is a colonial-era Italianate structure wrapped around a cour
 Highlights to prioritize:
 - The Egyptian mummy gallery, usually the single biggest draw for families and school groups
 - The geological and meteorite hall, including sizeable meteorite fragments
-- The Egyptian, Anthropology and Art sections, covering textiles, bronzes and Mughal miniature paintings
+- The Egyptian and Art sections, covering textiles, bronzes and Mughal miniature paintings (the museum lists its Cultural Anthropology gallery as closed for renovation)
 - The skeleton hall, with a full whale skeleton hanging from the ceiling
 
 Give yourself at least two hours, or closer to three if you want to read the labels properly.

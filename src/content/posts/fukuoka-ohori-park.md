@@ -45,7 +45,7 @@ place:
 tags:
   - fukuoka
   - top attraction
-quickAnswer: Ohori Park (大濠公園) is a large lakeside park in Fukuoka's Chuo Ward, built around a lagoon-like lake modeled on China's West Lake in Hangzhou. Come for a 1.5-2km loop walk or jog around the water, a paddleboat ride, and a stop at the adjoining Ohori Park Japanese Garden or Fukuoka Art Museum next door. Allow 1.5-2 hours, more if you linger at the lakeside café.
+quickAnswer: Ohori Park (大濠公園) is a large lakeside park in Fukuoka's Chuo Ward, built around a lagoon-like lake modeled on China's West Lake in Hangzhou. Come for a 1.5-2km loop walk or jog around the water, a paddleboat ride, and a stop at the adjoining Ohori Park Japanese Garden (closed for renovation after 31 March 2027) or Fukuoka Art Museum next door. Allow 1.5-2 hours, more if you linger at the lakeside café.
 faq:
   - q: How do I get to Ohori Park from central Fukuoka?
     a: Take the Fukuoka City Subway Kuko (Airport) Line to Ohorikoen Station, a short walk from the lake. Tojinmachi, one stop further, suits the western side. From Tenjin it's about a 10-minute subway ride or a 20-25 minute walk through the castle ruins area.
@@ -59,7 +59,7 @@ faq:
     a: Fukuoka Art Museum sits right on the park's edge, and the ruins of Fukuoka Castle in adjoining Maizuru Park are an easy walk away, making all three doable in a single half-day outing.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -80,7 +80,7 @@ The signature activity is the **lakeside loop path**, a flat, paved circuit of a
 
 **Boat rentals** are the park's other draw. Pedal boats and rowing boats let you get out onto the water itself and are popular with kids and couples alike. Boats typically operate during daytime hours in fair weather; expect a modest per-30-minute fee, though confirm current pricing on-site since it can shift seasonally.
 
-Don't skip the **Ohori Park Japanese Garden**, a traditional landscape garden with a separate paid admission tucked into one corner of the park. It's compact but well-kept, with a teahouse, koi pond, and raked-gravel details that reward a slow 20-minute walk-through.
+Don't skip the **Ohori Park Japanese Garden**, a traditional landscape garden with a separate paid admission tucked into one corner of the park. It closes for renovation after 31 March 2027. It's compact but well-kept, with a teahouse, koi pond, and raked-gravel details that reward a slow 20-minute walk-through.
 
 For culture, the **Fukuoka Art Museum** sits on the south side of the park, housing modern and contemporary works alongside pieces by Salvador Dalí and Joan Miró. It's an easy add-on if museums appeal. History-minded visitors can continue on to the **ruins of Fukuoka Castle** in neighboring Maizuru Park, where stone walls and turret foundations remain, plus good elevated views over the lake.
 

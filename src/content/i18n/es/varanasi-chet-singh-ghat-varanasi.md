@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: varanasi-chet-singh-ghat-varanasi
-srcHash: '35f1866c12bc'
+srcHash: '099a911588de'
 title: 'Chet Singh Ghat (Varanasi): Guía de viaje'
 description: Chet Singh Ghat se encuentra en el frente ribereño sur de Varanasi, a unos 10–15 minutos en barco (o una caminata más larga por los callejones junto a los ghats) desde Assi Ghat.
 quickAnswer: Chet Singh Ghat se encuentra en el frente ribereño sur de Varanasi, a unos 10–15 minutos en barco (o una caminata más larga por los callejones junto a los ghats) desde Assi Ghat, y permanece abierto las 24 horas al ser un sitio ribereño al aire libre. El mejor momento para visitarlo es temprano por la mañana (alrededor del amanecer, de 5:30 a 7am) para disfrutar de la luz suave sobre los muros ocres del fuerte y con pocas multitudes, o en barco al atardecer, cuando la terraza se tiñe de naranja. Dedícale de 20 a 30 minutos si pasas en barco, o más tiempo si subes a la terraza y exploras las escaleras del fuerte.
@@ -22,7 +22,7 @@ faq:
 
 Mucho antes de llegar, Chet Singh Ghat ya se anuncia: una masa achaparrada, similar a una fortaleza, de piedra ocre y rosácea que se alza directamente desde el Ganges, con torretas en las esquinas redondeadas como bastiones en lugar de las fachadas planas de las havelis que la rodean. Este es el único tramo del frente ribereño de Varanasi que parece menos una ciudad de templos y más una ciudadela asediada por el propio río.
 
-Construido en el siglo XVIII como residencia del Raja Chet Singh de Benarés, se le recuerda localmente por el levantamiento de 1781 contra Warren Hastings, el gobernador general británico, quien estuvo a punto de perder la vida allí cuando las fuerzas del raja se alzaron contra una exigencia de impuestos punitivos. Hastings escapó de noche descolgándose con una cuerda desde los muros del fuerte, una historia de la que todo barquero de este tramo del río parece conocer alguna versión.
+Construido en el siglo XVIII por el Raja Balwant Singh, padre del Raja Chet Singh de Benarés, se le recuerda localmente por el levantamiento de 1781 contra Warren Hastings, el gobernador general británico, quien estuvo a punto de perder la vida allí cuando las fuerzas del raja se alzaron contra una exigencia de impuestos punitivos. Chet Singh escapó descolgándose por una cuerda de turbantes anudados hasta una barca en el Ganges, una historia de la que todo barquero de este tramo del río parece conocer alguna versión.
 
 ## Qué verás
 

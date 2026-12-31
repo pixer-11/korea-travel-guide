@@ -20,46 +20,40 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Palazzo_Pubblico_dall%27alto.jpg"
 place:
-  id: "ChIJfTZdrLAsKhMRpx1tvBUQEnc"
-  name: "Palazzo Pubblico"
-  address: "Il Campo, 1, 53100 Siena SI, Italy"
+  id: ChIJfTZdrLAsKhMRpx1tvBUQEnc
+  name: Palazzo Pubblico
+  address: Il Campo, 1, 53100 Siena SI, Italy
   rating: 4.7
   userRatingsTotal: 2179
-  googleMapsUrl: "https://maps.google.com/?cid=8579937925635841447&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=8579937925635841447&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 43.3179909
   lng: 11.332025699999999
-  phone: "+39 0577 292111"
-  openingHours:
-    - "Monday: 10:00 AM – 6:00 PM"
-    - "Tuesday: 10:00 AM – 6:00 PM"
-    - "Wednesday: 10:00 AM – 6:00 PM"
-    - "Thursday: 10:00 AM – 6:00 PM"
-    - "Friday: 10:00 AM – 6:00 PM"
-    - "Saturday: 10:00 AM – 6:00 PM"
-    - "Sunday: 10:00 AM – 6:00 PM"
+  phone: +39 0577 292111
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - "siena"
   - "old quarter"
-quickAnswer: 'Palazzo Pubblico is Siena''s Gothic town hall at the low end of Piazza del Campo, home to the Museo Civico and the Torre del Mangia. Give it 1.5–2 hours: the Lorenzetti and Simone Martini frescoes upstairs, then the tower climb if you''ve booked a slot. It opens 10am–6pm, but hours change through the year, so check the official site before you go.'
+quickAnswer: 'Palazzo Pubblico is Siena''s Gothic town hall at the low end of Piazza del Campo, home to the Museo Civico and the Torre del Mangia. Give it 1.5–2 hours: the Lorenzetti and Simone Martini frescoes upstairs, then the tower climb, with a ticket bought on the day. The museum opens at 10am and closes at 6pm from November to February and 7pm from March to October; the tower closes at 4pm in winter.'
 faq:
   - q: How long should I spend at the Palazzo Pubblico?
-    a: 'Allow about 1.5–2 hours: roughly an hour for the Museo Civico frescoes and 30–45 minutes for the Torre del Mangia climb. If you only have time for the museum, put the Sala dei Nove with Lorenzetti''s Good and Bad Government first.'
+    a: 'Allow about 1.5–2 hours: roughly an hour for the Museo Civico frescoes and up to 30 minutes for the Torre del Mangia climb. If you only have time for the museum, put the Sala dei Nove with Lorenzetti''s Good and Bad Government first.'
   - q: What are the opening hours?
-    a: It opens 10am–6pm. Hours change through the year and on holidays, so check the official Museo Civico site for this month's times.
+    a: The museum opens 10am to 6pm from November to February and 10am to 7pm from March to October. The tower closes at 4pm in winter (last entry 3:15pm) and 7pm in summer. Both are closed on Christmas Day.
   - q: Do I need to book the Torre del Mangia?
-    a: It's a good idea. Only a small group can climb at once, so entry is in timed slots that can sell out. Book online or at the courtyard ticket desk, then fit the museum around your slot.
+    a: You can't book it ahead. Tower tickets are sold only on the day, at the Palazzo Pubblico ticket office or at Dear Guests, Via di Città 48. Up to 25 people go up every 45 minutes, so buy yours first and fit the museum around it.
   - q: How hard is the tower climb?
     a: It's about 400 steps up a narrow brick stairway, and it gets tight near the top. It isn't suitable if you have mobility problems or struggle in confined spaces.
   - q: What else is nearby?
     a: 'Everything in the Campo: the Fonte Gaia, the Cappella di Piazza and the cafés around the square. The Duomo and Santa Maria della Scala, which holds Jacopo della Quercia''s original Fonte Gaia panels, are under ten minutes'' walk uphill.'
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## At the foot of the shell
 
-Piazza del Campo slopes downhill. Its fan of red brick is split by nine pale stone lines, one for each member of the Council of Nine who governed Siena when this square was laid out. All nine lines run down to a single building, the Palazzo Pubblico.
+Piazza del Campo slopes downhill. Its fan of red brick is split into nine wedges by pale stone lines, one wedge for each member of the Council of Nine who governed Siena when this square was laid out. All the lines run down to a single building, the Palazzo Pubblico.
 
 The palazzo went up from the late 1290s. The ground floor is grey travertine and the floors above are brick, set with rows of pointed triple windows. The facade bends very slightly inward to follow the curve of the piazza. Above the windows you'll see the black-and-white *balzana*, Siena's coat of arms, repeated across the stone.
 
@@ -105,7 +99,7 @@ From the Duomo it's under ten minutes on foot, mostly downhill.
 
 ## Tickets, slots and the tower line
 
-Tower visits work differently from the rest of the building. Only a small number of people can climb the Torre del Mangia at once, so entry runs in timed groups. Some slots sell out on busy days. Book a slot online or at the ticket desk in the courtyard first, then plan the museum around it.
+Tower visits work differently from the rest of the building. Only a small number of people can climb the Torre del Mangia at once, so entry runs in timed groups. Places are limited and can't be booked ahead. Buy your ticket on the day at the ticket office, then plan the museum around it.
 
 The museum and the tower have separate tickets, and combined tickets are often sold too. Current options and prices are listed on the official Museo Civico site and at the ticket office, so check them there.
 
@@ -114,9 +108,9 @@ A few more things to know:
 - Large bags may have to go into storage before you climb, so pack light.
 - The stairs are steep and narrow, which makes the tower a poor choice if you're uneasy in tight spaces.
 - Photography rules can vary by room. If staff ask you to put the camera away, do it.
-- Doors open at 10am. Opening hours change with the season and on holidays, so check before you go.
+- Doors open at 10am. The tower closes in bad weather, and holiday hours differ, so check before you go.
 
-A sensible order is the tower first, while your legs are fresh. Then do the frescoes at your own pace and finish in the loggia.
+A sensible order is the tower first, while your legs are fresh (a combined ticket requires it anyway). Then do the frescoes at your own pace and finish in the loggia.
 
 ## Palio days in the piazza
 

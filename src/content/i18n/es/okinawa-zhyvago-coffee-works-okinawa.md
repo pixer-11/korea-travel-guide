@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: okinawa-zhyvago-coffee-works-okinawa
-srcHash: '7a94376e485c'
+srcHash: '5f90fd9a8e47'
 title: 'Zhyvago Coffee Works: Guía de viaje de Okinawa'
 description: Zhyvago Coffee Works Okinawa es una cafetería de especialidad de estilo industrial en Mihama, Chatan, justo al lado de American Village, con una terraza frente a la playa.
 quickAnswer: Zhyvago Coffee Works Okinawa es una cafetería de especialidad de estilo industrial-chic en Mihama, Chatan, justo al lado de American Village, con una terraza frente al mar y una calificación de 4.6 basada en más de 1,000 reseñas. Ve por la tarde-noche a tomar café espresso y repostería para disfrutar del atardecer sobre el mar de China Oriental, y cuenta con un rango de precios medio (¥¥). Combínalo con un paseo por las tiendas de American Village y el paseo marítimo de Sunset Beach.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Es caro?
     a: 'Tiene un nivel de precios moderado (¥¥) para Japón: más caro que un café de tienda de conveniencia, pero acorde con los precios de una cafetería de especialidad, sin llegar a ser un lujo.'
   - q: ¿Qué más hay cerca?
-    a: American Village (tiendas, restaurantes, la noria) está justo al lado, y Sunset Beach queda a un corto paseo, lo que facilita combinar el café con una parada en la playa o de compras.
+    a: American Village (tiendas y restaurantes) está justo al lado, y Sunset Beach queda a un corto paseo, lo que facilita combinar el café con una parada en la playa o de compras.
 ---
 
 ## Por qué ir
@@ -26,7 +26,7 @@ Es el tipo de lugar al que los locales llevan a sus visitantes precisamente porq
 
 ## Cómo llegar
 
-La cafetería se encuentra en 9-46 Mihama, Chatan, en el distrito de Nakagami, en la planta baja del edificio Distortion Seaside Building. Esto la sitúa justo en American Village, el extenso complejo de entretenimiento frente al mar de Chatan, con tiendas, restaurantes y la emblemática noria (Sky Max Café). Okinawa no cuenta con línea ferroviaria que llegue a esta parte de la isla, así que la opción práctica es alquilar un auto o tomar un taxi desde Naha; calcula unos 30-40 minutos en auto desde el centro de Naha o el aeropuerto de Naha, según el tráfico, tomando la Ruta 58 hacia el norte.
+La cafetería se encuentra en 9-46 Mihama, Chatan, en el distrito de Nakagami, en la planta baja del edificio Distortion Seaside Building. Esto la sitúa justo en American Village, el extenso complejo de entretenimiento frente al mar de Chatan, con tiendas y restaurantes. Okinawa no cuenta con línea ferroviaria que llegue a esta parte de la isla, así que la opción práctica es alquilar un auto o tomar un taxi desde Naha; calcula unos 30-40 minutos en auto desde el centro de Naha o el aeropuerto de Naha, según el tráfico, tomando la Ruta 58 hacia el norte.
 
 Si ya te hospedas en la franja turística de Chatan/Mihama, es una parada a la que se puede llegar caminando durante una salida nocturna. Hay estacionamiento disponible alrededor de American Village, aunque los lugares cercanos al mar se llenan rápido los fines de semana y durante las horas del atardecer.
 
@@ -44,7 +44,7 @@ Las mañanas son más tranquilas y mejores si buscas espacio real para trabajar 
 
 ## Cerca de aquí y consejos
 
-American Village está justo a la vuelta de la esquina, así que una parada para tomar café combina de forma natural con explorar sus tiendas, la noria y su conjunto de restaurantes y bares. Sunset Beach, una playa pública sobre el mismo tramo de costa, queda a un corto paseo y vale la pena combinarla con tu visita si quieres entrar realmente al agua y no solo contemplarla.
+American Village está justo a la vuelta de la esquina, así que una parada para tomar café combina de forma natural con explorar sus tiendas y su conjunto de restaurantes y bares. Sunset Beach, una playa pública sobre el mismo tramo de costa, queda a un corto paseo y vale la pena combinarla con tu visita si quieres entrar realmente al agua y no solo contemplarla.
 
 Como la cafetería da directamente al mar, pide asiento en la terraza si hay disponibilidad: es la razón principal para elegir este lugar por encima de cualquier otro bar de café en Chatan. En cafeterías de este tamaño en Japón generalmente se acepta tanto efectivo como tarjeta, pero aun así conviene llevar algo de efectivo por si falla el sistema de pago con tarjeta, algo que ocasionalmente ocurre en negocios más pequeños de Okinawa.
 

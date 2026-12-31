@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: chennai-government-museum-chennai
-srcHash: '9fabea448921'
+srcHash: 'cd6617c207c4'
 title: 'Museo Gubernamental de Chennai: Guía de viaje (4.3★)'
-description: El Museo Gubernamental (Government Museum) de Egmore es el mejor repositorio de bronces chola, escultura en piedra e historia natural de Chennai, y suele abrir de 10:30 a 18:30, excepto los viernes. 4.3★ (20,375 reseñas). Qué dicen los visitantes, horarios y consejos.
-quickAnswer: El Museo Gubernamental (Government Museum) de Egmore es el mejor repositorio de bronces chola, escultura en piedra e historia natural de Chennai, y suele abrir de 10:30 a 18:30, excepto los viernes. Procura ir entre las 17:00 y las 18:00, que es cuando hay menos gente. Los fines de semana se llena entre las 11:00 y las 17:00. Calcula entre dos y tres horas para recorrer la galería de bronces, las galerías principales de Bronce/Escultura en el complejo de Pantheon Road, y la National Art Gallery de al lado.
+description: El Museo Gubernamental (Government Museum) de Egmore es el mejor repositorio de bronces chola y escultura en piedra de Chennai, y suele abrir de 10:30 a 18:30, excepto los viernes. 4.3★ (20,375 reseñas). Qué dicen los visitantes, horarios y consejos.
+quickAnswer: El Museo Gubernamental (Government Museum) de Egmore es el mejor repositorio de bronces chola y escultura en piedra de Chennai, y suele abrir de 10:30 a 18:30, excepto los viernes. Procura ir entre las 17:00 y las 18:00, que es cuando hay menos gente. Los fines de semana se llena entre las 11:00 y las 17:00. Calcula entre dos y tres horas para recorrer la galería de bronces, las galerías principales de Bronce/Escultura en el complejo de Pantheon Road, y la National Art Gallery de al lado.
 faq:
   - q: ¿Cuál es el horario de apertura?
     a: El museo abre de 10:30 a 18:30, excepto los viernes, las festividades de Deepavali y Pongal, el 26 de enero, el 15 de agosto y el 2 de octubre.
@@ -39,9 +39,9 @@ Prioriza:
 - La **Galería de Bronces**: bronces de las eras chola, pallava y vijayanagara, incluidas varias fundiciones de Nataraja y Ardhanarishvara
 - La **Galería de Escultura**, con los relieves en piedra caliza de Amaravati y las esculturas en piedra de los primeros tiempos del budismo
 - El edificio de la **National Art Gallery**, justo al lado — miniaturas mogolas y pinturas de Tanjore, alojadas en un llamativo edificio indo-sarraceno rojo con cúpula de azulejos
-- La **sección de antropología**: artefactos tribales y hallazgos arqueológicos de Tamil Nadu, menos concurrida y a menudo pasada por alto
+- La **galería de numismática**: la colección de monedas del museo
 
-La sección infantil y las galerías de historia natural valen la pena si viajas con niños, pero puedes saltártelas si andas justo de tiempo.
+La web del museo indica que las galerías de antropología, zoología, botánica, geología, arte contemporáneo e infantil están cerradas temporalmente por renovación, así que consúltala antes de llevar a los niños para verlas.
 
 ## Cuándo ir
 

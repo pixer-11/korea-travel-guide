@@ -50,7 +50,7 @@ place:
 tags:
   - dresden
   - top attraction
-quickAnswer: The Dresden Zwinger is a Baroque palace complex on Sophienstraße in Dresden's Altstadt, beside Theaterplatz and the Semperoper, and its courtyard is open daily from 8am to 7pm. Weekdays stay calm all day, from 8am to 7pm. On weekends, arrive between 8am and 11am, before the crowds build.
+quickAnswer: The Dresden Zwinger is a Baroque palace complex on Sophienstraße in Dresden's Altstadt, beside Theaterplatz and the Semperoper, and its courtyard is open daily from 8am to 7pm. Weekdays stay calm all day, from 8am to 7pm. On weekends, arrive between 8am and 11am, before the crowds build. The Old Masters gallery is closed from 22 February to 5 March 2027, and the porcelain and instrument collections from 22 February to 19 March 2027.
 faq:
   - q: When is the quietest time to visit the Dresden Zwinger?
     a: On weekdays it stays calm from 8am to 7pm. On weekends it is busiest from 11am until closing, so arrive before 11am. The courtyard opens at 8am every day.
@@ -64,7 +64,7 @@ faq:
     a: The Semperoper is directly opposite on Theaterplatz. The Residenzschloss with the Green Vault, the Hofkirche, Brühlsche Terrasse and the Frauenkirche are all within a short walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 Pale sandstone galleries close around a sunken lawn on all four sides. Stone satyrs and nymphs hold up the cornices, and fountains run down the middle. The Zwinger was built between 1710 and 1728 for Augustus the Strong, Elector of Saxony, as a stage for court festivals. Today it is the most-visited building in Dresden.
@@ -94,7 +94,7 @@ The **Porzellansammlung** grew from Augustus's obsession with porcelain. It hold
 
 The **Mathematisch-Physikalischer Salon** shows historic clocks, globes and scientific instruments, all housed in a pavilion of the Zwinger.
 
-Each collection keeps its own hours, separate from the courtyard's, and all three close on Mondays. One wing of the porcelain collection, the Langgalerie N, is closed for building work until about spring 2028. Check the SKD website before you plan around one.
+Each collection keeps its own hours, separate from the courtyard's, and all three close on Mondays. In 2027 the Old Masters gallery also closes from 22 February to 5 March, and the porcelain and instrument collections from 22 February to 19 March. One wing of the porcelain collection, the Langgalerie N, is closed for building work until about spring 2028. Check the SKD website before you plan around one.
 
 ## Timing your walk through
 

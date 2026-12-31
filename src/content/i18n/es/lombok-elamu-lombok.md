@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: lombok-elamu-lombok
-srcHash: '90c89e510fc4'
+srcHash: 'a776b9d5559a'
 title: 'Elamu: dónde comer en Lombok (4,8★)'
-description: 'Elamu Lombok es un restaurante griego cerca de Kuta Beach, en el sur de Lombok, a poca distancia en coche de la calle principal Jalan Pariwisata Pantai Kuta. 4,8★ (2.821 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Elamu Lombok es un restaurante griego situado cerca de Kuta Beach, en el sur de Lombok, a poca distancia en coche de la calle principal Jalan Pariwisata Pantai Kuta. Con 4,8 estrellas y más de 2.400 reseñas, se ha ganado una sólida reputación gracias a sus platos mediterráneos —carnes a la parrilla, ensaladas frescas y salsas para untar— servidos en un ambiente tropical y relajado. Lo mejor es ir a cenar temprano, reservar con antelación en temporada alta y aprovechar para ver el atardecer en Kuta Beach o Tanjung Aan justo antes.
+description: 'Elamu Lombok es un restaurante griego cerca de Kuta Beach, en el sur de Lombok, en la calle principal Jalan Pariwisata Pantai Kuta. 4,8★ (2.821 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: Elamu Lombok es un restaurante griego situado cerca de Kuta Beach, en el sur de Lombok, en la calle principal Jalan Pariwisata Pantai Kuta. Con 4,8 estrellas y más de 2.400 reseñas, se ha ganado una sólida reputación gracias a sus platos mediterráneos —carnes a la parrilla, ensaladas frescas y salsas para untar— servidos en un ambiente tropical y relajado. Lo mejor es ir a cenar temprano, reservar con antelación en temporada alta y aprovechar para ver el atardecer en Kuta Beach o Tanjung Aan justo antes.
 faq:
   - q: ¿Cómo se llega a Elamu Lombok sin coche?
     a: En esta zona de Lombok no hay aplicaciones de transporte confiables ni transporte público, así que la mayoría de los visitantes llega en moto, con chófer privado o mediante el traslado del hotel. Si te alojas en el pueblo de Kuta, se puede llegar caminando o en un corto trayecto en moto.
@@ -54,6 +54,6 @@ El error más común entre los turistas es tratar este lugar como una parada rá
 
 ## Qué combinar con la visita
 
-La propia Kuta Beach está a poca distancia a pie o en coche y merece un paseo al atardecer antes o después de comer. Para completar el día, se puede combinar la comida con el espectacular mirador en lo alto del acantilado de Bukit Merese, a un corto trayecto en moto, o extender la ruta hacia el oeste hasta las aguas turquesas y la arena blanca de la playa de Tanjung Aan.
+La propia Kuta Beach está a poca distancia a pie o en coche y merece un paseo al atardecer antes o después de comer. Para completar el día, se puede combinar la comida con el espectacular mirador en lo alto del acantilado de Bukit Merese, a un corto trayecto en moto, o poner rumbo al este hasta las aguas turquesas y la arena blanca de la playa de Tanjung Aan.
 
-Los surfistas suelen organizar el día en torno a las olas de Kuta (tanto Gerupuk como Are Guling se alcanzan con cortos trayectos en barco desde el puerto de Kuta) antes de terminar la jornada con una cena de vuelta en el pueblo.
+Los surfistas suelen organizar el día en torno a las olas cercanas (las de Gerupuk están a un corto trayecto en barco desde el pueblo de Gerupuk, y Are Guling queda a unos 20 minutos al oeste de Kuta) antes de terminar la jornada con una cena de vuelta en el pueblo.

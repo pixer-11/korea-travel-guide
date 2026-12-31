@@ -1,10 +1,10 @@
 ---
 lang: zh
 slug: lombok-elamu-lombok
-srcHash: '90c89e510fc4'
+srcHash: 'a776b9d5559a'
 title: Elamu：龙目岛美食指南（4.8★）
-description: Elamu Lombok 是一家位于龙目岛南部（South Lombok）库塔海滩（Kuta Beach）附近的希腊餐厅，距离主干道 Jalan Pariwisata Pantai Kuta 车程不远。4.8★（2,821条评价）。看看游客怎么说、营业时间及实用建议。
-quickAnswer: Elamu Lombok 是一家位于龙目岛南部库塔海滩附近的希腊餐厅，距离主干道 Jalan Pariwisata Pantai Kuta 车程不远。凭借地中海风味菜肴——烤肉、新鲜沙拉和各式酱料——在悠闲的热带氛围中赢得了良好口碑（4.8星，超过2,400条评价）。建议早点来吃晚餐，旺季记得提前预订，饭前不妨先到库塔海滩（Kuta Beach）或丹戎安海滩（Tanjung Aan）看场日落。
+description: Elamu Lombok 是一家位于龙目岛南部（South Lombok）库塔海滩（Kuta Beach）附近的希腊餐厅，就在主干道 Jalan Pariwisata Pantai Kuta 上。4.8★（2,821条评价）。看看游客怎么说、营业时间及实用建议。
+quickAnswer: Elamu Lombok 是一家位于龙目岛南部库塔海滩附近的希腊餐厅，就在主干道 Jalan Pariwisata Pantai Kuta 上。凭借地中海风味菜肴——烤肉、新鲜沙拉和各式酱料——在悠闲的热带氛围中赢得了良好口碑（4.8星，超过2,400条评价）。建议早点来吃晚餐，旺季记得提前预订，饭前不妨先到库塔海滩（Kuta Beach）或丹戎安海滩（Tanjung Aan）看场日落。
 faq:
   - q: 没有车怎么去 Elamu Lombok？
     a: 龙目岛这一带没有可靠的打车软件或公共交通，因此大多数游客选择骑摩托车、包车或酒店接送前往。如果你住在库塔村（Kuta village），步行或骑摩托车很快就能到。
@@ -48,4 +48,4 @@ Elamu Lombok 位于中龙目岛县（Kabupaten Lombok Tengah）普朱特区（Ke
 
 ## 顺路可去的周边景点
 
-库塔海滩（Kuta Beach）本身步行或开车都很近，饭前饭后都很适合去散步看日落。若想安排更充实的一天，可以搭配前往布吉美芮丝（Bukit Merese）壮观的悬崖观景台，骑摩托车很快就能到；也可以再往西延伸，前往拥有绿松石色海水和白沙的丹戎安海滩（Tanjung Aan Beach）。冲浪爱好者常以库塔的浪点为一日行程核心（格鲁普克 Gerupuk 和阿雷古灵 Are Guling 都可以从库塔港乘短途船到达），结束后再回村里享用晚餐放松一下。
+库塔海滩（Kuta Beach）本身步行或开车都很近，饭前饭后都很适合去散步看日落。若想安排更充实的一天，可以搭配前往布吉美芮丝（Bukit Merese）壮观的悬崖观景台，骑摩托车很快就能到；也可以往东走，前往拥有绿松石色海水和白沙的丹戎安海滩（Tanjung Aan Beach）。冲浪爱好者常以附近的浪点为一日行程核心（格鲁普克 Gerupuk 的浪点从格鲁普克村乘船片刻即到，阿雷古灵 Are Guling 则在库塔以西约20分钟处），结束后再回村里享用晚餐放松一下。

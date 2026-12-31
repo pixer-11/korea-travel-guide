@@ -51,7 +51,7 @@ place:
 tags:
   - fukuoka
   - park
-quickAnswer: Ohori Park Japanese Garden is a small, walled 1.2-acre garden tucked inside Fukuoka's larger Ohori Park in Chuo Ward, open 9am to 6pm from May to September and until 5pm the rest of the year, usually closed Mondays. Weekends get busy between 10am and 5pm, so arriving at 9am or just after 5pm from May to September gets you a much quieter stroll around the ponds and teahouse. Entry is inexpensive and you'll want 30–45 minutes here, more if you sit for matcha at the teahouse.
+quickAnswer: Ohori Park Japanese Garden is a small, walled 1.2-acre garden tucked inside Fukuoka's larger Ohori Park in Chuo Ward, open 9am to 6pm from May to September and until 5pm the rest of the year, usually closed Mondays. The garden closes for renovation after 31 March 2027. Weekends get busy between 10am and 5pm, so arriving at 9am or just after 5pm from May to September gets you a much quieter stroll around the ponds and teahouse. Entry is inexpensive and you'll want 30–45 minutes here, more if you sit for matcha at the teahouse.
 faq:
   - q: What are the opening hours for Ohori Park Japanese Garden?
     a: From May to September the garden opens from 9am to 6pm, with last admission at 5:45pm. From October to April it opens from 9am to 5pm, with last admission at 4:45pm. It closes on Mondays, or on Tuesday instead if Monday is a holiday, and from 29 December to 3 January.
@@ -65,7 +65,7 @@ faq:
     a: The main Ohori Park lake loop, Fukuoka Castle ruins, and the Fukuoka Art Museum are all within a short walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 You step through a plain wooden gate off the main park path, and the traffic noise from Ohori Park's outer loop just falls away. Inside, gravel paths curve around a series of ponds, clipped pines lean at practiced angles, and a stone lantern marks the turn toward the teahouse. It's a pocket garden, only about 1.2 acres, but it's laid out so you can't see the whole thing at once. Every bend hides the next view.
 
@@ -85,7 +85,7 @@ The layout rewards slow walking rather than a quick loop. Expect these features 
 - Manicured pines, azaleas, and maples that shift the garden's palette through the seasons
 - Stone lanterns and a raked-sand area near the garden's quieter back corner
 
-Spring brings azalea color along the paths; autumn turns the maples deep red near the teahouse. Both seasons draw more visitors, so pair either with an early visit.
+Spring brings azalea color along the paths; autumn turns the maples deep red near the teahouse. Both seasons draw more visitors, so pair either with an early visit. After 31 March 2027 the garden closes for renovation, alongside works for the new prefectural art museum next door.
 
 ## Getting there
 

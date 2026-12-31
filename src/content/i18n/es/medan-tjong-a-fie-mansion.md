@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: medan-tjong-a-fie-mansion
-srcHash: 'dac71745d9a9'
+srcHash: '4a314dc6a9e6'
 title: 'Casa Tjong A Fie: Guía de Viaje de Medan (4.6★)'
-description: La Casa Tjong A Fie es la mansión de un comerciante de 1895 bellamente restaurada en el antiguo distrito de Kesawan de Medan, abierta todos los días de 9am a 5pm con recorridos guiados por sus patios, salón de baile y altar familiar. 4.6★ (3,688 reseñas). Lo que dicen los visitantes, horarios y consejos.
-quickAnswer: La Casa Tjong A Fie es la mansión de un comerciante de 1895 bellamente restaurada en el antiguo distrito de Kesawan de Medan, abierta todos los días de 9am a 5pm con recorridos guiados por sus patios, salón de baile y altar familiar. Es más tranquila justo a la apertura entre semana (9–10am); los fines de semana se mantiene concurrida de 11am a 4pm. Calcula entre 45 y 60 minutos.
+description: La Casa Tjong A Fie es la mansión de un comerciante de 1895 bellamente restaurada en el antiguo distrito de Kesawan de Medan, abierta de 9am a 5pm con recorridos guiados por sus patios, salón de baile y altar familiar. 4.6★ (3,688 reseñas). Lo que dicen los visitantes, horarios y consejos.
+quickAnswer: La Casa Tjong A Fie es la mansión de un comerciante de 1895 bellamente restaurada en el antiguo distrito de Kesawan de Medan, abierta de 9am a 5pm con recorridos guiados por sus patios, salón de baile y altar familiar. Es más tranquila justo a la apertura entre semana (9–10am); los fines de semana se mantiene concurrida de 11am a 4pm. Calcula entre 45 y 60 minutos.
 faq:
   - q: ¿Cuál es el horario de apertura?
-    a: La Casa Tjong A Fie está abierta todos los días de la semana, de 9:00 AM a 5:00 PM. Confirma antes de visitar, ya que el horario puede cambiar en días festivos.
+    a: La Casa Tjong A Fie está abierta de 9:00 AM a 5:00 PM todos los días excepto el día de Año Nuevo Chino, y no se permite la entrada después de las 4:30 PM. Confirma antes de visitar, ya que el horario puede cambiar en días festivos.
   - q: ¿Cuál es el momento más tranquilo para visitar?
     a: Las mañanas entre semana, entre las 9am y las 10am, son las más tranquilas. Los fines de semana, la afluencia aumenta de forma constante y se mantiene concurrida de 11am a 4pm, así que intenta llegar justo a la apertura si vas un sábado o domingo.
   - q: ¿Cuánto tiempo debería quedarme?
@@ -45,7 +45,7 @@ La mayoría de los visitantes llegan mediante aplicaciones de transporte (Grab o
 
 ## Cuándo ir
 
-La mansión está abierta todos los días de 9am a 5pm. Los datos de afluencia de visitantes muestran que las mañanas entre semana, entre las 9am y las 10am, son el momento más tranquilo de toda la semana.
+La mansión está abierta de 9am a 5pm todos los días salvo el día de Año Nuevo Chino, con última entrada a las 4:30pm. Los datos de afluencia de visitantes muestran que las mañanas entre semana, entre las 9am y las 10am, son el momento más tranquilo de toda la semana.
 
 Los fines de semana, espera un flujo más constante de visitantes, con el tramo más concurrido entre las 11am y las 4pm. Si quieres tener los patios para ti solo para tomar fotos, una visita temprana entre semana es tu mejor opción.
 

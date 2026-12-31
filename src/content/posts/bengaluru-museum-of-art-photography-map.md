@@ -83,7 +83,7 @@ faq:
     a: Cubbon Park is right next door for a walk before or after, and the Karnataka Chitrakala Parishath is a short ride away for more traditional art.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-28'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
@@ -124,4 +124,4 @@ MAP is well-known in Bengaluru now, not a hidden find, so plan around the crowds
 - **Etiquette**: photography is allowed in most galleries but flash and tripods usually aren't. Check gallery signage rather than assuming.
 - **Local mistake to avoid**: treating it as a quick one-hour stop. The museum is deceptively large across five levels, and rushing the textiles or photography floors is the most common regret visitors mention.
 
-Pair the visit with a stroll through Cubbon Park right next door, or walk over to the Karnataka Chitrakala Parishath if you want a second, more traditional art stop the same day.
+Pair the visit with a stroll through Cubbon Park right next door, or take a short ride to the Karnataka Chitrakala Parishath if you want a second, more traditional art stop the same day.

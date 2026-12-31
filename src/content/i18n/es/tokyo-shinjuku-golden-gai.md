@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tokyo-shinjuku-golden-gai
-srcHash: 'bb3eded57ec0'
+srcHash: 'b8223f95ce27'
 title: 'Shinjuku Golden-Gai: Guía de viaje de Tokio (4,3★)'
 description: 'Shinjuku Golden-Gai es un laberinto de seis callejones estrechos con cerca de 280 bares diminutos en Kabukicho, en el distrito de Shinjuku de Tokio. 4,3★ (13.447 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Shinjuku Golden-Gai es un laberinto de seis callejones estrechos con cerca de 280 bares diminutos en Kabukicho, en el distrito de Shinjuku de Tokio. La zona permanece abierta las 24 horas, aunque cada bar tiene su propio horario, casi siempre desde la tarde hasta la madrugada, y el barrio está más tranquilo entre semana de 7:00 a 15:00. Si vas después de las 23:00 un fin de semana, te encontrarás hombro con hombro en un pasillo apenas lo bastante ancho para dos personas.
@@ -57,6 +57,6 @@ Aquí también conviene quedarse en uno o dos bares durante toda la noche en lug
 
 ## Qué hay alrededor
 
-El santuario Hanazono bordea Golden-Gai por el este; es un santuario sintoísta en activo que, en los días de festival, monta un pequeño mercado nocturno. La calle principal de Kabukicho, con sus salones recreativos, sus torres de izakayas y el edificio del Robot Restaurant, queda a pocos minutos a pie hacia el suroeste.
+El santuario Hanazono bordea Golden-Gai por el este; es un santuario sintoísta en activo que, en los días de festival, monta un pequeño mercado nocturno. La calle principal de Kabukicho, con sus salones recreativos y sus torres de izakayas, queda a pocos minutos a pie hacia el suroeste.
 
 Si los diminutos asientos de Golden-Gai resultan demasiado apretados, Omoide Yokocho —otro conjunto de callejones de posguerra célebre por sus brochetas de yakitori— se encuentra al otro lado de la estación de Shinjuku y ofrece una buena parada de comparación en la misma noche.

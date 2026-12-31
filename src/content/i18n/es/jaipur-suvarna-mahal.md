@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: jaipur-suvarna-mahal
-srcHash: '28095d082889'
+srcHash: '9157ff8b634b'
 title: 'Suvarna Mahal: dónde comer en Jaipur'
 description: Suvarna Mahal es el comedor insignia dentro del Rambagh Palace (antigua residencia del maharajá, hoy un hotel Taj) en Bhawani Singh Road, en Jaipur — ideal para una cena tranquila de platos degustación de la cocina real rajastaní y del norte de la India, en un salón dorado iluminado por candelabros.
-quickAnswer: Suvarna Mahal es el comedor insignia dentro del Rambagh Palace (antigua residencia del maharajá, hoy un hotel Taj) en Bhawani Singh Road, en Jaipur — ideal para una cena tranquila de platos degustación de la cocina real rajastaní y del norte de la India, en un salón dorado iluminado por candelabros. Reserva mesa con al menos unos días de antelación, viste de manera elegante-informal o más formal, y reserva entre dos y tres horas; esto es un lujo ocasional, no una comida rápida.
+quickAnswer: Suvarna Mahal es el comedor insignia dentro del Rambagh Palace (antigua residencia del maharajá, hoy un hotel Taj) en Bhawani Singh Road, en Jaipur — ideal para una cena tranquila de platos degustación de la cocina real rajastaní y del norte de la India, en un salón dorado iluminado por candelabros. Reserva mesa con al menos unos días de antelación, viste con elegancia y con calzado cerrado, y reserva entre dos y tres horas; esto es un lujo ocasional, no una comida rápida.
 faq:
   - q: ¿Necesito reserva en Suvarna Mahal?
     a: Sí, reserva con antelación, idealmente unos días antes, y con más margen aún durante la temporada alta de invierno en Jaipur (noviembre-febrero) o la temporada de bodas, ya que es un comedor muy conocido dentro de un concurrido hotel palacio.
   - q: ¿Qué debo vestir?
-    a: Se espera un atuendo elegante-informal a formal — camisas con cuello para los hombres, nada de shorts ni chanclas. Es un comedor palaciego formal, no un local casual.
+    a: Se exige vestimenta elegante con calzado cerrado — camisas con cuello para los hombres, nada de shorts ni chanclas. Es un comedor palaciego formal, no un local casual.
   - q: ¿Cuánto cuesta la cena?
     a: Se ubica en un rango de precio medio a alto para Jaipur — más caro que los restaurantes locales típicos, acorde con la alta cocina de un hotel de cinco estrellas con patrimonio histórico. Confirma los precios actuales del menú directamente con el hotel antes de reservar.
   - q: ¿Cómo llego al Rambagh Palace?
@@ -48,7 +48,7 @@ Tómate unos minutos antes de que llegue la comida para observar bien el entorno
 
 Suvarna Mahal es conocido mucho más allá de Jaipur —atrae a huéspedes del hotel, dignatarios visitantes y viajeros que han leído sobre él mucho antes de llegar a Rajasthan, así que no esperes descubrir un lugar oculto; espera un salón pulido y popular que recompensa la planificación. Reserva tu mesa con antelación, idealmente unos días antes, y con más margen aún para fines de semana o la temporada de bodas (octubre a marzo), en lugar de llegar sin reserva.
 
-Viste de manera elegante: camisas con cuello o equivalente para los hombres y ropa de noche elegante son la norma, y los shorts o las chanclas se sentirán fuera de lugar. El pago se hace normalmente con tarjeta en este nivel de establecimiento. No es necesario llevar efectivo. A menudo el cargo por servicio ya está incluido en la cuenta, así que dar propina adicional es un gesto personal más que una expectativa; pregunta a tu mesero si tienes dudas.
+Viste de manera elegante, con calzado cerrado: camisas con cuello o equivalente para los hombres y ropa de noche elegante son la norma, y los shorts o las chanclas se sentirán fuera de lugar. El pago se hace normalmente con tarjeta en este nivel de establecimiento. No es necesario llevar efectivo. A menudo el cargo por servicio ya está incluido en la cuenta, así que dar propina adicional es un gesto personal más que una expectativa; pregunta a tu mesero si tienes dudas.
 
 El error más común de los visitantes es tratar esto como una parada turística rápida entre paseos. Llega relajado, planea entre dos y tres horas, y deja que los platos lleguen a su propio ritmo en lugar de apurar a la cocina.
 

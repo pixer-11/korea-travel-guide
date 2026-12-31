@@ -74,7 +74,7 @@ faq:
     a: The Zwinger, the Semperoper, the Hofkirche and the Taschenbergpalais are all next to the palace. The Fürstenzug porcelain mural is on Augustusstraße, and the Frauenkirche and Brühl Terrace are a few minutes' walk away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 ---
 
 Look up from the Small Palace Courtyard and you see a lattice of steel and translucent cushions where the sky used to be. That roof is the domed courtyard people photograph. It is also the hinge of the whole building: ticket desks, cloakroom and the doors to a dozen collections all open off it.
@@ -142,4 +142,4 @@ The palace sits in the Altstadt between the Zwinger, the Semperoper and the Cath
 - **On foot from Dresden Hauptbahnhof:** about 20 minutes north along Prager Straße and past the Altmarkt.
 - **From the Elbe:** climb the steps up from Schlossplatz to the Brühl Terrace for the riverside promenade.
 
-A full day pairs well: the Residenzschloss in the morning, then the Zwinger's Old Masters gallery or a walk across the Augustus Bridge to the Neustadt. The Taschenbergpalais, the baroque palace built for Augustus's mistress and now a hotel, stands directly opposite the entrance on Taschenberg.
+A full day pairs well: the Residenzschloss in the morning, then the Zwinger's Old Masters gallery (closed from 22 February to 5 March 2027) or a walk across the Augustus Bridge to the Neustadt. The Taschenbergpalais, the baroque palace built for Augustus's mistress and now a hotel, stands directly opposite the entrance on Taschenberg.

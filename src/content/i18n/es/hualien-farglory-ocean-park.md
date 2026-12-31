@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: hualien-farglory-ocean-park
-srcHash: '5331abe9f8b3'
+srcHash: '53ba05e89515'
 title: 'Farglory Ocean Park: guía de viaje de Hualien (4,4★)'
 description: 'Farglory Ocean Park, en el municipio de Shoufeng, justo al norte de la ciudad de Hualien, combina un acuario, un parque temático con espectáculos de animales y un teleférico construido alrededor de un muelle de estilo británico del siglo XIX. 4,4★ (28.483 opiniones): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Farglory Ocean Park, en el municipio de Shoufeng, justo al norte de la ciudad de Hualien, combina un acuario, un parque temático con espectáculos de animales y un teleférico, todo ello construido alrededor de un muelle que imita los del Reino Unido del siglo XIX. El horario habitual es de 9:30 a 17:00 y en verano varía entre semana y los fines de semana, así que conviene reservar un día entero en lugar de medio día. La afluencia es mayor los fines de semana, por lo que visitarlo en día de semana deja más espacio para moverse entre los pabellones del acuario y las atracciones.
+quickAnswer: Farglory Ocean Park, en el municipio de Shoufeng, justo al norte de la ciudad de Hualien, combina un acuario, un parque temático con espectáculos de animales y un teleférico, todo ello construido alrededor de un muelle que imita los del Reino Unido del siglo XIX. El horario habitual es de 9:30 a 17:00 y en verano varía entre semana y los fines de semana; además, en 2027 el parque cierra algunos miércoles fuera de las vacaciones, así que conviene reservar un día entero en lugar de medio día. La afluencia es mayor los fines de semana, por lo que visitarlo en día de semana deja más espacio para moverse entre los pabellones del acuario y las atracciones.
 faq:
   - q: ¿Cómo se llega a Farglory Ocean Park desde la ciudad de Hualien?
     a: Son unos 20 minutos en coche hacia el norte por la carretera costera hasta el municipio de Shoufeng. No hay ninguna estación de tren cerca, así que la mayoría de los visitantes utiliza un coche de alquiler, un escúter o una lanzadera o autobús turístico reservado con antelación.
   - q: ¿Cuál es el horario de apertura?
-    a: El horario habitual es de 9:30 a 17:00 todos los días, pero en verano varía entre semana y los fines de semana, así que conviene consultar el calendario oficial para la fecha de la visita. La venta de entradas y el acceso al parque terminan dos horas antes del cierre, a las 15:00 los días de horario habitual.
+    a: El horario habitual es de 9:30 a 17:00, pero en 2027 el parque cierra algunos miércoles fuera de las vacaciones y en verano el horario varía entre semana y los fines de semana, así que conviene consultar el calendario oficial para la fecha de la visita. La venta de entradas y el acceso al parque terminan dos horas antes del cierre, a las 15:00 los días de horario habitual.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Entre semana hay menos gente que los fines de semana, así que conviene llegar a las 10:00 un día laborable con horario habitual. Los fines de semana la mayor afluencia se concentra de 10:00 a 17:00, por lo que conviene evitar el sábado y el domingo si es posible.
   - q: ¿Cuánto tiempo conviene reservar para la visita?

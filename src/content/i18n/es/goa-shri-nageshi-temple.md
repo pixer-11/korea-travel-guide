@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: goa-shri-nageshi-temple
-srcHash: '364c32f399ac'
+srcHash: '465f87aa795d'
 title: 'Templo Shri Nageshi: Guía de Viaje de Goa (4.8★)'
 description: 'En el pueblo de Bandiwade, cerca de Ponda, se encuentra el templo Shri Nageshi, uno de los templos hindúes más antiguos y mejor conservados de Goa, dedicado a Nageshi (una forma de Shiva como señor de las serpientes). 4.8★ (3.124 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el pueblo de Bandiwade, cerca de Ponda, se encuentra el templo Shri Nageshi, uno de los templos hindúes más antiguos y mejor conservados de Goa, dedicado a Nageshi (una forma de Shiva como señor de las serpientes). Para una visita tranquila, conviene ir un día entre semana de 7 a 9 de la mañana, ya que los fines de semana el templo se llena entre el mediodía y las 8 de la tarde. Abre todos los días de 6:00 a 20:30 (los lunes hasta las 22:00), y con una hora es más que suficiente para recorrer el santuario y pasear por su antiguo patio de piedra.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Entre semana, de 7:00 a 9:00 de la mañana es el momento más tranquilo. Los fines de semana, conviene llegar entre las 7:00 y las 8:00, antes de que empiece la afluencia del mediodía a la tarde (12:00–20:00).
   - q: ¿Cómo se llega al templo Shri Nageshi?
-    a: Está en el pueblo de Bandiwade, cerca de Ponda, y la mejor manera de llegar es en escúter, taxi o auto de alquiler, a unos 45 minutos de Panjim. No hay tren ni estación de autobús cerca, pero sí hay estacionamiento en el lugar.
+    a: Está en el pueblo de Bandiwade, cerca de Ponda, y la mejor manera de llegar es en escúter, taxi o auto de alquiler, a unos 45 minutos de Panjim. La parada de autobuses de Ponda está a unos 4 km, no hay estación de tren cerca y sí hay estacionamiento en el lugar.
   - q: ¿Cuánto tiempo conviene planear para la visita?
     a: Entre 45 minutos y una hora alcanza para recorrer con calma el santuario, el patio, el deepstambha y el estanque.
   - q: ¿Hay que pagar entrada?
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-El templo Shri Nageshi no es una ruina que se observa detrás de una cuerda: es un santuario en pleno funcionamiento que lleva en uso ininterrumpido desde mucho antes de la llegada de los portugueses a Goa. La estructura actual data de los siglos XV y XVI, y es uno de los pocos templos del "cinturón de templos" de Ponda que sobrevivió a la destrucción de sitios hindúes en la costa durante la época colonial.
+El templo Shri Nageshi no es una ruina que se observa detrás de una cuerda: es un santuario en pleno funcionamiento que lleva en uso ininterrumpido desde mucho antes de la llegada de los portugueses a Goa. Una inscripción sitúa el templo aquí ya en 1413, y fue reconstruido en 1780. No lo alcanzó la persecución religiosa portuguesa que destruyó lugares hindúes a lo largo de la costa.
 
 Aquí se viene tanto por la atmósfera como por la arquitectura: un santuario bajo de techo de tejas, rodeado por un deepstambha de piedra (torre de lámparas) cuyo remate de bronce refleja la luz, todo ello en un patio tranquilo con sombra de frangipani y baniano.
 
@@ -32,7 +32,7 @@ Al entrar, presta atención a la arquitectura:
 
 - Un deepstambha de piedra de estilo Kashi, de pie en el patio delantero
 - Paneles de madera tallada en el techo del mandapa (sala de asambleas), entre los ejemplos de talla decorativa más antiguos que se conservan en Goa
-- Un estanque (tirtha) a un costado, usado para baños rituales
+- Un estanque (tirtha) frente al templo, usado para baños rituales
 - Campanas de bronce colgadas de las vigas del mandapa, dejadas por los devotos como ofrendas
 
 Durante el día, los sacerdotes realizan pujas, y con frecuencia se escucha el ritmo pausado de campanas y una caracola durante los aartis de la mañana y la tarde.
@@ -57,6 +57,7 @@ Este es un lugar de culto activo, no un museo, así que la etiqueta importa más
 
 - Quítate el calzado antes de subir a la plataforma del templo; hay estantes disponibles en la entrada.
 - Viste con recato: cubrir hombros y rodillas es la norma segura, especialmente para el santuario interior.
+- Algunos templos de los alrededores de Ponda no admiten visitantes extranjeros, al parecer incluido este, así que pregunta en la puerta antes de entrar.
 - La fotografía suele estar permitida en el patio, pero conviene preguntar antes de fotografiar el santuario interior o a los sacerdotes en pleno ritual.
 - No se cobra entrada, aunque es costumbre dejar una pequeña donación en efectivo si participas en una puja o recibes prasad como bendición.
 - Si ves que otros lo hacen, rodea el santuario en sentido horario: es la dirección habitual para el parikrama en este templo.

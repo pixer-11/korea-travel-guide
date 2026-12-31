@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: fukuoka-fukuoka-city-science-museum
-srcHash: 'd95c90cbaef7'
+srcHash: '1f9d898e23d7'
 title: 'Museo de Ciencias de Fukuoka: Guía de viaje (4.2★)'
 description: 'El Museo de Ciencias de la Ciudad de Fukuoka, en Ropponmatsu (distrito de Chuo), es un museo interactivo con planetario que dedica varias plantas al espacio, las ciencias de la vida y el medio ambiente. 4.2★ (3.574 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Museo de Ciencias de la Ciudad de Fukuoka, en Ropponmatsu (distrito de Chuo), es un museo interactivo con planetario que reparte a lo largo de varias plantas contenidos sobre el espacio, las ciencias de la vida y el medio ambiente. Abre todos los días de 9:30 a 21:30, salvo los martes, y los fines de semana se llena entre las 11:00 y las 20:00, así que conviene visitarlo por la mañana, justo a la apertura. Calcule entre dos y tres horas si quiere ver también una sesión de planetario además de las salas de exposición.
+quickAnswer: El Museo de Ciencias de la Ciudad de Fukuoka, en Ropponmatsu (distrito de Chuo), es un museo interactivo con planetario que reparte a lo largo de varias plantas contenidos sobre el espacio, las ciencias de la vida y el medio ambiente. El edificio abre de 9:30 a 21:30 y cierra la mayoría de los martes, pero la sala de exposiciones cierra a las 18:00; los fines de semana se llena entre las 11:00 y las 20:00, así que conviene visitarlo por la mañana, justo a la apertura. Calcule entre dos y tres horas si quiere ver también una sesión de planetario además de las salas de exposición.
 faq:
   - q: ¿Cuál es el horario de apertura?
-    a: Abre todos los días de 9:30 a 21:30, excepto los martes, día en que el museo permanece cerrado por completo.
+    a: El edificio abre de 9:30 a 21:30, pero la sala de exposiciones cierra a las 18:00. Cierra los martes (el siguiente día laborable si el martes es festivo), salvo durante las vacaciones escolares, y del 28 de diciembre al 1 de enero.
   - q: ¿Cómo se llega al Museo de Ciencias de la Ciudad de Fukuoka?
     a: Se llega caminando desde la estación de Ropponmatsu, en la línea de metro Nanakuma, dentro del barrio de Ropponmatsu, en el distrito de Chuo, con fácil acceso desde Tenjin o la estación de Hakata.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
@@ -45,11 +45,11 @@ Si se viene desde Tenjin o la estación de Hakata, el trayecto en metro es senci
 
 ## Cuándo ir
 
-El museo abre de 9:30 a 21:30 todos los días excepto los martes, cuando cierra por completo. Ese horario tan amplio es poco habitual en un museo japonés y ofrece bastante flexibilidad, incluida la posibilidad de visitarlo por la tarde tras un día completo de turismo en otra parte de la ciudad.
+El edificio funciona de 9:30 a 21:30 y cierra los martes, salvo en las vacaciones de primavera, la Golden Week y las vacaciones de verano e invierno, cuando abre todos los días excepto en el cierre de Año Nuevo. La sala de exposiciones cierra mucho antes, a las 18:00 (a las 19:00 en las vacaciones de verano), así que no la deje para última hora del día.
 
 Los fines de semana hay bastante afluencia. Si es posible, conviene visitarlo un día laborable por la mañana, poco después de la apertura, o bien, en fin de semana, llegar justo cuando abren las puertas, a las 9:30, antes de que se forme la avalancha de media mañana.
 
-Las tardes entre semana también suelen ser más tranquilas, ya que el horario ampliado hace que el público que llega tras el trabajo o la escuela se reparta en lugar de concentrarse al mediodía.
+No llegue a última hora de la tarde, ya que las salas cierran bastante antes que el edificio.
 
 ## Cómo visitarlo como un local
 
@@ -61,4 +61,4 @@ Al tratarse de un museo muy conocido y muy visitado, y no de un lugar poco frecu
 
 La señalización está sobre todo en japonés, aunque muchas de las exhibiciones interactivas son lo bastante visuales como para entenderse sin necesidad de traducción. Si visita el museo con niños, las plantas de medio ambiente y física suelen mantener su atención durante más tiempo, así que conviene dejar los paneles más densos sobre ciencia espacial para un recorrido más pausado hacia el final de la visita.
 
-No olvide que el museo permanece cerrado todo el día los martes, una peculiaridad del horario que sorprende a bastantes visitantes que dan por hecho que rige el horario laboral habitual.
+No olvide que el museo cierra la mayoría de los martes, una peculiaridad del horario que sorprende a bastantes visitantes.

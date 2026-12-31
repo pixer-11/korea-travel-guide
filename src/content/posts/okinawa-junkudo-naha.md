@@ -1,6 +1,6 @@
 ---
 title: 'JUNKUDO Naha: Okinawa Travel Guide (4.4★)'
-description: JUNKUDO Naha is a large multi-floor bookstore on Kokusai-dori in Naha's Makishi district, filling basement 1 to the 3rd floor of the D-NAHA building, a short walk from Makishi Station on the Yui Rail monorail. 4.4★ (3,545 reviews). What visitors say, hours, and tips.
+description: JUNKUDO Naha is a large multi-floor bookstore on Okiei-dori, just off Kokusai-dori in Naha's Makishi district, filling basement 1 to the 3rd floor of the D-NAHA building, about 3 minutes on foot from Miebashi Station on the Yui Rail monorail. 4.4★ (3,545 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Okinawa
 category: hidden-gem
@@ -46,10 +46,10 @@ place:
 tags:
   - okinawa
   - bookshop
-quickAnswer: JUNKUDO Naha is a large multi-floor bookstore on Kokusai-dori in Naha's Makishi district, filling basement 1 to the 3rd floor of the D-NAHA building, a short walk from Makishi Station on the Yui Rail monorail. It opens 10am–9pm every day of the week, so it makes an easy evening stop or a cool, dry break from the street. Go for its Okinawa books, maps and Japanese stationery, and give yourself an hour.
+quickAnswer: JUNKUDO Naha is a large multi-floor bookstore on Okiei-dori, just off Kokusai-dori in Naha's Makishi district, filling basement 1 to the 3rd floor of the D-NAHA building, about 3 minutes on foot from Miebashi Station on the Yui Rail monorail. It opens 10am–9pm every day of the week, so it makes an easy evening stop or a cool, dry break from the street. Go for its Okinawa books, maps and Japanese stationery, and give yourself an hour.
 faq:
   - q: How do I get to JUNKUDO Naha?
-    a: Take the Yui Rail monorail to Makishi Station, then walk to the D-NAHA building at Makishi 1-chome by Kokusai-dori. The store fills basement 1 to the 3rd floor. The monorail runs direct from Naha Airport.
+    a: Take the Yui Rail monorail to Miebashi Station, then walk about 3 minutes down Okiei-dori to the D-NAHA building at Makishi 1-chome. The store fills basement 1 to the 3rd floor. The monorail runs direct from Naha Airport.
   - q: What are the opening hours?
     a: It is open 10am–9pm every day, Monday to Sunday. Hours can change around holidays, so check before a late visit.
   - q: Are there books in English or about Okinawa?
@@ -57,13 +57,13 @@ faq:
   - q: How long should I spend there?
     a: An hour is enough to browse the Okinawa shelves and a couple of floors. Allow longer if you're hunting for manga or stationery.
   - q: What is nearby?
-    a: Kokusai-dori is right outside. The Heiwa-dori and Ichiba-hondori arcades lead to the Makishi Public Market, and the Tsuboya pottery district is a short walk beyond.
+    a: Kokusai-dori is a short walk down Okiei-dori. The Heiwa-dori and Ichiba-hondori arcades lead to the Makishi Public Market, and the Tsuboya pottery district is a short walk beyond.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-08'
+updatedDate: '2027-01-01'
 ---
 
-Kokusai-dori is mostly souvenir shops, shisa figurines and awamori bottles. Then you go through the doors of the D-NAHA building and there are four floors of books, from the basement up to the 3rd floor. JUNKUDO Naha is one of the city's best-known bookstores, and it is consistently well rated by the people who use it.
+Kokusai-dori is mostly souvenir shops, shisa figurines and awamori bottles. Then you turn up Okiei-dori, go through the doors of the D-NAHA building and there are four floors of books, from the basement up to the 3rd floor. JUNKUDO Naha is one of the city's best-known bookstores, and it is consistently well rated by the people who use it.
 
 It isn't a secret. Plenty of residents and visitors already know it. The appeal is simpler: in a district built for buying keepsakes, here is a place to slow down and leave with something you'll actually read.
 
@@ -93,11 +93,11 @@ This is the section that justifies the detour. Okinawa has its own publishing wo
 
 A photo book of Kerama blues or a Ryukyu textile pattern guide also makes a lighter souvenir than another box of beni-imo tarts.
 
-## Getting to Makishi
+## Getting to the store
 
-The nearest station is Makishi on the Yui Rail monorail, the line that runs from Naha Airport to Shuri. From the station, walk down toward Kokusai-dori and look for the D-NAHA building at Makishi 1-chome. The trip from the airport is direct, with no changes.
+The nearest station is Miebashi on the Yui Rail monorail, the line that runs from Naha Airport through Shuri to Tedako-Uranishi. From the station, walk about 3 minutes down Okiei-dori toward Kokusai-dori and look for the D-NAHA building at Makishi 1-chome. The trip from the airport is direct, with no changes.
 
-You can just as easily arrive on foot from elsewhere on Kokusai-dori. The street runs about 1.6km, and the Makishi end is the one nearest the store. Prefectural Office Station sits at the opposite end.
+You can just as easily arrive on foot from Kokusai-dori. The street runs about 1.6km, and Okiei-dori branches off it toward the store.
 
 ## Browsing and paying, Japanese style
 
@@ -121,6 +121,6 @@ The store opens 10am–9pm every day, including Sundays. That schedule fits most
 - **Rainy or very hot afternoon:** spend an hour indoors before going back to the arcades.
 - **Evening:** come after dinner, when most sightseeing has wound down but the shelves are still open.
 
-From here, the covered Heiwa-dori and Ichiba-hondori arcades branch off Kokusai-dori toward the Makishi Public Market. Upstairs at the market you can have fish you bought below cooked for you. Keep walking and you reach the Tsuboya pottery district and its yachimun workshops. A bag of Okinawa books and a Tsuboya cup make a good pair to take home.
+From here, walk back to Kokusai-dori, where the covered Heiwa-dori and Ichiba-hondori arcades branch off toward the Makishi Public Market. Upstairs at the market you can have fish you bought below cooked for you. Keep walking and you reach the Tsuboya pottery district and its yachimun workshops. A bag of Okinawa books and a Tsuboya cup make a good pair to take home.
 
 Check the hours before you go, since they can change around holidays.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: oxford-oxford-botanic-garden
-srcHash: '25ffbd48fa52'
+srcHash: '94c0d0735961'
 title: 'Jardín Botánico de Oxford: guía de viaje (4.5★)'
 description: En Rose Lane, al final oriental de la High Street de Oxford y junto al puente de Magdalen, se encuentra el Jardín Botánico de Oxford (Oxford Botanic Garden). Con 4.5★ en 5,767 reseñas, aquí tiene las opiniones de los visitantes, el horario y varios consejos.
 quickAnswer: El Jardín Botánico de Oxford (Oxford Botanic Garden) está en Rose Lane, al final oriental de la High Street y al lado del puente de Magdalen. Es el jardín botánico más antiguo de Gran Bretaña y normalmente abre todos los días a las 10am. Cierra a las 4pm de noviembre a febrero, a las 5pm en marzo, abril, septiembre y octubre, y a las 6pm de mayo a agosto. Llegue a la hora de apertura, ya que de 10am a 11am es la hora más tranquila y las tardes de fin de semana, a partir del mediodía, son las más concurridas.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Jardín Botánico de Oxford?
     a: La primera hora, de 10am a 11am, es la más tranquila tanto entre semana como en fin de semana. Procure evitar las tardes de fin de semana a partir del mediodía, que es cuando hay mayor afluencia.
   - q: ¿Cuál es el horario de apertura?
-    a: El jardín normalmente abre todos los días a las 10am y cierra a las 4pm de noviembre a febrero, a las 5pm en marzo, abril, septiembre y octubre, y a las 6pm de mayo a agosto. El último acceso es una hora antes del cierre.
+    a: El jardín normalmente abre todos los días a las 10am y cierra a las 4pm de noviembre a febrero, a las 5pm en marzo, abril, septiembre y octubre, y a las 6pm de mayo a agosto. El último acceso es una hora antes del cierre. El jardín cierra por Navidad y Año Nuevo (del 23 de diciembre de 2026 al 1 de enero de 2027).
   - q: ¿Cómo se llega desde la estación de tren de Oxford?
     a: A pie se tarda unos 25–30 minutos. Hay que caminar hacia el este por Queen Street y la High Street hasta Rose Lane. También puede tomar un autobús por la High Street y bajarse en la parada de Magdalen College.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -36,7 +36,7 @@ Tolkien también paseaba por aquí. Su árbol favorito era un pino negro que per
 
 ## Cuándo ir y cómo llegar
 
-El jardín normalmente abre todos los días a las 10am y cierra a las 4pm de noviembre a febrero, a las 5pm en marzo, abril, septiembre y octubre, y a las 6pm de mayo a agosto. El último acceso es una hora antes del cierre. La hora más tranquila, tanto entre semana como en fin de semana, es la de **10am–11am**. Si puede, evite las tardes de fin de semana a partir del **mediodía**, ya que a esas horas los invernaderos se llenan y por los estrechos senderos entre los parterres hay que avanzar despacio y en fila de uno.
+El jardín normalmente abre todos los días a las 10am y cierra a las 4pm de noviembre a febrero, a las 5pm en marzo, abril, septiembre y octubre, y a las 6pm de mayo a agosto. El último acceso es una hora antes del cierre. El jardín cierra por Navidad y Año Nuevo (del 23 de diciembre de 2026 al 1 de enero de 2027). La hora más tranquila, tanto entre semana como en fin de semana, es la de **10am–11am**. Si puede, evite las tardes de fin de semana a partir del **mediodía**, ya que a esas horas los invernaderos se llenan y por los estrechos senderos entre los parterres hay que avanzar despacio y en fila de uno.
 
 Para dar una vuelta sin prisas hacen falta entre 60 y 90 minutos, o más si se detiene a leer las etiquetas. Formas de llegar:
 

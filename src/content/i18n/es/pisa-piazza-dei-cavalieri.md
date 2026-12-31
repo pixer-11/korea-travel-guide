@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: pisa-piazza-dei-cavalieri
-srcHash: '4caaf7bee9f9'
+srcHash: '71eaecf539c7'
 title: 'Piazza dei Cavalieri: Guía de viaje de Pisa (4,6★)'
 description: Piazza dei Cavalieri es la segunda plaza de Pisa, a cinco minutos a pie de la Torre Inclinada, y está más tranquila entre las 7 y las 9 de la mañana entre semana (de 7 a 10 los fines de semana) antes de que lleguen los grupos turísticos.
 quickAnswer: Piazza dei Cavalieri es la segunda plaza de Pisa, a cinco minutos a pie de la Torre Inclinada, y está más tranquila entre las 7 y las 9 de la mañana entre semana (de 7 a 10 los fines de semana) antes de que lleguen los grupos turísticos. Está abierta las 24 horas y es de acceso libre, aunque el Palazzo della Carovana y la iglesia de Santo Stefano tienen sus propios horarios de visita. Calcula entre 20 y 30 minutos, más si te quedas tomando un café en el borde de la plaza.
@@ -61,7 +61,7 @@ Desde aquí, es fácil llegar al Jardín Botánico (uno de los más antiguos de 
 
 Ve a primera hora de la mañana para evitar los grupos con guía. Si quieres hacer fotos sin que aparezcan desconocidos en el encuadre, procura ir a las 7 de la mañana entre semana.
 
-Al tratarse de una plaza y no de una atracción de pago, no hay nada que reservar ni entradas que comprar para acceder a ella; simplemente entra caminando. Las visitas al interior del Palazzo della Carovana se hacen en grupos acompañados y en horarios establecidos. Cada adulto debe reservar individualmente en línea. En el caso de los menores, un adulto debe hacer la reserva por ellos y acompañarlos. Consulta por separado los horarios de visita de la iglesia.
+Al tratarse de una plaza y no de una atracción de pago, no hay nada que reservar ni entradas que comprar para acceder a ella; simplemente entra caminando. Las visitas al interior del Palazzo della Carovana se hacen en grupos acompañados y en horarios establecidos. Cada adulto debe reservar individualmente en línea. En el caso de los menores, un adulto debe hacer la reserva por ellos y acompañarlos. Consulta también la iglesia por separado, porque las obras de restauración han limitado las visitas al interior.
 
 El pago apenas entra en juego aquí: no hay que comprar nada para acceder, solo si te sientas en un café, donde las tarjetas se aceptan ampliamente.
 

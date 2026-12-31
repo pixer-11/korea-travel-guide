@@ -58,7 +58,7 @@ faq:
     a: Yes, a little. You reach it by a steep flight of outdoor steps up the mound. Take it slowly, and check English Heritage's accessibility information beforehand if steps are difficult for you.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## A keep on a hill of earth
@@ -110,4 +110,4 @@ You can link it with several sights close by:
 - **York Castle Museum**, just across the Eye of York, for Victorian street reconstructions and the old debtors' prison
 - **Jorvik Viking Centre** on Coppergate, a couple of minutes' walk away
 - **The Shambles**, about ten minutes north through the medieval lanes
-- **Fairfax House** on Castlegate, a restored Georgian townhouse
+- **Fairfax House** on Castlegate, a restored Georgian townhouse (closed from 4 to 29 January 2027)

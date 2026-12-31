@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: mumbai-jogeshwari-caves
-srcHash: '6efea1895239'
+srcHash: 'b5553d9eb317'
 title: 'Cuevas de Jogeshwari: Guía de viaje de Bombay (4.4★)'
-description: 'Las cuevas de Jogeshwari, escondidas en Jogeshwari East, en los suburbios del norte de Bombay, se encuentran entre los templos rupestres más antiguos de la India, tallados a mediados del siglo I. 4.4★ (3.297 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: Las cuevas de Jogeshwari, escondidas en Jogeshwari East, en los suburbios del norte de Bombay, se encuentran entre los templos rupestres más antiguos de la India, tallados a mediados del siglo I. Abren todos los días de 6:00 a 13:00 y de 16:30 a 21:00, y el mejor momento para visitarlas con tranquilidad es entre las 7:00 y las 8:00, cualquier día de la semana. Evita las tardes de fin de semana entre las 17:00 y las 21:00, cuando el templo registra más afluencia de fieles.
+description: 'Las cuevas de Jogeshwari, escondidas en Jogeshwari East, en los suburbios del norte de Bombay, se encuentran entre los templos rupestres hindúes más antiguos de la región, tallados en el siglo VI. 4.4★ (3.297 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: Las cuevas de Jogeshwari, escondidas en Jogeshwari East, en los suburbios del norte de Bombay, se encuentran entre los templos rupestres hindúes más antiguos de la región, tallados en el siglo VI. Abren todos los días de 6:00 a 13:00 y de 16:30 a 21:00, y el mejor momento para visitarlas con tranquilidad es entre las 7:00 y las 8:00, cualquier día de la semana. Evita las tardes de fin de semana entre las 17:00 y las 21:00, cuando el templo registra más afluencia de fieles.
 faq:
   - q: ¿Cuál es el horario de las cuevas de Jogeshwari?
     a: Abren todos los días de 6:00 a 13:00 y luego de 16:30 a 21:00. Entre la 1:00 p. m. y las 4:30 p. m. las cuevas permanecen cerradas al público, así que conviene organizar la visita teniendo en cuenta ese cierre de mediodía.
@@ -24,7 +24,7 @@ Eso es lo primero que sorprende: no se trata de un monumento acordonado en lo al
 
 ## Por qué son importantes las cuevas de Jogeshwari
 
-Estas cuevas son anteriores a Elefanta y a los complejos de Ajanta y Ellora, tierra adentro, y fueron talladas hacia mediados del siglo I. En origen tuvieron uso tanto hindú como budista, algo que se refleja en la mezcla de tallas que se conservan en su interior.
+Estas cuevas fueron precursoras de Elefanta y están entre los conjuntos rupestres más antiguos de la zona de Bombay. Se cree que los artesanos llegaron aquí desde Ajanta. Son templos rupestres hindúes, aunque parte de las esculturas y los pilares siguen la arquitectura budista mahayana.
 
 La sala principal se organiza en torno a un santuario dedicado a Jogeshwari, una forma de la diosa Durga que todavía hoy recibe culto activo. Enormes columnas de piedra sostienen un techo ennegrecido por siglos de lámparas de aceite y humo de incienso.
 
@@ -32,13 +32,13 @@ Busca las erosionadas figuras guardianas dvarapala que flanquean las entradas y 
 
 ## Cómo llegar
 
-La estación más cercana es Jogeshwari, en la línea suburbana de Western Railway, a unos 10-15 minutos a pie o un breve trayecto en auto-rickshaw desde las cuevas. Desde la estación, camina hacia el este y pregunta por "Gupha Tekdi"; los lugareños conocen el lugar con ese nombre aunque no aparezca así en los mapas.
+La estación más cercana es Jogeshwari (East), en la línea 7 del metro. La estación Jogeshwari de la línea suburbana de Western Railway está a unos 10-15 minutos a pie o un breve trayecto en auto-rickshaw de las cuevas. Desde la estación, camina hacia el este y pregunta por "Gupha Tekdi"; los lugareños conocen el lugar con ese nombre aunque no aparezca así en los mapas.
 
 Si vienes desde el sur de Bombay o desde el aeropuerto, lo más sencillo es un taxi o una app de transporte, aunque el último tramo es estrecho y probablemente termines caminando. No hay aparcamiento propio, así que conviene dejar el coche en una calle secundaria o llegar directamente en tren.
 
 ## Qué encontrarás realmente en el interior
 
-Las cuevas son de tamaño reducido en comparación con Elefanta, y en 30-45 minutos puedes recorrer la sala principal y el santuario. Lleva una linterna pequeña o usa la luz del teléfono, ya que la iluminación interior es tenue y desigual en algunos puntos.
+Este es uno de los templos rupestres hindúes más grandes, pero en 30-45 minutos puedes recorrer la sala principal y el santuario. Lleva una linterna pequeña o usa la luz del teléfono, ya que la iluminación interior es tenue y desigual en algunos puntos.
 
 Vale la pena fijarse en:
 

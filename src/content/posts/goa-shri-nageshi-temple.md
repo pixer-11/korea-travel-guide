@@ -65,19 +65,19 @@ faq:
   - q: When is the quietest time to visit?
     a: Weekdays between 7am and 9am are calmest. On weekends, arrive between 7am and 8am, before the midday-to-evening rush (12pm–8pm) builds up.
   - q: How do I get to Shri Nageshi Temple?
-    a: It's in Bandiwade village near Ponda, best reached by scooter, taxi or rental car. It takes about 45 minutes from Panjim. There's no direct train or bus station nearby, and on-site parking is available.
+    a: It's in Bandiwade village near Ponda, best reached by scooter, taxi or rental car. It takes about 45 minutes from Panjim. The Ponda bus stand is about 4 km away, there's no train station nearby, and on-site parking is available.
   - q: How long should I plan to spend here?
     a: About 45 minutes to an hour covers the sanctum, courtyard, deepstambha, and tank at an unhurried pace.
   - q: Is there an entry fee?
     a: No entry fee is charged, though small cash donations are customary if you join a puja or receive prasad.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-26'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
 
-Shri Nageshi Temple isn't a ruin you view from behind a rope. It's a working shrine that has been in continuous use since well before the Portuguese arrived in Goa. The current structure dates to the 15th–16th century, one of the few temples in the Ponda "temple belt" that survived the colonial-era destruction of Hindu sites along the coast.
+Shri Nageshi Temple isn't a ruin you view from behind a rope. It's a working shrine that has been in continuous use since well before the Portuguese arrived in Goa. An inscription places the temple here by 1413, and it was rebuilt in 1780. It was untouched by the Portuguese religious persecution that destroyed Hindu sites along the coast.
 
 You come here for the atmosphere as much as the architecture: a squat, tiled-roof sanctum ringed by a stone deepstambha (lamp tower), its brass finial catching the light, set in a quiet courtyard shaded by frangipani and banyan.
 
@@ -89,7 +89,7 @@ Notice the architecture as you walk in:
 
 - A Kashi-style stone deepstambha standing in the front courtyard
 - Wood-carved ceiling panels inside the mandapa (assembly hall), some of the oldest decorative woodwork surviving in Goa
-- A tank (tirtha) to one side, used for ritual bathing
+- A tank (tirtha) in front of the temple, used for ritual bathing
 - Brass bells hung along the mandapa's beams, left by devotees as offerings
 
 Priests conduct pujas through the day, and you'll often hear the low rhythm of bells and a conch during the morning and evening aartis.
@@ -114,6 +114,7 @@ This is an active place of worship, not a museum, so the etiquette matters more 
 
 - Remove your footwear before stepping onto the temple platform, racks are provided at the entrance.
 - Dress modestly: shoulders and knees covered is the safe rule, especially for the inner sanctum.
+- Some temples around Ponda refuse entry to foreign visitors, reportedly including this one, so ask at the gate before you go in.
 - Photography is generally fine in the courtyard, but ask before photographing the inner shrine or priests mid-ritual.
 - There's no entry fee, but small cash donations are customary if you take part in a puja or want a token blessing (prasad).
 - Circle the sanctum clockwise if you see others doing so. It's the customary direction for parikrama here.

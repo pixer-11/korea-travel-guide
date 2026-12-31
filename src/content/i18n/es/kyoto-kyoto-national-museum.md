@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: kyoto-kyoto-national-museum
-srcHash: '75d25120e65f'
+srcHash: 'bba4c9fcb4cf'
 title: 'Museo Nacional de Kioto: guía de viaje (4.2★)'
 description: 'A pocos pasos de Sanjusangendo y del santuario Toyokuni, en el distrito de Higashiyama, el Museo Nacional de Kioto guarda una de las grandes colecciones japonesas de escultura budista, caligrafía y orfebrería. 4.2★ (8,526 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: A pocos pasos de Sanjusangendo y del santuario Toyokuni, en el distrito de Higashiyama, el Museo Nacional de Kioto guarda una de las grandes colecciones japonesas de escultura budista, caligrafía y orfebrería. Las exposiciones de la colección se pueden visitar de 9:30 a. m. a 5 p. m. y los viernes hasta las 8 p. m. La última entrada es media hora antes del cierre. El horario de las exposiciones temporales varía y los días en que solo se abren los jardines el horario es de 9:30 a. m. a 5 p. m. El museo suele cerrar los lunes y la mayor afluencia se registra los fines de semana entre las 10 a. m. y las 5 p. m., así que, cuando se exponga la colección, procure ir un viernes de 5 p. m. a 6 p. m. Reserve entre dos y tres horas para ver la colección o una exposición temporal.
 faq:
   - q: ¿Cuál es el horario del Museo Nacional de Kioto?
-    a: Las exposiciones de la colección se pueden visitar de martes a domingo de 9:30 a. m. a 5:00 p. m., con última entrada a las 4:30 p. m., y los viernes hasta las 8:00 p. m., con última entrada a las 7:30 p. m. El horario de las exposiciones temporales varía. Si el lunes es festivo nacional, el museo abre ese día y cierra el martes en su lugar. Del 24 de marzo al 18 de abril de 2027 solo se pueden visitar los jardines y las exposiciones al aire libre, de 9:30 a. m. a 5:00 p. m., con última entrada a las 4:30 p. m.
+    a: Las exposiciones de la colección se pueden visitar de martes a domingo de 9:30 a. m. a 5:00 p. m., con última entrada a las 4:30 p. m., y los viernes hasta las 8:00 p. m., con última entrada a las 7:30 p. m. El horario de las exposiciones temporales varía. Si el lunes es festivo nacional, el museo abre ese día y cierra el martes en su lugar. También cierra por Año Nuevo (del 28 de diciembre de 2026 al 1 de enero de 2027). Del 24 de marzo al 18 de abril de 2027 solo se pueden visitar los jardines y las exposiciones al aire libre, de 9:30 a. m. a 5:00 p. m., con última entrada a las 4:30 p. m. Las salas de exposición también cierran por cambio de montaje del 31 de mayo al 7 de junio de 2027.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Cuando se expone la colección, el momento más tranquilo es el viernes de 5 p. m. a 6 p. m. Esos viernes las salas permanecen abiertas hasta las 8 p. m.
   - q: ¿Cuándo conviene evitarlo?
@@ -49,7 +49,7 @@ Antes de ponerse en la cola de las entradas, dedique diez minutos al exterior. E
 
 Lejos de ser un rincón tranquilo escondido en una callejuela, este museo es una de las paradas más populares de la ruta de templos de Higashiyama, y los fines de semana se llena en consecuencia. Según los patrones de afluencia del propio museo, la avalancha se produce los sábados y domingos entre las 10 a. m. y las 5 p. m., justo cuando la mayoría de los grupos organizados y de los excursionistas de un día recorren el barrio.
 
-Las exposiciones de la colección se pueden visitar de 9:30 a. m. a 5:00 p. m., salvo los viernes, en que el horario se amplía hasta las 8:00 p. m. La última entrada es media hora antes del cierre. Cuando se expone la colección, la hora más tranquila es la del viernes de 5 p. m. a 6 p. m. El horario de las exposiciones temporales varía. El museo cierra los lunes, salvo si el lunes es festivo nacional, en cuyo caso cierra el martes. Del 24 de marzo al 18 de abril de 2027 solo se pueden visitar los jardines y las exposiciones al aire libre, de 9:30 a. m. a 5:00 p. m., con última entrada a las 4:30 p. m.
+Las exposiciones de la colección se pueden visitar de 9:30 a. m. a 5:00 p. m., salvo los viernes, en que el horario se amplía hasta las 8:00 p. m. La última entrada es media hora antes del cierre. Cuando se expone la colección, la hora más tranquila es la del viernes de 5 p. m. a 6 p. m. El horario de las exposiciones temporales varía. El museo cierra los lunes, salvo si el lunes es festivo nacional, en cuyo caso cierra el martes. Del 24 de marzo al 18 de abril de 2027 solo se pueden visitar los jardines y las exposiciones al aire libre, de 9:30 a. m. a 5:00 p. m., con última entrada a las 4:30 p. m. Las salas de exposición también cierran por cambio de montaje del 31 de mayo al 7 de junio de 2027.
 
 ## La cafetería del museo y los bancos del jardín
 

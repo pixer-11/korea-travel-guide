@@ -19,26 +19,18 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Teshima_Art_Museum_06.jpg"
 place:
-  id: "ChIJ3QaO37P0UzURVNzwCk7YH_Q"
-  name: "Teshima Art Museum"
-  address: "607 Teshimakarato, Tonosho, Shozu District, Kagawa 761-4662, Japan"
+  id: ChIJ3QaO37P0UzURVNzwCk7YH_Q
+  name: Teshima Art Museum
+  address: 607 Teshimakarato, Tonosho, Shozu District, Kagawa 761-4662, Japan
   rating: 4.6
   userRatingsTotal: 2456
-  googleMapsUrl: "https://maps.google.com/?cid=17591016499235052628&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=17591016499235052628&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 34.489703299999995
   lng: 134.0903344
-  phone: "+81 879-68-3555"
-  openingHours:
-    - "Monday: 10:00 AM – 4:00 PM"
-    - "Tuesday: Closed"
-    - "Wednesday: 10:00 AM – 4:00 PM"
-    - "Thursday: 10:00 AM – 4:00 PM"
-    - "Friday: 10:00 AM – 4:00 PM"
-    - "Saturday: 10:00 AM – 4:00 PM"
-    - "Sunday: 10:00 AM – 4:00 PM"
+  phone: +81 879-68-3555
   busyness:
-    updated: 2026-10-12
+    updated: 2026-10-12T00:00:00.000Z
     weekdayBusy:
       - 10
       - 11
@@ -51,16 +43,17 @@ place:
       - 13
       - 14
       - 15
-    venueId: "ven_515f4859376b43777a4e5652557a55305037334f6151334a496843"
+    venueId: ven_515f4859376b43777a4e5652557a55305037334f6151334a496843
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - "naoshima"
   - "museum"
-quickAnswer: Teshima Art Museum sits on Teshima island in the Karato district, a short ferry hop from Naoshima's Miyanoura port to Teshima's Ieura port, then a bus or e-bike ride uphill. Book a timed ticket on the official Benesse Art Site site, avoid weekends (busy from 10am to 4pm), and remember it is closed on Tuesdays.
+quickAnswer: Teshima Art Museum sits on Teshima island in the Karato district, a short ferry hop from Naoshima's Miyanoura port to Teshima's Ieura port, then a bus or e-bike ride uphill. Book a timed ticket on the official Benesse Art Site site, avoid weekends (busy from 10am to 4pm), and remember it is closed on Tuesdays, and from December to February also on Wednesdays and Thursdays.
 faq:
   - q: Is Teshima Art Museum on Naoshima?
     a: No. It is on Teshima, the neighbouring island. Take a ferry from Naoshima's Miyanoura port to Ieura on Teshima, then a bus or e-bike to the Karato area.
   - q: When is the quietest time to visit?
-    a: Weekends are busy for the whole day, 10am–4pm. A weekday visit is the best way to get more space. It is closed on Tuesdays.
+    a: Weekends are busy for the whole day, 10am–4pm. A weekday visit is the best way to get more space. It is closed on Tuesdays, and from December to February also on Wednesdays and Thursdays.
   - q: Do I need to book tickets?
     a: Yes, booking is strongly advised. Timed tickets are sold on the official Benesse Art Site website, and the current price is posted there.
   - q: How long should I spend there?
@@ -69,6 +62,7 @@ faq:
     a: No. Photography isn't allowed in the main space. You also take your shoes off, and visitors stay quiet.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## A concrete shell on a hill of rice terraces

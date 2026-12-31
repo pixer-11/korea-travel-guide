@@ -92,7 +92,7 @@ faq:
     a: The Botanical Garden of Pisa, one of Europe's oldest, is a short walk away, along with student cafés and trattorias serving local dishes like cecina.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 ---
 
 ## Why bother with a second square
@@ -138,7 +138,7 @@ From here, it's an easy loop to the Botanical Garden (one of Europe's oldest) or
 
 Visit early in the morning to avoid guided tour groups. For photos without strangers in the frame, aim for 7am on a weekday.
 
-Since it's a plaza rather than a paid attraction, there's nothing to book and no tickets to buy for the square itself; just walk in. Visits inside Palazzo della Carovana are in accompanied groups at scheduled times. Each adult must book individually online, and an adult must book for and accompany any minors. Check the church's visiting hours separately.
+Since it's a plaza rather than a paid attraction, there's nothing to book and no tickets to buy for the square itself; just walk in. Visits inside Palazzo della Carovana are in accompanied groups at scheduled times. Each adult must book individually online, and an adult must book for and accompany any minors. Check the church separately too, because restoration work has limited visits inside.
 
 Payment barely factors in here. You're not buying anything to enter, only if you sit down at a café, where cards are widely accepted.
 

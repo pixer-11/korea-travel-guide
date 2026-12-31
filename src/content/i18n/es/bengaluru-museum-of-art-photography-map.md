@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bengaluru-museum-of-art-photography-map
-srcHash: '251d2e19972e'
+srcHash: 'd2652c071fe2'
 title: 'Museo de Arte y Fotografía (MAP): guía de viaje de Bengaluru'
 description: 'El MAP (Museo de Arte y Fotografía) se encuentra en Kasturba Road, cerca de Cubbon Park, a poca distancia a pie de MG Road, y cierra los lunes. 4,5★ (2.854 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El MAP (Museo de Arte y Fotografía) se encuentra en Kasturba Road, cerca de Cubbon Park, a poca distancia a pie de MG Road, y cierra los lunes. Conviene ir de martes a viernes de 10:00 a 18:30 h, o el fin de semana, cuando abre hasta las 19:30 h; si se visita en sábado o domingo, lo mejor es llegar justo a las 10:00 h para evitar la afluencia de público que se acumula a partir del mediodía. Hay que reservar entre dos y tres horas para recorrer las cinco plantas de salas.
@@ -57,4 +57,4 @@ El MAP ya es de sobra conocido en Bengaluru, no es ningún descubrimiento oculto
 - **Etiqueta**: la fotografía suele estar permitida en la mayoría de las salas, pero no así el flash ni los trípodes; conviene comprobar la señalización de cada sala en lugar de darlo por hecho.
 - **Error habitual que conviene evitar**: tratarlo como una parada rápida de una hora. El museo es engañosamente grande, con cinco niveles, y apresurarse por las salas de textiles o fotografía es el arrepentimiento que más mencionan los visitantes.
 
-Se puede combinar la visita con un paseo por Cubbon Park, justo al lado, o acercarse hasta el Karnataka Chitrakala Parishath si se busca una segunda parada de arte más tradicional el mismo día.
+Se puede combinar la visita con un paseo por Cubbon Park, justo al lado, o hacer un corto trayecto en vehículo hasta el Karnataka Chitrakala Parishath si se busca una segunda parada de arte más tradicional el mismo día.

@@ -1,6 +1,6 @@
 ---
 title: 'Government Museum: Chennai Travel Guide (4.3★)'
-description: The Government Museum in Egmore is Chennai's best repository of Chola bronzes, stone sculpture and natural history, usually open 10:30am–6:30pm except Fridays. 4.3★ (20,375 reviews). What visitors say, hours, and tips.
+description: The Government Museum in Egmore is Chennai's best repository of Chola bronzes and stone sculpture, usually open 10:30am–6:30pm except Fridays. 4.3★ (20,375 reviews). What visitors say, hours, and tips.
 country: India
 region: Chennai
 category: attraction
@@ -58,7 +58,7 @@ place:
 tags:
   - chennai
   - top attraction
-quickAnswer: The Government Museum in Egmore is Chennai's best repository of Chola bronzes, stone sculpture and natural history, usually open 10:30am–6:30pm except Fridays. Aim for 5pm to 6pm when it's quietest. Weekends get packed from 11am to 5pm. Budget two to three hours to cover the Bronze and Sculpture galleries in the Pantheon Road complex and the National Art Gallery next door.
+quickAnswer: The Government Museum in Egmore is Chennai's best repository of Chola bronzes and stone sculpture, usually open 10:30am–6:30pm except Fridays. Aim for 5pm to 6pm when it's quietest. Weekends get packed from 11am to 5pm. Budget two to three hours to cover the Bronze and Sculpture galleries in the Pantheon Road complex and the National Art Gallery next door.
 faq:
   - q: What are the opening hours?
     a: The museum opens from 10:30am to 6:30pm except on Fridays, Deepavali, Pongal, 26 January, 15 August and 2 October.
@@ -72,7 +72,7 @@ faq:
     a: Yes, the bronze gallery alone is considered one of the best collections of Chola-era bronzes anywhere, and it pairs easily with a stop at nearby Egmore's colonial-era railway station architecture.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -96,9 +96,9 @@ Prioritize:
 - The **Bronze Gallery**, Chola, Pallava and Vijayanagara-era bronzes, including several Nataraja and Ardhanarishvara castings
 - The **Sculpture Gallery**, with the Amaravati limestone reliefs and early Buddhist stonework
 - The **National Art Gallery** building next door, Mughal miniatures and Tanjore paintings, housed in a striking Indo-Saracenic red building with a tiled dome
-- The **anthropology section**, Tamil Nadu's tribal artifacts and archaeological finds, less crowded and often overlooked
+- The **numismatics gallery**, the museum's coin collection
 
-The children's section and natural history galleries are worth a pass if you've got kids in tow, but skip them if you're short on time.
+The museum's website lists the anthropology, zoology, botany, geology, contemporary art and children's galleries as temporarily closed for renovation, so check it before you bring kids for them.
 
 ## When to go
 

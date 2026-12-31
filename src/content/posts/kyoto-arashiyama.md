@@ -68,7 +68,7 @@ faq:
       post their current fees at the gate and on their official sites.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 ---
 
 ## Where Kyoto meets the mountains
@@ -136,6 +136,6 @@ The main street is lined with food stalls. Eat beside the stall where you bought
 
 The best time to visit depends on the river. Early April brings cherry blossom along the banks. In November, maples turn the hillsides red and the grove path draws its biggest crowds of the year. Summer evenings bring cormorant fishing (ukai) on the river, with boats lit by fire baskets. Winter is the quietest season.
 
-The best arrival is by water. The **Sagano Scenic Railway** runs up the gorge to Kameoka. Cars 1 to 4 have windows, and only car 5 is open-sided. From there, **Hozugawa river boats** bring you back down the rapids to Arashiyama, poled by boatmen. Passengers must be at least 80 cm tall to board. Both run seasonally and book up in autumn, so reserve ahead.
+The best arrival is by water. The **Sagano Scenic Railway** runs up the gorge to Kameoka. Cars 1 to 4 have windows, and only car 5 is open-sided. From there, **Hozugawa river boats** bring you back down the rapids to Arashiyama, poled by boatmen. Passengers must be at least 80 cm tall to board. The train doesn't run in January and February (it returns on 1 March in 2027). Both book up in autumn, so reserve ahead.
 
 For a meal, the Saga area is known for **yudofu**, tofu simmered at the table in a pot of kombu broth. Tenryu-ji's Shigetsu restaurant serves shojin ryori, Buddhist vegetarian cuisine, within the temple grounds. Prices for both are posted at the door and on their official sites.
