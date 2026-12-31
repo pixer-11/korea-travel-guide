@@ -33,11 +33,11 @@ tags:
 quickAnswer: The Fuerza Regida Mexico City Residency dates are January 28, 29, 30, 31 and February 1, 3, 4, 5, 6 and 7, 2027, all at Palacio de los Deportes in Iztacalco. That makes ten nights on the This Is Our Dream Tour, with February 2 as the only break. Metro Line 9 (Velódromo and Ciudad Deportiva stations) is how most fans reach the copper-domed arena.
 faq:
   - q: What are the Fuerza Regida Mexico City residency dates?
-    a: The ten dates are January 28, 29, 30 and 31, and February 1, 3, 4, 5, 6 and 7, 2027. February 2 is the only night off. Every show is at Palacio de los Deportes.
+    a: The ten dates are January 28, 29, 30 and 31, and February 1, 3, 4, 5, 6 and 7, 2027. February 2 is the only night off. Shows start at 7pm on the two Sundays, January 31 and February 7, and at 8pm on all other dates. Every show is at Palacio de los Deportes.
   - q: How do I get to Palacio de los Deportes?
     a: Take Metro Line 9 to Velódromo or Ciudad Deportiva station. Velódromo is closer to the arena, which is inside the Magdalena Mixhuca sports complex in Iztacalco. Puebla station, also on Line 9, is a considerably longer walk from the arena than Velódromo.
   - q: Where are tickets sold?
-    a: Concerts at Palacio de los Deportes are normally sold through Ticketmaster México, which shows the section maps and face-value prices on its event listing. Resale outside the official channel is a common risk at big Mexico City shows.
+    a: Ticketmaster México sells tickets for all ten shows and provides seating maps. Resale outside the official channel is a common risk at big Mexico City shows.
   - q: What should I wear to the show?
     a: Mexico City is at high altitude, and late January and early February evenings get cold. Most fans bring a hoodie or light jacket for the walk to and from the Metro, even if they take it off inside the arena.
   - q: What is near the venue for a day out?
@@ -47,14 +47,14 @@ draft: false
 galleryAddedOn: '2026-12-19'
 eventOffers:
   url: https://www.ticketmaster.com.mx/fuerza-regida-boletos/artist/2499958
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## Ten nights under a copper roof
 
 Ten shows in eleven nights is a big ask of one city. Fuerza Regida's residency at Palacio de los Deportes covers January 28, 29, 30, 31 and February 1, then February 3, 4, 5, 6 and 7, 2027. All ten dates belong to the band's This Is Our Dream Tour.
 
-The single gap falls on Tuesday, February 2. In Mexico that is Día de la Candelaria, when families share tamales because of who found the plastic baby in the rosca on Three Kings' Day. The opening run also lines up with a long weekend: Monday, February 1 is the observed Constitution Day holiday in 2027.
+Shows start at 7pm on Sunday, January 31 and Sunday, February 7, and at 8pm on the other nights. The single gap falls on Tuesday, February 2. In Mexico that is Día de la Candelaria, when families share tamales because of who found the plastic baby in the rosca on Three Kings' Day. The opening run also lines up with a long weekend: Monday, February 1 is the observed Constitution Day holiday in 2027.
 
 ## The band behind the corridos
 
@@ -77,9 +77,9 @@ The arena sits inside the Ciudad Deportiva Magdalena Mixhuca sports complex in t
 
 ## Tickets and where the schedule lives
 
-The ten dates and the venue above are the fixed schedule for this residency. Concerts at Palacio de los Deportes are normally ticketed through Ticketmaster México, the venue's usual seller. Section maps and price tiers appear on the event listing there, which is also where face value is shown.
+The ten dates and the venue above are the fixed schedule for this residency. Concerts at Palacio de los Deportes are normally ticketed through Ticketmaster México, the venue's usual seller. You can check the seating map on Ticketmaster México before choosing your seats.
 
-Ten nights means a lot of inventory. Fans hunting for particular seats often look across several dates, and weeknights such as February 3 and 4 are the usual alternative to the weekend shows. Resale offered outside the official channel is a well-known risk at big Mexico City concerts. Many fans buy only through the official listing for that reason.
+Fans hunting for particular seats often look across several dates, including weeknights such as February 3 and 4. Resale offered outside the official channel is a well-known risk at big Mexico City concerts. Many fans buy only through the official listing for that reason.
 
 ## Getting in and out of the Domo
 
@@ -97,6 +97,6 @@ Group chants are part of the night. Big sections of the crowd sing back whole ve
 
 ## Making a trip of it
 
-Many visitors stay in Roma Norte, Condesa or the Centro Histórico and take the Metro or a cab east on show night. From the Centro, Line 9 connects at Chabacano with Line 2 toward the Zócalo. That makes a daytime walk around the Templo Mayor and Palacio Nacional an easy pairing with an evening at the Domo.
+Many visitors stay in Roma Norte, Condesa or the Centro Histórico and take the Metro or a cab east on show night. From the Centro, take Line 2 to Chabacano and change to Line 9 for Velódromo. That makes a daytime walk around the Templo Mayor and Palacio Nacional an easy pairing with an evening at the Domo.
 
 Fans attending more than one night often spend the days in between at the Mercado de Jamaica, Mexico City's big flower and food market. From Velódromo, take Line 9 towards Tacubaya for two stops to Jamaica. Anyone travelling for the February 2 break can find tamales and atole at markets and street stands all over the city for Candelaria.

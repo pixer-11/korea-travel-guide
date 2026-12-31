@@ -1,11 +1,11 @@
 ---
 title: 'Mubadala Abu Dhabi Open (WTA): Dates, Tickets & Venue (Abu Dhabi)'
-description: The Mubadala Abu Dhabi Open (WTA) runs in Abu Dhabi from January 31 to February 6, 2027.
+description: The Mubadala Abu Dhabi Open (WTA) runs in Abu Dhabi from January 30 to February 6, 2027.
 country: United Arab Emirates
 region: Abu Dhabi
 category: event
 pubDate: '2026-11-15'
-eventStartDate: '2027-01-31'
+eventStartDate: '2027-01-30'
 eventEndDate: '2027-02-06'
 eventRecurring: true
 eventVenue: International Tennis Centre, Zayed Sports City
@@ -25,10 +25,10 @@ gallery: []
 tags:
   - abu dhabi
   - event
-quickAnswer: The Mubadala Abu Dhabi Open (WTA) runs in Abu Dhabi from January 31 to February 6, 2027. The organiser publishes the order of play, venue details and 2027 tickets on its official site. Earlier editions were played on the outdoor hard courts of the International Tennis Centre at Zayed Sports City, a short taxi ride from the Sheikh Zayed Grand Mosque.
+quickAnswer: The Mubadala Abu Dhabi Open (WTA) runs in Abu Dhabi from January 30 to February 6, 2027. The organiser publishes the order of play, venue details and 2027 tickets on its official site. Earlier editions were played on the outdoor hard courts of the International Tennis Centre at Zayed Sports City, a short taxi ride from the Sheikh Zayed Grand Mosque.
 faq:
   - q: When is the Mubadala Abu Dhabi Open 2027?
-    a: It runs from Sunday 31 January to Saturday 6 February 2027 in Abu Dhabi. The organiser publishes the daily order of play on the tournament's official site.
+    a: It runs from Saturday, January 30 to Saturday, February 6, 2027 in Abu Dhabi. Qualifying begins on Saturday and the main draw starts on Sunday, January 31. The organiser publishes the daily order of play on the tournament's official site.
   - q: Where is the tournament played?
     a: Earlier editions were held on the outdoor hard courts of the International Tennis Centre at Zayed Sports City in Abu Dhabi. The official tournament site lists the venue for each edition.
   - q: How do people usually get to Zayed Sports City?
@@ -40,13 +40,14 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+updatedDate: '2026-12-31'
 ---
 
 Late January is the one stretch of the Abu Dhabi year when an afternoon in an open stadium feels pleasant rather than punishing. Daytime temperatures usually sit in the low-to-mid twenties Celsius. Evenings turn cool enough that people bring a light layer. That climate is the reason a women's tennis tournament can sit here on the calendar at all.
 
 ## A week on the Gulf swing
 
-The 2027 edition runs from Sunday 31 January to Saturday 6 February. It falls just after the Australian Open, at the start of the WTA's Middle East run that continues in Doha and Dubai. Players come from Melbourne still in match form, and some come in search of ranking points they missed there.
+The 2027 edition runs from Saturday, January 30 to Saturday, February 6. Qualifying continues on Sunday, January 31, when the main draw begins. It falls just after the Australian Open, at the start of the WTA's Middle East run that continues in Doha and Dubai. Players come from Melbourne still in match form, and some come in search of ranking points they missed there.
 
 The tournament is a recent addition to the women's tour. Belinda Bencic won the first edition in 2023. Earlier editions sat at WTA 500 level, which puts it one step below the big combined events. In practice that means a compact draw where top-20 names regularly turn up in the first round.
 
@@ -62,13 +63,13 @@ The organiser publishes the 2027 venue, daily schedule and ticket links on the t
 
 ## Tickets and sessions
 
-Tournament tickets are usually sold by session or by day, and they are priced and listed on the official tournament site. The early rounds, from Sunday through midweek, carry the most matches per ticket. A grounds-level pass often lets you wander the outside courts as well as centre court.
+Tournament tickets are usually sold by session or by day, and they are priced and listed on the official tournament site. The early rounds, from Sunday through midweek, carry the most matches per ticket. The Village Pass covers village activities and qualifying matches. You need a stadium ticket for main-draw matches in the stadium.
 
 The later days narrow the field:
 
 - **Quarter-finals:** the busiest single day for centre court.
 - **Semi-finals:** fewer matches, usually the strongest crowds.
-- **Saturday 6 February:** the closing day, when a tournament's final is normally played.
+- **Saturday, February 6:** the closing day, when the finals are played.
 
 Fans who care about seeing particular players tend to buy for the opening days. By the weekend the names are no longer guaranteed to be in the draw.
 
@@ -95,7 +96,7 @@ Hotels around the Corniche, Al Maryah Island and the Grand Mosque area keep trav
 
 ## Filling the gaps between sessions
 
-The tournament week leaves mornings free for anyone holding evening tickets. The Sheikh Zayed Grand Mosque is the closest major sight, a short taxi ride away, and its white marble courtyard is at its best in soft morning light. Visitors to the mosque follow a strict modest-dress code, the same clothing that works at the tennis.
+The tournament week leaves mornings free for anyone holding evening tickets. The Sheikh Zayed Grand Mosque is the closest major sight, a short taxi ride away, and its white marble courtyard is at its best in soft morning light. Men and women visiting the mosque must wear loose, ankle-length clothing, and women must also wear a headscarf. Sightseeing visitors must book ahead and obtain an online access pass.
 
 Further afield:
 

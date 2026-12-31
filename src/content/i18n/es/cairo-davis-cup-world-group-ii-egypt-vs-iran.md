@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: cairo-davis-cup-world-group-ii-egypt-vs-iran
-srcHash: 'e2d2f012e769'
+srcHash: 'ecf08f830d22'
 title: 'Grupo Mundial II de la Copa Davis, Egipto contra Irán: fechas, entradas y sede (El Cairo)'
-description: Egipto recibe a Irán en El Cairo en la primera ronda del Grupo Mundial II de la Copa Davis. Las fechas de la eliminatoria son del 5 al 7 de febrero de 2027.
-quickAnswer: Egipto recibe a Irán en El Cairo en la primera ronda del Grupo Mundial II de la Copa Davis. Las fechas de la eliminatoria son del 5 al 7 de febrero de 2027. La Federación Internacional de Tenis publica en daviscup.com la sede, el orden de juego y la información sobre las entradas.
+description: Egipto es el anfitrión de la eliminatoria contra Irán en El Cairo, correspondiente a la primera ronda del Grupo Mundial II de la Copa Davis. La eliminatoria ocupa dos días dentro del periodo de competición del 5 al 7 de febrero de 2027.
+quickAnswer: Egipto es el anfitrión de la eliminatoria contra Irán en El Cairo, correspondiente a la primera ronda del Grupo Mundial II de la Copa Davis. La eliminatoria ocupa dos días dentro del periodo de competición del 5 al 7 de febrero de 2027. La Federación Internacional de Tenis publica en daviscup.com la sede, el orden de juego y la información sobre las entradas.
 faq:
   - q: ¿Cuáles son las fechas del Egipto contra Irán de la Copa Davis?
-    a: Las fechas de la eliminatoria son del 5 al 7 de febrero de 2027, en El Cairo. Corresponde a la primera ronda del Grupo Mundial II, y Egipto ejerce de anfitrión.
+    a: La eliminatoria tiene una duración de dos días en El Cairo, dentro del periodo de competición del 5 al 7 de febrero de 2027. Corresponde a la primera ronda del Grupo Mundial II, y Egipto ejerce de anfitrión.
   - q: ¿Dónde está la sede y dónde se venden las entradas?
     a: En daviscup.com, la Federación Internacional de Tenis indica la sede de El Cairo y el orden de juego, además de ofrecer los enlaces para comprar entradas. Los precios figuran en la página de venta a la que remite ese sitio.
   - q: ¿Cómo funciona una eliminatoria de la Copa Davis?
@@ -26,7 +26,7 @@ La eliminatoria se compone de varios partidos, individuales y de dobles, que se 
 
 ## Fechas, sede y entradas en El Cairo
 
-Las fechas son del 5 al 7 de febrero de 2027, en El Cairo. Como el 5 de febrero cae en viernes, la eliminatoria arranca en pleno fin de semana egipcio, que va de viernes a sábado. El domingo 7, en cambio, es día laborable en el país.
+La eliminatoria de El Cairo ocupa dos días dentro del periodo de competición del 5 al 7 de febrero de 2027. Como el 5 de febrero cae en viernes, la eliminatoria arranca en pleno fin de semana egipcio, que va de viernes a sábado. El domingo 7, en cambio, es día laborable en el país.
 
 La ITF, organizadora de la competición, publica en daviscup.com la sede y el orden de juego de cada jornada, junto con los enlaces para adquirir entradas. Los precios aparecen en la página de venta a la que remite ese sitio, donde también figura la lista de jugadores convocados por cada equipo.
 
@@ -56,4 +56,4 @@ En las eliminatorias que se juegan en Egipto, la afición local suele comportars
 - Nadie se levanta ni vuelve a su asiento en mitad de un juego, sino únicamente durante los cambios de lado.
 - Con billetes pequeños de libras egipcias basta para pagar tentempiés y propinas en el recinto, ya que en los quioscos no siempre se puede pagar con tarjeta.
 
-La afición iraní acude en menor número, pero se hace oír. En las gradas impera una rivalidad respetuosa. Como la mayoría de los puntos se disputan al mejor de tres sets, una jornada completa puede alargarse bastante, y quienes no quieren perderse el dobles suelen quedarse después de los individuales.
+La afición iraní acude en menor número, pero se hace oír. En las gradas impera una rivalidad respetuosa. Como la mayoría de los puntos se disputan al mejor de tres sets, una jornada completa puede alargarse bastante. El dobles es el primer partido de la segunda jornada. La primera consta de dos individuales y, después del dobles, si hace falta, se disputan los individuales en los que cada jugador se enfrenta al rival que no tuvo en la primera jornada.

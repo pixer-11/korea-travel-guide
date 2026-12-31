@@ -69,7 +69,7 @@ faq:
   - q: What's the nearest metro station?
     a: Saint-Germain-des-Prés on Line 4, about a 2-minute walk from the café's front terrace.
   - q: How much should I budget?
-    a: It's on the pricier side for Paris cafés. A coffee costs noticeably more than a neighborhood bistro, and a full meal with wine can run into the higher end of brasserie pricing. You're paying partly for the address and history.
+    a: It's on the pricier side for Paris cafés. A coffee costs noticeably more than it would at a neighbourhood bistro, and a full meal with wine can be expensive even by brasserie standards. You're paying partly for the address and history.
   - q: When is it quietest?
     a: Early morning, roughly 7:30am to 11am, on both weekdays and weekends. After 9pm also tends to be calmer than midday.
   - q: What time should I avoid?
@@ -78,13 +78,13 @@ faq:
     a: A coffee or hot chocolate takes about 30–45 minutes; a full sit-down meal is closer to 90 minutes given the leisurely brasserie pace.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-31'
 ---
 ## Why go
 
 You come to Les Deux Magots less for a single dish and more for the room itself, the wicker chairs lined up like theatre seats facing Place Saint-Germain-des-Prés, the brass rails worn smooth, the two carved wooden figures of Chinese dignitaries (the "magots" that give the place its name) watching over the interior from their perch near the bar.
 
-Opened in 1885, this is one of the addresses that shaped how the world imagines the Left Bank: Sartre and Simone de Beauvoir worked at these tables, Hemingway drank here, and the café still hands out an annual literary prize. You're not visiting a museum piece, though, waiters in long white aprons and black waistcoats still glide between tables with the same brisk formality, and the espresso machine still hisses behind the zinc bar every few minutes from open to close.
+Opened in 1884, this is one of the addresses that shaped how the world imagines the Left Bank. Sartre and Simone de Beauvoir worked at these tables, Hemingway drank here, and the café still hands out an annual literary prize. You're not visiting a museum piece, though. Waiters in long white aprons and black waistcoats still glide between tables with the same brisk formality, and the espresso machine still hisses behind the zinc bar every few minutes from open to close.
 
 ## Getting there
 
@@ -98,13 +98,13 @@ Sit on the heated, glass-enclosed terrace if you want the street theatre (passer
 
 ## When to go
 
-The café keeps long hours every day, so there's real flexibility here that most Paris cafés don't offer. Mornings are genuinely calm: the quiet window runs from opening until about 11am on both weekdays and weekends, when you can actually hear the coffee machine over conversation. Avoid rolling in on a weekend between noon and 9pm, that stretch is consistently the busiest, with tour groups and lunch crowds filling the terrace and a wait for tables.
+The café keeps long hours every day, so there's real flexibility here that most Paris cafés don't offer. Mornings are genuinely calm: the quiet window runs from opening until about 11am on both weekdays and weekends, when you can actually hear the coffee machine over conversation. Avoid rolling in on a weekend between noon and 9pm. That stretch is consistently the busiest, with tour groups and lunch crowds filling the terrace and a wait for tables.
 
 If you're set on a weekend visit, either arrive early for breakfast or hold off until later in the evening, when things thin out again.
 
 ## How to visit like a local
 
-Skip the idea of booking, Les Deux Magots doesn't run on reservations for casual visits, it runs on the terrace turning over, so arrive with a little patience or come at an off-peak hour instead. Order at your seat once a waiter approaches; there's no counter service here despite the café feel. A café or coffee at the bar (if you stand) is the cheapest way to experience the room, while a full sit-down meal on the terrace is where the price climbs.
+Les Deux Magots doesn't take reservations for casual visits. Tables become available as people leave, so arrive with a little patience or come at an off-peak hour. Order at your seat once a waiter approaches; there's no counter service here despite the café feel. Ordering a coffee at your table is a less expensive way to experience the room than having a full meal on the terrace.
 
 Tipping isn't obligatory since service is included by law in France, but rounding up a euro or two in cash is normal and appreciated. Because this is a very well-known, very well-visited address rather than a quiet local haunt, don't expect to have it to yourself. The smarter move is timing, not searching for a secret entrance or back table.
 

@@ -30,15 +30,16 @@ faq:
   - q: When and where is Cosquín Rock 2027?
     a: The dates are February 6-7, 2027. Both days are at the Aeródromo Santa María de Punilla in Santa María de Punilla, in the Punilla Valley of Córdoba province, Argentina.
   - q: Who is in the Cosquín Rock 2027 lineup?
-    a: Over 100 national and international artists are listed, including Jack Johnson, Divididos, Babasónicos and Los Fabulosos Cadillacs. The full lineup by day is on cosquinrock.net.
+    a: Over 100 national and international artists are on the bill, including Jack Johnson, Divididos, Babasónicos and Los Fabulosos Cadillacs. The full lineup by day is on cosquinrock.net.
   - q: Where are tickets sold?
-    a: Tickets are sold through the official site, cosquinrock.net. The site also lists the ticket types and current prices.
+    a: Tickets are sold through the official site, cosquinrock.net. Anyone aged 16 or younger must come with a responsible adult. The site also lists the ticket types and current prices.
   - q: How do I get to Santa María de Punilla from Córdoba?
     a: By car, it is roughly an hour from Córdoba city via Villa Carlos Paz and RN 38. Regional coaches from Córdoba's main bus terminal also run up the Punilla Valley.
   - q: Where do festival-goers usually stay?
     a: Most stay in nearby Cosquín or Bialet Massé, or in larger Villa Carlos Paz and La Falda. Some use the campsites along the valley.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## Two days on an airfield
@@ -53,7 +54,7 @@ The festival began in 2001. It is named after Cosquín, the neighbouring town a 
 
 The official site is cosquinrock.net. It carries ticket sales, ticket types and the full lineup.
 
-The same site shows which artists play on which day, along with the stage times. Prices are posted there too. The festival uses several stages at once, so fans usually plan their own route through the day from that published schedule.
+The same site shows which artists play on each day. Prices are posted there too. The festival uses several stages at once, so fans usually plan their own route through the day from that published schedule.
 
 ## Getting up the Punilla Valley
 

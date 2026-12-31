@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: vancouver-scpc-chilly-chase-5k-10k-half-marathon
-srcHash: 'f3e7d1199444'
+srcHash: '3df0a40fbe58'
 title: 'SCPC Chilly Chase 5K, 10K y media maratón: fechas, inscripciones y lugar (Vancouver)'
 description: La SCPC Chilly Chase de Vancouver, con pruebas de 5K, 10K y media maratón, tiene su jornada de carrera el domingo 24 de enero de 2027 en el Seawall, el paseo marítimo de la ciudad.
-quickAnswer: La SCPC Chilly Chase de Vancouver, con pruebas de 5K, 10K y media maratón, tiene su jornada de carrera el domingo 24 de enero de 2027 en el Seawall, el paseo marítimo de la ciudad. Esta es la 22.ª edición anual, y las tres distancias comparten un recorrido de ida y vuelta. En la web oficial de la carrera, el organizador ofrece la inscripción, los horarios de salida y el mapa del recorrido.
+quickAnswer: La SCPC Chilly Chase de Vancouver, con pruebas de 5K, 10K y media maratón, tiene su jornada de carrera el domingo 24 de enero de 2027 en el Seawall, el paseo marítimo de la ciudad. Esta es la 22.ª edición anual, y las pruebas de 5K, 10K y media maratón comparten un recorrido de ida y vuelta con salida en Milton Wong Plaza North, en Athletes Way, en False Creek. La inscripción se tramita en Race Roster y los horarios de salida y el mapa del recorrido figuran en la web oficial de la carrera, a cargo del organizador.
 faq:
   - q: ¿Cuándo es la SCPC Chilly Chase 2027?
-    a: La jornada de carrera es el domingo 24 de enero de 2027. Con ella, las pruebas de 5K, 10K y media maratón llegan a su 22.ª edición anual.
+    a: La jornada de carrera es el domingo 24 de enero de 2027. Con ella, las pruebas de 5K, 10K y media maratón llegan a su 22.ª edición anual. La salida de la media maratón es a las 9 de la mañana, la de 10K a las 9:03 y la de 5K a las 9:08.
   - q: ¿Por dónde transcurre el recorrido de la Chilly Chase?
-    a: Por el Seawall, el paseo asfaltado que bordea el agua alrededor del centro de Vancouver y de Stanley Park. Todas las distancias siguen un trazado de ida y vuelta.
+    a: La salida está en Milton Wong Plaza North, en Athletes Way, en False Creek, y el recorrido discurre por el Seawall de Vancouver. Todas las distancias siguen un trazado de ida y vuelta.
   - q: ¿Dónde se publican la inscripción y los horarios de salida?
-    a: El organizador publica en la web oficial de la carrera la inscripción, los horarios de salida, las cuotas y el mapa del recorrido.
+    a: La inscripción se tramita a través de Race Roster y el plazo de inscripción en línea termina el 17 de enero de 2027. El organizador publica los horarios de salida y el mapa del recorrido en la web oficial de la carrera.
   - q: ¿Cómo se llega a la salida sin coche?
-    a: La mayoría de los corredores utiliza el SkyTrain. Desde la estación Burrard (Burrard Station), de la línea Expo (Expo Line), y desde la estación Waterfront (Waterfront Station) se llega en un breve paseo al tramo del Seawall en Coal Harbour.
+    a: La mayoría de los corredores utiliza el SkyTrain. Se puede llegar a pie a la salida tanto desde la estación Main Street–Science World como desde la estación Olympic Village.
   - q: ¿Qué tiempo suele hacer en Vancouver para una carrera en enero?
     a: Por lo general hace fresco y humedad, con unos pocos grados por encima de cero y, a menudo, llovizna y viento procedente del agua. La mayoría de los corredores compite con una capa ligera impermeable.
 ---
@@ -25,14 +25,16 @@ Las tres distancias discurren por el Seawall, el paseo asfaltado de Vancouver qu
 - **Edición:** 22.ª edición anual
 - **Jornada de carrera:** domingo 24 de enero de 2027
 - **Distancias:** 5K, 10K y media maratón
-- **Lugar:** el Seawall de Vancouver
+- **Salida:** Milton Wong Plaza North, en Athletes Way, en la zona de False Creek del Seawall de Vancouver
 - **Tipo de recorrido:** ida y vuelta
 
 El firme es de asfalto llano, flanqueado por un muro de piedra, y el agua acompaña en todo momento a un lado. En enero, lo habitual es contemplar un mar gris, cargueros fondeados en English Bay y, cuando se levantan las nubes, la nieve sobre las montañas de la costa norte (North Shore).
 
 ## Inscripción, horarios de salida y mapa del recorrido
 
-En su web oficial de la carrera, el organizador publica la inscripción, los horarios de salida de cada distancia y el mapa del recorrido, junto con las cuotas de participación.
+La inscripción se tramita a través de Race Roster y la fecha prevista para el cierre de las inscripciones en línea es el 17 de enero de 2027. El horario de recogida del paquete del corredor el día de la carrera es de 7:45 a 8:45 de la mañana. La salida de la media maratón es a las 9 de la mañana, la de 10K a las 9:03 y la de 5K a las 9:08. El cierre del recorrido es a mediodía.
+
+Para participar en la media maratón hay que tener al menos 16 años el día de la carrera. El tiempo límite es de tres horas.
 
 Como el trazado vuelve sobre sí mismo, los corredores de 5K, 10K y media maratón comparten el mismo tramo de paseo cerca de la salida. Cada distancia solo se separa de las demás al llegar a su propio punto de giro. Ya de regreso, quienes corren la media maratón suelen cruzarse con participantes que todavía van en sentido de ida.
 
@@ -42,11 +44,10 @@ Para lo que es Canadá, el mes de enero en Vancouver resulta templado, aunque ca
 
 A finales de enero amanece hacia las 8 de la mañana, de modo que una salida temprana puede coincidir con una luz gris y apagada. En los tramos donde el paseo desciende se forman charcos, y las hojas caídas o las algas pueden volver resbaladizas las marcas pintadas de los carriles.
 
-Llegar desde el centro es sencillo:
+Desde dos estaciones del SkyTrain se puede llegar a pie a la salida en False Creek.
 
-- **SkyTrain:** desde la estación Burrard (Burrard Station), en la línea Expo (Expo Line), basta un corto paseo cuesta abajo para alcanzar el tramo del Seawall en Coal Harbour.
-- **Estación Waterfront (Waterfront Station):** este nudo de transporte, donde confluyen la línea Expo, la línea Canada (Canada Line), el SeaBus y el West Coast Express, se encuentra en el extremo este de Coal Harbour.
-- **En coche:** en los alrededores de Stanley Park y del West End, el aparcamiento se paga por matrícula, y las plazas se agotan rápidamente las mañanas de carrera.
+- **Estación Main Street–Science World (Main Street–Science World Station):** desde el cruce de Main y Terminal se va andando hasta Milton Wong Plaza North, en Athletes Way.
+- **Estación Olympic Village (Olympic Village Station):** desde la estación se va andando hasta la plaza.
 
 ## El Seawall durante la mañana de carrera
 

@@ -42,6 +42,7 @@ draft: false
 eventOrganizer:
   name: Live Nation Tero
   url: https://www.livenationtero.co.th/en/event/blue-25th-anniversary-tour-bangkok-tickets-edp1701587
+updatedDate: '2026-12-31'
 ---
 ## Twenty-five years of "All Rise"
 
@@ -87,8 +88,9 @@ After the encore, the BTS is still the easy way out. Most fans walk straight bac
 
 A mall venue has its own rhythm. Here is how a show night at Emsphere tends to unfold.
 
-- **Tickets:** Thai promoters typically sell through e-ticket platforms. Fans usually carry their ticket QR code on their phone and screenshot it, since mall signal can drop in crowded foyers.
+- **Tickets:** Thai promoters typically sell through e-ticket platforms. Entry is by the mobile ticket itself, opened on the phone. Screenshots are not accepted.
 - **ID:** Ticketed shows in Thailand often ask for ID that matches the booking name. Foreign visitors normally carry a passport for this.
+- **Bags:** UOB Live does not allow bags larger than 14 × 14 × 6 inches (about 35 × 35 × 15 cm).
 - **Paying:** Mall restaurants and kiosks take cards, and Thai customers mostly scan PromptPay QR codes. Merchandise stands at Bangkok concerts generally accept cards as well as cash.
 - **Merchandise:** Tour merch queues tend to form in the foyer well before the show. Fans who want a particular size usually join them first and eat afterwards.
 - **Etiquette:** Thai crowds are warm and noisy during songs and fairly orderly between them. Singing along to the choruses is expected. Pushing toward the front isn't.

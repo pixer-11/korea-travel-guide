@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: hong-kong-katseye-the-wildworld-tour
-srcHash: '46b6827fa8af'
+srcHash: '1caac61de856'
 title: 'KATSEYE: The Wildworld Tour en Hong Kong: fecha, entradas y recinto'
-description: 'KATSEYE: The Wildworld Tour hace una única parada en Hong Kong. La fecha es el 1 de febrero de 2027, en el AsiaWorld-Arena, y Live Nation (HK) Limited vende las entradas para 2027 en livenation.hk.'
-quickAnswer: 'KATSEYE: The Wildworld Tour hace una única parada en Hong Kong. La fecha es el 1 de febrero de 2027, en el AsiaWorld-Arena, y Live Nation (HK) Limited vende las entradas para 2027 en livenation.hk. El pabellón forma parte del recinto AsiaWorld-Expo, junto al Aeropuerto Internacional de Hong Kong, en la isla de Lantau. Para llegar se toma el Airport Express hasta la estación AsiaWorld-Expo.'
+description: 'KATSEYE: The Wildworld Tour se presenta una sola noche en Hong Kong, el 1 de febrero de 2027, en el AsiaWorld-Arena. Las entradas generales se venden a través de Cityline.'
+quickAnswer: 'KATSEYE: The Wildworld Tour se presenta una sola noche en Hong Kong, el 1 de febrero de 2027, en el AsiaWorld-Arena. Las entradas generales se venden a través de Cityline. El pabellón forma parte del recinto AsiaWorld-Expo, junto al Aeropuerto Internacional de Hong Kong, en la isla de Lantau. Para llegar se toma el Airport Express hasta la estación AsiaWorld-Expo.'
 faq:
   - q: ¿Cuándo y dónde es el concierto de KATSEYE en Hong Kong?
-    a: La fecha es el lunes 1 de febrero de 2027. El escenario es el AsiaWorld-Arena, dentro del recinto AsiaWorld-Expo, que está junto al Aeropuerto Internacional de Hong Kong, en la isla de Lantau.
+    a: El concierto es el lunes 1 de febrero de 2027 a las 20:00 en el AsiaWorld-Arena, el pabellón 1 del recinto AsiaWorld-Expo, junto al Aeropuerto Internacional de Hong Kong, en la isla de Lantau.
   - q: ¿Dónde se venden las entradas?
-    a: 'El promotor es Live Nation (HK) Limited. En livenation.hk, la página del evento KATSEYE: The Wildworld Tour Hong Kong reúne los enlaces de compra, la distribución de asientos y los precios.'
+    a: 'El promotor es Live Nation (HK) Limited. En livenation.hk, la página del evento KATSEYE: The Wildworld Tour Hong Kong incluye un enlace a Cityline para comprar las entradas generales. Los menores de tres años no pueden entrar.'
   - q: ¿Cómo se llega al AsiaWorld-Arena?
     a: Lo más directo es el Airport Express hasta AsiaWorld-Expo, la última parada de la línea. Se puede subir en la estación Hong Kong o en la estación Kowloon. Otra opción consiste en tomar la línea Tung Chung hasta Tung Chung y hacer el último tramo en autobús o en taxi.
   - q: ¿Dónde conviene alojarse para el concierto?
@@ -20,15 +20,17 @@ faq:
 
 ## Un lunes por la noche en Lantau
 
-El primer concierto de KATSEYE en Hong Kong cae en lunes. La fecha es el 1 de febrero de 2027 y el escenario es el AsiaWorld-Arena, el pabellón principal del complejo AsiaWorld-Expo.
+El primer concierto de KATSEYE en Hong Kong cae en lunes. El concierto es el 1 de febrero de 2027 a las 20:00 en el AsiaWorld-Arena, el pabellón principal del complejo AsiaWorld-Expo.
 
 El grupo nació del proyecto de audiciones internacionales de HYBE y Geffen Records, que Netflix emitió como la serie *Pop Star Academy*. Gracias a temas como «Touch», «Gnarly» y «Gabriela», sus integrantes pasaron de la final de un programa de telerrealidad a recorrer grandes pabellones. En Hong Kong habrá una sola noche.
 
-## Entradas en livenation.hk
+## Entradas a través de Cityline
 
 El promotor es Live Nation (HK) Limited. En livenation.hk, la página del evento KATSEYE: The Wildworld Tour Hong Kong publica el horario, el plano de asientos y los enlaces de compra para esta fecha.
 
-Esa misma página recoge también los precios, el mapa de la sala y la hora de apertura de puertas. Para los conciertos en pabellones de Hong Kong, la venta suele hacerse a través de la plataforma asociada al promotor, cuyo nombre figura en la página del evento. Comprar en la reventa fuera de ella conlleva el riesgo habitual de recibir entradas duplicadas o anuladas.
+Cityline se encarga de la venta de entradas generales. Comprar en la reventa fuera de Cityline conlleva el riesgo habitual de recibir entradas duplicadas o anuladas.
+
+Los menores de tres años no pueden entrar. Para volver a entrar en el pabellón hacen falta tanto la ficha de reingreso como la entrada original del concierto.
 
 ## Cómo llegar al AsiaWorld-Arena
 
@@ -45,6 +47,7 @@ En Hong Kong, el público de los conciertos paga casi siempre con la **tarjeta O
 Lo que suelen hacer los asistentes:
 
 - **Llegar con margen.** En los conciertos de pop de la ciudad, las colas para el merchandising se forman horas antes de que abran las puertas.
+- **Ir ligeros de equipaje.** No se permite introducir en el pabellón objetos de más de 38 × 30 × 20 cm.
 - **Comer antes.** Dentro del complejo hay poca oferta gastronómica, así que muchos comen primero en Tung Chung o en la Terminal 2 y el SkyPlaza del aeropuerto.
 - **Llevar algo de abrigo.** Las noches de febrero en Hong Kong rondan normalmente los 15–20 °C, y en el camino desde el tren sopla el viento.
 - **Prever la avalancha de la salida.** Todo el público se dirige a la vez hacia una única estación. Hay quien prefiere esperar a que se despeje y quien reserva una noche en los hoteles del aeropuerto o de Tung Chung.

@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: general-santos-city-team-matutum-marathon
-srcHash: '905a3de187c4'
+srcHash: 'df539a13a359'
 title: 'Maratón Team Matutum: fechas, inscripciones y sede (General Santos)'
-description: El Maratón Team Matutum corresponde al 30 de enero de 2027 en General Santos (General Santos City), en Cotabato del Sur, con pruebas de 5K, 10K, 21K y 42K.
-quickAnswer: 'La fecha del Maratón Team Matutum es el 30 de enero de 2027, en General Santos (General Santos City), en la provincia de Cotabato del Sur. Hay cuatro distancias: 5K, 10K, 21K y 42K. De las inscripciones, la entrega de los kits y la zona de salida y meta se encarga Team Matutum, la entidad organizadora. Quienes no viven en la ciudad suelen llegar en avión al Aeropuerto Internacional de General Santos y alojarse allí una o dos noches en torno a la fecha de la carrera.'
+description: Las fechas del Maratón Team Matutum son el 30 y el 31 de enero de 2027, en General Santos (General Santos City), en Cotabato del Sur, con pruebas de 5K, 10K, 21K y 42K.
+quickAnswer: 'Las fechas del Maratón Team Matutum son el 30 y el 31 de enero de 2027, en General Santos (General Santos City), en la provincia de Cotabato del Sur. Hay cuatro pruebas: 5K, 10K, 21K y 42K. De las inscripciones, la entrega de los kits y la zona de salida y meta se encarga Team Matutum, la entidad organizadora. Quienes no viven en la ciudad suelen llegar en avión al Aeropuerto Internacional de General Santos y alojarse allí una o dos noches en torno a la fecha de la carrera.'
 faq:
   - q: ¿Cuándo es el Maratón Team Matutum?
-    a: Su fecha es el 30 de enero de 2027, en General Santos, provincia de Cotabato del Sur.
+    a: Es la noche del sábado 30 al domingo 31 de enero de 2027, en General Santos, provincia de Cotabato del Sur. La salida del 42K es el sábado a las 23:00, seguida el domingo por la del 21K a las 2:30, la del 10K a las 3:00 y la del 5K a las 4:30.
   - q: ¿Qué distancias pueden correrse?
     a: 'Hay cuatro: 5K, 10K, 21K (media maratón) y 42K (maratón completo).'
   - q: ¿Quién gestiona las inscripciones y los kits de carrera?
@@ -18,28 +18,28 @@ faq:
     a: Puede probar el tuna panga y el kinilaw en las parrillas de la ciudad o visitar el General Santos Fish Port Complex, en Tambler. Con un día más, es posible acercarse al monte Matutum pasando por Tupi o ir a la costa de la bahía de Sarangani.
 ---
 
-## Cuatro distancias en una sola mañana de sábado
+## Cuatro distancias en una sola carrera nocturna
 
-La fecha es el 30 de enero de 2027. El Maratón Team Matutum es una carrera de ruta anual que recorre General Santos, el puerto atunero situado a orillas de la bahía de Sarangani, en el extremo sur de Mindanao. Ofrece cuatro distancias:
+El horario de la carrera abarca desde la noche del sábado 30 hasta la mañana del domingo 31 de enero de 2027. El Maratón Team Matutum es una carrera de ruta anual que recorre General Santos, el puerto atunero situado a orillas de la bahía de Sarangani, en el extremo sur de Mindanao. Ofrece cuatro distancias:
 
-- **5K**: ideal para una primera carrera o para caminantes y familias
-- **10K**: la opción habitual de los corredores de club
-- **21K**: la media maratón
-- **42K**: el maratón completo y el recorrido más largo del programa
+- **5K**: para debutantes, caminantes y familias, con concentración el domingo a las 4:00 y salida a las 4:30
+- **10K**: para corredores de club, con concentración el domingo a las 2:30 y salida a las 3:00
+- **21K**: media maratón, con concentración el domingo a la 1:30 y salida a las 2:30
+- **42K**: maratón completo, con concentración el sábado a las 22:00, salida a las 23:00 y cierre de meta el domingo a las 7:00
 
 La prueba toma su nombre del monte Matutum, el volcán dormido que se alza al norte de la ciudad. Desde buena parte de GenSan, su cono se recorta en el horizonte cuando la mañana está despejada.
 
 ## Inscripciones y kits de carrera
 
-Todo pasa por Team Matutum, la entidad organizadora: las inscripciones, las cuotas, el calendario de recogida de kits y el emplazamiento exacto de la salida y la meta. Solo Team Matutum publica las cuotas de inscripción y las horas de salida.
+Todo pasa por Team Matutum, la entidad organizadora: las inscripciones, las cuotas, el calendario de recogida de kits y el emplazamiento exacto de la salida y la meta. Team Matutum publica las cuotas de inscripción y las horas de salida.
 
-En las carreras de ruta filipinas, lo habitual es entregar los kits (dorsal, chip de cronometraje cuando lo hay y camiseta oficial) en días fijados antes de la prueba y en un punto de recogida determinado. Por eso, los corredores que vienen de fuera suelen organizar su llegada en función de ese plazo de recogida, y no solo de la mañana de la carrera.
+En las carreras de ruta filipinas, lo habitual es entregar los kits (dorsal, chip de cronometraje cuando lo hay y camiseta oficial) en días fijados antes de la prueba y en un punto de recogida determinado. Por eso, los corredores que vienen de fuera suelen organizar su llegada en función de ese plazo de recogida y no solo de la hora de salida de su prueba.
 
-## La mañana de la carrera en GenSan
+## Correr de noche en GenSan
 
 En Filipinas, las carreras de ruta suelen salir antes del amanecer para evitar el calor del mediodía. Primero parten los participantes del maratón completo y, en último lugar, los del 5K. Incluso en enero, GenSan es caluroso y húmedo, así que los corredores cuentan con los avituallamientos como parte de su estrategia y no como un mero recurso de emergencia.
 
-Algunos aspectos prácticos para la mañana de la carrera:
+Algunos aspectos prácticos para la carrera nocturna:
 
 - **Cómo llegar a la salida:** los triciclos y los multicabs cubren los trayectos entre los hoteles y la zona de salida. Los conductores cobran en efectivo y prefieren billetes pequeños.
 - **Pagos en la ciudad:** GCash se acepta en muchas tiendas y casas de comidas, pero para el transporte el efectivo sigue siendo la opción más segura.

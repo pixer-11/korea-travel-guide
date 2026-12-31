@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: puno-virgen-de-la-candelaria-festival
-srcHash: '73b30cc9efc0'
+srcHash: '53785fd1c324'
 title: 'Fiesta de la Virgen de la Candelaria: fechas, entradas y escenarios (Puno)'
-description: Las fechas de la edición de 2027 de la Fiesta de la Virgen de la Candelaria en Puno (Perú) son del 30 de enero al 9 de febrero, y su día religioso principal, el Día Central, es el 2 de febrero.
-quickAnswer: Las fechas de la edición de 2027 de la Fiesta de la Virgen de la Candelaria en Puno (Perú) son del 30 de enero al 9 de febrero, y el Día Central, la jornada religiosa principal, es el 2 de febrero. Los concursos de danza, que requieren entrada, se celebran tradicionalmente en el Estadio Enrique Torres Belón. Los desfiles callejeros y la procesión alrededor de la Iglesia de San Juan Bautista son gratuitos, y el público alquila asientos en las graderías instaladas a lo largo del recorrido.
+description: Las fechas principales de la Fiesta de la Virgen de la Candelaria en Puno son del 30 de enero al 9 de febrero de 2027, y su día religioso principal, el Día Central, es el 2 de febrero.
+quickAnswer: Las fechas principales de la Fiesta de la Virgen de la Candelaria en Puno son del 30 de enero al 9 de febrero de 2027, y el Día Central, la jornada religiosa principal, es el 2 de febrero. Los concursos de danza, que requieren entrada, se celebran tradicionalmente en el Estadio Enrique Torres Belón. Los desfiles callejeros y la procesión alrededor de la Iglesia de San Juan Bautista son gratuitos, y el público alquila asientos en las graderías instaladas a lo largo del recorrido.
 faq:
   - q: ¿Cuáles son las fechas de 2027 de la Fiesta de la Virgen de la Candelaria en Puno?
-    a: Las fechas son del 30 de enero al 9 de febrero de 2027. El 2 de febrero es el Día Central, la jornada religiosa principal.
+    a: Los principales concursos y desfiles son del 30 de enero al 9 de febrero de 2027. El 2 de febrero es el Día Central, la jornada religiosa principal.
   - q: ¿Dónde tienen lugar los concursos de danza?
     a: Los concursos que organiza la Federación Regional de Folklore y Cultura de Puno se celebran tradicionalmente en el Estadio Enrique Torres Belón. Las misas y la procesión de la Virgen tienen como centro la Iglesia de San Juan Bautista, en el Parque Pino.
   - q: ¿Hace falta entrada para ver a los danzantes?
@@ -20,7 +20,7 @@ faq:
 
 ## Once días en torno a una gran fiesta
 
-Las fechas de la edición de 2027 son del 30 de enero al 9 de febrero. El Día Central es el 2 de febrero, festividad de la Candelaria en el calendario católico. Los puneños llaman a la Virgen «Mamacha Candelaria». Su imagen se guarda en la Iglesia de San Juan Bautista, en el Parque Pino, a pocos pasos de la Plaza de Armas y de la catedral.
+Los principales concursos y desfiles son del 30 de enero al 9 de febrero de 2027. El Día Central es el 2 de febrero, festividad de la Candelaria en el calendario católico. Los puneños llaman a la Virgen «Mamacha Candelaria». Su imagen se guarda en la Iglesia de San Juan Bautista, en el Parque Pino, a pocos pasos de la Plaza de Armas y de la catedral.
 
 En 2014, la UNESCO inscribió la festividad en su lista del Patrimonio Cultural Inmaterial. La danza ocupa el centro de la celebración, en la que participan decenas de miles de danzantes y músicos de bandas de metales. Sus conjuntos se agrupan en dos grandes categorías:
 
@@ -33,15 +33,15 @@ La fiesta se reparte entre tres tipos de escenario, y cada uno funciona a su man
 
 En la **Iglesia de San Juan Bautista** se ofician las misas. Cada 2 de febrero, la imagen de la Virgen recorre las calles cercanas sobre unas andas cubiertas de flores, precedida por los danzantes.
 
-El **Estadio Enrique Torres Belón** es la sede tradicional de los concursos organizados por la Federación Regional de Folklore y Cultura de Puno. Allí los conjuntos actúan uno tras otro ante el jurado. Es la parte de la fiesta que requiere entrada, y el programa de la federación determina qué categoría baila cada día.
+El **Estadio Enrique Torres Belón** es la sede tradicional de los concursos organizados por la Federación Regional de Folklore y Cultura de Puno. Allí los conjuntos actúan uno tras otro ante el jurado. Es la parte de la fiesta que requiere entrada. Los concursos de danzas autóctonas son el 30 y el 31 de enero, y el concurso de Trajes de Luces es el 7 de febrero.
 
-Por las **calles del centro** pasan los desfiles con traje, y algunos conjuntos bailan durante horas. Pueden verse gratis desde la acera.
+Los desfiles de Veneración del 8 y el 9 de febrero recorren las **calles del centro**, y algunos conjuntos bailan durante horas. Pueden verse gratis desde la acera.
 
 ## Asientos, graderías y normas en la calle
 
 El estadio y las calles tienen sistemas de asientos distintos.
 
-- **Entrada al estadio:** cada entrada corresponde a un día concreto de concurso. Los precios figuran en el programa de la federación y en la taquilla del estadio.
+- **Entrada al estadio:** cada entrada corresponde a un día concreto de concurso. La federación anuncia cómo se venden los asientos del estadio. La presentación oficial de la fiesta de 2027 a cargo de la federación es el 15 de enero en Puno.
 - **Graderías:** vecinos y comercios montan tribunas provisionales a lo largo del recorrido y alquilan los asientos. Cada gradería fija y anuncia su propio precio, que normalmente se paga en efectivo y en soles.
 - **Espacio:** los danzantes necesitan el centro de la calzada. Si un espectador se mete en la columna de un conjunto, sus organizadores lo hacen retroceder.
 - **Fotografías:** los planos generales desde el bordillo son lo habitual. Antes de retratar de cerca a los danzantes de los conjuntos autóctonos, la gente suele pedir permiso.

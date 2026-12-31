@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: gori-uplistsikhe
-srcHash: '9136542d893a'
+srcHash: '1cbb04988d42'
 title: 'Uplistsije: guía de viaje desde Gori (4.7★)'
 description: 'Sobre el río Mtkvari, a unos 10–15 km al este de Gori (Georgia), se alza Uplistsije, una ciudad excavada en la roca y uno de los yacimientos arqueológicos más conocidos del país. 4.7★ (12,415 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: Uplistsije es una ciudad troglodita excavada en la roca sobre el río Mtkvari, a unos 10–15 km al este de Gori (Georgia), y figura entre los yacimientos arqueológicos más conocidos del país. Abre todos los días de 10am a 7pm, aunque el horario varía según la temporada, por lo que conviene consultar la web oficial antes de ir. Calcule entre 1.5 y 2 horas de visita y procure llegar poco después de la apertura para adelantarse a las furgonetas de excursiones que vienen de Tiflis.
+quickAnswer: Uplistsije es una ciudad troglodita excavada en la roca sobre el río Mtkvari, a unos 10–15 km al este de Gori (Georgia), y figura entre los yacimientos arqueológicos más conocidos del país. El organismo de patrimonio que gestiona el yacimiento publica un horario de 10am a 5pm todos los días excepto los lunes. En verano suele permanecer abierto hasta alrededor de las 7pm, así que compruebe el horario antes de planear una visita en lunes o a última hora. Calcule entre 1.5 y 2 horas de visita y procure llegar poco después de la apertura para adelantarse a las furgonetas de excursiones que vienen de Tiflis.
 faq:
   - q: ¿Cómo se llega a Uplistsije desde Gori?
     a: Lo más práctico es tomar un taxi en Gori. El yacimiento queda a unos 10–15 km al este, junto al pueblo de Kvakhvreli. Como los taxis no esperan allí, acuerde con el conductor un tiempo de espera o el viaje de vuelta.
@@ -13,9 +13,9 @@ faq:
   - q: ¿Cuánto tiempo hay que dedicar a Uplistsije?
     a: Reserve entre 1.5 y 2 horas para subir por el camino principal, ver la Sala de la Reina Tamar y la Iglesia del Príncipe y bajar por el túnel hasta el río. Si quiere recorrer el centro de visitantes, necesitará algo más de tiempo.
   - q: ¿Cuál es el horario de apertura?
-    a: Abre todos los días de 10am a 7pm. Como el horario cambia a lo largo del año y en algunos festivos, consulte en la web oficial el de este mes.
+    a: El organismo de patrimonio que gestiona el yacimiento publica un horario de 10am a 5pm todos los días excepto los lunes. En verano suele permanecer abierto hasta alrededor de las 7pm, así que compruebe el horario antes de planear una visita en lunes o a última hora.
   - q: ¿Cuál es el mejor momento para la visita?
-    a: 'Lo ideal es llegar justo a la apertura de las 10am o bien a última hora de la tarde, porque así se suelen evitar los grupos que llegan de Tiflis. Si puede, no vaya en días de lluvia: la arenisca, pulida por el uso, se vuelve resbaladiza.'
+    a: 'Para evitar los grupos que vienen de Tiflis, llegue justo a la apertura de las 10am. En verano, cuando el yacimiento permanece abierto más tiempo, también es buena opción ir a última hora de la tarde. Si puede, no vaya en días de lluvia: la arenisca, pulida por el uso, se vuelve resbaladiza.'
 ---
 
 ## Una ciudad tallada en el acantilado
@@ -60,7 +60,7 @@ Los terremotos y siglos de viento hicieron el resto. Por eso tantas estancias ha
 
 ## Cuándo subir a la cresta
 
-Al tratarse de un lugar muy popular y concurrido, la principal estrategia es adelantarse a las multitudes. Las excursiones desde Tiflis necesitan más de una hora solo para llegar, así que quien entra a la apertura de las 10am suele estar ya en la cima cuando aparecen las furgonetas. La última hora de la tarde tiene la misma ventaja, y además el sol bajo realza el color de la roca.
+Al tratarse de un lugar muy popular y concurrido, la principal estrategia es adelantarse a las multitudes. Las excursiones desde Tiflis necesitan más de una hora solo para llegar, así que quien entra a la apertura de las 10am suele estar ya en la cima cuando aparecen las furgonetas. En verano, la última hora de la tarde tiene la misma ventaja, y además el sol bajo realza el color de la roca.
 
 - **Calzado:** siglos de pisadas han pulido la arenisca, que resbala cuando está mojada. Lleve zapatos con buen agarre.
 - **Sombra:** apenas la hay. En verano, lleve agua y sombrero, y cuente con que la roca devuelve el calor.

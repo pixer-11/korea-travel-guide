@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: sen-monorom-tuol-sleng-genocide-museum
-srcHash: '201c2b087266'
+srcHash: 'eacc3b91da83'
 title: 'Museo del Genocidio de Tuol Sleng: guía de viaje de Phnom Penh (4,6★)'
 description: 'El Museo del Genocidio de Tuol Sleng se encuentra en el centro de Phnom Penh, en la calle 113, dentro del barrio de Boeng Keng Kang. Valoración de 4,6★ (12.299 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Museo del Genocidio de Tuol Sleng se encuentra en el centro de Phnom Penh, en la calle 113, dentro del barrio de Boeng Keng Kang de la capital. Abre todos los días de 8:00 a 17:00, y el momento con menos gente es entre las 8:00 y las 9:00, antes de que lleguen los autobuses turísticos a media mañana. Conviene reservar entre 1,5 y 2,5 horas para la visita y combinarla el mismo día con los Campos de la Muerte de Choeung Ek.
 faq:
   - q: ¿En qué parte de Phnom Penh está el Museo del Genocidio de Tuol Sleng?
-    a: No, el museo está en Phnom Penh, en la calle 113, en el barrio de Boeng Keng Kang. Sen Monorom, en la provincia de Mondulkiri, queda a unas 5–6 horas en coche.
+    a: El museo está en la calle 113, en el barrio de Boeng Keng Kang de Phnom Penh.
   - q: ¿Cuál es el horario de apertura?
-    a: El museo abre todos los días de 8:00 a 17:00, incluidos los fines de semana, y no tiene día de cierre indicado.
+    a: El museo abre todos los días de 8:00 a 17:00, incluidos los fines de semana.
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
     a: Entre las 8:00 y las 9:00, tanto entre semana como los fines de semana. Conviene evitar llegar después de las 11:00 los fines de semana, cuando los grupos turísticos alcanzan su punto máximo.
   - q: ¿Cuánto tiempo conviene dedicarle a la visita?
@@ -20,9 +20,9 @@ faq:
 
 ## Por qué visitar este lugar, y por qué resulta difícil
 
-El Museo del Genocidio de Tuol Sleng fue en su día la Prisión de Seguridad S-21, el centro de interrogatorios central de los Jemeres Rojos entre 1975 y 1979. Antes de eso, había sido un instituto de secundaria. Todavía pueden verse las ventanas de las antiguas aulas, ahora cubiertas de alambre de espino, y ese contraste es precisamente lo que desconcierta desde el momento en que se entra.
+El Museo del Genocidio de Tuol Sleng ocupa el lugar donde funcionó, desde abril de 1976 hasta el 6 de enero de 1979, la Prisión de Seguridad S-21, el principal centro de interrogatorios de los Jemeres Rojos. Antes de eso, había sido un instituto de secundaria. Todavía pueden verse las ventanas de las antiguas aulas, ahora cubiertas de alambre de espino, y ese contraste es precisamente lo que desconcierta desde el momento en que se entra.
 
-Este no es un lugar que se "disfrute". Es un lugar con el que hay que sentarse a reflexionar. Sala tras sala se encuentran camas de hierro oxidadas, fotografías en blanco y negro de los prisioneros y los suelos de baldosas donde miles de personas estuvieron retenidas antes de ser enviadas a Choeung Ek. Más de 12.000 reseñas de visitantes dan fe de que la magnitud de lo ocurrido aquí suele dejar a la gente en silencio durante un buen rato después de la visita.
+Este no es un lugar que se "disfrute". Es un lugar con el que hay que sentarse a reflexionar. Sala tras sala se encuentran camas de hierro oxidadas, fotografías en blanco y negro de los prisioneros y los suelos de baldosas donde miles de personas estuvieron retenidas antes de ser enviadas a Choeung Ek. La magnitud de lo ocurrido aquí suele dejar a la gente en silencio durante un buen rato después de la visita.
 
 ## Cómo llegar
 
@@ -51,9 +51,9 @@ El calor del mediodía en Phnom Penh es intenso durante la mayor parte del año,
 
 ## Cómo visitarlo como un local
 
-Se trata de un sitio conmemorativo serio y muy visitado, no un hallazgo escondido ni un lugar para tomarse a la ligera. Hay que vestir con recato, con hombros y rodillas cubiertos, en señal de respeto por lo que ocurrió aquí.
+Se trata de un sitio conmemorativo serio y muy visitado, no un hallazgo escondido ni un lugar para tomarse a la ligera. Para entrar es obligatorio llevar los brazos y las piernas cubiertos. Los visitantes extranjeros menores de 18 años necesitan un pasaporte u otro documento de identidad.
 
-- Ir temprano: entre las 8:00 y las 9:00 es, sin duda, el momento más tranquilo, tanto entre semana como los fines de semana
+- Ir temprano. La hora más tranquila es de 8:00 a 9:00, tanto entre semana como los fines de semana
 - Mantener la voz baja dentro de los edificios; este lugar se trata como un espacio de duelo, no como un decorado para fotos
 - Pagar la pequeña entrada y la audioguía en riel camboyano o en dólares estadounidenses; ambos se aceptan ampliamente, y el efectivo es lo más sencillo
 - Evitar el flash en las salas de las fotografías de los prisioneros; muchos visitantes lo consideran claramente irrespetuoso

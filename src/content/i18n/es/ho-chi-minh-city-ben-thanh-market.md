@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ho-chi-minh-city-ben-thanh-market
-srcHash: '619c6ede24a9'
+srcHash: '2d8c7acff3cc'
 title: 'Mercado Ben Thanh: guía de viaje de Ho Chi Minh (4.0★)'
 description: 'El mercado Ben Thanh ocupa el centro del Distrito 1 de Ho Chi Minh, justo donde confluyen las calles Le Loi, Ham Nghi y Tran Hung Dao, y es uno de los mercados con más reseñas del país: no es ningún hallazgo escondido. 4.0★ (90.036 reseñas): qué opinan los visitantes, horarios y consejos.'
 quickAnswer: 'El mercado Ben Thanh ocupa el centro del Distrito 1 de Ho Chi Minh, justo donde confluyen las calles Le Loi, Ham Nghi y Tran Hung Dao, y es uno de los mercados con más reseñas del país: no es ningún hallazgo escondido. Conviene ir temprano en un día laborable para esquivar la peor avalancha de grupos turísticos, y hay que estar preparado para regatear con fuerza cualquier artículo que no lleve precio marcado.'
@@ -22,7 +22,7 @@ Antes incluso de entrar, el propio edificio ya lo delata: una construcción baja
 
 ## Cómo orientarse dentro
 
-Ben Thanh tiene cuatro entradas principales, una en cada lado, y cada una suele conducir hacia una especialidad distinta. La puerta sur, bajo la torre del reloj, da acceso a la zona de ropa y souvenirs. Los lados oeste y norte se orientan más hacia telas, calzado y artículos para el hogar, mientras que en el lado este se concentran la mayoría de los puestos de comida.
+Ben Thanh tiene cuatro entradas principales, una en cada lado, y cada una suele conducir hacia una especialidad distinta. La puerta sur, bajo la torre del reloj, da acceso a la zona de ropa y souvenirs. En el lado oeste predominan las telas, el calzado y los artículos para el hogar, mientras que la entrada norte conduce a los puestos de fruta fresca y flores. En la entrada este se encuentran cosméticos, dulces y ropa confeccionada.
 
 Dentro no hay un mapa real, y los pasillos se confunden rápidamente unos con otros. Conviene fijarse en algún puesto de referencia cerca de la entrada por la que se accede, para poder encontrar el camino de vuelta.
 
@@ -39,7 +39,7 @@ No conviene comprar la primera versión de nada que se vea. Es mejor dar una vue
 
 ## Comer en el mercado
 
-La zona de comida, situada principalmente en el lado este, es donde Ben Thanh se gana su fama de lugar para comer, y no solo para comprar. Los puestos venden pho, banh mi, rollitos primavera frescos y che (sopas dulces de postre) en mostradores sencillos con un par de taburetes de plástico.
+La zona de comida es donde Ben Thanh se gana su fama de lugar para comer, y no solo para comprar. Los puestos venden pho, banh mi, rollitos primavera frescos y che (sopas dulces de postre) en mostradores sencillos con un par de taburetes de plástico.
 
 Si no se conoce el nombre de un plato, basta con señalarlo: los vendedores están acostumbrados. Las raciones son lo bastante pequeñas como para que probar dos o tres platos en una sola visita sea algo normal, no un exceso.
 
@@ -58,7 +58,7 @@ Los puestos de comida y las secciones de precio fijo son la excepción; conviene
 
 Ben Thanh recibe un tráfico intenso de autobuses turísticos, sobre todo al mediodía, y los pasillos estrechos se convierten en un lento avance a paso de tortuga cuando llegan varios grupos a la vez. No es un lugar poco conocido, así que conviene organizar la visita en torno a la multitud en lugar de esperar evitarla del todo.
 
-Llegar cerca de la hora de apertura, antes de que lleguen los grupos en autobús, suele dejar los pasillos más despejados y quita presión para comprar deprisa. El mercado en sí cierra antes que las calles de alrededor, pero las manzanas justo fuera, a veces llamadas el mercado nocturno, cobran vida después del anochecer con sus propios puestos de comida y vendedores.
+Llegar cerca de la hora de apertura, antes de que lleguen los grupos en autobús, suele dejar los pasillos más despejados y quita presión para comprar deprisa. El mercado nocturno callejero que antes se instalaba fuera, en las calles Phan Chu Trinh y Phan Boi Chau, dejó de funcionar durante la pandemia, así que la visita a Ben Thanh se hace de día.
 
 ## Cómo llegar y qué visitar después
 

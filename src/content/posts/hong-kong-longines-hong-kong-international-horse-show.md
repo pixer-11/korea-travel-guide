@@ -28,18 +28,19 @@ tags:
 quickAnswer: The Longines Hong Kong International Horse Show runs from January 29 to 31, 2027, at AsiaWorld-Expo beside Hong Kong International Airport. Tickets went on sale on August 18, 2026 through HK Ticketing, the official ticketing partner, and through Klook and 01Space. The fastest way there is the MTR Airport Express to AsiaWorld-Expo Station, about half an hour from Central.
 faq:
   - q: When is the Longines Hong Kong International Horse Show?
-    a: The 2027 edition runs from Friday, January 29 to Sunday, January 31, 2027. The show is annual, and this is its third edition.
+    a: The 2027 edition runs from Friday, January 29 to Sunday, January 31, 2027. Friday's arena session runs from 5:15pm to 10pm. Saturday's sessions run from 1pm to 3:50pm and from 6pm to 9:45pm, and Sunday's from noon to 3:40pm and from 5:30pm to 9:30pm. The show is annual, and this is its third edition.
   - q: Where is it held and how do I get there?
     a: It is held at AsiaWorld-Expo, next to Hong Kong International Airport on Lantau Island. The MTR Airport Express stops at AsiaWorld-Expo Station, one stop past Airport and roughly half an hour from Hong Kong Station in Central.
   - q: Where are tickets and the schedule published?
     a: Tickets went on sale on August 18, 2026 through HK Ticketing, the official ticketing partner, and through Klook and 01Space. The schedule is published on the show's own website, hongkonghorseshow.com.
   - q: What should I expect as a spectator?
-    a: You'll see international show jumping on a sand arena inside the exhibition halls. Crowds stay quiet while each horse is on course and clap once it finishes. Flash photography is avoided because it can startle the horses.
+    a: You'll see international show jumping on a sand arena inside the exhibition halls. Child and senior ticket holders must show valid ID or proof of age at admission. Children under three must sit on an accompanying adult's lap. Crowds stay quiet while each horse is on course and clap once it finishes. Flash photography is avoided because it can startle the horses.
   - q: What else is nearby?
     a: Ngong Ping 360 runs from Tung Chung up to the Tian Tan Buddha and Po Lin Monastery. Tai O fishing village is a bus ride from Tung Chung, and Citygate Outlets sits directly above Tung Chung MTR Station.
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-16'
+updatedDate: '2026-12-31'
 ---
 
 ## Show jumping beside the runway
@@ -54,7 +55,7 @@ The train does most of the work. AsiaWorld-Expo has its own stop, AsiaWorld-Expo
 
 - **From Central or Kowloon:** Airport Express from Hong Kong Station or Kowloon Station. An Octopus card works on the gates.
 - **From Tung Chung:** a short taxi or bus ride from the Tung Chung Line terminus.
-- **Flying in or out:** the airport terminals are one stop away, so some visitors fit a session in around a flight.
+- **Flying in or out.** The airport terminals are one stop away, so some visitors fit a session in around a flight. Leave luggage larger than 38 × 30 × 20 cm in storage before entering the hall.
 
 A taxi from Hong Kong Island is a long, toll-heavy ride. Most spectators take the train.
 
@@ -69,7 +70,7 @@ A show jumping crowd behaves differently from a football crowd. The quiet during
 
 ## Tickets, schedule and the rest of Lantau
 
-Tickets went on sale on August 18, 2026. HK Ticketing is the official ticketing partner, and Klook and 01Space sell them too. The schedule is published on the show's own website, hongkonghorseshow.com.
+Tickets went on sale on August 18, 2026. HK Ticketing is the official ticketing partner, and Klook and 01Space sell them too. Child and senior ticket holders must show valid ID or proof of age at admission. Children under three must sit on an accompanying adult's lap. To come back in, collect a re-entry token before leaving and show it with your original ticket on your return. The schedule is published on the show's own website, hongkonghorseshow.com.
 
 The show sits on Lantau Island, and a lot of the island is easy to reach from AsiaWorld-Expo:
 
@@ -77,4 +78,4 @@ The show sits on Lantau Island, and a lot of the island is easy to reach from As
 - **Tai O:** the fishing village known for its stilt houses over the tidal creek. Buses run there from Tung Chung.
 - **Citygate Outlets:** directly above Tung Chung MTR Station. Visitors usually stop here for food or shopping on the way back to the city.
 
-A day that pairs a morning at Ngong Ping with an afternoon or evening session at the arena keeps the travel within Lantau.
+A day that pairs a morning at Ngong Ping with an afternoon or evening session at the arena keeps the travel within Lantau. Friday's only session starts at 5:15pm, while Saturday's sessions start at 1pm and 6pm and Sunday's at noon and 5:30pm.

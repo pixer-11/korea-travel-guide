@@ -16,12 +16,12 @@ eventFactsAsked: true
 tags:
   - bengaluru
   - event
-quickAnswer: 'Davis Cup Qualifiers: India vs Canada is a two-day tie on February 6-7, 2027, at the S.M. Krishna Tennis Stadium in Bengaluru, in the Cubbon Park area of the city centre. Tickets and the official schedule are published on daviscup.com, on its Qualifiers first-round tickets page. Bengaluru in February is usually dry, with warm afternoons and cool mornings, so fans tend to bring a hat and a light layer.'
+quickAnswer: 'Davis Cup Qualifiers: India vs Canada is a two-day tie on February 6-7, 2027, at the S.M. Krishna Tennis Stadium in Bengaluru, in the Cubbon Park area of the city centre. The tie is played on a hard court. Bengaluru in February is usually dry, with warm afternoons and cool mornings, so fans tend to bring a hat and a light layer.'
 faq:
   - q: When and where is the Davis Cup tie between India and Canada?
     a: The dates are February 6-7, 2027. The venue for both days is the S.M. Krishna Tennis Stadium in the Cubbon Park area of central Bengaluru.
   - q: Where are tickets sold?
-    a: Tickets are listed on daviscup.com, on the Qualifiers first-round tickets page. Prices, seating categories and the schedule are posted there.
+    a: Ticket details are published on the official Davis Cup website, daviscup.com. This tie is India against Canada on February 6-7, 2027. Older Bengaluru dates in February 2026 on that site belong to a different tie.
   - q: How many matches are played each day?
     a: Day one usually has two singles matches. Day two has the doubles, followed by two reverse singles. The first nation to three wins takes the tie, so the final rubber may not be needed.
   - q: How do people usually get to the stadium?
@@ -40,6 +40,7 @@ heroImage:
     'y': 37
     top: 33
     bottom: 40
+updatedDate: '2026-12-31'
 ---
 
 ## Two days of national tennis beside Cubbon Park
@@ -61,7 +62,7 @@ Captains name their players and can make changes up to the official draw. The te
 
 ## Tickets and seating
 
-Tickets for the tie are listed on daviscup.com, on the Qualifiers first-round tickets page. Prices and seating categories are posted there, along with the schedule for both days.
+Ticket details are published on the official Davis Cup website, daviscup.com. This tie is India against Canada on February 6-7, 2027. Older Bengaluru dates in February 2026 on that site belong to a different tie.
 
 The stadium is a compact arena built around a centre court, so even the upper rows stay close to the baseline. Fans who want to see both days usually buy for the Saturday and the Sunday together. The doubles and reverse singles often carry the most tension.
 

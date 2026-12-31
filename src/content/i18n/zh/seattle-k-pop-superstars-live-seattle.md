@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: seattle-k-pop-superstars-live-seattle
-srcHash: 'da6216a94957'
+srcHash: 'dd9de94b82ea'
 title: 西雅图K-POP Superstars Live（致敬演出）：日期、门票与场馆
 description: 西雅图K-POP Superstars Live是一场翻唱K-pop热门歌曲的致敬演出，日期为2027年1月24日（星期日），地点是摩尔剧院，下午4点开门，下午5点开演。
 quickAnswer: 西雅图K-POP Superstars Live是一场致敬演出，翻唱K-pop热门歌曲和电影《K-Pop猎魔女团》里的歌。日期为2027年1月24日（星期日），地点是摩尔剧院（The Moore Theatre），下午4点开门，下午5点开演。演唱BTS、BLACKPINK、KATSEYE等组合歌曲的是本场演出的演员，组合本人并不登台。剧院位于西雅图市中心北缘的第二大道，票务由STG Presents负责。
@@ -20,7 +20,7 @@ faq:
 
 ## 周日傍晚开场的K-pop之夜
 
-西雅图K-POP Superstars Live的演出日期为2027年1月24日（星期日），地点是摩尔剧院（The Moore Theatre）。下午4点开门，下午5点开演。这是一场致敬演出，不是组合本人的演唱会：演员们翻唱BTS、TXT、ROSÉ、FIFTY FIFTY、KATSEYE、田柾国和BLACKPINK的歌曲，还有电影《K-Pop猎魔女团》里HUNTR/X和Saja Boys的歌。剧院页面注明，这场演出与原唱艺人没有关联。开场时间相当早，散场后正好还能从容去吃晚饭。
+西雅图K-POP Superstars Live的演出日期为2027年1月24日（星期日），地点是摩尔剧院（The Moore Theatre）。下午4点开门，下午5点开演。这是一场致敬演出，不是组合本人的演唱会：演员们翻唱BTS、TXT、ROSÉ、FIFTY FIFTY、KATSEYE、田柾国和BLACKPINK的歌曲，还有电影《K-Pop猎魔女团》里HUNTR/X和Saja Boys的歌。这场演出与原唱艺人没有关联。开场时间相当早，散场后正好还能从容去吃晚饭。
 
 演出由STG Presents与Locomotive Live联合主办。STG Presents即西雅图剧院集团（Seattle Theatre Group），这家非营利机构同时运营摩尔剧院、派拉蒙剧院和海王星剧院。剧院的门票由其售票处负责，全场对号入座。
 
@@ -51,6 +51,6 @@ K-pop演出自有一套礼仪，西雅图的歌迷也照此行事。常见的习
 - **周边队伍**：如果设有周边摊位，下午4点一开门就会排起长队，因此不少歌迷4点就进场，赶在5点开演前先买周边。
 - **手机**：拍几段短视频很正常。但整首歌都举着手机，会挡住身后陡峭楼座上观众的视线，这样做的人难免招来白眼。
 
-入场时在第二大道一侧的大门用手机扫码验票。摩尔剧院是坐席场馆，观众大多在座位上跟着跳，过道则留给引座员通行。
+入场时，工作人员会在第二大道一侧的大门扫描手机上的电子票。大包须经过全面检查才能带入场内，检查需要一些时间。摩尔剧院是坐席场馆，观众大多在座位上跟着跳，过道则留给引座员通行。
 
 散场后往北走不远，就是贝尔敦第二大道和第一大道上的餐馆；往南走几步，便是派克市场一带营业到深夜的去处。

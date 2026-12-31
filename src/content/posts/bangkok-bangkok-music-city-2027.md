@@ -29,7 +29,7 @@ tags:
 quickAnswer: Bangkok Music City 2027 is a music conference and showcase festival spread over two days in Bangkok's Charoenkrung Creative District. Its dates are January 30-31, 2027. Entry is free, but everyone has to register in the Bangkok Music City (BMC) app and show its QR code at each stage. Registration closes when capacity is reached. The organisers recommend arriving by MRT to Hua Lamphong, Exit 1.
 faq:
   - q: When and where is Bangkok Music City 2027?
-    a: The dates are January 30-31, 2027. The venues are spread across Charoenkrung Creative District, along Charoen Krung Road in Bangkok's old riverside quarter. The ticket page gives 3pm for the doors and 4pm for the first performances, and the organisers announce the exact stage times about a week ahead.
+    a: The dates are January 30-31, 2027. The venues are spread across Charoenkrung Creative District, along Charoen Krung Road in Bangkok's old riverside quarter. The organisers announce opening times for each stage about a week before the festival.
   - q: How do I get to Bangkok Music City?
     a: 'The organisers recommend public transport: MRT to Hua Lamphong, Exit 1. Venue addresses are listed on bmcfestival.com.'
   - q: Is Bangkok Music City free, and how do I register?
@@ -40,7 +40,7 @@ faq:
     a: Charoen Krung Road runs past Assumption Cathedral, the old riverside hotels and Talat Noi's shophouse lanes, and Yaowarat (Chinatown) is at its northern end. Galleries, cafés and street food fill the gaps between venues.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-31'
 ---
 
 ## A festival spread across a neighbourhood
@@ -51,7 +51,7 @@ Showcase festivals have their own rhythm. Sets are short, rooms are small, and t
 
 Entry is free, but nobody gets in without registering. You do that in the Bangkok Music City (BMC) app, for one day or both, and the app gives you a QR code that is scanned each time you enter and leave a stage area. A screenshot doesn't replace it. Registration stays open until capacity is reached, and a full stage lets people in only as others leave.
 
-Two passes are sold through ThaiTicketMajor. The Priority Lane pass gives you a faster queue at every stage on both days, and you collect its wristband at the registration area. The Delegate Pass is meant for people in the music business and covers the conference with its panels, workshops and networking. Under 16s should come with a parent or guardian. The line-up is on bmcfestival.com.
+Two passes are sold through ThaiTicketMajor. The Priority Lane pass gives you a faster queue at every stage on both days, and you collect its wristband at the registration area. The Delegate Pass is meant for people in the music business and covers the conference with its panels, workshops and networking. Delegate Pass holders must also complete the BMC2027 Delegate Registration Form to receive accreditation. Under 16s should come with a parent or guardian. The line-up is on bmcfestival.com.
 
 ## Charoen Krung, the old road by the river
 

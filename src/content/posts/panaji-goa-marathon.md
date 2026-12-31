@@ -13,12 +13,12 @@ eventFactsAsked: true
 tags:
   - panaji
   - event
-quickAnswer: The Goa Marathon 2027 is on Sunday, 24 January 2027. It starts and finishes at SAG Ground in Campal, Panaji, and entries close on 15 January. The organiser is El Shaddai Charitable Trust, a Goa-based children's charity. Most runners from outside the state stay in or around Panaji and treat the race as the start of a long weekend.
+quickAnswer: The Goa Marathon 2027 is on Sunday, 24 January 2027. It starts and finishes at SAG Ground in Campal, Panaji, and individual entries close on 15 January. The organiser is El Shaddai Charitable Trust, a Goa-based children's charity. Most runners from outside the state stay in or around Panaji and treat the race as the start of a long weekend.
 faq:
   - q: When is the Goa Marathon 2027?
     a: It is on Sunday, 24 January 2027. Entries close on 15 January. The organiser is El Shaddai Charitable Trust.
   - q: Where does the Goa Marathon start?
-    a: The start and finish are at SAG Ground in Campal, Panaji. The Bib Expo is at the same ground from 21 to 23 January.
+    a: The start and finish are at SAG Ground in Campal, Panaji. The Bib Expo is at the same ground from 10am to 6pm each day from 21 to 23 January. Bibs are collected by 6pm on 23 January, and nobody enters the start area without one.
   - q: Which airport is closest to Panaji?
     a: Goa has two airports. Dabolim (Goa International Airport) lies south of Panaji, and Manohar International Airport at Mopa serves North Goa. If you're coming by train, Karmali on the Konkan Railway is the closest station.
   - q: What is the weather like for the race?
@@ -35,7 +35,7 @@ heroImage:
   focus:
     x: 50
     'y': 50
-updatedDate: '2026-12-23'
+updatedDate: '2026-12-31'
 eventVenue: SAG Ground, Campal
 eventOffers:
   url: https://www.runindia.in/events/DsZ2gUEhFgjpGWOcifSqrg
@@ -46,7 +46,7 @@ eventOrganizer:
 
 ## A Sunday in late January
 
-Race day is Sunday, 24 January 2027. Some earlier listings gave 31 January, and the official website now shows the 24th. That puts the run at the tail end of Goa's busiest stretch of the year, after the Christmas and New Year crowds have mostly flown home but while the dry season still holds.
+Race day is Sunday, 24 January 2027. The full marathon starts at 5am. That puts the run at the tail end of Goa's busiest stretch of the year, after the Christmas and New Year crowds have mostly flown home but while the dry season still holds.
 
 El Shaddai Charitable Trust organises the race. The trust works with vulnerable and street children in Goa, so the marathon doubles as a fundraiser for that work. Many runners enter for the cause as much as for the time on their watch.
 
@@ -57,17 +57,17 @@ The official Goa Marathon website has the race details. For 2027 it lists:
 - **Date:** Sunday, 24 January 2027
 - **Start and finish:** SAG Ground, Campal, Panaji
 - **Distances:** 42.2 km, 21.1 km and 10 km, plus a 5K Dream Run
-- **Entries close:** 15 January 2027
-- **Bib Expo:** 21 to 23 January at SAG Ground
+- **Individual entries close:** 15 January 2027
+- **Bib Expo:** 21 to 23 January at SAG Ground, from 10am to 6pm each day
 - **Organiser:** El Shaddai Charitable Trust
 
-The organiser publishes entry fees and start times on its own pages.
+Applications require a recent colour photograph, in JPEG format for online entries. Bib collection takes the acknowledgement slip or a printout of the confirmation email, and closes at 6pm on 23 January.
 
 ## Race morning in a Goan January
 
 January is about as good as running weather gets on this coast. The monsoon ended months ago, the sky is usually clear, and dawn is noticeably cooler than midday. The humidity never fully leaves, though, and the sun climbs hard once it clears the palms.
 
-That's why road races in India usually start in the dark or at first light. Runners finish before the real heat arrives. Expect a pre-dawn alarm, streets still shuttered, and the smell of the sea if your route passes near the river mouth.
+That's why road races in India usually start in the dark or at first light. Full marathon runners report at 4:30am for a 5am start. Half marathon and 10K runners report at 5:15am for a 5:45am start. The 5K runners report at 7:15am for an 8am start. The cut-off for all four races is 9am. Runners finish before the real heat arrives. Expect a pre-dawn alarm, streets still shuttered, and the smell of the sea if your route passes near the river mouth.
 
 Sunday morning has its own rhythm in Goa. Church bells ring for early Mass across the Catholic neighbourhoods, and traffic stays light until late morning. Runners who stay near the start usually walk or take a short taxi ride rather than face traffic.
 

@@ -1,15 +1,15 @@
 ---
 lang: zh
 slug: barcelona-aespa-synk-compl-xity-world-tour-barcelona
-srcHash: '2b1494853c53'
+srcHash: 'bfd8eef1bf96'
 title: 'aespa SYNK: COMPLÆXITY 世界巡演巴塞罗那站：日期、门票与场馆（巴塞罗那）'
 description: 'aespa SYNK: COMPLÆXITY 世界巡演在西班牙只设巴塞罗那一站，日期为2027年1月31日，场馆是蒙特惠奇山上的圣乔迪宫（Palau Sant Jordi）。'
-quickAnswer: 'aespa SYNK: COMPLÆXITY 世界巡演在西班牙只设巴塞罗那一站，日期为2027年1月31日，场馆是蒙特惠奇山上的圣乔迪宫（Palau Sant Jordi）。主办方SM娱乐通过aespa官方渠道发布门票和巡演信息。大多数粉丝乘地铁到西班牙广场站（Espanya），再步行或搭自动扶梯上山前往场馆。'
+quickAnswer: 'aespa SYNK: COMPLÆXITY 世界巡演在西班牙只设巴塞罗那一站，日期为2027年1月31日，场馆是蒙特惠奇山上的圣乔迪宫（Palau Sant Jordi）。巴塞罗那站的官方售票渠道为LiveNation.es、Ticketmaster和El Corte Inglés。大多数粉丝乘地铁到西班牙广场站（Espanya），再步行或搭自动扶梯上山前往场馆。'
 faq:
   - q: aespa巴塞罗那演唱会的时间和地点是什么？
-    a: '演出日期为2027年1月31日，星期日。场馆是圣乔迪宫（Palau Sant Jordi），这座室内体育馆位于蒙特惠奇山的奥林匹克环区内。这也是SYNK: COMPLÆXITY世界巡演在西班牙的唯一一站。'
+    a: '演唱会开演时间为2027年1月31日（星期日）晚上8点。场馆是圣乔迪宫（Palau Sant Jordi），这座室内体育馆位于蒙特惠奇山的奥林匹克环区内。这也是SYNK: COMPLÆXITY世界巡演在西班牙的唯一一站。'
   - q: 门票在哪里出售？
-    a: 本次巡演由SM娱乐主办，巡演日期和购票链接都通过aespa官方渠道发布。如果遇到转售票，最好拿官方链接上的信息对照比较。
+    a: 官方售票渠道为LiveNation.es、Ticketmaster和El Corte Inglés。所有观众都须持票入场，儿童无论年龄大小也都需要门票。如果遇到转售票，最好拿这些官方售票渠道的信息对照比较。
   - q: 怎样前往圣乔迪宫？
     a: 大多数粉丝乘地铁L1或L3线到西班牙广场站（Espanya），再经加泰罗尼亚国家艺术博物馆（MNAC），借助户外自动扶梯步行上山。也可以乘L2或L3线到Paral·lel站，换乘蒙特惠奇缆索铁路（Funicular de Montjuïc）上山。从西班牙广场出发的150路公交车同样可以开到奥林匹克环区。
   - q: 粉丝通常住在哪里？
@@ -20,7 +20,7 @@ faq:
 
 ## 奥运山上的周日之夜
 
-巴塞罗那站的日期为2027年1月31日，星期日，场馆是圣乔迪宫（Palau Sant Jordi）。在aespa的SYNK: COMPLÆXITY世界巡演中，西班牙仅此一站，因此除了加泰罗尼亚本地粉丝，来自马德里、瓦伦西亚、葡萄牙和法国南部的粉丝也会齐聚这座体育馆。
+巴塞罗那站的开演时间为2027年1月31日（星期日）晚上8点，场馆是圣乔迪宫（Palau Sant Jordi）。在aespa的SYNK: COMPLÆXITY世界巡演中，西班牙仅此一站，因此除了加泰罗尼亚本地粉丝，来自马德里、瓦伦西亚、葡萄牙和法国南部的粉丝也会齐聚这座体育馆。
 
 aespa历次主巡演都冠以SYNK之名，此前分别是SYNK: HYPER LINE和SYNK: PARALLEL LINE。本次巡演同属这一系列，由SM娱乐出品。自2020年出道起，Karina、Giselle、Winter和Ningning四位成员就一直隶属于这家经纪公司。
 
@@ -47,9 +47,9 @@ aespa历次主巡演都冠以SYNK之名，此前分别是SYNK: HYPER LINE和SYNK
 
 ## 门票与巡演日程
 
-本次巡演由SM娱乐主办。SYNK: COMPLÆXITY的日期、城市和购票链接都通过aespa官方渠道发布，巴塞罗那站的信息也在其中。如果遇到转售票，最好拿这些官方链接上的信息对照比较。
+巴塞罗那站的官方售票渠道为LiveNation.es、Ticketmaster和El Corte Inglés。所有观众都须持票入场，儿童无论年龄大小也都需要门票。未满16岁的观众须在线取得入场许可。如果遇到转售票，最好拿这些官方售票渠道的信息对照比较。
 
-巴塞罗那是本次巡演在西班牙的唯一一站，而西班牙的K-pop体育馆演出向来吸引大批外国观众。错过这一场的粉丝，一般会在同一个官方巡演页面上留意邻国最近的场次。
+巴塞罗那是本次巡演在西班牙的唯一一站，而西班牙的K-pop体育馆演出向来吸引大批外国观众。错过巴塞罗那站的粉丝，往往会去找邻国的巡演场次。
 
 ## 巴塞罗那K-pop粉丝的观演习惯
 

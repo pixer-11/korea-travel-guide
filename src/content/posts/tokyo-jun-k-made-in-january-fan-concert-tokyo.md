@@ -1,6 +1,6 @@
 ---
 title: 'JUN. K ''Made in January'' Fan Concert – Tokyo: Dates, Tickets & Venue (Tokyo)'
-description: The JUN. K 'Made in January' Fan Concert – Tokyo has two shows on January 30, 2027, at Tokyo Nihon Engineering College Arena, with tickets and show details coming from the organiser, JYP Entertainment.
+description: The JUN. K 'Made in January' Fan Concert – Tokyo has two shows on January 30, 2027, at Tokyo Nihon Engineering College Arena, organised by HUB JAPAN and planned by JYP Entertainment.
 country: Japan
 region: Tokyo
 category: event
@@ -11,8 +11,8 @@ eventVerifiedOn: '2026-12-16'
 eventRecurring: false
 eventVenue: Tokyo Nihon Engineering College Arena
 eventOrganizer:
-  name: JYP Entertainment
-  url: https://www.jype.com
+  name: HUB JAPAN
+  url: https://www.2pmjapan.com/
 eventPerformer:
   name: Jun. K
   kind: person
@@ -29,27 +29,28 @@ gallery: []
 tags:
   - tokyo
   - event
-quickAnswer: The JUN. K 'Made in January' Fan Concert – Tokyo has two shows on January 30, 2027, at Tokyo Nihon Engineering College Arena, with tickets and show details coming from the organiser, JYP Entertainment. The 2PM vocalist's January birthday gives the concert its name. The arena belongs to the Nihon Kogakuin college campus in Kamata, Ota ward, close to Haneda Airport.
+quickAnswer: The JUN. K 'Made in January' Fan Concert – Tokyo has two shows on January 30, 2027, at Tokyo Nihon Engineering College Arena, organised by HUB JAPAN and planned by JYP Entertainment. The 2PM vocalist's January birthday gives the concert its name. The arena belongs to the Nihon Kogakuin college campus in Kamata, Ota ward, close to Haneda Airport.
 faq:
   - q: When and where is Jun. K's 'Made in January' Tokyo fan concert?
-    a: It is on January 30, 2027, at Tokyo Nihon Engineering College Arena. There are two shows on the same day.
+    a: It is on January 30, 2027, at Tokyo Nihon Engineering College Arena. Doors open at 12:30pm for the 1:30pm show and at 4:30pm for the 5:30pm show.
   - q: How do I get to Tokyo Nihon Engineering College Arena?
-    a: The arena is on the Nihon Kogakuin campus in Kamata, Ota ward. It is a short walk from JR Kamata Station on the Keihin-Tohoku Line, which is also served by the Tokyu Ikegami and Tamagawa lines. Keikyu Kamata, on the line to Haneda Airport, is nearby.
+    a: The arena is on the Nihon Kogakuin campus in Kamata, Ota ward. It is a short walk from Kamata Station, served by the JR Keihin-Tohoku Line and the Tokyu Ikegami and Tamagawa lines. Keikyu Kamata, on the line to Haneda Airport, is nearby.
   - q: Who organises the concert and where are tickets handled?
-    a: JYP Entertainment organises it. Ticketing and show details run through its official Japanese channels for Jun. K, and Japanese fan concerts typically use a lottery with fan-club members drawn first.
+    a: HUB JAPAN organises it and JYP Entertainment handles planning. General ticket sales begin at noon Japan time on January 7, 2027.
   - q: Can I take photos or videos during the show?
     a: Japanese concerts normally ban photography and filming during the performance, and staff enforce it. Penlights and paper uchiwa fans are the usual way to show support.
   - q: What is there to do near the venue between shows?
     a: Kamata is known for hanetsuki gyoza, pan-fried dumplings with a crisp batter wing, served at several restaurants around the station. Haneda Airport and Shinagawa are both a short train ride away.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## Two shows, one Saturday in January
 
-Jun. K's Tokyo fan concert fills a single day. The date is January 30, 2027, and the schedule lists two shows at Tokyo Nihon Engineering College Arena. JYP Entertainment, the agency behind 2PM since the group's 2008 debut, organises the concert.
+Jun. K's Tokyo fan concert fills a single day. There are two shows on January 30, 2027, at Tokyo Nihon Engineering College Arena. HUB JAPAN organises the concert, with planning by JYP Entertainment, the agency behind 2PM since the group's 2008 debut.
 
-Two performances on one day split the audience into two smaller crowds. Fans who want both usually treat it as a full day out, with the gap between shows spent around the merchandise area and the cafés near the station. Exact start times and ticket links come from JYP Entertainment's official Japanese channels for Jun. K.
+Two performances on one day split the audience into two smaller crowds. Fans who want both usually treat it as a full day out, with the gap between shows spent around the merchandise area and the cafés near the station. Doors open at 12:30pm for the 1:30pm show and at 4:30pm for the 5:30pm show.
 
 ## Why it's called "Made in January"
 
@@ -65,7 +66,8 @@ Kamata Station is the main approach. It is served by:
 
 - JR Keihin-Tohoku Line, direct from Tokyo, Shinagawa and Yokohama
 - Tokyu Ikegami Line and Tokyu Tamagawa Line
-- Keikyu Kamata Station nearby, on the line to Haneda Airport
+
+Keikyu Kamata Station is nearby, on the line to Haneda Airport.
 
 From the JR station, the campus is a short walk. Expect a college-sized arena rather than a dome: rows of seats around a floor, where the back rows still feel close to the stage.
 
@@ -73,7 +75,7 @@ From the JR station, the campus is a short walk. Expect a college-sized arena ra
 
 The etiquette at Japanese K-pop shows differs from what many overseas fans are used to. Knowing it makes the day smoother.
 
-- **Tickets** for Japanese fan concerts usually go through a lottery system, often with fan-club members drawn first, rather than first come, first served.
+- **Tickets** are required for children aged four and over and for younger children who need their own seat.
 - **Digital tickets** on a smartphone app are the norm. Many shows ask for a photo ID matching the ticket name at the door, and a passport covers that for overseas visitors.
 - **Photos and filming** during the performance are normally banned. Staff hold up signs and step in if they see phones raised.
 - **Fan goods** are part of the ritual. Penlights and handmade *uchiwa* (paper fans with the artist's name) are common. Oversized boards that block the view behind you are not welcome.
@@ -88,4 +90,4 @@ The location suits visitors flying in. Haneda Airport is a short Keikyu ride fro
 
 ## Where the official details live
 
-JYP Entertainment is the organiser, and its Japanese channels for Jun. K and 2PM carry the show details. They hold the ticketing route, door times and venue rules for both performances. Fan-club pages are where lottery entries usually run for Japanese shows. The rules on IDs and goods are posted with the ticket information, not at the door.
+HUB JAPAN is the organiser, and JYP Entertainment's Japanese channels for Jun. K and 2PM carry the show details. They hold the ticketing route, door times and venue rules for both performances. General ticket sales begin at noon Japan time on January 7, 2027. The rules on IDs and goods are posted with the ticket information, not at the door.

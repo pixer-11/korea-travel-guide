@@ -1,9 +1,6 @@
 ---
 title: 'This Is Bali - Balinese Food & Desserts: Where to Eat'
-description: >-
-  This Is Bali is a casual, highly-rated Indonesian restaurant on Jl. Goutama in
-  central Ubud, known for affordable Balinese classics like babi guling, nasi
-  campur, and traditional desserts such as dadar gulung and bubur injin.
+description: This Is Bali is a casual, highly-rated Indonesian restaurant on Jl. Goutama in central Ubud, known for nasi campur bowls you put together yourself and for its desserts.
 country: Indonesia
 region: Bali
 category: restaurant
@@ -71,24 +68,24 @@ place:
 tags:
   - bali
   - local restaurant
-quickAnswer: This Is Bali is a casual, highly-rated Indonesian restaurant on Jl. Goutama in central Ubud, known for affordable Balinese classics like babi guling, nasi campur, and traditional desserts such as dadar gulung and bubur injin. With a 4.9 rating from over 18,000 reviews and mid-range prices, it's extremely popular, so plan for a wait at peak lunch and dinner hours. Go early or mid-afternoon, order a mix of savory and sweet dishes to share, and pair the meal with a walk down Jl. Goutama's café-and-bookshop strip afterward.
+quickAnswer: This Is Bali is a casual, highly-rated Indonesian restaurant on Jl. Goutama in central Ubud, known for nasi campur bowls you put together yourself and for its desserts. The restaurant is popular, so allow extra time for a table at dinner. Go early or mid-afternoon, order a mix of savory and sweet dishes to share, and pair the meal with a walk down Jl. Goutama's café-and-bookshop strip afterward.
 faq:
   - q: Do I need a reservation at This Is Bali in Ubud?
-    a: It's not typically required, but given its popularity (4.9 rating, 18,000+ reviews), arriving outside peak lunch (12–2pm) and dinner (7–8:30pm) hours is the best way to avoid a wait without booking.
+    a: Reservations aren't usually required. Lunch is generally quieter than dinner if you want to avoid a wait without booking.
   - q: How much does a meal cost?
-    a: It's priced at a mid-range level for Ubud, making it affordable to moderate by international standards. Exact current prices should be checked on the menu on arrival since they can change.
+    a: Exact current prices should be checked on the menu on arrival since they can change.
   - q: How do I get to This Is Bali from central Ubud?
     a: It's on Jl. Goutama No. 2, an easy 5–15 minute walk from most central Ubud accommodations, near Ubud Palace and Ubud Market.
   - q: What should I order for a first visit?
-    a: Try a shared nasi campur for variety, babi guling if you eat pork, and save room for Balinese desserts like dadar gulung or bubur injin, which the restaurant handles better than most nearby spots.
+    a: Use a stamp card to choose the ingredients for your nasi campur bowl, and save room for a dessert such as the pandan roll cake or the warm sticky rice with caramel and toasted coconut.
   - q: How long should I plan to spend there?
     a: Budget around 45–75 minutes for a full meal including dessert, plus extra buffer time for a possible wait during peak hours.
 aiGenerated: true
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-31'
 ---
 ## Why go
 
-This Is Bali has built its reputation on doing Balinese comfort food well and consistently. That's how a restaurant accumulates 18,000+ reviews and holds a 4.9 rating in a town saturated with competition. The menu leans into dishes that can be hard to find well-executed outside home kitchens or temple ceremonies: babi guling (spit-roasted spiced pork), lawar (minced meat or jackfruit mixed with grated coconut and spices), nasi campur (mixed rice plate with several small side dishes), and a dedicated dessert section featuring things like dadar gulung (pandan crepes rolled around sweet coconut) and bubur injin (black rice pudding).
+This Is Bali has built its reputation on doing Balinese comfort food well and consistently.  At the heart of the menu is the nasi campur bowl, which you put together yourself with a stamp card. The dedicated dessert section includes a pandan roll cake with lime and whipped cream, and warm sticky rice with caramel sauce and toasted coconut.
 
 For visitors who want an accessible, English-menu introduction to real Balinese flavors, rather than a pan-Asian tourist menu, this is a solid, low-risk choice.
 
@@ -100,21 +97,21 @@ Grab, Gojek, or a hotel driver are the easiest options; parking in the immediate
 
 ## What to eat
 
-Start with a shared nasi campur to sample multiple dishes at once, it usually arrives with rice, a protein, lawar, and a few vegetable and sambal accompaniments. Babi guling is the dish to order if you eat pork; it's a Balinese ceremonial specialty of slow-roasted, spice-stuffed pork, and doing it well is a genuine craft. For a lighter option, look for grilled fish or chicken sate lilit, minced meat satay pressed onto skewers (often lemongrass stalks) and grilled.
+Start with a nasi campur bowl and use your stamp card to choose each ingredient. The kitchen uses no pork or lard. There are also set bowls such as beef rendang and grilled honey chicken.
 
-Save room for dessert. This is one of the few Ubud restaurants that treats Balinese sweets as a real course rather than an afterthought: dadar gulung, klepon (rice flour balls with palm sugar centers), and bubur injin are all worth trying if available. Prices sit in the mid-range for Ubud, so a full meal with dessert and a drink remains reasonable by international standards, though exact menu prices should be checked on-site or via the current online menu since they do shift.
+Save room for dessert. The restaurant treats sweets as a real course rather than an afterthought, and the pandan roll cake and the warm sticky rice with caramel are both worth trying. Check the current menu at the restaurant or online before ordering.
 
 ## When to go
 
-Ubud's lunch rush (roughly 12–2pm) and early dinner (7–8:30pm) are when this restaurant is busiest, given its review volume and popularity. Arriving right at opening or in the mid-afternoon lull (around 3–4pm) gives you a much better shot at a table without a long wait. Weekends and Balinese ceremony days can also bring extra foot traffic to the Jl. Goutama area generally, so build in flexibility if visiting then.
+Lunch is generally quiet, while the busiest stretch runs from 6pm to 10pm. Arriving right at opening or in the mid-afternoon lull (around 3–4pm) gives you a much better shot at a table without a long wait. Last orders are at 10:15pm every day, even though the restaurant closes at 11pm. Weekends and Balinese ceremony days can also bring extra foot traffic to the Jl. Goutama area generally, so build in flexibility if visiting then.
 
 ## How to visit like a local
 
-This restaurant is firmly on the tourist map. It is not an undiscovered spot, so treat the wait time as part of the plan rather than a surprise. The single best way to avoid a queue is timing: go for an early lunch or late afternoon meal instead of peak hours. Most diners order a shared spread rather than individual mains, which suits the format of nasi campur and lets a group taste both a savory dish and a dessert without over-ordering.
+This restaurant is firmly on the tourist map. It is not an undiscovered spot, so treat the wait time as part of the plan rather than a surprise. The single best way to avoid a queue is timing: go for an early lunch or late afternoon meal instead of peak hours. Everyone can choose their own nasi campur ingredients on a stamp card and share a dessert without over-ordering.
 
-Cash and cards are both commonly accepted at Ubud restaurants of this size, but carrying some rupiah cash is still sensible in case of system outages, which do happen periodically. Tipping isn't obligatory in Bali the way it is in some countries, rounding up or leaving small change is appreciated but not expected. The most common visitor mistake here is skipping dessert entirely after a filling main course; given how few restaurants nearby take Balinese sweets seriously, it's worth pacing your meal to leave room.
+Cash and cards are both commonly accepted at Ubud restaurants of this size, but carrying some rupiah cash is still sensible in case of system outages, which do happen periodically. Tipping isn't obligatory in Bali. Rounding up or leaving small change is appreciated but not expected. The most common visitor mistake here is skipping dessert entirely after a filling main course; given how few restaurants nearby take Balinese sweets seriously, it's worth pacing your meal to leave room.
 
-If you're short on time, ask staff which dishes are freshly made that day, since some Balinese specialties like babi guling depend on the day's roasting schedule.
+If you're short on time, ask staff which dishes are freshly made that day.
 
 ## Nearby to pair with your visit
 

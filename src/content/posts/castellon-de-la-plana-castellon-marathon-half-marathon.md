@@ -37,7 +37,7 @@ faq:
     a: Most come by train to Castelló de la Plana station, about an hour from Valencia on regional services. Valencia Airport is the usual international arrival point.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## Two Sundays, three distances
@@ -48,7 +48,7 @@ The names carry their sponsors: bp on the marathon, FACSA, the regional water co
 
 ## Race starts and the Parque Ribalta finish
 
-The half marathon starts in Parque Ribalta, while the full marathon starts on Avenida Vila-real. The finish is in Parque Ribalta, Castellón's 19th-century city park. Its shaded avenues, statues and bandstand give finishers a green, enclosed space to recover in after the tarmac.
+The half marathon starts in Parque Ribalta, while the full marathon starts on Avenida Vila-real from 9:17am, after the 10K. The finish is in Parque Ribalta, Castellón's 19th-century city park. Its shaded avenues, statues and bandstand give finishers a green, enclosed space to recover in after the tarmac.
 
 The coastal plain here is close to flat. That makes Castellón a course runners often pick for a personal best. Mid-winter on this stretch of the Mediterranean coast is usually mild rather than cold, which suits long distances.
 
@@ -68,8 +68,8 @@ Runners commonly stay one or two nights in the centre so they can walk to the st
 Spectating costs nothing, and supporters can watch the half marathon start in Parque Ribalta or the full marathon start on Avenida Vila-real before gathering along the park railings for the finish. Spanish crowds shout *¡Ánimo!*. In Valencian it is *Vinga!* or *Som-hi!*, and runners notice when you use it.
 
 How the weekend usually works:
-- **Entry:** runners register as participants, not ticket-holders. Unió Atlètica de Castelló runs the half marathon, and fees and cut-off rules sit on each race's official registration page.
-- **Bibs:** runners typically collect numbers and chips at a pre-race pick-up rather than on the morning.
+- **Entry:** runners register as participants, not ticket-holders. Unió Atlètica de Castelló runs the half marathon, and cut-off rules sit on each race's official registration page. Full-marathon runners must turn 18 before February 14, 2027.
+- **Bibs:** full-marathon runners must collect their bibs at Sala El Grau on February 12 from 5pm to 8pm or February 13 from 10am to 2pm or 4pm to 8pm. There's no race-day collection.
 - **Meals:** Spanish lunch starts around 2pm. Finishers looking for a recovery meal find restaurants filling late, not at noon.
 - **Local dishes:** look for *arròs a banda* or rice dishes at El Grau, and a coffee with *coca* in the centre.
 - **Payment:** cards and contactless are widely accepted in Castellón bars. Tipping is small change, not a percentage.

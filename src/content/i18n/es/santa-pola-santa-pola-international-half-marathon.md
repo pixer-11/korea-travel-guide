@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: santa-pola-santa-pola-international-half-marathon
-srcHash: 'd7e51fb9fa0d'
+srcHash: 'f0c6296291d3'
 title: 'Medio Maratón Internacional de Santa Pola: fechas, inscripciones y lugar de salida (Santa Pola)'
 description: La 35.ª edición del Medio Maratón Internacional de Santa Pola tiene fecha el domingo 24 de enero de 2027. La salida es a las 10:30 en la avenida Fernando Pérez Ojeda de Santa Pola, en la costa alicantina.
 quickAnswer: La 35.ª edición del Medio Maratón Internacional de Santa Pola tiene fecha el domingo 24 de enero de 2027. La salida es a las 10:30 en la avenida Fernando Pérez Ojeda de Santa Pola, en la costa alicantina. El programa incluye además una prueba de 10K la víspera, el 23 de enero de 2027. Las inscripciones, la información sobre la recogida de dorsales y el reglamento corren a cargo de la organización y figuran en la web oficial de la carrera.
 faq:
   - q: ¿Cuándo es el Medio Maratón Internacional de Santa Pola 2027?
-    a: La 35.ª edición tiene fecha el domingo 24 de enero de 2027, con salida a las 10:30. El programa recoge también una carrera de 10K el sábado 23 de enero de 2027.
+    a: La 35.ª edición es el domingo 24 de enero de 2027, con salida a las 10:30. El 10K es el sábado 23 de enero de 2027 a las 17:00.
   - q: ¿Dónde está la salida?
     a: La salida está en la avenida (o calle) Fernando Pérez Ojeda de Santa Pola, en la provincia de Alicante. Las calles de alrededor se cierran al tráfico la mañana de la carrera, por lo que quienes van en coche suelen aparcar más lejos y acercarse a pie.
   - q: ¿Cómo se llega a Santa Pola desde el aeropuerto?
     a: El Aeropuerto de Alicante-Elche Miguel Hernández queda a pocos minutos en coche, y el taxi es la opción más rápida. Santa Pola no tiene estación de tren, pero hay autobuses interurbanos que la comunican con Alicante y Elche.
   - q: ¿Dónde se publica la información sobre inscripciones y participación?
-    a: La organización publica en la web oficial de la carrera el reglamento, las categorías, los precios y los enlaces de inscripción. Allí figura también la información sobre la recogida de dorsales.
+    a: La organización publica en la web oficial de la carrera el reglamento, las categorías y los enlaces de inscripción. El plazo de inscripción para ambas carreras termina el 18 de enero de 2027 a las 23:59 o antes si se agotan las plazas. Los corredores deben tener al menos 18 años el día de su carrera.
   - q: ¿Qué se puede hacer en los alrededores después de la carrera?
     a: Entre otras opciones, visitar el Castillo-Fortaleza del siglo XVI en el propio pueblo, tomar un barco en el puerto hacia la isla de Tabarca, observar flamencos en el parque natural de las Salinas de Santa Pola o subir al faro del cabo de Santa Pola.
 ---
@@ -28,11 +28,11 @@ Esta es la 35.ª edición del Medio Maratón Internacional Villa de Santa Pola. 
 
 El fin de semana reúne dos carreras.
 
-- **10K:** sábado 23 de enero de 2027
-- **Media maratón (21.097 km):** domingo 24 de enero de 2027, con salida a las 10:30
+- **10K:** sábado 23 de enero de 2027, con salida a las 17:00 y cierre del recorrido a las 18:15
+- **Media maratón (21.097 km):** domingo 24 de enero de 2027, con salida a las 10:30 y cierre del recorrido a las 13:15
 - **Zona de salida:** avenida/calle Fernando Pérez Ojeda, Santa Pola
 
-En la web oficial de la carrera, la organización publica el reglamento, las categorías y los enlaces de inscripción. Allí aparecen también los precios y el funcionamiento de la recogida de dorsales. Son muchos los corredores que combinan su media del domingo con el 10K del sábado de su pareja o de algún amigo, de modo que el viaje se convierte en una estancia de dos días.
+En la web oficial de la carrera, la organización publica el reglamento, las categorías y los enlaces de inscripción. Los corredores deben tener al menos 18 años el día de su carrera. El plazo de inscripción termina el 18 de enero de 2027 a las 23:59 o antes si se agotan las plazas. Son muchos los corredores que combinan su media del domingo con el 10K del sábado de su pareja o de algún amigo, de modo que el viaje se convierte en una estancia de dos días.
 
 ## Cómo llegar a la salida
 
@@ -55,7 +55,7 @@ Tabarca es una excursión tranquila para el lunes, ideal para recuperarse. En in
 
 Algunas costumbres locales ayudan a que todo resulte más sencillo.
 
-El número que lleva cada corredor es el *dorsal*, y su entrega se conoce como *recogida de dorsales*. Los puestos de agua y comida del recorrido se llaman *avituallamientos*. Son las palabras que emplea la señalización de las carreras en España, y quienes buscan su dorsal suelen guiarse por ellas en los carteles.
+El número que lleva cada corredor es el *dorsal*, y su entrega se conoce como *recogida de dorsales*. La recogida es junto al Castillo-Fortaleza el viernes 22 de enero de 17:00 a 20:30 y el sábado 23 de enero de 10:00 a 20:00, previa presentación de un documento oficial de identidad con foto. Para recoger el dorsal de otra persona hace falta una autorización firmada por ella, con su documento de identidad o pasaporte adjunto. Los puestos de agua y comida del recorrido se llaman *avituallamientos*. Son las palabras que emplea la señalización de las carreras en España, y quienes buscan su dorsal suelen guiarse por ellas en los carteles.
 
 Lo habitual es llegar a la zona de salida con bastante antelación respecto a las 10:30 para calentar y encontrar el cajón correspondiente. Los cajones se asignan según el tiempo previsto, y los delanteros están repletos de atletas rápidos de club. El público suele concentrarse junto a la salida y la meta, en Pérez Ojeda, donde se reúne la mayor multitud.
 

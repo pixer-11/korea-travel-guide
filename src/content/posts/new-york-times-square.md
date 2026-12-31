@@ -69,12 +69,12 @@ faq:
   - q: How long should I spend at Times Square?
     a: An hour is enough to take in the plaza and screens; budget 2–3 hours if you also want to browse the flagship stores, catch street performers, or walk into the surrounding Theater District.
   - q: Is Times Square worth visiting if it's so crowded?
-    a: Yes, it's genuinely one of the most-reviewed attractions in the country and the visual scale of the screens is hard to replicate elsewhere. Just time your visit for early morning or late evening to avoid the worst of the crowds.
+    a: Yes, it's genuinely one of the most-reviewed attractions in the country and the visual scale of the screens is hard to replicate elsewhere. Go between 7am and 10am or wait until after 11pm to avoid the worst of the crowds.
   - q: What else is near Times Square?
-    a: Broadway theaters line the blocks to the north, Bryant Park is about six blocks south, and Grand Central Terminal is reachable directly via the shuttle train from the same station.
+    a: Broadway theaters line the blocks to the north, Bryant Park is east along 42nd Street, and Grand Central Terminal is reachable directly via the shuttle train from the same station.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-25'
+updatedDate: '2026-12-31'
 ---
 
 ## Why go
@@ -91,9 +91,9 @@ Port Authority Bus Terminal is two blocks west on Eighth Avenue, and the Broadwa
 
 ## What to see and do
 
-The pedestrian plazas between 43rd and 47th Streets are where you want to plant yourself, red TKTS bleacher steps at 47th Street double as a viewing platform for the screens and a genuinely good people-watching perch. The Naked Cowboy, costumed characters, and street performers work this stretch constantly; a tip is expected if you pose for a photo with them, and it's worth agreeing on an amount before the picture, not after.
+The pedestrian plazas between 43rd and 47th Streets are where you want to plant yourself. The red TKTS steps at 47th Street double as a viewing platform for the screens and a good spot for people-watching. The Naked Cowboy, costumed characters, and street performers work this stretch constantly; a tip is expected if you pose for a photo with them, and it's worth agreeing on an amount before the picture, not after.
 
-Duffy Square, the northern triangle, hosts the discount TKTS booth for same-day Broadway and off-Broadway tickets. One block south, the flagship stores (M&M's World, the Hershey's store, Sephora) are less about shopping and more about air conditioning and a breather from the crowds. If you have a couple of hours, pair the square with a walk into the actual Theater District blocks to see the marquees up close, or continue to Bryant Park, six blocks south, for a genuine patch of green.
+Duffy Square, the northern triangle, hosts the discount TKTS booth for same-day Broadway and off-Broadway tickets. One block south, the flagship stores (M&M's World, the Hershey's store, Sephora) are less about shopping and more about air conditioning and a breather from the crowds. If you have a couple of hours, pair the square with a walk into the actual Theater District blocks to see the marquees up close, or continue east along 42nd Street to Bryant Park for a genuine patch of green.
 
 ## When to go
 

@@ -80,49 +80,33 @@ quickAnswer: >-
   Sunday.
 faq:
   - q: When is the quietest time to visit Elizabeth Quay?
-    a: >-
-      On weekends, the quietest window is 7am to 9am. Avoid 11am to 11pm on
-      Saturdays and Sundays, because that is when the quay is at its busiest. On
-      weekdays, the forecast flags no standout quiet hour.
+    a: On weekends, the quietest window is 7am to 9am. Avoid 11am to 11pm on Saturdays and Sundays, because that is when the quay is at its busiest. On weekdays, the forecast flags no standout quiet hour.
   - q: How do I get to Elizabeth Quay by public transport?
-    a: >-
-      Take the train to Elizabeth Quay station, on the line to Mandurah, or a
-      bus to Elizabeth Quay Bus Station. The free Blue CAT also stops nearby.
-      From South Perth, the Transperth ferry runs from Mends Street jetty.
+    a: Take the train to Elizabeth Quay station, on the line to Mandurah, or a bus to Elizabeth Quay Bus Station. The free Blue CAT also stops nearby. From South Perth, the Transperth ferry runs from Mends Street jetty.
   - q: How long should I spend at Elizabeth Quay?
-    a: >-
-      A lap of the promenade, the bridge and the island takes 30 to 45 minutes.
-      Allow two to three hours if you add a meal, the South Perth ferry or time
-      at the water park.
+    a: A lap of the promenade, the bridge and the island takes 30 to 45 minutes. Allow two to three hours if you add a meal, the South Perth ferry or time at the water park.
   - q: Is the BHP Water Park open all year?
-    a: >-
-      It generally runs in the warmer months. Check the City of Perth or
-      Elizabeth Quay website before you go, and bring swimwear and a towel for
-      children.
+    a: Yes. In summer it runs daily from 9am to 9pm. The rest of the year it runs from 10am to 6pm and is closed on Tuesdays for maintenance. Check the City of Perth or Elizabeth Quay website before you go, and bring swimwear and a towel for children.
   - q: What is near Elizabeth Quay?
-    a: >-
-      Barrack Street Jetty and The Bell Tower are a few minutes' walk east, with
-      Rottnest Island ferries leaving from the jetty. Kings Park is uphill to
-      the west. South Perth and Perth Zoo are one short ferry ride across the
-      river.
+    a: Barrack Street Jetty and The Bell Tower are a few minutes' walk east, with Rottnest Island ferries leaving from the jetty. Kings Park is uphill to the west. South Perth and Perth Zoo are one short ferry ride across the river.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-29'
+updatedDate: '2026-12-31'
 ---
 
 ## An inlet dug back into the river
 
 Perth once kept the Swan River at arm's length. For decades the Esplanade Reserve was a flat lawn between the office towers and the water. Elizabeth Quay, which opened in 2016, cut an inlet into that ground and pulled the river right up to the foot of the CBD.
 
-What you walk into now is a horseshoe of paved promenade wrapped around that basin. There are restaurant terraces along the edges, a ferry jetty, and a small island tucked into one corner. A pedestrian bridge arcs across the mouth of the inlet. It is one of the most-reviewed places in Western Australia, and consistently well rated, largely because it costs nothing to wander.
+What you walk into now is a horseshoe of paved promenade wrapped around that basin. There are restaurant terraces along the edges, a ferry jetty, and a small island tucked into one corner. A pedestrian bridge arcs across the mouth of the inlet. It costs nothing to wander around the quay.
 
 ## Walking the loop: bridge, island, Spanda
 
 A full lap takes around 30 to 45 minutes if you stop to look. Here is the order that makes sense:
 
-- **Spanda**, Christian de Vietri's cluster of tall white arcs, rises above the eastern side of the promenade. It is the quay's landmark, and it looks like ripples frozen mid-spread.
+- **Spanda**, Christian de Vietri's cluster of tall white arcs, stands at the centre of the Landing on the northern shore of the inlet. It is the quay's landmark, and it looks like ripples frozen mid-spread.
 - **Elizabeth Quay Bridge** is a curved suspension footbridge across the inlet mouth. Its high point gives you the clearest view back over the basin to the city towers.
-- **The Island** sits in the western corner. It holds the Florence Hummerston Kiosk, a 1920s riverside tearoom that was dismantled and rebuilt here.
+- **The Island** sits on the south-eastern side of the inlet, near Barrack Street Jetty. It holds the Florence Hummerston Kiosk, a 1920s riverside tearoom that was dismantled and rebuilt here.
 - **The public art** is scattered along the edges, including Laurel Nannup's First Contact. Read the plaques, since several works draw on Whadjuk Noongar history of this stretch of river.
 
 The ground is flat and paved, and the bridge has gentle ramps. Prams and wheelchairs manage the whole loop.
@@ -152,7 +136,7 @@ The restaurants and bars line the promenade and the ground floors around the bas
 
 Menus and prices change with the tenants, so read what is posted outside before you sit down.
 
-The BHP Water Park is a splash pad of ground-level jets, and on hot days it is the quay's loudest corner. Children run through it in swimwear while parents watch from the steps. It generally runs in the warmer months, so check the City of Perth or quay website before you promise it to anyone. Pack a towel and a change of clothes.
+The BHP Water Park is a splash pad of ground-level jets, and on hot days it is the quay's loudest corner. Children run through it in swimwear while parents watch from the steps. In summer it runs daily from 9am to 9pm. The rest of the year it runs from 10am to 6pm and is closed on Tuesdays for maintenance, so check the City of Perth or quay website before you promise it to anyone. Pack a towel and a change of clothes.
 
 At dusk, the basin reflects the lights of the towers and the bridge. That is part of why the evenings stay full.
 

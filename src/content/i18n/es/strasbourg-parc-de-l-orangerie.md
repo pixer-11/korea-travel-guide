@@ -1,39 +1,39 @@
 ---
 lang: es
 slug: strasbourg-parc-de-l-orangerie
-srcHash: 'a63860f09803'
+srcHash: 'c0e417841aab'
 title: 'Parc de l''Orangerie: Guía de viaje de Estrasburgo (4,6★)'
 description: 'El Parc de l''Orangerie es el parque urbano más grandioso de Estrasburgo, situado en el extremo noreste del barrio europeo, cerca del Parlamento Europeo. 4,6★ (19.899 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Parc de l'Orangerie es el parque urbano más grandioso de Estrasburgo, situado en el extremo noreste del barrio europeo, cerca del Parlamento Europeo. Abre todos los días de 7:00 a 20:00, y el momento más tranquilo es de 7:00 a 11:00 tanto entre semana como los fines de semana, antes de la avalancha del fin de semana entre las 13:00 y las 19:00. Vale la pena venir por las cigüeñas, el lago de botes y el trazado del siglo XVII; conviene reservar entre 90 minutos y medio día para la visita.
 faq:
   - q: ¿Cuál es el horario del Parc de l'Orangerie?
-    a: Abre todos los días de 7:00 a 20:00, sin variaciones señaladas según el día de la semana.
+    a: Abre todos los días de 7:00 a 20:00.
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
     a: Tanto entre semana como los fines de semana, el momento más tranquilo va de 7:00 a 11:00. Las tardes de fin de semana, entre las 13:00 y las 19:00, son las más concurridas, así que conviene evitar esa franja si se busca tranquilidad.
   - q: ¿Cómo se llega al Parc de l'Orangerie sin coche?
-    a: Se puede tomar el tranvía E o C hasta la parada Droits de l'Homme, o el tranvía E hasta Parlement Européen. Ambas paradas quedan a pocos minutos a pie de las entradas del parque.
+    a: Se puede tomar el tranvía E hasta la parada Droits de l'Homme o Parlement Européen. Ambas paradas quedan a pocos minutos a pie de las entradas del parque.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
-    a: Una vuelta rápida alrededor del lago lleva menos de 30 minutos. Para ver bien las cigüeñas, la granja y el lago conviene reservar 90 minutos, o medio día si se combina con la cercana zona del Parlamento Europeo.
+    a: Una vuelta rápida alrededor del lago lleva menos de 30 minutos. Para ver bien las cigüeñas y el lago conviene reservar 90 minutos, o medio día si se combina con la cercana zona del Parlamento Europeo.
   - q: ¿Se cobra entrada?
-    a: No, el acceso al parque es gratuito, incluida la pequeña granja. El alquiler de botes en el lago y el restaurante de la terraza son gastos aparte.
+    a: No, el acceso al parque es gratuito. Para visitar MICADO, el centro de comportamiento animal que sustituyó a la pequeña granja, hace falta inscribirse con antelación. El alquiler de botes en el lago y el restaurante de la terraza son gastos aparte.
 ---
 
 ## Qué encontrarás realmente al llegar
 
-El Parc de l'Orangerie data de 1692, cuando fue trazado por orden del mariscal Vauban, y más tarde fue remodelado al estilo del jardín paisajista inglés con motivo de la visita de la emperatriz Josefina en 1804. El pabellón central todavía lleva su nombre. Durante todo el año anidan aquí cigüeñas en recintos al aire libre, un guiño deliberado al símbolo regional de Alsacia, y antes de distinguir los nidos en las copas de los árboles ya se las oye entrechocar el pico.
+El Parc de l'Orangerie surgió a partir de una avenida trazada en 1692 por el mariscal d'Huxelles, comandante militar de la ciudad, y fue remodelado al estilo del jardín paisajista inglés entre 1830 y 1848. El pabellón central se construyó entre 1804 y 1807 y todavía lleva el nombre de la emperatriz Josefina. Durante todo el año anidan aquí cigüeñas en recintos al aire libre, un guiño deliberado al símbolo regional de Alsacia, y antes de distinguir los nidos en las copas de los árboles ya se las oye entrechocar el pico.
 
-El parque se extiende a lo largo de unas 26 hectáreas, con un lago de botes en el centro donde es posible alquilar una barca de remos por horas. A lo largo de las orillas, cerca de la terraza de la cafetería, se reúnen aves acuáticas, sobre todo patos y cisnes. Hacia el extremo norte hay una pequeña granja con cabras y conejos, de entrada gratuita y muy popular entre las familias.
+El parque se extiende a lo largo de unas 26 hectáreas, con un lago de botes en el centro donde es posible alquilar una barca de remos por horas. A lo largo de las orillas, cerca de la terraza de la cafetería, se reúnen aves acuáticas, sobre todo patos y cisnes. La antigua granja situada hacia el extremo norte se convirtió el 28 de febrero de 2026 en MICADO, un centro educativo dedicado al comportamiento animal. Para visitarlo el primer domingo y el tercer miércoles de cada mes o durante determinados periodos de vacaciones escolares, hay que inscribirse con antelación en sortiesnature.org.
 
 ## Cómo llegar y ubicarse
 
-El parque se encuentra en el extremo noreste del barrio europeo, a 10 minutos a pie de los edificios del Parlamento Europeo y del Consejo de Europa. El tranvía E o C hasta la parada Droits de l'Homme, o el tranvía E hasta Parlement Européen, dejan a los visitantes a pocos minutos a pie de las entradas.
+El parque se encuentra en el extremo noreste del barrio europeo, a 10 minutos a pie de los edificios del Parlamento Europeo y del Consejo de Europa. El tranvía E deja a los visitantes a pocos minutos a pie de las entradas, tanto en la parada Droits de l'Homme como en Parlement Européen.
 
 - Entrada principal: cerca de Place de Bordeaux, la más próxima a las paradas de tranvía
 - Lago de botes: en el centro del parque, con alquiler disponible generalmente de primavera a principios de otoño
 - Recintos de las cigüeñas: repartidos a lo largo de los senderos principales, sin necesidad de entrada
 - Restaurante de la terraza (zona de Buerehiesel): una opción para sentarse a comer con calma
 
-El parque abre todos los días de 7:00 a 20:00, sin variaciones estacionales señaladas, así que conviene organizar la visita en torno a ese horario sin importar el día de la semana.
+El parque abre todos los días de 7:00 a 20:00.
 
 ## Elegir bien el momento
 

@@ -26,12 +26,12 @@ gallery: []
 tags:
   - atlanta
   - event
-quickAnswer: The EVNNE ONE TAKE Tour plays Atlanta on Friday, January 29, 2027, one stop on the K-pop group's North American run through several US cities that month. The tour organiser publishes the venue, door times and ticket links on its official site. Many fans make an evening of it, eating Korean food on Buford Highway or in Duluth before the show.
+quickAnswer: The EVNNE ONE TAKE Tour plays Atlanta on Friday, January 29, 2027, one stop on the K-pop group's North American run through several US cities that month. Doors at Center Stage Theater open at 6:30pm and the show starts at 7:30pm. Many fans make an evening of it, eating Korean food on Buford Highway or in Duluth before the show.
 faq:
   - q: When is the EVNNE ONE TAKE Tour in Atlanta?
-    a: The Atlanta show is on Friday, January 29, 2027. It's part of EVNNE's ONE TAKE run through several US cities in January 2027.
+    a: The Atlanta show is on Friday, January 29, 2027. Doors open at 6:30pm and the show starts at 7:30pm. It's part of EVNNE's ONE TAKE run through several US cities in January 2027.
   - q: Which venue hosts the Atlanta show?
-    a: The tour organiser publishes the venue and ticket links on its official site, and EVNNE's official social accounts usually repost them. Door times and bag rules are on the venue's own event page.
+    a: Center Stage Theater hosts the Atlanta show. Everyone entering the building needs a ticket, including accompanying parents. Backpacks are banned and only small bags under 12 inches are allowed.
   - q: How do I get there from Hartsfield-Jackson Airport?
     a: MARTA's Red and Gold Lines run from the airport station north through downtown and Midtown. MARTA doesn't cover most of Gwinnett County, though, so fans heading out to the suburbs usually drive or take a rideshare.
   - q: What should first-timers expect at an EVNNE concert?
@@ -44,6 +44,7 @@ eventVerifiedOn: '2026-12-30'
 eventOffers:
   url: https://www.ticketmaster.com/evnne-tickets/artist/3154532
 eventVenue: Center Stage Theater
+updatedDate: '2026-12-31'
 ---
 ## The ONE TAKE stop in Atlanta
 
@@ -59,7 +60,7 @@ Their stage reputation rests on tight, high-energy choreography and a lot of voc
 
 ## Tickets, venue and where the details live
 
-The tour organiser publishes the dates, venue and ticket links on its official site. EVNNE's official social accounts usually repost them. Seat maps, door times, bag policy and age rules belong to the venue itself and appear on the venue's own event page.
+At Center Stage Theater, doors open at 6:30pm and the show starts at 7:30pm. The tour organiser publishes the dates, venue and ticket links on its official site. EVNNE's official social accounts usually repost them. Everyone entering the building needs a ticket, including accompanying parents. Backpacks are banned, and only small bags under 12 inches are allowed.
 
 A few patterns hold for K-pop tours of this size in the US:
 
@@ -71,7 +72,7 @@ A few patterns hold for K-pop tours of this size in the US:
 
 Atlanta is spread out, and most visitors underestimate how far apart things are. Hartsfield-Jackson International Airport (ATL) sits south of downtown, with its own MARTA rail station. From there, Red and Gold Line trains run north through downtown and Midtown.
 
-MARTA covers the city's core well. It doesn't reach most of Gwinnett County, where Duluth and much of Atlanta's Korean community are based. If the concert hall is out in the suburbs, most fans end up driving or using rideshare.
+MARTA covers the city's core well. It doesn't reach most of Gwinnett County, where Duluth and much of Atlanta's Korean community are based. Fans who go out to Duluth for food usually drive or take a rideshare.
 
 Friday evening traffic on I-85 and I-285 is heavy. People coming from outside the Perimeter usually allow far more time than the map app first suggests. Rideshare pickups after the show tend to bunch up at the venue exits, so many people walk a few blocks before requesting a car.
 

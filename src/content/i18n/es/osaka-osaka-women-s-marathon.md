@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: osaka-osaka-women-s-marathon
-srcHash: 'c30519ee82de'
+srcHash: '9fcfc82f8f20'
 title: 'Maratón Femenino de Osaka: fechas, entradas y sede (Osaka)'
 description: La fecha del Maratón Femenino de Osaka (Osaka Women's Marathon) en su edición de 2027 es el 31 de enero de 2027, en Osaka (Japón).
 quickAnswer: La fecha del Maratón Femenino de Osaka (Osaka Women's Marathon) en su edición de 2027 es el 31 de enero de 2027, en Osaka (Japón). Se trata de una carrera de ruta femenina de élite, por lo que la mayoría de los visitantes acude a verla desde la acera. Para presenciarla junto al recorrido no hace falta entrada. El público suele concentrarse cerca de la salida y la meta, situadas en el parque Nagai (Nagai Park), junto a la estación de Nagai de la línea Midosuji del Metro de Osaka.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Dónde están la salida y la meta?
     a: Ambas se encuentran en el estadio de atletismo del parque Nagai (Nagai Park), en el distrito de Higashisumiyoshi. Muy cerca queda la estación de Nagai, con servicio de la línea Midosuji del Metro de Osaka y de la línea JR Hanwa.
   - q: ¿Pueden inscribirse corredoras aficionadas?
-    a: Solo si cumplen las marcas mínimas. Es una carrera femenina de élite con atletas invitadas y clasificadas, y la organización detalla los requisitos de inscripción en su web oficial.
+    a: Las corredoras que cumplían las marcas mínimas debían solicitar la inscripción entre el 13 de octubre y el 8 de diciembre de 2026 y deben tener al menos 19 años el día de la carrera. Es una carrera femenina de élite con atletas invitadas y clasificadas, y la organización detalla los requisitos de inscripción en su web oficial.
   - q: ¿Qué tiempo hace el día de la carrera?
     a: Finales de enero es la época más fría del año en Osaka. El público suele llevar abrigos gruesos, guantes y gorro, además de calentadores de manos comprados en las tiendas de conveniencia.
 ---
@@ -42,7 +42,7 @@ El mejor momento de la carrera llega con la vuelta final al estadio: las corredo
 
 Para ver la carrera desde la calle no se necesita entrada. El público se reparte a lo largo de las calles cortadas allí donde queda sitio tras las vallas. Los puntos más concurridos suelen estar cerca del estadio y en las largas rectas del centro de la ciudad.
 
-A diferencia de lo que ocurre en un maratón urbano, aquí las corredoras no compran un dorsal. Toman parte únicamente las invitadas y las mujeres que cumplen las marcas mínimas exigidas. En la web oficial de la carrera, la organización publica los requisitos de inscripción, el mapa del recorrido y los horarios de corte de calles.
+A diferencia de lo que ocurre en un maratón urbano, aquí las corredoras no compran un dorsal. El grupo de participantes lo forman las atletas invitadas y las corredoras que cumplían las marcas mínimas y solicitaron la inscripción entre el 13 de octubre y el 8 de diciembre de 2026. Las corredoras deben tener al menos 19 años el día de la carrera. La acreditación de las participantes y la recogida de dorsales son el sábado 30 de enero de 2027, de 15:00 a 18:00, en el Hotel New Otani. En la web oficial de la carrera, la organización publica los requisitos de inscripción, el mapa del recorrido y los horarios de corte de calles.
 
 Las cadenas nacionales de televisión japonesas emiten la prueba en directo de principio a fin. Muchos vecinos la siguen desde casa y solo salen a la calle cuando las primeras pasan por delante de su puerta.
 

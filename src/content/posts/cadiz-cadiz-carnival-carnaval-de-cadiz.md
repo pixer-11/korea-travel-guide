@@ -33,7 +33,7 @@ faq:
   - q: What are the dates of Cádiz Carnival 2027?
     a: The 2027 dates are February 4-14, a span that takes in two weekends. The Ayuntamiento de Cádiz publishes the full programme.
   - q: Do I need tickets for Cádiz Carnival?
-    a: Not for the street. Parades, coros on carts and ilegal groups on corners are all free. Tickets apply only to the COAC song contest at the Gran Teatro Falla, sold through the system run by the Ayuntamiento de Cádiz.
+    a: Not for the street. Parades, coros on carts and ilegal groups on corners are all free. Tickets apply only to the COAC song contest at the Gran Teatro Falla, sold through the system run by the Ayuntamiento de Cádiz. For the 2027 preliminary sessions, you must show your DNI identity card with your ticket at the door.
   - q: Where is the main venue?
     a: The Gran Teatro Falla on Plaza de Fragela, in the north-west of the old town. Street action concentrates around the Mercado Central, Plaza de la Libertad, the Barrio de la Viña and Calle de la Palma.
   - q: How do people get there and where do they stay?
@@ -42,6 +42,7 @@ faq:
     a: Yes, especially at weekends, when most of the crowd is in disguise. Homemade costumes with a joke behind them go down best with the locals.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## Eleven days, one costume each
@@ -63,9 +64,9 @@ The rest happens outdoors. Coros sing from open-topped carts (bateas) around the
 
 ## Tickets, trains and beds
 
-Street performances cost nothing and need no ticket. Seats for the COAC sessions at the Falla are among the most sought-after tickets in Andalusia, and the final is notoriously hard to get. The Ayuntamiento de Cádiz publishes the sales system and session schedule. Many visitors follow the contest on Andalusian regional TV and radio instead, then hear the same groups live on the street.
+Street performances cost nothing and need no ticket. Seats for the COAC sessions at the Falla are among the most sought-after tickets in Andalusia, and the final is notoriously hard to get. The Ayuntamiento de Cádiz publishes the sales system and session schedule. For the preliminary sessions, you must show your DNI identity card with your ticket at the theatre entrance. Many visitors follow the contest on Andalusian regional TV and radio instead, then hear the same groups live on the street.
 
-Cádiz station sits at the edge of the old town. Renfe trains from Seville take under two hours. Old-town rooms fill fast for carnival weekends, so many visitors stay in San Fernando, El Puerto de Santa María or Jerez and ride the train in. Late-night services usually run extended on the busiest nights.
+Cádiz station sits at the edge of the old town. Renfe trains from Seville take under two hours. Old-town rooms fill fast for carnival weekends, so many visitors stay in San Fernando, El Puerto de Santa María or Jerez and ride the train in. Late-night services usually run later on the busiest nights.
 
 ## Costumes, corners and coplas
 

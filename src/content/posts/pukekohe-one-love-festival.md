@@ -29,7 +29,7 @@ tags:
 quickAnswer: One Love Festival's Pukekohe date is Saturday, January 30, 2027, and the venue is Navigation Homes Stadium. It's a single-day reggae festival, and the acts on the bill include Spawnbreezie and K'Nova. The organiser, One Love, publishes tickets and the day's running order on its official site.
 faq:
   - q: When and where is One Love Festival in Pukekohe?
-    a: The date is Saturday, January 30, 2027, and it's one day only. The venue is Navigation Homes Stadium in Pukekohe, south of Auckland.
+    a: The festival runs from 1pm to 11pm on Saturday, January 30, 2027, and it's one day only. The venue is Navigation Homes Stadium in Pukekohe, south of Auckland.
   - q: Who is playing?
     a: Spawnbreezie and K'Nova are among the acts on the bill. The organiser, One Love, publishes the full lineup and set times on its official site.
   - q: How do people get there from Auckland?
@@ -40,11 +40,12 @@ faq:
     a: Karioitahi Beach is a black-sand west-coast beach about 20–25 minutes' drive away. Pukekohe Hill looks out over the market gardens around the town.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## A reggae day in Franklin
 
-For years, One Love meant Tauranga. That changes with this edition. The 2027 festival is one day only, Saturday, January 30, at Navigation Homes Stadium in Pukekohe, a market-garden town in the Franklin district at Auckland's southern edge.
+For years, One Love meant Tauranga. That changes with this edition. The 2027 festival runs from 1pm to 11pm on Saturday, January 30, at Navigation Homes Stadium in Pukekohe, a market-garden town in the Franklin district at Auckland's southern edge.
 
 The music is the same as ever: reggae, with a strong Pacific accent. The acts on the bill include:
 
@@ -61,7 +62,7 @@ Pukekohe also has a station on Auckland's rail network. Many fans from the city 
 
 ## How the field works at One Love
 
-People turn up in red, gold and green: flags, bucket hats, the odd full Rasta-colour outfit. Families are a big part of the crowd, and many groups pick a patch of ground near the stage and keep it all day. Most attendees bring:
+People turn up in red, gold and green: flags, bucket hats, the odd full Rasta-colour outfit. The main adult and VIP areas are for people aged 18 and over, and under-18s have a dedicated general admission area alongside them. Most attendees bring:
 
 - A hat and plenty of sunscreen. There's very little shade on an open venue in January.
 - A light layer for after dark, when the temperature drops away from the coast.
@@ -72,6 +73,6 @@ New Zealand festivals run on cards and contactless payment at the bars and food 
 
 ## Staying over and the area around
 
-Pukekohe has a few motels and holiday rentals, and they fill up for a sold-out field, so many fans stay in south Auckland suburbs like Papakura or Manukau instead. Others treat it as a weekend away.
+Pukekohe has a few motels and holiday rentals, and they fill up on festival weekends, so many fans stay in south Auckland suburbs like Papakura or Manukau instead. Others treat it as a weekend away.
 
 Karioitahi Beach, a black-sand surf beach on the west coast past Waiuku, is around 20–25 minutes' drive away. It's a popular recovery stop the morning after. Pukekohe Hill, just above town, looks out over the market gardens that supply much of Auckland's vegetables. Roadside stalls around town sell produce straight from those fields.

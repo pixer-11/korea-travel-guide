@@ -1,13 +1,13 @@
 ---
 lang: zh
 slug: dubai-buena-vista-social-club-legacy-concert
-srcHash: '51608e1f2fb7'
+srcHash: '36092d359d84'
 title: 乐满哈瓦那传承音乐会迪拜站：日期、门票与场馆
 description: 乐满哈瓦那传承音乐会（Buena Vista Social Club Legacy）迪拜站只演一场，日期为2027年1月24日，场馆是位于迪拜市中心的迪拜歌剧院（Dubai Opera）。
 quickAnswer: 乐满哈瓦那传承音乐会（Buena Vista Social Club Legacy）迪拜站只演一场，日期为2027年1月24日，场馆是位于迪拜市中心的迪拜歌剧院（Dubai Opera）。2027年演出的门票与活动信息都发布在场馆官网 dubaiopera.com 上。大多数观众会打车前往，或者乘地铁红线到哈利法塔/迪拜购物中心站（Burj Khalifa/Dubai Mall Station），再沿大道步行过去。
 faq:
   - q: 乐满哈瓦那传承音乐会迪拜站的时间和地点是？
-    a: 日期为2027年1月24日（星期天），地点是迪拜歌剧院，位于迪拜市中心歌剧院区的谢赫穆罕默德·本·拉希德大道（Sheikh Mohammed bin Rashid Boulevard）上。
+    a: 日期为2027年1月24日（星期天），地点是迪拜歌剧院，位于迪拜市中心歌剧院区的谢赫穆罕默德·本·拉希德大道（Sheikh Mohammed bin Rashid Boulevard）上。入场时间为晚上7点30分，音乐会开演时间为晚上8点。
   - q: 门票在哪里出售？
     a: 门票、座位图和演出信息都发布在迪拜歌剧院官网 dubaiopera.com 上。
   - q: 乘地铁怎么去迪拜歌剧院？
@@ -20,7 +20,7 @@ faq:
 
 ## 玻璃帆船里的古巴颂乐
 
-这是迪拜城里独此一晚的哈瓦那之夜。演出日期为2027年1月24日，地点在迪拜歌剧院（Dubai Opera），登台的是乐满哈瓦那传承乐团（Buena Vista Social Club Legacy），曲风为古巴颂乐与非洲古巴爵士。
+这是迪拜城里独此一晚的哈瓦那之夜。演出日期为2027年1月24日，地点在迪拜歌剧院（Dubai Opera）。入场时间为晚上7点30分，音乐会开演时间为晚上8点。未满6岁的儿童不得入场。登台的是乐满哈瓦那传承乐团（Buena Vista Social Club Legacy），曲风为古巴颂乐与非洲古巴爵士。
 
 歌剧院的造型取自海湾地区传统的木制商船——独桅帆船（dhow）。尖尖的玻璃船头正对哈利法湖（Burj Lake），哈利法塔就矗立在它身后。走进场内，特雷斯吉他、康加鼓和铜管声部奏响的，正是上世纪90年代在哈瓦那一间录音室里首次录下的旋律。
 

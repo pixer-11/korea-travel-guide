@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: kota-kinabalu-borneo-half-marathon-kota-kinabalu
-srcHash: 'c43359f0a149'
+srcHash: '7190462b1d64'
 title: 'Media Maratón de Borneo (Kota Kinabalu): fechas, inscripciones y sede (Kota Kinabalu)'
 description: La Media Maratón de Borneo (Borneo Half Marathon) de 2027 corre el domingo 31 de enero de 2027. La salida y la meta están en Padang Merdeka, en el centro de Kota Kinabalu.
 quickAnswer: 'La fecha de la Media Maratón de Borneo (Borneo Half Marathon) de 2027 es el domingo 31 de enero de 2027, con salida y meta en Padang Merdeka, en pleno centro de Kota Kinabalu. La organiza el Kinabalu Running Club, que ofrece dos categorías: la media maratón y una prueba de 10,5 km. Las inscripciones se gestionan a través de ticket2u.com.my.'
 faq:
   - q: ¿Cuándo es la Media Maratón de Borneo 2027?
-    a: La edición de 2027 corresponde al domingo 31 de enero de 2027, en Kota Kinabalu (Sabah). El programa completo figura en la página del evento en ticket2u.com.my.
+    a: La edición de 2027 corresponde al domingo 31 de enero de 2027, en Kota Kinabalu (Sabah). La salida de la media maratón es a las 4:30 y el cierre de meta, a las 8:00. En la carrera de 10,5 km, la salida es a las 5:30 y el cierre de meta, a las 7:30.
   - q: ¿Dónde están la salida y la meta?
     a: La carrera tiene su base en Padang Merdeka, la gran explanada abierta del centro de Kota Kinabalu. Desde allí se llega a pie a Gaya Street, al paseo marítimo y a la mayoría de los hoteles del centro.
   - q: ¿Qué distancias puedo correr?
-    a: 'Hay dos categorías: la media maratón (21,1 km) y una carrera de 10,5 km. En ambas, la inscripción se realiza a través de ticket2u.com.my, y la organización corre a cargo del Kinabalu Running Club.'
+    a: 'Hay dos categorías: la media maratón (21,1 km) y una carrera de 10,5 km. La inscripción se realiza a través de ticket2u.com.my y la organización corre a cargo del Kinabalu Running Club. Los participantes en la media maratón deben tener al menos 18 años el día de la carrera.'
   - q: ¿Cómo se llega a Kota Kinabalu y a la sede de la carrera?
     a: El Aeropuerto Internacional de Kota Kinabalu está a unos 8 km del centro, y la mayoría de los visitantes hace el trayecto en Grab o en taxi. Quienes se alojan en el centro suelen ir andando a Padang Merdeka la mañana de la carrera.
   - q: ¿Qué se puede hacer después de la carrera?
@@ -25,7 +25,7 @@ Esta prueba es inseparable del pequeño casco antiguo de Kota Kinabalu. La fecha
 Hay dos categorías:
 
 - **Media maratón** (21,1 km)
-- **10,5 km**, justo la mitad de la distancia principal
+- **10,5 km**, aproximadamente la mitad de la distancia principal
 
 Las inscripciones, los detalles de cada categoría y el programa del evento se publican en la página oficial de venta de **ticket2u.com.my**, la plataforma malasia con la que trabaja la organización. Allí figuran también los precios, de modo que todo lo relativo a cuotas y a lo que incluye cada inscripción tiene en esa página su referencia.
 
@@ -50,7 +50,7 @@ Los corredores locales con experiencia suelen:
 - Correr los primeros kilómetros más despacio de lo que les pide el cuerpo
 - Ponerse gorra aunque sea de noche, pensando en el tramo posterior al amanecer
 
-El recorrido exacto y los horarios de salida de cada categoría los publica la organización en la página del evento en ticket2u.com.my.
+La salida de la media maratón es a las 4:30 y el cierre de meta, a las 8:00. En la carrera de 10,5 km, la salida es a las 5:30 y el cierre de meta, a las 7:30. La organización publica el recorrido en la página del evento en ticket2u.com.my.
 
 ## Domingo por la mañana en Gaya Street
 
@@ -79,7 +79,7 @@ Muchos visitantes aprovechan la carrera para alargar el viaje. Desde **Jesselton
 
 ## Así es aquí la mañana de la carrera
 
-Las mañanas de carrera en Malasia siguen un ritmo conocido. Antes del fin de semana, los corredores recogen su bolsa del corredor, con el dorsal y la camiseta del evento; el lugar y el horario de recogida los fija la organización y aparecen junto con la información del evento. Ya el día de la prueba, los participantes suelen ir a pie hasta Padang Merdeka de noche, con margen suficiente para dejar la bolsa en el guardarropa y calentar antes de la salida de su categoría.
+Las mañanas de carrera en Malasia siguen un ritmo conocido. La recogida de la bolsa del corredor, con el dorsal y la camiseta del evento, es los días 29 y 30 de enero, de 10:00 a 18:00, en Dewan Serbaguna Masyarakat Luyang, en Jalan Angsa. Para recogerla se necesita el correo de confirmación o el código QR, además de un documento de identidad vigente con fotografía. No hay recogida el día de la carrera. Ya el día de la prueba, los participantes suelen ir a pie hasta Padang Merdeka de noche, con margen suficiente para dejar la bolsa en el guardarropa y calentar antes de la salida de su categoría.
 
 Algunas costumbres locales le ayudarán a pasar desapercibido:
 

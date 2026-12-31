@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: atlanta-evnne-one-take-tour
-srcHash: '334cdc3dde11'
+srcHash: 'a8299e0c837d'
 title: 'Gira ONE TAKE de EVNNE en Atlanta: fechas, entradas y recinto'
 description: El viernes 29 de enero de 2027 es la fecha de Atlanta de la gira ONE TAKE de EVNNE. Es una de las paradas del recorrido norteamericano que el grupo de K-pop hace ese mes por varias ciudades de Estados Unidos.
-quickAnswer: El viernes 29 de enero de 2027 es la fecha de Atlanta de la gira ONE TAKE de EVNNE. Es una de las paradas del recorrido norteamericano que el grupo de K-pop hace ese mes por varias ciudades de Estados Unidos. En su web oficial, el organizador de la gira publica el recinto, el horario de apertura de puertas y los enlaces para comprar entradas. Muchos aficionados aprovechan para pasar la tarde fuera y, antes del concierto, comen cocina coreana en Buford Highway o en Duluth.
+quickAnswer: El viernes 29 de enero de 2027 es la fecha de Atlanta de la gira ONE TAKE de EVNNE. Es una de las paradas del recorrido norteamericano que el grupo de K-pop hace ese mes por varias ciudades de Estados Unidos. En el Center Stage Theater, la apertura de puertas es a las 18:30 y el inicio del concierto, a las 19:30. Muchos aficionados aprovechan para pasar la tarde fuera y, antes del concierto, comen cocina coreana en Buford Highway o en Duluth.
 faq:
   - q: ¿Cuándo es el concierto de la gira ONE TAKE de EVNNE en Atlanta?
-    a: La fecha de Atlanta es el viernes 29 de enero de 2027. Forma parte del recorrido ONE TAKE con el que EVNNE visita varias ciudades de Estados Unidos en enero de 2027.
+    a: La fecha de Atlanta es el viernes 29 de enero de 2027. La apertura de puertas es a las 18:30 y el inicio del concierto, a las 19:30. Forma parte del recorrido ONE TAKE con el que EVNNE visita varias ciudades de Estados Unidos en enero de 2027.
   - q: ¿Qué recinto acoge el concierto de Atlanta?
-    a: El organizador de la gira publica en su web oficial el recinto y los enlaces de venta de entradas, y las redes sociales oficiales de EVNNE suelen difundirlos. El horario de apertura de puertas y las normas sobre bolsos figuran en la página del evento del propio recinto.
+    a: El recinto del concierto de Atlanta es el Center Stage Theater. Toda persona que entre en el edificio necesita una entrada, incluidos los padres que acompañen a sus hijos. Las mochilas están prohibidas y solo se admiten bolsos pequeños de menos de 12 pulgadas.
   - q: ¿Cómo se llega desde el aeropuerto Hartsfield-Jackson?
     a: Las líneas Roja y Dorada de MARTA salen de la estación del aeropuerto y suben hacia el norte por el centro y Midtown. Sin embargo, MARTA no da servicio a la mayor parte del condado de Gwinnett, por lo que quienes se dirigen a las afueras suelen ir en coche o pedir un vehículo con conductor por aplicación.
   - q: ¿Qué puede esperar quien va por primera vez a un concierto de EVNNE?
@@ -32,7 +32,7 @@ Su fama sobre el escenario se apoya en coreografías precisas y llenas de energ�
 
 ## Entradas, recinto y dónde encontrar la información
 
-En su web oficial, el organizador de la gira publica las fechas, el recinto y los enlaces de venta de entradas, que las redes sociales oficiales de EVNNE suelen difundir. Los planos de asientos, el horario de apertura de puertas, la política sobre bolsos y las restricciones de edad dependen del propio recinto y aparecen en la página del evento que este publica.
+En el Center Stage Theater, la apertura de puertas es a las 18:30 y el inicio del concierto, a las 19:30. En su web oficial, el organizador de la gira publica las fechas, el recinto y los enlaces de venta de entradas. Toda persona que entre en el edificio necesita una entrada, incluidos los padres que acompañen a sus hijos. Las mochilas están prohibidas y solo se admiten bolsos pequeños de menos de 12 pulgadas.
 
 En las giras de K-pop de este tamaño por Estados Unidos se repiten algunas pautas:
 
@@ -44,7 +44,7 @@ En las giras de K-pop de este tamaño por Estados Unidos se repiten algunas paut
 
 Atlanta es una ciudad muy extensa, y la mayoría de los visitantes no calcula bien las distancias. Al sur del centro se encuentra el Aeropuerto Internacional Hartsfield-Jackson (ATL), que cuenta con su propia estación de tren de MARTA. Desde allí, los trenes de las líneas Roja y Dorada suben hacia el norte atravesando el centro y Midtown.
 
-MARTA da buen servicio al núcleo urbano, pero no llega a la mayor parte del condado de Gwinnett, donde se encuentran Duluth y buena parte de la comunidad coreana de Atlanta. Si la sala de conciertos está en las afueras, la mayoría de los asistentes acaba yendo en coche o en un vehículo con conductor por aplicación.
+MARTA da buen servicio al núcleo urbano, pero no llega a la mayor parte del condado de Gwinnett, donde se encuentran Duluth y buena parte de la comunidad coreana de Atlanta. Los aficionados que van a comer a Duluth suelen ir en coche o pedir un vehículo con conductor por aplicación.
 
 Los viernes por la tarde, el tráfico en la I-85 y la I-285 es intenso. Quienes llegan desde fuera del Perimeter suelen calcular bastante más tiempo del que indica al principio la aplicación de mapas. Al terminar el concierto, las recogidas de los vehículos por aplicación tienden a amontonarse junto a las salidas del recinto, así que mucha gente camina unas cuantas manzanas antes de pedir el suyo.
 

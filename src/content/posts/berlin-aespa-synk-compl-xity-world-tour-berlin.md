@@ -37,7 +37,7 @@ tags:
 quickAnswer: 'The Aespa ''Synk: Complæxity'' World Tour – Berlin show takes place on January 26, 2027 at Uber Arena in Friedrichshain, Berlin, with tickets sold through the arena''s event listings. The venue is a short walk from Warschauer Straße station on the S-Bahn and U1, beside the East Side Gallery.'
 faq:
   - q: When and where is Aespa's Berlin concert?
-    a: 'The ''Synk: Complæxity'' tour plays Uber Arena on Uber Platz in Friedrichshain, Berlin, on January 26, 2027.'
+    a: 'The ''Synk: Complæxity'' tour plays Uber Arena on Uber Platz in Friedrichshain, Berlin, at 8pm on January 26, 2027.'
   - q: What is the nearest station to Uber Arena?
     a: Warschauer Straße, served by S-Bahn lines S3, S5, S7 and S9 and U-Bahn U1 and U3, is about a five-minute walk away, while Ostbahnhof is about 12 minutes away on foot.
   - q: Where are tickets and seating plans listed?
@@ -49,7 +49,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-30'
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 eventOffers:
   url: https://www.uber-arena.de/en/events/detail/aespa/
 ---
@@ -63,7 +63,7 @@ The group is Karina, Giselle, Winter and Ningning, an SM Entertainment act that 
 
 For years the arena carried the name Mercedes-Benz Arena. It hosts ice hockey club Eisbären Berlin and basketball side Alba Berlin, so the bowl is steep and the upper tiers look straight down onto the floor.
 
-Concert layouts usually split into a standing floor and tiered seating on three sides. Seats in the side blocks closest to the stage often give a clearer view than the back of the floor. The arena's own website carries its event calendar, seating plans, ticket links and prices.
+Concert layouts usually split into a standing floor and tiered seating on three sides. Seats in the side blocks closest to the stage often give a clearer view than the back of the floor. The arena's own website carries its event calendar, seating plans and ticket links. Children under six cannot attend, and those aged six to 15 must come with a parent, legal guardian or authorised adult.
 
 ## Getting to Uber Platz
 
@@ -80,7 +80,7 @@ Uber Platz itself is ringed with restaurants, a cinema and a bowling alley. Fans
 Aespa's fandom is called MY, and Berlin draws fans from across Germany, Poland and the Netherlands. A few habits make the night smoother.
 
 - **Lightsticks:** fans usually bring the official Aespa lightstick and pair it via the app so it syncs with the show.
-- **Merch queues:** stands near the entrances draw long lines. Many fans buy merch in the afternoon, then leave for food.
+- **Merch queues:** stands near the entrances draw long lines. Many fans buy merch in the afternoon and eat before going in, because a ticket becomes invalid once you leave the arena.
 - **Layers:** late January in Berlin usually sits around freezing. Standing-floor fans often queue outside for long stretches, and many check their coats once they get inside.
 - **Payment:** cards are widely accepted inside the arena, though small cash is handy for kiosks on the walk from the station.
 - **Cup deposit:** German venues commonly charge a deposit (Pfand) on drinks cups, refunded when you return the cup.

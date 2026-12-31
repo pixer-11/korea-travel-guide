@@ -1,21 +1,21 @@
 ---
 lang: es
 slug: hong-kong-milet-asia-tour-hong-kong
-srcHash: '1dac3955f3e7'
+srcHash: 'b2cacb9c90b5'
 title: 'milet Asia Tour en Hong Kong: fecha, entradas y recinto'
 description: La fecha de la milet Asia Tour en Hong Kong es el domingo 24 de enero de 2027, y el recinto es el AsiaWorld-Arena, dentro del AsiaWorld-Expo, junto al Aeropuerto Internacional de Hong Kong, en la isla de Lantau.
 quickAnswer: La fecha de la milet Asia Tour en Hong Kong es el domingo 24 de enero de 2027, y el recinto es el AsiaWorld-Arena, dentro del AsiaWorld-Expo, junto al Aeropuerto Internacional de Hong Kong, en la isla de Lantau. Desde la ciudad, lo habitual es tomar el Airport Express, que los días de evento prolonga su recorrido una parada más allá del aeropuerto, hasta la estación AsiaWorld-Expo. Las novedades de la gira las publica la propia milet en su cuenta oficial de X.
 faq:
   - q: ¿Cuándo y dónde es el concierto de milet en Hong Kong?
-    a: La fecha es el domingo 24 de enero de 2027, y el recinto es el AsiaWorld-Arena, en el AsiaWorld-Expo, junto al Aeropuerto Internacional de Hong Kong, en Chek Lap Kok (isla de Lantau).
+    a: El concierto es el domingo 24 de enero de 2027 a las 20:00 en el AsiaWorld-Arena, el pabellón 1 del AsiaWorld-Expo, junto al Aeropuerto Internacional de Hong Kong, en Chek Lap Kok (isla de Lantau).
   - q: ¿Cómo se llega al AsiaWorld-Arena desde Central?
     a: En el Airport Express, desde la estación de Hong Kong (Hong Kong Station). Los días de evento, los trenes continúan una parada más allá de la estación del aeropuerto, hasta la estación AsiaWorld-Expo, que da directamente al complejo. El trayecto dura una media hora. Una opción más económica es la línea Tung Chung del MTR hasta Tung Chung y, desde allí, autobús o taxi.
   - q: ¿Dónde se venden las entradas?
-    a: A través de la empresa local de venta de entradas mencionada en el anuncio de la gira, en cuya página figuran el plano de asientos, las categorías de entrada y las normas de acceso. Las novedades de la gira aparecen en la cuenta oficial de milet en X.
+    a: A través de Ticketflap. El comprador debe introducir el nombre de cada asistente tal y como figura en su documento de identidad. En la página de Ticketflap figuran el plano de asientos, las categorías de entrada y las normas de acceso. Las novedades de la gira aparecen en la cuenta oficial de milet en X.
   - q: ¿Dónde suelen alojarse los asistentes?
     a: 'Quienes llegan en avión eligen a menudo los hoteles del aeropuerto: el Hong Kong SkyCity Marriott está junto al AsiaWorld-Expo, y el Regal Airport Hotel conecta con la Terminal 1. Otros se alojan en Tung Chung o regresan a Kowloon o a Central en el Airport Express.'
   - q: ¿Qué canciones podría interpretar milet?
-    a: 'El repertorio no se publica de antemano. Entre sus temas más conocidos figuran «Kizuna no Kiseki», con MAN WITH A MISSION (Demon Slayer), «Anytime Anywhere» (Frieren: Más allá del final del viaje) y su EP de debut, «inside you».'
+    a: 'El repertorio no se publica de antemano. Entre sus temas más conocidos figuran «Kizuna no Kiseki», con MAN WITH A MISSION (Demon Slayer), y «Anytime Anywhere» (Frieren: Más allá del final del viaje).'
 ---
 
 ## Una noche de domingo junto a la pista de aterrizaje
@@ -26,7 +26,7 @@ Ese entorno marca toda la velada. Primero se deja atrás el perfil de los rascac
 
 ## La fecha, el recinto y la gira
 
-La fecha de Hong Kong es el domingo 24 de enero de 2027. El recinto es el AsiaWorld-Arena, la sala de conciertos del complejo AsiaWorld-Expo. Esta actuación forma parte de la Asia Tour 2027 de milet, y la noche hongkonesa se anunció por primera vez en su cuenta oficial de X.
+El concierto de Hong Kong es el domingo 24 de enero de 2027 a las 20:00. El recinto es el AsiaWorld-Arena, el pabellón 1 del complejo AsiaWorld-Expo. Esta actuación forma parte de la Asia Tour 2027 de milet, y la noche hongkonesa se anunció por primera vez en su cuenta oficial de X.
 
 El AsiaWorld-Arena es un único gran pabellón cubierto, con una pista plana frente al escenario y gradas escalonadas que la rodean. Por él pasan las grandes giras que ya no caben en el Coliseo de Hung Hom (Hong Kong Coliseum). Conviene imaginar un espacio de dimensiones de pabellón y no un club: el sonido llega muy lejos, igual que las pantallas.
 
@@ -52,9 +52,9 @@ Existe una alternativa más barata, aunque más lenta: la línea Tung Chung del 
 
 ## Dónde se encuentra la información sobre las entradas
 
-La venta de entradas para el concierto de Hong Kong corre a cargo de la empresa local mencionada en el anuncio de la gira. En su página figuran el plano de asientos, las categorías de entrada y las normas de acceso de esa noche. Por parte de la artista, la fuente de noticias de la gira en todas las ciudades asiáticas es la cuenta oficial de milet en X.
+La venta de entradas para el concierto de Hong Kong corre a cargo de Ticketflap. El comprador debe introducir el nombre de cada asistente tal y como figura en su documento de identidad. El acceso a las localidades de asiento está permitido a partir de los tres años. En su página figuran el plano de asientos, las categorías de entrada y las normas de acceso de esa noche. Por parte de la artista, la fuente de noticias de la gira en todas las ciudades asiáticas es la cuenta oficial de milet en X.
 
-Los precios y el horario de apertura de puertas aparecen en la página de venta, no en esta guía. La reventa por canales no oficiales es un problema conocido en los grandes conciertos de pabellón de Hong Kong, y por eso los aficionados suelen limitarse al vendedor oficial.
+El horario de apertura de puertas figura en Ticketflap. La reventa por canales no oficiales es un problema conocido en los grandes conciertos de pabellón de Hong Kong, y por eso los aficionados suelen limitarse al vendedor oficial.
 
 ## Costumbres de las noches de concierto en el AsiaWorld-Expo
 
@@ -62,8 +62,9 @@ El público del AsiaWorld-Expo sigue una rutina muy asentada, y conocerla hace l
 
 - **Primero, los productos oficiales.** En los conciertos de artistas japoneses en Hong Kong, los aficionados suelen hacer cola durante horas antes de que abran las puertas, porque los artículos más buscados se agotan.
 - **Tarjeta Octopus con saldo para la vuelta.** La mayoría recarga antes de salir y así se libra de las colas en las máquinas de billetes cuando llegan los trenes de después del concierto.
-- **Bolsos pequeños.** En los grandes conciertos de este pabellón suele haber control de bolsos a la entrada, y una mochila de viaje retrasa a todo el mundo.
-- **Móvil guardado cuando se pide.** Las normas sobre fotografías y grabaciones las fija el organizador y se anuncian en el recinto. El público hongkonés tiende a respetarlas al pie de la letra.
+- **Bolsos pequeños.** No se permite introducir en el pabellón objetos de más de 38 × 30 × 20 cm, salvo los productos oficiales autorizados.
+- **Móvil guardado.** Está prohibido hacer fotos, grabar vídeos y realizar grabaciones de audio dentro de la sala de conciertos. El público hongkonés tiende a respetar estas normas al pie de la letra.
+- **Reingreso.** Para volver a entrar, hay que mostrar al personal de seguridad la ficha de reingreso y la entrada original del concierto.
 - **Cantar es lo normal.** Habrá muchos seguidores que se saben de memoria las letras en japonés, y las canciones en inglés las corea todo el pabellón.
 
 El verdadero embudo llega tras el bis. Miles de personas se dirigen a la vez a una única estación, y el personal organiza filas hasta el andén. Quienes se alojan cerca del aeropuerto suelen esperar a que baje la afluencia; quienes vuelven a la ciudad tienden a ir directamente a la estación.

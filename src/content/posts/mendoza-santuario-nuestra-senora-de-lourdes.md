@@ -55,7 +55,7 @@ faq:
   - q: When is the quietest time to visit Santuario Nuestra Señora de Lourdes?
     a: You'll usually find the fewest people here from 9am to 11am on weekdays. If you're coming on a weekend, aim to arrive before 10am. Avoid weekends between 10am and 2pm and between 4pm and 8pm, which are the busiest times. Check when the sanctuary opens on the day you plan to visit.
   - q: How do I get to the sanctuary from downtown Mendoza?
-    a: It's in El Challao, northwest of the city centre, at P. Julio Valicenti 3530. A taxi or rideshare is the easiest way. City buses also reach El Challao, but you pay with a rechargeable SUBE card. Check the current route in a transit app before you leave.
+    a: It's in El Challao, northwest of the city centre, at P. Julio Valicenti 3530. A taxi or rideshare is the easiest way. City buses also reach El Challao, and you can pay with a rechargeable SUBE card, a contactless Visa or Mastercard, or a compatible digital wallet. Check the current route in a transit app before you leave.
   - q: How long should I spend there?
     a: One to two hours covers the grotto, the church and the view. Allow more if you want to walk the hillside Stations of the Cross path or attend Mass.
   - q: What happens on February 11?
@@ -64,14 +64,14 @@ faq:
     a: 'It''s an active shrine, so modest clothing is expected inside the church: covered shoulders and no hat. Keep your voice down at the grotto, and don''t take photos during Mass.'
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## A grotto on the edge of the precordillera
 
 The city ends and the hills begin here. El Challao sits where Mendoza's grid of plane-tree streets runs out and the dry, scrubby foothills of the precordillera start to rise. The sanctuary is built into that slope, so you spend most of the visit climbing or looking back down over the city.
 
-Its centre is a grotto dedicated to Our Lady of Lourdes, modelled on the original shrine in the French Pyrenees. Expect banks of candles, flowers left by visitors and a lot of quiet murmuring. This is a working place of devotion first and a viewpoint second. It's also one of the most-reviewed sights in the Mendoza area, which tells you how many people make the trip.
+Its centre is a grotto dedicated to Our Lady of Lourdes, modelled on the original shrine in the French Pyrenees. Expect banks of candles, flowers left by visitors and a lot of quiet murmuring. This is a working place of devotion first and a viewpoint second. 
 
 ## What you'll find on the hillside
 
@@ -90,7 +90,7 @@ One to two hours covers it comfortably. Allow more if you plan to walk the full 
 The sanctuary is in El Challao, in the Las Heras department, a short drive northwest of downtown Mendoza. The address to type into a map is P. Julio Valicenti 3530.
 
 - **Taxi or rideshare:** the simplest choice from the city centre or a hotel near Plaza Independencia. The road climbs toward the end.
-- **City bus:** Mendoza's urban buses reach El Challao. Fares are paid with a rechargeable SUBE card, not cash, so load one before you set off. Check the current route in a transit app, because line numbers change.
+- **City bus:** Mendoza's urban buses reach El Challao. You can pay with a rechargeable SUBE card, a contactless Visa or Mastercard debit, credit or prepaid card, or a compatible digital wallet. Check the current route in a transit app, because line numbers change.
 - **Driving:** handy if you're combining the visit with other foothill stops. On a busy weekend, expect to hunt for parking.
 
 The climb from the road to the upper path is uphill all the way. Mendoza's sun is strong and the air is dry, so bring water and something to cover your head.

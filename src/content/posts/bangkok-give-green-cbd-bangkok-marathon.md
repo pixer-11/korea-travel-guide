@@ -11,7 +11,7 @@ eventVerifiedOn: '2026-12-23'
 eventRecurring: true
 eventVenue: The Empire, Sathorn
 eventOffers:
-  url: https://www.runclubbangkok.com/en/events/manual-givegreencbdbangkokmarathon2027
+  url: https://raceroster.com/events/2027/166400/give-green-cbd-bangkok-marathon-2027
 eventFactsAsked: true
 heroImage:
   url: 'https://upload.wikimedia.org/wikipedia/commons/4/46/Grand_Palace%2C_Bangkok_4.jpg'
@@ -25,27 +25,28 @@ gallery: []
 tags:
   - bangkok
   - event
-quickAnswer: The GIVE GREEN CBD Bangkok Marathon 2027 date is Sunday, 31 January 2027, with the start and finish at The Empire in Sathorn, Bangkok. Registration (the race's version of tickets) and the event schedule are on runclubbangkok.com, and the full 42.195 km course loops through Bangkok's central business district and along the Chao Phraya riverside.
+quickAnswer: The GIVE GREEN CBD Bangkok Marathon 2027 date is Sunday, 31 January 2027, with the start and finish at The Empire in Sathorn, Bangkok. Registration is through Race Roster, and the full 42.195 km course loops through Bangkok's central business district and along the Chao Phraya riverside.
 faq:
   - q: When is the GIVE GREEN CBD Bangkok Marathon 2027?
-    a: The date is Sunday, 31 January 2027. The race starts and finishes at The Empire in Sathorn, Bangkok.
+    a: The date is Sunday, 31 January 2027. The race starts and finishes at The Empire in Sathorn, Bangkok. Full-marathon runners assemble at 1:30am for a 2am start.
   - q: Where do you register for the race?
-    a: Registration and the race schedule are on the Run Club Bangkok event page at runclubbangkok.com.
+    a: Registration is through Race Roster. Bib collection is on 29 and 30 January from 9am to 8pm in the Sathorn Room on the first floor of Empire Tower.
   - q: How do you get to The Empire in Sathorn?
     a: The nearest Skytrain station is BTS Chong Nonsi on the Silom Line. On pre-dawn race mornings, runners usually walk from nearby hotels or take a Grab, because road closures and early starts make other options harder.
   - q: What is the course like?
-    a: It's a full 42.195 km marathon through Bangkok's central business district and along the Chao Phraya riverside. It's mostly flat city tarmac, and the riverside stretches have less shade.
+    a: The full 42.195 km marathon runs through Bangkok's central business district and along the Chao Phraya riverside. There's also a half marathon, a 10K and a 5K. It's mostly flat city tarmac, and the riverside stretches have less shade.
   - q: What is the weather like in Bangkok in late January?
     a: Late January is in the cool, dry season, so mornings are the mildest of the year. Even so, it gets warm and humid quickly after sunrise, which is why Bangkok marathons start in the dark.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## Race day, distance and organisers
 
-One date, one tower, one full marathon. The 2027 edition is on Sunday, 31 January 2027, and the start and finish line is at The Empire on Sathorn. The distance is the standard 42.195 km.
+One date, one tower, four distances. The 2027 edition is on Sunday, 31 January 2027, and the start and finish line is at The Empire on Sathorn. The full marathon is the standard 42.195 km, alongside a half marathon, a 10K and a 5K.
 
-The race is presented by AWC, the Bangkok Metropolitan Administration and Generali. The route stays in the city's core: the office canyons of the CBD and the stretch along the Chao Phraya River. Registration and the event schedule are on runclubbangkok.com, the Run Club Bangkok event page.
+The race is presented by AWC, the Bangkok Metropolitan Administration and Generali. The route stays in the city's core: the office canyons of the CBD and the stretch along the Chao Phraya River. Registration is through Race Roster.
 
 ## The Empire and the Sathorn start
 
@@ -74,4 +75,4 @@ Habits that work here:
 - **Post-race food**: the sois (side lanes) off Silom and Sala Daeng are where finishers tend to drift for rice soup (*khao tom*) and iced coffee once vendors open.
 - **Etiquette**: Thai crowds cheer warmly but quietly by Western standards. Water-station volunteers get a nod or a *khop khun khrap/kha* (thank you) from most runners.
 
-Race kit collection, cut-off times and start waves are part of the event schedule on runclubbangkok.com.
+Bib collection is on 29 and 30 January, from 9am to 8pm, in the Sathorn Room on the first floor of Empire Tower. Full-marathon runners assemble at 1:30am and start at 2am, with a 9am cut-off. The 5K starts at 5am.

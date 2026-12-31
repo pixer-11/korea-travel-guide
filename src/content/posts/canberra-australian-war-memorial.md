@@ -53,15 +53,16 @@ faq:
   - q: When is the quietest time to visit the Australian War Memorial?
     a: Weekdays between 10am and 4pm are the calmest. On weekends, avoid 11am–3pm, which is the busiest window.
   - q: How long should I spend there?
-    a: Allow at least three hours for the Commemorative Area and the main galleries. If you are staying for the Last Post Ceremony at closing, plan on most of a day.
+    a: Allow at least three hours for the Commemorative Area and the main galleries. If you are staying for the Last Post Ceremony at 4:30pm, plan on most of a day.
   - q: What is the Last Post Ceremony?
-    a: It is a daily ceremony at closing time in the Commemorative Area. It tells the story of one person named on the Roll of Honour and ends with a bugler playing the Last Post. Check the official site for the current time.
+    a: It is a daily ceremony at 4:30pm in the Commemorative Area. It tells the story of one person named on the Roll of Honour and ends with a bugler playing the Last Post.
   - q: How do I get there from central Canberra?
     a: The Memorial is on Treloar Crescent in Campbell, at the northern end of Anzac Parade. You can drive and use the on-site parking, or walk up Anzac Parade from Lake Burley Griffin.
   - q: What else is nearby?
     a: The memorials along Anzac Parade, the Mount Ainslie walking track and summit lookout directly behind the building, and Lake Burley Griffin at the southern end of the parade.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 ## The shrine at the end of the axis
 
@@ -88,7 +89,7 @@ Crowd data points one way: weekdays between 10am and 4pm are the calmest. On wee
 
 On a Saturday, come at opening, walk the Commemorative Area first and leave the galleries until later. Check the official site for current opening hours before you go.
 
-The Last Post Ceremony runs at closing time every day in the Commemorative Area. It tells the story of one person named on the Roll, followed by a bugler, and it draws a crowd of its own. Get to the Pool of Reflection early if you want to stand near the front.
+The galleries close progressively from 4pm. The Last Post Ceremony is at 4:30pm every day the Memorial is open, in the Commemorative Area. It tells the story of one person named on the Roll, followed by a bugler, and it draws a crowd of its own. Get to the Pool of Reflection early if you want to stand near the front.
 
 ## Conduct at the Pool of Reflection
 

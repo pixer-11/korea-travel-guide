@@ -25,11 +25,11 @@ tags:
 quickAnswer: The Auckland Folk Festival dates are January 29 to February 1, 2027, and the venue is Kumeū Showgrounds in Auckland's northwest wine country. The four days line up with Auckland Anniversary weekend and feature folk and acoustic music acts. Tickets, the programme and the camping details are on the festival's official website.
 faq:
   - q: When and where is the Auckland Folk Festival in 2027?
-    a: The dates are January 29 to February 1, 2027, and the venue is Kumeū Showgrounds in northwest Auckland. The festival falls over Auckland Anniversary weekend, and Monday February 1 is the public holiday.
+    a: The dates are January 29 to February 1, 2027, and the venue is Kumeū Showgrounds in northwest Auckland. Gates open at 9am on Friday, the music programme ends at 11pm on Sunday, and Monday is for packing up. The festival falls over Auckland Anniversary weekend, and Monday February 1 is the public holiday.
   - q: How do I get to Kumeū Showgrounds from central Auckland?
     a: Most people drive along State Highway 16 (the Northwestern Motorway) through Westgate to Kumeū, roughly 30–40 minutes without traffic. Auckland Transport buses run along the SH16 corridor to Kumeū and Huapai, but holiday-weekend services are thinner.
   - q: Where do I find tickets and the programme?
-    a: The festival's official website lists the ticket options, the programme of folk and acoustic acts, and the arrangements for staying on site.
+    a: The festival's official website lists the ticket options, the programme of folk and acoustic acts, and the arrangements for staying on site. Camping requires a weekend pass.
   - q: How long should I spend at the festival?
     a: A single day gives you a good sample of the concerts. Many attendees stay the full four days, since a lot of the informal sessions happen in the evenings.
   - q: What else is there to do near Kumeū?
@@ -38,21 +38,22 @@ aiGenerated: true
 draft: false
 eventOffers:
   url: https://moshtix.co.nz/v2/event/auckland-folk-festival-2027/199233?skin=AFF2027
+updatedDate: '2026-12-31'
 ---
 
 Kumeū sits about 25km northwest of central Auckland. The suburbs thin out into vineyards, orchards and lifestyle blocks, and then comes a flat country showground on the edge of the village. For four days at the end of January it fills with acoustic music: guitars, fiddles and voices across open grass in the height of the New Zealand summer.
 
 ## The 2027 dates and the Kumeū site
 
-The 2027 dates are January 29 to February 1. All four days are at Kumeū Showgrounds, the same rural showground that hosts the local agricultural show and the area's markets and car events. The programme features folk and acoustic music acts, from Friday through to the Monday holiday.
+The 2027 dates are January 29 to February 1. All four days are at Kumeū Showgrounds, the same rural showground that hosts the local agricultural show and the area's markets and car events. Gates open at 9am on Friday, the programme of folk and acoustic music ends at 11pm on Sunday, and campers pack up on the Monday holiday.
 
 A showground suits a festival like this. It has open lawns for wandering between stages and covered buildings for when the sun gets too strong. It also has room for people who stay the whole weekend instead of driving in and out each day.
 
 ## Built around Anniversary weekend
 
-The Monday end date has a reason behind it. Auckland Anniversary Day is a regional public holiday held on the Monday closest to January 29, and in 2027 that Monday is February 1. The festival fits the long weekend exactly, so Aucklanders can give it four days without using leave.
+The Monday end date has a reason behind it. Auckland Anniversary Day is a regional public holiday held on the Monday closest to January 29, and in 2027 that Monday is February 1. The festival fits the long weekend, and the organisers ask everyone to clear the site by 1pm that Monday.
 
-That shapes the crowd. Families come with children on school holidays, since the new school year in New Zealand usually begins around then. Musicians and regulars from other regions also travel up for the weekend. The festival's official website publishes the full programme, ticket options and the arrangements for people staying on site.
+That shapes the crowd. Families come with children on school holidays, since the new school year in New Zealand usually begins around then. Children under 16 must enter with a responsible guardian. Musicians and regulars from other regions also travel up for the weekend. The festival's official website publishes the full programme, ticket options and the arrangements for people staying on site.
 
 ## Getting out to Kumeū
 
@@ -63,6 +64,7 @@ Getting there by public transport is possible but slower. Auckland Transport bus
 What to keep in mind on the road:
 
 - On the Friday afternoon of Anniversary weekend, outbound traffic on SH16 is usually at its heaviest.
+- Cars cannot drive through the campsite after 7pm on Friday, January 29.
 - Monday afternoon brings return traffic from the beaches and wineries in the northwest.
 - Kumeū village has supermarkets, a pharmacy and fuel, a short hop from the showgrounds.
 
@@ -90,7 +92,7 @@ What seasoned attendees usually carry:
 - A light rain jacket for evening showers
 - A warm layer, as nights in the countryside cool off after sunset
 
-Campers bring their own tents and gear. The festival site describes what facilities are available on the grounds.
+Campers need a weekend pass and bring their own tents and gear. The festival site describes what facilities are available on the grounds.
 
 ## Wine country and the west coast nearby
 

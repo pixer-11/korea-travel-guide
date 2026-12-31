@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: strasbourg-place-kleber
-srcHash: '3decd6e32dd2'
+srcHash: '628e91865ffe'
 title: 'Plaza Kléber: guía de viaje de Estrasburgo (4.5★)'
 description: 'La plaza Kléber (Place Kléber) es la plaza principal del centro de Estrasburgo: un amplio espacio peatonal de la Grande Île, a pocos minutos a pie de la catedral. 4.5★ (20,151 reseñas). Opiniones de los visitantes, horarios y consejos.'
-quickAnswer: La plaza Kléber (Place Kléber) es la plaza principal del centro de Estrasburgo. Este amplio espacio peatonal de la Grande Île queda a pocos minutos a pie de la catedral. Al ser una plaza pública, permanece abierta las 24 horas, y en su esquina suroeste se encuentra la parada de tranvía Homme de Fer. Cada Adviento acoge el Gran Árbol de Navidad, pieza central del mercado navideño de la ciudad, en la que es su temporada de mayor afluencia.
+quickAnswer: La plaza Kléber (Place Kléber) es la plaza principal del centro de Estrasburgo. Este amplio espacio peatonal de la Grande Île queda a pocos minutos a pie de la catedral. Al ser una plaza pública, permanece abierta las 24 horas, y en su extremo norte se encuentra la parada de tranvía Homme de Fer. Cada Adviento acoge el Gran Árbol de Navidad, pieza central del mercado navideño de la ciudad, en la que es su temporada de mayor afluencia.
 faq:
   - q: ¿Cómo se llega a la plaza Kléber en transporte público?
-    a: Lo más práctico es tomar el tranvía hasta Homme de Fer, el principal intercambiador de la red de Estrasburgo, situado junto a la esquina suroeste de la plaza. Desde la estación central, las líneas A y D llegan en pocos minutos. A pie, el trayecto desde la estación dura unos 15 minutos.
+    a: Lo más práctico es tomar el tranvía hasta Homme de Fer, el principal intercambiador de la red de Estrasburgo, situado en el extremo norte de la plaza. Desde la estación central, las líneas A y D llegan en pocos minutos. A pie, el trayecto desde la estación dura unos 15 minutos.
   - q: ¿Cuándo se instala el Gran Árbol de Navidad en la plaza Kléber?
     a: El árbol preside la plaza durante todo el Adviento como pieza central del mercado navideño de Estrasburgo. Es el Ayuntamiento de Estrasburgo quien organiza el mercado y fija sus fechas cada año. Las tardes y los fines de semana son los momentos de mayor afluencia, por lo que quienes buscan contemplarlo con más calma suelen acudir de día entre semana.
   - q: ¿La plaza Kléber está abierta por la noche?
@@ -15,12 +15,12 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicar a la plaza Kléber?
     a: Con unos 15 minutos basta para recorrer la plaza y ver la estatua de Kléber y la fachada del Aubette. Si además quiere visitar las salas del Aubette 1928 o sentarse en la terraza de un café, calcule una hora.
   - q: ¿Qué hay cerca de la plaza Kléber?
-    a: La catedral de Estrasburgo queda a unos 10 minutos a pie hacia el este. Muy cerca se encuentran también la plaza Broglie y la plaza Gutenberg, ambas sedes del mercado navideño. Hacia el suroeste, pasada la parada de tranvía Homme de Fer, se extienden los canales de la Petite France.
+    a: La catedral de Estrasburgo queda a unos 10 minutos a pie hacia el este. Muy cerca se encuentran también la plaza Broglie y la plaza Gutenberg, ambas sedes del mercado navideño. Hacia el suroeste se extienden los canales de la Petite France.
 ---
 
 ## Una plaza hecha para cruzarla
 
-Por aquí pasa, tarde o temprano, todo Estrasburgo. Los tranvías se deslizan junto a la esquina suroeste, mientras los transeúntes cargados de bolsas atajan en diagonal de una calle porticada a otra. Los bordes están ocupados por terrazas de cafés y, en el centro, un general de bronce lo contempla todo desde lo alto de su pedestal.
+Por aquí pasa, tarde o temprano, todo Estrasburgo. Los tranvías se deslizan por el extremo norte, mientras los transeúntes cargados de bolsas atajan en diagonal de una calle porticada a otra. Los bordes están ocupados por terrazas de cafés y, en el centro, un general de bronce lo contempla todo desde lo alto de su pedestal.
 
 La plaza Kléber (Place Kléber) es la mayor de la Grande Île, el casco antiguo rodeado por el río que la UNESCO declaró Patrimonio de la Humanidad en 1988. Se trata de un espacio amplio, despejado y pavimentado, por el que solo circulan furgonetas de reparto y bicicletas. Sus límites nunca quedan lejos: tiendas y cafés la enmarcan por los cuatro costados, y la larga fachada neoclásica del Aubette la cierra por el norte.
 
@@ -52,7 +52,7 @@ Es, con diferencia, la temporada de mayor afluencia de la plaza. Las aglomeracio
 
 ## Cómo llegar a Kléber en tranvía
 
-Gracias a la red de tranvías, no hay plaza en Estrasburgo más fácil de alcanzar. La parada Homme de Fer, junto a la esquina suroeste, es el principal intercambiador de todo el sistema. Bajo su marquesina circular de cristal confluyen varias líneas, entre ellas la A y la D, que llegan desde la estación central.
+Gracias a la red de tranvías, no hay plaza en Estrasburgo más fácil de alcanzar. La parada Homme de Fer, en el extremo norte de la plaza, es el principal intercambiador de todo el sistema. Bajo su marquesina circular de cristal confluyen varias líneas, entre ellas la A y la D, que llegan desde la estación central.
 
 Desde la estación, el trayecto apenas dura unos minutos. También resulta sencillo ir a pie: son unos 15 minutos hacia el este por las calles antiguas. En coche, la cosa cambia. Como el centro es casi por completo peatonal, los conductores suelen dejar el vehículo en un aparcamiento disuasorio de las afueras y entrar en tranvía.
 
@@ -74,7 +74,7 @@ La plaza resulta ideal como punto de partida, ya que casi toda la Grande Île qu
 
 - **Catedral de Estrasburgo:** a unos 10 minutos hacia el este por las calles antiguas. Por el camino verá asomar su única aguja sobre los tejados.
 - **Plaza Gutenberg:** al sur de la catedral, con la estatua del pionero de la imprenta. Es otra de las paradas del circuito del mercado navideño.
-- **Petite France:** hacia el suroeste, pasada la parada Homme de Fer. Allí, las casas con entramado de madera se alinean a orillas de los canales del Ill.
+- **Petite France** queda al suroeste, donde las casas con entramado de madera se alinean a orillas de los canales del Ill.
 - **Plaza Broglie:** a un corto paseo hacia el noreste. Esta larga plaza arbolada reúne el tramo más extenso de casetas navideñas.
 
 Recorrer la plaza lleva unos 15 minutos, o algo más si se detiene ante la estatua y alza la vista hacia el Aubette. Si suma la visita a las salas del Aubette 1928 o un rato en una terraza, tendrá una hora bien aprovechada antes de encaminarse hacia la catedral.

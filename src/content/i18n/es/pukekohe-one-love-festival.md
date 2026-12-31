@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: pukekohe-one-love-festival
-srcHash: '16030490b69a'
+srcHash: '48566dde1b13'
 title: 'One Love Festival en Pukekohe: fechas, entradas y recinto'
 description: La cita del One Love Festival en Pukekohe es el sábado 30 de enero de 2027, y el recinto es el Navigation Homes Stadium.
 quickAnswer: La cita del One Love Festival en Pukekohe es el sábado 30 de enero de 2027, y el recinto es el Navigation Homes Stadium. Se trata de un festival de reggae de una sola jornada, con Spawnbreezie y K'Nova entre los artistas del cartel. One Love, la organización, publica en su web oficial las entradas y el orden de actuaciones del día.
 faq:
   - q: ¿Cuándo y dónde es el One Love Festival en Pukekohe?
-    a: La fecha es el sábado 30 de enero de 2027, en una sola jornada. El recinto es el Navigation Homes Stadium de Pukekohe, al sur de Auckland.
+    a: El festival es el sábado 30 de enero de 2027, en una sola jornada de 13:00 a 23:00. El recinto es el Navigation Homes Stadium de Pukekohe, al sur de Auckland.
   - q: ¿Quién actúa?
     a: Entre los artistas del cartel están Spawnbreezie y K'Nova. One Love, la organización, publica en su web oficial el cartel completo y los horarios de las actuaciones.
   - q: ¿Cómo se llega desde Auckland?
@@ -20,7 +20,7 @@ faq:
 
 ## Una jornada de reggae en Franklin
 
-Durante años, hablar de One Love era hablar de Tauranga, pero en esta edición eso cambia. La fecha del festival de 2027 es el sábado 30 de enero, en una única jornada. El recinto es el Navigation Homes Stadium de Pukekohe, localidad de huertas del distrito de Franklin situada en el límite sur de Auckland.
+Durante años, hablar de One Love era hablar de Tauranga, pero en esta edición eso cambia. El festival de 2027 es el sábado 30 de enero, de 13:00 a 23:00. El recinto es el Navigation Homes Stadium de Pukekohe, localidad de huertas del distrito de Franklin situada en el límite sur de Auckland.
 
 La música no cambia: reggae con un marcado acento del Pacífico. Entre los artistas del cartel figuran:
 
@@ -37,7 +37,7 @@ Pukekohe cuenta además con estación en la red ferroviaria de Auckland. Muchos 
 
 ## Cómo es el ambiente en el recinto de One Love
 
-El público llega vestido de rojo, dorado y verde: banderas, gorros de pescador y algún que otro atuendo completo con los colores rastafaris. Las familias son una parte importante de los asistentes, y muchos grupos eligen un rincón cerca del escenario y lo conservan durante toda la jornada. Lo que la mayoría lleva consigo:
+El público llega vestido de rojo, dorado y verde: banderas, gorros de pescador y algún que otro atuendo completo con los colores rastafaris. La zona principal para adultos y la zona VIP están reservadas a personas de 18 años o más. Junto a ellas hay una zona de entrada general exclusiva para menores de 18 años. Lo que la mayoría lleva consigo:
 
 - Sombrero y abundante protector solar, ya que en enero apenas hay sombra en un recinto descubierto.
 - Una prenda ligera para cuando anochece y la temperatura baja lejos de la costa.
@@ -48,6 +48,6 @@ En los festivales de Nueva Zelanda, las barras y los puestos de comida funcionan
 
 ## Alojamiento y alrededores
 
-Pukekohe dispone de unos pocos moteles y alquileres vacacionales, que se llenan cuando el recinto agota las entradas. Por eso muchos asistentes se alojan en barrios del sur de Auckland, como Papakura o Manukau. Otros aprovechan para hacer una escapada de fin de semana.
+Pukekohe dispone de unos pocos moteles y alquileres vacacionales, que se llenan los fines de semana de festival. Por eso muchos asistentes se alojan en barrios del sur de Auckland, como Papakura o Manukau. Otros aprovechan para hacer una escapada de fin de semana.
 
 A unos 20–25 minutos en coche, pasado Waiuku, se encuentra Karioitahi Beach, una playa de arena negra y surf en la costa oeste, que es una parada muy popular para reponerse a la mañana siguiente. Justo por encima del pueblo, Pukekohe Hill ofrece vistas sobre las huertas que abastecen buena parte de las verduras de Auckland. En los puestos de carretera de los alrededores se vende directamente lo que producen esos campos.

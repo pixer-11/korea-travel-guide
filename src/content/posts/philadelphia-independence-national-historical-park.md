@@ -41,9 +41,9 @@ quickAnswer: >-
   opening or after 3pm to beat the tour-bus crush.
 faq:
   - q: Do I need tickets to see Independence Hall?
-    a: Yes, entry is free but requires a timed ticket, available same-day at the Independence Visitor Center or in advance via recreation.gov during busy months. The Liberty Bell Center needs no ticket.
+    a: From December 26, 2026 through February 28, 2027, Independence Hall opens from 9am to 5pm for self-guided visits on a first-come, first-served basis, with no tickets or guided tours. Security screening ends at 4:45pm. When timed tickets are required, reserve through Recreation.gov or by phone. The Liberty Bell Center needs no ticket.
   - q: How long should I spend at the park?
-    a: Budget a half-day to hit the Liberty Bell, Independence Hall, and Congress Hall. A full day lets you add Franklin Court and the Second Bank portrait gallery.
+    a: Budget a half-day to hit the Liberty Bell, Independence Hall, and Congress Hall. A full day lets you add Franklin Court. The Second Bank portrait gallery is closed for the season, and no reopening date has been announced.
   - q: What's the nearest subway stop?
     a: SEPTA's Market-Frankford Line stops at 5th Street/Independence Hall, right at the edge of the park.
   - q: When is it least crowded?
@@ -52,7 +52,7 @@ faq:
     a: No, it's a separate nonprofit institution across the mall, but it's an easy add-on and gives useful context before or after visiting Independence Hall.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-30'
+updatedDate: '2026-12-31'
 ---
 
 You step off Market Street and the modern city just falls away. Cobblestones replace asphalt, brick rowhouses with shuttered windows line up in neat Georgian rows, and ahead of you rises a plain red-brick tower with a white steeple, Independence Hall, looking almost too small for what happened inside it.
@@ -69,14 +69,14 @@ You're tracing the actual ground where delegates argued through the summer of 17
 
 The park sits between 2nd and 6th Streets, bordered by Walnut and Race. SEPTA's Market-Frankford Line stops at 5th Street/Independence Hall, dropping you right at the visitor center's doorstep.
 
-If you're driving, park garages line 2nd and 3rd Streets, street parking in Old City is scarce and metered. Amtrak travelers can walk from 30th Street Station in about 25 minutes, or grab a short cab ride.
+If you're driving, parking garages line 2nd and 3rd Streets. Street parking in Old City is scarce and metered. Amtrak travelers can walk from 30th Street Station in about 25 minutes, or grab a short cab ride.
 
 ## What to see first
 
-Start at the Independence Visitor Center on 6th and Market. This is where you pick up same-day timed tickets for Independence Hall, required, free, and they go fast.
+Start at the Independence Visitor Center on 6th and Market. From December 26, 2026 through February 28, 2027, Independence Hall opens from 9am to 5pm without tickets, and security screening ends at 4:45pm.
 
 - **Liberty Bell Center**. Walk-in, no ticket needed, see the crack up close
-- **Independence Hall**, timed ticket, ranger-led, 20-minute tour through the Assembly Room
+- **Independence Hall**, self-guided visits to the first floor in order of arrival until February 28, 2027, and a free timed ticket with a ranger-led tour after that
 - **Congress Hall**, where Congress met 1790–1800, often overlooked by crowds
 - **Franklin Court**, Ben Franklin's home site, marked by a steel "ghost structure" outline
 
@@ -84,21 +84,21 @@ Give the Liberty Bell ten minutes, Independence Hall closer to 45 with the queue
 
 ## Beyond the headline sites
 
-The Second Bank of the United States holds a portrait gallery worth a detour if you like faces of the Founders rendered in oil. The National Constitution Center, just across the mall, isn't part of the NPS park but pairs naturally with a visit, its interactive exhibits fill in context the historic rooms can't.
+The Second Bank of the United States houses a gallery of oil portraits of the Founders. It's closed for the season, and no reopening date has been announced. The National Constitution Center, just across the mall, isn't part of the NPS park but pairs naturally with a visit, its interactive exhibits fill in context the historic rooms can't.
 
 Don't skip Christ Church and its burial ground a few blocks north, where Benjamin Franklin's grave draws visitors who toss pennies onto the stone.
 
 ## How to visit like a local
 
-This park draws heavy crowds year-round, so timing your visit matters more than almost anything else here. Book your free Independence Hall timed ticket online the moment you arrive in Philly, or reserve ahead through recreation.gov during peak summer months.
+This park draws heavy crowds year-round, so timing your visit matters more than almost anything else here. When Independence Hall requires timed tickets, reserve ahead through Recreation.gov or by phone. Additional tickets are released at 5pm the day before the tour.
 
-- Arrive at the visitor center right at opening to grab the first tour slots
+- Arrive at Independence Hall right at opening for the shortest wait during the winter open house
 - Weekday mornings run noticeably lighter than weekend afternoons
-- Everything inside the park (Liberty Bell, Independence Hall, Congress Hall) is free; only the timed entry system controls the crowd
-- Security screening at Independence Hall means no bags larger than a small backpack
+- The Liberty Bell Center needs no ticket, and Independence Hall admits visitors in arrival order during the winter open house
+- Bags must fit through the X-ray machine at Independence Hall security
 - Rangers refer to the building as "the Hall," not "Independence Hall Museum". There's no museum by that name
 
-The mistake most visitors make is treating this as a quick photo-op outside the Hall and skipping the ticketed interior tour entirely. That room, where the actual debates happened, is the whole point. Confirm current opening hours and ticket procedures on the NPS website before you go, since seasonal schedules shift.
+The mistake most visitors make is treating this as a quick photo-op outside the Hall and skipping the visit inside entirely. That room, where the actual debates happened, is the whole point. Confirm current opening hours and ticket procedures on the NPS website before you go, since seasonal schedules shift.
 
 ## When to go
 

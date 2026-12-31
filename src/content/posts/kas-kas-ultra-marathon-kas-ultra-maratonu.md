@@ -10,9 +10,6 @@ eventEndDate: '2027-01-30'
 eventVerifiedOn: '2026-12-13'
 eventRecurring: true
 eventVenue: Kaş Cumhuriyet Meydanı, Kaş, Antalya
-eventOrganizer:
-  name: PassTiming
-  url: https://www.passtiming.org
 eventFactsAsked: true
 heroImage:
   url: https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Ka%C5%9F_Republic_Square_-_2014.10_-_panoramio.jpg/3840px-Ka%C5%9F_Republic_Square_-_2014.10_-_panoramio.jpg
@@ -26,12 +23,12 @@ gallery: []
 tags:
   - kaş
   - event
-quickAnswer: The Kaş Ultra Marathon (Kaş Ultra Maratonu) date is January 30, 2027, and the venue is Kaş Cumhuriyet Meydanı, the harbour square in Kaş, Antalya. The distances are 5K, 15K, 30K and 45K, plus a kids' race. Timing partner PassTiming publishes registration and race information on passtiming.org.
+quickAnswer: The Kaş Ultra Marathon (Kaş Ultra Maratonu) date is January 30, 2027, and the venue is Kaş Cumhuriyet Meydanı, the harbour square in Kaş, Antalya. The distances are 5K, 15K, 30K and 50K, plus a kids' race. Timing partner PassTiming publishes race information on passtiming.org and directs runners to Heliz for registration.
 faq:
   - q: When and where is the Kaş Ultra Marathon?
     a: The date is January 30, 2027, a Saturday. The venue is Kaş Cumhuriyet Meydanı, the harbour square in Kaş, Antalya province.
   - q: What distances does the race offer?
-    a: There are four adult distances (5K, 15K, 30K and 45K) and a kids' race. PassTiming times the event, and passtiming.org has the details for each distance and the registration information.
+    a: The four adult distances are 5K, 15K, 30K and 50K, and there's a kids' race. PassTiming times the event. Runners must register through Heliz by 11:59pm on January 15, 2027.
   - q: How do I get to Kaş for the race?
     a: Most visitors fly into Dalaman Airport, about two and a half hours' drive west, or Antalya Airport, about three and a half hours east on the D400 coast road. Intercity buses arrive at the Kaş terminal in Ağullu, where you can take a minibus into town.
   - q: Where do runners usually stay?
@@ -40,14 +37,16 @@ faq:
     a: The Antiphellos theatre, the Lycian rock tombs above town, the Lion Tomb on Uzun Çarşı and the Friday market are all close to the centre. Kaputaş beach and the Kekova boat trips from Üçağız are a short drive away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
+eventOffers:
+  url: https://heliz.life/en/event/kas-ultra-trail-2027
 ---
 
 ## A trail race that finishes by the sea
 
 Kaş is built on a slope. The mountains drop almost straight into the Mediterranean here, and the Kaş Ultra Marathon, also billed as the Heliz Kaş Ultra Trail, uses that drop as its course. The race date is January 30, 2027, a Saturday.
 
-There are four adult distances: 5K, 15K, 30K and 45K. There is also a kids' race. A family can share one weekend that way, with a teenager on the 5K and a parent out on the 45K. The event is organised with Heliz, and PassTiming handles the timing.
+The four adult distances are 5K, 15K, 30K and 50K. There is also a kids' race. A family can share one weekend that way, with a teenager on the 5K and a parent out on the 50K. The event is organised with Heliz, and PassTiming handles the timing.
 
 ## Cumhuriyet Meydanı, the race venue
 
@@ -77,7 +76,7 @@ The square has its own way of doing things on race morning. A few local habits h
 - **Tea:** Çay comes in small tulip-shaped glasses on saucers and is the standard drink around the square. You can ask for a refill with a nod or a raised glass.
 - **Paying:** Restaurants and most shops take cards. Small cafés and the dolmuş (shared minibus) tend to prefer Turkish lira in cash. In sit-down restaurants, people usually round up or leave around ten percent.
 - **On the trail:** Wrappers and gel packets go in pockets. The Lycian hillsides have no bins and nobody comes to clear them.
-- **Race information:** Registration, distance details and results are on passtiming.org, PassTiming's own site.
+- **Race information.** Registration is through Heliz until 11:59pm on January 15, 2027. Race information and results are on passtiming.org, PassTiming's own site.
 
 ## Making a weekend of it
 

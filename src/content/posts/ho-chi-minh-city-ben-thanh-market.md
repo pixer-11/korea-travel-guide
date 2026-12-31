@@ -74,14 +74,14 @@ faq:
       either.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-26'
+updatedDate: '2026-12-31'
 ---
 
 The building itself gives it away before you're inside: a squat, French-colonial-era structure with a clock tower over the main southern entrance, facing what locals still call Quach Thi Trang roundabout. Stalls run in tight rows under a corrugated roof, packed so close that two people can barely pass without turning sideways.
 
 ## Finding your way inside
 
-Ben Thanh has four main entrances, one on each side, and each one tends to funnel you into a different specialty. The south gate under the clock tower leads into clothing and souvenirs. The west and north sides lean toward fabric, shoes and household goods, while the east side is where most of the food stalls cluster.
+Ben Thanh has four main entrances, one on each side, and each one tends to funnel you into a different specialty. The south gate under the clock tower leads into clothing and souvenirs. The west side leans toward fabric, shoes and household goods, while the north entrance leads to fresh fruit and flowers. At the east entrance you'll find cosmetics, confectionery and ready-made clothes.
 
 There's no real map inside, and the aisles blur together fast. Pick a landmark stall near your entrance so you can find your way back out.
 
@@ -98,7 +98,7 @@ Don't buy the first version of anything you see. Walk a full loop first; the sam
 
 ## Eating in the market
 
-The food section, mostly along the eastern side, is where Ben Thanh earns its reputation as a place to eat rather than just shop. Stalls sell pho, banh mi, fresh spring rolls and che (sweet dessert soups) at simple counters with a few plastic stools.
+The food section is where Ben Thanh earns its reputation as a place to eat rather than just shop. Stalls sell pho, banh mi, fresh spring rolls and che (sweet dessert soups) at simple counters with a few plastic stools.
 
 Point at what looks good if you don't know the name; vendors are used to it. Portions are small enough that trying two or three dishes in one visit is normal, not greedy.
 
@@ -117,7 +117,7 @@ Food stalls and the fixed-price sections are the exception; check for a posted m
 
 Ben Thanh draws heavy tour bus traffic, especially midday, and the narrow aisles turn into a slow shuffle when several groups arrive at once. It is not an under-the-radar spot, so plan around the crowd rather than expecting to avoid it entirely.
 
-Arriving close to opening, before the bus groups check in, tends to give you clearer aisles and less pressure to buy fast. The market itself closes earlier than the surrounding streets, but the blocks right outside, sometimes called the night market, pick up after dark with their own food stalls and vendors.
+Arriving close to opening, before the bus groups check in, tends to give you clearer aisles and less pressure to buy fast. The street night market that once ran outside on Phan Chu Trinh and Phan Boi Chau stopped during the pandemic, so this is a daytime visit.
 
 ## Getting there and moving on
 

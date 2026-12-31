@@ -9,7 +9,7 @@ eventStartDate: '2027-01-24'
 eventEndDate: '2027-01-24'
 eventVerifiedOn: '2026-12-20'
 eventRecurring: true
-eventVenue: Bulevar Ávila Camacho, frente al Hotel Costa Verde, Boca del Río, Veracruz (start); finish at Universidad Veracruzana at
+eventVenue: Bulevar Ávila Camacho, Boca del Río, Veracruz
 eventFactsAsked: true
 heroImage:
   url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Miguel_Aleman_Blvd%2C_Veracruz%2C_p1_2019.jpg/1280px-Miguel_Aleman_Blvd%2C_Veracruz%2C_p1_2019.jpg'
@@ -28,7 +28,7 @@ faq:
   - q: What is the date and start time of the 2027 Medio Maratón Puerto de Veracruz?
     a: The 21st edition is dated Sunday January 24, 2027, with the start at 6:00am, before sunrise.
   - q: Where are the start and finish?
-    a: The start is on Bulevar Ávila Camacho in front of Hotel Costa Verde in Boca del Río. The finish is at Universidad Veracruzana, and the route runs through Boca del Río and Veracruz.
+    a: The start is on Bulevar Ávila Camacho in front of Hotel Costa Verde in Boca del Río. The finish is at Universidad Veracruzana's Faculty of Physical Education, and the route runs through Boca del Río and Veracruz.
   - q: Where do runners usually stay?
     a: Most stay in the Boca del Río hotel strip along Bulevar Ávila Camacho, so they can walk to the 6:00am start. The old centre of Veracruz suits a longer stay afterwards.
   - q: What is the weather like for a January race in Veracruz?
@@ -37,6 +37,7 @@ faq:
     a: Fly into Veracruz International Airport (VER) and take a taxi to Boca del Río, or take an ADO bus. The bus from Mexico City takes roughly five to six hours, and ADO also runs from Xalapa and Puebla.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## A start line in the dark
@@ -54,7 +55,7 @@ Bulevar Ávila Camacho is the seafront road that ties them together. It runs fla
 - **Start:** Bulevar Ávila Camacho, in front of Hotel Costa Verde, Boca del Río
 - **Gun time:** 6:00am
 - **Distance:** half marathon, 21.1 km
-- **Finish:** Universidad Veracruzana
+- **Finish:** Universidad Veracruzana's Faculty of Physical Education
 - **Route:** through Boca del Río and Veracruz
 
 ## Racing in norte season
@@ -67,7 +68,7 @@ Runners from the highlands, from Mexico City, Puebla or Xalapa, usually find the
 
 ## How race morning works on the boulevard
 
-Mexican road races of this size follow a familiar rhythm. Runners collect a race kit, usually a bib with timing chip and a commemorative shirt, at an expo or pickup point in the days before. Nobody hands out bibs on the start line at dawn. The organiser publishes registration and kit pickup details through its own channels, and bibs from informal resellers are not valid entries.
+Mexican road races of this size follow a familiar rhythm. Runners must be at least 18 on race day. Regular registration closes at 2pm on Friday, January 22, 2027, or earlier if the race fills up. Kit pickup is on Saturday, January 23, from 9am to 6pm, against official ID and a signed waiver. Nobody hands out bibs on the start line at dawn. The organiser publishes registration and kit pickup details through its own channels, and bibs from informal resellers are not valid entries.
 
 On the morning itself, most runners walk from Boca del Río hotels or arrive by taxi. A 6:00am gun on a main coastal road means the boulevard is given over to the race rather than to cars. Corrals form along the seafront in the half-dark, and warm-ups happen on the sand-dusted pavement and side streets.
 

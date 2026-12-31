@@ -73,7 +73,7 @@ faq:
       rain that can cut roads, and Carnival fills the Quebrada with visitors.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-06'
+updatedDate: '2026-12-31'
 ---
 
 Purmamarca's streets are dirt, its walls are adobe, and nearly every one of them ends at a hill striped like a geology textbook. The Cerro de los Siete Colores rises straight behind the village. Its bands of red, ochre, green, purple and cream come from sediment laid down over millions of years and then tilted on end.
@@ -107,7 +107,7 @@ For the classic view of the whole hill, climb the small rise of Cerro El Porito,
 
 This loop is the best thing to do in Purmamarca on foot. It's about 3 km long.
 
-The Paseo de los Colorados starts at the edge of the village and runs along a dirt track. It winds between rust-red rock formations, cardón cacti and dry gullies, then brings you back into town. It's mostly flat, and most people do it in an hour to ninety minutes with photo stops. You can also drive it, but walking lets you get close to the eroded spires.
+The Paseo de los Colorados starts at the edge of the village and runs along a dirt track. It winds between rust-red rock formations, cardón cacti and dry gullies, then brings you back into town. It's mostly flat, and most people do it in an hour to ninety minutes with photo stops. Visitors' vehicles are banned on the route, so plan to walk it. On foot you also get close to the eroded spires.
 
 Bring water and a hat. There's very little shade, and the sun at this altitude burns quickly even when the air feels cool.
 

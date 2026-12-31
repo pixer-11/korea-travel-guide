@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: cairo-oliver-the-musical-fabrica-theatre
-srcHash: '1fd4996f5801'
+srcHash: '4e09aadc046b'
 title: 'Oliver The Musical (Fabrica Theatre): fechas, entradas y teatro en El Cairo'
 description: Las funciones de Oliver The Musical, producción de la compañía Fabrica, son del 27 al 30 de enero de 2027 en el Theatro Arkan, situado en la Ciudad Sheikh Zayed, al oeste de El Cairo.
 quickAnswer: Las funciones de Oliver The Musical, producción de la compañía Fabrica (Fabrica Theatre), son del 27 al 30 de enero de 2027 en el Theatro Arkan, situado en la Ciudad Sheikh Zayed, al oeste de El Cairo. Fabrica da a conocer en sus canales oficiales las fechas, los horarios de las funciones y los enlaces de venta, y es allí donde figuran los precios de las localidades. Como el Theatro Arkan se encuentra dentro del complejo Arkan Plaza, la mayoría del público llega en coche o en un vehículo de plataforma por el Corredor 26 de Julio (26th of July Corridor).
 faq:
   - q: ¿Cuándo y dónde son las funciones de Oliver The Musical de Fabrica?
-    a: Las funciones son del 27 al 30 de enero de 2027 en el Theatro Arkan, dentro del complejo Arkan Plaza, en la Ciudad Sheikh Zayed, al oeste del centro de El Cairo. Fabrica da a conocer los horarios y los enlaces de venta en sus canales oficiales.
+    a: Las funciones son del 27 al 30 de enero de 2027, todos los días a las 20:00, en el Theatro Arkan, dentro del complejo Arkan Plaza, en la Ciudad Sheikh Zayed, al oeste del centro de El Cairo. La obra se representa en árabe. Fabrica da a conocer los horarios y los enlaces de venta en sus canales oficiales.
   - q: ¿Cómo se llega al Theatro Arkan desde el centro de El Cairo?
     a: El metro de El Cairo no llega a Sheikh Zayed, de modo que casi todo el mundo va en coche propio o recurre a Uber o Careem, siempre por el Corredor 26 de Julio. Entre semana, por la tarde, el tráfico en dirección oeste es muy denso, y los cairotas cuentan con más tiempo para el trayecto.
   - q: ¿Dónde se consultan los precios de las entradas y los planos de la sala?

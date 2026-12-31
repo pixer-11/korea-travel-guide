@@ -37,14 +37,14 @@ faq:
     a: The Cerro de los Ángeles is a hill east of central Getafe with the Monument to the Sacred Heart and views towards Madrid. In the town centre you'll find the Catedral de Santa María Magdalena.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## A winter half on Madrid's southern edge
 
 This race belongs to Getafe, not Madrid. The city sits about 13 km south of Puerta del Sol and is its own municipality. It has a university campus, an Airbus plant, a cathedral and a football club in La Liga.
 
-The half marathon is very much a local institution. The 27th edition carries two names. Locally it is the Media Maratón Nacional Ciudad de Getafe, and some listings use Media Maratón Internacional Ciudad de Getafe. Both refer to the same race over the standard half distance.
+The half marathon is very much a local institution. The 27th edition carries two names. Locally it is the Media Maratón Nacional Ciudad de Getafe, also known as the Media Maratón Internacional Ciudad de Getafe. Both refer to the same race over the standard half distance.
 
 ## The 2027 edition: date, start and distance
 
@@ -57,7 +57,7 @@ The basics fit in a few lines:
 - **Start:** Avenida Juan de Borbón
 - **Race hub:** Estadio Juan de la Cierva
 
-You won't find an entry fee here. The amount and the details of bib collection appear on the race's registration page. In Spanish, bib collection is the *recogida de dorsales*, and that is the phrase to search for.
+Runners must be at least 18 on race day. Registration closes at midnight as January 26, 2027 begins, or when entries reach 6,000. In Spanish, bib collection is the *recogida de dorsales*, and that is the phrase to search for. Collection is at Pabellón Felipe Reyes, Avenida de España 63, on January 29 and 30 from 10am to 8pm. Only runners living outside the Community of Madrid can collect on January 31, from 8:15am to 10am at Polideportivo Juan de la Cierva. Runners need their registration confirmation or national identity card.
 
 ## Estadio Juan de la Cierva and the Avenida Juan de Borbón start
 

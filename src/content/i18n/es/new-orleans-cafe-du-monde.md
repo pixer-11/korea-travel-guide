@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: new-orleans-cafe-du-monde
-srcHash: '0040fab3b7bb'
+srcHash: '0d89d534869c'
 title: 'Cafe Du Monde: Guía de viaje de Nueva Orleans'
-description: Cafe Du Monde, en 800 Decatur St, en el Barrio Francés (French Quarter), es el puesto original de beignets y café con achicoria de Nueva Orleans, abierto todos los días desde las 7:15am (hasta las 11pm la mayoría de las noches, medianoche los viernes y sábados).
-quickAnswer: Cafe Du Monde, en 800 Decatur St, en el Barrio Francés (French Quarter), es el puesto original de beignets y café con achicoria de Nueva Orleans, abierto todos los días desde las 7:15am (hasta las 11pm la mayoría de las noches, medianoche los viernes y sábados). Casi siempre está lleno, así que los momentos más tranquilos son justo a la apertura o en una tarde de entre semana entre el ajetreo del almuerzo y la cena; el resto del tiempo hay que esperar fila, sobre todo las mañanas de fin de semana.
+description: Cafe Du Monde, en 800 Decatur St, en el Barrio Francés (French Quarter), es el puesto original de beignets y café con achicoria de Nueva Orleans. Abre todos los días a las 7am y cierra a las 11pm la mayoría de las noches y a medianoche los viernes y sábados.
+quickAnswer: Cafe Du Monde, en 800 Decatur St, en el Barrio Francés (French Quarter), es el puesto original de beignets y café con achicoria de Nueva Orleans. Abre todos los días a las 7am y cierra a las 11pm la mayoría de las noches y a medianoche los viernes y sábados. Casi siempre está lleno, así que los momentos más tranquilos son justo a la apertura o en una tarde de entre semana entre el ajetreo del almuerzo y la cena; el resto del tiempo hay que esperar fila, sobre todo las mañanas de fin de semana.
 faq:
   - q: ¿Cuál es el horario de Cafe Du Monde?
-    a: Abre todos los días a las 7:15am y cierra a las 11pm de domingo a jueves, permaneciendo abierto hasta la medianoche los viernes y sábados.
+    a: Abre todos los días a las 7am y cierra a las 11pm de domingo a jueves y a medianoche los viernes y sábados.
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
     a: Ve justo a la apertura en un día de entre semana, o durante la calma de media tarde entre el almuerzo y la cena. Las mañanas de fin de semana, especialmente cerca del horario de brunch, traen las filas más largas.
   - q: ¿Cuánto cuesta?
@@ -26,7 +26,7 @@ No es discreto, no es tranquilo y no es ningún secreto: es una de las cafeterí
 
 ## Cómo llegar
 
-La cafetería está en 800 Decatur Street, justo enfrente de Jackson Square y a poca distancia a pie de las torres de la Catedral de San Luis (St. Louis Cathedral) que aparecen en la mayoría de las postales del Barrio Francés (French Quarter). Si vienes desde el Distrito Comercial Central (Central Business District), el tranvía RTA Riverfront te deja en la parada French Market, a dos minutos a pie. Caminando, son unos quince minutos desde Canal Street a través de la retícula de balcones y tiendas de antigüedades del Barrio.
+La cafetería está en 800 Decatur Street, justo enfrente de Jackson Square y a poca distancia a pie de las torres de la Catedral de San Luis (St. Louis Cathedral) que aparecen en la mayoría de las postales del Barrio Francés (French Quarter). Si vienes desde el Distrito Comercial Central (Central Business District), el tranvía RTA Riverfront te deja en la parada Dumaine, a dos minutos a pie. Caminando, son unos quince minutos desde Canal Street a través de la retícula de balcones y tiendas de antigüedades del Barrio.
 
 Los servicios de transporte privado y los taxis pueden dejarte en el borde de la zona peatonal cerca del French Market; el estacionamiento dentro del Barrio es escaso y caro, así que planea caminar el último tramo sin importar cómo llegues.
 
@@ -50,7 +50,7 @@ Es ruidoso, comunitario y abiertamente turístico, pero eso forma parte del espe
 
 ## Cómo visitarlo como un local
 
-Puedes pedir en el mostrador o dejar que un mesero te atienda en la mesa; ambas opciones funcionan, y dejar propina en efectivo por el servicio de mesa es costumbre y se aprecia. Se puede pagar en efectivo o con tarjeta, aunque lo habitual es dejar la propina en efectivo directamente sobre la mesa, incluso si pagas la cuenta con tarjeta.
+Pide en el mostrador o deja que un mesero te tome el pedido en la mesa. Dejar propina en efectivo por el servicio de mesa es habitual y los meseros lo agradecen. Se puede pagar en efectivo o con tarjeta, aunque lo habitual es dejar la propina en efectivo directamente sobre la mesa, incluso si pagas la cuenta con tarjeta.
 
 Como este lugar está realmente lleno la mayor parte del tiempo, lo más inteligente es asumir la espera como parte de la experiencia en lugar de luchar contra ella: si la fila para sentarse es larga, pide para llevar en la ventanilla y come de pie en el borde de la plaza.
 

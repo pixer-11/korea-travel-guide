@@ -30,23 +30,14 @@ gallery:
 place:
   id: ChIJ_7ZXHuFx5kcRs1LnTeCsOBM
   name: Shakespeare and Company
-  address: '37 Rue de la Bûcherie, 75005 Paris, France'
+  address: 37 Rue de la Bûcherie, 75005 Paris, France
   rating: 4.6
   userRatingsTotal: 26124
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=1385046964796084915&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=1385046964796084915&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 48.8525632
   lng: 2.3471303
   phone: +33 1 43 25 40 93
-  openingHours:
-    - 'Monday: 10:00 AM – 8:00 PM'
-    - 'Tuesday: 10:00 AM – 8:00 PM'
-    - 'Wednesday: 10:00 AM – 8:00 PM'
-    - 'Thursday: 10:00 AM – 8:00 PM'
-    - 'Friday: 10:00 AM – 8:00 PM'
-    - 'Saturday: 10:00 AM – 8:00 PM'
-    - 'Sunday: 12:00 – 7:00 PM'
   busyness:
     updated: 2026-11-16T00:00:00.000Z
     weekdayQuiet:
@@ -64,6 +55,15 @@ place:
       - 18
       - 19
     venueId: ven_4d424f734365546e4c317352636b3578467548585a375f4a496843
+  openingHours:
+    - 'Monday: 10:00 AM – 8:00 PM'
+    - 'Tuesday: 10:00 AM – 8:00 PM'
+    - 'Wednesday: 10:00 AM – 8:00 PM'
+    - 'Thursday: 10:00 AM – 9:00 PM'
+    - 'Friday: 10:00 AM – 9:00 PM'
+    - 'Saturday: 10:00 AM – 9:00 PM'
+    - 'Sunday: 12:00 PM – 7:00 PM'
+  hoursSource: https://www.shakespeareandcompany.com/prepare-your-visit
 tags:
   - paris
   - bookshop
@@ -75,18 +75,18 @@ quickAnswer: >-
   busiest and a queue often forms outside.
 faq:
   - q: When is the quietest time to visit Shakespeare and Company?
-    a: On weekdays, it's typically quietest between 10am and 12pm. On Saturday it's 10am–11am. Weekend afternoons from 1pm to 8pm are the busiest, and Sunday doesn't open until noon, so a weekday morning is your best bet.
+    a: On weekdays, it's typically quietest between 10am and 12pm. On Saturday it's 10am–11am. The busiest hours are from 1pm to 8pm on Saturday and from 1pm to 7pm on Sunday, so a weekday morning is your best bet.
   - q: How do I get to Shakespeare and Company?
     a: The address is 37 Rue de la Bûcherie, 75005 Paris. The nearest stops are Saint-Michel (Metro Line 4), Saint-Michel Notre-Dame (RER B and C) and Maubert–Mutualité (Metro Line 10). Each is a few minutes' walk away.
   - q: What are the opening hours?
-    a: It opens 10am–8pm Monday to Saturday and 12pm–7pm on Sunday. Check the shop's website before you go, as hours can change on holidays.
+    a: It opens from 10am to 8pm Monday to Wednesday, from 10am to 9pm Thursday to Saturday and from noon to 7pm on Sunday. Author events can mean an early closure. Check the shop's website before you go, as hours can change on holidays.
   - q: Can I take photos inside?
     a: Signs inside ask visitors not to take photos. Take your pictures of the shopfront outside instead. If you buy a book, ask at the till to have it stamped with the shop's stamp.
   - q: What else is nearby?
     a: Square René Viviani is right next door. It has a locust tree planted in 1601 and a view of Notre-Dame, which is just across the Pont au Double. The riverside bouquinistes and the Latin Quarter lanes around Rue de la Huchette are also a short walk away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-16'
+updatedDate: '2026-12-31'
 ---
 
 ## A green front on the quai
@@ -99,9 +99,9 @@ Outside, racks and tables of books spill onto the pavement. Inside, the ceilings
 
 George Whitman, an American, opened the shop in 1951 and stocked it with new and used English-language books. In 1964 he renamed it Shakespeare and Company, after Sylvia Beach's original bookshop on Rue de l'Odéon. Hemingway and Fitzgerald were regulars at Beach's shop, and in 1922 she published Joyce's *Ulysses*.
 
-Whitman's shop built its own legend. For decades, travelling writers known as Tumbleweeds have slept on narrow beds tucked between the shelves. In return they help out in the shop, read daily and write a one-page autobiography. His daughter, Sylvia Whitman, now runs the shop and keeps the tradition going.
+Whitman's shop built its own legend. For decades, travelling writers known as Tumbleweeds slept on narrow beds tucked between the shelves. Today's residents stay in a private studio in the bookshop building, help with weekly events and submit an autobiography. His daughter, Sylvia Whitman, now runs the shop and keeps the tradition going.
 
-This is not a quiet find. It is one of the most-reviewed bookshops in the world, and on a busy afternoon you'll feel it.
+This is not a quiet find. On a busy afternoon, the narrow passages fill quickly.
 
 ## Upstairs, where people slow down
 
@@ -111,14 +111,14 @@ Over one doorway is a line Whitman made the shop's motto: "Be not inhospitable t
 
 ## Timing your visit around the queue
 
-Current hours are 10am–8pm Monday to Saturday. On Sunday the shop opens at 12pm and closes at 7pm. Check the shop's website before you go, because hours can change around holidays.
+The shop opens from 10am to 8pm Monday to Wednesday and from 10am to 9pm Thursday to Saturday. On Sunday the shop opens at 12pm and closes at 7pm. Check the shop's website before you go, because hours can change around holidays and author events can mean an early closure.
 
-Crowd forecasts make the timing clear:
+Here's when to visit:
 
 - **Weekdays:** quietest between 10am and 12pm, so go right at opening.
 - **Saturday:** quietest between 10am and 11am.
-- **Weekend afternoons:** busiest from 1pm to 8pm. Avoid this window if you can.
-- **Sunday:** doors don't open until noon, so the whole day falls inside the busy weekend stretch.
+- **Weekend afternoons** are busiest from 1pm to 8pm on Saturday and from 1pm to 7pm on Sunday. Avoid these hours if you can.
+- **Sunday:** doors open at noon, giving you an hour before the busiest stretch begins at 1pm.
 
 Allow 30–45 minutes for browsing, longer if you settle in upstairs. In the evenings the shop often hosts readings and author talks, and the website lists them. Popular events can need advance booking.
 
@@ -129,7 +129,7 @@ The quickest route is Saint-Michel station on Metro Line 4, or Saint-Michel Notr
 How visiting works here:
 
 - **The queue:** when the shop fills up, staff hold people at the door and let them in as others leave. The line moves steadily, so don't give up on it.
-- **Bags:** large backpacks are awkward in the passages. Wear yours on your front or travel light.
+- **Bags** must be small. Hiking backpacks and large luggage aren't allowed, and staff generally refuse items measuring more than 40 cm in any direction. The shop has no luggage storage.
 - **Photos:** signs inside ask visitors not to take pictures. Take your photos of the shopfront outside and keep your phone away among the shelves.
 - **The stamp:** ask at the till and they'll stamp your book with the Shakespeare and Company stamp. That's the souvenir most visitors take home, and it's far better than a photo.
 - **Paying:** cards are accepted at the till. Staff speak English, though a "bonjour" when you walk in is still polite in Paris.

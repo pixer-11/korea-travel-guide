@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: bulacan-iu-world-tour-manila
-srcHash: '1d0e559e88b5'
+srcHash: '0b7cf3809c85'
 title: IU世界巡演马尼拉站：日期、门票与场馆（布拉干）
 description: IU世界巡演马尼拉站的日程为2027年1月30日和31日，地点为布拉干省的菲律宾体育场，两晚演出均由PULP Live World主办。
 quickAnswer: IU世界巡演马尼拉站的日程为2027年1月30日和31日，地点为布拉干省的菲律宾体育场（Philippine Sports Stadium），两晚演出均由PULP Live World主办。体育场位于博卡韦（Bocaue）的Ciudad de Victoria园区，在马尼拉大都会以北约30公里处，紧邻北吕宋高速公路（NLEX）。园区不通火车，大多数歌迷选择自驾、打Grab或乘坐包车前往。
@@ -9,7 +9,7 @@ faq:
   - q: IU世界巡演马尼拉站的时间和地点是？
     a: 共有两场演唱会，日期为2027年1月30日和1月31日，地点均为布拉干省博卡韦Ciudad de Victoria园区内的菲律宾体育场，由PULP Live World主办。
   - q: 票务由谁负责？
-    a: 两场演出均由PULP Live World主办，票务也由其负责。
+    a: 两场演出的主办方均为PULP Live World，售票渠道为pulptickets.com和SM Ticketmaster售票网点。
   - q: 从马尼拉怎么去菲律宾体育场？
     a: 所有人都走北吕宋高速公路，从Ciudad de Victoria互通立交下高速。园区不通火车，所以歌迷会选择包车、Grab或私家车。
   - q: 从马尼拉大都会出发要多久？
@@ -22,7 +22,7 @@ faq:
 
 韩国歌手、演员IU（本名李知恩）在2027年世界巡演中安排了两场菲律宾演唱会，日期为2027年1月30日和1月31日，地点均为布拉干省的菲律宾体育场。
 
-两晚演出均由PULP Live World主办，票务也由其负责。这家马尼拉主办方在菲律宾操办过许多大型K-pop及国际艺人演唱会。
+演出主办方为PULP Live World，两晚的售票渠道均为pulptickets.com和SM Ticketmaster售票网点。这家马尼拉主办方在菲律宾操办过许多大型K-pop及国际艺人演唱会。
 
 从《Good Day》《Palette》到《Blueming》《Love wins all》，IU的作品跨度很大。也正因如此，台下既有自2008年出道起一路追随她的老粉丝，也有通过《德鲁纳酒店》等韩剧认识她的新粉丝。
 
@@ -30,7 +30,7 @@ faq:
 
 这座场馆是一座足球场，坐落在横跨博卡韦与圣玛丽亚（Santa Maria）两地的大型园区Ciudad de Victoria内，紧挨着菲律宾竞技场（Philippine Arena）。这座穹顶室内竞技场由基督会（Iglesia ni Cristo）兴建，与体育场共用同一片场地和进出道路。
 
-体育场演唱会通常把舞台和内场区搭在草坪上，两侧则是层层升高的看台。球场没有顶棚，内场观众头顶就是夜空。1月正值吕宋岛旱季，夜晚往往是一年中最凉爽的时候。
+体育场演唱会通常把舞台和内场区搭在草坪上，两侧则是层层升高的看台。球场没有顶棚，内场座位就在夜空下。两场演唱会均为全坐席。1月正值吕宋岛旱季，夜晚往往是一年中最凉爽的时候。
 
 ## 从马尼拉前往博卡韦
 

@@ -1,6 +1,6 @@
 ---
 title: '1VERSE 2nd World Tour (Europe): Dates, Tickets & Venue (Berlin)'
-description: The Berlin date of the 1VERSE 2nd World Tour (Europe) is Tuesday, January 26, 2027, and the organiser publishes the venue and ticket links on its official site.
+description: The Berlin date of the 1VERSE 2nd World Tour (Europe) is Tuesday, January 26, 2027, at SO36, Oranienstraße 190, Berlin.
 country: Germany
 region: Berlin
 category: event
@@ -9,7 +9,7 @@ eventStartDate: '2027-01-26'
 eventEndDate: '2027-01-26'
 eventVerifiedOn: '2026-12-13'
 eventRecurring: false
-eventVenue: TBA
+eventVenue: SO36, Oranienstraße 190, 10999 Berlin
 eventPerformer:
   name: 1VERSE
   kind: group
@@ -26,12 +26,12 @@ gallery: []
 tags:
   - berlin
   - event
-quickAnswer: The Berlin date of the 1VERSE 2nd World Tour (Europe) is Tuesday, January 26, 2027, and the organiser publishes the venue and ticket links on its official site. The Berlin show sits in the same window as the tour's Frankfurt and Munich dates. Fans usually travel around the city on BVG trains and night buses.
+quickAnswer: The Berlin date of the 1VERSE 2nd World Tour (Europe) is Tuesday, January 26, 2027, at SO36, Oranienstraße 190, Berlin. The Berlin show sits in the same window as the tour's Frankfurt and Munich dates. Fans usually travel around the city on BVG trains and night buses.
 faq:
   - q: When is 1VERSE's Berlin concert?
-    a: The Berlin date of the 1VERSE 2nd World Tour (Europe) is Tuesday, January 26, 2027.
+    a: The Berlin date of the 1VERSE 2nd World Tour (Europe) is Tuesday, January 26, 2027. Doors are at 6pm and the concert is at 7pm.
   - q: Where are the venue and ticket details published?
-    a: The organiser publishes the venue, door times and ticket links on its official site. The prices and seating plan are there too.
+    a: The venue is SO36, Oranienstraße 190, 10999 Berlin, in Kreuzberg, and tickets are sold through its official shop.
   - q: Which other European cities are on the leg?
     a: The European leg also includes Frankfurt and Munich, in the same window as Berlin. ICE trains from Berlin Hauptbahnhof reach both cities in roughly four hours.
   - q: How do fans get home after a Tuesday-night show?
@@ -42,6 +42,7 @@ aiGenerated: true
 draft: false
 eventOffers:
   url: https://www.so36.com/produkte/100495-tickets-1verse-2nd-world-tour-so36-berlin-am-26-01-2027
+updatedDate: '2026-12-31'
 ---
 
 ## A Tuesday in January, mid-tour
@@ -52,7 +53,7 @@ Late January in Berlin is cold and short on light. The sky is dark by late after
 
 ## Tickets, venue and where the details live
 
-The organiser publishes the venue, door times and ticket links on its official site. Ticket prices and the seating plan are also available on the organiser's site.
+The venue is SO36, Oranienstraße 190, 10999 Berlin, in Kreuzberg, and tickets are sold through its official shop. Doors are at 6pm and the concert is at 7pm.
 
 Berlin has several kinds of venue for international pop acts. There are mid-sized concert halls in Friedrichshain and Kreuzberg, and there is the large arena on the Spree beside the East Side Gallery. Each one has its own entry rules, and its website sets out bag sizes and what can come inside.
 

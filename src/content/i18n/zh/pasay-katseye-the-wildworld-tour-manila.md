@@ -1,13 +1,13 @@
 ---
 lang: zh
 slug: pasay-katseye-the-wildworld-tour-manila
-srcHash: '7ebd09519fac'
+srcHash: '92c1769455f2'
 title: KATSEYE「THE WILDWORLD TOUR」马尼拉站：日期、门票与场馆（帕赛市）
 description: KATSEYE「THE WILDWORLD TOUR」马尼拉站共两晚，日程为2027年1月29日和30日，地点是帕赛市的SM亚洲商城体育馆。
-quickAnswer: KATSEYE「THE WILDWORLD TOUR」马尼拉站共两晚，日程为2027年1月29日和30日，地点是帕赛市的SM亚洲商城体育馆（SM Mall of Asia Arena）。本次演出的主办方是Live Nation Philippines，演出日期和购票链接都发布在其官网上。首晚门票已经售罄，1月30日这一场是Live Nation Philippines加开的第二晚。
+quickAnswer: KATSEYE「THE WILDWORLD TOUR」马尼拉站共两晚，日程为2027年1月29日和30日，地点是帕赛市的SM亚洲商城体育馆（SM Mall of Asia Arena）。本次演出的主办方是Live Nation Philippines，演出日期和购票链接都发布在其官网上。Live Nation Philippines加开了第二晚的演出，日期为1月30日。
 faq:
   - q: KATSEYE的WILDWORLD巡演马尼拉站在什么时候？
-    a: 马尼拉站的日程为2027年1月29日和30日，两场都在帕赛市的SM亚洲商城体育馆举行。首晚门票已经售罄，1月30日是Live Nation Philippines加开的第二晚。
+    a: 马尼拉站的日程为2027年1月29日和30日，两场都在帕赛市的SM亚洲商城体育馆举行。1月30日是Live Nation Philippines加开的第二晚。
   - q: 门票在哪里出售？
     a: 主办方Live Nation Philippines在其官网上发布演出日期和购票链接。由于重复票问题众所周知，购买转售票的粉丝通常只认官方渠道。
   - q: 怎样前往SM亚洲商城体育馆？
@@ -26,7 +26,7 @@ KATSEYE是HYBE与格芬唱片（Geffen Records）合作打造的全球女子组�
 
 ## 门票与加场
 
-两场演出均由Live Nation Philippines主办，演出日期和购票链接都发布在其官网上。1月29日场的门票已经售罄，为满足需求，Live Nation Philippines加开了1月30日作为第二晚。
+两场演出均由Live Nation Philippines主办，演出日期和购票链接都发布在其官网上。为满足需求，Live Nation Philippines加开了第二晚的演出，日期为1月30日。SVIP站席区10至17岁的观众和座席区6至17岁的观众须由持票成年人陪同。
 
 马尼拉的大型演出常有人在社交媒体上转售门票。购买二手票的粉丝通常只认官方渠道，因为在体育馆检票口，转让票或重复票引发的麻烦屡见不鲜。
 

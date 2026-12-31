@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: getafe-getafe-half-marathon-media-maraton-nacional-ciudad-de-getafe
-srcHash: '9ac1f5aed2cc'
+srcHash: 'd3958f638502'
 title: '헤타페 하프 마라톤(Media Maratón Nacional Ciudad de Getafe): 일정, 참가 신청, 장소 (헤타페)'
 description: 헤타페 하프 마라톤(Media Maratón Nacional Ciudad de Getafe)은 마드리드 바로 남쪽에 있는 도시 헤타페의 도로를 달리는 21.097km 레이스입니다.
 quickAnswer: 헤타페 하프 마라톤(Media Maratón Nacional Ciudad de Getafe)은 마드리드 바로 남쪽에 있는 도시 헤타페의 도로를 달리는 21.097km 레이스입니다. 제27회 대회 일정은 2027년 1월 31일 일요일입니다. 출발 시각은 오전 10시 30분이고, 출발 지점은 후안 데 라 시에르바 경기장(Estadio Juan de la Cierva) 옆 후안 데 보르본 대로(Avenida Juan de Borbón)입니다. 마드리드에서 오는 주자 대부분은 세르카니아스 C-4호선이나 메트로 12호선을 이용합니다.
@@ -22,7 +22,7 @@ faq:
 
 이 대회의 주인은 마드리드가 아니라 헤타페입니다. 헤타페는 푸에르타 델 솔(Puerta del Sol)에서 남쪽으로 약 13km 떨어져 있으며, 마드리드와는 별개의 기초자치단체입니다. 대학 캠퍼스와 에어버스 공장, 대성당이 있고 라리가 소속 축구 클럽의 연고지이기도 합니다.
 
-이 하프 마라톤은 지역에 깊이 뿌리내린 행사입니다. 27회째를 맞는 이번 대회는 이름이 두 가지입니다. 현지에서는 Media Maratón Nacional Ciudad de Getafe라고 부르지만, 일부 대회 목록에는 Media Maratón Internacional Ciudad de Getafe라는 이름으로 올라 있습니다. 둘 다 표준 하프 거리를 달리는 같은 대회입니다.
+이 하프 마라톤은 지역에 깊이 뿌리내린 행사입니다. 27회째를 맞는 이번 대회는 이름이 두 가지입니다. 현지에서는 Media Maratón Nacional Ciudad de Getafe라고 부르며, Media Maratón Internacional Ciudad de Getafe라는 이름으로도 알려져 있습니다. 둘 다 표준 하프 거리를 달리는 같은 대회입니다.
 
 ## 2027년 대회의 날짜와 출발 지점, 거리
 
@@ -35,7 +35,7 @@ faq:
 - **출발 지점:** 후안 데 보르본 대로
 - **대회 본부:** 후안 데 라 시에르바 경기장
 
-참가비는 이 글에 싣지 않았습니다. 참가비와 배번 수령에 관한 세부 사항은 대회 참가 신청 페이지에 나와 있습니다. 배번 수령을 스페인어로는 *recogida de dorsales*(레코히다 데 도르살레스)라고 하니 이 표현으로 검색하면 됩니다.
+참가자는 대회 당일 기준 만 18세 이상이어야 합니다. 참가 신청 마감은 2027년 1월 26일 0시이며, 그 전에 신청자가 6,000명에 이르면 조기 마감입니다. 배번 수령을 스페인어로는 *recogida de dorsales*(레코히다 데 도르살레스)라고 하니 이 표현으로 검색하면 됩니다. 배번 수령 장소는 펠리페 레예스 체육관(Pabellón Felipe Reyes, Avenida de España 63)이며, 수령 시간은 1월 29일과 30일 오전 10시부터 오후 8시까지입니다. 1월 31일에는 마드리드 자치주 밖에 거주하는 참가자만 오전 8시 15분부터 10시까지 후안 데 라 시에르바 종합운동장(Polideportivo Juan de la Cierva)에서 받을 수 있습니다. 수령 시 참가 신청 확인서나 국민신분증(DNI)이 필요합니다.
 
 ## 후안 데 라 시에르바 경기장과 후안 데 보르본 대로 출발선
 

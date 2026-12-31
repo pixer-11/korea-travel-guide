@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: pasay-katseye-the-wildworld-tour-manila
-srcHash: '7ebd09519fac'
+srcHash: '92c1769455f2'
 title: 'KATSEYE: THE WILDWORLD TOUR en Manila: fechas, entradas y recinto (Pasay)'
 description: 'KATSEYE: THE WILDWORLD TOUR llega a Manila con dos noches en el SM Mall of Asia Arena de Pasay, el 29 y el 30 de enero de 2027.'
-quickAnswer: 'KATSEYE: THE WILDWORLD TOUR en Manila consta de dos noches, el 29 y el 30 de enero de 2027, ambas en el SM Mall of Asia Arena de Pasay. La organización corre a cargo de Live Nation Philippines, que publica en su web oficial las fechas y los enlaces de venta. Como las entradas de la primera noche se agotaron, Live Nation Philippines añadió una segunda fecha: el 30 de enero.'
+quickAnswer: 'KATSEYE: THE WILDWORLD TOUR en Manila consta de dos noches, el 29 y el 30 de enero de 2027, ambas en el SM Mall of Asia Arena de Pasay. La organización corre a cargo de Live Nation Philippines, que publica en su web oficial las fechas y los enlaces de venta. Live Nation Philippines añadió el 30 de enero como segunda noche.'
 faq:
   - q: ¿Cuándo pasa por Manila la gira WILDWORLD de KATSEYE?
-    a: Las fechas en Manila son el 29 y el 30 de enero de 2027, ambas en el SM Mall of Asia Arena de Pasay. Las entradas de la primera noche se agotaron, y el 30 de enero es la segunda fecha que añadió Live Nation Philippines.
+    a: Las fechas en Manila son el 29 y el 30 de enero de 2027, ambas en el SM Mall of Asia Arena de Pasay. El 30 de enero es la segunda fecha que añadió Live Nation Philippines.
   - q: ¿Dónde se venden las entradas?
     a: Live Nation Philippines, la empresa organizadora, publica en su web oficial las fechas y los enlaces de venta. Quienes compran en reventa suelen limitarse a los canales oficiales, ya que las entradas duplicadas son un problema conocido.
   - q: ¿Cómo se llega al SM Mall of Asia Arena?
@@ -26,7 +26,7 @@ KATSEYE es un grupo femenino internacional nacido de la colaboración entre HYBE
 
 ## Entradas y fecha adicional
 
-Live Nation Philippines promueve ambos conciertos y publica en su web oficial las fechas y los enlaces de venta. Las entradas para el 29 de enero están agotadas, por lo que Live Nation Philippines sumó una segunda noche, el 30 de enero, para atender la demanda.
+Live Nation Philippines promueve ambos conciertos y publica en su web oficial las fechas y los enlaces de venta. Live Nation Philippines sumó una segunda noche, el 30 de enero, para atender la demanda. Los fans de 10 a 17 años en la zona de pie SVIP y los de 6 a 17 años en las zonas con asiento deben ir acompañados de un adulto con entrada.
 
 En los grandes conciertos de Manila, la reventa a través de redes sociales es habitual. Quienes compran de segunda mano suelen limitarse al canal oficial, porque en los accesos de los recintos son frecuentes los problemas con entradas transferidas o duplicadas.
 

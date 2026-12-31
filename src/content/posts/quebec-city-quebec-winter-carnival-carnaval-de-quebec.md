@@ -29,11 +29,11 @@ tags:
 quickAnswer: The Quebec Winter Carnival (Carnaval de Québec) runs from February 5 to 14, 2027 in Quebec City. This is its 73rd edition, centred on the Plains of Abraham and the Parliament Building just outside the walls of Old Quebec. Entry to the main sites works through the Bonhomme effigy, a small pass you clip to your coat. Ice sculptures, night parades and the snowman mascot Bonhomme Carnaval fill the ten days.
 faq:
   - q: When is the Quebec Winter Carnival 2027?
-    a: The 73rd Carnaval de Québec runs from February 5 to 14, 2027 in Quebec City.
+    a: The 73rd Carnaval de Québec runs from February 5 to 14, 2027 in Quebec City. The official sites open from 5pm to 11pm on February 5, from 10am to 11pm on February 6 and 13, and from 10am to 9pm on February 7. They open from noon to 9pm on February 8–11, from noon to 11pm on February 12 and from 10am to 6pm on February 14.
   - q: Where is the carnival held?
     a: The main sites are on the Upper Town plateau around the Plains of Abraham, with the Ice Palace usually near the Parliament Building on Grande Allée. Both are a short walk from Old Quebec through Porte Saint-Louis. Parades and the ice canoe race on the St. Lawrence take place elsewhere in the city.
   - q: What is the Bonhomme effigy?
-    a: 'It''s the carnival''s admission pass: a small plastic figure of Bonhomme that clips to your coat and gets you into the paid sites for the whole festival. The official Carnaval de Québec website lists where to buy it and the current price.'
+    a: 'It''s the carnival''s admission pass: a small plastic figure of Bonhomme that clips to your coat and gets you into the paid sites for the whole festival. Children aged 12 and under can enter the official sites without an effigy.'
   - q: How long do visitors usually spend at the carnival?
     a: Most spend two or three days. They see one evening parade, visit the ice sculptures and the Ice Palace in daylight, and fit in time for Old Quebec.
   - q: How cold is it, and what do people wear?
@@ -41,6 +41,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+updatedDate: '2026-12-31'
 ---
 
 ## Ten days of Bonhomme
@@ -66,7 +67,7 @@ Out-of-town visitors usually arrive through Jean Lesage International Airport or
 
 ## Tickets: the effigy on your coat
 
-Carnival tickets aren't paper. The pass is the **Bonhomme effigy**, a small plastic figure of the mascot that clips onto your jacket. It lets you into the paid sites for the whole festival, and staff check that it's visible as you walk in.
+Carnival tickets aren't paper. The pass is the **Bonhomme effigy**, a small plastic figure of the mascot that clips onto your jacket. It lets you into the paid sites for the whole festival, and staff check that it's visible as you walk in. Children aged 12 and under don't need one. Large camping-style backpacks are banned from Carnival sites.
 
 The Carnaval de Québec organisation publishes the dates, site maps, programme and where to buy effigies on its official website. The price appears there too. Some outdoor events, including the parades along public streets, are open to everyone, effigy or not.
 

@@ -28,7 +28,7 @@ tags:
 quickAnswer: Oliver The Musical (Fabrica Theatre) plays Theatro Arkan in Sheikh Zayed City, west Cairo, from January 27 to 30, 2027, with Fabrica as the producing company. Fabrica publishes the dates, performance times and ticket links on its official channels, and that is where seat prices are posted. Theatro Arkan sits inside the Arkan Plaza complex, so most theatregoers come by car or ride-hail along the 26th of July Corridor.
 faq:
   - q: When and where is Oliver The Musical by Fabrica playing?
-    a: It runs from January 27 to 30, 2027, at Theatro Arkan, inside the Arkan Plaza complex in Sheikh Zayed City, west of central Cairo. Fabrica publishes performance times and ticket links on its official channels.
+    a: It runs from January 27 to 30, 2027, at 8pm each evening at Theatro Arkan, inside the Arkan Plaza complex in Sheikh Zayed City, west of central Cairo. The production is in Arabic. Fabrica publishes performance times and ticket links on its official channels.
   - q: How do I get to Theatro Arkan from central Cairo?
     a: The Cairo Metro does not reach Sheikh Zayed, so most people take Uber or Careem, or drive, along the 26th of July Corridor. Weekday evening traffic heading west is heavy, so locals allow extra time for the journey.
   - q: Where are ticket prices and seating plans listed?
@@ -40,6 +40,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-13'
+updatedDate: '2026-12-31'
 ---
 
 ## Four nights of Dickens in west Cairo

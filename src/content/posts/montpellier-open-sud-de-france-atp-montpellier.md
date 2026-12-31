@@ -1,6 +1,6 @@
 ---
-title: 'Open Sud de France (ATP Montpellier): Dates, Tickets & Venue (Montpellier)'
-description: The Open Sud de France (ATP Montpellier) 2027 dates are January 31–February 7, 2027, and the venue is the Sud de France Arena in Pérols, on Montpellier's south-eastern edge.
+title: 'Open Occitanie (ATP Montpellier): Dates, Tickets & Venue (Montpellier)'
+description: The Open Occitanie (ATP Montpellier) 2027 dates are January 31–February 7, 2027, and the venue is the Sud de France Arena in Pérols, on Montpellier's south-eastern edge.
 country: France
 region: Montpellier
 category: event
@@ -23,27 +23,33 @@ gallery: []
 tags:
   - montpellier
   - event
-quickAnswer: The Open Sud de France (ATP Montpellier) 2027 dates are January 31–February 7, 2027, and the venue is the Sud de France Arena in Pérols, on Montpellier's south-eastern edge. Tickets and the schedule sit on the ATP's tournament page at atptour.com. Fans usually ride tram line 3 to the Parc Expo stop, a short walk from the arena doors.
+quickAnswer: The Open Occitanie (ATP Montpellier) 2027 dates are January 31–February 7, 2027, and the venue is the Sud de France Arena in Pérols, on Montpellier's south-eastern edge. The tournament programme and day tickets are at openoccitanie.com. Fans usually ride tram line 3 to the Parc Expo stop, a short walk from the arena doors.
 faq:
-  - q: When is the Open Sud de France 2027?
-    a: The 2027 dates are January 31–February 7, 2027. The final is on the closing Sunday, February 7.
+  - q: When is the Open Occitanie 2027?
+    a: The 2027 dates are January 31–February 7, 2027. On Sunday, February 7, the doubles final starts at 12:30pm and the singles final at 3pm.
   - q: Where is the Sud de France Arena and how do I get there?
     a: The arena is in Pérols, beside the Parc des Expositions on Montpellier's south-eastern edge. Most fans take tram line 3 from the city centre to the Parc Expo stop, then walk a short distance across the exhibition grounds.
   - q: Where are tickets and the order of play published?
-    a: The ATP's tournament page for Montpellier at atptour.com carries the schedule, results and ticket links. Day and evening sessions are sold separately.
+    a: The organiser publishes the programme and sells day tickets through its ticket office at openoccitanie.com. The February 1 VIP ticket includes a full day of tennis and the evening event.
   - q: Which days are best to attend?
-    a: Early-week sessions pack in the most matches per ticket, with first-round singles and doubles on several courts' worth of schedule. Friday to Sunday brings the quarterfinals, semifinals and finals, with fuller stands and a louder crowd.
+    a: Early-week sessions pack in the most matches per ticket, with first-round singles and doubles on the programme. Friday to Sunday brings the quarterfinals, semifinals and finals, with fuller stands and a louder crowd.
   - q: What else is there to do in Montpellier during the tournament?
     a: Tram line 3 connects the arena to the centre, where Place de la Comédie, the medieval Écusson lanes, the Promenade du Peyrou and the Musée Fabre are all within walking distance of each other.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
+eventOrganizer:
+  name: Open Occitanie
+  url: https://www.openoccitanie.com/
+eventOffers:
+  url: https://www.openoccitanie.com/billetterie/
 ---
 
 ## Indoor tennis while the coast is out of season
 
 The Mediterranean is too cold for swimming in February. Inside the Sud de France Arena, though, the hard court is lit for an ATP week.
 
-The Open Sud de France is an ATP 250 tournament played indoors on hard courts. It is held every year in the dead of winter, after the Australian swing. The 2027 dates are January 31–February 7, 2027, and the venue for the whole week is the Sud de France Arena.
+The Open Occitanie, long known as the Open Sud de France, is an ATP 250 tournament played indoors on hard courts. It is held every year in the dead of winter, after the Australian swing. The 2027 dates are January 31–February 7, 2027, and the venue for the whole week is the Sud de France Arena.
 
 A 250 is the tour's smallest main-draw level. That is its appeal for spectators: the arena is compact, seats sit close to the baseline, and you hear sneakers squeak and racquet strings crack. Past champions include Gaël Monfils, Richard Gasquet and Jannik Sinner, so the draw tends to mix French favourites with players on the rise.
 
@@ -53,18 +59,19 @@ The programme covers eight days, January 31 to February 7, 2027. The closing Sun
 
 ATP 250 weeks follow a familiar rhythm:
 
-- **Opening weekend:** qualifying rounds, with lighter crowds and players warming up on the outside of the spotlight
-- **Monday to Thursday:** first and second rounds of singles alongside doubles, often split into day and evening sessions
-- **Friday and Saturday:** quarterfinals and semifinals, when the arena fills noticeably
-- **Sunday:** the doubles and singles finals
+- **Opening Sunday:** singles qualifying, with doors at 10am and play from 10:30am
+- **Monday:** qualifying and first-round singles and doubles, with doors at 11:30am and play from noon
+- **Tuesday to Thursday:** first rounds on Tuesday, first and second rounds on Wednesday and second rounds on Thursday, with doors at 11:30am and play from 12:30pm
+- **Friday and Saturday:** singles quarterfinals on Friday, singles semifinals on Saturday and one doubles semifinal each day, with doors at 11:30am and play from 12:30pm
+- **Sunday:** doors at 11:30am, the doubles final at 12:30pm and the singles final at 3pm
 
 Early-week tickets give you the most tennis per seat. The weekend gives you the atmosphere.
 
 ## Tickets and the official schedule
 
-Everything official runs through one page. The ATP's tournament page at atptour.com carries the order of play, results and ticket links for Montpellier.
+The organiser publishes the programme at openoccitanie.com and sells public day tickets through its own ticket office. The ATP's tournament page at atptour.com carries the order of play and results for Montpellier.
 
-Sessions are sold separately, so a day ticket and an evening ticket are two different purchases. The order of play for each day appears the evening before, which is normal on tour. Prices vary by session and seat category, and the ticket listings show the current figures.
+The February 1 VIP ticket includes a full day of tennis, access to the VIP lounge and the evening event. The order of play for each day appears the evening before, which is normal on tour.
 
 ## Getting to the Sud de France Arena
 
@@ -85,7 +92,7 @@ What regular spectators usually do:
 - **Stay put during the serve.** Calling out as the ball is tossed is the quickest way to get shushed by your row.
 - **Pay by card.** Contactless cards are the norm at French venues, including food and drink stands.
 
-A few words help: *silence, s'il vous plaît* is what the umpire says, and *jeu, set et match* ends it. Fans often bring a layer, since the walk from the tram in February evenings is cool.
+A few words help: *silence, s'il vous plaît* is what the umpire says, and *jeu, set et match* ends it. Fans often bring a layer, since the walk from the tram is cool on February evenings.
 
 ## Making a weekend of it in Montpellier
 

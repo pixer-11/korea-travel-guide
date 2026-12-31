@@ -28,9 +28,9 @@ tags:
 quickAnswer: The Santa María 7.5K Run by Tottus is a road race at the Balneario de Santa María del Mar, the small beach district on Lima's southern coast, and its date is Saturday, January 30, 2027. Distances run from a 50m children's dash up to 7.5km, so families often enter together. Sports Perú Entertainment organises the race and handles registration.
 faq:
   - q: When and where is the Santa María 7.5K Run by Tottus?
-    a: The date is Saturday, January 30, 2027. The venue is the Balneario de Santa María del Mar, a small beach district on Lima's southern coast.
+    a: The race starts at 8am on Saturday, January 30, 2027. The start and finish are at the entrance arch to Santa María del Mar, a small beach district on Lima's southern coast.
   - q: What distances are there, and can children take part?
-    a: The distances run from a 50m dash up to the 7.5km main race, so children and adults can race on the same morning. Sports Perú Entertainment, the organiser, sets the age categories for each distance.
+    a: The distances run from a 50m dash up to the 7.5km main race, so children and adults can race on the same morning. The children's races are for ages 3–12, the 3K is open and the 7.5K is for runners aged 13 and over.
   - q: How do you get to Santa María del Mar from central Lima?
     a: Take the Panamericana Sur south for about 50 km. Look for the Santa María del Mar exit after San Bartolo. Without traffic the drive takes about an hour, but summer weekend beach traffic often makes it longer. Buses heading south from Puente Atocongo and ride-hailing apps also cover the route.
   - q: What is the weather like for a January race?
@@ -41,14 +41,14 @@ aiGenerated: true
 draft: false
 eventOffers:
   url: https://www.eventrid.pe/eventos/swimbikerunperu/carrerasantamaria
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## A race on Lima's summer coast
 
 Santa María del Mar is barely a district at all. It's a short curve of sand and low-rise holiday homes beside the Pacific, roughly 50 kilometres south of central Lima. It is one of the least populated districts in the whole metropolitan area.
 
-The race date is Saturday, January 30, 2027, which falls in the middle of the Peruvian summer. In January, half of Lima seems to be driving south on weekends. The Santa María 7.5K Run by Tottus starts and finishes in a beach town at its busiest, so many runners treat it as part of a day by the sea.
+The race starts at 8am on Saturday, January 30, 2027, in the middle of the Peruvian summer. In January, half of Lima seems to be driving south on weekends. The Santa María 7.5K Run by Tottus starts and finishes in a beach town at its busiest, so many runners treat it as part of a day by the sea.
 
 Tottus, the Peruvian supermarket chain, is the title sponsor. Sports Perú Entertainment organises it.
 
@@ -62,13 +62,13 @@ In practice, a whole family can enter together:
 - **The middle distances** work for older kids and adults coming back to running.
 - **The 7.5K** is the main race. It's a little longer than a standard 5K and much shorter than a 10K, which makes it a sensible first step up.
 
-The organiser sets the age categories and start order for each distance. Those details sit in the race information from Sports Perú Entertainment, not in any general guide.
+The organiser sets the age categories and start order for each distance. The start order for each age category is in the race information from Sports Perú Entertainment.
 
 ## Balneario de Santa María del Mar: the venue
 
 The venue is the Balneario de Santa María del Mar. In Peru, a *balneario* is a beach resort, and the word covers both the beach and the town. The race uses the seafront and the quiet residential streets behind it.
 
-The setting is compact. The streets are short and the houses are low, so the ocean is never far away. On race morning, the start area, the finish and the beach usually end up within easy walking distance of each other.
+The setting is compact. The streets are short and the houses are low, so the ocean is never far away. The race starts and finishes at the entrance arch to Santa María del Mar.
 
 ## Getting down the Panamericana Sur
 
@@ -96,7 +96,7 @@ Registering for a Peruvian road race follows a familiar pattern. Sign-up is call
 
 A few habits from Lima races apply here:
 
-- **Kit pickup** usually happens on a separate day before the race, often in Lima. Out-of-town runners make room for it in their plans.
+- **Kit pickup** is on January 21 and 22, more than a week before the race. Out-of-town runners make room for it in their plans.
 - **Payments** in Peru often go through Yape or Plin, the mobile wallets used everywhere, alongside cards. Small beach vendors are more likely to take Yape or cash than cards.
 - **Language**: race announcements are in Spanish. Useful words are *largada* (start), *meta* (finish), *hidratación* (water station) and *categoría* (age group).
 - **Families** usually bring a beach bag and umbrella, so the people cheering can stay by the sand afterwards.

@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: auckland-auckland-folk-festival
-srcHash: '7841a0c0fd86'
+srcHash: '732b14c2d0ce'
 title: 'Festival de Folk de Auckland: fechas, entradas y recinto (Auckland)'
 description: Las fechas del Festival de Folk de Auckland son del 29 de enero al 1 de febrero de 2027. El recinto es el Kumeū Showgrounds, en la zona vinícola del noroeste de Auckland.
 quickAnswer: Las fechas del Festival de Folk de Auckland (Auckland Folk Festival) son del 29 de enero al 1 de febrero de 2027. El recinto es el Kumeū Showgrounds, en la zona vinícola del noroeste de Auckland. Sus cuatro jornadas coinciden con el fin de semana largo del Aniversario de Auckland, y el cartel reúne propuestas de música folk y acústica. En la web oficial del festival figuran las entradas, el programa y la información sobre la acampada.
 faq:
   - q: ¿Cuándo y dónde es el Festival de Folk de Auckland en 2027?
-    a: Las fechas son del 29 de enero al 1 de febrero de 2027, y el recinto es el Kumeū Showgrounds, en el noroeste de Auckland. El festival coincide con el fin de semana del Aniversario de Auckland; el lunes 1 de febrero es el día festivo.
+    a: Las fechas son del 29 de enero al 1 de febrero de 2027, y el recinto es el Kumeū Showgrounds, en el noroeste de Auckland. La apertura de puertas es el viernes a las 9:00, el programa musical termina el domingo a las 23:00 y el lunes se reserva para recoger. El festival coincide con el fin de semana del Aniversario de Auckland; el lunes 1 de febrero es el día festivo.
   - q: ¿Cómo se llega al Kumeū Showgrounds desde el centro de Auckland?
     a: La mayoría va en coche por la State Highway 16 (la autopista del noroeste o Northwestern Motorway), pasando por Westgate hasta Kumeū; sin tráfico, se tarda unos 30–40 minutos. Los autobuses de Auckland Transport recorren el corredor de la SH16 hasta Kumeū y Huapai, aunque en el fin de semana festivo la frecuencia es menor.
   - q: ¿Dónde se pueden consultar las entradas y el programa?
-    a: En la web oficial del festival figuran las modalidades de entrada, el programa de actuaciones de folk y música acústica y la información para alojarse en el recinto.
+    a: En la web oficial del festival figuran las modalidades de entrada, el programa de actuaciones de folk y música acústica y la información para alojarse en el recinto. Para acampar hace falta un abono de fin de semana.
   - q: ¿Cuánto tiempo conviene pasar en el festival?
     a: Con un solo día ya se puede disfrutar de una buena muestra de los conciertos. Muchos asistentes se quedan las cuatro jornadas, porque buena parte de las sesiones informales tiene lugar por la noche.
   - q: ¿Qué más se puede hacer cerca de Kumeū?
@@ -22,15 +22,15 @@ A unos 25km al noroeste del centro de Auckland se encuentra Kumeū. Los barrios 
 
 ## Fechas de 2027 y el recinto de Kumeū
 
-Las fechas de la edición de 2027 son del 29 de enero al 1 de febrero. Las cuatro jornadas transcurren en el Kumeū Showgrounds, el mismo recinto rural que acoge la feria agrícola local, además de mercadillos y concentraciones de coches de la zona. Desde el viernes hasta el lunes festivo, el programa ofrece actuaciones de música folk y acústica.
+Las fechas de la edición de 2027 son del 29 de enero al 1 de febrero. Las cuatro jornadas transcurren en el Kumeū Showgrounds, el mismo recinto rural que acoge la feria agrícola local, además de mercadillos y concentraciones de coches de la zona. La apertura de puertas es el viernes a las 9:00 y el programa de música folk y acústica termina el domingo a las 23:00. El lunes festivo es el día en que los campistas recogen sus cosas.
 
 Un recinto ferial encaja bien con un festival de este tipo. Sus amplias praderas permiten pasear de un escenario a otro, y los edificios cubiertos sirven de refugio cuando el sol aprieta demasiado. También hay sitio para quienes prefieren quedarse todo el fin de semana en lugar de ir y volver en coche cada día.
 
 ## Un festival pensado para el fin de semana del Aniversario
 
-Que termine en lunes tiene su explicación. El Día del Aniversario de Auckland (Auckland Anniversary Day) es un festivo regional que cae en el lunes más próximo al 29 de enero; en 2027, ese lunes es el 1 de febrero. Como el festival ocupa justo ese fin de semana largo, los habitantes de Auckland pueden dedicarle cuatro días sin gastar días de vacaciones.
+Que termine en lunes tiene su explicación. El Día del Aniversario de Auckland (Auckland Anniversary Day) es un festivo regional que cae en el lunes más próximo al 29 de enero; en 2027, ese lunes es el 1 de febrero. El festival coincide con ese fin de semana largo y los organizadores piden a todos los asistentes que dejen libre el recinto a más tardar a las 13:00 de ese lunes.
 
-Esto determina el tipo de público. Acuden familias con niños que aún disfrutan de las vacaciones escolares, ya que en Nueva Zelanda el curso suele empezar por esas fechas. También suben músicos y asiduos de otras regiones para pasar el fin de semana. En la web oficial del festival se publican el programa completo, las modalidades de entrada y la información para quienes se alojan en el recinto.
+Esto determina el tipo de público. Acuden familias con niños que aún disfrutan de las vacaciones escolares, ya que en Nueva Zelanda el curso suele empezar por esas fechas. Los menores de 16 años deben entrar acompañados de un adulto responsable que esté a cargo de ellos. También suben músicos y asiduos de otras regiones para pasar el fin de semana. En la web oficial del festival se publican el programa completo, las modalidades de entrada y la información para quienes se alojan en el recinto.
 
 ## Cómo llegar a Kumeū
 
@@ -41,6 +41,7 @@ En transporte público también se puede ir, aunque se tarda más. Los autobuses
 Conviene tener en cuenta lo siguiente en la carretera:
 
 - El viernes por la tarde del fin de semana del Aniversario suele registrarse el mayor volumen de tráfico de salida por la SH16.
+- El viernes 29 de enero, después de las 19:00, no se permite atravesar la zona de acampada en coche.
 - El lunes por la tarde se nota el regreso de quienes vuelven de las playas y bodegas del noroeste.
 - En el pueblo de Kumeū, a muy poca distancia del recinto, hay supermercados, farmacia y gasolinera.
 
@@ -68,7 +69,7 @@ Los asistentes veteranos suelen llevar:
 - Un chubasquero ligero para los chaparrones del anochecer
 - Una prenda de abrigo, porque en el campo refresca al ponerse el sol
 
-Quienes acampan llevan su propia tienda y su equipo. En la web del festival se detallan los servicios disponibles en el recinto.
+Quienes acampan necesitan un abono de fin de semana y llevan su propia tienda y su equipo. En la web del festival se detallan los servicios disponibles en el recinto.
 
 ## Bodegas y costa oeste a un paso
 

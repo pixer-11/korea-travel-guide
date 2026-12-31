@@ -24,10 +24,10 @@ gallery: []
 tags:
   - frisco
   - event
-quickAnswer: The Nexo Dallas Open 2027 (ATP 500) takes place from 6 to 14 February 2027 at the Ford Center at The Star in Frisco, Texas, with single-session tickets sold on dallasopen.com. The week opens with the All-American Classic exhibition on Saturday 6 February and ends with the finals on Sunday 14 February. Defending champion Ben Shelton, Taylor Fritz and Frances Tiafoe have committed to play.
+quickAnswer: The Nexo Dallas Open 2027 (ATP 500) takes place from 6 to 14 February 2027 at the Ford Center at The Star in Frisco, Texas, with single-session tickets sold on dallasopen.com. The week opens with qualifying at 10am on Saturday 6 February, followed by the All-American Classic exhibition at 8pm, and ends with the finals on Sunday 14 February. Defending champion Ben Shelton, Taylor Fritz and Frances Tiafoe have committed to play.
 faq:
   - q: When is the Nexo Dallas Open 2027?
-    a: It runs from 6 to 14 February 2027. It opens on Saturday 6 February with the All-American Classic exhibition and finishes with the finals on Sunday 14 February.
+    a: It runs from 6 to 14 February 2027. Qualifying starts at 10am on Saturday 6 February, and the All-American Classic exhibition starts at 8pm. The finals start at 1pm on Sunday 14 February.
   - q: Where is the tournament held?
     a: At the Ford Center at The Star in Frisco, Texas. This is the indoor stadium on the Dallas Cowboys' headquarters campus, near the Dallas North Tollway and Warren Parkway.
   - q: Where are tickets sold?
@@ -38,16 +38,16 @@ faq:
     a: Not easily. DART light rail doesn't serve Frisco, so most fans drive or use rideshare. DFW and Dallas Love Field are both a highway drive away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 eventVenue: Ford Center at The Star
 eventVerifiedOn: '2026-12-01'
 ---
 
-For one week each February, a blue hard court sits on the floor of the building where the Dallas Cowboys practise. The Nexo Dallas Open is an ATP 500 men's indoor event, and it brings tour-level tennis to the suburb of Frisco, north of Dallas.
+For one week each February, two hard courts sit on the floor of the building where the Dallas Cowboys practise. The Nexo Dallas Open is an ATP 500 men's indoor event, and it brings tour-level tennis to the suburb of Frisco, north of Dallas.
 
 ## Nine days in February
 
-The 2027 edition runs from 6 to 14 February. It opens on Saturday 6 February with the All-American Classic, an exhibition, and closes with the finals on Sunday 14 February.
+The 2027 edition runs from 6 to 14 February. It opens on Saturday 6 February with qualifying at 10am, followed by the All-American Classic exhibition at 8pm, and closes with the finals on Sunday 14 February.
 
 That puts the final on Valentine's Day. Expect plenty of couples in the stands.
 
@@ -55,7 +55,7 @@ The tournament also falls in North Texas winter. The weather swings hard that ti
 
 ## Inside the Ford Center at The Star
 
-The Ford Center is the indoor stadium at The Star, the Cowboys' headquarters campus. Frisco's high schools also play football there. For the tournament, a single show court goes down where the turf usually is, and temporary seating wraps around it.
+The Ford Center is the indoor stadium at The Star, the Cowboys' headquarters campus. Frisco's high schools also play football there. Clear plastic, vinyl or PVC bags up to 12 × 6 × 12 inches are allowed in. For the tournament, two competition courts go down where the turf usually is, Center Court and Grandstand Court.
 
 Indoor hard courts play fast and true. Nothing interferes with the ball here: no wind, no sun in the server's eyes and no rain delays. Big servers usually do well in these conditions. Shelton, the defending champion, is one of them.
 
@@ -63,14 +63,15 @@ The American names give the event its home-crowd feel. Ben Shelton, Taylor Fritz
 
 ## Sessions and tickets on dallasopen.com
 
-Tickets are sold by single session on dallasopen.com, the tournament's official site. The site also carries the schedule and the event's dates. Prices appear next to each session on dallasopen.com.
+Tickets are sold by single session on dallasopen.com, the tournament's official site. The site also carries the schedule and the event's dates. Gates open an hour before each session. Prices appear next to each session on dallasopen.com.
 
 Most fans plan around the shape of the week:
 
-- **Saturday 6 February:** the All-American Classic exhibition
-- **Early rounds:** the most tennis per ticket, with several matches in one session
-- **Quarter-finals and semi-finals:** smaller draw, bigger names
-- **Sunday 14 February:** the finals
+- **Saturday 6 February** qualifying at 10am and the All-American Classic exhibition at 8pm
+- **Sunday 7 February** second-round qualifying at noon
+- **Monday 8 to Friday 12 February** sessions at noon and 7pm, with quarter-finals on Friday
+- **Saturday 13 February** semi-finals at 11am and 5pm
+- **Sunday 14 February** finals at 1pm
 
 Regulars often choose an early-round session, which can mean watching a higher-ranked player for a fraction of what a final-weekend seat would involve.
 

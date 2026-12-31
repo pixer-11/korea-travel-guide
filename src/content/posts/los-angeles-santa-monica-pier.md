@@ -1,9 +1,6 @@
 ---
 title: 'Santa Monica Pier: Los Angeles Travel Guide'
-description: >-
-  Santa Monica Pier is the wooden landmark at the western end of Route 66, home
-  to Pacific Park's Ferris wheel, an arcade, a small aquarium, and a strip of
-  sea-facing snack stands.
+description: Santa Monica Pier is the symbolic end of Route 66, home to Pacific Park's Ferris wheel, an arcade, a small aquarium, and a strip of sea-facing snack stands.
 country: United States
 region: Los Angeles
 category: attraction
@@ -69,43 +66,24 @@ place:
 tags:
   - los angeles
   - Santa Monica Pier
-quickAnswer: >-
-  Santa Monica Pier is the wooden landmark at the western end of Route 66, home
-  to Pacific Park's Ferris wheel, an arcade, a small aquarium, and a strip of
-  sea-facing snack stands. It's free to walk (rides and aquarium cost extra),
-  and on weekends it's genuinely packed after noon. Arrive before 11am to see it
-  as locals do, in the quieter early hours before the crowds roll in.
+quickAnswer: Santa Monica Pier is the symbolic end of Route 66, home to Pacific Park's Ferris wheel, an arcade, a small aquarium, and a strip of sea-facing snack stands. It's free to walk, and on weekends it's genuinely packed after noon. Arrive before 11am to see it as locals do, in the quieter early hours before the crowds roll in.
 faq:
   - q: Is Santa Monica Pier free to visit?
-    a: >-
-      Yes, walking onto the pier and browsing its shops is free. You only pay
-      for individual rides at Pacific Park, arcade games, and admission to the
-      small aquarium under the deck.
+    a: Yes, walking onto the pier and browsing its shops is free. The small aquarium under the deck has suspended regular weekend visits and hosts scheduled open houses and special events instead.
   - q: What's the quietest time to visit?
-    a: >-
-      Foot traffic data shows the calmest window is 7am to 11am, on both
-      weekdays and weekends, before the midday crowds build. Weekends get
-      especially busy from noon to 10pm.
+    a: The pier is calmest in the morning, from 7am to 11am on weekdays and 7am to 10am on weekends. Weekends get especially busy from noon to 10pm.
   - q: How do I get there without a car?
-    a: >-
-      Take the Metro E Line to Downtown Santa Monica station, then walk about
-      10–15 minutes downhill west toward the ocean, or use one of several Big
-      Blue Bus routes that stop near the Third Street Promenade.
+    a: Take the Metro E Line to Downtown Santa Monica station, then walk about 10–15 minutes downhill west toward the ocean, or use one of several Big Blue Bus routes that stop near the Third Street Promenade.
   - q: How much time should I plan for?
-    a: >-
-      An hour covers a walk-through with photos and a snack; add 30–45 minutes
-      for the aquarium and more if you want rides at Pacific Park, especially on
-      a busy day when lines form.
+    a: An hour covers a walk-through with photos and a snack. Add 30 to 45 minutes if you're attending an aquarium open house and more if you want rides at Pacific Park, especially on a busy day when lines form.
   - q: Do I need a license to fish off the pier?
-    a: >-
-      No, California law exempts public piers like this one from requiring a
-      fishing license, so you can cast a line off the end rail for free.
+    a: No, California law exempts public piers like this one from requiring a fishing license, so you can cast a line off the end rail for free.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-31'
 ---
 
-You smell the pier before you see it, funnel cake and salt air, a faint tang of fish from the bait shops under the deck. The wooden boards give slightly under your feet, worn smooth by more than a century of foot traffic, and somewhere below, the Pacific keeps knocking against the pilings. This is Santa Monica Pier, the spot where Route 66 officially ends, and it has the slightly chaotic, layered feel of a place that's been added to, rebuilt, and reinvented since it first opened in 1909.
+You smell the pier before you see it, funnel cake and salt air, a faint tang of fish from the bait and tackle shop at the seaward end. The wooden boards give slightly under your feet, worn smooth by more than a century of foot traffic, and somewhere below, the Pacific keeps knocking against the pilings. This is Santa Monica Pier, the symbolic end of Route 66, and it has the slightly chaotic, layered feel of a place that's been added to, rebuilt, and reinvented since it first opened in 1909. The historic western terminus was at Lincoln and Olympic Boulevards.
 
 ## Why go
 
@@ -115,19 +93,19 @@ It's not subtle, and it's not quiet. This is one of the most visited attractions
 
 ## Getting there
 
-The pier sits at the foot of Colorado Avenue, right where it meets Ocean Avenue, at 200 Santa Monica Pier. If you're on the Metro E Line (Expo), get off at Downtown Santa Monica station and walk about ten to fifteen minutes west, downhill, straight toward the ocean. You'll see the Ferris wheel as a landmark the whole way.
+The pier sits at the foot of Colorado Avenue, right where it meets Ocean Avenue, at 200 Santa Monica Pier. Use the temporary pedestrian bridge from Ocean Avenue while the original bridge is replaced, with work expected to finish by the end of 2027. If you're on the Metro E Line (Expo), get off at Downtown Santa Monica station and walk about ten to fifteen minutes west, downhill, straight toward the ocean. You'll see the Ferris wheel as a landmark the whole way.
 
 Driving in, expect to pay for parking in the pier's own lots or the beach lots just north and south; on weekends, especially in summer, these fill early. If you're coming from elsewhere on the Westside, the Big Blue Bus network runs multiple routes ending a few blocks away on the Third Street Promenade, which is worth combining with your visit anyway.
 
 ## What to see and do
 
-Start at the arch. The illuminated sign over the entrance on Ocean Avenue is the classic photo, taken from the street side with the pier and the ocean behind it. Walk the length of the pier toward the water, where anglers cast lines off the end rail without a fishing license required (California state law exempts public piers). Pacific Park's rides run on separate ticket pricing from general pier admission, which is free. You only pay if you ride or go into the aquarium.
+Start with the classic pier sign photo. During bridge construction, look for the half-scale replica on the pier beside Pier Burger, near the entrance to Pacific Park. Walk the length of the pier toward the water, where anglers cast lines off the end rail without a fishing license required (California state law exempts public piers). Pacific Park's rides run on separate ticket pricing from general pier admission, which is free. For an aquarium visit, check the dates of its open houses and special events before you go.
 
-Budget an hour just to wander, longer if kids want rides or you want to sit with fish tacos or ice cream and watch the surfers below. The aquarium is small, easily done in 30–45 minutes, and a good option if the midday sun gets intense.
+Budget an hour just to wander, longer if kids want rides or you want to sit with fish tacos or ice cream and watch the surfers below. Heal the Bay Aquarium suspended regular weekend drop-in hours on 19 October 2026.
 
 ## When to go
 
-Sunset is the pier's best-known hour, when the Ferris wheel lights up against a pink sky and the crowd thickens for photos, but that also means it's crowded. Typical foot traffic shows the pier stays comparatively calm from 7am to 11am on both weekdays and weekends, before the day-trip crowds arrive. The busiest stretch runs from noon to 10pm on weekends, so if you're weather-dependent or crowd-averse, aim to be there and gone before lunchtime, or come back after dark once families start heading home.
+Sunset is the pier's best-known hour, when the Ferris wheel lights up against a pink sky and the crowd thickens for photos, but that also means it's crowded. Typical foot traffic shows the pier stays comparatively calm from 7am to 11am on both weekdays and weekends, before the day-trip crowds arrive. The busiest stretch runs from noon until closing at 10pm on weekends, so aim to be there and gone before lunchtime if you want to avoid the crowds.
 
 ## How to visit like a local
 

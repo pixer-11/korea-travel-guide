@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: new-delhi-india-art-fair
-srcHash: '69c46ee20a8a'
+srcHash: '56bfe4897255'
 title: 'India Art Fair: fechas, entradas y sede (Nueva Delhi)'
 description: Las fechas de la India Art Fair 2027 en Nueva Delhi son del 4 al 7 de febrero de 2027, con sede en el recinto ferial NSIC de Okhla, en el sur de Delhi.
-quickAnswer: Las fechas de la India Art Fair 2027 en Nueva Delhi son del 4 al 7 de febrero de 2027, con sede en el recinto ferial NSIC (NSIC Exhibition Grounds) de Okhla, en el sur de Delhi. Las entradas y el programa completo se publican en indiaartfair.in. Para llegar, lo más cómodo es tomar la línea Magenta del metro de Delhi hasta la estación Okhla NSIC, situada junto al recinto.
+quickAnswer: Las fechas de la India Art Fair 2027 en Nueva Delhi son del 4 al 7 de febrero de 2027, con sede en el recinto ferial NSIC (NSIC Exhibition Grounds) de Okhla, en el sur de Delhi. El 4 y el 5 de febrero solo pueden entrar quienes tengan un pase de preestreno. Los días de apertura al público son el 6 y el 7 de febrero, y es obligatorio reservar por internet con antelación. Para llegar, lo más cómodo es tomar la línea Magenta del metro de Delhi hasta la estación Okhla NSIC, situada junto al recinto.
 faq:
   - q: ¿Cuáles son las fechas y la sede de la India Art Fair 2027?
-    a: Las fechas son del 4 al 7 de febrero de 2027, y la sede es el recinto ferial NSIC de Okhla, en el sur de Delhi. Se trata de la 18.ª edición de la feria.
+    a: Las fechas son del 4 al 7 de febrero de 2027, y la sede es el recinto ferial NSIC de Okhla, en el sur de Delhi. Se trata de la 18.ª edición de la feria. El 4 y el 5 de febrero se necesita un pase de preestreno. El horario de apertura al público es de 11 a 19 h el sábado 6 de febrero y de 10 a 18 h el domingo 7 de febrero. La última admisión es a las 17 h todos los días.
   - q: ¿Cómo se llega en metro al recinto ferial NSIC?
     a: Hay que tomar la línea Magenta hasta la estación Okhla NSIC, que está junto al recinto. Quienes salen del centro de Delhi suelen hacer transbordo en Kalkaji Mandir (línea Violeta) o en Hauz Khas (línea Amarilla).
   - q: ¿Dónde se venden las entradas?
-    a: En la web oficial del organizador, indiaartfair.in, se publican las entradas, sus distintas modalidades y el programa de charlas. Lo habitual es llevar la entrada en el móvil en forma de código QR.
+    a: Debe reservar por internet con antelación a través de BookMyShow, al que se accede desde indiaartfair.in. Las entradas de estudiante permiten el acceso a partir de las 13 h el 6 y el 7 de febrero. Lo habitual es llevar la entrada en el móvil en forma de código QR.
   - q: ¿Cuánto tiempo conviene dedicar a la feria?
     a: Con más de 120 galerías participantes, la mayoría de los visitantes le dedica un día entero. Quienes además quieren asistir a charlas o actuaciones suelen repartir la visita en dos días.
   - q: ¿Qué más se puede ver en Delhi durante la semana de la feria?
@@ -50,7 +50,9 @@ En paralelo a los estands se desarrolla un programa de charlas, mesas redondas y
 
 ## Recorrer los pasillos: entradas, horarios y normas de cortesía
 
-Las entradas se venden por internet a través de indiaartfair.in, y la mayoría de los visitantes las lleva en el móvil en forma de código QR. En ediciones anteriores, la primera jornada ha sido un preestreno reservado a coleccionistas e invitados, seguido de los días abiertos al público. En la web oficial, cada modalidad de entrada indica qué días incluye.
+Debe reservar por internet con antelación a través de BookMyShow, al que se accede desde indiaartfair.in, y la mayoría de los visitantes lleva la entrada en el móvil en forma de código QR. El horario del BMW VIP Preview es de 15 a 19 h el jueves 4 de febrero, y el del Select VIP Preview, de 11 a 19 h el viernes 5 de febrero. Para cada preestreno se necesita el pase correspondiente.
+
+El horario de apertura al público es de 11 a 19 h el sábado 6 de febrero y de 10 a 18 h el domingo 7 de febrero. Las entradas de estudiante permiten el acceso a partir de las 13 h ambos días. La última admisión es a las 17 h los cuatro días.
 
 Algunas costumbres hacen la jornada más llevadera:
 
@@ -59,7 +61,7 @@ Algunas costumbres hacen la jornada más llevadera:
 - **Pague con medios digitales en los puestos.** En toda Delhi, los mostradores de comida y de artículos aceptan de forma habitual UPI y tarjetas, y la feria no es una excepción.
 - **Deje sus cosas en el guardarropa o vaya ligero de equipaje.** Una jornada en los pabellones supone horas de pie cargando con todo lo que se lleve encima.
 
-Como corresponde a días laborables, el jueves y el viernes el horario abierto al público suele atraer a un público más profesional. El sábado y el domingo llegan las familias de Delhi y los estudiantes, y los pasillos se llenan en consecuencia.
+Los preestrenos del jueves y el viernes suelen atraer a un público más profesional. El sábado y el domingo llegan las familias de Delhi y los estudiantes, y los pasillos se llenan en consecuencia.
 
 ## Lado Sarai, Saket y la semana más allá de la feria
 

@@ -25,7 +25,7 @@ faq:
   - q: When and where are ATEEZ's Zero to All shows in Tokyo?
     a: The Tokyo dates are February 2 and 3, 2027. Both shows are at Yoyogi National Stadium 1st Gymnasium in Shibuya ward.
   - q: Where are tickets sold?
-    a: By lottery, through ATEEZ's official Japanese site, ateez-official.jp. By December 24, 2026 it had announced fan club rounds only, and the second closed on December 13. Sites that offer to buy a ticket for you are proxy or resale services, not the official sale.
+    a: By lottery, through ATEEZ's official Japanese site, ateez-official.jp. The second fan club application round ran from December 4 to 13, 2026. Fan club applicants need valid membership both when applying and on the day of the show. Sites that offer to buy a ticket for you are proxy or resale services, not the official sale.
   - q: What is the nearest station to the venue?
     a: JR Harajuku Station on the Yamanote Line. From the Omotesando Exit it's a few minutes' walk. Meiji-jingumae 'Harajuku' on the Chiyoda and Fukutoshin lines is also next door, and Shibuya Station is about 15 minutes on foot.
   - q: Do I need ID to get in?
@@ -44,7 +44,7 @@ heroImage:
     'y': 50
     top: 46
     bottom: 54
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## Two nights under Tange's roof
@@ -60,6 +60,10 @@ Tickets are sold through ATEEZ's official Japanese site, ateez-official.jp. By D
 The rules there matter for anyone flying in:
 
 - Only the person who won the ticket and the companion they registered can go in.
+- Children under three cannot enter, and everyone aged three or over needs a ticket.
+- Each electronic ticket needs its own compatible smartphone, including the companion's ticket.
+- A companion receiving an electronic ticket must also register with ticket board.
+- Fan club presale applicants must have valid membership when they apply and on the day of the show.
 - Staff check photo ID at the gate, at random for standard tickets and for every upgrade ticket. A passport counts, but it has to be the original.
 - Passing a ticket on is banned, even for free. A resold ticket is refused at the door with no refund.
 

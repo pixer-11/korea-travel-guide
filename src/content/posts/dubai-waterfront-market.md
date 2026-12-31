@@ -71,40 +71,21 @@ place:
 tags:
   - dubai
   - local market
-quickAnswer: >-
-  Waterfront Market in Deira, Dubai, is the city's covered fish and produce
-  market on Al Khaleej Street, part of the Deira Enrichment Project on the
-  Corniche. It runs 24 hours daily, but for actual shopping and browsing, go
-  7am–10am on weekdays or 7am–8am on weekends before the halls fill. It's a
-  well-visited spot, well over 40,000 reviews, so timing your visit matters more
-  than finding a secret entrance.
+quickAnswer: Waterfront Market in Deira, Dubai, is the city's covered fish and produce market on Al Khaleej Street, part of the Deira Enrichment Project on the Corniche. The fish hall runs around the clock except on Fridays from noon to 2pm, but for actual shopping and browsing, go from 7am to 10am on weekdays or 7am to 8am on weekends before the halls fill. It's a busy market, so timing your visit matters more than finding a secret entrance.
 faq:
   - q: Where exactly is Waterfront Market located?
-    a: >-
-      On Al Khaleej Street in Deira, Dubai, within the Deira Enrichment Project
-      area along the Corniche, easily reached by taxi from central Dubai or a
-      walk from Deira's waterfront.
+    a: On Al Khaleej Street in Deira, Dubai, within the Deira Enrichment Project area along the Corniche, easily reached by taxi from central Dubai or a walk from Deira's waterfront.
   - q: What's the quietest time to visit?
-    a: >-
-      Weekdays between 7am and 10am are calmest. On weekends the quiet window is
-      shorter, just 7am to 8am, before crowds build.
+    a: Weekdays between 7am and 10am are calmest. On weekends the quiet window is shorter, just 7am to 8am, before crowds build.
   - q: What time does Waterfront Market open and close?
-    a: >-
-      It's open 24 hours, every day of the week, though the fish and produce
-      vendors are most active during standard daytime and morning hours.
+    a: The meat and produce markets open 24 hours daily, and the fish hall closes only on Fridays from noon to 2pm for deep cleaning. The spice and dry goods market opens daily from 6am to 1am and the supermarket from 8am to midnight.
   - q: What should I buy or do there?
-    a: >-
-      Browse the fresh fish hall, check the dried and salted fish counters, and
-      pick up produce. Some nearby stalls will cook your fish for you if you ask
-      before purchasing.
+    a: Browse the fresh fish hall, check the dried and salted fish counters, and pick up produce. Waterfront restaurants will cook your fish for you after you buy it.
   - q: Is it worth visiting if it's always crowded?
-    a: >-
-      Yes, it's one of Dubai's most-reviewed markets and the crowds reflect real
-      local demand. Just avoid weekend afternoons and evenings (11am–11pm), the
-      busiest stretch, and go early instead.
+    a: Yes, it's one of Dubai's most-reviewed markets and the crowds reflect real local demand. Just avoid weekend afternoons and evenings (11am–11pm), the busiest stretch, and go early instead.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-23'
+updatedDate: '2026-12-31'
 ---
 
 ## What you're walking into
@@ -117,21 +98,21 @@ The fish section dominates: regional catches, both fresh and dried, laid out who
 
 The market splits into zones you'll want to know before you arrive.
 
-- Fresh fish hall: whole fish on ice, sold by weight, porters on hand to clean and fillet
+- Fresh fish hall: whole fish on ice, sold by weight, with dedicated stations for cleaning and filleting
 - Dried and salted fish counters: a different smell zone entirely, worth a look even if you're not buying
 - Produce and grocery section: fruit, vegetables, spices, running alongside the seafood halls
-- Cooking stalls nearby: some vendors will grill or cook what you just bought for an extra charge, ask before you buy
+- Waterfront restaurants: have your seafood cooked the way you like it after you buy it
 
 Bring cash for the small transactions with individual vendors, though larger counters increasingly take cards.
 
 ## When to actually go
 
-The market never closes, it's open 24 hours every day of the week, but "open" and "pleasant" are different things here. Weekday mornings from 7am to 10am are the quiet window, thin crowds and porters not yet backed up. Weekends compress that calm into a single hour, 7am to 8am, before the halls fill fast. Avoid arriving on a weekend between 11am and 11pm if you want room to browse; that's the stretch when it's busiest and the aisles between counters narrow to a shuffle.
+The meat and produce markets never close, but the fish hall shuts every Friday from noon to 2pm for deep cleaning. The spice and dry goods market opens from 6am to 1am and the supermarket from 8am to midnight. Weekday mornings from 7am to 10am are the quiet window, thin crowds and porters not yet backed up. Weekends compress that calm into a single hour, 7am to 8am, before the halls fill fast. Avoid arriving on a weekend between 11am and 11pm if you want room to browse; that's the stretch when it's busiest and the aisles between counters narrow to a shuffle.
 
 Given its size, this being one of Dubai's most-reviewed food markets, the busy hours aren't a design flaw, they're the market working as intended for the volume of shoppers it serves.
 
 ## Buying fish like you mean it
 
-Point, don't guess. Vendors expect you to indicate the exact fish, and porters will weigh, clean and bag it in front of you. Confirm the price per kilo before they start cleaning, since that's the moment the transaction is effectively locked in. If you want it cooked, ask which nearby stall will grill it and settle that arrangement before you hand over the fish rather than after.
+Point, don't guess. Vendors expect you to indicate the exact fish, and you can take it to a cleaning and cutting station after it's weighed. Confirm the price per kilo before they start cleaning, since that's the moment the transaction is effectively locked in. If you want it cooked, take your fish to one of the waterfront restaurants after you buy it.
 
-Since it's rated a well-visited, popular market rather than a quiet local secret, don't expect an empty hall or a special local's entrance. The porters in uniform are there to help everyone, not just regulars, so use them: hauling a heavy, ice-packed bag across a slick floor is exactly their job. Dress for a working seafood market, not a tourist souk: closed shoes matter more than nice ones, since floors are wet and busy with trolleys.
+It's a popular market, so don't expect an empty hall or a special entrance for locals. The porters in uniform are there to help everyone, not just regulars, so use them: hauling a heavy, ice-packed bag across a slick floor is exactly their job. Dress for a working seafood market, not a tourist souk: closed shoes matter more than nice ones, since floors are wet and busy with trolleys.

@@ -23,16 +23,16 @@ gallery: []
 tags:
   - vancouver
   - event
-quickAnswer: The SCPC Chilly Chase 5K/10K/Half Marathon in Vancouver has its race day on Sunday, January 24, 2027, on Vancouver's Seawall. This is the 22nd annual edition, with 5K, 10K and half marathon distances on an out-and-back course. The organiser's official race site carries registration (tickets), start times and the course map.
+quickAnswer: The SCPC Chilly Chase 5K/10K/Half Marathon in Vancouver has its race day on Sunday, January 24, 2027, on Vancouver's Seawall. This is the 22nd annual edition, with 5K, 10K and half marathon distances on an out-and-back course starting at Milton Wong Plaza North on Athletes Way in False Creek. Registration is on Race Roster, and the organiser's official race site carries the start times and the course map.
 faq:
   - q: When is the SCPC Chilly Chase 2027?
-    a: Race day is Sunday, January 24, 2027. This is the 22nd annual edition of the 5K, 10K and half marathon.
+    a: Race day is Sunday, January 24, 2027. This is the 22nd annual edition of the 5K, 10K and half marathon. The half marathon starts at 9am, the 10K at 9:03am and the 5K at 9:08am.
   - q: Where is the Chilly Chase course?
-    a: It runs along Vancouver's Seawall, the paved waterfront path around downtown and Stanley Park. All distances use an out-and-back course.
+    a: It starts at Milton Wong Plaza North on Athletes Way in False Creek and runs along Vancouver's Seawall. All distances use an out-and-back course.
   - q: Where are registration and start times published?
-    a: The organiser publishes registration, start times, entry fees and the course map on its official race site.
+    a: Registration goes through Race Roster, and online entries close on January 17, 2027. The organiser publishes start times and the course map on its official race site.
   - q: How do runners get to the start without a car?
-    a: Most use SkyTrain. Burrard Station (Expo Line) and Waterfront Station are both a short walk from the Coal Harbour section of the Seawall.
+    a: Most use SkyTrain. The start is within walking distance of Main Street–Science World Station and Olympic Village Station.
   - q: What is the weather like for a January race in Vancouver?
     a: It is usually cool and damp, a few degrees above freezing, often with drizzle and wind off the water. Most runners race in a light waterproof layer.
 aiGenerated: true
@@ -42,6 +42,7 @@ eventOffers:
 eventOrganizer:
   name: TRY EVENTS
   url: https://www.tryevents.ca/chilly-chase
+updatedDate: '2026-12-31'
 ---
 
 ## A winter race on the waterfront
@@ -51,14 +52,16 @@ All three distances use the Seawall. That is Vancouver's paved waterfront path, 
 - **Edition:** 22nd annual
 - **Race day:** Sunday, January 24, 2027
 - **Distances:** 5K, 10K, half marathon
-- **Venue:** Vancouver's Seawall
+- **Start:** Milton Wong Plaza North on Athletes Way in False Creek, on Vancouver's Seawall
 - **Course type:** out-and-back
 
 The surface is flat asphalt bordered by a stone wall, with the water on one side the whole way. In January, runners usually see grey sea, freighters anchored in English Bay and snow on the North Shore mountains when the cloud lifts.
 
 ## Registration, start times and the course map
 
-The organiser publishes registration, distance-specific start times and the course map on its official race site. Those details, plus entry fees, are posted there.
+Registration goes through Race Roster and online entries are scheduled to close on January 17, 2027. Race-day package pickup runs from 7:45am to 8:45am. The half marathon starts at 9am, the 10K at 9:03am and the 5K at 9:08am. The course closes at noon.
+
+The half marathon is for runners aged 16 or over on race day and has a three-hour limit.
 
 Because the course turns back on itself, the 5K, 10K and half marathon share the same stretch of path near the start. They split only where each distance hits its turnaround. On the return leg, half marathoners usually pass runners who are still heading out.
 
@@ -68,11 +71,10 @@ Vancouver's January is mild for Canada and wet for almost everywhere else. Expec
 
 Sunrise is close to 8am in late January, so an early start can mean flat grey light. Puddles collect where the path dips, and fallen leaves or algae can make the painted lane markings slick.
 
-Downtown access is simple:
+Two SkyTrain stations are within walking distance of the start in False Creek.
 
-- **SkyTrain:** Burrard Station (Expo Line) is a short walk downhill to the Coal Harbour stretch of the Seawall.
-- **Waterfront Station:** this hub for the Expo Line, Canada Line, SeaBus and West Coast Express sits at the east end of Coal Harbour.
-- **Driving:** parking around Stanley Park and the West End is pay-by-plate, and spaces fill fast on race mornings.
+- **Main Street–Science World Station:** walk from Main and Terminal to Milton Wong Plaza North on Athletes Way.
+- **Olympic Village Station:** walk from the station to the plaza.
 
 ## How the Seawall works on race morning
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-york-times-square
-srcHash: '6f97773c03a3'
+srcHash: '2d2586e7622f'
 title: 'Times Square: Guía de viaje de Nueva York (4.7★)'
 description: Times Square es el cruce iluminado de neones entre Broadway y la Séptima Avenida (Seventh Avenue), entre las calles 42 y 47 (42nd–47th Streets), en el Theater District de Manhattan. Ven por la pura sobrecarga sensorial de las pantallas, no por un paseo tranquilo. 4.7★ (248,068 reseñas). Lo que dicen los visitantes, horarios y consejos.
 quickAnswer: Times Square es el cruce iluminado de neones entre Broadway y la Séptima Avenida (Seventh Avenue), entre las calles 42 y 47 (42nd–47th Streets), en el Theater District de Manhattan. Ven por la pura sobrecarga sensorial de las pantallas, no por un paseo tranquilo. Es una de las plazas más visitadas del planeta, así que ve entre las 7am y las 10am si quieres realmente ver el pavimento; a partir de la 1pm los fines de semana está repleta hombro con hombro y sigue así hasta pasadas las 11pm.
@@ -13,9 +13,9 @@ faq:
   - q: ¿Cuánto tiempo debería pasar en Times Square?
     a: Una hora es suficiente para ver la plaza y las pantallas; calcula 2–3 horas si además quieres recorrer las tiendas insignia, ver a los artistas callejeros o adentrarte en el Theater District que la rodea.
   - q: ¿Vale la pena visitar Times Square aunque esté tan concurrida?
-    a: Sí, es genuinamente una de las atracciones más reseñadas del país y la escala visual de las pantallas es difícil de replicar en otro lugar. Solo procura ir temprano en la mañana o a última hora de la noche para evitar lo peor de las multitudes.
+    a: Sí, es genuinamente una de las atracciones más reseñadas del país y la escala visual de las pantallas es difícil de replicar en otro lugar. Ve entre las 7am y las 10am o espera hasta pasadas las 11pm para evitar las horas de mayor aglomeración.
   - q: ¿Qué más hay cerca de Times Square?
-    a: Los teatros de Broadway se alinean en las manzanas hacia el norte, Bryant Park está a unas seis manzanas al sur, y se puede llegar directamente a Grand Central Terminal en el tren lanzadera (shuttle) desde la misma estación.
+    a: Los teatros de Broadway se alinean en las manzanas hacia el norte, Bryant Park queda al este por la calle 42 y se puede llegar directamente a Grand Central Terminal en el tren lanzadera (shuttle) desde la misma estación.
 ---
 
 ## Por qué ir
@@ -32,9 +32,9 @@ La Port Authority Bus Terminal está a dos manzanas al oeste sobre la Octava Ave
 
 ## Qué ver y hacer
 
-Las plazas peatonales entre las calles 43 y 47 son donde conviene instalarse. Las gradas rojas de TKTS en la calle 47 hacen las veces de plataforma para ver las pantallas y de un mirador genuinamente bueno para observar a la gente. El Naked Cowboy, personajes disfrazados y artistas callejeros trabajan constantemente este tramo; se espera una propina si te tomas una foto con ellos, y conviene acordar el monto antes de la foto, no después.
+Las plazas peatonales entre las calles 43 y 47 son donde conviene instalarse. Las escaleras rojas de TKTS en la calle 47 sirven de mirador para ver las pantallas y son un buen lugar para observar a la gente. El Naked Cowboy, personajes disfrazados y artistas callejeros trabajan constantemente este tramo; se espera una propina si te tomas una foto con ellos, y conviene acordar el monto antes de la foto, no después.
 
-Duffy Square, el triángulo del norte, alberga la taquilla de descuento TKTS para entradas de Broadway y off-Broadway el mismo día. Una manzana al sur, las tiendas insignia (M&M's World, la tienda de Hershey's, Sephora) son menos para comprar y más para aprovechar el aire acondicionado y descansar de la multitud. Si tienes un par de horas, combina la plaza con un paseo por las manzanas propias del Theater District para ver las marquesinas de cerca, o continúa hasta Bryant Park, seis manzanas al sur, para encontrar un auténtico rincón verde.
+Duffy Square, el triángulo del norte, alberga la taquilla de descuento TKTS para entradas de Broadway y off-Broadway el mismo día. Una manzana al sur, las tiendas insignia (M&M's World, la tienda de Hershey's, Sephora) son menos para comprar y más para aprovechar el aire acondicionado y descansar de la multitud. Si tienes un par de horas, combina la visita a la plaza con un paseo por las calles del propio Theater District para ver las marquesinas de cerca, o sigue hacia el este por la calle 42 hasta Bryant Park para disfrutar de un auténtico rincón verde.
 
 ## Cuándo ir
 

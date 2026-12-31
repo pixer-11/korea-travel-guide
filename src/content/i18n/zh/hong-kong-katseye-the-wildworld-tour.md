@@ -1,15 +1,15 @@
 ---
 lang: zh
 slug: hong-kong-katseye-the-wildworld-tour
-srcHash: '46b6827fa8af'
+srcHash: '1caac61de856'
 title: KATSEYE「The Wildworld Tour」香港站：日期、门票与场馆
-description: KATSEYE「The Wildworld Tour」香港站只演一场，日期为2027年2月1日，地点在亚洲国际博览馆Arena（AsiaWorld-Arena）。2027年的门票由Live Nation (HK) Limited通过livenation.hk发售。
-quickAnswer: KATSEYE「The Wildworld Tour」香港站只演一场，日期为2027年2月1日，地点在亚洲国际博览馆Arena（AsiaWorld-Arena）。2027年的门票由Live Nation (HK) Limited通过livenation.hk发售。场馆属于大屿山香港国际机场旁的亚洲国际博览馆（AsiaWorld-Expo），乘机场快线可直达博览馆站。
+description: KATSEYE「The Wildworld Tour」香港站仅此一晚，日期为2027年2月1日，地点在亚洲国际博览馆Arena（AsiaWorld-Arena）。普通门票通过Cityline发售。
+quickAnswer: KATSEYE「The Wildworld Tour」香港站仅此一晚，日期为2027年2月1日，地点在亚洲国际博览馆Arena（AsiaWorld-Arena）。普通门票通过Cityline发售。场馆属于大屿山香港国际机场旁的亚洲国际博览馆（AsiaWorld-Expo），乘机场快线可直达博览馆站。
 faq:
   - q: KATSEYE香港演唱会在什么时间、什么地点举行？
-    a: 日期为2027年2月1日（周一），地点是大屿山香港国际机场旁亚洲国际博览馆内的亚洲国际博览馆Arena（AsiaWorld-Arena）。
+    a: 开演时间为2027年2月1日（周一）20:00，地点是大屿山香港国际机场旁的亚洲国际博览馆Arena（AsiaWorld-Arena），即亚洲国际博览馆1号馆。
   - q: 门票在哪里发售？
-    a: 主办方为Live Nation (HK) Limited。购票链接、座位和票价都公布在livenation.hk的KATSEYE「The Wildworld Tour」香港站活动页面上。
+    a: 主办方为Live Nation (HK) Limited。livenation.hk的KATSEYE「The Wildworld Tour」香港站活动页面上有通往Cityline的普通门票购买链接。未满3岁的儿童不得入场。
   - q: 怎样前往亚洲国际博览馆Arena？
     a: 搭乘机场快线到终点站博览馆站即可，香港站和九龙站都能上车。也可以乘东涌线到东涌，再换乘巴士或出租车前往。
   - q: 看演唱会住在哪里比较好？
@@ -20,15 +20,17 @@ faq:
 
 ## 大屿山上的一个周一之夜
 
-KATSEYE在香港的首场演唱会安排在周一，日期为2027年2月1日，场地是亚洲国际博览馆的主场馆——亚洲国际博览馆Arena（AsiaWorld-Arena）。
+KATSEYE香港站演唱会的时间为2027年2月1日（周一）晚上8点，场地是亚洲国际博览馆的主场馆——亚洲国际博览馆Arena（AsiaWorld-Arena）。
 
 这支女团诞生于HYBE与Geffen Records联手打造的全球选秀企划，整个过程被拍成了Netflix纪录剧集《*Pop Star Academy*》。凭借《Touch》《Gnarly》《Gabriela》等歌曲，她们从真人秀的总决赛一路走上了体育馆级别的巡演舞台。香港站仅此一晚。
 
-## 门票在livenation.hk发售
+## 门票通过Cityline发售
 
 本场演出的主办方是Live Nation (HK) Limited。演出日程、座位图和购票链接都公布在livenation.hk的KATSEYE「The Wildworld Tour」香港站活动页面上。
 
-票价、座位分布和入场时间也可以在同一页面查到。香港的大型场馆演出一般通过主办方的合作票务平台售票，具体平台在活动页面上有注明。在该平台以外购买转售票，难免要承担买到重复票或无效票的风险。
+普通门票由Cityline负责发售。在Cityline以外的渠道购买转售票，难免要承担买到重复票或无效票的风险。
+
+未满3岁的儿童不得入场。再次进入演出厅时，你必须同时出示再入场凭证和演唱会原票。
 
 ## 如何前往亚洲国际博览馆Arena
 
@@ -45,6 +47,7 @@ KATSEYE在香港的首场演唱会安排在周一，日期为2027年2月1日，�
 观众的常见做法：
 
 - **预留充足时间。** 香港流行演出的周边商品队伍，往往在开门前几个小时就已排起。
+- **轻装出行。** 尺寸超过38 × 30 × 20 cm的物品不得带入演出厅。
 - **先吃饱再入场。** 综合体内餐饮选择有限，歌迷常常先在东涌或机场二号客运大楼、翔天廊解决晚饭。
 - **多带一件外套。** 香港2月的夜晚通常在15–20°C左右，从车站走过来的一路风也不小。
 - **避开散场人潮。** 全场观众会在同一时间涌向同一个车站。有人选择在场内稍等片刻再走，也有人干脆在机场或东涌的酒店住上一晚。

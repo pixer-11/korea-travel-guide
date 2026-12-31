@@ -15,10 +15,10 @@ eventFactsAsked: true
 tags:
   - angoulême
   - event
-quickAnswer: The Angoulême International Comics Festival, now called Angoulême Bande Dessinée, has its 2027 public dates from Thursday 28 to Sunday 31 January in Angoulême, in France's Charente department. Wednesday 27 January is a trade day for professionals only. Tickets and the programme are published on angouleme-bandedessinee.com, and the festival fills the old town on its plateau and the riverside below it.
+quickAnswer: The Angoulême International Comics Festival, now called Angoulême Bande Dessinée, has its 2027 public dates from Thursday 28 to Sunday 31 January in Angoulême, in France's Charente department. Wednesday 27 January is reserved for accredited professionals and the press. Tickets and the programme are published on angouleme-bandedessinee.com, and the festival fills the old town on its plateau and the riverside below it.
 faq:
   - q: What are the dates of the Angoulême comics festival in 2027?
-    a: The public dates are Thursday 28 to Sunday 31 January 2027. Wednesday 27 January is a trade day for professionals only.
+    a: The public dates are Thursday 28 to Sunday 31 January 2027. Wednesday 27 January is reserved for accredited professionals and the press.
   - q: Where are tickets and the programme published?
     a: The organiser publishes tickets, prices, the exhibition list and the daily programme on angouleme-bandedessinee.com.
   - q: Is the festival in one venue?
@@ -39,19 +39,20 @@ heroImage:
     'y': 20
     top: 7
     bottom: 33
+updatedDate: '2026-12-31'
 ---
 
 ## A hilltop town given over to comics
 
 For four days, Angoulême becomes one big comics festival. The old town sits on a rocky spur above the Charente river, ringed by ramparts. Every late January its squares, halls and streets fill with publishers' stands, exhibitions and readers carrying tote bags heavy with albums.
 
-This is Europe's best-known comics festival, first held in 1974. It is where French-language *bande dessinée* gives out its biggest honours: the Grand Prix de la Ville d'Angoulême for a whole career, and the Fauve d'Or for the year's best album. You will also find manga, American comics, small-press zines and children's books, all in the same few streets.
+This is Europe's best-known comics festival, first held in 1974. It is where French-language *bande dessinée* gives out some of its biggest honours. The 2027 festival awards nine prizes called the Phoenix on Friday, January 29, and names the Phoenix de la Ville d'Angoulême on Sunday, January 31. You will also find manga, American comics, small-press zines and children's books, all in the same few streets.
 
 ## The 2027 dates and the trade day
 
 The festival, renamed Angoulême Bande Dessinée, is open to the public from Thursday 28 to Sunday 31 January 2027. That gives four public days: two weekdays and a full weekend.
 
-It opens one day earlier for the industry. Wednesday 27 January is a professionals-only trade day for publishers, agents, rights buyers and press. General ticket holders come in from the Thursday.
+It opens one day earlier for the industry. Wednesday 27 January is a trade day for accredited professionals, including publishers, agents and rights buyers, and the press. General ticket holders come in from the Thursday.
 
 The weekend is when families and day-trippers from Bordeaux and Poitiers arrive. Visitors who want more elbow room at the stands usually aim for the Thursday and Friday.
 
@@ -100,4 +101,4 @@ Angoulême is on the high-speed line between Paris and Bordeaux. TGV trains run 
 
 Rooms in town go fast for festival week, and hotels fill with publishers and press over the trade day. Many visitors stay in Cognac, Bordeaux or Poitiers and come in by train each day. Others take rooms in the villages of the Charente countryside.
 
-Late January in western France is short-daylighted, cold and often wet. Festival-goers tend to dress in layers that come off easily, because the heated pavilions and packed halls feel very different from the squares outside.
+In late January, the days in western France are short, cold and often wet. Festival-goers tend to dress in layers that come off easily, because the heated pavilions and packed halls feel very different from the squares outside.

@@ -67,40 +67,21 @@ place:
 tags:
   - montreal
   - historic site
-quickAnswer: >-
-  Saint Joseph's Oratory of Mount Royal stands on the northwest slope of Mount
-  Royal in Montreal's Côte-des-Neiges neighbourhood, a short walk from
-  Côte-des-Neiges metro station on the Blue Line. Give it two to three hours to
-  cover the basilica, the Votive Chapel with Brother André's tomb, and the Way
-  of the Cross gardens. It's usually calmest from 7am–10am on weekdays and
-  7am–9am on weekends. Weekends from 10am–8pm are the busiest.
+quickAnswer: Saint Joseph's Oratory of Mount Royal stands on the northwest slope of Mount Royal in Montreal's Côte-des-Neiges neighbourhood, a short walk from Côte-des-Neiges metro station on the Blue Line. Give it two to three hours to cover the basilica, the Votive Chapel, Brother André's nearby tomb and the Way of the Cross gardens when they're open from 1 May to Canadian Thanksgiving. It's usually calmest from 7am–10am on weekdays and 7am–9am on weekends. Weekends from 10am–8pm are the busiest.
 faq:
   - q: When is the quietest time to visit Saint Joseph's Oratory?
-    a: >-
-      It's usually calmest from 7am–10am on weekdays and 7am–9am on weekends.
-      Avoid weekends between 10am and 8pm, which is the busiest stretch.
+    a: It's usually calmest from 7am–10am on weekdays and 7am–9am on weekends. Avoid weekends between 10am and 8pm, which is the busiest stretch.
   - q: How do I get to Saint Joseph's Oratory by metro?
-    a: >-
-      Take the Blue Line (Line 5) to Côte-des-Neiges station. From there it's
-      roughly a ten-minute walk west along Chemin Queen Mary to number 3800.
+    a: Take the Blue Line (Line 5) to Côte-des-Neiges station. From there it's roughly a ten-minute walk west along Chemin Queen Mary to number 3800.
   - q: How long should I spend at the Oratory?
-    a: >-
-      Plan on two to three hours to see the basilica, the Crypt Church, the
-      Votive Chapel, Brother André's original chapel and the Way of the Cross
-      gardens. Allow longer if you're attending Mass or an organ concert.
+    a: Plan on two to three hours to see the basilica, the Crypt Church, the Votive Chapel, Brother André's original chapel and, from 1 May to Canadian Thanksgiving, the Way of the Cross gardens. Allow longer if you're attending Mass or an organ concert.
   - q: Do I have to climb all the stairs?
-    a: >-
-      No. Lifts inside the buildings link the levels, and there's parking on
-      site. The central wooden staircase is kept for pilgrims who climb it on
-      their knees.
+    a: No. Lifts inside the buildings link the levels, and there's parking on site. The central wooden staircase is kept for pilgrims who climb it on their knees.
   - q: What else is nearby?
-    a: >-
-      Notre-Dame-des-Neiges Cemetery is right next door, and Mount Royal Park
-      with Beaver Lake is on the same mountain. The Université de Montréal
-      campus is also in Côte-des-Neiges.
+    a: Notre-Dame-des-Neiges Cemetery is right next door, and Mount Royal Park with Beaver Lake is on the same mountain. The Université de Montréal campus is also in Côte-des-Neiges.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-31'
 ---
 
 ## A dome above Queen Mary Road
@@ -132,7 +113,7 @@ Below the basilica sits the Crypt Church, a lower, warmer room used for many dai
 
 Most visitors skip the gardens, and they shouldn't. Behind and above the basilica, a path climbs through trees past life-size sculpted Stations of the Cross. The groups of white stone and mosaic figures stand among lawns and flowerbeds.
 
-The path is steep in places, and the view opens out toward the north of the city as you climb. In summer it's the coolest, quietest corner of the site. In winter, check whether the path is open before heading up. Allow 30–45 minutes to walk it without hurrying.
+The path is steep in places, and the view opens out toward the north of the city as you climb. In summer it's the coolest, quietest corner of the site. The garden is open from 1 May to Canadian Thanksgiving and closed throughout winter. Allow 30–45 minutes to walk it without hurrying.
 
 ## Getting to Côte-des-Neiges
 
@@ -142,7 +123,7 @@ There's parking on site for drivers. For anyone who'd rather avoid the stairs, t
 
 ## Beating the weekend crush
 
-The Oratory opens from 6:30am to 9pm every day. Times can shift through the year and around religious holidays. The official site lists the current hours and Mass times.
+The Oratory opens from 6:30am to 9pm every day, but the doors close at 8:50pm. Times can shift through the year and around religious holidays. The official site lists the current hours and Mass times.
 
 It's usually calmest between 7am and 10am on weekdays and between 7am and 9am on weekends. Try not to arrive between 10am and 8pm on a Saturday or Sunday. That's when tour coaches, families and Mass-goers all pile onto the same stairs. Early morning also tends to have the softest light on the façade and the city below.
 

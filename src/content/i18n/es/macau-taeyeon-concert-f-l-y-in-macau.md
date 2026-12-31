@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: macau-taeyeon-concert-f-l-y-in-macau
-srcHash: 'ff838a1a1020'
+srcHash: '534e5d1b4e2b'
 title: 'Concierto de TAEYEON «F.L.Y.» en Macao: fechas, entradas y recinto (Macao)'
 description: Las fechas del concierto de TAEYEON «F.L.Y.» en Macao son el 30 y el 31 de enero de 2027. Ambas noches tienen lugar en el Galaxy Arena, dentro del complejo Galaxy Macau de Cotai, y las entradas se venden en galaxymacau.com/ticketing.
 quickAnswer: Las fechas del concierto de TAEYEON «F.L.Y.» en Macao son el 30 y el 31 de enero de 2027. Ambas noches tienen lugar en el Galaxy Arena, dentro del complejo Galaxy Macau de Cotai, y las entradas se venden en galaxymacau.com/ticketing. Tras su paso por Seúl, la gira mundial F.L.Y. hace en Macao su primera parada en el extranjero con estas dos noches, organizadas por iMe Macau.
 faq:
   - q: ¿Cuándo y dónde es el concierto F.L.Y. de TAEYEON en Macao?
-    a: Las fechas son el 30 y el 31 de enero de 2027. Las dos noches tienen como escenario el Galaxy Arena, situado dentro del complejo Galaxy Macau, en el Cotai Strip. La organización corre a cargo de iMe Macau.
+    a: El concierto del sábado 30 de enero de 2027 es a las 19:00 y el del domingo 31 de enero de 2027, a las 18:00. Las dos noches tienen como escenario el Galaxy Arena, situado dentro del complejo Galaxy Macau, en el Cotai Strip. La organización corre a cargo de iMe Macau.
   - q: ¿Dónde se venden las entradas?
-    a: Las entradas de ambas noches se venden en la plataforma de venta de Galaxy Macau, galaxymacau.com/ticketing. Allí figuran también el plano de asientos y los precios vigentes.
+    a: Las entradas de ambas noches se venden en la plataforma de venta de Galaxy Macau, galaxymacau.com/ticketing. Cada asistente necesita su propia entrada, incluidos los niños de cualquier edad. Allí figuran también el plano de asientos y los precios vigentes.
   - q: ¿Cómo se llega al Galaxy Arena desde Hong Kong?
     a: 'Hay dos opciones: el autobús que cruza el puente Hong Kong-Zhuhai-Macao hasta el puesto fronterizo de Macao o el ferri hasta la terminal marítima de Taipa (Taipa Ferry Terminal). Desde allí, el trayecto hasta Cotai se completa en el autobús lanzadera gratuito de Galaxy Macau o en taxi.'
   - q: ¿Es esta la primera parada de la gira F.L.Y.?
@@ -20,7 +20,7 @@ faq:
 
 ## Dos noches en Cotai
 
-El calendario incluye dos noches en Macao. Las fechas son el 30 y el 31 de enero de 2027, y ambas tienen como escenario el Galaxy Arena, el pabellón cubierto del complejo Galaxy Macau, en el Cotai Strip.
+ El concierto del sábado 30 de enero de 2027 es a las 19:00 y el del domingo 31 de enero de 2027, a las 18:00. Ambos tienen como escenario el Galaxy Arena, el pabellón cubierto del complejo Galaxy Macau, en el Cotai Strip.
 
 F.L.Y. es la gira mundial de TAEYEON. Después de las fechas de Seúl, Macao es su primera parada fuera de Corea, de modo que en estas dos noches el espectáculo se presenta por primera vez ante un público internacional. La organización corre a cargo de iMe Macau.
 
@@ -30,7 +30,7 @@ La venta de entradas para ambas noches se realiza en la propia plataforma de Gal
 
 TAEYEON es la líder y vocalista principal de Girls' Generation, el grupo que marcó la segunda generación del K-pop. Debutó en solitario en 2015 con «I» y, desde entonces, ha reunido uno de los repertorios individuales más sólidos entre las vocalistas surgidas de grupos de ídolos.
 
-En su carrera en solitario pesa más la voz que el espectáculo. Junto a baladas como «Rain» y «Fine» conviven temas más luminosos y rítmicos, como «Weekend», y el pop más oscuro de «INVU». Aquí no se recoge el repertorio de F.L.Y.; los seguidores suelen estar pendientes en las redes sociales de los conciertos de Seúl para descubrir cómo se estructura el espectáculo antes de que la gira salga de Corea.
+En su carrera en solitario pesa más la voz que el espectáculo. Junto a baladas como «Rain» y «Fine» conviven temas más luminosos y rítmicos, como «Weekend», y el pop más oscuro de «INVU». Los seguidores suelen estar pendientes en las redes sociales de los conciertos de Seúl para descubrir cómo se estructura el espectáculo antes de que la gira salga de Corea.
 
 Con lo que sí se puede contar es con el público. Los seguidores de TAEYEON cantan con entusiasmo y viven con respeto los momentos más íntimos de las baladas: los móviles se alzan para las notas altas y vuelven a bajar en las estrofas lentas.
 
@@ -76,7 +76,7 @@ El pago con el móvil está muy extendido. La mayoría de las tiendas y de los r
 Aquí también se mantienen algunas costumbres del público de los conciertos de K-pop:
 
 - Los seguidores suelen llevar consigo el documento de identidad con el que compraron las entradas, ya que en los conciertos de K-pop es habitual que se compruebe el nombre en el acceso.
-- Por lo general, no se admiten pancartas de gran tamaño ni equipos fotográficos profesionales en los recintos. Las normas del pabellón figuran junto con las entradas en galaxymacau.com.
+- Por lo general, no se admiten pancartas de gran tamaño ni equipos fotográficos profesionales en los recintos. El Galaxy Arena prohíbe el acceso con maletas de cualquier tamaño y con cualquier tipo de bolsa de más de 50 × 50 × 25 cm. Las normas del pabellón figuran junto con las entradas en galaxymacau.com.
 - Antes del concierto, en los pasillos se intercambian obsequios hechos por los propios seguidores, como tarjetas fotográficas y pegatinas. Lo correcto es preguntar antes de coger uno.
 
 En Macao, los carteles están en chino y en portugués, y en los complejos el inglés es habitual. En la calle se habla cantonés, y el mandarín se entiende ampliamente.

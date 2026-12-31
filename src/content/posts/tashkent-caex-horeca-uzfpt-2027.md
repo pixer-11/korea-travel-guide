@@ -1,6 +1,6 @@
 ---
-title: 'CAEx Horeca & UzFPT 2027: Dates, Tickets & Venue (Tashkent)'
-description: CAEx Horeca & UzFPT 2027 is the 3rd Specialized International Exhibition of Food Products, Packaging, Processing Technologies and the HoReCa Industry, and it takes place at the CAEx Exhibition Center in Tashkent from February 4–6, 2027.
+title: 'CAEx Food & HoReCa 2027: Dates, Tickets & Venue (Tashkent)'
+description: CAEx Food & HoReCa 2027 is the 3rd Specialized International Exhibition of Food Products, Packaging, Processing Technologies and the HoReCa Industry, and it takes place at the CAEx Exhibition Center in Tashkent from February 4–6, 2027.
 country: Uzbekistan
 region: Tashkent
 category: event
@@ -22,10 +22,10 @@ gallery: []
 tags:
   - tashkent
   - event
-quickAnswer: CAEx Horeca & UzFPT 2027 is the 3rd Specialized International Exhibition of Food Products, Packaging, Processing Technologies and the HoReCa Industry, and it takes place at the CAEx Exhibition Center in Tashkent from February 4–6, 2027. It is a trade fair for food producers, packaging and processing suppliers, and hotel, restaurant and café buyers. The organiser publishes visitor registration, exhibitor details and opening times through its official channels.
+quickAnswer: CAEx Food & HoReCa 2027 is the 3rd Specialized International Exhibition of Food Products, Packaging, Processing Technologies and the HoReCa Industry, and it takes place at the CAEx Exhibition Center in Tashkent from February 4–6, 2027. It is a trade fair for food producers, packaging and processing suppliers, and hotel, restaurant and café buyers. The organiser publishes visitor registration, exhibitor details and opening times through its official channels.
 faq:
-  - q: When and where is CAEx Horeca & UzFPT 2027?
-    a: It runs from February 4 to 6, 2027, at the CAEx Exhibition Center in Tashkent, Uzbekistan.
+  - q: When and where is CAEx Food & HoReCa 2027?
+    a: It runs from February 4 to 6, 2027, at the CAEx Exhibition Center in Tashkent, Uzbekistan. The fair opens from 10am to 5pm on Thursday and Friday and from 10am to 4pm on Saturday.
   - q: Who is the exhibition for?
     a: It is a trade fair for food producers, packaging and processing technology suppliers, and hotel, restaurant and café (HoReCa) buyers. Importers and distributors interested in the Central Asian market also attend.
   - q: How do I get to the CAEx Exhibition Center?
@@ -39,13 +39,14 @@ draft: false
 eventVerifiedOn: '2026-12-01'
 eventOffers:
   url: https://caex-foodnhoreca.com/register-to-visit/
+updatedDate: '2026-12-31'
 ---
 
-Picture a hall split into aisles of booths. On one side, packaging machinery sits under spotlights. On the other, there are tasting counters and stacks of branded cartons. That is the basic layout of CAEx Horeca & UzFPT 2027. It combines a food products show with a fair for packaging, processing technology and the HoReCa trade (hotels, restaurants, cafés) under one roof in Tashkent.
+Picture a hall split into aisles of booths. On one side, packaging machinery sits under spotlights. On the other, there are tasting counters and stacks of branded cartons. That is the basic layout of CAEx Food & HoReCa 2027. It combines a food products show with a fair for packaging, processing technology and the HoReCa trade (hotels, restaurants, cafés) under one roof in Tashkent.
 
 ## What the fair covers
 
-It runs for three days, February 4–6, 2027. This is the 3rd edition of the Specialized International Exhibition of Food Products, Packaging, Processing Technologies, and the HoReCa Industry. The full title tells you who it is for. UzFPT covers the production side: food products, packaging and processing. Horeca covers the hospitality buyers who purchase from those suppliers.
+It runs for three days, February 4–6, 2027. This is the 3rd edition of the Specialized International Exhibition of Food Products, Packaging, Processing Technologies, and the HoReCa Industry. The full title tells you who it is for. The food side covers food products, packaging and processing. HoReCa covers the hospitality buyers who purchase from those suppliers.
 
 That pairing matters in Uzbekistan. The country grows huge volumes of fruit, vegetables and cotton-belt produce, and drying, canning and export packaging are serious industries. A fair that brings processors and hospitality buyers into the same hall serves both ends of that chain.
 
@@ -64,13 +65,13 @@ Most international visitors fly into Tashkent International Airport, the main ai
 
 ## Tickets, registration and timings
 
-Trade fairs in Tashkent generally register visitors by badge, not by selling public tickets. The organiser publishes visitor registration, exhibitor lists and daily opening times on its official channels.
+Trade fairs in Tashkent generally register visitors by badge, not by selling public tickets. The organiser publishes visitor registration, exhibitor lists and daily opening times on its official channels. The fair runs from 10am to 5pm on February 4 and 5 and from 10am to 4pm on February 6.
 
 For professionals, the first morning usually brings the official opening and the busiest round of meetings. The final day tends to be quieter on the floor. Many exhibitors use it to finish deals and pack down.
 
 ## Doing business on the show floor
 
-Uzbek business culture is warm, and it moves at the pace of a conversation. Expect a firm handshake between men. With women, it is normal to wait and see whether she offers her hand first. Some people greet with a hand placed over the heart, and returning that gesture goes down well.
+Uzbek business culture is warm, and it moves at the pace of a conversation. Expect a firm handshake between men. When greeting a woman, it is normal to wait and see whether she offers her hand first. Some people greet with a hand placed over the heart, and returning that gesture goes down well.
 
 Some practical points:
 

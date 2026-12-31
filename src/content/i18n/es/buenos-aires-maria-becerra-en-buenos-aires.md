@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: buenos-aires-maria-becerra-en-buenos-aires
-srcHash: '2c93778fb200'
+srcHash: '80d45bae580e'
 title: 'María Becerra en Buenos Aires: fechas, entradas y estadio (Buenos Aires)'
-description: 'María Becerra llega a Buenos Aires con dos conciertos del Quimera Tour en el Movistar Arena de Villa Crespo: el 6 de febrero de 2027, con las entradas agotadas, y una fecha adicional el 7 de febrero de 2027.'
-quickAnswer: 'María Becerra llega a Buenos Aires con dos conciertos del Quimera Tour en el Movistar Arena de Villa Crespo: el 6 de febrero de 2027, con las entradas agotadas, y una fecha adicional el 7 de febrero de 2027. El estadio está sobre la calle Humboldt, a pocos minutos a pie de la línea B del subte. Su calendario de eventos figura en el sitio web oficial del recinto.'
+description: Los dos conciertos de María Becerra en Buenos Aires, parte del Quimera Tour, son el 6 y el 7 de febrero de 2027 en el Movistar Arena de Villa Crespo.
+quickAnswer: Los dos conciertos de María Becerra en Buenos Aires, parte del Quimera Tour, son el 6 y el 7 de febrero de 2027 en el Movistar Arena de Villa Crespo. El estadio está sobre la calle Humboldt, a pocos minutos a pie de la línea B del subte. Su calendario de eventos figura en el sitio web oficial del recinto.
 faq:
   - q: ¿Cuáles son las fechas y el lugar de los conciertos de María Becerra en Buenos Aires?
-    a: Las fechas son el 6 y el 7 de febrero de 2027. Ambos conciertos son en el Movistar Arena, sobre la calle Humboldt, en el barrio porteño de Villa Crespo. Las entradas para el 6 de febrero están agotadas; el 7 de febrero es una segunda noche que se añadió al Quimera Tour.
+    a: Las fechas son el 6 y el 7 de febrero de 2027. Ambos conciertos son en el Movistar Arena, sobre la calle Humboldt, en el barrio porteño de Villa Crespo. Son el noveno y el décimo concierto de una serie que comenzó en noviembre de 2026.
   - q: ¿Dónde se venden las entradas?
     a: El sitio web oficial del Movistar Arena publica su calendario de eventos con los enlaces de venta, los sectores y los precios de cada espectáculo. Las entradas de campo y las de platea se venden por separado.
   - q: ¿Cómo se llega al Movistar Arena en transporte público?
@@ -20,9 +20,9 @@ faq:
 
 ## Dos noches en la calle Humboldt
 
-Son dos noches, y ambas en el mismo estadio. Las fechas son el 6 y el 7 de febrero de 2027, y los dos conciertos son en el Movistar Arena de Buenos Aires. Ambos forman parte del Quimera Tour de María Becerra.
+De los diez conciertos de esta serie, dos corresponden a sendas noches de febrero, ambas en el mismo estadio. Las fechas son el 6 y el 7 de febrero de 2027, y los dos conciertos son en el Movistar Arena de Buenos Aires. Ambos forman parte del Quimera Tour de María Becerra.
 
-La noche del 7 es una segunda función que se sumó a la fecha original. Las entradas de cada fecha se venden por separado en los enlaces oficiales.
+La del 7 de febrero es la décima noche de una serie que comenzó en noviembre de 2026. Las entradas de cada fecha se venden por separado en los enlaces oficiales.
 
 En el sitio web oficial del Movistar Arena figura el calendario de eventos, con todos los espectáculos del recinto y el enlace de venta de cada uno. Allí aparecen también los planos de ubicaciones y los precios.
 
@@ -30,7 +30,7 @@ En el sitio web oficial del Movistar Arena figura el calendario de eventos, con 
 
 Este público la sigue desde hace años. María Becerra se crio en Quilmes, en la zona sur del Gran Buenos Aires. Antes de despegar en la música ya había reunido una gran audiencia en YouTube, y sus seguidores todavía la sienten como una de ellos.
 
-Su segundo álbum lleva por título su apodo, *La Nena de Argentina*. Gracias a canciones como "Acaramelado", "Animal" y "Corazón Vacío", se convirtió en una de las figuras más importantes del pop y la música urbana de Argentina. En 2022 encabezó un concierto en el estadio de River Plate, una hazaña poco habitual para una artista argentina.
+Su segundo álbum lleva por título su apodo, *La Nena de Argentina*. Gracias a canciones como "Acaramelado", "Animal" y "Corazón Vacío", se convirtió en una de las figuras más importantes del pop y la música urbana de Argentina. En marzo de 2024 encabezó por primera vez un concierto en el estadio de River Plate, una hazaña poco habitual para una artista argentina.
 
 Esa trayectoria hace que un concierto en casa se viva de otra manera. Muchos de los asistentes la acompañan desde su etapa en YouTube, y el público canta cada letra en castellano a todo pulmón y sin equivocarse. El repertorio de estas noches no es público, así que cualquier lista de canciones que circule por internet es pura especulación.
 

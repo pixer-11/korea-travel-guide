@@ -58,31 +58,18 @@ tags:
 quickAnswer: The Royal Palace of Cambodia is open daily from 8am to 5pm; go right at opening, since it's very popular and weekend crowds build fast after 10am. Budget about 1–1.5 hours for the Throne Hall, Silver Pagoda and palace gardens. Dress modestly (shoulders and knees covered) or you'll be turned away at the gate.
 faq:
   - q: What are the opening hours?
-    a: >-
-      The Royal Palace is open daily from 8:00 AM to 5:00 PM, including
-      weekends. Last entry is typically before closing, so aim to arrive with at
-      least 1.5 hours to spare.
+    a: The Royal Palace is open daily from 8am to 5pm, including weekends. It can close for official ceremonies at short notice. Last entry is typically before closing, so aim to arrive with at least 1.5 hours to spare.
   - q: When is the quietest time to visit?
-    a: >-
-      On weekends, the calmest window is 8am–9am, right after opening. Crowds
-      build steadily and peak from 10am to 5pm as tour groups arrive.
+    a: On weekends, the calmest window is 8am–9am, right after opening. Crowds build steadily and peak from 10am to 5pm as tour groups arrive.
   - q: How long should I spend at the palace?
-    a: >-
-      Plan on 1 to 1.5 hours to see the Throne Hall, Silver Pagoda, Napoleon III
-      Villa, and gardens at a comfortable pace.
+    a: Plan on 1 to 1.5 hours to see the Throne Hall, Silver Pagoda, Napoleon III Villa, and gardens at a comfortable pace.
   - q: Is there a dress code?
-    a: >-
-      Yes, it's strictly enforced. Shoulders and knees must be covered for both
-      men and women, or you may be denied entry or asked to rent a cover-up at
-      the gate.
+    a: Yes, it's strictly enforced. Shoulders and knees must be covered for both men and women, or you may be denied entry or asked to rent a cover-up at the gate.
   - q: What's nearby if I have extra time?
-    a: >-
-      The National Museum of Cambodia is a few minutes' walk north, and Sisowath
-      Quay's riverside promenade and Wat Ounalom pagoda are both within easy
-      walking distance.
+    a: The National Museum of Cambodia is a few minutes' walk north, and Sisowath Quay's riverside promenade and Wat Ounalom pagoda are both within easy walking distance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-31'
+updatedDate: '2026-12-31'
 ---
 ## Why go
 
@@ -92,14 +79,14 @@ This is the working royal residence of Cambodia's king, not a museum piece. Buil
 
 The palace sits on Samdach Sothearos Boulevard, right on the riverfront near the confluence of the Tonle Sap and Mekong rivers. Most visitors walk from the Sisowath Quay riverside promenade, a five-minute stroll north past food stalls and tour-boat touts.
 
-Tuk-tuks are the easiest option if you're coming from further out, drivers all know it by name. It's an easy pairing with the National Museum of Cambodia, just a few minutes' walk to the north.
+Tuk-tuks are the easiest option if you're coming from further out. Drivers all know the palace by name. It's an easy pairing with the National Museum of Cambodia, just a few minutes' walk to the north.
 
 ## What to see
 
 The complex is really a walled city-within-a-city, and you move through it as a loop rather than a single building.
 
 - **Throne Hall**, the soaring, cross-shaped centerpiece, still used for coronations and state ceremonies
-- **Silver Pagoda**, named for its silver-tiled floor, most of which is now covered by carpet to protect it, housing a jewel-encrusted Emerald Buddha
+- **Silver Pagoda**, named for its silver-tiled floor, most of which is covered by carpet to protect it, housing a crystal Emerald Buddha and a separate gold Maitreya Buddha set with diamonds
 - **Napoleon III Villa**, a cast-iron pavilion gifted by France, oddly elegant against the Khmer rooftops
 - **Royal gardens**, manicured lawns and frangipani trees between the main structures, good for catching your breath
 
@@ -107,19 +94,19 @@ Photography is fine outdoors but banned inside the Silver Pagoda and throne room
 
 ## When to go
 
-The palace opens daily from 8am to 5pm, with last entry generally before closing. On weekends, the quiet window is 8–9am, right after the gates open. Arrive then and you'll have the courtyards nearly to yourself.
+The palace opens daily from 8am to 5pm, with last entry generally before closing. Official ceremonies can close the palace to visitors at short notice. On weekends, the quiet window is 8–9am, right after the gates open. Arrive then and you'll have the courtyards nearly to yourself.
 
 By mid-morning, especially 10am to 5pm on weekends, tour groups arrive in waves and the Silver Pagoda entrance can bottleneck. Weekday mornings are calmer year-round, and the cooler dry season (November to February) makes the shadeless courtyards far more bearable.
 
 ## How to visit like a local
 
-This is one of Phnom Penh's most-visited landmarks, so the goal is timing, not secrecy, everyone from tour buses to school groups passes through here.
+This is one of Phnom Penh's most-visited landmarks, so timing matters. Tour groups and school groups alike pass through here.
 
 - **Dress code is strictly enforced**: cover your shoulders and knees, no exceptions. If you show up in shorts or a tank top, staff will either turn you away or make you rent a wrap at the gate.
 - **Arrive at opening**, especially on a weekend, to beat the 10am tour-bus surge and get the courtyards before the heat and crowds arrive together.
-- **Pay at the ticket window near the entrance**, cash is standard, and prices/hours can shift, so confirm current entry fees before you go.
+- **Pay at the ticket window near the entrance.** Cash is standard, and fees and hours can change, so check before you go.
 - **Hire a licensed guide at the gate** if you want the history explained; without one, there's minimal signage inside, and much of the ceremonial significance goes unexplained.
-- **The mistake most visitors make** is treating this like a quick photo-op and rushing through in twenty minutes, the Silver Pagoda's Emerald Buddha and the surrounding relic halls reward a slower pace.
+- **The mistake most visitors make** is treating this like a quick photo-op and rushing through in twenty minutes. The Silver Pagoda's Emerald Buddha and the surrounding relic halls reward a slower pace.
 - Keep voices down near the Throne Hall exterior; it's still an active royal site, not purely a tourist attraction, and Cambodians visiting to pay respects deserve that space.
 
 ## Nearby to pair with your visit

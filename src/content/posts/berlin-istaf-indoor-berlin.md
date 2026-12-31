@@ -27,19 +27,19 @@ tags:
 quickAnswer: ISTAF Indoor Berlin is an annual indoor athletics meeting held at the Uber Arena in Berlin's Friedrichshain district, with the 2027 edition dated February 5, 2027. The organiser publishes dates and ticket links on its official site, and the arena is a short walk from Warschauer Straße station (S-Bahn and U1).
 faq:
   - q: When is ISTAF Indoor Berlin 2027?
-    a: The 2027 edition is dated February 5, 2027. The organiser publishes dates and programme details on its official site.
+    a: The 2027 edition is dated February 5, 2027. Doors open at 4pm, the preliminary programme starts at 4:30pm and the main programme runs from 6pm to 10pm.
   - q: Where is the Uber Arena and how do I get there?
     a: It's in Friedrichshain on the east bank of the Spree, formerly called the O2 World and the Mercedes-Benz Arena. The arena is about a five-minute walk from Warschauer Straße (S-Bahn, U1, U3 and tram M10) and a 12-minute walk from Ostbahnhof.
   - q: Where are tickets sold?
-    a: The organiser publishes ticket links on its official ISTAF Indoor site. Seat maps are shown through the arena's ticketing.
+    a: The organiser publishes ticket links on its official ISTAF Indoor site. Seat maps are shown through the arena's ticketing. Under-16s must come with an authorised responsible adult.
   - q: Which seats are best for watching athletics indoors?
-    a: Sprint fans usually sit level with the finish line. People who mostly want the pole vault and high jump pick seats near the infield ends, where those events happen close to the stands.
+    a: Sprint fans usually sit level with the finish line. People who mostly want the pole vault pick seats near the infield ends, where the action happens close to the stands.
   - q: What is there to do nearby?
     a: The East Side Gallery is directly across Mühlenstraße. The Oberbaumbrücke leads into Kreuzberg, and Karl-Marx-Allee and Boxhagener Platz are a short walk north.
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-30'
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## A track meet under a roof
@@ -50,14 +50,13 @@ That closeness sets it apart from summer athletics. In a big outdoor stadium the
 
 ## What makes the night different
 
-ISTAF is one of the oldest names in German athletics. The outdoor meeting has run at the Olympiastadion since the 1920s, and the indoor version brings the brand into winter. People who know it mostly talk about how short it is and how loud.
+ISTAF is one of the oldest names in German athletics. The outdoor meeting goes back to 1921, and the indoor version brings the brand into winter. People who know it mostly talk about how short it is and how loud.
 
 Indoor programmes are built around events that fit inside a building:
 
 - **Sprints and hurdles**, short dashes that are over in seconds
-- **Pole vault and high jump**, where the crowd claps a rhythm for each attempt
-- **Shot put**, thrown from a circle in the infield
-- **Middle-distance races** on the tight oval, with sharp banked bends
+- **Men's pole vault**, where the crowd claps a rhythm for each attempt
+- **Men's combined event**, with the 60 metres, long jump and shot put
 
 The athletes and the full event programme for a given year come from the organiser.
 
@@ -75,7 +74,7 @@ Out front is Uber Platz, a pedestrian plaza lined with restaurants, a cinema and
 
 ## Inside on meeting night
 
-Fans usually get to the arena well before the first event. That leaves time for the security line, the coat check and a bratwurst or pretzel from the concourse stands. The concourse loops right around the bowl, so you can wander between sections without going back outside.
+Fans usually get to the arena well before the first event. That leaves time for the security line, the coat check and a bratwurst or pretzel from the concourse stands. The concourse loops right around the bowl, so you can wander between sections without going back outside. Leaving invalidates your ticket unless security records your exit electronically and authorises re-entry.
 
 February in Berlin is cold and often grey, so wrap up for the walk from the station. Most people come in a heavy coat and leave it at the cloakroom. Inside, with a full house and fast racing, the arena warms up quickly.
 
@@ -83,7 +82,7 @@ Bring a pair of binoculars if you're sitting high and want to follow the field e
 
 ## Watching it the Berlin way
 
-German athletics crowds are knowledgeable and noisy in a disciplined way. They go quiet for a high jumper's run-up and start a slow clap that speeds up as the athlete approaches. Then the roar comes when the bar stays on. Joining in the clap is normal and expected.
+German athletics crowds are knowledgeable and noisy in a disciplined way. They go quiet for a pole vaulter's run-up and start a slow clap that speeds up as the athlete approaches. Then the roar comes when the bar stays on. Joining in the clap is normal and expected.
 
 A few habits that help you fit in:
 

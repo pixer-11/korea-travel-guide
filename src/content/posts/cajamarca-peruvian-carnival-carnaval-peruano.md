@@ -32,18 +32,19 @@ faq:
   - q: Do I need a ticket for the Cajamarca Carnival?
     a: Not for the street celebrations, which are free and open to everyone. Tickets apply to grandstand seats (tribunas) along the Gran Corso route. The Municipalidad Provincial de Cajamarca organises the carnival, and its channels and the sales points carry the current seat prices.
   - q: Where does the carnival happen?
-    a: Across central Cajamarca. The Plaza de Armas and the surrounding colonial streets are the focus, and the Gran Corso follows a route through the city centre.
+    a: Across central Cajamarca. The Plaza de Armas and the surrounding colonial streets are the focus of the street celebrations. The Gran Corso is planned to pass along the Vía de Evitamiento.
   - q: How do I get to Cajamarca for carnival?
     a: Most visitors fly from Lima to Mayor General FAP Armando Revoredo Iglesias Airport, a short taxi ride from the centre. Overland buses from Lima take most of a day and night, usually via Trujillo or Chiclayo.
   - q: Will I get wet and painted?
     a: Almost certainly, if you're on the street. Water and paint throwing is a core carnival tradition. Visitors usually wear old clothes and a poncho and keep their phone in a waterproof pouch.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## Five days when the whole city is a water fight
 
-Nobody in Cajamarca stays dry. For the length of carnival, buckets, water balloons and fistfuls of coloured paint are fair game in the streets. A clean white shirt rarely survives the first block. Cajamarca's carnival is widely seen as the biggest in Peru, and the city of around 2,750 metres in the northern Andes organises its whole February around it.
+Nobody in Cajamarca stays dry. For the length of carnival, buckets, water balloons and fistfuls of coloured paint are fair game in the streets. A clean white shirt rarely survives the first block. Cajamarca's carnival is widely seen as the biggest in Peru, and the city, at around 2,750 metres above sea level in the northern Andes, organises its whole February around it.
 
 The 2027 dates are Saturday, February 6 to Wednesday, February 10. The schedule puts the Gran Corso parade on Monday, February 8, and the burial of Ño Carnavalón on Wednesday, February 10, which is Ash Wednesday.
 
@@ -61,9 +62,9 @@ Between the big set pieces, the city fills itself:
 
 ## Where it happens and how tickets work
 
-There is no single venue. The carnival happens across central Cajamarca, with the Plaza de Armas and the surrounding colonial streets at its centre. The Gran Corso follows a route through the city centre, and grandstand seats (tribunas) are set up along it.
+There is no single venue. The carnival happens across central Cajamarca, with the Plaza de Armas and the surrounding colonial streets at its centre. The Gran Corso is planned to pass along the Vía de Evitamiento, with grandstand seats along the parade route.
 
-Watching from the street costs nothing. The tickets people talk about are for those grandstand seats, which give you a raised view of the floats and a little distance from the water. The Municipalidad Provincial de Cajamarca organises the carnival, and its channels are where the official programme and Corso route are posted. Prices for grandstand seats appear there and at the sales points, not here.
+Watching from the street costs nothing. The tickets people talk about are for those grandstand seats, which give you a raised view of the floats and a little distance from the water. The Municipalidad Provincial de Cajamarca organises the carnival, and its channels are where the official programme and Corso route are posted. You can check grandstand seat prices there or at the sales points.
 
 ## Getting soaked on purpose: carnival etiquette
 

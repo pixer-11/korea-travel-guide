@@ -36,12 +36,13 @@ faq:
   - q: Where does the race start and finish?
     a: It starts and finishes at the athletics stadium in Nagai Park, Higashisumiyoshi Ward. Nagai Station is close by on the Osaka Metro Midosuji Line and the JR Hanwa Line.
   - q: Can amateur runners enter?
-    a: Only if they meet the qualifying standards. It is an elite women's race with invited athletes and qualifiers, and the organiser lists the entry standards on its official site.
+    a: Qualifying runners had to apply between October 13 and December 8, 2026, and must be at least 19 on race day. It is an elite women's race with invited athletes and qualifiers, and the organiser lists the entry standards on its official site.
   - q: What is the weather like on race day?
     a: Late January is Osaka's coldest time of year. Spectators usually wear heavy coats, gloves and hats, and carry hand warmers from convenience stores.
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+updatedDate: '2026-12-31'
 ---
 
 ## A winter race through Osaka's streets
@@ -68,7 +69,7 @@ The stadium lap at the finish is the race's best moment: runners come in off the
 
 Watching from the roadside does not need a ticket. Spectators line the closed streets wherever there is room behind the barriers. Busy spots are usually near the stadium and on the long, straight stretches in the city centre.
 
-Runners don't buy entry like they would for a city marathon. The field is made up of invitations and women who have met the qualifying standards. The organiser publishes entry standards, the course map and road closure times on the race's official site.
+Runners don't buy entry like they would for a city marathon. The field is made up of invited athletes and qualifying runners who applied between October 13 and December 8, 2026. Runners must be at least 19 on race day. Runner check-in and bib collection are at Hotel New Otani from 3pm to 6pm on Saturday, January 30, 2027. The organiser publishes entry standards, the course map and road closure times on the race's official site.
 
 Japanese network television carries the race live from start to finish. Many locals watch at home and only step outside when the leaders pass their street.
 

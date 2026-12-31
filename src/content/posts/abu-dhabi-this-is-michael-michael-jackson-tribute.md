@@ -31,7 +31,7 @@ tags:
 quickAnswer: This Is Michael (Michael Jackson Tribute) is a greatest-hits tribute show in Abu Dhabi, and its date is Saturday, January 30, 2027, at Etihad Arena on Yas Island. Tickets and the event page are on the arena's official site, etihadarena.ae. Most fans get there by taxi or ride-hail. The ride is short from the airport and from central Abu Dhabi, and about an hour from Dubai.
 faq:
   - q: When and where is This Is Michael in Abu Dhabi?
-    a: The date is Saturday, January 30, 2027, and the venue is Etihad Arena on the Yas Bay waterfront, Yas Island, Abu Dhabi.
+    a: The date is Saturday, January 30, 2027, and the venue is Etihad Arena on the Yas Bay waterfront, Yas Island, Abu Dhabi. Doors open at 6:30pm and the show starts at 8pm.
   - q: Where are tickets sold?
     a: The official ticket page is Etihad Arena's site, etihadarena.ae. Seat categories and current prices are posted there.
   - q: How do people get to Etihad Arena?
@@ -42,6 +42,7 @@ faq:
     a: The Yas Bay waterfront restaurants are right outside. Ferrari World, Warner Bros. World, Yas Waterworld, Yas Marina Circuit and Yas Mall are all on Yas Island, and the Louvre Abu Dhabi is a short drive away on Saadiyat Island.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## A Saturday of moonwalk songs on Yas Island
@@ -56,7 +57,7 @@ The Abu Dhabi date is January 30, 2027, and Etihad Arena is the venue. The offic
 
 Etihad Arena is a flexible hall. Floor and tier layouts change from one production to the next, so the seating plan attached to this event's listing is the one that counts. Fans who buy through the official page avoid the reseller markups and invalid-ticket problems that tend to follow big-name nights.
 
-The running order and the length of the show belong to the production. Nobody can promise which songs come first or how long the encore lasts.
+Doors open at 6:30pm and the two-hour show starts at 8pm. Nobody can promise which songs come first or how long the encore lasts.
 
 ## Inside Etihad Arena
 
@@ -80,8 +81,9 @@ After the final song, thousands of people leave at the same moment. The wait for
 
 Arena nights in the UAE follow a fairly set routine:
 
-- **Tickets are digital.** People keep them open on their phones, and screen brightness helps at the scanners.
-- **Bags are screened at the entrance.** Small bags move through quickly, while backpacks slow the line down.
+- **Tickets are digital.** They are shown in the Yas Island app, and the QR code activates at the venue. Each ticket allows one entry only, so there is no way back in after leaving.
+- **Under-16s** must come with an adult aged 21 or over.
+- **Bags are screened at the entrance.** Bags larger than 30 × 30 × 15 cm are not allowed, and there is no storage or cloakroom.
 - **Dress is relaxed but modest.** Clothes that cover the shoulders and knees are the norm in UAE public spaces. A light layer helps against the arena air conditioning.
 - **Card and contactless payment** are standard at the food and drink counters.
 - **Singing along is expected.** Big Jackson numbers tend to turn whole sections into a choir, and people dance in the aisles at tribute shows like this one.
@@ -95,7 +97,7 @@ January is one of the most comfortable months in Abu Dhabi. The days are warm an
 Within a few minutes of the arena:
 
 - **Ferrari World Abu Dhabi**, the red-roofed theme park built around Formula Rossa, a record-breaking roller coaster.
-- **Warner Bros. World Abu Dhabi** and **Yas Waterworld**, both indoor-outdoor theme parks.
+- **Warner Bros. World Abu Dhabi**, an entirely indoor theme park, and **Yas Waterworld**.
 - **Yas Marina Circuit**, the Formula 1 track, with a hotel that straddles the racing line.
 - **Yas Mall**, a large mall for food and shopping on a slow morning.
 

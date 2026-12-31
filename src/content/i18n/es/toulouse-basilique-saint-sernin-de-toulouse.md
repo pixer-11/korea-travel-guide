@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: toulouse-basilique-saint-sernin-de-toulouse
-srcHash: '8a1c19b0262a'
+srcHash: '7601ad2fd1c5'
 title: 'Basílica de Saint-Sernin de Toulouse: guía de viaje (4.7★)'
 description: 'Cerca del Capitolio de Toulouse, la Basílica de Saint-Sernin es la iglesia románica más grande de Europa que aún se conserva en pie y alberga reliquias de 128 santos. 4.7★ (16.023 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: 'Cerca del Capitolio de Toulouse, la Basílica de Saint-Sernin es la iglesia románica más grande de Europa que aún se conserva en pie y alberga reliquias de 128 santos. Abre de 8:30 a 18:00 de lunes a sábado, y de 10:00 a 17:30 los domingos. Conviene llegar justo a la apertura, ya que el tramo entre las 9:00 y las 10:00 es el más tranquilo todos los días: las multitudes aumentan rápido y se mantienen numerosas de 11:00 a 18:00 los fines de semana.'
+quickAnswer: Cerca del Capitolio de Toulouse, la Basílica de Saint-Sernin es la iglesia románica más grande de Europa que aún se conserva en pie y alberga reliquias de 128 santos. Abre de 8:30 a 18:00 de lunes a sábado, y de 10:00 a 17:30 los domingos. Conviene ir de lunes a sábado entre las 9:00 y las 10:00, la franja más tranquila, ya que la afluencia aumenta enseguida y los fines de semana sigue siendo muy alta desde las 11:00 hasta el cierre.
 faq:
   - q: ¿Cuál es el horario de la Basílica de Saint-Sernin?
     a: Abre de 8:30 a 18:00 de lunes a sábado, y de 10:00 a 17:30 los domingos. Los domingos por la mañana el acceso puede estar restringido durante la misa.
   - q: ¿Cuál es el momento menos concurrido para visitarla?
-    a: Entre las 9:00 y las 10:00, tanto entre semana como los fines de semana. Las tardes del fin de semana, de 11:00 a 18:00, son las más concurridas, así que conviene evitar ese horario si es posible.
+    a: Entre las 9:00 y las 10:00, de lunes a sábado. Los fines de semana, la mayor afluencia se concentra entre las 11:00 y el cierre, así que conviene evitar ese horario si es posible.
   - q: ¿Cómo se llega a la basílica en metro?
     a: Hay que tomar la Línea A hasta la estación Capitole y caminar unos 7-8 minutos hacia el norte, atravesando el casco antiguo, hasta la Place Saint-Sernin.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué visitarla
 
-A Saint-Sernin se viene por su escala. Nada en Toulouse prepara al visitante para la longitud descomunal de su nave: más de 100 metros de ladrillo rosado y bóvedas de piedra, construidos para canalizar a los peregrinos medievales rumbo a Santiago de Compostela.
+A Saint-Sernin se viene por su escala. Nada en Toulouse prepara al visitante para la longitud descomunal de la basílica, con sus 115 metros de ladrillo rosado y bóvedas de piedra. Se construyó para encauzar el paso de los peregrinos medievales rumbo a Santiago de Compostela.
 
 Es la iglesia románica más grande que sigue en pie en Europa, y se nota. El campanario octogonal, escalonado como un pastel de bodas hecho de ladrillo y piedra, se distingue desde calles enteras de distancia y se ha convertido en uno de los puntos de referencia del perfil urbano de la ciudad.
 
@@ -34,13 +34,13 @@ Conviene dedicarle a la basílica al menos entre 30 y 45 minutos, más tiempo si
 
 ## Cómo llegar
 
-La basílica se encuentra en el número 7 de la Place Saint-Sernin, en pleno centro de Toulouse, a poca distancia a pie del Capitolio. La parada de metro más cercana es Capitole (Línea A), a unos 7-8 minutos caminando hacia el norte por las calles estrechas del casco antiguo.
+La basílica se encuentra en el número 7 de la Place Saint-Sernin, en pleno centro de Toulouse, a poca distancia a pie del Capitolio. Desde Capitole (Línea A), la parada de metro más cercana, se llega a la basílica caminando unos 7-8 minutos hacia el norte por las calles estrechas del casco antiguo.
 
 Desde la estación de tren, Gare Matabiau, el trayecto es de unos 15 minutos a pie, o bien un breve salto en metro. En la plaza frente a la basílica, la Place Saint-Sernin, hay cafés con terraza donde sentarse a contemplar el campanario antes o después de la visita.
 
 ## Cuándo ir
 
-Según la afluencia habitual, las mañanas entre semana, de 9:00 a 10:00, son las horas más tranquilas para la visita, y ese mismo tramo se mantiene igual de calmado los fines de semana. Las tardes de fin de semana son harina de otro costal: desde las 11:00 hasta el cierre, los grupos turísticos y los excursionistas de un día llenan la nave, y el ruido de la multitud aumenta con ellos.
+Según la afluencia habitual, la franja más tranquila para la visita es de 9:00 a 10:00 entre semana, y los sábados también se disfruta de la misma calma a esas horas. Las tardes de fin de semana son harina de otro costal: desde las 11:00 hasta el cierre, los grupos turísticos y los excursionistas de un día llenan la nave, y el ruido de la multitud aumenta con ellos.
 
 Los domingos el horario es más corto, de 10:00 a 17:30, y las misas pueden restringir el acceso de los turistas a ciertas zonas de la iglesia. Conviene tenerlo en cuenta si la fotografía o un momento de tranquilidad en la cripta son importantes para el visitante.
 

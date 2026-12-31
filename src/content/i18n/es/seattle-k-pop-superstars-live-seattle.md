@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seattle-k-pop-superstars-live-seattle
-srcHash: 'da6216a94957'
+srcHash: 'dd9de94b82ea'
 title: 'K-POP Superstars Live - Seattle (espectáculo tributo): fechas, entradas y recinto (Seattle)'
 description: 'K-POP Superstars Live - Seattle es un espectáculo tributo, todo versiones, en The Moore Theatre. La fecha es el domingo 24 de enero de 2027: puertas a las 4pm, función a las 5pm.'
 quickAnswer: 'K-POP Superstars Live - Seattle es un espectáculo tributo al K-pop y a la película KPop Demon Hunters. La cita es el domingo 24 de enero de 2027 en The Moore Theatre: las puertas abren a las 4pm y la función empieza a las 5pm. Un elenco en directo canta versiones de BTS, BLACKPINK, KATSEYE y otros; ninguno de los grupos actúa. El teatro está en Second Avenue, en el extremo norte del centro de Seattle, y la venta de entradas la gestiona STG Presents.'
@@ -20,7 +20,7 @@ faq:
 
 ## Una noche de K-pop con horario de matiné dominical
 
-The Moore Theatre acoge K-POP Superstars Live - Seattle el domingo 24 de enero de 2027. Las puertas abren a las 4pm y el espectáculo empieza a las 5pm. Es un espectáculo tributo: un elenco en directo versiona canciones de BTS, TXT, ROSÉ, FIFTY FIFTY, KATSEYE, Jung Kook y BLACKPINK, además de las de HUNTR/X y los Saja Boys, de la película KPop Demon Hunters. La página del teatro aclara que el espectáculo no tiene relación con esos artistas. El horario es temprano, de modo que la noche queda libre para cenar después.
+The Moore Theatre acoge K-POP Superstars Live - Seattle el domingo 24 de enero de 2027. Las puertas abren a las 4pm y el espectáculo empieza a las 5pm. Es un espectáculo tributo: un elenco en directo versiona canciones de BTS, TXT, ROSÉ, FIFTY FIFTY, KATSEYE, Jung Kook y BLACKPINK, además de las de HUNTR/X y los Saja Boys, de la película KPop Demon Hunters. El espectáculo no tiene relación con los artistas cuyas canciones se versionan. El horario es temprano, de modo que la noche queda libre para cenar después.
 
 El espectáculo corre a cargo de STG Presents y Locomotive Live. Tras el nombre de STG Presents está Seattle Theatre Group, la entidad sin ánimo de lucro que gestiona The Moore y también los teatros Paramount y Neptune. Su taquilla se encarga de las entradas del recinto, y todas las localidades son numeradas.
 
@@ -51,6 +51,6 @@ Los conciertos de K-pop tienen su propio código, y los seguidores de Seattle lo
 - **Cola de merchandising:** si hay puesto de productos oficiales, la cola se forma en cuanto se abren las puertas a las 4pm, por lo que muchos seguidores entran a las 4 para comprar antes del espectáculo de las 5.
 - **Móviles:** grabar vídeos cortos es lo normal. En cambio, quien levanta el teléfono durante una canción entera tapa la vista a quienes están detrás en los empinados anfiteatros, y se gana miradas de reproche.
 
-Las entradas se escanean desde el móvil en las puertas de Second Avenue. Como todas las localidades de The Moore son de asiento, el público suele bailar junto a su butaca, y los pasillos quedan despejados para los acomodadores.
+Las entradas se escanean desde el móvil en las puertas de Second Avenue. Antes de entrar, los bolsos grandes pasan por una revisión exhaustiva que lleva tiempo. Como todas las localidades de The Moore son de asiento, el público suele bailar junto a su butaca, y los pasillos quedan despejados para los acomodadores.
 
 Terminado el concierto, los restaurantes de Belltown, en Second y First Avenues, quedan a un corto paseo hacia el norte. Hacia el sur, también a pocos pasos, están los locales de Pike Place que abren hasta tarde.

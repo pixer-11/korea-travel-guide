@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-york-top-of-the-rock
-srcHash: 'b4234d2a25c4'
+srcHash: 'c0b48542a290'
 title: 'Top of The Rock: Guía de viaje de Nueva York (4.7★)'
 description: Top of The Rock, el mirador ubicado en los pisos 67 a 70 del Rockefeller Center, abre todos los días de 8am a medianoche (el último ascensor suele salir alrededor de las 11pm), y es más tranquilo si vas justo a las 8am o más tarde en la noche. Evita el tramo de 4pm a 8pm los fines de semana, cuando el mirador se llena más rápido. 4.7★ (95,892 reseñas). Lo que dicen los visitantes, horarios y consejos.
 quickAnswer: Top of The Rock, el mirador ubicado en los pisos 67 a 70 del Rockefeller Center, abre todos los días de 8am a medianoche (el último ascensor suele salir alrededor de las 11pm), y es más tranquilo si vas justo a las 8am o más tarde en la noche. Evita el tramo de 4pm a 8pm los fines de semana, cuando el mirador se llena más rápido. Reserva un boleto con hora asignada en línea con anticipación; este es uno de los miradores con más reseñas de la ciudad, y las filas sin reserva las tardes de fin de semana pueden quitarte una hora de tu día.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: La previsión de afluencia muestra que las franjas más tranquilas son justo a la apertura y más tarde en la noche (de 8am a 9am y de 10pm a 11pm entre semana, y de 8am a 12pm y de 9pm a 11pm los fines de semana), mientras que de 4pm a 8pm los fines de semana es el tramo más concurrido, que conviene evitar.
   - q: ¿Cómo llego en metro?
-    a: Toma el tren B, D, F o M hasta 47–50 Sts–Rockefeller Center, cuya salida da casi directamente al edificio; el tren 6 (51st St) y el E/M (Fifth Ave–53rd St) también están a poca distancia caminando.
+    a: Toma el tren B, D, F o M hasta 47–50 Sts–Rockefeller Center, cuya salida da casi directamente al edificio. También puedes llegar caminando en pocos minutos desde la parada del tren 6 en 51st St y, entre semana, desde la de los trenes E y F en Fifth Ave–53rd St.
   - q: ¿Debo reservar boletos con anticipación?
     a: Sí, este es uno de los miradores más visitados de Nueva York, y los boletos con hora asignada reservados en línea con anticipación son la forma más segura de entrar; las filas sin reserva las tardes de fin de semana pueden ser largas.
   - q: ¿Cuánto tiempo debería pasar allí?
@@ -20,13 +20,13 @@ faq:
 
 ## Por qué ir
 
-Subes en una hilera de ascensores revestidos de metal cepillado e iluminación Art Decó, con los oídos taponándose ligeramente, y sales a tres terrazas al aire libre apiladas una sobre otra, sin nada entre tú y Manhattan salvo una barrera de vidrio. Esta es la vista que incluye al propio Empire State Building — algo que, obviamente, no puedes obtener si estás parado encima del Empire State Building.
+Subes en un ascensor revestido de metal cepillado y con iluminación Art Decó, y se te tapan ligeramente los oídos hasta llegar a los tres niveles del mirador, en los pisos 67, 69 y 70. El más alto está completamente al aire libre. Esta es la vista que incluye al propio Empire State Building — algo que, obviamente, no puedes obtener si estás parado encima del Empire State Building.
 
 El diseño se inclina fuertemente hacia su estética de "transatlántico" de los años 1930: barandillas de acero redondeadas, ventanas tipo ojo de buey, plataformas de observación curvas que se sienten más como la cubierta de un barco que como una torre moderna. Central Park se despliega hacia el norte como un rectángulo verde; al sur, el perfil urbano se apila hacia el Distrito Financiero y, en un día despejado, la Estatua de la Libertad es un punto pálido en el puerto.
 
 ## Cómo llegar
 
-El edificio se encuentra en 30 Rockefeller Plaza, entre las calles 49 y 50, en pleno Midtown. La parada de metro está literalmente debajo: 47–50 Sts–Rockefeller Center, en las líneas B, D, F y M, con una salida que conecta directamente con el vestíbulo. El tren 6 en la calle 51 y el E/M en Fifth Avenue–calle 53 también quedan a poca distancia caminando.
+El edificio se encuentra en 30 Rockefeller Plaza, entre las calles 49 y 50, en pleno Midtown. La parada de metro está literalmente debajo: 47–50 Sts–Rockefeller Center, en las líneas B, D, F y M, con una salida que conecta directamente con el vestíbulo. También puedes llegar caminando en pocos minutos desde la parada del tren 6 en la calle 51 y, entre semana, desde la de los trenes E y F en Fifth Avenue–calle 53.
 
 La venta de boletos y el control de seguridad se realizan a nivel de calle antes de dirigirte a los ascensores exprés dedicados, así que calcula tiempo extra antes de tu franja de entrada, no después.
 
@@ -40,9 +40,9 @@ Por la noche, el mirador se transforma. La ciudad se convierte en una cuadrícul
 
 ## Cuándo ir
 
-Los horarios de apertura y cierre varían según la temporada, y el último ascensor suele salir aproximadamente una hora antes del cierre. Vale la pena confirmarlo el mismo día de tu visita. Tanto entre semana como los fines de semana, lo más tranquilo suele ser justo a la apertura y después de las 10pm. Entre semana hay más gente de 12pm a 7pm, y los fines de semana la saturación se concentra entre las 4pm y las 8pm, cuando la multitud de después del almuerzo se cruza con quienes buscan ver el atardecer.
+El mirador abre todos los días de 8am a medianoche, y el último ascensor suele salir aproximadamente una hora antes del cierre. La hora límite exacta aparece al hacer la reserva. Tanto entre semana como los fines de semana, lo más tranquilo suele ser justo a la apertura y después de las 10pm. Entre semana hay más gente de 12pm a 7pm, y los fines de semana la saturación se concentra entre las 4pm y las 8pm, cuando la multitud de después del almuerzo se cruza con quienes buscan ver el atardecer.
 
-Si quieres la transición de la hora dorada a la noche sin codearte con las barandillas, reserva un horario justo antes del atardecer entre semana, o elige la última franja de entrada y observa cómo se ilumina la ciudad con una fracción de la multitud diurna a tu alrededor.
+Para ver la transición de la hora dorada a la noche, reserva una franja justo antes de la puesta de sol entre semana. Para disfrutar de las vistas nocturnas con más tranquilidad, elige la última franja de entrada.
 
 ## Cómo visitarlo como un local
 

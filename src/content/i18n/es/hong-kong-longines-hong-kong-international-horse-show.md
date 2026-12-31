@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: hong-kong-longines-hong-kong-international-horse-show
-srcHash: 'f30bfed204fb'
+srcHash: '1545068b7d63'
 title: 'Longines Hong Kong International Horse Show: fechas, entradas y sede (Hong Kong)'
 description: Las fechas de la edición de 2027 del Longines Hong Kong International Horse Show son del 29 al 31 de enero de 2027, en el AsiaWorld-Expo, junto al Aeropuerto Internacional de Hong Kong. Las entradas se venden en HK Ticketing, Klook y 01Space.
 quickAnswer: Las fechas de la edición de 2027 del Longines Hong Kong International Horse Show son del 29 al 31 de enero de 2027. La sede es el AsiaWorld-Expo, junto al Aeropuerto Internacional de Hong Kong. Las entradas salieron a la venta el 18 de agosto de 2026 en HK Ticketing, el socio oficial de venta, y también en Klook y 01Space. Para llegar, lo más rápido es el Airport Express del MTR hasta la estación AsiaWorld-Expo, a una media hora de Central.
 faq:
   - q: ¿Cuándo es el Longines Hong Kong International Horse Show?
-    a: La edición de 2027 va del viernes 29 al domingo 31 de enero de 2027. Se trata de una cita anual, y esta es su tercera edición.
+    a: La edición de 2027 va del viernes 29 al domingo 31 de enero de 2027. La sesión del viernes en la pista es de 17:15 a 22:00. Las del sábado son de 13:00 a 15:50 y de 18:00 a 21:45, y las del domingo, de 12:00 a 15:40 y de 17:30 a 21:30. Se trata de una cita anual, y esta es su tercera edición.
   - q: ¿Dónde es y cómo se llega?
     a: La sede es el AsiaWorld-Expo, contiguo al Aeropuerto Internacional de Hong Kong, en la isla de Lantau. El Airport Express del MTR para en la estación AsiaWorld-Expo, una parada después de la del aeropuerto y a una media hora de la estación Hong Kong (Hong Kong Station), en Central.
   - q: ¿Dónde se publican las entradas y el programa?
     a: Las entradas salieron a la venta el 18 de agosto de 2026 en HK Ticketing, el socio oficial de venta, y también en Klook y 01Space. El programa se publica en la web del propio concurso, hongkonghorseshow.com.
   - q: ¿Qué puede esperar el espectador?
-    a: Saltos ecuestres de nivel internacional sobre una pista de arena instalada dentro de los pabellones de exposiciones. El público guarda silencio mientras cada caballo recorre la pista y aplaude cuando termina. No se usa el flash, porque puede asustar a los animales.
+    a: Saltos ecuestres de nivel internacional sobre una pista de arena instalada dentro de los pabellones de exposiciones. Los titulares de entradas infantiles o para mayores deben presentar a la entrada un documento de identidad válido o un justificante de edad. Los menores de tres años deben sentarse en el regazo del adulto que los acompaña. El público guarda silencio mientras cada caballo recorre la pista y aplaude cuando termina. No se usa el flash, porque puede asustar a los animales.
   - q: ¿Qué más hay por la zona?
     a: Desde Tung Chung, el teleférico Ngong Ping 360 sube hasta el Buda de Tian Tan y el monasterio de Po Lin. A la aldea pesquera de Tai O se llega en autobús desde Tung Chung, y el centro comercial Citygate Outlets está justo encima de la estación Tung Chung del MTR.
 ---
@@ -32,7 +32,7 @@ El tren resuelve casi todo el trayecto. El AsiaWorld-Expo dispone de parada prop
 
 - **Desde Central o Kowloon:** el Airport Express sale de la estación Hong Kong o de la estación Kowloon (Kowloon Station). En los tornos se puede pagar con la tarjeta Octopus.
 - **Desde Tung Chung:** desde la cabecera de la línea Tung Chung queda a un breve trayecto en taxi o en autobús.
-- **Si llega o sale en avión:** las terminales del aeropuerto están a una sola parada, así que hay visitantes que aprovechan para asistir a una sesión antes o después de su vuelo.
+- **Si llega o sale en avión.** Las terminales del aeropuerto están a una sola parada, así que hay visitantes que aprovechan para asistir a una sesión antes o después de su vuelo. Antes de entrar en el pabellón, deje en consigna el equipaje que supere los 38 × 30 × 20 cm.
 
 En taxi desde la isla de Hong Kong, el recorrido es largo y está cargado de peajes. La mayoría del público opta por el tren.
 
@@ -47,7 +47,7 @@ Nada tiene que ver el público de una prueba de saltos con el de un partido de f
 
 ## Entradas, programa y el resto de Lantau
 
-Las entradas salieron a la venta el 18 de agosto de 2026. HK Ticketing es el socio oficial de venta, y también las venden Klook y 01Space. El programa se publica en la web del propio concurso, hongkonghorseshow.com.
+Las entradas salieron a la venta el 18 de agosto de 2026. HK Ticketing es el socio oficial de venta, y también las venden Klook y 01Space. Los titulares de entradas infantiles o para mayores deben presentar a la entrada un documento de identidad válido o un justificante de edad. Los menores de tres años deben sentarse en el regazo del adulto que los acompaña. Si quiere volver a entrar, recoja una ficha de reingreso antes de salir y preséntela junto con su entrada original al regresar. El programa se publica en la web del propio concurso, hongkonghorseshow.com.
 
 El concurso se desarrolla en la isla de Lantau, y buena parte de ella queda a mano desde el AsiaWorld-Expo:
 
@@ -55,4 +55,4 @@ El concurso se desarrolla en la isla de Lantau, y buena parte de ella queda a ma
 - **Tai O:** aldea de pescadores famosa por sus casas sobre pilotes, levantadas sobre el estero que llenan las mareas. Hay autobuses desde Tung Chung.
 - **Citygate Outlets:** justo encima de la estación Tung Chung del MTR. Los visitantes suelen detenerse aquí a comer o de compras antes de volver a la ciudad.
 
-Si combina una mañana en Ngong Ping con una sesión de tarde o de noche en la pista, todos los desplazamientos del día quedan dentro de Lantau.
+Si combina una mañana en Ngong Ping con una sesión de tarde o de noche en la pista, todos los desplazamientos del día quedan dentro de Lantau. El viernes hay una única sesión, a las 17:15. Las horas de inicio del sábado son las 13:00 y las 18:00, y las del domingo, las 12:00 y las 17:30.

@@ -1,6 +1,6 @@
 ---
 title: 'Festival International du Court Métrage de Clermont-Ferrand: Dates, Tickets & Venue (Clermont-Ferrand)'
-description: The Festival International du Court Métrage de Clermont-Ferrand's 2027 dates are January 29 to February 6, with screenings at La Coopérative de Mai and city-centre venues in Clermont-Ferrand.
+description: The Festival International du Court Métrage de Clermont-Ferrand's 2027 dates are January 29 to February 6, with screenings at Maison de la culture and city-centre venues in Clermont-Ferrand.
 country: France
 region: Clermont-Ferrand
 category: event
@@ -9,7 +9,7 @@ eventStartDate: '2027-01-29'
 eventEndDate: '2027-02-06'
 eventVerifiedOn: '2026-12-23'
 eventRecurring: true
-eventVenue: La Coopérative de Mai and city-centre venues
+eventVenue: Maison de la culture and city-centre venues
 eventFactsAsked: true
 heroImage:
   url: https://upload.wikimedia.org/wikipedia/commons/b/bd/Clermont_Film_Fest_Opening_2024.jpg
@@ -27,21 +27,21 @@ gallery:
 tags:
   - clermont-ferrand
   - event
-quickAnswer: The Festival International du Court Métrage de Clermont-Ferrand's 2027 dates are January 29 to February 6, with screenings at La Coopérative de Mai and city-centre venues in Clermont-Ferrand. This is the 49th edition, organised by Sauve qui peut le court métrage. The programme, ticket formats and prices are published on clermont-filmfest.org.
+quickAnswer: The Festival International du Court Métrage de Clermont-Ferrand's 2027 dates are January 29 to February 6, with screenings at Maison de la culture and city-centre venues in Clermont-Ferrand. This is the 49th edition, organised by Sauve qui peut le court métrage. The programme, ticket formats and prices are published on clermont-filmfest.org.
 faq:
   - q: When is the 2027 Clermont-Ferrand Short Film Festival?
     a: The 49th edition's dates are January 29 to February 6, 2027, in Clermont-Ferrand, France. That covers nine days of screenings.
   - q: Where are the screenings held?
-    a: The venues are La Coopérative de Mai and several screens in the city centre. The full schedule by venue is published on clermont-filmfest.org.
+    a: Screenings take place at the Maison de la culture and several other venues in the city centre. The full schedule by venue is published on clermont-filmfest.org.
   - q: Where are tickets and the programme published?
-    a: The organiser, Sauve qui peut le court métrage, publishes the schedule, ticket formats and current prices on clermont-filmfest.org.
+    a: The organiser, Sauve qui peut le court métrage, publishes the schedule and ticket formats on clermont-filmfest.org. Opening, closing and family screenings need separate tickets and reservations. Children of all ages need a ticket.
   - q: Can I follow the films without speaking French?
     a: The programme gives the subtitle language for each session. Visitors without French usually use that note to plan their days, especially for the International competition.
   - q: How do I get to Clermont-Ferrand?
     a: Direct trains from Paris-Bercy take roughly three and a half hours. The station is a short ride from Place de Jaude on bus B, and Clermont-Ferrand Auvergne Airport at Aulnat handles a smaller number of flights.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## Nine days given over to short films
@@ -52,9 +52,9 @@ The dates for the 49th edition are January 29 to February 6, 2027. The organiser
 
 A typical session puts several shorts from different countries one after another. You might sit through a hand-drawn animation, a documentary and a dark comedy without leaving your seat. If one film doesn't land, the next one starts a few minutes later.
 
-## La Coopérative de Mai and the city-centre screens
+## The Maison de la culture and the city-centre screens
 
-Screenings are spread across several sites. La Coopérative de Mai, the city's large concert hall, is the named venue, and the rest of the programme fills screens across the city centre. Clermont's centre is compact, and most festivalgoers walk between venues.
+Screenings are spread across several sites. The Maison de la culture houses the Cocteau, Vian and Gripel screens, and the rest of the programme fills screens across the city centre. The opening screenings are in Salle Jean-Cocteau at 8pm and 10:30pm on Friday, January 29. Clermont's centre is compact, and most festivalgoers walk between venues.
 
 Clermont's single tram line, Line A, runs north to south through the centre. Its Jaude stop puts you on Place de Jaude, the big square with the equestrian statue of Vercingétorix. The narrow streets of the old town climb from there to the cathedral, built from black Volvic lava stone, and it's an easy landmark when you get lost between screenings.
 
@@ -71,7 +71,7 @@ The festival has long been built around three competitions. The International co
 
 ## How the screening lines work in Clermont
 
-French festival screenings usually have free seating, and Clermont's audience is famously loyal. Regulars tend to join the line well before a competition session they care about, and popular programmes in the evening and at weekends fill up. Weekday daytime sessions are often shared with school groups and students, so a mix of ages in the room is normal.
+Opening, closing and family screenings need separate tickets and reservations, even if you have a book of ordinary tickets. Children of all ages need a ticket. French festival screenings usually have free seating, and Clermont's audience is famously loyal. Regulars tend to join the line well before a competition session they care about, and popular programmes in the evening and at weekends fill up. Weekday daytime sessions are often shared with school groups and students, so a mix of ages in the room is normal.
 
 A few habits worth copying:
 

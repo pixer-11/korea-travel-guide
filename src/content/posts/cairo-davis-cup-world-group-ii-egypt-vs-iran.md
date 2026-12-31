@@ -1,6 +1,6 @@
 ---
 title: 'Davis Cup World Group II: Egypt vs Iran: Dates, Tickets & Venue (Cairo)'
-description: 'Davis Cup World Group II: Egypt vs Iran is a Round 1 tie in Cairo, and the dates are February 5-7, 2027, with Egypt as the home nation.'
+description: 'Davis Cup World Group II: Egypt vs Iran is a two-day Round 1 tie in Cairo within the February 5–7, 2027 window, with Egypt at home.'
 country: Egypt
 region: Cairo
 category: event
@@ -25,10 +25,10 @@ gallery: []
 tags:
   - cairo
   - event
-quickAnswer: 'Davis Cup World Group II: Egypt vs Iran is a Round 1 tie in Cairo, and the dates are February 5-7, 2027, with Egypt as the home nation. The International Tennis Federation publishes the venue, order of play and ticket information on daviscup.com.'
+quickAnswer: 'Davis Cup World Group II: Egypt vs Iran is a two-day Round 1 tie in Cairo within the February 5–7, 2027 window, with Egypt at home. The International Tennis Federation publishes the venue, order of play and ticket information on daviscup.com.'
 faq:
   - q: What are the dates of Egypt vs Iran in the Davis Cup?
-    a: The tie dates are February 5-7, 2027, in Cairo. It is a World Group II Round 1 tie with Egypt as the host nation.
+    a: The tie takes place over two days in Cairo within the February 5–7, 2027 competition window. It is a World Group II Round 1 tie with Egypt as the host nation.
   - q: Where is the venue and where are tickets sold?
     a: The International Tennis Federation lists the Cairo venue, the order of play and ticket links on daviscup.com. Prices appear on the ticketing page linked from there.
   - q: How does a Davis Cup tie work?
@@ -39,6 +39,7 @@ faq:
     a: Ride-hailing apps such as Uber and Careem are the usual choice. The Cairo Metro serves downtown but does not reach every club district, and rush-hour traffic is slow.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## Two nations, one court
@@ -49,7 +50,7 @@ A tie is a series of matches called rubbers, with singles and doubles. At World 
 
 ## Dates, venue and tickets in Cairo
 
-The dates are February 5-7, 2027, in Cairo. February 5 falls on a Friday, so the window opens on Egypt's Friday–Saturday weekend, and Sunday the 7th is a working day locally.
+The Cairo tie takes place over two days within the February 5–7, 2027 competition window. February 5 falls on a Friday, so the window opens on Egypt's Friday–Saturday weekend, and Sunday the 7th is a working day locally.
 
 The ITF runs the competition and lists the venue, the daily order of play and ticket links on daviscup.com. Price details sit on the ticketing page linked from that site. The nominated players for each team appear on the tie page there too.
 
@@ -79,4 +80,4 @@ Here is how home crowds at Egyptian ties usually behave:
 - People move to and from their seats only at changeovers, never mid-game.
 - Small notes of Egyptian pounds cover snacks and tips around the venue. Cards are less reliable at kiosks.
 
-Iranian fans travel in smaller numbers but are vocal. Polite rivalry is the norm in the stands. Most rubbers are best-of-three sets, so a full day can run long. Spectators who want the doubles often stay on after the singles.
+Iranian fans travel in smaller numbers but are vocal. Polite rivalry is the norm in the stands. Most rubbers are best-of-three sets, so a full day can run long. The doubles match opens the second day's play. The first day has two singles matches, and reverse singles follow the doubles if needed.

@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: clermont-ferrand-festival-international-du-court-metrage-de-clermont-ferrand
-srcHash: '3dcf7c489467'
+srcHash: '45e4eda73f2d'
 title: 'Festival Internacional de Cortometrajes de Clermont-Ferrand: fechas, entradas y sede (Clermont-Ferrand)'
-description: Las fechas de la edición de 2027 del Festival Internacional de Cortometrajes de Clermont-Ferrand son del 29 de enero al 6 de febrero. Las proyecciones tienen lugar en La Coopérative de Mai y en varias salas del centro de la ciudad.
-quickAnswer: Las fechas de la edición de 2027 del Festival Internacional de Cortometrajes de Clermont-Ferrand (Festival International du Court Métrage de Clermont-Ferrand) son del 29 de enero al 6 de febrero. Las proyecciones se reparten entre La Coopérative de Mai y distintas salas del centro de Clermont-Ferrand. Es la 49.ª edición y la organiza la asociación Sauve qui peut le court métrage. En clermont-filmfest.org figuran la programación, las modalidades de entrada y los precios.
+description: Las fechas de la edición de 2027 del Festival Internacional de Cortometrajes de Clermont-Ferrand son del 29 de enero al 6 de febrero. Las sedes de las proyecciones son la Maison de la culture y varias salas del centro de la ciudad.
+quickAnswer: Las fechas de la edición de 2027 del Festival Internacional de Cortometrajes de Clermont-Ferrand (Festival International du Court Métrage de Clermont-Ferrand) son del 29 de enero al 6 de febrero. Las proyecciones se reparten entre la Maison de la culture y distintas salas del centro de Clermont-Ferrand. Es la 49.ª edición y la organiza la asociación Sauve qui peut le court métrage. En clermont-filmfest.org figuran la programación, las modalidades de entrada y los precios.
 faq:
   - q: ¿Cuándo es el Festival de Cortometrajes de Clermont-Ferrand de 2027?
     a: Las fechas de la 49.ª edición son del 29 de enero al 6 de febrero de 2027, en Clermont-Ferrand (Francia). Son, en total, nueve días de proyecciones.
   - q: ¿Dónde son las proyecciones?
-    a: Las sedes son La Coopérative de Mai y varias salas del centro de la ciudad. En clermont-filmfest.org figura el calendario completo, ordenado por sala.
+    a: Las proyecciones son en la Maison de la culture y en varias salas más del centro de la ciudad. En clermont-filmfest.org figura el calendario completo, ordenado por sala.
   - q: ¿Dónde se publican las entradas y la programación?
-    a: La entidad organizadora, Sauve qui peut le court métrage, publica en clermont-filmfest.org el calendario, las modalidades de entrada y los precios vigentes.
+    a: La entidad organizadora, Sauve qui peut le court métrage, publica en clermont-filmfest.org el calendario y las modalidades de entrada. Las sesiones de apertura, de clausura y para familias requieren una entrada aparte y reserva previa. Los niños necesitan entrada sea cual sea su edad.
   - q: ¿Se pueden seguir las películas sin hablar francés?
     a: En la programación se indica el idioma de los subtítulos de cada sesión. Quienes no hablan francés suelen organizar sus jornadas a partir de esa indicación, sobre todo en el caso de la competición internacional.
   - q: ¿Cómo se llega a Clermont-Ferrand?
@@ -26,9 +26,9 @@ Las fechas de la 49.ª edición son del 29 de enero al 6 de febrero de 2027. Det
 
 En una sesión típica se suceden varios cortos de distintos países. Sin moverse de la butaca, el espectador puede pasar de una animación dibujada a mano a un documental y, después, a una comedia negra. Si una película no le convence, la siguiente empieza a los pocos minutos.
 
-## La Coopérative de Mai y las salas del centro
+## La Maison de la culture y las salas del centro
 
-Las proyecciones se reparten entre varios espacios. La sede principal es La Coopérative de Mai, la gran sala de conciertos de la ciudad, y el resto de la programación ocupa diversas pantallas del centro. Como el centro de Clermont es pequeño, la mayoría de los asistentes va a pie de una sala a otra.
+Las proyecciones se reparten entre varios espacios. La Maison de la culture alberga las salas Cocteau, Vian y Gripel, y el resto de la programación se reparte entre distintas salas del centro. Las sesiones de apertura son el viernes 29 de enero a las 20:00 y a las 22:30 en la Salle Jean-Cocteau. Como el centro de Clermont es pequeño, la mayoría de los asistentes va a pie de una sala a otra.
 
 La única línea de tranvía de Clermont, la Línea A, atraviesa el centro de norte a sur. En la parada de Jaude se baja directamente a la Place de Jaude, la gran plaza presidida por la estatua ecuestre de Vercingétorix. Desde allí, las estrechas calles del casco antiguo suben hasta la catedral, construida con piedra volcánica negra de Volvic. Es una referencia muy útil para orientarse cuando uno se pierde entre una sesión y otra.
 
@@ -45,7 +45,7 @@ Desde hace años, el festival se articula en torno a tres competiciones. La inte
 
 ## Cómo funcionan las colas en Clermont
 
-En los festivales franceses, lo habitual es que las butacas no estén numeradas, y el público de Clermont tiene fama de ser muy fiel. Los asiduos suelen ponerse en la cola con mucha antelación cuando una sesión de competición les interesa especialmente, y los programas más solicitados de las noches y los fines de semana acaban llenándose. Muchas sesiones diurnas entre semana se comparten con grupos escolares y estudiantes, de modo que en la sala es normal encontrar público de todas las edades.
+Las sesiones de apertura, de clausura y para familias requieren una entrada aparte y reserva previa, incluso si dispone de un talonario de entradas ordinarias. Los niños necesitan entrada sea cual sea su edad. En los festivales franceses, lo habitual es que las butacas no estén numeradas, y el público de Clermont tiene fama de ser muy fiel. Los asiduos suelen ponerse en la cola con mucha antelación cuando una sesión de competición les interesa especialmente, y los programas más solicitados de las noches y los fines de semana acaban llenándose. Muchas sesiones diurnas entre semana se comparten con grupos escolares y estudiantes, de modo que en la sala es normal encontrar público de todas las edades.
 
 Algunas costumbres locales que conviene imitar:
 

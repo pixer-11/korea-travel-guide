@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: berlin-1verse-2nd-world-tour-europe
-srcHash: 'eeeb33dca8f7'
+srcHash: '3f37bc319a85'
 title: '1VERSE 2nd World Tour (Europe): fechas, entradas y recinto en Berlín'
-description: La fecha berlinesa de la 1VERSE 2nd World Tour (Europe) es el martes 26 de enero de 2027. El organizador publica en su web oficial el recinto y los enlaces de venta de entradas.
-quickAnswer: La fecha berlinesa de la 1VERSE 2nd World Tour (Europe) es el martes 26 de enero de 2027. El organizador publica en su web oficial el recinto y los enlaces de venta de entradas. Las fechas de Fráncfort y Múnich de la gira caen en ese mismo periodo. Para moverse por la ciudad, los fans suelen recurrir a los trenes y autobuses nocturnos de la BVG.
+description: El concierto berlinés de la 1VERSE 2nd World Tour (Europe) es el martes 26 de enero de 2027 en la sala SO36, en Oranienstraße 190, Berlín.
+quickAnswer: El concierto berlinés de la 1VERSE 2nd World Tour (Europe) es el martes 26 de enero de 2027 en la sala SO36, en Oranienstraße 190, Berlín. Las fechas de Fráncfort y Múnich de la gira caen en ese mismo periodo. Para moverse por la ciudad, los fans suelen recurrir a los trenes y autobuses nocturnos de la BVG.
 faq:
   - q: ¿Cuándo es el concierto de 1VERSE en Berlín?
-    a: La fecha berlinesa de la 1VERSE 2nd World Tour (Europe) es el martes 26 de enero de 2027.
+    a: La fecha berlinesa de la 1VERSE 2nd World Tour (Europe) es el martes 26 de enero de 2027. La apertura de puertas es a las 18:00 y el concierto, a las 19:00.
   - q: ¿Dónde se publican los datos del recinto y de las entradas?
-    a: El organizador publica en su web oficial el recinto, el horario de apertura de puertas y los enlaces de venta. Allí figuran también los precios y el plano de localidades.
+    a: El recinto es la sala SO36, en Oranienstraße 190, 10999 Berlín, en el barrio de Kreuzberg, y las entradas se venden en la tienda oficial de la sala.
   - q: ¿Qué otras ciudades europeas incluye esta etapa de la gira?
     a: La etapa europea incluye también Fráncfort y Múnich, en el mismo periodo que Berlín. Desde la estación central de Berlín (Berlin Hauptbahnhof), los trenes ICE llegan a ambas ciudades en unas cuatro horas.
   - q: ¿Cómo vuelven a casa los fans después de un concierto un martes por la noche?
@@ -26,7 +26,7 @@ A finales de enero, Berlín es una ciudad fría y con pocas horas de luz. A medi
 
 ## Entradas, recinto y dónde consultar los detalles
 
-En su web oficial, el organizador publica el recinto, el horario de apertura de puertas y los enlaces de venta. Allí figuran también los precios y el plano de localidades.
+El recinto es la sala SO36, en Oranienstraße 190, 10999 Berlín, en el barrio de Kreuzberg, y las entradas se venden en la tienda oficial de la sala. La apertura de puertas es a las 18:00 y el concierto, a las 19:00.
 
 Berlín cuenta con distintos tipos de recinto para los artistas internacionales de música pop. En Friedrichshain y Kreuzberg hay salas de conciertos de tamaño medio, y a orillas del Spree, junto a la East Side Gallery, se alza el gran pabellón. Cada uno aplica sus propias normas de acceso, y en su web detalla el tamaño de bolso permitido y los objetos que se pueden entrar.
 

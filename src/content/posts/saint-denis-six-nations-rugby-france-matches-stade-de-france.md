@@ -31,7 +31,7 @@ faq:
   - q: What are the dates of France's 2027 Six Nations matches at Stade de France?
     a: France play Wales on Saturday, February 6, 2027, with kick-off at 5:40pm, and Scotland on Sunday, February 21, 2027, with kick-off at 4:10pm. Both matches are at Stade de France in Saint-Denis, and the times are French time.
   - q: Where are official tickets sold?
-    a: The stadium's own box office at stadefrance.com sells them, and the Six Nations Rugby site links to the authorised sellers. Resale outside those channels carries a real risk of invalid tickets; stadefrance.com also runs an official ticket exchange.
+    a: The stadium's own box office at stadefrance.com sells them, and the Six Nations Rugby site links to the authorised sellers. Everyone needs their own ticket for either match, including babies and children. Resale outside those channels carries a real risk of invalid tickets; stadefrance.com also runs an official ticket exchange.
   - q: How do I get to Stade de France from central Paris?
     a: Take the RER. La Plaine–Stade de France is on RER B and Stade de France–Saint-Denis is on RER D, and both lines stop at Gare du Nord. The stadium's site shows the walking route from each station.
   - q: Is the stadium covered if it rains?
@@ -40,7 +40,7 @@ faq:
     a: The Basilica of Saint-Denis, the royal necropolis of France and an early Gothic landmark, is in the town centre close to the ground.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-31'
 ---
 
 ## Two February dates at the national stadium

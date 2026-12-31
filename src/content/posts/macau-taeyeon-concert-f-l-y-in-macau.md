@@ -36,9 +36,9 @@ tags:
 quickAnswer: The TAEYEON Concert - F.L.Y. in Macau dates are January 30 and 31, 2027, at Galaxy Arena inside the Galaxy Macau resort in Cotai, with tickets for both nights sold through galaxymacau.com/ticketing. These two Macau nights are the first overseas stop of the F.L.Y. world tour after Seoul, and iMe Macau is the organiser.
 faq:
   - q: When and where is TAEYEON's F.L.Y. concert in Macau?
-    a: The dates are January 30 and 31, 2027, and the venue for both nights is Galaxy Arena, inside the Galaxy Macau resort on the Cotai Strip. iMe Macau is the organiser.
+    a: The concerts start at 7pm on Saturday, January 30, 2027, and 6pm on Sunday, January 31, 2027, at Galaxy Arena, inside the Galaxy Macau resort on the Cotai Strip. iMe Macau is the organiser.
   - q: Where are tickets sold?
-    a: Tickets for both nights are sold through Galaxy Macau's ticketing platform at galaxymacau.com/ticketing. The seating plan and current prices are listed there.
+    a: Tickets for both nights are sold through Galaxy Macau's ticketing platform at galaxymacau.com/ticketing. Everyone needs a separate ticket, including children of any age. The seating plan and current prices are listed there.
   - q: How do I get to Galaxy Arena from Hong Kong?
     a: Either take a bus across the Hong Kong-Zhuhai-Macao Bridge to the Macau port or a ferry to Taipa Ferry Terminal. Then use Galaxy Macau's free resort shuttle or a taxi to Cotai.
   - q: Is this the first stop of the F.L.Y. tour?
@@ -47,11 +47,12 @@ faq:
     a: The Venetian and the Parisian are next door on the Cotai Strip. Taipa Village and the Taipa Houses-Museum are a short ride away, and the Historic Centre of Macau is on the peninsula.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## Two nights in Cotai
 
-The schedule lists two nights in Macau. The dates are January 30 and 31, 2027, and the venue for both is Galaxy Arena, the indoor arena inside the Galaxy Macau resort on the Cotai Strip.
+ The shows start at 7pm on Saturday, January 30, 2027, and 6pm on Sunday, January 31, 2027, at Galaxy Arena, the indoor arena inside the Galaxy Macau resort on the Cotai Strip.
 
 F.L.Y. is TAEYEON's world tour. Macau is its first stop outside Korea after the Seoul dates, so these are the first nights the show plays to an international crowd. The organiser is iMe Macau.
 
@@ -61,7 +62,7 @@ Ticketing for both nights sits on Galaxy Macau's own platform at galaxymacau.com
 
 TAEYEON is the leader and main vocalist of Girls' Generation, the group that defined second-generation K-pop. She launched her solo career in 2015 with "I". Since then she has built one of the strongest solo catalogues of any idol vocalist.
 
-Her solo work leans on the voice more than on spectacle. Ballads like "Rain" and "Fine" sit alongside brighter, groove-driven tracks such as "Weekend" and the darker pop of "INVU". No setlist for F.L.Y. appears here. Fans usually follow the Seoul shows on social media to see how the set is built before the tour leaves Korea.
+Her solo work leans on the voice more than on spectacle. Ballads like "Rain" and "Fine" sit alongside brighter, groove-driven tracks such as "Weekend" and the darker pop of "INVU".  Fans usually follow the Seoul shows on social media to see how the set is built before the tour leaves Korea.
 
 What you can count on is the crowd. TAEYEON's audience sings along hard, and the quiet ballad moments are taken seriously. Phones go up for the high notes and come down again for the slow verses.
 
@@ -107,7 +108,7 @@ Mobile payment is everywhere. Macau's own MPay and mainland wallets such as Alip
 A few habits of K-pop arena crowds hold here too:
 
 - Fans usually carry the ID used to buy their tickets, since name checks at entry are common at K-pop shows.
-- Large banners and professional camera gear are generally not welcome inside arenas. The venue's rules are listed with the tickets on galaxymacau.com.
+- Large banners and professional camera gear are generally not welcome inside arenas. Galaxy Arena prohibits suitcases of any size and bags larger than 50 × 50 × 25 cm. The venue's rules are listed with the tickets on galaxymacau.com.
 - Fan-made freebies, such as photo cards and stickers, get swapped in the corridors before the show. Asking before taking one is the norm.
 
 Signs in Macau are in Chinese and Portuguese, and English is common in the resorts. Cantonese is the street language, and Mandarin is widely understood.

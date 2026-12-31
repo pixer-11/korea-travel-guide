@@ -39,12 +39,12 @@ draft: false
 eventVerifiedOn: '2026-12-28'
 eventOffers:
   url: https://www.stgpresents.org/events/k-pop-superstars-live/
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-31'
 ---
 
 ## A Sunday matinee-hour K-pop night
 
-K-POP Superstars Live - Seattle plays The Moore Theatre on Sunday, January 24, 2027. Doors open at 4pm and the show starts at 5pm. It is a tribute show: a live cast covers songs by BTS, TXT, ROSÉ, FIFTY FIFTY, KATSEYE, Jung Kook and BLACKPINK, along with HUNTR/X and the Saja Boys from the film KPop Demon Hunters. The theatre's page says the show has no link to the artists it covers. The early start leaves the evening free for dinner.
+K-POP Superstars Live - Seattle plays The Moore Theatre on Sunday, January 24, 2027. Doors open at 4pm and the show starts at 5pm. It is a tribute show: a live cast covers songs by BTS, TXT, ROSÉ, FIFTY FIFTY, KATSEYE, Jung Kook and BLACKPINK, along with HUNTR/X and the Saja Boys from the film KPop Demon Hunters. The show has no link to the artists it covers. The early start leaves the evening free for dinner.
 
 STG Presents and Locomotive Live present the show. STG Presents is the Seattle Theatre Group, the nonprofit that runs The Moore along with the Paramount and Neptune theatres. Its box office handles tickets for the venue, and all seats are reserved.
 
@@ -75,6 +75,6 @@ K-pop shows have their own etiquette, and Seattle fans follow it. These are the 
 - **Merch line:** when there is a merch table, the line forms as soon as doors open at 4pm, so many fans come in at 4 to shop before the show at 5.
 - **Phones:** short clips are normal. Holding a phone up for a whole song blocks the view for people on the steep balconies behind you, and fans who do it get glared at.
 
-Tickets are scanned on phones at the Second Avenue doors. The Moore is a seated venue, so people mostly dance at their seats. The aisles stay clear for ushers.
+Tickets are scanned on phones at the Second Avenue doors. Large bags are fully searched before they can go inside, which takes time. The Moore is a seated venue, so people mostly dance at their seats. The aisles stay clear for ushers.
 
 After the show, Belltown's restaurants on Second and First Avenues are a short walk north. Pike Place's late-night spots are a short walk south.

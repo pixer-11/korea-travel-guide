@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tashkent-tft-expo-tashkent-fashion-and-textile-fair
-srcHash: '1eb88cc311ba'
+srcHash: '043934b77e92'
 title: 'TFT Expo (Tashkent Fashion and Textile Fair): fechas, entradas y sede (Taskent)'
 description: Las fechas de la TFT Expo (Tashkent Fashion and Textile Fair) son del 25 al 27 de enero de 2027, con sede en el Central Asian Expocenter (CAEx), 1 Milliy Bog Street, Tashkent.
 quickAnswer: Las fechas de la TFT Expo (Tashkent Fashion and Textile Fair) son del 25 al 27 de enero de 2027, y su sede es el Central Asian Expocenter (CAEx), en 1 Milliy Bog Street, Tashkent. En tftexpo.com, el organizador publica las fechas, las entradas y el registro de visitantes. La mayoría de los visitantes profesionales recorren los pabellones durante una o dos jornadas completas y llegan al recinto en taxi solicitado por aplicación.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo y dónde es la TFT Expo 2027?
     a: Las fechas de la TFT Expo (Tashkent Fashion and Textile Fair) son del 25 al 27 de enero de 2027. Su sede es el Central Asian Expocenter (CAEx), en 1 Milliy Bog Street, Tashkent, Uzbekistán.
   - q: ¿Dónde se publican las entradas y el registro de visitantes?
-    a: En su web oficial, tftexpo.com, el organizador publica los enlaces de entradas y de registro, junto con la información para expositores.
+    a: En su web oficial, tftexpo.com, el organizador publica los enlaces de entradas y de registro, junto con la información para expositores. Todos los visitantes deben registrarse, las acreditaciones son intransferibles y el organizador puede pedir un documento de identidad.
   - q: ¿Cómo se suele llegar al CAEx?
     a: La mayoría de los asistentes recurre a Yandex Go, una aplicación de transporte con conductor que muestra la tarifa antes del trayecto y admite pago con tarjeta o en efectivo. El metro de Taskent resulta práctico para moverse por el centro, aunque lo habitual es cubrir el último tramo hasta el recinto en taxi.
   - q: ¿Cuánto tiempo suelen dedicar los visitantes a la feria?
@@ -20,7 +20,7 @@ faq:
 
 ## Tres días de enero entre tejidos y contratos
 
-Las fechas de la edición de 2027 son del 25 al 27 de enero. Ante todo, la TFT Expo (Tashkent Fashion & Textile Expo) es una feria profesional. Los pasillos están flanqueados por estands, y entre ellos circulan compradores, agentes de aprovisionamiento y fabricantes con muestrarios de tejidos y tarjetas de visita en la mano.
+Las fechas de la edición de 2027 son del 25 al 27 de enero. El acceso a la TFT Expo (Tashkent Fashion & Textile Expo) está reservado a los profesionales del sector. Los pasillos están flanqueados por estands, y entre ellos circulan compradores, agentes de aprovisionamiento y fabricantes con muestrarios de tejidos y tarjetas de visita en la mano.
 
 El escenario no podría ser más apropiado. Uzbekistán figura entre los grandes productores de algodón del mundo y, en las dos últimas décadas, ha pasado de exportar la fibra en bruto a hilarla, tejerla y confeccionarla dentro del país. Una feria en Taskent (Tashkent) sitúa al visitante muy cerca de esa cadena de suministro.
 
@@ -46,7 +46,7 @@ Los ciudadanos de muchos países pueden entrar en Uzbekistán sin visado o con u
 
 ## Cómo sacar partido a los pabellones
 
-En los estands se negocia en ruso y en uzbeko, aunque el inglés es habitual entre los expositores orientados a la exportación. Los compradores con experiencia llevan tarjetas de visita impresas y cuentan con un contacto o intérprete que hable ruso. Para cuestiones técnicas, como el gramaje del tejido o los pedidos mínimos, las aplicaciones de traducción cubren las lagunas.
+En los estands se negocia en ruso y en uzbeko, aunque el inglés es habitual entre los expositores orientados a la exportación. Los compradores con experiencia llevan tarjetas de visita impresas y van acompañados de un contacto o un intérprete que hable ruso. Para cuestiones técnicas, como el gramaje del tejido o los pedidos mínimos, las aplicaciones de traducción cubren las lagunas.
 
 Algunas costumbres facilitan la jornada:
 
@@ -55,4 +55,4 @@ Algunas costumbres facilitan la jornada:
 - **Dinero:** la moneda es el som uzbeko (so'm). Las tarjetas locales funcionan con las redes Uzcard y Humo, mientras que las Visa y Mastercard extranjeras se aceptan en hoteles y establecimientos grandes. Llevar algo de efectivo resulta práctico para los puestos de comida y los mercados.
 - **Muestras:** es frecuente que los expositores entreguen muestras de tejido, por lo que los visitantes suelen traer una bolsa resistente para llevárselas.
 
-Las veladas son para el plov. La mayoría de los visitantes acude al Centro de Plov de Asia Central (Central Asian Plov Centre), junto a la torre de televisión, donde el arroz se cocina en enormes kazanes. Aquí es un plato de mediodía y a menudo se agota a media tarde. Bajo su cúpula turquesa, el bazar Chorsu vende algodón en bruto, bordados suzani y sedas ikat. Ambos lugares reflejan la tradición textil de la que nace la feria.
+A la hora de almorzar, toca comer plov. La mayoría de los visitantes acude al Centro de Plov de Asia Central (Central Asian Plov Centre), junto a la torre de televisión, donde el arroz se cocina en enormes kazanes. Aquí es un plato de mediodía y a menudo se agota a media tarde. Bajo su cúpula turquesa, el bazar Chorsu vende algodón en bruto, bordados suzani y sedas ikat. El bazar refleja la tradición textil de la que nace la feria.

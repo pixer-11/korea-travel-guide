@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: munich-alte-pinakothek
-srcHash: '6337fc92e549'
+srcHash: 'd0348829edf2'
 title: 'Alte Pinakothek: guía de viaje de Múnich (4.7★)'
-description: 'En plena Barer Straße, dentro del barrio de museos de Maxvorstadt, la Alte Pinakothek reúne a los grandes maestros de la pintura en Múnich: unas 900 obras expuestas, de Durero a Rubens. 4.7★ (13,526 reseñas). Opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En plena Barer Straße, dentro del barrio de museos de Maxvorstadt, la Alte Pinakothek es la pinacoteca muniquesa de los grandes maestros, con unas 900 obras expuestas que van de Durero a Rubens. Cierra los lunes, mientras que martes y miércoles abre hasta las 8pm. Los fines de semana hay mucha gente durante toda la jornada, de 10am a 6pm. Conviene, por tanto, elegir un día laborable y, a ser posible, aprovechar una de esas dos tardes de cierre tardío.
+description: 'En plena Barer Straße, dentro del barrio de museos de Maxvorstadt, la Alte Pinakothek reúne a los grandes maestros de la pintura en Múnich: unas 700 obras expuestas, de Durero a Rubens. 4.7★ (13,526 reseñas). Opiniones de los visitantes, horarios y consejos.'
+quickAnswer: En plena Barer Straße, dentro del barrio de museos de Maxvorstadt, la Alte Pinakothek es la pinacoteca muniquesa de los grandes maestros, con unas 700 obras expuestas que van de Durero a Rubens. Suele cerrar los lunes, mientras que martes y miércoles abre hasta las 8pm. Los fines de semana hay mucha gente durante toda la jornada, de 10am a 6pm. Conviene, por tanto, elegir un día laborable y, a ser posible, aprovechar una de esas dos tardes de cierre tardío.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar la Alte Pinakothek?
     a: 'Sábados y domingos el museo está concurrido durante toda la jornada, de 10am a 6pm, así que es mejor evitarlos siempre que se pueda y optar por un día laborable. Lo ideal son las tardes de martes y miércoles: el museo no cierra hasta las 8pm y para entonces casi todos los grupos ya se han marchado.'
   - q: ¿Abre la Alte Pinakothek los lunes?
-    a: No, los lunes permanece cerrada. Martes y miércoles abre de 10am a 8pm, y de jueves a domingo, de 10am a 6pm.
+    a: Los lunes suele permanecer cerrada, pero el Lunes de Pascua y el Lunes de Pentecostés abre de 10am a 6pm. Martes y miércoles abre de 10am a 8pm, y de jueves a domingo, de 10am a 6pm.
   - q: ¿Cómo se llega a la Alte Pinakothek?
     a: El tranvía 27 para justo delante, en la parada Pinakotheken. Otra opción es tomar la U2 hasta Theresienstraße, o bien la U2 o la U8 hasta Königsplatz, y caminar unos diez minutos. El autobús 100 también tiene una parada cerca.
   - q: ¿Cuánto tiempo hay que dedicarle?
@@ -26,7 +26,7 @@ Merece la pena fijarse bien en la fachada sur. Hay tramos de ladrillo desnudo, s
 
 ## Qué cuelga de sus paredes
 
-En cada momento se exponen unas 900 pinturas, en su mayoría de entre los siglos XIV y XVIII. Están agrupadas por escuelas nacionales: alemana, neerlandesa y flamenca, italiana, francesa y española. Las salas principales ocupan la planta superior y forman una hilera de altas estancias iluminadas cenitalmente, flanqueadas por gabinetes más pequeños.
+En cada momento se exponen unas 700 pinturas, en su mayoría de entre los siglos XIV y XVIII. Están agrupadas por escuelas nacionales: alemana, neerlandesa y flamenca, italiana, francesa y española. Las salas principales ocupan la planta superior y forman una hilera de altas estancias iluminadas cenitalmente, flanqueadas por gabinetes más pequeños.
 
 Estas son las obras que atraen a la mayoría de los visitantes:
 
@@ -46,7 +46,7 @@ Dedique a esta sala más tiempo del que crea necesario. Primero, retírese hasta
 
 ## Una tarde tranquila entre pinturas
 
-El horario tiene una particularidad muy práctica: martes y miércoles las puertas no se cierran hasta las 8pm. De jueves a domingo el cierre es a las 6pm, y los lunes el museo no abre.
+El horario tiene una particularidad muy práctica: martes y miércoles las puertas no se cierran hasta las 8pm. De jueves a domingo el cierre es a las 6pm, y los lunes el museo suele permanecer cerrado, salvo algunos festivos.
 
 Durante el fin de semana hay afluencia todo el día, de 10am a 6pm, de modo que no existe una franja tranquila a la que apuntar en sábado o domingo. La alternativa evidente es una tarde de martes o miércoles. A última hora casi todos los oficinistas y grupos organizados se han ido, y esas dos horas adicionales permiten recorrer el museo sin prisas. Si solo puede venir en fin de semana, empiece por la sala de Rubens y por los Durero antes de que se llenen.
 

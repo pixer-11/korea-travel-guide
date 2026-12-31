@@ -1,17 +1,17 @@
 ---
 lang: zh
 slug: clermont-ferrand-festival-international-du-court-metrage-de-clermont-ferrand
-srcHash: '3dcf7c489467'
+srcHash: '45e4eda73f2d'
 title: 克莱蒙费朗国际短片电影节：日期、票务与场地（克莱蒙费朗）
-description: 2027年克莱蒙费朗国际短片电影节日程为1月29日至2月6日，放映地点为克莱蒙费朗的La Coopérative de Mai及市中心多处影厅。
-quickAnswer: 2027年克莱蒙费朗国际短片电影节日程为1月29日至2月6日，放映地点为克莱蒙费朗的La Coopérative de Mai及市中心多处影厅。本届为第49届，由Sauve qui peut le court métrage协会主办。节目单、票种及票价均发布于clermont-filmfest.org。
+description: 2027年克莱蒙费朗国际短片电影节日程为1月29日至2月6日，放映地点为克莱蒙费朗的Maison de la culture及市中心多处影厅。
+quickAnswer: 2027年克莱蒙费朗国际短片电影节日程为1月29日至2月6日，放映地点为克莱蒙费朗的Maison de la culture及市中心多处影厅。本届为第49届，由Sauve qui peut le court métrage协会主办。节目单、票种及票价均发布于clermont-filmfest.org。
 faq:
   - q: 2027年克莱蒙费朗短片电影节在什么时候？
     a: 第49届的日程为2027年1月29日至2月6日，地点为法国克莱蒙费朗，放映为期九天。
   - q: 放映在哪里举行？
-    a: 场地为La Coopérative de Mai及市中心的多处影厅。按场馆排列的完整时间表发布于clermont-filmfest.org。
+    a: 放映地点为Maison de la culture及市中心的其他几处场馆。按场馆排列的完整时间表发布于clermont-filmfest.org。
   - q: 门票和节目单在哪里发布？
-    a: 主办方Sauve qui peut le court métrage在clermont-filmfest.org上发布放映时间表、票种及现行票价。
+    a: 主办方Sauve qui peut le court métrage在clermont-filmfest.org上发布放映时间表和票种。开幕场、闭幕场和家庭场均须另行购票并预约。儿童无论年龄大小都需要门票。
   - q: 不懂法语能看懂影片吗？
     a: 节目单会标明每场放映的字幕语言。不懂法语的观众通常会依据这条说明安排行程，国际竞赛单元尤其如此。
   - q: 如何前往克莱蒙费朗？
@@ -26,9 +26,9 @@ faq:
 
 一场常规放映通常会把几部来自不同国家的短片连在一起播。坐在同一个座位上，你可能先看一部手绘动画，接着是一部纪录片，再来一部黑色喜剧。哪部片子不对胃口也无妨，几分钟后下一部就开场了。
 
-## La Coopérative de Mai与市中心影厅
+## Maison de la culture与市中心影厅
 
-放映分散在多个场地。有名有姓的场馆是城里的大型音乐厅La Coopérative de Mai，其余场次则分布在市中心各处的影厅。克莱蒙市中心不大，多数观众都是步行往返于各场馆之间。
+放映分散在多个场地。Maison de la culture内设Cocteau、Vian和Gripel三个影厅，其余场次则分布在市中心各处的影厅。开幕放映时间为1月29日（周五）晚上8点和10点30分，地点为Salle Jean-Cocteau。克莱蒙市中心不大，多数观众都是步行往返于各场馆之间。
 
 克莱蒙只有一条有轨电车线路，即A线，自北向南穿过市中心。在Jaude站下车，便是若德广场（Place de Jaude）。这座大广场上矗立着维钦托利的骑马雕像。从广场出发，老城的窄巷一路向上通往大教堂。教堂由黑色的沃尔维克熔岩石砌成，在两场放映之间迷了路时，它是很好认的地标。
 
@@ -45,7 +45,7 @@ faq:
 
 ## 克莱蒙的排队入场之道
 
-法国电影节放映通常不对号入座，而克莱蒙的观众出了名地忠实。老观众往往会为自己在意的竞赛场次提早很久去排队，晚间和周末的热门场次常常爆满。工作日白天的场次经常有学校团体和学生一同观看，所以放映厅里老少同堂是常事。
+即使你有普通场次的套票，开幕场、闭幕场和家庭场仍须另行购票并预约。儿童无论年龄大小都需要门票。法国电影节放映通常不对号入座，而克莱蒙的观众出了名地忠实。老观众往往会为自己在意的竞赛场次提早很久去排队，晚间和周末的热门场次常常爆满。工作日白天的场次经常有学校团体和学生一同观看，所以放映厅里老少同堂是常事。
 
 以下几个习惯值得效仿：
 

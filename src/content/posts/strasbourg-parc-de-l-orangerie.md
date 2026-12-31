@@ -74,46 +74,36 @@ quickAnswer: >-
   lake, and the 17th-century layout, and budget 90 minutes to half a day.
 faq:
   - q: What are the opening hours for Parc de l'Orangerie?
-    a: 'Daily, 7am to 8pm, with no listed variation by day of the week.'
+    a: Daily, 7am to 8pm.
   - q: When is the quietest time to visit?
-    a: >-
-      Both weekdays and weekends are calmest from 7am to 11am. Weekend
-      afternoons from 1pm to 7pm are the busiest, so avoid that window if you
-      want space to yourself.
+    a: Both weekdays and weekends are calmest from 7am to 11am. Weekend afternoons from 1pm to 7pm are the busiest, so avoid that window if you want space to yourself.
   - q: How do I get to Parc de l'Orangerie without a car?
-    a: >-
-      Take Tram E or C to Droits de l'Homme, or Tram E to Parlement Européen.
-      Both stops are a few minutes' walk from park entrances.
+    a: Take Tram E to Droits de l'Homme or Parlement Européen. Both stops are a few minutes' walk from park entrances.
   - q: How long should I plan for a visit?
-    a: >-
-      A quick loop around the lake takes under 30 minutes. Budget 90 minutes to
-      see the storks, farm, and lake properly, or a half-day if you're combining
-      it with the nearby European Parliament area.
+    a: A quick loop around the lake takes under 30 minutes. Budget 90 minutes to see the storks and lake properly, or a half-day if you're combining it with the nearby European Parliament area.
   - q: Is there an entry fee?
-    a: >-
-      No, the park itself is free to enter, including the small farm. Boat
-      rentals on the lake and the terrace restaurant are paid extras.
+    a: No, the park itself is free to enter. Visits to MICADO, the animal behaviour centre that replaced the small farm, require advance registration. Boat rentals on the lake and the terrace restaurant are paid extras.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-22'
+updatedDate: '2026-12-31'
 ---
 
 ## What you're actually walking into
 
-Parc de l'Orangerie dates to 1692, laid out on the orders of Marshal Vauban and later reshaped in the English landscape style for Empress Josephine's visit in 1804. The pavilion at its center still carries her name. Storks nest here year-round in open-air enclosures, a deliberate nod to Alsace's regional symbol, and you'll hear them clacking their beaks before you spot the nests in the treetops.
+Parc de l'Orangerie grew from an avenue laid out in 1692 by Marshal d'Huxelles, the town's military commander, and was reshaped in the English landscape style between 1830 and 1848. The pavilion at its center was built between 1804 and 1807 and still carries Empress Josephine's name. Storks nest here year-round in open-air enclosures, a deliberate nod to Alsace's regional symbol, and you'll hear them clacking their beaks before you spot the nests in the treetops.
 
-The park spreads across roughly 26 hectares, with a boating lake at its heart where you can rent a rowboat by the hour. Water birds, mostly ducks and swans, cluster along the banks near the café terrace. A small farm with goats and rabbits sits toward the northern end, popular with families and free to enter.
+The park spreads across roughly 26 hectares, with a boating lake at its heart where you can rent a rowboat by the hour. Water birds, mostly ducks and swans, cluster along the banks near the café terrace. The former small farm towards the northern end became MICADO, an animal behaviour education centre, on 28 February 2026. You must register in advance at sortiesnature.org for visits on the first Sunday and third Wednesday of each month or during selected school holidays.
 
 ## Getting there and getting your bearings
 
-The park sits at the northeastern edge of the European quarter, a 10-minute walk from the European Parliament and Council of Europe buildings. Tram E or C to Droits de l'Homme, or Tram E to Parlement Européen, both drop you within a few minutes' walk.
+The park sits at the northeastern edge of the European quarter, a 10-minute walk from the European Parliament and Council of Europe buildings. Tram E drops you within a few minutes' walk at either Droits de l'Homme or Parlement Européen.
 
 - Main entrance: near Place de Bordeaux, closest to trams
 - Boating lake: center of the park, rentals typically run spring through early autumn
 - Stork enclosures: scattered along the main paths, no ticket needed
 - Terrace restaurant (Buerehiesel area): sit-down option if you want a proper meal
 
-It's open every day, 7am to 8pm, with no seasonal variation listed, so plan around those hours regardless of the day of the week.
+The park is open every day from 7am to 8pm.
 
 ## Timing it right
 

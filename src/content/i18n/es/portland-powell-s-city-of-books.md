@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: portland-powell-s-city-of-books
-srcHash: '123c5d8ef286'
+srcHash: 'c82d99afadcf'
 title: 'Powell''s City of Books: guía de viaje de Portland (4.9★)'
 description: En el número 1005 de W Burnside St, donde el centro de Portland se encuentra con el Pearl District, Powell's City of Books ocupa una manzana entera y reúne libros nuevos y usados en las mismas estanterías. Con 4.9★ (39,524 reseñas), aquí encontrará qué opinan los visitantes, el horario y consejos prácticos.
 quickAnswer: En el número 1005 de W Burnside St, donde el centro de Portland se encuentra con el Pearl District, Powell's City of Books ocupa una manzana entera y reúne libros nuevos y usados en las mismas estanterías. Abre todos los días de 10am–9pm. Entre semana, las franjas más tranquilas son de 10am–11am y de 8pm–9pm; el fin de semana, la de 8pm–9pm. Conviene evitar los sábados y domingos entre las 11am y las 7pm, que es cuando más gente hay.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cómo se llega a Powell's sin coche?
     a: La opción más cómoda es la línea NS del tranvía de Portland (Portland Streetcar), que para en NW 10th Avenue y NW 11th Avenue, a una manzana de la librería. Desde Pioneer Courthouse Square, en el centro, hay unos diez minutos a pie en dirección norte.
   - q: ¿Cuánto tiempo conviene dedicarle a Powell's?
-    a: Reserve como mínimo 90 minutos para recorrer las salas, identificadas por colores, y la sala de libros raros del piso superior. Los lectores más entusiastas suelen quedarse media jornada.
+    a: Reserve como mínimo 90 minutos para recorrer las salas, identificadas por colores, y la sala de libros raros del piso superior (Rare Book Room), que abre todos los días de 10am a 5pm. Los lectores más entusiastas suelen quedarse media jornada.
   - q: ¿Qué hay cerca de Powell's City of Books?
     a: A pocas manzanas hacia el norte se encuentran las galerías del Pearl District y Jamison Square. El Jardín Chino Lan Su (Lan Su Chinese Garden), en Old Town Chinatown, queda a unos quince minutos a pie hacia el este, y Pioneer Courthouse Square, a unos diez minutos hacia el sur.
 ---
@@ -22,7 +22,7 @@ faq:
 
 Lo primero, nada más cruzar la puerta, es hacerse con un plano de la tienda. Powell's ocupa toda una manzana de West Burnside, entre NW 10th Avenue y NW 11th Avenue. Cada planta se divide en salas identificadas por colores, y en cada una se agrupan temas distintos. Sobre las escaleras cuelgan carteles indicativos, y las columnas están numeradas para que el personal pueda orientarle hacia un pasillo concreto.
 
-Lo que la distingue de cualquier otra es su forma de ordenar los libros. Los ejemplares usados comparten estante con los nuevos, de modo que en una misma hilera pueden convivir varias ediciones de un mismo título. Walter Powell la fundó en 1971, y se la suele considerar la mayor librería independiente de libros nuevos y usados del mundo. En el piso superior hay una sala de libros raros que merece una visita, aunque solo sea para curiosear las vitrinas.
+Lo que la distingue de cualquier otra es su forma de ordenar los libros. Los ejemplares usados comparten estante con los nuevos, de modo que en una misma hilera pueden convivir varias ediciones de un mismo título. Walter Powell la fundó en 1971, y se la suele considerar la mayor librería independiente de libros nuevos y usados del mundo. En el piso superior está la sala de libros raros (Rare Book Room), que abre todos los días de 10am a 5pm. Merece una visita, aunque solo sea para curiosear las vitrinas.
 
 ## Cómo llegar a West Burnside
 

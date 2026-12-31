@@ -1,13 +1,13 @@
 ---
 lang: zh
 slug: mexico-city-sombr-you-are-the-reason-tour
-srcHash: 'a7335a7732f2'
+srcHash: '6d69bc1e3603'
 title: Sombr“You Are the Reason”巡演墨西哥城站：日期、门票与场馆
 description: Sombr“You Are the Reason”巡演墨西哥城站的日程为2027年1月29日和30日，场馆为Pepsi Center WTC，暖场嘉宾是Florence Road。
-quickAnswer: Sombr“You Are the Reason”巡演墨西哥城站的日程为2027年1月29日和30日，场馆为Pepsi Center WTC，暖场嘉宾是Florence Road。这座室内场馆位于那不勒斯区（Colonia Nápoles）起义者大道南段（Avenida Insurgentes Sur）的世界贸易中心综合体内。巡演日期和购票链接都发布在歌手的官方网站上。
+quickAnswer: Sombr“You Are the Reason”巡演墨西哥城站的日程为2027年1月29日和30日，场馆为Pepsi Center WTC，暖场嘉宾是Florence Road。这座室内场馆位于那不勒斯区（Colonia Nápoles）达科他街（Dakota）的世界贸易中心综合体内。巡演日期和购票链接都发布在歌手的官方网站上。
 faq:
   - q: Sombr墨西哥城站的演出日期和场馆是什么？
-    a: 演出日期为2027年1月29日和1月30日，两晚都在Pepsi Center WTC举行。场馆位于那不勒斯区（Colonia Nápoles）起义者大道南段（Avenida Insurgentes Sur）的世界贸易中心综合体内。
+    a: 演出日期为2027年1月29日和1月30日，两晚的场馆均为Pepsi Center WTC，位于那不勒斯区（Colonia Nápoles）达科他街（Dakota）的世界贸易中心综合体内。两场的开演时间均为晚上9点。
   - q: 暖场嘉宾是谁？
     a: “You Are the Reason”巡演的暖场嘉宾是Florence Road，他们先登台，之后才是Sombr的主秀。
   - q: 去Pepsi Center WTC一般怎么走？
@@ -18,7 +18,7 @@ faq:
     a: 世贸中心园区内有西凯罗斯多元文化广场（Polyforum Siqueiros），里面有大卫·阿尔法罗·西凯罗斯的巨幅壁画。沿起义者大道南段再往南是下沉公园（Parque Hundido）；往北坐一小段车就到罗马区和孔德萨区，吃饭喝酒都方便。
 ---
 
-## 起义者大道上的两个夜晚
+## 那不勒斯区的两个夜晚
 
 墨西哥城站一共演两晚，日程为2027年1月29日和1月30日，两场都在Pepsi Center WTC举行。本轮巡演的暖场嘉宾是Florence Road。
 
@@ -28,7 +28,7 @@ Sombr是纽约创作歌手Shane Boose的艺名。他在卧室里录下的歌，�
 
 ## 走进Pepsi Center WTC
 
-Pepsi Center WTC是一座嵌在墨西哥城世界贸易中心里的室内演出场馆。世贸中心那座高楼矗立在起义者大道南段，几十年来一直是那不勒斯区天际线上的地标。场馆位于综合体底部，入场时要穿过大楼的会展厅和停车坡道，而不是走过一片开阔的广场。
+Pepsi Center WTC位于那不勒斯区的达科他街，是一座嵌在墨西哥城世界贸易中心里的室内演出场馆。世贸中心那座高楼矗立在起义者大道南段，几十年来一直是那不勒斯区天际线上的地标。场馆位于综合体底部，入场时要穿过大楼的会展厅和停车坡道，而不是走过一片开阔的广场。
 
 按墨西哥城的标准，这里属于中等规模：比俱乐部大，又远小于体育场级别的体育宫（Palacio de los Deportes）。这样的尺度很适合一位靠嗓音和吉他撑起作品的歌手，站在内场大部分位置，都能看清台上人的面孔。
 
@@ -42,7 +42,7 @@ Pepsi Center WTC是一座嵌在墨西哥城世界贸易中心里的室内演出�
 
 ## 门票与演出流程
 
-歌手在官网上公布了“You Are the Reason”巡演的全部日期，包括墨西哥城在内，每座城市都附有票务平台的链接。票档、票价和入场时间都印在票务平台的演出页面和门票上。
+歌手在官网上公布了“You Are the Reason”巡演的全部日期，包括墨西哥城在内，每座城市都附有票务平台的链接。两场的开演时间均为晚上9点，场馆通常提前两小时开放入场，也就是晚上7点。
 
 当晚流程和这类演出惯常的安排一样：
 

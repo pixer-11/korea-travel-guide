@@ -32,14 +32,14 @@ gallery:
 tags:
   - buenos aires
   - event
-quickAnswer: Jack Johnson in Buenos Aires is on February 5, 2027, at Movistar Arena in the Villa Crespo neighbourhood, one stop on his 2027 South American tour. The arena sits on Calle Humboldt, a walk from the Dorrego and Malabia stations on Subte Line B. Ticket sales and the night's details come from the venue and the tour's official channels.
+quickAnswer: Jack Johnson in Buenos Aires is on February 5, 2027, at Movistar Arena in the Villa Crespo neighbourhood, one stop on his 2027 South American tour. The arena is a walk from the Dorrego and Malabia stations on Subte Line B. Each ticket names its entrance, either Humboldt 450 or Avenida Corrientes 6094. Ticket sales and the night's details come from the venue and the tour's official channels.
 faq:
   - q: When and where is Jack Johnson's Buenos Aires concert?
-    a: The date is February 5, 2027, and the venue is Movistar Arena on Calle Humboldt in Villa Crespo, Buenos Aires. It is part of his 2027 South American tour.
+    a: The date is February 5, 2027, and the venue is Movistar Arena in Villa Crespo, Buenos Aires. Doors open at 7pm and the show starts at 9pm. It is part of his 2027 South American tour.
   - q: Which Subte station is closest to Movistar Arena?
     a: Dorrego on Line B is the usual choice, about a 10–15 minute walk. Malabia, also on Line B, is a little further. You pay for both with a SUBE card.
   - q: Where are tickets sold?
-    a: Tickets are sold through the arena's official ticketing partner, and Movistar Arena's own site lists the event. Prices and seating maps are posted there.
+    a: Tickets and seating maps are available through Movistar Arena. Children under three cannot enter, and under-14s must come with an adult over 18.
   - q: Is the venue indoors?
     a: Yes. Movistar Arena is a covered indoor arena, so February's summer storms don't affect the show.
   - q: Where do visitors usually stay and eat?
@@ -49,7 +49,7 @@ draft: false
 eventOrganizer:
   name: Move Concerts
   url: https://moveconcerts.com/es-ar/agenda-2/
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## A Hawaiian songbook in a porteño summer
@@ -62,7 +62,7 @@ His catalogue reaches back to *Brushfire Fairytales* (2001) and the albums that 
 
 The Buenos Aires date is February 5, 2027, and the venue is Movistar Arena. The show is part of his 2027 South American tour dates, which take in other cities on the continent around the same weeks.
 
-Ticket sales for the arena go through its official ticketing partner, and the venue's own site lists its events. Prices, seating maps and door times are published there.
+Tickets are available through Movistar Arena's official website. Prices, seating maps and door times are published there.
 
 Fans travelling in from abroad usually treat the concert as the anchor of a few days in the city. February is high summer and peak holiday season for Argentines too, so hotels in Palermo and Villa Crespo fill up.
 
@@ -74,9 +74,9 @@ The room is a modern bowl of tiered seating around a flat floor. For a seated-fe
 
 The building sits on Calle Humboldt, right beside the stadium of Club Atlético Atlanta, the neighbourhood football club. On show nights the pavement outside fills with queues along the block. Street vendors sell drinks and snacks near the entrances.
 
-## Getting to Calle Humboldt
+## Getting to Movistar Arena
 
-The Subte is the simplest way in. Line B runs under Avenida Corrientes, and two of its stations put you within walking distance of the arena:
+The Subte is the simplest way in. Each ticket names its entrance, either Humboldt 450 or Avenida Corrientes 6094. Line B runs under Avenida Corrientes, and two of its stations put you within walking distance of the arena:
 
 - **Dorrego** (Line B): the closest for most people, about a 10–15 minute walk through Villa Crespo's residential blocks.
 - **Malabia** (Line B): slightly further, handy if you're eating near Corrientes first.
@@ -92,7 +92,7 @@ A few local habits make the night easier.
 - **Tipping:** in sit-down restaurants, leaving around 10% in cash for the waiter is the norm.
 - **Dinner timing:** porteños eat late. A table at 9pm is early, and many people eat after the show instead of before it.
 
-At the venue, people usually bring only what they can hold. Arenas in Buenos Aires search bags at the door, and a small bag gets through security faster than a backpack.
+At the venue, people usually bring only what they can hold. Arenas in Buenos Aires search bags at the door, and Movistar Arena bars bags and backpacks larger than 35 × 35 × 15 cm.
 
 ## Villa Crespo before and after
 

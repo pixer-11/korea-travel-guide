@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: taipei-fifty-fifty-concert
-srcHash: 'ac3385942f76'
+srcHash: '07cb13fc6001'
 title: 'Concierto de Fifty Fifty en Taipéi: fechas, entradas y recinto'
 description: El concierto de Fifty Fifty en Taipéi es el 31 de enero de 2027, en LEGACY TERA.
-quickAnswer: 'El concierto de Fifty Fifty en Taipéi es el 31 de enero de 2027, en LEGACY TERA. Es la parada taiwanesa de la gira ''2026-27 FIFTY FIFTY Asia Fancon Tour [Still LoBubble]''. Las entradas, el plano de asientos y el horario de apertura de puertas figuran en la página de venta del organizador de la gira. No se trata de un concierto de gira convencional, sino de un encuentro musical con los fans: el público puede esperar canciones intercaladas con charlas y actividades para los seguidores, todo ello en una sala del tamaño de un club de música en directo.'
+quickAnswer: 'El concierto de Fifty Fifty en Taipéi es el 31 de enero de 2027, en LEGACY TERA. Es la parada taiwanesa de la gira ''2026-27 FIFTY FIFTY Asia Fancon Tour [Still LoBubble]''. La hora de inicio del concierto es a las 18:00 y todas las localidades son numeradas. No se trata de un concierto de gira convencional, sino de un encuentro musical con los fans: el público puede esperar canciones intercaladas con charlas y actividades para los seguidores, todo ello en una sala del tamaño de un club de música en directo.'
 faq:
   - q: ¿Cuándo y dónde es el concierto de Fifty Fifty en Taipéi?
-    a: La fecha es el domingo 31 de enero de 2027, y el recinto es LEGACY TERA, en Taipéi. Forma parte de la gira '2026-27 FIFTY FIFTY Asia Fancon Tour [Still LoBubble]'.
+    a: El concierto es el domingo 31 de enero de 2027 a las 18:00 en LEGACY TERA, en Taipéi. Forma parte de la gira '2026-27 FIFTY FIFTY Asia Fancon Tour [Still LoBubble]'.
   - q: ¿Es un concierto normal o un encuentro con fans?
     a: Es un concierto para fans, lo que en el mundo del K-pop se conoce como «fancon». En este formato suelen combinarse canciones en directo con charlas, juegos y momentos dedicados a los seguidores. Además, no se organizan en estadios, sino en salas de tamaño medio como LEGACY TERA.
   - q: ¿Dónde se pueden consultar las entradas y el horario de apertura de puertas?
-    a: En la página de venta del organizador de la gira aparecen las categorías de entradas, el plano de asientos o de pista, la hora de apertura de puertas y las normas del recinto. Muchas plataformas taiwanesas permiten también recoger las entradas en los terminales ibon de 7-Eleven o FamiPort de FamilyMart.
+    a: Kham se encarga de la venta de entradas y todos los asientos son numerados y están en un mismo nivel, sin gradas. La hora de inicio del concierto es a las 18:00. Las entradas pueden recogerse en los terminales Life-ET de Hi-Life u OK-go de OK Mart.
   - q: ¿Cómo se llega a LEGACY TERA?
     a: La mayoría del público va en el metro de Taipéi y paga con la tarjeta EasyCard. La dirección exacta y la salida de MRT más cercana figuran en la web del recinto. Los últimos trenes salen hacia la medianoche, y al terminar el concierto hay taxis y servicio de Uber.
   - q: ¿Qué tiempo hace en Taipéi a finales de enero?
@@ -32,24 +32,22 @@ LEGACY TERA pertenece a LEGACY, una familia de salas de música en directo. La p
 
 Para el espectador, eso se traduce en cercanía. En una sala de estas dimensiones, incluso desde las últimas filas se distinguen las caras sin necesidad de mirar las pantallas. Y en un formato pensado para hablar con los fans, ese detalle importa.
 
-En la web del propio recinto figuran la dirección, la salida de MRT más próxima y las normas sobre bolsos y cámaras. La configuración de la sala para este concierto aparece en el plano de asientos del organizador, y puede ser de pie, con asientos o mixta.
+En la web del propio recinto figuran la dirección, la salida de MRT más próxima y las normas sobre bolsos y cámaras. Para este concierto, todos los asientos son numerados y están en un mismo nivel, sin gradas.
 
 ## Dónde encontrar entradas y horarios
 
-Todo lo que varía de un concierto a otro está en la página de venta del organizador:
+Para este concierto conviene tener en cuenta algunos detalles:
 
-- las categorías de entradas y el plano de asientos o de pista
-- la hora de apertura de puertas y la de inicio
-- los extras vinculados a determinadas categorías, como la asistencia a la prueba de sonido o los saludos con choque de manos (hi-touch)
-- las normas sobre grabaciones, barras de luz (lightsticks) y pancartas
+- Kham se encarga de la venta de entradas y todos los asientos son numerados
+- La hora de inicio del concierto es a las 18:00
+- La entrada por sí sola no incluye beneficios para los fans
+- Dentro del recinto está prohibido hacer fotos, grabar vídeo o audio y transmitir en directo con el móvil
 
-El precio de las entradas figura únicamente en la página de venta.
+La recogida de entradas en tiendas de conveniencia está disponible a partir del 1 de enero de 2027 en los terminales Life-ET de Hi-Life y OK-go de OK Mart. Quienes compren las entradas desde el extranjero y las recojan en el recinto deben llevar el número de pedido y el pasaporte original de la persona que hizo la compra.
 
-Muchas plataformas de venta taiwanesas permiten imprimir o recoger las entradas en los terminales de las tiendas de conveniencia, es decir, las máquinas ibon de 7-Eleven y los FamiPort de FamilyMart. Los fans que viajan desde el extranjero suelen tenerlo en cuenta al elegir el método de entrega, porque recoger la entrada en un terminal obliga a pasar por una tienda durante el viaje.
+## Asientos numerados y barras de luz en Taipéi
 
-## Números de cola y barras de luz: cómo es una noche de concierto en Taipéi
-
-En las zonas de pie de las salas de Taipéi, el acceso no suele depender del orden de llegada, sino del número impreso en la entrada. El personal va llamando por tandas de números, a menudo con carteles en alto, y los fans se organizan en filas fuera del recinto. Con un número bajo se consigue un sitio cerca del escenario; con uno alto, no tiene sentido hacer cola desde el mediodía.
+La distancia al escenario depende del asiento asignado. Llegar antes no permite conseguir un sitio más adelante.
 
 La cultura fan local se apoya en pequeños gestos de generosidad. Antes de los conciertos, los seguidores taiwaneses del K-pop suelen repartir gratis frente al recinto tarjetas fotográficas, pegatinas, pancartas con lemas y algo de picar. Aceptarlos no supone ningún problema, y basta con dar las gracias (*xièxie*). Quienes quieren la barra de luz oficial u otros productos de la gira suelen ponerse en la cola de venta mucho antes de que abran las puertas, ya que los artículos más populares tienden a agotarse en las ciudades con una sola fecha.
 

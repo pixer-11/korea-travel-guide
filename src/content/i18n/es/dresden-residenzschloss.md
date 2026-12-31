@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: dresden-residenzschloss
-srcHash: '569cecbd63be'
+srcHash: '6ada61028be6'
 title: 'Residenzschloss: guía de viaje de Dresde (4.7★)'
 description: En el número Taschenberg 2 del casco antiguo de Dresde se alza el Residenzschloss, el palacio real reconstruido que alberga los tesoros de la Bóveda Verde, la Armería, la Cámara Turca y el Gabinete Numismático. Con 4.7★ (13,220 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: En el número Taschenberg 2 del casco antiguo (Altstadt) de Dresde se alza el Residenzschloss, el antiguo palacio real, hoy reconstruido. En su interior se guardan los tesoros de la Bóveda Verde, la Armería, la Cámara Turca y el Gabinete Numismático. Abre a diario de 10am a 5pm, salvo los martes, cuando permanece cerrado. Como los fines de semana se llena de 11am a 5pm, conviene llegar a la apertura de las 10am y reservar con antelación el turno de entrada a la Bóveda Verde Histórica.
+quickAnswer: En el número Taschenberg 2 del casco antiguo (Altstadt) de Dresde se alza el Residenzschloss, el antiguo palacio real, hoy reconstruido. En su interior se guardan los tesoros de la Bóveda Verde, la Armería, la Cámara Turca y el Gabinete Numismático. El horario habitual es de 10am a 5pm todos los días salvo los martes. En enero y febrero de 2027 hay cierres parciales y del 18 al 29 de enero cierran todos los museos. Como los fines de semana se llena de 11am a 5pm, conviene llegar a la apertura de las 10am y reservar con antelación el turno de entrada a la Bóveda Verde Histórica.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Residenzschloss?
-    a: Los fines de semana hay mucha afluencia de 11am a 5pm, es decir, prácticamente durante toda la jornada desde la apertura. Si va en sábado o domingo, lo mejor es llegar justo a las 10am. Acudir entre semana permite evitar por completo las aglomeraciones del fin de semana.
+    a: Los fines de semana hay mucha afluencia de 11am a 5pm, es decir, prácticamente durante toda la jornada desde la apertura. Si va en sábado o domingo, lo mejor es llegar justo a las 10am. Acudir un lunes o de miércoles a viernes es una buena forma de evitar por completo las aglomeraciones del fin de semana.
   - q: ¿Abre el Residenzschloss todos los días?
-    a: No, los martes permanece cerrado. El lunes y de miércoles a domingo abre de 10am a 5pm.
+    a: No, los martes permanece cerrado. Los lunes y de miércoles a domingo, el horario habitual es de 10am a 5pm. Del 4 al 17 de enero de 2027 solo abren la Bóveda Verde Histórica, el Kupferstich-Kabinett y la biblioteca de arte. Del 18 al 29 de enero de 2027 cierran todos los museos y exposiciones del palacio. Del 30 de enero al 19 de febrero de 2027 vuelven a abrir las dos Bóvedas Verdes y los salones de representación, pero el Gabinete Numismático y el Kupferstich-Kabinett permanecen cerrados.
   - q: ¿Hay que reservar con antelación la Bóveda Verde Histórica?
     a: Sí, siempre que sea posible. El acceso se realiza por turnos con horario y aforo limitado, y los más solicitados se agotan, sobre todo en fin de semana. La reserva se hace en la web de las Staatliche Kunstsammlungen Dresden (SKD), donde también se indican los precios vigentes.
   - q: ¿Cuánto tiempo conviene dedicar al Residenzschloss?
@@ -61,7 +61,9 @@ Las puertas se abren a las 10am. Los sábados y domingos, el edificio está conc
 
 **Reserve por internet su turno para la Bóveda Verde Histórica.** Las entradas con horario se ponen a la venta en la web de las SKD, donde también figuran los precios, y los turnos más demandados se agotan enseguida, sobre todo en fin de semana. Una entrada combinada del palacio no siempre garantiza el acceso a la Bóveda Verde Histórica, de modo que conviene comprobar qué incluye la suya.
 
-**No olvide el martes.** Ese día el palacio cierra. El resto de la semana, lunes incluido, mantiene el mismo horario de 10am a 5pm, algo muy práctico porque otros museos cierran los lunes.
+**No olvide el martes.** Ese día el palacio cierra. El resto de la semana, lunes incluido, suele mantener el mismo horario de 10am a 5pm, algo muy práctico porque algunos otros museos cierran los lunes.
+
+Del 4 al 17 de enero de 2027 solo abren la Bóveda Verde Histórica, el Kupferstich-Kabinett y la biblioteca de arte. Del 18 al 29 de enero de 2027 cierran todos los museos y exposiciones del palacio. Del 30 de enero al 19 de febrero de 2027 vuelven a abrir las dos Bóvedas Verdes y los salones de representación, pero el Gabinete Numismático y el Kupferstich-Kabinett permanecen cerrados.
 
 **Viaje ligero.** Antes de entrar en las colecciones, los bolsos grandes y los abrigos deben dejarse en las taquillas o en el guardarropa del patio. Las normas sobre fotografía cambian de una sala a otra y son más estrictas en la Bóveda Verde Histórica. Siga las indicaciones de cada entrada.
 

@@ -35,7 +35,7 @@ faq:
   - q: When and where is Nothing But Thieves playing in Berlin?
     a: The Berlin date is Friday, January 29, 2027, at Uber Eats Music Hall, Uber Platz 2, in Friedrichshain. Doors are at 6:30pm and the start is set for 8pm. The Stray Dogs World Tour date was first announced for Max-Schmeling-Halle and then moved.
   - q: Where are tickets sold?
-    a: Tickets are sold through Eventim, and the hall's own event page on uber-eats-music-hall.de links to them. Tickets bought for Max-Schmeling-Halle stay valid. With a seated ticket you are given a seat in the new hall when you arrive, and a standing ticket stays a standing ticket.
+    a: Tickets are sold through Eventim, and the hall's own event page on uber-eats-music-hall.de links to them. Tickets bought for Max-Schmeling-Halle stay valid. With a seated ticket you are given a seat in the new hall when you arrive, and a standing ticket stays a standing ticket. Under-16s must come with a parent, guardian or formally authorised adult.
   - q: How do I get to Uber Eats Music Hall?
     a: Take the S-Bahn (S3, S5, S7, S9 or S75) or the U-Bahn (U1 or U3) to Warschauer Straße, about five minutes away on foot. The M10 and M13 trams stop there too. From Ostbahnhof it is about 12 minutes on foot.
   - q: What is the difference between Innenraum and Ränge tickets?
@@ -47,14 +47,14 @@ draft: false
 eventOrganizer:
   name: Loft Concerts
   url: https://loft.de/
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-31'
 ---
 
 ## A falsetto beside the East Side Gallery
 
-The Berlin date is Friday, January 29, 2027. The venue is Uber Eats Music Hall on Uber Platz in Friedrichshain, across the road from the East Side Gallery. The concert was first announced for Max-Schmeling-Halle in Prenzlauer Berg. The promoter, Loft Concerts, moved it for production reasons, and some event calendars kept the old address.
+The Berlin date is Friday, January 29, 2027. The venue is Uber Eats Music Hall on Uber Platz in Friedrichshain, across the road from the East Side Gallery. The concert was first announced for Max-Schmeling-Halle in Prenzlauer Berg. The promoter, Loft Concerts, moved the show for production reasons.
 
-The show is part of The Stray Dogs World Tour, the name the ticket listing gives the run. Doors are at 6:30pm and the start is set for 8pm. Gang of Youths are the support act, and Tom A Smith opens the evening.
+The show is part of The Stray Dogs World Tour. Doors are at 6:30pm and the start is set for 8pm. Gang of Youths are the support act, and Tom A Smith opens the evening.
 
 Tickets bought for Max-Schmeling-Halle stay valid. For seated tickets, the new seat is given out at the hall on arrival. A standing ticket stays a standing ticket. Eventim, Germany's largest ticketing platform, sells the Berlin tickets.
 
@@ -74,13 +74,13 @@ The tour takes its name from the band's new record, Stray Dogs. They have built 
 
 The hall opened in 2018 as Verti Music Hall and stands right beside the much larger Uber Arena. Inside, a flat standing floor faces the stage, and tiered seating rises behind and above it.
 
-Bags up to A4 size (21 × 29.7 cm) are allowed in, and staff check the size with a template at the entrance. The hall has limited paid storage for bigger ones, and there are lockers at Ostbahnhof. Everyone walks through a detector, and phones, keys and wallets can stay in your pockets.
+Bags up to A4 size (21 × 29.7 cm) are allowed in, and staff check the size with a template at the entrance. The hall has limited paid storage for bigger ones, and there are lockers at Ostbahnhof. Everyone walks through a detector, and phones, keys and wallets can stay in your pockets. Under-16s must come with a parent, guardian or formally authorised adult. If you plan to come back in, have staff register permission to re-enter before you leave.
 
 Across Mühlenstraße, the East Side Gallery runs along the Spree. It is the longest surviving stretch of the Berlin Wall.
 
 ## Getting to Uber Platz
 
-Public transport is how nearly everyone reaches the square. The venue lists two stations:
+Public transport is how nearly everyone reaches the square. Two stations are within walking distance:
 
 - **Warschauer Straße:** about five minutes on foot. S-Bahn S3, S5, S7, S9 and S75, U-Bahn U1 and U3, trams M10 and M13
 - **Ostbahnhof:** about 12 minutes on foot. S-Bahn S3, S5, S7 and S9

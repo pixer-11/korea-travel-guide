@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: berlin-sixdays-berlin-berlin-six-day-race
-srcHash: 'b2032b0539b3'
+srcHash: 'f8b3219aea1c'
 title: 'SixDays Berlin (Seis Días de Berlín): fechas, entradas y sede (Berlín)'
 description: Las fechas de SixDays Berlin (Seis Días de Berlín) son el 29 y el 30 de enero de 2027, y la sede es el Velodrom, en el barrio berlinés de Prenzlauer Berg.
-quickAnswer: Las fechas de SixDays Berlin (Seis Días de Berlín) son el 29 y el 30 de enero de 2027, y la sede es el Velodrom, en el barrio berlinés de Prenzlauer Berg. Las entradas y el programa de carreras se venden a través de los canales oficiales de SixDays Berlin. Desde la estación de S-Bahn Landsberger Allee, en la línea circular (Ring), hasta el Velodrom hay un breve paseo a pie.
+quickAnswer: Las fechas de SixDays Berlin (Seis Días de Berlín) son el 29 y el 30 de enero de 2027, y la sede es el Velodrom, en el barrio berlinés de Prenzlauer Berg. El organizador vende las entradas a través de su tienda oficial de SixDays Berlin y publica el programa de carreras. Desde la estación de S-Bahn Landsberger Allee, en la línea circular (Ring), hasta el Velodrom hay un breve paseo a pie.
 faq:
   - q: ¿Cuándo y dónde es SixDays Berlin 2027?
-    a: Las fechas son el 29 y el 30 de enero de 2027, y la sede de ambas jornadas es el Velodrom de Paul-Heyse-Straße, en el límite entre Prenzlauer Berg y Friedrichshain.
+    a: Las fechas son el 29 y el 30 de enero de 2027, y la sede de ambas jornadas es el Velodrom de Paul-Heyse-Straße, en el límite entre Prenzlauer Berg y Friedrichshain. Ambas tardes, la apertura de puertas es a las 17:30 y el horario de las carreras es de las 18:40 a medianoche.
   - q: ¿Dónde se venden las entradas?
     a: Las entradas se venden en la tienda oficial de SixDays Berlin, donde figuran las categorías de asiento y los precios vigentes.
   - q: ¿Cómo se llega al Velodrom en transporte público?
     a: En S-Bahn hasta Landsberger Allee (líneas circulares S41/S42, además de la S8 y la S85); desde allí, el Velodrom queda a pocos minutos a pie. Los tranvías que recorren Landsberger Allee lo conectan directamente con Alexanderplatz.
   - q: ¿Por qué se llama carrera de seis días si solo dura dos?
-    a: El nombre procede de los orígenes de la prueba en 1909, cuando los equipos competían sin descanso durante seis días. El programa de 2027 mantiene las modalidades propias del formato, como la Madison, las carreras tras derny y los esprints, repartidas en dos fechas.
+    a: El nombre procede de los orígenes de la prueba en 1909, cuando los equipos competían sin descanso durante seis días. El programa de 2027 mantiene las modalidades propias del formato, como la Madison, el keirin y los esprints, repartidas en dos fechas.
   - q: ¿Qué canción silba el público?
     a: Es el Sportpalastwalzer, un vals ligado a la carrera desde sus años en el antiguo Sportpalast de Berlín. Los espectadores silban la melodía todos a la vez, y es una de las tradiciones más conocidas de la prueba.
 ---
@@ -28,18 +28,18 @@ Una vez dentro, la escala se invierte. Se desciende hacia un cuenco en el que la
 
 El nombre es anterior al calendario actual. SixDays Berlin es la carrera de seis días en pista más antigua del mundo y se disputó por primera vez en 1909. Durante sus primeras décadas, los corredores competían de verdad sin descanso durante seis días: lo hacían por equipos y se turnaban mientras el compañero dormía.
 
-El programa de 2027 abarca dos fechas, el 29 y el 30 de enero, y ambas jornadas tienen como sede el Velodrom. El formato conserva las tradiciones de los seis días aunque recorta su duración: carreras por equipos, puntos, esprints y la larga persecución para ganar vueltas. A lo largo de las décadas, la prueba ha pasado por los grandes pabellones de Berlín, entre ellos el antiguo Sportpalast de Schöneberg, hasta asentarse en el Velodrom.
+El programa de 2027 abarca dos fechas, el 29 y el 30 de enero, y ambas jornadas tienen como sede el Velodrom. Ambas tardes, la apertura de puertas es a las 17:30 y el horario de las carreras es de las 18:40 a medianoche. El formato conserva las tradiciones de los seis días aunque recorta su duración: carreras por equipos, puntos, esprints y la larga persecución para ganar vueltas. A lo largo de las décadas, la prueba ha pasado por los grandes pabellones de Berlín, entre ellos el antiguo Sportpalast de Schöneberg, hasta asentarse en el Velodrom.
 
 ## Qué ocurre realmente en la pista
 
 Una velada de seis días consiste en un programa de carreras cortas. Quien solo conozca el ciclismo en carretera por televisión descubrirá aquí varias modalidades nuevas:
 
 - **Madison (Zweier-Mannschaftsfahren):** la prueba estrella. Cada equipo lo forman dos corredores que se van turnando, y el relevo se hace con un lanzamiento a mano: uno agarra al otro y lo impulsa de nuevo a la carrera.
-- **Carreras tras derny:** los ciclistas se colocan a rebufo de pequeñas motos marcadoras y alcanzan velocidades asombrosas en los peraltes.
+- **Keirin.** Los ciclistas van ganando velocidad detrás de un guía y después esprintan hacia la meta.
 - **Esprints:** duelos breves y tácticos en los que los corredores avanzan muy despacio por la parte alta de la pista hasta lanzarse de golpe desde el peralte.
 - **Carreras de eliminación:** cada par de vueltas queda fuera el último en cruzar la línea, hasta que solo queda uno.
 
-En la clasificación general cuentan primero las vueltas y después los puntos. Un equipo que «gana una vuelta» al alcanzar la cola del grupo escala posiciones de inmediato. Merece la pena no perder de vista el marcador, porque el liderato puede cambiar de manos en cuestión de segundos.
+La competición que decide la clasificación general de 2027 es el SIXDAYS Team Trophy. Seis equipos de diez corredores suman puntos a lo largo de las distintas pruebas. Merece la pena no perder de vista el marcador, porque el liderato puede cambiar de manos en cuestión de segundos.
 
 ## El vals del Sportpalast
 
@@ -59,14 +59,14 @@ A finales de enero, Berlín es una ciudad fría que a media tarde suele estar ya
 
 ## Cómo aprovechar la velada: gradas, zona central y cola de la barra
 
-Las entradas y las distintas categorías de asiento se venden en la tienda oficial de SixDays Berlin, donde también figuran los precios. Desde las gradas se domina todo el óvalo y se aprecia mejor que en ningún otro sitio el relevo de una Madison. Con acceso a la zona central, la experiencia es la inversa: los ciclistas pasan zumbando por todos lados y el griterío del público rebota en las paredes del cuenco.
+La tienda oficial de entradas de SixDays Berlin, gestionada por el organizador, vende entradas para varias categorías de asiento. Los menores de 16 años deben acudir acompañados de uno de sus padres, de su tutor o de un adulto autorizado. El tamaño máximo de los bolsos es A4 (20 × 30 cm) y los más grandes deben dejarse en consigna. Desde las gradas se domina todo el óvalo y se aprecia mejor que en ningún otro sitio el relevo de una Madison. Con acceso a la zona central, la experiencia es la inversa: los ciclistas pasan zumbando por todos lados y el griterío del público rebota en las paredes del cuenco.
 
 Algunas costumbres de los habituales:
 
 - **Mirar una curva, no la meta.** En los virajes peraltados es donde arrancan los ataques y donde mejor se ven los relevos a mano.
-- **Seguir el marcador.** Las vueltas ganadas deciden la carrera, y el público estalla cuando alguien consigue una, no siempre en la llegada.
+- **Seguir el marcador.** Los puntos deciden el Team Trophy y el público suele estallar en vítores cuando un corredor gana una vuelta.
 - **Calcular las escapadas a por cerveza.** La bebida y la comida forman parte de la velada. Los aficionados suelen ir entre carrera y carrera, y no durante la Madison, cuando el pabellón alcanza su máximo estruendo.
-- **Pagar con cabeza.** En Alemania muchos mostradores siguen funcionando sobre todo con efectivo. Conviene llevar algunos euros además de la tarjeta para los puestos de comida y el guardarropa.
+- **Llevar tarjeta.** En todos los puestos de comida y bebida y en el guardarropa solo se admiten pagos sin efectivo.
 
 El alemán es la lengua principal del locutor. «Runde» significa vuelta; «Wertung», esprint puntuable, y «Rundengewinn», la vuelta ganada que hace rugir a las gradas.
 

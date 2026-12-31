@@ -1,6 +1,6 @@
 ---
 title: "Mount Bromo: Travel Guide (4.7★)"
-description: Mount Bromo is an active volcano in East Java's Bromo Tengger Semeru National Park. 4.7★ (13,823 reviews). What visitors say, hours, and tips.
+description: Mount Bromo is an active volcano in East Java's Bromo Tengger Semeru National Park.
 country: "Indonesia"
 region: "Mount Bromo"
 category: "attraction"
@@ -45,7 +45,7 @@ faq:
     a: You can't climb it at the moment. Since the eruption of 5 November 2026 the park keeps everyone 1 km from the crater, and the stairway lies inside that zone. Once it reopens, you walk through soft ash to a concrete stairway of roughly 250 steps up to the rim. Horses can carry you across the sand to the foot of the stairs, but you climb the steps yourself.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-31'
 ---
 
 ## A crater inside a crater
@@ -67,13 +67,13 @@ As the light comes up, the layers appear one by one:
 
 This is no secret, and the platforms fill with hundreds of people. Get there early for a spot at the railing. The lower viewpoints are usually less of a crush than the main deck.
 
-## Across the Sea of Sand to the rim
+## Across the Sea of Sand
 
 Next you head down. The caldera floor is called the Lautan Pasir, the Sea of Sand, and jeeps churn across it towards the foot of Bromo. In the middle stands Pura Luhur Poten, a Hindu temple of dark stone that belongs to the Tengger people. Its gates look stark against all that grey.
 
 **The crater is closed for now.** Bromo erupted on 5 November 2026. While the alert stays at Level II (Waspada), the park lets nobody within 1 km of the crater. Signs on site mark where to stop, and the stairway lies beyond them.
 
-When the zone is lifted, it's a walk uphill from the parking area through soft ash to a concrete stairway, roughly 250 steps up to the crater rim. That stairway is what the park's own description singles out. At the top, a narrow lip looks straight down into a churning, sulphurous vent. Some sections have no real railing, so keep back from the edge.
+When the zone is lifted, it's a walk uphill from the parking area through soft ash to a concrete stairway, roughly 250 steps up to the crater rim.  At the top, a narrow lip looks straight down into a churning, sulphurous vent. Some sections have no real railing, so keep back from the edge.
 
 Many jeep packages add the Whispering Sands (Pasir Berbisik) and the green savanna on the caldera's south side, nicknamed Teletubbies Hill. Plan on most of a morning for the full circuit.
 
@@ -87,9 +87,9 @@ Overnight in the area if you can. Tours that do Surabaya to Bromo and back in on
 
 ## Horses, jeeps and Tengger customs
 
-Tengger men in sarongs and knitted hats wait at the jeep park with ponies. They offer rides across the sand to the bottom of the stairs. Agree the price and whether it is one-way or return before you get on, and pay in rupiah cash. There are no card machines out here.
+Tengger men in sarongs and knitted hats wait at the jeep park with ponies. Once the exclusion zone is lifted, you can ride across the sand to the foot of the stairs. Agree the price and whether it is one-way or return before you get on, and pay in rupiah cash. There are no card machines out here.
 
-Jeeps are hired for the whole vehicle, so travellers often team up in their guesthouse to share one. Park entry tickets are separate from the jeep. Check the national park's official channels for how tickets are currently sold.
+Jeeps are hired for the whole vehicle, so travellers often team up in their guesthouse to share one. Park entry tickets are separate from the jeep. You must buy your park ticket online at bromotenggersemeru.id and show proof of purchase at the entrance. Visitor numbers are capped.
 
 The crater is sacred to the Tengger. During the Yadnya Kasada festival, worshippers climb to the rim and throw offerings of crops, flowers and livestock into the vent. The park closes the caldera to tourists for those days. In 2026 it was shut from 30 May to 2 June, and the date moves every year.
 

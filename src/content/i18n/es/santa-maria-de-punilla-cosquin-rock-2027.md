@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: santa-maria-de-punilla-cosquin-rock-2027
-srcHash: 'ec9f7dd782c2'
+srcHash: '3528b6db180b'
 title: 'Cosquín Rock 2027: fechas, entradas y predio (Santa María de Punilla)'
 description: La edición 2027 del Cosquín Rock es el 6 y 7 de febrero de 2027 en el Aeródromo Santa María de Punilla, en el valle de Punilla (Córdoba).
 quickAnswer: La edición 2027 del Cosquín Rock es el 6 y 7 de febrero de 2027 en el Aeródromo Santa María de Punilla. El aeródromo se encuentra en la localidad de Santa María de Punilla, en el valle cordobés de Punilla. Las entradas y la grilla se publican en cosquinrock.net. El cartel reúne a más de 100 artistas, entre ellos Jack Johnson, Divididos, Babasónicos y Los Fabulosos Cadillacs.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Qué artistas integran la grilla del Cosquín Rock 2027?
     a: El cartel anuncia más de 100 artistas nacionales e internacionales. Entre ellos figuran Jack Johnson, Divididos, Babasónicos y Los Fabulosos Cadillacs. En cosquinrock.net puede consultarse la grilla completa, organizada por día.
   - q: ¿Dónde se venden las entradas?
-    a: La venta de entradas se hace a través del sitio oficial, cosquinrock.net. Allí también figuran los distintos tipos de entrada y sus precios vigentes.
+    a: La venta de entradas se hace a través del sitio oficial, cosquinrock.net. Los asistentes de 16 años o menos deben ir acompañados de un adulto responsable. Allí también figuran los distintos tipos de entrada y sus precios vigentes.
   - q: ¿Cómo se llega a Santa María de Punilla desde Córdoba?
     a: En auto, el trayecto desde la ciudad de Córdoba dura alrededor de una hora por Villa Carlos Paz y la RN 38. También hay ómnibus regionales que salen de la terminal de Córdoba y recorren el valle de Punilla.
   - q: ¿Dónde suele alojarse el público del festival?
@@ -30,7 +30,7 @@ El festival nació en 2001. Debe su nombre a Cosquín, la localidad vecina, unos
 
 El sitio oficial es cosquinrock.net. Allí se venden las entradas y se detallan sus tipos y la grilla completa.
 
-En ese mismo sitio figuran el día en que toca cada artista y los horarios de cada escenario. También se publican los precios. Como el festival funciona con varios escenarios en simultáneo, el público suele armar su propio recorrido de la jornada a partir de ese cronograma.
+En ese mismo sitio figura qué artistas tocan cada día. También se publican los precios. Como el festival funciona con varios escenarios en simultáneo, el público suele armar su propio recorrido de la jornada a partir de ese cronograma.
 
 ## Cómo subir por el valle de Punilla
 

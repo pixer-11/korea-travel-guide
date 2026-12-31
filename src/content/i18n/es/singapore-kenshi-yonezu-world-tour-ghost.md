@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore-kenshi-yonezu-world-tour-ghost
-srcHash: 'e646ccab076c'
+srcHash: '9923dab3575f'
 title: 'Kenshi Yonezu World Tour: GHOST: fechas, entradas y recinto (Singapur)'
 description: 'La gira Kenshi Yonezu World Tour: GHOST incluye dos fechas en Singapur, el 29 y el 30 de enero de 2027, ambas en el Singapore Indoor Stadium de Kallang.'
 quickAnswer: 'La gira Kenshi Yonezu World Tour: GHOST incluye dos fechas en Singapur, el 29 y el 30 de enero de 2027, ambas en el Singapore Indoor Stadium de Kallang. Los dos conciertos empiezan a las 20:00, y las entradas se venden en ticketmaster.sg. La estación de MRT más cercana es Stadium (CC6), de la Circle Line, y desde allí se llega al recinto en un breve paseo a cubierto.'
@@ -41,11 +41,11 @@ Solo Yonezu sabe cuáles de ellas entrarán en el repertorio de GHOST. Su catál
 
 Obra del arquitecto japonés Kenzo Tange, el edificio se inauguró en 1989. Su amplia cubierta a dos aguas es una silueta muy reconocible junto a la bahía de Kallang (Kallang Basin). En el interior, un único graderío escalonado rodea una pista plana.
 
-La sensación es de un espacio mucho más reducido que el del vecino Estadio Nacional. Gracias a la fuerte pendiente de las gradas, el escenario se ve con claridad incluso desde los niveles superiores. Los asiduos suelen llevar alguna prenda ligera de abrigo, porque el aire acondicionado contrasta con la humedad del exterior y resulta bastante frío.
+La sensación es de un espacio mucho más reducido que el del vecino Estadio Nacional. Gracias a la fuerte pendiente de las gradas, el escenario se ve con claridad incluso desde los niveles superiores. Los asiduos suelen llevar alguna prenda ligera de abrigo, porque el aire acondicionado contrasta con la humedad del exterior y resulta bastante frío. No se permiten bolsos ni mochilas que superen los 35 × 20 × 30 cm.
 
 ## Entradas para los conciertos de Singapur
 
-Las entradas para ambas noches y el programa del evento se publican en ticketmaster.sg, la página oficial de venta de estos conciertos. Ticketmaster es el vendedor autorizado.
+Las entradas para ambas noches y el programa del evento se publican en ticketmaster.sg, la página oficial de venta de estos conciertos. Ticketmaster es el vendedor autorizado. Los menores de seis años, incluidos los bebés, no pueden entrar en ninguno de los dos conciertos.
 
 En Singapur, las ofertas de reventa no oficial en redes sociales y en portales de compraventa son la principal causa de que los aficionados pierdan dinero en los conciertos de gran demanda. Que un artista de esta talla ofrezca dos noches en un recinto de tamaño medio implica una demanda muy alta. Quienes se quedan sin entrada suelen recurrir solo a los canales oficiales en lugar de arriesgarse con desconocidos.
 

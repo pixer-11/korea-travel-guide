@@ -22,7 +22,7 @@ gallery: []
 tags:
   - goyang
   - event
-quickAnswer: First Music Station 2027 takes place on 30–31 January 2027 at KINTEX in Goyang's Ilsan district, on Seoul's northwestern edge. AxMxP is among the acts news outlets have reported for these dates. The organiser publishes ticket links and the full bill on its official site, and the closest station is KINTEX on GTX-A.
+quickAnswer: First Music Station 2027 takes place on 30–31 January 2027 at KINTEX in Goyang's Ilsan district, on Seoul's northwestern edge. AxMxP is confirmed for the festival. The organiser publishes ticket links and the full bill on its official site, and the closest station is KINTEX on GTX-A.
 faq:
   - q: When and where is First Music Station 2027?
     a: It takes place on 30–31 January 2027 at KINTEX (Korea International Exhibition Center) in the Ilsan district of Goyang, just northwest of Seoul.
@@ -39,7 +39,7 @@ draft: false
 eventVerifiedOn: '2026-12-16'
 eventOffers:
   url: https://world.nol.com/en/ticket/products/26016908
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-31'
 ---
 
 ## Two days indoors at the coldest point of the year
@@ -72,7 +72,7 @@ When a show ends, the taxi rank outside KINTEX fills fast. Many attendees usuall
 
 ## Tickets and the bill
 
-The organiser publishes ticket links, seating or standing options and current prices on its official site and its ticketing partner's page.
+The organiser publishes ticket links and seating or standing options on its official site and its ticketing partner's page. Visitors must be at least seven years old to enter on either day.
 
 Korean concert ticketing usually runs through local platforms with English-language global versions for overseas buyers. Many Korean events tie each ticket to the buyer's name. Gate staff commonly ask for photo ID that matches the booking, so foreign fans typically carry a passport rather than a photocopy.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bulacan-iu-world-tour-manila
-srcHash: '1d0e559e88b5'
+srcHash: '0b7cf3809c85'
 title: 'IU World Tour Manila: fechas, entradas y recinto (Bulacan)'
 description: Los dos conciertos de IU World Tour Manila, ambos presentados por PULP Live World, son el 30 y el 31 de enero de 2027 en el Philippine Sports Stadium de Bulacan.
 quickAnswer: Los dos conciertos de IU World Tour Manila, ambos presentados por PULP Live World, son el 30 y el 31 de enero de 2027 en el Philippine Sports Stadium de Bulacan. El estadio está en Ciudad de Victoria (Bocaue), a unos 30 km al norte de la Gran Manila (Metro Manila) y junto a la autopista NLEX. Como ningún tren llega al complejo, la mayoría del público acude en coche, en Grab o en autobús fletado.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo y dónde es IU World Tour Manila?
     a: Hay dos conciertos, el 30 y el 31 de enero de 2027. Ambos son en el Philippine Sports Stadium, en Ciudad de Victoria (Bocaue, Bulacan), y los presenta PULP Live World.
   - q: ¿Quién se encarga de las entradas?
-    a: PULP Live World, que presenta los dos conciertos, gestiona también la venta de entradas de ambos.
+    a: La promotora de ambos conciertos es PULP Live World y los puntos de venta de entradas son pulptickets.com y los establecimientos de SM Ticketmaster.
   - q: ¿Cómo se llega al Philippine Sports Stadium desde Manila?
     a: Todo el mundo va por carretera, por la North Luzon Expressway, y sale en el enlace de Ciudad de Victoria. Como ningún tren llega al complejo, los fans recurren a autobuses fletados, a Grab o al coche particular.
   - q: ¿Cuánto dura el trayecto desde la Gran Manila?
@@ -22,7 +22,7 @@ faq:
 
 La gira mundial de 2027 de IU, cantante y actriz surcoreana cuyo nombre real es Lee Ji-eun, incluye dos conciertos en Filipinas. Las fechas son el 30 y el 31 de enero de 2027, y en ambos casos el escenario es el Philippine Sports Stadium, en Bulacan.
 
-PULP Live World presenta los dos espectáculos y se encarga de la venta de entradas de ambas noches. Esta promotora de Manila está detrás de buena parte de los grandes conciertos de K-pop e internacionales que llegan al país.
+La promotora de los conciertos es PULP Live World, y los puntos de venta de entradas para ambas noches son pulptickets.com y los establecimientos de SM Ticketmaster. Esta promotora de Manila está detrás de buena parte de los grandes conciertos de K-pop e internacionales que llegan al país.
 
 Su repertorio abarca desde «Good Day» y «Palette» hasta «Blueming» y «Love wins all». Esa amplitud explica que en el público convivan quienes la siguen desde su debut en 2008 y quienes la descubrieron gracias a series coreanas como *Hotel del Luna*.
 
@@ -30,7 +30,7 @@ Su repertorio abarca desde «Good Day» y «Palette» hasta «Blueming» y «Lov
 
 El recinto es un estadio de fútbol situado en Ciudad de Victoria, un gran complejo a caballo entre Bocaue y Santa Maria, justo al lado del Philippine Arena. Este pabellón cubierto, coronado por una cúpula, lo construyó la Iglesia ni Cristo, y ambos edificios comparten terreno y vías de acceso.
 
-En los conciertos de estadio, el escenario y las zonas de pista se montan sobre el césped, mientras las gradas se alzan a ambos lados. Como el campo no tiene techo, el público de pista vive el concierto bajo el cielo nocturno. Enero coincide con la estación seca de Luzón, y sus noches suelen ser las más frescas del año.
+En los conciertos de estadio, el escenario y las zonas de pista se montan sobre el césped, mientras las gradas se alzan a ambos lados. Como el campo no tiene techo, los asientos de pista quedan bajo el cielo nocturno. En ambos conciertos, todas las localidades son de asiento. Enero coincide con la estación seca de Luzón, y sus noches suelen ser las más frescas del año.
 
 ## Cómo llegar de Manila a Bocaue
 

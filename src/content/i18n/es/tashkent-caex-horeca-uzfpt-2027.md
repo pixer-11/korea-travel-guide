@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: tashkent-caex-horeca-uzfpt-2027
-srcHash: '3e03fb33b942'
-title: 'CAEx Horeca & UzFPT 2027: fechas, entradas y sede (Taskent)'
-description: CAEx Horeca & UzFPT 2027 es la 3.ª Exposición Internacional Especializada de Productos Alimentarios, Envasado, Tecnologías de Procesamiento e Industria HoReCa. Su sede es el CAEx Exhibition Center de Taskent, y las fechas de esta edición son del 4 al 6 de febrero de 2027.
-quickAnswer: CAEx Horeca & UzFPT 2027 es la 3.ª Exposición Internacional Especializada de Productos Alimentarios, Envasado, Tecnologías de Procesamiento e Industria HoReCa. Su sede es el CAEx Exhibition Center de Taskent, y las fechas de esta edición son del 4 al 6 de febrero de 2027. Se trata de una feria profesional dirigida a productores de alimentos, a proveedores de envasado y procesamiento y a compradores de hoteles, restaurantes y cafeterías. El organizador publica en sus canales oficiales el registro de visitantes, la información para expositores y los horarios de apertura.
+srcHash: 'f9b83d4cc6f5'
+title: 'CAEx Food & HoReCa 2027: fechas, entradas y sede (Taskent)'
+description: CAEx Food & HoReCa 2027 es la 3.ª Exposición Internacional Especializada de Productos Alimentarios, Envasado, Tecnologías de Procesamiento e Industria HoReCa. Su sede es el CAEx Exhibition Center de Taskent, y las fechas de esta edición son del 4 al 6 de febrero de 2027.
+quickAnswer: CAEx Food & HoReCa 2027 es la 3.ª Exposición Internacional Especializada de Productos Alimentarios, Envasado, Tecnologías de Procesamiento e Industria HoReCa. Su sede es el CAEx Exhibition Center de Taskent, y las fechas de esta edición son del 4 al 6 de febrero de 2027. Se trata de una feria profesional dirigida a productores de alimentos, a proveedores de envasado y procesamiento y a compradores de hoteles, restaurantes y cafeterías. El organizador publica en sus canales oficiales el registro de visitantes, la información para expositores y los horarios de apertura.
 faq:
-  - q: ¿Cuándo y dónde es CAEx Horeca & UzFPT 2027?
-    a: Las fechas son del 4 al 6 de febrero de 2027, y la sede es el CAEx Exhibition Center, en Taskent (Uzbekistán).
+  - q: ¿Cuándo y dónde es CAEx Food & HoReCa 2027?
+    a: Las fechas son del 4 al 6 de febrero de 2027, y la sede es el CAEx Exhibition Center, en Taskent (Uzbekistán). El horario de la feria es de 10 a 17 h el jueves y el viernes y de 10 a 16 h el sábado.
   - q: ¿A quién se dirige la exposición?
     a: Es una feria profesional pensada para productores de alimentos, proveedores de tecnología de envasado y procesamiento y compradores del sector de hoteles, restaurantes y cafeterías (HoReCa). También acuden importadores y distribuidores con interés en el mercado de Asia Central.
   - q: ¿Cómo se llega al CAEx Exhibition Center?
@@ -18,11 +18,11 @@ faq:
     a: El ruso es la lengua de negocios más extendida, junto con el uzbeko. Muchos expositores cuentan con personal bilingüe, y es frecuente intercambiar los contactos por Telegram.
 ---
 
-Imagine un pabellón dividido en pasillos de stands. A un lado, la maquinaria de envasado brilla bajo los focos; al otro, se suceden los mostradores de degustación y las pilas de cajas con el logotipo de cada marca. Esa es, a grandes rasgos, la distribución de CAEx Horeca & UzFPT 2027, que reúne bajo un mismo techo en Taskent una muestra de productos alimentarios y una feria de envasado, tecnología de procesamiento y canal HoReCa (hoteles, restaurantes y cafeterías).
+Imagine un pabellón dividido en pasillos de stands. A un lado, la maquinaria de envasado brilla bajo los focos; al otro, se suceden los mostradores de degustación y las pilas de cajas con el logotipo de cada marca. Esa es, a grandes rasgos, la distribución de CAEx Food & HoReCa 2027, que reúne bajo un mismo techo en Taskent una muestra de productos alimentarios y una feria de envasado, tecnología de procesamiento y canal HoReCa (hoteles, restaurantes y cafeterías).
 
 ## Qué abarca la feria
 
-Son tres días, del 4 al 6 de febrero de 2027. Esta es la 3.ª edición de la Exposición Internacional Especializada de Productos Alimentarios, Envasado, Tecnologías de Procesamiento e Industria HoReCa, un nombre completo que deja claro a qué público se dirige. UzFPT engloba la parte productiva: alimentos, envasado y procesamiento. Horeca, en cambio, se refiere a los compradores de hostelería que se abastecen de esos proveedores.
+Son tres días, del 4 al 6 de febrero de 2027. Esta es la 3.ª edición de la Exposición Internacional Especializada de Productos Alimentarios, Envasado, Tecnologías de Procesamiento e Industria HoReCa, un nombre completo que deja claro a qué público se dirige. La sección de alimentación abarca los productos alimentarios, el envasado y el procesamiento. La sección HoReCa se dirige a los compradores de hostelería que se abastecen de esos proveedores.
 
 En Uzbekistán, esta combinación tiene mucho sentido. El país produce enormes cantidades de fruta, verdura y otros cultivos del cinturón algodonero, y el secado, las conservas y el envasado para la exportación son industrias de peso. Una feria que junta en el mismo pabellón a procesadores y compradores de hostelería atiende a los dos extremos de esa cadena.
 
@@ -41,13 +41,13 @@ La mayoría de los visitantes internacionales llega en avión al aeropuerto inte
 
 ## Entradas, registro y horarios
 
-En las ferias profesionales de Taskent no suelen venderse entradas al público general, sino que los visitantes se registran y reciben una acreditación. El organizador publica en sus canales oficiales el registro de visitantes, el listado de expositores y el horario de apertura de cada jornada.
+En las ferias profesionales de Taskent no suelen venderse entradas al público general, sino que los visitantes se registran y reciben una acreditación. El organizador publica en sus canales oficiales el registro de visitantes, el listado de expositores y el horario de apertura de cada jornada. El horario de la feria es de 10 a 17 h el 4 y el 5 de febrero y de 10 a 16 h el 6 de febrero.
 
 Para los profesionales, la primera mañana suele concentrar la inauguración oficial y la ronda de reuniones más intensa. El último día, en cambio, hay menos movimiento en los pasillos, y muchos expositores lo aprovechan para cerrar acuerdos y desmontar.
 
 ## Hacer negocios en la feria
 
-La cultura empresarial uzbeka es cordial y avanza al ritmo de la conversación. Entre hombres, lo normal es un apretón de manos firme. Con una mujer, lo correcto es esperar a ver si es ella quien tiende la mano primero. Hay quien saluda llevándose la mano al corazón, y responder con el mismo gesto se agradece.
+La cultura empresarial uzbeka es cordial y avanza al ritmo de la conversación. Entre hombres, lo normal es un apretón de manos firme. Al saludar a una mujer, lo normal es esperar a ver si es ella quien tiende la mano primero. Hay quien saluda llevándose la mano al corazón, y responder con el mismo gesto se agradece.
 
 Algunas cuestiones prácticas:
 

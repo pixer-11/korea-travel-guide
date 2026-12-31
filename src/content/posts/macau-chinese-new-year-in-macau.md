@@ -42,7 +42,7 @@ draft: false
 eventOrganizer:
   name: Macao Government Tourism Office
   url: https://www.macaotourism.gov.mo/en/
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-31'
 ---
 
 ## Red lanterns over Senado Square
@@ -55,7 +55,7 @@ The wavy black-and-white cobbles of Senado Square sit under strings of lanterns.
 
 The programme mixes street spectacle with temple ritual. What visitors usually come for:
 
-- **Parades**: on the first two days of the 2026 holiday a giant golden dragon set out from the Ruins of St. Paul's and went past Senado Square to A-Ma Temple. The float parade left Sai Van Lake Square at 8pm on the third day and followed the waterfront to Macau Fisherman's Wharf. On the twelfth day the floats went through the northern district.
+- **Parades**: on the first day of the 2026 holiday a giant golden dragon set out from the Ruins of St. Paul's and went past Senado Square to A-Ma Temple. The float parade left Sai Van Lake Square at 8pm on the third day and followed the waterfront to Macau Fisherman's Wharf. On the twelfth day the floats went through the northern district.
 - **Lion and dragon dances**: drums and cymbals set the beat. Troupes perform at squares, shopfronts and casino forecourts, and dancers "pluck the green" (cai qing), snatching lettuce and a red envelope hung over a doorway.
 - **Fireworks**: the 2026 shows combined drones and fireworks over the water in front of Macau Tower, on the third and seventh days of the new year and once more in early March.
 - **Temple visits**: A-Ma Temple at the foot of Barra Hill draws the biggest crowds. Kun Iam Temple and Lin Fung Temple fill with families burning incense coils for the new year.

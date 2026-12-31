@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: canberra-australian-war-memorial
-srcHash: '77e7b109f851'
+srcHash: '0845c2a5697f'
 title: 'Memorial de Guerra Australiano (Australian War Memorial): guía de viaje de Canberra (4.8★)'
 description: 'En lo alto de Anzac Parade, en el barrio de Campbell (Canberra), el Memorial de Guerra Australiano reúne un santuario nacional y uno de los mayores museos del país, con entrada general gratuita. 4.8★ (14,612 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En lo alto de Anzac Parade, en el barrio de Campbell (Canberra), el Memorial de Guerra Australiano (Australian War Memorial) reúne un santuario nacional y uno de los mayores museos del país, con entrada general gratuita. Los días laborables entre las 10am y las 4pm son los más tranquilos; los fines de semana conviene evitar la franja de 11am–3pm, cuando hay más afluencia. Reserve al menos tres horas para la visita y quédese hasta el final de la jornada para asistir a la ceremonia del Last Post.
@@ -9,9 +9,9 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Memorial de Guerra Australiano?
     a: Los días laborables entre las 10am y las 4pm son los de menor afluencia. Los fines de semana es mejor evitar la franja de 11am–3pm, que es la de mayor concurrencia.
   - q: ¿Cuánto tiempo conviene dedicarle?
-    a: Para recorrer el Área Conmemorativa y las galerías principales hacen falta al menos tres horas. Si piensa quedarse a la ceremonia del Last Post, que se celebra a la hora del cierre, calcule casi un día entero.
+    a: Para recorrer el Área Conmemorativa y las galerías principales hacen falta al menos tres horas. Si piensa quedarse a la ceremonia del Last Post de las 4:30pm, calcule casi un día entero.
   - q: ¿En qué consiste la ceremonia del Last Post?
-    a: Es un acto que se celebra a diario en el Área Conmemorativa a la hora del cierre. En él se relata la historia de una de las personas inscritas en la Lista de Honor y, para terminar, un corneta interpreta el toque del Last Post. Consulte el horario vigente en la web oficial.
+    a: Es un acto que se celebra a diario a las 4:30pm en el Área Conmemorativa. En él se relata la historia de una de las personas inscritas en la Lista de Honor y, para terminar, un corneta interpreta el toque del Last Post.
   - q: ¿Cómo se llega desde el centro de Canberra?
     a: El Memorial se encuentra en Treloar Crescent, en Campbell, en el extremo norte de Anzac Parade. Puede ir en coche y dejarlo en el aparcamiento del propio recinto, o bien subir a pie por Anzac Parade desde el lago Burley Griffin.
   - q: ¿Qué más hay por los alrededores?
@@ -43,7 +43,7 @@ Los datos de afluencia no dejan lugar a dudas: los días laborables entre las 10
 
 Si va en sábado, llegue a la hora de apertura, recorra primero el Área Conmemorativa y deje las galerías para después. Consulte el horario de apertura vigente en la web oficial antes de ir.
 
-Todos los días, a la hora del cierre, se celebra en el Área Conmemorativa la ceremonia del Last Post (Last Post Ceremony). En ella se relata la historia de una de las personas inscritas en la Lista y a continuación interviene un corneta. El acto atrae a su propio público, así que, si desea situarse en primera fila, acuda con antelación al Estanque de la Reflexión.
+Las galerías van cerrando a partir de las 4pm. La ceremonia del Last Post (Last Post Ceremony) se celebra en el Área Conmemorativa a las 4:30pm todos los días que abre el Memorial. En ella se relata la historia de una de las personas inscritas en la Lista y a continuación interviene un corneta. El acto atrae a su propio público, así que, si desea situarse en primera fila, acuda con antelación al Estanque de la Reflexión.
 
 ## Normas de conducta junto al Estanque de la Reflexión
 

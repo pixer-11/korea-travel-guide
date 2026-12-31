@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: abu-dhabi-mubadala-abu-dhabi-open-wta
-srcHash: '7cf5b8bc7360'
+srcHash: '835df70b0f45'
 title: 'Mubadala Abu Dhabi Open (WTA): fechas, entradas y sede (Abu Dabi)'
-description: Las fechas del Mubadala Abu Dhabi Open (WTA) en Abu Dabi son del 31 de enero al 6 de febrero de 2027.
-quickAnswer: Las fechas del Mubadala Abu Dhabi Open (WTA) en Abu Dabi son del 31 de enero al 6 de febrero de 2027. En su web oficial, la organización publica el orden de juego, la información sobre la sede y las entradas de 2027. Las ediciones anteriores se disputaron en las pistas duras al aire libre del International Tennis Centre, dentro de Zayed Sports City, a pocos minutos en taxi de la Gran Mezquita Sheikh Zayed.
+description: Las fechas del Mubadala Abu Dhabi Open (WTA) en Abu Dabi son del 30 de enero al 6 de febrero de 2027.
+quickAnswer: Las fechas del Mubadala Abu Dhabi Open (WTA) en Abu Dabi son del 30 de enero al 6 de febrero de 2027. En su web oficial, la organización publica el orden de juego, la información sobre la sede y las entradas de 2027. Las ediciones anteriores se disputaron en las pistas duras al aire libre del International Tennis Centre, dentro de Zayed Sports City, a pocos minutos en taxi de la Gran Mezquita Sheikh Zayed.
 faq:
   - q: ¿Cuándo es el Mubadala Abu Dhabi Open 2027?
-    a: Las fechas son del domingo 31 de enero al sábado 6 de febrero de 2027, en Abu Dabi. La organización publica cada día el orden de juego en la web oficial del torneo.
+    a: Las fechas son del sábado 30 de enero al sábado 6 de febrero de 2027, en Abu Dabi. La primera jornada de la fase previa es el sábado y la del cuadro principal, el domingo 31 de enero. La organización publica cada día el orden de juego en la web oficial del torneo.
   - q: ¿Dónde se juega el torneo?
     a: Las ediciones anteriores se disputaron en las pistas duras al aire libre del International Tennis Centre, en el complejo Zayed Sports City de Abu Dabi. La web oficial del torneo indica la sede de cada edición.
   - q: ¿Cómo se suele llegar a Zayed Sports City?
@@ -22,7 +22,7 @@ A finales de enero llega el único periodo del año en que pasar una tarde en un
 
 ## Una semana de la gira por el Golfo
 
-Las fechas de la edición de 2027 son del domingo 31 de enero al sábado 6 de febrero. El torneo llega justo después del Abierto de Australia y abre la gira de la WTA por Oriente Medio, que sigue después en Doha y Dubái. Las jugadoras aterrizan desde Melbourne todavía con ritmo de competición, y algunas vienen a buscar los puntos de clasificación que no lograron sumar allí.
+Las fechas de la edición de 2027 son del sábado 30 de enero al sábado 6 de febrero. El domingo 31 de enero, primera jornada del cuadro principal, también hay partidos de la fase previa. El torneo llega justo después del Abierto de Australia y abre la gira de la WTA por Oriente Medio, que sigue después en Doha y Dubái. Las jugadoras aterrizan desde Melbourne todavía con ritmo de competición, y algunas vienen a buscar los puntos de clasificación que no lograron sumar allí.
 
 Se trata de una incorporación reciente al circuito femenino. La primera edición, en 2023, fue para Belinda Bencic. En ediciones anteriores tuvo categoría WTA 500, un escalón por debajo de los grandes torneos mixtos. En la práctica, esto se traduce en un cuadro compacto en el que es habitual ver a jugadoras situadas entre las 20 primeras del mundo desde la primera ronda.
 
@@ -38,13 +38,13 @@ En la web oficial del torneo, la organización publica la sede de 2027, el progr
 
 ## Entradas y sesiones
 
-Las entradas suelen venderse por sesión o por día, y sus precios figuran en la web oficial del torneo. Las primeras rondas, del domingo a mitad de semana, son las que ofrecen más partidos por entrada. Con frecuencia, el pase general permite recorrer tanto las pistas exteriores como la central.
+Las entradas suelen venderse por sesión o por día, y sus precios figuran en la web oficial del torneo. Las primeras rondas, del domingo a mitad de semana, son las que ofrecen más partidos por entrada. El Village Pass incluye las actividades de la zona Village y los partidos de la fase previa. Para ver los partidos del cuadro principal en el estadio hace falta una entrada de estadio.
 
 En los últimos días el cuadro se va reduciendo:
 
 - **Cuartos de final:** la jornada con más actividad en la pista central.
 - **Semifinales:** menos partidos, pero normalmente con el público más numeroso.
-- **Sábado 6 de febrero:** la jornada de clausura, que es cuando suele disputarse la final de un torneo.
+- **Sábado 6 de febrero:** jornada de clausura y día de las finales.
 
 Quienes tienen especial interés en ver a determinadas jugadoras tienden a comprar entradas para los primeros días, ya que al llegar el fin de semana nada garantiza que sigan en el cuadro.
 
@@ -71,7 +71,7 @@ Alojarse en los hoteles de la Corniche, de la isla de Al Maryah o de los alreded
 
 ## Qué hacer entre sesión y sesión
 
-Quien tenga entradas para las sesiones nocturnas dispone de las mañanas libres durante la semana del torneo. El gran monumento más cercano es la Gran Mezquita Sheikh Zayed, a un corto trayecto en taxi, cuyo patio de mármol blanco luce en todo su esplendor con la luz suave de la mañana. Para visitarla se exige un estricto código de vestimenta recatada, que coincide con la ropa adecuada para el tenis.
+Quien tenga entradas para las sesiones nocturnas dispone de las mañanas libres durante la semana del torneo. El gran monumento más cercano es la Gran Mezquita Sheikh Zayed, a un corto trayecto en taxi, cuyo patio de mármol blanco luce en todo su esplendor con la luz suave de la mañana. Para visitar la mezquita, tanto los hombres como las mujeres deben llevar ropa holgada que llegue hasta los tobillos, y las mujeres deben cubrirse además la cabeza con un pañuelo. Las visitas turísticas requieren reserva previa y un pase de acceso que se obtiene por internet.
 
 Algo más lejos:
 

@@ -77,7 +77,7 @@ faq:
       minutes away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-16'
+updatedDate: '2026-12-31'
 ---
 
 ## A radio show you can sit inside
@@ -86,7 +86,7 @@ You watch a live broadcast here, so it doesn't run like a normal concert. The Op
 
 A night is a relay rather than one headliner. A host introduces a string of artists who play a few songs each, with sponsor segments between them. Hall of Famers often share the bill with acts who have just had their first hit. Seating is long pew-style benches facing the stage, a nod to the Opry's church-house years downtown.
 
-Watch the centre of the stage. A six-foot circle of dark oak was cut from the floor of the Ryman Auditorium and set into the Opry House stage when it opened in 1974. Artists stand on it to sing. When a performer is invited to become an Opry member, that usually happens on this stage, often as a surprise.
+Watch the centre of the stage. A six-foot circle of white oak and maple was cut from the floor of the Ryman Auditorium and set into the Opry House stage when it opened in 1974. Artists stand on it to sing. When a performer is invited to become an Opry member, that usually happens on this stage, often as a surprise.
 
 ## Finding the Opry House
 
@@ -99,7 +99,7 @@ The building sits in the Opryland complex, beside the Cumberland River and well 
 
 ## Getting the right seat and the right night
 
-The Opry is one of the most-visited venues in Nashville and is consistently well rated, so don't treat it as a walk-up. Book ahead, and book further ahead for weekends and holidays.
+The Opry is one of the most-visited venues in Nashville and is consistently well rated, so don't treat it as a walk-up. Book ahead, and book further ahead for weekends and holidays. If you're collecting tickets at will call, bring photo ID and your confirmation number.
 
 - **Lineups get posted in advance, but they can change.** Your ticket is for the show itself, not for any one artist. Buy it because you want the format, not to see a single name.
 - **Pick seats for the view you want.** Floor seats close to the stage put you near the circle. The balcony looks over the whole broadcast setup: cameras, announcer podium and the band.

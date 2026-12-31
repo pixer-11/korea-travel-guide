@@ -1,28 +1,28 @@
 ---
 lang: es
 slug: bangkok-give-green-cbd-bangkok-marathon
-srcHash: 'd5506db832f7'
+srcHash: '24e256d89e18'
 title: 'GIVE GREEN CBD Bangkok Marathon: fechas, inscripción y sede (Bangkok)'
 description: La GIVE GREEN CBD Bangkok Marathon 2027 corresponde al domingo 31 de enero de 2027. La salida y la meta están en The Empire, en el barrio de Sathorn (Bangkok).
-quickAnswer: La GIVE GREEN CBD Bangkok Marathon 2027 corresponde al domingo 31 de enero de 2027. La salida y la meta están en The Empire, en el barrio de Sathorn (Bangkok). En runclubbangkok.com figuran tanto la inscripción, que en una carrera hace las veces de entrada, como el programa del evento. El recorrido completo, de 42.195 km, atraviesa el distrito financiero de Bangkok y bordea la ribera del río Chao Phraya.
+quickAnswer: La GIVE GREEN CBD Bangkok Marathon 2027 corresponde al domingo 31 de enero de 2027. La salida y la meta están en The Empire, en el barrio de Sathorn (Bangkok). La inscripción se tramita a través de Race Roster. El circuito completo, de 42.195 km, atraviesa el distrito financiero de Bangkok y bordea la ribera del río Chao Phraya.
 faq:
   - q: ¿Qué día es la GIVE GREEN CBD Bangkok Marathon 2027?
-    a: La fecha es el domingo 31 de enero de 2027. Tanto la salida como la meta están en The Empire, en Sathorn (Bangkok).
+    a: La fecha es el domingo 31 de enero de 2027. Tanto la salida como la meta están en The Empire, en Sathorn (Bangkok). Para los corredores del maratón completo, la hora de concentración es la 1:30 y la de salida, las 2:00.
   - q: ¿Dónde se hace la inscripción?
-    a: La inscripción y el programa de la carrera están en la página del evento de Run Club Bangkok, en runclubbangkok.com.
+    a: La inscripción se tramita a través de Race Roster. La recogida de dorsales es los días 29 y 30 de enero, de 9:00 a 20:00, en la sala Sathorn de la primera planta de Empire Tower.
   - q: ¿Cómo se llega a The Empire, en Sathorn?
     a: La estación de tren elevado (Skytrain) más cercana es BTS Chong Nonsi, de la línea Silom. Las carreras empiezan antes del amanecer, y esas mañanas los corredores suelen ir a pie desde los hoteles cercanos o pedir un Grab, porque los cortes de tráfico y la hora temprana complican las demás opciones.
   - q: ¿Cómo es el recorrido?
-    a: Se trata de un maratón completo de 42.195 km que discurre por el distrito financiero de Bangkok y por la ribera del río Chao Phraya. Casi todo el trazado es asfalto urbano llano, y en los tramos junto al río hay menos sombra.
+    a: El maratón completo, de 42.195 km, discurre por el distrito financiero de Bangkok y por la ribera del río Chao Phraya. También hay una media maratón y pruebas de 10 km y 5 km. Casi todo el trazado es asfalto urbano llano, y en los tramos junto al río hay menos sombra.
   - q: ¿Qué tiempo hace en Bangkok a finales de enero?
     a: A finales de enero Bangkok está en plena estación fresca y seca, así que las mañanas son las más suaves del año. Aun así, el calor y la humedad aumentan rápidamente en cuanto sale el sol, y por eso los maratones de Bangkok arrancan cuando todavía es de noche.
 ---
 
 ## Día de la carrera, distancia y organizadores
 
-Una sola fecha, una torre y un maratón completo. La edición de 2027 corresponde al domingo 31 de enero de 2027, con la línea de salida y meta en The Empire, sobre la avenida Sathorn. La distancia es la reglamentaria de 42.195 km.
+Una sola fecha, una torre y cuatro distancias. La edición de 2027 corresponde al domingo 31 de enero de 2027, con la línea de salida y meta en The Empire, sobre la avenida Sathorn. El maratón completo cubre la distancia reglamentaria de 42.195 km y se complementa con una media maratón y pruebas de 10 km y 5 km.
 
-Presentan la carrera AWC, la Administración Metropolitana de Bangkok y Generali. El trazado no sale del corazón de la ciudad: recorre los desfiladeros de oficinas del distrito financiero (CBD) y el tramo que bordea el río Chao Phraya. La inscripción y el programa del evento están en runclubbangkok.com, la página del evento de Run Club Bangkok.
+Presentan la carrera AWC, la Administración Metropolitana de Bangkok y Generali. El trazado no sale del corazón de la ciudad: recorre los desfiladeros de oficinas del distrito financiero (CBD) y el tramo que bordea el río Chao Phraya. La inscripción se tramita a través de Race Roster.
 
 ## The Empire y la salida en Sathorn
 
@@ -51,4 +51,4 @@ Algunas costumbres que funcionan bien aquí:
 - **Comida después de la carrera**: los corredores que ya han terminado suelen dirigirse a los *sois* (callejones laterales) de Silom y Sala Daeng, donde, en cuanto abren los puestos, toman sopa de arroz (*khao tom*) y café con hielo.
 - **Normas de cortesía**: para los estándares occidentales, el público tailandés anima con calidez, pero sin estridencias. La mayoría de los corredores dedica a los voluntarios de los avituallamientos un gesto con la cabeza o un *khop khun khrap/kha* («gracias»).
 
-La recogida de dorsales, los tiempos de corte y las oleadas de salida forman parte del programa del evento publicado en runclubbangkok.com.
+La recogida de dorsales es los días 29 y 30 de enero, de 9:00 a 20:00, en la sala Sathorn de la primera planta de Empire Tower. Para el maratón completo, la concentración es a la 1:30, la salida a las 2:00 y el cierre de meta a las 9:00. La salida de la prueba de 5 km es a las 5:00.

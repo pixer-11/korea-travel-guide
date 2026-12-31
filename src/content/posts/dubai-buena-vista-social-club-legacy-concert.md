@@ -31,7 +31,7 @@ tags:
 quickAnswer: The Buena Vista Social Club Legacy Concert in Dubai has one date, January 24, 2027, and the venue is Dubai Opera in Downtown Dubai. Tickets and the event listing for 2027 are on the venue's own site, dubaiopera.com. Most concertgoers get there by taxi or by the Red Line to Burj Khalifa/Dubai Mall Station, then walk along the boulevard.
 faq:
   - q: When and where is the Buena Vista Social Club Legacy concert in Dubai?
-    a: The date is Sunday, January 24, 2027, and the venue is Dubai Opera in the Opera District of Downtown Dubai, on Sheikh Mohammed bin Rashid Boulevard.
+    a: The date is Sunday, January 24, 2027, and the venue is Dubai Opera in the Opera District of Downtown Dubai, on Sheikh Mohammed bin Rashid Boulevard. Doors open at 7:30pm and the concert starts at 8pm.
   - q: Where are tickets sold?
     a: Tickets, seating plans and the event listing are on Dubai Opera's official site, dubaiopera.com.
   - q: How do I get to Dubai Opera by metro?
@@ -42,12 +42,12 @@ faq:
     a: Dubai Mall, Souk Al Bahar's lakeside restaurants, Burj Park and the Burj Khalifa are all within walking distance. The Dubai Fountain show runs on Burj Lake in the evenings.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## Cuban son inside a glass dhow
 
-This is a single Havana night in Dubai. The date is January 24, 2027, and the venue is Dubai Opera. The performer is Buena Vista Social Club Legacy, and the music is Cuban son and Afro-Cuban jazz.
+This is a single Havana night in Dubai. The date is January 24, 2027, and the venue is Dubai Opera. Doors are at 7:30pm for the 8pm concert. Children under six are not admitted. The performer is Buena Vista Social Club Legacy, and the music is Cuban son and Afro-Cuban jazz.
 
 You walk into a building shaped like a dhow, the wooden trading boat of the Gulf. Its pointed glass bow faces Burj Lake, and the Burj Khalifa stands directly behind it. Inside, you hear tres guitar, congas and a brass section playing music first recorded in a Havana studio in the 1990s.
 

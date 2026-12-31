@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: abu-dhabi-this-is-michael-michael-jackson-tribute
-srcHash: '7f9d63a3590c'
+srcHash: 'e4dcfdc15568'
 title: 'This Is Michael (tributo a Michael Jackson): fechas, entradas y recinto en Abu Dabi'
 description: This Is Michael (tributo a Michael Jackson) es un espectáculo de homenaje dedicado a los grandes éxitos del artista. Su fecha en Abu Dabi es el sábado 30 de enero de 2027, en el Etihad Arena de la isla de Yas (Yas Island).
 quickAnswer: This Is Michael (tributo a Michael Jackson) es un espectáculo de homenaje dedicado a los grandes éxitos del artista. Su fecha en Abu Dabi es el sábado 30 de enero de 2027, en el Etihad Arena de la isla de Yas (Yas Island). Las entradas y la página del evento están en la web oficial del recinto, etihadarena.ae. La mayoría del público llega en taxi o con una aplicación de transporte. Desde el aeropuerto y desde el centro de Abu Dabi el trayecto es corto, y desde Dubái se tarda alrededor de una hora.
 faq:
   - q: ¿Cuándo y dónde es This Is Michael en Abu Dabi?
-    a: La fecha es el sábado 30 de enero de 2027, y el recinto es el Etihad Arena, en el paseo marítimo de Yas Bay, en la isla de Yas (Yas Island), Abu Dabi.
+    a: La fecha es el sábado 30 de enero de 2027, y el recinto es el Etihad Arena, en el paseo marítimo de Yas Bay, en la isla de Yas (Yas Island), Abu Dabi. La apertura de puertas es a las 18:30 y el inicio del espectáculo, a las 20:00.
   - q: ¿Dónde se venden las entradas?
     a: La página oficial de venta es la web del Etihad Arena, etihadarena.ae, donde se publican las categorías de localidades y los precios vigentes.
   - q: ¿Cómo se llega al Etihad Arena?
@@ -30,7 +30,7 @@ En Abu Dabi, la fecha es el 30 de enero de 2027 y el recinto, el Etihad Arena. L
 
 El Etihad Arena es una sala versátil cuya distribución de pista y gradas cambia según la producción. Por eso, el plano de asientos válido es el que acompaña la ficha de este evento. Quienes compran a través de la página oficial se libran de los sobreprecios de la reventa y de las entradas no válidas, problemas habituales en las noches con grandes nombres en cartel.
 
-El orden de las canciones y la duración del espectáculo dependen de la producción. Nadie puede asegurar qué temas abrirán la noche ni cuánto durará el bis.
+La apertura de puertas es a las 18:30 y el espectáculo, de dos horas de duración, es a las 20:00. Nadie puede asegurar qué temas abrirán la noche ni cuánto durará el bis.
 
 ## El Etihad Arena por dentro
 
@@ -54,8 +54,9 @@ Al terminar la última canción, miles de personas salen a la vez, y la espera p
 
 Las noches de grandes recintos en los EAU siguen una rutina bastante fija:
 
-- **Las entradas son digitales.** El público las lleva abiertas en el móvil, y subir el brillo de la pantalla agiliza el paso por los lectores.
-- **Los bolsos se revisan en la entrada.** Los pequeños pasan con rapidez; las mochilas, en cambio, ralentizan la fila.
+- **Las entradas son digitales.** Se muestran en la aplicación Yas Island y el código QR se activa en el recinto. Cada entrada permite un solo acceso, por lo que una vez fuera no se puede volver a entrar.
+- **Los menores de 16 años** deben ir acompañados de un adulto de 21 años o más.
+- **Los bolsos se revisan en la entrada.** No se permiten bolsos ni mochilas que superen los 30 × 30 × 15 cm y no hay consigna ni guardarropa.
 - **La vestimenta es informal pero recatada.** En los espacios públicos de los EAU lo habitual es cubrir hombros y rodillas. Una prenda ligera de abrigo resulta útil frente al aire acondicionado del recinto.
 - **El pago con tarjeta y sin contacto** es lo normal en los puestos de comida y bebida.
 - **Cantar forma parte de la experiencia.** Los grandes temas de Jackson suelen convertir secciones enteras en un coro, y en homenajes como este la gente baila en los pasillos.
@@ -69,7 +70,7 @@ Enero es uno de los meses más agradables en Abu Dabi: los días son cálidos y 
 A pocos minutos del recinto se encuentran:
 
 - **Ferrari World Abu Dhabi**, el parque temático de tejado rojo cuyo eje es Formula Rossa, una montaña rusa que ha batido récords.
-- **Warner Bros. World Abu Dhabi** y **Yas Waterworld**, dos parques temáticos con zonas cubiertas y al aire libre.
+- **Warner Bros. World Abu Dhabi**, un parque temático totalmente cubierto, y **Yas Waterworld**.
 - **Yas Marina Circuit**, el circuito de Fórmula 1, con un hotel que se extiende a ambos lados de la pista.
 - **Yas Mall**, un gran centro comercial donde comer e ir de compras en una mañana tranquila.
 

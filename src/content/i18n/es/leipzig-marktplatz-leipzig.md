@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: leipzig-marktplatz-leipzig
-srcHash: '89c0e6d9b8f5'
+srcHash: '17bc2f1d4c2d'
 title: 'Marktplatz de Leipzig: guía de viaje (4.6★)'
 description: 'En pleno casco antiguo (Altstadt), la Marktplatz es la plaza principal de Leipzig: la preside el Antiguo Ayuntamiento renacentista y bajo ella se encuentra la estación de S-Bahn Leipzig Markt. 4.6★ (22,872 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En pleno casco antiguo (Altstadt) se encuentra la Marktplatz, la plaza principal de Leipzig. La preside el Antiguo Ayuntamiento renacentista y justo debajo está la estación de S-Bahn Leipzig Markt. Permanece abierta las 24 horas y pasear por ella no cuesta nada. Si busca tranquilidad, visítela un día laborable entre las 7am y las 9am. Los fines de semana, de 11am a 9pm, es cuando más gente hay, así que conviene evitar esa franja.
@@ -30,7 +30,7 @@ Si gira despacio sobre sí mismo desde el centro, verá que cada lado pertenece 
 
 - **Este:** el Altes Rathaus con sus soportales.
 - **Norte:** la Alte Waage, la antigua casa de pesas, reconstruida tras los daños de la guerra.
-- **Sur:** la Königshaus, con su mirador en esquina, donde se alojaban los soberanos sajones durante sus visitas.
+- **Sur:** la Königshaus, donde se alojaban los soberanos sajones durante sus visitas, con un mirador de madera de tres plantas en el centro de la fachada que da a la plaza del mercado.
 - **Detrás del ayuntamiento:** el Naschmarkt, donde se alzan la Alte Börse, de estilo barroco, y una estatua del joven Goethe.
 
 ## Cómo llegar sin necesidad de mapa

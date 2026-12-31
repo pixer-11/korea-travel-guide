@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: bengaluru-davis-cup-qualifiers-india-vs-canada
-srcHash: 'bb34cca2e3ec'
+srcHash: '9e687b13cf47'
 title: 'Clasificatoria de la Copa Davis, India vs. Canadá: fechas, entradas y sede (Bengaluru)'
 description: India y Canadá se enfrentan en la clasificatoria de la Copa Davis en una eliminatoria de dos días, el 6 y el 7 de febrero de 2027. La sede es el estadio de tenis S.M. Krishna de Bengaluru, en la zona de Cubbon Park, en pleno centro de la ciudad.
-quickAnswer: India y Canadá se enfrentan en la clasificatoria de la Copa Davis en una eliminatoria de dos días, el 6 y el 7 de febrero de 2027. La sede es el estadio de tenis S.M. Krishna (S.M. Krishna Tennis Stadium) de Bengaluru, en la zona de Cubbon Park, en pleno centro de la ciudad. Las entradas y el calendario oficial se publican en daviscup.com, en la página de entradas de la primera ronda de la fase clasificatoria. En febrero, Bengaluru suele estar seca, con tardes cálidas y mañanas frescas, por lo que los aficionados acostumbran a llevar sombrero y una prenda ligera de abrigo.
+quickAnswer: India y Canadá se enfrentan en la clasificatoria de la Copa Davis en una eliminatoria de dos días, el 6 y el 7 de febrero de 2027. La sede es el estadio de tenis S.M. Krishna (S.M. Krishna Tennis Stadium) de Bengaluru, en la zona de Cubbon Park, en pleno centro de la ciudad. La eliminatoria se juega en pista dura. En febrero, Bengaluru suele estar seca, con tardes cálidas y mañanas frescas, por lo que los aficionados acostumbran a llevar sombrero y una prenda ligera de abrigo.
 faq:
   - q: ¿Cuándo y dónde se disputa la eliminatoria de Copa Davis entre India y Canadá?
     a: Las fechas son el 6 y el 7 de febrero de 2027. Durante ambas jornadas, la sede es el estadio de tenis S.M. Krishna, situado en la zona de Cubbon Park, en el centro de Bengaluru.
   - q: ¿Dónde se venden las entradas?
-    a: Las entradas figuran en daviscup.com, concretamente en la página de entradas de la primera ronda de la fase clasificatoria. Allí se publican los precios, las categorías de asiento y el calendario.
+    a: Los detalles sobre las entradas figuran en la web oficial de la Copa Davis, daviscup.com. Esta eliminatoria entre India y Canadá es el 6 y el 7 de febrero de 2027. Las fechas anteriores de Bengaluru que aparecen en esa web, en febrero de 2026, corresponden a otra eliminatoria.
   - q: ¿Cuántos partidos se juegan cada día?
     a: En la primera jornada suelen disputarse dos partidos individuales. La segunda arranca con el dobles y continúa con los dos individuales cruzados. Gana la eliminatoria el primer país que sume tres victorias, así que puede que el último punto no llegue a jugarse.
   - q: ¿Cómo suele llegar el público al estadio?
@@ -37,7 +37,7 @@ Los capitanes designan a sus jugadores y pueden hacer cambios hasta el sorteo of
 
 ## Entradas y localidades
 
-Las entradas de la eliminatoria figuran en daviscup.com, en la página de entradas de la primera ronda de la fase clasificatoria. Allí se publican los precios y las categorías de asiento, además del calendario de ambas jornadas.
+Los detalles sobre las entradas figuran en la web oficial de la Copa Davis, daviscup.com. Esta eliminatoria entre India y Canadá es el 6 y el 7 de febrero de 2027. Las fechas anteriores de Bengaluru que aparecen en esa web, en febrero de 2026, corresponden a otra eliminatoria.
 
 El estadio es un recinto compacto construido en torno a una pista central, de modo que incluso desde las filas más altas se ve la línea de fondo muy de cerca. Quienes quieren asistir a los dos días suelen comprar a la vez las entradas del sábado y del domingo. El dobles y los individuales cruzados son, a menudo, los partidos de mayor tensión.
 

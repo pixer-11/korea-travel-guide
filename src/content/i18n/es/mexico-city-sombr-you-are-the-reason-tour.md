@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: mexico-city-sombr-you-are-the-reason-tour
-srcHash: 'a7335a7732f2'
+srcHash: '6d69bc1e3603'
 title: 'Sombr: You Are the Reason Tour en Ciudad de México: fechas, boletos y recinto'
 description: Las fechas del You Are the Reason Tour de Sombr en Ciudad de México son el 29 y el 30 de enero de 2027. El recinto es el Pepsi Center WTC y Florence Road es el grupo telonero.
-quickAnswer: Las fechas del You Are the Reason Tour de Sombr en Ciudad de México son el 29 y el 30 de enero de 2027. El recinto es el Pepsi Center WTC y Florence Road es el grupo telonero. Se trata de una sala cubierta situada dentro del complejo del World Trade Center, sobre la avenida Insurgentes Sur, en la colonia Nápoles. En su sitio oficial, el artista publica las fechas de la gira junto con los enlaces para comprar boletos.
+quickAnswer: Las fechas del You Are the Reason Tour de Sombr en Ciudad de México son el 29 y el 30 de enero de 2027. El recinto es el Pepsi Center WTC y Florence Road es el grupo telonero. Se trata de una sala cubierta situada sobre la calle Dakota, en la colonia Nápoles, dentro del complejo del World Trade Center. En su sitio oficial, el artista publica las fechas de la gira junto con los enlaces para comprar boletos.
 faq:
   - q: ¿Cuáles son las fechas y el recinto de Sombr en Ciudad de México?
-    a: Las fechas son el 29 y el 30 de enero de 2027. Ambas noches tienen como recinto el Pepsi Center WTC, que se encuentra dentro del complejo del World Trade Center, sobre la avenida Insurgentes Sur, en la colonia Nápoles.
+    a: Las fechas son el 29 y el 30 de enero de 2027. El recinto de ambas noches es el Pepsi Center WTC, sobre la calle Dakota, en la colonia Nápoles, dentro del complejo del World Trade Center. Ambos conciertos empiezan a las 21:00.
   - q: ¿Quién abre el concierto?
     a: En el You Are the Reason Tour, el grupo telonero es Florence Road. Su actuación precede a la de Sombr, que es el artista principal.
   - q: ¿Cómo se suele llegar al Pepsi Center WTC?
@@ -18,7 +18,7 @@ faq:
     a: En los terrenos del WTC se alza el Polyforum Siqueiros, que alberga un enorme mural de David Alfaro Siqueiros. Más abajo, sobre Insurgentes Sur, está el Parque Hundido. Para comer o tomar algo, las colonias Roma y Condesa quedan a un breve trayecto hacia el norte.
 ---
 
-## Dos noches sobre Insurgentes
+## Dos noches en la colonia Nápoles
 
 La gira hace en Ciudad de México una parada de dos noches. Las fechas son el 29 y el 30 de enero de 2027, y en ambas el recinto es el Pepsi Center WTC. Florence Road acompaña la gira como grupo telonero.
 
@@ -28,7 +28,7 @@ Cuando un artista suma una segunda fecha en una ciudad, normalmente es porque la
 
 ## Así es el Pepsi Center WTC
 
-El Pepsi Center WTC es una sala de conciertos cubierta integrada en el World Trade Center de la Ciudad de México. Hablamos de la alta torre de Insurgentes Sur que lleva décadas dominando el horizonte de la colonia Nápoles. Como la sala ocupa la base del complejo, al público no le toca cruzar una explanada abierta: el acceso discurre junto a los salones de convenciones y las rampas del estacionamiento de la torre.
+El Pepsi Center WTC es una sala de conciertos cubierta situada sobre la calle Dakota, en la colonia Nápoles, e integrada en el World Trade Center de la Ciudad de México. Hablamos de la alta torre de Insurgentes Sur que lleva décadas dominando el horizonte de la colonia Nápoles. Como la sala ocupa la base del complejo, al público no le toca cruzar una explanada abierta: el acceso discurre junto a los salones de convenciones y las rampas del estacionamiento de la torre.
 
 Para lo que se estila en la capital, es un recinto de tamaño medio. Supera con creces a cualquier club, aunque queda muy lejos de las dimensiones de estadio del Palacio de los Deportes. Esa escala le sienta bien a un artista cuyas canciones se sostienen en una voz y una guitarra, y desde casi cualquier punto de la pista el escenario queda lo bastante cerca como para distinguir las caras.
 
@@ -42,7 +42,7 @@ La mayoría de los asistentes recurre a aplicaciones de transporte como Uber y D
 
 ## Boletos y orden del espectáculo
 
-En su sitio oficial, el artista publica las fechas del You Are the Reason Tour con un enlace a la boletera de cada ciudad, Ciudad de México incluida. Las categorías de boletos, los precios y la hora de apertura de puertas figuran en la página del evento de la boletera y en el propio boleto.
+En su sitio oficial, el artista publica las fechas del You Are the Reason Tour con un enlace a la boletera de cada ciudad, Ciudad de México incluida. Ambos conciertos son a las 21:00 y la apertura de puertas suele ser dos horas antes, a las 19:00.
 
 La noche sigue el orden habitual de este tipo de conciertos:
 

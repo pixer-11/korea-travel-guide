@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: frisco-nexo-dallas-open-atp-500
-srcHash: '7ce35f23a52c'
+srcHash: 'a425135ce464'
 title: 'Nexo Dallas Open (ATP 500): fechas, entradas y sede en Frisco'
 description: Las fechas del Nexo Dallas Open 2027 (ATP 500) son del 6 al 14 de febrero de 2027, en el Ford Center at The Star de Frisco (Texas). Las entradas por sesión se venden en dallasopen.com.
-quickAnswer: Las fechas del Nexo Dallas Open 2027 (ATP 500) son del 6 al 14 de febrero de 2027, y la sede es el Ford Center at The Star, en Frisco (Texas). Las entradas para cada sesión se venden en dallasopen.com. La semana arranca el sábado 6 de febrero con la exhibición All-American Classic y concluye con las finales del domingo 14 de febrero. El vigente campeón, Ben Shelton, figura entre los jugadores comprometidos con el torneo, junto con Taylor Fritz y Frances Tiafoe.
+quickAnswer: Las fechas del Nexo Dallas Open 2027 (ATP 500) son del 6 al 14 de febrero de 2027, y la sede es el Ford Center at The Star, en Frisco (Texas). Las entradas para cada sesión se venden en dallasopen.com. La primera jornada, el sábado 6 de febrero, incluye la fase previa a las 10:00 y, a continuación, la exhibición All-American Classic a las 20:00. El cierre corresponde a las finales del domingo 14 de febrero. El vigente campeón, Ben Shelton, figura entre los jugadores comprometidos con el torneo, junto con Taylor Fritz y Frances Tiafoe.
 faq:
   - q: ¿Cuáles son las fechas del Nexo Dallas Open 2027?
-    a: Del 6 al 14 de febrero de 2027. La apertura corresponde a la exhibición All-American Classic, el sábado 6 de febrero, y el cierre a las finales del domingo 14 de febrero.
+    a: Del 6 al 14 de febrero de 2027. El sábado 6 de febrero, la fase previa es a las 10:00 y la exhibición All-American Classic, a las 20:00. Las finales son el domingo 14 de febrero a las 13:00.
   - q: ¿Cuál es la sede del torneo?
     a: El Ford Center at The Star, en Frisco (Texas). Se trata del estadio cubierto del complejo que alberga la sede de los Dallas Cowboys, junto a la Dallas North Tollway y Warren Parkway.
   - q: ¿Dónde se venden las entradas?
@@ -18,11 +18,11 @@ faq:
     a: No resulta sencillo. El tren ligero DART no llega a Frisco, de modo que la mayoría de los aficionados va en coche o recurre a servicios de VTC. Tanto el aeropuerto DFW como Dallas Love Field quedan a un trayecto por autopista.
 ---
 
-Cada mes de febrero, durante una semana, una pista dura de color azul ocupa el suelo del recinto donde entrenan los Dallas Cowboys. El Nexo Dallas Open, torneo masculino de categoría ATP 500 disputado bajo techo, lleva el tenis del circuito profesional a Frisco, localidad del extrarradio situada al norte de Dallas.
+Cada mes de febrero, durante una semana, dos pistas duras ocupan el suelo del recinto donde entrenan los Dallas Cowboys. El Nexo Dallas Open, torneo masculino de categoría ATP 500 disputado bajo techo, lleva el tenis del circuito profesional a Frisco, localidad del extrarradio situada al norte de Dallas.
 
 ## Nueve días de febrero
 
-Las fechas de la edición de 2027 son del 6 al 14 de febrero. El sábado 6 de febrero abre la semana una exhibición, el All-American Classic, y el domingo 14 de febrero la cierran las finales.
+Las fechas de la edición de 2027 son del 6 al 14 de febrero. La apertura corresponde a la fase previa del sábado 6 de febrero a las 10:00, seguida de la exhibición All-American Classic a las 20:00, y el cierre a las finales del domingo 14 de febrero.
 
 La final coincide, por tanto, con el Día de San Valentín, y no es raro ver muchas parejas en las gradas.
 
@@ -30,7 +30,7 @@ Además, el torneo cae en pleno invierno del norte de Texas, una época de cambi
 
 ## El Ford Center at The Star por dentro
 
-The Star es el complejo que alberga la sede de los Cowboys, y el Ford Center es su estadio cubierto, donde también juegan al fútbol americano los equipos de los institutos de Frisco. Durante el torneo, en el lugar que normalmente ocupa el césped se instala una única pista central, rodeada de gradas provisionales.
+The Star es el complejo que alberga la sede de los Cowboys, y el Ford Center es su estadio cubierto, donde también juegan al fútbol americano los equipos de los institutos de Frisco. Se permite entrar con bolsas transparentes de plástico, vinilo o PVC de hasta 12 × 6 × 12 pulgadas. Durante el torneo, en el lugar que normalmente ocupa el césped se instalan dos pistas de competición, la Center Court y la Grandstand Court.
 
 En una pista dura cubierta, la bola corre rápida y con un bote limpio. Aquí no hay nada que la desvíe: ni viento, ni sol que deslumbre al sacador, ni interrupciones por lluvia. Son condiciones que suelen favorecer a los grandes sacadores, y Shelton, el vigente campeón, es uno de ellos.
 
@@ -38,14 +38,15 @@ Lo que da al torneo su ambiente de público local son los nombres estadounidense
 
 ## Sesiones y entradas en dallasopen.com
 
-Las entradas se venden por sesión en dallasopen.com, la web oficial del torneo, donde también figuran el programa y las fechas del evento. Los precios aparecen en dallasopen.com junto a cada sesión.
+Las entradas se venden por sesión en dallasopen.com, la web oficial del torneo, donde también figuran el programa y las fechas del evento. La apertura de puertas es una hora antes de cada sesión. Los precios aparecen en dallasopen.com junto a cada sesión.
 
 La mayoría de los aficionados organiza su visita según la estructura de la semana:
 
-- **Sábado 6 de febrero:** la exhibición All-American Classic
-- **Primeras rondas:** varias partidas en una misma sesión, es decir, el máximo de tenis por entrada
-- **Cuartos de final y semifinales:** menos jugadores en el cuadro, pero de más renombre
-- **Domingo 14 de febrero:** las finales
+- **Sábado 6 de febrero** fase previa a las 10:00 y exhibición All-American Classic a las 20:00
+- **Domingo 7 de febrero** segunda ronda de la fase previa a las 12:00
+- **Del lunes 8 al viernes 12 de febrero** sesiones a las 12:00 y a las 19:00, con los cuartos de final el viernes
+- **Sábado 13 de febrero** semifinales a las 11:00 y a las 17:00
+- **Domingo 14 de febrero** finales a las 13:00
 
 Los habituales suelen decantarse por una sesión de las primeras rondas, en la que es posible ver a un jugador de mejor clasificación por una fracción de lo que costaría un asiento el fin de semana de las finales.
 

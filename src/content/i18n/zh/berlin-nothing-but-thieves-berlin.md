@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: berlin-nothing-but-thieves-berlin
-srcHash: 'd092288de6de'
+srcHash: '3bb060f55ed9'
 title: Nothing But Thieves柏林演出：日期、门票与场馆
 description: Nothing But Thieves柏林站日期为2027年1月29日，地点是弗里德里希斯海因的Uber Eats Music Hall。演出已从马克斯·施梅林体育馆改到这里。
 quickAnswer: Nothing But Thieves柏林站日期为2027年1月29日（星期五），地点是弗里德里希斯海因区Uber Platz上的Uber Eats Music Hall。演出已从最初公布的马克斯·施梅林体育馆（Max-Schmeling-Halle）改到这里，已购门票继续有效。入场时间为晚上6:30，预定晚上8点开演。从华沙大街站（Warschauer Straße）步行约5分钟即到。
@@ -9,7 +9,7 @@ faq:
   - q: Nothing But Thieves柏林站的时间和地点是什么？
     a: 柏林站日期为2027年1月29日（星期五），场馆是弗里德里希斯海因区的Uber Eats Music Hall（Uber Platz 2）。入场时间为晚上6:30，预定晚上8点开演。这场The Stray Dogs World Tour演出最初公布在马克斯·施梅林体育馆举行，后来更换了场馆。
   - q: 门票在哪里发售？
-    a: 门票由Eventim发售，场馆官网uber-eats-music-hall.de的演出页面上有购票链接。为马克斯·施梅林体育馆场次购买的门票继续有效：持坐票者到场后会在新场馆分到座位，站票仍为站票。
+    a: 门票由Eventim发售，场馆官网uber-eats-music-hall.de的演出页面上有购票链接。为马克斯·施梅林体育馆场次购买的门票继续有效：持坐票者到场后会在新场馆分到座位，站票仍为站票。未满16岁者须由父母一方、监护人或经正式授权的成年人陪同。
   - q: 怎么去Uber Eats Music Hall？
     a: 可乘S-Bahn（S3、S5、S7、S9或S75）或地铁（U1或U3）到华沙大街站（Warschauer Straße），出站步行约5分钟。M10和M13有轨电车也停靠这一站。从东站（Ostbahnhof）步行约12分钟。
   - q: Innenraum票和Ränge票有什么区别？
@@ -20,9 +20,9 @@ faq:
 
 ## 东边画廊旁的假声
 
-柏林站的演出日期为2027年1月29日（星期五），场馆是弗里德里希斯海因区（Friedrichshain）Uber Platz上的Uber Eats Music Hall，马路对面就是东边画廊。这场演出最初公布在普伦茨劳贝格的马克斯·施梅林体育馆（Max-Schmeling-Halle）举行，主办方Loft Concerts因制作方面的原因改了场馆，一些活动日历上仍留着旧地址。
+柏林站的演出日期为2027年1月29日（星期五），场馆是弗里德里希斯海因区（Friedrichshain）Uber Platz上的Uber Eats Music Hall，马路对面就是东边画廊。这场演出最初公布在普伦茨劳贝格的马克斯·施梅林体育馆（Max-Schmeling-Halle）举行，主办方Loft Concerts因制作方面的原因更改了演出场馆。
 
-这场演出是The Stray Dogs World Tour巡演的一站，巡演名称以售票页面上的写法为准。入场时间为晚上6:30，预定晚上8点开演。嘉宾乐队是Gang of Youths，暖场由Tom A Smith担任。
+这场演出是The Stray Dogs World Tour巡演的一站。入场时间为晚上6:30，预定晚上8点开演。嘉宾乐队是Gang of Youths，暖场由Tom A Smith担任。
 
 为马克斯·施梅林体育馆场次购买的门票继续有效。坐票的新座位在到场后分配。站票仍为站票。柏林站门票由德国最大的票务平台Eventim发售。
 
@@ -42,13 +42,13 @@ Nothing But Thieves来自埃塞克斯郡的滨海绍森德（Southend-on-Sea）�
 
 这座场馆于2018年开业，当时名为Verti Music Hall，紧挨着规模大得多的Uber Arena。馆内舞台正前方是平坦的站席区，阶梯式坐席在其后方和上方层层升起。
 
-只允许携带不超过A4大小（21 × 29.7厘米）的包，工作人员会在入口用模板量尺寸。更大的包可以在场馆付费寄存，但位置有限；东站（Ostbahnhof）也有寄存柜。所有人都要通过检测门，手机、钥匙和钱包可以随身带着过。
+只允许携带不超过A4大小（21 × 29.7厘米）的包，工作人员会在入口用模板量尺寸。更大的包可以在场馆付费寄存，但位置有限；东站（Ostbahnhof）也有寄存柜。所有人都要通过检测门，手机、钥匙和钱包可以放在口袋里。如果未满16岁，须由父母一方、监护人或经正式授权的成年人陪同。如果你打算再次入场，离场前请让工作人员登记再入场许可。
 
 穿过Mühlenstraße，就是沿施普雷河延伸的东边画廊（East Side Gallery）。这是柏林墙现存最长的一段。
 
 ## 前往Uber Platz
 
-来这座广场，几乎所有人都坐公共交通。场馆列出的车站有两个：
+来这座广场，几乎所有人都坐公共交通。从以下两个车站都可以步行到达场馆：
 
 - **华沙大街站（Warschauer Straße）**：步行约5分钟。S-Bahn S3、S5、S7、S9、S75，地铁U1、U3，有轨电车M10、M13
 - **东站（Ostbahnhof）**：步行约12分钟。S-Bahn S3、S5、S7、S9

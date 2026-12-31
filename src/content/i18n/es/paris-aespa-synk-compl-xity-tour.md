@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: paris-aespa-synk-compl-xity-tour
-srcHash: '1d94f75e055f'
+srcHash: 'b8aff1af6782'
 title: 'aespa SYNK: COMPLÆXITY Tour en París: fechas, entradas y recinto'
 description: 'La gira SYNK: COMPLÆXITY de aespa llega el martes 2 de febrero de 2027 al Accor Arena, en el barrio parisino de Bercy (distrito 12).'
 quickAnswer: 'La gira SYNK: COMPLÆXITY de aespa llega el martes 2 de febrero de 2027 al Accor Arena, en el barrio parisino de Bercy (distrito 12). Junto al pabellón se encuentra la estación de metro Bercy, de las líneas 6 y 14. El calendario de eventos y la venta de entradas están en la web oficial del propio recinto.'
@@ -9,7 +9,7 @@ faq:
   - q: '¿Dónde actúa en París la gira SYNK: COMPLÆXITY de aespa?'
     a: En el Accor Arena, situado en el 8 Boulevard de Bercy, en el distrito 12. Los parisinos siguen llamándolo «Bercy», el nombre con el que se inauguró en 1984.
   - q: ¿Cuándo es el concierto de París?
-    a: El martes 2 de febrero de 2027 a las 20:00, en el Accor Arena. Las entradas oficiales se venden en la web de venta del propio recinto.
+    a: El martes 2 de febrero de 2027, en el Accor Arena. Las entradas oficiales se venden en la web de venta del propio recinto.
   - q: ¿Cuál es la estación de metro más cercana al Accor Arena?
     a: La estación Bercy, de las líneas 6 y 14, desemboca en la explanada del pabellón. Gare de Lyon (RER A y D, líneas 1 y 14) queda a unos 10–15 minutos a pie, y con la línea 14 se llega directamente al aeropuerto de Orly.
   - q: ¿Qué significan «fosse» y «gradins» en la entrada?
@@ -26,14 +26,14 @@ El grupo de SM Entertainment está formado por cuatro integrantes: Karina, Gisel
 
 ## El recinto y la noche del concierto
 
-El espectáculo es el martes 2 de febrero de 2027 a las 20:00 en el Accor Arena, en el 8 Boulevard de Bercy, uno de los mayores recintos cubiertos de Francia para conciertos. Se inauguró en 1984 con el nombre de Palais Omnisports de Paris-Bercy, y los parisinos todavía lo llaman «Bercy». En 2015, una importante reforma renovó por completo los vestíbulos y el graderío.
+El espectáculo es el martes 2 de febrero de 2027 en el Accor Arena, en el 8 Boulevard de Bercy, uno de los mayores recintos cubiertos de Francia para conciertos. Se inauguró en 1984 con el nombre de Palais Omnisports de Paris-Bercy, y los parisinos todavía lo llaman «Bercy». En 2015, una importante reforma renovó por completo los vestíbulos y el graderío.
 
 En los conciertos, el espacio suele dividirse en dos zonas:
 
 - **Fosse**: la pista, donde el público está de pie frente al escenario
 - **Gradins**: las gradas que envuelven el recinto, con asientos numerados
 
-Estas dos palabras francesas aparecen impresas en las entradas del Accor Arena, y conocerlas evita confusiones en los accesos. En la web del recinto figuran el calendario de eventos y la venta de entradas de todos los espectáculos que acoge.
+Estas dos palabras francesas aparecen impresas en las entradas del Accor Arena, y conocerlas evita confusiones en los accesos. Se puede denegar la entrada a los menores de 16 años que acudan sin un adulto y no cuenten con autorización parental. En la web del recinto figuran el calendario de eventos y la venta de entradas de todos los espectáculos que acoge.
 
 ## Cómo llegar a Bercy
 
@@ -53,7 +53,7 @@ Cuando hay K-pop, la explanada se llena de fans, muchos de ellos con el lightsti
 
 Esto es lo que suelen hacer los asistentes:
 
-- **Ir ligeros de equipaje.** En todos los accesos hay un control de seguridad con revisión de bolsos, y quienes llevan uno pequeño pasan antes.
+- **Ir ligeros de equipaje.** En todos los accesos hay un control de seguridad con revisión de bolsos, y quienes llevan uno pequeño pasan antes. Las maletas y las bolsas de viaje están prohibidas en todo el recinto, incluido el guardarropa.
 - **Llevar el móvil cargado.** Las entradas del Accor Arena suelen ser digitales y se escanean en la puerta.
 - **Aprenderse los fanchants.** En los conciertos de K-pop, el público corea consignas fijas durante las canciones, y el de París se suma con entusiasmo.
 - **Contar con los proyectos de fans.** Es habitual que los clubes de seguidores repartan pancartas o lemas para alzarlos en un momento acordado.

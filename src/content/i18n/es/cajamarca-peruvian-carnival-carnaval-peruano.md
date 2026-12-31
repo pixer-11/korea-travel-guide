@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cajamarca-peruvian-carnival-carnaval-peruano
-srcHash: 'ca59c1aa1c36'
+srcHash: '6a38a9caa67a'
 title: 'Carnaval Peruano en Cajamarca: fechas, entradas y recorrido'
 description: Las fechas del Carnaval Peruano de Cajamarca en su edición de 2027 son del sábado 6 al miércoles 10 de febrero.
 quickAnswer: Las fechas del Carnaval Peruano de Cajamarca en su edición de 2027 son del sábado 6 al miércoles 10 de febrero. El desfile del Gran Corso corresponde al lunes 8 de febrero, y el entierro de Ño Carnavalón pone fin a la fiesta el día 10. Cualquiera puede sumarse a la celebración en las calles. Solo se paga, sobre todo, por los asientos de las tribunas instaladas a lo largo del recorrido del desfile.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Hace falta entrada para el Carnaval de Cajamarca?
     a: 'Para la fiesta callejera, no: es gratuita y abierta a todo el mundo. Las entradas corresponden a los asientos de las tribunas situadas a lo largo del recorrido del Gran Corso. El carnaval lo organiza la Municipalidad Provincial de Cajamarca, y tanto sus canales como los puntos de venta informan de los precios vigentes de esos asientos.'
   - q: ¿Dónde se desarrolla el carnaval?
-    a: En todo el centro de Cajamarca. La Plaza de Armas y las calles coloniales que la rodean concentran la fiesta, y el Gran Corso recorre el casco urbano.
+    a: En todo el centro de Cajamarca. La Plaza de Armas y las calles coloniales que la rodean concentran las celebraciones callejeras. El recorrido previsto del Gran Corso pasa por la Vía de Evitamiento.
   - q: ¿Cómo se llega a Cajamarca en carnaval?
     a: La mayoría de los visitantes toma un vuelo desde Lima hasta el Aeropuerto Mayor General FAP Armando Revoredo Iglesias, a pocos minutos en taxi del centro. Por tierra, el viaje en autobús desde Lima ocupa casi un día y una noche, normalmente pasando por Trujillo o Chiclayo.
   - q: ¿Acabaré mojado y pintado?
@@ -38,9 +38,9 @@ Entre un gran acto y otro, la propia ciudad se encarga de llenar las calles:
 
 ## Dónde se desarrolla y cómo funcionan las entradas
 
-No hay un recinto único. El carnaval ocupa todo el centro de Cajamarca y tiene como eje la Plaza de Armas y las calles coloniales de su entorno. El Gran Corso recorre el casco urbano, y a lo largo de su trayecto se instalan tribunas con asientos.
+No hay un recinto único. El carnaval ocupa todo el centro de Cajamarca y tiene como eje la Plaza de Armas y las calles coloniales de su entorno. El recorrido previsto del Gran Corso pasa por la Vía de Evitamiento, con tribunas a lo largo del desfile.
 
-Verlo desde la calle no cuesta nada. Las entradas de las que se habla son las de esas tribunas, que ofrecen una vista elevada de los carros y cierta distancia del agua. El carnaval lo organiza la Municipalidad Provincial de Cajamarca, cuyos canales publican el programa oficial y el recorrido del Corso. Los precios de las tribunas figuran allí y en los puntos de venta, no en esta página.
+Verlo desde la calle no cuesta nada. Las entradas de las que se habla son las de esas tribunas, que ofrecen una vista elevada de los carros y cierta distancia del agua. El carnaval lo organiza la Municipalidad Provincial de Cajamarca, cuyos canales publican el programa oficial y el recorrido del Corso. Los precios de los asientos en las tribunas se pueden consultar allí o en los puntos de venta.
 
 ## Mojarse a propósito: normas de cortesía del carnaval
 

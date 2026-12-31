@@ -1,13 +1,13 @@
 ---
 lang: zh
 slug: cairo-oliver-the-musical-fabrica-theatre
-srcHash: '1fd4996f5801'
+srcHash: '4e09aadc046b'
 title: Fabrica剧团音乐剧《雾都孤儿》（开罗）：演出日期、票务与场馆
 description: 由Fabrica剧团制作的音乐剧《雾都孤儿》在开罗西部谢赫扎耶德城的Arkan剧院（Theatro Arkan）上演，日程为2027年1月27日至30日。
 quickAnswer: 由Fabrica剧团制作的音乐剧《雾都孤儿》在开罗西部谢赫扎耶德城（Sheikh Zayed City）的Arkan剧院（Theatro Arkan）上演，日程为2027年1月27日至30日。演出日期、场次时间和购票链接都由Fabrica在其官方渠道发布，座位票价也公布在那里。Arkan剧院位于Arkan广场（Arkan Plaza）综合体内，大多数观众会沿7月26日走廊（26th of July Corridor）自驾或打车前往。
 faq:
   - q: Fabrica剧团的音乐剧《雾都孤儿》在何时何地上演？
-    a: 演出日程为2027年1月27日至30日，地点是Arkan剧院，位于开罗市中心以西、谢赫扎耶德城的Arkan广场综合体内。场次时间和购票链接由Fabrica在其官方渠道发布。
+    a: 演出日程为2027年1月27日至30日，每晚开演时间为8点，地点是Arkan剧院，位于开罗市中心以西、谢赫扎耶德城的Arkan广场综合体内。演出语言为阿拉伯语。场次时间和购票链接由Fabrica在其官方渠道发布。
   - q: 从开罗市中心怎么去Arkan剧院？
     a: 开罗地铁不通谢赫扎耶德，大多数人会沿7月26日走廊乘坐Uber、Careem或自驾前往。工作日晚上西行方向车流很大，当地人出行时都会多预留一些时间。
   - q: 票价和座位图在哪里公布？

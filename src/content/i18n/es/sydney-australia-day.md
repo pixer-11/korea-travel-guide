@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: sydney-australia-day
-srcHash: '7175ba3d05ba'
+srcHash: '88b9696bc8eb'
 title: 'Día de Australia en Sídney: fechas, entradas y lugar'
 description: En 2027, el Día de Australia en Sídney corresponde al martes 26 de enero. Ese día, la bahía de Sídney acoge el programa gratuito del Ayuntamiento, con ceremonias, actividades culturales y familiares y espectáculos náuticos.
-quickAnswer: En 2027, el Día de Australia en Sídney corresponde al martes 26 de enero. Ese día, la bahía de Sídney acoge el programa gratuito del Ayuntamiento de Sídney (City of Sydney), con ceremonias, actividades culturales y familiares y espectáculos náuticos. Para el programa principal no hace falta entrada, porque es gratuito. La mayoría del público lo sigue desde la orilla de Circular Quay, The Rocks y el Real Jardín Botánico (Royal Botanic Garden). Casi todos llegan en tren o en ferri, ya que el centro está abarrotado y apenas hay aparcamiento.
+quickAnswer: En 2027, el Día de Australia en Sídney corresponde al martes 26 de enero. Ese día, la bahía de Sídney acoge el programa gratuito del Ayuntamiento de Sídney (City of Sydney), con ceremonias, actividades culturales y familiares y espectáculos náuticos. La mayor parte del programa es gratuita y no requiere entrada. Para ocupar un asiento en Australia Day Live o subir a uno de los ferris del Ferrython hace falta una entrada gratuita. La mayoría del público lo sigue desde la orilla de Circular Quay, The Rocks y el Real Jardín Botánico (Royal Botanic Garden). Casi todos llegan en tren o en ferri, ya que el centro está abarrotado y apenas hay aparcamiento.
 faq:
   - q: ¿Qué día es el Día de Australia en Sídney en 2027?
-    a: Es el martes 26 de enero de 2027, festivo nacional. Ese día, la bahía de Sídney acoge el programa gratuito del Ayuntamiento de Sídney, con ceremonias, actividades culturales y familiares y espectáculos náuticos.
+    a: Es el martes 26 de enero de 2027, festivo nacional. La bahía de Sídney es el escenario de un programa gratuito de ceremonias, actividades culturales y familiares y espectáculos náuticos.
   - q: ¿Se necesita entrada para el Día de Australia en la bahía de Sídney?
-    a: No. Las ceremonias principales y los espectáculos en la bahía son gratuitos. Los cruceros, los restaurantes junto al agua y los locales privados venden sus propios paquetes y publican los precios en sus páginas web. El programa del evento figura en la web oficial del Ayuntamiento de Sídney.
+    a: Las ceremonias principales y los espectáculos en la bahía son gratuitos y no requieren entrada. Para subir a un ferri del Ferrython o sentarse en la explanada de la Ópera de Sídney durante Australia Day Live hace falta una entrada gratuita. Ambas modalidades de entrada están disponibles a partir de las 10:00 del 14 de enero de 2027. Los cruceros, los restaurantes junto al agua y los locales privados venden sus propios paquetes y publican los precios en sus páginas web. En la web del Australia Day Council of NSW figuran el programa oficial de la bahía y las fechas de distribución de las entradas.
   - q: ¿Cómo se llega a los actos del Día de Australia en la bahía de Sídney?
-    a: Lo habitual es ir en tren hasta Circular Quay, Wynyard o Town Hall, o bien en ferri hasta Circular Quay. Por el evento se cortan calles en los alrededores del muelle y de The Rocks, y cuesta mucho aparcar. Si hay servicios extra por el festivo, Transport for NSW los anuncia en su planificador de viajes (Trip Planner). En todos ellos se paga con la tarjeta Opal o con una tarjeta bancaria sin contacto.
+    a: Lo habitual es ir en tren hasta Circular Quay, Wynyard o Town Hall, o bien en ferri hasta Circular Quay. El 26 de enero no hay servicio de ferris en Circular Quay de 11:45 a 12:45 ni de 19:00 a 22:00. Por el evento se cortan calles en los alrededores del muelle y de The Rocks, y cuesta mucho aparcar. Si hay servicios extra por el festivo, Transport for NSW los anuncia en su planificador de viajes (Trip Planner). En todos ellos se paga con la tarjeta Opal o con una tarjeta bancaria sin contacto.
   - q: ¿Cuál es el mejor sitio para ver los ferris y los grandes veleros?
     a: Circular Quay y la explanada de la Ópera son los puntos más cercanos al espectáculo. Hay más espacio y amplias vistas de la bahía en el césped del Real Jardín Botánico, cerca de la Silla de la Señora Macquarie (Mrs Macquarie's Chair), en Barangaroo Reserve y en la orilla norte, en Milsons Point y Kirribilli.
   - q: ¿Por qué algunas personas lo llaman Día de la Invasión?
@@ -22,9 +22,9 @@ faq:
 
 La fecha es el martes 26 de enero de 2027. Como cae entre semana, el festivo nacional coincide con el propio día 26. En toda Nueva Gales del Sur, tiendas y oficinas cierran o aplican el horario de festivo.
 
-El escenario es la bahía de Sídney y la organización corre a cargo del Ayuntamiento de Sídney (City of Sydney). Su programa reúne ceremonias gratuitas, actividades culturales y familiares y espectáculos náuticos. En su web oficial aparecen el programa completo y la información de cada acto.
+El escenario es la bahía de Sídney. Su programa reúne ceremonias gratuitas, actividades culturales y familiares y espectáculos náuticos. En la web del Australia Day Council of NSW figuran el programa completo, la información de cada acto y las fechas de distribución de las entradas.
 
-Al ser gratuito, en la mayor parte de la orilla no hay ni taquillas ni controles de acceso. Lo que se paga lo ofrecen otros operadores. Los cruceros por la bahía, los restaurantes junto al agua y las terrazas privadas venden sus propios paquetes para el Día de Australia y publican los precios en sus páginas web.
+Al ser gratuito, en la mayor parte de la orilla no hay ni taquillas ni controles de acceso. Solo se exige entrada para subir a los ferris del Ferrython y para ocupar los asientos de la explanada de la Ópera de Sídney durante Australia Day Live. Lo que se paga lo ofrecen otros operadores. Los cruceros por la bahía, los restaurantes junto al agua y las terrazas privadas venden sus propios paquetes para el Día de Australia y publican los precios en sus páginas web.
 
 ## Una jornada con dos nombres
 
@@ -58,7 +58,7 @@ A finales de enero es pleno verano en Sídney y en la orilla hay poca sombra. En
 
 Lo mejor es dejar el coche en casa. En las grandes jornadas de la bahía se cortan calles por el evento en los alrededores de Circular Quay, Macquarie Street y The Rocks. Además, aparcar en el centro es difícil y caro incluso un día cualquiera.
 
-La estación de Circular Quay pertenece a la línea City Circle y está justo frente al agua. Las de Wynyard y Town Hall quedan a poca distancia a pie. Para llegar desde Manly, la orilla norte o Parramatta, el ferri es la opción más pintoresca. Eso sí, conviene contar con que irá lleno, porque media ciudad tiene la misma idea.
+La estación de Circular Quay pertenece a la línea City Circle y está justo frente al agua. Las de Wynyard y Town Hall quedan a poca distancia a pie. Para llegar desde Manly, la orilla norte o Parramatta, el ferri es la opción más pintoresca. En Circular Quay no hay servicio de ferris de 11:45 a 12:45 ni de 19:00 a 22:00. En ambos intervalos, los ferris de la línea F3 Parramatta River utilizan el embarcadero de Barangaroo (Barangaroo Wharf). Eso sí, conviene contar con que irá lleno, porque media ciudad tiene la misma idea.
 
 El Día de Australia, Transport for NSW suele reforzar los servicios y anunciarlo en su planificador de viajes (Trip Planner). En los tornos y en los embarcaderos se puede pagar tanto con la tarjeta Opal como con una tarjeta bancaria sin contacto, así que no hace falta hacer cola para comprar un billete de papel.
 
@@ -80,4 +80,4 @@ Desde el lado oeste, el Museo de Arte Contemporáneo de Australia mira al muelle
 
 En el lado este, la Galería de Arte de Nueva Gales del Sur se alza en el límite del Domain, a un corto paseo a través del Jardín Botánico. Si busca vistas más amplias, suba al puente de la bahía. Su lado este tiene una pasarela peatonal a la que se accede por unas escaleras desde Cumberland Street, en The Rocks. Allí arriba tendrá toda la bahía a sus pies.
 
-Muchos visitantes ponen el broche a la jornada en ferri y navegan hasta Manly o Watsons Bay mientras cae la tarde. Un viaje de ida y vuelta en un ferri de cercanías recorre las mismas aguas por las que pasó el desfile, por lo que cuesta un trayecto con la tarjeta Opal.
+Muchos visitantes ponen el broche a la jornada en ferri y navegan hasta Manly mientras cae la tarde. De 19:00 a 22:00, el ferri de la línea F1 Manly utiliza el embarcadero de Barangaroo (Barangaroo Wharf) en lugar de Circular Quay. El 26 de enero no hay servicio de ferris en la línea F9 Watsons Bay. Un viaje de ida y vuelta en un ferri de cercanías recorre las mismas aguas por las que pasó el desfile, por lo que cuesta un trayecto con la tarjeta Opal.

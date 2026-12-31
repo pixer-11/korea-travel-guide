@@ -1,6 +1,6 @@
 ---
 title: "Granville Island Public Market: Vancouver Travel Guide"
-description: Granville Island Public Market sits on Granville Island in Vancouver, under the south end of the Granville Street Bridge, and is open 9am–6pm every day of the week. 4.6★ (25,377 reviews). What visitors say, hours, and tips.
+description: Granville Island Public Market sits under the south end of Vancouver's Granville Street Bridge and usually opens from 9am to 6pm except Mondays in January. 4.6★ (25,377 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Vancouver"
 category: "attraction"
@@ -19,33 +19,26 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Granville_Island_Market,_Vancouver_BC_(5945884073).jpg"
 place:
-  id: "ChIJG3q8d85zhlQRIH1pyAsVpEc"
-  name: "Granville Island Public Market"
-  address: "Public Market, 1689 Johnston St, Vancouver, BC V6H 3Y1, Canada"
+  id: ChIJG3q8d85zhlQRIH1pyAsVpEc
+  name: Granville Island Public Market
+  address: Public Market, 1689 Johnston St, Vancouver, BC V6H 3Y1, Canada
   rating: 4.6
   userRatingsTotal: 25377
-  googleMapsUrl: "https://maps.google.com/?cid=5162274213224611104&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=5162274213224611104&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 49.2726609
   lng: -123.1351387
-  phone: "+1 604-666-6477"
-  openingHours:
-    - "Monday: 9:00 AM – 6:00 PM"
-    - "Tuesday: 9:00 AM – 6:00 PM"
-    - "Wednesday: 9:00 AM – 6:00 PM"
-    - "Thursday: 9:00 AM – 6:00 PM"
-    - "Friday: 9:00 AM – 6:00 PM"
-    - "Saturday: 9:00 AM – 6:00 PM"
-    - "Sunday: 9:00 AM – 6:00 PM"
+  phone: +1 604-666-6477
+  hoursOmitted: The market closes on Mondays in January, see the guide
 tags:
   - "vancouver"
   - "Granville Island"
-quickAnswer: Granville Island Public Market sits on Granville Island in Vancouver, under the south end of the Granville Street Bridge, and is open 9am–6pm every day of the week. The easiest way to arrive is by one of the small ferries that cross False Creek from downtown. Give it 1–2 hours, and come early on a weekday if you can, because it is one of the city's busiest attractions.
+quickAnswer: Granville Island Public Market sits under the south end of Vancouver's Granville Street Bridge and usually opens from 9am to 6pm except Mondays in January. The easiest way to arrive is by one of the small ferries that cross False Creek from downtown. Give it 1–2 hours, and come early on a weekday if you can, because it is one of the city's busiest attractions.
 faq:
   - q: How do I get to Granville Island Public Market from downtown Vancouver?
     a: Two different companies run small ferries from downtown to docks beside the market. False Creek Ferries (the little blue boats) leave from Sunset Beach at the foot of Thurlow Street, and Aquabus leaves from the foot of Hornby Street. Bus 50 also stops near the island entrance, and the seawall is an easy walk or bike ride.
   - q: What are the opening hours?
-    a: It's open 9am–6pm every day. Holiday hours can be different, so check the official Granville Island site before you go.
+    a: It's open from 9am to 6pm daily from February to December and Tuesday to Sunday in January. It closes on 25 and 26 December and 1 January.
   - q: How long should I spend there?
     a: Allow 1–2 hours for the market itself, or half a day if you want to see the silo murals, the brewery, galleries and the Kids Market too.
   - q: Is parking easy on Granville Island?
@@ -54,6 +47,7 @@ faq:
     a: Yes. There's waterfront seating on the dock facing False Creek, but keep your food covered because the gulls will grab it.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## Under the bridge, inside the tin sheds
@@ -73,7 +67,7 @@ Driving here is the hard way. Parking on the island is limited and fills quickly
 - **Bus 50** stops near the island entrance on Anderson Street.
 - **On foot or by bike**, the seawall from Kitsilano or Olympic Village brings you in along the water.
 
-Opening hours are 9am–6pm every day, but check the official Granville Island site before you go, since holiday hours can be different.
+The market opens from 9am to 6pm daily except Mondays in January, when it closes for maintenance. It also closes on 25 and 26 December and 1 January.
 
 ## Making a half day of it
 

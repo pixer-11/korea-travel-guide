@@ -1,26 +1,26 @@
 ---
 lang: es
 slug: predazzo-marcialonga-cross-country-ski-marathon
-srcHash: 'e0fe8c2c032c'
+srcHash: 'f4b9e487686c'
 title: 'Marcialonga, la maratón de esquí de fondo: fechas, entradas y recorrido (Predazzo)'
-description: Las fechas del fin de semana de la Marcialonga en la zona de Predazzo son del viernes 29 al domingo 31 de enero de 2027. La carrera principal, de 70km, sale de Moena a las 8am del domingo 31 de enero de 2027 y termina en Cavalese.
-quickAnswer: Las fechas del fin de semana de la Marcialonga en la zona de Predazzo son del viernes 29 al domingo 31 de enero de 2027. La carrera principal, de 70km, sale de Moena a las 8am del domingo 31 de enero de 2027 y termina en Cavalese. Para verla basta con situarse en cualquier punto del recorrido, donde el acceso es libre. Predazzo, en el fondo del valle y a medio camino entre la salida y la meta, es una de las localidades desde donde resulta más sencillo ver pasar a los esquiadores.
+description: El programa de la Marcialonga, el maratón de esquí de fondo de la zona de Predazzo, va del jueves 28 al domingo 31 de enero de 2027. En la carrera de 70km, la primera salida es la de la élite, el domingo a las 8am en Moena, y la meta está en Cavalese.
+quickAnswer: El programa de la Marcialonga, el maratón de esquí de fondo de la zona de Predazzo, va del jueves 28 al domingo 31 de enero de 2027. En la carrera de 70km, la primera salida es la de la élite, el domingo a las 8am en Moena, y la meta está en Cavalese. Para verla basta con situarse en cualquier punto del recorrido, donde el acceso es libre. Predazzo, en el fondo del valle y a medio camino entre la salida y la meta, es una de las localidades desde donde resulta más sencillo ver pasar a los esquiadores.
 faq:
   - q: ¿Cuáles son las fechas de la Marcialonga 2027?
-    a: El programa del fin de semana va del viernes 29 al domingo 31 de enero de 2027. La carrera principal, de 70km, es el domingo 31 de enero de 2027, con salida a las 8am.
+    a: El programa va del jueves 28 al domingo 31 de enero de 2027. La carrera principal, de 70km, es el domingo 31 de enero, con salida de la élite a las 8am y las demás salidas por grupos a intervalos de siete minutos.
   - q: ¿Dónde están la salida y la meta de la Marcialonga?
     a: La salida está en Moena, en el Val di Fassa, y la meta, en Cavalese, en el Val di Fiemme. Por el camino, el recorrido atraviesa Predazzo, Ziano y Tesero.
   - q: ¿Necesitan entrada los espectadores?
     a: No. Cualquiera puede ver la carrera desde los márgenes del recorrido. Las inscripciones son solo para los esquiadores, y la organización, Marcialonga, publica en su web oficial la información sobre las inscripciones y el programa del fin de semana.
   - q: ¿Cuál es el mejor lugar para ver la carrera?
-    a: En Moena se presencia la salida en masa de las 8am. Predazzo ofrece un tramo llano y cómodo cerca del pueblo, y en Cavalese se ve la dura subida final hasta la meta.
+    a: En Moena se puede ver la salida de la élite a las 8am y, a continuación, la de los demás grupos de esquiadores a intervalos de siete minutos. Predazzo ofrece un tramo llano y cómodo cerca del pueblo, y en Cavalese se ve la dura subida final hasta la meta.
   - q: ¿Cómo se llega a Predazzo sin coche?
     a: Hay que tomar un tren hasta Trento, Bolzano u Ora/Auer y, desde allí, un autobús regional que sube al Val di Fiemme. Predazzo no tiene estación de ferrocarril.
 ---
 
 ## Setenta kilómetros de pista clásica
 
-Es la gran carrera de esquí de larga distancia de Italia. La 54.ª edición de la Marcialonga di Fiemme e Fassa reúne un programa de fin de semana que va del viernes 29 al domingo 31 de enero de 2027. La prueba reina es una carrera de 70km en técnica clásica, el domingo 31 de enero de 2027, con salida en Moena a las 8am y llegada a Cavalese.
+Es la gran carrera de esquí de larga distancia de Italia. Las fechas de la 54.ª edición de la Marcialonga di Fiemme e Fassa son del jueves 28 al domingo 31 de enero de 2027. La prueba reina es una carrera de 70km en técnica clásica, el domingo 31 de enero de 2027, con salida de la élite en Moena a las 8am y meta en Cavalese.
 
 En la técnica clásica, los esquiadores no patinan, sino que avanzan por dos huellas paralelas trazadas en la nieve. En los tramos llanos del valle, los de cabeza recurren al doble empuje de bastones casi todo el tiempo. La carrera se disputa desde 1971 y figura entre los miembros fundadores de Worldloppet, el circuito internacional de maratones de esquí.
 
@@ -30,7 +30,7 @@ Aquí no hay estadio: el escenario son dos valles del Trentino. La salida está 
 
 A partir de ahí atraviesa Predazzo y, a continuación, Ziano y Tesero. El último tramo es una empinada subida hasta Cavalese, cuya meta se encuentra en pleno centro. Los espectadores suelen escoger uno de estos tres puntos:
 
-- **Moena**, para ver la salida en masa de las 8am y el pelotón compacto de los primeros kilómetros
+- **Moena**, para ver la salida de la élite a las 8am y la de los grupos de esquiadores que le siguen a intervalos de siete minutos
 - **Predazzo**, con una pista llana en el fondo del valle a la que se llega fácilmente a pie desde el pueblo
 - **Cavalese**, para seguir la subida final, donde los esquiadores van más lentos y más agotados
 

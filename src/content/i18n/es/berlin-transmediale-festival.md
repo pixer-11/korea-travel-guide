@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: berlin-transmediale-festival
-srcHash: '27573425dadd'
+srcHash: 'd529af299592'
 title: 'Festival Transmediale: fechas, entradas y sede (Berlín)'
 description: La edición del 40.º aniversario del Festival Transmediale de Berlín va del 28 al 31 de enero de 2027, con sede en silent green Kulturquartier, en el barrio de Wedding, y lleva por lema «groundstates».
 quickAnswer: La edición del 40.º aniversario del Festival Transmediale de Berlín va del 28 al 31 de enero de 2027, con sede en silent green Kulturquartier, en el barrio de Wedding, y lleva por lema «groundstates». La información sobre entradas figura en transmediale.de. La exposición complementaria, «fragile currents», puede visitarse en la Akademie der Künste hasta el 7 de marzo de 2027. Las inauguraciones, el 27 de enero en la Akademie der Künste y el 28 en silent green, son gratuitas.
 faq:
   - q: ¿Cuáles son las fechas de Transmediale 2027?
-    a: Las fechas de la edición de 2027 son del 28 al 31 de enero de 2027. Esta edición del 40.º aniversario lleva por lema «groundstates». La exposición complementaria, «fragile currents», ocupa la Akademie der Künste del 28 de enero al 7 de marzo de 2027.
+    a: Las fechas de la edición de 2027 son del 28 al 31 de enero de 2027. Esta edición del 40.º aniversario lleva por lema «groundstates». Las fechas de la exposición complementaria «fragile currents» en la Akademie der Künste son del 28 de enero al 7 de marzo de 2027. La inauguración es el 27 de enero a las 18:00. El horario habitual es de 14:00 a 19:00 de martes a viernes y de 12:00 a 19:00 los sábados y domingos.
   - q: ¿Dónde tiene lugar Transmediale 2027?
     a: Las cuatro jornadas del festival transcurren en silent green Kulturquartier, en Gerichtstraße 35, en el barrio berlinés de Wedding. La entrada principal no tiene escalones.
   - q: ¿Cómo se llega a silent green Kulturquartier?
     a: En metro, la U6 lleva hasta Wedding, y tanto la U6 como la U9 paran en Leopoldplatz. También puede tomarse el tren de cercanías circular (Ringbahn), líneas S41/S42, hasta Wedding. Los autobuses 120 y 147 tienen parada en S+U Wedding; el M27, en Nettelbeckplatz/S+U Wedding, y el 247, en Schererstraße.
   - q: ¿Dónde se publican las entradas y el programa?
-    a: Transmediale vende abonos para el festival y pases de un día en transmediale.de/en/2027/tickets-2027, y el programa completo figura en transmediale.de. Las inauguraciones del 27 y el 28 de enero son gratuitas. El abono comprado por internet hay que canjearlo por una pulsera en un mostrador de pases antes de entrar.
+    a: Transmediale vende abonos para el festival y pases de un día en transmediale.de/en/2027/tickets-2027, y el programa completo figura en transmediale.de. Las inauguraciones del 27 y el 28 de enero son gratuitas. El abono comprado por internet hay que canjearlo por un pase físico y una pulsera en un mostrador de pases antes de entrar. Incluso con el abono del festival, las visitas guiadas a la exposición, los talleres y algunos eventos nocturnos requieren una inscripción aparte o una entrada adicional.
   - q: ¿Es un festival apto para quienes no hablan alemán?
     a: Sí. Buena parte de las charlas y mesas redondas de Transmediale se imparten en inglés, y el festival reúne a un numeroso público internacional de artistas e investigadores.
 ---
@@ -22,7 +22,7 @@ faq:
 
 A finales de enero, en Berlín ya es de noche a media tarde. Durante esas semanas de invierno, Transmediale llena la ciudad de arte, charlas y proyecciones en torno a la tecnología y a la política que la rodea. La edición de 2027 coincide con el 40.º aniversario del festival y lleva por lema «groundstates».
 
-Las fechas de esta edición son del 28 al 31 de enero de 2027. Las cuatro jornadas transcurren en silent green Kulturquartier, en el barrio de Wedding. El organizador, Transmediale, publica el programa y los enlaces de venta en transmediale.de; la página de entradas está en transmediale.de/en/2027/tickets-2027. La inauguración del jueves 28 de enero es gratuita; los abonos cubren los tres días a partir del 29. El abono en línea no basta para entrar: se canjea por una pulsera en el mostrador de pases de silent green o de la Akademie der Künste.
+Las fechas de esta edición son del 28 al 31 de enero de 2027. Las cuatro jornadas transcurren en silent green Kulturquartier, en el barrio de Wedding. El organizador, Transmediale, publica el programa y los enlaces de venta en transmediale.de; la página de entradas está en transmediale.de/en/2027/tickets-2027. La inauguración del jueves 28 de enero a las 18:00 es gratuita y los abonos cubren los tres días a partir del 29. El abono en línea no basta para entrar. Hay que canjearlo por un pase físico y una pulsera en el mostrador de pases de silent green o de la Akademie der Künste. Las visitas guiadas a la exposición, los talleres y algunos eventos nocturnos requieren una inscripción aparte o una entrada adicional incluso para los titulares de un abono.
 
 Los orígenes del festival se remontan a finales de los años ochenta, cuando nació como certamen de vídeo. Con el paso de las décadas ha acompañado el tránsito de la cinta magnética a las redes, y de ahí al software y al aprendizaje automático. Es uno de los encuentros de cultura digital más veteranos de Europa, y atrae tanto a artistas, investigadores, comisarios y estudiantes como a visitantes ocasionales.
 
@@ -46,7 +46,7 @@ La entrada principal, en Gerichtstraße 35, no tiene escalones. Para quien se al
 
 ## La exposición de la Akademie der Künste
 
-Las jornadas del festival son solo una parte del aniversario. Del 28 de enero al 7 de marzo de 2027, la Akademie der Künste acoge una exposición complementaria titulada «fragile currents». Se inaugura el 27 de enero a partir de las 18:00, con entrada gratuita.
+Las jornadas del festival son solo una parte del aniversario. Las fechas de la exposición complementaria «fragile currents» en la Akademie der Künste son del 28 de enero al 7 de marzo de 2027. La inauguración es el 27 de enero a partir de las 18:00, con entrada gratuita. El horario habitual es de 14:00 a 19:00 de martes a viernes y de 12:00 a 19:00 los sábados y domingos.
 
 Este periodo más largo tiene una doble ventaja. Quienes no puedan asistir a los cuatro días del festival tienen ocasión de ver en febrero una parte importante del programa del aniversario. Y muchos asistentes que dedican las jornadas a las charlas suelen reservar la exposición para algún día laborable más tranquilo, una vez terminado el festival.
 

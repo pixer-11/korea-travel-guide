@@ -1,6 +1,6 @@
 ---
 title: "Australian Museum: Sydney Travel Guide (4.6★)"
-description: The Australian Museum sits at 1 William St in Darlinghurst, on the eastern edge of Hyde Park in central Sydney, and it's open daily from 10am to 5pm. 4.6★ (13,825 reviews). What visitors say, hours, and tips.
+description: The Australian Museum sits at 1 William St in Darlinghurst, on Hyde Park's eastern edge in Sydney, and opens from 10am to 5pm except Christmas Day. 4.6★ (13,825 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Sydney"
 category: "attraction"
@@ -51,20 +51,21 @@ place:
 tags:
   - "sydney"
   - "museum"
-quickAnswer: "The Australian Museum sits at 1 William St in Darlinghurst, on the eastern edge of Hyde Park in central Sydney, and it's open daily from 10am to 5pm. Weekdays are quiet all day, from 10am to 5pm. Try not to come between 12pm and 4pm on weekends, when the crowds are at their worst. Give it two to three hours to see the Long Gallery, the dinosaurs and the minerals."
+quickAnswer: The Australian Museum sits at 1 William St in Darlinghurst, on Hyde Park's eastern edge in Sydney, and opens from 10am to 5pm except Christmas Day. Weekdays are quiet all day, from 10am to 5pm. Try not to come between 12pm and 4pm on weekends, when the crowds are at their worst. Give it two to three hours to see the Long Gallery, the dinosaurs and the minerals.
 faq:
-  - q: "When is the quietest time to visit the Australian Museum?"
-    a: "Weekdays are quiet all day, from 10am to 5pm. Weekends are busiest between 12pm and 4pm, so if you have to go on a Saturday or Sunday, get there when it opens at 10am."
-  - q: "What are the Australian Museum's opening hours?"
-    a: "It's open every day from 10am to 5pm, with no late nights. Check the official website before you go in case of holiday changes."
-  - q: "How do I get to the Australian Museum by train?"
-    a: "Get off at Museum or St James station, both on the City Circle line. From either one it's a short walk through Hyde Park to the entrance at 1 William St, Darlinghurst."
-  - q: "How long should I spend at the Australian Museum?"
-    a: "Two to three hours covers the main galleries: 200 Treasures in the Long Gallery, Dinosaurs, Minerals and Wild Planet. Give yourself extra time if you're also seeing a ticketed touring exhibition."
-  - q: "What is there to do near the Australian Museum?"
-    a: "Hyde Park and the ANZAC Memorial are across the road, and St Mary's Cathedral is a few minutes north. The Art Gallery of New South Wales is a walk through the Domain, and Oxford Street's cafés and bars are just to the east."
+  - q: When is the quietest time to visit the Australian Museum?
+    a: Weekdays are quiet all day, from 10am to 5pm. Weekends are busiest between 12pm and 4pm, so if you have to go on a Saturday or Sunday, get there when it opens at 10am.
+  - q: What are the Australian Museum's opening hours?
+    a: It's open every day from 10am to 5pm except Christmas Day, with no late nights.
+  - q: How do I get to the Australian Museum by train?
+    a: Get off at Museum or St James station, both on the City Circle line. From either one it's a short walk through Hyde Park to the entrance at 1 William St, Darlinghurst.
+  - q: How long should I spend at the Australian Museum?
+    a: 'Two to three hours covers the main galleries: 200 Treasures in the Long Gallery, Dinosaurs, Minerals and Wild Planet. Give yourself extra time if you''re also seeing a ticketed touring exhibition.'
+  - q: What is there to do near the Australian Museum?
+    a: Hyde Park and the ANZAC Memorial are across the road, and St Mary's Cathedral is a few minutes north. The Art Gallery of New South Wales is a walk through the Domain, and Oxford Street's cafés and bars are just to the east.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## A sandstone front on Hyde Park's edge
@@ -75,11 +76,11 @@ This is Australia's oldest museum, founded in 1827. It has spent almost two cent
 
 ## The rooms to prioritise
 
-The Long Gallery is the place to begin. It opened in the 1850s and is the museum's oldest exhibition space. It now holds 200 Treasures, a single long room of objects, specimens and portraits. The pieces are chosen to tell the story of the country and of the museum itself.
+The Long Gallery is the place to begin. It opened in the 1850s and is the museum's oldest exhibition space. The three-level Westpac Long Gallery holds 200 Treasures, a collection of objects, specimens and portraits. Look here for Eric, an opalised pliosaur from Coober Pedy. The pieces are chosen to tell the story of the country and of the museum itself.
 
 After that, head for the rooms most visitors come back for:
 
-- **Dinosaurs**: full skeletons and casts, plus Eric, an opalised pliosaur from Coober Pedy whose bones turned to opal.
+- **Dinosaurs**: full skeletons and casts.
 - **Minerals**: cases of crystals and gemstones under careful lighting, with a strong Australian focus.
 - **Wild Planet**: a big, crowded run of animal specimens grouped to show biodiversity.
 - **Garrigarrang: Sea Country**: a gallery on Aboriginal and Torres Strait Islander connections to coast and sea.
@@ -89,9 +90,9 @@ Touring exhibitions change through the year and are usually ticketed separately.
 
 ## Timing your visit around the crowds
 
-The museum opens at 10am and closes at 5pm, seven days a week. There's no late night, so that window is all you get.
+The museum opens at 10am and closes at 5pm every day except Christmas Day. There's no late night, so that window is all you get.
 
-Weekdays are quiet right through opening hours, 10am to 5pm. That makes any weekday easier than any weekend. If Saturday or Sunday is your only option, arrive at 10am and see the busy rooms first. Weekends between 12pm and 4pm are the peak: families pack the dinosaur hall and queues form at the ticketed shows.
+On weekdays, the quietest times are 10am to 11am and 4pm to 5pm. Any weekday is easier than a weekend. If Saturday or Sunday is your only option, arrive at 10am and see the busy rooms first. Weekends between 12pm and 4pm are the peak: families pack the dinosaur hall and queues form at the ticketed shows.
 
 Most people spend two to three hours inside. If you're coming for a single gallery or a touring show, 90 minutes is enough. If you read every label, you'll use the whole day.
 

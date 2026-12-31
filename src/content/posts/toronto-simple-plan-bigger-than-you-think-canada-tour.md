@@ -37,9 +37,9 @@ tags:
 quickAnswer: The Simple Plan Bigger Than You Think Canada Tour Toronto date is February 5, 2027, at Scotiabank Arena, and the tickets and schedule are on livenation.com. Yellowcard and Bowling For Soup are the support acts, which makes it a full early-2000s pop-punk triple bill. The arena is a short indoor walk from Union Station, so you can get there on the TTC, GO Transit or the UP Express from Pearson.
 faq:
   - q: When and where is the Toronto show of the Simple Plan Bigger Than You Think Canada Tour?
-    a: The Toronto date is Friday, February 5, 2027, and the venue is Scotiabank Arena at 40 Bay Street, just south of Union Station.
+    a: The Toronto show starts at 7pm on Friday, February 5, 2027, at Scotiabank Arena at 40 Bay Street, just south of Union Station.
   - q: Who are the support acts?
-    a: Yellowcard and Bowling For Soup are listed as support for Simple Plan on this cross-Canada tour.
+    a: Yellowcard and Bowling For Soup support Simple Plan on this cross-Canada tour.
   - q: Where are tickets sold?
     a: The official ticket page is the tour's event listing on livenation.com. Live Nation publishes ticket links and show details there, along with prices for each section.
   - q: What's the easiest way to get to Scotiabank Arena?
@@ -48,7 +48,7 @@ faq:
     a: St. Lawrence Market (peameal bacon sandwiches), the Hockey Hall of Fame at Front and Yonge, and the CN Tower and Ripley's Aquarium of Canada are all within about a ten-minute walk. Real Sports Bar & Grill is right on Maple Leaf Square.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## Three bands, one decade of pop-punk
@@ -70,9 +70,9 @@ The band doesn't publish setlists in advance, so the night's running order only 
 
 ## Date, tickets and where they live
 
-The Toronto date is Friday, February 5, 2027, and the venue is Scotiabank Arena. The official ticket page is on livenation.com, under the tour's own event listing. Live Nation publishes ticket links and show details there, including the full run of Canadian dates.
+The Toronto show starts at 7pm on Friday, February 5, 2027, at Scotiabank Arena. The official ticket page is on livenation.com, under the tour's own event listing. Live Nation publishes ticket links and show details there, including the full run of Canadian dates.
 
-Seating follows the usual arena pattern. There's a floor in front of the stage, the lower bowl in the 100 sections and the steeper upper bowl in the 300 sections. Pricing varies by section and appears on the ticketing page itself. Tickets for Live Nation shows at this arena are usually mobile tickets, scanned from a phone at the door.
+Seating follows the usual arena pattern. There's a floor in front of the stage, the lower bowl in the 100 sections and the steeper upper bowl in the 300 sections. Pricing varies by section and appears on the ticketing page itself. Tickets for this show are mobile only, scanned from a phone at the door.
 
 ## Scotiabank Arena at the foot of Bay Street
 
@@ -112,7 +112,7 @@ For arena shows, most fans travel by transit and go in through the Union Station
 
 Cards and tap payments are the norm at the arena and in nearby bars. In Toronto bars and restaurants, people usually tip 15–20% at the table. The card machine asks you to choose a percentage. Ontario's drinking age is 19, and bar staff routinely ask for photo ID. Visitors from outside Canada usually carry their passport for that.
 
-Big bags slow down the security line at the arena, so regulars carry as little as possible. Winter coats are their own problem. Many fans leave the heaviest layer in a hotel room, because standing on the floor in a parka gets hot by the second band.
+Only small purses, clutches and waist bags smaller than 16.5 × 11.5 cm are allowed in. Once you leave the arena, you can't go back in. Winter coats are their own problem. Many fans leave the heaviest layer in a hotel room, because standing on the floor in a parka gets hot by the second band.
 
 ## Getting out after the encore
 

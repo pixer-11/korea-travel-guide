@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: bandung-tahura-trail-running-race
-srcHash: '7fa8e12b2ba4'
+srcHash: '1e17516deea1'
 title: 'Tahura Trail Running Race: fechas, inscripciones y sede (Bandung)'
 description: La 12.ª edición de la Tahura Trail Running Race tiene como fechas el 30 y el 31 de enero de 2027, y su sede es el parque forestal Taman Hutan Raya Ir. H. Djuanda.
-quickAnswer: Las fechas de la 12.ª edición de la Tahura Trail Running Race son el 30 y el 31 de enero de 2027. La sede es el parque Taman Hutan Raya Ir. H. Djuanda, en Dago Pakar, al norte de Bandung. Las distancias van de los 6 km a los 42 km. Las inscripciones se tramitan a través de la organización, que publica en sus canales oficiales los enlaces de registro y la información de cada categoría.
+quickAnswer: Las fechas de la 12.ª edición de la Tahura Trail Running Race son el 30 y el 31 de enero de 2027. La sede es el parque Taman Hutan Raya Ir. H. Djuanda, en Dago Pakar, al norte de Bandung. Las distancias van de los 6 km a los 42 km. Los corredores deben inscribirse en trailruntahura.com.
 faq:
   - q: ¿Cuándo es la Tahura Trail Running Race 2027?
     a: Las fechas de la 12.ª edición son el 30 y el 31 de enero de 2027, en el parque Taman Hutan Raya Ir. H. Djuanda de Bandung.
   - q: ¿Qué distancias hay?
-    a: Las categorías van de los 6 km a los 42 km. En los canales oficiales de la organización figuran todas las categorías y sus horarios de salida.
+    a: Las categorías van de los 6 km a los 42 km. El sábado 30 de enero, la salida de los 42 km es a las 5:30 y la de los 10 km, a las 6:30. El domingo 31 de enero, la salida de los 25 km es a las 6:00, la de los 17 km, a las 6:30, y la de los 6 km familiares, a las 7:00.
   - q: ¿Dónde está exactamente la sede?
     a: Taman Hutan Raya Ir. H. Djuanda, conocido como Tahura, es un parque forestal situado en Dago Pakar, al norte de Bandung. Su entrada principal se encuentra en el extremo alto de la calle Jalan Ir. H. Juanda, y el parque se extiende hacia el norte, en dirección a Maribaya y Lembang.
   - q: ¿Cómo suelen estar los senderos a finales de enero?
@@ -28,9 +28,9 @@ Ese es precisamente el terreno que aprovecha la Tahura Trail Running Race. Al co
 
 Las fechas son el 30 y el 31 de enero de 2027, repartidas en dos jornadas. Al tratarse de la 12.ª edición, la prueba cuenta ya con una larga trayectoria y con una comunidad de corredores de montaña que repite año tras año.
 
-La oferta de distancias va desde los 6 km de la más corta hasta los 42 km de la más larga. Gracias a ese abanico, en un mismo fin de semana coinciden quienes se estrenan en la montaña y maratonianos veteranos con curiosidad por el ultra.
+Las distancias van desde los 6 km familiares hasta los 42 km. La prueba de 6 km está reservada a equipos de una misma familia nuclear formados por dos adultos y dos niños de entre 2 y 15 años. Gracias a ese abanico, en un mismo fin de semana coinciden quienes se estrenan en la montaña y maratonianos veteranos con curiosidad por el ultra.
 
-En sus canales oficiales, la organización publica la lista de categorías, los horarios de salida y los enlaces de inscripción. Por la misma vía comunica la recogida de dorsales y la logística del día de la carrera.
+Los corredores deben inscribirse en trailruntahura.com y presentar un certificado médico para activar el dorsal. Para las pruebas de 17 km, 25 km y 42 km se exigen resultados de carreras que cumplan los requisitos de clasificación y se hayan disputado en los 12 meses anteriores a la inscripción. Para los 42 km es obligatorio haber terminado una carrera de al menos 21 km. Por la misma vía comunica la recogida de dorsales y la logística del día de la carrera.
 
 ## El parque Taman Hutan Raya Ir. H. Djuanda como recorrido
 
@@ -43,7 +43,7 @@ Ya dentro del parque, los senderos pasan por lugares que los excursionistas cono
 - **Curug Omas**, una cascada en el cañón del río
 - **Maribaya**, la zona de aguas termales situada en el extremo norte del parque, camino de Lembang
 
-A finales de enero es temporada de lluvias en Java Occidental. Los chaparrones de la tarde son habituales y convierten los senderos de Tahura en pistas resbaladizas de barro rojizo. Por eso los corredores suelen escoger zapatillas con un agarre de verdad y llevar un chubasquero ligero.
+A finales de enero es temporada de lluvias en Java Occidental. Los chaparrones de la tarde son habituales y convierten los senderos de Tahura en pistas resbaladizas de barro rojizo. Por eso los corredores suelen escoger zapatillas con un agarre de verdad y llevar un chubasquero ligero. La falta de cualquier elemento del material obligatorio supone la descalificación.
 
 ## Cómo subir a Dago Pakar
 

@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: tokyo-nexz-first-asia-tour-tokyo
-srcHash: 'e96582030647'
+srcHash: 'e8f51f0df6df'
 title: 'NEXZ First Asia Tour en Tokio: fechas, entradas y recinto (Tokio)'
 description: Las fechas del NEXZ First Asia Tour en Tokio son el 30 y el 31 de enero de 2027, y el recinto es el Keiō Arena Tokyo, situado en Chōfu, al oeste de la capital.
-quickAnswer: Las fechas del NEXZ First Asia Tour en Tokio son el 30 y el 31 de enero de 2027, y el recinto es el Keiō Arena Tokyo, situado en Chōfu, al oeste de la capital. La estación más cercana es Tobitakyu, en la línea Keio, a poca distancia a pie de las puertas del pabellón. En Japón, las entradas para conciertos de K-pop suelen venderse por sorteo a través del club de fans y de las plataformas de venta, y los enlaces de compra figuran en la web del organizador.
+quickAnswer: Las fechas del NEXZ First Asia Tour en Tokio son el 30 y el 31 de enero de 2027, y el recinto es el Keiō Arena Tokyo, situado en Chōfu, al oeste de la capital. La estación más cercana es Tobitakyu, en la línea Keio, a poca distancia a pie de las puertas del pabellón. Las entradas de venta general se venden por orden de llegada y los enlaces de compra figuran en la web del organizador.
 faq:
   - q: ¿Cuándo y dónde actúa NEXZ en Tokio?
-    a: Las fechas del NEXZ First Asia Tour en Tokio son el 30 y el 31 de enero de 2027, en el Keiō Arena Tokyo de Chōfu.
+    a: Las fechas del NEXZ First Asia Tour en Tokio son el 30 y el 31 de enero de 2027, en el Keiō Arena Tokyo de Chōfu. El sábado, la apertura de puertas es a las 16:00 y el inicio del concierto, a las 17:00. El domingo, la apertura de puertas es a las 15:00 y el inicio del concierto, a las 16:00.
   - q: ¿Cuál es la estación más cercana al Keiō Arena Tokyo?
     a: La estación de Tobitakyu, en la línea Keio, a unos pocos minutos a pie. Los trenes expresos limitados que salen de Shinjuku no paran en ella, por lo que los viajeros suelen cambiar a un tren local en Chōfu.
   - q: ¿Cómo se venden las entradas?
-    a: 'En Japón, las entradas para conciertos de K-pop en pabellones suelen venderse por sorteo: primero participan los miembros del club de fans y después llegan los sorteos generales. Los enlaces de compra figuran en la web oficial del organizador. Por lo general, las entradas son digitales y nominativas, y es habitual que se compruebe la identidad en el acceso.'
+    a: Las entradas de venta general se venden por orden de llegada. La web del organizador incluye un enlace independiente a ticket board para quienes compran desde fuera de Japón. Por lo general, las entradas son digitales y nominativas, y es habitual que se compruebe la identidad en el acceso.
   - q: ¿Se pueden hacer fotos durante el concierto?
     a: En los conciertos en pabellones japoneses está prohibido, por norma general, hacer fotos o grabar, salvo que el personal anuncie un momento concreto en el que se permita grabar.
   - q: ¿Qué más hay cerca del recinto?
@@ -20,7 +20,7 @@ faq:
 
 ## Dos noches en Chōfu
 
-Las fechas de Tokio son el 30 y el 31 de enero de 2027. Los dos conciertos son en el Keiō Arena Tokyo, una de las paradas de la primera gira asiática de NEXZ.
+Las fechas de Tokio son el 30 y el 31 de enero de 2027. Los dos conciertos son en el Keiō Arena Tokyo, una de las paradas de la primera gira asiática de NEXZ. La apertura de puertas es a las 16:00 para el concierto del sábado a las 17:00 y a las 15:00 para el del domingo a las 16:00.
 
 NEXZ es el grupo masculino de JYP Entertainment surgido de Nizi Project Season 2, el programa de audiciones que JYP organiza junto con Sony Music Japan. La mayoría de sus siete integrantes son japoneses. Por eso, más que una etapa en el extranjero, los conciertos de Tokio son una cita en su mercado local, y así lo refleja la demanda del club de fans japonés.
 
@@ -35,9 +35,9 @@ El pabellón es la sala principal del Musashino Forest Sport Plaza. Se levanta j
 
 Las taquillas del pabellón son escasas, y en Tobitakyu apenas hay unas pocas. Muchos fans que llevan bolsas grandes las dejan en las consignas automáticas de Shinjuku o de Chōfu.
 
-## Entradas, sorteos y documentación en el acceso
+## Entradas y documentación en el acceso
 
-En Japón, las entradas para conciertos de artistas como NEXZ rara vez se venden por orden de llegada. Lo habitual es que la venta arranque con sorteos: los miembros del club de fans participan en el primero y después vienen los sorteos generales. El organizador publica en su web oficial los enlaces de compra y las fases de venta que queden pendientes.
+La venta general de entradas para estos conciertos es por orden de llegada. El organizador publica en su web oficial los enlaces de compra, con un enlace independiente a ticket board para quienes compran desde fuera de Japón.
 
 Hoy en día, la mayoría de las entradas para pabellones japoneses son digitales y están vinculadas a un solo teléfono y a un solo nombre. Es frecuente que el personal compruebe la identidad en la entrada. Revender una entrada fuera del sistema oficial de intercambio suele anularla, y en los conciertos de K-pop es un riesgo conocido encontrarse con revendedores apostados en las salidas de la estación.
 

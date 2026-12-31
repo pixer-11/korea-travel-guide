@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: santa-maria-del-mar-santa-maria-7-5k-run-by-tottus
-srcHash: 'c96de967179c'
+srcHash: 'a23f7deb8a77'
 title: 'Santa María 7.5K Run by Tottus: fechas, inscripción y sede (Santa María del Mar)'
 description: La Santa María 7.5K Run by Tottus es una carrera de calle con sede en el Balneario de Santa María del Mar, un pequeño distrito playero de la costa sur de Lima. La fecha de esta edición es el sábado 30 de enero de 2027.
 quickAnswer: La Santa María 7.5K Run by Tottus es una carrera de calle con sede en el Balneario de Santa María del Mar, un pequeño distrito playero de la costa sur de Lima. La fecha de esta edición es el sábado 30 de enero de 2027. Las distancias van desde un sprint infantil de 50 m hasta los 7,5 km, por lo que muchas familias se inscriben juntas. La organización y las inscripciones corren a cargo de Sports Perú Entertainment.
 faq:
   - q: ¿Cuándo y dónde es la Santa María 7.5K Run by Tottus?
-    a: La fecha es el sábado 30 de enero de 2027. La sede es el Balneario de Santa María del Mar, un pequeño distrito playero de la costa sur de Lima.
+    a: La salida es el sábado 30 de enero de 2027 a las 8:00. Tanto la salida como la meta están en el arco de entrada a Santa María del Mar, un pequeño distrito playero de la costa sur de Lima.
   - q: ¿Qué distancias hay y pueden participar los niños?
-    a: Las distancias van desde un sprint de 50 m hasta la carrera principal de 7,5 km, de modo que niños y adultos pueden correr la misma mañana. Las categorías de edad de cada distancia las fija Sports Perú Entertainment, la empresa organizadora.
+    a: Las distancias van desde un sprint de 50 m hasta la carrera principal de 7,5 km, de modo que niños y adultos pueden correr la misma mañana. Las carreras infantiles son para niños de 3 a 12 años, la prueba de 3K está abierta a todas las edades y la de 7,5K es para corredores de 13 años en adelante.
   - q: ¿Cómo se llega a Santa María del Mar desde el centro de Lima?
     a: Hay que tomar la Panamericana Sur en dirección sur durante unos 50 km. La salida a Santa María del Mar se encuentra después de pasar San Bartolo. Sin tráfico, el trayecto en coche dura alrededor de una hora, aunque los fines de semana de verano la afluencia hacia las playas suele alargarlo. También cubren la ruta los autobuses que parten hacia el sur desde el Puente Atocongo y las aplicaciones de transporte.
   - q: ¿Qué tiempo hace en una carrera de enero?
@@ -22,7 +22,7 @@ faq:
 
 Santa María del Mar apenas llega a ser un distrito. Se trata de una breve curva de arena junto al Pacífico, salpicada de casas de veraneo de poca altura, a unos 50 kilómetros al sur del centro de Lima. Es uno de los distritos menos poblados de toda el área metropolitana.
 
-La fecha de la carrera es el sábado 30 de enero de 2027, en plena temporada de verano peruano. En enero, los fines de semana da la impresión de que media Lima se desplaza hacia el sur. La salida y la meta de la Santa María 7.5K Run by Tottus están en un balneario que vive entonces su momento de mayor animación, y por eso muchos corredores la viven como parte de una jornada junto al mar.
+La salida de la carrera es el sábado 30 de enero de 2027 a las 8:00, en pleno verano peruano. En enero, los fines de semana da la impresión de que media Lima se desplaza hacia el sur. La salida y la meta de la Santa María 7.5K Run by Tottus están en un balneario que vive entonces su momento de mayor animación, y por eso muchos corredores la viven como parte de una jornada junto al mar.
 
 El patrocinador principal es Tottus, la cadena peruana de supermercados, y la organización corre a cargo de Sports Perú Entertainment.
 
@@ -36,13 +36,13 @@ En la práctica, toda la familia puede inscribirse a la vez:
 - **Las distancias intermedias** se adaptan a niños mayores y a adultos que retoman el running.
 - **Los 7,5K** son la prueba principal. Al ser algo más largos que unos 5K convencionales y bastante más cortos que unos 10K, constituyen un primer salto razonable.
 
-Tanto las categorías de edad como el orden de salida de cada distancia los establece la organización. Esos datos figuran en la información de la carrera publicada por Sports Perú Entertainment, no en guías generales.
+Tanto las categorías de edad como el orden de salida de cada distancia los establece la organización. El orden de salida de cada categoría de edad figura en la información de la carrera publicada por Sports Perú Entertainment.
 
 ## La sede: el Balneario de Santa María del Mar
 
 La carrera tiene como escenario el Balneario de Santa María del Mar. En el Perú se llama *balneario* a una localidad de playa, y el término abarca tanto la playa como el pueblo. El recorrido aprovecha el malecón y las tranquilas calles residenciales que quedan detrás.
 
-Es un entorno compacto. Con calles cortas y casas bajas, el océano nunca queda lejos. La mañana de la carrera, la zona de salida, la meta y la playa suelen quedar a un corto paseo unas de otras.
+Es un entorno compacto. Con calles cortas y casas bajas, el océano nunca queda lejos. La salida y la meta de la carrera están en el arco de entrada a Santa María del Mar.
 
 ## Rumbo al sur por la Panamericana Sur
 
@@ -70,7 +70,7 @@ Inscribirse en una carrera de calle en el Perú sigue un esquema conocido. El re
 
 Algunas costumbres de las carreras limeñas también rigen aquí:
 
-- **La entrega de kits** suele hacerse en un día aparte antes de la carrera, a menudo en Lima. Los corredores que vienen de fuera la tienen en cuenta al organizarse.
+- **La entrega de kits** es el 21 y el 22 de enero, más de una semana antes de la carrera. Los corredores que vienen de fuera la tienen en cuenta al organizarse.
 - **Los pagos** en el Perú se hacen con frecuencia mediante Yape o Plin, los monederos móviles que se usan en todas partes, además de con tarjeta. Los pequeños vendedores de playa aceptan antes Yape o efectivo que tarjeta.
 - **El idioma**: los avisos de la carrera se dan en español. Conviene conocer palabras como *largada* (salida), *meta*, *hidratación* (puesto de avituallamiento) y *categoría* (grupo de edad).
 - **Las familias** suelen llevar bolso de playa y sombrilla, para que quienes animan puedan quedarse luego en la arena.

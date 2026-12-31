@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: dubai-whx-dubai-formerly-arab-health
-srcHash: '9d009ef57571'
+srcHash: 'cf94be03a2bb'
 title: 'WHX Dubai (antes Arab Health): fechas, entradas y sedes en Dubái'
 description: 'Las fechas de WHX Dubai (antes Arab Health) son del 25 al 28 de enero de 2027, de lunes a jueves. La feria se reparte entre dos sedes de Dubái: el Dubai Exhibition Centre, en Expo City, y el Dubai World Trade Centre.'
 quickAnswer: 'Las fechas de WHX Dubai (antes Arab Health) son del 25 al 28 de enero de 2027, de lunes a jueves. La feria se reparte entre dos sedes de Dubái: el Dubai Exhibition Centre, en Expo City, y el Dubai World Trade Centre. En la web del organizador, worldhealthexpo.com, figuran la inscripción, las entradas y el programa. Como los dos recintos quedan bastante separados en la Línea Roja del metro, la mayoría de los asistentes organiza sus jornadas por sedes.'
 faq:
   - q: ¿Cuándo es WHX Dubai 2027?
-    a: Las fechas son del 25 al 28 de enero de 2027, de lunes a jueves. El organizador publica el horario de cada jornada y el programa de conferencias en worldhealthexpo.com.
+    a: Las fechas son del 25 al 28 de enero de 2027, de lunes a jueves. El horario de ambas sedes es de 11:00 a 18:00 el lunes, de 10:00 a 18:00 el martes y el miércoles, y de 10:00 a 17:00 el jueves.
   - q: ¿Dónde se ubica WHX Dubai?
     a: 'La feria ocupa dos recintos: el Dubai Exhibition Centre, en Expo City Dubai, y el Dubai World Trade Centre, en Sheikh Zayed Road. Los separan unos 40 kilómetros y la Línea Roja (Red Line) del metro de Dubái los comunica.'
   - q: ¿Cómo se consiguen entradas para WHX Dubai?
-    a: Para acceder hay que inscribirse y obtener una acreditación en la web del organizador, worldhealthexpo.com. Allí aparecen todas las modalidades, tanto para visitantes como para congresistas y expositores, y también se publican las tarifas de las conferencias.
+    a: Las acreditaciones se obtienen en worldhealthexpo.com o en persona en cualquiera de las dos sedes durante la exposición. La acreditación digital solo está disponible en la aplicación WHX Events App.
   - q: ¿Qué estaciones de metro dan servicio a los recintos?
     a: Al Dubai World Trade Centre se llega por la estación World Trade Centre, en la Línea Roja. Al Dubai Exhibition Centre le corresponde la estación Expo 2020, final del ramal Expo de esa misma línea. Puede ir de un recinto a otro en la Línea Roja sin hacer transbordo.
   - q: ¿WHX Dubai es el mismo evento que Arab Health?
@@ -26,7 +26,7 @@ Por sus pasillos circulan fabricantes, distribuidores, compradores hospitalarios
 
 ## Fechas y sedes de 2027
 
-Las fechas de la edición de 2027 son del 25 al 28 de enero de 2027. Son cuatro días, de lunes a jueves, todos ellos dentro de la semana laboral habitual de los Emiratos Árabes Unidos.
+Las fechas de la edición de 2027 son del 25 al 28 de enero de 2027. Son cuatro días, de lunes a jueves, todos ellos dentro de la semana laboral habitual de los Emiratos Árabes Unidos. El horario de ambas sedes es de 11:00 a 18:00 el lunes, de 10:00 a 18:00 el martes y el miércoles, y de 10:00 a 17:00 el jueves.
 
 Las sedes son el Dubai Exhibition Centre, en Expo City, y el Dubai World Trade Centre, dos recintos independientes situados a unos 40 kilómetros el uno del otro:
 
@@ -37,9 +37,9 @@ A finales de enero, Dubái vive la época más suave del año. Los días son cá
 
 ## Inscripción y entradas
 
-No se venden entradas en taquilla: el acceso se gestiona mediante inscripción y acreditación. En worldhealthexpo.com, el organizador publica las modalidades de inscripción para visitantes y congresistas, el programa de conferencias y la lista de expositores. Allí figuran también los precios de los distintos ciclos de conferencias.
+Para acceder hay que inscribirse y obtener una acreditación, ya sea en línea o en persona en cualquiera de las dos sedes durante la exposición. En worldhealthexpo.com, el organizador publica las modalidades de inscripción para visitantes y congresistas, el programa de conferencias y la lista de expositores. Allí figuran también los precios de los distintos ciclos de conferencias.
 
-Lo habitual entre los visitantes es imprimir la acreditación o llevar su código QR en el móvil. Las acreditaciones se escanean en las entradas de los pabellones y también en muchas salas de conferencias. Los expositores se inscriben mediante un procedimiento distinto en esa misma web.
+La acreditación digital de acceso solo está disponible en la aplicación WHX Events App. Las acreditaciones se escanean en las entradas de los pabellones y también en muchas salas de conferencias. Los expositores se inscriben mediante un procedimiento distinto en esa misma web.
 
 ## Cómo moverse entre Expo City y Sheikh Zayed Road
 

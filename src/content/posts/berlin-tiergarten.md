@@ -1,6 +1,6 @@
 ---
 title: "Tiergarten: Berlin Travel Guide (4.6★)"
-description: Tiergarten is Berlin's largest and oldest park, a forest of lakes, meadows and the Victory Column that runs from the Brandenburg Gate west to Zoologischer Garten in the Mitte and Tiergarten districts. 4.6★ (24,891 reviews). What visitors say, hours, and tips.
+description: Tiergarten is Berlin's oldest park, a forest of lakes, meadows and the Victory Column that runs from the Brandenburg Gate west to Zoologischer Garten in the Mitte and Tiergarten districts. 4.6★ (24,891 reviews). What visitors say, hours, and tips.
 country: "Germany"
 region: "Berlin"
 category: "attraction"
@@ -61,7 +61,7 @@ place:
 tags:
   - "berlin"
   - "park"
-quickAnswer: "Tiergarten is Berlin's largest and oldest park, a forest of lakes, meadows and the Victory Column that runs from the Brandenburg Gate west to Zoologischer Garten in the Mitte and Tiergarten districts. It is open 24 hours. On weekends, the best time to go is 7am–9am, because from 10am–8pm the paths and lawns fill up."
+quickAnswer: Tiergarten is Berlin's oldest park, a forest of lakes, meadows and the Victory Column that runs from the Brandenburg Gate west to Zoologischer Garten in the Mitte and Tiergarten districts. It is open 24 hours. On weekends, the best time to go is 7am–9am, because from 10am–8pm the paths and lawns fill up.
 faq:
   - q: "When is the quietest time to visit Tiergarten?"
     a: "On weekends, go from 7am–9am, when the paths are mostly joggers and dog walkers. Try not to arrive between 10am and 8pm on weekends, when the park is at its busiest."
@@ -75,6 +75,7 @@ faq:
     a: "Yes. Pedestrian tunnels lead under the Großer Stern roundabout to the base. From there, more than 280 steps climb to a viewing platform below the golden Victoria statue. There's no lift, and the entry price is posted at the entrance."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 ## A forest with a traffic circle in the middle
 
@@ -134,7 +135,7 @@ At the beer gardens, service is usually at the counter. You queue, order, carry 
 
 Cyclists take the park seriously. Many paths are shared, so step aside when you hear a bell and don't walk side by side on the marked bike lanes. On sunny days you'll see some nude sunbathing on certain meadows. It's an old Berlin habit, and nobody stares.
 
-Barbecues are only allowed where signs say so. Check before you unpack a grill.
+Barbecues are banned throughout Tiergarten. Leave the grill at home.
 
 ## Timing the visit
 

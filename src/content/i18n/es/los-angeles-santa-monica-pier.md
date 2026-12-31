@@ -1,24 +1,24 @@
 ---
 lang: es
 slug: los-angeles-santa-monica-pier
-srcHash: '5ef4e4239c4a'
+srcHash: '99e302b6860b'
 title: 'Muelle de Santa Mónica: Guía de Viaje de Los Ángeles'
-description: El Muelle de Santa Mónica (Santa Monica Pier) es el icónico muelle de madera situado en el extremo oeste de la Ruta 66, sede de la noria de Pacific Park, una sala de juegos, un pequeño acuario y una hilera de puestos de comida frente al mar.
-quickAnswer: El Muelle de Santa Mónica (Santa Monica Pier) es el icónico muelle de madera situado en el extremo oeste de la Ruta 66, sede de la noria de Pacific Park, una sala de juegos, un pequeño acuario y una hilera de puestos de comida frente al mar. Caminar por él es gratis (las atracciones y el acuario tienen costo aparte), y los fines de semana se llena de verdad después del mediodía; llega antes de las 11 a.m. para verlo como lo hacen los locales, en las horas tranquilas de la mañana antes de que lleguen las multitudes.
+description: El Muelle de Santa Mónica (Santa Monica Pier) es el final simbólico de la Ruta 66 y alberga la noria de Pacific Park, una sala de juegos, un pequeño acuario y una hilera de puestos de comida frente al mar.
+quickAnswer: El Muelle de Santa Mónica (Santa Monica Pier) es el final simbólico de la Ruta 66 y alberga la noria de Pacific Park, una sala de juegos, un pequeño acuario y una hilera de puestos de comida frente al mar. Caminar por él es gratis y los fines de semana se llena de verdad después del mediodía. Llega antes de las 11 a.m. para verlo como lo hacen los locales, en las horas tranquilas de la mañana antes de que lleguen las multitudes.
 faq:
   - q: ¿Es gratis visitar el Muelle de Santa Mónica?
-    a: Sí, caminar por el muelle y recorrer sus tiendas es gratis. Solo se paga por las atracciones individuales de Pacific Park, los juegos de la sala de arcade y la entrada al pequeño acuario ubicado bajo la plataforma.
+    a: Sí, caminar por el muelle y recorrer sus tiendas es gratis. El pequeño acuario ubicado bajo la plataforma ha suspendido las visitas habituales de fin de semana y en su lugar organiza jornadas de puertas abiertas y eventos especiales en fechas programadas.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
-    a: Los datos de flujo de visitantes muestran que la franja más tranquila es de 7 a.m. a 11 a.m., tanto en días de semana como en fines de semana, antes de que se acumulen las multitudes del mediodía. Los fines de semana se pone especialmente concurrido de 12 p.m. a 10 p.m.
+    a: El muelle está más tranquilo por la mañana, de 7 a.m. a 11 a.m. entre semana y de 7 a.m. a 10 a.m. los fines de semana. Los fines de semana se pone especialmente concurrido de 12 p.m. a 10 p.m.
   - q: ¿Cómo llego sin auto?
     a: Toma la Línea E del Metro (Metro E Line) hasta la estación Downtown Santa Monica, y luego camina unos 10-15 minutos cuesta abajo hacia el oeste, en dirección al océano, o utiliza alguna de las varias rutas de Big Blue Bus que paran cerca de Third Street Promenade.
   - q: ¿Cuánto tiempo debo planear?
-    a: Una hora es suficiente para recorrerlo, tomar fotos y comer algo; suma 30-45 minutos para el acuario, y más tiempo si quieres subir a las atracciones de Pacific Park, especialmente en un día concurrido cuando se forman filas.
+    a: Una hora es suficiente para recorrerlo, tomar fotos y comer algo. Suma de 30 a 45 minutos si vas a una jornada de puertas abiertas del acuario y más tiempo si quieres subir a las atracciones de Pacific Park, especialmente en los días concurridos, cuando se forman filas.
   - q: ¿Necesito una licencia para pescar desde el muelle?
     a: 'No: la ley de California exime a los muelles públicos como este del requisito de licencia de pesca, así que puedes lanzar la caña desde la baranda del extremo sin costo alguno.'
 ---
 
-El muelle se percibe antes de verlo: pastel frito (funnel cake) y aire salado, un ligero olor a pescado proveniente de las tiendas de carnada bajo la plataforma. Las tablas de madera ceden ligeramente bajo los pies, desgastadas y lisas tras más de un siglo de tránsito peatonal, y allá abajo, el Pacífico sigue golpeando contra los pilotes. Este es el Muelle de Santa Mónica (Santa Monica Pier), el punto donde termina oficialmente la Ruta 66, y tiene esa sensación un poco caótica y superpuesta de un lugar que ha sido ampliado, reconstruido y reinventado desde que abrió por primera vez en 1909.
+Antes de ver el muelle ya te llega el olor a pastel frito (funnel cake) y a aire salado, con un ligero toque de pescado que viene de la tienda de carnada y artículos de pesca del extremo que da al mar. Las tablas de madera ceden ligeramente bajo los pies, desgastadas y lisas tras más de un siglo de tránsito peatonal, y allá abajo, el Pacífico sigue golpeando contra los pilotes. Este es el Muelle de Santa Mónica (Santa Monica Pier), el final simbólico de la Ruta 66, y tiene ese aire un poco caótico, con capas de historia, de un lugar que se ha ampliado, reconstruido y reinventado desde que abrió por primera vez en 1909. El extremo oeste histórico de la ruta estaba en el cruce de Lincoln Boulevard y Olympic Boulevard.
 
 ## Por qué ir
 
@@ -28,23 +28,23 @@ Sumado a esto, hay zonas de pesca al final del muelle, músicos callejeros que t
 
 ## Cómo llegar
 
-El muelle se encuentra al final de Colorado Avenue, justo donde se cruza con Ocean Avenue, en el número 200 de Santa Monica Pier. Si vas en la Línea E del Metro (Expo), bájate en la estación Downtown Santa Monica y camina entre diez y quince minutos hacia el oeste, cuesta abajo, directo hacia el océano; verás la noria como referencia durante todo el camino.
+El muelle se encuentra al final de Colorado Avenue, justo donde se cruza con Ocean Avenue, en el número 200 de Santa Monica Pier. Mientras se reemplaza el puente original, usa el puente peatonal provisional que parte de Ocean Avenue. Se espera que las obras terminen a más tardar a finales de 2027. Si vas en la Línea E del Metro (Expo), bájate en la estación Downtown Santa Monica y camina entre diez y quince minutos hacia el oeste, cuesta abajo, directo hacia el océano; verás la noria como referencia durante todo el camino.
 
 Si vas en auto, prepárate para pagar estacionamiento en los propios lotes del muelle o en los lotes de playa ubicados justo al norte y al sur; los fines de semana, especialmente en verano, se llenan temprano. Si vienes de otra zona del Westside, la red de autobuses Big Blue Bus tiene varias rutas que terminan a pocas cuadras, en Third Street Promenade, que de todos modos vale la pena combinar con tu visita.
 
 ## Qué ver y hacer
 
-Comienza en el arco: el letrero iluminado de la entrada, en Ocean Avenue, es la foto clásica, tomada desde la calle con el muelle y el mar de fondo. Camina a lo largo del muelle hacia el agua, donde los pescadores lanzan sus cañas desde la baranda del extremo sin necesidad de licencia de pesca (la ley estatal de California exime a los muelles públicos).
+Comienza con la clásica foto del letrero del muelle. Mientras duren las obras del puente, busca la réplica a mitad de tamaño en el muelle, junto a Pier Burger, cerca de la entrada a Pacific Park. Camina a lo largo del muelle hacia el agua, donde los pescadores lanzan sus cañas desde la baranda del extremo sin necesidad de licencia de pesca (la ley estatal de California exime a los muelles públicos).
 
-Las atracciones de Pacific Park tienen un precio de entrada separado del acceso general al muelle, que es gratuito; solo se paga si te subes a una atracción o entras al acuario. Calcula una hora solo para pasear, más tiempo si los niños quieren subirse a las atracciones o si quieres sentarte a comer tacos de pescado o un helado mientras observas a los surfistas abajo.
+Las atracciones de Pacific Park tienen un precio de entrada separado del acceso general al muelle, que es gratuito. Si quieres visitar el acuario, consulta antes de ir las fechas de sus jornadas de puertas abiertas y eventos especiales. Calcula una hora solo para pasear, más tiempo si los niños quieren subirse a las atracciones o si quieres sentarte a comer tacos de pescado o un helado mientras observas a los surfistas abajo.
 
-El acuario es pequeño, se recorre fácilmente en 30-45 minutos, y es una buena opción si el sol del mediodía se pone intenso.
+El Heal the Bay Aquarium suspendió el 19 de octubre de 2026 su horario habitual de visitas sin reserva de los fines de semana.
 
 ## Cuándo ir
 
 El atardecer es la hora más conocida del muelle, cuando la noria se ilumina contra un cielo rosado y la multitud se hace más densa para tomar fotos, pero eso también significa más gente. El tránsito peatonal habitual muestra que el muelle se mantiene comparativamente tranquilo entre las 7 a.m. y las 11 a.m., tanto en días de semana como en fines de semana, antes de que lleguen las multitudes de excursionistas de un día.
 
-El tramo más concurrido va de 12 p.m. a 10 p.m. los fines de semana, así que si dependes del clima o prefieres evitar las multitudes, procura llegar e irte antes de la hora del almuerzo, o volver después del anochecer, cuando las familias comienzan a irse a casa.
+Los fines de semana, el tramo más concurrido va de las 12 p.m. hasta el cierre, a las 10 p.m., así que si quieres evitar las multitudes, procura llegar e irte antes de la hora del almuerzo.
 
 ## Cómo visitarlo como local
 

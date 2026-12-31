@@ -1,6 +1,6 @@
 ---
 title: 'María Becerra en Buenos Aires: Dates, Tickets & Venue (Buenos Aires)'
-description: 'María Becerra en Buenos Aires means two Quimera Tour shows at Movistar Arena in Villa Crespo, Buenos Aires: February 6, 2027 (sold out) and an added date on February 7, 2027.'
+description: María Becerra en Buenos Aires means two Quimera Tour shows at Movistar Arena in Villa Crespo, Buenos Aires, on February 6 and 7, 2027.
 country: Argentina
 region: Buenos Aires
 category: event
@@ -32,10 +32,10 @@ gallery:
 tags:
   - buenos aires
   - event
-quickAnswer: 'María Becerra en Buenos Aires means two Quimera Tour shows at Movistar Arena in Villa Crespo, Buenos Aires: February 6, 2027 (sold out) and an added date on February 7, 2027. The arena sits on Humboldt Street, a short walk from subte Line B, and the venue''s own website carries its event calendar.'
+quickAnswer: María Becerra en Buenos Aires means two Quimera Tour shows at Movistar Arena in Villa Crespo, Buenos Aires, on February 6 and 7, 2027. The arena sits on Humboldt Street, a short walk from subte Line B, and the venue's own website carries its event calendar.
 faq:
   - q: What are the dates and venue for María Becerra in Buenos Aires?
-    a: The dates are February 6 and 7, 2027, both at Movistar Arena on Humboldt Street in Villa Crespo, Buenos Aires. The February 6 show is a sold-out date; February 7 is an added second night on the Quimera Tour.
+    a: The dates are February 6 and 7, 2027, both at Movistar Arena on Humboldt Street in Villa Crespo, Buenos Aires. They are the ninth and tenth shows in a run that began in November 2026.
   - q: Where are tickets sold?
     a: Movistar Arena's own website lists its event calendar with ticket links, seating sections and prices for each show. Floor (campo) tickets and seated tickets are sold separately.
   - q: How do I get to Movistar Arena by public transport?
@@ -46,13 +46,13 @@ faq:
     a: Villa Crespo has traditional bodegones and the outlet streets around Aguirre and Gurruchaga. Palermo Soho, just across Avenida Córdoba, has dense blocks of bars and restaurants that stay busy late into the night.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 ## Two nights on Humboldt Street
 
-There are two nights in this run, both at the same arena. The dates are February 6 and 7, 2027, and both shows are at Movistar Arena in Buenos Aires. They are stops on María Becerra's Quimera Tour.
+There are two February nights in this ten-show run, both at the same arena. The dates are February 6 and 7, 2027, and both shows are at Movistar Arena in Buenos Aires. They are stops on María Becerra's Quimera Tour.
 
-February 7 is the second night, added on top of the original show. Seats for the two dates are sold separately through the official ticket links.
+February 7 is the tenth night of a run that began in November 2026. Seats for the two dates are sold separately through the official ticket links.
 
 Movistar Arena's own website keeps its event calendar, with the shows it hosts and the ticket links for each one. Seat maps and prices are listed there too.
 
@@ -60,7 +60,7 @@ Movistar Arena's own website keeps its event calendar, with the shows it hosts a
 
 This crowd has followed her for years. María Becerra grew up in Quilmes, in the southern suburbs of Greater Buenos Aires. She built an audience on YouTube before her music career took off, and her fans still treat her as one of their own.
 
-Her second album took its title from her nickname, *La Nena de Argentina*. Songs such as "Acaramelado", "Animal" and "Corazón Vacío" made her one of the biggest names in Argentine pop and urbano. In 2022 she headlined River Plate's stadium, a rare feat for a female artist from Argentina.
+Her second album took its title from her nickname, *La Nena de Argentina*. Songs such as "Acaramelado", "Animal" and "Corazón Vacío" made her one of the biggest names in Argentine pop and urbano. In March 2024 she headlined River Plate's stadium for the first time, a rare feat for a female artist from Argentina.
 
 That background changes how a hometown show feels. Many people in the room have followed her since the YouTube years, and Spanish-language singalongs are loud and word-perfect. The setlist for these nights is not public, so treat any song list you see online as a guess.
 

@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: bordeaux-miroir-d-eau
-srcHash: 'be9a5135af15'
+srcHash: 'e5eebedf325f'
 title: 'Miroir d''eau: Guía de viaje de Burdeos'
-description: 'El Miroir d''eau es el espejo de agua poco profundo de la Place de la Bourse, justo en el paseo del Garona en Burdeos: gratuito, al aire libre y mejor disfrutado a primera hora de la mañana o después del atardecer, cuando las multitudes disminuyen y el agua se transforma en niebla frente a la fachada del siglo XVIII.'
-quickAnswer: 'El Miroir d''eau es el espejo de agua poco profundo de la Place de la Bourse, justo en el paseo del Garona en Burdeos: gratuito, al aire libre y mejor disfrutado a primera hora de la mañana o después del atardecer, cuando las multitudes disminuyen y el agua se transforma en niebla frente a la fachada del siglo XVIII. Calcula entre 20 y 40 minutos, ponte sandalias que no te importe mojar y combínalo con un paseo por el Quai Richelieu.'
+description: El Miroir d'eau es el espejo de agua poco profundo de la Place de la Bourse, justo en el paseo del Garona en Burdeos. Es gratuito y está al aire libre. Funciona de 10:00 a 22:00, salvo durante la pausa invernal de noviembre a abril, y el mejor momento para visitarlo es alrededor de la puesta de sol.
+quickAnswer: El Miroir d'eau es el espejo de agua poco profundo de la Place de la Bourse, justo en el paseo del Garona en Burdeos. Es gratuito y está al aire libre. Funciona de 10:00 a 22:00, salvo durante la pausa invernal de noviembre a abril, y el mejor momento para visitarlo es alrededor de la puesta de sol. Calcula entre 20 y 40 minutos, ponte sandalias que no te importe mojar y combínalo con un paseo por el Quai Richelieu.
 faq:
   - q: ¿Es gratis visitar el Miroir d'eau?
-    a: 'Sí: es una plaza pública al aire libre sin entrada ni verja; puedes acercarte y meterte en el agua en cualquier momento.'
+    a: Sí, es una plaza pública abierta y sin verja. El agua y la niebla funcionan todos los días de 10:00 a 22:00, salvo durante la pausa invernal de noviembre a abril.
   - q: ¿Cuál es el mejor momento del día para verlo?
-    a: A primera hora de la mañana o en la hora que rodea la puesta de sol, cuando hay menos gente y la luz ofrece el reflejo más nítido de la Place de la Bourse; al mediodía en verano es cuando hay más gente y más calor.
+    a: Durante la temporada de funcionamiento, ve a las 10:00 o alrededor de la puesta de sol, antes de las 22:00, cuando hay menos gente y la luz ofrece el reflejo más nítido de la Place de la Bourse. Al mediodía en verano es cuando hay más gente y más calor.
   - q: ¿Cómo llego en transporte público?
     a: Toma la Línea C, D o E de tranvía hasta la parada Place de la Bourse, que te deja justo en el estanque. La Línea C te lleva directamente desde la estación de Bordeaux Saint-Jean.
   - q: ¿Cuánto tiempo debería planear pasar allí?
-    a: La mayoría de los visitantes pasan entre 20 y 40 minutos observando un par de ciclos de niebla y tomando fotos, más tiempo si lo combinan con un paseo por el Quai Richelieu.
+    a: La mayoría de los visitantes pasan entre 20 y 40 minutos observando el reflejo y la niebla y tomando fotos. Si lo combinas con un paseo por el Quai Richelieu, puedes dedicarle más tiempo.
   - q: ¿Qué hay cerca que valga la pena combinar con la visita?
     a: La arquitectura del siglo XVIII de la Place de la Bourse, justo detrás del estanque; los cafés junto al río en el Quai Richelieu; y, a un trayecto en tranvía, el museo Cité du Vin y el Jardin Public.
 ---
@@ -22,13 +22,13 @@ Hueles el río antes de ver el espejo de agua: una tenue humedad mineral que lle
 
 Este es el Miroir d'eau, el "espejo de agua", y es sin duda uno de los estanques reflectantes más grandes del mundo.
 
-Se construyó en 2006, como parte de la remodelación más amplia del paseo fluvial de Burdeos que peatonalizó los muelles y reconectó a la ciudad con el agua a la que había dado la espalda durante décadas. La idea es sencilla pero está diseñada con verdadera precisión: una película de agua de apenas uno o dos centímetros de profundidad se asienta sobre el granito, unos sensores la activan siguiendo un ritmo y, cada siete minutos aproximadamente, el agua desaparece en una fina niebla que se extiende por la plaza antes de reaparecer, cristalina e inmóvil, reflejando la cúpula y las pilastras de la Bourse.
+Se construyó en 2006, como parte de la remodelación más amplia del paseo fluvial de Burdeos que peatonalizó los muelles y reconectó a la ciudad con el agua a la que había dado la espalda durante décadas. La idea es sencilla, pero el mecanismo está diseñado con gran precisión. Una lámina de agua de apenas uno o dos centímetros de profundidad cubre el granito y refleja la cúpula y las pilastras de la Bourse durante unos 15 minutos. Después, el estanque se vacía y una fina niebla se extiende por la plaza antes de que el agua reaparezca, cristalina e inmóvil. El ciclo completo dura unos 25 minutos.
 
 ## Lo que realmente verás
 
 En un día despejado, el reflejo es casi perfecto: el cielo, la fachada de piedra y quien esté de pie en el agua en ese momento, recortado contra su propia imagen duplicada. En una tarde tranquila, cuando los visitantes de un día ya se han marchado, la superficie se vuelve de un dorado fundido con la puesta de sol. Entonces comienza el ciclo de niebla: unos chorros liberan una bruma que se enrosca a la altura del tobillo, envuelve las piernas de la gente y se desplaza hacia el río antes de que el estanque se vuelva a llenar.
 
-Es el tipo de escena que queda muy bien en fotos porque realmente cambia cada pocos minutos: cristal, luego nube, luego cristal otra vez.
+Es el tipo de escena que queda muy bien en fotos porque realmente cambia en cada fase del ciclo: primero cristal, luego nube y después cristal otra vez.
 
 ## Cómo llegar
 
@@ -38,9 +38,9 @@ Es un terreno llano, apto para cochecitos, e imposible de pasar por alto una vez
 
 ## Cuándo ir
 
-Como está al aire libre y es gratuito, no hay entrada ni horario de cierre, pero el ambiente de la visita cambia enormemente según la hora. Al mediodía, especialmente en verano, está lleno de familias refrescándose, grupos turísticos y niños chapoteando descalzos: animado, pero compartirás cada reflejo con otras cincuenta personas. A primera hora de la mañana, antes de que lleguen los autobuses turísticos, y en la hora que rodea la puesta de sol, es cuando el estanque está más tranquilo y la luz hace su mejor trabajo, tiñendo de ámbar la fachada de piedra de la Bourse y duplicándola con nitidez sobre el agua.
+Como está al aire libre y es gratuito, no necesitas entrada ni hay una verja que se cierre, pero el ambiente de la visita cambia enormemente según la hora. El agua y la niebla funcionan todos los días de 10:00 a 22:00 y se desconectan de noviembre a abril. Al mediodía, especialmente en verano, está lleno de familias refrescándose, grupos turísticos y niños chapoteando descalzos: animado, pero compartirás cada reflejo con otras cincuenta personas. A las 10:00 y alrededor de la puesta de sol, antes de las 22:00, es cuando el estanque está más tranquilo y la luz hace su mejor trabajo, tiñendo de ámbar la fachada de piedra de la Bourse y duplicándola con nitidez sobre el agua.
 
-Las mañanas de invierno, con la niebla baja que sube del río, son aún más silenciosas y tienen su propia belleza austera y minimalista, incluso sin las multitudes veraniegas metiéndose en el agua.
+Las mañanas de invierno, con la niebla baja que sube del río, son aún más silenciosas y tienen su propia belleza austera y minimalista, incluso con el estanque fuera de servicio.
 
 ## Más allá del propio estanque
 
@@ -50,6 +50,6 @@ La Cité du Vin y el Jardin Public están a un trayecto más de tranvía si quie
 
 ## Cómo visitarlo como un local
 
-Como este es uno de los lugares más visitados de Burdeos, no esperes soledad: la clave está en elegir bien el momento, no en buscar secretos. Ve justo después de que abran las tiendas o en la última hora de luz del día, cuando los grupos turísticos han disminuido y, además, la luz es mejor. Nadie paga para entrar y no hay sistema de colas, así que simplemente entra; si vas a meterte en el agua, unas chanclas o los pies descalzos funcionan perfectamente, y los locales realmente caminan por él descalzos con sus hijos, así que no llamarás la atención haciendo lo mismo.
+Como este es uno de los lugares más visitados de Burdeos, no esperes soledad: la clave está en elegir bien el momento, no en buscar secretos. Ve a las 10:00, cuando empieza a salir el agua, o en la última hora de luz del día, antes de las 22:00, cuando ya hay menos grupos turísticos y, además, la luz es mejor. Nadie paga para entrar y no hay sistema de colas, así que simplemente entra; si vas a meterte en el agua, unas chanclas o los pies descalzos funcionan perfectamente, y los locales realmente caminan por él descalzos con sus hijos, así que no llamarás la atención haciendo lo mismo.
 
 Mantén los teléfonos y las cámaras alejados de los chorros de niebla, ya que se activan sin mucho aviso previo. Siéntate en el borde de piedra en lugar de quedarte en medio del agua abierta si quieres observar el ciclo de niebla en vez de estar dentro de él, y resiste la tentación de quedarte justo al mediodía en julio, cuando el granito irradia calor y la multitud alcanza su mayor densidad.

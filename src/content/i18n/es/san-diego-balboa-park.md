@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: san-diego-balboa-park
-srcHash: 'd732a907418e'
+srcHash: '9eb85a5b3abc'
 title: 'Balboa Park: Guía de viaje de San Diego (4.8★)'
 description: 'Balboa Park es el corazón cultural de San Diego, con 486 hectáreas de extensión: un conjunto peatonal de edificios de estilo Spanish Colonial Revival que alberga el Zoológico de San Diego, 17 museos, jardines y teatros, todo de acceso libre. 4.8★ (79.763 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'Balboa Park es el corazón cultural de San Diego, con 486 hectáreas de extensión: un conjunto peatonal de edificios de estilo Spanish Colonial Revival que alberga el Zoológico de San Diego, 17 museos, jardines y teatros, todo de acceso libre. El parque en sí nunca cierra, pero la mayoría de los museos abren aproximadamente de 10am a 5pm, así que conviene planear medio día o una jornada completa. Llega antes de las 10am los fines de semana para evitar tanto la saturación de estacionamiento como las multitudes en El Prado.'
 faq:
   - q: ¿Cómo se llega a Balboa Park sin auto?
-    a: Toma la ruta 7 de autobús de MTS o el shuttle gratuito de Balboa Park, que recorre el parque desde las zonas de estacionamiento y conecta hacia el centro de San Diego (downtown San Diego).
+    a: Toma la ruta 7 de autobús de MTS. Una vez dentro del parque, el Balboa Park Tram gratuito hace un recorrido circular por el distrito cultural y para en los estacionamientos.
   - q: ¿Es gratis visitar Balboa Park?
-    a: Los terrenos del parque, los jardines y los espacios al aire libre son gratuitos. Los museos individuales y el Zoológico de San Diego cobran entrada por separado, y algunos museos eximen del pago según un calendario rotativo de martes cada mes.
+    a: Los terrenos del parque, los espacios al aire libre y muchos jardines son gratuitos, pero el Japanese Friendship Garden cobra entrada. Cada museo y el Zoológico de San Diego cobran entrada por separado. Algunos museos se turnan los martes de cada mes para ofrecer entrada gratuita a los residentes de la ciudad y el condado de San Diego, al personal militar en servicio activo y a sus dependientes. Lleva una identificación con foto en la que figure tu dirección.
   - q: ¿Cuánto tiempo debo reservar para Balboa Park?
     a: Medio día alcanza para un par de museos y los jardines a lo largo del Prado. Si sumas el Zoológico de San Diego, vas a querer dedicarle un día completo aparte solo a eso.
   - q: ¿Cuándo hay menos gente en Balboa Park?
@@ -26,9 +26,9 @@ Esto no es una sola atracción. Es todo un distrito cultural disfrazado de parqu
 
 ## Cómo llegar y orientarse
 
-Balboa Park está justo al noreste del centro de San Diego (downtown San Diego), delimitado por Sixth Avenue y Park Boulevard. Si estás en el centro, el shuttle gratuito de Balboa Park y varias rutas de autobús de MTS (incluida la 7) paran justo en Park Boulevard.
+Balboa Park está justo al noreste del centro de San Diego (downtown San Diego), delimitado por Sixth Avenue y Park Boulevard. Si estás en el centro, varias rutas de autobús de MTS, incluida la 7, paran justo en Park Boulevard. El Balboa Park Tram gratuito circula dentro del distrito cultural.
 
-Si vas en auto, dirígete a la estructura de estacionamiento cerca del Spanish Village Art Center o a los lotes sobre Presidents Way; ambos se llenan rápido los fines de semana. Una vez estacionado, todo se distribuye a partir del Prado, la principal avenida peatonal del parque, bordeada de museos.
+Si vas en auto, toma Zoo Place para llegar al estacionamiento South Carousel, cerca del Spanish Village Art Center, o dirígete a los estacionamientos junto a Presidents Way. Los estacionamientos de ambas zonas se llenan rápido los fines de semana. Una vez estacionado, todo se distribuye a partir del Prado, la principal avenida peatonal del parque, bordeada de museos.
 
 Consigue un mapa en el centro de visitantes dentro de la House of Hospitality. El parque es realmente extenso: conviene planear qué zona vas a explorar en lugar de intentar recorrerlo todo.
 
@@ -53,16 +53,16 @@ Camina hacia el Cabrillo Bridge, en la entrada oeste del parque, para la clásic
 
 ## Cuándo ir
 
-Como se trata de una parada muy popular tanto para turistas como para quienes llegan en cruceros de un día, el mediodía de los fines de semana es cuando El Prado se congestiona de verdad. Ve una mañana entre semana, o llega justo al abrir los fines de semana, para encontrar caminos despejados y estacionamiento más fácil.
+Como se trata de una parada muy popular tanto para turistas como para quienes llegan en cruceros de un día, el mediodía de los fines de semana es cuando El Prado se congestiona de verdad. Ve una mañana entre semana o llega antes de las 10am los fines de semana para encontrar los caminos despejados y estacionar con más facilidad.
 
 La primavera trae la floración de los jacarandás y temperaturas suaves; diciembre suma el festival December Nights, que atrae multitudes enormes pero transforma el parque después del anochecer. Los terrenos del parque están abiertos las 24 horas, aunque pasear de noche lejos de los senderos iluminados no es lo interesante: los museos y jardines son el atractivo principal, y esos mantienen horario diurno.
 
 ## Cómo visitarlo como un local
 
-No intentes ver todo el parque en una sola visita: los locales lo tratan como un patio trasero rotativo, volviendo por un museo o jardín a la vez en lugar de hacer una sola jornada maratónica.
+No intentes ver todo el parque en una sola visita. Los locales lo tratan como el patio de su casa y vuelven para visitar un museo o jardín distinto cada vez, en lugar de hacer una sola jornada maratónica.
 
-- Si las estructuras de estacionamiento de pago están llenas, sáltatelas; hay estacionamiento gratuito en la calle a lo largo de Presidents Way y cerca del Organ Pavilion, solo que implica caminar un poco más.
+- Los estacionamientos del propio parque son gratuitos. Si están llenos, prueba a estacionar en la calle a lo largo de Presidents Way o cerca del Organ Pavilion. Solo tendrás que caminar un poco más para llegar.
 - La mayoría de los museos aceptan solo tarjeta para las entradas; el efectivo todavía sirve para los food trucks y las propinas de los artistas callejeros.
-- La rotación gratuita de los martes (distintos museos eximen del pago en distintos martes de cada mes) es un verdadero ahorro para los locales; revisa el calendario vigente antes de visitar.
+- El programa de entrada gratuita de los martes está dirigido a los residentes de la ciudad y el condado de San Diego, al personal militar en servicio activo y a sus dependientes. Los museos se turnan según el martes del mes. Revisa el calendario vigente antes de visitar.
 - El error más común de los turistas es combinar el zoológico y los museos en un mismo día. Elige uno y guarda el otro para una próxima visita.
 - Para almorzar, el restaurante Panama 66, detrás del museo de arte, tiene un patio tranquilo, sin el tránsito peatonal del Prado.

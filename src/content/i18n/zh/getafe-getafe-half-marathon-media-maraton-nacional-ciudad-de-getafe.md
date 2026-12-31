@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: getafe-getafe-half-marathon-media-maraton-nacional-ciudad-de-getafe
-srcHash: '9ac1f5aed2cc'
+srcHash: 'd3958f638502'
 title: 赫塔费半程马拉松（Media Maratón Nacional Ciudad de Getafe）：比赛日期、报名与场地（赫塔费）
 description: 赫塔费半程马拉松（Media Maratón Nacional Ciudad de Getafe）是一场21.097公里的公路赛，举办地赫塔费紧邻马德里南侧。
 quickAnswer: 赫塔费半程马拉松（Media Maratón Nacional Ciudad de Getafe）是一场21.097公里的公路赛，举办地赫塔费紧邻马德里南侧。第27届的比赛日期为2027年1月31日（星期日），上午10:30在胡安·德波旁大道（Avenida Juan de Borbón）鸣枪，起点紧挨胡安·德拉谢尔瓦体育场（Estadio Juan de la Cierva）。从马德里出发的跑者大多搭乘近郊铁路C-4线或地铁12号线前往。
@@ -22,7 +22,7 @@ faq:
 
 这场比赛的主人是赫塔费，而不是马德里。赫塔费是一座独立建制的城市，距离太阳门（Puerta del Sol）约13公里，位于其正南方。城里有大学校区、空中客车工厂和一座主教座堂，还有一支西甲球队。
 
-在当地，这场半程马拉松早已是深入人心的传统赛事。第27届比赛有两个名字：本地通常称之为Media Maratón Nacional Ciudad de Getafe，也有部分赛事列表写作Media Maratón Internacional Ciudad de Getafe。两个名字指的是同一场比赛，距离均为标准半马。
+在当地，这场半程马拉松早已是深入人心的传统赛事。第27届比赛有两个名字：当地称之为Media Maratón Nacional Ciudad de Getafe，也称Media Maratón Internacional Ciudad de Getafe。两个名字指的是同一场比赛，距离均为标准半马。
 
 ## 2027年赛事：日期、起点与距离
 
@@ -35,7 +35,7 @@ faq:
 - **起点**：胡安·德波旁大道（Avenida Juan de Borbón）
 - **赛事大本营**：胡安·德拉谢尔瓦体育场（Estadio Juan de la Cierva）
 
-本文不列报名费。具体金额以及领取号码布的安排都公布在赛事的报名页面上。号码布领取在西班牙语里叫*recogida de dorsales*，搜索时用这个词即可。
+参赛者须在比赛当天年满18周岁。报名截止时间为2027年1月26日零时，若报名人数提前达到6,000人，则报满即止。号码布领取在西班牙语里叫*recogida de dorsales*，搜索时用这个词即可。领取地点为费利佩·雷耶斯体育馆（Pabellón Felipe Reyes，Avenida de España 63），时间为1月29日和30日上午10点至晚上8点。1月31日仅限居住在马德里自治区以外的跑者领取，时间为上午8:15至10点，地点为胡安·德拉谢尔瓦综合体育中心（Polideportivo Juan de la Cierva）。领取时须出示报名确认单或国民身份证。
 
 ## 胡安·德拉谢尔瓦体育场与胡安·德波旁大道起点
 

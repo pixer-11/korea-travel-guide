@@ -101,7 +101,7 @@ faq:
       Nikolaikirche are all a few minutes away on foot.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-06'
+updatedDate: '2026-12-31'
 ---
 
 ## A town hall that fills one whole side
@@ -116,7 +116,7 @@ Turn a slow circle from the centre and each side gives you a different century. 
 
 - **East:** the Altes Rathaus and its arcades.
 - **North:** the Alte Waage, the old weigh house, rebuilt after wartime damage.
-- **South:** the Königshaus, with its corner oriel, where Saxon rulers stayed when visiting.
+- **South:** the Königshaus, with its three-storey wooden oriel in the centre of the market-facing façade, where Saxon rulers stayed when visiting.
 - **Behind the town hall:** the Naschmarkt, with the Baroque Alte Börse and a statue of the young Goethe.
 
 ## Getting there without a map

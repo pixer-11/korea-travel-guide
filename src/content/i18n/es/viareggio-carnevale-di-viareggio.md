@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: viareggio-carnevale-di-viareggio
-srcHash: 'd6b9765dd83f'
+srcHash: 'ad1651a6f5c9'
 title: 'Carnevale di Viareggio: fechas, entradas y lugar (Viareggio)'
 description: La 154.ª edición del Carnevale di Viareggio abarca del 30 de enero al 20 de febrero de 2027. Su programa incluye seis desfiles de carrozas por el paseo marítimo de los Viali a Mare, en Viareggio.
 quickAnswer: Las fechas del Carnevale di Viareggio 2027, que llega a su 154.ª edición, son del 30 de enero al 20 de febrero de 2027. Durante ese periodo recorren el paseo marítimo de los Viali a Mare, en Viareggio, seis desfiles de carrozas, que tienen lugar el 30 de enero y el 4, 7, 9, 14 y 20 de febrero. Empiezan entre las 15:00 y las 17:00 y duran unas tres horas. Las entradas se venden en carnevaleviareggio.vivaticket.it y, el mismo día, en los accesos.
@@ -28,7 +28,7 @@ Las carrozas son de *cartapesta*, un papel maché que se extiende sobre armazone
 
 La 154.ª edición abarca del 30 de enero al 20 de febrero de 2027. Dentro de ese periodo se suceden seis Corsi Mascherati, los desfiles de carrozas gigantes:
 
-- Sábado 30 de enero, 16:00: desfile inaugural, con fuegos artificiales al final
+- Sábado 30 de enero, 16:00: desfile inaugural
 - Jueves 4 de febrero, 17:00: desfile al anochecer
 - Domingo 7 de febrero, 15:00
 - Martes 9 de febrero, 15:00
@@ -45,7 +45,7 @@ Las carrozas nacen en la Cittadella del Carnevale, un anillo de grandes naves ta
 
 ## Entradas en Vivaticket
 
-Los días de desfile, el circuito queda vallado y para acceder hace falta entrada. Las entradas se venden por internet en carnevaleviareggio.vivaticket.it y, el mismo día, en las taquillas de los accesos. La entrada normal vale para un solo desfile, en la fecha elegida al comprarla. Los asientos de las gradas se pagan aparte, y los niños de hasta 1,20 m de altura entran gratis.
+Los días de desfile, el circuito queda vallado y para acceder hace falta entrada. Las entradas se venden por internet en carnevaleviareggio.vivaticket.it y, el mismo día, en las taquillas de los accesos. La entrada normal vale para un solo desfile, en la fecha elegida al comprarla. Para volver a entrar después de salir, hacen falta una ficha de reentrada y la entrada válida. Los asientos de las gradas se pagan aparte, y los niños de hasta 1,20 m de altura entran gratis.
 
 La entrada general permite recorrer el circuito siguiendo a las carrozas. Un asiento en las gradas, en cambio, ofrece una vista fija, algo que se agradece más en las abarrotadas jornadas de fin de semana. Las familias con niños pequeños suelen optar por las gradas para que los pequeños no se queden entre las rodillas de la multitud.
 

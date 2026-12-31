@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: veracruz-medio-maraton-puerto-de-veracruz
-srcHash: '3d0fde3607eb'
+srcHash: '377f698f5f2c'
 title: 'Medio Maratón Puerto de Veracruz: fechas, inscripciones y sede (Veracruz)'
 description: La 21.ª edición del Medio Maratón Puerto de Veracruz tiene como fecha el domingo 24 de enero de 2027. La salida es a las 6:00am en el Bulevar Ávila Camacho, frente al Hotel Costa Verde, en Boca del Río.
 quickAnswer: La 21.ª edición del Medio Maratón Puerto de Veracruz tiene como fecha el domingo 24 de enero de 2027. La salida es a las 6:00am en el Bulevar Ávila Camacho, frente al Hotel Costa Verde, en Boca del Río. El recorrido de 21.1 km atraviesa Boca del Río y Veracruz, y la meta está en la Universidad Veracruzana. Los datos de inscripción y del paquete del corredor los proporciona el comité organizador, no los revendedores.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Qué fecha y hora de salida tiene el Medio Maratón Puerto de Veracruz 2027?
     a: La fecha de la 21.ª edición es el domingo 24 de enero de 2027, con salida a las 6:00am, antes del amanecer.
   - q: ¿Dónde están la salida y la meta?
-    a: La salida está en el Bulevar Ávila Camacho, frente al Hotel Costa Verde, en Boca del Río. La meta se encuentra en la Universidad Veracruzana, y el recorrido pasa por Boca del Río y Veracruz.
+    a: La salida está en el Bulevar Ávila Camacho, frente al Hotel Costa Verde, en Boca del Río. La meta se encuentra en la Facultad de Educación Física de la Universidad Veracruzana, y el recorrido pasa por Boca del Río y Veracruz.
   - q: ¿Dónde suelen alojarse los corredores?
     a: La mayoría se hospeda en la zona hotelera de Boca del Río, a lo largo del Bulevar Ávila Camacho, para llegar caminando a la salida de las 6:00am. Para quedarse más días después de la carrera, el centro histórico de Veracruz resulta más adecuado.
   - q: ¿Qué clima cabe esperar en una carrera de enero en Veracruz?
@@ -33,7 +33,7 @@ El Bulevar Ávila Camacho es la avenida costera que enlaza ambas ciudades. Discu
 - **Salida:** Bulevar Ávila Camacho, frente al Hotel Costa Verde, Boca del Río
 - **Disparo de salida:** 6:00am
 - **Distancia:** medio maratón, 21.1 km
-- **Meta:** Universidad Veracruzana
+- **Meta:** Facultad de Educación Física de la Universidad Veracruzana
 - **Recorrido:** por Boca del Río y Veracruz
 
 ## Correr en temporada de nortes
@@ -46,7 +46,7 @@ Quienes vienen del altiplano, ya sea de la Ciudad de México, de Puebla o de Xal
 
 ## Así transcurre la mañana de carrera en el bulevar
 
-Las carreras de ruta mexicanas de este tamaño siguen un ritmo conocido. En los días previos, cada corredor recoge su paquete en una expo o en un punto de entrega; normalmente incluye el número con chip de cronometraje y una playera conmemorativa. Nadie reparte números en la salida al amanecer. El comité organizador publica la información sobre inscripciones y entrega de paquetes en sus propios canales, y los números comprados a revendedores informales no son inscripciones válidas.
+Las carreras de ruta mexicanas de este tamaño siguen un ritmo conocido. Los corredores deben tener al menos 18 años cumplidos el día de la carrera. El cierre de las inscripciones ordinarias es el viernes 22 de enero de 2027 a las 2:00pm, o antes si se agota el cupo. La entrega de paquetes es el sábado 23 de enero, de 9:00am a 6:00pm, previa presentación de una identificación oficial y una carta de exoneración firmada. Nadie reparte números en la salida al amanecer. El comité organizador publica la información sobre inscripciones y entrega de paquetes en sus propios canales, y los números comprados a revendedores informales no son inscripciones válidas.
 
 Ese mismo día, la mayoría de los corredores llega caminando desde los hoteles de Boca del Río o en taxi. Con un disparo de salida a las 6:00am sobre una avenida costera principal, el bulevar queda reservado para la carrera y no para los coches. Los corrales se forman en la penumbra a lo largo del malecón, y el calentamiento se hace sobre el pavimento salpicado de arena y en las calles laterales.
 

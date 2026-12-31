@@ -32,7 +32,7 @@ faq:
   - q: What is the nearest station to Zepp KL?
     a: Hang Tuah station, which serves the LRT Ampang and Sri Petaling lines and the KL Monorail. A covered walkway runs from the station towards the Bukit Bintang City Centre complex.
   - q: Where are tickets and door times published?
-    a: The show's promoter and its ticketing partner list the ticket categories, door times and entry terms on their ticketing pages.
+    a: The show's promoter and its ticketing partner list the ticket categories, door times and entry terms on their ticketing pages. The standing zone is for people aged 14 or over and/or at least 150 cm tall.
   - q: Where can I eat before the concert?
     a: The LaLaport mall in the same Bukit Bintang City Centre development has a food court and restaurants next to Zepp KL. For a late supper afterwards, many fans head to Jalan Alor in Bukit Bintang.
   - q: How do people get home after the show?
@@ -42,7 +42,7 @@ draft: false
 eventOrganizer:
   name: Live Nation Malaysia
   url: https://www.livenation.my/event/blue-25th-anniversary-tour-kuala-lumpur-tickets-edp1630573
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 eventOffers:
   url: https://www.livenation.my/event/blue-25th-anniversary-tour-kuala-lumpur-tickets-edp1630573
 ---
@@ -51,7 +51,7 @@ eventOffers:
 
 The Kuala Lumpur show is on Sunday, 24 January 2027. The venue is Zepp KL, a purpose-built live hall in the Bukit Bintang City Centre development on Jalan Hang Tuah.
 
-The night has history behind it. It was originally scheduled for 9 February 2026 and was then rescheduled to the January 2027 date. The promoter's announcements and the ticketing pages carry the door times and ticket categories, and that information sits with them rather than here.
+The night has history behind it. It was originally scheduled for 9 February 2026 and was then rescheduled to the January 2027 date. Anyone with a ticket for the original date should keep it for the rescheduled concert. GoLive Asia is the authorised ticket seller, and its page and the promoter's announcements carry the door times and ticket categories.
 
 ## Twenty-five years of Blue
 
@@ -68,7 +68,7 @@ Blue have always had a strong following in Southeast Asia, and "Breathe Easy" is
 
 ## Inside Zepp KL
 
-Zepp is a Japanese chain of live houses, and the Kuala Lumpur hall follows the brand's model. You get a wide stage facing a flat floor, a raked upper level behind it, and a bar counter near the entrance. It is a mid-sized room, far closer to the stage than an arena show.
+Zepp is a Japanese chain of live houses, and the Kuala Lumpur hall follows the brand's model. You get a wide stage facing a flat floor, a raked upper level behind it, and a bar counter near the entrance. It is a mid-sized room, so you are much closer to the stage than at an arena show.
 
 That scale suits a band like Blue. Four voices and close harmony carry well in a hall built for amplified sound rather than sport. Even from the back, the faces on stage stay readable without the big screens arenas depend on.
 

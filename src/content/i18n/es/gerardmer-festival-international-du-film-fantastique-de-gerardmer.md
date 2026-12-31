@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: gerardmer-festival-international-du-film-fantastique-de-gerardmer
-srcHash: 'd1f0d97deed6'
+srcHash: '9aa3389713e2'
 title: 'Festival International du Film Fantastique de Gérardmer: fechas, entradas y sedes (Gérardmer)'
 description: Las fechas de la 34.ª edición del Festival International du Film Fantastique de Gérardmer, la de 2027, son del martes 26 al domingo 31 de enero, en Gérardmer, una localidad a orillas de un lago en los Vosgos franceses.
 quickAnswer: Las fechas de la 34.ª edición del Festival International du Film Fantastique de Gérardmer, la de 2027, son del martes 26 al domingo 31 de enero, en Gérardmer, una localidad a orillas de un lago en los Vosgos franceses. Las ceremonias de apertura y de entrega de premios tienen como escenario el Espace LAC. Las proyecciones ocupan además el Cinéma du Casino, la MCL y el Paradiso. El organizador publica las entradas y la programación en festival-gerardmer.com.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Dónde son las proyecciones y las ceremonias?
     a: Las ceremonias de apertura y de entrega de premios tienen lugar en el Espace LAC. El resto de las proyecciones se reparten entre el Cinéma du Casino, la MCL y el Paradiso, todos en el centro de Gérardmer.
   - q: ¿Dónde se publican las entradas y la programación?
-    a: El organizador publica en festival-gerardmer.com las modalidades de entrada, el horario de proyecciones y la selección oficial a concurso.
+    a: El organizador publica en festival-gerardmer.com las modalidades de entrada, el horario de proyecciones y la selección oficial a concurso. El pase no garantiza la reserva y sus titulares pueden reservar sesiones a partir de las 8:00 del viernes 22 de enero.
   - q: ¿Cómo se llega a Gérardmer sin coche?
     a: La localidad no tiene estación. Hay que tomar el tren hasta Remiremont o Saint-Dié-des-Vosges y, desde allí, un autobús que sube hasta Gérardmer.
   - q: ¿Se proyectan las películas en inglés?
@@ -28,7 +28,7 @@ En los años noventa, el festival recogió el testigo del antiguo festival de Av
 
 La programación se reparte entre cuatro sedes, todas en el centro y a poca distancia a pie unas de otras:
 
-- **Espace LAC**: es la sala principal y acoge tanto la ceremonia de apertura como la de entrega de premios.
+- **Espace LAC**: es la sala principal y la sede tanto de la ceremonia de apertura del martes 26 de enero como de la entrega de premios del sábado 30 de enero. Solo una invitación garantiza el acceso a cualquiera de las dos ceremonias. Ninguna admite reservas ordinarias, pero, si quedan plazas, los titulares de pases que den acceso a la ceremonia y quienes compren la entrada en taquilla pueden probar suerte en la cola de última hora.
 - **Cinéma du Casino**: junto al paseo del lago.
 - **MCL** (Maison de la Culture et des Loisirs).
 - **Paradiso**: el cine de la localidad.
@@ -39,7 +39,7 @@ El organizador publica en festival-gerardmer.com la parrilla de proyecciones, la
 
 Las colas se forman ante las salas a temperaturas bajo cero y, con frecuencia, sobre nieve compacta. Los habituales suelen vestirse como para ir a esquiar más que para ir al cine: botas con buena suela, gorro, guantes y un termo en la mano.
 
-- Ante las proyecciones más destacadas de la competición, el público suele hacer cola con bastante antelación, porque las butacas se agotan enseguida.
+- Los titulares de un pase pueden reservar sesiones a partir de las 8:00 del viernes 22 de enero. Sin reserva, se puede hacer cola para optar a las butacas que queden libres. Las plazas reservadas solo se garantizan hasta cinco minutos antes del inicio de la proyección.
 - Es normal aplaudir durante los créditos finales. Cuando el equipo de la película está presente, a menudo hay después un coloquio en francés.
 - En la localidad, los visitantes suelen pagar con tarjeta, y los cafés del lago también la aceptan.
 - *Séance* significa sesión y *complet*, completo. En francés, el evento se conoce a menudo simplemente como «le festival de Gérardmer».
@@ -57,4 +57,4 @@ Los huecos de la programación se llenan con facilidad:
 - **Lago de Longemer** (Lac de Longemer): un lago más tranquilo, a pocos kilómetros al este.
 - **Saut des Cuves**: una cascada en la carretera hacia el Col de la Schlucht que en enero suele estar helada.
 
-La mayoría de los asistentes se quedan al menos tres días, tiempo suficiente para ver las películas a concurso y dedicar una mañana al lago. Los aficionados que vienen los seis días, del 26 al 31 de enero, viven el festival completo, desde la noche inaugural hasta la entrega de premios en el Espace LAC.
+La mayoría de los asistentes se quedan al menos tres días, tiempo suficiente para ver las películas a concurso y dedicar una mañana al lago. Los seis días del 26 al 31 de enero abarcan todo el festival, desde la noche inaugural hasta las últimas proyecciones. La entrega de premios en el Espace LAC es el sábado 30 de enero, un día antes de que termine el festival.

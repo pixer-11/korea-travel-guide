@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: montreal-saint-joseph-s-oratory-of-mount-royal
-srcHash: 'ce093a018662'
+srcHash: '3a19444bacaf'
 title: 'Oratorio de San José del Monte Real: guía de viaje de Montreal'
 description: En la ladera noroeste del Monte Real, dentro del barrio montrealés de Côte-des-Neiges, se alza el Oratorio de San José, a poca distancia a pie de la estación de metro Côte-des-Neiges, en la línea azul. Con una valoración de 4.8★ (25,992 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
-quickAnswer: En la ladera noroeste del Monte Real, dentro del barrio montrealés de Côte-des-Neiges, se alza el Oratorio de San José, a poca distancia a pie de la estación de metro Côte-des-Neiges, en la línea azul. Reserve entre dos y tres horas para recorrer la basílica, la Capilla Votiva con la tumba del hermano André y los jardines del Vía Crucis. Las horas más tranquilas suelen ser de 7am–10am entre semana y de 7am–9am los fines de semana. La mayor afluencia se concentra los fines de semana de 10am–8pm.
+quickAnswer: En la ladera noroeste del Monte Real, dentro del barrio montrealés de Côte-des-Neiges, se alza el Oratorio de San José, a poca distancia a pie de la estación de metro Côte-des-Neiges, en la línea azul. Reserve entre dos y tres horas para recorrer la basílica, la Capilla Votiva, la cercana tumba del hermano André y los jardines del Vía Crucis, abiertos del 1 de mayo al Día de Acción de Gracias de Canadá. Las horas más tranquilas suelen ser de 7am–10am entre semana y de 7am–9am los fines de semana. La mayor afluencia se concentra los fines de semana de 10am–8pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Oratorio de San José?
     a: Lo habitual es que haya más calma de 7am–10am entre semana y de 7am–9am los fines de semana. Conviene evitar los sábados y domingos entre las 10am y las 8pm, la franja de mayor afluencia.
   - q: ¿Cómo se llega al Oratorio de San José en metro?
     a: Tome la línea azul (línea 5) hasta la estación Côte-des-Neiges. Desde allí, el número 3800 queda a unos diez minutos a pie en dirección oeste por el Chemin Queen Mary.
   - q: ¿Cuánto tiempo conviene dedicar al Oratorio?
-    a: Para ver la basílica, la Iglesia de la Cripta, la Capilla Votiva, la capilla original del hermano André y los jardines del Vía Crucis, calcule entre dos y tres horas. Si piensa asistir a misa o a un concierto de órgano, necesitará más tiempo.
+    a: Para ver la basílica, la Iglesia de la Cripta, la Capilla Votiva, la capilla original del hermano André y, del 1 de mayo al Día de Acción de Gracias de Canadá, los jardines del Vía Crucis, calcule entre dos y tres horas. Si piensa asistir a misa o a un concierto de órgano, necesitará más tiempo.
   - q: ¿Es obligatorio subir todas las escaleras?
     a: No. Dentro de los edificios hay ascensores que comunican los distintos niveles, y el recinto dispone de aparcamiento. La escalera central de madera está reservada a los peregrinos que la suben de rodillas.
   - q: ¿Qué más se puede visitar en los alrededores?
@@ -47,7 +47,7 @@ Bajo la basílica se encuentra la Iglesia de la Cripta, una sala más baja y aco
 
 La mayoría de los visitantes pasa por alto los jardines, y es un error. Detrás de la basílica, y por encima de ella, un sendero asciende entre los árboles y va dejando atrás las estaciones del Vía Crucis, esculpidas a tamaño natural. Los grupos de figuras de piedra blanca y mosaico se reparten entre céspedes y parterres de flores.
 
-Algunos tramos del camino son empinados y, a medida que se sube, la vista se abre hacia el norte de la ciudad. En verano es el rincón más fresco y tranquilo del recinto. En invierno, compruebe que el sendero esté abierto antes de emprender la subida. Para recorrerlo sin prisas, calcule entre 30–45 minutos.
+Algunos tramos del camino son empinados y, a medida que se sube, la vista se abre hacia el norte de la ciudad. En verano es el rincón más fresco y tranquilo del recinto. Los jardines abren del 1 de mayo al Día de Acción de Gracias de Canadá y permanecen cerrados todo el invierno. Para recorrerlo sin prisas, calcule entre 30–45 minutos.
 
 ## Cómo llegar a Côte-des-Neiges
 
@@ -57,7 +57,7 @@ Quienes vayan en coche disponen de aparcamiento en el propio recinto. Si prefier
 
 ## Cómo esquivar las aglomeraciones del fin de semana
 
-El Oratorio abre todos los días de 6:30am a 9pm. El horario puede variar a lo largo del año y en torno a las festividades religiosas. En la web oficial figuran los horarios vigentes y los de las misas.
+El Oratorio abre todos los días de 6:30am a 9pm, pero las puertas se cierran a las 8:50pm. El horario puede variar a lo largo del año y en torno a las festividades religiosas. En la web oficial figuran los horarios vigentes y los de las misas.
 
 Las horas de mayor calma suelen ser de 7am a 10am entre semana y de 7am a 9am los fines de semana. Procure no llegar entre las 10am y las 8pm un sábado o un domingo, cuando autocares de excursiones, familias y fieles que acuden a misa coinciden en las mismas escaleras. A primera hora de la mañana, además, la luz sobre la fachada y sobre la ciudad a sus pies suele ser más suave.
 

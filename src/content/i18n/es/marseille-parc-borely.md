@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: marseille-parc-borely
-srcHash: '8c9771099842'
+srcHash: 'a94bc70a4f4b'
 title: 'Parc Borély: guía de viaje de Marsella (4,5★)'
 description: 'El Parc Borély se encuentra al sur del centro de Marsella, en el distrito 8, entre las playas del Prado y el río Huveaune, y su entrada es gratuita todos los días de 6:30 a 21:00. 4,5★ (14.300 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Parc Borély se encuentra al sur del centro de Marsella, en el distrito 8, entre las playas del Prado y el río Huveaune, y su entrada es gratuita todos los días de 6:30 a 21:00. Merece la pena visitarlo por su château del siglo XVIII, su jardín francés clásico con rosaledas y fuentes, y su lago, donde se pueden alquilar botes de remo. Los fines de semana se llena mucho, así que si quiere tener los caminos para usted solo, lo mejor es ir entre las 7:00 y las 9:00.
@@ -9,13 +9,13 @@ faq:
   - q: ¿Es gratis visitar el Parc Borély?
     a: Sí, la entrada a los terrenos del parque, los jardines y el exterior del château es gratuita. Solo hay que pagar por extras como el alquiler de botes en el lago.
   - q: ¿Cuál es el horario de apertura?
-    a: El parque abre todos los días de 6:30 a 21:00, sin diferencia entre días laborables y fines de semana.
+    a: El parque abre todos los días de 6:30 a 21:00, sin diferencia entre días laborables y fines de semana. El jardín botánico cierra los lunes y abre a mediodía de martes a viernes y a las 10:00 los fines de semana y festivos. Cierra a las 17:30 de octubre a marzo y a las 19:00 de abril a septiembre.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Las mañanas entre semana, entre las 7:00 y las 10:00, son las más tranquilas. Los fines de semana esa ventana de calma es más corta, aproximadamente de 7:00 a 9:00, antes de que aumente la afluencia a partir de las 10:00.
   - q: ¿Cómo llegar al Parc Borély sin coche?
     a: La línea de tranvía 3 y varias líneas de autobús paran cerca del parque, y la parada Rond-Point du Prado conecta con el metro de Marsella si se viene desde el centro de la ciudad.
   - q: ¿Cuánto tiempo hay que reservar para la visita?
-    a: Un recorrido tranquilo por el jardín francés, el lago y el jardín botánico lleva unos 90 minutos; hay que añadir más tiempo si se alquila un bote o se hace una parada en la cafetería junto al lago.
+    a: Un recorrido tranquilo por el jardín francés, el lago y el jardín botánico lleva unos 90 minutos. Añada más tiempo si alquila un bote o hace una parada en la cafetería junto al lago. Reserve con antelación la visita al jardín botánico y muestre en la entrada el código QR del correo de confirmación.
   - q: ¿Qué más hay cerca?
     a: Las playas del Prado están a un corto paseo, lo que permite combinar fácilmente una mañana en el parque con una tarde junto al mar.
 ---
@@ -26,19 +26,17 @@ El Parc Borély fue en su día una finca privada construida en torno a un châte
 
 El parque se fue ampliando a su alrededor a lo largo del siglo siguiente, hasta incorporar un jardín paisajista de estilo inglés, un jardín francés clásico, un jardín botánico y un hipódromo. Esa mezcla de estilos sigue siendo hoy el gran atractivo de la visita: en apenas unos cientos de metros se pasa de la simetría recortada a senderos más libres y arbolados.
 
-Con una puntuación de 4,5 estrellas en más de 14.000 reseñas, es uno de los espacios verdes mejor valorados de la ciudad de forma constante, y también uno de los más visitados.
-
 ## El jardín francés y el lago
 
 El elemento central es el jardín francés clásico, situado justo detrás del château: parterres geométricos, senderos de grava trazados en línea recta y una gran fuente que da unidad a toda la composición. Varios de los parterres están bordeados de rosales, que suelen florecer desde mayo hasta principios de otoño.
 
 Debajo del jardín se encuentra el lago artificial, el otro gran atractivo del parque. En sus orillas se pueden alquilar por horas patines acuáticos y botes de remo, y los plátanos centenarios que las bordean ofrecen una sombra ideal para sentarse cuando los caminos de grava se calientan demasiado al mediodía.
 
-El jardín botánico, situado a un lado, alberga una colección más pequeña pero más densa: especies mediterráneas, una pequeña zona de invernadero y ejemplares arbóreos etiquetados, perfectos para quien quiera detenerse a leer los carteles con calma.
+El jardín botánico, situado a un lado, reúne en un espacio más reducido una nutrida colección de especies mediterráneas, una pequeña zona de invernadero y ejemplares arbóreos etiquetados, perfectos para quien quiera detenerse a leer los carteles con calma. Reserve una fecha en el calendario de reservas del Ayuntamiento y muestre en la entrada el código QR del correo de confirmación. El jardín cierra los lunes y abre a mediodía de martes a viernes y a las 10:00 los fines de semana y festivos. Cierra a las 17:30 de octubre a marzo y a las 19:00 de abril a septiembre.
 
 ## Cuándo ir si busca tranquilidad
 
-Este es un parque muy concurrido, no un secreto tranquilo de barrio, y los datos de afluencia lo confirman con claridad. Los fines de semana entre las 10:00 y las 19:00 son, con diferencia, el tramo horario de mayor actividad, con familias, corredores y grupos de pícnic ocupando los céspedes y los caminos junto al lago.
+Es un parque muy popular, sobre todo los fines de semana. Los fines de semana entre las 10:00 y las 19:00 son, con diferencia, el tramo horario de mayor actividad, con familias, corredores y grupos de pícnic ocupando los céspedes y los caminos junto al lago.
 
 Si busca encontrar el parque casi vacío, las mañanas entre semana de 7:00 a 10:00 son el momento más tranquilo. Los fines de semana esa ventana de calma se reduce a entre las 7:00 y las 9:00, así que si un sábado es su única opción, conviene llegar justo a la apertura.
 

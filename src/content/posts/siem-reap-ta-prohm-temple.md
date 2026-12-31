@@ -63,7 +63,7 @@ faq:
     a: It's about a 20-minute tuk-tuk or car ride from central Siem Reap; most visitors combine it with Angkor Thom and Angkor Wat in one trip.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-25'
+updatedDate: '2026-12-31'
 ---
 
 ## Why Ta Prohm stops you mid-step
@@ -78,7 +78,7 @@ Built in 1186 under King Jayavarman VII as a Buddhist monastery and university, 
 
 Ta Prohm sits inside the Angkor Archaeological Park, about a 20-minute tuk-tuk ride from central Siem Reap. Most visitors hire a tuk-tuk or car with driver for a half-day or full-day Angkor circuit, since Ta Prohm pairs naturally with Angkor Thom and Angkor Wat.
 
-You'll need the standard Angkor Pass (bought at the official ticket office on the road toward the temples, not at Ta Prohm itself). A passport photo is taken on-site for the pass. Confirm current pass prices before you go, as they do change.
+You'll need the standard Angkor Pass (bought at the official ticket office on the road toward the temples, not at Ta Prohm itself). A one-day pass needs no photo, but three-day and seven-day passes require one for identification. Children under 12 entering without a ticket may need to show a passport as proof of age. Confirm current pass prices before you go, as they do change.
 
 Ta Prohm is open daily from 7:30am to 5:30pm.
 

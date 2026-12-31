@@ -32,20 +32,21 @@ gallery:
 tags:
   - taipei
   - event
-quickAnswer: The Fifty Fifty Concert in Taipei is on January 31, 2027, at LEGACY TERA. It is the Taiwan stop of the '2026-27 FIFTY FIFTY Asia Fancon Tour [Still LoBubble]', and the tour organiser's ticketing page has the tickets, seating plan and door times. It's a fan concert rather than a standard tour show, so expect songs mixed with talk segments and fan events, in a live-house-sized room.
+quickAnswer: The Fifty Fifty Concert in Taipei is on January 31, 2027, at LEGACY TERA. It is the Taiwan stop of the '2026-27 FIFTY FIFTY Asia Fancon Tour [Still LoBubble]', and the show starts at 6pm, with assigned seating throughout. It's a fan concert rather than a standard tour show, so expect songs mixed with talk segments and fan events, in a live-house-sized room.
 faq:
   - q: When and where is the Fifty Fifty concert in Taipei?
-    a: The date is January 31, 2027, a Sunday, and the venue is LEGACY TERA in Taipei. It is a stop on the '2026-27 FIFTY FIFTY Asia Fancon Tour [Still LoBubble]'.
+    a: The show starts at 6pm on Sunday, January 31, 2027, at LEGACY TERA in Taipei. It is a stop on the '2026-27 FIFTY FIFTY Asia Fancon Tour [Still LoBubble]'.
   - q: Is this a regular concert or a fan meeting?
     a: It's a fancon, a fan concert. These usually mix live songs with talk segments, games and fan-focused moments, and they're held in mid-sized rooms like LEGACY TERA rather than arenas.
   - q: Where do I find tickets and door times?
-    a: The tour organiser's ticketing page lists ticket tiers, the seating or standing map, door times and venue rules. Many Taiwanese platforms also offer ticket pickup at 7-Eleven ibon or FamilyMart FamiPort kiosks.
+    a: Kham handles tickets, and all seats are assigned on a flat floor. The show starts at 6pm. Tickets can be collected at Hi-Life Life-ET or OK Mart OK-go kiosks.
   - q: How do I get to LEGACY TERA?
     a: Most attendees take the Taipei Metro using an EasyCard. The venue's website gives the exact address and nearest MRT exit. Last trains run around midnight, and taxis and Uber are available after the show.
   - q: What is Taipei like in late January?
     a: It's mild but often damp and drizzly, so a light waterproof layer is useful. In 2027 the show falls a week before Lunar New Year (February 6), so the city is decorated and travel is busier than usual.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## Still LoBubble lands in Taipei
@@ -60,24 +61,22 @@ LEGACY TERA is part of the LEGACY family of live venues. LEGACY's original Taipe
 
 What that means for you is proximity. A venue on this scale puts even the back rows close enough to read faces without the screens. For a format built around talking to fans, that matters.
 
-The venue's own website gives the street address, the nearest MRT exit and its rules on bags and cameras. The configuration for this show is on the organiser's seating plan, and it may be standing, seated or mixed.
+The venue's own website gives the street address, the nearest MRT exit and its rules on bags and cameras. All seats for this show are assigned on a flat floor.
 
 ## Where tickets and timings live
 
-The organiser's ticketing page carries everything that changes from show to show:
+A few details matter for this show:
 
-- ticket tiers and the seating or standing map
-- door and start times
-- any soundcheck or hi-touch add-ons attached to particular tiers
-- rules on recording, lightsticks and banners
+- Kham handles tickets and all seats are assigned
+- The show starts at 6pm
+- An admission ticket alone does not include fan benefits
+- Photography, filming, audio recording and phone livestreaming are banned inside the venue
 
-The official ticket price is listed only on the ticketing page.
+Convenience-store ticket collection runs from January 1, 2027, at Life-ET kiosks in Hi-Life and OK-go kiosks in OK Mart. Overseas buyers collecting tickets at the venue must bring their order number and the purchaser's original passport.
 
-Many Taiwanese ticketing platforms let buyers print or collect tickets at convenience-store kiosks. These are the ibon machines in 7-Eleven and FamiPort in FamilyMart. Overseas fans usually take this into account when picking a delivery method, because a kiosk pickup needs a local store visit on the trip.
+## Assigned seats and lightsticks in Taipei
 
-## Queue numbers and lightsticks: how a Taipei show night works
-
-Standing sections at Taipei live houses usually let people in by the number printed on the ticket, not by who turned up first. Staff call blocks of numbers in order, often holding up signs, and fans sort themselves into lines outside. A low number gets you close to the stage. A high number means there's no point camping out from lunchtime.
+Your assigned seat determines how close you are to the stage. Arriving early won't get you a place further forward.
 
 Fan culture here runs on small generosity. Taiwanese K-pop fans often hand out free items outside the venue before shows: photocards, stickers, slogan banners, snacks. Taking one is fine, and a thank-you (*xièxie*) is all that's expected. Fans who want the official lightstick or tour merchandise usually head for the merch line well before doors, since popular items tend to sell out at single-date stops.
 

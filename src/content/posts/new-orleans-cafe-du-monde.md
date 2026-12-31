@@ -1,9 +1,6 @@
 ---
 title: 'Cafe Du Monde: New Orleans Travel Guide'
-description: >-
-  Cafe Du Monde at 800 Decatur St in the French Quarter is New Orleans' original
-  beignet-and-chicory-coffee stand, open daily from 7:15am (until 11pm most
-  nights, midnight Friday and Saturday).
+description: Cafe Du Monde at 800 Decatur St in the French Quarter is New Orleans' original beignet-and-chicory-coffee stand, open daily from 7am until 11pm most nights, midnight Friday and Saturday.
 country: United States
 region: New Orleans
 category: trendy
@@ -18,36 +15,31 @@ gallery: []
 place:
   id: ChIJTT5Hm-ClIIYR97Y1jn7-aA0
   name: Cafe Du Monde
-  address: '800 Decatur St, New Orleans, LA 70116, USA'
+  address: 800 Decatur St, New Orleans, LA 70116, USA
   rating: 4.5
   userRatingsTotal: 46779
   priceLevel: 1
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=966301939576190711&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=966301939576190711&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 29.957604399999997
   lng: -90.0617687
   phone: +1 504-525-4544
   openingHours:
-    - 'Monday: 7:15 AM – 11:00 PM'
-    - 'Tuesday: 7:15 AM – 11:00 PM'
-    - 'Wednesday: 7:15 AM – 11:00 PM'
-    - 'Thursday: 7:15 AM – 11:00 PM'
-    - 'Friday: 7:15 AM – 12:00 AM'
-    - 'Saturday: 7:15 AM – 12:00 AM'
-    - 'Sunday: 7:15 AM – 11:00 PM'
+    - 'Monday: 7:00 AM – 11:00 PM'
+    - 'Tuesday: 7:00 AM – 11:00 PM'
+    - 'Wednesday: 7:00 AM – 11:00 PM'
+    - 'Thursday: 7:00 AM – 11:00 PM'
+    - 'Friday: 7:00 AM – 12:00 AM'
+    - 'Saturday: 7:00 AM – 12:00 AM'
+    - 'Sunday: 7:00 AM – 11:00 PM'
+  hoursSource: https://shop.cafedumonde.com/locations/
 tags:
   - new orleans
   - trendy cafe
-quickAnswer: >-
-  Cafe Du Monde at 800 Decatur St in the French Quarter is New Orleans' original
-  beignet-and-chicory-coffee stand, open daily from 7:15am (until 11pm most
-  nights, midnight Friday and Saturday). It's almost always busy, so the calmest
-  windows are right at opening or on a weekday afternoon between lunch and
-  dinner rush; expect a line most other times, especially weekend mornings.
+quickAnswer: Cafe Du Monde at 800 Decatur St in the French Quarter is New Orleans' original beignet-and-chicory-coffee stand, open daily from 7am until 11pm most nights, midnight Friday and Saturday. It's almost always busy, so the calmest windows are right at opening or on a weekday afternoon between lunch and dinner rush; expect a line most other times, especially weekend mornings.
 faq:
   - q: What are the hours at Cafe Du Monde?
-    a: It opens daily at 7:15am and closes at 11pm Sunday through Thursday, staying open until midnight on Friday and Saturday.
+    a: It opens daily at 7am and closes at 11pm Sunday through Thursday, staying open until midnight on Friday and Saturday.
   - q: What's the best time to avoid the crowds?
     a: Go right at opening on a weekday, or during the mid-afternoon lull between lunch and dinner. Weekend mornings, especially around brunch hours, bring the longest lines.
   - q: How much does it cost?
@@ -58,7 +50,7 @@ faq:
     a: No reservations are taken; it's first-come, first-served, so expect to queue during peak hours.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-23'
+updatedDate: '2026-12-31'
 ---
 ## Why go
 
@@ -68,7 +60,7 @@ It's not subtle, it's not quiet, and it's not a secret. This is one of the most 
 
 ## Getting there
 
-The cafe sits at 800 Decatur Street, right across from Jackson Square and a short walk from the St. Louis Cathedral spires that anchor most postcards of the Quarter. If you're coming from the Central Business District, the RTA Riverfront streetcar drops you at the French Market stop, a two-minute walk. On foot, it's about fifteen minutes from Canal Street through the Quarter's grid of balconies and antique shops.
+The cafe sits at 800 Decatur Street, right across from Jackson Square and a short walk from the St. Louis Cathedral spires that anchor most postcards of the Quarter. If you're coming from the Central Business District, the RTA Riverfront streetcar drops you at the Dumaine stop, a two-minute walk. On foot, it's about fifteen minutes from Canal Street through the Quarter's grid of balconies and antique shops.
 
 Rideshares and taxis can drop you at the edge of the pedestrian zone near the French Market; parking in the Quarter itself is scarce and expensive, so plan on walking the last stretch regardless of how you arrive.
 
@@ -92,6 +84,6 @@ It's loud, communal, and unapologetically touristy, but that's part of the theat
 
 ## How to visit like a local
 
-Order at the counter or let a server take it tableside, either works, and tipping in cash for table service is customary and appreciated. Payment is cash or card, though a cash tip left directly on the table is the norm even if you pay the bill by card. Because this spot is genuinely packed most hours, the smartest move is to treat the wait as part of the experience rather than fight it: grab a to-go order from the walk-up window if the sit-down line is long, and eat standing at the edge of the square instead.
+Order at the counter or let a server take your order at the table. A cash tip for table service is customary and appreciated. Payment is cash or card, though a cash tip left directly on the table is the norm even if you pay the bill by card. Because this spot is genuinely packed most hours, the smartest move is to treat the wait as part of the experience rather than fight it: grab a to-go order from the walk-up window if the sit-down line is long, and eat standing at the edge of the square instead.
 
 The rookie mistake is wearing dark clothing and leaning over the plate, sugar goes everywhere, so sit back before you bite. And don't overthink the order: beignets and café au lait is the whole ritual, not a starting point for a bigger menu exploration.

@@ -31,7 +31,7 @@ tags:
 quickAnswer: The IHF Men's Handball World Championship 2027 (Final) is at the Lanxess Arena in Cologne's Deutz district on January 31, 2027. It closes a tournament that opens on January 13 and has six German host cities. Official tickets are sold through Eventim (eventim.de), and the International Handball Federation publishes the schedule on ihf.info.
 faq:
   - q: When and where is the 2027 Men's Handball World Championship final?
-    a: The schedule lists the final for January 31, 2027, at the Lanxess Arena in Cologne's Deutz district. The full tournament covers January 13–31, 2027, across six cities in Germany.
+    a: The final is on January 31, 2027, at the Lanxess Arena in Cologne's Deutz district. Doors open at 10:30am, with matches at 11:30am, 2:30pm, 5:30pm and 8:30pm. The full tournament covers January 13–31, 2027, across six cities in Germany.
   - q: Where are official tickets sold?
     a: Official tickets are sold through Eventim on its ihf2027-m campaign page at eventim.de, which also shows prices and seating categories. The International Handball Federation publishes the match schedule on ihf.info.
   - q: How do I get to the Lanxess Arena?
@@ -42,12 +42,12 @@ faq:
     a: Yes. The 2007 World Championship final was played in the same arena, and Germany won it. The venue has also hosted the EHF Champions League FINAL4 every year since 2010.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## Cologne gets the last game
 
-Germany hosts this edition in six cities. The tournament covers January 13–31, 2027, and the schedule lists the final for January 31 at the Lanxess Arena in Cologne.
+Germany hosts this edition in six cities. The tournament covers January 13–31, 2027, and the final is on January 31 at the Lanxess Arena in Cologne. Doors open at 10:30am for four matches, with throw-offs at 11:30am, 2:30pm, 5:30pm and 8:30pm.
 
 The International Handball Federation (IHF) organises the championship and publishes the match schedule on ihf.info. Official tickets for the German edition are sold through Eventim at eventim.de, on the ihf2027-m campaign page. Prices and seating categories are listed there.
 
@@ -56,6 +56,8 @@ Cologne has staged handball's big days before. The 2007 World Championship final
 ## Inside the Lanxess Arena
 
 The arena sits on the east bank of the Rhine, in Deutz, facing the cathedral across the water. You can spot it from a distance by the huge steel arch over the roof. Locals nicknamed it the "Henkelmännchen" after an old workers' lunch tin with a carrying handle.
+
+Bags and backpacks must be no larger than A4, and suitcases aren't allowed. If you leave between matches, keep both your admission wristband and your scanned ticket for re-entry.
 
 For handball the bowl is built steeply around a single court, so even the upper tiers sit close to the action. On a championship day that means:
 

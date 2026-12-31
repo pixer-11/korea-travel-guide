@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mendoza-santuario-nuestra-senora-de-lourdes
-srcHash: '961d47d30831'
+srcHash: '51e3f95245e5'
 title: 'Santuario Nuestra Señora de Lourdes: guía de viaje de Mendoza'
 description: En El Challao, al pie de los cerros que se alzan al noroeste del centro de Mendoza, se encuentran la iglesia y la gruta de peregrinación del Santuario Nuestra Señora de Lourdes (P. Julio Valicenti 3530). Con una valoración de 4.7★ (12,654 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: En El Challao, sobre las laderas que se alzan al noroeste del centro de Mendoza, se levantan la iglesia y la gruta de peregrinación del Santuario Nuestra Señora de Lourdes, en P. Julio Valicenti 3530. El santuario suele estar más tranquilo entre semana, de 9 a. m. a 11 a. m. Durante el fin de semana conviene evitar las franjas de 10 a. m. a 2 p. m. y de 4 p. m. a 8 p. m., que son las de mayor afluencia. Consulte el horario de apertura antes de salir hacia El Challao.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Santuario Nuestra Señora de Lourdes?
     a: De lunes a viernes suele haber menos gente de 9 a. m. a 11 a. m. Si va en fin de semana, procure llegar antes de las 10 a. m. Las horas de mayor afluencia del sábado y el domingo van de 10 a. m. a 2 p. m. y de 4 p. m. a 8 p. m., así que conviene evitarlas. Compruebe a qué hora abre el santuario el día de su visita.
   - q: ¿Cómo se llega al santuario desde el centro de Mendoza?
-    a: El santuario está en P. Julio Valicenti 3530, en El Challao, al noroeste del centro. Lo más sencillo es ir en taxi o en un vehículo de aplicación. También llegan colectivos urbanos, pero el pasaje se abona con la tarjeta recargable SUBE. Antes de salir, consulte el recorrido vigente en una aplicación de transporte.
+    a: El santuario está en P. Julio Valicenti 3530, en El Challao, al noroeste del centro. Lo más sencillo es ir en taxi o en un vehículo de aplicación. Los colectivos urbanos también llegan a El Challao y puede abonar el pasaje con la tarjeta recargable SUBE, una Visa o Mastercard sin contacto o una billetera digital compatible. Antes de salir, consulte el recorrido vigente en una aplicación de transporte.
   - q: ¿Cuánto tiempo conviene dedicarle a la visita?
     a: Para recorrer la gruta y la iglesia y disfrutar de la vista bastan una o dos horas. Necesitará más tiempo si desea subir por el sendero del Vía Crucis o asistir a misa.
   - q: ¿Qué se celebra el 11 de febrero?
@@ -22,7 +22,7 @@ faq:
 
 Aquí termina la ciudad y empiezan los cerros. El Challao se encuentra justo donde se acaba la cuadrícula de calles de Mendoza, arboladas con plátanos, y comienzan a elevarse las laderas áridas y cubiertas de arbustos de la precordillera. El santuario está construido sobre esa pendiente, de modo que buena parte de la visita consiste en subir o en contemplar la ciudad desde lo alto.
 
-Su núcleo es una gruta consagrada a Nuestra Señora de Lourdes, inspirada en el santuario original de los Pirineos franceses. Encontrará hileras de velas encendidas, flores dejadas por los visitantes y un constante murmullo de oraciones. Ante todo es un lugar de devoción activa, y solo después un mirador. Figura además entre los sitios con más reseñas de los alrededores de Mendoza, lo que da una idea de la cantidad de personas que lo visitan.
+Su núcleo es una gruta consagrada a Nuestra Señora de Lourdes, inspirada en el santuario original de los Pirineos franceses. Encontrará hileras de velas encendidas, flores dejadas por los visitantes y un constante murmullo de oraciones. Ante todo es un lugar de devoción activa, y solo después un mirador.
 
 ## Qué encontrará en la ladera
 
@@ -41,7 +41,7 @@ En una o dos horas se puede recorrer todo sin prisas. Si piensa hacer el recorri
 El santuario se encuentra en El Challao, en el departamento de Las Heras, a pocos minutos en coche al noroeste del centro de Mendoza. En el mapa, introduzca la dirección P. Julio Valicenti 3530.
 
 - **Taxi o vehículo de aplicación:** es la opción más sencilla si sale del centro o de un hotel próximo a la Plaza Independencia. El último tramo del camino es en subida.
-- **Colectivo urbano:** los colectivos de Mendoza llegan hasta El Challao. El pasaje no se paga en efectivo, sino con la tarjeta recargable SUBE, por lo que deberá cargarla antes de salir. Los números de línea cambian, así que consulte el recorrido vigente en una aplicación de transporte.
+- **Colectivo urbano:** los colectivos de Mendoza llegan hasta El Challao. Puede abonar el pasaje con la tarjeta recargable SUBE, una tarjeta Visa o Mastercard de débito, crédito o prepago con tecnología sin contacto, o una billetera digital compatible. Los números de línea cambian, así que consulte el recorrido vigente en una aplicación de transporte.
 - **Coche propio:** resulta práctico si quiere combinar la visita con otras paradas en la zona de los cerros. En un fin de semana concurrido, cuente con que le costará encontrar estacionamiento.
 
 Desde la carretera hasta la parte alta del sendero, todo el trayecto es en subida. En Mendoza el sol pega fuerte y el aire es seco, de modo que lleve agua y algo con qué cubrirse la cabeza.

@@ -27,10 +27,10 @@ gallery: []
 tags:
   - mexico city
   - event
-quickAnswer: 'The Mexico City dates of Sombr: You Are the Reason Tour are January 29 and 30, 2027, the venue is Pepsi Center WTC, and Florence Road is the support act. The venue is an indoor hall inside the World Trade Center complex on Avenida Insurgentes Sur in Colonia Nápoles. The artist publishes the tour dates and ticket links on his official site.'
+quickAnswer: 'The Mexico City dates of Sombr: You Are the Reason Tour are January 29 and 30, 2027, the venue is Pepsi Center WTC, and Florence Road is the support act. The venue is an indoor hall on Dakota in Colonia Nápoles, inside the World Trade Center complex. The artist publishes the tour dates and ticket links on his official site.'
 faq:
   - q: What are the dates and venue for Sombr in Mexico City?
-    a: The dates are January 29 and January 30, 2027, and the venue for both nights is Pepsi Center WTC, inside the World Trade Center complex on Avenida Insurgentes Sur in Colonia Nápoles.
+    a: The dates are January 29 and January 30, 2027, and the venue for both nights is Pepsi Center WTC on Dakota in Colonia Nápoles, inside the World Trade Center complex. Both shows start at 9pm.
   - q: Who is the opening act?
     a: Florence Road is the support act on the You Are the Reason Tour. Their set comes before Sombr's headline set.
   - q: How do people usually get to Pepsi Center WTC?
@@ -45,12 +45,12 @@ eventVerifiedOn: '2026-12-30'
 eventOrganizer:
   name: OCESA
   url: https://www.ocesa.com.mx/todos-los-eventos/sombr-boletos-ae1552721
-updatedDate: '2026-12-30'
+updatedDate: '2026-12-31'
 eventOffers:
   url: https://www.ticketmaster.com.mx/sombr-tickets/artist/3144534?language=en-mx
 ---
 
-## Two nights on Insurgentes
+## Two nights in Nápoles
 
 The Mexico City stop covers two nights. The dates are January 29 and January 30, 2027, and Pepsi Center WTC is the venue for both nights. Florence Road is the support act on the tour.
 
@@ -60,7 +60,7 @@ A second date in a city usually means the first one filled fast. It also means f
 
 ## Inside Pepsi Center WTC
 
-Pepsi Center WTC is an indoor concert hall built into the World Trade Center Mexico City. That is the tall tower on Insurgentes Sur that has marked the skyline of the Nápoles neighbourhood for decades. The hall sits at the base of the complex, so you walk in past the tower's convention halls and parking ramps rather than across an open plaza.
+Pepsi Center WTC is an indoor concert hall on Dakota in Colonia Nápoles, built into the World Trade Center Mexico City. That is the tall tower on Insurgentes Sur that has marked the skyline of the Nápoles neighbourhood for decades. The hall sits at the base of the complex, so you walk in past the tower's convention halls and parking ramps rather than across an open plaza.
 
 The hall is mid-sized by Mexico City standards. It is bigger than a club and far smaller than the stadium-scale Palacio de los Deportes. That scale suits an artist whose songs are built on a voice and a guitar, and from most of the floor the stage is close enough to see faces.
 
@@ -74,7 +74,7 @@ Most concertgoers use ride-hailing apps such as Uber and DiDi, or the city's met
 
 ## Tickets and the running order
 
-The artist publishes the You Are the Reason Tour dates on his official site, with a link to the ticket seller for each city, Mexico City included. Ticket categories, prices and door times are printed on the seller's event page and on the ticket itself.
+The artist publishes the You Are the Reason Tour dates on his official site, with a link to the ticket seller for each city, Mexico City included. Both shows start at 9pm, and the venue usually opens its doors two hours beforehand at 7pm.
 
 The order of the night is the usual one for this kind of show:
 

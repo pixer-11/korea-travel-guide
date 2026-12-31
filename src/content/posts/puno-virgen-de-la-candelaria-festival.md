@@ -1,6 +1,6 @@
 ---
 title: 'Virgen de la Candelaria Festival: Dates, Tickets & Venue (Puno)'
-description: The 2027 dates of the Virgen de la Candelaria Festival in Puno, Peru, are January 30 to February 9, and the religious main day (Día Central) is February 2.
+description: The main dates of the Virgen de la Candelaria Festival in Puno are January 30 to February 9, 2027, and the religious main day (Día Central) is February 2.
 country: Peru
 region: Puno
 category: event
@@ -29,10 +29,10 @@ gallery:
 tags:
   - puno
   - event
-quickAnswer: The 2027 dates of the Virgen de la Candelaria Festival in Puno, Peru, are January 30 to February 9, and the religious main day (Día Central) is February 2. The ticketed dance contests are traditionally held at Estadio Enrique Torres Belón. Street parades and the procession around the Iglesia de San Juan Bautista are free, and people rent seats in the stands that line the route.
+quickAnswer: The main dates of the Virgen de la Candelaria Festival in Puno are January 30 to February 9, 2027, and the religious main day (Día Central) is February 2. The ticketed dance contests are traditionally held at Estadio Enrique Torres Belón. Street parades and the procession around the Iglesia de San Juan Bautista are free, and people rent seats in the stands that line the route.
 faq:
   - q: What are the 2027 dates for the Virgen de la Candelaria Festival in Puno?
-    a: The dates are January 30 to February 9, 2027. The religious main day (Día Central) is February 2.
+    a: The main competitions and parades run from January 30 to February 9, 2027. The religious main day (Día Central) is February 2.
   - q: Where are the dance contests held?
     a: The competitions run by the Federación Regional de Folklore y Cultura de Puno are traditionally held at Estadio Enrique Torres Belón. The masses and the procession of the Virgin are centred on the Iglesia de San Juan Bautista on Parque Pino.
   - q: Do I need a ticket to see the dancers?
@@ -43,11 +43,12 @@ faq:
     a: Puno is at roughly 3,800 metres, and January and February are the rainy season. Afternoon showers and strong sun are both common. Visitors usually carry a poncho, a hat and sunscreen, and many take their first day slowly.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## Eleven days, one feast day
 
-The 2027 dates are January 30 to February 9. The Día Central is February 2, which is Candlemas in the Catholic calendar. Puneños call the Virgin the Mamacha Candelaria. Her image stays in the Iglesia de San Juan Bautista on Parque Pino, a short walk from the Plaza de Armas and the cathedral.
+The main competitions and parades run from January 30 to February 9, 2027. The Día Central is February 2, which is Candlemas in the Catholic calendar. Puneños call the Virgin the Mamacha Candelaria. Her image stays in the Iglesia de San Juan Bautista on Parque Pino, a short walk from the Plaza de Armas and the cathedral.
 
 UNESCO added the festivity to its Intangible Cultural Heritage list in 2014. Dance is at its centre. Tens of thousands of dancers and brass-band musicians take part in two broad categories:
 
@@ -60,15 +61,15 @@ The festival is spread over three kinds of space. Each one works differently.
 
 The **Iglesia de San Juan Bautista** hosts the masses. Every February 2 the Virgin's image is carried through the surrounding streets on a flower-covered platform, with dancers going ahead of it.
 
-**Estadio Enrique Torres Belón** is the traditional venue for the competitions run by the Federación Regional de Folklore y Cultura de Puno. Groups perform one after another in front of judges. This is the ticketed part of the festival, and the federation's programme sets which category dances on which day.
+**Estadio Enrique Torres Belón** is the traditional venue for the competitions run by the Federación Regional de Folklore y Cultura de Puno. Groups perform one after another in front of judges. This is the ticketed part of the festival. The indigenous dance competitions are on January 30 and 31 and the Trajes de Luces competition is on February 7.
 
-The **city-centre streets** carry the parades in costume, and some groups dance for hours. These are free to watch from the pavement.
+The **city-centre streets** carry the Veneración parades on February 8 and 9, and some groups dance for hours. These are free to watch from the pavement.
 
 ## Seats, stands and street etiquette
 
 The stadium and the streets have separate seating systems.
 
-- **Stadium entry:** tickets cover a specific contest day. Prices appear on the federation's programme and at the stadium box office.
+- **Stadium entry:** tickets cover a specific contest day. The federation announces how stadium seats are sold. It launches the 2027 festival in Puno on January 15.
 - **Graderías:** residents and shops put up temporary stands along the parade route and rent out seats. Each stand sets and posts its own price, and payment is usually in cash in soles.
 - **Space:** the dancers need the middle of the street. Spectators who step into a troupe's column get pushed back by its organisers.
 - **Photos:** wide shots from the kerb are normal. People usually ask before taking close portraits of dancers in the autóctonas groups.

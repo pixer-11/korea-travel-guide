@@ -42,7 +42,7 @@ faq:
     a: His best-known songs include "Lemon", "Kick Back" (the Chainsaw Man opening), "Spinning Globe" from The Boy and the Heron, and "Paprika". He began as the Vocaloid producer Hachi. Only the artist decides the GHOST setlist.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-31'
 ---
 
 ## Two nights in Kallang
@@ -68,11 +68,11 @@ Only Yonezu knows which of them make the GHOST set. The catalogue gives you a se
 
 The building is the work of Japanese architect Kenzo Tange and opened in 1989. Its broad, pitched roof is a familiar shape beside the Kallang Basin. Inside, one arena bowl wraps tiered seating around a flat floor.
 
-It feels far smaller than the National Stadium next door. Even from the upper tiers, the steep rake keeps the stage in clear view. Regulars usually carry a light layer, because the air conditioning runs cold against the humidity outside.
+It feels far smaller than the National Stadium next door. Even from the upper tiers, the steep rake keeps the stage in clear view. Regulars usually carry a light layer, because the air conditioning runs cold against the humidity outside. Bags larger than 35 × 20 × 30 cm are not allowed.
 
 ## Tickets for the Singapore shows
 
-Tickets for both nights and the event schedule are published on ticketmaster.sg, the official ticket page for these shows. Ticketmaster is the authorised seller.
+Tickets for both nights and the event schedule are published on ticketmaster.sg, the official ticket page for these shows. Ticketmaster is the authorised seller. Children under six, including babies, cannot enter either show.
 
 Unofficial resale offers on social media and marketplace sites are where fans in Singapore most often lose money on high-demand arena shows. Two nights at a mid-sized arena for an artist of this profile means demand is heavy. Fans who miss out usually stick to official channels rather than gambling on strangers.
 

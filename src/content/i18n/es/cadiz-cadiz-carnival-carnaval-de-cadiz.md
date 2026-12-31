@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cadiz-cadiz-carnival-carnaval-de-cadiz
-srcHash: 'df5ddc5fd421'
+srcHash: '2940958e5ec9'
 title: 'Carnaval de Cádiz: fechas, entradas y escenario principal (Cádiz)'
 description: Las fechas de la edición de 2027 del Carnaval de Cádiz son del 4 al 14 de febrero. La fiesta llena las calles del casco antiguo y el concurso oficial de agrupaciones tiene como escenario el Gran Teatro Falla.
 quickAnswer: Las fechas de la edición de 2027 del Carnaval de Cádiz son del 4 al 14 de febrero. La fiesta llena las calles del casco antiguo y el concurso oficial de agrupaciones tiene como escenario el Gran Teatro Falla. En la calle todo es gratuito. Lo difícil es conseguir butaca en el Falla. El programa y la información sobre la venta de entradas los publica el Ayuntamiento de Cádiz, que organiza el carnaval.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuáles son las fechas del Carnaval de Cádiz 2027?
     a: Las fechas de la edición de 2027 son del 4 al 14 de febrero, un periodo que abarca dos fines de semana. El programa completo lo publica el Ayuntamiento de Cádiz.
   - q: ¿Hacen falta entradas para el Carnaval de Cádiz?
-    a: Para la calle, no. Las cabalgatas, los coros en batea y las ilegales que cantan en las esquinas son gratuitos. Solo se necesita entrada para el COAC, el concurso de agrupaciones del Gran Teatro Falla. Las localidades se venden a través del sistema que gestiona el Ayuntamiento de Cádiz.
+    a: Para la calle, no. Las cabalgatas, los coros en batea y las ilegales que cantan en las esquinas son gratuitos. Solo se necesita entrada para el COAC, el concurso de agrupaciones del Gran Teatro Falla. Las localidades se venden a través del sistema que gestiona el Ayuntamiento de Cádiz. Para las sesiones de preliminares de 2027 es obligatorio presentar el DNI junto con la entrada en la puerta.
   - q: ¿Dónde está el escenario principal?
     a: En el Gran Teatro Falla, situado en la plaza de Fragela, al noroeste del casco antiguo. El ambiente callejero se concentra en los alrededores del Mercado Central y de la plaza de la Libertad, en el barrio de la Viña y en la calle de la Palma.
   - q: ¿Cómo se llega y dónde se aloja la gente?
@@ -37,7 +37,7 @@ Todo lo demás ocurre al aire libre. Los coros cantan subidos a carros descubier
 
 ## Entradas, trenes y alojamiento
 
-Las actuaciones callejeras son gratuitas y no requieren entrada. En cambio, las localidades para las sesiones del COAC en el Falla figuran entre las más codiciadas de Andalucía, y hacerse con una para la final es famosamente complicado. El Ayuntamiento de Cádiz publica el sistema de venta y el calendario de sesiones. Muchos visitantes optan por seguir el concurso en la televisión y la radio autonómicas andaluzas y escuchar después en directo, en plena calle, a esas mismas agrupaciones.
+Las actuaciones callejeras son gratuitas y no requieren entrada. En cambio, las localidades para las sesiones del COAC en el Falla figuran entre las más codiciadas de Andalucía, y hacerse con una para la final es famosamente complicado. El Ayuntamiento de Cádiz publica el sistema de venta y el calendario de sesiones. Para las sesiones de preliminares es obligatorio presentar el DNI junto con la entrada en la puerta del teatro. Muchos visitantes optan por seguir el concurso en la televisión y la radio autonómicas andaluzas y escuchar después en directo, en plena calle, a esas mismas agrupaciones.
 
 La estación de Cádiz está en el límite del casco antiguo, y los trenes de Renfe desde Sevilla tardan menos de dos horas. Como las habitaciones del centro se agotan enseguida los fines de semana de carnaval, muchos visitantes se alojan en San Fernando, El Puerto de Santa María o Jerez y llegan en tren. En las noches de mayor afluencia suele ampliarse el horario de los servicios nocturnos.
 

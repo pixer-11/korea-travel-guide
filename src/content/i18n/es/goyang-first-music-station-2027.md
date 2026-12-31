@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: goyang-first-music-station-2027
-srcHash: '5c0fdca331cc'
+srcHash: '423af56314b6'
 title: 'First Music Station 2027: fechas, entradas y recinto (Goyang)'
 description: Las fechas de First Music Station 2027 son el 30 y el 31 de enero de 2027, y el recinto es el KINTEX, situado en el distrito de Ilsan (Goyang), en el extremo noroeste de Seúl.
-quickAnswer: Las fechas de First Music Station 2027 son el 30 y el 31 de enero de 2027. El recinto es el KINTEX, en el distrito de Ilsan (Goyang), en el extremo noroeste de Seúl. Según diversos medios, AxMxP figura entre los artistas de esas fechas. En su web oficial, la organización publica los enlaces de venta de entradas y el cartel completo. La estación más cercana al recinto es KINTEX, de la línea GTX-A.
+quickAnswer: Las fechas de First Music Station 2027 son el 30 y el 31 de enero de 2027. El recinto es el KINTEX, en el distrito de Ilsan (Goyang), en el extremo noroeste de Seúl. AxMxP figura entre los artistas confirmados del festival. En su web oficial, la organización publica los enlaces de venta de entradas y el cartel completo. La estación más cercana al recinto es KINTEX, de la línea GTX-A.
 faq:
   - q: ¿Cuándo y dónde es First Music Station 2027?
     a: Las fechas son el 30 y el 31 de enero de 2027. El recinto es el KINTEX (Korea International Exhibition Center), en el distrito de Ilsan, en Goyang, justo al noroeste de Seúl.
@@ -48,7 +48,7 @@ Al terminar un concierto, la parada de taxis situada frente al KINTEX se llena e
 
 ## Entradas y cartel
 
-La organización publica los enlaces de venta, las opciones de asiento o de pista y los precios vigentes en su web oficial y en la página de su plataforma de venta asociada.
+La organización publica los enlaces de venta y las opciones de asiento o de pista en su web oficial y en la página de su plataforma de venta asociada. La edad mínima de acceso es de siete años para ambos días.
 
 En Corea, la venta de entradas para conciertos suele hacerse a través de plataformas locales, que cuentan con versiones globales en inglés para los compradores del extranjero. Muchos eventos coreanos vinculan cada entrada al nombre de quien la compra. Es habitual que el personal de acceso pida un documento de identidad con fotografía que coincida con la reserva, por lo que los fans extranjeros suelen llevar el pasaporte original y no una fotocopia.
 

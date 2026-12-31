@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: getafe-getafe-half-marathon-media-maraton-nacional-ciudad-de-getafe
-srcHash: '9ac1f5aed2cc'
+srcHash: 'd3958f638502'
 title: ヘタフェ・ハーフマラソン（Media Maratón Nacional Ciudad de Getafe）：日程・エントリー・会場ガイド（ヘタフェ）
 description: ヘタフェ・ハーフマラソン（Media Maratón Nacional Ciudad de Getafe）は、マドリードのすぐ南に隣接する街ヘタフェで行われる21.097kmのロードレースです。
 quickAnswer: ヘタフェ・ハーフマラソン（Media Maratón Nacional Ciudad de Getafe）は、マドリードのすぐ南に隣接する街ヘタフェ（Getafe）を舞台にした21.097kmのロードレースです。第27回の日程は2027年1月31日（日）で、スタートは10:30、場所はフアン・デ・ラ・シエルバ競技場（Estadio Juan de la Cierva）脇のフアン・デ・ボルボン通り（Avenida Juan de Borbón）です。マドリード市内から向かうランナーの多くは、セルカニアスC-4線かメトロ12号線を利用します。
@@ -22,7 +22,7 @@ faq:
 
 このレースの主役はマドリードではなく、ヘタフェ（Getafe）の街です。ヘタフェはプエルタ・デル・ソル（Puerta del Sol）から南へ約13kmに位置する独立した自治体で、大学のキャンパスやエアバスの工場、大聖堂があり、ラ・リーガに所属するサッカークラブも抱えています。
 
-このハーフマラソンは、地元にすっかり根付いた恒例行事です。第27回を迎える大会には2つの名称があります。地元ではMedia Maratón Nacional Ciudad de Getafeと呼ばれていますが、Media Maratón Internacional Ciudad de Getafeと表記している案内もあります。どちらも、標準的なハーフの距離で争われる同じレースのことです。
+このハーフマラソンは、地元にすっかり根付いた恒例行事です。第27回を迎える大会には2つの名称があります。地元ではMedia Maratón Nacional Ciudad de Getafeと呼ばれ、Media Maratón Internacional Ciudad de Getafeの名でも知られています。どちらも、標準的なハーフの距離で争われる同じレースのことです。
 
 ## 2027年大会の日程・スタート・距離
 
@@ -35,7 +35,7 @@ faq:
 - **スタート地点：** フアン・デ・ボルボン通り（Avenida Juan de Borbón）
 - **大会拠点：** フアン・デ・ラ・シエルバ競技場（Estadio Juan de la Cierva）
 
-参加費はこのページには載せていません。金額やゼッケン受け取りの詳細は、大会のエントリーページに掲載されています。ゼッケン受け取りはスペイン語で*recogida de dorsales*（レコヒーダ・デ・ドルサレス）といい、探すときはこの言葉が手がかりになります。
+参加資格は大会当日に満18歳以上であることです。エントリーの締め切りは2027年1月26日0:00、または申込者が6,000人に達した時点のいずれか早い方です。ゼッケン受け取りはスペイン語で*recogida de dorsales*（レコヒーダ・デ・ドルサレス）といい、探すときはこの言葉が手がかりになります。受け取り場所はフェリペ・レイエス体育館（Pabellón Felipe Reyes、Avenida de España 63）、日時は1月29日と30日の10:00〜午後8時です。1月31日はマドリード自治州外に住むランナーに限り、8:15〜10:00にフアン・デ・ラ・シエルバ総合スポーツ施設（Polideportivo Juan de la Cierva）で受け取れます。受け取りにはエントリー確認書または国民身分証明書が必要です。
 
 ## フアン・デ・ラ・シエルバ競技場とフアン・デ・ボルボン通りのスタート
 

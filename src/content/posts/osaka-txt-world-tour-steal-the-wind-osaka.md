@@ -20,11 +20,11 @@ tags:
 quickAnswer: TXT World Tour "Steal the Wind" Osaka dates are January 30 and 31, 2027, with both shows at Kyocera Dome Osaka in the city's Nishi-ku district. TOMORROW X TOGETHER's tickets and entry rules come from the tour's Japanese organiser and ticketing channels. Most fans travel by Osaka Metro to Dome-mae Chiyozaki Station, which sits right beside the dome.
 faq:
   - q: When are TXT's "Steal the Wind" Osaka concerts?
-    a: The Osaka dates are January 30 and 31, 2027. Both shows are at Kyocera Dome Osaka.
+    a: On Saturday, January 30, 2027, doors open at 3pm and the show starts at 5pm. On Sunday, January 31, 2027, doors open at 2pm and the show starts at 4pm. Both shows are at Kyocera Dome Osaka.
   - q: Which station is closest to Kyocera Dome Osaka?
     a: Dome-mae Chiyozaki Station on the Osaka Metro Nagahori Tsurumi-ryokuchi Line sits right next to the dome. Dome-mae Station on the Hanshin Namba Line is just as close. Taisho Station on the JR Loop Line is about ten minutes away on foot.
   - q: How are tickets sold for the Japan shows?
-    a: Japanese K-pop dates usually sell through lotteries, starting with the official Japanese fan club and then moving to the major Japanese ticket platforms. The organiser publishes the ticket links and entry rules through TXT's official Japanese channels. Tickets are typically digital and tied to the buyer's ID.
+    a: Japanese K-pop dates usually sell through lotteries, starting with the official Japanese fan club and then moving to the major Japanese ticket platforms. The organiser publishes the ticket links and entry rules through TXT's official Japanese channels. Tickets from the first two Japanese MOA membership lotteries are collected at a Lawson or Ministop in Japan.
   - q: What is the weather like in Osaka in late January?
     a: It is cold. Daytime temperatures are usually in single digits Celsius and the wind is chilly, which matters for fans standing in outdoor goods queues before the show.
   - q: How long does leaving the dome take after the concert?
@@ -39,11 +39,12 @@ heroImage:
   focus:
     x: 55
     'y': 45
+updatedDate: '2026-12-31'
 ---
 
 ## Two nights under the silver roof
 
-The Osaka dates are January 30 and 31, 2027. Both nights belong to TOMORROW X TOGETHER, and the venue for each is Kyocera Dome Osaka, a domed stadium of stepped silver rings on the western side of the city.
+On Saturday, January 30, 2027, doors open at 3pm and the show starts at 5pm. On Sunday, January 31, 2027, doors open at 2pm and the show starts at 4pm. Both nights belong to TOMORROW X TOGETHER, and the venue for each is Kyocera Dome Osaka, a domed stadium of stepped silver rings on the western side of the city.
 
 This is Osaka's biggest indoor stage. On any normal week the Orix Buffaloes play baseball here. On concert nights the field fills with floor blocks, and the upper tiers climb steeply toward a roof lit by tens of thousands of lightsticks.
 
@@ -53,9 +54,11 @@ For MOA, the fandom name for TXT followers, a dome show is the top level of a Ja
 
 Japanese legs of K-pop tours follow their own ticketing system. Tickets usually go out by lottery rather than first come, first served. The official Japanese fan club runs the first rounds, and the big Japanese ticket platforms handle general rounds after that.
 
-The organiser publishes the dates, ticket links and entry rules for "Steal the Wind" through TXT's official Japanese channels.
+The organiser publishes the dates, ticket links and entry rules for "Steal the Wind" through TXT's official Japanese channels. Children under three cannot enter, and everyone aged three or older needs a ticket.
 
-At Japanese dome shows, digital tickets on a smartphone app are now the norm. Seat numbers often appear in the app only a short time before entry, and ID checks at the gate are common. The name on the ticket has to match the person holding it, so resale outside the official trade systems is a real risk.
+Tickets from the first two Japanese MOA membership lotteries are collected at a Lawson or Ministop in Japan.
+
+All premium-seat holders must complete an identity check before admission and show their Japanese MOA online membership card. Screenshots of the card are not accepted. The name on the ticket has to match the person holding it, so resale outside the official trade systems is a real risk.
 
 ## Getting to Kyocera Dome Osaka
 
@@ -88,4 +91,4 @@ After the encore, Japanese domes usually run *kisei taijō*, a staggered exit an
 
 Kyocera Dome sits close to Osaka's food districts. Dotonbori's canal-side takoyaki stands and the covered Shinsaibashi-suji arcade are a short ride east, and both stay busy well into the evening. Many fans head there after the staggered exit for a late okonomiyaki.
 
-With a spare day between or after the shows, Osaka Castle, Kuromon Market and the Umeda Sky Building are all easy to reach by Metro. Kyoto is about half an hour away by JR special rapid from Osaka Station.
+With a spare day before or after the shows, Osaka Castle, Kuromon Market and the Umeda Sky Building are all easy to reach by Metro. Kyoto is about half an hour away by JR special rapid from Osaka Station.

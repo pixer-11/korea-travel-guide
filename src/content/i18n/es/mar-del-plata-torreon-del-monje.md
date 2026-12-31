@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mar-del-plata-torreon-del-monje
-srcHash: 'a08cca07617e'
+srcHash: 'e14925e123dd'
 title: 'Torreón del Monje: guía de viaje de Mar del Plata (4.4★)'
 description: Sobre los acantilados del Paseo Jesús de Galíndez, en Mar del Plata, se alza el Torreón del Monje, una torre almenada entre las playas del Bristol y Playa Varese. Con 4.4★ (25,501 reseñas), reunimos aquí opiniones de visitantes, horarios y consejos.
 quickAnswer: Sobre los acantilados del Paseo Jesús de Galíndez, en la costa de Mar del Plata, entre las playas del Bristol y Playa Varese, se alza el Torreón del Monje, una torre de almenas. Puede visitarse para recorrer su pasarela de piedra y contemplar el mar, o bien para sentarse en su café-restaurante. Abre todos los días a las 7am; cierra a las 7pm de lunes a jueves y a las 8pm de viernes a domingo. Si busca un hueco libre junto a las barandas, lo más recomendable es ir temprano por la mañana y evitar enero y febrero.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el horario de apertura?
     a: Abre todos los días a las 7am. De lunes a jueves cierra a las 7pm, y de viernes a domingo, a las 8pm. Como los horarios pueden variar a lo largo del año, conviene consultarlos antes de ir.
   - q: ¿Se puede visitar sin comer en el restaurante?
-    a: Sí. Muchos visitantes se limitan a cruzar la pasarela, sacar fotos y pasear por la rambla costera. Los precios del café-restaurante son moderados, y tanto la carta como las tarifas están expuestas en el propio local.
+    a: Sí. Muchos visitantes se limitan a cruzar la pasarela, sacar fotos y pasear por la rambla costera. Puede consultar la carta del café-restaurante en el propio local.
   - q: ¿Cuál es el mejor momento para ir?
     a: Temprano por la mañana y fuera de la temporada alta de verano, que va de enero a febrero. Como Mar del Plata mira al este, en los meses más frescos, cuando el sol sale más tarde, es posible ver el amanecer sobre el océano en cuanto abren a las 7am.
   - q: ¿Qué más hay en los alrededores?
@@ -20,7 +20,7 @@ faq:
 
 ## Un castillo construido como mirador
 
-Parece medieval, aunque no lo es. El empresario Ernesto Tornquist mandó levantar el Torreón del Monje en 1904 como mirador privado, sobre un promontorio rocoso asomado al Atlántico. Sus almenas, su torrecilla y sus muros de piedra componen un capricho arquitectónico junto al mar. Desde hace más de un siglo, no hay marplatense que no reconozca su silueta.
+Parece medieval, aunque no lo es. El Torreón del Monje se levantó en 1904 sobre un promontorio rocoso asomado al Atlántico, como mirador encargado por el empresario Ernesto Tornquist y donado a la ciudad. Sus almenas, su torrecilla y sus muros de piedra componen un capricho arquitectónico junto al mar. Desde hace más de un siglo, no hay marplatense que no reconozca su silueta.
 
 Su nombre procede de una leyenda local sobre un monje, de la que circulan varias versiones. Para disfrutar del lugar, de todos modos, no hace falta conocerla. El atractivo salta a la vista: una torre de piedra encaramada en las rocas, el Atlántico Sur rompiendo a sus pies y, hacia el norte, toda la curva de la costa de la ciudad.
 
@@ -40,7 +40,7 @@ El final de la tarde tiene también su encanto. Con la luz a sus espaldas, la pi
 
 ## Un café con vistas: el café-restaurante
 
-Tanto en el interior como en las terrazas funciona un café-restaurante de precios moderados, con mesas orientadas al mar. Muchos lo aprovechan para hacer una pausa y tomar un café durante su paseo por la costa; otros se quedan a comer como es debido. En cualquier caso, parte de lo que se paga es el entorno, y se trata de uno de los lugares con más reseñas de toda la ciudad.
+El café-restaurante tiene mesas orientadas al mar tanto en el interior como en las terrazas. Muchos lo aprovechan para hacer una pausa y tomar un café durante su paseo por la costa; otros se quedan a comer como es debido. En cualquier caso, parte de lo que se paga es el entorno.
 
 Como la carta y los precios están expuestos en el local, conviene echarles un vistazo antes de sentarse. El edificio acoge además celebraciones, por lo que de vez en cuando algunas zonas pueden estar cerradas por algún evento privado. Si tiene especial interés en una mesa o una terraza concretas, pregunte en la entrada al llegar.
 
@@ -60,7 +60,7 @@ Aun en verano, lleve algo de abrigo. Aquí el viento sopla directamente desde el
 
 ## Paseos por la costa en ambas direcciones
 
-Lo ideal es incluir la torre dentro de un paseo. Hacia el norte, siguiendo la costa, se llega a las playas del Bristol y a los majestuosos edificios del Casino y del Hotel Provincial, que forman la rambla principal de la ciudad. Es un recorrido llano y sencillo, con el mar siempre a la derecha.
+Lo ideal es incluir la torre dentro de un paseo. Si sigue hacia el norte por la rambla costera principal de la ciudad, llegará a las playas del Bristol y a los majestuosos edificios históricos del Casino y del Hotel Provincial. Es un recorrido llano y sencillo, con el mar siempre a la derecha.
 
 Hacia el sur, la costa se vuelve más rocosa. Justo pasada la torre aparece Playa Varese, una pequeña cala resguardada entre dos escolleras que atrae a muchas familias por la calma de sus aguas. Más allá, la avenida bordea Cabo Corrientes y se dirige a Playa Grande, territorio de surfistas y de los balnearios más exclusivos.
 

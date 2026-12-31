@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: berlin-tiergarten
-srcHash: '31167bb778c4'
+srcHash: '65d54adfcf39'
 title: 'Tiergarten: guía de viaje de Berlín (4.6★)'
-description: 'El Tiergarten, el parque más grande y antiguo de Berlín, es un bosque de lagos y praderas que se extiende desde la Puerta de Brandeburgo hacia el oeste, hasta Zoologischer Garten, entre los distritos de Mitte y Tiergarten, con la Columna de la Victoria en su centro. 4.6★ (24,891 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: El Tiergarten es el parque más grande y antiguo de Berlín. Entre los distritos de Mitte y Tiergarten, este bosque de lagos y praderas se extiende desde la Puerta de Brandeburgo hacia el oeste hasta Zoologischer Garten, con la Columna de la Victoria en su centro. Abre las 24 horas. Los fines de semana conviene ir de 7am–9am, ya que de 10am–8pm los caminos y el césped se llenan de gente.
+description: 'El Tiergarten, el parque más antiguo de Berlín, es un bosque de lagos y praderas que se extiende desde la Puerta de Brandeburgo hacia el oeste, hasta Zoologischer Garten, entre los distritos de Mitte y Tiergarten, con la Columna de la Victoria en su centro. 4.6★ (24,891 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: El Tiergarten es el parque más antiguo de Berlín. Entre los distritos de Mitte y Tiergarten, este bosque de lagos y praderas se extiende desde la Puerta de Brandeburgo hacia el oeste hasta Zoologischer Garten, con la Columna de la Victoria en su centro. Abre las 24 horas. Los fines de semana conviene ir de 7am–9am, ya que de 10am–8pm los caminos y el césped se llenan de gente.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Tiergarten?
     a: Los fines de semana, de 7am–9am, cuando por los caminos pasan sobre todo corredores y gente paseando al perro. Procure no llegar entre las 10am y las 8pm en fin de semana, que es cuando el parque está más concurrido.
@@ -76,7 +76,7 @@ En las cervecerías al aire libre lo habitual es pedir en la barra: se hace cola
 
 Los ciclistas se toman el parque muy en serio. Muchos caminos son compartidos, así que conviene apartarse al oír un timbre y no caminar en paralelo por los carriles bici señalizados. En los días de sol, en algunas praderas hay quien toma el sol desnudo; es una vieja costumbre berlinesa y nadie se queda mirando.
 
-Las barbacoas solo están permitidas donde lo indican los carteles, de modo que compruébelo antes de sacar la parrilla.
+Las barbacoas están prohibidas en todo el Tiergarten. Deje la parrilla en casa.
 
 ## Cuándo ir
 

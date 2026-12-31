@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: istanbul-k-pop-fever
-srcHash: '795f2bb04803'
+srcHash: '0443c12bcd37'
 title: 'K-Pop Fever: fechas, entradas y recinto (Estambul)'
 description: K-Pop Fever tiene una única función en Estambul, el 31 de enero de 2027. El escenario es el Turkcell Sahnesi de Zorlu PSM, el centro de artes escénicas del complejo Zorlu Center.
-quickAnswer: K-Pop Fever tiene una única función en Estambul, el 31 de enero de 2027. El escenario es el Turkcell Sahnesi de Zorlu PSM, el centro de artes escénicas del complejo Zorlu Center. Se trata de un espectáculo tributo en el que un elenco de 12 cantantes y bailarines interpreta grandes éxitos del K-pop con sus coreografías. Las entradas y los detalles del espectáculo están en zorlupsm.com.
+quickAnswer: K-Pop Fever tiene una única función en Estambul, el 31 de enero de 2027. El escenario es el Turkcell Sahnesi de Zorlu PSM, el centro de artes escénicas del complejo Zorlu Center. Se trata de un espectáculo tributo en el que un elenco de 12 cantantes y bailarines interpreta grandes éxitos del K-pop con sus coreografías. La página del espectáculo en zorlupsm.com incluye un enlace a Passo para comprar las entradas.
 faq:
   - q: ¿Cuándo y dónde es K-Pop Fever en Estambul?
-    a: La función es el 31 de enero de 2027 en el Turkcell Sahnesi de Zorlu PSM. Este centro forma parte del complejo Zorlu Center, situado en Büyükdere Caddesi, en el distrito de Beşiktaş.
+    a: La función es el 31 de enero de 2027 en el Turkcell Sahnesi de Zorlu PSM. Este centro forma parte del complejo Zorlu Center, situado en Büyükdere Caddesi, en el distrito de Beşiktaş. La apertura de puertas es a las 17:30 y el inicio del espectáculo, a las 19:00.
   - q: ¿K-Pop Fever es un grupo de K-pop de verdad?
     a: No. Es un espectáculo tributo en el que un elenco internacional de 12 cantantes y bailarines interpreta éxitos y coreografías de todo el universo del K-pop.
   - q: ¿Dónde se venden las entradas?
-    a: La venta de entradas se hace en zorlupsm.com, donde la función del 31 de enero de 2027 tiene su propia página. Allí figuran también los precios.
+    a: La página del evento en zorlupsm.com incluye un enlace a Passo para comprar entradas de pie o con asiento. La edad mínima es de tres años en las zonas con asiento y de siete en las zonas de pie.
   - q: ¿Cómo se llega a Zorlu PSM en transporte público?
     a: Puede tomar la línea M2 del metro hasta Gayrettepe, a pocos minutos a pie, o el Metrobüs hasta Zincirlikuyu. Desde Sultanahmet, tome el tranvía T1 hasta Laleli-İstanbul Üniversitesi y camine hasta Vezneciler para enlazar con la M2.
   - q: ¿Hay algo que hacer cerca antes del espectáculo?
@@ -22,9 +22,9 @@ En este escenario no hay ninguna estrella de las listas de éxitos llegada desde
 
 ## La fecha y la sala
 
-La función de Estambul es el 31 de enero de 2027, en el Turkcell Sahnesi, el escenario principal de Zorlu PSM. La producción corre a cargo de Zorlu PSM junto con People Entertainment Group.
+La función de Estambul es el 31 de enero de 2027, en el Turkcell Sahnesi, el escenario principal de Zorlu PSM. La apertura de puertas es a las 17:30 y el inicio del espectáculo, a las 19:00. La producción corre a cargo de Zorlu PSM junto con People Entertainment Group.
 
-El Turkcell Sahnesi es un auténtico auditorio teatral con gradas escalonadas, no un club con público de pie, y en un espectáculo centrado en el baile eso marca la diferencia. Gracias a la inclinación de las butacas, incluso desde las últimas filas se aprecian con claridad las formaciones, que constituyen buena parte del atractivo de las coreografías del K-pop.
+Para este espectáculo, el Turkcell Sahnesi cuenta con gradas escalonadas y una zona de pie, y en un espectáculo centrado en el baile eso marca la diferencia. Gracias a la inclinación de las butacas, incluso desde las últimas filas se aprecian con claridad las formaciones, que constituyen buena parte del atractivo de las coreografías del K-pop.
 
 ## En qué consiste el espectáculo
 
@@ -52,15 +52,15 @@ La İstanbulkart sirve para el metro, el Metrobüs, el tranvía y los ferris. De
 
 ## El acceso a Zorlu PSM
 
-En los complejos turcos, la entrada funciona de manera algo distinta. Como casi todos los grandes centros de Estambul, Zorlu Center hace pasar los bolsos por un escáner de rayos X en sus accesos. Por eso, los espectadores suelen contar con el tiempo de esa fila, además del que lleva encontrar el teatro dentro del edificio.
+En los complejos turcos, la entrada funciona de manera algo distinta. Como casi todos los grandes centros de Estambul, Zorlu Center hace pasar los bolsos por un escáner de rayos X en sus accesos. Por eso, los espectadores suelen contar con el tiempo de esa fila, además del que lleva encontrar el teatro dentro del edificio. No se permite entrar en la sala con maletas ni mochilas grandes.
 
 El resto de la velada suele seguir una pauta conocida:
 
-- **Entradas:** se venden en zorlupsm.com, donde este espectáculo tiene su propia página. Lo habitual es que el público lleve la entrada en el móvil.
-- **Butacas:** son numeradas, de modo que la mayoría de los asistentes va directamente a su fila en lugar de hacer cola en las puertas.
+- **Entradas:** la página del evento en zorlupsm.com incluye un enlace a Passo. Lo habitual es que el público lleve la entrada en el móvil. Quienes tengan una entrada de estudiante deben presentar el carné de estudiante el día de la función.
+- **Localidades:** hay entradas con asiento y de pie. La edad mínima es de tres años en las zonas con asiento y de siete en las zonas de pie. Los asistentes de 7 a 16 años deben acudir acompañados de su madre o de su padre.
 - **Idioma:** las canciones se interpretan en coreano y en inglés, tal como se grabaron. El turco hablado se limita al personal de la sala, y la señalización para el público suele ser bilingüe.
 - **Abrigos:** a finales de enero hace frío en Estambul y a menudo llueve. Muchos llegan bien abrigados y pasan la función con la ropa sobre el regazo.
-- **Teléfonos:** las normas sobre fotografías cambian de un espectáculo a otro. El público suele atenerse a lo que anuncia la sala antes de que se alce el telón.
+- **Cámaras:** no se permite introducir cámaras ni equipos fotográficos en el recinto.
 
 ## Antes y después del espectáculo
 

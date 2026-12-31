@@ -76,33 +76,18 @@ quickAnswer: >-
   day.
 faq:
   - q: What are the hours for Top of The Rock?
-    a: >-
-      Open daily 8am to midnight, with last elevator access typically about an
-      hour before closing. Confirm the exact cutoff when you book, as it can
-      shift seasonally.
+    a: Open daily 8am to midnight, with last elevator access typically about an hour before closing. Confirm the exact cutoff when you book, as it can shift seasonally.
   - q: When is the quietest time to visit?
-    a: >-
-      The crowd forecast shows the calmest windows are right at opening and
-      later in the evening (8am–9am and 10pm–11pm on weekdays, 8am–12pm and
-      9pm–11pm on weekends), while 4pm–8pm on weekends is the busiest stretch to
-      avoid.
+    a: The crowd forecast shows the calmest windows are right at opening and later in the evening (8am–9am and 10pm–11pm on weekdays, 8am–12pm and 9pm–11pm on weekends), while 4pm–8pm on weekends is the busiest stretch to avoid.
   - q: How do I get there by subway?
-    a: >-
-      Take the B, D, F, or M train to 47–50 Sts–Rockefeller Center, which exits
-      almost directly into the building; the 6 train (51st St) and E/M (Fifth
-      Ave–53rd St) are both a short walk.
+    a: Take the B, D, F, or M train to 47–50 Sts–Rockefeller Center, which exits almost directly into the building. The 6 train at 51st St and, on weekdays, the E and F at Fifth Ave–53rd St are both a short walk.
   - q: Should I book tickets in advance?
-    a: >-
-      Yes, this is one of New York's most-visited observation decks, and
-      timed-entry tickets booked online in advance are the reliable way in;
-      walk-up lines on weekend afternoons can be long.
+    a: Yes, this is one of New York's most-visited observation decks, and timed-entry tickets booked online in advance are the reliable way in; walk-up lines on weekend afternoons can be long.
   - q: How long should I spend there?
-    a: >-
-      Plan for 60–90 minutes to cover all three observation levels (67, 69, and
-      70) rather than rushing through for a quick photo.
+    a: Plan for 60–90 minutes to cover all three observation levels (67, 69, and 70) rather than rushing through for a quick photo.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-31'
 heroImage:
   url: >-
     https://fastly.4sqi.net/img/general/original/1415200107_sxeRZROSNL24DYuqTXLb2dC2qHkPKj2nX2UvAqq-QzY.jpg
@@ -115,13 +100,13 @@ heroImage:
 ---
 ## Why go
 
-You ride a bank of elevators lined in brushed metal and Art Deco lighting, ears popping slightly, and step out onto three stacked open-air terraces with nothing between you and Manhattan but a glass barrier. This is the view that includes the Empire State Building itself, something you obviously can't get if you're standing on top of the Empire State Building instead.
+You ride up in an elevator lined in brushed metal and Art Deco lighting, ears popping slightly, to three observation levels on floors 67, 69 and 70, with the top one fully open to the air. This is the view that includes the Empire State Building itself, something you obviously can't get if you're standing on top of the Empire State Building instead.
 
 The design leans hard into its 1930s "ocean-liner" styling: rounded steel railings, porthole-style windows, curved observation platforms that feel more like the deck of a ship than a modern tower. Central Park unrolls to the north in a green rectangle; south, the skyline stacks toward the Financial District and, on a clear day, the Statue of Liberty is a pale speck in the harbor.
 
 ## Getting there
 
-The building sits at 30 Rockefeller Plaza, between 49th and 50th Streets, in the heart of Midtown. The subway stop is literally underneath it: 47–50 Sts–Rockefeller Center on the B, D, F, and M lines, with an exit that feeds directly into the concourse. The 6 train at 51st Street and the E/M at Fifth Avenue–53rd Street are both a short walk away too.
+The building sits at 30 Rockefeller Plaza, between 49th and 50th Streets, in the heart of Midtown. The subway stop is literally underneath it: 47–50 Sts–Rockefeller Center on the B, D, F, and M lines, with an exit that feeds directly into the concourse. The 6 train at 51st Street and, on weekdays, the E and F at Fifth Avenue–53rd Street are both a short walk away too.
 
 Ticketing and security screening happen at street level before you're funneled to the dedicated express elevators, so budget extra time before your entry slot rather than after.
 
@@ -133,9 +118,9 @@ At night the deck transforms, the city becomes a grid of lit windows and moving 
 
 ## When to go
 
-Opening and closing times vary by season, with the last elevator typically running about an hour before closing, worth confirming on the day before you go. The deck is usually calmest right at opening and after 10pm, on weekdays and weekends alike. Weekdays fill from noon to 7pm, and on weekends the crunch lands between 4pm and 8pm, when the after-lunch crowd overlaps with sunset-seekers.
+The deck opens daily from 8am to midnight, with the last elevator usually about an hour before closing. The exact cut-off is shown when you book. The deck is usually calmest right at opening and after 10pm, on weekdays and weekends alike. Weekdays fill from noon to 7pm, and on weekends the crunch lands between 4pm and 8pm, when the after-lunch crowd overlaps with sunset-seekers.
 
-If you want the golden-hour-into-night transition without elbow-to-elbow rails, book a slot just before sunset on a weekday, or go for the last entry window and watch the city light up with a fraction of the daytime crowd around you.
+For the transition from golden hour to night, book a weekday slot just before sunset. For quieter night views, aim for the last entry window.
 
 ## How to visit like a local
 

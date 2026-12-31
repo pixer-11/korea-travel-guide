@@ -29,19 +29,20 @@ tags:
 quickAnswer: The milet Asia Tour Hong Kong date is Sunday, January 24, 2027, and the venue is AsiaWorld-Arena inside AsiaWorld-Expo, beside Hong Kong International Airport on Lantau Island. The usual route from the city is the Airport Express, which on event days runs one stop past the airport to AsiaWorld-Expo station. milet's official X account is where she posts her tour news.
 faq:
   - q: When and where is milet's Hong Kong concert?
-    a: The date is Sunday, January 24, 2027, and the venue is AsiaWorld-Arena at AsiaWorld-Expo, next to Hong Kong International Airport at Chek Lap Kok on Lantau Island.
+    a: The concert is at 8pm on Sunday, January 24, 2027, at AsiaWorld-Arena, Hall 1 of AsiaWorld-Expo, next to Hong Kong International Airport at Chek Lap Kok on Lantau Island.
   - q: How do I get to AsiaWorld-Arena from Central?
     a: Take the Airport Express from Hong Kong Station. On event days, trains continue one stop past Airport station to AsiaWorld-Expo station, which opens into the complex. The ride takes about half an hour. A cheaper option is the MTR Tung Chung Line to Tung Chung, then a bus or taxi.
   - q: Where are tickets sold?
-    a: Through the local ticketing partner named in the tour announcement. Its page lists the seating plan, ticket categories and entry rules. milet's official X account carries her tour news.
+    a: Through Ticketflap. The buyer must enter each concertgoer's name exactly as it appears on their ID. Its page lists the seating plan, ticket categories and entry rules. milet's official X account carries her tour news.
   - q: Where do concertgoers usually stay?
     a: 'Visitors flying in often choose the airport hotels: Hong Kong SkyCity Marriott sits beside AsiaWorld-Expo, and the Regal Airport Hotel connects to Terminal 1. Others stay in Tung Chung, or ride back to Kowloon or Central on the Airport Express.'
   - q: Which songs might milet perform?
-    a: 'No setlist is published in advance. Her best-known songs include "Kizuna no Kiseki" with MAN WITH A MISSION (Demon Slayer), "Anytime Anywhere" (Frieren: Beyond Journey''s End) and her debut EP "inside you".'
+    a: 'No setlist is published in advance. Her best-known songs include "Kizuna no Kiseki" with MAN WITH A MISSION (Demon Slayer) and "Anytime Anywhere" (Frieren: Beyond Journey''s End).'
 aiGenerated: true
 draft: false
 eventOffers:
   url: https://www.ticketflap.com/
+updatedDate: '2026-12-31'
 ---
 
 ## A Sunday night out by the runway
@@ -52,7 +53,7 @@ That setting shapes the whole night. You leave the skyline behind and ride a tra
 
 ## The date, the hall and the tour
 
-The Hong Kong date is Sunday, January 24, 2027. The venue is AsiaWorld-Arena, the concert hall of the AsiaWorld-Expo complex. The show is one stop on milet's Asia Tour 2027, and the Hong Kong night was first announced on her official X account.
+The Hong Kong concert is at 8pm on Sunday, January 24, 2027. The venue is AsiaWorld-Arena, Hall 1 of the AsiaWorld-Expo complex. The show is one stop on milet's Asia Tour 2027, and the Hong Kong night was first announced on her official X account.
 
 AsiaWorld-Arena is a single large indoor hall: a flat floor in front of the stage, with tiered seating rising around it. It hosts the big touring names that outgrow the Coliseum in Hung Hom. Expect a hall-sized room, not a club. The sound carries a long way, and so do the screens.
 
@@ -78,9 +79,9 @@ There is a cheaper, slower option: the MTR Tung Chung Line to Tung Chung, then a
 
 ## Where the ticket details live
 
-Ticketing for the Hong Kong show goes through the local ticketing partner named in the tour announcement. That partner's page carries the seating plan, the ticket categories and the entry rules for the night. milet's official X account is the artist-side source for tour news across every Asian city.
+Ticketing for the Hong Kong show goes through Ticketflap. The buyer must enter each concertgoer's name exactly as it appears on their ID. Seated admission is for ages three and over. That partner's page carries the seating plan, the ticket categories and the entry rules for the night. milet's official X account is the artist-side source for tour news across every Asian city.
 
-Prices and door times are posted on the ticketing page, not here. Resale through unofficial channels is a familiar problem at big Hong Kong arena shows. Fans generally stick to the official seller.
+Door times are on Ticketflap. Resale through unofficial channels is a familiar problem at big Hong Kong arena shows. Fans generally stick to the official seller.
 
 ## Concert-night habits at AsiaWorld-Expo
 
@@ -88,8 +89,9 @@ AsiaWorld-Expo crowds follow a well-worn routine. Knowing it makes the evening e
 
 - **Merchandise first.** At Japanese artists' Hong Kong shows, fans typically queue for official merch hours before doors, since popular items sell through.
 - **Octopus loaded, return covered.** Most people top up before heading out, which keeps them out of the ticket-machine queue for the post-show trains.
-- **Bags kept small.** Big arena shows here usually run bag checks at entry, and an airport-sized backpack slows everyone down.
-- **Phones down when asked.** Photography and filming rules are set by the organiser and announced at the venue. Hong Kong audiences tend to follow them closely.
+- **Bags kept small.** Items larger than 38 × 30 × 20 cm are not allowed in the hall, except for eligible official merchandise.
+- **Phones down.** Photography, filming and audio recording are prohibited inside the concert hall. Hong Kong audiences tend to follow these rules closely.
+- **Re-entry.** To get back in, show security your re-entry token and original concert ticket.
 - **Singing along is normal.** Expect plenty of fans who know the Japanese lyrics by heart, and English songs that the whole hall picks up.
 
 The real crunch comes after the encore. Thousands of people head for one station at the same time, and staff run queue lines to the platform. Fans staying near the airport usually wait for the rush to thin. Those heading back to the city tend to move straight to the station.

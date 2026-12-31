@@ -36,7 +36,10 @@ faq:
   - q: What is there to do nearby between sessions?
     a: The Macroplaza and Barrio Antiguo are both in Centro. The Paseo Santa Lucía riverwalk leads to Parque Fundidora, and cabrito and machacado con huevo are the local dishes to try.
 aiGenerated: true
-draft: false
+draft: true
+heldReason: unconfirmed-date
+heldFinal: the organiser has fixed neither a date nor a venue for 2027. The event page (mamboleeone.com/event-details/mambolee-one-2027, read 2026-12-31) says 'La fecha y la hora se muestran como A determinar' and 'Ubicación no determinada'. February 17-21 is only the hotel booking window on the home page, and Pabellón M is not named anywhere. Release only when the organiser's own page carries a date and a venue.
+updatedDate: '2026-12-31'
 ---
 
 ## Five days on the floor in Centro

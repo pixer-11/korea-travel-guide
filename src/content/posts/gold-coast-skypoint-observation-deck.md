@@ -71,16 +71,16 @@ faq:
   - q: When is the quietest time to visit SkyPoint?
     a: On weekdays, 8am to 9am is the quietest hour. Weekends are busiest from 11am to 9pm, so if you have to go on a weekend, arrive in the morning before 11am.
   - q: How do I get to SkyPoint Observation Deck?
-    a: Take the G:link light rail to Cavill Avenue station. From there it's a short walk to the Q1 building at 9 Hamilton Avenue in Surfers Paradise, a block back from the beach.
+    a: Take the G:link light rail to Surfers Paradise station, directly outside the SkyPoint lobby in the Q1 building at 9 Hamilton Avenue, a block back from the beach.
   - q: What are the opening hours?
-    a: It's open 7:30am to 9pm every day. Hours change with the season and on holidays, so check the official SkyPoint site for this month's times.
+    a: The usual opening hours are from 7:30am to 9pm daily. Last entry is 30 minutes before closing. Hours change with the season and on holidays, so check the official SkyPoint site for this month's times.
   - q: How long should I spend at SkyPoint?
     a: Allow 45 minutes to an hour to see every side of the deck. Add another hour if you'd like a coffee or a drink at the café-bar.
   - q: Is there anything more adventurous than the deck?
-    a: Yes. The SkyPoint Climb takes harnessed groups up the outside of the Q1 tower. It's booked separately through SkyPoint.
+    a: Yes. The SkyPoint Climb takes harnessed groups up the outside of the Q1 tower. It's booked separately through SkyPoint. Climbers must be at least 12.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-14'
+updatedDate: '2026-12-31'
 ---
 
 ## A city laid out like a map
@@ -98,13 +98,13 @@ The deck wraps around the building, so you get every direction in one slow lap. 
 - **West:** the Nerang River canals and, behind them, the hinterland ranges around Springbrook and Lamington
 - **Straight down:** the sand and surf of Surfers Paradise beach, with the Esplanade running alongside
 
-Plan on 45 minutes to an hour for a full look. Sit down for a coffee or a drink and it easily stretches to two. This is one of the most-reviewed attractions on the coast and it is consistently well rated. The views are the reason, so time your visit around the light.
+Plan on 45 minutes to an hour for a full look. Sit down for a coffee or a drink and it easily stretches to two.  The views are the reason, so time your visit around the light.
 
 ## Morning, sunset or after dark
 
-It opens at 7:30am and closes at 9pm every day. Observation decks change their hours with the season and on some holidays, so check this month's times on the official SkyPoint site before you plan around them.
+It usually opens at 7:30am and closes at 9pm, with last entry 30 minutes before closing. Observation decks change their hours with the season and on some holidays, so check this month's times on the official SkyPoint site before you plan around them.
 
-Morning light falls on the beach and the ocean side, which suits photos looking east. Late afternoon turns toward the hinterland as the sun sets behind it. After dark, the tower lines of Surfers and Broadbeach light up. On weekends the bar side turns into an evening venue, which the deck is known for.
+Morning light falls on the beach and the ocean side, which suits photos looking east. Late afternoon turns toward the hinterland as the sun sets behind it. After dark, the tower lines of Surfers and Broadbeach light up. On weekends the bar side turns into an evening venue, which the deck is known for. Under-18s must be accompanied and supervised by an adult and may be refused entry after 8pm.
 
 ## Beating the crowds at Level 77
 
@@ -119,12 +119,12 @@ A few habits make the visit smoother:
 - **Book online** and you skip working it out at the ground-floor desk. Current prices are on the official site and at the entry counter.
 - **Card and tap payments** are standard, both at entry and at the café-bar. Tipping isn't expected in Australia, though rounding up for good service is fine.
 - **Keep your ticket handy** until you're back down, in case you're asked for it at the lift.
-- **Dress for the venue at night.** On weekend evenings the bar works as a nightlife spot, so the deck feels different then. Don't turn up in damp beachwear.
+- **Wear a shirt and shoes at all times.** On weekend evenings the bar works as a nightlife spot, so the deck feels different then. Don't turn up in damp beachwear.
 
 If standing behind glass isn't enough, the SkyPoint Climb takes harnessed groups up the outside of the building. You book it separately, so ask at the desk or check the website.
 
 ## Getting to Hamilton Avenue
 
-Q1 stands at 9 Hamilton Avenue, a block back from the Esplanade in central Surfers Paradise. The G:link light rail is the easiest way in. Get off at Cavill Avenue station and walk a few minutes toward the beach and south. The tower is hard to miss: look for the tallest spire on the skyline.
+Q1 stands at 9 Hamilton Avenue, a block back from the Esplanade in central Surfers Paradise. The G:link light rail is the easiest way in. Get off at Surfers Paradise station, directly outside the SkyPoint lobby. The tower is hard to miss: look for the tallest spire on the skyline.
 
 Combine the deck with the area around it. Cavill Avenue's mall and the beachfront are just steps away. On some evenings the Surfers Paradise Beachfront Markets set up along the Esplanade, so check their dates if you're heading up at dusk. You get the view from above first, then walk out into the same streets.

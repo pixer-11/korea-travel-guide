@@ -1,13 +1,13 @@
 ---
 lang: zh
 slug: buenos-aires-karol-g-tropicoqueta-tour
-srcHash: '63898eb3006b'
-title: Karol G Tropicoqueta巡演布宜诺斯艾利斯站：日期、门票与场馆
-description: Karol G Tropicoqueta巡演布宜诺斯艾利斯站的日期为2027年2月5日，场馆是位于贝尔格拉诺区（Belgrano）的河床队主场纪念碑球场（Estadio Monumental）。
-quickAnswer: Karol G Tropicoqueta巡演布宜诺斯艾利斯站的日期为2027年2月5日，场馆是位于贝尔格拉诺区（Belgrano）的河床队主场纪念碑球场（Estadio Monumental）。门票通过主办方官方渠道发售。阿根廷的体育场演出一般分为两类票区：草坪上的站席叫campo，看台上的座席叫platea。可乘贝尔格拉诺北线（Belgrano Norte）火车到Ciudad Universitaria站，或乘地铁D线到终点站Congreso de Tucumán，再步行前往球场。
+srcHash: '7bb1a76d02bf'
+title: Karol G Viajando por el Mundo Tropitour巡演布宜诺斯艾利斯站：日期、门票与场馆
+description: Karol G Tropitour巡演布宜诺斯艾利斯站的日期为2027年2月5日，场馆是位于贝尔格拉诺区（Belgrano）的河床队主场纪念碑球场（Estadio Monumental）。
+quickAnswer: Karol G Tropitour巡演布宜诺斯艾利斯站的日期为2027年2月5日，场馆是位于贝尔格拉诺区（Belgrano）的河床队主场纪念碑球场（Estadio Monumental）。门票通过All Access发售。阿根廷的体育场演出一般分为两类票区：草坪上的站席叫campo，看台上的座席叫platea。可乘贝尔格拉诺北线（Belgrano Norte）火车到Ciudad Universitaria站，或乘地铁D线到终点站Congreso de Tucumán，再步行前往球场。
 faq:
   - q: Karol G布宜诺斯艾利斯演唱会的时间和地点是？
-    a: 日期为2027年2月5日（星期五），场馆是纪念碑球场。这里是河床队的主场，位于城市北部的贝尔格拉诺区。
+    a: 开演时间为2027年2月5日（星期五）晚上8点30分，场馆是纪念碑球场。这里是河床队的主场，位于城市北部的贝尔格拉诺区。
   - q: 去纪念碑球场怎么走最方便？
     a: 坐火车可乘贝尔格拉诺北线到球场附近的Ciudad Universitaria站。也可以乘地铁D线到Congreso de Tucumán站，再步行前往。乘坐火车、地铁和公交都可以使用SUBE卡。
   - q: campo票和platea票有什么区别？
@@ -26,9 +26,9 @@ faq:
 
 ## 日期、场馆与门票
 
-基本信息并不复杂。布宜诺斯艾利斯站的日期为2027年2月5日（星期五），场馆是纪念碑球场（河床队主场）。这是Tropicoqueta巡演2027年阿根廷站的一场完整体育场演唱会。
+基本信息并不复杂。布宜诺斯艾利斯站的日期为2027年2月5日（星期五），场馆是纪念碑球场（河床队主场）。这是Viajando por el Mundo Tropitour巡演2027年阿根廷站的一场大型体育场演唱会。
 
-门票通过主办方官方渠道发售。票价、分区和入场时间都在官方渠道和门票上写明。在阿根廷，观众最常吃亏的地方是官方渠道以外的转售票，重复或伪造的二维码屡见不鲜。
+门票通过All Access发售。分区和入场时间都在All Access和门票上写明。河床队会员预售票仅限取得RiverID代码的会员本人使用，不可在Quentro上转让。在阿根廷，观众最常吃亏的地方是官方渠道以外的转售票，重复或伪造的二维码屡见不鲜。
 
 暖场嘉宾和曲目单由主办方公布。
 
@@ -57,7 +57,7 @@ faq:
 
 2月是布宜诺斯艾利斯夏天最热的时候。这座城市的傍晚通常温暖潮湿，短暂的强雷阵雨也是这个季节的常客。在阿根廷，除非附近有雷电，体育场演唱会遇雨照常进行。场内一般不允许带伞，所以常看演出的人会改带一件轻便雨披。
 
-常站campo的歌迷会把补水当作计划的一部分，因为开门前他们往往要在太阳底下排上好几个小时。球场安检一般会没收瓶盖，所以歌迷们会带一个空的小包，把手机和SUBE卡放在前面的口袋里。
+常站campo的歌迷会把补水当作计划的一部分，因为开门前他们往往要在太阳底下排上好几个小时。球场安检一般会没收瓶盖。歌迷们常带一个小包，把手机和SUBE卡放在前面的口袋里。
 
 ## 纪念碑球场观众的观演节奏
 

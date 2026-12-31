@@ -1,10 +1,10 @@
 ---
 lang: zh
 slug: goyang-first-music-station-2027
-srcHash: '5c0fdca331cc'
+srcHash: '423af56314b6'
 title: First Music Station 2027：日期、门票与场馆（高阳）
 description: First Music Station 2027的日程为2027年1月30日至31日，地点是首尔西北边缘高阳市一山区的韩国国际展览中心（KINTEX）。
-quickAnswer: First Music Station 2027的日程为2027年1月30日至31日，地点是首尔西北边缘高阳市一山区的韩国国际展览中心（KINTEX）。据新闻媒体报道，AxMxP在这两天的演出阵容之列。主办方在官网上公布购票链接和完整阵容。离场馆最近的是GTX-A线的KINTEX站。
+quickAnswer: First Music Station 2027的日程为2027年1月30日至31日，地点是首尔西北边缘高阳市一山区的韩国国际展览中心（KINTEX）。AxMxP已确认加入本届音乐节的演出阵容。主办方在官网上公布购票链接和完整阵容。离场馆最近的是GTX-A线的KINTEX站。
 faq:
   - q: First Music Station 2027在何时何地举办？
     a: 日程为2027年1月30日至31日，地点是高阳市一山区的韩国国际展览中心（Korea International Exhibition Center，简称KINTEX），就在首尔西北方向不远处。
@@ -48,7 +48,7 @@ KINTEX全称韩国国际展览中心，是韩国规模最大的会展场馆。�
 
 ## 门票与演出阵容
 
-购票链接、座位票或站票的选项以及当前票价，由主办方在官网和票务合作平台的页面上公布。
+主办方在官网和票务合作平台的页面上公布购票链接以及座位票和站票的选择。两天的入场年龄要求均为年满7周岁。
 
 韩国演唱会的票务一般通过本土平台销售，这些平台大多设有面向海外买家的英文国际版。韩国很多活动实行实名购票，检票人员通常会要求出示与订票信息一致、带照片的身份证件，所以外国歌迷一般带护照原件，而不是复印件。
 

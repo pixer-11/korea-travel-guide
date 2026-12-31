@@ -29,17 +29,18 @@ tags:
 quickAnswer: Quoz Arts Fest dates are January 30-31, 2027, and the venue is Alserkal Avenue, the warehouse arts district in Al Quoz, Dubai. Alserkal Avenue publishes the festival programme and any ticket details on its own channels. Most visitors reach Al Quoz by taxi or ride-hail rather than on foot from the Metro.
 faq:
   - q: When is Quoz Arts Fest 2027?
-    a: The dates are January 30-31, 2027, a Saturday and Sunday, at Alserkal Avenue in Al Quoz, Dubai.
+    a: The dates are January 30-31, 2027, a Saturday and Sunday, at Alserkal Avenue in Al Quoz, Dubai. The festival runs from 10am to 10pm on both days.
   - q: Where is the festival held?
     a: At Alserkal Avenue, a district of converted warehouses in Al Quoz Industrial Area 1, between Sheikh Zayed Road and Al Khail Road.
   - q: How do people get to Alserkal Avenue?
-    a: Most come by taxi, Careem or Uber, since drivers know the Avenue by name. The Red Line Metro runs along Sheikh Zayed Road, but the walk across Al Quoz is long and unshaded, so most riders take a taxi for the last stretch. There is on-site parking.
+    a: Most come by taxi, Careem or Uber, since drivers know the Avenue by name. The Red Line Metro runs along Sheikh Zayed Road, but the walk across Al Quoz is long and unshaded, so most riders take a taxi for the last stretch. Parking inside the Avenue is restricted, but there are public RTA spaces nearby.
   - q: Where are tickets and the programme published?
-    a: Alserkal Avenue publishes the festival programme and any ticket details on its website and social channels.
+    a: Alserkal Avenue publishes the festival programme and ticket details on its website and social channels. Visitors under 18 and over 60 must register for free admission.
   - q: How long does a visit take?
     a: Allow at least half a day to cover the galleries. Visitors who also want a film screening often spread the festival across both days.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## A weekend inside Al Quoz's warehouses
@@ -62,13 +63,13 @@ Concrete, the Avenue's large hall designed by Rem Koolhaas's firm OMA, is the di
 
 The Avenue is in Al Quoz Industrial Area 1, between Sheikh Zayed Road and Al Khail Road. Taxi and Careem or Uber drivers all know it by name. Most festival-goers come this way, because it drops them right at the courtyards.
 
-The Dubai Metro Red Line runs along Sheikh Zayed Road. The walk from there crosses wide, unshaded industrial roads with few crossings, so riders usually take a short taxi for the last stretch. The Avenue has parking for drivers. Late January is one of Dubai's mildest times of year, so walking between warehouses is comfortable through the day.
+The Dubai Metro Red Line runs along Sheikh Zayed Road. The walk from there crosses wide, unshaded industrial roads with few crossings, so riders usually take a short taxi for the last stretch. Parking inside the Avenue is restricted, so drivers should use the surrounding public RTA spaces. Late January is one of Dubai's mildest times of year, so walking between warehouses is comfortable through the day.
 
 ## Moving through the galleries
 
 Most people visit the festival on foot, going from unit to unit, and moving through it follows a few habits:
 
-- **Walk straight in.** Gallery doors usually stand open, and staff at the front desk expect people to browse without buying.
+- **Browse the galleries.** Gallery doors usually stand open, and staff at the front desk expect people to browse without buying.
 - **Ask before photographing artworks.** Some exhibitors don't allow it, and a sign by the door often says so.
 - **Pay by card or phone.** Contactless payment is standard at the Avenue's cafés and shops, as it is across Dubai.
 - **Dress for a public space in the UAE.** Covered shoulders and knees are the respectful default. A light layer helps once evening temperatures drop.

@@ -1,13 +1,13 @@
 ---
 lang: zh
 slug: bangkok-bangkok-music-city-2027
-srcHash: '83d0543e3730'
+srcHash: 'b54db2b507e4'
 title: Bangkok Music City 2027：日期、门票与场地（曼谷）
 description: Bangkok Music City 2027是在石龙军路举办的展演音乐节兼音乐大会，日程为1月30日至31日。入场免费，但需要在官方应用里登记。
 quickAnswer: Bangkok Music City 2027集音乐大会与展演音乐节于一身，在曼谷石龙军路创意区（Charoenkrung Creative District）举办两天，日程为2027年1月30日至31日。入场免费，但每个人都必须先在Bangkok Music City（BMC）应用里登记，并在每个舞台出示二维码。名额满了就停止登记。主办方建议乘MRT到华南蓬站（Hua Lamphong），从1号出口出站。
 faq:
   - q: Bangkok Music City 2027在什么时间、什么地点举办？
-    a: 日程为2027年1月30日至31日。各演出场地分布在石龙军路创意区，也就是曼谷沿河老城区的石龙军路（Charoen Krung Road）一带。购票页面上写的是下午3点开门、下午4点开始演出，各舞台的确切时间由主办方在活动前一周左右公布。
+    a: 日程为2027年1月30日至31日。各演出场地分布在石龙军路创意区，也就是曼谷沿河老城区的石龙军路（Charoen Krung Road）一带。各舞台的开放时间由主办方在音乐节前一周左右公布。
   - q: 怎么去Bangkok Music City？
     a: 主办方建议搭乘公共交通：乘MRT到华南蓬站，从1号出口出站。各场地地址列在bmcfestival.com上。
   - q: Bangkok Music City是免费的吗？怎么登记？
@@ -26,7 +26,7 @@ faq:
 
 入场免费，但没有登记就进不去。在Bangkok Music City（BMC）应用里选择一天或两天登记后，会得到一个二维码，每次进出舞台区域都要扫码，截图不能代替。登记开放到名额满为止；舞台满员时，出来几个人才能再放几个人进去。
 
-另有两种付费通票，由ThaiTicketMajor发售。Priority Lane可在两天里走所有舞台的快速队伍，手环要到登记处领取。Delegate Pass面向音乐行业人士，可参加音乐大会的论坛、工作坊和交流活动。主办方建议16岁以下的观众由家长或监护人陪同。演出阵容见bmcfestival.com。
+另有两种付费通票，由ThaiTicketMajor发售。Priority Lane可在两天里走所有舞台的快速队伍，手环要到登记处领取。Delegate Pass面向音乐行业人士，可参加音乐大会的论坛、工作坊和交流活动。持有Delegate Pass的人员还须填写BMC2027 Delegate Registration Form，才能获得参会认证。主办方建议16岁以下的观众由家长或监护人陪同。演出阵容见bmcfestival.com。
 
 ## 石龙军路：河边的老街
 

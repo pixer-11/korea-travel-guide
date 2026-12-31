@@ -49,18 +49,19 @@ faq:
   - q: What are the opening hours?
     a: It opens at 7am every day. It closes at 7pm Monday to Thursday and at 8pm Friday to Sunday. Hours can shift through the year, so check the current schedule before you go.
   - q: Can I visit without eating at the restaurant?
-    a: Yes. Many visitors just cross the footbridge, take photos and walk the coastal promenade. The café-restaurant is mid-range, and its menu and prices are posted at the venue.
+    a: Yes. Many visitors just cross the footbridge, take photos and walk the coastal promenade. You can check the café-restaurant's menu at the venue.
   - q: When is the best time to go?
     a: Early morning, outside the January–February summer peak. Mar del Plata faces east, so in the cooler months, when sunrise comes later, you can watch the sun rise over the ocean right after the 7am opening.
   - q: What else is nearby?
     a: Playa Varese is right next door. The Casino and Bristol beaches are a flat walk north, and Cabo Corrientes and Playa Grande are to the south. Uphill on Loma Stella Maris you'll find the Stella Maris church and the Torre Tanque lookout.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## A castle that was built as a lookout
 
-It looks medieval, but it isn't. Torreón del Monje went up in 1904, a private lookout built for the businessman Ernesto Tornquist on a rocky outcrop above the Atlantic. Its battlements, turret and stone walls are a seaside folly. For more than a century, it has been the shape everyone in Mar del Plata recognises.
+It looks medieval, but it isn't. Torreón del Monje went up in 1904 on a rocky outcrop above the Atlantic, a lookout commissioned by the businessman Ernesto Tornquist and donated to the city. Its battlements, turret and stone walls are a seaside folly. For more than a century, it has been the shape everyone in Mar del Plata recognises.
 
 The name comes from a local legend about a monk, told in several versions. Nobody needs the story to enjoy the place, though. The draw is plain: a stone tower on the rocks, the South Atlantic breaking right below it, and the whole curve of the city's coast laid out to the north.
 
@@ -80,7 +81,7 @@ Late afternoon has its own pull. The light swings behind you and turns the stone
 
 ## Coffee with a view: the café-restaurant
 
-Inside and on the terraces there's a café-restaurant, mid-range in price, with tables facing the water. Many people treat it as a coffee stop on a coastal walk. Others make it a proper meal. Either way you're paying partly for the setting, and it's one of the most-reviewed places in the city.
+The café-restaurant has tables facing the water both inside and on the terraces. Many people treat it as a coffee stop on a coastal walk. Others make it a proper meal. Either way, you're paying partly for the setting.
 
 The menu and prices are posted at the venue, so look there before you sit. The building also hosts functions, which means parts of it may now and then be closed for a private event. If you have your heart set on a particular table or terrace, ask at the entrance when you arrive.
 
@@ -100,7 +101,7 @@ Bring a layer even in summer. The wind comes straight off the Atlantic here, and
 
 ## Walking the coast in either direction
 
-The tower is best taken as part of a walk. Head north along the seafront and you reach the Bristol beaches and the grand old Casino and Hotel Provincial, the city's main promenade. It's a flat, easy stroll with the sea on your right the whole way.
+The tower is best taken as part of a walk. Head north along the city's main seafront promenade and you reach the Bristol beaches and the grand old Casino and Hotel Provincial. It's a flat, easy stroll with the sea on your right the whole way.
 
 Head south and the coast turns rockier. Playa Varese sits just past the tower, a small sheltered cove between two breakwaters, and it's popular with families because the water is calmer. Beyond it, the road rounds Cabo Corrientes toward Playa Grande, with surfers and the more upmarket beach clubs.
 

@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: quebec-city-quebec-winter-carnival-carnaval-de-quebec
-srcHash: 'f8b2b9a0e08b'
+srcHash: 'd64bd7e56ed9'
 title: 'Carnaval de Invierno de Quebec (Carnaval de Québec): fechas, entradas y recinto (ciudad de Quebec)'
 description: Las fechas de la edición de 2027 del Carnaval de Invierno de Quebec (Carnaval de Québec) son del 5 al 14 de febrero, en la ciudad de Quebec.
 quickAnswer: Las fechas de la edición de 2027 del Carnaval de Invierno de Quebec (Carnaval de Québec) son del 5 al 14 de febrero, en la ciudad de Quebec. Esta 73.ª edición se concentra en las Llanuras de Abraham (Plaines d'Abraham) y en el entorno del Edificio del Parlamento, justo al otro lado de las murallas del Viejo Quebec (Vieux-Québec). Para acceder a los recintos principales se usa la efigie de Bonhomme, un pequeño pase que se engancha al abrigo. Durante esos diez días, la ciudad se llena de esculturas de hielo, desfiles nocturnos y de Bonhomme Carnaval, el muñeco de nieve que hace de mascota.
 faq:
   - q: ¿Cuáles son las fechas del Carnaval de Invierno de Quebec 2027?
-    a: Las fechas de la 73.ª edición del Carnaval de Québec son del 5 al 14 de febrero de 2027, en la ciudad de Quebec.
+    a: Las fechas de la 73.ª edición del Carnaval de Québec son del 5 al 14 de febrero de 2027, en la ciudad de Quebec. El horario de los recintos oficiales es de 17:00 a 23:00 el 5 de febrero, de 10:00 a 23:00 el 6 y el 13 de febrero y de 10:00 a 21:00 el 7 de febrero. Del 8 al 11 de febrero es de 12:00 a 21:00, el 12 de febrero de 12:00 a 23:00 y el 14 de febrero de 10:00 a 18:00.
   - q: ¿Dónde se instala el carnaval?
     a: Los recintos principales ocupan la meseta de la Alta Ciudad (Haute-Ville), en torno a las Llanuras de Abraham. El Palacio de Hielo suele levantarse junto al Edificio del Parlamento, en la Grande Allée. A ambos se llega con un paseo corto desde el Viejo Quebec cruzando la Porte Saint-Louis. Los desfiles y la carrera de canoas sobre el hielo del río San Lorenzo recorren otros puntos de la ciudad.
   - q: ¿Qué es la efigie de Bonhomme?
-    a: 'Es el pase de entrada del carnaval: una pequeña figura de plástico con la forma de Bonhomme que se engancha al abrigo y da acceso a los recintos de pago durante todo el festival. En la web oficial del Carnaval de Québec figuran los puntos de venta y el precio vigente.'
+    a: 'Es el pase de entrada del carnaval: una pequeña figura de plástico con la forma de Bonhomme que se engancha al abrigo y da acceso a los recintos de pago durante todo el festival. Los niños de 12 años o menos pueden entrar en los recintos oficiales sin efigie.'
   - q: ¿Cuánto tiempo suelen dedicar los visitantes al carnaval?
     a: La mayoría le dedica dos o tres días. Así les da tiempo a ver un desfile nocturno, recorrer de día las esculturas de hielo y el Palacio de Hielo, y pasear también por el Viejo Quebec.
   - q: ¿Cuánto frío hace y cómo se viste la gente?
@@ -41,7 +41,7 @@ Quienes vienen de fuera suelen llegar por el Aeropuerto Internacional Jean Lesag
 
 ## Entradas: la efigie en el abrigo
 
-En el carnaval no hay entradas de papel. El pase es la **efigie de Bonhomme**, una pequeña figura de plástico de la mascota que se engancha a la chaqueta. Con ella se accede a los recintos de pago durante todo el festival, y el personal comprueba en la entrada que esté a la vista.
+En el carnaval no hay entradas de papel. El pase es la **efigie de Bonhomme**, una pequeña figura de plástico de la mascota que se engancha a la chaqueta. Con ella se accede a los recintos de pago durante todo el festival, y el personal comprueba en la entrada que esté a la vista. Los niños de 12 años o menos no la necesitan. Está prohibido entrar en los recintos del carnaval con mochilas grandes de tipo acampada.
 
 La organización del Carnaval de Québec publica en su web oficial las fechas, los planos de los recintos, el programa y los puntos de venta de las efigies. Allí figura también el precio. Algunos actos al aire libre, como los desfiles por la vía pública, son abiertos a todo el mundo, se lleve efigie o no.
 

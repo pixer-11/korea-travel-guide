@@ -61,11 +61,12 @@ faq:
     a: The Ginger Factory at Yandina is a short drive south, Cooroy and Pomona lie to the north, and Noosa's beaches are about 20 minutes away for the afternoon.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## Two mornings a week on Memorial Drive
 
-The market has run twice a week since 1979. That long run explains its layout: it sits right in the town centre, along the main street of a small hinterland town, not on a purpose-built showground. Stalls fill covered walkways and open lanes under big shade trees off 80 Memorial Drive, and the town's pubs and shops look straight onto them.
+The market began on Saturdays in 1979 and added Wednesdays in 2002. That long run explains its layout: it sits right in the town centre, along the main street of a small hinterland town, not on a purpose-built showground. Stalls fill covered walkways and open lanes under big shade trees off 80 Memorial Drive, and the town's pubs and shops look straight onto them.
 
 The focus is locally made work. You'll find:
 

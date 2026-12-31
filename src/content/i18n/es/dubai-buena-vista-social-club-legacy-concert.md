@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: dubai-buena-vista-social-club-legacy-concert
-srcHash: '51608e1f2fb7'
+srcHash: '36092d359d84'
 title: 'Concierto de Buena Vista Social Club Legacy en Dubái: fechas, entradas y recinto'
 description: El concierto de Buena Vista Social Club Legacy en Dubái tiene una única fecha, el 24 de enero de 2027, y su escenario es la Dubai Opera, en el centro de Dubái (Downtown Dubai).
 quickAnswer: El concierto de Buena Vista Social Club Legacy en Dubái tiene una única fecha, el 24 de enero de 2027, y su escenario es la Dubai Opera, en el centro de Dubái (Downtown Dubai). Las entradas y la ficha del evento de 2027 figuran en la web oficial del recinto, dubaiopera.com. La mayoría del público llega en taxi o en la Línea Roja (Red Line) del metro hasta la estación Burj Khalifa/Dubai Mall, desde donde continúa a pie por el bulevar.
 faq:
   - q: ¿Cuándo y dónde es el concierto de Buena Vista Social Club Legacy en Dubái?
-    a: La fecha es el domingo 24 de enero de 2027. El escenario es la Dubai Opera, situada en el Opera District de Downtown Dubai, sobre el Sheikh Mohammed bin Rashid Boulevard.
+    a: La fecha es el domingo 24 de enero de 2027. El escenario es la Dubai Opera, situada en el Opera District de Downtown Dubai, sobre el Sheikh Mohammed bin Rashid Boulevard. La apertura de puertas es a las 19:30 y el inicio del concierto, a las 20:00.
   - q: ¿Dónde se venden las entradas?
     a: En la web oficial de la Dubai Opera, dubaiopera.com, figuran las entradas, los planos de asientos y la ficha del evento.
   - q: ¿Cómo se llega en metro a la Dubai Opera?
@@ -20,7 +20,7 @@ faq:
 
 ## Son cubano dentro de un dau de cristal
 
-Dubái vive una sola noche habanera. La fecha es el 24 de enero de 2027 y el escenario, la Dubai Opera. Sobre las tablas estará Buena Vista Social Club Legacy, con un programa de son cubano y jazz afrocubano.
+Dubái vive una sola noche habanera. La fecha es el 24 de enero de 2027 y el escenario, la Dubai Opera. La apertura de puertas es a las 19:30 y el concierto, a las 20:00. No se admite a menores de seis años. Sobre las tablas estará Buena Vista Social Club Legacy, con un programa de son cubano y jazz afrocubano.
 
 El edificio evoca la silueta de un dau, la embarcación de madera con la que se comerciaba en el Golfo. Su proa de cristal, acabada en punta, mira al Burj Lake, y justo detrás se alza el Burj Khalifa. Ya en la sala, el tres, las congas y una sección de metales interpretan una música que se grabó por primera vez en un estudio de La Habana en los años noventa.
 

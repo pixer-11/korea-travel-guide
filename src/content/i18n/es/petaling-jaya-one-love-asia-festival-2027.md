@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: petaling-jaya-one-love-asia-festival-2027
-srcHash: '17533f79155e'
+srcHash: 'f09f4010dc63'
 title: 'One Love Asia Festival 2027: fechas, entradas y recinto (Petaling Jaya)'
 description: Las fechas del One Love Asia Festival 2027 son el 30 y el 31 de enero de 2027. El recinto es Surf Beach, en Sunway Lagoon (Petaling Jaya), y las entradas se venden en etix.my.
 quickAnswer: Las fechas del One Love Asia Festival 2027 son el 30 y el 31 de enero de 2027. El recinto es Surf Beach, en Sunway Lagoon (Petaling Jaya), y las entradas se venden en etix.my. Richie Jen encabeza la primera jornada y Angela Zhang la segunda; Keung To y Crowd Lu completan el cartel. Al recinto se llega en LRT, en Grab o en coche.
 faq:
   - q: ¿Cuándo y dónde es el One Love Asia Festival 2027?
-    a: Las fechas son el 30 y el 31 de enero de 2027, y el recinto de ambas jornadas es Surf Beach, en Sunway Lagoon (Petaling Jaya, Selangor).
+    a: Las fechas son el 30 y el 31 de enero de 2027, y el recinto de ambas jornadas es Surf Beach, en Sunway Lagoon (Petaling Jaya, Selangor). Ambos días, la apertura de puertas es a las 15:00 y el inicio de las actuaciones, a las 17:00.
   - q: ¿Quién encabeza cada jornada?
     a: Richie Jen encabeza la primera jornada, el 30 de enero, y Angela Zhang la segunda, el 31 de enero. Keung To y Crowd Lu también forman parte del cartel.
   - q: ¿Dónde se venden las entradas?
@@ -22,9 +22,9 @@ faq:
 
 Pocos lugares resultan tan insólitos para un concierto como la playa de Sunway Lagoon. Surf Beach es la zona de la piscina de olas de este parque temático: una franja de arena dentro de una antigua cantera ajardinada de Bandar Sunway. Durante dos noches, el público del mandopop la hace suya.
 
-El One Love Asia Festival nació en Singapur y, con el tiempo, ha llevado a Kuala Lumpur su combinación de mandopop y pop asiático. Las fechas de esta edición son el 30 y el 31 de enero de 2027, y ambas jornadas tienen lugar en Surf Beach, Sunway Lagoon.
+El One Love Asia Festival nació en Singapur y, con el tiempo, ha llevado a Kuala Lumpur su combinación de mandopop y pop asiático. Las fechas de esta edición son el 30 y el 31 de enero de 2027, y el recinto de ambas jornadas es Surf Beach, en Sunway Lagoon. Ambos días, la apertura de puertas es a las 15:00 y el inicio de las actuaciones, a las 17:00.
 
-No se trata de un pabellón climatizado, sino de un espectáculo al aire libre en pleno trópico. En el valle del Klang, las temperaturas diurnas rondan los 30 °C y la humedad es alta. Como un fuerte aguacero puede llegar casi sin aviso, la mayoría de los asistentes se viste para el calor y lleva algo para la lluvia.
+No se trata de un pabellón climatizado, sino de un espectáculo al aire libre en pleno trópico. En el valle del Klang, los días son húmedos y las temperaturas rondan los 30 °C (86 °F). Como un fuerte aguacero puede llegar casi sin aviso, la mayoría de los asistentes se viste para el calor y lleva algo para la lluvia.
 
 ## Los cabezas de cartel, jornada a jornada
 
@@ -34,7 +34,7 @@ Cada noche cuenta con su propio cabeza de cartel, de modo que las dos entradas f
 - **Segunda jornada, 31 de enero:** la encabeza Angela Zhang. A esta cantante y actriz taiwanesa se la conoce sobre todo por «Alas invisibles» (隐形的翅膀), una canción que toda una generación aprendió en el colegio.
 - **También en el cartel:** Keung To, el cantante hongkonés que saltó a la fama con el grupo masculino MIRROR, y Crowd Lu, cantautor taiwanés conocido por su pop suave de guitarra.
 
-En la página de venta de entradas, junto a la información de cada jornada, figuran el reparto de los artistas invitados entre ambos días y los horarios de las actuaciones.
+Las actuaciones de Keung To y Crowd Lu son el sábado 30 de enero.
 
 ## Una piscina de olas convertida en escenario
 
@@ -46,7 +46,7 @@ Pisar arena condiciona la forma de vestir. Los habituales de los conciertos de S
 
 ## Entradas y organización
 
-IMC Live Global organiza el festival. Las entradas de ambas jornadas se venden en etix.my, la plataforma malasia de venta de entradas, cuya página del evento detalla las categorías, las zonas con asiento o de pie y el día al que corresponde cada entrada.
+IMC Live Global organiza el festival. Las entradas de ambas jornadas se venden en etix.my, la plataforma malasia de venta de entradas, cuya página del evento detalla las categorías, las zonas con asiento o de pie y el día al que corresponde cada entrada. Los menores de tres años no pueden entrar.
 
 Como cada cabeza de cartel actúa una sola noche, los seguidores de un artista concreto suelen comprar la entrada de ese día y no la de ambos. Buena parte de quienes escuchen a Richie Jen el sábado no serán los mismos que bailen con Angela Zhang el domingo.
 
@@ -69,4 +69,4 @@ Los asistentes que conocen la zona suelen optar por alguna de estas soluciones:
 - **Pagar con tarjeta o monedero electrónico.** La mayoría de los puestos y tiendas de Sunway aceptan tarjetas y Touch 'n Go eWallet, y las tarjetas Touch 'n Go sirven también para pagar el tren.
 - **Fijar un punto de recogida lejos de la entrada.** A poca distancia de la salida principal, los conductores encuentran antes al pasajero.
 
-El público es cálido y ruidoso. Las barras de luz, las pancartas de los fans y los coros en mandarín y cantonés forman parte de la noche. Quienes no hablan estos idiomas suelen comprobar que basta con tararear el estribillo de «Corazón demasiado blando» o de «Alas invisibles» para sumarse a la fiesta.
+El público es cálido y ruidoso. Las pancartas de los fans y los coros en mandarín y cantonés forman parte de la noche. No se permiten los artículos no oficiales del espectáculo ni las barras de luz. Quienes no hablan estos idiomas suelen comprobar que basta con tararear el estribillo de «Corazón demasiado blando» o de «Alas invisibles» para sumarse a la fiesta.

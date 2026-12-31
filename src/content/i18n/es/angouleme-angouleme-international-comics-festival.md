@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: angouleme-angouleme-international-comics-festival
-srcHash: '4685e48ea3fb'
+srcHash: 'bcbf6ac59b1f'
 title: 'Festival Internacional del Cómic de Angulema: fechas, entradas y sedes'
 description: Las fechas de la edición de 2027 del Festival Internacional del Cómic de Angulema, que ahora se llama Angoulême Bande Dessinée, son del jueves 28 al domingo 31 de enero para el público, en la localidad francesa de Angulema (departamento de Charente).
-quickAnswer: Las fechas de la edición de 2027 del Festival Internacional del Cómic de Angulema, rebautizado como Angoulême Bande Dessinée, son del jueves 28 al domingo 31 de enero para el público. La sede es Angulema, en el departamento francés de Charente. El miércoles 27 de enero es una jornada reservada a los profesionales. Las entradas y el programa se publican en angouleme-bandedessinee.com. El festival ocupa todo el casco antiguo, situado sobre una meseta, y también la ribera que se extiende a sus pies.
+quickAnswer: Las fechas de la edición de 2027 del Festival Internacional del Cómic de Angulema, rebautizado como Angoulême Bande Dessinée, son del jueves 28 al domingo 31 de enero para el público. La sede es Angulema, en el departamento francés de Charente. El miércoles 27 de enero es una jornada reservada a los profesionales acreditados y a la prensa. Las entradas y el programa se publican en angouleme-bandedessinee.com. El festival ocupa todo el casco antiguo, situado sobre una meseta, y también la ribera que se extiende a sus pies.
 faq:
   - q: ¿Cuáles son las fechas del festival de cómic de Angulema en 2027?
-    a: Para el público, las fechas son del jueves 28 al domingo 31 de enero de 2027. El miércoles 27 de enero es una jornada reservada a los profesionales.
+    a: Para el público, las fechas son del jueves 28 al domingo 31 de enero de 2027. El miércoles 27 de enero es una jornada reservada a los profesionales acreditados y a la prensa.
   - q: ¿Dónde se publican las entradas y el programa?
     a: En angouleme-bandedessinee.com. Allí publica la organización las entradas, los precios, la lista de exposiciones y el programa de cada día.
   - q: ¿El festival tiene una sola sede?
@@ -22,13 +22,13 @@ faq:
 
 Durante cuatro días, toda Angulema se convierte en un gran festival de cómic. Su casco antiguo, rodeado de murallas, se asienta sobre un espolón rocoso que domina el río Charente. Cada año, a finales de enero, plazas, salas y calles se llenan de estands de editoriales, de exposiciones y de lectores con bolsas de tela cargadas de álbumes.
 
-Se trata del festival de cómic más conocido de Europa, cuya primera edición data de 1974. En él la *bande dessinée* en lengua francesa entrega sus máximos galardones: el Grand Prix de la Ville d'Angoulême, que premia toda una trayectoria, y el Fauve d'Or, destinado al mejor álbum del año. En unas pocas calles conviven además el manga, el cómic estadounidense, los fanzines de pequeñas editoriales y los libros infantiles.
+Se trata del festival de cómic más conocido de Europa, cuya primera edición data de 1974. En él se entregan algunos de los galardones más importantes de la *bande dessinée* en lengua francesa. En la edición de 2027, la entrega de los nueve premios conocidos como Phoenix es el viernes 29 de enero y el anuncio del Phoenix de la Ville d'Angoulême, el domingo 31 de enero. En unas pocas calles conviven además el manga, el cómic estadounidense, los fanzines de pequeñas editoriales y los libros infantiles.
 
 ## Las fechas de 2027 y la jornada profesional
 
 El festival, que ahora lleva el nombre de Angoulême Bande Dessinée, abre al público del jueves 28 al domingo 31 de enero de 2027. Son, por tanto, cuatro jornadas abiertas: dos días laborables y un fin de semana completo.
 
-Para el sector, las puertas se abren un día antes. El miércoles 27 de enero es una jornada reservada a profesionales, pensada para editoriales, agentes, compradores de derechos y prensa. Quienes tienen una entrada general acceden a partir del jueves.
+Para el sector, las puertas se abren un día antes. El miércoles 27 de enero es una jornada profesional destinada a los profesionales acreditados, entre ellos editores, agentes y compradores de derechos, y a la prensa. Quienes tienen una entrada general acceden a partir del jueves.
 
 El fin de semana es cuando llegan las familias y los visitantes de un día procedentes de Burdeos y Poitiers. Por eso, quienes prefieren recorrer los estands con más holgura suelen elegir el jueves y el viernes.
 

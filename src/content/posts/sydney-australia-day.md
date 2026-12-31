@@ -11,8 +11,8 @@ eventVerifiedOn: '2026-12-30'
 eventRecurring: true
 eventVenue: Sydney Harbour
 eventOrganizer:
-  name: City of Sydney
-  url: https://www.cityofsydney.nsw.gov.au/
+  name: Australia Day Council of NSW
+  url: https://www.australiaday.com.au/
 eventOffers:
   free: true
   currency: AUD
@@ -25,14 +25,14 @@ gallery:
 tags:
   - sydney
   - event
-quickAnswer: Australia Day in Sydney falls on Tuesday, January 26, 2027, and Sydney Harbour is the venue for the City of Sydney's free ceremonies, cultural events, family activities and maritime entertainment. The core programme is free and needs no tickets. Most people watch from the foreshore around Circular Quay, The Rocks and the Royal Botanic Garden, and they arrive by train or ferry because the city centre is crowded and short on parking.
+quickAnswer: Australia Day in Sydney falls on Tuesday, January 26, 2027, and Sydney Harbour is the venue for the City of Sydney's free ceremonies, cultural events, family activities and maritime entertainment. Most of the programme is free and needs no ticket. A seat at Australia Day Live and a place aboard a Ferrython ferry take a free ticket. Most people watch from the foreshore around Circular Quay, The Rocks and the Royal Botanic Garden, and they arrive by train or ferry because the city centre is crowded and short on parking.
 faq:
   - q: What is the date of Australia Day in Sydney in 2027?
-    a: The date is Tuesday, January 26, 2027. It is a national public holiday, and Sydney Harbour is the venue for the City of Sydney's free programme of ceremonies, cultural events, family activities and maritime entertainment.
+    a: The date is Tuesday, January 26, 2027. It is a national public holiday, and Sydney Harbour hosts a free programme of ceremonies, cultural events, family activities and maritime entertainment.
   - q: Do I need tickets for Australia Day on Sydney Harbour?
-    a: The core ceremonies and harbour entertainment are free and need no ticket. Harbour cruises, waterfront restaurants and private venues sell their own packages, and their prices are on their own websites. The City of Sydney publishes the event schedule on its official site.
+    a: The core ceremonies and harbour entertainment are free and need no ticket. Boarding a Ferrython ferry or sitting in the Sydney Opera House Forecourt for Australia Day Live takes a free ticket, and both are released at 10am on January 14, 2027. Harbour cruises, waterfront restaurants and private venues sell their own packages, and their prices are on their own websites. The Australia Day Council of NSW website has the official harbour programme and ticket releases.
   - q: How do I get to the Australia Day events at Sydney Harbour?
-    a: Most people take the train to Circular Quay, Wynyard or Town Hall, or a ferry into Circular Quay. Roads around the Quay and The Rocks have event closures and parking is scarce. Transport for NSW lists any extra holiday services on its Trip Planner, and Opal cards or contactless bank cards work on all of them.
+    a: Most people take the train to Circular Quay, Wynyard or Town Hall, or a ferry into Circular Quay. Ferries do not serve Circular Quay from 11:45am to 12:45pm or from 7pm to 10pm on January 26. Roads around the Quay and The Rocks have event closures and parking is scarce. Transport for NSW lists any extra holiday services on its Trip Planner, and Opal cards or contactless bank cards work on all of them.
   - q: Where is the best place to watch the ferries and tall ships?
     a: Circular Quay and the Opera House forecourt put you closest to the action. The lawns of the Royal Botanic Garden near Mrs Macquarie's Chair, Barangaroo Reserve and the north shore at Milsons Point and Kirribilli have more room and wide harbour views.
   - q: Why do some people call it Invasion Day?
@@ -49,15 +49,16 @@ heroImage:
     'y': 28
     top: 22
     bottom: 34
+updatedDate: '2026-12-31'
 ---
 
 ## Date, venue and what entry involves
 
 The date is Tuesday, January 26, 2027. It falls on a weekday, so the national public holiday sits on the 26th itself and shops and offices across New South Wales close or run holiday hours.
 
-The venue is Sydney Harbour, and the City of Sydney is the organiser. The programme covers free ceremonies, cultural events, family activities and maritime entertainment on the water. The organiser publishes the full schedule and individual event details on its official site.
+The venue is Sydney Harbour. The programme covers free ceremonies, cultural events, family activities and maritime entertainment on the water. The Australia Day Council of NSW website has the full schedule, individual event details and ticket releases.
 
-Free entry means no ticket booth and no gate on most of the foreshore. The things that do charge are separate operators: harbour cruises, waterfront restaurants and private terraces sell their own Australia Day packages, with prices on their own sites.
+Free entry means no ticket booth and no gate on most of the foreshore. Only the Ferrython ferries and the seats in the Sydney Opera House Forecourt for Australia Day Live are ticketed. The things that do charge are separate operators: harbour cruises, waterfront restaurants and private terraces sell their own Australia Day packages, with prices on their own sites.
 
 ## A day with two names
 
@@ -91,7 +92,7 @@ Late January is the middle of Sydney's summer, and the foreshore has little shad
 
 The car stays at home. Roads around Circular Quay, Macquarie Street and The Rocks have special event closures on big harbour days. City parking is limited and expensive even on ordinary days.
 
-Circular Quay station sits on the City Circle, right on the waterfront, and Wynyard and Town Hall are a short walk away. Ferries are the most scenic way in from Manly, the north shore or Parramatta. Expect them to be full, since half the city has the same idea.
+Circular Quay station sits on the City Circle, right on the waterfront, and Wynyard and Town Hall are a short walk away. Ferries are the most scenic way in from Manly, the north shore or Parramatta. Circular Quay has no ferry services from 11:45am to 12:45pm or from 7pm to 10pm, and F3 Parramatta River ferries use Barangaroo Wharf during both periods. Expect them to be full, since half the city has the same idea.
 
 Transport for NSW usually adds extra services on Australia Day and publishes them on its Trip Planner. Opal cards and contactless bank cards both work on the gates and ferry wharves, so you don't have to queue for a paper ticket.
 
@@ -113,4 +114,4 @@ The Museum of Contemporary Art Australia faces the Quay from the western side. I
 
 On the eastern side, the Art Gallery of New South Wales sits at the edge of the Domain, a short walk through the Botanic Garden. For a bigger view, the Sydney Harbour Bridge has a walkway along its eastern side, reached by stairs from Cumberland Street in The Rocks. From there the whole harbour is laid out below you.
 
-Many visitors finish the day on a ferry, riding out to Manly or Watsons Bay as the light drops. A return trip on a commuter ferry shows you the same water the parade used, for the price of an Opal fare.
+Many visitors finish the day on a ferry, riding out to Manly as the light drops. The F1 Manly ferry uses Barangaroo Wharf instead of Circular Quay from 7pm to 10pm. The F9 Watsons Bay ferry does not run on January 26. A return trip on a commuter ferry shows you the same water the parade used, for the price of an Opal fare.

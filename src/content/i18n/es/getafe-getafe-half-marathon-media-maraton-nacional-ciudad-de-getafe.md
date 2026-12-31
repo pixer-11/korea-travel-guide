@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: getafe-getafe-half-marathon-media-maraton-nacional-ciudad-de-getafe
-srcHash: '9ac1f5aed2cc'
+srcHash: 'd3958f638502'
 title: 'Media Maratón Nacional Ciudad de Getafe: fechas, inscripción y sede (Getafe)'
 description: La Media Maratón Nacional Ciudad de Getafe es una carrera en ruta de 21.097 km que recorre Getafe, la ciudad situada justo al sur de Madrid.
 quickAnswer: La Media Maratón Nacional Ciudad de Getafe es una carrera en ruta de 21.097 km por las calles de Getafe, la ciudad situada justo al sur de Madrid. La fecha de la 27.ª edición es el domingo 31 de enero de 2027, con salida a las 10:30 en la avenida Juan de Borbón, junto al Estadio Juan de la Cierva. Desde Madrid, la mayoría de los corredores llega en la línea C-4 de Cercanías o en la Línea 12 de Metro.
@@ -22,7 +22,7 @@ faq:
 
 Esta carrera es de Getafe, no de Madrid. La ciudad, a unos 13 km al sur de la Puerta del Sol, constituye un municipio propio. Cuenta con un campus universitario, una planta de Airbus, una catedral y un club de fútbol en LaLiga.
 
-La media maratón es toda una institución local. Su 27.ª edición se conoce con dos nombres: en Getafe se la llama Media Maratón Nacional Ciudad de Getafe, aunque en algunos listados figura como Media Maratón Internacional Ciudad de Getafe. Ambos designan la misma prueba, disputada sobre la distancia estándar de media maratón.
+La media maratón es toda una institución local. Su 27.ª edición se conoce con dos nombres: en Getafe se la llama Media Maratón Nacional Ciudad de Getafe y también se la conoce como Media Maratón Internacional Ciudad de Getafe. Ambos designan la misma prueba, disputada sobre la distancia estándar de media maratón.
 
 ## La edición de 2027: fecha, salida y distancia
 
@@ -35,7 +35,7 @@ Lo esencial cabe en pocas líneas:
 - **Salida:** avenida Juan de Borbón
 - **Centro de la prueba:** Estadio Juan de la Cierva
 
-Esta guía no recoge el precio de la inscripción. Tanto el importe como los detalles para retirar el dorsal figuran en la página de inscripción de la carrera; conviene buscar la expresión *recogida de dorsales*.
+Los corredores deben tener al menos 18 años el día de la carrera. El plazo de inscripción termina a las 00:00 del 26 de enero de 2027 o al alcanzarse las 6.000 inscripciones, lo que ocurra primero. Para saber dónde y cuándo retirar el dorsal, conviene buscar la expresión *recogida de dorsales*. La recogida es en el Pabellón Felipe Reyes, Avenida de España 63, los días 29 y 30 de enero de 10:00 a 20:00. El 31 de enero solo pueden recoger el dorsal los corredores residentes fuera de la Comunidad de Madrid, de 8:15 a 10:00 en el Polideportivo Juan de la Cierva. Es necesario presentar el justificante de inscripción o el DNI.
 
 ## El Estadio Juan de la Cierva y la salida en la avenida Juan de Borbón
 

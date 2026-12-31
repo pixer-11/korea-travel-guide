@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: london-1verse-2nd-world-tour-london
-srcHash: '6a9a4c1695a7'
+srcHash: 'a37df26e5726'
 title: '1VERSE 2nd World Tour en Londres: fecha, entradas y recinto'
 description: 'La gira 1VERSE 2nd World Tour tiene una única fecha en Londres: el 4 de febrero de 2027, en el Islington Assembly Hall de Upper Street, en el barrio de Islington.'
-quickAnswer: 'La gira 1VERSE 2nd World Tour tiene una única fecha en Londres: el 4 de febrero de 2027, en el Islington Assembly Hall de Upper Street, en el barrio de Islington. Las entradas para la gira «Uncharted Territories» están a la venta en dice.fm. El concierto está reservado a mayores de 14 años, y quienes tengan 14 o 15 años deben ir acompañados de un adulto.'
+quickAnswer: 'La gira 1VERSE 2nd World Tour tiene una única fecha en Londres: el 4 de febrero de 2027, en el Islington Assembly Hall de Upper Street, en el barrio de Islington. Las entradas para la gira «Uncharted Territories» están a la venta en dice.fm. El concierto es para personas de 14 años en adelante, y quienes tengan 14 o 15 años deben ir acompañados de un adulto con entrada general.'
 faq:
   - q: ¿Cuándo y dónde es el concierto de 1VERSE en Londres?
-    a: La fecha de Londres es el 4 de febrero de 2027, y el recinto es el Islington Assembly Hall, en Upper Street (Islington). Forma parte de «Uncharted Territories», la segunda gira mundial de 1VERSE.
+    a: La fecha de Londres es el 4 de febrero de 2027, y el recinto es el Islington Assembly Hall, en Upper Street (Islington). La apertura de puertas para el público general es a las 18:20 y el inicio del concierto, a las 19:00. Forma parte de «Uncharted Territories», la segunda gira mundial de 1VERSE.
   - q: ¿Dónde se venden las entradas?
     a: Las entradas se venden en Dice, a través de dice.fm. Se guardan en la aplicación de Dice y, en la puerta, se escanean desde el teléfono. Las devoluciones se tramitan mediante la lista de espera de Dice.
   - q: ¿Hay límite de edad?
@@ -22,7 +22,7 @@ faq:
 
 En su segunda gira mundial, 1VERSE tiene una única fecha en Londres: el 4 de febrero de 2027, en el Islington Assembly Hall. La gira lleva por título «Uncharted Territories», y en el calendario británico la parada inmediatamente anterior a Londres es Mánchester.
 
-Dice (dice.fm) publica las entradas y la información del concierto de Londres. Los precios y los horarios de actuación figuran en esa página; aquí no se ofrece ninguna cifra fija.
+Dice (dice.fm) publica las entradas y la información del concierto de Londres. La apertura de puertas para el público general es a las 18:20 y el inicio del concierto, a las 19:00. El horario de acreditación es de 15:20 a 15:40 para Everything, de 16:20 a 16:40 para VVIP y de 16:50 a 17:10 para VIP.
 
 ## Así es el Islington Assembly Hall
 
@@ -36,7 +36,7 @@ Para una gira de K-pop, la sala es pequeña, y precisamente ahí reside gran par
 
 ## Normas de acceso
 
-Para el 4 de febrero, el organizador establece las siguientes normas. El concierto está reservado a mayores de 14 años, y quienes tengan 14 o 15 años deben ir acompañados de un adulto. El personal puede pedir un documento de identidad válido con fotografía: pasaporte, permiso de conducir, tarjeta 14+ Zip Oyster con foto o tarjeta CitizenCard. No se aceptan fotocopias.
+Para el 4 de febrero, el organizador establece las siguientes normas. El concierto es para personas de 14 años en adelante, y quienes tengan 14 o 15 años deben ir acompañados de un adulto con entrada general. El personal puede pedir un documento de identidad válido con fotografía: pasaporte, permiso de conducir, tarjeta 14+ Zip Oyster con foto o tarjeta CitizenCard. No se aceptan fotocopias.
 
 ## Cómo funciona un concierto de Dice en Islington
 

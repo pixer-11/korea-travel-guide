@@ -36,18 +36,19 @@ tags:
 quickAnswer: The German Masters (Snooker) is played at the Tempodrom in Berlin's Kreuzberg district from January 25 to 31, 2027, a short walk from Anhalter Bahnhof S-Bahn station. It is a ranking event on the World Snooker Tour, and the Tour publishes the dates, venue and ticket links on its official site. Fans usually treat the week as a mix of long sessions in the arena and winter sightseeing between them.
 faq:
   - q: When is the 2027 German Masters snooker tournament?
-    a: The 2027 German Masters runs from January 25 to 31, 2027, at the Tempodrom in Berlin. The World Snooker Tour publishes the session schedule and draw on its official site.
+    a: The 2027 German Masters runs from January 25 to 31, 2027, at the Tempodrom in Berlin. Sessions start at 3pm and 8pm on Monday, at 10am, 3pm and 8pm from Tuesday to Thursday, and at 2pm and 8pm from Friday to Sunday.
   - q: How do I get to the Tempodrom?
     a: The Tempodrom is at Möckernstraße 10 in Kreuzberg. The nearest station is Anhalter Bahnhof (S1, S2, S25, S26), a few minutes' walk away. Möckernbrücke U-Bahn (U1, U3, U7) and Potsdamer Platz are also within walking distance. Parking is limited, so most fans use public transport.
   - q: How long is a session and how many should I see?
-    a: Each day is split into separate sessions, and a ticket generally covers one session. Many visitors pick one early-week session to see more players and one weekend session for the fuller arena and bigger crowd.
+    a: Each day is split into separate sessions, with tickets for individual sessions or a whole day. Many visitors pick one early-week session to see more players and one weekend session for the fuller arena and bigger crowd.
   - q: What are the rules for spectators at a snooker match?
-    a: Stay still and quiet while a player is taking a shot, silence your phone and avoid flash photography. Move in and out only between frames. Applaud after frame-winning shots, long pots and big breaks, not while the balls are still rolling.
+    a: Stay still and quiet while a player is taking a shot and silence your phone. Bags and backpacks must be no larger than DIN A4, 21 × 29.7 cm. Cameras, laptops, tablets and recording equipment are not allowed inside. Move in and out only between frames. Applaud after frame-winning shots, long pots and big breaks, not while the balls are still rolling.
   - q: What is there to do near the Tempodrom between sessions?
     a: The Deutsches Technikmuseum, the Topographie des Terrors and Potsdamer Platz are all within walking distance. The Liquidrom spa is inside the Tempodrom building. For food after a session, Kreuzberg around Bergmannstraße and Mehringdamm has plenty of late-opening options.
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-30'
+updatedDate: '2026-12-31'
 ---
 A white, peaked roof rises over the old rail land beside Anhalter Bahnhof. Inside, the light drops to one green rectangle. For a week each winter, the Tempodrom's tent-shaped arena becomes one of the loudest rooms in snooker between shots, and one of the quietest during them.
 
@@ -63,13 +64,13 @@ That shape matters for snooker. Seating rises steeply on every side of the arena
 
 The tournament fills seven days. Fans who come for the whole week see the field thin out day by day, from a busy floor to a single table under the lights for the final.
 
-Ranking events of this kind usually start with several matches running at once in the early rounds. They then move to one table as the stakes rise. Each day is split into separate sessions, and a ticket generally covers one session rather than the whole day.
+Ranking events of this kind usually start with several matches running at once in the early rounds. They then move to one table as the stakes rise. Each day is split into separate sessions, with tickets for individual sessions or a whole day. Sessions start at 3pm and 8pm on Monday, at 10am, 3pm and 8pm from Tuesday to Thursday, and at 2pm and 8pm from Friday to Sunday.
 
 What that means in practice:
 
 - **Early in the week:** more matches, more players, more chances to see a favourite.
 - **Weekend:** fewer matches, longer frames, and the fullest arena.
-- **Final day:** one match, often stretched across two sessions.
+- **Final day:** one best-of-19 match across two sessions.
 
 The World Snooker Tour publishes the draw, the session schedule and the results on its official site.
 
@@ -83,7 +84,7 @@ Other options:
 - **Potsdamer Platz** (S-Bahn and U2) is within walking distance for anyone staying in Mitte.
 - **From BER airport**, regional trains and the S-Bahn reach the city centre, and changing for Anhalter Bahnhof is straightforward.
 
-Parking around the venue is limited, so most spectators come by public transport.
+Parking around the venue is limited, so most spectators come by public transport. Bags and backpacks must be no larger than DIN A4, 21 × 29.7 cm.
 
 ## Silence under the tent: how a snooker crowd behaves
 
@@ -93,7 +94,7 @@ What regular spectators do:
 
 - **Stay still during shots.** Movement in the player's eyeline is the worst offence in the room.
 - **Move between frames.** Ushers usually hold people at the doors until a frame ends, so leaving mid-frame can mean waiting outside.
-- **Silence phones and skip the flash.** A ringtone gets the referee's attention and the crowd's disapproval.
+- **Silence phones.** A ringtone gets the referee's attention and the crowd's disapproval. Cameras, laptops, tablets and recording equipment are not allowed inside.
 - **Applaud at the right moment:** after a frame-winning shot, a long pot or a big break, not while the balls are still moving.
 - **Follow the referee.** When the referee asks for quiet, the room obeys within seconds.
 

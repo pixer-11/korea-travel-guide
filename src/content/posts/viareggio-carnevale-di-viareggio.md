@@ -42,7 +42,7 @@ faq:
     a: A parade lasts about three hours, and most people make a full afternoon of it. They walk the circuit, see each float more than once and then stay for food on the seafront. With a visit to the Cittadella, a weekend works well.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-31'
 ---
 
 ## Floats taller than the hotels
@@ -55,7 +55,7 @@ The floats are built of *cartapesta*, papier-mâché laid over frames. Hidden cr
 
 The 154th edition covers January 30 to February 20, 2027. Within those dates are six Corsi Mascherati, the parades of giant floats:
 
-- Saturday 30 January, 4pm: the opening parade, with fireworks at the end
+- Saturday 30 January, 4pm: the opening parade
 - Thursday 4 February, 5pm: the evening parade
 - Sunday 7 February, 3pm
 - Tuesday 9 February, 3pm
@@ -72,7 +72,7 @@ The floats are made at the Cittadella del Carnevale, a ring of large workshop ha
 
 ## Tickets on Vivaticket
 
-The parade circuit is fenced off on parade days, and you need a ticket to get in. Tickets are sold online at carnevaleviareggio.vivaticket.it and, on the day, at the ticket offices by the entrances. A standard ticket is valid for one parade, on the date you choose when you buy it. Seats in the stands cost extra, and children up to 1.20 m tall go in free.
+The parade circuit is fenced off on parade days, and you need a ticket to get in. Tickets are sold online at carnevaleviareggio.vivaticket.it and, on the day, at the ticket offices by the entrances. A standard ticket is valid for one parade, on the date you choose when you buy it. To get back in after leaving, you need a re-entry token and your valid ticket. Seats in the stands cost extra, and children up to 1.20 m tall go in free.
 
 Standing tickets let you walk the circuit and follow the floats. Seats in the stands give you a fixed view, which matters more on the crowded weekend dates. Families with small children often go for the stands so the kids are not stuck at knee height in the crowd.
 

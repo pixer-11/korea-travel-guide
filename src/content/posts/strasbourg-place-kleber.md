@@ -39,25 +39,26 @@ place:
 tags:
   - "strasbourg"
   - "Christmas market"
-quickAnswer: "Place Kléber is the main square of central Strasbourg, a broad pedestrian space on the Grande Île a few minutes' walk from the cathedral. It is a public square open 24 hours, and the Homme de Fer tram stop sits at its southwest corner. Each Advent it holds the Great Christmas Tree, the centrepiece of the city's Christmas market and its busiest season."
+quickAnswer: Place Kléber is the main square of central Strasbourg, a broad pedestrian space on the Grande Île a few minutes' walk from the cathedral. It is a public square open 24 hours, and the Homme de Fer tram stop sits at its northern end. Each Advent it holds the Great Christmas Tree, the centrepiece of the city's Christmas market and its busiest season.
 faq:
-  - q: "How do I get to Place Kléber by public transport?"
-    a: "Take the tram to Homme de Fer, the main interchange of Strasbourg's network, which sits just off the square's southwest corner. Lines A and D run there from the central station in a few minutes. You can also walk from the station in about 15 minutes."
-  - q: "When is the Great Christmas Tree on Place Kléber?"
-    a: "The tree stands on the square through Advent as the centrepiece of the Strasbourg Christmas market. The City of Strasbourg organises the market and sets its dates each year. Evenings and weekends draw the biggest crowds, and visitors after a calmer view usually come on weekday daytimes."
-  - q: "Is Place Kléber open at night?"
-    a: "Yes. It's a public square, open 24 hours, and people walk through at all hours. Shops, cafés and the Aubette 1928 interiors keep their own, shorter hours."
-  - q: "How long should I spend at Place Kléber?"
-    a: "Around 15 minutes covers the square, the Kléber statue and the Aubette's façade. Allow an hour if you add the Aubette 1928 rooms or a stop at a café terrace."
-  - q: "What is near Place Kléber?"
-    a: "Strasbourg Cathedral is about a 10-minute walk east. Place Broglie and Place Gutenberg, both Christmas market squares, are close by, and the canals of Petite France lie to the southwest past the Homme de Fer tram stop."
+  - q: How do I get to Place Kléber by public transport?
+    a: Take the tram to Homme de Fer, the main interchange of Strasbourg's network, which sits at the square's northern end. Lines A and D run there from the central station in a few minutes. You can also walk from the station in about 15 minutes.
+  - q: When is the Great Christmas Tree on Place Kléber?
+    a: The tree stands on the square through Advent as the centrepiece of the Strasbourg Christmas market. The City of Strasbourg organises the market and sets its dates each year. Evenings and weekends draw the biggest crowds, and visitors after a calmer view usually come on weekday daytimes.
+  - q: Is Place Kléber open at night?
+    a: Yes. It's a public square, open 24 hours, and people walk through at all hours. Shops, cafés and the Aubette 1928 interiors keep their own, shorter hours.
+  - q: How long should I spend at Place Kléber?
+    a: Around 15 minutes covers the square, the Kléber statue and the Aubette's façade. Allow an hour if you add the Aubette 1928 rooms or a stop at a café terrace.
+  - q: What is near Place Kléber?
+    a: Strasbourg Cathedral is about a 10-minute walk east. Place Broglie and Place Gutenberg, both Christmas market squares, are close by, and the canals of Petite France lie to the southwest.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## A square built for crossing
 
-Strasbourg funnels through here. Trams glide past the southwest corner and shoppers cut diagonally between the arcaded streets. Café terraces line the edges, and in the middle stands a bronze general on a tall pedestal, looking out over all of it.
+Strasbourg funnels through here. Trams glide past the northern end and shoppers cut diagonally between the arcaded streets. Café terraces line the edges, and in the middle stands a bronze general on a tall pedestal, looking out over all of it.
 
 Place Kléber is the largest square on the Grande Île, the river-ringed old centre that UNESCO listed in 1988. It is wide, open and paved, with no traffic beyond delivery vans and bicycles. You are never far from its edges: shops and cafés frame all four sides, and the long neoclassical front of the Aubette closes off the north.
 
@@ -89,7 +90,7 @@ This is the square's peak season by a wide margin. Crowds are thickest in the ev
 
 ## Reaching Kléber by tram
 
-Strasbourg's tram network makes this the easiest square in the city to reach. The Homme de Fer stop, just off the southwest corner, is the main interchange of the whole system. Several lines meet under its circular glass canopy, including A and D from the central station.
+Strasbourg's tram network makes this the easiest square in the city to reach. The Homme de Fer stop, at the northern end of the square, is the main interchange of the whole system. Several lines meet under its circular glass canopy, including A and D from the central station.
 
 From the station, the ride takes a few minutes. Walking is also simple: about 15 minutes east along the old streets. Cars are another matter. The centre is largely pedestrianised, so drivers typically use a park-and-ride on the edge of town and take the tram in.
 
@@ -111,7 +112,7 @@ The square works best as a starting point. Most of the Grande Île is within a 1
 
 - **Strasbourg Cathedral:** east through the old streets, about 10 minutes on foot. Its single spire rises above the rooftops as you go.
 - **Place Gutenberg:** south of the cathedral, with its statue of the printing pioneer, another stop on the Christmas market circuit.
-- **Petite France:** southwest, past the Homme de Fer, where half-timbered houses line the canals of the Ill.
+- **Petite France** lies to the southwest, where half-timbered houses line the canals of the Ill.
 - **Place Broglie:** a short walk northeast, a long tree-lined square that hosts the largest stretch of Christmas chalets.
 
 A loop of the square itself takes 15 minutes, longer if you stop at the statue and look up at the Aubette. Add the Aubette 1928 rooms or a café terrace and you have a solid hour before setting off for the cathedral.

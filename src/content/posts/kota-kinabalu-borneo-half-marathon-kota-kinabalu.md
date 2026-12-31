@@ -32,11 +32,11 @@ tags:
 quickAnswer: The Borneo Half Marathon (Kota Kinabalu) takes place on Sunday, January 31, 2027, starting and finishing at Padang Merdeka in Kota Kinabalu's city centre. Organised by the Kinabalu Running Club, it offers a half marathon and a 10.5km category, and registration runs through ticket2u.com.my.
 faq:
   - q: When is the Borneo Half Marathon 2027?
-    a: It takes place on Sunday, January 31, 2027, in Kota Kinabalu, Sabah. The full schedule is published on the event's page at ticket2u.com.my.
+    a: It takes place on Sunday, January 31, 2027, in Kota Kinabalu, Sabah. The half marathon starts at 4:30am with an 8am cut-off, and the 10.5km starts at 5:30am with a 7:30am cut-off.
   - q: Where does the race start and finish?
     a: The race is based at Padang Merdeka, the open field in Kota Kinabalu's city centre, within walking distance of Gaya Street, the waterfront and most downtown hotels.
   - q: What distances can I run?
-    a: 'There are two categories: the half marathon (21.1km) and a 10.5km race. Registration for both runs through ticket2u.com.my, organised by the Kinabalu Running Club.'
+    a: 'There are two categories: the half marathon (21.1km) and a 10.5km race. Registration is through ticket2u.com.my, organised by the Kinabalu Running Club. Half marathon runners must be at least 18 on race day.'
   - q: How do I get to Kota Kinabalu and to the venue?
     a: Kota Kinabalu International Airport is about 8km from the city centre, and most visitors use Grab or a taxi. Runners staying downtown usually walk to Padang Merdeka on race morning.
   - q: What is there to do after the race?
@@ -44,6 +44,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-20'
+updatedDate: '2026-12-31'
 ---
 
 ## Race day at a glance
@@ -53,7 +54,7 @@ This race belongs to Kota Kinabalu's compact old centre. The Borneo Half Maratho
 There are two categories:
 
 - **Half marathon** (21.1km)
-- **10.5km**, exactly half the main distance
+- **10.5km**, roughly half the main distance
 
 Registration, category details and the event schedule are published on the official ticket page at **ticket2u.com.my**, the Malaysian ticketing platform the organiser uses. Prices sit there too, so that page is the reference for anything to do with fees or entitlements.
 
@@ -78,7 +79,7 @@ Experienced local runners usually:
 - Run the first few kilometres slower than feels natural
 - Wear a cap even in the dark, for the stretch after sunrise
 
-The exact route and flag-off times for each category are listed by the organiser through the ticket2u.com.my event page.
+The half marathon starts at 4:30am with an 8am cut-off, and the 10.5km starts at 5:30am with a 7:30am cut-off. The organiser lists the route on the ticket2u.com.my event page.
 
 ## Sunday morning on Gaya Street
 
@@ -107,7 +108,7 @@ Many visitors turn the race into a longer trip. **Jesselton Point**, the ferry t
 
 ## How race morning works here
 
-Malaysian race mornings follow a familiar rhythm. Runners collect their race packs, with bib and event shirt, before the weekend; the collection venue and timing are set by the organiser and listed with the event. On the morning itself, participants usually walk to Padang Merdeka in the dark, with enough time for bag drop and warm-up before their category's flag-off.
+Malaysian race mornings follow a familiar rhythm. Runners collect their race packs, with bib and event shirt, at Dewan Serbaguna Masyarakat Luyang on Jalan Angsa from 10am to 6pm on January 29 and 30. They need their confirmation email or QR code and valid photo ID. There is no race-day collection. On the morning itself, participants usually walk to Padang Merdeka in the dark, with enough time for bag drop and warm-up before their category's flag-off.
 
 A few local habits help you blend in:
 

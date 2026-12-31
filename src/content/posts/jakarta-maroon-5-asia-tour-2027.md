@@ -35,7 +35,7 @@ faq:
   - q: Did the Maroon 5 Jakarta show move venues?
     a: Yes. The concert was moved from Jakarta International Stadium in North Jakarta to Indonesia Arena at GBK. Older posts that name the stadium point to the wrong part of the city.
   - q: Where are tickets sold?
-    a: The official ticket page is maroon5jakarta2027.com. It also carries the seating plans and entry rules, and it is the only reliable source for ticket prices. The name on the ticket has to match your ID, because the e-voucher is exchanged for a wristband against photo ID.
+    a: The official ticket channels are maroon5jakarta2027.com and Tiket.com. The event website also carries the seating plans and entry rules. Wheelchair-accessible seating is limited to CAT 2. The name on the ticket has to match your ID, because the e-voucher is exchanged for a wristband against photo ID.
   - q: How do people get to Indonesia Arena?
     a: Most fans use Jakarta's MRT or TransJakarta buses, which serve the Senayan area, or a Gojek or Grab ride. Friday evening traffic around Sudirman is very heavy, so road trips usually take far longer than the distance suggests.
   - q: What's nearby for food or a hotel?
@@ -45,7 +45,7 @@ draft: false
 eventOrganizer:
   name: TEM Presents
   url: https://maroon5jakarta2027.com/
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-31'
 ---
 
 Friday night in Senayan, and the GBK complex fills up. Office workers come off Jalan Sudirman, and fans in band shirts gather around the arena doors. Fourteen-year-olds who know "Memories" stand next to parents who first heard "This Love" on the radio.
@@ -56,9 +56,9 @@ Maroon 5's Jakarta stop sits inside Indonesia's best-known sports complex. The c
 
 The Jakarta date is **February 5, 2027**, a Friday. The show is part of Maroon 5's Asia Tour 2027.
 
-The venue is **Indonesia Arena, Gelora Bung Karno (GBK), Jakarta**. The concert was moved there from Jakarta International Stadium, which stands in the north of the city. Any ticket, hotel or travel plan built around the old stadium points to the wrong side of Jakarta.
+The venue is **Indonesia Arena, Gelora Bung Karno (GBK), Jakarta**. The concert was moved there from Jakarta International Stadium, which stands in the north of the city. Any hotel or travel plan built around the old stadium points to the wrong side of Jakarta.
 
-Tickets, seating plans and entry rules are on the official page, **maroon5jakarta2027.com**. Its stated prices are the only ones to trust. Resellers on social media are a familiar problem at big Jakarta shows, and the organiser declares resold tickets invalid. Tickets bought before the move stay valid for the new venue; the refund period for it ended on December 20, 2026.
+Tickets, seating plans and entry rules are on the official page, **maroon5jakarta2027.com**. Tiket.com is also an authorised ticket seller. Resellers on social media are a familiar problem at big Jakarta shows, and the organiser declares resold tickets invalid. Tickets bought before the move stay valid for the new venue; the refund period for it ended on December 20, 2026.
 
 ## Indonesia Arena inside the GBK complex
 
@@ -74,7 +74,7 @@ The organiser's rules decide most of what goes in your bag:
 - A light rain jacket or poncho for the walk between the road and the doors
 - A charged phone for the ride home, and earplugs if you're bringing children
 
-Once you're in, you can't leave and come back. Children under 3 aren't admitted, and under 14s have to come with a parent or guardian aged 18 or over. The standing area is closed to anyone under 14 or shorter than 140 cm.
+Once you're in, you can't leave and come back. Children under 3 aren't admitted, and under 14s have to come with a parent or guardian aged 18 or over. The Festival standing area is closed to anyone under 14 or shorter than 140 cm, wheelchair users and pregnant women. Wheelchair-accessible seats are available only in CAT 2 and are limited in number.
 
 ## Getting to Senayan on a Friday night
 

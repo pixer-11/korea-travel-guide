@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: da-nang-ba-na-hills
-srcHash: '7edcf665b58d'
+srcHash: '38bacbf0373b'
 title: 'Ba Na Hills: guía de viaje de Da Nang (4,4★)'
 description: 'Ba Na Hills es una estación de montaña de estilo colonial francés y parque temático situado sobre Da Nang, a la que se llega en uno de los teleféricos monocable más largos del mundo, famosa por el Puente Dorado sostenido por gigantescas manos de piedra. 4,4★ (100.080 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Ba Na Hills es una estación de montaña de estilo colonial francés y parque temático situado sobre Da Nang, a la que se llega en uno de los teleféricos monocable más largos del mundo, famosa por el Puente Dorado sostenido por gigantescas manos de piedra. Conviene ir un día entre semana, llegar a la estación del teleférico justo a la apertura y reservar un día completo (de 8 a 10 horas) contando el transporte. Es un lugar muy concurrido, así que llegar temprano es, sin duda, la mejor decisión que se puede tomar.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el mejor momento del día para visitar el Puente Dorado?
     a: A primera hora de la mañana, idealmente justo al abrir. La niebla y las nubes suelen acumularse en la cresta de la montaña por la tarde, lo que puede ocultar tanto la vista como el propio puente.
   - q: ¿Cómo se llega a Ba Na Hills desde Da Nang?
-    a: Las opciones habituales son el taxi, Grab o una excursión organizada, con un trayecto de entre 45 minutos y una hora hasta la estación base del teleférico, en el distrito de Hoa Vang.
+    a: Las opciones habituales son el taxi, Grab o una excursión reservada con antelación, con un trayecto de entre 45 minutos y una hora hasta la estación base del teleférico, en la comuna de Ba Na.
   - q: ¿Vale la pena visitar Ba Na Hills a pesar de las aglomeraciones?
     a: Es una atracción muy popular, así que hay que contar con mucha compañía. Ir un día entre semana y llegar a la apertura son las mejores formas de disfrutar del Puente Dorado y los jardines con menos gente alrededor.
   - q: ¿Es necesario reservar las entradas con antelación?
@@ -20,15 +20,15 @@ faq:
 
 ## Por qué Ba Na Hills atrae tanto público
 
-El atractivo es sencillo: aire fresco de montaña, una aldea francesa de cuento y un puente que parece sostenido por dos enormes manos de piedra que envuelven una cinta dorada. Ba Na Hills se encuentra a unos 1.500 metros sobre el nivel del mar, aproximadamente 25 km al oeste de Da Nang, y solo el descenso de temperatura ya da la sensación de entrar en otro país.
+El atractivo es sencillo: aire fresco de montaña, una aldea francesa de cuento y un puente que parece sostenido por dos enormes manos de piedra que envuelven una cinta dorada. Ba Na Hills se encuentra a unos 1.500 metros sobre el nivel del mar, aproximadamente 25 km al suroeste del centro de Da Nang, y solo el descenso de temperatura ya da la sensación de entrar en otro país.
 
-Lo que en los años veinte comenzó como una estación de montaña francesa es hoy un complejo turístico completo, con teleféricos, una aldea recreada llamada Le Jardin d'Amour, un museo de cera y el Puente Dorado que protagoniza todas las postales de Da Nang. Es, sin duda, un lugar muy turístico. Pero también resulta genuinamente espectacular en un día despejado.
+Lo que en la década de 1920 comenzó como una estación de montaña francesa es hoy un complejo turístico completo, con teleféricos, la recreación de una aldea francesa llamada French Village, los jardines de flores de Le Jardin d'Amour, un museo de cera y el Puente Dorado que protagoniza todas las postales de Da Nang. Es, sin duda, un lugar muy turístico. Pero también resulta genuinamente espectacular en un día despejado.
 
 ## Cómo llegar
 
-La mayoría de los visitantes llega en taxi, Grab o excursión organizada desde Da Nang, con un trayecto de entre 45 minutos y una hora según el tráfico. La carretera serpentea por el distrito de Hoa Vang, entre arrozales, antes de ascender hacia la estación base.
+La mayoría de los visitantes llega en taxi, Grab o excursión organizada desde Da Nang, con un trayecto de entre 45 minutos y una hora según el tráfico. La carretera serpentea entre arrozales antes de ascender hacia la estación base, en la comuna de Ba Na.
 
-Desde allí se toma el sistema de teleférico de Sun World, cuyas distintas líneas han llegado a ostentar récords mundiales de longitud y desnivel. El trayecto en sí ya merece la pena: durante 15 o 20 minutos se despliegan bajo los pies laderas boscosas, cascadas y carreteras en zigzag.
+En la estación base se toma el teleférico de Sun World. Varias de sus líneas ostentaron en su día récords mundiales de longitud y desnivel. El trayecto en sí ya merece la pena: durante 15 o 20 minutos se despliegan bajo los pies laderas boscosas, cascadas y carreteras en zigzag.
 
 - Las entradas se compran en la estación base o por internet con antelación
 - El billete incluye el teleférico y el acceso al parque

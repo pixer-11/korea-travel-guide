@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: osaka-txt-world-tour-steal-the-wind-osaka
-srcHash: '968e72c52439'
+srcHash: '2a9eb3713ca5'
 title: 'Gira mundial «Steal the Wind» de TXT en Osaka: fechas, entradas y recinto'
 description: Las fechas de la gira mundial «Steal the Wind» de TXT en Osaka son el 30 y el 31 de enero de 2027, con ambos conciertos en el Kyocera Dome Osaka, situado en el distrito de Nishi-ku.
 quickAnswer: Las fechas de la gira mundial «Steal the Wind» de TXT en Osaka son el 30 y el 31 de enero de 2027, con ambos conciertos en el Kyocera Dome Osaka, situado en el distrito de Nishi-ku. Las entradas y las normas de acceso de TOMORROW X TOGETHER dependen del promotor japonés de la gira y de sus canales de venta. La mayoría de los fans llega en el Osaka Metro hasta la estación de Dome-mae Chiyozaki, pegada al estadio.
 faq:
   - q: ¿Qué días son los conciertos de «Steal the Wind» de TXT en Osaka?
-    a: Las fechas de Osaka son el 30 y el 31 de enero de 2027. Ambos conciertos son en el Kyocera Dome Osaka.
+    a: El sábado 30 de enero de 2027, la apertura de puertas es a las 15:00 y el inicio del concierto, a las 17:00. El domingo 31 de enero de 2027, la apertura de puertas es a las 14:00 y el inicio del concierto, a las 16:00. Ambos conciertos son en el Kyocera Dome Osaka.
   - q: ¿Cuál es la estación más cercana al Kyocera Dome Osaka?
     a: La estación de Dome-mae Chiyozaki, en la línea Nagahori Tsurumi-ryokuchi del Osaka Metro, está justo al lado del estadio. La estación de Dome-mae, en la línea Hanshin Namba, queda igual de cerca. La estación de Taisho, en la línea circular de JR, está a unos diez minutos a pie.
   - q: ¿Cómo se venden las entradas para los conciertos en Japón?
-    a: 'En Japón, las entradas para el K-pop suelen adjudicarse por sorteo: primero a través del club oficial de fans en Japón y después en las grandes plataformas japonesas de venta. El promotor publica los enlaces de compra y las normas de acceso en los canales oficiales de TXT en Japón. Por lo general, las entradas son digitales y van vinculadas a la identidad del comprador.'
+    a: 'En Japón, las entradas para el K-pop suelen adjudicarse por sorteo: primero a través del club oficial de fans en Japón y después en las grandes plataformas japonesas de venta. El promotor publica los enlaces de compra y las normas de acceso en los canales oficiales de TXT en Japón. Las entradas adjudicadas en los dos primeros sorteos para miembros del club MOA de Japón se recogen en una tienda Lawson o Ministop de Japón.'
   - q: ¿Qué tiempo hace en Osaka a finales de enero?
     a: Hace frío. Durante el día las temperaturas rara vez superan los diez grados y el viento es helado, algo que conviene tener en cuenta en las colas de productos oficiales al aire libre antes del concierto.
   - q: ¿Cuánto se tarda en salir del estadio después del concierto?
@@ -20,7 +20,7 @@ faq:
 
 ## Dos noches bajo la cúpula plateada
 
-Las fechas de Osaka son el 30 y el 31 de enero de 2027. Ambas noches son de TOMORROW X TOGETHER, y las dos tienen como escenario el Kyocera Dome Osaka, un estadio cubierto en el oeste de la ciudad cuya cúpula está formada por anillos plateados escalonados.
+El sábado 30 de enero de 2027, la apertura de puertas es a las 15:00 y el inicio del concierto, a las 17:00. El domingo 31 de enero de 2027, la apertura de puertas es a las 14:00 y el inicio del concierto, a las 16:00. Ambas noches son de TOMORROW X TOGETHER, y las dos tienen como escenario el Kyocera Dome Osaka, un estadio cubierto en el oeste de la ciudad cuya cúpula está formada por anillos plateados escalonados.
 
 Se trata del mayor escenario cubierto de Osaka. Cualquier semana normal, el estadio acoge los partidos de béisbol de los Orix Buffaloes. Las noches de concierto, en cambio, el terreno de juego se llena de bloques de pista, y las gradas superiores ascienden con fuerte pendiente hacia un techo iluminado por decenas de miles de varitas luminosas.
 
@@ -30,9 +30,11 @@ Para MOA, nombre con el que se conoce a los seguidores de TXT, actuar en un esta
 
 En Japón, las giras de K-pop siguen un sistema de venta propio. Lo habitual es que las entradas se adjudiquen por sorteo y no por orden de llegada. Las primeras rondas corren a cargo del club oficial de fans en Japón; después, las grandes plataformas japonesas de venta gestionan las rondas generales.
 
-El promotor da a conocer las fechas, los enlaces de compra y las normas de acceso de «Steal the Wind» a través de los canales oficiales de TXT en Japón.
+El promotor da a conocer las fechas, los enlaces de compra y las normas de acceso de «Steal the Wind» a través de los canales oficiales de TXT en Japón. Los menores de tres años no pueden entrar y, a partir de los tres años, todos necesitan entrada.
 
-En los conciertos japoneses en estadios cubiertos se ha impuesto la entrada digital en una aplicación del móvil. A menudo, el número de asiento no se muestra en la aplicación hasta poco antes del acceso, y es frecuente que se pida un documento de identidad en la puerta. Como el nombre de la entrada debe coincidir con el de su portador, la reventa fuera de los sistemas oficiales de intercambio entraña un riesgo real.
+Las entradas adjudicadas en los dos primeros sorteos para miembros del club MOA de Japón se recogen en una tienda Lawson o Ministop de Japón.
+
+Todos los titulares de entradas para asientos prémium deben pasar un control de identidad antes de entrar y mostrar su carné digital de miembro del club MOA de Japón. No se admiten capturas de pantalla del carné. Como el nombre de la entrada debe coincidir con el de su portador, la reventa fuera de los sistemas oficiales de intercambio entraña un riesgo real.
 
 ## Cómo llegar al Kyocera Dome Osaka
 
@@ -65,4 +67,4 @@ Tras el bis, los estadios japoneses suelen aplicar el *kisei taijō*, una salida
 
 El Kyocera Dome queda cerca de las zonas gastronómicas de Osaka. A poca distancia hacia el este se encuentran los puestos de takoyaki junto al canal de Dotonbori y la galería cubierta de Shinsaibashi-suji, dos lugares muy animados hasta bien entrada la noche. Muchos fans se dirigen allí después de la salida escalonada para cenar tarde un okonomiyaki.
 
-Si queda un día libre entre los dos conciertos o después de ellos, el castillo de Osaka, el mercado de Kuromon y el Umeda Sky Building están a un paso en metro. Kioto queda a una media hora de la estación de Osaka en el tren rápido especial de JR.
+Si queda un día libre antes o después de los conciertos, el castillo de Osaka, el mercado de Kuromon y el Umeda Sky Building están a un paso en metro. Kioto queda a una media hora de la estación de Osaka en el tren rápido especial de JR.

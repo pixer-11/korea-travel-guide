@@ -26,56 +26,47 @@ gallery:
 place:
   id: ChIJa5dKww2T9pQRdMGArndx2Z4
   name: Güirá Oga
-  address: 'RN12 1638, N3370 Puerto Iguazú, Misiones, Argentina'
+  address: RN12 1638, N3370 Puerto Iguazú, Misiones, Argentina
   rating: 4.6
   userRatingsTotal: 15874
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=11446304686781546868&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=11446304686781546868&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: -25.6261126
   lng: -54.548479
   phone: +54 9 3757 68-1027
-  openingHours:
-    - 'Monday: 9:00 AM – 4:30 PM'
-    - 'Tuesday: 9:00 AM – 4:30 PM'
-    - 'Wednesday: 9:00 AM – 4:30 PM'
-    - 'Thursday: 9:00 AM – 4:30 PM'
-    - 'Friday: 9:00 AM – 4:30 PM'
-    - 'Saturday: 9:00 AM – 4:30 PM'
-    - 'Sunday: 9:00 AM – 4:30 PM'
   busyness:
     updated: 2026-10-27T00:00:00.000Z
-    weekdayQuiet:
-      - 9
-    weekendQuiet:
-      - 9
     weekendBusy:
       - 12
       - 13
     venueId: ven_345a3278646e7241474d6452517039543277774b6435614a496843
+  openingHours:
+    - 'Monday: 9:30 AM – 6:00 PM'
+    - 'Tuesday: 9:30 AM – 6:00 PM'
+    - 'Wednesday: 9:30 AM – 6:00 PM'
+    - 'Thursday: 9:30 AM – 6:00 PM'
+    - 'Friday: 9:30 AM – 6:00 PM'
+    - 'Saturday: 9:30 AM – 6:00 PM'
+    - 'Sunday: 9:30 AM – 6:00 PM'
+  hoursSource: https://guiraoga.com.ar/language/en/visit-us/
 tags:
   - puerto iguazu
   - hidden gem
-quickAnswer: >-
-  Güirá Oga is a wildlife rescue refuge on Ruta Nacional 12 in Puerto Iguazú,
-  between the town and the Iguazú Falls national park. You see monkeys, toucans,
-  ocelots and other animals that can't go back to the wild, on guided walks
-  along forest trails. Go between 9am and 10am, when it's quietest every day of
-  the week, and stay away from weekend middays.
+quickAnswer: Güirá Oga is a wildlife rescue refuge on Ruta Nacional 12 in Puerto Iguazú, between the town and the Iguazú Falls national park. You see monkeys, toucans, ocelots and other animals that can't go back to the wild, on guided walks along forest trails. Arrive when the refuge opens at 9:30am for the first individual visitors' tour at 10am, and stay away from weekend middays.
 faq:
   - q: When is the quietest time to visit Güirá Oga?
-    a: From 9am to 10am, weekdays and weekends alike. Avoid weekend middays between 12pm and 2pm, when it's busiest.
+    a: Arrive between 9:30am and 10am for the first tour for individual visitors, weekdays and weekends alike. Avoid weekend middays between 12pm and 2pm, when it's busiest.
   - q: How do I get to Güirá Oga from Puerto Iguazú?
     a: It's on Ruta Nacional 12 (RN12 1638), between town and the Iguazú Falls park. Take a falls-bound bus from the Puerto Iguazú bus terminal and ask to get off at Güirá Oga, or take a short taxi or remise ride.
   - q: How long does a visit take?
-    a: Plan on roughly an hour and a half for the guided walk, plus travel time. It opens 9:00am–4:30pm every day, but hours can change by season, so check the official site.
+    a: Plan on roughly an hour and a half for the guided walk, plus travel time. The refuge opens from 9:30am to 6pm every day of the year. The last tour starts at 4:30pm.
   - q: Can I walk around on my own?
     a: No. It's a rescue and rehabilitation centre, so you visit with a guide in a group. Stay with the group, keep quiet and never feed the animals.
   - q: Can I do Güirá Oga and Iguazú Falls on the same day?
     a: You can, since it's on the road to the falls, but both feel rushed. A morning at the refuge on a separate day, or on the day you arrive, works better.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-05'
+updatedDate: '2026-12-31'
 ---
 
 ## A hospital that lets visitors in
@@ -86,7 +77,7 @@ That changes the visit. The enclosures sit under real Atlantic Forest canopy, th
 
 ## What you'll see on the trails
 
-You'll be on foot under trees, shaded but humid. The refuge's own listing names these:
+You'll be on foot under trees, shaded but humid. Among the animals you might see are:
 
 - **Monkeys**, the ones most visitors remember best
 - **Toucans**, with big bills that stand out against the leaves
@@ -103,9 +94,9 @@ A taxi or remise from the centre is a short ride. If you take one, arrange the r
 
 ## Timing your walk
 
-The refuge opens 9:00am–4:30pm every day. As a nature site, its hours can change through the year and on holidays, so check the official site before you head out. Visits are guided, so arriving late in the afternoon may mean missing the final group.
+The refuge opens from 9:30am to 6pm every day of the year. The last guided tour starts at 4:30pm. School visits and groups of more than ten must book in advance by phone or WhatsApp on +54 9 3757 681027.
 
-It's quietest from 9am to 10am, weekdays and weekends alike. Groups are smaller then, and the morning is cooler for walking. Try not to turn up between 12pm and 2pm at the weekend. That's peak time, when tours fill and the trails get crowded.
+For a quiet visit, arrive between 9:30am and 10am, weekdays and weekends alike. The first tour for individual visitors starts at 10am. Groups are smaller then, and the morning is cooler for walking. Try not to turn up between 12pm and 2pm at the weekend. That's peak time, when tours fill and the trails get crowded.
 
 The walk takes roughly an hour and a half, so don't plan it as a quick stop. A sensible pairing is the morning here and an afternoon in town. Or you can come on the day you arrive in Puerto Iguazú. Squeezing it in on the same day as the Argentine side of the falls usually means rushing both.
 
@@ -117,7 +108,7 @@ These habits will make the visit go smoothly:
 - **Keep voices low.** Many of these animals are stressed or recovering, and noise works against the centre's whole purpose.
 - **Never feed or reach toward animals**, however tame a monkey looks. Animals used to people are less likely to make it back to the wild.
 - **Ask about language at the ticket desk.** Most tours are in Spanish. Ask on arrival whether a tour in another language is running.
-- **Check the price at the entrance or on the official site** before you go. It changes, and what you pay helps fund the rescue work.
+- **Check the official site before you go** or ask at the entrance when you arrive. It changes, and what you pay helps fund the rescue work.
 
 Ask questions. The guides are often the people who look after the animals, and the best stories come from asking how a particular one got here.
 

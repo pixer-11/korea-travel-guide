@@ -37,13 +37,14 @@ faq:
   - q: Where are WayV Los Angeles tickets sold?
     a: Tickets are sold through AXS. The WayV artist page at axs.com lists the dates, seat maps and ticket tiers, and current prices appear there.
   - q: How do people usually get to the Shrine Auditorium?
-    a: Many fans take Metro rail to Expo Park/USC, the nearest stop. Drivers use the paid lots and parking structures around USC and Exposition Park, which fill up on event nights.
+    a: Many fans take Metro rail to Jefferson/USC, a five-minute walk from the Shrine. Drivers use the paid lots and parking structures around USC and Exposition Park, which fill up on event nights.
   - q: What are the other WayV US tour dates?
     a: After Los Angeles on February 4, 2027, the tour lists San Jose on February 6, Grand Prairie on February 9 and New York on February 11.
   - q: Is there anything to do near the venue before the show?
     a: Exposition Park is across the street, with the Natural History Museum, the California Science Center and the Los Angeles Memorial Coliseum. Fans also gather there to trade photocards.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## Opening night of BORN THIS Way in America
@@ -71,11 +72,11 @@ The Shrine is a 1920s Moorish Revival hall on the edge of the University of Sout
 
 The main room has roughly 6,000 seats spread over a deep orchestra floor and a sweeping balcony. That makes it far smaller than the arenas K-pop acts usually fill in Los Angeles. Even the back of the balcony faces the stage head-on, without the side angles an arena gives you.
 
-Exposition Park sits just across the street, with the Natural History Museum, the California Science Center and the Los Angeles Memorial Coliseum. Expo Park/USC is the nearest Metro rail stop. Parking is in paid lots and structures around USC and the park. On event nights those fill up and the surrounding streets slow down.
+Exposition Park sits just across the street, with the Natural History Museum, the California Science Center and the Los Angeles Memorial Coliseum. Jefferson/USC Metro station is a five-minute walk from the Shrine. Parking is in paid lots and structures around USC and the park. On event nights those fill up and the surrounding streets slow down.
 
 ## How WayV crowds do the Shrine
 
-The day starts long before the music. Fans usually line up at the merch booth hours before doors, since lightsticks and tour goods can sell out in some sizes by showtime. On the sidewalks and in Exposition Park, fans trade photocards and hand out free fan-made items like stickers, banners and printed slogans.
+The day starts long before the music. Fans usually line up at the merch booth hours before doors, since lightsticks and tour goods can sell out in some sizes by showtime. On the sidewalks and in Exposition Park, fans trade photocards and hand out free fan-made items like stickers, banners and printed slogans. The Shrine does not allow stickers, flyers or posters inside.
 
 What fans typically bring:
 
@@ -83,6 +84,8 @@ What fans typically bring:
 - **A charged phone**, because it holds the AXS ticket
 - **Fanchant lyrics** for the title tracks, which the fandom shares widely before each tour
 - **A small trading binder** if they plan to swap photocards
+
+Purses and backpacks must be no larger than 14 × 14 × 6 inches.
 
 During the show, the fan chants are loud and coordinated. Mandarin and Korean lines come back from the crowd word for word. Many fans film only one song and keep their phones down for the rest, so balcony sightlines stay clear.
 

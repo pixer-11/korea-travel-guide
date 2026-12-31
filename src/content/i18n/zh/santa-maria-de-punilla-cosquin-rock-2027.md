@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: santa-maria-de-punilla-cosquin-rock-2027
-srcHash: 'ec9f7dd782c2'
+srcHash: '3528b6db180b'
 title: 2027科斯金摇滚音乐节（Cosquín Rock）：日期、门票与场地（圣玛丽亚德普尼利亚）
 description: 2027科斯金摇滚音乐节的日程为2027年2月6日至7日，场地是阿根廷科尔多瓦省普尼利亚谷圣玛丽亚德普尼利亚的圣玛丽亚德普尼利亚机场（Aeródromo Santa María de Punilla）。
 quickAnswer: 2027科斯金摇滚音乐节（Cosquín Rock）的日程为2027年2月6日至7日，举办地是科尔多瓦省普尼利亚谷（Punilla Valley）小镇圣玛丽亚德普尼利亚（Santa María de Punilla）的圣玛丽亚德普尼利亚机场（Aeródromo Santa María de Punilla）。门票和演出阵容均在 cosquinrock.net 发布。参演艺人超过100组，杰克·约翰逊（Jack Johnson）、Divididos、Babasónicos和Los Fabulosos Cadillacs都在其列。
@@ -11,7 +11,7 @@ faq:
   - q: 2027科斯金摇滚音乐节有哪些艺人参演？
     a: 阵容中共有100多组国内外艺人，包括杰克·约翰逊、Divididos、Babasónicos和Los Fabulosos Cadillacs。每天的完整阵容可在 cosquinrock.net 查看。
   - q: 门票在哪里购买？
-    a: 门票通过官网 cosquinrock.net 发售，各类票种及现行票价也一并列在官网上。
+    a: 门票通过官网 cosquinrock.net 发售。16岁及以下的观众必须由一名承担监护责任的成年人陪同入场。各类票种及现行票价也一并列在官网上。
   - q: 从科尔多瓦怎样前往圣玛丽亚德普尼利亚？
     a: 自驾的话，从科尔多瓦市区出发，经卡洛斯帕斯镇（Villa Carlos Paz）转RN 38国道，车程约一小时。科尔多瓦长途汽车总站也有开往普尼利亚谷的区域大巴。
   - q: 乐迷一般住在哪里？
@@ -30,7 +30,7 @@ faq:
 
 官方网站是 cosquinrock.net，门票销售、票种介绍和完整阵容都可以在上面找到。
 
-每位艺人在哪天登台、几点开演，官网上都有标注，票价也公布在那里。音乐节同时开放多个舞台，所以乐迷通常会对照公布的日程，提前规划好自己一天的观演路线。
+每天有哪些艺人登台，官网上都有标注，票价也公布在那里。音乐节同时开放多个舞台，所以乐迷通常会对照公布的日程，提前规划好自己一天的观演路线。
 
 ## 沿普尼利亚谷而上
 

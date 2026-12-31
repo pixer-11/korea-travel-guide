@@ -58,14 +58,14 @@ faq:
     a: The Jardins de l'Europe right behind it, the old town's canals and Palais de l'Isle, and paddleboat rentals along the lakeside dock.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-23'
+updatedDate: '2026-12-31'
 ---
 
 ## Why go
 
-The name means "Bridge of Lovers," and you feel the pull before you reach it. Ahead, the Vassé canal narrows and empties into Lake Annecy, and the whole scene opens up: turquoise water, moored rowboats, and the jagged silhouette of the Alps rising behind the far shore.
+The name means "Bridge of Lovers," and you feel the pull before you reach it. Ahead, the Vassé canal draws water from Lake Annecy, and the whole scene opens up with turquoise water, moored rowboats and the jagged silhouette of the Alps rising behind the far shore.
 
-Legend has it that couples who cross together will stay together forever. True or not, it's why you'll see hands linked tight on the worn metal railings, and why the bridge shows up on so many Annecy postcards.
+Legend has it that couples who kiss on the bridge will stay together forever. True or not, it's why you'll see hands linked tight on the worn metal railings, and why the bridge shows up on so many Annecy postcards.
 
 ## Getting there
 
@@ -75,23 +75,23 @@ If you're driving, park near the Champ de Mars or Les Marquisats and walk the la
 
 ## What you'll see
 
-Stand in the middle and turn slowly: behind you, the canal lined with pastel shutters and flower boxes; ahead, the open lake stretching toward Talloires and the Roc de Chère.
+Stand in the middle and turn slowly. Behind you, plane trees arch over the canal and its moored boats. Ahead, the open lake stretches toward Talloires and the Roc de Chère.
 
 On clear days the water turns a startling glassy blue-green, and paddleboarders and swan-shaped pedal boats drift past underneath. Swans and ducks often gather right at the canal mouth, and it's not unusual to see a wedding photographer posed here with a couple mid-shoot.
 
-The Jardins de l'Europe behind you are worth a slow wander too, century-old plane trees, gravel paths, and benches facing the water.
+The Jardins de l'Europe behind you are worth a slow wander too, with century-old plane trees, gravel paths and benches facing the water.
 
 ## When to go
 
 This bridge is genuinely one of the most visited spots in Annecy, so timing matters more than almost anywhere else in town. Midday and weekend afternoons bring steady crowds and a line for photos.
 
-Early morning, right around sunrise, is your best window, the light hits the mountains first and the canal is often near-empty. Evenings after dinner, once the day-trip buses have gone, are a close second, especially in the golden hour before dusk.
+Early morning, right around sunrise, is your best window. The light hits the mountains first and the canal is often near-empty. Evenings after dinner, once the day-trip buses have gone, are a close second, especially in the golden hour before dusk.
 
 Spring and early autumn give you clearer water and fewer visitors than peak summer. Since it's open 24 hours, a late-night walk under lamplight is also an option if you're staying nearby.
 
 ## How to visit like a local
 
-Don't schedule this as a standalone stop, fold it into a longer loop around the lake and old town, the way most people actually experience it. Walk it as part of the canal-side stroll from Pont Morens through the old town to the Jardins de l'Europe.
+Don't schedule this as a standalone stop. Fold it into a longer loop around the lake and old town, the way most people actually experience it. Walk it as part of the canal-side stroll from Pont Morens through the old town to the Jardins de l'Europe.
 
 - Go at sunrise or after 7pm to avoid the worst of the crowds
 - Skip weekend midday visits entirely if you can help it

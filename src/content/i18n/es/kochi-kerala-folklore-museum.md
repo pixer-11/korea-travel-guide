@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kochi-kerala-folklore-museum
-srcHash: 'c374677f7264'
+srcHash: '91ba95de3313'
 title: 'Museo de Folclore de Kerala: Guía de viaje de Kochi (4.3★)'
 description: 'El Museo de Folclore de Kerala, en Thevara (Kochi), es un museo privado de tres plantas construido con maderas rescatadas de templos y palacios, repleto de antigüedades, máscaras y arte popular. 4.3★ (12.509 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Museo de Folclore de Kerala, en Thevara (Kochi), es un museo privado de tres plantas construido con maderas rescatadas de templos y palacios, repleto de antigüedades, máscaras y arte popular. Abre todos los días de 9:00 a 18:00 y merece una visita de 60 a 90 minutos; conviene ir justo al abrir, entre las 9:00 y las 10:00, ya que los fines de semana se llena entre el mediodía y las 16:00. Se puede combinar con un paseo por la cercana Thevara Ferry Road para completar una media jornada tranquila en el sur de Kochi.
@@ -18,7 +18,7 @@ faq:
     a: Thevara es una zona residencial tranquila, así que la mayoría de los visitantes toma el ferry de vuelta hacia Fort Kochi o Ernakulam y combina la visita al museo con las iglesias y la arquitectura colonial de Fort Kochi el mismo día.
 ---
 
-El propio edificio ya es la primera pieza de la exposición. Un coleccionista de antigüedades construyó el Museo de Folclore de Kerala en Thevara utilizando columnas, vigas y puertas rescatadas de antiguos tharavads, templos y palacios de Kerala, de modo que la estructura atraviesa tres estilos arquitectónicos distintos a medida que se asciende: desde una planta baja de estilo Cochin con suelos de piedra hasta una última planta de estilo Malabar, cargada de madera. El visitante recorre una auténtica línea temporal de la carpintería regional incluso antes de llegar a la primera vitrina.
+El propio edificio ya es la primera pieza de la exposición. Un coleccionista de antigüedades construyó el Museo de Folclore de Kerala en Thevara utilizando columnas, vigas y puertas rescatadas de antiguos tharavads, templos y palacios de Kerala. Así, a medida que se asciende, se suceden tres estilos arquitectónicos distintos, desde el Malabar de la entrada hasta el Travancore de la última planta, pasando por el Cochin de la primera planta. El visitante recorre una auténtica línea temporal de la carpintería regional incluso antes de llegar a la primera vitrina.
 
 ## Qué hay realmente dentro
 
@@ -34,7 +34,7 @@ El museo cuenta con rótulos explicativos, aunque son bastante escuetos, así qu
 
 ## La escalera que cambia de estilo
 
-Este es el detalle que más mencionan los visitantes habituales: la escalera interior y la distribución de las plantas cambian deliberadamente de lenguaje arquitectónico a medida que se sube, pasando de la tradición Cochin, más pesada y basada en piedra y laterita, al estilo Malabar, de madera intrincadamente tallada y propio del norte de Kerala. Es una oportunidad poco habitual para comparar, en un solo edificio, métodos constructivos que de otro modo obligarían a visitar tres regiones distintas.
+Al subir por la escalera interior del museo, el estilo arquitectónico pasa de la tradición Malabar del norte de Kerala al estilo Cochin y, por último, al Travancore. Es una oportunidad poco habitual para comparar, en un solo edificio, métodos constructivos que de otro modo obligarían a visitar tres regiones distintas.
 
 ## Elegir bien el momento
 

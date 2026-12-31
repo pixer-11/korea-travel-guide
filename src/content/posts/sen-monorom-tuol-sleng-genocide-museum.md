@@ -59,9 +59,9 @@ tags:
 quickAnswer: Tuol Sleng Genocide Museum sits in central Phnom Penh. The museum itself is on Street 113 in the capital's Boeng Keng Kang area. It's open daily 8am–5pm, and the quietest window is 8am–9am, before tour buses arrive by mid-morning. Plan on 1.5–2.5 hours, and pair it with the Killing Fields at Choeung Ek the same day.
 faq:
   - q: Where in Phnom Penh is Tuol Sleng Genocide Museum?
-    a: No, the museum is in Phnom Penh, on Street 113 in the Boeng Keng Kang area. Sen Monorom, in Mondulkiri province, is about a 5–6 hour drive away.
+    a: The museum is on Street 113 in Phnom Penh's Boeng Keng Kang area.
   - q: What are the opening hours?
-    a: The museum is open daily from 8am to 5pm, including weekends, with no listed closing day.
+    a: The museum is open daily from 8am to 5pm, including weekends.
   - q: When is the quietest time to visit?
     a: Between 8am and 9am, on both weekdays and weekends. Try to avoid arriving after 11am on weekends, when tour groups peak.
   - q: How long should I spend there?
@@ -69,13 +69,13 @@ faq:
   - q: What should I see nearby afterward?
     a: Many visitors pair the museum with Choeung Ek Killing Fields (about 40 minutes away) via the same tuk-tuk hire, then decompress along the Tonle Sap riverfront or Royal Palace area back in central Phnom Penh.
 aiGenerated: true
-updatedDate: '2026-11-25'
+updatedDate: '2026-12-31'
 ---
 ## Why this place, and why it's hard
 
-Tuol Sleng Genocide Museum was once Security Prison 21, the Khmer Rouge's central interrogation center between 1975 and 1979. Before that, it was a high school. You can still see the classroom windows, now laced with barbed wire, and that contrast is what makes the site so disorienting from the moment you walk in.
+Tuol Sleng Genocide Museum occupies the site where Security Prison 21, the Khmer Rouge's central interrogation centre, operated from April 1976 to 6 January 1979. Before that, it was a high school. You can still see the classroom windows, now laced with barbed wire, and that contrast is what makes the site so disorienting from the moment you walk in.
 
-This isn't a place you "enjoy." It's a place you sit with. Room after room holds rusted iron beds, black-and-white mugshots of prisoners, and the tiled floors where thousands were held before being sent to Choeung Ek. The scale of what happened here, over 12,000 reviews' worth of visitor testimony attest, tends to leave people quiet for a long while afterward.
+This isn't a place you "enjoy." It's a place you sit with. Room after room holds rusted iron beds, black-and-white mugshots of prisoners, and the tiled floors where thousands were held before being sent to Choeung Ek. The scale of what happened here tends to leave people quiet for a long while afterwards.
 
 ## Getting there
 
@@ -104,11 +104,11 @@ Midday heat in Phnom Penh is intense most of the year, so an early visit also me
 
 ## How to visit like a local
 
-This is a serious, heavily visited memorial site, not a hidden find, and not somewhere to treat casually. Dress modestly: shoulders and knees covered, out of respect for what happened here.
+This is a serious, heavily visited memorial site, not a hidden find, and not somewhere to treat casually. You must cover your arms and legs to enter. International visitors under 18 need a passport or other proof of identity.
 
-- Go early, 8am–9am is genuinely the calmest window, both weekday and weekend
+- Go early. The calmest hour is 8am–9am on weekdays and weekends alike.
 - Keep your voice low inside the buildings; this is treated as a place of mourning, not a photo backdrop
-- Pay the small entrance fee and audio-guide fee in Cambodian riel or US dollars. Both are widely accepted, cash is simplest
+- Pay the small entrance fee and audio-guide fee in Cambodian riel or US dollars. Both are widely accepted, and cash is simplest.
 - Skip flash photography in the mugshot rooms; many visitors find it visibly disrespectful
 - Budget quiet time afterward. Most visitors don't want to jump straight into sightseeing
 

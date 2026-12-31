@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: toronto-simple-plan-bigger-than-you-think-canada-tour
-srcHash: '69cddd04a857'
+srcHash: '0a716952a314'
 title: 'Simple Plan en Toronto con la gira canadiense Bigger Than You Think: fecha, entradas y recinto'
 description: La gira canadiense Bigger Than You Think de Simple Plan llega a Toronto el 5 de febrero de 2027, con concierto en el Scotiabank Arena. Las entradas y el calendario están en livenation.com.
 quickAnswer: La gira canadiense Bigger Than You Think de Simple Plan pasa por Toronto el 5 de febrero de 2027, con concierto en el Scotiabank Arena. Tanto las entradas como el calendario están en livenation.com. Como teloneros figuran Yellowcard y Bowling For Soup, de modo que el cartel reúne a tres grupos emblemáticos del pop-punk de principios de los 2000. Desde Union Station se llega al recinto con un breve paseo bajo techo, y a la estación se puede ir en TTC, en GO Transit o en el UP Express desde el aeropuerto Pearson.
 faq:
   - q: ¿Cuándo y dónde toca Simple Plan en Toronto dentro de la gira canadiense Bigger Than You Think?
-    a: La fecha de Toronto es el viernes 5 de febrero de 2027. El concierto es en el Scotiabank Arena, situado en el 40 Bay Street, justo al sur de Union Station.
+    a: El concierto de Toronto es el viernes 5 de febrero de 2027 a las 19:00 en el Scotiabank Arena, situado en el 40 Bay Street, justo al sur de Union Station.
   - q: ¿Quiénes son los teloneros?
-    a: En esta gira por todo Canadá, Simple Plan comparte cartel con Yellowcard y Bowling For Soup, que figuran como teloneros.
+    a: Yellowcard y Bowling For Soup son los teloneros de Simple Plan en esta gira por todo Canadá.
   - q: ¿Dónde se venden las entradas?
     a: La página oficial de venta es la ficha del evento de la gira en livenation.com. Allí Live Nation publica los enlaces de compra, los detalles del concierto y los precios de cada sección.
   - q: ¿Cuál es la forma más sencilla de llegar al Scotiabank Arena?
@@ -37,9 +37,9 @@ Como el grupo no da a conocer el repertorio de antemano, el orden de las cancion
 
 ## Fecha, entradas y dónde comprarlas
 
-Toronto tiene su fecha el viernes 5 de febrero de 2027, y el escenario es el Scotiabank Arena. La venta oficial se hace en livenation.com, desde la ficha del evento de la gira. En esa página Live Nation publica los enlaces de compra y los detalles del concierto, además del calendario completo de fechas en Canadá.
+El concierto de Toronto es el viernes 5 de febrero de 2027 a las 19:00 en el Scotiabank Arena. La venta oficial se hace en livenation.com, desde la ficha del evento de la gira. En esa página Live Nation publica los enlaces de compra y los detalles del concierto, además del calendario completo de fechas en Canadá.
 
-La distribución de asientos es la habitual en un pabellón: una pista frente al escenario, un graderío inferior con las secciones 100 y un graderío superior, de pendiente más pronunciada, con las secciones 300. El precio depende de la sección y figura en la misma página de venta. Para los conciertos de Live Nation en este recinto, las entradas suelen ser digitales y se escanean en la puerta directamente desde el móvil.
+La distribución de asientos es la habitual en un pabellón: una pista frente al escenario, un graderío inferior con las secciones 100 y un graderío superior, de pendiente más pronunciada, con las secciones 300. El precio depende de la sección y figura en la misma página de venta. Las entradas para este concierto son exclusivamente para móvil y se escanean en la puerta directamente desde la pantalla del teléfono.
 
 ## El Scotiabank Arena, al final de Bay Street
 
@@ -79,7 +79,7 @@ En los conciertos de este recinto, la mayoría del público llega en transporte 
 
 Tanto en el pabellón como en los bares cercanos lo habitual es pagar con tarjeta o sin contacto. En los bares y restaurantes de Toronto se acostumbra a dejar una propina del 15–20 % en la mesa, y es el propio datáfono el que pide elegir el porcentaje. En Ontario la edad mínima para consumir alcohol es de 19 años, y el personal de los bares pide con frecuencia un documento de identidad con fotografía. Los visitantes extranjeros suelen llevar el pasaporte para ello.
 
-Los bolsos grandes ralentizan el control de seguridad del pabellón, de modo que los habituales llevan lo mínimo imprescindible. Los abrigos de invierno son otro asunto: muchos dejan la prenda más gruesa en el hotel, porque en la pista, con un plumífero puesto, el calor aprieta ya durante el segundo grupo.
+Solo se permite entrar con bolsos pequeños, bolsos de mano y riñoneras de menos de 16,5 × 11,5 cm. Una vez fuera del pabellón, no se puede volver a entrar. Los abrigos de invierno son otro asunto: muchos dejan la prenda más gruesa en el hotel, porque en la pista, con un plumífero puesto, el calor aprieta ya durante el segundo grupo.
 
 ## La salida tras el bis
 

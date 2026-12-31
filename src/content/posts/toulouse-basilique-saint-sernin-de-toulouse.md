@@ -62,17 +62,12 @@ place:
 tags:
   - toulouse
   - hidden gem
-quickAnswer: >-
-  Basilique Saint-Sernin, near Toulouse's Capitole, is Europe's largest
-  surviving Romanesque church and holds relics of 128 saints. It's open
-  8:30am–6pm Monday to Saturday and 10am–5:30pm Sunday. Go right at opening —
-  9am–10am is the quietest window every day — since crowds build fast and stay
-  heavy from 11am to 6pm on weekends.
+quickAnswer: Basilique Saint-Sernin, near Toulouse's Capitole, is Europe's largest surviving Romanesque church and holds relics of 128 saints. It's open 8:30am–6pm Monday to Saturday and 10am–5:30pm Sunday. Go between 9am and 10am Monday to Saturday, the quietest window, since crowds build fast and stay heavy from 11am until closing on weekends.
 faq:
   - q: What are the opening hours for Basilique Saint-Sernin?
     a: 8:30am–6pm Monday through Saturday, and 10am–5:30pm on Sunday. Sunday mornings can have restricted access during mass.
   - q: When is the quietest time to visit?
-    a: Between 9am and 10am, both on weekdays and weekends. Weekend afternoons from 11am to 6pm get busiest, so avoid that window if you can.
+    a: Between 9am and 10am, Monday to Saturday. Weekends are busiest from 11am until closing, so avoid that window if you can.
   - q: How do I get to the basilica by metro?
     a: Take Line A to Capitole station, then walk about 7–8 minutes north through the old town to Place Saint-Sernin.
   - q: How long should I plan to spend there?
@@ -81,11 +76,11 @@ faq:
     a: The basilica itself is generally free to enter, but the crypt with its relics typically charges a modest fee. Confirm current pricing at the door since it can change.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-23'
+updatedDate: '2026-12-31'
 ---
 ## Why go
 
-You come to Saint-Sernin for scale. Nothing else in Toulouse prepares you for the sheer length of its nave, over 100 metres of pink brick and stone vaulting, built to funnel medieval pilgrims toward Santiago de Compostela.
+You come to Saint-Sernin for scale. Nothing else in Toulouse prepares you for the sheer length of the basilica, 115 metres of pink brick and stone vaulting, built to funnel medieval pilgrims toward Santiago de Compostela.
 
 It's the largest Romanesque church still standing in Europe, and it shows. The octagonal bell tower, tiered like a wedding cake in brick and stone, is visible from streets away and has become one of the skyline markers of the city.
 
@@ -99,13 +94,13 @@ Give the basilica at least 30–45 minutes. Longer if you pay to visit the crypt
 
 ## Getting there
 
-The basilica sits at 7 Place Saint-Sernin in central Toulouse, an easy walk from the Capitole. The closest metro stop is Capitole (Line A), about a 7–8 minute walk north through the old town's narrow streets.
+The basilica sits at 7 Place Saint-Sernin in central Toulouse, an easy walk from the Capitole. From Capitole (Line A), the closest metro stop, walk north through the old town's narrow streets for about 7–8 minutes to reach the basilica.
 
 If you're coming from the train station, Gare Matabiau, it's roughly a 15-minute walk or a quick metro hop. The square out front, Place Saint-Sernin, has cafés with outdoor seating if you want to sit and look up at the tower before or after.
 
 ## When to go
 
-Weekday mornings between 9am and 10am are the calmest hours to visit, based on typical foot traffic, the same quiet window holds true on weekends too. Weekend afternoons are a different story: from 11am until closing, tour groups and day-trippers fill the nave and the crowd noise rises with them.
+Weekday mornings between 9am and 10am are the calmest hours to visit, based on typical foot traffic, and the same quiet window holds true on Saturdays too. Weekend afternoons are a different story: from 11am until closing, tour groups and day-trippers fill the nave and the crowd noise rises with them.
 
 Sunday hours are shorter, 10am to 5:30pm, and mass services can restrict tourist access to parts of the church, so plan around that if photography or a quiet look at the crypt matters to you.
 

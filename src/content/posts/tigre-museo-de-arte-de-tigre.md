@@ -62,18 +62,19 @@ faq:
   - q: When is the quietest time to visit?
     a: Avoid weekends between 12pm and 6pm, which is when the museum is busiest. A Wednesday, Thursday or Friday afternoon after the 1pm opening is the better choice. It is closed Monday and Tuesday.
   - q: What are the opening hours?
-    a: It opens Wednesday to Friday 1–6pm and Saturday and Sunday 12–6pm, and it is closed Monday and Tuesday. Hours can change with the season and on holidays, so check the official site before you go.
+    a: It opens Wednesday to Friday from 1pm to 6pm and Saturday and Sunday from 12pm to 6pm, and it is closed Monday and Tuesday. The ticket office closes at 5:30pm. Hours can change with the season and on holidays, so check the official site before you go.
   - q: How long should I spend there?
     a: Allow about 1–2 hours to see the galleries and the restored ballroom interiors, with time for the terrace on the river side.
   - q: What else is nearby?
     a: The Museo Naval de la Nación is on the same promenade. Puerto de Frutos market, the Museo del Mate and the delta boat launches near Tigre station are all easy to reach from the museum.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## A casino turned gallery on the Luján
 
-The building comes first, and it is meant to. It stands at the end of Paseo Victorica as a cream-coloured palace with a mansard roof, facing the Río Luján. It opened in 1912 as the Tigre Club, a casino and hotel for wealthy Buenos Aires families who came up the river for the weekend.
+The building comes first, and it is meant to. It stands at the end of Paseo Victorica as a cream-coloured palace with a mansard roof, facing the Río Luján. It opened in 1912 as the Tigre Club, next to the separate Tigre Hotel, which has since disappeared. The club's casino operated from 1913 to 1933.
 
 Gambling was banned in the 1930s and the club faded. After a long restoration it reopened as an art museum in 2006. Today the interior is as much a part of the visit as anything hanging on its walls.
 
@@ -116,4 +117,4 @@ From the museum you can work your way back through town. Puerto de Frutos, the r
 
 Because the museum doesn't open until midday or 1pm, use the morning for something else. Take an early boat into the delta or browse Puerto de Frutos, then reach Paseo Victorica after lunch. Spring and autumn are the most comfortable seasons for the riverside walk. In summer, the building's high-ceilinged rooms give you a break from the afternoon heat.
 
-Leave enough time before the 6pm close to get around the whole collection. The last hour goes faster than you'd expect once the ceilings catch your eye.
+The ticket office closes at 5:30pm, so arrive in time to get around the whole collection before the museum closes at 6pm. The last hour goes faster than you'd expect once the ceilings catch your eye.

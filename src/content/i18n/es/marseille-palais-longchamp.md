@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: marseille-palais-longchamp
-srcHash: 'ff401dfe8190'
+srcHash: 'fe8aed8e8682'
 title: 'Palais Longchamp: guía de viaje de Marsella (4,6★)'
 description: 'El Palais Longchamp es el monumento decimonónico más majestuoso de Marsella: un castillo de agua con columnata y una cascada central, flanqueado por el Museo de Bellas Artes y el Museo de Historia Natural de la ciudad, todo dentro de un frondoso parque público del distrito 4. 4,6★ (20.896 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: 'El Palais Longchamp es el monumento decimonónico más majestuoso de Marsella: un castillo de agua con columnata y una cascada central rugiente, flanqueado por el Museo de Bellas Artes y el Museo de Historia Natural de la ciudad, todo dentro de un frondoso parque público del distrito 4. Recorrer los jardines y las fuentes es gratuito (los museos cobran una pequeña entrada), y se pueden ver los puntos destacados en menos de una hora o quedarse dos disfrutando de los jardines de alrededor. Conviene ir nada más abrir, hacia las 8h, antes de que la plaza se llene de familias y fotógrafos avanzada la jornada.'
+quickAnswer: 'El Palais Longchamp es el monumento decimonónico más majestuoso de Marsella: un castillo de agua con columnata y una cascada central rugiente, flanqueado por el Museo de Bellas Artes y el Museo de Historia Natural de la ciudad, todo dentro de un frondoso parque público del distrito 4. Recorrer los jardines y las fuentes es gratuito (los museos cobran una pequeña entrada), y se pueden ver los puntos destacados en menos de una hora o quedarse dos disfrutando de los jardines de alrededor. El parque abre a las 7h y cierra a las 19h, o a las 21h de junio a agosto. Conviene ir hacia las 8h, antes de que la plaza se llene de familias y fotógrafos a medida que avanza el día.'
 faq:
   - q: ¿La visita al Palais Longchamp es gratuita?
     a: 'Sí: la plaza, la fuente, la columnata y el parque de alrededor se pueden recorrer libremente. Solo los dos museos del interior (Musée des Beaux-Arts y Muséum d''Histoire Naturelle) cobran una pequeña entrada.'
@@ -13,28 +13,28 @@ faq:
   - q: ¿Cuál es el mejor momento para visitarlo y evitar las multitudes?
     a: El tramo más tranquilo va de 8h a 9h, tanto entre semana como en fin de semana. Los fines de semana se llena entre las 10h y las 18h, así que conviene planear una visita matutina hacia las 8-9h si se buscan fotos sin gente.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
-    a: Ver la fuente, la columnata y la plaza lleva entre 30 y 45 minutos. Hay que sumar entre 45 minutos y una hora por cada museo, además de tiempo extra si se quiere pasear por el parque situado detrás del palacio.
+    a: Ver la fuente, la columnata y la plaza lleva entre 30 y 45 minutos. Hay que sumar entre 45 minutos y una hora por cada museo, además de tiempo extra si se quiere pasear por el parque situado detrás del palacio. Ambos museos abren de martes a domingo de 9h a 18h, y la taquilla del Musée des Beaux-Arts cierra a las 17:30h.
   - q: ¿Qué lugares cercanos merece la pena combinar con la visita?
     a: El barrio de Cours Julien, con su arte urbano y sus cafés, está a un paseo de 20 minutos hacia el sur, y tanto la Canebière como el Puerto Viejo se pueden alcanzar a pie o con la misma línea de metro.
 ---
 
-Las torres se ven antes que el propio edificio. Al subir por el Boulevard Longchamp desde la parada de metro Cinq Avenues, la calle se estrecha entre plátanos de sombra y, de repente, se abre a una amplia plaza de grava donde aparece: dos alas curvas de piedra que se despliegan una hacia la otra como brazos abiertos, con el agua cayendo en el centro en una cascada escalonada y toros de bronce que brillan sobre el parapeto.
+Las torres se ven antes que el propio edificio. Al subir por el Boulevard Longchamp desde la parada de metro Cinq Avenues, la calle se estrecha entre plátanos de sombra y, de repente, se abre a una amplia plaza de grava. Y ahí está el palacio, con dos alas curvas de piedra que se despliegan una hacia la otra como brazos abiertos, el agua que se precipita por el centro en una cascada escalonada y, en lo alto, los toros de piedra.
 
 Es una construcción extraña y teatral para encontrarse en medio de un barrio residencial, y precisamente ese es el objetivo: esto se construyó para ser visto.
 
 ## Por qué existe
 
-El Palais Longchamp no es un palacio en el sentido real de la palabra, sino un monumento a la fontanería. Marsella sufrió sequías brutales y una devastadora epidemia de cólera en la década de 1830, así que la ciudad encargó la construcción de un canal desde el río Durance. Cuando el agua llegó por fin en 1839, se decidió que el depósito que la recibía merecía un telón de fondo triunfal.
+El Palais Longchamp no es un palacio en el sentido real de la palabra, sino un monumento a la fontanería. Marsella sufrió sequías brutales y una devastadora epidemia de cólera en la década de 1830, así que la ciudad encargó la construcción de un canal desde el río Durance. Cuando el agua llegó por fin a finales de la década de 1840, se decidió que el depósito que la recibía merecía un telón de fondo triunfal.
 
-El arquitecto Henri Espérandieu, el mismo que diseñó la basílica de Notre-Dame de la Garde, dedicó décadas a proyectar este templo del agua, que no se terminó hasta 1869.
+Tras las propuestas iniciales de otros arquitectos, Henri Espérandieu, el mismo arquitecto que diseñó la basílica de Notre-Dame de la Garde, proyectó este templo del agua, que se terminó en 1869.
 
 Tras la columnata que se contempla se esconden cisternas en funcionamiento; la cascada que baja por los escalones centrales es, estructuralmente, el punto culminante de un proyecto de ingeniería municipal disfrazado de fantasía del Segundo Imperio.
 
 ## Qué se puede ver
 
-Desde la base de la fuente, al levantar la vista, se distingue el pabellón central coronado por la estatua de una mujer flanqueada por toros y vacas, que simboliza el agua del Durance nutriendo la agricultura provenzal. El agua no cae en un único salto espectacular, sino que se desliza por anchos y poco profundos escalones de piedra, por lo que el sonido es más un siseo y un burbujeo constantes que un rugido; resulta agradable sentarse cerca en una tarde calurosa, sobre todo en los bancos a la sombra que bordean la plaza.
+Desde la base de la fuente, al levantar la vista, se distingue el grupo escultórico central, tallado en piedra de Calissanne, con cuatro toros de la Camarga que tiran de un carro en el que viajan tres figuras femeninas. El agua no cae en un único salto espectacular, sino que se desliza por anchos y poco profundos escalones de piedra, por lo que el sonido es más un siseo y un burbujeo constantes que un rugido; resulta agradable sentarse cerca en una tarde calurosa, sobre todo en los bancos a la sombra que bordean la plaza.
 
-Detrás de cada ala con columnata hay un museo. A la izquierda, el Muséum d'Histoire Naturelle alberga animales disecados y una reputada colección de paleontología; a la derecha, el Musée des Beaux-Arts reúne pintura provenzal y francesa, con obras de Pierre Puget, el escultor al que Marsella venera como suyo propio. Ambos museos cobran una entrada modesta y merecen entre 45 minutos y una hora cada uno si el tema interesa. Los jardines y la fuente en sí son gratuitos.
+Detrás de cada ala con columnata hay un museo. A la izquierda, el Musée des Beaux-Arts reúne pintura provenzal y francesa, con obras de Pierre Puget, el escultor al que Marsella venera como uno de los suyos. A la derecha, el Muséum d'Histoire Naturelle alberga animales salvajes disecados y una reputada colección de paleontología. Si interesa alguna de las dos materias, merece la pena dedicar entre 45 minutos y una hora a cada museo. Ambos abren de martes a domingo de 9h a 18h, y la taquilla del Musée des Beaux-Arts cierra a las 17:30h. Los jardines y la fuente en sí son gratuitos.
 
 Detrás del palacio, el parque se despliega como un auténtico espacio verde urbano, con una distribución que recuerda a su antigua época de zoológico (hace tiempo que ya no hay animales), caminos con sombra, un carrusel que funciona por temporadas y vistas hacia las torres que pasan fácilmente desapercibidas si solo se llega por la parte delantera.
 
@@ -42,7 +42,7 @@ Detrás del palacio, el parque se despliega como un auténtico espacio verde urb
 
 El palacio se encuentra en lo alto del Boulevard Longchamp, en el distrito 4, a 15-20 minutos a pie cuesta arriba desde el Vieux-Port. La forma más sencilla de llegar es en metro: la Línea 1 hasta la estación Cinq Avenues Longchamp deja prácticamente en la puerta principal. También hay autobuses que paran cerca, a lo largo del Boulevard Longchamp, para quienes prefieran evitar la cuesta.
 
-Si se llega a pie desde la Canebière o el Puerto Viejo, el paseo merece la pena en sí mismo: se asciende gradualmente por un barrio mixto de viviendas y comercios hasta que los árboles del bulevar se abren y aparece la fuente.
+Si se llega a pie desde la Canebière o el Puerto Viejo, el paseo merece la pena en sí mismo. Se asciende gradualmente por un barrio de viviendas y comercios hasta que los árboles del bulevar se abren y aparece la fuente.
 
 ## Cuándo ir
 

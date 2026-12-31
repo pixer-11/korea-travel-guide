@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: buenos-aires-jack-johnson-in-buenos-aires
-srcHash: 'b2806285a609'
+srcHash: '8a79eb792237'
 title: 'Jack Johnson en Buenos Aires: fechas, entradas y recinto (Buenos Aires)'
 description: El concierto de Jack Johnson en Buenos Aires es el 5 de febrero de 2027 en el Movistar Arena, en el barrio de Villa Crespo. Es una de las paradas de su gira sudamericana de 2027.
-quickAnswer: El concierto de Jack Johnson en Buenos Aires es el 5 de febrero de 2027 en el Movistar Arena, en el barrio de Villa Crespo, como parte de su gira sudamericana de 2027. El estadio está en la calle Humboldt, a una caminata de las estaciones Dorrego y Malabia de la línea B del subte. La venta de entradas y los pormenores de la noche dependen del propio recinto y de los canales oficiales de la gira.
+quickAnswer: El concierto de Jack Johnson en Buenos Aires es el 5 de febrero de 2027 en el Movistar Arena, en el barrio de Villa Crespo, como parte de su gira sudamericana de 2027. Al estadio se puede llegar a pie desde las estaciones Dorrego y Malabia de la línea B del subte. Cada entrada indica el acceso correspondiente, por Humboldt 450 o por Avenida Corrientes 6094. La venta de entradas y los pormenores de la noche dependen del propio recinto y de los canales oficiales de la gira.
 faq:
   - q: ¿Cuándo y dónde es el concierto de Jack Johnson en Buenos Aires?
-    a: La fecha es el 5 de febrero de 2027 y el recinto es el Movistar Arena, en la calle Humboldt, en Villa Crespo (Buenos Aires). El concierto forma parte de su gira sudamericana de 2027.
+    a: La fecha es el 5 de febrero de 2027 y el recinto es el Movistar Arena, en Villa Crespo (Buenos Aires). La apertura de puertas es a las 19 h y el inicio del concierto, a las 21 h. El concierto forma parte de su gira sudamericana de 2027.
   - q: ¿Cuál es la estación de subte más cercana al Movistar Arena?
     a: La opción habitual es Dorrego, de la línea B, a unos 10–15 minutos a pie. Malabia, también de la línea B, queda un poco más lejos. En ambas se paga con la tarjeta SUBE.
   - q: ¿Dónde se venden las entradas?
-    a: Las entradas se venden a través de la ticketera oficial del estadio, y el sitio web del propio Movistar Arena incluye el evento en su programación. Allí se publican los precios y los planos de ubicaciones.
+    a: Las entradas y los planos de ubicaciones están disponibles a través del Movistar Arena. Los menores de 3 años no pueden ingresar y los menores de 14 deben ir acompañados de un adulto mayor de 18 años.
   - q: ¿El recinto es cubierto?
     a: Sí. El Movistar Arena es un estadio cubierto y techado, así que las tormentas de verano de febrero no afectan al espectáculo.
   - q: ¿Dónde suelen alojarse y comer los visitantes?
@@ -28,7 +28,7 @@ Su repertorio se remonta a *Brushfire Fairytales* (2001) e incluye los discos qu
 
 La cita en Buenos Aires es el 5 de febrero de 2027 y el escenario es el Movistar Arena. El concierto forma parte de las fechas de su gira sudamericana de 2027, que por esas mismas semanas pasa también por otras ciudades del continente.
 
-Las entradas del estadio se venden a través de su ticketera oficial, y el propio recinto publica su programación en su sitio web. Allí aparecen los precios, los planos de ubicaciones y el horario de apertura de puertas.
+Las entradas se pueden comprar en el sitio web oficial del Movistar Arena. Allí aparecen los precios, los planos de ubicaciones y el horario de apertura de puertas.
 
 Quienes viajan desde el extranjero suelen tomar el concierto como eje de una escapada de varios días. Febrero es pleno verano y también temporada alta de vacaciones para los argentinos, de modo que los hoteles de Palermo y Villa Crespo se llenan.
 
@@ -40,9 +40,9 @@ La sala es un moderno anfiteatro de gradas escalonadas en torno a una pista plan
 
 El edificio está en la calle Humboldt, junto al estadio del Club Atlético Atlanta, el club de fútbol del barrio. Las noches de concierto, las filas ocupan la vereda a lo largo de toda la cuadra, y cerca de los accesos hay vendedores ambulantes de bebidas y algo para picar.
 
-## Cómo llegar a la calle Humboldt
+## Cómo llegar al Movistar Arena
 
-El subte es la opción más sencilla. La línea B recorre el subsuelo de la avenida Corrientes, y dos de sus estaciones quedan a una distancia que se puede hacer a pie:
+El subte es la opción más sencilla. Cada entrada indica el acceso correspondiente, por Humboldt 450 o por Avenida Corrientes 6094. La línea B recorre el subsuelo de la avenida Corrientes, y dos de sus estaciones quedan a una distancia que se puede hacer a pie:
 
 - **Dorrego** (línea B): la más cercana para la mayoría, a unos 10–15 minutos caminando entre las cuadras residenciales de Villa Crespo.
 - **Malabia** (línea B): algo más alejada, resulta práctica si antes se cena cerca de Corrientes.
@@ -58,7 +58,7 @@ Algunas costumbres locales facilitan la noche.
 - **Propinas:** en los restaurantes con servicio de mesa, lo habitual es dejarle al mozo alrededor de un 10% en efectivo.
 - **Horario de la cena:** en Buenos Aires se cena tarde. Sentarse a la mesa a las 21 h es temprano, y mucha gente cena después del concierto en lugar de antes.
 
-En el recinto, el público suele llevar solo lo que cabe en la mano. Los estadios porteños revisan los bolsos en la entrada, y con un bolso pequeño se pasa el control más rápido que con una mochila.
+En el recinto, el público suele llevar solo lo que cabe en la mano. Los estadios porteños revisan los bolsos en la entrada, y el Movistar Arena no permite el ingreso con bolsos ni mochilas de más de 35 × 35 × 15 cm.
 
 ## Villa Crespo, antes y después
 

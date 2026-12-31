@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: kaohsiung-westlife-25-the-anniversary-world-tour-kaohsiung
-srcHash: 'b642e1b78941'
+srcHash: '128986c47783'
 title: 'Westlife 25: The Anniversary World Tour en Kaohsiung: fecha, entradas y recinto'
 description: 'La fecha de Westlife 25: The Anniversary World Tour en Kaohsiung es el sábado 30 de enero de 2027, en el Kaohsiung Arena del distrito de Zuoying.'
 quickAnswer: 'La fecha de Westlife 25: The Anniversary World Tour en Kaohsiung es el sábado 30 de enero de 2027, y el escenario es el Kaohsiung Arena, en el distrito de Zuoying. El recinto está a un corto paseo de la salida 5 de la estación Kaohsiung Arena (R14), en la línea Roja del MRT, la misma que da servicio al aeropuerto y a la estación del tren de alta velocidad. En Taiwán, las entradas para los grandes conciertos en pabellones suelen venderse a través de las principales plataformas locales.'
 faq:
   - q: ¿Cuándo y dónde actúa Westlife en Kaohsiung?
-    a: La fecha es el sábado 30 de enero de 2027, y el recinto es el Kaohsiung Arena (高雄巨蛋), en la avenida Bo'ai del distrito de Zuoying. El concierto forma parte de la gira mundial del 25.º aniversario de Westlife.
+    a: El concierto es el sábado 30 de enero de 2027 a las 19:30 en el Kaohsiung Arena (高雄巨蛋), en la avenida Bo'ai del distrito de Zuoying. El concierto forma parte de la gira mundial del 25.º aniversario de Westlife.
   - q: ¿Cómo se llega al Kaohsiung Arena en transporte público?
     a: Tome la línea Roja del MRT hasta la estación Kaohsiung Arena (R14) y camine hasta el recinto desde la salida 5. La misma línea ofrece trayectos directos desde el Aeropuerto Internacional de Kaohsiung (R4) y desde Zuoying (R16), donde para el tren de alta velocidad procedente de Taipéi.
   - q: ¿Dónde se venden las entradas para los conciertos del Kaohsiung Arena?
@@ -26,7 +26,7 @@ Con la gira del 25.º aniversario, ese repertorio llega al Kaohsiung Arena, la c
 
 ## Fecha, recinto y venta de entradas
 
-Los datos son sencillos. La cita en Kaohsiung es el sábado 30 de enero de 2027, en el Kaohsiung Arena. Forma parte de la 25th Anniversary World Tour, con la que Westlife conmemora el cuarto de siglo transcurrido desde que el grupo se formó en Sligo en 1998.
+Los datos son sencillos. El concierto de Kaohsiung es el sábado 30 de enero de 2027 a las 19:30 en el Kaohsiung Arena. Forma parte de la 25th Anniversary World Tour de Westlife.
 
 En Taiwán, los grandes conciertos en pabellones suelen venderse a través de unas pocas plataformas locales:
 
@@ -71,7 +71,7 @@ Las noches de concierto, muchos aficionados cenan aquí antes del espectáculo, 
 
 ## Entrar y salir como el público habitual
 
-El público de los conciertos en Taiwán es ordenado: en las puertas se forman filas individuales sin que nadie lo pida. El personal revisa entradas y bolsos en los accesos, y los asistentes suelen llevar a mano la entrada impresa o el código QR para no tener que buscarlos ante el control.
+El público de los conciertos en Taiwán es ordenado: en las puertas se forman filas individuales sin que nadie lo pida. El personal revisa entradas y bolsos en los accesos, y los asistentes suelen llevar a mano la entrada impresa o el código QR para no tener que buscarlos ante el control. No se permite entrar con maletas ni con bolsos que superen los 37 × 25 × 11,5 cm.
 
 Algunas costumbres facilitan la noche:
 

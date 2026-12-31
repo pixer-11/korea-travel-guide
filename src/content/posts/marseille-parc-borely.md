@@ -66,35 +66,20 @@ quickAnswer: >-
   paths to yourself.
 faq:
   - q: Is Parc Borély free to visit?
-    a: >-
-      Yes, entry to the park grounds, gardens and château exterior is free. Only
-      extras like boat rentals on the lake cost money.
+    a: Yes, entry to the park grounds, gardens and château exterior is free. Only extras like boat rentals on the lake cost money.
   - q: What are the opening hours?
-    a: >-
-      The park is open daily from 6:30am to 9pm, with no difference between
-      weekdays and weekends.
+    a: The park is open daily from 6:30am to 9pm, with no difference between weekdays and weekends. The botanical garden closes on Mondays and opens at noon Tuesday to Friday and at 10am on weekends and public holidays. It closes at 5:30pm from October to March and at 7pm from April to September.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekday mornings between 7am and 10am are calmest. On weekends the quiet
-      window is shorter, roughly 7am to 9am, before crowds build from 10am
-      onward.
+    a: Weekday mornings between 7am and 10am are calmest. On weekends the quiet window is shorter, roughly 7am to 9am, before crowds build from 10am onward.
   - q: How do I get to Parc Borély without a car?
-    a: >-
-      Tram line 3 and several bus routes stop near the park, and the Rond-Point
-      du Prado stop links to Marseille's metro if you're coming from the city
-      center.
+    a: Tram line 3 and several bus routes stop near the park, and the Rond-Point du Prado stop links to Marseille's metro if you're coming from the city center.
   - q: How long should I plan for a visit?
-    a: >-
-      A relaxed loop through the formal garden, the lake and the botanical
-      garden takes about 90 minutes; add more if you rent a boat or stop at the
-      lakeside café.
+    a: A relaxed loop through the formal garden, the lake and the botanical garden takes about 90 minutes. Add more if you rent a boat or stop at the lakeside café. Book the botanical garden in advance and show the QR code from your confirmation email at the entrance.
   - q: What else is nearby?
-    a: >-
-      The Prado beaches are a short walk away, making it easy to pair a morning
-      in the park with an afternoon at the sea.
+    a: The Prado beaches are a short walk away, making it easy to pair a morning in the park with an afternoon at the sea.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-23'
+updatedDate: '2026-12-31'
 ---
 
 ## What you're actually looking at
@@ -103,19 +88,17 @@ Parc Borély is a former private estate built around a château, now handed over
 
 The park expanded around it over the following century, eventually folding in an English-style landscape garden, a formal French garden, a botanical garden and a horse racetrack. That mix of styles is still the whole point of a visit: you walk from clipped symmetry into looser, wooded paths within a few hundred meters.
 
-At 4.5 stars across more than 14,000 reviews, it's one of the most consistently well-rated green spaces in the city, and one of the most visited.
-
 ## The formal garden and the lake
 
 The centerpiece is the French formal garden directly behind the château: geometric flowerbeds, gravel paths laid out in straight lines, and a large fountain that anchors the whole composition. Rose bushes line several of the beds and are usually in bloom from May into early autumn.
 
 Below the garden, the artificial lake is the park's other main draw. Pedal boats and rowboats are available to rent by the hour on the water, and the lake's edges are shaded by mature plane trees, a good spot to sit if the gravel paths get too hot at midday.
 
-The botanical garden, tucked to one side, holds a smaller but denser collection: Mediterranean species, a small greenhouse section, and labeled specimen trees for anyone who wants to slow down and actually read the plaques.
+The botanical garden, tucked to one side, holds a smaller but denser collection of Mediterranean species, a small greenhouse section and labelled specimen trees for anyone who wants to slow down and actually read the plaques. Reserve a date through the city's booking calendar and show the QR code from your confirmation email at the entrance. The garden closes on Mondays and opens at noon Tuesday to Friday and at 10am on weekends and public holidays. It closes at 5:30pm from October to March and at 7pm from April to September.
 
 ## When to go if you don't want company
 
-This is a very popular park, not a quiet local secret, and the crowd data backs that up plainly. Weekends between 10am and 7pm are the busiest stretch by far, with families, joggers, and picnic groups filling the lawns and lakefront paths.
+This is a very popular park, especially at weekends. Weekends between 10am and 7pm are the busiest stretch by far, with families, joggers, and picnic groups filling the lawns and lakefront paths.
 
 If you want the place closer to empty, weekday mornings between 7am and 10am are the calmest window. On weekends, that quiet window shrinks to 7am–9am, so if a Saturday visit is your only option, get there right at opening.
 

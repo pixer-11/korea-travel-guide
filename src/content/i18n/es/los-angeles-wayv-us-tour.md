@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: los-angeles-wayv-us-tour
-srcHash: 'cc4c0cfebb18'
+srcHash: 'fa2d1fac861f'
 title: 'Gira de WayV por Estados Unidos: fechas, entradas y recinto (Los Ángeles)'
 description: La gira de WayV por Estados Unidos pasa por Los Ángeles el 4 de febrero de 2027, en el Shrine Auditorium. Las entradas se venden a través de AXS (axs.com).
 quickAnswer: La gira de WayV por Estados Unidos pasa por Los Ángeles el 4 de febrero de 2027, en el Shrine Auditorium. Las entradas se venden a través de AXS (axs.com). Con la cita de Los Ángeles arranca la primera gira norteamericana de WayV, que forma parte del 2026 WayV CONCERT TOUR [BORN THIS Way]. Después vienen San José, Grand Prairie y Nueva York.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Dónde se venden las entradas de WayV para Los Ángeles?
     a: La venta de entradas corre a cargo de AXS. En la página del grupo en axs.com figuran las fechas, los planos de asientos y las categorías de entradas, además de los precios vigentes.
   - q: ¿Cómo suele llegar el público al Shrine Auditorium?
-    a: Muchos fans van en el tren del Metro hasta Expo Park/USC, la parada más próxima. Quienes van en coche utilizan los aparcamientos de pago y los edificios de estacionamiento que rodean la USC y Exposition Park, que se llenan las noches de concierto.
+    a: Muchos fans van en el tren del Metro hasta Jefferson/USC, a cinco minutos a pie del Shrine. Quienes van en coche utilizan los aparcamientos de pago y los edificios de estacionamiento que rodean la USC y Exposition Park, que se llenan las noches de concierto.
   - q: ¿Qué otras fechas tiene la gira de WayV por Estados Unidos?
     a: Tras Los Ángeles, el 4 de febrero de 2027, el calendario de la gira incluye San José el 6 de febrero, Grand Prairie el 9 de febrero y Nueva York el 11 de febrero.
   - q: ¿Hay algo que hacer cerca del recinto antes del concierto?
@@ -43,11 +43,11 @@ Este teatro de estilo neomorisco, construido en la década de 1920, se alza en e
 
 La sala principal cuenta con unas 6.000 butacas, repartidas entre un amplio patio de butacas de gran profundidad y un anfiteatro envolvente. Es, por tanto, mucho más pequeña que los pabellones que los grupos de K-pop suelen llenar en Los Ángeles. Incluso desde el fondo del anfiteatro se ve el escenario de frente, sin los ángulos laterales propios de un pabellón.
 
-Al otro lado de la calle está Exposition Park, que reúne el Museo de Historia Natural (Natural History Museum), el California Science Center y el Los Angeles Memorial Coliseum. La parada de tren del Metro más cercana es Expo Park/USC. Para aparcar hay solares y edificios de estacionamiento de pago alrededor de la USC y del parque. Las noches de concierto se llenan y el tráfico de las calles cercanas se vuelve lento.
+Al otro lado de la calle está Exposition Park, que reúne el Museo de Historia Natural (Natural History Museum), el California Science Center y el Los Angeles Memorial Coliseum. La estación de Metro Jefferson/USC está a cinco minutos a pie del Shrine. Para aparcar hay solares y edificios de estacionamiento de pago alrededor de la USC y del parque. Las noches de concierto se llenan y el tráfico de las calles cercanas se vuelve lento.
 
 ## Cómo viven los fans de WayV el Shrine
 
-La jornada empieza mucho antes de que suene la música. Horas antes de la apertura de puertas suelen formarse colas en el puesto de artículos oficiales, porque algunas tallas de los bastones de luz y del resto de productos de la gira pueden agotarse antes del concierto. En las aceras y en Exposition Park, los fans intercambian tarjetas fotográficas y reparten gratis pegatinas, pancartas, lemas impresos y otros objetos hechos por ellos mismos.
+La jornada empieza mucho antes de que suene la música. Horas antes de la apertura de puertas suelen formarse colas en el puesto de artículos oficiales, porque algunas tallas de los bastones de luz y del resto de productos de la gira pueden agotarse antes del concierto. En las aceras y en Exposition Park, los fans intercambian tarjetas fotográficas y reparten gratis pegatinas, pancartas, lemas impresos y otros objetos hechos por ellos mismos. El Shrine no permite entrar con pegatinas, folletos ni carteles.
 
 Lo que suelen llevar los fans:
 
@@ -55,6 +55,8 @@ Lo que suelen llevar los fans:
 - **El teléfono cargado**, ya que en él va la entrada de AXS
 - **La letra de los cánticos de apoyo** para los temas principales, que el club de fans difunde ampliamente antes de cada gira
 - **Una carpeta pequeña de intercambio**, si piensan cambiar tarjetas fotográficas
+
+Los bolsos y las mochilas no pueden superar las 14 × 14 × 6 pulgadas.
 
 Durante el concierto, los cánticos del público son potentes y perfectamente coordinados, y las frases en mandarín y en coreano resuenan palabra por palabra. Muchos fans graban una sola canción y mantienen el teléfono bajado el resto del tiempo para no tapar la vista desde el anfiteatro.
 

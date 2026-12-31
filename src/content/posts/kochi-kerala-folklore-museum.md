@@ -69,34 +69,20 @@ quickAnswer: >-
   an easy half-day in south Kochi.
 faq:
   - q: How long should I spend at Kerala Folklore Museum?
-    a: >-
-      Plan on 60 to 90 minutes for the galleries and architecture; add extra
-      time if a Kathakali or dance performance happens to be running in the
-      theatre hall.
+    a: Plan on 60 to 90 minutes for the galleries and architecture; add extra time if a Kathakali or dance performance happens to be running in the theatre hall.
   - q: What are the quietest times to visit?
-    a: >-
-      Both weekdays and weekends are calmest between 9am and 10am, right after
-      the 9am opening. Weekend afternoons from 12pm to 4pm are the busiest
-      window, so avoid arriving then if you can.
+    a: Both weekdays and weekends are calmest between 9am and 10am, right after the 9am opening. Weekend afternoons from 12pm to 4pm are the busiest window, so avoid arriving then if you can.
   - q: How do I get to the museum from Fort Kochi?
-    a: >-
-      The most scenic route is by ferry across to Thevara Ferry jetty, then a
-      short auto-rickshaw or walk to Pandit Karuppan Road. By road it's roughly
-      a 20-30 minute taxi or auto ride depending on traffic.
+    a: The most scenic route is by ferry across to Thevara Ferry jetty, then a short auto-rickshaw ride or walk to Pandit Karuppan Road. By road it's roughly a 20-30 minute taxi or auto ride depending on traffic.
   - q: Is the museum open every day?
-    a: >-
-      Yes, it keeps the same hours daily, 9am to 6pm, with no weekly closure
-      day.
+    a: Yes, it keeps the same hours daily, 9am to 6pm, with no weekly closure day.
   - q: Is there anything to do near the museum afterward?
-    a: >-
-      Thevara is a quiet residential area, so most visitors take the ferry back
-      toward Fort Kochi or Ernakulam and combine the museum with Fort Kochi's
-      churches and colonial architecture the same day.
+    a: Thevara is a quiet residential area, so most visitors take the ferry back toward Fort Kochi or Ernakulam and combine the museum with Fort Kochi's churches and colonial architecture the same day.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-17'
+updatedDate: '2026-12-31'
 ---
-The building itself is the first exhibit. Kerala Folklore Museum in Thevara was built by an antiques collector using pillars, beams and doorways salvaged from old Kerala tharavads, temples and palaces, so the structure rises through three distinct architectural styles as you climb, from a stone-floored Cochin-style ground level to a wood-heavy Malabar-style top floor. You're walking through a physical timeline of regional carpentry before you've even reached a display case.
+The building itself is the first exhibit. Kerala Folklore Museum in Thevara was built by an antiques collector using pillars, beams and doorways salvaged from old Kerala tharavads, temples and palaces, so the structure rises through three distinct architectural styles as you climb, from Malabar at the entrance through Cochin on the first floor to Travancore on the top floor. You're walking through a physical timeline of regional carpentry before you've even reached a display case.
 
 ## What's actually inside
 
@@ -112,7 +98,7 @@ Labelling is present but modest, so if you want context on specific pieces, a gu
 
 ## The staircase that changes styles
 
-This is the detail regular visitors mention most: the museum's internal staircase and floor layout deliberately shift architectural language as you ascend, moving from the heavier stone-and-laterite Cochin tradition to the intricately carved wooden Malabar style associated with northern Kerala. It's a rare chance to compare, in one building, construction methods that would otherwise mean visiting three separate regions.
+As you climb the museum's internal staircase, the architectural style shifts from the Malabar tradition of northern Kerala through Cochin to Travancore. It's a rare chance to compare, in one building, construction methods that would otherwise mean visiting three separate regions.
 
 ## Timing it right
 
@@ -122,7 +108,7 @@ Weekend afternoons are the opposite. Between 12pm and 4pm on Saturdays and Sunda
 
 ## Getting there
 
-The museum sits on Pandit Karuppan Road near Thevara Ferry Road Junction, a short distance from Thevara Ferry jetty in south Kochi. If you're staying in Fort Kochi or Mattancherry, the most scenic approach is by ferry across to Thevara, followed by a short auto-rickshaw or walk to the museum gate.
+The museum sits on Pandit Karuppan Road near Thevara Ferry Road Junction, a short distance from Thevara Ferry jetty in south Kochi. If you're staying in Fort Kochi or Mattancherry, the most scenic approach is by ferry across to Thevara, followed by a short auto-rickshaw ride or walk to the museum gate.
 
 By road, it's a straightforward taxi or auto ride from Ernakulam or Fort Kochi, roughly 20-30 minutes depending on traffic and your starting point. There's no metro line directly to Thevara, so most visitors arrive by ferry, auto-rickshaw, or pre-booked cab.
 

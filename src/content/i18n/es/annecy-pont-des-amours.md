@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: annecy-pont-des-amours
-srcHash: '4cb867ffc897'
+srcHash: '5b29b22a0b08'
 title: 'Pont des Amours: Guía de viaje de Annecy (4,6★)'
 description: 'El Pont des Amours es una pequeña pasarela blanca donde el canal Vassé desemboca en el lago de Annecy, con los Alpes y los Jardines de Europa como telón de fondo. 4,6★ (13.602 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Pont des Amours es una pequeña pasarela blanca donde el canal Vassé desemboca en el lago de Annecy, enmarcada por los Alpes y los Jardines de Europa. Se puede visitar las 24 horas y de forma gratuita, aunque conviene ir al amanecer o después del anochecer para disfrutarlo de verdad, ya que al mediodía y los fines de semana hay mucha afluencia de gente. Calcule entre 15 y 20 minutos, más si se queda un rato junto al agua.
@@ -20,9 +20,9 @@ faq:
 
 ## Por qué ir
 
-El nombre significa "Puente de los Enamorados", y esa atracción se siente incluso antes de llegar. Frente a usted, el canal Vassé se estrecha y desemboca en el lago de Annecy, y entonces se abre toda la escena: aguas turquesas, botes de remo amarrados y la silueta escarpada de los Alpes que se eleva tras la orilla opuesta.
+El nombre significa "Puente de los Enamorados", y esa atracción se siente incluso antes de llegar. Frente a usted, el canal Vassé recibe las aguas del lago de Annecy y la vista se abre a las aguas turquesas, los botes de remo amarrados y la silueta escarpada de los Alpes que se eleva tras la orilla opuesta.
 
-Cuenta la leyenda que las parejas que lo cruzan juntas permanecerán unidas para siempre. Sea cierto o no, por eso se ven tantas manos entrelazadas sobre las gastadas barandillas de metal, y por eso el puente aparece en tantas postales de Annecy.
+Cuenta la leyenda que las parejas que se besan en el puente permanecerán unidas para siempre. Sea cierto o no, por eso se ven tantas manos entrelazadas sobre las gastadas barandillas de metal, y por eso el puente aparece en tantas postales de Annecy.
 
 ## Cómo llegar
 
@@ -32,7 +32,7 @@ Si va en coche, aparque cerca del Champ de Mars o de Les Marquisats y recorra a 
 
 ## Qué se puede ver
 
-Sitúese en el centro y gire lentamente: detrás, el canal bordeado de contraventanas de colores pastel y jardineras con flores; delante, el lago abierto que se extiende hacia Talloires y el Roc de Chère.
+Sitúese en el centro y gire lentamente. A su espalda, los plátanos forman un arco sobre el canal y las barcas amarradas. Frente a usted, la amplia superficie del lago se extiende hacia Talloires y el Roc de Chère.
 
 En los días despejados, el agua adquiere un sorprendente tono azul verdoso y cristalino, y por debajo pasan tablas de paddle surf y barcas de pedales con forma de cisne. Cisnes y patos suelen reunirse justo en la desembocadura del canal, y no es raro ver a algún fotógrafo de bodas retratando a una pareja en plena sesión.
 
@@ -42,13 +42,13 @@ Los Jardines de Europa, justo detrás, también merecen un paseo tranquilo: plá
 
 Este puente es, sin duda, uno de los lugares más visitados de Annecy, así que elegir bien el momento importa más aquí que en casi cualquier otro rincón de la ciudad. Al mediodía y las tardes de fin de semana se forman aglomeraciones constantes y hasta cola para hacerse fotos.
 
-La mejor franja horaria es a primera hora de la mañana, justo al amanecer, cuando la luz baña primero las montañas y el canal suele estar casi vacío. Las tardes-noche después de cenar, una vez que se han ido los autobuses de excursionistas, son una buena segunda opción, sobre todo durante la hora dorada previa al anochecer.
+El mejor momento es a primera hora de la mañana, justo al amanecer. La luz baña primero las montañas y el canal suele estar casi vacío. Las tardes-noche después de cenar, una vez que se han ido los autobuses de excursionistas, son una buena segunda opción, sobre todo durante la hora dorada previa al anochecer.
 
 La primavera y el principio del otoño ofrecen aguas más claras y menos visitantes que en pleno verano. Como el acceso es de 24 horas, otra opción para quienes se alojan cerca es dar un paseo nocturno bajo la luz de las farolas.
 
 ## Cómo visitarlo como un local
 
-No lo planee como una parada aislada: intégrelo en un recorrido más largo por el lago y el casco antiguo, tal como suele hacerlo la mayoría de la gente. Camine por él como parte del paseo junto al canal que va desde el Pont Morens, atraviesa el casco antiguo y llega hasta los Jardines de Europa.
+No lo planee como una parada aislada. Intégrelo en un recorrido circular más largo por el lago y el casco antiguo, tal como suele hacerlo la mayoría de la gente. Camine por él como parte del paseo junto al canal que va desde el Pont Morens, atraviesa el casco antiguo y llega hasta los Jardines de Europa.
 
 - Vaya al amanecer o después de las 19:00 para evitar lo peor de las aglomeraciones
 - Evite por completo, si puede, las visitas de mediodía en fin de semana

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tigre-museo-de-arte-de-tigre
-srcHash: '21b202d2b4f0'
+srcHash: '831811bbeca0'
 title: 'Museo de Arte de Tigre: guía de viaje (4.7★)'
 description: 'A orillas del río, en el Paseo Victorica de Tigre y a una hora al norte de Buenos Aires, el Museo de Arte de Tigre ocupa el edificio Belle Époque del antiguo Tigre Club, de 1912, y alberga una colección de arte argentino. 4.7★ (17,079 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: A orillas del río, en el Paseo Victorica de Tigre y a una hora al norte de Buenos Aires, el Museo de Arte de Tigre ocupa el edificio Belle Époque del antiguo Tigre Club, de 1912, y alberga una colección de arte argentino. Abre de miércoles a viernes, 1–6pm, y los fines de semana, 12–6pm; lunes y martes permanece cerrado. Como los fines de semana de 12pm a 6pm son la franja más concurrida, conviene ir una tarde entre semana, cuando hay más tranquilidad.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Lo mejor es evitar los fines de semana entre las 12pm y las 6pm, cuando el museo recibe más público. Resulta preferible una tarde de miércoles, jueves o viernes, después de la apertura de la 1pm. Lunes y martes está cerrado.
   - q: ¿Cuál es el horario?
-    a: Abre de miércoles a viernes, 1–6pm, y sábados y domingos, 12–6pm; lunes y martes permanece cerrado. Como el horario puede variar según la temporada y en días feriados, consulte la web oficial antes de ir.
+    a: Abre de miércoles a viernes de 1pm a 6pm y los sábados y domingos de 12pm a 6pm. Los lunes y martes permanece cerrado. La boletería cierra a las 5:30pm. Como el horario puede variar según la temporada y en días feriados, consulte la web oficial antes de ir.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Calcule entre 1–2 horas para recorrer las salas y los interiores restaurados de los antiguos salones de baile, y reserve un rato para la terraza que da al río.
   - q: ¿Qué más hay cerca?
@@ -20,7 +20,7 @@ faq:
 
 ## Del casino a la galería, a orillas del Luján
 
-Lo primero que llama la atención es el edificio, y no por casualidad. Al final del Paseo Victorica, frente al río Luján, se alza un palacio de color crema coronado por un techo a la mansarda. Se inauguró en 1912 como Tigre Club, casino y hotel para las familias acaudaladas de Buenos Aires que remontaban el río para pasar allí el fin de semana.
+Lo primero que llama la atención es el edificio, y no por casualidad. Al final del Paseo Victorica, frente al río Luján, se alza un palacio de color crema coronado por un techo a la mansarda. Se inauguró en 1912 como Tigre Club, junto al Tigre Hotel, un establecimiento independiente que ya no existe. El casino del club funcionó de 1913 a 1933.
 
 Con la prohibición del juego en la década de 1930, el club entró en decadencia. Tras una larga restauración, volvió a abrir sus puertas en 2006, ya convertido en museo de arte. Hoy sus interiores forman parte de la visita tanto como las obras que cuelgan de sus paredes.
 
@@ -63,4 +63,4 @@ Desde el museo puede regresar paseando por la ciudad. Al otro lado del centro se
 
 Dado que el museo no abre hasta el mediodía o la 1pm, aproveche la mañana para otra actividad: una lancha temprano hacia el delta o un paseo por el Puerto de Frutos. Después de comer, diríjase al Paseo Victorica. La primavera y el otoño son las estaciones más agradables para caminar junto al río, mientras que en verano los salones de techos altos ofrecen un respiro frente al calor de la tarde.
 
-Llegue con tiempo suficiente antes del cierre de las 6pm para recorrer toda la colección. Cuando los techos empiezan a atrapar la mirada, la última hora pasa más rápido de lo que uno imagina.
+La boletería cierra a las 5:30pm, así que llegue con tiempo suficiente para recorrer toda la colección antes de que el museo cierre a las 6pm. Cuando los techos empiezan a atrapar la mirada, la última hora pasa más rápido de lo que uno imagina.

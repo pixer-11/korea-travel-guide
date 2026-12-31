@@ -60,42 +60,21 @@ place:
 tags:
   - dresden
   - historic site
-quickAnswer: >-
-  The Residenzschloss in Dresden is the rebuilt royal palace at Taschenberg 2 in
-  the Altstadt, home to the Green Vault treasuries, the Armoury, the Turkish
-  Chamber and the Coin Cabinet. It opens 10am to 5pm every day except Tuesday,
-  when it is closed. Weekends are busy from 11am to 5pm, so arrive at the 10am
-  opening and book your Historic Green Vault time slot in advance.
+quickAnswer: The Residenzschloss in Dresden is the rebuilt royal palace at Taschenberg 2 in the Altstadt, home to the Green Vault treasuries, the Armoury, the Turkish Chamber and the Coin Cabinet. It normally opens from 10am to 5pm every day except Tuesday, with partial closures in January and February 2027 and a full museum closure from 18 to 29 January. Weekends are busy from 11am to 5pm, so arrive at the 10am opening and book your Historic Green Vault time slot in advance.
 faq:
   - q: When is the quietest time to visit the Residenzschloss?
-    a: >-
-      Weekends are busy from 11am to 5pm, essentially the whole day after the
-      doors open. Your best weekend window is right at the 10am opening.
-      Visiting on a weekday is a good way to avoid the weekend crowds
-      altogether.
+    a: Weekends are busy from 11am to 5pm, essentially the whole day after the doors open. Your best weekend window is right at the 10am opening. Visiting on a Monday or from Wednesday to Friday is a good way to avoid the weekend crowds altogether.
   - q: Is the Residenzschloss open every day?
-    a: >-
-      No. It is closed on Tuesdays. Monday and Wednesday through Sunday it opens
-      10am to 5pm.
+    a: No. It is closed on Tuesdays. Monday and Wednesday through Sunday it normally opens from 10am to 5pm. From 4 to 17 January 2027, only the Historic Green Vault, Kupferstich-Kabinett and art library open. All palace museums and exhibitions close from 18 to 29 January 2027. From 30 January to 19 February 2027, both Green Vaults and the state apartments reopen, but the Coin Cabinet and Kupferstich-Kabinett remain closed.
   - q: Do I need to book the Historic Green Vault in advance?
-    a: >-
-      Yes, if you can. Entry runs on timed slots for a limited number of
-      visitors, and popular times sell out, especially on weekends. Book through
-      the Staatliche Kunstsammlungen Dresden (SKD) website, which also lists
-      current prices.
+    a: Yes, if you can. Entry runs on timed slots for a limited number of visitors, and popular times sell out, especially on weekends. Book through the Staatliche Kunstsammlungen Dresden (SKD) website, which also lists current prices.
   - q: How long should I spend at the Residenzschloss?
-    a: >-
-      Allow two to three hours for one Green Vault plus the Armoury and Turkish
-      Chamber. Seeing every collection properly takes a full day.
+    a: Allow two to three hours for one Green Vault plus the Armoury and Turkish Chamber. Seeing every collection properly takes a full day.
   - q: What else is nearby?
-    a: >-
-      The Zwinger, the Semperoper, the Hofkirche and the Taschenbergpalais are
-      all next to the palace. The Fürstenzug porcelain mural is on
-      Augustusstraße, and the Frauenkirche and Brühl Terrace are a few minutes'
-      walk away.
+    a: The Zwinger, the Semperoper, the Hofkirche and the Taschenbergpalais are all next to the palace. The Fürstenzug porcelain mural is on Augustusstraße, and the Frauenkirche and Brühl Terrace are a few minutes' walk away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-04'
+updatedDate: '2026-12-31'
 ---
 
 Look up from the Small Palace Courtyard and you see a lattice of steel and translucent cushions where the sky used to be. That roof is the domed courtyard people photograph. It is also the hinge of the whole building: ticket desks, cloakroom and the doors to a dozen collections all open off it.
@@ -141,7 +120,9 @@ The doors open at 10am. On Saturdays and Sundays the building is busy from 11am 
 
 **Book the Historic Green Vault slot online.** Timed tickets are released through the SKD website and popular slots go quickly, especially on weekends. Prices are listed there too. A combined palace ticket does not always guarantee a Historic Green Vault slot, so read what your ticket includes.
 
-**Remember Tuesday.** The palace is closed on Tuesdays. Every other day it keeps the same 10am to 5pm hours, Mondays included, which is handy because some other museums close that day.
+**Remember Tuesday.** The palace is closed on Tuesdays. Every other day it normally keeps the same 10am to 5pm hours, Mondays included, which is handy because some other museums close that day.
+
+From 4 to 17 January 2027, only the Historic Green Vault, Kupferstich-Kabinett and art library open. All palace museums and exhibitions close from 18 to 29 January 2027. From 30 January to 19 February 2027, both Green Vaults and the state apartments reopen, but the Coin Cabinet and Kupferstich-Kabinett remain closed.
 
 **Travel light.** Larger bags and coats go into lockers or the cloakroom off the courtyard before you enter the collections. Photography rules differ from room to room, and the Historic Green Vault is stricter than the rest. Follow the signs at each entrance.
 

@@ -1,15 +1,15 @@
 ---
 title: 'TAMERLANO Opera: Dates, Tickets & Venue (Tashkent)'
-description: TAMERLANO Opera in Tashkent has one date, Sunday, January 31, 2027, and the venue is Peoples' Friendship Palace beside Xalqlar Do'stligi metro station.
+description: TAMERLANO Opera in Tashkent has five dates from January 31 to February 6, 2027, at the Alisher Navoi Theatre.
 country: Uzbekistan
 region: Tashkent
 category: event
 pubDate: '2026-12-16'
 eventStartDate: '2027-01-31'
-eventEndDate: '2027-01-31'
+eventEndDate: '2027-02-06'
 eventVerifiedOn: '2026-12-16'
 eventRecurring: false
-eventVenue: Peoples' Friendship Palace
+eventVenue: Alisher Navoi State Academic Bolshoi Theatre of Opera and Ballet
 eventOffers:
   url: https://iticket.uz/en
 eventFactsAsked: true
@@ -25,27 +25,28 @@ gallery: []
 tags:
   - tashkent
   - event
-quickAnswer: TAMERLANO Opera in Tashkent has one date, Sunday, January 31, 2027, and the venue is Peoples' Friendship Palace beside Xalqlar Do'stligi metro station. Tickets and the schedule for the evening are published on iticket.uz.
+quickAnswer: TAMERLANO Opera in Tashkent has five dates from January 31 to February 6, 2027, at the Alisher Navoi Theatre. Performances are on January 31 and February 1, 4, 5 and 6, from 7pm to 9pm. Tickets are sold through iticket.uz.
 faq:
   - q: When and where is TAMERLANO Opera in Tashkent?
-    a: The date is Sunday, January 31, 2027, and the venue is Peoples' Friendship Palace (Xalqlar Do'stligi saroyi). The start time and production details are on the event listing at iticket.uz.
+    a: Performances are on January 31 and February 1, 4, 5 and 6, 2027, at the Alisher Navoi State Academic Bolshoi Theatre of Opera and Ballet. Each runs from 7pm to 9pm.
   - q: Where are tickets sold?
-    a: Tickets are sold through iticket.uz, Tashkent's main online box office for concerts and theatre. The current price is shown on the event page there.
-  - q: How do I get to Peoples' Friendship Palace?
-    a: Take the metro to Xalqlar Do'stligi station on the Chilonzor line (Line 1). The palace stands beside the station. Many visitors use the Yandex Go ride-hailing app instead, often walking to a side street after the show to avoid the crowd on the square.
+    a: Tickets are sold through gTickets.uz, iTicket.uz and Sxodim.uz. The minimum age is 12.
+  - q: How do I get to the Alisher Navoi Theatre?
+    a: Many visitors use the Yandex Go ride-hailing app, with the Alisher Navoi State Academic Bolshoi Theatre of Opera and Ballet as the destination.
   - q: What is Tamerlano about?
-    a: It is the story of Amir Timur (Tamerlane) and the captive Ottoman sultan Bajazet, based on Timur's victory at Ankara in 1402. Handel's version premiered in London in 1724, and Vivaldi set the same story in 1735 as Bajazet. The production credits on iticket.uz show which version is being staged.
+    a: It is the story of Amir Timur (Tamerlane) and the captive Ottoman sultan Bajazet, based on Timur's victory at Ankara in 1402. Handel's version premiered in London in 1724, and Vivaldi set the same story in 1735 as Bajazet. This production combines Handel's opera with new music by Kirill Richter.
   - q: What else is worth seeing on the same day?
-    a: Amir Timur Square, with its equestrian statue of the conqueror, and the blue-domed State Museum of the Timurid History beside it. Together they give the Uzbek view of the man the opera paints as a villain. Alisher Navoi National Park is right next to the palace.
+    a: Amir Timur Square, with its equestrian statue of the conqueror, and the blue-domed State Museum of the Timurid History beside it. Together they give the Uzbek view of the man the opera paints as a villain.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
-## One Sunday in January
+## Five nights in January and February
 
-This staging has a single night. TAMERLANO Opera is dated Sunday, January 31, 2027, and the venue is Peoples' Friendship Palace in Tashkent. Tickets and the schedule for the evening are on iticket.uz, the city's main online box office for concerts and theatre.
+This staging has five performances. TAMERLANO Opera runs on January 31 and February 1, 4, 5 and 6, 2027, at the Alisher Navoi State Academic Bolshoi Theatre of Opera and Ballet in Tashkent. Tickets are sold through gTickets.uz, iTicket.uz and Sxodim.uz.
 
-The event listing gives the start time, cast and running time. With one performance, the whole audience comes in through the same doors on the same evening. That shapes everything from the metro platform to the cloakroom queue.
+Each performance runs from 7pm to 9pm. The minimum age is 12.
 
 ## Which Tamerlano, and why it lands differently here
 
@@ -53,27 +54,23 @@ The title character is Amir Timur, Tamerlane in English. He was born near Shahri
 
 European composers turned him into a baroque villain. Handel's *Tamerlano* premiered in London in 1724. It sets Timur against Bajazet, the Ottoman sultan Bayezid I, whom Timur really did defeat and capture at the Battle of Ankara in 1402. Vivaldi set the same story in 1735 as *Bajazet*, sometimes billed as *Il Tamerlano*.
 
-In those librettos Timur is jealous, cruel and thwarted in love. The proud, captive sultan and his daughter get the noblest music. Watching that portrait in Tashkent, a short ride from the conqueror's statue, gives the evening a tension it never has in London or Venice. The production credits on iticket.uz show which composer's version is on stage.
+In those librettos Timur is jealous, cruel and thwarted in love. The proud, captive sultan and his daughter get the noblest music. Watching that portrait in Tashkent, a short ride from the conqueror's statue, gives the evening a tension it never has in London or Venice. This staging combines Handel's opera with new music by Kirill Richter, who wrote a third of the score.
 
-## Inside Peoples' Friendship Palace
+## Inside the Alisher Navoi Theatre
 
-This is a concert palace, not an opera house. Tashkent's dedicated opera stage is the Alisher Navoi Theatre. Peoples' Friendship Palace, Xalqlar Do'stligi saroyi in Uzbek, is a late Soviet-era hall built for big audiences. It seats around 4,000.
+All five performances take place at Tashkent's dedicated opera house, the Alisher Navoi Theatre.
 
-The building is a broad, monumental block fronted by a wide square. Its scale suits state concerts and touring shows. Inside, the main hall is a wide, steeply raked auditorium, far larger than the horseshoe theatres baroque opera was written for.
-
-That matters for seating:
+Where you sit affects how much of the singers' expressions and the stage picture you can see.
 
 - **Stalls, front half:** the closest you get to the voices and to the singers' faces.
-- **Rear and upper rows:** you lose detail, but the stage picture is clear.
-- **Side blocks:** worth avoiding if surtitles are projected above the stage, since sharp angles make them harder to read.
+- **Rear and upper rows** give a more distant view of the singers' faces.
+- **Seats at the sides** can make surtitles harder to read if they are projected above the stage.
 
-## Getting to Xalqlar Do'stligi
+## Getting to the Alisher Navoi Theatre
 
-The metro is the easiest way in. Xalqlar Do'stligi station is on the Chilonzor line (Line 1), and the palace stands right beside it. Tashkent's metro stations are known for their Soviet-era decoration of marble, ceramics and chandeliers, and riding it is part of the evening for many visitors.
+Many visitors use Yandex Go, the ride-hailing app most of Tashkent relies on. The destination to enter is the theatre's full name, Alisher Navoi State Academic Bolshoi Theatre of Opera and Ballet.
 
-From the city centre, Chilonzor line trains pass through Mustaqillik Maydoni and Paxtakor before reaching Xalqlar Do'stligi. Many visitors use Yandex Go instead, the ride-hailing app most of Tashkent relies on. After a sell-out show, the square in front fills with people looking for their cars, so plenty of attendees walk to a nearby side street before ordering one.
-
-Alisher Navoi National Park spreads out beside the palace. Its paths are pleasant before a performance, though they are bare and cold in late January.
+Amir Timur Square and the museum make a natural stop before the opera, as long as there is time left for the journey and the cloakroom queue before the 7pm start.
 
 ## Coats, tickets and when to clap
 
@@ -85,7 +82,7 @@ Tashkent concert halls follow the post-Soviet theatre routine. Here is what atte
 - **Applause:** baroque opera runs on da capo arias, and audiences often clap after a showpiece aria rather than holding back until the act ends. Taking your cue from the hall works fine.
 - **Flowers:** bringing a bouquet to hand to a lead singer at the curtain call is a common custom in Uzbek and Russian-speaking theatres.
 
-Most visitors buy a little Russian or Uzbek for the doors and cloakroom. Signs in the hall are mainly in Uzbek and Russian.
+A little Russian or Uzbek helps at the doors and cloakroom. Signs in the hall are mainly in Uzbek and Russian.
 
 ## Timur on stage, Timur in bronze
 
@@ -93,12 +90,12 @@ The opera's villain is the city's hero. Seeing both versions is the reason to ma
 
 Amir Timur Square, in the centre of town, has a bronze equestrian statue of the conqueror in a ring of trees. Just beside it, the blue-domed State Museum of the Timurid History tells the story Uzbekistan's way. It covers his campaigns, his court and the Timurid flowering of science and architecture under his descendants, including Ulugh Beg.
 
-Spending the afternoon there sharpens the evening. On stage he threatens a captive sultan; in the museum he is a statesman and patron. Historians would say the truth sits somewhere between them. A taxi between the square and Peoples' Friendship Palace takes only a short time through central Tashkent. Museum hours shift through the year and are posted on its official channels.
+Spending the afternoon there sharpens the evening. On stage he threatens a captive sultan; in the museum he is a statesman and patron. Historians would say the truth sits somewhere between them. From the square, you can take a taxi to the Alisher Navoi Theatre. Museum hours shift through the year and are posted on its official channels.
 
-## A January evening in Tashkent
+## A winter evening in Tashkent
 
-Late January is the depth of Tashkent's winter. Days hover around freezing, nights drop below, and snow sometimes falls. The palace square is exposed to the wind, which is why so many attendees head straight for the doors and the cloakroom.
+Late January and early February are the depth of Tashkent's winter. Days hover around freezing, nights drop below, and snow sometimes falls. Winter coats go to the theatre cloakroom.
 
 After the curtain, the obvious move is food. Tashkent's evening staple is plov, the rice, carrot and meat dish cooked in huge kazan pots. The most famous plov centres serve it mainly at lunchtime, so after a show people usually go for shashlik grills, lagman noodle houses or restaurants in the newer districts around the city centre.
 
-Visitors coming in for the night often stay near Amir Timur Square or in the central streets around it. That keeps the museum, the statue and a short taxi or metro ride to the palace within easy reach.
+Visitors coming in for the night often stay near Amir Timur Square or in the central streets around it. That keeps the museum and the statue within easy reach, with a taxi ride to the Alisher Navoi Theatre for the evening.

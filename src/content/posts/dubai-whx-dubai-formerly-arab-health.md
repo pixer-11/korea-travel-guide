@@ -26,11 +26,11 @@ tags:
 quickAnswer: WHX Dubai (formerly Arab Health) dates are January 25-28, 2027, Monday to Thursday, and the venue is split between Dubai Exhibition Centre at Expo City and Dubai World Trade Centre in Dubai. Registration, tickets and the schedule are on the organiser's site, worldhealthexpo.com. The two venues are far apart on the Metro Red Line, so most attendees divide their days by venue.
 faq:
   - q: When is WHX Dubai 2027?
-    a: The dates are January 25-28, 2027, Monday to Thursday. The organiser lists daily hours and the conference programme at worldhealthexpo.com.
+    a: The dates are January 25-28, 2027, Monday to Thursday. Both venues open from 11am to 6pm on Monday, from 10am to 6pm on Tuesday and Wednesday, and from 10am to 5pm on Thursday.
   - q: Where is WHX Dubai held?
     a: 'It uses two venues: Dubai Exhibition Centre at Expo City Dubai, and Dubai World Trade Centre on Sheikh Zayed Road. They are roughly 40 kilometres apart, and the Dubai Metro Red Line links them.'
   - q: How do I get tickets for WHX Dubai?
-    a: Entry is by badge registration on the organiser's site, worldhealthexpo.com. Visitor, conference delegate and exhibitor options are all there, and conference pricing is posted on the same site.
+    a: Badges are issued at worldhealthexpo.com or in person at either venue during the exhibition, and the digital badge is available only in the WHX Events App.
   - q: Which Metro stations serve the venues?
     a: World Trade Centre station on the Red Line serves Dubai World Trade Centre. Expo 2020 station, at the end of the Red Line's Expo branch, serves Dubai Exhibition Centre. You can travel directly between the two stations on the Red Line.
   - q: Is WHX Dubai the same event as Arab Health?
@@ -39,7 +39,7 @@ aiGenerated: true
 draft: false
 eventOffers:
   url: https://www.worldhealthexpo.com/events/healthcare/dubai/choose-your-ticket-medica/
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## A trade show spread across two venues
@@ -50,7 +50,7 @@ The aisles hold manufacturers, distributors, hospital buyers, clinicians and pro
 
 ## Dates and venues for 2027
 
-The dates are January 25-28, 2027. That is four days, Monday to Thursday, all inside the normal UAE working week.
+The dates are January 25-28, 2027. That is four days, Monday to Thursday, all inside the normal UAE working week. Both venues open from 11am to 6pm on Monday, from 10am to 6pm on Tuesday and Wednesday, and from 10am to 5pm on Thursday.
 
 The venues are Dubai Exhibition Centre at Expo City and Dubai World Trade Centre. They are separate sites about 40 kilometres apart:
 
@@ -61,9 +61,9 @@ Late January is the mild end of the year in Dubai. Days are warm but not punishi
 
 ## Registration and tickets
 
-Entry works through badge registration, not walk-up tickets. The organiser publishes the visitor and delegate registration options, the conference programme and the exhibitor list at worldhealthexpo.com. Pricing for the conference tracks is listed there too.
+Entry is by badge registration, either online or in person at either venue during the exhibition. The organiser publishes the visitor and delegate registration options, the conference programme and the exhibitor list at worldhealthexpo.com. Pricing for the conference tracks is listed there too.
 
-Visitors usually print their badge or keep its QR code on their phone. Hall entrances scan badges, and so do many conference rooms. Exhibitors register through a separate process on the same site.
+Your digital admission badge is available only in the WHX Events App. Hall entrances scan badges, and so do many conference rooms. Exhibitors register through a separate process on the same site.
 
 ## Getting between Expo City and Sheikh Zayed Road
 

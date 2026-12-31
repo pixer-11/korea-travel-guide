@@ -23,22 +23,23 @@ gallery: []
 tags:
   - berlin
   - event
-quickAnswer: The dates for SixDays Berlin (Berlin Six Day Race) are January 29-30, 2027, and the venue is the Velodrom in Berlin's Prenzlauer Berg. Tickets and the race programme are sold through the organiser's SixDays Berlin channels. The Velodrom is a short walk from S-Bahn Landsberger Allee on the Ring.
+quickAnswer: The dates for SixDays Berlin (Berlin Six Day Race) are January 29-30, 2027, and the venue is the Velodrom in Berlin's Prenzlauer Berg. The organiser sells tickets through its SixDays Berlin ticket shop and publishes the race programme. The Velodrom is a short walk from S-Bahn Landsberger Allee on the Ring.
 faq:
   - q: When and where is SixDays Berlin 2027?
-    a: The dates are January 29-30, 2027, and the venue for both is the Velodrom on Paul-Heyse-Straße, on the border of Prenzlauer Berg and Friedrichshain.
+    a: The dates are January 29-30, 2027, and the venue for both is the Velodrom on Paul-Heyse-Straße, on the border of Prenzlauer Berg and Friedrichshain. Both evenings, doors open at 5:30pm and racing runs from 6:40pm to midnight.
   - q: Where are tickets sold?
     a: Tickets are sold through the organiser's SixDays Berlin ticket shop, where seating categories and current prices are posted.
   - q: How do I get to the Velodrom by public transport?
     a: Take the S-Bahn to Landsberger Allee (Ring lines S41/S42, plus S8 and S85); the Velodrom is a few minutes' walk away. Trams along Landsberger Allee link it directly to Alexanderplatz.
   - q: Why is it called a six-day race if it is only two days?
-    a: The name comes from the race's origins in 1909, when teams raced around the clock for six days. The 2027 programme keeps the format's events, such as the Madison, derny racing and sprints, across two dates.
+    a: The name comes from the race's origins in 1909, when teams raced around the clock for six days. The 2027 programme keeps the format's events, such as the Madison, keirin and sprints, across two dates.
   - q: What is the whistling song the crowd joins in with?
     a: It is the Sportpalastwalzer, a waltz linked to the race since its years at Berlin's old Sportpalast. Spectators whistle the melody together, and it is one of the race's best-known traditions.
 aiGenerated: true
 draft: false
 eventOffers:
   url: https://sixdaysweekend.vibe-shop.io/de
+updatedDate: '2026-12-31'
 ---
 
 ## A wooden oval inside a sunken steel box
@@ -51,18 +52,18 @@ Inside, the scale flips. You come down into a bowl, and the wooden track rises i
 
 The name is older than the schedule. SixDays Berlin is the world's oldest six-day track race, first run in 1909. In its early decades riders really did race around the clock for six days, in teams, taking turns while a partner slept.
 
-The 2027 programme covers two dates, January 29 and 30, and the venue for both is the Velodrom. The format keeps the six-day traditions while trimming the length: team racing, points, sprints and the long chase for laps. Over the decades the race has moved between Berlin's great halls, including the old Sportpalast in Schöneberg, before settling at the Velodrom.
+The 2027 programme covers two dates, January 29 and 30, and the venue for both is the Velodrom. Both evenings, doors open at 5:30pm and racing runs from 6:40pm to midnight. The format keeps the six-day traditions while trimming the length: team racing, points, sprints and the long chase for laps. Over the decades the race has moved between Berlin's great halls, including the old Sportpalast in Schöneberg, before settling at the Velodrom.
 
 ## What actually happens on the track
 
 A six-day evening is a programme of short races. If you have only watched road cycling on TV, some of these will be new:
 
 - **Madison (Zweier-Mannschaftsfahren):** the headline event. Two-rider teams take turns, and the changeover is a hand-sling: one rider grabs the other and throws them back into the race.
-- **Derny racing:** riders tuck in behind small motorised pacing bikes and reach startling speeds on the bankings.
+- **Keirin.** Riders build up speed behind a pacer, then sprint for the line.
 - **Sprints:** short, tactical duels where riders creep slowly around the top of the track before exploding off the banking.
 - **Elimination races:** the last rider over the line every couple of laps is pulled out until one is left.
 
-The overall classification works on laps first and points second. A team that "takes a lap" by catching the back of the field jumps up the standings. The scoreboard is worth watching: the lead can change hands in seconds.
+The overall competition in 2027 is the SIXDAYS Team Trophy. Six teams of ten riders collect points across the races. The scoreboard is worth watching: the lead can change hands in seconds.
 
 ## The Sportpalast Waltz
 
@@ -82,14 +83,14 @@ Late January in Berlin is cold and often dark by late afternoon. The walk from t
 
 ## Working the night: stands, infield and the bar queue
 
-Tickets and seating categories are sold through the organiser's SixDays Berlin ticket shop, and prices are posted there. Seats in the stands give you the full sweep of the oval and the best view of a Madison changeover. Anyone with infield access gets the reverse: riders whipping past on every side, and the noise of the crowd bouncing off the bowl.
+The organiser's SixDays Berlin ticket shop sells tickets in several seating categories. Under-16s must come with a parent, guardian or authorised adult. Bags are limited to A4 size, 20 × 30 cm, and larger bags must be deposited. Seats in the stands give you the full sweep of the oval and the best view of a Madison changeover. Anyone with infield access gets the reverse: riders whipping past on every side, and the noise of the crowd bouncing off the bowl.
 
 A few things regulars usually do:
 
 - **Watch a bend, not the line.** The banked turns are where attacks start and where the hand-slings are clearest.
-- **Follow the board.** Lap gains decide the race, and the crowd erupts when one is taken, not always at the finish.
+- **Follow the board.** Points decide the Team Trophy, and the crowd often erupts when a rider gains a lap.
 - **Plan the beer runs.** Drinks and food are part of the evening. Fans tend to go between races, not during the Madison, when the hall is at its loudest.
-- **Pay sensibly.** Germany still runs heavily on cash at many counters. Carry some euros alongside a card for food stalls and the cloakroom.
+- **Bring a card.** All food and drink stands and the cloakroom take cashless payments only.
 
 German is the main language on the announcer's microphone. "Runde" means lap, "Wertung" is a points sprint, and "Rundengewinn" is the lap gain that makes the stands roar.
 

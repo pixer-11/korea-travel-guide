@@ -31,10 +31,10 @@ gallery: []
 tags:
   - pasay
   - event
-quickAnswer: 'KATSEYE: THE WILDWORLD TOUR Manila is two nights, January 29 and 30, 2027, at the SM Mall of Asia Arena in Pasay. Live Nation Philippines is the organiser and publishes the dates and ticket links on its official site. Tickets for the first night are gone, so the January 30 date is the second night that Live Nation Philippines added.'
+quickAnswer: 'KATSEYE: THE WILDWORLD TOUR Manila is two nights, January 29 and 30, 2027, at the SM Mall of Asia Arena in Pasay. Live Nation Philippines is the organiser and publishes the dates and ticket links on its official site. Live Nation Philippines added January 30 as a second night.'
 faq:
   - q: When is KATSEYE's WILDWORLD Tour in Manila?
-    a: The Manila dates are January 29 and 30, 2027, both at the SM Mall of Asia Arena in Pasay. Tickets for the first night are gone, and January 30 is the second night added by Live Nation Philippines.
+    a: The Manila dates are January 29 and 30, 2027, both at the SM Mall of Asia Arena in Pasay. January 30 is the second night added by Live Nation Philippines.
   - q: Where are tickets sold?
     a: Live Nation Philippines, the organiser, publishes the dates and ticket links on its official site. Fans who buy resale usually stick to official channels, because duplicated tickets are a known problem.
   - q: How do I get to SM Mall of Asia Arena?
@@ -45,7 +45,7 @@ faq:
     a: The Mall of Asia has food courts, bayside restaurants and the Seaside Boulevard promenade facing Manila Bay. Many fans also spend the hours before doors trading fan-made freebies outside the arena.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 eventOffers:
   url: https://www.livenation.ph/sm-mall-of-asia-arena-tickets-vdp764214
 ---
@@ -58,7 +58,7 @@ KATSEYE is the global girl group formed through the HYBE and Geffen Records part
 
 ## Tickets and the added date
 
-Live Nation Philippines promotes both shows and publishes the dates and ticket links on its official site. Tickets for the January 29 show are gone. Live Nation Philippines added January 30 as a second night to meet demand.
+Live Nation Philippines promotes both shows and publishes the dates and ticket links on its official site. Live Nation Philippines added January 30 as a second night to meet demand. Fans aged 10 to 17 in SVIP standing and those aged 6 to 17 in seated sections must come with an adult who has a ticket.
 
 Resale on social media is common for big Manila shows. Fans who buy secondhand usually stick to the official channel, because transferred or duplicated tickets are a familiar problem at arena gates.
 
@@ -80,7 +80,7 @@ Philippine K-pop crowds have their own rituals. Outside the arena, fans set up t
 Other habits worth copying:
 
 - **Merch:** Official merchandise booths draw long lines on the arena's ground level. Most fans queue before doors open and avoid queueing after the encore.
-- **Paying:** Mall shops and food courts take cards and GCash. Small vendors outside are more often cash.
+- **Paying:** Mall shops and food courts take cards and GCash. Small vendors outside are more likely to take cash.
 - **Eating:** The bayside restaurants along the mall's seaside strip fill up before the show. Food courts inside the main building move faster.
 - **Leaving:** Grab pickups jam the moment the lights come up. Many fans walk to Seaside Boulevard, which faces the Manila Bay sunset strip, or wait out the surge in the mall.
 

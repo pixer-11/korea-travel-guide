@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: kas-kas-ultra-marathon-kas-ultra-maratonu
-srcHash: 'e432dfb6b49f'
+srcHash: 'febc6dc7ac8b'
 title: 'Ultramaratón de Kaş (Kaş Ultra Maratonu): fechas, inscripciones y sede (Kaş)'
 description: El Ultramaratón de Kaş (Kaş Ultra Maratonu) está fechado el 30 de enero de 2027. Su sede es Kaş Cumhuriyet Meydanı, la plaza del puerto de Kaş, en Antalya.
-quickAnswer: La fecha del Ultramaratón de Kaş (Kaş Ultra Maratonu) es el 30 de enero de 2027, y su sede es Kaş Cumhuriyet Meydanı, la plaza del puerto de Kaş, en Antalya. Las distancias son de 5K, 15K, 30K y 45K, a las que se suma una carrera infantil. PassTiming, la empresa encargada del cronometraje, publica en passtiming.org la información sobre inscripciones y sobre la prueba.
+quickAnswer: La fecha del Ultramaratón de Kaş (Kaş Ultra Maratonu) es el 30 de enero de 2027, y su sede es Kaş Cumhuriyet Meydanı, la plaza del puerto de Kaş, en Antalya. Las distancias son de 5K, 15K, 30K y 50K, a las que se suma una carrera infantil. PassTiming, la empresa encargada del cronometraje, publica la información sobre la prueba en passtiming.org y remite a los corredores a Heliz para inscribirse.
 faq:
   - q: ¿Cuándo y dónde es el Ultramaratón de Kaş?
     a: La fecha es el sábado 30 de enero de 2027. La sede es Kaş Cumhuriyet Meydanı, la plaza del puerto de Kaş, en la provincia de Antalya.
   - q: ¿Qué distancias ofrece la carrera?
-    a: Los adultos pueden elegir entre cuatro distancias (5K, 15K, 30K y 45K), y existe además una carrera infantil. El cronometraje corre a cargo de PassTiming. En passtiming.org figuran los detalles de cada distancia y la información sobre inscripciones.
+    a: Las cuatro distancias para adultos son 5K, 15K, 30K y 50K, y hay además una carrera infantil. El cronometraje corre a cargo de PassTiming. Los corredores deben inscribirse a través de Heliz a más tardar a las 23:59 del 15 de enero de 2027.
   - q: ¿Cómo se llega a Kaş para la carrera?
     a: La mayoría de los visitantes vuela al aeropuerto de Dalaman, a unas dos horas y media por carretera hacia el oeste, o al de Antalya, a unas tres horas y media hacia el este por la carretera costera D400. Los autobuses interurbanos llegan a la estación de Kaş, en Ağullu, donde puede tomar un minibús hasta el centro.
   - q: ¿Dónde suelen alojarse los corredores?
@@ -22,7 +22,7 @@ faq:
 
 Kaş se asienta sobre una ladera. Aquí las montañas caen casi a pico sobre el Mediterráneo, y ese desnivel es precisamente el recorrido del Ultramaratón de Kaş, que también se anuncia como Heliz Kaş Ultra Trail. La fecha de la carrera es el sábado 30 de enero de 2027.
 
-Los adultos disponen de cuatro distancias: 5K, 15K, 30K y 45K. Hay también una carrera infantil. Así, toda una familia puede compartir el mismo fin de semana: el hijo adolescente en los 5K y uno de los padres en los 45K. La prueba se organiza con Heliz, y del cronometraje se ocupa PassTiming.
+Las cuatro distancias para adultos son 5K, 15K, 30K y 50K. Hay también una carrera infantil. Así, toda una familia puede compartir el mismo fin de semana: el hijo adolescente en los 5K y uno de los padres en los 50K. La prueba se organiza con Heliz, y del cronometraje se ocupa PassTiming.
 
 ## Cumhuriyet Meydanı, la sede de la carrera
 
@@ -52,7 +52,7 @@ La mañana de la carrera, la plaza tiene sus propias costumbres. Conviene conoce
 - **Té:** el çay se sirve en vasitos con forma de tulipán sobre un platillo y es la bebida de rigor en los alrededores de la plaza. Para pedir otro basta con un gesto de la cabeza o con levantar el vaso.
 - **Pagos:** los restaurantes y la mayoría de las tiendas aceptan tarjeta. Los cafés pequeños y el dolmuş (minibús compartido) suelen preferir liras turcas en efectivo. En los restaurantes con servicio de mesa, lo habitual es redondear o dejar alrededor del diez por ciento.
 - **En el sendero:** los envoltorios y los sobres de gel se guardan en el bolsillo. En las laderas licias no hay papeleras ni nadie que pase a recoger la basura.
-- **Información de la carrera:** las inscripciones, los detalles de cada distancia y los resultados están en passtiming.org, la web de PassTiming.
+- **Información de la carrera.** La inscripción se hace a través de Heliz hasta las 23:59 del 15 de enero de 2027. La información de la carrera y los resultados están en passtiming.org, la web de PassTiming.
 
 ## Para alargar el fin de semana
 

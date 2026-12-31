@@ -35,15 +35,16 @@ faq:
   - q: When is the 2027 Nagasaki Lantern Festival?
     a: 'The 2027 dates are Friday, February 5 to Sunday, February 21, 2027: 17 days in all.'
   - q: Do I need a ticket for the Nagasaki Lantern Festival?
-    a: Not for most of it. The lantern streets of Shinchi Chinatown, the Nakashima River and the park displays are open-air and free to walk through. The festival's official site, run by the Nagasaki city tourism side, publishes the stage and parade schedule.
+    a: Not for most of it. You can walk through the lantern streets of Shinchi Chinatown, along the Nakashima River and around most park displays without a ticket. The special exhibition by Minato Park's stone stage requires a ticket from 5pm to 10pm on weekdays and from 10am to 10pm on weekends and public holidays, except for preschool children. The Nagasaki city tourism office publishes the stage and parade schedule on the festival's official site.
   - q: How do I get to the main venue?
     a: The main stage is at Minato Park, which you can reach by tram from anywhere in the city centre. The nearest tram stop is Shinchi Chinatown.
   - q: When are the lanterns best seen?
-    a: After dusk, when they are lit. Weekdays are less crowded than weekends, when the Emperor's Parade and the Mazu procession usually bring the biggest crowds.
+    a: After dusk is best. Shinchi Chinatown and Hamanmachi normally light up at noon and Central Park at 5pm, with lights out at 10pm in Chinatown and Central Park. Both start at 6pm on February 5 and finish at 9pm on February 21. Weekdays are less crowded than weekends, when the Emperor's Parade and the Mazu procession usually bring the biggest crowds.
   - q: How long should I spend at the festival?
-    a: One full evening covers Shinchi Chinatown, Minato Park and the river walk to Meganebashi. A second evening, or a weekend visit, lets you add the parades and the stage shows at Central Park.
+    a: One full evening covers Shinchi Chinatown, Minato Park and the river walk to Meganebashi. A second visit leaves room for the stage shows at Central Park. The Emperor's Parade runs on February 13 and 20, and the Mazu procession on February 7 and 14.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## Red silk over Shinchi
@@ -54,7 +55,7 @@ The festival began as the Chinese New Year celebration of Nagasaki's Chinese com
 
 ## The 2027 dates and venues
 
-The 2027 festival lasts 17 days. The dates are Friday, February 5 to Sunday, February 21, 2027. That is long enough to cover two full weekends plus the weekdays in between.
+The 2027 festival lasts 17 days. The dates are Friday, February 5 to Sunday, February 21, 2027. That covers three full weekends and the weekdays in between.
 
 The venues are Shinchi Chinatown and Minato Park, Central Park, and other central spots around the city. Minato Park holds the main stage. Most performances happen there, and the biggest lantern sculptures stand there too.
 
@@ -67,7 +68,7 @@ The displays usually reach well beyond these two parks. Look for them at:
 
 ## Tickets, and what you can walk into
 
-Most of the festival needs no ticket at all. The lantern streets, the river and the park displays are open-air, so you can wander in whenever you like. There are no gates or turnstiles to pass through.
+Most of the festival needs no ticket at all. The lantern streets, the river and most park displays are open-air and need no ticket. The special exhibition by Minato Park's stone stage requires a ticket from 5pm to 10pm on weekdays and from 10am to 10pm on weekends and public holidays, except for preschool children.
 
 The main crowd management happens on the busiest evenings, especially weekends. Police and stewards sometimes make the Chinatown lanes one-way. The Nagasaki city tourism office publishes the stage schedule and parade timings on the festival's official site for each edition. Treat that site as the source for any seated or paid element too.
 
@@ -105,7 +106,7 @@ The sit-down restaurants are busiest at dinner time on festival weekends. Many v
 
 ## Moving through the lantern crowds
 
-The lanterns light at dusk, and that is when most people arrive. Daytime visits are quieter but miss the point, since the colour only works against a dark sky. Many visitors walk Chinatown first and then follow the river to Meganebashi, where the yellow lanterns are reflected in the water.
+Most people arrive at dusk, but Shinchi Chinatown and Hamanmachi normally light up at noon and Central Park at 5pm. Chinatown and Central Park stay lit until 10pm, with a 6pm start on February 5 and a 9pm finish on February 21. Daytime visits are quieter but miss the point, since the colour only works against a dark sky. Many visitors walk Chinatown first and then follow the river to Meganebashi, where the yellow lanterns are reflected in the water.
 
 A few habits make the evening smoother:
 

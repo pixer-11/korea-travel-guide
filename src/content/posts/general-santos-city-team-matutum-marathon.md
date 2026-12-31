@@ -1,12 +1,12 @@
 ---
 title: 'Team Matutum Marathon: Dates, Tickets & Venue (General Santos City)'
-description: The Team Matutum Marathon takes place in General Santos City, South Cotabato, on January 30, 2027, with 5K, 10K, 21K and 42K distances.
+description: The Team Matutum Marathon takes place in General Santos City, South Cotabato, on January 30-31, 2027, with 5K, 10K, 21K and 42K races.
 country: Philippines
 region: General Santos City
 category: event
 pubDate: '2026-12-02'
 eventStartDate: '2027-01-30'
-eventEndDate: '2027-01-30'
+eventEndDate: '2027-01-31'
 eventRecurring: true
 eventOrganizer:
   name: Team Matutum
@@ -24,10 +24,10 @@ gallery: []
 tags:
   - general santos city
   - event
-quickAnswer: The Team Matutum Marathon takes place in General Santos City, South Cotabato, on January 30, 2027, with 5K, 10K, 21K and 42K distances. The organiser, Team Matutum, handles registration, race kits and the start and finish area. Runners from outside the city usually fly into General Santos International Airport and stay a night or two around the race.
+quickAnswer: The Team Matutum Marathon takes place in General Santos City, South Cotabato, on January 30-31, 2027, with 5K, 10K, 21K and 42K races. The organiser, Team Matutum, handles registration, race kits and the start and finish area. Runners from outside the city usually fly into General Santos International Airport and stay a night or two around the race.
 faq:
   - q: When is the Team Matutum Marathon?
-    a: It takes place on January 30, 2027, in General Santos City, South Cotabato.
+    a: It takes place overnight from Saturday, January 30, to Sunday, January 31, 2027, in General Santos City, South Cotabato. The 42K starts at 11pm on Saturday, followed by the 21K at 2:30am, the 10K at 3am and the 5K at 4:30am on Sunday.
   - q: What distances can I run?
     a: 'There are four: 5K, 10K, 21K (half marathon) and 42K (full marathon).'
   - q: Who handles registration and race kits?
@@ -39,29 +39,30 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-16'
+updatedDate: '2026-12-31'
 ---
-## Four distances, one Saturday morning
+## Four distances, one overnight race
 
-The date is January 30, 2027. The Team Matutum Marathon is an annual road race in General Santos City, the tuna port on Sarangani Bay at the southern end of Mindanao. It offers four distances:
+The race runs from Saturday night, January 30, to Sunday morning, January 31, 2027. The Team Matutum Marathon is an annual road race in General Santos City, the tuna port on Sarangani Bay at the southern end of Mindanao. It offers four distances:
 
-- **5K**: a first race, or one for walkers and families
-- **10K**: the usual choice for club runners
-- **21K**: the half marathon
-- **42K**: the full marathon, and the longest course on the card
+- **5K** for first-timers, walkers and families, assembling at 4am on Sunday for a 4:30am start
+- **10K** for club runners, assembling at 2:30am on Sunday for a 3am start
+- **21K** half marathon, assembling at 1:30am on Sunday for a 2:30am start
+- **42K** full marathon, assembling at 10pm on Saturday for an 11pm start, with a 7am cut-off on Sunday
 
 The race shares its name with Mount Matutum, the dormant volcano north of the city. On a clear morning its cone shows on the skyline from much of GenSan.
 
 ## Registration and race kits
 
-Everything runs through Team Matutum, the organiser. That covers sign-ups, entry fees, the race-kit claiming schedule and the exact start and finish location. Only Team Matutum publishes entry fees and gun times.
+Everything runs through Team Matutum, the organiser. That covers sign-ups, entry fees, the race-kit claiming schedule and the exact start and finish location. Team Matutum publishes entry fees and gun times.
 
-Philippine road races usually hand out kits (bib, timing chip where used, race shirt) on set days before the race at a fixed claiming point. Out-of-town runners generally plan their arrival around that claiming window, not just around race morning.
+Philippine road races usually hand out kits (bib, timing chip where used, race shirt) on set days before the race at a fixed claiming point. Out-of-town runners generally plan their arrival around that claiming window, not just around their race start.
 
-## Race morning in GenSan
+## Racing overnight in GenSan
 
 Road races in the Philippines usually start before dawn to avoid the midday heat. Full-marathon runners go off first and the 5K field goes last. GenSan is hot and humid even in January, so runners treat the aid stations as part of their plan rather than a backup.
 
-A few practical points for race morning:
+A few practical points for the overnight race:
 
 - **Getting to the start:** tricycles and multicabs fill the gaps between hotels and the start area. Drivers expect cash, in small notes.
 - **Payment around town:** GCash is widely accepted at shops and eateries, but cash is still the safe default for transport.

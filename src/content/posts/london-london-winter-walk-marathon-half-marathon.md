@@ -30,7 +30,7 @@ tags:
 quickAnswer: The London Winter Walk (Marathon/Half Marathon) takes place on 30–31 January 2027 at The Oval Cricket Ground in Kennington, south London, with full marathon, half marathon, 10K and 5K walking distances. Every distance starts and finishes at the Oval, which is directly across the road from Oval Underground station on the Northern line.
 faq:
   - q: When is the London Winter Walk 2027?
-    a: It takes place over the weekend of 30–31 January 2027. The organiser's registration page shows which distances run on which day.
+    a: It takes place over the weekend of 30–31 January 2027. The marathon, half marathon and 10K run on both days. The family 5K starts at noon on Sunday 31 January only.
   - q: Where does the London Winter Walk start and finish?
     a: All four distances (marathon, half marathon, 10K and 5K) start and finish at The Oval Cricket Ground in Kennington, south London.
   - q: What is the nearest station to the Oval?
@@ -42,6 +42,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-30'
+updatedDate: '2026-12-31'
 ---
 
 ## A cricket ground in deep winter
@@ -57,7 +58,9 @@ This is a walking event, not a race. It offers four distances, so one weekend wo
 
 ## Dates, distances and entry
 
-The event runs across Saturday 30 and Sunday 31 January 2027. Entry is handled through the organiser's registration page. Ticket prices, start times and the split of distances between the two days are listed there, not at the gate.
+The event runs across Saturday 30 and Sunday 31 January 2027. Entry is handled through the organiser's registration page. On both days, marathon starts run from 8am to 10am, the west half marathon starts at 11am and the 10K starts from 11am to noon. The east half marathon starts from 9am to 10:30am on Saturday and from 10am to 10:30am on Sunday. The family 5K starts at noon on Sunday only.
+
+Under-18s must have someone over 18 taking part on the same distance. The minimum age for the 10K is eight.
 
 The distance you choose shapes your whole day. A 5K is a stroll of under an hour for most people. At a steady walking pace of around 5km an hour, a full marathon takes most walkers eight hours or more. In late January that is close to all the daylight London gets, because the sun rises a little before 8am and sets around half past four.
 
@@ -74,7 +77,7 @@ Parking around the ground is very limited, and much of Lambeth sits inside contr
 
 ## Walking it in a London January
 
-Winter in London is usually damp and grey rather than snowy. Temperatures normally hover just above freezing to the high single digits Celsius, and drizzle is common. Wet pavements, short days and long hours outdoors decide what experienced walkers carry.
+Winter in London is usually damp and grey rather than snowy. Temperatures normally range from just above freezing to the high single digits Celsius, and drizzle is common. Wet pavements, short days and long hours outdoors decide what experienced walkers carry.
 
 - **Layers** you can take off as you warm up, plus a light waterproof
 - **Broken-in walking shoes**, never new ones; blisters end more marathon walks than tiredness

@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: hong-kong-fehd-chinese-new-year-fair-fa-hui-park
-srcHash: 'ce819aa919c7'
+srcHash: '6f2669b610d4'
 title: 'Feria del Año Nuevo Chino del FEHD en el parque Fa Hui: fechas, entradas y recinto (Hong Kong)'
-description: La feria del Año Nuevo Chino que organiza el FEHD en el parque Fa Hui, en Sham Shui Po, abarca siete días, del 31 de enero al 6 de febrero de 2027. La entrada es gratuita y no requiere ninguna entrada.
-quickAnswer: La feria del Año Nuevo Chino que organiza el FEHD en el parque Fa Hui, en Sham Shui Po, abarca siete días, del 31 de enero al 6 de febrero de 2027, con acceso libre y sin entradas. La estación de metro (MTR) más cercana es Prince Edward, a un breve paseo que atraviesa el mercado de flores de Mong Kok. La última noche, la víspera del Año Nuevo Lunar, es la de mayor afluencia y la que más se alarga.
+description: La feria del Año Nuevo Chino que organiza el FEHD en el parque Fa Hui, en Sham Shui Po, va del 31 de enero hasta las 7:00 del 6 de febrero de 2027. El acceso es gratuito y no hace falta entrada.
+quickAnswer: La feria del Año Nuevo Chino que organiza el FEHD en el parque Fa Hui, en Sham Shui Po, va del 31 de enero hasta las 7:00 del 6 de febrero de 2027, con acceso gratuito y sin necesidad de entrada. La estación de metro (MTR) más cercana es Prince Edward, a un breve paseo que atraviesa el mercado de flores de Mong Kok. La última noche, la víspera del Año Nuevo Lunar, es la de mayor afluencia y la que más se alarga.
 faq:
   - q: ¿Cuáles son las fechas de la feria del Año Nuevo Chino de 2027 en el parque Fa Hui?
-    a: La feria de 2027 abarca siete días, del 31 de enero al 6 de febrero de 2027. El 5 de febrero es la víspera del Año Nuevo Lunar, noche en que, por tradición, la feria permanece abierta hasta el amanecer, y el 6 de febrero es el día de Año Nuevo Lunar.
+    a: El horario de la feria es de 8:00 a medianoche el 31 de enero y el 1 de febrero de 2027, y de 8:00 a la 1:00 de la madrugada siguiente los días 2, 3 y 4 de febrero. La última jornada va desde las 8:00 del viernes 5 de febrero, víspera del Año Nuevo Lunar, hasta las 7:00 del sábado 6 de febrero, día de Año Nuevo Lunar.
   - q: ¿Hace falta entrada para la feria del parque Fa Hui?
     a: No. El acceso es libre y gratuito, sin entradas ni reservas. La feria la organiza el Departamento de Higiene Alimentaria y Ambiental (FEHD), que publica su organización en su sitio web oficial.
   - q: ¿Cómo se llega al parque Fa Hui en MTR?
     a: Tome la línea Tsuen Wan o la línea Kwun Tong hasta la estación de Prince Edward, camine hacia el este por Prince Edward Road West en dirección al mercado de flores y gire hacia el norte para llegar a Boundary Street. También se puede llegar a pie desde Mong Kok East, en la línea East Rail.
   - q: ¿Cuál es el momento más tranquilo para ir?
-    a: No existe ninguna previsión de afluencia publicada. Sin embargo, por cómo funcionan las fiestas, las horas diurnas de los primeros días laborables de la semana suelen ser las más tranquilas, antes de que la mayoría de la gente termine de trabajar por las vacaciones. Las noches, el fin de semana de clausura y, sobre todo, la víspera de Año Nuevo registran mucha más gente.
+    a: Sin embargo, por cómo funcionan las fiestas, las horas diurnas de los primeros días laborables de la semana suelen ser las más tranquilas, antes de que la mayoría de la gente termine de trabajar por las vacaciones. Por la noche hay mucha más gente, sobre todo en la víspera de Año Nuevo.
   - q: ¿Qué más hay cerca?
     a: El mercado de flores de Mong Kok, en Flower Market Road, y el jardín de aves de Yuen Po Street están justo al lado del parque. A un breve paseo se encuentran el Ladies' Market de Mong Kok y, en Sham Shui Po, las calles de telas y los puestos de electrónica de Apliu Street.
 ---
@@ -22,7 +22,7 @@ faq:
 
 Por encima de los pasillos asoman ramas de flor de melocotonero rosa, más altas que quienes las llevan en brazos. El parque Fa Hui (Fa Hui Park) se encuentra en Boundary Street, en Sham Shui Po, y durante una semana de cada Año Nuevo Lunar se llena de hileras de puestos provisionales. Aquí se viene a comprar las flores, las plantas y los amuletos de la suerte con los que los hogares de Hong Kong reciben el nuevo año.
 
-Las fechas de la edición de 2027 son del 31 de enero al 6 de febrero, de domingo a sábado. La organiza el Departamento de Higiene Alimentaria y Ambiental (Food and Environmental Hygiene Department, FEHD), responsable de estas ferias en parques de los 18 distritos. El acceso es gratuito: no hace falta entrada, número de turno ni reserva, de modo que basta con entrar desde la calle.
+En la edición de 2027, la hora de apertura es a las 8:00 todos los días, del domingo 31 de enero al viernes 5 de febrero. El cierre es a medianoche el domingo y el lunes, a la 1:00 de la madrugada siguiente de martes a jueves y, tras la última noche, a las 7:00 del sábado 6 de febrero. La organiza el Departamento de Higiene Alimentaria y Ambiental (Food and Environmental Hygiene Department, FEHD), responsable de estas ferias en 14 ubicaciones en 2027. El acceso es gratuito: no hace falta entrada, número de turno ni reserva, de modo que basta con entrar desde la calle.
 
 El 6 de febrero de 2027 es el primer día del Año de la Cabra. Por eso el tramo final de la feria coincide con la víspera del Año Nuevo Lunar, el 5 de febrero, la noche en torno a la cual gira toda la feria.
 
@@ -51,15 +51,15 @@ Los pasillos de productos secos son más ruidosos y coloridos. Hay molinillos de
 
 ## La víspera de Año Nuevo y las ramas de pasada la medianoche
 
-La última noche no se parece a las otras seis. En la víspera del Año Nuevo Lunar, las ferias de Hong Kong permanecen abiertas toda la noche. Tras la cena de reencuentro, las familias salen a recorrer los pasillos, de modo que el gentío crece desde el anochecer y alcanza su punto álgido hacia la medianoche, con la llegada del nuevo año.
+La última noche no se parece a las otras cinco. En la víspera del Año Nuevo Lunar, las ferias de Hong Kong permanecen abiertas toda la noche. Tras la cena de reencuentro, las familias salen a recorrer los pasillos, de modo que el gentío crece desde el anochecer y alcanza su punto álgido hacia la medianoche, con la llegada del nuevo año.
 
 Es también el momento en que el comercio de flores se convierte en una carrera por liquidar existencias, ya que al día siguiente las flores y plantas sin vender no valen nada. Por tradición, los vendedores de productos frescos rebajan mucho los precios de madrugada, y quienes compran a esas horas se llevan a casa kumquats y ramas de melocotonero por bastante menos de lo que costaban a principios de semana. Para entonces queda poco donde elegir, pero eso también forma parte de la tradición.
 
-A quien prefiera curiosear antes que regatear, los primeros días le ofrecen una experiencia muy distinta. Coinciden con la época en que la mayoría de las oficinas aún no han cerrado por las fiestas, y las horas diurnas de los días laborables suelen ser mucho más tranquilas que las noches o el fin de semana de clausura.
+A quien prefiera curiosear antes que regatear, los primeros días le ofrecen una experiencia muy distinta. Coinciden con la época en que la mayoría de las oficinas aún no han cerrado por las fiestas, y las horas diurnas de los días laborables suelen ser mucho más tranquilas que las noches o la víspera de Año Nuevo.
 
 ## Regatear, pagar y llevárselo a casa
 
-Los vendedores cuentan con cierto tira y afloja en el precio de flores y plantas, sobre todo en los kumquats más grandes y las ramas de flor más altas. Hacer una contraoferta amable es lo normal. En los productos secos, en cambio, los precios suelen ser fijos o se venden en ofertas por varias unidades que el propio vendedor anuncia en voz alta.
+Los vendedores cuentan con cierto tira y afloja en el precio de flores y plantas, sobre todo en los kumquats más grandes y las ramas de flor más altas. Hacer una contraoferta amable es lo normal. Los productos secos, en cambio, suelen tener precios fijos o venderse en ofertas por varias unidades que el propio vendedor anuncia en voz alta.
 
 En muchos puestos sigue predominando el efectivo. Aun así, buena parte muestra códigos QR de FPS, PayMe, Alipay HK o WeChat Pay, y algunos aceptan la tarjeta Octopus. Llevar varios medios de pago resulta práctico. Los puestos no tienen una lista de precios común: lo que se paga es lo que indica el cartel de cada puesto o lo que se acuerda en el mostrador.
 
@@ -74,7 +74,7 @@ Algunas costumbres hacen la visita más llevadera:
 
 Comparada con la del parque Victoria (Victoria Park), en Causeway Bay, que es la mayor de la ciudad, la feria del parque Fa Hui tiene escala de barrio. Por eso atrae a las familias de Kowloon que quieren cumplir con el ritual sin cruzar la bahía. El público se compone sobre todo de hogares locales que compran para su casa, junto con un número creciente de visitantes que la incluyen en una velada por Mong Kok.
 
-Las noches entre semana acuden oficinistas después de cenar, mientras que los fines de semana y la víspera de Año Nuevo la concurrencia es mucho mayor. En la última noche, las ferias de la ciudad suelen establecer recorridos de sentido único y colocar vallas de control de multitudes en los accesos. Las familias con cochecito de bebé suelen optar por ir de día a principios de semana.
+Las noches entre semana acuden oficinistas después de cenar, mientras que el domingo de apertura y la víspera de Año Nuevo la concurrencia es mucho mayor. En la última noche, las ferias de la ciudad suelen establecer recorridos de sentido único y colocar vallas de control de multitudes en los accesos. Las familias con cochecito de bebé suelen optar por ir de día a principios de semana.
 
 Recorrer todos los pasillos lleva aproximadamente una hora, y algo más si se van a comprar plantas. Junto con Flower Market Road y el jardín de aves, da para una media jornada sin prisas.
 

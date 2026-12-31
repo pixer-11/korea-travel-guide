@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: nashville-grand-ole-opry
-srcHash: 'cd9ec9b7e519'
+srcHash: '971598a37fe1'
 title: 'Grand Ole Opry: guía de viaje de Nashville (4.8★)'
 description: 'En el 600 Opry Mills Dr, dentro de la zona de Music Valley de Nashville y a unos 15–20 minutos en coche al noreste del centro, el Grand Ole Opry funciona a la vez como programa de radio en directo y como sala de conciertos. Tiene una valoración de 4.8★ (33,412 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Grand Ole Opry es a la vez un programa de radio en directo y una sala de conciertos. Se encuentra en el 600 Opry Mills Dr, en la zona de Music Valley de Nashville, a unos 15–20 minutos en coche al noreste del centro. La entrada da acceso a toda la velada, que suele durar unas dos horas y cuyo cartel va cambiando y mezcla leyendas con artistas más recientes. Se complementa muy bien con la visita guiada a los bastidores, que se hace de día. En la web oficial del Opry se publican las noches con función, los carteles vigentes y las fechas de invierno en que el programa se traslada al Ryman.
@@ -24,7 +24,7 @@ Lo que aquí se presencia es una emisión en directo, y por eso el espectáculo 
 
 Más que un cabeza de cartel, cada velada es una sucesión de relevos. Un presentador va dando paso a varios artistas, que interpretan unas pocas canciones cada uno, y entre ellos se intercalan los espacios de los patrocinadores. Es habitual que miembros del Salón de la Fama compartan cartel con artistas que acaban de lograr su primer éxito. El público se sienta en largos bancos de estilo iglesia orientados al escenario, como guiño a los años en que el Opry ocupaba una antigua iglesia del centro.
 
-Conviene fijarse en el centro del escenario. Cuando se inauguró la Opry House en 1974, se recortó del suelo del Ryman Auditorium un círculo de roble oscuro de seis pies de diámetro y se encastró en el nuevo escenario. Los artistas se colocan sobre él para cantar. Cuando se invita a un intérprete a convertirse en miembro del Opry, la propuesta suele hacerse en este escenario, y muchas veces por sorpresa.
+Conviene fijarse en el centro del escenario. Cuando se inauguró la Opry House en 1974, se recortó del suelo del Ryman Auditorium un círculo de roble blanco y arce de seis pies de diámetro y se encastró en el nuevo escenario. Los artistas se colocan sobre él para cantar. Cuando se invita a un intérprete a convertirse en miembro del Opry, la propuesta suele hacerse en este escenario, y muchas veces por sorpresa.
 
 ## Cómo llegar a la Opry House
 
@@ -37,7 +37,7 @@ El edificio forma parte del complejo de Opryland, junto al río Cumberland y bas
 
 ## Cómo acertar con el asiento y con la noche
 
-El Opry figura entre las salas más visitadas de Nashville y recibe valoraciones excelentes de forma constante, así que no conviene presentarse sin entrada. Reserve con antelación, y con más antelación aún si se trata de fines de semana o días festivos.
+El Opry figura entre las salas más visitadas de Nashville y recibe valoraciones excelentes de forma constante, así que no conviene presentarse sin entrada. Reserve con antelación, y con más antelación aún si se trata de fines de semana o días festivos. Si va a recoger sus entradas en taquilla, lleve un documento de identidad con fotografía y su número de confirmación.
 
 - **Los carteles se anuncian por adelantado, pero pueden cambiar.** La entrada es para el espectáculo en sí y no para un artista concreto. Cómprela porque le atrae el formato, no para ver a un nombre en particular.
 - **Elija el asiento según lo que quiera ver.** Las butacas de platea próximas al escenario quedan cerca del círculo. Desde el anfiteatro se domina todo el montaje de la emisión: las cámaras, el atril del locutor y la banda.

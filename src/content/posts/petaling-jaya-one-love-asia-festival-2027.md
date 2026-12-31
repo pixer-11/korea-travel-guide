@@ -31,7 +31,7 @@ tags:
 quickAnswer: One Love Asia Festival 2027's dates are January 30–31, 2027, and the venue is Surf Beach at Sunway Lagoon in Petaling Jaya, with tickets sold through etix.my. Richie Jen headlines day one and Angela Zhang headlines day two, with Keung To and Crowd Lu also on the bill. The venue is reached by LRT, Grab or car.
 faq:
   - q: When and where is One Love Asia Festival 2027?
-    a: The dates are January 30 and 31, 2027, and the venue for both days is Surf Beach at Sunway Lagoon in Petaling Jaya, Selangor.
+    a: The dates are January 30 and 31, 2027, and the venue for both days is Surf Beach at Sunway Lagoon in Petaling Jaya, Selangor. Doors open at 3pm and performances start at 5pm both days.
   - q: Who headlines each day?
     a: Richie Jen headlines day one, January 30, and Angela Zhang headlines day two, January 31. Keung To and Crowd Lu are also on the line-up.
   - q: Where are tickets sold?
@@ -42,15 +42,16 @@ faq:
     a: Many stay in the hotels around Sunway City, within walking distance of the park. After the show they often eat at Sunway Pyramid mall next door while the post-concert Grab surge eases.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## Two nights of Mandopop on the sand
 
 Sunway Lagoon's beach is an odd place for a concert. Surf Beach is the theme park's wave pool area, a stretch of sand inside a landscaped former quarry in Bandar Sunway. For two nights it becomes a Mandopop crowd's home ground.
 
-One Love Asia Festival started in Singapore and has since taken its mix of Mandopop and Asian pop to Kuala Lumpur. The dates for this edition are January 30 and 31, 2027. The venue for both days is Surf Beach, Sunway Lagoon.
+One Love Asia Festival started in Singapore and has since taken its mix of Mandopop and Asian pop to Kuala Lumpur. The dates for this edition are January 30 and 31, 2027. The venue for both days is Surf Beach, Sunway Lagoon. Doors open at 3pm and performances start at 5pm both days.
 
-Expect an open-air show in the tropics, not an air-conditioned arena. Days in the Klang Valley sit around 30°C (86°F) and humid. A heavy shower can arrive with little warning, so most fans dress for heat and pack something for rain.
+Expect an open-air show in the tropics, not an air-conditioned arena. Days in the Klang Valley are humid, with temperatures around 30°C (86°F). A heavy shower can arrive with little warning, so most fans dress for heat and pack something for rain.
 
 ## The headliners, day by day
 
@@ -60,7 +61,7 @@ Each night has its own headliner, so the two tickets work almost like two differ
 - **Day two, January 31:** Angela Zhang headlines. The Taiwanese singer and actress is best known for "Invisible Wings" (隐形的翅膀), a song a whole generation learned in school.
 - **Also on the bill:** Keung To, the Hong Kong singer who rose to fame with the boy band MIRROR, and Crowd Lu, the Taiwanese singer-songwriter known for his gentle guitar pop.
 
-The split of the supporting acts between the two days, and the set times, appear on the ticketing page alongside each day's listing.
+Keung To and Crowd Lu both perform on Saturday, January 30.
 
 ## A wave pool turned concert ground
 
@@ -72,7 +73,7 @@ Sand underfoot changes what people wear. Regulars at Surf Beach concerts usually
 
 ## Tickets and who runs the show
 
-The festival is organised by IMC Live Global. Tickets for both days are sold on etix.my, the Malaysian ticketing platform. Its event page lists the categories, the seating or standing zones and the day each ticket covers.
+The festival is organised by IMC Live Global. Tickets for both days are sold on etix.my, the Malaysian ticketing platform. Its event page lists the categories, the seating or standing zones and the day each ticket covers. Children under three cannot enter.
 
 Since each headliner plays one night only, fans of a particular artist usually buy for that day rather than for both. Many of the Richie Jen audience on the Saturday will not be the same people dancing to Angela Zhang on the Sunday.
 
@@ -95,4 +96,4 @@ Concertgoers who know the area usually do one of these:
 - **Pay by card or e-wallet.** Most stalls and shops around Sunway take cards and Touch 'n Go eWallet, and Touch 'n Go cards also cover rail fares.
 - **Arrange a pickup point away from the gate.** Drivers find you faster a short walk from the main exit.
 
-The crowd itself is warm and loud. Lightsticks, fan banners and singing along in Mandarin and Cantonese are all part of the night. Non-speakers usually find that humming the chorus of "Heart Too Soft" or "Invisible Wings" is enough to join in.
+The crowd itself is warm and loud. Fan banners and singing along in Mandarin and Cantonese are all part of the night. Unofficial show merchandise and lightsticks are not allowed. Non-speakers usually find that humming the chorus of "Heart Too Soft" or "Invisible Wings" is enough to join in.

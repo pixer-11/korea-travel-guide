@@ -34,7 +34,7 @@ faq:
   - q: 'Where does the aespa SYNK: COMPLÆXITY Tour play in Paris?'
     a: At Accor Arena, 8 Boulevard de Bercy, in the 12th arrondissement. Parisians still call the venue "Bercy", its original name from 1984.
   - q: When is the Paris concert?
-    a: Tuesday, February 2, 2027 at 20:00, at Accor Arena. The arena's own ticket site sells the official tickets.
+    a: Tuesday, February 2, 2027, at Accor Arena. The arena's own ticket site sells the official tickets.
   - q: What is the closest Métro station to Accor Arena?
     a: Bercy, on Lines 6 and 14, opens onto the arena forecourt. Gare de Lyon (RER A and D, Lines 1 and 14) is about a 10–15 minute walk, and Line 14 runs direct to Orly airport.
   - q: What do "fosse" and "gradins" mean on the ticket?
@@ -44,7 +44,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-22'
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 eventOffers:
   url: https://billetterie.accorarena.com/en/manifestation/aespa-live-tour-synk-compl-xity-ticket/idmanif/657789
 ---
@@ -57,14 +57,14 @@ The SM Entertainment group has four members: Karina, Giselle, Winter and Ningnin
 
 ## The arena and the night
 
-The show is held at Accor Arena, 8 Boulevard de Bercy, on Tuesday, February 2, 2027, at 20:00. It is one of the largest indoor concert venues in France. It opened in 1984 as the Palais Omnisports de Paris-Bercy, and Parisians still call it "Bercy". A major renovation in 2015 rebuilt the concourses and seating.
+The show is held at Accor Arena, 8 Boulevard de Bercy, on Tuesday, February 2, 2027. It is one of the largest indoor concert venues in France. It opened in 1984 as the Palais Omnisports de Paris-Bercy, and Parisians still call it "Bercy". A major renovation in 2015 rebuilt the concourses and seating.
 
 For concerts the room is usually split two ways:
 
 - **Fosse**: the standing floor in front of the stage
 - **Gradins**: numbered seats in the tiers that wrap around the bowl
 
-Those two French words appear on Accor Arena tickets. Knowing them saves confusion at the gates. The arena's website is home to its event calendar and ticket sales for every show it hosts.
+Those two French words appear on Accor Arena tickets. Knowing them saves confusion at the gates. Under-16s who come without an adult and have no parental authorisation may be refused entry. The arena's website is home to its event calendar and ticket sales for every show it hosts.
 
 ## Getting to Bercy
 
@@ -84,7 +84,7 @@ On K-pop nights the forecourt fills with fans. Many carry the official aespa lig
 
 What attendees usually do:
 
-- **Travel light.** Every entrance has a security check with bag inspection, and small bags get through quicker.
+- **Travel light.** Every entrance has a security check with bag inspection, and small bags get through quicker. Suitcases and travel bags are banned throughout the arena, including in the cloakroom.
 - **Carry phones charged.** Accor Arena tickets are commonly digital, scanned at the gate.
 - **Learn the fanchants.** K-pop audiences shout set calls during songs, and Paris crowds join in loudly.
 - **Expect fan projects.** Fan groups often hand out banners or slogans to hold up at a planned moment.

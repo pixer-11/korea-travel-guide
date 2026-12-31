@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: bali-livingstone
-srcHash: 'd15772c8b6bc'
+srcHash: '0bc0269d96a0'
 title: 'Livingstone: Guía de viaje de Bali'
-description: Livingstone es un amplio café-restaurante lleno de plantas en Jl. Petitenget, en Kerobokan, uno de los locales más concurridos de todo el día en el corredor Seminyak-Canggu (4.8 estrellas, más de 14.000 reseñas).
-quickAnswer: Livingstone es un amplio café-restaurante lleno de plantas en Jl. Petitenget, en Kerobokan, uno de los locales más concurridos de todo el día en el corredor Seminyak-Canggu (4.8 estrellas, más de 14.000 reseñas). Conviene ir un día de semana por la mañana si se quiere conseguir mesa sin esperar, los precios son de rango medio y para cenar o los fines de semana es recomendable reservar con antelación.
+description: Livingstone es una amplia cafetería y panadería llena de plantas en Jl. Petitenget, en Kerobokan, uno de los locales que más se llenan a lo largo del día en el corredor Seminyak-Canggu (4.8 estrellas, más de 14.000 reseñas).
+quickAnswer: Livingstone es una amplia cafetería y panadería llena de plantas en Jl. Petitenget, en Kerobokan, uno de los locales que más se llenan a lo largo del día en el corredor Seminyak-Canggu (4.8 estrellas, más de 14.000 reseñas). Conviene ir un día de semana por la mañana si se quiere conseguir mesa sin esperar, los precios son de rango medio y para cenar o los fines de semana es recomendable reservar con antelación.
 faq:
   - q: ¿Necesito reservar en Livingstone?
-    a: No siempre es obligatorio para grupos pequeños en horas de menor afluencia, pero dada su popularidad (valoración de 4.8 y más de 14.000 reseñas), se recomienda encarecidamente reservar con antelación para la cena, los fines de semana y los grupos numerosos.
+    a: Los grupos pequeños suelen conseguir mesa sin reserva en las horas de menor afluencia, pero se recomienda encarecidamente reservar con antelación para cenar, los fines de semana y para grupos numerosos.
   - q: ¿Cuánto cuesta comer allí?
-    a: 'El nivel de precios es moderado para los estándares de Bali: los platos principales están en un rango medio y los cócteles son algo más caros. Los precios exactos varían, así que conviene consultar la carta actualizada en el propio local o a través de sus canales de contacto.'
+    a: Los platos principales están en un rango medio y los cócteles son algo más caros. Consulta la carta actualizada en la cafetería o contacta directamente con Livingstone.
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
     a: Las mañanas de los días de semana, cerca de la hora de apertura, o el tramo entre las 15:00 y las 17:00 entre el almuerzo y la cena suelen ser más tranquilos que el brunch del fin de semana o las horas de la noche.
   - q: ¿Cómo llego a Livingstone sin coche?
@@ -20,9 +20,9 @@ faq:
 
 ## Por qué Livingstone figura en todos los itinerarios de Petitenget
 
-Livingstone se encuentra en Jalan Petitenget, la calle de Kerobokan que hace de puente entre el estilo pulido de Seminyak y el aire relajado de los arrozales de Canggu. El local se organiza en varios niveles con un ambiente selvático: sillas de ratán de gran tamaño, vegetación colgante, una zona de descanso junto a la piscina y suficientes rincones fotogénicos como para haberse convertido en una parada fija del circuito de cafés "de moda" de Bali, más que en un descubrimiento tranquilo de barrio.
+Livingstone se encuentra en Jalan Petitenget, la calle de Kerobokan que hace de puente entre el estilo pulido de Seminyak y el aire relajado de los arrozales de Canggu. La cafetería se distribuye en varios niveles llenos de vegetación, con grandes sillas de ratán y plantas colgantes.
 
-Con una valoración de 4.8 sobre más de 14.000 reseñas, se sitúa firmemente entre los locales muy populares, y las multitudes lo reflejan: este es un lugar para disfrutar por su diseño, su carta disponible todo el día y el ambiente para observar a la gente, no para buscar tranquilidad.
+La cafetería atrae a mucha gente durante todo el día, sobre todo por su diseño, su carta disponible a cualquier hora y la posibilidad de sentarse a observar a la gente.
 
 ## Cómo llegar
 
@@ -32,21 +32,21 @@ Hay aparcamiento en el propio local, pero se llena rápido en las horas de mayor
 
 ## Qué ver y comer
 
-Livingstone funciona a la vez como café, restaurante y lounge, con una carta que abarca bowls de desayuno disponibles todo el día, pizzas al horno de leña, platos de fusión asiática y una extensa lista de cócteles y mocktails. Es el tipo de lugar donde un smoothie bowl y un cóctel al estilo Negroni pueden aparecer, sin ninguna extrañeza, en la misma mesa.
+Livingstone es una cafetería y panadería especializada en cruasanes, otros productos de panadería y repostería y café. La carta también incluye bowls de desayuno disponibles todo el día, pizzas al horno de leña, platos de fusión asiática y una extensa lista de cócteles y mocktails. Es el tipo de lugar donde un smoothie bowl y un cóctel al estilo Negroni pueden aparecer, sin ninguna extrañeza, en la misma mesa.
 
-Los precios se mantienen en el rango moderado dentro de la escena de cafés de Bali, con los platos principales en una franja media y las bebidas a precios acordes; conviene confirmar los precios actuales de la carta en el propio local, ya que varían según la temporada.
+Consulta la carta actualizada en la cafetería, ya que los precios pueden cambiar según la temporada.
 
-Más allá de la comida, el atractivo es el espacio en sí: varias zonas de asiento (asientos hundidos tipo lounge, mesas al aire libre en el jardín y una zona de bar) hacen que el ambiente cambie según dónde se siente uno, desde la energía relajada de un brunch diurno hasta un animado ambiente de bar por la noche. La calle de Petitenget que lo rodea también reúne tiendas boutique y otros cafés reconocidos, lo que facilita combinar la visita con un paseo más largo por la zona.
+Además de la comida, la cafetería destaca por su entorno lleno de vegetación y la variedad de asientos entre los que puedes elegir. La calle de Petitenget que lo rodea también reúne tiendas boutique y otros cafés reconocidos, lo que facilita combinar la visita con un paseo más largo por la zona.
 
 ## Cuándo ir
 
-Las mañanas (aproximadamente entre las 8:00 y las 10:00) y las primeras horas de la tarde en días de semana son los momentos más tranquilos; la avalancha del brunch suele crecer desde media mañana hasta primera hora de la tarde, y los fines de semana registran el mayor volumen de gente durante todo el día. Por la noche, el ambiente se vuelve más de bar o lounge, con una energía propia que trae también su propia espera.
+Suele haber menos gente las mañanas entre semana, cerca de la hora de apertura, y de 15:00 a 17:00, entre el almuerzo y la cena. La afluencia de clientes para el brunch aumenta a partir de media mañana y se prolonga hasta primera hora de la tarde. Por la noche también puede tocarte esperar para conseguir mesa.
 
 La temporada seca de Bali (de abril a octubre) atrae a más visitantes en general, así que en esos meses conviene planear especialmente una visita en día de semana y cerca de la hora de apertura.
 
 ## Cómo visitarlo como un local
 
-Por su tamaño y su reputación, Livingstone atrae por igual a turistas y a residentes de larga estancia en Bali, así que no es un secreto local ni conviene buscarlo como tal; la estrategia inteligente no es encontrar una versión tranquila del sitio, sino calcular bien el horario de la visita para evitar la aglomeración. Lo mejor es llegar justo a la apertura o aprovechar el momento de calma entre las 15:00 y las 17:00, entre el servicio de almuerzo y el de cena.
+Livingstone recibe un flujo constante de turistas y de personas que llevan tiempo viviendo en Bali, así que elige bien la hora de tu visita para evitar los momentos de mayor afluencia. Lo mejor es llegar justo a la apertura o aprovechar el momento de calma entre las 15:00 y las 17:00, entre el servicio de almuerzo y el de cena.
 
 Para la cena o los fines de semana, conviene reservar mesa con antelación en lugar de presentarse sin avisar: llegar sin reserva, especialmente en grupos numerosos, es el motivo más habitual por el que los visitantes terminan esperando.
 

@@ -1,6 +1,6 @@
 ---
 title: 'Alte Pinakothek: Munich Travel Guide (4.7★)'
-description: The Alte Pinakothek is Munich's Old Masters gallery on Barer Straße in the Maxvorstadt museum quarter, with about 900 paintings on show from Dürer to Rubens. 4.7★ (13,526 reviews). What visitors say, hours, and tips.
+description: The Alte Pinakothek is Munich's Old Masters gallery on Barer Straße in the Maxvorstadt museum quarter, with about 700 paintings on show from Dürer to Rubens. 4.7★ (13,526 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Munich
 category: attraction
@@ -50,41 +50,21 @@ place:
 tags:
   - munich
   - museum
-quickAnswer: >-
-  The Alte Pinakothek is Munich's Old Masters gallery on Barer Straße in the
-  Maxvorstadt museum quarter, with about 900 paintings on show from Dürer to
-  Rubens. It's closed Mondays and stays open until 8pm on Tuesdays and
-  Wednesdays. Weekends are busy the whole day, 10am–6pm, so a weekday visit,
-  ideally one of those late evenings, is the better plan.
+quickAnswer: The Alte Pinakothek is Munich's Old Masters gallery on Barer Straße in the Maxvorstadt museum quarter, with about 700 paintings on show from Dürer to Rubens. It's usually closed on Mondays and stays open until 8pm on Tuesdays and Wednesdays. Weekends are busy the whole day, 10am–6pm, so a weekday visit, ideally one of those late evenings, is the better plan.
 faq:
   - q: When is the quietest time to visit the Alte Pinakothek?
-    a: >-
-      Weekends are busy for the whole day, from 10am to 6pm, so avoid Saturdays
-      and Sundays if you can. Go on a weekday instead. Tuesday and Wednesday
-      evenings are the best bet because the museum stays open until 8pm, after
-      most groups have left.
+    a: Weekends are busy for the whole day, from 10am to 6pm, so avoid Saturdays and Sundays if you can. Go on a weekday instead. Tuesday and Wednesday evenings are the best bet because the museum stays open until 8pm, after most groups have left.
   - q: Is the Alte Pinakothek open on Mondays?
-    a: >-
-      No. It's closed on Mondays. It opens 10am to 8pm on Tuesdays and
-      Wednesdays and 10am to 6pm from Thursday to Sunday.
+    a: It's usually closed on Mondays, but opens from 10am to 6pm on Easter Monday and Whit Monday. It opens 10am to 8pm on Tuesdays and Wednesdays and 10am to 6pm from Thursday to Sunday.
   - q: How do I get to the Alte Pinakothek?
-    a: >-
-      Tram 27 stops at Pinakotheken, right outside. You can also take the U2 to
-      Theresienstraße, or the U2 or U8 to Königsplatz, and walk about ten
-      minutes. Bus 100 also stops nearby.
+    a: Tram 27 stops at Pinakotheken, right outside. You can also take the U2 to Theresienstraße, or the U2 or U8 to Königsplatz, and walk about ten minutes. Bus 100 also stops nearby.
   - q: How long should I spend there?
-    a: >-
-      Allow two to three hours for the highlights, including the Dürer
-      self-portrait, Altdorfer's Battle of Alexander and the Rubens hall. Allow
-      half a day if you want to see every school properly.
+    a: Allow two to three hours for the highlights, including the Dürer self-portrait, Altdorfer's Battle of Alexander and the Rubens hall. Allow half a day if you want to see every school properly.
   - q: What else is nearby?
-    a: >-
-      The Pinakothek der Moderne and Museum Brandhorst are both a few minutes'
-      walk away in the Kunstareal. Königsplatz and the Glyptothek are a short
-      walk south.
+    a: The Pinakothek der Moderne and Museum Brandhorst are both a few minutes' walk away in the Kunstareal. Königsplatz and the Glyptothek are a short walk south.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-12'
+updatedDate: '2026-12-31'
 ---
 
 ## A long brick palace built for paintings
@@ -95,7 +75,7 @@ Look closely at the south façade. Some stretches are plain, unrendered brick wi
 
 ## What hangs on the walls
 
-The building holds about 900 paintings at any one time. Most date from the 14th to the 18th century, grouped by national school: German, Dutch and Flemish, Italian, French and Spanish. The main galleries sit on the upper floor in a row of tall, top-lit halls, with smaller cabinet rooms running alongside them.
+The building has about 700 paintings on show at any one time. Most date from the 14th to the 18th century, grouped by national school: German, Dutch and Flemish, Italian, French and Spanish. The main galleries sit on the upper floor in a row of tall, top-lit halls, with smaller cabinet rooms running alongside them.
 
 These are the works people come for:
 
@@ -115,7 +95,7 @@ Give this hall more time than you think you need. Step back to the far wall to s
 
 ## Unhurried evenings in the galleries
 
-The schedule has one useful oddity. On Tuesdays and Wednesdays the doors stay open until 8pm. Thursday to Sunday they close at 6pm, and on Mondays the building is closed altogether.
+The schedule has one useful oddity. On Tuesdays and Wednesdays the doors stay open until 8pm. Thursday to Sunday they close at 6pm, and on Mondays the building is usually closed, with exceptions for some public holidays.
 
 Weekends are busy all day, from 10am to 6pm, so there is no quiet slot to aim for on a Saturday or Sunday. A Tuesday or Wednesday evening is the obvious alternative. Office workers and tour groups have mostly gone by late afternoon, and two extra hours let you visit without rushing. If you can only come on a weekend, start with the Rubens hall and the Dürers before the rooms fill up.
 

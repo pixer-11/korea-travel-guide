@@ -66,18 +66,19 @@ faq:
   - q: How do I get to Powell's without a car?
     a: Take the Portland Streetcar NS Line. It stops on NW 10th and NW 11th Avenues, about a block from the store. From Pioneer Courthouse Square downtown it's roughly a ten-minute walk north.
   - q: How long should I spend at Powell's?
-    a: Allow at least 90 minutes to get around the colour-coded rooms and the rare book room upstairs. Keen readers often stay half a day.
+    a: Allow at least 90 minutes to get around the colour-coded rooms and the Rare Book Room upstairs, which is open daily from 10am to 5pm. Keen readers often stay half a day.
   - q: What's near Powell's City of Books?
     a: The Pearl District's galleries and Jamison Square are a few blocks north. Lan Su Chinese Garden in Old Town Chinatown is about fifteen minutes' walk east, and Pioneer Courthouse Square is about ten minutes south.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## A bookstore you need a map for
 
 Pick up a store map at the door before you do anything else. Powell's takes up a whole block on West Burnside between NW 10th and NW 11th Avenues. Inside, the floors are split into colour-coded rooms, and each room covers its own set of subjects. Signs hang over the stairwells, and pillars carry numbers so staff can send you to a particular aisle.
 
-What sets it apart is the shelving. Used copies sit right beside new ones, so the same title can show up in several editions in a single row. Walter Powell opened the store in 1971, and it is widely described as the largest independent new-and-used bookstore in the world. Upstairs is a rare book room, which is worth a look even if you only browse the glass cases.
+What sets it apart is the shelving. Used copies sit right beside new ones, so the same title can show up in several editions in a single row. Walter Powell opened the store in 1971, and it is widely described as the largest independent new-and-used bookstore in the world. Upstairs is the Rare Book Room, open daily from 10am to 5pm. It is worth a look even if you only browse the glass cases.
 
 ## Getting to West Burnside
 

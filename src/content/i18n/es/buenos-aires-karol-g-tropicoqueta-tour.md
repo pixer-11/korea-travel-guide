@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: buenos-aires-karol-g-tropicoqueta-tour
-srcHash: '63898eb3006b'
-title: 'Karol G y su Tropicoqueta Tour en Buenos Aires: fecha, entradas y estadio'
-description: La fecha del Tropicoqueta Tour de Karol G en Buenos Aires es el 5 de febrero de 2027, en el Estadio Monumental, la cancha de River Plate en el barrio de Belgrano.
-quickAnswer: La fecha del Tropicoqueta Tour de Karol G en Buenos Aires es el 5 de febrero de 2027, y el escenario es el Estadio Monumental, la cancha de River Plate en el barrio de Belgrano. Las entradas se venden por los canales oficiales de la productora. En los estadios argentinos, el público suele repartirse entre el campo, de pie sobre el césped, y la platea, con asientos en las tribunas. Para llegar, tome el tren Belgrano Norte hasta Ciudad Universitaria o la línea D del Subte hasta Congreso de Tucumán y complete el trayecto a pie.
+srcHash: '7bb1a76d02bf'
+title: 'Karol G y su Viajando por el Mundo Tropitour en Buenos Aires: fecha, entradas y estadio'
+description: La fecha del Tropitour de Karol G en Buenos Aires es el 5 de febrero de 2027, en el Estadio Monumental, la cancha de River Plate en el barrio de Belgrano.
+quickAnswer: La fecha del Tropitour de Karol G en Buenos Aires es el 5 de febrero de 2027, y el escenario es el Estadio Monumental, la cancha de River Plate en el barrio de Belgrano. Las entradas se venden por All Access. En los estadios argentinos, el público suele repartirse entre el campo, de pie sobre el césped, y la platea, con asientos en las tribunas. Para llegar, tome el tren Belgrano Norte hasta Ciudad Universitaria o la línea D del Subte hasta Congreso de Tucumán y complete el trayecto a pie.
 faq:
   - q: ¿Cuándo y dónde es el concierto de Karol G en Buenos Aires?
-    a: La fecha es el viernes 5 de febrero de 2027, en el Estadio Monumental, la cancha de River Plate, situada en Belgrano, en el norte de la ciudad.
+    a: El inicio del concierto es el viernes 5 de febrero de 2027 a las 20:30 h en el Estadio Monumental, la cancha de River Plate, situada en Belgrano, en el norte de la ciudad.
   - q: ¿Cuál es la mejor manera de llegar al Estadio Monumental?
     a: Tome el tren Belgrano Norte hasta Ciudad Universitaria, cerca del estadio. También puede caminar desde Congreso de Tucumán, terminal de la línea D del Subte. Puede usar la tarjeta SUBE para viajar en tren, Subte o colectivo.
   - q: ¿Qué diferencia hay entre una entrada de campo y una de platea?
@@ -26,9 +26,9 @@ Durante una noche, las tribunas rojiblancas dejan de ser de los Millonarios para
 
 ## La fecha, el estadio y las entradas
 
-Lo esencial cabe en pocas líneas. La fecha en Buenos Aires es el viernes 5 de febrero de 2027. El escenario es el Estadio Monumental (River Plate), y se trata de un concierto completo de estadio dentro del Tropicoqueta Tour, la gira que llega a Argentina en 2027.
+Lo esencial cabe en pocas líneas. La fecha en Buenos Aires es el viernes 5 de febrero de 2027. El escenario es el Estadio Monumental (River Plate), y se trata de un concierto de gran formato en el marco de la gira Viajando por el Mundo Tropitour, que llega a Argentina en 2027.
 
-Las entradas se venden por los canales oficiales de la productora. Allí, al igual que en la propia entrada, figuran los precios, los sectores y el horario de apertura de puertas. Es en la reventa fuera de esos canales donde el público argentino pierde dinero con más frecuencia, por culpa de códigos QR duplicados o falsos.
+Las entradas se venden por All Access. Allí, al igual que en la propia entrada, figuran los sectores y el horario de apertura de puertas. Las entradas de la preventa para socios de River Plate son de uso exclusivo del socio que obtuvo el código RiverID y no se pueden transferir en Quentro. Es en la reventa fuera de esos canales donde el público argentino pierde dinero con más frecuencia, por culpa de códigos QR duplicados o falsos.
 
 Los teloneros y el repertorio son asunto de la productora, que es quien los anuncia.
 
@@ -57,7 +57,7 @@ En el campo es donde se salta. Desde una platea de altura media se aprecia toda 
 
 Febrero es el corazón del verano porteño. Las noches en Buenos Aires suelen ser cálidas y húmedas, y las tormentas breves pero intensas forman parte de la temporada. En Argentina, los conciertos de estadio siguen adelante bajo la lluvia salvo que haya rayos cerca. Como normalmente no se permite entrar con paraguas, el público habitual lleva un poncho de lluvia liviano.
 
-Quienes van al campo consideran la hidratación parte del plan, ya que muchas veces hacen fila al sol durante horas antes de que abran las puertas. La seguridad del estadio suele retirar las tapas de las botellas, así que los asistentes llevan un bolso pequeño y vacío y guardan el teléfono y la SUBE en un bolsillo delantero.
+Quienes van al campo consideran la hidratación parte del plan, ya que muchas veces hacen fila al sol durante horas antes de que abran las puertas. La seguridad del estadio suele retirar las tapas de las botellas. Los asistentes suelen llevar un bolso pequeño y guardar el teléfono y la SUBE en un bolsillo delantero.
 
 ## Cómo vive la noche el público del Monumental
 

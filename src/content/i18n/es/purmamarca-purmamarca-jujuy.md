@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: purmamarca-purmamarca-jujuy
-srcHash: '8e5e3416d54c'
+srcHash: '8d50fed4e0f5'
 title: 'Purmamarca (Jujuy): guía de viaje (4.8★)'
 description: Al pie del rayado Cerro de los Siete Colores se levanta Purmamarca, un pequeño pueblo de adobe de la Quebrada de Humahuaca, en Jujuy (Argentina). Tiene una valoración de 4.8★ (20,796 reseñas). Aquí encontrará las opiniones de los visitantes, horarios y consejos.
 quickAnswer: Purmamarca es un pequeño pueblo de adobe de la Quebrada de Humahuaca, en la provincia argentina de Jujuy, construido justo a los pies del rayado Cerro de los Siete Colores. Conviene llegar temprano, cuando el sol todavía ilumina el cerro. Después puede recorrer a pie el circuito del Paseo de los Colorados y curiosear en el mercado artesanal de la plaza. Basta con medio día, aunque merece la pena pasar la noche si piensa seguir por la Ruta 52 hasta las Salinas Grandes.
@@ -49,7 +49,7 @@ Para obtener la vista clásica del cerro completo, suba a la pequeña loma del C
 
 Este circuito de unos 3 km es la mejor caminata que puede hacerse en Purmamarca.
 
-El Paseo de los Colorados arranca en las afueras del pueblo y sigue un camino de tierra que serpentea entre formaciones rocosas de color rojo óxido, cardones y quebradas secas antes de regresar al casco urbano. Es prácticamente llano, y la mayoría de la gente lo completa en una hora u hora y media, contando las paradas para fotografiar. También puede hacerse en coche, pero a pie es posible acercarse a las agujas erosionadas.
+El Paseo de los Colorados arranca en las afueras del pueblo y sigue un camino de tierra que serpentea entre formaciones rocosas de color rojo óxido, cardones y quebradas secas antes de regresar al casco urbano. Es prácticamente llano, y la mayoría de la gente lo completa en una hora u hora y media, contando las paradas para fotografiar. Está prohibido el paso de vehículos de visitantes por este circuito, así que prevea recorrerlo a pie. Además, al caminar podrá acercarse a las agujas erosionadas.
 
 Lleve agua y sombrero. Apenas hay sombra y, a esta altitud, el sol quema enseguida aunque el aire parezca fresco.
 

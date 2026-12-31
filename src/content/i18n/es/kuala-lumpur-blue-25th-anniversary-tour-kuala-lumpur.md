@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kuala-lumpur-blue-25th-anniversary-tour-kuala-lumpur
-srcHash: 'c1ef73b0bc05'
+srcHash: '685bff818999'
 title: 'Gira del 25.º aniversario de Blue en Kuala Lumpur: fecha, entradas y recinto (Kuala Lumpur)'
 description: La gira del 25.º aniversario de Blue llega a Kuala Lumpur el domingo 24 de enero de 2027, en el Zepp KL de Bukit Bintang City Centre. Las entradas que se venden corresponden a esa nueva fecha.
 quickAnswer: La fecha del concierto de la gira del 25.º aniversario de Blue en Kuala Lumpur es el domingo 24 de enero de 2027, y el recinto es el Zepp KL, situado en Bukit Bintang City Centre. Las entradas que se venden corresponden a esa nueva fecha. En un principio, el concierto estaba previsto para el 9 de febrero de 2026. La estación de tren más cercana a la sala es Hang Tuah, con servicio de LRT y del KL Monorail.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es la estación más cercana al Zepp KL?
     a: La de Hang Tuah, con servicio de las líneas Ampang y Sri Petaling del LRT y del KL Monorail. Desde la estación, una pasarela cubierta lleva hacia el complejo Bukit Bintang City Centre.
   - q: ¿Dónde se publican las entradas y el horario de apertura de puertas?
-    a: El promotor del concierto y su socio de venta de entradas detallan en sus páginas de venta las categorías de entradas, el horario de apertura de puertas y las condiciones de acceso.
+    a: El promotor del concierto y su socio de venta de entradas detallan en sus páginas de venta las categorías de entradas, el horario de apertura de puertas y las condiciones de acceso. Para acceder a la zona de pie hay que tener al menos 14 años, medir al menos 150 cm o cumplir ambos requisitos.
   - q: ¿Dónde se puede comer antes del concierto?
     a: Junto al Zepp KL, dentro del mismo complejo Bukit Bintang City Centre, el centro comercial LaLaport cuenta con zona de restauración y varios restaurantes. Para cenar tarde después del concierto, muchos seguidores se dirigen a Jalan Alor, en Bukit Bintang.
   - q: ¿Cómo vuelve la gente a casa después del concierto?
@@ -22,7 +22,7 @@ faq:
 
 La fecha del concierto de Kuala Lumpur es el domingo 24 de enero de 2027. El recinto es el Zepp KL, una sala concebida expresamente para música en directo dentro del complejo Bukit Bintang City Centre, en Jalan Hang Tuah.
 
-Esta cita tiene su propia historia. En un principio estaba prevista para el 9 de febrero de 2026, pero después se trasladó a enero de 2027. El horario de apertura de puertas y las categorías de entradas figuran en los anuncios del promotor y en las páginas de venta, que son las que custodian esa información, no esta guía.
+Esta cita tiene su propia historia. En un principio estaba prevista para el 9 de febrero de 2026, pero después se trasladó a enero de 2027. Quienes tengan una entrada para la fecha original deben conservarla para el concierto reprogramado. GoLive Asia es el vendedor autorizado de entradas, y tanto en su página como en los anuncios del promotor figuran el horario de apertura de puertas y las categorías de entradas.
 
 ## Veinticinco años de Blue
 
@@ -39,7 +39,7 @@ Blue siempre ha contado con un público fiel en el Sudeste Asiático, y en toda 
 
 ## El interior del Zepp KL
 
-Zepp es una cadena japonesa de salas de conciertos, y la de Kuala Lumpur sigue el modelo de la marca: un escenario amplio frente a una pista plana, una planta superior escalonada al fondo y una barra cerca de la entrada. Es una sala de tamaño medio, en la que el público está mucho más cerca del escenario que en un concierto en un estadio.
+Zepp es una cadena japonesa de salas de conciertos, y la de Kuala Lumpur sigue el modelo de la marca: un escenario amplio frente a una pista plana, una planta superior escalonada al fondo y una barra cerca de la entrada. Es una sala de tamaño medio, así que estás mucho más cerca del escenario que en un concierto en un pabellón de gran capacidad.
 
 Esa escala le sienta bien a un grupo como Blue. Cuatro voces y unas armonías cerradas lucen en una sala pensada para el sonido amplificado y no para el deporte. Incluso desde el fondo se distinguen las caras de los artistas sin necesidad de las grandes pantallas de las que dependen los estadios.
 

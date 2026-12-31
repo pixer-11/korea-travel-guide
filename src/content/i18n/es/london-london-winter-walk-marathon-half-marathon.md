@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: london-london-winter-walk-marathon-half-marathon
-srcHash: 'ac74559abb14'
+srcHash: 'ebd371041900'
 title: 'London Winter Walk (maratón y media maratón): fechas, entradas y sede en Londres'
 description: 'Las fechas de la London Winter Walk (maratón y media maratón) son el 30 y el 31 de enero de 2027. La sede es The Oval Cricket Ground, en Kennington (sur de Londres), y hay cuatro distancias a pie: maratón, media maratón, 10K y 5K.'
 quickAnswer: 'Las fechas de la London Winter Walk (maratón y media maratón) son el 30 y el 31 de enero de 2027. La sede es The Oval Cricket Ground, en Kennington, al sur de Londres, y se puede elegir entre cuatro distancias a pie: maratón completo, media maratón, 10K y 5K. Todas tienen la salida y la meta en el Oval, justo enfrente de la estación de metro de Oval, en la línea Northern.'
 faq:
   - q: ¿Cuándo es la London Winter Walk 2027?
-    a: Las fechas de esta edición son el fin de semana del 30 y el 31 de enero de 2027. En la página de registro de la organización se indica qué distancias corresponden a cada día.
+    a: Las fechas de esta edición son el fin de semana del 30 y el 31 de enero de 2027. El maratón, el medio maratón y el 10K figuran en el programa de ambos días. La única salida del 5K familiar es el domingo 31 de enero a mediodía.
   - q: ¿Dónde están la salida y la meta de la London Winter Walk?
     a: Las cuatro distancias (maratón, media maratón, 10K y 5K) salen y terminan en The Oval Cricket Ground, en Kennington, al sur de Londres.
   - q: ¿Cuál es la estación más cercana al Oval?
@@ -31,7 +31,9 @@ No se trata de una carrera, sino de una marcha a pie. Gracias a sus cuatro dista
 
 ## Fechas, distancias e inscripción
 
-La edición de 2027 abarca el sábado 30 y el domingo 31 de enero de 2027. Las inscripciones se gestionan en la página de registro de la organización, donde figuran los precios, los horarios de salida y el reparto de las distancias entre ambos días. En la entrada del recinto no se facilita esa información.
+La edición de 2027 abarca el sábado 30 y el domingo 31 de enero de 2027. Las inscripciones se gestionan en la página de registro de la organización. Ambos días, las salidas del maratón son de 8:00 a 10:00, la del medio maratón oeste es a las 11:00 y las del 10K son de 11:00 a 12:00. Las salidas del medio maratón este son de 9:00 a 10:30 el sábado y de 10:00 a 10:30 el domingo. La única salida del 5K familiar es el domingo a mediodía.
+
+Los menores de 18 años deben ir acompañados de una persona mayor de 18 años que participe en la misma distancia. La edad mínima para el 10K es de 8 años.
 
 La distancia elegida condiciona toda la jornada. Para la mayoría, el 5K es un paseo de menos de una hora. En cambio, a un ritmo constante de unos 5 km por hora, casi todos los participantes tardan ocho horas o más en completar el maratón. A finales de enero, eso equivale prácticamente a todas las horas de luz que tiene Londres: amanece poco antes de las 8 y anochece hacia las cuatro y media.
 

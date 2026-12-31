@@ -29,20 +29,21 @@ gallery:
 tags:
   - new delhi
   - event
-quickAnswer: India Art Fair 2027 in New Delhi has dates of February 4-7, 2027, at the NSIC Exhibition Grounds in Okhla, South Delhi. Tickets and the full programme are published on indiaartfair.in. The easiest way there is the Delhi Metro Magenta Line to Okhla NSIC station, which sits beside the grounds.
+quickAnswer: India Art Fair 2027 in New Delhi has dates of February 4-7, 2027, at the NSIC Exhibition Grounds in Okhla, South Delhi. February 4 and 5 are for preview pass holders only. Public admission is on February 6 and 7, with advance online booking required. The easiest way there is the Delhi Metro Magenta Line to Okhla NSIC station, which sits beside the grounds.
 faq:
   - q: What are the dates and venue for India Art Fair 2027?
-    a: The dates are February 4-7, 2027, and the venue is the NSIC Exhibition Grounds in Okhla, South Delhi. This is the fair's 18th edition.
+    a: The dates are February 4-7, 2027, and the venue is the NSIC Exhibition Grounds in Okhla, South Delhi. This is the fair's 18th edition. February 4 and 5 require preview passes. Public hours are from 11am to 7pm on Saturday, February 6, and from 10am to 6pm on Sunday, February 7. Last admission is at 5pm every day.
   - q: How do I get to NSIC Exhibition Grounds by metro?
     a: Take the Magenta Line to Okhla NSIC station, which sits beside the grounds. Riders from central Delhi usually change at Kalkaji Mandir (Violet Line) or Hauz Khas (Yellow Line).
   - q: Where are tickets sold?
-    a: Tickets, ticket categories and the talks programme are published on the organiser's official site, indiaartfair.in. Visitors usually carry the ticket as a QR code on their phone.
+    a: You must book online in advance through BookMyShow, linked from indiaartfair.in. Student tickets admit visitors from 1pm on February 6 and 7. Visitors usually carry the ticket as a QR code on their phone.
   - q: How long should I spend at the fair?
     a: With more than 120 galleries, most visitors give it a full day. Those who also want to attend talks or performances often split their visit across two days.
   - q: What else is there to see in Delhi during fair week?
     a: Many visitors add the Kiran Nadar Museum of Art in Saket, the gallery cluster in Lado Sarai and exhibitions at Bikaner House near India Gate. The Lotus Temple in Kalkaji is a short ride from Okhla.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## A fairground in an industrial estate
@@ -77,7 +78,9 @@ Alongside the booths runs a programme of talks, panels and performances. Its sch
 
 ## Working the aisles: tickets, timing and gallery etiquette
 
-Tickets are sold online through indiaartfair.in, and most visitors carry them on their phone as a QR code. In past editions the opening day has been a preview for collectors and invited guests, with public days following. Ticket types on the official site spell out which days each one covers.
+You must book online in advance through BookMyShow, linked from indiaartfair.in, and most visitors carry their ticket on their phone as a QR code. The BMW VIP Preview runs from 3pm to 7pm on Thursday, February 4, and the Select VIP Preview from 11am to 7pm on Friday, February 5. Each requires the appropriate preview pass.
+
+Public hours are from 11am to 7pm on Saturday, February 6, and from 10am to 6pm on Sunday, February 7. Student tickets admit visitors from 1pm on both days. Last admission is at 5pm on all four days.
 
 A few habits make the day smoother:
 
@@ -86,7 +89,7 @@ A few habits make the day smoother:
 - **Pay digitally at the stalls.** UPI and cards are standard at food and merchandise counters across Delhi, and the fair follows suit.
 - **Use the cloakroom or travel light.** A day in the halls means hours on your feet carrying whatever you brought.
 
-By the nature of a working week, Thursday and Friday public hours tend to draw a more professional crowd. Saturday and Sunday bring Delhi families and students, and the aisles fill accordingly.
+The Thursday and Friday previews tend to draw a more professional crowd. Saturday and Sunday bring Delhi families and students, and the aisles fill accordingly.
 
 ## Lado Sarai, Saket and the week beyond the fair
 

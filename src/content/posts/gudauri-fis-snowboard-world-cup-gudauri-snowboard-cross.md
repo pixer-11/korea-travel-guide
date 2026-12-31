@@ -40,7 +40,10 @@ faq:
   - q: What is there to see near Gudauri?
     a: The Russia–Georgia Friendship Monument overlooks the gorge just above the resort. Ananuri fortress is on the drive from Tbilisi, and Gergeti Trinity Church above Stepantsminda is reachable when the Jvari Pass road is open.
 aiGenerated: true
-draft: false
+draft: true
+heldReason: unconfirmed-date
+heldFinal: 'Gudauri is not on the 2026/27 FIS Snowboard Cross World Cup programme. FIS lists 10 competitions at five venues: Cervinia 11-13 December, Secret Garden 15-17 January, Jahorina 12-14 February, Erzurum 19-21 February and Mont-Sainte-Anne 26-28 March (fis-ski.com, season preview 2026-27). The Gudauri stop of January 30 to February 1, 2026 was cancelled the season before. Do not release for January 2027. Decided 2026-12-31.'
+updatedDate: '2026-12-31'
 ---
 ## Six riders, one course, no second chances
 

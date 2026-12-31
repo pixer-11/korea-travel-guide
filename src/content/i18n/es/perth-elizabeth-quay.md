@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: perth-elizabeth-quay
-srcHash: '939a52b873e3'
+srcHash: '7f5b4836d689'
 title: 'Elizabeth Quay: guía de viaje de Perth (4.6★)'
 description: 'A orillas del río Swan, en el extremo sur del centro de Perth (CBD), se extiende el paseo ribereño de Elizabeth Quay, al que se llega desde la estación de tren Elizabeth Quay, desde el embarcadero de ferris de Transperth o con un breve paseo por Barrack Street o William Street. 4.6★ (22,169 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: A orillas del río Swan, en el extremo sur del centro de Perth (CBD), se extiende el paseo ribereño de Elizabeth Quay, al que se llega desde la estación de tren Elizabeth Quay, desde el embarcadero de ferris de Transperth o con un breve paseo por Barrack Street o William Street. Los fines de semana, la mayor afluencia se concentra entre las 11am y las 11pm. Si desea disfrutar a solas del puente, de la isla y de la escultura Spanda, acuda un sábado o un domingo entre las 7am y las 9am.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicar a Elizabeth Quay?
     a: Recorrer el paseo, el puente y la isla lleva entre 30 y 45 minutos. Si además quiere comer, tomar el ferri a South Perth o pasar un rato en el parque acuático, reserve entre dos y tres horas.
   - q: ¿Abre el BHP Water Park todo el año?
-    a: Por lo general funciona en los meses más cálidos. Antes de ir, consulte la web del Ayuntamiento de Perth (City of Perth) o la de Elizabeth Quay, y lleve bañador y toalla para los niños.
+    a: Sí. En verano funciona todos los días de 9am a 9pm. El resto del año funciona de 10am a 6pm y cierra los martes por mantenimiento. Antes de ir, consulte la web del Ayuntamiento de Perth (City of Perth) o la de Elizabeth Quay, y lleve bañador y toalla para los niños.
   - q: ¿Qué hay cerca de Elizabeth Quay?
     a: A pocos minutos a pie hacia el este se encuentran Barrack Street Jetty y The Bell Tower; de ese embarcadero salen los ferris a la isla Rottnest. Al oeste, cuesta arriba, está Kings Park. Al otro lado del río, a un corto trayecto en ferri, se hallan South Perth y el zoológico de Perth (Perth Zoo).
 ---
@@ -22,15 +22,15 @@ faq:
 
 Durante mucho tiempo, Perth vivió de espaldas al río Swan. La Esplanade Reserve fue durante décadas una explanada de césped entre las torres de oficinas y el agua. Con la apertura de Elizabeth Quay en 2016, se abrió en aquel terreno una ensenada que acercó el río hasta los mismos pies del centro de la ciudad (CBD).
 
-Hoy, un paseo pavimentado en forma de herradura rodea esa dársena. En sus bordes se suceden las terrazas de los restaurantes, y hay además un embarcadero de ferris y una pequeña isla escondida en uno de los rincones. Sobre la boca de la ensenada se curva una pasarela peatonal. Es uno de los lugares con más reseñas de Australia Occidental y goza de valoraciones altas y constantes, sobre todo porque pasearlo no cuesta nada.
+Hoy, un paseo pavimentado en forma de herradura rodea esa dársena. En sus bordes se suceden las terrazas de los restaurantes, y hay además un embarcadero de ferris y una pequeña isla escondida en uno de los rincones. Sobre la boca de la ensenada se curva una pasarela peatonal. Pasear por el muelle no cuesta nada.
 
 ## El circuito a pie: el puente, la isla y Spanda
 
 Con paradas para contemplar el entorno, una vuelta completa lleva entre 30 y 45 minutos. Este es el orden más lógico:
 
-- **Spanda**, el conjunto de altos arcos blancos creado por Christian de Vietri, se alza sobre el lado oriental del paseo. Es el símbolo del muelle y recuerda a unas ondas en el agua congeladas en plena expansión.
+- **Spanda**, el conjunto de altos arcos blancos creado por Christian de Vietri, se alza en el centro de The Landing, en la orilla norte de la ensenada. Es el símbolo del muelle y recuerda a unas ondas en el agua congeladas en plena expansión.
 - **Elizabeth Quay Bridge** es una pasarela colgante de trazado curvo que cruza la boca de la ensenada. Desde su punto más alto se obtiene la vista más nítida de la dársena con las torres de la ciudad al fondo.
-- **La isla (The Island)** ocupa el rincón occidental. En ella se encuentra el Florence Hummerston Kiosk, un salón de té ribereño de los años veinte que fue desmontado y reconstruido aquí.
+- **La isla (The Island)** se encuentra en el lado sureste de la ensenada, cerca del embarcadero de Barrack Street (Barrack Street Jetty). En ella se encuentra el Florence Hummerston Kiosk, un salón de té ribereño de los años veinte que fue desmontado y reconstruido aquí.
 - **El arte público** se reparte por los márgenes; entre las obras figura First Contact, de Laurel Nannup. Merece la pena leer las placas, pues varias piezas se inspiran en la historia de los whadjuk noongar en este tramo del río.
 
 El suelo es llano y está pavimentado, y el puente cuenta con rampas suaves. Tanto los cochecitos de bebé como las sillas de ruedas pueden completar todo el recorrido.
@@ -60,7 +60,7 @@ Los restaurantes y bares se alinean a lo largo del paseo y ocupan las plantas ba
 
 Como las cartas y los precios cambian según los locales que haya en cada momento, conviene leer lo que se anuncia en la entrada antes de sentarse.
 
-El BHP Water Park es una zona de juegos de agua con chorros que brotan del suelo, y en los días de calor se convierte en el rincón más ruidoso del muelle. Los niños corretean en bañador entre los chorros mientras los padres los vigilan desde las gradas. Por lo general funciona en los meses más cálidos, de modo que es mejor consultar la web del Ayuntamiento de Perth (City of Perth) o la del muelle antes de prometérselo a nadie. No olvide una toalla y una muda de ropa.
+El BHP Water Park es una zona de juegos de agua con chorros que brotan del suelo, y en los días de calor se convierte en el rincón más ruidoso del muelle. Los niños corretean en bañador entre los chorros mientras los padres los vigilan desde las gradas. En verano funciona todos los días de 9am a 9pm. El resto del año funciona de 10am a 6pm y cierra los martes por mantenimiento, de modo que conviene consultar la web del Ayuntamiento de Perth (City of Perth) o la del muelle antes de prometérselo a nadie. No olvide una toalla y una muda de ropa.
 
 Al anochecer, las luces de las torres y del puente se reflejan en la dársena, y eso explica en parte por qué las noches siguen tan concurridas.
 

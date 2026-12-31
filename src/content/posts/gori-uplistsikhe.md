@@ -19,35 +19,40 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Uplistsikhe_complex,_Gori_Municipality,_Georgia_(3).jpg"
 place:
-  id: "ChIJIcm9TGibREAR_Wnw_eqKceU"
-  name: "Uplistsikhe"
-  address: "Uplistsikhe Complex Road, Kvakhvreli, Georgia"
+  id: ChIJIcm9TGibREAR_Wnw_eqKceU
+  name: Uplistsikhe
+  address: Uplistsikhe Complex Road, Kvakhvreli, Georgia
   rating: 4.7
   userRatingsTotal: 12415
-  googleMapsUrl: "https://maps.google.com/?cid=16533148448941173245&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=16533148448941173245&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 41.966784
   lng: 44.2073342
-  phone: "+995 32 256 08 08"
-  openingHours:
-    - "Monday: 10:00 AM – 7:00 PM"
-    - "Tuesday: 10:00 AM – 7:00 PM"
-    - "Wednesday: 10:00 AM – 7:00 PM"
-    - "Thursday: 10:00 AM – 7:00 PM"
-    - "Friday: 10:00 AM – 7:00 PM"
-    - "Saturday: 10:00 AM – 7:00 PM"
-    - "Sunday: 10:00 AM – 7:00 PM"
+  phone: +995 32 256 08 08
   busyness:
     updated: '2026-12-28'
-    weekdayQuiet: [10, 11, 18]
-    weekdayBusy: [13, 14, 15]
-    weekendQuiet: [10, 18]
-    weekendBusy: [13, 14, 15, 16]
-    venueId: 'ven_5565634b71655f776e575f5241455262694754396d63494a496843'
+    weekdayQuiet:
+      - 10
+      - 11
+      - 18
+    weekdayBusy:
+      - 13
+      - 14
+      - 15
+    weekendQuiet:
+      - 10
+      - 18
+    weekendBusy:
+      - 13
+      - 14
+      - 15
+      - 16
+    venueId: ven_5565634b71655f776e575f5241455262694754396d63494a496843
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - "gori"
   - "Uplistsikhe"
-quickAnswer: Uplistsikhe is a rock-cut cave town above the Mtkvari River, roughly 10–15 km east of Gori, Georgia, and one of the country's best-known archaeological sites. It opens 10am–7pm daily, but hours shift with the season, so check the official site before you go. Plan on 1.5–2 hours on the rock, and arrive near opening to get ahead of the Tbilisi tour vans.
+quickAnswer: Uplistsikhe is a rock-cut cave town above the Mtkvari River, roughly 10–15 km east of Gori, Georgia, and one of the country's best-known archaeological sites. The heritage agency that runs it lists 10am to 5pm every day except Monday. In summer it often stays open until about 7pm, so check before you plan a Monday or a late visit. Plan on 1.5–2 hours on the rock, and arrive near opening to get ahead of the Tbilisi tour vans.
 faq:
   - q: How do I get to Uplistsikhe from Gori?
     a: Take a taxi from Gori. The site is roughly 10–15 km east, near the village of Kvakhvreli. Arrange a waiting time or return trip with the driver, because taxis don't wait at the site.
@@ -56,11 +61,12 @@ faq:
   - q: How long should I spend at Uplistsikhe?
     a: Allow 1.5–2 hours to climb the main path, see Queen Tamar's Hall and the Prince's Church, and walk down the tunnel to the river. Add more time for the visitor centre.
   - q: What are the opening hours?
-    a: It opens 10am–7pm every day. Hours change through the year and on some holidays, so check the official site for this month's times.
+    a: The heritage agency that runs the site lists 10am to 5pm every day except Monday. In summer it often stays open until about 7pm, so check before you plan a Monday or a late visit.
   - q: When is the best time to visit?
-    a: Arrive right at the 10am opening or come in late afternoon. Both usually miss the Tbilisi tour groups. Avoid wet days if you can, because the polished sandstone gets slippery.
+    a: Arrive right at the 10am opening to miss the Tbilisi tour groups. Late afternoon also works in summer, when the site stays open longer. Avoid wet days if you can, because the polished sandstone gets slippery.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## A town carved out of the cliff
@@ -105,7 +111,7 @@ Earthquakes and centuries of wind have done the rest. That's why so many rooms h
 
 ## Timing your climb on the ridge
 
-The site is popular and well-visited, so beating the crowds is the main tactic. Day tours from Tbilisi need over an hour just to drive out. That means arriving at the 10am opening usually puts you on the summit before the vans pull in. Late afternoon has the same advantage, and the low sun brings out the rock's colour.
+The site is popular and well-visited, so beating the crowds is the main tactic. Day tours from Tbilisi need over an hour just to drive out. That means arriving at the 10am opening usually puts you on the summit before the vans pull in. In summer, late afternoon has the same advantage, and the low sun brings out the rock's colour.
 
 - **Footwear:** the sandstone is polished smooth by centuries of feet and gets slippery when wet. Wear shoes with real grip.
 - **Shade:** there's almost none. Bring water and a hat in summer, and expect the rock to throw the heat back at you.

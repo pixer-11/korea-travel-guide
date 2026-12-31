@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tokyo-ateez-world-tour-zero-to-all
-srcHash: 09521b63ced4
+srcHash: '20e7b1085038'
 title: 'Gira mundial de ATEEZ «Zero to All»: fechas, entradas y recinto (Tokio)'
 description: La gira mundial «Zero to All» de ATEEZ tiene dos fechas en Tokio, el 2 y el 3 de febrero de 2027, en el Primer Gimnasio del Estadio Nacional de Yoyogi, a pocos pasos de la estación JR de Harajuku.
 quickAnswer: 'La gira mundial «Zero to All» de ATEEZ tiene dos fechas en Tokio: el 2 y el 3 de febrero de 2027. Ambos conciertos son en el Primer Gimnasio del Estadio Nacional de Yoyogi (Yoyogi National Stadium 1st Gymnasium), a pocos pasos de la estación JR de Harajuku. Las puertas abren a las 17:30 y ambos conciertos empiezan a las 18:30. Las entradas se asignan por sorteo entre miembros del club de fans en la web oficial japonesa del grupo, ateez-official.jp, y con una entrada revendida no se permite el acceso. La organización corre a cargo de KQ Entertainment, la agencia del grupo.'
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo y dónde son los conciertos de «Zero to All» de ATEEZ en Tokio?
     a: Las fechas en Tokio son el 2 y el 3 de febrero de 2027. Los dos conciertos son en el Primer Gimnasio del Estadio Nacional de Yoyogi, en el distrito de Shibuya.
   - q: ¿Dónde se venden las entradas?
-    a: Por sorteo, a través de la web oficial japonesa de ATEEZ, ateez-official.jp. Hasta el 24 de diciembre de 2026 solo se habían anunciado rondas para miembros del club de fans, y la segunda se cerró el 13 de diciembre. Las webs que ofrecen comprar la entrada por usted son servicios de compra por encargo o de reventa, no la venta oficial.
+    a: Por sorteo, a través de la web oficial japonesa de ATEEZ, ateez-official.jp. El plazo de la segunda ronda de solicitudes para miembros del club de fans fue del 4 al 13 de diciembre de 2026. Quienes soliciten entradas por esta vía deben tener la afiliación en vigor tanto al presentar la solicitud como el día del concierto. Las webs que ofrecen comprar la entrada por usted son servicios de compra por encargo o de reventa, no la venta oficial.
   - q: ¿Cuál es la estación más cercana al recinto?
     a: La estación JR de Harajuku, en la línea Yamanote. Desde la salida Omotesando se llega a pie en pocos minutos. Justo al lado está también la estación Meiji-jingumae «Harajuku», de las líneas Chiyoda y Fukutoshin, y la estación de Shibuya queda a unos 15 minutos andando.
   - q: ¿Hace falta identificación para entrar?
@@ -31,6 +31,10 @@ Las entradas se venden a través de la web oficial japonesa de ATEEZ, ateez-offi
 A quien viaje desde el extranjero le conviene conocer las normas que figuran allí:
 
 - Solo pueden entrar la persona agraciada en el sorteo y el acompañante que haya registrado.
+- Los menores de tres años no pueden entrar y todas las personas de tres años en adelante necesitan entrada.
+- Cada entrada electrónica, incluida la del acompañante, requiere un teléfono inteligente compatible distinto.
+- El acompañante que reciba una entrada electrónica también debe registrarse en ticket board.
+- Quienes soliciten entradas en la preventa del club de fans deben tener la afiliación en vigor tanto al presentar la solicitud como el día del concierto.
 - En la puerta se comprueba un documento de identidad con fotografía, al azar con las entradas normales y siempre con las de categoría superior. Vale el pasaporte, pero tiene que ser el original.
 - Está prohibido ceder la entrada, incluso gratis. Si se descubre que una entrada es revendida, se deniega el acceso sin reembolso.
 

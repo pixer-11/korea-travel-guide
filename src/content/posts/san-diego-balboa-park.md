@@ -50,30 +50,18 @@ quickAnswer: >-
   10am on weekends to beat both parking crunch and crowds along El Prado.
 faq:
   - q: How do you get to Balboa Park without a car?
-    a: >-
-      Take MTS bus route 7 or the free Balboa Park shuttle, which loops through
-      the park from parking areas and connects toward downtown San Diego.
+    a: Take MTS bus route 7. Once inside the park, the free Balboa Park Tram loops through the Cultural District and serves the parking lots.
   - q: Is Balboa Park free to visit?
-    a: >-
-      The park grounds, gardens, and outdoor spaces are free. Individual museums
-      and the San Diego Zoo charge separate admission, and some museums waive
-      fees on a rotating Tuesday schedule each month.
+    a: The park grounds, outdoor spaces and many gardens are free, but the Japanese Friendship Garden charges admission. Individual museums and the San Diego Zoo have separate admission. Some museums offer free entry on a rotating Tuesday schedule each month for San Diego city and county residents, active military personnel and their dependents. Bring photo ID showing your address.
   - q: How much time should I budget for Balboa Park?
-    a: >-
-      A half day covers a couple of museums and the gardens along the Prado. Add
-      the San Diego Zoo and you'll want a full separate day for that alone.
+    a: A half day covers a couple of museums and the gardens along the Prado. Add the San Diego Zoo and you'll want a full separate day for that alone.
   - q: When is Balboa Park least crowded?
-    a: >-
-      Weekday mornings are calmest. Weekends after midday draw the heaviest foot
-      traffic along El Prado, especially with cruise-ship visitors in town.
+    a: Weekday mornings are calmest. Weekends after midday draw the heaviest foot traffic along El Prado, especially with cruise-ship visitors in town.
   - q: Is Balboa Park open at night?
-    a: >-
-      The park grounds are open 24 hours, but museums generally close by early
-      evening, so nighttime visits are best for the architecture and outdoor
-      spaces rather than exhibits.
+    a: The park grounds are open 24 hours, but museums generally close by early evening, so nighttime visits are best for the architecture and outdoor spaces rather than exhibits.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-13'
+updatedDate: '2026-12-31'
 ---
 
 ## Why Balboa Park is worth a full day
@@ -84,9 +72,9 @@ This isn't one attraction. It's a whole cultural district disguised as a park, a
 
 ## Getting there and getting oriented
 
-Balboa Park sits just northeast of downtown San Diego, bordered by Sixth Avenue and Park Boulevard. If you're downtown, the free Balboa Park shuttle and several MTS bus routes (including the 7) stop right along Park Boulevard.
+Balboa Park sits just northeast of downtown San Diego, bordered by Sixth Avenue and Park Boulevard. If you're downtown, several MTS bus routes, including the 7, stop right along Park Boulevard. The free Balboa Park Tram runs within the Cultural District.
 
-Driving in, head for the parking structure near the Spanish Village Art Center or the lots off Presidents Way, both fill fast on weekends. Once parked, everything radiates from the Prado, the park's main pedestrian promenade lined with museums.
+Driving in, head for the South Carousel parking lot near the Spanish Village Art Center via Zoo Place or the lots off Presidents Way. Both fill fast on weekends. Once parked, everything radiates from the Prado, the park's main pedestrian promenade lined with museums.
 
 Grab a map at the visitor center inside the House of Hospitality. The park is genuinely large. Plan which corner you're exploring rather than trying to cover all of it.
 
@@ -111,17 +99,17 @@ Walk out toward the Cabrillo Bridge at the park's western entrance for the class
 
 ## When to go
 
-Because this is a very popular stop for both tourists and cruise-ship day-trippers, midday on weekends is when the Prado gets genuinely congested. Come on a weekday morning, or arrive right after opening on weekends, for open pathways and easier parking.
+Because this is a very popular stop for both tourists and cruise-ship day-trippers, midday on weekends is when the Prado gets genuinely congested. Come on a weekday morning, or arrive before 10am on weekends, for open pathways and easier parking.
 
 Spring brings jacaranda bloom and mild temperatures; December adds the December Nights festival, which draws enormous crowds but transforms the park after dark. The park grounds themselves are open 24 hours, though wandering after dark away from lit paths isn't the point. The museums and gardens are the draw, and those keep daytime hours.
 
 ## How to visit like a local
 
-Don't try to see the whole park in one visit, locals treat it like a rotating backyard, coming back for one museum or garden at a time rather than a single marathon day.
+Don't try to see the whole park in one visit. Locals treat it like a rotating backyard, coming back for one museum or garden at a time rather than a single marathon day.
 
-- Skip the paid parking structures if they're full; free street parking exists along Presidents Way and near the Organ Pavilion, just a longer walk in.
+- Parking in the park's own lots is free. If they're full, try street parking along Presidents Way or near the Organ Pavilion, just a longer walk in.
 - Most museums accept card payment only for tickets; cash still works for food trucks and street performers' tip jars.
-- The free Tuesday museum rotation (different museums waive admission on different Tuesdays each month) is a genuine local money-saver. Check the current schedule before visiting.
+- The free Tuesday museum rotation is for San Diego city and county residents, active military personnel and their dependents. Different museums take part on different Tuesdays each month. Check the current schedule before visiting.
 - The biggest tourist mistake is pairing the zoo and the museums in one day. Pick one, and save the other for a return trip.
 - For lunch, the Panama 66 restaurant behind the art museum has an easy patio without the Prado's foot traffic.
 

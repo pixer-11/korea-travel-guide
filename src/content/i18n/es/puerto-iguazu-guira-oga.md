@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: puerto-iguazu-guira-oga
-srcHash: '92e15f5b087b'
+srcHash: 'bb8b862bb070'
 title: 'Güirá Oga: guía de viaje de Puerto Iguazú (4.6★)'
 description: 'Entre la ciudad de Puerto Iguazú y el parque nacional de las Cataratas del Iguazú, sobre la Ruta Nacional 12, se encuentra Güirá Oga, un refugio de rescate de fauna silvestre. 4.6★ (15,874 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: Sobre la Ruta Nacional 12, en Puerto Iguazú, entre la ciudad y el parque nacional de las Cataratas del Iguazú, se encuentra Güirá Oga, un refugio dedicado al rescate de fauna silvestre. En recorridos guiados por senderos de selva se pueden ver monos, tucanes, ocelotes y otros animales que ya no pueden volver a su hábitat natural. El mejor momento para ir es entre las 9am y las 10am, cuando hay menos gente cualquier día de la semana; conviene evitar el mediodía de los fines de semana.
+quickAnswer: Sobre la Ruta Nacional 12, en Puerto Iguazú, entre la ciudad y el parque nacional de las Cataratas del Iguazú, se encuentra Güirá Oga, un refugio dedicado al rescate de fauna silvestre. En recorridos guiados por senderos de selva se pueden ver monos, tucanes, ocelotes y otros animales que ya no pueden volver a su hábitat natural. Llegue a las 9:30am, cuando abre el refugio, para participar en el primer recorrido para visitantes individuales, que empieza a las 10am, y evite el mediodía de los fines de semana.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Güirá Oga?
-    a: Entre las 9am y las 10am, tanto entre semana como los fines de semana. La mayor afluencia se registra el mediodía de los sábados y domingos, de 12pm a 2pm, por lo que es mejor evitar esa franja.
+    a: Llegue entre las 9:30am y las 10am para participar en el primer recorrido para visitantes individuales, tanto entre semana como los fines de semana. La mayor afluencia se registra el mediodía de los sábados y domingos, de 12pm a 2pm, por lo que es mejor evitar esa franja.
   - q: ¿Cómo se llega a Güirá Oga desde Puerto Iguazú?
     a: El refugio está sobre la Ruta Nacional 12 (RN12 1638), entre la ciudad y el parque de las Cataratas. Desde la terminal de ómnibus de Puerto Iguazú puede tomar cualquier autobús que vaya a las Cataratas y pedir que lo dejen en Güirá Oga. Otra opción es hacer el breve trayecto en taxi o remís.
   - q: ¿Cuánto dura la visita?
-    a: El recorrido guiado lleva aproximadamente una hora y media, sin contar el traslado. El refugio abre todos los días de 9:00am a 4:30pm, aunque el horario puede variar según la temporada; le recomendamos consultar el sitio oficial.
+    a: El recorrido guiado lleva aproximadamente una hora y media, sin contar el traslado. El refugio abre todos los días del año de 9:30am a 6pm. El último recorrido empieza a las 4:30pm.
   - q: ¿Se puede recorrer el lugar por cuenta propia?
     a: No. Al tratarse de un centro de rescate y rehabilitación, la visita se hace siempre en grupo y acompañada por un guía. No se separe del grupo, guarde silencio y nunca dé de comer a los animales.
   - q: ¿Es posible visitar Güirá Oga y las Cataratas del Iguazú el mismo día?
@@ -28,7 +28,7 @@ Buena parte de lo que uno se lleva tiene que ver con las causas que trajeron a e
 
 ## Qué se ve en los senderos
 
-El recorrido se hace a pie, a la sombra de los árboles pero con mucha humedad. El propio refugio menciona en su ficha los siguientes animales:
+El recorrido se hace a pie, a la sombra de los árboles pero con mucha humedad. Entre los animales que podría ver se encuentran los siguientes:
 
 - **Monos**, los que más recuerdan la mayoría de los visitantes
 - **Tucanes**, cuyos enormes picos resaltan entre el follaje
@@ -45,9 +45,9 @@ Desde el centro, el viaje en taxi o remís es corto. Si elige esta opción, acue
 
 ## Cuándo hacer el recorrido
 
-El refugio abre todos los días de 9:00am a 4:30pm. Al tratarse de un espacio natural, el horario puede cambiar a lo largo del año y en los feriados, así que conviene consultar el sitio oficial antes de salir. Dado que las visitas son guiadas, llegar a última hora de la tarde puede significar quedarse sin el último grupo.
+El refugio abre todos los días del año de 9:30am a 6pm. El último recorrido guiado empieza a las 4:30pm. Para las visitas escolares y los grupos de más de diez personas es obligatorio reservar con antelación por teléfono o WhatsApp al +54 9 3757 681027.
 
-La franja más tranquila es de 9am a 10am, tanto entre semana como los fines de semana. A esa hora los grupos son más reducidos y la temperatura resulta más agradable para caminar. Procure no presentarse entre las 12pm y las 2pm del sábado o el domingo: es la hora pico, en la que los recorridos se llenan y los senderos se congestionan.
+Para una visita tranquila, llegue entre las 9:30am y las 10am, tanto entre semana como los fines de semana. El primer recorrido para visitantes individuales empieza a las 10am. A esa hora los grupos son más reducidos y la temperatura resulta más agradable para caminar. Procure no presentarse entre las 12pm y las 2pm del sábado o el domingo: es la hora pico, en la que los recorridos se llenan y los senderos se congestionan.
 
 El paseo dura aproximadamente una hora y media, de modo que no conviene plantearlo como una parada rápida. Una combinación razonable es pasar aquí la mañana y dedicar la tarde a la ciudad. También puede venir el mismo día en que llegue a Puerto Iguazú. Querer hacerlo el mismo día que el lado argentino de las Cataratas suele obligar a recorrer ambos lugares a las apuradas.
 
@@ -59,7 +59,7 @@ Estas costumbres ayudarán a que la visita transcurra sin inconvenientes:
 - **Hable en voz baja.** Muchos de estos animales sufren estrés o se están recuperando, y el ruido va en contra del propósito mismo del centro.
 - **Nunca les dé de comer a los animales ni intente tocarlos**, por manso que parezca un mono. Los animales que se acostumbran a las personas tienen menos probabilidades de regresar a la vida silvestre.
 - **Consulte el idioma en la boletería.** La mayoría de los recorridos se hacen en español. Al llegar, pregunte si hay alguna visita programada en otro idioma.
-- **Verifique el precio en la entrada o en el sitio oficial** antes de ir. La tarifa varía, y lo que usted paga contribuye a financiar las tareas de rescate.
+- **Consulte el sitio oficial antes de ir** o pregunte en la entrada al llegar. La tarifa varía, y lo que usted paga contribuye a financiar las tareas de rescate.
 
 No dude en hacer preguntas. Los guías suelen ser las mismas personas que cuidan a los animales, y las mejores historias surgen al preguntar cómo llegó hasta aquí un ejemplar en particular.
 

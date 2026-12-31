@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: singapore-hsbc-svns-singapore-rugby-sevens
-srcHash: '9bf588f6484a'
+srcHash: 'c5639df216ba'
 title: 'HSBC SVNS Singapur (Rugby 7): fechas, entradas y sede (Singapur)'
 description: Las fechas de HSBC SVNS Singapur (Rugby 7) son el 30–31 de enero de 2027, en el Estadio Nacional (National Stadium) de The Kallang, en Singapur. Es una de las etapas de la Serie Mundial de Rugby 7, el circuito anual masculino y femenino.
 quickAnswer: Las fechas de HSBC SVNS Singapur (Rugby 7) son el 30–31 de enero de 2027, en el Estadio Nacional (National Stadium) de The Kallang, en Singapur. El torneo forma parte de la Serie Mundial de Rugby 7, el circuito anual con competición masculina y femenina. En la web oficial de SVNS, la organización publica los enlaces de venta de entradas y el calendario de partidos. Para llegar, la estación de MRT Stadium, en la línea Circle (Circle Line), le deja junto al recinto.
 faq:
   - q: ¿Cuándo y dónde es HSBC SVNS Singapur 2027?
-    a: Sus fechas son el 30–31 de enero de 2027 y su sede es el Estadio Nacional (National Stadium) de The Kallang, en Singapur. Es una de las etapas de la Serie Mundial de Rugby 7, tanto masculina como femenina.
+    a: Sus fechas son el 30–31 de enero de 2027 y su sede es el Estadio Nacional (National Stadium) de The Kallang, en Singapur. Es una de las etapas de la Serie Mundial de Rugby 7, tanto masculina como femenina. El sábado, la apertura de puertas es a las 8:00 y el inicio de los partidos, a las 10:30. El domingo, la apertura de puertas es a las 9:30 y el inicio de los partidos, a las 12:00.
   - q: ¿Dónde se venden las entradas para el Rugby 7 de Singapur 2027?
-    a: En la web oficial de SVNS, la organización publica los enlaces de venta, las opciones de asiento y las normas de acceso. Los precios figuran allí y no en esta página.
+    a: En la web oficial de SVNS, la organización publica los enlaces de venta, las opciones de asiento y las normas de acceso.
   - q: ¿Qué estación de MRT queda más cerca del Estadio Nacional?
     a: La estación Stadium (CC6), en la línea Circle, está justo al lado del recinto. A unos 10–15 minutos a pie queda Kallang (EW10), en la línea East-West, que suele estar menos concurrida al terminar el último partido.
   - q: ¿Cuánto dura un partido de rugby 7?
@@ -24,11 +24,11 @@ El rugby 7 es rugby sin muros. Como cada equipo tiene solo siete jugadores para 
 
 Ese ritmo marca todo el fin de semana. Aquí no se viene a ver un solo partido, sino a instalarse en la grada para un largo bloque de rugby. Los equipos van disputando la fase de grupos hasta que las eliminatorias deciden los trofeos.
 
-Las fechas de HSBC SVNS Singapur son del 30 al 31 de enero de 2027. Se trata de una de las paradas de la Serie Mundial de Rugby 7, el circuito anual que recorre el mundo con una competición masculina y otra femenina.
+Las fechas de HSBC SVNS Singapur son del 30 al 31 de enero de 2027. La apertura de puertas es a las 8:00 el sábado y a las 9:30 el domingo, y el inicio de los partidos es a las 10:30 y a las 12:00, respectivamente. Se trata de una de las paradas de la Serie Mundial de Rugby 7, el circuito anual que recorre el mundo con una competición masculina y otra femenina.
 
 ## Bajo la cúpula de The Kallang
 
-La sede del torneo es el Estadio Nacional (National Stadium), integrado en el complejo deportivo de The Kallang, a orillas de la bahía de Kallang (Kallang Basin). Inaugurado en 2014, el estadio es famoso por su cúpula retráctil. A finales de enero, ese techo cobra importancia en Singapur, porque en plena temporada del monzón del noreste son frecuentes los aguaceros por la tarde.
+La sede del torneo es el Estadio Nacional (National Stadium), integrado en el complejo deportivo de The Kallang, a orillas de la bahía de Kallang (Kallang Basin). Inaugurado en 2014, el estadio es famoso por su cúpula retráctil. A finales de enero, ese techo cobra importancia en Singapur porque el monzón del noreste puede traer fuertes aguaceros por la tarde.
 
 Aun con la cubierta, el ambiente sigue siendo cálido y húmedo. Las gradas rodean el campo por completo, de modo que desde los niveles superiores se domina sin obstáculos todo el terreno hasta las líneas de ensayo.
 
@@ -53,17 +53,17 @@ Al acabar el último partido, los andenes de Stadium se llenan enseguida. Muchos
 
 El público del rugby 7 vive las gradas como una fiesta, y disfrazarse es desde hace tiempo una tradición en todo el circuito. Superhéroes, banderas nacionales y disfraces de grupo forman parte del paisaje habitual. A nadie le importa que usted no se sume, aunque mucha gente lo hace.
 
-La jornada transcurre sin prisas. Como hay un partido cada pocos minutos, los aficionados salen a comer y vuelven a entrar sin la sensación de haberse perdido «el» partido. Lo normal es animar a todos los equipos, sobre todo a las selecciones modestas que consiguen dar la sorpresa.
+La jornada transcurre sin prisas. Como hay un partido cada pocos minutos, los aficionados pueden comer algo dentro del estadio sin la sensación de haberse perdido «el» partido. Lo normal es animar a todos los equipos, sobre todo a las selecciones modestas que consiguen dar la sorpresa.
 
 Algunas pautas prácticas:
 
 - **Pago:** en Singapur lo habitual es pagar con tarjeta o sin contacto, y así lo hace la mayoría de los visitantes en los puestos del estadio y en el centro comercial.
 - **Calor:** los habituales llevan una botella rellenable, protector solar para el trayecto a pie y una prenda ligera para los vestíbulos climatizados.
-- **Entradas:** la organización publica en la web oficial de SVNS los enlaces de venta, las opciones de asiento y las normas de acceso; allí figuran también la política de bolsos y los objetos permitidos en el interior.
+- **Entradas:** la organización publica en la web oficial de SVNS los enlaces de venta, las opciones de asiento y las normas de acceso. Ninguno de los dos días se permiten bolsos o mochilas de más de 35 × 20 × 30 cm.
 
 ## Dónde comer entre bloques de partidos
 
-Dentro del estadio, la comida cumple para un tentempié rápido. Aun así, muchos aficionados salen entre sesiones, ya que algunos de los mejores sitios para comer de Singapur quedan muy cerca.
+Dentro del estadio, la comida cumple para un tentempié rápido. Algunos de los mejores sitios para comer de Singapur quedan muy cerca, pero la reentrada al estadio está restringida.
 
 - **Kallang Wave Mall** reúne cadenas informales y patios de comidas a pocos pasos de las puertas. Está en obras hasta 2028, así que algunos locales están cerrados.
 - **Old Airport Road Food Centre**, uno de los centros de comida callejera (hawker centres) más conocidos de la ciudad, está dos paradas más allá en la línea Circle, junto a la estación de Dakota (CC8). La gente acude por sus puestos de char kway teow, satay y rojak.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: saint-denis-six-nations-rugby-france-matches-stade-de-france
-srcHash: '56cec06e00c3'
+srcHash: 'eee98ddb10e0'
 title: 'Seis Naciones de rugby, partidos de Francia en el Stade de France: fechas, entradas y estadio (Saint-Denis)'
 description: En la edición de 2027, Francia juega dos partidos del Seis Naciones en el Stade de France, el estadio nacional situado en Saint-Denis. Las fechas son el 6 y el 21 de febrero.
 quickAnswer: En la edición de 2027, Francia juega dos partidos del Seis Naciones en el estadio nacional de Saint-Denis, el Stade de France. Son Francia-Gales, el sábado 6 de febrero a las 17:40, y Francia-Escocia, el domingo 21 de febrero a las 16:10. La taquilla oficial del estadio, stadefrance.com, vende las entradas. Desde el centro de París, la mayoría de los aficionados llega al estadio en RER.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Qué fechas tienen los partidos de Francia en el Stade de France durante el Seis Naciones de 2027?
     a: Francia juega contra Gales el sábado 6 de febrero de 2027 a las 17:40 y contra Escocia el domingo 21 de febrero de 2027 a las 16:10. Ambos partidos son en el Stade de France, en Saint-Denis, y las horas son las de Francia.
   - q: ¿Dónde se venden las entradas oficiales?
-    a: Las vende la taquilla oficial del estadio, stadefrance.com, y la web de Six Nations Rugby enlaza con los vendedores autorizados. Las entradas revendidas fuera de esos canales corren un riesgo real de no ser válidas; stadefrance.com tiene además un servicio oficial de intercambio de entradas.
+    a: Las vende la taquilla oficial del estadio, stadefrance.com, y la web de Six Nations Rugby enlaza con los vendedores autorizados. Para cualquiera de los dos partidos, cada asistente necesita su propia entrada, incluidos los bebés y los niños. Las entradas revendidas fuera de esos canales corren un riesgo real de no ser válidas; stadefrance.com tiene además un servicio oficial de intercambio de entradas.
   - q: ¿Cómo se llega al Stade de France desde el centro de París?
     a: En RER. La estación de La Plaine–Stade de France pertenece a la línea B y la de Stade de France–Saint-Denis, a la línea D. Las dos líneas paran en Gare du Nord. En la web del estadio figura el itinerario a pie desde cada estación.
   - q: ¿Está cubierto el estadio si llueve?

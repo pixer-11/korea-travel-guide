@@ -35,7 +35,7 @@ faq:
   - q: When and where is IU World Tour Manila?
     a: There are two concerts, on January 30 and January 31, 2027. Both are at the Philippine Sports Stadium in Ciudad de Victoria, Bocaue, Bulacan, and PULP Live World presents them.
   - q: Who handles tickets?
-    a: PULP Live World presents both shows and handles ticketing for them.
+    a: PULP Live World presents both shows, with tickets through pulptickets.com and SM Ticketmaster outlets.
   - q: How do people get to the Philippine Sports Stadium from Manila?
     a: Everyone goes by road on the North Luzon Expressway and exits at the Ciudad de Victoria interchange. No train serves the complex, so fans use chartered buses, Grab or private cars.
   - q: How long does the trip from Metro Manila take?
@@ -45,13 +45,14 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-16'
+updatedDate: '2026-12-31'
 ---
 
 ## Two nights in Bulacan
 
 IU, the South Korean singer and actress born Lee Ji-eun, plays two concerts in the Philippines on her 2027 world tour. They take place on January 30 and January 31, 2027, and both are at the Philippine Sports Stadium in Bulacan.
 
-PULP Live World presents the shows and handles ticketing for both nights. The Manila promoter is behind many of the country's large K-pop and international concerts.
+PULP Live World presents the shows, with tickets for both nights through pulptickets.com and SM Ticketmaster outlets. The Manila promoter is behind many of the country's large K-pop and international concerts.
 
 Her catalogue runs from "Good Day" and "Palette" to "Blueming" and "Love wins all". That spread is why the crowd mixes fans who have followed her since her 2008 debut with fans who found her through K-dramas such as *Hotel del Luna*.
 
@@ -59,7 +60,7 @@ Her catalogue runs from "Good Day" and "Palette" to "Blueming" and "Love wins al
 
 The venue is a football stadium. It sits in Ciudad de Victoria, a large complex straddling Bocaue and Santa Maria, right beside the Philippine Arena. That domed indoor arena was built by the Iglesia ni Cristo, and the two buildings share the same grounds and approach roads.
 
-At a stadium concert, the stage and floor sections go on the pitch and the grandstands rise on either side. The field has no roof, so the floor crowd stands under the night sky. January falls in Luzon's dry season, and evenings are usually the coolest of the year.
+At a stadium concert, the stage and floor sections go on the pitch and the grandstands rise on either side. The field has no roof, so the floor seats are under the night sky. Both concerts are all-seated. January falls in Luzon's dry season, and evenings are usually the coolest of the year.
 
 ## Getting from Manila to Bocaue
 

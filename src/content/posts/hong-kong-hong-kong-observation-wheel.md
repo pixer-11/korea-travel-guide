@@ -66,16 +66,16 @@ faq:
   - q: How long does the ride last?
     a: Allow 15 to 20 minutes. One ride takes you round two or three times.
   - q: What's the quietest time to visit?
-    a: Weekdays from 12pm to 10pm are calmer, and on weekends the window from 11am to 1pm sees fewer crowds than the afternoon rush.
+    a: Weekdays from noon to 9pm are calmer, and on weekends the window from 11am to 1pm sees fewer crowds than the afternoon rush. Last admission is 30 minutes before closing, normally 9:30pm from Monday to Thursday and 10:30pm from Friday to Sunday, on public holidays and on their eves.
   - q: When should I avoid going?
     a: Skip Saturday and Sunday between 1pm and 9pm. That's the busiest stretch, with the longest queues.
   - q: How do I get there by MTR?
-    a: Take Hong Kong Station (Tung Chung or Airport Express line), Exit A2, and follow signs to the Star Ferry Pier waterfront. It's a short walk from there.
+    a: Take the Tung Chung Line or Airport Express to Hong Kong Station, use Exit A2 and follow signs to the Star Ferry Pier waterfront. It's a short walk from there.
   - q: Is it worth combining with anything else nearby?
     a: Yes, it sits right by the Star Ferry Pier and Central Harbourfront, so a ferry crossing or a walk along the water fits easily before or after your ride.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-31'
 ---
 
 ## Why go
@@ -96,7 +96,7 @@ If you're coming from Kowloon, the Star Ferry from Tsim Sha Tsui drops you withi
 
 ## What to expect
 
-A ride takes 15 to 20 minutes and goes round two or three times, so you see the view from the top more than once.
+A ride takes 15 to 20 minutes and goes round two or three times, so you see the view from the top more than once. Children under 12 must ride with a guardian aged 15 or over.
 
 Cabins hold small groups, and on a clear evening you can pick out the IFC towers behind you, the Peak in silhouette, the Kowloon skyline across the harbour and ferries cutting white lines through the water. By night the skyline lights up in full, and the whole ride becomes a slow-motion light show.
 
@@ -104,11 +104,11 @@ There's a small garden and seating area around the base, useful if you're waitin
 
 ## When to go
 
-Sunset is the sweet spot, you get daylight views on the way up and city lights by the time you're heading back down.
+Sunset is the sweet spot. You get daylight views on the way up and city lights by the time you're heading back down.
 
 The nightly Symphony of Lights show ended on 18 November 2026, so there's no need to plan your ride around 8pm any more. The towers on both shores still light up after dark.
 
-Weekday hours run noon to 10pm; Friday through Sunday it opens earlier, at 11am, and stays open until 11pm. Crowds are thinner on weekdays from noon onward and on weekends from 11am to 1pm.
+The wheel opens from noon to 10pm Monday to Thursday and from 11am to 11pm Friday to Sunday, on public holidays and on their eves. Last admission is 30 minutes before closing. Crowds are thinner on weekdays from noon to 9pm and on weekends from 11am to 1pm.
 
 The one stretch to avoid is Saturday and Sunday afternoons between 1pm and 9pm, when queues stack up fastest.
 
@@ -118,7 +118,7 @@ This is a well-visited, high-traffic attraction, not a hidden find, so the real 
 
 - Go early on a weekend (right at 11am) or anytime on a weekday afternoon to skip the worst of the queue.
 - Buy tickets online in advance where possible; it saves a slow-moving counter line on busy afternoons.
-- Payment on-site is typically by card or mobile pay, cash isn't always the fastest option in Hong Kong now, and contactless is standard.
+- Payment on site is typically by card or mobile pay. Contactless is standard, and cash isn't always the fastest option.
 - Don't treat this as a long visit. Locals and regular visitors budget maybe 30–45 minutes total, ride included, then move on to the waterfront promenade or Star Ferry.
 - The tourist mistake is arriving at peak Saturday afternoon expecting a quick ride. That's exactly the 1pm–9pm window locals steer clear of.
 

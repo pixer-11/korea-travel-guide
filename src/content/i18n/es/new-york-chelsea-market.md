@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: new-york-chelsea-market
-srcHash: 'f3fc3707e00a'
+srcHash: '269bee25383e'
 title: 'Chelsea Market: Guía de viaje de Nueva York (4.6★)'
 description: 'Chelsea Market es una antigua fábrica de galletas del siglo XIX en la Novena Avenida de Manhattan, hoy convertida en un pasaje cubierto de puestos de comida, panaderías y pequeñas tiendas que ocupa toda una manzana entre las calles 15 y 16. 4.6★ (52,973 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: 'Chelsea Market es una antigua fábrica de galletas del siglo XIX en la Novena Avenida de Manhattan, hoy convertida en un pasaje cubierto de puestos de comida, panaderías y pequeñas tiendas que ocupa toda una manzana entre las calles 15 y 16. Abre todos los días de 7am a 10pm, y el momento más tranquilo para recorrerlo es cualquier mañana antes de la 1pm: los fines de semana se llena mucho entre la 1pm y las 7pm, así que conviene evitar esa franja o llegar después de la cena. Calcula una hora para ir picando de aquí y de allá, o dos si lo combinas con un paseo por la High Line, que empieza justo en la puerta.'
+quickAnswer: Chelsea Market es una antigua fábrica de galletas del siglo XIX en la Novena Avenida de Manhattan, hoy convertida en un pasaje cubierto de puestos de comida, panaderías y pequeñas tiendas que ocupa toda una manzana entre las calles 15 y 16. Abre todos los días de 7am a 10pm, y las horas más tranquilas de la mañana son de 7am a 9am entre semana y de 7am a 11am los fines de semana. Los fines de semana se llena mucho entre la 1pm y las 7pm, así que conviene evitar esa franja o llegar después de la cena. Calcula una hora para ir picando de aquí y de allá, o dos si lo combinas con un paseo por la High Line, que puedes empezar cerca del mercado.
 faq:
   - q: ¿Cuál es el horario de Chelsea Market?
     a: Abre todos los días de 7am a 10pm, sin diferencia entre los horarios de entre semana y de fin de semana, aunque algunos puestos individuales pueden cerrar antes.
   - q: ¿Cuándo es el momento más tranquilo para visitarlo?
-    a: Por las mañanas, cualquier día de la semana, antes de la 1pm. A partir de ahí la afluencia va en aumento, y los fines de semana entre la 1pm y las 7pm son la franja de más gente, así que conviene evitar llegar en ese horario si quieres tener espacio para curiosear.
+    a: Ve entre las 7am y las 9am entre semana o entre las 7am y las 11am los fines de semana. A partir de ahí la afluencia va en aumento, y los fines de semana entre la 1pm y las 7pm son la franja de más gente, así que conviene evitar llegar en ese horario si quieres tener espacio para curiosear.
   - q: ¿Cómo llego a Chelsea Market en metro?
     a: 'Tanto la línea A/C/E en la calle 14 como la estación de la Octava Avenida de la línea L quedan a unos 5 minutos a pie: toma la salida de la Octava Avenida y camina hacia el oeste y el norte. La parada de la calle 18 de la línea 1 también sirve.'
   - q: ¿Cuánto tiempo debo planear para la visita?
-    a: Con una hora basta para probar algo en varios puestos y curiosear las tiendas; calcula dos horas si lo combinas con un paseo por la High Line, que empieza justo enfrente.
+    a: Con una hora basta para probar algo en varios puestos y curiosear las tiendas. Calcula dos horas si lo combinas con un paseo por la High Line, a la que puedes acceder cerca del mercado.
   - q: ¿Chelsea Market es bueno para una comida sentado o solo para picar algo?
     a: 'Está pensado para ir picando más que para una sola comida sentado: la mayoría de los visitantes combina platos pequeños de dos o tres puestos y come en las mesas comunales compartidas del pasillo.'
 ---
@@ -28,19 +28,19 @@ Las vigas de acero todavía llevan estampada la vieja señalización de la fábr
 
 El pasillo principal recorre toda una manzana, y aquí se va picando más que "cenando": un roll de langosta en un puesto, una porción de burrata fresca en otro, una cuña de babka en el mostrador de una panadería unos pasos más allá. Los Tacos No. 1 reúne siempre una cola constante por su al pastor, y Lobster Place funciona a la vez como barra de marisco crudo y como pescadería completa donde se puede comprar salmón para cocinar en casa.
 
-Sarabeth's Bakery, Chelsea Market Baskets (una tienda de cestas de regalo repleta de productos de despensa hechos en Nueva York) y Bowery Kitchen Supplies, para quien busque menaje de cocina de verdad, forman parte del mismo recorrido sin prisas. Parte de la señalización original de la fábrica sigue atornillada a las columnas, y algunas piezas de hierro forjado y antiguas puertas de montacargas se conservan como decoración funcional y no como piezas de museo.
+Chelsea Market Baskets, una tienda de cestas de regalo repleta de productos de despensa hechos en Nueva York, forma parte del mismo recorrido sin prisas. Parte de la señalización original de la fábrica sigue atornillada a las columnas, y algunas piezas de hierro forjado y antiguas puertas de montacargas se conservan como decoración funcional y no como piezas de museo.
 
 ## Cómo llegar
 
 El mercado está en el 75 de la Novena Avenida (9th Ave), entre las calles 15 y 16, en el límite entre el Meatpacking District y West Chelsea. Tanto la estación de la calle 14 de la línea A/C/E como la de la Octava Avenida de la línea L dejan a unos cinco minutos a pie: toma la salida de la Octava Avenida y camina hacia el oeste y el norte.
 
-La parada de la calle 18 de la línea 1, en el West Side, también sirve, aunque queda un poco más lejos. Si ya estás recorriendo la High Line, la entrada sur del parque queda prácticamente enfrente, así que la visita al mercado encaja de forma natural en el mismo paseo en lugar de requerir un viaje aparte.
+La parada de la calle 18 de la línea 1, en el West Side, también sirve, aunque queda un poco más lejos. Si ya estás recorriendo la High Line, hay un acceso cerca del mercado, así que puedes incluir la visita en el mismo paseo sin tener que hacer un viaje aparte.
 
 ## Cuándo ir
 
-La afluencia se mantiene bastante estable a lo largo de toda la semana, así que la verdadera variable no es el día, sino la hora. Los fines de semana entre la 1pm y las 7pm son cuando el pasillo se congestiona, cochecitos incluidos, así que si quieres ver de verdad los puestos en lugar de simplemente pasar entre la gente, conviene llegar antes de la 1pm o pasarte por la tarde-noche, una vez que baja el ajetreo de la cena.
+Las horas de mayor afluencia varían entre los días laborables y los fines de semana, pero a primera hora de la mañana y a última hora de la noche hay menos gente todos los días. Los fines de semana entre la 1pm y las 7pm son cuando el pasillo se congestiona, cochecitos incluidos, así que si quieres ver de verdad los puestos en lugar de simplemente pasar entre la gente, conviene llegar antes de la 1pm o pasarte por la tarde-noche, una vez que baja el ajetreo de la cena.
 
-Las mañanas entre semana tienen esa misma calma y suelen ser el momento más tranquilo de todos, con los puestos aún montándose y bastante sitio libre en los mostradores.
+Entre semana, procura ir de 7am a 9am, cuando los vendedores todavía están montando sus puestos y hay bastante sitio libre en los mostradores.
 
 ## Cómo visitarlo como un local
 
@@ -50,4 +50,4 @@ Las propinas siguen las normas habituales de este tipo de puestos: uno o dos dó
 
 ## Qué combinar cerca
 
-Además de la entrada sur de la High Line justo enfrente, el Whitney Museum se encuentra a pocas manzanas al sur, en el inicio del propio sendero, y las zonas con más galerías del distrito de arte de West Chelsea se extienden hacia el norte desde aquí. Todo esto convierte al mercado en un punto medio natural para una tarde que combine comida, paseo y arte sin apenas tener que desandar el camino.
+El Whitney Museum se encuentra a pocas manzanas al sur, cerca de la entrada sur de la High Line, en Gansevoort Street, y las zonas con más galerías del distrito de arte de West Chelsea se extienden hacia el norte desde aquí. Todo esto convierte al mercado en un punto medio natural para una tarde que combine comida, paseo y arte sin apenas tener que desandar el camino.

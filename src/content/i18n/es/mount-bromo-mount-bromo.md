@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: mount-bromo-mount-bromo
-srcHash: '0766b7c9ce60'
+srcHash: '536fac146ed0'
 title: 'Monte Bromo: guía de viaje (4.7★)'
-description: En el Parque Nacional de Bromo Tengger Semeru, en Java Oriental, se alza el monte Bromo, un volcán activo. Con una valoración de 4.7★ en 13,823 reseñas, repasamos las opiniones de los visitantes, los horarios y algunos consejos prácticos.
+description: En el Parque Nacional de Bromo Tengger Semeru, en Java Oriental, se alza el monte Bromo, un volcán activo.
 quickAnswer: 'El monte Bromo es un volcán activo situado en el Parque Nacional de Bromo Tengger Semeru, en Java Oriental. La mayoría de los viajeros se aloja en Cemoro Lawang, una aldea asomada al borde de la caldera por el lado de Probolinggo. La excursión clásica empieza antes del alba: un todoterreno lleva al mirador de Penanjakan para ver amanecer y, después, se cruza el Mar de Arena. La escalera que sube al cráter está cerrada por ahora: desde la erupción del 5 de noviembre de 2026 nadie puede acercarse a menos de 1 km. Entre mayo y octubre, aproximadamente, la estación seca ofrece más posibilidades de cielo despejado. Antes de ir, consulte siempre el nivel de alerta vigente del volcán.'
 faq:
   - q: ¿Cuál es el mejor lugar para alojarse si se quiere visitar el monte Bromo?
@@ -37,13 +37,13 @@ Con la primera luz, el paisaje se va revelando por capas:
 
 No se trata de ningún secreto: cientos de personas abarrotan las plataformas. Si quiere un hueco junto a la barandilla, llegue pronto. En los miradores más bajos suele haber menos apreturas que en la plataforma principal.
 
-## Por el Mar de Arena hasta el borde del cráter
+## A través del Mar de Arena
 
 A continuación toca descender. El fondo de la caldera recibe el nombre de Lautan Pasir, es decir, Mar de Arena, y los todoterrenos lo atraviesan levantando polvo en dirección a la base del Bromo. En pleno centro se levanta Pura Luhur Poten, un templo hindú de piedra oscura que pertenece al pueblo tengger y cuyas puertas destacan con crudeza sobre tanto gris.
 
 **El cráter está cerrado por ahora.** El Bromo entró en erupción el 5 de noviembre de 2026. Mientras la alerta siga en el nivel II (Waspada), el parque no deja que nadie se acerque a menos de 1 km del cráter. Unas señales sobre el terreno marcan hasta dónde se puede llegar, y la escalera queda más allá.
 
-Cuando se levante la restricción, desde el aparcamiento hay que subir a pie por una cuesta de ceniza blanda hasta una escalera de hormigón de unos 250 peldaños que conduce al borde del cráter. Es precisamente esta escalera lo que destaca la descripción oficial del parque. Arriba, un reborde estrecho se asoma directamente sobre una boca agitada y sulfurosa. En algunos tramos no hay una barandilla en condiciones, así que manténgase alejado del filo.
+Cuando se levante la restricción, desde el aparcamiento hay que subir a pie por una cuesta de ceniza blanda hasta una escalera de hormigón de unos 250 peldaños que conduce al borde del cráter. Arriba, un reborde estrecho se asoma directamente sobre una boca agitada y sulfurosa. En algunos tramos no hay una barandilla en condiciones, así que manténgase alejado del filo.
 
 Muchos paquetes en todoterreno incluyen también las Arenas Susurrantes (Pasir Berbisik) y la sabana verde del lado sur de la caldera, a la que apodan colina de los Teletubbies (Teletubbies Hill). Para completar todo el recorrido, calcule casi una mañana entera.
 
@@ -57,9 +57,9 @@ Si puede, pase la noche en la zona. Las excursiones de ida y vuelta desde Suraba
 
 ## Caballos, todoterrenos y costumbres tengger
 
-En el aparcamiento de los todoterrenos esperan hombres tengger con sarong y gorro de lana, acompañados de sus ponis, que ofrecen llevar a los visitantes por la arena hasta el pie de la escalera. Antes de montar, acuerde el precio y aclare si el trayecto es solo de ida o de ida y vuelta. Pague en efectivo y en rupias, porque aquí no hay datáfonos.
+En el aparcamiento de los todoterrenos esperan hombres tengger con sarong y gorro de lana, acompañados de sus ponis. Cuando se levante la restricción de acceso, podrá cruzar la arena en poni hasta el pie de la escalera. Antes de montar, acuerde el precio y aclare si el trayecto es solo de ida o de ida y vuelta. Pague en efectivo y en rupias, porque aquí no hay datáfonos.
 
-Los todoterrenos se alquilan enteros, de modo que es frecuente que los viajeros se agrupen en su casa de huéspedes para compartir uno. La entrada al parque se paga aparte del todoterreno. Consulte en los canales oficiales del parque nacional cómo se venden actualmente las entradas.
+Los todoterrenos se alquilan enteros, de modo que es frecuente que los viajeros se agrupen en su casa de huéspedes para compartir uno. La entrada al parque se paga aparte del todoterreno. Debe comprar la entrada al parque por internet en bromotenggersemeru.id y presentar el comprobante de compra en el acceso. El número de visitantes es limitado.
 
 Para los tengger, el cráter es un lugar sagrado. Durante la festividad de Yadnya Kasada, los fieles suben hasta el borde y arrojan a la boca del volcán ofrendas de cosechas, flores y ganado. Durante esos días el parque cierra la caldera a los turistas. En 2026 estuvo cerrada del 30 de mayo al 2 de junio, y la fecha cambia cada año.
 

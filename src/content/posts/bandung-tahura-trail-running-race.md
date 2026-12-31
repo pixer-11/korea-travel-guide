@@ -23,12 +23,12 @@ gallery: []
 tags:
   - bandung
   - event
-quickAnswer: The Tahura Trail Running Race dates for the 12th edition are January 30-31, 2027, and the venue is Taman Hutan Raya Ir. H. Djuanda in Dago Pakar, north Bandung. Distances run from 6 km up to 42 km. Registration and tickets go through the race organiser, which publishes entry links and category details on its official channels.
+quickAnswer: The Tahura Trail Running Race dates for the 12th edition are January 30-31, 2027, and the venue is Taman Hutan Raya Ir. H. Djuanda in Dago Pakar, north Bandung. Distances run from 6 km up to 42 km. Runners must register through trailruntahura.com.
 faq:
   - q: When is the Tahura Trail Running Race 2027?
     a: The 12th edition's dates are January 30-31, 2027, at Taman Hutan Raya Ir. H. Djuanda in Bandung.
   - q: What distances are offered?
-    a: Categories range from 6 km up to 42 km. The organiser's official channels list the full set of categories and start times.
+    a: Categories range from 6 km up to 42 km. On Saturday, January 30, the 42K starts at 5:30am and the 10K at 6:30am. On Sunday, January 31, the 25K starts at 6am, the 17K at 6:30am and the family 6K at 7am.
   - q: Where exactly is the venue?
     a: Taman Hutan Raya Ir. H. Djuanda (Tahura) is a forest park in Dago Pakar, north Bandung. Its main entrance is at the top of Jalan Ir. H. Juanda, and the park stretches north toward Maribaya and Lembang.
   - q: What are trail conditions like in late January?
@@ -39,6 +39,7 @@ aiGenerated: true
 draft: false
 eventOffers:
   url: https://trailruntahura.com/?lang=en
+updatedDate: '2026-12-31'
 ---
 
 ## A race run under the pines
@@ -51,9 +52,9 @@ The Tahura Trail Running Race uses that terrain. Expect dirt paths, roots, stone
 
 The dates are January 30-31, 2027, across two days. This is the 12th edition, so the race has a long run of earlier years behind it and a returning trail community.
 
-The distance menu spans 6 km at the short end to 42 km at the long end. That range lets a first-time trail runner and a seasoned ultra-curious marathoner share the same weekend.
+Distances range from a family 6K to 42 km. The 6K is exclusively for immediate-family teams of two adults and two children aged 2–15. That range lets a first-time trail runner and a seasoned ultra-curious marathoner share the same weekend.
 
-The organiser publishes the category list, start times and registration links on its official channels. Bib collection and race-day logistics come from the same source.
+Runners must register through trailruntahura.com and submit a medical certificate to activate their bib. The 17K, 25K and 42K require qualifying race results from the 12 months before registration, with a finish of at least 21 km required for the 42K. Bib collection and race-day logistics come from the same source.
 
 ## Taman Hutan Raya Ir. H. Djuanda as a course
 
@@ -66,7 +67,7 @@ Inside, the trails pass landmarks that day visitors know well:
 - **Curug Omas**, a waterfall in the river gorge
 - **Maribaya**, the hot-spring area at the park's northern end, toward Lembang
 
-Late January falls in West Java's rainy season. Afternoon downpours are common, and trails in Tahura turn slick with red-brown mud. Runners usually pick shoes with real grip and carry a light shell.
+Late January falls in West Java's rainy season. Afternoon downpours are common, and trails in Tahura turn slick with red-brown mud. Runners usually pick shoes with real grip and carry a light shell. Anyone missing the mandatory kit is disqualified.
 
 ## Getting up to Dago Pakar
 

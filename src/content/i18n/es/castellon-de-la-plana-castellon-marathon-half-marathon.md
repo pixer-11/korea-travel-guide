@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: castellon-de-la-plana-castellon-marathon-half-marathon
-srcHash: 'd18152d7dab0'
+srcHash: '21ca8121dda2'
 title: 'Maratón y Medio Maratón de Castellón: fechas, inscripciones y recorrido (Castellón de la Plana)'
 description: En Castellón de la Plana, el Maratón y el Medio Maratón se disputan en dos jornadas distintas. El Medio Maratón es el domingo 31 de enero de 2027, y la Marató bp Castelló, junto con el 10K FACSA, el domingo 14 de febrero de 2027.
 quickAnswer: En Castellón de la Plana, el Maratón y el Medio Maratón se disputan en dos jornadas distintas. El Medio Maratón es el domingo 31 de enero de 2027, y la Marató bp Castelló, junto con el 10K FACSA, el domingo 14 de febrero de 2027. El Medio Maratón sale del Parque Ribalta y el Maratón, de la Avenida Vila-real, con meta en el parque en ambos casos. El público no necesita entrada, mientras que los corredores deben inscribirse a través de la organización.
@@ -26,7 +26,7 @@ Cada prueba lleva el nombre de su patrocinador: bp en el caso del maratón y FAC
 
 ## Las salidas y la meta en el Parque Ribalta
 
-El Medio Maratón sale del Parque Ribalta y el Maratón, de la Avenida Vila-real. La meta se encuentra en el Parque Ribalta, el parque urbano decimonónico de Castellón. Tras tantos kilómetros de asfalto, sus paseos sombreados, sus estatuas y su templete de música ofrecen a quienes terminan un espacio verde y recogido donde recuperarse.
+La salida del Medio Maratón es en el Parque Ribalta y la del Maratón, en la Avenida Vila-real, a partir de las 9:17, después del 10K. La meta se encuentra en el Parque Ribalta, el parque urbano decimonónico de Castellón. Tras tantos kilómetros de asfalto, sus paseos sombreados, sus estatuas y su templete de música ofrecen a quienes terminan un espacio verde y recogido donde recuperarse.
 
 La llanura litoral de esta zona es prácticamente plana, por lo que muchos corredores eligen Castellón para intentar batir su marca personal. Además, en pleno invierno este tramo de la costa mediterránea suele ser más templado que frío, algo que favorece las distancias largas.
 
@@ -46,8 +46,8 @@ Lo más común es pasar una o dos noches en el centro para poder ir andando a la
 Animar no cuesta nada. El público se reúne en el Parque Ribalta para la salida del Medio Maratón, en la Avenida Vila-real para la del Maratón y junto a la verja del parque para recibir a los corredores en meta. En castellano se grita *¡Ánimo!*, y en valenciano, *Vinga!* o *Som-hi!*; los corredores agradecen oírlo en la lengua local.
 
 Así suele funcionar el fin de semana:
-- **Participación:** los corredores se inscriben como participantes; no compran entrada. La Unió Atlètica de Castelló organiza el medio maratón, y las cuotas y los tiempos de corte figuran en la página oficial de inscripción de cada prueba.
-- **Dorsales:** lo habitual es recoger el dorsal y el chip en la entrega previa a la carrera, no el mismo día por la mañana.
+- **Participación:** los corredores se inscriben como participantes; no compran entrada. La Unió Atlètica de Castelló organiza el medio maratón y las normas sobre los tiempos de corte figuran en la página oficial de inscripción de cada prueba. Los participantes en el maratón deben cumplir los 18 años antes del 14 de febrero de 2027.
+- **Dorsales:** los participantes en el maratón deben recoger el dorsal en la Sala El Grau el 12 de febrero de 17:00 a 20:00 o el 13 de febrero de 10:00 a 14:00 o de 16:00 a 20:00. No hay entrega de dorsales el día de la carrera.
 - **Comidas:** en España se almuerza hacia las 14:00. Quien busque reponer fuerzas después de cruzar la meta verá que los restaurantes se llenan tarde, no a mediodía.
 - **Platos típicos:** en El Grau merece la pena pedir *arròs a banda* u otros arroces, y en el centro, un café con *coca*.
 - **Pago:** en los bares de Castellón se aceptan de forma generalizada la tarjeta y el pago sin contacto. La propina se limita a dejar algo de calderilla, no un porcentaje.

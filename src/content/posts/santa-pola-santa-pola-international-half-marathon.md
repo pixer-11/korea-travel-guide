@@ -26,17 +26,18 @@ tags:
 quickAnswer: The 35th Santa Pola International Half Marathon is dated Sunday, January 24, 2027, with the start at 10:30 on Avenida Fernando Pérez Ojeda in Santa Pola, on the Alicante coast. A 10K is on the schedule the day before, January 23, 2027. Registration, bib collection details and race rules sit with the organiser on the race's official website.
 faq:
   - q: When is the 2027 Santa Pola International Half Marathon?
-    a: The 35th edition is dated Sunday, January 24, 2027, with the start at 10:30. The schedule lists a 10K race on Saturday, January 23, 2027.
+    a: The 35th edition is on Sunday, January 24, 2027, with the start at 10:30am. The 10K is at 5pm on Saturday, January 23, 2027.
   - q: Where does the race start?
     a: The start is on Avenida/Calle Fernando Pérez Ojeda in Santa Pola, in the province of Alicante. Surrounding streets close to traffic on race morning, so drivers usually park further out and walk in.
   - q: How do I get to Santa Pola from the airport?
     a: Alicante-Elche Miguel Hernández Airport is a short drive away, and taxis are the quickest option. Santa Pola has no train station, but intercity buses connect it with Alicante and Elche.
   - q: Where are registration and entry details published?
-    a: The organiser publishes the regulations, entry categories, prices and registration links on the race's official website. Bib collection details are there too.
+    a: The organiser publishes the regulations, entry categories and registration links on the race's official website. Registration for both races closes at 11:59pm on January 18, 2027, or earlier if places fill up. Runners must be at least 18 on the day of their race.
   - q: What is there to do nearby after the race?
     a: Options include the 16th-century Castillo-Fortaleza in town, a boat to Tabarca island from the port, flamingo-watching at the Salinas de Santa Pola natural park, and the lighthouse at Cabo de Santa Pola.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## A January morning on the Costa Blanca
@@ -49,11 +50,11 @@ This is the 35th edition of the Medio Maratón Internacional Villa de Santa Pola
 
 There are two races across one weekend.
 
-- **10K:** Saturday, January 23, 2027
-- **Half marathon (21.097 km):** Sunday, January 24, 2027, start at 10:30
+- **10K:** Saturday, January 23, 2027, start at 5pm, course closes at 6:15pm
+- **Half marathon (21.097 km):** Sunday, January 24, 2027, start at 10:30am, course closes at 1:15pm
 - **Start area:** Avenida/Calle Fernando Pérez Ojeda, Santa Pola
 
-The organiser publishes the regulations, entry categories and registration links on the race's official website. Prices are posted there too, along with how bib pick-up works. Many runners pair the Saturday 10K for a partner or friend with their own Sunday half, which makes the trip a two-day stay.
+The organiser publishes the regulations, entry categories and registration links on the race's official website. Runners must be at least 18 on the day of their race. Registration closes at 11:59pm on January 18, 2027, or earlier if places fill up. Many runners pair the Saturday 10K for a partner or friend with their own Sunday half, which makes the trip a two-day stay.
 
 ## Getting to the start line
 
@@ -76,7 +77,7 @@ Tabarca makes a gentle recovery outing on the Monday. Boat schedules are reduced
 
 A few local habits make the weekend smoother.
 
-The bib is the *dorsal*, and bib collection is *recogida de dorsales*. Aid stations on the course are *avituallamientos*. Spanish race-day signage uses these words, and runners hunting for their number usually look for them on the signs.
+The bib is the *dorsal*, and bib collection is *recogida de dorsales*. It is beside the Castillo-Fortaleza on Friday, January 22, from 5pm to 8:30pm and on Saturday, January 23, from 10am to 8pm, with official photo ID. Collecting for someone else takes a signed authorisation with their ID or passport attached. Aid stations on the course are *avituallamientos*. Spanish race-day signage uses these words, and runners hunting for their number usually look for them on the signs.
 
 Runners usually reach the start area well before 10:30 to warm up and find their pen. Pens are organised by expected finish time, and the front ones are packed with fast club athletes. Spectators tend to gather near the start and finish on Pérez Ojeda, where the crowd is thickest.
 

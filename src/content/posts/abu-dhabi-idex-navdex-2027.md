@@ -30,7 +30,7 @@ tags:
 quickAnswer: IDEX & NAVDEX 2027, the International Defence Exhibition and Naval Defence Exhibition, has the dates January 25-29, 2027, at ADNEC Centre Abu Dhabi. The organiser publishes registration, tickets and the schedule on idexuae.ae. The five days run Monday to Friday. Most attendees stay in the hotels around ADNEC and Capital Gate.
 faq:
   - q: When and where is IDEX & NAVDEX 2027?
-    a: The dates are January 25-29, 2027, Monday to Friday. The venue for both IDEX and NAVDEX is ADNEC Centre Abu Dhabi, the exhibition complex beside the Capital Gate tower.
+    a: The dates are January 25-29, 2027, Monday to Friday. Both exhibitions open from 9am to 5pm each day. The venue for both IDEX and NAVDEX is ADNEC Centre Abu Dhabi, the exhibition complex beside the Capital Gate tower.
   - q: Can the general public attend IDEX?
     a: IDEX is a trade exhibition aimed at defence professionals, government delegations and media. The organiser publishes visitor categories, registration and ticket links on idexuae.ae.
   - q: How do I get to ADNEC Centre Abu Dhabi?
@@ -41,11 +41,12 @@ faq:
     a: Exhibitors and delegations often stay for all five days. Visitors with a focused list of stands usually cover the halls and the NAVDEX waterfront in two or three days.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## Five days of hardware on the Gulf
 
-Two shows share one ticket and one site. IDEX covers land, air and defence technology. NAVDEX covers the naval side. The dates for both are January 25-29, 2027, Monday through Friday.
+Two shows share one ticket and one site. IDEX covers land, air and defence technology. NAVDEX covers the naval side. The dates for both are January 25-29, 2027, Monday through Friday, with opening hours from 9am to 5pm each day.
 
 IDEX first opened in 1993 and is held every other year. It has become one of the largest defence trade shows in the Middle East. Halls fill with national pavilions, armoured vehicles parked on the carpet, missile mock-ups and drone systems under spotlights. NAVDEX adds working vessels berthed on the water beside the halls, where delegations go aboard.
 
@@ -53,7 +54,7 @@ IDEX first opened in 1993 and is held every other year. It has become one of the
 
 ADNEC Centre Abu Dhabi is the venue for all five days. It is the city's main exhibition complex, on the mainland between downtown and the airport. Look for Capital Gate, the tower that leans sharply to one side. It stands on the same site and is the landmark most taxi drivers know.
 
-Inside, numbered halls connect along a long central concourse. Visitors move between national pavilions on foot and cover a lot of ground in a day. NAVDEX uses the waterfront beside the complex, so the naval exhibits sit outdoors. Late January in Abu Dhabi is mild and dry, the most comfortable stretch of the year for being outside.
+Inside, numbered halls connect along a long central concourse. Visitors move between national pavilions on foot and cover a lot of ground in a day. NAVDEX uses both ADNEC's Marina Hall and the waterfront beside the complex. Late January in Abu Dhabi is mild and dry, the most comfortable stretch of the year for being outside.
 
 ## Registration, access and getting there
 

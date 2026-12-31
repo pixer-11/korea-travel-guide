@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: nagasaki-nagasaki-lantern-festival
-srcHash: 'e78046669fb8'
+srcHash: '9379316e2c2a'
 title: 'Festival de las Linternas de Nagasaki: fechas, entradas y sede (Nagasaki)'
 description: Las fechas del Festival de las Linternas de Nagasaki 2027 son del 5 al 21 de febrero. El escenario principal está en el parque Minato, junto al barrio chino de Shinchi, y hay más montajes en el parque Central y por todo el centro de Nagasaki.
 quickAnswer: Las fechas del Festival de las Linternas de Nagasaki 2027 son del 5 al 21 de febrero. El escenario principal está en el parque Minato (Minato Park), junto al barrio chino de Shinchi (Shinchi Chinatown), y hay más montajes en el parque Central (Central Park) y por todo el centro de Nagasaki. Las decoraciones callejeras están al aire libre y pueden recorrerse sin entrada. La parada de tranvía más cercana a la sede principal es Shinchi Chinatown.
@@ -9,13 +9,13 @@ faq:
   - q: ¿Cuándo es el Festival de las Linternas de Nagasaki 2027?
     a: Las fechas de la edición de 2027 son del viernes 5 al domingo 21 de febrero de 2027, es decir, 17 días en total.
   - q: ¿Hace falta entrada para el Festival de las Linternas de Nagasaki?
-    a: Para casi nada. Las calles iluminadas del barrio chino de Shinchi, el río Nakashima y las decoraciones de los parques están al aire libre y se recorren gratis. El programa de escenarios y desfiles aparece en la web oficial del festival, que gestiona el área de turismo del Ayuntamiento de Nagasaki.
+    a: Para casi nada. Puedes pasear sin entrada por las calles de linternas del barrio chino de Shinchi, a orillas del río Nakashima y entre la mayoría de las decoraciones de los parques. Para la exposición especial junto al escenario de piedra del parque Minato hace falta entrada de 17:00 a 22:00 entre semana y de 10:00 a 22:00 los fines de semana y festivos, salvo para los niños en edad preescolar. El área de turismo del Ayuntamiento de Nagasaki publica el programa de actuaciones y desfiles en la web oficial del festival.
   - q: ¿Cómo se llega a la sede principal?
     a: El escenario principal está en el parque Minato, al que se llega en tranvía desde cualquier punto del centro. La parada más cercana es Shinchi Chinatown.
   - q: ¿Cuál es el mejor momento para ver las linternas?
-    a: Al anochecer, cuando se encienden. Entre semana hay menos gente que los fines de semana, cuando el Desfile del Emperador y la procesión de Mazu suelen atraer a las mayores multitudes.
+    a: El mejor momento es después del anochecer. La hora habitual de encendido en el barrio chino de Shinchi y en Hamanmachi es el mediodía y en el parque Central, las 17:00. En el barrio chino y el parque Central, la hora de apagado es a las 22:00. En ambos lugares, el encendido del 5 de febrero es a las 18:00 y el apagado del 21 de febrero, a las 21:00. Entre semana hay menos gente que los fines de semana, cuando el Desfile del Emperador y la procesión de Mazu suelen atraer a las mayores multitudes.
   - q: ¿Cuánto tiempo conviene dedicar al festival?
-    a: Con una tarde completa da tiempo a recorrer el barrio chino de Shinchi, el parque Minato y el paseo junto al río hasta Meganebashi. Una segunda tarde, o una visita en fin de semana, permite sumar los desfiles y los espectáculos del parque Central.
+    a: Con una tarde completa da tiempo a recorrer el barrio chino de Shinchi, el parque Minato y el paseo junto al río hasta Meganebashi. Una segunda visita deja tiempo para disfrutar de los espectáculos del parque Central. Las fechas del Desfile del Emperador son el 13 y el 20 de febrero, y las de la procesión de Mazu, el 7 y el 14 de febrero.
 ---
 
 ## Seda roja sobre Shinchi
@@ -26,7 +26,7 @@ El festival nació como la celebración del Año Nuevo chino de la comunidad chi
 
 ## Fechas y sedes de 2027
 
-La edición de 2027 dura 17 días: sus fechas son del viernes 5 al domingo 21 de febrero de 2027. Da tiempo, por tanto, a disfrutar de dos fines de semana completos y de los días laborables entre ambos.
+La edición de 2027 dura 17 días: sus fechas son del viernes 5 al domingo 21 de febrero de 2027. El calendario abarca tres fines de semana completos y los días laborables intermedios.
 
 Las sedes son el barrio chino de Shinchi y el parque Minato (Minato Park), el parque Central (Central Park) y otros puntos del centro de la ciudad. En el parque Minato se encuentra el escenario principal, donde tienen lugar la mayoría de las actuaciones y se alzan las esculturas de linternas más grandes.
 
@@ -39,7 +39,7 @@ Las decoraciones suelen ir mucho más allá de estos dos parques. Merece la pena
 
 ## Entradas y acceso libre
 
-La mayor parte del festival no requiere entrada. Las calles de linternas, el río y las decoraciones de los parques están al aire libre, así que se puede pasear por ellos a cualquier hora, sin puertas ni tornos de por medio.
+La mayor parte del festival no requiere entrada. Las calles de linternas, las orillas del río y la mayoría de las decoraciones de los parques están al aire libre y se recorren sin entrada. Para la exposición especial junto al escenario de piedra del parque Minato hace falta entrada de 17:00 a 22:00 entre semana y de 10:00 a 22:00 los fines de semana y festivos, salvo para los niños en edad preescolar.
 
 El control de multitudes se concentra en las tardes de mayor afluencia, sobre todo los fines de semana, cuando la policía y el personal de organización a veces imponen un único sentido de circulación en los callejones del barrio chino. En cada edición, la oficina de turismo del Ayuntamiento de Nagasaki publica en la web oficial del festival el programa de los escenarios y los horarios de los desfiles. Esa web es también la referencia para cualquier actividad con asiento o de pago.
 
@@ -77,7 +77,7 @@ Los fines de semana del festival, los restaurantes con mesa se llenan a la hora 
 
 ## Cómo moverse entre la multitud
 
-Las linternas se encienden al anochecer, y es entonces cuando llega la mayoría del público. De día hay más tranquilidad, pero se pierde lo esencial, porque el color solo luce contra el cielo oscuro. Muchos visitantes recorren primero el barrio chino y luego siguen el río hasta Meganebashi, donde las linternas amarillas se reflejan en el agua.
+La mayoría del público llega al anochecer, aunque la hora habitual de encendido en el barrio chino de Shinchi y en Hamanmachi es el mediodía y en el parque Central, las 17:00. En el barrio chino y el parque Central, la iluminación se mantiene hasta las 22:00, con el encendido a las 18:00 el 5 de febrero y el apagado a las 21:00 el 21 de febrero. De día hay más tranquilidad, pero se pierde lo esencial, porque el color solo luce contra el cielo oscuro. Muchos visitantes recorren primero el barrio chino y luego siguen el río hasta Meganebashi, donde las linternas amarillas se reflejan en el agua.
 
 Algunas costumbres ayudan a que la tarde transcurra sin contratiempos:
 

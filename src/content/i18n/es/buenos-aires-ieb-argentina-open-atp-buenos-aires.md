@@ -1,28 +1,28 @@
 ---
 lang: es
 slug: buenos-aires-ieb-argentina-open-atp-buenos-aires
-srcHash: '3c3fd30c0d41'
+srcHash: 'd3d3544c1c67'
 title: 'IEB+ Argentina Open (ATP de Buenos Aires): fechas, entradas y sede (Buenos Aires)'
 description: El IEB+ Argentina Open (ATP de Buenos Aires) es un torneo ATP 250 sobre tierra batida que se disputa del 6 al 14 de febrero de 2027 en el Buenos Aires Lawn Tennis Club, en Palermo. Las entradas se venden por sesión en Ticketek.
-quickAnswer: El IEB+ Argentina Open (ATP de Buenos Aires) es un torneo ATP 250 sobre tierra batida que se disputa del 6 al 14 de febrero de 2027 en el Buenos Aires Lawn Tennis Club, en el barrio de Palermo. El Estadio Guillermo Vilas es su pista principal y las entradas se venden por sesión en Ticketek. Según diversas informaciones, la de 2027 es la última edición sobre tierra batida, ya que en 2028 el torneo pasa a pista dura.
+quickAnswer: El IEB+ Argentina Open (ATP de Buenos Aires) es un torneo ATP 250 sobre tierra batida que se disputa del 6 al 14 de febrero de 2027 en el Buenos Aires Lawn Tennis Club, en el barrio de Palermo. El Estadio Guillermo Vilas es su pista principal y las entradas se venden por sesión en Ticketek. La edición de 2027 es íntegramente sobre tierra batida, desde la fase previa hasta las finales de individuales y dobles.
 faq:
   - q: ¿Cuándo es el IEB+ Argentina Open 2027?
     a: Del 6 al 14 de febrero de 2027. La fase previa ocupa el primer fin de semana y el cuadro principal se juega durante la semana siguiente, hasta las finales del último fin de semana. La organización publica el orden de juego de cada jornada en la web oficial del torneo.
   - q: ¿Dónde se juega el torneo y cómo se llega?
     a: La sede es el Buenos Aires Lawn Tennis Club, en Palermo, y la pista principal es el Estadio Guillermo Vilas. La mayoría de los aficionados toma la Línea D del Subte hasta la estación Olleros y camina unos 15 minutos hacia el este. Otros llegan en taxi o con aplicaciones de transporte.
   - q: ¿De verdad 2027 es la última edición sobre tierra batida?
-    a: Según diversas informaciones, 2027 es la última edición sobre tierra batida y en 2028 el torneo pasa a pista dura. Este febrero es, por tanto, la última oportunidad de ver el torneo sobre el tradicional polvo de ladrillo argentino.
+    a: La edición de 2027 es sobre el tradicional polvo de ladrillo argentino.
   - q: ¿Qué días son mejores para ver a los jugadores de cerca?
     a: En los días de la fase previa y en las primeras rondas del cuadro principal suele haber menos público y se juegan partidos en las pistas exteriores, donde se puede seguir el juego a pocos metros. Las entradas más difíciles de conseguir son las de las finales del fin de semana.
   - q: ¿Qué conviene llevar a una sesión de día?
-    a: En Buenos Aires, febrero es pleno verano, y la mayoría de las gradas están expuestas al sol. Los asiduos llevan sombrero, protector solar y agua. En toda la ciudad se acepta de forma generalizada el pago con tarjeta y con códigos QR.
+    a: En Buenos Aires, febrero es pleno verano, y la mayoría de las gradas están expuestas al sol. Los asiduos llevan sombrero, protector solar y agua en una botella térmica o en un termo para el mate. En toda la ciudad se acepta de forma generalizada el pago con tarjeta y con códigos QR.
 ---
 
-El polvo rojo acaba en los cordones de los jugadores, de los recogepelotas y de cualquiera que se siente en las primeras filas. Las pistas del IEB+ Argentina Open son de ladrillo molido, lo que en Argentina se conoce como *polvo de ladrillo*. Esa superficie ha marcado la identidad del torneo durante décadas y, según diversas informaciones, la edición de 2027 es la última que se juega sobre ella.
+El polvo rojo acaba en los cordones de los jugadores, de los recogepelotas y de cualquiera que se siente en las primeras filas. Las pistas del IEB+ Argentina Open son de ladrillo molido, lo que en Argentina se conoce como *polvo de ladrillo*. Esa superficie de ladrillo molido ha marcado la identidad del torneo durante décadas y vuelve a ser la de la edición de 2027.
 
-## El último febrero de la tierra batida en Palermo
+## Febrero sobre tierra batida en Palermo
 
-Todo indica que 2027 cierra la etapa del torneo sobre tierra batida, puesto que en 2028 pasa a disputarse en pista dura. Este febrero supone, por tanto, el último capítulo de una de las paradas sobre arcilla con más historia del calendario de la ATP.
+Buenos Aires es una de las paradas sobre tierra batida con más historia del calendario de la ATP.
 
 Desde hace mucho tiempo, Buenos Aires forma parte de la gira sudamericana de tierra batida de febrero, una serie de torneos que recorre el continente antes de que la temporada regrese a la pista dura. Entre sus campeones figuran Rafael Nadal, vencedor en 2015, y Carlos Alcaraz, que se impuso en 2023. Para la afición argentina, esa semana es algo así como un Grand Slam en miniatura jugado en casa.
 
@@ -42,7 +42,7 @@ La sede del torneo es el Buenos Aires Lawn Tennis Club, un club privado situado 
 
 El estadio tiene forma de cuenco compacto y empinado, con unas gradas que llegan muy cerca de la línea de fondo. Incluso desde las filas más altas se tiene la sensación de estar junto a los jugadores. Repartidas por el recinto hay varias pistas exteriores donde, en las primeras rondas, es posible ver los partidos a pocos metros. Esa cercanía desaparece en cuanto el cuadro se va reduciendo.
 
-Casi todas las gradas están al aire libre. Como en los niveles superiores apenas hay sombra, los asiduos llevan sombrero, protector solar y agua a las sesiones de tarde.
+Casi todas las gradas están al aire libre. Como en los niveles superiores apenas hay sombra, los asiduos llevan sombrero, protector solar y agua a las sesiones de tarde. Solo se permite entrar con bebidas en botellas térmicas o termos para el mate.
 
 ## Cómo llegar al club
 
@@ -56,17 +56,17 @@ En los días de torneo cuesta mucho aparcar en la calle cerca del club, por lo q
 
 ## Entradas y sesiones
 
-Las entradas se venden por sesión en Ticketek, y la venta general para 2027 se abrió en diciembre de 2026. La entrada de la sesión diurna sirve para todos los partidos de esa sesión, tanto en la pista principal como en las secundarias. La de la sesión nocturna permite entrar a partir de la hora fijada para ver los dos partidos de la noche en la pista principal.
+Las entradas se venden por sesión en Ticketek. La entrada de la sesión diurna sirve para todos los partidos de esa sesión, tanto en la pista principal como en las secundarias. La de la sesión nocturna permite entrar a partir de la hora fijada para ver los dos partidos de la noche en la pista principal.
 
 Solo la pista principal tiene asientos numerados; en las secundarias cada uno se sienta donde haya sitio. Las entradas más difíciles de conseguir son las de las finales del fin de semana. La fase previa y las primeras rondas suelen atraer a menos público, de modo que son los mejores días para ir de una pista exterior a otra.
 
-Conviene conocer algunas normas de la organización. No se puede entrar con cámaras de fotos ni de vídeo. Los niños pagan entrada a partir de los 4 años. Para salir y volver a entrar hay que conservar tanto la entrada como la pulsera. Y si la lluvia interrumpe el juego cuando ya se ha completado un set, la sesión se da por válida y la entrada no se cambia para otro día.
+Conviene conocer algunas normas de la organización. Se puede entrar con cámaras de fotos pequeñas o compactas, pero no con bolsos grandes ni maletas. Los niños pagan entrada a partir de los 4 años. Para salir y volver a entrar hay que conservar tanto la entrada como la pulsera. Y si la lluvia interrumpe el juego cuando ya se ha completado un set, la sesión se da por válida y la entrada no se cambia para otro día.
 
 Quien quiere ver a los tenistas locales suele consultar primero el orden de juego. Los jugadores argentinos acostumbran a ocupar los turnos del estadio y a reunir al público más ruidoso.
 
 ## En la grada con el público porteño
 
-El público argentino de tenis toma prestado mucho del fútbol. Entre punto y punto se oyen cánticos y aplausos acompasados como tambores, y cuando un jugador local gana un juego reñido no falta el clásico "*olé, olé, olé*". En cambio, en cuanto el sacador bota la pelota, el estadio se queda prácticamente en silencio.
+El público argentino de tenis toma prestado mucho del fútbol. Entre punto y punto se oyen cánticos y salvas de aplausos, y cuando un jugador local gana un juego reñido no falta el clásico "*olé, olé, olé*". En cambio, en cuanto el sacador bota la pelota, el estadio se queda prácticamente en silencio.
 
 Algunas costumbres que conviene imitar:
 

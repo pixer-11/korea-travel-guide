@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: berlin-german-masters-snooker
-srcHash: '44cd3970b7a6'
+srcHash: 'c923345b8559'
 title: 'German Masters de snooker en Berlín: fechas, entradas y sede'
 description: Del 25 al 31 de enero de 2027, el German Masters de snooker se disputa en el Tempodrom, en el barrio berlinés de Kreuzberg, a pocos pasos de la estación de S-Bahn Anhalter Bahnhof.
 quickAnswer: Del 25 al 31 de enero de 2027, el German Masters de snooker se disputa en el Tempodrom, en el barrio berlinés de Kreuzberg, a pocos pasos de la estación de S-Bahn Anhalter Bahnhof. Se trata de un torneo puntuable para el ranking del World Snooker Tour, organismo que publica en su web oficial las fechas, la sede y los enlaces de venta de entradas. Los aficionados suelen repartir la semana entre largas sesiones en el pabellón y paseos invernales por la ciudad en los ratos libres.
 faq:
   - q: ¿Cuándo se celebra el torneo de snooker German Masters de 2027?
-    a: El German Masters de 2027 se disputa del 25 al 31 de enero de 2027 en el Tempodrom de Berlín. El calendario de sesiones y el cuadro se publican en la web oficial del World Snooker Tour.
+    a: El German Masters de 2027 se disputa del 25 al 31 de enero de 2027 en el Tempodrom de Berlín. Los horarios de inicio de las sesiones son las 15:00 y las 20:00 el lunes, las 10:00, las 15:00 y las 20:00 de martes a jueves, y las 14:00 y las 20:00 de viernes a domingo.
   - q: ¿Cómo se llega al Tempodrom?
     a: El Tempodrom está en Möckernstraße 10, en Kreuzberg. La estación más cercana es Anhalter Bahnhof (S1, S2, S25, S26), a pocos minutos a pie. También se puede ir andando desde la estación de U-Bahn Möckernbrücke (U1, U3, U7) y desde Potsdamer Platz. Como hay pocas plazas de aparcamiento, la mayoría de los aficionados utiliza el transporte público.
   - q: ¿Cuánto dura una sesión y a cuántas conviene asistir?
-    a: Cada jornada se divide en sesiones independientes y, por lo general, cada entrada da acceso a una sola. Muchos visitantes eligen una sesión de los primeros días, para ver a más jugadores, y otra del fin de semana, cuando el pabellón está más lleno y hay más ambiente.
+    a: Cada jornada se divide en sesiones independientes y hay entradas para una sola sesión o para el día entero. Muchos visitantes eligen una sesión de los primeros días, para ver a más jugadores, y otra del fin de semana, cuando el pabellón está más lleno y hay más ambiente.
   - q: ¿Qué normas debe respetar el público en un partido de snooker?
-    a: Hay que permanecer inmóvil y en silencio mientras el jugador ejecuta un tiro, silenciar el móvil y no usar el flash. Solo se debe entrar o salir entre frames. Los aplausos se reservan para después del tiro que decide un frame, de una tronera de larga distancia o de un gran break, nunca mientras las bolas siguen rodando.
+    a: Hay que permanecer inmóvil y en silencio mientras el jugador ejecuta un tiro y silenciar el móvil. Los bolsos y las mochilas no pueden superar el tamaño DIN A4, de 21 × 29,7 cm. No se permite entrar con cámaras, ordenadores portátiles, tabletas ni equipos de grabación. Solo se debe entrar o salir entre frames. Los aplausos se reservan para después del tiro que decide un frame, de una tronera de larga distancia o de un gran break, nunca mientras las bolas siguen rodando.
   - q: ¿Qué se puede hacer cerca del Tempodrom entre sesiones?
     a: El Deutsches Technikmuseum, la Topographie des Terrors y Potsdamer Platz quedan a poca distancia a pie. El spa Liquidrom se encuentra dentro del propio edificio del Tempodrom. Para comer después de una sesión, la zona de Kreuzberg en torno a Bergmannstraße y Mehringdamm ofrece numerosos locales que cierran tarde.
 ---
@@ -32,13 +32,13 @@ Esa forma resulta decisiva para el snooker. Las gradas se elevan con fuerte pend
 
 El torneo ocupa siete días. Quien asiste a la semana completa ve cómo el cuadro se va reduciendo jornada tras jornada: de una pista repleta de mesas se pasa a una sola, iluminada por los focos, para la final.
 
-En las primeras rondas de este tipo de torneos de ranking suelen disputarse varios partidos a la vez. A medida que aumenta lo que está en juego, todo se concentra en una única mesa. Cada jornada se divide en sesiones independientes y, por lo general, cada entrada da acceso a una sola sesión, no al día entero.
+En las primeras rondas de este tipo de torneos de ranking suelen disputarse varios partidos a la vez. A medida que aumenta lo que está en juego, todo se concentra en una única mesa. Cada jornada se divide en sesiones independientes y hay entradas para una sola sesión o para el día entero. Los horarios de inicio de las sesiones son las 15:00 y las 20:00 el lunes, las 10:00, las 15:00 y las 20:00 de martes a jueves, y las 14:00 y las 20:00 de viernes a domingo.
 
 En la práctica, esto se traduce en lo siguiente:
 
 - **Primeros días:** más partidos y más jugadores, y por tanto más ocasiones de ver al favorito de cada uno.
 - **Fin de semana:** menos partidos, frames más largos y el pabellón más lleno.
-- **Día de la final:** un único partido, que a menudo se reparte en dos sesiones.
+- **Día de la final:** un único partido al mejor de 19 frames, repartido en dos sesiones.
 
 El cuadro, el calendario de sesiones y los resultados se publican en la web oficial del World Snooker Tour.
 
@@ -52,7 +52,7 @@ Otras alternativas:
 - **Potsdamer Platz** (S-Bahn y U2): se puede ir andando, una opción cómoda para quien se aloje en Mitte.
 - **Desde el aeropuerto BER:** los trenes regionales y el S-Bahn llevan al centro, y el transbordo hacia Anhalter Bahnhof no tiene complicación.
 
-Como en los alrededores del recinto hay pocas plazas de aparcamiento, la mayoría del público llega en transporte público.
+Como en los alrededores del recinto hay pocas plazas de aparcamiento, la mayoría del público llega en transporte público. Los bolsos y las mochilas no pueden superar el tamaño DIN A4, de 21 × 29,7 cm.
 
 ## Silencio bajo la carpa: cómo se comporta el público del snooker
 
@@ -62,7 +62,7 @@ Esto es lo que hacen los espectadores habituales:
 
 - **Permanecen inmóviles durante los tiros.** Moverse dentro del campo de visión del jugador es la peor falta que se puede cometer en la sala.
 - **Se desplazan entre frames.** Los acomodadores suelen retener al público en las puertas hasta que termina el frame, así que quien sale a mitad de uno puede quedarse esperando fuera.
-- **Silencian el móvil y no usan el flash.** Un tono de llamada atrae la atención del árbitro y la desaprobación del público.
+- **Hay que silenciar el móvil.** Un tono de llamada atrae la atención del árbitro y la desaprobación del público. No se permite entrar con cámaras, ordenadores portátiles, tabletas ni equipos de grabación.
 - **Aplauden en el momento oportuno:** tras el tiro que decide un frame, una tronera de larga distancia o un gran break, nunca con las bolas todavía en movimiento.
 - **Siguen las indicaciones del árbitro.** Cuando pide silencio, la sala obedece en cuestión de segundos.
 

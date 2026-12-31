@@ -28,10 +28,10 @@ gallery: []
 tags:
   - london
   - event
-quickAnswer: 1VERSE 2nd World Tour - London has one date, February 4, 2027, at Islington Assembly Hall on Upper Street in Islington, London. Tickets for the 'Uncharted Territories' tour are on dice.fm. It is a 14+ show, and 14- and 15-year-olds need an adult with them.
+quickAnswer: 1VERSE 2nd World Tour - London has one date, February 4, 2027, at Islington Assembly Hall on Upper Street in Islington, London. Tickets for the 'Uncharted Territories' tour are on dice.fm. It is a 14+ show, and 14- and 15-year-olds need an accompanying adult with a general admission ticket.
 faq:
   - q: When and where is the 1VERSE London show?
-    a: The London date is February 4, 2027, and the venue is Islington Assembly Hall on Upper Street in Islington. It is part of 1VERSE's second world tour, 'Uncharted Territories'.
+    a: The London date is February 4, 2027, and the venue is Islington Assembly Hall on Upper Street in Islington. General doors open at 6:20pm and the concert starts at 7pm. It is part of 1VERSE's second world tour, 'Uncharted Territories'.
   - q: Where are tickets sold?
     a: Tickets are on Dice at dice.fm. They sit in the Dice app and are scanned from your phone at the door. Returns go through Dice's waiting list.
   - q: Is there an age limit?
@@ -42,13 +42,14 @@ faq:
     a: Upper Street has plenty of restaurants, pubs and cafés. Camden Passage, a lane of antique stalls and cafés near Angel, is at the street's southern end.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## One night on Upper Street
 
 1VERSE have one London date on their second world tour. It is February 4, 2027, and the venue is Islington Assembly Hall. The tour is called 'Uncharted Territories', and Manchester comes just before London on the UK schedule.
 
-Dice (dice.fm) publishes the London tickets and the event details. Prices and set times are on that page, and on no fixed figure here.
+Dice (dice.fm) publishes the London tickets and the event details. General doors open at 6:20pm and the concert starts at 7pm. Check-in runs from 3:20pm to 3:40pm for Everything, from 4:20pm to 4:40pm for VVIP and from 4:50pm to 5:10pm for VIP.
 
 ## Inside Islington Assembly Hall
 
@@ -62,7 +63,7 @@ The room is small for a K-pop tour, which is much of its appeal. At a hall this 
 
 ## Rules at the door
 
-The organiser sets these rules for February 4. The show is 14+, and 14- and 15-year-olds must come with an adult. Staff may ask for valid photo ID: a passport, driving licence, 14+ Zip Oyster photocard or citizen card. Photocopies are not accepted.
+The organiser sets these rules for February 4. The show is 14+, and 14- and 15-year-olds must come with an adult who has a general admission ticket. Staff may ask for valid photo ID: a passport, driving licence, 14+ Zip Oyster photocard or citizen card. Photocopies are not accepted.
 
 ## How a Dice gig in Islington works
 

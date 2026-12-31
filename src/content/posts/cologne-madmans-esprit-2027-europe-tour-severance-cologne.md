@@ -26,18 +26,18 @@ gallery: []
 tags:
   - cologne
   - event
-quickAnswer: Madmans Esprit 2027 Europe Tour Severance - Cologne is the band's Cologne date on Tuesday, February 2, 2027, at Club Volta in the Mülheim district. It is one of 12 cities on the SEVERANCE run, which opens in Helsinki on January 25 and closes in Bucharest on February 14.
+quickAnswer: Madmans Esprit 2027 Europe Tour Severance - Cologne is the band's Cologne date on Tuesday, February 2, 2027, at Club Volta in the Mülheim district. It is one of 12 shows on the SEVERANCE run, which opens in Helsinki on January 25 and closes in Bucharest on February 14.
 faq:
   - q: When and where is the Madmans Esprit Cologne show?
-    a: Tuesday, February 2, 2027, at Club Volta on Schanzenstraße in Cologne-Mülheim. It is part of the 12-city SEVERANCE tour.
+    a: Tuesday, February 2, 2027, at Club Volta on Schanzenstraße in Cologne-Mülheim. Doors open at 7pm and the concert starts at 8pm. It is part of the 12-show SEVERANCE tour.
   - q: How do I get to Club Volta by public transport?
     a: Take the S-Bahn (S6 or S11) or a regional train to Köln-Mülheim and continue on foot. For a shorter walk, take tram line 4 to Keupstraße, about five minutes from the venue.
   - q: Where are tickets sold?
-    a: The ticket links and door times are on the band's tour announcements and on the Club Volta event listing.
+    a: The ticket links and door times are on the band's tour announcements and on the Club Volta event listing. A VIP upgrade requires a separate general admission ticket.
   - q: Does the date clash with Cologne Carnival?
     a: Not directly, but it is close. Street carnival starts on Thursday, February 4, 2027, so hotels in the city are usually busier and pricier that week.
   - q: What other cities are on the SEVERANCE tour?
-    a: The tour covers 12 cities. It starts in Helsinki on January 25, 2027, and finishes in Bucharest on February 14, 2027.
+    a: The tour has 12 shows. It starts in Helsinki on January 25, 2027, and finishes in Bucharest on February 14, 2027.
 aiGenerated: true
 draft: false
 eventOffers:
@@ -45,7 +45,7 @@ eventOffers:
 eventOrganizer:
   name: concert team
   url: https://www.concertteam.de/events/madmans-esprit-2027-02-02
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## Severance reaches the Rhine
@@ -54,7 +54,7 @@ The Cologne date is Tuesday, February 2, 2027. The room is Club Volta, a mid-siz
 
 Madmans Esprit are a South Korean band from Seoul, led by singer and guitarist Kyuho. Their sound pulls black metal, post-rock and gothic darkness into one set, so expect shrieked vocals over slow, heavy builds rather than a straight metal show.
 
-SEVERANCE is a 12-city European tour. It opens in Helsinki on January 25 and ends in Bucharest on February 14, which puts Cologne in its first half.
+SEVERANCE is a European tour with 12 shows. It opens in Helsinki on January 25 and ends in Bucharest on February 14, which puts Cologne in its first half.
 
 ## Club Volta and the Mülheim side
 
@@ -70,7 +70,9 @@ Keupstraße is lined with Turkish bakeries, grills and cafés. Many gig-goers ea
 
 ## Tickets and timing
 
-The band's tour announcements and the Club Volta event listing carry the ticket links and door times for this show.
+The band's tour announcements and the Club Volta event listing carry the ticket links and door times for this show. Doors open at 7pm and the concert starts at 8pm.
+
+Children under six cannot enter, even with a parent. Under-14s must come with a parent or legal guardian over 18. Under-16s need a parental authorisation form known as a *Muttizettel*.
 
 The date falls in the days just before Cologne's street carnival. Weiberfastnacht is Thursday, February 4, 2027, and Rosenmontag is February 8. Hotels in the centre usually fill and get pricier that week. Visitors coming from out of town often stay in Deutz or Mülheim, both a short ride from the venue.
 

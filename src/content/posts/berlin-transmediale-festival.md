@@ -31,25 +31,25 @@ tags:
 quickAnswer: Transmediale Festival in Berlin marks its 40th anniversary edition on January 28–31, 2027, at silent green Kulturquartier in Wedding, under the theme "groundstates". The tickets page is at transmediale.de, and the companion exhibition "fragile currents" stays open at the Akademie der Künste until March 7, 2027. The opening nights, January 27 at the Akademie der Künste and January 28 at silent green, are free.
 faq:
   - q: What are the dates of Transmediale 2027?
-    a: The festival dates are January 28–31, 2027. This 40th anniversary edition is themed "groundstates". The companion exhibition "fragile currents" is at the Akademie der Künste from January 28 to March 7, 2027.
+    a: The festival dates are January 28–31, 2027. This 40th anniversary edition is themed "groundstates". The companion exhibition "fragile currents" is at the Akademie der Künste from January 28 to March 7, 2027, with an opening evening at 6pm on January 27. Regular hours are 2pm to 7pm Tuesday to Friday and noon to 7pm Saturday and Sunday.
   - q: Where is Transmediale 2027 held?
     a: All four festival days are at silent green Kulturquartier, Gerichtstraße 35, in Berlin-Wedding. The main entrance is step-free.
   - q: How do I get to silent green Kulturquartier?
     a: Take the U6 to Wedding, or the U6/U9 to Leopoldplatz. You can also take the S41/S42 Ringbahn to Wedding. Buses 120 and 147 stop at S+U Wedding, the M27 at Nettelbeckplatz/S+U Wedding, and the 247 at Schererstraße.
   - q: Where are tickets and the programme published?
-    a: Transmediale sells festival and day passes at transmediale.de/en/2027/tickets-2027, and the full programme is on transmediale.de. The opening nights on January 27 and 28 are free. A pass bought online has to be exchanged for a wristband at a pass counter before you can go in.
+    a: Transmediale sells festival and day passes at transmediale.de/en/2027/tickets-2027, and the full programme is on transmediale.de. The opening nights on January 27 and 28 are free. A pass bought online has to be exchanged for a physical pass and wristband at a pass counter before you can go in. Even with a festival pass, you need a separate registration or an extra ticket for exhibition tours, workshops and some evening events.
   - q: Is the festival suitable for visitors who don't speak German?
     a: Yes. Much of Transmediale's programme of talks and panels is in English, and the festival draws a large international crowd of artists and researchers.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-31'
 ---
 
 ## A festival in a former crematorium
 
 Late January in Berlin is dark by late afternoon. Transmediale fills that stretch of the winter with art, talks and screenings about technology and the politics around it. The 2027 edition is the festival's 40th anniversary, and its theme is "groundstates".
 
-The dates are January 28–31, 2027. All four days are at silent green Kulturquartier in Wedding. The organiser, Transmediale, publishes the programme and ticket links at transmediale.de, and the ticket page sits at transmediale.de/en/2027/tickets-2027. The opening on Thursday, January 28, is free; the passes cover the three days from January 29. An online pass doesn't get you in by itself. You exchange it for a wristband at the pass counter in silent green or at the Akademie der Künste.
+The dates are January 28–31, 2027. All four days are at silent green Kulturquartier in Wedding. The organiser, Transmediale, publishes the programme and ticket links at transmediale.de, and the ticket page sits at transmediale.de/en/2027/tickets-2027. The opening at 6pm on Thursday, January 28, is free, and the passes cover the three days from January 29. An online pass doesn't get you in by itself. You exchange it for a physical pass and wristband at the pass counter in silent green or at the Akademie der Künste. Exhibition tours, workshops and some evening events require separate registration or an extra ticket even for pass holders.
 
 The festival goes back to the late 1980s, when it began as a video festival. Over the decades it has followed the move from tape to networks to software and machine learning. It is one of Europe's longest-running gatherings for digital culture, and it attracts artists, researchers, curators and students as much as casual visitors.
 
@@ -73,7 +73,7 @@ The main entrance is at Gerichtstraße 35 and is step-free. The Ringbahn connect
 
 ## The exhibition at the Akademie der Künste
 
-The festival days are only part of the anniversary. An accompanying exhibition, "fragile currents", is at the Akademie der Künste from January 28 to March 7, 2027. It opens on the evening of January 27 from 6pm, free of charge.
+The festival days are only part of the anniversary. An accompanying exhibition, "fragile currents", is at the Akademie der Künste from January 28 to March 7, 2027. It opens on the evening of January 27 from 6pm, free of charge. Regular hours are 2pm to 7pm Tuesday to Friday and noon to 7pm Saturday and Sunday.
 
 That longer run is useful in two ways. Visitors who cannot make the four festival days can still see a large piece of the anniversary programme in February. Festival-goers who spend their days in talks often leave the exhibition for a calmer weekday afterwards.
 

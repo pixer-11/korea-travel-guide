@@ -19,9 +19,9 @@ tags:
 quickAnswer: HSBC SVNS Singapore (Rugby Sevens) takes place on 30–31 January 2027 at the National Stadium at The Kallang, Singapore, as a round of the annual men's and women's World Rugby Sevens Series. The organiser publishes ticket links and the match schedule on the official SVNS website. Stadium MRT on the Circle Line drops you beside the venue.
 faq:
   - q: When and where is HSBC SVNS Singapore 2027?
-    a: It takes place on 30–31 January 2027 at the National Stadium at The Kallang, Singapore, as a round of the men's and women's World Rugby Sevens Series.
+    a: It takes place on 30–31 January 2027 at the National Stadium at The Kallang, Singapore, as a round of the men's and women's World Rugby Sevens Series. On Saturday doors open at 8am and play starts at 10:30am. On Sunday doors open at 9:30am and play starts at noon.
   - q: Where are tickets for the 2027 Singapore sevens sold?
-    a: The organiser publishes ticket links, seating options and entry rules on the official SVNS website. Prices are listed there, not here.
+    a: The organiser publishes ticket links, seating options and entry rules on the official SVNS website.
   - q: Which MRT station is closest to the National Stadium?
     a: Stadium MRT (CC6) on the Circle Line is right beside the venue. Kallang MRT (EW10) on the East-West Line is a 10–15 minute walk away and is often less crowded after the last match.
   - q: How long is a rugby sevens match?
@@ -39,7 +39,7 @@ heroImage:
     x: 50
     'y': 35
 eventVerifiedOn: '2026-12-28'
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-31'
 ---
 
 ## Two days, dozens of short matches
@@ -48,11 +48,11 @@ Sevens is rugby with the walls knocked out. Seven players a side cover a full-si
 
 That pace shapes the whole weekend. You don't come for one fixture. You settle into a seat for a long block of rugby, with teams cycling through pool matches before the knockout rounds decide the trophies.
 
-HSBC SVNS Singapore runs from 30 to 31 January 2027. It is one stop on the World Rugby Sevens Series, the annual circuit that carries both a men's and a women's competition around the world.
+HSBC SVNS Singapore runs from 30 to 31 January 2027. Doors open at 8am on Saturday and 9:30am on Sunday, with play starting at 10:30am and noon respectively. It is one stop on the World Rugby Sevens Series, the annual circuit that carries both a men's and a women's competition around the world.
 
 ## Under the dome at The Kallang
 
-The tournament is held at the National Stadium, part of The Kallang sports precinct on the edge of Kallang Basin. The stadium opened in 2014 and is known for its retractable dome roof. In a late-January Singapore, that roof matters: the northeast monsoon season can bring heavy afternoon showers.
+The tournament is held at the National Stadium, part of The Kallang sports precinct on the edge of Kallang Basin. The stadium opened in 2014 and is known for its retractable dome roof. In Singapore in late January, that roof matters because the northeast monsoon can bring heavy afternoon showers.
 
 Even with the roof, the air stays warm and humid. Seating wraps the pitch in a full bowl, so sightlines run unbroken from the upper tiers down to the try lines.
 
@@ -77,17 +77,17 @@ After the last match, Stadium station platforms fill quickly. Many fans walk to 
 
 Sevens crowds treat the stands as a party, and fancy dress is a long-standing part of that culture across the series. Superheroes, national flags and group costumes are normal sights. Nobody minds if you don't join in, but plenty of people do.
 
-The rhythm of the day is relaxed. With a match every few minutes, fans wander out for food and back in without feeling they've missed "the" game. Supporters usually cheer for every team, especially smaller rugby nations that pull off an upset.
+The rhythm of the day is relaxed. With a match every few minutes, fans can grab food inside the stadium without feeling they've missed "the" game. Supporters usually cheer for every team, especially smaller rugby nations that pull off an upset.
 
 A few practical patterns:
 
 - **Payment:** card and contactless are standard in Singapore, and most visitors pay that way at stadium outlets and in the mall.
 - **Heat:** regulars carry a refillable bottle, sunscreen for the walk in, and a light layer for air-conditioned concourses.
-- **Tickets:** the organiser publishes ticket links, seating options and entry rules on the official SVNS website, which is the place to look for bag policy and what can be brought inside.
+- **Tickets:** the organiser publishes ticket links, seating options and entry rules on the official SVNS website. Bags larger than 35 × 20 × 30 cm are not allowed on either day.
 
 ## Eating around the match blocks
 
-Food inside the stadium is fine for a quick bite. Many fans head out between sessions, though, because some of Singapore's better eating is close by.
+Food inside the stadium is fine for a quick bite. Some of Singapore's better eating is close by, but re-entry to the stadium is restricted.
 
 - **Kallang Wave Mall** has casual chains and food-court options a short walk from the gates. Some shops are shut during a renovation that runs until 2028.
 - **Old Airport Road Food Centre** is one of the city's best-known hawker centres, two stops up the Circle Line near Dakota MRT (CC8). People go for its char kway teow, satay and rojak stalls.

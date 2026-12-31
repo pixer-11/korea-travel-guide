@@ -1,6 +1,6 @@
 ---
 title: 'Thai Sikh Run: Dates, Tickets & Venue (Bangkok)'
-description: The Thai Sikh Run 2027 in Bangkok is a half marathon and fun run on January 31, 2027, with Burapha Road at The Old Siam Plaza as its venue.
+description: The Thai Sikh Run 2027 in Bangkok has a half marathon, 10K and 4K fun run on January 31, 2027, at The Old Siam Plaza on Burapha Road.
 country: Thailand
 region: Bangkok
 category: event
@@ -25,33 +25,34 @@ gallery: []
 tags:
   - bangkok
   - event
-quickAnswer: The Thai Sikh Run 2027 in Bangkok is a half marathon and fun run on January 31, 2027, with Burapha Road at The Old Siam Plaza as its venue. Registration and tickets for this 31st edition are on runlah.com, the race's registration platform. The nearest MRT station is Sam Yot on the Blue Line, a short walk away.
+quickAnswer: The Thai Sikh Run 2027 in Bangkok has a half marathon, 10K and 4K fun run on January 31, 2027, at The Old Siam Plaza on Burapha Road. Registration and tickets for this 31st edition are on runlah.com, the race's registration platform. The nearest MRT station is Sam Yot on the Blue Line, a short walk away.
 faq:
   - q: When is the Thai Sikh Run 2027?
-    a: The 31st Thai Sikh Run is dated January 31, 2027. Start times for the half marathon and fun run are published on runlah.com.
+    a: The 31st Thai Sikh Run is dated January 31, 2027. The half marathon starts at 3:30am, the 10K at 4:30am and the 4K fun run at 5:15am.
   - q: Where do I register for the Thai Sikh Run?
     a: Registration and the event schedule are on runlah.com, on the TSR2027 page. Entry fees and race categories are posted there.
   - q: What is the nearest station to The Old Siam Plaza?
     a: Sam Yot Station on the MRT Blue Line is the closest, a short walk along Charoen Krung Road. Memorial Bridge (Saphan Phut) pier on the Chao Phraya Express boat line is about ten minutes' walk away.
   - q: What distances does the Thai Sikh Run offer?
-    a: 'There are two formats: a half marathon, which is the standard 21.1 km, and a shorter fun run that suits walkers and families.'
+    a: There are three distances, a standard 21.1 km half marathon, a 10 km mini marathon and a 4 km fun run that suits walkers and families.
   - q: What is there to do near the start after the race?
     a: Phahurat's Indian sweet shops and the Gurdwara Siri Guru Singh Sabha are a block away. Pak Khlong Talat flower market is a few minutes south, and Wat Pho and the Grand Palace are within about 2 km.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## The 31st edition on Burapha Road
 
-Thirty editions come before this one. The 31st Thai Sikh Run is dated January 31, 2027, and offers two formats: a half marathon and a shorter fun run. The start and finish area is on Burapha Road, at The Old Siam Plaza in Bangkok's old town.
+Thirty editions come before this one. The 31st Thai Sikh Run is on January 31, 2027, and offers a half marathon, a 10K mini marathon and a 4K fun run. The start and finish area is on Burapha Road, at The Old Siam Plaza in Bangkok's old town.
 
-The half marathon is the standard 21.1 km. The fun run suits walkers, families and first-timers. Late January falls in Bangkok's cool, dry season. Mornings then are the most comfortable of the year for road racing, which is why the city's race calendar is so crowded in these weeks.
+The half marathon is the standard 21.1 km and starts at 3:30am. The 10K starts at 4:30am and the 4K fun run at 5:15am. The fun run suits walkers, families and first-timers. Late January falls in Bangkok's cool, dry season. Mornings then are the most comfortable of the year for road racing, which is why the city's race calendar is so crowded in these weeks.
 
 ## Registration on runlah.com
 
-Entries go through one site. Registration, race categories and the event schedule are published on runlah.com, on the TSR2027 page. Start times, kit collection details and entry fees also appear there.
+Entries go through one site. Registration, race categories and the event schedule are published on runlah.com, on the TSR2027 page. Race bibs are non-transferable, so you must run with your own bib.
 
-Bangkok road races usually start before sunrise to beat the heat. Runners typically plan their journey around a pre-dawn start. Bib and kit collection at Thai races normally happens on set days before the race, and those days are listed on the registration platform.
+Bangkok road races usually start before sunrise to beat the heat. Runners typically plan their journey around a pre-dawn start. Race-pack collection is on Saturday, January 30, from 10am to 6pm in the Bamrungmuang Market Zone on the third floor of The Old Siam Plaza. Postal delivery is also an option.
 
 ## Getting to The Old Siam Plaza
 
