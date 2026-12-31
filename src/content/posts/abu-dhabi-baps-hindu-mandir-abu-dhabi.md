@@ -67,31 +67,18 @@ quickAnswer: >-
   security screening before you reach the carved sandstone temple itself.
 faq:
   - q: How do I get to BAPS Hindu Mandir without a car?
-    a: >-
-      There's no direct metro or bus link, so a taxi or ride-hail app from Abu
-      Dhabi or Dubai is the most reliable option. Some hotels and tour operators
-      also run weekend shuttles.
+    a: There's no direct metro or bus link, so a taxi or ride-hail app from Abu Dhabi or Dubai is the most reliable option. Some hotels and tour operators also run weekend shuttles.
   - q: Is there an entry fee?
-    a: >-
-      No, entry is free, though most visitors book a free timed-entry slot
-      online in advance to avoid longer waits at the gate.
+    a: Entry is free, but you have to book online in advance, and visitors without a booking are turned away. Make the booking after you arrive in the UAE.
   - q: How long should I plan to spend there?
-    a: >-
-      Budget 1.5 to 2 hours to see the main hall, shrines, and exhibition area
-      comfortably, longer if you want to linger in the gardens.
+    a: Budget 1.5 to 2 hours to see the main hall, shrines, and exhibition area comfortably, longer if you want to linger in the gardens.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Weekday mornings shortly after the 9am opening are calmer. Weekends stay
-      busy across the entire 9am–8pm window, so there's no reliable quiet window
-      then.
+    a: Mornings from Tuesday to Friday shortly after the 9am opening are calmer. Weekends stay busy across the entire 9am–8pm window, so there's no reliable quiet window then.
   - q: What should I wear and bring?
-    a: >-
-      Dress modestly with shoulders and knees covered; shawls are usually
-      available if needed. You'll remove your shoes before entering shrine
-      areas, and large bags or cameras may be checked at security.
+    a: Dress modestly with shoulders and knees covered; shawls are usually available if needed. You'll remove your shoes before entering shrine areas, and large bags may be checked at security. Each visitor must bring a physical Emirates ID or passport. Professional cameras, video cameras and selfie sticks are banned.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-24'
+updatedDate: '2026-12-31'
 ---
 
 ## Why go
@@ -102,7 +89,7 @@ Walk closer and the scale hits you. Every surface (pillars, ceilings, archways) 
 
 ## Getting there
 
-The mandir is in Abu Mreikhah, just off Sheikh Mohammed bin Zayed Road between Abu Dhabi and Dubai, closer to a 45-minute drive from central Abu Dhabi and roughly 40 minutes from Dubai.
+The mandir is in Abu Mreikhah, at Exit 366 on Sheikh Maktoum Bin Rashid Road (E11) between Abu Dhabi and Dubai, closer to a 45-minute drive from central Abu Dhabi and roughly 40 minutes from Dubai.
 
 There's no metro link, so a taxi, ride-hail app, or rental car is the practical option. On-site parking is free and sizeable, built to handle the crowds.
 
@@ -110,7 +97,7 @@ Some hotels and tour operators run shuttle buses on weekends, worth checking if 
 
 ## What you'll see inside
 
-Security screening is at the entrance, airport-style, and bags with cameras or large electronics may need to be checked. Phones are fine for photos in outdoor areas but usually restricted inside the main shrine hall.
+Security screening is at the entrance, airport-style, and each visitor must show a physical Emirates ID or passport. Professional cameras, video cameras and selfie sticks are not allowed. Phones are fine for photos in outdoor areas but usually restricted inside the main shrine hall.
 
 Once inside, you move through:
 
@@ -125,7 +112,7 @@ Give yourself 1.5 to 2 hours minimum, longer if you want to sit in the gardens o
 
 The temple is closed Mondays, so don't plan a visit that day. Every other day it runs 9am to 8pm.
 
-Weekends are the busiest stretch, with steady crowds across the full 9am–8pm window. There's no quiet lull to aim for on a Saturday or Sunday here. If your schedule allows, a weekday morning shortly after opening is your best bet for breathing room.
+Weekends are the busiest stretch, with steady crowds across the full 9am–8pm window. There's no quiet lull to aim for on a Saturday or Sunday here. If your schedule allows, a morning from Tuesday to Friday shortly after opening is your best bet for breathing room.
 
 Evenings bring a different atmosphere: the sandstone floodlit against the dark sky, cooler air, and the call to prayer from a nearby mosque occasionally drifting across the site, a small reminder of how mixed this stretch of desert has become.
 
@@ -134,9 +121,9 @@ Evenings bring a different atmosphere: the sandstone floodlit against the dark s
 This is one of the most-visited sites in the UAE now, not a quiet find, so treat it like a major landmark and plan around the crowds rather than expecting to avoid them.
 
 - **Dress modestly**: shoulders and knees covered for both men and women; shawls are usually available at the entrance if you arrive underdressed.
-- **Remove shoes** before entering the main shrine areas, racks are provided, and it's expected, not optional.
-- **Go early on a weekday** if you want fewer crowds; weekends stay busy the entire day.
-- **Book free timed-entry tickets online in advance** rather than turning up. This is standard practice here and skips a longer wait at the gate.
+- **Remove shoes** before entering the main shrine areas. Shoe racks are provided.
+- **Go early from Tuesday to Friday** if you want fewer crowds. Weekends stay busy the entire day.
+- **Book online in advance**, after you arrive in the UAE. Visitors without a booking are turned away.
 - **Silence phones** inside the shrine hall; photography rules are enforced by volunteers stationed throughout.
 - **Donations** are welcome but never demanded. There's no entry fee, and card or cash donation boxes are available if you want to contribute.
 

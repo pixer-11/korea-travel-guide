@@ -122,7 +122,7 @@ faq:
       worth an hour or two.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-26'
+updatedDate: '2026-12-31'
 ---
 
 Ueno Park sits directly above Ueno Station, which means most visitors arrive by accident on their way to somewhere else and end up staying for hours. The park spreads across a former Kan'ei-ji temple estate, and that history is still visible in the scattered pagodas, stone lanterns, and shrine gates tucked between the museum buildings. At 4.4 stars from close to 35,000 reviews, it's one of the most reviewed green spaces in the country, and on any given Saturday it feels like it.
@@ -135,7 +135,7 @@ Most first-timers pick one. The Tokyo National Museum rewards the time investmen
 
 Some rooms are closed for refurbishment this winter. The National Museum of Western Art plans to close its permanent collection from 12 January to 19 March 2027. At the National Museum of Nature and Science, floor B3 of the Global Gallery has been closed since 8 September 2026. At the Tokyo National Museum, rooms 2 to 4 of the Honkan stay closed until 25 April 2027.
 
-The three national museums normally close on Mondays. All four museums shut for several days around New Year, and the Tokyo National Museum is the first to reopen, at noon on 1 January 2027.
+The three national museums normally close on Mondays. All four museums shut for several days around New Year.
 
 ## Shinobazu Pond and the boats
 
@@ -157,7 +157,7 @@ Japan's oldest zoo, open since 1882, covers the park's northwestern section in t
 
 The monorail between the two gardens is gone, and the shuttle bus has been out of service since 20 December 2026, so you cross the bridge on foot. The Main Gate, on the east side, is five minutes' walk from Ueno Station's Park Exit. The Ikenohata Gate, on the west side, is five minutes' walk from Nezu Station. Enter by one and leave by the other.
 
-The zoo is open from 9:30am to 5pm, with last entry at 4pm. It closes on Mondays, or the next day when Monday is a public holiday, and from 29 December to 1 January. This winter it is closed from 28 December to 1 January, and again on Monday 4 January 2027.
+The zoo is open from 9:30am to 5pm, with last entry at 4pm. It closes on Mondays, or the next day when Monday is a public holiday, and from 29 December to 1 January.
 
 Go in the morning. As of December 2026, you can see the gorillas until 3:45pm, and the giraffes, rhinos and hippos until 4:15pm.
 

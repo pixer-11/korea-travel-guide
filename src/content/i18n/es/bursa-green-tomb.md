@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bursa-green-tomb
-srcHash: '575864dbfafe'
+srcHash: '752277f32a29'
 title: 'Tumba Verde: Guía de viaje de Bursa (4,8★)'
 description: 'La Tumba Verde (Yeşil Türbe) se encuentra en el distrito de Yıldırım, en Bursa, abierta todos los días de 8:00 a 20:00, y la entrada es gratuita. 4,8★ (8.809 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: La Tumba Verde (Yeşil Türbe) se encuentra en el distrito de Yıldırım, en Bursa, abierta todos los días de 8:00 a 20:00, y la entrada es gratuita. Conviene ir temprano —de 8:00 a 11:00 los fines de semana o de 8:00 a 12:00 entre semana— antes de que los autobuses turísticos llenen el patio pasado el mediodía. Calcule entre 30 y 45 minutos y luego acérquese al complejo de la Mezquita Verde, justo cuesta abajo.
@@ -20,13 +20,13 @@ faq:
 
 ## Por qué visitarla
 
-Por fuera, la Tumba Verde no tiene nada de verde: son los azulejos del interior los que le dan el nombre. Construido en 1421 para el sultán Mehmed I, este mausoleo octogonal es uno de los ejemplos más claros que se conservan de la arquitectura otomana temprana, anterior al giro estético del imperio hacia las cúpulas y la escala imperial de Estambul.
+La Tumba Verde debe su nombre a los azulejos verdes y turquesas que revisten su exterior. Construido en 1421 para el sultán Mehmed I, este mausoleo octogonal es uno de los ejemplos más claros que se conservan de la arquitectura otomana temprana, anterior al giro estético del imperio hacia las cúpulas y la escala imperial de Estambul.
 
 Se llega subiendo por una calle tranquila de Yıldırım, el casco antiguo de Bursa, y el edificio se anuncia mucho antes de alcanzar la puerta: azulejos de un verde turquesa que revisten el octágono y que captan la luz de forma distinta según la hora del día.
 
 ## Lo que se ve realmente por dentro
 
-Al cruzar la entrada, la temperatura baja unos grados, algo propio de la piedra gruesa. Es en el interior donde reside el verdadero virtuosismo artesanal. Un intenso azulejo cobalto y turquesa asciende por los muros en bandas geométricas y enmarca un mihrab cubierto de paneles cerámicos considerados entre los mejores ejemplos de arte otomano en azulejo que existen.
+Al cruzar la entrada, la temperatura baja unos grados gracias a los gruesos muros de piedra. Es en el interior donde reside el verdadero virtuosismo artesanal. Un intenso azulejo cobalto y turquesa asciende por los muros en bandas geométricas y enmarca un mihrab cubierto de paneles cerámicos considerados entre los mejores ejemplos de arte otomano en azulejo que existen.
 
 En el centro descansa el cenotafio de Mehmed I, de tamaño imponente y revestido con la misma paleta de colores, rodeado de las tumbas más pequeñas de sus hijos. La luz entra baja a través de ventanas estrechas, por lo que las mañanas ofrecen la versión más suave del color.
 
@@ -42,7 +42,7 @@ Desde el centro de Bursa, lo más fácil es subir en taxi. El tranvía T1 llega 
 
 ## Cuándo ir
 
-Se trata de una parada muy popular dentro del circuito de Bursa, y se nota: los grupos turísticos se suceden sin pausa una vez avanza el día. Vale la pena planificar la visita en torno a las franjas horarias más tranquilas.
+Se trata de una parada muy popular dentro del circuito de Bursa, y se nota. Los grupos turísticos se suceden sin pausa una vez que el día se pone en marcha. Vale la pena planificar la visita en torno a las franjas horarias más tranquilas.
 
 - Entre semana: máxima calma de 8:00 a 12:00
 - Fines de semana: máxima calma de 8:00 a 11:00

@@ -53,18 +53,19 @@ tags:
   - "old quarter"
 quickAnswer: "The Three Kings Monument stands on Prapokklao Road in the centre of Chiang Mai's Old City, in front of the Chiang Mai City Arts & Cultural Centre. It's free, open 24 hours, and takes about 15 minutes to see, or an hour if you add the museum behind it. Weekends from 3pm–11pm are the busiest time, so go on a weekday or on a weekend morning."
 faq:
-  - q: "When is the quietest time to visit the Three Kings Monument?"
-    a: "The forecast only shows the peak: weekends from 3pm–11pm are the busiest. Go on a weekday or on a weekend morning to avoid it."
-  - q: "Is the Three Kings Monument open at night?"
-    a: "Yes. The forecourt is open 24 hours every day, and the statues are floodlit after dark. The museums nearby have their own hours, so check those before you go."
-  - q: "How long should I spend there?"
-    a: "About 15 minutes for the monument itself. Allow about an hour more for the Chiang Mai City Arts & Cultural Centre directly behind it."
-  - q: "How do I get to the Three Kings Monument?"
-    a: "It's on Prapokklao Road in the centre of the Old City. It's about a 15-minute walk from Tha Phae Gate, or you can take a red songthaew or a Grab to the arts centre."
-  - q: "What else is nearby?"
-    a: "The Chiang Mai City Arts & Cultural Centre, the Chiang Mai Historical Centre and the Lanna Folklife Museum are all right around it. Wat Chedi Luang and Wat Phan Tao are a short walk south, and the Sunday Walking Street on Ratchadamnoen Road is a few blocks away."
+  - q: When is the quietest time to visit the Three Kings Monument?
+    a: Weekends from 3pm to 11pm are the busiest. Go on a weekday or on a weekend morning to avoid it.
+  - q: Is the Three Kings Monument open at night?
+    a: Yes. The forecourt is open 24 hours every day, and the statues are floodlit after dark. The museums nearby have their own hours, so check those before you go.
+  - q: How long should I spend there?
+    a: About 15 minutes for the monument itself. Allow about an hour more for the Chiang Mai City Arts & Cultural Centre directly behind it.
+  - q: How do I get to the Three Kings Monument?
+    a: It's on Prapokklao Road in the centre of the Old City. It's about a 15-minute walk from Tha Phae Gate, or you can take a red songthaew or a Grab to the arts centre.
+  - q: What else is nearby?
+    a: The Chiang Mai City Arts & Cultural Centre, the Chiang Mai Historical Centre and the Lanna Folklife Museum are all right around it. The Historical Centre's website says it's closed for partial renovation, with no reopening date. Wat Chedi Luang and Wat Phan Tao are a short walk south, and the Sunday Walking Street on Ratchadamnoen Road is a few blocks away.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## Bronze founders on Prapokklao Road
@@ -101,7 +102,7 @@ Photos are fine from the forecourt. Group selfies with arms around the kings are
 Most visitors spend 15 minutes here, but the monument sits among some of the Old City's best-known sights.
 
 - **Chiang Mai City Arts & Cultural Centre:** right behind the statues. Its galleries tell the Lanna story from prehistory to the modern city. Plan about an hour.
-- **Chiang Mai Historical Centre:** the building behind the arts centre, with the remains of an old temple wall under glass.
+- **Chiang Mai Historical Centre:** the building behind the arts centre, with the remains of an old temple wall under glass. Its website says it's closed for partial renovation, with no reopening date.
 - **Lanna Folklife Museum:** across Prapokklao Road, covering northern Thai craft, textiles and ritual.
 - **Wat Chedi Luang:** a short walk south on Prapokklao Road, with its huge, partly ruined brick chedi. Wat Phan Tao, a teak viharn, is next door.
 - **Sunday Walking Street:** the Sunday evening market along Ratchadamnoen Road, a few blocks south. Stalls often spill onto Prapokklao Road too, which adds to the crowds at the monument that night.

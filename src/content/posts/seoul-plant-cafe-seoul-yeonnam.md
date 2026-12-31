@@ -72,12 +72,12 @@ faq:
   - q: Is everything on the menu vegan?
     a: Yes. There's no meat, fish, egg or dairy in anything, cakes included. The restaurant says it also has gluten-free and nut-free options, so ask if you have an allergy.
 aiGenerated: true
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-31'
 ---
 
 Don't come for the houseplants. Plant is a vegan restaurant, and everything it serves, from the grain bowls to the layer cakes, is free of meat, egg and dairy.
 
-It began in Itaewon in 2013, opened by Mipa Lee, who'd been writing a vegan food blog called Alien's Day Out. The restaurant's website says that first branch closes on 31 December 2026. That leaves this one, beside Hongdae, for a full meal, and a smaller bakery café in Haebangchon, the hillside neighbourhood below Namsan.
+It began in Itaewon in 2013, opened by Mipa Lee, who'd been writing a vegan food blog called Alien's Day Out. That first branch closed at the end of 2026, according to the restaurant's website. That leaves this one, beside Hongdae, for a full meal, and a smaller bakery café in Haebangchon, the hillside neighbourhood below Namsan.
 
 ## What to eat
 

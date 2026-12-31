@@ -82,7 +82,7 @@ faq:
       visitors, regardless of weather or how far you've traveled to get there.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-31'
 ---
 
 You come up Via della Conciliazione and the basilica just keeps getting bigger, which is the point, Bernini built this axis so the whole city funnels your eye straight toward Michelangelo's dome. Cross into Piazza San Pietro and the colonnades wrap around you like arms, four rows of Doric columns holding up a parade of saints against the sky.
@@ -105,7 +105,7 @@ The dome climb (551 steps on foot, 320 if you take the lift for the first part) 
 
 ## When to go
 
-The basilica opens at 7am every day, with no weekly closing day. From late October to late March it closes at 7pm, and in summer it stays open longer, until 8pm from June to October 2026. Typical foot-traffic shows it's calmest right at opening and stays manageable through most of the day on both weekdays and weekends. The real spike is 10am to 2pm on weekends, when tour groups and day-trippers overlap. If you can only pick one window, arriving at 7am on a weekday gets you the nave nearly to yourself for the first half hour, with soft morning light coming through the dome's lantern windows.
+The basilica opens at 7am every day, with no weekly closing day. From late October to late March it closes at 7pm, and in summer it stays open longer, until 8pm. Typical foot-traffic shows it's calmest right at opening and stays manageable through most of the day on both weekdays and weekends. The real spike is 10am to 2pm on weekends, when tour groups and day-trippers overlap. If you can only pick one window, arriving at 7am on a weekday gets you the nave nearly to yourself for the first half hour, with soft morning light coming through the dome's lantern windows.
 
 ## How to visit like a local
 

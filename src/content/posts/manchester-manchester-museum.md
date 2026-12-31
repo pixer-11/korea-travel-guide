@@ -63,7 +63,7 @@ faq:
   - q: When is the quietest time to visit Manchester Museum?
     a: On Saturdays it's quietest from 8am to 10am, which the museum sets aside as its Quiet Time. Only the Belonging Gallery, Archaeology, Egypt and Sudan, and the Lee Kai Hung Chinese Culture Gallery are open then; the dinosaurs open at 10am. On weekdays the calmest hour is 5pm to 6pm on Wednesday, the one late opening. Try to avoid weekend afternoons from 12pm to 5pm, when it's busiest.
   - q: What are the opening hours, and is it open on Mondays?
-    a: It's closed on Mondays. From Tuesday to Friday and on Sunday it opens 10am to 5pm, except Wednesday, when it stays open until 9pm. On Saturday the doors open at 8am, but the dinosaurs and several other galleries only at 10am, and it closes at 5pm. Last admission is 30 minutes before closing. It is also shut from 24 to 28 December 2026 and on 1 January 2027.
+    a: It's closed on Mondays. From Tuesday to Friday and on Sunday it opens 10am to 5pm, except Wednesday, when it stays open until 9pm. On Saturday the doors open at 8am, but the dinosaurs and several other galleries only at 10am, and it closes at 5pm. Last admission is 30 minutes before closing. It also closes over Christmas and on New Year's Day.
   - q: How do I get to Manchester Museum?
     a: It's on Oxford Road (M13 9PL) on the University of Manchester campus. Manchester Oxford Road station is about a 15-minute walk away. Buses heading south along Oxford Road from Piccadilly Gardens or St Peter's Square stop nearby.
   - q: How long should I spend there?
@@ -72,7 +72,7 @@ faq:
     a: The Whitworth art gallery and Whitworth Park are about 15 minutes' walk south along Oxford Road. Beyond them, the Curry Mile on Wilmslow Road in Rusholme is good for a meal.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-26'
+updatedDate: '2026-12-31'
 ---
 
 ## A Gothic Front Door on Oxford Road

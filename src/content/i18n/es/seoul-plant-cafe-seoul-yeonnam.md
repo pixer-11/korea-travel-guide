@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-plant-cafe-seoul-yeonnam
-srcHash: '60212cba05d5'
+srcHash: 'b06672e81082'
 title: 'Plant Cafe Seoul (Yeonnam): Guía de viaje'
 description: La sucursal de Yeonnam de Plant Cafe Seoul es un restaurante y pastelería totalmente vegano, a cinco minutos a pie de la estación de la Universidad Hongik. Qué comer, cuándo abre y cómo conseguir mesa.
 quickAnswer: Plant es un restaurante y pastelería totalmente vegano, y esta es su sucursal en el lado de Yeonnam de Hongdae, a cinco minutos a pie de la estación de la Universidad Hongik. Encontrará boles de cereales, wraps, ensaladas, pasta y tartas, todo sin carne, huevo ni lácteos. Abre de martes a domingo de 11:00 a 22:00, con últimos pedidos a las 21:00, y cierra los lunes. No admite reservas para grupos pequeños, así que llegue a las 11:00, cuando abre, antes de que empiece a llenarse hacia las 13:00.
@@ -20,7 +20,7 @@ faq:
 
 No espere un café lleno de macetas. Plant es un restaurante vegano, y todo lo que sirve, desde los boles hasta las tartas, está hecho sin carne, huevo ni lácteos.
 
-Empezó en Itaewon en 2013, de la mano de Mipa Lee, que escribía un blog de cocina vegana llamado Alien's Day Out. Según la web del restaurante, aquel primer local cierra el 31 de diciembre de 2026. Queda este, junto a Hongdae, para una comida completa, y una pequeña pastelería con cafetería en Haebangchon, el barrio en cuesta al pie de Namsan.
+Empezó en Itaewon en 2013, de la mano de Mipa Lee, que escribía un blog de cocina vegana llamado Alien's Day Out. Según la web del restaurante, aquel primer local cerró a finales de 2026. Queda este, junto a Hongdae, para una comida completa, y una pequeña pastelería con cafetería en Haebangchon, el barrio en cuesta al pie de Namsan.
 
 ## Qué comer
 

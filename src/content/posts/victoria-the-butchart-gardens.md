@@ -54,12 +54,12 @@ faq:
   - q: How long should I spend at The Butchart Gardens?
     a: Allow two to three hours to walk the full circuit at an easy pace. That covers the Sunken, Rose, Japanese, Italian and Mediterranean gardens. Add more time if you are booking afternoon tea in the Dining Room.
   - q: What are the current opening hours?
-    a: Gate hours change with the season. In 2027 they open at 9am or 10am and close between 4pm and 5pm for most of the year, with a 10pm close from Wednesday to Sunday between 1 June and 15 September. Through 6 January the Christmas hours are 3pm to 9pm. The gardens are closed from 18 to 31 January 2027.
+    a: Gate hours change with the season. In 2027 they open at 9am or 10am and close between 4pm and 5pm for most of the year, with a 10pm close from Wednesday to Sunday between 1 June and 15 September. Through 6 January the Christmas hours are 3pm to 9pm. They also close completely for part of January (18 to 31 January in 2027).
   - q: What is the best season to visit?
     a: Spring is best for tulips and other bulbs, and summer for roses and full beds, though summer brings the biggest crowds. Autumn is best for the red Japanese maples. Winter is quieter, and the greenhouses and evergreens carry the visit.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-31'
 ---
 
 ## A Garden Planted Inside a Hole in the Ground
@@ -98,7 +98,7 @@ The gardens change sharply through the year. Each season is worth coming for, bu
 - **Autumn**: the Japanese maples turn red and the paths feel more spacious.
 - **Winter**: the beds are bare, so the structure, evergreens and greenhouses carry the visit.
 
-Opening hours change with the seasons as well. The times below are for the entrance gates. Through 6 January 2027, the Christmas season, they open from 3pm to 9pm. The gardens close completely from 18 to 31 January.
+Opening hours change with the seasons as well. The times below are for the entrance gates. In the Christmas season, through 6 January, they open from 3pm to 9pm. The gardens close completely for part of January, from the 18th to the 31st in 2027.
 
 For the rest of 2027 the gates open from 10am to 4:30pm from 7 to 17 January and throughout February and November, from 9am to 4pm in March and October, and from 9am to 5pm in April, May and the second half of September. From 1 June to 15 September they open at 9am and close at 5pm on Mondays and Tuesdays and 10pm from Wednesday to Sunday.
 

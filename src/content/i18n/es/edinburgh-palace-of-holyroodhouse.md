@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: edinburgh-palace-of-holyroodhouse
-srcHash: 'eb4508daccf3'
+srcHash: '93a921941b2d'
 title: 'Palacio de Holyroodhouse: guía de viaje de Edimburgo (4.6★)'
 description: 'Residencia oficial del monarca en Escocia, el Palacio de Holyroodhouse se alza al final de la Milla Real (Royal Mile), en Canongate, dentro de la Ciudad Vieja de Edimburgo. 4.6★ (23,629 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Al final de la Milla Real (Royal Mile), en Canongate, dentro de la Ciudad Vieja de Edimburgo, se encuentra el Palacio de Holyroodhouse, residencia oficial del monarca en Escocia. Conviene reservar entre 1.5 y 2 horas para recorrer los Aposentos de Estado, las estancias de María Estuardo y las ruinas de la Abadía de Holyrood. Los fines de semana registran la mayor afluencia de 10am a 5pm, así que es preferible ir un lunes, jueves o viernes, o llegar a la apertura de las 9:30am.
@@ -68,7 +68,7 @@ En los alrededores escasea el aparcamiento y las calles son estrechas, por lo qu
 
 Los fines de semana hay mucha gente. Sábados y domingos, la mayor afluencia se concentra de 10am a 5pm, es decir, prácticamente toda la jornada. Es entonces cuando se forman colas en la entrada y se atasca la escalera que sube a las estancias de María Estuardo.
 
-El palacio suele abrir de jueves a lunes, de 9:30 a 16:30 de noviembre a marzo y de 9:30 a 18:00 de abril a octubre. En verano abre a diario. Consulte en la web del Royal Collection Trust las excepciones, como el cierre del 23 al 26 de diciembre de 2026. La mejor manera de evitar las aglomeraciones del fin de semana es acudir entre semana a las 9:30am.
+El palacio suele abrir de jueves a lunes, de 9:30 a 16:30 de noviembre a marzo y de 9:30 a 18:00 de abril a octubre. En verano abre a diario. Consulte en la web del Royal Collection Trust las excepciones, como el cierre en torno a Navidad. La mejor manera de evitar las aglomeraciones del fin de semana es acudir entre semana a las 9:30am.
 
 Más determinante resulta la presencia de la familia real. Cuando esta se aloja en el palacio, la visita se suspende, sobre todo durante la Semana de Holyrood, hacia finales de junio y principios de julio, y también con motivo de otros actos oficiales. Compruebe las fechas de cierre antes de reservar, en especial en verano.
 

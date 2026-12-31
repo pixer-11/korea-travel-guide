@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: paris-louvre-museum
-srcHash: 'e91f95326195'
+srcHash: 'b4da9d85cf5a'
 title: 'Museo del Louvre: guía de viaje de París'
 description: Ve justo a la apertura (9am) un miércoles o viernes, cuando el museo permanece abierto hasta las 9pm y las multitudes se reducen notablemente tras el ajetreo de 12pm a 5pm.
 quickAnswer: Ve justo a la apertura (9am) un miércoles o viernes, cuando el museo permanece abierto hasta las 9pm y las multitudes se reducen notablemente tras el ajetreo de 12pm a 5pm. Entra por la Pirámide o, mejor aún, por la entrada subterránea del Carrousel du Louvre (Metro Palais-Royal–Musée du Louvre, Línea 1) para evitar la cola en superficie. Reserva medio día si quieres ver bien lo más destacado, o un día completo si prefieres pasear con calma.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo debo planear para la visita?
     a: Reserva al menos medio día (3–4 horas) para ver los puntos clave como la Mona Lisa, la Victoria Alada y las grandes pinturas francesas sin prisas; un día completo es ideal para quienes quieran explorar varias alas.
   - q: ¿Debería reservar las entradas con antelación?
-    a: Sí. En las semanas de mayor afluencia, como las del 19 de diciembre de 2026 al 4 de enero de 2027, nadie puede entrar sin reserva. En otras fechas puedes intentarlo sin reservar, pero el museo admite como máximo a 30.000 personas al día y la cola para entrar sin reserva puede ser larga.
+    a: Sí. En las semanas de mayor afluencia, como las de las vacaciones de Navidad, nadie puede entrar sin reserva. En otras fechas puedes intentarlo sin reservar, pero el museo admite como máximo a 30.000 personas al día y la cola para entrar sin reserva puede ser larga.
 ---
 
 Sientes la escala del lugar antes de ver un solo cuadro. La Pirámide de cristal se alza en medio de la Cour Napoléon como un diamante caído en un patio de piedra, y una vez que pasas el control de seguridad y bajas por la escalera mecánica hacia el Carrousel du Louvre, empiezas a percibir la inmensidad del edificio: tres alas, Sully, Denon y Richelieu, que rodean un patio tan grande que podrías perder una tarde entera solo recorriendo su perímetro.

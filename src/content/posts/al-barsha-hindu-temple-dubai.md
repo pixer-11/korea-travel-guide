@@ -88,14 +88,14 @@ faq:
       rituals draw larger crowds.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-22'
+updatedDate: '2026-12-31'
 ---
 
 ## Why go
 
 You come here for the scale, not just the ritual. This is one of the largest Hindu temples in the Gulf, built to serve Dubai's substantial South Asian community, and the architecture alone is worth the trip.
 
-Cream-and-pink stone carved into tight, repeating patterns catches the desert light differently morning versus evening. Multiple shrines sit under one roof (Shiva, Krishna, Ganesh, Balaji among them), so you're not visiting one deity's space but a whole pantheon under a single complex.
+White stone carved into tight, repeating patterns catches the desert light differently morning versus evening. Multiple shrines sit under one roof (Shiva, Krishna, Ganesh, Balaji among them), so you're not visiting one deity's space but a whole pantheon under a single complex.
 
 ## Getting there
 

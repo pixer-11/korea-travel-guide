@@ -1,6 +1,6 @@
 ---
 title: 'GuangFu New Village: Taichung Travel Guide (4.3★)'
-description: GuangFu New Village is a 1950s military dependents' village in Wufeng District, Taichung, now reborn as a low-rise campus of art studios, galleries and indie cafes. 4.3★ (10,801 reviews). What visitors say, hours, and tips.
+description: GuangFu New Village is a 1950s village for government staff in Wufeng District, Taichung, now reborn as a low-rise campus of art studios, galleries and indie cafes. 4.3★ (10,801 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Taichung
 category: hidden-gem
@@ -47,13 +47,7 @@ place:
 tags:
   - taichung
   - old quarter
-quickAnswer: >-
-  GuangFu New Village is a 1950s military dependents' village in Wufeng
-  District, Taichung, now reborn as a low-rise campus of art studios, galleries
-  and indie cafes. It's technically open 24 hours, but the shops and galleries
-  run roughly late morning to evening, so aim for a weekday to dodge weekend
-  crowds. Budget half a day to wander the lanes, browse studios and stop for
-  coffee.
+quickAnswer: GuangFu New Village is a 1950s village for government staff in Wufeng District, Taichung, now reborn as a low-rise campus of art studios, galleries and indie cafes. It's technically open 24 hours, but the shops and galleries run roughly late morning to evening, so aim for a weekday to dodge weekend crowds. Budget half a day to wander the lanes, browse studios and stop for coffee.
 faq:
   - q: How do I get to GuangFu New Village from central Taichung?
     a: It's in Wufeng District, away from the MRT network, so a taxi, rideshare, or rented scooter is the most practical option — figure roughly 30-40 minutes from downtown Taichung.
@@ -64,15 +58,15 @@ faq:
   - q: When is it least crowded?
     a: Weekday mornings are noticeably quieter than weekends, when day-trippers and tour groups fill the main lanes by early afternoon.
   - q: What's nearby worth combining with a visit?
-    a: The National Museum of Natural Science's Wufeng campus and the 921 Earthquake Museum are both a short drive away and pair well with a half-day trip out to this side of Taichung.
+    a: The National Museum of Natural Science's 921 Earthquake Museum is a 10 to 15-minute walk from the GuangFu New Village bus stop and pairs well with a half-day trip out to this side of Taichung.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-24'
+updatedDate: '2026-12-31'
 ---
 
 ## Why go
 
-GuangFu New Village isn't a temple or a night market. It's a village that refused to disappear. Built in the 1950s to house military families, its low concrete rowhouses sat half-abandoned for decades until artists and small businesses moved in and quietly rewired the place.
+GuangFu New Village isn't a temple or a night market. It's a village that refused to disappear. Built in 1956 to house Taiwan Provincial Government staff, its low concrete rowhouses sat half-abandoned for decades until artists and small businesses moved in and quietly rewired the place.
 
 Today you walk narrow lanes lined with mango and banyan trees, past pastel-painted walls, hand-lettered shop signs, and courtyards turned into open-air galleries. It reads less like a tourist attraction and more like a neighborhood that happens to have a lot of interesting people living in it.
 
@@ -80,14 +74,14 @@ Today you walk narrow lanes lined with mango and banyan trees, past pastel-paint
 
 The village sits in Wufeng District, Taichung, on Heping Road near Kengkou Village, a bit removed from the city center, so plan for a taxi, scooter, or bus rather than a walk from the nearest MRT.
 
-Most visitors combine it with a stop at the nearby National Museum of Natural Science's Wufeng campus or the 921 Earthquake Museum, both a short drive away. Parking is available near the entrance, which makes a rental scooter or a short taxi ride from central Taichung the easiest option.
+Most visitors combine it with a stop at the 921 Earthquake Museum, a branch of the National Museum of Natural Science within walking distance. Parking is available near the entrance, which makes a rental scooter or a short taxi ride from central Taichung the easiest option.
 
 ## What to see and do
 
 There's no single "must-see" building. The appeal is in slow wandering. Give yourself time to duck into open studio doors and see what's actually being made that day.
 
 Look out for:
-- Converted military houses now used as ceramics and printmaking studios
+- Former government staff houses now used as ceramics and printmaking studios
 - Rotating art installations tucked into alleys and old doorframes
 - Small independent galleries showing local Taiwanese artists
 - Retro signage and preserved 1950s architecture, largely unchanged in layout

@@ -76,17 +76,17 @@ faq:
     a: Yes, it's an active tomb and place of worship, so cover shoulders and knees, and remove shoes before entering the carpeted interior.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-31'
 ---
 ## Why go
 
-The Green Tomb isn't green at all from the outside. It's the tiles inside that earn the name. Built in 1421 for Sultan Mehmed I, this octagonal mausoleum is one of the clearest surviving statements of early Ottoman architecture, before the empire's aesthetic shifted toward Istanbul's domes and imperial scale.
+The Green Tomb takes its name from the green and turquoise tiles that cover it outside. Built in 1421 for Sultan Mehmed I, this octagonal mausoleum is one of the clearest surviving statements of early Ottoman architecture, before the empire's aesthetic shifted toward Istanbul's domes and imperial scale.
 
 You approach up a quiet street in Yıldırım, Bursa's old core, and the building announces itself long before you reach the door: turquoise-green tiles sheathing an octagon, catching the light differently depending on the hour.
 
 ## What you actually see inside
 
-Step through the entrance and the temperature drops a few degrees, thick stone does that. The interior is where the real craftsmanship lives. Deep cobalt and turquoise tilework climbs the walls in geometric bands, framing a mihrab covered in ceramic panels considered among the finest examples of Ottoman tile art anywhere.
+Step through the entrance and the temperature drops a few degrees thanks to the thick stone walls. The interior is where the real craftsmanship lives. Deep cobalt and turquoise tilework climbs the walls in geometric bands, framing a mihrab covered in ceramic panels considered among the finest examples of Ottoman tile art anywhere.
 
 At the center sits Mehmed I's cenotaph, oversized and tiled in the same palette, surrounded by smaller tombs of his children. Light comes in low through narrow windows, so mornings give you the softest version of the color.
 
@@ -102,7 +102,7 @@ If you're coming from central Bursa, a taxi is the easy way up. The T1 tram take
 
 ## When to go
 
-This is a very popular stop on the Bursa circuit, and it shows, tour groups cycle through steadily once the day gets going. The quiet windows in the forecast are worth planning around.
+This is a very popular stop on the Bursa circuit, and it shows. Tour groups cycle through steadily once the day gets going. The quiet windows in the forecast are worth planning around.
 
 - Weekdays: calmest from 8am to noon
 - Weekends: calmest from 8am to 11am

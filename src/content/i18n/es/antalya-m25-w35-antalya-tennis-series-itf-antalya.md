@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: antalya-m25-w35-antalya-tennis-series-itf-antalya
-srcHash: '51f5c3fb6bcf'
+srcHash: 'f19522cd6713'
 title: 'M25/W35 Antalya Tennis Series (ITF Antalya): fechas, entradas y sede (Antalya)'
 description: Las fechas del M25/W35 Antalya Tennis Series (ITF Antalya) son del 11 al 17 de enero de 2027, en Antalya (Turquía). Es una semana de tenis profesional masculino y femenino sobre tierra batida.
-quickAnswer: Las fechas del M25/W35 Antalya Tennis Series (ITF Antalya) son del 11 al 17 de enero de 2027, en Antalya (Turquía). Es una semana de tenis profesional masculino y femenino sobre tierra batida. En esta categoría del ITF World Tennis Tour, la entrada suele ser gratuita. En las páginas del torneo en itftennis.com, la ITF publica la sede, los cuadros, el orden de juego y los resultados.
+quickAnswer: Las fechas del M25/W35 Antalya Tennis Series (ITF Antalya) son del 11 al 17 de enero de 2027, en Antalya (Turquía). Es una semana de tenis profesional masculino y femenino sobre tierra batida. En esta categoría del ITF World Tennis Tour, la entrada suele ser gratuita. En las páginas del torneo en world.tennis, el organizador publica la sede, los cuadros, el orden de juego y los resultados.
 faq:
   - q: ¿Cuáles son las fechas del M25/W35 Antalya Tennis Series de enero de 2027?
     a: Las fechas son del 11 al 17 de enero de 2027, de lunes a domingo. La primera jornada de la fase previa de individuales es un día antes, el domingo 10 de enero, y la de los cuadros principales de individuales es el martes 12 de enero.
   - q: ¿Hacen falta entradas para el ITF Antalya?
-    a: En la categoría M25 y W35 del ITF World Tennis Tour, el público suele entrar gratis y no existe un sistema de venta de entradas. Los detalles del torneo se publican en su página de itftennis.com.
+    a: En la categoría M25 y W35 del ITF World Tennis Tour, el público suele entrar gratis y no existe un sistema de venta de entradas. Los detalles del torneo se publican en su página de world.tennis.
   - q: ¿Dónde está la sede y cómo se llega?
     a: La sede es el Club Megasaray Hotel, en Kadriye, Belek, en la costa al este de Antalya. Como los autobuses que recorren la franja hotelera son lentos, la mayoría de los espectadores va en taxi o en coche de alquiler.
   - q: ¿Quién juega en un torneo M25/W35?
-    a: 'Son profesionales en busca de puntos para los rankings ATP y WTA: jóvenes promesas recién salidas de la categoría júnior, jugadores que van ascendiendo desde categorías inferiores y profesionales veteranos que regresan tras una lesión. Las listas de inscritos y los cuadros están en itftennis.com.'
+    a: 'Son profesionales en busca de puntos para los rankings ATP y WTA: jóvenes promesas recién salidas de la categoría júnior, jugadores que van ascendiendo desde categorías inferiores y profesionales veteranos que regresan tras una lesión. Las listas de inscritos y los cuadros están en world.tennis.'
   - q: ¿Qué más se puede hacer en Antalya en enero?
     a: En el casco antiguo, Kaleiçi, se encuentran la Puerta de Adriano y el antiguo puerto, mientras que la playa de Konyaaltı invita a pasear en invierno. Tanto las cascadas de Düden como las ruinas de Perge se visitan cómodamente en media jornada.
 ---
@@ -37,7 +37,7 @@ Las letras y los números describen cómo está organizada la semana:
 - **Puntos**: cada victoria otorga puntos para los rankings ATP y WTA, de modo que los partidos cuentan
 - **Formato**: individuales y dobles, con la fase previa de individuales a partir del 10 de enero y los cuadros principales de individuales a partir del 12 de enero
 
-El organizador es World Tennis, entidad conocida hasta junio de 2026 como Federación Internacional de Tenis (ITF). En las páginas de cada semana de Antalya en itftennis.com publica las listas de inscritos, los cuadros, el orden de juego diario y los resultados.
+El organizador es World Tennis, entidad conocida hasta junio de 2026 como Federación Internacional de Tenis (ITF). En las páginas de cada semana de Antalya en world.tennis publica las listas de inscritos, los cuadros, el orden de juego diario y los resultados.
 
 ## Dónde están las pistas
 

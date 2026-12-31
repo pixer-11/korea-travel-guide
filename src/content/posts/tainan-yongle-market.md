@@ -47,6 +47,7 @@ faq:
     a: "Not all of them. Each stall sets its own hours and days off, and many close once they sell out, so check the particular stalls you want before you go."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 ## A market with a food street wrapped around it
 
@@ -61,7 +62,7 @@ This is not a quiet find. It is one of the most-reviewed food spots in Tainan, a
 Tainan food runs to small, slightly sweet dishes, and this block covers most of the classics. Stalls to look for, on the market side and across the road:
 
 - **Wa gui (碗粿):** savoury rice pudding steamed in its own bowl, topped with a thick sauce, sold by several long-running stalls in this stretch.
-- **Spring rolls (春捲):** soft wrappers rolled around vegetables, meat and peanut powder. Jin De (金得) is the stall people queue for.
+- **Spring rolls (春捲):** soft wrappers rolled around vegetables, meat and peanut powder. Jin De (金得), the stall people used to queue for, closed for good on 30 November 2026.
 - **Squid rice noodles (小卷米粉):** thin rice noodles in clear broth with chunks of squid. Several stalls on Guohua Street sell them.
 - **Fried and braised snacks:** fish-paste items, oyster dishes and pork rice bowls are sold along the same stretch.
 

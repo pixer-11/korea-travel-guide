@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: taichung-guangfu-new-village
-srcHash: 'c25fbfa034ba'
+srcHash: '8f160238dede'
 title: 'Aldea Nueva de GuangFu: Guía de viaje de Taichung (4,3★)'
-description: 'La Aldea Nueva de GuangFu es una antigua aldea militar de los años 50 en el distrito de Wufeng, Taichung, hoy reconvertida en un conjunto de estudios de arte, galerías y cafés independientes de baja altura. 4,3★ (10.801 reseñas): qué dicen los visitantes, horarios y consejos.'
-quickAnswer: La Aldea Nueva de GuangFu es una antigua aldea militar de los años 50 situada en el distrito de Wufeng, Taichung, hoy reconvertida en un conjunto de estudios de arte, galerías y cafés independientes de baja altura. Técnicamente está abierta las 24 horas, pero las tiendas y galerías funcionan más o menos entre media mañana y el anochecer, así que conviene ir en día laborable para evitar las multitudes del fin de semana. Calcule medio día para pasear por sus callejones, curiosear en los estudios y hacer una parada para tomar un café.
+description: 'La Aldea Nueva de GuangFu es una aldea de los años 50 construida para funcionarios públicos en el distrito de Wufeng, Taichung, hoy reconvertida en un conjunto de edificios bajos que albergan estudios de arte, galerías y cafés independientes. 4,3★ (10.801 reseñas): qué dicen los visitantes, horarios y consejos.'
+quickAnswer: La Aldea Nueva de GuangFu es una aldea de los años 50 construida para funcionarios públicos y situada en el distrito de Wufeng, Taichung, hoy reconvertida en un conjunto de edificios bajos que albergan estudios de arte, galerías y cafés independientes. Técnicamente está abierta las 24 horas, pero las tiendas y galerías funcionan más o menos entre media mañana y el anochecer, así que conviene ir en día laborable para evitar las multitudes del fin de semana. Calcule medio día para pasear por sus callejones, curiosear en los estudios y hacer una parada para tomar un café.
 faq:
   - q: ¿Cómo se llega a la Aldea Nueva de GuangFu desde el centro de Taichung?
     a: 'Se encuentra en el distrito de Wufeng, fuera de la red de metro (MRT), así que lo más práctico es tomar un taxi, un servicio de transporte privado o alquilar un escúter: cuente unos 30-40 minutos desde el centro de Taichung.'
@@ -15,12 +15,12 @@ faq:
   - q: ¿Cuándo hay menos gente?
     a: Las mañanas entre semana son notablemente más tranquilas que los fines de semana, cuando excursionistas de un día y grupos turísticos llenan los callejones principales ya a primera hora de la tarde.
   - q: ¿Qué otros lugares cercanos merece la pena combinar con la visita?
-    a: La sede de Wufeng del Museo Nacional de Ciencias Naturales y el Museo del Terremoto 921 están a poca distancia en coche y combinan bien con una escapada de medio día a esta zona de Taichung.
+    a: El Museo del Terremoto 921, perteneciente al Museo Nacional de Ciencias Naturales, queda a entre 10 y 15 minutos a pie de la parada de autobús de la Aldea Nueva de GuangFu y encaja muy bien en una escapada de medio día a esta zona de Taichung.
 ---
 
 ## Por qué ir
 
-La Aldea Nueva de GuangFu no es ni un templo ni un mercado nocturno: es una aldea que se negó a desaparecer. Construida en los años 50 para alojar a familias militares, sus hileras de casas bajas de hormigón permanecieron medio abandonadas durante décadas, hasta que artistas y pequeños negocios se instalaron y, poco a poco, le dieron una nueva vida.
+La Aldea Nueva de GuangFu no es ni un templo ni un mercado nocturno: es una aldea que se negó a desaparecer. Las hileras de casas bajas de hormigón, construidas en 1956 para alojar al personal del Gobierno Provincial de Taiwán, permanecieron medio abandonadas durante décadas, hasta que artistas y pequeños negocios se instalaron en ellas y, poco a poco, dieron una nueva vida a la aldea.
 
 Hoy se puede caminar por callejones estrechos flanqueados por árboles de mango y baniano, entre muros pintados en tonos pastel, carteles de tiendas escritos a mano y patios convertidos en galerías al aire libre. El lugar se siente menos como una atracción turística y más como un barrio que, sencillamente, tiene la suerte de albergar a mucha gente interesante.
 
@@ -28,14 +28,14 @@ Hoy se puede caminar por callejones estrechos flanqueados por árboles de mango 
 
 La aldea está en el distrito de Wufeng, Taichung, en Heping Road, cerca de Kengkou Village, algo alejada del centro de la ciudad. Por eso conviene planear el trayecto en taxi, escúter o autobús, ya que no hay ninguna estación de metro (MRT) cercana desde la que ir caminando.
 
-La mayoría de los visitantes aprovecha para combinar la visita con una parada en la cercana sede de Wufeng del Museo Nacional de Ciencias Naturales o en el Museo del Terremoto 921, ambos a poca distancia en coche. Cerca de la entrada hay aparcamiento disponible, lo que hace que alquilar un escúter o tomar un taxi corto desde el centro de Taichung sea la opción más sencilla.
+La mayoría de los visitantes aprovecha para hacer una parada en el Museo del Terremoto 921, una sede del Museo Nacional de Ciencias Naturales a la que se puede llegar a pie. Cerca de la entrada hay aparcamiento disponible, lo que hace que alquilar un escúter o tomar un taxi corto desde el centro de Taichung sea la opción más sencilla.
 
 ## Qué ver y hacer
 
 No existe un único edificio "imprescindible": el atractivo está en pasear sin prisa. Conviene dedicar tiempo a asomarse a las puertas abiertas de los estudios y ver qué se está creando ese mismo día.
 
 Preste atención a:
-- Antiguas viviendas militares reconvertidas en estudios de cerámica y grabado
+- Antiguas viviendas de funcionarios públicos que hoy se utilizan como estudios de cerámica y grabado
 - Instalaciones artísticas rotativas escondidas en callejones y antiguos marcos de puertas
 - Pequeñas galerías independientes que exhiben obra de artistas taiwaneses locales
 - Rótulos de estilo retro y arquitectura de los años 50 conservada, con la distribución original apenas alterada

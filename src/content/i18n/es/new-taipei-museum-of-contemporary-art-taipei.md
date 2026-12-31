@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: new-taipei-museum-of-contemporary-art-taipei
-srcHash: 'b7c82996813a'
+srcHash: '418e33c22b46'
 title: 'Museo de Arte Contemporáneo (MOCA): Guía de Viaje de Taipéi'
-description: 'El Museo de Arte Contemporáneo de Taipéi (MOCA Taipéi) se encuentra en el distrito de Datong, en el número 39 de Chang''an W Rd, dentro de un antiguo edificio escolar de ladrillo rojo que data de principios del siglo XX, a pocos minutos a pie de la estación de metro Zhongshan. 4.4★ (7618 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Museo de Arte Contemporáneo de Taipéi (MOCA Taipéi) se encuentra en el distrito de Datong, en el número 39 de Chang'an W Rd, dentro de un antiguo edificio escolar de ladrillo rojo que data de principios del siglo XX, a pocos minutos a pie de la estación de metro Zhongshan. Cierra los lunes y abre de 10:00 a 18:00 el resto de la semana, con mayor afluencia los fines de semana entre las 11:00 y las 18:00. Reserve entre 90 minutos y dos horas, y vaya un día laborable por la mañana si quiere tener las salas para usted solo.
+description: 'El Museo de Arte Contemporáneo de Taipéi (MOCA Taipéi), ubicado en una antigua escuela de ladrillo rojo de principios del siglo XX cerca de la estación de metro Zhongshan, cerró por obras de restauración el 1 de enero de 2027. 4.4★ (7618 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El Museo de Arte Contemporáneo de Taipéi (MOCA Taipéi) cerró por obras de restauración el 1 de enero de 2027. El aviso de cierre abarca hasta el 31 de marzo de 2027, pero el museo también ha anunciado tres años de obras, así que consulte su web para conocer la fecha de reapertura antes de planificar la visita. El edificio de ladrillo rojo, una antigua escuela de principios del siglo XX, se encuentra en el número 39 de Chang'an W Rd, en el distrito de Datong, a pocos minutos a pie de la estación de metro Zhongshan. Antes del cierre abría de martes a domingo, de 10:00 a 18:00.
 faq:
   - q: ¿Dónde se encuentra exactamente el MOCA Taipéi?
     a: En el distrito de Datong, en la ciudad de Taipéi, en el número 39 de Chang'an W Rd, a pocos minutos a pie de la estación de metro Zhongshan, en las líneas Roja y Verde.
   - q: ¿Cómo se llega al MOCA Taipéi en metro?
-    a: Tome la línea Roja o Verde hasta la estación Zhongshan y camine unos 5 minutos hacia el este por Chang'an West Road hasta llegar al edificio de ladrillo.
+    a: Tome la línea Roja o Verde hasta la estación Zhongshan y camine unos 5 minutos hacia el suroeste hasta llegar al edificio de ladrillo de Chang'an West Road.
   - q: ¿Cuál es el horario de apertura?
-    a: De martes a domingo, de 10:00 a 18:00. El museo permanece cerrado todo el día los lunes.
+    a: El museo cerró por obras de restauración el 1 de enero de 2027. Antes abría de martes a domingo, de 10:00 a 18:00, y cerraba los lunes. Consulte la web del museo para conocer la fecha de reapertura.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
-    a: Las mañanas de días laborables, poco después de la apertura a las 10:00. Los fines de semana se llena entre las 11:00 y las 18:00, así que conviene evitar ese horario si se busca una visita más tranquila.
+    a: Antes del cierre, el momento más tranquilo era por la mañana en días laborables, poco después de la apertura a las 10:00, y los fines de semana había mucha afluencia entre las 11:00 y las 18:00.
   - q: ¿Cuánto tiempo conviene dedicarle a la visita?
     a: Entre 90 minutos y dos horas alcanzan para recorrer la arquitectura permanente, las exposiciones principales y el anexo más pequeño, el MOCA Cube.
 ---
@@ -28,7 +28,7 @@ Se camina por una antigua escuela de ladrillo rojo construida a principios del s
 
 El MOCA Taipéi se ubica en el número 39 de Chang'an West Road, en el distrito de Datong, una parada fácil de sumar si se aloja en cualquier zona del área metropolitana de Taipéi.
 
-La estación más cercana es Zhongshan, en las líneas de metro Roja y Verde, a unos 5 minutos caminando. Al salir, hay que dirigirse hacia Chang'an W Road y caminar hacia el este; la fachada de ladrillo y las ventanas en arco lo hacen inconfundible en cuanto se llega a la cuadra. Si se viene desde más lejos, también hay taxis y estaciones de YouBike en abundancia por la zona.
+La estación más cercana es Zhongshan, en las líneas de metro Roja y Verde, a unos 5 minutos caminando. Camine hacia el sur hasta Chang'an W Road y luego avance un poco hacia el oeste. La fachada de ladrillo y las ventanas en arco lo hacen inconfundible en cuanto se llega a la cuadra. Si se viene desde más lejos, también hay taxis y estaciones de YouBike en abundancia por la zona.
 
 ## Qué ver
 
@@ -43,9 +43,9 @@ Las exposiciones cambian cada pocos meses, de modo que no existe una pieza "impr
 
 ## Cuándo ir
 
-El museo cierra los lunes y abre de martes a domingo, de 10:00 a 18:00. Conviene planificar en torno a ese horario, porque llegar un lunes significa encontrar la puerta cerrada y perder el viaje.
+El museo cerró por obras de restauración el 1 de enero de 2027. El aviso de cierre abarca hasta el 31 de marzo de 2027 e indica que las exposiciones posteriores se anunciarán más adelante. En septiembre de 2026, el museo habló de un cierre de tres años, así que no dé por hecho que estará abierto en primavera.
 
-Los fines de semana hay mucha afluencia, sobre todo entre las 11:00 y las 18:00, cuando grupos turísticos y familias locales se concentran en las salas principales. Si es posible, conviene ir un día laborable por la mañana, poco después de la apertura. Así se consiguen salas más tranquilas, mejores fotos de los pasillos de ladrillo sin otros visitantes de por medio y más espacio para detenerse realmente ante las instalaciones.
+Antes del cierre, el museo abría de martes a domingo, de 10:00 a 18:00, y los fines de semana había mucha afluencia, sobre todo entre las 11:00 y las 18:00. Una vez que vuelva a abrir, si es posible, conviene ir un día laborable por la mañana, poco después de la apertura. Así se consiguen salas más tranquilas, mejores fotos de los pasillos de ladrillo sin otros visitantes de por medio y más espacio para detenerse realmente ante las instalaciones.
 
 Conviene reservar entre 90 minutos y dos horas. Ese tiempo alcanza para ver los detalles del edificio, recorrer la exposición principal y pasar por el anexo MOCA Cube sin apuros.
 
@@ -53,7 +53,7 @@ Conviene reservar entre 90 minutos y dos horas. Ese tiempo alcanza para ver los 
 
 Este es un museo muy visitado, no un hallazgo oculto, así que la clave está en elegir bien el momento, más que en buscar secretos.
 
-Yendo un día laborable, idealmente justo a la apertura de las 10:00, se evita en gran medida la aglomeración del fin de semana. Vale la pena verificar antes de ir las opciones actuales de entradas y pago del museo, ya que pueden cambiar.
+Una vez que el museo vuelva a abrir, vaya un día laborable, a ser posible justo a la hora de apertura, y evitará en gran medida las aglomeraciones del fin de semana. Vale la pena verificar antes de ir las opciones actuales de entradas y pago del museo, ya que pueden cambiar.
 
 No es necesario reservar con anticipación para la entrada general; las filas son poco frecuentes fuera de las tardes de fin de semana. Las normas de comportamiento son las mismas que en cualquier espacio de arte contemporáneo: nada de fotografía con flash cerca de instalaciones sensibles a la luz, hablar en voz baja en las salas más pequeñas y no tocar el ladrillo ni los marcos de las ventanas, ya que forman parte de la estructura histórica y no son un simple decorado.
 
@@ -61,4 +61,4 @@ El error que comete la mayoría de los visitantes es tratar al MOCA como una par
 
 ## Qué combinar cerca
 
-La ubicación del MOCA Taipéi en el distrito de Datong lo deja cerca de las antiguas casas-tienda y el mercado de productos secos de la calle Dihua (Dihua Street), y a un corto trayecto en metro del mercado nocturno de Ningxia. Se puede combinar una mañana en el museo con una tarde recorriendo la calle Dihua, para disfrutar en un solo viaje tanto del arte contemporáneo como del paisaje urbano del viejo Taipéi.
+La ubicación del MOCA Taipéi en el distrito de Datong lo deja cerca de las antiguas casas-tienda y el mercado de productos secos de la calle Dihua (Dihua Street), y a un corto trayecto en metro del mercado nocturno de Ningxia. Mientras el museo permanezca cerrado, la calle Dihua merece una visita por sí sola.

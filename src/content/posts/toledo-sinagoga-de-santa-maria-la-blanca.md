@@ -1,6 +1,6 @@
 ---
 title: 'Sinagoga de Santa María La Blanca: Toledo Travel Guide'
-description: Sinagoga de Santa María La Blanca sits on Calle de los Reyes Católicos in Toledo's old Jewish quarter, open daily 10am–6:45pm. 4.0★ (7,449 reviews). What visitors say, hours, and tips.
+description: Sinagoga de Santa María La Blanca sits on Calle de los Reyes Católicos in Toledo's old Jewish quarter, opening at 10am. 4.0★ (7,449 reviews). What visitors say, hours, and tips.
 country: Spain
 region: Toledo
 category: attraction
@@ -26,23 +26,14 @@ gallery:
 place:
   id: ChIJRYHjrwkLag0Rcen1_lRZK2I
   name: Sinagoga de Santa María La Blanca
-  address: 'C. de los Reyes Católicos, 4, 45002 Toledo, Spain'
+  address: C. de los Reyes Católicos, 4, 45002 Toledo, Spain
   rating: 4
   userRatingsTotal: 7449
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=7073845861305149809&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=7073845861305149809&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 39.8569734
   lng: -4.0306774999999995
   phone: +34 925 22 72 57
-  openingHours:
-    - 'Monday: 10:00 AM – 6:45 PM'
-    - 'Tuesday: 10:00 AM – 6:45 PM'
-    - 'Wednesday: 10:00 AM – 6:45 PM'
-    - 'Thursday: 10:00 AM – 6:45 PM'
-    - 'Friday: 10:00 AM – 6:45 PM'
-    - 'Saturday: 10:00 AM – 6:45 PM'
-    - 'Sunday: 10:00 AM – 6:45 PM'
   busyness:
     updated: 2026-09-12T00:00:00.000Z
     weekdayQuiet:
@@ -56,37 +47,25 @@ place:
       - 16
       - 17
     venueId: ven_49324b5a526c5f316e6563523067614c6b77726a4859524a496843
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - toledo
   - historic site
-quickAnswer: >-
-  Sinagoga de Santa María La Blanca sits on Calle de los Reyes Católicos in
-  Toledo's old Jewish quarter, open daily 10am–6:45pm. It's a well-visited stop,
-  so aim for the 10–11am window (quietest on both weekdays and weekends) rather
-  than the 1pm–6pm weekend crush. Budget 20–30 minutes; it's a single hall, not
-  a sprawling complex.
+quickAnswer: Sinagoga de Santa María La Blanca sits on Calle de los Reyes Católicos in Toledo's old Jewish quarter, opening at 10am. It closes at 6:45pm from 1 March to 15 October and at 5:45pm from 16 October to 28 February. It's a well-visited stop, so aim for 10am to 11am, the quietest hour on both weekdays and weekends, rather than the weekend crush from 1pm onwards. Budget 20–30 minutes; it's a single hall, not a sprawling complex.
 faq:
   - q: What are the opening hours?
-    a: 'Daily, 10:00 AM to 6:45 PM, seven days a week, with no midday closure.'
+    a: It's open daily from 10am to 6:45pm from 1 March to 15 October and from 10am to 5:45pm from 16 October to 28 February, with no midday closure. It's closed on 1 January and 25 December.
   - q: When is it quietest?
-    a: >-
-      Between 10am and 11am, both on weekdays and weekends. Weekend afternoons
-      from 1pm to 6pm are the busiest stretch, so avoid that window if you can.
+    a: Between 10am and 11am, both on weekdays and weekends. Weekend afternoons from 1pm are the busiest stretch, so avoid them if you can.
   - q: How long should I plan to spend there?
-    a: >-
-      20 to 30 minutes is enough; it's a single hall rather than a multi-room
-      complex.
+    a: 20 to 30 minutes is enough; it's a single hall rather than a multi-room complex.
   - q: Is it still an active synagogue?
-    a: >-
-      No. It was converted into a Christian church in 1405 and has no surviving
-      synagogue furnishings; visits today are purely architectural.
+    a: No. It was converted into a Christian church in 1405 and has no surviving synagogue furnishings; visits today are purely architectural.
   - q: What's nearby?
-    a: >-
-      The Sinagoga del Tránsito and the Museo del Greco are both a short walk
-      away in the same Judería district, making it easy to combine all three.
+    a: The Sinagoga del Tránsito and the Museo del Greco are both a short walk away in the same Judería district, making it easy to combine all three.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-17'
+updatedDate: '2026-12-31'
 ---
 ## A synagogue that became a church
 
@@ -96,19 +75,19 @@ Nothing about the exterior hints at what's inside: a plain whitewashed wall on a
 
 ## What the hall actually looks like
 
-Step through and you're in a single rectangular nave, roughly 20 meters deep, divided into five aisles by four rows of octagonal pillars. Each pillar carries horseshoe arches trimmed with pinecone and pine-cone-scroll capitals, an Almohad-style detail borrowed straight from Andalusian mosque architecture.
+Step through and you're in a single rectangular nave, 26 to 28 meters long, divided into five aisles by four rows of octagonal pillars. Each pillar carries horseshoe arches trimmed with pinecone and pine-cone-scroll capitals, an Almohad-style detail borrowed straight from Andalusian mosque architecture.
 
-The plaster capitals and painted wood ceiling survive largely intact from the 12th and 13th centuries. There's a 16th-century altarpiece and a large crucifix at the far end, the only obviously Christian elements in an otherwise Islamic-Jewish architectural shell. No stained glass, no side chapels: the whole point is the repetition of those arches receding down the hall.
+The plaster capitals and painted wood ceiling survive largely intact from the 12th and 13th centuries. There's a 16th-century altarpiece and a large crucifix at the far end, where three small apses were added as chapels. They're the only obviously Christian elements in an otherwise Islamic-Jewish architectural shell. There's no stained glass: the whole point is the repetition of those arches receding down the hall.
 
 ## Visiting: hours, tickets, timing
 
-The building is open every day of the week, 10am to 6:45pm, with no midday closure.
+The building opens daily at 10am, with no midday closure, and closes at 6:45pm from 1 March to 15 October and at 5:45pm from 16 October to 28 February. It's closed on 1 January and 25 December, and shuts at 1pm on 24 and 31 December.
 
 - Address: C. de los Reyes Católicos, 4, 45002 Toledo
 - Time needed: 20-30 minutes covers it fully
 - It's one of Toledo's most-visited monuments, so expect company, especially midday
 - Quietest slot, weekday or weekend alike: 10am–11am, right at opening
-- Busiest: weekend afternoons from 1pm to 6pm, when tour groups and day-trippers from Madrid stack up
+- Busiest: weekend afternoons from 1pm, when tour groups and day-trippers from Madrid stack up
 
 It sits a short walk from the Sinagoga del Tránsito and the El Greco museum, so pairing all three in one loop through the Judería is the efficient move rather than backtracking later.
 
@@ -118,4 +97,4 @@ There's no synagogue furniture, no ark, no women's gallery left to see; the buil
 
 Entry is via ticket at the door, and given the volume of visitors, having exact change or a card ready speeds things along. Because the whole visit is one open hall, there's no fixed circulation route: walk the full length first to feel the scale, then double back along the side aisles to look closely at the capital carvings, which vary more than they first appear.
 
-Arriving right at the 10am opening beats both the tour buses and the early-afternoon crowds documented here, and gives you the hall close to empty for photos down the nave.
+Arriving right at the 10am opening beats both the tour buses and the early-afternoon crowds and gives you the hall close to empty for photos down the nave.

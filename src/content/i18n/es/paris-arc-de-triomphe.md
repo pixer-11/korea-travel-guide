@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: paris-arc-de-triomphe
-srcHash: 'd25d77adb6cc'
+srcHash: '1a603396f2ca'
 title: 'Arco de Triunfo: Guía de Viaje de París'
 description: 'Cómo subir al Arco de Triunfo: 284 escalones y sin ascensor por las obras, horario según la época del año, días de cierre anticipado y la mejor hora para las vistas.'
 quickAnswer: 'Las vistas desde la azotea merecen los 284 escalones, pero no hay otra forma de subir: el ascensor está cerrado por obras. El arco abre a las 10:00 (los martes, a las 11:00) y cierra a las 23:00 de abril a septiembre y a las 22:30 de octubre a marzo; la última entrada es 45 minutos antes. Vaya a la hora de apertura o después de las 20:00, porque los fines de semana se llena entre las 13:00 y las 20:00. Se llega por el paso subterráneo de los Campos Elíseos, nunca cruzando la rotonda.'
@@ -51,7 +51,7 @@ El ascensor está cerrado por obras, así que solo se sube a pie: 284 escalones 
 - **De abril a septiembre:** de 10:00 a 23:00; los martes, desde las 11:00.
 - **De octubre a marzo:** de 10:00 a 22:30; los martes, desde las 11:00.
 - **Última entrada:** 45 minutos antes del cierre.
-- **Navidad y Año Nuevo 2026-27:** cierra a las 16:00 el 24 y el 31 de diciembre, y a las 17:30 el 25 de diciembre y el 1 de enero.
+- **Navidad y Año Nuevo:** cierra antes. En 2026-27: a las 16:00 el 24 y el 31 de diciembre, y a las 17:30 el 25 de diciembre y el 1 de enero.
 - **Festivos:** cierra el 1 de mayo, el 8 de mayo, el 14 de julio y el 11 de noviembre, algunos solo por la mañana. Si su visita cae en uno de ellos, consulte la web oficial.
 
 La primera hora tras la apertura y la noche son lo más tranquilo. Los fines de semana, las escaleras se llenan entre las 13:00 y las 20:00. Para la mejor luz, suba una media hora antes de la puesta de sol y quédese hasta que se enciendan las avenidas.

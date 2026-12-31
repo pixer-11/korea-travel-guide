@@ -92,7 +92,7 @@ faq:
       to the top you need a ticket that includes the lift from there.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-26'
+updatedDate: '2026-12-31'
 ---
 
 ## Getting a ticket
@@ -117,7 +117,7 @@ The top is closed for its yearly maintenance from 4 January to 5 February 2027. 
 
 ## When to go
 
-The tower is open every day of the year, usually from 9:30am to 11:45pm, and from 9am to 12:45am in summer. The last lift to the top leaves at 10:30pm, or at 11pm in summer. On some winter days the stairs close at 5:30pm, and on 31 December 2026 the last entry is at 7pm. The calendar on the official website has the hours for each day.
+The tower is open every day of the year, usually from 9:30am to 11:45pm, and from 9am to 12:45am in summer. The last lift to the top leaves at 10:30pm, or at 11pm in summer. On some winter days the stairs close at 5:30pm, and New Year's Eve can end early (in 2026 the last entry was at 7pm). The calendar on the official website has the hours for each day.
 
 The first hours of the day are the quietest, until about 11am, on weekdays and weekends alike. Saturdays and Sundays are busiest from 2pm to 11pm. If you want to watch a weekend sunset from the top, expect to queue for every lift.
 

@@ -58,7 +58,7 @@ faq:
     a: The first hour after opening and the last two hours of the evening, on any day of the week. Weekends are busiest from 1pm to 8pm.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-26'
+updatedDate: '2026-12-31'
 ---
 
 ## Why climb it
@@ -94,7 +94,7 @@ The lift is closed for modernisation, so the only way up is on foot: 284 steps i
 - **April to September:** 10am to 11pm, Tuesdays from 11am.
 - **October to March:** 10am to 10:30pm, Tuesdays from 11am.
 - **Last entry:** 45 minutes before closing.
-- **Christmas and New Year 2026–27:** closes at 4pm on 24 and 31 December, and at 5:30pm on 25 December and 1 January.
+- **Christmas and New Year:** it closes earlier. In 2026–27: 4pm on 24 and 31 December, 5:30pm on 25 December and 1 January.
 - **Public holidays:** closed on 1 May, 8 May, 14 July and 11 November, on some of them only in the morning. Check the official website if your visit falls on one.
 
 The first hour after opening and the evening are the calmest. At weekends the stairs are full from 1pm to 8pm. For the best light, go up about half an hour before sunset and stay until the avenues light up.

@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: valencia-el-micalet
-srcHash: '5e97006169a5'
+srcHash: '4e629771791c'
 title: 'El Micalet: guía de viaje de Valencia (4.7★)'
 description: 'Campanario gótico y octogonal de la catedral de Valencia, El Micalet se alza en la Plaça de la Reina, en plena Ciutat Vella, y su escalera de caracol de unos 207 peldaños conduce a una vista completa de los tejados de la ciudad. 4.7★ (7,814 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: 'En la Plaça de la Reina, en pleno casco antiguo de Ciutat Vella, se alza El Micalet, el campanario gótico de planta octogonal de la catedral de Valencia. Al subir los unos 207 peldaños de su escalera de caracol se contempla una vista completa de los tejados de la ciudad. Abre de 10am–5:45pm, aunque el horario varía a lo largo del año, por lo que conviene consultar la web oficial de la catedral antes de ir. Es un monumento muy concurrido: si llega a la hora de apertura, se adelantará a los grupos organizados.'
+quickAnswer: 'En la Plaça de la Reina, en pleno casco antiguo de Ciutat Vella, se alza El Micalet, el campanario gótico de planta octogonal de la catedral de Valencia. Al subir los unos 207 peldaños de su escalera de caracol se contempla una vista completa de los tejados de la ciudad. Abre todos los días de 10am a 6:45pm, con último acceso media hora antes del cierre. Es un monumento muy concurrido: si llega a la hora de apertura, se adelantará a los grupos organizados.'
 faq:
   - q: ¿Cuántos escalones tiene El Micalet? ¿Hay ascensor?
     a: Tiene unos 207 peldaños repartidos en una única y estrecha escalera de caracol, y no dispone de ascensor. Como quienes suben y quienes bajan usan la misma escalera, habrá que detenerse de vez en cuando para dejar pasar a otros.
   - q: ¿Cuál es el horario de El Micalet?
-    a: Abre todos los días de 10am–5:45pm, pero el horario de la torre cambia a lo largo del año y en torno a las festividades religiosas. Antes de ir, consulte en la web oficial de la catedral el horario del mes y la hora del último acceso.
+    a: Abre todos los días de 10am a 6:45pm, con último acceso media hora antes del cierre. El horario puede cambiar en torno a las festividades religiosas, así que consulte la web oficial de la catedral si va a visitarla en esas fechas.
   - q: ¿Cuánto tiempo dura la visita?
     a: 'Calcule alrededor de una hora: entre 10 y 15 minutos de subida, de 20 a 30 minutos en la terraza y el tiempo de bajada. Si visita también el interior de la catedral, necesitará más.'
   - q: ¿Cómo se llega a El Micalet?
@@ -39,7 +39,7 @@ Antes de empezar, conviene tener en cuenta lo siguiente:
 
 ## Lo que ofrece la terraza superior
 
-Primero se sale entre las campanas y después a una terraza abierta, rodeada por un pretil de piedra. No hay mirador exento que muestre mejor la trama del casco antiguo.
+Se sale a una terraza abierta, rodeada por un pretil de piedra. La sala de campanas no forma parte de la subida habitual y solo se puede ver si se reserva una visita para un toque de campanas. No hay mirador exento que muestre mejor la trama del casco antiguo.
 
 Mire primero hacia abajo. Las cúpulas y los campanarios de Ciutat Vella se apiñan junto a la catedral. Al lado, en la Plaça de la Mare de Déu, destaca la cúpula de teja azul de la Basílica de la Mare de Déu dels Desemparats. Algo más lejos se distinguen la silueta de la cubierta del Mercado Central y la torre de Santa Catalina.
 
@@ -55,7 +55,7 @@ Este tribunal lleva siglos resolviendo los conflictos de riego entre los agricul
 
 ## Cómo subir sin apreturas
 
-Las entradas a la torre se venden en su base y no están incluidas en la de la catedral. Los precios vigentes figuran en la taquilla y en la web oficial de la catedral. Pregunte allí también por la hora del último acceso, que es anterior al cierre anunciado de las 5:45pm.
+Las entradas a la torre se venden en su base y no están incluidas en la de la catedral. Los precios vigentes figuran en la taquilla y en la web oficial de la catedral. El último acceso es media hora antes del cierre de las 6:45pm.
 
 Llegar justo a las 10am suele permitir adelantarse a los grupos organizados, que recorren el casco antiguo a partir de media mañana. Con la escalera llena hay que detenerse sin cesar para ceder el paso, por lo que esa primera franja es la que más se nota aquí. A última hora de la tarde también suele haber menos gente, una vez que se marchan los excursionistas, aunque entonces el cierre está cerca.
 

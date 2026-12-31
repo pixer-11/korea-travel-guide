@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-york-city-ci-siamo
-srcHash: 'cb01ca68b9e8'
+srcHash: '480a8b353d24'
 title: Ci Siamo en la ciudad de Nueva York
 description: Ci Siamo es un restaurante italiano moderno del Union Square Hospitality Group de Danny Meyer, ubicado en la zona de Hudson Yards/Manhattan West, en Manhattan, conocido sobre todo por su Rigatoni Alla Gricia.
 quickAnswer: 'Ci Siamo es un restaurante italiano moderno del Union Square Hospitality Group de Danny Meyer, ubicado en la zona de Hudson Yards/Manhattan West, en Manhattan, conocido sobre todo por su Rigatoni Alla Gricia. Encabezó la lista Top 100 Places to Eat in the U.S. de Yelp en 2026, por lo que conseguir reserva es, sin duda, la parte más difícil de la visita: reserva con toda la anticipación que permita la plataforma y reconfirma el horario antes de ir.'
@@ -42,7 +42,7 @@ Se puede esperar el ambiente cuidado y orientado al servicio característico de 
 
 ## Cuándo ir y cómo reservar
 
-Dado que el puesto n.º 1 a nivel nacional es una noticia reciente en el circuito de medios gastronómicos, es probable que la demanda se mantenga elevada durante 2026 antes de normalizarse. Las reservas para el almuerzo suelen ser más fáciles de conseguir que las de la cena en los restaurantes de USHG en general, y las ventanas de reserva en Resy normalmente se abren con un número fijo de semanas de anticipación: pon un recordatorio en el calendario y prepárate para reservar justo cuando se abra la ventana si buscas una fecha específica.
+Las reservas para el almuerzo suelen ser más fáciles de conseguir que las de la cena en los restaurantes de USHG en general, y las ventanas de reserva en Resy normalmente se abren con un número fijo de semanas de anticipación: pon un recordatorio en el calendario y prepárate para reservar justo cuando se abra la ventana si buscas una fecha específica.
 
 A los comensales solos o en pareja a veces les va mejor con cancelaciones de último momento que a los grupos más grandes.
 

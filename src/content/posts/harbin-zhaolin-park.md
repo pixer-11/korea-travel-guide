@@ -36,21 +36,21 @@ place:
 tags:
   - harbin
   - park
-quickAnswer: Zhaolin Park is a small old park in Harbin's Daoli District, a block from Central Street, and the place where the city's ice lantern shows began in 1963. The 53rd show is planned to open on December 30, 2026 with free entry; the park has been closed since December 17 while it's built, so check that it has opened before you go. Come after dark, when the ice is lit from inside, and give it about an hour. The nearest metro stop is Zhaolin Park on Line 3.
+quickAnswer: Zhaolin Park is a small old park in Harbin's Daoli District, a block from Central Street, and the place where the city's ice lantern shows began in 1963. The show opens in late December and lasts until the ice softens in February; the 53rd opened on December 30, 2026. It's free, and you don't need a ticket or a booking. Come after dark, when the ice is lit from inside, and give it about an hour. The nearest metro stop is Zhaolin Park on Line 3.
 faq:
   - q: Where is Zhaolin Park?
     a: At 377 Senlin Street (森林街) in Daoli District, on the south bank of the river. It is a short walk from Central Street, and Zhaolin Park station on Metro Line 3 is close by.
   - q: When do the ice lanterns open?
-    a: The city announced December 30, 2026 as the planned opening day. The park closed on December 17 for building work, and the final date was still to be confirmed on December 22. The show normally runs until the ice softens in February.
+    a: The 53rd show opened on December 30, 2026, after the park had been closed from December 17 for building work. The show normally runs until the ice softens in February.
   - q: Do I need a ticket for the ice lanterns?
-    a: No ticket is planned for this edition, which is announced as free. On very busy holidays the organisers can limit how many people come in, so allow some extra time.
+    a: No. The show is free, and you can walk in without a ticket or a booking. On very busy holidays the organisers can limit how many people come in, so allow some extra time.
   - q: Should I see this or Harbin Ice and Snow World?
     a: If you only have one evening, Ice and Snow World is the bigger spectacle. Zhaolin Park is the original, on a human scale, and it's easy to add to a walk along Central Street.
   - q: Is it worth a visit outside winter?
     a: As a quiet break, yes. There's a small lake with old wooden footbridges, and shade in summer. It isn't worth a special trip.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-31'
 ---
 
 ## Where Harbin's ice lanterns began
@@ -59,9 +59,9 @@ The park was laid out in 1906, when Harbin was a young railway town. It took its
 
 In 1963 the park held its first ice lantern show, with lamps set inside blocks and figures of ice. That idea grew into the winter festival Harbin is now known for. The giant ice buildings have since moved across the river to Ice and Snow World, while Zhaolin Park has kept the older tradition of carved figures, small pavilions and lanterns among the trees.
 
-## This winter's show
+## The show in winter 2026–27
 
-The 53rd ice lantern garden party is planned to start on December 30, 2026, and entry is announced as free. The park has been closed since December 17 while the carvers work. If you're in Harbin around New Year, ask your hotel whether it has opened, or walk past the gate from Central Street.
+The 53rd ice lantern garden party opened on December 30, 2026. It covers eight hectares and has more than 310 ice and snow works. There are heated cabins in the park and free hot ginger tea, which you'll be glad of after an hour outside.
 
 Last winter the show was open from 10am to 9pm. By day you can see the carving. The lamps go on as it gets dark, which is just before 4pm around New Year, and that's when most people come.
 

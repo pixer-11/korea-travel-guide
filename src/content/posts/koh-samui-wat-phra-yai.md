@@ -70,39 +70,23 @@ quickAnswer: >-
   stalls below.
 faq:
   - q: What are the opening hours for Wat Phra Yai?
-    a: >-
-      It's open daily from 7:00 AM to 6:30 PM, with the same hours every day of
-      the week.
+    a: It's open daily from 7:00 AM to 6:30 PM, with the same hours every day of the week.
   - q: When is the quietest time to visit?
-    a: >-
-      Both weekdays and weekends are calmest between 7am and 9am, right after
-      opening. Weekend afternoons from 10am to 3pm see the heaviest tour bus
-      traffic.
+    a: Both weekdays and weekends are calmest between 7am and 9am, right after opening. Tour bus traffic is heaviest from 10am to 3pm at weekends.
   - q: Is there an entrance fee?
-    a: >-
-      No, entry is free, though there's a donation box near the main statue and
-      small change is appreciated.
+    a: No, entry is free, though there's a donation box near the main statue and small change is appreciated.
   - q: How do I get to Wat Phra Yai?
-    a: >-
-      It's on the northeast coast in Bo Put, about a 10-15 minute drive from
-      Chaweng and just a few minutes from Samui Airport. Rental scooters, taxis,
-      and coastal songthaews all serve the area.
+    a: It's on the northeast coast in Bo Put, about a 10-15 minute drive from Chaweng and just a few minutes from Samui Airport. Rental scooters, taxis, and coastal songthaews all serve the area.
   - q: What should I wear?
-    a: >-
-      Cover your shoulders and knees; this is an active temple and the dress
-      code is enforced. A scarf or sarong works if you're in shorts or a tank
-      top, and you'll need to remove shoes on any raised temple floor.
+    a: Cover your shoulders and knees; this is an active temple and the dress code is enforced. A scarf or sarong works if you're in shorts or a tank top, and you'll need to remove shoes on any raised temple floor.
   - q: What else is nearby?
-    a: >-
-      Bo Put's Fisherman's Village is just a few minutes away, with restored
-      shophouses turned into cafes and restaurants, plus a Friday-night walking
-      street market.
+    a: Bo Put's Fisherman's Village is just a few minutes away, with restored shophouses turned into cafes and restaurants, plus a Friday-night walking street market.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-11'
+updatedDate: '2026-12-31'
 ---
 
-The 12-metre gilded Buddha at Wat Phra Yai has watched over Koh Samui's northeast coast since 1972, seated cross-legged on a raised platform on a tiny rock islet joined to Bo Put by a short causeway. You see it from the road long before you arrive: a wall of gold leaf catching the light above the palm line, visible from planes on final approach into Samui Airport just a couple of kilometres away.
+The 12-metre golden Buddha at Wat Phra Yai has watched over Koh Samui's northeast coast since 1972, seated cross-legged on a raised platform on a tiny rock islet joined to Bo Put by a short causeway. You see it from the road long before you arrive: a wall of golden-yellow tiles catching the light above the palm line, visible from planes on final approach into Samui Airport just a couple of kilometres away.
 
 That proximity to the airport is part of what makes it Samui's most-photographed landmark. It's a working temple, not a museum piece, and monks still live and study in the surrounding buildings even as tour vans idle in the car park below.
 
@@ -118,7 +102,7 @@ The views back toward Bo Put pier and Koh Fan Noi, the even smaller islet just b
 
 Wat Phra Yai is firmly on every Samui day-tour itinerary, so this is not a quiet, undiscovered corner of the island. Expect coach groups, selfie sticks and a steady flow of foot traffic most of the day.
 
-The data backs up what you'd guess: weekends get genuinely busy between 10am and 3pm, when multiple tour buses tend to arrive back to back. Both weekdays and weekends are calmest from 7am to 9am, right at opening, before the groups mobilise.
+Weekends get genuinely busy between 10am and 3pm, when several tour buses tend to arrive back to back. Both weekdays and weekends are calmest from 7am to 9am, right at opening, before the groups mobilise.
 
 Arriving in that early window gets you a near-empty staircase and softer morning light for photos, a real difference at a site this popular.
 
@@ -152,4 +136,4 @@ Most visitors reach Wat Phra Yai by rental car, scooter or taxi from Chaweng or 
   - There's no entrance fee, though a small donation box sits near the main platform
   - Parking is free and informal, in the gravel lot beside the causeway
 
-Plan for 30 to 45 minutes on-site; longer if you want to browse the market or wait out a cruise-ship crowd. Because it sits so close to the airport, it also works well as a first or last stop on a Samui itinerary, a quick dose of gold-leaf spectacle either fresh off the plane or on the way to catch a flight home.
+Plan for 30 to 45 minutes on-site; longer if you want to browse the market or wait out a cruise-ship crowd. Because it sits so close to the airport, it also works well as a first or last stop on a Samui itinerary, a quick dose of golden spectacle either fresh off the plane or on the way to catch a flight home.

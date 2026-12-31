@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: harbin-zhaolin-park
-srcHash: '537bcf4ee239'
+srcHash: '0c94c19599e7'
 title: 'Parque Zhaolin: Guía de viaje de Harbin'
 description: El parque Zhaolin, junto a la calle Central, es donde nacieron en 1963 los faroles de hielo de Harbin. Qué esperar este invierno y el resto del año.
-quickAnswer: El parque Zhaolin es un parque pequeño y antiguo del distrito de Daoli, a una manzana de la calle Central, y el lugar donde nació en 1963 la muestra de faroles de hielo de Harbin. La 53.ª edición está prevista para el 30 de diciembre de 2026, con entrada gratuita. El parque está cerrado desde el 17 de diciembre por el montaje, así que conviene confirmar que ha abierto antes de ir. Lo mejor es ir de noche, cuando el hielo se ilumina por dentro, y dedicarle una hora. La parada de metro más cercana es Zhaolin Park, en la línea 3.
+quickAnswer: El parque Zhaolin es un parque pequeño y antiguo del distrito de Daoli, a una manzana de la calle Central, y el lugar donde nació en 1963 la muestra de faroles de hielo de Harbin. La muestra abre a finales de diciembre y dura hasta que el hielo se ablanda, en febrero; la 53.ª edición abrió el 30 de diciembre de 2026. Es gratuita y no hace falta entrada ni reserva. Lo mejor es ir de noche, cuando el hielo se ilumina por dentro, y dedicarle una hora. La parada de metro más cercana es Zhaolin Park, en la línea 3.
 faq:
   - q: ¿Dónde está el parque Zhaolin?
     a: En el número 377 de la calle Senlin (森林街), en el distrito de Daoli, en la orilla sur del río. Queda a un paseo corto de la calle Central, y la estación Zhaolin Park de la línea 3 está cerca.
   - q: ¿Cuándo abren los faroles de hielo?
-    a: La ciudad anunció el 30 de diciembre de 2026 como fecha prevista. El parque cerró el 17 de diciembre por las obras de montaje, y el día 22 la fecha definitiva seguía sin confirmarse. La muestra suele durar hasta que el hielo se ablanda, en febrero.
+    a: La 53.ª edición abrió el 30 de diciembre de 2026, después de que el parque cerrara el día 17 por el montaje. La muestra suele durar hasta que el hielo se ablanda, en febrero.
   - q: ¿Hace falta entrada para ver los faroles?
-    a: Para esta edición se ha anunciado acceso gratuito, sin entrada. En los festivos de más afluencia, la organización puede limitar el número de visitantes, así que conviene ir con tiempo.
+    a: No. Es gratuita y se entra sin billete ni reserva. En los festivos de más afluencia, la organización puede limitar el número de visitantes, así que conviene ir con tiempo.
   - q: ¿Es mejor este parque o Harbin Ice and Snow World?
     a: Con una sola noche, Ice and Snow World es el gran espectáculo. El parque Zhaolin es el original, a escala humana, y se añade fácilmente a un paseo por la calle Central.
   - q: ¿Merece la pena fuera del invierno?
@@ -24,9 +24,9 @@ El parque se trazó en 1906, cuando Harbin era una joven ciudad ferroviaria. Su 
 
 En 1963 el parque acogió la primera muestra de faroles de hielo, con lámparas dentro de bloques y figuras de hielo. De aquella idea salió el festival de invierno por el que hoy se conoce a Harbin. Los grandes edificios de hielo pasaron después a la otra orilla, a Ice and Snow World, y el parque Zhaolin ha conservado la tradición antigua de figuras talladas, pequeños pabellones y faroles entre los árboles.
 
-## La muestra de este invierno
+## La muestra del invierno 2026-27
 
-La 53.ª edición está prevista para el 30 de diciembre de 2026 y se ha anunciado con entrada gratuita. El parque está cerrado desde el 17 de diciembre mientras trabajan los escultores. Quien esté en Harbin por Año Nuevo puede preguntar en su hotel si ya ha abierto, o acercarse a la puerta desde la calle Central.
+La 53.ª edición abrió el 30 de diciembre de 2026. Ocupa ocho hectáreas y reúne más de 310 obras de hielo y nieve. En el parque hay casetas con calefacción para entrar en calor y se reparte té de jengibre caliente gratis.
 
 El invierno pasado abría de 10:00 a 21:00. De día se aprecia la talla. Las lámparas se encienden al oscurecer, poco antes de las 16:00 por Año Nuevo, y es entonces cuando llega más gente.
 

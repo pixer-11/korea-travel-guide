@@ -75,10 +75,10 @@ faq:
   - q: How much time should I plan for a visit?
     a: Budget at least half a day (3–4 hours) to see key highlights like the Mona Lisa, Winged Victory, and major French paintings without rushing; a full day suits those who want to explore multiple wings.
   - q: Should I book tickets in advance?
-    a: Yes. In the busiest weeks nobody gets in without a reservation, as from 19 December 2026 to 4 January 2027. At other times you can try without one, but the museum admits at most 30,000 people a day and the walk-up line can be long.
+    a: Yes. In the busiest weeks, such as the Christmas holidays, nobody gets in without a reservation. At other times you can try without one, but the museum admits at most 30,000 people a day and the walk-up line can be long.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-31'
 ---
 You feel the scale of the place before you see a single painting. The glass Pyramid sits in the middle of the Cour Napoléon like a diamond dropped into a stone courtyard, and once you're through security and down the escalator into the Carrousel du Louvre, the sheer size of the building starts to sink in, three wings, Sully, Denon and Richelieu, wrapping around a courtyard so large you could lose an afternoon just walking its perimeter.
 

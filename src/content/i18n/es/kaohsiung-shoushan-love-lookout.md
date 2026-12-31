@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kaohsiung-shoushan-love-lookout
-srcHash: '90967c41c7eb'
+srcHash: '542a63847f51'
 title: 'Mirador LOVE del Shoushan: guía de viaje de Kaohsiung (4,5★)'
 description: 'El mirador LOVE del Shoushan (Monte de los Monos) se encuentra en el distrito de Gushan, en Kaohsiung, y es célebre por su letrero metálico iluminado "LOVE" y sus vistas panorámicas sobre el puerto y el perfil urbano. 4,5★ (8.737 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'El mirador LOVE del Shoushan (Monte de los Monos) se encuentra en el distrito de Gushan, en Kaohsiung, y es célebre por su letrero metálico iluminado "LOVE" y sus vistas panorámicas sobre el puerto y el perfil urbano. Permanece abierto las 24 horas todos los días, así que el momento más tranquilo para visitarlo es entre las 7:00 y las 8:00 de la mañana entre semana, mucho antes de que lleguen los autobuses turísticos y las multitudes en busca de fotos. Calcule entre 30 y 45 minutos para la visita y vigile sus pertenencias: este es territorio de macacos.'
@@ -18,7 +18,7 @@ faq:
     a: Los macacos de roca de Formosa habitan la zona y están acostumbrados a la gente, pero no son mansos. Conviene mantener la comida escondida y evitar el contacto visual directo para prevenir comportamientos agresivos.
 ---
 
-Al subir por las curvas cerradas de la carretera Shoushan, los árboles se abren de pronto para dar paso a una plataforma de concreto que se asoma hacia el estrecho de Taiwán. Ese es el mirador. Las grandes letras metálicas de "LOVE", pintadas de rojo y de la altura del pecho, están orientadas de tal forma que en cada fotografía aparecen de fondo el puerto y los edificios de gran altura de Kaohsiung.
+Al subir por las curvas cerradas de la carretera Shoushan, los árboles se abren de pronto para dar paso a una terraza pavimentada desde la que se domina la ciudad. Ese es el mirador. En el borde de la terraza se alzan las grandes letras blancas de "LOVE", salpicadas de pequeñas luces, de modo que en las fotos de todos los visitantes aparecen de fondo los edificios de gran altura de Kaohsiung. La obra se llama LOVE傳聲筒 («tubo acústico LOVE»), y en cada extremo sobresale una pequeña bocina.
 
 Bajo la baranda, el puerto se despliega en miniatura: grúas de contenedores, transbordadores que cruzan hacia la isla de Cijin y una línea de costa que se pierde entre la neblina. Al atardecer, las luces de la ciudad comienzan a encenderse manzana por manzana, y las letras de LOVE también se iluminan; es en ese momento cuando, según la mayoría, la vista realmente hace justicia a su fama.
 

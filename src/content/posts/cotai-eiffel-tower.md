@@ -47,7 +47,7 @@ faq:
   - q: Where exactly is the Eiffel Tower in Macau?
     a: It stands in front of The Parisian Macao (巴黎人酒店) on the Cotai Strip, across the road from The Venetian Macao. Access to the platforms is from inside the hotel.
   - q: What are the opening hours?
-    a: The platforms are open 12:00–11:00 PM when the weather allows, with last entry at 10:15 PM. The tower is closed from 26 December 2026 to 1 January 2027 while the New Year's Eve countdown is set up, so check The Parisian's official site if you're coming around New Year.
+    a: The platforms are open 12:00–11:00 PM when the weather allows, with last entry at 10:15 PM. At the end of the year the tower can close for several days while the New Year's Eve countdown is set up (26 December to 1 January in 2026), so check The Parisian's official site if you're coming around then.
   - q: How do I get there?
     a: Taxis all know The Parisian. Free Sands resort shuttles run from points such as the ferry terminals and the Border Gate area (check current routes on the official site), and the Taipa Line of the light rail has Cotai stations within walking distance.
   - q: How long should I spend at the tower?
@@ -56,7 +56,7 @@ faq:
     a: Yes, if you time it well. The tower is lit after dark and the platforms are open until 11:00 PM, so a late-afternoon visit lets you catch daylight views, dusk and the illuminated tower.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-31'
 ---
 
 ## Half the height, every girder

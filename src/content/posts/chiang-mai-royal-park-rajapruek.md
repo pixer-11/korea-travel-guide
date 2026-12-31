@@ -76,13 +76,13 @@ faq:
       showers.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-22'
+updatedDate: '2026-12-31'
 ---
 ## What's actually here
 
-Royal Park Rajapruek was built for Thailand's 2006 royal horticultural expo and never closed after. The grounds cover roughly 80 hectares of themed gardens: a Chinese garden, a Japanese garden, a rose garden, cactus and bonsai sections, all arranged along paved paths and connected by a small tram.
+Royal Park Rajapruek was built for Thailand's 2006 royal horticultural expo and stayed on as a public park. The grounds cover roughly 80 hectares of themed gardens: a Chinese garden, a Japanese garden, a rose garden, cactus and bonsai sections, all arranged along paved paths and connected by a small tram.
 
-The centerpiece is the Ho Kham Royal Pavilion, a golden, multi-tiered teak structure built in traditional Lanna style, honoring King Bhumibol. A separate commemorative chapel and sculpture displays round out the grounds, all set against the backdrop of Doi Suthep to the north.
+The centerpiece is the Ho Kham Royal Pavilion, a reddish-brown, two-story building of timber and masonry in traditional Lanna style, honoring King Bhumibol. A separate commemorative chapel and sculpture displays round out the grounds, all set against the backdrop of Doi Suthep to the north.
 
 Expect two to three hours if you walk it, less if you take the tram between garden zones.
 
@@ -108,4 +108,4 @@ Buy your ticket at the entrance gate; check current admission and any electric-t
 - Wear closed shoes; gravel and uneven garden paths are common throughout.
 - Bring water. Shade is inconsistent between garden sections, especially at midday.
 
-Given the very-popular status and the weekend crowds, this isn't a low-key back road anymore. It draws tour groups and local families in equal number, so treat a weekend visit as a full-crowd event and plan accordingly, or shift to a weekday if your schedule allows it.
+The park draws large crowds at weekends. It draws tour groups and local families in equal number, so treat a weekend visit as a full-crowd event and plan accordingly, or shift to a weekday if your schedule allows it.

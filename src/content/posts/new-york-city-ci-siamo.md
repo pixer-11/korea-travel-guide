@@ -58,7 +58,7 @@ faq:
     a: Combine your meal with a walk through Hudson Yards' retail and public plaza, or extend into the High Line, which runs just a few blocks away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-24'
+updatedDate: '2026-12-31'
 ---
 
 ## Why Ci Siamo Matters Right Now
@@ -83,7 +83,7 @@ Expect the polished, service-forward atmosphere associated with Danny Meyer rest
 
 ## When to Go and How to Book
 
-Given the No. 1 national ranking is fresh news in the food-media cycle, demand is likely to be elevated through 2026 before it normalizes. Lunch reservations tend to be easier to secure than dinner at USHG restaurants generally, and booking windows typically open a set number of weeks in advance on Resy, set a calendar reminder and be ready right when the window opens if you want a specific date. Solo diners or pairs sometimes have better luck with last-minute cancellations than larger parties.
+Lunch reservations tend to be easier to secure than dinner at USHG restaurants generally, and booking windows typically open a set number of weeks in advance on Resy, set a calendar reminder and be ready right when the window opens if you want a specific date. Solo diners or pairs sometimes have better luck with last-minute cancellations than larger parties.
 
 ## Nearby & Practical Tips
 

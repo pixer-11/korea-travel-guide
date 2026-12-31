@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: bangkok-national-museum-bangkok
-srcHash: 'ff7884349e5a'
+srcHash: '748ed9226464'
 title: 'Museo Nacional: Guía de viaje de Bangkok (4,7★)'
 description: 'El Museo Nacional de Bangkok, justo al norte de Sanam Luang y cerca del Gran Palacio, es el museo más grande del sudeste asiático y el mejor lugar del país para ver insignias reales, carrozas funerarias y arte budista bajo un mismo techo. 4,7★ (10.120 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Museo Nacional de Bangkok, justo al norte de Sanam Luang y cerca del Gran Palacio, es el museo más grande del sudeste asiático y el mejor lugar del país para ver insignias reales, carrozas funerarias y arte budista bajo un mismo techo. Dedícale entre dos y tres horas, viste algo que cubra hombros y rodillas, y si puedes coincidir con el horario, participa en una visita guiada gratuita en inglés (se ofrecen en días determinados). Procura ir en la mañana de un día de semana para evitar las multitudes de los buses turísticos y el calor más intenso.
+quickAnswer: El Museo Nacional de Bangkok, justo al norte de Sanam Luang y cerca del Gran Palacio, es el museo más grande del sudeste asiático y el mejor lugar del país para ver insignias reales, carrozas funerarias y arte budista bajo un mismo techo. Dedícale entre dos y tres horas, viste algo que cubra hombros y rodillas, y si puedes coincidir con el horario, participa en una visita guiada gratuita en inglés (se ofrecen en días determinados). Procura ir un miércoles, jueves o viernes por la mañana para evitar las multitudes de los buses turísticos y el calor más intenso.
 faq:
   - q: ¿Cuánto tiempo debo reservar para la visita?
     a: Planea entre dos y tres horas para ver bien las salas principales, más si haces una visita guiada o te detienes a contemplar las galerías de arte organizadas cronológicamente.
@@ -26,13 +26,13 @@ El Museo Nacional de Bangkok ocupa el antiguo Wang Na, el "Palacio Delantero" co
 
 ## Cómo llegar
 
-El museo está en Na Phra That Road, frente a Sanam Luang, el gran campo público junto al Gran Palacio. No hay ninguna estación de MRT o BTS a una distancia cómoda a pie, así que la mayoría de la gente llega por río o por carretera: toma el Chao Phraya Express Boat hasta el muelle Tha Chang y camina unos diez minutos hacia el norte, o toma un taxi o tuk-tuk directamente hasta la puerta del museo; el tráfico en este barrio antiguo puede ser lento, así que calcula tiempo adicional.
+El museo está en Na Phra That Road, frente a Sanam Luang, el gran campo público junto al Gran Palacio. No hay ninguna estación de MRT o BTS a una distancia cómoda a pie, así que la mayoría de la gente llega por río o por carretera. Toma el Chao Phraya Express Boat hasta el muelle Tha Chang y camina unos diez minutos hacia el norte, o toma un taxi o tuk-tuk directamente hasta la puerta del museo. El tráfico en este barrio antiguo puede ser lento, así que calcula tiempo adicional.
 
 Si ya estás visitando el Gran Palacio o Wat Pho, es fácil añadirlo a la misma salida de medio día, ya que todo queda a 15-20 minutos a pie entre sí.
 
 ## Qué ver
 
-Empieza en la Capilla Buddhaisawan (Buddhaisawan Chapel), justo después de la entrada principal, donde la venerada imagen del Phra Buddha Sihing descansa bajo murales del techo que representan la vida de Buda; esto solo ya justifica la visita aunque te saltes todo lo demás. A partir de ahí, los edificios principales de exposición albergan el recorrido cronológico del museo por la historia del arte tailandés, que va desde la cerámica prehistórica de Ban Chiang hasta la escultura de los períodos Dvaravati, jemer, Sukhothai y Ayutthaya.
+Empieza en la Capilla Buddhaisawan (Buddhaisawan Chapel), justo después de la entrada principal, donde la venerada imagen del Phra Buddha Sihing descansa bajo los murales del techo que representan la vida de Buda. Esto solo ya justifica la visita aunque te saltes todo lo demás. A partir de ahí, los edificios principales de exposición albergan el recorrido cronológico del museo por la historia del arte tailandés, que va desde la cerámica prehistórica de Ban Chiang hasta la escultura de los períodos Dvaravati, jemer, Sukhothai y Ayutthaya.
 
 No te pierdas la Casa Roja (Tamnak Daeng), una residencia real de teca trasladada aquí desde el antiguo Gran Palacio, ni el Salón de las Carrozas (Chariot Hall), donde enormes carrozas funerarias doradas —usadas para transportar los restos reales en las ceremonias de cremación— se alzan imponentes. Las galerías de armas y artes decorativas, llenas de incrustaciones de nácar, marfil e insignias ceremoniales, completan una visita que fácilmente llena dos o tres horas si lees los carteles explicativos.
 
@@ -40,12 +40,12 @@ No te pierdas la Casa Roja (Tamnak Daeng), una residencia real de teca trasladad
 
 El museo cierra los lunes y martes, así que planea tu visita entre miércoles y domingo. El museo ofrece visitas guiadas gratuitas en inglés en días determinados, y las visitas en tailandés son más frecuentes; revisa el horario publicado en la entrada o pregunta en la taquilla al llegar, ya que estos horarios pueden cambiar.
 
-Las mañanas son más frescas y tranquilas que las tardes, y llegar temprano también significa mejor luz natural para los murales en los pabellones sin aire acondicionado. Como los edificios están repartidos entre patios abiertos, una mañana nublada o una justo después de que pase el calor del mediodía resulta mucho más cómoda que una visita al mediodía en temporada seca.
+Las mañanas son más frescas y tranquilas que las tardes, y llegar temprano también significa mejor luz natural para los murales en los pabellones sin aire acondicionado. Como los edificios están repartidos entre patios abiertos, resulta mucho más cómodo ir una mañana nublada que al mediodía en temporada seca.
 
 ## Cómo visitarlo como un local
 
 Vístete como lo harías para cualquier templo o palacio tailandés: hombros y rodillas cubiertos, y evita las sandalias tipo chancla si puedes, ya que algunas salas siguen aplicando esta norma con rigor aunque se trate de un museo y no de un templo activo. Compra tu entrada en la taquilla justo después de la puerta; es una operación sencilla que funciona mejor con efectivo, así que lleva billetes pequeños en lugar de esperar poder pagar con tarjeta en todas partes.
 
-No hay un sistema de filas elaborado: simplemente recoges un mapa del recinto en la entrada y recorres los patios a tu propio ritmo, así que no sientas la obligación de seguir una ruta estricta; los locales y quienes ya han estado antes suelen ir primero directo a la Capilla Buddhaisawan y a la Casa Roja, y luego recorrer las galerías cronológicas si les queda tiempo.
+No hay un sistema complicado de filas. Simplemente recoge un mapa del recinto en la entrada y recorre los patios a tu propio ritmo, sin sentirte obligado a seguir una ruta estricta. Los locales y quienes ya han estado antes suelen ir primero directamente a la Capilla Buddhaisawan y a la Casa Roja y luego regresar por las galerías cronológicas si les queda tiempo.
 
 El error más común de los visitantes es tratar este lugar como un complemento rápido de 30 minutos antes o después del Gran Palacio; el complejo es grande y está repartido al aire libre entre edificios, así que merece su propia media jornada sin prisas en lugar de encajarlo al final de un agotador recorrido de templos.

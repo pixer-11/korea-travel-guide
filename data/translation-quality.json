@@ -5362,7 +5362,7 @@
   "at": "2026-12-28T07:26:55.270Z"
  },
  "es/paris-louvre-museum": {
-  "hash": "4d012ebedd47",
+  "hash": "3a29a923dd63",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -5754,7 +5754,7 @@
   "at": "2026-12-27T17:00:47.783Z"
  },
  "es/rome-saint-peter-s-basilica": {
-  "hash": "1fc2b4e9bb0a",
+  "hash": "a2106b5dfff3",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -12488,7 +12488,7 @@
   "at": "2026-12-28T07:26:55.270Z"
  },
  "ja/paris-louvre-museum": {
-  "hash": "c1eddf31cc1b",
+  "hash": "630d0e1a4dbf",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -12866,7 +12866,7 @@
   "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/rome-saint-peter-s-basilica": {
-  "hash": "55410898f06b",
+  "hash": "b7be46678354",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -14406,7 +14406,7 @@
   "at": "2026-12-27T01:36:22.855Z"
  },
  "ko/abu-dhabi-abu-dhabi-dates-market": {
-  "hash": "cb07e001c918",
+  "hash": "c345c81b95d7",
   "score": 1,
   "registerBreak": false,
   "worst": "리뷰가 10,000건을 넘게 쌓인 이곳은 관광객뿐 아니라 현지인들에게도 확고히 자리 잡은 쇼핑 명소로, 조용히 숨어 있는 곳과는 거리가 멉니다.",
@@ -14420,7 +14420,7 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "ko/abu-dhabi-baps-hindu-mandir-abu-dhabi": {
-  "hash": "0c2388e3bc73",
+  "hash": "7e817f220e17",
   "score": 1,
   "registerBreak": false,
   "worst": "사막의 평평한 지형 위로 마치 라자스탄에서 통째로 옮겨온 듯 솟아 있는 모습입니다.",
@@ -14595,7 +14595,7 @@
   "at": "2026-12-28T11:46:09.737Z"
  },
  "ko/al-barsha-hindu-temple-dubai": {
-  "hash": "c64f11f76a38",
+  "hash": "269a616daa16",
   "score": 1,
   "registerBreak": false,
   "worst": "여유롭게 둘러보고 싶다면 방문객 데이터가 일관되게 보여주는 답이 있습니다.",
@@ -19642,7 +19642,7 @@
   "at": "2026-12-28T07:26:55.270Z"
  },
  "ko/paris-louvre-museum": {
-  "hash": "044657c105a8",
+  "hash": "17905962740f",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -20006,7 +20006,7 @@
   "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/rome-saint-peter-s-basilica": {
-  "hash": "2dbab4eabfe6",
+  "hash": "485c8efee839",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -26397,7 +26397,7 @@
   "at": "2026-12-28T07:26:55.270Z"
  },
  "zh/paris-louvre-museum": {
-  "hash": "d9adcb7aff73",
+  "hash": "099e26faee83",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -26754,7 +26754,7 @@
   "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/rome-saint-peter-s-basilica": {
-  "hash": "22601e4d080d",
+  "hash": "ca03d2da5571",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -28756,7 +28756,7 @@
   "at": "2026-09-28T07:58:24.110Z"
  },
  "ko/abu-dhabi-uae-presidential-palace": {
-  "hash": "28572a059e30",
+  "hash": "5c52add0af73",
   "score": 1,
   "registerBreak": false,
   "worst": "관광버스가 개장 시간이 아닌 오전 11시 이후에야 궁전에 도착하는 것도 이 때문입니다.",
@@ -32991,7 +32991,7 @@
   "at": "2026-10-12T07:12:11.916Z"
  },
  "ko/harbin-zhaolin-park": {
-  "hash": "46412e289133",
+  "hash": "e35611851947",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -48279,28 +48279,28 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ko/koh-samui-wat-phra-yai": {
-  "hash": "de1eb0b932b5",
+  "hash": "598b46a8c155",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ja/koh-samui-wat-phra-yai": {
-  "hash": "cb5fa27fe862",
+  "hash": "e0314ba2b193",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "es/koh-samui-wat-phra-yai": {
-  "hash": "3fea9efb8888",
+  "hash": "e86b03a339c2",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "zh/koh-samui-wat-phra-yai": {
-  "hash": "5a4776990ea4",
+  "hash": "8af98164adaf",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -49693,28 +49693,28 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ko/victoria-the-butchart-gardens": {
-  "hash": "309402901778",
+  "hash": "33879421418a",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ja/victoria-the-butchart-gardens": {
-  "hash": "0897e1df7288",
+  "hash": "38d7164aa4e1",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "es/victoria-the-butchart-gardens": {
-  "hash": "145ab0bea839",
+  "hash": "8622a2ae87ac",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "zh/victoria-the-butchart-gardens": {
-  "hash": "74404ae623e9",
+  "hash": "8cadb619380f",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -59115,21 +59115,21 @@
   "at": "2026-12-28T07:41:24.773Z"
  },
  "ja/harbin-zhaolin-park": {
-  "hash": "d1ee9f09c19d",
+  "hash": "6a7ceda4a56f",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T07:26:55.270Z"
  },
  "es/harbin-zhaolin-park": {
-  "hash": "3df63a93db2a",
+  "hash": "9057514c65ca",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T07:26:55.270Z"
  },
  "zh/harbin-zhaolin-park": {
-  "hash": "948007c276d8",
+  "hash": "6f5d21f64ee5",
   "score": 1,
   "registerBreak": false,
   "worst": "",

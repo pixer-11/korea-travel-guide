@@ -50,40 +50,21 @@ place:
 tags:
   - kaohsiung
   - art gallery
-quickAnswer: >-
-  Kaohsiung Museum of Fine Arts, in Gushan District, is a contemporary art
-  museum set inside a sprawling public park with a sculpture garden and lakes.
-  It's closed Mondays and open 9:30am–5:30pm the rest of the week; weekends get
-  busy from noon to 5pm, so mornings are calmer. Budget half a day if you want
-  to combine the galleries with a walk or bike ride through the surrounding
-  Museum of Fine Arts Park.
+quickAnswer: Kaohsiung Museum of Fine Arts, in Gushan District, is a contemporary art museum set inside a sprawling public park with a sculpture garden and lakes. It's open Tuesday to Sunday from 9:30am to 5:30pm, except on Lunar New Year's Eve. Weekends get busy from noon to 5pm, so mornings are calmer. Budget half a day if you want to combine the galleries with a walk or bike ride through the surrounding Museum of Fine Arts Park.
 faq:
   - q: What are the opening hours for Kaohsiung Museum of Fine Arts?
-    a: >-
-      It's open Tuesday through Sunday, 9:30am to 5:30pm, and closed all day
-      Monday.
+    a: It's open Tuesday through Sunday, 9:30am to 5:30pm, and closed on Mondays and Lunar New Year's Eve.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekday mornings shortly after the 9:30am opening tend to be calmest. On
-      weekends, try to arrive before noon, since 12pm–5pm is the busiest
-      stretch.
+    a: Tuesday to Friday mornings shortly after the 9:30am opening tend to be calmest. On weekends, try to arrive before noon, since 12pm–5pm is the busiest stretch.
   - q: How do I get to the museum without a car?
-    a: >-
-      The closest MRT stations are Aozihdi or Kaisyuan on the Red Line, but both
-      require a further bus ride or walk. Taxis and scooters are the most direct
-      option.
+    a: Museum of Fine Arts station C21 on the circular light rail is a 5 to 8-minute walk away. From Aozihdi on the Red Line, take bus Red 35A, Red 32A, Red 33 or loop 168 from exit 1. Taxis and scooters are the most direct option.
   - q: How much time should I plan for a visit?
-    a: >-
-      Budget about two hours for the galleries alone, and half a day if you also
-      want to walk or cycle through the surrounding park and sculpture garden.
+    a: Budget about two hours for the galleries alone, and half a day if you also want to walk or cycle through the surrounding park and sculpture garden.
   - q: Is there anything else to do nearby?
-    a: >-
-      The museum sits inside a large public park good for a walk, and it's a
-      reasonable add-on to a day exploring Gushan District, including the Cijin
-      Ferry area and Shoushan.
+    a: The museum sits inside a large public park good for a walk, and it's a reasonable add-on to a day exploring Gushan District, including the Cijin Ferry area and Shoushan.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-10'
+updatedDate: '2026-12-31'
 ---
 ## Why go
 
@@ -93,9 +74,9 @@ Inside, the collection leans into Taiwanese and broader Asian contemporary work:
 
 ## Getting there
 
-The museum sits in Gushan District, northwest of downtown Kaohsiung, a bit removed from the MRT network. Most visitors arrive by taxi, scooter, or city bus, since the nearest MRT stations (Aozihdi or Kaisyuan on the Red Line) are still a fair walk or short bus ride away.
+The museum sits in Gushan District, northwest of downtown Kaohsiung, a 5 to 8-minute walk from Museum of Fine Arts station C21 on the circular light rail. If you're coming on the MRT Red Line, take bus Red 35A, Red 32A, Red 33 or loop 168 from exit 1 at Aozihdi.
 
-If you're driving or riding a YouBike, the park has multiple entrances and bike paths threading through it, plugging "Kaohsiung Museum of Fine Arts" into a map app or taxi driver's GPS is the simplest way in.
+The park has multiple entrances and bike paths threading through it. If you're driving or riding a YouBike, enter "Kaohsiung Museum of Fine Arts" into a map app for directions.
 
 ## What to see
 
@@ -106,21 +87,21 @@ The permanent galleries rotate, but a few things anchor most visits:
 - Temporary international exhibitions, which change every few months and are worth checking before you go
 - The lakeside and lawn areas just outside the museum, popular for a slow walk after the galleries
 
-Give yourself around two hours inside for the exhibits, then extend that if you want to explore the park itself, locals jog, cycle, and picnic here on weekends.
+Give yourself around two hours inside for the exhibits, then allow more time if you want to explore the park itself. Locals jog, cycle and picnic here on weekends.
 
 ## When to go
 
-The museum is closed Mondays, so don't build a trip around that day. The rest of the week it runs 9:30am to 5:30pm, with no late-night hours to plan around.
+The museum is closed on Mondays and Lunar New Year's Eve, so don't build a trip around those days. Otherwise it runs from 9:30am to 5:30pm, with no late-night hours to plan around.
 
-This is one of the more visited attractions in the city, and weekends between noon and 5pm are the busiest stretch. Expect fuller galleries and a livelier park. If you'd rather see the art without the crowd, aim for a weekday morning shortly after opening, or a weekend visit before noon.
+This is one of the more visited attractions in the city, and weekends between noon and 5pm are the busiest stretch. Expect fuller galleries and a livelier park. If you'd rather see the art without the crowd, aim for a morning shortly after opening from Tuesday to Friday, or a weekend visit before noon.
 
 ## How to visit like a local
 
-Because this is a well-loved museum rather than a quiet find, the smart move is timing, not secrecy. Arrive right at 9:30am on a weekday if you can, the first hour tends to be the calmest stretch of the whole week.
+Because this is a well-loved museum rather than a quiet find, the smart move is timing, not secrecy. Arrive right at 9:30am from Tuesday to Friday if you can. The first hour tends to be the calmest stretch of the whole week.
 
 Ticketing here has historically been low-cost or free for the permanent collection, with separate charges sometimes applying to special exhibitions, so check current pricing at the entrance or museum website before you go rather than assuming either way.
 
-Payment at the ticket counter and museum shop typically accepts both cash and cards, and Taiwan's EasyCard works for nearby bus rides if you're combining the trip with public transit.
+The ticket counter and museum shop typically accept both cash and cards, and Taiwan's EasyCard works for nearby bus rides if you're combining the trip with public transport.
 
 A few practical habits locals use:
 

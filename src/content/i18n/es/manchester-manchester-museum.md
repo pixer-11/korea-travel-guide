@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: manchester-manchester-museum
-srcHash: '38e45095fb17'
+srcHash: '46d3b334ce4f'
 title: 'Museo de Mánchester (Manchester Museum): guía de viaje (4.7★)'
 description: En pleno campus de la Universidad de Mánchester, sobre Oxford Road y a pocos minutos a pie al sur del centro, se encuentra el Museo de Mánchester. Con 4.7★ (10,907 reseñas), recogemos las opiniones de los visitantes, sus horarios y algunos consejos.
 quickAnswer: A pocos minutos a pie al sur del centro, el Museo de Mánchester (Manchester Museum) ocupa un edificio de Oxford Road dentro del campus de la Universidad de Mánchester. La entrada es gratuita y en sus salas le esperan dinosaurios, momias egipcias y colecciones de culturas de todo el mundo. Los momentos más tranquilos son los miércoles de 5pm a 6pm y los sábados de 8am a 10am, aunque los sábados los dinosaurios y otras salas no abren hasta las 10am. Conviene evitar las tardes del fin de semana, de 12pm a 5pm, y no olvidar que los lunes permanece cerrado.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Museo de Mánchester?
     a: Los sábados, la franja con menos público va de 8am a 10am, que el museo reserva como hora tranquila (Quiet Time). A esa hora solo abren la Galería Belonging, Arqueología, Egipto y Sudán y la Galería de Cultura China Lee Kai Hung; los dinosaurios se ven a partir de las 10am. Entre semana, el momento más sosegado es de 5pm a 6pm del miércoles, el único día con horario ampliado. Las tardes del fin de semana, de 12pm a 5pm, son las de mayor afluencia y es mejor evitarlas.
   - q: ¿Cuál es el horario y abre los lunes?
-    a: Los lunes permanece cerrado. De martes a viernes y los domingos abre de 10am a 5pm, salvo el miércoles, cuando cierra a las 9pm. El sábado abre a las 8am, pero los dinosaurios y otras salas no lo hacen hasta las 10am, y cierra a las 5pm. La última entrada es 30 minutos antes del cierre. Tampoco abre del 24 al 28 de diciembre de 2026 ni el 1 de enero de 2027.
+    a: Los lunes permanece cerrado. De martes a viernes y los domingos abre de 10am a 5pm, salvo el miércoles, cuando cierra a las 9pm. El sábado abre a las 8am, pero los dinosaurios y otras salas no lo hacen hasta las 10am, y cierra a las 5pm. La última entrada es 30 minutos antes del cierre. Tampoco abre en los días de Navidad ni el 1 de enero.
   - q: ¿Cómo se llega al Museo de Mánchester?
     a: Se encuentra en Oxford Road (M13 9PL), dentro del campus de la Universidad de Mánchester. Desde la estación de Manchester Oxford Road hay unos 15 minutos a pie. Muy cerca paran los autobuses que bajan hacia el sur por Oxford Road desde Piccadilly Gardens o St Peter's Square.
   - q: ¿Cuánto tiempo conviene dedicarle?

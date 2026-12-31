@@ -25,16 +25,16 @@ gallery: []
 tags:
   - antalya
   - event
-quickAnswer: 'The M25/W35 Antalya Tennis Series (ITF Antalya) dates are January 11-17, 2027, in Antalya, Turkey: one week of professional men''s and women''s tennis on clay. Entry at this level of the ITF World Tennis Tour is usually free. The ITF''s tournament pages on itftennis.com carry the venue, draws, order of play and results.'
+quickAnswer: 'The M25/W35 Antalya Tennis Series (ITF Antalya) dates are January 11-17, 2027, in Antalya, Turkey: one week of professional men''s and women''s tennis on clay. Entry at this level of the ITF World Tennis Tour is usually free. The organiser''s tournament pages on world.tennis carry the venue, draws, order of play and results.'
 faq:
   - q: What are the dates of the M25/W35 Antalya Tennis Series in January 2027?
     a: The dates are January 11-17, 2027, Monday to Sunday. Singles qualifying starts a day earlier, on Sunday, January 10, and the singles main draws start on Tuesday, January 12.
   - q: Do I need tickets for ITF Antalya?
-    a: At the M25 and W35 level of the ITF World Tennis Tour, spectator entry is usually free and there is no ticketing system. The ITF's tournament page on itftennis.com is where the event's details are posted.
+    a: At the M25 and W35 level of the ITF World Tennis Tour, spectator entry is usually free and there is no ticketing system. The tournament page on world.tennis is where the event's details are posted.
   - q: Where is the venue and how do people get there?
     a: The venue is the Club Megasaray Hotel in Kadriye, Belek, on the coast east of Antalya. Most spectators go by taxi or hire car, since buses along the resort strip are slow.
   - q: Who plays at an M25/W35 event?
-    a: 'You''ll see professionals chasing ATP and WTA ranking points: rising juniors, players working their way up from lower tiers and experienced pros coming back from injury. The entry lists and draws are on itftennis.com.'
+    a: 'You''ll see professionals chasing ATP and WTA ranking points: rising juniors, players working their way up from lower tiers and experienced pros coming back from injury. The entry lists and draws are on world.tennis.'
   - q: What else is there to do in Antalya in January?
     a: The old town, Kaleiçi, has Hadrian's Gate and the old harbour, and Konyaaltı beach is good for a winter walk. The Düden Waterfalls and the ruins of Perge are both easy half-day trips.
 aiGenerated: true
@@ -59,7 +59,7 @@ The letters and numbers tell you how the week is built:
 - **Points**: wins earn ATP and WTA ranking points, so the matches count
 - **Format**: singles and doubles, with singles qualifying from January 10 and the singles main draws from January 12
 
-The organiser is World Tennis, known until June 2026 as the International Tennis Federation (ITF). Its tournament pages on itftennis.com carry the entry lists, draws, daily order of play and results for each Antalya week.
+The organiser is World Tennis, known until June 2026 as the International Tennis Federation (ITF). Its tournament pages on world.tennis carry the entry lists, draws, daily order of play and results for each Antalya week.
 
 ## Where the courts are
 

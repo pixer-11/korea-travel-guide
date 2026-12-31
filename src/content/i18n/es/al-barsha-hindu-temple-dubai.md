@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: al-barsha-hindu-temple-dubai
-srcHash: 'f7298bf3b0bc'
+srcHash: 'e7c6e0ad42cb'
 title: 'Templo Hindú de Dubái: Guía de Viaje (4,8★)'
 description: 'Este es el complejo de templos hindúes más reciente de Dubái, ubicado en Jebel Ali, abierto todos los días de 6:00 a 20:30, y que recibe un flujo constante de visitantes durante los fines de semana. 4,8★ (6.707 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Este es el complejo de templos hindúes más reciente de Dubái, ubicado en Jebel Ali, abierto todos los días de 6:00 a 20:30, y que recibe un flujo constante de visitantes durante los fines de semana. Para vivir el espacio con calma, en lugar de recorrerlo entre el gentío, conviene ir entre las 18:00 y las 20:00, el horario más tranquilo tanto entre semana como los fines de semana. Lleva calzado fácil de quitar (unos calcetines no vienen mal), vístete de forma modesta y reserva entre 45 y 60 minutos para la visita.
@@ -22,7 +22,7 @@ faq:
 
 Aquí se viene por la magnitud del lugar, no solo por el ritual. Se trata de uno de los templos hindúes más grandes del Golfo, construido para atender a la numerosa comunidad surasiática de Dubái, y la arquitectura por sí sola ya justifica la visita.
 
-La piedra en tonos crema y rosa, tallada en patrones apretados y repetitivos, capta la luz del desierto de forma distinta por la mañana y por la tarde. Bajo un mismo techo conviven varios santuarios —dedicados a Shiva, Krishna, Ganesh y Balaji, entre otros—, de modo que no se visita el espacio de una sola deidad, sino todo un panteón reunido en un único complejo.
+La piedra blanca, tallada con motivos que se repiten muy juntos, capta la luz del desierto de forma distinta por la mañana y por la tarde. Bajo un mismo techo conviven varios santuarios —dedicados a Shiva, Krishna, Ganesh y Balaji, entre otros—, de modo que no se visita el espacio de una sola deidad, sino todo un panteón reunido en un único complejo.
 
 ## Cómo llegar
 

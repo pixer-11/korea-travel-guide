@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: kaohsiung-kaohsiung-museum-of-fine-arts
-srcHash: 'c9c21a0cc201'
+srcHash: '9fde8a0b4ea4'
 title: 'Museo de Bellas Artes de Kaohsiung: Guía de viaje (4,5★)'
 description: 'El Museo de Bellas Artes de Kaohsiung, en el distrito de Gushan, es un museo de arte contemporáneo rodeado de un extenso parque público con jardín de esculturas y lagos. 4,5★ (11.797 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: El Museo de Bellas Artes de Kaohsiung, en el distrito de Gushan, es un museo de arte contemporáneo rodeado de un extenso parque público con jardín de esculturas y lagos. Permanece cerrado los lunes y abre de 9:30 a 17:30 el resto de la semana; los fines de semana se llena de mediodía a las 17:00, así que las mañanas son más tranquilas. Conviene reservar medio día si se quiere combinar las salas con un paseo o una vuelta en bicicleta por el parque que lo rodea, el Museum of Fine Arts Park.
+quickAnswer: El Museo de Bellas Artes de Kaohsiung, en el distrito de Gushan, es un museo de arte contemporáneo rodeado de un extenso parque público con jardín de esculturas y lagos. Abre de martes a domingo de 9:30 a 17:30, excepto la víspera del Año Nuevo lunar. Los fines de semana se llena de mediodía a las 17:00, así que las mañanas son más tranquilas. Conviene reservar medio día si se quiere combinar las salas con un paseo o una vuelta en bicicleta por el parque que lo rodea, el Museum of Fine Arts Park.
 faq:
   - q: ¿Cuál es el horario del Museo de Bellas Artes de Kaohsiung?
-    a: Abre de martes a domingo, de 9:30 a 17:30, y permanece cerrado todo el día los lunes.
+    a: Abre de martes a domingo, de 9:30 a 17:30, y permanece cerrado los lunes y la víspera del Año Nuevo lunar.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
-    a: Las mañanas de los días laborables, poco después de la apertura a las 9:30, suelen ser el momento más tranquilo. Los fines de semana, conviene llegar antes del mediodía, ya que de 12:00 a 17:00 es el tramo de mayor afluencia.
+    a: Las mañanas de martes a viernes, poco después de la apertura a las 9:30, suelen ser el momento más tranquilo. Los fines de semana, conviene llegar antes del mediodía, ya que de 12:00 a 17:00 es el tramo de mayor afluencia.
   - q: ¿Cómo se llega al museo sin coche?
-    a: Las estaciones de MRT más cercanas son Aozihdi o Kaisyuan, en la Línea Roja, pero ambas requieren después un trayecto en autobús o caminar un buen trecho. Los taxis y los escúteres son la opción más directa.
+    a: La estación Museum of Fine Arts (C21), de la línea circular de tren ligero, queda a entre 5 y 8 minutos a pie. Desde la salida 1 de Aozihdi, en la Línea Roja, se puede tomar el autobús Red 35A, Red 32A o Red 33, o la línea circular 168. Los taxis y los escúteres son la opción más directa.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
     a: Hay que calcular unas dos horas solo para las salas, y medio día si también se quiere caminar o pedalear por el parque y el jardín de esculturas que lo rodean.
   - q: ¿Hay algo más que hacer cerca?
@@ -26,9 +26,9 @@ En el interior, la colección se centra en el arte contemporáneo taiwanés y as
 
 ## Cómo llegar
 
-El museo se encuentra en el distrito de Gushan, al noroeste del centro de Kaohsiung, algo alejado de la red de metro (MRT). La mayoría de los visitantes llega en taxi, escúter o autobús urbano, ya que las estaciones de MRT más cercanas (Aozihdi o Kaisyuan, en la Línea Roja) quedan todavía a un buen trecho a pie o a un breve trayecto en autobús.
+El museo se encuentra en el distrito de Gushan, al noroeste del centro de Kaohsiung, a entre 5 y 8 minutos a pie de la estación Museum of Fine Arts (C21), de la línea circular de tren ligero. Si se llega en la Línea Roja del metro (MRT), en la salida 1 de Aozihdi se puede tomar el autobús Red 35A, Red 32A o Red 33, o la línea circular 168.
 
-Si se conduce o se usa una YouBike, el parque tiene varias entradas y carriles bici que lo atraviesan; lo más sencillo es introducir "高雄市立美術館" (Kaohsiung Museum of Fine Arts) en una aplicación de mapas o mostrárselo al taxista.
+El parque tiene varias entradas y carriles bici que lo atraviesan. Si se va en coche o en YouBike, basta con introducir "高雄市立美術館" (Kaohsiung Museum of Fine Arts) en una aplicación de mapas para obtener indicaciones.
 
 ## Qué ver
 
@@ -39,17 +39,17 @@ Las salas permanentes rotan, pero hay algunos elementos que suelen estar present
 - Exposiciones internacionales temporales, que cambian cada pocos meses y conviene consultar antes de ir
 - Las zonas del lago y el césped justo a las afueras del museo, muy frecuentadas para un paseo tranquilo después de las salas
 
-Conviene reservar unas dos horas para las exposiciones y ampliar el tiempo si se quiere explorar el parque en sí, donde los habitantes de la ciudad corren, montan en bicicleta y hacen pícnic los fines de semana.
+Conviene reservar unas dos horas para las exposiciones del museo y algo más de tiempo si se quiere explorar el parque en sí. Los fines de semana, los habitantes de la ciudad vienen aquí a correr, montar en bicicleta y hacer pícnic.
 
 ## Cuándo ir
 
-El museo cierra los lunes, así que conviene no planear una visita ese día. El resto de la semana abre de 9:30 a 17:30, sin horario nocturno que tener en cuenta.
+El museo cierra los lunes y la víspera del Año Nuevo lunar, así que conviene no planear la visita para esos días. El resto de los días abre de 9:30 a 17:30, sin horario nocturno que tener en cuenta.
 
-Se trata de una de las atracciones más visitadas de la ciudad, y el tramo de mayor afluencia es el de los fines de semana entre el mediodía y las 17:00, cuando las salas se llenan más y el parque se anima. Para ver el arte sin aglomeraciones, lo mejor es acudir un día laborable por la mañana, poco después de la apertura, o visitar el museo en fin de semana antes del mediodía.
+Se trata de una de las atracciones más visitadas de la ciudad, y el tramo de mayor afluencia es el de los fines de semana entre el mediodía y las 17:00, cuando las salas se llenan más y el parque se anima. Para ver el arte sin aglomeraciones, lo mejor es acudir de martes a viernes por la mañana, poco después de la apertura, o visitar el museo en fin de semana antes del mediodía.
 
 ## Cómo visitarlo como un local
 
-Al tratarse de un museo muy querido y no de un rincón desconocido, la clave está en elegir bien el momento, no en buscar secretos. Si es posible, conviene llegar justo a las 9:30 un día laborable: la primera hora suele ser el momento más tranquilo de toda la semana.
+Al tratarse de un museo muy querido y no de un rincón desconocido, la clave está en elegir bien el momento, no en buscar secretos. Si es posible, conviene llegar justo a las 9:30, de martes a viernes. La primera hora suele ser el momento más tranquilo de toda la semana.
 
 Históricamente, la entrada a la colección permanente ha sido gratuita o de bajo costo, y a veces se cobra por separado por las exposiciones especiales, así que conviene comprobar los precios vigentes en la entrada o en la web del museo antes de ir, en lugar de dar nada por sentado.
 

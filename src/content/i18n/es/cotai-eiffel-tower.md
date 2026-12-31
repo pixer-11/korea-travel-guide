@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cotai-eiffel-tower
-srcHash: '809bee6664c0'
+srcHash: '033a7852ad49'
 title: 'Torre Eiffel de Cotai: guía de viaje (4.6★)'
 description: Frente a The Parisian Macao, en el Cotai Strip de Macao, se alza una réplica de la Torre Eiffel a mitad de escala. Sus dos miradores dominan todo el distrito de resorts. Con una valoración de 4.6★ (1,534 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: La Torre Eiffel de Cotai es una réplica a mitad de escala del monumento parisino. Se levanta ante The Parisian Macao, en pleno Cotai Strip de Macao, y sus dos miradores ofrecen vistas de todo el distrito de resorts. Si el tiempo lo permite, los miradores abren de 12:00 a 11:00 PM, con último acceso a las 10:15 PM. Si quiere disfrutar de las vistas con luz natural y ver después la torre iluminada, vaya a última hora de la tarde.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Dónde se encuentra exactamente la Torre Eiffel de Macao?
     a: Está en el Cotai Strip, delante de The Parisian Macao (巴黎人酒店) y al otro lado de la calle de The Venetian Macao. A los miradores se accede desde el interior del hotel.
   - q: ¿Cuál es el horario de apertura?
-    a: Si el tiempo lo permite, los miradores abren de 12:00 a 11:00 PM, con último acceso a las 10:15 PM. La torre permanecerá cerrada del 26 de diciembre de 2026 al 1 de enero de 2027 por los preparativos de la cuenta atrás de Nochevieja, así que consulte la web oficial de The Parisian si piensa ir por Año Nuevo.
+    a: Si el tiempo lo permite, los miradores abren de 12:00 a 11:00 PM, con último acceso a las 10:15 PM. A finales de año la torre puede cerrar varios días por los preparativos de la cuenta atrás de Nochevieja (en 2026, del 26 de diciembre al 1 de enero), así que consulte la web oficial de The Parisian si piensa ir por Año Nuevo.
   - q: ¿Cómo se llega?
     a: Todos los taxistas conocen The Parisian. Los resorts de Sands ofrecen autobuses lanzadera gratuitos desde puntos como las terminales de ferri o la zona de las Portas do Cerco (Border Gate); consulte las rutas vigentes en la web oficial. Además, la línea de Taipa del metro ligero tiene estaciones en Cotai a poca distancia a pie.
   - q: ¿Cuánto tiempo hay que dedicar a la torre?

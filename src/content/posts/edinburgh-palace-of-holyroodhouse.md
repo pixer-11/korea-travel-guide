@@ -75,7 +75,7 @@ faq:
     a: The Scottish Parliament is directly opposite. The King's Gallery is next door and hosts Royal Collection exhibitions. Holyrood Park and Arthur's Seat rise right behind the palace, and the rest of the Royal Mile leads uphill to Edinburgh Castle.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-31'
 ---
 
 ## Where the Royal Mile runs out
@@ -128,7 +128,7 @@ Parking nearby is scarce and the streets are narrow, so leave the car elsewhere.
 
 Weekends get crowded. Saturday and Sunday are busiest from 10am to 5pm, which covers almost the whole day, and that's when queues build at the entrance and the stair up to Mary's rooms backs up.
 
-The palace normally opens Thursday to Monday, 9:30am–4:30pm from November to March and 9:30am–6pm from April to October, with daily opening in summer. Check the Royal Collection Trust calendar for exceptions, including the closure from 23 to 26 December 2026. A weekday visit starting at 9:30am is the best way to avoid the weekend crush.
+The palace normally opens Thursday to Monday, 9:30am–4:30pm from November to March and 9:30am–6pm from April to October, with daily opening in summer. Check the Royal Collection Trust calendar for exceptions, such as the closure around Christmas. A weekday visit starting at 9:30am is the best way to avoid the weekend crush.
 
 The bigger issue is royal residence. The palace closes to visitors when the royal family is staying, most famously for Holyrood Week around late June and early July, and for other official events. Check closure dates before you book, especially in summer.
 

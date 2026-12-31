@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tokyo-ueno-park
-srcHash: 'b2ac6f5ac078'
+srcHash: 'd9edb7efe37c'
 title: 'Parque de Ueno: guía de viaje de Tokio (4,4★)'
 description: 'El parque de Ueno, en el distrito de Taito (Tokio), abre todos los días de 5:00 a 23:00 y reúne en un solo espacio verde la mayor concentración de museos de la ciudad, un zoológico y un estanque con alquiler de barcas. 4,4★ (35.708 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'El parque de Ueno, en el distrito de Taito (Tokio), abre todos los días de 5:00 a 23:00 y reúne en un solo espacio verde la mayor concentración de museos de la ciudad, un zoológico y un estanque con alquiler de barcas. Las horas más tranquilas son las primeras de la mañana, hasta eso de las 7:00, tanto entre semana como en fin de semana; la afluencia de fin de semana se concentra entre las 10:00 y las 18:00, sobre todo bajo los cerezos a finales de marzo y principios de abril. Calcule medio día si combina el parque con la visita a un solo museo, y un día completo si además quiere ver el zoológico. El zoológico de Ueno ya no tiene pandas gigantes: los dos últimos salieron hacia China el 27 de enero de 2026.'
@@ -34,7 +34,7 @@ Este invierno hay salas cerradas por reformas. El Museo Nacional de Arte Occiden
 
 En el Museo Nacional de la Naturaleza y la Ciencia, la planta B3 de la Galería Global está cerrada desde el 8 de septiembre de 2026. En el Museo Nacional de Tokio, las salas 2 a 4 del Honkan siguen cerradas hasta el 25 de abril de 2027.
 
-Los tres museos nacionales suelen cerrar los lunes. Los cuatro museos cierran varios días en torno a Año Nuevo, y el primero en volver a abrir es el Museo Nacional de Tokio, el 1 de enero de 2027 a las 12:00.
+Los tres museos nacionales suelen cerrar los lunes. Los cuatro museos cierran varios días en torno a Año Nuevo.
 
 ## El estanque Shinobazu y las barcas
 
@@ -60,7 +60,7 @@ El monorraíl que unía los dos recintos ya no existe y el autobús lanzadera no
 
 La puerta Ikenohata, en el lado oeste, está a cinco minutos a pie de la estación de Nezu. Entre por una y salga por la otra.
 
-El zoológico abre de 9:30 a 17:00, con último acceso a las 16:00. Cierra los lunes, o el día siguiente si el lunes es festivo, y del 29 de diciembre al 1 de enero. Este invierno cierra del 28 de diciembre al 1 de enero y también el lunes 4 de enero de 2027.
+El zoológico abre de 9:30 a 17:00, con último acceso a las 16:00. Cierra los lunes, o el día siguiente si el lunes es festivo, y del 29 de diciembre al 1 de enero.
 
 Conviene ir por la mañana. En diciembre de 2026, los gorilas dejan de verse a las 15:45, y las jirafas, los rinocerontes y los hipopótamos, a las 16:15.
 
