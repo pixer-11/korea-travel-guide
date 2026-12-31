@@ -12137,6 +12137,12 @@
   "reason": "patrol replace: Fine dining meat dishes, upscale plating, Gymkhana branding ",
   "at": "2026-10-05T21:33:10.112Z"
  },
+ "dubai-joe-s-cafe-dubai\u0001https://fastly.4sqi.net/img/general/original/1397750718_iQSpGhM6NMeWwyxXn-14HDAbyfu7wRXXcJ33X4S05fA.jpg": {
+  "slug": "dubai-joe-s-cafe-dubai",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Shows Burj Khalifa skyline, not a café",
+  "at": "2026-12-31T19:36:14.057Z"
+ },
  "dubai-joe-s-cafe-dubai\u0001https://fastly.4sqi.net/img/general/original/19893545_eXOh1nTfwZjw7TwRNekEwplfiMW1o2XEB5d-FXqBI3s.jpg": {
   "slug": "dubai-joe-s-cafe-dubai",
   "verdict": "MISMATCH",
@@ -12901,6 +12907,12 @@
   "verdict": "MATCH",
   "reason": "Uffizi Gallery corridor with classical sculptures and fresco",
   "at": "2026-07-27T12:47:01.637Z"
+ },
+ "foshan-foshan-marathon\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Marathon_-_windmill.jpg/3840px-Marathon_-_windmill.jpg": {
+  "slug": "foshan-foshan-marathon",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Rural windmill scene unrelated to Foshan Marathon event",
+  "at": "2026-12-31T19:36:18.496Z"
  },
  "foshan-zhou-shen-concert-foshan\u0001https://upload.wikimedia.org/wikipedia/commons/2/23/Charlie_Zhou_Shen_and_Elvis_Wang%2C_April_14%2C_2019_%284%29.jpg": {
   "slug": "foshan-zhou-shen-concert-foshan",
@@ -39161,6 +39173,12 @@
   "verdict": "MISMATCH",
   "reason": "patrol reject: Overlaid text/caption watermark on image",
   "at": "2026-12-30T21:27:15.222Z"
+ },
+ "seoul-catyouve-katseye-solo-concert-korea-debut\u0001https://upload.wikimedia.org/wikipedia/commons/5/59/2025-12-13_Katseye_Beautiful_Chaos_Tour_05.jpg": {
+  "slug": "seoul-catyouve-katseye-solo-concert-korea-debut",
+  "verdict": "MATCH",
+  "reason": "performer upgrade: Live concert performers on stage, representative event photo",
+  "at": "2026-12-31T19:38:32.709Z"
  },
  "seoul-catyouve-katseye-solo-concert-korea-debut\u0001https://upload.wikimedia.org/wikipedia/commons/b/b4/2025-12-13_Katseye_Beautiful_Chaos_Tour_03.jpg": {
   "slug": "seoul-catyouve-katseye-solo-concert-korea-debut",

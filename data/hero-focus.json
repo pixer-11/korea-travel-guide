@@ -10646,5 +10646,21 @@
    "x": 50,
    "y": 50
   }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/b/be/Howrah_Bridge_Kolkata_Photography_by_Argha_Mallick_03.jpg": {
+  "w": 2560,
+  "h": 1440,
+  "focus": {
+   "x": 50,
+   "y": 45
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/b/be/Wellington_Skyline_from_Frank_Kitts_Park.jpg": {
+  "w": 2048,
+  "h": 936,
+  "focus": {
+   "x": 45,
+   "y": 40
+  }
  }
 }

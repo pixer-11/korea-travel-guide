@@ -16,6 +16,14 @@ eventOrganizer:
 eventOffers:
   url: https://www.kolkatafullmarathon.com/
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/b/be/Howrah_Bridge_Kolkata_Photography_by_Argha_Mallick_03.jpg'
+  credit: 'Photo: Arghamallick5151 / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Howrah_Bridge_Kolkata_Photography_by_Argha_Mallick_03.jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - kolkata

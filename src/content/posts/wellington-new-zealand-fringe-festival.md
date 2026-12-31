@@ -15,6 +15,14 @@ eventOrganizer:
 eventOffers:
   url: https://tickets.fringe.co.nz
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/b/be/Wellington_Skyline_from_Frank_Kitts_Park.jpg'
+  credit: 'Photo: Wikimedia Commons contributor / Wikimedia Commons (Public domain)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Wellington_Skyline_from_Frank_Kitts_Park.jpg'
+  focus:
+    x: 45
+    y: 40
 gallery: []
 tags:
   - wellington
