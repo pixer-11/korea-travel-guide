@@ -6,14 +6,13 @@ region: "Macau Peninsula"
 category: "hidden-gem"
 pubDate: "2026-10-06T14:38:13.920Z"
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/20250806_Main_hall_of_the_Lou_Kau_Mansion.jpg/3840px-20250806_Main_hall_of_the_Lou_Kau_Mansion.jpg"
-  credit: "Photo: Yumeto / Wikimedia Commons (CC BY-SA 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:20250806_Main_hall_of_the_Lou_Kau_Mansion.jpg"
-  via: "act"
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/%E7%9B%A7%E5%AE%B6%E5%A4%A7%E5%B1%8B%E8%BD%8E%E5%BB%B3.jpg/3840px-%E7%9B%A7%E5%AE%B6%E5%A4%A7%E5%B1%8B%E8%BD%8E%E5%BB%B3.jpg
+  credit: 'Photo: K.Y.K.Z.K. / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:%E7%9B%A7%E5%AE%B6%E5%A4%A7%E5%B1%8B%E8%BD%8E%E5%BB%B3.jpg
   focus:
     x: 50
-    y: 45
+    'y': 55
 gallery:
   - url: "https://fastly.4sqi.net/img/general/original/40186998_y14F_N1g99l2pURxuTGQtM2dfyL_Rew8ZCLxSPc6vzo.jpg"
     credit: "Photo: Foursquare user content (Lou Kau Mansion (盧家大屋))"

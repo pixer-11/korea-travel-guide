@@ -14,10 +14,10 @@ heroImage:
     x: 65
     y: 40
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/2/2b/Cusco-Cathedral.jpg"
-    credit: "Photo: freestock.ca / Wikimedia Commons (CC BY-SA 3.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Cusco-Cathedral.jpg"
+  - url: https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Catedral_de_Cuzco%2C_2023_%2802%29.jpg/3840px-Catedral_de_Cuzco%2C_2023_%2802%29.jpg
+    credit: 'Photo: Draceane / Wikimedia Commons (CC BY-SA 4.0)'
+    license: wikimedia
+    source: https://commons.wikimedia.org/wiki/File:Catedral_de_Cuzco,_2023_(02).jpg
 place:
   id: ChIJl9eabXPWbZERaUOxoJ0PlfU
   name: Cusco Cathedral

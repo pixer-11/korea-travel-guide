@@ -13,31 +13,18 @@
 //
 // The guide stays published (events publish photoless by policy; the card
 // shows the brand plate). The patrol may fill it again — with another photo.
-import { readFileSync, writeFileSync, existsSync } from 'node:fs';
-import { readFrontmatter, withoutHero } from './lib/frontmatter-edit.mjs';
-import { recordHeroVerdict } from './lib/vision-check.mjs';
+import { existsSync } from 'node:fs';
+import { takeHeroOff } from './lib/take-hero-off.mjs';
 
 const slugs = (process.argv[2] || '').split(',').map((s) => s.trim()).filter(Boolean);
 const reason = (process.argv.find((a) => a.startsWith('--reason=')) || '').slice(9) || 'rejected by hand';
 if (!slugs.length) { console.log('usage: node scripts/reject-hero.mjs <slug>[,<slug>…] --reason="…"'); process.exit(1); }
 
-const PROOF = 'data/performer-category-heroes.json';
-const REVIEWED = 'data/event-hero-identity-reviewed.json';
-const proof = existsSync(PROOF) ? JSON.parse(readFileSync(PROOF, 'utf8')) : {};
-const reviewed = existsSync(REVIEWED) ? JSON.parse(readFileSync(REVIEWED, 'utf8')) : {};
 let bad = 0;
 for (const slug of slugs) {
-  const path = `src/content/posts/${slug}.md`;
-  if (!existsSync(path)) { console.log(`✗ ${slug}: no such guide`); bad++; continue; }
-  const raw = readFileSync(path, 'utf8');
-  const url = readFrontmatter(raw)?.heroImage?.url;
+  if (!existsSync(`src/content/posts/${slug}.md`)) { console.log(`✗ ${slug}: no such guide`); bad++; continue; }
+  const url = await takeHeroOff(slug, `hand-reviewed: ${reason}`);
   if (!url) { console.log(`· ${slug}: no hero to reject`); continue; }
-  await recordHeroVerdict(slug, url, 'MISMATCH', `hand-reviewed: ${reason}`.slice(0, 200));
-  writeFileSync(path, withoutHero(raw));
-  if (proof[slug]?.url === url) delete proof[slug];
-  if (reviewed[slug] === url) delete reviewed[slug];
   console.log(`✓ ${slug}: hero removed and recorded as rejected — ${decodeURIComponent(url.split('/').pop())}`);
 }
-writeFileSync(PROOF, JSON.stringify(proof, null, 1) + '\n');
-writeFileSync(REVIEWED, JSON.stringify(reviewed, null, 1) + '\n');
 process.exit(bad ? 1 : 0);

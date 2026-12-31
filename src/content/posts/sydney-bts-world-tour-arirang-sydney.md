@@ -17,15 +17,13 @@ eventPerformer:
   kind: group
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/3/3e/BTS_WORLD_TOUR_%27ARIRANG%27_IN_PARIS.jpg
-  credit: 'Photo: BigHit Entertainment / Wikimedia Commons (CC BY 4.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/BTS_Arirang_Tour_Madrid_Day_2.jpg/3840px-BTS_Arirang_Tour_Madrid_Day_2.jpg
+  credit: 'Photo: Aioramu / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:BTS_WORLD_TOUR_%27ARIRANG%27_IN_PARIS.jpg
+  source: https://commons.wikimedia.org/wiki/File:BTS_Arirang_Tour_Madrid_Day_2.jpg
   focus:
     x: 50
-    'y': 18
-    top: 10
-    bottom: 25
+    'y': 40
 gallery: []
 tags:
   - sydney

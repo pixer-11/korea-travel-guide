@@ -99,6 +99,28 @@ test('eventCategoryPhotos: another country\'s event of the same name is left out
   } finally { globalThis.fetch = real; }
 });
 
+test('eventCategoryPhotos: a category named after a stage work gives only photos that say they are from here', async () => {
+  const { eventCategoryPhotos } = await import('./commons.mjs');
+  const real = globalThis.fetch;
+  const serve = (cat, rows) => { globalThis.fetch = async (url) => {
+    const q = new URL(url).searchParams;
+    const pages = q.get('gcmtitle') === `Category:${cat}` ? Object.fromEntries(rows.map(([title, desc, cats], i) => [i + 1, { title: `File:${title}`, imageinfo: [{ mime: 'image/jpeg', width: 4000, height: 2600, thumbwidth: 2400, thumbheight: 1560,
+      url: `https://upload.wikimedia.org/wikipedia/commons/a/ab/${encodeURIComponent(title)}`, descriptionurl: `https://commons.wikimedia.org/wiki/File:${encodeURIComponent(title)}`,
+      extmetadata: { LicenseShortName: { value: 'CC BY-SA 4.0' }, Artist: { value: 'Someone' }, ImageDescription: { value: desc }, Categories: { value: cats } } }] }])) : {};
+    return new Response(JSON.stringify(q.get('list') === 'search' ? { query: { search: [{ title: `Category:${cat}` }] } } : q.get('list') ? { query: { categorymembers: [] } } : { query: { pages } }), { status: 200, headers: { 'content-type': 'application/json' } });
+  }; };
+  const names = async (event, where) => (await eventCategoryPhotos(event, where)).map((c) => c.title);
+  try {
+    serve('Oliver!', [['Oliver in Nederland tijdens repetitie.jpg', 'Oliver in Nederland tijdens repetitie', 'Oliver!|Fotocollectie Anefo'], ['Oliver on stage in Cairo.jpg', 'Oliver! at the Fabrica Theatre, Cairo', 'Oliver!']]);
+    assert.deepEqual(await names('Oliver The Musical (Fabrica Theatre)', { region: 'Cairo', country: 'Egypt' }), ['Oliver on stage in Cairo']);
+    serve('Carmen (opera)', [["Chorégies d'Orange Carmen.jpg", 'Carmen en 2008', 'Carmen (opera)']]);
+    assert.deepEqual(await names('Carmen Opera Night', { region: 'Istanbul', country: 'Turkey' }), []);
+    // a festival keeps the photo that names no place
+    serve('Lucca Comics & Games', [['LCG25 crowd.jpg', 'Lucca Comics & Games', 'Lucca Comics & Games']]);
+    assert.equal((await names('Lucca Comics & Games', { region: 'Tuscany', country: 'Italy' })).length, 1);
+  } finally { globalThis.fetch = real; }
+});
+
 test('every caller of the category search says which country the event is in', async () => {
   const { readFileSync } = await import('node:fs');
   for (const f of ['scripts/backfill-photos-alt.mjs', 'scripts/discover-events.mjs', 'scripts/backfill-gallery.mjs', 'scripts/lib/inbody-candidates.mjs']) {

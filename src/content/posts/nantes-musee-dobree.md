@@ -15,12 +15,10 @@ heroImage:
     x: 50
     'y': 45
 gallery:
-  - url: >-
-      https://upload.wikimedia.org/wikipedia/commons/6/6b/Mus%C3%A9e_Thomas_Dobr%C3%A9e_Nantes.jpg
-    credit: 'Photo: ThimGui / Wikimedia Commons (CC BY 4.0)'
+  - url: https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Nantes_-_Mus%C3%A9e_Dobr%C3%A9e_-_01.jpg/3840px-Nantes_-_Mus%C3%A9e_Dobr%C3%A9e_-_01.jpg
+    credit: 'Photo: François de Dijon / Wikimedia Commons (CC BY-SA 4.0)'
     license: wikimedia
-    source: >-
-      https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_Thomas_Dobr%C3%A9e_Nantes.jpg
+    source: https://commons.wikimedia.org/wiki/File:Nantes_-_Mus%C3%A9e_Dobr%C3%A9e_-_01.jpg
 place:
   id: ChIJ060GRAPsBUgR5NWQ0Zhg_nY
   name: Musée Dobrée

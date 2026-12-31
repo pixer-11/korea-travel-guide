@@ -10980,11 +10980,23 @@
   "reason": "publish gate: Narrow Cusco stone-walled street, representative of Calle Loreto",
   "at": "2026-10-24T07:56:57.287Z"
  },
+ "cusco-cusco-cathedral\u0001https://upload.wikimedia.org/wikipedia/commons/2/2b/Cusco-Cathedral.jpg": {
+  "slug": "cusco-cusco-cathedral",
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: the Compañía de Jesús church on the same square, not the cathedral (renamed on Commons)",
+  "at": "2026-12-31T03:29:02.392Z"
+ },
  "cusco-cusco-cathedral\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Catedral_de_la_ciudad_del_Cusco.jpg/1920px-Catedral_de_la_ciudad_del_Cusco.jpg": {
   "slug": "cusco-cusco-cathedral",
   "verdict": "MATCH",
   "reason": "publish gate: Clear exterior view of Cusco Cathedral, representative shot",
   "at": "2026-10-24T14:05:43.670Z"
+ },
+ "cusco-cusco-cathedral\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Catedral_de_Cuzco%2C_2023_%2802%29.jpg/3840px-Catedral_de_Cuzco%2C_2023_%2802%29.jpg": {
+  "slug": "cusco-cusco-cathedral",
+  "verdict": "MATCH",
+  "reason": "hand-reviewed: the bell tower of Cusco Cathedral",
+  "at": "2026-12-31T03:29:02.449Z"
  },
  "cusco-mercado-artesanal-de-cusco-peru\u0001https://upload.wikimedia.org/wikipedia/commons/2/2d/Jewelry_display_at_the_Mercado_Artesanal_de_Pisac_in_Cusco%2C_Peru.jpg": {
   "slug": "cusco-mercado-artesanal-de-cusco-peru",
@@ -11751,9 +11763,15 @@
  },
  "downtown-dubai-burj-park\u0001https://upload.wikimedia.org/wikipedia/commons/1/1b/Burj_Khalifa_Park_-1_%285373761159%29.jpg": {
   "slug": "downtown-dubai-burj-park",
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: deleted from Wikimedia Commons",
+  "at": "2026-12-31T03:28:48.797Z"
+ },
+ "downtown-dubai-burj-park\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Burj_Khalifa_lake%2C_Burj_Park_-_Dubai_-_United_Arab_Emirates_-_panoramio.jpg/3840px-Burj_Khalifa_lake%2C_Burj_Park_-_Dubai_-_United_Arab_Emirates_-_panoramio.jpg": {
+  "slug": "downtown-dubai-burj-park",
   "verdict": "MATCH",
-  "reason": "publish gate: Downtown Dubai skyline, water, and bridge match Burj Park area",
-  "at": "2026-09-15T08:14:26.075Z"
+  "reason": "hand-reviewed: Burj Park and the fountain lake seen from the Burj Khalifa",
+  "at": "2026-12-31T03:28:48.855Z"
  },
  "downtown-dubai-sky-views-observatory\u0001https://fastly.4sqi.net/img/general/original/432944751_ZRfPxIVstlWkqco2aV6qHZWHnIZiAZ0Ni4U8BimBGwE.jpg": {
   "slug": "downtown-dubai-sky-views-observatory",
@@ -26587,9 +26605,15 @@
  },
  "macau-peninsula-lou-kau-mansion\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/20250806_Main_hall_of_the_Lou_Kau_Mansion.jpg/3840px-20250806_Main_hall_of_the_Lou_Kau_Mansion.jpg": {
   "slug": "macau-peninsula-lou-kau-mansion",
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: deleted from Wikimedia Commons",
+  "at": "2026-12-31T03:28:53.321Z"
+ },
+ "macau-peninsula-lou-kau-mansion\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/%E7%9B%A7%E5%AE%B6%E5%A4%A7%E5%B1%8B%E8%BD%8E%E5%BB%B3.jpg/3840px-%E7%9B%A7%E5%AE%B6%E5%A4%A7%E5%B1%8B%E8%BD%8E%E5%BB%B3.jpg": {
+  "slug": "macau-peninsula-lou-kau-mansion",
   "verdict": "MATCH",
-  "reason": "publish gate: Representative interior hall view of Lou Kau Mansion",
-  "at": "2026-10-06T14:37:53.933Z"
+  "reason": "hand-reviewed: the entrance hall of the Lou Kau Mansion",
+  "at": "2026-12-31T03:28:53.369Z"
  },
  "macau-peninsula-macau-museum-of-art\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Macao_Museum_of_Art_01.JPG/1920px-Macao_Museum_of_Art_01.JPG": {
   "slug": "macau-peninsula-macau-museum-of-art",
@@ -30798,6 +30822,18 @@
   "verdict": "MATCH",
   "reason": "publish gate: Waterfall garden matches Jardin Extraordinaire's landscape attraction",
   "at": "2026-09-14T07:38:48.078Z"
+ },
+ "nantes-musee-dobree\u0001https://upload.wikimedia.org/wikipedia/commons/6/6b/Mus%C3%A9e_Thomas_Dobr%C3%A9e_Nantes.jpg": {
+  "slug": "nantes-musee-dobree",
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: deleted from Wikimedia Commons",
+  "at": "2026-12-31T03:28:57.849Z"
+ },
+ "nantes-musee-dobree\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Nantes_-_Mus%C3%A9e_Dobr%C3%A9e_-_01.jpg/3840px-Nantes_-_Mus%C3%A9e_Dobr%C3%A9e_-_01.jpg": {
+  "slug": "nantes-musee-dobree",
+  "verdict": "MATCH",
+  "reason": "hand-reviewed: the courtyard and well of the Musée Dobrée",
+  "at": "2026-12-31T03:28:57.909Z"
  },
  "nantes-musee-dobree\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Mus%C3%A9e_Dobr%C3%A9e.JPG/1920px-Mus%C3%A9e_Dobr%C3%A9e.JPG": {
   "slug": "nantes-musee-dobree",
@@ -35970,6 +36006,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Waterfall with pool, plausible representative shot of Lingjiao Waterfall",
   "at": "2026-09-12T07:45:04.172Z"
+ },
+ "pingxi-shifen-old-street\u0001https://upload.wikimedia.org/wikipedia/commons/2/25/TRA_DR1000_passing_Shifen_Old_Street_%286425796957%29.jpg": {
+  "slug": "pingxi-shifen-old-street",
+  "verdict": "MATCH",
+  "reason": "hand-reviewed: a railcar passing the shops of Shifen Old Street; the same picture under its new file name",
+  "at": "2026-12-31T03:29:06.917Z"
  },
  "pingxi-shifen-old-street\u0001https://upload.wikimedia.org/wikipedia/commons/8/8f/TRA_DRC1029_and_Pingxi_Sky_Lanterns_at_Shifen_Old_Street_20171028.jpg": {
   "slug": "pingxi-shifen-old-street",
@@ -43113,9 +43155,15 @@
  },
  "sydney-bts-world-tour-arirang-sydney\u0001https://upload.wikimedia.org/wikipedia/commons/3/3e/BTS_WORLD_TOUR_%27ARIRANG%27_IN_PARIS.jpg": {
   "slug": "sydney-bts-world-tour-arirang-sydney",
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: deleted from Wikimedia Commons",
+  "at": "2026-12-31T03:28:44.338Z"
+ },
+ "sydney-bts-world-tour-arirang-sydney\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/BTS_Arirang_Tour_Madrid_Day_2.jpg/3840px-BTS_Arirang_Tour_Madrid_Day_2.jpg": {
+  "slug": "sydney-bts-world-tour-arirang-sydney",
   "verdict": "MATCH",
-  "reason": "event publish gate: Group photo of BTS performers, valid event hero",
-  "at": "2026-11-15T20:53:13.677Z"
+  "reason": "hand-reviewed: the seven members on the screens at the Madrid stop of the same tour, June 2026",
+  "at": "2026-12-31T03:28:44.391Z"
  },
  "sydney-chinatown-sydney\u0001https://upload.wikimedia.org/wikipedia/commons/2/2b/The_Sydney_Chinatown_in_Dixon_Street.jpg": {
   "slug": "sydney-chinatown-sydney",

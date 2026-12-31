@@ -6,16 +6,13 @@ region: Downtown Dubai
 category: attraction
 pubDate: '2026-09-15T08:14:27.065Z'
 heroImage:
-  url: >-
-    https://upload.wikimedia.org/wikipedia/commons/1/1b/Burj_Khalifa_Park_-1_%285373761159%29.jpg
-  credit: 'Photo: McKay Savage from Cusco, Peru / Wikimedia Commons (CC BY 2.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Burj_Khalifa_lake%2C_Burj_Park_-_Dubai_-_United_Arab_Emirates_-_panoramio.jpg/3840px-Burj_Khalifa_lake%2C_Burj_Park_-_Dubai_-_United_Arab_Emirates_-_panoramio.jpg
+  credit: 'Photo: trolvag / Wikimedia Commons (CC BY-SA 3.0)'
   license: wikimedia
-  source: >-
-    https://commons.wikimedia.org/wiki/File:Burj_Khalifa_Park_-1_(5373761159).jpg
-  via: act
+  source: https://commons.wikimedia.org/wiki/File:Burj_Khalifa_lake,_Burj_Park_-_Dubai_-_United_Arab_Emirates_-_panoramio.jpg
   focus:
-    x: 50
-    'y': 50
+    x: 60
+    'y': 62
 gallery:
   - url: >-
       https://upload.wikimedia.org/wikipedia/commons/8/8a/Downtown_Burj_Dubai_and_Business_Bay%2C_seen_from_Safa_Park.jpg

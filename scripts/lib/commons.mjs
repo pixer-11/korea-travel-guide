@@ -821,15 +821,24 @@ export function namesSiblingEvent(file, name) {
   }
   return false;
 }
+// A category can carry the name of a WORK, and then it holds every staging there
+// ever was: Category:Oliver! put a 1963 rehearsal in the Netherlands on the Cairo
+// production, "Faust (opera)" a night at Orange on Istanbul's. Those records name no
+// country, so nothing contradicts; from such a category a photo has to say it was
+// taken here. Of the live covers of 2026-12-31 this touches three, all three wrong.
+const STAGED_WORK = /\b(?:musical|opera|operetta|ballet|play|theat(?:re|er)|on ice|exhibition)\b/i;
 export async function eventCategoryPhotos(name, { region = '', country = '', limit = 8 } = {}) {
   const n = String(name ?? '').trim();
   if (!n) return [];
   // Imported here: commons-identity reads this file's helpers, so a top-level import would be a circle.
-  const { fromAnotherEvent, loadWorld } = await import('./commons-identity.mjs');
+  const { fromAnotherEvent, judgeIdentity, loadWorld } = await import('./commons-identity.mjs');
   const world = country ? await loadWorld() : null;
+  const staged = STAGED_WORK.test(n);
   const elsewhere = (p) => {
+    if (!world) return false;
     const em = p.imageinfo?.[0]?.extmetadata ?? {};
-    return Boolean(world) && fromAnotherEvent({ description: em.ImageDescription?.value, categories: String(em.Categories?.value ?? '').split('|') }, { country, region }, world);
+    const record = { description: em.ImageDescription?.value, categories: String(em.Categories?.value ?? '').split('|') };
+    return staged ? judgeIdentity(record, { country, region }, world).verdict !== 'supports' : fromAnotherEvent(record, { country, region }, world);
   };
   const bare = n.replace(/\s*\([^)]*\)\s*/g, ' ').replace(/\b7s\b/gi, 'Sevens').replace(/\s+/g, ' ').trim();
   const exact = [...new Set([n, bare, n.replace(/\band\b/gi, '&'), bare.replace(/\band\b/gi, '&'), bare.replace(/^(?:F1|Formula 1|Formula One)\s+/i, '')])];

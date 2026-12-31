@@ -13,12 +13,10 @@ heroImage:
   source: >-
     https://commons.wikimedia.org/wiki/File:TRA_DRC1029_and_Pingxi_Sky_Lanterns_at_Shifen_Old_Street_20171028.jpg
 gallery:
-  - url: >-
-      https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/TRA_DR1000_and_Pingxi_Sky_Lanterns_at_Shifen_Old_Street_20111126.jpg/1920px-TRA_DR1000_and_Pingxi_Sky_Lanterns_at_Shifen_Old_Street_20111126.jpg
+  - url: https://upload.wikimedia.org/wikipedia/commons/2/25/TRA_DR1000_passing_Shifen_Old_Street_%286425796957%29.jpg
     credit: 'Photo: MiNe / Wikimedia Commons (CC BY 2.0)'
     license: wikimedia
-    source: >-
-      https://commons.wikimedia.org/wiki/File:TRA_DR1000_and_Pingxi_Sky_Lanterns_at_Shifen_Old_Street_20111126.jpg
+    source: https://commons.wikimedia.org/wiki/File:TRA_DR1000_passing_Shifen_Old_Street_(6425796957).jpg
 place:
   id: ChIJ_____y9RXTQRvnNyOkDE3vY
   name: Shifen Old Street
