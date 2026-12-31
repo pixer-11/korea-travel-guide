@@ -1,6 +1,9 @@
 ---
 title: 'Mercado Central de San Pedro: Cusco Travel Guide (4.3★)'
-description: Mercado Central de San Pedro is Cusco's main covered market, a 10-minute walk southwest of the Plaza de Armas. 4.3★ (46,014 reviews). What visitors say, hours, and tips.
+description: >-
+  Mercado Central de San Pedro is Cusco's main covered market, a 10-minute walk
+  southwest of the Plaza de Armas. 4.3★ (46,488 reviews). What visitors say,
+  hours, and tips.
 country: Peru
 region: Cusco
 category: hidden-gem
@@ -28,7 +31,7 @@ place:
   name: Mercado Central de San Pedro
   address: 'Ca. Thupaq Amaru 477, Cusco 08002, Peru'
   rating: 4.3
-  userRatingsTotal: 46014
+  userRatingsTotal: 46488
   googleMapsUrl: >-
     https://maps.google.com/?cid=7408728623829779872&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -71,18 +74,29 @@ quickAnswer: >-
   from 10am until the 6pm Saturday close.
 faq:
   - q: When is the quietest time to visit Mercado Central de San Pedro?
-    a: Weekdays between 7am and 9am, and weekends between 7am and 8am. Avoid weekends from 10am to 6pm, when it is at its busiest.
+    a: >-
+      Weekdays between 7am and 9am, and weekends between 7am and 8am. Avoid
+      weekends from 10am to 6pm, when it is at its busiest.
   - q: What are the opening hours?
-    a: It opens at 6:30am every day. It closes at 4pm Sunday to Friday and at 6pm on Saturday. Check before you go, as hours can change.
+    a: >-
+      It opens at 6:30am every day. It closes at 4pm Sunday to Friday and at 6pm
+      on Saturday. Check before you go, as hours can change.
   - q: How do I get there from the Plaza de Armas?
-    a: Walk about 10 minutes southwest along Calle Mantas and Calle Santa Clara, past the Arco de Santa Clara. The market faces the Iglesia de San Pedro.
+    a: >-
+      Walk about 10 minutes southwest along Calle Mantas and Calle Santa Clara,
+      past the Arco de Santa Clara. The market faces the Iglesia de San Pedro.
   - q: How long should I spend there?
-    a: Around 45 minutes to an hour to browse and have a juice. Allow longer if you stop for soup at the food counters.
+    a: >-
+      Around 45 minutes to an hour to browse and have a juice. Allow longer if
+      you stop for soup at the food counters.
   - q: Is it safe and can I pay by card?
-    a: Most stalls take cash in soles, so carry small notes. The aisles are crowded and pickpockets do work here, so keep your bag in front and zipped.
+    a: >-
+      Most stalls take cash in soles, so carry small notes. The aisles are
+      crowded and pickpockets do work here, so keep your bag in front and
+      zipped.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-23'
+updatedDate: '2026-12-31'
 ---
 
 ## Under the iron roof

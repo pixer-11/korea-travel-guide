@@ -1,6 +1,8 @@
 ---
 title: 'Pot au Phở 2.0: Ho Chi Minh City Travel Guide'
-description: Pot au Phở 2.0 in Ho Chi Minh City's Old Market serves a 12-course menu inspired by phở. You need a reservation for the set menu and for à la carte.
+description: >-
+  Pot au Phở 2.0 in Ho Chi Minh City's Old Market serves a 12-course menu
+  inspired by phở. You need a reservation for the set menu and for à la carte.
 country: Vietnam
 region: Ho Chi Minh City
 category: trendy
@@ -8,35 +10,55 @@ pubDate: '2026-09-23'
 tags:
   - ho chi minh city
   - local restaurant
-quickAnswer: Pot au Phở 2.0 is a modern Vietnamese restaurant at 91 Tôn Thất Đạm in Ho Chi Minh City's Old Market, about seven minutes on foot from Opera House station. In October 2026, Vietcetera described chef Peter Cường Franklin's 12-course tasting menu devoted to phở. The dining counter seats 14. The tasting menu has sittings at 5:30pm and 8:30pm, while à la carte diners have more choice of starting time. Reservations are required for both.
+quickAnswer: >-
+  Pot au Phở 2.0 is a modern Vietnamese restaurant at 91 Tôn Thất Đạm in Ho Chi
+  Minh City's Old Market, about seven minutes on foot from Opera House station.
+  In October 2026, Vietcetera described chef Peter Cường Franklin's 12-course
+  tasting menu devoted to phở. The dining counter seats 14. The tasting menu has
+  sittings at 5:30pm and 8:30pm, while à la carte diners have more choice of
+  starting time. Reservations are required for both.
 faq:
   - q: Where is Pot au Phở 2.0?
-    a: At 91 Tôn Thất Đạm in Chợ Cũ, the Old Market, in Sài Gòn Ward, Ho Chi Minh City. Opera House station on Metro Line 1 is about seven minutes away on foot.
+    a: >-
+      At 91 Tôn Thất Đạm in Chợ Cũ, the Old Market, in Sài Gòn Ward, Ho Chi Minh
+      City. Opera House station on Metro Line 1 is about seven minutes away on
+      foot.
   - q: Do I have to order the tasting menu?
-    a: No. There's an à la carte menu with flexible seating times. The tasting menu starts at 5:30pm or 8:30pm.
+    a: >-
+      No. There's an à la carte menu with flexible seating times. The tasting
+      menu starts at 5:30pm or 8:30pm.
   - q: Can I walk in for an à la carte meal?
-    a: The restaurant requires reservations. The flexibility for à la carte diners applies to the time they sit down.
+    a: >-
+      The restaurant requires reservations. The flexibility for à la carte
+      diners applies to the time they sit down.
   - q: What does a tasting menu devoted to phở include?
-    a: The opening menu included phở with egg and caviar, a one-bite molecular version and black chicken phở. Le Pot Au Phở drew on Paul Bocuse's VGE truffle soup.
+    a: >-
+      The opening menu included phở with egg and caviar, a one-bite molecular
+      version and black chicken phở. Le Pot Au Phở drew on Paul Bocuse's VGE
+      truffle soup.
   - q: How big is the dining room?
-    a: There are 14 seats at the dining counter by the open kitchen. The adjoining cocktail bar has four seats of its own.
+    a: >-
+      There are 14 seats at the dining counter by the open kitchen. The
+      adjoining cocktail bar has four seats of its own.
 aiGenerated: true
 heroImage:
-  url: https://fastly.4sqi.net/img/general/original/18988795_YudjXd6YrdjxlVkgvQzhN3-So5MmP7tlUrFVjw0D6F8.jpg
+  url: >-
+    https://fastly.4sqi.net/img/general/original/18988795_YudjXd6YrdjxlVkgvQzhN3-So5MmP7tlUrFVjw0D6F8.jpg
   credit: 'Photo: Foursquare user content (Pot Au Pho)'
   license: foursquare
-  source: https://foursquare.com/v/6681500570c78a6c519f7e9e
+  source: 'https://foursquare.com/v/6681500570c78a6c519f7e9e'
   focus:
     x: 55
     'y': 65
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-31'
 place:
   id: ChIJQfXuDQAvdTERRuUR8Xuwujw
   name: Pot Au Phở 2.0
-  address: 91 Tôn Thất Đạm, Sài Gòn, Hồ Chí Minh, Vietnam
+  address: '91 Tôn Thất Đạm, Sài Gòn, Hồ Chí Minh, Vietnam'
   rating: 4.7
-  userRatingsTotal: 53
-  googleMapsUrl: https://maps.google.com/?cid=4376004034315806022&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 54
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=4376004034315806022&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 10.771765
   lng: 106.70287499999999

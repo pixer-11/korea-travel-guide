@@ -1,6 +1,9 @@
 ---
 title: 'Faneuil Hall Marketplace: Boston Travel Guide (4.5★)'
-description: Faneuil Hall Marketplace in downtown Boston is a set of three historic granite market buildings and a cobblestone promenade beside Faneuil Hall. 4.5★ (49,390 reviews). What visitors say, hours, and tips.
+description: >-
+  Faneuil Hall Marketplace in downtown Boston is a set of three historic granite
+  market buildings and a cobblestone promenade beside Faneuil Hall. 4.5★ (49,972
+  reviews). What visitors say, hours, and tips.
 country: United States
 region: Boston
 category: hidden-gem
@@ -27,7 +30,7 @@ place:
   name: Faneuil Hall Marketplace
   address: 'Boston, MA 02109, USA'
   rating: 4.5
-  userRatingsTotal: 49390
+  userRatingsTotal: 49972
   googleMapsUrl: >-
     https://maps.google.com/?cid=54879560290141189&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -99,7 +102,7 @@ faq:
       Freedom Trail continues toward the Old State House and Boston Common.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-25'
+updatedDate: '2026-12-31'
 ---
 ## Granite, cobblestones and a domed roof
 

@@ -1,6 +1,8 @@
 ---
 title: 'Nebbia: Milan Travel Guide'
-description: Nebbia is a modern trattoria in Milan’s Navigli, known for brioche with liver pâté and caramelised onion and for Italian cooking with Asian touches.
+description: >-
+  Nebbia is a modern trattoria in Milan’s Navigli, known for brioche with liver
+  pâté and caramelised onion and for Italian cooking with Asian touches.
 country: Italy
 region: Milan
 category: hidden-gem
@@ -8,35 +10,51 @@ pubDate: '2026-09-23'
 tags:
   - milan
   - hidden gem
-quickAnswer: Nebbia is a modern Italian trattoria at Via Evangelista Torricelli 15 in Milan’s Navigli district, off the Naviglio Pavese canal. Its signature is liver pâté on brioche with caramelised onion. The restaurant has outdoor tables in fine weather. Nebbia closes on Mondays and Tuesdays.
+quickAnswer: >-
+  Nebbia is a modern Italian trattoria at Via Evangelista Torricelli 15 in
+  Milan’s Navigli district, off the Naviglio Pavese canal. Its signature is
+  liver pâté on brioche with caramelised onion. The restaurant has outdoor
+  tables in fine weather. Nebbia closes on Mondays and Tuesdays.
 faq:
   - q: Where is Nebbia in Milan?
-    a: It’s at Via Evangelista Torricelli 15 in Navigli. The street branches off Alzaia Naviglio Pavese beside the canal.
+    a: >-
+      It’s at Via Evangelista Torricelli 15 in Navigli. The street branches off
+      Alzaia Naviglio Pavese beside the canal.
   - q: What’s the signature dish?
-    a: Liver pâté on brioche with caramelised onion. Massimo Valeri of Secolo d’Italia also picked out Marsala and beetroot powder in the pâté.
+    a: >-
+      Liver pâté on brioche with caramelised onion. Massimo Valeri of Secolo
+      d’Italia also picked out Marsala and beetroot powder in the pâté.
   - q: What sort of main courses does Nebbia serve?
-    a: Valeri tried lamb with Jerusalem artichoke purée and crisp artichokes. Passione Gourmet also recommended a version of lamb tripe with kimchi.
+    a: >-
+      Valeri tried lamb with Jerusalem artichoke purée and crisp artichokes.
+      Passione Gourmet also recommended a version of lamb tripe with kimchi.
   - q: Can I sit outside?
-    a: There are outdoor tables in fine weather. The original indoor dining area had 48 seats across two rooms.
+    a: >-
+      There are outdoor tables in fine weather. The original indoor dining area
+      had 48 seats across two rooms.
   - q: Which metro stop should I use?
-    a: Local guide Conosco un Posto suggests either Romolo or Porta Genova on the green line. It also recommends buses 90 and 91.
+    a: >-
+      Local guide Conosco un Posto suggests either Romolo or Porta Genova on the
+      green line. It also recommends buses 90 and 91.
 aiGenerated: true
 heroImage:
-  url: https://fastly.4sqi.net/img/general/original/360472768_gsahcuUVjY-ZYzaBwP-lumGm0W7LExn0Y5JApAfflM0.jpg
+  url: >-
+    https://fastly.4sqi.net/img/general/original/360472768_gsahcuUVjY-ZYzaBwP-lumGm0W7LExn0Y5JApAfflM0.jpg
   credit: 'Photo: Foursquare user content (Nebbia)'
   license: foursquare
-  source: https://foursquare.com/v/5c390d650a08ab002c0b61dd
+  source: 'https://foursquare.com/v/5c390d650a08ab002c0b61dd'
   focus:
     x: 50
     'y': 55
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-31'
 place:
   id: ChIJP5q8ydnFhkcRmjUYA15DUx0
   name: Nebbia
-  address: Via Evangelista Torricelli, 15, 20136 Milano MI, Italy
-  rating: 4.4
-  userRatingsTotal: 843
-  googleMapsUrl: https://maps.google.com/?cid=2113106721224799642&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  address: 'Via Evangelista Torricelli, 15, 20136 Milano MI, Italy'
+  rating: 4.5
+  userRatingsTotal: 844
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=2113106721224799642&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 45.4448882
   lng: 9.177655200000002

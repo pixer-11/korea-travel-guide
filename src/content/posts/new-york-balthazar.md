@@ -20,8 +20,8 @@ place:
   name: Balthazar
   address: '80 Spring St, New York, NY 10012, USA'
   rating: 4.4
-  userRatingsTotal: 7953
-  priceLevel: 3
+  userRatingsTotal: 8180
+  priceLevel: 4
   googleMapsUrl: >-
     https://maps.google.com/?cid=13799948123386944265&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -67,15 +67,30 @@ quickAnswer: >-
   late-evening seating if you want breathing room.
 faq:
   - q: Do I need a reservation at Balthazar?
-    a: It's strongly recommended, especially for dinner Thursday–Sunday. Walk-ins can sometimes get bar seating, but tables fill up fast given how consistently busy this brasserie is.
+    a: >-
+      It's strongly recommended, especially for dinner Thursday–Sunday. Walk-ins
+      can sometimes get bar seating, but tables fill up fast given how
+      consistently busy this brasserie is.
   - q: What's the quietest time to visit?
-    a: Weekdays from 8am–9am and 10pm–11pm and weekends from 9am–11am and 9pm–11pm are the calmest stretches. Avoid 2pm–6pm on weekends, when brunch and early dinner crowds overlap.
+    a: >-
+      Weekdays from 8am–9am and 10pm–11pm and weekends from 9am–11am and
+      9pm–11pm are the calmest stretches. Avoid 2pm–6pm on weekends, when brunch
+      and early dinner crowds overlap.
   - q: How do I get to Balthazar by subway?
-    a: Take the 6 train to Spring Street, about a two-minute walk. The N/R/W at Prince Street is roughly six minutes on foot and puts you near Broadway's shops too.
+    a: >-
+      Take the 6 train to Spring Street, about a two-minute walk. The N/R/W at
+      Prince Street is roughly six minutes on foot and puts you near Broadway's
+      shops too.
   - q: How much does a meal cost?
-    a: Balthazar sits in the upper-mid price range for New York. Expect to pay more than a casual diner but less than a tasting-menu splurge. Exact prices change, so check the current menu online before you go.
+    a: >-
+      Balthazar sits in the upper-mid price range for New York. Expect to pay
+      more than a casual diner but less than a tasting-menu splurge. Exact
+      prices change, so check the current menu online before you go.
   - q: Is there anything to do nearby?
-    a: It's steps from SoHo's cast-iron shopping district and Crosby Street, with the New Museum on the Bowery and Nolita's boutiques a short walk away, easy to pair with a few hours of browsing.
+    a: >-
+      It's steps from SoHo's cast-iron shopping district and Crosby Street, with
+      the New Museum on the Bowery and Nolita's boutiques a short walk away,
+      easy to pair with a few hours of browsing.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-31'

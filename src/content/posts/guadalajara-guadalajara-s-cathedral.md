@@ -1,6 +1,9 @@
 ---
 title: 'Guadalajara''s Cathedral: Travel Guide (4.8★)'
-description: Guadalajara's Cathedral stands on Av. Alcalde in Zona Centro, the historic core of Guadalajara, and is open daily from 8am to 8pm. 4.8★ (48,089 reviews). What visitors say, hours, and tips.
+description: >-
+  Guadalajara's Cathedral stands on Av. Alcalde in Zona Centro, the historic
+  core of Guadalajara, and is open daily from 8am to 8pm. 4.8★ (49,040 reviews).
+  What visitors say, hours, and tips.
 country: Mexico
 region: Guadalajara
 category: attraction
@@ -28,7 +31,7 @@ place:
   name: Guadalajara's Cathedral
   address: 'Av. Alcalde 10, Zona Centro, 44100 Guadalajara, Jal., Mexico'
   rating: 4.8
-  userRatingsTotal: 48089
+  userRatingsTotal: 49040
   googleMapsUrl: >-
     https://maps.google.com/?cid=2728252070687697178&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -94,7 +97,7 @@ faq:
       and Mercado San Juan de Dios are at the far end of Plaza Tapatía.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-07'
+updatedDate: '2026-12-31'
 ---
 
 ## Two yellow spires over Zona Centro

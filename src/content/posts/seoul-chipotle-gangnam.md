@@ -1,6 +1,8 @@
 ---
 title: 'Chipotle Gangnam: Seoul Travel Guide'
-description: Chipotle Gangnam, the chain's first Asian restaurant, is by Gangnam Station Exit 10 in Seoul. Choose a burrito, bowl or tacos, then pick the fillings.
+description: >-
+  Chipotle Gangnam, the chain's first Asian restaurant, is by Gangnam Station
+  Exit 10 in Seoul. Choose a burrito, bowl or tacos, then pick the fillings.
 country: South Korea
 region: Seoul
 category: trendy
@@ -8,28 +10,45 @@ pubDate: '2026-09-23'
 tags:
   - seoul
   - local restaurant
-quickAnswer: Chipotle Gangnam opened on 2 September 2026 as Chipotle Mexican Grill's first restaurant in Asia. It's at 423 Gangnam-daero in Seoul's Seocho-gu, a few steps from Gangnam Station Exit 10. You choose a meal, pick a protein and work your way along the ingredients counter. The restaurant opened with 96 seats.
+quickAnswer: >-
+  Chipotle Gangnam opened on 2 September 2026 as Chipotle Mexican Grill's first
+  restaurant in Asia. It's at 423 Gangnam-daero in Seoul's Seocho-gu, a few
+  steps from Gangnam Station Exit 10. You choose a meal, pick a protein and work
+  your way along the ingredients counter. The restaurant opened with 96 seats.
 faq:
   - q: Which exit should I take for Chipotle Gangnam?
-    a: Take Exit 10 at Gangnam Station. The restaurant is a few steps away at 423 Gangnam-daero in Seocho-gu.
+    a: >-
+      Take Exit 10 at Gangnam Station. The restaurant is a few steps away at 423
+      Gangnam-daero in Seocho-gu.
   - q: Is this the branch inside Shinsegae?
-    a: No. The Gangnam-daero restaurant opened first, on 2 September 2026. The Shinsegae Gangnam branch opened on 28 October 2026 in Sweet Park on the first basement level of the department store.
+    a: >-
+      No. The Gangnam-daero restaurant opened first, on 2 September 2026. The
+      Shinsegae Gangnam branch opened on 28 October 2026 in Sweet Park on the
+      first basement level of the department store.
   - q: How do I order?
-    a: Choose the type of meal first, then the protein. Move along the counter to choose the rest of the ingredients.
+    a: >-
+      Choose the type of meal first, then the protein. Move along the counter to
+      choose the rest of the ingredients.
   - q: What can I order besides a burrito?
-    a: The September 2026 Seoul menu also offered bowls, tacos, quesadillas and salads. You could choose the ingredients for each.
+    a: >-
+      The September 2026 Seoul menu also offered bowls, tacos, quesadillas and
+      salads. You could choose the ingredients for each.
   - q: Which fillings were popular in Seoul?
-    a: Early sales figures published in October 2026 showed a particularly strong following for beef barbacoa and pork carnitas. More than 60% of customers chose guacamole.
+    a: >-
+      Early sales figures published in October 2026 showed a particularly strong
+      following for beef barbacoa and pork carnitas. More than 60% of customers
+      chose guacamole.
 aiGenerated: true
 photoless: true
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-31'
 place:
   id: ChIJxy2DKwChfDUR3_pO9aLOM14
   name: Chipotle Gangnam
-  address: 423 Gangnam-daero, Seocho District, Seoul, South Korea
+  address: '423 Gangnam-daero, Seocho District, Seoul, South Korea'
   rating: 4.1
-  userRatingsTotal: 59
-  googleMapsUrl: https://maps.google.com/?cid=6787996262673087199&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 61
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=6787996262673087199&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 37.5002511
   lng: 127.0258605

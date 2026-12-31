@@ -1,6 +1,9 @@
 ---
 title: 'The Temple of the Emerald Buddha: Bangkok Travel Guide'
-description: Wat Phra Kaew, inside the Grand Palace complex in Bangkok's Rattanakosin Island old town, sells tickets daily from 8:30am to 3:30pm and is best tackled right at opening. 4.7★ (44,559 reviews). What visitors say, hours, and tips.
+description: >-
+  Wat Phra Kaew, inside the Grand Palace complex in Bangkok's Rattanakosin
+  Island old town, sells tickets daily from 8:30am to 3:30pm and is best tackled
+  right at opening. 4.7★ (45,024 reviews). What visitors say, hours, and tips.
 country: Thailand
 region: Bangkok
 category: attraction
@@ -25,7 +28,7 @@ place:
     Na Phra Lan Rd, Khwaeng Phra Borom Maha Ratchawang, Khet Phra Nakhon, Krung
     Thep Maha Nakhon 10200, Thailand
   rating: 4.7
-  userRatingsTotal: 44559
+  userRatingsTotal: 45024
   googleMapsUrl: >-
     https://maps.google.com/?cid=3764096327502462600&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -50,21 +53,43 @@ place:
 tags:
   - bangkok
   - historic site
-quickAnswer: 'Wat Phra Kaew, inside the Grand Palace complex in Bangkok''s Rattanakosin Island old town, sells tickets daily from 8:30am to 3:30pm and is best tackled right at opening. Arrive between 8:30am and 9:30am, before the busy hours on both weekdays and weekends: by 10am to noon on weekends tour buses stack up and the ticket queue snakes along Na Phra Lan Road. Budget two to three hours, dress with shoulders and knees covered, and go by river ferry to Tha Chang pier rather than fighting Bangkok traffic by car.'
+quickAnswer: >-
+  Wat Phra Kaew, inside the Grand Palace complex in Bangkok's Rattanakosin
+  Island old town, sells tickets daily from 8:30am to 3:30pm and is best tackled
+  right at opening. Arrive between 8:30am and 9:30am, before the busy hours on
+  both weekdays and weekends: by 10am to noon on weekends tour buses stack up
+  and the ticket queue snakes along Na Phra Lan Road. Budget two to three hours,
+  dress with shoulders and knees covered, and go by river ferry to Tha Chang
+  pier rather than fighting Bangkok traffic by car.
 faq:
   - q: What are the opening hours?
-    a: Tickets are sold daily from 8:30am to 3:30pm, weekends included, and the grounds close at 4:30pm. Parts of the complex can shut for royal ceremonies, and the schedule page of the official Grand Palace website shows what is open on each day.
+    a: >-
+      Tickets are sold daily from 8:30am to 3:30pm, weekends included, and the
+      grounds close at 4:30pm. Parts of the complex can shut for royal
+      ceremonies, and the schedule page of the official Grand Palace website
+      shows what is open on each day.
   - q: When is the quietest time to visit?
-    a: No hour stands out as quiet, so arrive between 8:30am and 9:30am, both on weekdays and weekends. Weekends get busiest from 10am to noon, so aim to be inside before then.
+    a: >-
+      No hour stands out as quiet, so arrive between 8:30am and 9:30am, both on
+      weekdays and weekends. Weekends get busiest from 10am to noon, so aim to
+      be inside before then.
   - q: How do I get there without a car?
-    a: Take the Chao Phraya Express Boat to Tha Chang pier (about a 5-minute walk to the entrance), or the MRT Blue Line to Sanam Chai station, then walk roughly 10–15 minutes.
+    a: >-
+      Take the Chao Phraya Express Boat to Tha Chang pier (about a 5-minute walk
+      to the entrance), or the MRT Blue Line to Sanam Chai station, then walk
+      roughly 10–15 minutes.
   - q: How long should I plan to spend there?
-    a: Two to three hours covers the temple grounds, the Ramakien gallery murals, and an adjoining walk through the Grand Palace's throne halls.
+    a: >-
+      Two to three hours covers the temple grounds, the Ramakien gallery murals,
+      and an adjoining walk through the Grand Palace's throne halls.
   - q: What should I wear?
-    a: Shoulders and knees fully covered, no see-through clothing, closed-toe shoes recommended; sarongs and cover-ups are available to borrow at the entrance if needed.
+    a: >-
+      Shoulders and knees fully covered, no see-through clothing, closed-toe
+      shoes recommended; sarongs and cover-ups are available to borrow at the
+      entrance if needed.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-31'
 ---
 ## Why go
 

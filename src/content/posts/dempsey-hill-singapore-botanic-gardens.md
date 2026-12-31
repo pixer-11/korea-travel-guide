@@ -1,6 +1,9 @@
 ---
 title: 'Singapore Botanic Gardens: Dempsey Hill Travel Guide (4.7★)'
-description: Singapore Botanic Gardens is a free, 82-hectare UNESCO World Heritage park at the edge of Dempsey Hill, open daily from 5am to midnight. 4.7★ (47,023 reviews). What visitors say, hours, and tips.
+description: >-
+  Singapore Botanic Gardens is a free, 82-hectare UNESCO World Heritage park at
+  the edge of Dempsey Hill, open daily from 5am to midnight. 4.7★ (47,076
+  reviews). What visitors say, hours, and tips.
 country: Singapore
 region: Dempsey Hill
 category: attraction
@@ -18,7 +21,7 @@ place:
   name: Singapore Botanic Gardens
   address: '1 Cluny Rd, Singapore 259569'
   rating: 4.7
-  userRatingsTotal: 47023
+  userRatingsTotal: 47076
   googleMapsUrl: >-
     https://maps.google.com/?cid=16924268534376421760&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -61,21 +64,38 @@ place:
 tags:
   - dempsey hill
   - top attraction
-quickAnswer: Singapore Botanic Gardens is a free, 82-hectare UNESCO World Heritage park at the edge of Dempsey Hill, open daily from 5am to midnight. Go early to avoid the crowds, start at the National Orchid Garden when it opens at 8:30am and loop towards Swan Lake. Budget two to three hours, more if you want to linger over brunch in Dempsey afterward.
+quickAnswer: >-
+  Singapore Botanic Gardens is a free, 82-hectare UNESCO World Heritage park at
+  the edge of Dempsey Hill, open daily from 5am to midnight. Go early to avoid
+  the crowds, start at the National Orchid Garden when it opens at 8:30am and
+  loop towards Swan Lake. Budget two to three hours, more if you want to linger
+  over brunch in Dempsey afterward.
 faq:
   - q: How much time should I budget for the gardens?
-    a: Two to three hours covers the main lawns, Swan Lake, and the National Orchid Garden at an easy pace. Plant enthusiasts often spend half a day.
+    a: >-
+      Two to three hours covers the main lawns, Swan Lake, and the National
+      Orchid Garden at an easy pace. Plant enthusiasts often spend half a day.
   - q: When is the quietest time to visit?
-    a: Weekdays and weekends are both calmest between 7am and 8am and between 9pm and 11pm; try to avoid 9am to 8pm on weekends, when crowds peak.
+    a: >-
+      Weekdays and weekends are both calmest between 7am and 8am and between 9pm
+      and 11pm; try to avoid 9am to 8pm on weekends, when crowds peak.
   - q: How do I get there by public transport?
-    a: Take the Thomson–East Coast Line to Napier station for Tanglin Gate, or the Circle Line to Botanic Gardens station for the Bukit Timah end.
+    a: >-
+      Take the Thomson–East Coast Line to Napier station for Tanglin Gate, or
+      the Circle Line to Botanic Gardens station for the Bukit Timah end.
   - q: Is entry free?
-    a: Yes, the main gardens are free to enter daily from 5am to midnight. Only the National Orchid Garden inside charges an admission fee. Check current pricing before visiting.
+    a: >-
+      Yes, the main gardens are free to enter daily from 5am to midnight. Only
+      the National Orchid Garden inside charges an admission fee. Check current
+      pricing before visiting.
   - q: What's nearby if I want to eat afterward?
-    a: Dempsey Hill is a 5-10 minute walk from the Nassim or Tanglin gates and has a cluster of mid-range to upscale restaurants in converted colonial buildings.
+    a: >-
+      Dempsey Hill is a 5-10 minute walk from the Nassim or Tanglin gates and
+      has a cluster of mid-range to upscale restaurants in converted colonial
+      buildings.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-31'
 ---
 ## Why go
 

@@ -1,65 +1,106 @@
 ---
-title: "St. Lawrence Market: Toronto Travel Guide (4.6★)"
-description: St. Lawrence Market is Toronto's big historic food hall on Front Street East at Jarvis Street, in the Old Town/St. Lawrence neighbourhood. 4.6★ (44,194 reviews). What visitors say, hours, and tips.
-country: "Canada"
-region: "Toronto"
-category: "attraction"
-pubDate: "2026-10-22T14:55:32.117Z"
+title: 'St. Lawrence Market: Toronto Travel Guide (4.6★)'
+description: >-
+  St. Lawrence Market is Toronto's big historic food hall on Front Street East
+  at Jarvis Street, in the Old Town/St. Lawrence neighbourhood. 4.6★ (45,164
+  reviews). What visitors say, hours, and tips.
+country: Canada
+region: Toronto
+category: attraction
+pubDate: '2026-10-22T14:55:32.117Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/St_Lawerence_South_Market_Exterior_202112.jpg/1920px-St_Lawerence_South_Market_Exterior_202112.jpg"
-  credit: "Photo: Canmenwalker / Wikimedia Commons (CC BY 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:St_Lawerence_South_Market_Exterior_202112.jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/St_Lawerence_South_Market_Exterior_202112.jpg/1920px-St_Lawerence_South_Market_Exterior_202112.jpg
+  credit: 'Photo: Canmenwalker / Wikimedia Commons (CC BY 4.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:St_Lawerence_South_Market_Exterior_202112.jpg
   focus:
     x: 60
-    y: 55
+    'y': 55
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/St_Lawrence_Market%2C_Toronto%2C_West_partial_view_20170417_1.jpg/3840px-St_Lawrence_Market%2C_Toronto%2C_West_partial_view_20170417_1.jpg"
-    credit: "Photo: DXR / Wikimedia Commons (CC BY-SA 4.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:St_Lawrence_Market,_Toronto,_West_partial_view_20170417_1.jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/St_Lawrence_Market%2C_Toronto%2C_West_partial_view_20170417_1.jpg/3840px-St_Lawrence_Market%2C_Toronto%2C_West_partial_view_20170417_1.jpg
+    credit: 'Photo: DXR / Wikimedia Commons (CC BY-SA 4.0)'
+    license: wikimedia
+    source: >-
+      https://commons.wikimedia.org/wiki/File:St_Lawrence_Market,_Toronto,_West_partial_view_20170417_1.jpg
 place:
-  id: "ChIJWyfdtDHL1IkR_bal8ay1Cso"
-  name: "St. Lawrence Market"
-  address: "Toronto, ON M5E 1C3, Canada"
+  id: ChIJWyfdtDHL1IkR_bal8ay1Cso
+  name: St. Lawrence Market
+  address: 'Toronto, ON M5E 1C3, Canada'
   rating: 4.6
-  userRatingsTotal: 44194
-  googleMapsUrl: "https://maps.google.com/?cid=14558648499821721341&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 45164
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=14558648499821721341&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 43.6486879
   lng: -79.3715454
-  phone: "+1 416-392-7120"
+  phone: +1 416-392-7120
   openingHours:
-    - "Monday: Closed"
-    - "Tuesday: 9:00 AM – 7:00 PM"
-    - "Wednesday: 9:00 AM – 7:00 PM"
-    - "Thursday: 9:00 AM – 7:00 PM"
-    - "Friday: 9:00 AM – 7:00 PM"
-    - "Saturday: 7:00 AM – 5:00 PM"
-    - "Sunday: 10:00 AM – 5:00 PM"
+    - 'Monday: Closed'
+    - 'Tuesday: 9:00 AM – 7:00 PM'
+    - 'Wednesday: 9:00 AM – 7:00 PM'
+    - 'Thursday: 9:00 AM – 7:00 PM'
+    - 'Friday: 9:00 AM – 7:00 PM'
+    - 'Saturday: 7:00 AM – 5:00 PM'
+    - 'Sunday: 10:00 AM – 5:00 PM'
   busyness:
     updated: '2026-12-28'
-    weekdayBusy: [12, 13, 14, 15]
-    weekendQuiet: [7]
-    weekendBusy: [10, 11, 12, 13, 14, 15, 16]
-    venueId: 'ven_6f7343317961386c61625f526b49314c484474646679574a496843'
+    weekdayBusy:
+      - 12
+      - 13
+      - 14
+      - 15
+    weekendQuiet:
+      - 7
+    weekendBusy:
+      - 10
+      - 11
+      - 12
+      - 13
+      - 14
+      - 15
+      - 16
+    venueId: ven_6f7343317961386c61625f526b49314c484474646679574a496843
 tags:
-  - "toronto"
-  - "St. Lawrence Market"
-quickAnswer: St. Lawrence Market is Toronto's big historic food hall on Front Street East at Jarvis Street, in the Old Town/St. Lawrence neighbourhood, with more than 100 vendors across two floors. It is closed Mondays, opens 9am–7pm Tuesday to Friday, 7am–5pm Saturday and 10am–5pm Sunday. Go on a Saturday morning for the farmers' produce or on a Sunday for antiques.
+  - toronto
+  - St. Lawrence Market
+quickAnswer: >-
+  St. Lawrence Market is Toronto's big historic food hall on Front Street East
+  at Jarvis Street, in the Old Town/St. Lawrence neighbourhood, with more than
+  100 vendors across two floors. It is closed Mondays, opens 9am–7pm Tuesday to
+  Friday, 7am–5pm Saturday and 10am–5pm Sunday. Go on a Saturday morning for the
+  farmers' produce or on a Sunday for antiques.
 faq:
-  - q: "Is St. Lawrence Market open on Mondays?"
-    a: "No. On the current schedule it is closed Mondays. It opens 9am–7pm Tuesday to Friday, 7am–5pm Saturday and 10am–5pm Sunday. Check the official site before a holiday visit."
-  - q: "What day is best to visit St. Lawrence Market?"
-    a: "Saturday, if you want the farmers' market in the North Market building as well as the main hall. Sunday is the day for the antiques market. Tuesday to Friday is food only and usually calmer."
-  - q: "How do I get to St. Lawrence Market by transit?"
-    a: "Take Line 1 to King Station and walk about ten minutes east. You can also take the 504 King streetcar to Jarvis and walk two blocks south to Front Street East. From Union Station it is roughly a fifteen-minute walk east along Front Street."
-  - q: "What should I eat at St. Lawrence Market?"
-    a: "The peameal bacon sandwich, Toronto's signature sandwich, is the classic order. After that, browse the bakeries, cheese counters and seafood stalls on the main floor and the dry goods and spices on the lower level."
-  - q: "How long should I spend at St. Lawrence Market?"
-    a: "About an hour covers both floors and a bite to eat. Allow two hours if you add the Market Gallery and the weekend market across Front Street."
+  - q: Is St. Lawrence Market open on Mondays?
+    a: >-
+      No. On the current schedule it is closed Mondays. It opens 9am–7pm Tuesday
+      to Friday, 7am–5pm Saturday and 10am–5pm Sunday. Check the official site
+      before a holiday visit.
+  - q: What day is best to visit St. Lawrence Market?
+    a: >-
+      Saturday, if you want the farmers' market in the North Market building as
+      well as the main hall. Sunday is the day for the antiques market. Tuesday
+      to Friday is food only and usually calmer.
+  - q: How do I get to St. Lawrence Market by transit?
+    a: >-
+      Take Line 1 to King Station and walk about ten minutes east. You can also
+      take the 504 King streetcar to Jarvis and walk two blocks south to Front
+      Street East. From Union Station it is roughly a fifteen-minute walk east
+      along Front Street.
+  - q: What should I eat at St. Lawrence Market?
+    a: >-
+      The peameal bacon sandwich, Toronto's signature sandwich, is the classic
+      order. After that, browse the bakeries, cheese counters and seafood stalls
+      on the main floor and the dry goods and spices on the lower level.
+  - q: How long should I spend at St. Lawrence Market?
+    a: >-
+      About an hour covers both floors and a bite to eat. Allow two hours if you
+      add the Market Gallery and the weekend market across Front Street.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## A brick hall on Front Street

@@ -1,6 +1,9 @@
 ---
 title: 'Nongnooch Pattaya Garden: Travel Guide (4.6★)'
-description: Nongnooch Pattaya Garden, a 500-acre botanical park in Na Chom Thian, Sattahip District south of central Pattaya, is open daily 8am–6pm and best tackled right at opening. 4.6★ (44,685 reviews). What visitors say, hours, and tips.
+description: >-
+  Nongnooch Pattaya Garden, a 500-acre botanical park in Na Chom Thian, Sattahip
+  District south of central Pattaya, is open daily 8am–6pm and best tackled
+  right at opening. 4.6★ (58,643 reviews). What visitors say, hours, and tips.
 country: Thailand
 region: Pattaya
 category: attraction
@@ -28,7 +31,7 @@ place:
   name: Nongnooch Pattaya Garden
   address: 'Na Chom Thian, Sattahip District, Chon Buri 20250, Thailand'
   rating: 4.6
-  userRatingsTotal: 44685
+  userRatingsTotal: 58643
   googleMapsUrl: >-
     https://maps.google.com/?cid=16118283404099683409&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -101,7 +104,7 @@ faq:
       with a Pattaya city tour.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-28'
+updatedDate: '2026-12-31'
 ---
 You clear the entrance gate and the traffic noise outside just disappears, replaced by clipped hedges stretching toward a horizon of palm avenues. Nongnooch covers roughly 500 acres, so the scale hits you immediately: this isn't a city park, it's a landscaped estate with its own tram routes.
 

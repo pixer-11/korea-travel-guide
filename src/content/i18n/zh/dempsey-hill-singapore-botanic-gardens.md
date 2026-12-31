@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: dempsey-hill-singapore-botanic-gardens
-srcHash: 'ff498b1dbae1'
+srcHash: '84083ecd8a31'
 title: 新加坡植物园：登布西山（Dempsey Hill）旅行指南（4.7★）
-description: 新加坡植物园是位于登布西山（Dempsey Hill）边缘的免费联合国教科文组织世界遗产公园，占地82公顷，每日凌晨5点至午夜开放。4.7★（47,023条评价）。看看游客怎么说，以及开放时间和实用贴士。
+description: 新加坡植物园是位于登布西山（Dempsey Hill）边缘的免费联合国教科文组织世界遗产公园，占地82公顷，每日凌晨5点至午夜开放。4.7★（47,076条评价）。看看游客怎么说，以及开放时间和实用贴士。
 quickAnswer: 新加坡植物园是位于登布西山（Dempsey Hill）边缘的免费联合国教科文组织世界遗产公园，占地82公顷，每日凌晨5点至午夜开放。建议早点前往，避开人群，等国家胡姬花园（National Orchid Garden）早上8点30分一开园就从这里开始游览，再往天鹅湖（Swan Lake）方向绕行一圈。行程建议预留两到三小时，如果之后想在登普西悠闲享用早午餐，时间可以再宽裕一些。
 faq:
   - q: 游览植物园应该预留多长时间？

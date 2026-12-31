@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: dempsey-hill-singapore-botanic-gardens
-srcHash: 'ff498b1dbae1'
+srcHash: '84083ecd8a31'
 title: 'Jardines Botánicos de Singapur: Guía de viaje de Dempsey Hill (4.7★)'
-description: 'Los Jardines Botánicos de Singapur son un parque gratuito de 82 hectáreas declarado Patrimonio de la Humanidad por la UNESCO, ubicado al borde de Dempsey Hill y abierto todos los días de 5:00 a 24:00. 4.7★ (47.023 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'Los Jardines Botánicos de Singapur son un parque gratuito de 82 hectáreas declarado Patrimonio de la Humanidad por la UNESCO, ubicado al borde de Dempsey Hill y abierto todos los días de 5:00 a 24:00. 4.7★ (47.076 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Los Jardines Botánicos de Singapur son un parque gratuito de 82 hectáreas declarado Patrimonio de la Humanidad por la UNESCO, situado al borde de Dempsey Hill y abierto todos los días de 5:00 a 24:00. Llega temprano para evitar las multitudes, empieza por el Jardín Nacional de Orquídeas en cuanto abra a las 8:30 y sigue el recorrido circular hacia el Lago de los Cisnes (Swan Lake). Hay que reservar entre dos y tres horas, o más si después se quiere disfrutar de un brunch con calma en Dempsey.
 faq:
   - q: ¿Cuánto tiempo debería reservar para visitar los jardines?

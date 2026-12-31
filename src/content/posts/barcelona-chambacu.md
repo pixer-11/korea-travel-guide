@@ -1,6 +1,8 @@
 ---
 title: 'Chambacú: Where to Eat in Barcelona'
-description: Chambacú in Barcelona explores Latin American cooking through stuffed Andean potatoes, pig's tail sandwiches and a cocktail made with purple corn.
+description: >-
+  Chambacú in Barcelona explores Latin American cooking through stuffed Andean
+  potatoes, pig's tail sandwiches and a cocktail made with purple corn.
 country: Spain
 region: Barcelona
 category: restaurant
@@ -8,35 +10,54 @@ pubDate: '2026-09-23'
 tags:
   - barcelona
   - local restaurant
-quickAnswer: Chambacú is a Latin American restaurant at Carrer de Muntaner 185 in Barcelona's western Eixample, about eight minutes on foot from Provença-Diagonal station. Its cooking draws on Indigenous, colonial and African traditions, all three of which come together in the stuffed potato. The choices range from street food and cocktails at Candela to a tasting menu. You can reserve through the restaurant's own website.
+quickAnswer: >-
+  Chambacú is a Latin American restaurant at Carrer de Muntaner 185 in
+  Barcelona's western Eixample, about eight minutes on foot from
+  Provença-Diagonal station. Its cooking draws on Indigenous, colonial and
+  African traditions, all three of which come together in the stuffed potato.
+  The choices range from street food and cocktails at Candela to a tasting menu.
+  You can reserve through the restaurant's own website.
 faq:
   - q: Where is Chambacú in Barcelona?
-    a: At Carrer de Muntaner 185, in the western part of the Eixample. Provença-Diagonal station is about eight minutes away on foot.
+    a: >-
+      At Carrer de Muntaner 185, in the western part of the Eixample.
+      Provença-Diagonal station is about eight minutes away on foot.
   - q: Is the cooking Colombian?
-    a: Chef Santiago Sánchez Arango is Colombian, but the kitchen draws inspiration from across Latin America, including Cartagena, Oaxaca, Lima and Salvador da Bahia.
+    a: >-
+      Chef Santiago Sánchez Arango is Colombian, but the kitchen draws
+      inspiration from across Latin America, including Cartagena, Oaxaca, Lima
+      and Salvador da Bahia.
   - q: Which dish best explains the restaurant's approach?
-    a: The stuffed potato brings together an Andean potato, a Spanish-style stew and chilli with pre-Columbian roots. The wrapping technique comes from Africa.
+    a: >-
+      The stuffed potato brings together an Andean potato, a Spanish-style stew
+      and chilli with pre-Columbian roots. The wrapping technique comes from
+      Africa.
   - q: Can I have a few bites and a cocktail?
-    a: Candela serves street food and small bites with Latin American cocktails. Try Yuku Numi for mezcal and cucumber, or Santa Teresa de los Andes for rum and purple corn.
+    a: >-
+      Candela serves street food and small bites with Latin American cocktails.
+      Try Yuku Numi for mezcal and cucumber, or Santa Teresa de los Andes for
+      rum and purple corn.
   - q: How do I book?
     a: Book on Chambacú's website.
 aiGenerated: true
 heroImage:
-  url: https://fastly.4sqi.net/img/general/original/465613960_kdcR8euhQNazUcWgxyLsxV9cc94wqTyEiWwTvfEBpwg.jpg
+  url: >-
+    https://fastly.4sqi.net/img/general/original/465613960_kdcR8euhQNazUcWgxyLsxV9cc94wqTyEiWwTvfEBpwg.jpg
   credit: 'Photo: Foursquare user content (Chambacú)'
   license: foursquare
-  source: https://foursquare.com/v/692b6ba28ecc1d1f461a43ce
+  source: 'https://foursquare.com/v/692b6ba28ecc1d1f461a43ce'
   focus:
     x: 40
     'y': 55
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-31'
 place:
   id: ChIJr5xmzVyjpBIRv7qpCHRbUB8
   name: Chambacú
-  address: Carrer de Muntaner, 185, Eixample, 08036 Barcelona, Spain
+  address: 'Carrer de Muntaner, 185, Eixample, 08036 Barcelona, Spain'
   rating: 4.9
-  userRatingsTotal: 292
-  googleMapsUrl: https://maps.google.com/?cid=2256403967232293567&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 294
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=2256403967232293567&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 41.392580699999996
   lng: 2.1511538

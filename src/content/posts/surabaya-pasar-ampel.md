@@ -1,59 +1,90 @@
 ---
-title: "Pasar Ampel: Surabaya Travel Guide (4.5★)"
-description: Pasar Ampel is the market alley that runs off Jalan Nyamplungan in Surabaya's Ampel district, right beside the Sunan Ampel mosque and tomb complex. 4.5★ (3,173 reviews). What visitors say, hours, and tips.
-country: "Indonesia"
-region: "Surabaya"
-category: "hidden-gem"
-pubDate: "2026-09-23T07:49:15.861Z"
+title: 'Pasar Ampel: Surabaya Travel Guide (4.5★)'
+description: >-
+  Pasar Ampel is the market alley that runs off Jalan Nyamplungan in Surabaya's
+  Ampel district, right beside the Sunan Ampel mosque and tomb complex. 4.5★
+  (3,187 reviews). What visitors say, hours, and tips.
+country: Indonesia
+region: Surabaya
+category: hidden-gem
+pubDate: '2026-09-23T07:49:15.861Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/a/a7/Jajanan_pasar_dini_hari%2C_Ampel%2C_Surabaya.jpg"
-  credit: "Photo: Gunarta / Wikimedia Commons (CC BY-SA 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Jajanan_pasar_dini_hari,_Ampel,_Surabaya.jpg"
-  via: "act"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/a/a7/Jajanan_pasar_dini_hari%2C_Ampel%2C_Surabaya.jpg
+  credit: 'Photo: Gunarta / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:Jajanan_pasar_dini_hari,_Ampel,_Surabaya.jpg
+  via: act
   focus:
     x: 50
-    y: 50
+    'y': 50
 gallery:
-  - url: "https://fastly.4sqi.net/img/general/original/11923212_32cFNGsSY8_j70CRnLiN3-fRDcrkgdncrDe_2nSw0mg.jpg"
-    credit: "Photo: Foursquare user content (Pasar ampel)"
-    license: "foursquare"
-    source: "https://foursquare.com/v/4c8c12a78018a1cd9462e9d2"
+  - url: >-
+      https://fastly.4sqi.net/img/general/original/11923212_32cFNGsSY8_j70CRnLiN3-fRDcrkgdncrDe_2nSw0mg.jpg
+    credit: 'Photo: Foursquare user content (Pasar ampel)'
+    license: foursquare
+    source: 'https://foursquare.com/v/4c8c12a78018a1cd9462e9d2'
 place:
-  id: "ChIJW1DwTBn51y0RPPjw515YFDU"
-  name: "Pasar Ampel"
-  address: "Jl. Nyamplungan No.97, RT.009/RW.02, Ampel, Kec. Semampir, Surabaya, Jawa Timur 60151, Indonesia"
+  id: ChIJW1DwTBn51y0RPPjw515YFDU
+  name: Pasar Ampel
+  address: >-
+    Jl. Nyamplungan No.97, RT.009/RW.02, Ampel, Kec. Semampir, Kota Surabaya,
+    Jawa Timur 60151, Indonesia
   rating: 4.5
-  userRatingsTotal: 3173
-  googleMapsUrl: "https://maps.google.com/?cid=3824779148185892924&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 3187
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=3824779148185892924&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: -7.232304399999999
   lng: 112.742346
   openingHours:
-    - "Monday: 6:00 AM – 4:00 PM"
-    - "Tuesday: 6:00 AM – 4:00 PM"
-    - "Wednesday: 6:00 AM – 4:00 PM"
-    - "Thursday: 6:00 AM – 4:00 PM"
-    - "Friday: 6:00 AM – 4:00 PM"
-    - "Saturday: 6:00 AM – 4:00 PM"
-    - "Sunday: 6:00 AM – 4:00 PM"
+    - 'Monday: 6:00 AM – 4:00 PM'
+    - 'Tuesday: 6:00 AM – 4:00 PM'
+    - 'Wednesday: 6:00 AM – 4:00 PM'
+    - 'Thursday: 6:00 AM – 4:00 PM'
+    - 'Friday: 6:00 AM – 4:00 PM'
+    - 'Saturday: 6:00 AM – 4:00 PM'
+    - 'Sunday: 6:00 AM – 4:00 PM'
 tags:
-  - "surabaya"
-  - "local market"
-quickAnswer: "Pasar Ampel is the market alley that runs off Jalan Nyamplungan in Surabaya's Ampel district, right beside the Sunan Ampel mosque and tomb complex. It's open daily from 6am to 4pm, so aim for morning, when stalls are fully stocked and the covered lanes are cooler. This is a well-known market, not a secret one, so expect company, especially on Fridays."
+  - surabaya
+  - local market
+quickAnswer: >-
+  Pasar Ampel is the market alley that runs off Jalan Nyamplungan in Surabaya's
+  Ampel district, right beside the Sunan Ampel mosque and tomb complex. It's
+  open daily from 6am to 4pm, so aim for morning, when stalls are fully stocked
+  and the covered lanes are cooler. This is a well-known market, not a secret
+  one, so expect company, especially on Fridays.
 faq:
-  - q: "How do I get to Pasar Ampel in Surabaya?"
-    a: "It's on Jalan Nyamplungan in the Ampel/Semampir district. The easiest way is a taxi or ride-hailing app to Jalan Nyamplungan; the surrounding lanes are narrow, so expect to walk the final stretch on foot."
-  - q: "What are the opening hours?"
-    a: "Pasar Ampel is open every day of the week, 6am to 4pm, with no listed closing day. Morning visits give you the freshest stock and cooler, less crowded lanes."
-  - q: "When is the best time to visit to avoid crowds?"
-    a: "Weekday mornings are calmer since Friday draws larger crowds heading to Friday prayers at the adjoining Sunan Ampel mosque. It's a well-known market, so expect some company at any time."
-  - q: "How long should I spend there?"
-    a: "An hour is enough to walk the market lanes and browse the stalls; pair it with a visit to the Sunan Ampel mosque and tomb complex next door for a half-morning outing."
-  - q: "What should I buy or try at Pasar Ampel?"
-    a: "Dried dates (kurma) are the signature item, alongside dried fruit, Middle Eastern fabrics, prayer garments, perfume oils, and Arab-influenced snacks like kebab and semolina cakes. Most stalls expect polite bargaining except for ready-to-eat food."
+  - q: How do I get to Pasar Ampel in Surabaya?
+    a: >-
+      It's on Jalan Nyamplungan in the Ampel/Semampir district. The easiest way
+      is a taxi or ride-hailing app to Jalan Nyamplungan; the surrounding lanes
+      are narrow, so expect to walk the final stretch on foot.
+  - q: What are the opening hours?
+    a: >-
+      Pasar Ampel is open every day of the week, 6am to 4pm, with no listed
+      closing day. Morning visits give you the freshest stock and cooler, less
+      crowded lanes.
+  - q: When is the best time to visit to avoid crowds?
+    a: >-
+      Weekday mornings are calmer since Friday draws larger crowds heading to
+      Friday prayers at the adjoining Sunan Ampel mosque. It's a well-known
+      market, so expect some company at any time.
+  - q: How long should I spend there?
+    a: >-
+      An hour is enough to walk the market lanes and browse the stalls; pair it
+      with a visit to the Sunan Ampel mosque and tomb complex next door for a
+      half-morning outing.
+  - q: What should I buy or try at Pasar Ampel?
+    a: >-
+      Dried dates (kurma) are the signature item, alongside dried fruit, Middle
+      Eastern fabrics, prayer garments, perfume oils, and Arab-influenced snacks
+      like kebab and semolina cakes. Most stalls expect polite bargaining except
+      for ready-to-eat food.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 Ampel is Surabaya's old Arab quarter, and Pasar Ampel is its commercial spine: a covered market threading off Jalan Nyamplungan toward the Sunan Ampel mosque complex, one of Java's oldest Islamic pilgrimage sites. You come here for dates, dried fruit, perfume oils, prayer garments and Middle Eastern-style snacks, sold from narrow stalls packed tight enough that shoulders brush as people pass.

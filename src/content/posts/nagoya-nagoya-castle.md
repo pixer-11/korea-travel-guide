@@ -1,6 +1,8 @@
 ---
 title: 'Nagoya Castle: Travel Guide (4.2★)'
-description: Nagoya Castle sits in Naka Ward, Nagoya, a short walk from Nagoya-jo Station on the Meijo Line. 4.2★ (45,755 reviews). What visitors say, hours, and tips.
+description: >-
+  Nagoya Castle sits in Naka Ward, Nagoya, a short walk from Nagoya-jo Station
+  on the Meijo Line. 4.2★ (46,897 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Nagoya
 category: hidden-gem
@@ -25,7 +27,7 @@ place:
   name: Nagoya Castle
   address: '1-1 Honmaru, Naka Ward, Nagoya, Aichi 460-0031, Japan'
   rating: 4.2
-  userRatingsTotal: 45755
+  userRatingsTotal: 46897
   googleMapsUrl: >-
     https://maps.google.com/?cid=13390302821165147767&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -56,21 +58,42 @@ place:
 tags:
   - nagoya
   - old quarter
-quickAnswer: Nagoya Castle sits in Naka Ward, Nagoya, a short walk from Nagoya-jo Station on the Meijo Line. It opens from 9:00am to 4:30pm, with last admission at 4pm, and the best time to go is 9am–10am, the quietest hour on weekdays and weekends. Try not to arrive between 11am and 4pm on a weekend, when the grounds are at their busiest.
+quickAnswer: >-
+  Nagoya Castle sits in Naka Ward, Nagoya, a short walk from Nagoya-jo Station
+  on the Meijo Line. It opens from 9:00am to 4:30pm, with last admission at 4pm,
+  and the best time to go is 9am–10am, the quietest hour on weekdays and
+  weekends. Try not to arrive between 11am and 4pm on a weekend, when the
+  grounds are at their busiest.
 faq:
   - q: When is the quietest time to visit Nagoya Castle?
-    a: Between 9am and 10am, on both weekdays and weekends. Avoid 11am to 4pm on weekends, which is the busiest window on the grounds.
+    a: >-
+      Between 9am and 10am, on both weekdays and weekends. Avoid 11am to 4pm on
+      weekends, which is the busiest window on the grounds.
   - q: Can you go inside the main keep?
-    a: The main keep has been closed since 2018 ahead of a planned wooden reconstruction. The Hommaru Palace next to it is open and is the main interior to see. Check the official Nagoya Castle website for the keep's current status.
+    a: >-
+      The main keep has been closed since 2018 ahead of a planned wooden
+      reconstruction. The Hommaru Palace next to it is open and is the main
+      interior to see. Check the official Nagoya Castle website for the keep's
+      current status.
   - q: What are the opening hours?
-    a: The castle opens at 9:00am and closes at 4:30pm. Both the castle gates and the palace let their last visitors in at 4pm, and the palace is about ten minutes' walk from the gates. The castle is closed from 29 December to 1 January.
+    a: >-
+      The castle opens at 9:00am and closes at 4:30pm. Both the castle gates and
+      the palace let their last visitors in at 4pm, and the palace is about ten
+      minutes' walk from the gates. The castle is closed from 29 December to 1
+      January.
   - q: How do I get there by subway?
-    a: Take the Meijo Line to Nagoya-jo Station (formerly Shiyakusho) and use Exit 7 for the East Gate. You can also take the Tsurumai Line to Sengen-cho Station and walk about ten minutes to the Main (West) Gate.
+    a: >-
+      Take the Meijo Line to Nagoya-jo Station (formerly Shiyakusho) and use
+      Exit 7 for the East Gate. You can also take the Tsurumai Line to
+      Sengen-cho Station and walk about ten minutes to the Main (West) Gate.
   - q: How long should I spend at Nagoya Castle?
-    a: Allow two to three hours for the palace, the stone walls, the Ninomaru Garden and a meal at Kinshachi Yokocho. About 90 minutes covers the palace and the main grounds.
+    a: >-
+      Allow two to three hours for the palace, the stone walls, the Ninomaru
+      Garden and a meal at Kinshachi Yokocho. About 90 minutes covers the palace
+      and the main grounds.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-31'
 ---
 
 Two golden fish-tigers crown the roof of the keep, one at each end of the ridge, and they catch the light from well outside the moat. These are the kinshachi, the gilded shachihoko that Nagoya puts on its souvenirs, manhole covers and castle-themed everything. Seeing them over the stone walls of Nagoya Castle tells you what the city thinks of itself.

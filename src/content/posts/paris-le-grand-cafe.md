@@ -1,6 +1,8 @@
 ---
 title: 'Le Grand Café: Paris Travel Guide'
-description: Le Grand Café is a Paris brasserie with a 70-metre terrace facing the Petit Palais, live music indoors and an entrance on place Clemenceau.
+description: >-
+  Le Grand Café is a Paris brasserie with a 70-metre terrace facing the Petit
+  Palais, live music indoors and an entrance on place Clemenceau.
 country: France
 region: Paris
 category: trendy
@@ -8,36 +10,52 @@ pubDate: '2026-09-16'
 tags:
   - paris
   - local restaurant
-quickAnswer: Le Grand Café is a brasserie in the Grand Palais in Paris, with its own entrance at 1 place Clemenceau. The terrace looks across to the Petit Palais, while the dining room and bar surround a stage for live music. You can't see the main nave of the Grand Palais from the restaurant. Book a table online through the Grand Palais website.
+quickAnswer: >-
+  Le Grand Café is a brasserie in the Grand Palais in Paris, with its own
+  entrance at 1 place Clemenceau. The terrace looks across to the Petit Palais,
+  while the dining room and bar surround a stage for live music. You can't see
+  the main nave of the Grand Palais from the restaurant. Book a table online
+  through the Grand Palais website.
 faq:
   - q: Where is the entrance to Le Grand Café?
-    a: Enter the Rotonde Clemenceau from the street at 1 place Clemenceau. The Grand Palais recommends Champs-Élysées–Clemenceau métro station on lines 1 and 13.
+    a: >-
+      Enter the Rotonde Clemenceau from the street at 1 place Clemenceau. The
+      Grand Palais recommends Champs-Élysées–Clemenceau métro station on lines 1
+      and 13.
   - q: Can I see the nave of the Grand Palais from my table?
     a: No. The view from the terrace is of the Petit Palais across the way.
   - q: Where do the musicians play?
-    a: On a stage in the middle of the indoor dining room, with the bar and tables arranged around it.
+    a: >-
+      On a stage in the middle of the indoor dining room, with the bar and
+      tables arranged around it.
   - q: What sort of food does the brasserie serve?
-    a: In July 2025, Time Out described turbot quenelles with a cream and fish stock sauce, and baby squid fried with peppers and chorizo. In November 2025, The Infatuation reported that the catch of the day was prepared at the table.
+    a: >-
+      In July 2025, Time Out described turbot quenelles with a cream and fish
+      stock sauce, and baby squid fried with peppers and chorizo. In November
+      2025, The Infatuation reported that the catch of the day was prepared at
+      the table.
   - q: How do I reserve a table?
     a: The Grand Palais website has an online reservation link for the brasserie.
 aiGenerated: true
 draft: false
 heroImage:
-  url: https://fastly.4sqi.net/img/general/original/66033642_4SXxeNoNLThhUe9TATmqVi2Phz8xifWHsngwGE0qiHo.jpg
+  url: >-
+    https://fastly.4sqi.net/img/general/original/66033642_4SXxeNoNLThhUe9TATmqVi2Phz8xifWHsngwGE0qiHo.jpg
   credit: 'Photo: Foursquare user content (Le Grand Café)'
   license: foursquare
-  source: https://foursquare.com/v/682e588c6814584dcd325bf9
+  source: 'https://foursquare.com/v/682e588c6814584dcd325bf9'
   focus:
     x: 50
     'y': 50
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-31'
 place:
   id: ChIJD5cyBfFv5kcRRB3D70Z5PlI
   name: Le Grand Café
-  address: 1 Pl. Clemenceau, 75008 Paris, France
+  address: '1 Pl. Clemenceau, 75008 Paris, France'
   rating: 4.1
-  userRatingsTotal: 842
-  googleMapsUrl: https://maps.google.com/?cid=5926307505243364676&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 847
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=5926307505243364676&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 48.8670678
   lng: 2.3131263
