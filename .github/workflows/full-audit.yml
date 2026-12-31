@@ -181,6 +181,10 @@ jobs:
           run "번역 시각"      node scripts/audit-clock-flips.mjs
           # 장소 번호 없이 나온 장소 글은 매일 재확인이 못 본다(12-27: 그런 글 178편을 손으로 다시 확인했다). 새로 생긴 것만 알린다.
           run "장소 정보 없는 글" node scripts/audit-placeless.mjs
+          # 예측 자료 없이 "가장 한산한 시각"을 말하는 문장. 발행할 때만 돌던 검사라 손으로 고친 글은 아무도 안 봤다(12-31).
+          run "혼잡 문장"      node scripts/audit-crowd-claims.mjs
+          # "1월 17일까지 휴관"처럼 맞게 쓴 문장도 그날이 지나면 틀린다(12-31). 앞으로 8일 안에 지나는 것도 함께 적는다.
+          run "때 지난 문장"   node scripts/audit-expired-dates.mjs
           exit $fail
 
       # Two of the three are measurements by design and exit 0 whatever they
@@ -204,6 +208,7 @@ jobs:
             echo
             echo "AI 냄새: $(grep -E '^AI_TELLS ' /tmp/homeless.log | tail -1 | sed -E 's/^AI_TELLS total=([0-9]+) per1k=[0-9.]+ posts=([0-9]+)\/([0-9]+) self_talk=([0-9]+) in ([0-9]+) hour_headings=([0-9]+)/금지 표현 \1건(\2편) · 글이 자기 이야기나 출처를 말하는 문장 \4건(\5편) · 시각에 매달린 제목 \6개 · 전체 \3편/')"
             echo "은퇴 리다이렉트: $(grep -E '^(⚠️|✅|은퇴 목록)' /tmp/homeless.log | tail -1 | cut -c1-200)"
+            echo "$(grep -E '^때 지난 문장 [0-9]+곳' /tmp/homeless.log | tail -1)"
             # 글의 문장이 예측과 반대라서 넣지 못한 혼잡 예측. 문장을 고치면 다음 날 저절로 들어간다(scripts/backfill-busyness.mjs).
             kept=$(node -p 'Object.values(JSON.parse(require("fs").readFileSync("data/busyness-asked.json", "utf8"))).filter((a) => a.forecast).length' 2>/dev/null || echo '확인 못 한')
             [ "$kept" = 0 ] || echo "혼잡 예측 보류: ${kept}편 (글의 문장이 예측과 달라 기다리는 것, 문장을 고치면 저절로 들어갑니다)"
