@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: penang-pinang-peranakan-mansion
-srcHash: '63939f5e4853'
+srcHash: '3b09c76016fd'
 title: 'Pinang Peranakan Mansion: Guía de viaje de Penang (4,5★)'
-description: 'La Pinang Peranakan Mansion, en Georgetown, abre todos los días de 9:30 a 17:30 y es la mejor manera de conocer la casa de un comerciante baba nyonya del siglo XIX repleta de tallas de teca, incrustaciones de nácar y antigüedades. 4,5★ (6.594 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: La Pinang Peranakan Mansion, en Georgetown, abre todos los días de 9:30 a 17:30 y es la mejor manera de conocer la casa de un comerciante baba nyonya del siglo XIX repleta de tallas de teca, incrustaciones de nácar y antigüedades. Calcule entre 60 y 90 minutos para la visita. Las mañanas de fin de semana entre las 10:00 y las 11:00 son el momento más tranquilo; conviene evitar el mediodía hasta las 17:00 los fines de semana, cuando llegan los autobuses turísticos.
+description: 'La Pinang Peranakan Mansion, en Georgetown, abre todos los días de 9:30 a 17:30 y es la mejor manera de conocer cómo vivía una familia baba nyonya adinerada, en una mansión restaurada del siglo XIX repleta de tallas de teca, incrustaciones de nácar y antigüedades. 4,5★ (6.594 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: La Pinang Peranakan Mansion, en Georgetown, abre todos los días de 9:30 a 17:30 y es la mejor manera de conocer cómo vivía una familia baba nyonya adinerada, en una mansión restaurada del siglo XIX repleta de tallas de teca, incrustaciones de nácar y antigüedades. Calcule entre 60 y 90 minutos para la visita. Las mañanas de fin de semana entre las 10:00 y las 11:00 son el momento más tranquilo; conviene evitar el mediodía hasta las 17:00 los fines de semana, cuando llegan los autobuses turísticos.
 faq:
   - q: ¿Cuál es el horario de apertura de Pinang Peranakan Mansion?
     a: Abre todos los días de la semana, incluidos los fines de semana, de 9:30 a 17:30. No hay horario nocturno adicional, así que conviene organizar la visita dentro de ese margen.
@@ -13,14 +13,14 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicarle a la mansión?
     a: Calcule entre 60 y 90 minutos. Las salas están repletas de antigüedades y tallas, así que vale la pena recorrerlas con calma y leer los carteles informativos, aunque eso lleve algo más de tiempo.
   - q: ¿Cómo se llega hasta allí?
-    a: Se encuentra en 29 Church Street, en el corazón del casco histórico declarado Patrimonio de la Humanidad por la UNESCO en George Town, a poca distancia a pie de Armenian Street y de los muelles de los clanes (clan jetties). Los autobuses de Rapid Penang paran cerca, en Beach Street y Lebuh Pantai, y también resulta fácil conseguir un Grab.
+    a: Se encuentra en 29 Church Street, en el corazón del casco histórico declarado Patrimonio de la Humanidad por la UNESCO en George Town, a poca distancia a pie de Armenian Street y de los muelles de los clanes (clan jetties). Los autobuses de Rapid Penang paran cerca, en Beach Street (Lebuh Pantai), y también resulta fácil conseguir un Grab.
   - q: ¿Qué otros lugares cercanos se pueden combinar con esta visita?
     a: La Cheong Fatt Tze Blue Mansion, el arte urbano de Armenian Street, la casa del clan Khoo Kongsi y el barrio de Little India están todos a poca distancia a pie, lo que permite armar un buen recorrido patrimonial de medio día.
 ---
 
 ## Por qué visitarla
 
-En cuanto se cruzan las pesadas puertas de madera de Church Street, el tráfico queda atrás por completo. La mansión perteneció a un adinerado comerciante baba nyonya (chino peranakan), y cada rincón de la casa todavía lo demuestra.
+En cuanto se cruzan las pesadas puertas de madera de Church Street, el tráfico queda atrás por completo. La mansión fue residencia y oficina del Kapitan Cina Chung Keng Kwee, y se ha restaurado como el hogar de un baba (chino peranakan) adinerado. Cada rincón de la casa lo demuestra.
 
 Paneles de madera tallada y dorada trepan por las paredes. Bajo los pies se extienden baldosas inglesas con motivos florales ya desvaídos por el tiempo. Columnas escocesas de hierro fundido sostienen el techo del patio central abierto, donde la luz del día cae directamente sobre el altar familiar.
 
@@ -42,7 +42,7 @@ Los guías y los carteles explican cómo cada pieza se relaciona con las costumb
 
 La mansión se encuentra en 29 Church Street, en pleno corazón del casco histórico de George Town declarado Patrimonio de la Humanidad por la UNESCO, a poca distancia a pie de Armenian Street y de los muelles de los clanes (clan jetties).
 
-Para quienes vienen de más lejos, los autobuses de Rapid Penang paran a pocos minutos a pie, sobre Beach Street y Lebuh Pantai. La mayoría de los visitantes simplemente la incorpora a un recorrido a pie por el casco antiguo: combina de forma natural con la Cheong Fatt Tze Mansion (la "Blue Mansion"), a un corto paseo hacia el norte, y con la ruta de arte urbano de Armenian Street.
+Para quienes vienen de más lejos, los autobuses de Rapid Penang paran a pocos minutos a pie, sobre Beach Street (Lebuh Pantai). La mayoría de los visitantes simplemente la incorpora a un recorrido a pie por el casco antiguo: combina de forma natural con la Cheong Fatt Tze Mansion (la "Blue Mansion"), en Leith Street, hacia el noroeste, y con la ruta de arte urbano de Armenian Street.
 
 Los trishaws y los Grab también son fáciles de conseguir en la zona, ideales para moverse entre varios sitios patrimoniales durante el calor del día.
 
@@ -70,7 +70,7 @@ El error más común es tratarla como una parada rápida de fotos de apenas 20 m
 
 Church Street en sí es corta y fácil de recorrer a pie, así que conviene combinar la mansión con algunas paradas cercanas en lugar de tratarla como una visita aislada.
 
-- **Cheong Fatt Tze Mansion** (Blue Mansion): a pocos minutos hacia el norte
+- **Cheong Fatt Tze Mansion** (Blue Mansion): en Leith Street, hacia el noroeste
 - **Armenian Street**: arte urbano y casas comerciales (shophouses) peranakan
 - **Casa del clan Khoo Kongsi**: un ornamentado templo clánico chino
 - **Little India**: un corto paseo hacia el sur para cambiar de ritmo y hacer una pausa gastronómica

@@ -65,7 +65,7 @@ faq:
   - q: How much does a meal at Taman Laut Handayani cost?
     a: It's mid-priced for Labuan Bajo, but seafood is typically sold by weight at market rate, so the bill depends on what and how much you order. Confirm the per-kilogram price with staff before they cook your selection.
   - q: Do I need a reservation?
-    a: Formal reservations aren't standard for this type of casual seafood restaurant, but given its popularity and 5,700+ reviews, arriving before 6:30 pm or after the 7–8 pm rush improves your chances of a table without a long wait.
+    a: A reservation isn't compulsory, but it is advised, especially for groups, and you can ask by WhatsApp. Arriving before 6:30 pm or after the 7–8 pm rush also improves your chances of a table without a long wait.
   - q: How do I get there from central Labuan Bajo?
     a: The restaurant is on Jl. Ande Bole, walkable (10–20 minutes) from most harborfront hotels, or a short ojek/taxi ride from anywhere in town. It's about a 10-minute drive from Komodo Airport.
   - q: How long should I plan to spend there?
@@ -73,7 +73,7 @@ faq:
   - q: What should I order?
     a: Grilled red snapper or grouper (ikan bakar), prawns, and squid are popular choices; pair with kangkung plecing, rice, and sambal. Ask about the day's freshest catch when you arrive.
 aiGenerated: true
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go

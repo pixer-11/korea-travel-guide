@@ -90,7 +90,7 @@ itinerary:
     stops:
       - slug: seoul-yeouido-park
         slot: morning
-        why: Spend an hour and a half walking past the ponds and car-free lawns. A weekday morning gives you a quieter stroll, especially in spring when the cherry blossom promenade draws weekend crowds.
+        why: Spend an hour and a half walking past the ponds and car-free lawns. A weekday morning gives you a quieter stroll, especially in spring when the cherry blossom road behind the National Assembly draws weekend crowds to the island.
         dwellMin: 90
         walkToNext:
           km: 4.8

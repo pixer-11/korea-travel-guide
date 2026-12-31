@@ -1,10 +1,6 @@
 ---
 title: 'Mari Mari Cultural Village: Kota Kinabalu Travel Guide'
-description: >-
-  Mari Mari Cultural Village, about 25 minutes inland from central Kota Kinabalu
-  in Inanam, is a half-day guided tour through five reconstructed ethnic
-  longhouses (Kadazan-Dusun, Bajau, Murut, Lundayu, Rungus) with fire-making,
-  tattoo, and blowpipe demos, a cooking session, and a tribal dance finale.
+description: Mari Mari Cultural Village, about 25 minutes inland from central Kota Kinabalu in Inanam, is a half-day guided tour through five reconstructed ethnic longhouses (Kadazan-Dusun, Bajau, Murut, Lundayeh, Rungus) with fire-making, tattoo, and blowpipe demos, a cooking session, and a tribal dance finale.
 country: Malaysia
 region: Kota Kinabalu
 category: attraction
@@ -51,7 +47,7 @@ place:
 tags:
   - kota kinabalu
   - top attraction
-quickAnswer: Mari Mari Cultural Village, about 25 minutes inland from central Kota Kinabalu in Inanam, is a half-day guided tour through five reconstructed ethnic longhouses (Kadazan-Dusun, Bajau, Murut, Lundayu, Rungus) with fire-making, tattoo, and blowpipe demos, a cooking session, and a tribal dance finale. Rated 4.7 from nearly 4,000 reviews, it's the most popular way in the city to get a compressed, sensory introduction to Sabah's indigenous cultures. Book the morning or afternoon tour slot in advance since it runs on fixed departure times with hotel pickup. Budget three to four hours including transport, and go in closed shoes since the village paths are dirt and wooden planks through jungle terrain.
+quickAnswer: Mari Mari Cultural Village, about 25 minutes inland from central Kota Kinabalu in Inanam, is a half-day guided tour through five reconstructed ethnic longhouses (Kadazan-Dusun, Bajau, Murut, Lundayeh, Rungus) with fire-making, tattoo, and blowpipe demos, a cooking session, and a tribal dance finale. Rated 4.7 from nearly 4,000 reviews, it's the most popular way in the city to get a compressed, sensory introduction to Sabah's indigenous cultures. Book the morning or afternoon tour slot in advance since it runs on fixed departure times with hotel pickup. Budget three to four hours including transport, and go in closed shoes since the village paths are dirt and wooden planks through jungle terrain.
 faq:
   - q: How do I get to Mari Mari Cultural Village from Kota Kinabalu city?
     a: It's about 25 minutes by road in Inanam. Almost all visitors go via a booked tour that includes return hotel pickup, since public transport doesn't run directly there and the final approach road is unpaved.
@@ -65,7 +61,7 @@ faq:
     a: Yes, tours typically include tasting food cooked in bamboo over open fire, such as grilled chicken and glutinous rice, plus a sample of traditional rice wine (lihing/tapai), all part of the standard package price.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-12'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -78,7 +74,7 @@ It's touristy in the sense that everyone in KK has heard of it (4.7 stars across
 
 The village sits off Jalan Kionsom in Inanam, roughly 25 minutes by road from downtown Kota Kinabalu. There's no public bus route that gets you there directly, and the site isn't really set up for independent arrival anyway, nearly everyone comes on the standard tour package, which includes return hotel pickup and drop-off in KK city and Tanjung Aru.
 
-If you're driving yourself, the last stretch is a rough, unpaved track, so a rental sedan can struggle after rain; a grab or taxi driver who knows the turn-off is the easier call.
+If you're driving yourself, the last stretch is a rough, unpaved track, so a rental sedan can struggle after rain; if you take Grab instead, arrange the return ride in advance, because there is no Grab service from the village.
 
 ## What to see and do
 
@@ -90,7 +86,7 @@ The visit ends with a tribal dance performance in a central hall, often with the
 
 ## When to go
 
-Mornings tend to be more comfortable temperature-wise, since Sabah's inland heat and humidity build through the day and much of the walking is uncovered. The two standard sessions are a morning tour and an afternoon tour with dinner; the afternoon slot means finishing as the light softens, which is worth it for photos of the thatched roofs against the jungle canopy.
+Mornings tend to be more comfortable temperature-wise, since Sabah's inland heat and humidity build through the day and much of the walking is uncovered. The two standard sessions are a morning tour and an afternoon tour, each with a meal (lunch or high tea); the afternoon slot means finishing as the light softens, which is worth it for photos of the thatched roofs against the jungle canopy.
 
 Whichever slot you pick, this isn't a spontaneous walk-in attraction, tours run on set departure windows, so book your seat (and hotel pickup time) a day or two ahead, more if you're visiting during Malaysian school holidays.
 

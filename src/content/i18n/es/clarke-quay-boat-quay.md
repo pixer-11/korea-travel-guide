@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: clarke-quay-boat-quay
-srcHash: '312b56d4e96e'
+srcHash: '386b44169826'
 title: 'Boat Quay: guía de viaje de Clarke Quay (4.5★)'
 description: 'A orillas del río Singapur, en su margen sur, Boat Quay reúne una hilera de casas-tienda restauradas, a pocos pasos río abajo de Clarke Quay y junto a la estación de MRT Raffles Place. 4.5★ (5,169 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: A orillas del río Singapur, en su margen sur, Boat Quay reúne una hilera de casas-tienda restauradas, a pocos pasos río abajo de Clarke Quay y junto a la estación de MRT Raffles Place. El paseo está abierto a cualquier hora del día y de la noche. Los momentos de mayor calma van de 7am a 9am entre semana y de 7am a 2pm los fines de semana; la mayor afluencia se concentra en las noches de fin de semana, de 6pm a 11pm.
@@ -57,6 +57,6 @@ Conviene evitar las noches de fin de semana entre las 6pm y las 11pm, salvo que 
 
 ## Paseo hacia la desembocadura
 
-Boat Quay es un buen punto de partida para recorrer la zona a pie. Río abajo, camino del puente Cavenagh (Cavenagh Bridge), aparecen las esculturas de bronce del conjunto People of the River. Una de ellas, *First Generation*, representa a unos niños saltando al agua. Detrás de UOB Plaza se encuentran obras de Salvador Dalí y Fernando Botero.
+Boat Quay es un buen punto de partida para recorrer la zona a pie. Río abajo, camino del puente Cavenagh (Cavenagh Bridge), aparecen las esculturas de bronce del conjunto People of the River. Una de ellas, *First Generation*, representa a unos niños saltando al agua. En UOB Plaza se encuentran esculturas de Salvador Dalí y Fernando Botero.
 
 Al otro lado del puente Cavenagh se hallan el Museo de las Civilizaciones Asiáticas (Asian Civilisations Museum) y el hotel Fullerton, y un poco más allá, el parque del Merlion (Merlion Park). Río arriba, el puente Elgin conduce a los almacenes y la vida nocturna de Clarke Quay. Para pasear y tomar algo por el muelle basta con una hora; si se piensa cenar, merece la pena reservarle la velada entera.

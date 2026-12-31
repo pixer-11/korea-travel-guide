@@ -2,7 +2,7 @@
 lang: es
 slug: hong-kong-5-days
 sourceHash: cdf974dc674bf31138f467fcbcc4d532df9dedbd
-sourceText: 70da6b17e3e657eda9eb4821eb3b8b42b918f5c6
+sourceText: 1347f322de0b19896a5dd4160d048e7c35361b92
 title: 'Hong Kong en 5 días: itinerario por el puerto, templos, Lantau y Sai Kung'
 description: Recorra el paseo marítimo y las salas de arte de Tsim Sha Tsui y visite los templos y jardines de Kowloon. Suba al Buda Gigante de Lantau, camine por las colinas de Sai Kung antes de cenar marisco y termine junto al puerto en Quarry Bay.
 quickAnswer: Empiece en la Avenida de las Estrellas de Tsim Sha Tsui, almuerce en Jordan y visite el Museo de Arte de Hong Kong y la torre del reloj. El segundo día, recorra el templo y los jardines de Kowloon y el mercado nocturno de Mong Kok. El tercero, visite el Buda Tian Tan y el Monasterio Po Lin antes de subir al mirador de Chek Lap Kok. El cuarto, camine por el Sai Kung East Country Park, recorra el muelle y el pueblo y cene marisco. El quinto, visite los templos de Tin Hau de Joss House Bay y Causeway Bay y siga la costa por North Point hasta Quarry Bay.
@@ -30,7 +30,7 @@ days:
     intro: Visite el Templo de Tin Hau que domina Clear Water Bay y diríjase después al pequeño santuario de Causeway Bay. Por la tarde, recorra East Coast Boardwalk y el Paseo Marítimo de North Point. Al anochecer, vaya a Quarry Bay Park para contemplar el puerto.
 whys:
   central-avenue-of-stars-hk: Pasee por la orilla de Tsim Sha Tsui por la mañana, antes de que se llene de gente. Busque la estatua de Bruce Lee y las huellas de las estrellas del cine de Hong Kong.
-  jordan-australia-dairy-company: Para almorzar en este cha chaan teng de Jordan, pruebe la tortilla de claras al vapor o las tostadas con huevos revueltos. Conviene saber qué va a pedir al sentarse, porque el personal va deprisa y es habitual compartir mesa.
+  jordan-australia-dairy-company: Para almorzar en este cha chaan teng de Jordan, pruebe las tostadas con huevos revueltos y, de postre, el flan de claras y leche al vapor. Conviene saber qué va a pedir al sentarse, porque el personal va deprisa y es habitual compartir mesa.
   hong-kong-hong-kong-museum-of-art: Dedique dos horas y media después de comer a la pintura, la caligrafía y la cerámica chinas del Museo de Arte de Hong Kong. Desde los ventanales de las plantas superiores se ven Victoria Harbour y los edificios de la isla de Hong Kong.
   tsim-sha-tsui-former-kowloon-canton-railway-clock-tower: Al anochecer, un breve paseo desde el museo le llevará a la antigua torre del reloj del ferrocarril, junto al muelle del Star Ferry. Dedique media hora a contemplar el monumento y el frente marítimo.
   mong-kok-sik-sik-yuen-wong-tai-sin-temple: Tome el MTR hasta la estación de Wong Tai Sin temprano, antes de que se llene el templo. Si le da curiosidad cómo se adivina la suerte con varillas, pruebe a sacar una.

@@ -47,20 +47,21 @@ place:
 tags:
   - "wanaka"
   - "Puzzling World"
-quickAnswer: Puzzling World in Wanaka is a puzzle and illusion attraction about 2 km east of the town centre on the Wanaka-Luggate Highway. It has a two-level outdoor maze, a run of optical illusion rooms and a café with puzzles on every table. It opens 9am–5pm every day; give it 2–3 hours, and keep it in mind as Wanaka's go-to plan when the weather turns.
+quickAnswer: Puzzling World in Wanaka is a puzzle and illusion attraction about 2 km east of the town centre on the Wanaka-Luggate Highway. It has a two-level outdoor maze, a run of optical illusion rooms and a café with puzzles on every table. It opens at 9am every day except Christmas Day, with last admission at 4.30pm; give it 2–3 hours, and keep it in mind as Wanaka's go-to plan when the weather turns.
 faq:
   - q: How long should I spend at Puzzling World?
     a: Plan on 2–3 hours for everything. The Great Maze usually takes 30–60 minutes, the illusion rooms 45–60 minutes, and you'll want time at the café puzzle tables and in the shop.
   - q: What are the opening hours?
-    a: It opens 9am–5pm every day. Hours can change on holidays, so check the official website before you go, and don't arrive too late in the afternoon or you'll be rushing.
+    a: It opens at 9am every day except Christmas Day, with last admission at 4.30pm. The indoor areas close 30 minutes later, so don't arrive too late in the afternoon or you'll be rushing.
   - q: How do I get to Puzzling World from Wanaka town centre?
     a: It's at 188 Wanaka-Luggate Highway, about 2 km east of the lakefront towards Luggate and the airport. It's a few minutes by car with parking on site, or a 25–30 minute walk.
   - q: Is it a good rainy-day option?
     a: Yes, the illusion rooms, café and shop are all indoors. The maze is outdoors, though, so bring a jacket. It also gets busier on wet days because so many visitors have the same idea.
   - q: What else is nearby?
-    a: Warbirds & Wheels and the National Transport and Toy Museum are further along the same highway near Wanaka Airport. Back in town you have the Lake Wānaka lakefront, That Wanaka Tree and the Roys Peak track.
+    a: The National Transport and Toy Museum is further along the same highway, next to Wanaka Airport. Back in town you have the Lake Wānaka lakefront, That Wanaka Tree and the Roys Peak track (closed for lambing in spring, 1 October to 10 November).
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## A tower that looks like it's falling
@@ -84,7 +85,7 @@ The indoor half is a sequence of rooms you walk through in order. Each one fools
 - **Hall of Following Faces:** a wall of sculpted faces of famous people whose eyes seem to track you across the room.
 - **Ames Room:** stand in one corner and you look like a giant; your friend in the other corner shrinks.
 - **Tilted House:** the whole room is built on a slant, so balls appear to roll uphill and your legs argue with your eyes.
-- **Hologram Hall:** images that shift and change as you walk past them.
+- **Sculptillusion Gallery:** a large, light-filled space of illusion pieces by New Zealand sculptors.
 
 The Tilted House is the one to take slowly. Some visitors feel genuinely queasy in it, and it's normal to grab a rail. Allow 45 minutes to an hour for the rooms if you read the signs and try the hands-on puzzles along the way.
 
@@ -110,7 +111,7 @@ Puzzling World is well known, not a quiet find, so a little planning helps. A fe
 - **Pick your ticket at the desk.** You can usually choose the maze, the illusion rooms or both. Current options and prices are posted at the entrance and on the official website.
 - **Paying is easy.** Cards and EFTPOS are standard in New Zealand. Tipping at the café isn't expected.
 
-Last entry before the 5pm close comes around fast, so don't plan to arrive late in the afternoon. You'd have to rush both halves.
+Last admission is at 4.30pm and comes around fast, so don't plan to arrive late in the afternoon. You'd have to rush both halves.
 
 ## Getting there and what's nearby
 
@@ -119,7 +120,7 @@ The address is 188 Wanaka-Luggate Highway, about 2 km from the lakefront heading
 It's easy to fit into a day around Lake Wānaka:
 
 - **That Wanaka Tree:** the willow standing in the water near the Wanaka Station Park end of town, best seen early in the day.
-- **Roys Peak:** the big hike above the lake, for days when your legs aren't already tired from the maze.
-- **Warbirds & Wheels and the National Transport and Toy Museum:** further along the same highway near the airport, a natural add-on for a rainy day.
+- **Roys Peak:** the big hike above the lake, for days when your legs aren't already tired from the maze. The track is closed for lambing in spring (1 October to 10 November).
+- **National Transport and Toy Museum:** further along the same highway near the airport, a natural add-on for a rainy day.
 
 Queenstown is about an hour's drive over the Crown Range. Plenty of visitors stop at Puzzling World on their way in or out of town.

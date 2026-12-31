@@ -59,7 +59,7 @@ faq:
   - q: What's nearby I can combine with this visit?
     a: Wat Tham Sua (Tiger Cave Temple), the Krabi Town riverside promenade, and the weekend night market are all within a short drive, making it easy to build a half-day loop.
 aiGenerated: true
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
@@ -71,11 +71,11 @@ It's the kind of place that rewards slow exploration rather than a quick drive-b
 
 The address is 359 Moo 1, Tambon Khao Thong, Amphoe Mueang Krabi, Chang Wat Krabi, roughly a 15 to 20 minute drive from central Krabi Town, depending on traffic and exactly where you're starting from. There's no dedicated public bus line out here, so the practical options are a Grab or metered taxi, a hotel-arranged car, or a rented scooter if you're already comfortable navigating Thailand's rural roads.
 
-If you're staying near Ao Nang or Railay, factor in extra travel time (closer to 40–50 minutes) since those beach areas sit on the opposite side of the province. Drivers unfamiliar with the exact turn-off often rely on GPS pins shared by previous visitors, so search the venue name directly rather than just the district.
+If you're staying near Ao Nang or Railay, allow extra travel time, and from Railay remember that you need a boat back to the mainland first. Drivers unfamiliar with the exact turn-off often rely on GPS pins shared by previous visitors, so search the venue name directly rather than just the district.
 
 ## What to see and do
 
-The core appeal is the walk itself: wooden boardwalks weave through dense tropical planting, past small ponds, hanging installations, and framed viewpoints built specifically for photos. Expect swings, oversized nests or canopy structures, and quiet corners that feel more like a curated forest set than a working nursery, though the underlying landscaping is real and maintained. The on-site café serves the usual Thai café lineup of iced coffees, fruit teas, and light bites, giving you a reason to linger rather than just snap photos and leave.
+The core appeal is the walk itself: wooden boardwalks weave through dense tropical planting, past small ponds, hanging installations, and framed viewpoints built specifically for photos. Expect swings, oversized nests or canopy structures, and quiet corners that feel more like a curated forest set than a working nursery, though the underlying landscaping is real and maintained. The on-site café is also a restaurant, serving coffee and dishes such as pork ribs, salads and mango sticky rice, giving you a reason to linger rather than just snap photos and leave.
 
 Because it's a mid-range venue, treat it as a café experience with an admission or minimum-spend component rather than a free public park, cash is the safer bet for both entry and drinks, since rural venues in Krabi can have patchy card readers.
 
@@ -85,4 +85,4 @@ Krabi's dry season, roughly November through April, offers the most reliable wea
 
 ## Nearby & tips
 
-Because Into the Forest sits on the inland, Khao Thong side of Krabi rather than near the beaches, it pairs naturally with other non-coastal stops: Wat Tham Sua (Tiger Cave Temple), known for its steep stair climb and hilltop views, is a short drive away, and Krabi Town's riverside promenade and night market make for an easy evening follow-up. Wear closed shoes with grip for the boardwalks, carry a bottle of water since shaded jungle heat is still humid, and check current opening hours and any entry fee locally or via the venue's listing before setting out, since these details shift more often than the setting itself.
+Because Into the Forest sits on the inland, Khao Thong side of Krabi rather than near the beaches, it pairs naturally with other non-coastal stops: Wat Tham Sua (Tiger Cave Temple), known for its steep stair climb and hilltop views, is a short drive away, and Krabi Town's riverside promenade and night market make for an easy evening follow-up. Wear closed shoes with grip for the boardwalks, carry a bottle of water since shaded jungle heat is still humid, and check opening hours and any entry fee with the café before setting out, since these details shift more often than the setting itself.

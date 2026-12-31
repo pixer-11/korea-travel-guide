@@ -23,23 +23,14 @@ gallery:
 place:
   id: ChIJbwi58IQgbQ0RKSTZLcggPM4
   name: Torre de la Calahorra
-  address: 'Puente Romano, s/n, Sur, 14009 Córdoba, Spain'
+  address: Puente Romano, s/n, Sur, 14009 Córdoba, Spain
   rating: 4.5
   userRatingsTotal: 4703
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=14860788914550547497&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=14860788914550547497&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 37.8756839
   lng: -4.7766380999999996
   phone: +34 957 29 39 29
-  openingHours:
-    - 'Monday: 10:00 AM – 2:00 PM, 4:30 – 8:30 PM'
-    - 'Tuesday: 10:00 AM – 2:00 PM, 4:30 – 8:30 PM'
-    - 'Wednesday: 10:00 AM – 2:00 PM, 4:30 – 8:30 PM'
-    - 'Thursday: 10:00 AM – 2:00 PM, 4:30 – 8:30 PM'
-    - 'Friday: 10:00 AM – 2:00 PM, 4:30 – 8:30 PM'
-    - 'Saturday: 10:00 AM – 2:00 PM, 4:30 – 8:30 PM'
-    - 'Sunday: 10:00 AM – 2:00 PM, 4:30 – 8:30 PM'
   busyness:
     updated: 2026-08-12T00:00:00.000Z
     weekdayQuiet:
@@ -56,29 +47,25 @@ place:
       - 17
       - 18
     venueId: ven_344d506767634c5a54534b5230516267514938356977624a496843
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - cordoba
   - top attraction
-quickAnswer: >-
-  Torre de la Calahorra is the fortified Moorish gate tower guarding the south
-  end of Córdoba's Roman Bridge, now home to a small museum on Al-Andalus and a
-  rooftop with the best skyline view of the Mezquita in the city. Budget 45–60
-  minutes. It's open daily 10am–2pm and 4:30–8:30pm; the quietest window is
-  7–8pm, so aim for the last hour before closing.
+quickAnswer: Torre de la Calahorra is the fortified Moorish gate tower guarding the south end of Córdoba's Roman Bridge, now home to a small museum on Al-Andalus and a rooftop with the best skyline view of the Mezquita in the city. Budget 45–60 minutes. Hours change with the season, with a midday break only from June to September, so check them and aim for late in the day; in summer the quietest window is 7–8pm.
 faq:
   - q: How long should I spend at Torre de la Calahorra?
     a: Most visitors spend 45–60 minutes, including the museum rooms, the Alhambra model, and the rooftop terrace.
   - q: What are the opening hours?
-    a: Open daily 10:00am–2:00pm and 4:30–8:30pm, with the same schedule seven days a week. There's a midday closure between 2pm and 4:30pm.
+    a: 'It depends on the season: 10am–6pm from November to February, 10am–7pm from March to May and in October, and 10am–2pm and 4:30–8:30pm from June to September.'
   - q: When is the quietest time to visit?
-    a: Both weekdays and weekends are calmest between 7pm and 8pm, the last hour before closing. Weekends get busy from 10am to 7pm.
+    a: From June to September, both weekdays and weekends are calmest between 7pm and 8pm; in other months the tower has closed by then. Weekends get busy from 10am to 7pm.
   - q: How do I get to the tower?
     a: Walk across the Roman Bridge from the Mezquita side. It's about a 10–15 minute walk from the old town. There's no metro station nearby, so walking or a short taxi is standard.
   - q: Is it worth it if I've already seen the Alhambra?
     a: Yes, the tower itself, the river views, and the walk across the Roman Bridge are the main draws, separate from the scale model inside.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-02'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
@@ -106,12 +93,12 @@ There's no metro in Córdoba, so walking or a short taxi from your hotel is the 
 
 ## When to go
 
-The tower keeps the same hours every day: 10am–2pm and 4:30–8:30pm. There's a midday closure, so don't show up at 3pm expecting to walk in.
+The hours follow the season: 10am–6pm from November to February, 10am–7pm from March to May and in October, and 10am–2pm and 4:30–8:30pm from June to September. In those summer months, don't show up at 3pm expecting to walk in.
 
-Weekends get busy between 10am and 7pm, with crowds thickest on the bridge and inside the lower galleries. If you want the rooftop to yourself, or close to it, come in the final hour before closing.
+Weekends get busy between 10am and 7pm, with crowds thickest on the bridge and inside the lower galleries. If you want the rooftop to yourself, or close to it, come between 7pm and 8pm in the summer months.
 
-- Quietest on weekdays: 7pm–8pm
-- Quietest on weekends: 7pm–8pm
+- Quietest on weekdays (June to September): 7pm–8pm
+- Quietest on weekends (June to September): 7pm–8pm
 - Busiest on weekends: 10am–7pm
 
 Evening visits also mean softer light for photos of the bridge and cathedral, which is really the main draw of the climb.
@@ -120,8 +107,8 @@ Evening visits also mean softer light for photos of the bridge and cathedral, wh
 
 This is a well-known stop on every Córdoba itinerary, not a hidden find, so plan around the crowds rather than expecting to avoid them entirely.
 
-- Go in the 7–8pm slot, the last hour of opening, when both weekday and weekend traffic drops off
-- Rent the included audio guide. The waxwork rooms have minimal posted text and make far more sense narrated
+- From June to September, go in the 7–8pm slot, when both weekday and weekend traffic drops off
+- Use the included audio guide. The waxwork rooms have minimal posted text and make far more sense narrated
 - Wear flat shoes; the spiral stairwell is narrow, uneven, and has no elevator
 - Cross the Roman Bridge slowly on your way there. It's part of the experience, not just the approach
 - Don't confuse this with the Alcázar de los Reyes Cristianos on the other bank; they're separate sites with separate tickets

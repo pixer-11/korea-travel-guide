@@ -32,7 +32,7 @@ itinerary:
           transit: false
       - slug: jordan-australia-dairy-company
         slot: lunch
-        why: Order the steamed egg white omelette or scrambled eggs on toast for lunch at this Jordan cha chaan teng. Be ready to order when you sit down, as the staff move quickly and tables are often shared.
+        why: Order scrambled eggs on toast for lunch at this Jordan cha chaan teng, and the steamed egg white and milk custard for something sweet. Be ready to order when you sit down, as the staff move quickly and tables are often shared.
         dwellMin: 30
         walkToNext:
           km: 1.6

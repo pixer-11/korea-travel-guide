@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: jeju-seongsan-ilchulbong
-srcHash: '40646c720f6f'
+srcHash: 'bd10e1d6535f'
 title: 'Seongsan Ilchulbong: Guía de viaje de Jeju'
 description: Seongsan Ilchulbong ("Pico del Amanecer") es un espectacular cono de toba volcánica en la costa este de Jeju, famoso por sus vistas del amanecer desde el borde del cráter tras una caminata de 20-30 minutos.
-quickAnswer: Seongsan Ilchulbong ("Pico del Amanecer") es un espectacular cono de toba volcánica en la costa este de Jeju, famoso por sus vistas del amanecer desde el borde del cráter tras una caminata de 20-30 minutos. Conviene ir temprano para ver el amanecer y evitar las multitudes; queda a entre 1 y 1.5 horas en autobús interurbano desde la ciudad de Jeju, y combina bien con una excursión en ferry a la cercana isla de Udo.
+quickAnswer: Seongsan Ilchulbong ("Pico del Amanecer") es un espectacular cono de toba volcánica en la costa este de Jeju, famoso por sus vistas del amanecer desde el borde del cráter tras una caminata de 20-30 minutos. Conviene ir temprano para ver el amanecer y evitar las multitudes; queda a entre 1 y 1.5 horas en autobús interurbano desde la ciudad de Jeju, y combina bien con una excursión en ferry a la cercana isla de Udo. Cierra el primer lunes de cada mes.
 faq:
   - q: ¿Cómo llego a Seongsan Ilchulbong sin coche?
     a: Toma un autobús interurbano desde la terminal de autobuses de la ciudad de Jeju o desde el Aeropuerto Internacional de Jeju en dirección a Seongsan-eup; el trayecto dura entre 1 y 1.5 horas, y la entrada está a poca distancia a pie de la parada de autobús.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Es el amanecer el mejor momento para visitarlo?
     a: El amanecer es la experiencia más emblemática y la que da nombre al pico, pero atrae grandes multitudes, especialmente alrededor de Año Nuevo. Al final de la tarde o al anochecer se ofrece una alternativa más tranquila y también muy escénica.
   - q: ¿Hay que pagar entrada?
-    a: Sí, hay un boleto de entrada de pago en la base. Los precios y horarios de apertura cambian según la temporada, así que conviene verificar las tarifas actuales y los horarios de cierre (la puerta se cierra antes del amanecer o atardecer reales) antes de ir.
+    a: Sí, para subir a la cima se necesita un boleto de pago. El recinto abre a las 4:30am y cierra a las 8pm de mayo a agosto; de 5am a 7pm en marzo, abril, septiembre y octubre; y de 6am a 6pm de noviembre a febrero. La venta de boletos termina una hora antes del cierre, y el recinto cierra el primer lunes de cada mes (o al día siguiente si ese lunes es festivo).
   - q: ¿Qué más hay cerca?
     a: La isla de Udo (accesible en ferry desde el cercano Puerto de Seongsan), los senderos costeros de Seopjikoji y la playa de Gwangchigi están todos a poca distancia en coche o a pie, lo que facilita armar un itinerario de medio día alrededor del pico.
 ---
@@ -46,6 +46,6 @@ Fuera del horario del amanecer, el final de la tarde y el anochecer suelen tener
 
 ## Cerca y consejos prácticos
 
-La entrada requiere un boleto de pago en la base; los precios son modestos pero pueden cambiar, así que conviene confirmar el precio actual de admisión y los horarios de apertura y cierre (que varían según la temporada) antes de salir, ya que la puerta suele cerrarse bastante antes del atardecer o amanecer reales para dar tiempo a completar la subida.
+La subida a la cima requiere un boleto de pago. Los horarios de apertura y cierre varían según la temporada, así que conviene consultarlos antes de salir.
 
 Calcula entre 1 y 1.5 horas en total para la visita, incluyendo fotos en la cima. Entre las atracciones cercanas que combinan bien con Ilchulbong están la isla de Udo (accesible en ferry desde el Puerto de Seongsan, a poca distancia en coche del pico), la zona de senderismo costero de Seopjikoji y la Aldea Folclórica de Jeju. Usa calzado adecuado para caminar: el sendero pavimentado tiene tramos irregulares y, a veces, resbaladizos, especialmente después de la lluvia.

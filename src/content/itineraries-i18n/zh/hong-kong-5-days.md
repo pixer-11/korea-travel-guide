@@ -2,7 +2,7 @@
 lang: zh
 slug: hong-kong-5-days
 sourceHash: cdf974dc674bf31138f467fcbcc4d532df9dedbd
-sourceText: 70da6b17e3e657eda9eb4821eb3b8b42b918f5c6
+sourceText: 1347f322de0b19896a5dd4160d048e7c35361b92
 title: 香港五日游:维港、庙宇、大屿山与西贡行程
 description: 漫步尖沙咀海滨、逛艺术馆，再探访九龙的庙宇和园林。登上大屿山天坛大佛，到西贡走山路、吃海鲜，最后在鲗鱼涌海边欣赏港景。
 quickAnswer: 第一天从尖沙咀星光大道出发，在佐敦吃午饭，再逛香港艺术馆、看钟楼。第二天逛九龙的庙宇和园林，晚上去旺角夜市。第三天参观天坛大佛和宝莲禅寺，再登上赤鱲角的观景台。第四天先走西贡东郊野公园的山路，再逛码头和西贡墟，晚上吃海鲜。第五天依次参观大庙湾和铜锣湾的天后庙，再沿海滨经北角到鲗鱼涌。
@@ -30,7 +30,7 @@ days:
     intro: 先去俯瞰清水湾的天后庙，再到铜锣湾的小庙参观。下午沿东区走廊下的海滨步道和北角海滨花园散步，晚上去鲗鱼涌公园看港景。
 whys:
   central-avenue-of-stars-hk: 早上趁人少，沿着尖沙咀海滨走走。一路找找李小龙雕像和香港影星留下的手印。
-  jordan-australia-dairy-company: 中午到佐敦这家茶餐厅，试试蒸蛋白奄列或炒蛋配吐司。这里常要拼桌，店员一会儿就来点单，落座前不妨先想好吃什么。
+  jordan-australia-dairy-company: 中午到佐敦这家茶餐厅，试试炒蛋配吐司，再来一碗蛋白炖鲜奶当甜品。这里常要拼桌，店员一会儿就来点单，落座前不妨先想好吃什么。
   hong-kong-hong-kong-museum-of-art: 午饭后留两个半小时，在香港艺术馆欣赏中国书画和陶瓷。到了楼上，透过落地窗就能看到维港和香港岛的天际线。
   tsim-sha-tsui-former-kowloon-canton-railway-clock-tower: 傍晚从艺术馆走一小段路，就能看到天星码头旁的旧铁路钟楼。留半小时看看钟楼，欣赏海滨风光。
   mong-kok-sik-sik-yuen-wong-tai-sin-temple: 清早坐港铁到黄大仙站，趁庙里人还不多进去看看。对求签感兴趣的话，也可以自己摇一支签。

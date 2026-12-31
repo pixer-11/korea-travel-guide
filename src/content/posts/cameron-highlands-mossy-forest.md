@@ -54,7 +54,7 @@ faq:
   - q: Do I need a guide to enter the Mossy Forest?
     a: Yes. Access is via a licensed forest guide, almost always arranged through a 4WD tour booked from Tanah Rata or Brinchang. There's no independent walk-in access to the boardwalk.
   - q: What are the opening hours?
-    a: Daily from 9:00 AM to 4:00 PM. Aim for the first tour slot of the morning, since cloud and rain typically build through the afternoon.
+    a: Daily from 9:00 AM to 4:00 PM, as long as the boardwalk isn't shut. Landslides closed it in January 2025 and again from late 2025 into 2026, so confirm with your tour company the day before. Aim for the first tour slot of the morning, since cloud and rain typically build through the afternoon.
   - q: How long should I plan for the visit?
     a: The boardwalk loop itself takes about 45 minutes to an hour of walking; with your guide's stops, budget 1 to 1.5 hours total at the site, plus travel time up the mountain.
   - q: How do I get up to the Mossy Forest?
@@ -63,7 +63,7 @@ faq:
     a: Closed, grippy shoes, a light rain jacket, and a warm layer. It's noticeably colder and damper here than in the valley towns below.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-29'
+updatedDate: '2027-01-01'
 ---
 
 ## Why the Mossy Forest is worth the climb
@@ -100,7 +100,7 @@ The whole loop takes roughly 45 minutes to an hour of walking, plus time for you
 
 ## When to go
 
-The Mossy Forest is open daily from 9am to 4pm, and timing your visit matters more here than at almost any other Cameron Highlands stop.
+The Mossy Forest is open daily from 9am to 4pm, and timing your visit matters more here than at almost any other Cameron Highlands stop. It can also shut for weeks or months: landslides closed it in January 2025 and again from late 2025 into 2026. Ask your tour company the day before whether the boardwalk is open.
 
 Cloud and rain typically build through the late morning and afternoon, so an early tour, ideally the first departure of the day, gives you the clearest views and driest boardwalk.
 
@@ -112,7 +112,7 @@ There's no dry season as such here; the highlands are cool and damp year-round, 
 
 Book your 4WD tour a day ahead through your guesthouse or a tour desk in Tanah Rata or Brinchang. Most operators run set morning and afternoon slots rather than pure walk-up trips.
 
-Payment is almost always cash in ringgit, paid directly to the tour operator or driver, not at a ticket booth on-site.
+Payment is almost always cash in ringgit. The forest charges its own entry fee, which many jeep tours don't include, so ask before you set off.
 
 Tip drivers and guides modestly if they've been informative; it's appreciated but not obligatory.
 

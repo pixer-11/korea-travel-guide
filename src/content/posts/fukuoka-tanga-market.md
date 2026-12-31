@@ -65,7 +65,7 @@ quickAnswer: >-
   longer if you plan to graze your way down the aisle.
 faq:
   - q: How do I get to Tanga Market?
-    a: It's about a 10–15 minute walk from JR Kokura Station in Kitakyushu, which is on the Shinkansen line between Fukuoka/Hakata and Honshu. Head toward the Murasaki River from the station's south side and follow the covered arcade signs.
+    a: It's about a 10–15 minute walk from JR Kokura Station in Kitakyushu, which is on the Shinkansen line between Fukuoka/Hakata and Honshu. Head toward the Murasaki River from the station's south side and follow the covered arcade signs, or take the monorail to Tanga Station, about a minute's walk from the market.
   - q: What are the opening hours?
     a: 10am–5pm Monday through Saturday. It's closed all day Sunday, so avoid planning a Sunday visit.
   - q: When is it quietest?
@@ -76,11 +76,11 @@ faq:
     a: Yes, plenty of stalls sell ready-to-eat sashimi, grilled seafood, and skewers meant for eating on the spot. Just go earlier in the day, since everything shuts by 5pm and there's no evening or dinner service.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-03'
+updatedDate: '2027-01-01'
 ---
 ## Why Tanga Market is worth the detour
 
-Kitakyushu doesn't get the tourist traffic that Fukuoka City or Hakata does, and that's precisely what makes Tanga Market feel different from the polished food halls you might already know. This is a working arcade—a long, low-roofed corridor of more than a hundred stalls that has supplied the city's kitchens for decades, nicknamed locally as "Kitakyushu's kitchen." The corrugated awnings, the hand-painted signboards, the styrofoam crates stacked waist-high with ice and fish scales. None of it has been redesigned for Instagram.
+Kitakyushu doesn't get the tourist traffic that Fukuoka City or Hakata does, and that's precisely what makes Tanga Market feel different from the polished food halls you might already know. This is a working arcade—a long, low-roofed corridor of more than a hundred stalls that has supplied the city's kitchens for decades, nicknamed locally as "Kitakyushu's kitchen." The corrugated awnings, the hand-painted signboards, the styrofoam crates stacked waist-high with ice and fish scales. Not all of it is old: a new market building, Tanga Market Ichibankan, opened on 24 November 2026, with a space for eating what you buy.
 
 It's a place that still runs on the rhythm of restaurant buyers and neighborhood grandmothers doing their daily shop, and you're welcome to shop alongside them.
 
@@ -92,7 +92,7 @@ Prepared-food vendors sell skewers, sashimi cups, and grilled fish fillets meant
 
 ## Getting there
 
-Tanga Market sits in Kokurakita Ward, Kitakyushu, about a 10–15 minute walk from JR Kokura Station—the same station served by the Sanyo/Kyushu Shinkansen line, which makes it an easy stop if you're moving between Fukuoka City (Hakata), and Shimonoseki or Honshu. From Kokura Station's south side, head toward the Murasaki River and follow signs for the covered shopping streets; Tanga is one of several arcades that knit together in this part of downtown Kokura, so it's worth glancing at a map before you set off, since the entrances aren't dramatic. You can walk past one without realizing it.
+Tanga Market sits in Kokurakita Ward, Kitakyushu, about a 10–15 minute walk from JR Kokura Station—the same station served by the Sanyo/Kyushu Shinkansen line, which makes it an easy stop if you're moving between Fukuoka City (Hakata), and Shimonoseki or Honshu. From Kokura Station's south side, head toward the Murasaki River and follow signs for the covered shopping streets (the monorail's Tanga Station is about a minute from the market); Tanga is one of several arcades that knit together in this part of downtown Kokura, so it's worth glancing at a map before you set off, since the entrances aren't dramatic. You can walk past one without realizing it.
 
 ## When to go
 

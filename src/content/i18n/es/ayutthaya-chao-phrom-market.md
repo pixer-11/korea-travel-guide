@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ayutthaya-chao-phrom-market
-srcHash: '0c61767edf3c'
+srcHash: 'e05bf4fe8fbc'
 title: 'Mercado Chao Phrom: guía de viaje de Ayutthaya (4.2★)'
 description: 'El mercado Chao Phrom se encuentra en Thanon Uthong, en la orilla este de la "isla" de Ayutthaya, a pocos minutos a pie del embarcadero del ferri y de la zona de albergues para mochileros. 4.2★ (4.760 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El mercado Chao Phrom se encuentra en Thanon Uthong, en la orilla este de la "isla" de Ayutthaya, a pocos minutos a pie del embarcadero del ferri y de la zona de albergues para mochileros. Abre todos los días excepto los lunes, de 3:00 a 18:00, y su momento de mayor actividad son los fines de semana entre las 7:00 y el mediodía, por lo que una visita por la tarde o temprano entre semana resulta más tranquila. Merece la pena ir por los puestos del mercado húmedo, el callejón de comida barata y una imagen fiel de la vida cotidiana de Ayutthaya, más que por una experiencia turística pensada para el visitante.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el mejor momento para visitarlo y evitar las aglomeraciones?
     a: Las mañanas de fin de semana, entre las 7:00 y el mediodía, son el tramo de mayor afluencia, así que conviene ir un día entre semana o acercarse a primera o media tarde, antes del cierre a las 18:00.
   - q: ¿Cómo se llega al mercado Chao Phrom desde el centro de Ayutthaya?
-    a: Está en Thanon Uthong, cerca del embarcadero del ferri de Chao Phrom, a unos 10-15 minutos a pie desde la zona de albergues de Naresuan Road, o a un breve trayecto en tuk-tuk desde cualquier punto de la isla histórica.
+    a: Está en Thanon Uthong, cerca del embarcadero del ferri de Chao Phrom, a unos pocos minutos a pie desde la zona de albergues de Naresuan Road, o a un breve trayecto en tuk-tuk desde cualquier punto de la isla histórica.
   - q: ¿Se habla inglés en el mercado?
     a: No demasiado. La mayoría de los vendedores trata principalmente con clientes locales, así que señalar los productos, usar números sencillos y llevar billetes pequeños funciona mejor que intentar mantener una conversación.
   - q: ¿Qué se puede comer allí?
@@ -28,17 +28,17 @@ Cubierto por techos de chapa ondulada sobre pasillos estrechos, el mercado tiene
 
 ## Cómo llegar desde el casco antiguo
 
-El mercado está en Thanon Uthong, en el lado del río de la isla histórica, cerca del embarcadero de Chao Phrom que usa el ferri que cruza hacia Ban Mai. Si te alojas cerca de Naresuan Road o en la zona de albergues para mochileros, el paseo es de 10 a 15 minutos por terreno llano.
+El mercado está en Thanon Uthong, en el lado del río de la isla histórica, cerca del embarcadero de Chao Phrom que usa el ferri que cruza el río Pa Sak hacia el lado de la estación de tren. Si te alojas cerca de Naresuan Road o en la zona de albergues para mochileros, el paseo es de unos pocos minutos por terreno llano.
 
 Los tuk-tuks y songthaews de cualquier punto de la isla lo conocen por su nombre; es uno de los puntos habituales de parada del transporte local, no una dirección desconocida que haya que deletrear.
 
-- A pie: 10-15 minutos desde las zonas céntricas de albergues
+- A pie: unos minutos desde la zona de albergues de Naresuan Road
 - En tuk-tuk: un trayecto corto y barato desde cualquier punto de la isla
-- En ferri: el embarcadero de Chao Phrom es el cruce más cercano desde el lado de Ban Mai
+- En ferri: el embarcadero de Chao Phrom es el cruce más cercano desde el lado de la estación de tren
 
 ## Del comercio mayorista al paseo de la tarde
 
-Oficialmente, el mercado abre a las 3:00 y cierra a las 18:00, de martes a domingo, y permanece cerrado los lunes. Casi nadie va a curiosear a las 3 de la madrugada; esa hora está reservada al comercio mayorista, a los compradores de restaurantes y a los vendedores que reponen mercancía. Para el visitante, esto significa que, cuando llega, incluso a las 7:00, el mercado ya está en pleno funcionamiento y no apenas despertando.
+El horario que suele indicarse es de 3:00 a 18:00, de martes a domingo, aunque cada puesto tiene sus propias horas y este es sobre todo un mercado de mañana. Casi nadie va a curiosear a las 3 de la madrugada; esa hora está reservada al comercio mayorista, a los compradores de restaurantes y a los vendedores que reponen mercancía. Para el visitante, esto significa que, cuando llega, incluso a las 7:00, el mercado ya está en pleno funcionamiento y no apenas despertando.
 
 Las mañanas de fin de semana, entre las 7:00 y el mediodía, son el momento de mayor actividad, con los vecinos haciendo la compra semanal junto al flujo turístico del día. Si prefieres tener espacio de verdad para mirar lo que hay en los puestos en lugar de ir arrastrándote entre la gente, conviene ir entre semana, o bien acercarse a primera o media tarde, antes del cierre a las 18:00, cuando los puestos empiezan a reducirse pero muchos siguen abiertos.
 
@@ -73,6 +73,6 @@ Como Chao Phrom es un lugar bien conocido y no un rincón por descubrir, las ma�
 
 ## Cómo combinarlo con el resto de la isla
 
-La ubicación de Chao Phrom permite integrarlo fácilmente en un recorrido más amplio por la zona histórica, en lugar de tratarlo como una visita aislada. Está lo bastante cerca del embarcadero del ferri como para combinar la visita al mercado con un cruce hacia el lado de Ban Mai, y se encuentra a poca distancia de las principales ruinas de templos de la isla, entre ellas Wat Mahathat y Wat Ratchaburana.
+La ubicación de Chao Phrom permite integrarlo fácilmente en un recorrido más amplio por la zona histórica, en lugar de tratarlo como una visita aislada. Está lo bastante cerca del embarcadero del ferri como para combinar la visita al mercado con un cruce hacia el lado de la estación de tren, y se encuentra a poca distancia de las principales ruinas de templos de la isla, entre ellas Wat Mahathat y Wat Ratchaburana.
 
 La mayoría de los visitantes dedica al mercado entre 30 minutos y una hora, más si se decide comer algo completo en la zona de comida. Dado el horario de 3:00 a 18:00, encaja de forma natural tanto al comienzo de un día dedicado a los templos como en un cierre de tarde antes de que las ruinas cierren.

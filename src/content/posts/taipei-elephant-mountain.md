@@ -46,12 +46,7 @@ place:
 tags:
   - taipei
   - top attraction
-quickAnswer: >-
-  Elephant Mountain (Xiangshan) is Taipei's most popular short hike, a steep
-  20-40 minute stair climb in Xinyi District that ends at boulder viewpoints
-  framing Taipei 101. It's open 24 hours, but arrive by 4:30-5pm to claim a rock
-  before sunset, or go at sunrise if you want the view without the crowds. Take
-  the MRT Red Line to Xiangshan Station, Exit 2, and follow the signs uphill.
+quickAnswer: Elephant Mountain (Xiangshan) is Taipei's most popular short hike, a steep 20-40 minute stair climb in Xinyi District that ends at boulder viewpoints framing Taipei 101. It's open 24 hours, but arrive by 4:30-5pm to claim a rock before sunset, or go at sunrise if you want the view without the crowds. Parts of the trail are closed for works until 13 April 2027, so follow the detour signs. Take the MRT Red Line to Xiangshan Station, Exit 2, and follow the signs uphill.
 faq:
   - q: How long does the Elephant Mountain hike take?
     a: Most visitors reach the main viewpoint in 20-40 minutes of steep stair climbing. Budget 1-1.5 hours total for a there-and-back trip with photo stops.
@@ -65,7 +60,7 @@ faq:
     a: It's short but steep, mostly uneven stone stairs with railings. Reasonably fit walkers manage it easily, but wear proper shoes since the steps can get slippery when wet.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-20'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
@@ -77,7 +72,7 @@ Take the MRT Red Line (Xinyi line) to Xiangshan Station and leave through Exit 2
 
 ## What to see and do
 
-The trail itself is short, most people reach the main viewing platform, a set of six large boulders known locally as the "Elephant Mountain rocks," in 20 to 40 minutes depending on fitness and how many photo stops you make. The stairs are relentless and uneven in places, so pace yourself rather than sprint. Along the way, small side platforms give you glimpses of the skyline through the trees before the trail opens up completely.
+The trail itself is short, most people reach the main viewing platform, a set of six large boulders known locally as the "Elephant Mountain rocks," in 20 to 40 minutes depending on fitness and how many photo stops you make. The stairs are relentless and uneven in places, so pace yourself rather than sprint. Along the way, small side platforms give you glimpses of the skyline through the trees before the trail opens up completely. Improvement works from 20 July 2026 to 13 April 2027 affect the trailhead and the area around the boulders, with signed detours.
 
 At the top, the boulders double as a natural grandstand: people queue politely to stand on them for photos with Taipei 101 as backdrop, then step aside for the next group. If you keep climbing past the main platform, the trail continues along the ridge toward Thumb Mountain (Muzhishan) and further peaks in the "Nangang Mountain" system, with fewer people and equally good, if slightly more distant, views. Bring water. There are no shops on the trail itself, though vending machines and convenience stores cluster near the entrance.
 

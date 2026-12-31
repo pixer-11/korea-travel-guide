@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: kaohsiung-dome-of-light
-srcHash: 'dd6abbcc7b8a'
+srcHash: 'dec0efc8c45d'
 title: 'Cúpula de la Luz: Guía de viaje de Kaohsiung'
 description: La Cúpula de la Luz es el gigantesco techo de vitrales de la estación Formosa Boulevard (美麗島站), en el intercambiador de las líneas Roja/Naranja del metro de Kaohsiung, justo en la Salida 4/cerca de la Salida 1, un nivel bajo la calle.
 quickAnswer: 'La Cúpula de la Luz es el gigantesco techo de vitrales de la estación Formosa Boulevard (美麗島站), en el intercambiador de las líneas Roja/Naranja del metro de Kaohsiung, justo en la Salida 4/cerca de la Salida 1, un nivel bajo la calle. Está abierta en el mismo horario que la estación, en la práctica de 6:00 a medianoche todos los días, y se puede ver de forma gratuita en cualquier momento en que pases por ahí: no hace falta entrada ni un acceso separado. Ve un día de semana a media mañana o a media tarde para ver el vitral iluminado sin la marea de grupos turísticos, y pásate también después del anochecer, cuando el espectáculo de luces interior reorganiza los colores.'
 faq:
   - q: ¿Hay que pagar entrada para ver la Cúpula de la Luz?
-    a: 'No hay entrada aparte: está dentro del área pagada de la estación de metro Formosa Boulevard, así que solo pagas la tarifa normal del metro (EasyCard o token) para pasar por los torniquetes y verla.'
+    a: No. La cúpula está en el vestíbulo de la estación, y puedes entrar caminando a verla sin boleto ni viaje en metro.
   - q: ¿Cuál es el mejor momento del día para visitarla?
     a: De media mañana a media tarde en día de semana es lo más tranquilo, ya que los pasajeros de las horas pico (primera hora de la mañana y primera hora de la tarde) cruzan rápido y no se detienen. Por las noches llegan más visitantes que van específicamente a tomar fotos.
   - q: ¿Cuánto tiempo debería quedarme?
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cómo llego desde la estación de Alta Velocidad (High Speed Rail)?
     a: Toma la Línea Roja desde la estación de HSR de Zuoying directamente hasta la estación Formosa Boulevard; no necesitas transbordos, ya que está en la misma línea.
   - q: ¿Qué otros lugares cercanos vale la pena combinar con esta parada?
-    a: El Museo de Historia de Kaohsiung y la zona de Wufu Road están a poca distancia caminando, y el distrito de Xinxing tiene muchos puestos de comida al estilo de mercado nocturno alrededor de las salidas de la estación.
+    a: La zona de Wufu Road está a poca distancia caminando, y el distrito de Xinxing tiene muchos puestos de comida al estilo de mercado nocturno alrededor de las salidas de la estación. El Museo de Historia de Kaohsiung queda más al oeste, cerca de la estación Yanchengpu de la Línea Naranja.
 ---
 
 ## Por qué ir
@@ -26,7 +26,7 @@ Es la obra de arte en vidrio más grande de su tipo en el mundo, construida con 
 
 ## Cómo llegar
 
-La estación Formosa Boulevard es imposible de pasar por alto en el mapa del metro de Kaohsiung: es el intercambiador entre la Línea Roja (R) y la Línea Naranja (O), así que casi cualquier itinerario que cruce la ciudad pasa por ella. La cúpula se encuentra en el vestíbulo subterráneo (la dirección la ubica en el nivel sótano, B1, en Zhongshan 1st Road), justo debajo de la intersección de Zhongshan 1st Road y Zhongshan 2nd Road, en el distrito de Xinxing.
+La estación Formosa Boulevard es imposible de pasar por alto en el mapa del metro de Kaohsiung: es el intercambiador entre la Línea Roja (R) y la Línea Naranja (O), así que casi cualquier itinerario que cruce la ciudad pasa por ella. La cúpula se encuentra en el vestíbulo subterráneo, en el nivel sótano B1, bajo el cruce de Zhongshan Road y Zhongzheng Road, en el distrito de Xinxing.
 
 La Salida 4 es la que te deja más cerca del área principal de observación, aunque verás el resplandor desde varias de las salidas a medida que te acercas a los torniquetes. Si vienes desde la estación de Alta Velocidad en Zuoying, es un trayecto directo por la Línea Roja hasta Formosa Boulevard, sin necesidad de transbordo.
 
@@ -34,7 +34,7 @@ La Salida 4 es la que te deja más cerca del área principal de observación, au
 
 Contemplar la cúpula en sí solo toma unos minutos, pero conviene reservar entre 20 y 30 minutos si quieres recorrer todo el círculo debajo de ella, leer los paneles informativos que explican los cuatro cuadrantes temáticos y ver cómo cambia la luz. Hay un espectáculo programado de luz y sonido que atenúa la iluminación del vestíbulo y hace que la cúpula pase por tonos de color más profundos; pregunta a cualquier miembro del personal de la estación o consulta el horario publicado cerca del área de observación, ya que los horarios del espectáculo pueden cambiar.
 
-Fuera de la estación, el distrito de Xinxing que la rodea merece un paseo sin prisas: es uno de los núcleos comerciales más antiguos de Kaohsiung, con puestos de comida de mercado nocturno y pequeños negocios que se extienden desde la estación en casi todas direcciones. Vale la pena combinar la visita con una parada en el cercano Museo de Historia de Kaohsiung o un paseo por Wufu Road para observar a la gente antes o después.
+Fuera de la estación, el distrito de Xinxing que la rodea merece un paseo sin prisas: es uno de los núcleos comerciales más antiguos de Kaohsiung, con puestos de comida de mercado nocturno y pequeños negocios que se extienden desde la estación en casi todas direcciones. Vale la pena combinar la visita con un paseo por Wufu Road para observar a la gente, o con un viaje en la Línea Naranja hasta el Museo de Historia de Kaohsiung, cerca de la estación Yanchengpu.
 
 ## Cuándo ir
 
@@ -44,7 +44,7 @@ A media semana, de última hora de la mañana a media tarde, suele estar más tr
 
 ## Cómo visitarla como un local
 
-Nadie pasa el torniquete específicamente para ver la cúpula: entras por los torniquetes (con una EasyCard o un token de viaje sencillo, que se valida como en cualquier otro trayecto del metro) y la observas desde dentro del área pagada, así que hay que contar con el costo de un token aunque no planees viajar a ningún lado. El error que comete la mayoría de los visitantes primerizos es tratar esto como una parada rápida para la foto: toman una imagen justo desde abajo y se van, sin darse cuenta de que la cúpula se ve completamente distinta desde los bordes del vestíbulo, donde se puede apreciar toda la composición radial en lugar de un centro escorzado.
+No necesitas viajar en metro para ver la cúpula: baja caminando al vestíbulo y mira hacia arriba, sin necesidad de token ni EasyCard. El error que comete la mayoría de los visitantes primerizos es tratar esto como una parada rápida para la foto: toman una imagen justo desde abajo y se van, sin darse cuenta de que la cúpula se ve completamente distinta desde los bordes del vestíbulo, donde se puede apreciar toda la composición radial en lugar de un centro escorzado.
 
 Los locales que pasan por ahí rara vez se detienen más que para una mirada rápida, ya que esto es un centro de tránsito en funcionamiento, no un museo, así que si quieres verla con calma, hazte a un lado, fuera del flujo principal de gente, en lugar de plantarte en medio del vestíbulo. No hay código de vestimenta, ni normas de quitarse los zapatos, ni nada que reservar.
 

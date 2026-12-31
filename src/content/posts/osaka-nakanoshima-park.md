@@ -44,32 +44,27 @@ place:
 tags:
   - osaka
   - park
-quickAnswer: >-
-  Nakanoshima Park sits on a narrow island in central Osaka, wedged between the
-  Dojima and Tosabori rivers in Kita Ward, and it's open 24 hours every day.
-  It's Japan's oldest public park (opened 1891) and one of Osaka's most-visited
-  green spaces, so expect company, especially around the rose garden in May and
-  October. Come early morning or after dark for river views without the crowds.
+quickAnswer: Nakanoshima Park sits on a narrow island in central Osaka, wedged between the Dojima and Tosabori rivers in Kita Ward, and it's open 24 hours every day. It's Osaka's first city park (opened 1891) and one of Osaka's most-visited green spaces, so expect company, especially around the rose garden in May and October. Come early morning or after dark for river views without the crowds.
 faq:
   - q: How do I get to Nakanoshima Park?
     a: Walk about 5 minutes from Yodoyabashi Station (Midosuji Line) or Kitahama Station (Sakaisuji Line). Naniwabashi Station on the Keihan Nakanoshima Line is closest of all, right beside the ceramics museum.
   - q: Is there an entrance fee?
-    a: No, the park itself is free and open 24 hours. The Osaka Museum of Oriental Ceramics inside the park charges separate admission.
+    a: No, the park itself is free and open 24 hours. The Osaka Museum of Oriental Ceramics inside the park charges separate admission (closed for renovation until 16 April 2027).
   - q: When is the best time to see the roses?
     a: 'The rose garden peaks twice a year: mid-to-late May and again in October. Outside those windows it''s just tidy beds without much color.'
   - q: How long should I plan for a visit?
-    a: 30 to 45 minutes covers the park and rose garden. Add an hour if you're stopping into the ceramics museum or the public hall.
+    a: 30 to 45 minutes covers the park and rose garden. Add an hour if you're stopping into the public hall, or the ceramics museum once it reopens.
   - q: Is it crowded, and when is it quietest?
     a: It's one of Osaka's most-visited parks, so expect company, especially on weekends during rose season. Weekday mornings are the calmest time to visit.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-01'
 ---
 ## The island itself
 
 Nakanoshima is a sliver of land between the Dojima and Tosabori rivers, and the park runs along its eastern tip. It opened in 1891, making it Osaka's first public park. The whole stretch is walkable in under 20 minutes, but the surrounding architecture is why people linger.
 
-Osaka City Central Public Hall, a red-brick Neo-Renaissance building from 1918, anchors the western end. Just past it sits the Osaka Museum of Oriental Ceramics, which holds celadon and white porcelain collections. The park itself is free; the museum charges separate admission.
+Osaka City Central Public Hall, a red-brick Neo-Renaissance building from 1918, anchors the western end. Just past it sits the Osaka Museum of Oriental Ceramics, which holds celadon and white porcelain collections and is closed for renovation until 16 April 2027. The park itself is free; the museum charges separate admission.
 
 ## The rose garden
 
@@ -86,7 +81,7 @@ The park has no gates and no closing time, so river paths stay open through the 
 - Nearest stations: Yodoyabashi (Midosuji Line), Kitahama (Sakaisuji Line), Naniwabashi (Keihan Nakanoshima Line)
 - Cost to enter the park: free
 - Rose bloom windows: mid-to-late May, October
-- Time needed: 30–45 minutes for the park alone, add an hour if visiting the ceramics museum
+- Time needed: 30–45 minutes for the park alone, add an hour if visiting the ceramics museum after it reopens
 
 ## Beating the Kita Ward crowds
 

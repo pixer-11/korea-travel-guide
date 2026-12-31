@@ -43,12 +43,7 @@ place:
 tags:
   - puerto vallarta
   - street food
-quickAnswer: >-
-  Pancho's Takos is a busy, moderately priced taco restaurant at Basilio Badillo
-  162 in Puerto Vallarta's Zona Romántica. It serves dinner only, 4pm to 11:30pm
-  Monday to Saturday, and is closed on Sundays. Expect a wait at peak dinner
-  time, so arriving close to the 4pm opening is the easiest way to get a table
-  quickly.
+quickAnswer: Pancho's Takos is a busy, moderately priced taco restaurant at Basilio Badillo 162 in Puerto Vallarta's Zona Romántica. It serves dinner only, 4pm to 11:30pm Monday to Saturday, and is closed on Sundays. Expect a wait at peak dinner time, so arriving close to the 4pm opening is the easiest way to get a table quickly. Bring cash, because cards are not accepted.
 faq:
   - q: Where exactly is Pancho's Takos?
     a: >-
@@ -78,7 +73,7 @@ faq:
       north.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-06'
+updatedDate: '2027-01-01'
 ---
 
 ## A taquería that starts at four
@@ -115,7 +110,7 @@ A few words of Spanish make ordering easier, even where staff speak English.
 
 If there's a host or a waiting list at the door, give your name and the size of your group. Otherwise, join the line on the sidewalk. Groups usually get seated faster once everyone has arrived, so wait for stragglers to show up before you join.
 
-Ask whether cards are accepted when you sit down, and carry pesos as a backup. A tip of 10 to 15 percent is normal at sit-down restaurants in Mexico. Leave it in cash, or tell your server how much "propina" to add when you pay by card.
+Cards are not accepted, so bring enough pesos for the whole meal. A tip of 10 to 15 percent is normal at sit-down restaurants in Mexico. Leave it in cash.
 
 ## Reaching Zona Romántica
 

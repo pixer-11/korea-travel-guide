@@ -2,7 +2,7 @@
 lang: es
 slug: seoul-5-days
 sourceHash: 94ccf44b4b787c24faf00f64de67c5f8d08e1519
-sourceText: d1825772a1670d388af1e1c280f3fd04f27d8e6e
+sourceText: 2ee079984c9ddeeff0e9c470dbd5614fe05d4593
 title: 'Seúl en 5 días: mercados, palacios, Namsan y los barrios junto al río Han'
 description: Dedique cinco días a recorrer Seúl, desde los callejones del mercado de Namdaemun y el palacio Deoksugung hasta los museos de Yongsan y las vistas desde Namsan. Pasee por el Parque Forestal de Seúl, contemple el río Han desde Eungbongsan y pase el último día en Yeouido, Yeonnam-dong y Mullae-dong.
 quickAnswer: El primer día, camine desde el mercado de Namdaemun hasta Myeongdong pasando por el palacio Deoksugung y el arroyo Cheonggyecheon. El segundo, visite los museos de Yongsan y suba a Namsan al anochecer. El tercero, vaya a pie del Parque Forestal de Seúl a Eungbongsan y termine con un cóctel en Gangnam. El cuarto, recorra el mercado de Gyeongdong, coma en el de Gwangjang y visite Dongdaemun Design Plaza. Reserve el quinto para el Parque de Yeouido, una cafetería de Yeonnam-dong y una cena en Mullae-dong.
@@ -16,7 +16,7 @@ faq:
   - q: ¿Cómo me conviene organizar las comidas?
     a: Pruebe la comida de los mercados el primer y el cuarto día, y almuerce cocina coreana halal en Itaewon el segundo. El tercero, organice la cena aparte, ya que por la noche irá a tomar un cóctel en Gangnam. El quinto, tome un café en Yeonnam-dong y reserve mesa para cenar en Mullae-dong.
   - q: ¿Qué días puedo pasear por un parque o subir a la montaña?
-    a: El tercer día, pase la mañana en el Parque Forestal de Seúl y suba por la tarde a Eungbongsan para contemplar el río Han. Si prefiere una caminata más suave, recorra el paseo de los cerezos del Parque de Yeouido la mañana del quinto día.
+    a: El tercer día, pase la mañana en el Parque Forestal de Seúl y suba por la tarde a Eungbongsan para contemplar el río Han. Si prefiere una caminata más suave, pasee entre los estanques y las praderas del Parque de Yeouido la mañana del quinto día.
 days:
   - label: A pie del mercado de Namdaemun a Myeongdong
     intro: Pase la mañana en los callejones del mercado de Namdaemun y vaya a pie al palacio Deoksugung. Por la tarde, dé un paseo corto entre los sauces del arroyo Cheonggyecheon. Al anochecer, vaya a Myeongdong, en el distrito de Jung, para comprar cosméticos y probar la comida callejera.
@@ -27,12 +27,12 @@ days:
   - label: Hierbas, comida callejera y Dongdaemun Design Plaza
     intro: Por la mañana, recorra los puestos de hierbas medicinales y productos agrícolas del mercado de Gyeongdong. Pase la tarde en Jongno probando los platos del callejón de comida del mercado de Gwangjang. Al anochecer, camine hasta Dongdaemun Design Plaza para apreciar las amplias curvas del edificio de Zaha Hadid.
   - label: Parque de Yeouido, café en Yeonnam-dong y cena en Mullae-dong
-    intro: Por la mañana, recorra el paseo de los cerezos del Parque de Yeouido. Por la tarde, vaya a Yeonnam-dong a tomar un café entre plantas. Al anochecer, pasee por los callejones de Mullae-dong para ver los murales de los talleres. Encontrará Dallas Pizza junto a un taller metalúrgico en funcionamiento.
+    intro: Por la mañana, pasee entre los estanques y las praderas del Parque de Yeouido. Por la tarde, vaya a Yeonnam-dong a tomar café y tarta en Plant, un restaurante y pastelería vegano. Al anochecer, pasee por los callejones de Mullae-dong para ver los murales de los talleres. Encontrará Dallas Pizza junto a un taller metalúrgico en funcionamiento.
 whys:
   seoul-namdaemun-market: Antes de que se llenen por la mañana, recorra los callejones de ropa y utensilios de cocina. Dedique dos horas y media a curiosear y probar algún tentempié callejero antes de ir a pie al palacio.
   seoul-deoksugung-palace: Camine desde el mercado de Namdaemun hasta la puerta Daehanmun, frente al Ayuntamiento, para ver el cambio de guardia. Después, siga el muro de piedra del palacio por Deoksugung-gil.
   seoul-cheonggyecheon: Desde la plaza Cheonggye, camine hacia el este junto al arroyo en dirección a Dongdaemun. Antes de ir a Myeongdong, recorra un tramo entre los sauces y fíjese en las piedras para cruzar el agua y en las obras de arte al aire libre.
-  seoul-myeongdong-shopping-street: Llegue a Myeongdong al anochecer para recorrer las tiendas de cosméticos y probar el tteokbokki o el hotteok antes de que lleguen las multitudes después de cenar.
+  seoul-myeongdong-shopping-street: Vaya a Myeongdong por la noche para recorrer las tiendas de cosméticos y probar el tteokbokki o el hotteok. La calle está más llena hasta las ocho, más o menos, así que si va un poco más tarde tendrá más espacio.
   seoul-leeum-museum-of-art: Una visita a primera hora de un día laborable le permitirá ver con calma la colección tradicional y las salas de arte contemporáneo. Dedique dos horas y media a recorrer los edificios comunicados entre sí y las esculturas al aire libre antes de almorzar en Itaewon.
   seoul-eid-halal-korean-food: Dedique una hora a almorzar en este restaurante con certificación halal cerca de la Mezquita Central de Seúl. Pruebe el bulgogi o el dak-galbi y cuente con que quizá tenga que esperar un poco para conseguir mesa.
   boryeong-national-museum-of-korea: Después de almorzar, diríjase a la estación de Ichon y dedique dos horas y media a la colección del museo. Una tarde entre semana podrá recorrer las salas con más calma que durante el fin de semana.
@@ -43,8 +43,8 @@ whys:
   goyang-gyeongdong-market: Llegue temprano para recorrer los puestos de hierbas medicinales y productos agrícolas antes de que se llene el mercado cubierto. Pruebe los granos tostados y el ginseng o siéntese a tomar un cuenco de fideos.
   seoul-gwangjang-market: Tras una mañana entre puestos de hierbas, vaya al callejón de comida para probar bindaetteok, mayak gimbap y yukhoe. Por la tarde tendrá tiempo de probar varios platos antes de que lleguen los grupos turísticos de la noche.
   seoul-dongdaemun-design-plaza-ddp: Al anochecer, camine desde el mercado de Gwangjang para seguir las curvas del edificio de Zaha Hadid. En dos horas y media podrá recorrer el Design Market y dedicar también un rato al Jardín de Rosas LED.
-  seoul-yeouido-park: Recorra el paseo de los cerezos y siga entre los estanques y las praderas. Dedique una hora y media al paseo y, en primavera, procure ir una mañana entre semana para evitar las aglomeraciones del fin de semana.
-  seoul-plant-cafe-seoul-yeonnam: Busque una mesa junto a la ventana, entre las plantas de esta cafetería que parece un invernadero. Dedique una hora a tomar un café y hacer fotos antes de salir de Yeonnam-dong para cenar en Mullae-dong.
+  seoul-yeouido-park: Pasee entre los estanques y las praderas. En primavera, la calle de los cerezos queda aparte, detrás de la Asamblea Nacional. Dedique una hora y media al paseo y, en primavera, procure ir una mañana entre semana para evitar las aglomeraciones del fin de semana.
+  seoul-plant-cafe-seoul-yeonnam: Plant es un restaurante y pastelería totalmente vegano que hornea sus propias tartas. Dedique una hora a un café con tarta antes de salir de Yeonnam-dong para cenar en Mullae-dong.
   seoul-dallas-pizza: Reserve mesa en Dallas Pizza antes de ir, ya que solo atienden con reserva. Llegue un poco antes para ver los murales de Mullae Art Village y busque la pizzería en el callejón, junto a un taller metalúrgico en funcionamiento.
 rainWhys: {}
 ---

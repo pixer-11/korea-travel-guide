@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: bilbao-victor-montes
-srcHash: 'dccabca6820c'
+srcHash: '3d76a37cfdcb'
 title: 'Víctor Montes: dónde comer en Bilbao'
-description: Víctor Montes se encuentra en la Plaza Nueva (Plaza Berria), en el Casco Viejo de Bilbao, dentro de un antiguo edificio de mercado con una fachada pintada de gran carácter. Aquí se viene a tomar pintxos vascos clásicos en la barra o a disfrutar de un menú de precio medio en el comedor de atrás.
-quickAnswer: Víctor Montes se encuentra en la Plaza Nueva (Plaza Berria), en el Casco Viejo de Bilbao, dentro de un antiguo edificio de mercado con una fachada pintada de gran carácter. Aquí se viene a tomar pintxos vascos clásicos en la barra o a disfrutar de un menú de precio medio en el comedor de atrás. Es un local realmente popular (4,4 estrellas y más de 5.000 reseñas), así que conviene ir a comer un día de semana hacia la una de la tarde, o hacer una ronda de pintxos a primera hora de la tarde, antes de las ocho, para evitar las aglomeraciones. Los pintxos en la barra tienen un precio asequible, mientras que comer sentado sale más caro.
+description: Víctor Montes se encuentra en la Plaza Nueva (Plaza Berria), en el Casco Viejo de Bilbao, en un bonito local que en su día fue una tienda de ultramarinos gourmet, con una fachada pintada. Aquí se viene a tomar pintxos vascos clásicos en la barra o a disfrutar de un menú de precio medio en el comedor de atrás.
+quickAnswer: Víctor Montes se encuentra en la Plaza Nueva (Plaza Berria), en el Casco Viejo de Bilbao, en un bonito local que en su día fue una tienda de ultramarinos gourmet, con una fachada pintada. Aquí se viene a tomar pintxos vascos clásicos en la barra o a disfrutar de un menú de precio medio en el comedor de atrás. Es un local realmente popular (4,4 estrellas y más de 5.000 reseñas), así que conviene ir a comer un día de semana hacia la una de la tarde, o hacer una ronda de pintxos a primera hora de la tarde, antes de las ocho, para evitar las aglomeraciones. Los pintxos en la barra tienen un precio asequible, mientras que comer sentado sale más caro.
 faq:
   - q: ¿Cómo se llega a Víctor Montes?
     a: Está en la Plaza Nueva (Plaza Berria), en el Casco Viejo. La parada de metro más cercana es Casco Viejo (líneas 1 y 2), a unos 5 minutos a pie, o bien se puede llegar con un agradable paseo de 20 minutos junto a la ría desde la zona del Guggenheim.
@@ -20,13 +20,13 @@ faq:
 
 ## Por qué Víctor Montes merece una visita
 
-Los vecinos de Bilbao llaman Plaza Berria a la Plaza Nueva, el corazón porticado del casco antiguo, y Víctor Montes ocupa una de sus esquinas más fotografiadas. El edificio formaba parte del antiguo mercado, y su fachada todavía conserva una rotulación pintada muy ornamentada y una herrería que le dan más aspecto de botica del siglo XIX que de bar.
+Los vecinos de Bilbao llaman Plaza Berria a la Plaza Nueva, el corazón porticado del casco antiguo, y Víctor Montes ocupa una de sus esquinas más fotografiadas. El restaurante ocupa el lugar donde antes hubo una tienda de ultramarinos gourmet del mismo nombre, y su fachada todavía conserva una rotulación pintada muy ornamentada y una herrería que le dan más aspecto de botica del siglo XIX que de bar.
 
 Al entrar por la puerta en hora de pintxos se entiende por qué la gente vuelve una y otra vez: la barra es una larga vitrina de cristal con tres filas de anchoas ensartadas en palillos, porciones dobladas de tortilla, croquetas relucientes bajo las luces y torres de jamón sobre pan. El ambiente es ruidoso, luminoso y, sin disculpas, siempre lleno de gente.
 
 ## Cómo llegar
 
-Al estar en el núcleo peatonal del Casco Viejo, la mayoría de la gente llega a pie o en metro. La parada más cercana es Casco Viejo, en las líneas 1 y 2 del Metro de Bilbao, a unos 5 minutos a pie cruzando el río por el Puente del Arenal. Si se viene desde el Guggenheim o Abandoibarra, hay un paseo llano y agradable de 20 minutos junto a la ría, o bien una combinación rápida de tranvía y metro.
+Al estar en el núcleo peatonal del Casco Viejo, la mayoría de la gente llega a pie o en metro. La parada más cercana es Casco Viejo, en las líneas 1 y 2 del Metro de Bilbao, a unos 5 minutos a pie a través del casco antiguo. Si se viene desde el Guggenheim o Abandoibarra, hay un paseo llano y agradable de 20 minutos junto a la ría, o bien una combinación rápida de tranvía y metro.
 
 La propia Plaza Berria es fácil de reconocer: basta con buscar los soportales y la gente que se agolpa bajo ellos con una copa en la mano.
 

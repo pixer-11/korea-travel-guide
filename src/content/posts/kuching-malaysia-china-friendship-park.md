@@ -1,6 +1,6 @@
 ---
 title: 'Malaysia-China Friendship Park: Kuching Travel Guide (4.6★)'
-description: Malaysia-China Friendship Park is a riverside green space in Tabuan Heights, Kuching, open daily from 5am to 10pm. 4.6★ (4,999 reviews). What visitors say, hours, and tips.
+description: Malaysia-China Friendship Park is a lakeside green space in Tabuan Heights, Kuching, open daily from 5am to 10pm. 4.6★ (4,999 reviews). What visitors say, hours, and tips.
 country: Malaysia
 region: Kuching
 category: attraction
@@ -73,46 +73,36 @@ place:
 tags:
   - kuching
   - park
-quickAnswer: Malaysia-China Friendship Park is a riverside green space in Tabuan Heights, Kuching, open daily from 5am to 10pm. Go on a weekday morning (7am–3pm) or early weekend (7am–11am) for a quiet stroll. Avoid weekend afternoons and evenings (4pm–10pm) when it fills up. It's best treated as a free, easy 45-60 minute stop for a walk, a jog, or golden-hour photos over the Sarawak River.
+quickAnswer: Malaysia-China Friendship Park is a lakeside green space in Tabuan Heights, Kuching, open daily from 5am to 10pm. Go on a weekday morning (7am–3pm) or early weekend (7am–11am) for a quiet stroll. Avoid weekend afternoons and evenings (4pm–10pm) when it fills up. It's best treated as a free, easy 45-60 minute stop for a walk, a jog, or golden-hour photos by the lake.
 faq:
   - q: How do I get to Malaysia-China Friendship Park from central Kuching?
-    a: >-
-      It's about a 10-15 minute drive from the main Kuching Waterfront by car,
-      taxi, or ride-hailing app. There's no direct rail or frequent bus service,
-      so driving or a short taxi ride is the practical option.
+    a: It's about a 10-15 minute drive from the main Kuching Waterfront by car, taxi, or ride-hailing app. There's no direct rail or frequent bus service, so driving or a short taxi ride is the practical option.
   - q: What are the opening hours?
-    a: >-
-      The park is open daily from 5:00 AM to 10:00 PM, with the same hours every
-      day of the week.
+    a: The park is open daily from 5:00 AM to 10:00 PM, with the same hours every day of the week.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays between 7am and 3pm are calmest. On weekends, go early, between
-      7am and 11am, and avoid 4pm-10pm when crowds peak.
+    a: Weekdays between 7am and 3pm are calmest. On weekends, go early, between 7am and 11am, and avoid 4pm-10pm when crowds peak.
   - q: Is there an entrance fee?
-    a: 'No, entry to the park is free.'
+    a: No, entry to the park is free.
   - q: How long should I plan to spend here?
-    a: >-
-      Most visitors spend 45 minutes to an hour walking the paths, viewing the
-      pagoda, and sitting by the river. Joggers and families with kids often
-      stay longer.
+    a: Most visitors spend 45 minutes to an hour walking the paths, viewing the pagoda, and sitting by the lake. Joggers and families with kids often stay longer.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-12'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
-You come here for the river, not the monuments. Malaysia-China Friendship Park sits along a bend of the Sarawak River in Tabuan Heights, a few kilometres from the city center, and its whole appeal is the open sky over slow brown water.
+You come here for the lake, not the monuments. Malaysia-China Friendship Park sits around a lake in Tabuan Heights, a few kilometres from the city center, and its whole appeal is the open sky over the water.
 
-The park was built to mark the bilateral ties between Malaysia and China, and you'll notice the design cues immediately. Paved courtyards, a pagoda-style structure, and manicured hedges give it a formal, symmetrical feel that's different from Kuching's other riverside stretches like the waterfront downtown.
+The park was built to mark the bilateral ties between Malaysia and China, and you'll notice the design cues immediately. Paved courtyards, a pagoda-style structure, and manicured hedges give it a formal, symmetrical feel that's different from riverside stretches like the waterfront downtown.
 
 ## What you'll actually see
 
 The centerpiece is a multi-tiered pagoda near the water, its red-and-gold trim catching the light in late afternoon. Wide paved paths loop around lawns and flowerbeds, shaded by young trees that haven't yet grown tall enough to block the sun at midday.
 
-Benches face the river, and locals use them exactly as you'd expect: reading, napping, watching boats drift past. There's a children's play area on one side, and joggers use the perimeter path as a loop.
+Benches face the lake, and locals use them exactly as you'd expect: reading, napping, watching the fish. There's a children's play area on one side, and joggers use the perimeter path as a loop.
 
-- The pagoda and its viewing platform over the river
-- Riverside benches and open lawns for sitting or picnicking
+- The pagoda and its viewing platform by the lake
+- Lakeside benches and open lawns for sitting or picnicking
 - A playground for kids
 - Wide paved paths good for strollers, wheelchairs, or a slow bike ride
 
@@ -122,7 +112,7 @@ The park is open every day from 5am to 10pm, which gives you a wide window to wo
 
 On weekends, arrive early, 7am to 11am is your quiet window before families and groups start showing up. Try to avoid weekend afternoons and evenings, roughly 4pm to 10pm, when the paths and pagoda area get genuinely crowded.
 
-Early morning also happens to be the most comfortable time weather-wise, before Kuching's midday humidity sets in. Sunset is the other sweet spot: the pagoda glows, and the river turns copper, though you'll be sharing the view with more people by then.
+Early morning also happens to be the most comfortable time weather-wise, before Kuching's midday humidity sets in. Sunset is the other sweet spot: the pagoda glows, and the lake turns copper, though you'll be sharing the view with more people by then.
 
 ## Getting there
 
@@ -130,7 +120,7 @@ The park sits on Jalan Song in Tabuan Heights, on the opposite bank from central
 
 If you're staying near the main Kuching Waterfront or the Old Courthouse area, expect roughly a 10-15 minute drive depending on traffic and bridge crossings. Parking is available on-site and is generally straightforward outside peak weekend hours.
 
-Some visitors combine a stop here with a longer riverside drive, taking in other points along the Sarawak River before or after.
+Some visitors combine a stop here with a visit to the Sarawak River waterfront before or after.
 
 ## How to visit like a local
 
@@ -140,8 +130,8 @@ Locals treat this as a place to exercise, not just sightsee. Come for an early j
 - **Avoid**: weekend afternoons and evenings (4pm–10pm), when crowds peak
 - **Cost**: entry is free
 - **Etiquette**: keep noise down near benches where people nap or read; it's a shared public space, not a tourist site with staff managing flow
-- **Photos**: shoot the pagoda from the lower platform near the water for the classic river-and-roofline angle
+- **Photos**: shoot the pagoda from the lower platform near the water for the classic water-and-roofline angle
 
 The most common visitor mistake is arriving at sunset on a Saturday expecting a peaceful photo. That's exactly when it's busiest. Shift your visit a few hours earlier and you'll get the same view with a fraction of the people.
 
-Bring water and sun protection if you're going midday; there's limited shade once you're away from the tree-lined paths. The park has no formal food vendors inside, so eat beforehand or plan a stop nearby afterward.
+Bring water and sun protection if you're going midday; there's limited shade once you're away from the tree-lined paths. The park has a teahouse serving tea drinks; for a meal, eat beforehand or plan a stop nearby afterward.

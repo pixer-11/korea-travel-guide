@@ -55,30 +55,18 @@ tags:
 quickAnswer: The Hong Kong Museum of Art sits right on the Tsim Sha Tsui waterfront, a few minutes' walk from Star Ferry pier, with harbour views as good as the Chinese paintings and antiquities inside. Plan on two to three hours, go on a weekday morning if you can, and skip Thursdays entirely. That's the museum's closed day. Weekends run late (until 9pm) but get busy from 1pm onward.
 faq:
   - q: How do I get to the Hong Kong Museum of Art?
-    a: >-
-      Take the MTR to Tsim Sha Tsui station and leave via exit E, then walk
-      about 8–10 minutes toward the harbour, or take the Star Ferry from Central
-      to Tsim Sha Tsui pier, which is a short walk away.
+    a: Take the MTR to Tsim Sha Tsui station and leave via exit E, then walk about 8–10 minutes toward the harbour, or take the Star Ferry from Central to Tsim Sha Tsui pier, which is a short walk away.
   - q: How much time should I budget for a visit?
-    a: >-
-      Plan on two to three hours to see the permanent galleries and any special
-      exhibition without rushing.
+    a: Plan on two to three hours to see the permanent galleries and any special exhibition without rushing.
   - q: What day is the museum closed?
-    a: >-
-      The museum is closed all day Thursday. It's open 10am–6pm Monday, Tuesday,
-      Wednesday and Friday, and 10am–9pm on Saturday and Sunday.
+    a: The museum is closed all day Thursday and on the first two days of Lunar New Year. It's open 10am–6pm Monday, Tuesday, Wednesday and Friday, and 10am–9pm on Saturday and Sunday.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Weekends get busy from 1pm to 8pm, so aim for a weekday morning or a
-      weekend before 1pm or in the later evening hours.
+    a: Weekends get busy from 1pm to 8pm, so aim for a weekday morning or a weekend before 1pm or in the later evening hours.
   - q: What else is nearby?
-    a: >-
-      The Avenue of Stars, Hong Kong Cultural Centre and the Hong Kong Space
-      Museum are all a short walk away along the same Tsim Sha Tsui waterfront
-      promenade.
+    a: The Avenue of Stars, Hong Kong Cultural Centre and the Hong Kong Space Museum are all a short walk away along the same Tsim Sha Tsui waterfront promenade.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-06'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -113,7 +101,7 @@ Weekends get busy from 1pm to 8pm, so if you want breathing room in front of the
 
 ## How to visit like a local
 
-Buy your ticket at the counter or online and go straight up. The building is organized so you can start at the top floor and work down, catching the harbour view first while the light's still good. Most visitors pay by card or Octopus card at the desk; cash works too.
+General admission is free (special exhibitions are the exception), so go straight up. The building is organized so you can start at the top floor and work down, catching the harbour view first while the light's still good.
 
 There's no need to book ahead for general admission, though special ticketed exhibitions sometimes sell time slots online, especially on weekends. Check that in advance if there's a big-name show running.
 

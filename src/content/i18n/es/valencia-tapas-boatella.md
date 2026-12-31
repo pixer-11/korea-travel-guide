@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: valencia-tapas-boatella
-srcHash: 'acaebed6ab07'
+srcHash: 'ca16b8fbd596'
 title: 'Tapas Boatella: dónde comer en Valencia'
 description: Tapas Boatella está justo en la Plaça del Mercat, en Ciutat Vella, entre el Mercado Central y la Lonja de la Seda, y abre todos los días excepto martes y miércoles, de 8:00 a 23:00.
 quickAnswer: Tapas Boatella está justo en la Plaça del Mercat, en Ciutat Vella, entre el Mercado Central y la Lonja de la Seda, y abre todos los días excepto martes y miércoles, de 8:00 a 23:00. Ve a por tapas de marisco recién traído del mercado, un plato de paella y las mesas en la terraza frente a la fachada de azulejos del mercado, pero llega antes de las 9:00 en fin de semana si quieres mesa sin esperar, ya que la terraza se llena rápido a partir de las 11:00.
@@ -32,7 +32,7 @@ Si vienes desde la playa o los Jardines del Turia, cualquier autobús urbano que
 
 ## Qué comer
 
-La cocina apuesta fuerte por el concepto de "del mercado a la mesa": espera pescaíto frito o a la plancha (pescaditos fritos), almejas, mejillones y pulpo a la plancha, junto con croquetas y jamón. La paella y otros arroces también aparecen en la carta, aunque en una ciudad con especialistas dedicados al arroz cerca, esta es más bien una versión sólida y práctica que un plato al que ir expresamente.
+La cocina apuesta fuerte por el concepto de "del mercado a la mesa": espera pescaíto (pescaditos fritos), almejas, mejillones y pulpo a la gallega, junto con croquetas y jamón. La paella y otros arroces también aparecen en la carta, aunque en una ciudad con especialistas dedicados al arroz cerca, esta es más bien una versión sólida y práctica que un plato al que ir expresamente.
 
 Termina con un postre clásico: flan o un arroz con leche con toque de naranja si lo tienen ese día. Las raciones son de tamaño tapa, así que lo mejor es pedir varios platos entre dos o tres personas en lugar de uno por comensal. Los precios están en el rango económico para un local en esta ubicación, lo que en parte explica por qué se llena tanto.
 
@@ -40,11 +40,11 @@ Termina con un postre clásico: flan o un arroz con leche con toque de naranja s
 
 Boatella cierra los martes y miércoles, así que descarta esos días por completo de tus planes; es un tropiezo habitual entre visitantes que dan por hecho que todos los restaurantes cerca del mercado abren los siete días de la semana. Los días que abre (lunes, y de jueves a domingo), el horario va de 8:00 a 23:00, así que funciona igual de bien para un desayuno de café con bollería, una comida tardía después de recorrer los puestos del mercado, o una cena temprana antes de adentrarse en el casco antiguo por la noche.
 
-Los datos de afluencia son claros respecto al momento ideal: los fines de semana se llena de verdad desde las 11:00 hasta el cierre, mientras que la franja tranquila es temprano, entre las 8:00 y las 9:00, antes de que el gentío del mercado se desborde hacia la plaza.
+El momento importa: los fines de semana se llena de verdad desde las 11:00 hasta el cierre, mientras que la franja tranquila es temprano, entre las 8:00 y las 9:00, antes de que el gentío del mercado se desborde hacia la plaza.
 
 ## Cómo visitarlo como un local
 
-Este es un lugar conocido y concurrido, no un hallazgo escondido, así que la jugada inteligente es el momento, no el secretismo. Si quieres mesa sin esperar, especialmente de viernes a domingo, preséntate justo a la apertura o poco después, en esa franja tranquila de 8:00 a 9:00, y trátalo como un desayuno de mañana de mercado en lugar de una reserva para cenar.
+Este es un lugar conocido y concurrido, no un hallazgo escondido, así que la jugada inteligente es el momento, no el secretismo. Si quieres mesa sin esperar, especialmente de viernes a domingo, preséntate justo a la apertura o poco después, en esa franja tranquila de 8:00 a 9:00, y trátalo como un desayuno de mañana de mercado en lugar de una reserva para cenar (el propio Mercado Central cierra los domingos).
 
 Si solo puedes ir más tarde, cuenta con cola o con quedarte de pie en la barra, y no te sorprendas si las mesas de la terraza tienen lista de espera mientras la barra tiene taburetes libres. Pide al estilo tapas: elige dos o tres platos pequeños por persona y comparte, en lugar de pedir raciones completas para uno solo; así está pensada la carta y así sacarás el mejor partido.
 

@@ -2,7 +2,7 @@
 lang: zh
 slug: siem-reap-3-days
 sourceHash: c5246794ea7d71728f2376c0f80624e959afbe0c
-sourceText: 983e139833e633c4db414808df26d2ad7f6f164e
+sourceText: 3df95a7cb79102880cd6a886b936980d34620e34
 title: 暹粒3日行程:吴哥寺庙群、博物馆与老市场
 description: 在Srah Srang的水边看日出，探访吴哥城，再花一天逛暹粒市中心，最后前往塔布笼寺、比粒寺和女皇宫。
 quickAnswer: 第一天在Srah Srang看日出，游览吴哥城，再登上巴肯山看日落。第二天参观吴哥国家博物馆、皇家独立公园和瓦布寺，逛完老市场后去酒吧街过夜生活。第三天依次游览圣剑寺、塔布笼寺、比粒寺和女皇宫。
@@ -26,8 +26,8 @@ days:
     intro: 上午漫步圣剑寺的长廊。下午先看塔布笼寺遗迹间盘绕的树根，再登上比粒寺陡峭的台阶。记得留出坐车去女皇宫的时间，到了那里可以慢慢欣赏砂岩雕刻。
 whys:
   siem-reap-srah-srang: 站在两尊蛇神雕像之间的石台上，正好能看见太阳从水库对岸升起。黎明时分，平静的水面还映着柔和的晨光。
-  siem-reap-bayon-temple: 在水库看完日出，接着去巴戎寺的上层平台。趁中午的游客还没涌来，细看晨光勾勒出的石雕人面。
-  siem-reap-baphuon-temple: 从巴戎寺往北走约七分钟就到巴普昂寺。上去的路很陡，不过顶层平台通常比巴戎寺的上层平台清静。
+  siem-reap-bayon-temple: 在水库看完日出，接着去巴戎寺。趁中午的游客还没涌来，细看晨光勾勒出的塔上石雕人面。
+  siem-reap-baphuon-temple: 从巴戎寺往北走约七分钟就到巴普昂寺。上去的路很陡，不过顶层平台通常比巴戎寺清静。
   siem-reap-south-gate-angkor-thom: 离开吴哥城时，在南门堤道上停一停，近距离端详巨型石像的面孔。从这里可以步行去巴肯山。
   siem-reap-phnom-bakheng-temple: 登上山顶神殿，俯瞰夕阳下的吴哥全景。山顶游客不少，周末尤其拥挤。
   kep-angkor-national-museum: 花两小时了解昨天参观的寺庙背后的历史，也为明天深入吴哥古迹做些准备。上午旅游大巴还没到时，展厅里比较清静。

@@ -32,7 +32,7 @@ itinerary:
           transit: true
       - slug: los-angeles-the-getty
         slot: morning
-        why: Ride the driverless tram up the hill this morning and start with the gardens or a single pavilion before the galleries get busy. Four hours gives you time to explore both the grounds and the art.
+        why: Ride the driverless tram up the hill this morning and start with the gardens or a single pavilion before the galleries get busy. Four hours gives you time to explore both the grounds and the art. The Getty Center shuts for about a year of renovation from March 15, 2027.
         dwellMin: 240
         walkToNext:
           km: 17.6

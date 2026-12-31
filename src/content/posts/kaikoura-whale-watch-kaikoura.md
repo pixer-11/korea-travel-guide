@@ -20,45 +20,44 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:One_of_the_Whale_Watch_fleet_off_Kaikoura._-_panoramio.jpg"
 place:
-  id: "ChIJF6ZOJQtWN20RtCiTpN-KtV8"
-  name: "Whale Watch Kaikoura"
-  address: "Whaleway Station Road, Kaikōura 7340, New Zealand"
+  id: ChIJF6ZOJQtWN20RtCiTpN-KtV8
+  name: Whale Watch Kaikoura
+  address: Whaleway Station Road, Kaikōura 7340, New Zealand
   rating: 4.7
   userRatingsTotal: 4940
-  googleMapsUrl: "https://maps.google.com/?cid=6896571097531230388&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=6896571097531230388&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: -42.395919299999996
   lng: 173.6806981
-  phone: "+64 3 319 6767"
-  openingHours:
-    - "Monday: 8:30 AM – 4:30 PM"
-    - "Tuesday: 8:30 AM – 5:00 PM"
-    - "Wednesday: 8:30 AM – 5:00 PM"
-    - "Thursday: 8:30 AM – 5:00 PM"
-    - "Friday: 8:30 AM – 5:00 PM"
-    - "Saturday: 8:30 AM – 5:00 PM"
-    - "Sunday: 8:30 AM – 5:00 PM"
+  phone: +64 3 319 6767
   busyness:
     updated: '2026-12-28'
-    weekendBusy: [10, 11, 12, 13, 14]
-    venueId: 'ven_3856744b2d4e70546943745230324e5774514a4f5a36464a496843'
+    weekendBusy:
+      - 10
+      - 11
+      - 12
+      - 13
+      - 14
+    venueId: ven_3856744b2d4e70546943745230324e5774514a4f5a36464a496843
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - "kaikoura"
   - "top attraction"
-quickAnswer: "Whale Watch Kaikoura leaves from Whaleway Station Road in Kaikōura, about two and a half hours' drive north of Christchurch on State Highway 1. Its catamaran trips go out over the Kaikōura Canyon to find sperm whales, and you'll often see dusky dolphins and fur seals too. Book ahead, take a seasickness tablet before you board and keep a spare morning free in case the sea cancels your sailing."
+quickAnswer: Whale Watch Kaikoura leaves from Whaleway Station Road in Kaikōura, about two and a half hours' drive north of Christchurch on State Highway 1. Its catamaran trips go out over the Kaikōura Canyon to find sperm whales, and you'll often see dusky dolphins and fur seals too. Book ahead, take a seasickness tablet before you board and keep a spare morning free in case the sea cancels your sailing. Children under 3 are not allowed on the tour.
 faq:
-  - q: "How do I get to Whale Watch Kaikoura?"
-    a: "Drive north from Christchurch on State Highway 1, which takes about two and a half hours, or take the Coastal Pacific train. The base is the old railway station on Whaleway Station Road, Kaikōura, so the train stops almost at the door."
-  - q: "Will I definitely see a whale?"
-    a: "Your best odds are with sperm whales, because males live in the Kaikōura Canyon all year. Nothing is guaranteed, though. The terms for trips where no whale is seen are on the official booking page."
-  - q: "What if the weather is bad?"
-    a: "Trips are often cancelled because of sea conditions, sometimes on the morning itself. Book your first full day in Kaikōura so you have a second day as a backup."
-  - q: "When is the best season to go?"
-    a: "You can see sperm whales in any month. Humpbacks pass through mostly in June and July, and summer brings calmer seas but sailings that fill up faster."
-  - q: "How long does the trip take?"
-    a: "Allow about three and a half hours from check-in to coming back ashore. Most of that time is spent on the water."
+  - q: How do I get to Whale Watch Kaikoura?
+    a: Drive north from Christchurch on State Highway 1, which takes about two and a half hours, or take the Coastal Pacific train, which runs from September to April. The base is the old railway station on Whaleway Station Road, Kaikōura, so the train stops almost at the door.
+  - q: Will I definitely see a whale?
+    a: Your best odds are with sperm whales, because males live in the Kaikōura Canyon all year. Nothing is guaranteed, though. The terms for trips where no whale is seen are on the official booking page.
+  - q: What if the weather is bad?
+    a: Trips are often cancelled because of sea conditions, sometimes on the morning itself. Book your first full day in Kaikōura so you have a second day as a backup.
+  - q: When is the best season to go?
+    a: You can see sperm whales in any month. Humpbacks pass through mostly in June and July, and summer brings calmer seas but sailings that fill up faster.
+  - q: How long does the trip take?
+    a: Allow about three and a quarter hours from check-in to coming back ashore. Just over two hours of that is on the water.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## A canyon right off the beach
@@ -77,14 +76,14 @@ Sperm whales are the sure part of the trip. Everything else depends on the seaso
 - **Orca**: occasional visitors through the year
 - **Albatross and petrels**: following the boat over the canyon
 
-Plan on roughly three and a half hours for the whole trip, from check-in at the station to coming back ashore.
+Plan on roughly three and a quarter hours for the whole trip, from check-in at the station to coming back ashore.
 
 ## Booking, boarding and the swell
 
-The base is the old railway station building on Whaleway Station Road, so if you come on the Coastal Pacific train you step off almost at the door. The office is open 8:30am–5pm most days and closes at 4:30pm on Mondays. Sailing times change with the season, so check the official site for this month's schedule.
+The base is the old railway station building on Whaleway Station Road, so if you come on the Coastal Pacific train (September to April, not Christmas Day) you step off almost at the door. Standard office hours are 9am to 4:30pm, longer when tours need it, and tours run every day except Christmas Day. Sailing times change with the season, so check the official site for this month's schedule.
 
-- **Book ahead** in summer and school holidays. Departures fill up.
-- **Check in early.** Your confirmation gives the exact time; latecomers can lose their seats.
+- **Book ahead** in summer and school holidays. Departures fill up. Children under 3 are not allowed on the tour.
+- **Check in early.** The time on your booking is the departure time. Arrive 30 minutes before it, because check-in closes 5 minutes before departure.
 - **Stay seated** in the cabin while the boat is moving. The crew opens the outside decks once the boat stops near a whale.
 - **Treat seasickness before you board.** Tablets work best taken in advance, and the canyon swell can be lumpy even on calm-looking days.
 - **Layer up.** It's cold on the open water in any month.

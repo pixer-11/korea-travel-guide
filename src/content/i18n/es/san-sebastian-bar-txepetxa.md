@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: san-sebastian-bar-txepetxa
-srcHash: 'c8d8386996a2'
+srcHash: '44662f2628eb'
 title: 'Bar Txepetxa: dónde comer en San Sebastián'
 description: 'Bar Txepetxa, en Arrandegi Kalea 5, en la Parte Vieja de San Sebastián, es un bar de pintxos construido en torno a una única especialidad: las anchoas, servidas de una docena de maneras distintas.'
 quickAnswer: 'Bar Txepetxa, en Arrandegi Kalea 5, en la Parte Vieja de San Sebastián, es un bar de pintxos construido en torno a una única especialidad: las anchoas, servidas de una docena de maneras distintas. Ve temprano (a la 1pm o a las 8pm) para hacerte con un hueco en la barra, pide 3-4 pintxos de anchoa con una copa de txakoli, y calcula unos 20-30 minutos de pie en la barra: es una parada dentro de un recorrido de pintxos, no una comida para sentarse con calma.'
@@ -34,7 +34,7 @@ Los precios son moderados para la Parte Vieja: cuenta con un gasto de gama media
 
 ## Cómo llegar
 
-El Bar Txepetxa se encuentra en Arrandegi Kalea, una calle estrecha de la Parte Vieja, a pocos minutos a pie de la Plaza de la Constitución y de la basílica de Santa María del Coro. San Sebastián no tiene metro, así que se llega a pie o en autobús; si vienes desde la estación de autobuses o trenes (Estación del Norte), son aproximadamente 15-20 minutos caminando por el paseo del río Urumea hasta entrar en la trama de la Parte Vieja.
+El Bar Txepetxa se encuentra en Arrandegi Kalea, una calle estrecha de la Parte Vieja, a pocos minutos a pie de la Plaza de la Constitución y de la basílica de Santa María del Coro. El Topo, el tren tipo metro de la ciudad, tiene una estación subterránea céntrica, Kontxa-Zentroa, y los autobuses urbanos también van hacia la Parte Vieja; si vienes desde la estación de autobuses o trenes (Estación del Norte), son aproximadamente 15-20 minutos caminando por el paseo del río Urumea hasta entrar en la trama de la Parte Vieja.
 
 Los taxis y los autobuses urbanos (las líneas que van hacia la Parte Vieja/Boulevard) son la alternativa práctica si vienes de zonas más alejadas, como Gros o el barrio del Antiguo. Dado que las calles de la Parte Vieja son muy transitadas por peatones y están muy apretadas, no se recomienda ir en coche: aparca en el borde del barrio y entra caminando.
 

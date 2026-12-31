@@ -40,14 +40,14 @@ faq:
   - q: How much does the boat to Railay cost?
     a: Shared longtail boats are inexpensive and priced per person, paid in cash at the pier; chartering a private boat or traveling at night costs more. Prices can shift seasonally, so confirm current rates at the ticket booth.
   - q: How long should I spend at Railay?
-    a: A half-day covers West Railay and Phra Nang Beach, but a full day lets you add the viewpoint lagoon or a climbing session, and an overnight stay is worth it for quiet early-morning beach time.
+    a: A half-day covers West Railay and Phra Nang Beach, but a full day lets you add the viewpoint, the lagoon or a climbing session, and an overnight stay is worth it for quiet early-morning beach time.
   - q: Is Railay Beach good for non-climbers?
     a: Yes, swimming, sunbathing, and cave/lagoon walks at Phra Nang Beach don't require any climbing experience, though the viewpoint hike does involve some steep, rope-assisted scrambling.
   - q: What's the best time of year to visit?
     a: November to April (dry season) has the calmest seas and clearest water; December-February is peak season. May-October is rainier with occasional choppy boat crossings, though showers are usually brief.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-12'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -60,7 +60,7 @@ With a 4.4 rating across nearly 5,000 reviews, it's one of the most consistently
 
 There's no road access to Railay, every visitor arrives by longtail boat. The two main departure points are Ao Nang Beach and Nopparat Thara Pier, both a short tuk-tuk ride from central Ao Nang. Boats run on a shared basis once enough passengers show up (roughly 8-10 people), or you can charter one outright if you don't want to wait.
 
-The crossing takes about 15-20 minutes and drops you at either West Railay (facing Ao Nang, better for calm-water swimming) or East Railay (facing the mangroves, home to most guesthouses and the longtail pier used at low tide). Some travelers arrive via Krabi Town instead, taking a boat from Khlong Chilat pier, which is useful if you're coming straight from Krabi International Airport rather than through Ao Nang.
+The crossing takes about 15-20 minutes and drops you at either West Railay (facing Ao Nang, better for calm-water swimming) or East Railay (facing the mangroves, home to most guesthouses and the pier for boats from Krabi Town). Some travelers arrive via Krabi Town instead, taking a boat from Khlong Chilat pier, which is useful if you're coming straight from Krabi International Airport rather than through Ao Nang.
 
 Boat fares are typically paid per person in cash at a ticket booth by the pier. Expect to pay more if you charter privately or travel outside daylight hours.
 
@@ -68,7 +68,7 @@ Boat fares are typically paid per person in cash at a ticket booth by the pier. 
 
 Railay is really four connected areas. **West Railay Beach** has the postcard white sand and sunset views, backed by resorts and beach bars. **East Railay** is muddier and lined with mangroves but has the budget guesthouses, restaurants, and bars that stay lively after dark. **Phra Nang Beach**, a 10-15 minute walk south along a paved path from either side, is arguably the most beautiful stretch of sand on the peninsula and home to Phra Nang Cave, a shrine where local fishermen leave offerings for fertility and safe voyages.
 
-Above the path, a steep, rope-assisted scramble leads to the **Railay Viewpoint (Sa Phra Nang lagoon)**, a hidden pool inside the cliffs, muddy and strenuous but a favorite for photos.
+Above the path, a steep, rope-assisted scramble leads to the **Railay Viewpoint**, a favorite for photos. From the top of the trail, a separate path goes down to **Sa Phra Nang lagoon**, a hidden pool inside the cliffs; it is steep, rocky, muddy and dangerous.
 
 Rock climbing is the other main reason people come. The limestone walls around Railay and neighboring Ton Sai have hundreds of bolted routes across all difficulty levels, and multiple climbing schools along East Railay rent gear and run half-day and multi-day courses for complete beginners as well as experienced climbers chasing deep-water solo routes. Diving and snorkeling trips to nearby islands like Koh Poda and Chicken Island are also commonly booked from tour desks on East Railay.
 

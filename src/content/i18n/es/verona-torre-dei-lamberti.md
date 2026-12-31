@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: verona-torre-dei-lamberti
-srcHash: '683e1ea5df93'
+srcHash: 'c2a6b3a9c5c9'
 title: 'Torre dei Lamberti: Guía de viaje de Verona (4,5★)'
 description: 'La Torre dei Lamberti es la torre medieval más alta de Verona, justo al lado de la Piazza delle Erbe, con ascensor y escaleras hasta dos niveles de miradores sobre los tejados de terracota. 4,5★ (4.090 reseñas): qué dicen los visitantes, horarios y consejos.'
-quickAnswer: La Torre dei Lamberti es la torre medieval más alta de Verona, justo al lado de la Piazza delle Erbe, con ascensor y escaleras hasta dos niveles de miradores sobre los tejados de terracota. Ve un día entre semana entre las 10:00 y las 11:00 para encontrar la plataforma más vacía, y evita las tardes de fin de semana (de 12:00 a 19:00), que son las que más gente atraen. Reserva alrededor de una hora, incluyendo la subida y el tiempo arriba.
+quickAnswer: La Torre dei Lamberti es la torre medieval más alta de Verona, justo al lado de la Piazza delle Erbe, con ascensor y escaleras hasta dos niveles de miradores sobre los tejados de terracota. Ve un día entre semana entre las 10:00 y las 11:00 para encontrar la plataforma más vacía, y evita las tardes de fin de semana (desde las 12:00 hasta el cierre), que son las que más gente atraen. Reserva alrededor de una hora, incluyendo la subida y el tiempo arriba.
 faq:
   - q: ¿Cómo llego a la Torre dei Lamberti?
     a: Está justo al lado de la Piazza delle Erbe, en el centro histórico de Verona, a la que se puede llegar a pie desde cualquier punto del centro. Desde la estación de Porta Nuova, toma un autobús en dirección a Piazza Bra y camina por la peatonal Via Mazzini hasta llegar a la plaza.
   - q: ¿Cuál es el horario de apertura?
-    a: De lunes a viernes abre de 10:00 a 18:00; sábado y domingo abre más tarde pero cierra más tarde, de 11:00 a 19:00. Confirma el horario antes de la visita, ya que los museos y torres a veces ajustan sus horarios según la temporada.
+    a: De lunes a viernes abre de 10:00 a 18:00; sábado y domingo abre más tarde pero cierra más tarde, de 11:00 a 19:00. En invierno (del 1 de diciembre al 31 de enero en 2026–27) abre en cambio todos los días de 9:30 a 18:00, y cierra el 25 de diciembre y el 1 de enero. Confirma el horario antes de la visita, ya que los museos y torres a veces ajustan sus horarios según la temporada.
   - q: ¿Cuál es el momento más tranquilo para visitarla?
-    a: Entre semana, de 10:00 a 11:00, justo después de la apertura, es la franja más tranquila. Evita las tardes de fin de semana de 12:00 a 19:00, cuando la afluencia es máxima.
+    a: Entre semana, de 10:00 a 11:00, justo después de la apertura, es la franja más tranquila. Evita las tardes de fin de semana desde las 12:00 hasta el cierre, cuando la afluencia es máxima.
   - q: ¿Cuánto tiempo debo reservar para la visita?
     a: Entre 45 minutos y una hora, incluyendo la subida en ascensor o por las escaleras y el tiempo en la plataforma mirador de arriba.
   - q: ¿Hay ascensor o hay que subir por las escaleras?
@@ -42,12 +42,12 @@ Si miras hacia abajo, verás la geometría de la Piazza delle Erbe extendida com
 
 ## Cuándo ir
 
-La torre tiene horarios distintos según el día:
+En invierno (del 1 de diciembre al 31 de enero en 2026–27) la torre abre todos los días de 9:30 a 18:00. El resto del año, el horario depende del día:
 
 - Lunes a viernes: 10:00–18:00
 - Sábado y domingo: 11:00–19:00
 
-La afluencia aumenta de forma constante a lo largo del día. La franja más tranquila es de 10:00 a 11:00 entre semana, justo después de la apertura, antes de que lleguen los grupos turísticos. Las tardes de fin de semana, especialmente de 12:00 a 19:00, son el tramo con más gente; si puedes, visita mejor una mañana entre semana.
+La afluencia aumenta de forma constante a lo largo del día. La franja más tranquila es de 10:00 a 11:00 entre semana, justo después de la apertura, antes de que lleguen los grupos turísticos. Las tardes de fin de semana, especialmente desde las 12:00 hasta el cierre, son el tramo con más gente; si puedes, visita mejor una mañana entre semana.
 
 Calcula entre 45 minutos y una hora en total, más si tienes que esperar el ascensor en un momento de mucha afluencia.
 
@@ -55,7 +55,7 @@ Calcula entre 45 minutos y una hora en total, más si tienes que esperar el asce
 
 Este es un lugar muy conocido y muy visitado, no un rincón secreto, así que la estrategia inteligente está en elegir bien el momento, no en buscar la discreción.
 
-- Llega justo a la apertura entre semana (10:00) para encontrar las filas más cortas y las fotos más despejadas.
+- Llega justo a la apertura entre semana (10:00, o 9:30 en invierno) para encontrar las filas más cortas y las fotos más despejadas.
 - Evita por completo las primeras horas de la tarde de fin de semana si puedes cambiar tu visita a un día entre semana.
 - Compra las entradas en el lugar o por internet con antelación durante la temporada alta para saltarte la cola de taquilla; comprueba los precios actuales antes de ir, ya que pueden cambiar.
 - Usa calzado con buen agarre; los peldaños de la escalera están pulidos por siglos de uso.

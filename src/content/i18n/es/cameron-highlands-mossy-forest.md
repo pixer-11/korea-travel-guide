@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cameron-highlands-mossy-forest
-srcHash: '1398803223ba'
+srcHash: 'd62385b30293'
 title: 'Bosque Musgoso (Mossy Forest): Guía de viaje de Cameron Highlands (4.4★)'
 description: El Bosque Musgoso (Mossy Forest) se encuentra cerca de la cima del Gunung Brinchang, al que se llega por un sendero elevado que comienza junto a la carretera de la torre de telecomunicaciones sobre Brinchang. 4.4★ (4,300 reseñas). Opiniones de los visitantes, horarios y consejos.
 quickAnswer: El Bosque Musgoso (Mossy Forest) se encuentra cerca de la cima del Gunung Brinchang, al que se llega por un sendero elevado que comienza junto a la carretera de la torre de telecomunicaciones sobre Brinchang. Abre a diario de 9am a 4pm, el acceso es solo con guía autorizado o tour organizado, y hay que calcular entre 1 y 1.5 horas recorriendo la pasarela elevada. Ve lo más cerca posible de las 9am. Las nubes y la llovizna llegan rápido la mayoría de las tardes.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Necesito un guía para entrar al Bosque Musgoso?
     a: Sí. El acceso es a través de un guía forestal autorizado, casi siempre organizado mediante un tour en 4x4 reservado desde Tanah Rata o Brinchang. No existe acceso independiente a pie a la pasarela.
   - q: ¿Cuál es el horario de apertura?
-    a: Todos los días de 9:00 AM a 4:00 PM. Intenta conseguir el primer horario del tour por la mañana, ya que las nubes y la lluvia suelen aumentar durante la tarde.
+    a: Todos los días de 9:00 AM a 4:00 PM, siempre que la pasarela no esté cerrada. Los deslizamientos de tierra la cerraron en enero de 2025 y de nuevo desde finales de 2025 hasta entrado 2026, así que confírmalo con tu empresa de tours el día anterior. Intenta conseguir el primer horario del tour por la mañana, ya que las nubes y la lluvia suelen aumentar durante la tarde.
   - q: ¿Cuánto tiempo debo planear para la visita?
     a: El recorrido de la pasarela en sí toma entre 45 minutos y una hora caminando; con las paradas de tu guía, calcula entre 1 y 1.5 horas en total en el lugar, más el tiempo de trayecto para subir la montaña.
   - q: ¿Cómo llego hasta el Bosque Musgoso?
@@ -52,7 +52,7 @@ Todo el recorrido toma aproximadamente entre 45 minutos y una hora caminando, m�
 
 ## Cuándo ir
 
-El Bosque Musgoso abre a diario de 9am a 4pm, y elegir bien el horario de tu visita importa aquí más que en casi cualquier otra parada de Cameron Highlands.
+El Bosque Musgoso abre a diario de 9am a 4pm, y elegir bien el horario de tu visita importa aquí más que en casi cualquier otra parada de Cameron Highlands. Además, puede cerrar durante semanas o meses: los deslizamientos de tierra lo cerraron en enero de 2025 y de nuevo desde finales de 2025 hasta entrado 2026. Pregunta a tu empresa de tours el día anterior si la pasarela está abierta.
 
 Las nubes y la lluvia suelen aumentar hacia el final de la mañana y durante la tarde, así que un tour temprano — idealmente la primera salida del día — te da las vistas más claras y la pasarela más seca.
 
@@ -64,7 +64,7 @@ Aquí no hay realmente una temporada seca; las tierras altas son frescas y húme
 
 Reserva tu tour en 4x4 con un día de anticipación a través de tu alojamiento o un mostrador de tours en Tanah Rata o Brinchang: la mayoría de los operadores manejan horarios fijos de mañana y tarde, en lugar de admitir visitas espontáneas.
 
-El pago casi siempre se hace en efectivo, en ringgits, directamente al operador del tour o al conductor, no en una taquilla en el lugar.
+El pago casi siempre se hace en efectivo, en ringgits. El bosque cobra su propia entrada, que muchos tours en jeep no incluyen, así que pregunta antes de salir.
 
 Da propina moderada a los conductores y guías si han sido informativos; se agradece, pero no es obligatoria.
 

@@ -57,7 +57,7 @@ quickAnswer: >-
   by again after dark when the interior lighting show reshuffles the colors.
 faq:
   - q: Is there an entrance fee for the Dome of Light?
-    a: No separate ticket. It's inside the paid area of Formosa Boulevard MRT station, so you just pay the standard MRT fare (EasyCard or token) to pass through the gates and view it.
+    a: No. The dome is in the station's concourse hall, and you can walk in to see it without a ticket or an MRT ride.
   - q: What's the best time of day to visit?
     a: Weekday mid-morning to mid-afternoon is calmest, since rush-hour commuters (early morning and early evening) move through quickly and don't linger. Evenings bring more visitors specifically there for photos.
   - q: How long should I spend there?
@@ -65,10 +65,10 @@ faq:
   - q: How do I get there from the High Speed Rail station?
     a: Take the Red Line from Zuoying HSR station directly to Formosa Boulevard Station — no transfers needed since it's on the same line.
   - q: What else is nearby worth combining with this stop?
-    a: The Kaohsiung History Museum and the Wufu Road area are both within easy walking distance, and Xinxing District has plenty of night-market-style food stalls around the station exits.
+    a: The Wufu Road area is within easy walking distance, and Xinxing District has plenty of night-market-style food stalls around the station exits. The Kaohsiung Museum of History is farther west, near Yanchengpu station on the Orange Line.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-10'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
@@ -78,7 +78,7 @@ It's the largest single work of glass art of its kind in the world, built from o
 
 ## Getting there
 
-Formosa Boulevard Station is unmissable on the Kaohsiung MRT map. It's the interchange between the Red Line (R) and Orange Line (O), so almost any cross-city itinerary passes through it. The dome sits in the underground concourse (the address puts it at basement level, B1, on Zhongshan 1st Road), directly beneath the intersection of Zhongshan 1st Road and Zhongshan 2nd Road in Xinxing District.
+Formosa Boulevard Station is unmissable on the Kaohsiung MRT map. It's the interchange between the Red Line (R) and Orange Line (O), so almost any cross-city itinerary passes through it. The dome sits in the underground concourse at basement level, B1, beneath the junction of Zhongshan Road and Zhongzheng Road in Xinxing District.
 
 Exit 4 puts you closest to the main viewing area, though you'll spot the glow from several of the exits as you approach the fare gates. If you're coming from the High Speed Rail station in Zuoying, it's a straightforward ride down the Red Line to Formosa Boulevard, no transfer needed.
 
@@ -86,7 +86,7 @@ Exit 4 puts you closest to the main viewing area, though you'll spot the glow fr
 
 The dome itself takes only a few minutes to actually look at, but budget 20–30 minutes if you want to walk the full circle beneath it, read the informational panels explaining the four thematic quadrants, and watch the light change. There's a scheduled sound-and-light show that dims the concourse lighting and cycles the dome through deeper color washes. Ask any station staff or check the posted schedule near the viewing area, since show times can shift.
 
-Outside the station, the surrounding Xinxing District rewards a slower wander: this is one of Kaohsiung's older commercial cores, with night-market food stalls and small shops radiating out from the station in most directions. It's worth combining a visit with a stop at the nearby Kaohsiung History Museum or a walk down Wufu Road for people-watching before or after.
+Outside the station, the surrounding Xinxing District rewards a slower wander: this is one of Kaohsiung's older commercial cores, with night-market food stalls and small shops radiating out from the station in most directions. It's worth combining a visit with a walk down Wufu Road for people-watching, or an Orange Line ride to the Kaohsiung Museum of History near Yanchengpu station.
 
 ## When to go
 
@@ -96,6 +96,6 @@ Midweek, late morning to mid-afternoon tends to be calmer, with more people actu
 
 ## How to visit like a local
 
-Nobody swipes in specifically to see the dome, you go through the fare gates (with an EasyCard or single-journey token, tapped like any other MRT ride) and view it from inside the paid area, so factor in a token fare even if you're not planning to ride anywhere. The mistake most first-time visitors make is treating this like a quick photo-op stop: they snap one shot from directly underneath and leave, missing that the dome reads completely differently from the edges of the concourse, where you can see the whole radial composition rather than a foreshortened center.
+You don't need to ride the MRT to see the dome: walk down into the concourse hall and look up, with no token or EasyCard needed. The mistake most first-time visitors make is treating this like a quick photo-op stop: they snap one shot from directly underneath and leave, missing that the dome reads completely differently from the edges of the concourse, where you can see the whole radial composition rather than a foreshortened center.
 
 Locals passing through rarely stop for more than a glance, since this is a functioning transit hub, not a museum, so if you want an unhurried look, step to the side out of the main foot traffic rather than plant yourself in the middle of the concourse. There's no dress code, no shoes-off etiquette, nothing to book. Just time it around commuter rush if you want the floor to yourself, and look for the small brass or tile markers set into the ground nearby, which sometimes mark good symmetrical viewing spots for photos.

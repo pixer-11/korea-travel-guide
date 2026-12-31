@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: east-coast-sri-srinivasa-perumal-temple
-srcHash: 'd6886e72bb83'
+srcHash: 'f58e603d0165'
 title: 'Templo Sri Srinivasa Perumal: guía de viaje de Little India (4,8★)'
 description: 'El templo Sri Srinivasa Perumal se encuentra en Serangoon Road, en Little India, y es uno de los templos hindúes más visitados de Singapur gracias a su imponente rajagopuram de colores vivos. 4,8★ (5.719 reseñas): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: El templo Sri Srinivasa Perumal se encuentra en Serangoon Road, en Little India, y es uno de los templos hindúes más visitados de Singapur gracias a su imponente rajagopuram de colores vivos. Conviene ir entre las 6:00 y las 12:00 o entre las 18:00 y las 21:00, que es cuando abre, y hay que contar con más afluencia los fines de semana, de 8:00 a 21:00. Reserve entre 30 y 45 minutos, más si coincide con la procesión anual de Thaipusam, que arranca aquí.
 faq:
   - q: ¿Dónde está exactamente el templo Sri Srinivasa Perumal?
-    a: Se encuentra en 397 Serangoon Rd, Singapur, en el barrio de Little India, a poca distancia a pie de la estación de MRT Little India.
+    a: Se encuentra en 397 Serangoon Rd, Singapur, en el barrio de Little India, a poca distancia a pie de la estación de MRT Farrer Park.
   - q: ¿Cuál es el horario de apertura?
     a: Todos los días de 6:00 a 12:00 y de nuevo de 18:00 a 21:00. Permanece cerrado a los visitantes durante el intervalo de la tarde, entre las 12:00 y las 18:00.
   - q: ¿Cuándo hay menos afluencia?
@@ -18,17 +18,17 @@ faq:
     a: No, el acceso es gratuito, aunque cerca del santuario principal hay urnas de donativos para quienes deseen contribuir.
 ---
 
-Al subir por Serangoon Road desde la estación de MRT Little India, el templo se anuncia mucho antes de llegar a la entrada: un gopuram de cinco niveles repleto de deidades pintadas, escalonado en tonos de azul, dorado y rojo, que destaca sobre el perfil bajo de las shophouses circundantes. Fundado en 1855, está dedicado a Vishnú en su forma de Perumal, y sigue siendo uno de los templos hindúes más antiguos y activos de Singapur.
+Al recorrer Serangoon Road desde la estación de MRT Farrer Park, el templo se anuncia mucho antes de llegar a la entrada: un gopuram de cinco niveles repleto de deidades pintadas, escalonado en tonos de azul, dorado y rojo, que destaca sobre el perfil bajo de las shophouses circundantes. Fundado en 1855, está dedicado a Vishnú en su forma de Perumal, y sigue siendo uno de los templos hindúes más antiguos y activos de Singapur.
 
 ## Cómo orientarse en Serangoon Road
 
-El templo se ubica en el 397 de Serangoon Rd, a pocos minutos a pie al norte de la estación de MRT Little India (salida del lado de Race Course Road, líneas Downtown o North East). Resulta fácil combinar la visita con un paseo por el tramo cercano de tiendas de sari, puestos de guirnaldas florales y restaurantes de hoja de plátano.
+El templo se ubica en el 397 de Serangoon Rd, a pocos minutos a pie de la estación de MRT Farrer Park (línea North East). Resulta fácil combinar la visita con un paseo por el tramo cercano de tiendas de sari, puestos de guirnaldas florales y restaurantes de hoja de plátano.
 
 Busque la torre que se eleva por encima de las fachadas de dos plantas; la verá mucho antes de llegar a la puerta.
 
 ## Qué se puede ver dentro
 
-Tras el gopuram, el patio interior da paso a una sala santuario con un estilo arquitectónico mucho más antiguo y sobrio de lo que sugiere la torre. El santuario principal alberga la imagen de Perumal, flanqueada por los santuarios de sus consortes Sridevi y Bhoodevi.
+Tras el gopuram, el patio interior da paso a una sala santuario con un estilo arquitectónico mucho más antiguo y sobrio de lo que sugiere la torre. El santuario principal alberga la imagen de Perumal, flanqueada por los santuarios de sus consortes Lakshmi y Andal.
 
 Se recorre el patio descalzo: el calzado se deja en la entrada, en los estantes dispuestos para ello. Los frescos del techo y las columnas talladas merecen un recorrido pausado más que una mirada rápida, así que conviene dedicar tiempo a mirar hacia arriba y no solo alrededor.
 
@@ -54,6 +54,6 @@ Cerca del santuario principal hay urnas para donativos, por si se desea contribu
 
 ## Cómo aprovechar al máximo la visita
 
-Puede combinarse con el templo Sri Veeramakaliamman, un poco más adelante en Serangoon Road, o con el complejo de puestos de comida Tekka Centre, ideal para un desayuno del sur de la India a base de dosa o idli antes de continuar. Ambos quedan a poca distancia a pie y encajan de forma natural en la misma mañana.
+Puede combinarse con el templo Sri Veeramakaliamman, de vuelta por Serangoon Road en dirección a Little India, o con el complejo de puestos de comida Tekka Centre, ideal para un desayuno del sur de la India a base de dosa o idli antes de continuar. A ambos se puede ir caminando y encajan de forma natural en la misma mañana.
 
 Debido al horario partido, conviene organizar la jornada en torno a la franja de 12:00 a 18:00: es un buen momento para comer, comprar textiles en Campbell Lane o acercarse al cercano Indian Heritage Centre, antes de volver para la visita vespertina, cuando las lámparas ya están encendidas dentro del santuario.

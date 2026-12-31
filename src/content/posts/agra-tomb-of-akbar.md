@@ -26,23 +26,14 @@ gallery:
 place:
   id: ChIJJdQjUx94dDkRFTbTtKTpyy4
   name: Tomb of Akbar
-  address: 'Tomb of Akbar The Great Area, Sikandra, Agra, Uttar Pradesh 282007, India'
+  address: Tomb of Akbar The Great Area, Sikandra, Agra, Uttar Pradesh 282007, India
   rating: 4.4
   userRatingsTotal: 6452
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=3372045639634597397&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=3372045639634597397&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 27.220555599999997
   lng: 77.95050859999999
   phone: +91 1800 200 8335
-  openingHours:
-    - 'Monday: 6:00 AM – 6:00 PM'
-    - 'Tuesday: 6:00 AM – 6:00 PM'
-    - 'Wednesday: 6:00 AM – 6:00 PM'
-    - 'Thursday: 6:00 AM – 6:00 PM'
-    - 'Friday: 6:00 AM – 6:00 PM'
-    - 'Saturday: 6:00 AM – 6:00 PM'
-    - 'Sunday: 6:00 AM – 6:00 PM'
   busyness:
     updated: 2026-08-31T00:00:00.000Z
     weekdayQuiet:
@@ -61,44 +52,27 @@ place:
       - 16
       - 17
     venueId: ven_34797970544b7454625446526b4464343978556a51644a4a496843
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - agra
   - historic site
-quickAnswer: >-
-  The Tomb of Akbar sits in Sikandra, on the northwestern edge of Agra, about
-  10-13 km from the Taj Mahal and Agra Fort. It's open daily from 6am to 6pm,
-  and the calmest window is 7am-10am on weekdays or 7am-11am on weekends, well
-  before the 1pm-6pm weekend rush. Set aside 60-90 minutes to walk the gardens
-  and the tomb chamber itself.
+quickAnswer: The Tomb of Akbar sits in Sikandra, on the northwestern edge of Agra, about 10-13 km from the Taj Mahal and Agra Fort. It's open daily from sunrise to sunset, and the calmest window is 7am-10am on weekdays or 7am-11am on weekends, well before the 1pm-6pm weekend rush. Set aside 60-90 minutes to walk the gardens and the tomb chamber itself.
 faq:
   - q: Where exactly is the Tomb of Akbar located?
-    a: >-
-      It's in Sikandra, on the northwestern outskirts of Agra, Uttar Pradesh,
-      about 10-13 km from the Taj Mahal and Agra Fort.
+    a: It's in Sikandra, on the northwestern outskirts of Agra, Uttar Pradesh, about 10-13 km from the Taj Mahal and Agra Fort.
   - q: What are the opening hours?
-    a: >-
-      The site is open every day of the week from 6:00 AM to 6:00 PM, with no
-      weekly closure.
+    a: The site is open every day of the week from sunrise to sunset, with no weekly closure.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays it's calmest between 7am and 10am, and weekends between 7am and
-      11am. Try to avoid weekend afternoons from 1pm to 6pm, when it's busiest.
+    a: Weekdays it's calmest between 7am and 10am, and weekends between 7am and 11am. Try to avoid weekend afternoons from 1pm to 6pm, when it's busiest.
   - q: How long should I plan to spend there?
-    a: >-
-      Most visitors spend 60 to 90 minutes walking the gardens, climbing to the
-      marble terrace, and visiting the underground crypt.
+    a: Most visitors spend 60 to 90 minutes walking the gardens, climbing to the marble terrace, and visiting the underground crypt.
   - q: How do I get there without a car?
-    a: >-
-      There's no direct metro connection, so a taxi, hotel car, or app-based
-      auto-rickshaw from central Agra, roughly 25-40 minutes depending on
-      traffic, is the standard way in.
+    a: There's no direct metro connection, so a taxi, hotel car, or app-based auto-rickshaw from central Agra, roughly 25-40 minutes depending on traffic, is the standard way in.
   - q: Is it worth combining with other sites nearby?
-    a: >-
-      Yes, Mariam's Tomb, a smaller Mughal-era mausoleum, sits a short drive
-      away and pairs well with Akbar's Tomb in the same trip.
+    a: Yes, Mariam's Tomb, a smaller Mughal-era mausoleum, sits a short drive away and pairs well with Akbar's Tomb in the same trip.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-30'
+updatedDate: '2027-01-01'
 ---
 
 Most visitors to Agra spend their whole trip circling the Taj Mahal and Agra Fort, and never make it out to Sikandra. That's their loss. The Tomb of Akbar, resting place of the Mughal emperor who built the empire that made those other monuments possible, is quieter, roomier, and in some ways more architecturally curious than either.
@@ -119,7 +93,7 @@ Inside, the entrance hall is decorated with painted stucco ceilings, faded but s
 
 ## When to go and how long to spend
 
-The gate is open 6am to 6pm every day of the week, with no midweek closures to plan around. Crowd patterns here follow a clear rhythm: weekdays are quietest between 7am and 10am, weekends between 7am and 11am.
+The gate keeps daylight hours every day of the week, with no midweek closures to plan around. Crowd patterns here follow a clear rhythm: weekdays are quietest between 7am and 10am, weekends between 7am and 11am.
 
 Try to avoid arriving after 1pm on weekends, when tour groups and family outings both peak and the paths around the tomb get congested. An early visit also means softer light for photos of the sandstone gateway.
 

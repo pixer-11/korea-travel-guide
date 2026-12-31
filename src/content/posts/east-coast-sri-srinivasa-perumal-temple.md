@@ -63,41 +63,31 @@ quickAnswer: >-
   more during the annual Thaipusam procession that starts here.
 faq:
   - q: Where exactly is Sri Srinivasa Perumal Temple?
-    a: >-
-      It's at 397 Serangoon Rd, Singapore, in the Little India district, a short
-      walk from Little India MRT station.
+    a: It's at 397 Serangoon Rd, Singapore, in the Little India district, a short walk from Farrer Park MRT station.
   - q: What are the opening hours?
-    a: >-
-      Daily from 6am to 12pm and again from 6pm to 9pm. It's closed to visitors
-      in the afternoon gap between 12pm and 6pm.
+    a: Daily from 6am to 12pm and again from 6pm to 9pm. It's closed to visitors in the afternoon gap between 12pm and 6pm.
   - q: When is it least crowded?
-    a: >-
-      Weekends are busy from 8am to 9pm, so an early weekday morning right after
-      the 6am opening is your best bet for a quieter visit.
+    a: Weekends are busy from 8am to 9pm, so an early weekday morning right after the 6am opening is your best bet for a quieter visit.
   - q: How long should I spend there?
-    a: >-
-      Most visitors spend 30 to 45 minutes; allow longer if you want to study
-      the gopuram carvings or if you visit during Thaipusam.
+    a: Most visitors spend 30 to 45 minutes; allow longer if you want to study the gopuram carvings or if you visit during Thaipusam.
   - q: Is there an entrance fee?
-    a: >-
-      No, entry is free, though donation boxes are available near the main
-      shrine for those who wish to contribute.
+    a: No, entry is free, though donation boxes are available near the main shrine for those who wish to contribute.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-06'
+updatedDate: '2027-01-01'
 ---
 
-Walk up Serangoon Road from Little India MRT and the temple announces itself long before the entrance: a five-tiered gopuram crowded with painted deities, stacked in tiers of blue, gold and red against the low shophouse skyline around it. Founded in 1855, it's dedicated to Vishnu in his form as Perumal, and it remains one of the oldest and most active Hindu temples in Singapore.
+Walk along Serangoon Road from Farrer Park MRT and the temple announces itself long before the entrance: a five-tiered gopuram crowded with painted deities, stacked in tiers of blue, gold and red against the low shophouse skyline around it. Founded in 1855, it's dedicated to Vishnu in his form as Perumal, and it remains one of the oldest and most active Hindu temples in Singapore.
 
 ## Getting oriented on Serangoon Road
 
-The temple sits at 397 Serangoon Rd, a few minutes' walk north of Little India MRT (exit at Race Course Road side, Downtown or North East Line). It's easy to combine with a wander through the surrounding stretch of sari shops, garland stalls and banana-leaf restaurants.
+The temple sits at 397 Serangoon Rd, a few minutes' walk from Farrer Park MRT (North East Line). It's easy to combine with a wander through the surrounding stretch of sari shops, garland stalls and banana-leaf restaurants.
 
 Look for the tower rising above the two-storey shopfronts; you'll spot it well before you reach the gate.
 
 ## What you'll see inside
 
-Past the gopuram, the inner courtyard opens onto a shrine hall with a much older, more restrained architectural feel than the tower suggests. The main sanctum holds the image of Perumal, flanked by shrines to his consorts Sridevi and Bhoodevi.
+Past the gopuram, the inner courtyard opens onto a shrine hall with a much older, more restrained architectural feel than the tower suggests. The main sanctum holds the image of Perumal, flanked by shrines to his consorts Lakshmi and Andal.
 
 Walk the courtyard barefoot; shoes come off at the entrance and get left on the racks provided. Ceiling paintings and carved pillars reward a slow circuit rather than a quick glance, so give yourself time to look up as well as around.
 
@@ -123,6 +113,6 @@ Donation boxes are placed near the main shrine if you'd like to contribute; ther
 
 ## Making the most of the visit
 
-Pair the temple with Sri Veeramakaliamman Temple further up Serangoon Road, or the Tekka Centre hawker complex for a South Indian breakfast of dosa or idli before you go. Both are a short walk away and fit naturally into the same morning.
+Pair the temple with Sri Veeramakaliamman Temple back down Serangoon Road towards Little India, or the Tekka Centre hawker complex for a South Indian breakfast of dosa or idli before you go. Both are within walking distance and fit naturally into the same morning.
 
 Because of the split hours, plan around the 12pm to 6pm gap: it's a good window to eat, shop for textiles on Campbell Lane, or duck into the nearby Indian Heritage Centre before returning for an evening visit when the lamps are lit inside the sanctum.

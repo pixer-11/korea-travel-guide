@@ -55,36 +55,23 @@ quickAnswer: >-
   minutes, plus time to walk over to Marine Drive after.
 faq:
   - q: What are the opening hours of Ernakulam Shiva Temple?
-    a: >-
-      It's open daily in two sessions: 3:30–11:00 AM and 4:00–8:00 PM, every day
-      of the week including Sundays.
+    a: 'It''s open daily in two sessions: 3:30–11:00 AM and 4:00–8:00 PM, every day of the week including Sundays.'
   - q: Can non-Hindus enter the temple?
-    a: >-
-      The outer compound is generally open to all visitors, but entry into the
-      inner sanctum is typically restricted to Hindus, as is common at
-      traditional Kerala temples. Check with staff at the gate.
+    a: The outer compound is generally open to all visitors, but entry into the inner sanctum is typically restricted to Hindus, as is common at traditional Kerala temples. Check with staff at the gate.
   - q: How do I get to Ernakulam Shiva Temple by metro?
-    a: >-
-      The closest Kochi Metro stop is Maharaja's College station on the
-      Aluva–Petta line, about a 10-15 minute walk from the temple on Durbar Hall
-      Road.
+    a: The closest Kochi Metro stop is Maharaja's College station on the Aluva–Thrippunithura line, about a 10-15 minute walk from the temple on Durbar Hall Road.
   - q: When is it least crowded?
-    a: >-
-      The first hour after each opening, either just after 3:30 AM or right at
-      4:00 PM, tends to be calmer than late morning or after 6 PM, when the
-      evening rush builds.
+    a: The first hour after each opening, either just after 3:30 AM or right at 4:00 PM, tends to be calmer than late morning or after 6 PM, when the evening rush builds.
   - q: How long should I plan for a visit?
-    a: >-
-      Most visitors spend 30-45 minutes at the temple; you can easily combine it
-      with a walk to nearby Marine Drive or the Durbar Hall Art Gallery.
+    a: Most visitors spend 30-45 minutes at the temple; you can easily combine it with a walk to nearby Marine Drive or the Durbar Hall Art Gallery.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-18'
+updatedDate: '2027-01-01'
 ---
 
 Durbar Hall Road runs through one of Ernakulam's busiest commercial stretches, banks, textile shops, traffic, and then this temple compound appears with its whitewashed walls and sloped tiled roofline, a pocket of quiet that has nothing to do with luck and everything to do with how the place is built and run.
 
-The temple is dedicated to Shiva and follows the traditional Kerala temple layout: a square sanctum under a conical copper-clad roof, a surrounding corridor for circumambulation, and a flagstaff (kodimaram) facing the main shrine. Kerala temple architecture rarely uses the tall gopuram towers you see in Tamil Nadu; instead expect low, wide roofs designed to shed heavy monsoon rain.
+The temple is dedicated to Shiva and follows the traditional Kerala temple layout: a circular sanctum under a conical copper-clad roof, a surrounding corridor for circumambulation, and a flagstaff (kodimaram) facing the main shrine. Kerala temple architecture rarely uses the tall gopuram towers you see in Tamil Nadu; instead expect low, wide roofs designed to shed heavy monsoon rain.
 
 Non-Hindu visitors should know that entry into the inner sanctum area is generally restricted to Hindus, as is standard at most traditional Kerala temples, though the outer compound and courtyard are usually viewable. Confirm at the entrance before proceeding further in.
 
@@ -98,8 +85,8 @@ If you want fewer people around you, aim for the first hour after either opening
 
 The temple stands on Durbar Hall Road, just inland from Marine Drive, in the commercial core of Ernakulam.
 
-- Nearest landmark: Marine Drive promenade, a short walk east
-- Kochi Metro: Maharaja's College station on the Aluva–Petta line is roughly a 10-15 minute walk away
+- Nearest landmark: Marine Drive promenade, a short walk west
+- Kochi Metro: Maharaja's College station on the Aluva–Thrippunithura line is roughly a 10-15 minute walk away
 - Auto-rickshaws and cabs from anywhere in Ernakulam will know it by name
 - Parking on Durbar Hall Road itself is tight; side streets nearby are the more realistic option
 
@@ -107,6 +94,6 @@ Pair the visit with a walk along Marine Drive for the backwater views, or combin
 
 ## What to expect at the entrance
 
-Footwear comes off before the compound gates, so wear something easy to slip on and off; there's usually a shoe-stand area to leave them. Dress modestly: for men this typically means no bare chests inside sanctum areas, and for women, avoiding shorts or sleeveless tops is safer than assuming it's fine.
+Footwear comes off before the compound gates, so wear something easy to slip on and off; there's usually a shoe-stand area to leave them. Dress modestly: in most Kerala temples men are expected to come bare-chested, wearing a dhoti, and for women, avoiding shorts or sleeveless tops is safer than assuming it's fine.
 
 Given the 4.8-star rating from thousands of reviewers, this isn't an undiscovered spot, expect steady footfall most of the day, particularly evenings and on Mondays, which are traditionally significant for Shiva worship. Offerings of flowers, oil, or coconuts are sold by small vendors just outside the gate; these go toward the prasad and rituals inside, and most visitors buy something small on the way in. Photography inside the sanctum is typically discouraged or banned, so ask before raising a phone.

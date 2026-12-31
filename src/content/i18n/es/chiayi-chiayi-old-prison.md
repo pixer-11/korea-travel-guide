@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: chiayi-chiayi-old-prison
-srcHash: '441ce56efe45'
+srcHash: '56fe30491914'
 title: 'Antigua Prisión de Chiayi: guía de viaje (4.3★)'
 description: En la calle Weixin, dentro del Distrito Este de la ciudad de Chiayi, se levanta una cárcel de la época japonesa que se terminó en 1922 y se convirtió en museo en 2011. Con 4.3★ (6,590 reseñas), aquí encontrará lo que opinan los visitantes, además de horarios y consejos.
 quickAnswer: La Antigua Prisión de Chiayi (Chiayi Old Prison) se encuentra en la calle Weixin (Weixin Road), en el Distrito Este de la ciudad de Chiayi. Esta cárcel de la época japonesa se terminó en 1922 y en 2011 se convirtió en museo. Abre de martes a domingo, de 9am a 5pm, y cierra los lunes. Conviene reservarle entre 1 y 2 horas y completar la visita con la Aldea Hinoki (Hinoki Village), que queda a pocos pasos.
 faq:
   - q: ¿Abre la Antigua Prisión de Chiayi los lunes?
-    a: No, los lunes permanece cerrada. De martes a domingo abre de 9am a 5pm.
+    a: No, los lunes permanece cerrada. De martes a domingo abre de 9am a 5pm, pero también cierra en Año Nuevo Lunar, el Día de Barrido de Tumbas, el Festival del Bote del Dragón y el Festival del Medio Otoño.
   - q: ¿Cuánto tiempo conviene dedicar a la Antigua Prisión de Chiayi?
     a: Reserve entre 1 y 2 horas para el interior, según la visita. Si después quiere acercarse a las antiguas residencias del personal, a la Aldea Hinoki y a la estación Beimen, todas cercanas, sume una o dos horas más.
   - q: ¿Hay visitas guiadas en inglés?
@@ -65,7 +65,7 @@ Las calles de los alrededores son llanas y tranquilas, con casas bajas a ambos l
 
 ## Cuándo ir, de martes a domingo
 
-Solo hay una regla que recordar: **los lunes está cerrada.** El resto de la semana abre de 9am a 5pm, con el mismo horario los fines de semana que los días laborables.
+La regla principal que conviene recordar: **los lunes está cerrada.** De martes a domingo abre de 9am a 5pm, con el mismo horario los fines de semana, pero también cierra en Año Nuevo Lunar, el Día de Barrido de Tumbas, el Festival del Bote del Dragón y el Festival del Medio Otoño.
 
 Calcule entre 1 y 2 horas en el interior, según la visita y el tiempo que pase en el núcleo central. Si llega después de las 3:30pm, apenas tendrá margen para un recorrido completo antes del cierre de las 5pm.
 

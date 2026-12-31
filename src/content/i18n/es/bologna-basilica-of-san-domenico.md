@@ -1,24 +1,24 @@
 ---
 lang: es
 slug: bologna-basilica-of-san-domenico
-srcHash: 'c92d5ff68d13'
+srcHash: 'c1de4d9e3b9e'
 title: 'Basílica de San Domenico: Guía de viaje de Bolonia'
 description: La Basílica de San Domenico se encuentra a 12 minutos a pie al sur de la Piazza Maggiore, en el barrio universitario cerca de las antiguas murallas de Bolonia.
-quickAnswer: La Basílica de San Domenico se encuentra a 12 minutos a pie al sur de la Piazza Maggiore, en el barrio universitario cerca de las antiguas murallas de Bolonia. Abre de 7:30 a 13:00 y de 15:30 a 20:00; los fines de semana está más tranquila de 8:00 a 10:00 y de 19:00 a 20:00, mientras que entre semana la previsión no marca ninguna franja tranquila — las franjas que conviene evitar son de 16:00 a 18:00 todos los días y de 9:00 a 13:00 entre semana, cuando los grupos turísticos se concentran alrededor del Arca di San Domenico. Calcula entre 45 minutos y una hora, y la entrada es gratuita.
+quickAnswer: La Basílica de San Domenico se encuentra a 12 minutos a pie al sur de la Piazza Maggiore, en el barrio universitario cerca de las antiguas murallas de Bolonia. Abre de 7:00 a 13:00 y de 15:30 a 20:00 entre semana, de 7:15 a 13:00 y de 15:30 a 19:30 los sábados, y de 7:55 a 12:30 y de 15:30 a 19:00 los domingos y festivos; los fines de semana está más tranquila de 8:00 a 10:00, y los sábados también desde las 19:00 hasta el cierre, mientras que entre semana no hay ninguna franja claramente tranquila; las franjas que conviene evitar son de 16:00 a 18:00 todos los días y de 9:00 a 13:00 entre semana, cuando los grupos turísticos se concentran alrededor del Arca di San Domenico. Calcula entre 45 minutos y una hora, y la entrada es gratuita.
 faq:
   - q: ¿Cómo llego a la Basílica de San Domenico?
     a: 'Está a unos 12–15 minutos a pie hacia el sur desde la Piazza Maggiore por Via Garibaldi, o a 20–25 minutos a pie desde la estación de Bologna Centrale atravesando el centro histórico. No hace falta coche: la zona está en gran parte peatonalizada.'
   - q: ¿Cuánto cuesta visitarla?
     a: La entrada a la basílica en sí es gratuita. Las alcancías de donativos cerca de las capillas son habituales pero opcionales.
   - q: ¿Cuál es el mejor momento para visitarla sin aglomeraciones?
-    a: En su horario habitual, de 7:30 a 13:00 y de nuevo de 15:30 a 20:00, la iglesia está más tranquila de 8:00 a 10:00 y de 19:00 a 20:00 los fines de semana; entre semana la previsión no marca ninguna franja tranquila y de 9:00 a 13:00 hay más gente. Procura evitar de 16:00 a 18:00 cualquier día, cuando los grupos turísticos tienden a concentrarse alrededor del Arca di San Domenico.
+    a: La iglesia está más tranquila de 8:00 a 10:00 los fines de semana, y los sábados también desde las 19:00 hasta que cierra a las 19:30; entre semana no hay ninguna franja claramente tranquila y de 9:00 a 13:00 hay más gente. Procura evitar de 16:00 a 18:00 cualquier día, cuando los grupos turísticos tienden a concentrarse alrededor del Arca di San Domenico.
   - q: ¿Cuánto tiempo debería dedicarle?
     a: Entre 45 minutos y una hora es suficiente para ver el Arca di San Domenico, el ángel de Michelangelo y algunas capillas laterales sin prisas.
   - q: ¿Cuál es lo principal que hay que ver dentro?
     a: El Arca di San Domenico, el sepulcro-relicario de Santo Domingo, esculpido por Nicola Pisano, Nicolò dell'Arca y un joven Michelangelo, quien talló un ángel arrodillado en el lado derecho hacia 1494.
 ---
 
-Se viene a San Domenico por los huesos de un santo y el cincel de un genio, y uno acaba paseando por ocho siglos de historia de Bolonia casi sin darse cuenta. La basílica se encuentra en el extremo sur del centro histórico, en una plaza que se siente varios grados más tranquila que el bullicio estudiantil de la Piazza Maggiore o de Via Zamboni: una plaza amplia y soleada, con una elegancia algo desgastada, rodeada de edificios porticados y con dos curiosas columnas que sostienen estatuas de la Virgen y de San Domenico, erigidas siglos atrás como marcadores de la peste.
+Se viene a San Domenico por los huesos de un santo y el cincel de un genio, y uno acaba paseando por ocho siglos de historia de Bolonia casi sin darse cuenta. La basílica se encuentra en el extremo sur del centro histórico, en una plaza que se siente varios grados más tranquila que el bullicio estudiantil de la Piazza Maggiore o de Via Zamboni: una plaza amplia y soleada, con una elegancia algo desgastada, rodeada de edificios porticados y con dos curiosas columnas que sostienen estatuas de la Virgen y de San Domenico, erigidas siglos atrás, la de la Virgen para señalar el final de una peste.
 
 La fachada es engañosamente sencilla: ladrillo, de estructura románica, remodelada a lo largo de los siglos de modo que la línea del tejado y el portal resultan más sobrios que el derroche de arte que espera en el interior. Al cruzar las puertas, los ojos tardan un instante en adaptarse al interior en penumbra y fresco: un silencio que aún conserva esta iglesia en activo, con incienso y piedra antigua en el aire, y pasos que resuenan sobre un suelo pulido por siglos de pisadas.
 
@@ -28,7 +28,7 @@ Santo Domingo, fundador de la orden dominica, murió en Bolonia en 1221, y sus r
 
 Su ángel se encuentra en el lado derecho del arca; es más pequeño y contenido que sus obras romanas posteriores, pero se reconoce inconfundiblemente su mano.
 
-Más allá del sepulcro, la iglesia alberga una serie de capillas laterales repletas de pinturas, sillería coral con intrincadas taraceas de madera en la zona de la sacristía, y un campanario que lleva siglos ligeramente inclinado, una más entre las varias torres torcidas repartidas por Bolonia junto a las famosas Asinelli y Garisenda.
+Más allá del sepulcro, la iglesia alberga una serie de capillas laterales repletas de pinturas, sillería coral con intrincadas taraceas de madera detrás del altar mayor, y un campanario que lleva siglos ligeramente inclinado, una más entre las varias torres torcidas repartidas por Bolonia junto a las famosas Asinelli y Garisenda.
 
 ## Cómo llegar
 
@@ -42,9 +42,9 @@ Calcula entre 45 minutos y una hora: tiempo suficiente para rodear con calma el 
 
 ## Cuándo ir
 
-Los patrones de afluencia aquí son más favorables los fines de semana, cuando las horas más tranquilas van de las 8:00 a las 10:00 y de las 19:00 a las 20:00. Entre semana la previsión no marca ninguna franja tranquila, así que conviene llegar a la apertura de las 7:30, antes de la franja concurrida de las 9:00 a las 13:00.
+Los patrones de afluencia aquí son más favorables los fines de semana, cuando las horas más tranquilas van de las 8:00 a las 10:00, y los sábados también desde las 19:00 hasta el cierre. Entre semana no hay ninguna franja claramente tranquila, así que conviene llegar a la apertura de las 7:00, antes de la franja concurrida de las 9:00 a las 13:00.
 
-La franja a tener en cuenta es de las 16:00 a las 18:00 cualquier día, cuando los grupos en autocar y los excursionistas de un día tienden a concentrarse alrededor del sepulcro. Llega entre las 8:00 y las 10:00 o después de las 19:00 un fin de semana y es muy probable que tengas el Arca casi para ti solo.
+La franja a tener en cuenta es de las 16:00 a las 18:00 cualquier día, cuando los grupos en autocar y los excursionistas de un día tienden a concentrarse alrededor del sepulcro. Llega entre las 8:00 y las 10:00 un fin de semana, o después de las 19:00 un sábado, y es muy probable que tengas el Arca casi para ti solo.
 
 ## Cómo visitarla como un local
 

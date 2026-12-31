@@ -61,7 +61,7 @@ tags:
 quickAnswer: Ayasofya is a Turkish restaurant at 51 Bussorah St, on the pedestrianized heritage street leading up to Masjid Sultan in Kampong Glam. It's best for a sit-down lunch or dinner of grilled meats (kebabs, Adana, Turkish pide) rather than a quick bite, and with a 4.8 rating from over 4,500 reviews, it draws steady crowds. Go right at opening or mid-afternoon to skip the wait. Budget a moderate, mid-range spend and plan for 45–75 minutes to eat properly.
 faq:
   - q: How do I get to Ayasofya Turkish Restaurant without a car?
-    a: Take the MRT to Bugis Station (East-West or Downtown Line), use Exit C or D, and walk about 8–10 minutes north into Kampong Glam. Bussorah Street is pedestrian-only, so you'll finish the trip on foot regardless of how you arrive.
+    a: Take the MRT to Bugis Station (East-West or Downtown Line), use Exit C or D, and walk about 8–10 minutes northeast into Kampong Glam. Bussorah Street is pedestrian-only, so you'll finish the trip on foot regardless of how you arrive.
   - q: Is Ayasofya expensive?
     a: It sits at a mid-range price level for Singapore dining, not a cheap hawker meal, but not fine dining either. Expect to pay a moderate amount for shared grill plates, pide, and drinks.
   - q: What's the best time to visit to avoid crowds?
@@ -71,7 +71,7 @@ faq:
   - q: What else is worth seeing near the restaurant?
     a: Masjid Sultan is a two-minute walk to the end of Bussorah Street, the Malay Heritage Centre is 5–10 minutes away, and Arab Street's textile and basket shops are just around the corner.
 aiGenerated: true
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Why Ayasofya belongs on your Kampong Glam list
@@ -82,13 +82,13 @@ It specializes in Turkish staples: charcoal-grilled meats, pide (Turkish flatbre
 
 ## Getting there
 
-The nearest MRT station is Bugis, served by the East-West Line (Green) and Downtown Line (Blue). Exit at Bugis and take Exit C or D, then walk roughly 8–10 minutes north through Arab Street and North Bridge Road into Kampong Glam. Alternatively, Nicoll Highway MRT (Circle Line) is a similar walking distance from the other side. Bussorah Street itself is pedestrianized, so once you're on it, there's no car traffic to navigate, just foot traffic, especially in the evenings.
+The nearest MRT station is Bugis, served by the East-West Line (Green) and Downtown Line (Blue). Exit at Bugis and take Exit C or D, then walk roughly 8–10 minutes northeast through Arab Street and North Bridge Road into Kampong Glam. Alternatively, Nicoll Highway MRT (Circle Line) is a similar walking distance from the other side. Bussorah Street itself is pedestrianized, so once you're on it, there's no car traffic to navigate, just foot traffic, especially in the evenings.
 
 If you're coming from elsewhere in the city, taxis and ride-hail apps can drop you at the corner of Baghdad Street or North Bridge Road, since Bussorah Street doesn't allow vehicle drop-off directly outside the restaurant.
 
 ## What to see and eat nearby
 
-Before or after your meal, walk the full length of Bussorah Street to Masjid Sultan, Singapore's largest mosque, completed in its current form in 1928. A few doors down from Ayasofya you'll find shops selling perfumes, oils, and textiles that give the street its old trading-post character. Around the corner on Arab Street, look for fabric shops and rattan/basket sellers that have operated there for decades.
+Before or after your meal, walk the full length of Bussorah Street to Masjid Sultan, Singapore's largest mosque, completed in its current form in 1932. A few doors down from Ayasofya you'll find shops selling perfumes, oils, and textiles that give the street its old trading-post character. Around the corner on Arab Street, look for fabric shops and rattan/basket sellers that have operated there for decades.
 
 The Malay Heritage Centre, set in the former Istana Kampong Glam, is a 5–10 minute walk and worth 30–45 minutes if you want context on the district's history as a royal and trading enclave.
 

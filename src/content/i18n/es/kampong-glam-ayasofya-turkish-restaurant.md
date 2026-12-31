@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: kampong-glam-ayasofya-turkish-restaurant
-srcHash: '4de93e9ae397'
+srcHash: 'a9879c9d521c'
 title: 'Restaurante turco Ayasofya: dónde comer en Kampong Glam'
 description: Ayasofya es un restaurante turco ubicado en 51 Bussorah St, en la calle histórica peatonal que conduce hasta la Masjid Sultan, en Kampong Glam.
 quickAnswer: Ayasofya es un restaurante turco ubicado en 51 Bussorah St, en la calle histórica peatonal que conduce hasta la Masjid Sultan, en Kampong Glam. Conviene ir pensando en un almuerzo o una cena sentados, con carnes a la parrilla (kebabs, Adana, pide turco), más que en un bocado rápido, y como tiene una calificación de 4.8 con más de 4,500 reseñas, suele haber bastante afluencia de público, así que conviene llegar justo a la apertura o a media tarde para evitar la espera. Hay que contar con un gasto moderado, de nivel medio, y reservar entre 45 y 75 minutos para comer con calma.
 faq:
   - q: ¿Cómo llego al restaurante turco Ayasofya sin auto?
-    a: Toma el MRT hasta la estación Bugis (línea East-West o Downtown), sal por la Salida C o D y camina unos 8-10 minutos hacia el norte, entrando en Kampong Glam. Bussorah Street es peatonal, así que sea cual sea tu medio de transporte, terminarás el trayecto a pie.
+    a: Toma el MRT hasta la estación Bugis (línea East-West o Downtown), sal por la Salida C o D y camina unos 8-10 minutos hacia el noreste, entrando en Kampong Glam. Bussorah Street es peatonal, así que sea cual sea tu medio de transporte, terminarás el trayecto a pie.
   - q: ¿Es caro Ayasofya?
     a: 'Se ubica en un nivel de precio medio para lo que es comer en Singapur: no es una comida económica de hawker, pero tampoco alta cocina. Puedes esperar pagar un monto moderado por platos de parrilla para compartir, pide y bebidas.'
   - q: ¿Cuál es el mejor horario para visitar y evitar las multitudes?
@@ -26,7 +26,7 @@ Se especializa en platos típicos turcos: carnes a la parrilla con carbón, pide
 
 ## Cómo llegar
 
-La estación de MRT más cercana es Bugis, servida por la línea East-West (verde) y la línea Downtown (azul). Baja en Bugis, toma la Salida C o D y camina unos 8-10 minutos hacia el norte, atravesando Arab Street y North Bridge Road, hasta llegar a Kampong Glam. También puedes usar la estación Nicoll Highway (línea Circle), que queda a una distancia similar caminando desde el otro lado.
+La estación de MRT más cercana es Bugis, servida por la línea East-West (verde) y la línea Downtown (azul). Baja en Bugis, toma la Salida C o D y camina unos 8-10 minutos hacia el noreste, atravesando Arab Street y North Bridge Road, hasta llegar a Kampong Glam. También puedes usar la estación Nicoll Highway (línea Circle), que queda a una distancia similar caminando desde el otro lado.
 
 Bussorah Street en sí es peatonal, así que una vez que estés en ella no tendrás que lidiar con tráfico de autos, solo con el flujo de gente, especialmente por las noches.
 
@@ -34,7 +34,7 @@ Si vienes de otra parte de la ciudad, los taxis y las aplicaciones de transporte
 
 ## Qué ver y comer cerca
 
-Antes o después de comer, camina todo el largo de Bussorah Street hasta la Masjid Sultan, la mezquita más grande de Singapur, que tomó su forma actual en 1928. A pocas puertas de Ayasofya encontrarás tiendas de perfumes, aceites y textiles que le dan a la calle su carácter de antiguo puesto comercial. A la vuelta de la esquina, en Arab Street, busca las tiendas de telas y los vendedores de ratán y canastas que llevan décadas operando ahí.
+Antes o después de comer, camina todo el largo de Bussorah Street hasta la Masjid Sultan, la mezquita más grande de Singapur, que tomó su forma actual en 1932. A pocas puertas de Ayasofya encontrarás tiendas de perfumes, aceites y textiles que le dan a la calle su carácter de antiguo puesto comercial. A la vuelta de la esquina, en Arab Street, busca las tiendas de telas y los vendedores de ratán y canastas que llevan décadas operando ahí.
 
 El Malay Heritage Centre, instalado en la antigua Istana Kampong Glam, queda a 5-10 minutos caminando y vale la pena dedicarle entre 30 y 45 minutos si quieres entender el contexto histórico del distrito como enclave real y comercial.
 

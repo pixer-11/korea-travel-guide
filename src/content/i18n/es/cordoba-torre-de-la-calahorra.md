@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: cordoba-torre-de-la-calahorra
-srcHash: '786bc7af6b62'
+srcHash: '59a3da6d6290'
 title: 'Torre de la Calahorra: Guía de viaje de Córdoba (4,5★)'
 description: 'La Torre de la Calahorra es la torre-puerta fortificada de origen musulmán que vigila el extremo sur del Puente Romano de Córdoba, y hoy alberga un pequeño museo sobre Al-Ándalus y una azotea con las mejores vistas de la Mezquita de la ciudad. 4,5★ (4.703 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: La Torre de la Calahorra es la torre-puerta fortificada de origen musulmán que vigila el extremo sur del Puente Romano de Córdoba, y hoy alberga un pequeño museo sobre Al-Ándalus y una azotea con las mejores vistas de la Mezquita de la ciudad. Calcule entre 45 y 60 minutos para la visita. Abre todos los días de 10:00 a 14:00 y de 16:30 a 20:30; el momento con menos gente es entre las 19:00 y las 20:00, así que lo mejor es acudir en la última hora antes del cierre.
+quickAnswer: La Torre de la Calahorra es la torre-puerta fortificada de origen musulmán que vigila el extremo sur del Puente Romano de Córdoba, y hoy alberga un pequeño museo sobre Al-Ándalus y una azotea con las mejores vistas de la Mezquita de la ciudad. Calcule entre 45 y 60 minutos para la visita. El horario cambia según la temporada y solo hay cierre al mediodía de junio a septiembre, así que consúltelo y procure ir a última hora del día; en verano, el momento con menos gente es entre las 19:00 y las 20:00.
 faq:
   - q: ¿Cuánto tiempo debería dedicar a la Torre de la Calahorra?
     a: La mayoría de los visitantes dedica entre 45 y 60 minutos, incluyendo las salas del museo, la maqueta de la Alhambra y la terraza de la azotea.
   - q: ¿Cuál es el horario de apertura?
-    a: Abre todos los días de 10:00 a 14:00 y de 16:30 a 20:30, con el mismo horario los siete días de la semana. Hay un cierre al mediodía entre las 14:00 y las 16:30.
+    a: 'Depende de la temporada: de 10:00 a 18:00 de noviembre a febrero, de 10:00 a 19:00 de marzo a mayo y en octubre, y de 10:00 a 14:00 y de 16:30 a 20:30 de junio a septiembre.'
   - q: ¿Cuál es el mejor momento para visitarla con menos gente?
-    a: Tanto entre semana como los fines de semana, el momento más tranquilo es entre las 19:00 y las 20:00, la última hora antes del cierre. Los fines de semana hay más afluencia entre las 10:00 y las 19:00.
+    a: De junio a septiembre, tanto entre semana como los fines de semana, el momento más tranquilo es entre las 19:00 y las 20:00; en los demás meses, la torre ya ha cerrado a esa hora. Los fines de semana hay más afluencia entre las 10:00 y las 19:00.
   - q: ¿Cómo se llega a la torre?
     a: 'Cruzando el Puente Romano desde el lado de la Mezquita: son unos 10-15 minutos a pie desde el casco antiguo. No hay estación de metro cerca, así que lo habitual es ir andando o tomar un taxi corto.'
   - q: ¿Merece la pena si ya he visto la Alhambra?
@@ -44,12 +44,12 @@ Córdoba no tiene metro, así que lo normal es ir caminando o tomar un taxi cort
 
 ## Cuándo ir
 
-La torre mantiene el mismo horario todos los días: de 10:00 a 14:00 y de 16:30 a 20:30. Hay un cierre al mediodía, así que conviene no presentarse a las 15:00 esperando poder entrar.
+El horario sigue las temporadas: de 10:00 a 18:00 de noviembre a febrero, de 10:00 a 19:00 de marzo a mayo y en octubre, y de 10:00 a 14:00 y de 16:30 a 20:30 de junio a septiembre. En esos meses de verano, conviene no presentarse a las 15:00 esperando poder entrar.
 
-Los fines de semana hay más afluencia entre las 10:00 y las 19:00, con mayor concentración de gente en el puente y en las galerías de la planta baja. Para disfrutar la azotea prácticamente en solitario, lo mejor es acudir en la última hora antes del cierre.
+Los fines de semana hay más afluencia entre las 10:00 y las 19:00, con mayor concentración de gente en el puente y en las galerías de la planta baja. Para disfrutar la azotea prácticamente en solitario, lo mejor es acudir entre las 19:00 y las 20:00 en los meses de verano.
 
-- Menos concurrido entre semana: de 19:00 a 20:00
-- Menos concurrido en fin de semana: de 19:00 a 20:00
+- Menos concurrido entre semana (de junio a septiembre): de 19:00 a 20:00
+- Menos concurrido en fin de semana (de junio a septiembre): de 19:00 a 20:00
 - Más concurrido en fin de semana: de 10:00 a 19:00
 
 Visitar por la tarde-noche también significa disfrutar de una luz más suave para fotografiar el puente y la catedral, que es en realidad el principal aliciente de la subida.
@@ -58,7 +58,7 @@ Visitar por la tarde-noche también significa disfrutar de una luz más suave pa
 
 Se trata de una parada muy conocida en cualquier itinerario por Córdoba, no de un descubrimiento oculto, así que conviene organizar la visita en torno a las multitudes en lugar de esperar evitarlas por completo.
 
-- Acuda en el tramo de 19:00 a 20:00, la última hora de apertura, cuando baja la afluencia tanto entre semana como en fin de semana
+- De junio a septiembre, acuda en el tramo de 19:00 a 20:00, cuando baja la afluencia tanto entre semana como en fin de semana
 - Utilice la audioguía incluida: las salas con figuras de cera tienen muy poco texto expuesto y se entienden mucho mejor con la narración
 - Lleve calzado plano, ya que la escalera de caracol es estrecha, irregular y no cuenta con ascensor
 - Cruce el Puente Romano con calma de camino a la torre: forma parte de la experiencia, no es solo el trayecto de acceso

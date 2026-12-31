@@ -2,7 +2,7 @@
 lang: es
 slug: bali-3-days
 sourceHash: 5a92c70c79df281bd66091e4d4b810cf1eb1b432
-sourceText: a9f1030ddffedf5569941ba318ca2f3d2e04f5c9
+sourceText: 904e28fcb89bd558b210a3a2a347988e75623fd5
 title: 'Itinerario de 3 días por Bali: Templos, Mercados y Jardines de las Tierras Altas'
 description: Tome el brunch cerca de Seminyak, recorra Denpasar y visite las fuentes sagradas de Tampaksiring. Dedique el último día a las tierras altas de Bedugul antes de bajar a Tanah Lot para ver la puesta de sol.
 quickAnswer: El primer día, después del brunch cerca de Seminyak, pasee por Renon y cene en Bingin. El segundo, visite Tirta Empul temprano, almuerce comida callejera india en Peliatan y recorra el mercado de Badung por la tarde. El tercero, empiece por el jardín botánico, visite Secret Garden Village y vea la puesta de sol en Tanah Lot.
@@ -16,7 +16,7 @@ faq:
   - q: ¿Cuánto tiempo necesito para visitar los jardines de los alrededores de Bedugul?
     a: Reserve dos horas y media para Secret Garden Village el tercer día. Dedique las dos horas de la mañana en el jardín botánico a las colecciones de plantas. Si quiere hacer el circuito de cuerdas entre los árboles, necesitará más tiempo.
   - q: ¿Me conviene llevar un sarong a Tirta Empul?
-    a: Sí, si tiene uno, llévelo. También puede alquilarlo en el templo.
+    a: No hace falta. El sarong y la faja son obligatorios, pero puede conseguir ambos en la entrada.
 days:
   - label: Brunch cerca de Seminyak, paseo por Renon y cena en Bingin
     intro: Tome el brunch entre las plantas del café de Jl. Petitenget, cerca de Seminyak. Por la tarde, vaya hacia el interior hasta Renon, en Denpasar. Vea los dioramas del monumento y dé una vuelta por el césped. Después, vuelva hacia la costa para cenar en Bingin, en Uluwatu.
@@ -32,7 +32,7 @@ whys:
   bali-chai-of-the-tiger-indian-street-food: Para almorzar en Tebesaya, pruebe el chaat o un kathi roll con una taza de masala chai. Lleve algo de efectivo por si acaso.
   bali-badung-market: Después de almorzar, recorra las plantas de este mercado junto al río antes de que los pasillos se llenen al caer la tarde.
   bali-bali-botanical-garden: Dedique dos horas a recorrer las colecciones de plantas en el frescor de las tierras altas. Si va temprano entre semana, se adelantará a los autobuses turísticos.
-  bali-secret-garden-village: De bajada desde Bedugul, dedique la tarde a pasear por los jardines y conocer la historia y la artesanía balinesas.
+  bali-secret-garden-village: De bajada desde Bedugul, dedique la tarde a pasear por los jardines y a ver el museo de productos de belleza y hierbas y las demostraciones del café.
   bali-tanah-lot: Recorra los senderos del acantilado y curiosee entre los puestos antes del atardecer. Después, mire hacia el mar para ver cómo cambia la luz sobre el templo del siglo XVI en su islote rocoso.
 rainWhys: {}
 ---

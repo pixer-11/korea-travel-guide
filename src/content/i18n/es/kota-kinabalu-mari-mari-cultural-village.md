@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: kota-kinabalu-mari-mari-cultural-village
-srcHash: '7ce00705f47f'
+srcHash: '137e78761f30'
 title: 'Mari Mari Cultural Village: Guía de viaje de Kota Kinabalu'
 description: Mari Mari Cultural Village, a unos 25 minutos tierra adentro desde el centro de Kota Kinabalu, en Inanam, es un tour guiado de medio día por cinco poblados étnicos reconstruidos.
-quickAnswer: 'Mari Mari Cultural Village, a unos 25 minutos tierra adentro desde el centro de Kota Kinabalu, en Inanam, es un tour guiado de medio día por cinco longhouses (casas comunales) étnicas reconstruidas (Kadazan-Dusun, Bajau, Murut, Lundayu, Rungus), con demostraciones de encendido de fuego, tatuajes y cerbatana, una sesión de cocina y un cierre con danza tribal. Con una calificación de 4.7 sobre casi 4,000 reseñas, es la forma más popular en la ciudad de tener una introducción condensada y sensorial a las culturas indígenas de Sabah: reserva el horario de la mañana o de la tarde con antelación, ya que opera con salidas fijas e incluye recogida en el hotel. Calcula entre tres y cuatro horas en total, incluido el transporte, y usa calzado cerrado, ya que los senderos del poblado son de tierra y tablones de madera a través de terreno de selva.'
+quickAnswer: 'Mari Mari Cultural Village, a unos 25 minutos tierra adentro desde el centro de Kota Kinabalu, en Inanam, es un tour guiado de medio día por cinco longhouses (casas comunales) étnicas reconstruidas (Kadazan-Dusun, Bajau, Murut, Lundayeh, Rungus), con demostraciones de encendido de fuego, tatuajes y cerbatana, una sesión de cocina y un cierre con danza tribal. Con una calificación de 4.7 sobre casi 4,000 reseñas, es la forma más popular en la ciudad de tener una introducción condensada y sensorial a las culturas indígenas de Sabah: reserva el horario de la mañana o de la tarde con antelación, ya que opera con salidas fijas e incluye recogida en el hotel. Calcula entre tres y cuatro horas en total, incluido el transporte, y usa calzado cerrado, ya que los senderos del poblado son de tierra y tablones de madera a través de terreno de selva.'
 faq:
   - q: ¿Cómo llego a Mari Mari Cultural Village desde la ciudad de Kota Kinabalu?
     a: Está a unos 25 minutos en auto, en Inanam. Casi todos los visitantes llegan mediante un tour reservado que incluye recogida y regreso al hotel, ya que el transporte público no llega directamente hasta allí y el tramo final del camino no está pavimentado.
@@ -28,7 +28,7 @@ Es turístico en el sentido de que todo el mundo en KK lo conoce —4.7 estrella
 
 El poblado se encuentra junto a Jalan Kionsom, en Inanam, a unos 25 minutos en auto desde el centro de Kota Kinabalu. No hay una ruta de autobús público que llegue directamente hasta allí, y el sitio tampoco está realmente pensado para llegar por cuenta propia: casi todos llegan mediante el paquete de tour estándar, que incluye recogida y regreso al hotel en la ciudad de KK y en Tanjung Aru.
 
-Si vas por tu cuenta al volante, el último tramo es un camino irregular y sin pavimentar, por lo que un sedán de alquiler puede tener dificultades después de la lluvia; es más sencillo recurrir a un conductor de Grab o taxi que conozca el desvío.
+Si vas por tu cuenta al volante, el último tramo es un camino irregular y sin pavimentar, por lo que un sedán de alquiler puede tener dificultades después de la lluvia; si en cambio usas Grab, organiza el regreso con antelación, porque desde el poblado no hay servicio de Grab.
 
 ## Qué ver y hacer
 
@@ -40,7 +40,7 @@ La visita termina con una actuación de danza tribal en un salón central, donde
 
 ## Cuándo ir
 
-Las mañanas suelen ser más cómodas en cuanto a temperatura, ya que el calor y la humedad del interior de Sabah aumentan a lo largo del día y buena parte del recorrido es a la intemperie. Las dos sesiones estándar son un tour matutino y un tour vespertino con cena; el horario de la tarde implica terminar cuando la luz se suaviza, lo cual vale la pena para fotografiar los techos de paja contra el dosel de la selva.
+Las mañanas suelen ser más cómodas en cuanto a temperatura, ya que el calor y la humedad del interior de Sabah aumentan a lo largo del día y buena parte del recorrido es a la intemperie. Las dos sesiones estándar son un tour matutino y un tour vespertino, cada uno con una comida (almuerzo o high tea); el horario de la tarde implica terminar cuando la luz se suaviza, lo cual vale la pena para fotografiar los techos de paja contra el dosel de la selva.
 
 Elijas el horario que elijas, esta no es una atracción a la que se pueda llegar de improviso: los tours operan en ventanas de salida fijas, así que reserva tu lugar (y el horario de recogida en el hotel) con uno o dos días de anticipación, más si visitas durante las vacaciones escolares malasias.
 

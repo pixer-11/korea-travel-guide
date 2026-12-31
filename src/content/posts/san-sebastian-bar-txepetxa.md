@@ -55,7 +55,7 @@ faq:
   - q: What's the best time to visit?
     a: Arrive right at opening for lunch (around 1pm) or dinner (around 8pm) to beat the crowds, since it fills up quickly with locals and visitors alike.
 aiGenerated: true
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 ## Why Bar Txepetxa matters
 
@@ -73,7 +73,7 @@ Prices are moderate for the Old Town. Expect a mid-range tab, not a bargain-base
 
 ## Getting there
 
-Bar Txepetxa sits on Arrandegi Kalea, a narrow street in the Parte Vieja (Old Town), a few minutes' walk from Plaza de la Constitución and the Santa María del Coro basilica. There's no metro system in San Sebastián, so arrival is on foot or by bus; if coming from the bus or train station (Estación del Norte), it's roughly a 15-20 minute walk along the Urumea riverfront and into the Old Town grid.
+Bar Txepetxa sits on Arrandegi Kalea, a narrow street in the Parte Vieja (Old Town), a few minutes' walk from Plaza de la Constitución and the Santa María del Coro basilica. The Topo, the city's metro-style railway, has a central underground station, Kontxa-Zentroa, and city buses also run toward the Old Town; if coming from the bus or train station (Estación del Norte), it's roughly a 15-20 minute walk along the Urumea riverfront and into the Old Town grid.
 
 Taxis and city buses (lines running toward Parte Vieja/Boulevard) are the practical alternative if you're coming from further out, such as Gros or the Antiguo district. Because streets in the Old Town are pedestrian-heavy and tightly packed, driving in isn't recommended, park at the edge of the district and walk in.
 

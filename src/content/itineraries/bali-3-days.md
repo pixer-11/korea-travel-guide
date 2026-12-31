@@ -17,7 +17,7 @@ faq:
   - q: How much time should I allow for the gardens near Bedugul?
     a: Give Secret Garden Village two and a half hours on day three. The morning's two hours at the botanical garden are for the plant collections. You'll need extra time for the treetop ropes course.
   - q: Should I bring a sarong to Tirta Empul?
-    a: Yes, bring one if you have it. You can also hire one at the temple.
+    a: You don't have to. A sarong and sash are required, but you can get both at the entrance.
 itinerary:
   - label: Brunch near Seminyak, a walk in Renon and dinner in Bingin
     intro: Have brunch among the plants at the café on Jl. Petitenget near Seminyak. In the afternoon, head inland to Renon in Denpasar to see the dioramas inside the monument and walk around the lawn. Head back towards the coast for dinner in Bingin, Uluwatu.
@@ -82,7 +82,7 @@ itinerary:
           transit: true
       - slug: bali-secret-garden-village
         slot: afternoon
-        why: On the way down from Bedugul, take the afternoon to explore the gardens and learn about Balinese history and crafts.
+        why: On the way down from Bedugul, take the afternoon to explore the gardens, the museum of beauty and herbal products and the coffee demonstrations.
         dwellMin: 150
         walkToNext:
           km: 39

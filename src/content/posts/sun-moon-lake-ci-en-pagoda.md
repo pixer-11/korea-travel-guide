@@ -44,7 +44,7 @@ place:
 tags:
   - sun moon lake
   - hidden gem
-quickAnswer: Ci'en Pagoda sits on Sun Moon Lake's southern shore, a nine-story octagonal tower built in 1971 that Chiang Kai-shek commissioned in memory of his mother. Open daily 9am–4:30pm, it's a steep but short climb rewarded with the best panoramic lake view around. Arrive early or late in the opening window to beat tour-bus crowds. Budget 45–75 minutes including the trail up.
+quickAnswer: Ci'en Pagoda sits on Sun Moon Lake's southern shore, a nine-story octagonal tower built in 1971 that Chiang Kai-shek commissioned in memory of his mother. Open daily 9am–4:30pm, it's an easy, shaded walk of about 700 meters and then the tower stairs, rewarded with the best panoramic lake view around. Arrive early or late in the opening window to beat tour-bus crowds. Budget 45–75 minutes including the trail up.
 faq:
   - q: How long should I spend at Ci'en Pagoda?
     a: Plan for 45–75 minutes total, including the 15–20 minute uphill walk, the climb through all nine stories, and time at the top viewing platform.
@@ -53,12 +53,12 @@ faq:
   - q: When is the quietest time to visit?
     a: Aim for right at 9:00am opening or the final hour before 4:30pm closing. Mid-morning to early afternoon tends to bring the heaviest tour-bus traffic.
   - q: How do I get to Ci'en Pagoda without a car?
-    a: Take the Sun Moon Lake round-the-lake shuttle bus to the Ci'en Pagoda stop, or cycle the lakeside path from Shuishe village, which also passes Xuanguang Temple.
+    a: Take the Sun Moon Lake round-the-lake shuttle bus to the Ci'en Pagoda stop, or cycle the round-the-lake road from Shuishe village, which also passes Xuanguang Temple.
   - q: Is there anything else to see nearby?
-    a: Yes, Xuanguang Temple is a short walk downhill with lake views and food stalls, and Xuanzang Temple further along houses relics of the Tang dynasty monk Xuanzang.
+    a: Yes. Xuanzang Temple, which houses relics of the Tang dynasty monk Xuanzang, comes first, and from there the Qinglong Trail leads down to Xuanguang Temple, with lake views and food stalls.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-22'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
@@ -66,23 +66,23 @@ You come for one thing: the view from the top tier, where Sun Moon Lake spreads 
 
 ## Getting there
 
-Ci'en Pagoda sits in Yuchi Township, on the lake's south side, away from the main Shuishe village cluster. Most visitors reach it by the lake's round-the-lake shuttle bus, getting off at the Ci'en Pagoda stop, or by bike along the lakeside path that connects to Xuanguang Temple.
+Ci'en Pagoda sits in Yuchi Township, on the lake's south side, away from the main Shuishe village cluster. Most visitors reach it by the lake's round-the-lake shuttle bus, getting off at the Ci'en Pagoda stop, or by bike along the round-the-lake road, which also passes Xuanguang Temple.
 
-If you're driving or scootering, there's parking near the base, but the final approach is on foot. Boats also stop nearby at the Xuanzang Temple pier, a scenic, if slightly longer, way in.
+If you're driving or scootering, there's parking near the base, but the final approach is on foot. Boats stop at the Xuanguang Temple pier, and from there the Qinglong Trail climbs to Xuanzang Temple near the pagoda, a scenic, if longer, way in.
 
 ## The climb and the view
 
-From the entrance, a paved path winds uphill through forest before reaching the pagoda's base. It's roughly 15–20 minutes of steady climbing, not technical but genuinely steep in places.
+From the entrance, a paved path winds uphill through forest before reaching the pagoda's base. It's about 700 meters on a wide, shaded stone path, a gentle walk of roughly 15–20 minutes.
 
 Inside, a spiral staircase takes you up through all nine levels. Each floor has small window openings that frame slices of the lake below, but the real payoff is the open-air top platform.
 
-From there, the water curves away in both directions, ringed by green hills and, on clear days, cut through with the shifting light that gives Sun Moon Lake its name. Bring water. There's little shade on the final stretch, and the stairwell inside the pagoda can feel close and warm in summer.
+From there, the water curves away in both directions, ringed by green hills and, on clear days, cut through with the shifting light that gives Sun Moon Lake its name. Bring water. Trees shade the path, but the stairwell inside the pagoda can feel close and warm in summer.
 
 ## What else to see nearby
 
-The pagoda connects to a hiking trail that links several of the lake's southern shore landmarks. Xuanguang Temple sits a short walk downhill, with its own smaller lake-view terrace and food stalls just outside.
+The pagoda connects to a hiking trail that links several of the lake's southern shore landmarks. Xuanzang Temple, which houses relics associated with the famous Tang dynasty monk, is the nearer of the two temples below.
 
-Further along, Xuanzang Temple houses relics associated with the famous Tang dynasty monk. Many visitors string these three sites together as a half-day loop, mixing walking with a stretch of the shuttle bus or bike path.
+Further down by the water, at the far end of the Qinglong Trail, Xuanguang Temple has its own smaller lake-view terrace and food stalls just outside. Many visitors string these three sites together as a half-day loop, mixing walking with a stretch by shuttle bus or bike.
 
 ## When to go
 
@@ -95,8 +95,8 @@ Arriving close to opening, or after 3pm, gives you a real chance at having the t
 This is a well-known stop on every Sun Moon Lake itinerary, so the smart move isn't finding a secret entrance. It's timing your visit around everyone else's.
 
 - Go right at 9:00am opening or in the last hour before 4:30pm close, when tour buses have moved on.
-- Wear real shoes; the uphill path and interior stairs are steep enough that sandals become a liability.
-- Skip the shuttle bus queue at midday and cycle or walk the lakeside path instead. It's flatter and quieter than it looks on the map.
+- Wear real shoes; the interior stairs are steep enough that sandals become a liability.
+- Skip the shuttle bus queue at midday and cycle the round-the-lake road instead, keeping an eye on the traffic.
 - Combine the visit with Xuanguang Temple's food stalls rather than eating near the pagoda itself, since options at the top are limited.
 - Carry small NT$ cash for snack stalls along the trail; card acceptance is inconsistent at these smaller vendors.
 

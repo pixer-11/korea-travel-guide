@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: kanchanaburi-hellfire-pass-interpretive-centre
-srcHash: '72ee2e70e9e2'
+srcHash: '6f3215246123'
 title: 'Centro de Interpretación de Hellfire Pass: Guía de viaje de Kanchanaburi'
-description: 'El Centro de Interpretación de Hellfire Pass, a unos 80 km al noroeste de la ciudad de Kanchanaburi, en el distrito de Sai Yok, abre todos los días de 9:00 a 16:00 y la entrada es gratuita (se aceptan donativos). 4,7★ (5.492 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: 'El Centro de Interpretación de Hellfire Pass, a unos 80 km al noroeste de la ciudad de Kanchanaburi, en el distrito de Sai Yok, abre todos los días de 9:00 a 16:00 y la entrada es gratuita (se aceptan donativos). Reserve al menos dos horas: 45 minutos para el museo y, además, una caminata hasta el propio desfiladero, que es la parte más impactante. Llegue lo antes posible después de las 9:00, ya que el sendero no tiene sombra alguna y el calor se vuelve muy intenso hacia el mediodía.'
+description: 'El Centro de Interpretación de Hellfire Pass, a unos 80 km al noroeste de la ciudad de Kanchanaburi, en el distrito de Sai Yok, abre todos los días de 9:00 a 16:00, salvo algunos festivos y tres semanas de mayo, y la entrada es gratuita (se aceptan donativos). 4,7★ (5.492 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: 'El Centro de Interpretación de Hellfire Pass, a unos 80 km al noroeste de la ciudad de Kanchanaburi, en el distrito de Sai Yok, abre todos los días de 9:00 a 16:00, salvo algunos festivos y tres semanas de mayo, y la entrada es gratuita (se aceptan donativos). Reserve al menos dos horas: 45 minutos para el museo y, además, una caminata hasta el propio desfiladero, que es la parte más impactante. Llegue lo antes posible después de las 9:00, ya que el sendero no tiene sombra alguna y el calor se vuelve muy intenso hacia el mediodía.'
 faq:
   - q: ¿Cuánto cuesta visitar Hellfire Pass?
     a: La entrada es gratuita, aunque el sitio depende de los donativos para mantener el museo y el sendero, por lo que se agradece una pequeña contribución en efectivo en la caja destinada a ello.
@@ -13,22 +13,22 @@ faq:
   - q: ¿Cuál es el mejor momento del día para visitarlo?
     a: Conviene llegar justo cuando abre, a las 9:00. El sendero no tiene sombra y el corte en la roca se vuelve incómodamente caluroso avanzada la mañana; en general, noviembre y febrero son los meses con un clima más suave para la visita.
   - q: ¿Cómo se llega a Hellfire Pass desde la ciudad de Kanchanaburi?
-    a: El trayecto es de unos 80 km y 90 minutos por carretera a través de la Ruta 323. No hay autobús público directo, así que la mayoría de los visitantes opta por un coche de alquiler, un taxi o Grab, o un tour guiado de un día que también incluye el puente sobre el río Kwai.
+    a: El trayecto es de unos 80 km y alrededor de una hora en coche por la Ruta 323. Los autobuses públicos en dirección a Thong Pha Phum o Sangkhla Buri paran en la entrada (de 1,5 a 2 horas), aunque también se puede ir en coche de alquiler, en taxi o Grab, o en un tour guiado de un día que incluye el puente sobre el río Kwai.
   - q: ¿Es Hellfire Pass adecuado para niños o personas con movilidad reducida?
-    a: El museo en sí es plano y accesible, pero el sendero hacia el desfiladero incluye una escalera empinada y un terreno irregular y rocoso, por lo que no es apto para sillas de ruedas y puede resultar difícil para niños pequeños debido al calor.
+    a: El museo en sí es plano y accesible, pero el sendero hacia el desfiladero incluye una escalera empinada y un terreno irregular y rocoso, y puede resultar difícil para niños pequeños debido al calor. El centro ofrece un carrito de golf gratuito hasta el desfiladero para personas mayores y visitantes con limitaciones físicas o problemas de salud; pregunte en recepción.
 ---
 
-El cambio de temperatura se percibe antes de entender por qué ocurre. Al bajar la larga escalera situada detrás del museo, la selva se cierra a ambos lados y el aire se vuelve denso e inmóvil. Entonces aparecen las paredes de roca —verticales, talladas a mano, de hasta doce metros de altura en algunos tramos— y uno se encuentra, sin más, dentro del propio Hellfire Pass.
+El cambio de temperatura se percibe antes de entender por qué ocurre. Al bajar la larga escalera situada detrás del museo, la selva se cierra a ambos lados y el aire se vuelve denso e inmóvil. Entonces aparecen las paredes de roca —verticales, talladas a mano, de hasta 25 metros de altura— y uno se encuentra, sin más, dentro del propio Hellfire Pass.
 
 ## Por qué este lugar impresiona de otra manera
 
 No se trata de una recreación. Es el corte original, excavado en piedra caliza maciza por prisioneros de guerra aliados y trabajadores asiáticos que construyeron el ferrocarril Tailandia-Birmania en 1943.
 
-Las condiciones de trabajo fueron las que le dieron su nombre: turnos nocturnos iluminados con lámparas de carburo y hogueras, hombres reducidos a siluetas esqueléticas recortadas contra las llamas. Miles murieron aquí a causa del cólera, el hambre y el agotamiento. La roca todavía conserva las marcas de taladro y cincel dejadas por herramientas manuales, no por máquinas.
+Las condiciones de trabajo fueron las que le dieron su nombre: turnos nocturnos iluminados con lámparas de carburo y hogueras, hombres reducidos a siluetas esqueléticas recortadas contra las llamas. Aquí murieron hombres de cólera, hambre, agotamiento y palizas, y el ferrocarril en su conjunto costó unas 102.000 vidas. La roca todavía conserva las marcas de taladro y cincel, en su mayoría del trabajo manual, aunque algunas cuadrillas usaron martillos neumáticos accionados por compresor.
 
 ## Cómo llegar desde Kanchanaburi
 
-El Centro de Interpretación se encuentra en 207 Tambon Tha Sao, a unos 80 km de la ciudad de Kanchanaburi, aproximadamente 90 minutos por carretera siguiendo la Ruta 323.
+El Centro de Interpretación se encuentra en 207 Tambon Tha Sao, a unos 80 km de la ciudad de Kanchanaburi, aproximadamente una hora en coche siguiendo la Ruta 323.
 
 La mayoría de los visitantes organiza el desplazamiento de alguna de estas maneras:
 
@@ -36,15 +36,15 @@ La mayoría de los visitantes organiza el desplazamiento de alguna de estas mane
 - Taxi privado o Grab desde Kanchanaburi (la más sencilla, sin preocuparse por la ruta)
 - Tour guiado de un día que incluye también el puente sobre el río Kwai y la cascada de Sai Yok Noi
 
-No existe un autobús público directo hasta el sitio, así que lo más práctico es unirse a un tour o contratar un conductor para toda la jornada.
+También se puede tomar un autobús público desde la terminal de autobuses de Kanchanaburi en dirección a Thong Pha Phum o Sangkhla Buri, que para en la puerta principal de la base militar donde se encuentra el centro.
 
 ## Qué ver y hacer
 
 Conviene empezar por el museo. Es compacto pero está lleno de contenido: mediante fotografías, testimonios orales y herramientas rescatadas, explica cómo se construyó el llamado "ferrocarril de la muerte" y por qué tantos no sobrevivieron a su construcción.
 
-En el mostrador se puede recoger la audioguía gratuita, narrada en parte por supervivientes del ferrocarril, que transforma el sendero de un simple camino de grava calurosa en una experiencia realmente conmovedora.
+Recoja la audioguía gratuita antes de las 15:00, dejando un documento de identidad como depósito. Narrada en parte por supervivientes del ferrocarril, transforma el sendero de un simple camino de grava calurosa en una experiencia realmente conmovedora.
 
-Después toca descender hasta el propio desfiladero. El sendero principal recorre unos 4 km de ida y vuelta sobre el antiguo trazado de las vías, pasando por varios cortes menores antes de llegar a Hellfire Pass propiamente dicho. La mayoría de los visitantes recorre el circuito más corto hasta el corte principal y de regreso, que toma entre 45 y 60 minutos.
+Después toca descender hasta el propio desfiladero. El sendero corto recorre unos 500 metros desde el centro hasta Hellfire Pass y lleva entre 45 y 60 minutos contando la vuelta; es la ruta más popular. Un sendero más largo sigue el antiguo ferrocarril hasta Hintok Road, a 2,6 km del centro (5,2 km ida y vuelta, unas 3 horas), pasando por cortes menores. Recoja una radio de seguridad gratuita antes de emprenderlo.
 
 Preste atención a:
 - Las marcas de taladro y cincel que aún se ven en la pared rocosa
@@ -53,7 +53,7 @@ Preste atención a:
 
 ## Cuándo ir
 
-El centro abre todos los días de 9:00 a 16:00, y en ningún punto del sendero hay sombra: la roca irradia calor desde media mañana.
+El centro abre de 9:00 a 16:00. Cierra por mantenimiento durante tres semanas en mayo (del 3 al 23 de mayo en 2027), y también el 1 de enero, del 13 al 15 de abril, el 5 de diciembre, del 24 al 27 de diciembre y el 31 de diciembre. En ningún punto del sendero hay sombra, y la roca irradia calor desde media mañana.
 
 Conviene llegar lo más cerca posible de la hora de apertura, sobre todo entre noviembre y febrero, cuando las temperaturas son más suaves. Abril y mayo resultan agobiantes; si esa es la única fecha posible, hay que ir justo después de las 9:00 y llevar más agua de la que parezca necesaria.
 

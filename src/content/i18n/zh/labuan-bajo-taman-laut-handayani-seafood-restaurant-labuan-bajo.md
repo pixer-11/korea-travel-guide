@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: labuan-bajo-taman-laut-handayani-seafood-restaurant-labuan-bajo
-srcHash: '10ac9c4ab0a8'
+srcHash: '4a888c3761ad'
 title: Taman Laut Handayani 海鲜餐厅：在拉布安巴焦吃什么
 description: Taman Laut Handayani 是位于 Jl. Ande Bole 的一家滨港大型海鲜餐厅。
 quickAnswer: Taman Laut Handayani 是位于拉布安巴焦（Labuan Bajo）市中心 Jl. Ande Bole 上的一家滨港大型海鲜餐厅，以现挑现烤的新鲜海产和眺望海湾的日落景观而闻名。这里是一家人气很旺、价位适中的餐厅（4.6 星，超过 5,700 条评价）。建议开门时段就去，或在晚餐高峰前提早前往以避免排队，用餐（包括挑选与等待烹饪）预计需要一小时到 90 分钟。
@@ -9,7 +9,7 @@ faq:
   - q: 在 Taman Laut Handayani 用餐大概要花多少钱？
     a: 以拉布安巴焦的标准来看价位适中（4 档中的第 2 档），但海鲜通常按重量以市价出售，所以账单金额取决于你点了什么、点了多少。烹饪前请务必向店员确认每公斤的价格。
   - q: 需要提前预订吗？
-    a: 对于这类休闲海鲜餐厅来说，正式预订并不是常规做法，但鉴于其人气很高、评价超过 5,700 条，建议在晚上 6:30 之前到达，或在 7-8 点的用餐高峰过后再去，这样更容易不用久等就能有位子。
+    a: 预订并非强制要求，但建议预订，团体尤其如此，可以通过 WhatsApp 询问。在晚上 6:30 之前到达，或在 7-8 点的用餐高峰过后再去，也更容易不用久等就能有位子。
   - q: 从拉布安巴焦市中心怎么过去？
     a: 餐厅位于 Jl. Ande Bole，从大多数滨港酒店步行（10-20 分钟）即可到达，或者从镇上任何地方打摩的（ojek）/出租车也很快。从科莫多机场（Komodo Airport）过去车程约 10 分钟。
   - q: 应该预留多长时间？

@@ -2,7 +2,7 @@
 lang: es
 slug: tokyo-5-days
 sourceHash: 11bd99edd6b67748b9a97f4d6a025b7e13294ec1
-sourceText: ceeaadd1ca3bf9bbb7b089001a0ff8d8e04531af
+sourceText: e9660ac834339bb0162bf847a33054200acc832f
 title: 'Itinerario de 5 días por Tokio: templos, torres, jardines y cafés escondidos'
 description: Contemple Tokio desde sus torres, pasee por Asakusa y pruebe la comida de los puestos de Tsukiji antes de dedicar una tarde al arte digital en Toyosu. En Shinjuku, pase la tarde junto a los estanques de Shinjuku Gyoen y la noche en los pequeños bares de Golden-Gai. El último día, tome un café en Sangenjaya, curiosee entre los libros de Daikanyama y vaya a pie a Ebisu a tomar una copa.
 quickAnswer: El primer día, visite Zojo-ji y la Torre de Tokio antes de ir a Shibuya. El segundo, camine desde el Tokyo Skytree hasta Sensō-ji y vaya en transporte público al mercado Ameyoko. El tercero, camine por la mañana desde los Jardines Hamarikyu hasta el Mercado Exterior de Tsukiji y pase la tarde en teamLab Planets. El cuarto, dedique la mañana a Meiji Jingu y al Parque Yoyogi, la tarde a Shinjuku Gyoen y la noche a Shinjuku Golden-Gai. El último día, tome un café en Sangenjaya, explore la librería de Daikanyama y camine hasta Ebisu para tomar una copa.
@@ -19,7 +19,7 @@ faq:
     a: No. El primer día irá de Minato a Shibuya. El cuarto pasará la mañana en Shibuya y la tarde y la noche en Shinjuku.
 days:
   - label: Zojo-ji, la Torre de Tokio y una noche en Tomigaya
-    intro: Por la mañana, visite Zojo-ji, donde la Torre de Tokio se alza tras la puerta de madera Sanmon. Por la tarde, camine hasta la torre para contemplar la ciudad y tome el transporte público hasta el cruce de Shibuya. Desde el cruce hay 19 minutos a pie hasta Tomigaya, donde puede tomar un café o un cóctel por la noche en un café-bar de estilo nórdico.
+    intro: Por la mañana, visite Zojo-ji, el templo que está junto a la Torre de Tokio. Por la tarde, camine hasta la torre para contemplar la ciudad y tome el transporte público hasta el cruce de Shibuya. Desde el cruce hay 19 minutos a pie hasta Tomigaya, donde puede tomar un café o un cóctel por la noche en un café-bar de estilo nórdico.
   - label: Skytree, Sensō-ji y los callejones del mercado
     intro: Por la mañana, contemple Tokio desde el Skytree. Desde allí hay 24 minutos a pie hasta Sensō-ji, en Asakusa. Por la tarde, eche un vistazo a las tiendas de Nakamise-dori de camino al salón principal del templo. Al anochecer, vaya en transporte público al mercado Ameyoko y explore los callejones entre Ueno y Okachimachi.
   - label: Jardines junto a la bahía, Tsukiji y arte digital
@@ -29,10 +29,10 @@ days:
   - label: Del café matutino en Sangenjaya a una copa en Ebisu
     intro: Empiece la mañana sin prisas en Samaa, un pequeño café indonesio-japonés de Sangenjaya. Por la tarde, curiosee entre los libros de Tsutaya Books Daikanyama y camine hasta Ebisu. Por la noche, pruebe una copa preparada con plantas silvestres japonesas en Bar Satoyama Spirits Tokyo.
 whys:
-  tokyo-zojo-ji: Vaya temprano por la mañana para fotografiar la puerta de madera Sanmon con la Torre de Tokio al fondo antes de que llegue la multitud. Calcule 45 minutos para recorrer el recinto del templo y ver las hileras de estatuas de Jizo.
-  tokyo-tokyo-tower: La torre que vio detrás de la puerta de Zojo-ji queda a cinco minutos a pie del templo. Por la tarde, suba al Main Deck o al Top Deck para contemplar Tokio antes de ir a Shibuya.
+  tokyo-zojo-ji: Vaya temprano por la mañana, antes de que llegue la multitud, para ver el pabellón principal con la Torre de Tokio al lado. La puerta de madera Sanmon está cubierta por obras de restauración hasta noviembre de 2032. Calcule 45 minutos para recorrer el recinto del templo y ver las hileras de estatuas de Jizo.
+  tokyo-tokyo-tower: La torre que vio desde Zojo-ji queda a cinco minutos a pie del templo. Por la tarde, suba al Main Deck o al Top Deck para contemplar Tokio antes de ir a Shibuya.
   tokyo-shibuya-crossing: Después de ver Tokio desde las alturas, súmese al ir y venir de los peatones frente a la salida Hachiko de la estación de Shibuya. Con media hora por la tarde tendrá tiempo de cruzar varias veces y hacer fotos.
-  tokyo-fuglen-tokyo: Desde el cruce de Shibuya hay 19 minutos a pie hasta Fuglen Tokyo. Por la noche, tome asiento entre los muebles escandinavos de los años sesenta y pida un café o un cóctel.
+  tokyo-fuglen-tokyo: Desde el cruce de Shibuya hay 19 minutos a pie hasta Fuglen Tokyo. Por la noche, tome asiento entre los muebles noruegos de los años cuarenta a setenta y pida un café o un cóctel.
   tokyo-tokyo-skytree: Reserve por internet una entrada para la mañana y contemple Tokio desde el Tembo Deck, a 350 metros de altura, o la Tembo Galleria, a 450 metros. Los fines de semana empieza a llegar más gente hacia el mediodía.
   tokyo-senso-ji: Desde el Skytree, camine hasta Asakusa y siga por Nakamise-dori hacia el salón principal de Sensō-ji. Si reserva casi dos horas por la tarde, tendrá tiempo de ver también la Pagoda de Cinco Pisos.
   tokyo-ameyoko-market: Al anochecer, adéntrese en los callejones entre las estaciones de Ueno y Okachimachi. Entre los puestos de marisco y aperitivos secos encontrará también tiendas de zapatillas y de excedentes militares.

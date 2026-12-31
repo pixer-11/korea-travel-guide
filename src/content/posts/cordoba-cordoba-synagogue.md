@@ -58,47 +58,30 @@ place:
 tags:
   - cordoba
   - old quarter
-quickAnswer: >-
-  The Córdoba Synagogue sits at Calle Judíos 20 in Córdoba's Judería (the old
-  Jewish quarter), a few minutes' walk from the Mezquita-Catedral. It is the
-  only medieval synagogue left in Andalusia, and 20 to 30 minutes covers it. It
-  opens 9am to 3pm Tuesday to Sunday and is closed Mondays; weekends are busiest
-  from 11am to 3pm, so come at 9am.
+quickAnswer: The Córdoba Synagogue sits at Calle Judíos 20 in Córdoba's Judería (the old Jewish quarter), a few minutes' walk from the Mezquita-Catedral. It is one of only two medieval synagogues known in Andalusia, and 20 to 30 minutes covers it. It opens 9am to 3pm Tuesday to Sunday and is closed Mondays; weekends are busiest from 11am to 3pm, so come at 9am.
 faq:
   - q: When is the quietest time to visit the Córdoba Synagogue?
-    a: >-
-      Weekends are busiest from 11am to 3pm, so avoid that window. The best time
-      is 9am opening, ideally on a weekday from Tuesday to Friday.
+    a: Weekends are busiest from 11am to 3pm, so avoid that window. The best time is 9am opening, ideally on a weekday from Tuesday to Friday.
   - q: Is the Córdoba Synagogue open on Mondays?
-    a: >-
-      No. It is closed all day Monday. From Tuesday to Sunday it opens 9am to
-      3pm.
+    a: Usually not. It is closed on Mondays unless the day is a public holiday or the eve of one. From Tuesday to Sunday it opens 9am to 3pm.
   - q: How long do I need there?
-    a: >-
-      About 20 to 30 minutes. It is one courtyard, one prayer hall and a women's
-      gallery, but the stucco rewards slow reading.
+    a: About 20 to 30 minutes. It is one courtyard, one prayer hall and a women's gallery, but the stucco rewards slow reading.
   - q: How do I get there from the Mezquita?
-    a: >-
-      Walk northwest through the Judería lanes towards the Puerta de Almodóvar,
-      a few minutes on foot. The synagogue is at Calle Judíos 20, near the
-      Maimonides statue in Plaza de Tiberíades.
+    a: Walk northwest through the Judería lanes towards the Puerta de Almodóvar, a few minutes on foot. The synagogue is at Calle Judíos 20, near the Maimonides statue in Plaza de Tiberíades.
   - q: What else is nearby?
-    a: >-
-      Casa de Sefarad is across the lane. The Zoco Municipal craft courtyard,
-      the Maimonides statue, the Puerta de Almodóvar and the city walls are all
-      within a few minutes' walk.
+    a: Casa de Sefarad is across the lane. The Zoco Municipal craft courtyard, the Maimonides statue, the Puerta de Almodóvar and the city walls are all within a few minutes' walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-29'
+updatedDate: '2027-01-01'
 ---
 
 ## A plaster room from 1315
 
 The building is small. A narrow door on Calle Judíos opens onto a little courtyard, and past that is one prayer hall, almost square. A women's gallery runs above it. Every wall is covered in carved stucco: vine and geometric patterns set in bands of Hebrew script, which quote the Psalms and give the building's own dedication.
 
-That inscription dates the room to 1314–1315 and names its founder, Isaac Moheb. It is the only medieval synagogue still standing in Andalusia. The only other ones in Spain are the two in Toledo.
+That inscription dates the room to 1314–1315 and names its founder, Isaac Moheb. It is one of two medieval synagogues known to survive in Andalusia; the other, identified in 2023, is in Utrera. Toledo has two more.
 
-Its later uses kept it standing. After the Jews were expelled in 1492, the room served as a hospital for rabies patients. After that it became a chapel for the shoemakers' guild. Workers found the stucco under later plaster in the 1880s, and Spain declared it a national monument in 1885.
+Its later uses kept it standing. After the Jews were expelled in 1492, the room served as a hospital for rabies patients. After that it became a chapel for the shoemakers' guild. It was rediscovered during works in 1876, and Spain declared it a national monument in 1885.
 
 ## Finding Calle Judíos
 
@@ -115,7 +98,7 @@ Old-town lanes are too narrow for cars. Leave the car in a car park outside the 
 
 ## Timing the one small room
 
-It keeps short hours, and the room fills quickly. It opens 9am to 3pm, Tuesday to Sunday, and is **closed all day Monday**. That catches out a lot of people who plan a Monday in Córdoba. There are no afternoon or evening openings, so fit it into your morning.
+It keeps short hours, and the room fills quickly. It opens 9am to 3pm, Tuesday to Sunday, and is **closed on Mondays** except public holidays and the days before them. That catches out a lot of people who plan a Monday in Córdoba. There are no afternoon or evening openings, so fit it into your morning. It also shuts on 1 and 6 January, 1 May and 24, 25 and 31 December.
 
 On weekends it is busiest from 11am until closing at 3pm, and by then a queue often reaches out along the lane. Come at 9am opening, before the day-trippers arrive. A Tuesday to Friday morning is the easiest option.
 
@@ -123,7 +106,7 @@ Plan on 20 to 30 minutes. Most of that is standing still and reading the walls, 
 
 ## Reading the walls properly
 
-How you enter is set by the building's size. Only a small group fits inside at once, so staff usually hold visitors at the courtyard until space frees up. Wait there instead of pushing into the doorway. Entry details, including any current charge, are posted at the door and on the official Junta de Andalucía site.
+How you enter is set by the building's size. Only a small group fits inside at once, so staff usually hold visitors at the courtyard until space frees up. Wait there instead of pushing into the doorway. Groups of more than six people need to book ahead, through the official Junta de Andalucía site.
 
 Inside, look up before you look around. The best stucco runs high on the east wall around the niche where the Torah scrolls were kept, and along the gallery above. Stand in the middle of the hall to take in all four walls, then move close to see how the Hebrew letters are cut into the pattern.
 

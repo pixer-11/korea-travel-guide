@@ -59,18 +59,19 @@ tags:
   - "local restaurant"
 quickAnswer: "Honetsukidori Ikkaku Takamatsu is at 4-11 Kajiyamachi, a short walk from the Kotoden Kawaramachi and Kataharamachi stations in central Takamatsu. It serves Kagawa's honetsukidori, a whole roasted bone-in chicken leg, and you choose between the chewy oyadori and the tender hinadori. It opens at 5pm on weekdays, is closed Tuesdays, and is busiest from 1pm to 2pm and 4pm to 10pm on weekends, so on Saturday or Sunday arrive at the 11am opening."
 faq:
-  - q: "When is the quietest time to visit Honetsukidori Ikkaku Takamatsu?"
-    a: "The forecast shows no quiet window. The busiest periods are 1pm–2pm and 4pm–10pm on Saturday and Sunday, so avoid those if you can. On weekends, arrive at the 11am opening. On weekdays, arrive close to the 5pm opening."
-  - q: "Is it open for lunch?"
-    a: "Only on weekends, when it's open 11am–11pm. Monday and Wednesday to Friday it serves dinner only, 5pm–11pm. It is closed on Tuesdays."
-  - q: "Should I order oyadori or hinadori?"
-    a: "Oyadori (mature hen) is chewy and full-flavoured. Hinadori (young chicken) is tender and juicy. First-timers often order one of each to share. Add torimeshi (chicken rice) to soak up the seasoned oil."
-  - q: "How do I get there from JR Takamatsu Station?"
-    a: "The restaurant is at 4-11 Kajiyamachi, roughly a 15–20 minute walk south from JR Takamatsu Station. You can also take the Kotoden Kotohira Line to Kawaramachi Station, which is a short walk away."
-  - q: "What else is nearby?"
-    a: "It sits close to Takamatsu's covered shopping arcades and the Kawaramachi nightlife area. Ritsurin Garden and the Sunport ferry terminal for Naoshima and Teshima are both easy to reach from there."
+  - q: When is the quietest time to visit Honetsukidori Ikkaku Takamatsu?
+    a: There is no quiet window. The busiest periods are 1pm–2pm and 4pm–10pm on Saturday and Sunday, so avoid those if you can. On weekends, arrive at the 11am opening. On weekdays, arrive close to the 5pm opening.
+  - q: Is it open for lunch?
+    a: Only on weekends and public holidays, when it's open 11am–11pm. On other Mondays and Wednesdays to Fridays it serves dinner only, 5pm–11pm. It is closed on Tuesdays, except those that fall on a holiday or in a busy period.
+  - q: Should I order oyadori or hinadori?
+    a: Oyadori (mature hen) is chewy and full-flavoured. Hinadori (young chicken) is tender and juicy. First-timers often order one of each to share. Add torimeshi (chicken rice) to soak up the seasoned oil.
+  - q: How do I get there from JR Takamatsu Station?
+    a: The restaurant is at 4-11 Kajiyamachi, roughly a 15–20 minute walk south from JR Takamatsu Station. You can also take the Kotoden Kotohira Line to Kawaramachi Station, which is a short walk away.
+  - q: What else is nearby?
+    a: It sits close to Takamatsu's covered shopping arcades and the Kawaramachi nightlife area. Ritsurin Garden and the Sunport ferry terminal for Naoshima and Teshima are both easy to reach from there.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## One leg, one plate, one decision
@@ -111,8 +112,8 @@ It works well as dinner after a day at Ritsurin Garden. It also suits an evening
 Hours here split sharply between weekdays and weekends, so check the day before you set out.
 
 - **Monday, Wednesday–Friday:** dinner only, 5pm–11pm
-- **Tuesday:** closed
-- **Saturday and Sunday:** 11am–11pm, straight through
+- **Tuesday:** closed, except on public holidays and in busy periods
+- **Saturday, Sunday and public holidays:** 11am–11pm, straight through
 
 Weekends are where the crowds build. Avoid arriving between 1pm and 2pm or 4pm and 10pm on Saturday or Sunday; those are the busiest stretches, and you'll spend part of them waiting.
 

@@ -17,7 +17,7 @@ faq:
   - q: How should I plan meals across the trip?
     a: Try the market stalls on days one and four, and have a halal Korean lunch in Itaewon on day two. Plan dinner separately on day three, as the evening is for cocktails in Gangnam. On day five, stop for coffee in Yeonnam-dong and book dinner in Mullae-dong.
   - q: When can I spend some time in the parks or go for a hike?
-    a: On day three, spend the morning in Seoul Forest and climb Eungbongsan in the afternoon for a view across the Han River. For a gentler walk, follow the cherry blossom promenade in Yeouido Park on the morning of day five.
+    a: On day three, spend the morning in Seoul Forest and climb Eungbongsan in the afternoon for a view across the Han River. For a gentler walk, stroll past the ponds and lawns of Yeouido Park on the morning of day five.
 itinerary:
   - label: On foot from Namdaemun Market to Myeongdong
     intro: Spend the morning in the alleys of Namdaemun Market, then walk to Deoksugung Palace. Follow the willows along Cheonggyecheon for a short afternoon stroll. In the evening, head to Myeongdong in Jung District for cosmetics shopping and street food.
@@ -48,7 +48,7 @@ itinerary:
           transit: false
       - slug: seoul-myeongdong-shopping-street
         slot: evening
-        why: Reach Myeongdong in the early evening to browse the cosmetics shops and pick up tteokbokki or hotteok before the after-dinner crowds arrive.
+        why: Come to Myeongdong in the evening to browse the cosmetics shops and pick up tteokbokki or hotteok. The street is at its fullest until about eight, so a later stroll gives you more room.
         dwellMin: 150
         walkToNext: null
     rainSwapSlug: seoul-sema-seoul-museum-of-art
@@ -136,11 +136,11 @@ itinerary:
         walkToNext: null
     rainSwapSlug: null
   - label: Yeouido Park, coffee in Yeonnam-dong and Mullae-dong
-    intro: Walk the cherry blossom promenade in Yeouido Park in the morning, then head to Yeonnam-dong for an afternoon coffee among the plants. In the evening, explore the alleys of Mullae-dong, where murals cover the workshop walls. Look for Dallas Pizza beside a working metal shop.
+    intro: Walk past the ponds and lawns of Yeouido Park in the morning, then head to Yeonnam-dong for coffee and cake at Plant, a vegan restaurant and bakery. In the evening, explore the alleys of Mullae-dong, where murals cover the workshop walls. Look for Dallas Pizza beside a working metal shop.
     stops:
       - slug: seoul-yeouido-park
         slot: morning
-        why: Follow the cherry blossom promenade, then wander past the ponds and lawns. Allow an hour and a half, preferably on a weekday morning when you’ll miss the spring weekend crowds.
+        why: Wander past the ponds and lawns. In spring, the cherry blossom road is a separate walk behind the National Assembly. Allow an hour and a half, preferably on a weekday morning when you’ll miss the spring weekend crowds.
         dwellMin: 90
         walkToNext:
           km: 4.8
@@ -148,7 +148,7 @@ itinerary:
           transit: true
       - slug: seoul-plant-cafe-seoul-yeonnam
         slot: afternoon
-        why: See if you can get a window seat among the plants in this greenhouse-style café. Spend an hour over coffee and take a few photos before leaving Yeonnam-dong for dinner in Mullae-dong.
+        why: Plant is a fully vegan restaurant and bakery that makes its own layer cakes. Spend an hour over coffee and a slice before leaving Yeonnam-dong for dinner in Mullae-dong.
         dwellMin: 60
         walkToNext:
           km: 7.4

@@ -47,7 +47,7 @@ faq:
     a: The San Telmo Museum, the Aquarium, the Basilica of Santa María del Coro and the pintxo bars of the Parte Vieja are all at the foot of the hill. Paseo Nuevo loops around its base and connects to the La Concha promenade.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 
 Stand at the end of any lane in the Parte Vieja and look up. A green hill rises straight out of the rooftops, and a stone figure with outstretched arms stands on its summit. That is Monte Urgull: 123 metres of oak, laurel and old military stonework between the Old Town and the open Bay of Biscay.
@@ -72,7 +72,7 @@ There is no single entrance. Several stepped paths climb out of the city, and th
 - **The fishing port**, where paths climb from near the Aquarium.
 - **Paseo Nuevo**, the seafront promenade that loops around the base of the hill, with stairways leading up from it.
 
-San Sebastián has no metro. The Old Town is about a 20-minute walk from the Renfe station across the Urumea river. City buses stop along the Alameda del Boulevard, a few minutes from the foot of the hill. Once you are in the Parte Vieja, you walk.
+San Sebastián's metro-style railway, the Topo, has an underground station in the centre, Kontxa-Zentroa. The Old Town is about a 20-minute walk from the Renfe station across the Urumea river. City buses stop along the Alameda del Boulevard, a few minutes from the foot of the hill. Once you are in the Parte Vieja, you walk.
 
 The paths are paved or stepped and shaded by trees, but they are steep in places. At an unhurried pace, plan on 20–30 minutes to the castle. Allow 1.5–2 hours if you want to explore the batteries and side paths.
 

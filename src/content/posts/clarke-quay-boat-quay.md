@@ -80,6 +80,7 @@ faq:
     a: "Downstream are Cavenagh Bridge, the People of the River sculptures, the Asian Civilisations Museum, the Fullerton Hotel and Merlion Park. Upstream, across Elgin Bridge, is Clarke Quay."
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## A low row of shophouses under the towers
@@ -121,6 +122,6 @@ Try not to arrive on a weekend between 6pm and 11pm unless the crowd is the poin
 
 ## Walking on toward the river mouth
 
-Boat Quay makes a good starting point for a walk. Head downstream toward Cavenagh Bridge and look out for the People of the River bronze sculptures. One of them, *First Generation*, shows boys leaping into the water. Behind UOB Plaza are sculptures by Salvador Dalí and Fernando Botero.
+Boat Quay makes a good starting point for a walk. Head downstream toward Cavenagh Bridge and look out for the People of the River bronze sculptures. One of them, *First Generation*, shows boys leaping into the water. At UOB Plaza you'll find sculptures by Salvador Dalí and Fernando Botero.
 
 Across Cavenagh Bridge you reach the Asian Civilisations Museum and the Fullerton Hotel, with Merlion Park just beyond. Upstream, Elgin Bridge takes you to Clarke Quay's warehouses and nightlife. Give the quay about an hour for a stroll and a drink, or a full evening if you're staying for dinner.

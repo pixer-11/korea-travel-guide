@@ -72,33 +72,17 @@ quickAnswer: >-
   experience.
 faq:
   - q: What are the opening hours for Chao Phrom Market?
-    a: >-
-      It runs Tuesday through Sunday from 3am to 6pm and is closed all day
-      Monday. The early opening is mainly for wholesale trade; regular browsing
-      and eating is best from morning onward.
+    a: It runs Tuesday through Sunday from 3am to 6pm and is closed all day Monday. The early opening is mainly for wholesale trade; regular browsing and eating is best from morning onward.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Weekend mornings between 7am and noon are the busiest stretch, so aim for
-      a weekday visit or come in the early-to-mid afternoon before the 6pm
-      close.
+    a: Weekend mornings between 7am and noon are the busiest stretch, so aim for a weekday visit or come in the early-to-mid afternoon before the 6pm close.
   - q: How do I get to Chao Phrom Market from central Ayutthaya?
-    a: >-
-      It's on Thanon Uthong near the Chao Phrom ferry pier, about a 10-15 minute
-      walk from the guesthouse area around Naresuan Road, or a short tuk-tuk
-      ride from anywhere on the historic island.
+    a: It's on Thanon Uthong near the Chao Phrom ferry pier, a few minutes' walk from the guesthouse area around Naresuan Road, or a short tuk-tuk ride from anywhere on the historic island.
   - q: Is English spoken at the market?
-    a: >-
-      Not widely. Most vendors deal mainly with local shoppers, so pointing at
-      items, using simple numbers, and carrying small cash notes gets you
-      further than trying to converse.
+    a: Not widely. Most vendors deal mainly with local shoppers, so pointing at items, using simple numbers, and carrying small cash notes gets you further than trying to converse.
   - q: What should I eat there?
-    a: >-
-      Head to the prepared-food section for khanom jeen with curry sauce,
-      grilled or fried fish sold by the piece, peeled fresh fruit, and
-      coconut-based Thai desserts, best eaten standing or on a stool rather than
-      at a sit-down table.
+    a: Head to the prepared-food section for khanom jeen with curry sauce, grilled or fried fish sold by the piece, peeled fresh fruit, and coconut-based Thai desserts, best eaten standing or on a stool rather than at a sit-down table.
 aiGenerated: true
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-01'
 ---
 
 ## What you're actually walking into
@@ -109,17 +93,17 @@ Covered in corrugated roofing over narrow aisles, the market keeps its own weath
 
 ## Getting there from the old city
 
-The market sits on Thanon Uthong, on the river side of the historic island, close to the Chao Phrom pier used by the cross-river ferry to Ban Mai. If you're staying near Naresuan Road or the backpacker guesthouses, it's a flat 10-15 minute walk.
+The market sits on Thanon Uthong, on the river side of the historic island, close to the Chao Phrom pier used by the ferry across the Pa Sak River to the railway station side. If you're staying near Naresuan Road or the backpacker guesthouses, it's a flat walk of a few minutes.
 
 Tuk-tuks and songthaews from anywhere on the island will know it by name; it's one of the standard drop points for local transport, not an obscure address you'll need to spell out.
 
-- On foot: 10-15 minutes from central guesthouse areas
+- On foot: a few minutes from the Naresuan Road guesthouse area
 - By tuk-tuk: a short, cheap hop from any point on the island
-- By ferry: Chao Phrom pier is the nearest crossing point from Ban Mai side
+- By ferry: Chao Phrom pier is the nearest crossing point from the railway station side
 
 ## From wholesale trade to afternoon browsing
 
-Officially the market opens at 3am and runs to 6pm, Tuesday through Sunday, closed Monday. Almost nobody is browsing at 3am; that hour is for wholesale trade, restaurant buyers and vendors restocking. What it means for a visitor is that by the time you arrive, even at 7am, the market is already in full swing rather than just waking up.
+The hours usually given are 3am to 6pm, Tuesday through Sunday, though stalls keep their own times and this is mainly a morning market. Almost nobody is browsing at 3am; that hour is for wholesale trade, restaurant buyers and vendors restocking. What it means for a visitor is that by the time you arrive, even at 7am, the market is already in full swing rather than just waking up.
 
 Weekend mornings between 7am and noon are the busiest stretch, with locals doing their weekly shop alongside the day's tourist traffic. If you want room to actually look at what's on the tables rather than shuffle past it, aim for a weekday, or come in the early-to-mid afternoon before the 6pm close, when stalls start thinning but plenty are still open.
 
@@ -154,6 +138,6 @@ Because Chao Phrom is well known rather than an undiscovered spot, weekend morni
 
 ## Pairing it with the rest of the island
 
-Chao Phrom's location makes it easy to fold into a wider loop of the historic area rather than a standalone trip. It's close enough to the ferry pier that you can combine a market visit with a crossing to the Ban Mai side, and it sits within a short ride of the main temple ruins on the island, including Wat Mahathat and Wat Ratchaburana.
+Chao Phrom's location makes it easy to fold into a wider loop of the historic area rather than a standalone trip. It's close enough to the ferry pier that you can combine a market visit with a crossing to the railway station side, and it sits within a short ride of the main temple ruins on the island, including Wat Mahathat and Wat Ratchaburana.
 
 Most visitors give the market itself somewhere between 30 minutes and an hour, longer if you're eating a full meal in the food section. Given the 3am-6pm window, it slots naturally into either the start of a temple day or a late-afternoon wind-down before the ruins close.

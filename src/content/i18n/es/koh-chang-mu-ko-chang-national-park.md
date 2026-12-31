@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: koh-chang-mu-ko-chang-national-park
-srcHash: '42c026d8f5b9'
+srcHash: '434f065667da'
 title: 'Parque Nacional Mu Ko Chang: guía de viaje de Koh Chang (4,5★)'
 description: 'El parque nacional Mu Ko Chang abarca la mayor parte de la isla de Koh Chang y el archipiélago que la rodea, en la provincia tailandesa de Trat, con senderos a cascadas en la selva, arrecifes para bucear y bahías bordeadas de manglares. 4,5★ (4.364 reseñas): qué opinan los visitantes, horarios y consejos.'
 quickAnswer: El parque nacional Mu Ko Chang abarca la mayor parte de la isla de Koh Chang y el archipiélago que la rodea, en la provincia tailandesa de Trat, con senderos a cascadas en la selva, arrecifes para bucear y bahías bordeadas de manglares. La oficina del parque y los principales accesos a los senderos abren todos los días de 8:30 a 16:30, y el momento más tranquilo para explorar es una mañana entre semana, antes de que los barcos turísticos llenen los muelles. Conviene reservar entre medio día y un día completo para las cascadas o el senderismo, y más tiempo si se va a recorrer las islas cercanas para bucear.
@@ -28,7 +28,7 @@ La magnitud del lugar se percibe en cuanto el ferri procedente del continente at
 
 Koh Chang se encuentra frente a la provincia de Trat, en el este de Tailandia, cerca de la frontera con Camboya. La mayoría de los visitantes vuela hasta el aeropuerto de Trat, toma después un breve trayecto en taxi hasta los muelles de Laem Ngop y cruza en ferri durante 30 a 45 minutos.
 
-Hay autobuses que salen directamente desde la estación Ekkamai de Bangkok hacia el muelle, con horarios pensados para enlazar con los ferris. Una vez en la isla, los songthaews (camionetas compartidas) cubren la carretera principal que rodea la isla, aunque muchos viajeros prefieren alquilar una scooter para llegar a los senderos y las playas a su propio ritmo.
+Hay autobuses que salen directamente desde la estación Ekkamai de Bangkok hacia el muelle, con horarios pensados para enlazar con los ferris. Una vez en la isla, los songthaews (camionetas compartidas) cubren la carretera principal, que recorre la mayor parte del contorno de la isla, aunque muchos viajeros prefieren alquilar una scooter para llegar a los senderos y las playas a su propio ritmo.
 
 ## Cascadas, senderos y arrecifes
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kuching-borneo-cultures-museum
-srcHash: '6ed607a5330e'
+srcHash: 'b896e6fdfa32'
 title: 'Museo de las Culturas de Borneo: guía de viaje de Kuching (4.7★)'
 description: 'El Museo de las Culturas de Borneo, en Jalan Tun Abang Haji Openg, en el centro de Kuching, es uno de los museos mejor logrados de Malasia: cinco amplias plantas dedicadas a las culturas indígenas, la fauna y la arqueología de Sarawak. 4.7★ (4.853 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'El Museo de las Culturas de Borneo, en Jalan Tun Abang Haji Openg, en el centro de Kuching, es uno de los museos mejor logrados de Malasia: cinco amplias plantas dedicadas a las culturas indígenas, la fauna y la arqueología de Sarawak. Conviene ir entre semana, entre las 9:00 y las 10:00, para evitar las aglomeraciones, y reservar al menos dos o tres horas para la visita. Abre todos los días, aunque cierra un poco antes los fines de semana (16:30 frente a las 16:45 entre semana).'
@@ -13,14 +13,14 @@ faq:
   - q: ¿Cuál es el horario de apertura?
     a: De lunes a viernes abre de 9:00 a 16:45, y los sábados y domingos el horario es ligeramente más corto, de 9:30 a 16:30. Conviene confirmar el horario antes de la visita por si hay cambios en días festivos.
   - q: ¿Cómo se llega al museo desde el centro de Kuching?
-    a: Desde la zona de Old Bazaar se llega caminando en 10-15 minutos por el paseo marítimo, y desde cualquier otro punto de la ciudad el trayecto en Grab o taxi es corto y económico.
+    a: Desde la zona de Old Bazaar, en el paseo marítimo, se llega caminando tierra adentro en 10-15 minutos, y desde cualquier otro punto de la ciudad el trayecto en Grab o taxi es corto y económico.
   - q: ¿Qué más hay cerca para combinar con la visita?
     a: El complejo del antiguo tribunal (Old Courthouse), el paseo marítimo de Kuching (Kuching Waterfront) y el Museo de Historia China están todos a poca distancia a pie, ideales para completar una excursión de medio día.
 ---
 
 ## Por qué merece la pena
 
-Se entra pensando que es un museo regional más y se sale habiendo pasado media jornada dentro. El Museo de las Culturas de Borneo abrió en 2022 como buque insignia del renovado complejo museístico del paseo marítimo de Kuching, y su escala sorprende a quien lo visita por primera vez: cinco plantas que, según se dice, lo convierten en uno de los espacios museísticos más grandes de Malasia.
+Se entra pensando que es un museo regional más y se sale habiendo pasado media jornada dentro. El Museo de las Culturas de Borneo abrió en 2022 como buque insignia del renovado complejo museístico de Kuching, y su escala sorprende a quien lo visita por primera vez: cinco plantas que, según se dice, lo convierten en uno de los espacios museísticos más grandes de Malasia.
 
 El propio edificio marca el tono de la visita. Rampas amplias y atrios acristalados conectan las plantas, y desde ellos se puede ver hacia abajo, hacia las salas repletas de tallas de casas comunales (longhouses), efigies de cálao y vitrinas con herramientas prehistóricas.
 
@@ -38,7 +38,7 @@ Los rótulos son detallados y están en malayo e inglés, lo cual explica en par
 
 ## Cómo llegar
 
-El museo se encuentra en el paseo marítimo de Kuching, a poca distancia a pie del antiguo tribunal y del edificio de la Sarawak Steamship. Si se aloja cerca del paseo marítimo de Kuching o de la zona de Old Bazaar, el trayecto a pie por el paseo junto al río dura entre 10 y 15 minutos, y resulta muy agradable a primera hora de la mañana, antes de que apriete el calor.
+El museo se encuentra tierra adentro desde el paseo marítimo, en Jalan Tun Abang Haji Openg, y un puente lo une con el antiguo Museo de Sarawak (Old Sarawak Museum). Si se aloja cerca del paseo marítimo de Kuching o de la zona de Old Bazaar, el trayecto a pie tierra adentro dura entre 10 y 15 minutos, y resulta muy agradable a primera hora de la mañana, antes de que apriete el calor.
 
 Desde puntos más alejados, lo más sencillo es pedir un Grab (la aplicación regional de transporte con conductor); también hay taxis disponibles y son económicos para los estándares internacionales. No existe una línea de autobús público en la que merezca la pena confiar para llegar, así que no conviene contar con esa opción.
 
@@ -65,4 +65,4 @@ Los habitantes de la ciudad y quienes repiten la visita la tratan como una excur
 
 ## Qué ver cerca para combinar con la visita
 
-Una vez terminada la visita, el paseo marítimo de Sarawak invita a un paseo tranquilo. El complejo del antiguo tribunal (Old Courthouse) está muy cerca, con cafés y tiendas de artesanía, y el propio paseo marítimo de Kuching (Kuching Waterfront) es un buen lugar para relajarse con vistas al río antes de continuar hacia el siguiente destino, ya sea el ala más antigua del Museo Estatal de Sarawak (Sarawak State Museum) o el Museo de Historia China, un poco más adelante a pie.
+Una vez terminada la visita, el paseo marítimo de Sarawak invita a un paseo tranquilo. El complejo del antiguo tribunal (Old Courthouse) está muy cerca, con cafés y tiendas de artesanía, y el propio paseo marítimo de Kuching (Kuching Waterfront) es un buen lugar para relajarse con vistas al río antes de continuar hacia el siguiente destino, como el Museo de Historia China, en el paseo marítimo.

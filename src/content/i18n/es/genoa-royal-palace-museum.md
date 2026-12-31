@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: genoa-royal-palace-museum
-srcHash: '7860174b396e'
+srcHash: '29f17584af84'
 title: 'Museo del Palacio Real: Guía de Viaje de Génova (4,5★)'
 description: 'En el antiguo barrio universitario de Génova, en Via Balbi, y a pocos minutos de la estación Genova Piazza Principe, se encuentra el Palazzo Reale. 4,5★ (4.164 reseñas): esto opinan los visitantes, además de horarios y consejos.'
-quickAnswer: En el antiguo barrio universitario de Génova, en Via Balbi, y a pocos minutos de la estación Genova Piazza Principe, se encuentra el Palazzo Reale. Si puedes elegir, ve una mañana de entre semana —de miércoles a sábado abre de 9:00 a 19:00—, ya que los fines de semana, de 10:00 a 19:00, son cuando más gente se concentra. Los lunes y domingos permanece cerrado, y los martes solo abre por la tarde (13:30–19:00), así que conviene organizarse teniendo esto en cuenta. Calcula entre una hora y hora y media para recorrer las salas de gala y el Salón de los Espejos.
+quickAnswer: En el antiguo barrio universitario de Génova, en Via Balbi, y a pocos minutos de la estación Genova Piazza Principe, se encuentra el Palazzo Reale. Si puedes elegir, ve una mañana de entre semana (de miércoles a viernes abre a las 9:00), ya que los sábados y los domingos de apertura son cuando más gente se concentra. Los lunes permanece cerrado, los martes solo abre por la tarde (13:30–19:00) y abre algunos domingos, incluido el primero del mes (13:30–19:00), así que conviene organizarse teniendo esto en cuenta. Calcula entre una hora y hora y media para recorrer las salas de gala y el Salón de los Espejos.
 faq:
   - q: ¿Cómo se llega al Palazzo Reale de Génova?
     a: Está en Via Balbi, 10, a unos cinco minutos a pie de la estación de tren Genova Piazza Principe, o a 15–20 minutos caminando desde la Piazza De Ferrari, en el casco antiguo.
   - q: ¿Cuál es el horario de apertura?
-    a: De miércoles a sábado abre de 9:00 a 19:00. Los martes abre solo de 13:30 a 19:00, y permanece cerrado los lunes y domingos. Antes de ir, conviene confirmar el horario en la web oficial, ya que los museos pueden modificarlo.
+    a: De miércoles a sábado abre de 9:00 a 19:00. Los martes abre solo de 13:30 a 19:00, los lunes permanece cerrado y abre algunos domingos, incluido el primero del mes (13:30–19:00). Antes de ir, conviene confirmar el horario en la web oficial, ya que los museos pueden modificarlo.
   - q: ¿Cuál es el momento con menos gente para visitarlo?
-    a: Las mañanas de entre semana, sobre todo de miércoles a viernes justo a la apertura de las 9:00, son las más tranquilas. Los fines de semana, de 10:00 a 19:00, son el tramo con más afluencia, así que conviene evitarlo si es posible.
+    a: Las mañanas de entre semana, sobre todo de miércoles a viernes justo a la apertura de las 9:00, son las más tranquilas. Los fines de semana son el tramo con más afluencia (el sábado a partir de las 10:00 y el domingo por la tarde, cuando abre), así que conviene evitarlos si es posible.
   - q: ¿Cuánto tiempo hay que reservar para la visita?
     a: La mayoría de los visitantes dedica entre una hora y hora y media a recorrer sin prisas las salas de gala, el Salón de los Espejos, el salón del trono y la galería.
   - q: ¿Hay algo más que ver cerca?
@@ -48,9 +48,9 @@ Conviene reservar entre una hora y hora y media para verlo con calma, sin sentir
 
 ## Cuándo ir
 
-Los horarios aquí son lo bastante particulares como para pillar a más de uno desprevenido. El palacio cierra por completo los lunes y domingos, y los martes solo abre de 13:30 a 19:00.
+Los horarios aquí son lo bastante particulares como para pillar a más de uno desprevenido. El palacio cierra los lunes, los martes solo abre de 13:30 a 19:00 y únicamente abre algunos domingos.
 
-De miércoles a sábado, el horario es de 9:00 a 19:00: la mejor franja para una visita completa y sin prisas. Los fines de semana concentran la mayor afluencia, sobre todo los sábados, ya que el museo cierra los domingos.
+De miércoles a sábado, el horario es de 9:00 a 19:00: la mejor franja para una visita completa y sin prisas. Los fines de semana concentran la mayor afluencia, sobre todo los sábados, ya que el museo no abre todos los domingos.
 
 Si tu agenda te da margen, apunta a un miércoles o jueves por la mañana. Encontrarás las salas de gala con mucha menos gente cruzándose en tus fotos.
 
@@ -62,7 +62,7 @@ Compra la entrada en la propia puerta en lugar de preocuparte por reservar con a
 
 Algunos consejos prácticos:
 
-- Si quieres tener el Salón de los Espejos casi para ti aunque sea un minuto, evita el mediodía de sábado y domingo: las multitudes del fin de semana se extienden de 10:00 a 19:00
+- Si quieres tener el Salón de los Espejos casi para ti aunque sea un minuto, evita el mediodía del sábado y las tardes de los domingos de apertura: las multitudes del sábado se extienden de 10:00 a 19:00
 - Las mañanas de miércoles a viernes, justo tras la apertura de las 9:00, suelen ser las más tranquilas
 - Habla en voz baja en las salas de gala: todavía se usan para conciertos y actos oficiales, y el eco se nota
 - Antes de ir, consulta la web oficial: el horario reducido de los martes, solo por la tarde, sorprende a muchos visitantes que dan por hecho un horario estándar de museo

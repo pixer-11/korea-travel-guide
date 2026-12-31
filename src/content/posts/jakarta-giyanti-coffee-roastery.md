@@ -76,7 +76,7 @@ quickAnswer: >-
   cup with the antiques street market right outside the door.
 faq:
   - q: How do I get to Giyanti Coffee Roastery without a car?
-    a: The easiest way is a ride-hailing app like Gojek or Grab, since it's not directly on an MRT line. The nearest MRT station, Dukuh Atas BNI, is about a 15–20 minute drive away depending on traffic.
+    a: The easiest way is a ride-hailing app like Gojek or Grab, since it's not directly on an MRT line. By rail, Cikini station on the KRL Commuter Line is only a few minutes away on foot. The nearest MRT station, Dukuh Atas BNI, is about a 15–20 minute drive away depending on traffic.
   - q: How much does coffee cost there?
     a: It sits at a moderate price level for Jakarta specialty cafes, not cheap street-side coffee, but not high-luxury pricing either. Exact menu prices change, so check current pricing on-site or via their social channels before visiting.
   - q: What's the best time to visit to avoid crowds?
@@ -86,7 +86,7 @@ faq:
   - q: What's nearby worth combining with this visit?
     a: The Jl. Surabaya antiques and curio market is directly outside, and the broader Menteng neighborhood offers colonial-era architecture worth a short walk.
 aiGenerated: true
-updatedDate: '2026-12-08'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -97,7 +97,7 @@ With a 4.6 rating from over 4,300 reviews, it's firmly established as one of Jak
 
 ## Getting there
 
-The address is Jl. Surabaya No.20, in Menteng, Central Jakarta, one of the city's oldest and leafiest residential districts, laid out during the Dutch colonial period. The nearest useful public transport is Transjakarta's Menteng or Surabaya-area corridor stops; if you're using the MRT, Dukuh Atas BNI station is roughly a 15–20 minute drive or a longer walk, so most visitors arrive by ride-hailing app (Gojek or Grab) rather than rail.
+The address is Jl. Surabaya No.20, in Menteng, Central Jakarta, one of the city's oldest and leafiest residential districts, laid out during the Dutch colonial period. The nearest rail stop is Cikini on the KRL Commuter Line, a few minutes away on foot; if you're using the MRT, Dukuh Atas BNI station is roughly a 15–20 minute drive or a longer walk, so many visitors arrive by ride-hailing app (Gojek or Grab) instead.
 
 Traffic in this part of Central Jakarta builds up by mid-morning and again in the evening, so factor that into your timing. Street parking exists but is limited, and it's tight during weekend market hours.
 

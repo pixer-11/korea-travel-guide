@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hong-kong-hong-kong-museum-of-art
-srcHash: 'b73a52d070e5'
+srcHash: '6a73399170c0'
 title: 'Museo de Arte de Hong Kong: Guía de viaje (4,5★)'
 description: El Museo de Arte de Hong Kong (Hong Kong Museum of Art) se encuentra justo en el paseo marítimo de Tsim Sha Tsui, a pocos minutos a pie del embarcadero del Star Ferry, con vistas al puerto tan buenas como las pinturas y antigüedades chinas que alberga. 4,5★ (4.907 reseñas). Lo que dicen los visitantes, horarios y consejos.
 quickAnswer: 'El Museo de Arte de Hong Kong (Hong Kong Museum of Art) se encuentra justo en el paseo marítimo de Tsim Sha Tsui, a pocos minutos a pie del embarcadero del Star Ferry, con vistas al puerto tan buenas como las pinturas y antigüedades chinas que alberga. Reserva entre dos y tres horas, ve un día de semana por la mañana si puedes, y evita los jueves por completo: es el día de cierre del museo. Los fines de semana el horario se extiende hasta tarde (hasta las 21:00), pero se llena a partir de la 13:00.'
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuánto tiempo debería reservar para la visita?
     a: Reserva entre dos y tres horas para ver las galerías permanentes y cualquier exposición especial sin prisas.
   - q: ¿Qué día cierra el museo?
-    a: El museo cierra todo el día los jueves. Abre de 10:00 a 18:00 los lunes, martes, miércoles y viernes, y de 10:00 a 21:00 los sábados y domingos.
+    a: El museo cierra todo el día los jueves y los dos primeros días del Año Nuevo Lunar. Abre de 10:00 a 18:00 los lunes, martes, miércoles y viernes, y de 10:00 a 21:00 los sábados y domingos.
   - q: ¿Cuál es el mejor momento para visitarlo y evitar aglomeraciones?
     a: Los fines de semana se llena de 13:00 a 20:00, así que procura ir un día de semana por la mañana o un fin de semana antes de las 13:00 o en las horas de la tarde-noche.
   - q: ¿Qué más hay cerca?
@@ -50,7 +50,7 @@ Los fines de semana se llena de 13:00 a 20:00, así que si quieres margen de mov
 
 ## Cómo visitarlo como un local
 
-Compra la entrada en taquilla o en línea y sube directamente: el edificio está organizado para empezar por el piso más alto e ir bajando, aprovechando la vista del puerto mientras la luz todavía es buena. La mayoría de los visitantes paga con tarjeta o con la tarjeta Octopus en el mostrador; también se acepta efectivo.
+La entrada general es gratuita (las exposiciones especiales son la excepción), así que sube directamente: el edificio está organizado para empezar por el piso más alto e ir bajando, aprovechando la vista del puerto mientras la luz todavía es buena.
 
 No es necesario reservar para la entrada general, aunque las exposiciones especiales con entrada aparte a veces venden franjas horarias en línea, sobre todo los fines de semana. Compruébalo con antelación si hay alguna muestra de gran nombre en cartel.
 

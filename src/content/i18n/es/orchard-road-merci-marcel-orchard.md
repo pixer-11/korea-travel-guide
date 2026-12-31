@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: orchard-road-merci-marcel-orchard
-srcHash: 'a576c098506d'
+srcHash: '0dc28c991f44'
 title: 'MERCI MARCEL ORCHARD: dónde comer en Orchard Road'
 description: MERCI MARCEL ORCHARD es un café-restaurante francés de horario continuo instalado en Palais Renaissance, en el número 390 de Orchard Road, a poca distancia a pie de la estación de Orchard MRT (salidas A o E).
 quickAnswer: MERCI MARCEL ORCHARD es un café-restaurante francés de horario continuo instalado en Palais Renaissance, en el número 390 de Orchard Road, a poca distancia a pie de la estación de Orchard MRT (salidas A o E). Conviene ir a desayunar entre semana o a cenar tarde en día laborable para evitar la espera; los precios son medios para la zona y conviene reservar entre 1 y 1,5 horas para una comida completa. No se trata de un lugar poco conocido, sino de un local popular y muy bien valorado (4,7 estrellas, más de 4.000 reseñas), así que lo mejor es reservar con antelación o llegar justo a la hora de apertura.
@@ -20,15 +20,15 @@ faq:
 
 ## Por qué ir
 
-MERCI MARCEL es una marca importada de Francia. Su local en Singapur ocupa un espacio dentro de Palais Renaissance, uno de los centros comerciales de baja altura más antiguos de Orchard Road, situado entre las torres de cristal de ION Orchard y Delfi Orchard. La marca construyó su reputación en París y Niza con un concepto relajado y lleno de plantas pensado para comer durante todo el día: cruasanes y café por la mañana, ensaladas y tartines al mediodía, y vino y platos de bistró por la noche.
+MERCI MARCEL es un grupo singapurense de cafés-restaurantes franceses. El local de Orchard ocupa un espacio dentro de Palais Renaissance, un centro comercial inaugurado en 1993, situado entre la Real Embajada de Tailandia y Orchard Towers. Sus restaurantes funcionan con un concepto relajado y lleno de plantas pensado para comer durante todo el día: cruasanes y café por la mañana, ensaladas y tartines al mediodía, y vino y platos de bistró por la noche.
 
 El local de Orchard traslada ese mismo formato a un entorno de centro comercial, lo cual forma parte de su atractivo: es una opción real para sentarse a comer con calma en un tramo de Orchard Road dominado, por lo demás, por patios de comidas y cadenas de comida rápida. Con una valoración de 4,7 sobre más de 4.000 reseñas, es uno de los restaurantes de cocina occidental mejor valorados de forma constante en esta zona.
 
 ## Cómo llegar
 
-La dirección es 390 Orchard Road, #01-03/04 Palais Renaissance, Singapur 238871. La estación más cercana es Orchard MRT (línea North-South), a unos 5-8 minutos a pie: hay que salir por el lado de Orchard Road/Tanglin Road (salida A o E, según el vestíbulo por el que se suba) y caminar hacia el oeste pasando Ngee Ann City e ION Orchard. La estación Somerset MRT queda un poco más lejos a pie, en dirección contraria.
+La dirección es 390 Orchard Road, #01-03/04 Palais Renaissance, Singapur 238871. La estación más cercana es Orchard MRT (línea North-South), a unos 5-8 minutos a pie: hay que salir por el lado de Orchard Road/Tanglin Road (salida A o E, según el vestíbulo por el que se suba) y caminar hacia el oeste. La estación Somerset MRT queda un poco más lejos a pie, en dirección contraria.
 
-Palais Renaissance es un centro comercial más pequeño y con predominio de tiendas de boutique (Miu Miu, Balenciaga y marcas similares ocupan la planta baja), por lo que resulta fácil pasarlo por alto si se espera una entrada de centro comercial grande. Hay que buscar el edificio blanco de poca altura, retranqueado respecto a la vía principal, con mesas al aire libre visibles desde la calle.
+Palais Renaissance es un centro comercial más pequeño y con predominio de tiendas de boutique (Miu Miu, Balenciaga y marcas similares ocupan la planta baja), por lo que resulta fácil pasarlo por alto si se espera una entrada de centro comercial grande. El restaurante está justo al lado de la entrada del centro comercial y tiene una terraza rodeada de vegetación.
 
 ## Qué comer
 
@@ -38,7 +38,7 @@ El nivel de precios se sitúa en la franja media para Orchard Road, en línea co
 
 ## Cuándo ir
 
-El desayuno entre semana (aproximadamente de 8:00 a 9:00) y las noches entre semana de 21:00 a 22:00 (hasta las 23:00 de miércoles a viernes) son los momentos más tranquilos; el brunch de fin de semana, sobre todo el sábado y el domingo entre las 11:00 y las 14:00, atrae a la mayor afluencia de público debido a la carta de desayuno disponible todo el día. Las noches de fin de semana, de 18:00 a 23:00 (hasta las 22:00 los domingos), también son tranquilas, cuando los compradores terminan su jornada en Orchard Road.
+El desayuno entre semana (aproximadamente de 8:00 a 9:00) y las noches entre semana de 21:00 a 22:00 (hasta las 23:00 de martes a viernes) son los momentos más tranquilos; el brunch de fin de semana, sobre todo el sábado y el domingo entre las 11:00 y las 14:00, atrae a la mayor afluencia de público debido a la carta de brunch de fin de semana. Las noches de fin de semana, de 18:00 a 23:00 (hasta las 22:00 los domingos), también son tranquilas, cuando los compradores terminan su jornada en Orchard Road.
 
 Si se busca la terraza que se extiende hacia el corredor al aire libre del centro comercial, llegar justo a la hora de apertura ofrece las mejores opciones de conseguir sitio antes de que se llene.
 

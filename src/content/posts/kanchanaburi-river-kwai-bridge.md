@@ -107,7 +107,7 @@ faq:
       labourers in 1942–43.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 
 ## Steel, sleepers and a working line
@@ -150,7 +150,7 @@ A few more tips for the bridge:
 
 Don't make the bridge your only stop. Head south on Saeng Chuto Road to the **Kanchanaburi War Cemetery** (Don Rak), where nearly 7,000 Allied prisoners are buried in neat rows of bronze plaques. Directly opposite is the **Thailand–Burma Railway Centre**, the clearest museum in town for understanding how the line was built and who died building it.
 
-Closer to the river, the **JEATH War Museum** recreates a bamboo prisoner hut. Further up the line, the wooden **Tham Krasae viaduct** hugs a cliff above the river. Further still is **Hellfire Pass**, a cutting dug by hand through solid rock, with a memorial museum. The train reaches Tham Krasae, but for Hellfire Pass you'll need to get off at Nam Tok and take a public bus or arrange other transport for the remaining 20 km or so. Plan your return connection in advance.
+Closer to the river, the **JEATH War Museum** recreates a bamboo prisoner hut. Further up the line, the wooden **Tham Krasae viaduct** hugs a cliff above the river. Further still is **Hellfire Pass**, a cutting dug by hand through solid rock, with a memorial museum. It closes for maintenance for three weeks in May (3 to 23 May in 2027). The train reaches Tham Krasae, but for Hellfire Pass you'll need to get off at Nam Tok and take a public bus or arrange other transport for the remaining 20 km or so. Plan your return connection in advance.
 
 ## After dark on the river
 

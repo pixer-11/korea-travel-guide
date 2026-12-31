@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: phuket-green-elephant-sanctuary-park
-srcHash: 'ae5fb7b79662'
+srcHash: '6350cf60f103'
 title: 'Green Elephant Sanctuary Park: guía de viaje de Phuket'
 description: Green Elephant Sanctuary Park se encuentra en Cherngtalay, cerca de las playas de Bang Tao y Layan, en el noroeste de Phuket, y ofrece encuentros éticos con elefantes de medio día (alimentación, paseo, baño de barro, sin montar) en lugar de una simple parada para hacer fotos.
 quickAnswer: Green Elephant Sanctuary Park se encuentra en Cherngtalay, cerca de las playas de Bang Tao y Layan, en el noroeste de Phuket, y ofrece encuentros éticos con elefantes de medio día (alimentación, paseo, baño de barro, sin montar) en lugar de una simple parada para hacer fotos. Reserva una sesión de mañana o tarde directamente a través del santuario con antelación, usa ropa que no te importe ensuciar y calcula unas 3 horas en total, incluido el transporte desde la mayoría de los resorts de la costa oeste.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo llego a Green Elephant Sanctuary Park sin coche?
     a: 'Toma un Grab o un taxi con taxímetro desde tu hotel: la mayoría de los resorts de la costa oeste (de Surin a Layan) están a 10-20 minutos. Algunas reservas incluyen recogida en el hotel desde las zonas de playa cercanas, así que pregunta al reservar.'
   - q: ¿Es un santuario ético, sin paseos a lomos de elefante?
-    a: 'Sí: el parque se centra en observar, alimentar, caminar junto a y bañar a elefantes rescatados, en lugar de montarlos o presenciar espectáculos, algo que se refleja en su sólido historial de reseñas.'
+    a: 'Sí: el parque se centra en observar, alimentar, caminar junto a y bañar a elefantes, en lugar de montarlos o presenciar espectáculos, algo que se refleja en su sólido historial de reseñas.'
   - q: ¿Cuánto dura una visita?
     a: Calcula alrededor de medio día, unas 3 horas en total, incluyendo una sesión de alimentación, una caminata por la selva y el tiempo de barro/baño, además del transporte de ida y vuelta a tu alojamiento.
   - q: ¿Qué debo ponerme o llevar?
@@ -20,15 +20,15 @@ faq:
 
 ## Por qué ir
 
-Phuket tiene decenas de empresas que ofrecen "experiencias con elefantes", pero la mayoría siguen agrupadas en torno al viejo modelo de los campamentos de paseo. Green Elephant Sanctuary Park, ubicado en Soi Cherngtalay 1, en el distrito de Thalang, se ha ganado su reputación por el camino contrario: nada de paseos, nada de cadenas a la vista, nada de trucos: solo observar, alimentar y bañar a elefantes de trabajo rescatados en un recinto arbolado y con sombra.
+Phuket tiene decenas de empresas que ofrecen "experiencias con elefantes", pero la mayoría siguen agrupadas en torno al viejo modelo de los campamentos de paseo. Green Elephant Sanctuary Park, ubicado en Soi Cherngtalay 1, en el distrito de Thalang, se ha ganado su reputación por el camino contrario: nada de paseos, nada de cadenas a la vista, nada de trucos: solo observar, alimentar y bañar a elefantes de trabajo en un recinto arbolado y con sombra.
 
 Con una calificación de 4.9 sobre casi 3,900 reseñas, es una de las atracciones más elogiadas de la isla de forma constante, y aún pasa relativamente desapercibida frente a los parques de renombre cerca de Kata y Chalong.
 
 ## Qué ver y hacer
 
-Las visitas se realizan en pequeños grupos guiados que siguen una secuencia establecida: una introducción a la manada (la mayoría de los santuarios de la zona albergan elefantes rescatados que antes trabajaban en la tala de árboles o en campamentos turísticos de paseo), una sesión práctica de alimentación con plátanos y caña de azúcar, una caminata junto a los elefantes por los senderos selváticos del parque, y una sesión de baño/spa de barro en una piscina poco profunda donde los visitantes ayudan a frotar a los animales.
+Las visitas se realizan en pequeños grupos guiados que siguen una secuencia establecida: una introducción a la manada (cuando las autoridades hicieron una inspección en 2024, 13 de los elefantes del lugar eran alquilados y uno pertenecía al parque), una sesión práctica de alimentación con plátanos y caña de azúcar, una caminata junto a los elefantes por los senderos selváticos del parque, y una sesión de baño/spa de barro en una piscina poco profunda donde los visitantes ayudan a frotar a los animales.
 
-Los guías suelen explicar la historia de cada elefante y las señales visibles de antiguas lesiones producidas durante sus años de trabajo: es tanto una parada educativa sobre el rescate como un encuentro con animales. Las sesiones duran aproximadamente medio día (turnos de mañana o tarde), tiempo suficiente sin sentirse apresurado, y los grupos se mantienen lo bastante reducidos como para que todos puedan tener contacto cercano en lugar de observar desde lejos.
+Los guías suelen explicar la historia de cada elefante y las señales visibles de antiguas lesiones producidas durante sus años de trabajo: es tanto una parada educativa como un encuentro con animales. Las sesiones duran aproximadamente medio día (turnos de mañana o tarde), tiempo suficiente sin sentirse apresurado, y los grupos se mantienen lo bastante reducidos como para que todos puedan tener contacto cercano en lugar de observar desde lejos.
 
 ## Cómo llegar
 
@@ -46,4 +46,4 @@ Evita programar la visita justo después de un día intenso de playa: entrarás 
 
 Como se encuentra en Cherngtalay y no en la zona turística del sur, es fácil combinar la visita con un almuerzo en Boat Avenue o un paseo por la playa de Layan o Bang Tao después: ambas están a poca distancia en coche. Lleva repelente de insectos respetuoso con los arrecifes, una toalla y sandalias que no te importe mojar; guarda las cámaras en una bolsa impermeable si planeas meterte tú mismo en la piscina de barro.
 
-Las reseñas destacan de forma constante el conocimiento de los guías y el ritmo tranquilo de la visita, por lo que es ideal para quienes buscan una experiencia auténtica en un santuario de rescate y no una simple parada rápida para la foto de recuerdo. Como ocurre con la mayoría de los santuarios privados, los precios exactos de los tours, los horarios de inicio y el tamaño de los grupos varían según la temporada, así que confirma los horarios y las tarifas vigentes directamente con el parque antes de reservar, idealmente con varios días de antelación, ya que los cupos de los grupos reducidos se agotan durante la temporada alta (diciembre-febrero).
+Las reseñas destacan de forma constante el conocimiento de los guías y el ritmo tranquilo de la visita, por lo que es ideal para quienes buscan una visita sin prisas y sin paseos en elefante, y no una simple parada rápida para la foto de recuerdo. Como ocurre con la mayoría de los santuarios privados, los precios exactos de los tours, los horarios de inicio y el tamaño de los grupos varían según la temporada, así que confirma los horarios y las tarifas vigentes directamente con el parque antes de reservar, idealmente con varios días de antelación, ya que los cupos de los grupos reducidos se agotan durante la temporada alta (diciembre-febrero).

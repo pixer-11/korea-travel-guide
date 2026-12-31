@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: san-miguel-de-allende-charco-del-ingenio
-srcHash: 'f3a65a01004a'
+srcHash: 'aecd5fb79ece'
 title: 'Charco del Ingenio: guía de viaje de San Miguel de Allende'
 description: 'En el extremo nororiental de San Miguel de Allende, en la zona de Las Colonias, el jardín botánico y reserva natural Charco del Ingenio destaca por su amplia colección de cactáceas y por sus plantas nativas en peligro de extinción. 4.6★ (4,205 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el extremo nororiental de San Miguel de Allende, en la zona de Las Colonias, se encuentra el Charco del Ingenio, un jardín botánico y reserva natural famoso por su amplia colección de cactáceas y por sus plantas nativas en peligro de extinción. Abre todos los días de 9am a 5pm. Entre semana hay poca gente a cualquier hora. En fin de semana conviene llegar entre las 9am y las 10am y evitar la franja de 11am a 3pm, que es la de mayor afluencia.
@@ -36,7 +36,7 @@ El terreno de los senderos de la cañada es irregular, con piedra suelta, escalo
 
 ## La colección de cactáceas de cerca
 
-La gran protagonista es la colección de cactáceas. La propia reserva, al presentarse, antepone a todo lo demás su amplia colección de cactus y su flora autóctona. Es el momento de caminar despacio y fijarse en las formas: columnas acanaladas, espinas dispuestas en espiral, apretados racimos pegados al suelo.
+La gran protagonista es la colección de cactáceas. La reserva es conocida por su amplia colección de cactus y su flora autóctona. Es el momento de caminar despacio y fijarse en las formas: columnas acanaladas, espinas dispuestas en espiral, apretados racimos pegados al suelo.
 
 Durante el paseo merece la pena prestar atención a:
 

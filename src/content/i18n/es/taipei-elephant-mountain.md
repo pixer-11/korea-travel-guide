@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: taipei-elephant-mountain
-srcHash: '21fed8d19673'
+srcHash: 'b21ce6d1b231'
 title: 'Montaña del Elefante: guía de viaje de Taipéi'
 description: 'La Montaña del Elefante (Xiangshan) es la caminata corta más popular de Taipéi: una empinada subida de escalones de 20 a 40 minutos en el distrito de Xinyi que termina en miradores de roca con vistas al Taipéi 101.'
-quickAnswer: 'La Montaña del Elefante (Xiangshan) es la caminata corta más popular de Taipéi: una empinada subida de escalones de 20 a 40 minutos en el distrito de Xinyi que termina en miradores de roca con vistas al Taipéi 101. Está abierta las 24 horas, pero conviene llegar antes de las 16:30-17:00 para asegurarse un lugar sobre las rocas antes del atardecer, o ir al amanecer si prefieres la vista sin las multitudes. Toma la Línea Roja del metro (MRT) hasta la estación Xiangshan, Salida 2, y sigue las señales cuesta arriba.'
+quickAnswer: 'La Montaña del Elefante (Xiangshan) es la caminata corta más popular de Taipéi: una empinada subida de escalones de 20 a 40 minutos en el distrito de Xinyi que termina en miradores de roca con vistas al Taipéi 101. Está abierta las 24 horas, pero conviene llegar antes de las 16:30-17:00 para asegurarse un lugar sobre las rocas antes del atardecer, o ir al amanecer si prefieres la vista sin las multitudes. Partes del sendero están cerradas por obras hasta el 13 de abril de 2027, así que sigue las señales de desvío. Toma la Línea Roja del metro (MRT) hasta la estación Xiangshan, Salida 2, y sigue las señales cuesta arriba.'
 faq:
   - q: ¿Cuánto dura la caminata a la Montaña del Elefante?
     a: La mayoría de los visitantes llega al mirador principal en 20 a 40 minutos de subida empinada por escalones. Conviene calcular entre 1 y 1.5 horas en total para el recorrido de ida y vuelta con paradas para fotos.
@@ -32,7 +32,7 @@ Sabrás que estás cerca cuando veas los escalones de piedra empezar a subir de 
 
 ## Qué ver y hacer
 
-El sendero en sí es corto: la mayoría de la gente llega a la plataforma principal —un conjunto de seis grandes rocas conocidas localmente como las "rocas de la Montaña del Elefante"— en 20 a 40 minutos, según el estado físico y la cantidad de paradas para fotos. Los escalones son constantes y en algunos tramos irregulares, así que conviene marcar un ritmo propio en lugar de apurarse. En el camino, pequeñas plataformas laterales dejan entrever el skyline entre los árboles antes de que el sendero se abra por completo.
+El sendero en sí es corto: la mayoría de la gente llega a la plataforma principal —un conjunto de seis grandes rocas conocidas localmente como las "rocas de la Montaña del Elefante"— en 20 a 40 minutos, según el estado físico y la cantidad de paradas para fotos. Los escalones son constantes y en algunos tramos irregulares, así que conviene marcar un ritmo propio en lugar de apurarse. En el camino, pequeñas plataformas laterales dejan entrever el skyline entre los árboles antes de que el sendero se abra por completo. Las obras de mejora, del 20 de julio de 2026 al 13 de abril de 2027, afectan a la entrada del sendero y a la zona de las rocas, con desvíos señalizados.
 
 En la cima, las rocas funcionan como una tribuna natural: la gente hace fila con paciencia para subirse y tomarse fotos con el Taipéi 101 de fondo, y luego cede el lugar al siguiente grupo. Si se sigue subiendo más allá de la plataforma principal, el sendero continúa por la cresta hacia la Montaña del Pulgar (Muzhishan) y otros picos del sistema de "Montañas de Nangang", con menos gente y vistas igual de buenas, aunque un poco más lejanas.
 

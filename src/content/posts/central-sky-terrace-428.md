@@ -56,7 +56,7 @@ faq:
     a: Yes. Lugard Road, the footpath that starts by the Peak Tower, has free open views of Victoria Harbour and the Central skyline along its cliffside section.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-01'
 ---
 
 ## On the Roof of the Wok
@@ -118,7 +118,7 @@ Tripods and big camera kits can be awkward when the deck is full. A phone held a
 
 ## Lugard Road and the Rest of the Summit
 
-The Peak Tower's address is on Lugard Road, and that's a strong hint. Lugard Road is a flat, shaded footpath that circles the summit. In places it hangs off the cliff on concrete supports. It joins Harlech Road to make a loop of about 3.5 kilometres, which takes roughly an hour at an easy pace.
+The Peak Tower stands at 128 Peak Road, and Lugard Road begins right beside it. Lugard Road is a flat, shaded footpath that circles the summit. In places it hangs off the cliff on concrete supports. It joins Harlech Road to make a loop of about 3.5 kilometres, which takes roughly an hour at an easy pace.
 
 The Lugard Road side gives you a free, framed view of the same harbour skyline, through banyan trees. Walk it before going up to the deck, or afterwards in the last of the light. The path is lit, but it gets quieter as night falls.
 

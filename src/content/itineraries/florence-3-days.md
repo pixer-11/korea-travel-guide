@@ -9,7 +9,7 @@ pubDate: '2026-11-28T16:25:45.319Z'
 stopsHash: 99e70e5d73ba802a53667a8f69b1659470d313e2
 faq:
   - q: How much walking should I expect in Florence?
-    a: You’ll walk for less than 20 minutes at a time between sights. Wear comfortable shoes, especially for the 17-minute walk up to Piazzale Michelangelo on the first evening.
+    a: You’ll rarely walk for more than 20 minutes at a time between sights. Wear comfortable shoes, especially for the climb to Piazzale Michelangelo on the first evening.
   - q: Should I book tickets in advance?
     a: Book timed tickets for the Accademia and the Uffizi online well ahead of your visit to avoid the queues. You’ll also need to book a time in advance to climb Giotto’s Bell Tower.
   - q: Is it worth getting up early all three days?
@@ -114,7 +114,7 @@ itinerary:
           transit: false
       - slug: florence-boboli-gardens
         slot: afternoon
-        why: Cross the Arno from the Uffizi and head behind the Pitti Palace. You’ll have time this afternoon to walk up to the upper terraces and see the Kaffeehaus.
+        why: Cross the Arno from the Uffizi and head behind the Pitti Palace. You’ll have time this afternoon to walk up to the upper terraces and see the Kaffeehaus. From November to February the gardens shut in the late afternoon, so come straight over.
         dwellMin: 105
         walkToNext: null
     rainSwapSlug: null

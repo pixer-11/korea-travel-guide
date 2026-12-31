@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: makassar-pantai-losari
-srcHash: '0796ba5d6589'
+srcHash: 'aafa2c7a8d3e'
 title: 'Pantai Losari: Guía de Viaje de Makassar (4,6★)'
 description: 'Pantai Losari es el paseo marítimo de Makassar frente al estrecho de Makassar, abierto las 24 horas, que se disfruta mejor justo antes y durante la puesta de sol. 4,6★ (4.959 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Pantai Losari es el paseo marítimo de Makassar frente al estrecho de Makassar, abierto las 24 horas, que se disfruta mejor justo antes y durante la puesta de sol. Los fines de semana entre las 17:00 y las 23:00 es cuando hay más gente, así que si prefieres más tranquilidad, ve un día entre semana por la tarde o llega a media tarde antes de que se llene. Vale la pena venir por el cielo sobre el estrecho, los puestos de comida callejera y el paseo relajado al atardecer, no para nadar en la playa.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-Pantai Losari no es una playa para nadar: es el porche delantero de Makassar. Se trata de un largo malecón pavimentado en la calle Jl. Somba Opu, frente al estrecho de Makassar, donde toda la ciudad parece respirar aliviada cuando amaina el calor del día.
+Pantai Losari no es una playa para nadar: es el porche delantero de Makassar. Se trata de un largo malecón pavimentado en la calle Jl. Penghibur, frente al estrecho de Makassar, donde toda la ciudad parece respirar aliviada cuando amaina el calor del día.
 
 El gran atractivo es el cielo. Losari lleva mucho tiempo promocionándose como un lugar para ver el atardecer, y en una tarde despejada el estrecho se tiñe de cobre y rosa detrás de las siluetas de los barcos atracados y las cúpulas de la mezquita, un poco más allá en la costa.
 

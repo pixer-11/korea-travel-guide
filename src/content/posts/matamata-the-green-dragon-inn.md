@@ -47,13 +47,14 @@ faq:
     a: "The standard tour, including the coach ride, the walk around the set and the stop at the Green Dragon, takes about two and a half hours. Evening banquet tours take considerably longer."
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## A pint at the far end of the Shire
 
 You reach it last, and the order matters. The walking tour leads you past hobbit holes cut into the hillside, the Party Tree and the lake. Then you cross the double-arched stone bridge by the Mill and come to the inn's front door.
 
-The Green Dragon Inn is the pub the films only showed from outside. Here it is a real one, with a bar, seats and a fire. For most visitors it is where the tour ends: you sit down, a drink arrives, and you look back across the water at the hill you just walked.
+The Green Dragon Inn is the pub from the films, with its interior rebuilt to look as it did on screen. Here it is a real one, with a bar, seats and a fire. For most visitors it is where the tour ends: you sit down, a drink arrives, and you look back across the water at the hill you just walked.
 
 ## A real pub, not a facade
 

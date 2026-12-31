@@ -67,7 +67,7 @@ faq:
     a: It sits south of the historic center near the Genil river and university area, making it easy to pair with a riverside walk back toward Paseo del Salón and the Cathedral/Plaza Nueva district.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-04'
+updatedDate: '2027-01-01'
 ---
 
 You reach it by crossing the Genil river south of the old town, past the university faculties and the leafy Paseo del Salón, until a low white-and-glass complex opens up with its distinctive angular tower jutting above the treeline. That tower is your landmark from most of southern Granada, a 50-metre observation deck that on a clear day lines up the red-tiled rooftops of the Albaicín against the snow-streaked ridge of the Sierra Nevada.
@@ -88,7 +88,7 @@ The address is Av. de la Ciencia, s/n, in the Ronda district, on the south side 
 
 Start with the main pavilion's rotating and permanent exhibitions, hands-on stations covering everything from mechanics to the senses, well suited to kids but genuinely engaging for adults too. Set aside 30-45 minutes for a planetarium show if the timing works with your visit; shows run on a schedule separate from general admission, so check what's playing and buy tickets for a specific slot rather than assuming you can walk in.
 
-The Mariposario (butterfly park) is worth the detour to the far end of the complex. Go slowly, keep your camera lens away from the humidity for a minute to avoid fogging, and expect butterflies to land closer than you'd think. Finish at the observation tower for the view before you leave; it's an easy, quick climb and the best free panorama the site offers.
+The Mariposario (butterfly park) is worth the detour to the far end of the complex. Go slowly, keep your camera lens away from the humidity for a minute to avoid fogging, and expect butterflies to land closer than you'd think. See the observation tower before you leave: a lift takes you up, you usually walk down, and it is the best panorama on the site. It opens 11am–2pm and 5–6:30pm Tuesday to Saturday, and 11am–2pm on Sundays and holidays.
 
 ## When to go
 
@@ -98,4 +98,4 @@ Mornings tend to be calmer than early afternoon, when local school groups and fa
 
 Buy your general admission and, if you want the planetarium, a timed show ticket at the same time rather than queuing twice, the planetarium sells out its individual slots faster than the main galleries fill up. Most Granada families treat this as a full outing rather than a quick stop, arriving with a packed snack or using the on-site café, so don't expect to breeze through in under an hour.
 
-Payment is standard card or cash at the ticket desk; there's no tipping culture at Spanish museums. The mistake visitors most often make is treating it like a quick add-on between the Alhambra and lunch. The complex is genuinely large, spread across several buildings and outdoor spaces, and rushing means missing the butterfly house or tower entirely. Confirm the current opening hours and planetarium timetable on the official website before you go, since both shift with the season.
+Payment is standard card or cash at the ticket desk; there's no tipping culture at Spanish museums. The mistake visitors most often make is treating it like a quick add-on between the Alhambra and lunch. The complex is genuinely large, spread across several buildings and outdoor spaces, and rushing means missing the butterfly house or tower entirely. The park is closed on 1 and 6 January, 1 May and 25 December. Confirm opening hours and the planetarium timetable on the official website before you go.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore-sri-mariamman-temple
-srcHash: '370bdc11f557'
+srcHash: '019d5d83880f'
 title: 'Templo Sri Mariamman: Guía de viaje de Singapur (4,5★)'
 description: 'El templo Sri Mariamman, en el barrio chino (Chinatown) de Singapur, es el templo hindú más antiguo de la ciudad, construido en 1827. Abre a diario de 6:00 a 12:00 y de 18:00 a 21:00. 4,5★ (5.967 reseñas): lo que opinan los visitantes, horarios y consejos.'
 quickAnswer: El templo Sri Mariamman, en el barrio chino (Chinatown) de Singapur, es el templo hindú más antiguo de la ciudad, construido en 1827, y abre a diario de 6:00 a 12:00 y de 18:00 a 21:00. Se encuentra en South Bridge Road, a poca distancia a pie de la estación Chinatown MRT, y lo mejor es visitarlo a primera hora de la mañana, antes de que aprieten el calor y las multitudes. Allí encontrarás la torre gopuram, la entrada descalzo obligatoria y un santuario realmente activo, no una pieza de museo.
@@ -26,11 +26,11 @@ Se trata del templo hindú más antiguo de Singapur, fundado en 1827 por un inmi
 
 Deja los zapatos en los estantes de la entrada; esto no es negociable, y si lo olvidas, el personal te indicará dónde hacerlo. En el interior, el patio se abre a un despliegue de columnas talladas, paneles de techo pintados a mano y pequeñas salas-santuario repartidas por los laterales.
 
-En el santuario principal se encuentra la estatua dorada de la propia Mariamman, flanqueada por altares dedicados a otras deidades, entre ellas Ganesh y Rama. Tómate tu tiempo aquí: el detalle recompensa una mirada pausada, no un recorrido rápido.
+En el santuario principal se encuentra una pequeña estatua de la propia Mariamman, que se mantiene cubierta salvo durante los oficios y ciertas festividades, entre altares dedicados a Draupadi y Rama. Tómate tu tiempo aquí: el detalle recompensa una mirada pausada, no un recorrido rápido.
 
 ## Las esculturas de vacas y su historia
 
-Si levantas la vista al recorrer los corredores interiores, notarás hileras de figuras de vacas sagradas que bordean las vigas del techo, un guiño al estatus protegido del animal en el hinduismo. En otras zonas, escenas talladas en relieve narran episodios de la mitología hindú, funcionando casi como una historieta de piedra para quien se detenga a seguir los paneles.
+Si levantas la vista hacia los muros que rodean el recinto, notarás esculturas de vacas sagradas, un guiño al estatus protegido del animal en el hinduismo. En otras zonas, escenas talladas en relieve narran episodios de la mitología hindú, funcionando casi como una historieta de piedra para quien se detenga a seguir los paneles.
 
 Este no es un lugar pensado ante todo para las fotos de los turistas: sigue siendo un sitio de culto activo, y es habitual ver a los fieles haciendo ofrendas de flores, cocos e incienso en los distintos altares.
 

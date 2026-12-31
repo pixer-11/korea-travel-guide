@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: central-sky-terrace-428
-srcHash: 'f0b4b637c437'
+srcHash: 'da0f2da69f1a'
 title: 'Sky Terrace 428: guía de viaje desde Central (4.5★)'
 description: En lo alto de la Peak Tower, en The Peak, sobre el barrio de Central de Hong Kong, se encuentra Sky Terrace 428, un mirador al aire libre situado a 428 metros sobre el nivel del mar. Con una valoración de 4.5★ (4,241 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: 'Sky Terrace 428 es el mirador al aire libre que corona la Peak Tower, en The Peak. Se alza sobre el barrio de Central de Hong Kong, a 428 metros sobre el nivel del mar. Abre de 8:30am a 10pm. Lo ideal es llegar a última hora de la tarde: así contemplará el puerto con luz natural y verá después cómo se enciende la ciudad. Desde Central puede subir en el Peak Tram, que sale de Garden Road, o en el autobús 15 si la cola del funicular es muy larga. Antes de ir, consulte en la web oficial las entradas y el horario de este mes.'
@@ -77,7 +77,7 @@ Cuando la plataforma está llena, los trípodes y los equipos fotográficos volu
 
 ## Lugard Road y el resto de la cumbre
 
-La dirección de la Peak Tower está en Lugard Road, y eso ya es toda una pista. Lugard Road es un sendero llano y sombreado que rodea la cumbre; en algunos tramos se sostiene sobre pilares de hormigón suspendido sobre el acantilado. Al unirse con Harlech Road forma un circuito de unos 3,5 kilómetros que, a paso tranquilo, se recorre en aproximadamente una hora.
+La Peak Tower se encuentra en 128 Peak Road, y Lugard Road empieza justo al lado. Lugard Road es un sendero llano y sombreado que rodea la cumbre; en algunos tramos se sostiene sobre pilares de hormigón suspendido sobre el acantilado. Al unirse con Harlech Road forma un circuito de unos 3,5 kilómetros que, a paso tranquilo, se recorre en aproximadamente una hora.
 
 Desde Lugard Road se contempla gratis el mismo perfil de rascacielos sobre el puerto, enmarcado por las ramas de los banianos. Puede recorrerlo antes de subir al mirador o después, con las últimas luces del día. El sendero está iluminado, aunque al caer la noche se vuelve más solitario.
 

@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: san-sebastian-bar-txepetxa
-srcHash: 'c8d8386996a2'
+srcHash: '44662f2628eb'
 title: '바르 체페차(Bar Txepetxa): 산세바스티안 맛집 가이드'
 description: 산세바스티안(San Sebastián) 구시가지(Parte Vieja) 아란데기 칼레 5번지(Arrandegi Kalea 5)에 위치한 바르 체페차는 오직 한 가지, 안초비 요리에 집중한 핀초스(pintxos) 바로 열두 가지가 넘는 방식으로 안초비를 선보인다.
 quickAnswer: 산세바스티안(San Sebastián) 구시가지(Parte Vieja) 아란데기 칼레 5번지(Arrandegi Kalea 5)에 위치한 바르 체페차는 오직 한 가지, 안초비 요리에 집중한 핀초스(pintxos) 바로 열두 가지가 넘는 방식으로 안초비를 선보인다. 일찌감치 오후 1시나 저녁 8시쯤 가야 바 자리를 잡을 수 있으며, 안초비 핀초스 3~4개에 차콜리(txakoli) 한 잔을 곁들여 20~30분 정도 서서 먹는 것이 일반적이다. 이곳은 느긋하게 앉아 먹는 식당이 아니라 핀초스 투어 중 들르는 한 코스로 생각하면 된다.
@@ -34,7 +34,7 @@ faq:
 
 ## 가는 방법
 
-바르 체페차는 구시가지(Parte Vieja)의 좁은 골목 아란데기 칼레(Arrandegi Kalea)에 자리하며, 콘스티투시온 광장(Plaza de la Constitución)과 산타 마리아 델 코로 바실리카(Santa María del Coro basilica)에서 걸어서 몇 분 거리다. 산세바스티안에는 지하철이 없어 도보나 버스로 이동해야 하며, 버스·기차역(북부역, Estación del Norde)에서 온다면 우루메아(Urumea) 강변을 따라 구시가지 골목까지 도보로 약 15\~20분 정도 걸린다.
+바르 체페차는 구시가지(Parte Vieja)의 좁은 골목 아란데기 칼레(Arrandegi Kalea)에 자리하며, 콘스티투시온 광장(Plaza de la Constitución)과 산타 마리아 델 코로 바실리카(Santa María del Coro basilica)에서 걸어서 몇 분 거리다. 도시의 지하철형 철도인 토포(Topo)에는 도심 지하역인 콘차-센트로아(Kontxa-Zentroa)역이 있고, 시내버스도 구시가지 방면으로 다닌다. 버스·기차역(북부역, Estación del Norte)에서 온다면 우루메아(Urumea) 강변을 따라 구시가지 골목까지 도보로 약 15\~20분 정도 걸린다.
 
 그로스(Gros)나 안티구오(Antiguo) 지구처럼 더 먼 곳에서 온다면 택시나 구시가지/불레바르(Boulevard) 방면 시내버스를 이용하는 것이 현실적인 대안이다. 구시가지 거리는 보행자로 붐비고 좁은 편이라 직접 운전해서 들어오는 것은 권장하지 않으며, 구역 외곽에 주차한 뒤 걸어 들어오는 편이 낫다.
 

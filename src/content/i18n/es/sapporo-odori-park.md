@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: sapporo-odori-park
-srcHash: '76c98d6e9bb3'
+srcHash: 'b932c387c6da'
 title: 'Parque Odori: Guía de Viaje de Sapporo (4,5★)'
-description: 'El parque Odori es la larga franja verde que divide el centro de Sapporo en norte y sur, extendiéndose desde la estación Odori hasta la Torre de Televisión, en Nishi 1-chome. 4,5★ (4.079 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El parque Odori es la larga franja verde que divide el centro de Sapporo en norte y sur, y se extiende desde la estación Odori hasta la Torre de Televisión, en Nishi 1-chome. Se puede recorrer a pie las 24 horas del día, todos los días del año, sin coste alguno. El mejor momento para visitarlo es temprano por la mañana, cuando los bancos están vacíos, o en febrero, si no le importan las multitudes que atrae el famoso Festival de la Nieve.
+description: 'El parque Odori es la larga franja verde que divide el centro de Sapporo en norte y sur, extendiéndose desde la Torre de Televisión, en Nishi 1-chome, hacia el oeste hasta Nishi 12-chome. 4,5★ (4.079 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El parque Odori es la larga franja verde que divide el centro de Sapporo en norte y sur, y se extiende desde la Torre de Televisión, en Nishi 1-chome, hacia el oeste hasta Nishi 12-chome. Se puede recorrer a pie las 24 horas del día, todos los días del año, sin coste alguno. El mejor momento para visitarlo es temprano por la mañana, cuando los bancos están vacíos, o en febrero, si no le importan las multitudes que atrae el famoso Festival de la Nieve.
 faq:
   - q: ¿Cómo se llega al parque Odori?
-    a: Tome el metro hasta la estación Odori (líneas Namboku, Tozai o Toho); la estación conecta directamente, por vía subterránea, con la zona central del parque.
+    a: Tome el metro hasta la estación Odori (líneas Namboku, Tozai o Toho); la estación conecta directamente, por vía subterránea, con las manzanas del este del parque.
   - q: ¿Hay que pagar entrada?
     a: No, el parque en sí es gratuito y permanece abierto las 24 horas. Solo cuestan dinero el mirador de la Torre de Televisión y algunos eventos de festivales con entrada.
   - q: ¿Cuál es el mejor momento para visitarlo?
@@ -15,12 +15,12 @@ faq:
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: Recorrerlo de punta a punta sin detenerse lleva entre 20 y 30 minutos; conviene sumar tiempo extra si se visita la Torre de Televisión, los puestos de comida o las exhibiciones de algún festival.
   - q: ¿Qué hay cerca?
-    a: La Torre de Televisión de Sapporo se encuentra en el extremo este, la Torre del Reloj está a pocas manzanas al norte, y el Jardín Botánico queda cerca del extremo oeste del parque.
+    a: La Torre de Televisión de Sapporo se encuentra en el extremo este, la Torre del Reloj está a pocas manzanas al norte, y el Jardín Botánico está a pocas manzanas al norte de Nishi 8-chome (cerrado en invierno, del 4 de noviembre al 28 de abril).
 ---
 
 ## Distribución y cómo orientarse
 
-El parque Odori se extiende unos 1,5 km de este a oeste y está dividido en 12 manzanas numeradas (chome), desde Nishi 1 hasta Nishi 12. La estación Odori, servida por las líneas de metro Namboku, Tozai y Toho, se encuentra justo debajo de la zona central del parque, de modo que la mayoría de los visitantes emerge directamente en su interior.
+El parque Odori se extiende unos 1,5 km de este a oeste y está dividido en 12 manzanas numeradas (chome), desde Nishi 1 hasta Nishi 12. La estación Odori, servida por las líneas de metro Namboku, Tozai y Toho, se encuentra bajo las manzanas del este del parque, de modo que la mayoría de los visitantes emerge directamente en su interior.
 
 La Torre de Televisión de Sapporo marca el extremo este, en Nishi 1-chome. Caminando hacia el oeste se van encontrando fuentes, parterres de flores, puestos de maíz y patata, y extensiones de césped que se usan para festivales de temporada. No hay verjas ni horario de cierre: el parque permanece abierto las 24 horas del día.
 
@@ -34,7 +34,7 @@ Cada manzana tiene su propio carácter, en lugar de repetir la misma fórmula de
 - **Nishi 3-4**: fuentes y jardines florales, puntos muy populares para hacer fotos
 - **Nishi 6**: grupos de estatuas y bancos a la sombra
 - **Nishi 8-9**: amplios prados que suelen usarse para eventos temporales
-- **Nishi 11-12**: más cerca del lado del Jardín Botánico, una zona más tranquila y verde
+- **Nishi 11-12**: estatuas históricas y una rosaleda hundida, una zona más tranquila y verde
 
 A lo largo del parque funcionan, de forma estacional, puestos de maíz asado y patata a la parrilla (*tomorokoshi* y *jagaimo*), una auténtica tradición callejera de Sapporo y no un añadido pensado para turistas.
 
@@ -53,7 +53,7 @@ Se trata de una atracción muy conocida y muy visitada, no de un rincón secreto
 Conviene ver el parque Odori como una ruta y no como una parada única, ya que conecta directamente con otros puntos de interés del centro de Sapporo.
 
 - **Evitar las multitudes de los festivales**: como el parque nunca cierra, conviene llegar justo a la hora de apertura de las atracciones cercanas; durante los festivales, las primeras horas de la mañana son las más tranquilas
-- **Combinarlo con otros lugares**: se puede caminar hacia el este hasta la Torre de Televisión, seguir hacia el norte unas manzanas hasta la Torre del Reloj de Sapporo, o dirigirse al Jardín Botánico, cerca del extremo oeste
+- **Combinarlo con otros lugares**: se puede caminar hacia el este hasta la Torre de Televisión, seguir hacia el norte unas manzanas hasta la Torre del Reloj de Sapporo, o dirigirse al Jardín Botánico, a pocas manzanas al norte de Nishi 8 (cerrado en invierno)
 - **Comer sobre la marcha**: lo habitual aquí es comprar maíz o patata en algún puesto del parque en lugar de buscar un sitio para sentarse a comer
 - **Vestirse en consecuencia**: los inviernos de Sapporo son muy duros, así que si se visita durante el Festival de la Nieve conviene abrigarse en capas y contar con caminos helados
 - **No preocuparse por perderse**: la numeración de manzanas (chome) hace muy difícil desorientarse, ya que cada cruce de calles está señalizado

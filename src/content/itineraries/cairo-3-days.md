@@ -70,11 +70,11 @@ itinerary:
         walkToNext: null
     rainSwapSlug: cairo-duchess
   - label: Bazaar lanes to hilltop gardens
-    intro: Spend the morning exploring the lanes of Khan el-Khalili in El Gamaliya. In the afternoon, cross the street to Al-Azhar Mosque. From there it’s a ten-minute walk to Al-Azhar Park in Al-Darb Al-Ahmar, where you can stroll through the gardens in the evening.
+    intro: Spend the late morning exploring the lanes of Khan el-Khalili in El Gamaliya. In the afternoon, cross the street to Al-Azhar Mosque. From there it’s a ten-minute walk to Al-Azhar Park in Al-Darb Al-Ahmar, where you can stroll through the gardens in the evening.
     stops:
       - slug: cairo-khan-el-khalili
         slot: morning
-        why: Start beside Al-Hussein Mosque and spend the morning weaving through the bazaar lanes, browsing the stalls as you go. Even at weekends, it’s quieter here in the late morning than in the evening.
+        why: Start beside Al-Hussein Mosque in the late morning, when most of the stalls are open, and weave through the bazaar lanes, browsing as you go. Even at weekends, it’s quieter here then than in the evening.
         dwellMin: 150
         walkToNext:
           km: 0.3

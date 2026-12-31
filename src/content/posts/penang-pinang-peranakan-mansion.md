@@ -1,6 +1,6 @@
 ---
 title: 'Pinang Peranakan Mansion: Penang Travel Guide (4.5★)'
-description: Pinang Peranakan Mansion in Georgetown is open daily 9:30am–5:30pm, and it's the best way to see a 19th-century Baba Nyonya merchant's home crammed with carved teak, mother-of-pearl inlay and antiques. 4.5★ (6,594 reviews). What visitors say, hours, and tips.
+description: Pinang Peranakan Mansion in Georgetown is open daily 9:30am–5:30pm, and it's the best way to see how a wealthy Baba Nyonya family lived, in a restored 19th-century mansion crammed with carved teak, mother-of-pearl inlay and antiques. 4.5★ (6,594 reviews). What visitors say, hours, and tips.
 country: Malaysia
 region: Penang
 category: attraction
@@ -49,43 +49,25 @@ place:
 tags:
   - penang
   - museum
-quickAnswer: >-
-  Pinang Peranakan Mansion in Georgetown is open daily 9:30am–5:30pm, and it's
-  the best way to see a 19th-century Baba Nyonya merchant's home crammed with
-  carved teak, mother-of-pearl inlay and antiques. Budget 60–90 minutes. Weekend
-  mornings between 10am and 11am are the calmest window; avoid noon to 5pm on
-  weekends when tour buses arrive.
+quickAnswer: Pinang Peranakan Mansion in Georgetown is open daily 9:30am–5:30pm, and it's the best way to see how a wealthy Baba Nyonya family lived, in a restored 19th-century mansion crammed with carved teak, mother-of-pearl inlay and antiques. Budget 60–90 minutes. Weekend mornings between 10am and 11am are the calmest window; avoid noon to 5pm on weekends when tour buses arrive.
 faq:
   - q: What are the opening hours for Pinang Peranakan Mansion?
-    a: >-
-      It's open every day of the week, including weekends, from 9:30am to
-      5:30pm. There are no separate late hours, so plan your visit within that
-      window.
+    a: It's open every day of the week, including weekends, from 9:30am to 5:30pm. There are no separate late hours, so plan your visit within that window.
   - q: When is the quietest time to visit?
-    a: >-
-      On weekends, the calmest window is 10am to 11am, shortly after opening.
-      Try to avoid 12pm to 5pm on Saturdays and Sundays, when tour groups peak.
+    a: On weekends, the calmest window is 10am to 11am, shortly after opening. Try to avoid 12pm to 5pm on Saturdays and Sundays, when tour groups peak.
   - q: How long should I spend at the mansion?
-    a: >-
-      Plan for 60–90 minutes. The rooms are dense with antiques and carvings, so
-      a slow walk-through with the signage is worth the extra time.
+    a: Plan for 60–90 minutes. The rooms are dense with antiques and carvings, so a slow walk-through with the signage is worth the extra time.
   - q: How do I get there?
-    a: >-
-      It's at 29 Church Street in George Town's UNESCO heritage core, walkable
-      from Armenian Street and the clan jetties. Rapid Penang buses stop nearby
-      on Beach Street and Lebuh Pantai, and Grab rides are easy to find.
+    a: It's at 29 Church Street in George Town's UNESCO heritage core, walkable from Armenian Street and the clan jetties. Rapid Penang buses stop nearby on Beach Street (Lebuh Pantai), and Grab rides are easy to find.
   - q: What's nearby that I can combine with this visit?
-    a: >-
-      The Cheong Fatt Tze Blue Mansion, Armenian Street's street art, Khoo
-      Kongsi clan house, and Little India are all within a short walk, making
-      for a solid half-day heritage loop.
+    a: The Cheong Fatt Tze Blue Mansion, Armenian Street's street art, Khoo Kongsi clan house, and Little India are all within a short walk, making for a solid half-day heritage loop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-29'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
-Step through the heavy timber doors on Church Street and you leave the traffic behind instantly. The mansion belonged to a wealthy Baba Nyonya (Peranakan Chinese) merchant, and every surface still shows it off.
+Step through the heavy timber doors on Church Street and you leave the traffic behind instantly. The mansion was the residence and office of Kapitan Cina Chung Keng Kwee, and it has been restored as the home of a wealthy Baba (Peranakan Chinese). Every surface shows it off.
 
 Gilded carved wood panels climb the walls. English floor tiles in faded floral patterns run underfoot. Scottish cast-iron columns hold up the roof of the open central courtyard, where daylight pours straight down onto the family altar below.
 
@@ -107,7 +89,7 @@ Docents and posted signage explain how each piece ties into Peranakan wedding cu
 
 The mansion sits at 29 Church Street in the heart of George Town's UNESCO World Heritage core, an easy walk from Armenian Street and the clan jetties.
 
-If you're coming from further out, Rapid Penang buses stop along Beach Street and Lebuh Pantai a few minutes' walk away. Most visitors simply combine it with a walking loop through the old town, it pairs naturally with Cheong Fatt Tze Mansion (the "Blue Mansion") a short stroll north, and with the street art trail around Armenian Street.
+If you're coming from further out, Rapid Penang buses stop along Beach Street (Lebuh Pantai) a few minutes' walk away. Most visitors simply combine it with a walking loop through the old town, it pairs naturally with Cheong Fatt Tze Mansion (the "Blue Mansion") on Leith Street to the northwest, and with the street art trail around Armenian Street.
 
 Trishaws and Grab rides are both easy to flag down nearby if you're walking between multiple heritage sites in the day's heat.
 
@@ -135,7 +117,7 @@ The most common mistake is treating this as a quick 20-minute photo stop. The ro
 
 Church Street itself is short and walkable, so pair the mansion with a few nearby stops rather than treating it as an isolated errand.
 
-- **Cheong Fatt Tze Mansion** (Blue Mansion), a few minutes north
+- **Cheong Fatt Tze Mansion** (Blue Mansion), on Leith Street to the northwest
 - **Armenian Street**, street art and Peranakan shophouses
 - **Khoo Kongsi clan house**, ornate Chinese clan temple
 - **Little India**, a short walk south for a change of pace and a food break

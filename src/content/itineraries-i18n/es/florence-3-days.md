@@ -2,13 +2,13 @@
 lang: es
 slug: florence-3-days
 sourceHash: 99e70e5d73ba802a53667a8f69b1659470d313e2
-sourceText: bcd7903d4f1fba2b2f4e922b9a6d0d3a97cc824d
+sourceText: 445820e93e64c47681be80c2b7d18aefa820e9c0
 title: 'Florencia en 3 días: Santa Croce, el Duomo y los Uffizi'
 description: Admire los frescos de Giotto en Santa Croce y contemple Florencia desde Piazzale Michelangelo. A la mañana siguiente, vea el David de Miguel Ángel antes de subir al Campanario de Giotto. El último día, cruce el Ponte Vecchio y pase la tarde en los Uffizi y el Jardín de Bóboli.
 quickAnswer: El primer día, vaya a pie de Santa Croce al Bargello, visite el Palazzo Vecchio y suba a Piazzale Michelangelo al atardecer. Dedique la mañana del segundo día a Santa Maria Novella y la Accademia. Por la tarde, suba al Campanario de Giotto, visite el Duomo y termine en la Loggia del Mercato Nuovo. El tercer día, pasee temprano por el Ponte Vecchio y reparta la tarde entre los Uffizi y el Jardín de Bóboli.
 faq:
   - q: ¿Cuánto tendré que caminar por Florencia?
-    a: Entre una visita y otra caminará menos de 20 minutos. Lleve calzado cómodo, sobre todo para los 17 minutos de subida a Piazzale Michelangelo al atardecer del primer día.
+    a: Entre una visita y otra casi nunca caminará más de 20 minutos. Lleve calzado cómodo, sobre todo para la subida a Piazzale Michelangelo al atardecer del primer día.
   - q: ¿Conviene reservar las entradas con antelación?
     a: Reserve por internet con bastante antelación las entradas con hora asignada para la Accademia y los Uffizi y así evitará las colas. Para subir al Campanario de Giotto también tendrá que reservar hora con antelación.
   - q: ¿Merece la pena madrugar los tres días?
@@ -36,6 +36,6 @@ whys:
   florence-loggia-del-mercato-nuovo: Después de visitar la catedral, dedique media hora a recorrer este mercado cubierto del siglo XVI. Antes de irse, busque la fuente del jabalí de bronce, conocida como Il Porcellino.
   florence-ponte-vecchio: A primera hora de la mañana podrá pasear con calma por este puente medieval de piedra sobre el Arno, antes de que se reúnan los grupos frente a las joyerías.
   florence-uffizi-galleries: Reserve con tiempo una entrada para la tarde y podrá dedicar dos horas y media a la colección renacentista sin perder tiempo en la cola. Diríjase primero a las salas de Botticelli.
-  florence-boboli-gardens: Al salir de los Uffizi, cruce el Arno y diríjase a la parte trasera del Palacio Pitti. Por la tarde tendrá tiempo para subir a pie hasta las terrazas superiores y ver el Kaffeehaus.
+  florence-boboli-gardens: Al salir de los Uffizi, cruce el Arno y diríjase a la parte trasera del Palacio Pitti. Por la tarde tendrá tiempo para subir a pie hasta las terrazas superiores y ver el Kaffeehaus. De noviembre a febrero los jardines cierran a media tarde, así que vaya directamente.
 rainWhys: {}
 ---

@@ -58,7 +58,7 @@ faq:
   - q: How do I get to Green Elephant Sanctuary Park without a car?
     a: Take a Grab or metered taxi from your hotel — most west-coast resorts (Surin to Layan) are 10–20 minutes away. Some bookings include hotel pickup from nearby beach areas, so ask when reserving.
   - q: Is this an ethical, no-riding sanctuary?
-    a: Yes, the park is built around observing, feeding, walking with, and bathing rescued elephants rather than riding or performance shows, which is reflected in its strong review record.
+    a: Yes, the park is built around observing, feeding, walking with, and bathing elephants rather than riding or performance shows, which is reflected in its strong review record.
   - q: How long does a visit take?
     a: Plan for about half a day, roughly 3 hours including a feeding session, jungle walk, and mud/bath time, plus transport to and from your accommodation.
   - q: What should I wear or bring?
@@ -66,18 +66,18 @@ faq:
   - q: When is the best time to visit?
     a: Book a morning session during the November–April dry season for cooler weather and more active elephants; reserve a few days ahead in the busy December–February period.
 aiGenerated: true
-updatedDate: '2026-11-01'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
 
-Phuket has dozens of "elephant experience" outfits, but most are clustered around the old riding-camp model. Green Elephant Sanctuary Park, tucked into Soi Cherngtalay 1 in Thalang district, has built its reputation the other way: no riding, no chains on show, no performing tricks, just observing, feeding, and bathing rescued working elephants in a shaded, forested compound. With a 4.9 rating across nearly 3,900 reviews, it's one of the most consistently praised attractions on the island, and it still flies under the radar compared to the big-name parks near Kata and Chalong.
+Phuket has dozens of "elephant experience" outfits, but most are clustered around the old riding-camp model. Green Elephant Sanctuary Park, tucked into Soi Cherngtalay 1 in Thalang district, has built its reputation the other way: no riding, no chains on show, no performing tricks, just observing, feeding, and bathing working elephants in a shaded, forested compound. With a 4.9 rating across nearly 3,900 reviews, it's one of the most consistently praised attractions on the island, and it still flies under the radar compared to the big-name parks near Kata and Chalong.
 
 ## What to see and do
 
-Visits run as small guided groups moving through a set sequence: an introduction to the herd (most sanctuaries here host rescued elephants formerly used in logging or tourist-riding camps), a hands-on feeding session with bananas and sugarcane, a walk alongside the elephants through the park's jungle paths, and a mud spa/bath session in a shallow pool where visitors help scrub the animals down.
+Visits run as small guided groups moving through a set sequence: an introduction to the herd (when officials checked in 2024, 13 of the elephants here were rented and one belonged to the park), a hands-on feeding session with bananas and sugarcane, a walk alongside the elephants through the park's jungle paths, and a mud spa/bath session in a shallow pool where visitors help scrub the animals down.
 
-Guides typically explain each elephant's backstory and the visible signs of old injuries from their working years. It's as much a rescue-education stop as an animal encounter. Sessions run for roughly half a day (morning or afternoon slots), which is enough time without feeling rushed, and groups are kept small enough that everyone gets close contact rather than watching from a distance.
+Guides typically explain each elephant's backstory and the visible signs of old injuries from their working years. It's as much an education stop as an animal encounter. Sessions run for roughly half a day (morning or afternoon slots), which is enough time without feeling rushed, and groups are kept small enough that everyone gets close contact rather than watching from a distance.
 
 ## Getting there
 
@@ -93,4 +93,4 @@ Book the morning slot if you want cooler temperatures and calmer elephants, Phuk
 
 Because it sits in Cherngtalay rather than the touristy south, you can easily pair a visit with lunch in Boat Avenue or a walk along Layan or Bang Tao beach afterward. Both are a short drive away. Bring reef-safe insect repellent, a towel, and sandals you don't mind getting wet; leave cameras in a dry bag if you plan to get in the mud pool yourself.
 
-Reviews consistently praise the guides' knowledge and the unhurried pace, so this suits travelers who want a genuine rescue-sanctuary visit over a quick souvenir-photo stop. As with most private sanctuaries, exact tour prices, start times, and group sizes shift seasonally, so confirm current schedules and rates directly with the park before booking, ideally a few days ahead since small-group slots fill up during high season (December–February).
+Reviews consistently praise the guides' knowledge and the unhurried pace, so this suits travelers who want an unhurried, no-riding visit over a quick souvenir-photo stop. As with most private sanctuaries, exact tour prices, start times, and group sizes shift seasonally, so confirm current schedules and rates directly with the park before booking, ideally a few days ahead since small-group slots fill up during high season (December–February).

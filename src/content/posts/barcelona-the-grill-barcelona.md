@@ -1,9 +1,6 @@
 ---
 title: 'The Grill: Where to Eat in Barcelona (4.8★)'
-description: >-
-  The Grill Barcelona sits right at the foot of the Columbus Monument on Plaça
-  Portal de la Pau, where La Rambla meets the harbor — a mid-range Mediterranean
-  grill with a 4.8 rating from well over 3,000 reviews.
+description: The Grill Barcelona sits right at the foot of the Columbus Monument on Plaça Portal de la Pau, where La Rambla meets the harbor — a mid-range charcoal grill and steakhouse with a 4.8 rating from well over 3,000 reviews.
 country: Spain
 region: Barcelona
 category: restaurant
@@ -25,35 +22,19 @@ gallery:
 place:
   id: ChIJe4hdggijpBIR1Eh34IJNnAE
   name: The Grill Barcelona
-  address: 'Plaça Portal de la Pau, 4, Ciutat Vella, 08002 Barcelona, Spain'
+  address: Plaça Portal de la Pau, 4, Ciutat Vella, 08002 Barcelona, Spain
   rating: 4.8
   userRatingsTotal: 4350
   priceLevel: 2
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=116052914911791316&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=116052914911791316&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 41.3768475
   lng: 2.177443
   phone: +34 936 67 78 94
-  openingHours:
-    - 'Monday: 10:00 AM – 11:00 PM'
-    - 'Tuesday: 10:00 AM – 11:00 PM'
-    - 'Wednesday: 10:00 AM – 11:00 PM'
-    - 'Thursday: 10:00 AM – 11:00 PM'
-    - 'Friday: 10:00 AM – 12:00 AM'
-    - 'Saturday: 10:00 AM – 12:00 AM'
-    - 'Sunday: 10:00 AM – 12:00 AM'
   busyness:
     updated: 2026-08-07T00:00:00.000Z
-    weekdayQuiet:
-      - 10
-      - 11
-      - 21
-      - 22
-    weekendQuiet:
-      - 10
-      - 21
-      - 22
+    weekdayQuiet: [11, 21, 22]
+    weekendQuiet: [21, 22]
     weekendBusy:
       - 13
       - 14
@@ -63,29 +44,33 @@ place:
       - 18
       - 19
     venueId: ven_45416e4e4a493433684531524942706a696767646834654a496843
+  openingHours:
+    - 'Monday: 11:00 AM – 12:00 AM'
+    - 'Tuesday: 11:00 AM – 12:00 AM'
+    - 'Wednesday: 11:00 AM – 12:00 AM'
+    - 'Thursday: 11:00 AM – 12:00 AM'
+    - 'Friday: 11:00 AM – 12:00 AM'
+    - 'Saturday: 11:00 AM – 12:00 AM'
+    - 'Sunday: 11:00 AM – 12:00 AM'
+  hoursSource: https://thegrillbarcelona.es/contacta-con-nosotros-ahora/
 tags:
   - barcelona
   - grill
-quickAnswer: >-
-  The Grill Barcelona sits right at the foot of the Columbus Monument on Plaça
-  Portal de la Pau, where La Rambla meets the harbor — a mid-range Mediterranean
-  grill with a 4.8 rating from well over 3,000 reviews. Go right at 10am opening
-  or aim for a late dinner after 8pm to dodge the 1pm–8pm weekend crush. Budget
-  an hour to 90 minutes for a proper sit-down grilled meal.
+quickAnswer: The Grill Barcelona sits right at the foot of the Columbus Monument on Plaça Portal de la Pau, where La Rambla meets the harbor — a mid-range charcoal grill and steakhouse with a 4.8 rating from well over 3,000 reviews. Go right at 11am opening or aim for a late dinner after 8pm to dodge the 1pm–8pm weekend crush. Budget an hour to 90 minutes for a proper sit-down grilled meal.
 faq:
   - q: How do I get to The Grill Barcelona?
     a: Take the metro to Drassanes (L3), a two-minute walk down La Rambla toward the harbor, or walk from Barceloneta (L4), about 10–15 minutes along the waterfront.
   - q: When is the quietest time to visit?
-    a: Foot traffic is lowest at 10am–12pm and 9pm–11pm on weekdays, and at 10am–11am and 9pm–11pm on weekends. Avoid 1pm–8pm on Saturdays and Sundays, which is the busiest stretch in the forecast.
+    a: Foot traffic is lowest at 11am–12pm and 9pm–11pm on weekdays, and at 9pm–11pm on weekends. Avoid 1pm–8pm on Saturdays and Sundays, which is the busiest stretch in the forecast.
   - q: Do I need a reservation?
-    a: It's not strictly required, but with a 4.8 rating and heavy weekend traffic, booking ahead or arriving right at the 10am opening is a safer bet than walking in during peak afternoon hours.
+    a: It's not strictly required, but with a 4.8 rating and heavy weekend traffic, booking ahead or arriving right at the 11am opening is a safer bet than walking in during peak afternoon hours.
   - q: How much does a meal cost?
     a: It's mid-range for Barcelona — pricier than a casual tapas bar but well below fine-dining rates, despite the prime location by the Columbus Monument.
   - q: What's nearby to combine with a visit?
     a: The Columbus Monument, the start of La Rambla, Port Vell's marina, and the Museu Marítim are all within a few minutes' walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-27'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -96,7 +81,7 @@ It's not a hidden find, a 4.8 rating from thousands of reviews means everyone al
 
 ## What to eat
 
-This is a grill in the literal sense. Expect smoke, char marks, and a menu built around things cooked over live fire. Mediterranean staples dominate rather than heavy Catalan classics.
+This is a grill in the literal sense. Expect smoke, char marks, and a menu built around things cooked over live fire. Meat is the heart of it, with burgers and paellas on the menu too.
 
 Order from what the kitchen clearly does best:
 
@@ -115,15 +100,15 @@ If you're coming from the beach side, Barceloneta station (L4) is a 10–15 minu
 
 ## When to go
 
-The restaurant runs long hours daily, opening at 10am. It closes at 11pm Monday through Thursday and stretches to midnight Friday through Sunday.
+The restaurant runs long hours, from 11am to midnight every day.
 
-Weekends get busy fast, foot traffic here is forecast to be busiest between 1pm and 8pm on Saturdays and Sundays, exactly when cruise crowds and day-trippers pour off La Rambla. The quiet windows run 10am–12pm and 9pm–11pm on weekdays, and 10am–11am and 9pm–11pm on weekends.
+Weekends get busy fast, foot traffic here is forecast to be busiest between 1pm and 8pm on Saturdays and Sundays, exactly when cruise crowds and day-trippers pour off La Rambla. The quiet windows run 11am–12pm and 9pm–11pm on weekdays, and 9pm–11pm on weekends.
 
-Practically, that means: come for a late breakfast or early lunch right at opening, or push dinner past 8pm once the plaza crowds thin out.
+Practically, that means: come for an early lunch right at opening, or push dinner past 8pm once the plaza crowds thin out.
 
 ## How to visit like a local
 
-Because this sits on one of the most photographed squares in Barcelona, the biggest mistake visitors make is walking in cold at 2pm on a Saturday expecting a table. Don't. Aim for right at 10am opening or after 8pm in the evening instead.
+Because this sits on one of the most photographed squares in Barcelona, the biggest mistake visitors make is walking in cold at 2pm on a Saturday expecting a table. Don't. Aim for right at 11am opening or after 8pm in the evening instead.
 
 - **Booking:** given the rating and foot traffic, a reservation or at least a walk-by earlier in the day to check the queue is worth it, especially Friday through Sunday.
 - **Paying:** card and mobile payment are standard across Barcelona restaurants; carry a little cash for smaller nearby vendors, but you won't need it here.

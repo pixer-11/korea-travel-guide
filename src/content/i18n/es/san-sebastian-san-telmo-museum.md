@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: san-sebastian-san-telmo-museum
-srcHash: '463aa589b841'
+srcHash: 'dfcbd9d4e801'
 title: 'Museo San Telmo: guía de viaje de San Sebastián (4,5★)'
 description: 'El Museo San Telmo se encuentra en la Parte Vieja de San Sebastián, en la Plaza Zuloaga, y reúne historia, etnografía, arte y arqueología vascas dentro de un antiguo monasterio del siglo XVI. 4,5★ (4.278 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: El Museo San Telmo se encuentra en la Parte Vieja de San Sebastián, en la Plaza Zuloaga, y reúne historia, etnografía, arte y arqueología vascas dentro de un antiguo monasterio del siglo XVI. Abre de martes a domingo, de 10:00 a 20:00, y cierra los lunes. Las mañanas de fin de semana entre las 10:00 y las 11:00 son el momento más tranquilo; conviene evitar la franja entre el mediodía y las 20:00 los sábados y domingos si se prefiere esquivar las aglomeraciones.
+quickAnswer: El Museo San Telmo se encuentra en la Parte Vieja de San Sebastián, en la Plaza Zuloaga, y reúne historia, etnografía, arte y arqueología vascas dentro de un antiguo monasterio del siglo XVI. Abre de martes a domingo, de 10:00 a 20:00 de abril a octubre y de 10:00 a 19:00 de noviembre a marzo, y cierra los lunes salvo que sean festivos. Las mañanas de fin de semana entre las 10:00 y las 11:00 son el momento más tranquilo; conviene evitar llegar después del mediodía los sábados y domingos si se prefiere esquivar las aglomeraciones.
 faq:
   - q: ¿Cuál es el horario del Museo San Telmo?
-    a: Abre de martes a domingo, de 10:00 a 20:00, y permanece cerrado todo el día los lunes.
+    a: Abre de martes a domingo, de 10:00 a 20:00 de abril a octubre y de 10:00 a 19:00 de noviembre a marzo. Cierra los lunes salvo que sean festivos.
   - q: ¿Cuándo es el momento más tranquilo para visitarlo?
-    a: Las mañanas de fin de semana, entre las 10:00 y las 11:00, justo a la apertura, son el momento más calmado. Conviene evitar los fines de semana entre el mediodía y las 20:00, cuando la afluencia alcanza su punto máximo.
+    a: Las mañanas de fin de semana, entre las 10:00 y las 11:00, justo a la apertura, son el momento más calmado. Conviene evitar los fines de semana desde el mediodía hasta el cierre, cuando la afluencia alcanza su punto máximo.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
     a: La mayoría de los visitantes necesita entre 90 minutos y dos horas para recorrer las salas de etnografía, los murales de Sert en la antigua iglesia y el ala de arte contemporáneo.
   - q: ¿Cómo se llega al Museo San Telmo?
@@ -34,9 +34,9 @@ Si se llega desde las zonas más modernas de la ciudad, conviene dirigirse a la 
 
 ## Cómo organizarse según el horario
 
-El museo abre de martes a domingo, de 10:00 a 20:00, y cierra por completo los lunes.
+El museo abre de martes a domingo, de 10:00 a 20:00 de abril a octubre y de 10:00 a 19:00 de noviembre a marzo. Cierra los lunes, salvo los festivos, y también el 1 y el 20 de enero y el 25 de diciembre.
 
-Se trata de un único bloque horario largo, sin cierre a mediodía, lo que da bastante flexibilidad: se puede encajar la visita antes de comer, aprovecharla para resguardarse de un chaparrón por la tarde, o entrar durante la calma del final del día. Eso sí, conviene no planear la visita en lunes, ya que las puertas permanecen cerradas todo el día.
+Se trata de un único bloque horario largo, sin cierre a mediodía, lo que da bastante flexibilidad: se puede encajar la visita antes de comer, aprovecharla para resguardarse de un chaparrón por la tarde, o entrar durante la calma del final del día. Eso sí, conviene no planear la visita en un lunes corriente, ya que las puertas permanecen cerradas todo el día.
 
 ## Cómo esquivar las aglomeraciones
 

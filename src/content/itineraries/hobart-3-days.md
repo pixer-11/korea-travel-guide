@@ -13,7 +13,7 @@ faq:
   - q: Which day of the week should I start in Hobart?
     a: Start on Saturday for Salamanca Market, which runs only on Saturdays. That puts you at MONA on Monday, when it's quieter than at the weekend.
   - q: How much time should I set aside for Port Arthur on day two?
-    a: Allow five hours at Port Arthur Historic Site for the main ruins, a harbour cruise and the Isle of the Dead. Leave Hobart early and allow extra time for the journey back via Rosny Hill.
+    a: Allow five hours at Port Arthur Historic Site for the main ruins and a harbour cruise. The Isle of the Dead is a separate tour and needs extra time. Leave Hobart early and allow extra time for the journey back via Rosny Hill.
   - q: Will I have much time to take things slowly in Hobart?
     a: You can walk around the city centre and Salamanca at your own pace on Saturday. Get an early start on Sunday for the drive out to the Tasman Peninsula and five hours at Port Arthur. On Monday, linger over brunch in North Hobart, stroll through the gardens and spend the afternoon at MONA.
   - q: What can I do in Hobart if it rains?
@@ -49,7 +49,7 @@ itinerary:
     stops:
       - slug: hobart-port-arthur-historic-site
         slot: morning
-        why: Arrive early at Port Arthur to walk among the ruins of the former convict settlement. Allow five hours in all, including a harbour cruise and a visit to the Isle of the Dead.
+        why: Arrive early at Port Arthur to walk among the ruins of the former convict settlement. Allow five hours for the main ruins and the harbour cruise, and longer if you add the separate tour of the Isle of the Dead.
         dwellMin: 300
         walkToNext:
           km: 65.5
@@ -65,7 +65,7 @@ itinerary:
           transit: true
       - slug: hobart-salamanca-arts-centre
         slot: afternoon
-        why: Step inside the 19th-century sandstone warehouses at Salamanca Arts Centre in Battery Point. You have an hour and a half this afternoon to explore the galleries, artists' studios and small shops.
+        why: Step inside the 19th-century sandstone warehouses at Salamanca Arts Centre in Battery Point. The building shuts in the late afternoon, so set off from Port Arthur soon after lunch if you want time for the galleries, artists' studios and small shops.
         dwellMin: 90
         walkToNext: null
     rainSwapSlug: null

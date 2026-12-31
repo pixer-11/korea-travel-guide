@@ -89,7 +89,7 @@ faq:
       altitude.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-15'
+updatedDate: '2027-01-01'
 ---
 
 ## Cactus country above the rooftops
@@ -110,7 +110,7 @@ Footing on the canyon trails is uneven: loose stone, steps cut into rock, short 
 
 ## The cactus collection up close
 
-The cactus collection is the headline. The preserve's own description puts its large cactus collection and indigenous flora first. This is where to slow down and look at form: ribbed columns, spines arranged in spirals, tight clusters hugging the ground.
+The cactus collection is the headline. The preserve is known for its large cactus collection and indigenous flora. This is where to slow down and look at form: ribbed columns, spines arranged in spirals, tight clusters hugging the ground.
 
 Things worth watching for as you walk:
 

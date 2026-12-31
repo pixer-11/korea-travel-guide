@@ -20,11 +20,11 @@ faq:
     a: No. On day one you'll go from Minato City to Shibuya, and on day four you'll spend the morning in Shibuya before heading to Shinjuku for the afternoon and evening.
 itinerary:
   - label: Zojo-ji, Tokyo Tower and an evening in Tomigaya
-    intro: Spend the morning at Zojo-ji, where Tokyo Tower rises behind the wooden Sanmon gate. In the afternoon, walk over to the tower for the city views, then take public transport to Shibuya Crossing. From the crossing, walk 19 minutes to Tomigaya for an evening coffee or cocktail at a Nordic café-bar.
+    intro: Spend the morning at Zojo-ji, the temple right beside Tokyo Tower. In the afternoon, walk over to the tower for the city views, then take public transport to Shibuya Crossing. From the crossing, walk 19 minutes to Tomigaya for an evening coffee or cocktail at a Nordic café-bar.
     stops:
       - slug: tokyo-zojo-ji
         slot: morning
-        why: Come early in the morning to photograph the wooden Sanmon gate with Tokyo Tower behind it, before the crowds arrive. Allow 45 minutes to walk around the temple grounds and see the rows of Jizo statues.
+        why: Come early in the morning, before the crowds arrive, to see the main hall with Tokyo Tower rising beside it. The wooden Sanmon gate is covered up for restoration until November 2032. Allow 45 minutes to walk around the temple grounds and see the rows of Jizo statues.
         dwellMin: 45
         walkToNext:
           km: 0.4
@@ -32,7 +32,7 @@ itinerary:
           transit: false
       - slug: tokyo-tokyo-tower
         slot: afternoon
-        why: It's a five-minute walk from Zojo-ji to the tower you saw behind the temple gate. Head up to the Main Deck or Top Deck for an afternoon view across Tokyo before travelling to Shibuya.
+        why: It's a five-minute walk from Zojo-ji to the tower you saw from the temple. Head up to the Main Deck or Top Deck for an afternoon view across Tokyo before travelling to Shibuya.
         dwellMin: 75
         walkToNext:
           km: 5.3
@@ -48,7 +48,7 @@ itinerary:
           transit: false
       - slug: tokyo-fuglen-tokyo
         slot: evening
-        why: Walk 19 minutes from Shibuya Crossing to Fuglen Tokyo for an evening coffee or cocktail. Take a seat among the Scandinavian furniture from the 1960s.
+        why: Walk 19 minutes from Shibuya Crossing to Fuglen Tokyo for an evening coffee or cocktail. Take a seat among the Norwegian furniture from the 1940s to the 1970s.
         dwellMin: 90
         walkToNext: null
     rainSwapSlug: tokyo-ise-sueyoshi

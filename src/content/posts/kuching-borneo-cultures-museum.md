@@ -64,36 +64,23 @@ quickAnswer: >-
   vs 4:45pm on weekdays).
 faq:
   - q: How long should I spend at the Borneo Cultures Museum?
-    a: >-
-      Plan for two to three hours at minimum. With five full floors of dense
-      exhibits, enthusiasts often spend four hours or more.
+    a: Plan for two to three hours at minimum. With five full floors of dense exhibits, enthusiasts often spend four hours or more.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays between 9am and 10am, right at opening, are consistently the
-      calmest. Avoid weekend afternoons from 12pm to 4pm, when it's busiest.
+    a: Weekdays between 9am and 10am, right at opening, are consistently the calmest. Avoid weekend afternoons from 12pm to 4pm, when it's busiest.
   - q: What are the opening hours?
-    a: >-
-      9:00 AM–4:45 PM Monday to Friday, and a slightly shorter 9:30 AM–4:30 PM
-      on Saturday and Sunday. Confirm hours before visiting in case of holiday
-      changes.
+    a: 9:00 AM–4:45 PM Monday to Friday, and a slightly shorter 9:30 AM–4:30 PM on Saturday and Sunday. Confirm hours before visiting in case of holiday changes.
   - q: How do I get to the museum from central Kuching?
-    a: >-
-      It's a 10–15 minute walk along the waterfront promenade from the Old
-      Bazaar area, or a short, inexpensive Grab or taxi ride from anywhere else
-      in the city.
+    a: It's a 10–15 minute walk inland from the Old Bazaar area on the waterfront, or a short, inexpensive Grab or taxi ride from anywhere else in the city.
   - q: What else is nearby to combine with the visit?
-    a: >-
-      The Old Courthouse complex, Kuching Waterfront promenade, and Chinese
-      History Museum are all within easy walking distance for a full half-day
-      itinerary.
+    a: The Old Courthouse complex, Kuching Waterfront promenade, and Chinese History Museum are all within easy walking distance for a full half-day itinerary.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-12'
+updatedDate: '2027-01-01'
 ---
 
 ## Why it's worth your time
 
-You walk in expecting a standard regional museum and leave having spent half a day. The Borneo Cultures Museum opened in 2022 as the anchor of Kuching's revamped waterfront museum campus, and it's built at a scale that surprises first-time visitors: five floors, reportedly among the largest museum spaces in Malaysia.
+You walk in expecting a standard regional museum and leave having spent half a day. The Borneo Cultures Museum opened in 2022 as the anchor of Kuching's revamped museum campus, and it's built at a scale that surprises first-time visitors: five floors, reportedly among the largest museum spaces in Malaysia.
 
 The building itself sets the tone. Sweeping ramps and glass atriums connect the floors, with sightlines down into gallery spaces stacked with longhouse carvings, hornbill effigies and glass cases of prehistoric tools.
 
@@ -111,7 +98,7 @@ Labels are detailed and in both Malay and English, which is part of why a proper
 
 ## Getting there
 
-The museum sits on the Kuching waterfront, an easy walk from the old courthouse and the Sarawak Steamship building. If you're staying near the Kuching Waterfront or the Old Bazaar area, it's a 10–15 minute walk along the river promenade, genuinely pleasant in the early morning before the heat sets in.
+The museum sits inland from the waterfront on Jalan Tun Abang Haji Openg, linked by a bridge to the Old Sarawak Museum. If you're staying near the Kuching Waterfront or the Old Bazaar area, it's a 10–15 minute walk inland, genuinely pleasant in the early morning before the heat sets in.
 
 From further out, a Grab (the regional ride-hailing app) is the simplest option; taxis are also available and inexpensive by international standards. There's no dedicated public bus route worth relying on for tourists, so don't plan around one.
 
@@ -138,4 +125,4 @@ Locals and repeat visitors treat this as a half-day outing rather than a quick s
 
 ## Nearby to pair with your visit
 
-Once you're done, the Sarawak waterfront rewards a slow walk. The Old Courthouse complex sits close by with cafés and craft shops, and the Kuching Waterfront promenade itself is a good spot to decompress with river views before heading to your next stop, whether that's the Sarawak State Museum's older wing or the Chinese History Museum a short walk further along.
+Once you're done, the Sarawak waterfront rewards a slow walk. The Old Courthouse complex sits close by with cafés and craft shops, and the Kuching Waterfront promenade itself is a good spot to decompress with river views before heading to your next stop, such as the Chinese History Museum on the waterfront.

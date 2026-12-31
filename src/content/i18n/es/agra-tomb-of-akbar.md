@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: agra-tomb-of-akbar
-srcHash: '20465a28235c'
+srcHash: '76df78996153'
 title: 'Tumba de Akbar: Guía de viaje de Agra (4.4★)'
 description: 'La Tumba de Akbar se encuentra en Sikandra, en el extremo noroeste de Agra, a unos 10-13 km del Taj Mahal y del Fuerte de Agra. 4.4★ (6.452 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: La Tumba de Akbar se encuentra en Sikandra, en el extremo noroeste de Agra, a unos 10-13 km del Taj Mahal y del Fuerte de Agra. Abre todos los días de 6:00 a 18:00, y el momento más tranquilo para la visita es de 7:00 a 10:00 en días de semana o de 7:00 a 11:00 los fines de semana, mucho antes de la hora punta de 13:00 a 18:00 del fin de semana. Conviene reservar entre 60 y 90 minutos para recorrer los jardines y la cámara funeraria.
+quickAnswer: La Tumba de Akbar se encuentra en Sikandra, en el extremo noroeste de Agra, a unos 10-13 km del Taj Mahal y del Fuerte de Agra. Abre todos los días desde el amanecer hasta el atardecer, y el momento más tranquilo para la visita es de 7:00 a 10:00 en días de semana o de 7:00 a 11:00 los fines de semana, mucho antes de la hora punta de 13:00 a 18:00 del fin de semana. Conviene reservar entre 60 y 90 minutos para recorrer los jardines y la cámara funeraria.
 faq:
   - q: ¿Dónde se encuentra exactamente la Tumba de Akbar?
     a: Se encuentra en Sikandra, en las afueras noroccidentales de Agra, en Uttar Pradesh, a unos 10-13 km del Taj Mahal y del Fuerte de Agra.
   - q: ¿Cuál es el horario de apertura?
-    a: El recinto abre todos los días de la semana de 6:00 a 18:00, sin ningún día de cierre.
+    a: El recinto abre todos los días de la semana desde el amanecer hasta el atardecer, sin ningún día de cierre.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Entre semana, el momento más tranquilo es de 7:00 a 10:00, y los fines de semana de 7:00 a 11:00. Conviene evitar las tardes de fin de semana, de 13:00 a 18:00, cuando hay más afluencia.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
@@ -38,7 +38,7 @@ En el interior, el vestíbulo de entrada conserva techos de estuco pintado, desv
 
 ## Cuándo ir y cuánto tiempo dedicarle
 
-La puerta permanece abierta de 6:00 a 18:00 todos los días de la semana, sin cierres a mitad de semana que haya que tener en cuenta. La afluencia de visitantes sigue un patrón claro: los días de semana el momento más tranquilo es entre las 7:00 y las 10:00, y los fines de semana entre las 7:00 y las 11:00.
+La puerta permanece abierta durante las horas de luz todos los días de la semana, sin cierres a mitad de semana que haya que tener en cuenta. La afluencia de visitantes sigue un patrón claro: los días de semana el momento más tranquilo es entre las 7:00 y las 10:00, y los fines de semana entre las 7:00 y las 11:00.
 
 Conviene evitar llegar después de la 13:00 los fines de semana, cuando coinciden los grupos turísticos y las salidas familiares y los caminos alrededor de la tumba se congestionan. Además, visitar temprano ofrece una luz más suave para fotografiar la puerta de arenisca.
 

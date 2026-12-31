@@ -60,7 +60,7 @@ tags:
 quickAnswer: Xiangshan Firework Lookout is an open-air viewpoint on Xiangshan (Elephant Mountain) in Taipei's Xinyi District, looking straight at Taipei 101. Take the Red Line to Xiangshan Station and climb the trail. On weekends the lookout is usually quietest from 11am–5pm and busiest from 8am–9am.
 faq:
   - q: How do I get to Xiangshan Firework Lookout?
-    a: Take the Taipei Metro Red Line (Tamsui–Xinyi Line) to Xiangshan Station, one stop before Guangci/Fengtian Temple. Walk to the Elephant Mountain trailhead near Xiangshan Park, then climb the stone stairs up the hill.
+    a: Take the Taipei Metro Red Line (Tamsui–Xinyi Line) to Xiangshan Station, one stop before Guangci/Fengtian Temple. Walk to the Elephant Mountain trailhead near Xiangshan Park, then climb the stone stairs up the hill. Works on parts of the trail run until 13 April 2027, so follow the detour signs.
   - q: When is the quietest time to visit?
     a: On Saturdays and Sundays, you'll usually find the fewest people at the lookout between 11am and 5pm. Try not to go between 8am and 9am on Saturdays and Sundays, when morning hikers crowd the trail.
   - q: Is it open at night?
@@ -71,7 +71,7 @@ faq:
     a: The Elephant Mountain trail is mostly steep stone steps with handrails. It's short but sweaty in Taipei's humidity. Take water and go at your own pace.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-01'
 ---
 
 Taipei 101 fills the view here. It rises from the grid of Xinyi District below you, so close that you can count its stacked segments. Xiangshan Firework Lookout is one of the open viewing spots on Xiangshan, the hill English speakers call Elephant Mountain. The name tells you what it's for: watching the city's biggest fireworks from above, without a ticket or a rooftop bar.

@@ -32,7 +32,7 @@ itinerary:
           transit: false
       - slug: istanbul-topkapi-palace-museum
         slot: morning
-        why: The former seat of the Ottoman sultans is a short walk from Hagia Sophia. Give the courtyards, treasury and Harem three hours this morning, and book separate timed tickets for the palace and Harem in advance.
+        why: The former seat of the Ottoman sultans is a short walk from Hagia Sophia. Give the courtyards, treasury and Harem three hours this morning, and book the combined ticket for the palace and Harem online in advance.
         dwellMin: 180
         walkToNext:
           km: 1.7

@@ -48,28 +48,18 @@ quickAnswer: >-
   midday heat and the later groups.
 faq:
   - q: What days is Palacio de la Música open?
-    a: 'Wednesday to Sunday, 10am to 4pm. It is closed on Monday and Tuesday.'
+    a: Wednesday to Sunday, 10am to 4pm. It is closed on Monday and Tuesday.
   - q: How long should I spend there?
-    a: >-
-      Allow one and a half to two hours to take in the galleries and the
-      listening stations. Don't arrive after 3pm, because it closes at 4pm.
+    a: Allow one and a half to two hours to take in the galleries and the listening stations. Don't arrive after 3pm, because it closes at 4pm.
   - q: Where exactly is it and how do I get there?
-    a: >-
-      It's on Calle 58 beside Parque Santa Lucía in Mérida's Centro. That's
-      about a ten-minute walk north of Plaza Grande. From Paseo de Montejo, a
-      short Uber or Didi ride is easiest.
+    a: It's on Calle 58 at Calle 59 in Mérida's Centro. That's a couple of blocks from Plaza Grande. From Paseo de Montejo, a short Uber or Didi ride is easiest.
   - q: Is the museum good for non-Spanish speakers?
-    a: >-
-      Yes, because much of it is about listening to recordings. Expect a lot of
-      the wall text in Spanish, though, so a camera-translation app helps.
+    a: Yes, because much of it is about listening to recordings. Expect a lot of the wall text in Spanish, though, so a camera-translation app helps.
   - q: What can I combine it with nearby?
-    a: >-
-      Parque Santa Lucía is next door, and its Thursday-evening Serenata
-      Yucateca brings trova to life. Teatro José Peón Contreras, Plaza Grande,
-      the cathedral and Casa de Montejo are all within a few blocks.
+    a: Parque Santa Lucía is about three blocks away, and its Thursday-evening Serenata Yucateca brings trova to life. Plaza Grande, the cathedral and Casa de Montejo are all within a few blocks.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-10'
+updatedDate: '2027-01-01'
 ---
 
 ## A city's soundtrack, under one roof
@@ -80,9 +70,9 @@ The heart of the collection is the trova yucateca. This is the romantic guitar-a
 
 ## Finding it on Calle 58
 
-The address is C. 58 in Centro, beside Parque Santa Lucía. Mérida's old centre is a grid. Even-numbered streets run north to south and odd-numbered streets run east to west, so the address alone gets you there.
+The address is C. 58 in Centro, at the corner with Calle 59. Mérida's old centre is a grid. Even-numbered streets run north to south and odd-numbered streets run east to west, so the address alone gets you there.
 
-- **From Plaza Grande:** walk north a few blocks. It takes about ten minutes on the narrow colonial pavements.
+- **From Plaza Grande:** walk a couple of blocks along the narrow colonial pavements.
 - **From Paseo de Montejo hotels:** head south toward Centro on Calle 58 or 60. A short Uber or Didi ride saves you a sweaty walk.
 - **Driving:** street parking in Centro is tight. Paid lots (*estacionamientos*) on the surrounding blocks are the easier option.
 
@@ -118,14 +108,14 @@ Some etiquette helps in the listening rooms:
 - **Ask before filming performances** if a concert or event is on.
 - **Greet the staff** with a "buenos días" on the way in. It's ordinary politeness in Yucatán and gets you friendlier directions.
 
-The best way to use the museum is as a primer. On Thursday evenings, Parque Santa Lucía next door hosts the long-running Serenata Yucateca, with trova and folk dance in the open air. The museum is closed by then, so visit earlier in the week's opening days. That evening you'll recognise the songs.
+The best way to use the museum is as a primer. On Thursday evenings, Parque Santa Lucía, a short walk away, hosts the long-running Serenata Yucateca, with trova and folk dance in the open air. The museum is closed by then, so visit earlier in the week's opening days. That evening you'll recognise the songs.
 
 ## Pairing it with the rest of Centro
 
 Several of the old city's best stops are within a few blocks:
 
-- **Parque Santa Lucía:** the arcaded square right beside the museum, lined with restaurants.
-- **Teatro José Peón Contreras:** the grand early-1900s theatre a short walk west on Calle 60.
+- **Parque Santa Lucía:** the arcaded square about three blocks from the museum, lined with restaurants.
+- **Teatro José Peón Contreras:** the grand early-1900s theatre a short walk west on Calle 60, under restoration until about 2028 after a fire in November 2022.
 - **Plaza Grande:** the main square, home to the Catedral de San Ildefonso and the Casa de Montejo.
 - **Paseo de Montejo:** the boulevard of mansions to the north, best seen later in the day once the museum has closed.
 

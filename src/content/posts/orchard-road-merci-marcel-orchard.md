@@ -25,14 +25,11 @@ gallery:
 place:
   id: ChIJuTpnZVQZ2jEReDI4VP2u_w0
   name: MERCI MARCEL ORCHARD
-  address: >-
-    390 Orchard Road, 01-03 Palais Renaissance, 390 Orchard Rd, #01 - 03 / 04,
-    Singapore 238871
+  address: '390 Orchard Road, 01-03 Palais Renaissance, 390 Orchard Rd, #01 - 03 / 04, Singapore 238871'
   rating: 4.7
   userRatingsTotal: 4184
   priceLevel: 2
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=1008717244617208440&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=1008717244617208440&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 1.3065784
   lng: 103.8296124
@@ -66,13 +63,14 @@ place:
     venueId: ven_30775f753250563449446552456a325a51565a6e7054754a496843
   phone: +65 6970 9792
   openingHours:
-    - 'Monday: 8:00 AM – 10:30 PM'
-    - 'Tuesday: 8:00 AM – 10:30 PM'
-    - 'Wednesday: 8:00 AM – 11:30 PM'
-    - 'Thursday: 8:00 AM – 11:30 PM'
-    - 'Friday: 8:00 AM – 11:30 PM'
-    - 'Saturday: 8:00 AM – 11:30 PM'
-    - 'Sunday: 8:00 AM – 10:30 PM'
+    - 'Monday: 8:00 AM – 10:00 PM'
+    - 'Tuesday: 8:00 AM – 11:00 PM'
+    - 'Wednesday: 8:00 AM – 11:00 PM'
+    - 'Thursday: 8:00 AM – 11:00 PM'
+    - 'Friday: 8:00 AM – 11:30 PM'
+    - 'Saturday: 8:00 AM – 11:30 PM'
+    - 'Sunday: 8:00 AM – 10:00 PM'
+  hoursSource: https://mercimarcel.com/restaurants/orchard
 tags:
   - orchard road
   - local restaurant
@@ -107,19 +105,19 @@ faq:
       Palais Renaissance itself has boutique shopping, and ION Orchard, Ngee Ann
       City, and Wisma Atria are all within a 5–10 minute walk.
 aiGenerated: true
-updatedDate: '2026-10-16'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
-MERCI MARCEL is a French import. The Singapore branch sits inside Palais Renaissance, one of the older low-rise shopping arcades on Orchard Road, sandwiched between the glass towers of ION Orchard and Delfi Orchard. The brand built its reputation in Paris and Nice on a relaxed, plant-filled "eat all day" concept: croissants and coffee in the morning, salads and tartines at lunch, wine and bistro plates by evening.
+MERCI MARCEL is a Singapore group of French café-restaurants. The Orchard branch sits inside Palais Renaissance, a mall opened in 1993, between the Royal Thai Embassy and Orchard Towers. Its restaurants run on a relaxed, plant-filled "eat all day" concept: croissants and coffee in the morning, salads and tartines at lunch, wine and bistro plates by evening.
 
 The Orchard outlet carries that same format into a mall setting, which is part of its appeal. A genuine sit-down, unhurried meal option in a stretch of Orchard Road otherwise dominated by food courts and quick-turnover chains. A 4.7 rating across more than 4,000 reviews makes it one of the more consistently well-reviewed Western restaurants on this strip.
 
 ## Getting there
 
-The address is 390 Orchard Road, #01-03/04 Palais Renaissance, Singapore 238871. The nearest station is Orchard MRT (North-South Line), roughly a 5–8 minute walk, exit toward Orchard Road/Tanglin Road side (Exit A or E, depending on which concourse you surface from) and head west past Ngee Ann City and ION Orchard. Somerset MRT is a slightly longer walk in the other direction.
+The address is 390 Orchard Road, #01-03/04 Palais Renaissance, Singapore 238871. The nearest station is Orchard MRT (North-South Line), roughly a 5–8 minute walk, exit toward Orchard Road/Tanglin Road side (Exit A or E, depending on which concourse you surface from) and head west. Somerset MRT is a slightly longer walk in the other direction.
 
-Palais Renaissance itself is a smaller, boutique-heavy mall (Miu Miu, Balenciaga, and similar labels occupy the ground floor), so it's easy to miss if you're expecting a large mall entrance. Look for the low white building set back from the main road with outdoor seating visible from the street.
+Palais Renaissance itself is a smaller, boutique-heavy mall (Miu Miu, Balenciaga, and similar labels occupy the ground floor), so it's easy to miss if you're expecting a large mall entrance. The restaurant is right next to the mall entrance, with a leafy terrace.
 
 ## What to eat
 
@@ -127,7 +125,7 @@ Expect a French bistro-meets-café menu: think eggs Benedict and granola bowls f
 
 ## When to go
 
-Weekday breakfast (roughly 8–9am) and late weeknights from 9pm to 10pm (11pm Wednesday to Friday) are the calmest windows; weekend brunch, especially Saturday and Sunday between 11am and 2pm, draws the heaviest crowds because of the all-day breakfast menu. Weekend evenings from 6pm to 11pm (10pm on Sundays) are calm too, once shoppers finish up on Orchard Road. If you want the terrace-style seating that spills toward the mall's open-air corridor, arriving right at opening gives the best shot at grabbing it before it fills.
+Weekday breakfast (roughly 8–9am) and late weeknights from 9pm to 10pm (11pm Tuesday to Friday) are the calmest windows; weekend brunch, especially Saturday and Sunday between 11am and 2pm, draws the heaviest crowds because of the weekend brunch menu. Weekend evenings from 6pm to 11pm (10pm on Sundays) are calm too, once shoppers finish up on Orchard Road. If you want the terrace-style seating that spills toward the mall's open-air corridor, arriving right at opening gives the best shot at grabbing it before it fills.
 
 ## How to visit like a local
 

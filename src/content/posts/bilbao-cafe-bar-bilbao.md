@@ -1,6 +1,6 @@
 ---
 title: 'Café Bar: Bilbao Travel Guide (4.4★)'
-description: Café Bar Bilbao is a big, buzzy, retro-tiled café-bar on Plaza Berria in the Casco Viejo (Ibaiondo), open daily from 6:30am (9am weekends) to 11pm, serving coffee, beer and a long counter of Basque pintxos. 4.4★ (3,944 reviews). What visitors say, hours, and tips.
+description: Café Bar Bilbao is a big, buzzy, retro-tiled café-bar on Plaza Berria in the Casco Viejo (Ibaiondo), open from 7am to 11pm on weekdays, 8:30am to 10:30pm on Saturdays and 8:30am to 3pm on Sundays, serving coffee, beer and a long counter of Basque pintxos. 4.4★ (3,944 reviews). What visitors say, hours, and tips.
 country: Spain
 region: Bilbao
 category: trendy
@@ -16,61 +16,36 @@ gallery: []
 place:
   id: ChIJe3NnbtpPTg0RWXD8oGFrcDk
   name: Café Bar Bilbao
-  address: 'Pl. Berria, 6, Ibaiondo, 48005 Bilbao, Bizkaia, Spain'
+  address: Pl. Berria, 6, Ibaiondo, 48005 Bilbao, Bizkaia, Spain
   rating: 4.4
   userRatingsTotal: 3944
   priceLevel: 1
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=4138926124610383961&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=4138926124610383961&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 43.258771599999996
   lng: -2.9223703
   phone: +34 944 15 16 71
-  openingHours:
-    - 'Monday: 6:30 AM – 11:00 PM'
-    - 'Tuesday: 6:30 AM – 11:00 PM'
-    - 'Wednesday: 6:30 AM – 11:00 PM'
-    - 'Thursday: 6:30 AM – 11:00 PM'
-    - 'Friday: 6:30 AM – 11:00 PM'
-    - 'Saturday: 9:00 AM – 11:00 PM'
-    - 'Sunday: 9:00 AM – 11:00 PM'
   busyness:
     updated: 2026-08-03T00:00:00.000Z
     weekdayQuiet:
       - 7
       - 8
-    weekendQuiet:
-      - 9
-      - 15
-      - 16
-      - 17
-      - 18
-      - 19
-      - 20
-      - 21
-      - 22
-    weekendBusy:
-      - 12
-      - 13
-      - 14
-      - 15
-      - 16
-      - 17
-      - 18
-      - 19
-      - 20
-      - 21
-      - 22
+    weekendQuiet: [9, 15, 16, 17, 18, 19, 20, 21]
+    weekendBusy: [12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
     venueId: ven_6b44637246476f3844585752306754507074626e4e33654a496843
+  openingHours:
+    - 'Monday: 7:00 AM – 11:00 PM'
+    - 'Tuesday: 7:00 AM – 11:00 PM'
+    - 'Wednesday: 7:00 AM – 11:00 PM'
+    - 'Thursday: 7:00 AM – 11:00 PM'
+    - 'Friday: 7:00 AM – 11:00 PM'
+    - 'Saturday: 8:30 AM – 10:30 PM'
+    - 'Sunday: 8:30 AM – 3:00 PM'
+  hoursSource: https://bilbao-cafebar.com/contacto/
 tags:
   - bilbao
   - trendy cafe
-quickAnswer: >-
-  Café Bar Bilbao is a big, buzzy, retro-tiled café-bar on Plaza Berria in the
-  Casco Viejo (Ibaiondo), open daily from 6:30am (9am weekends) to 11pm, serving
-  coffee, beer and a long counter of Basque pintxos. Go on a weekday between 7am
-  and 9am for an empty room and a quiet coffee; weekends stay busy pretty much
-  all day, so if you want the buzz, arrive right at 9am opening.
+quickAnswer: Café Bar Bilbao is a big, buzzy, retro-tiled café-bar on Plaza Berria in the Casco Viejo (Ibaiondo), open from 7am to 11pm on weekdays, 8:30am to 10:30pm on Saturdays and 8:30am to 3pm on Sundays, serving coffee, beer and a long counter of Basque pintxos. Go on a weekday between 7am and 9am for an empty room and a quiet coffee; weekends stay busy pretty much all day, so if you want the buzz, come on a Saturday, or on a Sunday before the 3pm close.
 faq:
   - q: How do I get to Café Bar Bilbao?
     a: It's on Plaza Berria in the Casco Viejo (Ibaiondo district). The nearest metro stop is Casco Viejo, served by both Line 1 and Line 2, a few minutes' walk away.
@@ -79,17 +54,17 @@ faq:
   - q: What should I order?
     a: Basque pintxos straight off the bar counter — tortilla, jamón, croquetas — alongside a caña (small beer) or coffee. Pintxos are tracked by toothpicks left on your plate and tallied at the end.
   - q: What are the opening hours?
-    a: 6:30am–11pm Monday to Friday, and 9am–11pm on Saturday and Sunday. Always worth double-checking locally as hours can shift around holidays.
+    a: 7am–11pm Monday to Friday, 8:30am–10:30pm on Saturday and 8:30am–3pm on Sunday. Always worth double-checking locally as hours can shift around holidays.
   - q: Is it good value?
     a: Yes, it's budget-friendly by Bilbao standards, which is part of why it draws such a steady crowd of locals and visitors alike.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
 
-Plaza Berria doesn't look like much on a map, a modest square tucked into the grid of Bilbao's Casco Viejo, but Café Bar Bilbao is the reason people detour for it. Push through the door and the room opens up wider than you expect: high ceilings, worn mirrors, tiled floors, wooden fittings gone amber with decades of use.
+Plaza Berria, better known as Plaza Nueva, is the main square of Bilbao's Casco Viejo, and Café Bar Bilbao is a reason to linger there. Push through the door and the room opens up wider than you expect: high ceilings, worn mirrors, tiled floors, wooden fittings gone amber with decades of use.
 
 It's the kind of retro Spanish café-bar that looks like it hasn't changed its bones since the mid-20th century, even as the crowd around you skews younger and louder with every hour. The bar itself runs long, lined with trays of pintxos, the Basque cousin of tapas, small bites skewered with a toothpick so the bartender can tally your bill by counting sticks at the end.
 
@@ -97,7 +72,7 @@ It's the kind of retro Spanish café-bar that looks like it hasn't changed its b
 
 You're in Ibaiondo, right on the edge of the Casco Viejo, Bilbao's old town. The easiest anchor is Casco Viejo metro station (Line 1 and Line 2), a walk of a few minutes through the narrow streets that fan out from the Siete Calles. If you're coming from the Guggenheim or the Abandoibarra riverside, it's an easy 20–25 minute stroll along the Nervión, or a short tram/metro hop back into the old quarter.
 
-Plaza Berria itself is small and easy to miss on a first pass. Look for the crowd spilling out with glasses in hand, especially in the evening.
+Plaza Berria itself is a large neoclassical square lined with arcades. Look for the crowd spilling out with glasses in hand, especially in the evening.
 
 ## What to see and eat
 
@@ -107,7 +82,7 @@ The room itself is worth lingering in, the retro signage, the din of conversatio
 
 ## When to go
 
-The rhythm here is worth planning around. On weekdays, the calm window is early, 7am to 9am, when it's really just coffee, pastries, and locals passing through before work. After that, and especially through the weekend, the room fills steadily. Weekends run busy from around midday straight through to closing at 11pm, so there isn't really a lull to wait out, if you want the room to yourself, weekday early morning is your best and really only shot.
+The rhythm here is worth planning around. On weekdays, the calm window is early, 7am to 9am, when it's really just coffee, pastries, and locals passing through before work. After that, and especially through the weekend, the room fills steadily. Weekends run busy from around midday straight through to closing (10:30pm on Saturdays, 3pm on Sundays), so there isn't really a lull to wait out, if you want the room to yourself, weekday early morning is your best and really only shot.
 
 If you're coming for the classic pintxos-and-beer scene rather than quiet coffee, lean into the weekend crowd instead of fighting it. It's part of the experience.
 

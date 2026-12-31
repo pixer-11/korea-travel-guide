@@ -32,7 +32,7 @@ itinerary:
           transit: true
       - slug: siem-reap-bayon-temple
         slot: morning
-        why: After sunrise at the reservoir, head for Bayon's upper terraces. The morning light picks out the stone faces before the midday crowds arrive.
+        why: After sunrise at the reservoir, head for Bayon. The morning light picks out the stone faces on its towers before the midday crowds arrive.
         dwellMin: 75
         walkToNext:
           km: 0.5
@@ -40,7 +40,7 @@ itinerary:
           transit: false
       - slug: siem-reap-baphuon-temple
         slot: afternoon
-        why: Walk north from Bayon for seven minutes to reach Baphuon. The climb is steep, but the summit terrace is usually quieter than Bayon's upper terraces.
+        why: Walk north from Bayon for seven minutes to reach Baphuon. The climb is steep, but the summit terrace is usually quieter than Bayon.
         dwellMin: 38
         walkToNext:
           km: 2.4

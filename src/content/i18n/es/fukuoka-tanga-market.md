@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: fukuoka-tanga-market
-srcHash: '6244103899ae'
+srcHash: '9c47292981bb'
 title: 'Mercado de Tanga: guía de viaje de Fukuoka (4.0★)'
 description: En el distrito de Kokurakita, en Kitakyushu, el mercado de Tanga reúne más de 100 puestos bajo una galería cubierta. Es la versión de Kyushu del mercado Kuromon de Osaka, sin las multitudes de los viajes organizados extranjeros. Con una valoración de 4.0★ (5,881 reseñas), aquí encontrará qué opinan los visitantes, su horario y consejos prácticos.
 quickAnswer: En el distrito de Kokurakita, en Kitakyushu, el mercado de Tanga reúne más de 100 puestos bajo una galería cubierta. Es la versión de Kyushu del mercado Kuromon de Osaka, sin las multitudes de los viajes organizados extranjeros. Si busca el pescado más fresco y espacio para moverse, vaya un día laborable por la mañana, entre las 10am y el mediodía. Los domingos permanece cerrado y el resto de los días cierra a las 5pm, así que conviene plantearlo como una salida de media mañana que se alarga hasta la hora de comer, nunca como un plan de tarde-noche. Para recorrerlo sin prisa basta con una hora, aunque necesitará más si piensa ir picoteando de puesto en puesto.
 faq:
   - q: ¿Cómo se llega al mercado de Tanga?
-    a: Desde la estación JR de Kokura, en Kitakyushu, hay unos 10–15 minutos a pie. Por esa estación pasa la línea del Shinkansen que une Fukuoka/Hakata con Honshu. Salga por el lado sur, diríjase hacia el río Murasaki y siga las indicaciones de las galerías cubiertas.
+    a: Desde la estación JR de Kokura, en Kitakyushu, hay unos 10–15 minutos a pie. Por esa estación pasa la línea del Shinkansen que une Fukuoka/Hakata con Honshu. Salga por el lado sur, diríjase hacia el río Murasaki y siga las indicaciones de las galerías cubiertas, o tome el monorraíl hasta la estación de Tanga, a alrededor de un minuto a pie del mercado.
   - q: ¿Cuál es el horario?
     a: Abre de lunes a sábado, de 10am a 5pm. Como los domingos permanece cerrado todo el día, no le conviene programar la visita en domingo.
   - q: ¿Cuándo hay menos gente?
@@ -22,7 +22,7 @@ faq:
 
 Kitakyushu recibe muchos menos turistas que la ciudad de Fukuoka o Hakata, y justamente por eso el mercado de Tanga (Tanga Market) resulta tan distinto de los pulcros mercados gastronómicos que quizá ya conozca. Se trata de una galería comercial en plena actividad. Bajo un largo techo bajo se alinean más de cien puestos que llevan décadas abasteciendo las cocinas de la ciudad, hasta el punto de que los vecinos lo llaman «la cocina de Kitakyushu».
 
-Nada aquí se ha rediseñado pensando en Instagram: ni los toldos de chapa ondulada, ni los letreros pintados a mano, ni las cajas de poliestireno apiladas a la altura de la cintura entre hielo y escamas de pescado.
+Aquí verá toldos de chapa ondulada, letreros pintados a mano y cajas de poliestireno apiladas a la altura de la cintura entre hielo y escamas de pescado. Pero no todo es antiguo: un nuevo edificio del mercado, Tanga Market Ichibankan, abrió el 24 de noviembre de 2026 y cuenta con un espacio para comer lo que se compra.
 
 El mercado sigue latiendo al ritmo de los compradores de los restaurantes y de las abuelas del barrio que hacen aquí su compra diaria. Usted puede hacer la suya codo con codo con ellos.
 
@@ -38,7 +38,7 @@ No espere ambiente de menú degustación: la mayoría de los vendedores tiene pr
 
 ## Cómo llegar
 
-El mercado de Tanga se encuentra en el distrito de Kokurakita, en Kitakyushu, a unos 10–15 minutos a pie de la estación JR de Kokura. Por esa misma estación pasa la línea Shinkansen Sanyo/Kyushu, de modo que resulta una parada cómoda si viaja entre la ciudad de Fukuoka (Hakata) y Shimonoseki o Honshu. Salga por el lado sur de la estación de Kokura, camine hacia el río Murasaki y siga las indicaciones de las calles comerciales cubiertas.
+El mercado de Tanga se encuentra en el distrito de Kokurakita, en Kitakyushu, a unos 10–15 minutos a pie de la estación JR de Kokura. Por esa misma estación pasa la línea Shinkansen Sanyo/Kyushu, de modo que resulta una parada cómoda si viaja entre la ciudad de Fukuoka (Hakata) y Shimonoseki o Honshu. Salga por el lado sur de la estación de Kokura, camine hacia el río Murasaki y siga las indicaciones de las calles comerciales cubiertas (la estación de Tanga del monorraíl está a alrededor de un minuto del mercado).
 
 En esta zona del centro de Kokura se entrelazan varias galerías, y Tanga es solo una de ellas. Sus entradas, además, son muy discretas y es fácil pasar de largo sin darse cuenta, así que conviene echar un vistazo al mapa antes de ponerse en marcha.
 

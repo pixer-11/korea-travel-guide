@@ -68,32 +68,18 @@ quickAnswer: >-
   trade, faith and material culture galleries.
 faq:
   - q: How do I get to the Asian Civilisations Museum?
-    a: >-
-      It's about a 10-minute walk from Raffles Place MRT (North-South/East-West
-      lines) along the Singapore River, or a similar walk from City Hall MRT.
-      It's also directly accessible from Boat Quay and Clarke Quay on foot.
+    a: It's about a 5-minute walk from Raffles Place MRT (North-South/East-West lines, Exit H), or a somewhat longer walk from City Hall MRT. It's also directly accessible from Boat Quay and Clarke Quay on foot.
   - q: What is the quietest time to visit?
-    a: >-
-      Weekdays are steady and manageable from 10am to 8pm. On weekends, go right
-      at opening: 10am to 11am is calm before crowds build through the
-      afternoon.
+    a: 'Weekdays are steady and manageable from opening to closing time. On weekends, go right at opening: 10am to 11am is calm before crowds build through the afternoon.'
   - q: How long should I plan to spend there?
-    a: >-
-      Two to three hours is enough to see the Tang Shipwreck gallery plus two or
-      three other collections without rushing. Add extra time on Fridays, when
-      the museum stays open until 9pm.
+    a: Two to three hours is enough to see the Tang Shipwreck gallery plus two or three other collections without rushing. Add extra time on Fridays, when the museum stays open until 9pm.
   - q: What's the museum's must-see gallery?
-    a: >-
-      The Tang Shipwreck gallery, built around a 9th-century Arab dhow's cargo
-      recovered off Indonesia, is the collection most visitors remember best.
+    a: The Tang Shipwreck gallery, built around a 9th-century Arab dhow's cargo recovered off Indonesia, is the collection most visitors remember best.
   - q: Is it worth visiting on a weekend?
-    a: >-
-      Yes, but arrive right at 10am. Avoid showing up after 1pm on a Saturday or
-      Sunday, when it gets noticeably busier and stays that way into the
-      evening.
+    a: Yes, but arrive right at 10am. Avoid showing up after 1pm on a Saturday or Sunday, when it gets noticeably busier and stays that way into the evening.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 You come down Empress Place with the Singapore River on one side and the old colonial civic district on the other, and the museum's long neoclassical facade, all columns and deep verandahs, sits like it's still waiting for cargo ships to dock. Built in the 1860s as a government office, it now holds one of Southeast Asia's best collections tracing how goods, gods and ideas moved across Asia and washed up in Singapore.
 
@@ -122,7 +108,7 @@ Try to avoid arriving after 1pm on a Saturday or Sunday, when the museum fills a
 
 ## Getting there and around
 
-The museum sits at 1 Empress Pl, a ten-minute walk from Raffles Place MRT (North-South and East-West lines) along the river, or slightly closer from City Hall MRT. Boat Quay and Clarke Quay are both within easy walking distance for a meal before or after.
+The museum sits at 1 Empress Pl, a five-minute walk from Raffles Place MRT (North-South and East-West lines, Exit H), and a somewhat longer walk from City Hall MRT. Boat Quay and Clarke Quay are both within easy walking distance for a meal before or after.
 
 The building has no shortage of nearby landmarks: Cavenagh Bridge, the Raffles Landing Site statue, and the Victoria Theatre are all a few minutes' walk. Combine the museum with an evening stroll along the river once the day's heat breaks.
 
@@ -130,7 +116,7 @@ The building has no shortage of nearby landmarks: Cavenagh Bridge, the Raffles L
 
 Buy tickets online ahead of a weekend visit; the museum is consistently popular and walk-up queues build fast once the afternoon rush starts. Payment at the counter and cafe is by card or mobile pay almost everywhere in Singapore, so don't rely on cash.
 
-Free docent-led tours run on certain days and are worth timing your visit around if you want context beyond the object labels; check the schedule at the information desk when you arrive rather than assuming a tour is on.
+A highlights tour in English runs daily at various times and is worth timing your visit around if you want context beyond the object labels; check the schedule at the information desk when you arrive rather than assuming a tour is on.
 
 The mistake most first-timers make is trying to see everything. Pick two or three galleries, the Tang Shipwreck room and one faith-focused gallery are a strong combination, and go deep rather than skimming every floor.
 

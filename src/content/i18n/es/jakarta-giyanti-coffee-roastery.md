@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: jakarta-giyanti-coffee-roastery
-srcHash: '54c4637c7c5f'
+srcHash: '64fe6035cdd3'
 title: 'Giyanti Coffee Roastery: guía de viaje de Yakarta'
 description: Giyanti Coffee Roastery es una cafetería y tostaduría de especialidad ubicada en Jl. Surabaya, en Menteng, Yakarta Central, reconocida por sus granos indonesios de origen único (Gayo, Toraja, Flores, Kintamani) y por tostar el café en el propio local.
 quickAnswer: Giyanti Coffee Roastery es una cafetería y tostaduría de especialidad ubicada en Jl. Surabaya, en Menteng, Yakarta Central, reconocida por sus granos indonesios de origen único (Gayo, Toraja, Flores, Kintamani) y por tostar el café en el propio local. Conviene ir una mañana entre semana para evitar las multitudes, calcular una o dos horas de visita y aprovechar para combinar el café con el mercado de antigüedades que se instala justo en la puerta.
 faq:
   - q: ¿Cómo se llega a Giyanti Coffee Roastery sin auto propio?
-    a: Lo más sencillo es usar una aplicación de transporte con conductor, como Gojek o Grab, ya que el lugar no está directamente sobre una línea del MRT. La estación de MRT más cercana, Dukuh Atas BNI, queda a unos 15-20 minutos en coche, según el tráfico.
+    a: Lo más sencillo es usar una aplicación de transporte con conductor, como Gojek o Grab, ya que el lugar no está directamente sobre una línea del MRT. En tren, la estación de Cikini, de la línea KRL Commuter Line, está a solo unos minutos a pie. La estación de MRT más cercana, Dukuh Atas BNI, queda a unos 15-20 minutos en coche, según el tráfico.
   - q: ¿Cuánto cuesta el café en este lugar?
     a: 'Se ubica en un nivel de precio moderado para las cafeterías de especialidad de Yakarta: no es un café barato de la calle, pero tampoco tiene precios de lujo. Los precios exactos de la carta cambian, así que conviene consultarlos en el propio local o en sus redes sociales antes de la visita.'
   - q: ¿Cuál es el mejor momento para visitarlo y evitar las multitudes?
@@ -26,7 +26,7 @@ Con una calificación de 4.6 sobre más de 4.300 reseñas, se ha consolidado com
 
 ## Cómo llegar
 
-La dirección es Jl. Surabaya No. 20, en Menteng, Yakarta Central, uno de los barrios residenciales más antiguos y frondosos de la ciudad, trazado durante el periodo colonial holandés. El transporte público útil más cercano son las paradas del corredor de Transjakarta en la zona de Menteng o Surabaya; si se viaja en MRT, la estación Dukuh Atas BNI queda a unos 15-20 minutos en coche, o a una caminata bastante más larga, por lo que la mayoría de los visitantes llega mediante una aplicación de transporte con conductor (Gojek o Grab) en lugar de usar el tren.
+La dirección es Jl. Surabaya No. 20, en Menteng, Yakarta Central, uno de los barrios residenciales más antiguos y frondosos de la ciudad, trazado durante el periodo colonial holandés. La parada de tren más cercana es Cikini, en la línea KRL Commuter Line, a pocos minutos a pie; si se viaja en MRT, la estación Dukuh Atas BNI queda a unos 15-20 minutos en coche, o a una caminata bastante más larga, por lo que muchos visitantes llegan, en cambio, mediante una aplicación de transporte con conductor (Gojek o Grab).
 
 El tráfico en esta zona de Yakarta Central se complica a media mañana y vuelve a hacerlo por la tarde-noche, así que conviene tenerlo en cuenta al planear el horario. Hay estacionamiento en la calle, pero es limitado y se vuelve muy difícil de encontrar durante las horas del mercado de fin de semana.
 

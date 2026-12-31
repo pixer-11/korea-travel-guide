@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kanchanaburi-sai-yok-national-park
-srcHash: 'e9d35fbdd848'
+srcHash: '0c39ddb28250'
 title: 'Parque Nacional Sai Yok: Guía de viaje de Kanchanaburi (4,4★)'
 description: 'El Parque Nacional Sai Yok se encuentra a unos 100 km al noroeste de la ciudad de Kanchanaburi, junto al río Khwae Noi, cerca de la frontera con Myanmar. 4,4★ (2.613 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Parque Nacional Sai Yok se encuentra a unos 100 km al noroeste de la ciudad de Kanchanaburi, junto al río Khwae Noi, cerca de la frontera con Myanmar. Abre todos los días de 7:00 a 17:00, y sus principales atractivos son la cascada Sai Yok Yai (que cae directamente al río), la cueva Daowadueng y las casas flotantes donde se puede pasar la noche. Conviene reservar medio día para la cascada y las cuevas, o pernoctar en el río para disfrutarlo sin las multitudes de los autobuses turísticos.
@@ -47,6 +47,6 @@ Se trata de una parada muy conocida dentro del circuito de Kanchanaburi, a menud
 - Conviene usar sandalias o calzado acuático si se piensa vadear en Sai Yok Yai, ya que las rocas suelen estar resbaladizas.
 - Es mejor llevar una linterna frontal para la cueva Daowadueng en lugar de confiar únicamente en la iluminación instalada.
 - Si se llega en lancha de cola larga hasta una casa flotante, conviene guardar cámaras y teléfonos en una bolsa impermeable.
-- Combinar la visita con Hellfire Pass, unos 20 km más al norte, ayuda a rentabilizar el trayecto.
+- Combinar la visita con Hellfire Pass, unos 20 km más al norte, ayuda a rentabilizar el trayecto. Hellfire Pass cierra por mantenimiento durante tres semanas en mayo (del 3 al 23 de mayo en 2027).
 
 Las mañanas entre semana, justo después de la apertura a las 7:00, son el momento más tranquilo, antes de que lleguen los grupos turísticos y las excursiones escolares a media mañana.

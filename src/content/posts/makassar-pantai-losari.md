@@ -78,11 +78,11 @@ faq:
     a: Fort Rotterdam and Makassar's old Dutch colonial quarter are a short walk or quick becak ride away, and pair well with a Losari sunset stop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-15'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
-Pantai Losari isn't a swimming beach. It's Makassar's front porch. A long paved seafront on Jl. Somba Opu facing the Makassar Strait, it's where the whole city seems to exhale after the day's heat breaks.
+Pantai Losari isn't a swimming beach. It's Makassar's front porch. A long paved seafront on Jl. Penghibur facing the Makassar Strait, it's where the whole city seems to exhale after the day's heat breaks.
 
 The draw is the sky. Losari has long been marketed as a sunset spot, and on a clear evening the strait turns copper and pink behind the silhouettes of docked boats and the mosque domes further along the coast.
 

@@ -16,47 +16,47 @@ heroImage:
     y: 45
 gallery: []
 place:
-  id: "ChIJiaAMt7-6C20Rg-HgpqHzGAs"
-  name: "Waitangi Treaty Grounds"
-  address: "Tau Henare Drive, Waitangi 0293, New Zealand"
+  id: ChIJiaAMt7-6C20Rg-HgpqHzGAs
+  name: Waitangi Treaty Grounds
+  address: Tau Henare Drive, Waitangi 0293, New Zealand
   rating: 4.7
   userRatingsTotal: 4217
-  googleMapsUrl: "https://maps.google.com/?cid=799656809473302915&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=799656809473302915&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: -35.2677559
   lng: 174.08072249999998
-  phone: "+64 9 402 7437"
-  openingHours:
-    - "Monday: 9:00 AM – 5:00 PM"
-    - "Tuesday: 9:00 AM – 5:00 PM"
-    - "Wednesday: 9:00 AM – 5:00 PM"
-    - "Thursday: 9:00 AM – 5:00 PM"
-    - "Friday: 9:00 AM – 5:00 PM"
-    - "Saturday: 9:00 AM – 5:00 PM"
-    - "Sunday: 9:00 AM – 5:00 PM"
+  phone: +64 9 402 7437
   busyness:
     updated: '2026-12-28'
-    weekdayQuiet: [9]
-    weekendQuiet: [9]
-    weekendBusy: [12, 13, 14, 15]
-    venueId: 'ven_7341477a48717067482d6752303243362d37744d4161694a496843'
+    weekdayQuiet:
+      - 9
+    weekendQuiet:
+      - 9
+    weekendBusy:
+      - 12
+      - 13
+      - 14
+      - 15
+    venueId: ven_7341477a48717067482d6752303243362d37744d4161694a496843
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - "paihia"
   - "Waitangi Treaty Grounds"
-quickAnswer: Waitangi Treaty Grounds is just north of Paihia in the Bay of Islands, about a 30-minute waterfront walk over the Waitangi River bridge. It's where the Treaty of Waitangi was first signed on 6 February 1840. Give it three to four hours for the two museums, the Treaty House, the carved meeting house and the great waka. It opens 9am–5pm, but hours change through the year, so check the official site for this month's times.
+quickAnswer: Waitangi Treaty Grounds is just north of Paihia in the Bay of Islands, about a 30-minute waterfront walk over the Waitangi River bridge. It's where the Treaty of Waitangi was first signed on 6 February 1840. Give it three to four hours for the two museums, the Treaty House, the carved meeting house and the great waka. It opens 9am–5pm for most of the year and until 6pm in summer (from 26 December), and is closed on Christmas Day.
 faq:
   - q: How do I get to Waitangi Treaty Grounds from Paihia?
     a: Walk north along the Marsden Road waterfront from the Paihia wharf, cross the Waitangi River bridge and turn up Tau Henare Drive. It's about 2km and takes roughly 30 minutes. If you drive, there's parking at the visitor centre.
   - q: How long should I spend there?
     a: Allow three to four hours. That covers Te Kōngahu Museum, the guided walk, the cultural performance, the Treaty House and the waka. Add Te Rau Aroha and you could easily fill most of a day.
   - q: What are the opening hours?
-    a: It opens 9am–5pm. Hours change through the year and on some special days, so check the official Waitangi Treaty Grounds website before you go.
+    a: It opens 9am–5pm for most of the year and until 6pm in summer (from 26 December). It's closed on Christmas Day.
   - q: Is it worth visiting on Waitangi Day?
-    a: Yes, if you want to see the national commemorations and the waka Ngātokimatawhaorua out on the water on 6 February. Expect big crowds and speeches. For a calm look at the museums, choose another day.
+    a: Yes, if you want to see the national commemorations and the waka Ngātokimatawhaorua out on the water on 6 February. Expect big crowds and speeches. The museums and other buildings are closed to the public that day, so see them on another.
   - q: What else is nearby?
     a: From near the grounds, a mangrove walking track runs to Haruru Falls. You can also take a ferry from Paihia across the bay to Russell, where Christ Church is the oldest surviving church in New Zealand.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## A lawn that slopes down to the bay
@@ -93,7 +93,7 @@ Use the Māori names; staff do. Say *Waitangi* as "why-tung-ee", not "wait-angie
 
 ## Picking your day and your hours
 
-Waitangi Day, 6 February, is a national holiday. On that day the grounds become the centre of national commemorations, with speeches from politicians, a dawn service and the waka launched onto the bay. It's crowded and often politically charged, and it's worth seeing. Just don't come expecting a quiet look at the museum.
+Waitangi Day, 6 February, is a national holiday. On that day the grounds become the centre of national commemorations, with speeches from politicians, a dawn service and the waka launched onto the bay. It's crowded and often politically charged, and it's worth seeing. Just don't come for the museum, because all the buildings are closed to the public that day.
 
 For an ordinary visit, start in the morning. Do Te Kōngahu first, while you're fresh, because the context there makes everything outside easier to read. Then join the guided walk and the performance, and finish at the Treaty House and flagstaff in the afternoon.
 

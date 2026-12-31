@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: bhubaneswar-regional-museum-of-natural-history
-srcHash: 'e106cec20578'
+srcHash: 'fa80ed33fbfe'
 title: 'Museo Regional de Historia Natural: Guía de viaje de Bhubaneswar'
 description: El Museo Regional de Historia Natural se encuentra en Sachivalaya Marg, en Acharya Vihar, justo al lado del Planetario Pathani Samanta, y abre de 10am a 6pm todos los días excepto los lunes.
-quickAnswer: El Museo Regional de Historia Natural se encuentra en Sachivalaya Marg, en Acharya Vihar, justo al lado del Planetario Pathani Samanta, y abre de 10am a 6pm todos los días excepto los lunes. Calcula entre 90 minutos y dos horas para recorrer las galerías, el vivario y el jardín botánico para personas con discapacidad visual, y trata de llegar temprano o un día entre semana por la tarde, ya que los fines de semana se llena entre las 11am y las 6pm. La entrada es económica, pero conviene confirmar el precio actual en la taquilla, ya que suele cambiar.
+quickAnswer: El Museo Regional de Historia Natural se encuentra en Sachivalaya Marg, en Acharya Vihar, justo al lado del Planetario Pathani Samanta, y abre de 10am a 6pm todos los días excepto los lunes. Calcula entre 90 minutos y dos horas para recorrer las galerías, el vivario y el jardín botánico para personas con discapacidad visual, y trata de llegar temprano o un día entre semana por la tarde, ya que los fines de semana se llena entre las 11am y las 6pm. La entrada es gratuita.
 faq:
   - q: ¿Cuál es el horario de apertura?
     a: De 10:00 a.m. a 6:00 p.m. todos los días excepto los lunes, cuando el museo permanece completamente cerrado.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuándo hay menos gente?
     a: Los fines de semana entre las 11am y las 6pm son el momento de mayor afluencia, así que conviene ir un día entre semana, idealmente poco después de la apertura a las 10am, para una visita más tranquila.
   - q: ¿Cuál es el precio de la entrada?
-    a: Las entradas son económicas y se venden en la taquilla del lugar, pero el precio exacto cambia periódicamente, así que confírmalo al llegar en lugar de guiarte por una cifra antigua.
+    a: No se cobra entrada.
 ---
 
 ## Por qué ir
@@ -46,7 +46,7 @@ Si quieres tener las galerías para ti solo, apunta a una mañana entre semana, 
 
 Es una institución conocida y bien valorada, que muchas familias de Bhubaneswar ya consideran un paseo habitual en las vacaciones escolares, así que no esperes tenerlo para ti solo, sobre todo los fines de semana. El truco práctico local es la sincronización: ve un día entre semana, idealmente justo a la hora de apertura, y así evitarás tanto el calor de afuera como las multitudes de adentro.
 
-Las entradas se venden en una taquilla en el lugar y son económicas, pero los precios sí se revisan, así que trata cualquier cifra que hayas leído en línea como aproximada y lleva algo de efectivo. Por lo general, se permite fotografiar en las galerías, pero revisa la señalización cerca del vivario y de cualquier exhibición temporal, ya que las áreas con animales vivos a veces restringen el uso de flash.
+Por lo general, se permite fotografiar en las galerías, pero revisa la señalización cerca del vivario y de cualquier exhibición temporal, ya que las áreas con animales vivos a veces restringen el uso de flash.
 
 Combina la visita con el planetario contiguo si tienes medio día libre; muchos visitantes hacen ambas cosas seguidas, y combinarlas te ahorra un segundo viaje al otro lado de la ciudad. Usa calzado cómodo para el sendero del jardín táctil, y no apresures el recorrido por el jardín en braille: recompensa la calma más que cualquier otro rincón del museo.
 

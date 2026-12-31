@@ -46,30 +46,18 @@ quickAnswer: >-
   and pair it with Hinoki Village, a short walk away.
 faq:
   - q: Is Chiayi Old Prison open on Mondays?
-    a: No. It's closed on Mondays. From Tuesday to Sunday it opens 9am to 5pm.
+    a: No. It's closed on Mondays. From Tuesday to Sunday it opens 9am to 5pm, but it also closes for Lunar New Year, Tomb Sweeping Day, the Dragon Boat Festival and the Mid-Autumn Festival.
   - q: How long should I spend at Chiayi Old Prison?
-    a: >-
-      Allow 1 to 2 hours inside, depending on the tour. Add another hour or two
-      if you walk on to the old staff dormitories, Hinoki Village and Beimen
-      Station nearby.
+    a: Allow 1 to 2 hours inside, depending on the tour. Add another hour or two if you walk on to the old staff dormitories, Hinoki Village and Beimen Station nearby.
   - q: Are there English-language tours?
-    a: >-
-      Most docent tours are in Mandarin. Ask in advance through the Chiayi
-      Prison Museum's official channels whether an English tour can be arranged,
-      and check the current tour format before you go.
+    a: Most docent tours are in Mandarin. Ask in advance through the Chiayi Prison Museum's official channels whether an English tour can be arranged, and check the current tour format before you go.
   - q: How do I get there from Chiayi train station?
-    a: >-
-      It's roughly a 20 to 25 minute walk north-east of Chiayi TRA Station, or a
-      short taxi ride. From the HSR station, take the shuttle bus or BRT into
-      the city first.
+    a: It's roughly a 20 to 25 minute walk north-east of Chiayi TRA Station, or a short taxi ride. From the HSR station, take the shuttle bus or BRT into the city first.
   - q: What else is near Chiayi Old Prison?
-    a: >-
-      The former prison staff dormitories, Hinoki Village, Beimen Station on the
-      Alishan Forest Railway and Chiayi Forestry Culture Park are all within
-      walking distance.
+    a: The former prison staff dormitories, Hinoki Village, Beimen Station on the Alishan Forest Railway and Chiayi Forestry Culture Park are all within walking distance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Behind the Wall on Weixin Road
@@ -119,7 +107,7 @@ The streets around it are flat and quiet, lined with low-rise houses. Walking be
 
 ## Timing a Tuesday-to-Sunday Visit
 
-The one rule to remember: **it is closed on Mondays.** Every other day it opens 9am to 5pm, and weekend hours are the same as weekday hours.
+The main rule to remember: **it is closed on Mondays.** From Tuesday to Sunday it opens 9am to 5pm, with the same hours at weekends, but it also closes for Lunar New Year, Tomb Sweeping Day, the Dragon Boat Festival and the Mid-Autumn Festival.
 
 Allow 1 to 2 hours inside, depending on the tour and how long you stay at the hub. Arriving after 3:30pm leaves little time for a full walk before the 5pm close.
 

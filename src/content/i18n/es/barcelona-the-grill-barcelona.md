@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: barcelona-the-grill-barcelona
-srcHash: '9fd6fad75ad8'
+srcHash: '2bec798541ab'
 title: 'The Grill: dónde comer en Barcelona (4,8★)'
-description: 'The Grill Barcelona se encuentra justo a los pies del Monumento a Colón, en la Plaça Portal de la Pau, donde La Rambla desemboca en el puerto: un asador mediterráneo de gama media con una valoración de 4,8 basada en más de 3.000 reseñas.'
-quickAnswer: 'The Grill Barcelona se encuentra justo a los pies del Monumento a Colón, en la Plaça Portal de la Pau, donde La Rambla desemboca en el puerto: un asador mediterráneo de gama media con una valoración de 4,8 basada en más de 3.000 reseñas. Conviene ir nada más abrir, a las 10:00, o dejar la cena para después de las 20:00, así se evita la avalancha de fin de semana entre las 13:00 y las 20:00. Para una comida a la parrilla como es debido, hay que reservar entre una hora y hora y media.'
+description: 'The Grill Barcelona se encuentra justo a los pies del Monumento a Colón, en la Plaça Portal de la Pau, donde La Rambla desemboca en el puerto: una parrilla de carbón y asador de carnes de gama media con una valoración de 4,8 basada en más de 3.000 reseñas.'
+quickAnswer: 'The Grill Barcelona se encuentra justo a los pies del Monumento a Colón, en la Plaça Portal de la Pau, donde La Rambla desemboca en el puerto: una parrilla de carbón y asador de carnes de gama media con una valoración de 4,8 basada en más de 3.000 reseñas. Conviene ir nada más abrir, a las 11:00, o dejar la cena para después de las 20:00, así se evita la avalancha de fin de semana entre las 13:00 y las 20:00. Para una comida a la parrilla como es debido, hay que reservar entre una hora y hora y media.'
 faq:
   - q: ¿Cómo se llega a The Grill Barcelona?
     a: En metro hasta Drassanes (L3), a dos minutos a pie bajando La Rambla hacia el puerto, o caminando desde Barceloneta (L4), unos 10-15 minutos por el paseo marítimo.
   - q: ¿Cuál es el momento más tranquilo para ir?
-    a: La afluencia es menor de 10:00 a 12:00 y de 21:00 a 23:00 entre semana, y de 10:00 a 11:00 y de 21:00 a 23:00 los fines de semana; conviene evitar el horario de 13:00 a 20:00 los sábados y domingos, que es cuando se prevé la mayor afluencia.
+    a: La afluencia es menor de 11:00 a 12:00 y de 21:00 a 23:00 entre semana, y de 21:00 a 23:00 los fines de semana; conviene evitar el horario de 13:00 a 20:00 los sábados y domingos, que es cuando se prevé la mayor afluencia.
   - q: ¿Hace falta reserva?
-    a: No es estrictamente necesaria, pero con una valoración de 4,8 y mucha afluencia los fines de semana, es más seguro reservar con antelación o llegar justo a la apertura, a las 10:00, que presentarse sin avisar en las horas punta de la tarde.
+    a: No es estrictamente necesaria, pero con una valoración de 4,8 y mucha afluencia los fines de semana, es más seguro reservar con antelación o llegar justo a la apertura, a las 11:00, que presentarse sin avisar en las horas punta de la tarde.
   - q: ¿Cuánto cuesta comer aquí?
     a: 'Los precios son de gama media para Barcelona: más caro que un bar de tapas informal, pero muy por debajo de un restaurante de alta cocina, pese a la ubicación privilegiada junto al Monumento a Colón.'
   - q: ¿Qué hay cerca para combinar con la visita?
@@ -26,7 +26,7 @@ No es ningún secreto: una valoración de 4,8 basada en miles de reseñas signif
 
 ## Qué comer
 
-Aquí "parrilla" se toma en sentido literal: hay que esperar humo, marcas de carbón y una carta pensada para lo que se cocina a fuego vivo. Predominan los platos mediterráneos por encima de los grandes clásicos catalanes.
+Aquí "parrilla" se toma en sentido literal: hay que esperar humo, marcas de carbón y una carta pensada para lo que se cocina a fuego vivo. La carne es la protagonista, y en la carta también hay hamburguesas y paellas.
 
 Conviene pedir aquello que la cocina domina con claridad:
 
@@ -45,15 +45,15 @@ Si se viene desde el lado de la playa, la estación de Barceloneta (L4) queda a 
 
 ## Cuándo ir
 
-El restaurante abre a diario en un horario amplio, desde las 10:00. Cierra a las 23:00 de lunes a jueves, y amplía hasta la medianoche de viernes a domingo.
+El restaurante tiene un horario amplio: abre todos los días de 11:00 a medianoche.
 
-Los fines de semana se llena rápido: la afluencia prevista alcanza su punto máximo entre las 13:00 y las 20:00 los sábados y domingos, justo cuando los cruceros y los turistas de un día inundan La Rambla. Los tramos tranquilos van de 10:00 a 12:00 y de 21:00 a 23:00 entre semana, y de 10:00 a 11:00 y de 21:00 a 23:00 en fin de semana.
+Los fines de semana se llena rápido: la afluencia prevista alcanza su punto máximo entre las 13:00 y las 20:00 los sábados y domingos, justo cuando los cruceros y los turistas de un día inundan La Rambla. Los tramos tranquilos van de 11:00 a 12:00 y de 21:00 a 23:00 entre semana, y de 21:00 a 23:00 en fin de semana.
 
-En la práctica, esto significa que conviene ir a desayunar tarde o a comer temprano justo a la apertura, o bien retrasar la cena hasta después de las 20:00, cuando la plaza empieza a vaciarse.
+En la práctica, esto significa que conviene ir a comer temprano justo a la apertura, o bien retrasar la cena hasta después de las 20:00, cuando la plaza empieza a vaciarse.
 
 ## Cómo visitarlo como un local
 
-Al estar en una de las plazas más fotografiadas de Barcelona, el error más habitual de los visitantes es presentarse sin más un sábado a las 14:00 esperando encontrar mesa libre. Mejor no hacerlo: conviene apuntar a la apertura, a las 10:00, o a después de las 20:00 por la noche.
+Al estar en una de las plazas más fotografiadas de Barcelona, el error más habitual de los visitantes es presentarse sin más un sábado a las 14:00 esperando encontrar mesa libre. Mejor no hacerlo: conviene apuntar a la apertura, a las 11:00, o a después de las 20:00 por la noche.
 
 - **Reserva:** dada la valoración y la afluencia, merece la pena reservar o al menos pasarse antes por la puerta para ver cómo está la cola, sobre todo de viernes a domingo.
 - **Pago:** la tarjeta y el pago móvil son habituales en todos los restaurantes de Barcelona; conviene llevar algo de efectivo para los puestos pequeños de la zona, aunque aquí no hará falta.

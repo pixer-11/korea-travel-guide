@@ -25,61 +25,33 @@ gallery:
 place:
   id: ChIJd3UrcbkUDTURBbzMfk3-b2M
   name: Seongsan Ilchulbong
-  address: '78 Seongsan-ri, Seongsan-eup, Seogwipo, Jeju-do, South Korea'
+  address: 78 Seongsan-ri, Seongsan-eup, Seogwipo, Jeju-do, South Korea
   rating: 4.6
   userRatingsTotal: 4958
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=7165225140963032069&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=7165225140963032069&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 33.4591306
   lng: 126.9396195
   phone: +82 64-783-0959
-  openingHours:
-    - 'Monday: 5:00 AM – 6:00 PM'
-    - 'Tuesday: 5:00 AM – 6:00 PM'
-    - 'Wednesday: 5:00 AM – 6:00 PM'
-    - 'Thursday: 5:00 AM – 6:00 PM'
-    - 'Friday: 5:00 AM – 6:00 PM'
-    - 'Saturday: 5:00 AM – 6:00 PM'
-    - 'Sunday: 5:00 AM – 6:00 PM'
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - jeju
   - sunrise peak
-quickAnswer: >-
-  Seongsan Ilchulbong ("Sunrise Peak") is a dramatic volcanic tuff cone on
-  Jeju's east coast, famous for sunrise views from its crater rim after a 20-30
-  minute climb. Go early for the sunrise and lighter crowds; it's about 1-1.5
-  hours by intercity bus from Jeju City and pairs well with a nearby Udo island
-  ferry trip.
+quickAnswer: Seongsan Ilchulbong ("Sunrise Peak") is a dramatic volcanic tuff cone on Jeju's east coast, famous for sunrise views from its crater rim after a 20-30 minute climb. Go early for the sunrise and lighter crowds; it's about 1-1.5 hours by intercity bus from Jeju City and pairs well with a nearby Udo island ferry trip. It is closed on the first Monday of each month.
 faq:
   - q: How do I get to Seongsan Ilchulbong without a car?
-    a: >-
-      Take an intercity bus from Jeju City's bus terminal or Jeju International
-      Airport toward Seongsan-eup; the trip takes about 1 to 1.5 hours, and the
-      entrance is a short walk from the bus stop.
+    a: Take an intercity bus from Jeju City's bus terminal or Jeju International Airport toward Seongsan-eup; the trip takes about 1 to 1.5 hours, and the entrance is a short walk from the bus stop.
   - q: How long does the hike take?
-    a: >-
-      Most visitors spend 1 to 1.5 hours total, including a 20-30 minute climb
-      up a paved trail and staircase to the crater rim, a similar time back
-      down, and time for photos.
+    a: Most visitors spend 1 to 1.5 hours total, including a 20-30 minute climb up a paved trail and staircase to the crater rim, a similar time back down, and time for photos.
   - q: Is sunrise the best time to visit?
-    a: >-
-      Sunrise is the iconic experience and gives the peak its name, but it draws
-      large crowds, especially around New Year's. Late afternoon or early
-      evening offers a quieter, still scenic alternative.
+    a: Sunrise is the iconic experience and gives the peak its name, but it draws large crowds, especially around New Year's. Late afternoon or early evening offers a quieter, still scenic alternative.
   - q: Is there an entrance fee?
-    a: >-
-      Yes, there's a paid entry ticket at the base. Prices and opening hours
-      change seasonally, so check current rates and closing times (the gate
-      shuts before actual sunset/sunrise) before you go.
+    a: Yes, the summit climb needs a paid ticket. The site opens at 4:30am and closes at 8pm from May to August, runs 5am–7pm in March, April, September and October, and 6am–6pm from November to February. Ticket sales end an hour before closing, and the site is closed on the first Monday of each month (the next day if that Monday is a holiday).
   - q: What else is nearby?
-    a: >-
-      Udo Island (via ferry from nearby Seongsan Port), Seopjikoji's coastal
-      trails, and Gwangchigi Beach are all within a short drive or walk, making
-      it easy to build a half-day itinerary around the peak.
+    a: Udo Island (via ferry from nearby Seongsan Port), Seopjikoji's coastal trails, and Gwangchigi Beach are all within a short drive or walk, making it easy to build a half-day itinerary around the peak.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-08'
+updatedDate: '2027-01-01'
 ---
 
 ## Why Go
@@ -110,6 +82,6 @@ Outside of sunrise hours, late afternoon and early evening tend to be less crowd
 
 ## Nearby & Practical Tips
 
-Entry requires a paid ticket at the base. Prices are modest but subject to change, so confirm current admission and opening/closing times (which shift seasonally) before heading out, as the gate typically closes well before actual sunset or sunrise to allow time for the climb. Budget 1 to 1.5 hours total for the visit including photos at the summit.
+The summit climb requires a paid ticket. Opening and closing times shift with the season, so check them before heading out. Budget 1 to 1.5 hours total for the visit including photos at the summit.
 
 Nearby attractions worth pairing with Ilchulbong include Udo Island (reachable by ferry from Seongsan Port, a short drive from the peak), Seopjikoji coastal walking area, and Jeju Folk Village. Wear real walking shoes. The paved trail has uneven, sometimes slippery sections, particularly after rain.

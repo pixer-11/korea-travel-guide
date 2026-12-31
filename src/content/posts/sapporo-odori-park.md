@@ -1,6 +1,6 @@
 ---
 title: 'Odori Park: Sapporo Travel Guide (4.5★)'
-description: Odori Park is the long green spine that splits central Sapporo into north and south, running from Odori Station out to the TV Tower at Nishi 1-chome. 4.5★ (4,079 reviews). What visitors say, hours, and tips.
+description: Odori Park is the long green spine that splits central Sapporo into north and south, running from the TV Tower at Nishi 1-chome west to Nishi 12-chome. 4.5★ (4,079 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Sapporo
 category: attraction
@@ -44,41 +44,26 @@ place:
 tags:
   - sapporo
   - park
-quickAnswer: >-
-  Odori Park is the long green spine that splits central Sapporo into north and
-  south, running from Odori Station out to the TV Tower at Nishi 1-chome. It's
-  open 24 hours and free to walk any day of the year. Best time is early morning
-  for empty benches, or February for the Snow Festival crowds it's famous for.
+quickAnswer: Odori Park is the long green spine that splits central Sapporo into north and south, running from the TV Tower at Nishi 1-chome west to Nishi 12-chome. It's open 24 hours and free to walk any day of the year. Best time is early morning for empty benches, or February for the Snow Festival crowds it's famous for.
 faq:
   - q: How do I get to Odori Park?
-    a: >-
-      Take the subway to Odori Station (Namboku, Tozai, or Toho lines); the
-      station connects directly underground to the park's midsection.
+    a: Take the subway to Odori Station (Namboku, Tozai, or Toho lines); the station connects directly underground to the eastern blocks of the park.
   - q: Is there an entrance fee?
-    a: >-
-      No, the park itself is free and open 24 hours. Only the TV Tower
-      observation deck and select ticketed festival events cost extra.
+    a: No, the park itself is free and open 24 hours. Only the TV Tower observation deck and select ticketed festival events cost extra.
   - q: When is the best time to visit?
-    a: >-
-      For a quiet walk, early morning on an ordinary day works well. For the
-      famous Sapporo Snow Festival, come in February, but expect heavy crowds.
+    a: For a quiet walk, early morning on an ordinary day works well. For the famous Sapporo Snow Festival, come in February, but expect heavy crowds.
   - q: How long should I spend there?
-    a: >-
-      A straight walk end to end takes 20-30 minutes; add extra time for the TV
-      Tower, food carts, or festival exhibits.
+    a: A straight walk end to end takes 20-30 minutes; add extra time for the TV Tower, food carts, or festival exhibits.
   - q: What's nearby?
-    a: >-
-      The Sapporo TV Tower sits at the eastern end, the Clock Tower is a few
-      blocks north, and the Botanical Garden is near the western end of the
-      park.
+    a: The Sapporo TV Tower sits at the eastern end, the Clock Tower is a few blocks north, and the Botanical Garden is a few blocks north of Nishi 8-chome (closed in winter, from 4 November to 28 April).
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-05'
+updatedDate: '2027-01-01'
 ---
 
 ## Layout and how to navigate it
 
-Odori Park stretches roughly 1.5km east to west, split into 12 numbered blocks (chome) from Nishi 1 to Nishi 12. Odori Station, served by the Namboku, Tozai and Toho subway lines, sits right underneath the park's midsection, so most visitors surface directly into it.
+Odori Park stretches roughly 1.5km east to west, split into 12 numbered blocks (chome) from Nishi 1 to Nishi 12. Odori Station, served by the Namboku, Tozai and Toho subway lines, sits under the eastern blocks of the park, so most visitors surface directly into it.
 
 The Sapporo TV Tower marks the eastern end at Nishi 1-chome. Walk west and you pass fountains, flowerbeds, corn and potato carts, and lawn sections used for seasonal festivals. There's no gate and no closing time; the park is open 24 hours daily.
 
@@ -92,7 +77,7 @@ Each block has a distinct feel rather than repeating the same lawn-and-path form
 - **Nishi 3-4**: fountains and flower gardens, popular photo spots
 - **Nishi 6**: statue clusters and shaded benches
 - **Nishi 8-9**: open lawns often used for pop-up events
-- **Nishi 11-12**: closer to the Botanical Garden side, quieter and greener
+- **Nishi 11-12**: historic statues and a sunken rose garden, quieter and greener
 
 Roasted corn and grilled potato carts (*tomorokoshi* and *jagaimo*) operate seasonally along the park, a genuine Sapporo street food tradition rather than a tourist add-on.
 
@@ -111,7 +96,7 @@ Because it's a well-known, heavily visited attraction rather than a quiet find, 
 Treat Odori Park as a route, not a single stop, since it connects directly to other central Sapporo sights.
 
 - **Beat festival crowds**: arrive right at opening hours of surrounding attractions, since the park itself never closes; early morning is calmest during festival periods
-- **Combine it**: walk east to the TV Tower, or continue toward the Sapporo Clock Tower a few blocks north, or the Botanical Garden near the western end
+- **Combine it**: walk east to the TV Tower, or continue toward the Sapporo Clock Tower a few blocks north, or the Botanical Garden a few blocks north of Nishi 8 (closed in winter)
 - **Eat on the move**: buy corn or potato from a park cart rather than seeking a sit-down spot; it's the local way to snack here
 - **Dress for it**: Sapporo winters are severe, so if you're visiting for the Snow Festival, layer heavily and expect icy paths
 - **Skip the map anxiety**: the block numbering (chome) makes it hard to get lost; each cross street is signed

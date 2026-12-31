@@ -2,7 +2,7 @@
 lang: es
 slug: hong-kong-3-days
 sourceHash: 7da361230c77dc55be4cd0e4514c3ad76cbd74b3
-sourceText: b35e19db56cf3ad53e1e728fe692d179f291e212
+sourceText: ae24c0dda566ac468956a758c78566e67d80fb4f
 title: 'Hong Kong en 3 días: vistas del puerto, el Gran Buda de Lantau y la costa de Sai Kung'
 description: Pasee por el frente marítimo de Tsim Sha Tsui, visite el Museo del Espacio de Hong Kong y vea cómo se ilumina Victoria Harbour. Dedique un día a Ngong Ping y Chek Lap Kok y el último a las colinas de Sai Kung y una cena de marisco junto al mar.
 quickAnswer: El primer día, recorra la Avenida de las Estrellas, almuerce en Jordan y visite el Museo del Espacio de Hong Kong. Al anochecer, contemple las luces de Victoria Harbour. El segundo día, suba al Buda Tian Tan, recorra el Monasterio Po Lin y siga hasta el mirador de Chek Lap Kok. Dedique la última mañana al Sai Kung East Country Park, visite el muelle y el pueblo y cene en Sai Kung Seafood Street.
@@ -26,7 +26,7 @@ days:
     intro: Pase la mañana caminando por el Sai Kung East Country Park y baje al muelle público para ver las embarcaciones que van y vienen de las islas. Por la tarde, pasee sin prisa junto al mar y elija después el marisco para la cena en los viveros de Sai Kung Seafood Street.
 whys:
   central-avenue-of-stars-hk: Pasee temprano por la orilla de Tsim Sha Tsui, cuando todavía hay poca gente. Busque la estatua de Bruce Lee y fíjese en los nombres que reconoce entre las huellas de las manos de las estrellas del cine de Hong Kong.
-  jordan-australia-dairy-company: Para almorzar algo rápido en Jordan, pruebe las tostadas con huevos revueltos cremosos o la tortilla de claras al vapor. El personal va a toda prisa y es habitual compartir mesa.
+  jordan-australia-dairy-company: Para almorzar algo rápido en Jordan, pruebe las tostadas con huevos revueltos cremosos y, de postre, el flan de claras y leche al vapor. El personal va a toda prisa y es habitual compartir mesa.
   sai-kung-hong-kong-space-museum: Después de comer, busque la cúpula de color claro en Salisbury Road. En el Museo del Espacio de Hong Kong podrá recorrer las exposiciones y visitar el planetario a pocos pasos del paseo marítimo.
   hong-kong-victoria-harbour: Al salir del museo, vaya directo al paseo marítimo de Tsim Sha Tsui. Dedique una hora a Victoria Harbour mientras se encienden las luces de la otra orilla.
   lantau-island-tian-tan-buddha: Por la mañana, tome el teleférico o el autobús de Tung Chung a Ngong Ping. El Buda de bronce espera en lo alto de 268 escalones, y la primera hora tras la apertura es la más tranquila.

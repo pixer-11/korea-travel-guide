@@ -2,7 +2,7 @@
 lang: es
 slug: siem-reap-3-days
 sourceHash: c5246794ea7d71728f2376c0f80624e959afbe0c
-sourceText: 983e139833e633c4db414808df26d2ad7f6f164e
+sourceText: 3df95a7cb79102880cd6a886b936980d34620e34
 title: 'Itinerario de 3 días en Siem Reap: templos de Angkor, museo y el mercado antiguo'
 description: Contemple el amanecer en Srah Srang, recorra Angkor Thom y pase un día en el centro de Siem Reap antes de visitar Ta Prohm, Pre Rup y Banteay Srei.
 quickAnswer: El primer día, vea amanecer en Srah Srang, recorra Angkor Thom y suba a Phnom Bakheng para ver la puesta de sol. El segundo, visite el Museo Nacional de Angkor, los Jardines de la Independencia Real y Wat Bo. Pasee por el Mercado Viejo antes de terminar el día en Pub Street. El tercero, explore Preah Khan, Ta Prohm, Pre Rup y Banteay Srei.
@@ -26,8 +26,8 @@ days:
     intro: Recorra por la mañana los largos corredores de Preah Khan. Por la tarde, siga el trazado de las raíces entre las ruinas de Ta Prohm y suba la empinada escalinata de Pre Rup. Reserve tiempo para el trayecto a Banteay Srei y para apreciar sus tallas de arenisca.
 whys:
   siem-reap-srah-srang: Desde la terraza de piedra, entre las serpientes naga, verá salir el sol justo al otro lado del embalse. Llegue al amanecer para ver la luz suave reflejada en el agua en calma.
-  siem-reap-bayon-temple: Tras el amanecer en el embalse, suba a las terrazas superiores de Bayon. La luz de la mañana realza los rostros de piedra antes de que lleguen las multitudes del mediodía.
-  siem-reap-baphuon-temple: Camine siete minutos hacia el norte desde Bayon hasta Baphuon. La subida es empinada, pero en la terraza de la cima suele haber menos gente que en las terrazas superiores de Bayon.
+  siem-reap-bayon-temple: Tras el amanecer en el embalse, vaya a Bayon. La luz de la mañana realza los rostros de piedra de sus torres antes de que lleguen las multitudes del mediodía.
+  siem-reap-baphuon-temple: Camine siete minutos hacia el norte desde Bayon hasta Baphuon. La subida es empinada, pero en la terraza de la cima suele haber menos gente que en Bayon.
   siem-reap-south-gate-angkor-thom: Al salir de Angkor Thom, deténgase en la calzada para mirar de frente a los gigantes de piedra. Desde aquí puede seguir a pie hasta Phnom Bakheng.
   siem-reap-phnom-bakheng-temple: Suba al santuario de la colina para contemplar la panorámica de Angkor al atardecer. En la cima suele haber bastante gente, sobre todo los fines de semana.
   kep-angkor-national-museum: Dedique un par de horas a conocer la historia de los templos que vio ayer antes de adentrarse mañana en Angkor. Por la mañana, las salas están más tranquilas antes de que lleguen los autobuses turísticos.

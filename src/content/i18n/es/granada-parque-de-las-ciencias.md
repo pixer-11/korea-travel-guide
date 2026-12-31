@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: granada-parque-de-las-ciencias
-srcHash: 'c72c3f91c101'
+srcHash: '9dc90e997cbf'
 title: 'Parque de las Ciencias: Guía de viaje de Granada (4.5★)'
 description: El Parque de las Ciencias es el museo de ciencia interactivo de Granada, en el barrio de Ronda, a 15 minutos a pie o un breve trayecto en autobús al sur del centro histórico. 4.5★ (5,110 reseñas). Qué dicen los visitantes, horarios y consejos.
 quickAnswer: El Parque de las Ciencias es el museo de ciencia interactivo de Granada, en el barrio de Ronda, a 15 minutos a pie o un breve trayecto en autobús al sur del centro histórico, construido en torno a un pabellón principal interactivo, un planetario, un mariposario tropical con cúpula de cristal y una torre de observación con vistas panorámicas a Sierra Nevada. Reserva medio día (3-4 horas) para ver las exposiciones permanentes más una sesión de planetario, y consulta la web oficial antes de ir, ya que los horarios y la programación del planetario cambian según la temporada.
@@ -38,7 +38,7 @@ Varias líneas de autobús urbano que circulan por Camino de Ronda y Avenida de 
 
 Empieza por las exposiciones rotativas y permanentes del pabellón principal: estaciones interactivas que abarcan desde la mecánica hasta los sentidos, muy adecuadas para niños pero realmente atractivas también para adultos. Reserva entre 30 y 45 minutos para una sesión de planetario si el horario encaja con tu visita; las funciones siguen un horario independiente de la entrada general, así que consulta qué se proyecta y compra la entrada para un pase concreto en lugar de dar por hecho que puedes entrar sin más.
 
-El Mariposario merece el desvío hasta el extremo del complejo; ve despacio, aleja el objetivo de la cámara de la humedad durante un minuto para evitar que se empañe, y prepárate para que las mariposas se posen más cerca de lo que imaginas. Termina en la torre de observación para disfrutar de las vistas antes de irte; la subida es fácil y rápida, y ofrece el mejor panorama gratuito del recinto.
+El Mariposario merece el desvío hasta el extremo del complejo; ve despacio, aleja el objetivo de la cámara de la humedad durante un minuto para evitar que se empañe, y prepárate para que las mariposas se posen más cerca de lo que imaginas. Visita la torre de observación antes de irte: un ascensor te sube, normalmente se baja a pie, y ofrece el mejor panorama del recinto. Abre de 11:00 a 14:00 y de 17:00 a 18:30 de martes a sábado, y de 11:00 a 14:00 los domingos y festivos.
 
 ## Cuándo ir
 
@@ -52,4 +52,4 @@ Compra la entrada general y, si quieres el planetario, la entrada con hora para 
 
 El pago se hace con tarjeta o efectivo en la taquilla, como es habitual; no existe cultura de propinas en los museos españoles. El error que más cometen los visitantes es tratarlo como un añadido rápido entre la Alhambra y la comida: el complejo es realmente grande, distribuido en varios edificios y espacios exteriores, y ir con prisas significa arriesgarse a perderse por completo el mariposario o la torre.
 
-Confirma el horario de apertura actual y la programación del planetario en la web oficial antes de ir, ya que ambos cambian según la temporada.
+El parque cierra el 1 y el 6 de enero, el 1 de mayo y el 25 de diciembre. Confirma el horario de apertura y la programación del planetario en la web oficial antes de ir.

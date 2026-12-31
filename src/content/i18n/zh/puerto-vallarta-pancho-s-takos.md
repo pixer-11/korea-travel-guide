@@ -1,10 +1,10 @@
 ---
 lang: zh
 slug: puerto-vallarta-pancho-s-takos
-srcHash: '526d6df19d0c'
+srcHash: 'e583b4b89967'
 title: 巴亚尔塔港美食推荐：Pancho's Takos（4.5★）
 description: Pancho's Takos位于巴亚尔塔港浪漫区（Zona Romántica）Basilio Badillo 162，是一家价格适中、人气火爆的塔可餐厅，评分4.5★（5,309条评价）。本文汇总食客评价、营业时间和实用建议。
-quickAnswer: Pancho's Takos是一家价格适中、人气火爆的塔可餐厅，地址在巴亚尔塔港浪漫区（Zona Romántica）的Basilio Badillo 162。餐厅只做晚市，周一至周六下午4点营业到晚上11:30，周日休息。晚餐高峰期通常要排队，想尽快入座，最省事的办法就是赶在下午4点开门前后到店。
+quickAnswer: Pancho's Takos是一家价格适中、人气火爆的塔可餐厅，地址在巴亚尔塔港浪漫区（Zona Romántica）的Basilio Badillo 162。餐厅只做晚市，周一至周六下午4点营业到晚上11:30，周日休息。晚餐高峰期通常要排队，想尽快入座，最省事的办法就是赶在下午4点开门前后到店。店里不能刷卡，记得带现金。
 faq:
   - q: Pancho's Takos具体在哪里？
     a: 餐厅位于浪漫区（Zona Romántica）的Basilio Badillo 162。浪漫区是巴亚尔塔港的老城区，在夸莱河（Río Cuale）以南。餐厅所在的这条美食街从洛斯穆埃尔托斯海滩（Los Muertos Beach）向内陆延伸。从海滨大道（Malecón）出发，过河后一路往南就能步行抵达。
@@ -52,7 +52,7 @@ Pancho's Takos人气很旺，这一点人尽皆知。与其指望到店就能坐
 
 如果门口有领位员或等位名单，就报上姓名和人数；没有的话，就在人行道上排队。一般要等人到齐了才好安排座位，所以最好等迟到的同伴赶来后再一起排队。
 
-入座时问一下能不能刷卡，同时备些比索以防万一。在墨西哥的堂食餐厅，小费一般给10到15 percent。可以留现金，也可以在刷卡时告诉服务员要加多少小费（propina）。
+店里不能刷卡，请带够支付整顿饭的比索。在墨西哥的堂食餐厅，小费一般给10到15 percent。小费留现金即可。
 
 ## 如何前往浪漫区
 

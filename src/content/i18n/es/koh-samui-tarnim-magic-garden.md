@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: koh-samui-tarnim-magic-garden
-srcHash: 'b4588ab33ca7'
+srcHash: '65f0250522ba'
 title: 'Tarnim Magic Garden: guía de viaje de Koh Samui'
-description: Tarnim Magic Garden (también llamado Tarnim Magic Garden o "Buddha Magic Garden") es un jardín de esculturas en lo alto de una colina en Na Mueang, en el lado sur de Koh Samui.
-quickAnswer: Tarnim Magic Garden (también llamado Tarnim Magic Garden o "Buddha Magic Garden") es un jardín de esculturas en lo alto de una colina en Na Mueang, en el lado sur de Koh Samui, que se disfruta mejor a primera hora de la mañana o a última hora de la tarde para evitar el calor del mediodía y la luz dura en las fotos. Calcula entre 45 y 90 minutos, usa calzado fácil de quitar y combina la visita con las cercanas cascadas de Na Mueang, un poco más adelante por la misma carretera. Un coche o una scooter es la forma más práctica de llegar, ya que se encuentra en lo alto de una empinada carretera de colina que sale de la Ruta 4169.
+description: Tarnim Magic Garden (también llamado Secret Buddha Garden o Magic Garden) es un jardín de esculturas en lo alto de una colina en Na Mueang, en el lado sur de Koh Samui.
+quickAnswer: Tarnim Magic Garden (también llamado Secret Buddha Garden o Magic Garden) es un jardín de esculturas en lo alto de una colina en Na Mueang, en el lado sur de Koh Samui, que se disfruta mejor a primera hora de la mañana o a última hora de la tarde para evitar el calor del mediodía y la luz dura en las fotos. Calcula entre 45 y 90 minutos, usa calzado fácil de quitar y combina la visita con las cercanas cascadas de Na Mueang, un poco más adelante por la misma carretera. Un coche o una scooter es la forma más práctica de llegar, ya que se encuentra en lo alto de una empinada carretera de colina que sale de la Ruta 4169.
 faq:
   - q: ¿Cómo llego a Tarnim Magic Garden sin alquilar una scooter?
     a: Reserva un taxi o pide a tu hotel que te consiga un conductor; no existe una ruta de autobús turístico dedicada, y el tramo final del camino es lo bastante empinado como para que muchos visitantes prefieran ir con conductor.
@@ -28,13 +28,13 @@ No es una experiencia de museo pulida; se acerca más a un excéntrico santuario
 
 El jardín se encuentra en el interior de Na Mueang, en el distrito de Ko Samui, provincia de Surat Thani, en una ladera junto a la Ruta 4169 (la carretera perimetral que rodea la isla). Samui no cuenta con una red de autobuses públicos orientada a turistas, así que la mayoría de los visitantes llega en scooter alquilada, taxi privado o con un conductor contratado a través de su hotel.
 
-Espera un tramo final de carretera empinada y estrecha que sube hasta la entrada; es manejable en scooter, pero conviene tomarlo con calma, especialmente después de la lluvia, cuando la superficie puede volverse resbaladiza. Si no te sientes seguro conduciendo por las colinas de Samui, un taxi desde Chaweng o Lamai tarda entre 20 y 30 minutos aproximadamente, según el tráfico y dónde te hospedes.
+Espera un tramo final de carretera empinada y estrecha que sube hasta la entrada; no es apto para motociclistas novatos y conviene tomarlo con calma, especialmente después de la lluvia, cuando la superficie puede volverse resbaladiza. Si no te sientes seguro conduciendo por las colinas de Samui, un taxi desde Chaweng o Lamai tarda entre 20 y 30 minutos aproximadamente, según el tráfico y dónde te hospedes.
 
 Marca en el GPS "Tarnim Magic Garden" o usa el plus code de la zona FXMV+5Q9, Na Mueang, ya que la señalización en la calle puede ser inconsistente.
 
 ## Qué ver
 
-El principal atractivo es simplemente pasear: las estatuas están muy juntas a lo largo de senderos de piedra, por lo que caminas casi rozando enormes figuras de Buda, hileras de esculturas de animales y escenas más pequeñas. Busca las figuras del Buda reclinado, las escaleras de naga (serpiente) y las pequeñas pozas de cascada que bordean parte del recorrido; las "cascadas" mencionadas en la propia descripción del sitio son caídas de agua modestas y de origen natural, no una gran atracción como las cataratas de Na Mueang, así que no esperes ese volumen.
+El principal atractivo es simplemente pasear: las estatuas están muy juntas a lo largo de senderos de piedra, por lo que caminas casi rozando enormes figuras de Buda, hileras de esculturas de animales y escenas más pequeñas. Busca las figuras del Buda reclinado, las escaleras de naga (serpiente) y las pequeñas pozas de cascada que bordean parte del recorrido. Son caídas de agua modestas y de origen natural, así que no esperes el volumen de las cataratas de Na Mueang.
 
 La fotografía es la actividad principal aquí; la densa disposición de estatuas contra el verde de la selva permite tomas panorámicas impactantes, y la luz de la mañana suele ser más suave que el sol del mediodía. Como en la mayoría de los sitios de temática budista en Tailandia, viste de forma modesta (hombros y rodillas cubiertos) y quítate el calzado donde se indique cerca de las zonas de santuario.
 

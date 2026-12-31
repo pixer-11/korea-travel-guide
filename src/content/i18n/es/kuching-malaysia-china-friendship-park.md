@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: kuching-malaysia-china-friendship-park
-srcHash: 'bbfc0d2b727c'
+srcHash: '0a934278f639'
 title: 'Parque de la Amistad Malasia-China: Guía de viaje de Kuching (4.6★)'
-description: 'El Parque de la Amistad Malasia-China es un espacio verde junto al río en Tabuan Heights, Kuching, abierto todos los días de 5:00 a 22:00. 4.6★ (4,999 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Parque de la Amistad Malasia-China es un espacio verde junto al río en Tabuan Heights, Kuching, abierto todos los días de 5:00 a 22:00. Conviene ir en horario de mañana entre semana (7:00–15:00) o temprano el fin de semana (7:00–11:00) para disfrutar de un paseo tranquilo, evitando las tardes y noches de fin de semana (16:00–22:00), cuando se llena de gente. Lo mejor es verlo como una parada gratuita y sencilla de 45 a 60 minutos para caminar, salir a trotar o tomar fotos a la hora dorada sobre el río Sarawak.
+description: 'El Parque de la Amistad Malasia-China es un espacio verde junto a un lago en Tabuan Heights, Kuching, abierto todos los días de 5:00 a 22:00. 4.6★ (4,999 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El Parque de la Amistad Malasia-China es un espacio verde junto a un lago en Tabuan Heights, Kuching, abierto todos los días de 5:00 a 22:00. Conviene ir en horario de mañana entre semana (7:00–15:00) o temprano el fin de semana (7:00–11:00) para disfrutar de un paseo tranquilo, evitando las tardes y noches de fin de semana (16:00–22:00), cuando se llena de gente. Lo mejor es verlo como una parada gratuita y sencilla de 45 a 60 minutos para caminar, salir a trotar o tomar fotos a la hora dorada junto al lago.
 faq:
   - q: ¿Cómo llego al Parque de la Amistad Malasia-China desde el centro de Kuching?
     a: El trayecto en coche, taxi o aplicación de transporte desde el Kuching Waterfront principal toma entre 10 y 15 minutos. No hay servicio directo de tren ni autobuses frecuentes, así que conducir o tomar un taxi corto es la opción más práctica.
@@ -15,23 +15,23 @@ faq:
   - q: ¿Hay costo de entrada?
     a: No, la entrada al parque es gratuita.
   - q: ¿Cuánto tiempo debería planear pasar aquí?
-    a: La mayoría de los visitantes pasa entre 45 minutos y una hora recorriendo los senderos, contemplando la pagoda y sentándose junto al río. Quienes salen a trotar o las familias con niños suelen quedarse más tiempo.
+    a: La mayoría de los visitantes pasa entre 45 minutos y una hora recorriendo los senderos, contemplando la pagoda y sentándose junto al lago. Quienes salen a trotar o las familias con niños suelen quedarse más tiempo.
 ---
 
 ## Por qué ir
 
-Aquí se viene por el río, no por los monumentos. El Parque de la Amistad Malasia-China se extiende a lo largo de un recodo del río Sarawak, en Tabuan Heights, a pocos kilómetros del centro de la ciudad, y todo su atractivo radica en el cielo abierto sobre las aguas pardas y lentas.
+Aquí se viene por el lago, no por los monumentos. El Parque de la Amistad Malasia-China se extiende alrededor de un lago en Tabuan Heights, a pocos kilómetros del centro de la ciudad, y todo su atractivo radica en el cielo abierto sobre el agua.
 
-El parque se construyó para conmemorar los lazos bilaterales entre Malasia y China, y los detalles de su diseño resultan evidentes de inmediato. Patios pavimentados, una estructura al estilo pagoda y setos cuidadosamente recortados le dan un aire formal y simétrico, muy distinto de otros tramos ribereños de Kuching, como el waterfront del centro.
+El parque se construyó para conmemorar los lazos bilaterales entre Malasia y China, y los detalles de su diseño resultan evidentes de inmediato. Patios pavimentados, una estructura al estilo pagoda y setos cuidadosamente recortados le dan un aire formal y simétrico, muy distinto de los tramos ribereños como el waterfront del centro.
 
 ## Qué encontrarás realmente
 
 El elemento central es una pagoda de varios niveles cerca del agua, cuyos detalles en rojo y dorado brillan con la luz de la tarde. Amplios senderos pavimentados rodean céspedes y parterres de flores, con la sombra de árboles jóvenes que todavía no han crecido lo suficiente como para bloquear el sol del mediodía.
 
-Los bancos miran hacia el río, y los habitantes locales los usan tal como cabría esperar: leyendo, dormitando o viendo pasar los botes. Hay un área de juegos infantiles a un lado, y quienes salen a trotar aprovechan el sendero perimetral como circuito.
+Los bancos miran hacia el lago, y los habitantes locales los usan tal como cabría esperar: leyendo, dormitando o mirando los peces. Hay un área de juegos infantiles a un lado, y quienes salen a trotar aprovechan el sendero perimetral como circuito.
 
-- La pagoda y su plataforma de observación sobre el río
-- Bancos junto al río y céspedes abiertos para sentarse o hacer un picnic
+- La pagoda y su plataforma de observación junto al lago
+- Bancos junto al lago y céspedes abiertos para sentarse o hacer un picnic
 - Un área de juegos para niños
 - Amplios senderos pavimentados, aptos para cochecitos, sillas de ruedas o un paseo tranquilo en bicicleta
 
@@ -41,7 +41,7 @@ El parque abre todos los días de 5:00 a 22:00, lo que ofrece un margen amplio p
 
 Los fines de semana conviene llegar temprano: de 7:00 a 11:00 es la ventana de calma antes de que empiecen a llegar familias y grupos. Es mejor evitar las tardes y noches de fin de semana, aproximadamente de 16:00 a 22:00, cuando los senderos y la zona de la pagoda se llenan de verdad.
 
-La mañana temprano también resulta el momento más agradable en cuanto al clima, antes de que se instale la humedad del mediodía en Kuching. La puesta de sol es el otro momento ideal: la pagoda se ilumina y el río adquiere un tono cobrizo, aunque a esa hora compartirás la vista con más gente.
+La mañana temprano también resulta el momento más agradable en cuanto al clima, antes de que se instale la humedad del mediodía en Kuching. La puesta de sol es el otro momento ideal: la pagoda se ilumina y el lago adquiere un tono cobrizo, aunque a esa hora compartirás la vista con más gente.
 
 ## Cómo llegar
 
@@ -49,7 +49,7 @@ El parque se ubica en Jalan Song, en Tabuan Heights, en la orilla opuesta al wat
 
 Si te alojas cerca del Kuching Waterfront principal o de la zona del Old Courthouse, calcula un trayecto de entre 10 y 15 minutos, según el tráfico y los cruces de puentes. Hay estacionamiento disponible en el lugar, y suele ser bastante sencillo fuera de las horas pico de fin de semana.
 
-Algunos visitantes combinan esta parada con un recorrido más largo por la ribera, aprovechando para conocer otros puntos a lo largo del río Sarawak antes o después.
+Algunos visitantes combinan esta parada con una visita al waterfront del río Sarawak antes o después.
 
 ## Cómo visitarlo como un local
 
@@ -59,8 +59,8 @@ Los habitantes de la zona lo ven como un lugar para hacer ejercicio, no solo par
 - **Evitar**: las tardes y noches de fin de semana (16:00–22:00), cuando se concentra más gente
 - **Costo**: la entrada es gratuita
 - **Etiqueta**: mantén el volumen bajo cerca de los bancos donde la gente dormita o lee; es un espacio público compartido, no un sitio turístico con personal que organice el flujo de visitantes
-- **Fotos**: capta la pagoda desde la plataforma inferior junto al agua para lograr el ángulo clásico que combina el río con la línea del tejado
+- **Fotos**: capta la pagoda desde la plataforma inferior junto al agua para lograr el ángulo clásico que combina el agua con la línea del tejado
 
 El error más común de los visitantes es llegar un sábado al atardecer esperando una foto tranquila, justo cuando el parque está más concurrido. Si adelantas la visita unas horas, obtendrás la misma vista con mucha menos gente.
 
-Lleva agua y protección solar si vas al mediodía, ya que la sombra es escasa una vez que te alejas de los senderos arbolados. El parque no cuenta con puestos de comida formales en su interior, así que conviene comer antes o planear una parada cercana después.
+Lleva agua y protección solar si vas al mediodía, ya que la sombra es escasa una vez que te alejas de los senderos arbolados. El parque cuenta con una casa de té que sirve bebidas de té; para una comida, conviene comer antes o planear una parada cercana después.

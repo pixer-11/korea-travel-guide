@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: kaikoura-whale-watch-kaikoura
-srcHash: '49de6dc8d29b'
+srcHash: '61672cdc10ed'
 title: 'Whale Watch Kaikoura: guía de viaje (4.7★)'
 description: Whale Watch Kaikoura zarpa desde Whaleway Station Road, en Kaikōura, a unas dos horas y media en coche al norte de Christchurch por la State Highway 1. Con una valoración de 4.7★ (4,940 reseñas), aquí encontrará opiniones de los visitantes, horarios y consejos.
-quickAnswer: Whale Watch Kaikoura zarpa desde Whaleway Station Road, en Kaikōura, a unas dos horas y media en coche al norte de Christchurch por la State Highway 1. Sus catamaranes se adentran sobre el cañón de Kaikōura en busca de cachalotes, y no es raro avistar también delfines oscuros y lobos marinos. Conviene reservar con antelación, tomar una pastilla contra el mareo antes de embarcar y dejar libre otra mañana por si el estado del mar obliga a cancelar la salida.
+quickAnswer: Whale Watch Kaikoura zarpa desde Whaleway Station Road, en Kaikōura, a unas dos horas y media en coche al norte de Christchurch por la State Highway 1. Sus catamaranes se adentran sobre el cañón de Kaikōura en busca de cachalotes, y no es raro avistar también delfines oscuros y lobos marinos. Conviene reservar con antelación, tomar una pastilla contra el mareo antes de embarcar y dejar libre otra mañana por si el estado del mar obliga a cancelar la salida. No se admiten niños menores de 3 años en la excursión.
 faq:
   - q: ¿Cómo se llega a Whale Watch Kaikoura?
-    a: En coche, desde Christchurch hacia el norte por la State Highway 1, en unas dos horas y media, o bien en el tren Coastal Pacific. La base se encuentra en la antigua estación de ferrocarril de Whaleway Station Road, en Kaikōura, así que el tren para casi en la puerta.
+    a: En coche, desde Christchurch hacia el norte por la State Highway 1, en unas dos horas y media, o bien en el tren Coastal Pacific, que circula de septiembre a abril. La base se encuentra en la antigua estación de ferrocarril de Whaleway Station Road, en Kaikōura, así que el tren para casi en la puerta.
   - q: ¿Veré una ballena con toda seguridad?
     a: Las mayores probabilidades corresponden a los cachalotes, ya que los machos viven todo el año en el cañón de Kaikōura. Aun así, nada está garantizado. Las condiciones para las salidas en las que no se avista ninguna ballena figuran en la página oficial de reservas.
   - q: ¿Qué ocurre si hace mal tiempo?
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuál es la mejor época para ir?
     a: Los cachalotes pueden verse cualquier mes. Las ballenas jorobadas pasan sobre todo en junio y julio, mientras que en verano el mar está más tranquilo, aunque las salidas se llenan antes.
   - q: ¿Cuánto dura la excursión?
-    a: Calcule unas tres horas y media desde que se presenta en la base hasta que regresa a tierra. La mayor parte de ese tiempo transcurre en el mar.
+    a: Calcule unas tres horas y cuarto desde que se presenta en la base hasta que regresa a tierra. De ese tiempo, algo más de dos horas transcurren en el mar.
 ---
 
 ## Un cañón a un paso de la playa
@@ -34,14 +34,14 @@ Los cachalotes son lo seguro de la excursión. Todo lo demás depende de la temp
 - **Orcas**: visitantes ocasionales a lo largo del año
 - **Albatros y petreles**: siguen a la embarcación sobre el cañón
 
-Calcule unas tres horas y media para la excursión completa, desde que se presenta en la estación hasta que vuelve a pisar tierra.
+Calcule unas tres horas y cuarto para la excursión completa, desde que se presenta en la estación hasta que vuelve a pisar tierra.
 
 ## Reservas, embarque y oleaje
 
-La base ocupa el antiguo edificio de la estación de ferrocarril, en Whaleway Station Road, de modo que quien llega en el tren Coastal Pacific se baja prácticamente en la puerta. La oficina abre la mayoría de los días de 8:30am–5pm y los lunes cierra a las 4:30pm. Los horarios de salida varían según la temporada, por lo que es mejor consultar en la web oficial el calendario del mes.
+La base ocupa el antiguo edificio de la estación de ferrocarril, en Whaleway Station Road, de modo que quien llega en el tren Coastal Pacific (de septiembre a abril, excepto el día de Navidad) se baja prácticamente en la puerta. El horario habitual de la oficina es de 9am–4:30pm, más amplio cuando las excursiones lo requieren, y hay excursiones todos los días excepto el de Navidad. Los horarios de salida varían según la temporada, por lo que es mejor consultar en la web oficial el calendario del mes.
 
-- **Reserve con antelación** en verano y en vacaciones escolares, porque las salidas se llenan.
-- **Preséntese con tiempo.** La confirmación indica la hora exacta, y quien llega tarde puede perder su plaza.
+- **Reserve con antelación** en verano y en vacaciones escolares, porque las salidas se llenan. No se admiten niños menores de 3 años en la excursión.
+- **Preséntese con tiempo.** La hora que figura en su reserva es la de salida. Llegue 30 minutos antes, porque la facturación cierra 5 minutos antes de la salida.
 - **Permanezca sentado** en la cabina mientras la embarcación esté en marcha. La tripulación abre las cubiertas exteriores cuando el barco se detiene cerca de una ballena.
 - **Prevenga el mareo antes de embarcar.** Las pastillas surten más efecto si se toman con antelación, y el oleaje del cañón puede ser molesto incluso en días de aspecto tranquilo.
 - **Abríguese por capas.** En mar abierto hace frío en cualquier época del año.

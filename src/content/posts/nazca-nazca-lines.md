@@ -45,6 +45,7 @@ faq:
     a: "The Maria Reiche Museum near the mirador, the Cantalloc Aqueducts with their spiral stone openings, and Chauchilla Cemetery with its desert tombs and textile-wrapped mummies."
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## Drawn by Moving Stones
@@ -68,7 +69,7 @@ From the ground, the lines just look like faint scratches. You need height.
 
 **The overflight.** Small Cessnas take off from María Reiche Neuman Aerodrome on the edge of Nazca town. The standard circuit takes about 30–35 minutes. The pilot banks hard to the left and then to the right over each figure, so both sides of the cabin get a view. Some operators also fly from Pisco or Ica, which means a longer flight but no overnight stay in Nazca.
 
-**The mirador.** A metal observation tower stands beside the Panamericana Sur, north of town. From the top you see the Tree and the Hands, which the highway was built straight through. Nearby there's also a natural hill you can climb. It's a good choice if you get airsick or are on a tight budget.
+**The mirador.** A metal observation tower stands beside the Panamericana Sur, north of town. From the top you see the Tree and the Hands. The highway itself was built straight through another figure, the Lizard. Nearby there's also a natural hill you can climb. It's a good choice if you get airsick or are on a tight budget.
 
 ## Booking the Flight Without Regret
 
@@ -78,7 +79,7 @@ How you book makes a big difference to how the flight goes.
 - **Eat lightly.** The tight turns make plenty of people queasy. Have a small breakfast, and take motion-sickness tablets about an hour before you fly if you're prone to it.
 - **Bring your passport.** Each passenger is checked in by name, and the aircraft is balanced by weight. Expect to be weighed.
 - **Check what the fare includes.** An airport usage fee is charged separately at the aerodrome. The current amount is posted at the terminal, so ask your agency whether it's in your quote.
-- **Stay off the lines.** Walking on the pampa is banned, because footprints and tyre marks stay for decades. The 1990s Pan-American Highway cut and later vehicle damage show how fragile the surface is.
+- **Stay off the lines.** Walking on the pampa is banned, because footprints and tyre marks stay for decades. The Pan-American Highway, cut through the Lizard figure in 1938, and later vehicle damage show how fragile the surface is.
 
 Choose an operator with a clear safety record and book through a registered agency, not a touter at the bus station. You can usually pay agencies by card or in cash. Smaller operators may prefer soles.
 

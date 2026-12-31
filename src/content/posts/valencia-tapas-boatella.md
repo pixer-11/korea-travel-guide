@@ -86,7 +86,7 @@ faq:
     a: An hour to 90 minutes is typical for a few rounds of tapas; it also works well as a quicker breakfast or coffee stop given the early 8am opening.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -103,7 +103,7 @@ If you're coming from the beach or the Turia Gardens, any city bus heading into 
 
 ## What to eat
 
-The kitchen works the market-to-counter angle hard: expect grilled or fried pescaíto (small fried fish), clams, mussels, and grilled octopus alongside croquettes and jamón. Paella and other rice dishes show up on the menu too, though in a city with dedicated rice specialists nearby, this is more a solid, convenient version than a destination dish in itself. Finish with a classic dessert, flan or an orange-scented arroz con leche if it's on offer that day.
+The kitchen works the market-to-counter angle hard: expect pescaíto (small fried fish), clams, mussels, and Galician-style octopus alongside croquettes and jamón. Paella and other rice dishes show up on the menu too, though in a city with dedicated rice specialists nearby, this is more a solid, convenient version than a destination dish in itself. Finish with a classic dessert, flan or an orange-scented arroz con leche if it's on offer that day.
 
 Portions are tapas-sized, so plan to order several plates between two or three people rather than one dish each. Prices sit at the budget-friendly end for a spot in this location, which is part of why it fills up.
 
@@ -111,11 +111,11 @@ Portions are tapas-sized, so plan to order several plates between two or three p
 
 Boatella is closed Tuesday and Wednesday, so build those out of your plans entirely, a common trip-up for visitors who assume every restaurant near the market runs seven days a week. On the days it's open (Monday, Thursday through Sunday), hours run 8am to 11pm, so it works equally well for a coffee-and-pastry breakfast, a late lunch after browsing the market stalls, or an early dinner before heading into the old town for the evening.
 
-The crowd data is unambiguous about timing: weekends get genuinely busy from 11am straight through to closing, while the calm window is early, 8 to 9am, before the market crowds spill over into the plaza.
+Timing matters: weekends get genuinely busy from 11am straight through to closing, while the calm window is early, 8 to 9am, before the market crowds spill over into the plaza.
 
 ## How to visit like a local
 
-This is a well-known, busy address, not a quiet find, so the smart move is timing, not secrecy. If you want a table without a wait, especially on Friday through Sunday, show up right at opening or just after, in that 8–9am quiet stretch, and treat it as a market-morning breakfast rather than a dinner reservation. If you can only come later, expect a queue or standing room at the bar counter, and don't be surprised if outdoor tables are wait-listed while the counter has open stools.
+This is a well-known, busy address, not a quiet find, so the smart move is timing, not secrecy. If you want a table without a wait, especially on Friday through Sunday, show up right at opening or just after, in that 8–9am quiet stretch, and treat it as a market-morning breakfast rather than a dinner reservation (the Mercado Central itself is closed on Sundays). If you can only come later, expect a queue or standing room at the bar counter, and don't be surprised if outdoor tables are wait-listed while the counter has open stools.
 
 Order tapas-style: pick two or three small plates per person and share, rather than ordering full portions solo. That's how the menu is designed and how you'll get the best value. Payment is by card or cash as at most Spanish bars, and tipping is not obligatory; rounding up or leaving small change is the norm rather than a percentage tip.
 

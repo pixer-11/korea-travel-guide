@@ -76,7 +76,7 @@ faq:
       opening are calmer.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-21'
+updatedDate: '2027-01-01'
 ---
 
 ## What's actually here
@@ -108,7 +108,7 @@ This is a well-known stop on the Kanchanaburi circuit, often paired with the Hel
 - Wear sandals or water shoes if you plan to wade at Sai Yok Yai; the rocks stay slick.
 - Bring a headlamp for Daowadueng Cave rather than relying only on installed lights.
 - Pack a dry bag for cameras and phones if you're arriving by longtail boat to a raft house.
-- Combine the visit with Hellfire Pass, about 20km further north, to make the drive worthwhile.
+- Combine the visit with Hellfire Pass, about 20km further north, to make the drive worthwhile. It closes for maintenance for three weeks in May (3 to 23 May in 2027).
 
 Weekday mornings, right after the 7am opening, are the quietest window before tour groups and school trips build through midday.
 

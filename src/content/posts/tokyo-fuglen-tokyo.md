@@ -66,12 +66,12 @@ place:
 tags:
   - tokyo
   - trendy cafe
-quickAnswer: Fuglen Tokyo is a Norwegian-import café-bar in the Tomigaya area of Shibuya, near Yoyogi Park, known for third-wave coffee and Nordic pastries by day and inventive cocktails by night. Go on a weekday morning for coffee and cinnamon buns without a wait, or after 8pm for the bar menu in a cozy, vintage 1960s-Scandinavian-furnished room. It's about a 10-12 minute walk from Yoyogi-Hachiman or Yoyogi-Koen stations, cash and card both accepted, moderately priced.
+quickAnswer: Fuglen Tokyo is a Norwegian-import café-bar in the Tomigaya area of Shibuya, near Yoyogi Park, known for third-wave coffee and Nordic pastries by day and inventive cocktails by night. Go on a weekday morning for coffee and cinnamon buns without a wait, or after 6pm for the bar menu in a cozy, vintage 1960s-Scandinavian-furnished room. It's about a 5-minute walk from Yoyogi-Koen station or 7 minutes from Yoyogi-Hachiman, cash and card both accepted, moderately priced.
 faq:
   - q: How do I get to Fuglen Tokyo by train?
-    a: Walk about 10-12 minutes from Yoyogi-Hachiman Station (Odakyu Line) or Yoyogi-Koen Station (Chiyoda Line). It's also a 15-20 minute walk from Shibuya Station via Yoyogi Park.
+    a: Walk about 5 minutes from Yoyogi-Koen Station (Chiyoda Line) or 7 minutes from Yoyogi-Hachiman Station (Odakyu Line). It's also a 15-20 minute walk from Shibuya Station via Yoyogi Park.
   - q: Is Fuglen Tokyo a café or a bar?
-    a: Both — it operates as a specialty coffee bar with Scandinavian pastries during the day and switches to a cocktail bar in the evening, usually from around 8pm.
+    a: Both — it operates as a specialty coffee bar with Scandinavian pastries during the day and switches to a cocktail bar in the evening, from 6pm.
   - q: How much does it cost?
     a: It's moderately priced for Tokyo, covering coffee, pastries, and cocktails. Exact prices fluctuate, so check current pricing on-site.
   - q: When is the best time to visit to avoid crowds?
@@ -79,26 +79,26 @@ faq:
   - q: What's nearby to combine with a visit?
     a: Yoyogi Park is a short walk away, and the surrounding Tomigaya neighborhood has quiet boutiques and design shops worth exploring before or after.
 aiGenerated: true
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Why Fuglen Tokyo Stands Out
 
-Fuglen started life in Oslo in 1963 as a furniture shop and coffee bar, and the Tokyo outpost (the brand's first location outside Norway, opened in 2012) keeps that dual identity intact. By day it runs as a serious specialty coffee bar with rotating single-origin beans roasted in-house; by night the same room transforms into a cocktail bar with a small, inventive menu often featuring Nordic-inflected infusions and bitters.
+Fuglen started life in Oslo in 1963 as a coffee shop that later added vintage design and cocktails, and the Tokyo outpost (the brand's first location outside Norway, opened in 2012) keeps that mix intact. By day it runs as a serious specialty coffee bar with rotating single-origin beans roasted in-house; by night the same room transforms into a cocktail bar with a small, inventive menu often featuring Nordic-inflected infusions and bitters.
 
 The wood-paneled interior is filled with actual vintage Scandinavian furniture, much of it sourced and for sale, giving the space a lived-in, mid-century feel that's rare in Tokyo's café scene. With a 4.3 rating across nearly 3,750 reviews, it has become a fixture for both coffee obsessives and cocktail drinkers.
 
 ## Getting There
 
-Fuglen Tokyo sits at 1-chōme-16-11 Tomigaya, in Shibuya ward, in the quiet, leafy Tomigaya neighborhood just north of the much busier Shibuya crossing area. The closest stations are Yoyogi-Hachiman (on the Odakyu Odawara Line) and Yoyogi-Koen (on the Chiyoda Line), each roughly a 10-12 minute walk away. It's also a walkable 15-20 minutes from Shibuya Station if you don't mind cutting through the backstreets past Yoyogi Park, a pleasant route, especially in the morning.
+Fuglen Tokyo sits at 1-chōme-16-11 Tomigaya, in Shibuya ward, in the quiet, leafy Tomigaya neighborhood just north of the much busier Shibuya crossing area. The closest stations are Yoyogi-Koen (on the Chiyoda Line), about 5 minutes' walk away, and Yoyogi-Hachiman (on the Odakyu Odawara Line), about 7. It's also a walkable 15-20 minutes from Shibuya Station if you don't mind cutting through the backstreets past Yoyogi Park, a pleasant route, especially in the morning.
 
-Because it's tucked into a residential-feeling stretch rather than directly on a main shopping street, it's easy to treat as a deliberate detour rather than a passing stop; most visitors pair it with a walk through Yoyogi Park or a stroll to the nearby Tomigaya and Okusawa-adjacent boutique streets.
+Because it's tucked into a residential-feeling stretch rather than directly on a main shopping street, it's easy to treat as a deliberate detour rather than a passing stop; most visitors pair it with a walk through Yoyogi Park or a stroll to the nearby Tomigaya and Oku-Shibuya boutique streets.
 
 ## What to Order
 
 Mornings lean toward the coffee side: pour-overs and espresso from Fuglen's own roastery, alongside Scandinavian baked goods, cinnamon buns (kanelboller) and cardamom buns are the standing favorites, best enjoyed with a filter coffee rather than milk-based drinks if you want to taste the roast. The pastry case sells out of popular items by mid-morning on weekends, so early risers get first pick.
 
-After dark, the space shifts into bar mode, usually from around 8pm, with a compact cocktail list that draws on Nordic ingredients like aquavit, along with classics reworked with house-made syrups and bitters. Portions and prices sit in the moderate range for Tokyo, making it reasonable for a casual coffee stop or a slightly more considered evening drink, though exact prices shift and are worth checking on-site or on the venue's own site before visiting.
+After dark, the space shifts into bar mode from 6pm, with a compact cocktail list that draws on Nordic ingredients like aquavit, along with classics reworked with house-made syrups and bitters. Portions and prices sit in the moderate range for Tokyo, making it reasonable for a casual coffee stop or a slightly more considered evening drink, though exact prices shift and are worth checking on-site or on the venue's own site before visiting.
 
 ## When to Go
 

@@ -1,6 +1,6 @@
 ---
 title: 'Albert Centre Market & Food Centre: Where to Eat in Bugis'
-description: Albert Centre Market & Food Centre, tucked beside Rochor Canal at 270 Queen St, is a two-level hawker complex where wet-market energy downstairs meets a sprawling food court upstairs. 4.1★ (5,998 reviews). What visitors say, hours, and tips.
+description: Albert Centre Market & Food Centre, tucked beside Rochor Canal at 270 Queen St, is a hawker complex with cooked food stalls on the ground floor and a large dry goods market upstairs. 4.1★ (5,998 reviews). What visitors say, hours, and tips.
 country: Singapore
 region: Bugis
 category: restaurant
@@ -23,19 +23,10 @@ place:
   rating: 4.1
   userRatingsTotal: 5998
   priceLevel: 1
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=3104415179394287824&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=3104415179394287824&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 1.3009887999999998
   lng: 103.85409849999999
-  openingHours:
-    - 'Monday: 11:00 AM – 7:30 PM'
-    - 'Tuesday: 11:00 AM – 7:30 PM'
-    - 'Wednesday: 11:00 AM – 7:30 PM'
-    - 'Thursday: Closed'
-    - 'Friday: 11:00 AM – 7:30 PM'
-    - 'Saturday: 11:00 AM – 7:30 PM'
-    - 'Sunday: 11:00 AM – 7:30 PM'
   busyness:
     updated: 2026-08-18T00:00:00.000Z
     weekdayBusy:
@@ -53,42 +44,31 @@ place:
       - 17
       - 18
     venueId: ven_7353465a6779596767493052456a325a515547455131554a496843
+  hoursOmitted: Stalls keep their own hours, see the guide
 tags:
   - bugis
   - street food
-quickAnswer: Albert Centre Market & Food Centre, tucked beside Rochor Canal at 270 Queen St, is a two-level hawker complex where wet-market energy downstairs meets a sprawling food court upstairs. Go on a weekday before noon if you can. Weekends run busy from 11am to 7pm straight through. It's closed Thursdays, so plan around that.
+quickAnswer: Albert Centre Market & Food Centre, tucked beside Rochor Canal at 270 Queen St, is a hawker complex with cooked food stalls on the ground floor and a large dry goods market upstairs. Go on a weekday before noon if you can. Weekends run busy from 11am to 7pm straight through. Stalls keep their own hours, and some close by early afternoon.
 faq:
   - q: How do I get to Albert Centre Market & Food Centre?
-    a: >-
-      It's a 5-8 minute walk from Bugis MRT station (East-West/Downtown lines).
-      Exit C, walk north on Queen Street past Bugis Street market, and the
-      building is just past Albert Street.
+    a: It's a 5-8 minute walk from Bugis MRT station (East-West/Downtown lines). Exit C, walk north on Queen Street past Bugis Street market, and the building is just past Albert Street.
   - q: What are the opening hours?
-    a: >-
-      11am to 7:30pm daily, except Thursdays when it's closed entirely. Check
-      current hours before visiting since hawker centres occasionally adjust
-      schedules.
+    a: Each stall keeps its own hours. Some open from early morning and close around midday, while others serve until 9pm.
   - q: When is it least crowded?
-    a: >-
-      Weekends stay busy from 11am to 7pm with no real lull, so aim for a
-      weekday, ideally right at 11am opening, for the calmest experience.
+    a: Weekends stay busy from 11am to 7pm with no real lull, so aim for a weekday, ideally before noon, for the calmest experience.
   - q: Is it cash-only?
-    a: >-
-      Mostly. Bring small cash notes and coins, though some stalls now accept
-      PayNow or other local mobile payment apps. Card acceptance is limited.
+    a: Mostly. Bring small cash notes and coins, though some stalls now accept PayNow or other local mobile payment apps. Card acceptance is limited.
   - q: How much time should I budget for a visit?
-    a: >-
-      About 30-45 minutes for a meal is typical. Add extra time if you want to
-      browse the ground-floor wet market for produce and dried goods.
+    a: About 30-45 minutes for a meal is typical. Add extra time if you want to browse the ground-floor wet market for produce and dried goods.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-28'
+updatedDate: '2027-01-01'
 ---
 ## Why Albert Centre is worth the detour
 
 You smell it before you see the stalls: charcoal smoke, frying garlic, the sweetness of steamed rice cakes. Albert Centre sits a few minutes' walk from Bugis MRT, wedged between the bustle of Bugis Street market and the quieter stretch along Rochor Canal.
 
-It's not polished. Fluorescent tubes hum over plastic stools, ceiling fans turn slowly, and the tiled floor still carries the damp smell of the wet market below. That's the appeal. This is a working food centre, not a stage set for tourists.
+It's not polished. Fluorescent tubes hum over plastic stools, ceiling fans turn slowly, and the tiled floor still carries the damp smell of the market. That's the appeal. This is a working food centre, not a stage set for tourists.
 
 ## Getting there
 
@@ -98,12 +78,12 @@ Take Exit C and head north along Queen Street, keeping Bugis Street's covered ma
 
 ## What's downstairs vs. upstairs
 
-The building works on two levels, and knowing the split saves you a wasted lap.
+The building has more than one level, and knowing the split saves you a wasted lap.
 
-- **Ground floor**: a wet market, with stalls selling fresh produce and other goods.
-- **Second floor**: the food centre proper, dozens of cooked-food stalls ringing a communal seating hall.
+- **Ground floor**: the food centre proper, with cooked-food stalls.
+- **Upstairs**: a large dry goods market, with everything from herbs and spices to dried seafood.
 
-Head straight upstairs if you're there to eat. The ground floor is worth a quick look on your way up, mostly for the produce and the theatre of vendors calling out prices.
+Stay on the ground floor if you're there to eat. Upstairs is worth a look afterwards, mostly for the dried goods and traditional Chinese ingredients.
 
 ## What to eat
 
@@ -120,21 +100,21 @@ Portions and prices sit firmly in budget territory. This is everyday hawker eati
 
 ## When to go
 
-The centre keeps unusual hours: 11am to 7:30pm most days, but it's closed entirely on Thursdays. Double-check before you plan a special trip around that day.
+Some stalls open early in the morning and close around midday, so come early for the morning specialists.
 
-Weekends are the crunch point, with foot traffic staying heavy through most of the afternoon. If you want breathing room, a weekday visit right after the 11am opening is your best bet, before the lunch crowd from nearby offices and shoppers arrives.
+Weekends are the crunch point, with foot traffic staying heavy through most of the afternoon. If you want breathing room, a weekday visit before noon is your best bet, before the lunch crowd from nearby offices and shoppers arrives.
 
-Because it closes at 7:30pm, this isn't a dinner destination in the way some 24-hour hawker centres are. Treat it as a lunch or early-evening stop instead.
+Some stalls serve until 9pm, but others shut around midday or early afternoon, so don't leave a favourite until late.
 
 ## How to visit like a local
 
 Albert Centre draws a genuinely mixed, very busy crowd, so the smart move is timing, not secrecy.
 
-- **Arrive close to 11am opening on a weekday**, stalls are fresh, seating is easy, and you avoid the weekend crush entirely.
+- **Come on a weekday morning**, stalls are fresh, seating is easy, and you avoid the weekend crush entirely.
 - **Bring small notes and coins.** Most stalls are cash-only or accept only local payment apps like PayNow; card acceptance is patchy at best.
 - **Claim a table before ordering.** Hawker centre etiquette here is to leave a packet of tissues on a seat to "chope" (reserve) it, then order.
 - **Order at the stall counter, not from a server**. Most stalls have no table service, and dishes are called out or numbered when ready.
-- **Skip Thursdays.** The whole centre is closed, and it's a common tourist mistake to show up expecting normal hours.
+- **Check your stall's hours.** Some close by early afternoon, and some stay shut on certain days.
 - **Clear your own tray** where bins are provided, or stack it neatly near the stall, increasingly expected hawker-centre practice in Singapore.
 
 Budget 30-45 minutes for a meal, though the wet market alone rewards a slower browse if you're curious about local produce and dried goods vendors selling ingredients you won't find in a supermarket.

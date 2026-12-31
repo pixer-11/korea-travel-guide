@@ -2,7 +2,7 @@
 lang: es
 slug: los-angeles-3-days
 sourceHash: 79ceb24473ff0d217f09d3e914c532c1a971a188
-sourceText: bdf1e2c626ed9d96e09e4a550c8270abf1d8cbca
+sourceText: 19df0ee513c6083cf30c8312e71a38409394b9f7
 title: 'Itinerario de 3 días por Los Ángeles: muelle, Getty, centro y Arboretum'
 description: Pase tres días en Los Ángeles entre el muelle de Santa Mónica, las galerías del Getty en lo alto de la colina y el paseo marítimo de Wilmington. Recorra los puestos de comida y las estanterías de la librería del centro antes de ir a Arcadia a ver los pavos reales del Arboreto.
 quickAnswer: El primer día, visite el Muelle de Santa Mónica y el Getty por la mañana y busque las estrellas del Paseo de la Fama de Hollywood por la tarde. El segundo día, pasee junto al mar en Wilmington, tome un café en el Arts District y siga hacia el centro para visitar Grand Central Market y The Last Bookstore. El tercero, recorra El Pueblo, almuerce en Eggslut y pase la tarde en el Arboreto de Arcadia.
@@ -26,7 +26,7 @@ days:
     intro: Dedique la mañana a recorrer El Pueblo de Los Ángeles, donde nació la ciudad. A la hora de almorzar, camine hasta Grand Central Market, en Broadway, y pida un sándwich de huevo en Eggslut. Después, vaya en transporte público a Arcadia y pase la tarde caminando junto a la laguna del Arboreto.
 whys:
   los-angeles-santa-monica-pier: Recorra el muelle de madera en el extremo occidental de la Ruta 66, pasando junto a la noria, la sala de recreativos y el pequeño acuario. Vaya temprano por la mañana, sobre todo los fines de semana, cuando el muelle se llena a partir del mediodía.
-  los-angeles-the-getty: Suba por la mañana en el tranvía automático y empiece por los jardines o por un pabellón antes de que se llenen las galerías. Con cuatro horas tendrá tiempo para recorrer los jardines y disfrutar de las obras.
+  los-angeles-the-getty: Suba por la mañana en el tranvía automático y empiece por los jardines o por un pabellón antes de que se llenen las galerías. Con cuatro horas tendrá tiempo para recorrer los jardines y disfrutar de las obras. El Getty Center cierra por obras durante un año, más o menos, a partir del 15 de marzo de 2027.
   los-angeles-hollywood-walk-of-fame: Después del Getty, dedique parte de la tarde a buscar nombres conocidos en las estrellas de terrazo de Hollywood Boulevard. Recorra el tramo entre La Brea y Vine.
   los-angeles-wilmington-waterfront-park: Recorra el parque junto al agua y cruce su característico puente con la luz suave de la mañana. A esa hora se suaviza la silueta de los edificios industriales y hay menos gente en las zonas de juegos.
   los-angeles-urth-caffe: Tras el trayecto desde Wilmington, descanse con un café orgánico y elija un dulce de la amplia vitrina. Entre semana, por la mañana puede adelantarse al ajetreo del brunch.

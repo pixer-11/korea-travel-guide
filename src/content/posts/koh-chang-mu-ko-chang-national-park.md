@@ -80,7 +80,7 @@ faq:
       busiest windows.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-11'
+updatedDate: '2027-01-01'
 ---
 
 ## Why Mu Ko Chang Is Worth the Trip
@@ -93,7 +93,7 @@ You feel the scale of it the moment the ferry from the mainland pulls in at Ao S
 
 Koh Chang sits off Trat province in eastern Thailand, close to the Cambodian border. Most visitors fly into Trat Airport, then take a short taxi to the ferry piers at Laem Ngop, followed by a 30-45 minute crossing.
 
-Buses run directly from Bangkok's Ekkamai station to the pier, timed to connect with ferries. Once on the island, songthaews (shared pickup trucks) cover the main ring road, though many travelers rent scooters to reach trailheads and beaches on their own schedule.
+Buses run directly from Bangkok's Ekkamai station to the pier, timed to connect with ferries. Once on the island, songthaews (shared pickup trucks) cover the main road, which runs most of the way around the island, though many travelers rent scooters to reach trailheads and beaches on their own schedule.
 
 ## Waterfalls, Trails, and Reefs
 

@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: takamatsu-honetsukidori-ikkaku-takamatsu
-srcHash: '4e19a19ea42c'
+srcHash: '6ce9155b0a45'
 title: 'Honetsukidori Ikkaku: dónde comer en Takamatsu (4.1★)'
 description: Honetsukidori Ikkaku Takamatsu se encuentra en 4-11 Kajiyamachi, en el centro de Takamatsu y a pocos pasos de las estaciones Kawaramachi y Kataharamachi de Kotoden. Con 4.1★ (4,033 reseñas), le contamos qué opinan los visitantes, su horario y algunos consejos.
 quickAnswer: En el centro de Takamatsu, a pocos pasos de las estaciones Kawaramachi y Kataharamachi de Kotoden, se encuentra Honetsukidori Ikkaku Takamatsu (4-11 Kajiyamachi). Su especialidad es el honetsukidori de Kagawa, un muslo entero de pollo asado con hueso, y el cliente elige entre el oyadori, de carne firme y correosa, y el tierno hinadori. Entre semana abre a las 5pm y los martes cierra. Como los fines de semana la mayor afluencia se concentra entre la 1pm y las 2pm y entre las 4pm y las 10pm, lo mejor es llegar el sábado o el domingo a las 11am, en cuanto abre.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Honetsukidori Ikkaku Takamatsu?
-    a: La previsión no marca ninguna franja tranquila. Las de mayor afluencia van de 1pm a 2pm y de 4pm a 10pm el sábado y el domingo, así que conviene evitarlas si es posible. El fin de semana, llegue a las 11am, cuando abre. Entre semana, procure llegar cerca de la apertura de las 5pm.
+    a: No hay ninguna franja tranquila. Las de mayor afluencia van de 1pm a 2pm y de 4pm a 10pm el sábado y el domingo, así que conviene evitarlas si es posible. El fin de semana, llegue a las 11am, cuando abre. Entre semana, procure llegar cerca de la apertura de las 5pm.
   - q: ¿Abre a mediodía?
-    a: Solo el fin de semana, cuando abre de 11am a 11pm. El lunes y de miércoles a viernes únicamente sirve cenas, de 5pm a 11pm. Los martes permanece cerrado.
+    a: Solo los fines de semana y festivos, cuando abre de 11am a 11pm. Los demás lunes y de miércoles a viernes únicamente sirve cenas, de 5pm a 11pm. Los martes permanece cerrado, salvo los que caen en festivo o en temporada de mucha afluencia.
   - q: ¿Qué conviene pedir, oyadori o hinadori?
     a: El oyadori (gallina adulta) tiene una carne correosa y de sabor intenso, mientras que el hinadori (pollo joven) es tierno y jugoso. Quienes van por primera vez suelen pedir uno de cada para compartir. Añada un torimeshi (arroz con pollo) para empapar el aceite sazonado.
   - q: ¿Cómo se llega desde la estación JR de Takamatsu?
@@ -56,8 +56,8 @@ Es una buena opción para cenar tras pasar el día en el jardín Ritsurin (Ritsu
 El horario cambia mucho entre semana y el fin de semana, así que compruebe qué día es antes de salir.
 
 - **Lunes y de miércoles a viernes:** solo cenas, de 5pm a 11pm
-- **Martes:** cerrado
-- **Sábado y domingo:** de 11am a 11pm, sin interrupción
+- **Martes:** cerrado, salvo festivos y temporada alta
+- **Sábado, domingo y festivos:** de 11am a 11pm, sin interrupción
 
 Es el fin de semana cuando se forman las aglomeraciones. El sábado y el domingo, las franjas de mayor afluencia van de la 1pm a las 2pm y de las 4pm a las 10pm; si llega en esos intervalos, le tocará esperar un buen rato.
 

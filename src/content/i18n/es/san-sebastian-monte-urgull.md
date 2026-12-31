@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: san-sebastian-monte-urgull
-srcHash: '95cca82ad2d2'
+srcHash: 'a5d215522318'
 title: 'Monte Urgull: guía de viaje de San Sebastián (4.7★)'
 description: Al borde de la Parte Vieja de San Sebastián se alza el Monte Urgull, una colina cubierta de bosque. Con 4.7★ (714 reseñas), le contamos qué opinan los visitantes, cuál es su horario y algunos consejos prácticos.
 quickAnswer: Al borde de la Parte Vieja de San Sebastián se alza el Monte Urgull, una colina cubierta de bosque. Desde lo alto, las murallas del castillo y la estatua del Sagrado Corazón dominan la bahía de La Concha, el puerto y la Isla Santa Clara. Se sube a pie desde la Plaza de la Trinidad o desde el puerto. Hasta la cima se tarda unos 20–30 minutos, y para recorrer toda la colina conviene reservar 1.5–2 horas. Como el horario del parque varía a lo largo del año, consulte la web oficial del ayuntamiento si piensa ir a primera o a última hora.
@@ -40,7 +40,7 @@ No existe una única entrada. Varios caminos escalonados suben desde la ciudad y
 - **El puerto pesquero**, de donde salen caminos cerca del Aquarium.
 - **El Paseo Nuevo**, el paseo marítimo que rodea la base de la colina y desde el que arrancan varias escaleras.
 
-San Sebastián no tiene metro. Desde la estación de Renfe, al otro lado del río Urumea, se llega a la Parte Vieja en unos 20 minutos a pie. Los autobuses urbanos paran en la Alameda del Boulevard, a pocos minutos del pie de la colina. Una vez en la Parte Vieja, todo se recorre andando.
+El Topo, el tren tipo metro de San Sebastián, tiene una estación subterránea en el centro, Kontxa-Zentroa. Desde la estación de Renfe, al otro lado del río Urumea, se llega a la Parte Vieja en unos 20 minutos a pie. Los autobuses urbanos paran en la Alameda del Boulevard, a pocos minutos del pie de la colina. Una vez en la Parte Vieja, todo se recorre andando.
 
 Los caminos, pavimentados o con escalones, discurren a la sombra de los árboles, aunque en algunos tramos la pendiente es considerable. Sin prisas, calcule unos 20–30 minutos hasta el castillo. Si quiere explorar las baterías y los senderos secundarios, reserve 1.5–2 horas.
 

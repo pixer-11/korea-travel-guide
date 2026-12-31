@@ -54,10 +54,10 @@ faq:
   - q: How long should I plan to spend there?
     a: One to two hours is enough for a walk around the ponds and playgrounds, longer if you're settling in for a picnic.
   - q: What's nearby if I want to combine it with other stops?
-    a: It's most easily combined with other spots in Medan Johor or paired with a drive back toward central Medan landmarks like Merdeka Walk.
+    a: It's most easily combined with other spots in Medan Johor or paired with a drive back toward central Medan.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-23'
+updatedDate: '2027-01-01'
 ---
 Taman Cadika Pramuka sits on a stretch of flat, tree-lined land in Medan Johor, a short drive south of downtown Medan. The sign at the gate reads Taman Hutan Kota Cadika, the city-forest name, and locals mostly just say Taman Cadika. It doubles as the camping ground for Medan's scouting branch and as one of the city's largest public green spaces (around 25 hectares, roughly nine of it left as woodland) run by the city's youth and sports agency.
 
@@ -79,7 +79,7 @@ Because the park is tied to scouting activities, you may stumble on a jamboree, 
 
 ## Getting there and getting in
 
-The park sits at Pangkalan Masyhur in Medan Johor district, off Jalan Karya Wisata, roughly 20 to 30 minutes by car or ride-hailing app from central Medan landmarks like Merdeka Walk, depending on traffic. Grab and Gojek both operate reliably in this part of the city, and that's the easiest way in if you don't have your own transport.
+The park sits at Pangkalan Masyhur in Medan Johor district, off Jalan Karya Wisata, roughly 20 to 30 minutes by car or ride-hailing app from central Medan, depending on traffic. Grab and Gojek both operate reliably in this part of the city, and that's the easiest way in if you don't have your own transport.
 
 There's no MRT or train option here since Medan doesn't have a metro system; taxis, ride-hailing, or a rented car or motorbike are the practical choices. Parking is available on site for those driving themselves, though it can fill up on weekend afternoons. Admission is free — the city does not charge to walk in.
 
@@ -101,4 +101,4 @@ Locals treat this as a shared community space, so the unwritten rules are straig
 
 If a scout event or ceremony is using part of the field, it's polite to route around it rather than through it. Small cash is useful for the food carts near the gates, as card payment isn't a given at informal stalls.
 
-If you're visiting specifically to avoid crowds, aim for a weekday morning rather than a Saturday or Sunday, when the park's popularity with Medan families is most obvious. Confirm current entry costs and any seasonal closures locally before heading out, since small parks like this can adjust hours around holidays or events.
+If you're visiting specifically to avoid crowds, aim for a weekday morning rather than a Saturday or Sunday, when the park's popularity with Medan families is most obvious. Confirm current entry costs and any seasonal closures locally before heading out, since parks like this can adjust hours around holidays or events.

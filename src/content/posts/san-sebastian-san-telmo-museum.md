@@ -24,23 +24,14 @@ gallery:
 place:
   id: ChIJVZOYN0ylUQ0ReHvJLYkPSBc
   name: San Telmo Museum
-  address: 'Plaza Zuloaga, 1, 20003 Donostia / San Sebastián, Gipuzkoa, Spain'
+  address: Plaza Zuloaga, 1, 20003 Donostia / San Sebastián, Gipuzkoa, Spain
   rating: 4.5
   userRatingsTotal: 4278
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=1677607943048625016&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=1677607943048625016&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 43.324993
   lng: -1.984844
   phone: +34 943 48 15 80
-  openingHours:
-    - 'Monday: Closed'
-    - 'Tuesday: 10:00 AM – 8:00 PM'
-    - 'Wednesday: 10:00 AM – 8:00 PM'
-    - 'Thursday: 10:00 AM – 8:00 PM'
-    - 'Friday: 10:00 AM – 8:00 PM'
-    - 'Saturday: 10:00 AM – 8:00 PM'
-    - 'Sunday: 10:00 AM – 8:00 PM'
   busyness:
     updated: 2026-09-04T00:00:00.000Z
     weekdayBusy:
@@ -59,42 +50,25 @@ place:
       - 18
       - 19
     venueId: ven_634253506b594c4a764865523051556c79304e594f5a564a496843
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - san sebastian
   - museum
-quickAnswer: >-
-  San Telmo Museum sits in the Parte Vieja (old town) of San Sebastian, on Plaza
-  Zuloaga, and covers Basque history, ethnography, art and archaeology inside a
-  former 16th-century monastery. It's open Tuesday to Sunday, 10am to 8pm, and
-  closed Mondays. Weekend mornings between 10am and 11am are the calmest window;
-  avoid arriving between noon and 8pm on Saturday or Sunday if you'd rather skip
-  the crowds.
+quickAnswer: San Telmo Museum sits in the Parte Vieja (old town) of San Sebastian, on Plaza Zuloaga, and covers Basque history, ethnography, art and archaeology inside a former 16th-century monastery. It's open Tuesday to Sunday, 10am to 8pm from April to October and 10am to 7pm from November to March, and closed on Mondays unless it is a holiday. Weekend mornings between 10am and 11am are the calmest window; avoid arriving after noon on Saturday or Sunday if you'd rather skip the crowds.
 faq:
   - q: What are San Telmo Museum's opening hours?
-    a: 'It''s open Tuesday to Sunday, 10am to 8pm, and closed all day Monday.'
+    a: It's open Tuesday to Sunday, 10am to 8pm from April to October and 10am to 7pm from November to March. It is closed on Mondays unless it is a holiday.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekend mornings between 10am and 11am, right at opening, are the calmest.
-      Avoid weekends from noon to 8pm, when crowds peak.
+    a: Weekend mornings between 10am and 11am, right at opening, are the calmest. Avoid weekends from noon until closing, when crowds peak.
   - q: How long should I plan to spend there?
-    a: >-
-      Most visitors need 90 minutes to two hours to see the ethnography
-      galleries, the Sert murals in the former church, and the contemporary art
-      wing.
+    a: Most visitors need 90 minutes to two hours to see the ethnography galleries, the Sert murals in the former church, and the contemporary art wing.
   - q: How do I get to San Telmo Museum?
-    a: >-
-      It's on Plaza Zuloaga in San Sebastian's old town (Parte Vieja), a 10-15
-      minute walk from La Concha beach. Several city buses stop nearby at
-      Boulevard, and old-town parking is limited, so an underground car park is
-      the easier option if driving.
+    a: It's on Plaza Zuloaga in San Sebastian's old town (Parte Vieja), a 10-15 minute walk from La Concha beach. Several city buses stop nearby at Boulevard, and old-town parking is limited, so an underground car park is the easier option if driving.
   - q: What's nearby if I want to combine the visit with other sights?
-    a: >-
-      The old town's pintxos bars are steps away, Monte Urgull's trails and the
-      Castillo de la Mota are a short climb from the plaza, and La Concha beach
-      is an easy walk for afterward.
+    a: The old town's pintxos bars are steps away, Monte Urgull's trails and the Castillo de la Mota are a short climb from the plaza, and La Concha beach is an easy walk for afterward.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-16'
+updatedDate: '2027-01-01'
 ---
 Tucked into the corner of Plaza Zuloaga, San Telmo Museum occupies a former Dominican monastery dating to the 1500s, its cloister still intact and now half-swallowed by a sharp modern extension clad in vegetation. That contrast, centuries-old stone against a green metal wall, is the first clue that this isn't a stuffy regional museum.
 
@@ -112,9 +86,9 @@ If you're coming from the newer parts of the city, aim for Plaza de la Constituc
 
 ## Planning around the opening hours
 
-The museum runs Tuesday through Sunday, 10am to 8pm, and closes entirely on Mondays.
+The museum runs Tuesday through Sunday, 10am to 8pm from April to October and 10am to 7pm from November to March. It closes on Mondays except holidays, and on 1 and 20 January and 25 December.
 
-That's a long single block with no midday closure, which makes it flexible: you can slot in a visit before lunch, use it to escape an afternoon downpour, or wander in during the evening lull. Just don't plan a Monday stop, since the doors stay shut all day.
+That's a long single block with no midday closure, which makes it flexible: you can slot in a visit before lunch, use it to escape an afternoon downpour, or wander in during the evening lull. Just don't plan an ordinary Monday stop, since the doors stay shut all day.
 
 ## Timing it to avoid the crowds
 

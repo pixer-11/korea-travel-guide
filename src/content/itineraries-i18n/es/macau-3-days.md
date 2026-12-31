@@ -2,7 +2,7 @@
 lang: es
 slug: macau-3-days
 sourceHash: 0faedc51f474ff8fa807efc83d820559a30a9a1c
-sourceText: aa5e0c5b2579a9fc275e9049868b5aadc91a59a0
+sourceText: c0b3f23faa4f1d36073c9b3b1c36d56332a28066
 title: 'Macao en 3 días: el patrimonio de Barra, los resorts de Cotai y la costa de Coloane'
 description: Contemple Macao desde la torre junto al lago Sai Van y recorra la capilla, las antiguas casas y el templo de Barra. Dedique el segundo día a los canales interiores y al arte de Cotai, y el tercero a los pandas de Coloane y las arenas negras de Hac Sa.
 quickAnswer: El primer día, empiece en la Torre de Macao, suba a la Capilla de Nuestra Señora de la Penha y baje por la Plaza de Lilau hasta la Casa del Mandarín y el Templo de A-Ma. El segundo día, recorra The Venetian Macao, almuerce en media hora en Chelsea Garden y visite la exposición de Londoner Galleries por la tarde. El tercero, visite la Aldea Cultural de A-Ma y el pabellón de los pandas por la mañana y pase la tarde junto al embalse, en la playa de Hac Sa y en el Parque de Hac Sa.
@@ -27,7 +27,7 @@ days:
 whys:
   barra-macau-tower-convention-and-entertainment-center: Suba en ascensor al mirador por la mañana, cuando aún hay poca gente en la torre. A través de los paneles de cristal del suelo podrá ver a sus pies el lago Sai Van y los coches que circulan por la calzada sobre el agua.
   barra-chapel-of-our-lady-of-penha: Después de la torre, suba a la Colina de Penha para visitar la pequeña capilla católica reconstruida en 1935. Dedique una hora de la tarde a conocerla y contemplar el lago Nam Van, los puentes y Taipa.
-  barra-lilau-square: Baje tres minutos a pie desde la capilla hasta la pequeña plaza que rodea el antiguo manantial de Lilau. Dedique media hora a recorrerla antes de acercarse a la Casa del Mandarín, justo al lado.
+  barra-lilau-square: Baje a pie desde la capilla hasta la pequeña plaza que rodea el antiguo manantial de Lilau. Dedique media hora a recorrerla antes de acercarse a la Casa del Mandarín, justo al lado.
   barra-mandarin-s-house: A un minuto de la Plaza de Lilau se extiende esta amplia residencia familiar restaurada de estilo cantonés. Reserve una hora y media para recorrerla antes de bajar a pie hasta el Templo de A-Ma.
   macau-a-ma-temple: Baje ocho minutos a pie desde la Casa del Mandarín hasta el templo construido en la ladera en 1488 en honor a A-Ma, diosa del mar. Las tardes de fin de semana suele haber mucha gente en los senderos estrechos del recinto.
   cotai-the-venetian-macao: Observe cómo pasan las góndolas por los canales interiores bajo el cielo pintado. Si quiere hacer fotos sin que salga tanta gente, llegue temprano por la mañana.

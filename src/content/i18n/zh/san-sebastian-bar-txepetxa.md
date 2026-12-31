@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: san-sebastian-bar-txepetxa
-srcHash: 'c8d8386996a2'
+srcHash: '44662f2628eb'
 title: Txepetxa 酒吧：圣塞巴斯蒂安美食指南
 description: Txepetxa 酒吧位于圣塞巴斯蒂安老城区（Parte Vieja）的 Arrandegi Kalea 5 号，是一家专注单一主题的下酒小食（pintxos）酒吧：凤尾鱼，做法多达十几种。
 quickAnswer: Txepetxa 酒吧位于圣塞巴斯蒂安老城区（Parte Vieja）的 Arrandegi Kalea 5 号，是一家专注单一主题的下酒小食（pintxos）酒吧：凤尾鱼，做法多达十几种。最好早点去（下午1点或晚上8点），才能占到吧台位置。点上3到4份凤尾鱼小食，配一杯查科利（txakoli）白葡萄酒，站在吧台前吃个20到30分钟即可。这里是下酒小食巡礼中的一站，不是坐下来慢慢吃的正餐地方。
@@ -34,7 +34,7 @@ faq:
 
 ## 交通方式
 
-Txepetxa 酒吧坐落在 Arrandegi Kalea 上，这是老城区（Parte Vieja）里的一条窄街，离宪法广场（Plaza de la Constitución）和圣玛丽亚圣殿（Santa María del Coro basilica）都只有几分钟步行路程。圣塞巴斯蒂安没有地铁系统，出行主要靠步行或公交车。如果从长途汽车站或火车站（Estación del Norte）出发，沿乌鲁梅亚河（Urumea）河岸走进老城区的街巷，大约需要15到20分钟。
+Txepetxa 酒吧坐落在 Arrandegi Kalea 上，这是老城区（Parte Vieja）里的一条窄街，离宪法广场（Plaza de la Constitución）和圣玛丽亚圣殿（Santa María del Coro basilica）都只有几分钟步行路程。城里类似地铁的铁路 Topo 在市中心设有地下车站 Kontxa-Zentroa，市内公交车也开往老城区方向。如果从长途汽车站或火车站（Estación del Norte）出发，沿乌鲁梅亚河（Urumea）河岸走进老城区的街巷，大约需要15到20分钟。
 
 如果是从更远的地方过来，比如格罗斯区（Gros）或安蒂古区（Antiguo），出租车或开往老城区／林荫大道（Parte Vieja/Boulevard）方向的市内公交车是更实际的选择。由于老城区街道以行人为主、道路狭窄拥挤，并不建议开车进入，最好把车停在城区边缘，然后步行进去。
 

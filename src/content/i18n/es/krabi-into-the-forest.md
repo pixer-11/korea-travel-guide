@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: krabi-into-the-forest
-srcHash: '3d7fdff71f46'
+srcHash: '0d9065fd6910'
 title: 'Into the Forest: Guía de viaje de Krabi'
 description: Into the Forest es una cafetería ambientada en la selva y un atractivo muy fotogénico en Khao Thong, a las afueras de la ciudad de Krabi. Lo mejor es visitarla un día laborable por la mañana (antes de las 10:00) o a última hora de la tarde para evitar las multitudes de autobuses turísticos y la luz dura del mediodía.
 quickAnswer: Into the Forest es una cafetería ambientada en la selva y un atractivo muy fotogénico en Khao Thong, a las afueras de la ciudad de Krabi. Lo mejor es visitarla un día laborable por la mañana (antes de las 10:00) o a última hora de la tarde para evitar las multitudes de autobuses turísticos y la luz dura del mediodía. Calcula entre 1 y 2 horas, lleva efectivo para la entrada y las bebidas, y combínala con una parada en el mercado nocturno de la ciudad de Krabi o en Wat Tham Sua, ya que está a unos 15–20 minutos en coche del centro de la ciudad. Es un local de precio moderado (gama media), así que espera precios de cafetería y no de comida callejera.
@@ -28,13 +28,13 @@ Es el tipo de lugar que recompensa una exploración pausada más que una visita 
 
 La dirección es 359 Moo 1, Tambon Khao Thong, Amphoe Mueang Krabi, Chang Wat Krabi — a unos 15 a 20 minutos en coche del centro de la ciudad de Krabi (Krabi Town), dependiendo del tráfico y del punto exacto de partida. No hay una línea de autobús público específica hasta allí, así que las opciones prácticas son un Grab o un taxi con taxímetro, un coche organizado por el hotel, o una scooter alquilada si ya te sientes cómodo circulando por las carreteras rurales de Tailandia.
 
-Si te alojas cerca de Ao Nang o Railay, calcula tiempo extra de trayecto (más cerca de 40–50 minutos), ya que esas zonas de playa están en el lado opuesto de la provincia. Los conductores que no conocen el desvío exacto suelen guiarse por las ubicaciones de GPS compartidas por visitantes anteriores, así que conviene buscar el nombre del local directamente en lugar de solo el distrito.
+Si te alojas cerca de Ao Nang o Railay, calcula tiempo extra de trayecto, y desde Railay recuerda que primero necesitas un barco para volver al continente. Los conductores que no conocen el desvío exacto suelen guiarse por las ubicaciones de GPS compartidas por visitantes anteriores, así que conviene buscar el nombre del local directamente en lugar de solo el distrito.
 
 ## Qué ver y hacer
 
 El principal atractivo es el propio paseo: pasarelas de madera que serpentean entre una vegetación tropical densa, pasando junto a pequeños estanques, instalaciones colgantes y miradores enmarcados construidos específicamente para hacer fotos. Encontrarás columpios, nidos o estructuras de dosel de gran tamaño, y rincones tranquilos que se sienten más como un decorado selvático cuidado al detalle que como un vivero en funcionamiento, aunque el trabajo de jardinería de fondo es real y se mantiene con esmero.
 
-La cafetería del lugar sirve la típica oferta de café tailandés: cafés helados, tés de fruta y aperitivos ligeros, lo que te da un motivo para quedarte un rato y no solo hacer fotos y marcharte. Al ser un local de precio medio, conviene tratarlo como una experiencia de cafetería con un componente de entrada o consumo mínimo, más que como un parque público gratuito — lo más seguro es llevar efectivo tanto para la entrada como para las bebidas, ya que en los locales rurales de Krabi los lectores de tarjeta pueden fallar.
+La cafetería del lugar es también un restaurante y sirve café y platos como costillas de cerdo, ensaladas y arroz glutinoso con mango, lo que te da un motivo para quedarte un rato y no solo hacer fotos y marcharte. Al ser un local de precio medio, conviene tratarlo como una experiencia de cafetería con un componente de entrada o consumo mínimo, más que como un parque público gratuito — lo más seguro es llevar efectivo tanto para la entrada como para las bebidas, ya que en los locales rurales de Krabi los lectores de tarjeta pueden fallar.
 
 ## Cuándo ir
 
@@ -46,4 +46,4 @@ Los fines de semana suelen atraer a más visitantes locales y familias, así que
 
 Como Into the Forest se encuentra en el lado interior de Khao Thong, en Krabi, y no cerca de las playas, combina de forma natural con otras paradas alejadas de la costa: Wat Tham Sua (el Templo de la Cueva del Tigre), conocido por su empinada escalinata y sus vistas desde lo alto de la colina, está a poca distancia en coche, y el paseo junto al río de la ciudad de Krabi y su mercado nocturno son un buen plan para continuar la tarde-noche.
 
-Lleva calzado cerrado con buen agarre para las pasarelas, carga una botella de agua, ya que el calor húmedo persiste incluso a la sombra de la selva, y consulta localmente o en la ficha del local los horarios de apertura vigentes y cualquier tarifa de entrada antes de salir, ya que estos detalles cambian con más frecuencia que el propio entorno.
+Lleva calzado cerrado con buen agarre para las pasarelas, carga una botella de agua, ya que el calor húmedo persiste incluso a la sombra de la selva, y consulta con la cafetería los horarios de apertura y cualquier tarifa de entrada antes de salir, ya que estos detalles cambian con más frecuencia que el propio entorno.

@@ -82,7 +82,7 @@ itinerary:
     stops:
       - slug: bangkok-khlong-toei-market
         slot: morning
-        why: Go early to see the fresh produce stalls in full swing while there's still room to walk the aisles. The MRT station is right beside the market.
+        why: Go early to see the fresh produce stalls in full swing while there's still room to walk the aisles. The market is a short walk south of Queen Sirikit National Convention Centre MRT station.
         dwellMin: 60
         walkToNext:
           km: 3

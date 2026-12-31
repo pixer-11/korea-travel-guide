@@ -32,7 +32,7 @@ itinerary:
           transit: false
       - slug: jordan-australia-dairy-company
         slot: lunch
-        why: For a quick lunch in Jordan, try the soft scrambled eggs on toast or the steamed egg white omelette. The staff move fast here, and you may well share a table.
+        why: For a quick lunch in Jordan, try the soft scrambled eggs on toast, then the steamed egg white and milk custard for something sweet. The staff move fast here, and you may well share a table.
         dwellMin: 30
         walkToNext:
           km: 1.5

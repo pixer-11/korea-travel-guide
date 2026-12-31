@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: merida-palacio-de-la-musica
-srcHash: '24e1568c3b04'
+srcHash: '26eea6ce1476'
 title: 'Palacio de la Música: guía de viaje de Mérida (4.8★)'
 description: En la Calle 58 del Centro de Mérida, a pocos pasos de la Plaza Grande y del Parque Santa Lucía, el Palacio de la Música está dedicado a la música mexicana. Tiene 4.8★ en 3,756 reseñas. Aquí encontrará qué opinan los visitantes, el horario y consejos útiles.
 quickAnswer: En la Calle 58 del Centro de Mérida, a pocos pasos de la Plaza Grande y del Parque Santa Lucía, se encuentra el Palacio de la Música, un museo dedicado a la música mexicana. Abre de miércoles a domingo, de 10am a 4pm, y cierra los lunes y martes. Calcule entre hora y media y dos horas para la visita. Si quiere evitar el calor del mediodía y los grupos que llegan más tarde, procure estar allí hacia las 10am.
@@ -11,11 +11,11 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Para recorrer las salas y escuchar las grabaciones con calma, reserve entre hora y media y dos horas. Como cierra a las 4pm, no llegue después de las 3pm.
   - q: ¿Dónde está exactamente y cómo se llega?
-    a: Está en la Calle 58, junto al Parque Santa Lucía, en el Centro de Mérida, a unos diez minutos a pie al norte de la Plaza Grande. Desde el Paseo de Montejo, lo más cómodo es pedir un Uber o un Didi para el corto trayecto.
+    a: Está en la Calle 58 con la Calle 59, en el Centro de Mérida, a un par de cuadras de la Plaza Grande. Desde el Paseo de Montejo, lo más cómodo es pedir un Uber o un Didi para el corto trayecto.
   - q: ¿Vale la pena si no se habla español?
     a: Sí, porque buena parte de la visita consiste en escuchar grabaciones. Eso sí, la mayoría de los textos de las salas están en español, así que una aplicación que traduzca con la cámara le será de ayuda.
   - q: ¿Qué más se puede visitar en los alrededores?
-    a: Justo al lado está el Parque Santa Lucía, donde los jueves por la noche la Serenata Yucateca llena de trova el ambiente. A pocas cuadras quedan el Teatro José Peón Contreras, la Plaza Grande, la catedral y la Casa de Montejo.
+    a: A unas tres cuadras está el Parque Santa Lucía, donde los jueves por la noche la Serenata Yucateca llena de trova el ambiente. A pocas cuadras quedan la Plaza Grande, la catedral y la Casa de Montejo.
 ---
 
 ## La banda sonora de una ciudad, reunida en un solo edificio
@@ -26,9 +26,9 @@ El corazón de la colección es la trova yucateca, ese estilo romántico de guit
 
 ## Cómo llegar a la Calle 58
 
-La dirección es C. 58, en el Centro, junto al Parque Santa Lucía. El centro histórico de Mérida está trazado en cuadrícula: las calles con número par van de norte a sur y las de número impar, de este a oeste. Con la dirección basta para orientarse.
+La dirección es C. 58, en el Centro, en la esquina con la Calle 59. El centro histórico de Mérida está trazado en cuadrícula: las calles con número par van de norte a sur y las de número impar, de este a oeste. Con la dirección basta para orientarse.
 
-- **Desde la Plaza Grande:** son unas pocas cuadras hacia el norte. Por las estrechas banquetas coloniales se tarda unos diez minutos.
+- **Desde la Plaza Grande:** camine un par de cuadras por las estrechas banquetas coloniales.
 - **Desde los hoteles del Paseo de Montejo:** diríjase al sur, hacia el Centro, por la Calle 58 o la 60. Un trayecto corto en Uber o Didi le ahorrará una caminata bajo el calor.
 - **En coche:** estacionarse en la calle es complicado en el Centro. Resulta más sencillo dejar el auto en alguno de los estacionamientos de pago de las cuadras cercanas.
 
@@ -64,14 +64,14 @@ En las salas de escucha conviene observar algunas normas de cortesía:
 - **Pida permiso antes de grabar** si hay algún concierto o evento en curso.
 - **Salude al personal** con un «buenos días» al entrar. En Yucatán es una cortesía de lo más normal, y a cambio le darán indicaciones con más amabilidad.
 
-Lo ideal es aprovechar el museo como introducción. Los jueves por la noche, en el vecino Parque Santa Lucía, se celebra desde hace años la Serenata Yucateca, con trova y baile folclórico al aire libre. A esa hora el museo ya está cerrado, así que visítelo en alguno de los días de apertura anteriores. Esa noche reconocerá las canciones.
+Lo ideal es aprovechar el museo como introducción. Los jueves por la noche, en el Parque Santa Lucía, a un corto paseo, se celebra desde hace años la Serenata Yucateca, con trova y baile folclórico al aire libre. A esa hora el museo ya está cerrado, así que visítelo en alguno de los días de apertura anteriores. Esa noche reconocerá las canciones.
 
 ## Qué combinar en el Centro
 
 A pocas cuadras se reúnen algunos de los mejores rincones del centro histórico:
 
-- **Parque Santa Lucía:** la plaza porticada y llena de restaurantes que está justo al lado del museo.
-- **Teatro José Peón Contreras:** un majestuoso teatro de principios del siglo XX, a un breve paseo hacia el oeste por la Calle 60.
+- **Parque Santa Lucía:** la plaza porticada y llena de restaurantes que está a unas tres cuadras del museo.
+- **Teatro José Peón Contreras:** un majestuoso teatro de principios del siglo XX, a un breve paseo hacia el oeste por la Calle 60, en restauración hasta aproximadamente 2028 tras un incendio en noviembre de 2022.
 - **Plaza Grande:** la plaza principal, donde se encuentran la Catedral de San Ildefonso y la Casa de Montejo.
 - **Paseo de Montejo:** la avenida de mansiones que se extiende hacia el norte. Se disfruta más al final del día, cuando el museo ya haya cerrado.
 

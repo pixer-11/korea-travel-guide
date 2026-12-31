@@ -66,38 +66,21 @@ place:
 tags:
   - bhubaneswar
   - hidden gem
-quickAnswer: >-
-  The Regional Museum of Natural History sits on Sachivalaya Marg in Acharya
-  Vihar, right next to the Pathani Samanta Planetarium, and it's open 10am–6pm
-  every day except Monday. Budget about 90 minutes to two hours to walk the
-  galleries, the vivarium, and the botanical garden for the visually impaired,
-  and try to arrive early or on a weekday afternoon, since weekends fill up
-  between 11am and 6pm. Entry is inexpensive but confirm the current ticket
-  price at the counter, since it does change.
+quickAnswer: The Regional Museum of Natural History sits on Sachivalaya Marg in Acharya Vihar, right next to the Pathani Samanta Planetarium, and it's open 10am–6pm every day except Monday. Budget about 90 minutes to two hours to walk the galleries, the vivarium, and the botanical garden for the visually impaired, and try to arrive early or on a weekday afternoon, since weekends fill up between 11am and 6pm. Entry is free.
 faq:
   - q: What are the opening hours?
-    a: '10:00 AM–6:00 PM every day except Monday, when the museum is fully closed.'
+    a: 10:00 AM–6:00 PM every day except Monday, when the museum is fully closed.
   - q: How long should I plan to spend there?
-    a: >-
-      Most visitors need 90 minutes to two hours to cover the galleries,
-      vivarium, and the tactile botanical garden without rushing.
+    a: Most visitors need 90 minutes to two hours to cover the galleries, vivarium, and the tactile botanical garden without rushing.
   - q: How do I get there?
-    a: >-
-      It's on Sachivalaya Marg in Acharya Vihar, right beside the Pathani
-      Samanta Planetarium — easiest by auto-rickshaw or cab, about 20–30 minutes
-      from the railway station or Old Town temples.
+    a: It's on Sachivalaya Marg in Acharya Vihar, right beside the Pathani Samanta Planetarium — easiest by auto-rickshaw or cab, about 20–30 minutes from the railway station or Old Town temples.
   - q: When is it least crowded?
-    a: >-
-      Weekends between 11am and 6pm are the busiest window, so aim for a
-      weekday, ideally soon after the 10am opening, for a quieter visit.
+    a: Weekends between 11am and 6pm are the busiest window, so aim for a weekday, ideally soon after the 10am opening, for a quieter visit.
   - q: What's the entry fee?
-    a: >-
-      Tickets are inexpensive and sold at the on-site counter, but the exact
-      price changes periodically, so confirm it when you arrive rather than
-      relying on an old figure.
+    a: There is no entry fee.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-28'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
@@ -125,7 +108,7 @@ If you want the galleries to yourself, aim for a weekday morning close to openin
 
 It's a well-known, well-reviewed institution that plenty of Bhubaneswar families already treat as a standard school-holiday outing, so don't expect to have it to yourself, especially on weekends. The practical local move is timing: go on a weekday, ideally right at opening time, and you'll beat both the heat outside and the crowds inside.
 
-Tickets are sold at a counter on-site and are inexpensive, but prices do get revised, so treat any figure you've read online as approximate and just budget a small amount in cash. Photography is generally allowed in the galleries but check signage near the vivarium and any temporary exhibits, since live-animal areas sometimes restrict flash photography. Pair the visit with the adjacent planetarium if you have half a day free. Many visitors do both back to back, and combining them saves a second trip across town.
+Photography is generally allowed in the galleries but check signage near the vivarium and any temporary exhibits, since live-animal areas sometimes restrict flash photography. Pair the visit with the adjacent planetarium if you have half a day free. Many visitors do both back to back, and combining them saves a second trip across town.
 
 Wear comfortable shoes for the tactile garden path, and don't rush the Braille garden; it rewards slowing down more than any other corner of the museum.
 

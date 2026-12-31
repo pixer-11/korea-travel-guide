@@ -25,23 +25,14 @@ gallery:
 place:
   id: ChIJ0yjU0QwZ2jER6gg0ImuCTRU
   name: Sri Mariamman Temple
-  address: '244 S Bridge Rd, Singapore 058793'
+  address: 244 S Bridge Rd, Singapore 058793
   rating: 4.5
   userRatingsTotal: 5967
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=1535026444650154218&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=1535026444650154218&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 1.2826867
   lng: 103.8451462
   phone: +65 6223 4064
-  openingHours:
-    - 'Monday: 6:00 AM – 12:00 PM, 6:00 – 9:00 PM'
-    - 'Tuesday: 6:00 AM – 12:00 PM, 6:00 – 9:00 PM'
-    - 'Wednesday: 6:00 AM – 12:00 PM, 6:00 – 9:00 PM'
-    - 'Thursday: 6:00 AM – 12:00 PM, 6:00 – 9:00 PM'
-    - 'Friday: 6:00 AM – 12:00 PM, 6:00 – 9:00 PM'
-    - 'Saturday: 6:00 AM – 12:00 PM, 6:00 – 9:00 PM'
-    - 'Sunday: 6:00 AM – 12:00 PM, 6:00 – 9:00 PM'
   busyness:
     updated: 2026-08-29T00:00:00.000Z
     weekdayBusy:
@@ -57,6 +48,15 @@ place:
       - 19
       - 20
     venueId: ven_55525443756d493067673652456a325a775130556a79304a496843
+  openingHours:
+    - 'Monday: 6:00 AM – 12:00 PM, 6:00 – 9:00 PM'
+    - 'Tuesday: 6:00 AM – 12:00 PM, 6:00 – 9:00 PM'
+    - 'Wednesday: 6:00 AM – 12:00 PM, 6:00 – 9:00 PM'
+    - 'Thursday: 6:00 AM – 12:00 PM, 6:00 – 9:00 PM'
+    - 'Friday: 6:00 AM – 12:00 PM, 6:00 – 9:15 PM'
+    - 'Saturday: 6:00 AM – 12:00 PM, 6:00 – 9:00 PM'
+    - 'Sunday: 6:00 AM – 12:00 PM, 6:00 – 9:00 PM'
+  hoursSource: https://smt.org.sg
 tags:
   - singapore
   - historic site
@@ -90,7 +90,7 @@ faq:
       if you want to properly study the gopuram carvings and inner shrines.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-29'
+updatedDate: '2027-01-01'
 ---
 
 You spot Sri Mariamman Temple before you reach it: a five-tiered gopuram tower rising over South Bridge Road, crammed with hundreds of painted deities in reds, golds, and turquoise. It's a jolt of colour against the shophouse rooftops of Chinatown, and it doesn't get less startling the closer you get.
@@ -101,11 +101,11 @@ This is Singapore's oldest Hindu temple, founded in 1827 by an Indian immigrant,
 
 Leave your shoes at the entrance racks; this is non-negotiable and staff will point you to them if you forget. Inside, the courtyard opens into a riot of carved pillars, hand-painted ceiling panels, and small shrine rooms tucked along the sides.
 
-The main sanctum holds the golden statue of Mariamman herself, flanked by shrines to other deities including Ganesh and Rama. Take your time here. The detail rewards slow looking rather than a quick lap.
+The main sanctum holds a small statue of Mariamman herself, kept covered except during services and certain festivals, between shrines to Draupadi and Rama. Take your time here. The detail rewards slow looking rather than a quick lap.
 
 ## The cow sculptures and their story
 
-Look up as you walk the inner corridors and you'll notice rows of sacred cow figures lining the roof beams, a nod to the animal's protected status in Hinduism. Elsewhere, carved scenes retell episodes from Hindu mythology in vivid relief, functioning almost like a stone comic strip for anyone who takes the time to trace the panels.
+Look up at the walls around the compound and you'll notice sculptures of sacred cows, a nod to the animal's protected status in Hinduism. Elsewhere, carved scenes retell episodes from Hindu mythology in vivid relief, functioning almost like a stone comic strip for anyone who takes the time to trace the panels.
 
 This isn't a place built for tourist photo ops first; it's still an active site of worship, and you'll likely see devotees making offerings of flowers, coconuts, and incense at various shrines.
 

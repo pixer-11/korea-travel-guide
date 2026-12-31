@@ -1,13 +1,13 @@
 ---
 lang: zh
 slug: jakarta-giyanti-coffee-roastery
-srcHash: '54c4637c7c5f'
+srcHash: '64fe6035cdd3'
 title: Giyanti Coffee Roastery：雅加达旅行指南
 description: Giyanti Coffee Roastery 是位于 Jl. Surabaya 的一家精品咖啡馆兼烘焙工坊。
 quickAnswer: Giyanti Coffee Roastery 是位于中雅加达（Central Jakarta）美娜地（Menteng）Jl. Surabaya 上的一家精品咖啡馆兼烘焙工坊，以印尼单一产地咖啡豆（Gayo、Toraja、Flores、Kintamani）和现场烘焙闻名。建议工作日上午前往以避开人潮，预留一到两个小时，喝完咖啡后不妨顺道逛逛门外的古董市集。
 faq:
   - q: 没有车怎么去 Giyanti Coffee Roastery？
-    a: 最方便的方式是使用 Gojek 或 Grab 等打车软件，因为这里并不在 MRT 沿线上。最近的 MRT 站 Dukuh Atas BNI 站，视路况而定，车程约 15–20 分钟。
+    a: 最方便的方式是使用 Gojek 或 Grab 等打车软件，因为这里并不在 MRT 沿线上。如果搭乘铁路，KRL 通勤线的 Cikini 站步行几分钟即到。最近的 MRT 站 Dukuh Atas BNI 站，视路况而定，车程约 15–20 分钟。
   - q: 那里的咖啡大概多少钱？
     a: 价格属于雅加达精品咖啡馆中的中等水平——不是路边廉价咖啡，但也谈不上高端奢华定价。具体菜单价格会有变动，出发前建议查看店内或其社交媒体渠道的最新价格。
   - q: 什么时候去人最少？
@@ -24,7 +24,7 @@ Giyanti Coffee Roastery 的名声建立在一件事上：专注采购和烘焙�
 
 ## 如何抵达
 
-地址是 Jl. Surabaya No.20，位于中雅加达（Central Jakarta）的美娜地（Menteng），这是雅加达最古老、绿意最浓的住宅区之一，建于荷兰殖民时期。附近可用的公共交通是 Transjakarta 在美娜地或 Surabaya 一带的走廊站点；如果乘坐 MRT，Dukuh Atas BNI 站车程约 15–20 分钟，步行则更远，因此大多数游客选择打车软件（Gojek 或 Grab）前往，而非乘坐轨道交通。这一带的交通在上午中段和傍晚时段都会变得拥堵，规划行程时需留意。路边有停车位，但数量有限，周末市集时段尤其紧张。
+地址是 Jl. Surabaya No.20，位于中雅加达（Central Jakarta）的美娜地（Menteng），这是雅加达最古老、绿意最浓的住宅区之一，建于荷兰殖民时期。最近的铁路车站是 KRL 通勤线的 Cikini 站，步行几分钟即到；如果乘坐 MRT，Dukuh Atas BNI 站车程约 15–20 分钟，步行则更远，因此很多游客改用打车软件（Gojek 或 Grab）前往。这一带的交通在上午中段和傍晚时段都会变得拥堵，规划行程时需留意。路边有停车位，但数量有限，周末市集时段尤其紧张。
 
 ## 看点与咖啡推荐
 

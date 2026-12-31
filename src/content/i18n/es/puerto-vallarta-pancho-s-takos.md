@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: puerto-vallarta-pancho-s-takos
-srcHash: '526d6df19d0c'
+srcHash: 'e583b4b89967'
 title: 'Pancho''s Takos: dónde comer en Puerto Vallarta (4.5★)'
 description: En Basilio Badillo 162, en plena Zona Romántica de Puerto Vallarta, Pancho's Takos es una taquería muy concurrida y de precio moderado. Con 4.5★ (5,309 reseñas), le contamos qué opinan los visitantes, cuál es su horario y algunos consejos útiles.
-quickAnswer: 'En Basilio Badillo 162, en la Zona Romántica de Puerto Vallarta, se encuentra Pancho''s Takos, una taquería muy concurrida y de precio moderado. Solo abre para la cena: de lunes a sábado, de 4pm a 11:30pm, y cierra los domingos. A la hora punta de la cena suele haber espera, así que lo más sencillo para conseguir mesa pronto es llegar poco después de que abran, a las 4pm.'
+quickAnswer: 'En Basilio Badillo 162, en la Zona Romántica de Puerto Vallarta, se encuentra Pancho''s Takos, una taquería muy concurrida y de precio moderado. Solo abre para la cena: de lunes a sábado, de 4pm a 11:30pm, y cierra los domingos. A la hora punta de la cena suele haber espera, así que lo más sencillo para conseguir mesa pronto es llegar poco después de que abran, a las 4pm. Lleve efectivo, porque no se aceptan tarjetas.'
 faq:
   - q: ¿Dónde está exactamente Pancho's Takos?
     a: 'En Basilio Badillo 162, en la Zona Romántica, que es el centro histórico de Puerto Vallarta, al sur del río Cuale. Su calle, llena de restaurantes, se adentra en la ciudad desde la playa de Los Muertos. Desde el Malecón se llega a pie: basta con cruzar el río y seguir hacia el sur.'
@@ -52,7 +52,7 @@ Aunque el personal hable inglés, unas cuantas palabras en español le facilitar
 
 Si en la puerta hay un encargado o una lista de espera, deje su nombre e indique cuántas personas son. Si no, póngase en la fila de la acera. A los grupos se les suele sentar antes cuando ya están todos, así que espere a que lleguen los rezagados antes de ponerse en la fila.
 
-Al sentarse, pregunte si aceptan tarjeta y lleve pesos por si acaso. En los restaurantes mexicanos con servicio de mesa lo normal es dejar entre un 10 y un 15 por ciento de propina. Puede dejarla en efectivo o, si paga con tarjeta, indicar al mesero cuánta "propina" quiere añadir.
+No se aceptan tarjetas, así que lleve suficientes pesos para toda la comida. En los restaurantes mexicanos con servicio de mesa lo normal es dejar entre un 10 y un 15 por ciento de propina. Déjela en efectivo.
 
 ## Cómo llegar a la Zona Romántica
 

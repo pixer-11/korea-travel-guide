@@ -18,23 +18,14 @@ gallery: []
 place:
   id: ChIJMfvc9OJD0xIRZsenpHZnUcw
   name: Royal Palace Museum
-  address: 'Via Balbi, 10, 16126 Genova GE, Italy'
+  address: Via Balbi, 10, 16126 Genova GE, Italy
   rating: 4.5
   userRatingsTotal: 4164
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=14722662416117122918&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=14722662416117122918&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 44.414981499999996
   lng: 8.9260509
   phone: +39 010 271 0236
-  openingHours:
-    - 'Monday: Closed'
-    - 'Tuesday: 1:30 – 7:00 PM'
-    - 'Wednesday: 9:00 AM – 7:00 PM'
-    - 'Thursday: 9:00 AM – 7:00 PM'
-    - 'Friday: 9:00 AM – 7:00 PM'
-    - 'Saturday: 9:00 AM – 7:00 PM'
-    - 'Sunday: Closed'
   busyness:
     updated: 2026-08-12T00:00:00.000Z
     weekdayBusy:
@@ -56,44 +47,25 @@ place:
       - 17
       - 18
     venueId: ven_7763556e5a48706e65735a52497830444a4f396376664d4a496843
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - genoa
   - top attraction
-quickAnswer: >-
-  Palazzo Reale sits on Via Balbi in Genoa's old university district, just a few
-  minutes from Genova Piazza Principe station. Go on a weekday morning if you
-  can — Wednesday to Saturday, 9am to 7pm — since weekends from 10am to 7pm draw
-  the heaviest crowds. It's closed Mondays and Sundays, and Tuesday afternoons
-  only (1:30–7pm), so plan around that. Budget an hour to ninety minutes for the
-  state rooms and the Hall of Mirrors.
+quickAnswer: Palazzo Reale sits on Via Balbi in Genoa's old university district, just a few minutes from Genova Piazza Principe station. Go on a weekday morning if you can (it opens at 9am from Wednesday to Friday), since Saturdays and open Sundays draw the heaviest crowds. It's closed Mondays, Tuesday is afternoons only (1:30–7pm), and it opens on some Sundays, including the first of the month (1:30–7pm), so plan around that. Budget an hour to ninety minutes for the state rooms and the Hall of Mirrors.
 faq:
   - q: How do I get to Palazzo Reale in Genoa?
-    a: >-
-      It's on Via Balbi, 10, about a five-minute walk from Genova Piazza
-      Principe train station, or a 15–20 minute walk from Piazza De Ferrari in
-      the old town.
+    a: It's on Via Balbi, 10, about a five-minute walk from Genova Piazza Principe train station, or a 15–20 minute walk from Piazza De Ferrari in the old town.
   - q: What are the opening hours?
-    a: >-
-      Wednesday through Saturday it's open 9am–7pm. Tuesday it opens only
-      1:30–7pm, and it's closed Monday and Sunday. Confirm hours on the official
-      site before visiting since museum schedules can shift.
+    a: Wednesday through Saturday it's open 9am–7pm. Tuesday it opens only 1:30–7pm, it's closed Monday, and it opens on some Sundays, including the first of the month (1:30–7pm). Confirm hours on the official site before visiting since museum schedules can shift.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekday mornings, especially Wednesday to Friday right at 9am opening, are
-      calmest. Weekends from 10am to 7pm are the busiest stretch, so avoid that
-      window if you can.
+    a: Weekday mornings, especially Wednesday to Friday right at 9am opening, are calmest. Weekends are the busiest stretch (Saturday from 10am, and Sunday afternoons when it opens), so avoid them if you can.
   - q: How long should I plan for the visit?
-    a: >-
-      Most visitors spend an hour to ninety minutes seeing the state rooms, Hall
-      of Mirrors, throne room, and gallery without rushing.
+    a: Most visitors spend an hour to ninety minutes seeing the state rooms, Hall of Mirrors, throne room, and gallery without rushing.
   - q: Is there anything else to see nearby?
-    a: >-
-      Palazzo dell'Università, with its grand Baroque courtyard, sits almost
-      directly across Via Balbi and is free to enter — an easy pairing before or
-      after the palace.
+    a: Palazzo dell'Università, with its grand Baroque courtyard, sits almost directly across Via Balbi and is free to enter — an easy pairing before or after the palace.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-04'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
@@ -125,9 +97,9 @@ Set aside roughly an hour to ninety minutes to see it properly without feeling h
 
 ## When to go
 
-Hours here are specific enough to trip people up. The palace is closed Monday and Sunday entirely, and Tuesday it only opens from 1:30 to 7pm.
+Hours here are specific enough to trip people up. The palace is closed on Monday, Tuesday it only opens from 1:30 to 7pm, and it opens on some Sundays only.
 
-Wednesday through Saturday, hours run 9am to 7pm, your best window for a full, unhurried visit. Weekends see the heaviest footfall, with crowds heaviest on Saturdays, since the museum is closed on Sundays.
+Wednesday through Saturday, hours run 9am to 7pm, your best window for a full, unhurried visit. Weekends see the heaviest footfall, with crowds heaviest on Saturdays, since it does not open every Sunday.
 
 If your schedule allows any flexibility, aim for a Wednesday or Thursday morning. You'll get the state rooms with far fewer people drifting through your photos.
 
@@ -139,7 +111,7 @@ Buy your ticket at the door rather than worrying about advance booking. This isn
 
 A few practical notes:
 
-- Avoid Saturday and Sunday midday if you want the Hall of Mirrors to yourself for even a minute. Weekend crowds run 10am to 7pm
+- Avoid Saturday midday and open Sunday afternoons if you want the Hall of Mirrors to yourself for even a minute. Saturday crowds run 10am to 7pm
 - Wednesday to Friday mornings, right after the 9am opening, tend to be calmest
 - Speak softly in the state rooms; they're still used for concerts and official events, and echo accordingly
 - Check the official site before you go, Tuesday's short afternoon-only hours catch out plenty of visitors who assume standard museum hours

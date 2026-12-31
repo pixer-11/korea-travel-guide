@@ -2,7 +2,7 @@
 lang: es
 slug: istanbul-3-days
 sourceHash: 9cb9224cb6aa04f42b2c422af50433e9a8314e98
-sourceText: 6ca62ada2d3b8fb0664be1dae0edc743a97b9ba9
+sourceText: b9e980a76029da7b875d06157f2ead9ac0a7dd62
 title: 'Estambul en 3 días: Sultanahmet, el Bósforo y Karaköy'
 description: Dedique tres días a recorrer Sultanahmet, descubrir el arte moderno a orillas del Bósforo y curiosear en el Bazar Egipcio de Estambul. Termine con un paseo por los jardines del palacio y una cena en Karaköy.
 quickAnswer: El primer día, visite la Mezquita Mayor de Santa Sofía y el Museo del Palacio de Topkapi por la mañana, recorra el Gran Bazar por la tarde y pasee por la Plaza de Sultanahmet al anochecer. El segundo día, después del Museo de Arte Moderno de Estambul, tome un matcha en kinu y cruce a Kuzguncuk para disfrutar de la luz del atardecer en el Mirador del Bósforo. El tercer día, dedique la mañana al Bazar Egipcio y al Parque Gülhane, la tarde a los Museos Arqueológicos de Estambul y la noche a cenar en Sen'den, en Karaköy.
@@ -26,7 +26,7 @@ days:
     intro: Madrugue para curiosear entre los puestos de especias del Bazar Egipcio y aproveche el resto de la mañana para recorrer el Parque Gülhane. A pocos pasos están los Museos Arqueológicos de Estambul, a los que puede dedicar la tarde. Después, camine hasta Karaköy para cenar en Sen'den.
 whys:
   istanbul-hagia-sophia-grand-mosque: Si puede, visite la mezquita a primera hora de la mañana entre semana, antes de que llegue el gentío. Consulte antes las horas de oración, ya que durante el rezo se restringen las visitas.
-  istanbul-topkapi-palace-museum: La antigua residencia de los sultanes otomanos queda a un corto paseo de Santa Sofía. Reserve tres horas de la mañana para los patios, el tesoro y el harén, y compre con antelación las entradas con hora asignada para el palacio y el harén por separado.
+  istanbul-topkapi-palace-museum: La antigua residencia de los sultanes otomanos queda a un corto paseo de Santa Sofía. Reserve tres horas de la mañana para los patios, el tesoro y el harén, y compre por internet con antelación la entrada combinada para el palacio y el harén.
   istanbul-grand-bazaar: Entre por la Puerta de Nuruosmaniye y levante la vista para admirar las bóvedas pintadas sobre las tiendas. Dedique dos horas de la tarde a curiosear antes de volver a pie a la Plaza de Sultanahmet.
   istanbul-sultanahmet-square: Después de recorrer los pasillos cubiertos del bazar, estire las piernas en la plaza que ocupa el antiguo hipódromo. Al anochecer se pasea con más tranquilidad, cuando ya se han marchado los grupos de turistas.
   istanbul-istanbul-museum-of-modern-art: Dedique dos horas y media al arte moderno a orillas del Bósforo, en Beyoğlu. Si viene por la mañana, evitará las aglomeraciones de las tardes de fin de semana.

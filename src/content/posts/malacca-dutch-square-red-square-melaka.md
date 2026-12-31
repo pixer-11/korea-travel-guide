@@ -82,32 +82,18 @@ quickAnswer: >-
   it is at its busiest.
 faq:
   - q: When is the quietest time to visit Dutch Square?
-    a: >-
-      On weekdays it's quietest from 7am to 8am. Skip weekends from 11am to 5pm,
-      the busiest stretch of the week.
+    a: On weekdays it's quietest from 7am to 8am. Skip weekends from 11am to 5pm, the busiest stretch of the week.
   - q: Is Dutch Square open at night?
-    a: >-
-      Yes. The square is open 24 hours a day, every day. After dark the trishaws
-      switch on their LED lights. The Stadthuys museum and Christ Church keep
-      their own hours, so check those before you go.
+    a: Yes. The square is open 24 hours a day, every day. After dark the trishaws switch on their LED lights. The Stadthuys museum and Christ Church keep their own hours, so check those before you go.
   - q: How do I get to Dutch Square from Melaka Sentral?
-    a: >-
-      Take Panorama Melaka bus 17, which stops at Dutch Square, or book a Grab
-      to the Stadthuys. From Kuala Lumpur, take a long-distance bus from TBS to
-      Melaka Sentral first.
+    a: Take BAS.MY Melaka bus M100 (the old route 17), which stops at the Stadthuys on Dutch Square, or book a Grab. From Kuala Lumpur, take a long-distance bus from TBS to Melaka Sentral first.
   - q: How long should I spend there?
-    a: >-
-      About 45 minutes covers the square itself. Allow two to three hours if
-      you're visiting the Stadthuys museum and walking up St Paul's Hill to
-      Porta de Santiago.
+    a: About 45 minutes covers the square itself. Allow two to three hours if you're visiting the Stadthuys museum and walking up St Paul's Hill to Porta de Santiago.
   - q: What is near Dutch Square?
-    a: >-
-      Jonker Street is just over the Melaka River bridge, and its night market
-      runs Friday to Sunday evenings. The ruins of St Paul's Church and Porta de
-      Santiago are a short walk up and over the hill behind the Stadthuys.
+    a: Jonker Street is just over the Melaka River bridge, and its night market runs Friday to Sunday evenings. The ruins of St Paul's Church and Porta de Santiago are a short walk up and over the hill behind the Stadthuys.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-06'
+updatedDate: '2027-01-01'
 ---
 
 ## Maroon walls, a clock and a fountain
@@ -122,8 +108,8 @@ Christ Church went up in the mid-1700s and is still a working Anglican church. T
 
 The square marks the centre of the old town, so most routes finish here.
 
-- **From Melaka Sentral bus terminal:** Panorama Melaka bus 17 stops at Dutch Square.
-- **From Kuala Lumpur:** long-distance buses run from TBS (Terminal Bersepadu Selatan) to Melaka Sentral. From there, take bus 17 or a Grab.
+- **From Melaka Sentral bus terminal:** BAS.MY Melaka bus M100 (the old route 17) stops at the Stadthuys on Dutch Square.
+- **From Kuala Lumpur:** long-distance buses run from TBS (Terminal Bersepadu Selatan) to Melaka Sentral. From there, take bus M100 or a Grab.
 - **By Grab:** ride-hailing is the easy option in Melaka. Ask to be dropped at the Stadthuys.
 - **On foot from Jonker Street:** cross the bridge over the Melaka River. The clock tower is right in front of you.
 

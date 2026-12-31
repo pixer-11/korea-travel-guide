@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: singapore-asian-civilisations-museum
-srcHash: '4b968a948163'
+srcHash: '7eadd02ccc9a'
 title: 'Museo de Civilizaciones Asiáticas: Guía de viaje de Singapur (4.6★)'
 description: 'El Museo de Civilizaciones Asiáticas de Singapur se encuentra justo a orillas del río Singapur, en Empress Place, a pocos pasos del Raffles Landing Site y a poca distancia a pie de la estación MRT Raffles Place. 4.6★ (6.455 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Museo de Civilizaciones Asiáticas de Singapur se encuentra justo a orillas del río Singapur, en Empress Place, a pocos pasos del Raffles Landing Site y a poca distancia a pie de la estación MRT Raffles Place. Abre todos los días de 10:00 a 19:00 (los viernes hasta las 21:00), y el momento más tranquilo para visitarlo es entre semana por la mañana, o el sábado y domingo de 10:00 a 11:00, antes de que lleguen las multitudes de la tarde. Conviene reservar entre dos y tres horas para recorrer con calma sus galerías dedicadas al comercio asiático, la fe y la cultura material.
 faq:
   - q: ¿Cómo se llega al Museo de Civilizaciones Asiáticas?
-    a: Está a unos 10 minutos a pie de la estación MRT Raffles Place (líneas North-South/East-West), caminando junto al río Singapur, o a una distancia similar desde la estación MRT City Hall. También se puede llegar directamente a pie desde Boat Quay y Clarke Quay.
+    a: Está a unos cinco minutos a pie de la estación MRT Raffles Place (líneas North-South/East-West, salida H), y el paseo es algo más largo desde la estación MRT City Hall. También se puede llegar directamente a pie desde Boat Quay y Clarke Quay.
   - q: ¿Cuál es el mejor momento para evitar las aglomeraciones?
-    a: 'Entre semana el flujo de visitantes es constante y manejable de 10:00 a 20:00. Los fines de semana conviene ir justo a la apertura: de 10:00 a 11:00 está tranquilo, antes de que se llene a lo largo de la tarde.'
+    a: 'Entre semana el flujo de visitantes es constante y manejable desde la apertura hasta el cierre. Los fines de semana conviene ir justo a la apertura: de 10:00 a 11:00 está tranquilo, antes de que se llene a lo largo de la tarde.'
   - q: ¿Cuánto tiempo conviene dedicarle a la visita?
     a: Con dos o tres horas basta para ver la galería del Naufragio de Tang y dos o tres colecciones más sin apresurarse. Los viernes conviene añadir algo más de tiempo, ya que el museo permanece abierto hasta las 21:00.
   - q: ¿Cuál es la galería imprescindible del museo?
@@ -45,7 +45,7 @@ Conviene evitar llegar después de la 13:00 un sábado o domingo, cuando el muse
 
 ## Cómo llegar y moverse por la zona
 
-El museo se encuentra en 1 Empress Pl, a diez minutos a pie de la estación MRT Raffles Place (líneas North-South y East-West) siguiendo el río, o algo más cerca desde la estación MRT City Hall. Boat Quay y Clarke Quay están a poca distancia a pie, ideales para comer antes o después de la visita.
+El museo se encuentra en 1 Empress Pl, a cinco minutos a pie de la estación MRT Raffles Place (líneas North-South y East-West, salida H), y a un paseo algo más largo desde la estación MRT City Hall. Boat Quay y Clarke Quay están a poca distancia a pie, ideales para comer antes o después de la visita.
 
 El edificio no le falta de puntos de referencia cercanos: el puente Cavenagh, la estatua del Raffles Landing Site y el Victoria Theatre están todos a pocos minutos caminando. Se puede combinar la visita al museo con un paseo vespertino junto al río, una vez que baja el calor del día.
 
@@ -53,7 +53,7 @@ El edificio no le falta de puntos de referencia cercanos: el puente Cavenagh, la
 
 Conviene comprar las entradas por internet antes de ir en fin de semana, ya que el museo es muy popular y las colas para comprar en el momento crecen rápido en cuanto empieza el ajetreo de la tarde. En la tienda y en la cafetería, como en casi todo Singapur, se paga con tarjeta o pago móvil, así que no conviene depender del efectivo.
 
-Hay visitas guiadas gratuitas con guía ciertos días, y vale la pena organizar la visita en torno a ellas si se busca más contexto que el que ofrecen las cartelas de los objetos; conviene consultar el horario en el mostrador de información al llegar, en lugar de dar por hecho que habrá una disponible.
+Cada día, a distintas horas, hay un recorrido en inglés por las piezas destacadas, y vale la pena organizar la visita en torno a él si se busca más contexto que el que ofrecen las cartelas de los objetos; conviene consultar el horario en el mostrador de información al llegar.
 
 El error más común entre quienes visitan el museo por primera vez es querer verlo todo. Es mejor elegir dos o tres galerías —la sala del Naufragio de Tang junto con una galería dedicada a la fe forman una buena combinación— y profundizar en ellas en lugar de recorrer todos los pisos por encima.
 

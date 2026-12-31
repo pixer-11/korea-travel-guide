@@ -1,10 +1,6 @@
 ---
 title: 'Tarnim Magic Garden: Koh Samui Travel Guide'
-description: >-
-  Tarnim Magic Garden (also called Tarnim Magic Garden or "Buddha Magic Garden")
-  is a hilltop sculpture garden in Na Mueang, on the south side of Koh Samui,
-  best visited in the early morning or late afternoon to avoid midday heat and
-  harsh light for photos.
+description: Tarnim Magic Garden (also called the Secret Buddha Garden or Magic Garden) is a hilltop sculpture garden in Na Mueang, on the south side of Koh Samui, best visited in the early morning or late afternoon to avoid midday heat and harsh light for photos.
 country: Thailand
 region: Koh Samui
 category: attraction
@@ -63,14 +59,7 @@ place:
 tags:
   - koh samui
   - top attraction
-quickAnswer: >-
-  Tarnim Magic Garden (also called Tarnim Magic Garden or "Buddha Magic Garden")
-  is a hilltop sculpture garden in Na Mueang, on the south side of Koh Samui,
-  best visited in the early morning or late afternoon to avoid midday heat and
-  harsh light for photos. Plan on 45–90 minutes, wear shoes you can slip off,
-  and pair the visit with the nearby Na Mueang Waterfalls just down the road. A
-  car or scooter is the practical way in, since it sits up a steep hillside road
-  off Route 4169.
+quickAnswer: Tarnim Magic Garden (also called the Secret Buddha Garden or Magic Garden) is a hilltop sculpture garden in Na Mueang, on the south side of Koh Samui, best visited in the early morning or late afternoon to avoid midday heat and harsh light for photos. Plan on 45–90 minutes, wear shoes you can slip off, and pair the visit with the nearby Na Mueang Waterfalls just down the road. A car or scooter is the practical way in, since it sits up a steep hillside road off Route 4169.
 faq:
   - q: How do I get to Tarnim Magic Garden without a rental scooter?
     a: Book a taxi or ask your hotel to arrange a driver; there's no dedicated tourist bus route, and the final approach road is steep enough that many visitors prefer being driven.
@@ -84,7 +73,7 @@ faq:
     a: Yes, the Na Mueang Waterfalls (Na Mueang 1 and 2) are close by in the same Na Mueang area and pair well as a half-day inland loop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-11'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -95,13 +84,13 @@ It's not a polished museum experience; it's closer to an eccentric outdoor folk-
 
 ## Getting there
 
-The garden sits inland in Na Mueang, in the Ko Samui District of Surat Thani province, on a hillside off Route 4169 (the ring road that circles the island). There's no direct public bus network geared toward tourists on Samui, so most visitors arrive by rented scooter, private taxi, or a driver arranged through their hotel. Expect a final stretch of steep, narrow road leading up to the entrance, manageable for a scooter but worth taking slowly, especially after rain when the surface can be slick.
+The garden sits inland in Na Mueang, in the Ko Samui District of Surat Thani province, on a hillside off Route 4169 (the ring road that circles the island). There's no direct public bus network geared toward tourists on Samui, so most visitors arrive by rented scooter, private taxi, or a driver arranged through their hotel. Expect a final stretch of steep, narrow road leading up to the entrance, not suitable for novice motorcycle riders and worth taking slowly, especially after rain when the surface can be slick.
 
 If you're not confident driving Samui's hills, a taxi from Chaweng or Lamai takes roughly 20–30 minutes depending on traffic and where you're staying. Set a GPS pin for "Tarnim Magic Garden" or use the plus code area FXMV+5Q9, Na Mueang, since street signage can be inconsistent.
 
 ## What to see
 
-The main draw is simply wandering: statues are packed close together along stone paths, so you move between towering Buddha figures, rows of animal sculptures, and smaller tableaux almost shoulder to shoulder. Look for the reclining Buddha figures, the naga (serpent) staircases, and the small waterfall pools that flank parts of the walk, the "waterfalls" referenced in the site's own description are modest, natural-fed cascades rather than a major waterfall attraction, so don't expect Na Mueang Falls-level volume.
+The main draw is simply wandering: statues are packed close together along stone paths, so you move between towering Buddha figures, rows of animal sculptures, and smaller tableaux almost shoulder to shoulder. Look for the reclining Buddha figures, the naga (serpent) staircases, and the small waterfall pools that flank parts of the walk. These are modest, natural-fed cascades, so don't expect Na Mueang Falls-level volume.
 
 Photography is the main activity here; the dense arrangement of statues against jungle greenery makes for striking wide shots, and morning light tends to be softer than the midday sun. As with most Buddhist-themed sites in Thailand, dress modestly (shoulders and knees covered) and remove shoes where indicated near shrine areas.
 

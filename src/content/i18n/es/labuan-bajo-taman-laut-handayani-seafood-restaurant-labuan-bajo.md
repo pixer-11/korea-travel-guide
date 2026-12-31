@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: labuan-bajo-taman-laut-handayani-seafood-restaurant-labuan-bajo
-srcHash: '10ac9c4ab0a8'
+srcHash: '4a888c3761ad'
 title: 'Restaurante de mariscos Taman Laut Handayani: dónde comer en Labuan Bajo'
 description: Taman Laut Handayani es un amplio restaurante de mariscos junto al puerto, en Jl. Ande Bole, en pleno centro de Labuan Bajo, conocido por dejar elegir el pescado fresco para asarlo al momento y por sus vistas del atardecer sobre la bahía.
 quickAnswer: 'Taman Laut Handayani es un amplio restaurante de mariscos junto al puerto, en Jl. Ande Bole, en pleno centro de Labuan Bajo, conocido por dejar elegir el pescado fresco para asarlo al momento y por sus vistas del atardecer sobre la bahía. Es un local de precio medio muy popular (4.6 estrellas, más de 5,700 reseñas): conviene ir justo a la apertura o bastante antes de la hora punta de la cena para evitar esperas, y calcular entre una hora y 90 minutos para disfrutar de una comida completa de mariscos.'
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuánto cuesta comer en Taman Laut Handayani?
     a: Es un local de precio medio para lo que es Labuan Bajo, pero los mariscos suelen venderse por peso al precio de mercado, así que la cuenta depende de qué y cuánto se pida. Conviene confirmar con el personal el precio por kilogramo antes de que cocinen la elección.
   - q: ¿Hace falta reservar?
-    a: Las reservas formales no son habituales en este tipo de restaurante de mariscos informal, pero dada su popularidad y las más de 5,700 reseñas, llegar antes de las 6:30 pm o después del pico de las 7 a las 8 pm aumenta las posibilidades de conseguir mesa sin una espera larga.
+    a: La reserva no es obligatoria, pero sí recomendable, sobre todo para grupos, y se puede pedir por WhatsApp. Llegar antes de las 6:30 pm o después del pico de las 7 a las 8 pm también aumenta las posibilidades de conseguir mesa sin una espera larga.
   - q: ¿Cómo se llega desde el centro de Labuan Bajo?
     a: El restaurante está en Jl. Ande Bole, a poca distancia caminando (10-20 minutos) desde la mayoría de los hoteles del malecón, o a un breve trayecto en ojek/taxi desde cualquier punto del pueblo. Queda a unos 10 minutos en auto del Aeropuerto de Komodo.
   - q: ¿Cuánto tiempo conviene planear para la visita?
